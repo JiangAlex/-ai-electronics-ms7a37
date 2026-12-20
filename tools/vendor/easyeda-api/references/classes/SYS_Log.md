@@ -1,1 +1,408 @@
-IyBTWVNcX0xvZyBjbGFzcwoKU3lzdGVtIC8gbG9nIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0xvZwpgYGAKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthZGQobWVzc2FnZSwgdHlwZSldKC4vU1lTX0xvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBZGQgYSBsb2cgZW50cnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGVhcigpXSguL1NZU19Mb2cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQ2xlYXIgdGhlIGxvZwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V4cG9ydCh0eXBlcyldKC4vU1lTX0xvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpFeHBvcnQgdGhlIGxvZwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbmQobWVzc2FnZSwgdHlwZXMpXSguL1NZU19Mb2cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmluZCBlbnRyaWVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc29ydCh0eXBlcyldKC4vU1lTX0xvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpGaWx0ZXIgYW5kIGdldCBsb2cgZW50cmllcwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgYWRkCgojIFNZU1xfTG9nLmFkZCgpIG1ldGhvZAoKQWRkIGEgbG9nIGVudHJ5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkKG1lc3NhZ2U6IHN0cmluZywgdHlwZT86IEVTWVNfTG9nVHlwZSk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm1lc3NhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxvZyBjb250ZW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0eXBlCgo8L3RkPjx0ZD4KCltFU1lTXF9Mb2dUeXBlXSguLi9lbnVtcy9FU1lTX0xvZ1R5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMb2cgdHlwZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWGmeWFpeS4ieadoeS4jeWQjOexu+Wei+eahOaXpeW/l++8iOWQjOatpeiwg+eUqO+8jOeri+WNs+eUn+aViO+8iQplZGEuc3lzX0xvZy5hZGQoJ+WYieeri+WIm+ekuuS+i1/mj5Lku7blkK/liqjvvIzlvIDlp4vlpITnkIbku7vliqEnKTsKZWRhLnN5c19Mb2cuYWRkKCflmInnq4vliJvnpLrkvotf5qOA5rWL5Yiw572R57uc5rOi5Yqo77yM5bCG6Ieq5Yqo6YeN6K+VJywgJ3dhcm4nKTsKZWRhLnN5c19Mb2cuYWRkKCflmInnq4vliJvnpLrkvotf5paH5Lu26Kej5p6Q5aSx6LSlJywgJ2Vycm9yJyk7CgovLyAyLiDmn6Xor6Lml6Xlv5fpnaLmnb/vvIznoa7orqTmnaHnm67lt7LlhpnlhaXvvIhmaW5kIOi/lOWbniBQcm9taXNl77yM6ZyA6KaBIGF3YWl077yJCmNvbnN0IGZvdW5kID0gYXdhaXQgZWRhLnN5c19Mb2cuZmluZCgn5ZiJ56uL5Yib56S65L6LXycpOwpjb25zb2xlLmxvZygn5YaZ5YWl55qE5pel5b+X5p2h55uu5pWw77yaJywgZm91bmQubGVuZ3RoKTsKY29uc29sZS5sb2coJ+WFtuS4reS4gOadoe+8micsIGZvdW5kWzBdLm1lc3NhZ2UsICfvvIjnsbvlnovvvJonLCBgJHtmb3VuZFswXS50eXBlfe+8iWApOwpgYGAKCiMjIyBjbGVhcgoKIyBTWVNcX0xvZy5jbGVhcigpIG1ldGhvZAoKQ2xlYXIgdGhlIGxvZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNsZWFyKCk6IHZvaWQ7CmBgYAoKIyMgUmV0dXJucwoKdm9pZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjlhpnlhaXlh6DmnaHnpLrkvovml6Xlv5fvvIzorqnmuIXnqbrmlYjmnpzlj6/op4EKZWRhLnN5c19Mb2cuYWRkKCflmInnq4vliJvnpLrkvotf5riF56m65YmN5pel5b+XIDEnKTsKZWRhLnN5c19Mb2cuYWRkKCflmInnq4vliJvnpLrkvotf5riF56m65YmN5pel5b+XIDInLCAnd2FybicpOwpjb25zdCBiZWZvcmUgPSBhd2FpdCBlZGEuc3lzX0xvZy5zb3J0KCk7CmNvbnNvbGUubG9nKCfmuIXnqbrliY3nmoTml6Xlv5fmnaHnm67mlbDvvJonLCBiZWZvcmUubGVuZ3RoKTsKCi8vIDIuIOa4heepuuaXpeW/l+mdouadv++8iOWQjOatpeiwg+eUqO+8jOeri+WNs+eUn+aViO+8iQplZGEuc3lzX0xvZy5jbGVhcigpOwoKLy8gMy4g5YaN5qyh5p+l6K+i77yM56Gu6K6k6Z2i5p2/5bey5riF56m6CmNvbnN0IGFmdGVyID0gYXdhaXQgZWRhLnN5c19Mb2cuc29ydCgpOwpjb25zb2xlLmxvZygn5riF56m65ZCO55qE5pel5b+X5p2h55uu5pWw77yaJywgYWZ0ZXIubGVuZ3RoKTsKYGBgCgojIyMgZXhwb3J0CgojIFNZU1xfTG9nLmV4cG9ydCgpIG1ldGhvZAoKRXhwb3J0IHRoZSBsb2cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBleHBvcnQodHlwZXM/OiBFU1lTX0xvZ1R5cGUgfCBBcnJheTxFU1lTX0xvZ1R5cGU+KTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdHlwZXMKCjwvdGQ+PHRkPgoKW0VTWVNcX0xvZ1R5cGVdKC4uL2VudW1zL0VTWVNfTG9nVHlwZS5tZCkgXHwgQXJyYXkmbHQ7W0VTWVNcX0xvZ1R5cGVdKC4uL2VudW1zL0VTWVNfTG9nVHlwZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExvZyB0eXBlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnZvaWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YWI5YaZ5YWl5Yeg5p2h5LiN5ZCM57G75Z6L55qE5pel5b+X77yM5L+d6K+B5a+85Ye65YaF5a655Y+v6L6o6K+GCmVkYS5zeXNfTG9nLmFkZCgn5ZiJ56uL5Yib56S65L6LX+WvvOWHuua8lOekuu+8muS/oeaBr+adoeebricpOwplZGEuc3lzX0xvZy5hZGQoJ+WYieeri+WIm+ekuuS+i1/lr7zlh7rmvJTnpLrvvJrorablkYrmnaHnm64nLCAnd2FybicpOwoKLy8gMi4g5a+85Ye65YWo6YOo5pel5b+X77yI5ZCM5q2l6LCD55So77yM6Kem5Y+R5LiA5qyh5paH5Lu25L+d5a2Y77yJCmVkYS5zeXNfTG9nLmV4cG9ydCgpOwpjb25zb2xlLmxvZygn5bey5a+85Ye65YWo6YOo5pel5b+XJyk7CgovLyAzLiDmjInnsbvlnovnrZvpgInlr7zlh7rvvIzlj6rlr7zlh7rorablkYrlkozplJnor6/nuqfliKvvvIjmlbDnu4Tlj6/lkIzml7bmjIflrprlpJrnp43nsbvlnovvvIkKZWRhLnN5c19Mb2cuZXhwb3J0KFsnd2FybicsICdlcnJvciddKTsKY29uc29sZS5sb2coJ+W3suWvvOWHuiB3YXJuIOWSjCBlcnJvciDnsbvlnovnmoTml6Xlv5cnKTsKYGBgCgojIyMgZmluZAoKIyBTWVNcX0xvZy5maW5kKCkgbWV0aG9kCgpGaW5kIGVudHJpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBmaW5kKAoJbWVzc2FnZTogc3RyaW5nIHwgQXJyYXk8c3RyaW5nIHwgSVNZU19Mb2dGaW5kQ29uZGl0aW9uPiwKCXR5cGVzPzogRVNZU19Mb2dUeXBlIHwgQXJyYXk8RVNZU19Mb2dUeXBlPiwKKTogUHJvbWlzZTxBcnJheTxJU1lTX0xvZ0xpbmU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbWVzc2FnZQoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgQXJyYXkmbHQ7c3RyaW5nIFx8IFtJU1lTXF9Mb2dGaW5kQ29uZGl0aW9uXSguLi9pbnRlcmZhY2VzL0lTWVNfTG9nRmluZENvbmRpdGlvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKRmluZCBjb250ZW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0eXBlcwoKPC90ZD48dGQ+CgpbRVNZU1xfTG9nVHlwZV0oLi4vZW51bXMvRVNZU19Mb2dUeXBlLm1kKSBcfCBBcnJheSZsdDtbRVNZU1xfTG9nVHlwZV0oLi4vZW51bXMvRVNZU19Mb2dUeXBlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQXJyYXkgb2YgbG9nIHR5cGVzLiBUaGUgc2VhcmNoIGNhbiBiZSBwZXJmb3JtZWQgd2l0aGluIHRoZSBzcGVjaWZpZWQgbG9nIHR5cGVzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lTWVNcX0xvZ0xpbmVdKC4uL2ludGVyZmFjZXMvSVNZU19Mb2dMaW5lLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkFycmF5IG9mIGxvZyBlbnRyaWVzIG1hdGNoaW5nIHRoZSBmaW5kIGNyaXRlcmlhCgojIyBSZW1hcmtzCgpJZiB0aGUgbG9nIHBhbmVsIGlzIG9wZW4sIHRoZSBmaW5kIG9wZXJhdGlvbiB3aWxsIGFsc28gYmUgZGlzcGxheWVkIG9uIHRoZSBmcm9udCBlbmQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YaZ5YWl5b6F5p+l5om+55qE56S65L6L5pel5b+X77yI5LiA5p2hIGluZm/jgIHkuIDmnaEgZXJyb3LvvIkKZWRhLnN5c19Mb2cuYWRkKCflmInnq4vliJvnpLrkvotf5p+l5om+5ryU56S677ya5Lu75Yqh5byA5aeLJyk7CmVkYS5zeXNfTG9nLmFkZCgn5ZiJ56uL5Yib56S65L6LX+afpeaJvua8lOekuu+8mue9kee7nOivt+axguWksei0pScsICdlcnJvcicpOwoKLy8gMi4g5oyJ5YWz6ZSu5a2X5p+l5om+5YWo6YOo5Yy56YWN5p2h55uu77yI6L+U5ZueIFByb21pc2XvvIzpnIDopoEgYXdhaXTvvIkKY29uc3QgYWxsID0gYXdhaXQgZWRhLnN5c19Mb2cuZmluZCgn5ZiJ56uL5Yib56S65L6LX+afpeaJvua8lOekuicpOwpjb25zb2xlLmxvZygn5YWz6ZSu5a2X5Yy56YWN5p2h55uu5pWw77yaJywgYWxsLmxlbmd0aCk7CgovLyAzLiDpmZDlrprlj6rlnKggZXJyb3Ig57G75Z6L5Lit5p+l5om+77yM57yp5bCP5pCc57Si6IyD5Zu0CmNvbnN0IGVycm9ycyA9IGF3YWl0IGVkYS5zeXNfTG9nLmZpbmQoJ+WYieeri+WIm+ekuuS+i1/mn6Xmib7mvJTnpLonLCAnZXJyb3InKTsKY29uc29sZS5sb2coJ2Vycm9yIOexu+Wei+WMuemFjeadoeebruaVsO+8micsIGVycm9ycy5sZW5ndGgpOwpjb25zb2xlLmxvZygn5Yy56YWN5YaF5a6577yaJywgZXJyb3JzLm1hcChsaW5lID0+IGxpbmUubWVzc2FnZSkuam9pbign77ybJykpOwpgYGAKCiMjIyBzb3J0CgojIFNZU1xfTG9nLnNvcnQoKSBtZXRob2QKCkZpbHRlciBhbmQgZ2V0IGxvZyBlbnRyaWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc29ydCh0eXBlcz86IEVTWVNfTG9nVHlwZSB8IEFycmF5PEVTWVNfTG9nVHlwZT4pOiBQcm9taXNlPEFycmF5PElTWVNfTG9nTGluZT4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp0eXBlcwoKPC90ZD48dGQ+CgpbRVNZU1xfTG9nVHlwZV0oLi4vZW51bXMvRVNZU19Mb2dUeXBlLm1kKSBcfCBBcnJheSZsdDtbRVNZU1xfTG9nVHlwZV0oLi4vZW51bXMvRVNZU19Mb2dUeXBlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQXJyYXkgb2YgbG9nIHR5cGVzLiBNdWx0aXBsZSBsb2cgdHlwZXMgY2FuIGJlIHNwZWNpZmllZCBhdCB0aGUgc2FtZSB0aW1lLiBJZiBub3Qgc3BlY2lmaWVkLCBhbGwgdHlwZXMgYXJlIHVzZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNZU1xfTG9nTGluZV0oLi4vaW50ZXJmYWNlcy9JU1lTX0xvZ0xpbmUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKQXJyYXkgb2YgbG9nIGVudHJpZXMgbWF0Y2hpbmcgdGhlIGZpbHRlciBjcml0ZXJpYQoKIyMgUmVtYXJrcwoKSWYgdGhlIGxvZyBwYW5lbCBpcyBvcGVuLCB0aGUgZmlsdGVyIG9wZXJhdGlvbiB3aWxsIGFsc28gYmUgZGlzcGxheWVkIG9uIHRoZSBmcm9udCBlbmQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YaZ5YWl5LiJ56eN5LiN5ZCM57G75Z6L55qE56S65L6L5pel5b+X77yM5L6/5LqO6KeC5a+f562b6YCJ5pWI5p6cCmVkYS5zeXNfTG9nLmFkZCgn5ZiJ56uL5Yib56S65L6LX+etm+mAiea8lOekuu+8muW4uOinhOS/oeaBrycpOwplZGEuc3lzX0xvZy5hZGQoJ+WYieeri+WIm+ekuuS+i1/nrZvpgInmvJTnpLrvvJrnlLXljovlgY/pq5gnLCAnd2FybicpOwplZGEuc3lzX0xvZy5hZGQoJ+WYieeri+WIm+ekuuS+i1/nrZvpgInmvJTnpLrvvJrpk7rpk5zlpLHotKUnLCAnZXJyb3InKTsKCi8vIDIuIOS4jeS8oOWPguaVsO+8jOiOt+WPluWFqOmDqOexu+Wei+eahOaXpeW/l++8iOi/lOWbniBQcm9taXNl77yM6ZyA6KaBIGF3YWl077yJCmNvbnN0IGFsbCA9IGF3YWl0IGVkYS5zeXNfTG9nLnNvcnQoKTsKY29uc29sZS5sb2coJ+WFqOmDqOaXpeW/l+adoeebruaVsO+8micsIGFsbC5sZW5ndGgpOwoKLy8gMy4g5Lyg5YWl57G75Z6L5pWw57uE77yM5Y+q562b6YCJ6K2m5ZGK5ZKM6ZSZ6K+v5Lik57G7CmNvbnN0IHByb2JsZW1zID0gYXdhaXQgZWRhLnN5c19Mb2cuc29ydChbJ3dhcm4nLCAnZXJyb3InXSk7CmNvbnNvbGUubG9nKCforablkYrlkozplJnor6/mnaHnm67mlbDvvJonLCBwcm9ibGVtcy5sZW5ndGgpOwpjb25zb2xlLmxvZygn6Zeu6aKY5piO57uG77yaJywgcHJvYmxlbXMubWFwKGxpbmUgPT4gYFske2xpbmUudHlwZX1dICR7bGluZS5tZXNzYWdlfWApLmpvaW4oJ++8mycpKTsKYGBgCg==
+# SYS\_Log class
+
+System / log class
+
+## Signature
+
+```typescript
+class SYS_Log
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[add(message, type)](./SYS_Log.md)
+
+</td><td>
+
+</td><td>
+
+Add a log entry
+
+</td></tr>
+<tr><td>
+
+[clear()](./SYS_Log.md)
+
+</td><td>
+
+</td><td>
+
+Clear the log
+
+</td></tr>
+<tr><td>
+
+[export(types)](./SYS_Log.md)
+
+</td><td>
+
+</td><td>
+
+Export the log
+
+</td></tr>
+<tr><td>
+
+[find(message, types)](./SYS_Log.md)
+
+</td><td>
+
+</td><td>
+
+Find entries
+
+</td></tr>
+<tr><td>
+
+[sort(types)](./SYS_Log.md)
+
+</td><td>
+
+</td><td>
+
+Filter and get log entries
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### add
+
+# SYS\_Log.add() method
+
+Add a log entry
+
+## Signature
+
+```typescript
+function add(message: string, type?: ESYS_LogType): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+message
+
+</td><td>
+
+string
+
+</td><td>
+
+Log content
+
+</td></tr>
+<tr><td>
+
+type
+
+</td><td>
+
+[ESYS\_LogType](../enums/ESYS_LogType.md)
+
+</td><td>
+
+_(Optional)_ Log type
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 写入三条不同类型的日志（同步调用，立即生效）
+eda.sys_Log.add('嘉立创示例_插件启动，开始处理任务');
+eda.sys_Log.add('嘉立创示例_检测到网络波动，将自动重试', 'warn');
+eda.sys_Log.add('嘉立创示例_文件解析失败', 'error');
+
+// 2. 查询日志面板，确认条目已写入（find 返回 Promise，需要 await）
+const found = await eda.sys_Log.find('嘉立创示例_');
+console.log('写入的日志条目数：', found.length);
+console.log('其中一条：', found[0].message, '（类型：', `${found[0].type}）`);
+```
+
+### clear
+
+# SYS\_Log.clear() method
+
+Clear the log
+
+## Signature
+
+```typescript
+function clear(): void;
+```
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先写入几条示例日志，让清空效果可见
+eda.sys_Log.add('嘉立创示例_清空前日志 1');
+eda.sys_Log.add('嘉立创示例_清空前日志 2', 'warn');
+const before = await eda.sys_Log.sort();
+console.log('清空前的日志条目数：', before.length);
+
+// 2. 清空日志面板（同步调用，立即生效）
+eda.sys_Log.clear();
+
+// 3. 再次查询，确认面板已清空
+const after = await eda.sys_Log.sort();
+console.log('清空后的日志条目数：', after.length);
+```
+
+### export
+
+# SYS\_Log.export() method
+
+Export the log
+
+## Signature
+
+```typescript
+function export(types?: ESYS_LogType | Array<ESYS_LogType>): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+types
+
+</td><td>
+
+[ESYS\_LogType](../enums/ESYS_LogType.md) \| Array&lt;[ESYS\_LogType](../enums/ESYS_LogType.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Log type
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先写入几条不同类型的日志，保证导出内容可辨识
+eda.sys_Log.add('嘉立创示例_导出演示：信息条目');
+eda.sys_Log.add('嘉立创示例_导出演示：警告条目', 'warn');
+
+// 2. 导出全部日志（同步调用，触发一次文件保存）
+eda.sys_Log.export();
+console.log('已导出全部日志');
+
+// 3. 按类型筛选导出，只导出警告和错误级别（数组可同时指定多种类型）
+eda.sys_Log.export(['warn', 'error']);
+console.log('已导出 warn 和 error 类型的日志');
+```
+
+### find
+
+# SYS\_Log.find() method
+
+Find entries
+
+## Signature
+
+```typescript
+function find(
+	message: string | Array<string | ISYS_LogFindCondition>,
+	types?: ESYS_LogType | Array<ESYS_LogType>,
+): Promise<Array<ISYS_LogLine>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+message
+
+</td><td>
+
+string \| Array&lt;string \| [ISYS\_LogFindCondition](../interfaces/ISYS_LogFindCondition.md)<!-- -->&gt;
+
+</td><td>
+
+Find content
+
+</td></tr>
+<tr><td>
+
+types
+
+</td><td>
+
+[ESYS\_LogType](../enums/ESYS_LogType.md) \| Array&lt;[ESYS\_LogType](../enums/ESYS_LogType.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Array of log types. The search can be performed within the specified log types
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISYS\_LogLine](../interfaces/ISYS_LogLine.md)<!-- -->&gt;&gt;
+
+Array of log entries matching the find criteria
+
+## Remarks
+
+If the log panel is open, the find operation will also be displayed on the front end
+
+## Example
+
+```javascript
+// 1. 写入待查找的示例日志（一条 info、一条 error）
+eda.sys_Log.add('嘉立创示例_查找演示：任务开始');
+eda.sys_Log.add('嘉立创示例_查找演示：网络请求失败', 'error');
+
+// 2. 按关键字查找全部匹配条目（返回 Promise，需要 await）
+const all = await eda.sys_Log.find('嘉立创示例_查找演示');
+console.log('关键字匹配条目数：', all.length);
+
+// 3. 限定只在 error 类型中查找，缩小搜索范围
+const errors = await eda.sys_Log.find('嘉立创示例_查找演示', 'error');
+console.log('error 类型匹配条目数：', errors.length);
+console.log('匹配内容：', errors.map(line => line.message).join('；'));
+```
+
+### sort
+
+# SYS\_Log.sort() method
+
+Filter and get log entries
+
+## Signature
+
+```typescript
+function sort(types?: ESYS_LogType | Array<ESYS_LogType>): Promise<Array<ISYS_LogLine>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+types
+
+</td><td>
+
+[ESYS\_LogType](../enums/ESYS_LogType.md) \| Array&lt;[ESYS\_LogType](../enums/ESYS_LogType.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Array of log types. Multiple log types can be specified at the same time. If not specified, all types are used
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISYS\_LogLine](../interfaces/ISYS_LogLine.md)<!-- -->&gt;&gt;
+
+Array of log entries matching the filter criteria
+
+## Remarks
+
+If the log panel is open, the filter operation will also be displayed on the front end
+
+## Example
+
+```javascript
+// 1. 写入三种不同类型的示例日志，便于观察筛选效果
+eda.sys_Log.add('嘉立创示例_筛选演示：常规信息');
+eda.sys_Log.add('嘉立创示例_筛选演示：电压偏高', 'warn');
+eda.sys_Log.add('嘉立创示例_筛选演示：铺铜失败', 'error');
+
+// 2. 不传参数，获取全部类型的日志（返回 Promise，需要 await）
+const all = await eda.sys_Log.sort();
+console.log('全部日志条目数：', all.length);
+
+// 3. 传入类型数组，只筛选警告和错误两类
+const problems = await eda.sys_Log.sort(['warn', 'error']);
+console.log('警告和错误条目数：', problems.length);
+console.log('问题明细：', problems.map(line => `[${line.type}] ${line.message}`).join('；'));
+```

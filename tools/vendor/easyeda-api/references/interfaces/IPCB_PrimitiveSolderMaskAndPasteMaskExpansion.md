@@ -1,1 +1,154 @@
-IyBJUENCXF9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uIGludGVyZmFjZQoKU29sZGVyIG1hc2sgLyBwYXN0ZSBtYXNrIGV4cGFuc2lvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZVNvbGRlck1hc2tBbmRQYXN0ZU1hc2tFeHBhbnNpb24KYGBgCgojIyBSZW1hcmtzCgpUaGlzIHBhcmFtZXRlciBzZXR0aW5nIGluY2x1ZGVzIHRoZSBmb2xsb3dpbmcgdGhyZWUgY2FzZXM6CgoxLiBXaGVuIHRoZSBwcmltaXRpdmUgaXMgYSB0b3AvYm90dG9tIGxheWVyIFNNRCBwYWQsIHRoZSBzb2xkZXIgbWFzay9wYXN0ZSBtYXNrIGV4cGFuc2lvbiBvZiB0aGUgY29ycmVzcG9uZGluZyBsYXllciBjYW4gYmUgc2V0OyBvdGhlciBzZXR0aW5ncyBoYXZlIG5vIGVmZmVjdAoKMi4gV2hlbiB0aGUgcHJpbWl0aXZlIGlzIGEgdGhyb3VnaC1ob2xlIHBhZCwgdGhlIHNvbGRlciBtYXNrIGV4cGFuc2lvbiBvZiB0aGUgdG9wL2JvdHRvbSBsYXllciBjYW4gYmUgc2V0OyBwYXN0ZSBtYXNrIGV4cGFuc2lvbiBzZXR0aW5ncyBoYXZlIG5vIGVmZmVjdAoKMy4gV2hlbiB0aGUgcHJpbWl0aXZlIGlzIGEgdmlhLCB0aGUgc29sZGVyIG1hc2sgZXhwYW5zaW9uIG9mIHRoZSB0b3AvYm90dG9tIGxheWVyIGNhbiBiZSBzZXQ7IHBhc3RlIG1hc2sgZXhwYW5zaW9uIHNldHRpbmdzIGhhdmUgbm8gZWZmZWN0LiBJZiBpdCBpcyBhIGJsaW5kIHZpYSwgaXRzIHNvbGRlciBtYXNrIGV4cGFuc2lvbiBzZXR0aW5nIHRha2VzIGVmZmVjdCBhY2NvcmRpbmcgdG8gaXRzIGV4cG9zZWQgbGF5ZXIKClRoZSBwYXN0ZSBtYXNrIGV4cGFuc2lvbiBpcyBnZW5lcmFsbHkgb25seSB1c2VkIGZvciBzcGVjaWZpYyBwdXJwb3NlcyBzdWNoIGFzIHN0ZW5jaWwgcHJvZHVjdGlvbi4gSWYgeW91IGRvIG5vdCB1bmRlcnN0YW5kIGl0cyBmdW5jdGlvbiwgZmVlbCBmcmVlIHRvIGlnbm9yZSBpdHMgcGFyYW1ldGVyIHNldHRpbmdzCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvdHRvbVBhc3RlTWFzaz9dKC4vSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQm90dG9tIHBhc3RlIG1hc2sgZXhwYW5zaW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYm90dG9tU29sZGVyTWFzaz9dKC4vSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQm90dG9tIHNvbGRlciBtYXNrIGV4cGFuc2lvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvcFBhc3RlTWFzaz9dKC4vSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVG9wIHBhc3RlIG1hc2sgZXhwYW5zaW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG9wU29sZGVyTWFzaz9dKC4vSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVG9wIHNvbGRlciBtYXNrIGV4cGFuc2lvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib3R0b21wYXN0ZW1hc2sKCiMgSVBDQlxfUHJpbWl0aXZlU29sZGVyTWFza0FuZFBhc3RlTWFza0V4cGFuc2lvbi5ib3R0b21QYXN0ZU1hc2sgcHJvcGVydHkKCkJvdHRvbSBwYXN0ZSBtYXNrIGV4cGFuc2lvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvdHRvbVBhc3RlTWFzaz86IG51bWJlcjsKYGBgCgojIyMgYm90dG9tc29sZGVybWFzawoKIyBJUENCXF9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLmJvdHRvbVNvbGRlck1hc2sgcHJvcGVydHkKCkJvdHRvbSBzb2xkZXIgbWFzayBleHBhbnNpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib3R0b21Tb2xkZXJNYXNrPzogbnVtYmVyOwpgYGAKCiMjIyB0b3BwYXN0ZW1hc2sKCiMgSVBDQlxfUHJpbWl0aXZlU29sZGVyTWFza0FuZFBhc3RlTWFza0V4cGFuc2lvbi50b3BQYXN0ZU1hc2sgcHJvcGVydHkKClRvcCBwYXN0ZSBtYXNrIGV4cGFuc2lvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRvcFBhc3RlTWFzaz86IG51bWJlcjsKYGBgCgojIyMgdG9wc29sZGVybWFzawoKIyBJUENCXF9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uLnRvcFNvbGRlck1hc2sgcHJvcGVydHkKClRvcCBzb2xkZXIgbWFzayBleHBhbnNpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3BTb2xkZXJNYXNrPzogbnVtYmVyOwpgYGAK
+# IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion interface
+
+Solder mask / paste mask expansion
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveSolderMaskAndPasteMaskExpansion
+```
+
+## Remarks
+
+This parameter setting includes the following three cases:
+
+1. When the primitive is a top/bottom layer SMD pad, the solder mask/paste mask expansion of the corresponding layer can be set; other settings have no effect
+
+2. When the primitive is a through-hole pad, the solder mask expansion of the top/bottom layer can be set; paste mask expansion settings have no effect
+
+3. When the primitive is a via, the solder mask expansion of the top/bottom layer can be set; paste mask expansion settings have no effect. If it is a blind via, its solder mask expansion setting takes effect according to its exposed layer
+
+The paste mask expansion is generally only used for specific purposes such as stencil production. If you do not understand its function, feel free to ignore its parameter settings
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bottomPasteMask?](./IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Bottom paste mask expansion
+
+</td></tr>
+<tr><td>
+
+[bottomSolderMask?](./IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Bottom solder mask expansion
+
+</td></tr>
+<tr><td>
+
+[topPasteMask?](./IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Top paste mask expansion
+
+</td></tr>
+<tr><td>
+
+[topSolderMask?](./IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Top solder mask expansion
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bottompastemask
+
+# IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion.bottomPasteMask property
+
+Bottom paste mask expansion
+
+## Signature
+
+```typescript
+bottomPasteMask?: number;
+```
+
+### bottomsoldermask
+
+# IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion.bottomSolderMask property
+
+Bottom solder mask expansion
+
+## Signature
+
+```typescript
+bottomSolderMask?: number;
+```
+
+### toppastemask
+
+# IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion.topPasteMask property
+
+Top paste mask expansion
+
+## Signature
+
+```typescript
+topPasteMask?: number;
+```
+
+### topsoldermask
+
+# IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion.topSolderMask property
+
+Top solder mask expansion
+
+## Signature
+
+```typescript
+topSolderMask?: number;
+```

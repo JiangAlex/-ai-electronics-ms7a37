@@ -1,1 +1,201 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGROZXRGbGFnT3B0aW9ucyBpbnRlcmZhY2UKCue9kee7nOespuWPt+aUvue9rumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zIGV4dGVuZHMgSVNDSF9Tb3VyY2VJZGVudGl0eQpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VJZGVudGl0eV0oLi9JU0NIX1NvdXJjZUlkZW50aXR5Lm1kKQoKIyMgUmVtYXJrcwoKYHJvdGF0aW9uID0gMGAg5pe277yM55S15rqQ56ym5Y+35pyd5LiK77yI5byV6ISa5Zyo5LiL5pa577yJ77yM5Zyw56ym5Y+35pyd5LiL77yI5byV6ISa5Zyo5LiK5pa577yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW21pcnJvcj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGROZXRGbGFnT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplZzlg4/vvIznvLrnnIHkuLogYGZhbHNlYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGROZXRGbGFnT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOe8uuecgeS4uiBgMGA8IS0tIC0tPu+8iOeUtea6kOespuWPt+acneS4iuOAgeW8leiEmuWcqOS4i++8m+WcsOespuWPt+acneS4i+OAgeW8leiEmuWcqOS4iu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGROZXRGbGFnT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50TmV0RmxhZ1R5cGVdKC4uL2VudW1zL0VTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50TmV0RmxhZ1R5cGUubWQpCgo8L3RkPjx0ZD4KCue9kee7nOespuWPt+exu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGROZXRGbGFnT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK56ym5Y+36ZSa54K5IFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrnrKblj7fplJrngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWlycm9yCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zLm1pcnJvciBwcm9wZXJ0eQoK5piv5ZCm6ZWc5YOP77yM57y655yB5Li6IGBmYWxzZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaXJyb3I/OiBib29sZWFuOwpgYGAKCiMjIyBuZXQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkTmV0RmxhZ09wdGlvbnMubmV0IHByb3BlcnR5CgrnvZHnu5zlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ6IHN0cmluZzsKYGBgCgojIyMgcm90YXRpb24KCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkTmV0RmxhZ09wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pu+8jOe8uuecgeS4uiBgMGA8IS0tIC0tPu+8iOeUtea6kOespuWPt+acneS4iuOAgeW8leiEmuWcqOS4i++8m+WcsOespuWPt+acneS4i+OAgeW8leiEmuWcqOS4iu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyB0eXBlCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zLnR5cGUgcHJvcGVydHkKCue9kee7nOespuWPt+exu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6IEVTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50TmV0RmxhZ1R5cGU7CmBgYAoKIyMjIHgKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkTmV0RmxhZ09wdGlvbnMueCBwcm9wZXJ0eQoK56ym5Y+36ZSa54K5IFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZE5ldEZsYWdPcHRpb25zLnkgcHJvcGVydHkKCuespuWPt+mUmueCuSBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions interface
+
+网络符号放置选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentAddNetFlagOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+`rotation = 0` 时，电源符号朝上（引脚在下方），地符号朝下（引脚在上方）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[mirror?](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像，缺省为 `false`
+
+</td></tr>
+<tr><td>
+
+[net](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，缺省为 `0`<!-- -->（电源符号朝上、引脚在下；地符号朝下、引脚在上）
+
+</td></tr>
+<tr><td>
+
+[type](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_SourcePrimitiveComponentNetFlagType](../enums/ESCH_SourcePrimitiveComponentNetFlagType.md)
+
+</td><td>
+
+网络符号类型
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+符号锚点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveComponentAddNetFlagOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+符号锚点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### mirror
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.mirror property
+
+是否镜像，缺省为 `false`
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### net
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.rotation property
+
+旋转角度，缺省为 `0`<!-- -->（电源符号朝上、引脚在下；地符号朝下、引脚在上）
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### type
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.type property
+
+网络符号类型
+
+## Signature
+
+```typescript
+type: ESCH_SourcePrimitiveComponentNetFlagType;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.x property
+
+符号锚点 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentAddNetFlagOptions.y property
+
+符号锚点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

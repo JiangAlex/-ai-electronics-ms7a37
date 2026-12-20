@@ -1,1 +1,115 @@
-IyBJUENCXF9QaHlzaWNhbFN0YWNraW5nQ29uZmlndXJhdGlvbiBpbnRlcmZhY2UKCueJqeeQhuWPoOWxgumFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1BoeXNpY2FsU3RhY2tpbmdDb25maWd1cmF0aW9uCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsYXllckNvdW50XSguL0lQQ0JfUGh5c2ljYWxTdGFja2luZ0NvbmZpZ3VyYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaAu+WPoOWxguaVsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpc3RdKC4vSVBDQl9QaHlzaWNhbFN0YWNraW5nQ29uZmlndXJhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtSZWNvcmQmbHQ7c3RyaW5nLCB1bmtub3duJmd0OyZndDsKCjwvdGQ+PHRkPgoK5Y+g5bGC5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUENCX1BoeXNpY2FsU3RhY2tpbmdDb25maWd1cmF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrniannkIblj6DlsYLphY3nva7lkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGF5ZXJjb3VudAoKIyBJUENCXF9QaHlzaWNhbFN0YWNraW5nQ29uZmlndXJhdGlvbi5sYXllckNvdW50IHByb3BlcnR5CgrmgLvlj6DlsYLmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllckNvdW50OiBudW1iZXI7CmBgYAoKIyMjIGxpc3QKCiMgSVBDQlxfUGh5c2ljYWxTdGFja2luZ0NvbmZpZ3VyYXRpb24ubGlzdCBwcm9wZXJ0eQoK5Y+g5bGC5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlzdDogQXJyYXk8UmVjb3JkPHN0cmluZywgdW5rbm93bj4+OwpgYGAKCiMjIyBuYW1lCgojIElQQ0JcX1BoeXNpY2FsU3RhY2tpbmdDb25maWd1cmF0aW9uLm5hbWUgcHJvcGVydHkKCueJqeeQhuWPoOWxgumFjee9ruWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCg==
+# IPCB\_PhysicalStackingConfiguration interface
+
+物理叠层配置
+
+## Signature
+
+```typescript
+interface IPCB_PhysicalStackingConfiguration
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[layerCount](./IPCB_PhysicalStackingConfiguration.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+总叠层数
+
+</td></tr>
+<tr><td>
+
+[list](./IPCB_PhysicalStackingConfiguration.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Record&lt;string, unknown&gt;&gt;
+
+</td><td>
+
+叠层列表
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_PhysicalStackingConfiguration.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+物理叠层配置名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### layercount
+
+# IPCB\_PhysicalStackingConfiguration.layerCount property
+
+总叠层数
+
+## Signature
+
+```typescript
+layerCount: number;
+```
+
+### list
+
+# IPCB\_PhysicalStackingConfiguration.list property
+
+叠层列表
+
+## Signature
+
+```typescript
+list: Array<Record<string, unknown>>;
+```
+
+### name
+
+# IPCB\_PhysicalStackingConfiguration.name property
+
+物理叠层配置名称
+
+## Signature
+
+```typescript
+name: string;
+```

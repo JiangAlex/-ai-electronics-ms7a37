@@ -1,1 +1,22 @@
-IyA1IEFnZW50IOS9teeZvOa4rOippu+8iDIwMjYtMTItMDnvvIxSZWRtaW5lICMxNTHvvIkKCuS4u+apnyAxMDAuNzAuMTYyLjM277yIUlRYIDQwNjAgOCBHQu+8ie+8jFN0cmF0YSAwLjEuNzfvvIxRd2VuNC0zNUItQTNCIFVELUlRNF9YU+OAggrlt6XlhbfvvJpgZXZhbHMvbGxtL2NvbmN1cnJlbnQucHlg77yMNSDlgIvoq4vmsYLlkIzmmYLpgIHlh7rvvIzmr4/lgIvpg73mmK8gMTcuN2sgdG9rZW4g55qEIEhlcm1lcyDmj5DnpLrvvIhzeXN0ZW0g56ys5LiA6KGM5LiN5ZCM77yM6YG/5YWN5YWx55So5b+r5Y+W77yJ44CCCuWOn+Wni+aVuOaTmu+8mmByZXN1bHRzL2NvbmN1cnJlbnQuanNvbmxg44CCCgp8IOioreWumiB8IOa4rOippiB8IOaIkOWKnyB8IOWFqOmDqOWujOaIkCB8IOacgOaFouS4gOWAi+eahOmmluWtlyB8CnwtLS18LS0tfC0tLXwtLS18LS0tfAp8IHBhcmFsbGVsPTHvvIjnj77ooYzvvInvvIxjb250ZXh0IDEzMTA3MiB8IOefreWbnuetlO+8iDE14oCTMTYwIHRva2Vu77yJIHwgNS81IHwgMTguNiBzIHwgMTguNSBzIHwKfCBwYXJhbGxlbD0xIHwg55+t5Zue562U77yM6Zec6ZaJ5o+Q56S65b+r5Y+WIHwgNS81IHwgMTguOSBzIHwgMTguNyBzIHwKfCBwYXJhbGxlbD0xIHwg6ZW35Zue562U77yI5ZCEIDEwMjQgdG9rZW7vvIkgfCA1LzUgfCA4NS4zIHMgfCA3MS4zIHMgfAp8IHBhcmFsbGVsPTLvvIxjb250ZXh0IDY1NTM2IHwg55+t5Zue562UIHwgNS81IHwgNjAuNyBzIHwgNTguMSBzIHwKfCBwYXJhbGxlbD0y77yMY29udGV4dCA2NTUzNiB8IOmVt+WbnuetlO+8iOWQhCAxMDI0IHRva2Vu77yJIHwgNS81IHwgMTc3LjggcyB8IDEzNS43IHMgfAp8IHBhcmFsbGVsPTLvvIxjb250ZXh0IDEzMTA3MiB8IOKAlCB8IOW8leaTjuWVn+WLleWkseaVl++8iOmhr+WtmOS4jei2s++8iSB8IOKAlCB8IOKAlCB8Cgrllq7kuIDoq4vmsYLvvJpwYXJhbGxlbD0xIOiugOaPkOekuue0hCAzIHPvvIjph43plovlvoznrKzkuIDmrKEgMTAuNyBz77yJ77yM55Sf5oiQ57SEIDcwIHQvc++8m3BhcmFsbGVsPTIg6K6A5o+Q56S6IDM4IHPjgIHnlJ/miJAgNDIgdC9z44CCCgrntZDoq5bvvJoKLSBwYXJhbGxlbD0xIOaZgu+8jDUg5YCL5ZCM5pmC5L6G55qE6KuL5rGC5pyD5o6S6ZqK77yM5LiA5YCL5LiA5YCL6JmV55CG77yM5rKS5pyJ6Yyv6Kqk5Lmf5rKS5pyJ6YC+5pmC44CCCi0gcGFyYWxsZWw9MiDmr4/lgIsgc2xvdCDopoHljaAgMC444oCTMS41NSBHQiDpoa/lrZjvvIxleHBlcnQgY2FjaGUg5Y+q5YmpIDUxNSDmoLzvvIzntZDmnpzmlbTpq5TmhaLkuIDlgI3jgII4IEdCIOWNoeS4jemBqeWQiOOAggotIOe2reaMgSBwYXJhbGxlbD0x44CC576k57WE5rWB56iL5piv5Lqk5qOS77yM6YCa5bi45LiA5qyh5Y+q5pyJ5LiA5YCLIEFnZW50IOWcqOaDs++8jOaOkumaiuW9semfv+Wwj+OAguacgOWjnuaDheazgeaYryA1IOWAi+mDveWcqOWvq+mVt+WbnuetlO+8jOacgOW+jOS4gOWAi+imgeetiee0hCA3MCBz44CCCi0g6Kit5a6a5qqU77yaYH4vbGxtL3N0cmF0YS1xd2VuNC5qc29uYO+8iOePvuihjO+8ieOAgWBzdHJhdGEtcXdlbjQuanNvbi5iYWstcDEtMjAyNjEyMDlg77yI5YKZ5Lu977yJ44CBYHN0cmF0YS1xd2VuNC5qc29uLnRyaWVkLXAyLTY0a2DvvIjoqabpgY7nmoQgMiBzbG9077yJ44CCCg==
+# 5 Agent 併發測試（2026-12-09，Redmine #151）
+
+主機 100.70.162.36（RTX 4060 8 GB），Strata 0.1.77，Qwen4-35B-A3B UD-IQ4_XS。
+工具：`evals/llm/concurrent.py`，5 個請求同時送出，每個都是 17.7k token 的 Hermes 提示（system 第一行不同，避免共用快取）。
+原始數據：`results/concurrent.jsonl`。
+
+| 設定 | 測試 | 成功 | 全部完成 | 最慢一個的首字 |
+|---|---|---|---|---|
+| parallel=1（現行），context 131072 | 短回答（15–160 token） | 5/5 | 18.6 s | 18.5 s |
+| parallel=1 | 短回答，關閉提示快取 | 5/5 | 18.9 s | 18.7 s |
+| parallel=1 | 長回答（各 1024 token） | 5/5 | 85.3 s | 71.3 s |
+| parallel=2，context 65536 | 短回答 | 5/5 | 60.7 s | 58.1 s |
+| parallel=2，context 65536 | 長回答（各 1024 token） | 5/5 | 177.8 s | 135.7 s |
+| parallel=2，context 131072 | — | 引擎啟動失敗（顯存不足） | — | — |
+
+單一請求：parallel=1 讀提示約 3 s（重開後第一次 10.7 s），生成約 70 t/s；parallel=2 讀提示 38 s、生成 42 t/s。
+
+結論：
+- parallel=1 時，5 個同時來的請求會排隊，一個一個處理，沒有錯誤也沒有逾時。
+- parallel=2 每個 slot 要占 0.8–1.55 GB 顯存，expert cache 只剩 515 格，結果整體慢一倍。8 GB 卡不適合。
+- 維持 parallel=1。群組流程是交棒，通常一次只有一個 Agent 在想，排隊影響小。最壞情況是 5 個都在寫長回答，最後一個要等約 70 s。
+- 設定檔：`~/llm/strata-qwen4.json`（現行）、`strata-qwen4.json.bak-p1-20261209`（備份）、`strata-qwen4.json.tried-p2-64k`（試過的 2 slot）。

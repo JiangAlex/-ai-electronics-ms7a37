@@ -1,1 +1,83 @@
-IyBUUHJlZmVyZW5jZQoKPiDov5Tlm54gW1BDQiDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCgojIyDlrprkuYkKCuWBj+WlvQoK5LiA5Lu95paH5qGj6YeMKirlj6rmnInkuIDmnaEqKu+8iGB0eXBlOiJQUkVGRVJFTkNFImDvvInvvJrmiornlKjmiLfkuIrkuIDmrKHmk43kvZzml7bnmoQqKuWPluWAvOS4juS5oOaDryoq6K6w5L2P77yMCuS+m+S4i+asoeaTjeS9nOebtOaOpeayv+eUqCDigJTigJQg5LiK5qyh55So55qE5biD57q/5a695bqm5LiO6L+H5a2U5a2U5b6E44CB5biD57q/5qih5byP5LiO5ouQ6KeS5qih5byP44CB5o6o5oyk5LiO6Lev5b6E5LyY5YyW44CBCuiHquWKqOWQuOmZhOOAgeWvvOe6v+aYr+WQpui3n+maj+Wwgeijheenu+WKqOOAgeacquS9v+eUqOeEiuebmOeahOWkhOeQhuetieOAggoK4pqg77iPIOWug+iusOeahOaYryoq5pON5L2c5pe255qE6buY6K6k5Y+W5YC8KirvvIwqKuS4jeaYr+iuvuiuoee6puadnyoqIOKAlOKAlCDnnJ/mraPnmoTnuqbmnZ/vvIjpl7Tot53jgIHnur/lrr3ojIPlm7TnrYnvvIkK5Zyo6K6+6K6h6KeE5YiZ6YKj5LiA5aWX6YeM77yM5Yir5oqK5pys57G75Z6L5b2T6KeE5YiZ5pWw5o2u6Kej5p6Q44CCCgppZCDmmK8qKuWbuuWumuWNleS+i+WQjSoqIGAiUFJFRkVSRU5DRSJg77yI6L+Z57G7Kirlm7rlrprljZXkvosgaWQqKiDop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHN0YXJ0VHJhY2tXaWR0aEZvbGxvd0xhc3QgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg6LW35aeL5biD57q/5piv5ZCm6Lef6ZqP5LiK5qyh6K6+572uIHwKfCBsYXN0VHJhY2tXaWR0aCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOS4iuasoeW4g+e6v+WuveW6pu+8iG1pbO+8iSB8Cnwgc3RhcnRWaWFTaXplRm9sbG93TGFzdCB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDotbflp4vmiZPlrZTlsLrlr7jmmK/lkKbot5/pmo/kuIrmrKHorr7nva4gfAp8IGxhc3RWaWFJbm5lckRpYW1ldGVyIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5LiK5qyh5omT5a2U5YaF5b6E77yIbWls77yJIHwKfCBsYXN0VmlhRGlhbWV0ZXIgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDkuIrmrKHmiZPlrZTlpJblvoTvvIhtaWzvvIkgfAp8IHNuYXAgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6Ieq5Yqo5ZC46ZmEIHwKfCBzbmFwU2NvcGUgfCBbRVNuYXBTY29wZV0oLi4vUkVGRVJFTkNFL2Utc25hcC1zY29wZS5tZCkgfCAgfCBlbnVtOiBBTExfTEFZRVJTLCBDVVJSRU5UX0xBWUVSIHwg5Y+W5YC86IyD5Zu077yaQUxMX0xBWUVSU++8iOaJgOacieWxgu+8muS7u+aEj+WPr+ingeWxguS4iueahOWvueixoemDveWPr+S9nOS4uuWQuOmZhOebruagh++8ieOAgUNVUlJFTlRfTEFZRVLvvIjku4XlvZPliY3mv4DmtLvlsYLvvJrlj6rlkLjpmYTlvZPliY3mv4DmtLvlsYLkuIrnmoTlr7nosaHvvIkgfAp8IHJvdXRpbmdNb2RlIHwgW0VSb3V0aW5nTW9kZV0oLi4vUkVGRVJFTkNFL2Utcm91dGluZy1tb2RlLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpOT05F77yI5peg77yJ44CBUFVTSO+8iOaOqOaMpO+8ieOAgVNVUlJPVU5E77yI546v57uV77yJ44CBT0JTVFJVQ1TvvIjpmLvmjKHvvInjgIFTVVJST1VORCZQVVNI77yI546v57uV5bm25o6o5oyk77yJIHwKfCByb3V0aW5nQ29ybmVyIHwgW0VSb3V0aW5nQ29ubmVyXSguLi9SRUZFUkVOQ0UvZS1yb3V0aW5nLWNvbm5lci5tZCkgfCDinJMgfCAtIHwg5Y+W5YC86IyD5Zu077yaTDQ177yI57q/5p2hIDQ1IOW6pu+8ieOAgUw5MO+8iOe6v+adoSA5MCDluqbvvInjgIFM77yI57q/5p2h6Ieq55Sx6KeS5bqm77yJ44CBUjQ177yI5ZyG5bynIDQ1IOW6pu+8ieOAgVI5MO+8iOWchuW8pyA5MCDluqbvvInjgIFS77yI5ZyG5byn6Ieq55Sx6KeS5bqm77yJIHwKfCByZW1vdmVMb29wIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOW4g+e6v+aYr+WQpuiHquWKqOenu+mZpOWbnui3ryB8Cnwgcm90YXRpbmdPYmplY3QgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm5Y2V5a+56LGh5peL6L2sIHwKfCB0cmFja0ZvbGxvdyB8IGBib29sZWFuIFx8IG51bGxgIHwg4pyTIHwgLSB8IOWvvOe6v+aYr+WQpui3n+maj+Wwgeijheenu+WKqOOAgiDimqDvuI8gKirnnJ/lrp7mlbDmja7ph4wgYG51bGxgIOaYr+W4uOaAgSoq77yI5bel56iL5paH5Lu26YeMIGAidHJhY2tGb2xsb3ciOm51bGxgIOWHuueOsOaVsOWNgeasoe+8jCBgZmFsc2VgIOWPquacieS4quS9jeaVsO+8ie+8jGBudWxsYCDooajnpLrmnKrorr7nva7jgIHmjInpu5jorqTlpITnkIbvvIzmiYDku6XnsbvlnovmlL7lrr3kuLrlj6/nqbrjgIIgfAp8IHN0cmV0Y2hUcmFja01pbkNvcm5lciB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOaLieS8uOWvvOe6v+acgOWwj+aLkOinkuavlOeOh++8iOavlOe6v+Wuve+8iSB8CnwgcHJlZmVyZW5jZUNvbmZpZyB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOWxguWghuWPoOWBj+Wlveadpea6kCB8CnwgcmVhbFRpbWVVcGRhdGVVbnVzZWRMYXllcnMgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6Ieq5Yqo56e76Zmk5pyq5L2/55So54SK55uYIHwKfCB1bnVzZWRQYWRSYW5nZSB8IFtFVW51c2VkUGFkUmFuZ2VdKC4uL1JFRkVSRU5DRS9lLXVudXNlZC1wYWQtcmFuZ2UubWQpIHwg4pyTIHwgLSB8IOWPluWAvOiMg+WbtO+8mkFMTO+8iOaJgOacie+8ieOAgVBBRO+8iOS7heeEiuebmO+8ieOAgVZJQe+8iOS7hei/h+WtlO+8iSB8CnwgcHVzaFZpYSB8IFtFUHVzaFZpYU9wdGltaXphdGlvbl0oLi4vUkVGRVJFTkNFL2UtcHVzaC12aWEtb3B0aW1pemF0aW9uLm1kKSB8ICB8IC0gfCDlj5blgLzojIPlm7TvvJpPUFRJTUlaQV9PUEVO77yI5byA5ZCv77yJ44CBT1BUSU1JWkFfTk9ORe+8iOWFs+mXre+8iSB8CnwgcGF0aE9wdGltaXphdGlvbjRCZVB1c2hlZCB8IFtFUGF0aE9wdGltaXphdGlvbl0oLi4vUkVGRVJFTkNFL2UtcGF0aC1vcHRpbWl6YXRpb24ubWQpIHwg4pyTIHwgLSB8IOWPluWAvOiMg+WbtO+8mk5PTkXvvIjml6DvvInjgIFTSU5HTEXvvIjljZXmrrXvvInjgIFBTEzvvIjmlbTmrrXvvIkgfAp8IGN1cnJlbnRQYXRoT3B0aW1pemF0aW9uNEJlUHVzaGVkIHwgW0VDdXJyZW50UGF0aE9wdGltaXphdGlvbl0oLi4vUkVGRVJFTkNFL2UtY3VycmVudC1wYXRoLW9wdGltaXphdGlvbi5tZCkgfCAgfCAtIHwg5Y+W5YC86IyD5Zu077yaT1BUSU1JWkFfU1RST05H77yI5by65LyY5YyW77yJ44CBT1BUSU1JWkFfV0VBS++8iOW8seS8mOWMlu+8ieOAgU9QVElNSVpBX05PTkXvvIjkuI3kvJjljJbvvIkgfAp8IHJlbW92ZUNpcmN1aXRzQ29udGFpbmluZ1ZpYXMgfCBgYm9vbGVhbmAgfCAgfCAtIHwg56e76Zmk5pyJ6L+H5a2U55qE5Zue6LevIHwKfCByZW1vdmVBbnRlbm5hIHwgYGJvb2xlYW5gIHwgIHwgLSB8IOenu+mZpOWkqee6vyB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1wcmVmZXJlbmNlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3RhcnRUcmFja1dpZHRoRm9sbG93TGFzdGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsYXN0VHJhY2tXaWR0aGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzdGFydFZpYVNpemVGb2xsb3dMYXN0YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxhc3RWaWFJbm5lckRpYW1ldGVyYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxhc3RWaWFEaWFtZXRlcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzbmFwYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvdXRpbmdNb2RlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvdXRpbmdDb3JuZXJgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcmVtb3ZlTG9vcGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGByb3RhdGluZ09iamVjdGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB0cmFja0ZvbGxvd2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzdHJldGNoVHJhY2tNaW5Db3JuZXJgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcHJlZmVyZW5jZUNvbmZpZ2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGByZWFsVGltZVVwZGF0ZVVudXNlZExheWVyc2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB1bnVzZWRQYWRSYW5nZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwYXRoT3B0aW1pemF0aW9uNEJlUHVzaGVkYDog5b+F6ZyA5a2X5q61IHwKfCBlbnVtIHwgRVJST1IgfCBgc25hcFNjb3BlYDog5YWB6K645YC8OiBBTExfTEFZRVJTLCBDVVJSRU5UX0xBWUVSIHwKfCBlbnVtIHwgRVJST1IgfCBgcm91dGluZ01vZGVgOiDlhYHorrjlgLw6IE5PTkUsIFBVU0gsIFNVUlJPVU5ELCBPQlNUUlVDVCwgU1VSUk9VTkQmUFVTSCB8CnwgZW51bSB8IEVSUk9SIHwgYHJvdXRpbmdDb3JuZXJgOiDlhYHorrjlgLw6IEw0NSwgTDkwLCBMLCBSNDUsIFI5MCwgUiB8CnwgZW51bSB8IEVSUk9SIHwgYHVudXNlZFBhZFJhbmdlYDog5YWB6K645YC8OiBBTEwsIFBBRCwgVklBIHwKfCBlbnVtIHwgRVJST1IgfCBgcHVzaFZpYWA6IOWFgeiuuOWAvDogT1BUSU1JWkFfT1BFTiwgT1BUSU1JWkFfTk9ORSB8CnwgZW51bSB8IEVSUk9SIHwgYHBhdGhPcHRpbWl6YXRpb240QmVQdXNoZWRgOiDlhYHorrjlgLw6IE5PTkUsIFNJTkdMRSwgQUxMIHwKfCBlbnVtIHwgRVJST1IgfCBgY3VycmVudFBhdGhPcHRpbWl6YXRpb240QmVQdXNoZWRgOiDlhYHorrjlgLw6IE9QVElNSVpBX1NUUk9ORywgT1BUSU1JWkFfV0VBSywgT1BUSU1JWkFfTk9ORSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1wcmVmZXJlbmNlLm1kKQoK
+# TPreference
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+偏好
+
+一份文档里**只有一条**（`type:"PREFERENCE"`）：把用户上一次操作时的**取值与习惯**记住，
+供下次操作直接沿用 —— 上次用的布线宽度与过孔孔径、布线模式与拐角模式、推挤与路径优化、
+自动吸附、导线是否跟随封装移动、未使用焊盘的处理等。
+
+⚠️ 它记的是**操作时的默认取值**，**不是设计约束** —— 真正的约束（间距、线宽范围等）
+在设计规则那一套里，别把本类型当规则数据解析。
+
+id 是**固定单例名** `"PREFERENCE"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| startTrackWidthFollowLast | `boolean` | ✓ | - | 起始布线是否跟随上次设置 |
+| lastTrackWidth | `number` | ✓ | - | 上次布线宽度（mil） |
+| startViaSizeFollowLast | `boolean` | ✓ | - | 起始打孔尺寸是否跟随上次设置 |
+| lastViaInnerDiameter | `number` | ✓ | - | 上次打孔内径（mil） |
+| lastViaDiameter | `number` | ✓ | - | 上次打孔外径（mil） |
+| snap | `boolean` | ✓ | - | 是否自动吸附 |
+| snapScope | [ESnapScope](../REFERENCE/e-snap-scope.md) |  | enum: ALL_LAYERS, CURRENT_LAYER | 取值范围：ALL_LAYERS（所有层：任意可见层上的对象都可作为吸附目标）、CURRENT_LAYER（仅当前激活层：只吸附当前激活层上的对象） |
+| routingMode | [ERoutingMode](../REFERENCE/e-routing-mode.md) | ✓ | - | 取值范围：NONE（无）、PUSH（推挤）、SURROUND（环绕）、OBSTRUCT（阻挡）、SURROUND&PUSH（环绕并推挤） |
+| routingCorner | [ERoutingConner](../REFERENCE/e-routing-conner.md) | ✓ | - | 取值范围：L45（线条 45 度）、L90（线条 90 度）、L（线条自由角度）、R45（圆弧 45 度）、R90（圆弧 90 度）、R（圆弧自由角度） |
+| removeLoop | `boolean` | ✓ | - | 布线是否自动移除回路 |
+| rotatingObject | `boolean` | ✓ | - | 是否单对象旋转 |
+| trackFollow | `boolean \| null` | ✓ | - | 导线是否跟随封装移动。 ⚠️ **真实数据里 `null` 是常态**（工程文件里 `"trackFollow":null` 出现数十次， `false` 只有个位数），`null` 表示未设置、按默认处理，所以类型放宽为可空。 |
+| stretchTrackMinCorner | `number` | ✓ | - | 拉伸导线最小拐角比率（比线宽） |
+| preferenceConfig | `string` | ✓ | - | 层堆叠偏好来源 |
+| realTimeUpdateUnusedLayers | `boolean` | ✓ | - | 是否自动移除未使用焊盘 |
+| unusedPadRange | [EUnusedPadRange](../REFERENCE/e-unused-pad-range.md) | ✓ | - | 取值范围：ALL（所有）、PAD（仅焊盘）、VIA（仅过孔） |
+| pushVia | [EPushViaOptimization](../REFERENCE/e-push-via-optimization.md) |  | - | 取值范围：OPTIMIZA_OPEN（开启）、OPTIMIZA_NONE（关闭） |
+| pathOptimization4BePushed | [EPathOptimization](../REFERENCE/e-path-optimization.md) | ✓ | - | 取值范围：NONE（无）、SINGLE（单段）、ALL（整段） |
+| currentPathOptimization4BePushed | [ECurrentPathOptimization](../REFERENCE/e-current-path-optimization.md) |  | - | 取值范围：OPTIMIZA_STRONG（强优化）、OPTIMIZA_WEAK（弱优化）、OPTIMIZA_NONE（不优化） |
+| removeCircuitsContainingVias | `boolean` |  | - | 移除有过孔的回路 |
+| removeAntenna | `boolean` |  | - | 移除天线 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-preference.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `startTrackWidthFollowLast`: 必需字段 |
+| required | ERROR | `lastTrackWidth`: 必需字段 |
+| required | ERROR | `startViaSizeFollowLast`: 必需字段 |
+| required | ERROR | `lastViaInnerDiameter`: 必需字段 |
+| required | ERROR | `lastViaDiameter`: 必需字段 |
+| required | ERROR | `snap`: 必需字段 |
+| required | ERROR | `routingMode`: 必需字段 |
+| required | ERROR | `routingCorner`: 必需字段 |
+| required | ERROR | `removeLoop`: 必需字段 |
+| required | ERROR | `rotatingObject`: 必需字段 |
+| required | ERROR | `trackFollow`: 必需字段 |
+| required | ERROR | `stretchTrackMinCorner`: 必需字段 |
+| required | ERROR | `preferenceConfig`: 必需字段 |
+| required | ERROR | `realTimeUpdateUnusedLayers`: 必需字段 |
+| required | ERROR | `unusedPadRange`: 必需字段 |
+| required | ERROR | `pathOptimization4BePushed`: 必需字段 |
+| enum | ERROR | `snapScope`: 允许值: ALL_LAYERS, CURRENT_LAYER |
+| enum | ERROR | `routingMode`: 允许值: NONE, PUSH, SURROUND, OBSTRUCT, SURROUND&PUSH |
+| enum | ERROR | `routingCorner`: 允许值: L45, L90, L, R45, R90, R |
+| enum | ERROR | `unusedPadRange`: 允许值: ALL, PAD, VIA |
+| enum | ERROR | `pushVia`: 允许值: OPTIMIZA_OPEN, OPTIMIZA_NONE |
+| enum | ERROR | `pathOptimization4BePushed`: 允许值: NONE, SINGLE, ALL |
+| enum | ERROR | `currentPathOptimization4BePushed`: 允许值: OPTIMIZA_STRONG, OPTIMIZA_WEAK, OPTIMIZA_NONE |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-preference.md)
+

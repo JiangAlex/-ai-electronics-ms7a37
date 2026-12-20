@@ -1,1 +1,293 @@
-IyBJTElCXF9TeW1ib2xQaW5HZW9tZXRyeSBpbnRlcmZhY2UKCuespuWPt+W8leiEmuWHoOS9lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX1N5bWJvbFBpbkdlb21ldHJ5CmBgYAoKIyMgUmVtYXJrcwoK5Z2Q5qCH5Li656ym5Y+36Ieq6Lqr5Z2Q5qCH57O777yM5Y2V5L2N5Li6IDEwIG1pbO+8jOWOn+eCueS9jeS6juespuWPt+mUmueCuQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXJlY3Rpb25dKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfUHJpbWl0aXZlUGluVHlwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVQaW5UeXBlLm1kKQoKPC90ZD48dGQ+CgrlvJXohJrnlLXmsJTmlrnlkJEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsZW5ndGhdKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5byV6ISa6ZW/5bqm77yI5LuO5pys5L2T6L6557yY5Yiw6L+e5o6l54K577yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluSWRdKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5byV6ISaIElE77yI56ym5Y+35YaF5ZSv5LiA77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluTmFtZV0oLi9JTElCX1N5bWJvbFBpbkdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvJXohJrlkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5OdW1iZXJdKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5byV6ISa5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb25dKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5byV6ISa5pyd5ZCR6KeS5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2lkZV0oLi9JTElCX1N5bWJvbFBpbkdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9TeW1ib2xQaW5TaWRlXSguLi9lbnVtcy9FTElCX1N5bWJvbFBpblNpZGUubWQpCgo8L3RkPjx0ZD4KCuW8leiEmuaJgOWcqOi+uQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSUxJQl9TeW1ib2xQaW5HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK6L+e5o6l54K5IFgg5Z2Q5qCH77yI5a+857q/5o6l5YWl5L2N572u77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JTElCX1N5bWJvbFBpbkdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov57mjqXngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGlyZWN0aW9uCgojIElMSUJcX1N5bWJvbFBpbkdlb21ldHJ5LmRpcmVjdGlvbiBwcm9wZXJ0eQoK5byV6ISa55S15rCU5pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlyZWN0aW9uOiBFU0NIX1ByaW1pdGl2ZVBpblR5cGU7CmBgYAoKIyMgUmVtYXJrcwoK5LiO5byV6ISa5Zu+5YWD5L2/55So5ZCM5LiA5aWX5p6a5Li+IFtFU0NIXF9QcmltaXRpdmVQaW5UeXBlXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZVBpblR5cGUubWQpPCEtLSAtLT7vvIzkuKTogIXlj5blgLzlrozlhajkuIDoh7QKCiMjIyBsZW5ndGgKCiMgSUxJQlxfU3ltYm9sUGluR2VvbWV0cnkubGVuZ3RoIHByb3BlcnR5CgrlvJXohJrplb/luqbvvIjku47mnKzkvZPovrnnvJjliLDov57mjqXngrnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZW5ndGg6IG51bWJlcjsKYGBgCgojIyMgcGluaWQKCiMgSUxJQlxfU3ltYm9sUGluR2VvbWV0cnkucGluSWQgcHJvcGVydHkKCuW8leiEmiBJRO+8iOespuWPt+WGheWUr+S4gO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbklkOiBzdHJpbmc7CmBgYAoKIyMjIHBpbm5hbWUKCiMgSUxJQlxfU3ltYm9sUGluR2VvbWV0cnkucGluTmFtZSBwcm9wZXJ0eQoK5byV6ISa5ZCNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwaW5udW1iZXIKCiMgSUxJQlxfU3ltYm9sUGluR2VvbWV0cnkucGluTnVtYmVyIHByb3BlcnR5CgrlvJXohJrlj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5OdW1iZXI6IHN0cmluZzsKYGBgCgojIyMgcm90YXRpb24KCiMgSUxJQlxfU3ltYm9sUGluR2VvbWV0cnkucm90YXRpb24gcHJvcGVydHkKCuW8leiEmuacneWQkeinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMgUmVtYXJrcwoK5Y+W5YC85Li6IGAwYCAvIGA5MGAgLyBgMTgwYCAvIGAyNzBgPCEtLSAtLT7vvIzkuI7lvJXohJrlm77lhYPnmoQgYHJvdGF0aW9uYCDlrZfmrrXlkKvkuYnkuIDoh7TvvJsg6ZyA6KaB6K+t5LmJ5YyW55qE5pa55L2N5Yik5pat5pe25pS555SoIFtzaWRlXSguL0lMSUJfU3ltYm9sUGluR2VvbWV0cnkubWQpCgojIyMgc2lkZQoKIyBJTElCXF9TeW1ib2xQaW5HZW9tZXRyeS5zaWRlIHByb3BlcnR5CgrlvJXohJrmiYDlnKjovrkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaWRlOiBFTElCX1N5bWJvbFBpblNpZGU7CmBgYAoKIyMgUmVtYXJrcwoK55SxIFtyb3RhdGlvbl0oLi9JTElCX1N5bWJvbFBpbkdlb21ldHJ5Lm1kKSDlvZLlubblvpfliLDvvIzlj6/mja7mraTlhrPlrprlvJXlh7rnur/mlrnlkJHvvIzml6DpnIDoh6rooYzmr5TovoPlvJXohJrlnZDmoIfkuI7ljIXlm7Tnm5IKCiMjIyB4CgojIElMSUJcX1N5bWJvbFBpbkdlb21ldHJ5LnggcHJvcGVydHkKCui/nuaOpeeCuSBYIOWdkOagh++8iOWvvOe6v+aOpeWFpeS9jee9ru+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJTElCXF9TeW1ib2xQaW5HZW9tZXRyeS55IHByb3BlcnR5Cgrov57mjqXngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# ILIB\_SymbolPinGeometry interface
+
+符号引脚几何
+
+## Signature
+
+```typescript
+interface ILIB_SymbolPinGeometry
+```
+
+## Remarks
+
+坐标为符号自身坐标系，单位为 10 mil，原点位于符号锚点
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[direction](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitivePinType](../enums/ESCH_PrimitivePinType.md)
+
+</td><td>
+
+引脚电气方向
+
+</td></tr>
+<tr><td>
+
+[length](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引脚长度（从本体边缘到连接点）
+
+</td></tr>
+<tr><td>
+
+[pinId](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID（符号内唯一）
+
+</td></tr>
+<tr><td>
+
+[pinName](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚名
+
+</td></tr>
+<tr><td>
+
+[pinNumber](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚号
+
+</td></tr>
+<tr><td>
+
+[rotation](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引脚朝向角度
+
+</td></tr>
+<tr><td>
+
+[side](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolPinSide](../enums/ELIB_SymbolPinSide.md)
+
+</td><td>
+
+引脚所在边
+
+</td></tr>
+<tr><td>
+
+[x](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连接点 X 坐标（导线接入位置）
+
+</td></tr>
+<tr><td>
+
+[y](./ILIB_SymbolPinGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连接点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### direction
+
+# ILIB\_SymbolPinGeometry.direction property
+
+引脚电气方向
+
+## Signature
+
+```typescript
+direction: ESCH_PrimitivePinType;
+```
+
+## Remarks
+
+与引脚图元使用同一套枚举 [ESCH\_PrimitivePinType](../enums/ESCH_PrimitivePinType.md)<!-- -->，两者取值完全一致
+
+### length
+
+# ILIB\_SymbolPinGeometry.length property
+
+引脚长度（从本体边缘到连接点）
+
+## Signature
+
+```typescript
+length: number;
+```
+
+### pinid
+
+# ILIB\_SymbolPinGeometry.pinId property
+
+引脚 ID（符号内唯一）
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+### pinname
+
+# ILIB\_SymbolPinGeometry.pinName property
+
+引脚名
+
+## Signature
+
+```typescript
+pinName: string;
+```
+
+### pinnumber
+
+# ILIB\_SymbolPinGeometry.pinNumber property
+
+引脚号
+
+## Signature
+
+```typescript
+pinNumber: string;
+```
+
+### rotation
+
+# ILIB\_SymbolPinGeometry.rotation property
+
+引脚朝向角度
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+## Remarks
+
+取值为 `0` / `90` / `180` / `270`<!-- -->，与引脚图元的 `rotation` 字段含义一致； 需要语义化的方位判断时改用 [side](./ILIB_SymbolPinGeometry.md)
+
+### side
+
+# ILIB\_SymbolPinGeometry.side property
+
+引脚所在边
+
+## Signature
+
+```typescript
+side: ELIB_SymbolPinSide;
+```
+
+## Remarks
+
+由 [rotation](./ILIB_SymbolPinGeometry.md) 归并得到，可据此决定引出线方向，无需自行比较引脚坐标与包围盒
+
+### x
+
+# ILIB\_SymbolPinGeometry.x property
+
+连接点 X 坐标（导线接入位置）
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ILIB\_SymbolPinGeometry.y property
+
+连接点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

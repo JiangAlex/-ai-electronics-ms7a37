@@ -1,1 +1,447 @@
-IyBTWVNcX1RpbWVyIGNsYXNzCgpTeXN0ZW0gLyB0aW1lciBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNZU19UaW1lcgpgYGAKCiMjIFJlbWFya3MKClNldCBUaW1lcgoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NsZWFySW50ZXJ2YWxUaW1lcihpZCldKC4vU1lTX1RpbWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNsZWFyIHRoZSBzcGVjaWZpZWQgaW50ZXJ2YWwgdGltZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGVhclRpbWVvdXRUaW1lcihpZCldKC4vU1lTX1RpbWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNsZWFyIHRoZSBzcGVjaWZpZWQgdGltZW91dCB0aW1lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldEludGVydmFsVGltZXIoaWQsIHRpbWVvdXQsIGNhbGxGbiwgYXJncyldKC4vU1lTX1RpbWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClNldCBhbiBpbnRlcnZhbCB0aW1lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFRpbWVvdXRUaW1lcihpZCwgdGltZW91dCwgY2FsbEZuLCBhcmdzKV0oLi9TWVNfVGltZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2V0IGEgdGltZW91dCB0aW1lcgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgY2xlYXJpbnRlcnZhbHRpbWVyCgojIFNZU1xfVGltZXIuY2xlYXJJbnRlcnZhbFRpbWVyKCkgbWV0aG9kCgpDbGVhciB0aGUgc3BlY2lmaWVkIGludGVydmFsIHRpbWVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY2xlYXJJbnRlcnZhbFRpbWVyKGlkOiBzdHJpbmcpOiBib29sZWFuOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGltZXIgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKYm9vbGVhbgoKV2hldGhlciB0aGUgdGltZXIgd2FzIGNsZWFyZWQgc3VjY2Vzc2Z1bGx5CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaMguS4gOS4quavjyAyMDBtcyDop6blj5HnmoTlvqrnjq/lrprml7blmagKbGV0IHRpY2tDb3VudCA9IDA7CmNvbnN0IGNyZWF0ZWQgPSBlZGEuc3lzX1RpbWVyLnNldEludGVydmFsVGltZXIoJ+WYieeri+WIm+ekuuS+i1/lgZzooagnLCAyMDAsICgpID0+IHsgdGlja0NvdW50Kys7IH0pOwoKLy8gMi4g6K6p5a6D6L+Q6KGM57qmIDEuNSDnp5IKYXdhaXQgbmV3IFByb21pc2UocmVzb2x2ZSA9PiBzZXRUaW1lb3V0KHJlc29sdmUsIDE1MDApKTsKY29uc3QgdGlja3NBdENsZWFyID0gdGlja0NvdW50OwoKLy8gMy4g5riF6Zmk5a6a5pe25Zmo77yM5Zue6LCD5LiN5YaN6Kem5Y+RCmNvbnN0IGNsZWFyZWQgPSBlZGEuc3lzX1RpbWVyLmNsZWFySW50ZXJ2YWxUaW1lcign5ZiJ56uL5Yib56S65L6LX+WBnOihqCcpOwphd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgNjAwKSk7CgovLyA0LiDmuIXpmaTkuI3lrZjlnKjnmoQgSUQg6L+U5ZueIGZhbHNl77yI6K+l5a6a5pe25Zmo5bey5Zyo5LiK5LiA5q2l6KKr5riF6Zmk77yJCmNvbnN0IGFnYWluID0gZWRhLnN5c19UaW1lci5jbGVhckludGVydmFsVGltZXIoJ+WYieeri+WIm+ekuuS+i1/lgZzooagnKTsKCmNvbnNvbGUubG9nKCflrprml7blmajorr7nva7nu5PmnpzvvJonLCBjcmVhdGVkKTsKY29uc29sZS5sb2coJ+a4hemZpOe7k+aenO+8micsIGNsZWFyZWQpOwpjb25zb2xlLmxvZygn5riF6Zmk5YmN6Kem5Y+R5qyh5pWw77yaJywgdGlja3NBdENsZWFyLCAn77yM5riF6Zmk5ZCO5paw5aKe77yaJywgdGlja0NvdW50IC0gdGlja3NBdENsZWFyKTsKY29uc29sZS5sb2coJ+WGjeasoea4hemZpOWQjOS4gCBJRO+8micsIGFnYWluKTsKYGBgCgojIyMgY2xlYXJ0aW1lb3V0dGltZXIKCiMgU1lTXF9UaW1lci5jbGVhclRpbWVvdXRUaW1lcigpIG1ldGhvZAoKQ2xlYXIgdGhlIHNwZWNpZmllZCB0aW1lb3V0IHRpbWVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY2xlYXJUaW1lb3V0VGltZXIoaWQ6IHN0cmluZyk6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUaW1lciBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIHRoZSB0aW1lciB3YXMgY2xlYXJlZCBzdWNjZXNzZnVsbHkKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5oyC5LiA5LiqIDIg56eS5ZCO5omN6Kem5Y+R55qE5a6a5pe25ZmoCmxldCBmaXJlZCA9IGZhbHNlOwplZGEuc3lzX1RpbWVyLnNldFRpbWVvdXRUaW1lcign5ZiJ56uL5Yib56S65L6LX+WPlua2iOWNleasoScsIDIwMDAsICgpID0+IHsgZmlyZWQgPSB0cnVlOyB9KTsKCi8vIDIuIOWcqOinpuWPkeWJjea4hemZpOWugwpjb25zdCBjbGVhcmVkID0gZWRhLnN5c19UaW1lci5jbGVhclRpbWVvdXRUaW1lcign5ZiJ56uL5Yib56S65L6LX+WPlua2iOWNleasoScpOwoKLy8gMy4g5a+55bey5riF6Zmk55qEIElEIOWGjea4hemZpOS4gOasoe+8jOi/lOWbniBmYWxzZe+8iOWumuaXtuWZqOW3suS4jeWtmOWcqO+8iQpjb25zdCBhZ2FpbiA9IGVkYS5zeXNfVGltZXIuY2xlYXJUaW1lb3V0VGltZXIoJ+WYieeri+WIm+ekuuS+i1/lj5bmtojljZXmrKEnKTsKCi8vIDQuIOetiei/h+WOn+WumuinpuWPkeaXtumXtO+8jOehruiupOWbnuiwg+ayoeacieiiq+inpuWPkQphd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMTAwMCkpOwoKY29uc29sZS5sb2coJ+a4hemZpOe7k+aenO+8micsIGNsZWFyZWQpOwpjb25zb2xlLmxvZygn5YaN5qyh5riF6Zmk5ZCM5LiAIElE77yaJywgYWdhaW4pOwpjb25zb2xlLmxvZygn5Zue6LCD5piv5ZCm5LuN6KKr6Kem5Y+R77yaJywgZmlyZWQpOwpgYGAKCiMjIyBzZXRpbnRlcnZhbHRpbWVyCgojIFNZU1xfVGltZXIuc2V0SW50ZXJ2YWxUaW1lcigpIG1ldGhvZAoKU2V0IGFuIGludGVydmFsIHRpbWVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0SW50ZXJ2YWxUaW1lcigKCWlkOiBzdHJpbmcsCgl0aW1lb3V0OiBudW1iZXIsCgljYWxsRm46ICguLi5hcmdzOiBhbnkpID0+IHZvaWQsCgkuLi5hcmdzOiBhbnkKKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClRpbWVyIElELCB1c2VkIHRvIGxvY2F0ZSBhbmQgZGVsZXRlIHRoZSB0aW1lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGltZW91dAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKVGltZXIgZHVyYXRpb24sIHVuaXQgbXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgooLi4uYXJnczogYW55KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCkZ1bmN0aW9uIGNhbGxlZCBieSB0aGUgdGltZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFyZ3MKCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCkFyZ3VtZW50cyBwYXNzZWQgdG8gdGhlIHRpbWVyIGNhbGxiYWNrIGZ1bmN0aW9uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgdGhlIHRpbWVyIHdhcyBzZXQgc3VjY2Vzc2Z1bGx5CgojIyBSZW1hcmtzCgpJZiBhIHRpbWVyIHdpdGggYSBkdXBsaWNhdGUgSUQgaXMgZW5jb3VudGVyZWQsIHRoZSBwcmV2aW91c2x5IHNldCB0aW1lciB3aWxsIGJlIGNsZWFyZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6K6+572u5q+PIDIwMG1zIOinpuWPkeS4gOasoeeahOW+queOr+WumuaXtuWZqO+8jOe7n+iuoeinpuWPkeasoeaVsApsZXQgdGlja0NvdW50ID0gMDsKY29uc3QgY3JlYXRlZCA9IGVkYS5zeXNfVGltZXIuc2V0SW50ZXJ2YWxUaW1lcign5ZiJ56uL5Yib56S65L6LX+W+queOrycsIDIwMCwgKCkgPT4geyB0aWNrQ291bnQrKzsgfSk7CgovLyAyLiDorqnlroPov5DooYznuqYgMS41IOenkgphd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMTUwMCkpOwpjb25zdCB0aWNrc0F0Q2xlYXIgPSB0aWNrQ291bnQ7CgovLyAzLiDnlKjlrozmuIXpmaTvvIzlrprml7blmajlgZzmraLvvIjlh4Dpm7bmlLblsL7vvIzlj6/ph43lpI3ov5DooYzvvIkKY29uc3QgY2xlYXJlZCA9IGVkYS5zeXNfVGltZXIuY2xlYXJJbnRlcnZhbFRpbWVyKCflmInnq4vliJvnpLrkvotf5b6q546vJyk7CgovLyA0LiDlho3nrYnkuIDkvJrvvIznoa7orqTmuIXpmaTlkI7msqHmnInnu6fnu63op6blj5EKYXdhaXQgbmV3IFByb21pc2UocmVzb2x2ZSA9PiBzZXRUaW1lb3V0KHJlc29sdmUsIDYwMCkpOwoKY29uc29sZS5sb2coJ+iuvue9rue7k+aenO+8micsIGNyZWF0ZWQpOwpjb25zb2xlLmxvZygn5riF6Zmk57uT5p6c77yaJywgY2xlYXJlZCk7CmNvbnNvbGUubG9nKCfov5DooYzmnJ/pl7Top6blj5HmrKHmlbDvvJonLCB0aWNrc0F0Q2xlYXIsICfvvIzmuIXpmaTlkI7mlrDlop7vvJonLCB0aWNrQ291bnQgLSB0aWNrc0F0Q2xlYXIpOwpgYGAKCiMjIyBzZXR0aW1lb3V0dGltZXIKCiMgU1lTXF9UaW1lci5zZXRUaW1lb3V0VGltZXIoKSBtZXRob2QKClNldCBhIHRpbWVvdXQgdGltZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRUaW1lb3V0VGltZXIoCglpZDogc3RyaW5nLAoJdGltZW91dDogbnVtYmVyLAoJY2FsbEZuOiAoLi4uYXJnczogYW55KSA9PiB2b2lkLAoJLi4uYXJnczogYW55Cik6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUaW1lciBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGltZW91dAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKVGltZXIgZHVyYXRpb24sIHVuaXQgbXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgooLi4uYXJnczogYW55KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCkZ1bmN0aW9uIGNhbGxlZCBieSB0aGUgdGltZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFyZ3MKCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCkFyZ3VtZW50cyBwYXNzZWQgdG8gdGhlIHRpbWVyIGNhbGxiYWNrIGZ1bmN0aW9uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgdGhlIHRpbWVyIHdhcyBzZXQgc3VjY2Vzc2Z1bGx5CgojIyBSZW1hcmtzCgpJZiBhIHRpbWVyIHdpdGggYSBkdXBsaWNhdGUgSUQgaXMgZW5jb3VudGVyZWQsIHRoZSBwcmV2aW91c2x5IHNldCB0aW1lciB3aWxsIGJlIGNsZWFyZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6K6+572uIDIwMG1zIOWQjuinpuWPkeS4gOasoeeahOWumuaXtuWZqO+8jOW5tue7meWbnuiwg+S8oOWPggpsZXQgcmVjZWl2ZWQgPSBudWxsOwpjb25zdCBjcmVhdGVkID0gZWRhLnN5c19UaW1lci5zZXRUaW1lb3V0VGltZXIoJ+WYieeri+WIm+ekuuS+i1/ljZXmrKEnLCAyMDAsIChtc2cpID0+IHsgcmVjZWl2ZWQgPSBtc2c7IH0sICflu7bml7bku7vliqHlrozmiJAnKTsKCi8vIDIuIOetieW+heWumuaXtuWZqOWIsOacn++8iOWNleasoeWumuaXtuWZqOinpuWPkeWQjuiHquWKqOe7k+adn++8jOaXoOmcgOaJi+WKqOa4heeQhu+8iQphd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMTUwMCkpOwoKY29uc29sZS5sb2coJ+iuvue9rue7k+aenO+8micsIGNyZWF0ZWQpOwpjb25zb2xlLmxvZygn5Zue6LCD5pS25Yiw55qE5Y+C5pWw77yaJywgcmVjZWl2ZWQpOwpgYGAK
+# SYS\_Timer class
+
+System / timer class
+
+## Signature
+
+```typescript
+class SYS_Timer
+```
+
+## Remarks
+
+Set Timer
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[clearIntervalTimer(id)](./SYS_Timer.md)
+
+</td><td>
+
+</td><td>
+
+Clear the specified interval timer
+
+</td></tr>
+<tr><td>
+
+[clearTimeoutTimer(id)](./SYS_Timer.md)
+
+</td><td>
+
+</td><td>
+
+Clear the specified timeout timer
+
+</td></tr>
+<tr><td>
+
+[setIntervalTimer(id, timeout, callFn, args)](./SYS_Timer.md)
+
+</td><td>
+
+</td><td>
+
+Set an interval timer
+
+</td></tr>
+<tr><td>
+
+[setTimeoutTimer(id, timeout, callFn, args)](./SYS_Timer.md)
+
+</td><td>
+
+</td><td>
+
+Set a timeout timer
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### clearintervaltimer
+
+# SYS\_Timer.clearIntervalTimer() method
+
+Clear the specified interval timer
+
+## Signature
+
+```typescript
+function clearIntervalTimer(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Timer ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the timer was cleared successfully
+
+## Example
+
+```javascript
+// 1. 挂一个每 200ms 触发的循环定时器
+let tickCount = 0;
+const created = eda.sys_Timer.setIntervalTimer('嘉立创示例_停表', 200, () => { tickCount++; });
+
+// 2. 让它运行约 1.5 秒
+await new Promise(resolve => setTimeout(resolve, 1500));
+const ticksAtClear = tickCount;
+
+// 3. 清除定时器，回调不再触发
+const cleared = eda.sys_Timer.clearIntervalTimer('嘉立创示例_停表');
+await new Promise(resolve => setTimeout(resolve, 600));
+
+// 4. 清除不存在的 ID 返回 false（该定时器已在上一步被清除）
+const again = eda.sys_Timer.clearIntervalTimer('嘉立创示例_停表');
+
+console.log('定时器设置结果：', created);
+console.log('清除结果：', cleared);
+console.log('清除前触发次数：', ticksAtClear, '，清除后新增：', tickCount - ticksAtClear);
+console.log('再次清除同一 ID：', again);
+```
+
+### cleartimeouttimer
+
+# SYS\_Timer.clearTimeoutTimer() method
+
+Clear the specified timeout timer
+
+## Signature
+
+```typescript
+function clearTimeoutTimer(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Timer ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the timer was cleared successfully
+
+## Example
+
+```javascript
+// 1. 挂一个 2 秒后才触发的定时器
+let fired = false;
+eda.sys_Timer.setTimeoutTimer('嘉立创示例_取消单次', 2000, () => { fired = true; });
+
+// 2. 在触发前清除它
+const cleared = eda.sys_Timer.clearTimeoutTimer('嘉立创示例_取消单次');
+
+// 3. 对已清除的 ID 再清除一次，返回 false（定时器已不存在）
+const again = eda.sys_Timer.clearTimeoutTimer('嘉立创示例_取消单次');
+
+// 4. 等过原定触发时间，确认回调没有被触发
+await new Promise(resolve => setTimeout(resolve, 1000));
+
+console.log('清除结果：', cleared);
+console.log('再次清除同一 ID：', again);
+console.log('回调是否仍被触发：', fired);
+```
+
+### setintervaltimer
+
+# SYS\_Timer.setIntervalTimer() method
+
+Set an interval timer
+
+## Signature
+
+```typescript
+function setIntervalTimer(
+	id: string,
+	timeout: number,
+	callFn: (...args: any) => void,
+	...args: any
+): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Timer ID, used to locate and delete the timer
+
+</td></tr>
+<tr><td>
+
+timeout
+
+</td><td>
+
+number
+
+</td><td>
+
+Timer duration, unit ms
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(...args: any) =&gt; void
+
+</td><td>
+
+Function called by the timer
+
+</td></tr>
+<tr><td>
+
+args
+
+</td><td>
+
+any
+
+</td><td>
+
+Arguments passed to the timer callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the timer was set successfully
+
+## Remarks
+
+If a timer with a duplicate ID is encountered, the previously set timer will be cleared
+
+## Example
+
+```javascript
+// 1. 设置每 200ms 触发一次的循环定时器，统计触发次数
+let tickCount = 0;
+const created = eda.sys_Timer.setIntervalTimer('嘉立创示例_循环', 200, () => { tickCount++; });
+
+// 2. 让它运行约 1.5 秒
+await new Promise(resolve => setTimeout(resolve, 1500));
+const ticksAtClear = tickCount;
+
+// 3. 用完清除，定时器停止（净零收尾，可重复运行）
+const cleared = eda.sys_Timer.clearIntervalTimer('嘉立创示例_循环');
+
+// 4. 再等一会，确认清除后没有继续触发
+await new Promise(resolve => setTimeout(resolve, 600));
+
+console.log('设置结果：', created);
+console.log('清除结果：', cleared);
+console.log('运行期间触发次数：', ticksAtClear, '，清除后新增：', tickCount - ticksAtClear);
+```
+
+### settimeouttimer
+
+# SYS\_Timer.setTimeoutTimer() method
+
+Set a timeout timer
+
+## Signature
+
+```typescript
+function setTimeoutTimer(
+	id: string,
+	timeout: number,
+	callFn: (...args: any) => void,
+	...args: any
+): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Timer ID
+
+</td></tr>
+<tr><td>
+
+timeout
+
+</td><td>
+
+number
+
+</td><td>
+
+Timer duration, unit ms
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(...args: any) =&gt; void
+
+</td><td>
+
+Function called by the timer
+
+</td></tr>
+<tr><td>
+
+args
+
+</td><td>
+
+any
+
+</td><td>
+
+Arguments passed to the timer callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the timer was set successfully
+
+## Remarks
+
+If a timer with a duplicate ID is encountered, the previously set timer will be cleared
+
+## Example
+
+```javascript
+// 1. 设置 200ms 后触发一次的定时器，并给回调传参
+let received = null;
+const created = eda.sys_Timer.setTimeoutTimer('嘉立创示例_单次', 200, (msg) => { received = msg; }, '延时任务完成');
+
+// 2. 等待定时器到期（单次定时器触发后自动结束，无需手动清理）
+await new Promise(resolve => setTimeout(resolve, 1500));
+
+console.log('设置结果：', created);
+console.log('回调收到的参数：', received);
+```

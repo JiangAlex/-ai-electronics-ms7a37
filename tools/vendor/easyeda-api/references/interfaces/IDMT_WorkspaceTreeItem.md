@@ -1,1 +1,62 @@
-IyBJRE1UXF9Xb3Jrc3BhY2VUcmVlSXRlbSBpbnRlcmZhY2UKCuW3peS9nOWMuuagkeiKgueCueWxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1dvcmtzcGFjZVRyZWVJdGVtIGV4dGVuZHMgSURNVF9Xb3Jrc3BhY2VJdGVtCmBgYAoqKkV4dGVuZHM6KiogW0lETVRcX1dvcmtzcGFjZUl0ZW1dKC4vSURNVF9Xb3Jrc3BhY2VJdGVtLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClt0ZWFtc10oLi9JRE1UX1dvcmtzcGFjZVRyZWVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJRE1UXF9UZWFtVHJlZUl0ZW1dKC4vSURNVF9UZWFtVHJlZUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuW3peS9nOWMuuS4i+eahOWboumYn+WIl+ihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB0ZWFtcwoKIyBJRE1UXF9Xb3Jrc3BhY2VUcmVlSXRlbS50ZWFtcyBwcm9wZXJ0eQoK5bel5L2c5Yy65LiL55qE5Zui6Zif5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGVhbXM6IEFycmF5PElETVRfVGVhbVRyZWVJdGVtPjsKYGBgCg==
+# IDMT\_WorkspaceTreeItem interface
+
+工作区树节点属性
+
+## Signature
+
+```typescript
+interface IDMT_WorkspaceTreeItem extends IDMT_WorkspaceItem
+```
+**Extends:** [IDMT\_WorkspaceItem](./IDMT_WorkspaceItem.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[teams](./IDMT_WorkspaceTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_TeamTreeItem](./IDMT_TeamTreeItem.md)<!-- -->&gt;
+
+</td><td>
+
+工作区下的团队列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### teams
+
+# IDMT\_WorkspaceTreeItem.teams property
+
+工作区下的团队列表
+
+## Signature
+
+```typescript
+teams: Array<IDMT_TeamTreeItem>;
+```

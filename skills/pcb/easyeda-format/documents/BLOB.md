@@ -1,1 +1,19 @@
-IyBCTE9CCgo+IOi/lOWbniBbU0tJTEwubWRdKC4uL1NLSUxMLm1kKSDlhaXlj6PmlofmoaMKCiMjIOmihuWfn+amgui/sAoKQkxPQiDmmK/lmInnq4vliJsgRURBIOagvOW8j+S4reeahOS6jOi/m+WItuaVsOaNruaWh+aho+exu+Wei++8jOebruWJjeS7heeUqOS6juWtmOWCqOWbvueJh+aVsOaNruOAgkJMT0Ig5pWw5o2u5YWo5bel56iL5YWx55So77yM5a+55bqU5Zu+6aG15Lit5Y+q6K6w5b2V5pWw5o2u55qEIFVVSUTvvIzpgb/lhY3ph43lpI3lrZjlgqjjgIJCTE9CIOaWh+S7tuWtmOWCqOWbvueJh+eahOaWh+S7tuWQjeWSjCBiYXNlNjQg57yW56CB55qE5YaF5a6577yI5aaCIGRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsLi4u77yJ44CCCiMjIOWbvuWFg+e0ouW8lQoKfCDnsbvlnosgfCDnroDov7AgfCDlm77lhYMgfCDlrprkuYkgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtUTUJsb2JdKC4uL3ByaW1pdGl2ZXMvQkxPQi9ibG9iLm1kKSB8IOS6jOi/m+WItuaVsOaNriBNRVRBIOexu+WeiyB8IEJMT0IgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL0JMT0IvYmxvYi5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# BLOB
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+BLOB 是嘉立创 EDA 格式中的二进制数据文档类型，目前仅用于存储图片数据。BLOB 数据全工程共用，对应图页中只记录数据的 UUID，避免重复存储。BLOB 文件存储图片的文件名和 base64 编码的内容（如 data:image/svg+xml;base64,...）。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMBlob](../primitives/BLOB/blob.md) | 二进制数据 META 类型 | BLOB | [详细](../primitives/BLOB/blob.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

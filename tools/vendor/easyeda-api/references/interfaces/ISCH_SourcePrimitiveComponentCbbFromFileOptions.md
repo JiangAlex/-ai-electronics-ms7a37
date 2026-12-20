@@ -1,1 +1,205 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMgaW50ZXJmYWNlCgrku47lpI3nlKjmqKHlnZfmlofku7bmlL7nva7nmoTlhazlhbHpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgojIyBSZW1hcmtzCgpgc291cmNlYCDmmK/lpI3nlKjmqKHlnZflt6XnqIvlvZLmoaPvvIhgLmVwcm9gIC8gYC5lcHJvMmA8IS0tIC0tPu+8iQoK5Yik6YeN5oyJ5qih5Z2X5bel56iLIFVVSUTvvIhgY2JiVXVpZGA8IS0tIC0tPu+8jOecgeeVpeaXtuWPluW9kuaho+WGheeahOWAvO+8ieWKoOWGheWuueWTiOW4jOi/m+ihjO+8m2BsaWJyYXJ5VXVpZGAg5LiN5Y+C5LiO5Yik6YeN77yM5Y+q6K6w5b2V5p2l5rqQ5LiO5p2l5rqQ57uR5a6a77ybIOacquS8oCBgbmFtZUNvbmZsaWN0YCDml7bmjIkgYFJFSkVDVGAg5aSE55CG77yI5ZCM5ZCN5LiU5YaF5a655LiN5ZCM5Lya6L+U5ZueIGBDQkJfTkFNRV9DT05GTElDVGA8IS0tIC0tPu+8jOS4jeaYr+i3s+i/h+WGsueqgeajgOafpe+8iQoK5pi+5byP5Lyg5YWl55qEIGBjYmJVdWlkYCDkuI7lvZLmoaPlhoXnmoTmqKHlnZflt6XnqIsgVVVJRCDkuI3kuIDoh7Tml7bvvIzmjIkgW1BBUkFNXF9DT05GTElDVF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpIOaLkue7ne+8myBgbGlicmFyeVV1aWRgIOaMh+WQkeS4jeWtmOWcqOeahOW6k+aXtuaMiSBbUEFSQU1cX0lOVkFMSURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKSDov5Tlm57igJTigJTor6XlrZfmrrXlj6rorrDlvZXmnaXmupDvvIwg5LiN5Lya6Kem5Y+R5bel56iL5bqT5a+85YWl5aSx6LSl77yMW0NCQlxfSU1QT1JUXF9GQUlMRURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKSDku4XooajnpLrmqKHlnZflr7zlhaXlvZPliY3lt6XnqIvlupPlpLHotKUKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiVXVpZD9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnaXmupDmqKHlnZflt6XnqIsgVVVJRO+8muWPguS4juWIpOmHjeS4juadpea6kOe7keWumu+8jOecgeeVpeaXtuWPluW9kuaho+WGheeahOaooeWdl+W3peeoiyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVV1aWQ/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5p2l5rqQ5bqTIFVVSUTvvJrku4XorrDlvZXmnaXmupDkuI7mnaXmupDnu5HlrprvvIjnlKjkuo7lkI7nu63lm57pk77vvInvvIzkuI3lj4LkuI7liKTph43vvIzkuZ/kuI3mlLnlj5jokL3lupPkvY3nva7vvIjmqKHlnZflp4vnu4jlr7zlhaXlvZPliY3lt6XnqIvlupPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lQ29uZmxpY3Q/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJOYW1lQ29uZmxpY3RdKC4uL2VudW1zL0VTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiTmFtZUNvbmZsaWN0Lm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZCM5ZCN5qih5Z2X5aSE55CG562W55Wl77yM57y655yBIGBSRUpFQ1RgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc291cmNlXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkZpbGUKCjwvdGQ+PHRkPgoK5aSN55So5qih5Z2X5b2S5qGj5paH5Lu277yIYC5lcHJvYCAvIGAuZXBybzJgPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmlL7nva7plJrngrkgWCDlnZDmoIfvvIjljZXkvY0gMTBtaWzvvInvvJrmqKHlnZfnrKblj7fkuLrnrKblj7fplJrngrnvvJvnlLXot6/kuLrpk7rlhaXlhoXlrrnljIXlm7Tnm5Llt6bkuIrop5LvvIhgbWluWGA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaUvue9rumUmueCuSBZIOWdkOagh++8iOWNleS9jSAxMG1pbO+8ie+8muaooeWdl+espuWPt+S4uuespuWPt+mUmueCue+8m+eUtei3r+S4uumTuuWFpeWGheWuueWMheWbtOebkuW3puS4iuinku+8iGBtYXhZYDwhLS0gLS0+77yMWSDovbTlkJHkuIrvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2JidXVpZAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMuY2JiVXVpZCBwcm9wZXJ0eQoK5p2l5rqQ5qih5Z2X5bel56iLIFVVSUTvvJrlj4LkuI7liKTph43kuI7mnaXmupDnu5HlrprvvIznnIHnlaXml7blj5blvZLmoaPlhoXnmoTmqKHlnZflt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNiYlV1aWQ/OiBzdHJpbmc7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkZyb21GaWxlT3B0aW9ucy5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoK5p2l5rqQ5bqTIFVVSUTvvJrku4XorrDlvZXmnaXmupDkuI7mnaXmupDnu5HlrprvvIjnlKjkuo7lkI7nu63lm57pk77vvInvvIzkuI3lj4LkuI7liKTph43vvIzkuZ/kuI3mlLnlj5jokL3lupPkvY3nva7vvIjmqKHlnZflp4vnu4jlr7zlhaXlvZPliY3lt6XnqIvlupPvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZD86IHN0cmluZzsKYGBgCgojIyMgbmFtZWNvbmZsaWN0CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkZyb21GaWxlT3B0aW9ucy5uYW1lQ29uZmxpY3QgcHJvcGVydHkKCuWQjOWQjeaooeWdl+WkhOeQhuetlueVpe+8jOe8uuecgSBgUkVKRUNUYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWVDb25mbGljdD86IEVTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiTmFtZUNvbmZsaWN0OwpgYGAKCiMjIyBzb3VyY2UKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLnNvdXJjZSBwcm9wZXJ0eQoK5aSN55So5qih5Z2X5b2S5qGj5paH5Lu277yIYC5lcHJvYCAvIGAuZXBybzJgPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzb3VyY2U6IEZpbGU7CmBgYAoKIyMjIHgKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLnggcHJvcGVydHkKCuaUvue9rumUmueCuSBYIOWdkOagh++8iOWNleS9jSAxMG1pbO+8ie+8muaooeWdl+espuWPt+S4uuespuWPt+mUmueCue+8m+eUtei3r+S4uumTuuWFpeWGheWuueWMheWbtOebkuW3puS4iuinku+8iGBtaW5YYDwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkZyb21GaWxlT3B0aW9ucy55IHByb3BlcnR5CgrmlL7nva7plJrngrkgWSDlnZDmoIfvvIjljZXkvY0gMTBtaWzvvInvvJrmqKHlnZfnrKblj7fkuLrnrKblj7fplJrngrnvvJvnlLXot6/kuLrpk7rlhaXlhoXlrrnljIXlm7Tnm5Llt6bkuIrop5LvvIhgbWF4WWA8IS0tIC0tPu+8jFkg6L205ZCR5LiK77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions interface
+
+从复用模块文件放置的公共选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentCbbFromFileOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+`source` 是复用模块工程归档（`.epro` / `.epro2`<!-- -->）
+
+判重按模块工程 UUID（`cbbUuid`<!-- -->，省略时取归档内的值）加内容哈希进行；`libraryUuid` 不参与判重，只记录来源与来源绑定； 未传 `nameConflict` 时按 `REJECT` 处理（同名且内容不同会返回 `CBB_NAME_CONFLICT`<!-- -->，不是跳过冲突检查）
+
+显式传入的 `cbbUuid` 与归档内的模块工程 UUID 不一致时，按 [PARAM\_CONFLICT](../enums/ESCH_SourceErrorCode.md) 拒绝； `libraryUuid` 指向不存在的库时按 [PARAM\_INVALID](../enums/ESCH_SourceErrorCode.md) 返回——该字段只记录来源， 不会触发工程库导入失败，[CBB\_IMPORT\_FAILED](../enums/ESCH_SourceErrorCode.md) 仅表示模块导入当前工程库失败
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid?](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 来源模块工程 UUID：参与判重与来源绑定，省略时取归档内的模块工程 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid?](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 来源库 UUID：仅记录来源与来源绑定（用于后续回链），不参与判重，也不改变落库位置（模块始终导入当前工程库）
+
+</td></tr>
+<tr><td>
+
+[nameConflict?](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_SourcePrimitiveComponentCbbNameConflict](../enums/ESCH_SourcePrimitiveComponentCbbNameConflict.md)
+
+</td><td>
+
+_(Optional)_ 同名模块处理策略，缺省 `REJECT`
+
+</td></tr>
+<tr><td>
+
+[source](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+复用模块归档文件（`.epro` / `.epro2`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置锚点 X 坐标（单位 10mil）：模块符号为符号锚点；电路为铺入内容包围盒左上角（`minX`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置锚点 Y 坐标（单位 10mil）：模块符号为符号锚点；电路为铺入内容包围盒左上角（`maxY`<!-- -->，Y 轴向上）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.cbbUuid property
+
+来源模块工程 UUID：参与判重与来源绑定，省略时取归档内的模块工程 UUID
+
+## Signature
+
+```typescript
+cbbUuid?: string;
+```
+
+### libraryuuid
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.libraryUuid property
+
+来源库 UUID：仅记录来源与来源绑定（用于后续回链），不参与判重，也不改变落库位置（模块始终导入当前工程库）
+
+## Signature
+
+```typescript
+libraryUuid?: string;
+```
+
+### nameconflict
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.nameConflict property
+
+同名模块处理策略，缺省 `REJECT`
+
+## Signature
+
+```typescript
+nameConflict?: ESCH_SourcePrimitiveComponentCbbNameConflict;
+```
+
+### source
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.source property
+
+复用模块归档文件（`.epro` / `.epro2`<!-- -->）
+
+## Signature
+
+```typescript
+source: File;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.x property
+
+放置锚点 X 坐标（单位 10mil）：模块符号为符号锚点；电路为铺入内容包围盒左上角（`minX`<!-- -->）
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentCbbFromFileOptions.y property
+
+放置锚点 Y 坐标（单位 10mil）：模块符号为符号锚点；电路为铺入内容包围盒左上角（`maxY`<!-- -->，Y 轴向上）
+
+## Signature
+
+```typescript
+y: number;
+```

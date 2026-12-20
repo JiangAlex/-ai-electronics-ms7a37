@@ -1,1 +1,15 @@
-IyBUU2NoQ2FudmFzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDQU5WQVMiLCJ0aWNrZXQiOjEsImlkIjoiQ0FOVkFTIn18fHsib3JpZ2luWCI6MCwib3JpZ2luWSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTWU1CT0wg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU1lNQk9MLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU1lNQk9ML2NhbnZhcy5tZCkKCg==
+# TSchCanvas 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/canvas.md)
+

@@ -1,1 +1,14 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJwYXRoIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5p2/5qGG5aSW5b2i77yIKirlpI3mnYLlpJrovrnlvaIqKu+8jOWNsyBgVFBjYkNvbXBsZXhQb2x5Z29uYO+8ie+8muWkluWxguaVsOe7hOeahOavj+S4quWFg+e0oOaYr+S4gOadoeWtkOi3r+W+hO+8jFxu5q+P5Liq5YWD57Sg5pys6Lqr5Y+I5piv5LiA5Liq5Y2V5aSa6L655b2i77yIYFRQY2JTaW5nbGVQb2x5Z29uYO+8ieOAglxuXG7or7vms5XkuLogKirjgJDlpJbova7lu5MgKyDlhoXmtJ7jgJEqKu+8jOS4lCoq5Y+q5Y+W6aaW5Liq5a2Q6Lev5b6EKipcbu+8iOino+eggeWZqOeahCBgZmluaXNoKClgIOS8muaJp+ihjCBgcGF0aCA9IHBhdGhbMF1g77yM5ZCO57ut5YaF5rSe5b2T5YmN5LiN5Lya6KKr5L2/55So77yJ44CCXG5cbuacrOWbvuWFg+eahCBpZCDmmK8qKuWbuuWumuWNleS+i+WQjSoqIGBcIkJPQVJEXCJg77yI6L+Z57G7Kirlm7rlrprljZXkvosgaWQqKiDop4EgYFRTaW5nbGV0b25FbGVtZW50SWRg77yJ44CCIiwKICAgICAgInR5cGUiOiAiYXJyYXkiCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAicGF0aCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLmnb/lrZDvvIjmnb/moYbvvIlcblxuUENCIC8g5bCB6KOF5Z+f6YeMKirmlbTlnZfmnb/nmoTlpJblvaIqKu+8jOS4gOihjOS4gOadoe+8iGB0eXBlOlwiQk9BUkRcImDvvInvvJpcbuWug+e7meWHuuadv+ahhui9ruW7k++8jOS5n+WwseaYr+OAjOi/meWdl+adv+mVv+S7gOS5iOagt+OAjeOAglxuXG7imqDvuI8g5a6D5piv5pys5Z+f5bCR6KeB55qEKirlm7rlrprljZXkvosqKuWbvuWFg++8mmlkIOWGmeatu+aIkCBgXCJCT0FSRFwiYO+8jOS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKipcbu+8iOi/meexuyBpZCDnmoTlhpnms5Xop4EgYFRTaW5nbGV0b25FbGVtZW50SWRg77yJ44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "path": {
+      "description": "板框外形（**复杂多边形**，即 `TPcbComplexPolygon`）：外层数组的每个元素是一条子路径，\n每个元素本身又是一个单多边形（`TPcbSinglePolygon`）。\n\n读法为 **【外轮廓 + 内洞】**，且**只取首个子路径**\n（解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。\n\n本图元的 id 是**固定单例名** `\"BOARD\"`（这类**固定单例 id** 见 `TSingletonElementId`）。",
+      "type": "array"
+    }
+  },
+  "required": [
+    "path"
+  ],
+  "description": "板子（板框）\n\nPCB / 封装域里**整块板的外形**，一行一条（`type:\"BOARD\"`）：\n它给出板框轮廓，也就是「这块板长什么样」。\n\n⚠️ 它是本域少见的**固定单例**图元：id 写死成 `\"BOARD\"`，一份文档里**只有一条**\n（这类 id 的写法见 `TSingletonElementId`）。"
+}

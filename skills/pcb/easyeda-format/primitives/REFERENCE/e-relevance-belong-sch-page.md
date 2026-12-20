@@ -1,1 +1,28 @@
-IyBFUmVsZXZhbmNlQmVsb25nU2NoUGFnZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWFs+iBlOaJgOWcqOWbvumhtQoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTk9ORWAgfCBzdHJpbmcgfCDkuI3mmL7npLogfAp8IGBOQU1FYCB8IHN0cmluZyB8IOWQjeensCB8CnwgYE5VTUJFUmAgfCBzdHJpbmcgfCDluo/lj7cgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcmVsZXZhbmNlLWJlbG9uZy1zY2gtcGFnZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcmVsZXZhbmNlLWJlbG9uZy1zY2gtcGFnZS5tZCkKCg==
+# ERelevanceBelongSchPage
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+关联所在图页
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NONE` | string | 不显示 |
+| `NAME` | string | 名称 |
+| `NUMBER` | string | 序号 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-relevance-belong-sch-page.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-relevance-belong-sch-page.md)
+

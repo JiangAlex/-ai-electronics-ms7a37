@@ -1,1 +1,65 @@
-IyBFTElCXF9TeW1ib2xXaXphcmRUeXBlIGVudW0KCi9cKlwqIOespuWPt+WQkeWvvOexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRUxJQl9TeW1ib2xXaXphcmRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpESVAKCjwvdGQ+PHRkPgoKYCdESVAnYAoKPC90ZD48dGQ+Cgrlj4zliJfnm7Tmj5IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClFGUAoKPC90ZD48dGQ+CgpgJ1FGUCdgCgo8L3RkPjx0ZD4KCuWbm+i+ueWHuuiEmgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0lQCgo8L3RkPjx0ZD4KCmAnU0lQJ2AKCjwvdGQ+PHRkPgoK5Y2V5YiX55u05o+SCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# ELIB\_SymbolWizardType enum
+
+/\*\* 符号向导类型
+
+## Signature
+
+```typescript
+enum ELIB_SymbolWizardType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DIP
+
+</td><td>
+
+`'DIP'`
+
+</td><td>
+
+双列直插
+
+</td></tr>
+<tr><td>
+
+QFP
+
+</td><td>
+
+`'QFP'`
+
+</td><td>
+
+四边出脚
+
+</td></tr>
+<tr><td>
+
+SIP
+
+</td><td>
+
+`'SIP'`
+
+</td><td>
+
+单列直插
+
+</td></tr>
+</tbody></table>

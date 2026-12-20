@@ -1,1 +1,169 @@
-IyBJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMgaW50ZXJmYWNlCgrnnJ/lvanlm77niYfmlL7nva7lhaXlj4IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZpbGVOYW1lXSguL0lQQ0JfSW1hZ2VUb29sU3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmlofku7blkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoZWlnaHRdKC4vSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaUvue9rumrmOW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ltYWdlQmxvYl0oLi9JUENCX0ltYWdlVG9vbFN0YXJ0UGxhY2VUcnVlQ29sb3JQaWN0dXJlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpCbG9iCgo8L3RkPjx0ZD4KCuWbvueJh+aWh+S7tu+8iOadpea6kOWQjCBgdHJhY2VJbWFnZWA8IS0tIC0tPu+8mmBmaWxlSW5mby5maWxlYCDmiJYgYHByb2Nlc3NJbWFnZWAg6L+U5Zue55qE5Y6L57yp5ZCOIEZpbGXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bml0P10oLi9JUENCX0ltYWdlVG9vbFN0YXJ0UGxhY2VUcnVlQ29sb3JQaWN0dXJlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonbW0nIFx8ICdtaWwnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljZXkvY3vvIzpu5jorqQgYG1tYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoXSguL0lQQ0JfSW1hZ2VUb29sU3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmlL7nva7lrr3luqYKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmlsZW5hbWUKCiMgSVBDQlxfSW1hZ2VUb29sU3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmVPcHRpb25zLmZpbGVOYW1lIHByb3BlcnR5Cgrmlofku7blkI0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxlTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBoZWlnaHQKCiMgSVBDQlxfSW1hZ2VUb29sU3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmVPcHRpb25zLmhlaWdodCBwcm9wZXJ0eQoK5pS+572u6auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIGltYWdlYmxvYgoKIyBJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMuaW1hZ2VCbG9iIHByb3BlcnR5Cgrlm77niYfmlofku7bvvIjmnaXmupDlkIwgYHRyYWNlSW1hZ2VgPCEtLSAtLT7vvJpgZmlsZUluZm8uZmlsZWAg5oiWIGBwcm9jZXNzSW1hZ2VgIOi/lOWbnueahOWOi+e8qeWQjiBGaWxl77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW1hZ2VCbG9iOiBCbG9iOwpgYGAKCiMjIyB1bml0CgojIElQQ0JcX0ltYWdlVG9vbFN0YXJ0UGxhY2VUcnVlQ29sb3JQaWN0dXJlT3B0aW9ucy51bml0IHByb3BlcnR5CgrljZXkvY3vvIzpu5jorqQgYG1tYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVuaXQ/OiAnbW0nIHwgJ21pbCc7CmBgYAoKIyMjIHdpZHRoCgojIElQQ0JcX0ltYWdlVG9vbFN0YXJ0UGxhY2VUcnVlQ29sb3JQaWN0dXJlT3B0aW9ucy53aWR0aCBwcm9wZXJ0eQoK5pS+572u5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg6IG51bWJlcjsKYGBgCg==
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions interface
+
+真彩图片放置入参
+
+## Signature
+
+```typescript
+interface IPCB_ImageToolStartPlaceTrueColorPictureOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fileName](./IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文件名
+
+</td></tr>
+<tr><td>
+
+[height](./IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置高度
+
+</td></tr>
+<tr><td>
+
+[imageBlob](./IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+</td><td>
+
+Blob
+
+</td><td>
+
+图片文件（来源同 `traceImage`<!-- -->：`fileInfo.file` 或 `processImage` 返回的压缩后 File）
+
+</td></tr>
+<tr><td>
+
+[unit?](./IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+</td><td>
+
+'mm' \| 'mil'
+
+</td><td>
+
+_(Optional)_ 单位，默认 `mm`
+
+</td></tr>
+<tr><td>
+
+[width](./IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置宽度
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### filename
+
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions.fileName property
+
+文件名
+
+## Signature
+
+```typescript
+fileName: string;
+```
+
+### height
+
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions.height property
+
+放置高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### imageblob
+
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions.imageBlob property
+
+图片文件（来源同 `traceImage`<!-- -->：`fileInfo.file` 或 `processImage` 返回的压缩后 File）
+
+## Signature
+
+```typescript
+imageBlob: Blob;
+```
+
+### unit
+
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions.unit property
+
+单位，默认 `mm`
+
+## Signature
+
+```typescript
+unit?: 'mm' | 'mil';
+```
+
+### width
+
+# IPCB\_ImageToolStartPlaceTrueColorPictureOptions.width property
+
+放置宽度
+
+## Signature
+
+```typescript
+width: number;
+```

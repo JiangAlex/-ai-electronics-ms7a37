@@ -1,1 +1,80 @@
-IyBFUE5MXF9FdmVudFR5cGUgZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrpnaLmnb/kuovku7bnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpET0NVTUVOVFxfU0FWRQoKPC90ZD48dGQ+CgpgJ2RvY3VtZW50U2F2ZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5paH5qGj5L+d5a2YCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpEUkFXXF9FTkQKCjwvdGQ+PHRkPgoKYCdkcmF3RW5kJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnu5jliLbnu5PmnZ8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxBWUVSXF9DSEFOR0UKCjwvdGQ+PHRkPgoKYCdsYXllckNoYW5nZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu+5bGC54q25oCB5Y+Y5YyWCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpTRUxFQ1RJT05cX0NIQU5HRQoKPC90ZD48dGQ+CgpgJ3NlbGVjdGlvbkNoYW5nZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6YCJ5Lit6ZuG5Y+Y5YyWCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPNL\_EventType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板事件类型
+
+## Signature
+
+```typescript
+enum EPNL_EventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DOCUMENT\_SAVE
+
+</td><td>
+
+`'documentSave'`
+
+</td><td>
+
+**_(ALPHA)_** 文档保存
+
+</td></tr>
+<tr><td>
+
+DRAW\_END
+
+</td><td>
+
+`'drawEnd'`
+
+</td><td>
+
+**_(ALPHA)_** 绘制结束
+
+</td></tr>
+<tr><td>
+
+LAYER\_CHANGE
+
+</td><td>
+
+`'layerChange'`
+
+</td><td>
+
+**_(ALPHA)_** 图层状态变化
+
+</td></tr>
+<tr><td>
+
+SELECTION\_CHANGE
+
+</td><td>
+
+`'selectionChange'`
+
+</td><td>
+
+**_(ALPHA)_** 选中集变化
+
+</td></tr>
+</tbody></table>

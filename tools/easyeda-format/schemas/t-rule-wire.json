@@ -1,1 +1,27 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJydWxlU3RhdGUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLop4TliJnnirbmgIEiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAiTk9STUFMIiwKICAgICAgICAiREVGQVVMVCIKICAgICAgXSwKICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgIk5PUk1BTCI6ICLmma7pgJrop4TliJkiLAogICAgICAgICJERUZBVUxUIjogIum7mOiupOinhOWImSIKICAgICAgfQogICAgfSwKICAgICJydWxlQ29udGV4dCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuinhOWImeWGheWuue+8mkVEQSDoh6rlt7HlhrPlrpoiLAogICAgICAidHlwZSI6ICJvYmplY3QiCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAicnVsZVN0YXRlIiwKICAgICJydWxlQ29udGV4dCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLorr7orqHop4TliJlcblxu44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKumUruW8jyBpZCoqIOKAlOKAlCDnm5jkuIrmmK/mlbDnu4TkuLIgYFtcIlJVTEVcIiwg6KeE5YiZ57G75Z6LLCDop4TliJnlkI1dYFxu77yI6KeBIGBUS2V5ZWRFbGVtZW50SWRg77yJ77yM55Sx5pys57G75Z6L55qEXG5gcnVsZVR5cGVgIOS4jiBgcnVsZU5hbWVgICoq5Lik5Liq5a2X5q61KirmjInov5nkuKrpobrluo/mi7zmiJDjgIJcbuKaoO+4jyAqKuWGmeebmOaXtui/meS4pOS4quWtl+auteS8muS7jui9veiNt+mHjOWIoOaOiSoq77yI5Y+q5a2Y5Zyo5LqOIGlk77yJ77yM6K+755uY5pe25YaN5LuOIGlkIOi/mOWOn+WbnuadpeKAlOKAlFxu5omA5LulKirovb3ojbfph4znnIvkuI3liLDlroPku6zvvIzkuI3opoHku6XkuLrmmK/mvI/lhpkqKuOAglxuXG7mnKznsbvlnovkuI4gYFRSdWxlU2VsZWN0b3JXaXJlYCDphY3lpZfvvJrop4TliJnlhoXlrrnlnKjmnKznsbvlnovnmoQgYHJ1bGVDb250ZXh0YO+8jOiAjOivpeinhOWImeS9nOeUqOWcqOWTquS6m+WvueixoeS4ilxu55SxIGBUUnVsZVNlbGVjdG9yV2lyZWAg55qEIGBydWxlU2VsZWN0YCDlhrPlrprvvIxgVFJ1bGVTZWxlY3Rvci5ydWxlS2V5VmFsdWVgIOWGjeaMieinhOWImeexu+Wei+aMh+WQkeacrOexu+Wei+eahCBgcnVsZU5hbWVg44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "ruleState": {
+      "description": "规则状态",
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "DEFAULT"
+      ],
+      "enumDescriptions": {
+        "NORMAL": "普通规则",
+        "DEFAULT": "默认规则"
+      }
+    },
+    "ruleContext": {
+      "description": "规则内容：EDA 自己决定",
+      "type": "object"
+    }
+  },
+  "required": [
+    "ruleState",
+    "ruleContext"
+  ],
+  "description": "设计规则\n\n【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `[\"RULE\", 规则类型, 规则名]`\n（见 `TKeyedElementId`），由本类型的\n`ruleType` 与 `ruleName` **两个字段**按这个顺序拼成。\n⚠️ **写盘时这两个字段会从载荷里删掉**（只存在于 id），读盘时再从 id 还原回来——\n所以**载荷里看不到它们，不要以为是漏写**。\n\n本类型与 `TRuleSelectorWire` 配套：规则内容在本类型的 `ruleContext`，而该规则作用在哪些对象上\n由 `TRuleSelectorWire` 的 `ruleSelect` 决定，`TRuleSelector.ruleKeyValue` 再按规则类型指向本类型的 `ruleName`。"
+}

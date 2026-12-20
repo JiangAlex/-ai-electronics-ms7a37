@@ -1,1 +1,257 @@
-IyBJUENCXF9WaW9sYXRpb25CYXNlIGludGVyZmFjZQoK5qOA5p+l6L+d6KeE6aG55YWs5YWx5a2X5q61CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfVmlvbGF0aW9uQmFzZQpgYGAKCiMjIFJlbWFya3MKCkRSQyDkuI4gREZNIOeahOi/neinhOmhueWdh+WMheWQq+atpOWkhOWjsOaYjueahOWtl+aute+8jOWQhOiHquWcqOatpOWfuuehgOS4iuaJqeWxleS4k+acieWtl+autQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltlcnJvclR5cGVdKC4vSVBDQl9WaW9sYXRpb25CYXNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrplJnor6/nsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcklkc10oLi9JUENCX1Zpb2xhdGlvbkJhc2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7bnVtYmVyJmd0OwoKPC90ZD48dGQ+CgrlhbPogZTlm77lsYIgSUQg5pWw57uECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb2JqMV0oLi9JUENCX1Zpb2xhdGlvbkJhc2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuesrOS4gOS4quWFs+iBlOWvueixoQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29iajFUeXBlXSguL0lQQ0JfVmlvbGF0aW9uQmFzZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK56ys5LiA5Liq5YWz6IGU5a+56LGh57G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb2JqMj9dKC4vSVBDQl9WaW9sYXRpb25CYXNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g56ys5LqM5Liq5YWz6IGU5a+56LGhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb2JqMlR5cGU/XSguL0lQQ0JfVmlvbGF0aW9uQmFzZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOesrOS6jOS4quWFs+iBlOWvueixoeexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bvc2l0aW9uXSguL0lQQ0JfVmlvbGF0aW9uQmFzZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyB4OiBudW1iZXI7IHk6IG51bWJlciBcfQoKPC90ZD48dGQ+Cgrov53op4TkvY3nva7vvIzlnZDmoIfljZXkvY3kuLogYG1pbGA8IS0tIC0tPu+8iOS4jiBQQ0Ig5YW25a6D5Z2Q5qCH5o6l5Y+j5LiA6Ie077yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcnVsZU5hbWVdKC4vSVBDQl9WaW9sYXRpb25CYXNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrop4TliJnlkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZXJyb3J0eXBlCgojIElQQ0JcX1Zpb2xhdGlvbkJhc2UuZXJyb3JUeXBlIHByb3BlcnR5CgrplJnor6/nsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplcnJvclR5cGU6IHN0cmluZzsKYGBgCgojIyMgbGF5ZXJpZHMKCiMgSVBDQlxfVmlvbGF0aW9uQmFzZS5sYXllcklkcyBwcm9wZXJ0eQoK5YWz6IGU5Zu+5bGCIElEIOaVsOe7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVySWRzOiBBcnJheTxudW1iZXI+OwpgYGAKCiMjIyBvYmoxCgojIElQQ0JcX1Zpb2xhdGlvbkJhc2Uub2JqMSBwcm9wZXJ0eQoK56ys5LiA5Liq5YWz6IGU5a+56LGhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb2JqMTogc3RyaW5nOwpgYGAKCiMjIyBvYmoxdHlwZQoKIyBJUENCXF9WaW9sYXRpb25CYXNlLm9iajFUeXBlIHByb3BlcnR5CgrnrKzkuIDkuKrlhbPogZTlr7nosaHnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvYmoxVHlwZTogc3RyaW5nOwpgYGAKCiMjIyBvYmoyCgojIElQQ0JcX1Zpb2xhdGlvbkJhc2Uub2JqMiBwcm9wZXJ0eQoK56ys5LqM5Liq5YWz6IGU5a+56LGhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb2JqMj86IHN0cmluZzsKYGBgCgojIyMgb2JqMnR5cGUKCiMgSVBDQlxfVmlvbGF0aW9uQmFzZS5vYmoyVHlwZSBwcm9wZXJ0eQoK56ys5LqM5Liq5YWz6IGU5a+56LGh57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb2JqMlR5cGU/OiBzdHJpbmc7CmBgYAoKIyMjIHBvc2l0aW9uCgojIElQQ0JcX1Zpb2xhdGlvbkJhc2UucG9zaXRpb24gcHJvcGVydHkKCui/neinhOS9jee9ru+8jOWdkOagh+WNleS9jeS4uiBgbWlsYDwhLS0gLS0+77yI5LiOIFBDQiDlhbblroPlnZDmoIfmjqXlj6PkuIDoh7TvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwb3NpdGlvbjogewoJeDogbnVtYmVyOwoJeTogbnVtYmVyOwp9CmBgYAoKIyMjIHJ1bGVuYW1lCgojIElQQ0JcX1Zpb2xhdGlvbkJhc2UucnVsZU5hbWUgcHJvcGVydHkKCuinhOWImeWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJ1bGVOYW1lOiBzdHJpbmc7CmBgYAo=
+# IPCB\_ViolationBase interface
+
+检查违规项公共字段
+
+## Signature
+
+```typescript
+interface IPCB_ViolationBase
+```
+
+## Remarks
+
+DRC 与 DFM 的违规项均包含此处声明的字段，各自在此基础上扩展专有字段
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[errorType](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+错误类型
+
+</td></tr>
+<tr><td>
+
+[layerIds](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+关联图层 ID 数组
+
+</td></tr>
+<tr><td>
+
+[obj1](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+第一个关联对象
+
+</td></tr>
+<tr><td>
+
+[obj1Type](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+第一个关联对象类型
+
+</td></tr>
+<tr><td>
+
+[obj2?](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 第二个关联对象
+
+</td></tr>
+<tr><td>
+
+[obj2Type?](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 第二个关联对象类型
+
+</td></tr>
+<tr><td>
+
+[position](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number \}
+
+</td><td>
+
+违规位置，坐标单位为 `mil`<!-- -->（与 PCB 其它坐标接口一致）
+
+</td></tr>
+<tr><td>
+
+[ruleName](./IPCB_ViolationBase.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### errortype
+
+# IPCB\_ViolationBase.errorType property
+
+错误类型
+
+## Signature
+
+```typescript
+errorType: string;
+```
+
+### layerids
+
+# IPCB\_ViolationBase.layerIds property
+
+关联图层 ID 数组
+
+## Signature
+
+```typescript
+layerIds: Array<number>;
+```
+
+### obj1
+
+# IPCB\_ViolationBase.obj1 property
+
+第一个关联对象
+
+## Signature
+
+```typescript
+obj1: string;
+```
+
+### obj1type
+
+# IPCB\_ViolationBase.obj1Type property
+
+第一个关联对象类型
+
+## Signature
+
+```typescript
+obj1Type: string;
+```
+
+### obj2
+
+# IPCB\_ViolationBase.obj2 property
+
+第二个关联对象
+
+## Signature
+
+```typescript
+obj2?: string;
+```
+
+### obj2type
+
+# IPCB\_ViolationBase.obj2Type property
+
+第二个关联对象类型
+
+## Signature
+
+```typescript
+obj2Type?: string;
+```
+
+### position
+
+# IPCB\_ViolationBase.position property
+
+违规位置，坐标单位为 `mil`<!-- -->（与 PCB 其它坐标接口一致）
+
+## Signature
+
+```typescript
+position: {
+	x: number;
+	y: number;
+}
+```
+
+### rulename
+
+# IPCB\_ViolationBase.ruleName property
+
+规则名称
+
+## Signature
+
+```typescript
+ruleName: string;
+```

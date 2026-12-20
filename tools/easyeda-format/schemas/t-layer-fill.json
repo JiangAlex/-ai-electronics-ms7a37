@@ -1,1 +1,17 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJmaWxsIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5pys5bGC55qE5YaF55S15bGC5aGr5YWF5YiX6KGo77ya5q+P5LiA6aG55piv5LiA5Z2X5aGr5YWF5aSa6L655b2i77yI5a2X5q616KGo5ZCMIGBUUGNiRmlsbGDvvIzlj6blpJrkuIDkuKogYGlkYO+8ieOAglxuXG7imqDvuI8gKirnm5jkuIrmr4/kuIDpobnku43nhLbluKYgYGxheWVySWRgIOS4jiBgZmlsbFN0eWxlYCoq77ya5YaZ55uY55qEIGtleSDooajph4zlsLHmnInov5nkuKTkuKrplK5cbu+8iOe8lueggSBrZXlzIOWQqyBgbGF5ZXJJZGAg5LiOIGBmaWxsU3R5bGVg77yJ77yM5YC85Y+W6Ieq6K+l5aGr5YWF6Ieq6Lqr55qE5omA5bGe5bGC5LiO5YW257G75Z6LXG7vvIjlhoXnlLXlsYLloavlhYXmgZLkuLogYFwiUExBTkVcImDvvInjgIJcbuexu+Wei+S4iueahCBgU3RyaWN0T21pdGAg5Y+q5pivKirovpPlhaXkvqfnmoTlhpnms5UqKu+8iOWWguaVsOaNruaXtui/meS4pOmhueeUseaJgOWxnuWxgue7n+S4gOWGs+WumuOAgeS4jeW/hemAkOmhueWhq++8ie+8jFxuKirkuI3opoHmja7mraTorqTkuLrnm5jkuIrmsqHmnInlroPku6wqKuOAgiIsCiAgICAgICJ0eXBlIjogImFycmF5IiwKICAgICAgIml0ZW1zIjogewogICAgICAgICJ0eXBlIjogIm9iamVjdCIKICAgICAgfQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgImZpbGwiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi5bGC5aGr5YWFXG5cbuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirmlbDnu4TkuLIqKiBgW1wiTEFZRVJfRklMTFwiLCDlsYLlj7ddYO+8jOWxguWPt+S4jiBgVExheWVyV2lyZWAg55qEIGBsYXllcklkYCDmmK/lkIzkuIDlpZflsYLnvJblj7fjgIJcbuKaoO+4jyAqKuWxguWPt+WPquWtmOWcqOS6jiBpZCDph4wqKiDigJTigJQg6L296I23IGBmaWxsYCDph4znmoTmr4/kuIDpobnpg73ooqsgYFN0cmljdE9taXRgIOaOieS6hlxuYGxheWVySWRgIOS4jiBgZmlsbFN0eWxlYO+8iOWGmeebmOaXtueUseaJgOWxnuWxgue7n+S4gOWGs+Wumu+8ie+8m+avj+S4gOmhueeahOWtl+auteihqOWQjCBgVFBjYkZpbGxg44CCXG7vvIjmlbDnu4TkuLLmmK8qKumUruW8jyBpZCoq77yM6KeBIGBUS2V5ZWRFbGVtZW50SWRg44CC77yJIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "fill": {
+      "description": "本层的内电层填充列表：每一项是一块填充多边形（字段表同 `TPcbFill`，另多一个 `id`）。\n\n⚠️ **盘上每一项仍然带 `layerId` 与 `fillStyle`**：写盘的 key 表里就有这两个键\n（编码 keys 含 `layerId` 与 `fillStyle`），值取自该填充自身的所属层与其类型\n（内电层填充恒为 `\"PLANE\"`）。\n类型上的 `StrictOmit` 只是**输入侧的写法**（喂数据时这两项由所属层统一决定、不必逐项填），\n**不要据此认为盘上没有它们**。",
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "fill"
+  ],
+  "description": "层填充\n\n【外层数据id构造】id 是**数组串** `[\"LAYER_FILL\", 层号]`，层号与 `TLayerWire` 的 `layerId` 是同一套层编号。\n⚠️ **层号只存在于 id 里** —— 载荷 `fill` 里的每一项都被 `StrictOmit` 掉了\n`layerId` 与 `fillStyle`（写盘时由所属层统一决定）；每一项的字段表同 `TPcbFill`。\n（数组串是**键式 id**，见 `TKeyedElementId`。）"
+}

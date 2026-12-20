@@ -1,1 +1,88 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRMaWJyYXJ5SXRlbSBpbnRlcmZhY2UKCuWFs+iBlOW6k+WZqOS7tuaIluWwgeijheeahOWumuS9jQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZUNvbXBvbmVudExpYnJhcnlJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudExpYnJhcnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhbPogZTlupPnmoQgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRMaWJyYXJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bqT5Zmo5Lu25oiW5bCB6KOF55qEIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGlicmFyeXV1aWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW0ubGlicmFyeVV1aWQgcHJvcGVydHkKCuWFs+iBlOW6k+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRMaWJyYXJ5SXRlbS51dWlkIHByb3BlcnR5CgrlupPlmajku7bmiJblsIHoo4XnmoQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# IPCB\_PrimitiveComponentLibraryItem interface
+
+关联库器件或封装的定位
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentLibraryItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./IPCB_PrimitiveComponentLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联库的 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./IPCB_PrimitiveComponentLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+库器件或封装的 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# IPCB\_PrimitiveComponentLibraryItem.libraryUuid property
+
+关联库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# IPCB\_PrimitiveComponentLibraryItem.uuid property
+
+库器件或封装的 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

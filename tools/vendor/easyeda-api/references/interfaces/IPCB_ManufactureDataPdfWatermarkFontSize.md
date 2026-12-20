@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U2l6ZSBpbnRlcmZhY2UKClBERiDmsLTljbDlrZflj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U2l6ZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbdW5pdF0oLi9JUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya0ZvbnRTaXplLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU1lTXF9Vbml0LklOQ0hdKC4uL2VudW1zL0VTWVNfVW5pdC5tZCkgXHwgW0VTWVNcX1VuaXQuTUlMXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0Lk1JTExJTUVURVJdKC4uL2VudW1zL0VTWVNfVW5pdC5tZCkKCjwvdGQ+PHRkPgoK5Y2V5L2N77yM5Y+W5YC8IGBFU1lTX1VuaXQuSU5DSGA8IS0tIC0tPuOAgWBFU1lTX1VuaXQuTUlMYDwhLS0gLS0+44CBYEVTWVNfVW5pdC5NSUxMSU1FVEVSYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFNpemUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaVsOWAvAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB1bml0CgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya0ZvbnRTaXplLnVuaXQgcHJvcGVydHkKCuWNleS9je+8jOWPluWAvCBgRVNZU19Vbml0LklOQ0hgPCEtLSAtLT7jgIFgRVNZU19Vbml0Lk1JTGA8IS0tIC0tPuOAgWBFU1lTX1VuaXQuTUlMTElNRVRFUmAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1bml0OiBFU1lTX1VuaXQuSU5DSCB8IEVTWVNfVW5pdC5NSUwgfCBFU1lTX1VuaXQuTUlMTElNRVRFUjsKYGBgCgojIyMgdmFsdWUKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFNpemUudmFsdWUgcHJvcGVydHkKCuaVsOWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlOiBudW1iZXI7CmBgYAo=
+# IPCB\_ManufactureDataPdfWatermarkFontSize interface
+
+PDF 水印字号
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataPdfWatermarkFontSize
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[unit](./IPCB_ManufactureDataPdfWatermarkFontSize.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_Unit.INCH](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MIL](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MILLIMETER](../enums/ESYS_Unit.md)
+
+</td><td>
+
+单位，取值 `ESYS_Unit.INCH`<!-- -->、`ESYS_Unit.MIL`<!-- -->、`ESYS_Unit.MILLIMETER`
+
+</td></tr>
+<tr><td>
+
+[value](./IPCB_ManufactureDataPdfWatermarkFontSize.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+数值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### unit
+
+# IPCB\_ManufactureDataPdfWatermarkFontSize.unit property
+
+单位，取值 `ESYS_Unit.INCH`<!-- -->、`ESYS_Unit.MIL`<!-- -->、`ESYS_Unit.MILLIMETER`
+
+## Signature
+
+```typescript
+unit: ESYS_Unit.INCH | ESYS_Unit.MIL | ESYS_Unit.MILLIMETER;
+```
+
+### value
+
+# IPCB\_ManufactureDataPdfWatermarkFontSize.value property
+
+数值
+
+## Signature
+
+```typescript
+value: number;
+```

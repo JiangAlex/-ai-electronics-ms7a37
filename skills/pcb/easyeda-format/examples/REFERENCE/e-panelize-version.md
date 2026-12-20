@@ -1,1 +1,11 @@
-IyBFUGFuZWxpemVWZXJzaW9uIOahiOS+iwoKIyMg5L2/55So56S65L6LCgrmmoLml6DnpLrkvovjgIIKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFJFRkVSRU5DRSDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9SRUZFUkVOQ0UvZS1wYW5lbGl6ZS12ZXJzaW9uLm1kKQoK
+# EPanelizeVersion 案例
+
+## 使用示例
+
+暂无示例。
+
+## 返回文档
+
+- [返回 REFERENCE 汇总](../../documents/REFERENCE.md)
+- [查看图元定义](../../primitives/REFERENCE/e-panelize-version.md)
+

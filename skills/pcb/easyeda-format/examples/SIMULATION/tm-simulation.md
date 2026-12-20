@@ -1,1 +1,15 @@
-IyBUTVNpbXVsYXRpb24g5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6Ik1FVEEiLCJ0aWNrZXQiOjM1LCJpZCI6Ik1FVEEifXx8eyJkb2NUeXBlIjo4LCJzaW1TY2hlbWF0aWMiOiJjODFkNTRlYTBmN2IyOTYzIiwidGl0bGUiOiJUcmFuc2llbnQgQW5hbHlzaXMiLCJzb3VyY2UiOiIyZWI3Yjg5ZDg5MTEzNWVjfGJhYzZlMzc3OTgyODQyMzliZWRhZTY1M2E4ODc0MDE2IiwiekluZGV4IjpudWxsfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vbWV0YS5tZCkKCg==
+# TMSimulation 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":35,"id":"META"}||{"docType":8,"simSchematic":"c81d54ea0f7b2963","title":"Transient Analysis","source":"2eb7b89d891135ec|bac6e37798284239bedae653a8874016","zIndex":null}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/meta.md)
+

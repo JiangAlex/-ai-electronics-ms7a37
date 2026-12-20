@@ -1,1 +1,194 @@
-IyBTWVNcX1RvYXN0TWVzc2FnZSBjbGFzcwoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBUaGUgdG9hc3QgbWVzc2FnZSBjbGFzcyB3aWxsIHNvb24gYmUgcmVtb3ZlZCBhbmQgbWVyZ2VkIGludG8gW3RoZSBtZXNzYWdlIG5vdGlmaWNhdGlvbiBjbGFzc10oLi9TWVNfTWVzc2FnZS5tZCkKClN5c3RlbSAvIHRvYXN0IG1lc3NhZ2UgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTWVNfVG9hc3RNZXNzYWdlCmBgYAoKIyMgUmVtYXJrcwoKUG9wcyB1cCBhIGJyaWVmIG1lc3NhZ2Ugbm90aWZpY2F0aW9uIGF0IHRoZSBlZGdlIG9mIHRoZSBzY3JlZW4sIHdoaWNoIHdpbGwgYXV0b21hdGljYWxseSBkaXNhcHBlYXIgYWZ0ZXIgYSBjZXJ0YWluIHBlcmlvZCBvZiB0aW1lCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbc2hvd01lc3NhZ2UobWVzc2FnZSwgbWVzc2FnZVR5cGUsIHRpbWVyLCBib3R0b21QYW5lbCwgYnV0dG9uVGl0bGUsIGJ1dHRvbkNhbGxiYWNrRm4pXSguL1NZU19Ub2FzdE1lc3NhZ2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2hvdyBhIHRvYXN0IG1lc3NhZ2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHNob3dtZXNzYWdlCgojIFNZU1xfVG9hc3RNZXNzYWdlLnNob3dNZXNzYWdlKCkgbWV0aG9kCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IFBsZWFzZSB1c2UgdGhlIFtTWVNcX01lc3NhZ2Uuc2hvd1RvYXN0TWVzc2FnZSgpXSguL1NZU19NZXNzYWdlLm1kKSBtZXRob2QgaW5zdGVhZAoKU2hvdyBhIHRvYXN0IG1lc3NhZ2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93TWVzc2FnZSgKCW1lc3NhZ2U6IHN0cmluZywKCW1lc3NhZ2VUeXBlPzogRVNZU19Ub2FzdE1lc3NhZ2VUeXBlLAoJdGltZXI/OiBudW1iZXIsCglib3R0b21QYW5lbD86IEVTWVNfQm90dG9tUGFuZWxUYWIsCglidXR0b25UaXRsZT86IHN0cmluZywKCWJ1dHRvbkNhbGxiYWNrRm4/OiBzdHJpbmcsCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm1lc3NhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk1lc3NhZ2UgY29udGVudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbWVzc2FnZVR5cGUKCjwvdGQ+PHRkPgoKW0VTWVNcX1RvYXN0TWVzc2FnZVR5cGVdKC4uL2VudW1zL0VTWVNfVG9hc3RNZXNzYWdlVHlwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1lc3NhZ2UgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGltZXIKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBBdXRvLWNsb3NlIGNvdW50ZG93biBpbiBzZWNvbmRzLiBgMGAgbWVhbnMgaXQgd2lsbCBub3QgYXV0by1jbG9zZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYm90dG9tUGFuZWwKCjwvdGQ+PHRkPgoKW0VTWVNcX0JvdHRvbVBhbmVsVGFiXSguLi9lbnVtcy9FU1lTX0JvdHRvbVBhbmVsVGFiLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRXhwYW5kIHRoZSBib3R0b20gaW5mb3JtYXRpb24gcGFuZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmJ1dHRvblRpdGxlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgYnV0dG9uIHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpidXR0b25DYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgZnVuY3Rpb24gY29udGVudCwgaW4gc3RyaW5nIGZvcm0uIEl0IHdpbGwgYmUgYXV0b21hdGljYWxseSBwYXJzZWQgYW5kIGV4ZWN1dGVkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnZvaWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pyA566A6LCD55So77ya6buY6K6k5L+h5oGv57G75Z6L77yM5YCS6K6h5pe257uT5p2f5ZCO6Ieq5Yqo5raI5aSxCmVkYS5zeXNfVG9hc3RNZXNzYWdlLnNob3dNZXNzYWdlKCflmInnq4vliJvnpLrkvosg5bel56iL5bey6Ieq5Yqo5L+d5a2YJyk7CmNvbnNvbGUubG9nKCfkv6Hmga/lkJDlj7jlt7LmmL7npLonKTsKCi8vIDIuIOaMh+Wumua2iOaBr+exu+Wei+S4juWAkuiuoeaXtuenkuaVsO+8muaIkOWKn+Wbvuagh++8jDIg56eS5ZCO6Ieq5Yqo5YWz6ZetCmVkYS5zeXNfVG9hc3RNZXNzYWdlLnNob3dNZXNzYWdlKCflmInnq4vliJvnpLrkvosg5a+85Ye65a6M5oiQJywgJ3N1Y2Nlc3MnLCAyKTsKY29uc29sZS5sb2coJ+aIkOWKn+WQkOWPuOW3suaYvuekuu+8jDIg56eS5ZCO6Ieq5Yqo5YWz6ZetJyk7CgovLyAzLiDluKblm57osIPmjInpkq7kuI7lupXpg6jpnaLmnb/ogZTliqjvvJrngrnlh7vmjInpkq7miafooYzlm57osIPlubblsZXlvIDml6Xlv5fpnaLmnb8KZWRhLnN5c19Ub2FzdE1lc3NhZ2Uuc2hvd01lc3NhZ2UoCgkn5ZiJ56uL5Yib56S65L6LIOajgOafpeWujOaIkO+8jOivpuingeaXpeW/l+mdouadvycsCgknd2FybicsCgk1LAoJJ2xvZycsCgkn5p+l55yL5pel5b+XJywKCSdjb25zb2xlLmxvZygi5ZiJ56uL5Yib56S65L6LIOaMiemSruWbnuiwg+iiq+aJp+ihjCIpJwopOwpjb25zb2xlLmxvZygn6K2m5ZGK5ZCQ5Y+45bey5pi+56S677yM6ZmE5bim5p+l55yL5pel5b+X5oyJ6ZKu77yMNSDnp5LlkI7oh6rliqjlhbPpl60nKTsKYGBgCg==
+# SYS\_ToastMessage class
+
+> Warning: This API is now obsolete.
+>
+> The toast message class will soon be removed and merged into [the message notification class](./SYS_Message.md)
+
+System / toast message class
+
+## Signature
+
+```typescript
+class SYS_ToastMessage
+```
+
+## Remarks
+
+Pops up a brief message notification at the edge of the screen, which will automatically disappear after a certain period of time
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[showMessage(message, messageType, timer, bottomPanel, buttonTitle, buttonCallbackFn)](./SYS_ToastMessage.md)
+
+</td><td>
+
+</td><td>
+
+Show a toast message
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### showmessage
+
+# SYS\_ToastMessage.showMessage() method
+
+> Warning: This API is now obsolete.
+>
+> Please use the [SYS\_Message.showToastMessage()](./SYS_Message.md) method instead
+
+Show a toast message
+
+## Signature
+
+```typescript
+function showMessage(
+	message: string,
+	messageType?: ESYS_ToastMessageType,
+	timer?: number,
+	bottomPanel?: ESYS_BottomPanelTab,
+	buttonTitle?: string,
+	buttonCallbackFn?: string,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+message
+
+</td><td>
+
+string
+
+</td><td>
+
+Message content
+
+</td></tr>
+<tr><td>
+
+messageType
+
+</td><td>
+
+[ESYS\_ToastMessageType](../enums/ESYS_ToastMessageType.md)
+
+</td><td>
+
+_(Optional)_ Message type
+
+</td></tr>
+<tr><td>
+
+timer
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Auto-close countdown in seconds. `0` means it will not auto-close
+
+</td></tr>
+<tr><td>
+
+bottomPanel
+
+</td><td>
+
+[ESYS\_BottomPanelTab](../enums/ESYS_BottomPanelTab.md)
+
+</td><td>
+
+_(Optional)_ Expand the bottom information panel
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Callback button title
+
+</td></tr>
+<tr><td>
+
+buttonCallbackFn
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Callback function content, in string form. It will be automatically parsed and executed
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 最简调用：默认信息类型，倒计时结束后自动消失
+eda.sys_ToastMessage.showMessage('嘉立创示例 工程已自动保存');
+console.log('信息吐司已显示');
+
+// 2. 指定消息类型与倒计时秒数：成功图标，2 秒后自动关闭
+eda.sys_ToastMessage.showMessage('嘉立创示例 导出完成', 'success', 2);
+console.log('成功吐司已显示，2 秒后自动关闭');
+
+// 3. 带回调按钮与底部面板联动：点击按钮执行回调并展开日志面板
+eda.sys_ToastMessage.showMessage(
+	'嘉立创示例 检查完成，详见日志面板',
+	'warn',
+	5,
+	'log',
+	'查看日志',
+	'console.log("嘉立创示例 按钮回调被执行")'
+);
+console.log('警告吐司已显示，附带查看日志按钮，5 秒后自动关闭');
+```

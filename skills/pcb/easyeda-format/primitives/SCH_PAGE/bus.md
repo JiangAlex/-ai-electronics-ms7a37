@@ -1,1 +1,54 @@
-IyBUQnVzCgo+IOi/lOWbniBbU0NIX1BBR0Ug5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU0NIX1BBR0UubWQpCgojIyDlrprkuYkKCuaAu+e6v+e7hAoK44CQ6IGU5Yqo5aKe5Yigwrflv4XpobvmiJDnu4Tmk43kvZzjgJFCVVMg5LiO5YW25oiQ5ZGYIExJTkXjgIHmiJDlkZggQVRUUiDmmK8qKuWQjOS4gOeUn+WRveWRqOacnyoq77yaCioq5paw5aKeIEJVUyDml7blv4XpobvkuIDlubblhpnlh7rlroPnmoQgTElORe+8m+WIoOmZpCBCVVMg5pe25b+F6aG75LiA5bm25Yig6Zmk5a6D55qEIExJTkUg5LiOIEFUVFIqKuOAggpgbGluZUdyb3VwYCDmmK/lv4XloavlrZfmrrXvvIzmiJDlkZggTElORSDml6Dms5XohLHnprvnu4Tni6znq4vlrZjlnKjvvIzlj6rliKAgQlVTIOS8mueVmeS4i+aCrOepuuW8leeUqOOAggoK5oiQ5ZGY57G75Z6L5Y+q5YiXIFtUU2NoTGluZV0oLi9saW5lLm1kKe+8mmBBVFRSYCAqKuS6puWxnuWQjOS4gOeUn+WRveWRqOacnyoq77yI6KaB5LiA5bm25aKe5Yig77yJ77yM5L2G5a6D5piv57uPIGBwYXJlbnRJZGAK5oyH5ZCR5pys57uEIGlkIOeahO+8iCoqYEFUVFJgIOS4iuayoeaciSBgbGluZUdyb3VwYCoq77yJ77yMKirkuI3otbAgYGxpbmVHcm91cGAqKu+8jOaVheS4jeeul+aIkOWRmOexu+Wei+OAggoK5pys6KGM55qEIGBpZGAg55Sx57yW6L6R5Zmo55Sf5oiQ77yI6ZqP5py6IDE2IOS9jeWwj+WGmeWNgeWFrei/m+WItu+8ie+8jOaIkOWRmCBMSU5FIOeahCBgbGluZUdyb3VwYCDlsLHmjIflkJHlroPvvJsK5Zu+5YWDIGlkIOeahOWHoOexu+W9ouaAgeS4juWIpOWIq+ingSBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCnjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBncm91cElkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIHwgIHwgLSB8IOWIhue7hOe8luWPt++8myoq5Lik56eN44CM5pyq5oiQ57uE44CN5b2i5oCB6YO96KGo56S65pyq5oiQ57uEKirvvJogLSAqKjMuMCDlhpnnm5jml7bor6XplK7moLnmnKzkuI3lrZjlnKgqKu+8muWGmeWFpeerr+WPliBgbW9kZWwuY29tYmluYXRpb24/LmlkYO+8jOacquaIkOe7hOWNsyBgdW5kZWZpbmVkYO+8jCDnu48gYEpTT04uc3RyaW5naWZ5YCDlkI7mlbTplK7ooqvkuKLlvIPvvIzmtojotLnmlrnpobsqKuaMieWPr+mAiemUruWkhOeQhioq77ybIC0gKipgIiJgIOWPquWHuueOsOWcqCAyLjAg6L+B56e75pWw5o2u6YeMKirvvIgyLjAg4oaSIDMuMCDovazmjaLohb/ljp/moLfluKbnnYDlroPvvInjgIIg4oeSIOexu+Wei+S4iuagh+S4uioq5Y+v6YCJKirvvIhgZ3JvdXBJZD86YO+8ie+8jOS4juWGmeebmOerr+OAjOacquaIkOe7hOS4jeS6p+WHuuivpemUruOAjeS4gOiHtOOAgiB8CnwgbG9ja2VkIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpumUgeWumuOAgiDimqDvuI8gKirljp/nkIblm77kvqfnm67liY3lj6rmmK/mlbDmja7lrZfmrrUqKu+8mnByby1zY2gg6YeM5rKh5pyJ5Lu75L2V5oyJ5a6D5oum5oiq5ouW5ou9IC8g5Yig6ZmkIC8g5pS55aSn5bCPIC8g5pS55b2i54q255qE5a6e546w77yI6L+e44CM6ZSB5a6aIC8g6Kej6ZSB44CN5ZG95Luk5pys6Lqr6YO95piv56m65a6e546w77yM5Y+qIHB1Ymxpc2gg5bGe5oCn6Z2i5p2/5Yi35paw77yJ44CCIOmCo+Wbm+adoeihjOS4uueJueW+geWPquWcqCAqKlBDQiAvIOmdouadvyoq5L6n6JC95a6e44CC55Sf5oiQ5pWw5o2u5pe254Wn5bi45YaZ5YWl5pys5a2X5q6177yMIOS9hioq5LiN6KaB5oyH5pyb5Y6f55CG5Zu+56uv5Lya5Zug5Li65a6D6ICM56aB5q2i5pON5L2cKirjgIIgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCAtIHwg5ZCM5bGC5YaF55qE5Y+g5pS+5qyh5bqP77ya5riy5p+T5o6S5bqP6ZSu77yM5pWw5YC86LaK5bCP6LaK6Z2g5LiL77yI5qC85byP6YeM5rKh5pyJ6auY5bqm6K+t5LmJ77yJIHwKfCB5QXhpc0RpcmVjdGlvbiB8IFtUWUF4aXNEaXJlY3Rpb25dKC4uL1JFRkVSRU5DRS90eS1heGlzLWRpcmVjdGlvbi5tZCkgfCAgfCAtIHwgWSDovbTmlrnlkJHmoIforrDvvJoqKuS7hSBlcHJqMyDmnKzlnLDmlofku7bmoLzlvI/kvJrluKYqKu+8jOivu+ebmOaXtuiiq+WJpeemu+OAgiDlj5blgLzvvJpgdXBgID0gKirnrJvljaHlsJTlnZDmoIfns7vvvIhZIOWQkeS4iu+8iSoq77yM5pys6KGM5Z2Q5qCH5bey5oyJ5a6D5YaZ5Ye677yI5pys5Zyw5paH5Lu25Zu65a6a55So5a6D77yJ77yMYGRvd25gID0gKirlsY/luZXlnZDmoIfns7vvvIhZIOWQkeS4i++8iSoq77yI57yW6L6R5Zmo5YaF6YOo5LiO5LqR56uv55qE5bi45oCB77yJIOKAlOKAlCoq5a2X5q6157y65aSx562J5Lu35LqO5a6DKirvvIzkuKTogIXmmK/lkIzkuIDku7bkuovvvJvkuKTlpZflnZDmoIfns7vkuIvlkIzkuIDkuKrlvaLnirbnmoQgeSAqKuS6kuS4uuebuOWPjeaVsCoq44CC5a6M5pW06K+t5LmJ6KeBIFtUWUF4aXNEaXJlY3Rpb25dKC4uL1JFRkVSRU5DRS90eS1heGlzLWRpcmVjdGlvbi5tZCnjgIIg4pqg77iPIOacrOWfuuexu+iiq+WkmuS4quWbvuWFg+e7p+aJv++8jCoq5ZCE6Ieq6KKr57+76L2s55qE5a2X5q615LiN5ZCMKirigJTigJTlrozmlbTlr7nnhafooajop4EgW1RZQXhpc0RpcmVjdGlvbl0oLi4vUkVGRVJFTkNFL3R5LWF4aXMtZGlyZWN0aW9uLm1kKeOAgiDmnKzln7rnsbvnm7TmjqXopobnm5bnmoTvvJpgQVRUUmAvYFRFWFRgL2BQSU5gL2BDT01QT05FTlRgIOe/uyBgeWDvvJtgT0JKYC9gVEFCTEVgIOe/uyBgc3RhcnRZYO+8myBgQVJDYCDnv7sgYHN0YXJ0WWAvYHJlZmVyWWAvYGVuZFlg77ybYENJUkNMRWAvYEVMTElQU0VgIOe/uyBgY2VudGVyWWAgKyDlhoXltYwgYHRleHQueWDvvJsgYFJFQ1RgIOe/uyBgZG90WTFgL2Bkb3RZMmAgKyBgdGV4dC55YO+8m2BNQVNLX1JFR0lPTmAg57+7IGBkb3RZMWAvYGRvdFkyYO+8m2BQT0xZYCDnv7sgYHBvaW50c2Ag5ZCE6aG555qEIGB5YO+8m2BCRVpJRVJgIOe/uyBgY29udHJvbHNgIOeahOWlh+aVsOS4i+agh+OAgiBgcm90YXRpb25gIC8gYGlzTWlycm9yYCAvIGB6SW5kZXhgIOS4juaJgOacieW5heWAvOWtl+autSoq5LiN57+7KirjgIIgfAp8IGJ1c0VudHJ5IHwgeyBbaWQ6IHN0cmluZ106IFtUU2NoQnVzRW50cnldKC4uL1JFRkVSRU5DRS90LXNjaC1idXMtZW50cnkubWQpIH0gfCDinJMgfCAtIHwgIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LWJ1cy5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxvY2tlZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB6SW5kZXhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgYnVzRW50cnlgOiDlv4XpnIDlrZfmrrUgfAp8IGVudW0gfCBFUlJPUiB8IGB5QXhpc0RpcmVjdGlvbmA6IOWFgeiuuOWAvDogdXAsIGRvd24gfAoKIyMjIOWuueWZqOaIkOWRmAoK5q2k5Zu+5YWD5L2c5Li65a655Zmo77yM5YyF5ZCr5Lul5LiL5oiQ5ZGY5Zu+5YWD57G75Z6L77yaCgotIOaIkOWRmOWbvuWFg+exu+WeizogW1RTY2hMaW5lXSguLi8uLi9wcmltaXRpdmVzL1NDSF9QQUdFL2xpbmUubWQpCi0g5oiQ5ZGY5Zu+5YWD5Lit55qE5YWz6IGU5a2X5q61OiBgbGluZUdyb3VwYCAo5oyH5ZCR5a655ZmoIGlkKQoKQlVTIOWMheWQq+WkmuS4qiBMSU5F77yM5q+P5LiqIExJTkUg55qEIGxpbmVHcm91cCDlv4XpobvmjIflkJEgQlVTIOeahCBpZAoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU0NIX1BBR0UvdC1idXMubWQpCgo=
+# TBus
+
+> 返回 [SCH_PAGE 图元索引](../../documents/SCH_PAGE.md)
+
+## 定义
+
+总线组
+
+【联动增删·必须成组操作】BUS 与其成员 LINE、成员 ATTR 是**同一生命周期**：
+**新增 BUS 时必须一并写出它的 LINE；删除 BUS 时必须一并删除它的 LINE 与 ATTR**。
+`lineGroup` 是必填字段，成员 LINE 无法脱离组独立存在，只删 BUS 会留下悬空引用。
+
+成员类型只列 [TSchLine](./line.md)：`ATTR` **亦属同一生命周期**（要一并增删），但它是经 `parentId`
+指向本组 id 的（**`ATTR` 上没有 `lineGroup`**），**不走 `lineGroup`**，故不算成员类型。
+
+本行的 `id` 由编辑器生成（随机 16 位小写十六进制），成员 LINE 的 `lineGroup` 就指向它；
+图元 id 的几类形态与判别见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) |  | - | 分组编号；**两种「未成组」形态都表示未成组**： - **3.0 写盘时该键根本不存在**：写入端取 `model.combination?.id`，未成组即 `undefined`， 经 `JSON.stringify` 后整键被丢弃，消费方须**按可选键处理**； - **`""` 只出现在 2.0 迁移数据里**（2.0 → 3.0 转换腿原样带着它）。 ⇒ 类型上标为**可选**（`groupId?:`），与写盘端「未成组不产出该键」一致。 |
+| locked | `boolean` | ✓ | - | 是否锁定。 ⚠️ **原理图侧目前只是数据字段**：pro-sch 里没有任何按它拦截拖拽 / 删除 / 改大小 / 改形状的实现（连「锁定 / 解锁」命令本身都是空实现，只 publish 属性面板刷新）。 那四条行为特征只在 **PCB / 面板**侧落实。生成数据时照常写入本字段， 但**不要指望原理图端会因为它而禁止操作**。 |
+| zIndex | `number \| null` | ✓ | - | 同层内的叠放次序：渲染排序键，数值越小越靠下（格式里没有高度语义） |
+| yAxisDirection | [TYAxisDirection](../REFERENCE/ty-axis-direction.md) |  | - | Y 轴方向标记：**仅 eprj3 本地文件格式会带**，读盘时被剥离。 取值：`up` = **笛卡尔坐标系（Y 向上）**，本行坐标已按它写出（本地文件固定用它），`down` = **屏幕坐标系（Y 向下）**（编辑器内部与云端的常态） ——**字段缺失等价于它**，两者是同一件事；两套坐标系下同一个形状的 y **互为相反数**。完整语义见 [TYAxisDirection](../REFERENCE/ty-axis-direction.md)。 ⚠️ 本基类被多个图元继承，**各自被翻转的字段不同**——完整对照表见 [TYAxisDirection](../REFERENCE/ty-axis-direction.md)。 本基类直接覆盖的：`ATTR`/`TEXT`/`PIN`/`COMPONENT` 翻 `y`；`OBJ`/`TABLE` 翻 `startY`； `ARC` 翻 `startY`/`referY`/`endY`；`CIRCLE`/`ELLIPSE` 翻 `centerY` + 内嵌 `text.y`； `RECT` 翻 `dotY1`/`dotY2` + `text.y`；`MASK_REGION` 翻 `dotY1`/`dotY2`；`POLY` 翻 `points` 各项的 `y`；`BEZIER` 翻 `controls` 的奇数下标。 `rotation` / `isMirror` / `zIndex` 与所有幅值字段**不翻**。 |
+| busEntry | { [id: string]: [TSchBusEntry](../REFERENCE/t-sch-bus-entry.md) } | ✓ | - |  |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-bus.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `busEntry`: 必需字段 |
+| enum | ERROR | `yAxisDirection`: 允许值: up, down |
+
+### 容器成员
+
+此图元作为容器，包含以下成员图元类型：
+
+- 成员图元类型: [TSchLine](../../primitives/SCH_PAGE/line.md)
+- 成员图元中的关联字段: `lineGroup` (指向容器 id)
+
+BUS 包含多个 LINE，每个 LINE 的 lineGroup 必须指向 BUS 的 id
+
+## 示例
+
+→ [查看示例](../../examples/SCH_PAGE/t-bus.md)
+

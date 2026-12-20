@@ -1,1 +1,110 @@
-IyBFUE5MXF9MYXllckZpeGVkU2NoZW1lIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zu65a6a5Zu+5bGC5pa55qGICgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX0xheWVyRml4ZWRTY2hlbWUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkRFRkFVTFQKCjwvdGQ+PHRkPgoKYCdkZWZhdWx0J2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDpu5jorqTmlrnmoYgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkVESVRcX0JPQVJECgo8L3RkPjx0ZD4KCmAnZWRpdEJvYXJkJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnvJbovpHmnb/moYYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkVESVRcX0dMVUUKCjwvdGQ+PHRkPgoKYCdlZGl0R2x1ZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog57yW6L6R6IOM6IO2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpFRElUXF9PUEFDSVRZCgo8L3RkPjx0ZD4KCmAnZWRpdE9wYWNpdHknYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOe8lui+kemBrueblgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRURJVFxfUFJJTlQKCjwvdGQ+PHRkPgoKYCdlZGl0UHJpbnQnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOe8lui+keaJk+WNsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRURJVFxfU0lNVUxBVElPTlxfTElHSFQKCjwvdGQ+PHRkPgoKYCdlZGl0U2ltdWxhdGlvbkxpZ2h0J2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnvJbovpHnga/lhYnku7/nnJ8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK57yW6L6R5Zmo5YaF572u55qE5Yeg5aWX5Zu+5bGC54q25oCB6aKE6K6+77yM5oyJ5b2T5LiL6KaB6LCD55qE5bel6Im6546v6IqC5YiS5YiG77yI57yW6L6R5p2/5qGG44CB57yW6L6R5omT5Y2w44CB57yW6L6R6YGu55uW562J77yJ77yb6Ieq5a6a5LmJ5pa55qGI5LiN55So6L+Z6YeM55qE5Y+W5YC877yM55u05o6l55So5pa55qGI5ZCN
+# EPNL\_LayerFixedScheme enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+固定图层方案
+
+## Signature
+
+```typescript
+enum EPNL_LayerFixedScheme
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DEFAULT
+
+</td><td>
+
+`'default'`
+
+</td><td>
+
+**_(ALPHA)_** 默认方案
+
+</td></tr>
+<tr><td>
+
+EDIT\_BOARD
+
+</td><td>
+
+`'editBoard'`
+
+</td><td>
+
+**_(ALPHA)_** 编辑板框
+
+</td></tr>
+<tr><td>
+
+EDIT\_GLUE
+
+</td><td>
+
+`'editGlue'`
+
+</td><td>
+
+**_(ALPHA)_** 编辑背胶
+
+</td></tr>
+<tr><td>
+
+EDIT\_OPACITY
+
+</td><td>
+
+`'editOpacity'`
+
+</td><td>
+
+**_(ALPHA)_** 编辑遮盖
+
+</td></tr>
+<tr><td>
+
+EDIT\_PRINT
+
+</td><td>
+
+`'editPrint'`
+
+</td><td>
+
+**_(ALPHA)_** 编辑打印
+
+</td></tr>
+<tr><td>
+
+EDIT\_SIMULATION\_LIGHT
+
+</td><td>
+
+`'editSimulationLight'`
+
+</td><td>
+
+**_(ALPHA)_** 编辑灯光仿真
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+编辑器内置的几套图层状态预设，按当下要调的工艺环节划分（编辑板框、编辑打印、编辑遮盖等）；自定义方案不用这里的取值，直接用方案名

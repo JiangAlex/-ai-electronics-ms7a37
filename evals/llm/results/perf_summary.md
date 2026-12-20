@@ -1,1 +1,48 @@
-IyDmjqjnkIbmlYjog73lvZnnuL3vvIhUYXNrIDXvvIkKCuS4u+apn++8mk1TLTdBMzfvvIxSeXplbiA1IDE2MDDvvIg2Qy8xMlTvvInjgIE3NiBHQiBERFI044CBUlRYIDQwNjAgOCBHQu+8iOmpheWLlSA1OTUuODTvvInjgIIKbGxhbWEuY3BwIGNvbW1pdCBgOTBhNjU2MmNkYO+8iGJ1aWxkIDEzMDQy77yJ77yMQ1VEQSAxMi4077yMYC1mYSBvbiAtbmdsIDk5IC0tdGhyZWFkcyA2YOOAggrlhanlgIvmqKHlnovnmoYgVW5zbG90aCBVRC1RNF9LX1hM44CCCgojIyAxLiBsbGFtYS1iZW5jaO+8iDMg5qyh5bmz5Z2H77yMdG9rZW4v56eS77yJCgp8IOaooeWeiyB8IOioreWumiB8IHBwNTEyIHwgcHA4MTkyIHwgcHAzMjc2OCB8IHRnMTI4IHwgdGcxMjggQDMyayDmt7HluqYgfCDpoa/lrZjls7DlgLwgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBRd2VuMy0zMEItQTNCLUluc3RydWN0LTI1MDcgfCBuY21vZSAzNu+8jEtWIHE4XzAgfCAzMjcuNiB8IDMyOC4wIHwgMzAyLjcgfCAyNy4wIHwgMTYuNyB8IDcxNTMgTWlC77yIMzJr77yJIHwKfCBRd2VuMy0zMEItQTNCLUluc3RydWN0LTI1MDcgfCBuY21vZSA0MO+8jEtWIHE4XzAgfCAzMDIuOCB8IDMwNS4yIHwgMjgzLjggfCAyNy4xIHwgMTYuNCB8IDU4NDcgTWlC77yIMzJr77yJIHwKfCBRd2VuMy0zMEItQTNCLUluc3RydWN0LTI1MDcgfCBuY21vZSAzMiB8IOmhr+WtmOS4jei2syB8IHwgfCB8IHwgfAp8IFF3ZW40LTM1Qi1BM0IgfCBuY21vZSA0MO+8jGVuZ3JhbSDmlL4gQ1BV77yIbW1hcOOAgWxhennvvIkgfCAyNzcuOCB8IDMwOS44IHwgMzA0LjYgfCAyNi4wIHwgKioyNS4yKiogfCA0MDMzIE1pQu+8iDMya++8iSB8CgotIFF3ZW4zIOeahCBuY21vZSAzNiDlj6rlv6vntIQgOCXvvIzkvYbmnI3li5nopoHplosgNjRrIOS4iuS4i+aWh++8jEtWIOWkmiAxLjYgR0Ig5pyD6LaF6YGOIDggR0LvvIzmraPlvI/mnI3li5nnlKggNDDjgIIKLSBRd2VuNCDnmoQgbmNtb2UgMzQg5Zyo5pyN5YuZ5ZWf5YuV5pmC5bCx6aGv5a2Y5LiN6Laz77yM55SoIDQw44CCCi0gbGxhbWEtYmVuY2gg5LiN5pSv5o+0IE1UUO+8jFF3ZW40IOeahOeUn+aIkOmAn+W6puWPpuimi+S4i+aWuSBBUEkg5a+m5ris44CCCi0g6ZW35LiK5LiL5paH5pmCIFF3ZW40IOeUn+aIkOW5vuS5juS4jeiuiuaFou+8iDI2LjDihpIyNS4y77yJ77yMUXdlbjMg5o6JIDM5Je+8iDI3LjHihpIxNi4077yJ77yM5L6G6IeqIFF3ZW40IOeahOe3muaAp+azqOaEj+WKm+OAggoKIyMgMi4g55yf5a+mIEhlcm1lcyDoq4vmsYLnmoTnrKzkuIDlgIvlrZfnrYnlvoXmmYLplpPvvIhUVEZU77yJCgroq4vmsYLlhaflrrnvvJpgYWllLWxvY2FsbW9kZWwtdGVzdGAg55qE5LiA5qyh55yf5a+m6KuL5rGC77yIYEhFUk1FU19EVU1QX1JFUVVFU1RTPTFgIOWPluW+l++8ie+8jApzeXN0ZW0gcHJvbXB0IOWKoCAyOCDlgIvlt6XlhbflrprnvqnvvIzntIQgMTcuN2sgdG9rZW7jgIJgY2FjaGVfcHJvbXB0PWZhbHNlYO+8jOavj+mghSAyIOasoeOAggoKfCDmqKHlnosgfCDmnI3li5noqK3lrpogfCBUVEZUIHwg6K6A5o+Q56S66YCf5bqmIHwg6aGv5a2YIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgUXdlbjQgfCB1YiA1MTLvvIxNVFAgfCAxMDIuMCBzIHwgMTc0IHQvcyB8IDYuMCBHQiB8CnwgUXdlbjQgfCB1YiA1MTLvvIzkuI3plosgTVRQIHwgMTAxLjkgcyB8IDE3NCB0L3MgfCA2LjAgR0IgfAp8IFF3ZW40IHwgdWIgNTEy77yMTVRQ77yMbW9lLWNhY2hlIDE1MDAgTWlCIHwgOTcuMCBzIHwgMTgyIHQvcyB8IDcuNSBHQu+8iOeUn+aIkOmZjeWIsCAxNeKAkzIwIHQvc++8iSB8CnwgUXdlbjQgfCB1YiAyMDQ4IHwg6aGv5a2Y5LiN6Laz77yI5pyN5YuZ55W25o6J77yJIHwgfCB8CnwgKipRd2VuNCoqIHwgKip1YiAxMDI077yMTVRQ77yI5o6h55So77yJKiogfCAqKjYwLjUgcyoqIHwgKioyOTIgdC9zKiogfCA2LjQgR0IgfAp8IFF3ZW4zLUluc3RydWN0IHwgdWIgNTEyIHwgNjUuMyBzIHwgMjcyIHQvcyB8IDcuMyBHQiB8CnwgKipRd2VuMy1JbnN0cnVjdCoqIHwgKip1YiAxMDI077yI5o6h55So77yJKiogfCAqKjM5LjcgcyoqIHwgKio0NDggdC9zKiogfCA3LjUgR0IgfAoKUXdlbjMtVGhpbmtpbmcg6IiHIEluc3RydWN0IOaetuani+ebuOWQjO+8jOiugOaPkOekuumAn+W6puimlueCuuebuOWQjO+8jOacqumHjea4rOOAggoKIyMgMy4g55Sf5oiQ6YCf5bqm77yIQVBJIOWvpua4rO+8jOefreWbnuetlO+8iQoKLSBRd2VuNCDplosgTVRQ77yIZHJhZnQgMu+8ie+8mue0hCAyNuKAkzMxIHQvc++8jOaOqOa4rOaOpeWPl+eOh+e0hCA3MOKAkzg1JeOAggotIFF3ZW4zLUluc3RydWN077ya57SEIDI0IHQvc++8m1F3ZW4zLVRoaW5raW5n77ya57SEIDI0IHQvc+OAggoKIyMgNC4g57WQ6KuWCgotIOiugCBIZXJtZXMg55qE6ZW35o+Q56S677yaUXdlbjMg5q+UIFF3ZW40IOW/q++8iDQwIOenkuWwjSA2MCDnp5LvvInjgIIKLSDplbflsI3oqbHlvoznmoTnlJ/miJDpgJ/luqbvvJpRd2VuNCDovIPnqanlrprvvIgzMmsg5rex5bqm5LuN5pyJIDI1IHQvc++8jFF3ZW4zIOWPquWJqSAxNiB0L3PvvInjgIIKLSDlhanogIXmr4/mrKEgSGVybWVzIOWRvOWPq+mDveiHs+WwkeimgeetiSA0MOKAkzYwIOenkuaJjeWHuuesrOS4gOWAi+Wtl++8m2xsYW1hLXNlcnZlciDpoJDoqK3mnIkgcHJvbXB0IGNhY2hl77yMCiAg5ZCM5LiA5YCLIHNlc3Npb24g55qE5b6M57qM5ZG85Y+r5Y+q6ZyA6JmV55CG5paw5aKe55qE6YOo5YiG77yM5a+m6Zqb5pyD5b+r5b6I5aSa77yIVGFzayA4IOWvpua4rO+8ieOAggo=
+# 推理效能彙總（Task 5）
+
+主機：MS-7A37，Ryzen 5 1600（6C/12T）、76 GB DDR4、RTX 4060 8 GB（驅動 595.84）。
+llama.cpp commit `90a6562cd`（build 13042），CUDA 12.4，`-fa on -ngl 99 --threads 6`。
+兩個模型皆 Unsloth UD-Q4_K_XL。
+
+## 1. llama-bench（3 次平均，token/秒）
+
+| 模型 | 設定 | pp512 | pp8192 | pp32768 | tg128 | tg128 @32k 深度 | 顯存峰值 |
+|---|---|---|---|---|---|---|---|
+| Qwen3-30B-A3B-Instruct-2507 | ncmoe 36，KV q8_0 | 327.6 | 328.0 | 302.7 | 27.0 | 16.7 | 7153 MiB（32k） |
+| Qwen3-30B-A3B-Instruct-2507 | ncmoe 40，KV q8_0 | 302.8 | 305.2 | 283.8 | 27.1 | 16.4 | 5847 MiB（32k） |
+| Qwen3-30B-A3B-Instruct-2507 | ncmoe 32 | 顯存不足 | | | | | |
+| Qwen4-35B-A3B | ncmoe 40，engram 放 CPU（mmap、lazy） | 277.8 | 309.8 | 304.6 | 26.0 | **25.2** | 4033 MiB（32k） |
+
+- Qwen3 的 ncmoe 36 只快約 8%，但服務要開 64k 上下文，KV 多 1.6 GB 會超過 8 GB，正式服務用 40。
+- Qwen4 的 ncmoe 34 在服務啟動時就顯存不足，用 40。
+- llama-bench 不支援 MTP，Qwen4 的生成速度另見下方 API 實測。
+- 長上下文時 Qwen4 生成幾乎不變慢（26.0→25.2），Qwen3 掉 39%（27.1→16.4），來自 Qwen4 的線性注意力。
+
+## 2. 真實 Hermes 請求的第一個字等待時間（TTFT）
+
+請求內容：`aie-localmodel-test` 的一次真實請求（`HERMES_DUMP_REQUESTS=1` 取得），
+system prompt 加 28 個工具定義，約 17.7k token。`cache_prompt=false`，每項 2 次。
+
+| 模型 | 服務設定 | TTFT | 讀提示速度 | 顯存 |
+|---|---|---|---|---|
+| Qwen4 | ub 512，MTP | 102.0 s | 174 t/s | 6.0 GB |
+| Qwen4 | ub 512，不開 MTP | 101.9 s | 174 t/s | 6.0 GB |
+| Qwen4 | ub 512，MTP，moe-cache 1500 MiB | 97.0 s | 182 t/s | 7.5 GB（生成降到 15–20 t/s） |
+| Qwen4 | ub 2048 | 顯存不足（服務當掉） | | |
+| **Qwen4** | **ub 1024，MTP（採用）** | **60.5 s** | **292 t/s** | 6.4 GB |
+| Qwen3-Instruct | ub 512 | 65.3 s | 272 t/s | 7.3 GB |
+| **Qwen3-Instruct** | **ub 1024（採用）** | **39.7 s** | **448 t/s** | 7.5 GB |
+
+Qwen3-Thinking 與 Instruct 架構相同，讀提示速度視為相同，未重測。
+
+## 3. 生成速度（API 實測，短回答）
+
+- Qwen4 開 MTP（draft 2）：約 26–31 t/s，推測接受率約 70–85%。
+- Qwen3-Instruct：約 24 t/s；Qwen3-Thinking：約 24 t/s。
+
+## 4. 結論
+
+- 讀 Hermes 的長提示：Qwen3 比 Qwen4 快（40 秒對 60 秒）。
+- 長對話後的生成速度：Qwen4 較穩定（32k 深度仍有 25 t/s，Qwen3 只剩 16 t/s）。
+- 兩者每次 Hermes 呼叫都至少要等 40–60 秒才出第一個字；llama-server 預設有 prompt cache，
+  同一個 session 的後續呼叫只需處理新增的部分，實際會快很多（Task 8 實測）。

@@ -1,1 +1,80 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQTSByZWFkLW9ubHkgcHJvYmU6IGJ1aWxkIHRoZSBTSEEtMjU2IC8gc2l6ZSB0YWJsZSBmb3IgdGhlIGdsb2JhbCBkYXRhc2hlZXQKbGlicmFyeSBhbmQgbWF0Y2ggZWFjaCBtaWdyYXRlZCBmaWxlIGJhY2sgdG8gaXRzIHNvdXJjZSBmaWxlLgoKUmVhZC1vbmx5LiBEb2VzIG5vdCBtb2RpZnkgdGhlIGF1dGhvcml0eSByZXBvLgoiIiIKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNyIpCkFVVEggPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lciIpCkxJQiA9IFJPT1QgLyAic2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzIgoKCmRlZiBzaGEyNTYocDogUGF0aCkgLT4gc3RyOgogICAgaCA9IGhhc2hsaWIuc2hhMjU2KCkKICAgIHdpdGggcC5vcGVuKCJyYiIpIGFzIGY6CiAgICAgICAgZm9yIGNodW5rIGluIGl0ZXIobGFtYmRhOiBmLnJlYWQoMSA8PCAyMCksIGIiIik6CiAgICAgICAgICAgIGgudXBkYXRlKGNodW5rKQogICAgcmV0dXJuIGguaGV4ZGlnZXN0KCkKCgpkZWYgaXNfcGRmKHA6IFBhdGgpIC0+IGJvb2w6CiAgICB3aXRoIHAub3BlbigicmIiKSBhcyBmOgogICAgICAgIHJldHVybiBmLnJlYWQoNSkgPT0gYiIlUERGLSIKCgpkZWYgcGRmX3RhaWxfb2socDogUGF0aCkgLT4gYm9vbDoKICAgICIiIkEgcmVhbCBQREYgZW5kcyB3aXRoICUlRU9GIG5lYXIgdGhlIGVuZC4iIiIKICAgIHNpemUgPSBwLnN0YXQoKS5zdF9zaXplCiAgICB3aXRoIHAub3BlbigicmIiKSBhcyBmOgogICAgICAgIGYuc2VlayhtYXgoMCwgc2l6ZSAtIDIwNDgpKQogICAgICAgIHJldHVybiBiIiUlRU9GIiBpbiBmLnJlYWQoKQoKCiMgLS0tLSBsaWJyYXJ5IGZpbGVzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KbGliID0gc29ydGVkKHAgZm9yIHAgaW4gTElCLml0ZXJkaXIoKSBpZiBwLmlzX2ZpbGUoKSkKbGliX3Jvd3MgPSBbXQpmb3IgcCBpbiBsaWI6CiAgICBsaWJfcm93cy5hcHBlbmQoewogICAgICAgICJuYW1lIjogcC5uYW1lLAogICAgICAgICJzaXplIjogcC5zdGF0KCkuc3Rfc2l6ZSwKICAgICAgICAic2hhMjU2Ijogc2hhMjU2KHApLAogICAgICAgICJleHQiOiBwLnN1ZmZpeC5sb3dlcigpLAogICAgfSkKCiMgLS0tLSBpbmRleCBieSBoYXNoIGFjcm9zcyB0aGUgYXV0aG9yaXR5IHJlcG8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0Kc3JjX2luZGV4ID0ge30KZm9yIGRpcnBhdGgsIGRpcm5hbWVzLCBmaWxlbmFtZXMgaW4gb3Mud2FsayhBVVRIKToKICAgIGRpcm5hbWVzWzpdID0gW2QgZm9yIGQgaW4gZGlybmFtZXMgaWYgZCBub3QgaW4gKCIuZ2l0IiwpXQogICAgZm9yIGZuIGluIGZpbGVuYW1lczoKICAgICAgICBmcCA9IFBhdGgoZGlycGF0aCkgLyBmbgogICAgICAgIHRyeToKICAgICAgICAgICAgaWYgZnAuc3RhdCgpLnN0X3NpemUgPT0gMDoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGggPSBzaGEyNTYoZnApCiAgICAgICAgZXhjZXB0IE9TRXJyb3I6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgc3JjX2luZGV4LnNldGRlZmF1bHQoaCwgW10pLmFwcGVuZChzdHIoZnAucmVsYXRpdmVfdG8oQVVUSCkpKQoKb3V0ID0gewogICAgImxpYnJhcnlfZGlyIjogc3RyKExJQiksCiAgICAibGlicmFyeV9maWxlX2NvdW50IjogbGVuKGxpYl9yb3dzKSwKICAgICJsaWJyYXJ5IjogbGliX3Jvd3MsCiAgICAic291cmNlX2hhc2hfaW5kZXgiOiB7azogdiBmb3IgaywgdiBpbiBzb3J0ZWQoc3JjX2luZGV4Lml0ZW1zKCkpfSwKfQoKZGVzdCA9IFJPT1QgLyAicHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvbG9ncy92ZXJpZnkvcG1fcHJvYmUvZHNfaGFzaF9wcm9iZS5qc29uIgpkZXN0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCmRlc3Qud3JpdGVfdGV4dChqc29uLmR1bXBzKG91dCwgaW5kZW50PTEsIGVuc3VyZV9hc2NpaT1GYWxzZSkpCnByaW50KGYibGlicmFyeSBmaWxlczoge2xlbihsaWJfcm93cyl9IikKcHJpbnQoZiJkaXN0aW5jdCBzb3VyY2UgaGFzaGVzIGluIGF1dGhvcml0eSByZXBvOiB7bGVuKHNyY19pbmRleCl9IikKZm9yIHIgaW4gbGliX3Jvd3M6CiAgICBtYXRjaGVzID0gc3JjX2luZGV4LmdldChyWyJzaGEyNTYiXSwgW10pCiAgICB0YWcgPSAiOyAiLmpvaW4obWF0Y2hlc1s6M10pIGlmIG1hdGNoZXMgZWxzZSAiPG5vIGV4YWN0IHNvdXJjZSBtYXRjaD4iCiAgICBwcmludChmIiAge3JbJ25hbWUnXTo8NjJ9IHtyWydzaXplJ106Pjl9IHtyWydzaGEyNTYnXVs6MTZdfSAge3RhZ30iKQpwcmludChmIndyaXR0ZW46IHtkZXN0fSIpCg==
+#!/usr/bin/env python3
+"""PM read-only probe: build the SHA-256 / size table for the global datasheet
+library and match each migrated file back to its source file.
+
+Read-only. Does not modify the authority repo.
+"""
+import hashlib
+import json
+import os
+import subprocess
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+AUTH = Path("/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner")
+LIB = ROOT / "shared/reference/datasheets"
+
+
+def sha256(p: Path) -> str:
+    h = hashlib.sha256()
+    with p.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def is_pdf(p: Path) -> bool:
+    with p.open("rb") as f:
+        return f.read(5) == b"%PDF-"
+
+
+def pdf_tail_ok(p: Path) -> bool:
+    """A real PDF ends with %%EOF near the end."""
+    size = p.stat().st_size
+    with p.open("rb") as f:
+        f.seek(max(0, size - 2048))
+        return b"%%EOF" in f.read()
+
+
+# ---- library files -------------------------------------------------
+lib = sorted(p for p in LIB.iterdir() if p.is_file())
+lib_rows = []
+for p in lib:
+    lib_rows.append({
+        "name": p.name,
+        "size": p.stat().st_size,
+        "sha256": sha256(p),
+        "ext": p.suffix.lower(),
+    })
+
+# ---- index by hash across the authority repo -----------------------
+src_index = {}
+for dirpath, dirnames, filenames in os.walk(AUTH):
+    dirnames[:] = [d for d in dirnames if d not in (".git",)]
+    for fn in filenames:
+        fp = Path(dirpath) / fn
+        try:
+            if fp.stat().st_size == 0:
+                continue
+            h = sha256(fp)
+        except OSError:
+            continue
+        src_index.setdefault(h, []).append(str(fp.relative_to(AUTH)))
+
+out = {
+    "library_dir": str(LIB),
+    "library_file_count": len(lib_rows),
+    "library": lib_rows,
+    "source_hash_index": {k: v for k, v in sorted(src_index.items())},
+}
+
+dest = ROOT / "projects/esp32s3-barcode-scanner/logs/verify/pm_probe/ds_hash_probe.json"
+dest.parent.mkdir(parents=True, exist_ok=True)
+dest.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+print(f"library files: {len(lib_rows)}")
+print(f"distinct source hashes in authority repo: {len(src_index)}")
+for r in lib_rows:
+    matches = src_index.get(r["sha256"], [])
+    tag = "; ".join(matches[:3]) if matches else "<no exact source match>"
+    print(f"  {r['name']:<62} {r['size']:>9} {r['sha256'][:16]}  {tag}")
+print(f"written: {dest}")

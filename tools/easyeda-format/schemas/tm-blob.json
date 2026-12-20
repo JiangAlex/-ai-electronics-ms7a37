@@ -1,1 +1,19 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJmaWxlbmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaWh+S7tuWQjSIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiY29udGVudCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS6jOi/m+WItuWGheWuuSIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJmaWxlbmFtZSIsCiAgICAiY29udGVudCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLkuozov5vliLbmlbDmja4gTUVUQSDnsbvlnotcblxu44CQaWQg6KeE5YiZIOKAlOKAlCAqKuWGheWuueWvu+WdgCoq44CRaWQgPSAqKmBzaGEyNTYoY29udGVudClgIOeahOWNgeWFrei/m+WItu+8jDY0IOWtl+espioq77ybXG4qKuWTiOW4jOWvueixoeaYryBgY29udGVudGAg5Y6f5paH77yIZGF0YSBVUkwg5a2X56ym5Liy77yJ77yM5LiN5piv6Kej56CB5ZCO55qE5LqM6L+b5Yi2Kipcbu+8iOingSBgc2hhMjU2SGFzaChjb250ZW50KWDvvInjgIJcblxu55Sx5q2k5o6o5Ye65LiJ5p2h5a6e55So5oCn6LSo77yaXG4tICoq5ZCM5LiA5Lu95YaF5a655b+F5b6X5ZCM5LiA5LiqIGlkKiog4oCU4oCUIOebmOS4iuS4jeS8muS4uuWQjOS4gOW8oOWbvuWtmOS4pOS7ve+8m1xuLSAqKuaUueS4gOS4quWtl+iKgiBpZCDlsLHlj5gqKiDigJTigJQg6KaB5o2i5Zu+5bCx5YaZ5LiA5p2hKirmlrAgaWQg55qE5paw6KGMKirvvIzml6fooYzmjInmma7pgJrljp/lrZDliKDpmaTvvIjnva7nqbrkuLLvvInvvJtcbi0g5Yir55qE5Zu+5YWD5byV55So5a6D5pe2KirlrZjnmoTlsLHmmK/ov5nkuKogaWQqKu+8jOW8leeUqOW9ouaAgeS4pOenje+8mioq5aSW6ZO+KiogYGJsb2I6PGlkPmDjgIFcbiAg5oiW5oqK5pW05LiqIGBkYXRhOmAg5LiyKirlhoXltYwqKuWcqOWtl+autemHjO+8iOingeWQhOWbvuWFgyBgcGF0aGAgLyBgZmlsbENvbG9yYCDnmoQgYEBwYXR0ZXJuYO+8ieOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "filename": {
+      "description": "文件名",
+      "type": "string"
+    },
+    "content": {
+      "description": "二进制内容",
+      "type": "string"
+    }
+  },
+  "required": [
+    "filename",
+    "content"
+  ],
+  "description": "二进制数据 META 类型\n\n【id 规则 —— **内容寻址**】id = **`sha256(content)` 的十六进制，64 字符**；\n**哈希对象是 `content` 原文（data URL 字符串），不是解码后的二进制**\n（见 `sha256Hash(content)`）。\n\n由此推出三条实用性质：\n- **同一份内容必得同一个 id** —— 盘上不会为同一张图存两份；\n- **改一个字节 id 就变** —— 要换图就写一条**新 id 的新行**，旧行按普通原子删除（置空串）；\n- 别的图元引用它时**存的就是这个 id**，引用形态两种：**外链** `blob:<id>`、\n  或把整个 `data:` 串**内嵌**在字段里（见各图元 `path` / `fillColor` 的 `@pattern`）。"
+}

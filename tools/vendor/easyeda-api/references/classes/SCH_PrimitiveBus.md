@@ -1,1 +1,612 @@
-IyBTQ0hcX1ByaW1pdGl2ZUJ1cyBjbGFzcwoKU2NoZW1hdGljICZhbXA7IHN5bWJvbCAvIGJ1cyBwcmltaXRpdmUgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTQ0hfUHJpbWl0aXZlQnVzIGltcGxlbWVudHMgSVNDSF9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVNDSFxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lTQ0hfUHJpbWl0aXZlQVBJLm1kKQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZShidXNOYW1lLCBsaW5lLCBjb2xvciwgbGluZVdpZHRoLCBsaW5lVHlwZSldKC4vU0NIX1ByaW1pdGl2ZUJ1cy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ3JlYXRlIGEgYnVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVsZXRlKHByaW1pdGl2ZUlkcyldKC4vU0NIX1ByaW1pdGl2ZUJ1cy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogRGVsZXRlIHRoZSBidXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXQocHJpbWl0aXZlSWRzKV0oLi9TQ0hfUHJpbWl0aXZlQnVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgdGhlIGJ1cwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldChwcmltaXRpdmVJZHMpXSguL1NDSF9QcmltaXRpdmVCdXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCB0aGUgYnVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsKCldKC4vU0NIX1ByaW1pdGl2ZUJ1cy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IGFsbCBidXNlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbFByaW1pdGl2ZUlkKCldKC4vU0NIX1ByaW1pdGl2ZUJ1cy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IHRoZSBwcmltaXRpdmUgSURzIG9mIGFsbCBidXNlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGlmeShwcmltaXRpdmVJZCwgcHJvcGVydHkpXSguL1NDSF9QcmltaXRpdmVCdXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIE1vZGlmeSB0aGUgYnVzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGUKCiMgU0NIXF9QcmltaXRpdmVCdXMuY3JlYXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDcmVhdGUgYSBidXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjcmVhdGUoCglidXNOYW1lOiBzdHJpbmcsCglsaW5lOiBBcnJheTxudW1iZXI+IHwgQXJyYXk8QXJyYXk8bnVtYmVyPj4sCgljb2xvcj86IHN0cmluZyB8IG51bGwsCglsaW5lV2lkdGg/OiBudW1iZXIgfCBudWxsLAoJbGluZVR5cGU/OiBFU0NIX1ByaW1pdGl2ZUxpbmVUeXBlIHwgbnVsbCwKKTogUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZUJ1cyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmJ1c05hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkJ1cyBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpsaW5lCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O251bWJlciZndDsgXHwgQXJyYXkmbHQ7QXJyYXkmbHQ7bnVtYmVyJmd0OyZndDsKCjwvdGQ+PHRkPgoKUG9seWxpbmUgY29vcmRpbmF0ZSBncm91cC4gRWFjaCBzZWdtZW50IGlzIGEgY29udGludW91cyBsaW5lIGRlc2NyaWJlZCBieSBgW3gxLCB5MSwgeDIsIHkyLCB4MywgeTNdYDwhLS0gLS0+LiBJZiB0aGUgcG9seWxpbmVzIGhhdmUgbm8gY29ubmVjdGlvbiB0byBlYWNoIG90aGVyLCB0aGUgY3JlYXRpb24gd2lsbCBmYWlsLiBFeGFtcGxlcyBmb3IgdGhlIHR5cGUgYEFycmF5PEFycmF5PG51bWJlcj4+YDwhLS0gLS0+OiAxLiBgW1tdLCBbMCwgMCwgMCwgMV1dYCAtIHNlZ21lbnQgMSBoYXMgbm8gcGF0aCwgaW52YWxpZDsgMi4gYFtbMV0sIFswLCAwLCAwLCAxXV1gIC0gc2VnbWVudCAxIG9ubHkgaGFzIHgsIG1pc3NpbmcgeSwgaW52YWxpZDsgMy4gYFtbMCwgMCwgLTEsIDBdLCBbMCwgMCwgMSwgMV1dYCAtIHNlZ21lbnQgMSBpcyBhIGhvcml6b250YWwgbGluZSBidXQgc2VnbWVudCAyIGlzIGEgZGlhZ29uYWwgbGluZSwgaW52YWxpZDsgNC4gYFtbMCwgMCwgLTEsIDAsIC0xLCAxXSwgWzAsIDEsIDEsIDFdXWAgLSB0aGUgdHdvIHNlZ21lbnRzIGhhdmUgbm8gY29ubmVjdGlvbiwgaW52YWxpZDsgNS4gYFtbMSwgMV0sIFsxLCAyLCAyLCAyXV1gIC0gc2VnbWVudCAxIGhhcyBvbmx5IG9uZSBwb2ludCwgaWdub3JlZDsgc2VnbWVudCAyIGlzIGEgaG9yaXpvbnRhbCBzZWdtZW50LCBhbmQgdGhlIGZpbmFsIHBhdGgga2VlcHMgb25seSBzZWdtZW50IDIsIHZhbGlkOyA2LiBgW1sxLCAxXSwgWzEsIDJdXWAgLSBzZWdtZW50IDEgaGFzIG9ubHkgb25lIHBvaW50LCBpZ25vcmVkOyBzZWdtZW50IDIgaXMgYWxzbyBpZ25vcmVkLCBhbmQgdGhlIGZpbmFsIHBhdGggaXMgZW1wdHksIGludmFsaWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNvbG9yCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBCdXMgY29sb3IuIGBudWxsYCBpbmRpY2F0ZXMgdGhlIGRlZmF1bHQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpbmVXaWR0aAoKPC90ZD48dGQ+CgpudW1iZXIgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTGluZSB3aWR0aCwgcmFuZ2UgYDEtMTBgPCEtLSAtLT4uIGBudWxsYCBpbmRpY2F0ZXMgdGhlIGRlZmF1bHQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpbmVUeXBlCgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVMaW5lVHlwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVMaW5lVHlwZS5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTGluZSB0eXBlLiBgbnVsbGAgaW5kaWNhdGVzIHRoZSBkZWZhdWx0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUJ1c10oLi9JU0NIX1ByaW1pdGl2ZUJ1cy5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQnVzIHByaW1pdGl2ZSBvYmplY3QgIGNsaSAtIOeUu+W4g+WbvuWFg+WIm+W7uumcgOWJjeerr+W3suaJk+W8gOWvueW6lOWbvumhte+8m+WGmeebmOWcuuaZr+ivt+aUueeUqCBbYWRkXSguL1NDSF9Tb3VyY2VQcmltaXRpdmVXaXJlLm1kKQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlJ/miJDpmo/mnLrotbfngrnlnZDmoIfvvIzpgb/lhY3kuI7nlLvluIPkuIrlt7LmnInnmoTmgLvnur/ph43lkIjvvIhTQ0gg5Z2Q5qCH5Y2V5L2NIDEwbWls77yJCmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CgovLyAyLiDliJvlu7rkuIDmnaHkuKTmrrXnm7jov57nmoQgTCDlvaLmgLvnur/vvJrlhYjlkJHlj7Plho3lkJHkuIrvvIzmrrXkuI7mrrXlv4XpobvpppblsL7nm7jov57kuJTlkIToh6rmsLTlubPmiJblnoLnm7QKY29uc3QgYnVzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuY3JlYXRlKAoJJ0RBVEFbMC4uN10nLAoJW1t4LCB5LCB4ICsgNDAwLCB5XSwgW3ggKyA0MDAsIHksIHggKyA0MDAsIHkgKyAyMDBdXSwKCScjRkYwMDAwJywgLy8g5oC757q/6aKc6ImyCgk2LCAvLyDnur/lrr3vvIjojIPlm7QgMS0xMO+8iQoJMSAvLyDnur/lnovvvJoxID0gREFTSEVE77yI6Jma57q/77yJCik7CgovLyAzLiDliJvlu7rnsbvkv53nlZnnjrDlnLrvvIzkuI3liKDpmaTlm77lhYMKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGJ1cy5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpKTsKY29uc29sZS5sb2coJ3ByaW1pdGl2ZVR5cGU6JywgYnVzLmdldFN0YXRlX1ByaW1pdGl2ZVR5cGUoKSk7CmNvbnNvbGUubG9nKCdidXNOYW1lOicsIGJ1cy5nZXRTdGF0ZV9CdXNOYW1lKCkpOwpjb25zb2xlLmxvZygnY29sb3I6JywgYnVzLmdldFN0YXRlX0NvbG9yKCkpOwpjb25zb2xlLmxvZygnbGluZVdpZHRoOicsIGJ1cy5nZXRTdGF0ZV9MaW5lV2lkdGgoKSk7CmBgYAoKIyMjIGRlbGV0ZQoKIyBTQ0hcX1ByaW1pdGl2ZUJ1cy5kZWxldGUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkRlbGV0ZSB0aGUgYnVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKHByaW1pdGl2ZUlkczogc3RyaW5nIHwgSVNDSF9QcmltaXRpdmVCdXMgfCBBcnJheTxzdHJpbmc+IHwgQXJyYXk8SVNDSF9QcmltaXRpdmVCdXM+KTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVNDSFxfUHJpbWl0aXZlQnVzXSguL0lTQ0hfUHJpbWl0aXZlQnVzLm1kKSBcfCBBcnJheSZsdDtzdHJpbmcmZ3Q7IFx8IEFycmF5Jmx0O1tJU0NIXF9QcmltaXRpdmVCdXNdKC4vSVNDSF9QcmltaXRpdmVCdXMubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRCBvZiB0aGUgYnVzIG9yIHRoZSBidXMgcHJpbWl0aXZlIG9iamVjdAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpEZWxldGUgV2hldGhlciB0aGUgb3BlcmF0aW9uIGlzIHN1Y2Nlc3NmdWwKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65Lik5p2h5b6F5Yig6Zmk55qE5rWL6K+V5oC757q/77yI6ZqP5py65Z2Q5qCH6YG/5YWN6YeN5ZCI77yMU0NIIOWdkOagh+WNleS9jSAxMG1pbO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCBidXMxID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuY3JlYXRlKCdEQVRBWzAuLjddJywgW3gsIHksIHggKyA0MDAsIHldKTsKY29uc3QgYnVzMiA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmNyZWF0ZSgnQUREUlswLi4xNV0nLCBbeCwgeSArIDIwMCwgeCArIDQwMCwgeSArIDIwMF0pOwoKLy8gMi4g6K6w5b2V5Yig6Zmk5YmN55qE5oC757q/5pWw6YePCmNvbnN0IGJlZm9yZUNvdW50ID0gKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmdldEFsbCgpKS5sZW5ndGg7CgovLyAzLiDliIbliKvku6UgSUQg5a2X56ym5Liy5ZKM5Zu+5YWD5a+56LGh5Lik56eN5b2i5byP5Yig6Zmk5Lik5p2h5oC757q/CmNvbnN0IGRlbGV0ZWQxID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuZGVsZXRlKGJ1czEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSk7CmNvbnN0IGRlbGV0ZWQyID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuZGVsZXRlKGJ1czIpOwoKLy8gNC4g5Yig6Zmk57G75L+d55WZ546w5Zy677yI5Zu+5YWD5bey5Yig6Zmk77yM5LiN5oGi5aSN77yJCmNvbnN0IGFmdGVyQ291bnQgPSAoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuZ2V0QWxsKCkpLmxlbmd0aDsKCmNvbnNvbGUubG9nKCdkZWxldGVkIGJ5IGlkOicsIGRlbGV0ZWQxKTsKY29uc29sZS5sb2coJ2RlbGV0ZWQgYnkgb2JqZWN0OicsIGRlbGV0ZWQyKTsKY29uc29sZS5sb2coJ2JlZm9yZUNvdW50OicsIGJlZm9yZUNvdW50LCAn4oaSIGFmdGVyQ291bnQ6JywgYWZ0ZXJDb3VudCk7CmBgYAoKIyMjIGdldAoKIyBTQ0hcX1ByaW1pdGl2ZUJ1cy5nZXQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCB0aGUgYnVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KHByaW1pdGl2ZUlkczogc3RyaW5nKTogUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZUJ1cyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUlkcwoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUHJpbWl0aXZlIElEIG9mIHRoZSBidXMsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVCdXNdKC4vSVNDSF9QcmltaXRpdmVCdXMubWQpIFx8IHVuZGVmaW5lZCZndDsKCkJ1cyBwcmltaXRpdmUgb2JqZWN0LCBgdW5kZWZpbmVkYCBpbmRpY2F0ZXMgdGhhdCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rkuKTmnaHmtYvor5XmgLvnur/vvIjpmo/mnLrlnZDmoIfpgb/lhY3ph43lkIjvvIxTQ0gg5Z2Q5qCH5Y2V5L2NIDEwbWls77yJCmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IGJ1czEgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUJ1cy5jcmVhdGUoJ0RBVEFbMC4uN10nLCBbeCwgeSwgeCArIDQwMCwgeV0pOwpjb25zdCBidXMyID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuY3JlYXRlKCdBRERSWzAuLjE1XScsIFt4LCB5ICsgMjAwLCB4ICsgNDAwLCB5ICsgMjAwXSk7CgovLyAyLiDkvKDljZXkuKogSUQg5a2X56ym5Liy77yM6L+U5Zue5Y2V5p2h5oC757q/5a+56LGhCmNvbnN0IHNpbmdsZSA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmdldChidXMxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpOwoKLy8gMy4g5LygIElEIOaVsOe7hO+8jOi/lOWbnuaAu+e6v+WvueixoeaVsOe7hO+8iOS7u+S4gCBJRCDmnKrljLnphY3kuI3lvbHlk43lhbblroPlm77lhYPnmoTov5Tlm57vvIkKY29uc3QgYXJyID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuZ2V0KFtidXMxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksIGJ1czIuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pOwoKLy8gNC4g5riF55CG5rWL6K+V5Zu+5YWD77yI5p+l6K+i57G76ZyA6KaB5riF55CG77yJCmF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmRlbGV0ZShbYnVzMS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLCBidXMyLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCldKTsKCmNvbnNvbGUubG9nKCdzaW5nbGUgYnVzTmFtZTonLCBzaW5nbGUuZ2V0U3RhdGVfQnVzTmFtZSgpKTsKY29uc29sZS5sb2coJ2FycmF5IGxlbmd0aDonLCBhcnIubGVuZ3RoKTsKY29uc29sZS5sb2coJ2J1czIgYnVzTmFtZTonLCBhcnJbMV0uZ2V0U3RhdGVfQnVzTmFtZSgpKTsKYGBgCgojIyMgZ2V0XzEKCiMgU0NIXF9QcmltaXRpdmVCdXMuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgdGhlIGJ1cwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldChwcmltaXRpdmVJZHM6IEFycmF5PHN0cmluZz4pOiBQcm9taXNlPEFycmF5PElTQ0hfUHJpbWl0aXZlQnVzPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUlkcwoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRCBvZiB0aGUgYnVzLCB3aGljaCBjYW4gYmUgYSBzdHJpbmcgb3IgYW4gYXJyYXkgb2Ygc3RyaW5ncy4gSWYgaXQgaXMgYW4gYXJyYXksIGFuIGFycmF5IGlzIGFsc28gcmV0dXJuZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlQnVzXSguL0lTQ0hfUHJpbWl0aXZlQnVzLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkJ1cyBwcmltaXRpdmUgb2JqZWN0OyBhbiBlbXB0eSBhcnJheSBpbmRpY2F0ZXMgdGhhdCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgUmVtYXJrcwoKSWYgbXVsdGlwbGUgcHJpbWl0aXZlIElEcyBhcmUgcGFzc2VkIGluLCBhIHByaW1pdGl2ZSBJRCB0aGF0IGlzIG5vdCBtYXRjaGVkIHdpbGwgbm90IGFmZmVjdCB0aGUgcmV0dXJuIG9mIG90aGVyIHByaW1pdGl2ZXM7IHRoYXQgaXMsIGZld2VyIHByaW1pdGl2ZSBvYmplY3RzIHRoYW4gdGhlIG51bWJlciBvZiBwcmltaXRpdmUgSURzIHBhc3NlZCBpbiBtYXkgYmUgcmV0dXJuZWQuCgojIyMgZ2V0YWxsCgojIFNDSFxfUHJpbWl0aXZlQnVzLmdldEFsbCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IGFsbCBidXNlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbCgpOiBQcm9taXNlPEFycmF5PElTQ0hfUHJpbWl0aXZlQnVzPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlQnVzXSguL0lTQ0hfUHJpbWl0aXZlQnVzLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkJ1cyBwcmltaXRpdmUgb2JqZWN0IGFycmF5CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4gOadoea1i+ivleaAu+e6v+S9nOS4uuafpeaJvuebruagh++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8jFNDSCDlnZDmoIfljZXkvY0gMTBtaWzvvIkKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA4MDAwKTsKY29uc3QgeSA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA4MDAwKTsKY29uc3QgYnVzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuY3JlYXRlKCdEQVRBWzAuLjddJywgW3gsIHksIHggKyA0MDAsIHldKTsKY29uc3QgYnVzSWQgPSBidXMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOiOt+WPluW9k+WJjeWOn+eQhuWbvumhteS4iueahOWFqOmDqOaAu+e6vwpjb25zdCBhbGwgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUJ1cy5nZXRBbGwoKTsKCi8vIDMuIOa4heeQhua1i+ivleWbvuWFg++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUJ1cy5kZWxldGUoW2J1c0lkXSk7Cgpjb25zb2xlLmxvZygndG90YWwgYnVzZXM6JywgYWxsLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdtYXJrZXIgYnVzIGZvdW5kOicsIGFsbC5zb21lKGIgPT4gYi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpID09PSBidXNJZCkpOwpgYGAKCiMjIyBnZXRhbGxwcmltaXRpdmVpZAoKIyBTQ0hcX1ByaW1pdGl2ZUJ1cy5nZXRBbGxQcmltaXRpdmVJZCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IHRoZSBwcmltaXRpdmUgSURzIG9mIGFsbCBidXNlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKCk6IFByb21pc2U8QXJyYXk8c3RyaW5nPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoKQXJyYXkgb2YgYnVzIHByaW1pdGl2ZSBJRHMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65LiA5p2h5rWL6K+V5oC757q/5L2c5Li65p+l5om+55uu5qCH77yI6ZqP5py65Z2Q5qCH6YG/5YWN6YeN5ZCI77yMU0NIIOWdkOagh+WNleS9jSAxMG1pbO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCBidXMgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUJ1cy5jcmVhdGUoJ0RBVEFbMC4uN10nLCBbeCwgeSwgeCArIDQwMCwgeV0pOwpjb25zdCBidXNJZCA9IGJ1cy5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g6I635Y+W5YWo6YOo5oC757q/55qE5Zu+5YWDIElECmNvbnN0IGFsbElkcyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmdldEFsbFByaW1pdGl2ZUlkKCk7CgovLyAzLiDmuIXnkIbmtYvor5Xlm77lhYPvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMuZGVsZXRlKFtidXNJZF0pOwoKY29uc29sZS5sb2coJ3RvdGFsIGJ1cyBpZHM6JywgYWxsSWRzLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdtYXJrZXIgaWQgaW4gbGlzdDonLCBhbGxJZHMuaW5jbHVkZXMoYnVzSWQpKTsKYGBgCgojIyMgbW9kaWZ5CgojIFNDSFxfUHJpbWl0aXZlQnVzLm1vZGlmeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKTW9kaWZ5IHRoZSBidXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb2RpZnkoCglwcmltaXRpdmVJZDogc3RyaW5nIHwgSVNDSF9QcmltaXRpdmVCdXMsCglwcm9wZXJ0eTogSVNDSF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zLAopOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlQnVzIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWQKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJU0NIXF9QcmltaXRpdmVCdXNdKC4vSVNDSF9QcmltaXRpdmVCdXMubWQpCgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRCBvZiB0aGUgYnVzIG9yIHRoZSBidXMgcHJpbWl0aXZlIG9iamVjdAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcGVydHkKCjwvdGQ+PHRkPgoKW0lTQ0hcX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNDSF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+CgpNb2RpZnkgUGFyYW1ldGVyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUJ1c10oLi9JU0NIX1ByaW1pdGl2ZUJ1cy5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQnVzIHByaW1pdGl2ZSBvYmplY3QKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65b6F5L+u5pS555qE5rWL6K+V5oC757q/77yI6ZqP5py65Z2Q5qCH6YG/5YWN5LiO55S75biD5bey5pyJ5oC757q/6YeN5ZCI77yJCmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IGJ1cyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQnVzLmNyZWF0ZSgnREFUQVswLi43XScsIFt4LCB5LCB4ICsgNDAwLCB5XSwgJyNGRjAwMDAnLCA2LCAxKTsKY29uc3QgYnVzSWQgPSBidXMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOivu+WPluS/ruaUueWJjeeahOWQjeensOOAgee6v+WuveS4juminOiJsgpjb25zdCBiZWZvcmVOYW1lID0gYnVzLmdldFN0YXRlX0J1c05hbWUoKTsKY29uc3QgYmVmb3JlV2lkdGggPSBidXMuZ2V0U3RhdGVfTGluZVdpZHRoKCk7CmNvbnN0IGJlZm9yZUNvbG9yID0gYnVzLmdldFN0YXRlX0NvbG9yKCk7CgovLyAzLiDmibnph4/kv67mlLnvvJrlkI3np7AgREFUQVswLi43XSDihpIgQUREUlswLi4xNV3jgIHnur/lrr0gNiDihpIgMTDjgIHpopzoibLmlLnkuLrnu7/oibIKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVCdXMubW9kaWZ5KGJ1c0lkLCB7IGJ1c05hbWU6ICdBRERSWzAuLjE1XScsIGxpbmVXaWR0aDogMTAsIGNvbG9yOiAnIzAwQUEwMCcgfSk7CgovLyA0LiBtb2RpZnkg6L+U5Zue5ZCO6ZyA6KaB6YeN5pawIGdldCgpIOaJjeiDveivu+WIsOeUu+W4g+S4iueahOacgOaWsOWAvApjb25zdCByZWZyZXNoZWQgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUJ1cy5nZXQoYnVzSWQpOwoKLy8gNS4g5L+u5pS557G75L+d55WZ546w5Zy677yM5L6b6KeC5a+f5L+u5pS557uT5p6cCmNvbnNvbGUubG9nKCdwcmltaXRpdmVJZDonLCBidXNJZCk7CmNvbnNvbGUubG9nKCdidXNOYW1lOicsIGJlZm9yZU5hbWUsICfihpInLCByZWZyZXNoZWQuZ2V0U3RhdGVfQnVzTmFtZSgpKTsKY29uc29sZS5sb2coJ2xpbmVXaWR0aDonLCBiZWZvcmVXaWR0aCwgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9MaW5lV2lkdGgoKSk7CmNvbnNvbGUubG9nKCdjb2xvcjonLCBiZWZvcmVDb2xvciwgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9Db2xvcigpKTsKYGBgCg==
+# SCH\_PrimitiveBus class
+
+Schematic &amp; symbol / bus primitive class
+
+## Signature
+
+```typescript
+class SCH_PrimitiveBus implements ISCH_PrimitiveAPI
+```
+**Implements:** [ISCH\_PrimitiveAPI](../interfaces/ISCH_PrimitiveAPI.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(busName, line, color, lineWidth, lineType)](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create a bus
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete the bus
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the bus
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the bus
+
+</td></tr>
+<tr><td>
+
+[getAll()](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all buses
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId()](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the primitive IDs of all buses
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./SCH_PrimitiveBus.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify the bus
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# SCH\_PrimitiveBus.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create a bus
+
+## Signature
+
+```typescript
+function create(
+	busName: string,
+	line: Array<number> | Array<Array<number>>,
+	color?: string | null,
+	lineWidth?: number | null,
+	lineType?: ESCH_PrimitiveLineType | null,
+): Promise<ISCH_PrimitiveBus | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+busName
+
+</td><td>
+
+string
+
+</td><td>
+
+Bus name
+
+</td></tr>
+<tr><td>
+
+line
+
+</td><td>
+
+Array&lt;number&gt; \| Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+Polyline coordinate group. Each segment is a continuous line described by `[x1, y1, x2, y2, x3, y3]`<!-- -->. If the polylines have no connection to each other, the creation will fail. Examples for the type `Array<Array<number>>`<!-- -->: 1. `[[], [0, 0, 0, 1]]` - segment 1 has no path, invalid; 2. `[[1], [0, 0, 0, 1]]` - segment 1 only has x, missing y, invalid; 3. `[[0, 0, -1, 0], [0, 0, 1, 1]]` - segment 1 is a horizontal line but segment 2 is a diagonal line, invalid; 4. `[[0, 0, -1, 0, -1, 1], [0, 1, 1, 1]]` - the two segments have no connection, invalid; 5. `[[1, 1], [1, 2, 2, 2]]` - segment 1 has only one point, ignored; segment 2 is a horizontal segment, and the final path keeps only segment 2, valid; 6. `[[1, 1], [1, 2]]` - segment 1 has only one point, ignored; segment 2 is also ignored, and the final path is empty, invalid
+
+</td></tr>
+<tr><td>
+
+color
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ Bus color. `null` indicates the default
+
+</td></tr>
+<tr><td>
+
+lineWidth
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ Line width, range `1-10`<!-- -->. `null` indicates the default
+
+</td></tr>
+<tr><td>
+
+lineType
+
+</td><td>
+
+[ESCH\_PrimitiveLineType](../enums/ESCH_PrimitiveLineType.md) \| null
+
+</td><td>
+
+_(Optional)_ Line type. `null` indicates the default
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md) \| undefined&gt;
+
+Bus primitive object  cli - 画布图元创建需前端已打开对应图页；写盘场景请改用 [add](./SCH_SourcePrimitiveWire.md)
+
+## Example
+
+```javascript
+// 1. 生成随机起点坐标，避免与画布上已有的总线重合（SCH 坐标单位 10mil）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+
+// 2. 创建一条两段相连的 L 形总线：先向右再向上，段与段必须首尾相连且各自水平或垂直
+const bus = await eda.sch_PrimitiveBus.create(
+	'DATA[0..7]',
+	[[x, y, x + 400, y], [x + 400, y, x + 400, y + 200]],
+	'#FF0000', // 总线颜色
+	6, // 线宽（范围 1-10）
+	1 // 线型：1 = DASHED（虚线）
+);
+
+// 3. 创建类保留现场，不删除图元
+console.log('primitiveId:', bus.getState_PrimitiveId());
+console.log('primitiveType:', bus.getState_PrimitiveType());
+console.log('busName:', bus.getState_BusName());
+console.log('color:', bus.getState_Color());
+console.log('lineWidth:', bus.getState_LineWidth());
+```
+
+### delete
+
+# SCH\_PrimitiveBus.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Delete the bus
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | ISCH_PrimitiveBus | Array<string> | Array<ISCH_PrimitiveBus>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md) \| Array&lt;string&gt; \| Array&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md)<!-- -->&gt;
+
+</td><td>
+
+Primitive ID of the bus or the bus primitive object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Delete Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建两条待删除的测试总线（随机坐标避免重合，SCH 坐标单位 10mil）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const bus1 = await eda.sch_PrimitiveBus.create('DATA[0..7]', [x, y, x + 400, y]);
+const bus2 = await eda.sch_PrimitiveBus.create('ADDR[0..15]', [x, y + 200, x + 400, y + 200]);
+
+// 2. 记录删除前的总线数量
+const beforeCount = (await eda.sch_PrimitiveBus.getAll()).length;
+
+// 3. 分别以 ID 字符串和图元对象两种形式删除两条总线
+const deleted1 = await eda.sch_PrimitiveBus.delete(bus1.getState_PrimitiveId());
+const deleted2 = await eda.sch_PrimitiveBus.delete(bus2);
+
+// 4. 删除类保留现场（图元已删除，不恢复）
+const afterCount = (await eda.sch_PrimitiveBus.getAll()).length;
+
+console.log('deleted by id:', deleted1);
+console.log('deleted by object:', deleted2);
+console.log('beforeCount:', beforeCount, '→ afterCount:', afterCount);
+```
+
+### get
+
+# SCH\_PrimitiveBus.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the bus
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<ISCH_PrimitiveBus | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+Primitive ID of the bus, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md) \| undefined&gt;
+
+Bus primitive object, `undefined` indicates that the retrieval failed
+
+## Example
+
+```javascript
+// 1. 创建两条测试总线（随机坐标避免重合，SCH 坐标单位 10mil）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const bus1 = await eda.sch_PrimitiveBus.create('DATA[0..7]', [x, y, x + 400, y]);
+const bus2 = await eda.sch_PrimitiveBus.create('ADDR[0..15]', [x, y + 200, x + 400, y + 200]);
+
+// 2. 传单个 ID 字符串，返回单条总线对象
+const single = await eda.sch_PrimitiveBus.get(bus1.getState_PrimitiveId());
+
+// 3. 传 ID 数组，返回总线对象数组（任一 ID 未匹配不影响其它图元的返回）
+const arr = await eda.sch_PrimitiveBus.get([bus1.getState_PrimitiveId(), bus2.getState_PrimitiveId()]);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.sch_PrimitiveBus.delete([bus1.getState_PrimitiveId(), bus2.getState_PrimitiveId()]);
+
+console.log('single busName:', single.getState_BusName());
+console.log('array length:', arr.length);
+console.log('bus2 busName:', arr[1].getState_BusName());
+```
+
+### get_1
+
+# SCH\_PrimitiveBus.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the bus
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<ISCH_PrimitiveBus>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Primitive ID of the bus, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md)<!-- -->&gt;&gt;
+
+Bus primitive object; an empty array indicates that the retrieval failed
+
+## Remarks
+
+If multiple primitive IDs are passed in, a primitive ID that is not matched will not affect the return of other primitives; that is, fewer primitive objects than the number of primitive IDs passed in may be returned.
+
+### getall
+
+# SCH\_PrimitiveBus.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all buses
+
+## Signature
+
+```typescript
+function getAll(): Promise<Array<ISCH_PrimitiveBus>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md)<!-- -->&gt;&gt;
+
+Bus primitive object array
+
+## Example
+
+```javascript
+// 1. 创建一条测试总线作为查找目标（随机坐标避免重合，SCH 坐标单位 10mil）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const bus = await eda.sch_PrimitiveBus.create('DATA[0..7]', [x, y, x + 400, y]);
+const busId = bus.getState_PrimitiveId();
+
+// 2. 获取当前原理图页上的全部总线
+const all = await eda.sch_PrimitiveBus.getAll();
+
+// 3. 清理测试图元（查询类需要清理）
+await eda.sch_PrimitiveBus.delete([busId]);
+
+console.log('total buses:', all.length);
+console.log('marker bus found:', all.some(b => b.getState_PrimitiveId() === busId));
+```
+
+### getallprimitiveid
+
+# SCH\_PrimitiveBus.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the primitive IDs of all buses
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(): Promise<Array<string>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Array of bus primitive IDs
+
+## Example
+
+```javascript
+// 1. 创建一条测试总线作为查找目标（随机坐标避免重合，SCH 坐标单位 10mil）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const bus = await eda.sch_PrimitiveBus.create('DATA[0..7]', [x, y, x + 400, y]);
+const busId = bus.getState_PrimitiveId();
+
+// 2. 获取全部总线的图元 ID
+const allIds = await eda.sch_PrimitiveBus.getAllPrimitiveId();
+
+// 3. 清理测试图元（查询类需要清理）
+await eda.sch_PrimitiveBus.delete([busId]);
+
+console.log('total bus ids:', allIds.length);
+console.log('marker id in list:', allIds.includes(busId));
+```
+
+### modify
+
+# SCH\_PrimitiveBus.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify the bus
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | ISCH_PrimitiveBus,
+	property: ISCH_PrimitiveBusModifyOptions,
+): Promise<ISCH_PrimitiveBus | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md)
+
+</td><td>
+
+Primitive ID of the bus or the bus primitive object
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[ISCH\_PrimitiveBusModifyOptions](../interfaces/ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+Modify Parameter
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveBus](./ISCH_PrimitiveBus.md) \| undefined&gt;
+
+Bus primitive object
+
+## Example
+
+```javascript
+// 1. 创建待修改的测试总线（随机坐标避免与画布已有总线重合）
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const bus = await eda.sch_PrimitiveBus.create('DATA[0..7]', [x, y, x + 400, y], '#FF0000', 6, 1);
+const busId = bus.getState_PrimitiveId();
+
+// 2. 读取修改前的名称、线宽与颜色
+const beforeName = bus.getState_BusName();
+const beforeWidth = bus.getState_LineWidth();
+const beforeColor = bus.getState_Color();
+
+// 3. 批量修改：名称 DATA[0..7] → ADDR[0..15]、线宽 6 → 10、颜色改为绿色
+await eda.sch_PrimitiveBus.modify(busId, { busName: 'ADDR[0..15]', lineWidth: 10, color: '#00AA00' });
+
+// 4. modify 返回后需要重新 get() 才能读到画布上的最新值
+const refreshed = await eda.sch_PrimitiveBus.get(busId);
+
+// 5. 修改类保留现场，供观察修改结果
+console.log('primitiveId:', busId);
+console.log('busName:', beforeName, '→', refreshed.getState_BusName());
+console.log('lineWidth:', beforeWidth, '→', refreshed.getState_LineWidth());
+console.log('color:', beforeColor, '→', refreshed.getState_Color());
+```

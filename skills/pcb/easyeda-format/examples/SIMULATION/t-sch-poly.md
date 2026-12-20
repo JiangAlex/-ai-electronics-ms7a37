@@ -1,1 +1,15 @@
-IyBUU2NoUG9seSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUE9MWSIsInRpY2tldCI6MSwiaWQiOiI0YTAwZGNiNjVjM2MwYTIzIn18fHsicGFydElkIjoiIiwiZ3JvdXBJZCI6IiIsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6Ny4zNSwicG9pbnRzIjpbeyJ4IjozOTAsInkiOjI2MH0seyJ4Ijo0NTAsInkiOjMwMH0seyJ4Ijo1NjAsInkiOjI4MH0seyJ4Ijo1NDAsInkiOjMyMH1dLCJjbG9zZWQiOmZhbHNlLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsImZpbGxDb2xvciI6IiIsInN0cm9rZVdpZHRoIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsInN0YXJ0U2hhcGUiOm51bGwsImVuZFNoYXBlIjpudWxsfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vcG9seS5tZCkKCg==
+# TSchPoly 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"POLY","ticket":1,"id":"4a00dcb65c3c0a23"}||{"partId":"","groupId":"","locked":false,"zIndex":7.35,"points":[{"x":390,"y":260},{"x":450,"y":300},{"x":560,"y":280},{"x":540,"y":320}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":"","strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/poly.md)
+

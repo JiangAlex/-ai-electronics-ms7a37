@@ -1,1 +1,46 @@
-IyB7e0dBVEV9fSDlr6nmoLjljIXvvJp7e1BST0pFQ1R9fQoK5qqU5ZCN77yaYHByb2plY3RzL3t7UFJPSkVDVH19L3Jldmlld3MvZ2F0ZV9yZXZpZXdfe3tHQVRFfX1fdjAuMV97e1lZWVlNTUREfX0ubWRg77yI5LiA5YCL6Zec5Y2h5LiA5Lu977yb5pS554mI5bCx5Y2H54mI6Jmf77yM5LiN6KaG6JOL77yJCuaSsOWvq++8mkVsZWN0cm9uaWNzIFBN77yIQUkg6I2J56i/77yJ44CA5pel5pyf77yae3tZWVlZLU1NLUREfX0K5YmN572u6Zec5Y2h77yae3vkuIrkuIDpl5x9fSB7e+W3suaJueWHhiAvIOWwmuacquaJueWHhn19CgojIyAxLiDpgJnmrKHopoHmibnlh4bku4DpurzvvIjkuIDlj6XoqbHvvIkKCnt75L6L77ya55Si5ZOB6ZyA5rGCIHYwLjIg5a6a5qGI77yM5L2c54K65q2j5byP6Zu76Lev6Kit6KiI55qE5L6d5pOa44CCfX0KCiMjIDIuIOimgeeci+eahOaqlOahiO+8iOacgOWkmiA1IOWAi++8jOS+nemHjeimgeaAp++8iQoKfCAjIHwg5qqU5qGIIHwg5LiA5Y+l6Kmx5YWn5a65IHwKfC0tLXwtLS18LS0tfAp8IDEgfCBgMDBfcmVxdWlyZW1lbnRzLy4uLmAgfCB8CgojIyAzLiDmqqLmn6XmuIXllq4KCnwgIyB8IOmgheebriB8IOe1kOaenO+8iOmAmumBjiAvIOS4jemAmumBjiAvIOacqumpl+itie+8iSB8IOitieaTmiB8CnwtLS18LS0tfC0tLXwtLS18CnwgMSB8IOimj+agvOmDveacieaVuOWAvOiIh+WWruS9jSB8IHwgfAp8IDIgfCDmr4/lgIvmlbjlgLzpg73mnInkvobmupDvvIhEYXRhc2hlZXQgLyDlhYPku7bluqsgLyDogIHpl4bmsbrnrZbvvIkgfCB8IHwKfCAzIHwg6IiHIERFQ0lTSU9OUy5tZCDlt7Lnorroqo3msbrnrZbmspLmnInooZ3nqoEgfCB8IHwKCiMjIDQuIOiAgemXhuimgeWFiOWbnuetlOeahOWVj+mhjO+8iOaJueWHhuWJjeW/hemgiOacieetlOahiO+8m+avj+mhjOmZhCBQTSDlu7rorbDvvIkKCnwgIyB8IOWVj+mhjCB8IOmBuOmghSB8IFBNIOW7uuitsCB8IOS4jeWbnuetlOeahOW9semfvyB8CnwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFExIHwgfCB8IHwgfAoKIyMgNS4g5bey55+l6aKo6Zqq6IiH5pyq6amX6K2J5LqL6aCF77yI5om55YeG5b6M5LuN5oiQ56uL55qE6aKo6Zqq77yJCgotIAoKIyMgNi4g5om55YeG5pa55byP77yIRzDigJNHNe+8mlBNIOaJueWHhuS4puWgseWRiuiAgemXhu+8m0c277ya5Y+q5pyJ6ICB6ZeG77yJCgotIEcw4oCTRzXvvJpQTSDlnKggdGVybWluYWwg5Z+36KGMIGBweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvZ2F0ZV9hcHByb3ZlLnB5IHBtLWFwcHJvdmUge3tQUk9KRUNUfX0ge3tHQVRFfX1g77yM5pyD5a+r5aCx5ZGKIGByZXZpZXdzL2dhdGVfYXBwcm92YWxfcmVwb3J0X3t7R0FURX19Xzzml6XmnJ8+Lm1kYCDkuKbpgJrnn6XnvqTntYTjgILogIHpl4bkuI3lkIzmhI/vvJpgQFR3UGFQYTAyX2JvdCAvZ2F0ZSByZXZva2Uge3tQUk9KRUNUfX0ge3tHQVRFfX1gCi0gRzbvvIjmiJbogIHpl4bmg7Poh6rlt7Hmibnlh4YgRzDigJNHNe+8ie+8mgotIOWFiOeci+mAmeasoeacg+aJueWHhuS7gOm6vO+8mmBAVHdQYVBhMDJfYm90IC9nYXRlIHNob3cge3tQUk9KRUNUfX0ge3tHQVRFfX1gCi0gVGVsZWdyYW0g576k57WE77yaYEBUd1BhUGEwMl9ib3QgL2dhdGUgYXBwcm92ZSB7e1BST0pFQ1R9fSB7e0dBVEV9fWAKLSDmiJblnKggYGhlcm1lcyBjaGF0IC0tcHJvZmlsZSBvcmdhcmNoYCDovLjlhaXvvJpgIS9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvZ2F0ZV9hcHByb3ZlLnB5IGFwcHJvdmUge3tQUk9KRUNUfX0ge3tHQVRFfX1gCi0g5p+l54uA5oWL77yaYEBUd1BhUGEwMl9ib3QgL2dhdGUgc3RhdHVzIHt7UFJPSkVDVH19YAoK5om55YeG55qE5pivIEdBVEVTLm1kIOipsuWIl+OAjEFJIOiNieeovyAvIOitieaTmuOAjeashOWIl+WHuueahOaqlOahiOOAglBNIOWvq+WujOWvqeaguOWMheW+jO+8jOimgeeiuuiqjeipsuashOWIl+m9iuesrCAyIOevgOeahOaqlOahiO+8jOS4puWcqOiAgemXhuWbnuetlOesrCA0IOevgOWVj+mhjOW+jOa4heepuuOAjOW+heeiuuiqjeS6i+mgheOAjeashO+8m+WQpuWJh+aJueWHhuacg+iiq+aTi+S4i++8iOWPquacieiAgemXhuWPr+WKoCBgLS1mb3JjZWDvvIxQTSDkuI3ooYzvvInjgIIKCumZpOS6hiBQTSDnmoQgYHBtLWFwcHJvdmVg77yIRzDigJNHNe+8ie+8jEFJIOS4jeW+l+Wft+ihjOS4iui/sOaMh+S7pO+8jOS5n+S4jeW+l+ebtOaOpeS/ruaUuSBHQVRFUy5tZCDnmoTni4DmhYvjgIHmibnlh4bkurrjgIHmibnlh4bml6XmnJ/jgIIK
+# {{GATE}} 審核包：{{PROJECT}}
+
+檔名：`projects/{{PROJECT}}/reviews/gate_review_{{GATE}}_v0.1_{{YYYYMMDD}}.md`（一個關卡一份；改版就升版號，不覆蓋）
+撰寫：Electronics PM（AI 草稿）　日期：{{YYYY-MM-DD}}
+前置關卡：{{上一關}} {{已批准 / 尚未批准}}
+
+## 1. 這次要批准什麼（一句話）
+
+{{例：產品需求 v0.2 定案，作為正式電路設計的依據。}}
+
+## 2. 要看的檔案（最多 5 個，依重要性）
+
+| # | 檔案 | 一句話內容 |
+|---|---|---|
+| 1 | `00_requirements/...` | |
+
+## 3. 檢查清單
+
+| # | 項目 | 結果（通過 / 不通過 / 未驗證） | 證據 |
+|---|---|---|---|
+| 1 | 規格都有數值與單位 | | |
+| 2 | 每個數值都有來源（Datasheet / 元件庫 / 老闆決策） | | |
+| 3 | 與 DECISIONS.md 已確認決策沒有衝突 | | |
+
+## 4. 老闆要先回答的問題（批准前必須有答案；每題附 PM 建議）
+
+| # | 問題 | 選項 | PM 建議 | 不回答的影響 |
+|---|---|---|---|---|
+| Q1 | | | | |
+
+## 5. 已知風險與未驗證事項（批准後仍成立的風險）
+
+- 
+
+## 6. 批准方式（G0–G5：PM 批准並報告老闆；G6：只有老闆）
+
+- G0–G5：PM 在 terminal 執行 `python3 /home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py pm-approve {{PROJECT}} {{GATE}}`，會寫報告 `reviews/gate_approval_report_{{GATE}}_<日期>.md` 並通知群組。老闆不同意：`@TwPaPa02_bot /gate revoke {{PROJECT}} {{GATE}}`
+- G6（或老闆想自己批准 G0–G5）：
+- 先看這次會批准什麼：`@TwPaPa02_bot /gate show {{PROJECT}} {{GATE}}`
+- Telegram 群組：`@TwPaPa02_bot /gate approve {{PROJECT}} {{GATE}}`
+- 或在 `hermes chat --profile orgarch` 輸入：`!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py approve {{PROJECT}} {{GATE}}`
+- 查狀態：`@TwPaPa02_bot /gate status {{PROJECT}}`
+
+批准的是 GATES.md 該列「AI 草稿 / 證據」欄列出的檔案。PM 寫完審核包後，要確認該欄列齊第 2 節的檔案，並在老闆回答第 4 節問題後清空「待確認事項」欄；否則批准會被擋下（只有老闆可加 `--force`，PM 不行）。
+
+除了 PM 的 `pm-approve`（G0–G5），AI 不得執行上述指令，也不得直接修改 GATES.md 的狀態、批准人、批准日期。

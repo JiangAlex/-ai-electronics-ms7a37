@@ -1,1 +1,3 @@
-aWQsbW9kdWxlX2lkLGNvbXBvbmVudF9pZCxyZWZkZXMscXVhbnRpdHkscm9sZSx2YWx1ZSxub3RlcwoxLDEsNCxDMSwxLGJ1bGssMjJ1RiwKMiwxLDYsQzIsMSxkZWNvdXBsaW5nLDEwMG5GLAo=
+id,module_id,component_id,refdes,quantity,role,value,notes
+1,1,4,C1,1,bulk,22uF,
+2,1,6,C2,1,decoupling,100nF,

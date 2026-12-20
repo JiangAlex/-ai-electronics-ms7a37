@@ -1,1 +1,148 @@
-IyBJU0NIXF9EcmNFcnJvciBpbnRlcmZhY2UKCkRSQyDplJnor6/mnaHnm64KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9EcmNFcnJvcgpgYGAKCiMjIFJlbWFya3MKCmBydWxlYCDkuLrljp/nkIblm77orr7orqHop4TliJkga2V577yM5bi46KeB5Y+W5YC85aaC5LiL77yaCgotIGBBVFRSTUFUQ0hDT0RFYDwhLS0gLS0+77ya5Zmo5Lu25qCH5YeG5YyW5qOA5p+l77yM5YWD5Lu25bGe5oCn5LiO5L6b5bqU5ZWG57yW5Y+35LiN5Yy56YWN77yIYHdhcm5gIOe6p+WIq++8jOm7mOiupOWQr+eUqO+8ie+8m2BwcmltaXRpdmVzYCDkuLrmtonlj4rnmoTlmajku7bvvIzlpITnkIbmlrnlvI/mmK/lr7nnm7jlupTlmajku7bmiafooYzjgIzlmajku7bmoIflh4bljJbjgI0gLSBgQ0hFQ0tGTE9BVFBJTmA8IS0tIC0tPu+8muWFg+S7tuWtmOWcqOaCrOepuuW8leiEmiAtIGBJUlJSRUZERVNgIC8gYEFVVE9SRUZERVNgIC8gYFJFUEVBVFJFRkRFU2A8IS0tIC0tPu+8muS9jeWPt+agvOW8j+mdnuazleOAgeacquWIhumFjeS9jeWPt+OAgeS9jeWPt+mHjeWkjSAtIGA85byV6ISa57G75Z6LPi085byV6ISa57G75Z6LPmA8IS0tIC0tPu+8iOWmgiBgSU4tSU5gPCEtLSAtLT7jgIFgT1VULU9VVGA8IS0tIC0tPu+8ie+8muW8leiEmui/nuaOpeaWueWQkeWGsueqgQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuZXQ/XSguL0lTQ0hfRHJjRXJyb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmtonlj4rnvZHnu5zvvIjoi6XmnInvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVzXSguL0lTQ0hfRHJjRXJyb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTQ0hcX0RyY0Vycm9yUHJpbWl0aXZlXSguL0lTQ0hfRHJjRXJyb3JQcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCua2ieWPiueahOWbvuWFgwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3J1bGVdKC4vSVNDSF9EcmNFcnJvci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6Kem5Y+R6KeE5YiZIGtlee+8jOWmgiBgSU4tSU5gPCEtLSAtLT7jgIFgT1VULU9VVGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lTQ0hfRHJjRXJyb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ2ZhdGFsRXJyb3InIFx8ICdlcnJvcicgXHwgJ3dhcm4nCgo8L3RkPjx0ZD4KCumUmeivr+e6p+WIqwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuZXQKCiMgSVNDSFxfRHJjRXJyb3IubmV0IHByb3BlcnR5Cgrmtonlj4rnvZHnu5zvvIjoi6XmnInvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZXMKCiMgSVNDSFxfRHJjRXJyb3IucHJpbWl0aXZlcyBwcm9wZXJ0eQoK5raJ5Y+K55qE5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlczogQXJyYXk8SVNDSF9EcmNFcnJvclByaW1pdGl2ZT47CmBgYAoKIyMjIHJ1bGUKCiMgSVNDSFxfRHJjRXJyb3IucnVsZSBwcm9wZXJ0eQoK6Kem5Y+R6KeE5YiZIGtlee+8jOWmgiBgSU4tSU5gPCEtLSAtLT7jgIFgT1VULU9VVGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApydWxlOiBzdHJpbmc7CmBgYAoKIyMjIHR5cGUKCiMgSVNDSFxfRHJjRXJyb3IudHlwZSBwcm9wZXJ0eQoK6ZSZ6K+v57qn5YirCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogJ2ZhdGFsRXJyb3InIHwgJ2Vycm9yJyB8ICd3YXJuJzsKYGBgCg==
+# ISCH\_DrcError interface
+
+DRC 错误条目
+
+## Signature
+
+```typescript
+interface ISCH_DrcError
+```
+
+## Remarks
+
+`rule` 为原理图设计规则 key，常见取值如下：
+
+- `ATTRMATCHCODE`<!-- -->：器件标准化检查，元件属性与供应商编号不匹配（`warn` 级别，默认启用）；`primitives` 为涉及的器件，处理方式是对相应器件执行「器件标准化」 - `CHECKFLOATPIN`<!-- -->：元件存在悬空引脚 - `IRRREFDES` / `AUTOREFDES` / `REPEATREFDES`<!-- -->：位号格式非法、未分配位号、位号重复 - `<引脚类型>-<引脚类型>`<!-- -->（如 `IN-IN`<!-- -->、`OUT-OUT`<!-- -->）：引脚连接方向冲突
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net?](./ISCH_DrcError.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 涉及网络（若有）
+
+</td></tr>
+<tr><td>
+
+[primitives](./ISCH_DrcError.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_DrcErrorPrimitive](./ISCH_DrcErrorPrimitive.md)<!-- -->&gt;
+
+</td><td>
+
+涉及的图元
+
+</td></tr>
+<tr><td>
+
+[rule](./ISCH_DrcError.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+触发规则 key，如 `IN-IN`<!-- -->、`OUT-OUT`
+
+</td></tr>
+<tr><td>
+
+[type](./ISCH_DrcError.md)
+
+</td><td>
+
+</td><td>
+
+'fatalError' \| 'error' \| 'warn'
+
+</td><td>
+
+错误级别
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# ISCH\_DrcError.net property
+
+涉及网络（若有）
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### primitives
+
+# ISCH\_DrcError.primitives property
+
+涉及的图元
+
+## Signature
+
+```typescript
+primitives: Array<ISCH_DrcErrorPrimitive>;
+```
+
+### rule
+
+# ISCH\_DrcError.rule property
+
+触发规则 key，如 `IN-IN`<!-- -->、`OUT-OUT`
+
+## Signature
+
+```typescript
+rule: string;
+```
+
+### type
+
+# ISCH\_DrcError.type property
+
+错误级别
+
+## Signature
+
+```typescript
+type: 'fatalError' | 'error' | 'warn';
+```

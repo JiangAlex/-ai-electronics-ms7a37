@@ -1,1 +1,15 @@
-IyBQQ0JcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudCBjbGFzcwoKUENCICZhbXA7IOWwgeijhSAvIOa6kOaVsOaNruWZqOS7tuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnQKYGBgCgojIyBSZW1hcmtzCgrnm7TmjqXmk43kvZzlt6XnqIvmupDmlbDmja7nmoTlmajku7bmjqXlj6PvvIzmjInmlbDmja7moIfor4blr7vlnYDvvIzkuI3kvp3otZblvZPliY3miZPlvIDnmoQgUENCIOe8lui+keWZqO+8m+WFpeWPguS7heS/neeVmeS4muWKoeW/heimgeWxnuaApwoK5pys57G75o6l5Y+j5piv5by65Yi25byC5q2l6JC955uY55qE77ya6LCD55So6L+U5Zue5bm25LiN6KGo56S65pWw5o2u5bey6JC955uY55Sf5pWI77yMIOe0p+aOpeedgOiwg+eUqOWFtuWug+aOpeWPo++8iOWwpOWFtuaYr+ivu+WPluexu++8ieWPr+iDveaLv+WIsOWwmuacquabtOaWsOeahOaVsOaNrg==
+# PCB\_SourcePrimitiveComponent class
+
+PCB &amp; 封装 / 源数据器件类
+
+## Signature
+
+```typescript
+class PCB_SourcePrimitiveComponent
+```
+
+## Remarks
+
+直接操作工程源数据的器件接口，按数据标识寻址，不依赖当前打开的 PCB 编辑器；入参仅保留业务必要属性
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

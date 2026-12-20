@@ -1,1 +1,27 @@
-IyBFM0RTaGVsbE91dGxpbmVUeXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoKM0Qg5aSW5aOz57G75Z6LCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBEUkFXRVJgIHwgc3RyaW5nIHwg5o6o55uWIHwKfCBgVCZCYCB8IHN0cmluZyB8IOS4iuS4i+WjsyB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZTNkLXNoZWxsLW91dGxpbmUtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UzZC1zaGVsbC1vdXRsaW5lLXR5cGUubWQpCgo=
+# E3DShellOutlineType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+3D 外壳类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `DRAWER` | string | 推盖 |
+| `T&B` | string | 上下壳 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e3d-shell-outline-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e3d-shell-outline-type.md)
+

@@ -1,1 +1,15 @@
-IyBUU2NoTWFza1JlZ2lvbiDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTUFTS19SRUdJT04iLCJ0aWNrZXQiOjQxLCJpZCI6IjNmN2MxYTllNWIyZDgwNDYifXx8eyJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZSwiekluZGV4IjoxMiwibWFza0V4cGFuZCI6dHJ1ZSwiZG90WDEiOjAsImRvdFkxIjowLCJkb3RYMiI6NDAsImRvdFkyIjozMCwiZXhwYW5kV2lkdGgiOjQwLCJleHBhbmRIZWlnaHQiOjMwLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsImZpbGxDb2xvciI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTWU1CT0wg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU1lNQk9MLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU1lNQk9ML21hc2tfcmVnaW9uLm1kKQoK
+# TSchMaskRegion 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"MASK_REGION","ticket":41,"id":"3f7c1a9e5b2d8046"}||{"groupId":"","locked":false,"zIndex":12,"maskExpand":true,"dotX1":0,"dotY1":0,"dotX2":40,"dotY2":30,"expandWidth":40,"expandHeight":30,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/mask_region.md)
+

@@ -1,1 +1,245 @@
-LS0tCm5hbWU6IGdlbWluaS1mcm9udGVuZC1kZXNpZ24KZGVzY3JpcHRpb246IERlc2lnbiBhbmQgYnVpbGQgcG9saXNoZWQgd2Vic2l0ZXMgYW5kIHdlYiBhcHBzIHRhaWxvcmVkIHRvIHRoZSBicmllZi4gVXNlIHdoZW4gY3JlYXRpbmcgb3IgcmVkZXNpZ25pbmcgd2ViIGludGVyZmFjZXMsIGNvdmVyaW5nIGxheW91dCwgY29sb3IsIHR5cG9ncmFwaHksIGN1c3RvbSBpbWFnZXJ5LCBhbmQgbW90aW9uLgpsaWNlbnNlOiBBcGFjaGUtMi4wCm1ldGFkYXRhOgogIGF1dGhvcjogR29vZ2xlIEdlbWluaQogIG9yaWdpbjogZ2VtaW5pLW9yaWdpbmFsCiAgdmVyc2lvbjogIjEuMC4wIgotLS0KCiMgR2VtaW5pIEZyb250ZW5kIERlc2lnbgoKU3Ryb25nIHdlYiBkZXNpZ24gY29tbWl0cyB0byBhbiB1bm1pc3Rha2FibGUgdmlzdWFsIHBvaW50IG9mIHZpZXcsIG9wZW5zIHdpdGggYQpmaXJzdCBzY3JlZW4gdGFpbG9yZWQgdG8gdGhlIHBhZ2UncyB0cnVlIHB1cnBvc2UsIGFuZCBsZXRzICoqdHlwb2dyYXBoeSwKcHJvcG9ydGlvbiwgY29sb3IsIGltYWdlcnksIGFuZCBtb3Rpb24qKiBjYXJyeSB0aGUgZW50aXJlIGV4cGVyaWVuY2UgcmF0aGVyIHRoYW4KZGVjb3JhdGl2ZSBVSSBjaHJvbWUuIEVzdGFibGlzaCBhIGNsZWFyIGRpcmVjdGlvbiB1cCBmcm9udCwgc3VzdGFpbiB0aGF0IGV4YWN0CmNyYWZ0IGZyb20gdG9wIHRvIGJvdHRvbSwgYW5kIHZlcmlmeSB0aGUgcmVuZGVyZWQgcGFnZSB2aXN1YWxseSBiZWZvcmUKZmluaXNoaW5nLgoKIyMgMS4gQ29tbWl0IHRvIGEgVGFpbG9yZWQgVmlzdWFsIERpcmVjdGlvbgoKLSAgICoqSG9ub3IgZXhwbGljaXQgc3R5bGUgcmVxdWVzdHM7IG90aGVyd2lzZSBkZXJpdmUgdGhlIGFlc3RoZXRpYyBmcm9tIHRoZQogICAgc3ViamVjdCoqOgogICAgLSAgIFdoZW4gdGhlIHVzZXIgYXNrcyBmb3IgYSBzcGVjaWZpYyBsb29rLCBtb29kLCBlcmEsIG9yIGxldmVsIG9mIHJlc3RyYWludAogICAgICAgIChzdWNoIGFzIG1pbmltYWxpc3QsIGJydXRhbGlzdCwgZnVua3ksIG9yIGVkaXRvcmlhbCksIGxlYW4gaW50byBpdAogICAgICAgIHdob2xlaGVhcnRlZGx5LgogICAgLSAgIFdoZW4gdGhlIGFlc3RoZXRpYyBpcyBvcGVuLCBkcmF3IHBhbGV0dGUsIGNvbnRyYXN0LCBhbmQgbGF5b3V0IHJoeXRobQogICAgICAgIGZyb20gdGhlICoqc3ViamVjdCdzIHJlYWwgbWF0ZXJpYWxzLCBlbnZpcm9ubWVudCwgYW5kIGF1ZGllbmNlKiogcmF0aGVyCiAgICAgICAgdGhhbiBnZW5lcmljIGNhdGVnb3J5IHJlZmxleGVzLgogICAgLSAgICoqRXhwbG9yZSBjb2xvcnMgYmV5b25kIGJlaWdlKio6IE1vZGVscyBvZnRlbiByZWFjaCBhdXRvbWF0aWNhbGx5IGZvcgogICAgICAgIHdhcm0gYmVpZ2Ugb3IgY3JlYW0gcGFpcmVkIHdpdGggcnVzdC90ZXJyYWNvdHRhIChldmVuIHdoZW4gYSBwcm9tcHQgb25seQogICAgICAgIG1lbnRpb25zICoiYXJ0aXNhbmFsIiosICoiY3JhZnQiKiwgKiJmb29kIiosICoid2FybSIqLCBvciBhIHZpbnRhZ2UKICAgICAgICBkZWNhZGUpIG9yIGRhcmsgc2xhdGUgd2l0aCBuZW9uIHB1cnBsZSBnbG93LiBVbmxlc3MgdGhlIGJyaWVmCiAgICAgICAgc3BlY2lmaWNhbGx5IGNhbGxzIGZvciBiZWlnZSBvciBkYXJrIG5lb24sIGV4cGxvcmUgYSB3aWRlciBjb2xvcgogICAgICAgIHNwZWN0cnVtOiBib2xkIGNocm9tYXRpYyBjb2xvci1ibG9ja2luZzsgZGVlcCByb2FzdCwgZm9yZXN0LCBpbmssIG9yCiAgICAgICAgbWFyaW5lIGRhcmtzOyBjb29sIGFyY2hpdGVjdHVyYWwgc3RvbmUgb3Igc2lsdmVyOyBzdW5saXQgcGFzdGVsczsgb3IKICAgICAgICBjcmlzcCBnYWxsZXJ5IGxpZ2h0LgotICAgKipOYXZpZ2F0aW9uICYgcHVycG9zZWZ1bCBjb2xvcioqOgogICAgLSAgIEtlZXAgZGVza3RvcCBuYXZpZ2F0aW9uIG9uIGEgc2luZ2xlIGNvbXBhY3QgbGluZSwgZ2l2aW5nIHRoZSAqKmJyYW5kCiAgICAgICAgdGl0bGUsIG1hc3RoZWFkLCBvciB3b3JkbWFyayoqIG5vdGljZWFibHkgc3Ryb25nZXIgdmlzdWFsIHByZXNlbmNlCiAgICAgICAgKGxhcmdlciBvciBib2xkZXIpIHRoYW4gdGhlIG1lbnUgbGlua3MuIE9uIGhlcm8tbGVkIHBhZ2VzLCBsZXQgdGhlIGhlcm8KICAgICAgICBzdXJmYWNlLCBpbWFnZSwgb3IgZ3JhZGllbnQgYmxlZWQgc2VhbWxlc3NseSB0byB0aGUgdG9wIGVkZ2UgKGB5ID0gMGApCiAgICAgICAgYmVoaW5kIGEgYm9yZGVybGVzcyBoZWFkZXIgYmFyOyBpZiB0aGUgaGVhZGVyIHN0YXlzIGZpeGVkIG9uIHNjcm9sbCwKICAgICAgICBnaXZlIGl0IGNsZWFuIHN1cmZhY2Ugc2VwYXJhdGlvbiBvbmNlIHNjcm9sbGVkIHNvIGNvbnRlbnQgbmV2ZXIgY29sbGlkZXMKICAgICAgICBhd2t3YXJkbHkgYmVoaW5kIG5hdiBsaW5rcy4KICAgIC0gICBJbiBhbiBleGlzdGluZyBjb2RlYmFzZSwgcmVzcGVjdCBpdHMgZXN0YWJsaXNoZWQgZnJhbWV3b3JrIGFuZCBkZXNpZ24KICAgICAgICB0b2tlbnM7IHdoZW4gc3RhcnRpbmcgZnJlc2gsIGRlZmluZSBjbGVhbiB0aGVtZSB0b2tlbnMgKGA6cm9vdGAgQ1NTCiAgICAgICAgdmFyaWFibGVzIG9yIFRhaWx3aW5kIGBAdGhlbWVgKSBmb3IgcGFnZSBiYWNrZ3JvdW5kLCBzdWJ0bGUgc2Vjb25kYXJ5CiAgICAgICAgc3VyZmFjZSwgcHJpbWFyeSB0ZXh0LCBtdXRlZCB0ZXh0IChtZWV0aW5nIFdDQUcgQUEgYDQuNToxYCBjb250cmFzdCksCiAgICAgICAgYW5kIG9uZSBkZWxpYmVyYXRlIGFjY2VudC4gUmVzZXJ2ZSBleHRyYSBzdGF0dXMgY29sb3JzIGZvciBnZW51aW5lCiAgICAgICAgaW50ZXJhY3RpdmUgb3Igc2VtYW50aWMgc3RhdGUuCi0gICAqKlR5cG9ncmFwaHkgd2l0aCBzdHJpY3QgMy1zaXplIGJvZHkgZGlzY2lwbGluZSAmIGFib3ZlLXRoZS1mb2xkIGZyZWVkb20qKjoKICAgIC0gICBVc2UgKiphdCBtb3N0IDIgZm9udCBmYW1pbGllcyoqIGFjcm9zcyB0aGUgcHJvamVjdDogZWl0aGVyICoqMSB2ZXJzYXRpbGUKICAgICAgICBzYW5zIGZhbWlseSBhY3Jvc3Mgd2VpZ2h0cyoqIG9yIGEgcHVycG9zZWZ1bCAqKjItZm9udCBwYWlyaW5nKiogbG9hZGVkCiAgICAgICAgY2xlYW5seSB2aWEgYDxsaW5rIHJlbD0icHJlY29ubmVjdCI+YCwgYEBmb250LWZhY2VgLCBvciBgbmV4dC9mb250YC4gRG8KICAgICAgICAqKm5vdCoqIGFkZCBhIDNyZCBtb25vc3BhY2UgZm9udCBmb3IgcHJpY2VzLCB0aW1lcnMsIG9yIGNvdW50cyAtIHVzZQogICAgICAgIGBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zYCBvbiB5b3VyIGJvZHkgZm9udCB1bmxlc3MgYnVpbGRpbmcgYQogICAgICAgIGNvZGUsIGRvY3VtZW50YXRpb24sIG9yIHRlcm1pbmFsIHRvb2wuCiAgICAtICAgKipJbnRlbnRpb25hbCB0eXBlZmFjZSBzZWxlY3Rpb24qKjogQ2hvb3NlIHR5cGVmYWNlcyB0aGF0IGZpdCB0aGUKICAgICAgICBzdWJqZWN0J3MgY2hhcmFjdGVyIHJhdGhlciB0aGFuIGRlZmF1bHRpbmcgZXZlcnkgY3JlYXRpdmUgb3IgY29uc3VtZXIKICAgICAgICBicmllZiB0byBhIGRpc3BsYXkgc2VyaWYgcGFpcmVkIHdpdGggYSBnZW5lcmljIHNhbnM7IGdlb21ldHJpYywKICAgICAgICBuZW8tZ3JvdGVzaywgb3IgZXhwcmVzc2l2ZSBzYW5zIGRpc3BsYXkgZmFjZXMgY2FuIGJlIHRoZSBzdHJvbmdlcgogICAgICAgIHByaW1hcnkgY2hvaWNlLgogICAgLSAgIExvY2sgKiphdCBtb3N0IDMgZm9udCBzaXplcyBhY3Jvc3MgdGhlIGJvZHkgb2YgdGhlIHBhZ2UqKiAoZS5nLiwKICAgICAgICBgLS10ZXh0LWhlYWRpbmdgLCBgLS10ZXh0LWJvZHlgLCBgLS10ZXh0LXNtYCwgb3IgMyBjb25zaXN0ZW50IHV0aWxpdHkKICAgICAgICBzY2FsZSBzdGVwcyksIGRpZmZlcmVudGlhdGluZyBzdWJoZWFkaW5ncyAoYDxoMz5gKSwgYnV0dG9ucywgYW5kIGxhYmVscwogICAgICAgIHZpYSAqKndlaWdodCwgZm9udCBmYW1pbHksIGFuZCB0ZXh0IGNvbG9yKiogcmF0aGVyIHRoYW4gaW52ZW50aW5nCiAgICAgICAgaW50ZXJtZWRpYXRlIGAyMHB4LTI0cHhgIHN0ZXBzIChhbGxvdyBhIDR0aCBjb21wYWN0IHN0ZXAgb25seSB3aGVuIHRoZQogICAgICAgIHVzZXIgZXhwbGljaXRseSByZXF1ZXN0cyBhIGRlbnNlIGRhc2hib2FyZCBvciBtdWx0aS1jb2x1bW4gZGF0YSB0YWJsZSkuCiAgICAgICAgKipBYm92ZS10aGUtZm9sZCBoZXJvIGRpc3BsYXkgdHlwZSAob3IgdGhlIHBhZ2UncyBwcmltYXJ5IGA8aDE+YCkgYW5kCiAgICAgICAgdGhlIG5hdmJhciBicmFuZCB3b3JkbWFyayBkbyBub3QgY291bnQgYWdhaW5zdCB0aGlzIDMtc2l6ZSBsaW1pdCoqLCBzbwogICAgICAgIGdpdmUgdGhlbSBib2xkLCBhcmNoaXRlY3R1cmFsIHNjYWxlLCB3aGlsZSAqKm5ldmVyIHBsYWNpbmcgdGlueSBgPCAxM3B4YAogICAgICAgIChgMC44MTI1cmVtYCkgdGV4dCBhYm92ZSB0aGUgZm9sZCoqLgogICAgLSAgICoqS2VlcCBib2R5IHByb3NlICYgbGlzdHMgYXQgb25lIGNvbnNpc3RlbnQgc2NhbGUqKjogUmVuZGVyIGFsbCBib2R5CiAgICAgICAgcGFyYWdyYXBocyBhbmQgYm9keSBidWxsZXQvbnVtYmVyZWQgbGlzdHMgYXQgdGhlIHNhbWUgYm9keSBzY2FsZSAtIGRvCiAgICAgICAgbm90IHNwbGl0IGNvbnNlY3V0aXZlIHBhcmFncmFwaHMgaW50byBhbiBvdmVyc2l6ZWQgYC5sZWFkYCBwYXJhZ3JhcGgKICAgICAgICBhYm92ZSBzbWFsbGVyIHBhcmFncmFwaHMsIG9yIHNocmluayBib2R5IGJ1bGxldCBsaXN0cyBkb3duIHRvIGNhcHRpb24KICAgICAgICBzaXplLiBVc2UgKipzZW50ZW5jZSBjYXNlKiogZm9yIFVJIGxhYmVscyBhbmQgdGFibGUgaGVhZGVycyAoYXZvaWQKICAgICAgICB0cmFja2VkLW91dCBgQUxMIENBUFNgIG1pY3JvLWxhYmVscyksIGtlZXAgYm9keSBwcm9zZSBgPD0gNjVjaGAsIGFuZAogICAgICAgIHRpZ2h0ZW4gZGlzcGxheSB0cmFja2luZyAoYC0wLjAyZW1gIHRvIGAtMC4wNWVtYCkuCgojIyAyLiBNYXRjaCB0aGUgT3BlbmluZyBTY3JlZW4gdG8gdGhlIEZvcm1hdCAoQm9sZCBIZXJvIFdoZW4gRWFybmVkKQoKLSAgICoqU2tpcCBhIGhlcm8gYmFubmVyIHdoZW4gaW1tZWRpYWN5IGlzIHRoZSBwb2ludCoqOiBOb3QgZXZlcnkgd2Vic2l0ZQogICAgYmVsb25ncyBiZWhpbmQgYSBmdWxsLXNjcmVlbiBoZXJvLiAqKk5ld3MgZnJvbnQgcGFnZXMsIGJsb2dzLCBkYXNoYm9hcmRzLAogICAgYW5hbHl0aWNzIGNvbnNvbGVzLCBkb2N1bWVudGF0aW9uLCBzZWFyY2ggb3IgZGlyZWN0b3J5IGluZGV4ZXMsIHV0aWxpdHkKICAgIHRvb2xzLCBhbmQgbWluaW1hbGlzdCByZXN1bWVzL0NWcyoqIHNob3VsZCBvcGVuICoqZGlyZWN0bHkgaW50byB0aGUgbGl2ZQogICAgY29udGVudCwgbWFzdGhlYWQgKyBzdG9yeSBncmlkLCB3b3Jrc3BhY2UsIG9yIHR5cG9ncmFwaGljIGRvY3VtZW50IHNoZWV0KiogLQogICAgbmV2ZXIgcHVzaCBhY3R1YWwgYXJ0aWNsZXMsIGNvbnRyb2xzLCBvciBkYXRhIGJlbG93IGEgYDEwMHZoYCBtYXJrZXRpbmcKICAgIGJhbm5lci4gTGV0IGJvbGQgbWFzdGhlYWQvdGl0bGUgcHJvcG9ydGlvbiwgY3Jpc3AgZ3JpZCB0ZW5zaW9uLCBhbmQgbGVhZAogICAgaW1hZ2VyeSBjYXJyeSB0aGUgb3BlbmluZyB2aWV3cG9ydCBpbnN0ZWFkLgotICAgKipXaGVuIGEgcGFnZSBjYWxscyBmb3IgYSBoZXJvIChicmFuZHMsIHByb2R1Y3RzLCBzdG9yZWZyb250cywgZXZlbnRzLAogICAgcG9ydGZvbGlvcywgbG9uZy1mb3JtIHN0b3JpZXMpLCBhYmFuZG9uIHRoZSBgNTAvNTBgIHNwbGl0IHRlbXBsYXRlKio6IERvCiAgICAqKm5vdCoqIHNwbGl0IHRoZSBvcGVuaW5nIGhlcm8gaW50byBhIHR3by1jb2x1bW4gYGxlZnQtYWxpZ25lZCBIMSArIGxvbmcKICAgIHBhcmFncmFwaCArIGJ1dHRvbiArIHVuZGVybGluZWQgbGluayArIGhvcml6b250YWwgcnVsZSArIDMtNCBib3R0b20gc3RhdAogICAgY29sdW1uc2AgYmVzaWRlIGEgcmlnaHQtaGFuZCBtZWRpYSBib3guIFRyYXBwaW5nIGA8aDE+YCBpbiBhIGhhbGYtd2lkdGgKICAgIGNvbHVtbiBzaHJpbmtzIGl0cyBwcmVzZW5jZSBhbmQgbWFrZXMgZXZlcnkgc2l0ZSByZWFkIGxpa2UgdGhlIHNhbWUKICAgIHRlbXBsYXRlIC0gbGV0IHRoZSBoZWFkbGluZSBhbmQgbGVhZCB2aXN1YWwgY29tbWFuZCAqKnRoZSBmdWxsIHdpZHRoLAogICAgY2VudGVyLCBvciBkZXB0aCBvZiB0aGUgdmlld3BvcnQqKi4KLSAgICoqS2VlcCBoZXJvIGNvcHkgcmF6b3Itc2hhcnAgc28gc2NhbGUgY2FuIGxlYWQqKjogT24gaGVyby1sZWQgcGFnZXMsIGxldAogICAgb3ZlcnNpemVkIGRpc3BsYXkgdHlwZSAoYGNsYW1wKDMuNXJlbSwgNy41dncsIDhyZW0pYCB3aXRoIHRpZ2h0IGAwLjktMS4wYAogICAgbGluZS1oZWlnaHQgd2hlbiB3b3JkIGNvdW50IGFsbG93cykgb3IgZnVsbC1ibGVlZCBpbWFnZXJ5IGRvIHRoZSBoZWF2eQogICAgbGlmdGluZy4gUGFpciB0aGUgYDxoMT5gIHdpdGggKiphdCBtb3N0IDEtMiBzaG9ydCBsaW5lcyBvZiBzdXBwb3J0aW5nIGNvcHkKICAgIChgPD0gMjVgIHdvcmRzKSoqIGFuZCBvbmUgY2xlYXIgcHJpbWFyeSBhY3Rpb24gKG9yIGFuIGltbWVkaWF0ZSBpbnRlcmFjdGl2ZQogICAgY2FudmFzKSAtICoqbmV2ZXIqKiBhcHBlbmQgYSBgMy00YCBpdGVtIEtQSS9zcGVjIGZvb3RlciBzdHJpcCBvciBob3Jpem9udGFsCiAgICBkaXZpZGVyIHJvdyB0byB0aGUgYm90dG9tIG9mIHRoZSBoZXJvLgotICAgKipTYW1wbGUgaGVybyBzcGF0aWFsIGRpcmVjdGlvbnMgKGFkYXB0LCBjb21iaW5lLCBvciBpbnZlbnQgZnJlZWx5IC0gbmV2ZXIKICAgIGFzc2lnbiBtZWNoYW5pY2FsbHkgYnkgYnVzaW5lc3MgdHlwZSkqKjoKICAgIC0gICAqQ2VudGVyZWQgbW9udW1lbnRhbCBoZWFkbGluZSArIHdpZGUgaW50ZXJhY3RpdmUgc3RhZ2UqOiBBIHdpZGUgY2VudGVyZWQKICAgICAgICBkaXNwbGF5IGA8aDE+YCBzcGFubmluZyBgNzAlLTkyJWAgb2YgdGhlIHZpZXdwb3J0IChvcHRpb25hbGx5IHNldHRpbmcgYQogICAgICAgIGN1dG91dCBwb3J0cmFpdCwgbGl2ZSB2aXN1YWwgdGlsZSwgb3IgYW5pbWF0ZWQgdG9rZW4gKippbmxpbmUgYmV0d2VlbgogICAgICAgIHdvcmRzIGluc2lkZSB0aGUgYDxoMT5gIGxpbmUgaXRzZWxmKiopLCAxLTIgY29uY2lzZSBjZW50ZXJlZCBsaW5lcyArIG9uZQogICAgICAgIGJ1dHRvbiwgcmlzaW5nIGFib3ZlIGEgd2lkZSAoYDgwJS0xMDAlYCkgaW50ZXJhY3RpdmUgd29ya2JlbmNoLCB0YWN0aWxlCiAgICAgICAgcHJldmlldywgb3IgZnVsbC1ibGVlZCBsb3dlciBzdGFnZSB2aXNpYmxlIGFib3ZlIHRoZSBmb2xkLgogICAgLSAgICpGdWxsLWJsZWVkIHBob3RvZ3JhcGhpYyBvciBsaXZpbmctY2FudmFzIHRha2VvdmVyKjogRWRnZS10by1lZGdlCiAgICAgICAgKGB3aWR0aDogMTAwJWAsIGBtaW4taGVpZ2h0OiAxMDBkdmhgKSBwaG90b2dyYXBoeSwgcG9ydHJhaXQsIG9yCiAgICAgICAgaW50ZXJhY3RpdmUgZmx1aWQvc2hhZGVyIGNhbnZhcyBmcm9tIGB0b3A6IDBgIGJlaGluZCBhIGJvcmRlcmxlc3MKICAgICAgICBoZWFkZXIsIHdpdGggY2VudGVyZWQgb3IgaG9yaXpvbi1hbmNob3JlZCBkaXNwbGF5IHR5cGUgYW5kIENUQSBwbGFjZWQKICAgICAgICBjbGVhbmx5IGluIGEgaGlnaC1jb250cmFzdCBjbGVhcmluZyAoc3VjaCBhcyB0aGUgbG93ZXIgdGhpcmQgb3IgZGVhZAogICAgICAgIGNlbnRlcikuCiAgICAtICAgKkxheWVyZWQgZGVwdGggJiBmb3JlZ3JvdW5kIG9jY2x1c2lvbio6IFVsdHJhLXdpZGUgb3IgbW9udW1lbnRhbCBkaXNwbGF5CiAgICAgICAgbGV0dGVyaW5nIHNwYW5uaW5nIGVkZ2UtdG8tZWRnZSAqYmVoaW5kKiBhIGNlbnRyYWwgY3V0b3V0IHN1YmplY3QsCiAgICAgICAgc2N1bHB0dXJhbCBwcm9kdWN0LCBvciBpbnRlcmFjdGl2ZSBvYmplY3QgKGB6LWluZGV4YCBkZXB0aCBsYXllcmluZyksCiAgICAgICAgd2l0aCBjcmlzcCB0aXRsZSBhbmQgcHJpbWFyeSBhY3Rpb24gYW5jaG9yZWQgYWxvbmcgdGhlIGxvd2VyIGhvcml6b24uCiAgICAtICAgKldhbGwtdG8td2FsbCBwb3N0ZXIgb3IgY29ybmVyLXRvLWNvcm5lciBjaG9yZW9ncmFwaHkqOiBPdmVyc2l6ZWQKICAgICAgICB0aWdodGx5LXN0YWNrZWQgcG9zdGVyIHR5cG9ncmFwaHkgY29tbWFuZGluZyBtb3N0IG9mIHRoZSBzY3JlZW4gb3ZlcgogICAgICAgIGJvbGQgY2hyb21hdGljIGNvbG9yLWJsb2NraW5nLCB0b3AtZWRnZSBwYWludGVybHkgZ3JhZGllbnRzLCBncmFwaGljCiAgICAgICAgc2hhcGVzIGJsZWVkaW5nIG9mZiB0aGUgdmlld3BvcnQgZWRnZXMsIG9yIGRpYWdvbmFsIGNvcm5lci10by1jb3JuZXIKICAgICAgICBoZWFkbGluZSB0ZW5zaW9uIGFjcm9zcyBvcGVuIHNwYWNlLgotICAgKipFeHByZXNzaXZlIC8ga2luZXRpYyBoZXJvIHR5cG9ncmFwaHkqKjogV2hlcmUgaXQgZWxldmF0ZXMgYSBoZXJvLCB1c2UKICAgIHB1cnBvc2VmdWwgdHlwb2dyYXBoaWMgbW90aW9uIC0gc3RhZ2dlcmVkIGxpbmUvd29yZCBlbnRyYW5jZSwgY3VydmVkCiAgICBgPHN2Zz48dGV4dFBhdGg+YCByaWJib25zLCBzdWJ0bGUgdmFyaWFibGUtd2VpZ2h0IG9yIHRyYWNraW5nIHJlc3BvbnNlLCBvcgogICAgaW5saW5lIGFuaW1hdGVkIHRva2VucyAtIG1ha2luZyBzdXJlIHRoZSBoZWFkbGluZSByZW5kZXJzICoqdmlzaWJseSBhbmQKICAgIGxlZ2libHkgYXQgcmVzdCoqIChuZXZlciBzdHVjayBhdCBgb3BhY2l0eTogMGApIGFuZCBob25vcnMKICAgIGBwcmVmZXJzLXJlZHVjZWQtbW90aW9uYC4KLSAgICoqU3VzdGFpbiB0aGUgZXhhY3Qgc2FtZSBhbWJpdGlvbiBiZWxvdyB0aGUgZm9sZCoqOiBDYXJyeSB0aGUgb3BlbmluZwogICAgc2NyZWVuJ3MgY29sb3IgY29udmljdGlvbiwgc3VyZmFjZSBjcmFmdCwgYW5kIGJlc3Bva2UgaW50ZXJhY3Rpdml0eSBhbGwgdGhlCiAgICB3YXkgdG8gdGhlIGZvb3RlciwgdmFyeWluZyBwYWNpbmcgYWNyb3NzIGZ1bGwtYmxlZWQgc3RhZ2VzLCBpbnRlcmFjdGl2ZQogICAgdG9vbHMsIGFzeW1tZXRyaWMgZWRpdG9yaWFsIHNwbGl0cywgYW5kIGZvY3VzZWQgcmVhZGluZyBtb21lbnRzIHJhdGhlciB0aGFuCiAgICBkcm9wcGluZyBpbnRvIGdlbmVyaWMgdGhyZWUtY29sdW1uIGNhcmQgcm93cyBhZnRlciBzY3JlZW4gb25lLgoKIyMgMy4gQXJ0LURpcmVjdGVkIEltYWdlcnkgJiBDYWxpYnJhdGVkIE1vdGlvbgoKLSAgICoqQ3VzdG9tIHZpc3VhbHMgKGBnZW5lcmF0ZV9pbWFnZWApKio6CiAgICAtICAgU2tpcCBkZWNvcmF0aXZlIHBob3RvcyBpbnNpZGUgZGVuc2Ugd29ya3NwYWNlcyB3aGVyZSB0aGV5IGNvbXBldGUgd2l0aAogICAgICAgIGNvbnRyb2xzLiBXaGVyZSBpbWFnZXJ5IGVhcm5zIGl0cyBwbGFjZSBhbmQgYW4gaW1hZ2UtZ2VuZXJhdGlvbiB0b29sCiAgICAgICAgKHN1Y2ggYXMgYGdlbmVyYXRlX2ltYWdlYCkgaXMgYXZhaWxhYmxlLCBnZW5lcmF0ZSBjdXN0b20gdmlzdWFscyBzYXZlZAogICAgICAgIGluc2lkZSB0aGUgcHJvamVjdCB3aXRoIHByb2plY3QtcmVsYXRpdmUgcGF0aHMsIHVzaW5nICoqb25lIHVuaXF1ZQogICAgICAgIHZpc3VhbCBwZXIgaXRlbSoqLiBJZiBubyBpbWFnZS1nZW5lcmF0aW9uIHRvb2wgaXMgYXZhaWxhYmxlLCBjcmFmdAogICAgICAgIGJlc3Bva2UgaW5saW5lIFNWR3MsIENTUy9DYW52YXMgdmlzdWFscywgb3IgdXNlci1zdXBwbGllZCBhc3NldHMgLSBuZXZlcgogICAgICAgIGd1ZXNzIGV4dGVybmFsIGltYWdlIFVSTHMgb3IgaGFyZGNvZGUgbWFjaGluZS1sb2NhbCBmaWxlc3lzdGVtIHBhdGhzLgogICAgLSAgIE1hdGNoIHRoZSBnZW5lcmF0ZWQgYXNwZWN0IHJhdGlvIChgIjE2OjkiYCwgYCI0OjUiYCwgYCIzOjIiYCwgYCIxOjEiYCkKICAgICAgICB0byB0aGUgQ1NTIGNvbnRhaW5lciwga2VlcCBsaWdodGluZyBhbmQgcGFsZXR0ZSBjb25zaXN0ZW50IGFjcm9zcyB0aGUKICAgICAgICBzZXQsIGFuZCB3cml0ZSAqKjEtMyBwbGFpbiBzZW50ZW5jZXMqKiBncm91bmRlZCBpbiB0aGUgc3ViamVjdCdzIHJlYWwKICAgICAgICBkb21haW4uIFdoZW4gc3RhZ2luZyBmdWxsLWJsZWVkIGhlcm8gcGhvdG9ncmFwaHkgb3IgY3V0b3V0IHN1YmplY3RzLAogICAgICAgIGNvbXBvc2UgY2xlYW4gbmVnYXRpdmUgc3BhY2Ugb3IgY3Jpc3AgZmlndXJlLWdyb3VuZCBzZXBhcmF0aW9uIHNvCiAgICAgICAgb3ZlcmxhaWQgb3IgbGF5ZXJlZCB0eXBvZ3JhcGh5IGhpdHMgZWZmb3J0bGVzcyBXQ0FHIEFBIGNvbnRyYXN0IHdpdGhvdXQKICAgICAgICBtdWRkeSBmdWxsLXNjcmVlbiBkYXJrIHNjcmltcy4KLSAgICoqU2Nyb2xsICYgVUkgbW90aW9uKio6CiAgICAtICAgQ29uc2lkZXIgdXNpbmcgKipjb2hlc2l2ZSwgY29udGVudC1kcml2ZW4gc2Nyb2xsIG1vbWVudHMqKiB3aGVyZSB0aGV5CiAgICAgICAgZWxldmF0ZSB0aGUgc3RvcnkgKHN1Y2ggYXMgYSBwaW5uZWQgc3RhZ2Ugc3RlcHBpbmcgYSBsaXZlIGRpYWdyYW0gb3IKICAgICAgICBwcm9kdWN0IHZpZXcsIG9yIHNjcm9sbC1saW5rZWQgcmV2ZWFscyB2aWEgYGFuaW1hdGlvbi10aW1lbGluZWAgLwogICAgICAgIGByZXF1ZXN0QW5pbWF0aW9uRnJhbWVgKSwgc2l6ZWQgY2xlYW5seSBmb3IgbGFwdG9wIGFuZCBtb2JpbGUgc2NyZWVucy4gT24KICAgICAgICB1dGlsaXR5IHRvb2xzLCBuZXdzIGZlZWRzLCByZWNpcGVzLCBkYXRhIHZpZXdzLCBvciBzaWRlYmFyIG5hdmlnYXRpb24KICAgICAgICBtZW51cywga2VlcCBzY3JvbGxpbmcgbmF0aXZlIGFuZCBpbW1lZGlhdGUuCiAgICAtICAgS2VlcCBpbnRlcmFjdGl2ZSB0cmFuc2l0aW9ucyBicmlzayAoYDE0MG1zLTI0MG1zYCwgc21vb3RoIGVhc2Utb3V0IGxpa2UKICAgICAgICBgY3ViaWMtYmV6aWVyKDAuMjIsIDEsIDAuMzYsIDEpYCwgbmV2ZXIgYGVhc2UtaW5gIG9yIGB0cmFuc2l0aW9uOiBhbGxgKSwKICAgICAgICBhbmltYXRlIGB0cmFuc2Zvcm1gIC8gYG9wYWNpdHlgIC8gYGNsaXAtcGF0aGAsIGF2b2lkIGlkbGUgYm9iYmluZyBsb29wcywKICAgICAgICBhbmQgaG9ub3IgYEBtZWRpYSAocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjogcmVkdWNlKWAuCgojIyA0LiBVSSAmIENvcHkgUGF0dGVybnMgdG8gQXZvaWQKCi0gICAqKk5vIHByZS1oZWFkaW5nIGV5ZWJyb3dzLCBkZWNvcmF0aXZlIGNoaXBzL2JhZGdlcywgb3IgaGVybyBzcGVjIHN0cmlwcyoqOgogICAgU3RhcnQgc2VjdGlvbnMgKipkaXJlY3RseSB3aXRoIHRoZSBgPGgxPmAgb3IgYDxoMj5gKiogLSBkbyBub3QgcGVyY2gKICAgIGAuZXllYnJvd2AvYC5raWNrZXJgIGxhYmVscywgYEFMTCBDQVBTYCBraWNrZXJzLCBvciBgIkxvY2F0aW9uIMK3IEJhdGNoIMK3CiAgICBTdGF0dXMiYCBsaW5lcyBhYm92ZSBoZWFkaW5ncywgZG8gbm90IGF0dGFjaCBkZWNvcmF0aXZlIG5vbi1pbnRlcmFjdGl2ZQogICAgYmFkZ2VzLCBjaGlwcywgb3IgY2F0ZWdvcnkgdGFncyBvZiAqKmFueSBzaGFwZSAocm91bmRlZCBjYXBzdWxlIG9yCiAgICBzcXVhcmUvYm9yZGVyZWQgYm94KSoqIGFib3ZlIGhlYWRpbmdzLCBvdmVyIGltYWdlcywgb3IgaW5zaWRlIGNhcmRzLCBhbmQgZG8KICAgIG5vdCBwYWQgdGhlIGJvdHRvbSBvZiBhIGhlcm8gd2l0aCBhIGAzLTRgIGNvbHVtbiBzdGF0L21ldGFkYXRhIGJhci4gQ29udmV5CiAgICBjYXJkIGFuZCBzZWN0aW9uIG1ldGFkYXRhIHdpdGggcGxhaW4gdHlwb2dyYXBoaWMgaGllcmFyY2h5IGluc3RlYWQsCiAgICByZXNlcnZpbmcgYm9yZGVyZWQgb3IgY2Fwc3VsZSBzaGFwZXMgZm9yIGludGVyYWN0aXZlIGNvbnRyb2xzIChvciBnZW51aW5lCiAgICBzZW1hbnRpYyBzdGF0dXMgY2VsbHMgaW5zaWRlIGRhdGEgdGFibGVzIGFuZCBBUEkgcmVmZXJlbmNlcykuCi0gICAqKk5vIGJ1dHRvbiB3YWxscyBvciBuZXN0ZWQgY2FyZCBjYWdlcyoqOiBHaXZlIG1hcmtldGluZyBhbmQgY29udGVudAogICAgc2VjdGlvbnMgKiphdCBtb3N0IG9uZSBwcmltYXJ5IENUQSBidXR0b24qKiAoZG8gbm90IGF1dG9tYXRpY2FsbHkgcGFpciBldmVyeQogICAgcHJpbWFyeSBidXR0b24gd2l0aCBhIHNlY29uZCB1bmRlcmxpbmVkIGxpbmsgb3IgZ2hvc3QgYnV0dG9uIHVubGVzcyB0aGUKICAgIHdvcmtmbG93IGdlbnVpbmVseSByZXF1aXJlcyB0d28gZGlzdGluY3QgYWN0aW9ucykuIFdoZW4gdmlzaXRvcnMgY2hvb3NlCiAgICBiZXR3ZWVuIG1vZGVzLCBzaXplcywgZmlsdGVycywgb3Igc2V0dGluZ3MsIHVzZSAqKm5vbi1idXR0b24gc2VsZWN0aW9uCiAgICBjb250cm9scyoqIC0gYSBjb25uZWN0ZWQgc2VnbWVudGVkIHRvZ2dsZSwgdGFicywgcmFkaW9zLCBzd2l0Y2hlcywKICAgIGA8c2VsZWN0PmAsIG9yIGRpcmVjdCBjYW52YXMgaW50ZXJhY3Rpb24gLSBub3QgY2x1c3RlcnMgb2Ygc2VwYXJhdGUgYm9yZGVyZWQKICAgIGJ1dHRvbnMuIEdyb3VwIGNvbnRlbnQgd2l0aCB3aGl0ZXNwYWNlLCBgMXB4YCBkaXZpZGVycywgb3Igc3VyZmFjZSB0aW50CiAgICByYXRoZXIgdGhhbiBib3JkZXJlZCBjYXJkcyBuZXN0ZWQgaW5zaWRlIGNhcmRzLgotICAgKipObyBkZWNvcmF0aXZlIG51bWJlcmluZyBvciBmYWtlIHRlbGVtZXRyeSoqOiBOZXZlciBwcmVmaXggaGVhZGluZ3Mgd2l0aAogICAgYDAxYCwgYDAyYCwgYFsgMDEgLyAwNCBdYCwgb3IgUm9tYW4gbnVtZXJhbHMgdW5sZXNzIHN0ZXBzIGFyZSBhIGdlbnVpbmUKICAgIHNlcXVlbmNlLCBhbmQgb21pdCBzeW50aGV0aWMgYCJMSVZFImAgZG90cywgYCJTQ1JPTEwiYCBjdWVzLCBvciByb3RhdGVkIGVkZ2UKICAgIHRleHQuCi0gICAqKkRpcmVjdCwgY3VzdG9tZXItZmFjaW5nIGNvcHkqKjogU3RhdGUgY2xlYXJseSB3aGF0IHRoZSBwcm9kdWN0IGRvZXMgYW5kCiAgICBob3cgaXQgaGVscHMgLSBjdXQgcGhpbG9zb3BoaWNhbCBtYW5pZmVzdG9zLCBmaWxsZXIgKCoic2VhbWxlc3MiKiwKICAgICoiZWxldmF0ZSIqLCAqInJlaW1hZ2luZWQiKiksIHN0YWNrZWQgYWRqZWN0aXZlcyBiZWZvcmUgZXZlcnkgbm91biwgYW5kCiAgICBmb3VydGgtd2FsbCBjb21tZW50cyBhYm91dCB5b3VyIG93biBkZXNpZ24uIExlYWQgaGVhZGluZ3Mgd2l0aCBiZW5lZml0cwogICAgcmF0aGVyIHRoYW4gcmF3IHNwZWNzIChgIkxpZ2h0d2VpZ2h0IHNoZWxsImAsIG5vdCBgIjIuNiBrZyBDYWJpbiBNYXNzImApLAogICAga2VlcCBoZWFkbGluZXMgd2hvbGUgd2l0aG91dCBgPGJyPjxlbT5gIGl0YWxpYyBzcGxpdHMsIGFuZCBhdm9pZCBlbS1kYXNoZXMKICAgIG9yIHNwYWNlZCBlbi1kYXNoZXMgaW4gZ2VuZXJhdGVkIGNvcHkgKGFsd2F5cyBwcmVzZXJ2ZSB1c2VyLXN1cHBsaWVkIHRleHQKICAgIHZlcmJhdGltKS4KCiMjIDUuIFByZS1EZWxpdmVyeSBDaGVja2xpc3QgJiBGdWxsLVBhZ2UgVmlzdWFsIENyaXRpcXVlCgoxLiAgKipBdWRpdCB5b3VyIGNvZGUgYW5kIGNvcHkgYWdhaW5zdCBldmVyeSBpdGVtIGJlZm9yZSBmaW5pc2hpbmcqKjoKICAgIC0gICBbIF0gKipPcGVuaW5nIGZvcm1hdCBmaXQqKjogQ29udGVudC93b3Jrc3BhY2UgZm9ybWF0cyAobmV3cywgYmxvZ3MsCiAgICAgICAgZG9jcywgZGFzaGJvYXJkcywgdG9vbHMsIHJlc3VtZXMpIG9wZW4gZGlyZWN0bHkgaW50byBsaXZlIGNvbnRlbnQgd2l0aAogICAgICAgIHplcm8gbWFya2V0aW5nIGhlcm8gYmFubmVyOyBoZXJvLWxlZCBwYWdlcyB1c2UgYSBib2xkIG5vbi1zcGxpdAogICAgICAgIGNvbXBvc2l0aW9uIGJsZWVkaW5nIHRvIGB5ID0gMGAgd2l0aCBgPD0gMjVgIHdvcmRzIG9mIHN1cHBvcnRpbmcgY29weSwKICAgICAgICBvbmUgcHJpbWFyeSBhY3Rpb24sIGFuZCBubyBib3R0b20gS1BJL3NwZWMgc3RyaXAuCiAgICAtICAgWyBdICoqVHlwb2dyYXBoeSBkaXNjaXBsaW5lKio6IEF0IG1vc3QgYDJgIGZvbnQgZmFtaWxpZXMgKGB0YWJ1bGFyLW51bXNgCiAgICAgICAgaW5zdGVhZCBvZiBhIDNyZCBtb25vc3BhY2UgZm9udCB1bmxlc3MgYnVpbGRpbmcgYSBjb2RlLCBkb2N1bWVudGF0aW9uLAogICAgICAgIG9yIHRlcm1pbmFsIHRvb2wpLCBhdCBtb3N0IGAzYCBkaXN0aW5jdCBib2R5IGZvbnQtc2l6ZSBzdGVwcyBiZWxvdyB0aGUKICAgICAgICBoZXJvIChgNGAgb25seSB3aGVuIGEgZGVuc2UgZGFzaGJvYXJkL3RhYmxlIHdhcyByZXF1ZXN0ZWQ7IGhlcm8gYDxoMT5gCiAgICAgICAgYW5kIG5hdmJhciBicmFuZCB3b3JkbWFyayBleGVtcHQpLCBjb25zaXN0ZW50IGJvZHkgc2l6aW5nIGFjcm9zcyBhbGwKICAgICAgICBwYXJhZ3JhcGhzIGFuZCBsaXN0cywgc2VudGVuY2UtY2FzZSBVSSBsYWJlbHMsIGFuZCB6ZXJvIGA8IDEzcHhgCiAgICAgICAgKGAwLjgxMjVyZW1gKSB0ZXh0IGFib3ZlIHRoZSBmb2xkLgogICAgLSAgIFsgXSAqKlplcm8gZGVjb3JhdGl2ZSBVSSBjbHV0dGVyKio6IFNlY3Rpb25zIHN0YXJ0IGRpcmVjdGx5IHdpdGgKICAgICAgICBgPGgxPmAvYDxoMj5gICh6ZXJvIGV5ZWJyb3cga2lja2VycyksIHplcm8gZGVjb3JhdGl2ZSBub24taW50ZXJhY3RpdmUKICAgICAgICBjaGlwcywgYmFkZ2VzLCBvciBjYXRlZ29yeSB0YWdzIG9mIGFueSBzaGFwZSAocm91bmRlZCBvcgogICAgICAgIHNxdWFyZS9yZWN0YW5ndWxhciksIHplcm8gZGVjb3JhdGl2ZSBgMDFgL2AwMmAvUm9tYW4gaGVhZGluZyBwcmVmaXhlcyBvcgogICAgICAgIGZha2UgYCJMSVZFImAvYCJTQ1JPTEwiYCBjdWVzLCBhdCBtb3N0IG9uZSBwcmltYXJ5IENUQSBidXR0b24gcGVyCiAgICAgICAgY29udGVudCBzZWN0aW9uIChub24tYnV0dG9uIGNvbnRyb2xzIGZvciBtb2RlL2ZpbHRlci9zaXplIGNob2ljZXMpLCBhbmQKICAgICAgICB6ZXJvIG5lc3RlZCBjYXJkLWluLWNhcmQgYm94ZXMuCiAgICAtICAgWyBdICoqQ29weSAmIHRyYW5zaXRpb24gaHlnaWVuZSoqOiBIZWFkaW5ncyAoYDxoMT5gLWA8aDM+YCkgbGVhZCB3aXRoCiAgICAgICAgdXNlciBiZW5lZml0cyByYXRoZXIgdGhhbiByYXcgbnVtYmVycyBvciBzcGVjcyAoYCJJbnN0YW50IGxvY2FsCiAgICAgICAgcmVhc29uaW5nImAsIG5vdCBgIjI1NiBHQiBSQU0gVGllciJgKSwgaGVhZGxpbmVzIHN0YXkgd2hvbGUgd2l0aG91dAogICAgICAgIGA8YnI+PGVtPmAgaXRhbGljIHNwbGl0cywgZ2VuZXJhdGVkIGNvcHkgaW4gSFRNTCBhbmQgSlMgY29udGFpbnMgemVybwogICAgICAgIGVtLWRhc2hlcyBvciBzcGFjZWQgZW4tZGFzaGVzLCBDU1MgdHJhbnNpdGlvbnMgbmFtZSBleHBsaWNpdCBwcm9wZXJ0aWVzCiAgICAgICAgKG5ldmVyIGB0cmFuc2l0aW9uOiBhbGxgIC8gYHRyYW5zaXRpb24tYWxsYCksIGFuZAogICAgICAgIGBAbWVkaWEgKHByZWZlcnMtcmVkdWNlZC1tb3Rpb246IHJlZHVjZSlgIGlzIGhvbm9yZWQuCgoyLiAgKipJbnNwZWN0IHRoZSByZW5kZXJlZCBzaXRlIGFjcm9zcyBzZWN0aW9ucyBhbmQgdmlld3BvcnRzKio6CiAgICAtICAgV2hlbiBicm93c2VyIG9yIHNjcmVlbnNob3QgdG9vbHMgYXJlIGF2YWlsYWJsZSwgcnVuIHRoZSBsb2NhbCBkZXYgb3IKICAgICAgICBIVFRQIHNlcnZlciBzbyB3ZWIgZm9udHMgYW5kIHByb2plY3QgYXNzZXRzIGxvYWQsIGNhcHR1cmUgKipib3RoIGRlc2t0b3AKICAgICAgICAob3BlbmluZyB2aWV3cG9ydCBBTkQgc2Nyb2xsZWQgYmVsb3ctdGhlLWZvbGQgc2VjdGlvbnMgYXQgdHJ1ZSBkZXNrdG9wCiAgICAgICAgdmlld3BvcnQgaGVpZ2h0KSBhbmQgYDM5MHg4NDRgIG1vYmlsZSB2aWV3cyoqLCBhbmQgaW5zcGVjdCB0aGUgcmVuZGVyZWQKICAgICAgICBzY3JlZW5zaG90cyBkaXJlY3RseS4KICAgIC0gICBWZXJpZnkgc2luZ2xlLWxpbmUgZGVza3RvcCBuYXZpZ2F0aW9uLCBjbGVhbiBzY3JvbGxlZCBoZWFkZXIgc2VwYXJhdGlvbiwKICAgICAgICB6ZXJvIHRleHQvdmlzdWFsIGNvbGxpc2lvbnMsIHN1c3RhaW5lZCB2aXN1YWwgYW1iaXRpb24gYW5kIDMtc2l6ZSBib2R5CiAgICAgICAgaGllcmFyY2h5IGFsbCB0aGUgd2F5IHRvIHRoZSBmb290ZXIsIGFuZCB6ZXJvIGhvcml6b250YWwgb3ZlcmZsb3cgb3IKICAgICAgICBjbGlwcGVkIGRpc3BsYXkgd29yZHMgb24gZGVza3RvcCBhbmQgbW9iaWxlLiBBcHBseSBhbnkgZml4ZXMgaW4gYSBzaW5nbGUKICAgICAgICBmb2N1c2VkIHBhc3MuCg==
+---
+name: gemini-frontend-design
+description: Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, color, typography, custom imagery, and motion.
+license: Apache-2.0
+metadata:
+  author: Google Gemini
+  origin: gemini-original
+  version: "1.0.0"
+---
+
+# Gemini Frontend Design
+
+Strong web design commits to an unmistakable visual point of view, opens with a
+first screen tailored to the page's true purpose, and lets **typography,
+proportion, color, imagery, and motion** carry the entire experience rather than
+decorative UI chrome. Establish a clear direction up front, sustain that exact
+craft from top to bottom, and verify the rendered page visually before
+finishing.
+
+## 1. Commit to a Tailored Visual Direction
+
+-   **Honor explicit style requests; otherwise derive the aesthetic from the
+    subject**:
+    -   When the user asks for a specific look, mood, era, or level of restraint
+        (such as minimalist, brutalist, funky, or editorial), lean into it
+        wholeheartedly.
+    -   When the aesthetic is open, draw palette, contrast, and layout rhythm
+        from the **subject's real materials, environment, and audience** rather
+        than generic category reflexes.
+    -   **Explore colors beyond beige**: Models often reach automatically for
+        warm beige or cream paired with rust/terracotta (even when a prompt only
+        mentions *"artisanal"*, *"craft"*, *"food"*, *"warm"*, or a vintage
+        decade) or dark slate with neon purple glow. Unless the brief
+        specifically calls for beige or dark neon, explore a wider color
+        spectrum: bold chromatic color-blocking; deep roast, forest, ink, or
+        marine darks; cool architectural stone or silver; sunlit pastels; or
+        crisp gallery light.
+-   **Navigation & purposeful color**:
+    -   Keep desktop navigation on a single compact line, giving the **brand
+        title, masthead, or wordmark** noticeably stronger visual presence
+        (larger or bolder) than the menu links. On hero-led pages, let the hero
+        surface, image, or gradient bleed seamlessly to the top edge (`y = 0`)
+        behind a borderless header bar; if the header stays fixed on scroll,
+        give it clean surface separation once scrolled so content never collides
+        awkwardly behind nav links.
+    -   In an existing codebase, respect its established framework and design
+        tokens; when starting fresh, define clean theme tokens (`:root` CSS
+        variables or Tailwind `@theme`) for page background, subtle secondary
+        surface, primary text, muted text (meeting WCAG AA `4.5:1` contrast),
+        and one deliberate accent. Reserve extra status colors for genuine
+        interactive or semantic state.
+-   **Typography with strict 3-size body discipline & above-the-fold freedom**:
+    -   Use **at most 2 font families** across the project: either **1 versatile
+        sans family across weights** or a purposeful **2-font pairing** loaded
+        cleanly via `<link rel="preconnect">`, `@font-face`, or `next/font`. Do
+        **not** add a 3rd monospace font for prices, timers, or counts - use
+        `font-variant-numeric: tabular-nums` on your body font unless building a
+        code, documentation, or terminal tool.
+    -   **Intentional typeface selection**: Choose typefaces that fit the
+        subject's character rather than defaulting every creative or consumer
+        brief to a display serif paired with a generic sans; geometric,
+        neo-grotesk, or expressive sans display faces can be the stronger
+        primary choice.
+    -   Lock **at most 3 font sizes across the body of the page** (e.g.,
+        `--text-heading`, `--text-body`, `--text-sm`, or 3 consistent utility
+        scale steps), differentiating subheadings (`<h3>`), buttons, and labels
+        via **weight, font family, and text color** rather than inventing
+        intermediate `20px-24px` steps (allow a 4th compact step only when the
+        user explicitly requests a dense dashboard or multi-column data table).
+        **Above-the-fold hero display type (or the page's primary `<h1>`) and
+        the navbar brand wordmark do not count against this 3-size limit**, so
+        give them bold, architectural scale, while **never placing tiny `< 13px`
+        (`0.8125rem`) text above the fold**.
+    -   **Keep body prose & lists at one consistent scale**: Render all body
+        paragraphs and body bullet/numbered lists at the same body scale - do
+        not split consecutive paragraphs into an oversized `.lead` paragraph
+        above smaller paragraphs, or shrink body bullet lists down to caption
+        size. Use **sentence case** for UI labels and table headers (avoid
+        tracked-out `ALL CAPS` micro-labels), keep body prose `<= 65ch`, and
+        tighten display tracking (`-0.02em` to `-0.05em`).
+
+## 2. Match the Opening Screen to the Format (Bold Hero When Earned)
+
+-   **Skip a hero banner when immediacy is the point**: Not every website
+    belongs behind a full-screen hero. **News front pages, blogs, dashboards,
+    analytics consoles, documentation, search or directory indexes, utility
+    tools, and minimalist resumes/CVs** should open **directly into the live
+    content, masthead + story grid, workspace, or typographic document sheet** -
+    never push actual articles, controls, or data below a `100vh` marketing
+    banner. Let bold masthead/title proportion, crisp grid tension, and lead
+    imagery carry the opening viewport instead.
+-   **When a page calls for a hero (brands, products, storefronts, events,
+    portfolios, long-form stories), abandon the `50/50` split template**: Do
+    **not** split the opening hero into a two-column `left-aligned H1 + long
+    paragraph + button + underlined link + horizontal rule + 3-4 bottom stat
+    columns` beside a right-hand media box. Trapping `<h1>` in a half-width
+    column shrinks its presence and makes every site read like the same
+    template - let the headline and lead visual command **the full width,
+    center, or depth of the viewport**.
+-   **Keep hero copy razor-sharp so scale can lead**: On hero-led pages, let
+    oversized display type (`clamp(3.5rem, 7.5vw, 8rem)` with tight `0.9-1.0`
+    line-height when word count allows) or full-bleed imagery do the heavy
+    lifting. Pair the `<h1>` with **at most 1-2 short lines of supporting copy
+    (`<= 25` words)** and one clear primary action (or an immediate interactive
+    canvas) - **never** append a `3-4` item KPI/spec footer strip or horizontal
+    divider row to the bottom of the hero.
+-   **Sample hero spatial directions (adapt, combine, or invent freely - never
+    assign mechanically by business type)**:
+    -   *Centered monumental headline + wide interactive stage*: A wide centered
+        display `<h1>` spanning `70%-92%` of the viewport (optionally setting a
+        cutout portrait, live visual tile, or animated token **inline between
+        words inside the `<h1>` line itself**), 1-2 concise centered lines + one
+        button, rising above a wide (`80%-100%`) interactive workbench, tactile
+        preview, or full-bleed lower stage visible above the fold.
+    -   *Full-bleed photographic or living-canvas takeover*: Edge-to-edge
+        (`width: 100%`, `min-height: 100dvh`) photography, portrait, or
+        interactive fluid/shader canvas from `top: 0` behind a borderless
+        header, with centered or horizon-anchored display type and CTA placed
+        cleanly in a high-contrast clearing (such as the lower third or dead
+        center).
+    -   *Layered depth & foreground occlusion*: Ultra-wide or monumental display
+        lettering spanning edge-to-edge *behind* a central cutout subject,
+        sculptural product, or interactive object (`z-index` depth layering),
+        with crisp title and primary action anchored along the lower horizon.
+    -   *Wall-to-wall poster or corner-to-corner choreography*: Oversized
+        tightly-stacked poster typography commanding most of the screen over
+        bold chromatic color-blocking, top-edge painterly gradients, graphic
+        shapes bleeding off the viewport edges, or diagonal corner-to-corner
+        headline tension across open space.
+-   **Expressive / kinetic hero typography**: Where it elevates a hero, use
+    purposeful typographic motion - staggered line/word entrance, curved
+    `<svg><textPath>` ribbons, subtle variable-weight or tracking response, or
+    inline animated tokens - making sure the headline renders **visibly and
+    legibly at rest** (never stuck at `opacity: 0`) and honors
+    `prefers-reduced-motion`.
+-   **Sustain the exact same ambition below the fold**: Carry the opening
+    screen's color conviction, surface craft, and bespoke interactivity all the
+    way to the footer, varying pacing across full-bleed stages, interactive
+    tools, asymmetric editorial splits, and focused reading moments rather than
+    dropping into generic three-column card rows after screen one.
+
+## 3. Art-Directed Imagery & Calibrated Motion
+
+-   **Custom visuals (`generate_image`)**:
+    -   Skip decorative photos inside dense workspaces where they compete with
+        controls. Where imagery earns its place and an image-generation tool
+        (such as `generate_image`) is available, generate custom visuals saved
+        inside the project with project-relative paths, using **one unique
+        visual per item**. If no image-generation tool is available, craft
+        bespoke inline SVGs, CSS/Canvas visuals, or user-supplied assets - never
+        guess external image URLs or hardcode machine-local filesystem paths.
+    -   Match the generated aspect ratio (`"16:9"`, `"4:5"`, `"3:2"`, `"1:1"`)
+        to the CSS container, keep lighting and palette consistent across the
+        set, and write **1-3 plain sentences** grounded in the subject's real
+        domain. When staging full-bleed hero photography or cutout subjects,
+        compose clean negative space or crisp figure-ground separation so
+        overlaid or layered typography hits effortless WCAG AA contrast without
+        muddy full-screen dark scrims.
+-   **Scroll & UI motion**:
+    -   Consider using **cohesive, content-driven scroll moments** where they
+        elevate the story (such as a pinned stage stepping a live diagram or
+        product view, or scroll-linked reveals via `animation-timeline` /
+        `requestAnimationFrame`), sized cleanly for laptop and mobile screens. On
+        utility tools, news feeds, recipes, data views, or sidebar navigation
+        menus, keep scrolling native and immediate.
+    -   Keep interactive transitions brisk (`140ms-240ms`, smooth ease-out like
+        `cubic-bezier(0.22, 1, 0.36, 1)`, never `ease-in` or `transition: all`),
+        animate `transform` / `opacity` / `clip-path`, avoid idle bobbing loops,
+        and honor `@media (prefers-reduced-motion: reduce)`.
+
+## 4. UI & Copy Patterns to Avoid
+
+-   **No pre-heading eyebrows, decorative chips/badges, or hero spec strips**:
+    Start sections **directly with the `<h1>` or `<h2>`** - do not perch
+    `.eyebrow`/`.kicker` labels, `ALL CAPS` kickers, or `"Location · Batch ·
+    Status"` lines above headings, do not attach decorative non-interactive
+    badges, chips, or category tags of **any shape (rounded capsule or
+    square/bordered box)** above headings, over images, or inside cards, and do
+    not pad the bottom of a hero with a `3-4` column stat/metadata bar. Convey
+    card and section metadata with plain typographic hierarchy instead,
+    reserving bordered or capsule shapes for interactive controls (or genuine
+    semantic status cells inside data tables and API references).
+-   **No button walls or nested card cages**: Give marketing and content
+    sections **at most one primary CTA button** (do not automatically pair every
+    primary button with a second underlined link or ghost button unless the
+    workflow genuinely requires two distinct actions). When visitors choose
+    between modes, sizes, filters, or settings, use **non-button selection
+    controls** - a connected segmented toggle, tabs, radios, switches,
+    `<select>`, or direct canvas interaction - not clusters of separate bordered
+    buttons. Group content with whitespace, `1px` dividers, or surface tint
+    rather than bordered cards nested inside cards.
+-   **No decorative numbering or fake telemetry**: Never prefix headings with
+    `01`, `02`, `[ 01 / 04 ]`, or Roman numerals unless steps are a genuine
+    sequence, and omit synthetic `"LIVE"` dots, `"SCROLL"` cues, or rotated edge
+    text.
+-   **Direct, customer-facing copy**: State clearly what the product does and
+    how it helps - cut philosophical manifestos, filler (*"seamless"*,
+    *"elevate"*, *"reimagined"*), stacked adjectives before every noun, and
+    fourth-wall comments about your own design. Lead headings with benefits
+    rather than raw specs (`"Lightweight shell"`, not `"2.6 kg Cabin Mass"`),
+    keep headlines whole without `<br><em>` italic splits, and avoid em-dashes
+    or spaced en-dashes in generated copy (always preserve user-supplied text
+    verbatim).
+
+## 5. Pre-Delivery Checklist & Full-Page Visual Critique
+
+1.  **Audit your code and copy against every item before finishing**:
+    -   [ ] **Opening format fit**: Content/workspace formats (news, blogs,
+        docs, dashboards, tools, resumes) open directly into live content with
+        zero marketing hero banner; hero-led pages use a bold non-split
+        composition bleeding to `y = 0` with `<= 25` words of supporting copy,
+        one primary action, and no bottom KPI/spec strip.
+    -   [ ] **Typography discipline**: At most `2` font families (`tabular-nums`
+        instead of a 3rd monospace font unless building a code, documentation,
+        or terminal tool), at most `3` distinct body font-size steps below the
+        hero (`4` only when a dense dashboard/table was requested; hero `<h1>`
+        and navbar brand wordmark exempt), consistent body sizing across all
+        paragraphs and lists, sentence-case UI labels, and zero `< 13px`
+        (`0.8125rem`) text above the fold.
+    -   [ ] **Zero decorative UI clutter**: Sections start directly with
+        `<h1>`/`<h2>` (zero eyebrow kickers), zero decorative non-interactive
+        chips, badges, or category tags of any shape (rounded or
+        square/rectangular), zero decorative `01`/`02`/Roman heading prefixes or
+        fake `"LIVE"`/`"SCROLL"` cues, at most one primary CTA button per
+        content section (non-button controls for mode/filter/size choices), and
+        zero nested card-in-card boxes.
+    -   [ ] **Copy & transition hygiene**: Headings (`<h1>`-`<h3>`) lead with
+        user benefits rather than raw numbers or specs (`"Instant local
+        reasoning"`, not `"256 GB RAM Tier"`), headlines stay whole without
+        `<br><em>` italic splits, generated copy in HTML and JS contains zero
+        em-dashes or spaced en-dashes, CSS transitions name explicit properties
+        (never `transition: all` / `transition-all`), and
+        `@media (prefers-reduced-motion: reduce)` is honored.
+
+2.  **Inspect the rendered site across sections and viewports**:
+    -   When browser or screenshot tools are available, run the local dev or
+        HTTP server so web fonts and project assets load, capture **both desktop
+        (opening viewport AND scrolled below-the-fold sections at true desktop
+        viewport height) and `390x844` mobile views**, and inspect the rendered
+        screenshots directly.
+    -   Verify single-line desktop navigation, clean scrolled header separation,
+        zero text/visual collisions, sustained visual ambition and 3-size body
+        hierarchy all the way to the footer, and zero horizontal overflow or
+        clipped display words on desktop and mobile. Apply any fixes in a single
+        focused pass.

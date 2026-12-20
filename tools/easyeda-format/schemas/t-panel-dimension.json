@@ -1,1 +1,105 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJsYXllciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWxgu+8mioq56ys5Yeg5Y+35piv5ZOq5LiA5bGC6KeBIGBFUGFuZWxMYXllcmAqKu+8iGAxYCDmiZPljbDlsYLjgIFgM2Ag5p2/5qGG5bGC44CBYDk5YCDpgILlupTmiYDmnIkg4oCm77yJ44CCXG7ovoXliqnnur/mgZLokL3jgIzovoXliqnnu5jliLblsYLjgI3vvJtgOTlgIOaYryoq6Jma5p6E5bGCKirvvIzlsZ7kuo7lroPnmoTkuIDlvovlr7zlh7rjgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiLAogICAgICAibWluaW11bSI6IC0xCiAgICB9LAogICAgImxvY2tlZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpumUgeWumu+8mumUgeWumuWQjioq5LiN6IO95ouW5ou944CB5LiN6IO95Yig6Zmk44CB5LiN6IO955So6byg5qCH6ZSu55uY6LCD5pW05aSn5bCP44CB5LiN6IO96LCD5pW05b2i54q2KirvvIxcbuWRveS4reWNs+W8uemUgeWRiuitpuOAguKaoO+4jyAqKuW3suefpeS+i+Wklioq77yaYEN0cmxgICsg5ouW5ou96ZSa54K55pS55b2i6YKj5p2h6Lev5b6E5rKh5pyJ6ZSB5qOA5p+lXG7vvIjpnIDlhYjli77pgInjgIzplIHlrprlm77lhYPkuZ/lj6/pgInjgI3nmoTov4fmu6TpobnmiY3og73op6blj5HvvInjgIIiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJ6SW5kZXgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlj6DmlL7mrKHluo/vvJrotorlpKfotorpnaDkuIrjgILmo4DmtYvliLDph43lpI3lgLzml7bkvJrmjInlm77lhYPpobrluo/mlbTkvZPph43nvJblj7fvvIhpbmRleCsx77yJ77yMXG7ml6Dph43lpI3ml7bljp/moLfkv53nlZnjgIJcblxuKirnvLrnnIHooajnpLrmmK8gYG51bGxgKirvvIjkuI3lhpkgMO+8ie+8jOivu+WPluerr+aKiiBgbnVsbGAg5b2TIDAg5aSE55CG44CCXG7imqDvuI8gYG51bGxgIOS4juOAjOS4i+mZkCAw44CN5LqS5pal77yM5pWF5pys5a2X5q61KirkuI3orr7kuIvpmZAqKu+8jOWPquS/neeVmee8uuecgeagh+etvuOAgiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdLAogICAgICAiZGVmYXVsdCI6IG51bGwKICAgIH0sCiAgICAidmFsaWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbnlJ/mlYgiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJ2aXNpYmxlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5piv5ZCm5Y+v6KeBIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAiY292ZXIiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbliqDnm5bpga7nm5blsYLvvJowLzEg55qE5biD5bCU5byA5YWz77yI5bGe5oCn6Z2i5p2/55qEIENvdmVy77yJ77yM5LiO6YCP5piO5bqm5peg5YWz44CCXG7pgI/mmI7luqbop4EgdHJhbnNTY29wZS90cmFuc1ByaW50L3RyYW5zV2hpdGXvvIzpga7nm5bpopzoibLop4EgYFRQYW5lbENhbnZhc2Ag55qEIGBjb3ZlckNvbG9yYCIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgIm5hbWUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlkI3np7AiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImRpbWVuc2lvblR5cGUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlsLrlr7jnsbvlnovvvJpcbkxFTkdUSC1DT05TVFJBSU5UIOmVv+W6pue6puadnyxcbkxFTkdUSC1NRUFTVVJFTUVOVCDplb/luqbmtYvph48sXG5BTkdMRS1DT05TVFJBSU5UIOinkuW6pue6puadnyxcbkFOR0xFLU1FQVNVUkVNRU5UIOinkuW6pua1i+mHjyxcblJBRElVUy1NRUFTVVJFTUVOVCDljYrlvoTmtYvph48sXG5BTkdMRSDmuLjnprvop5LluqYsXG5MRU5HVEgg5ri456a76ZW/5bqmXG5cbuazqO+8muebruWJjee8lui+keWZqOWPquWunueOsOS6hiBMRU5HVEgtQ09OU1RSQUlOVCAvIExFTkdUSC1NRUFTVVJFTUVOVCAvXG5SQURJVVMtTUVBU1VSRU1FTlQgLyBBTkdMRSAvIExFTkdUSCDkupTnp43vvIxBTkdMRS1DT05TVFJBSU5UIOS4jlxuQU5HTEUtTUVBU1VSRU1FTlQg5bCa5peg5raI6LS55Luj56CB44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIkxFTkdUSC1DT05TVFJBSU5UIiwKICAgICAgICAiTEVOR1RILU1FQVNVUkVNRU5UIiwKICAgICAgICAiQU5HTEUtQ09OU1RSQUlOVCIsCiAgICAgICAgIkFOR0xFLU1FQVNVUkVNRU5UIiwKICAgICAgICAiUkFESVVTLU1FQVNVUkVNRU5UIiwKICAgICAgICAiQU5HTEUiLAogICAgICAgICJMRU5HVEgiCiAgICAgIF0KICAgIH0sCiAgICAidW5pdCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWNleS9je+8iOmihOeVme+8jOW9k+WJjeacquWQr+eUqO+8ie+8muWGmeebmOaBkuS4uuepuuS4su+8jOino+aekOaXtuS4jeivu+WPluOAglxu55S75biD5pi+56S65Y2V5L2N5piv5Y+m5LiA5aWX6YWN572u77yM5LiO5pys5a2X5q615peg5YWz44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJzdHJva2VXaWR0aCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIue6v+Wuve+8iOmihOeVme+8jOW9k+WJjeacquWQr+eUqO+8ie+8muWGmeebmOaBkuS4uiAw77yM6Kej5p6Q5pe25LiN6K+75Y+WXG7ljZXkvY3vvJoqKjAuMDEgaW5jaCoqIiwKICAgICAgInR5cGUiOiAibnVtYmVyIiwKICAgICAgIm1pbmltdW0iOiAwCiAgICB9LAogICAgImFjY3VyYWN5IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi57K+5bqm77yI6aKE55WZ77yM5b2T5YmN5pyq5ZCv55So77yJ77ya5YaZ55uY5oGS5Li6IDDvvIzop6PmnpDml7bkuI3or7vlj5YiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgImNvbnRyb2xEb3QiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmjqfliLbngrkgWDEgWTEgWDIgWTIgWDMgWTMgLi4uIOaJgeW5s+aVsOe7hO+8jOeCueaVsOmaj+WwuuWvuOexu+Wei+iAjOW8gu+8mlxuTEVOR1RILUNPTlNUUkFJTlQgLyBMRU5HVEgtTUVBU1VSRU1FTlQgLyBBTkdMRSAvIExFTkdUSCDlkIQgNCDkuKrngrnvvIxcblJBRElVUy1NRUFTVVJFTUVOVCDkuLogMyDkuKrngrkiLAogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgIH0KICAgIH0sCiAgICAicmVsYXRpb25JZHMiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlhbPogZTlm77lhYMgaWQg5YiX6KGo77yMKirln7rmlbDpmo/lsLrlr7jnsbvlnovlj5jljJYqKu+8mlxuTEVOR1RILUNPTlNUUkFJTlQgLyBMRU5HVEgtTUVBU1VSRU1FTlQg5Li6IGBb6LW354K55Zu+5YWDIGlkLCDnu4jngrnlm77lhYMgaWRdYO+8iDIg5Liq77yJ77ybXG5SQURJVVMtTUVBU1VSRU1FTlQg5Li6IGBb5qSt5ZyGIGlkXWDvvIgxIOS4qu+8ie+8m1xuQU5HTEXvvIjmuLjnprvop5LluqbvvIkvIExFTkdUSO+8iOa4uOemu+mVv+W6pu+8ieS4uiBgW11g44CCIiwKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICB9CiAgICB9LAogICAgInJvdGF0aW9uIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5peL6L2s6KeS5bqm77yI6KeS5bqm5Yi277yM4pqg77iPICoq6aG65pe26ZKI5Li65q2jKirvvIlcblxu4pqg77iPIOmdouadv+mHjCoq5Lik5aWX5pa55ZCR55u45Y+NKirvvJrmnKzlrZfmrrXkuI4gYFRBdXhMaW5lLnJvdGF0aW9uYCDmmK8qKumhuuaXtumSiCoq77yMXG7ogIwgYFBPTFlgIC8gYFNUUklOR2Ag55qEIGByb3RhdGlvbmAg5pivKirpgIbml7bpkogqKuOAguS4jeimgeaMieWQjOS4gOWPo+W+hOivu+OAgiIsCiAgICAgICJ0eXBlIjogIm51bWJlciIsCiAgICAgICJtaW5pbXVtIjogMCwKICAgICAgIm1heGltdW0iOiAzNjAKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJsYXllciIsCiAgICAibG9ja2VkIiwKICAgICJ6SW5kZXgiLAogICAgInZhbGlkIiwKICAgICJ2aXNpYmxlIiwKICAgICJjb3ZlciIsCiAgICAibmFtZSIsCiAgICAiZGltZW5zaW9uVHlwZSIsCiAgICAidW5pdCIsCiAgICAic3Ryb2tlV2lkdGgiLAogICAgImFjY3VyYWN5IiwKICAgICJjb250cm9sRG90IiwKICAgICJyZWxhdGlvbklkcyIsCiAgICAicm90YXRpb24iCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi6Z2i5p2/5bC65a+45bel5YW36ZuGXG5cbumdouadv+aXj++8iFBBTkVMIC8gUEFORUxfTElC77yJ6YeM55qEKirlsLrlr7jmoIfms6ggLyDnuqbmnZ/lm77lhYMqKu+8jOS4gOihjOS4gOadoe+8iGB0eXBlOlwiRElNRU5TSU9OXCJg77yJ77yaXG7miorkuKTngrnkuYvpl7TmiJbkuKTkuKrlm77lhYPkuYvpl7TnmoTplb/luqbjgIHop5LluqbjgIHljYrlvoTph4/lh7rmnaXmmL7npLrlnKjnlLvluIPkuIrjgIJcbuWFt+S9k+aYr+WTquS4gOenjeeUsSBgZGltZW5zaW9uVHlwZWAg5Yaz5a6a77yb5Yeg5L2V55Sx5omB5bmz55qE5o6n5Yi254K55pWw57uEIGBjb250cm9sRG90YCDooajovr7vvIjngrnmlbDpmo/nsbvlnovogIzlvILvvInvvIxcbuiiq+agh+azqOeahOWvueixoeiusOWcqCBgcmVsYXRpb25JZHNgIOmHjOKAlOKAlOe6puadn+exu+ato+aYr+mdoOi/meS7veWFs+iBlOaKiuS4pOerr+eahOWbvuWFg+e7keWumuWcqOS4gOi1t+OAglxuXG7imqDvuI8g5pys57G75Z6LKirmsqHmnInliIbnu4TlrZfmrrUqKu+8iGBncm91cElkYCDlt7LooqvnnIHnlaXvvInvvIzlsLrlr7jlt6XlhbfkuI3lj4LkuI7nu4TlkIjjgIJcbuKaoO+4jyDliKDmjonooqvmoIfms6jnmoTlm77lhYPml7bkvJrooqvkuIDlubbliKDpmaTnmoTlj6rmnIkgYExFTkdUSC1DT05TVFJBSU5UYCAvIGBMRU5HVEgtTUVBU1VSRU1FTlRg77ybXG5gUkFESVVTLU1FQVNVUkVNRU5UYCDkuI3lnKjnuqfogZTmiavmj4/ojIPlm7TlhoXvvIzliKDmjonmpK3lnIbkvJoqKueVmeS4i+aCrOepuueahOWNiuW+hOagh+azqCoq44CCXG5cbuihjOWkluWjs+eahCBgaWRgIOaYryBgVEVsZW1lbnRJZGAg55qE6Z2i5p2/5b2i5oCB77yIYGVgICsgMTYg5L2N5bCP5YaZ5Y2B5YWt6L+b5Yi244CB5YWxIDE3IOWtl+espu+8ie+8m1xuYHJlbGF0aW9uSWRzYCDph4zlrZjnmoTlhbPogZTmoIfor4blkIzlsZ7ov5nkuIDml4/jgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "layer": {
+      "description": "层：**第几号是哪一层见 `EPanelLayer`**（`1` 打印层、`3` 板框层、`99` 适应所有 …）。\n辅助线恒落「辅助绘制层」；`99` 是**虚构层**，属于它的一律导出。",
+      "type": "number",
+      "minimum": -1
+    },
+    "locked": {
+      "description": "是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**，\n命中即弹锁告警。⚠️ **已知例外**：`Ctrl` + 拖拽锚点改形那条路径没有锁检查\n（需先勾选「锁定图元也可选」的过滤项才能触发）。",
+      "type": "boolean"
+    },
+    "zIndex": {
+      "description": "叠放次序：越大越靠上。检测到重复值时会按图元顺序整体重编号（index+1），\n无重复时原样保留。\n\n**缺省表示是 `null`**（不写 0），读取端把 `null` 当 0 处理。\n⚠️ `null` 与「下限 0」互斥，故本字段**不设下限**，只保留缺省标签。",
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null
+    },
+    "valid": {
+      "description": "是否生效",
+      "type": "boolean"
+    },
+    "visible": {
+      "description": "是否可见",
+      "type": "boolean"
+    },
+    "cover": {
+      "description": "是否加盖遮盖层：0/1 的布尔开关（属性面板的 Cover），与透明度无关。\n透明度见 transScope/transPrint/transWhite，遮盖颜色见 `TPanelCanvas` 的 `coverColor`",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "name": {
+      "description": "名称",
+      "type": "string"
+    },
+    "dimensionType": {
+      "description": "尺寸类型：\nLENGTH-CONSTRAINT 长度约束,\nLENGTH-MEASUREMENT 长度测量,\nANGLE-CONSTRAINT 角度约束,\nANGLE-MEASUREMENT 角度测量,\nRADIUS-MEASUREMENT 半径测量,\nANGLE 游离角度,\nLENGTH 游离长度\n\n注：目前编辑器只实现了 LENGTH-CONSTRAINT / LENGTH-MEASUREMENT /\nRADIUS-MEASUREMENT / ANGLE / LENGTH 五种，ANGLE-CONSTRAINT 与\nANGLE-MEASUREMENT 尚无消费代码。",
+      "type": "string",
+      "enum": [
+        "LENGTH-CONSTRAINT",
+        "LENGTH-MEASUREMENT",
+        "ANGLE-CONSTRAINT",
+        "ANGLE-MEASUREMENT",
+        "RADIUS-MEASUREMENT",
+        "ANGLE",
+        "LENGTH"
+      ]
+    },
+    "unit": {
+      "description": "单位（预留，当前未启用）：写盘恒为空串，解析时不读取。\n画布显示单位是另一套配置，与本字段无关。",
+      "type": "string"
+    },
+    "strokeWidth": {
+      "description": "线宽（预留，当前未启用）：写盘恒为 0，解析时不读取\n单位：**0.01 inch**",
+      "type": "number",
+      "minimum": 0
+    },
+    "accuracy": {
+      "description": "精度（预留，当前未启用）：写盘恒为 0，解析时不读取",
+      "type": "number"
+    },
+    "controlDot": {
+      "description": "控制点 X1 Y1 X2 Y2 X3 Y3 ... 扁平数组，点数随尺寸类型而异：\nLENGTH-CONSTRAINT / LENGTH-MEASUREMENT / ANGLE / LENGTH 各 4 个点，\nRADIUS-MEASUREMENT 为 3 个点",
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "relationIds": {
+      "description": "关联图元 id 列表，**基数随尺寸类型变化**：\nLENGTH-CONSTRAINT / LENGTH-MEASUREMENT 为 `[起点图元 id, 终点图元 id]`（2 个）；\nRADIUS-MEASUREMENT 为 `[椭圆 id]`（1 个）；\nANGLE（游离角度）/ LENGTH（游离长度）为 `[]`。",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rotation": {
+      "description": "旋转角度（角度制，⚠️ **顺时针为正**）\n\n⚠️ 面板里**两套方向相反**：本字段与 `TAuxLine.rotation` 是**顺时针**，\n而 `POLY` / `STRING` 的 `rotation` 是**逆时针**。不要按同一口径读。",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 360
+    }
+  },
+  "required": [
+    "layer",
+    "locked",
+    "zIndex",
+    "valid",
+    "visible",
+    "cover",
+    "name",
+    "dimensionType",
+    "unit",
+    "strokeWidth",
+    "accuracy",
+    "controlDot",
+    "relationIds",
+    "rotation"
+  ],
+  "description": "面板尺寸工具集\n\n面板族（PANEL / PANEL_LIB）里的**尺寸标注 / 约束图元**，一行一条（`type:\"DIMENSION\"`）：\n把两点之间或两个图元之间的长度、角度、半径量出来显示在画布上。\n具体是哪一种由 `dimensionType` 决定；几何由扁平的控制点数组 `controlDot` 表达（点数随类型而异），\n被标注的对象记在 `relationIds` 里——约束类正是靠这份关联把两端的图元绑定在一起。\n\n⚠️ 本类型**没有分组字段**（`groupId` 已被省略），尺寸工具不参与组合。\n⚠️ 删掉被标注的图元时会被一并删除的只有 `LENGTH-CONSTRAINT` / `LENGTH-MEASUREMENT`；\n`RADIUS-MEASUREMENT` 不在级联扫描范围内，删掉椭圆会**留下悬空的半径标注**。\n\n行外壳的 `id` 是 `TElementId` 的面板形态（`e` + 16 位小写十六进制、共 17 字符）；\n`relationIds` 里存的关联标识同属这一族。"
+}

@@ -1,1 +1,62 @@
-IyBJU1lTXF9TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuIGludGVyZmFjZQoK5YyF5ZCrIENhbGxGbiDnmoTlv6vmjbfplK7mlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuIGV4dGVuZHMgSVNZU19TaG9ydGN1dEtleURhdGEKYGBgCioqRXh0ZW5kczoqKiBbSVNZU1xfU2hvcnRjdXRLZXlEYXRhXSguL0lTWVNfU2hvcnRjdXRLZXlEYXRhLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjYWxsRm5dKC4vSVNZU19TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IHZvaWQgXHwgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+Cgrlv6vmjbfplK7mlrnms5UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNhbGxmbgoKIyBJU1lTXF9TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuLmNhbGxGbiBwcm9wZXJ0eQoK5b+r5o236ZSu5pa55rOVCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2FsbEZuOiAoKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPjsKYGBgCg==
+# ISYS\_ShortcutKeyDataWithCallFn interface
+
+包含 CallFn 的快捷键数据
+
+## Signature
+
+```typescript
+interface ISYS_ShortcutKeyDataWithCallFn extends ISYS_ShortcutKeyData
+```
+**Extends:** [ISYS\_ShortcutKeyData](./ISYS_ShortcutKeyData.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[callFn](./ISYS_ShortcutKeyDataWithCallFn.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+快捷键方法
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### callfn
+
+# ISYS\_ShortcutKeyDataWithCallFn.callFn property
+
+快捷键方法
+
+## Signature
+
+```typescript
+callFn: () => void | Promise<void>;
+```

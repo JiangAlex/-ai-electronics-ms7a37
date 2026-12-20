@@ -1,1 +1,685 @@
-IyBQQ0JcX1JheVRyYWNlckVuZ2luZSBjbGFzcwoKUENCICZhbXA7IGZvb3RwcmludCAvIHJheSB0cmFjZXIgZW5naW5lIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUENCX1JheVRyYWNlckVuZ2luZQpgYGAKCiMjIFJlbWFya3MKCkNvbnRyb2xzIHRoZSBkb2NraW5nIGFuZCBpbnRlcmFjdGlvbiBvZiB0aGUgcmF5IHRyYWNlciBlbmdpbmUKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthZGRTY2VuZUVsZW1lbnQoZmlsZSldKC4vUENCX1JheVRyYWNlckVuZ2luZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5re75Yqg5Zy65pmv5YWD57SgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzcG9zZSgpXSguL1BDQl9SYXlUcmFjZXJFbmdpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFN0b3AgdGhlIHJheSB0cmFjZXIgZW5naW5lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZXhwb3J0SW1hZ2UoKV0oLi9QQ0JfUmF5VHJhY2VyRW5naW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDlr7zlh7rlvZPliY3nlLvluIPlhYnov73muLLmn5PmlYjmnpzlm77niYfvvIhQTkfvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltleHBvcnRQYWNrYWdlKHByZXNldCldKC4vUENCX1JheVRyYWNlckVuZ2luZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5a+85Ye65YWJ6L+95Zy65pmv6LWE5rqQ5YyFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0UmVuZGVyQ29uZmlndXJhdGlvbnMoKV0oLi9QQ0JfUmF5VHJhY2VyRW5naW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgdGhlIHJheSB0cmFjZXIgcmVuZGVyIGNvbmZpZ3VyYXRpb25zCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U2NlbmVFbGVtZW50cygpXSguL1BDQl9SYXlUcmFjZXJFbmdpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluW9k+WJjeaJgOacieWcuuaZr+WFg+e0oAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ltcG9ydFBhY2thZ2UoZmlsZSldKC4vUENCX1JheVRyYWNlckVuZ2luZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5Yqg6L295YWJ6L+96LWE5rqQ5YyFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5pdCgpXSguL1BDQl9SYXlUcmFjZXJFbmdpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEluaXRpYWxpemUgdGhlIHJheSB0cmFjZXIgZW5naW5lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGF1c2VSZW5kZXIoKV0oLi9QQ0JfUmF5VHJhY2VyRW5naW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDmmoLlgZzlhYnnur/ov73ouKrmuLLmn5MKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdmVTY2VuZUVsZW1lbnQoaWQpXSguL1BDQl9SYXlUcmFjZXJFbmdpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOenu+mZpOWcuuaZr+WFg+e0oAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFJlbmRlckNvbmZpZ3VyYXRpb25zKGNvbmZpZ3VyYXRpb25zKV0oLi9QQ0JfUmF5VHJhY2VyRW5naW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBTZXQgdGhlIHJheSB0cmFjZXIgcmVuZGVyIGNvbmZpZ3VyYXRpb25zCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U2NlbmVFbGVtZW50VHJhbnNmb3JtKGlkLCB0cmFuc2Zvcm0pXSguL1BDQl9SYXlUcmFjZXJFbmdpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOS/ruaUueWcuuaZr+WFg+e0oOWPmOaNouWPguaVsAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgYWRkc2NlbmVlbGVtZW50CgojIFBDQlxfUmF5VHJhY2VyRW5naW5lLmFkZFNjZW5lRWxlbWVudCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5re75Yqg5Zy65pmv5YWD57SgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkU2NlbmVFbGVtZW50KGZpbGU6IEJsb2IpOiBQcm9taXNlPElQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKZmlsZQoKPC90ZD48dGQ+CgpCbG9iCgo8L3RkPjx0ZD4KCm9iaiDmlofku7YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfUmF5VHJhY2VyU2NlbmVFbGVtZW50XSguLi9pbnRlcmZhY2VzL0lQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50Lm1kKTwhLS0gLS0+Jmd0OwoK5paw5aKe55qE5Zy65pmv5YWD57SgCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY0LjEuNzkKCiMjIyBkaXNwb3NlCgojIFBDQlxfUmF5VHJhY2VyRW5naW5lLmRpc3Bvc2UoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClN0b3AgdGhlIHJheSB0cmFjZXIgZW5naW5lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGlzcG9zZSgpOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjQuMS43OQoKIyMjIGV4cG9ydGltYWdlCgojIFBDQlxfUmF5VHJhY2VyRW5naW5lLmV4cG9ydEltYWdlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlr7zlh7rlvZPliY3nlLvluIPlhYnov73muLLmn5PmlYjmnpzlm77niYfvvIhQTkfvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBleHBvcnRJbWFnZSgpOiBQcm9taXNlPEJsb2IgfCBudWxsPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0Jsb2IgXHwgbnVsbCZndDsKCuWbvueJh+aVsOaNru+8m+aXoOWPr+WvvOWHuuWFiei/veW4p+aXtui/lOWbniBgbnVsbGAKCiMjIFJlbWFya3MKCuWFiei/veacquWIneWni+WMluaIluW9k+WJjeayoeacieWPr+WvvOWHuueahOWFiei/veW4p+aXtui/lOWbniBgbnVsbGAgQUREIHNpbmNlIEVEQSB2NC4xLjc5CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIneWni+WMluWFiei/veW8leaTjuW5tuetieW+hemmluW4p+a4suafk+WujOaIkAphd2FpdCBlZGEucGNiX1JheVRyYWNlckVuZ2luZS5pbml0KCk7CgovLyAyLiDlr7zlh7rlvZPliY3nlLvluIPnmoTlhYnov73muLLmn5PmlYjmnpzlm77vvIzml6Dlj6/nlKjluKfml7bov5Tlm54gbnVsbApjb25zdCBibG9iID0gYXdhaXQgZWRhLnBjYl9SYXlUcmFjZXJFbmdpbmUuZXhwb3J0SW1hZ2UoKTsKaWYgKCFibG9iKSB7CiAgY29uc29sZS5sb2coJ+ivtOaYju+8muW9k+WJjeayoeacieWPr+WvvOWHuueahOWFiei/veW4p++8jOivt+etieW+hemmluW4p+a4suafk+WujOaIkOWQjuWGjeivlScpOwogIHJldHVybjsKfQoKLy8gMy4g5L+d5a2Y5Yiw5pys5Zyw56OB55uYCmF3YWl0IGVkYS5zeXNfRmlsZVN5c3RlbS5zYXZlRmlsZShibG9iLCAncmF5dHJhY2VyLnBuZycpOwpjb25zb2xlLmxvZygn5bey5a+85Ye65YWJ6L+95pWI5p6c5Zu+77yM5aSn5bCP77yaJywgYmxvYi5zaXplKTsKYGBgCgojIyMgZXhwb3J0cGFja2FnZQoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5leHBvcnRQYWNrYWdlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlr7zlh7rlhYnov73lnLrmma/otYTmupDljIUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBleHBvcnRQYWNrYWdlKHByZXNldDogJ2dlb21ldHJ5JyB8ICdhc3NldCcgfCAnc2NlbmUnKTogUHJvbWlzZTxCbG9iPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJlc2V0Cgo8L3RkPjx0ZD4KCidnZW9tZXRyeScgXHwgJ2Fzc2V0JyBcfCAnc2NlbmUnCgo8L3RkPjx0ZD4KCuWvvOWHuuaho+S9je+8jOWPluWAvCBgZ2VvbWV0cnlgIC8gYGFzc2V0YCAvIGBzY2VuZWAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtCbG9iJmd0OwoK5Zy65pmv6LWE5rqQ5YyFIFpJUCDmlbDmja4KCiMjIFJlbWFya3MKCuWwhuW9k+WJjeWFiei/veWcuuaZr+aMieaMh+Wumuaho+S9jeaJk+WMheS4uiBaSVAg5pWw5o2u77yM5YyF5ZCr5Yeg5L2V44CB5p2Q6LSo5LiO6ZmE5bGe6LWE5rqQ5paH5Lu2CgrmlK/mjIHnmoTlr7zlh7rmoaPkvY3vvJoKCi0gYGdlb21ldHJ5YDwhLS0gLS0+77ya5Yeg5L2V5YyF77yM5YyF5ZCr5Li75Yeg5L2V5LiO5p2Q6LSo57Si5byVIC0gYGFzc2V0YDwhLS0gLS0+77ya6LWE5rqQ5YyF77yM5YyF5ZCr5p2Q6LSo6KGo44CB57q555CG5LiO5riy5p+T5Y+C5pWwIC0gYHNjZW5lYDwhLS0gLS0+77ya5Zy65pmv5YyF77yM5YyF5ZCr5Yeg5L2V44CB5p2Q6LSo44CB5riy5p+T5Y+C5pWw5LiO55u45py6Cgrov5Tlm57nmoQgWklQIOaVsOaNrueUseiwg+eUqOaWueWkhOeQhu+8jOS+i+WmgumAmui/hyBbc2F2ZUZpbGVdKC4vU1lTX0ZpbGVTeXN0ZW0ubWQpIOS/neWtmOWIsOacrOWcsCBBREQgc2luY2UgRURBIHY0LjEuMTAzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWvvOWHuuWujOaVtOWcuuaZr+WMhe+8iOWHoOS9lSArIOadkOi0qCArIOa4suafk+WPguaVsCArIOebuOacuu+8iQpjb25zdCBibG9iID0gYXdhaXQgZWRhLnBjYl9SYXlUcmFjZXJFbmdpbmUuZXhwb3J0UGFja2FnZSgnc2NlbmUnKTsKCi8vIDIuIOS/neWtmOWIsOacrOWcsOejgeebmO+8jOaWh+S7tuWQjeeUseiwg+eUqOaWueaMh+Wumgphd2FpdCBlZGEuc3lzX0ZpbGVTeXN0ZW0uc2F2ZUZpbGUoYmxvYiwgJ3JheXRyYWNlci1zY2VuZS56aXAnKTsKY29uc29sZS5sb2coJ+WcuuaZr+i1hOa6kOWMheW3suWvvOWHuu+8jOWkp+Wwj++8micsIGJsb2Iuc2l6ZSk7CmBgYAoKIyMjIGdldHJlbmRlcmNvbmZpZ3VyYXRpb25zCgojIFBDQlxfUmF5VHJhY2VyRW5naW5lLmdldFJlbmRlckNvbmZpZ3VyYXRpb25zKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgdGhlIHJheSB0cmFjZXIgcmVuZGVyIGNvbmZpZ3VyYXRpb25zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0UmVuZGVyQ29uZmlndXJhdGlvbnMoKTogUHJvbWlzZTxJUENCX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9uc10oLi4vaW50ZXJmYWNlcy9JUENCX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zLm1kKTwhLS0gLS0+Jmd0OwoKUmVuZGVyIGNvbmZpZ3VyYXRpb24KCiMjIFJlbWFya3MKClRoZSBjb25maWd1cmF0aW9uIGRlZmluaXRpb24gb2YgdGhpcyBBUEkgaXMgc3RpbGwgaW4gcHJvZ3Jlc3MgQUREIHNpbmNlIEVEQSB2NC4xLjc5CgojIyMgZ2V0c2NlbmVlbGVtZW50cwoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5nZXRTY2VuZUVsZW1lbnRzKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5blvZPliY3miYDmnInlnLrmma/lhYPntKAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTY2VuZUVsZW1lbnRzKCk6IFByb21pc2U8SVBDQl9SYXlUcmFjZXJTY2VuZUVsZW1lbnRbXT47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfUmF5VHJhY2VyU2NlbmVFbGVtZW50XSguLi9pbnRlcmZhY2VzL0lQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50Lm1kKTwhLS0gLS0+XFtcXSZndDsKCuWcuuaZr+WFg+e0oOWIl+ihqAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NC4xLjc5CgojIyMgaW1wb3J0cGFja2FnZQoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5pbXBvcnRQYWNrYWdlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrliqDovb3lhYnov73otYTmupDljIUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpbXBvcnRQYWNrYWdlKGZpbGU6IEJsb2IpOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpmaWxlCgo8L3RkPjx0ZD4KCkJsb2IKCjwvdGQ+PHRkPgoK6LWE5rqQ5YyFIFpJUCDmlbDmja4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDt2b2lkJmd0OwoKIyMgUmVtYXJrcwoK5Zyo5YWJ6L+95riy5p+T6L+Q6KGM5pyf6Ze05Yqg6L296LWE5rqQ5YyF77yM5YyF5YaF55qE5p2Q6LSo6KGo44CB57q555CG44CB6IOM5pmv5LiO5Zy65pmv5qih5Z6L56uL5Y2z55Sf5pWI77yM5peg6ZyA6YeN5paw5Yid5aeL5YyW5YWJ6L+95riy5p+TCgrotYTmupDljIXpnIDnlLEgW2V4cG9ydFBhY2thZ2VdKC4vUENCX1JheVRyYWNlckVuZ2luZS5tZCkg5a+85Ye677yM5oiW56ym5ZCI5YW255uu5b2V57uT5p6E5LiO5p2Q6LSo6KGo5qC85byPIEFERCBzaW5jZSBFREEgdjQuMS4xMDMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5LuO6L+c56uv6I635Y+W6LWE5rqQ5YyF77yI5pys5o6l5Y+j6ZyA5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQ77yJCmNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZWRhLnN5c19DbGllbnRVcmwucmVxdWVzdCgnaHR0cHM6Ly9leGFtcGxlLmNvbS9yYXl0cmFjZXItc2NlbmUuemlwJywgJ0dFVCcpOwpjb25zdCBibG9iID0gYXdhaXQgcmVzcG9uc2UuYmxvYigpOwoKLy8gMi4g5Yqg6L296LWE5rqQ5YyF77yM5p2Q6LSo6KGo44CB57q555CG44CB6IOM5pmv5LiO5Zy65pmv5qih5Z6L56uL5Y2z55Sf5pWICmF3YWl0IGVkYS5wY2JfUmF5VHJhY2VyRW5naW5lLmltcG9ydFBhY2thZ2UoYmxvYik7CmNvbnNvbGUubG9nKCfotYTmupDljIXlt7LliqDovb3vvJonLCBibG9iLnNpemUpOwpgYGAKCiMjIyBpbml0CgojIFBDQlxfUmF5VHJhY2VyRW5naW5lLmluaXQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkluaXRpYWxpemUgdGhlIHJheSB0cmFjZXIgZW5naW5lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaW5pdCgpOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKCmhlYWRsZXNzIC8g5peg5aS0546v5aKD5LiLIGBpbml0KClgIOWPr+iDvei/lOWbniBgdW5kZWZpbmVkYDwhLS0gLS0+77yI5LiN5Y+v55So77yJ77ybIOWPr+eUqOaAp+WIpOWumueUqCBgaW5pdCgpID09PSB1bmRlZmluZWRgPCEtLSAtLT7vvIwzRCDlhYnov73nm7jlhbPmtYHnqIvkuI3opoHlgYflrprkuIDlrprlj6/nlKggQUREIHNpbmNlIEVEQSB2NC4xLjc5CgojIyMgcGF1c2VyZW5kZXIKCiMgUENCXF9SYXlUcmFjZXJFbmdpbmUucGF1c2VSZW5kZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaaguWBnOWFiee6v+i/vei4qua4suafkwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBhdXNlUmVuZGVyKCk6IFByb21pc2U8dm9pZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDt2b2lkJmd0OwoKIyMgUmVtYXJrcwoK5pqC5YGc5ZCO5YWJ57q/6L+96Liq5byV5pOO5bCG5YGc5q2i57un57ut5riy5p+TIEFERCBzaW5jZSBFREEgdjQuMS43OQoKIyMjIHJlbW92ZXNjZW5lZWxlbWVudAoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5yZW1vdmVTY2VuZUVsZW1lbnQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuenu+mZpOWcuuaZr+WFg+e0oAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZVNjZW5lRWxlbWVudChpZDogc3RyaW5nKTogUHJvbWlzZTx2b2lkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWcuuaZr+WFg+e0oCBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3ZvaWQmZ3Q7CgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY0LjEuNzkKCiMjIyBzZXRyZW5kZXJjb25maWd1cmF0aW9ucwoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5zZXRSZW5kZXJDb25maWd1cmF0aW9ucygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKU2V0IHRoZSByYXkgdHJhY2VyIHJlbmRlciBjb25maWd1cmF0aW9ucwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFJlbmRlckNvbmZpZ3VyYXRpb25zKGNvbmZpZ3VyYXRpb25zOiBJUENCX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zKTogUHJvbWlzZTx2b2lkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29uZmlndXJhdGlvbnMKCjwvdGQ+PHRkPgoKW0lQQ0JcX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfUmF5VHJhY2VyUmVuZGVyQ29uZmlndXJhdGlvbnMubWQpCgo8L3RkPjx0ZD4KClJlbmRlciBjb25maWd1cmF0aW9uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjQuMS43OQoKIyMjIHNldHNjZW5lZWxlbWVudHRyYW5zZm9ybQoKIyBQQ0JcX1JheVRyYWNlckVuZ2luZS5zZXRTY2VuZUVsZW1lbnRUcmFuc2Zvcm0oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuS/ruaUueWcuuaZr+WFg+e0oOWPmOaNouWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFNjZW5lRWxlbWVudFRyYW5zZm9ybSgKCWlkOiBzdHJpbmcsCgl0cmFuc2Zvcm06IElQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50VHJhbnNmb3JtLAopOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zy65pmv5YWD57SgIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0cmFuc2Zvcm0KCjwvdGQ+PHRkPgoKW0lQQ0JcX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybV0oLi4vaW50ZXJmYWNlcy9JUENCX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybS5tZCkKCjwvdGQ+PHRkPgoK5Y+Y5o2i5Y+C5pWwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjQuMS43OQo=
+# PCB\_RayTracerEngine class
+
+PCB &amp; footprint / ray tracer engine class
+
+## Signature
+
+```typescript
+class PCB_RayTracerEngine
+```
+
+## Remarks
+
+Controls the docking and interaction of the ray tracer engine
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addSceneElement(file)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 添加场景元素
+
+</td></tr>
+<tr><td>
+
+[dispose()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Stop the ray tracer engine
+
+</td></tr>
+<tr><td>
+
+[exportImage()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 导出当前画布光追渲染效果图片（PNG）
+
+</td></tr>
+<tr><td>
+
+[exportPackage(preset)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 导出光追场景资源包
+
+</td></tr>
+<tr><td>
+
+[getRenderConfigurations()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the ray tracer render configurations
+
+</td></tr>
+<tr><td>
+
+[getSceneElements()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取当前所有场景元素
+
+</td></tr>
+<tr><td>
+
+[importPackage(file)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 加载光追资源包
+
+</td></tr>
+<tr><td>
+
+[init()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Initialize the ray tracer engine
+
+</td></tr>
+<tr><td>
+
+[pauseRender()](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 暂停光线追踪渲染
+
+</td></tr>
+<tr><td>
+
+[removeSceneElement(id)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 移除场景元素
+
+</td></tr>
+<tr><td>
+
+[setRenderConfigurations(configurations)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the ray tracer render configurations
+
+</td></tr>
+<tr><td>
+
+[setSceneElementTransform(id, transform)](./PCB_RayTracerEngine.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改场景元素变换参数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### addsceneelement
+
+# PCB\_RayTracerEngine.addSceneElement() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+添加场景元素
+
+## Signature
+
+```typescript
+function addSceneElement(file: Blob): Promise<IPCB_RayTracerSceneElement>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+Blob
+
+</td><td>
+
+obj 文件
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_RayTracerSceneElement](../interfaces/IPCB_RayTracerSceneElement.md)<!-- -->&gt;
+
+新增的场景元素
+
+## Remarks
+
+ADD since EDA v4.1.79
+
+### dispose
+
+# PCB\_RayTracerEngine.dispose() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Stop the ray tracer engine
+
+## Signature
+
+```typescript
+function dispose(): Promise<void>;
+```
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+ADD since EDA v4.1.79
+
+### exportimage
+
+# PCB\_RayTracerEngine.exportImage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+导出当前画布光追渲染效果图片（PNG）
+
+## Signature
+
+```typescript
+function exportImage(): Promise<Blob | null>;
+```
+
+## Returns
+
+Promise&lt;Blob \| null&gt;
+
+图片数据；无可导出光追帧时返回 `null`
+
+## Remarks
+
+光追未初始化或当前没有可导出的光追帧时返回 `null` ADD since EDA v4.1.79
+
+## Example
+
+```javascript
+// 1. 初始化光追引擎并等待首帧渲染完成
+await eda.pcb_RayTracerEngine.init();
+
+// 2. 导出当前画布的光追渲染效果图，无可用帧时返回 null
+const blob = await eda.pcb_RayTracerEngine.exportImage();
+if (!blob) {
+  console.log('说明：当前没有可导出的光追帧，请等待首帧渲染完成后再试');
+  return;
+}
+
+// 3. 保存到本地磁盘
+await eda.sys_FileSystem.saveFile(blob, 'raytracer.png');
+console.log('已导出光追效果图，大小：', blob.size);
+```
+
+### exportpackage
+
+# PCB\_RayTracerEngine.exportPackage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+导出光追场景资源包
+
+## Signature
+
+```typescript
+function exportPackage(preset: 'geometry' | 'asset' | 'scene'): Promise<Blob>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+preset
+
+</td><td>
+
+'geometry' \| 'asset' \| 'scene'
+
+</td><td>
+
+导出档位，取值 `geometry` / `asset` / `scene`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Blob&gt;
+
+场景资源包 ZIP 数据
+
+## Remarks
+
+将当前光追场景按指定档位打包为 ZIP 数据，包含几何、材质与附属资源文件
+
+支持的导出档位：
+
+- `geometry`<!-- -->：几何包，包含主几何与材质索引 - `asset`<!-- -->：资源包，包含材质表、纹理与渲染参数 - `scene`<!-- -->：场景包，包含几何、材质、渲染参数与相机
+
+返回的 ZIP 数据由调用方处理，例如通过 [saveFile](./SYS_FileSystem.md) 保存到本地 ADD since EDA v4.1.103
+
+## Example
+
+```javascript
+// 1. 导出完整场景包（几何 + 材质 + 渲染参数 + 相机）
+const blob = await eda.pcb_RayTracerEngine.exportPackage('scene');
+
+// 2. 保存到本地磁盘，文件名由调用方指定
+await eda.sys_FileSystem.saveFile(blob, 'raytracer-scene.zip');
+console.log('场景资源包已导出，大小：', blob.size);
+```
+
+### getrenderconfigurations
+
+# PCB\_RayTracerEngine.getRenderConfigurations() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the ray tracer render configurations
+
+## Signature
+
+```typescript
+function getRenderConfigurations(): Promise<IPCB_RayTracerRenderConfigurations>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_RayTracerRenderConfigurations](../interfaces/IPCB_RayTracerRenderConfigurations.md)<!-- -->&gt;
+
+Render configuration
+
+## Remarks
+
+The configuration definition of this API is still in progress ADD since EDA v4.1.79
+
+### getsceneelements
+
+# PCB\_RayTracerEngine.getSceneElements() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取当前所有场景元素
+
+## Signature
+
+```typescript
+function getSceneElements(): Promise<IPCB_RayTracerSceneElement[]>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_RayTracerSceneElement](../interfaces/IPCB_RayTracerSceneElement.md)<!-- -->\[\]&gt;
+
+场景元素列表
+
+## Remarks
+
+ADD since EDA v4.1.79
+
+### importpackage
+
+# PCB\_RayTracerEngine.importPackage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+加载光追资源包
+
+## Signature
+
+```typescript
+function importPackage(file: Blob): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+Blob
+
+</td><td>
+
+资源包 ZIP 数据
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+在光追渲染运行期间加载资源包，包内的材质表、纹理、背景与场景模型立即生效，无需重新初始化光追渲染
+
+资源包需由 [exportPackage](./PCB_RayTracerEngine.md) 导出，或符合其目录结构与材质表格式 ADD since EDA v4.1.103
+
+## Example
+
+```javascript
+// 1. 从远端获取资源包（本接口需启用扩展的外部交互权限）
+const response = await eda.sys_ClientUrl.request('https://example.com/raytracer-scene.zip', 'GET');
+const blob = await response.blob();
+
+// 2. 加载资源包，材质表、纹理、背景与场景模型立即生效
+await eda.pcb_RayTracerEngine.importPackage(blob);
+console.log('资源包已加载：', blob.size);
+```
+
+### init
+
+# PCB\_RayTracerEngine.init() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Initialize the ray tracer engine
+
+## Signature
+
+```typescript
+function init(): Promise<void>;
+```
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+headless / 无头环境下 `init()` 可能返回 `undefined`<!-- -->（不可用）； 可用性判定用 `init() === undefined`<!-- -->，3D 光追相关流程不要假定一定可用 ADD since EDA v4.1.79
+
+### pauserender
+
+# PCB\_RayTracerEngine.pauseRender() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+暂停光线追踪渲染
+
+## Signature
+
+```typescript
+function pauseRender(): Promise<void>;
+```
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+暂停后光线追踪引擎将停止继续渲染 ADD since EDA v4.1.79
+
+### removesceneelement
+
+# PCB\_RayTracerEngine.removeSceneElement() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+移除场景元素
+
+## Signature
+
+```typescript
+function removeSceneElement(id: string): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+场景元素 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+ADD since EDA v4.1.79
+
+### setrenderconfigurations
+
+# PCB\_RayTracerEngine.setRenderConfigurations() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the ray tracer render configurations
+
+## Signature
+
+```typescript
+function setRenderConfigurations(configurations: IPCB_RayTracerRenderConfigurations): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+configurations
+
+</td><td>
+
+[IPCB\_RayTracerRenderConfigurations](../interfaces/IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+Render configuration
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+ADD since EDA v4.1.79
+
+### setsceneelementtransform
+
+# PCB\_RayTracerEngine.setSceneElementTransform() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改场景元素变换参数
+
+## Signature
+
+```typescript
+function setSceneElementTransform(
+	id: string,
+	transform: IPCB_RayTracerSceneElementTransform,
+): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+场景元素 ID
+
+</td></tr>
+<tr><td>
+
+transform
+
+</td><td>
+
+[IPCB\_RayTracerSceneElementTransform](../interfaces/IPCB_RayTracerSceneElementTransform.md)
+
+</td><td>
+
+变换参数
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+ADD since EDA v4.1.79

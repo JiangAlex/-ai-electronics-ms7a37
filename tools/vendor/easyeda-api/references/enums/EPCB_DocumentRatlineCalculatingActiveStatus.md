@@ -1,1 +1,56 @@
-IyBFUENCXF9Eb2N1bWVudFJhdGxpbmVDYWxjdWxhdGluZ0FjdGl2ZVN0YXR1cyBlbnVtCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IHNpbmNlIEVEQSB2NC4yCgpEb2N1bWVudCByYXRsaW5lIGNhbGN1bGF0aW9uIGZ1bmN0aW9uIHN0YXR1cwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBDQl9Eb2N1bWVudFJhdGxpbmVDYWxjdWxhdGluZ0FjdGl2ZVN0YXR1cwpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQUNUSVZFCgo8L3RkPjx0ZD4KCmAnYWN0aXZlJ2AKCjwvdGQ+PHRkPgoK5ZCv55SoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpJTkFDVElWRQoKPC90ZD48dGQ+CgpgJ2luYWN0aXZlJ2AKCjwvdGQ+PHRkPgoK5YGc55SoCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_DocumentRatlineCalculatingActiveStatus enum
+
+> Warning: This API is now obsolete.
+>
+> since EDA v4.2
+
+Document ratline calculation function status
+
+## Signature
+
+```typescript
+enum EPCB_DocumentRatlineCalculatingActiveStatus
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ACTIVE
+
+</td><td>
+
+`'active'`
+
+</td><td>
+
+启用
+
+</td></tr>
+<tr><td>
+
+INACTIVE
+
+</td><td>
+
+`'inactive'`
+
+</td><td>
+
+停用
+
+</td></tr>
+</tbody></table>

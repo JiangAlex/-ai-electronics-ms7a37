@@ -1,1 +1,17 @@
-IyBETVRcX1NvdXJjZVNjaGVtYXRpYyBjbGFzcwoK5paH5qGj5qCRIC8g5rqQ5pWw5o2u5Y6f55CG5Zu+57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgRE1UX1NvdXJjZVNjaGVtYXRpYwpgYGAKCiMjIFJlbWFya3MKCuaMieWQjeensOWvu+WdgOaTjeS9nOW3peeoi+a6kOaVsOaNrueahOWOn+eQhuWbvuS4juWbvumhteWxnuaAp++8jOS4jeS+nei1luW9k+WJjeaJk+W8gOeahOWbvumhtQoKXCpcKuW9k+WJjeS4uuWNoOS9jeWunueOsFwqXCrvvJrmiYDmnInmlrnms5XlnYfov5Tlm54gW05PVFxfSU1QTEVNRU5URURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKTwhLS0gLS0+77ybIOaWueazlSBKU0RvYyDkuK3liJflh7rnmoTkuJrliqHplJnor6/noIHmmK/mnKrmnaXlrp7njrDnm67moIfvvIzlvZPliY3kuI3kvJrov5Tlm54KCuacrOexu+aOpeWPo+aYr+W8uuWItuW8guatpeiQveebmOeahO+8muiwg+eUqOi/lOWbnuW5tuS4jeihqOekuuaVsOaNruW3suiQveebmOeUn+aViO+8jCDntKfmjqXnnYDosIPnlKjlhbblroPmjqXlj6PvvIjlsKTlhbbmmK/or7vlj5bnsbvvvInlj6/og73mi7/liLDlsJrmnKrmm7TmlrDnmoTmlbDmja4=
+# DMT\_SourceSchematic class
+
+文档树 / 源数据原理图类
+
+## Signature
+
+```typescript
+class DMT_SourceSchematic
+```
+
+## Remarks
+
+按名称寻址操作工程源数据的原理图与图页属性，不依赖当前打开的图页
+
+\*\*当前为占位实现\*\*：所有方法均返回 [NOT\_IMPLEMENTED](../enums/ESCH_SourceErrorCode.md)<!-- -->； 方法 JSDoc 中列出的业务错误码是未来实现目标，当前不会返回
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

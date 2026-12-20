@@ -1,1 +1,65 @@
-IyBFUENCXF9Nb3VzZUV2ZW50VHlwZSBlbnVtCgpNb3VzZSBldmVudCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX01vdXNlRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDTEVBUlxfU0VMRUNURUQKCjwvdGQ+PHRkPgoKYCdjbGVhclNlbGVjdGVkJ2AKCjwvdGQ+PHRkPgoK5Y+W5raI6YCJ5LitCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpNT1ZFCgo8L3RkPjx0ZD4KCmAnbW92ZSdgCgo8L3RkPjx0ZD4KCuenu+WKqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0VMRUNURUQKCjwvdGQ+PHRkPgoKYCdzZWxlY3RlZCdgCgo8L3RkPjx0ZD4KCumAieS4rQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_MouseEventType enum
+
+Mouse event type
+
+## Signature
+
+```typescript
+enum EPCB_MouseEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CLEAR\_SELECTED
+
+</td><td>
+
+`'clearSelected'`
+
+</td><td>
+
+取消选中
+
+</td></tr>
+<tr><td>
+
+MOVE
+
+</td><td>
+
+`'move'`
+
+</td><td>
+
+移动
+
+</td></tr>
+<tr><td>
+
+SELECTED
+
+</td><td>
+
+`'selected'`
+
+</td><td>
+
+选中
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,133 @@
-IyBTQ0hcX1NpbXVsYXRpb25FbmdpbmUgY2xhc3MKClNjaGVtYXRpYyAmYW1wOyBzeW1ib2wgLyBzaW11bGF0aW9uIGVuZ2luZSBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNDSF9TaW11bGF0aW9uRW5naW5lCmBgYAoKIyMgUmVtYXJrcwoKQ29udHJvbHMgdGhlIGRvY2tpbmcgYW5kIGludGVyYWN0aW9uIG9mIHRoZSBzaW11bGF0aW9uIGVuZ2luZQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3B1c2hEYXRhKGV2ZW50VHlwZSwgcHJvcHMpXSguL1NDSF9TaW11bGF0aW9uRW5naW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClNlbmQgZGF0YSB0byB0aGUgc2ltdWxhdGlvbiBrZXJuZWwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHB1c2hkYXRhCgojIFNDSFxfU2ltdWxhdGlvbkVuZ2luZS5wdXNoRGF0YSgpIG1ldGhvZAoKU2VuZCBkYXRhIHRvIHRoZSBzaW11bGF0aW9uIGtlcm5lbAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHB1c2hEYXRhKAoJZXZlbnRUeXBlOiBFU0NIX0R5bmFtaWNTaW11bGF0aW9uRW5naW5lUHVzaEV2ZW50VHlwZSB8IEVTQ0hfU3BpY2VTaW11bGF0aW9uRW5naW5lUHVzaEV2ZW50VHlwZSwKCXByb3BzOiBSZWNvcmQ8c3RyaW5nLCBhbnk+LAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpldmVudFR5cGUKCjwvdGQ+PHRkPgoKW0VTQ0hcX0R5bmFtaWNTaW11bGF0aW9uRW5naW5lUHVzaEV2ZW50VHlwZV0oLi4vZW51bXMvRVNDSF9EeW5hbWljU2ltdWxhdGlvbkVuZ2luZVB1c2hFdmVudFR5cGUubWQpIFx8IFtFU0NIXF9TcGljZVNpbXVsYXRpb25FbmdpbmVQdXNoRXZlbnRUeXBlXSguLi9lbnVtcy9FU0NIX1NwaWNlU2ltdWxhdGlvbkVuZ2luZVB1c2hFdmVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCkV2ZW50IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BzCgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIGFueSZndDsKCjwvdGQ+PHRkPgoKRGF0YQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaOqOmAgeWKqOaAgeS7v+ecn+eahOS8muivneeKtuaAge+8iFNFU1NJT05fU1RBVEXvvJpSVU5OSU5HL1BBVVNFRC9TVE9QUEVEIOetie+8iQplZGEuc2NoX1NpbXVsYXRpb25FbmdpbmUucHVzaERhdGEoJ1NFU1NJT05fU1RBVEUnLCB7CglzdGF0ZTogJ1JVTk5JTkcnLAp9KTsKCi8vIDIuIOaOqOmAgeWKqOaAgeS7v+ecn+eahOWunuaXtuaVsOaNruW4p++8iFNUUkVBTV9EQVRB77ya5rOi5b2i54K5L+iKgueCueeUteWOi+etieWGhemDqOmHj++8iQplZGEuc2NoX1NpbXVsYXRpb25FbmdpbmUucHVzaERhdGEoJ1NUUkVBTV9EQVRBJywgewoJdGltZTogMC4wMDEsCglzaWduYWxzOiB7IFZPVVQ6IDMuMywgSUxPQUQ6IDAuMDIgfSwKfSk7CgovLyAzLiDmjqjpgIEgU1BJQ0Ug5Lu/55yf55qE5Lu/55yf57uT5p6c77yIU0lNVUxBVElPTl9SRVNVTFTvvJrliIbmnpDnsbvlnosgKyDmlbDmja7ngrnvvIkKZWRhLnNjaF9TaW11bGF0aW9uRW5naW5lLnB1c2hEYXRhKCdTSU1VTEFUSU9OX1JFU1VMVCcsIHsKCWFuYWx5c2lzOiAndHJhbicsCglwb2ludHM6IFsKCQl7IHQ6IDAsIHY6IDAgfSwKCQl7IHQ6IDAuMDAxLCB2OiAzLjMgfSwKCV0sCn0pOwoKY29uc29sZS5sb2coJ+W3suWQkeS7v+ecn+WGheaguOaOqOmAgSAzIOe7hOaVsOaNru+8mlNFU1NJT05fU1RBVEXjgIFTVFJFQU1fREFUQeOAgVNJTVVMQVRJT05fUkVTVUxUJyk7CmBgYAo=
+# SCH\_SimulationEngine class
+
+Schematic &amp; symbol / simulation engine class
+
+## Signature
+
+```typescript
+class SCH_SimulationEngine
+```
+
+## Remarks
+
+Controls the docking and interaction of the simulation engine
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pushData(eventType, props)](./SCH_SimulationEngine.md)
+
+</td><td>
+
+</td><td>
+
+Send data to the simulation kernel
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### pushdata
+
+# SCH\_SimulationEngine.pushData() method
+
+Send data to the simulation kernel
+
+## Signature
+
+```typescript
+function pushData(
+	eventType: ESCH_DynamicSimulationEnginePushEventType | ESCH_SpiceSimulationEnginePushEventType,
+	props: Record<string, any>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+eventType
+
+</td><td>
+
+[ESCH\_DynamicSimulationEnginePushEventType](../enums/ESCH_DynamicSimulationEnginePushEventType.md) \| [ESCH\_SpiceSimulationEnginePushEventType](../enums/ESCH_SpiceSimulationEnginePushEventType.md)
+
+</td><td>
+
+Event type
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+Record&lt;string, any&gt;
+
+</td><td>
+
+Data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 推送动态仿真的会话状态（SESSION_STATE：RUNNING/PAUSED/STOPPED 等）
+eda.sch_SimulationEngine.pushData('SESSION_STATE', {
+	state: 'RUNNING',
+});
+
+// 2. 推送动态仿真的实时数据帧（STREAM_DATA：波形点/节点电压等内部量）
+eda.sch_SimulationEngine.pushData('STREAM_DATA', {
+	time: 0.001,
+	signals: { VOUT: 3.3, ILOAD: 0.02 },
+});
+
+// 3. 推送 SPICE 仿真的仿真结果（SIMULATION_RESULT：分析类型 + 数据点）
+eda.sch_SimulationEngine.pushData('SIMULATION_RESULT', {
+	analysis: 'tran',
+	points: [
+		{ t: 0, v: 0 },
+		{ t: 0.001, v: 3.3 },
+	],
+});
+
+console.log('已向仿真内核推送 3 组数据：SESSION_STATE、STREAM_DATA、SIMULATION_RESULT');
+```

@@ -1,1 +1,304 @@
-IyBJUENCXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5ZyG5byn57q/5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYXJjQW5nbGU/XSguL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuW8p+inkuW6pu+8jOWQiOazleWfn+S4uiBgMCA8IHxhcmNBbmdsZXwgPCAzNjBgPCEtLSAtLT7vvIzkuI3mlK/mjIEgMMKwIOaIliDCsTM2MMKwIOaVtOWchgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFg/XSguL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe7iOatouS9jee9riBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZW5kWT9dKC4vSVBDQl9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uI5q2i5L2N572uIFkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbnRlcmFjdGl2ZU1vZGU/XSguL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBDQlxfUHJpbWl0aXZlQXJjSW50ZXJhY3RpdmVNb2RlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZUFyY0ludGVyYWN0aXZlTW9kZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS6pOS6kuaooeW8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVyP10oLi9JUENCX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RQQ0JcX0xheWVyc09mTGluZV0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZkxpbmUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lV2lkdGg/XSguL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+WuvQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldD9dKC4vSVBDQl9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g572R57uc5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlTG9jaz9dKC4vSVBDQl9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0WD9dKC4vSVBDQl9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6LW35aeL5L2N572uIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFk/XSguL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi1t+Wni+S9jee9riBZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFyY2FuZ2xlCgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuYXJjQW5nbGUgcHJvcGVydHkKCuWchuW8p+inkuW6pu+8jOWQiOazleWfn+S4uiBgMCA8IHxhcmNBbmdsZXwgPCAzNjBgPCEtLSAtLT7vvIzkuI3mlK/mjIEgMMKwIOaIliDCsTM2MMKwIOaVtOWchgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFyY0FuZ2xlPzogbnVtYmVyOwpgYGAKCiMjIyBlbmR4CgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuZW5kWCBwcm9wZXJ0eQoK57uI5q2i5L2N572uIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRYPzogbnVtYmVyOwpgYGAKCiMjIyBlbmR5CgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuZW5kWSBwcm9wZXJ0eQoK57uI5q2i5L2N572uIFkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRZPzogbnVtYmVyOwpgYGAKCiMjIyBpbnRlcmFjdGl2ZW1vZGUKCiMgSVBDQlxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5pbnRlcmFjdGl2ZU1vZGUgcHJvcGVydHkKCuS6pOS6kuaooeW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyYWN0aXZlTW9kZT86IEVQQ0JfUHJpbWl0aXZlQXJjSW50ZXJhY3RpdmVNb2RlOwpgYGAKCiMjIyBsYXllcgoKIyBJUENCXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLmxheWVyIHByb3BlcnR5CgrlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IFRQQ0JfTGF5ZXJzT2ZMaW5lOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVBDQlxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5saW5lV2lkdGggcHJvcGVydHkKCue6v+WuvQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmVXaWR0aD86IG51bWJlcjsKYGBgCgojIyMgbmV0CgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubmV0IHByb3BlcnR5CgrnvZHnu5zlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWxvY2sKCiMgSVBDQlxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5wcmltaXRpdmVMb2NrIHByb3BlcnR5CgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrPzogYm9vbGVhbjsKYGBgCgojIyMgc3RhcnR4CgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuc3RhcnRYIHByb3BlcnR5Cgrotbflp4vkvY3nva4gWAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WD86IG51bWJlcjsKYGBgCgojIyMgc3RhcnR5CgojIElQQ0JcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuc3RhcnRZIHByb3BlcnR5Cgrotbflp4vkvY3nva4gWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WT86IG51bWJlcjsKYGBgCg==
+# IPCB\_PrimitiveArcModifyOptions interface
+
+圆弧线图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveArcModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[arcAngle?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆弧角度，合法域为 `0 < |arcAngle| < 360`<!-- -->，不支持 0° 或 ±360° 整圆
+
+</td></tr>
+<tr><td>
+
+[endX?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止位置 X
+
+</td></tr>
+<tr><td>
+
+[endY?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止位置 Y
+
+</td></tr>
+<tr><td>
+
+[interactiveMode?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitiveArcInteractiveMode](../enums/EPCB_PrimitiveArcInteractiveMode.md)
+
+</td><td>
+
+_(Optional)_ 交互模式
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfLine](../types/TPCB_LayersOfLine.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[startX?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始位置 X
+
+</td></tr>
+<tr><td>
+
+[startY?](./IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始位置 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### arcangle
+
+# IPCB\_PrimitiveArcModifyOptions.arcAngle property
+
+圆弧角度，合法域为 `0 < |arcAngle| < 360`<!-- -->，不支持 0° 或 ±360° 整圆
+
+## Signature
+
+```typescript
+arcAngle?: number;
+```
+
+### endx
+
+# IPCB\_PrimitiveArcModifyOptions.endX property
+
+终止位置 X
+
+## Signature
+
+```typescript
+endX?: number;
+```
+
+### endy
+
+# IPCB\_PrimitiveArcModifyOptions.endY property
+
+终止位置 Y
+
+## Signature
+
+```typescript
+endY?: number;
+```
+
+### interactivemode
+
+# IPCB\_PrimitiveArcModifyOptions.interactiveMode property
+
+交互模式
+
+## Signature
+
+```typescript
+interactiveMode?: EPCB_PrimitiveArcInteractiveMode;
+```
+
+### layer
+
+# IPCB\_PrimitiveArcModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfLine;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveArcModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### net
+
+# IPCB\_PrimitiveArcModifyOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveArcModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### startx
+
+# IPCB\_PrimitiveArcModifyOptions.startX property
+
+起始位置 X
+
+## Signature
+
+```typescript
+startX?: number;
+```
+
+### starty
+
+# IPCB\_PrimitiveArcModifyOptions.startY property
+
+起始位置 Y
+
+## Signature
+
+```typescript
+startY?: number;
+```

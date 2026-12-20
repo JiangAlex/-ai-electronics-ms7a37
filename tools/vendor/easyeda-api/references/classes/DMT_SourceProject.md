@@ -1,1 +1,17 @@
-IyBETVRcX1NvdXJjZVByb2plY3QgY2xhc3MKCuaWh+aho+agkSAvIOa6kOaVsOaNruW3peeoi+exuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIERNVF9Tb3VyY2VQcm9qZWN0CmBgYAoKIyMgUmVtYXJrcwoK5oyJ5pWw5o2u5qCH6K+G55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM6Jma5ouf5omT5byA5bel56iL5ZCO5Y2z5Y+v6ZKI5a+55YW25LiL5YW35L2T5paH5qGj6L+b6KGM5pON5L2c77yM5LiN5L6d6LWW5YmN56uv5piv5ZCm5bey5omT5byA6K+l5bel56iLCgpcKlwq5b2T5YmN5Li65Y2g5L2N5a6e546wXCpcKu+8muaJgOacieaWueazleWdh+i/lOWbniBbTk9UXF9JTVBMRU1FTlRFRF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpPCEtLSAtLT7vvJsg5pa55rOVIEpTRG9jIOS4reWIl+WHuueahOS4muWKoemUmeivr+eggeaYr+acquadpeWunueOsOebruagh++8jOW9k+WJjeS4jeS8mui/lOWbngoK5pys57G75o6l5Y+j5piv5by65Yi25byC5q2l6JC955uY55qE77ya6LCD55So6L+U5Zue5bm25LiN6KGo56S65pWw5o2u5bey6JC955uY55Sf5pWI77yMIOe0p+aOpeedgOiwg+eUqOWFtuWug+aOpeWPo++8iOWwpOWFtuaYr+ivu+WPluexu++8ieWPr+iDveaLv+WIsOWwmuacquabtOaWsOeahOaVsOaNrg==
+# DMT\_SourceProject class
+
+文档树 / 源数据工程类
+
+## Signature
+
+```typescript
+class DMT_SourceProject
+```
+
+## Remarks
+
+按数据标识直接操作工程源数据，虚拟打开工程后即可针对其下具体文档进行操作，不依赖前端是否已打开该工程
+
+\*\*当前为占位实现\*\*：所有方法均返回 [NOT\_IMPLEMENTED](../enums/ESCH_SourceErrorCode.md)<!-- -->； 方法 JSDoc 中列出的业务错误码是未来实现目标，当前不会返回
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

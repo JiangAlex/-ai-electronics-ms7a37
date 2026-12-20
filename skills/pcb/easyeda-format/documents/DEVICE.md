@@ -1,1 +1,19 @@
-IyBERVZJQ0UKCj4g6L+U5ZueIFtTS0lMTC5tZF0oLi4vU0tJTEwubWQpIOWFpeWPo+aWh+ahowoKIyMg6aKG5Z+f5qaC6L+wCgpERVZJQ0Ug5piv5ZiJ56uL5YibIEVEQSDmoLzlvI/kuK3nmoTlmajku7bmlofmoaPnsbvlnovvvIznlKjkuo7lrprkuYnlhYPku7bnmoTlmajku7bnuqfkv6Hmga/jgILljIXlkKvlmajku7bnmoTlkI3np7DjgIHmnaXmupAgVVVJROOAgeiHquWumuS5ieWIhuexu+OAgeWbvueJh+mTvuaOpeWSjOWxnuaAp+aVsOaNru+8iOWmguWQjeensOOAgeminOiJsuOAgeWwuuWvuOOAgei+ueahhuOAgee7mOWItuiAheetie+8ieOAgkRFVklDRSDmlofku7blrZjlgqjlnKjlt6XnqIvlupPkuK3vvIzmmK/lhYPku7blrprkuYnnmoTmoLjlv4PmlbDmja7jgIIKIyMg5Zu+5YWD57Si5byVCgp8IOexu+WeiyB8IOeugOi/sCB8IOWbvuWFgyB8IOWumuS5iSB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgW1RNRGV2aWNlXSguLi9wcmltaXRpdmVzL0RFVklDRS9tZXRhLm1kKSB8IOWZqOS7tiBNRVRBIOexu+WeiyB8IE1FVEEgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL0RFVklDRS9tZXRhLm1kKSB8CgojIyBSZWxhdGVkIFJlc291cmNlcwoKLSBb6L+U5ZueIFNLSUxMLm1kXSguLi9TS0lMTC5tZCkKLSBb5omA5pyJIHByaW1pdGl2ZXNdKC4uL3ByaW1pdGl2ZXMvKQotIFvmiYDmnIkgZXhhbXBsZXNdKC4uL2V4YW1wbGVzLykKCg==
+# DEVICE
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+DEVICE 是嘉立创 EDA 格式中的器件文档类型，用于定义元件的器件级信息。包含器件的名称、来源 UUID、自定义分类、图片链接和属性数据（如名称、颜色、尺寸、边框、绘制者等）。DEVICE 文件存储在工程库中，是元件定义的核心数据。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMDevice](../primitives/DEVICE/meta.md) | 器件 META 类型 | META | [详细](../primitives/DEVICE/meta.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

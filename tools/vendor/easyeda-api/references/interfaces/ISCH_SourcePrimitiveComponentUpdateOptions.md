@@ -1,1 +1,205 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25L+u5pS56YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50VXBkYXRlT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zCmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9uc10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9ucy5tZCkKCiMjIFJlbWFya3MKCumZpOebruagh+agh+ivhuS4jiBgcHJpbWl0aXZlSWRgIOWklu+8jOaJgOacieWtl+auteWdh+WPr+mAie+8jOS7heS/ruaUuee7meWHuueahOWtl+autQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkZXNpZ25hdG9yP10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkvY3lj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3I/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50VXBkYXRlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplZzlg48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9wZXJ0aWVzP10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyBcW2tleTogc3RyaW5nXF06IHN0cmluZyB9IFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4muWKoeWxnuaAp+mUruWAvOihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uP10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDml4vovazop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4P10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDplJrngrkgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDplJrngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGVzaWduYXRvcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVPcHRpb25zLmRlc2lnbmF0b3IgcHJvcGVydHkKCuS9jeWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2lnbmF0b3I/OiBzdHJpbmc7CmBgYAoKIyMjIG1pcnJvcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVPcHRpb25zLm1pcnJvciBwcm9wZXJ0eQoK5piv5ZCm6ZWc5YOPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWlycm9yPzogYm9vbGVhbjsKYGBgCgojIyMgcHJvcGVydGllcwoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVPcHRpb25zLnByb3BlcnRpZXMgcHJvcGVydHkKCuS4muWKoeWxnuaAp+mUruWAvOihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb3BlcnRpZXM/OiB7IFtrZXk6IHN0cmluZ106IHN0cmluZyB9IHwgbnVsbDsKYGBgCgojIyBSZW1hcmtzCgrkuI4gW2FkZF0oLi4vY2xhc3Nlcy9TQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Lm1kKSDnmoQgYHByb3BlcnRpZXNgIOivreS5ieebuOWQjO+8muaMiemUruWkhOeQhu+8jCDlj6rmjqXlj5flrZfnrKbkuLLlgLzvvJtcKlwq5Lyg56m65a+56LGhIGB7fWAg5LiN5L+u5pS55bGe5oCnXCpcKu+8jOecgeeVpeaIluS8oCBgbnVsbGAg6KGo56S65LiN5pS55Yqo77ybIOWAvOWFqOmDqOS4uumdnuWtl+espuS4suaXtui/lOWbniBgUEFSQU1fSU5WQUxJRGA8IS0tIC0tPu+8jOS4lOS4jeWGmeWFpeS7u+S9leWxnuaAp++8m+e7k+aehOS/neeVmemUruWQjOagt+S8muS9v+aVtOasoeiwg+eUqOWksei0pQoKIyMjIHJvdGF0aW9uCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZU9wdGlvbnMueCBwcm9wZXJ0eQoK6ZSa54K5IFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVPcHRpb25zLnkgcHJvcGVydHkKCumUmueCuSBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# ISCH\_SourcePrimitiveComponentUpdateOptions interface
+
+器件修改选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentUpdateOptions extends ISCH_SourcePrimitiveIdOptions
+```
+**Extends:** [ISCH\_SourcePrimitiveIdOptions](./ISCH_SourcePrimitiveIdOptions.md)
+
+## Remarks
+
+除目标标识与 `primitiveId` 外，所有字段均可选，仅修改给出的字段
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号
+
+</td></tr>
+<tr><td>
+
+[mirror?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像
+
+</td></tr>
+<tr><td>
+
+[properties?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+{ \[key: string\]: string } \| null
+
+</td><td>
+
+_(Optional)_ 业务属性键值表
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 锚点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_SourcePrimitiveComponentUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 锚点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### mirror
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.mirror property
+
+是否镜像
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### properties
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.properties property
+
+业务属性键值表
+
+## Signature
+
+```typescript
+properties?: { [key: string]: string } | null;
+```
+
+## Remarks
+
+与 [add](../classes/SCH_SourcePrimitiveComponent.md) 的 `properties` 语义相同：按键处理， 只接受字符串值；\*\*传空对象 `{}` 不修改属性\*\*，省略或传 `null` 表示不改动； 值全部为非字符串时返回 `PARAM_INVALID`<!-- -->，且不写入任何属性；结构保留键同样会使整次调用失败
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.x property
+
+锚点 X 坐标
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentUpdateOptions.y property
+
+锚点 Y 坐标
+
+## Signature
+
+```typescript
+y?: number;
+```

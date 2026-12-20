@@ -1,1 +1,92 @@
-IyBJU0NIXF9Tb3VyY2VEb2N1bWVudFdhaXRQZXJzaXN0T3B0aW9ucyBpbnRlcmZhY2UKCuetieW+heiQveebmOWujOaIkOeahOmAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZURvY3VtZW50V2FpdFBlcnNpc3RPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkb2NJZHM/XSguL0lTQ0hfU291cmNlRG9jdW1lbnRXYWl0UGVyc2lzdE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KaB562J5b6F55qE5paH5qGjIFVVSUQg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGltZW91dE1zP10oLi9JU0NIX1NvdXJjZURvY3VtZW50V2FpdFBlcnNpc3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6LaF5pe277yI5q+r56eS77yJ77yM57y655yBIGAzMDAwMGA8IS0tIC0tPu+8jOS4iumZkCBgMTIwMDAwYDwhLS0gLS0+77yM6Z2e5rOV5YC85Zue6JC9IGAzMDAwMGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZG9jaWRzCgojIElTQ0hcX1NvdXJjZURvY3VtZW50V2FpdFBlcnNpc3RPcHRpb25zLmRvY0lkcyBwcm9wZXJ0eQoK6KaB562J5b6F55qE5paH5qGjIFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZG9jSWRzPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyBSZW1hcmtzCgrlj6rnlKjkuo5cKlwq5pS256qEXCpcKuimgeetieWTquS6m+aWh+aho++8jOW3peeoi+a4heWNleS7jeS8muS4gOW5tuetieW+he+8m+ecgeeVpeihqOekuuetieW+heWFqOmDqAoKIyMjIHRpbWVvdXRtcwoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFdhaXRQZXJzaXN0T3B0aW9ucy50aW1lb3V0TXMgcHJvcGVydHkKCui2heaXtu+8iOavq+enku+8ie+8jOe8uuecgSBgMzAwMDBgPCEtLSAtLT7vvIzkuIrpmZAgYDEyMDAwMGA8IS0tIC0tPu+8jOmdnuazleWAvOWbnuiQvSBgMzAwMDBgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGltZW91dE1zPzogbnVtYmVyOwpgYGAK
+# ISCH\_SourceDocumentWaitPersistOptions interface
+
+等待落盘完成的选项
+
+## Signature
+
+```typescript
+interface ISCH_SourceDocumentWaitPersistOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[docIds?](./ISCH_SourceDocumentWaitPersistOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 要等待的文档 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[timeoutMs?](./ISCH_SourceDocumentWaitPersistOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 超时（毫秒），缺省 `30000`<!-- -->，上限 `120000`<!-- -->，非法值回落 `30000`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### docids
+
+# ISCH\_SourceDocumentWaitPersistOptions.docIds property
+
+要等待的文档 UUID 列表
+
+## Signature
+
+```typescript
+docIds?: Array<string>;
+```
+
+## Remarks
+
+只用于\*\*收窄\*\*要等哪些文档，工程清单仍会一并等待；省略表示等待全部
+
+### timeoutms
+
+# ISCH\_SourceDocumentWaitPersistOptions.timeoutMs property
+
+超时（毫秒），缺省 `30000`<!-- -->，上限 `120000`<!-- -->，非法值回落 `30000`
+
+## Signature
+
+```typescript
+timeoutMs?: number;
+```

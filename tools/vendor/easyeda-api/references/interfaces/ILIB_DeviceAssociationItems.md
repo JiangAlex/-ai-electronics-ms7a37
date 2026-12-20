@@ -1,1 +1,104 @@
-IyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1zIGludGVyZmFjZQoK5Zmo5Lu25YWz6IGU56ym5Y+344CB5bCB6KOFCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtcwpgYGAKCiMjIFJlbWFya3MKCuaPj+i/sOS4gOS4quWZqOS7tue7keWumueahOWFqOmDqOespuWPt+S4juWwgeijheOAglwqXCrkuLvnrKblj7cgLyDkuLvlsIHoo4VcKlwq5LiOXCpcKuWkh+mAieespuWPtyAvIOWkh+mAieWwgeijhVwqXCrlnKjnu5PmnoTkuIrkuI3lgZrljLrliIbvvIwg55Sx5ZCE6aG555qEIFtpc1ByaW1hcnldKC4vSUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0ubWQpIOagh+iusO+8myDlpIfpgInpobnlj6/ku6XmmK/nuq/mlofmnKzvvIjlj6rnu5kgYG5hbWVgPCEtLSAtLT7vvInvvIzlpIfpgInnrKblj7fnmoTnuq/mlofmnKzlnKjljp/nkIblm77lhoXliIfmjaLml7ZcKlwq5L+d55WZ57qv5paH5pysXCpcKu+8jCDkuI3kvJrooqvoh6rliqjop6PmnpDkuLogVVVJROOAggoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltmb290cHJpbnRzP10oLi9JTElCX0RldmljZUFzc29jaWF0aW9uSXRlbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbV0oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOWwgeijheWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbHNdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW1dKC4vSUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuWFs+iBlOespuWPt+WIl+ihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmb290cHJpbnRzCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbXMuZm9vdHByaW50cyBwcm9wZXJ0eQoK5YWz6IGU5bCB6KOF5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50cz86IEFycmF5PElMSUJfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtPjsKYGBgCgojIyBSZW1hcmtzCgrlj6/ku6XkuLrnqbrvvIjlmajku7bkuI3nu5HlrprlsIHoo4XvvInvvJvpppbkuKogYGlzUHJpbWFyeWAg5Li6IGB0cnVlYCDnmoTpobnvvIjmiJbmlbDnu4TpppbpobnvvInkuLrkuLvlsIHoo4UKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBzeW1ib2xzCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbXMuc3ltYm9scyBwcm9wZXJ0eQoK5YWz6IGU56ym5Y+35YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sczogQXJyYXk8SUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0+OwpgYGAKCiMjIFJlbWFya3MKCuiHs+WwkeS4gOmhue+8m+mmluS4qiBgaXNQcmltYXJ5YCDkuLogYHRydWVgIOeahOmhue+8iOaIluaVsOe7hOmmlumhue+8ieS4uuS4u+espuWPtwoKQUREIHNpbmNlIEVEQSB2NQo=
+# ILIB\_DeviceAssociationItems interface
+
+器件关联符号、封装
+
+## Signature
+
+```typescript
+interface ILIB_DeviceAssociationItems
+```
+
+## Remarks
+
+描述一个器件绑定的全部符号与封装。\*\*主符号 / 主封装\*\*与\*\*备选符号 / 备选封装\*\*在结构上不做区分， 由各项的 [isPrimary](./ILIB_DeviceSymbolAssociationItem.md) 标记； 备选项可以是纯文本（只给 `name`<!-- -->），备选符号的纯文本在原理图内切换时\*\*保留纯文本\*\*， 不会被自动解析为 UUID。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprints?](./ILIB_DeviceAssociationItems.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceFootprintAssociationItem](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 关联封装列表
+
+</td></tr>
+<tr><td>
+
+[symbols](./ILIB_DeviceAssociationItems.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceSymbolAssociationItem](./ILIB_DeviceSymbolAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+关联符号列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprints
+
+# ILIB\_DeviceAssociationItems.footprints property
+
+关联封装列表
+
+## Signature
+
+```typescript
+footprints?: Array<ILIB_DeviceFootprintAssociationItem>;
+```
+
+## Remarks
+
+可以为空（器件不绑定封装）；首个 `isPrimary` 为 `true` 的项（或数组首项）为主封装
+
+ADD since EDA v5
+
+### symbols
+
+# ILIB\_DeviceAssociationItems.symbols property
+
+关联符号列表
+
+## Signature
+
+```typescript
+symbols: Array<ILIB_DeviceSymbolAssociationItem>;
+```
+
+## Remarks
+
+至少一项；首个 `isPrimary` 为 `true` 的项（或数组首项）为主符号
+
+ADD since EDA v5

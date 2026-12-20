@@ -1,1 +1,759 @@
-IyBQQ0JcX1ByaW1pdGl2ZVZpYSBjbGFzcwoKUENCICZhbXA7IGZvb3RwcmludCAvIHZpYSBwcmltaXRpdmUgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQQ0JfUHJpbWl0aXZlVmlhIGltcGxlbWVudHMgSVBDQl9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVBDQlxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lQQ0JfUHJpbWl0aXZlQVBJLm1kKQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZShuZXQsIHgsIHksIGhvbGVEaWFtZXRlciwgZGlhbWV0ZXIsIHZpYVR5cGUsIGRlc2lnblJ1bGVCbGluZFZpYU5hbWUsIHNvbGRlck1hc2tFeHBhbnNpb24sIHByaW1pdGl2ZUxvY2spXSguL1BDQl9QcmltaXRpdmVWaWEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQ3JlYXRlIFZpYQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZShwcmltaXRpdmVJZHMpXSguL1BDQl9QcmltaXRpdmVWaWEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIERlbGV0ZSBWaWEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXQocHJpbWl0aXZlSWRzKV0oLi9QQ0JfUHJpbWl0aXZlVmlhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgVmlhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0KHByaW1pdGl2ZUlkcyldKC4vUENCX1ByaW1pdGl2ZVZpYS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IFZpYQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbChuZXQsIHByaW1pdGl2ZUxvY2spXSguL1BDQl9QcmltaXRpdmVWaWEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCBhbGwgVmlhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsUHJpbWl0aXZlSWQobmV0LCBwcmltaXRpdmVMb2NrKV0oLi9QQ0JfUHJpbWl0aXZlVmlhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgYWxsIFZpYSBwcmltaXRpdmUgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RpZnkocHJpbWl0aXZlSWQsIHByb3BlcnR5KV0oLi9QQ0JfUHJpbWl0aXZlVmlhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBNb2RpZnkgVmlhCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGUKCiMgUENCXF9QcmltaXRpdmVWaWEuY3JlYXRlKCkgbWV0aG9kCgpDcmVhdGUgVmlhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlKAoJbmV0OiBzdHJpbmcsCgl4OiBudW1iZXIsCgl5OiBudW1iZXIsCglob2xlRGlhbWV0ZXI6IG51bWJlciwKCWRpYW1ldGVyOiBudW1iZXIsCgl2aWFUeXBlPzogRVBDQl9QcmltaXRpdmVWaWFUeXBlLAoJZGVzaWduUnVsZUJsaW5kVmlhTmFtZT86IHN0cmluZyB8IG51bGwsCglzb2xkZXJNYXNrRXhwYW5zaW9uPzogSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uIHwgbnVsbCwKCXByaW1pdGl2ZUxvY2s/OiBib29sZWFuLAopOiBQcm9taXNlPElQQ0JfUHJpbWl0aXZlVmlhIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmV0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpOZXQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKeAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKWCBjb29yZGluYXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp5Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpZIGNvb3JkaW5hdGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmhvbGVEaWFtZXRlcgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKSG9sZSBkaWFtZXRlcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZGlhbWV0ZXIKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCk91dGVyIGRpYW1ldGVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp2aWFUeXBlCgo8L3RkPjx0ZD4KCltFUENCXF9QcmltaXRpdmVWaWFUeXBlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZVZpYVR5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBWaWEgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZGVzaWduUnVsZUJsaW5kVmlhTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQmxpbmQvYnVyaWVkIHZpYSBkZXNpZ24gcnVsZSBpdGVtIG5hbWUsIHdoaWNoIGRlZmluZXMgdGhlIHN0YXJ0IGFuZCBlbmQgbGF5ZXJzIG9mIHRoZSB2aWEuIGBudWxsYCBtZWFucyBpdCBpcyBub3QgYSBibGluZC9idXJpZWQgdmlhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpzb2xkZXJNYXNrRXhwYW5zaW9uCgo8L3RkPjx0ZD4KCltJUENCXF9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uXSguLi9pbnRlcmZhY2VzL0lQQ0JfUHJpbWl0aXZlU29sZGVyTWFza0FuZFBhc3RlTWFza0V4cGFuc2lvbi5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU29sZGVyIG1hc2svcGFzdGUgbWFzayBleHBhbnNpb24uIGBudWxsYCBtZWFucyBmb2xsb3dpbmcgdGhlIHJ1bGVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltaXRpdmVMb2NrCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgaXQgaXMgbG9ja2VkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQQ0JcX1ByaW1pdGl2ZVZpYV0oLi9JUENCX1ByaW1pdGl2ZVZpYS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKVmlhIHByaW1pdGl2ZSBvYmplY3QKCiMjIFJlbWFya3MKCuWHoOS9leWPguaVsOmdnuazleaXtuaKmyBgU1lTX0FwaUVycm9yYDwhLS0gLS0+77yIYGNvZGUgPT09IEVTWVNfQXBpRXJyb3JDb2RlLklOVkFMSURfUEFSQU1gPCEtLSAtLT7vvInvvIzkuI3kvJrnlZnkuIvljYrmiJDlk4Hlm77lhYMKCue6puadn++8mmB4YCAvIGB5YCDkuLrmnInpmZDmlbDlgLzvvJtgaG9sZURpYW1ldGVyID4gMGA8IS0tIC0tPu+8m2BkaWFtZXRlciA+IDBgPCEtLSAtLT7vvJtgZGlhbWV0ZXIgPiBob2xlRGlhbWV0ZXJgPCEtLSAtLT7vvIjlkKbliJnnjq/lvaLnhIrnjq/kuLogMCDmiJbotJ/lgLzvvIkKCuWIm+W7uuWksei0peaXtuS8mOWFiOaKpeWRiueUu+W4g+i/lOWbnueahOmUmeivr+S/oeaBr++8m+eUu+W4g+acquaPkOS+m+ivpuaDheaXtu+8jOS9v+eUqOmAmueUqOmUmeivr+aPkOekuuOAguivt+WLv+S+nei1luWbuuWumueahOaKpemUmeaWh+ahiOOAggoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlJ/miJDpmo/mnLrmlL7nva7lnZDmoIfvvIzpgb/lhY3kuI7nlLvluIPkuIrlt7LmnInnmoTov4flrZTph43lkIgKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CgovLyAyLiDliJvlu7rpgJrlrZTvvJrlrZTlvoQgMjBtaWzjgIHlpJblvoQgNDBtaWzvvIzkuI3mjILnvZHnu5zjgIHkuI3plIHlrprvvIh2aWFUeXBlIOecgeeVpeaXtum7mOiupOmAmuWtlCAw77yJCmNvbnN0IHZpYSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmNyZWF0ZSgnJywgeCwgeSwgMjAsIDQwKTsKCi8vIDMuIOWIm+W7uuexu+S/neeVmeeOsOWcuu+8jOS4jeWIoOmZpOWbvuWFgwpjb25zb2xlLmxvZygncHJpbWl0aXZlSWQ6JywgdmlhLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpOwpjb25zb2xlLmxvZygncHJpbWl0aXZlVHlwZTonLCB2aWEuZ2V0U3RhdGVfUHJpbWl0aXZlVHlwZSgpKTsKY29uc29sZS5sb2coJ25ldDonLCB2aWEuZ2V0U3RhdGVfTmV0KCkpOwpjb25zb2xlLmxvZygnaG9sZURpYW1ldGVyOicsIHZpYS5nZXRTdGF0ZV9Ib2xlRGlhbWV0ZXIoKSk7CmNvbnNvbGUubG9nKCdkaWFtZXRlcjonLCB2aWEuZ2V0U3RhdGVfRGlhbWV0ZXIoKSk7CmNvbnNvbGUubG9nKCd4OicsIHZpYS5nZXRTdGF0ZV9YKCksICd5OicsIHZpYS5nZXRTdGF0ZV9ZKCkpOwpgYGAKCiMjIyBkZWxldGUKCiMgUENCXF9QcmltaXRpdmVWaWEuZGVsZXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpEZWxldGUgVmlhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKHByaW1pdGl2ZUlkczogc3RyaW5nIHwgSVBDQl9QcmltaXRpdmVWaWEgfCBBcnJheTxzdHJpbmc+IHwgQXJyYXk8SVBDQl9QcmltaXRpdmVWaWE+KTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVBDQlxfUHJpbWl0aXZlVmlhXSguL0lQQ0JfUHJpbWl0aXZlVmlhLm1kKSBcfCBBcnJheSZsdDtzdHJpbmcmZ3Q7IFx8IEFycmF5Jmx0O1tJUENCXF9QcmltaXRpdmVWaWFdKC4vSVBDQl9QcmltaXRpdmVWaWEubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KClZpYSBwcmltaXRpdmUgSUQgb3IgVmlhIHByaW1pdGl2ZSBvYmplY3QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKRGVsZXRlIFdoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4pOS4quW+heWIoOmZpOeahOa1i+ivlei/h+WtlO+8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgdmlhMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmNyZWF0ZSgnJywgeCwgeSwgMjAsIDQwKTsKY29uc3QgdmlhMiA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmNyZWF0ZSgnJywgeCwgeSArIDUwMCwgMjAsIDQwKTsKCi8vIDIuIOiusOW9leWIoOmZpOWJjeeahOi/h+WtlOaVsOmHjwpjb25zdCBiZWZvcmVDb3VudCA9IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5nZXRBbGwoKSkubGVuZ3RoOwoKLy8gMy4g5LulIElEIOaVsOe7hOW9ouW8j+aJuemHj+WIoOmZpOS4pOS4qui/h+WtlApjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZGVsZXRlKFt2aWExLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksIHZpYTIuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pOwoKLy8gNC4g5Yig6Zmk57G75L+d55WZ546w5Zy677yI5Zu+5YWD5bey5Yig6Zmk77yM5LiN5oGi5aSN77yJCmNvbnN0IGFmdGVyQ291bnQgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZ2V0QWxsKCkpLmxlbmd0aDsKCmNvbnNvbGUubG9nKCdkZWxldGVkOicsIGRlbGV0ZWQpOwpjb25zb2xlLmxvZygnYmVmb3JlQ291bnQ6JywgYmVmb3JlQ291bnQsICfihpIgYWZ0ZXJDb3VudDonLCBhZnRlckNvdW50KTsKYGBgCgojIyMgZ2V0CgojIFBDQlxfUHJpbWl0aXZlVmlhLmdldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IFZpYQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldChwcmltaXRpdmVJZHM6IHN0cmluZyk6IFByb21pc2U8SVBDQl9QcmltaXRpdmVWaWEgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClZpYSBwcmltaXRpdmUgSUQsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVWaWFdKC4vSVBDQl9QcmltaXRpdmVWaWEubWQpIFx8IHVuZGVmaW5lZCZndDsKClZpYSBwcmltaXRpdmUgb2JqZWN0LCBgdW5kZWZpbmVkYCBpbmRpY2F0ZXMgdGhhdCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rkuKTkuKrmtYvor5Xov4flrZTvvIjpmo/mnLrlnZDmoIfpgb/lhY3ph43lkIjvvInvvIzlsLrlr7jkuI3lkIzkvr/kuo7ljLrliIYKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHZpYTEgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5jcmVhdGUoJycsIHgsIHksIDIwLCA0MCk7CmNvbnN0IHZpYTIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5jcmVhdGUoJycsIHgsIHkgKyA1MDAsIDMwLCA2MCk7CgovLyAyLiDkvKDljZXkuKogSUQg5a2X56ym5Liy77yM6L+U5Zue5Y2V5Liq6L+H5a2U5a+56LGhCmNvbnN0IHNpbmdsZSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmdldCh2aWExLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpOwoKLy8gMy4g5LygIElEIOaVsOe7hO+8jOi/lOWbnui/h+WtlOWvueixoeaVsOe7hApjb25zdCBhcnIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5nZXQoW3ZpYTEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSwgdmlhMi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpXSk7CgovLyA0LiDmuIXnkIbmtYvor5Xlm77lhYPvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZGVsZXRlKFt2aWExLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksIHZpYTIuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pOwoKY29uc29sZS5sb2coJ3NpbmdsZSBob2xlRGlhbWV0ZXI6Jywgc2luZ2xlLmdldFN0YXRlX0hvbGVEaWFtZXRlcigpKTsKY29uc29sZS5sb2coJ2FycmF5IGxlbmd0aDonLCBhcnIubGVuZ3RoKTsKY29uc29sZS5sb2coJ3ZpYTIgZGlhbWV0ZXI6JywgYXJyWzFdLmdldFN0YXRlX0RpYW1ldGVyKCkpOwpgYGAKCiMjIyBnZXRfMQoKIyBQQ0JcX1ByaW1pdGl2ZVZpYS5nZXQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBWaWEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQocHJpbWl0aXZlSWRzOiBBcnJheTxzdHJpbmc+KTogUHJvbWlzZTxBcnJheTxJUENCX1ByaW1pdGl2ZVZpYT4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpWaWEgcHJpbWl0aXZlIElELCB3aGljaCBjYW4gYmUgYSBzdHJpbmcgb3IgYW4gYXJyYXkgb2Ygc3RyaW5ncy4gSWYgaXQgaXMgYW4gYXJyYXksIGFuIGFycmF5IGlzIGFsc28gcmV0dXJuZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlVmlhXSguL0lQQ0JfUHJpbWl0aXZlVmlhLm1kKTwhLS0gLS0+Jmd0OyZndDsKClZpYSBwcmltaXRpdmUgb2JqZWN0OyBhbiBlbXB0eSBhcnJheSBpbmRpY2F0ZXMgdGhhdCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgUmVtYXJrcwoKSWYgbXVsdGlwbGUgcHJpbWl0aXZlIElEcyBhcmUgcGFzc2VkIGluLCBhIHByaW1pdGl2ZSBJRCB0aGF0IGlzIG5vdCBtYXRjaGVkIHdpbGwgbm90IGFmZmVjdCB0aGUgcmV0dXJuIG9mIG90aGVyIHByaW1pdGl2ZXM7IHRoYXQgaXMsIGZld2VyIHByaW1pdGl2ZSBvYmplY3RzIHRoYW4gdGhlIG51bWJlciBvZiBwcmltaXRpdmUgSURzIHBhc3NlZCBpbiBtYXkgYmUgcmV0dXJuZWQuCgojIyMgZ2V0YWxsCgojIFBDQlxfUHJpbWl0aXZlVmlhLmdldEFsbCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IGFsbCBWaWEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGwobmV0Pzogc3RyaW5nLCBwcmltaXRpdmVMb2NrPzogYm9vbGVhbik6IFByb21pc2U8QXJyYXk8SVBDQl9QcmltaXRpdmVWaWE+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmV0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByaW1pdGl2ZUxvY2sKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBpdCBpcyBsb2NrZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlVmlhXSguL0lQQ0JfUHJpbWl0aXZlVmlhLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkFycmF5IG9mIFZpYSBwcmltaXRpdmUgb2JqZWN0cwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rkuIDkuKrmjILnvZHnu5znmoTmtYvor5Xov4flrZTkvZzkuLrov4fmu6Tnm67moIfvvIjnvZHnu5zkuI3lrZjlnKjkvJroh6rliqjliJvlu7rvvIzpmo/mnLrlnZDmoIfpgb/lhY3ph43lkIjvvIkKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHZpYSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmNyZWF0ZSgn5ZiJ56uL5Yib56S65L6LX05FVDEnLCB4LCB5LCAyMCwgNDApOwpjb25zdCB2aWFJZCA9IHZpYS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g5LiN5bim5Y+C5pWw77ya6I635Y+WIFBDQiDkuIrlhajpg6jov4flrZQKY29uc3QgYWxsID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZ2V0QWxsKCk7CgovLyAzLiDmjInnvZHnu5zov4fmu6TvvJrlj6rlj5bmjILlnKjor6XnvZHnu5zkuIvnmoTov4flrZQKY29uc3QgbmV0VmlhcyA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmdldEFsbCgn5ZiJ56uL5Yib56S65L6LX05FVDEnKTsKCi8vIDQuIOa4heeQhua1i+ivleWbvuWFg++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5kZWxldGUoW3ZpYUlkXSk7Cgpjb25zb2xlLmxvZygndG90YWwgdmlhczonLCBhbGwubGVuZ3RoKTsKY29uc29sZS5sb2coJ3ZpYXMgb24gZGVtbyBuZXQ6JywgbmV0Vmlhcy5sZW5ndGgpOwpjb25zb2xlLmxvZygnbWFya2VyIHZpYSBmb3VuZDonLCBuZXRWaWFzLnNvbWUodiA9PiB2LmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkgPT09IHZpYUlkKSk7CmBgYAoKIyMjIGdldGFsbHByaW1pdGl2ZWlkCgojIFBDQlxfUHJpbWl0aXZlVmlhLmdldEFsbFByaW1pdGl2ZUlkKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgYWxsIFZpYSBwcmltaXRpdmUgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxQcmltaXRpdmVJZChuZXQ/OiBzdHJpbmcsIHByaW1pdGl2ZUxvY2s/OiBib29sZWFuKTogUHJvbWlzZTxBcnJheTxzdHJpbmc+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmV0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByaW1pdGl2ZUxvY2sKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBpdCBpcyBsb2NrZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoKQXJyYXkgb2YgVmlhIHByaW1pdGl2ZSBJRHMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65LiA5Liq5oyC572R57uc55qE5rWL6K+V6L+H5a2U5L2c5Li65p+l5om+55uu5qCH77yI6ZqP5py65Z2Q5qCH6YG/5YWN6YeN5ZCI77yJCmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgeSA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB2aWEgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5jcmVhdGUoJ+WYieeri+WIm+ekuuS+i19ORVQxJywgeCwgeSwgMjAsIDQwKTsKY29uc3QgdmlhSWQgPSB2aWEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOiOt+WPluWFqOmDqOi/h+WtlOeahOWbvuWFgyBJRApjb25zdCBhbGxJZHMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5nZXRBbGxQcmltaXRpdmVJZCgpOwoKLy8gMy4g5oyJ572R57uc6L+H5ruk77ya5Y+q5Y+W5oyC5Zyo6K+l572R57uc5LiL6L+H5a2U55qE5Zu+5YWDIElECmNvbnN0IG5ldElkcyA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmdldEFsbFByaW1pdGl2ZUlkKCflmInnq4vliJvnpLrkvotfTkVUMScpOwoKLy8gNC4g5riF55CG5rWL6K+V5Zu+5YWD77yI5p+l6K+i57G76ZyA6KaB5riF55CG77yJCmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlVmlhLmRlbGV0ZShbdmlhSWRdKTsKCmNvbnNvbGUubG9nKCd0b3RhbCB2aWEgaWRzOicsIGFsbElkcy5sZW5ndGgpOwpjb25zb2xlLmxvZygnZGVtbyBuZXQgdmlhIGlkczonLCBuZXRJZHMubGVuZ3RoKTsKY29uc29sZS5sb2coJ21hcmtlciBpZCBpbiBmaWx0ZXJlZCBsaXN0OicsIG5ldElkcy5pbmNsdWRlcyh2aWFJZCkpOwpgYGAKCiMjIyBtb2RpZnkKCiMgUENCXF9QcmltaXRpdmVWaWEubW9kaWZ5KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpNb2RpZnkgVmlhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5KAoJcHJpbWl0aXZlSWQ6IHN0cmluZyB8IElQQ0JfUHJpbWl0aXZlVmlhLAoJcHJvcGVydHk6IElQQ0JfUHJpbWl0aXZlVmlhTW9kaWZ5T3B0aW9ucywKKTogUHJvbWlzZTxJUENCX1ByaW1pdGl2ZVZpYSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUlkCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVBDQlxfUHJpbWl0aXZlVmlhXSguL0lQQ0JfUHJpbWl0aXZlVmlhLm1kKQoKPC90ZD48dGQ+CgpQcmltaXRpdmUgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BlcnR5Cgo8L3RkPjx0ZD4KCltJUENCXF9QcmltaXRpdmVWaWFNb2RpZnlPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfUHJpbWl0aXZlVmlhTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKTW9kaWZ5IFBhcmFtZXRlcgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVWaWFdKC4vSVBDQl9QcmltaXRpdmVWaWEubWQpIFx8IHVuZGVmaW5lZCZndDsKClZpYSBwcmltaXRpdmUgb2JqZWN0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuW+heS/ruaUueeahOa1i+ivlei/h+WtlO+8muWtlOW+hCAyMG1pbOOAgeWkluW+hCA0MG1pbO+8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgdmlhID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuY3JlYXRlKCcnLCB4LCB5LCAyMCwgNDApOwpjb25zdCB2aWFJZCA9IHZpYS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g6K+75Y+W5L+u5pS55YmN55qE5a2U5b6E5LiO5aSW5b6ECmNvbnN0IGJlZm9yZUhvbGUgPSB2aWEuZ2V0U3RhdGVfSG9sZURpYW1ldGVyKCk7CmNvbnN0IGJlZm9yZURpYW1ldGVyID0gdmlhLmdldFN0YXRlX0RpYW1ldGVyKCk7CgovLyAzLiDmibnph4/kv67mlLnvvJrlrZTlvoTku44gMjAg6LCD5aSn5YiwIDMw77yM5aSW5b6E5LuOIDQwIOiwg+Wkp+WIsCA2MAphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVZpYS5tb2RpZnkodmlhSWQsIHsgaG9sZURpYW1ldGVyOiAzMCwgZGlhbWV0ZXI6IDYwIH0pOwoKLy8gNC4gbW9kaWZ5IOi/lOWbnuWQjumcgOimgemHjeaWsCBnZXQoKSDmiY3og73or7vliLDnlLvluIPkuIrnmoTmnIDmlrDlgLwKY29uc3QgcmVmcmVzaGVkID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZ2V0KHZpYUlkKTsKCi8vIDUuIOS/ruaUueexu+S/neeVmeeOsOWcuu+8jOS+m+inguWvn+S/ruaUuee7k+aenApjb25zb2xlLmxvZygncHJpbWl0aXZlSWQ6JywgdmlhSWQpOwpjb25zb2xlLmxvZygnaG9sZURpYW1ldGVyOicsIGJlZm9yZUhvbGUsICfihpInLCByZWZyZXNoZWQuZ2V0U3RhdGVfSG9sZURpYW1ldGVyKCkpOwpjb25zb2xlLmxvZygnZGlhbWV0ZXI6JywgYmVmb3JlRGlhbWV0ZXIsICfihpInLCByZWZyZXNoZWQuZ2V0U3RhdGVfRGlhbWV0ZXIoKSk7CmBgYAo=
+# PCB\_PrimitiveVia class
+
+PCB &amp; footprint / via primitive class
+
+## Signature
+
+```typescript
+class PCB_PrimitiveVia implements IPCB_PrimitiveAPI
+```
+**Implements:** [IPCB\_PrimitiveAPI](../interfaces/IPCB_PrimitiveAPI.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(net, x, y, holeDiameter, diameter, viaType, designRuleBlindViaName, solderMaskExpansion, primitiveLock)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+Create Via
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete Via
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Via
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Via
+
+</td></tr>
+<tr><td>
+
+[getAll(net, primitiveLock)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Via
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId(net, primitiveLock)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Via primitive ID
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./PCB_PrimitiveVia.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify Via
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# PCB\_PrimitiveVia.create() method
+
+Create Via
+
+## Signature
+
+```typescript
+function create(
+	net: string,
+	x: number,
+	y: number,
+	holeDiameter: number,
+	diameter: number,
+	viaType?: EPCB_PrimitiveViaType,
+	designRuleBlindViaName?: string | null,
+	solderMaskExpansion?: IPCB_PrimitiveSolderMaskAndPasteMaskExpansion | null,
+	primitiveLock?: boolean,
+): Promise<IPCB_PrimitiveVia | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+Net name
+
+</td></tr>
+<tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+X coordinate
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+Y coordinate
+
+</td></tr>
+<tr><td>
+
+holeDiameter
+
+</td><td>
+
+number
+
+</td><td>
+
+Hole diameter
+
+</td></tr>
+<tr><td>
+
+diameter
+
+</td><td>
+
+number
+
+</td><td>
+
+Outer diameter
+
+</td></tr>
+<tr><td>
+
+viaType
+
+</td><td>
+
+[EPCB\_PrimitiveViaType](../enums/EPCB_PrimitiveViaType.md)
+
+</td><td>
+
+_(Optional)_ Via type
+
+</td></tr>
+<tr><td>
+
+designRuleBlindViaName
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ Blind/buried via design rule item name, which defines the start and end layers of the via. `null` means it is not a blind/buried via
+
+</td></tr>
+<tr><td>
+
+solderMaskExpansion
+
+</td><td>
+
+[IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion](../interfaces/IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md) \| null
+
+</td><td>
+
+_(Optional)_ Solder mask/paste mask expansion. `null` means following the rules
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md) \| undefined&gt;
+
+Via primitive object
+
+## Remarks
+
+几何参数非法时抛 `SYS_ApiError`<!-- -->（`code === ESYS_ApiErrorCode.INVALID_PARAM`<!-- -->），不会留下半成品图元
+
+约束：`x` / `y` 为有限数值；`holeDiameter > 0`<!-- -->；`diameter > 0`<!-- -->；`diameter > holeDiameter`<!-- -->（否则环形焊环为 0 或负值）
+
+创建失败时优先报告画布返回的错误信息；画布未提供详情时，使用通用错误提示。请勿依赖固定的报错文案。
+
+## Example
+
+```javascript
+// 1. 生成随机放置坐标，避免与画布上已有的过孔重合
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+
+// 2. 创建通孔：孔径 20mil、外径 40mil，不挂网络、不锁定（viaType 省略时默认通孔 0）
+const via = await eda.pcb_PrimitiveVia.create('', x, y, 20, 40);
+
+// 3. 创建类保留现场，不删除图元
+console.log('primitiveId:', via.getState_PrimitiveId());
+console.log('primitiveType:', via.getState_PrimitiveType());
+console.log('net:', via.getState_Net());
+console.log('holeDiameter:', via.getState_HoleDiameter());
+console.log('diameter:', via.getState_Diameter());
+console.log('x:', via.getState_X(), 'y:', via.getState_Y());
+```
+
+### delete
+
+# PCB\_PrimitiveVia.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Delete Via
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | IPCB_PrimitiveVia | Array<string> | Array<IPCB_PrimitiveVia>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md) \| Array&lt;string&gt; \| Array&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md)<!-- -->&gt;
+
+</td><td>
+
+Via primitive ID or Via primitive object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Delete Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建两个待删除的测试过孔（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const via1 = await eda.pcb_PrimitiveVia.create('', x, y, 20, 40);
+const via2 = await eda.pcb_PrimitiveVia.create('', x, y + 500, 20, 40);
+
+// 2. 记录删除前的过孔数量
+const beforeCount = (await eda.pcb_PrimitiveVia.getAll()).length;
+
+// 3. 以 ID 数组形式批量删除两个过孔
+const deleted = await eda.pcb_PrimitiveVia.delete([via1.getState_PrimitiveId(), via2.getState_PrimitiveId()]);
+
+// 4. 删除类保留现场（图元已删除，不恢复）
+const afterCount = (await eda.pcb_PrimitiveVia.getAll()).length;
+
+console.log('deleted:', deleted);
+console.log('beforeCount:', beforeCount, '→ afterCount:', afterCount);
+```
+
+### get
+
+# PCB\_PrimitiveVia.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Via
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<IPCB_PrimitiveVia | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+Via primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md) \| undefined&gt;
+
+Via primitive object, `undefined` indicates that the retrieval failed
+
+## Example
+
+```javascript
+// 1. 创建两个测试过孔（随机坐标避免重合），尺寸不同便于区分
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const via1 = await eda.pcb_PrimitiveVia.create('', x, y, 20, 40);
+const via2 = await eda.pcb_PrimitiveVia.create('', x, y + 500, 30, 60);
+
+// 2. 传单个 ID 字符串，返回单个过孔对象
+const single = await eda.pcb_PrimitiveVia.get(via1.getState_PrimitiveId());
+
+// 3. 传 ID 数组，返回过孔对象数组
+const arr = await eda.pcb_PrimitiveVia.get([via1.getState_PrimitiveId(), via2.getState_PrimitiveId()]);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveVia.delete([via1.getState_PrimitiveId(), via2.getState_PrimitiveId()]);
+
+console.log('single holeDiameter:', single.getState_HoleDiameter());
+console.log('array length:', arr.length);
+console.log('via2 diameter:', arr[1].getState_Diameter());
+```
+
+### get_1
+
+# PCB\_PrimitiveVia.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Via
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<IPCB_PrimitiveVia>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Via primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md)<!-- -->&gt;&gt;
+
+Via primitive object; an empty array indicates that the retrieval failed
+
+## Remarks
+
+If multiple primitive IDs are passed in, a primitive ID that is not matched will not affect the return of other primitives; that is, fewer primitive objects than the number of primitive IDs passed in may be returned.
+
+### getall
+
+# PCB\_PrimitiveVia.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Via
+
+## Signature
+
+```typescript
+function getAll(net?: string, primitiveLock?: boolean): Promise<Array<IPCB_PrimitiveVia>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md)<!-- -->&gt;&gt;
+
+Array of Via primitive objects
+
+## Example
+
+```javascript
+// 1. 创建一个挂网络的测试过孔作为过滤目标（网络不存在会自动创建，随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const via = await eda.pcb_PrimitiveVia.create('嘉立创示例_NET1', x, y, 20, 40);
+const viaId = via.getState_PrimitiveId();
+
+// 2. 不带参数：获取 PCB 上全部过孔
+const all = await eda.pcb_PrimitiveVia.getAll();
+
+// 3. 按网络过滤：只取挂在该网络下的过孔
+const netVias = await eda.pcb_PrimitiveVia.getAll('嘉立创示例_NET1');
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveVia.delete([viaId]);
+
+console.log('total vias:', all.length);
+console.log('vias on demo net:', netVias.length);
+console.log('marker via found:', netVias.some(v => v.getState_PrimitiveId() === viaId));
+```
+
+### getallprimitiveid
+
+# PCB\_PrimitiveVia.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Via primitive ID
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(net?: string, primitiveLock?: boolean): Promise<Array<string>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Array of Via primitive IDs
+
+## Example
+
+```javascript
+// 1. 创建一个挂网络的测试过孔作为查找目标（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const via = await eda.pcb_PrimitiveVia.create('嘉立创示例_NET1', x, y, 20, 40);
+const viaId = via.getState_PrimitiveId();
+
+// 2. 获取全部过孔的图元 ID
+const allIds = await eda.pcb_PrimitiveVia.getAllPrimitiveId();
+
+// 3. 按网络过滤：只取挂在该网络下过孔的图元 ID
+const netIds = await eda.pcb_PrimitiveVia.getAllPrimitiveId('嘉立创示例_NET1');
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveVia.delete([viaId]);
+
+console.log('total via ids:', allIds.length);
+console.log('demo net via ids:', netIds.length);
+console.log('marker id in filtered list:', netIds.includes(viaId));
+```
+
+### modify
+
+# PCB\_PrimitiveVia.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify Via
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | IPCB_PrimitiveVia,
+	property: IPCB_PrimitiveViaModifyOptions,
+): Promise<IPCB_PrimitiveVia | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md)
+
+</td><td>
+
+Primitive ID
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[IPCB\_PrimitiveViaModifyOptions](../interfaces/IPCB_PrimitiveViaModifyOptions.md)
+
+</td><td>
+
+Modify Parameter
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md) \| undefined&gt;
+
+Via primitive object
+
+## Example
+
+```javascript
+// 1. 创建待修改的测试过孔：孔径 20mil、外径 40mil（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const via = await eda.pcb_PrimitiveVia.create('', x, y, 20, 40);
+const viaId = via.getState_PrimitiveId();
+
+// 2. 读取修改前的孔径与外径
+const beforeHole = via.getState_HoleDiameter();
+const beforeDiameter = via.getState_Diameter();
+
+// 3. 批量修改：孔径从 20 调大到 30，外径从 40 调大到 60
+await eda.pcb_PrimitiveVia.modify(viaId, { holeDiameter: 30, diameter: 60 });
+
+// 4. modify 返回后需要重新 get() 才能读到画布上的最新值
+const refreshed = await eda.pcb_PrimitiveVia.get(viaId);
+
+// 5. 修改类保留现场，供观察修改结果
+console.log('primitiveId:', viaId);
+console.log('holeDiameter:', beforeHole, '→', refreshed.getState_HoleDiameter());
+console.log('diameter:', beforeDiameter, '→', refreshed.getState_Diameter());
+```

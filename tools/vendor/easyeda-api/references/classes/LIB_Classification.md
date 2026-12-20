@@ -1,1 +1,957 @@
-IyBMSUJcX0NsYXNzaWZpY2F0aW9uIGNsYXNzCgpDb21wcmVoZW5zaXZlIGxpYnJhcnkgLyBsaWJyYXJ5IGNsYXNzaWZpY2F0aW9uIGluZGV4IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgTElCX0NsYXNzaWZpY2F0aW9uCmBgYAoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZVByaW1hcnkobGlicmFyeVV1aWQsIGxpYnJhcnlUeXBlLCBwcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lKV0oLi9MSUJfQ2xhc3NpZmljYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENyZWF0ZSBhIHByaW1hcnkgY2xhc3NpZmljYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjcmVhdGVTZWNvbmRhcnkobGlicmFyeVV1aWQsIGxpYnJhcnlUeXBlLCBwcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkLCBzZWNvbmRhcnlDbGFzc2lmaWNhdGlvbk5hbWUpXSguL0xJQl9DbGFzc2lmaWNhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ3JlYXRlIGEgc2Vjb25kYXJ5IGNsYXNzaWZpY2F0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVsZXRlQnlJbmRleChjbGFzc2lmaWNhdGlvbkluZGV4KV0oLi9MSUJfQ2xhc3NpZmljYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIERlbGV0ZSB0aGUgY2xhc3NpZmljYXRpb24gYXQgdGhlIHNwZWNpZmllZCBpbmRleAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZUJ5VXVpZChsaWJyYXJ5VXVpZCwgY2xhc3NpZmljYXRpb25VdWlkKV0oLi9MSUJfQ2xhc3NpZmljYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIERlbGV0ZSB0aGUgY2xhc3NpZmljYXRpb24gd2l0aCB0aGUgc3BlY2lmaWVkIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxDbGFzc2lmaWNhdGlvblRyZWUobGlicmFyeVV1aWQsIGxpYnJhcnlUeXBlKV0oLi9MSUJfQ2xhc3NpZmljYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCB0aGUgdHJlZSBjb21wb3NlZCBvZiBhbGwgY2xhc3NpZmljYXRpb24gaW5mb3JtYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRJbmRleEJ5TmFtZShsaWJyYXJ5VXVpZCwgbGlicmFyeVR5cGUsIHByaW1hcnlDbGFzc2lmaWNhdGlvbk5hbWUsIHNlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZSldKC4vTElCX0NsYXNzaWZpY2F0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgdGhlIGNsYXNzaWZpY2F0aW9uIGluZGV4IG9mIHRoZSBjbGFzc2lmaWNhdGlvbiB3aXRoIHRoZSBzcGVjaWZpZWQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldE5hbWVCeUluZGV4KGNsYXNzaWZpY2F0aW9uSW5kZXgpXSguL0xJQl9DbGFzc2lmaWNhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IHRoZSBuYW1lIG9mIHRoZSBjbGFzc2lmaWNhdGlvbiBhdCB0aGUgc3BlY2lmaWVkIGluZGV4Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0TmFtZUJ5VXVpZChsaWJyYXJ5VXVpZCwgbGlicmFyeVR5cGUsIHByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQsIHNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZCldKC4vTElCX0NsYXNzaWZpY2F0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgdGhlIG5hbWUgb2YgdGhlIGNsYXNzaWZpY2F0aW9uIHdpdGggdGhlIHNwZWNpZmllZCBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGVwcmltYXJ5CgojIExJQlxfQ2xhc3NpZmljYXRpb24uY3JlYXRlUHJpbWFyeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjMuMjsgZHJvcHBlZCBFREEgdjMuMwoKQ3JlYXRlIGEgcHJpbWFyeSBjbGFzc2lmaWNhdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNyZWF0ZVByaW1hcnkoCglsaWJyYXJ5VXVpZDogc3RyaW5nLAoJbGlicmFyeVR5cGU6IEVMSUJfTGlicmFyeVR5cGUsCglwcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lOiBzdHJpbmcsCik6IFByb21pc2U8SUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4IHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbGlicmFyeVV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxpYnJhcnkgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGlicmFyeVR5cGUKCjwvdGQ+PHRkPgoKW0VMSUJcX0xpYnJhcnlUeXBlXSguLi9lbnVtcy9FTElCX0xpYnJhcnlUeXBlLm1kKQoKPC90ZD48dGQ+CgpMaWJyYXJ5IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByaW1hcnlDbGFzc2lmaWNhdGlvbk5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClByaW1hcnkgY2xhc3NpZmljYXRpb24gbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguLi9pbnRlcmZhY2VzL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQ2xhc3NpZmljYXRpb24gaW5kZXgKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5Liq5Lq65bqTIFVVSUQKY29uc3QgbGlicmFyeVV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QuZ2V0UGVyc29uYWxMaWJyYXJ5VXVpZCgpOwoKLy8gMi4g5Zyo5Liq5Lq65bqT55qE5aSN55So5qih5Z2X5YiG57G75L2T57O75Lit5Yib5bu65LiA57qn5YiG57G777yIRUxJQl9MaWJyYXJ5VHlwZS5DQkIgPSAnMSfvvIkKY29uc3QgbmFtZSA9IGDlmInnq4vliJvnpLrkvotf5LiA57qn5YiG57G7XyR7RGF0ZS5ub3coKX1gOwpjb25zdCBpbmRleCA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uY3JlYXRlUHJpbWFyeShsaWJyYXJ5VXVpZCwgJzEnLCBuYW1lKTsKCi8vIOWIm+W7uuexu+S/neeVmeeOsOWcugoKY29uc29sZS5sb2coJ2xpYnJhcnlVdWlkOicsIGxpYnJhcnlVdWlkKTsKY29uc29sZS5sb2coJ25hbWU6JywgbmFtZSk7CmNvbnNvbGUubG9nKCdwcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkOicsIGluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQpOwpgYGAKCiMjIyBjcmVhdGVzZWNvbmRhcnkKCiMgTElCXF9DbGFzc2lmaWNhdGlvbi5jcmVhdGVTZWNvbmRhcnkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCkNyZWF0ZSBhIHNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNyZWF0ZVNlY29uZGFyeSgKCWxpYnJhcnlVdWlkOiBzdHJpbmcsCglsaWJyYXJ5VHlwZTogRUxJQl9MaWJyYXJ5VHlwZSwKCXByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQ6IHN0cmluZywKCXNlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZTogc3RyaW5nLAopOiBQcm9taXNlPElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlUeXBlCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZV0oLi4vZW51bXMvRUxJQl9MaWJyYXJ5VHlwZS5tZCkKCjwvdGQ+PHRkPgoKTGlicmFyeSB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcmltYXJ5IGNsYXNzaWZpY2F0aW9uIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2Vjb25kYXJ5IGNsYXNzaWZpY2F0aW9uIG5hbWUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi4vaW50ZXJmYWNlcy9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IHVuZGVmaW5lZCZndDsKCkNsYXNzaWZpY2F0aW9uIGluZGV4CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOiOt+WPluS4quS6uuW6kyBVVUlECmNvbnN0IGxpYnJhcnlVdWlkID0gYXdhaXQgZWRhLmxpYl9MaWJyYXJpZXNMaXN0LmdldFBlcnNvbmFsTGlicmFyeVV1aWQoKTsKCi8vIDIuIOWFiOWIm+W7uuS4gOe6p+WIhuexu+S9nOS4uueItuebruW9le+8iOWkjeeUqOW3suacieWIhuexu+aXtuWPr+eUqCBnZXRJbmRleEJ5TmFtZSDmn6UgVVVJRO+8iQpjb25zdCBwcmltYXJ5TmFtZSA9IGDlmInnq4vliJvnpLrkvotf5LqM57qn5ryU56S65LiA57qnXyR7RGF0ZS5ub3coKX1gOwpjb25zdCBwcmltYXJ5SW5kZXggPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmNyZWF0ZVByaW1hcnkobGlicmFyeVV1aWQsICcxJywgcHJpbWFyeU5hbWUpOwoKLy8gMy4g5Zyo6K+l5LiA57qn5YiG57G75LiL5Yib5bu65LqM57qn5YiG57G7CmNvbnN0IHNlY29uZGFyeU5hbWUgPSBg5ZiJ56uL5Yib56S65L6LX+S6jOe6p+WIhuexu18ke0RhdGUubm93KCl9YDsKY29uc3Qgc2Vjb25kYXJ5SW5kZXggPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmNyZWF0ZVNlY29uZGFyeSgKCWxpYnJhcnlVdWlkLAoJJzEnLAoJcHJpbWFyeUluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQsCglzZWNvbmRhcnlOYW1lCik7CgovLyDliJvlu7rnsbvkv53nlZnnjrDlnLoKCmNvbnNvbGUubG9nKCdwcmltYXJ5TmFtZTonLCBwcmltYXJ5TmFtZSk7CmNvbnNvbGUubG9nKCdzZWNvbmRhcnlOYW1lOicsIHNlY29uZGFyeU5hbWUpOwpjb25zb2xlLmxvZygnc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25VdWlkOicsIHNlY29uZGFyeUluZGV4LnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZCk7CmBgYAoKIyMjIGRlbGV0ZWJ5aW5kZXgKCiMgTElCXF9DbGFzc2lmaWNhdGlvbi5kZWxldGVCeUluZGV4KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IHNpbmNlIEVEQSB2My4yOyBkcm9wcGVkIEVEQSB2My4zCgpEZWxldGUgdGhlIGNsYXNzaWZpY2F0aW9uIGF0IHRoZSBzcGVjaWZpZWQgaW5kZXgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkZWxldGVCeUluZGV4KGNsYXNzaWZpY2F0aW9uSW5kZXg6IElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmNsYXNzaWZpY2F0aW9uSW5kZXgKCjwvdGQ+PHRkPgoKW0lMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXhdKC4uL2ludGVyZmFjZXMvSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4Lm1kKQoKPC90ZD48dGQ+CgpDbGFzc2lmaWNhdGlvbiBpbmRleAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bkuKrkurrlupMgVVVJRApjb25zdCBsaWJyYXJ5VXVpZCA9IGF3YWl0IGVkYS5saWJfTGlicmFyaWVzTGlzdC5nZXRQZXJzb25hbExpYnJhcnlVdWlkKCk7CgovLyAyLiDliJvlu7rkuIDkuKrmtYvor5XliIbnsbvkvZzkuLrliKDpmaTlr7nosaHvvIjlpI3nlKjmqKHlnZflupPvvIxFTElCX0xpYnJhcnlUeXBlLkNCQiA9ICcxJ++8iQpjb25zdCBuYW1lID0gYOWYieeri+WIm+ekuuS+i1/lvoXliKDpmaTliIbnsbtfJHtEYXRlLm5vdygpfWA7CmNvbnN0IGluZGV4ID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5jcmVhdGVQcmltYXJ5KGxpYnJhcnlVdWlkLCAnMScsIG5hbWUpOwoKLy8gMy4g5oyJ57Si5byV5a+56LGh5Yig6Zmk6K+l5YiG57G7CmNvbnN0IGRlbGV0ZWQgPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmRlbGV0ZUJ5SW5kZXgoaW5kZXgpOwoKLy8g5Yig6Zmk57G75L+d55WZ546w5Zy677yI5YiG57G75bey5LiN5a2Y5Zyo77yM5bqT6Z2i5p2/5Lit5Y+v56Gu6K6k77yJCgpjb25zb2xlLmxvZygnbmFtZTonLCBuYW1lKTsKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmBgYAoKIyMjIGRlbGV0ZWJ5dXVpZAoKIyBMSUJcX0NsYXNzaWZpY2F0aW9uLmRlbGV0ZUJ5VXVpZCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjMuMjsgZHJvcHBlZCBFREEgdjMuMwoKRGVsZXRlIHRoZSBjbGFzc2lmaWNhdGlvbiB3aXRoIHRoZSBzcGVjaWZpZWQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRlbGV0ZUJ5VXVpZChsaWJyYXJ5VXVpZDogc3RyaW5nLCBjbGFzc2lmaWNhdGlvblV1aWQ6IHN0cmluZyk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNsYXNzaWZpY2F0aW9uVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bkuKrkurrlupMgVVVJRApjb25zdCBsaWJyYXJ5VXVpZCA9IGF3YWl0IGVkYS5saWJfTGlicmFyaWVzTGlzdC5nZXRQZXJzb25hbExpYnJhcnlVdWlkKCk7CgovLyAyLiDliJvlu7rkuIDkuKrmtYvor5XliIbnsbvkvZzkuLrliKDpmaTlr7nosaHvvIjlpI3nlKjmqKHlnZflupPvvIxFTElCX0xpYnJhcnlUeXBlLkNCQiA9ICcxJ++8iQpjb25zdCBuYW1lID0gYOWYieeri+WIm+ekuuS+i1/lvoXliKDpmaRVVUlE5YiG57G7XyR7RGF0ZS5ub3coKX1gOwpjb25zdCBpbmRleCA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uY3JlYXRlUHJpbWFyeShsaWJyYXJ5VXVpZCwgJzEnLCBuYW1lKTsKCi8vIDMuIOaMieWIhuexuyBVVUlEIOWIoOmZpApjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5kZWxldGVCeVV1aWQoCglsaWJyYXJ5VXVpZCwKCWluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQKKTsKCi8vIOWIoOmZpOexu+S/neeVmeeOsOWcuu+8iOWIhuexu+W3suS4jeWtmOWcqO+8jOW6k+mdouadv+S4reWPr+ehruiupO+8iQoKY29uc29sZS5sb2coJ25hbWU6JywgbmFtZSk7CmNvbnNvbGUubG9nKCdkZWxldGVkOicsIGRlbGV0ZWQpOwpgYGAKCiMjIyBnZXRhbGxjbGFzc2lmaWNhdGlvbnRyZWUKCiMgTElCXF9DbGFzc2lmaWNhdGlvbi5nZXRBbGxDbGFzc2lmaWNhdGlvblRyZWUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCkdldCB0aGUgdHJlZSBjb21wb3NlZCBvZiBhbGwgY2xhc3NpZmljYXRpb24gaW5mb3JtYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxDbGFzc2lmaWNhdGlvblRyZWUoCglsaWJyYXJ5VXVpZDogc3RyaW5nLAoJbGlicmFyeVR5cGU6IEVMSUJfTGlicmFyeVR5cGUsCik6IFByb21pc2U8QXJyYXk8SUxJQl9DbGFzc2lmaWNhdGlvblRyZWVOb2RlPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlUeXBlCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZV0oLi4vZW51bXMvRUxJQl9MaWJyYXJ5VHlwZS5tZCkKCjwvdGQ+PHRkPgoKTGlicmFyeSB0eXBlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lMSUJcX0NsYXNzaWZpY2F0aW9uVHJlZU5vZGVdKC4uL2ludGVyZmFjZXMvSUxJQl9DbGFzc2lmaWNhdGlvblRyZWVOb2RlLm1kKTwhLS0gLS0+Jmd0OyZndDsKClRyZWUgc3RydWN0dXJlIGRhdGEgY29tcG9zZWQgb2YgY2xhc3NpZmljYXRpb24gaW5mb3JtYXRpb24KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5Liq5Lq65bqTIFVVSUQKY29uc3QgbGlicmFyeVV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QuZ2V0UGVyc29uYWxMaWJyYXJ5VXVpZCgpOwoKLy8gMi4g5Yib5bu65LiA5Liq5rWL6K+V5YiG57G777yM6K6p5qCR6YeM5pyJ5Y+v6KeB5pWw5o2u77yI5aSN55So5qih5Z2X5bqT77yMRUxJQl9MaWJyYXJ5VHlwZS5DQkIgPSAnMSfvvIkKY29uc3QgbmFtZSA9IGDlmInnq4vliJvnpLrkvotf5qCR5p+l6K+iXyR7RGF0ZS5ub3coKX1gOwpjb25zdCBpbmRleCA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uY3JlYXRlUHJpbWFyeShsaWJyYXJ5VXVpZCwgJzEnLCBuYW1lKTsKCi8vIDMuIOivu+WPluWujOaVtOWIhuexu+agkQpjb25zdCB0cmVlID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5nZXRBbGxDbGFzc2lmaWNhdGlvblRyZWUobGlicmFyeVV1aWQsICcxJyk7CgovLyA0LiDmuIXnkIbmtYvor5XliIbnsbvvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5kZWxldGVCeVV1aWQobGlicmFyeVV1aWQsIGluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQpOwoKLy8gNS4g6L6T5Ye65qCR57uT5p6ECmNvbnNvbGUubG9nKCd0b3RhbDonLCB0cmVlLmxlbmd0aCk7CnRyZWUuZm9yRWFjaCgobm9kZSwgaSkgPT4gewoJY29uc29sZS5sb2coYFske2l9XSBuYW1lOmAsIG5vZGUubmFtZSwgJ3V1aWQ6Jywgbm9kZS51dWlkLCAnY2hpbGRyZW46JywgKG5vZGUuY2hpbGRyZW4gfHwgW10pLmxlbmd0aCk7Cn0pOwpgYGAKCiMjIyBnZXRpbmRleGJ5bmFtZQoKIyBMSUJcX0NsYXNzaWZpY2F0aW9uLmdldEluZGV4QnlOYW1lKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IHNpbmNlIEVEQSB2My4yOyBkcm9wcGVkIEVEQSB2My4zCgpHZXQgdGhlIGNsYXNzaWZpY2F0aW9uIGluZGV4IG9mIHRoZSBjbGFzc2lmaWNhdGlvbiB3aXRoIHRoZSBzcGVjaWZpZWQgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEluZGV4QnlOYW1lKAoJbGlicmFyeVV1aWQ6IHN0cmluZywKCWxpYnJhcnlUeXBlOiBFTElCX0xpYnJhcnlUeXBlLAoJcHJpbWFyeUNsYXNzaWZpY2F0aW9uTmFtZTogc3RyaW5nLAoJc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25OYW1lPzogc3RyaW5nLAopOiBQcm9taXNlPElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlUeXBlCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZV0oLi4vZW51bXMvRUxJQl9MaWJyYXJ5VHlwZS5tZCkKCjwvdGQ+PHRkPgoKTGlicmFyeSB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcmltYXJ5IGNsYXNzaWZpY2F0aW9uIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXhdKC4uL2ludGVyZmFjZXMvSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4Lm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpDbGFzc2lmaWNhdGlvbiBpbmRleAoKIyMgUmVtYXJrcwoKVGhlIGNsYXNzaWZpY2F0aW9uIGluZGV4IGNvbnRhaW5zIHRoZSBVVUlEIG9mIHRoZSBjbGFzc2lmaWNhdGlvbi4gRm9yIGRldGFpbHMsIHJlZmVyIHRvIFtJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguLi9pbnRlcmZhY2VzL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5Liq5Lq65bqTIFVVSUQKY29uc3QgbGlicmFyeVV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QuZ2V0UGVyc29uYWxMaWJyYXJ5VXVpZCgpOwoKLy8gMi4g5Yib5bu65Lik57qn5rWL6K+V5YiG57G777yI5aSN55So5qih5Z2X5bqT77yMRUxJQl9MaWJyYXJ5VHlwZS5DQkIgPSAnMSfvvIkKY29uc3QgdGFnID0gRGF0ZS5ub3coKTsKY29uc3QgcHJpbWFyeU5hbWUgPSBg5ZiJ56uL5Yib56S65L6LX+aMieWQjee0ouW8leS4gOe6p18ke3RhZ31gOwpjb25zdCBzZWNvbmRhcnlOYW1lID0gYOWYieeri+WIm+ekuuS+i1/mjInlkI3ntKLlvJXkuoznuqdfJHt0YWd9YDsKY29uc3QgcHJpbWFyeUluZGV4ID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5jcmVhdGVQcmltYXJ5KGxpYnJhcnlVdWlkLCAnMScsIHByaW1hcnlOYW1lKTsKYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5jcmVhdGVTZWNvbmRhcnkoCglsaWJyYXJ5VXVpZCwKCScxJywKCXByaW1hcnlJbmRleC5wcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkLAoJc2Vjb25kYXJ5TmFtZQopOwoKLy8gMy4g5Y+q5oyJ5LiA57qn5ZCN56ew5p+l57Si5byVCmNvbnN0IHByaW1hcnlPbmx5ID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5nZXRJbmRleEJ5TmFtZShsaWJyYXJ5VXVpZCwgJzEnLCBwcmltYXJ5TmFtZSk7CgovLyA0LiDmjInkuIDnuqcgKyDkuoznuqflkI3np7Dmn6XntKLlvJXvvIhzZWNvbmRhcnlDbGFzc2lmaWNhdGlvbk5hbWUg5Y+v6YCJ77yJCmNvbnN0IHdpdGhTZWNvbmRhcnkgPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmdldEluZGV4QnlOYW1lKAoJbGlicmFyeVV1aWQsCgknMScsCglwcmltYXJ5TmFtZSwKCXNlY29uZGFyeU5hbWUKKTsKCi8vIDUuIOa4heeQhua1i+ivleWIhuexu++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmRlbGV0ZUJ5VXVpZChsaWJyYXJ5VXVpZCwgcHJpbWFyeUluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQpOwoKY29uc29sZS5sb2coJ3ByaW1hcnlPbmx5LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQ6JywgcHJpbWFyeU9ubHkucHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZCk7CmNvbnNvbGUubG9nKCd3aXRoU2Vjb25kYXJ5LnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZDonLCB3aXRoU2Vjb25kYXJ5LnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZCk7CmBgYAoKIyMjIGdldG5hbWVieWluZGV4CgojIExJQlxfQ2xhc3NpZmljYXRpb24uZ2V0TmFtZUJ5SW5kZXgoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCkdldCB0aGUgbmFtZSBvZiB0aGUgY2xhc3NpZmljYXRpb24gYXQgdGhlIHNwZWNpZmllZCBpbmRleAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldE5hbWVCeUluZGV4KAoJY2xhc3NpZmljYXRpb25JbmRleDogSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4LAopOiBQcm9taXNlPElMSUJfQ2xhc3NpZmljYXRpb25OYW1lSW5mbyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmNsYXNzaWZpY2F0aW9uSW5kZXgKCjwvdGQ+PHRkPgoKW0lMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXhdKC4uL2ludGVyZmFjZXMvSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4Lm1kKQoKPC90ZD48dGQ+CgpDbGFzc2lmaWNhdGlvbiBpbmRleAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJTElCXF9DbGFzc2lmaWNhdGlvbk5hbWVJbmZvXSguLi9pbnRlcmZhY2VzL0lMSUJfQ2xhc3NpZmljYXRpb25OYW1lSW5mby5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKTmFtZSBvZiB0aGUgdHdvLWxldmVsIGNsYXNzaWZpY2F0aW9uCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOiOt+WPluS4quS6uuW6kyBVVUlECmNvbnN0IGxpYnJhcnlVdWlkID0gYXdhaXQgZWRhLmxpYl9MaWJyYXJpZXNMaXN0LmdldFBlcnNvbmFsTGlicmFyeVV1aWQoKTsKCi8vIDIuIOWIm+W7uuS4pOe6p+a1i+ivleWIhuexu++8jOaLv+WIsOS4pOS4que0ouW8leWvueixoe+8iOWkjeeUqOaooeWdl+W6k++8iQpjb25zdCB0YWcgPSBEYXRlLm5vdygpOwpjb25zdCBwcmltYXJ5TmFtZSA9IGDlmInnq4vliJvnpLrkvotf5oyJ57Si5byV5p+l5ZCN5LiA57qnXyR7dGFnfWA7CmNvbnN0IHNlY29uZGFyeU5hbWUgPSBg5ZiJ56uL5Yib56S65L6LX+aMiee0ouW8leafpeWQjeS6jOe6p18ke3RhZ31gOwpjb25zdCBwcmltYXJ5SW5kZXggPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmNyZWF0ZVByaW1hcnkobGlicmFyeVV1aWQsICcxJywgcHJpbWFyeU5hbWUpOwpjb25zdCBzZWNvbmRhcnlJbmRleCA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uY3JlYXRlU2Vjb25kYXJ5KAoJbGlicmFyeVV1aWQsCgknMScsCglwcmltYXJ5SW5kZXgucHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZCwKCXNlY29uZGFyeU5hbWUKKTsKCi8vIDMuIOWIhuWIq+ino+aekOS4gOe6p+e0ouW8leOAgeS6jOe6p+e0ouW8leeahOWQjeensApjb25zdCBwcmltYXJ5TmFtZXMgPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmdldE5hbWVCeUluZGV4KHByaW1hcnlJbmRleCk7CmNvbnN0IHNlY29uZGFyeU5hbWVzID0gYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5nZXROYW1lQnlJbmRleChzZWNvbmRhcnlJbmRleCk7CgovLyA0LiDmuIXnkIbmtYvor5XliIbnsbvvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLmxpYl9DbGFzc2lmaWNhdGlvbi5kZWxldGVCeVV1aWQobGlicmFyeVV1aWQsIHByaW1hcnlJbmRleC5wcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkKTsKCmNvbnNvbGUubG9nKCdwcmltYXJ5TmFtZXM6JywgcHJpbWFyeU5hbWVzKTsKY29uc29sZS5sb2coJ3NlY29uZGFyeU5hbWVzOicsIHNlY29uZGFyeU5hbWVzKTsKYGBgCgojIyMgZ2V0bmFtZWJ5dXVpZAoKIyBMSUJcX0NsYXNzaWZpY2F0aW9uLmdldE5hbWVCeVV1aWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCkdldCB0aGUgbmFtZSBvZiB0aGUgY2xhc3NpZmljYXRpb24gd2l0aCB0aGUgc3BlY2lmaWVkIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXROYW1lQnlVdWlkKAoJbGlicmFyeVV1aWQ6IHN0cmluZywKCWxpYnJhcnlUeXBlOiBFTElCX0xpYnJhcnlUeXBlLAoJcHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZDogc3RyaW5nLAoJc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25VdWlkPzogc3RyaW5nLAopOiBQcm9taXNlPElMSUJfQ2xhc3NpZmljYXRpb25OYW1lSW5mbyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlUeXBlCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZV0oLi4vZW51bXMvRUxJQl9MaWJyYXJ5VHlwZS5tZCkKCjwvdGQ+PHRkPgoKTGlicmFyeSB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltYXJ5Q2xhc3NpZmljYXRpb25VdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcmltYXJ5IGNsYXNzaWZpY2F0aW9uIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBVVUlELiBJZiBub3Qgc3BlY2lmaWVkLCBvbmx5IHRoZSBwcmltYXJ5IGNsYXNzaWZpY2F0aW9uIGluZm9ybWF0aW9uIGlzIG9idGFpbmVkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lMSUJcX0NsYXNzaWZpY2F0aW9uTmFtZUluZm9dKC4uL2ludGVyZmFjZXMvSUxJQl9DbGFzc2lmaWNhdGlvbk5hbWVJbmZvLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpOYW1lIG9mIHRoZSB0d28tbGV2ZWwgY2xhc3NpZmljYXRpb24KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5Liq5Lq65bqTIFVVSUQKY29uc3QgbGlicmFyeVV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QuZ2V0UGVyc29uYWxMaWJyYXJ5VXVpZCgpOwoKLy8gMi4g5Yib5bu65Lik57qn5rWL6K+V5YiG57G777yI5aSN55So5qih5Z2X5bqT77yMRUxJQl9MaWJyYXJ5VHlwZS5DQkIgPSAnMSfvvIkKY29uc3QgdGFnID0gRGF0ZS5ub3coKTsKY29uc3QgcHJpbWFyeU5hbWUgPSBg5ZiJ56uL5Yib56S65L6LX+aMiVVVSUTmn6XlkI3kuIDnuqdfJHt0YWd9YDsKY29uc3Qgc2Vjb25kYXJ5TmFtZSA9IGDlmInnq4vliJvnpLrkvotf5oyJVVVJROafpeWQjeS6jOe6p18ke3RhZ31gOwpjb25zdCBwcmltYXJ5SW5kZXggPSBhd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmNyZWF0ZVByaW1hcnkobGlicmFyeVV1aWQsICcxJywgcHJpbWFyeU5hbWUpOwpjb25zdCBzZWNvbmRhcnlJbmRleCA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uY3JlYXRlU2Vjb25kYXJ5KAoJbGlicmFyeVV1aWQsCgknMScsCglwcmltYXJ5SW5kZXgucHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZCwKCXNlY29uZGFyeU5hbWUKKTsKCi8vIDMuIOWPquS8oOS4gOe6pyBVVUlE77ya6L+U5Zue5LiA57qn5ZCN56ewCmNvbnN0IHByaW1hcnlOYW1lcyA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uZ2V0TmFtZUJ5VXVpZCgKCWxpYnJhcnlVdWlkLAoJJzEnLAoJcHJpbWFyeUluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQKKTsKCi8vIDQuIOS8oOS4gOe6pyArIOS6jOe6pyBVVUlE77ya5Lik57qn5ZCN56ew6YO96L+U5ZueCmNvbnN0IGJvdGhOYW1lcyA9IGF3YWl0IGVkYS5saWJfQ2xhc3NpZmljYXRpb24uZ2V0TmFtZUJ5VXVpZCgKCWxpYnJhcnlVdWlkLAoJJzEnLAoJcHJpbWFyeUluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQsCglzZWNvbmRhcnlJbmRleC5zZWNvbmRhcnlDbGFzc2lmaWNhdGlvblV1aWQKKTsKCi8vIDUuIOa4heeQhua1i+ivleWIhuexu++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEubGliX0NsYXNzaWZpY2F0aW9uLmRlbGV0ZUJ5VXVpZChsaWJyYXJ5VXVpZCwgcHJpbWFyeUluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQpOwoKY29uc29sZS5sb2coJ3ByaW1hcnlOYW1lczonLCBwcmltYXJ5TmFtZXMpOwpjb25zb2xlLmxvZygnYm90aE5hbWVzOicsIGJvdGhOYW1lcyk7CmBgYAo=
+# LIB\_Classification class
+
+Comprehensive library / library classification index class
+
+## Signature
+
+```typescript
+class LIB_Classification
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createPrimary(libraryUuid, libraryType, primaryClassificationName)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create a primary classification
+
+</td></tr>
+<tr><td>
+
+[createSecondary(libraryUuid, libraryType, primaryClassificationUuid, secondaryClassificationName)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create a secondary classification
+
+</td></tr>
+<tr><td>
+
+[deleteByIndex(classificationIndex)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete the classification at the specified index
+
+</td></tr>
+<tr><td>
+
+[deleteByUuid(libraryUuid, classificationUuid)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete the classification with the specified UUID
+
+</td></tr>
+<tr><td>
+
+[getAllClassificationTree(libraryUuid, libraryType)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the tree composed of all classification information
+
+</td></tr>
+<tr><td>
+
+[getIndexByName(libraryUuid, libraryType, primaryClassificationName, secondaryClassificationName)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the classification index of the classification with the specified name
+
+</td></tr>
+<tr><td>
+
+[getNameByIndex(classificationIndex)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the name of the classification at the specified index
+
+</td></tr>
+<tr><td>
+
+[getNameByUuid(libraryUuid, libraryType, primaryClassificationUuid, secondaryClassificationUuid)](./LIB_Classification.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the name of the classification with the specified UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### createprimary
+
+# LIB\_Classification.createPrimary() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Create a primary classification
+
+## Signature
+
+```typescript
+function createPrimary(
+	libraryUuid: string,
+	libraryType: ELIB_LibraryType,
+	primaryClassificationName: string,
+): Promise<ILIB_ClassificationIndex | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+libraryType
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+primaryClassificationName
+
+</td><td>
+
+string
+
+</td><td>
+
+Primary classification name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| undefined&gt;
+
+Classification index
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 在个人库的复用模块分类体系中创建一级分类（ELIB_LibraryType.CBB = '1'）
+const name = `嘉立创示例_一级分类_${Date.now()}`;
+const index = await eda.lib_Classification.createPrimary(libraryUuid, '1', name);
+
+// 创建类保留现场
+
+console.log('libraryUuid:', libraryUuid);
+console.log('name:', name);
+console.log('primaryClassificationUuid:', index.primaryClassificationUuid);
+```
+
+### createsecondary
+
+# LIB\_Classification.createSecondary() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Create a secondary classification
+
+## Signature
+
+```typescript
+function createSecondary(
+	libraryUuid: string,
+	libraryType: ELIB_LibraryType,
+	primaryClassificationUuid: string,
+	secondaryClassificationName: string,
+): Promise<ILIB_ClassificationIndex | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+libraryType
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+primaryClassificationUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Primary classification UUID
+
+</td></tr>
+<tr><td>
+
+secondaryClassificationName
+
+</td><td>
+
+string
+
+</td><td>
+
+Secondary classification name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| undefined&gt;
+
+Classification index
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 先创建一级分类作为父目录（复用已有分类时可用 getIndexByName 查 UUID）
+const primaryName = `嘉立创示例_二级演示一级_${Date.now()}`;
+const primaryIndex = await eda.lib_Classification.createPrimary(libraryUuid, '1', primaryName);
+
+// 3. 在该一级分类下创建二级分类
+const secondaryName = `嘉立创示例_二级分类_${Date.now()}`;
+const secondaryIndex = await eda.lib_Classification.createSecondary(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid,
+	secondaryName
+);
+
+// 创建类保留现场
+
+console.log('primaryName:', primaryName);
+console.log('secondaryName:', secondaryName);
+console.log('secondaryClassificationUuid:', secondaryIndex.secondaryClassificationUuid);
+```
+
+### deletebyindex
+
+# LIB\_Classification.deleteByIndex() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Delete the classification at the specified index
+
+## Signature
+
+```typescript
+function deleteByIndex(classificationIndex: ILIB_ClassificationIndex): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+classificationIndex
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md)
+
+</td><td>
+
+Classification index
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建一个测试分类作为删除对象（复用模块库，ELIB_LibraryType.CBB = '1'）
+const name = `嘉立创示例_待删除分类_${Date.now()}`;
+const index = await eda.lib_Classification.createPrimary(libraryUuid, '1', name);
+
+// 3. 按索引对象删除该分类
+const deleted = await eda.lib_Classification.deleteByIndex(index);
+
+// 删除类保留现场（分类已不存在，库面板中可确认）
+
+console.log('name:', name);
+console.log('deleted:', deleted);
+```
+
+### deletebyuuid
+
+# LIB\_Classification.deleteByUuid() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Delete the classification with the specified UUID
+
+## Signature
+
+```typescript
+function deleteByUuid(libraryUuid: string, classificationUuid: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+classificationUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建一个测试分类作为删除对象（复用模块库，ELIB_LibraryType.CBB = '1'）
+const name = `嘉立创示例_待删除UUID分类_${Date.now()}`;
+const index = await eda.lib_Classification.createPrimary(libraryUuid, '1', name);
+
+// 3. 按分类 UUID 删除
+const deleted = await eda.lib_Classification.deleteByUuid(
+	libraryUuid,
+	index.primaryClassificationUuid
+);
+
+// 删除类保留现场（分类已不存在，库面板中可确认）
+
+console.log('name:', name);
+console.log('deleted:', deleted);
+```
+
+### getallclassificationtree
+
+# LIB\_Classification.getAllClassificationTree() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Get the tree composed of all classification information
+
+## Signature
+
+```typescript
+function getAllClassificationTree(
+	libraryUuid: string,
+	libraryType: ELIB_LibraryType,
+): Promise<Array<ILIB_ClassificationTreeNode>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+libraryType
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ILIB\_ClassificationTreeNode](../interfaces/ILIB_ClassificationTreeNode.md)<!-- -->&gt;&gt;
+
+Tree structure data composed of classification information
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建一个测试分类，让树里有可见数据（复用模块库，ELIB_LibraryType.CBB = '1'）
+const name = `嘉立创示例_树查询_${Date.now()}`;
+const index = await eda.lib_Classification.createPrimary(libraryUuid, '1', name);
+
+// 3. 读取完整分类树
+const tree = await eda.lib_Classification.getAllClassificationTree(libraryUuid, '1');
+
+// 4. 清理测试分类（查询类需要清理）
+await eda.lib_Classification.deleteByUuid(libraryUuid, index.primaryClassificationUuid);
+
+// 5. 输出树结构
+console.log('total:', tree.length);
+tree.forEach((node, i) => {
+	console.log(`[${i}] name:`, node.name, 'uuid:', node.uuid, 'children:', (node.children || []).length);
+});
+```
+
+### getindexbyname
+
+# LIB\_Classification.getIndexByName() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Get the classification index of the classification with the specified name
+
+## Signature
+
+```typescript
+function getIndexByName(
+	libraryUuid: string,
+	libraryType: ELIB_LibraryType,
+	primaryClassificationName: string,
+	secondaryClassificationName?: string,
+): Promise<ILIB_ClassificationIndex | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+libraryType
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+primaryClassificationName
+
+</td><td>
+
+string
+
+</td><td>
+
+Primary classification name
+
+</td></tr>
+<tr><td>
+
+secondaryClassificationName
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Secondary classification name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| undefined&gt;
+
+Classification index
+
+## Remarks
+
+The classification index contains the UUID of the classification. For details, refer to [ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md)
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建两级测试分类（复用模块库，ELIB_LibraryType.CBB = '1'）
+const tag = Date.now();
+const primaryName = `嘉立创示例_按名索引一级_${tag}`;
+const secondaryName = `嘉立创示例_按名索引二级_${tag}`;
+const primaryIndex = await eda.lib_Classification.createPrimary(libraryUuid, '1', primaryName);
+await eda.lib_Classification.createSecondary(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid,
+	secondaryName
+);
+
+// 3. 只按一级名称查索引
+const primaryOnly = await eda.lib_Classification.getIndexByName(libraryUuid, '1', primaryName);
+
+// 4. 按一级 + 二级名称查索引（secondaryClassificationName 可选）
+const withSecondary = await eda.lib_Classification.getIndexByName(
+	libraryUuid,
+	'1',
+	primaryName,
+	secondaryName
+);
+
+// 5. 清理测试分类（查询类需要清理）
+await eda.lib_Classification.deleteByUuid(libraryUuid, primaryIndex.primaryClassificationUuid);
+
+console.log('primaryOnly.primaryClassificationUuid:', primaryOnly.primaryClassificationUuid);
+console.log('withSecondary.secondaryClassificationUuid:', withSecondary.secondaryClassificationUuid);
+```
+
+### getnamebyindex
+
+# LIB\_Classification.getNameByIndex() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Get the name of the classification at the specified index
+
+## Signature
+
+```typescript
+function getNameByIndex(
+	classificationIndex: ILIB_ClassificationIndex,
+): Promise<ILIB_ClassificationNameInfo | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+classificationIndex
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md)
+
+</td><td>
+
+Classification index
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_ClassificationNameInfo](../interfaces/ILIB_ClassificationNameInfo.md) \| undefined&gt;
+
+Name of the two-level classification
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建两级测试分类，拿到两个索引对象（复用模块库）
+const tag = Date.now();
+const primaryName = `嘉立创示例_按索引查名一级_${tag}`;
+const secondaryName = `嘉立创示例_按索引查名二级_${tag}`;
+const primaryIndex = await eda.lib_Classification.createPrimary(libraryUuid, '1', primaryName);
+const secondaryIndex = await eda.lib_Classification.createSecondary(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid,
+	secondaryName
+);
+
+// 3. 分别解析一级索引、二级索引的名称
+const primaryNames = await eda.lib_Classification.getNameByIndex(primaryIndex);
+const secondaryNames = await eda.lib_Classification.getNameByIndex(secondaryIndex);
+
+// 4. 清理测试分类（查询类需要清理）
+await eda.lib_Classification.deleteByUuid(libraryUuid, primaryIndex.primaryClassificationUuid);
+
+console.log('primaryNames:', primaryNames);
+console.log('secondaryNames:', secondaryNames);
+```
+
+### getnamebyuuid
+
+# LIB\_Classification.getNameByUuid() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Get the name of the classification with the specified UUID
+
+## Signature
+
+```typescript
+function getNameByUuid(
+	libraryUuid: string,
+	libraryType: ELIB_LibraryType,
+	primaryClassificationUuid: string,
+	secondaryClassificationUuid?: string,
+): Promise<ILIB_ClassificationNameInfo | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+libraryType
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+primaryClassificationUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Primary classification UUID
+
+</td></tr>
+<tr><td>
+
+secondaryClassificationUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Secondary classification UUID. If not specified, only the primary classification information is obtained
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_ClassificationNameInfo](../interfaces/ILIB_ClassificationNameInfo.md) \| undefined&gt;
+
+Name of the two-level classification
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建两级测试分类（复用模块库，ELIB_LibraryType.CBB = '1'）
+const tag = Date.now();
+const primaryName = `嘉立创示例_按UUID查名一级_${tag}`;
+const secondaryName = `嘉立创示例_按UUID查名二级_${tag}`;
+const primaryIndex = await eda.lib_Classification.createPrimary(libraryUuid, '1', primaryName);
+const secondaryIndex = await eda.lib_Classification.createSecondary(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid,
+	secondaryName
+);
+
+// 3. 只传一级 UUID：返回一级名称
+const primaryNames = await eda.lib_Classification.getNameByUuid(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid
+);
+
+// 4. 传一级 + 二级 UUID：两级名称都返回
+const bothNames = await eda.lib_Classification.getNameByUuid(
+	libraryUuid,
+	'1',
+	primaryIndex.primaryClassificationUuid,
+	secondaryIndex.secondaryClassificationUuid
+);
+
+// 5. 清理测试分类（查询类需要清理）
+await eda.lib_Classification.deleteByUuid(libraryUuid, primaryIndex.primaryClassificationUuid);
+
+console.log('primaryNames:', primaryNames);
+console.log('bothNames:', bothNames);
+```

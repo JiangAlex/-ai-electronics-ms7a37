@@ -1,1 +1,115 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJzY2hfZXhwb3J0X3BuZy5weSDigJQgaGlnaC1yZXNvbHV0aW9uIFBORyBvZiB0aGUgc2NoZW1hdGljIHBhZ2VzLCBmb3IgdGhlIEcyIGZ1bGwtcGFnZSByZXZpZXcuCgoyMDI2LTEyLTE2IChSZWRtaW5lICMxNTUpOiB0aGUgc25hcC5qcyBzY3JlZW5zaG90IGlzIHRvbyBzbWFsbCB0byByZWFkIGRlc2lnbmF0b3JzIGFuZCB2YWx1ZXMuCkVhc3lFREEncyBvd24gUE5HIGV4cG9ydCAoc2NoX01hbnVmYWN0dXJlRGF0YS5nZXRQbmdGaWxlLCB1cCB0byA0MDk2IHB4IHdpZGUpIGlzIHJlYWRhYmxlLgoKVXNhZ2U6CiAgcHl0aG9uMyB0b29scy9zY3JpcHRzL3NjaF9leHBvcnRfcG5nLnB5IC0tc2Vzc2lvbiA8c2lkPiAtLXByb2plY3QgZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIKICAgICAgICAgIFstLXBhZ2UgWjVdIFstLXdpZHRoIDM2MDBdIFstLXRpbGVzIDF8MnwzXQoKICAtLXBhZ2UgICBvbmx5IGtlZXAgcGFnZXMgd2hvc2UgbmFtZSBjb250YWlucyB0aGlzIHRleHQgKGUuZy4gWjUsIFo3X1RvdWNoKTsgZGVmYXVsdCBhbGwgcGFnZXMKICAtLXRpbGVzICBhbHNvIGN1dCBlYWNoIHBhZ2UgaW50byBOw5dOIG92ZXJsYXBwaW5nIHRpbGVzIChmb3IgdmlzaW9uX2FuYWx5emUsIG9uZSB0aWxlIGF0IGEgdGltZSkKCk91dHB1dDogcHJvamVjdHMvPHByb2plY3Q+LzAyX3NjaGVtYXRpYy9kcmFmdHMvaGQvPFlZWVlNTUREPi88cGFnZT4ucG5nICgrIDxwYWdlPl9yPHJvdz5jPGNvbD4ucG5nKQpQcmludHMgb25lIEpTT04gbGluZTogeyJvayI6IHRydWUsICJmaWxlcyI6IFsuLi5dfS4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgYmFzZTY0CmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQgaW8KaW1wb3J0IHJlCmltcG9ydCBzeXMKaW1wb3J0IHppcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApzeXMucGF0aC5pbnNlcnQoMCwgc3RyKEhFUkUpKQpmcm9tIHNjaF9kcmF3IGltcG9ydCBST09ULCBTSURfUkUsIGZhaWwsIGludm9rZSwgb3V0LCBwcmVmbGlnaHQgICMgbm9xYTogRTQwMgoKTkFNRV9SRSA9IHJlLmNvbXBpbGUociJTQ0hfW15fXStfXGQrLSguKylfXGR7NH0tXGR7Mn0tXGR7Mn1cLnBuZyQiKQpQUk9KX1JFID0gcmUuY29tcGlsZShyIl5bYS16MC05XVthLXowLTlfLV17MCw2M30kIikKUEFHRV9SRSA9IHJlLmNvbXBpbGUociJeW0EtWmEtejAtOV8tXXsxLDQwfSQiKQpPVkVSTEFQID0gNjAKTUlOX0JZVEVTID0gMjAwMCAgICAgICAgICAjIGFuIGVtcHR5IHBhZ2UgZXhwb3J0cyBhcyBhIHRpbnkgYmxhbmsgUE5HCgoKZGVmIHBhZ2VfbmFtZShtZW1iZXI6IHN0cikgLT4gc3RyOgogICAgYmFzZSA9IG1lbWJlci5yc3BsaXQoIi8iLCAxKVstMV0KICAgIG0gPSBOQU1FX1JFLnNlYXJjaChiYXNlKQogICAgbmFtZSA9IG0uZ3JvdXAoMSkgaWYgbSBlbHNlIGJhc2VbOi00XQogICAgcmV0dXJuIHJlLnN1YihyIlteQS1aYS16MC05Xy4tXSIsICJfIiwgbmFtZSkKCgpkZWYgdGlsZXMocG5nOiBQYXRoLCBuOiBpbnQpIC0+IGxpc3RbUGF0aF06CiAgICBmcm9tIFBJTCBpbXBvcnQgSW1hZ2UKICAgIGltID0gSW1hZ2Uub3BlbihwbmcpCiAgICB3LCBoID0gaW0uc2l6ZQogICAgdHcsIHRoID0gdyAvLyBuLCBoIC8vIG4KICAgIHJlcyA9IFtdCiAgICBmb3IgciBpbiByYW5nZShuKToKICAgICAgICBmb3IgYyBpbiByYW5nZShuKToKICAgICAgICAgICAgYm94ID0gKG1heCgwLCBjICogdHcgLSBPVkVSTEFQKSwgbWF4KDAsIHIgKiB0aCAtIE9WRVJMQVApLAogICAgICAgICAgICAgICAgICAgbWluKHcsIChjICsgMSkgKiB0dyArIE9WRVJMQVApLCBtaW4oaCwgKHIgKyAxKSAqIHRoICsgT1ZFUkxBUCkpCiAgICAgICAgICAgIHAgPSBwbmcud2l0aF9uYW1lKGYie3BuZy5zdGVtfV9ye3IgKyAxfWN7YyArIDF9LnBuZyIpCiAgICAgICAgICAgIGltLmNyb3AoYm94KS5zYXZlKHApCiAgICAgICAgICAgIHJlcy5hcHBlbmQocCkKICAgIHJldHVybiByZXMKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tc2Vzc2lvbiIsIHJlcXVpcmVkPVRydWUpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tcHJvamVjdCIsIHJlcXVpcmVkPVRydWUpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tcGFnZSIsIGhlbHA9ImtlZXAgb25seSBwYWdlcyB3aG9zZSBuYW1lIGNvbnRhaW5zIHRoaXMiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXdpZHRoIiwgdHlwZT1pbnQsIGRlZmF1bHQ9MzYwMCkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS10aWxlcyIsIHR5cGU9aW50LCBkZWZhdWx0PTEsIGNob2ljZXM9KDEsIDIsIDMpKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IFNJRF9SRS5tYXRjaChhLnNlc3Npb24pOgogICAgICAgIGZhaWwoIi0tc2Vzc2lvbiDopoHmmK8gRWFzeUVEQSBvcGVuIOWbnuWCs+eahCBzZXNzaW9uSWQiKQogICAgaWYgbm90IFBST0pfUkUubWF0Y2goYS5wcm9qZWN0KSBvciBub3QgKFJPT1QgLyAicHJvamVjdHMiIC8gYS5wcm9qZWN0KS5pc19kaXIoKToKICAgICAgICBmYWlsKGYi5om+5LiN5Yiw5bCI5qGIIHByb2plY3RzL3thLnByb2plY3R9IikKICAgIGlmIGEucGFnZSBhbmQgbm90IFBBR0VfUkUubWF0Y2goYS5wYWdlKToKICAgICAgICBmYWlsKCItLXBhZ2Ug5Y+q6IO95piv6aCB5ZCN55qE5LiA6YOo5YiG77yM5L6L5aaCIFo1IOaIliBaN19Ub3VjaCIpCiAgICBpZiBub3QgODAwIDw9IGEud2lkdGggPD0gNDA5NjoKICAgICAgICBmYWlsKCItLXdpZHRoIOimgeWcqCA4MDDigJM0MDk2IOS5i+mWkyIpCiAgICBwcmVmbGlnaHQoYS5zZXNzaW9uKQogICAgdiA9IGludm9rZShhLnNlc3Npb24sICJleHBvcnRfcG5nLmpzIiwgeyJ3aWR0aCI6IGEud2lkdGh9KQogICAgdHJ5OgogICAgICAgIGRhdGEgPSBiYXNlNjQuYjY0ZGVjb2RlKHZbImI2NCJdKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICBmYWlsKGYiUE5HIOizh+aWmeino+eivOWkseaVl++8mntlfSIpCiAgICBkZXN0ID0gUk9PVCAvICJwcm9qZWN0cyIgLyBhLnByb2plY3QgLyAiMDJfc2NoZW1hdGljIiAvICJkcmFmdHMiIC8gImhkIiAvIGR0LmRhdGUudG9kYXkoKS5zdHJmdGltZSgiJVklbSVkIikKICAgIGRlc3QubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgcGFnZXMgPSBbXQogICAgaWYgZGF0YVs6Ml0gPT0gYiJQSyI6CiAgICAgICAgd2l0aCB6aXBmaWxlLlppcEZpbGUoaW8uQnl0ZXNJTyhkYXRhKSkgYXMgejoKICAgICAgICAgICAgZm9yIG0gaW4gei5uYW1lbGlzdCgpOgogICAgICAgICAgICAgICAgaWYgbS5sb3dlcigpLmVuZHN3aXRoKCIucG5nIik6CiAgICAgICAgICAgICAgICAgICAgcGFnZXMuYXBwZW5kKChwYWdlX25hbWUobSksIHoucmVhZChtKSkpCiAgICBlbGlmIGRhdGFbOjhdID09IGIiXHg4OVBOR1xyXG5ceDFhXG4iOgogICAgICAgIHBhZ2VzLmFwcGVuZCgocGFnZV9uYW1lKHYuZ2V0KCJuYW1lIikgb3IgInNjaGVtYXRpYy5wbmciKSwgZGF0YSkpCiAgICBlbHNlOgogICAgICAgIGZhaWwoIkVhc3lFREEg5Zue5YKz55qE5LiN5pivIHppcCDmiJYgUE5HIiwgdHlwZT12LmdldCgidHlwZSIpLCBzaXplPXYuZ2V0KCJzaXplIikpCiAgICBmaWxlcywgc2tpcHBlZCA9IFtdLCBbXQogICAgZm9yIG5hbWUsIGJsb2IgaW4gcGFnZXM6CiAgICAgICAgaWYgYS5wYWdlIGFuZCBhLnBhZ2UubG93ZXIoKSBub3QgaW4gbmFtZS5sb3dlcigpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGxlbihibG9iKSA8IE1JTl9CWVRFUzoKICAgICAgICAgICAgc2tpcHBlZC5hcHBlbmQobmFtZSkKICAgICAgICAgICAgY29udGludWUKICAgICAgICBwID0gZGVzdCAvIGYie25hbWV9LnBuZyIKICAgICAgICBwLndyaXRlX2J5dGVzKGJsb2IpCiAgICAgICAgZmlsZXMuYXBwZW5kKHN0cihwLnJlbGF0aXZlX3RvKFJPT1QpKSkKICAgICAgICBpZiBhLnRpbGVzID4gMToKICAgICAgICAgICAgZmlsZXMgKz0gW3N0cih0LnJlbGF0aXZlX3RvKFJPT1QpKSBmb3IgdCBpbiB0aWxlcyhwLCBhLnRpbGVzKV0KICAgIGlmIG5vdCBmaWxlczoKICAgICAgICBmYWlsKCLmspLmnInljK/lh7rku7vkvZXpoIHpnaIiLCBwYWdlcz1bbiBmb3IgbiwgXyBpbiBwYWdlc10sIHNraXBwZWRfZW1wdHk9c2tpcHBlZCkKICAgIG91dCh7Im9rIjogVHJ1ZSwgIndpZHRoIjogYS53aWR0aCwgImZpbGVzIjogZmlsZXMsICJza2lwcGVkX2VtcHR5Ijogc2tpcHBlZCwKICAgICAgICAgIm5vdGUiOiAi55SoIHZpc2lvbl9hbmFseXplIOmAkOW8teaguOWwjeS9jeiZn++8j+aWmeiZn++8j+mYu+WAvO+8my0tdGlsZXMgMiDmiJYgMyDlj6/lho3mlL7lpKcifSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""sch_export_png.py — high-resolution PNG of the schematic pages, for the G2 full-page review.
+
+2026-12-16 (Redmine #155): the snap.js screenshot is too small to read designators and values.
+EasyEDA's own PNG export (sch_ManufactureData.getPngFile, up to 4096 px wide) is readable.
+
+Usage:
+  python3 tools/scripts/sch_export_png.py --session <sid> --project esp32s3-barcode-scanner
+          [--page Z5] [--width 3600] [--tiles 1|2|3]
+
+  --page   only keep pages whose name contains this text (e.g. Z5, Z7_Touch); default all pages
+  --tiles  also cut each page into N×N overlapping tiles (for vision_analyze, one tile at a time)
+
+Output: projects/<project>/02_schematic/drafts/hd/<YYYYMMDD>/<page>.png (+ <page>_r<row>c<col>.png)
+Prints one JSON line: {"ok": true, "files": [...]}.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import datetime as dt
+import io
+import re
+import sys
+import zipfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from sch_draw import ROOT, SID_RE, fail, invoke, out, preflight  # noqa: E402
+
+NAME_RE = re.compile(r"SCH_[^_]+_\d+-(.+)_\d{4}-\d{2}-\d{2}\.png$")
+PROJ_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
+PAGE_RE = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
+OVERLAP = 60
+MIN_BYTES = 2000          # an empty page exports as a tiny blank PNG
+
+
+def page_name(member: str) -> str:
+    base = member.rsplit("/", 1)[-1]
+    m = NAME_RE.search(base)
+    name = m.group(1) if m else base[:-4]
+    return re.sub(r"[^A-Za-z0-9_.-]", "_", name)
+
+
+def tiles(png: Path, n: int) -> list[Path]:
+    from PIL import Image
+    im = Image.open(png)
+    w, h = im.size
+    tw, th = w // n, h // n
+    res = []
+    for r in range(n):
+        for c in range(n):
+            box = (max(0, c * tw - OVERLAP), max(0, r * th - OVERLAP),
+                   min(w, (c + 1) * tw + OVERLAP), min(h, (r + 1) * th + OVERLAP))
+            p = png.with_name(f"{png.stem}_r{r + 1}c{c + 1}.png")
+            im.crop(box).save(p)
+            res.append(p)
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--session", required=True)
+    ap.add_argument("--project", required=True)
+    ap.add_argument("--page", help="keep only pages whose name contains this")
+    ap.add_argument("--width", type=int, default=3600)
+    ap.add_argument("--tiles", type=int, default=1, choices=(1, 2, 3))
+    a = ap.parse_args()
+    if not SID_RE.match(a.session):
+        fail("--session 要是 EasyEDA open 回傳的 sessionId")
+    if not PROJ_RE.match(a.project) or not (ROOT / "projects" / a.project).is_dir():
+        fail(f"找不到專案 projects/{a.project}")
+    if a.page and not PAGE_RE.match(a.page):
+        fail("--page 只能是頁名的一部分，例如 Z5 或 Z7_Touch")
+    if not 800 <= a.width <= 4096:
+        fail("--width 要在 800–4096 之間")
+    preflight(a.session)
+    v = invoke(a.session, "export_png.js", {"width": a.width})
+    try:
+        data = base64.b64decode(v["b64"])
+    except Exception as e:  # noqa: BLE001
+        fail(f"PNG 資料解碼失敗：{e}")
+    dest = ROOT / "projects" / a.project / "02_schematic" / "drafts" / "hd" / dt.date.today().strftime("%Y%m%d")
+    dest.mkdir(parents=True, exist_ok=True)
+    pages = []
+    if data[:2] == b"PK":
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            for m in z.namelist():
+                if m.lower().endswith(".png"):
+                    pages.append((page_name(m), z.read(m)))
+    elif data[:8] == b"\x89PNG\r\n\x1a\n":
+        pages.append((page_name(v.get("name") or "schematic.png"), data))
+    else:
+        fail("EasyEDA 回傳的不是 zip 或 PNG", type=v.get("type"), size=v.get("size"))
+    files, skipped = [], []
+    for name, blob in pages:
+        if a.page and a.page.lower() not in name.lower():
+            continue
+        if len(blob) < MIN_BYTES:
+            skipped.append(name)
+            continue
+        p = dest / f"{name}.png"
+        p.write_bytes(blob)
+        files.append(str(p.relative_to(ROOT)))
+        if a.tiles > 1:
+            files += [str(t.relative_to(ROOT)) for t in tiles(p, a.tiles)]
+    if not files:
+        fail("沒有匯出任何頁面", pages=[n for n, _ in pages], skipped_empty=skipped)
+    out({"ok": True, "width": a.width, "files": files, "skipped_empty": skipped,
+         "note": "用 vision_analyze 逐張核對位號／料號／阻值；--tiles 2 或 3 可再放大"})
+
+
+if __name__ == "__main__":
+    main()

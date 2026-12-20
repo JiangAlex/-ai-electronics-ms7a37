@@ -1,1 +1,71 @@
-IyBJTElCXF9SZWdpc3RlckV4dGVuZExpYnJhcnlQcm9wcyBpbnRlcmZhY2UKCuazqOWGjOWklumDqOW6k+eahOmZhOWKoOmFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeVByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltzYXZlQXM/XSguL0lMSUJfUmVnaXN0ZXJFeHRlbmRMaWJyYXJ5UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgZGV2aWNlPzogYm9vbGVhbjsgc3ltYm9sPzogYm9vbGVhbjsgZm9vdHByaW50PzogYm9vbGVhbjsgY2JiPzogYm9vbGVhbjsgbW9kZWwzZD86IGJvb2xlYW47IFx9Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlkITotYTmupDnsbvlnovmmK/lkKblhYHorrjlj6blrZjkuLoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgc2F2ZWFzCgojIElMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeVByb3BzLnNhdmVBcyBwcm9wZXJ0eQoK5ZCE6LWE5rqQ57G75Z6L5piv5ZCm5YWB6K645Y+m5a2Y5Li6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2F2ZUFzPzogewoJCWRldmljZT86IGJvb2xlYW47CgkJc3ltYm9sPzogYm9vbGVhbjsKCQlmb290cHJpbnQ/OiBib29sZWFuOwoJCWNiYj86IGJvb2xlYW47CgkJbW9kZWwzZD86IGJvb2xlYW47Cgl9OwpgYGAKCiMjIFJlbWFya3MKCue8uuecgeinhuS4uuWFgeiuuO+8jOaYvuW8j+S8oCBgZmFsc2VgIOeahOmhueWwhuemgeatouivpeexu+Wei+i1hOa6kOiiq+WPpuWtmOS4uu+8iOacrOWcsC/kupHnq6/lnYfnlJ/mlYjvvIkK
+# ILIB\_RegisterExtendLibraryProps interface
+
+注册外部库的附加配置
+
+## Signature
+
+```typescript
+interface ILIB_RegisterExtendLibraryProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[saveAs?](./ILIB_RegisterExtendLibraryProps.md)
+
+</td><td>
+
+</td><td>
+
+\{ device?: boolean; symbol?: boolean; footprint?: boolean; cbb?: boolean; model3d?: boolean; \}
+
+</td><td>
+
+_(Optional)_ 各资源类型是否允许另存为
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### saveas
+
+# ILIB\_RegisterExtendLibraryProps.saveAs property
+
+各资源类型是否允许另存为
+
+## Signature
+
+```typescript
+saveAs?: {
+		device?: boolean;
+		symbol?: boolean;
+		footprint?: boolean;
+		cbb?: boolean;
+		model3d?: boolean;
+	};
+```
+
+## Remarks
+
+缺省视为允许，显式传 `false` 的项将禁止该类型资源被另存为（本地/云端均生效）

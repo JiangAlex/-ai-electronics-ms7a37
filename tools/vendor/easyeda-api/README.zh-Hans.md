@@ -1,1 +1,147 @@
-W0VuZ2xpc2hdKC4vUkVBRE1FLm1kKSB8IFvnroDkvZPkuK3mloddKCMpCgojIEVhc3lFREEgQVBJIFNraWxsCgrkvpsgQUkg57yW56iL5bel5YW377yIQ2xhdWRlIENvZGXjgIFPcGVuQ29kZeOAgVF3ZW5Db2RlIOetieaJgOacieaUr+aMgSBbQWdlbnQgU2tpbGxzXShodHRwczovL2FnZW50c2tpbGxzLmlvLykg5qCH5YeG55qE5bel5YW377yJ5L2/55So55qEIEVhc3lFREEgUHJvIEFQSSDmioDog73ljIXvvIhTa2lsbO+8ieOAggoK6L+Z5LiqIFNLSUxMIOS4jeS7heaUr+aMgSBBSSDlnKjnur/osIPor5XlmInnq4vliJtFREHvvIzkuZ/mlK/mjIHovoXliqnlvIDlj5HlmInnq4vliJtFREHmianlsZXjgIIK5Zyo5byA5Y+R5ZiJ56uL5YibRURB5omp5bGV5pe277yMQUkg5Y+v5Lul5L2/55So5pysIFNLSUxMIOaPkOS+m+eahOaJqeWxleW8gOWPkeebuOWFs+aWh+aho+OAgUFQSSDlj4LogIPjgIHnsbvlnovkv6Hmga/jgIHosIPnlKjnpLrkvovku6Xlj4rmoaXmjqXosIPor5Xog73lipvvvIzluK7liqnlrozmiJDmjqXlj6Pmn6Xor6LjgIHku6PnoIHnvJblhpnkuI7ogZTosIPpqozor4HjgIIK5aaC5p6c55So5oi35YeG5aSH6Ieq6KGM5YiG5p6Q5oiW5L+u5pS55ZiJ56uL5YibRURB5paH5qGj5rqQ56CB77yM6ICM5LiN5piv6YCa6L+HIEFQSSDmk43kvZzvvIzmlofmoaPmupDnoIHmoLzlvI/or7TmmI7lt7Lmi4bliIbliLDni6znq4vku5PlupPvvJpodHRwczovL2dpdGh1Yi5jb20vZWFzeWVkYS9lYXN5ZWRhLWZvcm1hdC1za2lsbO+8iOacrOWMheS7heWcqCBgZm9ybWF0L1JFQURNRS5tZGAg5o+Q5L6b5oyH5byV77yJ44CCCgotIPCfk5ogKirnu5PmnoTljJYgQVBJIOaWh+ahoyoqIOKAlCDoh6rliqjku47lj4LogIPmlofmoaPnlJ/miJDliIblsYLntKLlvJXvvIzkvr/kuo4gQUkg5b+r6YCf5p+l6ZiFCi0g8J+MkCAqKuWcqOe6vyBBUEkg5paH5qGj56uZKiog4oCUIOWPr+ebtOaOpeWcqOa1j+iniOWZqOmHjOafpemYheWujOaVtCBBUEkg5Y+C6ICD77yaaHR0cHM6Ly9lYXN5ZWRhLmdpdGh1Yi5pby9lYXN5ZWRhLWFwaS1za2lsbC8KLSDwn6e+ICoq5paH5qGj5rqQ56CB5qC85byP5oyH5byVKiog4oCUIOaMh+WQkeeLrOeri+eahOagvOW8j+inhOiMg+S7k+W6k++8jOagvOW8j+aWh+aho+ato+aWh+S4jeWGjemaj+WMhemZhOW4pgotIPCflIwgKipXZWJTb2NrZXQgQnJpZGdlKiog4oCUIE5vZGUuanMg5pyN5Yqh56uv77yM5qGl5o6lIEFJIOWSjCBFYXN5RURBIOWuouaIt+errwotIPCfpJYgKipTS0lMTC5tZCoqIOKAlCDlrozmlbTnmoTmioDog73mjIflr7zmlofku7YKCiMjIOWuieijhe+8iOaOqOiNkO+8iQoK5q+P5Liq54mI5pys6YO95Lya5ZyoIEdpdEh1YiBSZWxlYXNlcyDlj5HluIPlj6/nm7TmjqXkvb/nlKjnmoTlronoo4XljIUg4oCU4oCUICoq5o6o6I2Q55u05o6l5LiL6L2977yM5LiN55SoIGNsb25lIOacrOS7k+W6kyoq44CC5Y6L57yp5YyF6YeM5bey57uP5YyF5ZCr5p6E5bu65aW955qEIEFQSSDmlofmoaPlkozmoaXmjqXmnI3liqHvvIzkuI3pnIDopoHlho3mnoTlu7rjgIIKCjEuIOS4i+i9veacgOaWsOWuieijheWMhe+8iOivpemTvuaOpeWni+e7iOaMh+WQkeacgOaWsOeJiOacrO+8ie+8mgogICBodHRwczovL2dpdGh1Yi5jb20vZWFzeWVkYS9lYXN5ZWRhLWFwaS1za2lsbC9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQvZWFzeWVkYS1hcGktc2tpbGwuemlwCjIuIOino+WOi+WQjuaKiiBgZWFzeWVkYS1hcGkvYCDmlbTkuKrnm67lvZXmlL7ov5sgQUkg57yW56iL5bel5YW355qEIHNraWxscyDnm67lvZUg4oCU4oCUIENsYXVkZSBDb2RlIOaYryBgfi8uY2xhdWRlL3NraWxscy9lYXN5ZWRhLWFwaS9g44CCCjMuIOWuieijhei/kOihjOaXtuS+nei1lu+8iOWOi+e8qeWMheS4jeW4piBgbm9kZV9tb2R1bGVzYO+8ie+8mgoKICAgYGBgYmFzaAogICBjZCA85L2g55qEIHNraWxscyDnm67lvZU+L2Vhc3llZGEtYXBpCiAgIG5wbSBpbnN0YWxsCiAgIGBgYAoKNC4g5oyJ5LiL6Z2i56ysIDQg5q2l5Zyo5ZiJ56uL5YibRURB5Lit5a6J6KOFIGBydW4tYXBpLWdhdGV3YXkuZWV4dGAg5omp5bGV44CCCgrkuYvlkI4gQUkg5bel5YW35Lya6Ieq5bex5oyJIGBTS0lMTC5tZGAg6LWw77ya6ZyA6KaB5pe25a6J6KOF5L6d6LWW44CB5ZCO5Y+w5ZCv5Yqo5qGl5o6l5pyN5Yqh44CC5oOz5omL5Yqo5ZCv5Yqo55qE6K+d77yM5ZyoIGBlYXN5ZWRhLWFwaS9gIOmHjOaJp+ihjCBgbnBtIHJ1biBzZXJ2ZXJg44CCSFRUUCDmjqXlj6Pop4HkuIvpnaLnrKwgNSDmraXjgIIKCiMjIOW/q+mAn+W8gOWni++8iOS7jua6kOeggeaehOW7uu+8iQoK5Y+q5pyJ6KaB5pS55YqoIHNraWxsIOacrOi6q+aJjemcgOimge+8m+W3sue7j+ijheS6huS4iumdoueahOWuieijheWMheWwsei3s+i/h+acrOiKguOAggoKIyMjIDEuIOWuieijheS+nei1lgoKYGBgYmFzaApucG0gaW5zdGFsbApgYGAKCiMjIyAyLiDmnoTlu7ogQVBJIOaWh+ahowoKYGBgYmFzaApucG0gcnVuIGJ1aWxkOmRvY3MKYGBgCgrov5nkvJrku44gYHJlZmVyZW5jZS9gIOebruW9leivu+WPluWOn+WniyBBUEkg5paH5qGj77yM55Sf5oiQ57uT5p6E5YyW5paH5qGj5YiwIGBkb2NzL2Ag55uu5b2V44CCCgojIyMgMy4g5ZCv5YqoIFdlYlNvY2tldCBCcmlkZ2Ug5pyN5Yqh5ZmoCgpgYGBiYXNoCm5wbSBydW4gc2VydmVyCmBgYAoK5pyN5Yqh5Zmo6Ieq5Yqo5Zyo56uv5Y+j6IyD5Zu0IGA0OTYyMC00OTYyOWAg5Lit6YCJ5oup5Y+v55So56uv5Y+j5ZCv5Yqo77yM562J5b6FIEVhc3lFREEg5a6i5oi356uv6L+e5o6l44CCCgojIyMgNC4gRWFzeUVEQSDnq6/ov57mjqUKCuWcqOWYieeri+WIm0VEQeS4reWuieijhSBgcnVuLWFwaS1nYXRld2F5LmVleHRgIOaJqeWxle+8jOS4i+i9veWcsOWdgO+8mgoKLSBodHRwczovL2psYy1leHQuY29tL2l0ZW0vb3Nod2h1Yi9ydW4tYXBpLWdhdGV3YXkKCuaJqeWxleWKoOi9veWQjuS8muiHquWKqOi/nuaOpeWIsCBCcmlkZ2Ug5pyN5Yqh5Zmo77yI6Ieq5Yqo5omr5o+P56uv5Y+j6IyD5Zu077yM6aqM6K+B5o+h5omL5ZCO6L+e5o6l77yJ44CCCgojIyMgNS4g5L2/55SoIEFJIOe8lueoi+W3peWFtwoKQUkg57yW56iL5bel5YW377yIQ2xhdWRlIENvZGXjgIFPcGVuQ29kZeOAgVF3ZW5Db2RlIOetie+8ieS8muiHquWKqOivu+WPliBgU0tJTEwubWRgIOiOt+WPluaKgOiDveaMh+WvvO+8jOmAmui/hyBIVFRQIEFQSSDlkJEgRURBIOWPkemAgeS7o+egge+8mgoKYGBgYmFzaAojIOajgOafpSBFREEg6L+e5o6l54q25oCB77yI56uv5Y+j6Ieq5Yqo5Y+R546w77yM5q2k5aSE5YGH6K6+5pyN5Yqh5ZyoIDQ5NjIw77yJCmN1cmwgaHR0cDovL2xvY2FsaG9zdDo0OTYyMC9oZWFsdGgKCiMg5omn6KGMIEVEQSDku6PnoIEKY3VybCAtWCBQT1NUIGh0dHA6Ly9sb2NhbGhvc3Q6NDk2MjAvZXhlY3V0ZSBcCiAgLUggIkNvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbiIgXAogIC1kICd7ImNvZGUiOiAicmV0dXJuIGF3YWl0IGVkYS5kbXRfUHJvamVjdC5nZXRDdXJyZW50UHJvamVjdEluZm8oKTsifScKYGBgCgojIyDkuIDplK7miZPljIUKCmBgYGJhc2gKbnBtIHJ1biBwYWNrCmBgYAoK6L+Z5Lya5omn6KGM5Lul5LiL5q2l6aqk77yaCjEuIOaehOW7uiBBUEkg5paH5qGj77yIYGRvY3MvYO+8iQoyLiDlsIYgU0tJTEwubWTjgIHmlofmoaPjgIHmnI3liqHlmajmiZPljIXliLAgYGRpc3QvZWFzeWVkYS1hcGkvYAozLiDnlJ/miJAgYGRpc3QvZWFzeWVkYS1hcGktc2tpbGwuemlwYCDnlKjkuo7kuIrkvKAKCuWmguaenOaWh+aho+W3suaehOW7uuWlve+8jOWPr+i3s+i/h+aehOW7uuatpemqpO+8mgoKYGBgYmFzaApucG0gcnVuIHBhY2s6ZmFzdApgYGAKCiMjIyDlj5HluIPliLAgQ2xhd0h1YgoKYGBgYmFzaApucHggY2xhd2h1YkBsYXRlc3QgcHVibGlzaCBkaXN0L2Vhc3llZGEtYXBpLwpgYGAKCuaIluS4iuS8oCB6aXAg5paH5Lu25YiwIGh0dHBzOi8vY2xhd2h1Yi5haS91cGxvYWQKCiMjIOaetuaehAoKYGBgCuKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkCAgIEhUVFAvV1MgICAgIOKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkCAgIFdlYlNvY2tldCAgIOKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkArilIIgICBBSSBBZ2VudCAgIOKUgiDil4TilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilrog4pSCIEJyaWRnZSBTZXJ2ZXIgIOKUgiDil4TilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilrog4pSCICBFYXN5RURBIOKUggrilIIgKFNraWxsIFRvb2wpIOKUgiAgUG9ydCBSYW5nZSAgIOKUgiAgIChOb2RlLmpzKSAgICDilIIgIFBvcnQgUmFuZ2UgICDilIIgKENsaWVudCkg4pSCCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmCAgNDk2MjAtNDk2MjkgIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmCAgNDk2MjAtNDk2MjkgIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmApgYGAKCiMjIOmAmuS/oeWNj+iurgoKfCDmtojmga/nsbvlnosgfCDmlrnlkJEgfCDor7TmmI4gfAp8LS0tLS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBleGVjdXRlYCB8IEFJIOKGkiBFREEgfCDmiafooYwgSlMg5Luj56CBIHwKfCBgcmVzdWx0YCB8IEVEQSDihpIgQUkgfCDov5Tlm57miafooYznu5PmnpwgfAp8IGBlcnJvcmAgfCBFREEg4oaSIEFJIHwg6L+U5Zue5omn6KGM6ZSZ6K+vIHwKfCBgaGFuZHNoYWtlYCB8IFNlcnZlciDihpIgQ2xpZW50IHwg6L+e5o6l6aqM6K+B77yI5ZCrIGBzZXJ2aWNlOiAiZWFzeWVkYS1icmlkZ2UiYO+8iSB8CnwgYHBpbmcvcG9uZ2AgfCDlj4zlkJEgfCDlv4Pot7Pmo4DmtYsgfAoKIyMg55uu5b2V57uT5p6ECgpgYGAKZWFzeWVkYS1hcGktc2tpbGwvCiAgU0tJTEwubWQgICAgICAgICAgICAgICMgQWdlbnRTa2lsbHMg5qCH5YeG5oqA6IO95a6a5LmJCiAgQUdFTlRTLm1kICAgICAgICAgICAgICAjIEFnZW50IOaPkOekuuaMh+WNlwogIHBhY2thZ2UuanNvbiAgICAgICAgICAjIOmhueebrumFjee9rgogIHJlZmVyZW5jZS8gICAgICAgICAgICAjIOWOn+WniyBBUEkg5Y+C6ICD5paH5qGj77yM6Iux5paH77yIZ2l0aWdub3Jl77yJCiAgZG9jcy8gICAgICAgICAgICAgICAgICMg5p6E5bu65ZCO55qE57uT5p6E5YyW5paH5qGj77yM6Iux5paH77yIZ2l0aWdub3Jl77yJCiAgZm9ybWF0LyAgICAgICAgICAgICAgICMg5aSW6YOo5qC85byP6KeE6IyD5LuT5bqT55qE5oyH5byV77yI5LuFIFJFQURNRS5tZO+8iQogIGd1aWRlLyAgICAgICAgICAgICAgICAjIEFQSSDlvIDlj5HmjIfljZfvvIjkurrlt6XmkrDlhpnvvIkKICB1c2VyLWd1aWRlLyAgICAgICAgICAgIyDnlKjmiLfmjIfljZfvvIjkurrlt6XmkrDlhpnvvIkKICBzZXJ2ZXIvaW5kZXgubWpzICAgICAgIyBXZWJTb2NrZXQgQnJpZGdlIOacjeWKoeWZqAogIHNjcmlwdHMvCiAgICBidWlsZC1kb2NzLm1qcyAgICAgICMg5paH5qGj5p6E5bu66ISa5pysCiAgICBwYWNrLm1qcyAgICAgICAgICAgICMg5omT5YyF6ISa5pysCiAgICBnaXRodWItcmVsZWFzZS5tanMgICMgR2l0SHViIFJlbGVhc2Ug6ISa5pysCiAgZGlzdC8gICAgICAgICAgICAgICAgICMg5omT5YyF6L6T5Ye677yIZ2l0aWdub3Jl77yJCiAgICBlYXN5ZWRhLWFwaS8gICAgICAgICMg5Y+v5Y+R5biD55qEIHNraWxsIOebruW9lQogICAgZWFzeWVkYS1hcGktc2tpbGwuemlwICAjIHppcCDljIXvvIhHaXRIdWIgUmVsZWFzZSDotYTkuqfvvIkKYGBgCg==
+[English](./README.md) | [简体中文](#)
+
+# EasyEDA API Skill
+
+供 AI 编程工具（Claude Code、OpenCode、QwenCode 等所有支持 [Agent Skills](https://agentskills.io/) 标准的工具）使用的 EasyEDA Pro API 技能包（Skill）。
+
+这个 SKILL 不仅支持 AI 在线调试嘉立创EDA，也支持辅助开发嘉立创EDA扩展。
+在开发嘉立创EDA扩展时，AI 可以使用本 SKILL 提供的扩展开发相关文档、API 参考、类型信息、调用示例以及桥接调试能力，帮助完成接口查询、代码编写与联调验证。
+如果用户准备自行分析或修改嘉立创EDA文档源码，而不是通过 API 操作，文档源码格式说明已拆分到独立仓库：https://github.com/easyeda/easyeda-format-skill（本包仅在 `format/README.md` 提供指引）。
+
+- 📚 **结构化 API 文档** — 自动从参考文档生成分层索引，便于 AI 快速查阅
+- 🌐 **在线 API 文档站** — 可直接在浏览器里查阅完整 API 参考：https://easyeda.github.io/easyeda-api-skill/
+- 🧾 **文档源码格式指引** — 指向独立的格式规范仓库，格式文档正文不再随包附带
+- 🔌 **WebSocket Bridge** — Node.js 服务端，桥接 AI 和 EasyEDA 客户端
+- 🤖 **SKILL.md** — 完整的技能指导文件
+
+## 安装（推荐）
+
+每个版本都会在 GitHub Releases 发布可直接使用的安装包 —— **推荐直接下载，不用 clone 本仓库**。压缩包里已经包含构建好的 API 文档和桥接服务，不需要再构建。
+
+1. 下载最新安装包（该链接始终指向最新版本）：
+   https://github.com/easyeda/easyeda-api-skill/releases/latest/download/easyeda-api-skill.zip
+2. 解压后把 `easyeda-api/` 整个目录放进 AI 编程工具的 skills 目录 —— Claude Code 是 `~/.claude/skills/easyeda-api/`。
+3. 安装运行时依赖（压缩包不带 `node_modules`）：
+
+   ```bash
+   cd <你的 skills 目录>/easyeda-api
+   npm install
+   ```
+
+4. 按下面第 4 步在嘉立创EDA中安装 `run-api-gateway.eext` 扩展。
+
+之后 AI 工具会自己按 `SKILL.md` 走：需要时安装依赖、后台启动桥接服务。想手动启动的话，在 `easyeda-api/` 里执行 `npm run server`。HTTP 接口见下面第 5 步。
+
+## 快速开始（从源码构建）
+
+只有要改动 skill 本身才需要；已经装了上面的安装包就跳过本节。
+
+### 1. 安装依赖
+
+```bash
+npm install
+```
+
+### 2. 构建 API 文档
+
+```bash
+npm run build:docs
+```
+
+这会从 `reference/` 目录读取原始 API 文档，生成结构化文档到 `docs/` 目录。
+
+### 3. 启动 WebSocket Bridge 服务器
+
+```bash
+npm run server
+```
+
+服务器自动在端口范围 `49620-49629` 中选择可用端口启动，等待 EasyEDA 客户端连接。
+
+### 4. EasyEDA 端连接
+
+在嘉立创EDA中安装 `run-api-gateway.eext` 扩展，下载地址：
+
+- https://jlc-ext.com/item/oshwhub/run-api-gateway
+
+扩展加载后会自动连接到 Bridge 服务器（自动扫描端口范围，验证握手后连接）。
+
+### 5. 使用 AI 编程工具
+
+AI 编程工具（Claude Code、OpenCode、QwenCode 等）会自动读取 `SKILL.md` 获取技能指导，通过 HTTP API 向 EDA 发送代码：
+
+```bash
+# 检查 EDA 连接状态（端口自动发现，此处假设服务在 49620）
+curl http://localhost:49620/health
+
+# 执行 EDA 代码
+curl -X POST http://localhost:49620/execute \
+  -H "Content-Type: application/json" \
+  -d '{"code": "return await eda.dmt_Project.getCurrentProjectInfo();"}'
+```
+
+## 一键打包
+
+```bash
+npm run pack
+```
+
+这会执行以下步骤：
+1. 构建 API 文档（`docs/`）
+2. 将 SKILL.md、文档、服务器打包到 `dist/easyeda-api/`
+3. 生成 `dist/easyeda-api-skill.zip` 用于上传
+
+如果文档已构建好，可跳过构建步骤：
+
+```bash
+npm run pack:fast
+```
+
+### 发布到 ClawHub
+
+```bash
+npx clawhub@latest publish dist/easyeda-api/
+```
+
+或上传 zip 文件到 https://clawhub.ai/upload
+
+## 架构
+
+```
+┌──────────────┐   HTTP/WS     ┌────────────────┐   WebSocket   ┌──────────┐
+│   AI Agent   │ ◄───────────► │ Bridge Server  │ ◄───────────► │  EasyEDA │
+│ (Skill Tool) │  Port Range   │   (Node.js)    │  Port Range   │ (Client) │
+└──────────────┘  49620-49629  └────────────────┘  49620-49629  └──────────┘
+```
+
+## 通信协议
+
+| 消息类型 | 方向 | 说明 |
+|----------|------|------|
+| `execute` | AI → EDA | 执行 JS 代码 |
+| `result` | EDA → AI | 返回执行结果 |
+| `error` | EDA → AI | 返回执行错误 |
+| `handshake` | Server → Client | 连接验证（含 `service: "easyeda-bridge"`） |
+| `ping/pong` | 双向 | 心跳检测 |
+
+## 目录结构
+
+```
+easyeda-api-skill/
+  SKILL.md              # AgentSkills 标准技能定义
+  AGENTS.md              # Agent 提示指南
+  package.json          # 项目配置
+  reference/            # 原始 API 参考文档，英文（gitignore）
+  docs/                 # 构建后的结构化文档，英文（gitignore）
+  format/               # 外部格式规范仓库的指引（仅 README.md）
+  guide/                # API 开发指南（人工撰写）
+  user-guide/           # 用户指南（人工撰写）
+  server/index.mjs      # WebSocket Bridge 服务器
+  scripts/
+    build-docs.mjs      # 文档构建脚本
+    pack.mjs            # 打包脚本
+    github-release.mjs  # GitHub Release 脚本
+  dist/                 # 打包输出（gitignore）
+    easyeda-api/        # 可发布的 skill 目录
+    easyeda-api-skill.zip  # zip 包（GitHub Release 资产）
+```

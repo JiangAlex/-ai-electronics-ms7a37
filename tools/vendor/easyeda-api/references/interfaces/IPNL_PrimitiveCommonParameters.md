@@ -1,1 +1,119 @@
-IyBJUE5MXF9QcmltaXRpdmVDb21tb25QYXJhbWV0ZXJzIGludGVyZmFjZQoK6Z2i5p2/5Zu+5YWD5YWs5YWx5Y+C5pWw77yI5omA5pyJ5Zu+5YWD5YWx55So55qE5pyA5bCP6ZuG77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVycwpgYGAKCiMjIFJlbWFya3MKCuWbvueJh+etieaXoOaPj+i+uSAvIOWhq+WFheWxnuaAp+eahOWbvuWFg+S7hee7p+aJv+acrOaOpeWPo++8m3JvdGF0aW9uIOmAhuaXtumSiOS4uuato++8jCDml4vovazkuK3lv4Ppmo/lm77lhYPnuqblrprvvJrnn6nlvaLnu5Xlj4LogIPngrnjgIHmpK3lnIbnu5XmpK3lnIblv4PjgIHlhbbkvZnnu5XljIXlm7Tnm5LkuK3lv4PvvJsg5Y+C6ICD54K5ID0g5bGe5oCn6Z2i5p2/5b2T5YmN5YWo5bGA5Lmd5a6r5qC86K6+572u77yI5Lya6K+d57qn77yM6Z2e5Zu+5YWD5bGe5oCn77yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xheWVyP10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOebruagh+WbvuWxgu+8jOS4jeS8oOiQveWcqOW9k+WJjee7mOWItuWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUxvY2s/XSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplIHlrprvvIzkuI3kvKDkuLrkuI3plIHlrpoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVBOTF9QcmltaXRpdmVDb21tb25QYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5peL6L2s6KeS5bqm77yI5bqm77yM6YCG5pe26ZKI5Li65q2j77yJ77yM5LiN5Lyg5Li6IDAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGF5ZXIKCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVycy5sYXllciBwcm9wZXJ0eQoK55uu5qCH5Zu+5bGC77yM5LiN5Lyg6JC95Zyo5b2T5YmN57uY5Yi25bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBFUE5MX0xheWVySWQ7CmBgYAoKIyMjIHByaW1pdGl2ZWxvY2sKCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVycy5wcmltaXRpdmVMb2NrIHByb3BlcnR5CgrmmK/lkKbplIHlrprvvIzkuI3kvKDkuLrkuI3plIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrPzogYm9vbGVhbjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVycy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yI5bqm77yM6YCG5pe26ZKI5Li65q2j77yJ77yM5LiN5Lyg5Li6IDAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbj86IG51bWJlcjsKYGBgCg==
+# IPNL\_PrimitiveCommonParameters interface
+
+面板图元公共参数（所有图元共用的最小集）
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveCommonParameters
+```
+
+## Remarks
+
+图片等无描边 / 填充属性的图元仅继承本接口；rotation 逆时针为正， 旋转中心随图元约定：矩形绕参考点、椭圆绕椭圆心、其余绕包围盒中心； 参考点 = 属性面板当前全局九宫格设置（会话级，非图元属性）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[layer?](./IPNL_PrimitiveCommonParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+_(Optional)_ 目标图层，不传落在当前绘制层
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPNL_PrimitiveCommonParameters.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定，不传为不锁定
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPNL_PrimitiveCommonParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（度，逆时针为正），不传为 0
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### layer
+
+# IPNL\_PrimitiveCommonParameters.layer property
+
+目标图层，不传落在当前绘制层
+
+## Signature
+
+```typescript
+layer?: EPNL_LayerId;
+```
+
+### primitivelock
+
+# IPNL\_PrimitiveCommonParameters.primitiveLock property
+
+是否锁定，不传为不锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### rotation
+
+# IPNL\_PrimitiveCommonParameters.rotation property
+
+旋转角度（度，逆时针为正），不传为 0
+
+## Signature
+
+```typescript
+rotation?: number;
+```

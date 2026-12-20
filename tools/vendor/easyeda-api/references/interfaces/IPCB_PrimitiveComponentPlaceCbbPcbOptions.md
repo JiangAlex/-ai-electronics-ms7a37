@@ -1,1 +1,61 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRQbGFjZUNiYlBjYk9wdGlvbnMgaW50ZXJmYWNlCgrlpI3nlKjmqKHlnZfvvIhDQkLvvIlQQ0Ig5pS+572u5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlQ29tcG9uZW50UGxhY2VDYmJQY2JPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltyZWltcG9ydFdoZW5OYW1lUmVwZWF0ZWQ/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50UGxhY2VDYmJQY2JPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW9k+WtmOWcqOmHjeWQjeaooeWdl+aXtuaYr+WQpumHjeaWsOW8leWFpQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByZWltcG9ydHdoZW5uYW1lcmVwZWF0ZWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50UGxhY2VDYmJQY2JPcHRpb25zLnJlaW1wb3J0V2hlbk5hbWVSZXBlYXRlZCBwcm9wZXJ0eQoK5b2T5a2Y5Zyo6YeN5ZCN5qih5Z2X5pe25piv5ZCm6YeN5paw5byV5YWlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVpbXBvcnRXaGVuTmFtZVJlcGVhdGVkPzogYm9vbGVhbjsKYGBgCg==
+# IPCB\_PrimitiveComponentPlaceCbbPcbOptions interface
+
+复用模块（CBB）PCB 放置参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentPlaceCbbPcbOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[reimportWhenNameRepeated?](./IPCB_PrimitiveComponentPlaceCbbPcbOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 当存在重名模块时是否重新引入
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### reimportwhennamerepeated
+
+# IPCB\_PrimitiveComponentPlaceCbbPcbOptions.reimportWhenNameRepeated property
+
+当存在重名模块时是否重新引入
+
+## Signature
+
+```typescript
+reimportWhenNameRepeated?: boolean;
+```

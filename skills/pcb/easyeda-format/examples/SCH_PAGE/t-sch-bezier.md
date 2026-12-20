@@ -1,1 +1,15 @@
-IyBUU2NoQmV6aWVyIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJCRVpJRVIiLCJ0aWNrZXQiOjQ5LCJpZCI6Ijg5NzBlYTI0YmMzMzEzMGYifXx8eyJmaWxsQ29sb3IiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwic3Ryb2tlQ29sb3IiOm51bGwsInN0cm9rZVdpZHRoIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwiY29udHJvbHMiOls4NDUsLTY1NSw5OTUsLTQ0NSwxMDI1LC01MTUsOTk1LC02MzBdLCJ6SW5kZXgiOjEzLCJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTQ0hfUEFHRSDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TQ0hfUEFHRS5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NDSF9QQUdFL2Jlemllci5tZCkKCg==
+# TSchBezier 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"BEZIER","ticket":49,"id":"8970ea24bc33130f"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeWidth":null,"strokeStyle":null,"controls":[845,-655,995,-445,1025,-515,995,-630],"zIndex":13,"groupId":"","locked":false}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/bezier.md)
+

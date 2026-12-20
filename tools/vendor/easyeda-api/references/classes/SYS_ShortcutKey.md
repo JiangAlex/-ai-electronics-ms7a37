@@ -1,1 +1,614 @@
-IyBTWVNcX1Nob3J0Y3V0S2V5IGNsYXNzCgpTeXN0ZW0gLyBzaG9ydGN1dCBrZXkgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTWVNfU2hvcnRjdXRLZXkKYGBgCgojIyBSZW1hcmtzCgpSZWdpc3RlciBhbmQgbWFuYWdlIHN5c3RlbSBzaG9ydGN1dCBrZXlzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0KGlkKV0oLi9TWVNfU2hvcnRjdXRLZXkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluW/q+aNt+mUruaVsOaNrgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbCgpXSguL1NZU19TaG9ydGN1dEtleS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W5omA5pyJ5b+r5o236ZSu5pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U2hvcnRjdXRLZXlzKGluY2x1ZGVTeXN0ZW0pXSguL1NZU19TaG9ydGN1dEtleS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUXVlcnkgc2hvcnRjdXQga2V5IGxpc3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWdpc3RlcihpZCwgcHJvcHMpXSguL1NZU19TaG9ydGN1dEtleS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5rOo5YaM5b+r5o236ZSuCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVnaXN0ZXJTaG9ydGN1dEtleShzaG9ydGN1dEtleSwgdGl0bGUsIGNhbGxiYWNrRm4sIGRvY3VtZW50VHlwZSwgc2NlbmUpXSguL1NZU19TaG9ydGN1dEtleS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUmVnaXN0ZXIgc2hvcnRjdXQga2V5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5yZWdpc3RlcihpZCldKC4vU1lTX1Nob3J0Y3V0S2V5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDlj43ms6jlhozlv6vmjbfplK4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bnJlZ2lzdGVyU2hvcnRjdXRLZXkoc2hvcnRjdXRLZXkpXSguL1NZU19TaG9ydGN1dEtleS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogVW5yZWdpc3RlciBhIHNob3J0Y3V0IGtleQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZ2V0CgojIFNZU1xfU2hvcnRjdXRLZXkuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5blv6vmjbfplK7mlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQoaWQ6IHN0cmluZyk6IElTWVNfU2hvcnRjdXRLZXlEYXRhV2l0aFVzZXJEZWZpbmVkU2hvcnRjdXRLZXkgfCB1bmRlZmluZWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlv6vmjbfplK4gSUTvvIzlpoLpnIDojrflj5blhbblroPmianlsZXms6jlhoznmoTlv6vmjbfplK7vvIzor7flnKjliY3nvIDlpITmi7zmjqXmianlsZUgVVVJRO+8jOagvOW8j+S4uu+8mmA85omp5bGVIFVVSUQ+Ljzlv6vmjbfplK4gSUQ+YAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVNZU1xfU2hvcnRjdXRLZXlEYXRhV2l0aFVzZXJEZWZpbmVkU2hvcnRjdXRLZXldKC4uL2ludGVyZmFjZXMvSVNZU19TaG9ydGN1dEtleURhdGFXaXRoVXNlckRlZmluZWRTaG9ydGN1dEtleS5tZCkgXHwgdW5kZWZpbmVkCgrojrflj5bliLDnmoTlv6vmjbfplK7mlbDmja4KCiMjIFJlbWFya3MKCuacrOaOpeWPo+WFgeiuuOiOt+WPluWFtuWug+aJqeWxleeahOW/q+aNt+mUruaVsOaNru+8jOS7hemcgOaMieagvOW8j+aLvOaOpeW/q+aNt+mUriBJRAoK5pys5o6l5Y+j5peg5rOV6I635Y+W57O757uf5b+r5o236ZSu5pWw5o2uCgrms6jmhI/vvJrmnKzmjqXlj6Pku4XmianlsZXmnInmlYjvvIzlnKjni6znq4vohJrmnKznjq/looPlhoXosIPnlKjlsIblp4vnu4ggYHRocm93IEVycm9yYCBBREQgc2luY2UgRURBIHY0LjIKCiMjIyBnZXRhbGwKCiMgU1lTXF9TaG9ydGN1dEtleS5nZXRBbGwoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluaJgOacieW/q+aNt+mUruaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbCgpOiBSZWNvcmQ8c3RyaW5nLCBJU1lTX1Nob3J0Y3V0S2V5RGF0YVdpdGhVc2VyRGVmaW5lZFNob3J0Y3V0S2V5PjsKYGBgCgojIyBSZXR1cm5zCgpSZWNvcmQmbHQ7c3RyaW5nLCBbSVNZU1xfU2hvcnRjdXRLZXlEYXRhV2l0aFVzZXJEZWZpbmVkU2hvcnRjdXRLZXldKC4uL2ludGVyZmFjZXMvSVNZU19TaG9ydGN1dEtleURhdGFXaXRoVXNlckRlZmluZWRTaG9ydGN1dEtleS5tZCk8IS0tIC0tPiZndDsKCuiOt+WPluWIsOeahOW/q+aNt+mUruaVsOaNrgoKIyMgUmVtYXJrcwoK5pys5o6l5Y+j5bCG5Lya6I635Y+W5pys5omp5bGV55qE5omA5pyJ5b+r5o236ZSu5pWw5o2uCgrmnKzmjqXlj6Pml6Dms5Xojrflj5bns7vnu5/lv6vmjbfplK7mlbDmja4KCuazqOaEj++8muacrOaOpeWPo+S7heaJqeWxleacieaViO+8jOWcqOeLrOeri+iEmuacrOeOr+Wig+WGheiwg+eUqOWwhuWni+e7iCBgdGhyb3cgRXJyb3JgIEFERCBzaW5jZSBFREEgdjQuMgoKIyMjIGdldHNob3J0Y3V0a2V5cwoKIyBTWVNcX1Nob3J0Y3V0S2V5LmdldFNob3J0Y3V0S2V5cygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjQuMgoKUXVlcnkgc2hvcnRjdXQga2V5IGxpc3QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTaG9ydGN1dEtleXMoaW5jbHVkZVN5c3RlbT86IGJvb2xlYW4pOiBQcm9taXNlPEFycmF5PElTWVNfU2hvcnRjdXRLZXlJdGVtPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmluY2x1ZGVTeXN0ZW0KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBDb250YWluIHN5c3RlbSBzaG9ydGN1dCBrZXkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNZU1xfU2hvcnRjdXRLZXlJdGVtXSguLi9pbnRlcmZhY2VzL0lTWVNfU2hvcnRjdXRLZXlJdGVtLm1kKTwhLS0gLS0+Jmd0OyZndDsKClNob3J0Y3V0IGtleSBsaXN0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWPquafpemdnuezu+e7n+W/q+aNt+mUru+8iOaJqeWxleazqOWGjOeahO+8ie+8jOWIl+ihqOeyvueugOS+v+S6juinguWvnwpjb25zdCBjdXN0b20gPSBhd2FpdCBlZGEuc3lzX1Nob3J0Y3V0S2V5LmdldFNob3J0Y3V0S2V5cygpOwpjb25zb2xlLmxvZygn6Z2e57O757uf5b+r5o236ZSu5pWw6YeP77yaJywgY3VzdG9tLmxlbmd0aCk7CgovLyAyLiDov57lkIzns7vnu5/lv6vmjbfplK7kuIDotbfmn6XvvIjnlKjkuo7lrozmlbTplK7kvY3lhrLnqoHmo4DmtYvvvIkKY29uc3QgYWxsID0gYXdhaXQgZWRhLnN5c19TaG9ydGN1dEtleS5nZXRTaG9ydGN1dEtleXModHJ1ZSk7CmNvbnNvbGUubG9nKCflkKvns7vnu5/lv6vmjbfplK7mgLvmlbDvvJonLCBhbGwubGVuZ3RoKTsKCi8vIDMuIOinguWvn+WNleadoeaVsOaNrue7k+aehO+8mnNob3J0Y3V0S2V5IOaYr+mUruS9jeaVsOe7hO+8jHRpdGxlIOaYr+WQjeensO+8jAovLyBkb2N1bWVudFR5cGUg5piv55Sf5pWI6aG16Z2i77yMc2NlbmUg5piv55Sf5pWI5Zy65pmvCmNvbnN0IHNhbXBsZSA9IGFsbFswXTsKY29uc29sZS5sb2coJ+mmluadoeW/q+aNt+mUru+8micsIEpTT04uc3RyaW5naWZ5KHNhbXBsZSkpOwpgYGAKCiMjIyByZWdpc3RlcgoKIyBTWVNcX1Nob3J0Y3V0S2V5LnJlZ2lzdGVyKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrms6jlhozlv6vmjbfplK4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZWdpc3RlcihpZDogc3RyaW5nLCBwcm9wczogSVNZU19TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW/q+aNt+mUriBJRO+8jOWwhuS8muiHquWKqOaLvOaOpeS4iuaJqeWxlSBVVUlEIOS9nOS4uuWJjee8gAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcHMKCjwvdGQ+PHRkPgoKW0lTWVNcX1Nob3J0Y3V0S2V5RGF0YVdpdGhDYWxsRm5dKC4uL2ludGVyZmFjZXMvSVNZU19TaG9ydGN1dEtleURhdGFXaXRoQ2FsbEZuLm1kKQoKPC90ZD48dGQ+Cgrlv6vmjbfplK7mlbDmja4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5rOo5YaM5piv5ZCm5oiQ5YqfCgojIyBSZW1hcmtzCgrmraTlpITms6jlhozlv6vmjbfplK7ml7bkvKDlhaXnmoQgYHNob3J0Y3V0S2V5YCDku4XkuLrpu5jorqTlv6vmjbfplK7vvIznlKjmiLflj6/ku6XlnKjorr7nva7kuK3kv67mlLkKCuWmguiLpeivpeW/q+aNt+mUruS4juezu+e7n+W/q+aNt+mUruWGsueqge+8jOezu+e7n+W/q+aNt+mUruWwhuS8muS8mOWFiOeUn+aViAoK5aaC5p6c6ZyA6KaB5L+u5pS55bey5rOo5YaM55qE5b+r5o236ZSu5L+h5oGv77yM5Y+v5Lul55u05o6l6LCD55So5pys5o6l5Y+j77yM5bm25ZyoIGBwcm9wc2Ag5Lit5Lyg5YWl5a6M5pW055qE6ZyA6KaB5L+u5pS555qE5b+r5o236ZSu5pWw5o2uCgrmnKzmjqXlj6Pml6Dms5Xkv67mlLnns7vnu5/lv6vmjbfplK4KCuazqOaEj++8muacrOaOpeWPo+S7heaJqeWxleacieaViO+8jOWcqOeLrOeri+iEmuacrOeOr+Wig+WGheiwg+eUqOWwhuWni+e7iCBgdGhyb3cgRXJyb3JgIEFERCBzaW5jZSBFREEgdjQuMgoKIyMjIHJlZ2lzdGVyc2hvcnRjdXRrZXkKCiMgU1lTXF9TaG9ydGN1dEtleS5yZWdpc3RlclNob3J0Y3V0S2V5KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IHNpbmNlIEVEQSB2NC4yCgpSZWdpc3RlciBzaG9ydGN1dCBrZXkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZWdpc3RlclNob3J0Y3V0S2V5KAoJc2hvcnRjdXRLZXk6IFRTWVNfU2hvcnRjdXRLZXlzLAoJdGl0bGU6IHN0cmluZywKCWNhbGxiYWNrRm46IChzaG9ydGN1dEtleTogVFNZU19TaG9ydGN1dEtleXMpID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+LAoJZG9jdW1lbnRUeXBlPzogQXJyYXk8RVNZU19TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclJhbmdlPiwKCXNjZW5lPzogQXJyYXk8RVNZU19TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclNjZW5lPiwKKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc2hvcnRjdXRLZXkKCjwvdGQ+PHRkPgoKW1RTWVNcX1Nob3J0Y3V0S2V5c10oLi4vdHlwZXMvVFNZU19TaG9ydGN1dEtleXMubWQpCgo8L3RkPjx0ZD4KClNob3J0Y3V0IGtleS4gSWYgdGhlIGFycmF5IGNvbnRhaW5zIG11bHRpcGxlIGVsZW1lbnRzLCBpdCBpcyBwYXJzZWQgYXMgYSBjb21iaW5lZCBzaG9ydGN1dCBrZXkgYW5kIHNvcnRlZCBieSBydWxlcyBiZWZvcmUgYmVpbmcgc3RvcmVkIGluIHRoZSBjYWNoZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNob3J0Y3V0IGtleSB0aXRsZSwgdGhlIGZyaWVuZGx5IG5hbWUgb2YgdGhlIHNob3J0Y3V0IGtleQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbGJhY2tGbgoKPC90ZD48dGQ+Cgooc2hvcnRjdXRLZXk6IFtUU1lTXF9TaG9ydGN1dEtleXNdKC4uL3R5cGVzL1RTWVNfU2hvcnRjdXRLZXlzLm1kKTwhLS0gLS0+KSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoKQ2FsbGJhY2sgZnVuY3Rpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmRvY3VtZW50VHlwZQoKPC90ZD48dGQ+CgpBcnJheSZsdDtbRVNZU1xfU2hvcnRjdXRLZXlFZmZlY3RpdmVFZGl0b3JSYW5nZV0oLi4vZW51bXMvRVNZU19TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclJhbmdlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNjZW5lCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tFU1lTXF9TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclNjZW5lXSguLi9lbnVtcy9FU1lTX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yU2NlbmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpSZWdpc3RlciB3aGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDms6jlhozlhrfpl6jnu4TlkIjplK4gQ3RybCtBbHQrU2hpZnQrRjnvvIzpgb/lhY3ljaDnlKjluLjnlKjplK7kvY0KLy8gZG9jdW1lbnRUeXBlIOS8oCAy77yI5Y6f55CG5Zu+5Zu+6aG177yJ5LiOIDTvvIhQQ0LvvInvvJtzY2VuZSDkvKAgNO+8iOeUu+W4g+e7mOWItu+8iQpjb25zdCBvayA9IGF3YWl0IGVkYS5zeXNfU2hvcnRjdXRLZXkucmVnaXN0ZXJTaG9ydGN1dEtleSgKCVsnQ09OVFJPTCcsICdBTFQnLCAnU0hJRlQnLCAnRjknXSwKCSflmInnq4vliJvnpLrkvotf5ryU56S65b+r5o236ZSuJywKCShzaG9ydGN1dEtleSkgPT4gewoJCS8vIOeUqOaIt+WunumZheaMiemUruaXtuaJjeinpuWPke+8jOiHquWKqOWMlua1i+ivleS4jeaMiemUru+8jOatpOWkhOS7hea8lOekuuWbnuiwg+WGmeazlQoJCWNvbnNvbGUubG9nKCflv6vmjbfplK7ooqvmjInkuIvvvJonLCBKU09OLnN0cmluZ2lmeShzaG9ydGN1dEtleSkpOwoJfSwKCVsyLCA0XSwKCVs0XQopOwpjb25zb2xlLmxvZygn5rOo5YaM5b+r5o236ZSu6L+U5Zue77yaJywgb2spOwoKLy8gMi4g5p+l6K+i6aqM6K+B77ya5paw5rOo5YaM55qE5b+r5o236ZSu5Ye6546w5Zyo6Z2e57O757uf5b+r5o236ZSu5YiX6KGo5LitCmNvbnN0IGxpc3QgPSBhd2FpdCBlZGEuc3lzX1Nob3J0Y3V0S2V5LmdldFNob3J0Y3V0S2V5cygpOwpjb25zdCBmb3VuZCA9IGxpc3Quc29tZShpdGVtID0+IGl0ZW0udGl0bGUgPT09ICflmInnq4vliJvnpLrkvotf5ryU56S65b+r5o236ZSuJyk7CmNvbnNvbGUubG9nKCflt7Lms6jlhozliLDlv6vmjbfplK7liJfooajvvJonLCBmb3VuZCk7CgovLyAzLiDlj43ms6jlhozov5jljp/plK7kvY3vvIzkv53or4HmoYjkvovlj6/ph43lpI3ov5DooYzkuJTkuI3mrovnlZnlhajlsYDlv6vmjbfplK4KY29uc3QgcmVtb3ZlZCA9IGF3YWl0IGVkYS5zeXNfU2hvcnRjdXRLZXkudW5yZWdpc3RlclNob3J0Y3V0S2V5KFsnQ09OVFJPTCcsICdBTFQnLCAnU0hJRlQnLCAnRjknXSk7CmNvbnNvbGUubG9nKCflj43ms6jlhozov5jljp/ov5Tlm57vvJonLCByZW1vdmVkKTsKYGBgCgojIyMgdW5yZWdpc3RlcgoKIyBTWVNcX1Nob3J0Y3V0S2V5LnVucmVnaXN0ZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWPjeazqOWGjOW/q+aNt+mUrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHVucmVnaXN0ZXIoaWQ6IHN0cmluZyk6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlv6vmjbfplK4gSUTvvIzlpoLpnIDlj43ms6jlhozlhbblroPmianlsZXms6jlhoznmoTlv6vmjbfplK7vvIzor7flnKjliY3nvIDlpITmi7zmjqXmianlsZUgVVVJRO+8jOagvOW8j+S4uu+8mmA85omp5bGVIFVVSUQ+Ljzlv6vmjbfplK4gSUQ+YAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgrlj43ms6jlhozmmK/lkKbmiJDlip8KCiMjIFJlbWFya3MKCuacrOaOpeWPo+WFgeiuuOWPjeazqOWGjOWFtuWug+aJqeWxleeahOW/q+aNt+mUru+8jOS7hemcgOaMieagvOW8j+aLvOaOpeW/q+aNt+mUriBJRAoK5pys5o6l5Y+j5peg5rOV5Y+N5rOo5YaM57O757uf5b+r5o236ZSuCgrms6jmhI/vvJrmnKzmjqXlj6Pku4XmianlsZXmnInmlYjvvIzlnKjni6znq4vohJrmnKznjq/looPlhoXosIPnlKjlsIblp4vnu4ggYHRocm93IEVycm9yYCBBREQgc2luY2UgRURBIHY0LjIKCiMjIyB1bnJlZ2lzdGVyc2hvcnRjdXRrZXkKCiMgU1lTXF9TaG9ydGN1dEtleS51bnJlZ2lzdGVyU2hvcnRjdXRLZXkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHY0LjIKClVucmVnaXN0ZXIgYSBzaG9ydGN1dCBrZXkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB1bnJlZ2lzdGVyU2hvcnRjdXRLZXkoc2hvcnRjdXRLZXk6IFRTWVNfU2hvcnRjdXRLZXlzKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc2hvcnRjdXRLZXkKCjwvdGQ+PHRkPgoKW1RTWVNcX1Nob3J0Y3V0S2V5c10oLi4vdHlwZXMvVFNZU19TaG9ydGN1dEtleXMubWQpCgo8L3RkPjx0ZD4KClNob3J0Y3V0IGtleS4gVGhlIG9yZGVyIG9mIHRoZSBwYXNzZWQtaW4gZWxlbWVudHMgaXMgbm90IGRpc3Rpbmd1aXNoZWQ7IGl0IHdpbGwgYmUgc29ydGVkIGF1dG9tYXRpY2FsbHkgYW5kIHRoZSBtYXRjaGluZyBzaG9ydGN1dCBrZXkgd2lsbCBiZSBxdWVyaWVkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIHVucmVnaXN0cmF0aW9uIG9wZXJhdGlvbiB3YXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjms6jlhozkuIDkuKrmvJTnpLrlv6vmjbfplK7kvZzkuLrmk43kvZzlr7nosaEKYXdhaXQgZWRhLnN5c19TaG9ydGN1dEtleS5yZWdpc3RlclNob3J0Y3V0S2V5KAoJWydDT05UUk9MJywgJ0FMVCcsICdGOSddLAoJJ+WYieeri+WIm+ekuuS+i1/lvoXnp7vpmaTlv6vmjbfplK4nLAoJKCkgPT4ge30KKTsKCi8vIDIuIOWPjeazqOWGjO+8muaVheaEj+aJk+S5semUruW6j+S8oOWFpe+8jOmqjOivgeS4jeWMuuWIhuaOkuWIl+mhuuW6j+eahOWMuemFjeinhOWImQpjb25zdCBvayA9IGF3YWl0IGVkYS5zeXNfU2hvcnRjdXRLZXkudW5yZWdpc3RlclNob3J0Y3V0S2V5KFsnRjknLCAnQUxUJywgJ0NPTlRST0wnXSk7CmNvbnNvbGUubG9nKCflj43ms6jlhozov5Tlm57vvJonLCBvayk7CgovLyAzLiDlpI3mn6Xlv6vmjbfplK7liJfooajvvIznoa7orqTmvJTnpLrplK7kvY3lt7Looqvnp7vpmaQKY29uc3QgbGlzdCA9IGF3YWl0IGVkYS5zeXNfU2hvcnRjdXRLZXkuZ2V0U2hvcnRjdXRLZXlzKCk7CmNvbnN0IHN0aWxsID0gbGlzdC5zb21lKGl0ZW0gPT4gaXRlbS50aXRsZSA9PT0gJ+WYieeri+WIm+ekuuS+i1/lvoXnp7vpmaTlv6vmjbfplK4nKTsKY29uc29sZS5sb2coJ+WPjeazqOWGjOWQjuS7jeWcqOWIl+ihqOS4re+8micsIHN0aWxsKTsKYGBgCg==
+# SYS\_ShortcutKey class
+
+System / shortcut key class
+
+## Signature
+
+```typescript
+class SYS_ShortcutKey
+```
+
+## Remarks
+
+Register and manage system shortcut keys
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[get(id)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取快捷键数据
+
+</td></tr>
+<tr><td>
+
+[getAll()](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取所有快捷键数据
+
+</td></tr>
+<tr><td>
+
+[getShortcutKeys(includeSystem)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Query shortcut key list
+
+</td></tr>
+<tr><td>
+
+[register(id, props)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 注册快捷键
+
+</td></tr>
+<tr><td>
+
+[registerShortcutKey(shortcutKey, title, callbackFn, documentType, scene)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Register shortcut key
+
+</td></tr>
+<tr><td>
+
+[unregister(id)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 反注册快捷键
+
+</td></tr>
+<tr><td>
+
+[unregisterShortcutKey(shortcutKey)](./SYS_ShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Unregister a shortcut key
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### get
+
+# SYS\_ShortcutKey.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取快捷键数据
+
+## Signature
+
+```typescript
+function get(id: string): ISYS_ShortcutKeyDataWithUserDefinedShortcutKey | undefined;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+快捷键 ID，如需获取其它扩展注册的快捷键，请在前缀处拼接扩展 UUID，格式为：`<扩展 UUID>.<快捷键 ID>`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISYS\_ShortcutKeyDataWithUserDefinedShortcutKey](../interfaces/ISYS_ShortcutKeyDataWithUserDefinedShortcutKey.md) \| undefined
+
+获取到的快捷键数据
+
+## Remarks
+
+本接口允许获取其它扩展的快捷键数据，仅需按格式拼接快捷键 ID
+
+本接口无法获取系统快捷键数据
+
+注意：本接口仅扩展有效，在独立脚本环境内调用将始终 `throw Error` ADD since EDA v4.2
+
+### getall
+
+# SYS\_ShortcutKey.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取所有快捷键数据
+
+## Signature
+
+```typescript
+function getAll(): Record<string, ISYS_ShortcutKeyDataWithUserDefinedShortcutKey>;
+```
+
+## Returns
+
+Record&lt;string, [ISYS\_ShortcutKeyDataWithUserDefinedShortcutKey](../interfaces/ISYS_ShortcutKeyDataWithUserDefinedShortcutKey.md)<!-- -->&gt;
+
+获取到的快捷键数据
+
+## Remarks
+
+本接口将会获取本扩展的所有快捷键数据
+
+本接口无法获取系统快捷键数据
+
+注意：本接口仅扩展有效，在独立脚本环境内调用将始终 `throw Error` ADD since EDA v4.2
+
+### getshortcutkeys
+
+# SYS\_ShortcutKey.getShortcutKeys() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v4.2
+
+Query shortcut key list
+
+## Signature
+
+```typescript
+function getShortcutKeys(includeSystem?: boolean): Promise<Array<ISYS_ShortcutKeyItem>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+includeSystem
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Contain system shortcut key
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISYS\_ShortcutKeyItem](../interfaces/ISYS_ShortcutKeyItem.md)<!-- -->&gt;&gt;
+
+Shortcut key list
+
+## Example
+
+```javascript
+// 1. 只查非系统快捷键（扩展注册的），列表精简便于观察
+const custom = await eda.sys_ShortcutKey.getShortcutKeys();
+console.log('非系统快捷键数量：', custom.length);
+
+// 2. 连同系统快捷键一起查（用于完整键位冲突检测）
+const all = await eda.sys_ShortcutKey.getShortcutKeys(true);
+console.log('含系统快捷键总数：', all.length);
+
+// 3. 观察单条数据结构：shortcutKey 是键位数组，title 是名称，
+// documentType 是生效页面，scene 是生效场景
+const sample = all[0];
+console.log('首条快捷键：', JSON.stringify(sample));
+```
+
+### register
+
+# SYS\_ShortcutKey.register() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+注册快捷键
+
+## Signature
+
+```typescript
+function register(id: string, props: ISYS_ShortcutKeyDataWithCallFn): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+快捷键 ID，将会自动拼接上扩展 UUID 作为前缀
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+[ISYS\_ShortcutKeyDataWithCallFn](../interfaces/ISYS_ShortcutKeyDataWithCallFn.md)
+
+</td><td>
+
+快捷键数据
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+注册是否成功
+
+## Remarks
+
+此处注册快捷键时传入的 `shortcutKey` 仅为默认快捷键，用户可以在设置中修改
+
+如若该快捷键与系统快捷键冲突，系统快捷键将会优先生效
+
+如果需要修改已注册的快捷键信息，可以直接调用本接口，并在 `props` 中传入完整的需要修改的快捷键数据
+
+本接口无法修改系统快捷键
+
+注意：本接口仅扩展有效，在独立脚本环境内调用将始终 `throw Error` ADD since EDA v4.2
+
+### registershortcutkey
+
+# SYS\_ShortcutKey.registerShortcutKey() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v4.2
+
+Register shortcut key
+
+## Signature
+
+```typescript
+function registerShortcutKey(
+	shortcutKey: TSYS_ShortcutKeys,
+	title: string,
+	callbackFn: (shortcutKey: TSYS_ShortcutKeys) => void | Promise<void>,
+	documentType?: Array<ESYS_ShortcutKeyEffectiveEditorRange>,
+	scene?: Array<ESYS_ShortcutKeyEffectiveEditorScene>,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+shortcutKey
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)
+
+</td><td>
+
+Shortcut key. If the array contains multiple elements, it is parsed as a combined shortcut key and sorted by rules before being stored in the cache
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+Shortcut key title, the friendly name of the shortcut key
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(shortcutKey: [TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)<!-- -->) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+Callback function
+
+</td></tr>
+<tr><td>
+
+documentType
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorRange](../enums/ESYS_ShortcutKeyEffectiveEditorRange.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+scene
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorScene](../enums/ESYS_ShortcutKeyEffectiveEditorScene.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Register whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 注册冷门组合键 Ctrl+Alt+Shift+F9，避免占用常用键位
+// documentType 传 2（原理图图页）与 4（PCB）；scene 传 4（画布绘制）
+const ok = await eda.sys_ShortcutKey.registerShortcutKey(
+	['CONTROL', 'ALT', 'SHIFT', 'F9'],
+	'嘉立创示例_演示快捷键',
+	(shortcutKey) => {
+		// 用户实际按键时才触发，自动化测试不按键，此处仅演示回调写法
+		console.log('快捷键被按下：', JSON.stringify(shortcutKey));
+	},
+	[2, 4],
+	[4]
+);
+console.log('注册快捷键返回：', ok);
+
+// 2. 查询验证：新注册的快捷键出现在非系统快捷键列表中
+const list = await eda.sys_ShortcutKey.getShortcutKeys();
+const found = list.some(item => item.title === '嘉立创示例_演示快捷键');
+console.log('已注册到快捷键列表：', found);
+
+// 3. 反注册还原键位，保证案例可重复运行且不残留全局快捷键
+const removed = await eda.sys_ShortcutKey.unregisterShortcutKey(['CONTROL', 'ALT', 'SHIFT', 'F9']);
+console.log('反注册还原返回：', removed);
+```
+
+### unregister
+
+# SYS\_ShortcutKey.unregister() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+反注册快捷键
+
+## Signature
+
+```typescript
+function unregister(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+快捷键 ID，如需反注册其它扩展注册的快捷键，请在前缀处拼接扩展 UUID，格式为：`<扩展 UUID>.<快捷键 ID>`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+反注册是否成功
+
+## Remarks
+
+本接口允许反注册其它扩展的快捷键，仅需按格式拼接快捷键 ID
+
+本接口无法反注册系统快捷键
+
+注意：本接口仅扩展有效，在独立脚本环境内调用将始终 `throw Error` ADD since EDA v4.2
+
+### unregistershortcutkey
+
+# SYS\_ShortcutKey.unregisterShortcutKey() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> since EDA v4.2
+
+Unregister a shortcut key
+
+## Signature
+
+```typescript
+function unregisterShortcutKey(shortcutKey: TSYS_ShortcutKeys): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+shortcutKey
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)
+
+</td><td>
+
+Shortcut key. The order of the passed-in elements is not distinguished; it will be sorted automatically and the matching shortcut key will be queried
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the unregistration operation was successful
+
+## Example
+
+```javascript
+// 1. 先注册一个演示快捷键作为操作对象
+await eda.sys_ShortcutKey.registerShortcutKey(
+	['CONTROL', 'ALT', 'F9'],
+	'嘉立创示例_待移除快捷键',
+	() => {}
+);
+
+// 2. 反注册：故意打乱键序传入，验证不区分排列顺序的匹配规则
+const ok = await eda.sys_ShortcutKey.unregisterShortcutKey(['F9', 'ALT', 'CONTROL']);
+console.log('反注册返回：', ok);
+
+// 3. 复查快捷键列表，确认演示键位已被移除
+const list = await eda.sys_ShortcutKey.getShortcutKeys();
+const still = list.some(item => item.title === '嘉立创示例_待移除快捷键');
+console.log('反注册后仍在列表中：', still);
+```

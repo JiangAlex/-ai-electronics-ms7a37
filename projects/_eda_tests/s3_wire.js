@@ -1,1 +1,24 @@
-Ly8gU3RlcCAzOiBkZXNpZ25hdG9ycywgbmV0LW5hbWVkIHN0dWIgd2lyZXMgb24gZXZlcnkgcGluLCBuZXRsaXN0IHJlYWQtYmFjaywgc2F2ZS4KY29uc3QgcGFydHMgPSBfX0NMSV9fLmFyZ3MucGFydHM7ICAgICAgICAvLyBbe3JlZiwgaWQsIHBpbnM6W3tudW0seCx5fV19XQpjb25zdCBuZXRzID0gX19DTElfXy5hcmdzLm5ldHM7ICAgICAgICAgIC8vIHsgIlUxLjEiOiBbIlNEQSIsIGR4XSwgLi4uIH0gIGR4ID0gc3R1YiBkaXJlY3Rpb24vbGVuZ3RoCmNvbnN0IGxvZyA9IFtdOwpmb3IgKGNvbnN0IHAgb2YgcGFydHMpIHsKICB0cnkgeyBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5tb2RpZnkocC5pZCwgeyBkZXNpZ25hdG9yOiBwLnJlZiB9KTsgbG9nLnB1c2goeyByZWY6IHAucmVmLCBkZXNpZ25hdG9yOiAib2siIH0pOyB9CiAgY2F0Y2ggKGUpIHsgbG9nLnB1c2goeyByZWY6IHAucmVmLCBkZXNpZ25hdG9yOiBTdHJpbmcoZSkgfSk7IH0KICBmb3IgKGNvbnN0IHBpbiBvZiBwLnBpbnMpIHsKICAgIGNvbnN0IGtleSA9IGAke3AucmVmfS4ke3Bpbi5udW19YDsKICAgIGNvbnN0IHNwZWMgPSBuZXRzW2tleV07CiAgICBpZiAoIXNwZWMpIGNvbnRpbnVlOwogICAgY29uc3QgW25ldCwgZHhdID0gc3BlYzsKICAgIHRyeSB7CiAgICAgIGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlV2lyZS5jcmVhdGUoW3Bpbi54LCBwaW4ueSwgcGluLnggKyBkeCwgcGluLnldLCBuZXQpOwogICAgICBsb2cucHVzaCh7IGtleSwgbmV0LCB3aXJlOiAib2siIH0pOwogICAgfSBjYXRjaCAoZSkgeyBsb2cucHVzaCh7IGtleSwgbmV0LCB3aXJlOiBTdHJpbmcoZSkgfSk7IH0KICB9Cn0KbGV0IG5ldGxpc3QgPSBudWxsOwp0cnkgeyBuZXRsaXN0ID0gYXdhaXQgZWRhLnNjaF9OZXRsaXN0LmdldE5ldGxpc3QoKTsgfSBjYXRjaCAoZSkgeyBsb2cucHVzaCh7IGdldE5ldGxpc3Q6IFN0cmluZyhlKSB9KTsgfQpsZXQgc2F2ZWQgPSBudWxsOwp0cnkgeyBzYXZlZCA9IGF3YWl0IGVkYS5zY2hfRG9jdW1lbnQuc2F2ZSgpOyB9IGNhdGNoIChlKSB7IGxvZy5wdXNoKHsgc2F2ZTogU3RyaW5nKGUpIH0pOyB9CmNvbnN0IHRleHQgPSB0eXBlb2YgbmV0bGlzdCA9PT0gInN0cmluZyIgPyBuZXRsaXN0IDogSlNPTi5zdHJpbmdpZnkobmV0bGlzdCk7CnJldHVybiB7IGxvZywgc2F2ZWQsIG5ldGxpc3RUeXBlOiB0eXBlb2YgbmV0bGlzdCwgbmV0bGlzdEhlYWQ6IHRleHQgPyB0ZXh0LnNsaWNlKDAsIDMwMDApIDogbnVsbCB9Owo=
+// Step 3: designators, net-named stub wires on every pin, netlist read-back, save.
+const parts = __CLI__.args.parts;        // [{ref, id, pins:[{num,x,y}]}]
+const nets = __CLI__.args.nets;          // { "U1.1": ["SDA", dx], ... }  dx = stub direction/length
+const log = [];
+for (const p of parts) {
+  try { await eda.sch_PrimitiveComponent.modify(p.id, { designator: p.ref }); log.push({ ref: p.ref, designator: "ok" }); }
+  catch (e) { log.push({ ref: p.ref, designator: String(e) }); }
+  for (const pin of p.pins) {
+    const key = `${p.ref}.${pin.num}`;
+    const spec = nets[key];
+    if (!spec) continue;
+    const [net, dx] = spec;
+    try {
+      await eda.sch_PrimitiveWire.create([pin.x, pin.y, pin.x + dx, pin.y], net);
+      log.push({ key, net, wire: "ok" });
+    } catch (e) { log.push({ key, net, wire: String(e) }); }
+  }
+}
+let netlist = null;
+try { netlist = await eda.sch_Netlist.getNetlist(); } catch (e) { log.push({ getNetlist: String(e) }); }
+let saved = null;
+try { saved = await eda.sch_Document.save(); } catch (e) { log.push({ save: String(e) }); }
+const text = typeof netlist === "string" ? netlist : JSON.stringify(netlist);
+return { log, saved, netlistType: typeof netlist, netlistHead: text ? text.slice(0, 3000) : null };

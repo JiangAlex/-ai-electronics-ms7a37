@@ -1,1 +1,15 @@
-IyBUUGNiWE5ldHMg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlhfTkVUIiwidGlja2V0IjoyNCwiaWQiOiJmNzJkYjZlNTM0NWY0YWE5In18fHsieE5ldHNHcm91cCI6Imdyb3VwMSIsIm5hbWUiOiJ4bmV0MSIsIm5ldExlbmd0aFBoeXNpYyI6InJ1bGUxIiwibmV0TGVuZ3RoVG9sZXJhbmNlUGh5c2ljcyI6InJ1bGUyIiwibGVuZ3RoIjoxMDAwLCJ4TmV0Ijp7InN0YXJ0Ijp7ImRlc2lnbmF0b3IiOiJVMSIsIm51bWJlciI6IjEiLCJuZXQiOiJWQ0MiLCJnbG9iYWxJbmRleCI6IlUxIiwicGFkSWQiOiJVMXBhZDEifSwiZW5kIjp7ImRlc2lnbmF0b3IiOiJVMiIsIm51bWJlciI6IjIiLCJuZXQiOiJWQ0MiLCJnbG9iYWxJbmRleCI6IlUyIiwicGFkSWQiOiJVMnBhZDIifSwibm9kZXMiOlt7ImRlc2lnbmF0b3IiOiJVMSIsIm51bWJlciI6IjEiLCJuZXQiOiJWQ0MiLCJnbG9iYWxJbmRleCI6IlUxIiwicGFkSWQiOiJVMXBhZDEifSx7ImRlc2lnbmF0b3IiOm51bGwsIm51bWJlciI6IjMiLCJuZXQiOiJWQ0MiLCJnbG9iYWxJbmRleCI6InYxIiwicGFkSWQiOm51bGx9LHsiZGVzaWduYXRvciI6IlUyIiwibnVtYmVyIjoiMiIsIm5ldCI6IlZDQyIsImdsb2JhbEluZGV4IjoiVTIiLCJwYWRJZCI6IlUycGFkMiJ9XX0sInRhcmdldE5ldCI6IiJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi94X25ldC5tZCkKCg==
+# TPcbXNets 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"X_NET","ticket":24,"id":"f72db6e5345f4aa9"}||{"xNetsGroup":"group1","name":"xnet1","netLengthPhysic":"rule1","netLengthTolerancePhysics":"rule2","length":1000,"xNet":{"start":{"designator":"U1","number":"1","net":"VCC","globalIndex":"U1","padId":"U1pad1"},"end":{"designator":"U2","number":"2","net":"VCC","globalIndex":"U2","padId":"U2pad2"},"nodes":[{"designator":"U1","number":"1","net":"VCC","globalIndex":"U1","padId":"U1pad1"},{"designator":null,"number":"3","net":"VCC","globalIndex":"v1","padId":null},{"designator":"U2","number":"2","net":"VCC","globalIndex":"U2","padId":"U2pad2"}]},"targetNet":""}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/x_net.md)
+

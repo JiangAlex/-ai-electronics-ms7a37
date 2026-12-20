@@ -1,1 +1,164 @@
-IyBBSSDpm7vlrZDnlKLlk4HnoJTnmbzlt6XkvZznq5kKCkhlcm1lcyBBZ2VudO+8iHYwLjIwLjHvvInngrrkuLvmjqfkuK3lv4PvvIznlLEgNSDlgIsgQWdlbnQg5Y2U5L2c6Zu75a2Q55Si5ZOB6ZaL55m844CC5pys5qmf77yaVWJ1bnR1IDI2LjA0LjEgTFRT44CCCioq6YCZ5piv56ys5LiA6ZqO5q615Z+656SO55Kw5aKDKirvvJpBZ2VudCDlj6rnlKLlh7rojYnnqL/vvJvpm7vot6/jgIFQQ0LjgIHlpJbmrrzjgIHoo73pgKDos4fmlpnpg73opoHogIHpl4blnKggRzDigJNHNiDpl5zljaHmibnlh4bjgILopo/liYfoposgYFBST0pFQ1RfUlVMRVMubWRg44CCCgojIyBBZ2VudAoKfCDop5LoibIgfCBIZXJtZXMgcHJvZmlsZSB8IFRlbGVncmFtIHwg6KeS6Imy6Kit5a6aIHwKfC0tLXwtLS18LS0tfC0tLXwKfCBFbGVjdHJvbmljcyBQcm9qZWN0IE1hbmFnZXIgfCBvcmdhcmNoIHwgQFR3UGFQYTAyX2JvdCB8IGBhZ2VudHMvcHJvZHVjdC1tYW5hZ2VyLm1kYO+8iOaJi+Wvq++8iSB8CnwgRWxlY3Ryb25pY3MgRGVzaWduIHwgb3JnYXJjaC1yZCB8IEBQYk9yZ2FyY2hSZF9ib3QgfCBgYWdlbnRzL2VsZWN0cm9uaWNzLWRlc2lnbi5tZGAgfAp8IFBDQiBEZXNpZ24gfCBvcmdhcmNoLXByb2R1Y3QgfCBAUGJPcmdhcmNoUHJvZHVjdF9ib3QgfCBgYWdlbnRzL3BjYi1kZXNpZ24ubWRgIHwKfCBNZWNoYW5pY2FsIENBRCB8IG9yZ2FyY2gtY2VvIHwgQFBiT3JnYXJjaENlb19ib3QgfCBgYWdlbnRzL21lY2hhbmljYWwtY2FkLm1kYCB8CnwgTWFudWZhY3R1cmluZyAvIFFBIHwgb3JnYXJjaC1xYSB8IEBQYk9yZ2FyY2hRYV9ib3QgfCBgYWdlbnRzL21hbnVmYWN0dXJpbmctcWEubWRgIHwKCioqTVMtN0EzNyDnmoQgcHJvZmlsZSDlkI3nqLHvvIgyMDI2LTEyLTE3IOi1t++8iSoq77yaYG9yZ2FyY2gtcG1g77yIUE3vvInjgIFgb3JnYXJjaC1od2DvvIhlbGVjdHJvbmljc++8ieOAgWBvcmdhcmNoLXBjYmDvvIhQQ0LvvInjgIFgb3JnYXJjaC1tZWDvvIjmqZ/mp4vvvInjgIFgb3JnYXJjaC1zd2DvvIjpn4zpq5TvvInjgIFgb3JnYXJjaC1xYWDvvIjoo73pgKDvvInjgILnlLEgYGhvc3Rfb3ZlcnJpZGVzLmpzb25gIOeahCBgcHJvZmlsZV9uYW1lc2Ag6Kit5a6a44CBYHRvb2xzL3NjcmlwdHMvcHJvZmlsZV9uYW1lcy5weWAg5bCN54Wn77yb56iL5byP5YWn6YOo5LuN5Lul5Y6f5pys55qEIGlk77yIYG9yZ2FyY2hg44CBYG9yZ2FyY2gtcmRg4oCm77yJ55W26KeS6Imy5Luj6Jmf77yM5bel5L2c56uZ5rKS5pyJ6YCZ5YCL6Kit5a6a77yM5rK/55So5Y6f5ZCN44CC6Ly45YWl5aSn5a+r5Lmf5Y+v5Lul77yIYGhlcm1lcyBjaGF0IC0tcHJvZmlsZSBvcmdhcmNoLVBNYO+8ie+8jEhlcm1lcyDmnIPovYnmiJDlsI/lr6vjgIIKCjQg5Lu95bCI5qWt6KeS6Imy55SxIGB0b29scy9zY3JpcHRzL2dlbl9hZ2VudHMucHkgc291bHNgIOeUoueUn++8jCoq6KuL5pS555Si55Sf5Zmo77yM5LiN6KaB55u05o6l5pS5IG1kKirjgILmqKHlnovvvJpNaW5pTWF4LU0yLjfvvIjpm7Lnq6/vvInjgIIKCiMjIOaXpeW4uOS9v+eUqAoKLSAqKlRlbGVncmFtIOe+pOe1hCoqIFByb0Jpek9yZ0FyY2jvvIh0aHJlYWQgMe+8ie+8mmBAVHdQYVBhMDJfYm90IDzpnIDmsYI+YOOAgumghuW6jyBQTSDihpIgZWxlY3Ryb25pY3Mg4oaSIHBjYiDihpIgbWVjaGFuaWNhbCDihpIgbWFudWZhY3R1cmluZyDihpIgUE0g5pS25paC44CCCiAgLSDpgKPnt5rmuKzoqabvvJpgQFR3UGFQYTAyX2JvdCDpgKPnt5rmuKzoqaZg77yI6KaB5ZyoKirnvqTntYQqKueZvO+8jOengeioiuS4jeacg+inuOeZvOS6pOajku+8ieOAggogIC0gQWdlbnQg6KaB5Z+36KGM5oyH5Luk5pmC5pyD6Lez5a+p5qC45oyJ6YiV77yM6KuL6YG444CMKirlhYHoqLHkuIDmrKEqKuOAje+8jOeci+mBjuWFp+WuueWGjeaMie+8iOS4jeimgemBuOOAjOacrCBzZXNzaW9uIOWFgeioseOAje+8jDIwMjYtMTItMDMg6LW35pKk5Zue6YCZ5YCL5bu66K2w77yJ77ybMzAwIOenkuaykuaMieacg+iHquWLleaLkue1leOAggotICoq56eB6KiKKirllq7kuIAgYm9077ya6YGp5ZCI6KOc5YGa5p+Q5Lu96I2J56i/44CCCi0gKirntYLnq6/mqZ8qKu+8mmBoZXJtZXMgLS1wcm9maWxlIG9yZ2FyY2ggY2hhdGDjgILpnZ7kupLli5XvvIhgLXFg77yJ5pmC55SoIGAtdCBmaWxlLHNraWxsc2Ag6ZmQ5Yi25bel5YW377yM6YG/5YWN5Y2h5Zyo5a+p5qC444CCCiAgLSDlnKggaGVybWVzIGNoYXQg6KOhIGB+YCDmmK8gcHJvZmlsZSDlrrbnm67pjITvvIhgfi8uaGVybWVzL3Byb2ZpbGVzLzxwPi9ob21lYO+8ie+8jCoq5oyH5Luk5LiA5b6L5a+r5a6M5pW06Lev5b6RKiogYC9ob21lL2FsZXhfY2hpYW5nLy4uLmDjgIIKLSDmlrDlsIjmoYjvvJpgdG9vbHMvc2NyaXB0cy9uZXdfcHJvamVjdC5zaCA8bmFtZT5g77yI6Iux5pW444CBYC1g44CBYF9g77yJ77yM5bu65aW95b6M6LeRIGBnZW5fYWdlbnRzLnB5IHJvb3RzYCDkuKbph43llZ8gZ2F0ZXdheeOAggotIOWvqeaguOiIh+aJueWHhu+8muimi+S4i+S4gOevgOOAggoKIyMg6Zec5Y2h5a+p5qC46IiH5om55YeG77yIRzDigJNHNu+8iQoKKioyMDI2LTEyLTEwIOi1t++8mkcw4oCTRzUg55SxIFBNIOaJueWHhuS4puWQkeiAgemXhuWgseWRiu+8m0c277yI6Iqx6Yyi5LiL5Zau77yJ6IiH5pKk6Yq35om55YeG5Y+q5pyJ6ICB6ZeG6IO95YGa44CCKiog6ICB6ZeG5Lmf5LuN5Y+v6Ieq5bex5om55YeGIEcw4oCTRzXjgIIKCua1geeoi++8mioqUE0g5a+r5a+p5qC45YyFIOKGkiDogIHpl4blm57nrZTlr6nmoLjljIXoo6HnmoTllY/poYzvvIjnrZTmoYjlr6vpgLIgREVDSVNJT05TLm1k77yJ4oaSIFBNIOa4heepuuOAjOW+heeiuuiqjeS6i+mgheOAjeS4puaJueWHhiDihpIg6ICB6ZeG55yL5aCx5ZGK77yM5LiN5ZCM5oSP5bCx5pKk6Yq3KirjgIJHNiDnlLHogIHpl4bnlKjkuIvpnaLnrKwgMiDnr4DnmoTmlrnlvI/mibnlh4bjgILpl5zljaHopoHkvp3luo/mibnlh4bvvIhHMSDpnIDopoEgRzAg5YWI5om55YeG77yJ44CCCgojIyMgUE0g5om55YeG77yIRzDigJNHNe+8iQoKLSBQTSDlnKjoh6rlt7HnmoQgdGVybWluYWwg5Z+36KGMIGBweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvZ2F0ZV9hcHByb3ZlLnB5IHBtLWFwcHJvdmUgPOWwiOahiD4gPEd4PmDjgILmqqLmn6Xot5/ogIHpl4bmibnlh4bkuIDmqKPvvIjlr6nmoLjljIXjgIHorYnmk5rmqpTmoYjjgIHlvoXnorroqo3kuovpoIXmuIXnqbrjgIHliY3kuIDpl5zlt7Lmibnlh4bvvInvvIzkvYYgKipQTSDkuI3og70gYC0tZm9yY2VgKirvvIzooqvmk4vkuIvlsLHopoHlm57loLHogIHpl4bjgIIKLSBgR0FURVMubWRgIOaJueWHhuS6uuiomOOAjFBN77yIb3JnYXJjaO+8ieOAje+8m2dpdCBjb21taXQg55SoIGBhaS1lbGVjdHJvbmljcyBnYXRlLWJvdGAg6Lqr5YiG77yM5LiN55So6ICB6ZeG55qE5ZCN5a2X44CCCi0g57Wm6ICB6ZeG55qE5aCx5ZGK77yaYHByb2plY3RzLzzlsIjmoYg+L3Jldmlld3MvZ2F0ZV9hcHByb3ZhbF9yZXBvcnRfPEd4Pl885pel5pyfPi5tZGDvvIjmibnlh4bnmoTmqpTmoYjoiIfpm5zmuYrlgLzjgIHlr6nmoLjljIXjgIHmkqTpirfmjIfku6TvvInvvIznvqTntYTkuZ/mnIPmlLbliLDpgJrnn6XjgIIKLSDlj6rmnIkgUE0g6IO95Z+36KGM77ya6IWz5pys5qqi5p+l5Z+36KGM6ICF5pivIG9yZ2FyY2ggcHJvZmlsZe+8jOWFtuS7liA0IOWAiyBBZ2VudCDnmoQgZGVueSDopo/liYfmk4sgYHBtLWFwcHJvdmVg44CCCgojIyMg6ICB6ZeG5pKk6Yq3CgotIOe+pOe1hO+8mmBAVHdQYVBhMDJfYm90IC9nYXRlIHJldm9rZSA85bCI5qGIPiA8R3g+YAotIGhlcm1lcyBjaGF077yaYCEvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL2dhdGVfYXBwcm92ZS5weSByZXZva2UgPOWwiOahiD4gPEd4PmAKLSDpgJnkuIDpl5zlkozkuYvlvozmiYDmnInlt7Lmibnlh4bnmoTpl5zljaHpg73mlLnlm57jgIzlvoXmibnlh4bjgI3vvIzoqJjlnKggYGxvZ3MvZ2F0ZV9hcHByb3ZhbHMuanNvbmxg44CBZ2l0IGNvbW1pdOOAgemAmuefpee+pOe1hOOAggoKIyMjIDEuIOWvqeaguOWMhQoK5p+Q5LiA6Zec55qE6I2J56i/6b2K5LqG77yMUE0g5pyD5ZyoIGBwcm9qZWN0cy885bCI5qGIPi9yZXZpZXdzL2dhdGVfcmV2aWV3XzxHeD5fdjzniYg+Xzzml6XmnJ8+Lm1kYCDlr6vkuIDpoIHlr6nmoLjljIXvvIjnr4TmnKwgYHRlbXBsYXRlcy9nYXRlX3Jldmlld190ZW1wbGF0ZS5tZGDvvInvvIzlhaflrrnvvJoKCi0g6YCZ5qyh6KaB5om55YeG5LuA6bq8Ci0g6KaB55yL55qE5qqU5qGI77yI5pyA5aSaIDUg5YCL77yJCi0g5qqi5p+l5riF5Zau77yI6YCa6YGOIC8g5LiN6YCa6YGOIC8g5pyq6amX6K2J77yJCi0g6ICB6ZeG6KaB5YWI5Zue562U55qE5ZWP6aGM77yI5q+P6aGM6ZmEIFBNIOW7uuitsO+8iQotIOW3suefpemiqOmaqgoK5Lmf5Y+v5Lul5Li75YuV6KaB77yaYEBUd1BhUGEwMl9ib3Qg6KuL5L6d56+E5pys5a+rIDzlsIjmoYg+IOeahCBHMCDlr6nmoLjljIVgCgojIyMgMi4g5om55YeGCgoqKuWFiOeci+WGjeaJuSoq77ya6YCB5Ye65om55YeG5YmN77yM5YWI55SoIGBzaG93YCDnnIvpgJnmrKHmnIPmibnlh4blk6rkupvmqpTmoYjjgIHpgoTmnInku4DpurzmspLop6PmsbrvvJoKCi0g576k57WE77yaYEBUd1BhUGEwMl9ib3QgL2dhdGUgc2hvdyA85bCI5qGIPiA8R3g+YAotIGhlcm1lcyBjaGF077yaYCEvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL2dhdGVfYXBwcm92ZS5weSBzaG93IDzlsIjmoYg+IDxHeD5gCgpgc2hvd2Ag5pyD5YiX5Ye677ya6YCZ5LiA6Zec5om55YeG55qE5oSP5oCd44CB5pyD6KKr5om55YeG55qE5qqU5qGI77yIR0FURVMubWTjgIxBSSDojYnnqL8gLyDorYnmk5rjgI3mrITliJfnmoTmqpTmoYjvvIzpmYTpm5zmuYrlgLzvvInjgIHlr6nmoLjljIXjgIHlvoXnorroqo3kuovpoIXvvIzku6Xlj4rpgoTkuI3lu7rorbDmibnlh4bnmoTljp/lm6DjgIIKCueiuuWumuW+jOWGjeaJueWHhu+8mgoKfCDmlrnlvI8gfCDlnKjlk6roo6EgfCDovLjlhaUgfAp8LS0tfC0tLXwtLS18Cnwg576k57WE5oyH5LukIHwgVGVsZWdyYW0g576k57WEIFByb0Jpek9yZ0FyY2ggfCBgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBhcHByb3ZlIDzlsIjmoYg+IDxHeD5gIHwKfCBgIWAg5oyH5LukIHwgYGhlcm1lcyBjaGF0IC0tcHJvZmlsZSBvcmdhcmNoYCB8IGAhL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdG9vbHMvc2NyaXB0cy9nYXRlX2FwcHJvdmUucHkgYXBwcm92ZSA85bCI5qGIPiA8R3g+YCB8CgoqKuacg+iiq+aTi+S4i+eahOaDheazgSoq77yI6KaB5om55YeG6KuL5Zyo5oyH5Luk5pyA5b6M5YqgIGAtLWZvcmNlYO+8jOe0gOmMhOacg+aomeOAjOW8t+WItuaJueWHhuOAjeS4puiomOS4i+eVtuaZguaykuino+axuueahOS6i++8ie+8mgoKLSDmspLmnInlr6nmoLjljIUKLSDjgIxBSSDojYnnqL8gLyDorYnmk5rjgI3mrITmspLmnInliJfmqpTmoYjvvIzmiJbliJfnmoTmqpTmoYjmib7kuI3liLAKLSDjgIzlvoXnorroqo3kuovpoIXjgI3pgoTmspLmuIXnqboKCuWJjeS4gOmXnOmChOaykuaJueWHhuaZgu+8jOWKoCBgLS1mb3JjZWAg5Lmf5LiN6IO95om55YeG44CCCgrmn6Xlhajpg6jpl5zljaHni4DmhYvvvIjkuI3mnIPmlLnku7vkvZXmnbHopb/vvInvvJoKCi0g576k57WE77yaYEBUd1BhUGEwMl9ib3QgL2dhdGUgc3RhdHVzIDzlsIjmoYg+YAotIGhlcm1lcyBjaGF077yaYCEvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL2dhdGVfYXBwcm92ZS5weSBzdGF0dXMgPOWwiOahiD5gCgrkvovvvJpgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBzaG93IGVzcDMyczMtYmFyY29kZS1zY2FubmVyIEcwYCDihpIg55yL5a6MIOKGkiBgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBhcHByb3ZlIGVzcDMyczMtYmFyY29kZS1zY2FubmVyIEcwYAoK5rOo5oSP77yaCgotIOe+pOe1hOaMh+S7pCoq6KaB5a+r5oiQIGBAVHdQYVBhMDJfYm90IC9nYXRlIC4uLmAqKu+8iOWFiCBAIOWGjeepuuS4gOagvOWvqyBgL2dhdGVg77yb576k57WE6Kit5a6aIGByZXF1aXJlX21lbnRpb25g77yJ44CCMjAyNi0xMi0wOCDlr6bmuKwgYC9nYXRlQFR3UGFQYTAyX2JvdCAuLi5gIOmAmeeoruWvq+azleaUtuS4jeWIsOOAgueUqCBgL2dhdGVg77yM5LiN5pivIGAvYXBwcm92ZWDvvIhgL2FwcHJvdmVgIOaYryBIZXJtZXMg5YWn5bu655qE5Y2x6Zqq5oyH5Luk5om55YeG77yJ44CCCi0gYCFgIOaMh+S7pOmWi+mgreeahCBgIWAg5Luj6KGo55Sx5L2g55u05o6l5Z+36KGM77yM5LiN57aT6YGOIEFJ77yb6Lev5b6R6KaB5a+r5a6M5pW077yM5LiN6IO955SoIGB+YOOAggoK5q+P5qyh5om55YeG5pyD77yaCgoxLiDlnKggYEdBVEVTLm1kYCDloavjgIzlt7Lmibnlh4bjgI3jgIHmibnlh4bkurrvvIhBbGV4IENoaWFuZyDmiJYgUE3vvIhvcmdhcmNo77yJ77yJ44CB5pel5pyfCjIuIOWcqCBgcHJvamVjdHMvPOWwiOahiD4vbG9ncy9nYXRlX2FwcHJvdmFscy5qc29ubGAg6KiY5LiA562G77yI5pmC6ZaT44CB566h6YGT44CBVGVsZWdyYW0g6KiK5oGv57eo6Jmf44CB5a+p5qC45YyF5ZKM5q+P5YCL6KKr5om55YeG5qqU5qGI55qE6Zuc5rmK5YC844CB5piv5ZCm5by35Yi25om55YeG77yJCjMuIGdpdCBjb21taXQKNC4g5Zyo576k57WE6YCa55+l77yI5YiX5Ye66KKr5om55YeG55qE5qqU5qGI77yJCgojIyMgMy4g5oCO6bq856K65L+d5om55YeG5qyK6ZmQ77yI6ICB6ZeG77yaRzDigJNHNiDoiIfmkqTpirfvvJtQTe+8mkcw4oCTRzXvvIkKCi0g576k57WE5oyH5Luk77ya5aSW5o6bIGB0b29scy9wbHVnaW5zL2dhdGUtYXBwcm92YWxg77yI5Y+q5ZyoIG9yZ2FyY2gg5ZWf55So77yJ5qqi5p+l55m86KiK6ICFIFRlbGVncmFtIElEIOaYr+iAgemXhuOAgeS4jeaYryBib3TjgIHogIzkuJTkvoboh6rpgJnlgIvnvqTntYTjgIIKLSBgIWAg5oyH5Luk77ya6IWz5pys6KaB5rGC5pyJ57WC56uv5qmf77ybQWdlbnQg55qEIHRlcm1pbmFsIOW3peWFt+iIhyBnYXRld2F5IOmDveaykuaciee1guerr+apn++8jOWft+ihjOacg+iiq+aLkue1leOAggotIFBNIOeahCBgcG0tYXBwcm92ZWDvvJrohbPmnKzmqqLmn6UgYEhFUk1FU19IT01FYCDmmK8gb3JnYXJjaCBwcm9maWxl77yM5LiN5o6l5Y+XIEc244CB5LiN5o6l5Y+XIGAtLWZvcmNlYO+8m+WFtuS7liBBZ2VudCDnmoQgYGFwcHJvdmFscy5kZW55YCDmk4sgYCpwbS1hcHByb3ZlKmDjgIIKLSBBZ2VudCDlkozogIHpl4bmmK/lkIzkuIDlgIvns7vntbHluLPomZ/vvIzmqqLmn6Xlj6/ku6XooqvliLvmhI/lgb3pgKDvvIzmiYDku6XnnJ/mraPnmoTpmLLnt5rmmK/mibnlh4bntIDpjITjgIFnaXQg5ZKM576k57WE6YCa55+l44CCYHN0YXR1c2Ag5pyD5qiZ5Ye644CM5bey5om55YeG44CN5L2G5rKS5pyJ5om55YeG57SA6YyE55qE6Zec5Y2h77yI5L6L5aaC6KKr5omL5YuV5pS56YGO77yJ44CCCi0g5LiN5bu66K2w55u05o6l57eo6LyvIGBHQVRFUy5tZGAg5pS554uA5oWL77yM5Zug54K65LiN5pyD55WZ5LiL5om55YeG57SA6YyE44CCCgojIyDmnI3li5nnrqHnkIYKCmBgYApzeXN0ZW1jdGwgLS11c2VyIHN0YXR1cyAgaGVybWVzLWdhdGV3YXktb3JnYXJjaCAgICAgICAgICAjIOeLgOaFiwpzeXN0ZW1jdGwgLS11c2VyIHJlc3RhcnQgaGVybWVzLWdhdGV3YXktPHByb2ZpbGU+ICAgICAgICAgIyDph43llZ8Kam91cm5hbGN0bCAtLXVzZXIgLXUgaGVybWVzLWdhdGV3YXktPHByb2ZpbGU+IC1uIDUwICAgICAgICMg5pel6KqMCmNhdCB+Ly5oZXJtZXMvcHJvZmlsZXMvPHByb2ZpbGU+L2dhdGV3YXlfc3RhdGUuanNvbiAgICAgICAjIFRlbGVncmFtIOmAo+e3mueLgOaFiwp0YWlsIH4vLmhlcm1lcy9ib3QtcmVsYXktZ3VhcmQvZGVjaXNpb25zLmxvZyAgICAgICAgICAgICAgIyDnvqTntYTkuqTmo5LntIDpjIQKaGVybWVzIC0tcHJvZmlsZSBvcmdhcmNoIGRvY3RvciAgICAgICAgICAgICAgICAgICAgICAgICAgICMg6Ki65pa3CmBgYAoKIyMg55uu6YyECgp8IOebrumMhCB8IOWFp+WuuSB8CnwtLS18LS0tfAp8IGBhZ2VudHMvYCB8IDUg5YCL6KeS6Imy6Kit5a6aIHwKfCBgc2tpbGxzL2AgfCDlhbHnlKggc2tpbGzvvIhgYWktZWxlY3Ryb25pY3Mtd29ya2Zsb3dg77yJ77yM57aT5ZCEIHByb2ZpbGUgYHNraWxscy5leHRlcm5hbF9kaXJzYCDovInlhaUgfAp8IGBtY3AvYCB8IE1DUCDmuIXllq7oiIfoqZXkvLDvvIhFYXN5RURBIE1DUO+8mmVsZWN0cm9uaWNzIOeVq+WOn+eQhuWcluOAgXBjYiDnlasgUENC77yJIHwKfCBgdG9vbHMvc2NyaXB0cy9gIHwgYG5ld19wcm9qZWN0LnNoYOOAgWBiYWNrdXAuc2hg44CBYGdlbl9hZ2VudHMucHlg44CBYHBoYXNlNV90ZXN0LnNoYOOAgWBzY2FkX3JlbmRlci5weWDjgIFgZnJlZWNhZF9jaGVjay5weWDjgIFgbWZnX2NoZWNrLnB5YOOAgWBta19tZmdfZml4dHVyZS5weWDjgIFgcGFydF9sb29rdXAucHlg44CBYGxvY2suc2hg44CBYGdhdGVfYXBwcm92ZS5weWAgfAp8IGB0b29scy9wbHVnaW5zL2AgfCBIZXJtZXMg5aSW5o6b77yaYGdhdGUtYXBwcm92YWxg77yI576k57WEIGAvZ2F0ZWAg5om55YeG77yM6YCj57WQ5YiwIG9yZ2FyY2ggcHJvZmlsZe+8iSB8CnwgYHRvb2xzL3B5dGhvbi9g44CBYHRvb2xzL25vZGUvYCB8IOmgkOeVmSB8CnwgYHRlbXBsYXRlcy9gIHwgYGdhdGVfcmV2aWV3X3RlbXBsYXRlLm1kYO+8iOWvqeaguOWMheevhOacrO+8ie+8m+mcgOaxguOAgUJPTeOAgeijvemAoOevhOacrO+8iOmgkOeVme+8iSB8CnwgYHByb2plY3RzL1BST0pFQ1RfVEVNUExBVEUvYCB8IOaWsOWwiOahiOevhOacrO+8iDAw4oCTMDjjgIFyZXZpZXdz44CBbG9nc+OAgUdBVEVTLm1k44CBREVDSVNJT05TLm1k77yJIHwKfCBgcHJvamVjdHMvPG5hbWU+L2AgfCDlsIjmoYjvvJtgX2NhZF90ZXN0cy9gIOaYryBDQUQg5a6J6KOd5ris6KmmIHwKfCBgZGVwbG95bWVudC9gIHwg55uk6bue44CB6KiI55Wr44CB5a6J6KOd57SA6YyE44CB6amX5pS244CB5Zue5b6pIHwKfCBgZG9jcy9gIHwg6KaP5qC85pu444CBYG1lbW9yeS5tZGAg5bel5L2c57SA6YyEIHwKfCBgbG9ncy9gIHwg5bel5L2c56uZ5bGk57Sa5ris6Kmm57SA6YyEIHwKCiMjIOW3peeoi+i7n+mrlAoKfCDou5/pq5QgfCDniYjmnKwgfCDllZ/li5UgLyBDTEkgfAp8LS0tfC0tLXwtLS18CnwgRWFzeUVEQSBQcm8gfCA0LjEuMTE3IHwgYGVhc3llZGEtcHJvYO+8m0NMSe+8mmBlYXN5ZWRhLXBybyAtLWhlbHBg44CBYGRvY3RvcmDjgIFgb3BlbiAtLWhlYWRsZXNzIHRydWVg44CBYGRvYyBhcGlgIHwKfCBGcmVlQ0FEIHwgMS4xLjTvvIhzbmFw77yJIHwgYGZyZWVjYWRg77yb54Sh5LuL6Z2i77yaYGZyZWVjYWQuY21kIHNjcmlwdC5weWAgfAp8IE9wZW5TQ0FEIHwgMjAyMS4wMSB8IGBvcGVuc2NhZCAtbyBvdXQuc3RsIGluLnNjYWRgIHwKfCBCbGVuZGVyIHwgNS4wLjEgfCBgYmxlbmRlciAtYiAtLXB5dGhvbiBzY3JpcHQucHlgIHwKCiMjIOe2reitt+WJjeino+mOlgoKYHNraWxscy9g44CBYGFnZW50cy9g44CBYHRvb2xzL3NjcmlwdHMvYOOAgWB0b29scy9wbHVnaW5zL2DjgIFgUFJPSkVDVF9SVUxFUy5tZGAg5bmz5pmC5ZSv6K6A77yM6Ziy5q2iIEFnZW50IOaUueiHquW3seeahOimj+WJh+aIluW3peWFt+OAgue2reitt+aZgu+8mgoKYGBgCnRvb2xzL3NjcmlwdHMvbG9jay5zaCB1bmxvY2sgICAjIOaUueWujOiomOW+lwp0b29scy9zY3JpcHRzL2xvY2suc2gKYGBgCgpBZ2VudCDnlKggYHNraWxsX21hbmFnZWAg55qE5a+r5YWl5pyD6YCy5pqr5a2Y77yIYHNraWxscy53cml0ZV9hcHByb3ZhbGDvvInvvIzlnKggQ0xJIC8gVGVsZWdyYW0g55SoIGAvc2tpbGxzIHBlbmRpbmdg44CBYC9za2lsbHMgZGlmZiA8aWQ+YOOAgWAvc2tpbGxzIGFwcHJvdmUgPGlkPmAg5oiWIGAvc2tpbGxzIHJlamVjdCA8aWQ+YCDomZXnkIbjgIIKCiMjIOWCmeS7veiIh+WbnuW+qQoKLSDos4fmlpnvvJpgdG9vbHMvc2NyaXB0cy9iYWNrdXAuc2hg77yI6Ly45Ye65YiwIGBiYWNrdXBzL2DvvIzkv53nlZkgMTQg5Lu977yJ44CCCi0g5Zue5b6p77yaYGRlcGxveW1lbnQvcm9sbGJhY2subWRg44CCCg==
+# AI 電子產品研發工作站
+
+Hermes Agent（v0.20.1）為主控中心，由 5 個 Agent 協作電子產品開發。本機：Ubuntu 26.04.1 LTS。
+**這是第一階段基礎環境**：Agent 只產出草稿；電路、PCB、外殼、製造資料都要老闆在 G0–G6 關卡批准。規則見 `PROJECT_RULES.md`。
+
+## Agent
+
+| 角色 | Hermes profile | Telegram | 角色設定 |
+|---|---|---|---|
+| Electronics Project Manager | orgarch | @TwPaPa02_bot | `agents/product-manager.md`（手寫） |
+| Electronics Design | orgarch-rd | @PbOrgarchRd_bot | `agents/electronics-design.md` |
+| PCB Design | orgarch-product | @PbOrgarchProduct_bot | `agents/pcb-design.md` |
+| Mechanical CAD | orgarch-ceo | @PbOrgarchCeo_bot | `agents/mechanical-cad.md` |
+| Manufacturing / QA | orgarch-qa | @PbOrgarchQa_bot | `agents/manufacturing-qa.md` |
+
+**MS-7A37 的 profile 名稱（2026-12-17 起）**：`orgarch-pm`（PM）、`orgarch-hw`（electronics）、`orgarch-pcb`（PCB）、`orgarch-me`（機構）、`orgarch-sw`（韌體）、`orgarch-qa`（製造）。由 `host_overrides.json` 的 `profile_names` 設定、`tools/scripts/profile_names.py` 對照；程式內部仍以原本的 id（`orgarch`、`orgarch-rd`…）當角色代號，工作站沒有這個設定，沿用原名。輸入大寫也可以（`hermes chat --profile orgarch-PM`），Hermes 會轉成小寫。
+
+4 份專業角色由 `tools/scripts/gen_agents.py souls` 產生，**請改產生器，不要直接改 md**。模型：MiniMax-M2.7（雲端）。
+
+## 日常使用
+
+- **Telegram 群組** ProBizOrgArch（thread 1）：`@TwPaPa02_bot <需求>`。順序 PM → electronics → pcb → mechanical → manufacturing → PM 收斂。
+  - 連線測試：`@TwPaPa02_bot 連線測試`（要在**群組**發，私訊不會觸發交棒）。
+  - Agent 要執行指令時會跳審核按鈕，請選「**允許一次**」，看過內容再按（不要選「本 session 允許」，2026-12-03 起撤回這個建議）；300 秒沒按會自動拒絕。
+- **私訊**單一 bot：適合補做某份草稿。
+- **終端機**：`hermes --profile orgarch chat`。非互動（`-q`）時用 `-t file,skills` 限制工具，避免卡在審核。
+  - 在 hermes chat 裡 `~` 是 profile 家目錄（`~/.hermes/profiles/<p>/home`），**指令一律寫完整路徑** `/home/alex_chiang/...`。
+- 新專案：`tools/scripts/new_project.sh <name>`（英數、`-`、`_`），建好後跑 `gen_agents.py roots` 並重啟 gateway。
+- 審核與批准：見下一節。
+
+## 關卡審核與批准（G0–G6）
+
+**2026-12-10 起：G0–G5 由 PM 批准並向老闆報告；G6（花錢下單）與撤銷批准只有老闆能做。** 老闆也仍可自己批准 G0–G5。
+
+流程：**PM 寫審核包 → 老闆回答審核包裡的問題（答案寫進 DECISIONS.md）→ PM 清空「待確認事項」並批准 → 老闆看報告，不同意就撤銷**。G6 由老闆用下面第 2 節的方式批准。關卡要依序批准（G1 需要 G0 先批准）。
+
+### PM 批准（G0–G5）
+
+- PM 在自己的 terminal 執行 `python3 /home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py pm-approve <專案> <Gx>`。檢查跟老闆批准一樣（審核包、證據檔案、待確認事項清空、前一關已批准），但 **PM 不能 `--force`**，被擋下就要回報老闆。
+- `GATES.md` 批准人記「PM（orgarch）」；git commit 用 `ai-electronics gate-bot` 身分，不用老闆的名字。
+- 給老闆的報告：`projects/<專案>/reviews/gate_approval_report_<Gx>_<日期>.md`（批准的檔案與雜湊值、審核包、撤銷指令），群組也會收到通知。
+- 只有 PM 能執行：腳本檢查執行者是 orgarch profile，其他 4 個 Agent 的 deny 規則擋 `pm-approve`。
+
+### 老闆撤銷
+
+- 群組：`@TwPaPa02_bot /gate revoke <專案> <Gx>`
+- hermes chat：`!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py revoke <專案> <Gx>`
+- 這一關和之後所有已批准的關卡都改回「待批准」，記在 `logs/gate_approvals.jsonl`、git commit、通知群組。
+
+### 1. 審核包
+
+某一關的草稿齊了，PM 會在 `projects/<專案>/reviews/gate_review_<Gx>_v<版>_<日期>.md` 寫一頁審核包（範本 `templates/gate_review_template.md`），內容：
+
+- 這次要批准什麼
+- 要看的檔案（最多 5 個）
+- 檢查清單（通過 / 不通過 / 未驗證）
+- 老闆要先回答的問題（每題附 PM 建議）
+- 已知風險
+
+也可以主動要：`@TwPaPa02_bot 請依範本寫 <專案> 的 G0 審核包`
+
+### 2. 批准
+
+**先看再批**：送出批准前，先用 `show` 看這次會批准哪些檔案、還有什麼沒解決：
+
+- 群組：`@TwPaPa02_bot /gate show <專案> <Gx>`
+- hermes chat：`!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py show <專案> <Gx>`
+
+`show` 會列出：這一關批准的意思、會被批准的檔案（GATES.md「AI 草稿 / 證據」欄列的檔案，附雜湊值）、審核包、待確認事項，以及還不建議批准的原因。
+
+確定後再批准：
+
+| 方式 | 在哪裡 | 輸入 |
+|---|---|---|
+| 群組指令 | Telegram 群組 ProBizOrgArch | `@TwPaPa02_bot /gate approve <專案> <Gx>` |
+| `!` 指令 | `hermes chat --profile orgarch` | `!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py approve <專案> <Gx>` |
+
+**會被擋下的情況**（要批准請在指令最後加 `--force`，紀錄會標「強制批准」並記下當時沒解決的事）：
+
+- 沒有審核包
+- 「AI 草稿 / 證據」欄沒有列檔案，或列的檔案找不到
+- 「待確認事項」還沒清空
+
+前一關還沒批准時，加 `--force` 也不能批准。
+
+查全部關卡狀態（不會改任何東西）：
+
+- 群組：`@TwPaPa02_bot /gate status <專案>`
+- hermes chat：`!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py status <專案>`
+
+例：`@TwPaPa02_bot /gate show esp32s3-barcode-scanner G0` → 看完 → `@TwPaPa02_bot /gate approve esp32s3-barcode-scanner G0`
+
+注意：
+
+- 群組指令**要寫成 `@TwPaPa02_bot /gate ...`**（先 @ 再空一格寫 `/gate`；群組設定 `require_mention`）。2026-12-08 實測 `/gate@TwPaPa02_bot ...` 這種寫法收不到。用 `/gate`，不是 `/approve`（`/approve` 是 Hermes 內建的危險指令批准）。
+- `!` 指令開頭的 `!` 代表由你直接執行，不經過 AI；路徑要寫完整，不能用 `~`。
+
+每次批准會：
+
+1. 在 `GATES.md` 填「已批准」、批准人（Alex Chiang 或 PM（orgarch））、日期
+2. 在 `projects/<專案>/logs/gate_approvals.jsonl` 記一筆（時間、管道、Telegram 訊息編號、審核包和每個被批准檔案的雜湊值、是否強制批准）
+3. git commit
+4. 在群組通知（列出被批准的檔案）
+
+### 3. 怎麼確保批准權限（老闆：G0–G6 與撤銷；PM：G0–G5）
+
+- 群組指令：外掛 `tools/plugins/gate-approval`（只在 orgarch 啟用）檢查發訊者 Telegram ID 是老闆、不是 bot、而且來自這個群組。
+- `!` 指令：腳本要求有終端機；Agent 的 terminal 工具與 gateway 都沒有終端機，執行會被拒絕。
+- PM 的 `pm-approve`：腳本檢查 `HERMES_HOME` 是 orgarch profile，不接受 G6、不接受 `--force`；其他 Agent 的 `approvals.deny` 擋 `*pm-approve*`。
+- Agent 和老闆是同一個系統帳號，檢查可以被刻意偽造，所以真正的防線是批准紀錄、git 和群組通知。`status` 會標出「已批准」但沒有批准紀錄的關卡（例如被手動改過）。
+- 不建議直接編輯 `GATES.md` 改狀態，因為不會留下批准紀錄。
+
+## 服務管理
+
+```
+systemctl --user status  hermes-gateway-orgarch          # 狀態
+systemctl --user restart hermes-gateway-<profile>         # 重啟
+journalctl --user -u hermes-gateway-<profile> -n 50       # 日誌
+cat ~/.hermes/profiles/<profile>/gateway_state.json       # Telegram 連線狀態
+tail ~/.hermes/bot-relay-guard/decisions.log              # 群組交棒紀錄
+hermes --profile orgarch doctor                           # 診斷
+```
+
+## 目錄
+
+| 目錄 | 內容 |
+|---|---|
+| `agents/` | 5 個角色設定 |
+| `skills/` | 共用 skill（`ai-electronics-workflow`），經各 profile `skills.external_dirs` 載入 |
+| `mcp/` | MCP 清單與評估（EasyEDA MCP：electronics 畫原理圖、pcb 畫 PCB） |
+| `tools/scripts/` | `new_project.sh`、`backup.sh`、`gen_agents.py`、`phase5_test.sh`、`scad_render.py`、`freecad_check.py`、`mfg_check.py`、`mk_mfg_fixture.py`、`part_lookup.py`、`lock.sh`、`gate_approve.py` |
+| `tools/plugins/` | Hermes 外掛：`gate-approval`（群組 `/gate` 批准，連結到 orgarch profile） |
+| `tools/python/`、`tools/node/` | 預留 |
+| `templates/` | `gate_review_template.md`（審核包範本）；需求、BOM、製造範本（預留） |
+| `projects/PROJECT_TEMPLATE/` | 新專案範本（00–08、reviews、logs、GATES.md、DECISIONS.md） |
+| `projects/<name>/` | 專案；`_cad_tests/` 是 CAD 安裝測試 |
+| `deployment/` | 盤點、計畫、安裝紀錄、驗收、回復 |
+| `docs/` | 規格書、`memory.md` 工作紀錄 |
+| `logs/` | 工作站層級測試紀錄 |
+
+## 工程軟體
+
+| 軟體 | 版本 | 啟動 / CLI |
+|---|---|---|
+| EasyEDA Pro | 4.1.117 | `easyeda-pro`；CLI：`easyeda-pro --help`、`doctor`、`open --headless true`、`doc api` |
+| FreeCAD | 1.1.4（snap） | `freecad`；無介面：`freecad.cmd script.py` |
+| OpenSCAD | 2021.01 | `openscad -o out.stl in.scad` |
+| Blender | 5.0.1 | `blender -b --python script.py` |
+
+## 維護前解鎖
+
+`skills/`、`agents/`、`tools/scripts/`、`tools/plugins/`、`PROJECT_RULES.md` 平時唯讀，防止 Agent 改自己的規則或工具。維護時：
+
+```
+tools/scripts/lock.sh unlock   # 改完記得
+tools/scripts/lock.sh
+```
+
+Agent 用 `skill_manage` 的寫入會進暫存（`skills.write_approval`），在 CLI / Telegram 用 `/skills pending`、`/skills diff <id>`、`/skills approve <id>` 或 `/skills reject <id>` 處理。
+
+## 備份與回復
+
+- 資料：`tools/scripts/backup.sh`（輸出到 `backups/`，保留 14 份）。
+- 回復：`deployment/rollback.md`。

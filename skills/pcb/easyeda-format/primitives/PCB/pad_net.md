@@ -1,1 +1,54 @@
-IyBUUGFkTmV0V2lyZQoKPiDov5Tlm54gW1BDQiDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCgojIyDlrprkuYkKCueEiuebmOWunuS+i+e9kee7nOaYoOWwhAoKKirkuI3mmK/nlLvluIPkuIrnmoTlm77lhYMqKu+8jOiAjOaYr+S4gOW8oOOAjCoq5Zmo5Lu25a6e5L6L55qE54SK55uYIOKGlCDnvZHnu5wqKuOAjeeahOaYoOWwhOihqO+8jOS4gOihjOS4gOadoQrvvIhgdHlwZToiUEFEX05FVCJg77yJ77ya55SoIGBjb21wb25lbnRJZGDvvIjlhYPku7booYwgaWTvvIkrIGBwYWROdW1g77yI54SK55uY57yW5Y+377yJKwpgcGFkSWRg77yI54SK55uY5Zyo5bCB6KOF5YaF55qE5bGA6YOoIGlk77yJ5a6a5L2N5Yiw5YW35L2T54SK55uY77yM5YaN57uZ5Ye65a6D5bGe5LqO5ZOq5Liq572R57uc77yIYHBhZE5ldGDvvInjgIIKCuW8leiEmumVv+W6piBgcGFkTGVuYCDkuI7kvKDmkq3lu7bov58gYHByb3BhZ2F0aW9uRGVsYXlgIOS5n+iusOWcqOi/memHjO+8jOS+m+etiemVvyAvIOaXtuW6j+WIhuaekOeUqOOAggoK44CQ6IGU5Yqo5aKe5Yigwrflv4XpobvmiJDnu4Tmk43kvZzjgJHlroPkuI4gYENPTVBPTkVOVGDjgIFgQVRUUmAg5ZCM5bGe5LiA5Liq55Sf5ZG95ZGo5pyf77yaCioq5paw5aKeIENPTVBPTkVOVCDml7bopoHkuIDlubblhpnlh7rlroPnmoQgUEFEX05FVO+8jOWIoOmZpCBDT01QT05FTlQg5pe26KaB5LiA5bm25Yig6ZmkKioK77yI6K+m6KeBIFtUTVBjYkNvbXBvbmVudF0oLi9jb21wb25lbnQubWQpIOeahOivtOaYju+8ieOAggoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKumUruW8jyBpZCoqIOKAlOKAlCDnm5jkuIrmmK/mlbDnu4TkuLIKYFsiUEFEX05FVCIsIOWFg+S7tiBpZCwg54SK55uY57yW5Y+3LCDlsIHoo4XlhoXlsYDpg6ggaWRdYO+8jOWbm+auteWQhOacieWQq+S5ie+8iOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKe+8ie+8mgoqKuesrCAxIOautSoqIGAiUEFEX05FVCJgIOaYr+WbuuWumuWJjee8gO+8myoq56ysIDJ+NCDmrrUqKuWIhuWIq+aYryBgY29tcG9uZW50SWRgIC8gYHBhZE51bWAgLyBgcGFkSWRgCu+8iGBwYWRJZGAg5Y+v5Li656m65Liy77yJ44CCCuKaoO+4jyAqKui/meS4ieauteWPquWtmOWcqOS6jiBpZCDph4zvvIzovb3ojbfph4zkuI3kvJrlho3lhpnkuIDpgY0qKiDigJTigJQg5YaZ55uY5pe25YWI5oqK5a6D5Lus57yW6L+bIGlk44CB5YaN5LuO6L296I236YeM5Yig5o6J77yMCuivu+ebmOaXtueUseino+eggeerr+S7jiBpZCDlm57loavjgIIqKuWIq+aMieOAjDE2IOS9jSBoZXjjgI3ljrvorqTlroPnmoQgaWTvvIzlroPmmK/kuKogSlNPTiDmlbDnu4TkuLIqKuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHBhcnRpdGlvbklkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIFx8IG51bGwgfCAgfCAtIHwg5omA5bGe5YiG5Yy657yW5Y+377yM5Li6bnVsbOihqOekuuaXoOWIhuWMuu+8mioq5YC85pivIGBQQVJUSVRJT05gIOihjOeahOWkluWjsyBgaWRgKirvvIjlm77lhYMgaWTvvIzkuI3mmK8gdXVpZO+8iSB8CnwgcGFkTmV0IHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg572R57uc5ZCNIHwKfCBwYWRMZW4gfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDlvJXohJrplb/luqbvvIhtaWzvvIkgfAp8IHByb3BhZ2F0aW9uRGVsYXkgfCBgbnVtYmVyYCB8ICB8IC0gfCDkvKDmkq3lu7bov5/vvIwzLjMrIOaWsOWinu+8mioq5Y2V5L2NIHBz77yI55qu56eS77yJKirjgIIg6KGo56S66K+l54SK55uY77yI572R57uc6IqC54K577yJ5a+55omA5bGe572R57uc5oC75bu26L+f55qE6LSh54yu77yM5LiOIGBwYWRMZW5gIOS4gOi1t+WPguS4juetiemVvy/ml7bluo/liIbmnpDjgIIg6buY6K6kIDAg6KGo56S65LiN6aKd5aSW6LSh54yu5bu26L+f44CCIHwKfCBhdHRyc01hcCB8IGB7IFtrZXk6IHN0cmluZ106IGFueSB9YCB8ICB8IC0gfCDoh6rlrprkuYnlsZ7mgKcgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGFkLW5ldC13aXJlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcGFkTmV0YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhZExlbmA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1wYWQtbmV0LXdpcmUubWQpCgo=
+# TPadNetWire
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+焊盘实例网络映射
+
+**不是画布上的图元**，而是一张「**器件实例的焊盘 ↔ 网络**」的映射表，一行一条
+（`type:"PAD_NET"`）：用 `componentId`（元件行 id）+ `padNum`（焊盘编号）+
+`padId`（焊盘在封装内的局部 id）定位到具体焊盘，再给出它属于哪个网络（`padNet`）。
+
+引脚长度 `padLen` 与传播延迟 `propagationDelay` 也记在这里，供等长 / 时序分析用。
+
+【联动增删·必须成组操作】它与 `COMPONENT`、`ATTR` 同属一个生命周期：
+**新增 COMPONENT 时要一并写出它的 PAD_NET，删除 COMPONENT 时要一并删除**
+（详见 [TMPcbComponent](./component.md) 的说明）。
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串
+`["PAD_NET", 元件 id, 焊盘编号, 封装内局部 id]`，四段各有含义（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：
+**第 1 段** `"PAD_NET"` 是固定前缀；**第 2~4 段**分别是 `componentId` / `padNum` / `padId`
+（`padId` 可为空串）。
+⚠️ **这三段只存在于 id 里，载荷里不会再写一遍** —— 写盘时先把它们编进 id、再从载荷里删掉，
+读盘时由解码端从 id 回填。**别按「16 位 hex」去认它的 id，它是个 JSON 数组串**。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| padNet | `string` | ✓ | - | 网络名 |
+| padLen | `number` | ✓ | - | 引脚长度（mil） |
+| propagationDelay | `number` |  | - | 传播延迟，3.3+ 新增：**单位 ps（皮秒）**。 表示该焊盘（网络节点）对所属网络总延迟的贡献，与 `padLen` 一起参与等长/时序分析。 默认 0 表示不额外贡献延迟。 |
+| attrsMap | `{ [key: string]: any }` |  | - | 自定义属性 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pad-net-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `padNet`: 必需字段 |
+| required | ERROR | `padLen`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-pad-net-wire.md)
+

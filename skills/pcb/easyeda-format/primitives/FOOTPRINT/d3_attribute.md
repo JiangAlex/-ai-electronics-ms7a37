@@ -1,1 +1,56 @@
-IyBURDNBdHRyaWJ1dGUKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgozZCDlj7PkvqfpnaLmnb/lsZ7mgKcKCuS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKirvvIhgdHlwZToiRDNfQVRUUklCVVRFImDvvInvvIzlr7nlupQgKiozRCDop4blm77lj7PkvqflsZ7mgKfpnaLmnb8qKuS4iueahOmCo+e7hArlpJbop4Lorr7nva7vvJrln7rmnb/mnZDotKjkuI7kuJ3ljbDlt6XoibrvvIzmnb/lrZAgLyDnhIrnm5jllrfplYAgLyDog4zmma/kuInnp43popzoibLvvIzlsYLlj5HmlaPvvIwK5Lul5Y+K5Z+65p2/55u45a+55aSW5aOz5bqV6Z2i55qE6auY5bqm44CCCgrimqDvuI8g5a6DKirkuI3mmK/lm77lhYMqKu+8muayoeacieWxguOAgeayoeacieWdkOagh++8jOS5nyoq5LiN5pS55Y+Y5Lu75L2VIDJEIOWbvuWFg+aVsOaNrioq77yM5Y+q5b2x5ZONIDNEIOS+p+eahOWRiOeOsOOAggrliKvkuI7mj4/ov7Dnq4vkvZPlpJblo7Plh6DkvZXnmoQgW1RQY2JTaGVsbF0oLi9zaGVsbC5tZCkg5re35Li65LiA6LCIIOKAlOKAlCDkuIDkuKrmmK/lpJbop4Llj4LmlbDvvIzkuIDkuKrmmK/lpJblo7Pova7lu5PjgIIKCmlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYCJEM19BVFRSSUJVVEUiYO+8iOi/meexuyoq5Zu65a6a5Y2V5L6LIGlkKiog6KeBIFtUU2luZ2xldG9uRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1zaW5nbGV0b24tZWxlbWVudC1pZC5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBtYXRlcmlhbHMgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDln7rmnb/mnZDotKggfAp8IHNpbGtUZWNobm9sb2d5IHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5Lid5Y2w5bel6Im6IHwKfCBiYWNrZ3JvdW5kQ29sb3IgfCBgc3RyaW5nYCB8IOKckyB8IHBhdHRlcm46IF4kXHxeI1swLTlBLUZhLWZdezZ9JCB8IOiDjOaZr+minOiJsiB8CnwgYm9hcmRDb2xvciB8IGBzdHJpbmdgIHwg4pyTIHwgcGF0dGVybjogXiRcfF4jWzAtOUEtRmEtZl17Nn0kIHwg5p2/5a2Q6aKc6ImyIHwKfCBzcHJheUNvbG9yIHwgYHN0cmluZ2AgfCDinJMgfCBwYXR0ZXJuOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfCDnhIrnm5jllrfplYAgfAp8IGxheWVyRXhwb3NlIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5bGC5Y+R5pWjIHwKfCBzdWJzdHJhdGVIZWlnaHQgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCBQQ0Ig6Led5aSW5aOz5bqV6Z2i55qE6auY5bqm77yaKirljZXkvY3kuLogbW0qKuOAgiDimqDvuI8g6K+75YaZ5Lik56uv6YO9KirkuI3lgZogw5cxMCAvIMO3MTAg5o2i566XKirvvIjnvJbnoIEgYEQzQXR0cmlidXRlRW5jb2RlYCDljp/moLfov5Tlm57jgIEg6Kej56CBIGBEM0F0dHJpYnV0ZURlY29kZWAg55u05o6l5Y+W55So77yJ77yM55uY5LiK55qE5YC85bCx5pivIG1tIOWAvO+8iOS+iyBgMS42YCA9IDEuNiBtbe+8ieOAgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdGQzYXR0cmlidXRlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbWF0ZXJpYWxzYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHNpbGtUZWNobm9sb2d5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGJhY2tncm91bmRDb2xvcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBib2FyZENvbG9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHNwcmF5Q29sb3JgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbGF5ZXJFeHBvc2VgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3Vic3RyYXRlSGVpZ2h0YDog5b+F6ZyA5a2X5q61IHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgYmFja2dyb3VuZENvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBib2FyZENvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBzcHJheUNvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3RkM2F0dHJpYnV0ZS5tZCkKCg==
+# TD3Attribute
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+3d 右侧面板属性
+
+一份文档里**只有一条**（`type:"D3_ATTRIBUTE"`），对应 **3D 视图右侧属性面板**上的那组
+外观设置：基板材质与丝印工艺，板子 / 焊盘喷镀 / 背景三种颜色，层发散，
+以及基板相对外壳底面的高度。
+
+⚠️ 它**不是图元**：没有层、没有坐标，也**不改变任何 2D 图元数据**，只影响 3D 侧的呈现。
+别与描述立体外壳几何的 [TPcbShell](./shell.md) 混为一谈 —— 一个是外观参数，一个是外壳轮廓。
+
+id 是**固定单例名** `"D3_ATTRIBUTE"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| materials | `string` | ✓ | - | 基板材质 |
+| silkTechnology | `string` | ✓ | - | 丝印工艺 |
+| backgroundColor | `string` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 背景颜色 |
+| boardColor | `string` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 板子颜色 |
+| sprayColor | `string` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 焊盘喷镀 |
+| layerExpose | `number` | ✓ | - | 层发散 |
+| substrateHeight | `number` | ✓ | - | PCB 距外壳底面的高度：**单位为 mm**。 ⚠️ 读写两端都**不做 ×10 / ÷10 换算**（编码 `D3AttributeEncode` 原样返回、 解码 `D3AttributeDecode` 直接取用），盘上的值就是 mm 值（例 `1.6` = 1.6 mm）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/td3attribute.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `materials`: 必需字段 |
+| required | ERROR | `silkTechnology`: 必需字段 |
+| required | ERROR | `backgroundColor`: 必需字段 |
+| required | ERROR | `boardColor`: 必需字段 |
+| required | ERROR | `sprayColor`: 必需字段 |
+| required | ERROR | `layerExpose`: 必需字段 |
+| required | ERROR | `substrateHeight`: 必需字段 |
+| pattern | ERROR | `backgroundColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+| pattern | ERROR | `boardColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+| pattern | ERROR | `sprayColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/td3attribute.md)
+

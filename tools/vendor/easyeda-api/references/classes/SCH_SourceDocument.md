@@ -1,1 +1,413 @@
-IyBTQ0hcX1NvdXJjZURvY3VtZW50IGNsYXNzCgrljp/nkIblm74gJmFtcDsg56ym5Y+3IC8g5rqQ5pWw5o2u5paH5qGj57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU0NIX1NvdXJjZURvY3VtZW50CmBgYAoKIyMgUmVtYXJrcwoK55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u55qE5Zu+6aG157qn5o6l5Y+j77yM5oyJ5pWw5o2u5qCH6K+G5a+75Z2A77yM5LiN5L6d6LWW5b2T5YmN5omT5byA55qE5Zu+6aG1CgrmnKznsbvmjqXlj6PmmK9cKlwq5by65Yi25byC5q2l6JC955uYXCpcKueahO+8muiwg+eUqOi/lOWbniBgb2tgIOWPquihqOekuuaUueWKqOW3sui/m+WFpeiQveebmOmYn+WIl++8jOaVsOaNruWPr+iDvei/mOayoeWGmeWIsOejgeebmO+8myDntKfmjqXnnYDosIPnlKjlhbblroPmjqXlj6PvvIjlsKTlhbbmmK/or7vlj5bnsbvvvInlj6/og73mi7/liLDlsJrmnKrmm7TmlrDnmoTmlbDmja4KClwqXCrkvp3otZbno4Hnm5jmlofku7bml7ZcKlwq77yI5YWz5bel56iLIC8g5o2i5Lya6K+dIC8g5Lqk5LuYIC8g6KKr5YW25a6D6L+b56iL6K+75Y+WIGVwcmozIOaWh+S7tu+8ie+8jOWGmeWujOS5i+WQjuW/hemhu+eUqCBbU0NIXF9Tb3VyY2VEb2N1bWVudC53YWl0Rm9yUGVyc2lzdFJlYWR5XSguL1NDSF9Tb3VyY2VEb2N1bWVudC5tZCkg562J5Yiw55yf5q2j6JC955uY77ybIOWPquaDs+afpeW9k+WJjeaYr+WQpui/mOWcqOiQveebmO+8jOeUqCBbU0NIXF9Tb3VyY2VEb2N1bWVudC5nZXRQZXJzaXN0U3RhdGVdKC4vU0NIX1NvdXJjZURvY3VtZW50Lm1kKQoKXCpcKuiQveebmOS4jueUu+W4g+iuoeeul+aYr+S4pOadoeeLrOeri+mTvui3r++8jOWQhOacieS4gOS4quetieW+heaOpeWPo1wqXCrvvJoKCi0g6ZyA6KaB56OB55uY5paH5Lu25Li65pyA5paw77yI5YWz5bel56iLIC8g5o2i5Lya6K+dIC8g5Lqk5LuYIC8g6KKr5YW25a6D6L+b56iL6K+75Y+WIGVwcmozIOaWh+S7tu+8ieKGkiBbd2FpdEZvclBlcnNpc3RSZWFkeV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpIC0g6ZyA6KaB55S75biD6YeN5bu65Yiw5pyA5paw77yI6K+7572R6KGoIC8gRFJDIC8g5Yy65Z+f5p+l6K+iIC8g6aOe57q/562J5L6d6LWW55S75biD6K6h566X55qE5o6l5Y+j77yJ4oaSIFt3YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRdKC4vU0NIX0RvY3VtZW50Lm1kKQoK5ZCO6ICF562J5b6F5paH5qGj5Yib5bu644CB5Yid5aeL5YyW44CB5a6e5pe25ZCM5q2l5om55qyh5LiO5rqQ56CB5bqU55So5YWo6YOo6JC95a6a77yM5bm25by65Yi25LiA6L2u5ouJ5Y+W5qCh6aqM44CC5YaZ5a6MIFNvdXJjZSDlkI7lhYjosIPnlKjlroPvvIzlj6/pgb/lhY3or7vliLDlsJrmnKrph43lu7rnmoTml6fmlbDmja4KCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRGdW5jdGlvbkdyb3VwcyhvcHRpb25zKV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5Yqf6IO95YiG57uECgogY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0UGVyc2lzdFN0YXRlKG9wdGlvbnMpXSguL1NDSF9Tb3VyY2VEb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5p+l6K+i5bel56iL5b2T5YmN5piv5ZCm5q2j5Zyo6JC955uYCgogY2xpIC0g57qv6K+75YaF5a2Y44CB5q+r56eS57qn6L+U5Zue77yM6YCC5ZCI5Zyo6L2u6K+i5b6q546v6YeM5Yik5pat5piv5ZCm6L+Y6ZyA57un57ut562J5b6FCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtb3ZlRnVuY3Rpb25Hcm91cChvcHRpb25zKV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5Yig6Zmk5Yqf6IO95YiG57uECgogY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHJhbnNmb3JtRnVuY3Rpb25Hcm91cChvcHRpb25zKV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5bmz56e75LiO5peL6L2s5Yqf6IO95YiG57uECgogY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2FpdEZvclBlcnNpc3RSZWFkeShvcHRpb25zKV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOetieW+heiQveebmOWujOaIkAoKIGNsaSAtIOWGmeWujOS5i+WQjumcgOimgeejgeebmOaWh+S7tuS4uuacgOaWsO+8iOWFs+W3peeoiyAvIOaNouS8muivnSAvIOS6pOS7mCAvIOiiq+WFtuWug+i/m+eoi+ivu+WPliBlcHJqMyDmlofku7bvvInml7bvvIzpmLvloZ7liLDokL3nm5jpmJ/liJfmjpLnqbrlho3nu6fnu63vvJvlj6rnrYnnlLvluIPph43lu7ror7fnlKggW3dhaXRGb3JBbGxEb2NzQ29uc2lzdGVudF0oLi9TQ0hfRG9jdW1lbnQubWQpCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRmdW5jdGlvbmdyb3VwcwoKIyBTQ0hcX1NvdXJjZURvY3VtZW50LmdldEZ1bmN0aW9uR3JvdXBzKCkgbWV0aG9kCgrojrflj5blip/og73liIbnu4QKCiBjbGkgLSDmnKzmjqXlj6Pnm7TmjqXmk43kvZzlt6XnqIvmupDmlbDmja7vvIzml6DpnIDliY3nq6/lt7LmiZPlvIDlr7nlupTlm77pobUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRGdW5jdGlvbkdyb3VwcygKCW9wdGlvbnM6IElTQ0hfU291cmNlSWRlbnRpdHksCik6IFByb21pc2U8VFNDSF9Tb3VyY2VSZXN1bHQ8QXJyYXk8SVNDSF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXA+Pj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgo8L3RkPjx0ZD4KCuebruagh+agh+ivhgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tUU0NIXF9Tb3VyY2VSZXN1bHRdKC4uL3R5cGVzL1RTQ0hfU291cmNlUmVzdWx0Lm1kKTwhLS0gLS0+Jmx0O0FycmF5Jmx0O1tJU0NIXF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXBdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXAubWQpPCEtLSAtLT4mZ3Q7Jmd0OyZndDsKCuWKn+iDveWIhue7hOWIl+ihqO+8jOWksei0peaXtumAmui/hyBgZXJyb3IuY29kZWAg6L+U5Zue6ZSZ6K+v56CBCgojIyBSZW1hcmtzCgrlip/og73liIbnu4TmmK/mnKzlpZfmjqXlj6PlhoXpg6jnrpfms5Xkuqflh7rnmoTmtL7nlJ/op4blm77vvIzkuI3lhpnlm57lt6XnqIvmlbDmja7vvJvov5Tlm57kuI3lrprplb/pm4blkIggQUREIHNpbmNlIEVEQSB2NC4xLjgzCgojIyMgZ2V0cGVyc2lzdHN0YXRlCgojIFNDSFxfU291cmNlRG9jdW1lbnQuZ2V0UGVyc2lzdFN0YXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmn6Xor6Llt6XnqIvlvZPliY3mmK/lkKbmraPlnKjokL3nm5gKCiBjbGkgLSDnuq/or7vlhoXlrZjjgIHmr6vnp5Lnuqfov5Tlm57vvIzpgILlkIjlnKjova7or6Llvqrnjq/ph4zliKTmlq3mmK/lkKbov5jpnIDnu6fnu63nrYnlvoUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRQZXJzaXN0U3RhdGUoCglvcHRpb25zOiBJU0NIX1NvdXJjZUlkZW50aXR5LAopOiBQcm9taXNlPFRTQ0hfU291cmNlUmVzdWx0PElTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKb3B0aW9ucwoKPC90ZD48dGQ+CgpbSVNDSFxfU291cmNlSWRlbnRpdHldKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCjwvdGQ+PHRkPgoK5bel56iL5qCH6K+G77yb6Z2e5b2T5YmN5bel56iL55qE5YiG5pSv6aG75piO56Gu5oyH5a6aCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W1RTQ0hcX1NvdXJjZVJlc3VsdF0oLi4vdHlwZXMvVFNDSF9Tb3VyY2VSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lTQ0hcX1NvdXJjZURvY3VtZW50UGVyc2lzdFN0YXRlXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK6JC955uY54q25oCB5b+r54Wn77yM5aSx6LSl5pe26YCa6L+HIGBlcnJvci5jb2RlYCDov5Tlm57plJnor6/noIEKCiMjIFJlbWFya3MKCuWIpOWumuOAjOato+WcqOiQveebmOOAjT0gW3BlbmRpbmdEb2NzXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubWQpIOmdnuepuiBcKlwq5oiWXCpcKiBbcGVuZGluZ01hbmlmZXN0XSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubWQpIOS4uiBgdHJ1ZWA8IS0tIC0tPu+8myDlj6rnnIsgYHBlbmRpbmdEb2NzYCDkvJrmvI/mjonjgIzmlofmoaPpg73pvZDkuobkvYblt6XnqIvmuIXljZXov5jlnKjlhpnjgI3jgIIKCuacrOaOpeWPo+WPque7meW/q+eFp++8jOmcgOimgeetieWIsOWujOaIkOivt+eUqCBbd2FpdEZvclBlcnNpc3RSZWFkeV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpIEFERCBzaW5jZSBFREEgdjQuMS4xMDYKCiMjIyByZW1vdmVmdW5jdGlvbmdyb3VwCgojIFNDSFxfU291cmNlRG9jdW1lbnQucmVtb3ZlRnVuY3Rpb25Hcm91cCgpIG1ldGhvZAoK5Yig6Zmk5Yqf6IO95YiG57uECgogY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcmVtb3ZlRnVuY3Rpb25Hcm91cCgKCW9wdGlvbnM6IElTQ0hfU291cmNlRG9jdW1lbnRSZW1vdmVGdW5jdGlvbkdyb3VwT3B0aW9ucywKKTogUHJvbWlzZTxUU0NIX1NvdXJjZVJlc3VsdDxJU0NIX1NvdXJjZURvY3VtZW50UmVtb3ZlRnVuY3Rpb25Hcm91cFJlc3VsdD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJU0NIXF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlRG9jdW1lbnRSZW1vdmVGdW5jdGlvbkdyb3VwT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoK5Yqf6IO95YiG57uE5Yig6Zmk6YCJ6aG5Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W1RTQ0hcX1NvdXJjZVJlc3VsdF0oLi4vdHlwZXMvVFNDSF9Tb3VyY2VSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lTQ0hcX1NvdXJjZURvY3VtZW50UmVtb3ZlRnVuY3Rpb25Hcm91cFJlc3VsdF0oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZURvY3VtZW50UmVtb3ZlRnVuY3Rpb25Hcm91cFJlc3VsdC5tZCk8IS0tIC0tPiZndDsmZ3Q7Cgrlip/og73liIbnu4TnvJblj7fjgIHliKDpmaTnmoTmiJDlkZjmlbDph4/kuI7ov57luKbliKDpmaTnmoTotbDnur/mlbDph4/vvIzlpLHotKXml7bpgJrov4cgYGVycm9yLmNvZGVgIOi/lOWbnumUmeivr+eggQoKIyMgUmVtYXJrcwoK5YiG57uE57yW5Y+35aSx5pWI5pe26L+U5ZueIFtHUk9VUFxfTk9UXF9GT1VORF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpIOS4lOS4jeS6p+eUn+S7u+S9leaUueWKqAoKXCpcKuWGmeWFpeW8guatpeeUn+aViFwqXCrvvJrmnKzmjqXlj6Pov5Tlm54gYG9rYCDku4XooajnpLrlt7LlhpnlhaUgU291cmNlIOaVsOaNru+8m+e9keihqCAvIERSQyAvIOWMuuWfn+afpeivouetieaOpeWPo+W8guatpeWIt+aWsO+8jCDpgJrluLjpnIDnrYnlvoXnuqYgMSDnp5LmiY3og73or7vliLDmnKzmrKHmlLnliqjvvJvlhpnlkI7nq4vljbPpqozor4Hor7fkvb/nlKggU291cmNlIOeahCBgZ2V0YCAvIGBnZXRHZW9tZXRyeWA8IS0tIC0tPu+8jCDmiJbnrYnlvoXnuqYgMSDnp5LlkI7ph43or5XvvJvkuI3opoHmiorntKfpmo/lhbblkI7nmoTml6flv6vnhaflvZPmiJDlhpnlhaXlpLHotKUgQUREIHNpbmNlIEVEQSB2NC4xLjgzCgojIyMgdHJhbnNmb3JtZnVuY3Rpb25ncm91cAoKIyBTQ0hcX1NvdXJjZURvY3VtZW50LnRyYW5zZm9ybUZ1bmN0aW9uR3JvdXAoKSBtZXRob2QKCuW5s+enu+S4juaXi+i9rOWKn+iDveWIhue7hAoKIGNsaSAtIOacrOaOpeWPo+ebtOaOpeaTjeS9nOW3peeoi+a6kOaVsOaNru+8jOaXoOmcgOWJjeerr+W3suaJk+W8gOWvueW6lOWbvumhtQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHRyYW5zZm9ybUZ1bmN0aW9uR3JvdXAoCglvcHRpb25zOiBJU0NIX1NvdXJjZURvY3VtZW50VHJhbnNmb3JtRnVuY3Rpb25Hcm91cE9wdGlvbnMsCik6IFByb21pc2U8VFNDSF9Tb3VyY2VSZXN1bHQ8SVNDSF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQ+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKb3B0aW9ucwoKPC90ZD48dGQ+CgpbSVNDSFxfU291cmNlRG9jdW1lbnRUcmFuc2Zvcm1GdW5jdGlvbkdyb3VwT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZURvY3VtZW50VHJhbnNmb3JtRnVuY3Rpb25Hcm91cE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCuWKn+iDveWIhue7hOi9rOaNoumAiemhuQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tUU0NIXF9Tb3VyY2VSZXN1bHRdKC4uL3R5cGVzL1RTQ0hfU291cmNlUmVzdWx0Lm1kKTwhLS0gLS0+Jmx0O1tJU0NIXF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5Yqf6IO95YiG57uE57yW5Y+35LiO56e75Yqo55qE5oiQ5ZGY5pWw6YeP77yM5aSx6LSl5pe26YCa6L+HIGBlcnJvci5jb2RlYCDov5Tlm57plJnor6/noIEKCiMjIFJlbWFya3MKCuWIhue7hOe8luWPt+WkseaViOaXtui/lOWbniBbR1JPVVBcX05PVFxfRk9VTkRdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKSDkuJTkuI3kuqfnlJ/ku7vkvZXmlLnliqgKClwqXCrlhpnlhaXlvILmraXnlJ/mlYhcKlwq77ya5pys5o6l5Y+j6L+U5ZueIGBva2Ag5LuF6KGo56S65bey5YaZ5YWlIFNvdXJjZSDmlbDmja7vvJvnvZHooaggLyBEUkMgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PlvILmraXliLfmlrDvvIwg6YCa5bi46ZyA562J5b6F57qmIDEg56eS5omN6IO96K+75Yiw5pys5qyh5pS55Yqo77yb5YaZ5ZCO56uL5Y2z6aqM6K+B6K+35L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIwg5oiW562J5b6F57qmIDEg56eS5ZCO6YeN6K+V77yb5LiN6KaB5oqK57Sn6ZqP5YW25ZCO55qE5pen5b+r54Wn5b2T5oiQ5YaZ5YWl5aSx6LSlIEFERCBzaW5jZSBFREEgdjQuMS44MwoKIyMjIHdhaXRmb3JwZXJzaXN0cmVhZHkKCiMgU0NIXF9Tb3VyY2VEb2N1bWVudC53YWl0Rm9yUGVyc2lzdFJlYWR5KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrnrYnlvoXokL3nm5jlrozmiJAKCiBjbGkgLSDlhpnlrozkuYvlkI7pnIDopoHno4Hnm5jmlofku7bkuLrmnIDmlrDvvIjlhbPlt6XnqIsgLyDmjaLkvJror50gLyDkuqTku5ggLyDooqvlhbblroPov5vnqIvor7vlj5YgZXByajMg5paH5Lu277yJ5pe277yM6Zi75aGe5Yiw6JC955uY6Zif5YiX5o6S56m65YaN57un57ut77yb5Y+q562J55S75biD6YeN5bu66K+355SoIFt3YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRdKC4vU0NIX0RvY3VtZW50Lm1kKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHdhaXRGb3JQZXJzaXN0UmVhZHkoCglvcHRpb25zOiBJU0NIX1NvdXJjZUlkZW50aXR5ICYgSVNDSF9Tb3VyY2VEb2N1bWVudFdhaXRQZXJzaXN0T3B0aW9ucywKKTogUHJvbWlzZTwKCVRTQ0hfU291cmNlUmVzdWx0PAoJCXsgd2FpdGVkTXM6IG51bWJlcjsgcGVuZGluZ0RvY3M6IEFycmF5PHN0cmluZz4gfSB8IHsgbm90QXBwbGljYWJsZTogdHJ1ZTsgd2FpdGVkTXM6IG51bWJlciB9Cgk+Cj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpICZhbXA7IFtJU0NIXF9Tb3VyY2VEb2N1bWVudFdhaXRQZXJzaXN0T3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZURvY3VtZW50V2FpdFBlcnNpc3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgrnm67moIfmoIfor4bkuI7nrYnlvoXojIPlm7QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbVFNDSFxfU291cmNlUmVzdWx0XSguLi90eXBlcy9UU0NIX1NvdXJjZVJlc3VsdC5tZCk8IS0tIC0tPiZsdDt7IHdhaXRlZE1zOiBudW1iZXI7IHBlbmRpbmdEb2NzOiBBcnJheSZsdDtzdHJpbmcmZ3Q7IH0gXHwgeyBub3RBcHBsaWNhYmxlOiB0cnVlOyB3YWl0ZWRNczogbnVtYmVyIH0mZ3Q7Jmd0OwoK5bey5o6S56m65oiWIGBub3RBcHBsaWNhYmxlYCDnmoTnu5PmnpzvvIzlpLHotKXml7bpgJrov4cgYGVycm9yLmNvZGVgIOi/lOWbnumUmeivr+eggQoKIyMgUmVtYXJrcwoK5pys5o6l5Y+j6Kej5Yaz44CM56OB55uY5paH5Lu25piv5ZCm5pyA5paw44CN77yM5LiO6Kej5Yaz44CM55S75biD5piv5ZCm6YeN5bu65a6M5oiQ44CN55qEIFt3YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRdKC4vU0NIX0RvY3VtZW50Lm1kKSDmmK/kuKTmnaHni6znq4vpk77ot6/vvIzmjInlkI7nu63mk43kvZzkvp3otZblk6rkuIDkvqfmi6nkuIDosIPnlKjjgIIKCuOAjOWujOaIkOOAjT0g55uu5qCH5paH5qGjIGBwZW5kaW5nRG9jc2Ag5Li656m6XCpcKuS4lFwqXCogYHBlbmRpbmdNYW5pZmVzdGAg5Li6IGBmYWxzZWA8IS0tIC0tPu+8jOe8uuS4gOS4jeWPr+OAggoKXCpcKuWksei0peivreS5ieWIhuS4ieenjVwqXCrvvJogLSBgUEVSU0lTVF9USU1FT1VUYDwhLS0gLS0+77ya56qX5Y+j5YaF5rKh5o6S56m677yMYG1lc3NhZ2VgIOWIl+WHuuacquiQveebmOaWh+aho++8m1wqXCrlj6/ph43or5VcKlwq77yI5Yqg5aSnIGB0aW1lb3V0TXNgPCEtLSAtLT7vvInvvJsgLSBgUEVSU0lTVF9GQUlMRURgPCEtLSAtLT7vvJrpmJ/liJflt7LmjpLnqbrkvYbmnIDov5HkuIDmrKHku43lpLHotKXvvJtcKlwq55yf5pWF6ZqcXCpcKu+8jOmHjeivlemAmuW4uOaXoOaViO+8myAtIGBJTlRFUk5BTF9FUlJPUmA8IS0tIC0tPu+8muWGheaguOWGhemDqOW8guW4uOOAggoK6JC955uY6ZSZ6K+v56CB5Y+v6YCa6L+HIFtFU0NIXF9Tb3VyY2VFcnJvckNvZGVdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKSDliKTlrprjgIIg5Lit6YCU5aSx6LSl5L2G5ZCO57ut6YeN6K+V5oiQ5Yqf5LiN5Lya5oql5aSx6LSl44CCCgpcKlwq6Z2eIGZvbGRlcu+8iOS6keerr++8ieW3peeoi+i/lOWbniBgeyBub3RBcHBsaWNhYmxlOiB0cnVlIH1gPCEtLSAtLT7vvIzlsZ7miJDlip/vvIzkuI3opoHlvZPlpLHotKXph43or5VcKlwqCgrlt7LmjpLnqbrml7booYzkuLrnrYnlkIzjgIzokL3nm5jlsLHnu6rjgI3vvIzkuI4gW2dldFBlcnNpc3RTdGF0ZV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpIOS6kuS4uumYu+WhnueJiCAvIOW/q+eFp+eJiCBBREQgc2luY2UgRURBIHY0LjEuMTA2Cg==
+# SCH\_SourceDocument class
+
+原理图 &amp; 符号 / 源数据文档类
+
+## Signature
+
+```typescript
+class SCH_SourceDocument
+```
+
+## Remarks
+
+直接操作工程源数据的图页级接口，按数据标识寻址，不依赖当前打开的图页
+
+本类接口是\*\*强制异步落盘\*\*的：调用返回 `ok` 只表示改动已进入落盘队列，数据可能还没写到磁盘； 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据
+
+\*\*依赖磁盘文件时\*\*（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件），写完之后必须用 [SCH\_SourceDocument.waitForPersistReady](./SCH_SourceDocument.md) 等到真正落盘； 只想查当前是否还在落盘，用 [SCH\_SourceDocument.getPersistState](./SCH_SourceDocument.md)
+
+\*\*落盘与画布计算是两条独立链路，各有一个等待接口\*\*：
+
+- 需要磁盘文件为最新（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件）→ [waitForPersistReady](./SCH_SourceDocument.md) - 需要画布重建到最新（读网表 / DRC / 区域查询 / 飞线等依赖画布计算的接口）→ [waitForAllDocsConsistent](./SCH_Document.md)
+
+后者等待文档创建、初始化、实时同步批次与源码应用全部落定，并强制一轮拉取校验。写完 Source 后先调用它，可避免读到尚未重建的旧数据
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getFunctionGroups(options)](./SCH_SourceDocument.md)
+
+</td><td>
+
+</td><td>
+
+获取功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+</td></tr>
+<tr><td>
+
+[getPersistState(options)](./SCH_SourceDocument.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 查询工程当前是否正在落盘
+
+ cli - 纯读内存、毫秒级返回，适合在轮询循环里判断是否还需继续等待
+
+</td></tr>
+<tr><td>
+
+[removeFunctionGroup(options)](./SCH_SourceDocument.md)
+
+</td><td>
+
+</td><td>
+
+删除功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+</td></tr>
+<tr><td>
+
+[transformFunctionGroup(options)](./SCH_SourceDocument.md)
+
+</td><td>
+
+</td><td>
+
+平移与旋转功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+</td></tr>
+<tr><td>
+
+[waitForPersistReady(options)](./SCH_SourceDocument.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 等待落盘完成
+
+ cli - 写完之后需要磁盘文件为最新（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件）时，阻塞到落盘队列排空再继续；只等画布重建请用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getfunctiongroups
+
+# SCH\_SourceDocument.getFunctionGroups() method
+
+获取功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+## Signature
+
+```typescript
+function getFunctionGroups(
+	options: ISCH_SourceIdentity,
+): Promise<TSCH_SourceResult<Array<ISCH_SourceDocumentFunctionGroup>>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourceIdentity](../interfaces/ISCH_SourceIdentity.md)
+
+</td><td>
+
+目标标识
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;Array&lt;[ISCH\_SourceDocumentFunctionGroup](../interfaces/ISCH_SourceDocumentFunctionGroup.md)<!-- -->&gt;&gt;&gt;
+
+功能分组列表，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+功能分组是本套接口内部算法产出的派生视图，不写回工程数据；返回不定长集合 ADD since EDA v4.1.83
+
+### getpersiststate
+
+# SCH\_SourceDocument.getPersistState() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+查询工程当前是否正在落盘
+
+ cli - 纯读内存、毫秒级返回，适合在轮询循环里判断是否还需继续等待
+
+## Signature
+
+```typescript
+function getPersistState(
+	options: ISCH_SourceIdentity,
+): Promise<TSCH_SourceResult<ISCH_SourceDocumentPersistState>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourceIdentity](../interfaces/ISCH_SourceIdentity.md)
+
+</td><td>
+
+工程标识；非当前工程的分支须明确指定
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourceDocumentPersistState](../interfaces/ISCH_SourceDocumentPersistState.md)<!-- -->&gt;&gt;
+
+落盘状态快照，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+判定「正在落盘」= [pendingDocs](../interfaces/ISCH_SourceDocumentPersistState.md) 非空 \*\*或\*\* [pendingManifest](../interfaces/ISCH_SourceDocumentPersistState.md) 为 `true`<!-- -->； 只看 `pendingDocs` 会漏掉「文档都齐了但工程清单还在写」。
+
+本接口只给快照，需要等到完成请用 [waitForPersistReady](./SCH_SourceDocument.md) ADD since EDA v4.1.106
+
+### removefunctiongroup
+
+# SCH\_SourceDocument.removeFunctionGroup() method
+
+删除功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+## Signature
+
+```typescript
+function removeFunctionGroup(
+	options: ISCH_SourceDocumentRemoveFunctionGroupOptions,
+): Promise<TSCH_SourceResult<ISCH_SourceDocumentRemoveFunctionGroupResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourceDocumentRemoveFunctionGroupOptions](../interfaces/ISCH_SourceDocumentRemoveFunctionGroupOptions.md)
+
+</td><td>
+
+功能分组删除选项
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourceDocumentRemoveFunctionGroupResult](../interfaces/ISCH_SourceDocumentRemoveFunctionGroupResult.md)<!-- -->&gt;&gt;
+
+功能分组编号、删除的成员数量与连带删除的走线数量，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+分组编号失效时返回 [GROUP\_NOT\_FOUND](../enums/ESCH_SourceErrorCode.md) 且不产生任何改动
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证请使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；不要把紧随其后的旧快照当成写入失败 ADD since EDA v4.1.83
+
+### transformfunctiongroup
+
+# SCH\_SourceDocument.transformFunctionGroup() method
+
+平移与旋转功能分组
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+## Signature
+
+```typescript
+function transformFunctionGroup(
+	options: ISCH_SourceDocumentTransformFunctionGroupOptions,
+): Promise<TSCH_SourceResult<ISCH_SourceDocumentTransformFunctionGroupResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourceDocumentTransformFunctionGroupOptions](../interfaces/ISCH_SourceDocumentTransformFunctionGroupOptions.md)
+
+</td><td>
+
+功能分组转换选项
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourceDocumentTransformFunctionGroupResult](../interfaces/ISCH_SourceDocumentTransformFunctionGroupResult.md)<!-- -->&gt;&gt;
+
+功能分组编号与移动的成员数量，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+分组编号失效时返回 [GROUP\_NOT\_FOUND](../enums/ESCH_SourceErrorCode.md) 且不产生任何改动
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证请使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；不要把紧随其后的旧快照当成写入失败 ADD since EDA v4.1.83
+
+### waitforpersistready
+
+# SCH\_SourceDocument.waitForPersistReady() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+等待落盘完成
+
+ cli - 写完之后需要磁盘文件为最新（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件）时，阻塞到落盘队列排空再继续；只等画布重建请用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+## Signature
+
+```typescript
+function waitForPersistReady(
+	options: ISCH_SourceIdentity & ISCH_SourceDocumentWaitPersistOptions,
+): Promise<
+	TSCH_SourceResult<
+		{ waitedMs: number; pendingDocs: Array<string> } | { notApplicable: true; waitedMs: number }
+	>
+>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourceIdentity](../interfaces/ISCH_SourceIdentity.md) &amp; [ISCH\_SourceDocumentWaitPersistOptions](../interfaces/ISCH_SourceDocumentWaitPersistOptions.md)
+
+</td><td>
+
+目标标识与等待范围
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;{ waitedMs: number; pendingDocs: Array&lt;string&gt; } \| { notApplicable: true; waitedMs: number }&gt;&gt;
+
+已排空或 `notApplicable` 的结果，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+本接口解决「磁盘文件是否最新」，与解决「画布是否重建完成」的 [waitForAllDocsConsistent](./SCH_Document.md) 是两条独立链路，按后续操作依赖哪一侧择一调用。
+
+「完成」= 目标文档 `pendingDocs` 为空\*\*且\*\* `pendingManifest` 为 `false`<!-- -->，缺一不可。
+
+\*\*失败语义分三种\*\*： - `PERSIST_TIMEOUT`<!-- -->：窗口内没排空，`message` 列出未落盘文档；\*\*可重试\*\*（加大 `timeoutMs`<!-- -->）； - `PERSIST_FAILED`<!-- -->：队列已排空但最近一次仍失败；\*\*真故障\*\*，重试通常无效； - `INTERNAL_ERROR`<!-- -->：内核内部异常。
+
+落盘错误码可通过 [ESCH\_SourceErrorCode](../enums/ESCH_SourceErrorCode.md) 判定。 中途失败但后续重试成功不会报失败。
+
+\*\*非 folder（云端）工程返回 `{ notApplicable: true }`<!-- -->，属成功，不要当失败重试\*\*
+
+已排空时行为等同「落盘就绪」，与 [getPersistState](./SCH_SourceDocument.md) 互为阻塞版 / 快照版 ADD since EDA v4.1.106

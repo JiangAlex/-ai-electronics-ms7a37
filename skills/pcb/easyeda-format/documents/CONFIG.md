@@ -1,1 +1,20 @@
-IyBDT05GSUcKCj4g6L+U5ZueIFtTS0lMTC5tZF0oLi4vU0tJTEwubWQpIOWFpeWPo+aWh+ahowoKIyMg6aKG5Z+f5qaC6L+wCgpDT05GSUcg5piv5ZiJ56uL5YibIEVEQSDmoLzlvI/kuK3nmoTlt6XnqIvorr7nva7mlofmoaPnsbvlnovvvIznlKjkuo7lrZjlgqjmlbTkuKrpobnnm67nmoTlhajlsYDphY3nva7kv6Hmga/jgILljIXlkKvpgJrnlKjorr7nva7vvIjlpoLmmK/lkKblhYHorrjlt6XnqIvlupPph43lkI3jgIHpu5jorqTnvZHnu5zlkI3jgIHlr7znur/lpJrnvZHnu5zjgIHnvZHnu5zmoIfor4bot6jlsYLov57mjqXnrYnljp/nkIblm77nm7jlhbPorr7nva7vvInjgIHmmL7npLrmlrnlvI/jgIHlm77pobXkvY3nva7nrYnpgInpobnjgIJDT05GSUcg5paH5Lu25Lit55qEIGRlZmF1bHRTaGVldCDlrZfmrrXmjIflrprpu5jorqTnmoTljp/nkIblm77pobXpnaLjgIIKIyMg5Zu+5YWD57Si5byVCgp8IOexu+WeiyB8IOeugOi/sCB8IOWbvuWFgyB8IOWumuS5iSB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgW1RNQ29uZmlnXSguLi9wcmltaXRpdmVzL0NPTkZJRy9tZXRhLm1kKSB8IOW3peeoi+mFjee9riBNRVRBIOexu+WeiyB8IE1FVEEgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL0NPTkZJRy9tZXRhLm1kKSB8CnwgW1RVbml2ZXJzYWxdKC4uL3ByaW1pdGl2ZXMvQ09ORklHL3VuaXZlcnNhbC5tZCkgfCDpgJrnlKjorr7nva4gfCBVTklWRVJTQUwgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL0NPTkZJRy91bml2ZXJzYWwubWQpIHwKCiMjIFJlbGF0ZWQgUmVzb3VyY2VzCgotIFvov5Tlm54gU0tJTEwubWRdKC4uL1NLSUxMLm1kKQotIFvmiYDmnIkgcHJpbWl0aXZlc10oLi4vcHJpbWl0aXZlcy8pCi0gW+aJgOaciSBleGFtcGxlc10oLi4vZXhhbXBsZXMvKQoK
+# CONFIG
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+CONFIG 是嘉立创 EDA 格式中的工程设置文档类型，用于存储整个项目的全局配置信息。包含通用设置（如是否允许工程库重名、默认网络名、导线多网络、网络标识跨层连接等原理图相关设置）、显示方式、图页位置等选项。CONFIG 文件中的 defaultSheet 字段指定默认的原理图页面。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMConfig](../primitives/CONFIG/meta.md) | 工程配置 META 类型 | META | [详细](../primitives/CONFIG/meta.md) |
+| [TUniversal](../primitives/CONFIG/universal.md) | 通用设置 | UNIVERSAL | [详细](../primitives/CONFIG/universal.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

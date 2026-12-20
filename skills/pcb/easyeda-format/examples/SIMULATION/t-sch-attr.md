@@ -1,1 +1,15 @@
-IyBUU2NoQXR0ciDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQVRUUiIsInRpY2tldCI6MiwiaWQiOiI2OGVhODY3YmRlNjU1ZmQyIn18fHsieCI6MjU0NywieSI6MTU5LCJyb3RhdGlvbiI6MCwiY29sb3IiOm51bGwsImZvbnRGYW1pbHkiOm51bGwsImZvbnRTaXplIjoyMCwiZm9udFdlaWdodCI6bnVsbCwiaXRhbGljIjpudWxsLCJ1bmRlcmxpbmUiOm51bGwsInN0cmlrZW91dCI6ZmFsc2UsImFsaWduIjoiQ0VOVEVSX01JRERMRSIsInZhbHVlIjoiODM4YzljMGJjMjc3MTQ5MiIsImtleVZpc2libGUiOmZhbHNlLCJ2YWx1ZVZpc2libGUiOmZhbHNlLCJrZXkiOiJTeW1ib2wiLCJmaWxsQ29sb3IiOm51bGwsInBhcmVudElkIjoiYmNjMjMwNmYyMDVjZWU5ZiIsInpJbmRleCI6MiwibG9ja2VkIjpmYWxzZSwiZ3JvdXBJZCI6IiJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0lNVUxBVElPTiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TSU1VTEFUSU9OLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0lNVUxBVElPTi9hdHRyLm1kKQoK
+# TSchAttr 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"ATTR","ticket":2,"id":"68ea867bde655fd2"}||{"x":2547,"y":159,"rotation":0,"color":null,"fontFamily":null,"fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":"CENTER_MIDDLE","value":"838c9c0bc2771492","keyVisible":false,"valueVisible":false,"key":"Symbol","fillColor":null,"parentId":"bcc2306f205cee9f","zIndex":2,"locked":false,"groupId":""}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/attr.md)
+

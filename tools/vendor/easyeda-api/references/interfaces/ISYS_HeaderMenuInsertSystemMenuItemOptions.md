@@ -1,1 +1,282 @@
-IyBJU1lTXF9IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zIGludGVyZmFjZQoK5o+S5YWl57O757uf6aG26YOo6I+c5Y2V6aG55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3Jvc3NEaXZpZGVyV2hlbkluc2VydD9dKC4vSVNZU19IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWcqOaPkuWFpeaXtuWmguiLpeaMh+WumueahOiPnOWNlemhueWJjemdouWtmOWcqOWIhumalOe6v++8jOaYr+WQpui3qOi/h+ivpeWIhumalOe6v++8iOWNs+WSjCBpbnNlcnRCZWZvcmUg5oyH5a6aIElEIOeahOiPnOWNlemhueS5i+mXtOaYr+WQpuWPr+iDveWtmOWcqOWIhumalOe6v++8jOi/meWSjCBpbnNlcnREaXZpZGVyQWZ0ZXIg5bm25LiN5Yay56qB77yM5Zug5Li6IGluc2VydERpdmlkZXJBZnRlciDlnKjoj5zljZXpobnmj5LlhaXlrozmiJDlkI7mt7vliqDvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpY29uP10oLi9JU1lTX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoj5zljZXpobnlm77moIfvvIxTVkcg5pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5zZXJ0QmVmb3JlP10oLi9JU1lTX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnKjmjIflrpogSUQg55qE6I+c5Y2V6aG555qE5YmN6Z2i5o+S5YWl5b2T5YmN6I+c5Y2V6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5zZXJ0RGl2aWRlckFmdGVyP10oLi9JU1lTX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Zyo5ZCO6Z2i5o+S5YWl5YiG6ZqU57q/Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5zZXJ0RGl2aWRlckJlZm9yZT9dKC4vSVNZU19IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWcqOWJjemdouaPkuWFpeWIhumalOe6vwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21lbnVJdGVtcz9dKC4vSVNZU19IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU1lTXF9IZWFkZXJNZW51U3ViMU1lbnVJdGVtXSguL0lTWVNfSGVhZGVyTWVudVN1YjFNZW51SXRlbS5tZCkgXHwgW0lTWVNcX0hlYWRlck1lbnVTdWIyTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51U3ViMk1lbnVJdGVtLm1kKSBcfCBudWxsJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2Q6I+c5Y2V6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVnaXN0ZXJGbj9dKC4vSVNZU19IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5rOo5YaM5pa55rOV5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvcnRjdXRLZXk/XSguL0lTWVNfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFNZU1xfU2hvcnRjdXRLZXlzXSguLi90eXBlcy9UU1lTX1Nob3J0Y3V0S2V5cy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxgOmDqOW/q+aNt+mUrgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lTWVNfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6I+c5Y2V6aG555qE5qCH6aKYCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNyb3NzZGl2aWRlcndoZW5pbnNlcnQKCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5jcm9zc0RpdmlkZXJXaGVuSW5zZXJ0IHByb3BlcnR5CgrlnKjmj5LlhaXml7blpoLoi6XmjIflrprnmoToj5zljZXpobnliY3pnaLlrZjlnKjliIbpmpTnur/vvIzmmK/lkKbot6jov4for6XliIbpmpTnur/vvIjljbPlkowgaW5zZXJ0QmVmb3JlIOaMh+WumiBJRCDnmoToj5zljZXpobnkuYvpl7TmmK/lkKblj6/og73lrZjlnKjliIbpmpTnur/vvIzov5nlkowgaW5zZXJ0RGl2aWRlckFmdGVyIOW5tuS4jeWGsueqge+8jOWboOS4uiBpbnNlcnREaXZpZGVyQWZ0ZXIg5Zyo6I+c5Y2V6aG55o+S5YWl5a6M5oiQ5ZCO5re75Yqg77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3Jvc3NEaXZpZGVyV2hlbkluc2VydD86IGJvb2xlYW47CmBgYAoKIyMjIGljb24KCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5pY29uIHByb3BlcnR5Cgroj5zljZXpobnlm77moIfvvIxTVkcg5pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWNvbj86IHN0cmluZzsKYGBgCgojIyMgaW5zZXJ0YmVmb3JlCgojIElTWVNcX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMuaW5zZXJ0QmVmb3JlIHByb3BlcnR5CgrlnKjmjIflrpogSUQg55qE6I+c5Y2V6aG555qE5YmN6Z2i5o+S5YWl5b2T5YmN6I+c5Y2V6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW5zZXJ0QmVmb3JlPzogc3RyaW5nOwpgYGAKCiMjIyBpbnNlcnRkaXZpZGVyYWZ0ZXIKCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5pbnNlcnREaXZpZGVyQWZ0ZXIgcHJvcGVydHkKCuaYr+WQpuWcqOWQjumdouaPkuWFpeWIhumalOe6vwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmluc2VydERpdmlkZXJBZnRlcj86IGJvb2xlYW47CmBgYAoKIyMjIGluc2VydGRpdmlkZXJiZWZvcmUKCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5pbnNlcnREaXZpZGVyQmVmb3JlIHByb3BlcnR5CgrmmK/lkKblnKjliY3pnaLmj5LlhaXliIbpmpTnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnNlcnREaXZpZGVyQmVmb3JlPzogYm9vbGVhbjsKYGBgCgojIyMgbWVudWl0ZW1zCgojIElTWVNcX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMubWVudUl0ZW1zIHByb3BlcnR5CgrlrZDoj5zljZXpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZW51SXRlbXM/OiBBcnJheTxJU1lTX0hlYWRlck1lbnVTdWIxTWVudUl0ZW0gfCBJU1lTX0hlYWRlck1lbnVTdWIyTWVudUl0ZW0gfCBudWxsPjsKYGBgCgojIyMgc2hvcnRjdXRrZXkKCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5zaG9ydGN1dEtleSBwcm9wZXJ0eQoK5bGA6YOo5b+r5o236ZSuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvcnRjdXRLZXk/OiBUU1lTX1Nob3J0Y3V0S2V5czsKYGBgCgojIyMgdGl0bGUKCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy50aXRsZSBwcm9wZXJ0eQoK6I+c5Y2V6aG555qE5qCH6aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU6IHN0cmluZzsKYGBgCgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHJlZ2lzdGVyZm4KCiMgSVNZU1xfSGVhZGVyTWVudUluc2VydFN5c3RlbU1lbnVJdGVtT3B0aW9ucy5yZWdpc3RlckZuIHByb3BlcnR5Cgrms6jlhozmlrnms5XlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWdpc3RlckZuPzogc3RyaW5nOwpgYGAK
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions interface
+
+插入系统顶部菜单项参数
+
+## Signature
+
+```typescript
+interface ISYS_HeaderMenuInsertSystemMenuItemOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[crossDividerWhenInsert?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 在插入时如若指定的菜单项前面存在分隔线，是否跨过该分隔线（即和 insertBefore 指定 ID 的菜单项之间是否可能存在分隔线，这和 insertDividerAfter 并不冲突，因为 insertDividerAfter 在菜单项插入完成后添加）
+
+</td></tr>
+<tr><td>
+
+[icon?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 菜单项图标，SVG 数据
+
+</td></tr>
+<tr><td>
+
+[insertBefore?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 在指定 ID 的菜单项的前面插入当前菜单项
+
+</td></tr>
+<tr><td>
+
+[insertDividerAfter?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否在后面插入分隔线
+
+</td></tr>
+<tr><td>
+
+[insertDividerBefore?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否在前面插入分隔线
+
+</td></tr>
+<tr><td>
+
+[menuItems?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuSub1MenuItem](./ISYS_HeaderMenuSub1MenuItem.md) \| [ISYS\_HeaderMenuSub2MenuItem](./ISYS_HeaderMenuSub2MenuItem.md) \| null&gt;
+
+</td><td>
+
+_(Optional)_ 子菜单项
+
+</td></tr>
+<tr><td>
+
+[registerFn?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 注册方法名称
+
+</td></tr>
+<tr><td>
+
+[shortcutKey?](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)
+
+</td><td>
+
+_(Optional)_ 局部快捷键
+
+</td></tr>
+<tr><td>
+
+[title](./ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+菜单项的标题
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### crossdividerwheninsert
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.crossDividerWhenInsert property
+
+在插入时如若指定的菜单项前面存在分隔线，是否跨过该分隔线（即和 insertBefore 指定 ID 的菜单项之间是否可能存在分隔线，这和 insertDividerAfter 并不冲突，因为 insertDividerAfter 在菜单项插入完成后添加）
+
+## Signature
+
+```typescript
+crossDividerWhenInsert?: boolean;
+```
+
+### icon
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.icon property
+
+菜单项图标，SVG 数据
+
+## Signature
+
+```typescript
+icon?: string;
+```
+
+### insertbefore
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.insertBefore property
+
+在指定 ID 的菜单项的前面插入当前菜单项
+
+## Signature
+
+```typescript
+insertBefore?: string;
+```
+
+### insertdividerafter
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.insertDividerAfter property
+
+是否在后面插入分隔线
+
+## Signature
+
+```typescript
+insertDividerAfter?: boolean;
+```
+
+### insertdividerbefore
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.insertDividerBefore property
+
+是否在前面插入分隔线
+
+## Signature
+
+```typescript
+insertDividerBefore?: boolean;
+```
+
+### menuitems
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.menuItems property
+
+子菜单项
+
+## Signature
+
+```typescript
+menuItems?: Array<ISYS_HeaderMenuSub1MenuItem | ISYS_HeaderMenuSub2MenuItem | null>;
+```
+
+### shortcutkey
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.shortcutKey property
+
+局部快捷键
+
+## Signature
+
+```typescript
+shortcutKey?: TSYS_ShortcutKeys;
+```
+
+### title
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.title property
+
+菜单项的标题
+
+## Signature
+
+```typescript
+title: string;
+```
+
+
+---
+
+## Method Details
+
+### registerfn
+
+# ISYS\_HeaderMenuInsertSystemMenuItemOptions.registerFn property
+
+注册方法名称
+
+## Signature
+
+```typescript
+registerFn?: string;
+```

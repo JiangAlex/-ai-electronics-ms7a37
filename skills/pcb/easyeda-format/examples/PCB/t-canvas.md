@@ -1,1 +1,15 @@
-IyBUQ2FudmFzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDQU5WQVMiLCJ0aWNrZXQiOjEsImlkIjoiQ0FOVkFTIn18fHsib3JpZ2luWCI6MCwib3JpZ2luWSI6MCwidW5pdCI6Im1tIiwiZ3JpZFhTaXplIjoxMCwiZ3JpZFlTaXplIjoxMCwic25hcFhTaXplIjoxLCJzbmFwWVNpemUiOjEsImFsdFNuYXBYU2l6ZSI6MC4xLCJhbHRTbmFwWVNpemUiOjAuMSwiZ3JpZFR5cGUiOiJOT05FIiwibXVsdGlHcmlkVHlwZSI6Ik5PTkUiLCJtdWx0aUdyaWRSYXRpbyI6MTAsImhpZ2hsaWdodFZhbHVlIjowLjUsImxheWVyQnJpZ2h0bmVzcyI6Ik5PUk1BTCJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9jYW52YXMubWQpCgo=
+# TCanvas 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":10,"gridYSize":10,"snapXSize":1,"snapYSize":1,"altSnapXSize":0.1,"altSnapYSize":0.1,"gridType":"NONE","multiGridType":"NONE","multiGridRatio":10,"highlightValue":0.5,"layerBrightness":"NORMAL"}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/canvas.md)
+

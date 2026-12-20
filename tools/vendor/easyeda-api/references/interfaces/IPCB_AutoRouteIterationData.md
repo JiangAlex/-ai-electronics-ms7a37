@@ -1,1 +1,254 @@
-IyBJUENCXF9BdXRvUm91dGVJdGVyYXRpb25EYXRhIGludGVyZmFjZQoK6Ieq5Yqo5biD57q/5byV5pOO5b2T5YmN6L+t5Luj6Zi25q6155qE5pyA5LyY6KejCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YQpgYGAKCiMjIFJlbWFya3MKCumAj+S8oOW4g+e6v+W8leaTjuavj+asoei/reS7o+S4iuaKpeeahOacgOS8mOino+agvOW8j+WMluaVsOaNru+8m+WHoOS9leWtl+aute+8iGB0cmFjZXNgIC8gYHZpYXNgPCEtLSAtLT7vvInkuLrlvJXmk47ljp/lp4vnu5PmnoTvvIzmianlsZXmtojotLnml7bmjInpnIDlj5bnlKgKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZmluaXNoP10oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6Ieq5Yqo5biD57q/5piv5ZCm57uT5p2fCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXRlcmF0aW9uSWRdKC4vSVBDQl9BdXRvUm91dGVJdGVyYXRpb25EYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov63ku6MgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9ncmVzc10oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuW9k+WJjei/m+W6piBcWzAsIDFcXQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdXRhYml0aXR5P10oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDluIPpgJrnjocgXFswLCAxXF0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFnZV0oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCui/reS7o+mYtuautQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpbWU/XSguL0lQQ0JfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiAl+aXtgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RyYWNlc10oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7UmVjb3JkJmx0O3N0cmluZywgdW5rbm93biZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCuWvvOe6v+aVsOaNru+8iOW8leaTjuWOn+Wni+e7k+aehO+8mnBhdGgvbGF5ZXIvd2lkdGgvbmV077yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbdmlhc10oLi9JUENCX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7UmVjb3JkJmx0O3N0cmluZywgdW5rbm93biZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCui/h+WtlOaVsOaNru+8iOW8leaTjuWOn+Wni+e7k+aehO+8mmxvY2F0aW9uL3NpemUvbmV077yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGZpbmlzaAoKIyBJUENCXF9BdXRvUm91dGVJdGVyYXRpb25EYXRhLmZpbmlzaCBwcm9wZXJ0eQoK6Ieq5Yqo5biD57q/5piv5ZCm57uT5p2fCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmluaXNoPzogYm9vbGVhbjsKYGBgCgojIyMgaXRlcmF0aW9uaWQKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS5pdGVyYXRpb25JZCBwcm9wZXJ0eQoK6L+t5LujIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXRlcmF0aW9uSWQ6IG51bWJlcjsKYGBgCgojIyMgcHJvZ3Jlc3MKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS5wcm9ncmVzcyBwcm9wZXJ0eQoK5b2T5YmN6L+b5bqmIFxbMCwgMVxdCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvZ3Jlc3M6IG51bWJlcjsKYGBgCgojIyMgcm91dGFiaXRpdHkKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS5yb3V0YWJpdGl0eSBwcm9wZXJ0eQoK5biD6YCa546HIFxbMCwgMVxdCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm91dGFiaXRpdHk/OiBudW1iZXI7CmBgYAoKIyMjIHN0YWdlCgojIElQQ0JcX0F1dG9Sb3V0ZUl0ZXJhdGlvbkRhdGEuc3RhZ2UgcHJvcGVydHkKCui/reS7o+mYtuautQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YWdlOiBudW1iZXI7CmBgYAoKIyMjIHRpbWUKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS50aW1lIHByb3BlcnR5CgrogJfml7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aW1lPzogc3RyaW5nOwpgYGAKCiMjIyB0cmFjZXMKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS50cmFjZXMgcHJvcGVydHkKCuWvvOe6v+aVsOaNru+8iOW8leaTjuWOn+Wni+e7k+aehO+8mnBhdGgvbGF5ZXIvd2lkdGgvbmV077yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhY2VzOiBBcnJheTxSZWNvcmQ8c3RyaW5nLCB1bmtub3duPj47CmBgYAoKIyMjIHZpYXMKCiMgSVBDQlxfQXV0b1JvdXRlSXRlcmF0aW9uRGF0YS52aWFzIHByb3BlcnR5Cgrov4flrZTmlbDmja7vvIjlvJXmk47ljp/lp4vnu5PmnoTvvJpsb2NhdGlvbi9zaXplL25ldO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpYXM6IEFycmF5PFJlY29yZDxzdHJpbmcsIHVua25vd24+PjsKYGBgCg==
+# IPCB\_AutoRouteIterationData interface
+
+自动布线引擎当前迭代阶段的最优解
+
+## Signature
+
+```typescript
+interface IPCB_AutoRouteIterationData
+```
+
+## Remarks
+
+透传布线引擎每次迭代上报的最优解格式化数据；几何字段（`traces` / `vias`<!-- -->）为引擎原始结构，扩展消费时按需取用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[finish?](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 自动布线是否结束
+
+</td></tr>
+<tr><td>
+
+[iterationId](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+迭代 ID
+
+</td></tr>
+<tr><td>
+
+[progress](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+当前进度 \[0, 1\]
+
+</td></tr>
+<tr><td>
+
+[routabitity?](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 布通率 \[0, 1\]
+
+</td></tr>
+<tr><td>
+
+[stage](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+迭代阶段
+
+</td></tr>
+<tr><td>
+
+[time?](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 耗时
+
+</td></tr>
+<tr><td>
+
+[traces](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Record&lt;string, unknown&gt;&gt;
+
+</td><td>
+
+导线数据（引擎原始结构：path/layer/width/net）
+
+</td></tr>
+<tr><td>
+
+[vias](./IPCB_AutoRouteIterationData.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Record&lt;string, unknown&gt;&gt;
+
+</td><td>
+
+过孔数据（引擎原始结构：location/size/net）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### finish
+
+# IPCB\_AutoRouteIterationData.finish property
+
+自动布线是否结束
+
+## Signature
+
+```typescript
+finish?: boolean;
+```
+
+### iterationid
+
+# IPCB\_AutoRouteIterationData.iterationId property
+
+迭代 ID
+
+## Signature
+
+```typescript
+iterationId: number;
+```
+
+### progress
+
+# IPCB\_AutoRouteIterationData.progress property
+
+当前进度 \[0, 1\]
+
+## Signature
+
+```typescript
+progress: number;
+```
+
+### routabitity
+
+# IPCB\_AutoRouteIterationData.routabitity property
+
+布通率 \[0, 1\]
+
+## Signature
+
+```typescript
+routabitity?: number;
+```
+
+### stage
+
+# IPCB\_AutoRouteIterationData.stage property
+
+迭代阶段
+
+## Signature
+
+```typescript
+stage: number;
+```
+
+### time
+
+# IPCB\_AutoRouteIterationData.time property
+
+耗时
+
+## Signature
+
+```typescript
+time?: string;
+```
+
+### traces
+
+# IPCB\_AutoRouteIterationData.traces property
+
+导线数据（引擎原始结构：path/layer/width/net）
+
+## Signature
+
+```typescript
+traces: Array<Record<string, unknown>>;
+```
+
+### vias
+
+# IPCB\_AutoRouteIterationData.vias property
+
+过孔数据（引擎原始结构：location/size/net）
+
+## Signature
+
+```typescript
+vias: Array<Record<string, unknown>>;
+```

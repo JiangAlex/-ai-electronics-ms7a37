@@ -1,1 +1,288 @@
-IyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0gaW50ZXJmYWNlCgpEZXZpY2UgYXNzb2NpYXRlZCBzeW1ib2wsIGZvb3RwcmludCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbQpgYGAKCiMjIFJlbWFya3MKCuWZqOS7tuaUr+aMgee7keWumlwqXCrlpJrkuKpcKlwq56ym5Y+35LiOXCpcKuWkmuS4qlwqXCrlsIHoo4XvvIzlhbbkuK3kuLvnrKblj7cgLyDkuLvlsIHoo4XnlKjkuo7pu5jorqTmmL7npLrvvIwg5aSH6YCJ6aG55Y+v5Zyo55S75biD5YaF5YiH5o2i44CC5a6M5pW055qE5aSa57uR5a6a5L+h5oGv6KeBIFtzeW1ib2xzXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKSDkuI4gW2Zvb3RwcmludHNdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0ubWQpPCEtLSAtLT7jgIIKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZm9vdHByaW50P10oLi9JTElCX0RldmljZUFzc29jaWF0aW9uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyB1dWlkOiBzdHJpbmc7IGxpYnJhcnlVdWlkOiBzdHJpbmcgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4u+WwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Zvb3RwcmludHM/XSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW1dKC4vSUxJQl9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnu5HlrprnmoTlhajpg6jlsIHoo4UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnRVdWlkXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlsIHoo4UgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ltYWdlcz9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyB0eXBlOiBbRUxJQlxfU3ltYm9sVHlwZV0oLi4vZW51bXMvRUxJQl9TeW1ib2xUeXBlLm1kKTwhLS0gLS0+OyB1dWlkOiBzdHJpbmc7IGxpYnJhcnlVdWlkOiBzdHJpbmcgfQoKPC90ZD48dGQ+CgrkuLvnrKblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xzP10oLi9JTElCX0RldmljZUFzc29jaWF0aW9uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfRGV2aWNlU3ltYm9sQXNzb2NpYXRpb25JdGVtXSguL0lMSUJfRGV2aWNlU3ltYm9sQXNzb2NpYXRpb25JdGVtLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uR5a6a55qE5YWo6YOo56ym5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sVHlwZV0oLi9JTElCX0RldmljZUFzc29jaWF0aW9uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfU3ltYm9sVHlwZV0oLi4vZW51bXMvRUxJQl9TeW1ib2xUeXBlLm1kKQoKPC90ZD48dGQ+CgrnrKblj7fnsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xVdWlkXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnrKblj7cgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmb290cHJpbnQKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtLmZvb3RwcmludCBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjUg6K+35L2/55SoIFtmb290cHJpbnRzXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKSDmm7/ku6MKCuS4u+WwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludD86IHsgdXVpZDogc3RyaW5nOyBsaWJyYXJ5VXVpZDogc3RyaW5nIH07CmBgYAoKIyMjIGZvb3RwcmludHMKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtLmZvb3RwcmludHMgcHJvcGVydHkKCue7keWumueahOWFqOmDqOWwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludHM/OiBBcnJheTxJTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK5Y+v5Li656m677yI5Zmo5Lu25LiN57uR5a6a5bCB6KOF77yJ77yb5ZCr5Li75bCB6KOF5LiO5aSH6YCJ5bCB6KOF77yM5aSH6YCJ5bCB6KOF5Y+v5Li6XCpcKue6r+aWh+acrFwqXCrjgIIg5Li75bCB6KOF5Li65YW25LitIFtpc1ByaW1hcnldKC4vSUxJQl9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0ubWQpIOS4uiBgdHJ1ZWAg55qE6aG5CgpBREQgc2luY2UgRURBIHY1CgojIyMgZm9vdHByaW50dXVpZAoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0uZm9vdHByaW50VXVpZCBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjUg6K+35L2/55SoIFtmb290cHJpbnRzXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKSDmm7/ku6MKCuWwgeijhSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBpbWFnZXMKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtLmltYWdlcyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmltYWdlcz86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIHN5bWJvbAoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0uc3ltYm9sIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IHNpbmNlIEVEQSB2NSDor7fkvb/nlKggW3N5bWJvbHNdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0ubWQpIOabv+S7owoK5Li756ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sOiB7Cgl0eXBlOiBFTElCX1N5bWJvbFR5cGU7Cgl1dWlkOiBzdHJpbmc7CglsaWJyYXJ5VXVpZDogc3RyaW5nOwp9CmBgYAoKIyMjIHN5bWJvbHMKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtLnN5bWJvbHMgcHJvcGVydHkKCue7keWumueahOWFqOmDqOespuWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbHM/OiBBcnJheTxJTElCX0RldmljZVN5bWJvbEFzc29jaWF0aW9uSXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK6Iez5bCR5LiA6aG577yM5ZCr5Li756ym5Y+35LiO5aSH6YCJ56ym5Y+377yb5aSH6YCJ56ym5Y+35Y+v5Li6XCpcKue6r+aWh+acrFwqXCrvvIjlj6rnu5kgYG5hbWVgPCEtLSAtLT7vvInvvIwg57qv5paH5pys5Zyo5Y6f55CG5Zu+55S75biD5YaF5YiH5o2i5pe25L+d55WZ57qv5paH5pys44CB5LiN5Lya6KKr6Ieq5Yqo6Kej5p6Q5Li6IFVVSUTjgIIg5Li756ym5Y+35Li65YW25LitIFtpc1ByaW1hcnldKC4vSUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0ubWQpIOS4uiBgdHJ1ZWAg55qE6aG5CgpBREQgc2luY2UgRURBIHY1CgojIyMgc3ltYm9sdHlwZQoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0uc3ltYm9sVHlwZSBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjUg6K+35L2/55SoIFtzeW1ib2xzXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKSDmm7/ku6MKCuespuWPt+exu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbFR5cGU6IEVMSUJfU3ltYm9sVHlwZTsKYGBgCgojIyMgc3ltYm9sdXVpZAoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW0uc3ltYm9sVXVpZCBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjUg6K+35L2/55SoIFtzeW1ib2xzXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtLm1kKSDmm7/ku6MKCuespuWPtyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sVXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_DeviceAssociationItem interface
+
+Device associated symbol, footprint property
+
+## Signature
+
+```typescript
+interface ILIB_DeviceAssociationItem
+```
+
+## Remarks
+
+器件支持绑定\*\*多个\*\*符号与\*\*多个\*\*封装，其中主符号 / 主封装用于默认显示， 备选项可在画布内切换。完整的多绑定信息见 [symbols](./ILIB_DeviceAssociationItem.md) 与 [footprints](./ILIB_DeviceAssociationItem.md)<!-- -->。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprint?](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ uuid: string; libraryUuid: string \}
+
+</td><td>
+
+_(Optional)_ 主封装
+
+</td></tr>
+<tr><td>
+
+[footprints?](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceFootprintAssociationItem](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 绑定的全部封装
+
+</td></tr>
+<tr><td>
+
+[footprintUuid](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装 UUID
+
+</td></tr>
+<tr><td>
+
+[images?](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[symbol](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+{ type: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md)<!-- -->; uuid: string; libraryUuid: string }
+
+</td><td>
+
+主符号
+
+</td></tr>
+<tr><td>
+
+[symbols?](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceSymbolAssociationItem](./ILIB_DeviceSymbolAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 绑定的全部符号
+
+</td></tr>
+<tr><td>
+
+[symbolType](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolType](../enums/ELIB_SymbolType.md)
+
+</td><td>
+
+符号类型
+
+</td></tr>
+<tr><td>
+
+[symbolUuid](./ILIB_DeviceAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+符号 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprint
+
+# ILIB\_DeviceAssociationItem.footprint property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [footprints](./ILIB_DeviceAssociationItem.md) 替代
+
+主封装
+
+## Signature
+
+```typescript
+footprint?: { uuid: string; libraryUuid: string };
+```
+
+### footprints
+
+# ILIB\_DeviceAssociationItem.footprints property
+
+绑定的全部封装
+
+## Signature
+
+```typescript
+footprints?: Array<ILIB_DeviceFootprintAssociationItem>;
+```
+
+## Remarks
+
+可为空（器件不绑定封装）；含主封装与备选封装，备选封装可为\*\*纯文本\*\*。 主封装为其中 [isPrimary](./ILIB_DeviceFootprintAssociationItem.md) 为 `true` 的项
+
+ADD since EDA v5
+
+### footprintuuid
+
+# ILIB\_DeviceAssociationItem.footprintUuid property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [footprints](./ILIB_DeviceAssociationItem.md) 替代
+
+封装 UUID
+
+## Signature
+
+```typescript
+footprintUuid: string;
+```
+
+### images
+
+# ILIB\_DeviceAssociationItem.images property
+
+## Signature
+
+```typescript
+images?: Array<string>;
+```
+
+### symbol
+
+# ILIB\_DeviceAssociationItem.symbol property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [symbols](./ILIB_DeviceAssociationItem.md) 替代
+
+主符号
+
+## Signature
+
+```typescript
+symbol: {
+	type: ELIB_SymbolType;
+	uuid: string;
+	libraryUuid: string;
+}
+```
+
+### symbols
+
+# ILIB\_DeviceAssociationItem.symbols property
+
+绑定的全部符号
+
+## Signature
+
+```typescript
+symbols?: Array<ILIB_DeviceSymbolAssociationItem>;
+```
+
+## Remarks
+
+至少一项，含主符号与备选符号；备选符号可为\*\*纯文本\*\*（只给 `name`<!-- -->）， 纯文本在原理图画布内切换时保留纯文本、不会被自动解析为 UUID。 主符号为其中 [isPrimary](./ILIB_DeviceSymbolAssociationItem.md) 为 `true` 的项
+
+ADD since EDA v5
+
+### symboltype
+
+# ILIB\_DeviceAssociationItem.symbolType property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [symbols](./ILIB_DeviceAssociationItem.md) 替代
+
+符号类型
+
+## Signature
+
+```typescript
+symbolType: ELIB_SymbolType;
+```
+
+### symboluuid
+
+# ILIB\_DeviceAssociationItem.symbolUuid property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [symbols](./ILIB_DeviceAssociationItem.md) 替代
+
+符号 UUID
+
+## Signature
+
+```typescript
+symbolUuid: string;
+```

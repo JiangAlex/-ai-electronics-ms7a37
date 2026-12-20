@@ -1,1 +1,259 @@
-IyBJUE5MXF9QYXRoRGF0YSBpbnRlcmZhY2UKCuWkjeWQiOi3r+W+hOWbvuWFg+aVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX1BhdGhEYXRhCmBgYAoKIyMgUmVtYXJrcwoK5pys5Zyw5aOw5piO6ICM6Z2e5aSW6YOoIGltcG9ydO+8mi5kLnRzIOiBmuWQiOS6p+eJqeaXoOazleino+aekOWklumDqOaooeWdl+exu+Wei++8iGJ1bmRsZUR0cyDor63kuYnplJnor6/vvIkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2xvc2U/XSguL0lQTkxfUGF0aERhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6Zet5ZCI77yb54K56ZuG5Yib5bu655qE5Zu+5YWD6L+U5Zue5Yib5bu65pe255qEIGNsb3NlIOWAvO+8jFNWRyDot6/lvoTlrZfnrKbkuLLliJvlu7rnmoTov5Tlm54gdW5kZWZpbmVk77yI6Zet5ZCI54q25oCB5ZyoIGQg55qEIFog5oyH5Luk6YeM77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZF0oLi9JUE5MX1BhdGhEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpTVkcg6Lev5b6E5a2X56ym5Liy77yIZO+8jOeUu+W4g+WdkOagh++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGxDb2xvcj9dKC4vSVBOTF9QYXRoRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJdKC4vSVBOTF9QYXRoRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lQTkxfUGF0aERhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrXSguL0lQTkxfUGF0aERhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb25dKC4vSVBOTF9QYXRoRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0cm9rZUNvbG9yP10oLi9JUE5MX1BhdGhEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJva2VXaWR0aD9dKC4vSVBOTF9QYXRoRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNsb3NlCgojIElQTkxcX1BhdGhEYXRhLmNsb3NlIHByb3BlcnR5CgrmmK/lkKbpl63lkIjvvJvngrnpm4bliJvlu7rnmoTlm77lhYPov5Tlm57liJvlu7rml7bnmoQgY2xvc2Ug5YC877yMU1ZHIOi3r+W+hOWtl+espuS4suWIm+W7uueahOi/lOWbniB1bmRlZmluZWTvvIjpl63lkIjnirbmgIHlnKggZCDnmoQgWiDmjIfku6Tph4zvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbG9zZT86IGJvb2xlYW47CmBgYAoKIyMjIGQKCiMgSVBOTFxfUGF0aERhdGEuZCBwcm9wZXJ0eQoKU1ZHIOi3r+W+hOWtl+espuS4su+8iGTvvIznlLvluIPlnZDmoIfvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkOiBzdHJpbmc7CmBgYAoKIyMjIGZpbGxjb2xvcgoKIyBJUE5MXF9QYXRoRGF0YS5maWxsQ29sb3IgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxsQ29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxheWVyCgojIElQTkxcX1BhdGhEYXRhLmxheWVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI6IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBOTFxfUGF0aERhdGEucHJpbWl0aXZlSWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQTkxcX1BhdGhEYXRhLnByaW1pdGl2ZUxvY2sgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrOiBib29sZWFuOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJUE5MXF9QYXRoRGF0YS5yb3RhdGlvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMjIHN0cm9rZWNvbG9yCgojIElQTkxcX1BhdGhEYXRhLnN0cm9rZUNvbG9yIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3Ryb2tlQ29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIHN0cm9rZXdpZHRoCgojIElQTkxcX1BhdGhEYXRhLnN0cm9rZVdpZHRoIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3Ryb2tlV2lkdGg/OiBudW1iZXI7CmBgYAo=
+# IPNL\_PathData interface
+
+复合路径图元数据
+
+## Signature
+
+```typescript
+interface IPNL_PathData
+```
+
+## Remarks
+
+本地声明而非外部 import：.d.ts 聚合产物无法解析外部模块类型（bundleDts 语义错误）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[close?](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否闭合；点集创建的图元返回创建时的 close 值，SVG 路径字符串创建的返回 undefined（闭合状态在 d 的 Z 指令里）
+
+</td></tr>
+<tr><td>
+
+[d](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+SVG 路径字符串（d，画布坐标）
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[layer](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveLock](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[strokeColor?](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[strokeWidth?](./IPNL_PathData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### close
+
+# IPNL\_PathData.close property
+
+是否闭合；点集创建的图元返回创建时的 close 值，SVG 路径字符串创建的返回 undefined（闭合状态在 d 的 Z 指令里）
+
+## Signature
+
+```typescript
+close?: boolean;
+```
+
+### d
+
+# IPNL\_PathData.d property
+
+SVG 路径字符串（d，画布坐标）
+
+## Signature
+
+```typescript
+d: string;
+```
+
+### fillcolor
+
+# IPNL\_PathData.fillColor property
+
+## Signature
+
+```typescript
+fillColor?: string;
+```
+
+### layer
+
+# IPNL\_PathData.layer property
+
+## Signature
+
+```typescript
+layer: number;
+```
+
+### primitiveid
+
+# IPNL\_PathData.primitiveId property
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### primitivelock
+
+# IPNL\_PathData.primitiveLock property
+
+## Signature
+
+```typescript
+primitiveLock: boolean;
+```
+
+### rotation
+
+# IPNL\_PathData.rotation property
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### strokecolor
+
+# IPNL\_PathData.strokeColor property
+
+## Signature
+
+```typescript
+strokeColor?: string;
+```
+
+### strokewidth
+
+# IPNL\_PathData.strokeWidth property
+
+## Signature
+
+```typescript
+strokeWidth?: number;
+```

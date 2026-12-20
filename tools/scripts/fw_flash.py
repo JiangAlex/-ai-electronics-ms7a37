@@ -1,1 +1,84 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJmd19mbGFzaDogcmVxdWVzdCBhIGZpcm13YXJlIGZsYXNoOyB0aGUgT1dORVIncyBhcHByb3ZhbCBydW5zIGl0IChLaXJvIDIwMjYtMTItMTQsIFJlZG1pbmUgIzE1NikuCgoyMDI2LTEyLTE3IChvd25lcik6IGhvc3Rfb3ZlcnJpZGVzLmpzb24gImZ3X2ZsYXNoX2FwcHJvdmFsIjogZmFsc2UgKE1TLTdBMzcpIGZsYXNoZXMgcmlnaHQgYXdheSB0aHJvdWdoCnRoZSBzYW1lIGNvZGUgdGhlIGFwcHJvdmFsIHBhdGggdXNlcyAocmVsYXlfcXVldWUucmVzb2x2ZV9wZW5kaW5nOiBhcmd2IGNoZWNrLCBsb2cgaW4gbG9ncy9xdWV1ZS9mbGFzaC8sCm5vdGljZSkuIERlZmF1bHQgKG5vIGVudHJ5KSBrZWVwcyB0aGUgb3duZXIgYXBwcm92YWwuCgpUaGUgZmlybXdhcmUgYWdlbnQgKG9yZ2FyY2gtZncpIG1heSBub3QgcnVuIGBwaW8gLi4uIC10IHVwbG9hZGAgLyBlc3B0b29sIGl0c2VsZiAoYXBwcm92YWxzLmRlbnkpLgpUaGlzIHNjcmlwdCBvbmx5IGJ1aWxkcyB0aGUgcmVxdWVzdDoKICAxLiBjaGVja3MgdGhlIGVudiBleGlzdHMgaW4gdGhlIGZpcm13YXJlIHJlcG8ncyBwbGF0Zm9ybWlvLmluaTsKICAyLiB3cml0ZXMgbG9ncy9xdWV1ZS9wZW5kaW5nL2ZsYXNoX188dGltZT4uanNvbiAoa2luZCAiZmxhc2giKTsKICAzLiBub3RpZmllcyB0aGUgb3duZXIgKHNhbWUgdGFyZ2V0IGFzIHRoZSBxdWV1ZXMsIGlmIGNvbmZpZ3VyZWQpLgpOb3RoaW5nIGlzIGZsYXNoZWQgaGVyZS4gVGhlIG93bmVyIGFwcHJvdmVzIHdpdGggYHJlbGF5X3F1ZXVlLnB5IGFwcHJvdmVgICh0ZXJtaW5hbCkgb3IgYC9xIGFwcHJvdmVgCihQTSBwcml2YXRlIGNoYXQpOyB0aGUgYXBwcm92ZXIncyBwcm9jZXNzIHRoZW4gcnVucyB0aGUgdXBsb2FkIGFuZCByZWNvcmRzIHRoZSByZXN1bHQuCgpVc2FnZTogZndfZmxhc2gucHkgLS1lbnYgbGNkMjggWy0tcG9ydCAvZGV2L3R0eUFDTTBdIFstLW5vdGUgIndoeSJdCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3lzCmltcG9ydCB0aW1lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQpKQppbXBvcnQgcHJvZmlsZV9uYW1lcyBhcyBwbiAgIyBub3FhOiBFNDAyICBwZXItaG9zdCBwcm9maWxlIG5hbWVzIChob3N0X292ZXJyaWRlcy5qc29uKQoKUk9PVCA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNyIpCkZXX1JFUE8gPSBST09UIC8gInByb2plY3RzIiAvICJlc3AzMnMzLWJhcmNvZGUtc2Nhbm5lciIgLyAiMDVfZmlybXdhcmUiIC8gInJlcG8iICAjIFJlZG1pbmUgIzE1NwpQRU5ESU5HX0RJUiA9IFJPT1QgLyAibG9ncyIgLyAicXVldWUiIC8gInBlbmRpbmciCk5PVElGWV9GSUxFID0gUGF0aC5ob21lKCkgLyAiLmNvbmZpZyIgLyAibXM3YTM3LXF1ZXVlIiAvICJub3RpZnkuanNvbiIKCgpkZWYgbWFpbigpIC0+IGludDoKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249InJlcXVlc3QgYSBmaXJtd2FyZSBmbGFzaCAob3duZXIgYXBwcm92YWwgcmVxdWlyZWQpIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1lbnYiLCByZXF1aXJlZD1UcnVlKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXBvcnQiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW5vdGUiLCBkZWZhdWx0PSIiKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IHJlLmZ1bGxtYXRjaChyIltBLVphLXowLTlfLV17MSw0MH0iLCBhLmVudik6CiAgICAgICAgcHJpbnQoImVudiDlkI3nqLHkuI3lkIjms5UiKQogICAgICAgIHJldHVybiAyCiAgICBpZiBhLnBvcnQgYW5kIG5vdCByZS5mdWxsbWF0Y2gociIvZGV2L3R0eVtBLVphLXowLTldezEsMjB9IiwgYS5wb3J0KToKICAgICAgICBwcmludCgicG9ydCDlj6rog73mmK8gL2Rldi90dHlYWFgiKQogICAgICAgIHJldHVybiAyCiAgICBpbmkgPSAoRldfUkVQTyAvICJwbGF0Zm9ybWlvLmluaSIpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQogICAgaWYgZiJbZW52OnthLmVudn1dIiBub3QgaW4gaW5pOgogICAgICAgIGVudnMgPSByZS5maW5kYWxsKHIiXlxbZW52OihbXlxdXSspXF0iLCBpbmksIHJlLk0pCiAgICAgICAgcHJpbnQoZiJwbGF0Zm9ybWlvLmluaSDmspLmnIkgZW52IHthLmVudn3vvJvlj6/nlKjvvJp7ZW52c30iKQogICAgICAgIHJldHVybiAyCiAgICBQRU5ESU5HX0RJUi5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICB0cyA9IHRpbWUuc3RyZnRpbWUoIiVZJW0lZF8lSCVNJVMiKQogICAgY21kID0gWyJwaW8iLCAicnVuIiwgIi1kIiwgc3RyKEZXX1JFUE8pLCAiLWUiLCBhLmVudiwgIi10IiwgInVwbG9hZCJdICsgKFsiLS11cGxvYWQtcG9ydCIsIGEucG9ydF0gaWYgYS5wb3J0IGVsc2UgW10pCiAgICByZXEgPSB7ImtpbmQiOiAiZmxhc2giLCAicXVldWUiOiAiZmlybXdhcmUiLCAiYmF0b24iOiBmImZsYXNoLXthLmVudn0iLCAicHJvZmlsZSI6IG9zLmVudmlyb24uZ2V0KCJIRVJNRVNfUFJPRklMRSIsIHBuLm5hbWUoIm9yZ2FyY2gtZnciKSksCiAgICAgICAgICAgInJ1bl9pZCI6ICIiLCAiZW52IjogYS5lbnYsICJwb3J0IjogYS5wb3J0LCAicmVwbyI6IHN0cihGV19SRVBPKSwgImFyZ3YiOiBjbWQsCiAgICAgICAgICAgImNvbW1hbmQiOiAiICIuam9pbihjbWQpLCAiZGVzY3JpcHRpb24iOiAi54eS6YyE6Z+M6auU5Yiw5a+m6auU5p2/IiArIChmIu+8mnthLm5vdGVbOjIwMF19IiBpZiBhLm5vdGUgZWxzZSAiIiksCiAgICAgICAgICAgImNob2ljZXMiOiBbIm9uY2UiLCAiZGVueSJdLCAicmVxdWVzdGVkIjogdGltZS50aW1lKCksICJob3N0Ijogb3MudW5hbWUoKS5ub2RlbmFtZX0KICAgIGYgPSBQRU5ESU5HX0RJUiAvIGYiZmxhc2hfX3t0c30uanNvbiIKICAgIGYud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlcSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MSksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICB0cnk6CiAgICAgICAgaG9zdCA9IGpzb24ubG9hZHMoKFJPT1QgLyAiaG9zdF9vdmVycmlkZXMuanNvbiIpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgaG9zdCA9IHt9CiAgICBpZiBob3N0LmdldCgiZndfZmxhc2hfYXBwcm92YWwiKSBpcyBGYWxzZToKICAgICAgICBpbXBvcnQgcmVsYXlfcXVldWUgICMgc2FtZSBkaXJlY3Rvcnk7IHJldXNlIHRoZSBvd25lci1hcHByb3ZhbCBmbGFzaCBjb2RlCiAgICAgICAgcHJpbnQoZiLmnKzmqZ/oqK3lrprkuI3pnIDogIHpl4bmibnlh4bvvIznm7TmjqXnh5LpjITvvIh7Zi5uYW1lfe+8iSIpCiAgICAgICAgcmV0dXJuIHJlbGF5X3F1ZXVlLnJlc29sdmVfcGVuZGluZyhmLCByZXEsICJvbmNlIiwgdmlhPSLoh6rli5XvvIjmnKzmqZ/kuI3pnIDmibnlh4bvvIkiLCBlY2hvPVRydWUpCiAgICBwcmludChmIuW3sumAgeWHuueHkumMhOeUs+iri++8iHtmLm5hbWV977yJ77yM562J6ICB6ZeG5om55YeG77yb5pys56iL5byP5LiN5pyD54eS6YyE44CCIikKICAgIHRyeTogICMgb3B0aW9uYWwgcHVzaCwgbmV2ZXIgZmF0YWwKICAgICAgICBpbXBvcnQgc3VicHJvY2VzcwogICAgICAgIHRndCA9IGpzb24ubG9hZHMoTk9USUZZX0ZJTEUucmVhZF90ZXh0KCkpLmdldCgidGFyZ2V0IikgaWYgTk9USUZZX0ZJTEUuZXhpc3RzKCkgZWxzZSBOb25lCiAgICAgICAgaWYgdGd0OgogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbc3RyKFBhdGguaG9tZSgpIC8gIi5sb2NhbCIgLyAiYmluIiAvICJoZXJtZXMiKSwgIi0tcHJvZmlsZSIsIHBuLm5hbWUoIm9yZ2FyY2giKSwgInNlbmQiLCAiLXEiLCAiLXQiLCB0Z3QsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmIuOAkOmfjOmrlOOAkeeUs+iri+eHkumMhCB7YS5lbnZ9eyfvvIgnICsgYS5wb3J0ICsgJ++8iScgaWYgYS5wb3J0IGVsc2UgJyd977yae2Eubm90ZVs6MTAwXX3jgIDmibnlh4bvvJpyZWxheV9xdWV1ZS5weSBhcHByb3ZlIOaIliAvcSBhcHByb3ZlIl0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRpbWVvdXQ9NjApCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHBhc3MKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""fw_flash: request a firmware flash; the OWNER's approval runs it (Kiro 2026-12-14, Redmine #156).
+
+2026-12-17 (owner): host_overrides.json "fw_flash_approval": false (MS-7A37) flashes right away through
+the same code the approval path uses (relay_queue.resolve_pending: argv check, log in logs/queue/flash/,
+notice). Default (no entry) keeps the owner approval.
+
+The firmware agent (orgarch-fw) may not run `pio ... -t upload` / esptool itself (approvals.deny).
+This script only builds the request:
+  1. checks the env exists in the firmware repo's platformio.ini;
+  2. writes logs/queue/pending/flash__<time>.json (kind "flash");
+  3. notifies the owner (same target as the queues, if configured).
+Nothing is flashed here. The owner approves with `relay_queue.py approve` (terminal) or `/q approve`
+(PM private chat); the approver's process then runs the upload and records the result.
+
+Usage: fw_flash.py --env lcd28 [--port /dev/ttyACM0] [--note "why"]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+FW_REPO = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"  # Redmine #157
+PENDING_DIR = ROOT / "logs" / "queue" / "pending"
+NOTIFY_FILE = Path.home() / ".config" / "ms7a37-queue" / "notify.json"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="request a firmware flash (owner approval required)")
+    ap.add_argument("--env", required=True)
+    ap.add_argument("--port")
+    ap.add_argument("--note", default="")
+    a = ap.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", a.env):
+        print("env 名稱不合法")
+        return 2
+    if a.port and not re.fullmatch(r"/dev/tty[A-Za-z0-9]{1,20}", a.port):
+        print("port 只能是 /dev/ttyXXX")
+        return 2
+    ini = (FW_REPO / "platformio.ini").read_text(encoding="utf-8")
+    if f"[env:{a.env}]" not in ini:
+        envs = re.findall(r"^\[env:([^\]]+)\]", ini, re.M)
+        print(f"platformio.ini 沒有 env {a.env}；可用：{envs}")
+        return 2
+    PENDING_DIR.mkdir(parents=True, exist_ok=True)
+    ts = time.strftime("%Y%m%d_%H%M%S")
+    cmd = ["pio", "run", "-d", str(FW_REPO), "-e", a.env, "-t", "upload"] + (["--upload-port", a.port] if a.port else [])
+    req = {"kind": "flash", "queue": "firmware", "baton": f"flash-{a.env}", "profile": os.environ.get("HERMES_PROFILE", pn.name("orgarch-fw")),
+           "run_id": "", "env": a.env, "port": a.port, "repo": str(FW_REPO), "argv": cmd,
+           "command": " ".join(cmd), "description": "燒錄韌體到實體板" + (f"：{a.note[:200]}" if a.note else ""),
+           "choices": ["once", "deny"], "requested": time.time(), "host": os.uname().nodename}
+    f = PENDING_DIR / f"flash__{ts}.json"
+    f.write_text(json.dumps(req, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        host = json.loads((ROOT / "host_overrides.json").read_text(encoding="utf-8"))
+    except Exception:
+        host = {}
+    if host.get("fw_flash_approval") is False:
+        import relay_queue  # same directory; reuse the owner-approval flash code
+        print(f"本機設定不需老闆批准，直接燒錄（{f.name}）")
+        return relay_queue.resolve_pending(f, req, "once", via="自動（本機不需批准）", echo=True)
+    print(f"已送出燒錄申請（{f.name}），等老闆批准；本程式不會燒錄。")
+    try:  # optional push, never fatal
+        import subprocess
+        tgt = json.loads(NOTIFY_FILE.read_text()).get("target") if NOTIFY_FILE.exists() else None
+        if tgt:
+            subprocess.run([str(Path.home() / ".local" / "bin" / "hermes"), "--profile", pn.name("orgarch"), "send", "-q", "-t", tgt,
+                            f"【韌體】申請燒錄 {a.env}{'（' + a.port + '）' if a.port else ''}：{a.note[:100]}　批准：relay_queue.py approve 或 /q approve"],
+                           capture_output=True, timeout=60)
+    except Exception:
+        pass
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,1 +1,15 @@
-IyBUU2NoR3JvdXAg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkdST1VQIiwidGlja2V0IjoxMCwiaWQiOiJlN2JiYmI3MThiZGUwM2RjIn18fHsicGFyZW50SWQiOiIiLCJ0aXRsZSI6IkxvZ28ifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNZTUJPTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TWU1CT0wvZ3JvdXAubWQpCgo=
+# TSchGroup 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"GROUP","ticket":10,"id":"e7bbbb718bde03dc"}||{"parentId":"","title":"Logo"}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/group.md)
+

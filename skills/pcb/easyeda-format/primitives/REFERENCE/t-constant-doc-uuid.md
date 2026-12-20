@@ -1,1 +1,28 @@
-IyBUQ29uc3RhbnREb2NVdWlkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5paH5qGjIHV1aWQg4oCU4oCUICoq5bi46YeP5paH5qGjKioKCuKaoO+4jyAqKuacrOexu+Wei+S4jeaYr+agvOW8j+WbvuWFgyoq77yI5pys55uu5b2V6YO95piv6L+Z57G7IGlkIOivtOaYju+8ie+8jOWugyoq5LiN5Y2g5Lu75L2V5LiA6KGM5pWw5o2uKirvvIzkuZ8qKuayoeacieWtl+auteeUqOWug+W9k+exu+Weiyoq44CCCgoqKuWAvOWwseaYr+exu+Wei+WQjeacrOi6qyoq77yMYEZPTlRgIC8gYENPTkZJR2AgLyBgQkxPQmAg5LiJ56eN44CCCui/meexu+aWh+aho+WFqOW3peeoi+WPquacieS4gOS7ve+8jOS4jemcgOimgeeUqOmaj+acuiB1dWlkIOWOu+WMuuWIhu+8jOaJgOS7peebtOaOpeaLv+exu+Wei+WQjeW9k+agh+ivhuOAggoK4pqg77iPICoq5Yik5Yir5pe25LiN6IO955yL5a2X56ymKirvvJrlroPml6LmsqHmnIkgYF9gIC8gYH5gIC8gYEBgIOi/meS6m+agh+iusOOAgeS5n+S4jeaYryBoZXjvvIwK5Y+q6IO95oyJKirmlofmoaPnsbvlnosqKuiupOOAggoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtY29uc3RhbnQtZG9jLXV1aWQuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LWNvbnN0YW50LWRvYy11dWlkLm1kKQoK
+# TConstantDocUuid
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文档 uuid —— **常量文档**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型**。
+
+**值就是类型名本身**，`FONT` / `CONFIG` / `BLOB` 三种。
+这类文档全工程只有一份，不需要用随机 uuid 去区分，所以直接拿类型名当标识。
+
+⚠️ **判别时不能看字符**：它既没有 `_` / `~` / `@` 这些标记、也不是 hex，
+只能按**文档类型**认。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-constant-doc-uuid.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-constant-doc-uuid.md)
+

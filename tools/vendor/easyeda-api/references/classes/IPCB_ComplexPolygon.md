@@ -1,1 +1,299 @@
-IyBJUENCXF9Db21wbGV4UG9seWdvbiBjbGFzcwoKQ29tcGxleCBwb2x5Z29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgSVBDQl9Db21wbGV4UG9seWdvbgpgYGAKCiMjIFJlbWFya3MKCmRldmVsb3Blci5tb3ppbGxhLm9yZy96aC1DTi9kb2NzL1dlYi9TVkcvQXR0cmlidXRlL2ZpbGwtcnVsZSBcfCBmaWxsLXJ1bGU8IS0tIC0tPn0gdG8gY29tYmluZSB0aGVtIHRvIGFjaGlldmUgQm9vbGVhbiBvcGVyYXRpb25zIG9uIHBvbHlnb25zLgoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FkZFNvdXJjZShjb21wbGV4UG9seWdvbildKC4vSVBDQl9Db21wbGV4UG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBZGQgUG9seWdvbiBkYXRhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Q2VudGVyKCldKC4vSVBDQl9Db21wbGV4UG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IENvbXBsZXggcG9seWdvbiBjZW50ZXIgcG9pbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTb3VyY2UoKV0oLi9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCBQb2x5Z29uIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTb3VyY2VTdHJpY3RDb21wbGV4KCldKC4vSVBDQl9Db21wbGV4UG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgQ29tcGxleCBwb2x5Z29uIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b1BvbHlnb24oKV0oLi9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClNwbGl0IGlzIHNpbmdsZSBwb2x5Z29uIGFycmF5Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBhZGRzb3VyY2UKCiMgSVBDQlxfQ29tcGxleFBvbHlnb24uYWRkU291cmNlKCkgbWV0aG9kCgpBZGQgUG9seWdvbiBkYXRhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkU291cmNlKAoJY29tcGxleFBvbHlnb246CgkJfCBUUENCX1BvbHlnb25Tb3VyY2VBcnJheQoJCXwgQXJyYXk8VFBDQl9Qb2x5Z29uU291cmNlQXJyYXk+CgkJfCBJUENCX1BvbHlnb24KCQl8IEFycmF5PElQQ0JfUG9seWdvbj4sCik6IElQQ0JfQ29tcGxleFBvbHlnb247CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmNvbXBsZXhQb2x5Z29uCgo8L3RkPjx0ZD4KCltUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKSBcfCBBcnJheSZsdDtbVFBDQlxfUG9seWdvblNvdXJjZUFycmF5XSguLi90eXBlcy9UUENCX1BvbHlnb25Tb3VyY2VBcnJheS5tZCk8IS0tIC0tPiZndDsgXHwgW0lQQ0JcX1BvbHlnb25dKC4vSVBDQl9Qb2x5Z29uLm1kKSBcfCBBcnJheSZsdDtbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCkNvbXBsZXggcG9seWdvbiBkYXRhCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUENCXF9Db21wbGV4UG9seWdvbl0oLi9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKQ29tcGxleCBwb2x5Z29uIG9iamVjdAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjliJvlu7rkuIDkuKrnn6nlvaLlpJbmoYblpI3mnYLlpJrovrnlvaLvvIjnuq/mlbDmja7lr7nosaHvvIzmraTml7bnlLvluIPkuIrov5jnnIvkuI3liLDvvIkKY29uc3QgY29tcGxleFBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZUNvbXBsZXhQb2x5Z29uKFsnUicsIDEwMDAsIDEwMDAsIDUwMCwgMzAwLCAwLCAwXSk7CgovLyAyLiDlho3liJvlu7rkuIDkuKrlnIblvaLljZXlpJrovrnlvaLlr7nosaHvvIzkvZzkuLropoHov73liqDnmoTnrKzkuozlnZfmlbDmja4KY29uc3QgY2lyY2xlUG9seWdvbiA9IGVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlUG9seWdvbihbJ0NJUkNMRScsIDEyNTAsIDExNTAsIDgwXSk7CgovLyAzLiDov73liqDov5vlpI3mnYLlpJrovrnlvaLvvIjov5Tlm57lr7nosaHmnKzouqvvvIzmlK/mjIHpk77lvI/osIPnlKjvvIkKY29tcGxleFBvbHlnb24uYWRkU291cmNlKGNpcmNsZVBvbHlnb24pOwoKLy8gNC4g55So57uE5ZCI5ZCO55qE5aSN5p2C5aSa6L655b2i5Yib5bu65aGr5YWF5Zu+5YWD77yM6K6p57uT5p6c5Zyo55S75biD5LiK5Y+v6KeBCmNvbnN0IGZpbGwgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuY3JlYXRlKDEsIGNvbXBsZXhQb2x5Z29uLCAnJywgMCwgMTAsIGZhbHNlKTsKCi8vIOS/ruaUueexu+S/neeVmeeOsOWcuu+8jOS+m+inguWvn+Whq+WFhee7k+aenApjb25zb2xlLmxvZygncHJpbWl0aXZlSWQ6JywgZmlsbC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpKTsKY29uc29sZS5sb2coJ3BvbHlnb25Db3VudDonLCBjb21wbGV4UG9seWdvbi5nZXRTb3VyY2VTdHJpY3RDb21wbGV4KCkubGVuZ3RoKTsKYGBgCgojIyMgZ2V0Y2VudGVyCgojIElQQ0JcX0NvbXBsZXhQb2x5Z29uLmdldENlbnRlcigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IENvbXBsZXggcG9seWdvbiBjZW50ZXIgcG9pbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDZW50ZXIoKTogUHJvbWlzZTxJU1lTX01hdGhQb2ludD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVNZU1xfTWF0aFBvaW50XSguLi9pbnRlcmZhY2VzL0lTWVNfTWF0aFBvaW50Lm1kKTwhLS0gLS0+Jmd0OwoKQ29tcGxleCBwb2x5Z29uIGNlbnRlciBwb2ludAoKIyMjIGdldHNvdXJjZQoKIyBJUENCXF9Db21wbGV4UG9seWdvbi5nZXRTb3VyY2UoKSBtZXRob2QKCkdldCBQb2x5Z29uIGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTb3VyY2UoKTogVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkgfCBBcnJheTxUUENCX1BvbHlnb25Tb3VyY2VBcnJheT47CmBgYAoKIyMgUmV0dXJucwoKW1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpIFx8IEFycmF5Jmx0O1tUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKTwhLS0gLS0+Jmd0OwoKU2luZ2xlIHBvbHlnb24gb3IgY29tcGxleCBwb2x5Z29uIGRhdGEKCiMjIFJlbWFya3MKCklmIGl0IG9ubHkgY29udGFpbnMgYSBzaW5nbGUgcG9seWdvbiwgdGhlIG91dGVybW9zdCBhcnJheSB3aWxsIGJlIHNpbXBsaWZpZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g55So5Y2V5Liq5Y2V5aSa6L655b2i5p6E5bu677yaZ2V0U291cmNlIOS8muWMlueugOacgOWkluWxguaVsOe7hApjb25zdCBzaW5nbGUgPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZUNvbXBsZXhQb2x5Z29uKFsnUicsIDEwMDAsIDEwMDAsIDUwMCwgMzAwLCAwLCAwXSk7CgovLyAyLiDnlKjlpJrkuKrljZXlpJrovrnlvaLmnoTlu7rvvJpnZXRTb3VyY2Ug6L+U5Zue5LqM57u05pWw57uECmNvbnN0IG11bHRpID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVDb21wbGV4UG9seWdvbihbCglbJ1InLCAyMDAwLCAxMDAwLCA1MDAsIDMwMCwgMCwgMF0sCglbJ0NJUkNMRScsIDMwMDAsIDExNTAsIDEwMF0sCl0pOwoKY29uc29sZS5sb2coJ3NpbmdsZVNvdXJjZTonLCBKU09OLnN0cmluZ2lmeShzaW5nbGUuZ2V0U291cmNlKCkpKTsKY29uc29sZS5sb2coJ211bHRpU291cmNlOicsIEpTT04uc3RyaW5naWZ5KG11bHRpLmdldFNvdXJjZSgpKSk7CmBgYAoKIyMjIGdldHNvdXJjZXN0cmljdGNvbXBsZXgKCiMgSVBDQlxfQ29tcGxleFBvbHlnb24uZ2V0U291cmNlU3RyaWN0Q29tcGxleCgpIG1ldGhvZAoKR2V0IENvbXBsZXggcG9seWdvbiBkYXRhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U291cmNlU3RyaWN0Q29tcGxleCgpOiBBcnJheTxUUENCX1BvbHlnb25Tb3VyY2VBcnJheT47CmBgYAoKIyMgUmV0dXJucwoKQXJyYXkmbHQ7W1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpPCEtLSAtLT4mZ3Q7CgpDb21wbGV4IHBvbHlnb24gZGF0YQoKIyMgUmVtYXJrcwoKRm9yY2libHkgcmV0dXJuIGRhdGEgaW4gY29tcGxleCBwb2x5Z29uIGZvcm1hdCwgZXZlbiBpZiBpdCBvbmx5IGNvbnRhaW5zIGEgc2luZ2xlIHBvbHlnb24KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Y+q5pS+5YWl5LiA5Liq5Y2V5aSa6L655b2i5p6E5bu65aSN5p2C5aSa6L655b2iCmNvbnN0IGNvbXBsZXhQb2x5Z29uID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVDb21wbGV4UG9seWdvbihbJ1InLCAxMDAwLCAxMDAwLCA1MDAsIDMwMCwgMCwgMF0pOwoKLy8gMi4g5a+55q+U5Lik56eN6K+75Y+W5pa55byP77ya5Yy65Yir5Zyo5bWM5aWX5rex5bqm77yM5LiN5Zyo5piv5ZCm5Li65pWw57uECmNvbnN0IHNpbXBsaWZpZWQgPSBjb21wbGV4UG9seWdvbi5nZXRTb3VyY2UoKTsgLy8g5LiA57u077ya6aaW5YWD57Sg5piv5qih5byP5qCH6K6wICJSIgpjb25zdCBzdHJpY3QgPSBjb21wbGV4UG9seWdvbi5nZXRTb3VyY2VTdHJpY3RDb21wbGV4KCk7IC8vIOS6jOe7tO+8mummluWFg+e0oOaYr+WNleWkmui+ueW9ouaVsOe7hAoKY29uc29sZS5sb2coJ3NpbXBsaWZpZWRGaXJzdEl0ZW06JywgdHlwZW9mIHNpbXBsaWZpZWRbMF0pOwpjb25zb2xlLmxvZygnc3RyaWN0Rmlyc3RJdGVtSXNBcnJheTonLCBBcnJheS5pc0FycmF5KHN0cmljdFswXSkpOwpjb25zb2xlLmxvZygnc3RyaWN0UG9seWdvbkNvdW50OicsIHN0cmljdC5sZW5ndGgpOwpgYGAKCiMjIyB0b3BvbHlnb24KCiMgSVBDQlxfQ29tcGxleFBvbHlnb24udG9Qb2x5Z29uKCkgbWV0aG9kCgpTcGxpdCBpcyBzaW5nbGUgcG9seWdvbiBhcnJheQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHRvUG9seWdvbigpOiBBcnJheTxJUENCX1BvbHlnb24+OwpgYGAKCiMjIFJldHVybnMKCkFycmF5Jmx0O1tJUENCXF9Qb2x5Z29uXSguL0lQQ0JfUG9seWdvbi5tZCk8IS0tIC0tPiZndDsKClNpbmdsZSBwb2x5Z29uIGFycmF5CgojIyBSZW1hcmtzCgpXaWxsIGNvbXBsZXggcG9seWdvbiBzcGxpdCBpcyBzaW5nbGUgcG9seWdvbiBhcnJheSBvZiBvYmplY3RzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOeUqOS4pOS4quWNleWkmui+ueW9ou+8iOefqeW9oiArIOWchuW9ou+8ieaehOW7uuWkjeadguWkmui+ueW9ogpjb25zdCBjb21wbGV4UG9seWdvbiA9IGVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlQ29tcGxleFBvbHlnb24oWwoJWydSJywgMTAwMCwgMTAwMCwgNTAwLCAzMDAsIDAsIDBdLAoJWydDSVJDTEUnLCAzMDAwLCAxMTUwLCAxMDBdLApdKTsKCi8vIDIuIOaLhuWIhuS4uuWNleWkmui+ueW9ouWvueixoeaVsOe7hApjb25zdCBwb2x5Z29ucyA9IGNvbXBsZXhQb2x5Z29uLnRvUG9seWdvbigpOwoKLy8gMy4g6YCQ5Liq6K+75Y+W5Y2V5aSa6L655b2i55qE5pWw5o2uCnBvbHlnb25zLmZvckVhY2goKHBvbHlnb24sIGluZGV4KSA9PiB7Cgljb25zb2xlLmxvZyhgcG9seWdvbiR7aW5kZXggKyAxfTpgLCBKU09OLnN0cmluZ2lmeShwb2x5Z29uLmdldFNvdXJjZSgpKSk7Cn0pOwpjb25zb2xlLmxvZygnY291bnQ6JywgcG9seWdvbnMubGVuZ3RoKTsKYGBgCg==
+# IPCB\_ComplexPolygon class
+
+Complex polygon
+
+## Signature
+
+```typescript
+class IPCB_ComplexPolygon
+```
+
+## Remarks
+
+developer.mozilla.org/zh-CN/docs/Web/SVG/Attribute/fill-rule \| fill-rule<!-- -->} to combine them to achieve Boolean operations on polygons.
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addSource(complexPolygon)](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Add Polygon data
+
+</td></tr>
+<tr><td>
+
+[getCenter()](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Complex polygon center point
+
+</td></tr>
+<tr><td>
+
+[getSource()](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Get Polygon data
+
+</td></tr>
+<tr><td>
+
+[getSourceStrictComplex()](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Get Complex polygon data
+
+</td></tr>
+<tr><td>
+
+[toPolygon()](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Split is single polygon array
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### addsource
+
+# IPCB\_ComplexPolygon.addSource() method
+
+Add Polygon data
+
+## Signature
+
+```typescript
+function addSource(
+	complexPolygon:
+		| TPCB_PolygonSourceArray
+		| Array<TPCB_PolygonSourceArray>
+		| IPCB_Polygon
+		| Array<IPCB_Polygon>,
+): IPCB_ComplexPolygon;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt; \| [IPCB\_Polygon](./IPCB_Polygon.md) \| Array&lt;[IPCB\_Polygon](./IPCB_Polygon.md)<!-- -->&gt;
+
+</td><td>
+
+Complex polygon data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md)
+
+Complex polygon object
+
+## Example
+
+```javascript
+// 1. 先创建一个矩形外框复杂多边形（纯数据对象，此时画布上还看不到）
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon(['R', 1000, 1000, 500, 300, 0, 0]);
+
+// 2. 再创建一个圆形单多边形对象，作为要追加的第二块数据
+const circlePolygon = eda.pcb_MathPolygon.createPolygon(['CIRCLE', 1250, 1150, 80]);
+
+// 3. 追加进复杂多边形（返回对象本身，支持链式调用）
+complexPolygon.addSource(circlePolygon);
+
+// 4. 用组合后的复杂多边形创建填充图元，让结果在画布上可见
+const fill = await eda.pcb_PrimitiveFill.create(1, complexPolygon, '', 0, 10, false);
+
+// 修改类保留现场，供观察填充结果
+console.log('primitiveId:', fill.getState_PrimitiveId());
+console.log('polygonCount:', complexPolygon.getSourceStrictComplex().length);
+```
+
+### getcenter
+
+# IPCB\_ComplexPolygon.getCenter() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Complex polygon center point
+
+## Signature
+
+```typescript
+function getCenter(): Promise<ISYS_MathPoint>;
+```
+
+## Returns
+
+Promise&lt;[ISYS\_MathPoint](../interfaces/ISYS_MathPoint.md)<!-- -->&gt;
+
+Complex polygon center point
+
+### getsource
+
+# IPCB\_ComplexPolygon.getSource() method
+
+Get Polygon data
+
+## Signature
+
+```typescript
+function getSource(): TPCB_PolygonSourceArray | Array<TPCB_PolygonSourceArray>;
+```
+
+## Returns
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt;
+
+Single polygon or complex polygon data
+
+## Remarks
+
+If it only contains a single polygon, the outermost array will be simplified
+
+## Example
+
+```javascript
+// 1. 用单个单多边形构建：getSource 会化简最外层数组
+const single = eda.pcb_MathPolygon.createComplexPolygon(['R', 1000, 1000, 500, 300, 0, 0]);
+
+// 2. 用多个单多边形构建：getSource 返回二维数组
+const multi = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 2000, 1000, 500, 300, 0, 0],
+	['CIRCLE', 3000, 1150, 100],
+]);
+
+console.log('singleSource:', JSON.stringify(single.getSource()));
+console.log('multiSource:', JSON.stringify(multi.getSource()));
+```
+
+### getsourcestrictcomplex
+
+# IPCB\_ComplexPolygon.getSourceStrictComplex() method
+
+Get Complex polygon data
+
+## Signature
+
+```typescript
+function getSourceStrictComplex(): Array<TPCB_PolygonSourceArray>;
+```
+
+## Returns
+
+Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt;
+
+Complex polygon data
+
+## Remarks
+
+Forcibly return data in complex polygon format, even if it only contains a single polygon
+
+## Example
+
+```javascript
+// 1. 只放入一个单多边形构建复杂多边形
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon(['R', 1000, 1000, 500, 300, 0, 0]);
+
+// 2. 对比两种读取方式：区别在嵌套深度，不在是否为数组
+const simplified = complexPolygon.getSource(); // 一维：首元素是模式标记 "R"
+const strict = complexPolygon.getSourceStrictComplex(); // 二维：首元素是单多边形数组
+
+console.log('simplifiedFirstItem:', typeof simplified[0]);
+console.log('strictFirstItemIsArray:', Array.isArray(strict[0]));
+console.log('strictPolygonCount:', strict.length);
+```
+
+### topolygon
+
+# IPCB\_ComplexPolygon.toPolygon() method
+
+Split is single polygon array
+
+## Signature
+
+```typescript
+function toPolygon(): Array<IPCB_Polygon>;
+```
+
+## Returns
+
+Array&lt;[IPCB\_Polygon](./IPCB_Polygon.md)<!-- -->&gt;
+
+Single polygon array
+
+## Remarks
+
+Will complex polygon split is single polygon array of objects
+
+## Example
+
+```javascript
+// 1. 用两个单多边形（矩形 + 圆形）构建复杂多边形
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 1000, 1000, 500, 300, 0, 0],
+	['CIRCLE', 3000, 1150, 100],
+]);
+
+// 2. 拆分为单多边形对象数组
+const polygons = complexPolygon.toPolygon();
+
+// 3. 逐个读取单多边形的数据
+polygons.forEach((polygon, index) => {
+	console.log(`polygon${index + 1}:`, JSON.stringify(polygon.getSource()));
+});
+console.log('count:', polygons.length);
+```

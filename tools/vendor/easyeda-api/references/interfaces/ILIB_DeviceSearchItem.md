@@ -1,1 +1,521 @@
-IyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtIGludGVyZmFjZQoKU2VhcmNoZWQgZGV2aWNlIHByb3BlcnRpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9EZXZpY2VTZWFyY2hJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjbGFzc2lmaWNhdGlvbj9dKC4vSUxJQl9EZXZpY2VTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGV2aWNlIGNsYXNzaWZpY2F0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERlc2NyaXB0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9vdHByaW50P10oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgbmFtZTogc3RyaW5nOyB1dWlkOiBzdHJpbmc7IGxpYnJhcnlVdWlkOiBzdHJpbmcgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEFzc29jaWF0ZSBmb290cHJpbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnROYW1lP10oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbPogZTlsIHoo4XlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnRVdWlkXSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YWz6IGU5bCB6KOFIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbWFnZVV1aWQ/XSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgc3RyaW5nXFtcXQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQXNzb2NpYXRlIGltYWdlIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGVsM0Q/XSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBuYW1lOiBzdHJpbmc7IHV1aWQ6IHN0cmluZzsgbGlicmFyeVV1aWQ6IHN0cmluZyBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQXNzb2NpYXRlIDNEIG1vZGVsCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWwzRE5hbWU/XSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlCAzRCDmqKHlnovlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlbDNEVXVpZF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWFs+iBlCAzRCDmqKHlnosgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl9EZXZpY2VTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpEZXZpY2UgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29yZGluYWxdKC4vSUxJQl9EZXZpY2VTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpTb3J0aW5nCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3RoZXJQcm9wZXJ0eT9dKC4vSUxJQl9EZXZpY2VTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIGJvb2xlYW4gXHwgbnVtYmVyIFx8IHN0cmluZyBcfCB1bmRlZmluZWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBPdGhlciBwcm9wZXJ0eQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgbmFtZTogc3RyaW5nOyB1dWlkOiBzdHJpbmc7IGxpYnJhcnlVdWlkOiBzdHJpbmcgXH0KCjwvdGQ+PHRkPgoKQXNzb2NpYXRlZCBzeW1ib2wKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xOYW1lXSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YWz6IGU56ym5Y+35ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sVXVpZF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWFs+iBlOespuWPtyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkRldmljZSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNsYXNzaWZpY2F0aW9uCgojIElMSUJcX0RldmljZVNlYXJjaEl0ZW0uY2xhc3NpZmljYXRpb24gcHJvcGVydHkKCkRldmljZSBjbGFzc2lmaWNhdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzaWZpY2F0aW9uPzogSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4IHwgQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgZGVzY3JpcHRpb24KCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5kZXNjcmlwdGlvbiBwcm9wZXJ0eQoKRGVzY3JpcHRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjcmlwdGlvbj86IHN0cmluZzsKYGBgCgojIyMgZm9vdHByaW50CgojIElMSUJcX0RldmljZVNlYXJjaEl0ZW0uZm9vdHByaW50IHByb3BlcnR5CgpBc3NvY2lhdGUgZm9vdHByaW50CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50PzogeyBuYW1lOiBzdHJpbmc7IHV1aWQ6IHN0cmluZzsgbGlicmFyeVV1aWQ6IHN0cmluZyB9OwpgYGAKCiMjIyBmb290cHJpbnRuYW1lCgojIElMSUJcX0RldmljZVNlYXJjaEl0ZW0uZm9vdHByaW50TmFtZSBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiDor7fkvb/nlKggW2Zvb3RwcmludF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpIOabv+S7owoK5YWz6IGU5bCB6KOF5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50TmFtZT86IHN0cmluZzsKYGBgCgojIyMgZm9vdHByaW50dXVpZAoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLmZvb3RwcmludFV1aWQgcHJvcGVydHkKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4g6K+35L2/55SoIFtmb290cHJpbnRdKC4vSUxJQl9EZXZpY2VTZWFyY2hJdGVtLm1kKSDmm7/ku6MKCuWFs+iBlOWwgeijhSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBpbWFnZXV1aWQKCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5pbWFnZVV1aWQgcHJvcGVydHkKCkFzc29jaWF0ZSBpbWFnZSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW1hZ2VVdWlkPzogc3RyaW5nIHwgc3RyaW5nW107CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcX0RldmljZVNlYXJjaEl0ZW0ubGlicmFyeVV1aWQgcHJvcGVydHkKClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG1vZGVsM2QKCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5tb2RlbDNEIHByb3BlcnR5CgpBc3NvY2lhdGUgM0QgbW9kZWwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptb2RlbDNEPzogeyBuYW1lOiBzdHJpbmc7IHV1aWQ6IHN0cmluZzsgbGlicmFyeVV1aWQ6IHN0cmluZyB9OwpgYGAKCiMjIyBtb2RlbDNkbmFtZQoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLm1vZGVsM0ROYW1lIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOivt+S9v+eUqCBbbW9kZWwzRF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpIOabv+S7owoK5YWz6IGUIDNEIOaooeWei+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsM0ROYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBtb2RlbDNkdXVpZAoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLm1vZGVsM0RVdWlkIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOivt+S9v+eUqCBbbW9kZWwzRF0oLi9JTElCX0RldmljZVNlYXJjaEl0ZW0ubWQpIOabv+S7owoK5YWz6IGUIDNEIOaooeWeiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWwzRFV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLm5hbWUgcHJvcGVydHkKCkRldmljZSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBvcmRpbmFsCgojIElMSUJcX0RldmljZVNlYXJjaEl0ZW0ub3JkaW5hbCBwcm9wZXJ0eQoKU29ydGluZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9yZGluYWw6IG51bWJlcjsKYGBgCgojIyMgb3RoZXJwcm9wZXJ0eQoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLm90aGVyUHJvcGVydHkgcHJvcGVydHkKCk90aGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3RoZXJQcm9wZXJ0eT86IFJlY29yZDxzdHJpbmcsIGJvb2xlYW4gfCBudW1iZXIgfCBzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIyBzeW1ib2wKCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5zeW1ib2wgcHJvcGVydHkKCkFzc29jaWF0ZWQgc3ltYm9sCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sOiB7CgluYW1lOiBzdHJpbmc7Cgl1dWlkOiBzdHJpbmc7CglsaWJyYXJ5VXVpZDogc3RyaW5nOwp9CmBgYAoKIyMjIHN5bWJvbG5hbWUKCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5zeW1ib2xOYW1lIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOivt+S9v+eUqCBbc3ltYm9sXSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkg5pu/5LujCgrlhbPogZTnrKblj7flkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2xOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHN5bWJvbHV1aWQKCiMgSUxJQlxfRGV2aWNlU2VhcmNoSXRlbS5zeW1ib2xVdWlkIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOivt+S9v+eUqCBbc3ltYm9sXSguL0lMSUJfRGV2aWNlU2VhcmNoSXRlbS5tZCkg5pu/5LujCgrlhbPogZTnrKblj7cgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbFV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJTElCXF9EZXZpY2VTZWFyY2hJdGVtLnV1aWQgcHJvcGVydHkKCkRldmljZSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_DeviceSearchItem interface
+
+Searched device properties
+
+## Signature
+
+```typescript
+interface ILIB_DeviceSearchItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[classification?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Device classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[footprint?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ name: string; uuid: string; libraryUuid: string \}
+
+</td><td>
+
+_(Optional)_ Associate footprint
+
+</td></tr>
+<tr><td>
+
+[footprintName?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 关联封装名称
+
+</td></tr>
+<tr><td>
+
+[footprintUuid](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联封装 UUID
+
+</td></tr>
+<tr><td>
+
+[imageUuid?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string \| string\[\]
+
+</td><td>
+
+_(Optional)_ Associate image UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[model3D?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ name: string; uuid: string; libraryUuid: string \}
+
+</td><td>
+
+_(Optional)_ Associate 3D model
+
+</td></tr>
+<tr><td>
+
+[model3DName?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 关联 3D 模型名称
+
+</td></tr>
+<tr><td>
+
+[model3DUuid](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联 3D 模型 UUID
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Device name
+
+</td></tr>
+<tr><td>
+
+[ordinal](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Sorting
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, boolean \| number \| string \| undefined&gt;
+
+</td><td>
+
+_(Optional)_ Other property
+
+</td></tr>
+<tr><td>
+
+[symbol](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ name: string; uuid: string; libraryUuid: string \}
+
+</td><td>
+
+Associated symbol
+
+</td></tr>
+<tr><td>
+
+[symbolName](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联符号名称
+
+</td></tr>
+<tr><td>
+
+[symbolUuid](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联符号 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_DeviceSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Device UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### classification
+
+# ILIB\_DeviceSearchItem.classification property
+
+Device classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_DeviceSearchItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### footprint
+
+# ILIB\_DeviceSearchItem.footprint property
+
+Associate footprint
+
+## Signature
+
+```typescript
+footprint?: { name: string; uuid: string; libraryUuid: string };
+```
+
+### footprintname
+
+# ILIB\_DeviceSearchItem.footprintName property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [footprint](./ILIB_DeviceSearchItem.md) 替代
+
+关联封装名称
+
+## Signature
+
+```typescript
+footprintName?: string;
+```
+
+### footprintuuid
+
+# ILIB\_DeviceSearchItem.footprintUuid property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [footprint](./ILIB_DeviceSearchItem.md) 替代
+
+关联封装 UUID
+
+## Signature
+
+```typescript
+footprintUuid: string;
+```
+
+### imageuuid
+
+# ILIB\_DeviceSearchItem.imageUuid property
+
+Associate image UUID
+
+## Signature
+
+```typescript
+imageUuid?: string | string[];
+```
+
+### libraryuuid
+
+# ILIB\_DeviceSearchItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### model3d
+
+# ILIB\_DeviceSearchItem.model3D property
+
+Associate 3D model
+
+## Signature
+
+```typescript
+model3D?: { name: string; uuid: string; libraryUuid: string };
+```
+
+### model3dname
+
+# ILIB\_DeviceSearchItem.model3DName property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [model3D](./ILIB_DeviceSearchItem.md) 替代
+
+关联 3D 模型名称
+
+## Signature
+
+```typescript
+model3DName?: string;
+```
+
+### model3duuid
+
+# ILIB\_DeviceSearchItem.model3DUuid property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [model3D](./ILIB_DeviceSearchItem.md) 替代
+
+关联 3D 模型 UUID
+
+## Signature
+
+```typescript
+model3DUuid: string;
+```
+
+### name
+
+# ILIB\_DeviceSearchItem.name property
+
+Device name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### ordinal
+
+# ILIB\_DeviceSearchItem.ordinal property
+
+Sorting
+
+## Signature
+
+```typescript
+ordinal: number;
+```
+
+### otherproperty
+
+# ILIB\_DeviceSearchItem.otherProperty property
+
+Other property
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, boolean | number | string | undefined>;
+```
+
+### symbol
+
+# ILIB\_DeviceSearchItem.symbol property
+
+Associated symbol
+
+## Signature
+
+```typescript
+symbol: {
+	name: string;
+	uuid: string;
+	libraryUuid: string;
+}
+```
+
+### symbolname
+
+# ILIB\_DeviceSearchItem.symbolName property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [symbol](./ILIB_DeviceSearchItem.md) 替代
+
+关联符号名称
+
+## Signature
+
+```typescript
+symbolName: string;
+```
+
+### symboluuid
+
+# ILIB\_DeviceSearchItem.symbolUuid property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 [symbol](./ILIB_DeviceSearchItem.md) 替代
+
+关联符号 UUID
+
+## Signature
+
+```typescript
+symbolUuid: string;
+```
+
+### uuid
+
+# ILIB\_DeviceSearchItem.uuid property
+
+Device UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

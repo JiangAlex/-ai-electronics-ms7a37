@@ -1,1 +1,92 @@
-IyBJU1lTXF9DbGllbnRVcmxSZXF1ZXN0T3B0aW9ucyBpbnRlcmZhY2UKCuWklumDqOivt+axguWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX0NsaWVudFVybFJlcXVlc3RPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5pys5Y+C5pWw5bCG5ZCI5bm25YiwIFtGZXRjaCBBUEldKGh0dHBzOi8vZGV2ZWxvcGVyLm1vemlsbGEub3JnL2RvY3MvV2ViL0FQSS9mZXRjaCkg55qEIGBSZXF1ZXN0SW5pdGAg5LitCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlYWRlcnM/XSguL0lTWVNfQ2xpZW50VXJsUmVxdWVzdE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgXFtoZWFkZXI6IHN0cmluZ1xdOiBhbnkgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOivt+axguWktOmUruWAvOWvuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ludGVncml0eT9dKC4vSVNZU19DbGllbnRVcmxSZXF1ZXN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi1hOa6kOWujOaVtOaAp+agoemqjOWAvO+8iFN1YnJlc291cmNlIEludGVncml0ee+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWFkZXJzCgojIElTWVNcX0NsaWVudFVybFJlcXVlc3RPcHRpb25zLmhlYWRlcnMgcHJvcGVydHkKCuivt+axguWktOmUruWAvOWvuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlYWRlcnM/OiB7IFtoZWFkZXI6IHN0cmluZ106IGFueSB9OwpgYGAKCiMjIyBpbnRlZ3JpdHkKCiMgSVNZU1xfQ2xpZW50VXJsUmVxdWVzdE9wdGlvbnMuaW50ZWdyaXR5IHByb3BlcnR5CgrotYTmupDlrozmlbTmgKfmoKHpqozlgLzvvIhTdWJyZXNvdXJjZSBJbnRlZ3JpdHnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlZ3JpdHk/OiBzdHJpbmc7CmBgYAo=
+# ISYS\_ClientUrlRequestOptions interface
+
+外部请求参数
+
+## Signature
+
+```typescript
+interface ISYS_ClientUrlRequestOptions
+```
+
+## Remarks
+
+本参数将合并到 [Fetch API](https://developer.mozilla.org/docs/Web/API/fetch) 的 `RequestInit` 中
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[headers?](./ISYS_ClientUrlRequestOptions.md)
+
+</td><td>
+
+</td><td>
+
+\{ \[header: string\]: any \}
+
+</td><td>
+
+_(Optional)_ 请求头键值对
+
+</td></tr>
+<tr><td>
+
+[integrity?](./ISYS_ClientUrlRequestOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 资源完整性校验值（Subresource Integrity）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### headers
+
+# ISYS\_ClientUrlRequestOptions.headers property
+
+请求头键值对
+
+## Signature
+
+```typescript
+headers?: { [header: string]: any };
+```
+
+### integrity
+
+# ISYS\_ClientUrlRequestOptions.integrity property
+
+资源完整性校验值（Subresource Integrity）
+
+## Signature
+
+```typescript
+integrity?: string;
+```

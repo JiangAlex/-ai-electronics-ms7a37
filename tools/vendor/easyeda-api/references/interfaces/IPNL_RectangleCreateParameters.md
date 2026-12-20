@@ -1,1 +1,207 @@
-IyBJUE5MXF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzIGludGVyZmFjZQoK55+p5b2i5Zu+5YWD5Yib5bu65Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycyBleHRlbmRzIElQTkxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzCmBgYAoqKkV4dGVuZHM6KiogW0lQTkxcX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVycy5tZCkKCiMjIFJlbWFya3MKCmB4YDwhLS0gLS0+44CBYHlgPCEtLSAtLT7jgIFgd2lkdGhgPCEtLSAtLT7jgIFgaGVpZ2h0YCDkuLrlv4XloavpobnvvIzlhbbkvZnlj4LmlbDlj6/pgIkKCuWdkOagh+S4uuesm+WNoeWwlOWdkOagh+ezu++8iFkg6L205ZCR5LiK5Li65q2j77yJ77yM5Y2V5L2N5LiO55S75biD5LiA6Ie077yIcHjvvIkKCmB4YCAvIGB5YCDkuLrnn6nlvaLlj4LogIPngrnkvY3nva7vvIzlj4LogIPngrnlj5bnvJbovpHlmajlsZ7mgKfpnaLmnb/nmoTlvZPliY3lhajlsYDorr7nva7vvIznvLrnnIHkuLrlt6bkuIvop5LvvJtgcm90YXRpb25gIOe7leWPguiAg+eCuemAhuaXtumSiOaXi+i9rO+8jOaXi+i9rOaXtuWPguiAg+eCueS/neaMgeS4jeWKqAoK5L6L77yaYHsgeDogMCwgeTogMTUwLCB3aWR0aDogMTgwLCBoZWlnaHQ6IDkwIH1gIOihqOekuuW3puS4i+inkuWcqOWOn+eCueS4iuaWuSAxNTDjgIHlt6bkuIrop5LlnKjljp/ngrnkuIrmlrkgMjQwCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodF0oLi9JUE5MX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumrmOW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3J4P10oLi9JUE5MX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnIbop5IgWCDljYrlvoTvvIzkuI3kvKDkuLrnm7Top5IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyeT9dKC4vSVBOTF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZyG6KeSIFkg5Y2K5b6E77yM5LiN5Lyg5Li655u06KeSCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGhdKC4vSVBOTF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlrr3luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lQTkxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+C6ICD54K5IFgg5Z2Q5qCH77yI57y655yB5Y+C6ICD54K55Li65bem5LiL6KeS77yMcm90YXRpb249MCDml7bljbPljIXlm7Tnm5Llt6bkuIvop5LvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5XSguL0lQTkxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+C6ICD54K5IFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77ybcm90YXRpb249MCDml7bljbPljIXlm7Tnm5Llt6bkuIvop5IgWe+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWlnaHQKCiMgSVBOTFxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycy5oZWlnaHQgcHJvcGVydHkKCumrmOW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodDogbnVtYmVyOwpgYGAKCiMjIyByeAoKIyBJUE5MXF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLnJ4IHByb3BlcnR5CgrlnIbop5IgWCDljYrlvoTvvIzkuI3kvKDkuLrnm7Top5IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyeD86IG51bWJlcjsKYGBgCgojIyMgcnkKCiMgSVBOTFxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycy5yeSBwcm9wZXJ0eQoK5ZyG6KeSIFkg5Y2K5b6E77yM5LiN5Lyg5Li655u06KeSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcnk/OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElQTkxcX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnMud2lkdGggcHJvcGVydHkKCuWuveW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoOiBudW1iZXI7CmBgYAoKIyMjIHgKCiMgSVBOTFxfUmVjdGFuZ2xlQ3JlYXRlUGFyYW1ldGVycy54IHByb3BlcnR5Cgrlj4LogIPngrkgWCDlnZDmoIfvvIjnvLrnnIHlj4LogIPngrnkuLrlt6bkuIvop5LvvIxyb3RhdGlvbj0wIOaXtuWNs+WMheWbtOebkuW3puS4i+inku+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUE5MXF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLnkgcHJvcGVydHkKCuWPguiAg+eCuSBZIOWdkOagh++8iOesm+WNoeWwlOWQkeS4iuS4uuato++8m3JvdGF0aW9uPTAg5pe25Y2z5YyF5Zu055uS5bem5LiL6KeSIFnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# IPNL\_RectangleCreateParameters interface
+
+矩形图元创建参数
+
+## Signature
+
+```typescript
+interface IPNL_RectangleCreateParameters extends IPNL_PrimitiveStyleParameters
+```
+**Extends:** [IPNL\_PrimitiveStyleParameters](./IPNL_PrimitiveStyleParameters.md)
+
+## Remarks
+
+`x`<!-- -->、`y`<!-- -->、`width`<!-- -->、`height` 为必填项，其余参数可选
+
+坐标为笛卡尔坐标系（Y 轴向上为正），单位与画布一致（px）
+
+`x` / `y` 为矩形参考点位置，参考点取编辑器属性面板的当前全局设置，缺省为左下角；`rotation` 绕参考点逆时针旋转，旋转时参考点保持不动
+
+例：`{ x: 0, y: 150, width: 180, height: 90 }` 表示左下角在原点上方 150、左上角在原点上方 240
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+高度
+
+</td></tr>
+<tr><td>
+
+[rx?](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆角 X 半径，不传为直角
+
+</td></tr>
+<tr><td>
+
+[ry?](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆角 Y 半径，不传为直角
+
+</td></tr>
+<tr><td>
+
+[width](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+宽度
+
+</td></tr>
+<tr><td>
+
+[x](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+参考点 X 坐标（缺省参考点为左下角，rotation=0 时即包围盒左下角）
+
+</td></tr>
+<tr><td>
+
+[y](./IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+参考点 Y 坐标（笛卡尔向上为正；rotation=0 时即包围盒左下角 Y）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# IPNL\_RectangleCreateParameters.height property
+
+高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### rx
+
+# IPNL\_RectangleCreateParameters.rx property
+
+圆角 X 半径，不传为直角
+
+## Signature
+
+```typescript
+rx?: number;
+```
+
+### ry
+
+# IPNL\_RectangleCreateParameters.ry property
+
+圆角 Y 半径，不传为直角
+
+## Signature
+
+```typescript
+ry?: number;
+```
+
+### width
+
+# IPNL\_RectangleCreateParameters.width property
+
+宽度
+
+## Signature
+
+```typescript
+width: number;
+```
+
+### x
+
+# IPNL\_RectangleCreateParameters.x property
+
+参考点 X 坐标（缺省参考点为左下角，rotation=0 时即包围盒左下角）
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPNL\_RectangleCreateParameters.y property
+
+参考点 Y 坐标（笛卡尔向上为正；rotation=0 时即包围盒左下角 Y）
+
+## Signature
+
+```typescript
+y: number;
+```

@@ -1,1 +1,35 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ0cmFuc1Njb3BlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi6YCP5piO5bqm5o6n5Yi26IyD5Zu0IiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIlBSSU5UIiwKICAgICAgICAiQ09WRVIiLAogICAgICAgICJQUklOVCZDT1ZFUiIKICAgICAgXSwKICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgIlBSSU5UIjogIuaJk+WNsCIsCiAgICAgICAgIkNPVkVSIjogIumBruebliIsCiAgICAgICAgIlBSSU5UJkNPVkVSIjogIuaJk+WNsCArIOmBruebliIKICAgICAgfQogICAgfSwKICAgICJ0cmFuc1ByaW50IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi6Ieq5a6a5LmJ5omT5Y2w5bGC5LiN6YCP5piO5bqm77yI5Y+v6YCJ77yJ77ya6KKr5o6n5Yi26IyD5Zu06YCJ5Lit77yM6buY6K6kIDAuM++8jOacqumAieS4re+8jOm7mOiupCAw77yM6IyD5Zu0IDB+MSIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgInRyYW5zV2hpdGUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLoh6rlrprkuYnpga7nm5blsYLkuI3pgI/mmI7luqbvvIjlj6/pgInvvInvvJrooqvmjqfliLbojIPlm7TpgInkuK3vvIzpu5jorqQgMC4z77yM5pyq6YCJ5Lit77yM6buY6K6kIDDvvIzojIPlm7QgMH4xIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgIm51bWJlciIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0KICB9LAogICJkZXNjcmlwdGlvbiI6ICLpgI/mmI7luqbmjqfliLbphY3nva4iCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "transScope": {
+      "description": "透明度控制范围",
+      "type": "string",
+      "enum": [
+        "PRINT",
+        "COVER",
+        "PRINT&COVER"
+      ],
+      "enumDescriptions": {
+        "PRINT": "打印",
+        "COVER": "遮盖",
+        "PRINT&COVER": "打印 + 遮盖"
+      }
+    },
+    "transPrint": {
+      "description": "自定义打印层不透明度（可选）：被控制范围选中，默认 0.3，未选中，默认 0，范围 0~1",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "transWhite": {
+      "description": "自定义遮盖层不透明度（可选）：被控制范围选中，默认 0.3，未选中，默认 0，范围 0~1",
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "description": "透明度控制配置"
+}

@@ -1,1 +1,137 @@
-IiIiUmVncmVzc2lvbi10ZXN0IHRoZSBwbGFjZWhvbGRlci1vdXRwdXQgZ3VhcmQgaW4gcmVsYXlfcXVldWUucHkuCgpUaGUgZ3VhcmQgd2FzIGFkZGVkIG9uIDIwMjYtMTItMjAgYmVjYXVzZSB0d28gcXVldWVzIHdlcmUgbWFya2VkICJkb25lIgp3aGlsZSB0aGVpciBwcm9kdWNlcyBmaWxlcyBjb250YWluZWQgbm90aGluZyBidXQgImZha2Ugb3V0cHV0IiwgYW5kIHRoZSBRQQpyZXZpZXcgdGhhdCBzaG91bGQgaGF2ZSBjYXVnaHQgaXQgd2FzIGl0c2VsZiBwcm9kdWNlZCBieSB0aGUgZmFrZSBhZ2VudAooRkFLRV9RQV9QQVNTKS4KClRoaXMgdGVzdCBkcml2ZXMgdGhlIHJlYWwgZnVuY3Rpb25zIG91dCBvZiByZWxheV9xdWV1ZS5weToKICAqIG91dHB1dF9pc19yZWFsKCkgICAgLSBtdXN0IHJlamVjdCBhIHBsYWNlaG9sZGVyIGZpbGUsIGFjY2VwdCBhIHJlYWwgb25lCiAgKiBxYV9yZXBvcnRfaXNfZmFrZSgpIC0gbXVzdCByZWplY3QgRkFLRV9RQV9QQVNTLCBhY2NlcHQgYSByZWFsIHJldmlldwphbmQgaXQgYWxzbyBjaGVja3MgdGhlIGd1YXJkIGlzIGFjdHVhbGx5IHdpcmVkIGludG8gdGhlIGNvZGUgcGF0aHMgdGhhdApkZWNpZGUgImRvbmUiIGFuZCAiUUEgcGFzc2VkIi4KCkl0IGlzIGEgc2VsZi1jb250YWluZWQgY2hlY2s6IGl0IGRvZXMgbm90IHJ1biBhIHF1ZXVlIGFuZCBpdCBkb2VzIG5vdCB0b3VjaAp0aGUgbGl2ZSBkYXRhYmFzZXMuCiIiIgppbXBvcnQgaW1wb3J0bGliLnV0aWwKaW1wb3J0IGpzb24KaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpSUSA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IikKc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJyZWxheV9xdWV1ZSIsIFJRKQptID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQpzeXMubW9kdWxlc1sicmVsYXlfcXVldWUiXSA9IG0Kc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUobSkKCmZhaWxzID0gW10KCgpkZWYgY2hlY2sobmFtZSwgY29uZCwgZGV0YWlsPSIiKToKICAgIGlmIGNvbmQ6CiAgICAgICAgcHJpbnQoZiIgIFBBU1MgIHtuYW1lfSIpCiAgICBlbHNlOgogICAgICAgIHByaW50KGYiICBGQUlMICB7bmFtZX0gIHtkZXRhaWx9IikKICAgICAgICBmYWlscy5hcHBlbmQobmFtZSkKCgpkZWYgcmVhbChwKToKICAgICIiIm91dHB1dF9pc19yZWFsIHJldHVybnMgKG9rLCB3aHkpLiIiIgogICAgb2ssIHdoeSA9IG0ub3V0cHV0X2lzX3JlYWwocCkKICAgIHJldHVybiBvaywgd2h5CgoKcHJpbnQoIj09PSAxLiBvdXRwdXRfaXNfcmVhbCA9PT0iKQp0bXAgPSBQYXRoKHRlbXBmaWxlLm1rZHRlbXAoKSkKCnAgPSB0bXAgLyAiZmFrZS50eHQiCnAud3JpdGVfdGV4dCgiZmFrZSBvdXRwdXQiKQpvaywgd2h5ID0gcmVhbChwKQpjaGVjaygicmVqZWN0cyAnZmFrZSBvdXRwdXQnIiwgb2sgaXMgRmFsc2UsIGYiZ290IHtva30gKHt3aHl9KSIpCgpwMiA9IHRtcCAvICJmYWtlcWEuanNvbiIKcDIud3JpdGVfdGV4dChqc29uLmR1bXBzKHsicmVzdWx0IjogInBhc3MiLCAiY2hlY2tzIjogW3siaXRlbSI6ICJmYWtlIiwgInJlc3VsdCI6ICJwYXNzIn1dfSkpCm9rLCB3aHkgPSByZWFsKHAyKQpjaGVjaygicmVqZWN0cyBGQUtFX1FBX1BBU1MganNvbiIsIG9rIGlzIEZhbHNlLCBmImdvdCB7b2t9ICh7d2h5fSkiKQoKcDMgPSB0bXAgLyAiZW1wdHkudHh0IgpwMy53cml0ZV90ZXh0KCIiKQpvaywgd2h5ID0gcmVhbChwMykKY2hlY2soInJlamVjdHMgZW1wdHkgZmlsZSIsIG9rIGlzIEZhbHNlLCBmImdvdCB7b2t9ICh7d2h5fSkiKQoKcDQgPSB0bXAgLyAibWlzc2luZy50eHQiCm9rLCB3aHkgPSByZWFsKHA0KQpjaGVjaygicmVqZWN0cyBtaXNzaW5nIGZpbGUiLCBvayBpcyBGYWxzZSwgZiJnb3Qge29rfSAoe3doeX0pIikKCnA1ID0gdG1wIC8gInJlYWwuc3FsIgpwNS53cml0ZV90ZXh0KCItLSBtaWdyYXRpb25cbkNSRUFURSBUQUJMRSB4KGEgVEVYVCk7XG5JTlNFUlQgSU5UTyB4IFZBTFVFUyAoJ3knKTtcbiIpCm9rLCB3aHkgPSByZWFsKHA1KQpjaGVjaygiYWNjZXB0cyByZWFsIGNvbnRlbnQiLCBvayBpcyBUcnVlLCBmImdvdCB7b2t9ICh7d2h5fSkiKQoKcDYgPSB0bXAgLyAic2hvcnQubWQiCnA2LndyaXRlX3RleHQoIk9LIikKb2ssIHdoeSA9IHJlYWwocDYpCmNoZWNrKCJyZWplY3RzIHRyaXZpYWxseSBzaG9ydCAnT0snIiwgb2sgaXMgRmFsc2UsIGYiZ290IHtva30gKHt3aHl9KSIpCgpwNyA9IHRtcCAvICJwbGFjZWhvbGRlcndvcmQubWQiCnA3LndyaXRlX3RleHQoImRvbmUiKQpvaywgd2h5ID0gcmVhbChwNykKY2hlY2soInJlamVjdHMgZmlsbGVyIHdvcmQgJ2RvbmUnIiwgb2sgaXMgRmFsc2UsIGYiZ290IHtva30gKHt3aHl9KSIpCgpwOCA9IHRtcCAvICJyZWFsX3JlcG9ydC5tZCIKcDgud3JpdGVfdGV4dCgiIyAwNjAzIOaWmeiZn+afpeaguFxuXG7lr6bmn6UgTENTQyAwNjAzIOmbu+WuuSAxOCDnrYbjgIHpm7vpmLsgOSDnrYbvvIzmlpnomZ/oiIcgbWlncmF0aW9uIOS4gOiHtOOAglxuIikKb2ssIHdoeSA9IHJlYWwocDgpCmNoZWNrKCJhY2NlcHRzIGEgcmVhbCByZXBvcnQiLCBvayBpcyBUcnVlLCBmImdvdCB7b2t9ICh7d2h5fSkiKQoKcHJpbnQoIlxuPT09IDIuIHFhX3JlcG9ydF9pc19mYWtlID09PSIpCnIxID0gdG1wIC8gInFhX2Zha2UuanNvbiIKcjEud3JpdGVfdGV4dChqc29uLmR1bXBzKHsicmVzdWx0IjogInBhc3MiLCAiY2hlY2tzIjogW3siaXRlbSI6ICJmYWtlIiwgInJlc3VsdCI6ICJwYXNzIn1dfSkpCmNoZWNrKCJyZWplY3RzIGZha2UgUUEgcmVwb3J0IiwgbS5xYV9yZXBvcnRfaXNfZmFrZShyMSkgaXMgVHJ1ZSkKCnIyID0gdG1wIC8gInFhX2Zha2UyLmpzb24iCnIyLndyaXRlX3RleHQoanNvbi5kdW1wcyh7InJlc3VsdCI6ICJwYXNzIiwgImNoZWNrcyI6IFsKICAgIHsiaXRlbSI6ICJmYWtlIiwgInJlc3VsdCI6ICJwYXNzIn0sIHsiaXRlbSI6ICJmYWtlIiwgInJlc3VsdCI6ICJwYXNzIn1dfSkpCmNoZWNrKCJyZWplY3RzIGFsbC1mYWtlIG11bHRpLWNoZWNrIHJlcG9ydCIsIG0ucWFfcmVwb3J0X2lzX2Zha2UocjIpIGlzIFRydWUpCgpyMyA9IHRtcCAvICJxYV9yZWFsLmpzb24iCnIzLndyaXRlX3RleHQoanNvbi5kdW1wcyh7InJlc3VsdCI6ICJmYWlsIiwgImNoZWNrcyI6IFsKICAgIHsiaXRlbSI6ICIwNjAzIOaWmeiZn+aYr+WQpiAxOCDnrYYiLCAicmVzdWx0IjogImZhaWwifSwKICAgIHsiaXRlbSI6ICJtaWdyYXRpb24g5piv5ZCm5Y+v6YeN6LeRIiwgInJlc3VsdCI6ICJwYXNzIn1dfSkpCmNoZWNrKCJhY2NlcHRzIHJlYWwgUUEgcmVwb3J0IiwgbS5xYV9yZXBvcnRfaXNfZmFrZShyMykgaXMgRmFsc2UpCgpyNCA9IHRtcCAvICJxYV9wbGFpbi50eHQiCnI0LndyaXRlX3RleHQoIlFBIOaqoumpl+mAmumBju+8jOWvpuafpSAxOCDnrYbmlpnomZ/pg73lnKjjgIIiKQpjaGVjaygiYWNjZXB0cyBwbGFpbi10ZXh0IHJlcG9ydCIsIG0ucWFfcmVwb3J0X2lzX2Zha2UocjQpIGlzIEZhbHNlKQoKcHJpbnQoIlxuPT09IDMuIGd1YXJkIGlzIHdpcmVkIGludG8gdGhlIGRlY2lzaW9uIHBhdGhzID09PSIpCnNyYyA9IFJRLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQpjaGVjaygib3V0cHV0X2lzX3JlYWwgdXNlZCBpbiB0aGUgYmF0b24tZG9uZSBwYXRoIiwKICAgICAgImdvb2QsIHdoeSA9IG91dHB1dF9pc19yZWFsKCIgaW4gc3JjLAogICAgICAiY2FsbGVyIG5vdCBmb3VuZCIpCmNoZWNrKCJ0aGUgZG9uZSBkZWNpc2lvbiByZXF1aXJlcyBhIHJlYWwgb3V0cHV0IiwKICAgICAgIm9rID0gcmMgPT0gMCBhbmQgbm90IGxhY2tpbmcgYW5kIG5vdCBlbXB0eSIgaW4gc3JjLAogICAgICAiZG9uZS1kZWNpc2lvbiBsaW5lIGNoYW5nZWQiKQpjaGVjaygicWFfcmVwb3J0X2lzX2Zha2UgdXNlZCBpbiB0aGUgUUEgcGFzcyBkZWNpc2lvbiIsCiAgICAgICJxYV9yZXBvcnRfaXNfZmFrZShyZXBvcnQpIiBpbiBzcmMpCmNoZWNrKCJmYWtlIFFBIHJlc3VsdCBpcyByZWNvcmRlZCBhcyBpbnZhbGlkIiwKICAgICAgJyJyZXN1bHQiOiAiaW52YWxpZCInIGluIHNyYykKY2hlY2soImEgZmFrZSBRQSBwYXNzIHN0b3BzIHRoZSBzdGFnZSBpbnN0ZWFkIG9mIGNvbnRpbnVpbmciLAogICAgICAi5LiN566X6YCa6YGOIiBpbiBzcmMgYW5kICLpgIDlm57ph43lgZoiIGluIHNyYykKCnByaW50KCJcbj09PSA0LiB0aGUga25vd24gZGFtYWdlZCBhcnRlZmFjdHMgYXJlIHJlY29nbmlzZWQgPT09IikKY2FuZHMgPSBbCiAgICAoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9zaGFyZWQvbWV0YWRhdGEvYmFja3Vwcy8wMDhfc2VlZF9wYXNzaXZlX3BhcnRzLnNxbC5mYWtlXzIwMjYxMjIwXzE1MDEzMSIsICJmYWtlIDAwOCBtaWdyYXRpb24iKSwKICAgICgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3NoYXJlZC9tZXRhZGF0YS9iYWNrdXBzLzAwOF9zZWVkX3Bhc3NpdmVfcGFydHMuc3FsLmJha18yMDI2MTIyMF8xNTAxMzEiLCAiZGFtYWdlZCAwMDggYmFja3VwIiksCl0KZm9yIHBhdGgsIHdoeSBpbiBjYW5kczoKICAgIGYgPSBQYXRoKHBhdGgpCiAgICBpZiBmLmV4aXN0cygpOgogICAgICAgIG9rLCB3aHkyID0gcmVhbChmKQogICAgICAgIGNoZWNrKGYicmVjb2duaXNlcyB7d2h5fSIsIG9rIGlzIEZhbHNlLCBmImdvdCB7b2t9ICh7d2h5Mn0pIikKICAgIGVsc2U6CiAgICAgICAgcHJpbnQoZiIgIFNLSVAgIHt3aHl9IChub3QgZm91bmQ6IHtmLm5hbWV9KSIpCgpwcmludCgiXG4iICsgKCJBTEwgQ0hFQ0tTIFBBU1NFRCIgaWYgbm90IGZhaWxzIGVsc2UgZiJ7bGVuKGZhaWxzKX0gRkFJTEVEOiB7ZmFpbHN9IikpCnN5cy5leGl0KDEgaWYgZmFpbHMgZWxzZSAwKQo=
+"""Regression-test the placeholder-output guard in relay_queue.py.
+
+The guard was added on 2026-12-20 because two queues were marked "done"
+while their produces files contained nothing but "fake output", and the QA
+review that should have caught it was itself produced by the fake agent
+(FAKE_QA_PASS).
+
+This test drives the real functions out of relay_queue.py:
+  * output_is_real()    - must reject a placeholder file, accept a real one
+  * qa_report_is_fake() - must reject FAKE_QA_PASS, accept a real review
+and it also checks the guard is actually wired into the code paths that
+decide "done" and "QA passed".
+
+It is a self-contained check: it does not run a queue and it does not touch
+the live databases.
+"""
+import importlib.util
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+RQ = Path("/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py")
+spec = importlib.util.spec_from_file_location("relay_queue", RQ)
+m = importlib.util.module_from_spec(spec)
+sys.modules["relay_queue"] = m
+spec.loader.exec_module(m)
+
+fails = []
+
+
+def check(name, cond, detail=""):
+    if cond:
+        print(f"  PASS  {name}")
+    else:
+        print(f"  FAIL  {name}  {detail}")
+        fails.append(name)
+
+
+def real(p):
+    """output_is_real returns (ok, why)."""
+    ok, why = m.output_is_real(p)
+    return ok, why
+
+
+print("=== 1. output_is_real ===")
+tmp = Path(tempfile.mkdtemp())
+
+p = tmp / "fake.txt"
+p.write_text("fake output")
+ok, why = real(p)
+check("rejects 'fake output'", ok is False, f"got {ok} ({why})")
+
+p2 = tmp / "fakeqa.json"
+p2.write_text(json.dumps({"result": "pass", "checks": [{"item": "fake", "result": "pass"}]}))
+ok, why = real(p2)
+check("rejects FAKE_QA_PASS json", ok is False, f"got {ok} ({why})")
+
+p3 = tmp / "empty.txt"
+p3.write_text("")
+ok, why = real(p3)
+check("rejects empty file", ok is False, f"got {ok} ({why})")
+
+p4 = tmp / "missing.txt"
+ok, why = real(p4)
+check("rejects missing file", ok is False, f"got {ok} ({why})")
+
+p5 = tmp / "real.sql"
+p5.write_text("-- migration\nCREATE TABLE x(a TEXT);\nINSERT INTO x VALUES ('y');\n")
+ok, why = real(p5)
+check("accepts real content", ok is True, f"got {ok} ({why})")
+
+p6 = tmp / "short.md"
+p6.write_text("OK")
+ok, why = real(p6)
+check("rejects trivially short 'OK'", ok is False, f"got {ok} ({why})")
+
+p7 = tmp / "placeholderword.md"
+p7.write_text("done")
+ok, why = real(p7)
+check("rejects filler word 'done'", ok is False, f"got {ok} ({why})")
+
+p8 = tmp / "real_report.md"
+p8.write_text("# 0603 料號查核\n\n實查 LCSC 0603 電容 18 筆、電阻 9 筆，料號與 migration 一致。\n")
+ok, why = real(p8)
+check("accepts a real report", ok is True, f"got {ok} ({why})")
+
+print("\n=== 2. qa_report_is_fake ===")
+r1 = tmp / "qa_fake.json"
+r1.write_text(json.dumps({"result": "pass", "checks": [{"item": "fake", "result": "pass"}]}))
+check("rejects fake QA report", m.qa_report_is_fake(r1) is True)
+
+r2 = tmp / "qa_fake2.json"
+r2.write_text(json.dumps({"result": "pass", "checks": [
+    {"item": "fake", "result": "pass"}, {"item": "fake", "result": "pass"}]}))
+check("rejects all-fake multi-check report", m.qa_report_is_fake(r2) is True)
+
+r3 = tmp / "qa_real.json"
+r3.write_text(json.dumps({"result": "fail", "checks": [
+    {"item": "0603 料號是否 18 筆", "result": "fail"},
+    {"item": "migration 是否可重跑", "result": "pass"}]}))
+check("accepts real QA report", m.qa_report_is_fake(r3) is False)
+
+r4 = tmp / "qa_plain.txt"
+r4.write_text("QA 檢驗通過，實查 18 筆料號都在。")
+check("accepts plain-text report", m.qa_report_is_fake(r4) is False)
+
+print("\n=== 3. guard is wired into the decision paths ===")
+src = RQ.read_text(encoding="utf-8")
+check("output_is_real used in the baton-done path",
+      "good, why = output_is_real(" in src,
+      "caller not found")
+check("the done decision requires a real output",
+      "ok = rc == 0 and not lacking and not empty" in src,
+      "done-decision line changed")
+check("qa_report_is_fake used in the QA pass decision",
+      "qa_report_is_fake(report)" in src)
+check("fake QA result is recorded as invalid",
+      '"result": "invalid"' in src)
+check("a fake QA pass stops the stage instead of continuing",
+      "不算通過" in src and "退回重做" in src)
+
+print("\n=== 4. the known damaged artefacts are recognised ===")
+cands = [
+    ("/home/alex_chiang/ai-electronics-ms7a37/shared/metadata/backups/008_seed_passive_parts.sql.fake_20261220_150131", "fake 008 migration"),
+    ("/home/alex_chiang/ai-electronics-ms7a37/shared/metadata/backups/008_seed_passive_parts.sql.bak_20261220_150131", "damaged 008 backup"),
+]
+for path, why in cands:
+    f = Path(path)
+    if f.exists():
+        ok, why2 = real(f)
+        check(f"recognises {why}", ok is False, f"got {ok} ({why2})")
+    else:
+        print(f"  SKIP  {why} (not found: {f.name})")
+
+print("\n" + ("ALL CHECKS PASSED" if not fails else f"{len(fails)} FAILED: {fails}"))
+sys.exit(1 if fails else 0)

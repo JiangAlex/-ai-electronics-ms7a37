@@ -1,1 +1,148 @@
-IyBJU0NIXF9QcmltaXRpdmVCQm94IGludGVyZmFjZQoK5Zu+5YWD5YyF5Zu055uSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQkJveApgYGAKCiMjIFJlbWFya3MKCuWdkOagh+ezu+S4uuesm+WNoeWwlOWdkOagh+ezu++8iOWPs+S4iuinkuS4uiBYWSDmraPmlrnlkJHvvInvvIzlnZDmoIfljZXkvY3kuLogXCpcKjAuMDFpbmNoXCpcKu+8iOWNsyAxMG1pbO+8jOS4juWOn+eQhuWbvuWbvuWFg+WdkOagh+S4gOiHtO+8iQoK5LiO5Zu+6aG155qEIFtJU0NIXF9Eb2N1bWVudEJCb3hdKC4vSVNDSF9Eb2N1bWVudEJCb3gubWQpIOe7k+aehOebuOWQjOS9huivreS5ieS4jeWQjO+8iOWQjuiAheaPj+i/sOaVtOS4quWbvumhteeahOWMheWbtOebku+8ie+8jOS4pOiAheS4jeWPr+a3t+eUqAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttYXhYXSguL0lTQ0hfUHJpbWl0aXZlQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+z6L6555WMIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4WV0oLi9JU0NIX1ByaW1pdGl2ZUJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuS4iui+ueeVjCBZIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pblhdKC4vSVNDSF9QcmltaXRpdmVCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlt6bovrnnlYwgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5ZXSguL0lTQ0hfUHJpbWl0aXZlQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5LiL6L6555WMIFkg5Z2Q5qCHCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1heHgKCiMgSVNDSFxfUHJpbWl0aXZlQkJveC5tYXhYIHByb3BlcnR5Cgrlj7PovrnnlYwgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhYOiBudW1iZXI7CmBgYAoKIyMjIG1heHkKCiMgSVNDSFxfUHJpbWl0aXZlQkJveC5tYXhZIHByb3BlcnR5CgrkuIrovrnnlYwgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhZOiBudW1iZXI7CmBgYAoKIyMjIG1pbngKCiMgSVNDSFxfUHJpbWl0aXZlQkJveC5taW5YIHByb3BlcnR5Cgrlt6bovrnnlYwgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5YOiBudW1iZXI7CmBgYAoKIyMjIG1pbnkKCiMgSVNDSFxfUHJpbWl0aXZlQkJveC5taW5ZIHByb3BlcnR5CgrkuIvovrnnlYwgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5ZOiBudW1iZXI7CmBgYAo=
+# ISCH\_PrimitiveBBox interface
+
+图元包围盒
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveBBox
+```
+
+## Remarks
+
+坐标系为笛卡尔坐标系（右上角为 XY 正方向），坐标单位为 \*\*0.01inch\*\*（即 10mil，与原理图图元坐标一致）
+
+与图页的 [ISCH\_DocumentBBox](./ISCH_DocumentBBox.md) 结构相同但语义不同（后者描述整个图页的包围盒），两者不可混用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./ISCH_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+右边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./ISCH_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+上边界 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./ISCH_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+左边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./ISCH_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+下边界 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# ISCH\_PrimitiveBBox.maxX property
+
+右边界 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# ISCH\_PrimitiveBBox.maxY property
+
+上边界 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# ISCH\_PrimitiveBBox.minX property
+
+左边界 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# ISCH\_PrimitiveBBox.minY property
+
+下边界 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```

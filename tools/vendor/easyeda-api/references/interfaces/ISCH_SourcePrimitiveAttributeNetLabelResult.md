@@ -1,1 +1,88 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVOZXRMYWJlbFJlc3VsdCBpbnRlcmZhY2UKCue9kee7nOagh+etvue7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZVByaW1pdGl2ZUF0dHJpYnV0ZU5ldExhYmVsUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuZXRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVOZXRMYWJlbFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK572R57uc5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlSWRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVOZXRMYWJlbFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK572R57uc5qCH562+5Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5ldAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVOZXRMYWJlbFJlc3VsdC5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVpZAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVOZXRMYWJlbFJlc3VsdC5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK572R57uc5qCH562+5Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCg==
+# ISCH\_SourcePrimitiveAttributeNetLabelResult interface
+
+网络标签结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveAttributeNetLabelResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net](./ISCH_SourcePrimitiveAttributeNetLabelResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourcePrimitiveAttributeNetLabelResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络标签图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# ISCH\_SourcePrimitiveAttributeNetLabelResult.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveAttributeNetLabelResult.primitiveId property
+
+网络标签图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

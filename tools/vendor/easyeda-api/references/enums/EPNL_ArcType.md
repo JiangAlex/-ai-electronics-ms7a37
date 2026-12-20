@@ -1,1 +1,54 @@
-IyBFUE5MXF9BcmNUeXBlIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5ZyG5byn57uY5Yi25pa55byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX0FyY1R5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkNFTlRFUgoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlnIblv4PlvI/vvJrku6XlnIblv4PjgIHljYrlvoTkuI7otbfmraLop5Lnoa7lrprvvIzmlbDmja7lsYLku43ku6XotbfngrkgLyDnu4jngrkgLyDljYrlvoTooajovr4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClRXT1xfUE9JTlQKCjwvdGQ+PHRkPgoKYDJgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Lik54K55byP77ya5Lul6LW354K544CB57uI54K55LiO5Y2K5b6E56Gu5a6aCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPNL\_ArcType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+圆弧绘制方式
+
+## Signature
+
+```typescript
+enum EPNL_ArcType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CENTER
+
+</td><td>
+
+`1`
+
+</td><td>
+
+**_(ALPHA)_** 圆心式：以圆心、半径与起止角确定，数据层仍以起点 / 终点 / 半径表达
+
+</td></tr>
+<tr><td>
+
+TWO\_POINT
+
+</td><td>
+
+`2`
+
+</td><td>
+
+**_(ALPHA)_** 两点式：以起点、终点与半径确定
+
+</td></tr>
+</tbody></table>

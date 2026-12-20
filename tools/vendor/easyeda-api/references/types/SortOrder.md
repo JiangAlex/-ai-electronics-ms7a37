@@ -1,1 +1,9 @@
-IyBTb3J0T3JkZXIgdHlwZQoK5o6S5bqP5pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBTb3J0T3JkZXIgPSAnYXNjJyB8ICdkZXNjJzsKYGBg
+# SortOrder type
+
+排序方向
+
+## Signature
+
+```typescript
+type SortOrder = 'asc' | 'desc';
+```

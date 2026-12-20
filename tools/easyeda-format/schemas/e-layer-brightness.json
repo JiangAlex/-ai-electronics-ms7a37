@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJOT1JNQUwiLAogICAgIklOQUNUSVZFX0dSQVkiLAogICAgIklOQUNUSVZFX0hJRERFTiIKICBdLAogICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgIk5PUk1BTCI6ICLmraPluLjkuq7luqYiLAogICAgIklOQUNUSVZFX0dSQVkiOiAi6Z2e5r+A5rS75bGC572u54GwIiwKICAgICJJTkFDVElWRV9ISURERU4iOiAi6Z2e5r+A5rS75bGC6ZqQ6JePIgogIH0sCiAgImRlc2NyaXB0aW9uIjogIuWbvuWxguS6ruW6puexu+WeiyIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "NORMAL",
+    "INACTIVE_GRAY",
+    "INACTIVE_HIDDEN"
+  ],
+  "enumDescriptions": {
+    "NORMAL": "正常亮度",
+    "INACTIVE_GRAY": "非激活层置灰",
+    "INACTIVE_HIDDEN": "非激活层隐藏"
+  },
+  "description": "图层亮度类型"
+}

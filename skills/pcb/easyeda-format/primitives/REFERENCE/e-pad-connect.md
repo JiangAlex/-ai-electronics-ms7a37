@@ -1,1 +1,28 @@
-IyBFUGFkQ29ubmVjdAoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCueEiuebmCAtIOi/nuaOpeaWueW8jwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgRElWRVJHRU5DRWAgfCBzdHJpbmcgfCDng63nhIrvvIjlj5HmlaPvvIkgfAp8IGBESVJFQ1RgIHwgc3RyaW5nIHwg55u06L+eIHwKfCBgTk9OX0NPTk5FQ1RgIHwgc3RyaW5nIHwg5peg6L+e5o6lIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLXBhZC1jb25uZWN0Lmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1wYWQtY29ubmVjdC5tZCkKCg==
+# EPadConnect
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+焊盘 - 连接方式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `DIVERGENCE` | string | 热焊（发散） |
+| `DIRECT` | string | 直连 |
+| `NON_CONNECT` | string | 无连接 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pad-connect.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pad-connect.md)
+

@@ -1,1 +1,52 @@
-IiIiQXBwbHkgdGhlIGZha2UtUUEgZ3VhcmQgdG8gdGhlIGJhdG9uIG1vZGUgYXMgd2VsbC4KClRoZSBndWFyZCB3YXMgZmlyc3QgYWRkZWQgdG8gdGhlIHN0YWdlIG1vZGUgKHJ1bl9zdGFnZXMpLiBUaGUgYmF0b24gbW9kZQoocWFfbG9vcCkgc3RpbGwgYWNjZXB0ZWQgYW55IFFBIHJlcG9ydCB3aG9zZSByZXN1bHQgd2FzICJwYXNzIiwgc28gYSBRQQpyZXZpZXcgcHJvZHVjZWQgYnkgdGhlIGZha2UgYWdlbnQgY291bGQgbWFyayBhIGJhdG9uIGFzIHBhc3NlZCAtIGV4YWN0bHkgdGhlCmhvbGUgdGhhdCBsZXQgbXM3YTM3LWJvbS1wYXJ0cy0xIGFuZCBtczdhMzctZHMtbWlncmF0ZS0xIGJlIHJlcG9ydGVkIGFzCmZpbmlzaGVkIHdpdGggbm90aGluZyBidXQgcGxhY2Vob2xkZXIgb3V0cHV0LgoKVGhlIGJhdG9uIG1vZGUgbm93IHJlZnVzZXMgYSBmYWtlIFFBIHJlcG9ydCB0aGUgc2FtZSB3YXkgdGhlIHN0YWdlIG1vZGUKZG9lczogdGhlIFFBIHN0ZXAgaXMgcmVjb3JkZWQgYXMgaW52YWxpZCwgdGhlIGJhdG9uIGlzIG5vdCBtYXJrZWQgYXMgcGFzc2VkLAphbmQgdGhlIHF1ZXVlIHN0b3BzIGluc3RlYWQgb2YgcHJldGVuZGluZyB0aGUgd29yayB3YXMgcmV2aWV3ZWQuCgpBIGdlbnVpbmUgUUEgcmVwb3J0IGlzIHVudG91Y2hlZDogaXQgbmFtZXMgdGhlIHJlYWwgY2hlY2tzIGl0IHJhbiwgc28KcWFfcmVwb3J0X2lzX2Zha2UoKSByZXR1cm5zIEZhbHNlIGFuZCBub3RoaW5nIGNoYW5nZXMuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJRID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Rvb2xzL3NjcmlwdHMvcmVsYXlfcXVldWUucHkiKQpzcmMgPSBSUS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKCk9MRCA9ICIiIiAgICAgICAgcmVhc29ucyA9IFtzdHIocikgZm9yIHIgaW4gcnYuZ2V0KCJyZWFzb25zIiwgW10pXVs6MTBdCiAgICAgICAgaWYgcnZbInJlc3VsdCJdID09ICJwYXNzIjoKICAgICAgICAgICAgc2IudXBkYXRlKHFhPSJwYXNzIikKICAgICAgICAgICAgc3Quc2F2ZSgpCiAgICAgICAgICAgIG5vdGlmeSh0YXJnZXQsIGYi44CQ5L2H5YiXIHtxWyduYW1lJ11944CRe2JbJ2lkJ119IFFBIOaqoumpl+mAmumBju+8iHtyZXBvcnQubmFtZX3vvIkiLCBhcmdzLmRyeV9ydW4pCiAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICAgICAgYXR0ZW1wdCArPSAxIiIiCgpORVcgPSAiIiIgICAgICAgIHJlYXNvbnMgPSBbc3RyKHIpIGZvciByIGluIHJ2LmdldCgicmVhc29ucyIsIFtdKV1bOjEwXQogICAgICAgICMgYSByZXZpZXcgcHJvZHVjZWQgYnkgdGhlIGZha2UgYWdlbnQgaXMgbm90IGEgcmV2aWV3OiBpdCBtdXN0IG5vdAogICAgICAgICMgcGFzcyB0aGUgYmF0b24sIG90aGVyd2lzZSBhIHBsYWNlaG9sZGVyIG91dHB1dCBsb29rcyBhcHByb3ZlZAogICAgICAgIGlmIHFhX3JlcG9ydF9pc19mYWtlKHJlcG9ydCk6CiAgICAgICAgICAgIHNiLnVwZGF0ZShzdGF0dXM9ImZhaWxlZCIsIHFhPSJpbnZhbGlkIiwKICAgICAgICAgICAgICAgICAgICAgIG5vdGU9IlFBIOWgseWRiueUseWBh+S7o+eQhueUoueUn++8iEZBS0VfUUFfUEFTU++8ie+8jOS4jeeul+aqoumpl+mAmumBjiIpCiAgICAgICAgICAgIHN0LnNhdmUoKQogICAgICAgICAgICBub3RpZnkodGFyZ2V0LCBmIuOAkOS9h+WIlyB7cVsnbmFtZSddfeOAkXtiWydpZCddfSBRQSDloLHlkYrmmK/lgYfku6PnkIbnlKLnlJ/nmoTvvIzkuI3nrpfpgJrpgY7vvIzkvYfliJflgZzmraIiLCBhcmdzLmRyeV9ydW4pCiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIGlmIHJ2WyJyZXN1bHQiXSA9PSAicGFzcyI6CiAgICAgICAgICAgIHNiLnVwZGF0ZShxYT0icGFzcyIpCiAgICAgICAgICAgIHN0LnNhdmUoKQogICAgICAgICAgICBub3RpZnkodGFyZ2V0LCBmIuOAkOS9h+WIlyB7cVsnbmFtZSddfeOAkXtiWydpZCddfSBRQSDmqqLpqZfpgJrpgY7vvIh7cmVwb3J0Lm5hbWV977yJIiwgYXJncy5kcnlfcnVuKQogICAgICAgICAgICByZXR1cm4gVHJ1ZQogICAgICAgIGF0dGVtcHQgKz0gMSIiIgoKYXNzZXJ0IHNyYy5jb3VudChPTEQpID09IDEsIGYiYW5jaG9yIGNvdW50PXtzcmMuY291bnQoT0xEKX0iCnNyYyA9IHNyYy5yZXBsYWNlKE9MRCwgTkVXKQpwcmludCgib2s6IGJhdG9uLW1vZGUgZmFrZSBRQSBndWFyZCIpCgpjb21waWxlKHNyYywgc3RyKFJRKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIikKUlEud3JpdGVfdGV4dChzcmMsIGVuY29kaW5nPSJ1dGYtOCIpCnByaW50KCJ3cml0dGVuIiwgbGVuKHNyYykpCg==
+"""Apply the fake-QA guard to the baton mode as well.
+
+The guard was first added to the stage mode (run_stages). The baton mode
+(qa_loop) still accepted any QA report whose result was "pass", so a QA
+review produced by the fake agent could mark a baton as passed - exactly the
+hole that let ms7a37-bom-parts-1 and ms7a37-ds-migrate-1 be reported as
+finished with nothing but placeholder output.
+
+The baton mode now refuses a fake QA report the same way the stage mode
+does: the QA step is recorded as invalid, the baton is not marked as passed,
+and the queue stops instead of pretending the work was reviewed.
+
+A genuine QA report is untouched: it names the real checks it ran, so
+qa_report_is_fake() returns False and nothing changes.
+"""
+from pathlib import Path
+
+RQ = Path("/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py")
+src = RQ.read_text(encoding="utf-8")
+
+OLD = """        reasons = [str(r) for r in rv.get("reasons", [])][:10]
+        if rv["result"] == "pass":
+            sb.update(qa="pass")
+            st.save()
+            notify(target, f"【佇列 {q['name']}】{b['id']} QA 檢驗通過（{report.name}）", args.dry_run)
+            return True
+        attempt += 1"""
+
+NEW = """        reasons = [str(r) for r in rv.get("reasons", [])][:10]
+        # a review produced by the fake agent is not a review: it must not
+        # pass the baton, otherwise a placeholder output looks approved
+        if qa_report_is_fake(report):
+            sb.update(status="failed", qa="invalid",
+                      note="QA 報告由假代理產生（FAKE_QA_PASS），不算檢驗通過")
+            st.save()
+            notify(target, f"【佇列 {q['name']}】{b['id']} QA 報告是假代理產生的，不算通過，佇列停止", args.dry_run)
+            return False
+        if rv["result"] == "pass":
+            sb.update(qa="pass")
+            st.save()
+            notify(target, f"【佇列 {q['name']}】{b['id']} QA 檢驗通過（{report.name}）", args.dry_run)
+            return True
+        attempt += 1"""
+
+assert src.count(OLD) == 1, f"anchor count={src.count(OLD)}"
+src = src.replace(OLD, NEW)
+print("ok: baton-mode fake QA guard")
+
+compile(src, str(RQ), "exec")
+print("SYNTAX OK")
+RQ.write_text(src, encoding="utf-8")
+print("written", len(src))

@@ -1,1 +1,125 @@
-IyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW1Qb3NpdGlvbiBpbnRlcmZhY2UKCuWPs+mUruiPnOWNlemhueaPkuWFpeS9jee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbVBvc2l0aW9uCmBgYAoKIyMgUmVtYXJrcwoK5LuF5Zyo5o+S5YWl6I+c5Y2V6aG55pe25L2/55So77yM55So5LqO5oyH5a6a5paw6I+c5Y2V6aG555u45a+55LqO5bey5pyJ6I+c5Y2V6aG555qE5L2N572uCgpgbW9kZWAg5Li6IGBiZWZvcmVgPCEtLSAtLT7jgIFgYWZ0ZXJgIOaXtuW/hemhu+aPkOS+myBgcmVmZXJlbmNlSWRgPCEtLSAtLT7vvJtgbW9kZWAg5Li6IGBpbmRleGAg5pe25b+F6aG75o+Q5L6bIGBpbmRleGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaW5kZXg/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtUG9zaXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnm67moIfkuIvmoIfvvIxgbW9kZWAg5Li6IGBpbmRleGAg5pe25b+F5aGr77yMYDBgIOihqOekuuacgOWJjemdogoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGVdKC4vSVNZU19SaWdodENsaWNrTWVudUl0ZW1Qb3NpdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc3RhcnQnIFx8ICdlbmQnIFx8ICdiZWZvcmUnIFx8ICdhZnRlcicgXHwgJ2luZGV4JwoKPC90ZD48dGQ+Cgrmj5LlhaXmlrnlvI8KCi0gYHN0YXJ0YDwhLS0gLS0+77ya5o+S5Yiw6I+c5Y2V5pyA5YmN6Z2iIC0gYGVuZGA8IS0tIC0tPu+8muaPkuWIsOiPnOWNleacgOWQjumdoiAtIGBiZWZvcmVgPCEtLSAtLT7vvJrmj5LliLDmjIflrproj5zljZXpobnkuYvliY0gLSBgYWZ0ZXJgPCEtLSAtLT7vvJrmj5LliLDmjIflrproj5zljZXpobnkuYvlkI4gLSBgaW5kZXhgPCEtLSAtLT7vvJrmj5LliLDmjIflrprkuIvmoIflpIQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWZlcmVuY2VJZD9dKC4vSVNZU19SaWdodENsaWNrTWVudUl0ZW1Qb3NpdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPgueFp+iPnOWNlemhuSBJRO+8jGBtb2RlYCDkuLogYGJlZm9yZWA8IS0tIC0tPuOAgWBhZnRlcmAg5pe25b+F5aGrCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGluZGV4CgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbVBvc2l0aW9uLmluZGV4IHByb3BlcnR5Cgrnm67moIfkuIvmoIfvvIxgbW9kZWAg5Li6IGBpbmRleGAg5pe25b+F5aGr77yMYDBgIOihqOekuuacgOWJjemdogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmluZGV4PzogbnVtYmVyOwpgYGAKCiMjIyBtb2RlCgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbVBvc2l0aW9uLm1vZGUgcHJvcGVydHkKCuaPkuWFpeaWueW8jwoKLSBgc3RhcnRgPCEtLSAtLT7vvJrmj5LliLDoj5zljZXmnIDliY3pnaIgLSBgZW5kYDwhLS0gLS0+77ya5o+S5Yiw6I+c5Y2V5pyA5ZCO6Z2iIC0gYGJlZm9yZWA8IS0tIC0tPu+8muaPkuWIsOaMh+WumuiPnOWNlemhueS5i+WJjSAtIGBhZnRlcmA8IS0tIC0tPu+8muaPkuWIsOaMh+WumuiPnOWNlemhueS5i+WQjiAtIGBpbmRleGA8IS0tIC0tPu+8muaPkuWIsOaMh+WumuS4i+agh+WkhAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGU6ICdzdGFydCcgfCAnZW5kJyB8ICdiZWZvcmUnIHwgJ2FmdGVyJyB8ICdpbmRleCc7CmBgYAoKIyMjIHJlZmVyZW5jZWlkCgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbVBvc2l0aW9uLnJlZmVyZW5jZUlkIHByb3BlcnR5Cgrlj4Lnhafoj5zljZXpobkgSUTvvIxgbW9kZWAg5Li6IGBiZWZvcmVgPCEtLSAtLT7jgIFgYWZ0ZXJgIOaXtuW/heWhqwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlZmVyZW5jZUlkPzogc3RyaW5nOwpgYGAK
+# ISYS\_RightClickMenuItemPosition interface
+
+右键菜单项插入位置
+
+## Signature
+
+```typescript
+interface ISYS_RightClickMenuItemPosition
+```
+
+## Remarks
+
+仅在插入菜单项时使用，用于指定新菜单项相对于已有菜单项的位置
+
+`mode` 为 `before`<!-- -->、`after` 时必须提供 `referenceId`<!-- -->；`mode` 为 `index` 时必须提供 `index`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[index?](./ISYS_RightClickMenuItemPosition.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 目标下标，`mode` 为 `index` 时必填，`0` 表示最前面
+
+</td></tr>
+<tr><td>
+
+[mode](./ISYS_RightClickMenuItemPosition.md)
+
+</td><td>
+
+</td><td>
+
+'start' \| 'end' \| 'before' \| 'after' \| 'index'
+
+</td><td>
+
+插入方式
+
+- `start`<!-- -->：插到菜单最前面 - `end`<!-- -->：插到菜单最后面 - `before`<!-- -->：插到指定菜单项之前 - `after`<!-- -->：插到指定菜单项之后 - `index`<!-- -->：插到指定下标处
+
+</td></tr>
+<tr><td>
+
+[referenceId?](./ISYS_RightClickMenuItemPosition.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 参照菜单项 ID，`mode` 为 `before`<!-- -->、`after` 时必填
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### index
+
+# ISYS\_RightClickMenuItemPosition.index property
+
+目标下标，`mode` 为 `index` 时必填，`0` 表示最前面
+
+## Signature
+
+```typescript
+index?: number;
+```
+
+### mode
+
+# ISYS\_RightClickMenuItemPosition.mode property
+
+插入方式
+
+- `start`<!-- -->：插到菜单最前面 - `end`<!-- -->：插到菜单最后面 - `before`<!-- -->：插到指定菜单项之前 - `after`<!-- -->：插到指定菜单项之后 - `index`<!-- -->：插到指定下标处
+
+## Signature
+
+```typescript
+mode: 'start' | 'end' | 'before' | 'after' | 'index';
+```
+
+### referenceid
+
+# ISYS\_RightClickMenuItemPosition.referenceId property
+
+参照菜单项 ID，`mode` 为 `before`<!-- -->、`after` 时必填
+
+## Signature
+
+```typescript
+referenceId?: string;
+```

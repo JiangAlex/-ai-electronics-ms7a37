@@ -1,1 +1,495 @@
-IyBQQ0JcX1NlbGVjdENvbnRyb2wgY2xhc3MKClBDQiAmYW1wOyBmb290cHJpbnQgLyBzZWxlY3Rpb24gY29udHJvbCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9TZWxlY3RDb250cm9sCmBgYAoKIyMgUmVtYXJrcwoKR2V0IG9yIG9wZXJhdGUgdGhlIHNlbGVjdGVkIGVsZW1lbnRzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2xlYXJTZWxlY3RlZCgpXSguL1BDQl9TZWxlY3RDb250cm9sLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBDbGVhciB0aGUgc2VsZWN0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZG9Dcm9zc1Byb2JlU2VsZWN0KGNvbXBvbmVudHMsIHBpbnMsIG5ldHMsIGhpZ2hsaWdodCwgc2VsZWN0KV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUGVyZm9ybSBjcm9zcy1wcm9iZSBzZWxlY3Rpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkb1NlbGVjdFByaW1pdGl2ZXMocHJpbWl0aXZlSWRzKV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2VsZWN0IHByaW1pdGl2ZXMgdXNpbmcgcHJpbWl0aXZlIElEcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbFNlbGVjdGVkUHJpbWl0aXZlc1xfUHJpbWl0aXZlSWQoKV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUXVlcnkgdGhlIHByaW1pdGl2ZSBJRHMgb2YgYWxsIHNlbGVjdGVkIHByaW1pdGl2ZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxTZWxlY3RlZFByaW1pdGl2ZXMoKV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUXVlcnkgdGhlIHByaW1pdGl2ZSBvYmplY3RzIG9mIGFsbCBzZWxlY3RlZCBwcmltaXRpdmVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Q3VycmVudE1vdXNlUG9zaXRpb24oKV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IEN1cnJlbnQgdGhlIG1vdXNlIHBvc2l0aW9uIG9uIHRoZSBjYW52YXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTZWxlY3RlZFByaW1pdGl2ZXMoKV0oLi9QQ0JfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUXVlcnkgYWxsIHBhcmFtZXRlcnMgb2YgdGhlIHNlbGVjdGVkIHByaW1pdGl2ZXMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNsZWFyc2VsZWN0ZWQKCiMgUENCXF9TZWxlY3RDb250cm9sLmNsZWFyU2VsZWN0ZWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNsZWFyIHRoZSBzZWxlY3Rpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjbGVhclNlbGVjdGVkKCk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciB0aGUgb3BlcmF0aW9uIGlzIHN1Y2Nlc3NmdWwKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65rWL6K+V54SK55uY5bm26YCJ5Lit5a6DCmNvbnN0IHBhZCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmNyZWF0ZSgxLCAnMScsIDIwMDAsIDIwMDAsIDAsIFsnRUxMSVBTRScsIDYwLCA2MF0sICcnLCBudWxsLCAwLCAwLCAwLCBmYWxzZSwgMCk7CmNvbnN0IHBhZElkID0gcGFkLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CmF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5kb1NlbGVjdFByaW1pdGl2ZXMoW3BhZElkXSk7CgovLyAyLiDnoa7orqTmuIXpmaTliY3mnInpgInkuK3lm77lhYMKY29uc3QgYmVmb3JlSWRzID0gYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmdldEFsbFNlbGVjdGVkUHJpbWl0aXZlc19QcmltaXRpdmVJZCgpOwpjb25zb2xlLmxvZygn5riF6Zmk5YmN6YCJ5Lit5pWw6YeP77yaJywgYmVmb3JlSWRzLmxlbmd0aCk7CgovLyAzLiDmuIXpmaTpgInkuK0KY29uc3QgY2xlYXJlZCA9IGF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5jbGVhclNlbGVjdGVkKCk7CmNvbnNvbGUubG9nKCdjbGVhcmVkOicsIGNsZWFyZWQpOwoKLy8gNC4g56Gu6K6k6YCJ5Lit6ZuG5bey5riF56m6CmNvbnN0IGFmdGVySWRzID0gYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmdldEFsbFNlbGVjdGVkUHJpbWl0aXZlc19QcmltaXRpdmVJZCgpOwpjb25zb2xlLmxvZygn5riF6Zmk5ZCO6YCJ5Lit5pWw6YeP77yaJywgYWZ0ZXJJZHMubGVuZ3RoKTsKCi8vIDUuIOa4heeQhua1i+ivleWbvuWFgwphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5kZWxldGUoW3BhZElkXSk7CmBgYAoKIyMjIGRvY3Jvc3Nwcm9iZXNlbGVjdAoKIyBQQ0JcX1NlbGVjdENvbnRyb2wuZG9Dcm9zc1Byb2JlU2VsZWN0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpQZXJmb3JtIGNyb3NzLXByb2JlIHNlbGVjdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRvQ3Jvc3NQcm9iZVNlbGVjdCgKCWNvbXBvbmVudHM/OiBBcnJheTxzdHJpbmc+LAoJcGlucz86IEFycmF5PHN0cmluZz4sCgluZXRzPzogQXJyYXk8c3RyaW5nPiwKCWhpZ2hsaWdodD86IGJvb2xlYW4sCglzZWxlY3Q/OiBib29sZWFuLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb21wb25lbnRzCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERldmljZSBkZXNpZ25hdG9yCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwaW5zCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERldmljZSBkZXNpZ25hdG9yIFxfIHBpbiBudW1iZXIsIGZvcm1hdCBpcyBcWydVMVxfMScsICdVMVxfMidcXQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbmV0cwoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOZXQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaGlnaGxpZ2h0Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdG8gaGlnaGxpZ2h0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzZWxlY3QKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciB0aGUgb3BlcmF0aW9uIGlzIHN1Y2Nlc3NmdWwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7ogMiDkuKrmjILlkIzkuIDnvZHnu5znmoTmtYvor5XnhIrnm5jvvIzkvZzkuLrkuqTlj4npgInmi6nnmoTnm67moIcKY29uc3QgbmV0TmFtZSA9ICflmInnq4vliJvnpLrkvotfTkVUJzsKY29uc3QgcGFkMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmNyZWF0ZSgxLCAnMScsIDIwMDAsIDIwMDAsIDAsIFsnRUxMSVBTRScsIDYwLCA2MF0sIG5ldE5hbWUsIG51bGwsIDAsIDAsIDAsIGZhbHNlLCAwKTsKY29uc3QgcGFkMiA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmNyZWF0ZSgxLCAnMicsIDMwMDAsIDIwMDAsIDAsIFsnRUxMSVBTRScsIDYwLCA2MF0sIG5ldE5hbWUsIG51bGwsIDAsIDAsIDAsIGZhbHNlLCAwKTsKY29uc3QgcGFkSWRzID0gW3BhZDEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSwgcGFkMi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpXTsKCi8vIDIuIOaMiee9kee7nOWQjeS6pOWPiemAieaLqe+8iGhpZ2hsaWdodD10cnVlIOmrmOS6ru+8jHNlbGVjdD10cnVlIOmAieS4re+8iQpjb25zdCBjcm9zc1Byb2JlZCA9IGF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5kb0Nyb3NzUHJvYmVTZWxlY3QodW5kZWZpbmVkLCB1bmRlZmluZWQsIFtuZXROYW1lXSwgdHJ1ZSwgdHJ1ZSk7CmNvbnNvbGUubG9nKCdjcm9zc1Byb2JlZDonLCBjcm9zc1Byb2JlZCk7CgovLyAzLiDnoa7orqTor6XnvZHnu5zkuIrnmoTnhIrnm5jlt7Lov5vlhaXpgInkuK3pm4YKY29uc3Qgc2VsZWN0ZWRJZHMgPSBhd2FpdCBlZGEucGNiX1NlbGVjdENvbnRyb2wuZ2V0QWxsU2VsZWN0ZWRQcmltaXRpdmVzX1ByaW1pdGl2ZUlkKCk7CmNvbnNvbGUubG9nKCfpgInkuK3lm77lhYPmlbDph4/vvJonLCBzZWxlY3RlZElkcy5sZW5ndGgpOwoKLy8gNC4g5riF55CG6YCJ5Lit54q25oCB5ZKM5rWL6K+V5Zu+5YWDCmF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5jbGVhclNlbGVjdGVkKCk7CmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmRlbGV0ZShwYWRJZHMpOwpgYGAKCiMjIyBkb3NlbGVjdHByaW1pdGl2ZXMKCiMgUENCXF9TZWxlY3RDb250cm9sLmRvU2VsZWN0UHJpbWl0aXZlcygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKU2VsZWN0IHByaW1pdGl2ZXMgdXNpbmcgcHJpbWl0aXZlIElEcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRvU2VsZWN0UHJpbWl0aXZlcyhwcmltaXRpdmVJZHM6IHN0cmluZyB8IEFycmF5PHN0cmluZz4pOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKUHJpbWl0aXZlIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uua1i+ivleeEiuebmApjb25zdCBwYWQgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5jcmVhdGUoMSwgJzEnLCAyMDAwLCAyMDAwLCAwLCBbJ0VMTElQU0UnLCA2MCwgNjBdLCAnJywgbnVsbCwgMCwgMCwgMCwgZmFsc2UsIDApOwpjb25zdCBwYWRJZCA9IHBhZC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g55So5Zu+5YWDIElEIOmAieS4reeEiuebmApjb25zdCBzZWxlY3RlZCA9IGF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5kb1NlbGVjdFByaW1pdGl2ZXMoW3BhZElkXSk7CmNvbnNvbGUubG9nKCdzZWxlY3RlZDonLCBzZWxlY3RlZCk7CgovLyAzLiDnoa7orqTnhIrnm5jlt7LlnKjpgInkuK3pm4bph4wKY29uc3Qgc2VsZWN0ZWRJZHMgPSBhd2FpdCBlZGEucGNiX1NlbGVjdENvbnRyb2wuZ2V0QWxsU2VsZWN0ZWRQcmltaXRpdmVzX1ByaW1pdGl2ZUlkKCk7CmNvbnNvbGUubG9nKCfpgInkuK3mlbDph4/vvJonLCBzZWxlY3RlZElkcy5sZW5ndGgpOwpjb25zb2xlLmxvZygn5YyF5ZCr5rWL6K+V54SK55uY77yaJywgc2VsZWN0ZWRJZHMuaW5jbHVkZXMocGFkSWQpKTsKCi8vIDQuIOa4heeQhu+8mua4hemZpOmAieS4reW5tuWIoOmZpOa1i+ivleWbvuWFgwphd2FpdCBlZGEucGNiX1NlbGVjdENvbnRyb2wuY2xlYXJTZWxlY3RlZCgpOwphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5kZWxldGUoW3BhZElkXSk7CmBgYAoKIyMjIGdldGFsbHNlbGVjdGVkcHJpbWl0aXZlcwoKIyBQQ0JcX1NlbGVjdENvbnRyb2wuZ2V0QWxsU2VsZWN0ZWRQcmltaXRpdmVzKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpRdWVyeSB0aGUgcHJpbWl0aXZlIG9iamVjdHMgb2YgYWxsIHNlbGVjdGVkIHByaW1pdGl2ZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxTZWxlY3RlZFByaW1pdGl2ZXMoKTogUHJvbWlzZTxBcnJheTxJUENCX1ByaW1pdGl2ZT4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lQQ0JcX1ByaW1pdGl2ZV0oLi4vaW50ZXJmYWNlcy9JUENCX1ByaW1pdGl2ZS5tZCk8IS0tIC0tPiZndDsmZ3Q7CgpQcmltaXRpdmUgb2JqZWN0cyBvZiBhbGwgc2VsZWN0ZWQgcHJpbWl0aXZlcwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rmtYvor5XnhIrnm5jlubbpgInkuK0KY29uc3QgcGFkID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVQYWQuY3JlYXRlKDEsICcxJywgMjAwMCwgMjAwMCwgMCwgWydFTExJUFNFJywgNjAsIDYwXSwgJycsIG51bGwsIDAsIDAsIDAsIGZhbHNlLCAwKTsKY29uc3QgcGFkSWQgPSBwYWQuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmRvU2VsZWN0UHJpbWl0aXZlcyhbcGFkSWRdKTsKCi8vIDIuIOiOt+WPluaJgOacieW3sumAieS4reWbvuWFg+eahOWbvuWFg+WvueixoQpjb25zdCBwcmltaXRpdmVzID0gYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmdldEFsbFNlbGVjdGVkUHJpbWl0aXZlcygpOwpjb25zb2xlLmxvZygn6YCJ5Lit5Zu+5YWD5pWw6YeP77yaJywgcHJpbWl0aXZlcy5sZW5ndGgpOwoKLy8gMy4g5Zu+5YWD5a+56LGh5Y+v55u05o6l6LCD55So5Zu+5YWD5pa55rOV6K+75Y+W5bGe5oCnCmNvbnN0IGZpcnN0ID0gcHJpbWl0aXZlc1swXTsKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGZpcnN0LmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpOwpjb25zb2xlLmxvZygnbGF5ZXI6JywgZmlyc3QuZ2V0U3RhdGVfTGF5ZXIoKSk7CgovLyA0LiDmuIXnkIbvvJrmuIXpmaTpgInkuK3lubbliKDpmaTmtYvor5Xlm77lhYMKYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmNsZWFyU2VsZWN0ZWQoKTsKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVQYWQuZGVsZXRlKFtwYWRJZF0pOwpgYGAKCiMjIyBnZXRhbGxzZWxlY3RlZHByaW1pdGl2ZXNfcHJpbWl0aXZlaWQKCiMgUENCXF9TZWxlY3RDb250cm9sLmdldEFsbFNlbGVjdGVkUHJpbWl0aXZlc1xfUHJpbWl0aXZlSWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClF1ZXJ5IHRoZSBwcmltaXRpdmUgSURzIG9mIGFsbCBzZWxlY3RlZCBwcmltaXRpdmVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0QWxsU2VsZWN0ZWRQcmltaXRpdmVzX1ByaW1pdGl2ZUlkKCk6IFByb21pc2U8QXJyYXk8c3RyaW5nPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoKUHJpbWl0aXZlIElEcyBvZiBhbGwgc2VsZWN0ZWQgcHJpbWl0aXZlcwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7ogMiDkuKrmtYvor5XnhIrnm5jlubbpgInkuK0KY29uc3QgcGFkMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmNyZWF0ZSgxLCAnMScsIDIwMDAsIDIwMDAsIDAsIFsnRUxMSVBTRScsIDYwLCA2MF0sICcnLCBudWxsLCAwLCAwLCAwLCBmYWxzZSwgMCk7CmNvbnN0IHBhZDIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5jcmVhdGUoMSwgJzInLCAzMDAwLCAyMDAwLCAwLCBbJ0VMTElQU0UnLCA2MCwgNjBdLCAnJywgbnVsbCwgMCwgMCwgMCwgZmFsc2UsIDApOwpjb25zdCBwYWRJZHMgPSBbcGFkMS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLCBwYWQyLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCldOwphd2FpdCBlZGEucGNiX1NlbGVjdENvbnRyb2wuZG9TZWxlY3RQcmltaXRpdmVzKHBhZElkcyk7CgovLyAyLiDmn6Xor6LmiYDmnInlt7LpgInkuK3lm77lhYPnmoTlm77lhYMgSUQKY29uc3Qgc2VsZWN0ZWRJZHMgPSBhd2FpdCBlZGEucGNiX1NlbGVjdENvbnRyb2wuZ2V0QWxsU2VsZWN0ZWRQcmltaXRpdmVzX1ByaW1pdGl2ZUlkKCk7CmNvbnNvbGUubG9nKCfpgInkuK3lm77lhYPmlbDph4/vvJonLCBzZWxlY3RlZElkcy5sZW5ndGgpOwpjb25zb2xlLmxvZygn5YyF5ZCr5YWo6YOo5rWL6K+V54SK55uY77yaJywgcGFkSWRzLmV2ZXJ5KGlkID0+IHNlbGVjdGVkSWRzLmluY2x1ZGVzKGlkKSkpOwoKLy8gMy4g5riF55CG77ya5riF6Zmk6YCJ5Lit5bm25Yig6Zmk5rWL6K+V5Zu+5YWDCmF3YWl0IGVkYS5wY2JfU2VsZWN0Q29udHJvbC5jbGVhclNlbGVjdGVkKCk7CmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmRlbGV0ZShwYWRJZHMpOwpgYGAKCiMjIyBnZXRjdXJyZW50bW91c2Vwb3NpdGlvbgoKIyBQQ0JcX1NlbGVjdENvbnRyb2wuZ2V0Q3VycmVudE1vdXNlUG9zaXRpb24oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBDdXJyZW50IHRoZSBtb3VzZSBwb3NpdGlvbiBvbiB0aGUgY2FudmFzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0Q3VycmVudE1vdXNlUG9zaXRpb24oKTogUHJvbWlzZTxJUENCX1BvaW50IHwgdW5kZWZpbmVkPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9Qb2ludF0oLi4vaW50ZXJmYWNlcy9JUENCX1BvaW50Lm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpUaGUgbW91c2UgcG9zaXRpb24gb24gdGhlIGNhbnZhcy4gYHVuZGVmaW5lZGAgbWVhbnMgdGhlIGN1cnJlbnQgbW91c2UgaXMgbm90IG9uIHRoZSBjYW52YXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5p+l6K+i6byg5qCH5b2T5YmN5L2N572uCmNvbnN0IHBvc2l0aW9uID0gYXdhaXQgZWRhLnBjYl9TZWxlY3RDb250cm9sLmdldEN1cnJlbnRNb3VzZVBvc2l0aW9uKCk7CgovLyAyLiDpvKDmoIflnKjnlLvluIPkuIrml7bovpPlh7rlnZDmoIfvvIzkuI3lnKjnlLvluIPkuIrml7bov5Tlm54gdW5kZWZpbmVkCmlmIChwb3NpdGlvbikgewoJY29uc29sZS5sb2coJ3g6JywgcG9zaXRpb24ueCk7Cgljb25zb2xlLmxvZygneTonLCBwb3NpdGlvbi55KTsKfQplbHNlIHsKCWNvbnNvbGUubG9nKCfpvKDmoIflvZPliY3kuI3lnKjnlLvluIPkuIonKTsKfQpgYGAKCiMjIyBnZXRzZWxlY3RlZHByaW1pdGl2ZXMKCiMgUENCXF9TZWxlY3RDb250cm9sLmdldFNlbGVjdGVkUHJpbWl0aXZlcygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBQbGVhc2UgdXNlIFtnZXRBbGxTZWxlY3RlZFByaW1pdGl2ZXNdKC4vUENCX1NlbGVjdENvbnRyb2wubWQpIGluc3RlYWQKClF1ZXJ5IGFsbCBwYXJhbWV0ZXJzIG9mIHRoZSBzZWxlY3RlZCBwcmltaXRpdmVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U2VsZWN0ZWRQcmltaXRpdmVzKCk6IFByb21pc2U8QXJyYXk8b2JqZWN0Pj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtvYmplY3QmZ3Q7Jmd0OwoKQWxsIHBhcmFtZXRlcnMgb2YgdGhlIHNlbGVjdGVkIHByaW1pdGl2ZXMK
+# PCB\_SelectControl class
+
+PCB &amp; footprint / selection control class
+
+## Signature
+
+```typescript
+class PCB_SelectControl
+```
+
+## Remarks
+
+Get or operate the selected elements
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[clearSelected()](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Clear the selection
+
+</td></tr>
+<tr><td>
+
+[doCrossProbeSelect(components, pins, nets, highlight, select)](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Perform cross-probe selection
+
+</td></tr>
+<tr><td>
+
+[doSelectPrimitives(primitiveIds)](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Select primitives using primitive IDs
+
+</td></tr>
+<tr><td>
+
+[getAllSelectedPrimitives\_PrimitiveId()](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Query the primitive IDs of all selected primitives
+
+</td></tr>
+<tr><td>
+
+[getAllSelectedPrimitives()](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Query the primitive objects of all selected primitives
+
+</td></tr>
+<tr><td>
+
+[getCurrentMousePosition()](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Current the mouse position on the canvas
+
+</td></tr>
+<tr><td>
+
+[getSelectedPrimitives()](./PCB_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Query all parameters of the selected primitives
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### clearselected
+
+# PCB\_SelectControl.clearSelected() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Clear the selection
+
+## Signature
+
+```typescript
+function clearSelected(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建测试焊盘并选中它
+const pad = await eda.pcb_PrimitivePad.create(1, '1', 2000, 2000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+const padId = pad.getState_PrimitiveId();
+await eda.pcb_SelectControl.doSelectPrimitives([padId]);
+
+// 2. 确认清除前有选中图元
+const beforeIds = await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId();
+console.log('清除前选中数量：', beforeIds.length);
+
+// 3. 清除选中
+const cleared = await eda.pcb_SelectControl.clearSelected();
+console.log('cleared:', cleared);
+
+// 4. 确认选中集已清空
+const afterIds = await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId();
+console.log('清除后选中数量：', afterIds.length);
+
+// 5. 清理测试图元
+await eda.pcb_PrimitivePad.delete([padId]);
+```
+
+### docrossprobeselect
+
+# PCB\_SelectControl.doCrossProbeSelect() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Perform cross-probe selection
+
+## Signature
+
+```typescript
+function doCrossProbeSelect(
+	components?: Array<string>,
+	pins?: Array<string>,
+	nets?: Array<string>,
+	highlight?: boolean,
+	select?: boolean,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+components
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Device designator
+
+</td></tr>
+<tr><td>
+
+pins
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Device designator \_ pin number, format is \['U1\_1', 'U1\_2'\]
+
+</td></tr>
+<tr><td>
+
+nets
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+highlight
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to highlight
+
+</td></tr>
+<tr><td>
+
+select
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether the operation is successful
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+## Example
+
+```javascript
+// 1. 创建 2 个挂同一网络的测试焊盘，作为交叉选择的目标
+const netName = '嘉立创示例_NET';
+const pad1 = await eda.pcb_PrimitivePad.create(1, '1', 2000, 2000, 0, ['ELLIPSE', 60, 60], netName, null, 0, 0, 0, false, 0);
+const pad2 = await eda.pcb_PrimitivePad.create(1, '2', 3000, 2000, 0, ['ELLIPSE', 60, 60], netName, null, 0, 0, 0, false, 0);
+const padIds = [pad1.getState_PrimitiveId(), pad2.getState_PrimitiveId()];
+
+// 2. 按网络名交叉选择（highlight=true 高亮，select=true 选中）
+const crossProbed = await eda.pcb_SelectControl.doCrossProbeSelect(undefined, undefined, [netName], true, true);
+console.log('crossProbed:', crossProbed);
+
+// 3. 确认该网络上的焊盘已进入选中集
+const selectedIds = await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId();
+console.log('选中图元数量：', selectedIds.length);
+
+// 4. 清理选中状态和测试图元
+await eda.pcb_SelectControl.clearSelected();
+await eda.pcb_PrimitivePad.delete(padIds);
+```
+
+### doselectprimitives
+
+# PCB\_SelectControl.doSelectPrimitives() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Select primitives using primitive IDs
+
+## Signature
+
+```typescript
+function doSelectPrimitives(primitiveIds: string | Array<string>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| Array&lt;string&gt;
+
+</td><td>
+
+Primitive ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建测试焊盘
+const pad = await eda.pcb_PrimitivePad.create(1, '1', 2000, 2000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+const padId = pad.getState_PrimitiveId();
+
+// 2. 用图元 ID 选中焊盘
+const selected = await eda.pcb_SelectControl.doSelectPrimitives([padId]);
+console.log('selected:', selected);
+
+// 3. 确认焊盘已在选中集里
+const selectedIds = await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId();
+console.log('选中数量：', selectedIds.length);
+console.log('包含测试焊盘：', selectedIds.includes(padId));
+
+// 4. 清理：清除选中并删除测试图元
+await eda.pcb_SelectControl.clearSelected();
+await eda.pcb_PrimitivePad.delete([padId]);
+```
+
+### getallselectedprimitives
+
+# PCB\_SelectControl.getAllSelectedPrimitives() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Query the primitive objects of all selected primitives
+
+## Signature
+
+```typescript
+function getAllSelectedPrimitives(): Promise<Array<IPCB_Primitive>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_Primitive](../interfaces/IPCB_Primitive.md)<!-- -->&gt;&gt;
+
+Primitive objects of all selected primitives
+
+## Example
+
+```javascript
+// 1. 创建测试焊盘并选中
+const pad = await eda.pcb_PrimitivePad.create(1, '1', 2000, 2000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+const padId = pad.getState_PrimitiveId();
+await eda.pcb_SelectControl.doSelectPrimitives([padId]);
+
+// 2. 获取所有已选中图元的图元对象
+const primitives = await eda.pcb_SelectControl.getAllSelectedPrimitives();
+console.log('选中图元数量：', primitives.length);
+
+// 3. 图元对象可直接调用图元方法读取属性
+const first = primitives[0];
+console.log('primitiveId:', first.getState_PrimitiveId());
+console.log('layer:', first.getState_Layer());
+
+// 4. 清理：清除选中并删除测试图元
+await eda.pcb_SelectControl.clearSelected();
+await eda.pcb_PrimitivePad.delete([padId]);
+```
+
+### getallselectedprimitives_primitiveid
+
+# PCB\_SelectControl.getAllSelectedPrimitives\_PrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Query the primitive IDs of all selected primitives
+
+## Signature
+
+```typescript
+function getAllSelectedPrimitives_PrimitiveId(): Promise<Array<string>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Primitive IDs of all selected primitives
+
+## Example
+
+```javascript
+// 1. 创建 2 个测试焊盘并选中
+const pad1 = await eda.pcb_PrimitivePad.create(1, '1', 2000, 2000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+const pad2 = await eda.pcb_PrimitivePad.create(1, '2', 3000, 2000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+const padIds = [pad1.getState_PrimitiveId(), pad2.getState_PrimitiveId()];
+await eda.pcb_SelectControl.doSelectPrimitives(padIds);
+
+// 2. 查询所有已选中图元的图元 ID
+const selectedIds = await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId();
+console.log('选中图元数量：', selectedIds.length);
+console.log('包含全部测试焊盘：', padIds.every(id => selectedIds.includes(id)));
+
+// 3. 清理：清除选中并删除测试图元
+await eda.pcb_SelectControl.clearSelected();
+await eda.pcb_PrimitivePad.delete(padIds);
+```
+
+### getcurrentmouseposition
+
+# PCB\_SelectControl.getCurrentMousePosition() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Current the mouse position on the canvas
+
+## Signature
+
+```typescript
+function getCurrentMousePosition(): Promise<IPCB_Point | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_Point](../interfaces/IPCB_Point.md) \| undefined&gt;
+
+The mouse position on the canvas. `undefined` means the current mouse is not on the canvas
+
+## Example
+
+```javascript
+// 1. 查询鼠标当前位置
+const position = await eda.pcb_SelectControl.getCurrentMousePosition();
+
+// 2. 鼠标在画布上时输出坐标，不在画布上时返回 undefined
+if (position) {
+	console.log('x:', position.x);
+	console.log('y:', position.y);
+}
+else {
+	console.log('鼠标当前不在画布上');
+}
+```
+
+### getselectedprimitives
+
+# PCB\_SelectControl.getSelectedPrimitives() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> Please use [getAllSelectedPrimitives](./PCB_SelectControl.md) instead
+
+Query all parameters of the selected primitives
+
+## Signature
+
+```typescript
+function getSelectedPrimitives(): Promise<Array<object>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;object&gt;&gt;
+
+All parameters of the selected primitives

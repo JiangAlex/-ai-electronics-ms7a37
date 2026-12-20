@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZHcmFwaFBhZ2VDb25maWcgaW50ZXJmYWNlCgpQREYg5Zu+6aG16YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTWFudWZhY3R1cmVEYXRhUGRmR3JhcGhQYWdlQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGVja2VkXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmR3JhcGhQYWdlQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5a+85Ye66K+l5Zu+6aG1Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUENCX01hbnVmYWN0dXJlRGF0YVBkZkdyYXBoUGFnZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zu+6aG15ZCN56ew77yM5aaCIGDpobbpnaLoh6rliqjkvY3lj7flm75gPCEtLSAtLT7jgIFgQk9NYDwhLS0gLS0+44CBYOmSu+WtlOWbvmAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hlY2tlZAoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZHcmFwaFBhZ2VDb25maWcuY2hlY2tlZCBwcm9wZXJ0eQoK5piv5ZCm5a+85Ye66K+l5Zu+6aG1CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hlY2tlZDogYm9vbGVhbjsKYGBgCgojIyMgbmFtZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZHcmFwaFBhZ2VDb25maWcubmFtZSBwcm9wZXJ0eQoK5Zu+6aG15ZCN56ew77yM5aaCIGDpobbpnaLoh6rliqjkvY3lj7flm75gPCEtLSAtLT7jgIFgQk9NYDwhLS0gLS0+44CBYOmSu+WtlOWbvmAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAo=
+# IPCB\_ManufactureDataPdfGraphPageConfig interface
+
+PDF 图页配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataPdfGraphPageConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checked](./IPCB_ManufactureDataPdfGraphPageConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否导出该图页
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_ManufactureDataPdfGraphPageConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图页名称，如 `顶面自动位号图`<!-- -->、`BOM`<!-- -->、`钻孔图`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checked
+
+# IPCB\_ManufactureDataPdfGraphPageConfig.checked property
+
+是否导出该图页
+
+## Signature
+
+```typescript
+checked: boolean;
+```
+
+### name
+
+# IPCB\_ManufactureDataPdfGraphPageConfig.name property
+
+图页名称，如 `顶面自动位号图`<!-- -->、`BOM`<!-- -->、`钻孔图`
+
+## Signature
+
+```typescript
+name: string;
+```

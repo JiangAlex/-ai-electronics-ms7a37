@@ -1,1 +1,75 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJvcmlnaW5YIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi55S75biD5Y6f54K5IFjvvJoqKue7neWvueWdkOagh+mHjOeahOS4gOS4quWfuuWHhumUmueCuSoq4oCU4oCUKirnvZHmoLzkuI7moIflsLrnmoTnm7jkvY3ln7rlh4YqKuOAgVxuKirmiZPlvIDpnaLmnb/ml7bop4blm77lsYXkuK3nmoTngrkqKu+8jOS5n+aYryoq5bGe5oCn6Z2i5p2/5pi+56S65Z2Q5qCH55qE6Zu254K5KirjgIJcblxu5LiO5Zu+5YWD5Z2Q5qCH5ZCM5LiA5Y+j5b6E77yM5Y2V5L2NICoqMC4wMSBpbmNoKirvvIgxMDBEUEkg5LiL55qEIDFweO+8ieOAguacrOWfn+WGhemDqOaYr1xuKipTVkcg5Z2Q5qCH57O777yIWSDlkJHkuIvvvIkqKu+8jOm7mOiupOWOn+eCueiQveWcqCoq5p2Q5paZ5qGG5bem5LiL6KeSKirjgIJcblxu4pqg77iPICoq5a6D5LiN5piv44CM5Zu+5YWD5Z2Q5qCH55qE5bmz56e76YeP44CNKirvvJrlm77lhYPlnZDmoIfmmK8qKue7neWvueWdkOaghyoq77yM5pS55Y6f54K55LiN5pCs5Zu+5YWD44CCXG5cbuazqO+8muacrOexu+Weiyoq5LiN57un5om/IGBUUGFuZWxCYXNlYCoq77yM5pWF5YW25LiK6YKj5Liq6YCa55So57qm5a6a5Z2X5LiN6KaG55uW5pys57G75Z6L77ybXG7mnKznsbvlnovnmoTlsLrlr7jlrZfmrrXvvIh3aWR0aC9oZWlnaHQvdGhpY2tuZXNzIOetie+8ieWPpuihjOS7pSoq5bim5Y2V5L2N5a2X56ym5LiyKirooajovr7jgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgIm9yaWdpblkiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnlLvluIPljp/ngrkgWe+8muWQq+S5ieS4juWNleS9jeWQjCBgb3JpZ2luWGDvvIgqKjAuMDEgaW5jaCoq77yb5YaF6YOoIFkg5ZCR5LiL77yM5aKe5aSnID0g5ZCR5LiL77yJ44CCXG5cbuKaoO+4jyAqKuWQjOS4gOS4qumdouadv+aWh+aho+acieS4pOadoeW6j+WIl+WMlui3r+W+hO+8jGBvcmlnaW5ZYCDnmoTnrKblj7fnm7jlj40qKu+8mlxuMy4wIOeahCBDQU5WQVMg5Y6f5a2Q5pivKirljp/moLcqKu+8m+iAjCoq6Z2i5p2/IDIuMCDljovnvKnkuLIqKu+8iFBBTkVMX0xJQiDokL3nm5ggLyDlr7zlhaXotbDov5nmnaHvvIlcbuWGmeivu+S4pOerr+mDveS8mioq5Y+W6LSfKirjgILlr7nmr5TmiJbmjaLnrpfliY3lhYjliIbmuIXmi7/liLDnmoTmmK/lk6rkuIDnp43jgIJcblxu5Y+m5aSWKirmlrDlu7rpnaLmnb/ml7bov5nkuKTkuKrplK7lj6/og73moLnmnKzkuI3lrZjlnKgqKu+8iOWGmeebmOaXtiBgdW5kZWZpbmVkYCDooqvmlbTplK7kuKLlvIPvvInvvIxcbuivu+WPluerr+aMiSBgMGAg5YWc5bqV44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJ3aWR0aCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIueUu+W4g+WuveW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYFwiMzkzbW1cImDvvInvvIzkuI3mmK/nuq/mlbDlgLwiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImhlaWdodCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIueUu+W4g+mrmOW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYFwiNTc5bW1cImDvvInvvIzkuI3mmK/nuq/mlbDlgLwiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgIm1hdGVyaWFsIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5p2Q6LSoIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ0aGlja25lc3MiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmnb/mnZDljprluqbvvJoqKuW4puWNleS9jeeahOWtl+espuS4sioq77yI5aaCIGBcIjAuOG1tXCJg77yJ77yM5LiN5piv57qv5pWw5YC8IiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJwcmludCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaJk+WNsOaWueW8jyIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiY3JhZnQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLooajpnaLlt6XoiboiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImRlc2MiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmj4/ov7AiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImNvdmVyQ29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpga7nm5bpopzoibLvvJrnvLrnnIHmmK8qKuWtl+espuS4suiJsuWQjSBgXCJ3aGl0ZVwiYCoq77yI6KeB5pys57G75Z6L5byA5aS055qE57y655yB6KGo77yJ77yM5LiN5piv6aKc6Imy56CBIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgInBhdHRlcm4iOiAiXigjWzAtOUEtRmEtZl17Nn0pfChyZ2JcXChcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfVxcKSl8KGNteWtcXChcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfVxcKSl8JCIKICAgIH0sCiAgICAiYmFja2dyb3VuZENvbG9yIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi6IOM5pmv6aKc6ImyIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgInBhdHRlcm4iOiAiXigjWzAtOUEtRmEtZl17Nn0pfChyZ2JcXChcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfVxcKSl8KGNteWtcXChcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfSxcXGR7MSwzfVxcKSl8JCIKICAgIH0sCiAgICAib3JkZXJXaWR0aCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS4i+WNleadv+ahhuacgOWkp+WuveW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYFwiMzkzbW1cImDvvInvvIznlLHmnb/moYblsYLkuI7nlLvluIPmsYLkuqTlkI7nmoTljIXlm7Tnm5LmjaLnrpflvpfliLAiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgIm9yZGVySGVpZ2h0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5LiL5Y2V5p2/5qGG5pyA5aSn6auY5bqm77yaKirluKbljZXkvY3nmoTlrZfnrKbkuLIqKu+8iOWmgiBgXCI1NzltbVwiYO+8iSIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJvcmlnaW5YIiwKICAgICJvcmlnaW5ZIiwKICAgICJ3aWR0aCIsCiAgICAiaGVpZ2h0IiwKICAgICJtYXRlcmlhbCIsCiAgICAidGhpY2tuZXNzIiwKICAgICJwcmludCIsCiAgICAiY3JhZnQiLAogICAgImRlc2MiLAogICAgImNvdmVyQ29sb3IiLAogICAgIm9yZGVyV2lkdGgiLAogICAgIm9yZGVySGVpZ2h0IgogIF0sCiAgImRlc2NyaXB0aW9uIjogIue8lui+keWZqOmZhOWKoOS/oeaBr1xuXG7jgJDluLjop4Hlj5blgLzkuI7nvLrnnIHmnaXmupDjgJHnvJbovpHlmajlnKjmlofmoaPph4wqKuayoeaciSoqIENBTlZBUyDorrDlvZXml7bmjInkuIDlvKDnvLrnnIHooajooaXlhahcbu+8iGBwcm8tcGFuZWxgIOeahCBgRGVmYXVsdEhlYWRg77yJ77yaXG5gbWF0ZXJpYWw6J2FjcnlsaWMnYOOAgWB0aGlja25lc3M6JzAuOG1tJ2DjgIFgcHJpbnQ6J0JvdHRvbSBTaWRlJ2DjgIFgY3JhZnQ6J1RyYW5zcGFyZW50J2DjgIFcbmBjb3ZlckNvbG9yOid3aGl0ZSdg44CBYHdpZHRoOiczOTNtbSdg44CBYGhlaWdodDonNTc5bW0nYOOAgWBkZXNjOicnYOOAglxu4pqg77iPIOazqOaEjyBgY292ZXJDb2xvcmAg57y655yB5pivKirlrZfnrKbkuLLoibLlkI0gYFwid2hpdGVcImAqKu+8jOS4jeaYr+minOiJsueggeKAlOKAlOivu+WPluerr+S4jeimgeWBh+iuvuacrOexu+Wei+eahFxu5a2X5q615b+F5Li66aKc6Imy56CB5oiW57qv5pWw5YC844CCXG5cbuacrOexu+Wei+aYryoq5Y2V5L6L6K6w5b2VKirvvIjooYzlpJblo7MgYGlkYCDmgZLkuLogYFwiQ0FOVkFTXCJg77yJ77yM5bGeKirlm7rlrprljZXkvosgaWQqKu+8jOingSBgVFNpbmdsZXRvbkVsZW1lbnRJZGDjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "originX": {
+      "description": "画布原点 X：**绝对坐标里的一个基准锚点**——**网格与标尺的相位基准**、\n**打开面板时视图居中的点**，也是**属性面板显示坐标的零点**。\n\n与图元坐标同一口径，单位 **0.01 inch**（100DPI 下的 1px）。本域内部是\n**SVG 坐标系（Y 向下）**，默认原点落在**材料框左下角**。\n\n⚠️ **它不是「图元坐标的平移量」**：图元坐标是**绝对坐标**，改原点不搬图元。\n\n注：本类型**不继承 `TPanelBase`**，故其上那个通用约定块不覆盖本类型；\n本类型的尺寸字段（width/height/thickness 等）另行以**带单位字符串**表达。",
+      "type": "number"
+    },
+    "originY": {
+      "description": "画布原点 Y：含义与单位同 `originX`（**0.01 inch**；内部 Y 向下，增大 = 向下）。\n\n⚠️ **同一个面板文档有两条序列化路径，`originY` 的符号相反**：\n3.0 的 CANVAS 原子是**原样**；而**面板 2.0 压缩串**（PANEL_LIB 落盘 / 导入走这条）\n写读两端都会**取负**。对比或换算前先分清拿到的是哪一种。\n\n另外**新建面板时这两个键可能根本不存在**（写盘时 `undefined` 被整键丢弃），\n读取端按 `0` 兜底。",
+      "type": "number"
+    },
+    "width": {
+      "description": "画布宽度：**带单位的字符串**（如 `\"393mm\"`），不是纯数值",
+      "type": "string"
+    },
+    "height": {
+      "description": "画布高度：**带单位的字符串**（如 `\"579mm\"`），不是纯数值",
+      "type": "string"
+    },
+    "material": {
+      "description": "材质",
+      "type": "string"
+    },
+    "thickness": {
+      "description": "板材厚度：**带单位的字符串**（如 `\"0.8mm\"`），不是纯数值",
+      "type": "string"
+    },
+    "print": {
+      "description": "打印方式",
+      "type": "string"
+    },
+    "craft": {
+      "description": "表面工艺",
+      "type": "string"
+    },
+    "desc": {
+      "description": "描述",
+      "type": "string"
+    },
+    "coverColor": {
+      "description": "遮盖颜色：缺省是**字符串色名 `\"white\"`**（见本类型开头的缺省表），不是颜色码",
+      "type": "string",
+      "pattern": "^(#[0-9A-Fa-f]{6})|(rgb\\(\\d{1,3},\\d{1,3},\\d{1,3}\\))|(cmyk\\(\\d{1,3},\\d{1,3},\\d{1,3},\\d{1,3}\\))|$"
+    },
+    "backgroundColor": {
+      "description": "背景颜色",
+      "type": "string",
+      "pattern": "^(#[0-9A-Fa-f]{6})|(rgb\\(\\d{1,3},\\d{1,3},\\d{1,3}\\))|(cmyk\\(\\d{1,3},\\d{1,3},\\d{1,3},\\d{1,3}\\))|$"
+    },
+    "orderWidth": {
+      "description": "下单板框最大宽度：**带单位的字符串**（如 `\"393mm\"`），由板框层与画布求交后的包围盒换算得到",
+      "type": "string"
+    },
+    "orderHeight": {
+      "description": "下单板框最大高度：**带单位的字符串**（如 `\"579mm\"`）",
+      "type": "string"
+    }
+  },
+  "required": [
+    "originX",
+    "originY",
+    "width",
+    "height",
+    "material",
+    "thickness",
+    "print",
+    "craft",
+    "desc",
+    "coverColor",
+    "orderWidth",
+    "orderHeight"
+  ],
+  "description": "编辑器附加信息\n\n【常见取值与缺省来源】编辑器在文档里**没有** CANVAS 记录时按一张缺省表补全\n（`pro-panel` 的 `DefaultHead`）：\n`material:'acrylic'`、`thickness:'0.8mm'`、`print:'Bottom Side'`、`craft:'Transparent'`、\n`coverColor:'white'`、`width:'393mm'`、`height:'579mm'`、`desc:''`。\n⚠️ 注意 `coverColor` 缺省是**字符串色名 `\"white\"`**，不是颜色码——读取端不要假设本类型的\n字段必为颜色码或纯数值。\n\n本类型是**单例记录**（行外壳 `id` 恒为 `\"CANVAS\"`），属**固定单例 id**，见 `TSingletonElementId`。"
+}

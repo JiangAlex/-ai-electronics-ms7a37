@@ -1,1 +1,88 @@
-IyBTbG90UHJvcHMgaW50ZXJmYWNlCgrmj5Lmp73nu4Tku7bvvJrkuLrniLbnu4Tku7bmj5DkvpvlhbflkI3lhoXlrrnljaDkvY0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgU2xvdFByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGlsZHJlbj9dKC4vU2xvdFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU2xvdCBjb250ZW50IGNoaWxkIG5vZGVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9TbG90UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNsb3QgbmFtZSAocmVxdWlyZWQpCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNoaWxkcmVuCgojIFNsb3RQcm9wcy5jaGlsZHJlbiBwcm9wZXJ0eQoKU2xvdCBjb250ZW50IGNoaWxkIG5vZGVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hpbGRyZW4/OiBhbnk7CmBgYAoKIyMjIG5hbWUKCiMgU2xvdFByb3BzLm5hbWUgcHJvcGVydHkKClNsb3QgbmFtZSAocmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAK
+# SlotProps interface
+
+插槽组件：为父组件提供具名内容占位
+
+## Signature
+
+```typescript
+interface SlotProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./SlotProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Slot content child nodes
+
+</td></tr>
+<tr><td>
+
+[name](./SlotProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Slot name (required)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# SlotProps.children property
+
+Slot content child nodes
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### name
+
+# SlotProps.name property
+
+Slot name (required)
+
+## Signature
+
+```typescript
+name: string;
+```

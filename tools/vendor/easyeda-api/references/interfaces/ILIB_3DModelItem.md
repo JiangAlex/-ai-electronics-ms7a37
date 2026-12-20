@@ -1,1 +1,198 @@
-IyBJTElCXF8zRE1vZGVsSXRlbSBpbnRlcmZhY2UKCjNEIG1vZGVsIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfM0RNb2RlbEl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NsYXNzaWZpY2F0aW9uP10oLi9JTElCXzNETW9kZWxJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2xhc3NpZmljYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXNjcmlwdGlvbj9dKC4vSUxJQl8zRE1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERlc2NyaXB0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVR5cGVdKC4vSUxJQl8zRE1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKYHJlYWRvbmx5YAoKPC90ZD48dGQ+CgpbRUxJQlxfTGlicmFyeVR5cGUuTU9ERUxdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCkxpYnJhcnkgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfM0RNb2RlbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl8zRE1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0QgbW9kZWwgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl8zRE1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0QgbW9kZWwgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjbGFzc2lmaWNhdGlvbgoKIyBJTElCXF8zRE1vZGVsSXRlbS5jbGFzc2lmaWNhdGlvbiBwcm9wZXJ0eQoKQ2xhc3NpZmljYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzc2lmaWNhdGlvbj86IElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCB8IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElMSUJcXzNETW9kZWxJdGVtLmRlc2NyaXB0aW9uIHByb3BlcnR5CgpEZXNjcmlwdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2NyaXB0aW9uPzogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dHlwZQoKIyBJTElCXF8zRE1vZGVsSXRlbS5saWJyYXJ5VHlwZSBwcm9wZXJ0eQoKTGlicmFyeSB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVhZG9ubHkgbGlicmFyeVR5cGU6IEVMSUJfTGlicmFyeVR5cGUuTU9ERUw7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcXzNETW9kZWxJdGVtLmxpYnJhcnlVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBsaWJyYXJ5IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcXzNETW9kZWxJdGVtLm5hbWUgcHJvcGVydHkKCjNEIG1vZGVsIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHV1aWQKCiMgSUxJQlxfM0RNb2RlbEl0ZW0udXVpZCBwcm9wZXJ0eQoKM0QgbW9kZWwgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_3DModelItem interface
+
+3D model property
+
+## Signature
+
+```typescript
+interface ILIB_3DModelItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[classification?](./ILIB_3DModelItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_3DModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[libraryType](./ILIB_3DModelItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[ELIB\_LibraryType.MODEL](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_3DModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_3DModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model name
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_3DModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### classification
+
+# ILIB\_3DModelItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_3DModelItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### librarytype
+
+# ILIB\_3DModelItem.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+readonly libraryType: ELIB_LibraryType.MODEL;
+```
+
+### libraryuuid
+
+# ILIB\_3DModelItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_3DModelItem.name property
+
+3D model name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_3DModelItem.uuid property
+
+3D model UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

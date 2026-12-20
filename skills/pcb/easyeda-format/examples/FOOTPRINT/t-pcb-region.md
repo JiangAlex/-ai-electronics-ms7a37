@@ -1,1 +1,15 @@
-IyBUUGNiUmVnaW9uIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJSRUdJT04iLCJ0aWNrZXQiOjE0MDUsImlkIjoiOGI3YzkxYmU1NDY4YjI2NiJ9fHx7InBhcnRpdGlvbklkIjoiIiwiZ3JvdXBJZCI6IjAiLCJsYXllcklkIjoxLCJ3aWR0aCI6MC4yLCJwcm9oaWJpdFR5cGUiOlsiQ09QUEVSIl0sInBhdGgiOltbIlIiLDE0MjUsLTEzNDQuOTYxNCwyODcuNiw1NzcuOCwwLDBdXSwibG9ja2VkIjp0cnVlLCJ6SW5kZXgiOjQ0OTEsInJlZ2lvblR5cGUiOiJQUk9ISUJJVCIsIm5hbWUiOiIifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvcmVnaW9uLm1kKQoK
+# TPcbRegion 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"REGION","ticket":1405,"id":"8b7c91be5468b266"}||{"partitionId":"","groupId":"0","layerId":1,"width":0.2,"prohibitType":["COPPER"],"path":[["R",1425,-1344.9614,287.6,577.8,0,0]],"locked":true,"zIndex":4491,"regionType":"PROHIBIT","name":""}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/region.md)
+

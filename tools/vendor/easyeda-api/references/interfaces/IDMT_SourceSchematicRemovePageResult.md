@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVQYWdlUmVzdWx0IGludGVyZmFjZQoK5Yig6Zmk5Y6f55CG5Zu+5Zu+6aG157uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlU2NoZW1hdGljUmVtb3ZlUGFnZVJlc3VsdApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGFnZU5hbWVdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVQYWdlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlm77pobXlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2hlbWF0aWNOYW1lXSguL0lETVRfU291cmNlU2NoZW1hdGljUmVtb3ZlUGFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Y6f55CG5Zu+5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHBhZ2VuYW1lCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY1JlbW92ZVBhZ2VSZXN1bHQucGFnZU5hbWUgcHJvcGVydHkKCuWbvumhteWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZ2VOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHNjaGVtYXRpY25hbWUKCiMgSURNVFxfU291cmNlU2NoZW1hdGljUmVtb3ZlUGFnZVJlc3VsdC5zY2hlbWF0aWNOYW1lIHByb3BlcnR5Cgrljp/nkIblm77lkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceSchematicRemovePageResult interface
+
+删除原理图图页结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicRemovePageResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pageName](./IDMT_SourceSchematicRemovePageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图页名称
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicRemovePageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pagename
+
+# IDMT\_SourceSchematicRemovePageResult.pageName property
+
+图页名称
+
+## Signature
+
+```typescript
+pageName: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicRemovePageResult.schematicName property
+
+原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

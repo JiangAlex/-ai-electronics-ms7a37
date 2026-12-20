@@ -1,1 +1,19 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJwYXJlbnRJZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIueItue6p+WIhue7hOe8luWPt++8mzMuMCDml6Dlrp7njrDvvIzlhpnnm5jmgZLkuLrnqbrkuLIgYFwiXCJg77yI6KeB5LiK5pa557G75Z6L6K+05piO77yJIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ0aXRsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWIhue7hOWQjeensO+8jOaXoOWQjeensOS4uuepuuWtl+espuS4siBcIlwiIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgInBhcmVudElkIiwKICAgICJ0aXRsZSIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLljp/nkIblm77liIbnu4TmjqfliLZcblxu4pqg77iPICoqYHBhcmVudElkYCDlnKggMy4wIOaXoOWunueOsCoq77yI5a2X5q615L+d55WZ5LuF5Li65YW85a65IDIuMO+8jOS4i+mdouWQhOWFs+iBlOagh+etvuS5n+WPquaPj+i/sCAyLjAg6K+t5LmJ77yJ77yaXG4tICoq5YaZ55uY56uv5oGS5YaZ56m65LiyKirvvJozLjAg5LiN5YaZ5YWl5Lu75L2V54i25a2Q5L+h5oGv77ybXG4tICoq6K+755uY56uv5Lik5LiqIGBoYW5kbGVHcm91cGAg5Y+q6K+7IGB0aXRsZWAqKu+8jOe7hOWQiOaooeWeiyBgQ29tYmluYXRpb25gIOexu+mHjCoq5rKh5pyJ54i25a2Q5qaC5b+1KirvvIxcbiAgVUkg55qE57uE5ZCI5qCR5piv6Z2gKirmiJDlkZjnmoQgYGdyb3VwSWRgIOWPjeaOqOWxgue6pyoq55qE77yM5LiN55yL5pys5a2X5q6177ybXG4tICoq5ZOo5YW15YC8KirvvJrnnJ/lrp7mlbDmja7ph4znlKgqKuepuuS4siBgXCJcImAqKu+8jOS4jeaYryBgXCIwXCJg77ybXG4tIDIuMCDihpIgMy4wIOi9rOaNouiFv++8iGBTY2hUcmFuc2Zvcm1g77yJ5LyaKirljp/moLfpgI/kvKAqKuWug++8jOaVheWtl+auteS4jeiDveWIoOOAglxuXG7imqDvuI8gKirot6jln5/lkIzlkI3kuI3lkIzkuYkqKu+8mmBUUGFuZWxHcm91cC5wYXJlbnRJZGAgKirmmK/mtLvnmoTlsYLnuqflrZfmrrUqKu+8iOmdouadv+eahOe7hOWQiOW4plxuYGNvbWJpbmF0aW9uc2Ag5a2Q5pWw57uE44CB6YCS5b2S5bu65qCR44CB6YCS5b2S57qn6IGU5Yig77yJ77yMKirkuI3opoHnhafpnaLmnb/nmoTor63kuYnnkIbop6PmnKzlrZfmrrUqKuOAglxuXG7jgJDogZTliqjlop7liKDCt+ino+W8leeUqOS4jeWIoOaIkOWRmOOAkeWIoOmZpCBHUk9VUCAqKuS4jeWIoOmZpOaIkOWRmCoq77yM5Y+q6Kej6Zmk5YW25b2S5bGe44CCXG5cbuacrOihjOeahCBgaWRgIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbvvInvvIzmiJDlkZjpnaAgYGdyb3VwSWRgIOaMh+WbnuWug++8m1xu5Zu+5YWDIGlkIOeahOWHoOexu+W9ouaAgeS4juWIpOWIq+ingSBgVEVsZW1lbnRJZGDjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "parentId": {
+      "description": "父级分组编号；3.0 无实现，写盘恒为空串 `\"\"`（见上方类型说明）",
+      "type": "string"
+    },
+    "title": {
+      "description": "分组名称，无名称为空字符串 \"\"",
+      "type": "string"
+    }
+  },
+  "required": [
+    "parentId",
+    "title"
+  ],
+  "description": "原理图分组控制\n\n⚠️ **`parentId` 在 3.0 无实现**（字段保留仅为兼容 2.0，下面各关联标签也只描述 2.0 语义）：\n- **写盘端恒写空串**：3.0 不写入任何父子信息；\n- **读盘端两个 `handleGroup` 只读 `title`**，组合模型 `Combination` 类里**没有父子概念**，\n  UI 的组合树是靠**成员的 `groupId` 反推层级**的，不看本字段；\n- **哨兵值**：真实数据里用**空串 `\"\"`**，不是 `\"0\"`；\n- 2.0 → 3.0 转换腿（`SchTransform`）会**原样透传**它，故字段不能删。\n\n⚠️ **跨域同名不同义**：`TPanelGroup.parentId` **是活的层级字段**（面板的组合带\n`combinations` 子数组、递归建树、递归级联删），**不要照面板的语义理解本字段**。\n\n【联动增删·解引用不删成员】删除 GROUP **不删除成员**，只解除其归属。\n\n本行的 `id` 由编辑器生成（随机 16 位小写十六进制），成员靠 `groupId` 指回它；\n图元 id 的几类形态与判别见 `TElementId`。"
+}

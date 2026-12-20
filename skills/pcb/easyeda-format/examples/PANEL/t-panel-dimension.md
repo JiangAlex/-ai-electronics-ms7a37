@@ -1,1 +1,15 @@
-IyBUUGFuZWxEaW1lbnNpb24g5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkRJTUVOU0lPTiIsInRpY2tldCI6NCwiaWQiOiJlMTE5YjRkZDdkNDA5ZWE4YiJ9fHx7ImxheWVyIjo4LCJkaW1lbnNpb25UeXBlIjoiTEVOR1RILUNPTlNUUkFJTlQiLCJ1bml0IjoiIiwic3Ryb2tlV2lkdGgiOjAsImFjY3VyYWN5IjowLCJjb250cm9sRG90IjpbMzkxLjczMiwxMTczLjIyODA3ODc0MDE1NzMsMzkxLjczMiwxMTcxLjY1NCw0NzAuNDcyMTU3NDgwMzE1LDExNzEuNjU0LDQ3MC40NzIxNTc0ODAzMTUsMTE3My4yMjgwNzg3NDAxNTczXSwicmVsYXRpb25JZHMiOlsiZWZjNTk0OWYyNjY0YzExNDQiLCJlZmM1OTQ5ZjI2NjRjMTE0NCJdLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOjQsInZpc2libGUiOnRydWUsImNvdmVyIjowLCJuYW1lIjoiIiwidmFsaWQiOnRydWUsInJvdGF0aW9uIjowfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBBTkVMIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BBTkVMLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUEFORUwvZGltZW5zaW9uLm1kKQoK
+# TPanelDimension 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"DIMENSION","ticket":4,"id":"e119b4dd7d409ea8b"}||{"layer":8,"dimensionType":"LENGTH-CONSTRAINT","unit":"","strokeWidth":0,"accuracy":0,"controlDot":[391.732,1173.2280787401573,391.732,1171.654,470.472157480315,1171.654,470.472157480315,1173.2280787401573],"relationIds":["efc5949f2664c1144","efc5949f2664c1144"],"locked":false,"zIndex":4,"visible":true,"cover":0,"name":"","valid":true,"rotation":0}
+```
+
+## 返回文档
+
+- [返回 PANEL 汇总](../../documents/PANEL.md)
+- [查看图元定义](../../primitives/PANEL/dimension.md)
+

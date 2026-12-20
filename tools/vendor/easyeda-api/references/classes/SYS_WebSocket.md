@@ -1,1 +1,401 @@
-IyBTWVNcX1dlYlNvY2tldCBjbGFzcwoKU3lzdGVtIC8gV2ViU29ja2V0IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX1dlYlNvY2tldApgYGAKCiMjIFJlbWFya3MKCkludGVyYWN0IHdpdGggdGhlIFdlYlNvY2tldCBzZXJ2ZXIKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjbG9zZShpZCwgY29kZSwgcmVhc29uLCBleHRlbnNpb25VdWlkKV0oLi9TWVNfV2ViU29ja2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNsb3NlIHRoZSBXZWJTb2NrZXQgY29ubmVjdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlZ2lzdGVyKGlkLCBzZXJ2aWNlVXJpLCByZWNlaXZlTWVzc2FnZUNhbGxGbiwgY29ubmVjdGVkQ2FsbEZuLCBwcm90b2NvbHMpXSguL1NZU19XZWJTb2NrZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVnaXN0ZXIgYSBXZWJTb2NrZXQgY29ubmVjdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlbmQoaWQsIGRhdGEsIGV4dGVuc2lvblV1aWQpXSguL1NZU19XZWJTb2NrZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2VuZCBkYXRhIHRvIHRoZSBXZWJTb2NrZXQgc2VydmVyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjbG9zZQoKIyBTWVNcX1dlYlNvY2tldC5jbG9zZSgpIG1ldGhvZAoKQ2xvc2UgdGhlIFdlYlNvY2tldCBjb25uZWN0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY2xvc2UoaWQ6IHN0cmluZywgY29kZT86IG51bWJlciwgcmVhc29uPzogc3RyaW5nLCBleHRlbnNpb25VdWlkPzogc3RyaW5nKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkN1c3RvbSBXZWJTb2NrZXQgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNvZGUKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOdW1lcmljIHN0YXR1cyBjb2RlLCBjb3JyZXNwb25kaW5nIHRvIHRoZSBjb2RlcyBhbGxvd2VkIGluIFtXZWJTb2NrZXQuQ2xvc2VFdmVudF0oaHR0cHM6Ly9kZXZlbG9wZXIubW96aWxsYS5vcmcvZG9jcy9XZWIvQVBJL0Nsb3NlRXZlbnQvY29kZSkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnJlYXNvbgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEEgaHVtYW4tcmVhZGFibGUgc3RyaW5nIGV4cGxhaW5pbmcgd2h5IHRoZSBjb25uZWN0aW9uIHdhcyBjbG9zZWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmV4dGVuc2lvblV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBFeHRlbnNpb24gVVVJRC4gR2VuZXJhbGx5IGl0IGRvZXMgbm90IG5lZWQgdG8gYmUgc3BlY2lmaWVkLiBJdCBvbmx5IG5lZWRzIHRvIGJlIHNwZWNpZmllZCBhcyBhbm90aGVyIGV4dGVuc2lvbidzIFVVSUQgd2hlbiB5b3UgbmVlZCB0byBvcGVyYXRlIG9uIGEgV2ViU29ja2V0IGNvbm5lY3Rpb24gZXN0YWJsaXNoZWQgYnkgYW5vdGhlciBleHRlbnNpb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgcmVxdWlyZXMgdGhlIHVzZXIgdG8gZW5hYmxlIHRoZSBleHRlbnNpb24gZXh0ZXJuYWwgaW50ZXJhY3Rpb24gcGVybWlzc2lvbiwgaWYgbm90IGVuYWJsZWQsIGl0IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YWI5rOo5YaM5LiA5p2h6L+e5o6l55So5LqO5ryU56S6CmVkYS5zeXNfV2ViU29ja2V0LnJlZ2lzdGVyKCflmInnq4vliJvnpLrkvotf5YWz6ZetJywgJ3dzOi8vMTI3LjAuMC4xOjQ5NjIwJywgKCkgPT4ge30sICgpID0+IHsKCWNvbnNvbGUubG9nKCfov57mjqXlt7Llu7rnq4snKTsKfSk7CgovLyAyLiDnrYnlvoXmj6HmiYvlrozmiJAKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKCi8vIDMuIOS7peOAjOato+W4uOWFs+mXreOAjeeKtuaAgeeggSAxMDAwIOWFs+mXrei/nuaOpe+8jOW5tumZhOW4puWOn+WboAplZGEuc3lzX1dlYlNvY2tldC5jbG9zZSgn5ZiJ56uL5Yib56S65L6LX+WFs+mXrScsIDEwMDAsICfmvJTnpLrlrozmr5UnKTsKY29uc29sZS5sb2coJ+W3suWFs+mXrei/nuaOpe+8iGNvZGUgMTAwMO+8iScpOwpgYGAKCiMjIyByZWdpc3RlcgoKIyBTWVNcX1dlYlNvY2tldC5yZWdpc3RlcigpIG1ldGhvZAoKUmVnaXN0ZXIgYSBXZWJTb2NrZXQgY29ubmVjdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlZ2lzdGVyKAoJaWQ6IHN0cmluZywKCXNlcnZpY2VVcmk6IHN0cmluZywKCXJlY2VpdmVNZXNzYWdlQ2FsbEZuPzogKGV2ZW50OiBNZXNzYWdlRXZlbnQ8YW55PikgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCgljb25uZWN0ZWRDYWxsRm4/OiAoKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKCXByb3RvY29scz86IHN0cmluZyB8IEFycmF5PHN0cmluZz4sCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpDdXN0b20gV2ViU29ja2V0IElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzZXJ2aWNlVXJpCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpXZWJTb2NrZXQgc2VydmljZSBVUkkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnJlY2VpdmVNZXNzYWdlQ2FsbEZuCgo8L3RkPjx0ZD4KCihldmVudDogTWVzc2FnZUV2ZW50Jmx0O2FueSZndDspID0mZ3Q7IHZvaWQgXHwgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgZnVuY3Rpb24gd2hlbiBhIG1lc3NhZ2UgaXMgcmVjZWl2ZWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNvbm5lY3RlZENhbGxGbgoKPC90ZD48dGQ+CgooKSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENhbGxiYWNrIGZ1bmN0aW9uIHdoZW4gdGhlIGNvbm5lY3Rpb24gaXMgZXN0YWJsaXNoZWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3RvY29scwoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU3ViLXByb3RvY29scwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpJdCBjYW4gYmUgdXNlZCB0byBkZXRlY3Qgd2hldGhlciB0aGUgV2ViU29ja2V0IGNvbm5lY3Rpb24gaXMgbm9ybWFsIGJlZm9yZSBleGVjdXRpb24sIGJ1dCBub3RlIHRoYXQgXCpcKmRvIG5vdCBhdHRlbXB0IGNvbm5lY3Rpb25zIHdpdGggdGhlIHNhbWUgSUQgYnV0IGRpZmZlcmVudCBwYXJhbWV0ZXJzXCpcKiwgYXMgdGhpcyB3aWxsIGNhdXNlIGNvbmZ1c2lvbjogaWYgYSBXZWJTb2NrZXQgY29ubmVjdGlvbiB3aXRoIHRoZSBzcGVjaWZpZWQgSUQgaXMgYWN0aXZlLCBjaGFuZ2VzIHRvIG90aGVyIHBhcmFtZXRlcnMgd2lsbCBub3QgYmUgYXBwbGllZAoKTm90ZTogVGhpcyBBUEkgcmVxdWlyZXMgdGhlIHVzZXIgdG8gZW5hYmxlIHRoZSBleHRlbnNpb24gZXh0ZXJuYWwgaW50ZXJhY3Rpb24gcGVybWlzc2lvbiwgaWYgbm90IGVuYWJsZWQsIGl0IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5rOo5YaM6L+e5o6l77yM5oyC5LiK44CM6L+e5o6l5oiQ5Yqf44CN5LiO44CM5pS25Yiw5raI5oGv44CN5Lik5Liq5Zue6LCDCmVkYS5zeXNfV2ViU29ja2V0LnJlZ2lzdGVyKCflmInnq4vliJvnpLrkvotf5rOo5YaMJywgJ3dzOi8vMTI3LjAuMC4xOjQ5NjIwJywgKGV2ZW50KSA9PiB7CgkvLyDmnI3liqHlmajmjqjpgIHnmoTmr4/mnaHmtojmga/pg73kvJrov5vlhaXov5nkuKrlm57osIPvvIhldmVudC5kYXRhIOaYr+a2iOaBr+WGheWuue+8iQoJY29uc29sZS5sb2coJ+aUtuWIsOacjeWKoeWZqOa2iOaBr++8micsIGV2ZW50LmRhdGEpOwp9LCAoKSA9PiB7Cgljb25zb2xlLmxvZygn6L+e5o6l5bey5bu656uLJyk7Cn0pOwoKLy8gMi4gcmVnaXN0ZXIg5piv5ZCM5q2l6LCD55So77yM5Y+q55m76K6w5oSP5Zu+77yM5o+h5omL6ZyA6KaB5LiA54K55pe26Ze077yM562J5b6F5Zue6LCD6Kem5Y+RCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxNTAwKSk7CgovLyAzLiDmvJTnpLrlrozmr5XlkI7lhbPpl63ov57mjqXvvIzpgb/lhY3mrovnlZkKZWRhLnN5c19XZWJTb2NrZXQuY2xvc2UoJ+WYieeri+WIm+ekuuS+i1/ms6jlhownKTsKY29uc29sZS5sb2coJ+W3suWFs+mXrei/nuaOpScpOwpgYGAKCiMjIyBzZW5kCgojIFNZU1xfV2ViU29ja2V0LnNlbmQoKSBtZXRob2QKClNlbmQgZGF0YSB0byB0aGUgV2ViU29ja2V0IHNlcnZlcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNlbmQoaWQ6IHN0cmluZywgZGF0YTogc3RyaW5nIHwgQmxvYiB8IEJ1ZmZlclNvdXJjZSwgZXh0ZW5zaW9uVXVpZD86IHN0cmluZyk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpDdXN0b20gV2ViU29ja2V0IElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpkYXRhCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBCbG9iIFx8IEJ1ZmZlclNvdXJjZQoKPC90ZD48dGQ+CgpEYXRhIHRvIHNlbmQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmV4dGVuc2lvblV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBFeHRlbnNpb24gVVVJRC4gR2VuZXJhbGx5IGl0IGRvZXMgbm90IG5lZWQgdG8gYmUgc3BlY2lmaWVkLiBJdCBvbmx5IG5lZWRzIHRvIGJlIHNwZWNpZmllZCBhcyBhbm90aGVyIGV4dGVuc2lvbidzIFVVSUQgd2hlbiB5b3UgbmVlZCB0byBvcGVyYXRlIG9uIGEgV2ViU29ja2V0IGNvbm5lY3Rpb24gZXN0YWJsaXNoZWQgYnkgYW5vdGhlciBleHRlbnNpb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgcmVxdWlyZXMgdGhlIHVzZXIgdG8gZW5hYmxlIHRoZSBleHRlbnNpb24gZXh0ZXJuYWwgaW50ZXJhY3Rpb24gcGVybWlzc2lvbiwgaWYgbm90IGVuYWJsZWQsIGl0IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5rOo5YaM6L+e5o6l77yI5pys5L6L55qE5qGl5o6l5pyN5Yqh5a+5IHBpbmcg5raI5oGv5ZueIHBvbmfvvIznlKjmnaXmvJTnpLrlrozmlbTmlLblj5Hlm57ot6/vvIkKZWRhLnN5c19XZWJTb2NrZXQucmVnaXN0ZXIoJ+WYieeri+WIm+ekuuS+i1/lj5HpgIEnLCAnd3M6Ly8xMjcuMC4wLjE6NDk2MjAnLCAoZXZlbnQpID0+IHsKCWNvbnNvbGUubG9nKCfmlLbliLDmnI3liqHlmajlm57lpI3vvJonLCBldmVudC5kYXRhKTsKfSwgKCkgPT4gewoJY29uc29sZS5sb2coJ+i/nuaOpeW3suW7uueriycpOwp9KTsKCi8vIDIuIOetieW+heaPoeaJi+WujOaIkAphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTUwMCkpOwoKLy8gMy4g5Y+R6YCB5pWw5o2u77yIZGF0YSDmlK/mjIHlrZfnrKbkuLLjgIFCbG9i44CBQnVmZmVyU291cmNl77yM6L+Z6YeM5Y+RIEpTT04g5a2X56ym5Liy77yJCmVkYS5zeXNfV2ViU29ja2V0LnNlbmQoJ+WYieeri+WIm+ekuuS+i1/lj5HpgIEnLCBKU09OLnN0cmluZ2lmeSh7IHR5cGU6ICdwaW5nJywgaWQ6ICflmInnq4vliJvnpLrkvotf5Y+R6YCBJyB9KSk7CgovLyA0LiDnrYnlvoXmnI3liqHlmajlm57lpI3ov5vlhaUgcmVjZWl2ZU1lc3NhZ2VDYWxsRm4KYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKCi8vIDUuIOa8lOekuuWujOavleWQjuWFs+mXrei/nuaOpQplZGEuc3lzX1dlYlNvY2tldC5jbG9zZSgn5ZiJ56uL5Yib56S65L6LX+WPkemAgScpOwpjb25zb2xlLmxvZygn5bey5YWz6Zet6L+e5o6lJyk7CmBgYAo=
+# SYS\_WebSocket class
+
+System / WebSocket class
+
+## Signature
+
+```typescript
+class SYS_WebSocket
+```
+
+## Remarks
+
+Interact with the WebSocket server
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[close(id, code, reason, extensionUuid)](./SYS_WebSocket.md)
+
+</td><td>
+
+</td><td>
+
+Close the WebSocket connection
+
+</td></tr>
+<tr><td>
+
+[register(id, serviceUri, receiveMessageCallFn, connectedCallFn, protocols)](./SYS_WebSocket.md)
+
+</td><td>
+
+</td><td>
+
+Register a WebSocket connection
+
+</td></tr>
+<tr><td>
+
+[send(id, data, extensionUuid)](./SYS_WebSocket.md)
+
+</td><td>
+
+</td><td>
+
+Send data to the WebSocket server
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### close
+
+# SYS\_WebSocket.close() method
+
+Close the WebSocket connection
+
+## Signature
+
+```typescript
+function close(id: string, code?: number, reason?: string, extensionUuid?: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Custom WebSocket ID
+
+</td></tr>
+<tr><td>
+
+code
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Numeric status code, corresponding to the codes allowed in [WebSocket.CloseEvent](https://developer.mozilla.org/docs/Web/API/CloseEvent/code)
+
+</td></tr>
+<tr><td>
+
+reason
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ A human-readable string explaining why the connection was closed
+
+</td></tr>
+<tr><td>
+
+extensionUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Extension UUID. Generally it does not need to be specified. It only needs to be specified as another extension's UUID when you need to operate on a WebSocket connection established by another extension
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 先注册一条连接用于演示
+eda.sys_WebSocket.register('嘉立创示例_关闭', 'ws://127.0.0.1:49620', () => {}, () => {
+	console.log('连接已建立');
+});
+
+// 2. 等待握手完成
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 以「正常关闭」状态码 1000 关闭连接，并附带原因
+eda.sys_WebSocket.close('嘉立创示例_关闭', 1000, '演示完毕');
+console.log('已关闭连接（code 1000）');
+```
+
+### register
+
+# SYS\_WebSocket.register() method
+
+Register a WebSocket connection
+
+## Signature
+
+```typescript
+function register(
+	id: string,
+	serviceUri: string,
+	receiveMessageCallFn?: (event: MessageEvent<any>) => void | Promise<void>,
+	connectedCallFn?: () => void | Promise<void>,
+	protocols?: string | Array<string>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Custom WebSocket ID
+
+</td></tr>
+<tr><td>
+
+serviceUri
+
+</td><td>
+
+string
+
+</td><td>
+
+WebSocket service URI
+
+</td></tr>
+<tr><td>
+
+receiveMessageCallFn
+
+</td><td>
+
+(event: MessageEvent&lt;any&gt;) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ Callback function when a message is received
+
+</td></tr>
+<tr><td>
+
+connectedCallFn
+
+</td><td>
+
+() =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ Callback function when the connection is established
+
+</td></tr>
+<tr><td>
+
+protocols
+
+</td><td>
+
+string \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Sub-protocols
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+It can be used to detect whether the WebSocket connection is normal before execution, but note that \*\*do not attempt connections with the same ID but different parameters\*\*, as this will cause confusion: if a WebSocket connection with the specified ID is active, changes to other parameters will not be applied
+
+Note: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 注册连接，挂上「连接成功」与「收到消息」两个回调
+eda.sys_WebSocket.register('嘉立创示例_注册', 'ws://127.0.0.1:49620', (event) => {
+	// 服务器推送的每条消息都会进入这个回调（event.data 是消息内容）
+	console.log('收到服务器消息：', event.data);
+}, () => {
+	console.log('连接已建立');
+});
+
+// 2. register 是同步调用，只登记意图，握手需要一点时间，等待回调触发
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 演示完毕后关闭连接，避免残留
+eda.sys_WebSocket.close('嘉立创示例_注册');
+console.log('已关闭连接');
+```
+
+### send
+
+# SYS\_WebSocket.send() method
+
+Send data to the WebSocket server
+
+## Signature
+
+```typescript
+function send(id: string, data: string | Blob | BufferSource, extensionUuid?: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Custom WebSocket ID
+
+</td></tr>
+<tr><td>
+
+data
+
+</td><td>
+
+string \| Blob \| BufferSource
+
+</td><td>
+
+Data to send
+
+</td></tr>
+<tr><td>
+
+extensionUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Extension UUID. Generally it does not need to be specified. It only needs to be specified as another extension's UUID when you need to operate on a WebSocket connection established by another extension
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 注册连接（本例的桥接服务对 ping 消息回 pong，用来演示完整收发回路）
+eda.sys_WebSocket.register('嘉立创示例_发送', 'ws://127.0.0.1:49620', (event) => {
+	console.log('收到服务器回复：', event.data);
+}, () => {
+	console.log('连接已建立');
+});
+
+// 2. 等待握手完成
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 发送数据（data 支持字符串、Blob、BufferSource，这里发 JSON 字符串）
+eda.sys_WebSocket.send('嘉立创示例_发送', JSON.stringify({ type: 'ping', id: '嘉立创示例_发送' }));
+
+// 4. 等待服务器回复进入 receiveMessageCallFn
+await new Promise(r => setTimeout(r, 1500));
+
+// 5. 演示完毕后关闭连接
+eda.sys_WebSocket.close('嘉立创示例_发送');
+console.log('已关闭连接');
+```

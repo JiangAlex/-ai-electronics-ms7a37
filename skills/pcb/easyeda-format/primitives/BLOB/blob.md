@@ -1,1 +1,44 @@
-IyBUTUJsb2IKCj4g6L+U5ZueIFtCTE9CIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0JMT0IubWQpCgojIyDlrprkuYkKCuS6jOi/m+WItuaVsOaNriBNRVRBIOexu+WeiwoK44CQaWQg6KeE5YiZIOKAlOKAlCAqKuWGheWuueWvu+WdgCoq44CRaWQgPSAqKmBzaGEyNTYoY29udGVudClgIOeahOWNgeWFrei/m+WItu+8jDY0IOWtl+espioq77ybCioq5ZOI5biM5a+56LGh5pivIGBjb250ZW50YCDljp/mlofvvIhkYXRhIFVSTCDlrZfnrKbkuLLvvInvvIzkuI3mmK/op6PnoIHlkI7nmoTkuozov5vliLYqKgrvvIjop4EgYHNoYTI1Nkhhc2goY29udGVudClg77yJ44CCCgrnlLHmraTmjqjlh7rkuInmnaHlrp7nlKjmgKfotKjvvJoKLSAqKuWQjOS4gOS7veWGheWuueW/heW+l+WQjOS4gOS4qiBpZCoqIOKAlOKAlCDnm5jkuIrkuI3kvJrkuLrlkIzkuIDlvKDlm77lrZjkuKTku73vvJsKLSAqKuaUueS4gOS4quWtl+iKgiBpZCDlsLHlj5gqKiDigJTigJQg6KaB5o2i5Zu+5bCx5YaZ5LiA5p2hKirmlrAgaWQg55qE5paw6KGMKirvvIzml6fooYzmjInmma7pgJrljp/lrZDliKDpmaTvvIjnva7nqbrkuLLvvInvvJsKLSDliKvnmoTlm77lhYPlvJXnlKjlroPml7YqKuWtmOeahOWwseaYr+i/meS4qiBpZCoq77yM5byV55So5b2i5oCB5Lik56eN77yaKirlpJbpk74qKiBgYmxvYjo8aWQ+YOOAgQogIOaIluaKiuaVtOS4qiBgZGF0YTpgIOS4sioq5YaF5bWMKirlnKjlrZfmrrXph4zvvIjop4HlkITlm77lhYMgYHBhdGhgIC8gYGZpbGxDb2xvcmAg55qEIGBAcGF0dGVybmDvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBmaWxlbmFtZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOaWh+S7tuWQjSB8CnwgY29udGVudCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOS6jOi/m+WItuWGheWuuSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG0tYmxvYi5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZpbGVuYW1lYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGNvbnRlbnRgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvQkxPQi90bS1ibG9iLm1kKQoK
+# TMBlob
+
+> 返回 [BLOB 图元索引](../../documents/BLOB.md)
+
+## 定义
+
+二进制数据 META 类型
+
+【id 规则 —— **内容寻址**】id = **`sha256(content)` 的十六进制，64 字符**；
+**哈希对象是 `content` 原文（data URL 字符串），不是解码后的二进制**
+（见 `sha256Hash(content)`）。
+
+由此推出三条实用性质：
+- **同一份内容必得同一个 id** —— 盘上不会为同一张图存两份；
+- **改一个字节 id 就变** —— 要换图就写一条**新 id 的新行**，旧行按普通原子删除（置空串）；
+- 别的图元引用它时**存的就是这个 id**，引用形态两种：**外链** `blob:<id>`、
+  或把整个 `data:` 串**内嵌**在字段里（见各图元 `path` / `fillColor` 的 `@pattern`）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| filename | `string` | ✓ | - | 文件名 |
+| content | `string` | ✓ | - | 二进制内容 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-blob.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `filename`: 必需字段 |
+| required | ERROR | `content`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/BLOB/tm-blob.md)
+

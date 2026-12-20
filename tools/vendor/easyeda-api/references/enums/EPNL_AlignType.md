@@ -1,1 +1,171 @@
-IyBFUE5MXF9BbGlnblR5cGUgZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrpnaLmnb/lm77lhYPlr7npvZDmlrnlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfQWxpZ25UeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpCT1RUT00KCjwvdGQ+PHRkPgoKYCdhbGlnbkJvdHRvbSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5bqV6YOo5a+56b2QCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpHUklECgo8L3RkPjx0ZD4KCmAnYWxpZ25HcmlkJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlr7npvZDnvZHmoLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkhPUklaT05UQUxcX0NFTlRFUgoKPC90ZD48dGQ+CgpgJ2FsaWduSG9yaXpvbnRhbENlbnRlcidgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5rC05bmz5bGF5LitCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpIT1JJWk9OVEFMXF9FUVVJRElTVEFOVAoKPC90ZD48dGQ+CgpgJ2FsaWduSG9yaXpvbnRhbEVxdWlkaXN0YW50J2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDmsLTlubPnrYnot50KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxFRlQKCjwvdGQ+PHRkPgoKYCdhbGlnbkxlZnQnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOW3puWvuem9kAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTEVGVFxfU0lERVxfRURHRVxfRVFVSURJU1RBTlQKCjwvdGQ+PHRkPgoKYCdhbGlnbkxlZnRTaWRlRWRnZUVxdWlkaXN0YW50J2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlt6bkvqfovrnnvJjnrYnot50KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClJJR0hUCgo8L3RkPjx0ZD4KCmAnYWxpZ25SaWdodCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Y+z5a+56b2QCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpUT1AKCjwvdGQ+PHRkPgoKYCdhbGlnblRvcCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6aG26YOo5a+56b2QCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpUT1BcX1NJREVcX0VER0VcX0VRVUlESVNUQU5UCgo8L3RkPjx0ZD4KCmAnYWxpZ25Ub3BTaWRlRWRnZUVxdWlkaXN0YW50J2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDpobbpg6jovrnnvJjnrYnot50KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClZFUlRJQ0FMXF9DRU5URVIKCjwvdGQ+PHRkPgoKYCdhbGlnblZlcnRpY2FsQ2VudGVyJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlnoLnm7TlsYXkuK0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClZFUlRJQ0FMXF9FUVVJRElTVEFOVAoKPC90ZD48dGQ+CgpgJ2FsaWduVmVydGljYWxFcXVpZGlzdGFudCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Z6C55u0562J6LedCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPNL\_AlignType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板图元对齐方式
+
+## Signature
+
+```typescript
+enum EPNL_AlignType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+BOTTOM
+
+</td><td>
+
+`'alignBottom'`
+
+</td><td>
+
+**_(ALPHA)_** 底部对齐
+
+</td></tr>
+<tr><td>
+
+GRID
+
+</td><td>
+
+`'alignGrid'`
+
+</td><td>
+
+**_(ALPHA)_** 对齐网格
+
+</td></tr>
+<tr><td>
+
+HORIZONTAL\_CENTER
+
+</td><td>
+
+`'alignHorizontalCenter'`
+
+</td><td>
+
+**_(ALPHA)_** 水平居中
+
+</td></tr>
+<tr><td>
+
+HORIZONTAL\_EQUIDISTANT
+
+</td><td>
+
+`'alignHorizontalEquidistant'`
+
+</td><td>
+
+**_(ALPHA)_** 水平等距
+
+</td></tr>
+<tr><td>
+
+LEFT
+
+</td><td>
+
+`'alignLeft'`
+
+</td><td>
+
+**_(ALPHA)_** 左对齐
+
+</td></tr>
+<tr><td>
+
+LEFT\_SIDE\_EDGE\_EQUIDISTANT
+
+</td><td>
+
+`'alignLeftSideEdgeEquidistant'`
+
+</td><td>
+
+**_(ALPHA)_** 左侧边缘等距
+
+</td></tr>
+<tr><td>
+
+RIGHT
+
+</td><td>
+
+`'alignRight'`
+
+</td><td>
+
+**_(ALPHA)_** 右对齐
+
+</td></tr>
+<tr><td>
+
+TOP
+
+</td><td>
+
+`'alignTop'`
+
+</td><td>
+
+**_(ALPHA)_** 顶部对齐
+
+</td></tr>
+<tr><td>
+
+TOP\_SIDE\_EDGE\_EQUIDISTANT
+
+</td><td>
+
+`'alignTopSideEdgeEquidistant'`
+
+</td><td>
+
+**_(ALPHA)_** 顶部边缘等距
+
+</td></tr>
+<tr><td>
+
+VERTICAL\_CENTER
+
+</td><td>
+
+`'alignVerticalCenter'`
+
+</td><td>
+
+**_(ALPHA)_** 垂直居中
+
+</td></tr>
+<tr><td>
+
+VERTICAL\_EQUIDISTANT
+
+</td><td>
+
+`'alignVerticalEquidistant'`
+
+</td><td>
+
+**_(ALPHA)_** 垂直等距
+
+</td></tr>
+</tbody></table>

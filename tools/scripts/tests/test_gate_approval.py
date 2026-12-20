@@ -1,1 +1,374 @@
-IiIiVGVzdHMgZm9yIGdhdGVfYXBwcm92ZS5weSBhbmQgdGhlIGdhdGUtYXBwcm92YWwgcGx1Z2luICh0ZW1wIGdpdCByZXBvLCBmYWtlIGdhdGV3YXkpLiIiIgppbXBvcnQgYXN5bmNpbwppbXBvcnQgaW1wb3J0bGliLnV0aWwKaW1wb3J0IGpzb24KaW1wb3J0IHNodXRpbAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGVzIGltcG9ydCBTaW1wbGVOYW1lc3BhY2UKCmltcG9ydCBweXRlc3QKClRPT0xTID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0KUkVBTF9ST09UID0gVE9PTFMucGFyZW50CgoKZGVmIGxvYWQobmFtZSwgcGF0aCk6CiAgICBzcGVjID0gaW1wb3J0bGliLnV0aWwuc3BlY19mcm9tX2ZpbGVfbG9jYXRpb24obmFtZSwgcGF0aCkKICAgIG1vZCA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKICAgIHNwZWMubG9hZGVyLmV4ZWNfbW9kdWxlKG1vZCkKICAgIHJldHVybiBtb2QKCgpAcHl0ZXN0LmZpeHR1cmUKZGVmIGdhKHRtcF9wYXRoLCBtb25rZXlwYXRjaCk6CiAgICBtb2QgPSBsb2FkKCJnYXRlX2FwcHJvdmUiLCBUT09MUyAvICJzY3JpcHRzIiAvICJnYXRlX2FwcHJvdmUucHkiKQogICAgcm9vdCA9IHRtcF9wYXRoIC8gIndzIgogICAgcHJvaiA9IHJvb3QgLyAicHJvamVjdHMiIC8gInAxIgogICAgc2h1dGlsLmNvcHl0cmVlKFJFQUxfUk9PVCAvICJwcm9qZWN0cyIgLyAiUFJPSkVDVF9URU1QTEFURSIsIHByb2opCiAgICBzdWJwcm9jZXNzLnJ1bihbImdpdCIsICJpbml0IiwgIi1xIiwgc3RyKHJvb3QpXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFsiZ2l0IiwgIi1DIiwgc3RyKHJvb3QpLCAiYWRkIiwgIi4iXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFsiZ2l0IiwgIi1DIiwgc3RyKHJvb3QpLCAiLWMiLCAidXNlci5uYW1lPXQiLCAiLWMiLCAidXNlci5lbWFpbD10QHQiLAogICAgICAgICAgICAgICAgICAgICJjb21taXQiLCAiLXFtIiwgImluaXQiXSwgY2hlY2s9VHJ1ZSkKICAgIG1vbmtleXBhdGNoLnNldGF0dHIobW9kLCAiUk9PVCIsIHJvb3QpCiAgICBtb25rZXlwYXRjaC5zZXRhdHRyKG1vZCwgIlBST0pFQ1RTIiwgcm9vdCAvICJwcm9qZWN0cyIpCiAgICBtb25rZXlwYXRjaC5zZXRhdHRyKG1vZCwgIlBNX0VOViIsIHRtcF9wYXRoIC8gIm5vLmVudiIpCiAgICByZXR1cm4gbW9kLCByb290LCBwcm9qCgoKZGVmIGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgZ2F0ZSk6CiAgICByb3dzID0gbW9kLnBhcnNlX3Jvd3MoKHByb2ogLyAiR0FURVMubWQiKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICByZXR1cm4gcm93c1tnYXRlXVsxXQoKCmRlZiBzZXRfY2VsbHMobW9kLCBwcm9qLCBnYXRlLCBldmlkZW5jZT0iIiwgb3Blbl9pdGVtcz0iIik6CiAgICBmID0gcHJvaiAvICJHQVRFUy5tZCIKICAgIHRleHQgPSBmLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQogICAgaSwgY2VsbHMgPSBtb2QucGFyc2Vfcm93cyh0ZXh0KVtnYXRlXQogICAgY2VsbHNbbW9kLkNPTF9FVklERU5DRV0sIGNlbGxzW21vZC5DT0xfT1BFTl0gPSBldmlkZW5jZSwgb3Blbl9pdGVtcwogICAgbGluZXMgPSB0ZXh0LnNwbGl0bGluZXMoKQogICAgbGluZXNbaV0gPSAifCAiICsgIiB8ICIuam9pbihjZWxscykgKyAiIHwiCiAgICBmLndyaXRlX3RleHQoIlxuIi5qb2luKGxpbmVzKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCgoKZGVmIHJlYWR5KG1vZCwgcHJvaiwgZ2F0ZSk6CiAgICAiIiJNYWtlIGEgZ2F0ZSBhcHByb3ZhYmxlOiByZXZpZXcgcGFja2FnZSArIG9uZSBldmlkZW5jZSBmaWxlICsgbm8gb3BlbiBpdGVtcy4iIiIKICAgIChwcm9qIC8gInJldmlld3MiIC8gZiJnYXRlX3Jldmlld197Z2F0ZX1fdjAuMV8yMDI2MTIwNy5tZCIpLndyaXRlX3RleHQoInJldmlldyIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBldiA9IHByb2ogLyAiMDBfcmVxdWlyZW1lbnRzIiAvIGYicmVxX3tnYXRlfV92MC4xXzIwMjYxMjA3Lm1kIgogICAgZXYud3JpdGVfdGV4dCgicmVxIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIHNldF9jZWxscyhtb2QsIHByb2osIGdhdGUsIGV2aWRlbmNlPWYiMDBfcmVxdWlyZW1lbnRzL3tldi5uYW1lfe+8iOiqquaYju+8iSIpCgoKZGVmIHRlc3RfYXBwcm92ZV9nMF91cGRhdGVzX3Jvd19sb2dfYW5kX2NvbW1pdChnYSk6CiAgICBtb2QsIHJvb3QsIHByb2ogPSBnYQogICAgcmVhZHkobW9kLCBwcm9qLCAiRzAiKQogICAgbXNnID0gbW9kLmFwcHJvdmUoInAxIiwgImcwIiwgdmlhPSJjbGktdHR5IikKICAgIGFzc2VydCBtc2cuc3RhcnRzd2l0aCgi4pyFIikgYW5kICJyZXFfRzBfdjAuMV8yMDI2MTIwNy5tZCIgaW4gbXNnCiAgICBjZWxscyA9IGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgIkcwIikKICAgIGFzc2VydCBjZWxsc1szXSA9PSAi5bey5om55YeGIiBhbmQgY2VsbHNbNF0gPT0gIkFsZXggQ2hpYW5nIiBhbmQgY2VsbHNbNV0KICAgIGFzc2VydCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMSIpWzNdID09ICLlvoXmibnlh4YiCiAgICBsb2cgPSBbanNvbi5sb2FkcyhsKSBmb3IgbCBpbiAocHJvaiAvICJsb2dzIiAvICJnYXRlX2FwcHJvdmFscy5qc29ubCIpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKV0KICAgIGFzc2VydCBsb2dbMF1bImdhdGUiXSA9PSAiRzAiIGFuZCBsb2dbMF1bInZpYSJdID09ICJjbGktdHR5IiBhbmQgbG9nWzBdWyJmb3JjZWQiXSBpcyBGYWxzZQogICAgYXNzZXJ0IGxvZ1swXVsicmV2aWV3Il0gPT0gInJldmlld3MvZ2F0ZV9yZXZpZXdfRzBfdjAuMV8yMDI2MTIwNy5tZCIgYW5kIGxvZ1swXVsicmV2aWV3X3NoYTI1NiJdCiAgICBhc3NlcnQgbG9nWzBdWyJldmlkZW5jZSJdID09IFt7InBhdGgiOiAiMDBfcmVxdWlyZW1lbnRzL3JlcV9HMF92MC4xXzIwMjYxMjA3Lm1kIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAic2hhMjU2IjogbW9kLnNoYTI1Nihwcm9qIC8gIjAwX3JlcXVpcmVtZW50cy9yZXFfRzBfdjAuMV8yMDI2MTIwNy5tZCIpfV0KICAgIG91dCA9IHN1YnByb2Nlc3MucnVuKFsiZ2l0IiwgIi1DIiwgc3RyKHJvb3QpLCAibG9nIiwgIi0xIiwgIi0tZm9ybWF0PSVhbnwlcyJdLAogICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKQogICAgYXNzZXJ0IG91dCA9PSAiQWxleCBDaGlhbmd8cDE6IEcwIGFwcHJvdmVkIGJ5IG93bmVyIChjbGktdHR5KSIKICAgIGxpbmVzID0gKHByb2ogLyAiR0FURVMubWQiKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04Iikuc3BsaXRsaW5lcygpCiAgICBoZWFkZXIgPSBuZXh0KGwgZm9yIGwgaW4gbGluZXMgaWYgbC5zdGFydHN3aXRoKCJ8IOmXnOWNoSIpKQogICAgZzAgPSBuZXh0KGwgZm9yIGwgaW4gbGluZXMgaWYgbC5zdGFydHN3aXRoKCJ8IEcwIikpCiAgICBhc3NlcnQgaGVhZGVyLmNvdW50KCJ8IikgPT0gZzAuY291bnQoInwiKQoKCmRlZiB0ZXN0X2Jsb2NrZXJzX3JlZnVzZV90aGVuX2ZvcmNlKGdhKToKICAgIG1vZCwgXywgcHJvaiA9IGdhCiAgICBzZXRfY2VsbHMobW9kLCBwcm9qLCAiRzAiLCBldmlkZW5jZT0iMDBfcmVxdWlyZW1lbnRzL21pc3NpbmdfdjAuMS5tZCIsIG9wZW5faXRlbXM9IlExIOS+m+mbuyIpCiAgICB3aXRoIHB5dGVzdC5yYWlzZXMobW9kLkdhdGVFcnJvcikgYXMgZToKICAgICAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InRlbGVncmFtIikKICAgIG1zZyA9IHN0cihlLnZhbHVlKQogICAgYXNzZXJ0ICLmspLmnInlr6nmoLjljIUiIGluIG1zZyBhbmQgIuaJvuS4jeWIsCIgaW4gbXNnIGFuZCAi5b6F56K66KqN5LqL6aCFIiBpbiBtc2cgYW5kICItLWZvcmNlIiBpbiBtc2cKICAgIGFzc2VydCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpWzNdID09ICLlvoXmibnlh4YiCiAgICBvdXQgPSBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InRlbGVncmFtIiwgZm9yY2U9VHJ1ZSkKICAgIGFzc2VydCAi5by35Yi25om55YeGIiBpbiBvdXQKICAgIGVudHJ5ID0ganNvbi5sb2FkcygocHJvaiAvICJsb2dzIiAvICJnYXRlX2FwcHJvdmFscy5qc29ubCIpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKVswXSkKICAgIGFzc2VydCBlbnRyeVsiZm9yY2VkIl0gaXMgVHJ1ZSBhbmQgZW50cnlbIm9wZW5faXRlbXMiXSA9PSAiUTEg5L6b6Zu7IiBhbmQgbGVuKGVudHJ5WyJibG9ja2VycyJdKSA9PSAzCgoKZGVmIHRlc3Rfc2hvd19saXN0c19maWxlc19nbG9ic19hbmRfbWVhbmluZyhnYSk6CiAgICBtb2QsIF8sIHByb2ogPSBnYQogICAgZCA9IHByb2ogLyAiMDFfcmVzZWFyY2giIC8gImRyYWZ0cyIKICAgIGZvciBuIGluICgicGFydF9sb29rdXBfc2VhcmNoX0FfMS5tZCIsICJwYXJ0X2xvb2t1cF9zZWFyY2hfQl8yLm1kIik6CiAgICAgICAgKGQgLyBuKS53cml0ZV90ZXh0KG4sIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBhYnNfcGF0aCA9IGYie3Byb2p9LzAxX3Jlc2VhcmNoL2RyYWZ0cy9wYXJ0X2xvb2t1cF9zZWFyY2hfQV8xLm1kIgogICAgc2V0X2NlbGxzKG1vZCwgcHJvaiwgIkcwIiwgZXZpZGVuY2U9ZiJge2Fic19wYXRofWDvvJswMV9yZXNlYXJjaC9kcmFmdHMvcGFydF9sb29rdXBfc2VhcmNoXyoubWTvvIjluqvvvIkiKQogICAgb3V0ID0gbW9kLnNob3coInAxIiwgIkcwIikKICAgIGFzc2VydCAi55Si5ZOB6KaB5YGa5oiQ5LuA6bq85qij5a2QIiBpbiBvdXQKICAgIGFzc2VydCBvdXQuY291bnQoInBhcnRfbG9va3VwX3NlYXJjaF9BXzEubWQiKSA9PSAxIGFuZCAicGFydF9sb29rdXBfc2VhcmNoX0JfMi5tZCIgaW4gb3V0CiAgICBhc3NlcnQgIuaykuacieWvqeaguOWMhSIgaW4gb3V0IGFuZCAi5Y+v5Lul5om55YeGIiBub3QgaW4gb3V0CiAgICByZWFkeShtb2QsIHByb2osICJHMCIpCiAgICBhc3NlcnQgIuKckyDlj6/ku6Xmibnlh4YiIGluIG1vZC5zaG93KCJwMSIsICJHMCIpCgoKZGVmIHRlc3RfbWFya2Rvd25fYm9sZF9pbl9ldmlkZW5jZV9jZWxsKGdhKToKICAgICIiIlJlZ3Jlc3Npb24gMjAyNi0xMi0wODogJyoqJyAoTWFya2Rvd24gYm9sZCkgY3Jhc2hlZCBnbG9iIG9uIFB5dGhvbiAzLjExIGluIHRoZSBnYXRld2F5LiIiIgogICAgbW9kLCBfLCBwcm9qID0gZ2EKICAgIGQgPSBwcm9qIC8gIjAyX3NjaGVtYXRpYyIgLyAiZHJhZnRzIgogICAgKGQgLyAiYmxvY2tfdjAuMS5tZCIpLndyaXRlX3RleHQoImIiLCBlbmNvZGluZz0idXRmLTgiKQogICAgKHByb2ogLyAiMDFfcmVzZWFyY2giIC8gImRyYWZ0cyIgLyAid3MyOF9hcmNoLmh0bWwiKS53cml0ZV90ZXh0KCJoIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIHNldF9jZWxscyhtb2QsIHByb2osICJHMCIsIGV2aWRlbmNlPSLlr6nmoLjljIUqKu+8mzAyX3NjaGVtYXRpYy9kcmFmdHMvYmxvY2tfdjAuMS5tZO+8iCoq6aCI5Y2H54mIKirvvInvvJsiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICIqKjAxX3Jlc2VhcmNoL2RyYWZ0cy9wYXJ0XyoubWQqKu+8m2AwMV9yZXNlYXJjaC9kcmFmdHMvd3MyOF9hcmNoLmh0bWxgIikKICAgIGZpbGVzID0gZGljdChtb2QuZXZpZGVuY2VfZmlsZXMocHJvaiwgbW9kLmdhdGVfc3RhdHVzX2NlbGxzKHByb2osICJHMCIpW21vZC5DT0xfRVZJREVOQ0VdKQogICAgICAgICAgICAgICAgIGlmIGhhc2F0dHIobW9kLCAiZ2F0ZV9zdGF0dXNfY2VsbHMiKSBlbHNlCiAgICAgICAgICAgICAgICAgbW9kLmV2aWRlbmNlX2ZpbGVzKHByb2osIGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgIkcwIilbbW9kLkNPTF9FVklERU5DRV0pKQogICAgYXNzZXJ0IGZpbGVzWyIwMl9zY2hlbWF0aWMvZHJhZnRzL2Jsb2NrX3YwLjEubWQiXSBpcyBub3QgTm9uZQogICAgYXNzZXJ0IGZpbGVzWyIwMV9yZXNlYXJjaC9kcmFmdHMvd3MyOF9hcmNoLmh0bWwiXSBpcyBub3QgTm9uZQogICAgYXNzZXJ0ICIwMV9yZXNlYXJjaC9kcmFmdHMvcGFydF8qLm1kIiBpbiBmaWxlcyAgIyBnbG9iIHdpdGggbm8gbWF0Y2gg4oaSIGxpc3RlZCBhcyBtaXNzaW5nCiAgICBhc3NlcnQgIuaJvuS4jeWIsCIgaW4gbW9kLnNob3coInAxIiwgIkcwIikKCgpkZWYgdGVzdF9vcmRlcl9lbmZvcmNlZF9ldmVuX3dpdGhfZm9yY2VfYW5kX2lkZW1wb3RlbnQoZ2EpOgogICAgbW9kLCBfLCBwcm9qID0gZ2EKICAgIHJlYWR5KG1vZCwgcHJvaiwgIkcxIikKICAgIHdpdGggcHl0ZXN0LnJhaXNlcyhtb2QuR2F0ZUVycm9yLCBtYXRjaD0i5YmN5LiA6ZecIEcwIOmChOaykuaJueWHhiIpOgogICAgICAgIG1vZC5hcHByb3ZlKCJwMSIsICJHMSIsIHZpYT0iY2xpLXR0eSIsIGZvcmNlPVRydWUpCiAgICByZWFkeShtb2QsIHByb2osICJHMCIpCiAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InRlbGVncmFtIiwgZXZpZGVuY2U9eyJ0ZWxlZ3JhbV9tZXNzYWdlX2lkIjogIjQyIiwgIm90aGVyIjogIngifSkKICAgIGFzc2VydCAi5rKS5pyJ6K6K5pu0IiBpbiBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InRlbGVncmFtIikKICAgIGFzc2VydCBtb2QuYXBwcm92ZSgicDEiLCAiRzEiLCB2aWE9InRlbGVncmFtIikuc3RhcnRzd2l0aCgi4pyFIikKCgpkZWYgdGVzdF90ZWxlZ3JhbV9ldmlkZW5jZV9rZXB0X29ubHlfdGVsZWdyYW1fa2V5cyhnYSk6CiAgICBtb2QsIF8sIHByb2ogPSBnYQogICAgcmVhZHkobW9kLCBwcm9qLCAiRzAiKQogICAgbW9kLmFwcHJvdmUoInAxIiwgIkcwIiwgdmlhPSJ0ZWxlZ3JhbSIsIGV2aWRlbmNlPXsidGVsZWdyYW1fbWVzc2FnZV9pZCI6ICI0MiIsICJldmlsIjogIngifSkKICAgIGUgPSBqc29uLmxvYWRzKChwcm9qIC8gImxvZ3MiIC8gImdhdGVfYXBwcm92YWxzLmpzb25sIikucmVhZF90ZXh0KCkuc3BsaXRsaW5lcygpWzBdKQogICAgYXNzZXJ0IGVbInRlbGVncmFtX21lc3NhZ2VfaWQiXSA9PSAiNDIiIGFuZCAiZXZpbCIgbm90IGluIGUKCgpkZWYgdGVzdF9iYWRfaW5wdXRzKGdhKToKICAgIG1vZCwgXywgXyA9IGdhCiAgICBmb3IgcHJvaiwgZ2F0ZSBpbiBbKCIuLi9ldGMiLCAiRzAiKSwgKCJQUk9KRUNUX1RFTVBMQVRFIiwgIkcwIiksICgiX3giLCAiRzAiKSwgKCJub3BlIiwgIkcwIiksCiAgICAgICAgICAgICAgICAgICAgICAgKCJwMSIsICJHNyIpLCAoInAxIiwgIlgiKV06CiAgICAgICAgd2l0aCBweXRlc3QucmFpc2VzKG1vZC5HYXRlRXJyb3IpOgogICAgICAgICAgICBtb2QuYXBwcm92ZShwcm9qLCBnYXRlLCB2aWE9ImNsaS10dHkiKQogICAgd2l0aCBweXRlc3QucmFpc2VzKG1vZC5HYXRlRXJyb3IpOgogICAgICAgIG1vZC5hcHByb3ZlKCJwMSIsICJHMCIsIHZpYT0iYWdlbnQiKQoKCmRlZiB0ZXN0X3N0YXR1c19mbGFnc19tYW51YWxfYXBwcm92YWwoZ2EpOgogICAgbW9kLCBfLCBwcm9qID0gZ2EKICAgIGYgPSBwcm9qIC8gIkdBVEVTLm1kIgogICAgZi53cml0ZV90ZXh0KGYucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpLnJlcGxhY2UoCiAgICAgICAgInwgRzAgfCDnlKLlk4HpnIDmsYLoiIfopo/moLwgfCDkuI3lj6/plovlp4vmraPlvI/pm7vot6/oqK3oqIggfCDlvoXmibnlh4YgfCIsCiAgICAgICAgInwgRzAgfCDnlKLlk4HpnIDmsYLoiIfopo/moLwgfCDkuI3lj6/plovlp4vmraPlvI/pm7vot6/oqK3oqIggfCDlt7Lmibnlh4YgfCIpLCBlbmNvZGluZz0idXRmLTgiKQogICAgYXNzZXJ0ICLmspLmnInmibnlh4bntIDpjIQiIGluIG1vZC5zdGF0dXMoInAxIikKCgpkZWYgdGVzdF9jbGlfd2l0aG91dF90dHlfaXNfcmVmdXNlZChnYSwgbW9ua2V5cGF0Y2gsIGNhcHN5cyk6CiAgICBtb2QsIF8sIHByb2ogPSBnYQogICAgbW9ua2V5cGF0Y2guc2V0YXR0cihtb2Qub3MsICJvcGVuIiwgbGFtYmRhICphLCAqKms6IChfIGZvciBfIGluICgpKS50aHJvdyhPU0Vycm9yKCJubyB0dHkiKSkpCiAgICBhc3NlcnQgbW9kLm1haW4oWyJhcHByb3ZlIiwgInAxIiwgIkcwIl0pID09IDIKICAgIGFzc2VydCAi5rKS5pyJ57WC56uv5qmfIiBpbiBjYXBzeXMucmVhZG91dGVycigpLmVycgogICAgYXNzZXJ0IGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgIkcwIilbM10gPT0gIuW+heaJueWHhiIKCgojIC0tLS0gcGx1Z2luIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKY2xhc3MgRmFrZUV2ZW50OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHRleHQsIHVzZXJfaWQ9IjEwOTI5NDQ1OTMiLCBpc19ib3Q9RmFsc2UsIGNoYXRfaWQ9Ii0xMDAiKToKICAgICAgICBzZWxmLnRleHQgPSB0ZXh0CiAgICAgICAgc2VsZi5tZXNzYWdlX2lkID0gIjciCiAgICAgICAgc2VsZi5zb3VyY2UgPSBTaW1wbGVOYW1lc3BhY2UocGxhdGZvcm09U2ltcGxlTmFtZXNwYWNlKHZhbHVlPSJ0ZWxlZ3JhbSIpLCB1c2VyX2lkPXVzZXJfaWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNfYm90PWlzX2JvdCwgY2hhdF9pZD1jaGF0X2lkLCB0aHJlYWRfaWQ9IjEiLCBjaGF0X3R5cGU9Imdyb3VwIikKCiAgICBkZWYgaXNfY29tbWFuZChzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi50ZXh0LnN0YXJ0c3dpdGgoIi8iKQoKICAgIGRlZiBnZXRfY29tbWFuZChzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi50ZXh0LnNwbGl0KClbMF1bMTpdLnNwbGl0KCJAIilbMF0ubG93ZXIoKQoKICAgIGRlZiBnZXRfY29tbWFuZF9hcmdzKHNlbGYpOgogICAgICAgIHJldHVybiBzZWxmLnRleHQuc3BsaXQoTm9uZSwgMSlbMV0gaWYgIiAiIGluIHNlbGYudGV4dCBlbHNlICIiCgoKY2xhc3MgRmFrZUFkYXB0ZXI6CiAgICBkZWYgX19pbml0X18oc2VsZik6CiAgICAgICAgc2VsZi5zZW50ID0gW10KCiAgICBhc3luYyBkZWYgc2VuZChzZWxmLCBjaGF0X2lkLCB0ZXh0LCByZXBseV90bz1Ob25lLCBtZXRhZGF0YT1Ob25lKToKICAgICAgICBzZWxmLnNlbnQuYXBwZW5kKChjaGF0X2lkLCB0ZXh0LCByZXBseV90bykpCgoKY2xhc3MgRmFrZUdhdGV3YXk6CiAgICBkZWYgX19pbml0X18oc2VsZik6CiAgICAgICAgc2VsZi5hZGFwdGVyID0gRmFrZUFkYXB0ZXIoKQoKICAgIGRlZiBfYWRhcHRlcl9mb3Jfc291cmNlKHNlbGYsIHNvdXJjZSk6CiAgICAgICAgcmV0dXJuIHNlbGYuYWRhcHRlcgoKICAgIGRlZiBfdGhyZWFkX21ldGFkYXRhX2Zvcl9zb3VyY2Uoc2VsZiwgc291cmNlKToKICAgICAgICByZXR1cm4geyJ0aHJlYWRfaWQiOiBzb3VyY2UudGhyZWFkX2lkfQoKCkBweXRlc3QuZml4dHVyZQpkZWYgcGx1Z2luKGdhLCBtb25rZXlwYXRjaCk6CiAgICBtb2QsIHJvb3QsIHByb2ogPSBnYQogICAgcGwgPSBsb2FkKCJnYXRlX2FwcHJvdmFsX3BsdWdpbiIsIFRPT0xTIC8gInBsdWdpbnMiIC8gImdhdGUtYXBwcm92YWwiIC8gIl9faW5pdF9fLnB5IikKICAgIG1vbmtleXBhdGNoLnNldGF0dHIocGwsICJfbG9hZF9nYXRlX21vZHVsZSIsIGxhbWJkYTogbW9kKQogICAgbW9ua2V5cGF0Y2guc2V0ZW52KCJURUxFR1JBTV9IT01FX0NIQU5ORUwiLCAiLTEwMCIpCiAgICByZXR1cm4gcGwsIG1vZCwgcHJvagoKCmRlZiBydW5faG9vayhwbCwgZXZlbnQpOgogICAgZ3cgPSBGYWtlR2F0ZXdheSgpCgogICAgYXN5bmMgZGVmIGdvKCk6CiAgICAgICAgciA9IHBsLmdhdGVfaG9vayhldmVudCwgZ2F0ZXdheT1ndykKICAgICAgICBhd2FpdCBhc3luY2lvLnNsZWVwKDAuMykKICAgICAgICByZXR1cm4gcgogICAgcmV0dXJuIGFzeW5jaW8ucnVuKGdvKCkpLCBndy5hZGFwdGVyLnNlbnQKCgpkZWYgdGVzdF9wbHVnaW5fb3duZXJfYXBwcm92ZXMocGx1Z2luKToKICAgIHBsLCBtb2QsIHByb2ogPSBwbHVnaW4KICAgIHJlYWR5KG1vZCwgcHJvaiwgIkcwIikKICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZUBUd1BhUGEwMl9ib3QgYXBwcm92ZSBwMSBHMCIpKQogICAgYXNzZXJ0IHJbImFjdGlvbiJdID09ICJza2lwIgogICAgYXNzZXJ0IHNlbnQgYW5kIHNlbnRbMF1bMV0uc3RhcnRzd2l0aCgi4pyFIikgYW5kIHNlbnRbMF1bMl0gPT0gIjciCiAgICBlID0ganNvbi5sb2FkcygocHJvaiAvICJsb2dzIiAvICJnYXRlX2FwcHJvdmFscy5qc29ubCIpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKVswXSkKICAgIGFzc2VydCBlWyJ2aWEiXSA9PSAidGVsZWdyYW0iIGFuZCBlWyJ0ZWxlZ3JhbV91c2VyX2lkIl0gPT0gIjEwOTI5NDQ1OTMiCgoKZGVmIHRlc3RfcGx1Z2luX3Nob3dfYW5kX2ZvcmNlKHBsdWdpbik6CiAgICBwbCwgbW9kLCBwcm9qID0gcGx1Z2luCiAgICByLCBzZW50ID0gcnVuX2hvb2socGwsIEZha2VFdmVudCgiL2dhdGUgc2hvdyBwMSBHMCIpKQogICAgYXNzZXJ0ICLmspLmnInlr6nmoLjljIUiIGluIHNlbnRbMF1bMV0KICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZSBhcHByb3ZlIHAxIEcwIikpCiAgICBhc3NlcnQgc2VudFswXVsxXS5zdGFydHN3aXRoKCLinYwg6YKE5LiN6IO95om55YeGIikKICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZSBhcHByb3ZlIHAxIEcwIC0tZm9yY2UiKSkKICAgIGFzc2VydCBzZW50WzBdWzFdLnN0YXJ0c3dpdGgoIuKchSIpIGFuZCAi5by35Yi25om55YeGIiBpbiBzZW50WzBdWzFdCiAgICByLCBzZW50ID0gcnVuX2hvb2socGwsIEZha2VFdmVudCgiL2dhdGUgYXBwcm92ZSBwMSBHMSAtLXllcyIpKQogICAgYXNzZXJ0ICLnlKjms5UiIGluIHNlbnRbMF1bMV0KCgpkZWYgdGVzdF9wbHVnaW5fcmVqZWN0c19ub25fb3duZXJfYm90X2FuZF9vdGhlcl9jaGF0KHBsdWdpbik6CiAgICBwbCwgbW9kLCBwcm9qID0gcGx1Z2luCiAgICBmb3IgZXYgaW4gKEZha2VFdmVudCgiL2dhdGUgYXBwcm92ZSBwMSBHMCIsIHVzZXJfaWQ9Ijk5OSIpLAogICAgICAgICAgICAgICBGYWtlRXZlbnQoIi9nYXRlIGFwcHJvdmUgcDEgRzAiLCBpc19ib3Q9VHJ1ZSksCiAgICAgICAgICAgICAgIEZha2VFdmVudCgiL2dhdGUgYXBwcm92ZSBwMSBHMCIsIGNoYXRfaWQ9Ii01NTUiKSk6CiAgICAgICAgciwgc2VudCA9IHJ1bl9ob29rKHBsLCBldikKICAgICAgICBhc3NlcnQgclsiYWN0aW9uIl0gPT0gInNraXAiIGFuZCBzZW50ID09IFtdCiAgICBhc3NlcnQgZ2F0ZV9zdGF0dXMobW9kLCBwcm9qLCAiRzAiKVszXSA9PSAi5b6F5om55YeGIgoKCmRlZiB0ZXN0X3BsdWdpbl9pZ25vcmVzX290aGVyX21lc3NhZ2VzX2FuZF9zaG93c191c2FnZShwbHVnaW4pOgogICAgcGwsIF8sIF8gPSBwbHVnaW4KICAgIGFzc2VydCBwbC5nYXRlX2hvb2soRmFrZUV2ZW50KCJoZWxsbyIpLCBnYXRld2F5PUZha2VHYXRld2F5KCkpIGlzIE5vbmUKICAgIGFzc2VydCBwbC5nYXRlX2hvb2soRmFrZUV2ZW50KCIvYXBwcm92ZSIpLCBnYXRld2F5PUZha2VHYXRld2F5KCkpIGlzIE5vbmUKICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZSIpKQogICAgYXNzZXJ0ICLnlKjms5UiIGluIHNlbnRbMF1bMV0KICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZSBzdGF0dXMgcDEiKSkKICAgIGFzc2VydCAiRzA6IOW+heaJueWHhiIgaW4gc2VudFswXVsxXQoKCiMgLS0tLSBQTSBhcHByb3ZhbCAoRzAtRzUpIGFuZCBvd25lciByZXZva2UsIDIwMjYtMTItMTAgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIGdpdF9sYXN0KHJvb3QpOgogICAgcmV0dXJuIHN1YnByb2Nlc3MucnVuKFsiZ2l0IiwgIi1DIiwgc3RyKHJvb3QpLCAibG9nIiwgIi0xIiwgIi0tZm9ybWF0PSVhbnwlcyJdLAogICAgICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKCgpkZWYgdGVzdF9wbV9hcHByb3Zlc193aXRoX3JlcG9ydF9hbmRfYm90X2NvbW1pdChnYSk6CiAgICBtb2QsIHJvb3QsIHByb2ogPSBnYQogICAgcmVhZHkobW9kLCBwcm9qLCAiRzAiKQogICAgbXNnID0gbW9kLmFwcHJvdmUoInAxIiwgIkcwIiwgdmlhPSJwbSIpCiAgICBhc3NlcnQgbXNnLnN0YXJ0c3dpdGgoIuKchSIpIGFuZCBtb2QuUE1fTkFNRSBpbiBtc2cgYW5kICIvZ2F0ZSByZXZva2UgcDEgRzAiIGluIG1zZwogICAgY2VsbHMgPSBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpCiAgICBhc3NlcnQgY2VsbHNbM10gPT0gIuW3suaJueWHhiIgYW5kIGNlbGxzWzRdID09IG1vZC5QTV9OQU1FCiAgICBlID0ganNvbi5sb2FkcygocHJvaiAvICJsb2dzIiAvICJnYXRlX2FwcHJvdmFscy5qc29ubCIpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKVstMV0pCiAgICBhc3NlcnQgZVsiYnkiXSA9PSBtb2QuUE1fTkFNRSBhbmQgZVsidmlhIl0gPT0gInBtIiBhbmQgZVsiZm9yY2VkIl0gaXMgRmFsc2UKICAgIHJlcG9ydCA9IHByb2ogLyBlWyJyZXBvcnQiXQogICAgYXNzZXJ0IHJlcG9ydC5pc19maWxlKCkgYW5kIGVbInJlcG9ydF9zaGEyNTYiXSA9PSBtb2Quc2hhMjU2KHJlcG9ydCkKICAgIGFzc2VydCAicmVxX0cwX3YwLjFfMjAyNjEyMDcubWQiIGluIHJlcG9ydC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKICAgIGFzc2VydCBnaXRfbGFzdChyb290KSA9PSAiYWktZWxlY3Ryb25pY3MgZ2F0ZS1ib3R8cDE6IEcwIGFwcHJvdmVkIGJ5IFBNIChwbSkiCiAgICAjIHRoZSByZXBvcnQgaXMgbm90IG1pc3Rha2VuIGZvciBhIHJldmlldyBwYWNrYWdlCiAgICBhc3NlcnQgbW9kLmxhdGVzdF9yZXZpZXcocHJvaiwgIkcwIikubmFtZS5zdGFydHN3aXRoKCJnYXRlX3Jldmlld19HMCIpCiAgICBhc3NlcnQgbW9kLmFwcHJvdmUoInAxIiwgIkcwIiwgdmlhPSJwbSIpLnN0YXJ0c3dpdGgoInAxIEcwIOW3sue2k+aYryIpCgoKZGVmIHRlc3RfcG1fYmxvY2tlZF93aXRob3V0X2ZvcmNlX2c2X2FuZF9vcmRlcihnYSk6CiAgICBtb2QsIF8sIHByb2ogPSBnYQogICAgd2l0aCBweXRlc3QucmFpc2VzKG1vZC5HYXRlRXJyb3IsIG1hdGNoPSJQTSDkuI3og73lvLfliLbmibnlh4YiKToKICAgICAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InBtIikgICAgICAgICAgIyBubyByZXZpZXcgcGFja2FnZSAvIGV2aWRlbmNlCiAgICB3aXRoIHB5dGVzdC5yYWlzZXMobW9kLkdhdGVFcnJvciwgbWF0Y2g9IlBNIOS4jeiDveW8t+WItiIpOgogICAgICAgIG1vZC5hcHByb3ZlKCJwMSIsICJHMCIsIHZpYT0icG0iLCBmb3JjZT1UcnVlKQogICAgcmVhZHkobW9kLCBwcm9qLCAiRzEiKQogICAgd2l0aCBweXRlc3QucmFpc2VzKG1vZC5HYXRlRXJyb3IsIG1hdGNoPSLliY3kuIDpl5wgRzAiKToKICAgICAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzEiLCB2aWE9InBtIikKICAgIHdpdGggcHl0ZXN0LnJhaXNlcyhtb2QuR2F0ZUVycm9yLCBtYXRjaD0iRzYiKToKICAgICAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzYiLCB2aWE9InBtIikKICAgIGFzc2VydCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpWzNdID09ICLlvoXmibnlh4YiCiAgICBhc3NlcnQgbm90IChwcm9qIC8gImxvZ3MiIC8gImdhdGVfYXBwcm92YWxzLmpzb25sIikuZXhpc3RzKCkKCgpkZWYgdGVzdF9wbV9hcHByb3ZlX2NsaV9yZXF1aXJlc19wbV9wcm9maWxlKGdhLCBtb25rZXlwYXRjaCwgY2Fwc3lzLCB0bXBfcGF0aCk6CiAgICBtb2QsIF8sIHByb2ogPSBnYQogICAgcmVhZHkobW9kLCBwcm9qLCAiRzAiKQogICAgcG1faG9tZSA9IHRtcF9wYXRoIC8gInByb2ZpbGVzIiAvICJvcmdhcmNoIgogICAgcG1faG9tZS5ta2RpcihwYXJlbnRzPVRydWUpCiAgICBtb25rZXlwYXRjaC5zZXRhdHRyKG1vZCwgIlBNX0hFUk1FU19IT01FIiwgcG1faG9tZSkKICAgIG1vbmtleXBhdGNoLnNldGVudigiSEVSTUVTX0hPTUUiLCBzdHIodG1wX3BhdGggLyAicHJvZmlsZXMiIC8gIm9yZ2FyY2gtcmQiKSkKICAgIGFzc2VydCBtb2QubWFpbihbInBtLWFwcHJvdmUiLCAicDEiLCAiRzAiXSkgPT0gMgogICAgYXNzZXJ0ICLlj6rog73nlLEgUE0iIGluIGNhcHN5cy5yZWFkb3V0ZXJyKCkuZXJyCiAgICBtb25rZXlwYXRjaC5kZWxlbnYoIkhFUk1FU19IT01FIikKICAgIGFzc2VydCBtb2QubWFpbihbInBtLWFwcHJvdmUiLCAicDEiLCAiRzAiXSkgPT0gMgogICAgYXNzZXJ0IGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgIkcwIilbM10gPT0gIuW+heaJueWHhiIKICAgIG1vbmtleXBhdGNoLnNldGVudigiSEVSTUVTX0hPTUUiLCBzdHIocG1faG9tZSkpCiAgICBhc3NlcnQgbW9kLm1haW4oWyJwbS1hcHByb3ZlIiwgInAxIiwgIkcwIl0pID09IDAgICAjIG5vIHR0eSBuZWVkZWQKICAgIGFzc2VydCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpWzRdID09IG1vZC5QTV9OQU1FCgoKZGVmIHRlc3Rfb3duZXJfcmV2b2tlX2Nhc2NhZGVzX2FuZF9zdGF0dXMoZ2EpOgogICAgbW9kLCByb290LCBwcm9qID0gZ2EKICAgIGZvciBnIGluICgiRzAiLCAiRzEiLCAiRzIiKToKICAgICAgICByZWFkeShtb2QsIHByb2osIGcpCiAgICAgICAgbW9kLmFwcHJvdmUoInAxIiwgZywgdmlhPSJwbSIpCiAgICBtc2cgPSBtb2QucmV2b2tlKCJwMSIsICJHMSIsIHZpYT0iY2xpLXR0eSIpCiAgICBhc3NlcnQgbXNnLnN0YXJ0c3dpdGgoIuKGqe+4jyIpIGFuZCAiRzHjgIFHMiIgaW4gbXNnCiAgICBhc3NlcnQgZ2F0ZV9zdGF0dXMobW9kLCBwcm9qLCAiRzAiKVszXSA9PSAi5bey5om55YeGIgogICAgZm9yIGcgaW4gKCJHMSIsICJHMiIpOgogICAgICAgIGMgPSBnYXRlX3N0YXR1cyhtb2QsIHByb2osIGcpCiAgICAgICAgYXNzZXJ0IGNbM10gPT0gIuW+heaJueWHhiIgYW5kIGNbNF0gPT0gIiIgYW5kIGNbNV0gPT0gIiIKICAgIGUgPSBqc29uLmxvYWRzKChwcm9qIC8gImxvZ3MiIC8gImdhdGVfYXBwcm92YWxzLmpzb25sIikucmVhZF90ZXh0KCkuc3BsaXRsaW5lcygpWy0xXSkKICAgIGFzc2VydCBlWyJhY3Rpb24iXSA9PSAicmV2b2tlIiBhbmQgZVsiZ2F0ZXMiXSA9PSBbIkcxIiwgIkcyIl0gYW5kIGVbImJ5Il0gPT0gIkFsZXggQ2hpYW5nIgogICAgYXNzZXJ0IGdpdF9sYXN0KHJvb3QpID09ICJBbGV4IENoaWFuZ3xwMTogRzEgYXBwcm92YWwgcmV2b2tlZCBieSBvd25lciAoY2xpLXR0eSkiCiAgICBhc3NlcnQgIuaykuacieaJueWHhue0gOmMhCIgbm90IGluIG1vZC5zdGF0dXMoInAxIikKICAgIGFzc2VydCBtb2QucmV2b2tlKCJwMSIsICJHMSIsIHZpYT0iY2xpLXR0eSIpLnN0YXJ0c3dpdGgoInAxIEcxIOS4jeaYryIpCiAgICB3aXRoIHB5dGVzdC5yYWlzZXMobW9kLkdhdGVFcnJvciwgbWF0Y2g9IuWPquacieiAgemXhiIpOgogICAgICAgIG1vZC5yZXZva2UoInAxIiwgIkcwIiwgdmlhPSJwbSIpCiAgICAjIHJlLWFwcHJvdmFsIGFmdGVyIHJldm9rZSBpcyBsb2dnZWQgYWdhaW4KICAgIG1vZC5hcHByb3ZlKCJwMSIsICJHMSIsIHZpYT0icG0iKQogICAgYXNzZXJ0ICJHMTog5bey5om55YeGIiBpbiBtb2Quc3RhdHVzKCJwMSIpIGFuZCAi5rKS5pyJ5om55YeG57SA6YyEIiBub3QgaW4gbW9kLnN0YXR1cygicDEiKQoKCmRlZiB0ZXN0X3Jldm9rZV9jbGlfcmVxdWlyZXNfdHR5KGdhLCBtb25rZXlwYXRjaCwgY2Fwc3lzKToKICAgIG1vZCwgXywgcHJvaiA9IGdhCiAgICByZWFkeShtb2QsIHByb2osICJHMCIpCiAgICBtb2QuYXBwcm92ZSgicDEiLCAiRzAiLCB2aWE9InBtIikKICAgIG1vbmtleXBhdGNoLnNldGF0dHIobW9kLm9zLCAib3BlbiIsIGxhbWJkYSAqYSwgKiprOiAoXyBmb3IgXyBpbiAoKSkudGhyb3coT1NFcnJvcigibm8gdHR5IikpKQogICAgYXNzZXJ0IG1vZC5tYWluKFsicmV2b2tlIiwgInAxIiwgIkcwIl0pID09IDIKICAgIGFzc2VydCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpWzNdID09ICLlt7Lmibnlh4YiCgoKZGVmIHRlc3RfcGx1Z2luX293bmVyX3Jldm9rZXNfYW5kX25vbl9vd25lcl9jYW5ub3QocGx1Z2luKToKICAgIHBsLCBtb2QsIHByb2ogPSBwbHVnaW4KICAgIHJlYWR5KG1vZCwgcHJvaiwgIkcwIikKICAgIG1vZC5hcHByb3ZlKCJwMSIsICJHMCIsIHZpYT0icG0iKQogICAgciwgc2VudCA9IHJ1bl9ob29rKHBsLCBGYWtlRXZlbnQoIi9nYXRlIHJldm9rZSBwMSBHMCIsIHVzZXJfaWQ9Ijk5OSIpKQogICAgYXNzZXJ0IHNlbnQgPT0gW10gYW5kIGdhdGVfc3RhdHVzKG1vZCwgcHJvaiwgIkcwIilbM10gPT0gIuW3suaJueWHhiIKICAgIHIsIHNlbnQgPSBydW5faG9vayhwbCwgRmFrZUV2ZW50KCIvZ2F0ZSByZXZva2UgcDEgRzAiKSkKICAgIGFzc2VydCBzZW50WzBdWzFdLnN0YXJ0c3dpdGgoIuKGqe+4jyIpIGFuZCBnYXRlX3N0YXR1cyhtb2QsIHByb2osICJHMCIpWzNdID09ICLlvoXmibnlh4YiCiAgICBlID0ganNvbi5sb2FkcygocHJvaiAvICJsb2dzIiAvICJnYXRlX2FwcHJvdmFscy5qc29ubCIpLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKVstMV0pCiAgICBhc3NlcnQgZVsidmlhIl0gPT0gInRlbGVncmFtIiBhbmQgZVsidGVsZWdyYW1fdXNlcl9pZCJdID09ICIxMDkyOTQ0NTkzIgo=
+"""Tests for gate_approve.py and the gate-approval plugin (temp git repo, fake gateway)."""
+import asyncio
+import importlib.util
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+from types import SimpleNamespace
+
+import pytest
+
+TOOLS = Path(__file__).resolve().parents[2]
+REAL_ROOT = TOOLS.parent
+
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.fixture
+def ga(tmp_path, monkeypatch):
+    mod = load("gate_approve", TOOLS / "scripts" / "gate_approve.py")
+    root = tmp_path / "ws"
+    proj = root / "projects" / "p1"
+    shutil.copytree(REAL_ROOT / "projects" / "PROJECT_TEMPLATE", proj)
+    subprocess.run(["git", "init", "-q", str(root)], check=True)
+    subprocess.run(["git", "-C", str(root), "add", "."], check=True)
+    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=t@t",
+                    "commit", "-qm", "init"], check=True)
+    monkeypatch.setattr(mod, "ROOT", root)
+    monkeypatch.setattr(mod, "PROJECTS", root / "projects")
+    monkeypatch.setattr(mod, "PM_ENV", tmp_path / "no.env")
+    return mod, root, proj
+
+
+def gate_status(mod, proj, gate):
+    rows = mod.parse_rows((proj / "GATES.md").read_text(encoding="utf-8"))
+    return rows[gate][1]
+
+
+def set_cells(mod, proj, gate, evidence="", open_items=""):
+    f = proj / "GATES.md"
+    text = f.read_text(encoding="utf-8")
+    i, cells = mod.parse_rows(text)[gate]
+    cells[mod.COL_EVIDENCE], cells[mod.COL_OPEN] = evidence, open_items
+    lines = text.splitlines()
+    lines[i] = "| " + " | ".join(cells) + " |"
+    f.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def ready(mod, proj, gate):
+    """Make a gate approvable: review package + one evidence file + no open items."""
+    (proj / "reviews" / f"gate_review_{gate}_v0.1_20261207.md").write_text("review", encoding="utf-8")
+    ev = proj / "00_requirements" / f"req_{gate}_v0.1_20261207.md"
+    ev.write_text("req", encoding="utf-8")
+    set_cells(mod, proj, gate, evidence=f"00_requirements/{ev.name}（說明）")
+
+
+def test_approve_g0_updates_row_log_and_commit(ga):
+    mod, root, proj = ga
+    ready(mod, proj, "G0")
+    msg = mod.approve("p1", "g0", via="cli-tty")
+    assert msg.startswith("✅") and "req_G0_v0.1_20261207.md" in msg
+    cells = gate_status(mod, proj, "G0")
+    assert cells[3] == "已批准" and cells[4] == "Alex Chiang" and cells[5]
+    assert gate_status(mod, proj, "G1")[3] == "待批准"
+    log = [json.loads(l) for l in (proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()]
+    assert log[0]["gate"] == "G0" and log[0]["via"] == "cli-tty" and log[0]["forced"] is False
+    assert log[0]["review"] == "reviews/gate_review_G0_v0.1_20261207.md" and log[0]["review_sha256"]
+    assert log[0]["evidence"] == [{"path": "00_requirements/req_G0_v0.1_20261207.md",
+                                   "sha256": mod.sha256(proj / "00_requirements/req_G0_v0.1_20261207.md")}]
+    out = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%an|%s"],
+                         capture_output=True, text=True).stdout.strip()
+    assert out == "Alex Chiang|p1: G0 approved by owner (cli-tty)"
+    lines = (proj / "GATES.md").read_text(encoding="utf-8").splitlines()
+    header = next(l for l in lines if l.startswith("| 關卡"))
+    g0 = next(l for l in lines if l.startswith("| G0"))
+    assert header.count("|") == g0.count("|")
+
+
+def test_blockers_refuse_then_force(ga):
+    mod, _, proj = ga
+    set_cells(mod, proj, "G0", evidence="00_requirements/missing_v0.1.md", open_items="Q1 供電")
+    with pytest.raises(mod.GateError) as e:
+        mod.approve("p1", "G0", via="telegram")
+    msg = str(e.value)
+    assert "沒有審核包" in msg and "找不到" in msg and "待確認事項" in msg and "--force" in msg
+    assert gate_status(mod, proj, "G0")[3] == "待批准"
+    out = mod.approve("p1", "G0", via="telegram", force=True)
+    assert "強制批准" in out
+    entry = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[0])
+    assert entry["forced"] is True and entry["open_items"] == "Q1 供電" and len(entry["blockers"]) == 3
+
+
+def test_show_lists_files_globs_and_meaning(ga):
+    mod, _, proj = ga
+    d = proj / "01_research" / "drafts"
+    for n in ("part_lookup_search_A_1.md", "part_lookup_search_B_2.md"):
+        (d / n).write_text(n, encoding="utf-8")
+    abs_path = f"{proj}/01_research/drafts/part_lookup_search_A_1.md"
+    set_cells(mod, proj, "G0", evidence=f"`{abs_path}`；01_research/drafts/part_lookup_search_*.md（庫）")
+    out = mod.show("p1", "G0")
+    assert "產品要做成什麼樣子" in out
+    assert out.count("part_lookup_search_A_1.md") == 1 and "part_lookup_search_B_2.md" in out
+    assert "沒有審核包" in out and "可以批准" not in out
+    ready(mod, proj, "G0")
+    assert "✓ 可以批准" in mod.show("p1", "G0")
+
+
+def test_markdown_bold_in_evidence_cell(ga):
+    """Regression 2026-12-08: '**' (Markdown bold) crashed glob on Python 3.11 in the gateway."""
+    mod, _, proj = ga
+    d = proj / "02_schematic" / "drafts"
+    (d / "block_v0.1.md").write_text("b", encoding="utf-8")
+    (proj / "01_research" / "drafts" / "ws28_arch.html").write_text("h", encoding="utf-8")
+    set_cells(mod, proj, "G0", evidence="審核包**；02_schematic/drafts/block_v0.1.md（**須升版**）；"
+                                       "**01_research/drafts/part_*.md**；`01_research/drafts/ws28_arch.html`")
+    files = dict(mod.evidence_files(proj, mod.gate_status_cells(proj, "G0")[mod.COL_EVIDENCE])
+                 if hasattr(mod, "gate_status_cells") else
+                 mod.evidence_files(proj, gate_status(mod, proj, "G0")[mod.COL_EVIDENCE]))
+    assert files["02_schematic/drafts/block_v0.1.md"] is not None
+    assert files["01_research/drafts/ws28_arch.html"] is not None
+    assert "01_research/drafts/part_*.md" in files  # glob with no match → listed as missing
+    assert "找不到" in mod.show("p1", "G0")
+
+
+def test_order_enforced_even_with_force_and_idempotent(ga):
+    mod, _, proj = ga
+    ready(mod, proj, "G1")
+    with pytest.raises(mod.GateError, match="前一關 G0 還沒批准"):
+        mod.approve("p1", "G1", via="cli-tty", force=True)
+    ready(mod, proj, "G0")
+    mod.approve("p1", "G0", via="telegram", evidence={"telegram_message_id": "42", "other": "x"})
+    assert "沒有變更" in mod.approve("p1", "G0", via="telegram")
+    assert mod.approve("p1", "G1", via="telegram").startswith("✅")
+
+
+def test_telegram_evidence_kept_only_telegram_keys(ga):
+    mod, _, proj = ga
+    ready(mod, proj, "G0")
+    mod.approve("p1", "G0", via="telegram", evidence={"telegram_message_id": "42", "evil": "x"})
+    e = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[0])
+    assert e["telegram_message_id"] == "42" and "evil" not in e
+
+
+def test_bad_inputs(ga):
+    mod, _, _ = ga
+    for proj, gate in [("../etc", "G0"), ("PROJECT_TEMPLATE", "G0"), ("_x", "G0"), ("nope", "G0"),
+                       ("p1", "G7"), ("p1", "X")]:
+        with pytest.raises(mod.GateError):
+            mod.approve(proj, gate, via="cli-tty")
+    with pytest.raises(mod.GateError):
+        mod.approve("p1", "G0", via="agent")
+
+
+def test_status_flags_manual_approval(ga):
+    mod, _, proj = ga
+    f = proj / "GATES.md"
+    f.write_text(f.read_text(encoding="utf-8").replace(
+        "| G0 | 產品需求與規格 | 不可開始正式電路設計 | 待批准 |",
+        "| G0 | 產品需求與規格 | 不可開始正式電路設計 | 已批准 |"), encoding="utf-8")
+    assert "沒有批准紀錄" in mod.status("p1")
+
+
+def test_cli_without_tty_is_refused(ga, monkeypatch, capsys):
+    mod, _, proj = ga
+    monkeypatch.setattr(mod.os, "open", lambda *a, **k: (_ for _ in ()).throw(OSError("no tty")))
+    assert mod.main(["approve", "p1", "G0"]) == 2
+    assert "沒有終端機" in capsys.readouterr().err
+    assert gate_status(mod, proj, "G0")[3] == "待批准"
+
+
+# ---- plugin ---------------------------------------------------------------
+
+class FakeEvent:
+    def __init__(self, text, user_id="1092944593", is_bot=False, chat_id="-100"):
+        self.text = text
+        self.message_id = "7"
+        self.source = SimpleNamespace(platform=SimpleNamespace(value="telegram"), user_id=user_id,
+                                      is_bot=is_bot, chat_id=chat_id, thread_id="1", chat_type="group")
+
+    def is_command(self):
+        return self.text.startswith("/")
+
+    def get_command(self):
+        return self.text.split()[0][1:].split("@")[0].lower()
+
+    def get_command_args(self):
+        return self.text.split(None, 1)[1] if " " in self.text else ""
+
+
+class FakeAdapter:
+    def __init__(self):
+        self.sent = []
+
+    async def send(self, chat_id, text, reply_to=None, metadata=None):
+        self.sent.append((chat_id, text, reply_to))
+
+
+class FakeGateway:
+    def __init__(self):
+        self.adapter = FakeAdapter()
+
+    def _adapter_for_source(self, source):
+        return self.adapter
+
+    def _thread_metadata_for_source(self, source):
+        return {"thread_id": source.thread_id}
+
+
+@pytest.fixture
+def plugin(ga, monkeypatch):
+    mod, root, proj = ga
+    pl = load("gate_approval_plugin", TOOLS / "plugins" / "gate-approval" / "__init__.py")
+    monkeypatch.setattr(pl, "_load_gate_module", lambda: mod)
+    monkeypatch.setenv("TELEGRAM_HOME_CHANNEL", "-100")
+    return pl, mod, proj
+
+
+def run_hook(pl, event):
+    gw = FakeGateway()
+
+    async def go():
+        r = pl.gate_hook(event, gateway=gw)
+        await asyncio.sleep(0.3)
+        return r
+    return asyncio.run(go()), gw.adapter.sent
+
+
+def test_plugin_owner_approves(plugin):
+    pl, mod, proj = plugin
+    ready(mod, proj, "G0")
+    r, sent = run_hook(pl, FakeEvent("/gate@TwPaPa02_bot approve p1 G0"))
+    assert r["action"] == "skip"
+    assert sent and sent[0][1].startswith("✅") and sent[0][2] == "7"
+    e = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[0])
+    assert e["via"] == "telegram" and e["telegram_user_id"] == "1092944593"
+
+
+def test_plugin_show_and_force(plugin):
+    pl, mod, proj = plugin
+    r, sent = run_hook(pl, FakeEvent("/gate show p1 G0"))
+    assert "沒有審核包" in sent[0][1]
+    r, sent = run_hook(pl, FakeEvent("/gate approve p1 G0"))
+    assert sent[0][1].startswith("❌ 還不能批准")
+    r, sent = run_hook(pl, FakeEvent("/gate approve p1 G0 --force"))
+    assert sent[0][1].startswith("✅") and "強制批准" in sent[0][1]
+    r, sent = run_hook(pl, FakeEvent("/gate approve p1 G1 --yes"))
+    assert "用法" in sent[0][1]
+
+
+def test_plugin_rejects_non_owner_bot_and_other_chat(plugin):
+    pl, mod, proj = plugin
+    for ev in (FakeEvent("/gate approve p1 G0", user_id="999"),
+               FakeEvent("/gate approve p1 G0", is_bot=True),
+               FakeEvent("/gate approve p1 G0", chat_id="-555")):
+        r, sent = run_hook(pl, ev)
+        assert r["action"] == "skip" and sent == []
+    assert gate_status(mod, proj, "G0")[3] == "待批准"
+
+
+def test_plugin_ignores_other_messages_and_shows_usage(plugin):
+    pl, _, _ = plugin
+    assert pl.gate_hook(FakeEvent("hello"), gateway=FakeGateway()) is None
+    assert pl.gate_hook(FakeEvent("/approve"), gateway=FakeGateway()) is None
+    r, sent = run_hook(pl, FakeEvent("/gate"))
+    assert "用法" in sent[0][1]
+    r, sent = run_hook(pl, FakeEvent("/gate status p1"))
+    assert "G0: 待批准" in sent[0][1]
+
+
+# ---- PM approval (G0-G5) and owner revoke, 2026-12-10 ----------------------
+
+def git_last(root):
+    return subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%an|%s"],
+                          capture_output=True, text=True).stdout.strip()
+
+
+def test_pm_approves_with_report_and_bot_commit(ga):
+    mod, root, proj = ga
+    ready(mod, proj, "G0")
+    msg = mod.approve("p1", "G0", via="pm")
+    assert msg.startswith("✅") and mod.PM_NAME in msg and "/gate revoke p1 G0" in msg
+    cells = gate_status(mod, proj, "G0")
+    assert cells[3] == "已批准" and cells[4] == mod.PM_NAME
+    e = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[-1])
+    assert e["by"] == mod.PM_NAME and e["via"] == "pm" and e["forced"] is False
+    report = proj / e["report"]
+    assert report.is_file() and e["report_sha256"] == mod.sha256(report)
+    assert "req_G0_v0.1_20261207.md" in report.read_text(encoding="utf-8")
+    assert git_last(root) == "ai-electronics gate-bot|p1: G0 approved by PM (pm)"
+    # the report is not mistaken for a review package
+    assert mod.latest_review(proj, "G0").name.startswith("gate_review_G0")
+    assert mod.approve("p1", "G0", via="pm").startswith("p1 G0 已經是")
+
+
+def test_pm_blocked_without_force_g6_and_order(ga):
+    mod, _, proj = ga
+    with pytest.raises(mod.GateError, match="PM 不能強制批准"):
+        mod.approve("p1", "G0", via="pm")          # no review package / evidence
+    with pytest.raises(mod.GateError, match="PM 不能強制"):
+        mod.approve("p1", "G0", via="pm", force=True)
+    ready(mod, proj, "G1")
+    with pytest.raises(mod.GateError, match="前一關 G0"):
+        mod.approve("p1", "G1", via="pm")
+    with pytest.raises(mod.GateError, match="G6"):
+        mod.approve("p1", "G6", via="pm")
+    assert gate_status(mod, proj, "G0")[3] == "待批准"
+    assert not (proj / "logs" / "gate_approvals.jsonl").exists()
+
+
+def test_pm_approve_cli_requires_pm_profile(ga, monkeypatch, capsys, tmp_path):
+    mod, _, proj = ga
+    ready(mod, proj, "G0")
+    pm_home = tmp_path / "profiles" / "orgarch"
+    pm_home.mkdir(parents=True)
+    monkeypatch.setattr(mod, "PM_HERMES_HOME", pm_home)
+    monkeypatch.setenv("HERMES_HOME", str(tmp_path / "profiles" / "orgarch-rd"))
+    assert mod.main(["pm-approve", "p1", "G0"]) == 2
+    assert "只能由 PM" in capsys.readouterr().err
+    monkeypatch.delenv("HERMES_HOME")
+    assert mod.main(["pm-approve", "p1", "G0"]) == 2
+    assert gate_status(mod, proj, "G0")[3] == "待批准"
+    monkeypatch.setenv("HERMES_HOME", str(pm_home))
+    assert mod.main(["pm-approve", "p1", "G0"]) == 0   # no tty needed
+    assert gate_status(mod, proj, "G0")[4] == mod.PM_NAME
+
+
+def test_owner_revoke_cascades_and_status(ga):
+    mod, root, proj = ga
+    for g in ("G0", "G1", "G2"):
+        ready(mod, proj, g)
+        mod.approve("p1", g, via="pm")
+    msg = mod.revoke("p1", "G1", via="cli-tty")
+    assert msg.startswith("↩️") and "G1、G2" in msg
+    assert gate_status(mod, proj, "G0")[3] == "已批准"
+    for g in ("G1", "G2"):
+        c = gate_status(mod, proj, g)
+        assert c[3] == "待批准" and c[4] == "" and c[5] == ""
+    e = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[-1])
+    assert e["action"] == "revoke" and e["gates"] == ["G1", "G2"] and e["by"] == "Alex Chiang"
+    assert git_last(root) == "Alex Chiang|p1: G1 approval revoked by owner (cli-tty)"
+    assert "沒有批准紀錄" not in mod.status("p1")
+    assert mod.revoke("p1", "G1", via="cli-tty").startswith("p1 G1 不是")
+    with pytest.raises(mod.GateError, match="只有老闆"):
+        mod.revoke("p1", "G0", via="pm")
+    # re-approval after revoke is logged again
+    mod.approve("p1", "G1", via="pm")
+    assert "G1: 已批准" in mod.status("p1") and "沒有批准紀錄" not in mod.status("p1")
+
+
+def test_revoke_cli_requires_tty(ga, monkeypatch, capsys):
+    mod, _, proj = ga
+    ready(mod, proj, "G0")
+    mod.approve("p1", "G0", via="pm")
+    monkeypatch.setattr(mod.os, "open", lambda *a, **k: (_ for _ in ()).throw(OSError("no tty")))
+    assert mod.main(["revoke", "p1", "G0"]) == 2
+    assert gate_status(mod, proj, "G0")[3] == "已批准"
+
+
+def test_plugin_owner_revokes_and_non_owner_cannot(plugin):
+    pl, mod, proj = plugin
+    ready(mod, proj, "G0")
+    mod.approve("p1", "G0", via="pm")
+    r, sent = run_hook(pl, FakeEvent("/gate revoke p1 G0", user_id="999"))
+    assert sent == [] and gate_status(mod, proj, "G0")[3] == "已批准"
+    r, sent = run_hook(pl, FakeEvent("/gate revoke p1 G0"))
+    assert sent[0][1].startswith("↩️") and gate_status(mod, proj, "G0")[3] == "待批准"
+    e = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[-1])
+    assert e["via"] == "telegram" and e["telegram_user_id"] == "1092944593"

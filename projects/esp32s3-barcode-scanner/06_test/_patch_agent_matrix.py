@@ -1,1 +1,106 @@
-IiIiVHdvIGNoYW5nZXMgdGhlIG93bmVyIGFza2VkIGZvciBvbiAyMDI2LTEyLTIwLgoKMS4gIlBNIG1zN2EzNy1wbSDlvoXlkb0g6ZaS572uIC8gSFcgLi4uIC8g5bCx5Y+v5Lul5LiN6KaB5LqGIgoKICAgVGhlIEFnZW50IHBhbmVsIGxpc3RlZCB0aGUgc2l4IHJvbGVzIHR3aWNlOiBvbmNlIGFzIHRoZSBMRUQgbWF0cml4CiAgIChyb2xlICsgY29sb3VyICsgc3RhdGUgd29yZCkgYW5kIGFnYWluIGFzIHNpeCA8ZGV0YWlscz4gcm93cyBjYXJyeWluZwogICBleGFjdGx5IHRoZSBzYW1lIHJvbGUsIHByb2ZpbGUgYW5kIHN0YXRlLiBUaGUgbWF0cml4IGFscmVhZHkgYW5zd2VycwogICAi5LiA55y85bCx5piO55m9IHN0YXR1cyIsIHNvIHRoZSBkdXBsaWNhdGUgcm93cyBhcmUgbm9pc2UuCgogICBUaGV5IGFyZSByZW1vdmVkLiBUaGUgZHJpbGwtZG93biBpcyBub3QgbG9zdDogZWFjaCBtYXRyaXggY2VsbCBiZWNvbWVzCiAgIGEgPGRldGFpbHM+IHRoYXQgY2FycmllcyB0aGUgc2FtZSBkZXRhaWwgYmxvY2sgKGN1cnJlbnQgdGFzaywgdG9vbAogICBjYWxscywgbGFzdCBhY3Rpb24sIGdhdGV3YXkpIHRoYXQgdGhlIHJvd3MgdXNlZCB0byBob2xkLgoKMi4gImRzLW1pZ3JhdGUyIG1zN2EzNy1yZCDnrYnogIHpl4bomZXnkIYgLT4g5rKS5pyJQnV0dG9uID8iCgogICBtczdhMzctZHMtbWlncmF0ZS0yIHdhcyBqdWRnZWQgZG9uZSBhdCBxdWV1ZSBsZXZlbCAoMi8yIHJlYWwgb3V0cHV0cyBvbgogICBkaXNrKSBidXQgaXRzIGJhdG9uIHN0YXR1cyB3YXMgc3RpbGwgdGhlIHN0YWxlICJ3YWl0aW5nX293bmVyIiB0aGUKICAgcnVubmVyIGxlZnQgYmVoaW5kIHdoZW4gaXQgd2FzIGtpbGxlZC4gVGhlIFdlYiBwYWdlIHRoZXJlZm9yZSBzaG93ZWQgYQogICBiYXRvbiB0aGF0IHNheXMgIuetieiAgemXhuiZleeQhiIgd2l0aCBubyBidXR0b24gLSBhbiBpbXBvc3NpYmxlIHN0YXRlOiB0aGUKICAgb3duZXIgaXMgdG9sZCB0byBoYW5kbGUgc29tZXRoaW5nIHRoYXQgaXMgYWxyZWFkeSBmaW5pc2hlZCBhbmQgaGFzCiAgIG5vdGhpbmcgdG8gYXBwcm92ZS4KCiAgIFdoZW4gdGhlIHF1ZXVlJ3MgcmVhbCBvdXRwdXRzIGFyZSBhbGwgcHJlc2VudCwgZXZlcnkgYmF0b24gb2YgdGhhdAogICBxdWV1ZSBpcyByZXBvcnRlZCBhcyBkb25lLCBhbmQgdGhlIHN0YWxlICJ3YWl0aW5nX293bmVyIiBub3RlIGlzCiAgIGRyb3BwZWQuIEEgYmF0b24gdGhhdCBpcyBnZW51aW5lbHkgd2FpdGluZyBmb3IgdGhlIG93bmVyIHN0aWxsIGdldHMgaXRzCiAgIGJ1dHRvbnMgKHRoYXQgcGF0aCBjb21lcyBmcm9tIHF1ZXVlX2NvcmUucGVuZGluZ19hcHByb3ZhbHMoKSkuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdCIpCldFQiA9IFJPT1QgLyAid2ViX2d1aV9tczdhMzcucHkiCgp3ZWIgPSBXRUIucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAxLiBtYXRyaXggY2VsbHMgYmVjb21lIGRldGFpbHMKT0xEX01BVFJJWCA9ICIiIiAvLyB0aGUgZ2xhbmNlYWJsZSBzdHJpcDogb25lIGNlbGwgcGVyIHJvbGUsIGNvbG91ciBjYXJyaWVzIHRoZSBzdGF0ZQogY29uc3QgU0hPUlQ9e3J1bm5pbmc6IuWft+ihjCIsd2FpdGluZzoi562J5om55YeGIixhbnN3ZXI6IuetieS9oOetlCIsb3duZXI6IuetieS9oOiZleeQhiIsCiAgICAgICAgICAgICAgc3R1Y2s6IuWNoeS9jyIsb2ZmbGluZToi6Zui57eaIixpZGxlOiLplpLnva4iLHByb2JsZW06IumMr+iqpCIscGVuZGluZzoi5b6F56K66KqNIn07CiBjb25zdCBtYXRyaXg9YDxkaXYgY2xhc3M9Im1hdHJpeCI+YCthLm1hcCh4PT57CiAgY29uc3QgYz1MRURDTEFTU1t4LnN0YXRlXXx8ImlkbGUiOwogIGNvbnN0IHdvcmQ9U0hPUlRbeC5zdGF0ZV18fHguc3RhdGU7CiAgY29uc3Qgcm9sZT0oeC5yb2xlfHwiIikucmVwbGFjZSgv77yILio/77yJL2csIiIpLnRyaW0oKXx8eC5wcm9maWxlOwogIHJldHVybiBgPGRpdiBjbGFzcz0ibWNlbGwiIHRpdGxlPSIke2VzYyh4LnJvbGUrIu+8iCIreC5wcm9maWxlKyLvvInvvJoiK3dvcmQpfSI+CiAgIDxzcGFuIGNsYXNzPSJtbGFtcCAke2N9Ij48L3NwYW4+PHNwYW4gY2xhc3M9Im1yb2xlIj4ke2VzYyhyb2xlKX08L3NwYW4+CiAgIDxzcGFuIGNsYXNzPSJtc3RhdGUgJHtjfSI+JHtlc2Mod29yZCl9PC9zcGFuPjwvZGl2PmB9KS5qb2luKCIiKStgPC9kaXY+YDsiIiIKCk5FV19NQVRSSVggPSAiIiIgLy8gdGhlIGdsYW5jZWFibGUgc3RyaXA6IG9uZSBjZWxsIHBlciByb2xlLCBjb2xvdXIgY2FycmllcyB0aGUgc3RhdGUuCiAvLyBFYWNoIGNlbGwgaXMgYWxzbyB0aGUgZHJpbGwtZG93bjogY2xpY2sgaXQgZm9yIHRoZSB0YXNrIGRldGFpbC4KIGNvbnN0IFNIT1JUPXtydW5uaW5nOiLln7fooYwiLHdhaXRpbmc6IuetieaJueWHhiIsYW5zd2VyOiLnrYnkvaDnrZQiLG93bmVyOiLnrYnkvaDomZXnkIYiLAogICAgICAgICAgICAgIHN0dWNrOiLljaHkvY8iLG9mZmxpbmU6Iumboue3miIsaWRsZToi6ZaS572uIixwcm9ibGVtOiLpjK/oqqQiLHBlbmRpbmc6IuW+heeiuuiqjSJ9OwogY29uc3QgZGV0YWlsT2Y9eD0+ewogIGNvbnN0IHM9eC5zZXNzaW9ufHx7fTsKICBjb25zdCBmdWxsPXgubGFzdF9pbmJvdW5kfHxzLnRpdGxlfHwiIjsKICBjb25zdCBjYWxscz1zLnRvb2xfY2FsbHMhPW51bGw/YOe0r+ioiCAke3MudG9vbF9jYWxsc30ke3gubWF4X3R1cm5zP2DjgIDmr4/ovKrkuIrpmZAgJHt4Lm1heF90dXJuc31gOiIifWA6IueEoSI7CiAgY29uc3QgbGFzdD1zLmxhc3RfdG9vbD9gJHtlc2Mocy5sYXN0X3Rvb2wpfSA8c3BhbiBjbGFzcz0ic21hbGwiPiR7dG0ocy5sYXN0X3Rvb2xfYXQpfTwvc3Bhbj5gOiLnhKEiOwogIGNvbnN0IGd3PWAke2VzYyh4LmdhdGV3YXkpfSR7eC5jbGkubGVuZ3RoP2DjgIBDTEkgJHt4LmNsaS5sZW5ndGh9IOWAi2A6IiJ9YDsKICBjb25zdCBwcm9iPXgubGFzdF9wcm9ibGVtP2A8ZGl2IGNsYXNzPSJzbWFsbCI+JHtzdCgicHJvYmxlbSIpfSAke2VzYyh4Lmxhc3RfcHJvYmxlbS50ZXh0KX0gPHNwYW4gY2xhc3M9InNtYWxsIj4ke3RtKHgubGFzdF9wcm9ibGVtLmF0KX08L3NwYW4+PC9kaXY+YDoiIjsKICBjb25zdCBmbGFncz0oeC5mbGFnc3x8W10pLm1hcChmPT5gPGRpdiBjbGFzcz0ic21hbGwiPiR7ZXNjKGYpfTwvZGl2PmApLmpvaW4oIiIpOwogIHJldHVybiBgPGRsPgogICA8ZHQ+55uu5YmN5Lu75YuZPC9kdD48ZGQ+JHtlc2MoZnVsbCl8fCLnhKEifSR7cy5zb3VyY2V8fHMuYWN0aXZpdHk/YCA8c3BhbiBjbGFzcz0ic21hbGwiPiR7ZXNjKHMuc291cmNlfHwiIil9ICR7ZXNjKHMuYWN0aXZpdHl8fCIiKX08L3NwYW4+YDoiIn08L2RkPgogICA8ZHQ+5bel5YW35ZG85Y+rPC9kdD48ZGQ+JHtjYWxsc308L2RkPgogICA8ZHQ+5pyA5b6M5YuV5L2cPC9kdD48ZGQ+JHtsYXN0fTwvZGQ+CiAgIDxkdD5nYXRld2F5PC9kdD48ZGQ+JHtnd308L2RkPgogIDwvZGw+YDsKIH07CiBjb25zdCBtYXRyaXg9YDxkaXYgY2xhc3M9Im1hdHJpeCI+YCthLm1hcCh4PT57CiAgY29uc3QgYz1MRURDTEFTU1t4LnN0YXRlXXx8ImlkbGUiOwogIGNvbnN0IHdvcmQ9U0hPUlRbeC5zdGF0ZV18fHguc3RhdGU7CiAgY29uc3Qgcm9sZT0oeC5yb2xlfHwiIikucmVwbGFjZSgv77yILio/77yJL2csIiIpLnRyaW0oKXx8eC5wcm9maWxlOwogIHJldHVybiBgPGRldGFpbHMgY2xhc3M9Im1jZWxsIiB0aXRsZT0iJHtlc2MoeC5yb2xlKyLvvIgiK3gucHJvZmlsZSsi77yJ77yaIit3b3JkKX0iPgogICA8c3VtbWFyeT48c3BhbiBjbGFzcz0ibWxhbXAgJHtjfSI+PC9zcGFuPjxzcGFuIGNsYXNzPSJtcm9sZSI+JHtlc2Mocm9sZSl9PC9zcGFuPgogICAgPHNwYW4gY2xhc3M9Im1zdGF0ZSAke2N9Ij4ke2VzYyh3b3JkKX08L3NwYW4+PC9zdW1tYXJ5PgogICA8ZGl2IGNsYXNzPSJhZGV0YWlsIj4ke2RldGFpbE9mKHgpfTwvZGl2PjwvZGV0YWlscz5gfSkuam9pbigiIikrYDwvZGl2PmA7IiIiCgphc3NlcnQgd2ViLmNvdW50KE9MRF9NQVRSSVgpID09IDEsIGYibWF0cml4IGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9NQVRSSVgpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX01BVFJJWCwgTkVXX01BVFJJWCkKcHJpbnQoIm9rOiBtYXRyaXggY2VsbHMgYXJlIGRldGFpbHMiKQoKIyBkcm9wIHRoZSBkdXBsaWNhdGVkIHJvbGUgcm93cyBlbnRpcmVseQpzdGFydF9tYXJrZXIgPSAiIiIgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrbWF0cml4K2EubWFwKCh4LGkpPT57IiIiCmVuZF9tYXJrZXIgPSAiIiIgIDwvZGl2PjwvZGV0YWlscz5gfSkuam9pbigiIik7Cn0iIiIKc2kgPSB3ZWIuaW5kZXgoc3RhcnRfbWFya2VyKQplaSA9IHdlYi5pbmRleChlbmRfbWFya2VyLCBzaSkgKyBsZW4oZW5kX21hcmtlcikKd2ViID0gd2ViWzpzaV0gKyAiIiIgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrbWF0cml4Owp9IiIiICsgd2ViW2VpOl0KcHJpbnQoIm9rOiByb2xlIHJvd3MgcmVtb3ZlZCIpCgpjb21waWxlKHdlYiwgc3RyKFdFQiksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyAod2ViKSIpCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAyLiBkb25lIHF1ZXVlIC0+IGJhdG9ucyBhcmUgZG9uZQpPTERfQkFUID0gIiIiICAgICAgICAgICAgICAgICAgICAiYmF0b25zIjogW3siaWQiOiByZWRhY3QoYi5nZXQoImlkIiwgIiIpKSwgInByb2ZpbGUiOiBiLmdldCgicHJvZmlsZSIsICIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAic3RhdHVzIjogYi5nZXQoInN0YXR1cyIsICIiKSwgIm5vdGUiOiByZWRhY3QoYi5nZXQoIm5vdGUiLCAiIikpLCIiIgpORVdfQkFUID0gIiIiICAgICAgICAgICAgICAgICAgICAiYmF0b25zIjogW3siaWQiOiByZWRhY3QoYi5nZXQoImlkIiwgIiIpKSwgInByb2ZpbGUiOiBiLmdldCgicHJvZmlsZSIsICIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAic3RhdHVzIjogKCJkb25lIiBpZiBwcm9nWyJkb25lIl0gZWxzZSBiLmdldCgic3RhdHVzIiwgIiIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibm90ZSI6ICgiIiBpZiBwcm9nWyJkb25lIl0gZWxzZSByZWRhY3QoYi5nZXQoIm5vdGUiLCAiIikpKSwiIiIKYXNzZXJ0IHdlYi5jb3VudChPTERfQkFUKSA9PSAxLCBmImJhdG9uIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9CQVQpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0JBVCwgTkVXX0JBVCkKcHJpbnQoIm9rOiBiYXRvbnMgZm9sbG93IHRoZSByZWFsIG91dHB1dCBzdGF0ZSIpCgpjb21waWxlKHdlYiwgc3RyKFdFQiksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyAod2ViKSAyIikKCldFQi53cml0ZV90ZXh0KHdlYiwgZW5jb2Rpbmc9InV0Zi04IikKcHJpbnQoIndlYiB3cml0dGVuIiwgbGVuKHdlYikpCg==
+"""Two changes the owner asked for on 2026-12-20.
+
+1. "PM ms7a37-pm 待命 閒置 / HW ... / 就可以不要了"
+
+   The Agent panel listed the six roles twice: once as the LED matrix
+   (role + colour + state word) and again as six <details> rows carrying
+   exactly the same role, profile and state. The matrix already answers
+   "一眼就明白 status", so the duplicate rows are noise.
+
+   They are removed. The drill-down is not lost: each matrix cell becomes
+   a <details> that carries the same detail block (current task, tool
+   calls, last action, gateway) that the rows used to hold.
+
+2. "ds-migrate2 ms7a37-rd 等老闆處理 -> 沒有Button ?"
+
+   ms7a37-ds-migrate-2 was judged done at queue level (2/2 real outputs on
+   disk) but its baton status was still the stale "waiting_owner" the
+   runner left behind when it was killed. The Web page therefore showed a
+   baton that says "等老闆處理" with no button - an impossible state: the
+   owner is told to handle something that is already finished and has
+   nothing to approve.
+
+   When the queue's real outputs are all present, every baton of that
+   queue is reported as done, and the stale "waiting_owner" note is
+   dropped. A baton that is genuinely waiting for the owner still gets its
+   buttons (that path comes from queue_core.pending_approvals()).
+"""
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test")
+WEB = ROOT / "web_gui_ms7a37.py"
+
+web = WEB.read_text(encoding="utf-8")
+
+# ================================================================== 1. matrix cells become details
+OLD_MATRIX = """ // the glanceable strip: one cell per role, colour carries the state
+ const SHORT={running:"執行",waiting:"等批准",answer:"等你答",owner:"等你處理",
+              stuck:"卡住",offline:"離線",idle:"閒置",problem:"錯誤",pending:"待確認"};
+ const matrix=`<div class="matrix">`+a.map(x=>{
+  const c=LEDCLASS[x.state]||"idle";
+  const word=SHORT[x.state]||x.state;
+  const role=(x.role||"").replace(/（.*?）/g,"").trim()||x.profile;
+  return `<div class="mcell" title="${esc(x.role+"（"+x.profile+"）："+word)}">
+   <span class="mlamp ${c}"></span><span class="mrole">${esc(role)}</span>
+   <span class="mstate ${c}">${esc(word)}</span></div>`}).join("")+`</div>`;"""
+
+NEW_MATRIX = """ // the glanceable strip: one cell per role, colour carries the state.
+ // Each cell is also the drill-down: click it for the task detail.
+ const SHORT={running:"執行",waiting:"等批准",answer:"等你答",owner:"等你處理",
+              stuck:"卡住",offline:"離線",idle:"閒置",problem:"錯誤",pending:"待確認"};
+ const detailOf=x=>{
+  const s=x.session||{};
+  const full=x.last_inbound||s.title||"";
+  const calls=s.tool_calls!=null?`累計 ${s.tool_calls}${x.max_turns?`　每輪上限 ${x.max_turns}`:""}`:"無";
+  const last=s.last_tool?`${esc(s.last_tool)} <span class="small">${tm(s.last_tool_at)}</span>`:"無";
+  const gw=`${esc(x.gateway)}${x.cli.length?`　CLI ${x.cli.length} 個`:""}`;
+  const prob=x.last_problem?`<div class="small">${st("problem")} ${esc(x.last_problem.text)} <span class="small">${tm(x.last_problem.at)}</span></div>`:"";
+  const flags=(x.flags||[]).map(f=>`<div class="small">${esc(f)}</div>`).join("");
+  return `<dl>
+   <dt>目前任務</dt><dd>${esc(full)||"無"}${s.source||s.activity?` <span class="small">${esc(s.source||"")} ${esc(s.activity||"")}</span>`:""}</dd>
+   <dt>工具呼叫</dt><dd>${calls}</dd>
+   <dt>最後動作</dt><dd>${last}</dd>
+   <dt>gateway</dt><dd>${gw}</dd>
+  </dl>`;
+ };
+ const matrix=`<div class="matrix">`+a.map(x=>{
+  const c=LEDCLASS[x.state]||"idle";
+  const word=SHORT[x.state]||x.state;
+  const role=(x.role||"").replace(/（.*?）/g,"").trim()||x.profile;
+  return `<details class="mcell" title="${esc(x.role+"（"+x.profile+"）："+word)}">
+   <summary><span class="mlamp ${c}"></span><span class="mrole">${esc(role)}</span>
+    <span class="mstate ${c}">${esc(word)}</span></summary>
+   <div class="adetail">${detailOf(x)}</div></details>`}).join("")+`</div>`;"""
+
+assert web.count(OLD_MATRIX) == 1, f"matrix anchor count={web.count(OLD_MATRIX)}"
+web = web.replace(OLD_MATRIX, NEW_MATRIX)
+print("ok: matrix cells are details")
+
+# drop the duplicated role rows entirely
+start_marker = """ document.getElementById("agents").innerHTML=master+matrix+a.map((x,i)=>{"""
+end_marker = """  </div></details>`}).join("");
+}"""
+si = web.index(start_marker)
+ei = web.index(end_marker, si) + len(end_marker)
+web = web[:si] + """ document.getElementById("agents").innerHTML=master+matrix;
+}""" + web[ei:]
+print("ok: role rows removed")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK (web)")
+
+# ================================================================== 2. done queue -> batons are done
+OLD_BAT = """                    "batons": [{"id": redact(b.get("id", "")), "profile": b.get("profile", ""),
+                                "status": b.get("status", ""), "note": redact(b.get("note", "")),"""
+NEW_BAT = """                    "batons": [{"id": redact(b.get("id", "")), "profile": b.get("profile", ""),
+                                "status": ("done" if prog["done"] else b.get("status", "")),
+                                "note": ("" if prog["done"] else redact(b.get("note", ""))),"""
+assert web.count(OLD_BAT) == 1, f"baton anchor count={web.count(OLD_BAT)}"
+web = web.replace(OLD_BAT, NEW_BAT)
+print("ok: batons follow the real output state")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK (web) 2")
+
+WEB.write_text(web, encoding="utf-8")
+print("web written", len(web))

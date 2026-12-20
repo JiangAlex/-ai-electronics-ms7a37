@@ -1,1 +1,173 @@
-IyBJUENCXF9BdXRvSm9iUHJvZ3Jlc3MgaW50ZXJmYWNlCgroh6rliqjluIPnur8gLyDoh6rliqjluIPlsYDkvZzkuJrov5vluqbnu5/orqEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9BdXRvSm9iUHJvZ3Jlc3MKYGBgCgojIyBSZW1hcmtzCgrpobblsYIgYHByb2dyZXNzYCDkuKTnsbvkvZzkuJrlv4XmnInvvJvlhbbkvZnlrZfmrrXmjInlvJXmk47lj6/pgInmkLrluKbvvJog5biD57q/5pC65bimIGByb3V0YWJpdGl0eWA8IS0tIC0tPu+8iOW4g+mAmueOh++8ie+8jOW4g+WxgOaQuuW4piBgZml0bmVzc2A8IS0tIC0tPu+8iEdBIOmAguW6lOW6pu+8iS8gYGdlbmVyYXRpb25gPCEtLSAtLT7vvIjlvZPliY3ku6PmlbDvvIkvIGBnZW5lcmF0aW9uc051bWA8IS0tIC0tPu+8iOaAu+S7o+aVsO+8iQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltmaXRuZXNzP10oLi9JUENCX0F1dG9Kb2JQcm9ncmVzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEdBIOmAguW6lOW6pu+8iOS7heiHquWKqOW4g+WxgOS9nOS4muaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dlbmVyYXRpb24/XSguL0lQQ0JfQXV0b0pvYlByb2dyZXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5b2T5YmN5Luj5pWw77yI5LuF6Ieq5Yqo5biD5bGA5L2c5Lia5pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2VuZXJhdGlvbnNOdW0/XSguL0lQQ0JfQXV0b0pvYlByb2dyZXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oC75Luj5pWw77yI5LuF6Ieq5Yqo5biD5bGA5L2c5Lia5pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvZ3Jlc3NdKC4vSVBDQl9BdXRvSm9iUHJvZ3Jlc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuW9k+WJjei/m+W6piBcWzAsIDFcXe+8iOW8leaTjuacgOaWsOS4gOasoei/reS7o+S4iuaKpeWAvO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdXRhYml0aXR5P10oLi9JUENCX0F1dG9Kb2JQcm9ncmVzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW4g+mAmueOhyBcWzAsIDFcXe+8iOS7heiHquWKqOW4g+e6v+S9nOS4muaQuuW4pu+8jOW8leaTjuacgOaWsOS4gOasoei/reS7o+S4iuaKpeWAvO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmaXRuZXNzCgojIElQQ0JcX0F1dG9Kb2JQcm9ncmVzcy5maXRuZXNzIHByb3BlcnR5CgpHQSDpgILlupTluqbvvIjku4Xoh6rliqjluIPlsYDkvZzkuJrmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaXRuZXNzPzogbnVtYmVyOwpgYGAKCiMjIyBnZW5lcmF0aW9uCgojIElQQ0JcX0F1dG9Kb2JQcm9ncmVzcy5nZW5lcmF0aW9uIHByb3BlcnR5CgrlvZPliY3ku6PmlbDvvIjku4Xoh6rliqjluIPlsYDkvZzkuJrmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZW5lcmF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBnZW5lcmF0aW9uc251bQoKIyBJUENCXF9BdXRvSm9iUHJvZ3Jlc3MuZ2VuZXJhdGlvbnNOdW0gcHJvcGVydHkKCuaAu+S7o+aVsO+8iOS7heiHquWKqOW4g+WxgOS9nOS4muaQuuW4pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdlbmVyYXRpb25zTnVtPzogbnVtYmVyOwpgYGAKCiMjIyBwcm9ncmVzcwoKIyBJUENCXF9BdXRvSm9iUHJvZ3Jlc3MucHJvZ3Jlc3MgcHJvcGVydHkKCuW9k+WJjei/m+W6piBcWzAsIDFcXe+8iOW8leaTjuacgOaWsOS4gOasoei/reS7o+S4iuaKpeWAvO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2dyZXNzOiBudW1iZXI7CmBgYAoKIyMjIHJvdXRhYml0aXR5CgojIElQQ0JcX0F1dG9Kb2JQcm9ncmVzcy5yb3V0YWJpdGl0eSBwcm9wZXJ0eQoK5biD6YCa546HIFxbMCwgMVxd77yI5LuF6Ieq5Yqo5biD57q/5L2c5Lia5pC65bim77yM5byV5pOO5pyA5paw5LiA5qyh6L+t5Luj5LiK5oql5YC877yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm91dGFiaXRpdHk/OiBudW1iZXI7CmBgYAo=
+# IPCB\_AutoJobProgress interface
+
+自动布线 / 自动布局作业进度统计
+
+## Signature
+
+```typescript
+interface IPCB_AutoJobProgress
+```
+
+## Remarks
+
+顶层 `progress` 两类作业必有；其余字段按引擎可选携带： 布线携带 `routabitity`<!-- -->（布通率），布局携带 `fitness`<!-- -->（GA 适应度）/ `generation`<!-- -->（当前代数）/ `generationsNum`<!-- -->（总代数）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fitness?](./IPCB_AutoJobProgress.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ GA 适应度（仅自动布局作业携带）
+
+</td></tr>
+<tr><td>
+
+[generation?](./IPCB_AutoJobProgress.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 当前代数（仅自动布局作业携带）
+
+</td></tr>
+<tr><td>
+
+[generationsNum?](./IPCB_AutoJobProgress.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 总代数（仅自动布局作业携带）
+
+</td></tr>
+<tr><td>
+
+[progress](./IPCB_AutoJobProgress.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+当前进度 \[0, 1\]（引擎最新一次迭代上报值）
+
+</td></tr>
+<tr><td>
+
+[routabitity?](./IPCB_AutoJobProgress.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 布通率 \[0, 1\]（仅自动布线作业携带，引擎最新一次迭代上报值）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### fitness
+
+# IPCB\_AutoJobProgress.fitness property
+
+GA 适应度（仅自动布局作业携带）
+
+## Signature
+
+```typescript
+fitness?: number;
+```
+
+### generation
+
+# IPCB\_AutoJobProgress.generation property
+
+当前代数（仅自动布局作业携带）
+
+## Signature
+
+```typescript
+generation?: number;
+```
+
+### generationsnum
+
+# IPCB\_AutoJobProgress.generationsNum property
+
+总代数（仅自动布局作业携带）
+
+## Signature
+
+```typescript
+generationsNum?: number;
+```
+
+### progress
+
+# IPCB\_AutoJobProgress.progress property
+
+当前进度 \[0, 1\]（引擎最新一次迭代上报值）
+
+## Signature
+
+```typescript
+progress: number;
+```
+
+### routabitity
+
+# IPCB\_AutoJobProgress.routabitity property
+
+布通率 \[0, 1\]（仅自动布线作业携带，引擎最新一次迭代上报值）
+
+## Signature
+
+```typescript
+routabitity?: number;
+```

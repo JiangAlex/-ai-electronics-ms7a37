@@ -1,1 +1,169 @@
-IyBJRE1UXF9FZGl0b3JUYWJJdGVtIGludGVyZmFjZQoKRWRpdG9yIHRhYgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX0VkaXRvclRhYkl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RvY3VtZW50VHlwZV0oLi9JRE1UX0VkaXRvclRhYkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VETVRcX0VkaXRvckRvY3VtZW50VHlwZV0oLi4vZW51bXMvRURNVF9FZGl0b3JEb2N1bWVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCkRvY3VtZW50IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkcmFnZ2FibGVdKC4vSURNVF9FZGl0b3JUYWJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKV2hldGhlciB0aGUgdGFiIGlzIGRyYWdnYWJsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzQWJsZURlbGV0ZV0oLi9JRE1UX0VkaXRvclRhYkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpXaGV0aGVyIHRoZSB0YWIgY2FuIGJlIGNsb3NlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RhYklkXSguL0lETVRfRWRpdG9yVGFiSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGFiIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGVdKC4vSURNVF9FZGl0b3JUYWJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUYWIgdGl0bGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZG9jdW1lbnR0eXBlCgojIElETVRcX0VkaXRvclRhYkl0ZW0uZG9jdW1lbnRUeXBlIHByb3BlcnR5CgpEb2N1bWVudCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZG9jdW1lbnRUeXBlOiBFRE1UX0VkaXRvckRvY3VtZW50VHlwZTsKYGBgCgojIyMgZHJhZ2dhYmxlCgojIElETVRcX0VkaXRvclRhYkl0ZW0uZHJhZ2dhYmxlIHByb3BlcnR5CgpXaGV0aGVyIHRoZSB0YWIgaXMgZHJhZ2dhYmxlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJhZ2dhYmxlOiBib29sZWFuOwpgYGAKCiMjIyBpc2FibGVkZWxldGUKCiMgSURNVFxfRWRpdG9yVGFiSXRlbS5pc0FibGVEZWxldGUgcHJvcGVydHkKCldoZXRoZXIgdGhlIHRhYiBjYW4gYmUgY2xvc2VkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXNBYmxlRGVsZXRlOiBib29sZWFuOwpgYGAKCiMjIyB0YWJpZAoKIyBJRE1UXF9FZGl0b3JUYWJJdGVtLnRhYklkIHByb3BlcnR5CgpUYWIgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0YWJJZDogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJRE1UXF9FZGl0b3JUYWJJdGVtLnRpdGxlIHByb3BlcnR5CgpUYWIgdGl0bGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAK
+# IDMT\_EditorTabItem interface
+
+Editor tab
+
+## Signature
+
+```typescript
+interface IDMT_EditorTabItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[documentType](./IDMT_EditorTabItem.md)
+
+</td><td>
+
+</td><td>
+
+[EDMT\_EditorDocumentType](../enums/EDMT_EditorDocumentType.md)
+
+</td><td>
+
+Document type
+
+</td></tr>
+<tr><td>
+
+[draggable](./IDMT_EditorTabItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether the tab is draggable
+
+</td></tr>
+<tr><td>
+
+[isAbleDelete](./IDMT_EditorTabItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether the tab can be closed
+
+</td></tr>
+<tr><td>
+
+[tabId](./IDMT_EditorTabItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Tab ID
+
+</td></tr>
+<tr><td>
+
+[title](./IDMT_EditorTabItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Tab title
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### documenttype
+
+# IDMT\_EditorTabItem.documentType property
+
+Document type
+
+## Signature
+
+```typescript
+documentType: EDMT_EditorDocumentType;
+```
+
+### draggable
+
+# IDMT\_EditorTabItem.draggable property
+
+Whether the tab is draggable
+
+## Signature
+
+```typescript
+draggable: boolean;
+```
+
+### isabledelete
+
+# IDMT\_EditorTabItem.isAbleDelete property
+
+Whether the tab can be closed
+
+## Signature
+
+```typescript
+isAbleDelete: boolean;
+```
+
+### tabid
+
+# IDMT\_EditorTabItem.tabId property
+
+Tab ID
+
+## Signature
+
+```typescript
+tabId: string;
+```
+
+### title
+
+# IDMT\_EditorTabItem.title property
+
+Tab title
+
+## Signature
+
+```typescript
+title: string;
+```

@@ -1,1 +1,38 @@
-IyDlt6XkvZzntIDpjIQKCiMjIDIwMjYtMTItMDcg4oCUIEcwIOiNieeov+i8qu+8iFBNIOS4u+aMge+8jOWbmyBBZ2VudCDkuqTmo5LvvIkKClBN77yaRWxlY3Ryb25pY3MgUHJvamVjdCBNYW5hZ2Vy77yIb3JnYXJjaCBwcm9maWxl77yJCgojIyMg6ICB6ZeG5oyH56S6CuWwh+aXouacieaineeivOaOg+aPj+WZqOWOn+Wei++8iOW+rumbqiBXYXZlc2hhcmUgRVNQMzItUzMg6ZaL55m85p2/ICsgUUwzMzAxTCDmjoPmj4/poK3vvInmlLnngrroh6rnoJQgUENCIOeUouWTgeOAggrml6LmnInpn4zpq5TlsIjmoYggYC9ob21lL2FsZXhfY2hpYW5nL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyL2Ag5ZSv6K6A44CCClBNIOS4u+aMge+8jOS+neW6j+S6pOajku+8mmVsZWN0cm9uaWNzIOKGkiBwY2Ig4oaSIG1lY2hhbmljYWwg4oaSIG1hbnVmYWN0dXJpbmcg4oaSIFBNIOaUtuaWguOAggrmnKzovKrlj6rlr6vojYnnqL/vvIzkuI3norAgRWFzeUVEQeOAggoKIyMjIOa0vuW3peaRmOimgQp8IEFnZW50IHwg5Lu75YuZIHwg55Si5Ye66I2J56i/IHwKfC0tLXwtLS18LS0tfAp8IGVsZWN0cm9uaWNzLWFnZW50IHwg56Gs6auU5pa55aGK5ZyW44CB6Zu75rqQ5qi544CB5Yqf6IO95L+d55WZL+aLv+aOieOAgeWFg+S7tuWAmemBuCB8IGAwMV9yZXNlYXJjaC9kcmFmdHMvaGFyZHdhcmVfYmxvY2ttYXBfdjAuMV8yMDI2MTIwNy5tZGDjgIFgMDJfc2NoZW1hdGljL2RyYWZ0cy9mdW5jdGlvbl9rZWVwX2Ryb3BfdjAuMV8yMDI2MTIwNy5tZGDjgIFgMDJfc2NoZW1hdGljL2RyYWZ0cy9jb21wb25lbnRfY2FuZGlkYXRlc192MC4xXzIwMjYxMjA3Lm1kYCB8CnwgcGNiLWFnZW50IHwg5p2/5bC65a+444CB5bGk5pW444CB5L2I57ea6YeN6bue44CBRVJDL0RSQyDmqqLmn6XmuIXllq4gfCBgMDNfcGNiL2RyYWZ0cy9ib2FyZF9mb3JtX2ZhY3Rvcl9sYXllcnNfdjAuMV8yMDI2MTIwNy5tZGAgfAp8IG1lY2hhbmljYWwtYWdlbnQgfCDmiYvmjIHlpJbmrrzjgIHmjoPmj4/nqpfjgIHmjInpjbXjgIHlubLmtonmuIXllq7jgIFPcGVuU0NBRCDojYnnqL8gfCBgMDRfbWVjaGFuaWNhbC9kcmFmdHMvZW5jbG9zdXJlX2NvbmNlcHRfdjAuMV8yMDI2MTIwNy5tZGDjgIFgZW5jbG9zdXJlX2NvbmNlcHRfdjAuMV8yMDI2MTIwNy5zY2FkYCB8CnwgbWFudWZhY3R1cmluZy1hZ2VudCB8IEpMQ1BDQiDmiZPmqKPpgbjpoIXjgIHlj6/lj5blvpfmgKfjgIFERk3jgIFCT00vQ1BMIOimj+WJhyB8IGAwN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9qbGNwY2Jfc2FtcGxlX25vdGVzX3YwLjFfMjAyNjEyMDcubWRgIHwKCiMjIyBQTSDmnKzkurrlt7LnlKLlh7oKLSBgMDBfcmVxdWlyZW1lbnRzL3JlcXVpcmVtZW50c192MC4xXzIwMjYxMjA3Lm1kYO+8iEcwIOmcgOaxguiNieeovyB2MC4x77yJCi0gYDAwX3JlcXVpcmVtZW50cy9xdWVzdGlvbnNfdjAuMV8yMDI2MTIwNy5tZGDvvIgqKuW3suS9nOW7oioq77yM55Sf5oiQ5pmC5pyJ6Kqk5qSN6YeN6KSH5q616JC977yJCi0gYDAwX3JlcXVpcmVtZW50cy9xdWVzdGlvbnNfdjAuMl8yMDI2MTIwNy5tZGDvvIjlvoXnorroqo3kuovpoIUgUTHigJNRMTTvvIznj77ooYzniYjmnKzvvIkKCiMjIyDkvp3mk5rnmoTml6LmnInkuovlr6bkvobmupDvvIjllK/oroDlvJXnlKjvvIkKLSDpn4zpq5QgYFJFQURNRS5tZGDjgIFgZG9jcy9ncGlvLW1hcC5tZGDjgIFgZG9jcy9tZW1vcnkubWRg44CBYGRvY3MvVE9ETy5tZGDjgIFgc3JjL2NvbmZpZy9waW5vdXQuaGAKLSDoqLvvvJpgZG9jcy9ncGlvLW1hcC5tZGAg54K66IiK56Gs6auU77yIRVNQMzItUzMtRGV2S2l0Qy0xICsgSUxJOTM0MSArIE9WMjY0MCArIOaQluahv++8ieWwjeaHieihqO+8jOiIh+ePvuazge+8iOW+rumbquS4gOmrlOadv++8ieS4jeespu+8jOW8leeUqOmcgOiou+aYjuOAggoKIyMjIOacrOi8quemgeatouS6i+mghe+8iOW3suaWvOa0vuW3peaMh+S7pOS4reaYjuS7pO+8iQotIOS4jeWRvOWPq++8j+S4jeS/ruaUuSBFYXN5RURB77yM5LiN55Wr5ZyW44CB5LiN5Yyv5Ye644CB5LiN6ZaL5bCI5qGICi0g5LiN6Ly45Ye65q2j5byPIEdlcmJlcu+8j0JPTe+8j0NQTO+8j1NUTAotIOS4jeeZu+WFpSBKTENQQ0LjgIHkuI3ku5jmrL7jgIHkuI3kuIvllq4KLSDkuI3lr6vlhaUgYDA4X3JlbGVhc2UvYAotIOS4jeS7o+WhqyBHQVRFUy5tZCDnmoTni4DmhYvvvI/mibnlh4bkurrvvI/mibnlh4bml6XmnJ8KCiMjIyDpl5zljaHni4DmhYsKRzDigJNHNiDlhajpg6jntq3mjIHjgIzlvoXmibnlh4bjgI3vvIzlg4XogIHpl4bmnKzkurrlj6/mibnlh4bjgIIK
+# 工作紀錄
+
+## 2026-12-07 — G0 草稿輪（PM 主持，四 Agent 交棒）
+
+PM：Electronics Project Manager（orgarch profile）
+
+### 老闆指示
+將既有條碼掃描器原型（微雪 Waveshare ESP32-S3 開發板 + QL3301L 掃描頭）改為自研 PCB 產品。
+既有韌體專案 `/home/alex_chiang/projects/esp32s3-barcode-scanner/` 唯讀。
+PM 主持，依序交棒：electronics → pcb → mechanical → manufacturing → PM 收斂。
+本輪只寫草稿，不碰 EasyEDA。
+
+### 派工摘要
+| Agent | 任務 | 產出草稿 |
+|---|---|---|
+| electronics-agent | 硬體方塊圖、電源樹、功能保留/拿掉、元件候選 | `01_research/drafts/hardware_blockmap_v0.1_20261207.md`、`02_schematic/drafts/function_keep_drop_v0.1_20261207.md`、`02_schematic/drafts/component_candidates_v0.1_20261207.md` |
+| pcb-agent | 板尺寸、層數、佈線重點、ERC/DRC 檢查清單 | `03_pcb/drafts/board_form_factor_layers_v0.1_20261207.md` |
+| mechanical-agent | 手持外殼、掃描窗、按鍵、干涉清單、OpenSCAD 草稿 | `04_mechanical/drafts/enclosure_concept_v0.1_20261207.md`、`enclosure_concept_v0.1_20261207.scad` |
+| manufacturing-agent | JLCPCB 打樣選項、可取得性、DFM、BOM/CPL 規則 | `07_manufacturing/drafts/jlcpcb_sample_notes_v0.1_20261207.md` |
+
+### PM 本人已產出
+- `00_requirements/requirements_v0.1_20261207.md`（G0 需求草稿 v0.1）
+- `00_requirements/questions_v0.1_20261207.md`（**已作廢**，生成時有誤植重複段落）
+- `00_requirements/questions_v0.2_20261207.md`（待確認事項 Q1–Q14，現行版本）
+
+### 依據的既有事實來源（唯讀引用）
+- 韌體 `README.md`、`docs/gpio-map.md`、`docs/memory.md`、`docs/TODO.md`、`src/config/pinout.h`
+- 註：`docs/gpio-map.md` 為舊硬體（ESP32-S3-DevKitC-1 + ILI9341 + OV2640 + 搖桿）對應表，與現況（微雪一體板）不符，引用需註明。
+
+### 本輪禁止事項（已於派工指令中明令）
+- 不呼叫／不修改 EasyEDA，不畫圖、不匯出、不開專案
+- 不輸出正式 Gerber／BOM／CPL／STL
+- 不登入 JLCPCB、不付款、不下單
+- 不寫入 `08_release/`
+- 不代填 GATES.md 的狀態／批准人／批准日期
+
+### 關卡狀態
+G0–G6 全部維持「待批准」，僅老闆本人可批准。

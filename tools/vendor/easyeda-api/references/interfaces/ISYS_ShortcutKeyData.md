@@ -1,1 +1,169 @@
-IyBJU1lTXF9TaG9ydGN1dEtleURhdGEgaW50ZXJmYWNlCgrlv6vmjbfplK7mlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19TaG9ydGN1dEtleURhdGEKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3JhbmdlXSguL0lTWVNfU2hvcnRjdXRLZXlEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tFU1lTXF9TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclJhbmdlXSguLi9lbnVtcy9FU1lTX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yUmFuZ2UubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuW/q+aNt+mUrueUn+aViOmhtemdouiMg+WbtAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbWFya10oLi9JU1lTX1Nob3J0Y3V0S2V5RGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5aSH5rOoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NlbmVdKC4vSVNZU19TaG9ydGN1dEtleURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0VTWVNcX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yU2NlbmVdKC4uL2VudW1zL0VTWVNfU2hvcnRjdXRLZXlFZmZlY3RpdmVFZGl0b3JTY2VuZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK5b+r5o236ZSu55Sf5pWI5Zy65pmv6IyD5Zu0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvcnRjdXRLZXldKC4vSVNZU19TaG9ydGN1dEtleURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RTWVNcX1Nob3J0Y3V0S2V5c10oLi4vdHlwZXMvVFNZU19TaG9ydGN1dEtleXMubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoK5b+r5o236ZSuCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGVdKC4vSVNZU19TaG9ydGN1dEtleURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuagh+mimAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByYW5nZQoKIyBJU1lTXF9TaG9ydGN1dEtleURhdGEucmFuZ2UgcHJvcGVydHkKCuW/q+aNt+mUrueUn+aViOmhtemdouiMg+WbtAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhbmdlOiBBcnJheTxFU1lTX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yUmFuZ2U+OwpgYGAKCiMjIyByZW1hcmsKCiMgSVNZU1xfU2hvcnRjdXRLZXlEYXRhLnJlbWFyayBwcm9wZXJ0eQoK5aSH5rOoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVtYXJrOiBzdHJpbmc7CmBgYAoKIyMjIHNjZW5lCgojIElTWVNcX1Nob3J0Y3V0S2V5RGF0YS5zY2VuZSBwcm9wZXJ0eQoK5b+r5o236ZSu55Sf5pWI5Zy65pmv6IyD5Zu0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2NlbmU6IEFycmF5PEVTWVNfU2hvcnRjdXRLZXlFZmZlY3RpdmVFZGl0b3JTY2VuZT47CmBgYAoKIyMjIHNob3J0Y3V0a2V5CgojIElTWVNcX1Nob3J0Y3V0S2V5RGF0YS5zaG9ydGN1dEtleSBwcm9wZXJ0eQoK5b+r5o236ZSuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvcnRjdXRLZXk6IFRTWVNfU2hvcnRjdXRLZXlzIHwgbnVsbDsKYGBgCgojIyMgdGl0bGUKCiMgSVNZU1xfU2hvcnRjdXRLZXlEYXRhLnRpdGxlIHByb3BlcnR5CgrmoIfpopgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAK
+# ISYS\_ShortcutKeyData interface
+
+快捷键数据
+
+## Signature
+
+```typescript
+interface ISYS_ShortcutKeyData
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[range](./ISYS_ShortcutKeyData.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorRange](../enums/ESYS_ShortcutKeyEffectiveEditorRange.md)<!-- -->&gt;
+
+</td><td>
+
+快捷键生效页面范围
+
+</td></tr>
+<tr><td>
+
+[remark](./ISYS_ShortcutKeyData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+备注
+
+</td></tr>
+<tr><td>
+
+[scene](./ISYS_ShortcutKeyData.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorScene](../enums/ESYS_ShortcutKeyEffectiveEditorScene.md)<!-- -->&gt;
+
+</td><td>
+
+快捷键生效场景范围
+
+</td></tr>
+<tr><td>
+
+[shortcutKey](./ISYS_ShortcutKeyData.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md) \| null
+
+</td><td>
+
+快捷键
+
+</td></tr>
+<tr><td>
+
+[title](./ISYS_ShortcutKeyData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+标题
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### range
+
+# ISYS\_ShortcutKeyData.range property
+
+快捷键生效页面范围
+
+## Signature
+
+```typescript
+range: Array<ESYS_ShortcutKeyEffectiveEditorRange>;
+```
+
+### remark
+
+# ISYS\_ShortcutKeyData.remark property
+
+备注
+
+## Signature
+
+```typescript
+remark: string;
+```
+
+### scene
+
+# ISYS\_ShortcutKeyData.scene property
+
+快捷键生效场景范围
+
+## Signature
+
+```typescript
+scene: Array<ESYS_ShortcutKeyEffectiveEditorScene>;
+```
+
+### shortcutkey
+
+# ISYS\_ShortcutKeyData.shortcutKey property
+
+快捷键
+
+## Signature
+
+```typescript
+shortcutKey: TSYS_ShortcutKeys | null;
+```
+
+### title
+
+# ISYS\_ShortcutKeyData.title property
+
+标题
+
+## Signature
+
+```typescript
+title: string;
+```

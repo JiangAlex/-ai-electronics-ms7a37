@@ -1,1 +1,115 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtPcHRpb25zIGludGVyZmFjZQoKUERGIOawtOWNsOmFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya09wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbnRlbnQ/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOawtOWNsOWGheWuue+8jOaUr+aMgSBge1Byb2plY3QgTmFtZX1gPCEtLSAtLT7jgIFge0RvY3VtZW50IE5hbWV9YCDljaDkvY3nrKYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93P10oLi9JUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya09wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5pi+56S65rC05Y2wCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3R5bGVDb25maWc/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrU3R5bGVDb25maWddKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOawtOWNsOagt+W8j++8iGBJUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya1N0eWxlQ29uZmlnYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbnRlbnQKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrT3B0aW9ucy5jb250ZW50IHByb3BlcnR5CgrmsLTljbDlhoXlrrnvvIzmlK/mjIEgYHtQcm9qZWN0IE5hbWV9YDwhLS0gLS0+44CBYHtEb2N1bWVudCBOYW1lfWAg5Y2g5L2N56ymCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29udGVudD86IHN0cmluZzsKYGBgCgojIyMgc2hvdwoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtPcHRpb25zLnNob3cgcHJvcGVydHkKCuaYr+WQpuaYvuekuuawtOWNsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNob3c/OiBib29sZWFuOwpgYGAKCiMjIyBzdHlsZWNvbmZpZwoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtPcHRpb25zLnN0eWxlQ29uZmlnIHByb3BlcnR5CgrmsLTljbDmoLflvI/vvIhgSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZ2A8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0eWxlQ29uZmlnPzogSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZzsKYGBgCg==
+# IPCB\_ManufactureDataPdfWatermarkOptions interface
+
+PDF 水印配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataPdfWatermarkOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[content?](./IPCB_ManufactureDataPdfWatermarkOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 水印内容，支持 `{Project Name}`<!-- -->、`{Document Name}` 占位符
+
+</td></tr>
+<tr><td>
+
+[show?](./IPCB_ManufactureDataPdfWatermarkOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示水印
+
+</td></tr>
+<tr><td>
+
+[styleConfig?](./IPCB_ManufactureDataPdfWatermarkOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_ManufactureDataPdfWatermarkStyleConfig](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+_(Optional)_ 水印样式（`IPCB_ManufactureDataPdfWatermarkStyleConfig`<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### content
+
+# IPCB\_ManufactureDataPdfWatermarkOptions.content property
+
+水印内容，支持 `{Project Name}`<!-- -->、`{Document Name}` 占位符
+
+## Signature
+
+```typescript
+content?: string;
+```
+
+### show
+
+# IPCB\_ManufactureDataPdfWatermarkOptions.show property
+
+是否显示水印
+
+## Signature
+
+```typescript
+show?: boolean;
+```
+
+### styleconfig
+
+# IPCB\_ManufactureDataPdfWatermarkOptions.styleConfig property
+
+水印样式（`IPCB_ManufactureDataPdfWatermarkStyleConfig`<!-- -->）
+
+## Signature
+
+```typescript
+styleConfig?: IPCB_ManufactureDataPdfWatermarkStyleConfig;
+```

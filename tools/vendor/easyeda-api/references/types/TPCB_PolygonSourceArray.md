@@ -1,1 +1,85 @@
-IyBUUENCXF9Qb2x5Z29uU291cmNlQXJyYXkgdHlwZQoKU2luZ2xlIHBvbHlnb24gc291cmNlIGFycmF5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUUENCX1BvbHlnb25Tb3VyY2VBcnJheSA9IEFycmF5PCdMJyB8ICdBUkMnIHwgJ0NBUkMnIHwgJ0MnIHwgJ1InIHwgJ0NJUkNMRScgfCBudW1iZXI+OwpgYGAKCiMjIFJlbWFya3MKCkEgc2luZ2xlIHBvbHlnb24gaXMgYSByZWdpb24gZGVzY3JpYmVkIGJ5IGFuIHVuYnJva2VuIGxpbmUgd2hvc2Ugc3RhcnQgYW5kIGVuZCBjb2luY2lkZS4gSWYgdGhlIHN0YXJ0IGFuZCBlbmQgZG8gbm90IGNvaW5jaWRlLCB0aGV5IHdpbGwgYmUgYXV0b21hdGljYWxseSBjbG9zZWQuCgpFeGFtcGxlIG9mIHRoZSBkYXRhIGZvcm1hdCBvZiBhIHNpbmdsZSBwb2x5Z29uOgoKYFszMDAsIDIwMCwgJ0wnLCA0MDAsIDIwMCwgJ0FSQycsIDQwMCwgMjIwLCAxNSwgJ0MnLCAyMDAsIDUwMCwgNDAwLCAzMDAsIDEwMCwgMTAwXWAKCmBbJ1InLCAxMDAsIDIwMCwgMzAwLCAzMDAsIDAsIDBdYAoKYFsnQ0lSQ0xFJywgMTAwLCAyMDAsIDVdYAoKVGhlIGRhdGEgb2YgYSBzaW5nbGUgcG9seWdvbiBpcyBjb21wb3NlZCBvZiB0aGUgZm9sbG93aW5nIG1vZGVzOgoKMS4gTCBsaW5lIG1vZGUKCmB4MSB5MSBMIHgyIHkzIHgzIHkzIC4uLmAKCi0gYHtudW1iZXJ9YCBgeGAgLSBYIGNvb3JkaW5hdGUgb2YgdGhlIGxpbmUgcG9pbnQKCi0gYHtudW1iZXJ9YCBgeWAgLSBZIGNvb3JkaW5hdGUgb2YgdGhlIGxpbmUgcG9pbnQKCuKRoSBBUkMvQ0FSQyBhcmMgbW9kZQoKYEFSQ2AgaXMgdHdvLXBvaW50IGFyYyBpbnRlcmFjdGlvbiwgYW5kIGBDQVJDYCBpcyBjZW50ZXIgYXJjIGludGVyYWN0aW9uCgpgc3RhcnRYIHN0YXJ0WSBBUkMgYXJjQW5nbGUgZW5kWCBlbmRZYAoKYHN0YXJ0WCBzdGFydFkgQ0FSQyBhcmNBbmdsZSBlbmRYIGVuZFlgCgotIGB7bnVtYmVyfWAgYHN0YXJ0WGAgLSBTdGFydCBYCgotIGB7bnVtYmVyfWAgYHN0YXJ0WWAgLSBTdGFydCBZCgotIGB7bnVtYmVyfWAgYGFyY0FuZ2xlYCAtIEFyYyBhbmdsZSAobmVnYXRpdmUgdmFsdWVzIHJvdGF0ZSBjbG9ja3dpc2U7IGluIGRlZ3JlZXMpCgotIGB7bnVtYmVyfWAgYGVuZFhgIC0gRW5kIFgKCi0gYHtudW1iZXJ9YCBgZW5kWWAgLSBFbmQgWQoKMy4gQyBjdWJpYyBCZXppZXIgbW9kZQoKYHgxIHkxIEMgeDIgeTIgeDMgeTMgeDQgeTQgLi4uYAoKLSBge251bWJlcn1gIGB4YCAtIENvbnRyb2wgcG9pbnQgWAoKLSBge251bWJlcn1gIGB5YCAtIENvbnRyb2wgcG9pbnQgWQoK4pGjIFIgcmVjdGFuZ2xlIG1vZGUKCmBSIHggeSB3aWR0aCBoZWlnaHQgcm90IHJvdW5kYAoKLSBge251bWJlcn1gIGB4YCAtIHRvcC1sZWZ0IHBvaW50IFgKCi0gYHtudW1iZXJ9YCBgeWAgLSB0b3AtbGVmdCBwb2ludCBZCgotIGB7bnVtYmVyfWAgYHdpZHRoYCAtIHdpZHRoCgotIGB7bnVtYmVyfWAgYGhlaWdodGAgLSBoZWlnaHQKCi0gYHtudW1iZXJ9YCBgcm90YXRpb25gIC0gcm90YXRpb24gYW5nbGUKCi0gYHtudW1iZXJ9YCBgcm91bmRgIC0gY29ybmVyIHJhZGl1cwoKNS4gQ0lSQ0xFIG1vZGUKCmBDSVJDTEUgY3ggY3kgcmFkaXVzYAoKLSBge251bWJlcn1gIGBjeGAgLSBjZW50ZXIgcG9pbnQgWAoKLSBge251bWJlcn1gIGB4eWAgLSBjZW50ZXIgcG9pbnQgWQoKLSBge251bWJlcn1gIGByYWRpdXNgIC0gcmFkaXVzCgotIGB7bnVtYmVyfWAgYHJhZGl1c2AgLSDljYrlvoQ=
+# TPCB\_PolygonSourceArray type
+
+Single polygon source array
+
+## Signature
+
+```typescript
+type TPCB_PolygonSourceArray = Array<'L' | 'ARC' | 'CARC' | 'C' | 'R' | 'CIRCLE' | number>;
+```
+
+## Remarks
+
+A single polygon is a region described by an unbroken line whose start and end coincide. If the start and end do not coincide, they will be automatically closed.
+
+Example of the data format of a single polygon:
+
+`[300, 200, 'L', 400, 200, 'ARC', 400, 220, 15, 'C', 200, 500, 400, 300, 100, 100]`
+
+`['R', 100, 200, 300, 300, 0, 0]`
+
+`['CIRCLE', 100, 200, 5]`
+
+The data of a single polygon is composed of the following modes:
+
+1. L line mode
+
+`x1 y1 L x2 y3 x3 y3 ...`
+
+- `{number}` `x` - X coordinate of the line point
+
+- `{number}` `y` - Y coordinate of the line point
+
+② ARC/CARC arc mode
+
+`ARC` is two-point arc interaction, and `CARC` is center arc interaction
+
+`startX startY ARC arcAngle endX endY`
+
+`startX startY CARC arcAngle endX endY`
+
+- `{number}` `startX` - Start X
+
+- `{number}` `startY` - Start Y
+
+- `{number}` `arcAngle` - Arc angle (negative values rotate clockwise; in degrees)
+
+- `{number}` `endX` - End X
+
+- `{number}` `endY` - End Y
+
+3. C cubic Bezier mode
+
+`x1 y1 C x2 y2 x3 y3 x4 y4 ...`
+
+- `{number}` `x` - Control point X
+
+- `{number}` `y` - Control point Y
+
+④ R rectangle mode
+
+`R x y width height rot round`
+
+- `{number}` `x` - top-left point X
+
+- `{number}` `y` - top-left point Y
+
+- `{number}` `width` - width
+
+- `{number}` `height` - height
+
+- `{number}` `rotation` - rotation angle
+
+- `{number}` `round` - corner radius
+
+5. CIRCLE mode
+
+`CIRCLE cx cy radius`
+
+- `{number}` `cx` - center point X
+
+- `{number}` `xy` - center point Y
+
+- `{number}` `radius` - radius
+
+- `{number}` `radius` - 半径

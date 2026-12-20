@@ -1,1 +1,40 @@
-IyBUQWN0aXZlTGF5ZXIKCj4g6L+U5ZueIFtQQ0Ig5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQoKIyMg5a6a5LmJCgrphY3nva7lvZPliY3mv4DmtLvlsYIKCuS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKirvvIhgdHlwZToiQUNUSVZFX0xBWUVSImDvvInvvJrorrDkvY8qKuS4iuasoeWBnOeVmeWcqOWTquS4gOWxgioq77yIYGxheWVySWRg77yJ77yMCuaJk+W8gOaWh+aho+aXtuaNruatpOaBouWkjeOAggoK4pqg77iPIOWug+WPquaYr+S4gOadoSoq54q25oCB6K6w5b2VKirvvIzkuI3mj4/ov7DlsYLnmoTku7vkvZXlsZ7mgKfvvJrlsYLnmoTnsbvlnosgLyDliKvlkI0gLyDpopzoibLlnKggW1RMYXllcldpcmVdKC4vbGF5ZXIubWQp77yMCueJqeeQhuWghuWPoOWcqCBbVExheWVyUGh5c10oLi9sYXllcl9waHlzLm1kKe+8m+acrOexu+Wei+mHjOWPquacieOAjOWTquS4gOWxguOAjei/meS4gOS4quaVsO+8jOWIq+aLv+Wug+W9k+WxguWumuS5ieeUqOOAggoKaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgIkFDVElWRV9MQVlFUiJg77yI6L+Z57G7Kirlm7rlrprljZXkvosgaWQqKiDop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGxheWVySWQgfCBudW1iZXIgXHwgW0VMYXllckNvZGVdKC4uL1JFRkVSRU5DRS9lLWxheWVyLWNvZGUubWQpIHwg4pyTIHwgLSB8IOWxguW6j+WPt++8mioq56ys5Yeg5Y+35piv5ZOq5LiA5bGC6KeBIFtFTGF5ZXJDb2RlXSguLi9SRUZFUkVOQ0UvZS1sYXllci1jb2RlLm1kKSoq77yIYDFgID0g6aG25bGC44CBYDQ3YCA9IOWtlOWxgiDigKbvvInjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtYWN0aXZlLWxheWVyLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbGF5ZXJJZGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1hY3RpdmUtbGF5ZXIubWQpCgo=
+# TActiveLayer
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+配置当前激活层
+
+一份文档里**只有一条**（`type:"ACTIVE_LAYER"`）：记住**上次停留在哪一层**（`layerId`），
+打开文档时据此恢复。
+
+⚠️ 它只是一条**状态记录**，不描述层的任何属性：层的类型 / 别名 / 颜色在 [TLayerWire](./layer.md)，
+物理堆叠在 [TLayerPhys](./layer_phys.md)；本类型里只有「哪一层」这一个数，别拿它当层定义用。
+
+id 是**固定单例名** `"ACTIVE_LAYER"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层序号：**第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)**（`1` = 顶层、`47` = 孔层 …）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-active-layer.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `layerId`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-active-layer.md)
+

@@ -1,1 +1,92 @@
-IyBJU1lTXF9Ub29sUGNiU291cmNlIGludGVyZmFjZQoKUENCIOadpea6kO+8iOWFtuWug+W3peeoi++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX1Rvb2xQY2JTb3VyY2UKYGBgCgojIyBSZW1hcmtzCgrnlKjkuo7mjIflrprlhbblroPlt6XnqIvlhoXnmoQgUENCIOaWh+ahowoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwY2JVdWlkXSguL0lTWVNfVG9vbFBjYlNvdXJjZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUENCIOeahOaWh+ahoyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdFV1aWRdKC4vSVNZU19Ub29sUGNiU291cmNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhbblroPlt6XnqIvnmoTlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwY2J1dWlkCgojIElTWVNcX1Rvb2xQY2JTb3VyY2UucGNiVXVpZCBwcm9wZXJ0eQoKUENCIOeahOaWh+ahoyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiVXVpZDogc3RyaW5nOwpgYGAKCiMjIyBwcm9qZWN0dXVpZAoKIyBJU1lTXF9Ub29sUGNiU291cmNlLnByb2plY3RVdWlkIHByb3BlcnR5CgrlhbblroPlt6XnqIvnmoTlt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RVdWlkOiBzdHJpbmc7CmBgYAo=
+# ISYS\_ToolPcbSource interface
+
+PCB 来源（其它工程）
+
+## Signature
+
+```typescript
+interface ISYS_ToolPcbSource
+```
+
+## Remarks
+
+用于指定其它工程内的 PCB 文档
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pcbUuid](./ISYS_ToolPcbSource.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+PCB 的文档 UUID
+
+</td></tr>
+<tr><td>
+
+[projectUuid](./ISYS_ToolPcbSource.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+其它工程的工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pcbuuid
+
+# ISYS\_ToolPcbSource.pcbUuid property
+
+PCB 的文档 UUID
+
+## Signature
+
+```typescript
+pcbUuid: string;
+```
+
+### projectuuid
+
+# ISYS\_ToolPcbSource.projectUuid property
+
+其它工程的工程 UUID
+
+## Signature
+
+```typescript
+projectUuid: string;
+```

@@ -1,1 +1,169 @@
-IyBUZXh0UHJvcHMgaW50ZXJmYWNlCgrmlofmnKznu4Tku7bvvJrpnZnmgIHmlofmnKzlsZXnpLoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgVGV4dFByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2xvcj9dKC4vVGV4dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVGV4dCBjb2xvcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZvbnRGYW1pbHk/XSguL1RleHRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEZvbnQgZmFtaWx5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9udFNpemU/XSguL1RleHRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEZvbnQgc2l6ZSAoIHBpeGVscykKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZXh0QWxpZ24/XSguL1RleHRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonbGVmdCcgXHwgJ2NlbnRlcicgXHwgJ3JpZ2h0JwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSG9yaXpvbnRhbCBhbGlnbm1lbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2YWx1ZV0oLi9UZXh0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClRleHQgY29udGVudCAoIHJlcXVpcmVkKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2xvcgoKIyBUZXh0UHJvcHMuY29sb3IgcHJvcGVydHkKClRleHQgY29sb3IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZzsKYGBgCgojIyMgZm9udGZhbWlseQoKIyBUZXh0UHJvcHMuZm9udEZhbWlseSBwcm9wZXJ0eQoKRm9udCBmYW1pbHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb250RmFtaWx5Pzogc3RyaW5nOwpgYGAKCiMjIyBmb250c2l6ZQoKIyBUZXh0UHJvcHMuZm9udFNpemUgcHJvcGVydHkKCkZvbnQgc2l6ZSAoIHBpeGVscykKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb250U2l6ZT86IG51bWJlcjsKYGBgCgojIyMgdGV4dGFsaWduCgojIFRleHRQcm9wcy50ZXh0QWxpZ24gcHJvcGVydHkKCkhvcml6b250YWwgYWxpZ25tZW50CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGV4dEFsaWduPzogJ2xlZnQnIHwgJ2NlbnRlcicgfCAncmlnaHQnOwpgYGAKCiMjIyB2YWx1ZQoKIyBUZXh0UHJvcHMudmFsdWUgcHJvcGVydHkKClRleHQgY29udGVudCAoIHJlcXVpcmVkKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlOiBzdHJpbmc7CmBgYAo=
+# TextProps interface
+
+文本组件：静态文本展示
+
+## Signature
+
+```typescript
+interface TextProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./TextProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text color
+
+</td></tr>
+<tr><td>
+
+[fontFamily?](./TextProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Font family
+
+</td></tr>
+<tr><td>
+
+[fontSize?](./TextProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Font size ( pixels)
+
+</td></tr>
+<tr><td>
+
+[textAlign?](./TextProps.md)
+
+</td><td>
+
+</td><td>
+
+'left' \| 'center' \| 'right'
+
+</td><td>
+
+_(Optional)_ Horizontal alignment
+
+</td></tr>
+<tr><td>
+
+[value](./TextProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Text content ( required)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# TextProps.color property
+
+Text color
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### fontfamily
+
+# TextProps.fontFamily property
+
+Font family
+
+## Signature
+
+```typescript
+fontFamily?: string;
+```
+
+### fontsize
+
+# TextProps.fontSize property
+
+Font size ( pixels)
+
+## Signature
+
+```typescript
+fontSize?: number;
+```
+
+### textalign
+
+# TextProps.textAlign property
+
+Horizontal alignment
+
+## Signature
+
+```typescript
+textAlign?: 'left' | 'center' | 'right';
+```
+
+### value
+
+# TextProps.value property
+
+Text content ( required)
+
+## Signature
+
+```typescript
+value: string;
+```

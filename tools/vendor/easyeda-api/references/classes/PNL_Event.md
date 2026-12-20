@@ -1,1 +1,13 @@
-IyBQTkxcX0V2ZW50IGNsYXNzCgrpnaLmnb8gLyDkuovku7bnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQTkxfRXZlbnQKYGBgCgojIyBSZW1hcmtzCgrorqLpmIXnvJbovpHlmajph4zlj5HnlJ/nmoTkuovvvJrlm77lhYPnmoTmlrDlop4gLyDkv67mlLkgLyDliKDpmaTjgIHpvKDmoIfpgInkuK3kuI7np7vliqjjgIIg5Zue6LCD5Y+q57uZ5b+F6KaB5L+h5oGv77yI5LqL5Lu257G75Z6LICsg55u45YWzIElE77yJ77yM6KaB5a6M5pW05pWw5o2u5YaN6LCD5a+55bqU5p+l6K+i5o6l5Y+j44CCIOebkeWQrOWZqOaMieaJqeWxleWGheWUr+S4gOeahCBJRCDnrqHnkIbvvIzlj6/ku6Xlj6rop6blj5HkuIDmrKHjgII=
+# PNL\_Event class
+
+面板 / 事件类
+
+## Signature
+
+```typescript
+class PNL_Event
+```
+
+## Remarks
+
+订阅编辑器里发生的事：图元的新增 / 修改 / 删除、鼠标选中与移动。 回调只给必要信息（事件类型 + 相关 ID），要完整数据再调对应查询接口。 监听器按扩展内唯一的 ID 管理，可以只触发一次。

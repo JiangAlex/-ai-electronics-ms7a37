@@ -1,1 +1,15 @@
-IyBUUGFydCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUEFSVCIsInRpY2tldCI6MSwiaWQiOiIzYzQ5ZmYzMGUzOTU0MzVkIn18fHsidGl0bGUiOiJwYXJ0LjEifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNDSF9QQUdFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSF9QQUdFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvcGFydC5tZCkKCg==
+# TPart 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PART","ticket":1,"id":"3c49ff30e395435d"}||{"title":"part.1"}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/part.md)
+

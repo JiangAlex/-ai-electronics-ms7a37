@@ -1,1 +1,14 @@
-IyBQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50IGNsYXNzCgrpnaLmnb8gLyDovoXliqnngrnlm77lhYPnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQgaW1wbGVtZW50cyBJUE5MX1ByaW1pdGl2ZUFQSQpgYGAKKipJbXBsZW1lbnRzOioqIFtJUE5MXF9QcmltaXRpdmVBUEldKC4uL2ludGVyZmFjZXMvSVBOTF9QcmltaXRpdmVBUEkubWQpCgojIyBSZW1hcmtzCgrovoXliqnngrnnmoTlop7liKDmlLnmn6XvvJvovoXliqnngrnnlKjkuo7mibnph4/luIPlsYDlrprkvY3ln7rlh4bvvIzkuI3lj4LkuI7nlJ/kuqflr7zlh7rvvJvlnZDmoIfkuLrnlLvluIPlnZDmoIfvvIhweOOAgVkg6L205ZCR5LiK5Li65q2j77yJIOWbvuWFgyBJRO+8iGBwcmltaXRpdmVJZGA8IS0tIC0tPu+8ieS4uueos+Wumuagh+ivhu+8jOWvueW6lOaVsOaNruaooeWeiyBgZ0lkYDwhLS0gLS0+77yM5Lya6K+d5YaF5LiN5Y+Y44CB6Leo5L+d5a2Y5pyJ5pWI77yb57yW6L6R5Zmo5bGV56S657yW5Y+377yIYGlkYDwhLS0gLS0+77yM5b2i5aaCIGBlYCArIOW6j+WPt++8ieeUsee8luivkeWZqOmHjeaOkuS4i+WPkeOAgeS8muWPmOWMlu+8jOS4jeS9nOS4uuWbvuWFg+agh+ivhuOAgg==
+# PNL\_PrimitiveAuxiliaryPoint class
+
+面板 / 辅助点图元类
+
+## Signature
+
+```typescript
+class PNL_PrimitiveAuxiliaryPoint implements IPNL_PrimitiveAPI
+```
+**Implements:** [IPNL\_PrimitiveAPI](../interfaces/IPNL_PrimitiveAPI.md)
+
+## Remarks
+
+辅助点的增删改查；辅助点用于批量布局定位基准，不参与生产导出；坐标为画布坐标（px、Y 轴向上为正） 图元 ID（`primitiveId`<!-- -->）为稳定标识，对应数据模型 `gId`<!-- -->，会话内不变、跨保存有效；编辑器展示编号（`id`<!-- -->，形如 `e` + 序号）由编译器重排下发、会变化，不作为图元标识。

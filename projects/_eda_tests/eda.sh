@@ -1,1 +1,9 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEtpcm8gZmVhc2liaWxpdHkgaGVscGVyOiBydW4gRWFzeUVEQSBDTEkgd2l0aCBvdXRwdXQgdG8gYSBmaWxlIChzZXJ2ZXIgaW5oZXJpdHMgc3Rkb3V0OyBhIHBpcGUgd291bGQgaGFuZykuCiMgVXNhZ2U6IGVkYS5zaCA8Y2xpIGFyZ3MuLi4+Ck9VVD0iJChkaXJuYW1lICIkMCIpLy5lZGFfb3V0LiQkIgp0aW1lb3V0ICIke0VEQV9USU1FT1VUOi0yMDB9IiBlYXN5ZWRhLXBybyAiJEAiID4gIiRPVVQiIDI+L2Rldi9udWxsIDwgL2Rldi9udWxsCnJjPSQ/CmdyZXAgJ157JyAiJE9VVCIgfCB0YWlsIC0xCnJtIC1mICIkT1VUIgpleGl0ICRyYwo=
+#!/usr/bin/env bash
+# Kiro feasibility helper: run EasyEDA CLI with output to a file (server inherits stdout; a pipe would hang).
+# Usage: eda.sh <cli args...>
+OUT="$(dirname "$0")/.eda_out.$$"
+timeout "${EDA_TIMEOUT:-200}" easyeda-pro "$@" > "$OUT" 2>/dev/null < /dev/null
+rc=$?
+grep '^{' "$OUT" | tail -1
+rm -f "$OUT"
+exit $rc

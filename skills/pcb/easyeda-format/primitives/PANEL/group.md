@@ -1,1 +1,56 @@
-IyBUUGFuZWxHcm91cAoKPiDov5Tlm54gW1BBTkVMIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BBTkVMLm1kKQoKIyMg5a6a5LmJCgrpnaLmnb/liIbnu4TmjqfliLYKCuOAkOiBlOWKqOWinuWIoMK35b+F6aG75oiQ57uE5pON5L2c44CR6Z2i5p2/5LiOIFBDQi/ljp/nkIblm74qKuebuOWPjSoq77yaKirliKDpmaTnu4TlkIjkvJrov57lkIznu4TlhoXmiJDlkZjlm77lhYMK5ZKM5a2Q57uE5ZCI5LiA6LW35Yig6ZmkKirvvIjlj6rmnInjgIzlj5bmtojnu4TlkIjjgI3miY3kv53nlZnmiJDlkZjvvInjgIIK5Y+m5aSW77yM5Yig6Zmk6KKr5bC65a+45qCH5rOo5YWz6IGU55qE5Zu+5YWD5pe277yM5YWz6IGU55qEIERJTUVOU0lPTiDkvJrooqvkuIDlubbliKDpmaTigJTigJQK5L2GKirlj6rmnIkgTEVOR1RILVwqIOS4gOexu+WwuuWvuOS8muiiq+e6p+iBlCoq77yIYExFTkdUSC1DT05TVFJBSU5UYCAvIGBMRU5HVEgtTUVBU1VSRU1FTlRg77yaCuWug+S7rOaKiuS4pOerr+WbvuWFg+WIhuWIq+WtmOi/myBgc3RhcnQuaWRgIC8gYGVuZC5pZGDvvIzlm6DmraTmiavmj4/lvpfliLDvvInjgIIK4pqg77iPIGBSQURJVVMtTUVBU1VSRU1FTlRgIOeahOWFs+iBlOiQveWcqOiHquW3seeahCBgZWxsaXBzZUlkYCDkuIrvvIhgcmVsYXRpb25JZHNgIOWPquWQq+ivpeakreWchiBpZO+8ie+8jAoqKuS4jeWcqOivpeaJq+aPj+iMg+WbtOWGhSoq4oCU4oCU5Yig5o6J5qSt5ZyG5LyaKirnlZnkuIvmgqznqbrnmoTljYrlvoTmoIfms6gqKu+8jOivu+WPluerr+mhu+iHquihjOWuueW/jeOAggoK57uE5YaF5oiQ5ZGY5Zu+5YWD5LiO5a2Q57uE5ZCI5oyH5ZCR55qE5bCx5piv5pys57uE5ZCI55qE6YKj5LiqIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKe+8jOWug+aYryBgZWAgKyAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbjgIEK5YWxIDE3IOWtl+espueahOmdouadv+W9ouaAgeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHBhcmVudElkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIHwg4pyTIHwgLSB8IOeItue7hOWQiOeahOihjOagh+ivhu+8mioqPSDmn5DmnaEgYHR5cGU6IkdST1VQImAg6K6w5b2V55qE5aSW5aOzIGBpZGAqKuOAgiDmgI7kuYjnlKjvvJrmioogYHR5cGU6IkdST1VQImAg55qE6KGM5o2e5Ye65p2l77yMYGlkYCDnrYnkuo7mnKzlrZfmrrXnmoTpgqPmnaHlsLHmmK/niLbnu4TlkIjjgIIgYCIwImAg5oiWKirnqbrkuLIqKumDveihqOekuioq5peg54i257qnKirvvIjmnKznu4TlkIjmmK/pobblsYLvvInjgIIg4pqg77iPIOacrOWtl+auteWcqOmdouadv+Wfn+aYryoq5rS755qE5bGC57qn5a2X5q61KirvvIjnu4TlkIjlj6/ltYzlpZfvvIzliKDpmaTnu4TlkIjkvJrnuqfogZTmlbTmo7XlrZDmoJHvvInjgIIgYFRTY2hHcm91cC5wYXJlbnRJZGAg5piv5ZCM5ZCN5L2GKiror63kuYnkuI3lkIznmoTpooTnlZnkvY0qKu+8iFNDSCDkvqcgMy4wIOaXoOWunueOsO+8jCDlhpnnm5jmgZLkuLrnqbrkuLLvvInvvIwqKuS4pOWfn+S4jeimgeS6kuebuOWll+eUqCoq44CCIHwKfCB0aXRsZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOe7hOWQiOWQje+8jOaXoOWQjeensOaXtuS4uuepuuS4siB8CnwgdmlzaWJsZSB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKblj6/op4EgfAp8IGxvY2tlZCB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKbplIHlrpogfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGFuZWwtZ3JvdXAuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwYXJlbnRJZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB0aXRsZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB2aXNpYmxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxvY2tlZGA6IOW/hemcgOWtl+autSB8CgojIyMg54i25a2Q5Zu+5YWDCgrmraTlm77lhYPljIXlkKvku6XkuIvlrZDlm77lhYPnsbvlnovvvJoKCi0g5a2Q5Zu+5YWD57G75Z6LOiBbVFBhbmVsR3JvdXBdKC4uLy4uL3ByaW1pdGl2ZXMvUEFORUwvZ3JvdXAubWQpCi0g5a2Q5Zu+5YWD5Lit55qE5YWz6IGU5a2X5q61OiBgcGFyZW50SWRgICjmjIflkJHniLblm77lhYMgaWQpCi0g54i25Zu+5YWD5Lit55qE5byV55So5a2X5q61OiBgaWRgCgpHUk9VUCDlj6/ltYzlpZfvvJrlrZDnu4TlkIjpgJrov4cgcGFyZW50SWQg5oyH5ZCR54i257uE5ZCI55qEIGlk77yI5peg54i257qn5pe25YaZICIwIiDmiJbnqbrkuLLvvInvvJsK57uE5YaF5oiQ5ZGY5Zu+5YWD6YCa6L+H5ZCE6Ieq55qEIGdyb3VwSWQg5oyH5ZCR5pys57uE5ZCI55qEIGlkCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQU5FTC90LXBhbmVsLWdyb3VwLm1kKQoK
+# TPanelGroup
+
+> 返回 [PANEL 图元索引](../../documents/PANEL.md)
+
+## 定义
+
+面板分组控制
+
+【联动增删·必须成组操作】面板与 PCB/原理图**相反**：**删除组合会连同组内成员图元
+和子组合一起删除**（只有「取消组合」才保留成员）。
+另外，删除被尺寸标注关联的图元时，关联的 DIMENSION 会被一并删除——
+但**只有 LENGTH-\* 一类尺寸会被级联**（`LENGTH-CONSTRAINT` / `LENGTH-MEASUREMENT`：
+它们把两端图元分别存进 `start.id` / `end.id`，因此扫描得到）。
+⚠️ `RADIUS-MEASUREMENT` 的关联落在自己的 `ellipseId` 上（`relationIds` 只含该椭圆 id），
+**不在该扫描范围内**——删掉椭圆会**留下悬空的半径标注**，读取端须自行容忍。
+
+组内成员图元与子组合指向的就是本组合的那个 [TElementId](../REFERENCE/t-element-id.md)，它是 `e` + 16 位小写十六进制、
+共 17 字符的面板形态。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| parentId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 父组合的行标识：**= 某条 `type:"GROUP"` 记录的外壳 `id`**。 怎么用：把 `type:"GROUP"` 的行捞出来，`id` 等于本字段的那条就是父组合。 `"0"` 或**空串**都表示**无父级**（本组合是顶层）。 ⚠️ 本字段在面板域是**活的层级字段**（组合可嵌套，删除组合会级联整棵子树）。 `TSchGroup.parentId` 是同名但**语义不同的预留位**（SCH 侧 3.0 无实现， 写盘恒为空串），**两域不要互相套用**。 |
+| title | `string` | ✓ | - | 组合名，无名称时为空串 |
+| visible | `boolean` | ✓ | - | 是否可见 |
+| locked | `boolean` | ✓ | - | 是否锁定 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panel-group.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `parentId`: 必需字段 |
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `visible`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+
+### 父子图元
+
+此图元包含以下子图元类型：
+
+- 子图元类型: [TPanelGroup](../../primitives/PANEL/group.md)
+- 子图元中的关联字段: `parentId` (指向父图元 id)
+- 父图元中的引用字段: `id`
+
+GROUP 可嵌套：子组合通过 parentId 指向父组合的 id（无父级时写 "0" 或空串）；
+组内成员图元通过各自的 groupId 指向本组合的 id
+
+## 示例
+
+→ [查看示例](../../examples/PANEL/t-panel-group.md)
+

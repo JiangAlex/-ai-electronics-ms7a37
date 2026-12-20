@@ -1,1 +1,88 @@
-IyBJU1lTXF9NYXRoUG9pbnQgaW50ZXJmYWNlCgpEaXNjcmV0ZSBwb2ludHMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19NYXRoUG9pbnQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3hdKC4vSVNZU19NYXRoUG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClggY29vcmRpbmF0ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVNZU19NYXRoUG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClkgY29vcmRpbmF0ZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB4CgojIElTWVNcX01hdGhQb2ludC54IHByb3BlcnR5CgpYIGNvb3JkaW5hdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4OiBudW1iZXI7CmBgYAoKIyMjIHkKCiMgSVNZU1xfTWF0aFBvaW50LnkgcHJvcGVydHkKClkgY29vcmRpbmF0ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk6IG51bWJlcjsKYGBgCg==
+# ISYS\_MathPoint interface
+
+Discrete points
+
+## Signature
+
+```typescript
+interface ISYS_MathPoint
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[x](./ISYS_MathPoint.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+X coordinate
+
+</td></tr>
+<tr><td>
+
+[y](./ISYS_MathPoint.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Y coordinate
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### x
+
+# ISYS\_MathPoint.x property
+
+X coordinate
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISYS\_MathPoint.y property
+
+Y coordinate
+
+## Signature
+
+```typescript
+y: number;
+```

@@ -1,1 +1,88 @@
-IyBJU0NIXF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQgaW50ZXJmYWNlCgrlip/og73liIbnu4TovazmjaLnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dyb3VwSWRdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWKn+iDveWIhue7hOe8luWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vdmVkQ291bnRdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudFRyYW5zZm9ybUZ1bmN0aW9uR3JvdXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuenu+WKqOeahOaIkOWRmOaVsOmHjwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBncm91cGlkCgojIElTQ0hcX1NvdXJjZURvY3VtZW50VHJhbnNmb3JtRnVuY3Rpb25Hcm91cFJlc3VsdC5ncm91cElkIHByb3BlcnR5Cgrlip/og73liIbnu4TnvJblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cElkOiBzdHJpbmc7CmBgYAoKIyMjIG1vdmVkY291bnQKCiMgSVNDSFxfU291cmNlRG9jdW1lbnRUcmFuc2Zvcm1GdW5jdGlvbkdyb3VwUmVzdWx0Lm1vdmVkQ291bnQgcHJvcGVydHkKCuenu+WKqOeahOaIkOWRmOaVsOmHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vdmVkQ291bnQ6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourceDocumentTransformFunctionGroupResult interface
+
+功能分组转换结果
+
+## Signature
+
+```typescript
+interface ISCH_SourceDocumentTransformFunctionGroupResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[groupId](./ISCH_SourceDocumentTransformFunctionGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+功能分组编号
+
+</td></tr>
+<tr><td>
+
+[movedCount](./ISCH_SourceDocumentTransformFunctionGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+移动的成员数量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### groupid
+
+# ISCH\_SourceDocumentTransformFunctionGroupResult.groupId property
+
+功能分组编号
+
+## Signature
+
+```typescript
+groupId: string;
+```
+
+### movedcount
+
+# ISCH\_SourceDocumentTransformFunctionGroupResult.movedCount property
+
+移动的成员数量
+
+## Signature
+
+```typescript
+movedCount: number;
+```

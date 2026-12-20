@@ -1,1 +1,61 @@
-IyBJU0NIXF9DYmJTY2hlbWF0aWNQYWdlUGxhY2VPcHRpb25zIGludGVyZmFjZQoK5aSN55So5qih5Z2X5Y6f55CG5Zu+5Zu+6aG15pS+572u5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfQ2JiU2NoZW1hdGljUGFnZVBsYWNlT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcmVpbXBvcnRXaGVuTmFtZVJlcGVhdGVkP10oLi9JU0NIX0NiYlNjaGVtYXRpY1BhZ2VQbGFjZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2Y5Zyo6YeN5ZCN5qih5Z2X5pe25piv5ZCm6YeN5paw5byV5YWl77yM6buY6K6k5Li6IGB0cnVlYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByZWltcG9ydHdoZW5uYW1lcmVwZWF0ZWQKCiMgSVNDSFxfQ2JiU2NoZW1hdGljUGFnZVBsYWNlT3B0aW9ucy5yZWltcG9ydFdoZW5OYW1lUmVwZWF0ZWQgcHJvcGVydHkKCuWtmOWcqOmHjeWQjeaooeWdl+aXtuaYr+WQpumHjeaWsOW8leWFpe+8jOm7mOiupOS4uiBgdHJ1ZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWltcG9ydFdoZW5OYW1lUmVwZWF0ZWQ/OiBib29sZWFuOwpgYGAK
+# ISCH\_CbbSchematicPagePlaceOptions interface
+
+复用模块原理图图页放置参数
+
+## Signature
+
+```typescript
+interface ISCH_CbbSchematicPagePlaceOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[reimportWhenNameRepeated?](./ISCH_CbbSchematicPagePlaceOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 存在重名模块时是否重新引入，默认为 `true`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### reimportwhennamerepeated
+
+# ISCH\_CbbSchematicPagePlaceOptions.reimportWhenNameRepeated property
+
+存在重名模块时是否重新引入，默认为 `true`
+
+## Signature
+
+```typescript
+reimportWhenNameRepeated?: boolean;
+```

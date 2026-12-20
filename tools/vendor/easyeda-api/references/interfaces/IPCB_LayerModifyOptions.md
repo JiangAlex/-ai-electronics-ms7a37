@@ -1,1 +1,142 @@
-IyBJUENCXF9MYXllck1vZGlmeU9wdGlvbnMgaW50ZXJmYWNlCgrlm77lsYLlsZ7mgKfkv67mlLnlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9MYXllck1vZGlmeU9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbG9yP10oLi9JUENCX0xheWVyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOminOiJsu+8iFJHQiBIRVgg5qC85byP77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSVBDQl9MYXllck1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0cmFuc3BhcmVuY3k/XSguL0lQQ0JfTGF5ZXJNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YCP5piO5bqm77yIJe+8ie+8jOS7heaUr+aMgSBgMGAgLSBgMTAwYCDkuYvpl7TnmoTmlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlP10oLi9JUENCX0xheWVyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJUeXBlc09mSW5uZXJMYXllcl0oLi4vdHlwZXMvVFBDQl9MYXllclR5cGVzT2ZJbm5lckxheWVyLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbG9yCgojIElQQ0JcX0xheWVyTW9kaWZ5T3B0aW9ucy5jb2xvciBwcm9wZXJ0eQoK6aKc6Imy77yIUkdCIEhFWCDmoLzlvI/vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJUENCXF9MYXllck1vZGlmeU9wdGlvbnMubmFtZSBwcm9wZXJ0eQoK5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgdHJhbnNwYXJlbmN5CgojIElQQ0JcX0xheWVyTW9kaWZ5T3B0aW9ucy50cmFuc3BhcmVuY3kgcHJvcGVydHkKCumAj+aYjuW6pu+8iCXvvInvvIzku4XmlK/mjIEgYDBgIC0gYDEwMGAg5LmL6Ze055qE5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhbnNwYXJlbmN5PzogbnVtYmVyOwpgYGAKCiMjIyB0eXBlCgojIElQQ0JcX0xheWVyTW9kaWZ5T3B0aW9ucy50eXBlIHByb3BlcnR5CgrnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlPzogVFBDQl9MYXllclR5cGVzT2ZJbm5lckxheWVyOwpgYGAK
+# IPCB\_LayerModifyOptions interface
+
+图层属性修改参数
+
+## Signature
+
+```typescript
+interface IPCB_LayerModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./IPCB_LayerModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 颜色（RGB HEX 格式）
+
+</td></tr>
+<tr><td>
+
+[name?](./IPCB_LayerModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 名称
+
+</td></tr>
+<tr><td>
+
+[transparency?](./IPCB_LayerModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 透明度（%），仅支持 `0` - `100` 之间的数
+
+</td></tr>
+<tr><td>
+
+[type?](./IPCB_LayerModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayerTypesOfInnerLayer](../types/TPCB_LayerTypesOfInnerLayer.md)
+
+</td><td>
+
+_(Optional)_ 类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_LayerModifyOptions.color property
+
+颜色（RGB HEX 格式）
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### name
+
+# IPCB\_LayerModifyOptions.name property
+
+名称
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### transparency
+
+# IPCB\_LayerModifyOptions.transparency property
+
+透明度（%），仅支持 `0` - `100` 之间的数
+
+## Signature
+
+```typescript
+transparency?: number;
+```
+
+### type
+
+# IPCB\_LayerModifyOptions.type property
+
+类型
+
+## Signature
+
+```typescript
+type?: TPCB_LayerTypesOfInnerLayer;
+```

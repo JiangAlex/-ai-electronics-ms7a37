@@ -1,1 +1,517 @@
-IyBDb21wb25lbnRQcm9wc01hcCBpbnRlcmZhY2UKCkNvbXBvbmVudCBuYW1lIOKGkiBQcm9wcyB0eXBlIG1hcHBpbmcsIHNlcnZpbmcgYXMgdGhlIHNvbGUgc291cmNlIG9mIHRoZSBgY3JlYXRlQ29tcG9uZW50YCBnZW5lcmljIGNvbnN0cmFpbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgQ29tcG9uZW50UHJvcHNNYXAKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW0JvYXJkXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltCb2FyZFByb3BzXSguL0JvYXJkUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltCdXR0b25dKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0J1dHRvblByb3BzXSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbQ2hlY2tCb3hdKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0NoZWNrQm94UHJvcHNdKC4vQ2hlY2tCb3hQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW0NvbG9yUGlja2VyXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltDb2xvclBpY2tlclByb3BzXSguL0NvbG9yUGlja2VyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltEaWFsb2ddKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0RpYWxvZ1Byb3BzXSguL0RpYWxvZ1Byb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbRmxleF0oLi9Db21wb25lbnRQcm9wc01hcC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRmxleFByb3BzXSguL0ZsZXhQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW0ZsZXhJdGVtXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltGbGV4SXRlbVByb3BzXSguL0ZsZXhJdGVtUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltHcmlkXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltHcmlkUHJvcHNdKC4vR3JpZFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbR3JpZEl0ZW1dKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0dyaWRJdGVtUHJvcHNdKC4vR3JpZEl0ZW1Qcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW0ltYWdlXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJbWFnZVByb3BzXSguL0ltYWdlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltJbnB1dF0oLi9Db21wb25lbnRQcm9wc01hcC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSW5wdXRQcm9wc10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbTGlzdF0oLi9Db21wb25lbnRQcm9wc01hcC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbTGlzdFByb3BzXSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW01vZGFsXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltNb2RhbFByb3BzXSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltSYWRpb0dyb3VwXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltSYWRpb0dyb3VwUHJvcHNdKC4vUmFkaW9Hcm91cFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbUmljaFRhYmxlXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltSaWNoVGFibGVQcm9wc10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW1Njcm9sbGVyXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltTY3JvbGxlclByb3BzXSguL1Njcm9sbGVyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltTZWxlY3RdKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1NlbGVjdFByb3BzXSguL1NlbGVjdFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbU2xpZGVyXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltTbGlkZXJQcm9wc10oLi9TbGlkZXJQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW1Nsb3RdKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1Nsb3RQcm9wc10oLi9TbG90UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltUZXh0XSguL0NvbXBvbmVudFByb3BzTWFwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUZXh0UHJvcHNdKC4vVGV4dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbVGV4dEFyZWFdKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RleHRBcmVhUHJvcHNdKC4vVGV4dEFyZWFQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib2FyZAoKIyBDb21wb25lbnRQcm9wc01hcC5Cb2FyZCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CkJvYXJkOiBCb2FyZFByb3BzOwpgYGAKCiMjIyBidXR0b24KCiMgQ29tcG9uZW50UHJvcHNNYXAuQnV0dG9uIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKQnV0dG9uOiBCdXR0b25Qcm9wczsKYGBgCgojIyMgY2hlY2tib3gKCiMgQ29tcG9uZW50UHJvcHNNYXAuQ2hlY2tCb3ggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApDaGVja0JveDogQ2hlY2tCb3hQcm9wczsKYGBgCgojIyMgY29sb3JwaWNrZXIKCiMgQ29tcG9uZW50UHJvcHNNYXAuQ29sb3JQaWNrZXIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApDb2xvclBpY2tlcjogQ29sb3JQaWNrZXJQcm9wczsKYGBgCgojIyMgZGlhbG9nCgojIENvbXBvbmVudFByb3BzTWFwLkRpYWxvZyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CkRpYWxvZzogRGlhbG9nUHJvcHM7CmBgYAoKIyMjIGZsZXgKCiMgQ29tcG9uZW50UHJvcHNNYXAuRmxleCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CkZsZXg6IEZsZXhQcm9wczsKYGBgCgojIyMgZmxleGl0ZW0KCiMgQ29tcG9uZW50UHJvcHNNYXAuRmxleEl0ZW0gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApGbGV4SXRlbTogRmxleEl0ZW1Qcm9wczsKYGBgCgojIyMgZ3JpZAoKIyBDb21wb25lbnRQcm9wc01hcC5HcmlkIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKR3JpZDogR3JpZFByb3BzOwpgYGAKCiMjIyBncmlkaXRlbQoKIyBDb21wb25lbnRQcm9wc01hcC5HcmlkSXRlbSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CkdyaWRJdGVtOiBHcmlkSXRlbVByb3BzOwpgYGAKCiMjIyBpbWFnZQoKIyBDb21wb25lbnRQcm9wc01hcC5JbWFnZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CkltYWdlOiBJbWFnZVByb3BzOwpgYGAKCiMjIyBpbnB1dAoKIyBDb21wb25lbnRQcm9wc01hcC5JbnB1dCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CklucHV0OiBJbnB1dFByb3BzOwpgYGAKCiMjIyBsaXN0CgojIENvbXBvbmVudFByb3BzTWFwLkxpc3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApMaXN0OiBMaXN0UHJvcHM7CmBgYAoKIyMjIG1vZGFsCgojIENvbXBvbmVudFByb3BzTWFwLk1vZGFsIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKTW9kYWw6IE1vZGFsUHJvcHM7CmBgYAoKIyMjIHJhZGlvZ3JvdXAKCiMgQ29tcG9uZW50UHJvcHNNYXAuUmFkaW9Hcm91cCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0ClJhZGlvR3JvdXA6IFJhZGlvR3JvdXBQcm9wczsKYGBgCgojIyMgcmljaHRhYmxlCgojIENvbXBvbmVudFByb3BzTWFwLlJpY2hUYWJsZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0ClJpY2hUYWJsZTogUmljaFRhYmxlUHJvcHM7CmBgYAoKIyMjIHNjcm9sbGVyCgojIENvbXBvbmVudFByb3BzTWFwLlNjcm9sbGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKU2Nyb2xsZXI6IFNjcm9sbGVyUHJvcHM7CmBgYAoKIyMjIHNlbGVjdAoKIyBDb21wb25lbnRQcm9wc01hcC5TZWxlY3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApTZWxlY3Q6IFNlbGVjdFByb3BzOwpgYGAKCiMjIyBzbGlkZXIKCiMgQ29tcG9uZW50UHJvcHNNYXAuU2xpZGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKU2xpZGVyOiBTbGlkZXJQcm9wczsKYGBgCgojIyMgc2xvdAoKIyBDb21wb25lbnRQcm9wc01hcC5TbG90IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKU2xvdDogU2xvdFByb3BzOwpgYGAKCiMjIyB0ZXh0CgojIENvbXBvbmVudFByb3BzTWFwLlRleHQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApUZXh0OiBUZXh0UHJvcHM7CmBgYAoKIyMjIHRleHRhcmVhCgojIENvbXBvbmVudFByb3BzTWFwLlRleHRBcmVhIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKVGV4dEFyZWE6IFRleHRBcmVhUHJvcHM7CmBgYAo=
+# ComponentPropsMap interface
+
+Component name → Props type mapping, serving as the sole source of the `createComponent` generic constraint
+
+## Signature
+
+```typescript
+interface ComponentPropsMap
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[Board](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[BoardProps](./BoardProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Button](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ButtonProps](./ButtonProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[CheckBox](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[CheckBoxProps](./CheckBoxProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[ColorPicker](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ColorPickerProps](./ColorPickerProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Dialog](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[DialogProps](./DialogProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Flex](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[FlexProps](./FlexProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[FlexItem](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[FlexItemProps](./FlexItemProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Grid](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[GridProps](./GridProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[GridItem](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[GridItemProps](./GridItemProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Image](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ImageProps](./ImageProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Input](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[InputProps](./InputProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[List](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ListProps](./ListProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Modal](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ModalProps](./ModalProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[RadioGroup](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[RadioGroupProps](./RadioGroupProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[RichTable](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[RichTableProps](./RichTableProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Scroller](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[ScrollerProps](./ScrollerProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Select](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[SelectProps](./SelectProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Slider](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[SliderProps](./SliderProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Slot](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[SlotProps](./SlotProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[Text](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[TextProps](./TextProps.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[TextArea](./ComponentPropsMap.md)
+
+</td><td>
+
+</td><td>
+
+[TextAreaProps](./TextAreaProps.md)
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### board
+
+# ComponentPropsMap.Board property
+
+## Signature
+
+```typescript
+Board: BoardProps;
+```
+
+### button
+
+# ComponentPropsMap.Button property
+
+## Signature
+
+```typescript
+Button: ButtonProps;
+```
+
+### checkbox
+
+# ComponentPropsMap.CheckBox property
+
+## Signature
+
+```typescript
+CheckBox: CheckBoxProps;
+```
+
+### colorpicker
+
+# ComponentPropsMap.ColorPicker property
+
+## Signature
+
+```typescript
+ColorPicker: ColorPickerProps;
+```
+
+### dialog
+
+# ComponentPropsMap.Dialog property
+
+## Signature
+
+```typescript
+Dialog: DialogProps;
+```
+
+### flex
+
+# ComponentPropsMap.Flex property
+
+## Signature
+
+```typescript
+Flex: FlexProps;
+```
+
+### flexitem
+
+# ComponentPropsMap.FlexItem property
+
+## Signature
+
+```typescript
+FlexItem: FlexItemProps;
+```
+
+### grid
+
+# ComponentPropsMap.Grid property
+
+## Signature
+
+```typescript
+Grid: GridProps;
+```
+
+### griditem
+
+# ComponentPropsMap.GridItem property
+
+## Signature
+
+```typescript
+GridItem: GridItemProps;
+```
+
+### image
+
+# ComponentPropsMap.Image property
+
+## Signature
+
+```typescript
+Image: ImageProps;
+```
+
+### input
+
+# ComponentPropsMap.Input property
+
+## Signature
+
+```typescript
+Input: InputProps;
+```
+
+### list
+
+# ComponentPropsMap.List property
+
+## Signature
+
+```typescript
+List: ListProps;
+```
+
+### modal
+
+# ComponentPropsMap.Modal property
+
+## Signature
+
+```typescript
+Modal: ModalProps;
+```
+
+### radiogroup
+
+# ComponentPropsMap.RadioGroup property
+
+## Signature
+
+```typescript
+RadioGroup: RadioGroupProps;
+```
+
+### richtable
+
+# ComponentPropsMap.RichTable property
+
+## Signature
+
+```typescript
+RichTable: RichTableProps;
+```
+
+### scroller
+
+# ComponentPropsMap.Scroller property
+
+## Signature
+
+```typescript
+Scroller: ScrollerProps;
+```
+
+### select
+
+# ComponentPropsMap.Select property
+
+## Signature
+
+```typescript
+Select: SelectProps;
+```
+
+### slider
+
+# ComponentPropsMap.Slider property
+
+## Signature
+
+```typescript
+Slider: SliderProps;
+```
+
+### slot
+
+# ComponentPropsMap.Slot property
+
+## Signature
+
+```typescript
+Slot: SlotProps;
+```
+
+### text
+
+# ComponentPropsMap.Text property
+
+## Signature
+
+```typescript
+Text: TextProps;
+```
+
+### textarea
+
+# ComponentPropsMap.TextArea property
+
+## Signature
+
+```typescript
+TextArea: TextAreaProps;
+```

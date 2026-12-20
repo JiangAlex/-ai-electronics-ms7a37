@@ -1,1 +1,86 @@
-IyBEYXRhc2hlZXQg6IiH5Y+D6ICD5paH5Lu25a2Y5pS+77yP5ZG95ZCN5qiZ5rqWIHYxLjAKCuaXpeacn++8mjIwMjYtMTItMTkK5bCN5oeJ6Zec5Y2h77yaRzHvvZ5HNSDlhajpgannlKgK5rG6562W5L6d5pOa77yaKipELTAwMyoq77yI6ICB6ZeG5pys5Lq6562U6KaGIDIwMjYtMTItMTnvvI/lt7Lnorroqo3vvIkK54uA5oWL77yaKirlt7Lnorroqo0qKu+8jOmdnuiNieeovwoKLS0tCgojIyAxLiDlrZjmlL7kvY3nva7vvIjlj6rmnInlhanlgIvvvIkKCnwg6aGe5Z6LIHwg6Lev5b6RIHwg5qyK6LKsIHwKfC0tLXwtLS18LS0tfAp8IOWwiOahiOWwiOWxrOWFg+S7tu+8j+aooee1hOaWh+S7tiB8IGBwcm9qZWN0cy88cHJvamVjdD4vMDFfcmVzZWFyY2gvZHJhZnRzL2AgfCBlbGVjdHJvbmljcy1hZ2VudCDlj6/lr6vvvJtQTSDllK/oroAgfAp8IOi3qOWwiOahiOWFseeUqO+8j+W5s+WPsOe0muaWh+S7tiB8IGBkb2NzL3JlZmVyZW5jZS9g77yIcmVwbyDmoLnvvIkgfCDpnZ7lsIjmoYjnlKLniakgfAoKKirkuI3lvpflho3mlaPokL0qKuaWvCBgMDBfcmVxdWlyZW1lbnRzLypfcmVmL2DjgIFgbG9ncy9g44CB5bCI5qGI5qC555uu6YyE5oiW5Lu75oSP5a2Q55uu6YyE44CCCgotLS0KCiMjIDIuIOaqlOWQjeimj+evhAoK5qC85byP77yaYDzpoZ7lnos+Xzzkvpvmh4nllYY+XzzmlpnomZ/miJblnovomZ8+XzzniYjmnKzmiJbml6XmnJ8+LjxleHQ+YAoKIyMjIDIuMSDpoZ7lnovku6PnorzvvIjlm7rlrprvvIzkuI3lvpfoh6rlibXvvIkKCmBkYXRhc2hlZXRg44CBYGhhcmR3YXJlX2d1aWRlbGluZWDjgIFgYXBwbm90ZWDjgIFgaW50ZWdyYXRpb25fbWFudWFsYOOAgWBtZWNoYW5pY2FsX2RyYXdpbmdg44CBYGNlcnRg44CBYGltYWdlYAoKIyMjIDIuMiDopo/liYcKCjEuIOWFqOmDqOWwj+Wvq+iLseaWh++8i+W6lee3muWIhumalO+8myoq5LiN5b6XKirmnInnqbrmoLzjgIHkuK3mlofjgIFgZmluYWxg44CBYOacgOaWsOeJiGDjgIFgdjJfbmV3YOOAgWBuZXdgIOS5i+mhnuaooeeziuWtl+OAggoyLiDmlpnomZ/vvI/lnovomZ/nlKjljp/lu6DmraPlvI/lrZfomZ/vvIhgY2wyMWEyMjZtYXFubm5lYOOAgWBzbHZzOTE2aWDjgIFgZXNwMzItczMtd3Jvb20tMWDvvInjgIIKMy4g54mI5pys55So5Y6f5bug54mI5pys77yP5paH5Lu257eo6Jmf77yIYHNsdnM5MTZpYOOAgWB2MS40YOOAgWByMDFg77yJ77yb5Y6f5bug54Sh54mI5pys6ICF55So5LiL6LyJ5pel5pyfIGBZWVlZTU1ERGDjgIIKNC4g5ZCM5ZCN5YWD5Lu25LiN5ZCM54mI5pysIOKGkiDkuI3lkIzmqpTlkI3vvIzntKLlvJXooajlkITliJfkuIDooYzvvIwqKuS4jeimhuiTiyoq44CCCjUuIOWQjOS4gOS7vSBQREYg55qEIE9DUiDmloflrZfmqpTnlKgqKuWujOWFqOebuOWQjCoq55qEIGJhc2UgbmFtZe+8jOWDheWJr+aqlOWQjeS4jeWQjOOAggo2LiDkuIvovInmmYLkuI3lgZrlhaflrrnmlLnlr6vvvJvkvobmupDntrLlnYDoqJjmlrzntKLlvJXooajvvIzkuI3loZ7pgLLmqpTlkI3jgIIKCiMjIyAyLjMg56+E5L6LCgpgYGAKZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX3YxLjRfMjAyMzEyLnBkZgpkYXRhc2hlZXRfdGlfdHBzNjMwMjBfc2x2czkxNmlfMjAyMzA4LnBkZgpkYXRhc2hlZXRfc2Ftc3VuZ19jbDIxYTIyNm1hcW5ubmVfcjAxLnBkZgpkYXRhc2hlZXRfc2Ftc3VuZ19jbDIxYTIyNm1hcW5ubmVfcjAxLnR4dApoYXJkd2FyZV9ndWlkZWxpbmVfZXNwcmVzc2lmX2VzcDMyLXMzX2h3X2d1aWRlbGluZXNfdjEuMy5wZGYKaW50ZWdyYXRpb25fbWFudWFsX3FsMzMwMWxfaW50ZWdyYXRpb25fbWFudWFsX3IxLnBkZgpgYGAKCi0tLQoKIyMgMy4g57Si5byV6KGo77yI5by35Yi277yJCgrlkIznm67pjITntq3orbcgYGRhdGFzaGVldHNfaW5kZXgubWRg77yM5qyE5L2N77yaCgpg5paZ6Jmf77yP5Z6L6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlO+8iOWTqumhhuWFg+S7tu+8j+WTquainembu+i3r+eUqOWIsO+8iWAKCi0gKipTSEEtMjU2IOW/heWhqyoq77yI5Y+v56i95qC444CB6L6o6K2Y5ZCM5qqU55Ww5ZCN77yJ44CCCi0gKirjgIznlKjpgJTjgI3mrITkuI3lj6/nlZnnqboqKuKAlOKAlOmAmeaYr+W+jOe6jOafpeitieOAjOafkOaWmeiZn+eahCBkYXRhc2hlZXQg5Zyo5ZOq44CN55qE5YWl5Y+j44CCCi0g56+E5pys77yaYDAwX3JlcXVpcmVtZW50cy9kYXRhc2hlZXRfaW5kZXhfdGVtcGxhdGUubWRg44CCCi0g57Si5byV6IiH5a+m6Zqb5qqU5qGI5LiN5LiA6Ie05pmC77yM5Zyo5Zue5aCx5Lit6bue5ZCN77yMKirkuI3lvpfoh6rooYzmjJHkuIDlgIvniYjmnKznlbbmnIDmlrDniYgqKuOAggoKLS0tCgojIyA0LiDnj77ms4Hnm6Tpu57vvIgyMDI2LTEyLTE577yM5qyK5aiBIHJlcG8gYC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzYO+8iQoKYHByb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyYCDlhaflhbEgKiozMSDku70gUERGKirvvIzliIbluIPvvJoKCnwg5L2N572uIHwg5Lu95pW4IHwg5ZWP6aGMIHwKfC0tLXwtLS18LS0tfAp8IGAwMV9yZXNlYXJjaC9kcmFmdHMvYCB8IDI2IHwg5ZCr6Kmm5oqT5q6Y5qqUIGBkZ190cnkucGRmYO+8j2BkZ190cnkzLnBkZmDvvI9gZGdfcGRmX3RyeS5wZGZg77yPYF9od19sYXRlc3QucGRmYO+8m+aqlOWQjeS7u+aEj++8iGB4Zmw0MDIwLnBkZmDjgIFgZ3JtMjFfMjI2LnBkZmDjgIFgd3MyOF9zY2gucGRmYOOAgWBkZ193Yi5wZGZg77yJ77yb54Sh57Si5byV6KGo44CB54ShIFNIQS0yNTYgfAp8IGAwMF9yZXF1aXJlbWVudHMvcWwzMzAxbF9yZWYvYCB8IDEgfCDkvY3nva7kuI3nrKbopo/nr4TvvJvlkKsgYHEudHh0YCDnrYnpm7bmlaPmqpQgfAp8IGAwMF9yZXF1aXJlbWVudHMvd2F2ZXNoYXJlX3JlZi9gIHwgNCB8IOS9jee9ruS4jeespuimj+evhO+8m1BERu+8j1BOR++8j0hUTUzvvI9YTUzvvI9UWFQg5re36Zuc77yIMzcg5YCL5qqU77yJ77yM54Sh57Si5byVIHwKCiMjIyA0LjEg5pW05rK75b6F6L6m77yI5rS+5qOS5LqIIFJE77yJCgoxLiDkvp0gwqcyLjIg5YWo6YOo6YeN5paw5ZG95ZCN77yM6IiK5qqU5ZCN5LiN5Yiq77yI5YWI5pCs5b6M5riF77yM5L+d55WZ5Y+v6YCG77yJ44CCCjIuIOW7uueriyBgMDFfcmVzZWFyY2gvZHJhZnRzL2RhdGFzaGVldHNfaW5kZXgubWRg77yM6KOc6b2KIDMxIOethiBTSEEtMjU2IOiIh+eUqOmAlOashOOAggozLiBgMDBfcmVxdWlyZW1lbnRzLypfcmVmL2Ag5LmL5YWn5a655L215YWlIGAwMV9yZXNlYXJjaC9kcmFmdHMvYCDmiJYgYGRvY3MvcmVmZXJlbmNlL2DvvIzljp/nm67pjITmuIXnqbrlvozliKrpmaTjgIIKNC4g6Kmm5oqT5q6Y5qqU77yIYGRnX3RyeSpg44CBYGRnX3BkZl90cnlg44CBYF9od19sYXRlc3Rg77yJ56K66KqN54Sh55So5b6M5Yiq6Zmk77yM5Yiq5YmN5YiX5YWl5YKZ5Lu95riF5Zau44CCCgotLS0KCiMjIDUuIOW8leeUqOS5i+aXouacieaxuuetlgoKLSBELTAwM++8muacrOasoeWtmOaUvu+8j+WRveWQjeaxuuetluacrOi6q+OAggotIEQtMjUx77yPRC0yNTLvvI9ELTI1M++8mumbu+a6kOmbu+WuueiIhyBJU0VUIOmbu+mYu+aWmeiZn++8iOWPlyBELTAwMiDlsIHoo53orormm7TlvbHpn7/vvIzlhbYgZGF0YXNoZWV0IOmgiOS7peaWsOaWmeiZn+mHjeaWsOatuOaqlO+8ieOAggo=
+# Datasheet 與參考文件存放／命名標準 v1.0
+
+日期：2026-12-19
+對應關卡：G1～G5 全適用
+決策依據：**D-003**（老闆本人答覆 2026-12-19／已確認）
+狀態：**已確認**，非草稿
+
+---
+
+## 1. 存放位置（只有兩個）
+
+| 類型 | 路徑 | 權責 |
+|---|---|---|
+| 專案專屬元件／模組文件 | `projects/<project>/01_research/drafts/` | electronics-agent 可寫；PM 唯讀 |
+| 跨專案共用／平台級文件 | `docs/reference/`（repo 根） | 非專案產物 |
+
+**不得再散落**於 `00_requirements/*_ref/`、`logs/`、專案根目錄或任意子目錄。
+
+---
+
+## 2. 檔名規範
+
+格式：`<類型>_<供應商>_<料號或型號>_<版本或日期>.<ext>`
+
+### 2.1 類型代碼（固定，不得自創）
+
+`datasheet`、`hardware_guideline`、`appnote`、`integration_manual`、`mechanical_drawing`、`cert`、`image`
+
+### 2.2 規則
+
+1. 全部小寫英文＋底線分隔；**不得**有空格、中文、`final`、`最新版`、`v2_new`、`new` 之類模糊字。
+2. 料號／型號用原廠正式字號（`cl21a226maqnnne`、`slvs916i`、`esp32-s3-wroom-1`）。
+3. 版本用原廠版本／文件編號（`slvs916i`、`v1.4`、`r01`）；原廠無版本者用下載日期 `YYYYMMDD`。
+4. 同名元件不同版本 → 不同檔名，索引表各列一行，**不覆蓋**。
+5. 同一份 PDF 的 OCR 文字檔用**完全相同**的 base name，僅副檔名不同。
+6. 下載時不做內容改寫；來源網址記於索引表，不塞進檔名。
+
+### 2.3 範例
+
+```
+datasheet_espressif_esp32-s3-wroom-1_v1.4_202312.pdf
+datasheet_ti_tps63020_slvs916i_202308.pdf
+datasheet_samsung_cl21a226maqnnne_r01.pdf
+datasheet_samsung_cl21a226maqnnne_r01.txt
+hardware_guideline_espressif_esp32-s3_hw_guidelines_v1.3.pdf
+integration_manual_ql3301l_integration_manual_r1.pdf
+```
+
+---
+
+## 3. 索引表（強制）
+
+同目錄維護 `datasheets_index.md`，欄位：
+
+`料號／型號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途（哪顆元件／哪條電路用到）`
+
+- **SHA-256 必填**（可稽核、辨識同檔異名）。
+- **「用途」欄不可留空**——這是後續查證「某料號的 datasheet 在哪」的入口。
+- 範本：`00_requirements/datasheet_index_template.md`。
+- 索引與實際檔案不一致時，在回報中點名，**不得自行挑一個版本當最新版**。
+
+---
+
+## 4. 現況盤點（2026-12-19，權威 repo `/home/alex_chiang/ai-electronics`）
+
+`projects/esp32s3-barcode-scanner` 內共 **31 份 PDF**，分布：
+
+| 位置 | 份數 | 問題 |
+|---|---|---|
+| `01_research/drafts/` | 26 | 含試抓殘檔 `dg_try.pdf`／`dg_try3.pdf`／`dg_pdf_try.pdf`／`_hw_latest.pdf`；檔名任意（`xfl4020.pdf`、`grm21_226.pdf`、`ws28_sch.pdf`、`dg_wb.pdf`）；無索引表、無 SHA-256 |
+| `00_requirements/ql3301l_ref/` | 1 | 位置不符規範；含 `q.txt` 等零散檔 |
+| `00_requirements/waveshare_ref/` | 4 | 位置不符規範；PDF／PNG／HTML／XML／TXT 混雜（37 個檔），無索引 |
+
+### 4.1 整治待辦（派棒予 RD）
+
+1. 依 §2.2 全部重新命名，舊檔名不刪（先搬後清，保留可逆）。
+2. 建立 `01_research/drafts/datasheets_index.md`，補齊 31 筆 SHA-256 與用途欄。
+3. `00_requirements/*_ref/` 之內容併入 `01_research/drafts/` 或 `docs/reference/`，原目錄清空後刪除。
+4. 試抓殘檔（`dg_try*`、`dg_pdf_try`、`_hw_latest`）確認無用後刪除，刪前列入備份清單。
+
+---
+
+## 5. 引用之既有決策
+
+- D-003：本次存放／命名決策本身。
+- D-251／D-252／D-253：電源電容與 ISET 電阻料號（受 D-002 封裝變更影響，其 datasheet 須以新料號重新歸檔）。

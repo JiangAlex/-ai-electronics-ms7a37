@@ -1,1 +1,88 @@
-IyBGaXhlZENvbHVtbkNvbmZpZyBpbnRlcmZhY2UKCuWbuuWumuWIl+mFjee9ru+8iOS5n+WPr+mAmui/hyBDb2x1bW5EZWYuZml4ZWQg6YCQ5YiX5aOw5piO77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIEZpeGVkQ29sdW1uQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsZWZ0P10oLi9GaXhlZENvbHVtbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3puS+p+WbuuWumuWIl+aVsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JpZ2h0P10oLi9GaXhlZENvbHVtbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPs+S+p+WbuuWumuWIl+aVsAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBsZWZ0CgojIEZpeGVkQ29sdW1uQ29uZmlnLmxlZnQgcHJvcGVydHkKCuW3puS+p+WbuuWumuWIl+aVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxlZnQ/OiBudW1iZXI7CmBgYAoKIyMjIHJpZ2h0CgojIEZpeGVkQ29sdW1uQ29uZmlnLnJpZ2h0IHByb3BlcnR5Cgrlj7Pkvqflm7rlrprliJfmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyaWdodD86IG51bWJlcjsKYGBgCg==
+# FixedColumnConfig interface
+
+固定列配置（也可通过 ColumnDef.fixed 逐列声明）
+
+## Signature
+
+```typescript
+interface FixedColumnConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[left?](./FixedColumnConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 左侧固定列数
+
+</td></tr>
+<tr><td>
+
+[right?](./FixedColumnConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 右侧固定列数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### left
+
+# FixedColumnConfig.left property
+
+左侧固定列数
+
+## Signature
+
+```typescript
+left?: number;
+```
+
+### right
+
+# FixedColumnConfig.right property
+
+右侧固定列数
+
+## Signature
+
+```typescript
+right?: number;
+```

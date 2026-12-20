@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VQcm9qZWN0Q2xvc2VWaXJ0dWFsT3B0aW9ucyBpbnRlcmZhY2UKCuWFs+mXreiZmuaLn+aJk+W8gOW3peeoi+eahOmAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZVByb2plY3RDbG9zZVZpcnR1YWxPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcm9qZWN0SWRdKC4vSURNVF9Tb3VyY2VQcm9qZWN0Q2xvc2VWaXJ0dWFsT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUTvvIzlj5YgIOi/lOWbnuWAvOS4reeahCBgcHJvamVjdElkYDwhLS0gLS0+77yI5Y2K56a757q/IC8g5YWo56a757q/5qih5byP5LiL5Li65YaF6YOo5rOo5YaM55qE5Li05pe2IFVVSUTvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZVByb2plY3RDbG9zZVZpcnR1YWxPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUTvvIzlj5YgIOi/lOWbnuWAvOS4reeahCBgcHJvamVjdElkYDwhLS0gLS0+77yI5Y2K56a757q/IC8g5YWo56a757q/5qih5byP5LiL5Li65YaF6YOo5rOo5YaM55qE5Li05pe2IFVVSUTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceProjectCloseVirtualOptions interface
+
+关闭虚拟打开工程的选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceProjectCloseVirtualOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[projectId](./IDMT_SourceProjectCloseVirtualOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID，取  返回值中的 `projectId`<!-- -->（半离线 / 全离线模式下为内部注册的临时 UUID）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### projectid
+
+# IDMT\_SourceProjectCloseVirtualOptions.projectId property
+
+工程 UUID，取  返回值中的 `projectId`<!-- -->（半离线 / 全离线模式下为内部注册的临时 UUID）
+
+## Signature
+
+```typescript
+projectId: string;
+```

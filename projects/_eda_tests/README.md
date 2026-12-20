@@ -1,1 +1,18 @@
-IyBFYXN5RURBIFBybyDlj6/ooYzmgKfmuKzoqabvvIhLaXJv77yMMjAyNi0xMi0wM++8iQoKKirkuI3mmK/nnJ/lr6boqK3oqIjjgIIqKiDnm67nmoTvvJrnorroqo0gRWFzeUVEQSBQcm8gNC4xLjExN++8iExpbnV444CBaGFsZi1vZmZsaW5l77yJ6IO95ZCm55Sx56iL5byP5a6M5oiQ44CM5Y6f55CG5ZyWIOKGkiBQQ0Ig4oaSIOiHquWLleS9iOe3miDihpIgRFJD44CN44CCCgojIyDntZDmnpwKCnwg5q2l6amfIHwg5qqU5qGIIHwg57WQ5p6cIHwKfC0tLXwtLS18LS0tfAp8IDEg5bu656uLIGVwcmozIOWwiOahiCB8IGBzMV9wcm9qZWN0LmpzYOOAgWBzMWJfZG9jcy5qc2AgfCDinIUg5bCI5qGI44CBU2NoZW1hdGljMeOAgVBDQjHjgIFCb2FyZDEg5a+r5YWlIGB+L0RvY3VtZW50cy9FYXN5RURBLVByby9wcm9qZWN0cy9raXJvX2VkYV9mZWFzaWJpbGl0eV92MS9g44CCYGNyZWF0ZVByb2plY3RgIOWbnuWCsyBgdW5kZWZpbmVkYCDkvYblr6bpmpvmnInlu7rnq4vvvJvkuYvlvoznlKggYG9wZW4gLS1wYXRoIDwuZXByajM+YCDplovllZ8gfAp8IDIg5pS+5YWD5Lu2IHwgYHMyX3BsYWNlLmpzYCB8IOKchSDkvp0gTENTQyDnt6jomZ/lvp7ns7vntbHluqvmlL4gU0hUNDDvvIhDMjg0ODMwNu+8ieOAgTEwMG5G77yIQzE1MjXvvInjgIE1LjFrIMOXMu+8iEMyNTkwNe+8ie+8jOiugOWbnuW8leiFs+W6p+aomSB8CnwgMyDmjqXnt5ogfCBgczNfd2lyZS5qc2DjgIFgczNiX25ldGNoZWNrLmpzYCB8IOKchSDmr4/lgIvlvJXohbPmi4nkuIDmrrXluLbntrLot6/lkI3nqLHnmoTnn63nt5rvvJvntrLooajmr5TlsI0gMTEvMTEg5byV6IWz5q2j56K677yIU0RB44CBU0NM44CBM1Yz44CBR05E77yJIHwKfCA0IOi9iSBQQ0IgfCBgczRfcGNiLmpzYCB8IOKchSBgaW1wb3J0Q2hhbmdlcyh1bmRlZmluZWQsIHRydWUpYCDljK/lhaUgNCDlgIvlsIHoo53vvJvmnb/moYYgNTbDlzIxIG1t77yIQk9BUkRfT1VUTElORSDlsaQgMTHvvIkgfAp8IDUg6Ieq5YuV5L2I57eaIC8gRFJDIHwgYHM1X3JvdXRlLmpzYCB8IOKchSDoh6rli5XkvYjnt5rpm6Lnt5rlj6/nlKjvvIg0LzQg57ay6Lev77yMMy44IHPvvInvvJtEUkMg5oqT5Ye6IEMxIOmbouadv+ahhiAxMSBtaWwgPCAxMS44IG1pbCB8CnwgNiDkv67mraPlvozph43ot5EgfCBgczZfaXRlcmF0ZS5qc2AgfCDinIUg56e75YuV5YWD5Lu2IOKGkiDmuIXpmaTkvYjnt5og4oaSIOmHjeaWsOS9iOe3miAzMyDmrrXjgIHpo5vnt5ogMOOAgSoqRFJDIOmAmumBjioqIHwKCuW/q+eFp++8mmBzbmFwc2hvdC9raXJvX2VkYV9mZWFzaWJpbGl0eV92MS9g77yIZXByajMg5paH5a2X5qqU77yJ44CCCgrln7fooYzmlrnlvI/vvJpgZWRhLnNoYCDljIXoo50gYGVhc3llZGEtcHJvYCDkuKbmiorovLjlh7rlr6vliLDmqpTmoYjvvIhzZXJ2ZXIg5pyD57m85om/IHN0ZG91dO+8jOeUqCBwaXBlIOacg+WNoeS9j++8ieOAgumAmeS6m+iFs+acrOWPque1piBLaXJvIOmpl+itieeUqO+8m0FnZW50IOS4gOW+i+mAj+mBjiBFYXN5RURBIE1DUCDmiJYgYHBhcnRfbG9va3VwLnB5YOOAggo=
+# EasyEDA Pro 可行性測試（Kiro，2026-12-03）
+
+**不是真實設計。** 目的：確認 EasyEDA Pro 4.1.117（Linux、half-offline）能否由程式完成「原理圖 → PCB → 自動佈線 → DRC」。
+
+## 結果
+
+| 步驟 | 檔案 | 結果 |
+|---|---|---|
+| 1 建立 eprj3 專案 | `s1_project.js`、`s1b_docs.js` | ✅ 專案、Schematic1、PCB1、Board1 寫入 `~/Documents/EasyEDA-Pro/projects/kiro_eda_feasibility_v1/`。`createProject` 回傳 `undefined` 但實際有建立；之後用 `open --path <.eprj3>` 開啟 |
+| 2 放元件 | `s2_place.js` | ✅ 依 LCSC 編號從系統庫放 SHT40（C2848306）、100nF（C1525）、5.1k ×2（C25905），讀回引腳座標 |
+| 3 接線 | `s3_wire.js`、`s3b_netcheck.js` | ✅ 每個引腳拉一段帶網路名稱的短線；網表比對 11/11 引腳正確（SDA、SCL、3V3、GND） |
+| 4 轉 PCB | `s4_pcb.js` | ✅ `importChanges(undefined, true)` 匯入 4 個封裝；板框 56×21 mm（BOARD_OUTLINE 層 11） |
+| 5 自動佈線 / DRC | `s5_route.js` | ✅ 自動佈線離線可用（4/4 網路，3.8 s）；DRC 抓出 C1 離板框 11 mil < 11.8 mil |
+| 6 修正後重跑 | `s6_iterate.js` | ✅ 移動元件 → 清除佈線 → 重新佈線 33 段、飛線 0、**DRC 通過** |
+
+快照：`snapshot/kiro_eda_feasibility_v1/`（eprj3 文字檔）。
+
+執行方式：`eda.sh` 包裝 `easyeda-pro` 並把輸出寫到檔案（server 會繼承 stdout，用 pipe 會卡住）。這些腳本只給 Kiro 驗證用；Agent 一律透過 EasyEDA MCP 或 `part_lookup.py`。

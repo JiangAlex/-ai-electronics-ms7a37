@@ -1,1 +1,81 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIGVkYV9kaWFnLnNoIOKAlCBLaXJvIC8gb3duZXIgbWFpbnRlbmFuY2UgdG9vbCBmb3IgRWFzeUVEQSBQcm8gZnJlZXplcyAoMjAyNi0xMi0xMSkuCiMgTm90IGZvciBhZ2VudHMgKGFwcHJvdmFscy5kZW55IGJsb2NrcyAnKmVhc3llZGEtcHJvKicgYW5kIHRoaXMgcGF0aCBmb3IgdGhlbSBhbnl3YXkpLgojCiMgICBlZGFfZGlhZy5zaCAgICAgICAgICAgIGNhcHR1cmUgc3RhdGUgd2hpbGUgRWFzeUVEQSBpcyBodW5nIC0+IGxvZ3MvZWRhX2RpYWcvPHRpbWU+LnR4dAojICAgZWRhX2RpYWcuc2ggcmVjb3ZlciAgICBjYXB0dXJlLCB0aGVuIGtpbGwgZXZlcnkgRWFzeUVEQSBlZGl0b3IgcHJvY2VzcyBieSBQSUQKIyAgICAgICAgICAgICAgICAgICAgICAgICAgKG93bmVyLCB6eWdvdGUsIGdwdSwgcmVuZGVyZXIsIGNyYXNocGFkLCBpbmNsLiBvcnBoYW5zIHdpdGggcHBpZCAxKS4KIyAgICAgICAgICAgICAgICAgICAgICAgICAgR2F0ZXdheSBNQ1Agc2VydmVycyAoJ2Vhc3llZGEtcHJvIC0tbWNwIHN0ZGlvJykgYW5kIHRoZWlyIGNoaWxkcmVuCiMgICAgICAgICAgICAgICAgICAgICAgICAgIGFyZSBsZWZ0IGFsb25lLgojCiMgQmFja2dyb3VuZDogMjAyNi0xMi0xMCAxNDowOSBhbmQgMjAyNi0xMi0xMSAxMTo0MiBFYXN5RURBIHN0b3BwZWQgYW5zd2VyaW5nIChwaW5nL29wZW4gNjAgcwojIHRpbWVvdXQsIG5vIG5ldyBsb2cgbGluZXMpIGFmdGVyIH4zMC00MCBzdGFydC9zdG9wIGN5Y2xlcyBpbiBhIHNob3J0IHRpbWUgKHBhcnRfbG9va3VwLnB5CiMgc3RhcnRzIGFuZCBzdG9wcyB0aGUgc2VydmVyIG9uIGV2ZXJ5IGNhbGwgd2hlbiBub25lIGlzIHJ1bm5pbmcpLiBDYXVzZSBub3QgY29uZmlybWVkOyB0aGlzCiMgc2NyaXB0IHJlY29yZHMgd2hhdCB0aGUgaHVuZyBvd25lciBpcyBkb2luZyBzbyB0aGUgbmV4dCBmcmVlemUgY2FuIGJlIGRpYWdub3NlZC4KIyBQcmV2ZW50aW9uOiBmb3IgbWFueSBsb29rdXBzLCBvcGVuIG9uZSBzZXNzaW9uIGZpcnN0IHNvIHBhcnRfbG9va3VwLnB5IHJldXNlcyB0aGUgc2VydmVyLgojIE5ldmVyIHVzZSBgcGtpbGwgLWYgImVhc3llZGEtcHJvIC0tb3duZXIiYDogaXQgYWxzbyBtYXRjaGVzIHRoZSBjYWxsaW5nIHNoZWxsLgpzZXQgLXVvIHBpcGVmYWlsCgpST09UPSIkKGNkICIkKGRpcm5hbWUgIiR7QkFTSF9TT1VSQ0VbMF19IikvLi4vLi4iICYmIHB3ZCkiCk9VVERJUj0iJFJPT1QvbG9ncy9lZGFfZGlhZyIKbWtkaXIgLXAgIiRPVVRESVIiCk9VVD0iJE9VVERJUi8kKGRhdGUgKyVZJW0lZF8lSCVNJVMpLnR4dCIKQVBQPS9vcHQvYXBwcy9lYXN5ZWRhLXByby8KTE9HRElSPSIkSE9NRS9Eb2N1bWVudHMvRWFzeUVEQS1Qcm8vbG9ncy93YXJuIgoKIyBQSURzIG9mIHRoZSBNQ1Agc2VydmVycyBhbmQgYWxsIHRoZWlyIGRlc2NlbmRhbnRzICh0byBleGNsdWRlKQptY3BfdHJlZSgpIHsKICBsb2NhbCByb290cyBraWRzCiAgcm9vdHM9JChwcyAtZW8gcGlkPSxhcmdzPSB8IGF3ayAnL2Vhc3llZGEtcHJvIC0tbWNwLyAmJiAhL2F3ay8ge3ByaW50ICQxfScpCiAga2lkcz0kcm9vdHMKICB3aGlsZSBbIC1uICIka2lkcyIgXTsgZG8KICAgIGtpZHM9JChmb3IgayBpbiAka2lkczsgZG8gcHMgLW8gcGlkPSAtLXBwaWQgIiRrIjsgZG9uZSkKICAgIHJvb3RzPSIkcm9vdHMgJGtpZHMiCiAgZG9uZQogIGVjaG8gJHJvb3RzCn0KCmVkaXRvcl9waWRzKCkgewogIGxvY2FsIHNraXA7IHNraXA9IiAkKG1jcF90cmVlKSAiCiAgcHMgLWVvIHBpZD0sYXJncz0gfCB3aGlsZSByZWFkIC1yIHBpZCBhcmdzOyBkbwogICAgY2FzZSAiJGFyZ3MiIGluICIkQVBQIiopIFtbICIkc2tpcCIgPT0gKiIgJHBpZCAiKiBdXSB8fCBlY2hvICIkcGlkIiA7OyBlc2FjCiAgZG9uZQp9Cgp7CiAgZWNobyAiPT0gZWRhX2RpYWcgJChkYXRlICcrJUYgJVQnKSAgdXB0aW1lOiAkKHVwdGltZSkiCiAgZWNobyAiPT0gZWRpdG9yIHByb2Nlc3NlcyAoZXhjbHVkaW5nIGdhdGV3YXkgTUNQIHRyZWVzKSIKICBmb3IgcCBpbiAkKGVkaXRvcl9waWRzKTsgZG8gcHMgLW8gcGlkPSxwcGlkPSxzdGF0PSxwY3B1PSxyc3M9LG5sd3A9LGV0aW1lPSxhcmdzPSAtcCAiJHAiIHwgY3V0IC1jMS0yMDA7IGRvbmUKICBPV05FUj0iIgogIGZvciBwIGluICQoZWRpdG9yX3BpZHMpOyBkbwogICAgIyA0LjEuMTIzIHN0YXJ0cyB0aGUgb3duZXIgYXMgImVhc3llZGEtcHJvIC0tbm8tc2FuZGJveCAtLW93bmVyIC4uLiI7IG1hdGNoIC0tb3duZXIgYW55d2hlcmUKICAgIGNhc2UgIiQocHMgLW8gYXJncz0gLXAgIiRwIikiIGluICIke0FQUH1lYXN5ZWRhLXBybyAiKiIgLS1vd25lciIqfCIke0FQUH1lYXN5ZWRhLXBybyAtLW93bmVyIiopIE9XTkVSPSRwOyBicmVhayA7OyBlc2FjCiAgZG9uZQogIGlmIFsgLW4gIiR7T1dORVI6LX0iIF07IHRoZW4KICAgIGVjaG8gIj09IG93bmVyICRPV05FUjogd2NoYW49JChjYXQgL3Byb2MvJE9XTkVSL3djaGFuIDI+L2Rldi9udWxsKSIKICAgIGVjaG8gIi0tIGNwdSBzYW1wbGVzICglKToiOyBmb3IgaSBpbiAxIDIgMzsgZG8gcHMgLW8gcGNwdT0gLXAgIiRPV05FUiI7IHNsZWVwIDE7IGRvbmUKICAgIGVjaG8gIi0tIHRocmVhZCBzdGF0ZXM6IjsgcHMgLUwgLW8gc3RhdD0gLXAgIiRPV05FUiIgfCBzb3J0IHwgdW5pcSAtYwogICAgZWNobyAiLS0gb3BlbiBmaWxlcyAobm9uLWRldmljZSk6IjsgbHMgLWwgL3Byb2MvJE9XTkVSL2ZkIDI+L2Rldi9udWxsIHwgYXdrICd7cHJpbnQgJE5GfScgfCBncmVwIC12IC1FICdeKC9kZXZ8cGlwZTp8YW5vbl9pbm9kZXxzb2NrZXQ6KScgfCBzb3J0IHwgdW5pcSAtYyB8IHNvcnQgLXJuIHwgaGVhZCAtMjAKICAgIGVjaG8gIi0tIHRjcCBjb25uZWN0aW9ucyBvZiBvd25lciBhbmQgY2hpbGRyZW46IgogICAgZm9yIHAgaW4gJE9XTkVSICQocHMgLW8gcGlkPSAtLXBwaWQgIiRPV05FUiIpOyBkbyBzcyAtdG5wIDI+L2Rldi9udWxsIHwgZ3JlcCAicGlkPSRwLCI7IGRvbmUgfCBhd2sgJ3twcmludCAkMSwgJDQsICQ1fScgfCBzb3J0IHwgdW5pcSAtYwogICAgZWNobyAiLS0gbGlzdGVuaW5nIHVuaXggc29ja2V0czoiOyBzcyAteGxwIDI+L2Rldi9udWxsIHwgZ3JlcCAicGlkPSRPV05FUiwiIHwgaGVhZAogIGVsc2UKICAgIGVjaG8gIj09IG5vIG93bmVyIHByb2Nlc3MiCiAgZmkKICBlY2hvICI9PSBkb2N0b3IgKDE1IHMpIjsgdGltZW91dCAxNSBlYXN5ZWRhLXBybyBkb2N0b3IgPC9kZXYvbnVsbCAyPi9kZXYvbnVsbCB8IGdyZXAgJ157JyB8IHRhaWwgLTEKICBlY2hvICI9PSBuZXR3b3JrOiBwcm8uZWFzeWVkYS5jb20iOyBjdXJsIC1zIC1vIC9kZXYvbnVsbCAtdyAnJXtodHRwX2NvZGV9ICV7dGltZV90b3RhbH1zXG4nIC1tIDEwIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tLwogIGVjaG8gIj09IGxhc3QgRWFzeUVEQSBsb2cgbGluZXMiOyB0YWlsIC1uIDE1ICIkTE9HRElSLyQoZGF0ZSArJVklbSVkKS5sb2ciIDI+L2Rldi9udWxsCn0gPiAiJE9VVCIgMj4mMQplY2hvICJkaWFnOiAkT1VUIgoKaWYgWyAiJHsxOi19IiA9ICJyZWNvdmVyIiBdOyB0aGVuCiAgcGlkcz0kKGVkaXRvcl9waWRzKQogIFsgLW4gIiRwaWRzIiBdICYmIGtpbGwgJHBpZHMgMj4vZGV2L251bGwKICBzbGVlcCA0CiAgcGlkcz0kKGVkaXRvcl9waWRzKQogIFsgLW4gIiRwaWRzIiBdICYmIGtpbGwgLTkgJHBpZHMgMj4vZGV2L251bGwKICBzbGVlcCAxCiAgbGVmdD0kKGVkaXRvcl9waWRzIHwgd2MgLXcpCiAgZWNobyAicmVjb3Zlcjoga2lsbGVkIEVhc3lFREEgZWRpdG9yIHByb2Nlc3NlczsgcmVtYWluaW5nOiAkbGVmdCIgfCB0ZWUgLWEgIiRPVVQiCiAgZWNobyAibmV4dDogd2FpdCBhIGZldyBtaW51dGVzLCB0aGVuICdlYXN5ZWRhLXBybyBvcGVuIC0taGVhZGxlc3MnOyBzdGlsbCBodW5nIC0+IHJlYm9vdDsgbGFzdCByZXNvcnQ6IHJlbmFtZSB+Ly5jb25maWcvRWFzeUVEQS1Qcm8vY2FjaGUueDY0LjMgKG93bmVyIGFwcHJvdmFsKS4iIHwgdGVlIC1hICIkT1VUIgpmaQo=
+#!/usr/bin/env bash
+# eda_diag.sh — Kiro / owner maintenance tool for EasyEDA Pro freezes (2026-12-11).
+# Not for agents (approvals.deny blocks '*easyeda-pro*' and this path for them anyway).
+#
+#   eda_diag.sh            capture state while EasyEDA is hung -> logs/eda_diag/<time>.txt
+#   eda_diag.sh recover    capture, then kill every EasyEDA editor process by PID
+#                          (owner, zygote, gpu, renderer, crashpad, incl. orphans with ppid 1).
+#                          Gateway MCP servers ('easyeda-pro --mcp stdio') and their children
+#                          are left alone.
+#
+# Background: 2026-12-10 14:09 and 2026-12-11 11:42 EasyEDA stopped answering (ping/open 60 s
+# timeout, no new log lines) after ~30-40 start/stop cycles in a short time (part_lookup.py
+# starts and stops the server on every call when none is running). Cause not confirmed; this
+# script records what the hung owner is doing so the next freeze can be diagnosed.
+# Prevention: for many lookups, open one session first so part_lookup.py reuses the server.
+# Never use `pkill -f "easyeda-pro --owner"`: it also matches the calling shell.
+set -uo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+OUTDIR="$ROOT/logs/eda_diag"
+mkdir -p "$OUTDIR"
+OUT="$OUTDIR/$(date +%Y%m%d_%H%M%S).txt"
+APP=/opt/apps/easyeda-pro/
+LOGDIR="$HOME/Documents/EasyEDA-Pro/logs/warn"
+
+# PIDs of the MCP servers and all their descendants (to exclude)
+mcp_tree() {
+  local roots kids
+  roots=$(ps -eo pid=,args= | awk '/easyeda-pro --mcp/ && !/awk/ {print $1}')
+  kids=$roots
+  while [ -n "$kids" ]; do
+    kids=$(for k in $kids; do ps -o pid= --ppid "$k"; done)
+    roots="$roots $kids"
+  done
+  echo $roots
+}
+
+editor_pids() {
+  local skip; skip=" $(mcp_tree) "
+  ps -eo pid=,args= | while read -r pid args; do
+    case "$args" in "$APP"*) [[ "$skip" == *" $pid "* ]] || echo "$pid" ;; esac
+  done
+}
+
+{
+  echo "== eda_diag $(date '+%F %T')  uptime: $(uptime)"
+  echo "== editor processes (excluding gateway MCP trees)"
+  for p in $(editor_pids); do ps -o pid=,ppid=,stat=,pcpu=,rss=,nlwp=,etime=,args= -p "$p" | cut -c1-200; done
+  OWNER=""
+  for p in $(editor_pids); do
+    # 4.1.123 starts the owner as "easyeda-pro --no-sandbox --owner ..."; match --owner anywhere
+    case "$(ps -o args= -p "$p")" in "${APP}easyeda-pro "*" --owner"*|"${APP}easyeda-pro --owner"*) OWNER=$p; break ;; esac
+  done
+  if [ -n "${OWNER:-}" ]; then
+    echo "== owner $OWNER: wchan=$(cat /proc/$OWNER/wchan 2>/dev/null)"
+    echo "-- cpu samples (%):"; for i in 1 2 3; do ps -o pcpu= -p "$OWNER"; sleep 1; done
+    echo "-- thread states:"; ps -L -o stat= -p "$OWNER" | sort | uniq -c
+    echo "-- open files (non-device):"; ls -l /proc/$OWNER/fd 2>/dev/null | awk '{print $NF}' | grep -v -E '^(/dev|pipe:|anon_inode|socket:)' | sort | uniq -c | sort -rn | head -20
+    echo "-- tcp connections of owner and children:"
+    for p in $OWNER $(ps -o pid= --ppid "$OWNER"); do ss -tnp 2>/dev/null | grep "pid=$p,"; done | awk '{print $1, $4, $5}' | sort | uniq -c
+    echo "-- listening unix sockets:"; ss -xlp 2>/dev/null | grep "pid=$OWNER," | head
+  else
+    echo "== no owner process"
+  fi
+  echo "== doctor (15 s)"; timeout 15 easyeda-pro doctor </dev/null 2>/dev/null | grep '^{' | tail -1
+  echo "== network: pro.easyeda.com"; curl -s -o /dev/null -w '%{http_code} %{time_total}s\n' -m 10 https://pro.easyeda.com/
+  echo "== last EasyEDA log lines"; tail -n 15 "$LOGDIR/$(date +%Y%m%d).log" 2>/dev/null
+} > "$OUT" 2>&1
+echo "diag: $OUT"
+
+if [ "${1:-}" = "recover" ]; then
+  pids=$(editor_pids)
+  [ -n "$pids" ] && kill $pids 2>/dev/null
+  sleep 4
+  pids=$(editor_pids)
+  [ -n "$pids" ] && kill -9 $pids 2>/dev/null
+  sleep 1
+  left=$(editor_pids | wc -w)
+  echo "recover: killed EasyEDA editor processes; remaining: $left" | tee -a "$OUT"
+  echo "next: wait a few minutes, then 'easyeda-pro open --headless'; still hung -> reboot; last resort: rename ~/.config/EasyEDA-Pro/cache.x64.3 (owner approval)." | tee -a "$OUT"
+fi

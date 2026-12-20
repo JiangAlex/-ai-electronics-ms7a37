@@ -1,1 +1,65 @@
-IyBJU0NIXF9Tb3VyY2VOZXRsaXN0UmVnaW9uUmVzdWx0IGludGVyZmFjZQoK572R6KGo5p+l6K+i57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlTmV0bGlzdFJlZ2lvblJlc3VsdApgYGAKCiMjIFJlbWFya3MKCuWPqui/lOWbnuiHs+WwkeacieS4gOS4qui/nuaOpeeCueiQveWcqOWMuuWfn+WGheeahOe9kee7nO+8m+e9kee7nOWGheW8leiEmuWPr+S7peiQveWcqOWMuuWfn+Wklu+8jOe9keihqOaMiee9kee7nOS4uuWNleS9jei/lOWbnu+8jOS4jeaMieWMuuWfn+ijgeWIhwoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuZXRzXSguL0lTQ0hfU291cmNlTmV0bGlzdFJlZ2lvblJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNDSFxfU291cmNlTmV0bGlzdE5ldF0oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXQubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCue9kee7nOWIl+ihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuZXRzCgojIElTQ0hcX1NvdXJjZU5ldGxpc3RSZWdpb25SZXN1bHQubmV0cyBwcm9wZXJ0eQoK572R57uc5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0czogQXJyYXk8SVNDSF9Tb3VyY2VOZXRsaXN0TmV0PjsKYGBgCg==
+# ISCH\_SourceNetlistRegionResult interface
+
+网表查询结果
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetlistRegionResult
+```
+
+## Remarks
+
+只返回至少有一个连接点落在区域内的网络；网络内引脚可以落在区域外，网表按网络为单位返回，不按区域裁切
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[nets](./ISCH_SourceNetlistRegionResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourceNetlistNet](./ISCH_SourceNetlistNet.md)<!-- -->&gt;
+
+</td><td>
+
+网络列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### nets
+
+# ISCH\_SourceNetlistRegionResult.nets property
+
+网络列表
+
+## Signature
+
+```typescript
+nets: Array<ISCH_SourceNetlistNet>;
+```

@@ -1,1 +1,17 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJUZWFjaGVyIGhlbHBlcjogYnVpbGQgZDQgYXJncyAocGluIC0+IG5ldCBmcm9tIHRoZSBhbnN3ZXIga2V5KSBmb3IgdGhlIHBsYWNlZCBwYXJ0cy4iIiIKaW1wb3J0IGpzb24sIHN5cwpEID0gIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3RyYWluaW5nL3dzLWVzcDMyczMtbGNkMjgvIgpwYXJ0cyA9IGpzb24ubG9hZChvcGVuKHN5cy5hcmd2WzFdKSlbInZhbHVlIl0Ka2V5ID0ganNvbi5sb2FkKG9wZW4oRCArICJyZWZlcmVuY2UvYW5zd2VyX2tleS5qc29uIikpClBPV0VSID0geyJWQ0MiLCAiM1YzIiwgIkJBVCIsICJVU0JfNVYiLCAiNVZfUENNIiwgIlZERF9TUEkiLCAiVkxFRCsiLCAiVkREM1YzIn0KR1JPVU5EID0geyJHTkQiLCAiR0dORCJ9CmNvbm5zID0gW10KZm9yIHAgaW4gcGFydHM6CiAgICBmb3IgcSBpbiBwWyJwaW5zIl06CiAgICAgICAgcGluID0gZiJ7cFsncmVmJ119LXtxWydudW0nXX0iOyBuZXQgPSBrZXlbInBpbl90b19uZXQiXVtwaW5dCiAgICAgICAgaWYgbmV0LnN0YXJ0c3dpdGgoIk5ldCIpIGFuZCBsZW4oa2V5WyJuZXRzIl1bbmV0XSkgPT0gMTogY29udGludWUgICAjIE5DIHBpbgogICAgICAgIGZsYWcgPSAiUG93ZXIiIGlmIG5ldCBpbiBQT1dFUiBlbHNlICJHcm91bmQiIGlmIG5ldCBpbiBHUk9VTkQgZWxzZSBOb25lCiAgICAgICAgY29ubnMuYXBwZW5kKHsicGluIjogcGluLCAibmV0IjogbmV0LCAqKih7ImZsYWciOiBmbGFnfSBpZiBmbGFnIGVsc2Uge30pfSkKanNvbi5kdW1wKHsicGFydHMiOiBwYXJ0cywgImNvbm5zIjogY29ubnN9LCBvcGVuKHN5cy5hcmd2WzJdLCAidyIpKQpwcmludChsZW4oY29ubnMpLCAiY29ubmVjdGlvbnMiKQo=
+#!/usr/bin/env python3
+"""Teacher helper: build d4 args (pin -> net from the answer key) for the placed parts."""
+import json, sys
+D = "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/"
+parts = json.load(open(sys.argv[1]))["value"]
+key = json.load(open(D + "reference/answer_key.json"))
+POWER = {"VCC", "3V3", "BAT", "USB_5V", "5V_PCM", "VDD_SPI", "VLED+", "VDD3V3"}
+GROUND = {"GND", "GGND"}
+conns = []
+for p in parts:
+    for q in p["pins"]:
+        pin = f"{p['ref']}-{q['num']}"; net = key["pin_to_net"][pin]
+        if net.startswith("Net") and len(key["nets"][net]) == 1: continue   # NC pin
+        flag = "Power" if net in POWER else "Ground" if net in GROUND else None
+        conns.append({"pin": pin, "net": net, **({"flag": flag} if flag else {})})
+json.dump({"parts": parts, "conns": conns}, open(sys.argv[2], "w"))
+print(len(conns), "connections")

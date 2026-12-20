@@ -1,1 +1,309 @@
-IyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzIGludGVyZmFjZQoK5ZyG5byn5Zu+5YWD5Yib5bu65Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfQXJjQ3JlYXRlUGFyYW1ldGVycyBleHRlbmRzIElQTkxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzCmBgYAoqKkV4dGVuZHM6KiogW0lQTkxcX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVycy5tZCkKCiMjIFJlbWFya3MKCuacrOWcsOWjsOaYjuiAjOmdnuWklumDqCBpbXBvcnTvvJouZC50cyDogZrlkIjkuqfnianml6Dms5Xop6PmnpDlpJbpg6jmqKHlnZfnsbvlnovvvIhidW5kbGVEdHMg6K+t5LmJ6ZSZ6K+v77yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FuZ2xlP10oLi9JUE5MX0FyY0NyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmpK3lnIblvKfnmoQgeCDovbTml4vovazop5LvvIjluqbvvInvvIzlr7nlupQgU1ZHIOakreWchuW8p+eahCB4LWF4aXMtcm90YXRpb27vvJvms6jmhI/kuI3mmK/lnIblv4Pop5IgLyDlvKfop5LvvIzkuI3kvKDkuLogMAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2FyY1R5cGU/XSguL0lQTkxfQXJjQ3JlYXRlUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBOTFxfQXJjVHlwZV0oLi4vZW51bXMvRVBOTF9BcmNUeXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uY5Yi25pa55byP77yM5LiN5Lyg5oyJ5Lik54K55byP5aSE55CG77yIW0VQTkxcX0FyY1R5cGUuVFdPXF9QT0lOVF0oLi4vZW51bXMvRVBOTF9BcmNUeXBlLm1kKTwhLS0gLS0+77yJ77yb5ZyG5b+D5byP5LuF5b2x5ZON57yW6L6R5Zmo5o6n5Yi254K56K+t5LmJ77yM5LiN5b2x5ZON5Yeg5L2V5a2X5q61Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZW5kWF0oLi9JUE5MX0FyY0NyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCue7iOeCuSBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFldKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnu4jngrkgWSDlnZDmoIfvvIjnrJvljaHlsJTlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXJnZT9dKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9BcmNMYXJnZV0oLi4vZW51bXMvRVBOTF9BcmNMYXJnZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS8mOW8pyAvIOWKo+W8p++8jOS4jeS8oOS4uuS8mOW8p++8iFtFUE5MXF9BcmNMYXJnZS5MQVJHRV0oLi4vZW51bXMvRVBOTF9BcmNMYXJnZS5tZCk8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JhZGl1c1hdKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpYIOi9tOWNiuW+hO+8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmFkaXVzWV0oLi9JUE5MX0FyY0NyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClkg6L205Y2K5b6E77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFhdKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrotbfngrkgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFldKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrotbfngrkgWSDlnZDmoIfvvIjnrJvljaHlsJTlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzd2VlcD9dKC4vSVBOTF9BcmNDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9BcmNTd2VlcF0oLi4vZW51bXMvRVBOTF9BcmNTd2VlcC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuW8p+aWueWQke+8jOS4jeS8oOS4uumhuuaXtumSiO+8iFtFUE5MXF9BcmNTd2VlcC5DV10oLi4vZW51bXMvRVBOTF9BcmNTd2VlcC5tZCk8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhbmdsZQoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLmFuZ2xlIHByb3BlcnR5CgrmpK3lnIblvKfnmoQgeCDovbTml4vovazop5LvvIjluqbvvInvvIzlr7nlupQgU1ZHIOakreWchuW8p+eahCB4LWF4aXMtcm90YXRpb27vvJvms6jmhI/kuI3mmK/lnIblv4Pop5IgLyDlvKfop5LvvIzkuI3kvKDkuLogMAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFuZ2xlPzogbnVtYmVyOwpgYGAKCiMjIyBhcmN0eXBlCgojIElQTkxcX0FyY0NyZWF0ZVBhcmFtZXRlcnMuYXJjVHlwZSBwcm9wZXJ0eQoK57uY5Yi25pa55byP77yM5LiN5Lyg5oyJ5Lik54K55byP5aSE55CG77yIW0VQTkxcX0FyY1R5cGUuVFdPXF9QT0lOVF0oLi4vZW51bXMvRVBOTF9BcmNUeXBlLm1kKTwhLS0gLS0+77yJ77yb5ZyG5b+D5byP5LuF5b2x5ZON57yW6L6R5Zmo5o6n5Yi254K56K+t5LmJ77yM5LiN5b2x5ZON5Yeg5L2V5a2X5q61CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYXJjVHlwZT86IEVQTkxfQXJjVHlwZTsKYGBgCgojIyMgZW5keAoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLmVuZFggcHJvcGVydHkKCue7iOeCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFg6IG51bWJlcjsKYGBgCgojIyMgZW5keQoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLmVuZFkgcHJvcGVydHkKCue7iOeCuSBZIOWdkOagh++8iOesm+WNoeWwlOWQkeS4iuS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFk6IG51bWJlcjsKYGBgCgojIyMgbGFyZ2UKCiMgSVBOTFxfQXJjQ3JlYXRlUGFyYW1ldGVycy5sYXJnZSBwcm9wZXJ0eQoK5LyY5bynIC8g5Yqj5byn77yM5LiN5Lyg5Li65LyY5byn77yIW0VQTkxcX0FyY0xhcmdlLkxBUkdFXSguLi9lbnVtcy9FUE5MX0FyY0xhcmdlLm1kKTwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGFyZ2U/OiBFUE5MX0FyY0xhcmdlOwpgYGAKCiMjIyByYWRpdXN4CgojIElQTkxcX0FyY0NyZWF0ZVBhcmFtZXRlcnMucmFkaXVzWCBwcm9wZXJ0eQoKWCDovbTljYrlvoTvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1c1g6IG51bWJlcjsKYGBgCgojIyMgcmFkaXVzeQoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLnJhZGl1c1kgcHJvcGVydHkKClkg6L205Y2K5b6E77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyYWRpdXNZOiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eAoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLnN0YXJ0WCBwcm9wZXJ0eQoK6LW354K5IFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRYOiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eQoKIyBJUE5MXF9BcmNDcmVhdGVQYXJhbWV0ZXJzLnN0YXJ0WSBwcm9wZXJ0eQoK6LW354K5IFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRZOiBudW1iZXI7CmBgYAoKIyMjIHN3ZWVwCgojIElQTkxcX0FyY0NyZWF0ZVBhcmFtZXRlcnMuc3dlZXAgcHJvcGVydHkKCuWchuW8p+aWueWQke+8jOS4jeS8oOS4uumhuuaXtumSiO+8iFtFUE5MXF9BcmNTd2VlcC5DV10oLi4vZW51bXMvRVBOTF9BcmNTd2VlcC5tZCk8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN3ZWVwPzogRVBOTF9BcmNTd2VlcDsKYGBgCg==
+# IPNL\_ArcCreateParameters interface
+
+圆弧图元创建参数
+
+## Signature
+
+```typescript
+interface IPNL_ArcCreateParameters extends IPNL_PrimitiveStyleParameters
+```
+**Extends:** [IPNL\_PrimitiveStyleParameters](./IPNL_PrimitiveStyleParameters.md)
+
+## Remarks
+
+本地声明而非外部 import：.d.ts 聚合产物无法解析外部模块类型（bundleDts 语义错误）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[angle?](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 椭圆弧的 x 轴旋转角（度），对应 SVG 椭圆弧的 x-axis-rotation；注意不是圆心角 / 弧角，不传为 0
+
+</td></tr>
+<tr><td>
+
+[arcType?](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcType](../enums/EPNL_ArcType.md)
+
+</td><td>
+
+_(Optional)_ 绘制方式，不传按两点式处理（[EPNL\_ArcType.TWO\_POINT](../enums/EPNL_ArcType.md)<!-- -->）；圆心式仅影响编辑器控制点语义，不影响几何字段
+
+</td></tr>
+<tr><td>
+
+[endX](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+终点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[endY](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+终点 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+<tr><td>
+
+[large?](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcLarge](../enums/EPNL_ArcLarge.md)
+
+</td><td>
+
+_(Optional)_ 优弧 / 劣弧，不传为优弧（[EPNL\_ArcLarge.LARGE](../enums/EPNL_ArcLarge.md)<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[radiusX](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+X 轴半径（px）
+
+</td></tr>
+<tr><td>
+
+[radiusY](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Y 轴半径（px）
+
+</td></tr>
+<tr><td>
+
+[startX](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+起点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[startY](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+起点 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+<tr><td>
+
+[sweep?](./IPNL_ArcCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcSweep](../enums/EPNL_ArcSweep.md)
+
+</td><td>
+
+_(Optional)_ 圆弧方向，不传为顺时针（[EPNL\_ArcSweep.CW](../enums/EPNL_ArcSweep.md)<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### angle
+
+# IPNL\_ArcCreateParameters.angle property
+
+椭圆弧的 x 轴旋转角（度），对应 SVG 椭圆弧的 x-axis-rotation；注意不是圆心角 / 弧角，不传为 0
+
+## Signature
+
+```typescript
+angle?: number;
+```
+
+### arctype
+
+# IPNL\_ArcCreateParameters.arcType property
+
+绘制方式，不传按两点式处理（[EPNL\_ArcType.TWO\_POINT](../enums/EPNL_ArcType.md)<!-- -->）；圆心式仅影响编辑器控制点语义，不影响几何字段
+
+## Signature
+
+```typescript
+arcType?: EPNL_ArcType;
+```
+
+### endx
+
+# IPNL\_ArcCreateParameters.endX property
+
+终点 X 坐标
+
+## Signature
+
+```typescript
+endX: number;
+```
+
+### endy
+
+# IPNL\_ArcCreateParameters.endY property
+
+终点 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+endY: number;
+```
+
+### large
+
+# IPNL\_ArcCreateParameters.large property
+
+优弧 / 劣弧，不传为优弧（[EPNL\_ArcLarge.LARGE](../enums/EPNL_ArcLarge.md)<!-- -->）
+
+## Signature
+
+```typescript
+large?: EPNL_ArcLarge;
+```
+
+### radiusx
+
+# IPNL\_ArcCreateParameters.radiusX property
+
+X 轴半径（px）
+
+## Signature
+
+```typescript
+radiusX: number;
+```
+
+### radiusy
+
+# IPNL\_ArcCreateParameters.radiusY property
+
+Y 轴半径（px）
+
+## Signature
+
+```typescript
+radiusY: number;
+```
+
+### startx
+
+# IPNL\_ArcCreateParameters.startX property
+
+起点 X 坐标
+
+## Signature
+
+```typescript
+startX: number;
+```
+
+### starty
+
+# IPNL\_ArcCreateParameters.startY property
+
+起点 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+startY: number;
+```
+
+### sweep
+
+# IPNL\_ArcCreateParameters.sweep property
+
+圆弧方向，不传为顺时针（[EPNL\_ArcSweep.CW](../enums/EPNL_ArcSweep.md)<!-- -->）
+
+## Signature
+
+```typescript
+sweep?: EPNL_ArcSweep;
+```

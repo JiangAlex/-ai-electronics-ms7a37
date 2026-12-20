@@ -1,1 +1,92 @@
-IyBJTElCXF9DbGFzc2lmaWNhdGlvbk5vZGUgaW50ZXJmYWNlCgrliIbnsbvmoJHoioLngrnvvIjliIbnsbvml6AgVVVJRO+8jOS7peWQjeensOS4uuWUr+S4gOagh+ivhu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0NsYXNzaWZpY2F0aW9uTm9kZQpgYGAKCiMjIFJlbWFya3MKCuWIhuexu+S4jemZkOWxgue6p+aVsO+8jOS7peWQjeensOWtl+espuS4suaVsOe7hOagh+ivhu+8jOWmgiBgWyfkuIDnuqcnLCAn5LqM57qnJywgJ+S4iee6pyddYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGlsZHJlbj9dKC4vSUxJQl9DbGFzc2lmaWNhdGlvbk5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0NsYXNzaWZpY2F0aW9uTm9kZV0oLi9JTElCX0NsYXNzaWZpY2F0aW9uTm9kZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtkOWIhuexu+iKgueCueaVsOe7hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl9DbGFzc2lmaWNhdGlvbk5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWIhuexu+WQjeensAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjaGlsZHJlbgoKIyBJTElCXF9DbGFzc2lmaWNhdGlvbk5vZGUuY2hpbGRyZW4gcHJvcGVydHkKCuWtkOWIhuexu+iKgueCueaVsOe7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuPzogQXJyYXk8SUxJQl9DbGFzc2lmaWNhdGlvbk5vZGU+OwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uTm9kZS5uYW1lIHByb3BlcnR5CgrliIbnsbvlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAo=
+# ILIB\_ClassificationNode interface
+
+分类树节点（分类无 UUID，以名称为唯一标识）
+
+## Signature
+
+```typescript
+interface ILIB_ClassificationNode
+```
+
+## Remarks
+
+分类不限层级数，以名称字符串数组标识，如 `['一级', '二级', '三级']`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./ILIB_ClassificationNode.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_ClassificationNode](./ILIB_ClassificationNode.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 子分类节点数组
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_ClassificationNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分类名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# ILIB\_ClassificationNode.children property
+
+子分类节点数组
+
+## Signature
+
+```typescript
+children?: Array<ILIB_ClassificationNode>;
+```
+
+### name
+
+# ILIB\_ClassificationNode.name property
+
+分类名称
+
+## Signature
+
+```typescript
+name: string;
+```

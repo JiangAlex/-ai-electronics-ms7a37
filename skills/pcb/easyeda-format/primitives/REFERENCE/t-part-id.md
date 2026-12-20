@@ -1,1 +1,33 @@
-IyBUUGFydElkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoKUEFSVCBpZCDigJTigJQg5oyH5ZCRKirmn5DmnaEgYFBBUlRgIOihjCoq55qE5Zu+5YWDIGlkCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/moLzlvI/lm77lhYMqKu+8iOacrOebruW9lemDveaYr+i/meexuyBpZCDor7TmmI7vvInvvIzlroMqKuS4jeWNoOS7u+S9leS4gOihjOaVsOaNrioq44CCCgrimqDvuI8g5a6DKirkuI3mmK8qKiB1dWlk77yM5LmfKirkuI3mmK8qKuespuWPt+aWh+aho+eahCB1dWlkIOKAlOKAlCDmmK8qKuespuWPt+aWh+aho+WGhemDqCoq5p+Q5p2hIGBQQVJUYCDooYznmoQgYGlkYOOAggoKIyMg5ZCM5LiA5Liq5a2X5q6177yM5Lik56eN55So5rOV77yIKirlj5blhrPkuo7mnKzmlofmoaPmmK/lm77pobXov5jmmK/nrKblj7fpobUqKu+8iQoKLSAqKuWbvumhte+8iFNDSF9QQUdF77yJ6YeM55qE5YWD5Lu2KirvvJrmnKzlrZfmrrXmjIflkJEqKuWIq+eahOaWh+ahoyoq4oCU4oCUCiAg6KaB5YWI5Y676K+l5YWD5Lu2IGBrZXk6IlN5bWJvbCJgIOWxnuaAp+aJgOagh+ivhueahOmCo+S4qioq56ym5Y+35paH5qGjKirph4zvvIzmiY3og73mib7liLDlr7nlupTpgqPmnaEgYFBBUlRgIOihjOOAggogIOWbvumhteaWh+aho+acrOi6qyoq5rKh5pyJIGBQQVJUYCDooYwqKuOAggotICoq56ym5Y+36aG177yIU1lNQk9M77yJ6Ieq6LqrKirvvJrmnKzlrZfmrrXlsLHmmK8qKuacrOaWh+aho+mHjOeahCoq6YKj5p2hIGBQQVJUYCDooYwg4oCU4oCUIOS4jemcgOimgei3qOaWh+aho+aJvuOAggoK5omA5Lul5Yik5pat44CM6KaB5LiN6KaB6Leo5paH5qGj44CN55qE5L6d5o2u5pivKirmnKzmlofmoaPnmoTnsbvlnosqKu+8jOS4jeaYr+Wtl+auteWAvOacrOi6q+OAggoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGFydC1pZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtcGFydC1pZC5tZCkKCg==
+# TPartId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+PART id —— 指向**某条 `PART` 行**的图元 id
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**。
+
+⚠️ 它**不是** uuid，也**不是**符号文档的 uuid —— 是**符号文档内部**某条 `PART` 行的 `id`。
+
+## 同一个字段，两种用法（**取决于本文档是图页还是符号页**）
+
+- **图页（SCH_PAGE）里的元件**：本字段指向**别的文档**——
+  要先去该元件 `key:"Symbol"` 属性所标识的那个**符号文档**里，才能找到对应那条 `PART` 行。
+  图页文档本身**没有 `PART` 行**。
+- **符号页（SYMBOL）自身**：本字段就是**本文档里的**那条 `PART` 行 —— 不需要跨文档找。
+
+所以判断「要不要跨文档」的依据是**本文档的类型**，不是字段值本身。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-part-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-part-id.md)
+

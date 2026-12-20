@@ -1,1 +1,66 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVJZE9wdGlvbnMgaW50ZXJmYWNlCgrmupDmlbDmja7mjqXlj6Pnm67moIfmoIfor4bvvIjlkKvljZXkuKrlm77lhYMgSUTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVJZE9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgojIyBSZW1hcmtzCgrkvpvmjInlm77lhYMgSUQg5a6a5L2N55qE5Yig6Zmk44CB5p+l6K+i562J5o6l5Y+j5aSN55SoCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zLnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePrimitiveIdOptions interface
+
+源数据接口目标标识（含单个图元 ID）
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveIdOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+供按图元 ID 定位的删除、查询等接口复用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId](./ISCH_SourcePrimitiveIdOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveIdOptions.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

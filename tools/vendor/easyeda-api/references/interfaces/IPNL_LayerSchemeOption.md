@@ -1,1 +1,214 @@
-IyBJUE5MXF9MYXllclNjaGVtZU9wdGlvbiBpbnRlcmZhY2UKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zu+5bGC5pa55qGI6YeM5p+Q5LiA5bGC55qE54q25oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfTGF5ZXJTY2hlbWVPcHRpb24KYGBgCgojIyBSZW1hcmtzCgrkuIDkuKrmlrnmoYjnlLHoi6XlubLpobnnu4TmiJDvvIzkuIDpobnlr7nlupTkuIDkuKrlm77lsYLvvIzorrDkuIvov5nlsYLlnKjor6XmlrnmoYjkuIvmmK/lkKblj6/op4HjgIHmmK/lkKbplIHlrprjgIHmmK/lkKblvZPliY3mv4DmtLvjgIIg5pa55qGI6YeM5rKh5YiX5Ye655qE5Zu+5bGC5YiH5o2i5pe25L+d5oyB5Y6f54q277yM5LiN5Lya6KKr6YeN572u44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FjdGl2ZWQ/XSguL0lQTkxfTGF5ZXJTY2hlbWVPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIF8oT3B0aW9uYWwpXyDov5nkuIDlsYLmmK/lkKbkuLrlvZPliY3mv4DmtLvlsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltiYWNrZ3JvdW5kU2VsZWN0b3I/XSguL0lQTkxfTGF5ZXJTY2hlbWVPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiogXyhPcHRpb25hbClfIOS4muWKoeS+p+eahOiDjOaZr+mAieaLqeWZqOagh+ivhu+8jOebruWJjeWNj+iurumHjOacieWtl+auteS9huayoeacieeUn+S6p+iAhe+8jOivu+WHuuadpeS4gOiIrOS4uiBgdW5kZWZpbmVkYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lkXSguL0lQTkxfTGF5ZXJTY2hlbWVPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu+5bGCIElE77yM5Y+W5YC86KeB5Zu+5bGC5p6a5Li+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbG9ja2VkP10oLi9JUE5MX0xheWVyU2NoZW1lT3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiBfKE9wdGlvbmFsKV8g6L+Z5LiA5bGC5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUE5MX0xheWVyU2NoZW1lT3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOWbvuWxguaYvuekuuWQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Zpc2libGVdKC4vSVBOTF9MYXllclNjaGVtZU9wdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6L+Z5LiA5bGC5piv5ZCm5Y+v6KeBCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFjdGl2ZWQKCiMgSVBOTFxfTGF5ZXJTY2hlbWVPcHRpb24uYWN0aXZlZCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrov5nkuIDlsYLmmK/lkKbkuLrlvZPliY3mv4DmtLvlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphY3RpdmVkPzogYm9vbGVhbjsKYGBgCgojIyMgYmFja2dyb3VuZHNlbGVjdG9yCgojIElQTkxcX0xheWVyU2NoZW1lT3B0aW9uLmJhY2tncm91bmRTZWxlY3RvciBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrkuJrliqHkvqfnmoTog4zmma/pgInmi6nlmajmoIfor4bvvIznm67liY3ljY/orq7ph4zmnInlrZfmrrXkvYbmsqHmnInnlJ/kuqfogIXvvIzor7vlh7rmnaXkuIDoiKzkuLogYHVuZGVmaW5lZGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApiYWNrZ3JvdW5kU2VsZWN0b3I/OiBzdHJpbmc7CmBgYAoKIyMjIGlkCgojIElQTkxcX0xheWVyU2NoZW1lT3B0aW9uLmlkIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWbvuWxgiBJRO+8jOWPluWAvOingeWbvuWxguaemuS4vgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlkOiBudW1iZXI7CmBgYAoKIyMjIGxvY2tlZAoKIyBJUE5MXF9MYXllclNjaGVtZU9wdGlvbi5sb2NrZWQgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6L+Z5LiA5bGC5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbG9ja2VkPzogYm9vbGVhbjsKYGBgCgojIyMgbmFtZQoKIyBJUE5MXF9MYXllclNjaGVtZU9wdGlvbi5uYW1lIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWbvuWxguaYvuekuuWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgdmlzaWJsZQoKIyBJUE5MXF9MYXllclNjaGVtZU9wdGlvbi52aXNpYmxlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCui/meS4gOWxguaYr+WQpuWPr+ingQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2libGU6IGJvb2xlYW47CmBgYAo=
+# IPNL\_LayerSchemeOption interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层方案里某一层的状态
+
+## Signature
+
+```typescript
+interface IPNL_LayerSchemeOption
+```
+
+## Remarks
+
+一个方案由若干项组成，一项对应一个图层，记下这层在该方案下是否可见、是否锁定、是否当前激活。 方案里没列出的图层切换时保持原状，不会被重置。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[actived?](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 这一层是否为当前激活层
+
+</td></tr>
+<tr><td>
+
+[backgroundSelector?](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 业务侧的背景选择器标识，目前协议里有字段但没有生产者，读出来一般为 `undefined`
+
+</td></tr>
+<tr><td>
+
+[id](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 图层 ID，取值见图层枚举
+
+</td></tr>
+<tr><td>
+
+[locked?](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 这一层是否锁定
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 图层显示名
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_LayerSchemeOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 这一层是否可见
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### actived
+
+# IPNL\_LayerSchemeOption.actived property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+这一层是否为当前激活层
+
+## Signature
+
+```typescript
+actived?: boolean;
+```
+
+### backgroundselector
+
+# IPNL\_LayerSchemeOption.backgroundSelector property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+业务侧的背景选择器标识，目前协议里有字段但没有生产者，读出来一般为 `undefined`
+
+## Signature
+
+```typescript
+backgroundSelector?: string;
+```
+
+### id
+
+# IPNL\_LayerSchemeOption.id property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层 ID，取值见图层枚举
+
+## Signature
+
+```typescript
+id: number;
+```
+
+### locked
+
+# IPNL\_LayerSchemeOption.locked property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+这一层是否锁定
+
+## Signature
+
+```typescript
+locked?: boolean;
+```
+
+### name
+
+# IPNL\_LayerSchemeOption.name property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层显示名
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### visible
+
+# IPNL\_LayerSchemeOption.visible property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+这一层是否可见
+
+## Signature
+
+```typescript
+visible: boolean;
+```

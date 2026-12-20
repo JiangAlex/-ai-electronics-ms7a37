@@ -1,1 +1,279 @@
-IyBETVRcX1dvcmtzcGFjZSBjbGFzcwoKRG9jdW1lbnQgdHJlZSAvIFdvcmtzcGFjZSBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIERNVF9Xb3Jrc3BhY2UKYGBgCgojIyBSZW1hcmtzCgrmnKznsbvmjqXlj6Pku4XlnKggXCpcKuWcqOe6v+aooeW8j1wqXCog5LiL5Y+v55So77yM5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/546v5aKD5LiL6LCD55So5bCG5aSx6LSlCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0QWxsV29ya3NwYWNlc0luZm8oKV0oLi9ETVRfV29ya3NwYWNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgZGV0YWlsZWQgcHJvcGVydGllcyBvZiBhbGwgd29ya3NwYWNlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEN1cnJlbnRXb3Jrc3BhY2VJbmZvKCldKC4vRE1UX1dvcmtzcGFjZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIGRldGFpbGVkIHByb3BlcnRpZXMgb2YgdGhlIGN1cnJlbnQgd29ya3NwYWNlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0V29ya3NwYWNlVHJlZSh3b3Jrc3BhY2VVdWlkKV0oLi9ETVRfV29ya3NwYWNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5blt6XkvZzljLrnmoTlrozmlbTlt6XnqIvmoJEKCiBjbGkgLSDkuIDmrKHosIPnlKjmi7/liLDlt6XkvZzljLog4oaSIOWboumYnyDihpIg5paH5Lu25aS5IOKGkiDlt6XnqIvnmoTlrozmlbTlsYLnuqfvvIzml6DpnIDpgJDlsYLmi7zoo4UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b2dnbGVUb1dvcmtzcGFjZSh3b3Jrc3BhY2VVdWlkKV0oLi9ETVRfV29ya3NwYWNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClN3aXRjaCB0byB3b3Jrc3BhY2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGdldGFsbHdvcmtzcGFjZXNpbmZvCgojIERNVFxfV29ya3NwYWNlLmdldEFsbFdvcmtzcGFjZXNJbmZvKCkgbWV0aG9kCgpHZXQgdGhlIGRldGFpbGVkIHByb3BlcnRpZXMgb2YgYWxsIHdvcmtzcGFjZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxXb3Jrc3BhY2VzSW5mbygpOiBQcm9taXNlPEFycmF5PElETVRfV29ya3NwYWNlSXRlbT4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lETVRcX1dvcmtzcGFjZUl0ZW1dKC4uL2ludGVyZmFjZXMvSURNVF9Xb3Jrc3BhY2VJdGVtLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkRldGFpbGVkIHByb3BlcnRpZXMgb2YgYWxsIHdvcmtzcGFjZXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5omA5pyJ5bel5L2c5Yy6CmNvbnN0IHdvcmtzcGFjZXMgPSBhd2FpdCBlZGEuZG10X1dvcmtzcGFjZS5nZXRBbGxXb3Jrc3BhY2VzSW5mbygpOwoKLy8gMi4g6L6T5Ye65bel5L2c5Yy65pWw6YeP5LiO5q+P5Liq5bel5L2c5Yy655qE5bGe5oCn77yIbmFtZS91dWlkL2l0ZW1UeXBl77yJCmNvbnNvbGUubG9nKCflt6XkvZzljLrmlbDph4/vvJonLCB3b3Jrc3BhY2VzLmxlbmd0aCk7CndvcmtzcGFjZXMuZm9yRWFjaCgod3MsIGkpID0+IHsKCWNvbnNvbGUubG9nKGDlt6XkvZzljLoke2kgKyAxfe+8mmAsIHdzLm5hbWUsICd1dWlkOicsIHdzLnV1aWQpOwp9KTsKYGBgCgojIyMgZ2V0Y3VycmVudHdvcmtzcGFjZWluZm8KCiMgRE1UXF9Xb3Jrc3BhY2UuZ2V0Q3VycmVudFdvcmtzcGFjZUluZm8oKSBtZXRob2QKCkdldCB0aGUgZGV0YWlsZWQgcHJvcGVydGllcyBvZiB0aGUgY3VycmVudCB3b3Jrc3BhY2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50V29ya3NwYWNlSW5mbygpOiBQcm9taXNlPElETVRfV29ya3NwYWNlSXRlbSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSURNVFxfV29ya3NwYWNlSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1dvcmtzcGFjZUl0ZW0ubWQpIFx8IHVuZGVmaW5lZCZndDsKCkRldGFpbGVkIHByb3BlcnRpZXMgb2YgdGhlIHdvcmtzcGFjZS4gSWYgaXQgaXMgYHVuZGVmaW5lZGA8IS0tIC0tPiwgdGhlIHJldHJpZXZhbCBmYWlsZWQKCiMjIFJlbWFya3MKCkl0IHdpbGwgZ2V0IHRoZSBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIHRoZSBjdXJyZW50IHdvcmtzcGFjZQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5blvZPliY3lt6XkvZzljLrlsZ7mgKcKY29uc3Qgd29ya3NwYWNlID0gYXdhaXQgZWRhLmRtdF9Xb3Jrc3BhY2UuZ2V0Q3VycmVudFdvcmtzcGFjZUluZm8oKTsKCi8vIDIuIOi+k+WHuuW9k+WJjeW3peS9nOWMuuWxnuaAp++8iHV1aWQg5Y+v55u05o6l55So5L2cIHRvZ2dsZVRvV29ya3NwYWNlIOeahOWIh+aNouWPguaVsO+8iQpjb25zb2xlLmxvZygn5b2T5YmN5bel5L2c5Yy65ZCN56ew77yaJywgd29ya3NwYWNlPy5uYW1lKTsKY29uc29sZS5sb2coJ+W9k+WJjeW3peS9nOWMuiB1dWlk77yaJywgd29ya3NwYWNlPy51dWlkKTsKYGBgCgojIyMgZ2V0d29ya3NwYWNldHJlZQoKIyBETVRcX1dvcmtzcGFjZS5nZXRXb3Jrc3BhY2VUcmVlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5blt6XkvZzljLrnmoTlrozmlbTlt6XnqIvmoJEKCiBjbGkgLSDkuIDmrKHosIPnlKjmi7/liLDlt6XkvZzljLog4oaSIOWboumYnyDihpIg5paH5Lu25aS5IOKGkiDlt6XnqIvnmoTlrozmlbTlsYLnuqfvvIzml6DpnIDpgJDlsYLmi7zoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRXb3Jrc3BhY2VUcmVlKHdvcmtzcGFjZVV1aWQ/OiBzdHJpbmcpOiBQcm9taXNlPElETVRfV29ya3NwYWNlVHJlZUl0ZW0gfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp3b3Jrc3BhY2VVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bel5L2c5Yy6IFVVSUTvvIzlpoLoi6XkuI3mjIflrprvvIzliJnpu5jorqTkuLrlvZPliY3lt6XkvZzljLoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSURNVFxfV29ya3NwYWNlVHJlZUl0ZW1dKC4uL2ludGVyZmFjZXMvSURNVF9Xb3Jrc3BhY2VUcmVlSXRlbS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoK5bel5L2c5Yy65qCR55qE5qC56IqC54K577yM6I635Y+W5aSx6LSl5pe26L+U5ZueIGB1bmRlZmluZWRgCgojIyBSZW1hcmtzCgrov5Tlm57mjIflrprlt6XkvZzljLrkuIvnmoTlrozmlbTlsYLnuqfnu5PmnoTvvJrlt6XkvZzljLrljIXlkKvlm6LpmJ/vvIzlm6LpmJ/kuI7mlofku7blpLnlnYfljIXlkKvnm7TmjqXlvZLlsZ7nmoTlt6XnqIvvvIzmlofku7blpLnmjInlsYLnuqfltYzlpZcKClwqXCrlt6XnqIvmnIDlkI7kv67mlLnml7bpl7RcKlwq77ya5bel56iL6IqC54K555qEIGBsYXN0TW9kaWZpZWRBdGAg5a2X5q615Zyo5LiN5ZCM6L+Q6KGM546v5aKD5LiL6K+t5LmJ5pyJ5Yy65Yir77yM6K+m6KeBIFtsYXN0TW9kaWZpZWRBdF0oLi4vaW50ZXJmYWNlcy9JRE1UX1Byb2plY3RJdGVtLm1kKQoKXCpcKuW3peeoi+agkeW8guatpeabtOaWsFwqXCrvvJrliJvlu7rjgIHkv67mlLnjgIHliKDpmaTjgIHlpI3liLbmiJbnp7vliqjmlofmoaPlkI7or7vlj5blvpfliLDml6fmlbDmja7ml7bvvIzlhYjosIPnlKggW3dhaXRGb3JSZWFkeV0oLi9ETVRfUHJvamVjdC5tZCkg562J5b6F5ZCO6YeN6K+VCgrmnKrmjIflrpogYHdvcmtzcGFjZVV1aWRgIOaXtuS7peW9k+WJjeW3peS9nOWMuuS4uuWHhgoKLSDlt6XnqIvoioLngrnnsbvlnovnlLEgW0lETVRcX1Byb2plY3RJdGVtXSguLi9pbnRlcmZhY2VzL0lETVRfUHJvamVjdEl0ZW0ubWQpIOaUtueqhOS4uiBbSURNVFxfV29ya3NwYWNlVHJlZVByb2plY3RJdGVtXSguLi90eXBlcy9JRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbS5tZCk8IS0tIC0tPu+8miDkuI3lho3ljIXlkKsgYGRhdGFgIC8gYGRlc2NyaXB0aW9uYCAvIGBjb2xsYWJvcmF0aW9uTW9kZWA8IS0tIC0tPu+8jOivu+WPliBgdGVhbS5wcm9qZWN0c1tpXS5kYXRhYCDnrYnlrZfmrrXnmoTku6PnoIHljYfnuqflkI7lsIbnvJbor5HlpLHotKXvvIwg6ZyA5pS555SoIFtnZXRDdXJyZW50UHJvamVjdEluZm9dKC4vRE1UX1Byb2plY3QubWQpIOaMieW3peeoi+iOt+WPluaWh+aho+aVsOaNriAtIOacrOaOpeWPo+WcqOatpOeJiOacrOS5i+WJjeS4uuiuvuiuoemYtuauteWNoOS9jeWunueOsO+8iOWni+e7iOi/lOWbniBgdW5kZWZpbmVkYDwhLS0gLS0+77yJ77yM5LiN5a2Y5Zyo5L6d6LWW5pen5b2i54q255qE5bey5Y+R5biD6LCD55So6Lev5b6EIEFERCBzaW5jZSBFREEgdjQuMS4xMTcKCiMjIyB0b2dnbGV0b3dvcmtzcGFjZQoKIyBETVRcX1dvcmtzcGFjZS50b2dnbGVUb1dvcmtzcGFjZSgpIG1ldGhvZAoKU3dpdGNoIHRvIHdvcmtzcGFjZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHRvZ2dsZVRvV29ya3NwYWNlKHdvcmtzcGFjZVV1aWQ/OiBzdHJpbmcpOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp3b3Jrc3BhY2VVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV29ya3NwYWNlIFVVSUQuIElmIG5vdCBzcGVjaWZpZWQsIGl0IHdpbGwgc3dpdGNoIHRvIHRoZSBwZXJzb25hbCB3b3Jrc3BhY2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciB0aGUgc3dpdGNoIG9wZXJhdGlvbiB3YXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDorrDlvZXliIfmjaLliY3nmoTlt6XkvZzljLrvvIjmvJTnpLrnu5PmnZ/lkI7liIflm57vvIzmgaLlpI3njrDlnLrvvIkKY29uc3QgYmVmb3JlID0gYXdhaXQgZWRhLmRtdF9Xb3Jrc3BhY2UuZ2V0Q3VycmVudFdvcmtzcGFjZUluZm8oKTsKCi8vIDIuIOiOt+WPluaJgOacieW3peS9nOWMuu+8jOmAieS4gOS4qumdnuW9k+WJjeeahOS9nOS4uuWIh+aNouebruagh++8m+WPquacieW9k+WJjeS4gOS4quaXtuWIh+aNouiHqui6qwpjb25zdCB3b3Jrc3BhY2VzID0gYXdhaXQgZWRhLmRtdF9Xb3Jrc3BhY2UuZ2V0QWxsV29ya3NwYWNlc0luZm8oKTsKY29uc3QgdGFyZ2V0ID0gd29ya3NwYWNlcy5maW5kKHdzID0+IHdzLnV1aWQgIT09IGJlZm9yZS51dWlkKSB8fCBiZWZvcmU7CgovLyAzLiDliIfmjaLliLDnm67moIflt6XkvZzljLoKY29uc3QgdG9nZ2xlZCA9IGF3YWl0IGVkYS5kbXRfV29ya3NwYWNlLnRvZ2dsZVRvV29ya3NwYWNlKHRhcmdldC51dWlkKTsKY29uc29sZS5sb2coJ+WIh+aNouaYr+WQpuaIkOWKn++8micsIHRvZ2dsZWQpOwoKLy8gNC4g5Zue6K+75b2T5YmN5bel5L2c5Yy677yM56Gu6K6k5bey5YiH5o2i5Yiw55uu5qCHCmNvbnN0IG5vdyA9IGF3YWl0IGVkYS5kbXRfV29ya3NwYWNlLmdldEN1cnJlbnRXb3Jrc3BhY2VJbmZvKCk7CmNvbnNvbGUubG9nKCfliIfmjaLlkI7lt6XkvZzljLrvvJonLCBub3cubmFtZSwgJ3V1aWQ6Jywgbm93LnV1aWQpOwoKLy8gNS4g5YiH5Zue5Y6f5bel5L2c5Yy677yM5oGi5aSN546w5Zy6CmNvbnN0IHJlc3RvcmVkID0gYXdhaXQgZWRhLmRtdF9Xb3Jrc3BhY2UudG9nZ2xlVG9Xb3Jrc3BhY2UoYmVmb3JlLnV1aWQpOwpjb25zb2xlLmxvZygn5YiH5Zue5piv5ZCm5oiQ5Yqf77yaJywgcmVzdG9yZWQpOwpgYGAK
+# DMT\_Workspace class
+
+Document tree / Workspace class
+
+## Signature
+
+```typescript
+class DMT_Workspace
+```
+
+## Remarks
+
+本类接口仅在 \*\*在线模式\*\* 下可用，客户端半离线 / 全离线环境下调用将失败
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getAllWorkspacesInfo()](./DMT_Workspace.md)
+
+</td><td>
+
+</td><td>
+
+Get the detailed properties of all workspaces
+
+</td></tr>
+<tr><td>
+
+[getCurrentWorkspaceInfo()](./DMT_Workspace.md)
+
+</td><td>
+
+</td><td>
+
+Get the detailed properties of the current workspace
+
+</td></tr>
+<tr><td>
+
+[getWorkspaceTree(workspaceUuid)](./DMT_Workspace.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取工作区的完整工程树
+
+ cli - 一次调用拿到工作区 → 团队 → 文件夹 → 工程的完整层级，无需逐层拼装
+
+</td></tr>
+<tr><td>
+
+[toggleToWorkspace(workspaceUuid)](./DMT_Workspace.md)
+
+</td><td>
+
+</td><td>
+
+Switch to workspace
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getallworkspacesinfo
+
+# DMT\_Workspace.getAllWorkspacesInfo() method
+
+Get the detailed properties of all workspaces
+
+## Signature
+
+```typescript
+function getAllWorkspacesInfo(): Promise<Array<IDMT_WorkspaceItem>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IDMT\_WorkspaceItem](../interfaces/IDMT_WorkspaceItem.md)<!-- -->&gt;&gt;
+
+Detailed properties of all workspaces
+
+## Example
+
+```javascript
+// 1. 获取所有工作区
+const workspaces = await eda.dmt_Workspace.getAllWorkspacesInfo();
+
+// 2. 输出工作区数量与每个工作区的属性（name/uuid/itemType）
+console.log('工作区数量：', workspaces.length);
+workspaces.forEach((ws, i) => {
+	console.log(`工作区${i + 1}：`, ws.name, 'uuid:', ws.uuid);
+});
+```
+
+### getcurrentworkspaceinfo
+
+# DMT\_Workspace.getCurrentWorkspaceInfo() method
+
+Get the detailed properties of the current workspace
+
+## Signature
+
+```typescript
+function getCurrentWorkspaceInfo(): Promise<IDMT_WorkspaceItem | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IDMT\_WorkspaceItem](../interfaces/IDMT_WorkspaceItem.md) \| undefined&gt;
+
+Detailed properties of the workspace. If it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+It will get the detailed properties of the current workspace
+
+## Example
+
+```javascript
+// 1. 获取当前工作区属性
+const workspace = await eda.dmt_Workspace.getCurrentWorkspaceInfo();
+
+// 2. 输出当前工作区属性（uuid 可直接用作 toggleToWorkspace 的切换参数）
+console.log('当前工作区名称：', workspace?.name);
+console.log('当前工作区 uuid：', workspace?.uuid);
+```
+
+### getworkspacetree
+
+# DMT\_Workspace.getWorkspaceTree() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取工作区的完整工程树
+
+ cli - 一次调用拿到工作区 → 团队 → 文件夹 → 工程的完整层级，无需逐层拼装
+
+## Signature
+
+```typescript
+function getWorkspaceTree(workspaceUuid?: string): Promise<IDMT_WorkspaceTreeItem | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+workspaceUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 工作区 UUID，如若不指定，则默认为当前工作区
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IDMT\_WorkspaceTreeItem](../interfaces/IDMT_WorkspaceTreeItem.md) \| undefined&gt;
+
+工作区树的根节点，获取失败时返回 `undefined`
+
+## Remarks
+
+返回指定工作区下的完整层级结构：工作区包含团队，团队与文件夹均包含直接归属的工程，文件夹按层级嵌套
+
+\*\*工程最后修改时间\*\*：工程节点的 `lastModifiedAt` 字段在不同运行环境下语义有区别，详见 [lastModifiedAt](../interfaces/IDMT_ProjectItem.md)
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+未指定 `workspaceUuid` 时以当前工作区为准
+
+- 工程节点类型由 [IDMT\_ProjectItem](../interfaces/IDMT_ProjectItem.md) 收窄为 [IDMT\_WorkspaceTreeProjectItem](../types/IDMT_WorkspaceTreeProjectItem.md)<!-- -->： 不再包含 `data` / `description` / `collaborationMode`<!-- -->，读取 `team.projects[i].data` 等字段的代码升级后将编译失败， 需改用 [getCurrentProjectInfo](./DMT_Project.md) 按工程获取文档数据 - 本接口在此版本之前为设计阶段占位实现（始终返回 `undefined`<!-- -->），不存在依赖旧形状的已发布调用路径 ADD since EDA v4.1.117
+
+### toggletoworkspace
+
+# DMT\_Workspace.toggleToWorkspace() method
+
+Switch to workspace
+
+## Signature
+
+```typescript
+function toggleToWorkspace(workspaceUuid?: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+workspaceUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Workspace UUID. If not specified, it will switch to the personal workspace
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the switch operation was successful
+
+## Example
+
+```javascript
+// 1. 记录切换前的工作区（演示结束后切回，恢复现场）
+const before = await eda.dmt_Workspace.getCurrentWorkspaceInfo();
+
+// 2. 获取所有工作区，选一个非当前的作为切换目标；只有当前一个时切换自身
+const workspaces = await eda.dmt_Workspace.getAllWorkspacesInfo();
+const target = workspaces.find(ws => ws.uuid !== before.uuid) || before;
+
+// 3. 切换到目标工作区
+const toggled = await eda.dmt_Workspace.toggleToWorkspace(target.uuid);
+console.log('切换是否成功：', toggled);
+
+// 4. 回读当前工作区，确认已切换到目标
+const now = await eda.dmt_Workspace.getCurrentWorkspaceInfo();
+console.log('切换后工作区：', now.name, 'uuid:', now.uuid);
+
+// 5. 切回原工作区，恢复现场
+const restored = await eda.dmt_Workspace.toggleToWorkspace(before.uuid);
+console.log('切回是否成功：', restored);
+```

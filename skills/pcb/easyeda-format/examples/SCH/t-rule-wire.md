@@ -1,1 +1,15 @@
-IyBUUnVsZVdpcmUg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlJVTEUiLCJpZCI6IltcIlJVTEVcIixcIlNBRkVcIixcIkdlbmVyYWxcIl0iLCJ0aWNrZXQiOjF9fHx7InJ1bGVTdGF0ZSI6Ik5PUk1BTCIsInJ1bGVDb250ZXh0Ijp7InVuaXQiOiJtaWwiLCJpc0ZvckFsbCI6IkFMTCIsInNhZmVTcGFjaW5nIjpbXX19CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0NIIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NDSC9ydWxlLm1kKQoK
+# TRuleWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"RULE","id":"[\"RULE\",\"SAFE\",\"General\"]","ticket":1}||{"ruleState":"NORMAL","ruleContext":{"unit":"mil","isForAll":"ALL","safeSpacing":[]}}
+```
+
+## 返回文档
+
+- [返回 SCH 汇总](../../documents/SCH.md)
+- [查看图元定义](../../primitives/SCH/rule.md)
+

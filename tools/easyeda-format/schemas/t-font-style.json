@@ -1,1 +1,100 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJjb2xvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWtl+S9k+minOiJsu+8mmBcIiNSUkdHQkJcImAg5Y2B5YWt6L+b5Yi26Imy5YC877ybbnVsbCDooajnpLrph4fnlKjkuLvpopjpu5jorqToibIiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJmaWxsQ29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlrZfkvZPog4zmma/oibLvvJpgXCIjUlJHR0JCXCJgIOWNgeWFrei/m+WItuiJsuWAvO+8m251bGwg6KGo56S65peg6IOM5pmvIC8g6YeH55So5Li76aKY6buY6K6kXG5cbuKaoO+4jyAqKuivreS5iemaj+Wuv+S4u+iAjOWPmCoq77ya5Y+q5pyJICoqVEFCTEUg5Y2V5YWD5qC8KirkuIrnmoTlroPmiY3mmK/nnJ/mraPnmoTog4zmma/oibLvvJtcbuWcqCBURVhUIC8gQVRUUiDkuIrlroPkuI4gYGNvbG9yYCDlkIzmupDvvIjlkIzkuIDkuKrpopzoibLlrZfmrrXvvInvvIzkuJQqKuino+eggeerr+agueacrOS4jeivu+WugyoqXG7vvIjlj6ror7sgYGNvbG9yYO+8ie+8jOS4jeimgeaKiuWug+W9k+eLrOeri+Wtl+auteS+nei1luOAgiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImZvbnRGYW1pbHkiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlrZfkvZPlkI3np7AiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJmb250U2l6ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWtl+S9k+Wkp+Wwj++8jOS4juWdkOagh+etieWNleS9jeebuOWQjCIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgInN0cmlrZW91dCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuWKoOWIoOmZpOe6vyIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJib29sZWFuIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJ1bmRlcmxpbmUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbliqDkuIvliJLnur8iLAogICAgICAidHlwZSI6IFsKICAgICAgICAiYm9vbGVhbiIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAiaXRhbGljIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5piv5ZCm5pac5L2TIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgImJvb2xlYW4iLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImZvbnRXZWlnaHQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbliqDnspciLAogICAgICAidHlwZSI6IFsKICAgICAgICAiYm9vbGVhbiIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAiYWxpZ24iOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlr7npvZDmqKHlvI8iLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAiTEVGVF9CT1RUT00iLAogICAgICAgICJDRU5URVJfQk9UVE9NIiwKICAgICAgICAiUklHSFRfQk9UVE9NIiwKICAgICAgICAiTEVGVF9NSURETEUiLAogICAgICAgICJDRU5URVJfTUlERExFIiwKICAgICAgICAiUklHSFRfTUlERExFIiwKICAgICAgICAiTEVGVF9UT1AiLAogICAgICAgICJDRU5URVJfVE9QIiwKICAgICAgICAiUklHSFRfVE9QIgogICAgICBdLAogICAgICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICAgICAiTEVGVF9CT1RUT00iOiAi5bem5bqVIiwKICAgICAgICAiQ0VOVEVSX0JPVFRPTSI6ICLkuK3lupUiLAogICAgICAgICJSSUdIVF9CT1RUT00iOiAi5Y+z5bqVIiwKICAgICAgICAiTEVGVF9NSURETEUiOiAi5bem5LitIiwKICAgICAgICAiQ0VOVEVSX01JRERMRSI6ICLkuK3kuK0iLAogICAgICAgICJSSUdIVF9NSURETEUiOiAi5Y+z5LitIiwKICAgICAgICAiTEVGVF9UT1AiOiAi5bem6aG2IiwKICAgICAgICAiQ0VOVEVSX1RPUCI6ICLkuK3pobYiLAogICAgICAgICJSSUdIVF9UT1AiOiAi5Y+z6aG2IgogICAgICB9CiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAiY29sb3IiLAogICAgImZpbGxDb2xvciIsCiAgICAiZm9udEZhbWlseSIsCiAgICAiZm9udFNpemUiLAogICAgInN0cmlrZW91dCIsCiAgICAidW5kZXJsaW5lIiwKICAgICJpdGFsaWMiLAogICAgImZvbnRXZWlnaHQiLAogICAgImFsaWduIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIuWtl+S9k+agt+W8jyIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "color": {
+      "description": "字体颜色：`\"#RRGGBB\"` 十六进制色值；null 表示采用主题默认色",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fillColor": {
+      "description": "字体背景色：`\"#RRGGBB\"` 十六进制色值；null 表示无背景 / 采用主题默认\n\n⚠️ **语义随宿主而变**：只有 **TABLE 单元格**上的它才是真正的背景色；\n在 TEXT / ATTR 上它与 `color` 同源（同一个颜色字段），且**解码端根本不读它**\n（只读 `color`），不要把它当独立字段依赖。",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontFamily": {
+      "description": "字体名称",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontSize": {
+      "description": "字体大小，与坐标等单位相同",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "strikeout": {
+      "description": "是否加删除线",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "underline": {
+      "description": "是否加下划线",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "italic": {
+      "description": "是否斜体",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "fontWeight": {
+      "description": "是否加粗",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "align": {
+      "description": "对齐模式",
+      "type": "string",
+      "enum": [
+        "LEFT_BOTTOM",
+        "CENTER_BOTTOM",
+        "RIGHT_BOTTOM",
+        "LEFT_MIDDLE",
+        "CENTER_MIDDLE",
+        "RIGHT_MIDDLE",
+        "LEFT_TOP",
+        "CENTER_TOP",
+        "RIGHT_TOP"
+      ],
+      "enumDescriptions": {
+        "LEFT_BOTTOM": "左底",
+        "CENTER_BOTTOM": "中底",
+        "RIGHT_BOTTOM": "右底",
+        "LEFT_MIDDLE": "左中",
+        "CENTER_MIDDLE": "中中",
+        "RIGHT_MIDDLE": "右中",
+        "LEFT_TOP": "左顶",
+        "CENTER_TOP": "中顶",
+        "RIGHT_TOP": "右顶"
+      }
+    }
+  },
+  "required": [
+    "color",
+    "fillColor",
+    "fontFamily",
+    "fontSize",
+    "strikeout",
+    "underline",
+    "italic",
+    "fontWeight",
+    "align"
+  ],
+  "description": "字体样式"
+}

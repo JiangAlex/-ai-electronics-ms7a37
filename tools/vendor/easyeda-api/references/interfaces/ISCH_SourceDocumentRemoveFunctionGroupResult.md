@@ -1,1 +1,115 @@
-IyBJU0NIXF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBSZXN1bHQgaW50ZXJmYWNlCgrlip/og73liIbnu4TliKDpmaTnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dyb3VwSWRdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWKn+iDveWIhue7hOe8luWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZWRDb3VudF0oLi9JU0NIX1NvdXJjZURvY3VtZW50UmVtb3ZlRnVuY3Rpb25Hcm91cFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Yig6Zmk55qE5oiQ5ZGY5pWw6YePCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtb3ZlZFdpcmVzXSguL0lTQ0hfU291cmNlRG9jdW1lbnRSZW1vdmVGdW5jdGlvbkdyb3VwUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov57luKbliKDpmaTnmoTotbDnur/mlbDph48KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ3JvdXBpZAoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBSZXN1bHQuZ3JvdXBJZCBwcm9wZXJ0eQoK5Yqf6IO95YiG57uE57yW5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ3JvdXBJZDogc3RyaW5nOwpgYGAKCiMjIyByZW1vdmVkY291bnQKCiMgSVNDSFxfU291cmNlRG9jdW1lbnRSZW1vdmVGdW5jdGlvbkdyb3VwUmVzdWx0LnJlbW92ZWRDb3VudCBwcm9wZXJ0eQoK5Yig6Zmk55qE5oiQ5ZGY5pWw6YePCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVtb3ZlZENvdW50OiBudW1iZXI7CmBgYAoKIyMjIHJlbW92ZWR3aXJlcwoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFJlbW92ZUZ1bmN0aW9uR3JvdXBSZXN1bHQucmVtb3ZlZFdpcmVzIHByb3BlcnR5Cgrov57luKbliKDpmaTnmoTotbDnur/mlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZW1vdmVkV2lyZXM6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourceDocumentRemoveFunctionGroupResult interface
+
+功能分组删除结果
+
+## Signature
+
+```typescript
+interface ISCH_SourceDocumentRemoveFunctionGroupResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[groupId](./ISCH_SourceDocumentRemoveFunctionGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+功能分组编号
+
+</td></tr>
+<tr><td>
+
+[removedCount](./ISCH_SourceDocumentRemoveFunctionGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+删除的成员数量
+
+</td></tr>
+<tr><td>
+
+[removedWires](./ISCH_SourceDocumentRemoveFunctionGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连带删除的走线数量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### groupid
+
+# ISCH\_SourceDocumentRemoveFunctionGroupResult.groupId property
+
+功能分组编号
+
+## Signature
+
+```typescript
+groupId: string;
+```
+
+### removedcount
+
+# ISCH\_SourceDocumentRemoveFunctionGroupResult.removedCount property
+
+删除的成员数量
+
+## Signature
+
+```typescript
+removedCount: number;
+```
+
+### removedwires
+
+# ISCH\_SourceDocumentRemoveFunctionGroupResult.removedWires property
+
+连带删除的走线数量
+
+## Signature
+
+```typescript
+removedWires: number;
+```

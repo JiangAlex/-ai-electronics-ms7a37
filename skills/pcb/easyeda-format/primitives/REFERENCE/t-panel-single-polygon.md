@@ -1,1 +1,54 @@
-IyBUUGFuZWxTaW5nbGVQb2x5Z29uCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK6Z2i5p2/5Y2V5aSa6L655b2iCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/lm77lhYPjgIHkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKuKAlOKAlOWug+aYryBgVFBhbmVsUG9seS5wbG95c2Ag5LiOCmBUUGFuZWxTdHJpbmcucGF0aGAg6L+Z5Lik5Liq5a2X5q61KirlhoXpg6jlhYPntKAqKueahOexu+Wei+OAggoKKirlrprkuYkqKu+8muS4gOadoSoq6aaW5bC+6YeN5ZCI44CB5LiN6Ze05pat55qE57q/KirmiYDmj4/ov7DnmoTljLrln5/jgILpppblsL7kuI3ph43lkIjkvJrooqsqKuiHquWKqOmXreWQiCoq44CCCgrjgJDorr7orqHliqjmnLrjgJHkuI4gUENCIOS+p+WQjOS4gOWll+aAnei3r++8muS7v+mAoCBTVkcg55qEIGBwYXRoYO+8jOS9huWOu+aOieebuOWvueWdkOagh+etieeUqOS4jeWIsOeahOiDveWKm++8jArmjaLkuIDnp40qKuabtOWuueaYk+ino+aekCoq55qE6KGo6L6+44CCCgrjgJDnur/moLzlvI/jgJEqKummluWFg+e0oOaYr+W9ouaAgeagh+iusCoq77yM5Yaz5a6a6L+Z5LiA5p2h5oCO5LmI6Kej6YeK77yb6Kej5p6Q56uv5Lmf5Y+q5ZyoCuOAjOWkluWxgumVv+W6puS4uiAx44CN5pe25oyJ6aaW5YWD57Sg5YiG5rS+77yaCi0gYCdNJ2Ag4oCU4oCUIOaYvuW8j+S5puWGmei1t+eCueeahOaMh+S7pOW9ouaAge+8mgogIGBbIk0iLCB4MSwgLXkxLCAiQSJ8IkNBIiwgcngsIHJ5LCBhbmdsZSwgbGFyZ2UsIHN3ZWVwLCB4MiwgLXkyXWAKICDvvIjnrKwgNCDkuKogdG9rZW4g5Li6IGAnQSdgIOihqOekuioq5Lik54K55bynKirjgIFgJ0NBJ2Ag6KGo56S6KirkuK3lv4PlvKcqKu+8iQotIGAnUidgIOKAlOKAlCDnn6nlvaLvvJpgWyJSIiwgeCwgeSwgd2lkdGgsIGhlaWdodCwgcngsIHJ5LCByb3QsIGlzQ0NXXWDvvIzlhbEgKio5IOS4quWFg+e0oCoq44CCCiAg4pqg77iPICoqMy4wIOmHjOWPquaciSBgcnhgIC8gYHJ5YCDmnInmlYgqKu+8muWGmeerryoq5oGS5YaZKiogYFsnUicsIDAsIDAsIDEsIDEsIHJ4LCByeSwgMCwgMF1g77yMCiAg6K+756uv5Lmf5Y+q5Y+WIHJ4L3J5IOKAlOKAlCDlhbbkvZnmp73vvIh4L3kvd2lkdGgvaGVpZ2h0L3JvdC9pc0NDV++8ieaYryAyLjAg55qE5L2N572u5YyW6YGX55WZ77yMCiAgKirlm77lhYPnmoTkvY3nva7jgIHlsLrlr7jjgIHml4vovazlhajlnKggYG1hdHJpeGAg6YeMKirvvIzkuI3opoHnhafnnYDov5nkupvmp73ljrvov5jljp/lh6DkvZXjgIIKLSBgJ0VMTElQU0UnYCDigJTigJQg5qSt5ZyG77yaYFsiRUxMSVBTRSIsIGN4LCBjeSwgcngsIHJ5LCByb3QsIGlzQ0NXXWDjgIIKICDlkIwgYCdSJ2DvvJozLjAg5YaZ56uvKirmgZLlhpkqKiBgWydFTExJUFNFJywgMCwgMCwgMSwgMSwgMCwgMF1g77yM6K+756uv5LiN6K+7IHBvbHkg55qE5Lu75L2V5qe977yMCiAg5Yeg5L2V5ZCM5qC355SxIGBtYXRyaXhgIOaJv+i9veOAguS4pOenjeW9ouaAgemDveS4juWFtuWug+aooeW8jyoq5LqS5palKirjgIIKLSAqKuaXoumdniBgJ1InYCDkuZ/pnZ4gYCdFTExJUFNFJ2AgLyBgJ00nYCoqIOKAlOKAlCDmraTml7YqKummluWFg+e0oOaJjeaYr+WdkOaghyoq77yMCiAg5Y2zKirotbflp4vnmoQgIk0iIOW3suiiq+ecgeeVpSoq77ya5YmN5Lik5Liq5pWw5a2X5Li66LW354K55Z2Q5qCH77yM5YW25ZCO5piv44CM5oyH5Luk5ZCNICsg6K+l5oyH5Luk5Y+C5pWw44CNCiAg55qE6YeN5aSN5bqP5YiX77yM5Y+C5pWw5Liq5pWw55Sx5oyH5Luk5Yaz5a6a44CC5L6L77yaCiAgYFsyMzcuNDAyLCAxODY0Ljk2MSwgIkEiLCAyMjcuNDYsIDIyNy40NiwgMCwgMSwgMSwgNTI5LjkyMSwgMTUyNy45NTNdYAogIOetieS7t+S6jiBgTSAyMzcuNDAyIDE4NjQuOTYxIEEgMjI3LjQ2IDIyNy40NiAwIDEgMSA1MjkuOTIxIDE1MjcuOTUzYOOAggoKKirlhpnnq6/lj6rkuqflh7rnu53lr7nlnZDmoIfmjIfku6QqKu+8iGBNYCAvIGBMYCAvIGBBYCAvIGBDQWAgLyBgQ2AgLyBgUWAgLyBgWmDvvInvvJsK4pqg77iPIOi/meaYryoq5YaZ55uY57qm5a6aKirvvIzkuI3mmK/op6PmnpDnq6/nmoTpmZDliLbigJTigJTpgJrnlKjot6/lvoTop6PmnpDlmajmnKzouqvkuZ/orqTnm7jlr7nmjIfku6TjgIIK5YW25LitIGAnQSdgIOeahCA3IOS4quWPguaVsOaMiSBTVkcg6aG65bqP5Li6IGByeCByeSByb3QgbGFyZ2Ugc3dlZXAgZW5kWCBlbmRZYArvvIjku6PnoIHph4znrKwgNSDlj4Llj6sgYHN3ZWVwYO+8jOWNsyBTVkcg55qEIHN3ZWVwLWZsYWfvvInvvJsKYCdDQSdg77yI5Lit5b+D5byn77yJKirlj6rlnKjov5nkuIDlvaLmgIHnmoTnrKwgNCDkuKogdG9rZW4g5L2N572u6KKr6K+G5YirKirjgIIKCuWdkOagh+S4jumVv+W6puWNleS9jeWQjOmdouadv+Wfn++8mioqMC4wMSBpbmNoKirvvIjop4EgYFRQYW5lbEJhc2Vg77yJ44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1wYW5lbC1zaW5nbGUtcG9seWdvbi5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtcGFuZWwtc2luZ2xlLXBvbHlnb24ubWQpCgo=
+# TPanelSinglePolygon
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+面板单多边形
+
+⚠️ **本类型不是图元、不占任何一行数据**——它是 `TPanelPoly.ploys` 与
+`TPanelString.path` 这两个字段**内部元素**的类型。
+
+**定义**：一条**首尾重合、不间断的线**所描述的区域。首尾不重合会被**自动闭合**。
+
+【设计动机】与 PCB 侧同一套思路：仿造 SVG 的 `path`，但去掉相对坐标等用不到的能力，
+换一种**更容易解析**的表达。
+
+【线格式】**首元素是形态标记**，决定这一条怎么解释；解析端也只在
+「外层长度为 1」时按首元素分派：
+- `'M'` —— 显式书写起点的指令形态：
+  `["M", x1, -y1, "A"|"CA", rx, ry, angle, large, sweep, x2, -y2]`
+  （第 4 个 token 为 `'A'` 表示**两点弧**、`'CA'` 表示**中心弧**）
+- `'R'` —— 矩形：`["R", x, y, width, height, rx, ry, rot, isCCW]`，共 **9 个元素**。
+  ⚠️ **3.0 里只有 `rx` / `ry` 有效**：写端**恒写** `['R', 0, 0, 1, 1, rx, ry, 0, 0]`，
+  读端也只取 rx/ry —— 其余槽（x/y/width/height/rot/isCCW）是 2.0 的位置化遗留，
+  **图元的位置、尺寸、旋转全在 `matrix` 里**，不要照着这些槽去还原几何。
+- `'ELLIPSE'` —— 椭圆：`["ELLIPSE", cx, cy, rx, ry, rot, isCCW]`。
+  同 `'R'`：3.0 写端**恒写** `['ELLIPSE', 0, 0, 1, 1, 0, 0]`，读端不读 poly 的任何槽，
+  几何同样由 `matrix` 承载。两种形态都与其它模式**互斥**。
+- **既非 `'R'` 也非 `'ELLIPSE'` / `'M'`** —— 此时**首元素才是坐标**，
+  即**起始的 "M" 已被省略**：前两个数字为起点坐标，其后是「指令名 + 该指令参数」
+  的重复序列，参数个数由指令决定。例：
+  `[237.402, 1864.961, "A", 227.46, 227.46, 0, 1, 1, 529.921, 1527.953]`
+  等价于 `M 237.402 1864.961 A 227.46 227.46 0 1 1 529.921 1527.953`。
+
+**写端只产出绝对坐标指令**（`M` / `L` / `A` / `CA` / `C` / `Q` / `Z`）；
+⚠️ 这是**写盘约定**，不是解析端的限制——通用路径解析器本身也认相对指令。
+其中 `'A'` 的 7 个参数按 SVG 顺序为 `rx ry rot large sweep endX endY`
+（代码里第 5 参叫 `sweep`，即 SVG 的 sweep-flag）；
+`'CA'`（中心弧）**只在这一形态的第 4 个 token 位置被识别**。
+
+坐标与长度单位同面板域：**0.01 inch**（见 `TPanelBase`）。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panel-single-polygon.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-panel-single-polygon.md)
+

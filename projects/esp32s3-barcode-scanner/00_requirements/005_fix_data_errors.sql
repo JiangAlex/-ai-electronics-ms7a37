@@ -1,1 +1,38 @@
-LS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQotLSAwMDVfZml4X2RhdGFfZXJyb3JzLnNxbAotLSBUd28gY29ycmVjdGlvbnMgZm91bmQgYnkgUE0gcmV2aWV3IG9mIHRoZSBzZWVkZWQgQk9NOgotLQotLSAgMS4gRVRBNjA5OEQzSyB3YXMgcmVnaXN0ZXJlZCB1bmRlciBtYW51ZmFjdHVyZXIgJ0xDU0MnLgotLSAgICAgTENTQyBpcyB0aGUgRElTVFJJQlVUT1IsIG5vdCB0aGUgbWFudWZhY3R1cmVyLiBUaGUgcmVhbAotLSAgICAgbWFudWZhY3R1cmVyIGlzIEVUQSAoRXZlcmVzdCBTZW1pY29uZHVjdG9yIC8g5rex5Zyz5biC55+957evPykuKgotLSAgICAgLT4gbmV3IG1hbnVmYWN0dXJlciByb3csIGNvbXBvbmVudCByZXBvaW50ZWQuCi0tICAgICAoKiBuYW1lIHJlY29yZGVkIGFzICdFVEEgKEV2ZXJlc3QgU2VtaWNvbmR1Y3RvciknKQotLQotLSAgMi4gUjI4L1IyOSBzdGlsbCBjYXJyaWVkIHBhY2thZ2UgMDQwMiwgdmlvbGF0aW5nIEQtMDAyCi0tICAgICAoMDYwMyBmb3IgYWxsIHBhc3NpdmVzLCBpbmNsdWRpbmcgcG93ZXIgY2FwcykuCi0tICAgICAtPiBtb3ZlZCB0byAwNjAzLgotLQotLSBBbHNvOiAwMDJfc2VlZF9yZWZlcmVuY2Uuc3FsIHdhcyBtaXNzaW5nIGl0cyBtaWdyYXRpb24gc3RhbXAgaW4gdGhlCi0tIG9yaWdpbmFsIHJ1bjsgMDA0IGZpeGVkIGl0LiBLZXB0IGhlcmUgZm9yIGlkZW1wb3RlbmN5IHNhZmV0eS4KLS0gMjAyNi0xMi0xOSAvIFBNIChvcmdhcmNoLXBtKQotLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CgpQUkFHTUEgZm9yZWlnbl9rZXlzID0gT047CgotLSAtLS0tIDEuIGNvcnJlY3QgdGhlIEVUQTYwOTggbWFudWZhY3R1cmVyIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgT1IgSUdOT1JFIElOVE8gbWFudWZhY3R1cmVycyhuYW1lLCB1cmwpClZBTFVFUyAoJ0VUQSAoRXZlcmVzdCBTZW1pY29uZHVjdG9yKScsICdodHRwczovL3d3dy5ldmVyZXN0LXNlbWkuY29tJyk7CgpVUERBVEUgY29tcG9uZW50cwpTRVQgbWFudWZhY3R1cmVyX2lkID0gKFNFTEVDVCBpZCBGUk9NIG1hbnVmYWN0dXJlcnMgV0hFUkUgbmFtZT0nRVRBIChFdmVyZXN0IFNlbWljb25kdWN0b3IpJykKV0hFUkUgY29tcG9uZW50X2tleT0nRVRBLUVUQTYwOThEM0snOwoKLS0gLS0tLSAyLiAwNjAzIHBvbGljeSBvbiB0aGUgZmVlZGJhY2sgZGl2aWRlciAtLS0tLS0tLS0tLS0tLS0tLS0tLQpVUERBVEUgYm9tX2l0ZW1zIFNFVCBwYWNrYWdlPScwNjAzJywKICBub3Rlcz0nVFBTNjMwMjAgRkIg5YiG5aOT6KitIDMuM1YgKFNMVlM5MTZJIEVxLjMp77yb5YC85pyJ5L6d5pOa5L2G5paZ6Jmf5pyq5YiX77ybRzIg6KOc77yb5bCB6KOd5bey5L6dIEQtMDAyIOaUuSAwNjAzJwpXSEVSRSByZWZkZXM9J1IyOC9SMjknIEFORCB2YWx1ZT0nMU0vMTgwayc7CgotLSAtLS0tIDMuIHJlY29yZCB0aGUgZGlzdHJpYnV0b3Igb24gdGhlIG1hbnVmYWN0dXJlciByb3cgLS0tLS0tLS0tLQotLSBzdXBwbGllcl9wYXJ0cyBhbHJlYWR5IGNhcnJpZXMgTENTQyBhcyB0aGUgZGlzdHJpYnV0b3I7IG5vdGhpbmcgdG8gZG8uCgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gc2NoZW1hX21pZ3JhdGlvbnModmVyc2lvbikgVkFMVUVTICgnMDA1X2ZpeF9kYXRhX2Vycm9ycycpOwo=
+-- =============================================================
+-- 005_fix_data_errors.sql
+-- Two corrections found by PM review of the seeded BOM:
+--
+--  1. ETA6098D3K was registered under manufacturer 'LCSC'.
+--     LCSC is the DISTRIBUTOR, not the manufacturer. The real
+--     manufacturer is ETA (Everest Semiconductor / 深圳市矽緯?).*
+--     -> new manufacturer row, component repointed.
+--     (* name recorded as 'ETA (Everest Semiconductor)')
+--
+--  2. R28/R29 still carried package 0402, violating D-002
+--     (0603 for all passives, including power caps).
+--     -> moved to 0603.
+--
+-- Also: 002_seed_reference.sql was missing its migration stamp in the
+-- original run; 004 fixed it. Kept here for idempotency safety.
+-- 2026-12-19 / PM (orgarch-pm)
+-- =============================================================
+
+PRAGMA foreign_keys = ON;
+
+-- ---- 1. correct the ETA6098 manufacturer ------------------------
+INSERT OR IGNORE INTO manufacturers(name, url)
+VALUES ('ETA (Everest Semiconductor)', 'https://www.everest-semi.com');
+
+UPDATE components
+SET manufacturer_id = (SELECT id FROM manufacturers WHERE name='ETA (Everest Semiconductor)')
+WHERE component_key='ETA-ETA6098D3K';
+
+-- ---- 2. 0603 policy on the feedback divider --------------------
+UPDATE bom_items SET package='0603',
+  notes='TPS63020 FB 分壓設 3.3V (SLVS916I Eq.3)；值有依據但料號未列；G2 補；封裝已依 D-002 改 0603'
+WHERE refdes='R28/R29' AND value='1M/180k';
+
+-- ---- 3. record the distributor on the manufacturer row ----------
+-- supplier_parts already carries LCSC as the distributor; nothing to do.
+
+INSERT OR IGNORE INTO schema_migrations(version) VALUES ('005_fix_data_errors');

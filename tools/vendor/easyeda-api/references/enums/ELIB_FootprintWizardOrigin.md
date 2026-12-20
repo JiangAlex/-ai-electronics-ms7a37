@@ -1,1 +1,52 @@
-IyBFTElCXF9Gb290cHJpbnRXaXphcmRPcmlnaW4gZW51bQoK5bCB6KOF5ZCR5a+855qE5bCB6KOF5Y6f54K55L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFTElCX0Zvb3RwcmludFdpemFyZE9yaWdpbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKRklSU1RcX1BJTgoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK56ys5LiA5byV6ISaCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpQQURTXF9DRU5URVIKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCueEiuebmOS4reWkrgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# ELIB\_FootprintWizardOrigin enum
+
+封装向导的封装原点位置
+
+## Signature
+
+```typescript
+enum ELIB_FootprintWizardOrigin
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+FIRST\_PIN
+
+</td><td>
+
+`1`
+
+</td><td>
+
+第一引脚
+
+</td></tr>
+<tr><td>
+
+PADS\_CENTER
+
+</td><td>
+
+`0`
+
+</td><td>
+
+焊盘中央
+
+</td></tr>
+</tbody></table>

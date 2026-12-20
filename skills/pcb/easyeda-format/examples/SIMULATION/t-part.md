@@ -1,1 +1,15 @@
-IyBUUGFydCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUEFSVCIsInRpY2tldCI6MSwiaWQiOiIzYzQ5ZmYzMGUzOTU0MzVkIn18fHsidGl0bGUiOiJwYXJ0LjEifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vcGFydC5tZCkKCg==
+# TPart 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PART","ticket":1,"id":"3c49ff30e395435d"}||{"title":"part.1"}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/part.md)
+

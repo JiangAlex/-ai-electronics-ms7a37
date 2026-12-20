@@ -1,1 +1,15 @@
-IyBUV2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiV0lSRSIsInRpY2tldCI6MzMsImlkIjoiODg2YjU4N2U0Yjg3NGEzOSJ9fHx7Imdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOjF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0lNVUxBVElPTiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TSU1VTEFUSU9OLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0lNVUxBVElPTi93aXJlLm1kKQoK
+# TWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"WIRE","ticket":33,"id":"886b587e4b874a39"}||{"groupId":"","locked":false,"zIndex":1}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/wire.md)
+

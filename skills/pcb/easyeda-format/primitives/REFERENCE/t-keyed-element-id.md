@@ -1,1 +1,39 @@
-IyBUS2V5ZWRFbGVtZW50SWQKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlm77lhYMgaWTvvIgqKumUruW8jyoq77yJ4oCU4oCUIOebmOS4iuaYryBKU09OIOaVsOe7hOS4su+8jGlkIOmHjOW4puedgOWMuuWIhuiusOW9leeahOmUrgoK4pqg77iPICoq5pys57G75Z6L5LiN5piv5qC85byP5Zu+5YWDKirvvIjmnKznm67lvZXpg73mmK/ov5nnsbsgaWQg6K+05piO77yJ77yM5a6DKirkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKu+8jOS5nyoq5rKh5pyJ5a2X5q6155So5a6D5b2T57G75Z6LKiog4oCU4oCUCuWug+aPj+i/sOeahOaYr+mCo+S6m+WbvuWFgyoq6KGM5aSW5aOz6Ieq5bex55qEIGBpZGAqKuOAggoKIyMg5oCO5LmI55Sf5oiQCgrlhpnmiJAgKipgWyI857G75Z6L5ZCNPiIsIDzplK4gMT4sIDzplK4gMj7igKZdYCoqIOi/meagt+eahCBKU09OIOaVsOe7hOS4siDigJTigJQK5LiA5Lu95paH5qGj6YeM5ZCM5LiA57G75Z6L5Y+v6IO95pyJ5aSa5p2h6K6w5b2V77yM6Z2g6L+Z5Yeg5Liq6ZSu5Yy65YiG5byA44CCCgoqKuavj+S4gOauteaYr+S7gOS5iOOAgeeUseWTquWHoOS4quWtl+auteaLvOaIkO+8jOWGmeWcqOmCo+S4quexu+Wei+iHquW3seeahOOAjOOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CR44CN5LiA6IqC6YeMKirvvIzov5nph4zkuI3ph43lpI3jgIIK55uu5YmN5pyJ77yaYExBWUVSYCAvIGBMQVlFUl8zRGAgLyBgTEFZRVJfUEhZU2AgLyBgTEFZRVJfRklMTGAgLyBgU0lMS19PUFRTYCAvIGBORVRgIC8KYFBSSU1JVElWRWAgLyBgUE9VUkVEYCAvIGBSVUxFYCAvIGBSVUxFX1NFTEVDVE9SYCAvIGBYX05FVF9HUk9VUGDvvIwK5Lul5Y+K5Y6f55CG5Zu+5Z+f55qEIGBESUZGRVJFTlRJQUxfUEFJUmAgLyBgTkVUX0NMQVNTYCAvIGBFUUxfTkVUX0dSUGDjgIIKCuKaoO+4jyAqKuacgOimgeWRveeahOS4gOeCue+8muacieWHoOauteeahOadpea6kOWtl+auteOAjOWPqui/myBpZOOAgeS4jei/m+i9veiNt+OAjSoqIOKAlOKAlCDlhYnor7vovb3ojbfnnIvkuI3liLDvvIzlv4Xpobvop6PmnpAgaWQg5omN55+l6YGT77yaCmBMQVlFUl9QSFlTYCAvIGBMQVlFUl9GSUxMYCDnmoQqKuWxguWPtyoq44CBYFJVTEVgIOeahCoq6KeE5YiZ57G75Z6L5LiO6KeE5YiZ5ZCNKirjgIEKYFJVTEVfU0VMRUNUT1JgIOeahCoq6YCJ5oup5Zmo5qCH6K+GKirjgIFgWF9ORVRfR1JPVVBgIOeahCoq57uE5ZCNKirjgIIKCuKaoO+4jyDkuZ/lm6DkuLrlpoLmraTvvIzov5nnsbvlgLzph4wqKuS8muW4piBgW2AgLyBgXWAgLyDlvJXlj7cqKu+8jOS4jeaYryBoZXjvvIzliKvmjInlrZfnrKbpm4bmoKHpqozjgIIKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LWtleWVkLWVsZW1lbnQtaWQuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQpCgo=
+# TKeyedElementId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图元 id（**键式**）—— 盘上是 JSON 数组串，id 里带着区分记录的键
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型** ——
+它描述的是那些图元**行外壳自己的 `id`**。
+
+## 怎么生成
+
+写成 **`["<类型名>", <键 1>, <键 2>…]`** 这样的 JSON 数组串 ——
+一份文档里同一类型可能有多条记录，靠这几个键区分开。
+
+**每一段是什么、由哪几个字段拼成，写在那个类型自己的「【外层数据id构造】」一节里**，这里不重复。
+目前有：`LAYER` / `LAYER_3D` / `LAYER_PHYS` / `LAYER_FILL` / `SILK_OPTS` / `NET` /
+`PRIMITIVE` / `POURED` / `RULE` / `RULE_SELECTOR` / `X_NET_GROUP`，
+以及原理图域的 `DIFFERENTIAL_PAIR` / `NET_CLASS` / `EQL_NET_GRP`。
+
+⚠️ **最要命的一点：有几段的来源字段「只进 id、不进载荷」** —— 光读载荷看不到，必须解析 id 才知道：
+`LAYER_PHYS` / `LAYER_FILL` 的**层号**、`RULE` 的**规则类型与规则名**、
+`RULE_SELECTOR` 的**选择器标识**、`X_NET_GROUP` 的**组名**。
+
+⚠️ 也因为如此，这类值里**会带 `[` / `]` / 引号**，不是 hex，别按字符集校验。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-keyed-element-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-keyed-element-id.md)
+

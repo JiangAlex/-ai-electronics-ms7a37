@@ -1,1 +1,15 @@
-IyBUUHJpbWl0aXZlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJQUklNSVRJVkUiLCJ0aWNrZXQiOjYsImlkIjoiW1wiUFJJTUlUSVZFXCIsXCJBTExcIiwxXSJ9fHx7ImRpc3BsYXkiOnRydWUsInBpY2siOnRydWUsInRyYW5zcGFyZW5jeSI6MC41LCJjb2xvciI6IiNGRjAwMDAiLCJ2aWV3TW9kZSI6Ik5PUk1BTCJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC9wcmltaXRpdmUubWQpCgo=
+# TPrimitive 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PRIMITIVE","ticket":6,"id":"[\"PRIMITIVE\",\"ALL\",1]"}||{"display":true,"pick":true,"transparency":0.5,"color":"#FF0000","viewMode":"NORMAL"}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/primitive.md)
+

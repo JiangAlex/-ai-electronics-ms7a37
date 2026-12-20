@@ -1,1 +1,51 @@
-IyBUUGFuZWxpemVTdGFtcAoKPiDov5Tlm54gW1BDQiDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCgojIyDlrprkuYkKCumCruelqOWtlOWPguaVsAoK5ou85p2/5pe2Kirmnb/kuI7mnb8gLyDmnb/kuI7ovrnmoYbkuYvpl7TmgI7kuYjov54qKueahOS4gOenjeaWueW8j++8muayv+adv+i+ueaJk+S4gCoq5o6S5bCP5a2UKirvvIjmjrDmnb/ml7bmsr/lrZTmlq3lvIDvvInjgIIK5LiA5o6S6aqo55SxIGBzdGFtcEhvbGVHcm91cFF1YW50aXR5YCDnu4Tnu4TmiJDjgIHmr4/nu4Toi6XlubLkuKrlrZTvvIzlkITnu4TokL3lnKjmnb/ovrnnmoTku4DkuYjkvY3nva7op4EKYGNlbnRlcl9wZXJjZW50YO+8m+S4jeWQr+eUqOmCruelqOWtlOaXtuaUueeUqCBWLUNVVO+8iOingSBgb25gIOWtl+aute+8ieOAggoK4pqg77iPIDMuMCDph4zlroMqKuS4jeaYr+eLrOeri+eahOS4gOihjOaVsOaNrioq77ya5Y+q5L2c5Li6IFtUUGFuZWxpemVdKC4vcGFuZWxpemUubWQpIOeahCBgaG9yaXpvbnRhbFN0YW1wYCAvCmB2ZXJ0aWNhbFN0YW1wYCDkuKTkuKrlrZfmrrXnmoQqKuWGheW1jCoq6L295L2T5Ye6546w77yI5rC05bmz44CB5Z6C55u05ZCE5LiA5Lu977yJ77yMCioq5pa55ZCR55Sx5a6D5ZyoIFtUUGFuZWxpemVdKC4vcGFuZWxpemUubWQpIOmHjOeahOWtl+auteS9jee9ruihqOi+vioq44CCCgrlhbYgYGlkYO+8iOWmguWNleeLrOWHuueOsOWcqOebmOS4iu+8ieW9ouaAgeingSBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCnvvIjmma7pgJrlvaLmgIHkuLrpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwgb24gfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm5ZCv55So77yI5LiN5ZCv55So5YiZ5L2/55SoIFYtQ1VU77yJIHwKfCBzdGFtcEhvbGVHcm91cFF1YW50aXR5IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg6YKu56Wo5a2U57uE5pWwIHwKfCBzdGFtcEhvbGVEaWFtZXRlciB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOmCruelqOWtlOebtOW+hO+8iG1pbO+8iSB8Cnwgc3RhbXBIb2xlUXVhbnRpdHlQZXJHcm91cCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOmCruelqOWtlOavj+e7hOaVsOmHjyB8Cnwgc3RhbXBIb2xlU3BhY2luZyB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOmCruelqOWtlOmXtOi3ne+8iG1pbO+8iSB8CnwgY2VudGVyX3BlcmNlbnQgfCBgbnVtYmVyW11gIHwgIHwgLSB8IOmCruelqOWtlOe7hOS9jee9ruS4juadv+WtkOW3puS+p+eahOi3neemu+KAlOKAlCoq5q+U5L6L5YC877yIMH4xIOeahOWwj+aVsO+8jOS4jeaYr+eZvuWIhuaVsO+8iSoq77yMIOWunumZheWdkOaghyA9IOadv+ahhuW3pui+ueeVjCArIOavlOS+iyDDlyDmnb/moYblrr3luqbvvJvmlbDnu4TlhYPntKDlr7nlupTlkITnu4TjgIIg5L6L77yaYFswLjMzMzMsIDAuNjY2N11gIOihqOekuuS4pOe7hOWIhuWIq+S9jeS6juadv+WuvSAxLzPjgIEyLzMg5aSE44CCIOS4jeWhq+aXtuaMiee7hOW6j+Wdh+WIhu+8muesrCBpIOe7hOWPliBgKGkrMSkvKOe7hOaVsCsxKWDjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGFuZWxpemUtc3RhbXAuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvbmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzdGFtcEhvbGVHcm91cFF1YW50aXR5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0YW1wSG9sZURpYW1ldGVyYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0YW1wSG9sZVF1YW50aXR5UGVyR3JvdXBgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3RhbXBIb2xlU3BhY2luZ2A6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1wYW5lbGl6ZS1zdGFtcC5tZCkKCg==
+# TPanelizeStamp
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+邮票孔参数
+
+拼板时**板与板 / 板与边框之间怎么连**的一种方式：沿板边打一**排小孔**（掰板时沿孔断开）。
+一排骨由 `stampHoleGroupQuantity` 组组成、每组若干个孔，各组落在板边的什么位置见
+`center_percent`；不启用邮票孔时改用 V-CUT（见 `on` 字段）。
+
+⚠️ 3.0 里它**不是独立的一行数据**：只作为 [TPanelize](./panelize.md) 的 `horizontalStamp` /
+`verticalStamp` 两个字段的**内嵌**载体出现（水平、垂直各一份），
+**方向由它在 [TPanelize](./panelize.md) 里的字段位置表达**。
+
+其 `id`（如单独出现在盘上）形态见 [TElementId](../REFERENCE/t-element-id.md)（普通形态为随机 16 位十六进制）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| on | `boolean` | ✓ | - | 是否启用（不启用则使用 V-CUT） |
+| stampHoleGroupQuantity | `number` | ✓ | - | 邮票孔组数 |
+| stampHoleDiameter | `number` | ✓ | - | 邮票孔直径（mil） |
+| stampHoleQuantityPerGroup | `number` | ✓ | - | 邮票孔每组数量 |
+| stampHoleSpacing | `number` | ✓ | - | 邮票孔间距（mil） |
+| center_percent | `number[]` |  | - | 邮票孔组位置与板子左侧的距离——**比例值（0~1 的小数，不是百分数）**， 实际坐标 = 板框左边界 + 比例 × 板框宽度；数组元素对应各组。 例：`[0.3333, 0.6667]` 表示两组分别位于板宽 1/3、2/3 处。 不填时按组序均分：第 i 组取 `(i+1)/(组数+1)`。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panelize-stamp.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `on`: 必需字段 |
+| required | ERROR | `stampHoleGroupQuantity`: 必需字段 |
+| required | ERROR | `stampHoleDiameter`: 必需字段 |
+| required | ERROR | `stampHoleQuantityPerGroup`: 必需字段 |
+| required | ERROR | `stampHoleSpacing`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-panelize-stamp.md)
+

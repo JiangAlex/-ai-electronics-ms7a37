@@ -1,1 +1,151 @@
-IyBJUENCXF9QcmltaXRpdmVQYWRIZWF0V2VsZGluZyBpbnRlcmZhY2UKClBhZCB0aGVybWFsIHJlbGllZiBvcHRpbWl6YXRpb24gcGFyYW1ldGVycwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZVBhZEhlYXRXZWxkaW5nCmBgYAoKIyMgUmVtYXJrcwoKV2hlbiB0aGUgY29ubmVjdGlvbiBtZXRob2QgKFtjb25uZWN0aW9uTWV0aG9kXSguL0lQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmcubWQpPCEtLSAtLT4pIGlzIGRpcmVjdCBjb25uZWN0aW9uIChbRElSRUNUXF9DT05ORUNURURdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmdDb25uZWN0aW9uTWV0aG9kLm1kKTwhLS0gLS0+KSBvciBubyBjb25uZWN0aW9uIChbTk9OXF9DT05ORUNURURdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmdDb25uZWN0aW9uTWV0aG9kLm1kKTwhLS0gLS0+KSwgdGhlIHNldHRpbmdzIG9mIGRpdmVyZ2VuY2Ugc3BhY2luZywgZGl2ZXJnZW5jZSBsaW5lIHdpZHRoLCBhbmQgZGl2ZXJnZW5jZSBhbmdsZSB3aWxsIGJlIGlnbm9yZWQKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29ubmVjdGlvbk1ldGhvZF0oLi9JUENCX1ByaW1pdGl2ZVBhZEhlYXRXZWxkaW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUENCXF9QcmltaXRpdmVQYWRIZWF0V2VsZGluZ0Nvbm5lY3Rpb25NZXRob2RdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmdDb25uZWN0aW9uTWV0aG9kLm1kKQoKPC90ZD48dGQ+CgpDb25uZWN0aW9uIG1ldGhvZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RpdmVyZ2VuY2VBbmdsZT9dKC4vSVBDQl9QcmltaXRpdmVQYWRIZWF0V2VsZGluZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERpdmVyZ2VuY2UgYW5nbGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXZlcmdlbmNlTGluZVdpZHRoP10oLi9JUENCX1ByaW1pdGl2ZVBhZEhlYXRXZWxkaW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGl2ZXJnZW5jZSBsaW5lIHdpZHRoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGl2ZXJnZW5jZVNwYWNpbmc/XSguL0lQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEaXZlcmdlbmNlIHNwYWNpbmcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGl2ZXJnZW5jZWFuZ2xlCgojIElQQ0JcX1ByaW1pdGl2ZVBhZEhlYXRXZWxkaW5nLmRpdmVyZ2VuY2VBbmdsZSBwcm9wZXJ0eQoKRGl2ZXJnZW5jZSBhbmdsZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpdmVyZ2VuY2VBbmdsZT86IG51bWJlcjsKYGBgCgojIyMgZGl2ZXJnZW5jZWxpbmV3aWR0aAoKIyBJUENCXF9QcmltaXRpdmVQYWRIZWF0V2VsZGluZy5kaXZlcmdlbmNlTGluZVdpZHRoIHByb3BlcnR5CgpEaXZlcmdlbmNlIGxpbmUgd2lkdGgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXZlcmdlbmNlTGluZVdpZHRoPzogbnVtYmVyOwpgYGAKCiMjIyBkaXZlcmdlbmNlc3BhY2luZwoKIyBJUENCXF9QcmltaXRpdmVQYWRIZWF0V2VsZGluZy5kaXZlcmdlbmNlU3BhY2luZyBwcm9wZXJ0eQoKRGl2ZXJnZW5jZSBzcGFjaW5nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGl2ZXJnZW5jZVNwYWNpbmc/OiBudW1iZXI7CmBgYAoKCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjb25uZWN0aW9ubWV0aG9kCgojIElQQ0JcX1ByaW1pdGl2ZVBhZEhlYXRXZWxkaW5nLmNvbm5lY3Rpb25NZXRob2QgcHJvcGVydHkKCkNvbm5lY3Rpb24gbWV0aG9kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29ubmVjdGlvbk1ldGhvZDogRVBDQl9QcmltaXRpdmVQYWRIZWF0V2VsZGluZ0Nvbm5lY3Rpb25NZXRob2Q7CmBgYAo=
+# IPCB\_PrimitivePadHeatWelding interface
+
+Pad thermal relief optimization parameters
+
+## Signature
+
+```typescript
+interface IPCB_PrimitivePadHeatWelding
+```
+
+## Remarks
+
+When the connection method ([connectionMethod](./IPCB_PrimitivePadHeatWelding.md)<!-- -->) is direct connection ([DIRECT\_CONNECTED](../enums/EPCB_PrimitivePadHeatWeldingConnectionMethod.md)<!-- -->) or no connection ([NON\_CONNECTED](../enums/EPCB_PrimitivePadHeatWeldingConnectionMethod.md)<!-- -->), the settings of divergence spacing, divergence line width, and divergence angle will be ignored
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[connectionMethod](./IPCB_PrimitivePadHeatWelding.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitivePadHeatWeldingConnectionMethod](../enums/EPCB_PrimitivePadHeatWeldingConnectionMethod.md)
+
+</td><td>
+
+Connection method
+
+</td></tr>
+<tr><td>
+
+[divergenceAngle?](./IPCB_PrimitivePadHeatWelding.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Divergence angle
+
+</td></tr>
+<tr><td>
+
+[divergenceLineWidth?](./IPCB_PrimitivePadHeatWelding.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Divergence line width
+
+</td></tr>
+<tr><td>
+
+[divergenceSpacing?](./IPCB_PrimitivePadHeatWelding.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Divergence spacing
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### divergenceangle
+
+# IPCB\_PrimitivePadHeatWelding.divergenceAngle property
+
+Divergence angle
+
+## Signature
+
+```typescript
+divergenceAngle?: number;
+```
+
+### divergencelinewidth
+
+# IPCB\_PrimitivePadHeatWelding.divergenceLineWidth property
+
+Divergence line width
+
+## Signature
+
+```typescript
+divergenceLineWidth?: number;
+```
+
+### divergencespacing
+
+# IPCB\_PrimitivePadHeatWelding.divergenceSpacing property
+
+Divergence spacing
+
+## Signature
+
+```typescript
+divergenceSpacing?: number;
+```
+
+
+---
+
+## Method Details
+
+### connectionmethod
+
+# IPCB\_PrimitivePadHeatWelding.connectionMethod property
+
+Connection method
+
+## Signature
+
+```typescript
+connectionMethod: EPCB_PrimitivePadHeatWeldingConnectionMethod;
+```

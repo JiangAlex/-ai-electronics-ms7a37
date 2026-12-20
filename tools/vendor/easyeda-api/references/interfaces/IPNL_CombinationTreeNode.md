@@ -1,1 +1,243 @@
-IyBJUE5MXF9Db21iaW5hdGlvblRyZWVOb2RlIGludGVyZmFjZQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrpnaLmnb/nu4TlkIjmoJHoioLngrkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9Db21iaW5hdGlvblRyZWVOb2RlCmBgYAoKIyMgUmVtYXJrcwoK57uE5ZCI5qCR6YeM55qE5LiA6KGM77yM5Y+q5bim5bGV56S65omA6ZyA55qE5L+h5oGv77yI5ZCN5a2X44CB5bGC57qn5L2N572u44CB5pi+6ZqQ5LiO6ZSB5a6a77yJ77yM5a+55bqU5qCR5LiK6IO955yL5Yiw55qE6YKj5LiA5bGC44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoaWxkcmVuXSguL0lQTkxfQ29tYmluYXRpb25UcmVlTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVBOTFxfQ29tYmluYXRpb25UcmVlTm9kZV0oLi9JUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5a2Q57uE5ZCI6IqC54K55pWw57uECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29tYmluYXRpb25JZF0oLi9JUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog57uE5ZCIIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzcGxheUlkP10oLi9JUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiogXyhPcHRpb25hbClfIOe7hOWQiOWxleekuiBJRO+8jOWPr+iDveS4uuepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VsZW1lbnRJZHNdKC4vSVBOTF9Db21iaW5hdGlvblRyZWVOb2RlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnm7TmjqXlsZ7kuo7or6Xnu4TlkIjnmoTlm77lhYMgSUQg5pWw57uECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbG9ja2VkXSguL0lQTkxfQ29tYmluYXRpb25UcmVlTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog57uE5ZCI5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlzaWJsZV0oLi9JUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaYr+WQpuWPr+ingQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjaGlsZHJlbgoKIyBJUE5MXF9Db21iaW5hdGlvblRyZWVOb2RlLmNoaWxkcmVuIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWtkOe7hOWQiOiKgueCueaVsOe7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuOiBBcnJheTxJUE5MX0NvbWJpbmF0aW9uVHJlZU5vZGU+OwpgYGAKCiMjIyBjb21iaW5hdGlvbmlkCgojIElQTkxcX0NvbWJpbmF0aW9uVHJlZU5vZGUuY29tYmluYXRpb25JZCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrnu4TlkIggSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb21iaW5hdGlvbklkOiBzdHJpbmc7CmBgYAoKIyMjIGRpc3BsYXlpZAoKIyBJUE5MXF9Db21iaW5hdGlvblRyZWVOb2RlLmRpc3BsYXlJZCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrnu4TlkIjlsZXnpLogSUTvvIzlj6/og73kuLrnqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNwbGF5SWQ/OiBzdHJpbmc7CmBgYAoKIyMjIGVsZW1lbnRpZHMKCiMgSVBOTFxfQ29tYmluYXRpb25UcmVlTm9kZS5lbGVtZW50SWRzIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuebtOaOpeWxnuS6juivpee7hOWQiOeahOWbvuWFgyBJRCDmlbDnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbGVtZW50SWRzOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBsb2NrZWQKCiMgSVBOTFxfQ29tYmluYXRpb25UcmVlTm9kZS5sb2NrZWQgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbG9ja2VkOiBib29sZWFuOwpgYGAKCiMjIyBuYW1lCgojIElQTkxcX0NvbWJpbmF0aW9uVHJlZU5vZGUubmFtZSBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrnu4TlkIjlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHZpc2libGUKCiMgSVBOTFxfQ29tYmluYXRpb25UcmVlTm9kZS52aXNpYmxlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpuWPr+ingQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2libGU6IGJvb2xlYW47CmBgYAo=
+# IPNL\_CombinationTreeNode interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板组合树节点
+
+## Signature
+
+```typescript
+interface IPNL_CombinationTreeNode
+```
+
+## Remarks
+
+组合树里的一行，只带展示所需的信息（名字、层级位置、显隐与锁定），对应树上能看到的那一层。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPNL\_CombinationTreeNode](./IPNL_CombinationTreeNode.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_** 子组合节点数组
+
+</td></tr>
+<tr><td>
+
+[combinationId](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 组合 ID
+
+</td></tr>
+<tr><td>
+
+[displayId?](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 组合展示 ID，可能为空
+
+</td></tr>
+<tr><td>
+
+[elementIds](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+**_(ALPHA)_** 直接属于该组合的图元 ID 数组
+
+</td></tr>
+<tr><td>
+
+[locked](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否锁定
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 组合名称
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_CombinationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否可见
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# IPNL\_CombinationTreeNode.children property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+子组合节点数组
+
+## Signature
+
+```typescript
+children: Array<IPNL_CombinationTreeNode>;
+```
+
+### combinationid
+
+# IPNL\_CombinationTreeNode.combinationId property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+组合 ID
+
+## Signature
+
+```typescript
+combinationId: string;
+```
+
+### displayid
+
+# IPNL\_CombinationTreeNode.displayId property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+组合展示 ID，可能为空
+
+## Signature
+
+```typescript
+displayId?: string;
+```
+
+### elementids
+
+# IPNL\_CombinationTreeNode.elementIds property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+直接属于该组合的图元 ID 数组
+
+## Signature
+
+```typescript
+elementIds: Array<string>;
+```
+
+### locked
+
+# IPNL\_CombinationTreeNode.locked property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否锁定
+
+## Signature
+
+```typescript
+locked: boolean;
+```
+
+### name
+
+# IPNL\_CombinationTreeNode.name property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+组合名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### visible
+
+# IPNL\_CombinationTreeNode.visible property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否可见
+
+## Signature
+
+```typescript
+visible: boolean;
+```

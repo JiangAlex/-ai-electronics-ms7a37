@@ -1,1 +1,49 @@
-IyBUUnVsZVNlbGVjdG9yV2lyZQoKPiDov5Tlm54gW1NDSCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9TQ0gubWQpCgojIyDlrprkuYkKCuinhOWImemAieaLqeWZqAoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKumUruW8jyBpZCoqIOKAlOKAlCDnm5jkuIrmmK/mlbDnu4TkuLIgYFsiUlVMRV9TRUxFQ1RPUiIsIOmAieaLqeWZqOagh+ivhl1g77yMCuS4pOauteWQhOacieWQq+S5ie+8iOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKe+8ie+8mioq56ysIDEg5q61KiogYCJSVUxFX1NFTEVDVE9SImAg5piv5Zu65a6a5YmN57yA77ybCioq56ysIDIg5q61KirmoIflh7rov5nmnaHpgInmi6nlmagqKumAieeahOaYr+WTquS4gOexu+WvueixoSoq77yM55Sx5pys57G75Z6L55qE5a2X5q61IGBydWxlU2VsZWN0YCDmj5DkvpsK77yI56S65L6L77yaYFsiTkVUIiwiR05EIl1g77yJ4oCU4oCUIOWug+aYr+S4gOS4suagh+ivhu+8jCoq5LiN5piv5Lu75L2V6KGM55qEIGlkKirjgIIK4pqg77iPIOS4jiBbVFJ1bGVXaXJlXSguL3J1bGUubWQp77yIYFJVTEVg77yJ5ZCM55CG77yaKirlhpnnm5jml7YgYHJ1bGVTZWxlY3RgIOS8muS7jui9veiNt+mHjOWIoOaOiSoq77yI5Y+q5a2Y5Zyo5LqOIGlk77yJ77yM6K+755uY5pe25YaN55SxIGlkIOi/mOWOn+OAggoK5pys57G75Z6L5LiOIFtUUnVsZVdpcmVdKC4vcnVsZS5tZCkg6YWN5aWX77yaYHJ1bGVTZWxlY3RgIOivtOaYjuinhOWImeS9nOeUqOWcqOWTquS6m+WvueixoeS4iu+8jApgcnVsZUtleVZhbHVlYCDmjInop4TliJnnsbvlnovmjIflkJEgW1RSdWxlV2lyZV0oLi9ydWxlLm1kKSDnmoQgYHJ1bGVOYW1lYOOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJ1bGVPcmRlciB8IGBudW1iZXJgIHwg4pyTIHwgbWluOiAwIHwg5LyY5YWI57qn77ya5pWw5YC86LaK5bCP77yM5LyY5YWI57qn6LaK6auYIOazqO+8muivpeWtl+auteWQjOaXtuiiq+W9k+S9nOOAjOinhOWImemAieaLqeWZqOexu+Wei+OAjeS9v+eUqO+8iOWklumDqOi9rOaNouWZqOaMieWug+WPluacgOWwj+WAvOmAieinhOWIme+8ie+8jCDkuKTnp43or63kuYnlubblrZjvvIzmtojotLnml7bpnIDnlZnmhI/jgIIgfAp8IHJ1bGVLZXlWYWx1ZSB8IHsgW2tleSBpbiBbRVJ1bGVUeXBlXSguLi9SRUZFUkVOQ0UvZS1ydWxlLXR5cGUubWQpXT86IHN0cmluZyBcfCAoc3RyaW5nIFx8IG51bGwpW10gfSB8IOKckyB8IC0gfCDop4TliJnpgInmi6nooajvvJpLZXkg5Li66KeE5YiZ57G777yIRVJ1bGVUeXBlIOeahOWPluWAvO+8ie+8jFZhbHVlIOS4uuaJgOmAieinhOWImeWQjeOAgiDmr4/kuKrop4TliJnnsbvkuIvpgJrluLjlj6rog73pgInmi6nkuIDkuKrop4TliJnvvIzlm6DmraQgVmFsdWUg5aSa5Li65a2X56ym5Liy77ybIOS9hioq572R57uc6ZW/5bqm5YWs5beuKirmmK/nibnkvovigJTigJTlroPnlKjmlbDnu4Tpop3lpJbmkLrluKbnm67moIfnvZHnu5zvvIzljbMgYFvop4TliJnlkI0sIOebruagh+e9kee7nF1g77yM6K+75Y+W5pe25Y+W5pWw57uE6aaW5YWD57Sg5L2c5Li66KeE5YiZ5ZCN44CCIOKaoO+4jyDor6XmlbDnu4TnmoQqKuesrCAyIOmhue+8iOebruagh+e9kee7nO+8ieWPr+S7peS4uiBgbnVsbGAqKu+8iOmFjeWvuee8lueggeWZqOS8muWGmSBgbnVsbGDvvInvvIwg5pWF5YWD57Sg57G75Z6L5pS+5a695Li6IGBzdHJpbmcgXHwgbnVsbGDjgIIgfAp8IGNvcHBlclZhbHVlIHwgeyBbW0VSdWxlVHlwZV0oLi4vUkVGRVJFTkNFL2UtcnVsZS10eXBlLm1kKS5DT1BQRVJdPzogc3RyaW5nIFx8IG51bGwgfSB8IOKckyB8IC0gfCDpk7rpk5zop4TliJko6YCJ5oup5YC8KSB8CnwgaW5uZXJQbGFuZVZhbHVlIHwgeyBbW0VSdWxlVHlwZV0oLi4vUkVGRVJFTkNFL2UtcnVsZS10eXBlLm1kKS5QTEFORV0/OiBzdHJpbmcgXHwgbnVsbCB9IHwg4pyTIHwgLSB8IOWGheeUteWxguinhOWImSjpgInmi6nlgLwpIHwKfCBwYXJlbnQgfCBgKHN0cmluZyBcfCBudW1iZXIgXHwgKHN0cmluZyBcfCBudW1iZXIpW10pW11gIHwgIHwgLSB8IOeItumAieaLqeWZqO+8mioq5Y+q5ZyoIFBDQiDkvqflhpnlh7oqKu+8jOWGmeazleS4uuKAlOKAlOaZrumAmumAieaLqeWZqOWGmSBgbnVsbGDvvIjkuI3mmK8gYHVuZGVmaW5lZGDvvInvvIwgYERJRkZfUEFJUmAg6YCJ5oup5Zmo5YiZ5YaZKirmiYDlsZ7nu4TlkI0qKu+8iOWtl+espuS4su+8ieOAgiBTQ0gg5L6n5Li65omL5YaZ5a+56LGh44CBKirkuI3lhpnor6XlrZfmrrUqKuOAgiDimqDvuI8g44CMUENCIOS4gOWumuW4puWug+OAjSoq5LiN5oiQ56uLKirvvJrljoblj7LmlbDmja7ph4wgNTM1IOadoSBQQ0IgYFJVTEVfU0VMRUNUT1JgICoq5YWo6YOo5rKh5pyJKiror6XplK7vvIwg6K+75Y+W56uv5b+F6aG75a655b+N5pW05L2T57y655yB44CCIOKaoO+4jyDlo7DmmI7nsbvlnovmmK/mlbDnu4TmiJDlkZjvvIxgRElGRl9QQUlSYCDlhpnnu4TlkI3lrZfnrKbkuLLnmoTmg4XlvaLkuI7kuYvkuI3nrKbvvIzor7vlj5bnq6/or7fmjInlrp7pmYXmlbDmja7mlL7lrr3jgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcnVsZS1zZWxlY3Rvci13aXJlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcnVsZU9yZGVyYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJ1bGVLZXlWYWx1ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBjb3BwZXJWYWx1ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBpbm5lclBsYW5lVmFsdWVgOiDlv4XpnIDlrZfmrrUgfAp8IG1pbmltdW0gfCBFUlJPUiB8IGBydWxlT3JkZXJgOiDmnIDlsI/lgLw6IDAgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU0NIL3QtcnVsZS1zZWxlY3Rvci13aXJlLm1kKQoK
+# TRuleSelectorWire
+
+> 返回 [SCH 图元索引](../../documents/SCH.md)
+
+## 定义
+
+规则选择器
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `["RULE_SELECTOR", 选择器标识]`，
+两段各有含义（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：**第 1 段** `"RULE_SELECTOR"` 是固定前缀；
+**第 2 段**标出这条选择器**选的是哪一类对象**，由本类型的字段 `ruleSelect` 提供
+（示例：`["NET","GND"]`）—— 它是一串标识，**不是任何行的 id**。
+⚠️ 与 [TRuleWire](./rule.md)（`RULE`）同理：**写盘时 `ruleSelect` 会从载荷里删掉**（只存在于 id），读盘时再由 id 还原。
+
+本类型与 [TRuleWire](./rule.md) 配套：`ruleSelect` 说明规则作用在哪些对象上，
+`ruleKeyValue` 按规则类型指向 [TRuleWire](./rule.md) 的 `ruleName`。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| ruleOrder | `number` | ✓ | min: 0 | 优先级：数值越小，优先级越高 注：该字段同时被当作「规则选择器类型」使用（外部转换器按它取最小值选规则）， 两种语义并存，消费时需留意。 |
+| ruleKeyValue | { [key in [ERuleType](../REFERENCE/e-rule-type.md)]?: string \| (string \| null)[] } | ✓ | - | 规则选择表：Key 为规则类（ERuleType 的取值），Value 为所选规则名。 每个规则类下通常只能选择一个规则，因此 Value 多为字符串； 但**网络长度公差**是特例——它用数组额外携带目标网络，即 `[规则名, 目标网络]`，读取时取数组首元素作为规则名。 ⚠️ 该数组的**第 2 项（目标网络）可以为 `null`**（配对编码器会写 `null`）， 故元素类型放宽为 `string \| null`。 |
+| copperValue | { [[ERuleType](../REFERENCE/e-rule-type.md).COPPER]?: string \| null } | ✓ | - | 铺铜规则(选择值) |
+| innerPlaneValue | { [[ERuleType](../REFERENCE/e-rule-type.md).PLANE]?: string \| null } | ✓ | - | 内电层规则(选择值) |
+| parent | `(string \| number \| (string \| number)[])[]` |  | - | 父选择器：**只在 PCB 侧写出**，写法为——普通选择器写 `null`（不是 `undefined`）， `DIFF_PAIR` 选择器则写**所属组名**（字符串）。 SCH 侧为手写对象、**不写该字段**。 ⚠️ 「PCB 一定带它」**不成立**：历史数据里 535 条 PCB `RULE_SELECTOR` **全部没有**该键， 读取端必须容忍整体缺省。 ⚠️ 声明类型是数组成员，`DIFF_PAIR` 写组名字符串的情形与之不符，读取端请按实际数据放宽。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-rule-selector-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `ruleOrder`: 必需字段 |
+| required | ERROR | `ruleKeyValue`: 必需字段 |
+| required | ERROR | `copperValue`: 必需字段 |
+| required | ERROR | `innerPlaneValue`: 必需字段 |
+| minimum | ERROR | `ruleOrder`: 最小值: 0 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SCH/t-rule-selector-wire.md)
+

@@ -1,1 +1,92 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xUYXJnZXQgaW50ZXJmYWNlCgrmjIflrprkvb/nlKjnmoTlupPlhoXnrKblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xUYXJnZXQKYGBgCgojIyBSZW1hcmtzCgpgdXVpZGAg5LiOIGBsaWJyYXJ5VXVpZGAg5oiQ5a+557uZ5Ye677yM5oyH5ZCR5bqT5Lit56Gu5a6a56ym5Y+3CgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sVGFyZ2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnrKblj7fmiYDlsZ7lupMgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xUYXJnZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuespuWPtyBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFRhcmdldC5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoK56ym5Y+35omA5bGe5bqTIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFRhcmdldC51dWlkIHByb3BlcnR5CgrnrKblj7cgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ISCH\_PrimitiveComponentSymbolTarget interface
+
+指定使用的库内符号
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentSymbolTarget
+```
+
+## Remarks
+
+`uuid` 与 `libraryUuid` 成对给出，指向库中确定符号
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./ISCH_PrimitiveComponentSymbolTarget.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+符号所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./ISCH_PrimitiveComponentSymbolTarget.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+符号 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ISCH\_PrimitiveComponentSymbolTarget.libraryUuid property
+
+符号所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# ISCH\_PrimitiveComponentSymbolTarget.uuid property
+
+符号 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

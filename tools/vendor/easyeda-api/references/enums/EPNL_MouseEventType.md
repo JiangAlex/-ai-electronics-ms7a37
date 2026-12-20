@@ -1,1 +1,71 @@
-IyBFUE5MXF9Nb3VzZUV2ZW50VHlwZSBlbnVtCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCum8oOagh+S6i+S7tuexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBOTF9Nb3VzZUV2ZW50VHlwZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQ0xFQVJcX1NFTEVDVEVECgo8L3RkPjx0ZD4KCmAnY2xlYXJTZWxlY3RlZCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Y+W5raI6YCJ5LitCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpNT1ZFCgo8L3RkPjx0ZD4KCmAnbW92ZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6byg5qCH56e75YqoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpTRUxFQ1RFRAoKPC90ZD48dGQ+CgpgJ3NlbGVjdGVkJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDpgInkuK3lm77lhYMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK6byg5qCH5Zyo55S75biD5LiK5pON5L2c5pe25LiK5oql55qE5LqL5Lu257G75Z6L77yb6Z2i5p2/5rKh5pyJ572R57uc44CB5L2N5Y+35qaC5b+177yM5Y+q55WZ6YCJ5Lit5LiO56e75Yqo
+# EPNL\_MouseEventType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+鼠标事件类型
+
+## Signature
+
+```typescript
+enum EPNL_MouseEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CLEAR\_SELECTED
+
+</td><td>
+
+`'clearSelected'`
+
+</td><td>
+
+**_(ALPHA)_** 取消选中
+
+</td></tr>
+<tr><td>
+
+MOVE
+
+</td><td>
+
+`'move'`
+
+</td><td>
+
+**_(ALPHA)_** 鼠标移动
+
+</td></tr>
+<tr><td>
+
+SELECTED
+
+</td><td>
+
+`'selected'`
+
+</td><td>
+
+**_(ALPHA)_** 选中图元
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+鼠标在画布上操作时上报的事件类型；面板没有网络、位号概念，只留选中与移动

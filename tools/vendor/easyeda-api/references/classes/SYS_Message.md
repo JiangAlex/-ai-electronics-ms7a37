@@ -1,1 +1,556 @@
-IyBTWVNcX01lc3NhZ2UgY2xhc3MKClN5c3RlbSAvIG1lc3NhZ2Ugbm90aWZpY2F0aW9uIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX01lc3NhZ2UKYGBgCgojIyBSZW1hcmtzCgpHZW5lcmF0ZSB2YXJpb3VzIG5vbi1pbnRydXNpdmUgcmVtaW5kZXJzIGZvciB1c2VycwoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Nsb3NlVG9hc3RNZXNzYWdlKGlkKV0oLi9TWVNfTWVzc2FnZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5oyJIGlkIOWFs+mXreWQkOWPuOa2iOaBrwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZUZvbGxvd01vdXNlVGlwKHRpcCldKC4vU1lTX01lc3NhZ2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFJlbW92ZSB0aGUgZm9sbG93LW1vdXNlIHRpcAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3dGb2xsb3dNb3VzZVRpcCh0aXAsIG1zVGltZW91dCldKC4vU1lTX01lc3NhZ2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNob3cgdGhlIGZvbGxvdy1tb3VzZSB0aXAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93VG9hc3RNZXNzYWdlKG1lc3NhZ2UsIG1lc3NhZ2VUeXBlLCB0aW1lciwgYm90dG9tUGFuZWwsIGJ1dHRvblRpdGxlLCBidXR0b25DYWxsYmFja0ZuLCBpZCldKC4vU1lTX01lc3NhZ2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2hvdyBhIHRvYXN0IG1lc3NhZ2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVUb2FzdE1lc3NhZ2UoaWQsIG1lc3NhZ2UpXSguL1NZU19NZXNzYWdlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDmjIkgaWQg5pu05paw5ZCQ5Y+45raI5oGv5YaF5a65Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjbG9zZXRvYXN0bWVzc2FnZQoKIyBTWVNcX01lc3NhZ2UuY2xvc2VUb2FzdE1lc3NhZ2UoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaMiSBpZCDlhbPpl63lkJDlj7jmtojmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjbG9zZVRvYXN0TWVzc2FnZShpZDogc3RyaW5nKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCmBzaG93VG9hc3RNZXNzYWdlYCDml7bkvKDlhaXnmoTkuJrliqHmoIfor4YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoK6YWN5ZCIIFtzaG93VG9hc3RNZXNzYWdlXSguL1NZU19NZXNzYWdlLm1kKSDnmoQgYGlkYCDlj4LmlbDkvb/nlKgKCuWvueS4jeWtmOWcqOaIluW3suiiq+WFs+mXreeahCBgaWRgIOiwg+eUqOaYr+WuieWFqOeahO+8jOWwhumdmem7mOW/veeVpQoK55yB55WlIGBpZGAg5oiW5Lyg5YWl56m65a2X56ym5Liy5pe25LiN5omn6KGM5Lu75L2V5pON5L2cIEFERCBzaW5jZSBFREEgdjQuMS4xMDIKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Lul5LiN6Ieq5Yqo5YWz6Zet55qE5pa55byP5bGV56S65LiA5p2h5bimIGlkIOeahOWQkOWPuAplZGEuc3lzX01lc3NhZ2Uuc2hvd1RvYXN0TWVzc2FnZSgn5ZiJ56uL5Yib56S65L6LIOS4i+i9veS4rS4uLicsICdpbmZvJywgMCwgdW5kZWZpbmVkLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgJ2RlbW8tZG93bmxvYWQnKTsKCi8vIDIuIOWujOaIkOWQjuaMiSBpZCDlhbPpl63or6XlkJDlj7jvvIjoh6rlu7roh6rliKDvvIzkv53or4HmoYjkvovlj6/ph43lpI3ov5DooYzvvIkKZWRhLnN5c19NZXNzYWdlLmNsb3NlVG9hc3RNZXNzYWdlKCdkZW1vLWRvd25sb2FkJyk7CgovLyAzLiDlr7nlt7LlhbPpl63nmoQgaWQg5YaN5qyh5YWz6Zet77yM6aqM6K+B6Z2Z6buY5b+955Wl6K+t5LmJ77yI5LiN5oqb6ZSZ77yJCmVkYS5zeXNfTWVzc2FnZS5jbG9zZVRvYXN0TWVzc2FnZSgnZGVtby1kb3dubG9hZCcpOwpgYGAKCiMjIyByZW1vdmVmb2xsb3dtb3VzZXRpcAoKIyBTWVNcX01lc3NhZ2UucmVtb3ZlRm9sbG93TW91c2VUaXAoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClJlbW92ZSB0aGUgZm9sbG93LW1vdXNlIHRpcAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZUZvbGxvd01vdXNlVGlwKHRpcD86IHN0cmluZyk6IFByb21pc2U8dm9pZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRpcAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFRpcCBjb250ZW50LiBJZiBwYXNzZWQgaW4sIHRoZSB0aXAgaXMgb25seSByZW1vdmVkIHdoZW4gdGhlIGN1cnJlbnQgdGlwIG1hdGNoZXMgdGhlIHNwZWNpZmllZCBjb250ZW50Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKClJlbW92ZSB0aGUgY3VycmVudCBvciBzcGVjaWZpZWQgZm9sbG93LW1vdXNlIHRpcAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlsZXnpLrkuIDmnaHmjIHnu63mj5DnpLrvvIjkuI3kvKDml7bpl7Tlj4LmlbDvvIzkuI3kvJroh6rliqjmtojlpLHvvIkKZWRhLnN5c19NZXNzYWdlLnNob3dGb2xsb3dNb3VzZVRpcCgn5ZiJ56uL5Yib56S65L6LX+W+heenu+mZpOeahOaPkOekuicpOwpjb25zb2xlLmxvZygn6byg5qCH5o+Q56S65bey5pi+56S6Jyk7CgovLyAyLiDkvKDlhaXkuI3ljLnphY3nmoTlhoXlrrnvvJrlvZPliY3mj5DnpLrlhoXlrrnkuI3lkIzvvIzkuI3kvJrooqvnp7vpmaQKZWRhLnN5c19NZXNzYWdlLnJlbW92ZUZvbGxvd01vdXNlVGlwKCflmInnq4vliJvnpLrkvotf5Y+m5LiA5p2h5o+Q56S6Jyk7CmNvbnNvbGUubG9nKCfkvKDlhaXlhoXlrrnkuI7lvZPliY3mj5DnpLrkuI3ljLnphY3vvIzmj5DnpLrku43lnKjmmL7npLonKTsKCi8vIDMuIOS8oOWFpeWMuemFjeeahOWGheWuue+8muWGheWuueS4gOiHtOaXtuenu+mZpAplZGEuc3lzX01lc3NhZ2UucmVtb3ZlRm9sbG93TW91c2VUaXAoJ+WYieeri+WIm+ekuuS+i1/lvoXnp7vpmaTnmoTmj5DnpLonKTsKY29uc29sZS5sb2coJ+S8oOWFpeWGheWuueS4juW9k+WJjeaPkOekuuS4gOiHtO+8jOaPkOekuuW3suenu+mZpCcpOwoKLy8gNC4g5LiN5Lyg5Y+C5pWw77ya5peg6K665YaF5a6555u05o6l56e76Zmk5b2T5YmN5o+Q56S6CmVkYS5zeXNfTWVzc2FnZS5zaG93Rm9sbG93TW91c2VUaXAoJ+WYieeri+WIm+ekuuS+i1/mlrDnmoTmj5DnpLonKTsKZWRhLnN5c19NZXNzYWdlLnJlbW92ZUZvbGxvd01vdXNlVGlwKCk7CmNvbnNvbGUubG9nKCfkuI3kvKDlj4LmlbDlt7Lnm7TmjqXnp7vpmaTlvZPliY3mj5DnpLonKTsKYGBgCgojIyMgc2hvd2ZvbGxvd21vdXNldGlwCgojIFNZU1xfTWVzc2FnZS5zaG93Rm9sbG93TW91c2VUaXAoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNob3cgdGhlIGZvbGxvdy1tb3VzZSB0aXAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93Rm9sbG93TW91c2VUaXAodGlwOiBzdHJpbmcsIG1zVGltZW91dD86IG51bWJlcik6IFByb21pc2U8dm9pZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRpcAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGlwIGNvbnRlbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm1zVGltZW91dAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERpc3BsYXkgZHVyYXRpb24gaW4gbWlsbGlzZWNvbmRzIChtcykuIElmIG5vdCBwYXNzZWQgaW4sIHRoZSB0aXAgaXMgZGlzcGxheWVkIGNvbnRpbnVvdXNseSB1bnRpbCBbcmVtb3ZlRm9sbG93TW91c2VUaXBdKC4vU1lTX01lc3NhZ2UubWQpIGlzIGNhbGxlZCBvciBpdCBpcyBjb3ZlcmVkIGJ5IGFub3RoZXIgdGlwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIFJlbWFya3MKCk9ubHkgb25lIHRpcCBjYW4gYmUgc2hvd24gYXQgYSB0aW1lLiBJZiBhIG5ldyB0aXAgaXMgc2hvd24sIHRoZSBwcmV2aW91cyB0aXAgd2lsbCBiZSBhdXRvbWF0aWNhbGx5IHJlbW92ZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6ZmQ5pe25o+Q56S677yaMjAwMCDmr6vnp5LlkI7oh6rliqjmtojlpLHvvIzml6DpnIDmiYvliqjmuIXnkIYKZWRhLnN5c19NZXNzYWdlLnNob3dGb2xsb3dNb3VzZVRpcCgn5ZiJ56uL5Yib56S65L6LX+i/meadoeaPkOekuiAyIOenkuWQjuiHquWKqOa2iOWksScsIDIwMDApOwpjb25zb2xlLmxvZygn6ZmQ5pe26byg5qCH5o+Q56S65bey5pi+56S677yMMiDnp5LlkI7oh6rliqjmtojlpLEnKTsKCi8vIDIuIOaMgee7reaPkOekuu+8muS4jeS8oOaXtumXtOWPguaVsOWImeS4gOebtOWxleekuu+8jOebtOWIsOiiq+enu+mZpOaIluiiq+aWsOaPkOekuuimhueblgplZGEuc3lzX01lc3NhZ2Uuc2hvd0ZvbGxvd01vdXNlVGlwKCflmInnq4vliJvnpLrkvotf6L+Z5p2h5o+Q56S65Lya5LiA55u06Lef6ZqP6byg5qCHJyk7CmNvbnNvbGUubG9nKCfmjIHnu63pvKDmoIfmj5DnpLrlt7LmmL7npLrvvIjmlrDmj5DnpLropobnm5bkuobkuIrkuIDmnaHvvIknKTsKCi8vIDMuIOaMgee7reaPkOekuuW/hemhu+aJi+WKqOaUtuWwvu+8jOmBv+WFjemBl+eVme+8iOiHquW7uuiHquWIoO+8jOS/neivgeahiOS+i+WPr+mHjeWkjei/kOihjO+8iQphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTAwMCkpOwplZGEuc3lzX01lc3NhZ2UucmVtb3ZlRm9sbG93TW91c2VUaXAoKTsKY29uc29sZS5sb2coJ+aMgee7rem8oOagh+aPkOekuuW3suaJi+WKqOenu+mZpCcpOwpgYGAKCiMjIyBzaG93dG9hc3RtZXNzYWdlCgojIFNZU1xfTWVzc2FnZS5zaG93VG9hc3RNZXNzYWdlKCkgbWV0aG9kCgpTaG93IGEgdG9hc3QgbWVzc2FnZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNob3dUb2FzdE1lc3NhZ2UoCgltZXNzYWdlOiBzdHJpbmcsCgltZXNzYWdlVHlwZT86IEVTWVNfVG9hc3RNZXNzYWdlVHlwZSwKCXRpbWVyPzogbnVtYmVyLAoJYm90dG9tUGFuZWw/OiBFU1lTX0JvdHRvbVBhbmVsVGFiLAoJYnV0dG9uVGl0bGU/OiBzdHJpbmcsCglidXR0b25DYWxsYmFja0ZuPzogc3RyaW5nLAoJaWQ/OiBzdHJpbmcsCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm1lc3NhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk1lc3NhZ2UgY29udGVudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbWVzc2FnZVR5cGUKCjwvdGQ+PHRkPgoKW0VTWVNcX1RvYXN0TWVzc2FnZVR5cGVdKC4uL2VudW1zL0VTWVNfVG9hc3RNZXNzYWdlVHlwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1lc3NhZ2UgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGltZXIKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBBdXRvLWNsb3NlIGNvdW50ZG93biBpbiBzZWNvbmRzLiBgMGAgbWVhbnMgaXQgd2lsbCBub3QgYXV0by1jbG9zZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYm90dG9tUGFuZWwKCjwvdGQ+PHRkPgoKW0VTWVNcX0JvdHRvbVBhbmVsVGFiXSguLi9lbnVtcy9FU1lTX0JvdHRvbVBhbmVsVGFiLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRXhwYW5kIHRoZSBib3R0b20gaW5mb3JtYXRpb24gcGFuZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmJ1dHRvblRpdGxlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgYnV0dG9uIHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpidXR0b25DYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgZnVuY3Rpb24gY29udGVudCwgaW4gc3RyaW5nIGZvcm0uIEl0IHdpbGwgYmUgYXV0b21hdGljYWxseSBwYXJzZWQgYW5kIGV4ZWN1dGVkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4muWKoeagh+ivhu+8jOS8oOWFpeWQjuWPr+mAmui/hyBbdXBkYXRlVG9hc3RNZXNzYWdlXSguL1NZU19NZXNzYWdlLm1kKSDmm7TmlrDlhoXlrrnmiJYgW2Nsb3NlVG9hc3RNZXNzYWdlXSguL1NZU19NZXNzYWdlLm1kKSDlhbPpl63vvJvnnIHnlaXliJnml6Dms5XmjIkgaWQg5pON5L2c6K+l5ZCQ5Y+4Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnZvaWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pyA566A6LCD55So77ya6buY6K6k5L+h5oGv57G75Z6L77yM6buY6K6kIDMg56eS5ZCO6Ieq5Yqo5YWz6ZetCmVkYS5zeXNfTWVzc2FnZS5zaG93VG9hc3RNZXNzYWdlKCflmInnq4vliJvnpLrkvosg5bel56iL5bey6Ieq5Yqo5L+d5a2YJyk7CmNvbnNvbGUubG9nKCfkv6Hmga/lkJDlj7jlt7LmmL7npLrvvIwzIOenkuWQjuiHquWKqOWFs+mXrScpOwoKLy8gMi4g5oyH5a6a5raI5oGv57G75Z6L5LiO5YCS6K6h5pe256eS5pWw77ya5oiQ5Yqf5Zu+5qCH77yMMiDnp5LlkI7oh6rliqjlhbPpl60KZWRhLnN5c19NZXNzYWdlLnNob3dUb2FzdE1lc3NhZ2UoJ+WYieeri+WIm+ekuuS+iyDlr7zlh7rlrozmiJAnLCAnc3VjY2VzcycsIDIpOwpjb25zb2xlLmxvZygn5oiQ5Yqf5ZCQ5Y+45bey5pi+56S677yMMiDnp5LlkI7oh6rliqjlhbPpl60nKTsKCi8vIDMuIOW4puWbnuiwg+aMiemSruS4juW6lemDqOmdouadv+iBlOWKqO+8mueCueWHu+aMiemSruaJp+ihjOWbnuiwg+W5tuWxleW8gOaXpeW/l+mdouadvwplZGEuc3lzX01lc3NhZ2Uuc2hvd1RvYXN0TWVzc2FnZSgKCSflmInnq4vliJvnpLrkvosg5qOA5p+l5a6M5oiQ77yM6K+m6KeB5pel5b+X6Z2i5p2/JywKCSd3YXJuJywKCTUsCgknbG9nJywKCSfmn6XnnIvml6Xlv5cnLAoJJ2NvbnNvbGUubG9nKCLlmInnq4vliJvnpLrkvosg5oyJ6ZKu5Zue6LCD6KKr5omn6KGMIiknCik7CmNvbnNvbGUubG9nKCforablkYrlkJDlj7jlt7LmmL7npLrvvIzpmYTluKbmn6XnnIvml6Xlv5fmjInpkq7vvIw1IOenkuWQjuiHquWKqOWFs+mXrScpOwoKLy8gNC4g5Lyg5YWl5Lia5YqhIGlk77yM6YWN5ZCIIHVwZGF0ZVRvYXN0TWVzc2FnZSAvIGNsb3NlVG9hc3RNZXNzYWdlIOaMiSBpZCDljp/lnLDmm7TmlrDmiJblhbPpl60KZWRhLnN5c19NZXNzYWdlLnNob3dUb2FzdE1lc3NhZ2UoJ+WYieeri+WIm+ekuuS+iyDkuIvovb3kuK0uLi4gMCAlJywgJ2luZm8nLCAwLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgdW5kZWZpbmVkLCAnZGVtby1kb3dubG9hZCcpOwplZGEuc3lzX01lc3NhZ2UudXBkYXRlVG9hc3RNZXNzYWdlKCdkZW1vLWRvd25sb2FkJywgJ+WYieeri+WIm+ekuuS+iyDkuIvovb3kuK0uLi4gMTAwICUnKTsKZWRhLnN5c19NZXNzYWdlLmNsb3NlVG9hc3RNZXNzYWdlKCdkZW1vLWRvd25sb2FkJyk7CmNvbnNvbGUubG9nKCflt7LmjIkgaWQg5pu05paw5bm25YWz6Zet5ZCQ5Y+4Jyk7CmBgYAoKIyMjIHVwZGF0ZXRvYXN0bWVzc2FnZQoKIyBTWVNcX01lc3NhZ2UudXBkYXRlVG9hc3RNZXNzYWdlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmjIkgaWQg5pu05paw5ZCQ5Y+45raI5oGv5YaF5a65CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gdXBkYXRlVG9hc3RNZXNzYWdlKGlkOiBzdHJpbmcsIG1lc3NhZ2U6IHN0cmluZyk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgpgc2hvd1RvYXN0TWVzc2FnZWAg5pe25Lyg5YWl55qE5Lia5Yqh5qCH6K+GCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgptZXNzYWdlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmlrDnmoTmtojmga/lhoXlrrkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoK6YWN5ZCIIFtzaG93VG9hc3RNZXNzYWdlXSguL1NZU19NZXNzYWdlLm1kKSDnmoQgYGlkYCDlj4LmlbDkvb/nlKjvvIzlnKjlkIzkuIDmnaHlkJDlj7jkuIrljp/lnLDliLfmlrDmlofmoYgKCuWQkOWPuOW3suiiq+WFs+mXreaXtumdmem7mOW/veeVpe+8jOWMheWQq+WAkuiuoeaXtuWIsOacn+OAgeS4u+WKqOWFs+mXreS4jui2heWHuuacgOWkp+aYvuekuuaVsOmHj+S4ieenjeaDheW9ogoK55yB55WlIGBpZGAg5oiW5Lyg5YWl56m65a2X56ym5Liy5pe25LiN5omn6KGM5Lu75L2V5pON5L2cIEFERCBzaW5jZSBFREEgdjQuMS4xMDIKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Lul5LiN6Ieq5Yqo5YWz6Zet55qE5pa55byP5bGV56S65LiA5p2h5bimIGlkIOeahOWQkOWPuAplZGEuc3lzX01lc3NhZ2Uuc2hvd1RvYXN0TWVzc2FnZSgn5ZiJ56uL5Yib56S65L6LIOS4i+i9veS4rS4uLiAwICUnLCAnaW5mbycsIDAsIHVuZGVmaW5lZCwgdW5kZWZpbmVkLCB1bmRlZmluZWQsICdkZW1vLWRvd25sb2FkJyk7CgovLyAyLiDmjIkgaWQg5Y6f5Zyw5Yi35paw5paH5qGI77yM5ZCQ5Y+45LiN5Lya6YeN5paw5by55Ye6CmVkYS5zeXNfTWVzc2FnZS51cGRhdGVUb2FzdE1lc3NhZ2UoJ2RlbW8tZG93bmxvYWQnLCAn5ZiJ56uL5Yib56S65L6LIOS4i+i9veS4rS4uLiA1MCAlJyk7CgovLyAzLiDlrozmiJDlkI7mjIkgaWQg5YWz6Zet77yI6Ieq5bu66Ieq5Yig77yM5L+d6K+B5qGI5L6L5Y+v6YeN5aSN6L+Q6KGM77yJCmVkYS5zeXNfTWVzc2FnZS5jbG9zZVRvYXN0TWVzc2FnZSgnZGVtby1kb3dubG9hZCcpOwpgYGAK
+# SYS\_Message class
+
+System / message notification class
+
+## Signature
+
+```typescript
+class SYS_Message
+```
+
+## Remarks
+
+Generate various non-intrusive reminders for users
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[closeToastMessage(id)](./SYS_Message.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 按 id 关闭吐司消息
+
+</td></tr>
+<tr><td>
+
+[removeFollowMouseTip(tip)](./SYS_Message.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Remove the follow-mouse tip
+
+</td></tr>
+<tr><td>
+
+[showFollowMouseTip(tip, msTimeout)](./SYS_Message.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Show the follow-mouse tip
+
+</td></tr>
+<tr><td>
+
+[showToastMessage(message, messageType, timer, bottomPanel, buttonTitle, buttonCallbackFn, id)](./SYS_Message.md)
+
+</td><td>
+
+</td><td>
+
+Show a toast message
+
+</td></tr>
+<tr><td>
+
+[updateToastMessage(id, message)](./SYS_Message.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 按 id 更新吐司消息内容
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### closetoastmessage
+
+# SYS\_Message.closeToastMessage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+按 id 关闭吐司消息
+
+## Signature
+
+```typescript
+function closeToastMessage(id: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+`showToastMessage` 时传入的业务标识
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+配合 [showToastMessage](./SYS_Message.md) 的 `id` 参数使用
+
+对不存在或已被关闭的 `id` 调用是安全的，将静默忽略
+
+省略 `id` 或传入空字符串时不执行任何操作 ADD since EDA v4.1.102
+
+## Example
+
+```javascript
+// 1. 以不自动关闭的方式展示一条带 id 的吐司
+eda.sys_Message.showToastMessage('嘉立创示例 下载中...', 'info', 0, undefined, undefined, undefined, 'demo-download');
+
+// 2. 完成后按 id 关闭该吐司（自建自删，保证案例可重复运行）
+eda.sys_Message.closeToastMessage('demo-download');
+
+// 3. 对已关闭的 id 再次关闭，验证静默忽略语义（不抛错）
+eda.sys_Message.closeToastMessage('demo-download');
+```
+
+### removefollowmousetip
+
+# SYS\_Message.removeFollowMouseTip() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Remove the follow-mouse tip
+
+## Signature
+
+```typescript
+function removeFollowMouseTip(tip?: string): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+tip
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Tip content. If passed in, the tip is only removed when the current tip matches the specified content
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+Remove the current or specified follow-mouse tip
+
+## Example
+
+```javascript
+// 1. 展示一条持续提示（不传时间参数，不会自动消失）
+eda.sys_Message.showFollowMouseTip('嘉立创示例_待移除的提示');
+console.log('鼠标提示已显示');
+
+// 2. 传入不匹配的内容：当前提示内容不同，不会被移除
+eda.sys_Message.removeFollowMouseTip('嘉立创示例_另一条提示');
+console.log('传入内容与当前提示不匹配，提示仍在显示');
+
+// 3. 传入匹配的内容：内容一致时移除
+eda.sys_Message.removeFollowMouseTip('嘉立创示例_待移除的提示');
+console.log('传入内容与当前提示一致，提示已移除');
+
+// 4. 不传参数：无论内容直接移除当前提示
+eda.sys_Message.showFollowMouseTip('嘉立创示例_新的提示');
+eda.sys_Message.removeFollowMouseTip();
+console.log('不传参数已直接移除当前提示');
+```
+
+### showfollowmousetip
+
+# SYS\_Message.showFollowMouseTip() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Show the follow-mouse tip
+
+## Signature
+
+```typescript
+function showFollowMouseTip(tip: string, msTimeout?: number): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+tip
+
+</td><td>
+
+string
+
+</td><td>
+
+Tip content
+
+</td></tr>
+<tr><td>
+
+msTimeout
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Display duration in milliseconds (ms). If not passed in, the tip is displayed continuously until [removeFollowMouseTip](./SYS_Message.md) is called or it is covered by another tip
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+Only one tip can be shown at a time. If a new tip is shown, the previous tip will be automatically removed
+
+## Example
+
+```javascript
+// 1. 限时提示：2000 毫秒后自动消失，无需手动清理
+eda.sys_Message.showFollowMouseTip('嘉立创示例_这条提示 2 秒后自动消失', 2000);
+console.log('限时鼠标提示已显示，2 秒后自动消失');
+
+// 2. 持续提示：不传时间参数则一直展示，直到被移除或被新提示覆盖
+eda.sys_Message.showFollowMouseTip('嘉立创示例_这条提示会一直跟随鼠标');
+console.log('持续鼠标提示已显示（新提示覆盖了上一条）');
+
+// 3. 持续提示必须手动收尾，避免遗留（自建自删，保证案例可重复运行）
+await new Promise(r => setTimeout(r, 1000));
+eda.sys_Message.removeFollowMouseTip();
+console.log('持续鼠标提示已手动移除');
+```
+
+### showtoastmessage
+
+# SYS\_Message.showToastMessage() method
+
+Show a toast message
+
+## Signature
+
+```typescript
+function showToastMessage(
+	message: string,
+	messageType?: ESYS_ToastMessageType,
+	timer?: number,
+	bottomPanel?: ESYS_BottomPanelTab,
+	buttonTitle?: string,
+	buttonCallbackFn?: string,
+	id?: string,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+message
+
+</td><td>
+
+string
+
+</td><td>
+
+Message content
+
+</td></tr>
+<tr><td>
+
+messageType
+
+</td><td>
+
+[ESYS\_ToastMessageType](../enums/ESYS_ToastMessageType.md)
+
+</td><td>
+
+_(Optional)_ Message type
+
+</td></tr>
+<tr><td>
+
+timer
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Auto-close countdown in seconds. `0` means it will not auto-close
+
+</td></tr>
+<tr><td>
+
+bottomPanel
+
+</td><td>
+
+[ESYS\_BottomPanelTab](../enums/ESYS_BottomPanelTab.md)
+
+</td><td>
+
+_(Optional)_ Expand the bottom information panel
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Callback button title
+
+</td></tr>
+<tr><td>
+
+buttonCallbackFn
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Callback function content, in string form. It will be automatically parsed and executed
+
+</td></tr>
+<tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 业务标识，传入后可通过 [updateToastMessage](./SYS_Message.md) 更新内容或 [closeToastMessage](./SYS_Message.md) 关闭；省略则无法按 id 操作该吐司
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 最简调用：默认信息类型，默认 3 秒后自动关闭
+eda.sys_Message.showToastMessage('嘉立创示例 工程已自动保存');
+console.log('信息吐司已显示，3 秒后自动关闭');
+
+// 2. 指定消息类型与倒计时秒数：成功图标，2 秒后自动关闭
+eda.sys_Message.showToastMessage('嘉立创示例 导出完成', 'success', 2);
+console.log('成功吐司已显示，2 秒后自动关闭');
+
+// 3. 带回调按钮与底部面板联动：点击按钮执行回调并展开日志面板
+eda.sys_Message.showToastMessage(
+	'嘉立创示例 检查完成，详见日志面板',
+	'warn',
+	5,
+	'log',
+	'查看日志',
+	'console.log("嘉立创示例 按钮回调被执行")'
+);
+console.log('警告吐司已显示，附带查看日志按钮，5 秒后自动关闭');
+
+// 4. 传入业务 id，配合 updateToastMessage / closeToastMessage 按 id 原地更新或关闭
+eda.sys_Message.showToastMessage('嘉立创示例 下载中... 0 %', 'info', 0, undefined, undefined, undefined, 'demo-download');
+eda.sys_Message.updateToastMessage('demo-download', '嘉立创示例 下载中... 100 %');
+eda.sys_Message.closeToastMessage('demo-download');
+console.log('已按 id 更新并关闭吐司');
+```
+
+### updatetoastmessage
+
+# SYS\_Message.updateToastMessage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+按 id 更新吐司消息内容
+
+## Signature
+
+```typescript
+function updateToastMessage(id: string, message: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+`showToastMessage` 时传入的业务标识
+
+</td></tr>
+<tr><td>
+
+message
+
+</td><td>
+
+string
+
+</td><td>
+
+新的消息内容
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+配合 [showToastMessage](./SYS_Message.md) 的 `id` 参数使用，在同一条吐司上原地刷新文案
+
+吐司已被关闭时静默忽略，包含倒计时到期、主动关闭与超出最大显示数量三种情形
+
+省略 `id` 或传入空字符串时不执行任何操作 ADD since EDA v4.1.102
+
+## Example
+
+```javascript
+// 1. 以不自动关闭的方式展示一条带 id 的吐司
+eda.sys_Message.showToastMessage('嘉立创示例 下载中... 0 %', 'info', 0, undefined, undefined, undefined, 'demo-download');
+
+// 2. 按 id 原地刷新文案，吐司不会重新弹出
+eda.sys_Message.updateToastMessage('demo-download', '嘉立创示例 下载中... 50 %');
+
+// 3. 完成后按 id 关闭（自建自删，保证案例可重复运行）
+eda.sys_Message.closeToastMessage('demo-download');
+```

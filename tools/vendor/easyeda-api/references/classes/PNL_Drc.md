@@ -1,1 +1,13 @@
-IyBQTkxcX0RyYyBjbGFzcwoK6Z2i5p2/IC8g6K6+6K6h6KeE5YiZ5qOA5p+l57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUE5MX0RyYwpgYGAKCiMjIFJlbWFya3MKCumdouadv+iuvuiuoeinhOWImeajgOafpe+8jOimhuebluadv+ahhuWxguWbvuWFg+e8uuWkseOAgeWbvuWFg+i2heWHuuadv+ahhuOAgeadv+ahhuWbvuWFg+mXtOi3neWwj+S6jiAybW3jgIHmnZDotKjovrnmoYblm5vop5LnpoHnu5jjgIHmnb/moYbkupLlkKsgLyDnm7jkuqTnrYnop4TliJk=
+# PNL\_Drc class
+
+面板 / 设计规则检查类
+
+## Signature
+
+```typescript
+class PNL_Drc
+```
+
+## Remarks
+
+面板设计规则检查，覆盖板框层图元缺失、图元超出板框、板框图元间距小于 2mm、材质边框四角禁绘、板框互含 / 相交等规则

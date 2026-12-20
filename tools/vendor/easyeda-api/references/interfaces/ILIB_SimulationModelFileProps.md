@@ -1,1 +1,169 @@
-IyBJTElCXF9TaW11bGF0aW9uTW9kZWxGaWxlUHJvcHMgaW50ZXJmYWNlCgrku7/nnJ/mqKHlnovliJvlu7rlj4LmlbDvvIjmqKHlnovmlofku7bvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9TaW11bGF0aW9uTW9kZWxGaWxlUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW21vZGVsQ2F0ZWdvcnk/XSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsRmlsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Lu/55yf5qih5Z6L5YiG57G7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxGaWxlXSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsRmlsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkJsb2IKCjwvdGQ+PHRkPgoK5Lu/55yf5qih5Z6L5paH5Lu25pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxOYW1lP10oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEZpbGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS7v+ecn+aooeWei+WQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGVsUGluP10oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEZpbGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS7v+ecn+aooeWei+W8leiEmu+8jOWmgiBgJzEsMidgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxUeXBlXSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsRmlsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidOZ3NwaWNlJwoKPC90ZD48dGQ+Cgrku7/nnJ/mqKHlnovnsbvlnovvvIzlvZPliY3ku4XmlK/mjIEgYCdOZ3NwaWNlJ2AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbW9kZWxjYXRlZ29yeQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxGaWxlUHJvcHMubW9kZWxDYXRlZ29yeSBwcm9wZXJ0eQoK5Lu/55yf5qih5Z6L5YiG57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxDYXRlZ29yeT86IHN0cmluZzsKYGBgCgojIyMgbW9kZWxmaWxlCgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbEZpbGVQcm9wcy5tb2RlbEZpbGUgcHJvcGVydHkKCuS7v+ecn+aooeWei+aWh+S7tuaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsRmlsZTogQmxvYjsKYGBgCgojIyMgbW9kZWxuYW1lCgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbEZpbGVQcm9wcy5tb2RlbE5hbWUgcHJvcGVydHkKCuS7v+ecn+aooeWei+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsTmFtZT86IHN0cmluZzsKYGBgCgojIyMgbW9kZWxwaW4KCiMgSUxJQlxfU2ltdWxhdGlvbk1vZGVsRmlsZVByb3BzLm1vZGVsUGluIHByb3BlcnR5Cgrku7/nnJ/mqKHlnovlvJXohJrvvIzlpoIgYCcxLDInYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsUGluPzogc3RyaW5nOwpgYGAKCiMjIyBtb2RlbHR5cGUKCiMgSUxJQlxfU2ltdWxhdGlvbk1vZGVsRmlsZVByb3BzLm1vZGVsVHlwZSBwcm9wZXJ0eQoK5Lu/55yf5qih5Z6L57G75Z6L77yM5b2T5YmN5LuF5pSv5oyBIGAnTmdzcGljZSdgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxUeXBlOiAnTmdzcGljZSc7CmBgYAo=
+# ILIB\_SimulationModelFileProps interface
+
+仿真模型创建参数（模型文件）
+
+## Signature
+
+```typescript
+interface ILIB_SimulationModelFileProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[modelCategory?](./ILIB_SimulationModelFileProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型分类
+
+</td></tr>
+<tr><td>
+
+[modelFile](./ILIB_SimulationModelFileProps.md)
+
+</td><td>
+
+</td><td>
+
+Blob
+
+</td><td>
+
+仿真模型文件数据
+
+</td></tr>
+<tr><td>
+
+[modelName?](./ILIB_SimulationModelFileProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型名称
+
+</td></tr>
+<tr><td>
+
+[modelPin?](./ILIB_SimulationModelFileProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型引脚，如 `'1,2'`
+
+</td></tr>
+<tr><td>
+
+[modelType](./ILIB_SimulationModelFileProps.md)
+
+</td><td>
+
+</td><td>
+
+'Ngspice'
+
+</td><td>
+
+仿真模型类型，当前仅支持 `'Ngspice'`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### modelcategory
+
+# ILIB\_SimulationModelFileProps.modelCategory property
+
+仿真模型分类
+
+## Signature
+
+```typescript
+modelCategory?: string;
+```
+
+### modelfile
+
+# ILIB\_SimulationModelFileProps.modelFile property
+
+仿真模型文件数据
+
+## Signature
+
+```typescript
+modelFile: Blob;
+```
+
+### modelname
+
+# ILIB\_SimulationModelFileProps.modelName property
+
+仿真模型名称
+
+## Signature
+
+```typescript
+modelName?: string;
+```
+
+### modelpin
+
+# ILIB\_SimulationModelFileProps.modelPin property
+
+仿真模型引脚，如 `'1,2'`
+
+## Signature
+
+```typescript
+modelPin?: string;
+```
+
+### modeltype
+
+# ILIB\_SimulationModelFileProps.modelType property
+
+仿真模型类型，当前仅支持 `'Ngspice'`
+
+## Signature
+
+```typescript
+modelType: 'Ngspice';
+```

@@ -1,1 +1,115 @@
-IyBJU1lTXF9Mb2dMaW5lIGludGVyZmFjZQoKTG9nIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19Mb2dMaW5lCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttZXNzYWdlXSguL0lTWVNfTG9nTGluZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTG9nIGNvbnRlbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aW1lc3RhbXBdKC4vSVNZU19Mb2dMaW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpUaW1lc3RhbXAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lTWVNfTG9nTGluZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNZU1xfTG9nVHlwZV0oLi4vZW51bXMvRVNZU19Mb2dUeXBlLm1kKQoKPC90ZD48dGQ+CgpMb2cgdHlwZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBtZXNzYWdlCgojIElTWVNcX0xvZ0xpbmUubWVzc2FnZSBwcm9wZXJ0eQoKTG9nIGNvbnRlbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZXNzYWdlOiBzdHJpbmc7CmBgYAoKIyMjIHRpbWVzdGFtcAoKIyBJU1lTXF9Mb2dMaW5lLnRpbWVzdGFtcCBwcm9wZXJ0eQoKVGltZXN0YW1wCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGltZXN0YW1wOiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgSVNZU1xfTG9nTGluZS50eXBlIHByb3BlcnR5CgpMb2cgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6IEVTWVNfTG9nVHlwZTsKYGBgCg==
+# ISYS\_LogLine interface
+
+Log line
+
+## Signature
+
+```typescript
+interface ISYS_LogLine
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[message](./ISYS_LogLine.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Log content
+
+</td></tr>
+<tr><td>
+
+[timestamp](./ISYS_LogLine.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Timestamp
+
+</td></tr>
+<tr><td>
+
+[type](./ISYS_LogLine.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_LogType](../enums/ESYS_LogType.md)
+
+</td><td>
+
+Log type
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### message
+
+# ISYS\_LogLine.message property
+
+Log content
+
+## Signature
+
+```typescript
+message: string;
+```
+
+### timestamp
+
+# ISYS\_LogLine.timestamp property
+
+Timestamp
+
+## Signature
+
+```typescript
+timestamp: number;
+```
+
+### type
+
+# ISYS\_LogLine.type property
+
+Log type
+
+## Signature
+
+```typescript
+type: ESYS_LogType;
+```

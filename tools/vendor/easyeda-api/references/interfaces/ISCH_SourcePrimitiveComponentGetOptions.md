@@ -1,1 +1,93 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRHZXRPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25p+l6K+i6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50R2V0T3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFJlbWFya3MKCmBwcmltaXRpdmVJZGAg5LiOIGBkZXNpZ25hdG9yYCDkuozpgInkuIDvvIzlkIzml7bnu5nlh7rlsIbov5Tlm54gW1BBUkFNXF9DT05GTElDVF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpPCEtLSAtLT7vvIzlnYfmnKrnu5nlh7rlsIbov5Tlm54gW1BBUkFNXF9SRVFVSVJFRF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2lnbmF0b3I/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50R2V0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS9jeWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkP10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEdldE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGVzaWduYXRvcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRHZXRPcHRpb25zLmRlc2lnbmF0b3IgcHJvcGVydHkKCuS9jeWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2lnbmF0b3I/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEdldE9wdGlvbnMucHJpbWl0aXZlSWQgcHJvcGVydHkKCuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkPzogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePrimitiveComponentGetOptions interface
+
+器件查询选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentGetOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+`primitiveId` 与 `designator` 二选一，同时给出将返回 [PARAM\_CONFLICT](../enums/ESCH_SourceErrorCode.md)<!-- -->，均未给出将返回 [PARAM\_REQUIRED](../enums/ESCH_SourceErrorCode.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator?](./ISCH_SourcePrimitiveComponentGetOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号
+
+</td></tr>
+<tr><td>
+
+[primitiveId?](./ISCH_SourcePrimitiveComponentGetOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourcePrimitiveComponentGetOptions.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveComponentGetOptions.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId?: string;
+```

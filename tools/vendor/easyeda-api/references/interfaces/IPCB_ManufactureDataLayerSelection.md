@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFMYXllclNlbGVjdGlvbiBpbnRlcmZhY2UKCuWvvOWHuuWxgumFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX01hbnVmYWN0dXJlRGF0YUxheWVyU2VsZWN0aW9uCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsYXllcklkXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhTGF5ZXJTZWxlY3Rpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX0xheWVySWRdKC4uL2VudW1zL0VQQ0JfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoK5a+85Ye65bGC55qE5bGCIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWlycm9yXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhTGF5ZXJTZWxlY3Rpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbplZzlg4/lr7zlh7oKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGF5ZXJpZAoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFMYXllclNlbGVjdGlvbi5sYXllcklkIHByb3BlcnR5Cgrlr7zlh7rlsYLnmoTlsYIgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcklkOiBFUENCX0xheWVySWQ7CmBgYAoKIyMjIG1pcnJvcgoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFMYXllclNlbGVjdGlvbi5taXJyb3IgcHJvcGVydHkKCuaYr+WQpumVnOWDj+WvvOWHugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvcjogYm9vbGVhbjsKYGBgCg==
+# IPCB\_ManufactureDataLayerSelection interface
+
+导出层配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataLayerSelection
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[layerId](./IPCB_ManufactureDataLayerSelection.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_LayerId](../enums/EPCB_LayerId.md)
+
+</td><td>
+
+导出层的层 ID
+
+</td></tr>
+<tr><td>
+
+[mirror](./IPCB_ManufactureDataLayerSelection.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否镜像导出
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### layerid
+
+# IPCB\_ManufactureDataLayerSelection.layerId property
+
+导出层的层 ID
+
+## Signature
+
+```typescript
+layerId: EPCB_LayerId;
+```
+
+### mirror
+
+# IPCB\_ManufactureDataLayerSelection.mirror property
+
+是否镜像导出
+
+## Signature
+
+```typescript
+mirror: boolean;
+```

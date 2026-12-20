@@ -1,1 +1,849 @@
-IyBTWVNcX1dpbmRvdyBjbGFzcwoKU3lzdGVtIC8gd2luZG93IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX1dpbmRvdwpgYGAKCiMjIFJlbWFya3MKCkZvciBzZWN1cml0eSwgb25seSBsaW1pdGVkIHdpbmRvdyBuYXZpZ2F0aW9uIGFuZCBsaXN0ZW5pbmcgc3VwcG9ydCBpcyBwcm92aWRlZC4gRm9yIG1vcmUgb3BlcmF0aW9ucywgdXNlIHRoZSBpZnJhbWUgd2luZG93IFtTWVNcX0lGcmFtZV0oLi9TWVNfSUZyYW1lLm1kKQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FkZEV2ZW50TGlzdGVuZXIodHlwZSwgbGlzdGVuZXIsIG9wdGlvbnMpXSguL1NZU19XaW5kb3cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQWRkIGFuIGV2ZW50IGxpc3RlbmVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Q3VycmVudFRoZW1lKCldKC4vU1lTX1dpbmRvdy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgQ3VycmVudCB0aGVtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFVybEFuY2hvcigpXSguL1NZU19XaW5kb3cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBVUkwgYW5jaG9yCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0VXJsUGFyYW0oa2V5KV0oLi9TWVNfV2luZG93Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCBVUkwgcGFyYW1ldGVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Vmlld3BvcnRTaXplKCldKC4vU1lTX1dpbmRvdy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIGN1cnJlbnQgdmlld3BvcnQgc2l6ZSBvZiB0aGUgcGFnZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hpZGVTdGFydFBhZ2VRdWlja1N0YXJ0SXRlbXMoaXRlbXMpXSguL1NZU19XaW5kb3cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKSGlkZSBzdGFydCBwYWdlIHF1aWNrIHN0YXJ0IGl0ZW1zCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGlkZVN0YXJ0UGFnZVN1cHBvcnRGbG9hdEJhckl0ZW1zKCldKC4vU1lTX1dpbmRvdy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpIaWRlIHRoZSBzdGFydCBwYWdlIHN1cHBvcnQgaW5mb3JtYXRpb24gZmxvYXRpbmcgY29tcG9uZW50cwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29wZW4odXJsLCB0YXJnZXQpXSguL1NZU19XaW5kb3cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKT3BlbiBhIHJlc291cmNlIHdpbmRvdwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29wZW5VSSh1aU5hbWUsIGFyZ3MpXSguL1NZU19XaW5kb3cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKT3BlbiBVSSB3aW5kb3cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdmVFdmVudExpc3RlbmVyKHJlbW92YWJsZU9iamVjdCldKC4vU1lTX1dpbmRvdy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZW1vdmUgRXZlbnQgbGlzdGVuZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cmxQdXNoU3RhdGUodXJsKV0oLi9TWVNfV2luZG93Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFwcGVuZCBuZXcgVVJMIGhpc3Rvcnkgc3RhY2sgaW5mb3JtYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cmxSZXBsYWNlU3RhdGUodXJsKV0oLi9TWVNfV2luZG93Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCk1vZGlmeSB0aGUgY3VycmVudCBVUkwgaGlzdG9yeSBzdGFjayBpbmZvcm1hdGlvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgYWRkZXZlbnRsaXN0ZW5lcgoKIyBTWVNcX1dpbmRvdy5hZGRFdmVudExpc3RlbmVyKCkgbWV0aG9kCgpBZGQgYW4gZXZlbnQgbGlzdGVuZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGRFdmVudExpc3RlbmVyKAoJdHlwZTogRVNZU19XaW5kb3dFdmVudFR5cGUsCglsaXN0ZW5lcjogKGV2OiBhbnkpID0+IGFueSwKCW9wdGlvbnM/OiBJU1lTX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLAopOiBJU1lTX1dpbmRvd0V2ZW50TGlzdGVuZXJSZW1vdmFibGVPYmplY3QgfCB1bmRlZmluZWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnR5cGUKCjwvdGQ+PHRkPgoKW0VTWVNcX1dpbmRvd0V2ZW50VHlwZV0oLi4vZW51bXMvRVNZU19XaW5kb3dFdmVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCkV2ZW50IHR5cGUsIGN1cnJlbnQgc3VwcG9ydCBgYmx1cmAgYGZvY3VzYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGlzdGVuZXIKCjwvdGQ+PHRkPgoKKGV2OiBhbnkpID0mZ3Q7IGFueQoKPC90ZD48dGQ+CgpFdmVudCBsaXN0ZW5lciBjYWxsYmFjawoKPC90ZD48L3RyPgo8dHI+PHRkPgoKb3B0aW9ucwoKPC90ZD48dGQ+CgpbSVNZU1xfV2luZG93QWRkRXZlbnRMaXN0ZW5lck9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNZU19XaW5kb3dBZGRFdmVudExpc3RlbmVyT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE9wdGlvbmFsIHBhcmFtZXRlcnMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lTWVNcX1dpbmRvd0V2ZW50TGlzdGVuZXJSZW1vdmFibGVPYmplY3RdKC4uL2ludGVyZmFjZXMvSVNZU19XaW5kb3dFdmVudExpc3RlbmVyUmVtb3ZhYmxlT2JqZWN0Lm1kKSBcfCB1bmRlZmluZWQKCkV2ZW50IGxpc3RlbmVyIG1ldGhvZCwgdXNlZCB0byByZW1vdmUgdGhlIGV2ZW50IGxpc3RlbmVyLiBJZiBpdCBpcyBgdW5kZWZpbmVkYDwhLS0gLS0+LCBpdCBtZWFucyBjcmVhdGluZyB0aGUgZXZlbnQgbGlzdGVuZXIgZmFpbGVkCgojIyBSZW1hcmtzCgrnm5HlkKznm7TmjqXmjILovb3liLDljp/nlJ8gd2luZG93IOS4iu+8jOi/lOWbnueahOWPr+enu+mZpOWvueixoeWPr+S8oOe7mSBbU1lTXF9XaW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcigpXSguL1NZU19XaW5kb3cubWQpIOenu+mZpO+8myDlkIzkuIDmianlsZXph43lpI3ms6jlhoznm7jlkIwgdHlwZSDnmoTnm5HlkKzkvJrooqvmm7/mjaLvvIjpnZ7ntK/np6/vvInvvIzljbjovb3mianlsZXml7bms6jlhoznmoTljp/nlJ/nm5HlkKzkvJrooqvoh6rliqjmuIXnkIbjgIIKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8g56S65L6LIDHvvJrms6jlhowgZm9jdXMg55uR5ZCs77yI55yf5a6e5Zy65pmv55Sx55So5oi35YiH5o2i56qX5Y+j54Sm54K56Kem5Y+R77yM6L+Z6YeM55So5ZCI5oiQ5LqL5Lu25qih5ouf77yJCmNvbnN0IHJlbW92YWJsZSA9IGVkYS5zeXNfV2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ2ZvY3VzJywgKCkgPT4gewoJY29uc29sZS5sb2coJ+eql+WPo+iOt+W+l+eEpueCuScpOwp9KTsKCi8vIOajgOafpei/lOWbnueahOWPr+enu+mZpOWvueixoe+8jOWFtuS4reeahCB0eXBlIOWtl+auteiusOW9leS6huebkeWQrOeahOS6i+S7tuexu+Weiwpjb25zb2xlLmxvZygn55uR5ZCs5rOo5YaM5oiQ5Yqf77yaJywgcmVtb3ZhYmxlICE9PSB1bmRlZmluZWQsICfvvIzkuovku7bnsbvlnovvvJonLCByZW1vdmFibGUudHlwZSk7CgovLyDmqKHmi5/kuIDmrKHojrflvpfnhKbngrnkuovku7bvvIzlm57osIPlkIzmraXop6blj5EKd2luZG93LmRpc3BhdGNoRXZlbnQobmV3IEV2ZW50KCdmb2N1cycpKTsKCi8vIOazqOmUgOebkeWQrO+8jOaBouWkjeWOn+eKtgplZGEuc3lzX1dpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKHJlbW92YWJsZSk7CmNvbnNvbGUubG9nKCfnm5HlkKzlt7Lms6jplIAnKTsKYGBgCgojIyMgZ2V0Y3VycmVudHRoZW1lCgojIFNZU1xfV2luZG93LmdldEN1cnJlbnRUaGVtZSgpIG1ldGhvZAoKR2V0IEN1cnJlbnQgdGhlbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50VGhlbWUoKTogUHJvbWlzZTxFU1lTX1RoZW1lPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tFU1lTXF9UaGVtZV0oLi4vZW51bXMvRVNZU19UaGVtZS5tZCk8IS0tIC0tPiZndDsKCkN1cnJlbnQgdGhlbWUKCiMjIFJlbWFya3MKCkdldCB0aGUgY3VycmVudCBFREEgdGhlbWUsIFwqXCpsaWdodFwqXCogb3IgXCpcKmRhcmtcKlwqCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOiOt+WPluW9k+WJjeS4u+mimO+8iOW8guatpeaWueazle+8jOmcgOimgSBhd2FpdO+8iQpjb25zdCB0aGVtZSA9IGF3YWl0IGVkYS5zeXNfV2luZG93LmdldEN1cnJlbnRUaGVtZSgpOwoKLy8gMi4g5bGV56S657uT5p6cCmNvbnNvbGUubG9nKCflvZPliY3kuLvpopjvvJonLCB0aGVtZSA9PT0gJ2xpZ2h0JyA/ICfmtYXoibLvvIhsaWdodO+8iScgOiAn5rex6Imy77yIZGFya++8iScpOwpgYGAKCiMjIyBnZXR1cmxhbmNob3IKCiMgU1lTXF9XaW5kb3cuZ2V0VXJsQW5jaG9yKCkgbWV0aG9kCgpHZXQgdGhlIFVSTCBhbmNob3IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRVcmxBbmNob3IoKTogc3RyaW5nOwpgYGAKCiMjIFJldHVybnMKCnN0cmluZwoKVVJMIGFuY2hvciB2YWx1ZQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlpIfku73lvZPliY3lrozmlbTlnLDlnYDvvIjnlKjkuo7mvJTnpLrlkI7ov5jljp/vvIkKY29uc3Qgb3JpZ2luYWxIcmVmID0gbG9jYXRpb24uaHJlZjsKCi8vIDIuIOWGmeWFpeS4gOS4quekuuS+i+mUmueCue+8iOWcsOWdgOagj+S8muS4tOaXtuWPmOaIkOekuuS+i+mUmueCue+8iQplZGEuc3lzX1dpbmRvdy51cmxQdXNoU3RhdGUoYCR7bG9jYXRpb24uaHJlZi5zcGxpdCgnIycpWzBdfSPlmInnq4vliJvnpLrkvotf6ZSa54K5YCk7CgovLyAzLiDor7vlj5bplJrngrnvvIjov5Tlm57nmoTmmK/nvJbnoIHlkI7nmoTlrZfnrKbkuLLvvIzop6PnoIHlkI7lsZXnpLrvvIkKY29uc3QgYW5jaG9yID0gZGVjb2RlVVJJQ29tcG9uZW50KGVkYS5zeXNfV2luZG93LmdldFVybEFuY2hvcigpKTsKY29uc29sZS5sb2coJ+W9k+WJjemUmueCue+8micsIGFuY2hvcik7CgovLyA0LiDov5jljp/ljp/lnLDlnYDvvIzkv53or4HnvJbovpHlmajplJrngrnnirbmgIHkuI3lj5flvbHlk40KZWRhLnN5c19XaW5kb3cudXJsUmVwbGFjZVN0YXRlKG9yaWdpbmFsSHJlZik7CmNvbnNvbGUubG9nKCflnLDlnYDlt7Lov5jljp8nKTsKYGBgCgojIyMgZ2V0dXJscGFyYW0KCiMgU1lTXF9XaW5kb3cuZ2V0VXJsUGFyYW0oKSBtZXRob2QKCkdldCBVUkwgcGFyYW1ldGVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0VXJsUGFyYW0oa2V5OiBzdHJpbmcpOiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgprZXkKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClBhcmFtZXRlciBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnN0cmluZyBcfCBudWxsCgpQYXJhbWV0ZXIgdmFsdWUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5aSH5Lu95b2T5YmN5a6M5pW05Zyw5Z2A77yI55So5LqO5ryU56S65ZCO6L+Y5Y6f77yJCmNvbnN0IG9yaWdpbmFsSHJlZiA9IGxvY2F0aW9uLmhyZWY7CgovLyAyLiDnlKggVVJMIOWvueixoei/veWKoOekuuS+i+WPguaVsOW5tuWGmeWFpeWcsOWdgOagjwpjb25zdCB1cmwgPSBuZXcgVVJMKGxvY2F0aW9uLmhyZWYpOwp1cmwuc2VhcmNoUGFyYW1zLnNldCgn5ZiJ56uL5Yib56S65L6LX+WPguaVsCcsICfmvJTnpLrlgLwnKTsKZWRhLnN5c19XaW5kb3cudXJsUHVzaFN0YXRlKHVybC5ocmVmKTsKCi8vIDMuIOivu+WPluWImuWGmeWFpeeahOWPguaVsO+8jOS7peWPiuS4gOS4quS4jeWtmOWcqOeahOWPguaVsApjb25zb2xlLmxvZygn5Y+C5pWw5YC877yaJywgZWRhLnN5c19XaW5kb3cuZ2V0VXJsUGFyYW0oJ+WYieeri+WIm+ekuuS+i1/lj4LmlbAnKSk7CmNvbnNvbGUubG9nKCfkuI3lrZjlnKjnmoTlj4LmlbDov5Tlm57vvJonLCBlZGEuc3lzX1dpbmRvdy5nZXRVcmxQYXJhbSgn5ZiJ56uL5Yib56S65L6LX+S4jeWtmOWcqCcpKTsKCi8vIDQuIOi/mOWOn+WOn+WcsOWdgAplZGEuc3lzX1dpbmRvdy51cmxSZXBsYWNlU3RhdGUob3JpZ2luYWxIcmVmKTsKY29uc29sZS5sb2coJ+WcsOWdgOW3sui/mOWOnycpOwpgYGAKCiMjIyBnZXR2aWV3cG9ydHNpemUKCiMgU1lTXF9XaW5kb3cuZ2V0Vmlld3BvcnRTaXplKCkgbWV0aG9kCgpHZXQgdGhlIGN1cnJlbnQgdmlld3BvcnQgc2l6ZSBvZiB0aGUgcGFnZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFZpZXdwb3J0U2l6ZSgpOiBJU1lTX1ZpZXdwb3J0U2l6ZTsKYGBgCgojIyBSZXR1cm5zCgpbSVNZU1xfVmlld3BvcnRTaXplXSguLi9pbnRlcmZhY2VzL0lTWVNfVmlld3BvcnRTaXplLm1kKQoKVmlld3BvcnQgd2lkdGggYW5kIGhlaWdodCAoaW4gcGl4ZWxzKQoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2My4yLjE2MgoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bop4blj6PlpKflsI/vvIjlkIzmraXmlrnms5XvvIznm7TmjqXlj5blgLzvvIkKY29uc3Qgc2l6ZSA9IGVkYS5zeXNfV2luZG93LmdldFZpZXdwb3J0U2l6ZSgpOwoKLy8gMi4g5bGV56S65a696auYCmNvbnNvbGUubG9nKCfop4blj6Plrr3vvJonLCBzaXplLndpZHRoLCAncHjvvIzop4blj6Ppq5jvvJonLCBzaXplLmhlaWdodCwgJ3B4Jyk7CmBgYAoKIyMjIGhpZGVzdGFydHBhZ2VxdWlja3N0YXJ0aXRlbXMKCiMgU1lTXF9XaW5kb3cuaGlkZVN0YXJ0UGFnZVF1aWNrU3RhcnRJdGVtcygpIG1ldGhvZAoKSGlkZSBzdGFydCBwYWdlIHF1aWNrIHN0YXJ0IGl0ZW1zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaGlkZVN0YXJ0UGFnZVF1aWNrU3RhcnRJdGVtcyhpdGVtczogQXJyYXk8RVNZU19TdGFydFBhZ2VRdWlja1N0YXJ0SXRlbT4pOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppdGVtcwoKPC90ZD48dGQ+CgpBcnJheSZsdDtbRVNZU1xfU3RhcnRQYWdlUXVpY2tTdGFydEl0ZW1dKC4uL2VudW1zL0VTWVNfU3RhcnRQYWdlUXVpY2tTdGFydEl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCkFycmF5IG9mIHF1aWNrIHN0YXJ0IGl0ZW1zIHRvIGhpZGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciBhbGwgaXRlbXMgd2VyZSBoaWRkZW4gc3VjY2Vzc2Z1bGx5IChgZmFsc2VgIGlzIHJldHVybmVkIGlmIHVua25vd24gaXRlbXMgb3IgYWxyZWFkeS1oaWRkZW4gaXRlbXMgZXhpc3QpCgojIyBSZW1hcmtzCgpIaWRlIHRoZSBzcGVjaWZpZWQgaXRlbXMgaW4gdGhlIHF1aWNrIHN0YXJ0IG1vZHVsZSBvZiB0aGUgc3RhcnQgcGFnZQoKTm90ZSAxOiBUaGlzIEFQSSByZXF1aXJlcyB0aGUgdXNlciB0byBlbmFibGUgdGhlIGV4dGVuc2lvbiBleHRlcm5hbCBpbnRlcmFjdGlvbiBwZXJtaXNzaW9uLCBpZiBub3QgZW5hYmxlZCwgaXQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKTm90ZSAyOiBUaGlzIEFQSSBpcyBkZWRpY2F0ZWQgdG8gdGhlIHByaXZhdGUgZGVwbG95bWVudCBlZGl0aW9uLiBDYWxsaW5nIGl0IGluIG90aGVyIGVkaXRpb25zIHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2My4yLjE2MgoKIyMjIGhpZGVzdGFydHBhZ2VzdXBwb3J0ZmxvYXRiYXJpdGVtcwoKIyBTWVNcX1dpbmRvdy5oaWRlU3RhcnRQYWdlU3VwcG9ydEZsb2F0QmFySXRlbXMoKSBtZXRob2QKCkhpZGUgdGhlIHN0YXJ0IHBhZ2Ugc3VwcG9ydCBpbmZvcm1hdGlvbiBmbG9hdGluZyBjb21wb25lbnRzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaGlkZVN0YXJ0UGFnZVN1cHBvcnRGbG9hdEJhckl0ZW1zKCk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciBIaWRlIHN1Y2Nlc3NmdWwKCiMjIFJlbWFya3MKCkhpZGUgdGhlIGZsb2F0aW5nIGNvbXBvbmVudHMgb24gdGhlIHJpZ2h0IHNpZGUgb2YgdGhlIHN0YXJ0IHBhZ2UgKFdlQ2hhdCwgY3VzdG9tZXIgc2VydmljZSwgcGhvbmUsIGZlZWRiYWNrKQoKTm90ZSAxOiBUaGlzIEFQSSByZXF1aXJlcyB0aGUgdXNlciB0byBlbmFibGUgdGhlIGV4dGVuc2lvbiBleHRlcm5hbCBpbnRlcmFjdGlvbiBwZXJtaXNzaW9uLCBpZiBub3QgZW5hYmxlZCwgaXQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKTm90ZSAyOiBUaGlzIEFQSSBpcyBkZWRpY2F0ZWQgdG8gdGhlIHByaXZhdGUgZGVwbG95bWVudCBlZGl0aW9uLiBDYWxsaW5nIGl0IGluIG90aGVyIGVkaXRpb25zIHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2My4yLjE2MgoKIyMjIG9wZW4KCiMgU1lTXF9XaW5kb3cub3BlbigpIG1ldGhvZAoKT3BlbiBhIHJlc291cmNlIHdpbmRvdwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG9wZW4odXJsOiBzdHJpbmcsIHRhcmdldD86IEVTWVNfV2luZG93T3BlblRhcmdldCk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnVybAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVJMIG9yIHBhdGggb2YgdGhlIHJlc291cmNlIHRvIGxvYWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnRhcmdldAoKPC90ZD48dGQ+CgpbRVNZU1xfV2luZG93T3BlblRhcmdldF0oLi4vZW51bXMvRVNZU19XaW5kb3dPcGVuVGFyZ2V0Lm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ29udGV4dCB0YXJnZXQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlnKjmlrDmoIfnrb7pobXmiZPlvIDnm67moIflnLDlnYDvvIjlkIzmraXmlrnms5XvvIzml6Dov5Tlm57lgLzvvIkKZWRhLnN5c19XaW5kb3cub3BlbignaHR0cDovL2xvY2FsaG9zdDo0OTYyMC9oZWFsdGgnLCAnX2JsYW5rJyk7CgovLyAyLiDmiZPlvIDnmoTmoIfnrb7pobXnlLHnlKjmiLfoh6rooYzlhbPpl60KY29uc29sZS5sb2coJ+W3suWcqOaWsOagh+etvumhteaJk+W8gOi1hOa6kOeql+WPoycpOwpgYGAKCiMjIyBvcGVudWkKCiMgU1lTXF9XaW5kb3cub3BlblVJKCkgbWV0aG9kCgpPcGVuIFVJIHdpbmRvdwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG9wZW5VSSh1aU5hbWU6IHN0cmluZywgYXJncz86IFJlY29yZDxzdHJpbmcsIGFueT4pOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp1aU5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVJIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFyZ3MKCjwvdGQ+PHRkPgoKUmVjb3JkJmx0O3N0cmluZywgYW55Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gT3B0aW9uYWwgcGFyYW1ldGVyIG9iamVjdAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3ZvaWQmZ3Q7CgojIyBSZW1hcmtzCgpOb24tcHVibGljIEFQSSB1c2FnZSBub3RpY2U6IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzLWlzIHdpdGhvdXQgYWRkaXRpb25hbCBkb2N1bWVudGF0aW9uIGZvciBwYXJhbWV0ZXJzLiBQYXJhbWV0ZXJzIG1heSBiZSBjaGFuZ2VkIGluIGEgYnJlYWtpbmcgbWFubmVyIGluIGFueSB2ZXJzaW9uIHdpdGhvdXQgbm90aWNlLgoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmiZPlvIDmjIflrprlkI3np7DnmoTlhoXnva4gVUkg56qX5Y+j77yI5byC5q2l5pa55rOV77yM6ZyA6KaBIGF3YWl077yb6L+Z6YeM55So5Y2g5L2N5ZCN56ew5ryU56S66LCD55So5pa55byP77yJCmF3YWl0IGVkYS5zeXNfV2luZG93Lm9wZW5VSSgn5ZiJ56uL5Yib56S65L6LX1VJ56qX5Y+jJyk7CgovLyAyLiDosIPnlKjlrozmiJDvvIjmnKrnn6UgdWlOYW1lIOmdmem7mOaXoOaViO+8jOS4jeaKm+mUme+8iQpjb25zb2xlLmxvZygnb3BlblVJIOiwg+eUqOWujOaIkCcpOwpgYGAKCiMjIyByZW1vdmVldmVudGxpc3RlbmVyCgojIFNZU1xfV2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoKSBtZXRob2QKClJlbW92ZSBFdmVudCBsaXN0ZW5lcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZUV2ZW50TGlzdGVuZXIocmVtb3ZhYmxlT2JqZWN0OiBJU1lTX1dpbmRvd0V2ZW50TGlzdGVuZXJSZW1vdmFibGVPYmplY3QpOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpyZW1vdmFibGVPYmplY3QKCjwvdGQ+PHRkPgoKW0lTWVNcX1dpbmRvd0V2ZW50TGlzdGVuZXJSZW1vdmFibGVPYmplY3RdKC4uL2ludGVyZmFjZXMvSVNZU19XaW5kb3dFdmVudExpc3RlbmVyUmVtb3ZhYmxlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+CgpXaW5kb3cgZXZlbnQgbGlzdGVuZXIgY2FuIHJlbW92ZSBvYmplY3QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjms6jlhozkuIDkuKogYmx1ciDnm5HlkKzvvIzmi7/liLDlj6/np7vpmaTlr7nosaHvvIhyZW1vdmVFdmVudExpc3RlbmVyIOeahOWFpeWPgu+8iQpsZXQgZmlyZWQgPSAwOwpjb25zdCByZW1vdmFibGUgPSBlZGEuc3lzX1dpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdibHVyJywgKCkgPT4gewoJZmlyZWQrKzsKfSk7CmNvbnNvbGUubG9nKCflt7Lms6jlhowgYmx1ciDnm5HlkKzvvIzkuovku7bnsbvlnovvvJonLCByZW1vdmFibGUudHlwZSk7CgovLyAyLiDnp7vpmaTnm5HlkKwKZWRhLnN5c19XaW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcihyZW1vdmFibGUpOwoKLy8gMy4g5YaN6Kem5Y+R5LiA5qyh5aSx5Y6754Sm54K55LqL5Lu277yM6aqM6K+B5Zue6LCD5LiN5YaN5omn6KGMCndpbmRvdy5kaXNwYXRjaEV2ZW50KG5ldyBFdmVudCgnYmx1cicpKTsKY29uc29sZS5sb2coJ+enu+mZpOWQjuWbnuiwg+inpuWPkeasoeaVsO+8micsIGZpcmVkKTsKYGBgCgojIyMgdXJscHVzaHN0YXRlCgojIFNZU1xfV2luZG93LnVybFB1c2hTdGF0ZSgpIG1ldGhvZAoKQXBwZW5kIG5ldyBVUkwgaGlzdG9yeSBzdGFjayBpbmZvcm1hdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHVybFB1c2hTdGF0ZSh1cmw6IHN0cmluZyk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnVybAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVJMCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnZvaWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5aSH5Lu95b2T5YmN5a6M5pW05Zyw5Z2ACmNvbnN0IG9yaWdpbmFsSHJlZiA9IGxvY2F0aW9uLmhyZWY7CgovLyAyLiDov73liqDkuIDmnaHluKbnpLrkvovplJrngrnnmoTmlrDljoblj7LorrDlvZUKZWRhLnN5c19XaW5kb3cudXJsUHVzaFN0YXRlKGAke2xvY2F0aW9uLmhyZWYuc3BsaXQoJyMnKVswXX0j5ZiJ56uL5Yib56S65L6LX+aWsOeKtuaAgWApOwoKLy8gMy4g6aqM6K+B5Zyw5Z2A5qCP5bey5pu05paw5Li65paw55qE6ZSa54K5CmNvbnNvbGUubG9nKCfov73liqDlkI7nmoTplJrngrnvvJonLCBkZWNvZGVVUklDb21wb25lbnQoZWRhLnN5c19XaW5kb3cuZ2V0VXJsQW5jaG9yKCkpKTsKCi8vIDQuIOi/mOWOn+WcsOWdgOagjwplZGEuc3lzX1dpbmRvdy51cmxSZXBsYWNlU3RhdGUob3JpZ2luYWxIcmVmKTsKY29uc29sZS5sb2coJ+WcsOWdgOW3sui/mOWOnycpOwpgYGAKCiMjIyB1cmxyZXBsYWNlc3RhdGUKCiMgU1lTXF9XaW5kb3cudXJsUmVwbGFjZVN0YXRlKCkgbWV0aG9kCgpNb2RpZnkgdGhlIGN1cnJlbnQgVVJMIGhpc3Rvcnkgc3RhY2sgaW5mb3JtYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB1cmxSZXBsYWNlU3RhdGUodXJsOiBzdHJpbmcpOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp1cmwKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVSTAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWkh+S7veW9k+WJjeWujOaVtOWcsOWdgApjb25zdCBvcmlnaW5hbEhyZWYgPSBsb2NhdGlvbi5ocmVmOwoKLy8gMi4g5oqK5b2T5YmN5Y6G5Y+y6K6w5b2V55qE5Zyw5Z2A5pS55YaZ5Li65bim56S65L6L6ZSa54K555qE5Zyw5Z2ACmVkYS5zeXNfV2luZG93LnVybFJlcGxhY2VTdGF0ZShgJHtsb2NhdGlvbi5ocmVmLnNwbGl0KCcjJylbMF19I+WYieeri+WIm+ekuuS+i1/mm7/mjaLnirbmgIFgKTsKCi8vIDMuIOmqjOivgeaUueWGmeeUn+aViO+8iGdldFVybEFuY2hvciDov5Tlm57nvJbnoIHlkI7nmoTplJrngrnvvIzop6PnoIHlkI7lsZXnpLrvvIkKY29uc29sZS5sb2coJ+aUueWGmeWQjueahOmUmueCue+8micsIGRlY29kZVVSSUNvbXBvbmVudChlZGEuc3lzX1dpbmRvdy5nZXRVcmxBbmNob3IoKSkpOwoKLy8gNC4g5pS55Zue5Y6f5Zyw5Z2A77yIcmVwbGFjZVN0YXRlIOS4jeaWsOWinuWOhuWPsuiusOW9le+8jOatpOWkhOWujOWFqOi/mOWOn++8iQplZGEuc3lzX1dpbmRvdy51cmxSZXBsYWNlU3RhdGUob3JpZ2luYWxIcmVmKTsKY29uc29sZS5sb2coJ+WcsOWdgOW3sui/mOWOnycpOwpgYGAK
+# SYS\_Window class
+
+System / window class
+
+## Signature
+
+```typescript
+class SYS_Window
+```
+
+## Remarks
+
+For security, only limited window navigation and listening support is provided. For more operations, use the iframe window [SYS\_IFrame](./SYS_IFrame.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addEventListener(type, listener, options)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Add an event listener
+
+</td></tr>
+<tr><td>
+
+[getCurrentTheme()](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Get Current theme
+
+</td></tr>
+<tr><td>
+
+[getUrlAnchor()](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Get the URL anchor
+
+</td></tr>
+<tr><td>
+
+[getUrlParam(key)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Get URL parameter
+
+</td></tr>
+<tr><td>
+
+[getViewportSize()](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Get the current viewport size of the page
+
+</td></tr>
+<tr><td>
+
+[hideStartPageQuickStartItems(items)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Hide start page quick start items
+
+</td></tr>
+<tr><td>
+
+[hideStartPageSupportFloatBarItems()](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Hide the start page support information floating components
+
+</td></tr>
+<tr><td>
+
+[open(url, target)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Open a resource window
+
+</td></tr>
+<tr><td>
+
+[openUI(uiName, args)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Open UI window
+
+</td></tr>
+<tr><td>
+
+[removeEventListener(removableObject)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Remove Event listener
+
+</td></tr>
+<tr><td>
+
+[urlPushState(url)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Append new URL history stack information
+
+</td></tr>
+<tr><td>
+
+[urlReplaceState(url)](./SYS_Window.md)
+
+</td><td>
+
+</td><td>
+
+Modify the current URL history stack information
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### addeventlistener
+
+# SYS\_Window.addEventListener() method
+
+Add an event listener
+
+## Signature
+
+```typescript
+function addEventListener(
+	type: ESYS_WindowEventType,
+	listener: (ev: any) => any,
+	options?: ISYS_WindowAddEventListenerOptions,
+): ISYS_WindowEventListenerRemovableObject | undefined;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+type
+
+</td><td>
+
+[ESYS\_WindowEventType](../enums/ESYS_WindowEventType.md)
+
+</td><td>
+
+Event type, current support `blur` `focus`
+
+</td></tr>
+<tr><td>
+
+listener
+
+</td><td>
+
+(ev: any) =&gt; any
+
+</td><td>
+
+Event listener callback
+
+</td></tr>
+<tr><td>
+
+options
+
+</td><td>
+
+[ISYS\_WindowAddEventListenerOptions](../interfaces/ISYS_WindowAddEventListenerOptions.md)
+
+</td><td>
+
+_(Optional)_ Optional parameters
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISYS\_WindowEventListenerRemovableObject](../interfaces/ISYS_WindowEventListenerRemovableObject.md) \| undefined
+
+Event listener method, used to remove the event listener. If it is `undefined`<!-- -->, it means creating the event listener failed
+
+## Remarks
+
+监听直接挂载到原生 window 上，返回的可移除对象可传给 [SYS\_Window.removeEventListener()](./SYS_Window.md) 移除； 同一扩展重复注册相同 type 的监听会被替换（非累积），卸载扩展时注册的原生监听会被自动清理。
+
+## Example
+
+```javascript
+// 示例 1：注册 focus 监听（真实场景由用户切换窗口焦点触发，这里用合成事件模拟）
+const removable = eda.sys_Window.addEventListener('focus', () => {
+	console.log('窗口获得焦点');
+});
+
+// 检查返回的可移除对象，其中的 type 字段记录了监听的事件类型
+console.log('监听注册成功：', removable !== undefined, '，事件类型：', removable.type);
+
+// 模拟一次获得焦点事件，回调同步触发
+window.dispatchEvent(new Event('focus'));
+
+// 注销监听，恢复原状
+eda.sys_Window.removeEventListener(removable);
+console.log('监听已注销');
+```
+
+### getcurrenttheme
+
+# SYS\_Window.getCurrentTheme() method
+
+Get Current theme
+
+## Signature
+
+```typescript
+function getCurrentTheme(): Promise<ESYS_Theme>;
+```
+
+## Returns
+
+Promise&lt;[ESYS\_Theme](../enums/ESYS_Theme.md)<!-- -->&gt;
+
+Current theme
+
+## Remarks
+
+Get the current EDA theme, \*\*light\*\* or \*\*dark\*\*
+
+## Example
+
+```javascript
+// 1. 获取当前主题（异步方法，需要 await）
+const theme = await eda.sys_Window.getCurrentTheme();
+
+// 2. 展示结果
+console.log('当前主题：', theme === 'light' ? '浅色（light）' : '深色（dark）');
+```
+
+### geturlanchor
+
+# SYS\_Window.getUrlAnchor() method
+
+Get the URL anchor
+
+## Signature
+
+```typescript
+function getUrlAnchor(): string;
+```
+
+## Returns
+
+string
+
+URL anchor value
+
+## Example
+
+```javascript
+// 1. 备份当前完整地址（用于演示后还原）
+const originalHref = location.href;
+
+// 2. 写入一个示例锚点（地址栏会临时变成示例锚点）
+eda.sys_Window.urlPushState(`${location.href.split('#')[0]}#嘉立创示例_锚点`);
+
+// 3. 读取锚点（返回的是编码后的字符串，解码后展示）
+const anchor = decodeURIComponent(eda.sys_Window.getUrlAnchor());
+console.log('当前锚点：', anchor);
+
+// 4. 还原原地址，保证编辑器锚点状态不受影响
+eda.sys_Window.urlReplaceState(originalHref);
+console.log('地址已还原');
+```
+
+### geturlparam
+
+# SYS\_Window.getUrlParam() method
+
+Get URL parameter
+
+## Signature
+
+```typescript
+function getUrlParam(key: string): string | null;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+key
+
+</td><td>
+
+string
+
+</td><td>
+
+Parameter name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+string \| null
+
+Parameter value
+
+## Example
+
+```javascript
+// 1. 备份当前完整地址（用于演示后还原）
+const originalHref = location.href;
+
+// 2. 用 URL 对象追加示例参数并写入地址栏
+const url = new URL(location.href);
+url.searchParams.set('嘉立创示例_参数', '演示值');
+eda.sys_Window.urlPushState(url.href);
+
+// 3. 读取刚写入的参数，以及一个不存在的参数
+console.log('参数值：', eda.sys_Window.getUrlParam('嘉立创示例_参数'));
+console.log('不存在的参数返回：', eda.sys_Window.getUrlParam('嘉立创示例_不存在'));
+
+// 4. 还原原地址
+eda.sys_Window.urlReplaceState(originalHref);
+console.log('地址已还原');
+```
+
+### getviewportsize
+
+# SYS\_Window.getViewportSize() method
+
+Get the current viewport size of the page
+
+## Signature
+
+```typescript
+function getViewportSize(): ISYS_ViewportSize;
+```
+
+## Returns
+
+[ISYS\_ViewportSize](../interfaces/ISYS_ViewportSize.md)
+
+Viewport width and height (in pixels)
+
+## Remarks
+
+ADD since EDA v3.2.162
+
+## Example
+
+```javascript
+// 1. 获取视口大小（同步方法，直接取值）
+const size = eda.sys_Window.getViewportSize();
+
+// 2. 展示宽高
+console.log('视口宽：', size.width, 'px，视口高：', size.height, 'px');
+```
+
+### hidestartpagequickstartitems
+
+# SYS\_Window.hideStartPageQuickStartItems() method
+
+Hide start page quick start items
+
+## Signature
+
+```typescript
+function hideStartPageQuickStartItems(items: Array<ESYS_StartPageQuickStartItem>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+items
+
+</td><td>
+
+Array&lt;[ESYS\_StartPageQuickStartItem](../enums/ESYS_StartPageQuickStartItem.md)<!-- -->&gt;
+
+</td><td>
+
+Array of quick start items to hide
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether all items were hidden successfully (`false` is returned if unknown items or already-hidden items exist)
+
+## Remarks
+
+Hide the specified items in the quick start module of the start page
+
+Note 1: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+Note 2: This API is dedicated to the private deployment edition. Calling it in other editions will always `throw Error` ADD since EDA v3.2.162
+
+### hidestartpagesupportfloatbaritems
+
+# SYS\_Window.hideStartPageSupportFloatBarItems() method
+
+Hide the start page support information floating components
+
+## Signature
+
+```typescript
+function hideStartPageSupportFloatBarItems(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether Hide successful
+
+## Remarks
+
+Hide the floating components on the right side of the start page (WeChat, customer service, phone, feedback)
+
+Note 1: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+Note 2: This API is dedicated to the private deployment edition. Calling it in other editions will always `throw Error` ADD since EDA v3.2.162
+
+### open
+
+# SYS\_Window.open() method
+
+Open a resource window
+
+## Signature
+
+```typescript
+function open(url: string, target?: ESYS_WindowOpenTarget): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+url
+
+</td><td>
+
+string
+
+</td><td>
+
+URL or path of the resource to load
+
+</td></tr>
+<tr><td>
+
+target
+
+</td><td>
+
+[ESYS\_WindowOpenTarget](../enums/ESYS_WindowOpenTarget.md)
+
+</td><td>
+
+_(Optional)_ Context target
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 在新标签页打开目标地址（同步方法，无返回值）
+eda.sys_Window.open('http://localhost:49620/health', '_blank');
+
+// 2. 打开的标签页由用户自行关闭
+console.log('已在新标签页打开资源窗口');
+```
+
+### openui
+
+# SYS\_Window.openUI() method
+
+Open UI window
+
+## Signature
+
+```typescript
+function openUI(uiName: string, args?: Record<string, any>): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+uiName
+
+</td><td>
+
+string
+
+</td><td>
+
+UI name
+
+</td></tr>
+<tr><td>
+
+args
+
+</td><td>
+
+Record&lt;string, any&gt;
+
+</td><td>
+
+_(Optional)_ Optional parameter object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+Non-public API usage notice: This API is provided as-is without additional documentation for parameters. Parameters may be changed in a breaking manner in any version without notice.
+
+## Example
+
+```javascript
+// 1. 打开指定名称的内置 UI 窗口（异步方法，需要 await；这里用占位名称演示调用方式）
+await eda.sys_Window.openUI('嘉立创示例_UI窗口');
+
+// 2. 调用完成（未知 uiName 静默无效，不抛错）
+console.log('openUI 调用完成');
+```
+
+### removeeventlistener
+
+# SYS\_Window.removeEventListener() method
+
+Remove Event listener
+
+## Signature
+
+```typescript
+function removeEventListener(removableObject: ISYS_WindowEventListenerRemovableObject): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+removableObject
+
+</td><td>
+
+[ISYS\_WindowEventListenerRemovableObject](../interfaces/ISYS_WindowEventListenerRemovableObject.md)
+
+</td><td>
+
+Window event listener can remove object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先注册一个 blur 监听，拿到可移除对象（removeEventListener 的入参）
+let fired = 0;
+const removable = eda.sys_Window.addEventListener('blur', () => {
+	fired++;
+});
+console.log('已注册 blur 监听，事件类型：', removable.type);
+
+// 2. 移除监听
+eda.sys_Window.removeEventListener(removable);
+
+// 3. 再触发一次失去焦点事件，验证回调不再执行
+window.dispatchEvent(new Event('blur'));
+console.log('移除后回调触发次数：', fired);
+```
+
+### urlpushstate
+
+# SYS\_Window.urlPushState() method
+
+Append new URL history stack information
+
+## Signature
+
+```typescript
+function urlPushState(url: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+url
+
+</td><td>
+
+string
+
+</td><td>
+
+URL
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 备份当前完整地址
+const originalHref = location.href;
+
+// 2. 追加一条带示例锚点的新历史记录
+eda.sys_Window.urlPushState(`${location.href.split('#')[0]}#嘉立创示例_新状态`);
+
+// 3. 验证地址栏已更新为新的锚点
+console.log('追加后的锚点：', decodeURIComponent(eda.sys_Window.getUrlAnchor()));
+
+// 4. 还原地址栏
+eda.sys_Window.urlReplaceState(originalHref);
+console.log('地址已还原');
+```
+
+### urlreplacestate
+
+# SYS\_Window.urlReplaceState() method
+
+Modify the current URL history stack information
+
+## Signature
+
+```typescript
+function urlReplaceState(url: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+url
+
+</td><td>
+
+string
+
+</td><td>
+
+URL
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 备份当前完整地址
+const originalHref = location.href;
+
+// 2. 把当前历史记录的地址改写为带示例锚点的地址
+eda.sys_Window.urlReplaceState(`${location.href.split('#')[0]}#嘉立创示例_替换状态`);
+
+// 3. 验证改写生效（getUrlAnchor 返回编码后的锚点，解码后展示）
+console.log('改写后的锚点：', decodeURIComponent(eda.sys_Window.getUrlAnchor()));
+
+// 4. 改回原地址（replaceState 不新增历史记录，此处完全还原）
+eda.sys_Window.urlReplaceState(originalHref);
+console.log('地址已还原');
+```

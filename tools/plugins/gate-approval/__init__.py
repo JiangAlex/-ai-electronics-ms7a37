@@ -1,1 +1,110 @@
-IiIiZ2F0ZS1hcHByb3ZhbDogb3duZXItb25seSBgL2dhdGVgIGNvbW1hbmQgZm9yIHRoZSBUZWxlZ3JhbSBncm91cC4KCiAgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBzaG93ICAgIDxwcm9qZWN0PiA8RzAtRzY+CiAgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBhcHByb3ZlIDxwcm9qZWN0PiA8RzAtRzY+IFstLWZvcmNlXQogIEBUd1BhUGEwMl9ib3QgL2dhdGUgc3RhdHVzICA8cHJvamVjdD4KICBAVHdQYVBhMDJfYm90IC9nYXRlIHJldm9rZSAgPHByb2plY3Q+IDxHMC1HNj4gICAodW5kbyBhIFBNIG9yIG93bmVyIGFwcHJvdmFsOyBsYXRlciBnYXRlcyB0b28pCgpTaW5jZSAyMDI2LTEyLTEwIHRoZSBQTSBtYXkgYWxzbyBhcHByb3ZlIEcwLUc1IGl0c2VsZiAoZ2F0ZV9hcHByb3ZlLnB5IHBtLWFwcHJvdmUpIGFuZApyZXBvcnRzIHRvIHRoZSBvd25lcjsgdGhpcyBjb21tYW5kIHN0YXlzIG93bmVyLW9ubHkuCgpSdW5zIGluIHRoZSBQTSAob3JnYXJjaCkgZ2F0ZXdheSBhcyBhIGBwcmVfZ2F0ZXdheV9kaXNwYXRjaGAgaG9vaywgYmVmb3JlIHRoZQpMTE0gYW5kIGJlZm9yZSB0aGUgYnVpbHQtaW4gY29tbWFuZCB0YWJsZS4gVGhlIHNlbmRlcidzIFRlbGVncmFtIHVzZXIgaWQgbXVzdAplcXVhbCB0aGUgb3duZXIgaWQ7IGJvdHMgYW5kIG90aGVyIHVzZXJzIGFyZSBpZ25vcmVkIHNpbGVudGx5LiBUaGUgYXBwcm92YWwKaXRzZWxmIGlzIHRvb2xzL3NjcmlwdHMvZ2F0ZV9hcHByb3ZlLnB5OmFwcHJvdmUodmlhPSJ0ZWxlZ3JhbSIpLCBzbyBHQVRFUy5tZCwKbG9ncy9nYXRlX2FwcHJvdmFscy5qc29ubCBhbmQgdGhlIGdpdCBjb21taXQgYXJlIGlkZW50aWNhbCB0byBDTEkgYXBwcm92YWxzLgoKYC9nYXRlYCAobm90IGAvYXBwcm92ZWApIGJlY2F1c2UgYC9hcHByb3ZlYCBpcyBIZXJtZXMnIGJ1aWx0LWluIGRhbmdlcm91cy1jb21tYW5kCmFwcHJvdmFsIGFuZCBtdXN0IGtlZXAgd29ya2luZy4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhc3luY2lvCmltcG9ydCBpbXBvcnRsaWIudXRpbAppbXBvcnQgbG9nZ2luZwppbXBvcnQgb3MKaW1wb3J0IHNobGV4CmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKbG9nZ2VyID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgpPV05FUl9URUxFR1JBTV9JRCA9ICIxMDkyOTQ0NTkzIgpHQVRFX1NDUklQVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdIC8gInNjcmlwdHMiIC8gImdhdGVfYXBwcm92ZS5weSIKVVNBR0UgPSAoIueUqOazle+8mlxuQFR3UGFQYTAyX2JvdCAvZ2F0ZSBzaG93IDzlsIjmoYg+IDxHMOKAk0c2PuOAgO+8iOWFiOeci+mAmeasoeacg+aJueWHhuS7gOm6vO+8iVxuIgogICAgICAgICAiQFR3UGFQYTAyX2JvdCAvZ2F0ZSBhcHByb3ZlIDzlsIjmoYg+IDxHMOKAk0c2PiBbLS1mb3JjZV1cbiIKICAgICAgICAgIkBUd1BhUGEwMl9ib3QgL2dhdGUgc3RhdHVzIDzlsIjmoYg+XG4iCiAgICAgICAgICJAVHdQYVBhMDJfYm90IC9nYXRlIHJldm9rZSA85bCI5qGIPiA8RzDigJNHNj7jgIDvvIjmkqTpirfmibnlh4bvvIzkuYvlvoznmoTpl5zljaHkuIDotbfmlLnlm57lvoXmibnlh4bvvIkiKQoKCmRlZiBfbG9hZF9nYXRlX21vZHVsZSgpOgogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJnYXRlX2FwcHJvdmUiLCBHQVRFX1NDUklQVCkKICAgIG1vZCA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKICAgIHNwZWMubG9hZGVyLmV4ZWNfbW9kdWxlKG1vZCkKICAgIHJldHVybiBtb2QKCgpkZWYgX3J1bihhcmdzOiBsaXN0W3N0cl0sIGV2aWRlbmNlOiBkaWN0KSAtPiBzdHI6CiAgICBnbSA9IF9sb2FkX2dhdGVfbW9kdWxlKCkgICMgcmVsb2FkIGVhY2ggdGltZSBzbyBzY3JpcHQgZml4ZXMgYXBwbHkgd2l0aG91dCByZXN0YXJ0CiAgICB0cnk6CiAgICAgICAgaWYgbGVuKGFyZ3MpID09IDIgYW5kIGFyZ3NbMF0gPT0gInN0YXR1cyI6CiAgICAgICAgICAgIHJldHVybiBnbS5zdGF0dXMoYXJnc1sxXSkKICAgICAgICBpZiBsZW4oYXJncykgPT0gMyBhbmQgYXJnc1swXSA9PSAic2hvdyI6CiAgICAgICAgICAgIHJldHVybiBnbS5zaG93KGFyZ3NbMV0sIGFyZ3NbMl0pCiAgICAgICAgaWYgbGVuKGFyZ3MpID09IDMgYW5kIGFyZ3NbMF0gPT0gInJldm9rZSI6CiAgICAgICAgICAgIHJldHVybiBnbS5yZXZva2UoYXJnc1sxXSwgYXJnc1syXSwgdmlhPSJ0ZWxlZ3JhbSIsIGV2aWRlbmNlPWV2aWRlbmNlKQogICAgICAgIGlmIGxlbihhcmdzKSBpbiAoMywgNCkgYW5kIGFyZ3NbMF0gPT0gImFwcHJvdmUiIGFuZCAobGVuKGFyZ3MpID09IDMgb3IgYXJnc1szXSA9PSAiLS1mb3JjZSIpOgogICAgICAgICAgICByZXR1cm4gZ20uYXBwcm92ZShhcmdzWzFdLCBhcmdzWzJdLCB2aWE9InRlbGVncmFtIiwgZXZpZGVuY2U9ZXZpZGVuY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvcmNlPWxlbihhcmdzKSA9PSA0KQogICAgICAgIHJldHVybiBVU0FHRQogICAgZXhjZXB0IGdtLkdhdGVFcnJvciBhcyBlOgogICAgICAgIHJldHVybiBmIuKdjCB7ZX0iCgoKYXN5bmMgZGVmIF9oYW5kbGUoZ2F0ZXdheSwgZXZlbnQsIGFyZ3M6IGxpc3Rbc3RyXSwgZXZpZGVuY2U6IGRpY3QpIC0+IE5vbmU6CiAgICBzb3VyY2UgPSBldmVudC5zb3VyY2UKICAgIGxvb3AgPSBhc3luY2lvLmdldF9ydW5uaW5nX2xvb3AoKQogICAgdHJ5OgogICAgICAgIHRleHQgPSBhd2FpdCBsb29wLnJ1bl9pbl9leGVjdXRvcihOb25lLCBfcnVuLCBhcmdzLCBldmlkZW5jZSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBsb2dnZXIuZXhjZXB0aW9uKCJnYXRlLWFwcHJvdmFsIGZhaWxlZCIpCiAgICAgICAgdGV4dCA9IGYi4p2MIOWft+ihjOWkseaVl++8mnt0eXBlKGUpLl9fbmFtZV9ffSIKICAgIHRyeToKICAgICAgICBhZGFwdGVyID0gZ2F0ZXdheS5fYWRhcHRlcl9mb3Jfc291cmNlKHNvdXJjZSkKICAgICAgICBtZXRhID0gZ2F0ZXdheS5fdGhyZWFkX21ldGFkYXRhX2Zvcl9zb3VyY2Uoc291cmNlKQogICAgICAgIGF3YWl0IGFkYXB0ZXIuc2VuZChzb3VyY2UuY2hhdF9pZCwgdGV4dCwgcmVwbHlfdG89ZXZlbnQubWVzc2FnZV9pZCwgbWV0YWRhdGE9bWV0YSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgbG9nZ2VyLmV4Y2VwdGlvbigiZ2F0ZS1hcHByb3ZhbCByZXBseSBmYWlsZWQiKQoKCmRlZiBnYXRlX2hvb2soZXZlbnQsIGdhdGV3YXk9Tm9uZSwgKiprd2FyZ3MpOgogICAgdHJ5OgogICAgICAgIGlmIG5vdCBldmVudC5pc19jb21tYW5kKCkgb3IgZXZlbnQuZ2V0X2NvbW1hbmQoKSAhPSAiZ2F0ZSI6CiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBOb25lCiAgICBzb3VyY2UgPSBnZXRhdHRyKGV2ZW50LCAic291cmNlIiwgTm9uZSkKICAgIHBsYXRmb3JtID0gZ2V0YXR0cihnZXRhdHRyKHNvdXJjZSwgInBsYXRmb3JtIiwgTm9uZSksICJ2YWx1ZSIsIE5vbmUpCiAgICBpZiBzb3VyY2UgaXMgTm9uZSBvciBwbGF0Zm9ybSAhPSAidGVsZWdyYW0iIG9yIGdhdGV3YXkgaXMgTm9uZToKICAgICAgICByZXR1cm4gTm9uZQogICAgdXNlcl9pZCA9IHN0cihnZXRhdHRyKHNvdXJjZSwgInVzZXJfaWQiLCAiIikgb3IgIiIpCiAgICBpZiBnZXRhdHRyKHNvdXJjZSwgImlzX2JvdCIsIEZhbHNlKSBvciB1c2VyX2lkICE9IE9XTkVSX1RFTEVHUkFNX0lEOgogICAgICAgIGxvZ2dlci53YXJuaW5nKCJnYXRlLWFwcHJvdmFsOiBpZ25vcmVkIC9nYXRlIGZyb20gbm9uLW93bmVyIHVzZXJfaWQ9JXMgaXNfYm90PSVzIiwKICAgICAgICAgICAgICAgICAgICAgICB1c2VyX2lkLCBnZXRhdHRyKHNvdXJjZSwgImlzX2JvdCIsIEZhbHNlKSkKICAgICAgICByZXR1cm4geyJhY3Rpb24iOiAic2tpcCIsICJyZWFzb24iOiAiZ2F0ZS1hcHByb3ZhbDpub3Qtb3duZXIifQogICAgaG9tZSA9IG9zLmVudmlyb24uZ2V0KCJURUxFR1JBTV9IT01FX0NIQU5ORUwiKQogICAgaWYgaG9tZSBhbmQgc3RyKHNvdXJjZS5jaGF0X2lkKSAhPSBob21lOgogICAgICAgIHJldHVybiB7ImFjdGlvbiI6ICJza2lwIiwgInJlYXNvbiI6ICJnYXRlLWFwcHJvdmFsOndyb25nLWNoYXQifQogICAgdHJ5OgogICAgICAgIGFyZ3MgPSBzaGxleC5zcGxpdChldmVudC5nZXRfY29tbWFuZF9hcmdzKCkgb3IgIiIpCiAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICBhcmdzID0gW10KICAgIGV2aWRlbmNlID0geyJ0ZWxlZ3JhbV91c2VyX2lkIjogdXNlcl9pZCwgInRlbGVncmFtX2NoYXRfaWQiOiBzdHIoc291cmNlLmNoYXRfaWQpLAogICAgICAgICAgICAgICAgInRlbGVncmFtX3RocmVhZF9pZCI6IHN0cihzb3VyY2UudGhyZWFkX2lkIG9yICIiKSwKICAgICAgICAgICAgICAgICJ0ZWxlZ3JhbV9tZXNzYWdlX2lkIjogc3RyKGV2ZW50Lm1lc3NhZ2VfaWQgb3IgIiIpfQogICAgYXN5bmNpby5nZXRfcnVubmluZ19sb29wKCkuY3JlYXRlX3Rhc2soX2hhbmRsZShnYXRld2F5LCBldmVudCwgYXJncywgZXZpZGVuY2UpKQogICAgbG9nZ2VyLmluZm8oImdhdGUtYXBwcm92YWw6IG93bmVyIC9nYXRlICVzIiwgIiAiLmpvaW4oYXJncylbOjEyMF0pCiAgICByZXR1cm4geyJhY3Rpb24iOiAic2tpcCIsICJyZWFzb24iOiAiZ2F0ZS1hcHByb3ZhbDpoYW5kbGVkIn0KCgpkZWYgcmVnaXN0ZXIoY3R4KToKICAgIGN0eC5yZWdpc3Rlcl9ob29rKCJwcmVfZ2F0ZXdheV9kaXNwYXRjaCIsIGdhdGVfaG9vaykK
+"""gate-approval: owner-only `/gate` command for the Telegram group.
+
+  @TwPaPa02_bot /gate show    <project> <G0-G6>
+  @TwPaPa02_bot /gate approve <project> <G0-G6> [--force]
+  @TwPaPa02_bot /gate status  <project>
+  @TwPaPa02_bot /gate revoke  <project> <G0-G6>   (undo a PM or owner approval; later gates too)
+
+Since 2026-12-10 the PM may also approve G0-G5 itself (gate_approve.py pm-approve) and
+reports to the owner; this command stays owner-only.
+
+Runs in the PM (orgarch) gateway as a `pre_gateway_dispatch` hook, before the
+LLM and before the built-in command table. The sender's Telegram user id must
+equal the owner id; bots and other users are ignored silently. The approval
+itself is tools/scripts/gate_approve.py:approve(via="telegram"), so GATES.md,
+logs/gate_approvals.jsonl and the git commit are identical to CLI approvals.
+
+`/gate` (not `/approve`) because `/approve` is Hermes' built-in dangerous-command
+approval and must keep working.
+"""
+from __future__ import annotations
+
+import asyncio
+import importlib.util
+import logging
+import os
+import shlex
+from pathlib import Path
+
+logger = logging.getLogger(__name__)
+
+OWNER_TELEGRAM_ID = "1092944593"
+GATE_SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "gate_approve.py"
+USAGE = ("用法：\n@TwPaPa02_bot /gate show <專案> <G0–G6>　（先看這次會批准什麼）\n"
+         "@TwPaPa02_bot /gate approve <專案> <G0–G6> [--force]\n"
+         "@TwPaPa02_bot /gate status <專案>\n"
+         "@TwPaPa02_bot /gate revoke <專案> <G0–G6>　（撤銷批准，之後的關卡一起改回待批准）")
+
+
+def _load_gate_module():
+    spec = importlib.util.spec_from_file_location("gate_approve", GATE_SCRIPT)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _run(args: list[str], evidence: dict) -> str:
+    gm = _load_gate_module()  # reload each time so script fixes apply without restart
+    try:
+        if len(args) == 2 and args[0] == "status":
+            return gm.status(args[1])
+        if len(args) == 3 and args[0] == "show":
+            return gm.show(args[1], args[2])
+        if len(args) == 3 and args[0] == "revoke":
+            return gm.revoke(args[1], args[2], via="telegram", evidence=evidence)
+        if len(args) in (3, 4) and args[0] == "approve" and (len(args) == 3 or args[3] == "--force"):
+            return gm.approve(args[1], args[2], via="telegram", evidence=evidence,
+                              force=len(args) == 4)
+        return USAGE
+    except gm.GateError as e:
+        return f"❌ {e}"
+
+
+async def _handle(gateway, event, args: list[str], evidence: dict) -> None:
+    source = event.source
+    loop = asyncio.get_running_loop()
+    try:
+        text = await loop.run_in_executor(None, _run, args, evidence)
+    except Exception as e:
+        logger.exception("gate-approval failed")
+        text = f"❌ 執行失敗：{type(e).__name__}"
+    try:
+        adapter = gateway._adapter_for_source(source)
+        meta = gateway._thread_metadata_for_source(source)
+        await adapter.send(source.chat_id, text, reply_to=event.message_id, metadata=meta)
+    except Exception:
+        logger.exception("gate-approval reply failed")
+
+
+def gate_hook(event, gateway=None, **kwargs):
+    try:
+        if not event.is_command() or event.get_command() != "gate":
+            return None
+    except Exception:
+        return None
+    source = getattr(event, "source", None)
+    platform = getattr(getattr(source, "platform", None), "value", None)
+    if source is None or platform != "telegram" or gateway is None:
+        return None
+    user_id = str(getattr(source, "user_id", "") or "")
+    if getattr(source, "is_bot", False) or user_id != OWNER_TELEGRAM_ID:
+        logger.warning("gate-approval: ignored /gate from non-owner user_id=%s is_bot=%s",
+                       user_id, getattr(source, "is_bot", False))
+        return {"action": "skip", "reason": "gate-approval:not-owner"}
+    home = os.environ.get("TELEGRAM_HOME_CHANNEL")
+    if home and str(source.chat_id) != home:
+        return {"action": "skip", "reason": "gate-approval:wrong-chat"}
+    try:
+        args = shlex.split(event.get_command_args() or "")
+    except ValueError:
+        args = []
+    evidence = {"telegram_user_id": user_id, "telegram_chat_id": str(source.chat_id),
+                "telegram_thread_id": str(source.thread_id or ""),
+                "telegram_message_id": str(event.message_id or "")}
+    asyncio.get_running_loop().create_task(_handle(gateway, event, args, evidence))
+    logger.info("gate-approval: owner /gate %s", " ".join(args)[:120])
+    return {"action": "skip", "reason": "gate-approval:handled"}
+
+
+def register(ctx):
+    ctx.register_hook("pre_gateway_dispatch", gate_hook)

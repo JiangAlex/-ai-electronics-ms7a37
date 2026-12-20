@@ -1,1 +1,151 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xSZXN1bHQgaW50ZXJmYWNlCgrmqKHlnZfnrKblj7fmlL7nva7nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xSZXN1bHQgZXh0ZW5kcyBJU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZFJlc3VsdApgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRSZXN1bHRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRSZXN1bHQubWQpCgojIyBSZW1hcmtzCgpgZGVzaWduYXRvcmAg55Sx57yW6L6R5Zmo5oyJ55So5oi35YGP5aW95YiG6YWN77yM5pyq6Ieq5Yqo5YiG6YWN5pe25Li656m65a2X56ym5Liy77yM5LiN5Luj6KGo5pS+572u5aSx6LSlCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NiYlV1aWRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWunumZheiQveW6k+eahOaooeWdl+W3peeoiyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGFuZGluZ0xpYnJhcnlVdWlkXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiU3ltYm9sUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmqKHlnZflrp7pmYXokL3lupPnmoTlupMgVVVJRO+8iOaooeWdl+Wni+e7iOWvvOWFpeW9k+WJjeW3peeoi+W6k++8jOWboOatpOS4uuW3peeoiyBVVUlE77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kdWxlTmFtZV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYlN5bWJvbFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5qih5Z2X5ZCN77yI6JC95bqT5ZCO55qE5a6e6ZmF5ZCN77yJCgpgUkVOQU1FYCDml7blkKvmlrDlop7nmoQgYDzluo/lj7c+YCDlkI7nvIDvvJvlpI3nlKjlt6XnqIvlupPlt7LmnInmqKHlnZfml7bov5Tlm57lt6XnqIvlupPkuK3nmoTlkI3lrZcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xVdWlkXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiU3ltYm9sUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrkvb/nlKjnmoTmqKHlnZfnrKblj7fmlofmoaMgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjYmJ1dWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYlN5bWJvbFJlc3VsdC5jYmJVdWlkIHByb3BlcnR5Cgrlrp7pmYXokL3lupPnmoTmqKHlnZflt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNiYlV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbGFuZGluZ2xpYnJhcnl1dWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYlN5bWJvbFJlc3VsdC5sYW5kaW5nTGlicmFyeVV1aWQgcHJvcGVydHkKCuaooeWdl+WunumZheiQveW6k+eahOW6kyBVVUlE77yI5qih5Z2X5aeL57uI5a+85YWl5b2T5YmN5bel56iL5bqT77yM5Zug5q2k5Li65bel56iLIFVVSUTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYW5kaW5nTGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbW9kdWxlbmFtZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xSZXN1bHQubW9kdWxlTmFtZSBwcm9wZXJ0eQoK5qih5Z2X5ZCN77yI6JC95bqT5ZCO55qE5a6e6ZmF5ZCN77yJCgpgUkVOQU1FYCDml7blkKvmlrDlop7nmoQgYDzluo/lj7c+YCDlkI7nvIDvvJvlpI3nlKjlt6XnqIvlupPlt7LmnInmqKHlnZfml7bov5Tlm57lt6XnqIvlupPkuK3nmoTlkI3lrZcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptb2R1bGVOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHN5bWJvbHV1aWQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiU3ltYm9sUmVzdWx0LnN5bWJvbFV1aWQgcHJvcGVydHkKCuS9v+eUqOeahOaooeWdl+espuWPt+aWh+ahoyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sVXVpZDogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePrimitiveComponentCbbSymbolResult interface
+
+模块符号放置结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentCbbSymbolResult extends ISCH_SourcePrimitiveComponentAddResult
+```
+**Extends:** [ISCH\_SourcePrimitiveComponentAddResult](./ISCH_SourcePrimitiveComponentAddResult.md)
+
+## Remarks
+
+`designator` 由编辑器按用户偏好分配，未自动分配时为空字符串，不代表放置失败
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./ISCH_SourcePrimitiveComponentCbbSymbolResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+实际落库的模块工程 UUID
+
+</td></tr>
+<tr><td>
+
+[landingLibraryUuid](./ISCH_SourcePrimitiveComponentCbbSymbolResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+模块实际落库的库 UUID（模块始终导入当前工程库，因此为工程 UUID）
+
+</td></tr>
+<tr><td>
+
+[moduleName](./ISCH_SourcePrimitiveComponentCbbSymbolResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+模块名（落库后的实际名）
+
+`RENAME` 时含新增的 `<序号>` 后缀；复用工程库已有模块时返回工程库中的名字
+
+</td></tr>
+<tr><td>
+
+[symbolUuid](./ISCH_SourcePrimitiveComponentCbbSymbolResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+使用的模块符号文档 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolResult.cbbUuid property
+
+实际落库的模块工程 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### landinglibraryuuid
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolResult.landingLibraryUuid property
+
+模块实际落库的库 UUID（模块始终导入当前工程库，因此为工程 UUID）
+
+## Signature
+
+```typescript
+landingLibraryUuid: string;
+```
+
+### modulename
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolResult.moduleName property
+
+模块名（落库后的实际名）
+
+`RENAME` 时含新增的 `<序号>` 后缀；复用工程库已有模块时返回工程库中的名字
+
+## Signature
+
+```typescript
+moduleName: string;
+```
+
+### symboluuid
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolResult.symbolUuid property
+
+使用的模块符号文档 UUID
+
+## Signature
+
+```typescript
+symbolUuid: string;
+```

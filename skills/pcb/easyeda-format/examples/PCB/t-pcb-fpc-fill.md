@@ -1,1 +1,15 @@
-IyBUUGNiRnBjRmlsbCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiRlBDX0ZJTEwiLCJ0aWNrZXQiOjEzMiwiaWQiOiI0YjgxYzZjNDdlNDZkNjZkIn18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsImxheWVySWQiOjU4LCJtYXRlcmlhbCI6IlBvbHlpbWlkZSIsInRoaWNrbmVzcyI6MC4yLCJwYXRoIjpbWyJSIiwtMTk4NSwtMjY5MCwyMzMwLDM3MTAsMCwwXV0sImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6LTF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9mcGNfZmlsbC5tZCkKCg==
+# TPcbFpcFill 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"FPC_FILL","ticket":132,"id":"4b81c6c47e46d66d"}||{"partitionId":"","groupId":"0","layerId":58,"material":"Polyimide","thickness":0.2,"path":[["R",-1985,-2690,2330,3710,0,0]],"locked":false,"zIndex":-1}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/fpc_fill.md)
+

@@ -1,1 +1,227 @@
-IyBJUENCXF9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YSBpbnRlcmZhY2UKCuiHquWKqOW4g+WxgOW8leaTjuW9k+WJjei/reS7o+mYtuauteeahOacgOS8mOinowoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX0F1dG9MYXlvdXRJdGVyYXRpb25EYXRhCmBgYAoKIyMgUmVtYXJrcwoK6YCP5Lyg5biD5bGA5byV5pOO5q+P5qyh6L+t5Luj5LiK5oql55qE5pyA5LyY6Kej5qC85byP5YyW5pWw5o2uCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvYXJkT3V0bGluZT9dKC4vSVBDQl9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp1bmtub3duCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDovrnmoYbmlbDmja4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjb21wb25lbnRzP10oLi9JUENCX0F1dG9MYXlvdXRJdGVyYXRpb25EYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnVua25vd24KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFg+S7tuaVsOaNru+8iGRlc2lnbmF0b3Ig4oaSIOS9jee9ri/op5LluqbmmKDlsITvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaW5pc2g/XSguL0lQQ0JfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5a6M5oiQCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZml0bmVzcz9dKC4vSVBDQl9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEdBIOmAguW6lOW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dlbmVyYXRpb24/XSguL0lQQ0JfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvZPliY3ku6PmlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZW5lcmF0aW9uc051bT9dKC4vSVBDQl9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaAu+S7o+aVsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2dyZXNzP10oLi9JUENCX0F1dG9MYXlvdXRJdGVyYXRpb25EYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5b2T5YmN6L+b5bqmIFxbMCwgMVxdCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvYXJkb3V0bGluZQoKIyBJUENCXF9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YS5ib2FyZE91dGxpbmUgcHJvcGVydHkKCui+ueahhuaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkT3V0bGluZT86IHVua25vd247CmBgYAoKIyMjIGNvbXBvbmVudHMKCiMgSVBDQlxfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEuY29tcG9uZW50cyBwcm9wZXJ0eQoK5YWD5Lu25pWw5o2u77yIZGVzaWduYXRvciDihpIg5L2N572uL+inkuW6puaYoOWwhO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbXBvbmVudHM/OiB1bmtub3duOwpgYGAKCiMjIyBmaW5pc2gKCiMgSVBDQlxfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEuZmluaXNoIHByb3BlcnR5CgrmmK/lkKblrozmiJAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaW5pc2g/OiBib29sZWFuOwpgYGAKCiMjIyBmaXRuZXNzCgojIElQQ0JcX0F1dG9MYXlvdXRJdGVyYXRpb25EYXRhLmZpdG5lc3MgcHJvcGVydHkKCkdBIOmAguW6lOW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpdG5lc3M/OiBudW1iZXI7CmBgYAoKIyMjIGdlbmVyYXRpb24KCiMgSVBDQlxfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEuZ2VuZXJhdGlvbiBwcm9wZXJ0eQoK5b2T5YmN5Luj5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2VuZXJhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgZ2VuZXJhdGlvbnNudW0KCiMgSVBDQlxfQXV0b0xheW91dEl0ZXJhdGlvbkRhdGEuZ2VuZXJhdGlvbnNOdW0gcHJvcGVydHkKCuaAu+S7o+aVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdlbmVyYXRpb25zTnVtPzogbnVtYmVyOwpgYGAKCiMjIyBwcm9ncmVzcwoKIyBJUENCXF9BdXRvTGF5b3V0SXRlcmF0aW9uRGF0YS5wcm9ncmVzcyBwcm9wZXJ0eQoK5b2T5YmN6L+b5bqmIFxbMCwgMVxdCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvZ3Jlc3M/OiBudW1iZXI7CmBgYAo=
+# IPCB\_AutoLayoutIterationData interface
+
+自动布局引擎当前迭代阶段的最优解
+
+## Signature
+
+```typescript
+interface IPCB_AutoLayoutIterationData
+```
+
+## Remarks
+
+透传布局引擎每次迭代上报的最优解格式化数据
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardOutline?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+unknown
+
+</td><td>
+
+_(Optional)_ 边框数据
+
+</td></tr>
+<tr><td>
+
+[components?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+unknown
+
+</td><td>
+
+_(Optional)_ 元件数据（designator → 位置/角度映射）
+
+</td></tr>
+<tr><td>
+
+[finish?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否完成
+
+</td></tr>
+<tr><td>
+
+[fitness?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ GA 适应度
+
+</td></tr>
+<tr><td>
+
+[generation?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 当前代数
+
+</td></tr>
+<tr><td>
+
+[generationsNum?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 总代数
+
+</td></tr>
+<tr><td>
+
+[progress?](./IPCB_AutoLayoutIterationData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 当前进度 \[0, 1\]
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardoutline
+
+# IPCB\_AutoLayoutIterationData.boardOutline property
+
+边框数据
+
+## Signature
+
+```typescript
+boardOutline?: unknown;
+```
+
+### components
+
+# IPCB\_AutoLayoutIterationData.components property
+
+元件数据（designator → 位置/角度映射）
+
+## Signature
+
+```typescript
+components?: unknown;
+```
+
+### finish
+
+# IPCB\_AutoLayoutIterationData.finish property
+
+是否完成
+
+## Signature
+
+```typescript
+finish?: boolean;
+```
+
+### fitness
+
+# IPCB\_AutoLayoutIterationData.fitness property
+
+GA 适应度
+
+## Signature
+
+```typescript
+fitness?: number;
+```
+
+### generation
+
+# IPCB\_AutoLayoutIterationData.generation property
+
+当前代数
+
+## Signature
+
+```typescript
+generation?: number;
+```
+
+### generationsnum
+
+# IPCB\_AutoLayoutIterationData.generationsNum property
+
+总代数
+
+## Signature
+
+```typescript
+generationsNum?: number;
+```
+
+### progress
+
+# IPCB\_AutoLayoutIterationData.progress property
+
+当前进度 \[0, 1\]
+
+## Signature
+
+```typescript
+progress?: number;
+```

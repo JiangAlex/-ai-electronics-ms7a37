@@ -1,1 +1,281 @@
-IyBJUE5MXF9JbWFnZURhdGEgaW50ZXJmYWNlCgrlm77niYflm77lhYPmlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9JbWFnZURhdGEKYGBgCgojIyBSZW1hcmtzCgrlm77niYflhoXlrrnvvIhkYXRhIFVSTO+8iee7jyBgY29udGVudGAg5a2X5q616ZqP6L+U5Zue5pWw5o2u5pC65bim77ybYHhgIC8gYHlgIC8gYHdpZHRoYCAvIGBoZWlnaHRgIC8gYHJvdGF0aW9uYCDkuLrnlLHlhoXmoLggbWF0cml4IOWPjeaOqOeahFwqXCrmnKrml4vovazlupXluqfor63kuYlcKlwq77yM5LiO5Yib5bu6IC8g5L+u5pS55YWl5Y+C5ZCM5ZCRCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbnRlbnQ/XSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Zu+54mH5YaF5a6577yIZGF0YSBVUkwg5a2X56ym5Liy77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGVpZ2h0XSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnKrml4vovazlupXluqfpq5jluqbvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVyXSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlm77lsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JUE5MX0ltYWdlRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zu+5YWDIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlTG9ja10oLi9JUE5MX0ltYWdlRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uXSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrml4vovazop5LluqbvvIjluqbvvIznu5XlupXluqfkuK3lv4PpgIbml7bpkojkuLrmraPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aF0oLi9JUE5MX0ltYWdlRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pyq5peL6L2s5bqV5bqn5a695bqm77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnKrml4vovazlupXluqflt6bkuIrop5IgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5XSguL0lQTkxfSW1hZ2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnKrml4vovazlupXluqflt6bkuIrop5IgWSDlnZDmoIfvvIjnrJvljaHlsJTlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29udGVudAoKIyBJUE5MXF9JbWFnZURhdGEuY29udGVudCBwcm9wZXJ0eQoK5Zu+54mH5YaF5a6577yIZGF0YSBVUkwg5a2X56ym5Liy77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29udGVudD86IHN0cmluZzsKYGBgCgojIyMgaGVpZ2h0CgojIElQTkxcX0ltYWdlRGF0YS5oZWlnaHQgcHJvcGVydHkKCuacquaXi+i9rOW6leW6p+mrmOW6pu+8iHB477yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIGxheWVyCgojIElQTkxcX0ltYWdlRGF0YS5sYXllciBwcm9wZXJ0eQoK5Zu+5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI6IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBOTFxfSW1hZ2VEYXRhLnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQTkxcX0ltYWdlRGF0YS5wcmltaXRpdmVMb2NrIHByb3BlcnR5CgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrOiBib29sZWFuOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJUE5MXF9JbWFnZURhdGEucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pu+8iOW6pu+8jOe7leW6leW6p+S4reW/g+mAhuaXtumSiOS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElQTkxcX0ltYWdlRGF0YS53aWR0aCBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn5a695bqm77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElQTkxcX0ltYWdlRGF0YS54IHByb3BlcnR5CgrmnKrml4vovazlupXluqflt6bkuIrop5IgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4OiBudW1iZXI7CmBgYAoKIyMjIHkKCiMgSVBOTFxfSW1hZ2VEYXRhLnkgcHJvcGVydHkKCuacquaXi+i9rOW6leW6p+W3puS4iuinkiBZIOWdkOagh++8iOesm+WNoeWwlOWQkeS4iuS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk6IG51bWJlcjsKYGBgCg==
+# IPNL\_ImageData interface
+
+图片图元数据
+
+## Signature
+
+```typescript
+interface IPNL_ImageData
+```
+
+## Remarks
+
+图片内容（data URL）经 `content` 字段随返回数据携带；`x` / `y` / `width` / `height` / `rotation` 为由内核 matrix 反推的\*\*未旋转底座语义\*\*，与创建 / 修改入参同向
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[content?](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 图片内容（data URL 字符串）
+
+</td></tr>
+<tr><td>
+
+[height](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座高度（px）
+
+</td></tr>
+<tr><td>
+
+[layer](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+图层
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+<tr><td>
+
+[primitiveLock](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否锁定
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+旋转角度（度，绕底座中心逆时针为正）
+
+</td></tr>
+<tr><td>
+
+[width](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座宽度（px）
+
+</td></tr>
+<tr><td>
+
+[x](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座左上角 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./IPNL_ImageData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### content
+
+# IPNL\_ImageData.content property
+
+图片内容（data URL 字符串）
+
+## Signature
+
+```typescript
+content?: string;
+```
+
+### height
+
+# IPNL\_ImageData.height property
+
+未旋转底座高度（px）
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### layer
+
+# IPNL\_ImageData.layer property
+
+图层
+
+## Signature
+
+```typescript
+layer: number;
+```
+
+### primitiveid
+
+# IPNL\_ImageData.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### primitivelock
+
+# IPNL\_ImageData.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock: boolean;
+```
+
+### rotation
+
+# IPNL\_ImageData.rotation property
+
+旋转角度（度，绕底座中心逆时针为正）
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### width
+
+# IPNL\_ImageData.width property
+
+未旋转底座宽度（px）
+
+## Signature
+
+```typescript
+width: number;
+```
+
+### x
+
+# IPNL\_ImageData.x property
+
+未旋转底座左上角 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPNL\_ImageData.y property
+
+未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+y: number;
+```

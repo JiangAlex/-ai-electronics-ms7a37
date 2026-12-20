@@ -1,1 +1,103 @@
-IyBFeGVjdXRlZCBpbnNpZGUgRnJlZUNBRCAoZnJlZWNhZC5jbWQpIGJ5IGZyZWVjYWRfY2hlY2sucHkuIERvIG5vdCBydW4gZGlyZWN0bHkuCiMgUmVhZHMgdGhlIGpvYiBKU09OIG5hbWVkIGJ5ICRBSUVfRkNfSk9CLCB3cml0ZXMgdGhlIHJlc3VsdCBKU09OIG5leHQgdG8gaXQuCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgdHJhY2ViYWNrCgppbXBvcnQgRnJlZUNBRAppbXBvcnQgTWVzaAppbXBvcnQgUGFydAoKam9iX3BhdGggPSBvcy5lbnZpcm9uWyJBSUVfRkNfSk9CIl0Kam9iID0ganNvbi5sb2FkKG9wZW4oam9iX3BhdGgsIGVuY29kaW5nPSJ1dGYtOCIpKQpyZXN1bHQgPSB7Im9rIjogRmFsc2UsICJhY3Rpb24iOiBqb2JbImFjdGlvbiJdfQoKCmRlZiBsb2FkX3NoYXBlKHBhdGgpOgogICAgZXh0ID0gb3MucGF0aC5zcGxpdGV4dChwYXRoKVsxXS5sb3dlcigpCiAgICBpZiBleHQgaW4gKCIuc3RlcCIsICIuc3RwIik6CiAgICAgICAgc2hhcGUgPSBQYXJ0LlNoYXBlKCkKICAgICAgICBzaGFwZS5yZWFkKHBhdGgpCiAgICAgICAga2luZCA9ICJicmVwIgogICAgZWxpZiBleHQgPT0gIi5zdGwiOgogICAgICAgIG1lc2ggPSBNZXNoLk1lc2gocGF0aCkKICAgICAgICBzaGVsbCA9IFBhcnQuU2hhcGUoKQogICAgICAgIHNoZWxsLm1ha2VTaGFwZUZyb21NZXNoKG1lc2guVG9wb2xvZ3ksIDAuMDUpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBzaGFwZSA9IFBhcnQubWFrZVNvbGlkKHNoZWxsKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHNoYXBlID0gc2hlbGwKICAgICAgICBraW5kID0gIm1lc2giCiAgICAgICAgaWYgbm90IHNoYXBlLmlzVmFsaWQoKToKICAgICAgICAgICAgIyBDb3BsYW5hciBtZXNoIHRyaWFuZ2xlcyBjYW4gZmFpbCBCUmVwIGNoZWNrcyBldmVuIHdoZW4gdGhlIG1lc2ggaXMgYQogICAgICAgICAgICAjIGNsb3NlZCBtYW5pZm9sZDsgU2hhcGVGaXggcmVwYWlycyB0aGUgdG9wb2xvZ3kgd2l0aG91dCBtb3ZpbmcgZ2VvbWV0cnkuCiAgICAgICAgICAgIGZpeGVkID0gc2hhcGUuY29weSgpCiAgICAgICAgICAgIGZpeGVkLmZpeCgwLjAxLCAwLjAxLCAwLjAxKQogICAgICAgICAgICBpZiBmaXhlZC5pc1ZhbGlkKCk6CiAgICAgICAgICAgICAgICBzaGFwZSA9IGZpeGVkCiAgICAgICAgICAgICAgICBraW5kID0gIm1lc2goZml4ZWQpIgogICAgZWxzZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJ1bnN1cHBvcnRlZCBmb3JtYXQ6ICIgKyBleHQpCiAgICByZXR1cm4gc2hhcGUsIGtpbmQKCgpkZWYgZGVzY3JpYmUoc2hhcGUsIGtpbmQpOgogICAgYmIgPSBzaGFwZS5Cb3VuZEJveAogICAgcmV0dXJuIHsKICAgICAgICAia2luZCI6IGtpbmQsCiAgICAgICAgInZhbGlkIjogYm9vbChzaGFwZS5pc1ZhbGlkKCkpLAogICAgICAgICJzb2xpZHMiOiBsZW4oc2hhcGUuU29saWRzKSwKICAgICAgICAidm9sdW1lX21tMyI6IHJvdW5kKHNoYXBlLlZvbHVtZSwgMiksCiAgICAgICAgImJib3hfbWluIjogW3JvdW5kKGJiLlhNaW4sIDMpLCByb3VuZChiYi5ZTWluLCAzKSwgcm91bmQoYmIuWk1pbiwgMyldLAogICAgICAgICJiYm94X21heCI6IFtyb3VuZChiYi5YTWF4LCAzKSwgcm91bmQoYmIuWU1heCwgMyksIHJvdW5kKGJiLlpNYXgsIDMpXSwKICAgICAgICAic2l6ZV9tbSI6IFtyb3VuZChiYi5YTGVuZ3RoLCAzKSwgcm91bmQoYmIuWUxlbmd0aCwgMyksIHJvdW5kKGJiLlpMZW5ndGgsIDMpXSwKICAgIH0KCgp0cnk6CiAgICBpZiBqb2JbImFjdGlvbiJdID09ICJpbmZvIjoKICAgICAgICBzLCBrID0gbG9hZF9zaGFwZShqb2JbImlucHV0Il0pCiAgICAgICAgcmVzdWx0LnVwZGF0ZShkZXNjcmliZShzLCBrKSkKCiAgICBlbGlmIGpvYlsiYWN0aW9uIl0gPT0gImludGVyZmVyZW5jZSI6CiAgICAgICAgZW5jLCBlayA9IGxvYWRfc2hhcGUoam9iWyJlbmNsb3N1cmUiXSkKICAgICAgICBwYXJ0LCBwayA9IGxvYWRfc2hhcGUoam9iWyJwYXJ0Il0pCiAgICAgICAgZHgsIGR5LCBkeiA9IGpvYi5nZXQoIm9mZnNldCIsIFswLjAsIDAuMCwgMC4wXSkKICAgICAgICBwYXJ0LnRyYW5zbGF0ZShGcmVlQ0FELlZlY3RvcihkeCwgZHksIGR6KSkKICAgICAgICBpbnRlciA9IGVuYy5jb21tb24ocGFydCkKICAgICAgICBpbnRlcl92b2wgPSBpbnRlci5Wb2x1bWUgaWYgbm90IGludGVyLmlzTnVsbCgpIGVsc2UgMC4wCiAgICAgICAgZGlzdCA9IGVuYy5kaXN0VG9TaGFwZShwYXJ0KVswXQogICAgICAgIGViLCBwYiA9IGVuYy5Cb3VuZEJveCwgcGFydC5Cb3VuZEJveAogICAgICAgIHJlc3VsdC51cGRhdGUoewogICAgICAgICAgICAiZW5jbG9zdXJlIjogZGVzY3JpYmUoZW5jLCBlayksCiAgICAgICAgICAgICJwYXJ0IjogZGVzY3JpYmUocGFydCwgcGspLAogICAgICAgICAgICAib2Zmc2V0IjogW2R4LCBkeSwgZHpdLAogICAgICAgICAgICAiaW50ZXJmZXJlbmNlX3ZvbHVtZV9tbTMiOiByb3VuZChpbnRlcl92b2wsIDMpLAogICAgICAgICAgICAibWluX2NsZWFyYW5jZV9tbSI6IHJvdW5kKGRpc3QsIDMpLAogICAgICAgICAgICAicGFydF9vdXRzaWRlX2VuY2xvc3VyZV9iYm94IjogYm9vbCgKICAgICAgICAgICAgICAgIHBiLlhNaW4gPCBlYi5YTWluIG9yIHBiLllNaW4gPCBlYi5ZTWluIG9yIHBiLlpNaW4gPCBlYi5aTWluCiAgICAgICAgICAgICAgICBvciBwYi5YTWF4ID4gZWIuWE1heCBvciBwYi5ZTWF4ID4gZWIuWU1heCBvciBwYi5aTWF4ID4gZWIuWk1heAogICAgICAgICAgICApLAogICAgICAgIH0pCiAgICAgICAgaWYgaW50ZXJfdm9sID4gMCBhbmQgbm90IGludGVyLmlzTnVsbCgpOgogICAgICAgICAgICBpYiA9IGludGVyLkJvdW5kQm94CiAgICAgICAgICAgIHJlc3VsdFsiaW50ZXJmZXJlbmNlX2Jib3hfbWluIl0gPSBbcm91bmQoaWIuWE1pbiwgMyksIHJvdW5kKGliLllNaW4sIDMpLCByb3VuZChpYi5aTWluLCAzKV0KICAgICAgICAgICAgcmVzdWx0WyJpbnRlcmZlcmVuY2VfYmJveF9tYXgiXSA9IFtyb3VuZChpYi5YTWF4LCAzKSwgcm91bmQoaWIuWU1heCwgMyksIHJvdW5kKGliLlpNYXgsIDMpXQoKICAgIGVsaWYgam9iWyJhY3Rpb24iXSA9PSAidG8tc3RlcCI6CiAgICAgICAgcywgayA9IGxvYWRfc2hhcGUoam9iWyJpbnB1dCJdKQogICAgICAgIHMgPSBzLnJlbW92ZVNwbGl0dGVyKCkgaWYgaGFzYXR0cihzLCAicmVtb3ZlU3BsaXR0ZXIiKSBlbHNlIHMKICAgICAgICBzLmV4cG9ydFN0ZXAoam9iWyJvdXRwdXQiXSkKICAgICAgICBiYWNrID0gUGFydC5TaGFwZSgpCiAgICAgICAgYmFjay5yZWFkKGpvYlsib3V0cHV0Il0pCiAgICAgICAgcmVzdWx0LnVwZGF0ZSh7ImlucHV0IjogZGVzY3JpYmUocywgayksICJvdXRwdXRfc3RlcCI6IGRlc2NyaWJlKGJhY2ssICJicmVwIil9KQoKICAgIGVsc2U6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigidW5rbm93biBhY3Rpb24iKQogICAgcmVzdWx0WyJvayJdID0gVHJ1ZQpleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgIHJlc3VsdFsiZXJyb3IiXSA9IHN0cihleGMpCiAgICByZXN1bHRbInRyYWNlIl0gPSB0cmFjZWJhY2suZm9ybWF0X2V4YygpLnNwbGl0bGluZXMoKVstNTpdCgp3aXRoIG9wZW4oam9iWyJyZXN1bHQiXSwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgIGpzb24uZHVtcChyZXN1bHQsIGZoLCBlbnN1cmVfYXNjaWk9RmFsc2UpCg==
+# Executed inside FreeCAD (freecad.cmd) by freecad_check.py. Do not run directly.
+# Reads the job JSON named by $AIE_FC_JOB, writes the result JSON next to it.
+import json
+import os
+import traceback
+
+import FreeCAD
+import Mesh
+import Part
+
+job_path = os.environ["AIE_FC_JOB"]
+job = json.load(open(job_path, encoding="utf-8"))
+result = {"ok": False, "action": job["action"]}
+
+
+def load_shape(path):
+    ext = os.path.splitext(path)[1].lower()
+    if ext in (".step", ".stp"):
+        shape = Part.Shape()
+        shape.read(path)
+        kind = "brep"
+    elif ext == ".stl":
+        mesh = Mesh.Mesh(path)
+        shell = Part.Shape()
+        shell.makeShapeFromMesh(mesh.Topology, 0.05)
+        try:
+            shape = Part.makeSolid(shell)
+        except Exception:
+            shape = shell
+        kind = "mesh"
+        if not shape.isValid():
+            # Coplanar mesh triangles can fail BRep checks even when the mesh is a
+            # closed manifold; ShapeFix repairs the topology without moving geometry.
+            fixed = shape.copy()
+            fixed.fix(0.01, 0.01, 0.01)
+            if fixed.isValid():
+                shape = fixed
+                kind = "mesh(fixed)"
+    else:
+        raise ValueError("unsupported format: " + ext)
+    return shape, kind
+
+
+def describe(shape, kind):
+    bb = shape.BoundBox
+    return {
+        "kind": kind,
+        "valid": bool(shape.isValid()),
+        "solids": len(shape.Solids),
+        "volume_mm3": round(shape.Volume, 2),
+        "bbox_min": [round(bb.XMin, 3), round(bb.YMin, 3), round(bb.ZMin, 3)],
+        "bbox_max": [round(bb.XMax, 3), round(bb.YMax, 3), round(bb.ZMax, 3)],
+        "size_mm": [round(bb.XLength, 3), round(bb.YLength, 3), round(bb.ZLength, 3)],
+    }
+
+
+try:
+    if job["action"] == "info":
+        s, k = load_shape(job["input"])
+        result.update(describe(s, k))
+
+    elif job["action"] == "interference":
+        enc, ek = load_shape(job["enclosure"])
+        part, pk = load_shape(job["part"])
+        dx, dy, dz = job.get("offset", [0.0, 0.0, 0.0])
+        part.translate(FreeCAD.Vector(dx, dy, dz))
+        inter = enc.common(part)
+        inter_vol = inter.Volume if not inter.isNull() else 0.0
+        dist = enc.distToShape(part)[0]
+        eb, pb = enc.BoundBox, part.BoundBox
+        result.update({
+            "enclosure": describe(enc, ek),
+            "part": describe(part, pk),
+            "offset": [dx, dy, dz],
+            "interference_volume_mm3": round(inter_vol, 3),
+            "min_clearance_mm": round(dist, 3),
+            "part_outside_enclosure_bbox": bool(
+                pb.XMin < eb.XMin or pb.YMin < eb.YMin or pb.ZMin < eb.ZMin
+                or pb.XMax > eb.XMax or pb.YMax > eb.YMax or pb.ZMax > eb.ZMax
+            ),
+        })
+        if inter_vol > 0 and not inter.isNull():
+            ib = inter.BoundBox
+            result["interference_bbox_min"] = [round(ib.XMin, 3), round(ib.YMin, 3), round(ib.ZMin, 3)]
+            result["interference_bbox_max"] = [round(ib.XMax, 3), round(ib.YMax, 3), round(ib.ZMax, 3)]
+
+    elif job["action"] == "to-step":
+        s, k = load_shape(job["input"])
+        s = s.removeSplitter() if hasattr(s, "removeSplitter") else s
+        s.exportStep(job["output"])
+        back = Part.Shape()
+        back.read(job["output"])
+        result.update({"input": describe(s, k), "output_step": describe(back, "brep")})
+
+    else:
+        raise ValueError("unknown action")
+    result["ok"] = True
+except Exception as exc:
+    result["error"] = str(exc)
+    result["trace"] = traceback.format_exc().splitlines()[-5:]
+
+with open(job["result"], "w", encoding="utf-8") as fh:
+    json.dump(result, fh, ensure_ascii=False)

@@ -1,1 +1,169 @@
-IyBJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQgaW50ZXJmYWNlCgrlm77niYfmj4/mkbnnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodF0oLi9JUENCX01hdGhQb2x5Z29uVHJhY2VJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5o+P5pG5IGJib3gg6auY77yI5Z+65YeG5ZCMIGB3aWR0aGA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BhdGhdKC4vSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNWRyBEIOWtl+espuS4su+8jOaUvue9ruaXtuWbnuS8oOe7meS4tOaXtuaOpeWPoyBgZWRhLnBjYl9JbWFnZVRvb2wuc3RhcnRQbGFjZVZlY3RvckltYWdlYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByZXZpZXdVcmxdKC4vSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaPj+aRuee7k+aenOmihOiniOWbviBkYXRhVVJM77yI5bC65a+4IOKJpDMwMMOXMzAw77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc291cmNlUHJldmlld1VybF0oLi9JUENCX01hdGhQb2x5Z29uVHJhY2VJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Y6f5Zu+6aKE6KeIIGRhdGFVUkzvvIjnvKnmlL7lsYXkuK0gMzAww5czMDDvvIzlr7nlupTml6fkuJbnlYwgU291cmNlQ2FudmFzUHJldmlld++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoXSguL0lQQ0JfTWF0aFBvbHlnb25UcmFjZUltYWdlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrmj4/mkbkgYmJveCDlrr3vvIjku6XmnIDplb/ovrnlvZLkuIDkuLogMzAwIOeahOWfuuWHhu+8jHBpeGVsIOivreS5ie+8jOS4juWOn+WbvuWIhui+qOeOhy/nvKnmlL7ml6DlhbPvvIzkvZzkuLrmlL7nva7lsLrlr7jpu5jorqTlgLznmoTmjaLnrpfln7rlh4bvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaGVpZ2h0CgojIElQQ0JcX01hdGhQb2x5Z29uVHJhY2VJbWFnZVJlc3VsdC5oZWlnaHQgcHJvcGVydHkKCuaPj+aRuSBiYm94IOmrmO+8iOWfuuWHhuWQjCBgd2lkdGhgPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWlnaHQ6IG51bWJlcjsKYGBgCgojIyMgcGF0aAoKIyBJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQucGF0aCBwcm9wZXJ0eQoKU1ZHIEQg5a2X56ym5Liy77yM5pS+572u5pe25Zue5Lyg57uZ5Li05pe25o6l5Y+jIGBlZGEucGNiX0ltYWdlVG9vbC5zdGFydFBsYWNlVmVjdG9ySW1hZ2VgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGF0aDogc3RyaW5nOwpgYGAKCiMjIyBwcmV2aWV3dXJsCgojIElQQ0JcX01hdGhQb2x5Z29uVHJhY2VJbWFnZVJlc3VsdC5wcmV2aWV3VXJsIHByb3BlcnR5Cgrmj4/mkbnnu5PmnpzpooTop4jlm74gZGF0YVVSTO+8iOWwuuWvuCDiiaQzMDDDlzMwMO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByZXZpZXdVcmw6IHN0cmluZzsKYGBgCgojIyMgc291cmNlcHJldmlld3VybAoKIyBJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQuc291cmNlUHJldmlld1VybCBwcm9wZXJ0eQoK5Y6f5Zu+6aKE6KeIIGRhdGFVUkzvvIjnvKnmlL7lsYXkuK0gMzAww5czMDDvvIzlr7nlupTml6fkuJbnlYwgU291cmNlQ2FudmFzUHJldmlld++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNvdXJjZVByZXZpZXdVcmw6IHN0cmluZzsKYGBgCgojIyMgd2lkdGgKCiMgSVBDQlxfTWF0aFBvbHlnb25UcmFjZUltYWdlUmVzdWx0LndpZHRoIHByb3BlcnR5Cgrmj4/mkbkgYmJveCDlrr3vvIjku6XmnIDplb/ovrnlvZLkuIDkuLogMzAwIOeahOWfuuWHhu+8jHBpeGVsIOivreS5ie+8jOS4juWOn+WbvuWIhui+qOeOhy/nvKnmlL7ml6DlhbPvvIzkvZzkuLrmlL7nva7lsLrlr7jpu5jorqTlgLznmoTmjaLnrpfln7rlh4bvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAK
+# IPCB\_MathPolygonTraceImageResult interface
+
+图片描摹结果
+
+## Signature
+
+```typescript
+interface IPCB_MathPolygonTraceImageResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./IPCB_MathPolygonTraceImageResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+描摹 bbox 高（基准同 `width`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[path](./IPCB_MathPolygonTraceImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+SVG D 字符串，放置时回传给临时接口 `eda.pcb_ImageTool.startPlaceVectorImage`
+
+</td></tr>
+<tr><td>
+
+[previewUrl](./IPCB_MathPolygonTraceImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+描摹结果预览图 dataURL（尺寸 ≤300×300）
+
+</td></tr>
+<tr><td>
+
+[sourcePreviewUrl](./IPCB_MathPolygonTraceImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原图预览 dataURL（缩放居中 300×300，对应旧世界 SourceCanvasPreview）
+
+</td></tr>
+<tr><td>
+
+[width](./IPCB_MathPolygonTraceImageResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+描摹 bbox 宽（以最长边归一为 300 的基准，pixel 语义，与原图分辨率/缩放无关，作为放置尺寸默认值的换算基准）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# IPCB\_MathPolygonTraceImageResult.height property
+
+描摹 bbox 高（基准同 `width`<!-- -->）
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### path
+
+# IPCB\_MathPolygonTraceImageResult.path property
+
+SVG D 字符串，放置时回传给临时接口 `eda.pcb_ImageTool.startPlaceVectorImage`
+
+## Signature
+
+```typescript
+path: string;
+```
+
+### previewurl
+
+# IPCB\_MathPolygonTraceImageResult.previewUrl property
+
+描摹结果预览图 dataURL（尺寸 ≤300×300）
+
+## Signature
+
+```typescript
+previewUrl: string;
+```
+
+### sourcepreviewurl
+
+# IPCB\_MathPolygonTraceImageResult.sourcePreviewUrl property
+
+原图预览 dataURL（缩放居中 300×300，对应旧世界 SourceCanvasPreview）
+
+## Signature
+
+```typescript
+sourcePreviewUrl: string;
+```
+
+### width
+
+# IPCB\_MathPolygonTraceImageResult.width property
+
+描摹 bbox 宽（以最长边归一为 300 的基准，pixel 语义，与原图分辨率/缩放无关，作为放置尺寸默认值的换算基准）
+
+## Signature
+
+```typescript
+width: number;
+```

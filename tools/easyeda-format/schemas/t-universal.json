@@ -1,1 +1,93 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJhbGxvd0xpYlJlbmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuW3peeoi+W6k+mHjeWQjSIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgImRlZmF1bHROZXROYW1lIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Y6f55CG5Zu+IC0g5piv5ZCm6buY6K6k572R57uc5ZCNIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAid2lyZU11bHRpcGxlTmV0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Y6f55CG5Zu+IC0g5piv5ZCm5a+857q/5aSa572R57ucIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAibmV0RmxhZ0Nyb3NzTGF5ZXJDb25uZWN0aW9uIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Y6f55CG5Zu+IC0g5piv5ZCm572R57uc5qCH6K+G6Leo5bGC6L+e5o6lIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAibmV0TGFiZWxDcm9zc1BhZ2VDb25uZWN0aW9uIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Y6f55CG5Zu+IC0g5piv5ZCm572R57uc5qCH6K+G6Leo6aG16L+e5o6lIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAiYnVzR2VuZXJhdGVOZXRDbGFzcyI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWOn+eQhuWbviAtIOaYr+WQpue9kee7nOagh+ivhuaAu+e6v+eUn+aIkOe9kee7nOexuyIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgInJlbGV2YW5jZURpc3BsYXlSb3ciOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLljp/nkIblm74gLSDmmL7npLrmlrnlvI8iLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAiU0lOR0xFIiwKICAgICAgICAiTVVMVElQTEUiCiAgICAgIF0sCiAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICJTSU5HTEUiOiAi5Y2V6KGM5pi+56S6IiwKICAgICAgICAiTVVMVElQTEUiOiAi5aSa6KGM5pi+56S6IgogICAgICB9CiAgICB9LAogICAgInJlbGV2YW5jZUJlbG9uZ1NjaFBhZ2UiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLljp/nkIblm74gLSDmiYDlnKjlm77pobUiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAiTk9ORSIsCiAgICAgICAgIk5BTUUiLAogICAgICAgICJOVU1CRVIiCiAgICAgIF0sCiAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICJOT05FIjogIuS4jeaYvuekuiIsCiAgICAgICAgIk5BTUUiOiAi5ZCN56ewIiwKICAgICAgICAiTlVNQkVSIjogIuW6j+WPtyIKICAgICAgfQogICAgfSwKICAgICJyZWxldmFuY2VMb2NhdGlvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWOn+eQhuWbviAtIOaJgOWcqOS9jee9riIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJlbnVtIjogWwogICAgICAgICJOT05FIiwKICAgICAgICAiWk9ORSIKICAgICAgXSwKICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgIk5PTkUiOiAi5LiN5pi+56S6IiwKICAgICAgICAiWk9ORSI6ICLljLrln58iCiAgICAgIH0KICAgIH0sCiAgICAibXVsdGlwYXJ0Q3Jvc3NMYXllciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWkmumDqOS7tui3qOWxgiIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgIm5vbkVsZWN0cm9uaWNBZGRJbnRvQm9tIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5peg55S15rCU5qCH6K+GIC0g5YWB6K645Yqg5YWlQk9NIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAibm9uRWxlY3Ryb25pY1VwZGF0ZVBjYiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaXoOeUteawlOagh+ivhiAtIOWFgeiuuOabtOaWsFBDQiIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAiYWxsb3dMaWJSZW5hbWUiLAogICAgImRlZmF1bHROZXROYW1lIiwKICAgICJ3aXJlTXVsdGlwbGVOZXQiLAogICAgIm5ldEZsYWdDcm9zc0xheWVyQ29ubmVjdGlvbiIsCiAgICAibmV0TGFiZWxDcm9zc1BhZ2VDb25uZWN0aW9uIiwKICAgICJidXNHZW5lcmF0ZU5ldENsYXNzIiwKICAgICJyZWxldmFuY2VEaXNwbGF5Um93IiwKICAgICJyZWxldmFuY2VCZWxvbmdTY2hQYWdlIiwKICAgICJyZWxldmFuY2VMb2NhdGlvbiIsCiAgICAibXVsdGlwYXJ0Q3Jvc3NMYXllciIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLpgJrnlKjorr7nva5cblxu5bel56iL6K6+572u5paH5qGj77yIQ09ORklH77yJ6YeM55qEKirpgJrnlKjorr7nva7ooYwqKu+8jOS4gOihjOS4gOadoe+8iGB0eXBlOlwiVU5JVkVSU0FMXCJg77yJ77ya5bel56iL5YaF55qE5YWo5bGA5byA5YWz6ZuG5ZCI4oCU4oCUXG7lt6XnqIvlupPlkb3lkI3jgIHljp/nkIblm77kvqfnmoTnvZHnu5zlkI0gLyDlr7znur/lpJrnvZHnu5wgLyDnvZHnu5zmoIfor4bot6jlsYLov57mjqUgLyDot6jpobXov57mjqUgLyDmgLvnur/nlJ/miJDnvZHnu5znsbvvvIxcbuS7peWPiuOAjOWFs+iBlOS/oeaBr+OAjeeahOS4ieS4quaYvuekuuWPo+W+hO+8iGByZWxldmFuY2VEaXNwbGF5Um93YCAvIGByZWxldmFuY2VCZWxvbmdTY2hQYWdlYCAvIGByZWxldmFuY2VMb2NhdGlvbmDvvInjgIJcblxu5bel56iL5YaF5Y+q5pyJ5LiA5p2h6YCa55So6K6+572u6KGM77yM5YW2IGlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYFVOSVZFUlNBTGDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIGBUU2luZ2xldG9uRWxlbWVudElkYO+8ieOAglxuXG7mnKvlsL7kuKTkuKrml6DnlLXmsJTmoIfor4bnm7jlhbPnmoTlvIDlhbPvvIhgbm9uRWxlY3Ryb25pY0FkZEludG9Cb21gIC8gYG5vbkVsZWN0cm9uaWNVcGRhdGVQY2Jg77yJ5pivKirlj6/pgIkqKuWtl+aute+8jFxu55uY5LiK5Y+v6IO95pW06ZSu57y65aSx77yM6K+75Y+W56uv5LiN6KaB5oyJ5b+F5aGr5aSE55CG44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "allowLibRename": {
+      "description": "是否工程库重名",
+      "type": "boolean"
+    },
+    "defaultNetName": {
+      "description": "原理图 - 是否默认网络名",
+      "type": "boolean"
+    },
+    "wireMultipleNet": {
+      "description": "原理图 - 是否导线多网络",
+      "type": "boolean"
+    },
+    "netFlagCrossLayerConnection": {
+      "description": "原理图 - 是否网络标识跨层连接",
+      "type": "boolean"
+    },
+    "netLabelCrossPageConnection": {
+      "description": "原理图 - 是否网络标识跨页连接",
+      "type": "boolean"
+    },
+    "busGenerateNetClass": {
+      "description": "原理图 - 是否网络标识总线生成网络类",
+      "type": "boolean"
+    },
+    "relevanceDisplayRow": {
+      "description": "原理图 - 显示方式",
+      "type": "string",
+      "enum": [
+        "SINGLE",
+        "MULTIPLE"
+      ],
+      "enumDescriptions": {
+        "SINGLE": "单行显示",
+        "MULTIPLE": "多行显示"
+      }
+    },
+    "relevanceBelongSchPage": {
+      "description": "原理图 - 所在图页",
+      "type": "string",
+      "enum": [
+        "NONE",
+        "NAME",
+        "NUMBER"
+      ],
+      "enumDescriptions": {
+        "NONE": "不显示",
+        "NAME": "名称",
+        "NUMBER": "序号"
+      }
+    },
+    "relevanceLocation": {
+      "description": "原理图 - 所在位置",
+      "type": "string",
+      "enum": [
+        "NONE",
+        "ZONE"
+      ],
+      "enumDescriptions": {
+        "NONE": "不显示",
+        "ZONE": "区域"
+      }
+    },
+    "multipartCrossLayer": {
+      "description": "多部件跨层",
+      "type": "boolean"
+    },
+    "nonElectronicAddIntoBom": {
+      "description": "无电气标识 - 允许加入BOM",
+      "type": "boolean"
+    },
+    "nonElectronicUpdatePcb": {
+      "description": "无电气标识 - 允许更新PCB",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "allowLibRename",
+    "defaultNetName",
+    "wireMultipleNet",
+    "netFlagCrossLayerConnection",
+    "netLabelCrossPageConnection",
+    "busGenerateNetClass",
+    "relevanceDisplayRow",
+    "relevanceBelongSchPage",
+    "relevanceLocation",
+    "multipartCrossLayer"
+  ],
+  "description": "通用设置\n\n工程设置文档（CONFIG）里的**通用设置行**，一行一条（`type:\"UNIVERSAL\"`）：工程内的全局开关集合——\n工程库命名、原理图侧的网络名 / 导线多网络 / 网络标识跨层连接 / 跨页连接 / 总线生成网络类，\n以及「关联信息」的三个显示口径（`relevanceDisplayRow` / `relevanceBelongSchPage` / `relevanceLocation`）。\n\n工程内只有一条通用设置行，其 id 是**固定单例名** `UNIVERSAL`（属**固定单例 id**，见 `TSingletonElementId`）。\n\n末尾两个无电气标识相关的开关（`nonElectronicAddIntoBom` / `nonElectronicUpdatePcb`）是**可选**字段，\n盘上可能整键缺失，读取端不要按必填处理。"
+}

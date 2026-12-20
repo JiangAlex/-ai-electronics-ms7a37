@@ -1,1 +1,15 @@
-IyBUU2NoT2JqIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJPQkoiLCJ0aWNrZXQiOjM0LCJpZCI6ImU5ZmVmNTFhZTAyZWU2MTQifXx8eyJzdGFydFgiOjcwLCJzdGFydFkiOjIwLCJ3aWR0aCI6MTc0LCJoZWlnaHQiOjE3Nywicm90YXRpb24iOjAsImlzTWlycm9yIjpmYWxzZSwiZmlsZU5hbWUiOiIiLCJjb250ZW50IjoiYmxvYjplOTQxNjAyNGNkNWQxODM5OGRlNGIwZmRkYjA0OWRhZTZlZmY1Y2JlM2FmZTQyZmY5M2NjMDkxZWJmMzA2YTBlIiwiekluZGV4IjoxOCwicGFydElkIjoiMSIsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNZTUJPTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TWU1CT0wvb2JqLm1kKQoK
+# TSchObj 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"OBJ","ticket":34,"id":"e9fef51ae02ee614"}||{"startX":70,"startY":20,"width":174,"height":177,"rotation":0,"isMirror":false,"fileName":"","content":"blob:e9416024cd5d18398de4b0fddb049dae6eff5cbe3afe42ff93cc091ebf306a0e","zIndex":18,"partId":"1","groupId":"","locked":false}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/obj.md)
+

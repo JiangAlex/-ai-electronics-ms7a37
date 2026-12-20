@@ -1,1 +1,49 @@
-IyDnrKwgMiDoqrLvvJpTUEkgRmxhc2gg5Y2A5aGKCgrlhYjopIfnv5IgYGxlc3NvbjAwX3Rvb2xzLm1kYO+8iOeJueWIpeaYryAwLjIg5ZG85Y+r5qC85byP44CBMC42IOWujOaIkOaomea6luOAgTAuOCDlpLHmlZfopo/liYfvvInjgILnrKwgMSDoqrLlt7LpgJrpgY7vvIxMRE8g5Y2A5aGK5LiN6KaB5YuV44CCCgojIyAyLjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8CgpXMjVRMTI4SlZTSVEg5pivIDEyOCBNYml077yIMTYgTULvvInnmoQgU1BJIE5PUiBGbGFzaO+8jEVTUDMyLVMzIOW+numAmemhhuiugOeoi+W8j+OAgjYg5pSv6KiK6Jmf6IWz5o6l5YiwIEVTUDMyLVMzIOeahCBTUEkg6IWz77yM5L6b6Zu75pivIFZERF9TUEnvvIhFU1AzMi1TMyDlhafpg6jntaYgRmxhc2gg55qE6Zu75rqQ6Ly45Ye677yM5LiN5pivIDNWM++8ieOAgkM3IDEwMG5GIOaYryBGbGFzaCDnmoTljrvogKbpm7vlrrnjgIIKCuWPg+iAg+Wclu+8mmByZWZlcmVuY2Uvd3NfZ3JpZC5wbmdgIOesrCAyIOWIl+S4remWk+OAjFUyIFcyNVExMjhKVlNJUeOAje+8jOWwseWcqOesrCAxIOiqsiBMRE8g55qE5Y+z6YKK44CCCgojIyAyLjIg5o6l57ea6KGo77yI5a6Y5pa55Y6f55CG5ZyW6K6A5Ye677yJCgp8IOaOpeiFsyB8IOWQjeeosSB8IOe2sui3ryB8CnwtLS18LS0tfC0tLXwKfCBVMi0xIHwgL0NTIHwgU1BJQ1MwIHwKfCBVMi0yIHwgRE8gfCBTUElRIHwKfCBVMi0zIHwgL1dQIHwgU1BJV1AgfAp8IFUyLTQgfCBHTkQgfCBHTkQgfAp8IFUyLTUgfCBESSB8IFNQSUQgfAp8IFUyLTYgfCBDTEsgfCBTUElDTEsgfAp8IFUyLTcgfCAvSE9MRCB8IFNQSUhEIHwKfCBVMi04IHwgVkNDIHwgVkREX1NQSSB8CnwgQzctMSAvIEM3LTIgfCAxMDBuRiB8IEdORCAvIFZERF9TUEkgfAoK6YCZ5LiA5Y2A5rKS5pyJ56m66IWz77yMYG5jYCDntabnqbrpmaPliJcgYFtdYOOAggoKIyMgMi4zIOaWmeiZn++8iOiAgeW4q+W3suafpemBju+8jOacrOiqsuS4jeeUqCBwYXJ0X2xvb2t1cO+8iQoKfCDkvY3omZ8gfCDlrpjmlrkgfCDnlKjpgJnlgIvmlpnomZ8gfAp8LS0tfC0tLXwtLS18CnwgVTIgfCBXMjVRMTI4SlZTSVEgfCAqKkM5NzUyMSoqIHwKfCBDNyB8IDEwMG5GIHwgKipDMzA3MzMxKirvvIjot5/nrKwgMSDoqrLnmoQgQzEx44CBQzEwIOebuOWQjO+8iSB8CgojIyAyLjQg5L2g6KaB5YGa55qE5LqLCgoxLiAqKumWi+WwiOahiCoq77yIMC4yIOesrCAxIOm7nuOAjOmWi+e3tOe/kuWwiOahiOOAje+8ie+8jOiomOS4iyBzZXNzaW9uSWTjgIIKMi4gKipgaW5pdF9kb2NzLmpzYCoq77yM56K66KqNIGBwYWdlVXVpZGAg6YKE5pivIGA2M2Y0NzkxNDJkNTk3Y2RkYOOAggozLiAqKuaUvuWFg+S7tuiIh+aOpee3mioq77yaYGJsb2NrX2J1aWxkLmpzYO+8jOWNgOWfnyB4IDExMDDigJMxNjAw44CBeSAzMDAw4oCTMzI1MOOAggogICAtIOS9jee9ru+8mlUyICgxMjAwLCAzMTAwKSBgcm90YCAw77ybQzcgKDE0MDAsIDMxMDApIGByb3RgIDI3MOOAggogICAtIGBwb3dlcmA6IGBbIlZERF9TUEkiXWDvvIxgZ3JvdW5kYDogYFsiR05EIl1g77yMYG5jYDogYFtdYOOAggogICAtIFNQSUNTMOOAgVNQSVHjgIFTUElXUOOAgVNQSUTjgIFTUElDTEvjgIFTUElIRCDmmK/ntrLot6/mqJnnsaTvvIzkuI3mmK/pm7vmupDvvIwqKuS4jeimgSoq5pS+6YCyIGBwb3dlcmDjgIIKICAgLSDnnIvlm57lgrPnmoQgYHBsYWNlZFtdLnBpbnNg77yaQzcg5o6lIFZERF9TUEkg55qE6IWz6KaB5Zyo5LiK77yIeSDovIPlpKfvvInjgILkuI3lsI3lsLEgYGNsZWFyX3JlZ2lvbi5qc2DvvIh4MSAxMTAwLCB5MSAzMDAwLCB4MiAxNjAwLCB5MiAzMjUw77yJ5riF5o6J44CB5o+bIGByb3RgIOmHjeaUvuOAgioq5LiN6KaB5riF5YiwIHggMTEwMCDku6Xlt6bvvIjnrKwgMSDoqrLnmoTljYDloYrvvInjgIIqKgo0LiAqKuaqouafpSoq77yaYGNoZWNrLmpzYO+8jOeiuuiqjSBgc2hvcnRlZGAgPSAw77yM56ysIDEg6Kqy55qEIDEzIOaUr+iFs+S7jeeEtui3n+WOn+acrOS4gOaoo+OAggogICAtIDYg5qKdIFNQSSDntrLot6/lnKjkuLvmmbbniYfvvIjnrKwgMTIg6Kqy77yJ55Wr5aW95LmL5YmN5Y+q5pyJ5LiA56uv77yM5Ye654++IGBTSE9XREFORExJTkdgIOaYr+ato+W4uOeahO+8jOWvq+mAsuWgseWRiuWNs+WPr+OAggo1LiAqKumXnCBzZXNzaW9uKirvvIznhafnrKwgMCDoqrIgMC42IOWbnuWgseOAggoK6aCQ566X77ya5aSn57SEIDYg5qyhIEVhc3lFREEg5ZG85Y+r77yIb3BlbuOAgWluaXRfZG9jc+OAgWJsb2NrX2J1aWxk44CBY2hlY2vjgIFjbG9zZe+8jOWKoOS4gOasoeWPr+iDveeahOmHjeaUvu+8ieOAggoK5LiN6KaB55Wr56ysIDIg6Kqy5Lul5aSW55qE5YWD5Lu244CCCg==
+# 第 2 課：SPI Flash 區塊
+
+先複習 `lesson00_tools.md`（特別是 0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課已通過，LDO 區塊不要動。
+
+## 2.1 這塊電路在做什麼
+
+W25Q128JVSIQ 是 128 Mbit（16 MB）的 SPI NOR Flash，ESP32-S3 從這顆讀程式。6 支訊號腳接到 ESP32-S3 的 SPI 腳，供電是 VDD_SPI（ESP32-S3 內部給 Flash 的電源輸出，不是 3V3）。C7 100nF 是 Flash 的去耦電容。
+
+參考圖：`reference/ws_grid.png` 第 2 列中間「U2 W25Q128JVSIQ」，就在第 1 課 LDO 的右邊。
+
+## 2.2 接線表（官方原理圖讀出）
+
+| 接腳 | 名稱 | 網路 |
+|---|---|---|
+| U2-1 | /CS | SPICS0 |
+| U2-2 | DO | SPIQ |
+| U2-3 | /WP | SPIWP |
+| U2-4 | GND | GND |
+| U2-5 | DI | SPID |
+| U2-6 | CLK | SPICLK |
+| U2-7 | /HOLD | SPIHD |
+| U2-8 | VCC | VDD_SPI |
+| C7-1 / C7-2 | 100nF | GND / VDD_SPI |
+
+這一區沒有空腳，`nc` 給空陣列 `[]`。
+
+## 2.3 料號（老師已查過，本課不用 part_lookup）
+
+| 位號 | 官方 | 用這個料號 |
+|---|---|---|
+| U2 | W25Q128JVSIQ | **C97521** |
+| C7 | 100nF | **C307331**（跟第 1 課的 C11、C10 相同） |
+
+## 2.4 你要做的事
+
+1. **開專案**（0.2 第 1 點「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 還是 `63f479142d597cdd`。
+3. **放元件與接線**：`block_build.js`，區域 x 1100–1600、y 3000–3250。
+   - 位置：U2 (1200, 3100) `rot` 0；C7 (1400, 3100) `rot` 270。
+   - `power`: `["VDD_SPI"]`，`ground`: `["GND"]`，`nc`: `[]`。
+   - SPICS0、SPIQ、SPIWP、SPID、SPICLK、SPIHD 是網路標籤，不是電源，**不要**放進 `power`。
+   - 看回傳的 `placed[].pins`：C7 接 VDD_SPI 的腳要在上（y 較大）。不對就 `clear_region.js`（x1 1100, y1 3000, x2 1600, y2 3250）清掉、換 `rot` 重放。**不要清到 x 1100 以左（第 1 課的區塊）。**
+4. **檢查**：`check.js`，確認 `shorted` = 0，第 1 課的 13 支腳仍然跟原本一樣。
+   - 6 條 SPI 網路在主晶片（第 12 課）畫好之前只有一端，出現 `SHOWDANDLING` 是正常的，寫進報告即可。
+5. **關 session**，照第 0 課 0.6 回報。
+
+預算：大約 6 次 EasyEDA 呼叫（open、init_docs、block_build、check、close，加一次可能的重放）。
+
+不要畫第 2 課以外的元件。

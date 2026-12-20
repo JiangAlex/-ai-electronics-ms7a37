@@ -1,1 +1,17 @@
-IyBQTkxcX0xheWVyIGNsYXNzCgrpnaLmnb8gLyDlt6Xoibrlm77lsYLnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQTkxfTGF5ZXIKYGBgCgojIyBSZW1hcmtzCgrpnaLmnb/nmoTlm77lsYLmmK/lm7rlrprnmoTkuIDlpZfvvIznlKjmiLfkuI3og73liqDlsYLkuZ/kuI3og73liKDlsYLvvIzov5nngrnlkozlj6/ku6Xoh6rnlLHliqDlsYLnmoQgUENCIOS4jeS4gOagt+OAggoK5q+P57G75Zu+5YWD5Y+q6IO95pS+5Zyo54m55a6a55qE5Yeg5Liq5bGC5LiK77yM5pS+6ZSZ5Lya6KKr5oum5LiL77yaIC0g5paH5pys77ya5Y+q6IO95pS+5omT5Y2w5bGC44CB6YGu55uW5bGCIC0g55+p5b2i44CB5qSt5ZyG44CB5ZyG5byn44CB5oqY57q/IC8g5aSN5ZCI6Lev5b6E77ya5Y+v5pS+5omT5Y2w5bGC44CB6YGu55uW5bGC44CB5p2/5qGG5bGC44CB5qe95a2U5bGC44CB6IOM6IO25oyW5YiH5bGC44CB54Gv5YWJ5bGC44CB6byT5YyF5bGCIC0g5Zu+54mH77ya5Y+q6IO95pS+5omT5Y2w5bGCIC0g5bC65a+45qCH5rOo44CB6L6F5Yqp57q/44CB6L6F5Yqp54K577ya5Y+q6IO95pS+6L6F5Yqp5bGCCgrmnZDotKjlpJbmoYblsYLlkozjgIzlhajpg6jlsYLjgI3kuI3lr7nnlKjmiLflvIDmlL7vvJrliY3ogIXmmK/mnb/lrZDmnZDmlpnojIPlm7TnmoTovrnnlYzvvIzlkI7ogIXlj6rlnKjovpPlh7rmlofku7bph4znlKjmnaXov73liqDlm77lhYPjgIIg5Yib5bu65oiW5L+u5pS55pe25Lyg5YWl5LiN5YWB6K6455qE5bGC77yM5o6l5Y+j55u05o6l6L+U5ZueIGBmYWxzZWA8IS0tIC0tPu+8jOS4jeS8mum7mOm7mOaUueWIsOaJk+WNsOWxguKAlOKAlOi/meenjeWksei0peimgeiwg+eUqOaWueiHquW3seWkhOeQhuOAgg==
+# PNL\_Layer class
+
+面板 / 工艺图层类
+
+## Signature
+
+```typescript
+class PNL_Layer
+```
+
+## Remarks
+
+面板的图层是固定的一套，用户不能加层也不能删层，这点和可以自由加层的 PCB 不一样。
+
+每类图元只能放在特定的几个层上，放错会被拦下： - 文本：只能放打印层、遮盖层 - 矩形、椭圆、圆弧、折线 / 复合路径：可放打印层、遮盖层、板框层、槽孔层、背胶挖切层、灯光层、鼓包层 - 图片：只能放打印层 - 尺寸标注、辅助线、辅助点：只能放辅助层
+
+材质外框层和「全部层」不对用户开放：前者是板子材料范围的边界，后者只在输出文件里用来追加图元。 创建或修改时传入不允许的层，接口直接返回 `false`<!-- -->，不会默默改到打印层——这种失败要调用方自己处理。

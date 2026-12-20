@@ -1,1 +1,18 @@
-IyBUTVBjYkNvbXBvbmVudCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQ09NUE9ORU5UIiwidGlja2V0IjozNSwiaWQiOiIxYjUwZDlhZmQ3OTFkMGQ3In18fHsicGFydGl0aW9uSWQiOiJSLjEiLCJncm91cElkIjoiMCIsIngiOjY4MCwieSI6LTU5NSwicm90YXRpb24iOjAsImlzTWlycm9yIjpmYWxzZSwiYXR0cnMiOnt9LCJ6SW5kZXgiOjQsImxheWVySWQiOjAsImxvY2tlZCI6ZmFsc2UsImFuZ2xlIjowLCJmb290cHJpbnRQcmltaXRpdmVzIjpmYWxzZX18CnsidHlwZSI6IkFUVFIiLCJ0aWNrZXQiOjM2LCJpZCI6IjczMmVhMDBjNGRkYzc3ZTAifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwicGFyZW50SWQiOiIxYjUwZDlhZmQ3OTFkMGQ3IiwibGF5ZXJJZCI6MCwieCI6bnVsbCwieSI6bnVsbCwia2V5IjoiU3ltYm9sIiwidmFsdWUiOiI4MjdkZjgwMjc3MDA5Mzk5Iiwia2V5VmlzaWJsZSI6ZmFsc2UsInZhbHVlVmlzaWJsZSI6ZmFsc2UsImZvbnRGYW1pbHkiOm51bGwsImZvbnRTaXplIjpudWxsLCJzdHJva2VXaWR0aCI6MCwiYm9sZCI6ZmFsc2UsIml0YWxpYyI6ZmFsc2UsIm9yaWdpbiI6IkxFRlRfQk9UVE9NIiwiYW5nbGUiOjAsInJldmVyc2UiOmZhbHNlLCJleHBhbnNpb24iOjAsIm1pcnJvciI6ZmFsc2UsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6N318CnsidHlwZSI6IkFUVFIiLCJ0aWNrZXQiOjM3LCJpZCI6IjQ2MWZhYzVmNzFlZTgxMTMifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwicGFyZW50SWQiOiIxYjUwZDlhZmQ3OTFkMGQ3IiwibGF5ZXJJZCI6MCwieCI6bnVsbCwieSI6bnVsbCwia2V5IjoiRGV2aWNlIiwidmFsdWUiOiIyM2Y4ODlmYmJkMmQwMmE2Iiwia2V5VmlzaWJsZSI6ZmFsc2UsInZhbHVlVmlzaWJsZSI6ZmFsc2UsImZvbnRGYW1pbHkiOm51bGwsImZvbnRTaXplIjpudWxsLCJzdHJva2VXaWR0aCI6MCwiYm9sZCI6ZmFsc2UsIml0YWxpYyI6ZmFsc2UsIm9yaWdpbiI6IkxFRlRfQk9UVE9NIiwiYW5nbGUiOjAsInJldmVyc2UiOmZhbHNlLCJleHBhbnNpb24iOjAsIm1pcnJvciI6ZmFsc2UsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6OH18CnsidHlwZSI6IkFUVFIiLCJ0aWNrZXQiOjM4LCJpZCI6IjllY2NjMTA0MTA1OTc4YzEifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwicGFyZW50SWQiOiIxYjUwZDlhZmQ3OTFkMGQ3IiwibGF5ZXJJZCI6MCwieCI6bnVsbCwieSI6bnVsbCwia2V5IjoiVW5pcXVlIElEIiwidmFsdWUiOiIiLCJrZXlWaXNpYmxlIjpmYWxzZSwidmFsdWVWaXNpYmxlIjpmYWxzZSwiZm9udEZhbWlseSI6bnVsbCwiZm9udFNpemUiOm51bGwsInN0cm9rZVdpZHRoIjowLCJib2xkIjpmYWxzZSwiaXRhbGljIjpmYWxzZSwib3JpZ2luIjoiTEVGVF9CT1RUT00iLCJhbmdsZSI6MCwicmV2ZXJzZSI6ZmFsc2UsImV4cGFuc2lvbiI6MCwibWlycm9yIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiekluZGV4IjotM318CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9jb21wb25lbnQubWQpCgo=
+# TMPcbComponent 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"COMPONENT","ticket":35,"id":"1b50d9afd791d0d7"}||{"partitionId":"R.1","groupId":"0","x":680,"y":-595,"rotation":0,"isMirror":false,"attrs":{},"zIndex":4,"layerId":0,"locked":false,"angle":0,"footprintPrimitives":false}|
+{"type":"ATTR","ticket":36,"id":"732ea00c4ddc77e0"}||{"partitionId":"","groupId":"0","parentId":"1b50d9afd791d0d7","layerId":0,"x":null,"y":null,"key":"Symbol","value":"827df80277009399","keyVisible":false,"valueVisible":false,"fontFamily":null,"fontSize":null,"strokeWidth":0,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":7}|
+{"type":"ATTR","ticket":37,"id":"461fac5f71ee8113"}||{"partitionId":"","groupId":"0","parentId":"1b50d9afd791d0d7","layerId":0,"x":null,"y":null,"key":"Device","value":"23f889fbbd2d02a6","keyVisible":false,"valueVisible":false,"fontFamily":null,"fontSize":null,"strokeWidth":0,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":8}|
+{"type":"ATTR","ticket":38,"id":"9eccc104105978c1"}||{"partitionId":"","groupId":"0","parentId":"1b50d9afd791d0d7","layerId":0,"x":null,"y":null,"key":"Unique ID","value":"","keyVisible":false,"valueVisible":false,"fontFamily":null,"fontSize":null,"strokeWidth":0,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-3}|
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/component.md)
+

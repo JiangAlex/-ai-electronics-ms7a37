@@ -1,1 +1,96 @@
-IyBETVRcX1NlbGVjdENvbnRyb2wgY2xhc3MKCkRvY3VtZW50IHRyZWUgLyBzZWxlY3Rpb24gY29udHJvbCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIERNVF9TZWxlY3RDb250cm9sCmBgYAoKIyMgUmVtYXJrcwoKUXVlcnkgYW5kIGNvbnRyb2wgb2YgdGhlIHNlbGVjdGlvbiBmb2N1cyBpbiB0aGUgZG9jdW1lbnQgdHJlZQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dldEN1cnJlbnREb2N1bWVudEluZm8oKV0oLi9ETVRfU2VsZWN0Q29udHJvbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IHRoZSBwcm9wZXJ0aWVzIG9mIHRoZSBjdXJyZW50IGRvY3VtZW50Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRjdXJyZW50ZG9jdW1lbnRpbmZvCgojIERNVFxfU2VsZWN0Q29udHJvbC5nZXRDdXJyZW50RG9jdW1lbnRJbmZvKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgdGhlIHByb3BlcnRpZXMgb2YgdGhlIGN1cnJlbnQgZG9jdW1lbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50RG9jdW1lbnRJbmZvKCk6IFByb21pc2U8SURNVF9FZGl0b3JEb2N1bWVudEl0ZW0gfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lETVRcX0VkaXRvckRvY3VtZW50SXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX0VkaXRvckRvY3VtZW50SXRlbS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQW4gb2JqZWN0IGNvbXBvc2VkIG9mIHRoZSBkb2N1bWVudCB0eXBlLCBVVUlELCB0aGUgVVVJRCBvZiB0aGUgcHJvamVjdCBpdCBiZWxvbmdzIHRvLCBhbmQgdGhlIFVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0by4gSWYgaXQgaXMgYHVuZGVmaW5lZGA8IS0tIC0tPiwgdGhlIHJldHJpZXZhbCBmYWlsZWQKCiMjIFJlbWFya3MKCkl0IHdpbGwgZ2V0IHRoZSBkb2N1bWVudCB0eXBlLCBVVUlELCBhbmQgdGhlIFVVSUQgb2YgdGhlIHByb2plY3Qgb3IgbGlicmFyeSBpdCBiZWxvbmdzIHRvIGZvciB0aGUgY3VycmVudGx5IG9wZW4gZG9jdW1lbnQgdGhhdCBoYXMgdGhlIGxhc3QgaW5wdXQgZm9jdXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65LiT55So5rWL6K+V5Y6f55CG5Zu+77yI6Ieq5bim5Zu+6aG1IHAx77yJ77yM5omT5byA6K+l6aG16K6p54Sm54K56JC95Yiw5rWL6K+V5paH5qGj5LiKCmNvbnN0IHNjaGVtYXRpY1V1aWQgPSBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5jcmVhdGVTY2hlbWF0aWMoKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKY29uc3QgaW5mbyA9IGF3YWl0IGVkYS5kbXRfU2NoZW1hdGljLmdldFNjaGVtYXRpY0luZm8oc2NoZW1hdGljVXVpZCk7CmNvbnN0IHBhZ2VVdWlkID0gaW5mby5wYWdlWzBdLnV1aWQ7CmF3YWl0IGVkYS5kbXRfRWRpdG9yQ29udHJvbC5vcGVuRG9jdW1lbnQocGFnZVV1aWQpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTAwMCkpOwoKLy8gMi4g6I635Y+W5b2T5YmN54Sm54K55paH5qGj55qE5bGe5oCn77yIZG9jdW1lbnRUeXBlOiAxPeWOn+eQhuWbviwgMz1QQ0LvvIkKY29uc3QgZG9jID0gYXdhaXQgZWRhLmRtdF9TZWxlY3RDb250cm9sLmdldEN1cnJlbnREb2N1bWVudEluZm8oKTsKCi8vIDMuIOi+k+WHuuaWh+aho+exu+Wei+OAgVVVSUTjgIHmoIfnrb7pobXkuI7miYDlsZ7lt6XnqIvvvIznoa7orqTmraPmmK/liJrmiZPlvIDnmoTmtYvor5Xlm77pobUKY29uc29sZS5sb2coJ2RvY3VtZW50VHlwZTonLCBkb2M/LmRvY3VtZW50VHlwZSk7CmNvbnNvbGUubG9nKCdkb2N1bWVudFV1aWQ6JywgZG9jPy51dWlkKTsKY29uc29sZS5sb2coJ3RhYklkOicsIGRvYz8udGFiSWQpOwpjb25zb2xlLmxvZygncGFyZW50UHJvamVjdFV1aWQ6JywgZG9jPy5wYXJlbnRQcm9qZWN0VXVpZCk7CmNvbnNvbGUubG9nKCdpc0ZvY3VzZWRQYWdlOicsIGRvYz8udXVpZCA9PT0gcGFnZVV1aWQpOwoKLy8gNC4g5riF55CG5rWL6K+V5Y6f55CG5Zu+77yI5aSE5LqO5omT5byA54q25oCB5Lmf5Y+v5Lul55u05o6l5Yig6Zmk77yJCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmNvbnN0IGRlbGV0ZWQgPSBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5kZWxldGVTY2hlbWF0aWMoc2NoZW1hdGljVXVpZCk7CmNvbnNvbGUubG9nKCdkZWxldGVkOicsIGRlbGV0ZWQpOwpgYGAK
+# DMT\_SelectControl class
+
+Document tree / selection control class
+
+## Signature
+
+```typescript
+class DMT_SelectControl
+```
+
+## Remarks
+
+Query and control of the selection focus in the document tree
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getCurrentDocumentInfo()](./DMT_SelectControl.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the properties of the current document
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getcurrentdocumentinfo
+
+# DMT\_SelectControl.getCurrentDocumentInfo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the properties of the current document
+
+## Signature
+
+```typescript
+function getCurrentDocumentInfo(): Promise<IDMT_EditorDocumentItem | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IDMT\_EditorDocumentItem](../interfaces/IDMT_EditorDocumentItem.md) \| undefined&gt;
+
+An object composed of the document type, UUID, the UUID of the project it belongs to, and the UUID of the library it belongs to. If it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+It will get the document type, UUID, and the UUID of the project or library it belongs to for the currently open document that has the last input focus
+
+## Example
+
+```javascript
+// 1. 创建专用测试原理图（自带图页 p1），打开该页让焦点落到测试文档上
+const schematicUuid = await eda.dmt_Schematic.createSchematic();
+await new Promise(r => setTimeout(r, 1500));
+const info = await eda.dmt_Schematic.getSchematicInfo(schematicUuid);
+const pageUuid = info.page[0].uuid;
+await eda.dmt_EditorControl.openDocument(pageUuid);
+await new Promise(r => setTimeout(r, 1000));
+
+// 2. 获取当前焦点文档的属性（documentType: 1=原理图, 3=PCB）
+const doc = await eda.dmt_SelectControl.getCurrentDocumentInfo();
+
+// 3. 输出文档类型、UUID、标签页与所属工程，确认正是刚打开的测试图页
+console.log('documentType:', doc?.documentType);
+console.log('documentUuid:', doc?.uuid);
+console.log('tabId:', doc?.tabId);
+console.log('parentProjectUuid:', doc?.parentProjectUuid);
+console.log('isFocusedPage:', doc?.uuid === pageUuid);
+
+// 4. 清理测试原理图（处于打开状态也可以直接删除）
+await new Promise(r => setTimeout(r, 1000));
+const deleted = await eda.dmt_Schematic.deleteSchematic(schematicUuid);
+console.log('deleted:', deleted);
+```

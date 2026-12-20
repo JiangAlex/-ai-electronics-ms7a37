@@ -1,1 +1,65 @@
-IyBFU0NIXF9FeHBvcnREb2N1bWVudEZpbGVUeXBlIGVudW0KCkV4cG9ydCBkb2N1bWVudCBmaWxlIHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTQ0hfRXhwb3J0RG9jdW1lbnRGaWxlVHlwZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKUERGCgo8L3RkPjx0ZD4KCmAnUERGJ2AKCjwvdGQ+PHRkPgoKUERGIOaWh+ahowoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUE5HCgo8L3RkPjx0ZD4KCmAnUE5HJ2AKCjwvdGQ+PHRkPgoKUE5HIOS9jeWbvgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU1ZHCgo8L3RkPjx0ZD4KCmAnU1ZHJ2AKCjwvdGQ+PHRkPgoKU1ZHIOefoumHj+WbvgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# ESCH\_ExportDocumentFileType enum
+
+Export document file type
+
+## Signature
+
+```typescript
+enum ESCH_ExportDocumentFileType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+PDF
+
+</td><td>
+
+`'PDF'`
+
+</td><td>
+
+PDF 文档
+
+</td></tr>
+<tr><td>
+
+PNG
+
+</td><td>
+
+`'PNG'`
+
+</td><td>
+
+PNG 位图
+
+</td></tr>
+<tr><td>
+
+SVG
+
+</td><td>
+
+`'SVG'`
+
+</td><td>
+
+SVG 矢量图
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,63 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZXBsYXkgYSByZWFsIEhlcm1lcyByZXF1ZXN0IChzeXN0ZW0gcHJvbXB0ICsgdG9vbHMpIGFuZCBtZWFzdXJlIHRpbWUgdG8gZmlyc3QgdG9rZW4uCgogIHR0ZnQucHkgLS10YWcgcXdlbjQtbXRwIFstLXJlcHMgM10gWy0tZHVtcCBkYXRhL2hlcm1lc19yZXF1ZXN0Lmpzb25dCgpQcm9tcHQgY2FjaGUgaXMgZGlzYWJsZWQgKGNhY2hlX3Byb21wdD1mYWxzZSkgc28gZXZlcnkgcmVwZXRpdGlvbiBwcm9jZXNzZXMgdGhlCmZ1bGwgcHJvbXB0LiBBcHBlbmRzIG9uZSBKU09OIGxpbmUgcGVyIHJlcGV0aXRpb24gdG8gcmVzdWx0cy90dGZ0Lmpzb25sLgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgdGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmltcG9ydCByZXF1ZXN0cwoKZnJvbSBydW5fZXZhbCBpbXBvcnQgSEVSRSwgUkVTVUxUUywgbG9hZF9lbnYKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tdGFnIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1yZXBzIiwgdHlwZT1pbnQsIGRlZmF1bHQ9MykKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1kdW1wIiwgZGVmYXVsdD1zdHIoSEVSRSAvICJkYXRhIiAvICJoZXJtZXNfcmVxdWVzdC5qc29uIikpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tZXh0cmEiLCBkZWZhdWx0PSJ7fSIsIGhlbHA9IkpTT04gbWVyZ2VkIGludG8gdGhlIHJlcXVlc3QgYm9keSIpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBsb2FkX2VudigpCiAgICBiYXNlLCBrZXkgPSBvcy5lbnZpcm9uWyJMT0NBTF9MTE1fQkFTRSJdLCBvcy5lbnZpcm9uWyJMT0NBTF9MTE1fQVBJX0tFWSJdCiAgICBib2R5ID0ganNvbi5sb2FkcyhQYXRoKGEuZHVtcCkucmVhZF90ZXh0KCkpCiAgICBib2R5LnVwZGF0ZShtb2RlbD0ibG9jYWwiLCBtYXhfdG9rZW5zPTMyLCBzdHJlYW09VHJ1ZSwgY2FjaGVfcHJvbXB0PUZhbHNlLAogICAgICAgICAgICAgICAgc3RyZWFtX29wdGlvbnM9eyJpbmNsdWRlX3VzYWdlIjogVHJ1ZX0pCiAgICBib2R5LnVwZGF0ZShqc29uLmxvYWRzKGEuZXh0cmEpKQogICAgUkVTVUxUUy5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgZm9yIGkgaW4gcmFuZ2UoYS5yZXBzKToKICAgICAgICB0MCA9IHRpbWUudGltZSgpCiAgICAgICAgdHRmdCwgdGltaW5ncywgdXNhZ2UgPSBOb25lLCBOb25lLCBOb25lCiAgICAgICAgd2l0aCByZXF1ZXN0cy5wb3N0KGYie2Jhc2V9L2NoYXQvY29tcGxldGlvbnMiLCBqc29uPWJvZHksIHN0cmVhbT1UcnVlLCB0aW1lb3V0PTE4MDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlYWRlcnM9eyJBdXRob3JpemF0aW9uIjogZiJCZWFyZXIge2tleX0ifSkgYXMgcjoKICAgICAgICAgICAgci5yYWlzZV9mb3Jfc3RhdHVzKCkKICAgICAgICAgICAgZm9yIHJhdyBpbiByLml0ZXJfbGluZXMoZGVsaW1pdGVyPWIiXG4iKToKICAgICAgICAgICAgICAgIHJhdyA9IHJhdy5kZWNvZGUoInV0Zi04Iikuc3RyaXAoKQogICAgICAgICAgICAgICAgaWYgbm90IHJhdy5zdGFydHN3aXRoKCJkYXRhOiIpIG9yIHJhd1s1Ol0uc3RyaXAoKSA9PSAiW0RPTkVdIjoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgYyA9IGpzb24ubG9hZHMocmF3WzU6XSkKICAgICAgICAgICAgICAgIHRpbWluZ3MgPSBjLmdldCgidGltaW5ncyIpIG9yIHRpbWluZ3MKICAgICAgICAgICAgICAgIHVzYWdlID0gYy5nZXQoInVzYWdlIikgb3IgdXNhZ2UKICAgICAgICAgICAgICAgIGZvciBjaCBpbiBjLmdldCgiY2hvaWNlcyIpIG9yIFtdOgogICAgICAgICAgICAgICAgICAgIGQgPSBjaC5nZXQoImRlbHRhIikgb3Ige30KICAgICAgICAgICAgICAgICAgICBpZiB0dGZ0IGlzIE5vbmUgYW5kIChkLmdldCgiY29udGVudCIpIG9yIGQuZ2V0KCJyZWFzb25pbmdfY29udGVudCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3IgZC5nZXQoInRvb2xfY2FsbHMiKSk6CiAgICAgICAgICAgICAgICAgICAgICAgIHR0ZnQgPSB0aW1lLnRpbWUoKSAtIHQwCiAgICAgICAgcmVjID0geyJ0YWciOiBhLnRhZywgInJlcCI6IGksICJ0dGZ0X3MiOiByb3VuZCh0dGZ0IG9yIC0xLCAyKSwKICAgICAgICAgICAgICAgInRvdGFsX3MiOiByb3VuZCh0aW1lLnRpbWUoKSAtIHQwLCAyKSwKICAgICAgICAgICAgICAgInByb21wdF90b2tlbnMiOiAodXNhZ2Ugb3Ige30pLmdldCgicHJvbXB0X3Rva2VucyIpLAogICAgICAgICAgICAgICAicHJvbXB0X3RwcyI6IHJvdW5kKCh0aW1pbmdzIG9yIHt9KS5nZXQoInByb21wdF9wZXJfc2Vjb25kIikgb3IgMCwgMSksCiAgICAgICAgICAgICAgICJnZW5fdHBzIjogcm91bmQoKHRpbWluZ3Mgb3Ige30pLmdldCgicHJlZGljdGVkX3Blcl9zZWNvbmQiKSBvciAwLCAxKX0KICAgICAgICBwcmludChqc29uLmR1bXBzKHJlYyksIGZsdXNoPVRydWUpCiAgICAgICAgd2l0aCAoUkVTVUxUUyAvICJ0dGZ0Lmpzb25sIikub3BlbigiYSIpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoanNvbi5kdW1wcyhyZWMpICsgIlxuIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Replay a real Hermes request (system prompt + tools) and measure time to first token.
+
+  ttft.py --tag qwen4-mtp [--reps 3] [--dump data/hermes_request.json]
+
+Prompt cache is disabled (cache_prompt=false) so every repetition processes the
+full prompt. Appends one JSON line per repetition to results/ttft.jsonl.
+"""
+import argparse
+import json
+import os
+import time
+from pathlib import Path
+
+import requests
+
+from run_eval import HERE, RESULTS, load_env
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tag", required=True)
+    ap.add_argument("--reps", type=int, default=3)
+    ap.add_argument("--dump", default=str(HERE / "data" / "hermes_request.json"))
+    ap.add_argument("--extra", default="{}", help="JSON merged into the request body")
+    a = ap.parse_args()
+    load_env()
+    base, key = os.environ["LOCAL_LLM_BASE"], os.environ["LOCAL_LLM_API_KEY"]
+    body = json.loads(Path(a.dump).read_text())
+    body.update(model="local", max_tokens=32, stream=True, cache_prompt=False,
+                stream_options={"include_usage": True})
+    body.update(json.loads(a.extra))
+    RESULTS.mkdir(exist_ok=True)
+    for i in range(a.reps):
+        t0 = time.time()
+        ttft, timings, usage = None, None, None
+        with requests.post(f"{base}/chat/completions", json=body, stream=True, timeout=1800,
+                           headers={"Authorization": f"Bearer {key}"}) as r:
+            r.raise_for_status()
+            for raw in r.iter_lines(delimiter=b"\n"):
+                raw = raw.decode("utf-8").strip()
+                if not raw.startswith("data:") or raw[5:].strip() == "[DONE]":
+                    continue
+                c = json.loads(raw[5:])
+                timings = c.get("timings") or timings
+                usage = c.get("usage") or usage
+                for ch in c.get("choices") or []:
+                    d = ch.get("delta") or {}
+                    if ttft is None and (d.get("content") or d.get("reasoning_content")
+                                         or d.get("tool_calls")):
+                        ttft = time.time() - t0
+        rec = {"tag": a.tag, "rep": i, "ttft_s": round(ttft or -1, 2),
+               "total_s": round(time.time() - t0, 2),
+               "prompt_tokens": (usage or {}).get("prompt_tokens"),
+               "prompt_tps": round((timings or {}).get("prompt_per_second") or 0, 1),
+               "gen_tps": round((timings or {}).get("predicted_per_second") or 0, 1)}
+        print(json.dumps(rec), flush=True)
+        with (RESULTS / "ttft.jsonl").open("a") as f:
+            f.write(json.dumps(rec) + "\n")
+
+
+if __name__ == "__main__":
+    main()

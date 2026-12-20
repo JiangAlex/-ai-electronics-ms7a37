@@ -1,1 +1,92 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQTSBwcm9iZTogZGlhZ25vc2Ugd2h5IHRoZSBFYXN5RURBIENMSSBpbnZva2UgcmV0dXJucyBubyBKU09OLgoKUmVhZC1vbmx5LiBUYWxrcyB0byB0aGUgQ0xJIHRoZSBzYW1lIHdheSB0b29scy9zY3JpcHRzL3BhcnRfbG9va3VwLnB5IGRvZXMsCmJ1dCBrZWVwcyBldmVyeSBpbnRlcm1lZGlhdGUgZmlsZSBzbyB0aGUgZmFpbHVyZSBjYW4gYmUgaW5zcGVjdGVkLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzciKQpXT1JLID0gUk9PVCAvICJwcm9qZWN0cyIgLyAiZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIiIC8gImxvZ3MiIC8gInZlcmlmeSIgLyAicG1fcHJvYmUiCldPUksubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQpFREFfRU5WID0geyoqb3MuZW52aXJvbiwgIlRNUERJUiI6ICIvdG1wIn0KCgpkZWYgcnVuX2NsaShhcmdzOiBsaXN0W3N0cl0sIHRhZzogc3RyLCB0aW1lb3V0OiBpbnQgPSA5MCkgLT4gdHVwbGVbaW50LCBzdHJdOgogICAgYmlucCA9IHNodXRpbC53aGljaCgiZWFzeWVkYS1wcm8iKQogICAgaWYgbm90IGJpbnA6CiAgICAgICAgcHJpbnQoIk5PX0JJTkFSWSIpCiAgICAgICAgcmV0dXJuIDEsICIiCiAgICBvdXRfcGF0aCA9IFdPUksgLyBmInt0YWd9Lm91dCIKICAgIGVycl9wYXRoID0gV09SSyAvIGYie3RhZ30uZXJyIgogICAgdHJ5OgogICAgICAgIHdpdGggb3BlbihvdXRfcGF0aCwgInciKSBhcyBmaCwgb3BlbihlcnJfcGF0aCwgInciKSBhcyBlaDoKICAgICAgICAgICAgciA9IHN1YnByb2Nlc3MucnVuKFtiaW5wLCAqYXJnc10sIHN0ZG91dD1maCwgc3RkZXJyPWVoLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD10aW1lb3V0LCBzdGFydF9uZXdfc2Vzc2lvbj1UcnVlLCBlbnY9RURBX0VOVikKICAgICAgICByZXR1cm4gci5yZXR1cm5jb2RlLCBvdXRfcGF0aC5yZWFkX3RleHQoZXJyb3JzPSJyZXBsYWNlIikKICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgIHJldHVybiAxMjQsIG91dF9wYXRoLnJlYWRfdGV4dChlcnJvcnM9InJlcGxhY2UiKSBpZiBvdXRfcGF0aC5leGlzdHMoKSBlbHNlICIiCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwcmludCgiPT0gZG9jdG9yID09IikKICAgIHJjLCB0ZXh0ID0gcnVuX2NsaShbImRvY3RvciJdLCAiZG9jdG9yIikKICAgIHByaW50KGYicmM9e3JjfSIpCiAgICBwcmludCh0ZXh0Wy0xNTAwOl0pCgogICAgcHJpbnQoIj09IG9wZW4gaGVhZGxlc3MgPT0iKQogICAgcmMsIHRleHQgPSBydW5fY2xpKFsib3BlbiIsICItLWhlYWRsZXNzIiwgInRydWUiXSwgIm9wZW4iKQogICAgcHJpbnQoZiJyYz17cmN9IikKICAgIHByaW50KHRleHRbLTE1MDA6XSkKICAgIHNpZCA9IE5vbmUKICAgIGZvciBsaW5lIGluIHJldmVyc2VkKHRleHQuc3BsaXRsaW5lcygpKToKICAgICAgICBsaW5lID0gbGluZS5zdHJpcCgpCiAgICAgICAgaWYgbGluZS5zdGFydHN3aXRoKCJ7Iik6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIG9iaiA9IGpzb24ubG9hZHMobGluZSkKICAgICAgICAgICAgZXhjZXB0IGpzb24uSlNPTkRlY29kZUVycm9yOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgaXNpbnN0YW5jZShvYmosIGRpY3QpIGFuZCBvYmouZ2V0KCJvayIpOgogICAgICAgICAgICAgICAgc2lkID0gKG9iai5nZXQoInZhbHVlIikgb3Ige30pLmdldCgic2Vzc2lvbklkIikKICAgICAgICAgICAgYnJlYWsKICAgIGlmIG5vdCBzaWQ6CiAgICAgICAgcHJpbnQoIk5PX1NFU1NJT05fSUQiKQogICAgICAgIHJldHVybiAyCgogICAgcHJpbnQoZiJzZXNzaW9uSWQ9e3NpZH0iKQoKICAgIGNvZGUgPSAiIiIKbGV0IG91dCA9IHtjbGlTcGFjZTogdHlwZW9mIF9FWFRBUElfQ0xJX0NPTU1BTkRfU1BBQ0VfLCBhcGk6IHR5cGVvZiBlZGEsIGtleXM6IFtdfTsKdHJ5IHsgb3V0LmtleXMgPSBPYmplY3Qua2V5cyhlZGEpLnNsaWNlKDAsIDQwKTsgfSBjYXRjaCAoZSkgeyBvdXQua2V5c0VyciA9IFN0cmluZyhlKTsgfQp0cnkgewogIGNvbnN0IHIgPSBhd2FpdCBlZGEubGliX0RldmljZS5zZWFyY2goIkNMMTBBMTA2TVE4Tk5OQyIsIHVuZGVmaW5lZCwgdW5kZWZpbmVkLCB1bmRlZmluZWQsIDMsIDEpOwogIG91dC5zZWFyY2hlZCA9IChyIHx8IFtdKS5sZW5ndGg7CiAgb3V0LnNhbXBsZSA9IChyIHx8IFtdKS5zbGljZSgwLCAyKS5tYXAoZCA9PiAoeyBuYW1lOiBkLm5hbWUsIHNwOiAoZC5vdGhlclByb3BlcnR5fHx7fSlbIlN1cHBsaWVyIFBhcnQiXSB9KSk7Cn0gY2F0Y2ggKGUpIHsgb3V0LnNlYXJjaEVyciA9IFN0cmluZyhlKTsgfQpyZXR1cm4gb3V0OwoiIiIKICAgIGNvZGVfZmlsZSA9IFdPUksgLyAicHJvYmUuanMiCiAgICBjb2RlX2ZpbGUud3JpdGVfdGV4dChjb2RlLCBlbmNvZGluZz0idXRmLTgiKQogICAgcHJpbnQoIj09IGludm9rZSA9PSIpCiAgICByYywgdGV4dCA9IHJ1bl9jbGkoWyJpbnZva2UiLCAiLS1zZXNzaW9uIiwgc2lkLCAiLS10aW1lb3V0IiwgIjYwMDAwIiwKICAgICAgICAgICAgICAgICAgICAgICAgICItLWNvZGUtZmlsZSIsIHN0cihjb2RlX2ZpbGUpLCAiLS1hcmdzIiwgInt9Il0sICJpbnZva2UiLCB0aW1lb3V0PTEyMCkKICAgIHByaW50KGYicmM9e3JjfSIpCiAgICBwcmludCh0ZXh0Wy0yNTAwOl0pCiAgICBlcnIgPSAoV09SSyAvICJpbnZva2UuZXJyIikKICAgIGlmIGVyci5leGlzdHMoKToKICAgICAgICBlID0gZXJyLnJlYWRfdGV4dChlcnJvcnM9InJlcGxhY2UiKQogICAgICAgIGlmIGUuc3RyaXAoKToKICAgICAgICAgICAgcHJpbnQoIi0tIHN0ZGVyciAtLSIpCiAgICAgICAgICAgIHByaW50KGVbLTEyMDA6XSkKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""PM probe: diagnose why the EasyEDA CLI invoke returns no JSON.
+
+Read-only. Talks to the CLI the same way tools/scripts/part_lookup.py does,
+but keeps every intermediate file so the failure can be inspected.
+"""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+WORK = ROOT / "projects" / "esp32s3-barcode-scanner" / "logs" / "verify" / "pm_probe"
+WORK.mkdir(parents=True, exist_ok=True)
+EDA_ENV = {**os.environ, "TMPDIR": "/tmp"}
+
+
+def run_cli(args: list[str], tag: str, timeout: int = 90) -> tuple[int, str]:
+    binp = shutil.which("easyeda-pro")
+    if not binp:
+        print("NO_BINARY")
+        return 1, ""
+    out_path = WORK / f"{tag}.out"
+    err_path = WORK / f"{tag}.err"
+    try:
+        with open(out_path, "w") as fh, open(err_path, "w") as eh:
+            r = subprocess.run([binp, *args], stdout=fh, stderr=eh,
+                               timeout=timeout, start_new_session=True, env=EDA_ENV)
+        return r.returncode, out_path.read_text(errors="replace")
+    except subprocess.TimeoutExpired:
+        return 124, out_path.read_text(errors="replace") if out_path.exists() else ""
+
+
+def main() -> int:
+    print("== doctor ==")
+    rc, text = run_cli(["doctor"], "doctor")
+    print(f"rc={rc}")
+    print(text[-1500:])
+
+    print("== open headless ==")
+    rc, text = run_cli(["open", "--headless", "true"], "open")
+    print(f"rc={rc}")
+    print(text[-1500:])
+    sid = None
+    for line in reversed(text.splitlines()):
+        line = line.strip()
+        if line.startswith("{"):
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(obj, dict) and obj.get("ok"):
+                sid = (obj.get("value") or {}).get("sessionId")
+            break
+    if not sid:
+        print("NO_SESSION_ID")
+        return 2
+
+    print(f"sessionId={sid}")
+
+    code = """
+let out = {cliSpace: typeof _EXTAPI_CLI_COMMAND_SPACE_, api: typeof eda, keys: []};
+try { out.keys = Object.keys(eda).slice(0, 40); } catch (e) { out.keysErr = String(e); }
+try {
+  const r = await eda.lib_Device.search("CL10A106MQ8NNNC", undefined, undefined, undefined, 3, 1);
+  out.searched = (r || []).length;
+  out.sample = (r || []).slice(0, 2).map(d => ({ name: d.name, sp: (d.otherProperty||{})["Supplier Part"] }));
+} catch (e) { out.searchErr = String(e); }
+return out;
+"""
+    code_file = WORK / "probe.js"
+    code_file.write_text(code, encoding="utf-8")
+    print("== invoke ==")
+    rc, text = run_cli(["invoke", "--session", sid, "--timeout", "60000",
+                         "--code-file", str(code_file), "--args", "{}"], "invoke", timeout=120)
+    print(f"rc={rc}")
+    print(text[-2500:])
+    err = (WORK / "invoke.err")
+    if err.exists():
+        e = err.read_text(errors="replace")
+        if e.strip():
+            print("-- stderr --")
+            print(e[-1200:])
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

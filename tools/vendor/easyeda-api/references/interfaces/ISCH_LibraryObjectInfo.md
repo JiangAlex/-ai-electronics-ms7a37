@@ -1,1 +1,119 @@
-IyBJU0NIXF9MaWJyYXJ5T2JqZWN0SW5mbyBpbnRlcmZhY2UKCuWFs+iBlOW6k+WvueixoeS/oeaBrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0xpYnJhcnlPYmplY3RJbmZvCmBgYAoKIyMgUmVtYXJrcwoK5YWz6IGU5bqT5Zmo5Lu2IC8g56ym5Y+3IC8g5bCB6KOF5LiJ6ICF57uT5p6E55u45ZCM77yM5YWx55So5pys57G75Z6L77ybYG5hbWVgIOS4uuW6k+S4reeahOaYvuekuuWQjeensO+8jCDku6XmnIDlsI8gVVVJRCDlr7nvvIhgbGlicmFyeVV1aWRgICsgYHV1aWRgPCEtLSAtLT7vvInliJvlu7rlm77lhYPml7blj6/og73kuLogYHVuZGVmaW5lZGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVV1aWRdKC4vSVNDSF9MaWJyYXJ5T2JqZWN0SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5omA5bGe5bqTIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lP10oLi9JU0NIX0xpYnJhcnlPYmplY3RJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bqT5a+56LGh5ZCN56ew77yI5pi+56S65ZCN56ew77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JU0NIX0xpYnJhcnlPYmplY3RJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlupPlr7nosaEgVVVJRO+8iOWZqOS7tiAvIOespuWPtyAvIOWwgeijheeahCBVVUlE77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX0xpYnJhcnlPYmplY3RJbmZvLmxpYnJhcnlVdWlkIHByb3BlcnR5CgrmiYDlsZ7lupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG5hbWUKCiMgSVNDSFxfTGlicmFyeU9iamVjdEluZm8ubmFtZSBwcm9wZXJ0eQoK5bqT5a+56LGh5ZCN56ew77yI5pi+56S65ZCN56ew77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJU0NIXF9MaWJyYXJ5T2JqZWN0SW5mby51dWlkIHByb3BlcnR5CgrlupPlr7nosaEgVVVJRO+8iOWZqOS7tiAvIOespuWPtyAvIOWwgeijheeahCBVVUlE77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ISCH\_LibraryObjectInfo interface
+
+关联库对象信息
+
+## Signature
+
+```typescript
+interface ISCH_LibraryObjectInfo
+```
+
+## Remarks
+
+关联库器件 / 符号 / 封装三者结构相同，共用本类型；`name` 为库中的显示名称， 以最小 UUID 对（`libraryUuid` + `uuid`<!-- -->）创建图元时可能为 `undefined`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./ISCH_LibraryObjectInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_LibraryObjectInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 库对象名称（显示名称）
+
+</td></tr>
+<tr><td>
+
+[uuid](./ISCH_LibraryObjectInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+库对象 UUID（器件 / 符号 / 封装的 UUID）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ISCH\_LibraryObjectInfo.libraryUuid property
+
+所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ISCH\_LibraryObjectInfo.name property
+
+库对象名称（显示名称）
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### uuid
+
+# ISCH\_LibraryObjectInfo.uuid property
+
+库对象 UUID（器件 / 符号 / 封装的 UUID）
+
+## Signature
+
+```typescript
+uuid: string;
+```

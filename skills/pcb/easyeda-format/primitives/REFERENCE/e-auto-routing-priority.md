@@ -1,1 +1,27 @@
-IyBFQXV0b1JvdXRpbmdQcmlvcml0eQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuiHquWKqOW4g+e6vyAtIOaViOaenOS8mOWFiOe6pwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgU1BFRURfRklSU1RgIHwgc3RyaW5nIHwg6YCf5bqm5LyY5YWIIHwKfCBgQ09NUExFVElPTl9GSVJTVGAgfCBzdHJpbmcgfCDlrozmiJDluqbkvJjlhYggfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtYXV0by1yb3V0aW5nLXByaW9yaXR5Lmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1hdXRvLXJvdXRpbmctcHJpb3JpdHkubWQpCgo=
+# EAutoRoutingPriority
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+自动布线 - 效果优先级
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SPEED_FIRST` | string | 速度优先 |
+| `COMPLETION_FIRST` | string | 完成度优先 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-auto-routing-priority.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-auto-routing-priority.md)
+

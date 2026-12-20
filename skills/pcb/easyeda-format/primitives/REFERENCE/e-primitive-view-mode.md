@@ -1,1 +1,27 @@
-IyBFUHJpbWl0aXZlVmlld01vZGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlm77lhYMt6KeG5Zu+5qih5byPCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBOT1JNQUxgIHwgc3RyaW5nIHwg5q2j5bi46KeG5Zu+IHwKfCBgT1VUTElORWAgfCBzdHJpbmcgfCDova7lu5Pop4blm74gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcHJpbWl0aXZlLXZpZXctbW9kZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcHJpbWl0aXZlLXZpZXctbW9kZS5tZCkKCg==
+# EPrimitiveViewMode
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图元-视图模式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NORMAL` | string | 正常视图 |
+| `OUTLINE` | string | 轮廓视图 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-primitive-view-mode.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-primitive-view-mode.md)
+

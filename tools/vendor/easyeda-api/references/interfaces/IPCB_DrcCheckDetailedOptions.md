@@ -1,1 +1,61 @@
-IyBJUENCXF9EcmNDaGVja0RldGFpbGVkT3B0aW9ucyBpbnRlcmZhY2UKCkRSQyDor6bnu4bmo4Dmn6XlhaXlj4IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9EcmNDaGVja0RldGFpbGVkT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaW5jbHVkZUdyb3Vwcz9dKC4vSVBDQl9EcmNDaGVja0RldGFpbGVkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblnKjov5Tlm57nu5PmnpzkuK3ljIXlkKvliIbnu4Tkv6Hmga8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaW5jbHVkZWdyb3VwcwoKIyBJUENCXF9EcmNDaGVja0RldGFpbGVkT3B0aW9ucy5pbmNsdWRlR3JvdXBzIHByb3BlcnR5CgrmmK/lkKblnKjov5Tlm57nu5PmnpzkuK3ljIXlkKvliIbnu4Tkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbmNsdWRlR3JvdXBzPzogYm9vbGVhbjsKYGBgCg==
+# IPCB\_DrcCheckDetailedOptions interface
+
+DRC 详细检查入参
+
+## Signature
+
+```typescript
+interface IPCB_DrcCheckDetailedOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[includeGroups?](./IPCB_DrcCheckDetailedOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否在返回结果中包含分组信息
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### includegroups
+
+# IPCB\_DrcCheckDetailedOptions.includeGroups property
+
+是否在返回结果中包含分组信息
+
+## Signature
+
+```typescript
+includeGroups?: boolean;
+```

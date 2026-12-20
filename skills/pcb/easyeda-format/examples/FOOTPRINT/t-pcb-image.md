@@ -1,1 +1,15 @@
-IyBUUGNiSW1hZ2Ug5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IklNQUdFIiwidGlja2V0IjoxMjksImlkIjoiNjBlMjZiMjI3MzAzY2I1MSJ9fHx7InBhcnRpdGlvbklkIjoiIiwiZ3JvdXBJZCI6IjAiLCJsYXllcklkIjoxLCJzdGFydFgiOi0xMTMwLCJzdGFydFkiOjE1NTUsIndpZHRoIjoxNjQ5LjAxNTgsImhlaWdodCI6MzAwMCwiYW5nbGUiOjAsIm1pcnJvciI6ZmFsc2UsInBhdGgiOltbLTc4OC41LDYyMy41MDU1LCJMIiwtNzg4LjUsLTE4Ny40OTksMC4wMDQ0LC0xODcuNDk5LDc4OC41MDg3LC0xODcuNDk5LDc4OC41MDg3LDYyMy41MDU1LDc4OC41MDg3LDE0MzQuNTEsMC4wMDQ0LDE0MzQuNTEsLTc4OC41LDE0MzQuNTEsLTc4OC41LDYyMy41MDU1XV0sImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6LTF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC9pbWFnZS5tZCkKCg==
+# TPcbImage 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"IMAGE","ticket":129,"id":"60e26b227303cb51"}||{"partitionId":"","groupId":"0","layerId":1,"startX":-1130,"startY":1555,"width":1649.0158,"height":3000,"angle":0,"mirror":false,"path":[[-788.5,623.5055,"L",-788.5,-187.499,0.0044,-187.499,788.5087,-187.499,788.5087,623.5055,788.5087,1434.51,0.0044,1434.51,-788.5,1434.51,-788.5,623.5055]],"locked":false,"zIndex":-1}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/image.md)
+

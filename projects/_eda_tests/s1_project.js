@@ -1,1 +1,25 @@
-Ly8gU3RlcCAxOiBjcmVhdGUgYW4gb2ZmbGluZSBlcHJqMyBwcm9qZWN0IHdpdGggb25lIGJvYXJkIChzY2hlbWF0aWMgKyBQQ0IpIGFuZCBvcGVuIHRoZSBzY2hlbWF0aWMgcGFnZS4KY29uc3QgbmFtZSA9ICJraXJvX2VkYV9mZWFzaWJpbGl0eV8iICsgX19DTElfXy5hcmdzLnRhZzsKY29uc3QgcHJvamVjdFV1aWQgPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuY3JlYXRlUHJvamVjdChuYW1lLCBuYW1lLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwKICAiS2lybyBmZWFzaWJpbGl0eSB0ZXN0IC0gTk9UIGEgcmVhbCBkZXNpZ24iLCB1bmRlZmluZWQsICJlcHJqMyIpOwppZiAoIXByb2plY3RVdWlkKSB0aHJvdyBuZXcgRXJyb3IoImNyZWF0ZVByb2plY3QgcmV0dXJuZWQgdW5kZWZpbmVkIik7CmF3YWl0IGVkYS5kbXRfUHJvamVjdC5vcGVuUHJvamVjdChwcm9qZWN0VXVpZCk7CmF3YWl0IGVkYS5kbXRfUHJvamVjdC53YWl0Rm9yUmVhZHkocHJvamVjdFV1aWQsIDMwMDAwKTsKCmNvbnN0IHNjaFV1aWQgPSBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5jcmVhdGVTY2hlbWF0aWMoIkJvYXJkMSIpOwpjb25zdCBwY2JVdWlkID0gYXdhaXQgZWRhLmRtdF9QY2IuY3JlYXRlUGNiKCJCb2FyZDEiKTsKYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LndhaXRGb3JSZWFkeShwcm9qZWN0VXVpZCwgMzAwMDApOwpsZXQgc2NoSW5mbyA9IGF3YWl0IGVkYS5kbXRfU2NoZW1hdGljLmdldFNjaGVtYXRpY0luZm8oc2NoVXVpZCk7CmxldCBwY2JJbmZvID0gYXdhaXQgZWRhLmRtdF9QY2IuZ2V0UGNiSW5mbyhwY2JVdWlkKTsKbGV0IGJvYXJkTmFtZSA9IHNjaEluZm8gJiYgc2NoSW5mby5wYXJlbnRCb2FyZE5hbWU7CmlmICghYm9hcmROYW1lIHx8ICEocGNiSW5mbyAmJiBwY2JJbmZvLnBhcmVudEJvYXJkTmFtZSkpIHsKICBib2FyZE5hbWUgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmNyZWF0ZUJvYXJkKHNjaFV1aWQsIHBjYlV1aWQpOwogIGF3YWl0IGVkYS5kbXRfUHJvamVjdC53YWl0Rm9yUmVhZHkocHJvamVjdFV1aWQsIDMwMDAwKTsKICBzY2hJbmZvID0gYXdhaXQgZWRhLmRtdF9TY2hlbWF0aWMuZ2V0U2NoZW1hdGljSW5mbyhzY2hVdWlkKTsKICBwY2JJbmZvID0gYXdhaXQgZWRhLmRtdF9QY2IuZ2V0UGNiSW5mbyhwY2JVdWlkKTsKfQpjb25zdCBwYWdlcyA9IChzY2hJbmZvICYmIHNjaEluZm8ucGFnZSkgfHwgW107CmNvbnN0IHBhZ2VVdWlkID0gcGFnZXMubGVuZ3RoID8gcGFnZXNbMF0udXVpZCA6IHVuZGVmaW5lZDsKcmV0dXJuIHsgcHJvamVjdFV1aWQsIG5hbWUsIHNjaFV1aWQsIHBjYlV1aWQsIGJvYXJkTmFtZSwKICAgICAgICAgc2NoUGFyZW50Qm9hcmQ6IHNjaEluZm8gJiYgc2NoSW5mby5wYXJlbnRCb2FyZE5hbWUsIHBjYlBhcmVudEJvYXJkOiBwY2JJbmZvICYmIHBjYkluZm8ucGFyZW50Qm9hcmROYW1lLAogICAgICAgICBwYWdlVXVpZCwgc2NoSW5mb0tleXM6IHNjaEluZm8gPyBPYmplY3Qua2V5cyhzY2hJbmZvKSA6IG51bGwgfTsK
+// Step 1: create an offline eprj3 project with one board (schematic + PCB) and open the schematic page.
+const name = "kiro_eda_feasibility_" + __CLI__.args.tag;
+const projectUuid = await eda.dmt_Project.createProject(name, name, undefined, undefined,
+  "Kiro feasibility test - NOT a real design", undefined, "eprj3");
+if (!projectUuid) throw new Error("createProject returned undefined");
+await eda.dmt_Project.openProject(projectUuid);
+await eda.dmt_Project.waitForReady(projectUuid, 30000);
+
+const schUuid = await eda.dmt_Schematic.createSchematic("Board1");
+const pcbUuid = await eda.dmt_Pcb.createPcb("Board1");
+await eda.dmt_Project.waitForReady(projectUuid, 30000);
+let schInfo = await eda.dmt_Schematic.getSchematicInfo(schUuid);
+let pcbInfo = await eda.dmt_Pcb.getPcbInfo(pcbUuid);
+let boardName = schInfo && schInfo.parentBoardName;
+if (!boardName || !(pcbInfo && pcbInfo.parentBoardName)) {
+  boardName = await eda.dmt_Board.createBoard(schUuid, pcbUuid);
+  await eda.dmt_Project.waitForReady(projectUuid, 30000);
+  schInfo = await eda.dmt_Schematic.getSchematicInfo(schUuid);
+  pcbInfo = await eda.dmt_Pcb.getPcbInfo(pcbUuid);
+}
+const pages = (schInfo && schInfo.page) || [];
+const pageUuid = pages.length ? pages[0].uuid : undefined;
+return { projectUuid, name, schUuid, pcbUuid, boardName,
+         schParentBoard: schInfo && schInfo.parentBoardName, pcbParentBoard: pcbInfo && pcbInfo.parentBoardName,
+         pageUuid, schInfoKeys: schInfo ? Object.keys(schInfo) : null };

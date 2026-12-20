@@ -1,1 +1,143 @@
-IyBJUENCXF9EcmNWaW9sYXRpb24gaW50ZXJmYWNlCgpEUkMg6L+d6KeE6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfRHJjVmlvbGF0aW9uIGV4dGVuZHMgSVBDQl9WaW9sYXRpb25CYXNlCmBgYAoqKkV4dGVuZHM6KiogW0lQQ0JcX1Zpb2xhdGlvbkJhc2VdKC4vSVBDQl9WaW9sYXRpb25CYXNlLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjbGVhcmFuY2U/XSguL0lQQ0JfRHJjVmlvbGF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a6e6ZmF6Ze06LedCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZXhwbGFuYXRpb25dKC4vSVBDQl9EcmNWaW9sYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCui/neinhOivtOaYjgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dsb2JhbEluZGV4XSguL0lQQ0JfRHJjVmlvbGF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrov53op4TpobkgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5EaXN0YW5jZT9dKC4vSVBDQl9EcmNWaW9sYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnIDlsI/pl7Tot50KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2xlYXJhbmNlCgojIElQQ0JcX0RyY1Zpb2xhdGlvbi5jbGVhcmFuY2UgcHJvcGVydHkKCuWunumZhemXtOi3nQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsZWFyYW5jZT86IG51bWJlcjsKYGBgCgojIyMgZXhwbGFuYXRpb24KCiMgSVBDQlxfRHJjVmlvbGF0aW9uLmV4cGxhbmF0aW9uIHByb3BlcnR5Cgrov53op4Tor7TmmI4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleHBsYW5hdGlvbjogc3RyaW5nOwpgYGAKCiMjIyBnbG9iYWxpbmRleAoKIyBJUENCXF9EcmNWaW9sYXRpb24uZ2xvYmFsSW5kZXggcHJvcGVydHkKCui/neinhOmhuSBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmdsb2JhbEluZGV4OiBzdHJpbmc7CmBgYAoKIyMjIG1pbmRpc3RhbmNlCgojIElQQ0JcX0RyY1Zpb2xhdGlvbi5taW5EaXN0YW5jZSBwcm9wZXJ0eQoK5pyA5bCP6Ze06LedCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluRGlzdGFuY2U/OiBudW1iZXI7CmBgYAo=
+# IPCB\_DrcViolation interface
+
+DRC 违规项
+
+## Signature
+
+```typescript
+interface IPCB_DrcViolation extends IPCB_ViolationBase
+```
+**Extends:** [IPCB\_ViolationBase](./IPCB_ViolationBase.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[clearance?](./IPCB_DrcViolation.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 实际间距
+
+</td></tr>
+<tr><td>
+
+[explanation](./IPCB_DrcViolation.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+违规说明
+
+</td></tr>
+<tr><td>
+
+[globalIndex](./IPCB_DrcViolation.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+违规项 ID
+
+</td></tr>
+<tr><td>
+
+[minDistance?](./IPCB_DrcViolation.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小间距
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### clearance
+
+# IPCB\_DrcViolation.clearance property
+
+实际间距
+
+## Signature
+
+```typescript
+clearance?: number;
+```
+
+### explanation
+
+# IPCB\_DrcViolation.explanation property
+
+违规说明
+
+## Signature
+
+```typescript
+explanation: string;
+```
+
+### globalindex
+
+# IPCB\_DrcViolation.globalIndex property
+
+违规项 ID
+
+## Signature
+
+```typescript
+globalIndex: string;
+```
+
+### mindistance
+
+# IPCB\_DrcViolation.minDistance property
+
+最小间距
+
+## Signature
+
+```typescript
+minDistance?: number;
+```

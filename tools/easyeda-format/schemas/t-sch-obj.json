@@ -1,1 +1,82 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJncm91cElkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5YiG57uE57yW5Y+377ybKirkuKTnp43jgIzmnKrmiJDnu4TjgI3lvaLmgIHpg73ooajnpLrmnKrmiJDnu4QqKu+8mlxuLSAqKjMuMCDlhpnnm5jml7bor6XplK7moLnmnKzkuI3lrZjlnKgqKu+8muWGmeWFpeerr+WPliBgbW9kZWwuY29tYmluYXRpb24/LmlkYO+8jOacquaIkOe7hOWNsyBgdW5kZWZpbmVkYO+8jFxuICDnu48gYEpTT04uc3RyaW5naWZ5YCDlkI7mlbTplK7ooqvkuKLlvIPvvIzmtojotLnmlrnpobsqKuaMieWPr+mAiemUruWkhOeQhioq77ybXG4tICoqYFwiXCJgIOWPquWHuueOsOWcqCAyLjAg6L+B56e75pWw5o2u6YeMKirvvIgyLjAg4oaSIDMuMCDovazmjaLohb/ljp/moLfluKbnnYDlroPvvInjgIJcblxu4oeSIOexu+Wei+S4iuagh+S4uioq5Y+v6YCJKirvvIhgZ3JvdXBJZD86YO+8ie+8jOS4juWGmeebmOerr+OAjOacquaIkOe7hOS4jeS6p+WHuuivpemUruOAjeS4gOiHtOOAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiekluZGV4IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5ZCM5bGC5YaF55qE5Y+g5pS+5qyh5bqP77ya5riy5p+T5o6S5bqP6ZSu77yM5pWw5YC86LaK5bCP6LaK6Z2g5LiL77yI5qC85byP6YeM5rKh5pyJ6auY5bqm6K+t5LmJ77yJIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgIm51bWJlciIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAicGFydElkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5omA5bGe6YOo5Lu257yW5Y+377yIKirlj6/pgIkqKu+8jOecn+acuuWtmOWcqOaVtOmUrue8uuWkseeahCBDT01QT05FTlTvvInvvJpcbioq56ym5Y+36aG1KirkuIrooajnpLroh6rouqvlvZLlsZ7kuo7lk6rkuKrpg6jku7bvvIwqKuWbvumhtSoq55qE5YWD5Lu25YiZ5oyH5ZCR5a6DKirlhbPogZTnmoTnrKblj7fmlofmoaMqKumHjOeahOmDqOS7tuOAglxu5Y+W5YC85Y2z55uu5qCHIGBQQVJUYCDooYznmoQgYGlkYO+8iGBQQVJUYCDooYzlj6rlrZjlnKjkuo4gU1lNQk9MIOaWh+aho++8jOingSBgVFBhcnRg77yJ44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ5QXhpc0RpcmVjdGlvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIlkg6L205pa55ZCR5qCH6K6w77yaKirku4UgZXByajMg5pys5Zyw5paH5Lu25qC85byP5Lya5bimKirvvIzor7vnm5jml7booqvliaXnprvjgIJcblxu5Y+W5YC877yaYHVwYCA9ICoq56yb5Y2h5bCU5Z2Q5qCH57O777yIWSDlkJHkuIrvvIkqKu+8jOacrOihjOWdkOagh+W3suaMieWug+WGmeWHuu+8iOacrOWcsOaWh+S7tuWbuuWumueUqOWug++8ie+8jGBkb3duYCA9ICoq5bGP5bmV5Z2Q5qCH57O777yIWSDlkJHkuIvvvIkqKu+8iOe8lui+keWZqOWGhemDqOS4juS6keerr+eahOW4uOaAge+8iVxu4oCU4oCUKirlrZfmrrXnvLrlpLHnrYnku7fkuo7lroMqKu+8jOS4pOiAheaYr+WQjOS4gOS7tuS6i++8m+S4pOWll+WdkOagh+ezu+S4i+WQjOS4gOS4quW9oueKtueahCB5ICoq5LqS5Li655u45Y+N5pWwKirjgILlrozmlbTor63kuYnop4EgYFRZQXhpc0RpcmVjdGlvbmDjgIJcblxu4pqg77iPIOacrOWfuuexu+iiq+WkmuS4quWbvuWFg+e7p+aJv++8jCoq5ZCE6Ieq6KKr57+76L2s55qE5a2X5q615LiN5ZCMKirigJTigJTlrozmlbTlr7nnhafooajop4EgYFRZQXhpc0RpcmVjdGlvbmDjgIJcbuacrOWfuuexu+ebtOaOpeimhueblueahO+8mmBBVFRSYC9gVEVYVGAvYFBJTmAvYENPTVBPTkVOVGAg57+7IGB5YO+8m2BPQkpgL2BUQUJMRWAg57+7IGBzdGFydFlg77ybXG5gQVJDYCDnv7sgYHN0YXJ0WWAvYHJlZmVyWWAvYGVuZFlg77ybYENJUkNMRWAvYEVMTElQU0VgIOe/uyBgY2VudGVyWWAgKyDlhoXltYwgYHRleHQueWDvvJtcbmBSRUNUYCDnv7sgYGRvdFkxYC9gZG90WTJgICsgYHRleHQueWDvvJtgTUFTS19SRUdJT05gIOe/uyBgZG90WTFgL2Bkb3RZMmDvvJtgUE9MWWAg57+7XG5gcG9pbnRzYCDlkITpobnnmoQgYHlg77ybYEJFWklFUmAg57+7IGBjb250cm9sc2Ag55qE5aWH5pWw5LiL5qCH44CCXG5gcm90YXRpb25gIC8gYGlzTWlycm9yYCAvIGB6SW5kZXhgIOS4juaJgOacieW5heWAvOWtl+autSoq5LiN57+7KirjgIIiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAidXAiLAogICAgICAgICJkb3duIgogICAgICBdCiAgICB9LAogICAgImxvY2tlZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpumUgeWumuOAguWtmOmHj+ecn+WunuWvvOWHuumHjOivpemUruezu+e7n+aAp+e8uuWkse+8jOaVheacrOexu+Wei+agh+S4uuWPr+mAie+8iOWFtuS9meWtl+auteWPo+W+hOWQjCBgVFNjaEJhc2UubG9ja2VkYO+8ieOAgiIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgImZpbGVOYW1lIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5paH5Lu25ZCNIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJzdGFydFgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlt6bkuIrop5IgWO+8iDAuMDEgaW5jaO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAic3RhcnRZIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bem5LiK6KeSIFnvvIgwLjAxIGluY2jvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgIndpZHRoIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5a69XG7ljZXkvY3vvJoqKjAuMDEgaW5jaCoqIiwKICAgICAgInR5cGUiOiAibnVtYmVyIiwKICAgICAgIm1pbmltdW0iOiAwCiAgICB9LAogICAgImhlaWdodCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIumrmFxu5Y2V5L2N77yaKiowLjAxIGluY2gqKiIsCiAgICAgICJ0eXBlIjogIm51bWJlciIsCiAgICAgICJtaW5pbXVtIjogMAogICAgfSwKICAgICJyb3RhdGlvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaXi+i9rOinkuW6pu+8iOinkuW6puWItu+8jCoq6YCG5pe26ZKI5Li65q2jKirvvInvvJrnu5Xlt6bkuIrop5Lml4vovawiLAogICAgICAidHlwZSI6ICJudW1iZXIiLAogICAgICAibWluaW11bSI6IDAsCiAgICAgICJtYXhpbXVtIjogMzYwCiAgICB9LAogICAgImlzTWlycm9yIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5piv5ZCm6ZWc5YOPIiwKICAgICAgInR5cGUiOiAiYm9vbGVhbiIKICAgIH0sCiAgICAiY29udGVudCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS6jOi/m+WItuaVsOaNru+8jOacieS4pOenjeaooeW8j+S4gOiIrOagvOW8j++8jDEu6YG15b6qIERhdGEgVXJscyDop4TojIMgZGF0YTpbPG1lZGlhdHlwZT5dWztiYXNlNjRdLDxkYXRhPiAyLkJMT0LlvJXnlKjmqKHlvI/vvIxibG9iOmhhc2hpZCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl4oZGF0YTp8YmxvYjopIgogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgInpJbmRleCIsCiAgICAiZmlsZU5hbWUiLAogICAgInN0YXJ0WCIsCiAgICAic3RhcnRZIiwKICAgICJ3aWR0aCIsCiAgICAiaGVpZ2h0IiwKICAgICJyb3RhdGlvbiIsCiAgICAiaXNNaXJyb3IiLAogICAgImNvbnRlbnQiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi5Y6f55CG5Zu+5LqM6L+b5Yi25YaF5bWM5a+56LGhXG5cbioq5YaF5bWM5Zyo55S75biD5LiK55qE5Zu+54mHIC8g6ZmE5Lu2KirvvIzkuIDooYzkuIDmnaHvvIhgdHlwZTpcIk9CSlwiYO+8ie+8mueUsSBgZmlsZU5hbWVg44CB5bem5LiK6KeSIGBzdGFydFhgIC8gYHN0YXJ0WWDjgIFcbmB3aWR0aGAgLyBgaGVpZ2h0YOOAgeaXi+i9rOS4jumVnOWDj+WumuS9je+8jGBjb250ZW50YCDlrZjkuozov5vliLbmlbDmja7mnKzkvZPmiJbmjIflkJHlroPnmoTlvJXnlKjjgIJcblxuYGNvbnRlbnRgIOaMieWJjee8gOWIhuS4pOenjeWPo+W+hO+8mmBkYXRhOjxtZWRpYXR5cGU+O2Jhc2U2NCwuLi5gIOaYryoq5YaF6IGUKirvvIhEYXRhIFVSTCDlvaLmgIHvvInvvJtcbmBibG9iOjxoYXNoPmAg5pivKirlvJXnlKgqKuKAlOKAlOS6jOi/m+WItuacrOS9kyoq5LiN5Zyo6L+Z6KGM6YeMKirvvIzogIzlnKgqKuWFqOW3peeoi+WFseeUqCoq55qEIEJMT0Ig5paH5qGj5Lit77yMXG7pgqPku73mlofmoaPnmoQgaWQg5bCx5piv6L+Z5LiqIGhhc2jjgILimqDvuI8g5byV55So5qih5byP5LiL5bCR5LqGIEJMT0Ig5paH5qGj77yM5pys6KGM5bCx5Y+q5Ymp5LiA5Liq5oKs56m65byV55So44CCXG5cbuKaoO+4jyAqKmBjb250ZW50YCDlv4XpobvlrZjlnKgqKu+8muino+eggeaXtuS8muWvuSBgY29udGVudGAg6LCDIGBzdGFydHNXaXRoYO+8jOe8uuWtl+auteS8muaKm+mUmeW5tioq5Lit5pat5ZCM5LiA5om55Ymp5L2Z5Zu+5YWD55qE5Yqg6L29KirvvJtcbuWPpuWkliBgd2lkdGhgIC8gYGhlaWdodGAg5b+F6aG7KirmnInpmZDkuJQgYOKJpSAwYCoq77yI6LSf5YC85oiW6Z2e5pyJ6ZmQ5Lya6KKr5pW05p2h5Lii5byD77yJ44CCXG5cbuacrOihjOeahCBgaWRgIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbvvInvvIzlm77lhYMgaWQg55qE5Yeg57G75b2i5oCB5LiO5Yik5Yir6KeBIGBURWxlbWVudElkYOOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "groupId": {
+      "description": "分组编号；**两种「未成组」形态都表示未成组**：\n- **3.0 写盘时该键根本不存在**：写入端取 `model.combination?.id`，未成组即 `undefined`，\n  经 `JSON.stringify` 后整键被丢弃，消费方须**按可选键处理**；\n- **`\"\"` 只出现在 2.0 迁移数据里**（2.0 → 3.0 转换腿原样带着它）。\n\n⇒ 类型上标为**可选**（`groupId?:`），与写盘端「未成组不产出该键」一致。",
+      "type": "string"
+    },
+    "zIndex": {
+      "description": "同层内的叠放次序：渲染排序键，数值越小越靠下（格式里没有高度语义）",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "partId": {
+      "description": "所属部件编号（**可选**，真机存在整键缺失的 COMPONENT）：\n**符号页**上表示自身归属于哪个部件，**图页**的元件则指向它**关联的符号文档**里的部件。\n取值即目标 `PART` 行的 `id`（`PART` 行只存在于 SYMBOL 文档，见 `TPart`）。",
+      "type": "string"
+    },
+    "yAxisDirection": {
+      "description": "Y 轴方向标记：**仅 eprj3 本地文件格式会带**，读盘时被剥离。\n\n取值：`up` = **笛卡尔坐标系（Y 向上）**，本行坐标已按它写出（本地文件固定用它），`down` = **屏幕坐标系（Y 向下）**（编辑器内部与云端的常态）\n——**字段缺失等价于它**，两者是同一件事；两套坐标系下同一个形状的 y **互为相反数**。完整语义见 `TYAxisDirection`。\n\n⚠️ 本基类被多个图元继承，**各自被翻转的字段不同**——完整对照表见 `TYAxisDirection`。\n本基类直接覆盖的：`ATTR`/`TEXT`/`PIN`/`COMPONENT` 翻 `y`；`OBJ`/`TABLE` 翻 `startY`；\n`ARC` 翻 `startY`/`referY`/`endY`；`CIRCLE`/`ELLIPSE` 翻 `centerY` + 内嵌 `text.y`；\n`RECT` 翻 `dotY1`/`dotY2` + `text.y`；`MASK_REGION` 翻 `dotY1`/`dotY2`；`POLY` 翻\n`points` 各项的 `y`；`BEZIER` 翻 `controls` 的奇数下标。\n`rotation` / `isMirror` / `zIndex` 与所有幅值字段**不翻**。",
+      "type": "string",
+      "enum": [
+        "up",
+        "down"
+      ]
+    },
+    "locked": {
+      "description": "是否锁定。存量真实导出里该键系统性缺失，故本类型标为可选（其余字段口径同 `TSchBase.locked`）。",
+      "type": "boolean"
+    },
+    "fileName": {
+      "description": "文件名",
+      "type": "string"
+    },
+    "startX": {
+      "description": "左上角 X（0.01 inch）",
+      "type": "number"
+    },
+    "startY": {
+      "description": "左上角 Y（0.01 inch）",
+      "type": "number"
+    },
+    "width": {
+      "description": "宽\n单位：**0.01 inch**",
+      "type": "number",
+      "minimum": 0
+    },
+    "height": {
+      "description": "高\n单位：**0.01 inch**",
+      "type": "number",
+      "minimum": 0
+    },
+    "rotation": {
+      "description": "旋转角度（角度制，**逆时针为正**）：绕左上角旋转",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 360
+    },
+    "isMirror": {
+      "description": "是否镜像",
+      "type": "boolean"
+    },
+    "content": {
+      "description": "二进制数据，有两种模式一般格式，1.遵循 Data Urls 规范 data:[<mediatype>][;base64],<data> 2.BLOB引用模式，blob:hashid",
+      "type": "string",
+      "pattern": "^(data:|blob:)"
+    }
+  },
+  "required": [
+    "zIndex",
+    "fileName",
+    "startX",
+    "startY",
+    "width",
+    "height",
+    "rotation",
+    "isMirror",
+    "content"
+  ],
+  "description": "原理图二进制内嵌对象\n\n**内嵌在画布上的图片 / 附件**，一行一条（`type:\"OBJ\"`）：由 `fileName`、左上角 `startX` / `startY`、\n`width` / `height`、旋转与镜像定位，`content` 存二进制数据本体或指向它的引用。\n\n`content` 按前缀分两种口径：`data:<mediatype>;base64,...` 是**内联**（Data URL 形态）；\n`blob:<hash>` 是**引用**——二进制本体**不在这行里**，而在**全工程共用**的 BLOB 文档中，\n那份文档的 id 就是这个 hash。⚠️ 引用模式下少了 BLOB 文档，本行就只剩一个悬空引用。\n\n⚠️ **`content` 必须存在**：解码时会对 `content` 调 `startsWith`，缺字段会抛错并**中断同一批剩余图元的加载**；\n另外 `width` / `height` 必须**有限且 `≥ 0`**（负值或非有限会被整条丢弃）。\n\n本行的 `id` 由编辑器生成（随机 16 位小写十六进制），图元 id 的几类形态与判别见 `TElementId`。"
+}

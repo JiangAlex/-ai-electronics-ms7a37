@@ -1,1 +1,23 @@
-56ysIDEg6Kqy56ysIDUg5qyh5LiK6KqyIDIwMjYtMTItMTAgMTg6NDbigJMxODo0Oe+8iOe+pOe1hO+8jOWtuOeUnyBvcmdhcmNoLXJkIOiHquihjOaTjeS9nO+8iQrmlpnomZ/vvJpVNCBDNDI3NjAy44CBQzgvQzkgQzE5NzAy44CBQzExL0MxMCBDMzA3MzMxCmNoZWNrLmpz77yaZXJjUGFzcyB0cnVl44CBZXJjQ291bnQgMOOAgXNob3J0ZWQgMO+8m21pc21hdGNoZXMgW10KZ3JhZGUucHkgVTQgQzggQzExIEM5IEMxMO+8mgp7CiAicmVmcyI6IFsKICAiVTQiLAogICJDOCIsCiAgIkMxMSIsCiAgIkM5IiwKICAiQzEwIgogXSwKICJwaW5zX2NoZWNrZWQiOiAxMywKICJuY19waW5zIjogWwogICJVNC00IgogXSwKICJlcnJvcnMiOiBbXSwKICJub3RlcyI6IFtdLAogInBhc3MiOiB0cnVlLAogImVyY19wYXNzIjogdHJ1ZSwKICJlcmNfaXRlbXMiOiBudWxsCn0K5YKZ6Ki777ya5a2455Sf5YmN5q61IHRvb2xfY2FsbCDmvI8gcGF0aCDlj4PmlbjlpJrmrKHvvIjpnZ4gRWFzeUVEQSDpjK/oqqTvvInjgIIxODo0OToxNyDlrbjnlJ/lm57loLHntpPnvqTntYTkuqTmo5LntaYgcGNiLWFnZW5077yIb3JnYXJjaC1wcm9kdWN077yJ77yMcGNiLWFnZW50IOiHquihjOaOoua4rCBFYXN5RURB77yM5aSa6ZaL56ys5LqM5YCLIG93bmVyIOKGkiBCUklER0VfTk9UX1JFQURZ44CC6ICB5birIDE4OjUzIOa4heeQhuOAggo=
+第 1 課第 5 次上課 2026-12-10 18:46–18:49（群組，學生 orgarch-rd 自行操作）
+料號：U4 C427602、C8/C9 C19702、C11/C10 C307331
+check.js：ercPass true、ercCount 0、shorted 0；mismatches []
+grade.py U4 C8 C11 C9 C10：
+{
+ "refs": [
+  "U4",
+  "C8",
+  "C11",
+  "C9",
+  "C10"
+ ],
+ "pins_checked": 13,
+ "nc_pins": [
+  "U4-4"
+ ],
+ "errors": [],
+ "notes": [],
+ "pass": true,
+ "erc_pass": true,
+ "erc_items": null
+}
+備註：學生前段 tool_call 漏 path 參數多次（非 EasyEDA 錯誤）。18:49:17 學生回報經群組交棒給 pcb-agent（orgarch-product），pcb-agent 自行探測 EasyEDA，多開第二個 owner → BRIDGE_NOT_READY。老師 18:53 清理。

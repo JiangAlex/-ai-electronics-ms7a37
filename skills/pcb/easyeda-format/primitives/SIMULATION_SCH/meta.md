@@ -1,1 +1,41 @@
-IyBUTVNpbVNjaGVtYXRpYwoKPiDov5Tlm54gW1NJTVVMQVRJT05fU0NIIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT05fU0NILm1kKQoKIyMg5a6a5LmJCgrku7/nnJ/ljp/nkIblm74gTUVUQSDnsbvlnosKCuS7v+ecn+WOn+eQhuWbvuaWh+aho++8iGBTSU1VTEFUSU9OX1NDSGDvvInnmoQgTUVUQSDooYzvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiTUVUQSJg77yJ77ya5Y+q5pyJ5paH5qGj5ZCN44CB5p2l5rqQ44CB5o6S5bqP5LiJ6aG577yMCuWug+acrOi6q+S4jeaMh+WQkeS7u+S9leeItue6p+OAguWug+S4juS7v+ecn+mhteeahOWFs+ezu+aYryoq5Y+N5ZCRKirnmoTigJTigJTnlLEgW1RNU2ltdWxhdGlvbl0oLi4vU0lNVUxBVElPTi9tZXRhLm1kKSDnmoQgYHNpbVNjaGVtYXRpY2Ag5oyH6L+H5p2l44CCCgrku7/nnJ/ljp/nkIblm77mlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIFtUU2luZ2xldG9uRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1zaW5nbGV0b24tZWxlbWVudC1pZC5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCB0aXRsZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOaWh+aho+WQjeensCB8Cnwgc291cmNlIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD5cfDzmnaXmupDlt6XnqIsgdXVpZD5gIOS4pOauteW8j++8iOW3peeoi+W6k+eLrOacie+8iSDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIjkuI3mmK/lupPlhoXot6/lvoTvvInvvIwqKuW3peeoi+WGheiHquW7uuadoeebruS4uuepuuS4sioq44CCIOivu+WPluerr+aLv+Wug+WOu+WTquafpe+8muaMiSBgXHxgIOWIh+W8gOaIkCBgW+adoeebriB1dWlkLCDlupPmoIfor4ZdYO+8jOWGjeeUqOesrCAyIOauteW9kyAqKmBwYXRoYO+8iOW6k+agh+ivhu+8iSoqIOWOu+mCo+S4quW6k+mHjOaMieesrCAxIOauteWPluadoeebruOAgiB8CnwgekluZGV4IHwgYG51bWJlciBcfCBudWxsYCB8IOKckyB8IC0gfCDmjpLluo/lpKflsI/vvJoqKuWPr+S7peaYryBgbnVsbGAqKu+8iGBudWxsYCDooajnpLrjgIzmnKrorr7nva7jgI3vvIzmmK/mraPluLjlj5blgLzogIzpnZ7nvLrlrZfmrrXvvIkg4pqg77iPICoq5YaZ5L6n5beu5byCKirvvJrljp/nkIblm74gLyDku7/nnJ/ljp/nkIblm74gLyBQQ0IgLyDpnaLmnb/lhpnnm5jml7blr7kgMCDmiJbnvLrnnIHkuIDlvovlhpkgYG51bGxgIO+8iGB6SW5kZXg6IGRhdGEuekluZGV4IFx8XHwgbnVsbGDvvInvvJvlj6rmnInljp/nkIblm77pobXkuI7ku7/nnJ/pobXmmK/ljp/moLfpgI/kvKDjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3RtLXNpbS1zY2hlbWF0aWMuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB0aXRsZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzb3VyY2VgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgekluZGV4YDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1NJTVVMQVRJT05fU0NIL3RtLXNpbS1zY2hlbWF0aWMubWQpCgo=
+# TMSimSchematic
+
+> 返回 [SIMULATION_SCH 图元索引](../../documents/SIMULATION_SCH.md)
+
+## 定义
+
+仿真原理图 META 类型
+
+仿真原理图文档（`SIMULATION_SCH`）的 META 行，一行一条（`type:"META"`）：只有文档名、来源、排序三项，
+它本身不指向任何父级。它与仿真页的关系是**反向**的——由 [TMSimulation](../SIMULATION/meta.md) 的 `simSchematic` 指过来。
+
+仿真原理图文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 文档名称 |
+| source | `string` | ✓ | - | 来源：`<来源条目 uuid>\|<来源工程 uuid>` 两段式（工程库独有） 第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。 读取端拿它去哪查：按 `\|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）** 去那个库里按第 1 段取条目。 |
+| zIndex | `number \| null` | ✓ | - | 排序大小：**可以是 `null`**（`null` 表示「未设置」，是正常取值而非缺字段） ⚠️ **写侧差异**：原理图 / 仿真原理图 / PCB / 面板写盘时对 0 或缺省一律写 `null` （`zIndex: data.zIndex \|\| null`）；只有原理图页与仿真页是原样透传。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-sim-schematic.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `source`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION_SCH/tm-sim-schematic.md)
+

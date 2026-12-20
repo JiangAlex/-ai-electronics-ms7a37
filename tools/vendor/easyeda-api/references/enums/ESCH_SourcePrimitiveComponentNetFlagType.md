@@ -1,1 +1,82 @@
-IyBFU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnROZXRGbGFnVHlwZSBlbnVtCgrnvZHnu5znrKblj7fnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50TmV0RmxhZ1R5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFOQUxPR1xfR1JPVU5ECgo8L3RkPjx0ZD4KCmAnQW5hbG9nR3JvdW5kJ2AKCjwvdGQ+PHRkPgoK5qih5ouf5Zyw56ym5Y+377yIYHJvdGF0aW9uID0gMGAg5pe25pyd5LiL44CB5byV6ISa5Zyo5LiK5pa577yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpHUk9VTkQKCjwvdGQ+PHRkPgoKYCdHcm91bmQnYAoKPC90ZD48dGQ+CgrlnLDnrKblj7fvvIjlpoIgR05E77ybYHJvdGF0aW9uID0gMGAg5pe25pyd5LiL44CB5byV6ISa5Zyo5LiK5pa577yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpQT1dFUgoKPC90ZD48dGQ+CgpgJ1Bvd2VyJ2AKCjwvdGQ+PHRkPgoK55S15rqQ56ym5Y+377yI5aaCIFZDQ++8m2Byb3RhdGlvbiA9IDBgIOaXtuacneS4iuOAgeW8leiEmuWcqOS4i+aWue+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUFJPVEVDVFxfR1JPVU5ECgo8L3RkPjx0ZD4KCmAnUHJvdGVjdEdyb3VuZCdgCgo8L3RkPjx0ZD4KCuS/neaKpOWcsOespuWPt++8iGByb3RhdGlvbiA9IDBgIOaXtuacneS4i+OAgeW8leiEmuWcqOS4iuaWue+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZW1hcmtzCgrmsr/nlKjnjrDmnInnvZHnu5znrKblj7fnsbvlnovpm4blkIg=
+# ESCH\_SourcePrimitiveComponentNetFlagType enum
+
+网络符号类型
+
+## Signature
+
+```typescript
+enum ESCH_SourcePrimitiveComponentNetFlagType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ANALOG\_GROUND
+
+</td><td>
+
+`'AnalogGround'`
+
+</td><td>
+
+模拟地符号（`rotation = 0` 时朝下、引脚在上方）
+
+</td></tr>
+<tr><td>
+
+GROUND
+
+</td><td>
+
+`'Ground'`
+
+</td><td>
+
+地符号（如 GND；`rotation = 0` 时朝下、引脚在上方）
+
+</td></tr>
+<tr><td>
+
+POWER
+
+</td><td>
+
+`'Power'`
+
+</td><td>
+
+电源符号（如 VCC；`rotation = 0` 时朝上、引脚在下方）
+
+</td></tr>
+<tr><td>
+
+PROTECT\_GROUND
+
+</td><td>
+
+`'ProtectGround'`
+
+</td><td>
+
+保护地符号（`rotation = 0` 时朝下、引脚在上方）
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+沿用现有网络符号类型集合

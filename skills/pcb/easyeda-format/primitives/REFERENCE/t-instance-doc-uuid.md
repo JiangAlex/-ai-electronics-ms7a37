@@ -1,1 +1,44 @@
-IyBUSW5zdGFuY2VEb2NVdWlkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5paH5qGjIHV1aWQg4oCU4oCUICoq5a6e5L6L5bGe5oCn5paH5qGjKioKCuKaoO+4jyAqKuacrOexu+Wei+S4jeaYr+agvOW8j+WbvuWFgyoq77yI5pys55uu5b2V6YO95piv6L+Z57G7IGlkIOivtOaYju+8ie+8jOWugyoq5LiN5Y2g5Lu75L2V5LiA6KGM5pWw5o2uKirvvIzkuZ8qKuayoeacieWtl+auteeUqOWug+W9k+exu+Weiyoq44CCCgrlkKsgYF8kYCDkuI4gYH5gICoq5Lik57qn5YiG6ZqU56ymKirjgILlroPlhbblrp7mmK8qKuS7jumhtuWxguWOn+eQhuWbvui1sOWIsOebruagh+WunuS+i+mhteeahOS4gOadoei3r+W+hCoq77yaCuavj+WQkeS4i+i/m+S4gOWxguWwsei/veWKoCBgXyQ8U2hlZXQg55qEIHV1aWQ+YO+8jOi/meS4gOWxguiLpeaYr+Wdl+espuWPt+OAgeWGjei3nyBgfjzlnZfnrKblj7fnmoQgdXVpZD5g44CCCgojIyDlkITmrrXliIbliKvmmK/ku4DkuYjjgIHku47lk6rmnaUKCnwg5L2N572uIHwg5piv5LuA5LmIIHwg5YC85LuO5ZOq5p2lIHwKfCAtLS0tIHwgLS0tLS0tIHwgLS0tLS0tLS0gfAp8ICoq56ysIDEg5q61KiogfCDlsYLmrKHlm77nmoQqKumhtuWxguWOn+eQhuWbvioqIHwg5qC56YOo6YKj5LiqIFNDSCDmlofmoaPnmoQgW1REb2NVdWlkXSguL3QtZG9jLXV1aWQubWQpIHwKfCAqKuS4remXtOeahOavj+WvuSBgXyRYfllgKiogfCDkuIDot6/nu4/ov4fnmoQgKipTaGVldCoqICsg5a6D6YeM6Z2i55qEKirlnZfnrKblj7cqKiB8IGBYYCA9IOmCo+WxguWbvumhteaWh+aho+eahCB1dWlk77ybYFlgID0g6K+l5Z2X56ym5Y+3Kirlm77lhYMqKueahCBpZCB8CnwgKirmnIDlkI7kuIDmrrUgYF8kWGAqKiB8ICoq55uu5qCH5a6e5L6L6aG15omA5Zyo55qEIFNoZWV0Kiog4oCU4oCUICoq5Y+q5YiwIFNoZWV0IOS4uuatoioq77yM5LiN5YaN6LefIGB+YCB8IOWQjOS4iu+8jOmCo+WxguWbvumhteaWh+aho+eahCB1dWlkIHwKCuecn+acuuagt+acrO+8mmAiM2M4MTBhMTU0NDcwNmRiNV8kMzA5Njg5ODdmYmMxNjQ3ZH5pZTBfJGJiYmNhMTAxYjM2MGUyOTkiYArih5Ig6aG25bGC5Y6f55CG5Zu+IGAzYzgxMGExNeKApmAg4oaSIFNoZWV0IGAzMDk2ODk4N+KApmAg6YeM55qE5Z2X56ym5Y+3IGBpZTBgIOKGkiDokL3lnKggU2hlZXQgYGJiYmNhMTAx4oCmYOOAggoKIyMg5Lik54K55Yir6LipCgotIOS4jioq5a6/5Li75YaF5bWM5paH5qGjKirpgqPnp40gdXVpZCDnmoTljLrliKvlsLHlnKggYF8kYO+8mioq5Y+q5pyJ5Y2V5LiqIGBfYCDnmoQqKuaYr+Wuv+S4u+WGheW1jOaWh+aho++8mwotIFVJIOeahOOAjOWunuS+i+mhtSB0YWJJZOOAjeWcqOi/meS4suWQjumdoioq5Y+v6IO96L+Y57yA552AIGBAPOW3peeoiyB1dWlkPmAqKu+8iOaooeadv+mhtSB0YWJJZCDliJnmmK8KICBgPHNoZWV0VXVpZD5APOW3peeoiyB1dWlkPmDvvInjgIIqKuecn+acuuagt+acrOeahOaWh+aho+WktCB1dWlkIOmHjOayoeacieivpeWQjue8gCoq4oCU4oCUCiAg6Kej5p6Q5pe25LulIGBfJGAgLyBgfmAg5Li65YeG77yMKirkuI3opoHlgYforr4gYEBgIOS4gOWumuWcqOOAgeS5n+S4jeimgeWBh+iuvuS4gOWumuS4jeWcqCoqCiAg77yI6YKj5Liq5ZCO57yA6Lef55qE5pivKirlt6XnqIsgdXVpZCoq77yM5LiO5a6e5L6L6Lev5b6E6YeMIGBfJGAgLyBgfmAg55qE5YiG5q615LiN5piv5LiA5Zue5LqL77yJ44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1pbnN0YW5jZS1kb2MtdXVpZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtaW5zdGFuY2UtZG9jLXV1aWQubWQpCgo=
+# TInstanceDocUuid
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文档 uuid —— **实例属性文档**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型**。
+
+含 `_$` 与 `~` **两级分隔符**。它其实是**从顶层原理图走到目标实例页的一条路径**：
+每向下进一层就追加 `_$<Sheet 的 uuid>`，这一层若是块符号、再跟 `~<块符号的 uuid>`。
+
+## 各段分别是什么、从哪来
+
+| 位置 | 是什么 | 值从哪来 |
+| ---- | ------ | -------- |
+| **第 1 段** | 层次图的**顶层原理图** | 根部那个 SCH 文档的 [TDocUuid](./t-doc-uuid.md) |
+| **中间的每对 `_$X~Y`** | 一路经过的 **Sheet** + 它里面的**块符号** | `X` = 那层图页文档的 uuid；`Y` = 该块符号**图元**的 id |
+| **最后一段 `_$X`** | **目标实例页所在的 Sheet** —— **只到 Sheet 为止**，不再跟 `~` | 同上，那层图页文档的 uuid |
+
+真机样本：`"3c810a1544706db5_$30968987fbc1647d~ie0_$bbbca101b360e299"`
+⇒ 顶层原理图 `3c810a15…` → Sheet `30968987…` 里的块符号 `ie0` → 落在 Sheet `bbbca101…`。
+
+## 两点别踩
+
+- 与**宿主内嵌文档**那种 uuid 的区别就在 `_$`：**只有单个 `_` 的**是宿主内嵌文档；
+- UI 的「实例页 tabId」在这串后面**可能还缀着 `@<工程 uuid>`**（模板页 tabId 则是
+  `<sheetUuid>@<工程 uuid>`）。**真机样本的文档头 uuid 里没有该后缀**——
+  解析时以 `_$` / `~` 为准，**不要假设 `@` 一定在、也不要假设一定不在**
+  （那个后缀跟的是**工程 uuid**，与实例路径里 `_$` / `~` 的分段不是一回事）。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-instance-doc-uuid.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-instance-doc-uuid.md)
+

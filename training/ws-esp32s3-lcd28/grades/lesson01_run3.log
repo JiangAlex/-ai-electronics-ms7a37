@@ -1,1 +1,59 @@
-DQogIOKPsSBUaW1lb3V0IOKAlCBkZW55aW5nIGNvbW1hbmQNCg0K4pqgIEFwcHJvdmFsOiA8bWNwX19lYXN5ZWRhX19lYXN5ZWRhX3Byb19jYWxsPiAocGx1Z2luIGFwcHJvdmFsIHJ1bGUpIOKGkiB0aW1lZCBvdXQgKG5vIHJlc3BvbnNlKQ0KCnNlc3Npb25faWQ6IDIwMjYxMjEwXzEzNTMyMV85YmFhNjMK56ysIDEg6Kqy54Sh5rOV5a6M5oiQIOKAlCDljaHlnKggRWFzeUVEQSDmqYvmjqXlsaTvvIzmiJHkvp3opo/liYflgZzkuIvlm57loLHjgIIKCuS4gOOAgeW3suWujOaIkC0g6K6A5a6MIFJFQURNRS5tZOOAgWxlc3NvbjAwX3Rvb2xzLm1k44CBbGVzc29uMDFfbGRvLm1k77yM5ZCrMC43IOaJueaUuemHjem7nuOAggotIOafpeaWmeiZn++8iHBhcnRfbG9va3Vw77yM5L6G5rqQ77yaRWFzeUVEQSDns7vntbHlhYPku7bluqvvvJvmnKrmn6XluqvlrZgv5YO55qC877yJ77yaCiAgLSBVNCA9IEM0Mjc2MDIgTUU2MjE3QzMzTTVH77yIU09ULTIzLTXvvIxNSUNST05F77yMRXh0ZW5kZWQgUGFydO+8iQogIC0gQzggLyBDOSA9IEMxOTcwMiBDTDEwQTEwNktQOE5OTkMgMTB1RiAwNjAz77yIU2Ftc3VuZ++8jEJhc2ljIFBhcnTvvIkKICAtIEMxMSAvIEMxMCA9IEMzMDczMzEgQ0wwNUIxMDRLQjU0UE5DIDEwMG5GIDA0MDLvvIhTYW1zdW5n77yMQmFzaWMgUGFydO+8iQogIC0g55qG6IiH6Kqy5aCC5bu66K2w5paZ6Jmf5LiA6Ie044CCCgrkuozjgIHpjK/oqqTljp/mlofvvIjkvp0gMC44IOWbnuWgse+8iQoxKSBwYXRoPW9wZW7vvIhoZWFkbGVzc++8jOW4tiAuZXByajMg6Lev5b6R77yJ4oCUIOWkseaVlyAyIOasoe+8mgpgYGAKQlJJREdFX05PVF9SRUFEWTogY29tbWFuZCBzcGFjZSBub3QgcmVhZHkgaW4gcmVuZGVyIGFmdGVyIDIwMDAwbXMKKHJlYXNvbj1jb21tYW5kLXNwYWNlLW1pc3NpbmcpOyBwcm8tYXBpIG11c3QgZXhwb3NlCl9FWFRBUElfQ0xJX0NPTU1BTkRfU1BBQ0VfIG9uIHRoZSBlZGl0b3Igd2luZG93J3MgZGV2IGNoYW5uZWwKYGBgCjIpIHBhdGg9b3Blbu+8iOWPr+imi+imlueql++8jOS4jeW4tiBoZWFkbGVzc++8ieKAlCDlpLHmlZcgMSDmrKHvvJrlkIzkuIogQlJJREdFX05PVF9SRUFEWSDljp/mlofnm7jlkIzjgIIK4oaSIOWQjOS4gOmMr+iqpOW3sumBlCAyIOasoe+8jOS4jeWGjemHjeippiBvcGVu44CCCgozKSDmlLnnlKjml6LmnIkgc2Vzc2lvbu+8iHNlc3Npb24ubGlzdCDpoa/npLogM2VjN2I0OTktNzc4Ni00NWI0LWEzZWItY2JlM2VmYzg4YjI4LCBvcmlnaW49dXNlciwgc3RhdHVzPWFsaXZl77yJ77yaCi0gaW52b2tlIGNoZWNrLmpz77yIcGFnZT02M2Y0NzkxNDJkNTk3Y2Rk77yJ4oaSIGBNQ1AgY2FsbCBmYWlsZWQ6IFRpbWVvdXRFcnJvcjogTUNQIGNhbGwgdGltZWQgb3V0IGFmdGVyIDEyMC4wcyAoY29uZmlndXJlZCB0aW1lb3V0OiAxMjAuMHMpYAotIGludm9rZSBpbml0X2RvY3MuanMg4oaSIOWQjOS4iiBUaW1lb3V0RXJyb3LvvIjlkIzkuIAgc2Vzc2lvbiDnrKwgMiDmrKHpgL7mmYLvvIzlgZzmraLvvIkKLSBwYXRoPWZ1bmN0aW9ucyDihpIgYFJFUVVFU1RfVElNRU9VVDogY29tbWFuZCAnZnVuY3Rpb25zJyB0aW1lZCBvdXQgYWZ0ZXIgNjAwMDBtcyAoZ2F2ZSB1cCB3YWl0aW5nOyBwZWVyIGNvZGUgaXMgbm90IGludGVycnVwdGVkKWAKCjQpIHBhdGg9ZG9jdG9yIOKGkiBva++8jOS9huizh+aWmemhr+ekuuWVj+mhjOaguea6kO+8mgpgYGAKZW5kcG9pbnQ6IEVhc3lFREFQcm8zN2UzZjIzMiwgY29ubmVjdGVkOiB0cnVlLCBicmlkZ2VWZXJzaW9uOiA0LjEuMTE3LjM2MjdhMWNmLAp2ZXJzaW9uTWF0Y2g6IHRydWUsIHJlc3VsdENoYW5uZWw6IG51bGwKYGBgCuKGkumAo+e3muWcqOOAgeeJiOacrOWwje+8jOS9hiBjb21tYW5kIHNwYWNlIOaykui1t+S+hu+8iHJlc3VsdENoYW5uZWwg54K6IG51bGzvvInvvIzmiYDku6Ugb3BlbiDmlrAgcmVuZGVyIOaLv+S4jeWIsCBzZXNzaW9u44CB5pei5pyJIHVzZXIgc2Vzc2lvbiDnmoQgaW52b2tlIOWFqOmDqOWNoeS9j+S4jeWbnuOAggoKNSkg5oOz55SoIHBhdGg9c3RvcCDph43llZ/kvLrmnI3lmagg4oaSIOiiqyBhcHByb3ZhbHMg5pOL5LiL77yaCmBgYApCTE9DS0VEOiBBY3Rpb24gdGltZWQgb3V0IHdpdGhvdXQgdXNlciByZXNwb25zZS4gVGhlIHVzZXIgaGFzIE5PVCBjb25zZW50ZWQgdG8gdGhpcyBhY3Rpb24uCkRvIE5PVCByZXRyeSBpdCwgZG8gTk9UIHJlcGhyYXNlIGl0LCBhbmQgZG8gTk9UIGF0dGVtcHQgdGhlIHNhbWUgb3V0Y29tZSB2aWEgYSBkaWZmZXJlbnQgcGF0aC4KYGBgCuS+neaMh+ekuuS4jemHjeippuOAgeS4jee5nui3r+OAggoK5LiJ44CB55uu5YmN55qE5a6M5oiQ54uA5oWL77yI54WnIDAuNiDmrITkvY3vvIkKLSDlsIjmoYjot6/lvpHvvJovaG9tZS9hbGV4X2NoaWFuZy9Eb2N1bWVudHMvRWFzeUVEQS1Qcm8vcHJvamVjdHMvd3MtZXNwMzJzMy1sY2QyOC1wcmFjdGljZS93cy1lc3AzMnMzLWxjZDI4LXByYWN0aWNlLmVwcmozCi0gcGFnZVV1aWTvvJo2M2Y0NzkxNDJkNTk3Y2Rk77yI5rK/55So6ICB5bir5oyH5a6a77yM5pyq6YeN5paw5Y+W5b6X77yJCi0g5q+P5YCL5YWD5Lu25paZ6Jmf77ya6KaL5LiK77yI5LiA56+A77yJCi0gbWlzbWF0Y2hlc++8mueEoeazleWPluW+l++8iGJsb2NrX2J1aWxkLmpzIOacquWft+ihjOaIkOWKn++8jOmggemdouacquaUvuS7u+S9leWFg+S7tu+8iQotIGNoZWNrLmpzIEVSQyDmkZjopoHvvJrnhKHms5Xlj5blvpfvvIhjaGVjay5qcyDpgL7mmYLvvIzmnKrlm57lgrMgc2hvcnRlZCAvIGVyY1Bhc3PvvIkKLSDlnJbpnaLni4DmhYvvvJrpoIHpnaLku43ngrrnqbrvvIzmnKrmlrDlop7lhYPku7bjgIHmnKrmlLnli5Xku7vkvZXmqpTmoYgKCuWbm+OAgemChOaykuWBmueahOatpempn++8iOetieapi+aOpeaBouW+qeW+jOWPr+S4gOmNtee6jOS9nO+8iQotIGluaXRfZG9jcy5qc++8iOWPliBwYWdlVXVpZO+8ieOAgWJsb2NrX2J1aWxkLmpz77yIcGFydHMg5bu66K2w5L2N572uIEM4IDQyMCwzMTAw77yPQzExIDQ4MCwzMTAw77yPVTQgNjAwLDMxMDDvvI9DOSA3MjAsMzEwMO+8j0MxMCA3ODAsMzEwMO+8jHJvdCDlhYggOTDvvIznnIvlm57lgrMgcGlucyDlho3oqr/mlbTvvJtuZXRzIOeFpyAxLjIg6KGo77ybcG93ZXIgW1ZDQywzVjNd77ybZ3JvdW5kIFtHTkRd77ybbmMgW1U0LTRd77yJ44CBY2hlY2suanPjgIFzZXNzaW9uLmNsb3Nl44CCCgrkupTjgIHoq4vogIHluKvoo4HnpLoKLSDpnIDopoHph43llZ8gRWFzeUVEQSBQcm8g6K6TIHByby1hcGkg55qEIGNvbW1hbmQgc3BhY2Ug6YeN5paw5o6b5LiK77yI5oiR54Sh5qyKIHN0b3DvvIzkuZ/mnKrnuZ7ot6/vvInjgILkvaDmiYvli5Xph43llZ/lvozvvIzmiJblhYjlnKggR1VJIOmWi+S4gOasoeipsuWwiOahiOiukyB1c2VyIHNlc3Npb24g6LyJ5YWl77yM5oiR5YaN6YeN6LeR44CCCi0g5rOo5oSP77ya54++5Zyo6YCZ5YCLIHVzZXIgc2Vzc2lvbiAzZWM3YjQ5OSDku43nlZnlnKjmuIXllq7kuIrvvIjmiJHmspLpl5zlroPvvIzmgJXoqqTpl5zkvaDnmoToppbnqpfvvInjgILoi6XkvaDph43llZ/liY3mg7PorpPlroPmuIXmjonvvIzoq4vmjIfnpLrmmK/lkKbopoHmiJEgc2Vzc2lvbi5jbG9zZS9kZXN0cm9544CCCi0g54++5a2YIHNlc3Npb24g55qEIHBlZXIgY29kZSDpgoTlnKjot5HvvIjpgL7mmYLlj6rmmK/mlL7mo4TnrYnlvoXvvInvvIzph43llZ/liY3oi6XlroPlnKjmlLnli5XmnIPooqvkuK3mraLvvIzpoIHpnaLnm67liY3mmK/nqbrnmoTjgIHnhKHlr6bos6rmlLnli5XjgIIK
+
+  ⏱ Timeout — denying command
+
+⚠ Approval: <mcp__easyeda__easyeda_pro_call> (plugin approval rule) → timed out (no response)
+
+session_id: 20261210_135321_9baa63
+第 1 課無法完成 — 卡在 EasyEDA 橋接層，我依規則停下回報。
+
+一、已完成- 讀完 README.md、lesson00_tools.md、lesson01_ldo.md，含0.7 批改重點。
+- 查料號（part_lookup，來源：EasyEDA 系統元件庫；未查庫存/價格）：
+  - U4 = C427602 ME6217C33M5G（SOT-23-5，MICRONE，Extended Part）
+  - C8 / C9 = C19702 CL10A106KP8NNNC 10uF 0603（Samsung，Basic Part）
+  - C11 / C10 = C307331 CL05B104KB54PNC 100nF 0402（Samsung，Basic Part）
+  - 皆與課堂建議料號一致。
+
+二、錯誤原文（依 0.8 回報）
+1) path=open（headless，帶 .eprj3 路徑）— 失敗 2 次：
+```
+BRIDGE_NOT_READY: command space not ready in render after 20000ms
+(reason=command-space-missing); pro-api must expose
+_EXTAPI_CLI_COMMAND_SPACE_ on the editor window's dev channel
+```
+2) path=open（可見視窗，不帶 headless）— 失敗 1 次：同上 BRIDGE_NOT_READY 原文相同。
+→ 同一錯誤已達 2 次，不再重試 open。
+
+3) 改用既有 session（session.list 顯示 3ec7b499-7786-45b4-a3eb-cbe3efc88b28, origin=user, status=alive）：
+- invoke check.js（page=63f479142d597cdd）→ `MCP call failed: TimeoutError: MCP call timed out after 120.0s (configured timeout: 120.0s)`
+- invoke init_docs.js → 同上 TimeoutError（同一 session 第 2 次逾時，停止）
+- path=functions → `REQUEST_TIMEOUT: command 'functions' timed out after 60000ms (gave up waiting; peer code is not interrupted)`
+
+4) path=doctor → ok，但資料顯示問題根源：
+```
+endpoint: EasyEDAPro37e3f232, connected: true, bridgeVersion: 4.1.117.3627a1cf,
+versionMatch: true, resultChannel: null
+```
+→連線在、版本對，但 command space 沒起來（resultChannel 為 null），所以 open 新 render 拿不到 session、既有 user session 的 invoke 全部卡住不回。
+
+5) 想用 path=stop 重啟伺服器 → 被 approvals 擋下：
+```
+BLOCKED: Action timed out without user response. The user has NOT consented to this action.
+Do NOT retry it, do NOT rephrase it, and do NOT attempt the same outcome via a different path.
+```
+依指示不重試、不繞路。
+
+三、目前的完成狀態（照 0.6 欄位）
+- 專案路徑：/home/alex_chiang/Documents/EasyEDA-Pro/projects/ws-esp32s3-lcd28-practice/ws-esp32s3-lcd28-practice.eprj3
+- pageUuid：63f479142d597cdd（沿用老師指定，未重新取得）
+- 每個元件料號：見上（一節）
+- mismatches：無法取得（block_build.js 未執行成功，頁面未放任何元件）
+- check.js ERC 摘要：無法取得（check.js 逾時，未回傳 shorted / ercPass）
+- 圖面狀態：頁面仍為空，未新增元件、未改動任何檔案
+
+四、還沒做的步驟（等橋接恢復後可一鍵續作）
+- init_docs.js（取 pageUuid）、block_build.js（parts 建議位置 C8 420,3100／C11 480,3100／U4 600,3100／C9 720,3100／C10 780,3100，rot 先 90，看回傳 pins 再調整；nets 照 1.2 表；power [VCC,3V3]；ground [GND]；nc [U4-4]）、check.js、session.close。
+
+五、請老師裁示
+- 需要重啟 EasyEDA Pro 讓 pro-api 的 command space 重新掛上（我無權 stop，也未繞路）。你手動重啟後，或先在 GUI 開一次該專案讓 user session 載入，我再重跑。
+- 注意：現在這個 user session 3ec7b499 仍留在清單上（我沒關它，怕誤關你的視窗）。若你重啟前想讓它清掉，請指示是否要我 session.close/destroy。
+- 現存 session 的 peer code 還在跑（逾時只是放棄等待），重啟前若它在改動會被中止，頁面目前是空的、無實質改動。

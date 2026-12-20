@@ -1,1 +1,29 @@
-IyBFUGFkU2hhcGVUeXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK54SK55uY5b2i54q257G75Z6LCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBFTExJUFNFYCB8IHN0cmluZyB8IOWchueEiuebmCB8CnwgYFJFQ1RgIHwgc3RyaW5nIHwg55+p5b2i54SK55uYIHwKfCBgT1ZBTGAgfCBzdHJpbmcgfCDplb/lnIbnhIrnm5ggfAp8IGBQT0xZR09OYCB8IHN0cmluZyB8IOWkmui+ueW9oueEiuebmCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wYWQtc2hhcGUtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGFkLXNoYXBlLXR5cGUubWQpCgo=
+# EPadShapeType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+焊盘形状类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `ELLIPSE` | string | 圆焊盘 |
+| `RECT` | string | 矩形焊盘 |
+| `OVAL` | string | 长圆焊盘 |
+| `POLYGON` | string | 多边形焊盘 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pad-shape-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pad-shape-type.md)
+

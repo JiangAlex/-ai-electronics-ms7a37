@@ -1,1 +1,142 @@
-IyBJU0NIXF9EcmNFcnJvclByaW1pdGl2ZSBpbnRlcmZhY2UKCkRSQyDplJnor6/mtonlj4rnmoTlm77lhYMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9EcmNFcnJvclByaW1pdGl2ZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGVzaWduYXRvcj9dKC4vSVNDSF9EcmNFcnJvclByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS9jeWPt++8jOWmgiBgUjFgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSVNDSF9EcmNFcnJvclByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWbvuWFg+WQjeWtl++8iOW8leiEmuWPtyAvIOe9kee7nOWQjSAvIOWZqOS7tuWQje+8jOS+neinhOWImeiAjOWumu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfRHJjRXJyb3JQcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRO+8iOWPr+eUqOS6jueUu+W4g+i3s+i9rOWumuS9je+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NoZWV0P10oLi9JU0NIX0RyY0Vycm9yUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5omA5Zyo5Zu+6aG1IElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRlc2lnbmF0b3IKCiMgSVNDSFxfRHJjRXJyb3JQcmltaXRpdmUuZGVzaWduYXRvciBwcm9wZXJ0eQoK5L2N5Y+377yM5aaCIGBSMWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yPzogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElTQ0hcX0RyY0Vycm9yUHJpbWl0aXZlLm5hbWUgcHJvcGVydHkKCuWbvuWFg+WQjeWtl++8iOW8leiEmuWPtyAvIOe9kee7nOWQjSAvIOWZqOS7tuWQje+8jOS+neinhOWImeiAjOWumu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX0RyY0Vycm9yUHJpbWl0aXZlLnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlm77lhYMgSUTvvIjlj6/nlKjkuo7nlLvluIPot7PovazlrprkvY3vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyBzaGVldAoKIyBJU0NIXF9EcmNFcnJvclByaW1pdGl2ZS5zaGVldCBwcm9wZXJ0eQoK5omA5Zyo5Zu+6aG1IElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hlZXQ/OiBzdHJpbmc7CmBgYAo=
+# ISCH\_DrcErrorPrimitive interface
+
+DRC 错误涉及的图元
+
+## Signature
+
+```typescript
+interface ISCH_DrcErrorPrimitive
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator?](./ISCH_DrcErrorPrimitive.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号，如 `R1`
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_DrcErrorPrimitive.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 图元名字（引脚号 / 网络名 / 器件名，依规则而定）
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_DrcErrorPrimitive.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID（可用于画布跳转定位）
+
+</td></tr>
+<tr><td>
+
+[sheet?](./ISCH_DrcErrorPrimitive.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 所在图页 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_DrcErrorPrimitive.designator property
+
+位号，如 `R1`
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### name
+
+# ISCH\_DrcErrorPrimitive.name property
+
+图元名字（引脚号 / 网络名 / 器件名，依规则而定）
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### primitiveid
+
+# ISCH\_DrcErrorPrimitive.primitiveId property
+
+图元 ID（可用于画布跳转定位）
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### sheet
+
+# ISCH\_DrcErrorPrimitive.sheet property
+
+所在图页 ID
+
+## Signature
+
+```typescript
+sheet?: string;
+```

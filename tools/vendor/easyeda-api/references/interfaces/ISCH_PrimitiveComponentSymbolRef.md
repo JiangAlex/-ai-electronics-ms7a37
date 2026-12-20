@@ -1,1 +1,119 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xSZWYgaW50ZXJmYWNlCgrlhbPogZTlupPnrKblj7fmoIfor4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xSZWYKYGBgCgojIyBSZW1hcmtzCgrnlKjkuo4gW2NyZWF0ZV0oLi4vY2xhc3Nlcy9TQ0hfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKTwhLS0gLS0+77yMYGxpYnJhcnlUeXBlYCDlv4XpobvkuLogYEVMSUJfTGlicmFyeVR5cGUuU1lNQk9MYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaWJyYXJ5VHlwZV0oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFJlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfTGlicmFyeVR5cGUuU1lNQk9MXSguLi9lbnVtcy9FTElCX0xpYnJhcnlUeXBlLm1kKQoKPC90ZD48dGQ+CgrlupPnsbvlnovvvIzlm7rlrprkuLogYEVMSUJfTGlicmFyeVR5cGUuU1lNQk9MYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sUmVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmiYDlsZ7lupMgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xSZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuespuWPtyBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl0eXBlCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFJlZi5saWJyYXJ5VHlwZSBwcm9wZXJ0eQoK5bqT57G75Z6L77yM5Zu65a6a5Li6IGBFTElCX0xpYnJhcnlUeXBlLlNZTUJPTGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VHlwZTogRUxJQl9MaWJyYXJ5VHlwZS5TWU1CT0w7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFJlZi5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoK5omA5bGe5bqTIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFJlZi51dWlkIHByb3BlcnR5CgrnrKblj7cgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ISCH\_PrimitiveComponentSymbolRef interface
+
+关联库符号标识
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentSymbolRef
+```
+
+## Remarks
+
+用于 [create](../classes/SCH_PrimitiveComponent.md)<!-- -->，`libraryType` 必须为 `ELIB_LibraryType.SYMBOL`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryType](./ISCH_PrimitiveComponentSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_LibraryType.SYMBOL](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+库类型，固定为 `ELIB_LibraryType.SYMBOL`
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ISCH_PrimitiveComponentSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./ISCH_PrimitiveComponentSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+符号 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarytype
+
+# ISCH\_PrimitiveComponentSymbolRef.libraryType property
+
+库类型，固定为 `ELIB_LibraryType.SYMBOL`
+
+## Signature
+
+```typescript
+libraryType: ELIB_LibraryType.SYMBOL;
+```
+
+### libraryuuid
+
+# ISCH\_PrimitiveComponentSymbolRef.libraryUuid property
+
+所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# ISCH\_PrimitiveComponentSymbolRef.uuid property
+
+符号 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

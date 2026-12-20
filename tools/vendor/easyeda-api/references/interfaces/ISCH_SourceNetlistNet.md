@@ -1,1 +1,115 @@
-IyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0IGludGVyZmFjZQoK572R6KGo572R57ucCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlTmV0bGlzdE5ldApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmFtZV0oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCue9kee7nOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldEZsYWdzXSguL0lTQ0hfU291cmNlTmV0bGlzdE5ldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNDSFxfU291cmNlTmV0bGlzdE5ldEZsYWddKC4vSVNDSF9Tb3VyY2VOZXRsaXN0TmV0RmxhZy5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK572R57uc5YaF55qE572R57uc56ym5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluc10oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTQ0hcX1NvdXJjZU5ldGxpc3ROZXRQaW5dKC4vSVNDSF9Tb3VyY2VOZXRsaXN0TmV0UGluLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrnvZHnu5zlhoXnmoTov57mjqXlvJXohJoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbmFtZQoKIyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0Lm5hbWUgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgbmV0ZmxhZ3MKCiMgSVNDSFxfU291cmNlTmV0bGlzdE5ldC5uZXRGbGFncyBwcm9wZXJ0eQoK572R57uc5YaF55qE572R57uc56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0RmxhZ3M6IEFycmF5PElTQ0hfU291cmNlTmV0bGlzdE5ldEZsYWc+OwpgYGAKCiMjIyBwaW5zCgojIElTQ0hcX1NvdXJjZU5ldGxpc3ROZXQucGlucyBwcm9wZXJ0eQoK572R57uc5YaF55qE6L+e5o6l5byV6ISaCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluczogQXJyYXk8SVNDSF9Tb3VyY2VOZXRsaXN0TmV0UGluPjsKYGBgCg==
+# ISCH\_SourceNetlistNet interface
+
+网表网络
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetlistNet
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name](./ISCH_SourceNetlistNet.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+[netFlags](./ISCH_SourceNetlistNet.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourceNetlistNetFlag](./ISCH_SourceNetlistNetFlag.md)<!-- -->&gt;
+
+</td><td>
+
+网络内的网络符号
+
+</td></tr>
+<tr><td>
+
+[pins](./ISCH_SourceNetlistNet.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourceNetlistNetPin](./ISCH_SourceNetlistNetPin.md)<!-- -->&gt;
+
+</td><td>
+
+网络内的连接引脚
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ISCH\_SourceNetlistNet.name property
+
+网络名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### netflags
+
+# ISCH\_SourceNetlistNet.netFlags property
+
+网络内的网络符号
+
+## Signature
+
+```typescript
+netFlags: Array<ISCH_SourceNetlistNetFlag>;
+```
+
+### pins
+
+# ISCH\_SourceNetlistNet.pins property
+
+网络内的连接引脚
+
+## Signature
+
+```typescript
+pins: Array<ISCH_SourceNetlistNetPin>;
+```

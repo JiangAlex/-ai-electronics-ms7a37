@@ -1,1 +1,173 @@
-IyBTWVNcX0NsaWVudFVybCBjbGFzcwoKU3lzdGVtIC8gZXh0ZXJuYWwgcmVxdWVzdCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNZU19DbGllbnRVcmwKYGBgCgojIyBSZW1hcmtzCgpNYWtlIHNlY3VyZSBjVVJMIHJlcXVlc3RzIHRvIGV4dGVybmFsIHNlcnZlcnMKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltyZXF1ZXN0KHVybCwgbWV0aG9kLCBkYXRhLCBvcHRpb25zLCBzdWNjZWVkQ2FsbEZuKV0oLi9TWVNfQ2xpZW50VXJsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCk1ha2UgYW4gaW1tZWRpYXRlIHJlcXVlc3QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHJlcXVlc3QKCiMgU1lTXF9DbGllbnRVcmwucmVxdWVzdCgpIG1ldGhvZAoKTWFrZSBhbiBpbW1lZGlhdGUgcmVxdWVzdAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlcXVlc3QoCgl1cmw6IHN0cmluZywKCW1ldGhvZD86ICdHRVQnIHwgJ1BPU1QnIHwgJ0hFQUQnIHwgJ1BVVCcgfCAnREVMRVRFJyB8ICdQQVRDSCcsCglkYXRhPzogc3RyaW5nIHwgQmxvYiB8IEZvcm1EYXRhIHwgVVJMU2VhcmNoUGFyYW1zLAoJb3B0aW9ucz86IElTWVNfQ2xpZW50VXJsUmVxdWVzdE9wdGlvbnMsCglzdWNjZWVkQ2FsbEZuPzogKGRhdGE6IFJlc3BvbnNlKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKKTogUHJvbWlzZTxSZXNwb25zZT47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnVybAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUmVxdWVzdCBVUkwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm1ldGhvZAoKPC90ZD48dGQ+CgonR0VUJyBcfCAnUE9TVCcgXHwgJ0hFQUQnIFx8ICdQVVQnIFx8ICdERUxFVEUnIFx8ICdQQVRDSCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFJlcXVlc3QgbWV0aG9kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpkYXRhCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBCbG9iIFx8IEZvcm1EYXRhIFx8IFVSTFNlYXJjaFBhcmFtcwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGF0YSB0byBiZSBzZW50IHdpdGggdGhlIHJlcXVlc3QsIHdoaWNoIGNhbiBiZSBkaXJlY3QgZGF0YSBvciBhIFtVUkxTZWFyY2hQYXJhbXNdKGh0dHBzOi8vZGV2ZWxvcGVyLm1vemlsbGEub3JnL2RvY3MvV2ViL0FQSS9VUkxTZWFyY2hQYXJhbXMpIG9iamVjdC4gSWYgdGhlIG1ldGhvZCBpcyBgSEVBRGAgb3IgYEdFVGA8IS0tIC0tPiwgdGhpcyBwYXJhbWV0ZXIgd2lsbCBiZSBpZ25vcmVkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJU1lTXF9DbGllbnRVcmxSZXF1ZXN0T3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU1lTX0NsaWVudFVybFJlcXVlc3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUmVxdWVzdCBvcHRpb25zCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzdWNjZWVkQ2FsbEZuCgo8L3RkPjx0ZD4KCihkYXRhOiBSZXNwb25zZSkgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBGdW5jdGlvbiB0byBjYWxsIGJhY2sgYWZ0ZXIgdGhlIHJlcXVlc3Qgc3VjY2VlZHMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtSZXNwb25zZSZndDsKClRoZSByZXR1cm4gcmVzdWx0IG9mIEZldGNoCgojIyBSZW1hcmtzCgpQbGVhc2Ugbm90ZSB0aGF0IHRoZSByZXF1ZXN0ZWQgc2l0ZSBtdXN0IGFsbG93IGNyb3NzLW9yaWdpbiByZXNvdXJjZSBzaGFyaW5nIChDT1JTKTsgb3RoZXJ3aXNlLCB0aGUgQVBJIHdpbGwgYWx3YXlzIHJldHVybiBhbiBlcnJvciByZXN1bHQuCgpkZXZlbG9wZXIubW96aWxsYS5vcmcvZG9jcy9XZWIvSFRUUC9DT1JTIFx8IENyb3NzLU9yaWdpbiBSZXNvdXJjZSBTaGFyaW5nIChDT1JTKSAtIE1ETjwhLS0gLS0+fTwhLS0gLS0+LgoKTm90ZTogVGhpcyBBUEkgcmVxdWlyZXMgdGhlIHVzZXIgdG8gZW5hYmxlIHRoZSBleHRlbnNpb24gZXh0ZXJuYWwgaW50ZXJhY3Rpb24gcGVybWlzc2lvbiwgaWYgbm90IGVuYWJsZWQsIGl0IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Y+R6LW3IEdFVCDor7fmsYLvvIjmnKzkvovnlKjmnKzmnLrmoaXmjqXlnLDlnYDmvJTnpLrvvIzlrp7pmYXkvb/nlKjml7bmjaLmiJDoh6rlt7HnmoTmnI3liqHlnLDlnYDvvIkKY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBlZGEuc3lzX0NsaWVudFVybC5yZXF1ZXN0KCdodHRwOi8vbG9jYWxob3N0OjQ5NjIwL2hlYWx0aCcsICdHRVQnKTsKCi8vIDIuIOivu+WPluWTjeW6lOeKtuaAgeeggQpjb25zb2xlLmxvZygn54q25oCB56CB77yaJywgcmVzcG9uc2Uuc3RhdHVzKTsKCi8vIDMuIOivu+WPluWTjeW6lOWGheWuue+8iFJlc3BvbnNlIOaYr+agh+WHhiBmZXRjaCDov5Tlm57lgLzvvIznlKjms5XkuI7mtY/op4jlmajkuIDoh7TvvIkKY29uc3QgYm9keSA9IGF3YWl0IHJlc3BvbnNlLnRleHQoKTsKY29uc29sZS5sb2coJ+WTjeW6lOWGheWuue+8micsIGJvZHkpOwpgYGAK
+# SYS\_ClientUrl class
+
+System / external request class
+
+## Signature
+
+```typescript
+class SYS_ClientUrl
+```
+
+## Remarks
+
+Make secure cURL requests to external servers
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[request(url, method, data, options, succeedCallFn)](./SYS_ClientUrl.md)
+
+</td><td>
+
+</td><td>
+
+Make an immediate request
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### request
+
+# SYS\_ClientUrl.request() method
+
+Make an immediate request
+
+## Signature
+
+```typescript
+function request(
+	url: string,
+	method?: 'GET' | 'POST' | 'HEAD' | 'PUT' | 'DELETE' | 'PATCH',
+	data?: string | Blob | FormData | URLSearchParams,
+	options?: ISYS_ClientUrlRequestOptions,
+	succeedCallFn?: (data: Response) => void | Promise<void>,
+): Promise<Response>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+url
+
+</td><td>
+
+string
+
+</td><td>
+
+Request URL
+
+</td></tr>
+<tr><td>
+
+method
+
+</td><td>
+
+'GET' \| 'POST' \| 'HEAD' \| 'PUT' \| 'DELETE' \| 'PATCH'
+
+</td><td>
+
+_(Optional)_ Request method
+
+</td></tr>
+<tr><td>
+
+data
+
+</td><td>
+
+string \| Blob \| FormData \| URLSearchParams
+
+</td><td>
+
+_(Optional)_ Data to be sent with the request, which can be direct data or a [URLSearchParams](https://developer.mozilla.org/docs/Web/API/URLSearchParams) object. If the method is `HEAD` or `GET`<!-- -->, this parameter will be ignored
+
+</td></tr>
+<tr><td>
+
+options
+
+</td><td>
+
+[ISYS\_ClientUrlRequestOptions](../interfaces/ISYS_ClientUrlRequestOptions.md)
+
+</td><td>
+
+_(Optional)_ Request options
+
+</td></tr>
+<tr><td>
+
+succeedCallFn
+
+</td><td>
+
+(data: Response) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ Function to call back after the request succeeds
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Response&gt;
+
+The return result of Fetch
+
+## Remarks
+
+Please note that the requested site must allow cross-origin resource sharing (CORS); otherwise, the API will always return an error result.
+
+developer.mozilla.org/docs/Web/HTTP/CORS \| Cross-Origin Resource Sharing (CORS) - MDN<!-- -->}<!-- -->.
+
+Note: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 发起 GET 请求（本例用本机桥接地址演示，实际使用时换成自己的服务地址）
+const response = await eda.sys_ClientUrl.request('http://localhost:49620/health', 'GET');
+
+// 2. 读取响应状态码
+console.log('状态码：', response.status);
+
+// 3. 读取响应内容（Response 是标准 fetch 返回值，用法与浏览器一致）
+const body = await response.text();
+console.log('响应内容：', body);
+```

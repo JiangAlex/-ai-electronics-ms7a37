@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVQYWRUeXBlIGVudW0KClBhZCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX1ByaW1pdGl2ZVBhZFR5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCk1BUktcX1BPSU5UCgo8L3RkPjx0ZD4KCmAyYAoKPC90ZD48dGQ+CgrmoIfor4bngrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk5PUk1BTAoKPC90ZD48dGQ+CgpgMGAKCjwvdGQ+PHRkPgoK54SK55uYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpURVNUCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+CgrmtYvor5XngrkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_PrimitivePadType enum
+
+Pad type
+
+## Signature
+
+```typescript
+enum EPCB_PrimitivePadType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+MARK\_POINT
+
+</td><td>
+
+`2`
+
+</td><td>
+
+标识点
+
+</td></tr>
+<tr><td>
+
+NORMAL
+
+</td><td>
+
+`0`
+
+</td><td>
+
+焊盘
+
+</td></tr>
+<tr><td>
+
+TEST
+
+</td><td>
+
+`1`
+
+</td><td>
+
+测试点
+
+</td></tr>
+</tbody></table>

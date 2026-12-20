@@ -1,1 +1,142 @@
-IyBJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudERvY0RldGFpbCBpbnRlcmZhY2UKCuaWh+aho+S4gOiHtOaAp+i2heaXtuiviuaWreadoeebrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50RG9jRGV0YWlsCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkb2NdKC4vSVNDSF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudERvY0RldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5paH5qGjIFVVSUTvvJvml6AgVVVJRCDnmoTmlofmoaPku6XmoIfnrb7pobUgSUQg5Luj5pu/Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGFzdFN0YXR1c10oLi9JU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50RG9jRGV0YWlsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidzdWNjZXNzJyBcfCAnZmFpbHVyZScgXHwgbnVsbAoKPC90ZD48dGQ+CgrmnIDov5HkuIDmrKHlrp7ml7blkIzmraXmibnmrKHnmoTnu5PmnpzvvIzlsJrmnKrmiafooYzov4fml7bkuLogYG51bGxgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGVuZGluZ1Rhc2tzXSguL0lTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnREb2NEZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuW+heW6lOeUqOeahOS4gOiHtOaAp+S7u+WKoeaVsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXRlXSguL0lTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnREb2NEZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ3VuaW5pdGlhbGl6ZWQnIFx8ICdpbml0aWFsaXppbmcnIFx8ICd3aWxsSW5pdGlhbGl6ZWQnIFx8ICdpbml0aWFsaXplZCcKCjwvdGQ+PHRkPgoK5paH5qGj5LiA6Ie05oCn54q25oCB77yM5Y+W5YC8IGB1bmluaXRpYWxpemVkYDwhLS0gLS0+44CBYGluaXRpYWxpemluZ2A8IS0tIC0tPuOAgWB3aWxsSW5pdGlhbGl6ZWRgPCEtLSAtLT7jgIFgaW5pdGlhbGl6ZWRgPCEtLSAtLT7vvIzpnZ4gYGluaXRpYWxpemVkYCDooajnpLrlsJrmnKrlrozmiJDliJ3lp4vljJYKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZG9jCgojIElTQ0hcX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50RG9jRGV0YWlsLmRvYyBwcm9wZXJ0eQoK5paH5qGjIFVVSUTvvJvml6AgVVVJRCDnmoTmlofmoaPku6XmoIfnrb7pobUgSUQg5Luj5pu/CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZG9jOiBzdHJpbmc7CmBgYAoKIyMjIGxhc3RzdGF0dXMKCiMgSVNDSFxfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnREb2NEZXRhaWwubGFzdFN0YXR1cyBwcm9wZXJ0eQoK5pyA6L+R5LiA5qyh5a6e5pe25ZCM5q2l5om55qyh55qE57uT5p6c77yM5bCa5pyq5omn6KGM6L+H5pe25Li6IGBudWxsYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmxhc3RTdGF0dXM6ICdzdWNjZXNzJyB8ICdmYWlsdXJlJyB8IG51bGw7CmBgYAoKIyMjIHBlbmRpbmd0YXNrcwoKIyBJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudERvY0RldGFpbC5wZW5kaW5nVGFza3MgcHJvcGVydHkKCuW+heW6lOeUqOeahOS4gOiHtOaAp+S7u+WKoeaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBlbmRpbmdUYXNrczogbnVtYmVyOwpgYGAKCiMjIyBzdGF0ZQoKIyBJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudERvY0RldGFpbC5zdGF0ZSBwcm9wZXJ0eQoK5paH5qGj5LiA6Ie05oCn54q25oCB77yM5Y+W5YC8IGB1bmluaXRpYWxpemVkYDwhLS0gLS0+44CBYGluaXRpYWxpemluZ2A8IS0tIC0tPuOAgWB3aWxsSW5pdGlhbGl6ZWRgPCEtLSAtLT7jgIFgaW5pdGlhbGl6ZWRgPCEtLSAtLT7vvIzpnZ4gYGluaXRpYWxpemVkYCDooajnpLrlsJrmnKrlrozmiJDliJ3lp4vljJYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGF0ZTogJ3VuaW5pdGlhbGl6ZWQnIHwgJ2luaXRpYWxpemluZycgfCAnd2lsbEluaXRpYWxpemVkJyB8ICdpbml0aWFsaXplZCc7CmBgYAo=
+# ISCH\_DocumentWaitForAllDocsConsistentDocDetail interface
+
+文档一致性超时诊断条目
+
+## Signature
+
+```typescript
+interface ISCH_DocumentWaitForAllDocsConsistentDocDetail
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[doc](./ISCH_DocumentWaitForAllDocsConsistentDocDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文档 UUID；无 UUID 的文档以标签页 ID 代替
+
+</td></tr>
+<tr><td>
+
+[lastStatus](./ISCH_DocumentWaitForAllDocsConsistentDocDetail.md)
+
+</td><td>
+
+</td><td>
+
+'success' \| 'failure' \| null
+
+</td><td>
+
+最近一次实时同步批次的结果，尚未执行过时为 `null`
+
+</td></tr>
+<tr><td>
+
+[pendingTasks](./ISCH_DocumentWaitForAllDocsConsistentDocDetail.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+待应用的一致性任务数
+
+</td></tr>
+<tr><td>
+
+[state](./ISCH_DocumentWaitForAllDocsConsistentDocDetail.md)
+
+</td><td>
+
+</td><td>
+
+'uninitialized' \| 'initializing' \| 'willInitialized' \| 'initialized'
+
+</td><td>
+
+文档一致性状态，取值 `uninitialized`<!-- -->、`initializing`<!-- -->、`willInitialized`<!-- -->、`initialized`<!-- -->，非 `initialized` 表示尚未完成初始化
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### doc
+
+# ISCH\_DocumentWaitForAllDocsConsistentDocDetail.doc property
+
+文档 UUID；无 UUID 的文档以标签页 ID 代替
+
+## Signature
+
+```typescript
+doc: string;
+```
+
+### laststatus
+
+# ISCH\_DocumentWaitForAllDocsConsistentDocDetail.lastStatus property
+
+最近一次实时同步批次的结果，尚未执行过时为 `null`
+
+## Signature
+
+```typescript
+lastStatus: 'success' | 'failure' | null;
+```
+
+### pendingtasks
+
+# ISCH\_DocumentWaitForAllDocsConsistentDocDetail.pendingTasks property
+
+待应用的一致性任务数
+
+## Signature
+
+```typescript
+pendingTasks: number;
+```
+
+### state
+
+# ISCH\_DocumentWaitForAllDocsConsistentDocDetail.state property
+
+文档一致性状态，取值 `uninitialized`<!-- -->、`initializing`<!-- -->、`willInitialized`<!-- -->、`initialized`<!-- -->，非 `initialized` 表示尚未完成初始化
+
+## Signature
+
+```typescript
+state: 'uninitialized' | 'initializing' | 'willInitialized' | 'initialized';
+```

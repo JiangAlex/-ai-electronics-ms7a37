@@ -1,1 +1,196 @@
-IyBJUENCXF9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucyBpbnRlcmZhY2UKCuWhq+WFheWbvuWFg+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZUZpbGxNb2RpZnlPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb21wbGV4UG9seWdvbj9dKC4vSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUG9seWdvbl0oLi4vY2xhc3Nlcy9JUENCX1BvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlpI3mnYLlpJrovrnlvaIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaWxsTW9kZT9dKC4vSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBDQlxfUHJpbWl0aXZlRmlsbE1vZGVdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlRmlsbE1vZGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXmqKHlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZGaWxsXSguLi90eXBlcy9UUENCX0xheWVyc09mRmlsbC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVXaWR0aD9dKC4vSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+WuvQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldD9dKC4vSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe9kee7nOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUxvY2s/XSguL0lQQ0JfUHJpbWl0aXZlRmlsbE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbXBsZXhwb2x5Z29uCgojIElQQ0JcX1ByaW1pdGl2ZUZpbGxNb2RpZnlPcHRpb25zLmNvbXBsZXhQb2x5Z29uIHByb3BlcnR5CgrlpI3mnYLlpJrovrnlvaIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb21wbGV4UG9seWdvbj86IElQQ0JfUG9seWdvbjsKYGBgCgojIyMgZmlsbG1vZGUKCiMgSVBDQlxfUHJpbWl0aXZlRmlsbE1vZGlmeU9wdGlvbnMuZmlsbE1vZGUgcHJvcGVydHkKCuWhq+WFheaooeW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGxNb2RlPzogRVBDQl9QcmltaXRpdmVGaWxsTW9kZTsKYGBgCgojIyMgbGF5ZXIKCiMgSVBDQlxfUHJpbWl0aXZlRmlsbE1vZGlmeU9wdGlvbnMubGF5ZXIgcHJvcGVydHkKCuWxggoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyPzogVFBDQl9MYXllcnNPZkZpbGw7CmBgYAoKIyMjIGxpbmV3aWR0aAoKIyBJUENCXF9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5saW5lV2lkdGggcHJvcGVydHkKCue6v+WuvQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmVXaWR0aD86IG51bWJlcjsKYGBgCgojIyMgbmV0CgojIElQQ0JcX1ByaW1pdGl2ZUZpbGxNb2RpZnlPcHRpb25zLm5ldCBwcm9wZXJ0eQoK572R57uc5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0Pzogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQQ0JcX1ByaW1pdGl2ZUZpbGxNb2RpZnlPcHRpb25zLnByaW1pdGl2ZUxvY2sgcHJvcGVydHkKCuaYr+WQpumUgeWumgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUxvY2s/OiBib29sZWFuOwpgYGAK
+# IPCB\_PrimitiveFillModifyOptions interface
+
+填充图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveFillModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[complexPolygon?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_Polygon](../classes/IPCB_Polygon.md)
+
+</td><td>
+
+_(Optional)_ 复杂多边形
+
+</td></tr>
+<tr><td>
+
+[fillMode?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitiveFillMode](../enums/EPCB_PrimitiveFillMode.md)
+
+</td><td>
+
+_(Optional)_ 填充模式
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfFill](../types/TPCB_LayersOfFill.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### complexpolygon
+
+# IPCB\_PrimitiveFillModifyOptions.complexPolygon property
+
+复杂多边形
+
+## Signature
+
+```typescript
+complexPolygon?: IPCB_Polygon;
+```
+
+### fillmode
+
+# IPCB\_PrimitiveFillModifyOptions.fillMode property
+
+填充模式
+
+## Signature
+
+```typescript
+fillMode?: EPCB_PrimitiveFillMode;
+```
+
+### layer
+
+# IPCB\_PrimitiveFillModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfFill;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveFillModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### net
+
+# IPCB\_PrimitiveFillModifyOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveFillModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```

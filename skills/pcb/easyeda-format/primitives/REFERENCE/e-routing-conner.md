@@ -1,1 +1,31 @@
-IyBFUm91dGluZ0Nvbm5lcgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuW4g+e6v+aLkOinkuaooeW8jwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTDQ1YCB8IHN0cmluZyB8IOe6v+adoSA0NSDluqYgfAp8IGBMOTBgIHwgc3RyaW5nIHwg57q/5p2hIDkwIOW6piB8CnwgYExgIHwgc3RyaW5nIHwg57q/5p2h6Ieq55Sx6KeS5bqmIHwKfCBgUjQ1YCB8IHN0cmluZyB8IOWchuW8pyA0NSDluqYgfAp8IGBSOTBgIHwgc3RyaW5nIHwg5ZyG5bynIDkwIOW6piB8CnwgYFJgIHwgc3RyaW5nIHwg5ZyG5byn6Ieq55Sx6KeS5bqmIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLXJvdXRpbmctY29ubmVyLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1yb3V0aW5nLWNvbm5lci5tZCkKCg==
+# ERoutingConner
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+布线拐角模式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `L45` | string | 线条 45 度 |
+| `L90` | string | 线条 90 度 |
+| `L` | string | 线条自由角度 |
+| `R45` | string | 圆弧 45 度 |
+| `R90` | string | 圆弧 90 度 |
+| `R` | string | 圆弧自由角度 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-routing-conner.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-routing-conner.md)
+

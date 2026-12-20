@@ -1,1 +1,407 @@
-IyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW0gaW50ZXJmYWNlCgpSaWdodC1jbGljayBtZW51IGl0ZW0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19SaWdodENsaWNrTWVudUl0ZW0KYGBgCgojIyBSZW1hcmtzCgrmnKznu5PmnoTlkIzml7bnlKjkuo4gRURBIOahhuaetuOAgeWOn+eQhuWbvueUu+W4g+OAgVBDQiDnlLvluIPkuInlpITlj7PplK7oj5zljZXvvIzkuInlpITor63kuYnkuIDoh7QKCuS8oOWFpSBgbnVsbGAg5Luj6KGo5LiA5p2h5YiG6ZqU56ymCgroi6Xlj6rkvKDlhaUgYGlkYCDogIznnIHnlaXlhbblroPlsZ7mgKfvvIzliJnkv53nlZnor6Xoj5zljZXpobnlnKggRURBIOS4reeahOWOn+Wni+agh+mimOOAgeWbvuagh+OAgeW/q+aNt+mUruS4juWKqOS9nO+8jOeUqOS6juiwg+aVtOW3suacieiPnOWNlemhueeahOmhuuW6jwoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthY3Rpb24/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUU1lTXF9SaWdodENsaWNrTWVudUl0ZW1BY3Rpb25dKC4uL3R5cGVzL1RTWVNfUmlnaHRDbGlja01lbnVJdGVtQWN0aW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6I+c5Y2V6aG56KKr54K55Ye75ZCO5omn6KGM55qE5Yqo5L2c77yM5pSv5oyB5omp5bGV5ZG95Luk5LiOIEVEQSDlhoXpg6jlkb3ku6QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjaGVja2VkP10oLi9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoj5zljZXpobnmmK/lkKbmmL7npLrli77pgInmoIforrDvvIznvLrnnIHkuLrkuI3mmL7npLoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmFibGVkP10oLi9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoj5zljZXpobnmmK/lkKblj6/nlKjvvIxgZmFsc2VgIOaXtue9rueBsOS4jeWPr+eCueWHu++8jOe8uuecgeS4uuWPr+eUqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hvdGtleVRleHQ/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6I+c5Y2V6aG55Y+z5L6n5pi+56S655qE5b+r5o236ZSu5paH5qGI77yM5LuF5L2c5bGV56S677yM5LiN5Lya55yf5q2j5rOo5YaM5b+r5o236ZSu77yIUENCL+WOn+eQhuWbvuWfn+aUr+aMge+8m0VEQSDmoYbmnrbln5/ljbMgc3lzXF9SaWdodENsaWNrTWVudSDnmoTlupXpg6jpnaLmnb/mmoLkuI3mlK/mjIHlsZXnpLrvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpY29uP10oLi9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiPnOWNlemhueWbvuaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ljb25Db25maWc/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUU1lTXF9SaWdodENsaWNrTWVudUl0ZW1JY29uXSguLi90eXBlcy9UU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbUljb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoj5zljZXpobnlm77moIfvvIzmlK/mjIEgRURBIOWGhee9ruWbvuagh+S4juiwg+eUqOaWueS8oOWFpeeahOWbvuaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lkXSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZW51IGl0ZW0gSUQsIGNhbm5vdCBiZSByZXBlYXRlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2tlZXBNZW51T3Blbj9dKC4vSVNZU19SaWdodENsaWNrTWVudUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54K55Ye75ZCO5piv5ZCm5L+d5oyB6I+c5Y2V5omT5byA77yM57y655yB5Li654K55Ye75ZCO5YWz6ZetCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWVudUl0ZW1zP10oLi9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtXSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKSBcfCBudWxsJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU3ViLW1lbnUgaXRlbQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlZ2lzdGVyRm4/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5rOo5YaM5pa55rOV5ZCN56ew77yI6ZyA6KaB5Zyo5omp5bGV5YWl5Y+j5paH5Lu25a+85Ye66K+l5pa55rOV77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGU/XSguL0lTWVNfUmlnaHRDbGlja01lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTWVudSBpdGVtIHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlzaWJsZT9dKC4vSVNZU19SaWdodENsaWNrTWVudUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6I+c5Y2V6aG55piv5ZCm5Y+v6KeB77yMYGZhbHNlYCDml7bpmpDol4/vvIznvLrnnIHkuLrlj6/op4EKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWN0aW9uCgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbS5hY3Rpb24gcHJvcGVydHkKCuiPnOWNlemhueiiq+eCueWHu+WQjuaJp+ihjOeahOWKqOS9nO+8jOaUr+aMgeaJqeWxleWRveS7pOS4jiBFREEg5YaF6YOo5ZG95LukCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWN0aW9uPzogVFNZU19SaWdodENsaWNrTWVudUl0ZW1BY3Rpb247CmBgYAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIGNoZWNrZWQKCiMgSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLmNoZWNrZWQgcHJvcGVydHkKCuiPnOWNlemhueaYr+WQpuaYvuekuuWLvumAieagh+iusO+8jOe8uuecgeS4uuS4jeaYvuekugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoZWNrZWQ/OiBib29sZWFuOwpgYGAKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBlbmFibGVkCgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbS5lbmFibGVkIHByb3BlcnR5Cgroj5zljZXpobnmmK/lkKblj6/nlKjvvIxgZmFsc2VgIOaXtue9rueBsOS4jeWPr+eCueWHu++8jOe8uuecgeS4uuWPr+eUqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuYWJsZWQ/OiBib29sZWFuOwpgYGAKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBob3RrZXl0ZXh0CgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbS5ob3RrZXlUZXh0IHByb3BlcnR5Cgroj5zljZXpobnlj7PkvqfmmL7npLrnmoTlv6vmjbfplK7mlofmoYjvvIzku4XkvZzlsZXnpLrvvIzkuI3kvJrnnJ/mraPms6jlhozlv6vmjbfplK7vvIhQQ0Iv5Y6f55CG5Zu+5Z+f5pSv5oyB77ybRURBIOahhuaetuWfn+WNsyBzeXNcX1JpZ2h0Q2xpY2tNZW51IOeahOW6lemDqOmdouadv+aaguS4jeaUr+aMgeWxleekuu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvdGtleVRleHQ/OiBzdHJpbmc7CmBgYAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIGljb24KCiMgSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLmljb24gcHJvcGVydHkKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHY1IOivt+S9v+eUqCBbSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLmljb25Db25maWddKC4vSVNZU19SaWdodENsaWNrTWVudUl0ZW0ubWQpIOabv+S7owoK6I+c5Y2V6aG55Zu+5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWNvbj86IHN0cmluZzsKYGBgCgojIyMgaWNvbmNvbmZpZwoKIyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW0uaWNvbkNvbmZpZyBwcm9wZXJ0eQoK6I+c5Y2V6aG55Zu+5qCH77yM5pSv5oyBIEVEQSDlhoXnva7lm77moIfkuI7osIPnlKjmlrnkvKDlhaXnmoTlm77moIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppY29uQ29uZmlnPzogVFNZU19SaWdodENsaWNrTWVudUl0ZW1JY29uOwpgYGAKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBpZAoKIyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW0uaWQgcHJvcGVydHkKCk1lbnUgaXRlbSBJRCwgY2Fubm90IGJlIHJlcGVhdGVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ6IHN0cmluZzsKYGBgCgojIyMga2VlcG1lbnVvcGVuCgojIElTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbS5rZWVwTWVudU9wZW4gcHJvcGVydHkKCueCueWHu+WQjuaYr+WQpuS/neaMgeiPnOWNleaJk+W8gO+8jOe8uuecgeS4uueCueWHu+WQjuWFs+mXrQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmtlZXBNZW51T3Blbj86IGJvb2xlYW47CmBgYAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIG1lbnVpdGVtcwoKIyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW0ubWVudUl0ZW1zIHByb3BlcnR5CgpTdWItbWVudSBpdGVtCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWVudUl0ZW1zPzogQXJyYXk8SVNZU19SaWdodENsaWNrTWVudUl0ZW0gfCBudWxsPjsKYGBgCgojIyMgdGl0bGUKCiMgSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLnRpdGxlIHByb3BlcnR5CgpNZW51IGl0ZW0gdGl0bGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZT86IHN0cmluZzsKYGBgCgojIyMgdmlzaWJsZQoKIyBJU1lTXF9SaWdodENsaWNrTWVudUl0ZW0udmlzaWJsZSBwcm9wZXJ0eQoK6I+c5Y2V6aG55piv5ZCm5Y+v6KeB77yMYGZhbHNlYCDml7bpmpDol4/vvIznvLrnnIHkuLrlj6/op4EKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2aXNpYmxlPzogYm9vbGVhbjsKYGBgCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1CgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHJlZ2lzdGVyZm4KCiMgSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLnJlZ2lzdGVyRm4gcHJvcGVydHkKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHY1IOivt+S9v+eUqCBbSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtLmFjdGlvbl0oLi9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkg5pu/5LujCgrms6jlhozmlrnms5XlkI3np7DvvIjpnIDopoHlnKjmianlsZXlhaXlj6Pmlofku7blr7zlh7ror6Xmlrnms5XvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWdpc3RlckZuPzogc3RyaW5nOwpgYGAK
+# ISYS\_RightClickMenuItem interface
+
+Right-click menu item
+
+## Signature
+
+```typescript
+interface ISYS_RightClickMenuItem
+```
+
+## Remarks
+
+本结构同时用于 EDA 框架、原理图画布、PCB 画布三处右键菜单，三处语义一致
+
+传入 `null` 代表一条分隔符
+
+若只传入 `id` 而省略其它属性，则保留该菜单项在 EDA 中的原始标题、图标、快捷键与动作，用于调整已有菜单项的顺序
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[action?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_RightClickMenuItemAction](../types/TSYS_RightClickMenuItemAction.md)
+
+</td><td>
+
+_(Optional)_ 菜单项被点击后执行的动作，支持扩展命令与 EDA 内部命令
+
+</td></tr>
+<tr><td>
+
+[checked?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 菜单项是否显示勾选标记，缺省为不显示
+
+</td></tr>
+<tr><td>
+
+[enabled?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 菜单项是否可用，`false` 时置灰不可点击，缺省为可用
+
+</td></tr>
+<tr><td>
+
+[hotkeyText?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 菜单项右侧显示的快捷键文案，仅作展示，不会真正注册快捷键（PCB/原理图域支持；EDA 框架域即 sys\_RightClickMenu 的底部面板暂不支持展示）
+
+</td></tr>
+<tr><td>
+
+[icon?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 菜单项图标
+
+</td></tr>
+<tr><td>
+
+[iconConfig?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_RightClickMenuItemIcon](../types/TSYS_RightClickMenuItemIcon.md)
+
+</td><td>
+
+_(Optional)_ 菜单项图标，支持 EDA 内置图标与调用方传入的图标
+
+</td></tr>
+<tr><td>
+
+[id](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Menu item ID, cannot be repeated
+
+</td></tr>
+<tr><td>
+
+[keepMenuOpen?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 点击后是否保持菜单打开，缺省为点击后关闭
+
+</td></tr>
+<tr><td>
+
+[menuItems?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_RightClickMenuItem](./ISYS_RightClickMenuItem.md) \| null&gt;
+
+</td><td>
+
+_(Optional)_ Sub-menu item
+
+</td></tr>
+<tr><td>
+
+[registerFn?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 注册方法名称（需要在扩展入口文件导出该方法）
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Menu item title
+
+</td></tr>
+<tr><td>
+
+[visible?](./ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 菜单项是否可见，`false` 时隐藏，缺省为可见
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### action
+
+# ISYS\_RightClickMenuItem.action property
+
+菜单项被点击后执行的动作，支持扩展命令与 EDA 内部命令
+
+## Signature
+
+```typescript
+action?: TSYS_RightClickMenuItemAction;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### checked
+
+# ISYS\_RightClickMenuItem.checked property
+
+菜单项是否显示勾选标记，缺省为不显示
+
+## Signature
+
+```typescript
+checked?: boolean;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### enabled
+
+# ISYS\_RightClickMenuItem.enabled property
+
+菜单项是否可用，`false` 时置灰不可点击，缺省为可用
+
+## Signature
+
+```typescript
+enabled?: boolean;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### hotkeytext
+
+# ISYS\_RightClickMenuItem.hotkeyText property
+
+菜单项右侧显示的快捷键文案，仅作展示，不会真正注册快捷键（PCB/原理图域支持；EDA 框架域即 sys\_RightClickMenu 的底部面板暂不支持展示）
+
+## Signature
+
+```typescript
+hotkeyText?: string;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### icon
+
+# ISYS\_RightClickMenuItem.icon property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [ISYS\_RightClickMenuItem.iconConfig](./ISYS_RightClickMenuItem.md) 替代
+
+菜单项图标
+
+## Signature
+
+```typescript
+icon?: string;
+```
+
+### iconconfig
+
+# ISYS\_RightClickMenuItem.iconConfig property
+
+菜单项图标，支持 EDA 内置图标与调用方传入的图标
+
+## Signature
+
+```typescript
+iconConfig?: TSYS_RightClickMenuItemIcon;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### id
+
+# ISYS\_RightClickMenuItem.id property
+
+Menu item ID, cannot be repeated
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### keepmenuopen
+
+# ISYS\_RightClickMenuItem.keepMenuOpen property
+
+点击后是否保持菜单打开，缺省为点击后关闭
+
+## Signature
+
+```typescript
+keepMenuOpen?: boolean;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+### menuitems
+
+# ISYS\_RightClickMenuItem.menuItems property
+
+Sub-menu item
+
+## Signature
+
+```typescript
+menuItems?: Array<ISYS_RightClickMenuItem | null>;
+```
+
+### title
+
+# ISYS\_RightClickMenuItem.title property
+
+Menu item title
+
+## Signature
+
+```typescript
+title?: string;
+```
+
+### visible
+
+# ISYS\_RightClickMenuItem.visible property
+
+菜单项是否可见，`false` 时隐藏，缺省为可见
+
+## Signature
+
+```typescript
+visible?: boolean;
+```
+
+## Remarks
+
+ADD since EDA v5
+
+
+---
+
+## Method Details
+
+### registerfn
+
+# ISYS\_RightClickMenuItem.registerFn property
+
+> Warning: This API is now obsolete.
+>
+> since EDA v5 请使用 [ISYS\_RightClickMenuItem.action](./ISYS_RightClickMenuItem.md) 替代
+
+注册方法名称（需要在扩展入口文件导出该方法）
+
+## Signature
+
+```typescript
+registerFn?: string;
+```

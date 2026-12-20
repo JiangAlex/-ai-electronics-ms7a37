@@ -1,1 +1,88 @@
-IyBJU0NIXF9OZXRJbmZvIGludGVyZmFjZQoKTmV0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfTmV0SW5mbwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmV0XSguL0lTQ0hfTmV0SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aXJlc10oLi9JU0NIX05ldEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTQ0hcX1dpcmVJbmZvXSguL0lTQ0hfV2lyZUluZm8ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCldpcmUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbmV0CgojIElTQ0hcX05ldEluZm8ubmV0IHByb3BlcnR5CgpOZXQgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldDogc3RyaW5nOwpgYGAKCiMjIyB3aXJlcwoKIyBJU0NIXF9OZXRJbmZvLndpcmVzIHByb3BlcnR5CgpXaXJlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lyZXM6IEFycmF5PElTQ0hfV2lyZUluZm8+OwpgYGAK
+# ISCH\_NetInfo interface
+
+Net property
+
+## Signature
+
+```typescript
+interface ISCH_NetInfo
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net](./ISCH_NetInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Net name
+
+</td></tr>
+<tr><td>
+
+[wires](./ISCH_NetInfo.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_WireInfo](./ISCH_WireInfo.md)<!-- -->&gt;
+
+</td><td>
+
+Wire
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# ISCH\_NetInfo.net property
+
+Net name
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### wires
+
+# ISCH\_NetInfo.wires property
+
+Wire
+
+## Signature
+
+```typescript
+wires: Array<ISCH_WireInfo>;
+```

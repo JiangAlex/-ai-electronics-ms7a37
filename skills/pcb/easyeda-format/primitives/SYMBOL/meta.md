@@ -1,1 +1,46 @@
-IyBUTVN5bWJvbAoKPiDov5Tlm54gW1NZTUJPTCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCgojIyDlrprkuYkKCuespuWPtyBNRVRBIOexu+WeiwoK56ym5Y+35paH5qGj77yIYFNZTUJPTGDvvInnmoQgTUVUQSDooYzvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiTUVUQSJg77yJ77ya56ym5Y+35bqT5p2h55uu55qE5YWD5pWw5o2uCu+8iOWQjeensOOAgeW6k+aPj+i/sOOAgeWIhuexu+agh+etvuOAgeadpea6kO+8ie+8jOWkluWKoCBgZG9jVHlwZWAg6K+05piOKirov5nmmK/lk6rkuIDnsbvnrKblj7cqKuKAlOKAlArlhYPku7YgLyDlpI3nlKjmqKHlnZcgLyDnvZHnu5zmoIfor4YgLyDnvZHnu5znq6/lj6MgLyDlm77nurjnrKblj7cgLyDml6DnlLXmsJTnrKblj7cgLyDnn63mjqXnrKbjgIIKCuespuWPt+aWh+aho+eahCBNRVRBIOihjCBpZCDmmK8qKuWbuuWumuWNleS+i+WQjSoqIGBNRVRBYO+8iOWxnioq5Zu65a6a5Y2V5L6LIGlkKirvvIzop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHRpdGxlIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5ZCN56ewIHwKfCBkZXNjcmlwdGlvbiB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOW6k+aPj+i/sCB8CnwgdGFncyB8IGBzdHJpbmdbXWAgfCDinJMgfCAtIHwg6Ieq5a6a5LmJ5YiG57G7IHwKfCBzb3VyY2UgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmnaXmupDvvJpgPOadpea6kOadoeebriB1dWlkPlx8POadpea6kOW3peeoiyB1dWlkPmAg5Lik5q615byP77yI5bel56iL5bqT54us5pyJ77yJIOesrCAyIOauteaYryoq5p2l5rqQ5bel56iL55qEIHV1aWQqKu+8iOS4jeaYr+W6k+WGhei3r+W+hO+8ie+8jCoq5bel56iL5YaF6Ieq5bu65p2h55uu5Li656m65LiyKirjgIIg6K+75Y+W56uv5ou/5a6D5Y675ZOq5p+l77ya5oyJIGBcfGAg5YiH5byA5oiQIGBb5p2h55uuIHV1aWQsIOW6k+agh+ivhl1g77yM5YaN55So56ysIDIg5q615b2TICoqYHBhdGhg77yI5bqT5qCH6K+G77yJKiog5Y676YKj5Liq5bqT6YeM5oyJ56ysIDEg5q615Y+W5p2h55uu44CCIHwKfCBkb2NUeXBlIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5bqT57G75Z6L77yI5Y+W5YC85p2l6IeqIGBsYy1lZGl0b3ItY29tbW9uYCDnmoQgYERPQ1RZUEVg77yJIOespuWPt+WPr+eUqOWtkOmbhu+8miAtIGAyYCBQQVJUIOWFg+S7tiAtIGAxN2AgQkxPQ0tfU1lNQk9MIOWkjeeUqOaooeWdl++8iOWdl+espuWPt++8iSAtIGAxOGAgTkVURkxBRyDnvZHnu5zmoIfor4YgLSBgMTlgIE5FVFBPUlQg572R57uc56uv5Y+jIC0gYDIwYCBTSEVFVF9TWU1CT0wg5Zu+57q456ym5Y+3IC0gYDIxYCBOT05FRUxFQ19TWU1CT0wg5peg55S15rCU56ym5Y+3IC0gYDIyYCBTSE9SVF9TWU1CT0wg55+t5o6l56ymIOKaoO+4jyDnrKblj7fkuI7ku7/nnJ/pobXvvIhgVE1TaW11bGF0aW9uLmRvY1R5cGVg77yJKirlkIToh6rlj6/nlKjnmoTlrZDpm4bkuI3lkIwqKu+8jOS4jeimgeS6kuebuOWll+eUqOOAgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG0tc3ltYm9sLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGl0bGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGVzY3JpcHRpb25gOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGFnc2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzb3VyY2VgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZG9jVHlwZWA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9TWU1CT0wvdG0tc3ltYm9sLm1kKQoK
+# TMSymbol
+
+> 返回 [SYMBOL 图元索引](../../documents/SYMBOL.md)
+
+## 定义
+
+符号 META 类型
+
+符号文档（`SYMBOL`）的 META 行，一行一条（`type:"META"`）：符号库条目的元数据
+（名称、库描述、分类标签、来源），外加 `docType` 说明**这是哪一类符号**——
+元件 / 复用模块 / 网络标识 / 网络端口 / 图纸符号 / 无电气符号 / 短接符。
+
+符号文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 名称 |
+| description | `string` | ✓ | - | 库描述 |
+| tags | `string[]` | ✓ | - | 自定义分类 |
+| source | `string` | ✓ | - | 来源：`<来源条目 uuid>\|<来源工程 uuid>` 两段式（工程库独有） 第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。 读取端拿它去哪查：按 `\|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）** 去那个库里按第 1 段取条目。 |
+| docType | `number` | ✓ | - | 库类型（取值来自 `lc-editor-common` 的 `DOCTYPE`） 符号可用子集： - `2` PART 元件 - `17` BLOCK_SYMBOL 复用模块（块符号） - `18` NETFLAG 网络标识 - `19` NETPORT 网络端口 - `20` SHEET_SYMBOL 图纸符号 - `21` NONEELEC_SYMBOL 无电气符号 - `22` SHORT_SYMBOL 短接符 ⚠️ 符号与仿真页（`TMSimulation.docType`）**各自可用的子集不同**，不要互相套用。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-symbol.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `description`: 必需字段 |
+| required | ERROR | `tags`: 必需字段 |
+| required | ERROR | `source`: 必需字段 |
+| required | ERROR | `docType`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SYMBOL/tm-symbol.md)
+

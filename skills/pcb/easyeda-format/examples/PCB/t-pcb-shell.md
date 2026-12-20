@@ -1,1 +1,15 @@
-IyBUUGNiU2hlbGwg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlNIRUxMIiwidGlja2V0IjoxMzMsImlkIjoiNjM1Y2Y1ZGJlZDMyYWMzNCJ9fHx7InBhcnRpdGlvbklkIjoiIiwiZ3JvdXBJZCI6IjAiLCJzaGVsbFR5cGUiOiJUJkIiLCJzaGVsbEhlaWdodCI6MTE4MS4xLCJwY2JIZWlnaHQiOjcwOC42NTk4LCJzdHJva2VXaWR0aCI6NTkuMDU1MSwicGF0aCI6W1siUiIsLTEyOTg1LC0yOTkwLDIzOTUsMjYwMCwwLDBdXSwibG9ja2VkIjpmYWxzZSwiekluZGV4IjotMSwidGhpY2tuZXNzIjo1OS4wNTUxLCJkaXJlY3Rpb24iOiJYX0FYSVNfUE9TSVRJVkUiLCJib3R0b21IZWlnaHQiOjc4Ny40LCJ0b3BJbm5lckhlaWdodCI6MCwiYm90dG9tSW5uZXJIZWlnaHQiOjB9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9zaGVsbC5tZCkKCg==
+# TPcbShell 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"SHELL","ticket":133,"id":"635cf5dbed32ac34"}||{"partitionId":"","groupId":"0","shellType":"T&B","shellHeight":1181.1,"pcbHeight":708.6598,"strokeWidth":59.0551,"path":[["R",-12985,-2990,2395,2600,0,0]],"locked":false,"zIndex":-1,"thickness":59.0551,"direction":"X_AXIS_POSITIVE","bottomHeight":787.4,"topInnerHeight":0,"bottomInnerHeight":0}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/shell.md)
+

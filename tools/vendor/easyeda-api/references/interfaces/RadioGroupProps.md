@@ -1,1 +1,196 @@
-IyBSYWRpb0dyb3VwUHJvcHMgaW50ZXJmYWNlCgrljZXpgInnu4Tnu4Tku7bvvJrkuIDnu4TkupLmlqXnmoTljZXpgInpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgUmFkaW9Hcm91cFByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnYXA/XSguL1JhZGlvR3JvdXBQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE9wdGlvbiBnYXAgKHBpeGVscykKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltncm91cF0oLi9SYWRpb0dyb3VwUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1JhZGlvSXRlbV0oLi9SYWRpb0l0ZW0ubWQpPCEtLSAtLT5cW1xdCgo8L3RkPjx0ZD4KCk9wdGlvbiBsaXN0IChyZXF1aXJlZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lQnJlYWs/XSguL1JhZGlvR3JvdXBQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIGFycmFuZ2UgaW4gbGluZSBicmVha3MKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vUmFkaW9Hcm91cFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih2YWx1ZTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpgInkuK3lgLzlj5jljJbml7bop6blj5HvvIzlj4LmlbDkuLrpgInkuK3pobnnmoTlgLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbmx5Q2hhbmdlQnlCb3g/XSguL1JhZGlvR3JvdXBQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRoZSBzdGF0ZSBjYW4gb25seSBiZSBjaGFuZ2VkIGJ5IGNsaWNraW5nIHRoZSByYWRpbyBidXR0b24gaXRzZWxmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2VsZWN0ZWRWYWx1ZT9dKC4vUmFkaW9Hcm91cFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ3VycmVudGx5IHNlbGVjdGVkIHZhbHVlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGdhcAoKIyBSYWRpb0dyb3VwUHJvcHMuZ2FwIHByb3BlcnR5CgpPcHRpb24gZ2FwIChwaXhlbHMpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2FwPzogbnVtYmVyOwpgYGAKCiMjIyBncm91cAoKIyBSYWRpb0dyb3VwUHJvcHMuZ3JvdXAgcHJvcGVydHkKCk9wdGlvbiBsaXN0IChyZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cDogUmFkaW9JdGVtW107CmBgYAoKIyMjIGxpbmVicmVhawoKIyBSYWRpb0dyb3VwUHJvcHMubGluZUJyZWFrIHByb3BlcnR5CgpXaGV0aGVyIHRvIGFycmFuZ2UgaW4gbGluZSBicmVha3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lQnJlYWs/OiBib29sZWFuOwpgYGAKCiMjIyBvbmNoYW5nZQoKIyBSYWRpb0dyb3VwUHJvcHMub25DaGFuZ2UgcHJvcGVydHkKCumAieS4reWAvOWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uumAieS4remhueeahOWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9ubHljaGFuZ2VieWJveAoKIyBSYWRpb0dyb3VwUHJvcHMub25seUNoYW5nZUJ5Qm94IHByb3BlcnR5CgpXaGV0aGVyIHRoZSBzdGF0ZSBjYW4gb25seSBiZSBjaGFuZ2VkIGJ5IGNsaWNraW5nIHRoZSByYWRpbyBidXR0b24gaXRzZWxmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25seUNoYW5nZUJ5Qm94PzogYm9vbGVhbjsKYGBgCgojIyMgc2VsZWN0ZWR2YWx1ZQoKIyBSYWRpb0dyb3VwUHJvcHMuc2VsZWN0ZWRWYWx1ZSBwcm9wZXJ0eQoKQ3VycmVudGx5IHNlbGVjdGVkIHZhbHVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2VsZWN0ZWRWYWx1ZT86IHN0cmluZzsKYGBgCg==
+# RadioGroupProps interface
+
+单选组组件：一组互斥的单选选项
+
+## Signature
+
+```typescript
+interface RadioGroupProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[gap?](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Option gap (pixels)
+
+</td></tr>
+<tr><td>
+
+[group](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+[RadioItem](./RadioItem.md)<!-- -->\[\]
+
+</td><td>
+
+Option list (required)
+
+</td></tr>
+<tr><td>
+
+[lineBreak?](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to arrange in line breaks
+
+</td></tr>
+<tr><td>
+
+[onChange?](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 选中值变化时触发，参数为选中项的值
+
+</td></tr>
+<tr><td>
+
+[onlyChangeByBox?](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether the state can only be changed by clicking the radio button itself
+
+</td></tr>
+<tr><td>
+
+[selectedValue?](./RadioGroupProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Currently selected value
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### gap
+
+# RadioGroupProps.gap property
+
+Option gap (pixels)
+
+## Signature
+
+```typescript
+gap?: number;
+```
+
+### group
+
+# RadioGroupProps.group property
+
+Option list (required)
+
+## Signature
+
+```typescript
+group: RadioItem[];
+```
+
+### linebreak
+
+# RadioGroupProps.lineBreak property
+
+Whether to arrange in line breaks
+
+## Signature
+
+```typescript
+lineBreak?: boolean;
+```
+
+### onchange
+
+# RadioGroupProps.onChange property
+
+选中值变化时触发，参数为选中项的值
+
+## Signature
+
+```typescript
+onChange?: (value: string) => void;
+```
+
+### onlychangebybox
+
+# RadioGroupProps.onlyChangeByBox property
+
+Whether the state can only be changed by clicking the radio button itself
+
+## Signature
+
+```typescript
+onlyChangeByBox?: boolean;
+```
+
+### selectedvalue
+
+# RadioGroupProps.selectedValue property
+
+Currently selected value
+
+## Signature
+
+```typescript
+selectedValue?: string;
+```

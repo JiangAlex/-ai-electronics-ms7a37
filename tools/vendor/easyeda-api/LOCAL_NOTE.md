@@ -1,1 +1,7 @@
-IyDmnKzmqZ/oqqrmmI7vvIhLaXJvIDIwMjYtMTItMTTvvIxSZWRtaW5lICMxNTXvvI8jMTU277yJCgrpgJnku73mmK8gRWFzeUVEQSDlrpjmlrkgQUkgU0tJTEzvvIhlYXN5ZWRhLWFwae+8ieeahCoq5paH5Lu26YOo5YiGKirvvIzlj6rnlbYgQVBJIOWPg+iAg+OAggoKLSDkuI3kvb/nlKggV2ViU29ja2V0IGJyaWRnZe+8mmBzY3JpcHRzL2JyaWRnZS1zZXJ2ZXIubWpzYOOAgWBicmlkZ2Utd2F0Y2hkb2cuc2hg44CBYHBhY2thZ2UqLmpzb25g44CBYG5vZGVfbW9kdWxlcy9gIOaykuacieikh+ijveOAggotIEFnZW50IOWRvOWPqyBFYXN5RURBIOS4gOW+i+eFp+iIiueUqCBFYXN5RURBIE1DUO+8iGBlYXN5ZWRhLXBybyAtLW1jcCBzdGRpb2DvvInoiIcgYHRvb2xzL3NjcmlwdHMvc2NoX2RyYXcucHlg44CCCi0gU0tJTEwubWQg6KOh44CM5ZWf5YuVIGJyaWRnZeOAjeOAjOWuieijnSBydW4tYXBpLWdhdGV3YXkg5pO05YWF44CN55qE5q2l6amf5LiN6KaB5Z+36KGM77yI5bCB6Y6W6KaP5YmHIGAqYnJpZGdlLXNlcnZlcipg44CBYCpicmlkZ2Utd2F0Y2hkb2cqYCDkuZ/mnIPmk4vvvInjgIIK
+# 本機說明（Kiro 2026-12-14，Redmine #155／#156）
+
+這份是 EasyEDA 官方 AI SKILL（easyeda-api）的**文件部分**，只當 API 參考。
+
+- 不使用 WebSocket bridge：`scripts/bridge-server.mjs`、`bridge-watchdog.sh`、`package*.json`、`node_modules/` 沒有複製。
+- Agent 呼叫 EasyEDA 一律照舊用 EasyEDA MCP（`easyeda-pro --mcp stdio`）與 `tools/scripts/sch_draw.py`。
+- SKILL.md 裡「啟動 bridge」「安裝 run-api-gateway 擴充」的步驟不要執行（封鎖規則 `*bridge-server*`、`*bridge-watchdog*` 也會擋）。

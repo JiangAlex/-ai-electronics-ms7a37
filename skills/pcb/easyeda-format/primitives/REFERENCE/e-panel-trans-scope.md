@@ -1,1 +1,28 @@
-IyBFUGFuZWxUcmFuc1Njb3BlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK6YCP5piO5bqm5o6n5Yi26IyD5Zu0CgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBQUklOVGAgfCBzdHJpbmcgfCDmiZPljbAgfAp8IGBDT1ZFUmAgfCBzdHJpbmcgfCDpga7nm5YgfAp8IGBQUklOVCZDT1ZFUmAgfCBzdHJpbmcgfCDmiZPljbAgKyDpga7nm5YgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcGFuZWwtdHJhbnMtc2NvcGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXBhbmVsLXRyYW5zLXNjb3BlLm1kKQoK
+# EPanelTransScope
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+透明度控制范围
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `PRINT` | string | 打印 |
+| `COVER` | string | 遮盖 |
+| `PRINT&COVER` | string | 打印 + 遮盖 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-panel-trans-scope.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-panel-trans-scope.md)
+

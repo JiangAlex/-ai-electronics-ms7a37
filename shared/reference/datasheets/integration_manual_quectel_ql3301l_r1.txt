@@ -1,1 +1,477 @@
-MQoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFMMzMwMUzpm4bmiJDmiYvlhowKCgoKICAgICAgICAgICAgICAgICAgICAg5aOw5piOCiAg6K+35oKo5Zyo5L2/55So5pys5omL5YaM5o+P6L+w55qE5Lqn5ZOB5YmN5LuU57uG6ZiF6K+75pys5omL5YaM55qE5omA5pyJ5YaF5a6577yM5Lul5L+d6Zqc5Lqn5ZOB5a6J5YWo5pyJ5pWI5Zyw5L2/55So44CC6K+35oKo5aal5ZaECgrkv53lrZjmnKzmiYvlhozku6XlpIfkuIvmrKHkvb/nlKjml7bmn6Xor6LjgIIKCiAg5pys5omL5YaM5Lit55qE5Zu+54mH5LuF5L6b5Y+C6ICD77yM6K+35Lul5a6e6ZmF5Lqn5ZOB5Li65YeG44CC5a+55LqO5pys5Lqn5ZOB55qE5Y2H57qn5pu05paw5Y+K5pS56L+b77yM5pys5YWs5Y+45pyJ5LiN5Y+m6KGM6YCa55+lCgrnmoTmnYPliKnjgIIKCiAg5pys5omL5YaM5YyF5ZCr55qE5omA5pyJ5L+h5oGv5Y+X54mI5p2D55qE5L+d5oqk77yM5pyq57uP5Lmm6Z2i6K645Y+v77yM5Lu75L2V5Y2V5L2N5Y+K5Liq5Lq65LiN5b6X5Lul5Lu75L2V5pa55byP5oiW55CG55Sx5a+55pys5paHCgrmoaPlhajpg6jmiJbpg6jliIblhoXlrrnov5vooYzku7vkvZXlvaLlvI/nmoTmkZjmioTjgIHlpI3liLbmiJbkuI7lhbblroPkuqflk4HmjYbnu5Hkvb/nlKjjgIHplIDllK7jgIIKCgoKCiAgICAgICAgICAgICAgICAgICAgICAgIDEKDCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKCiAgICAgICAgICAgICAgICAgICDniYjmnKzorrDlvZUK54mI5pysICAgICAgICDml6XmnJ8gICAgICAgICAgICAg5L+u5pS55YaF5a65CgpWMS4wLjAgICAyMDI1LjA3ICAgICAgICAgIOWIneeovwoKCgoKICAgICAgICAgICAgICAgICAgICAgMgoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFMMzMwMUzpm4bmiJDmiYvlhowKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDnm67lvZUK5aOw5piOIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDEK54mI5pys6K6w5b2VIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAyCuebruW9lSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAzCuWbvue0ouW8lSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDQK6KGo57Si5byVIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gNAoxIOS6p+WTgeS7i+e7jSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gNQoyIOaooeWdl+WPguaVsCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gNgozIOaOpeWPo+ivtOaYjiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gNwogICAgICAgMy4xIOi/nuaOpeWZqCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjcKICAgICAgIDMuMiDnur/nvIYgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDcKICAgICAgIDMuMyDlj4LogIPnlLXot68gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjkKICAgICAgICAgICAgICAgMy4zLjEg6Kem5Y+R5byV6ISa77yIVFJJR++8iempseWKqOeUtei3ryAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDkKICAgICAgICAgICAgICAgMy4zLjIg5peg5rqQ6JyC6bij5Zmo5byV6ISa6amx5Yqo55S16LevOiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gMTAKICAgICAgICAgICAgICAgMy4zLjMgRExFRCDlvJXohJrpqbHliqjnlLXot68gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjExCiAgICAgICAzLjQg6YCa6K6v5o6l5Y+jIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTIKNCDlsLrlr7jlm77moaMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAxMwo1IOWuieijheS9v+eUqOimgeaxgiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE0CiAgICAgICA1LjEg6Ziy5bCY6Ziy5rGhIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTQKICAgICAgIDUuMiDpnZnnlLXpmLLmiqQgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNAogICAgICAgNS4zIOS9v+eUqOeOr+WigyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE0CiAgICAgICA1LjQg5pWj54OtIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gMTQKICAgICAgIDUuNSDlronoo4XmlrnlkJEgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNAogICAgICAgNS42IOWFieWtpuebuOWFsyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE1CiAgICAgICAgICAgICAgIDUuNi4xIOWFiei3r+WbvuahoyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNQogICAgICAgICAgICAgICA1LjYuMiDnqpflj6PmlL7nva4gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTYKICAgICAgICAgICAgICAgNS42LjMg56qX5Y+j5p2Q6LSo6aKc6Imy5LiO6Ziy5Yiu5raC5bGCIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gMTYKNiDovoXliqnlt6XlhbcgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAxNwogICA2LjEgREVDT0RFX0VWQiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTcKCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAzCgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDlm77ntKLlvJUK5Zu+IDMtIDEg6L+e5o6l5Zmo57q/5bqPIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi43CuWbviAzLSAyIOe6v+e8huekuuaEj+WbviAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uOArlm74gMy0gMyDop6blj5HlvJXohJrpqbHliqjnlLXot68gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjkK5Zu+IDMtIDQg5peg5rqQ6JyC6bij5Zmo5byV6ISa6amx5Yqo55S16LevIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTAK5Zu+IDMtIDUgRExFRCDlvJXohJrpqbHliqjnlLXot68gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAxMQrlm74gNC0gMSDlsLrlr7jlm77moaMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTMK5Zu+IDUtIDEg5a6J6KOF5pa55ZCR56S65oSP5Zu+IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE0CuWbviA1LSAyIOWFiei3r+WbvuahoyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNQrlm74gNS0gMyDnqpflj6PmlL7nva7npLrmhI/lm74gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uMTYK5Zu+IDYtIDEgRVZC5q2j6Z2i56S65oSP5Zu+IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE3CuWbviA2LSAyIOaooee7hOekuuaEj+WbviAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLjE3CuWbviA2LSAzIEVWQuiDjOmdouekuuaEj+WbviAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNwrlm74gNi0gNCDov57mjqXnpLrmhI/lm74gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xOAoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDooajntKLlvJUK6KGoIDItIDEg5qih5Z2X5Y+C5pWwIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uNgrooaggMy0gMSDov57mjqXlmajmjqXlj6Pmj4/ov7AgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi43CuihqCAzLSAyIFZJRCZQSUTkv6Hmga8gLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDEyCuihqCA1LSAxIOeOr+Wig+WPguaVsCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4xNArooaggNS0yIOeql+WPo+aUvue9ruWPguaVsCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIDE2CgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA0CgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFMMzMwMUzpm4bmiJDmiYvlhowKCgogICAgICAgICAgICAgICAgICAgICAgIDEg5Lqn5ZOB5LuL57uNCgoKCgrvgrIgICDkvZPnp6/lsI/lt6fvvIznu5PmnoTntKflh5HvvIzph43ph4/ovbvvvIzmmJPkuo7oo4XlhaXmiavmj4/kuqflk4HjgIIKCgrvgrIgICDnrKw05LujSS1TVUJQSVhFTOeul+azleOAggoKCu+CsiAgIOaUr+aMgeaNn+Wdj++8jOaJreabsu+8jOiEj++8jOaooeeziu+8jOW9qeiJsu+8jOWPjeWFie+8jOiktuease+8jOS4jeWujOaVtO+8jOaKmOWPoOeahDFELzJE5p2h56CB44CCCgoK74KyICAg6YCC55So5LqO5bmz5p2/55S16ISR44CB6K6h5pWw5py644CB5pWw5o2u6YeH6ZuG5Zmo44CBUERB44CB546v5b2i5omr5o+P5Luq44CB5omL5oyB5byP5omr5o+P5Luq562J5Lqn5ZOB44CCCgoK74KyICAg5Zyo5ZCE56eN54Wn5piO546v5aKD5LiL5ZKM6L6D5aSn55qE5rip5rm/5bqm546v5aKD5LiL77yM6YO95Y+v5Lul5o+Q5L6b5LyY56eA55qE5omr56CB6K+G6K+75oCn6IO944CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA1CgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIg5qih5Z2X5Y+C5pWwCiAgICAgIOS6p+WTgeWei+WPtyAgICAgUUwzMzAxTAoKICAgICAg5Lyg5oSf5ZmoICAgICAgNjQwWDQ4MCBDTU9TCgogICAgICDlhYkgICAg5rqQICAg55m95YWJ6KGl5YWJTEVEIC8g57qi5YWJIExFRCDnnoTlh4YKICAgICAg6KeGICAgIOinkiAgIOawtOW5syAzMsKwIOWeguebtDI0wrAKICAgICAgICAgICAgICAgMkQ6UVJDb2RlKE1vZGUxLE1vZGUyKSwgTWljcm9RUiwgRGF0YSBNYXRyaXgsIFBERjQxNywgTWljcm9QREY0MTcsIEF6dGVjLCBIYQogICAgICAgICAgICAgICBuWGluLCBNYXhpY29kZSwgQ29kZSAxNksKICAgICAgICAgICAgICAgMUQ6Q29kZTEyOCwgQ29kZTM5LCBDb2RlOTMsIEVBTjEzLCBFQU44LCBVUENfRShFMCxFMSksIElTQk4xMywgSW50ZXJsZWF2ZWQgMiBvCiAgICAgICAgICAgICAgIGYgNSwgSW5kdXN0cmlhbCAyIG9mIDUsIE1hdHJpeCAyIG9mIDUsIFJTUzE0KEdTMSBEYXRhYmFyKSwgUlNTIExpbWl0ZWQoR1MxIERhdGFiYXIgTGkKICAgICAg6K+G6K+756CB5Yi2ICAgICBtaXRlZCksIFJTUyBFeHBhbmRlZChHUzEgRGF0YWJhciBFeHBhbmRlZCksIFJTUzE0IFN0YWNrKEdTMSBEYXRhYmFyIFN0YWNrKSwgUlNTCiAgICAgICAgICAgICAgIEV4cGFuZGVkKEdTMSBEYXRhYmFyIEV4cGFuZGVkIFN0YWNrKSwgQ29kZWJhciwgTVNJIFBsZXNzZXksIENvZGUgMTEsIFN0YW5kYXJkIDIgb2YK5oCn6IO9ICAgICAgICAgICAgIDUsIFBsZXNzZXksIENoaW5hUG9zdCAyIG9mIDUKICAgICAgICAgICAgICAg5aSN5ZCI56CBICAgICAgICAgICAgICAgICAgICAgR1MxIENvbXBvc2l0ZQrlj4LmlbAKICAgICAgICAgICAgICAgRUFOMTMoMTNtaWwpICAgICAgICAgICAgNzB+MzE1bW0oMTNieXRlcykKICAgICAgICAgICAgICAgQ29kZTEyOCgxNW1pbCkgICAgICAgICAgNzV+NDEwbW0oNmJ5dGVzKQogICAgICDor4bor7vmma/mt7EKICAgICAgICAgICAgICAgQ29kZTM5KDVtaWwpICAgICAgICAgICAgNDV+MTI1bW0oNGJ5dGVzKQogICAgICAgICAgICAgICBRUigxNW1pbCkgICAgICAgICAgICAgICA0NX4yNDBtbSgxMmJ5dGVzKQogICAgICDor4bor7vop5LluqYgICAgIOaXi+i9rDM2MMKwLCDlgL7mlpzCsTYwwrAsIOWBj+i9rMKxNjDCsAogICAgICDor4bor7vmqKHlvI8gICAgIOaJi+WKqOaooeW8jywg5ZG95Luk6Kem5Y+R5qih5byPLCDmhJ/lupTmqKHlvI8sIOi/nue7reaooeW8jwogICAgICDor4bor7vnsr7luqYgICAgIOS4gOe7tCDiiaU0bWlsIC8g5LqM57u0IOKJpTEwbWlsCiAgICAgIOespuWPt+WPjeW3riAgICAg4omlMTAlCgogICAgICDph40g6YePICAgICAgPDEwZwoKICAgICAg5aSW6KeC5bC65a+4ICAgICAyMS41bW0geCAxMi43bW0geCAxMS41bW3vvIjplb945a69eOmrmO+8iQogICAgICDmjqUgICAg5Y+jICAgVFRMLVVBUlQsIFVTQi1LQlcvUE9TL1ZDUArniannkIYKICAgICAg6K+G6K+75o+Q56S6ICAgICDlr7nlpJbmj5DkvptMRUTmj5DnpLrjgIHonILpuKPlmajmj5DnpLrmjqXlj6MK5Y+C5pWwICAgIOeUtSDljosgICAgICArMy4zViBEQyDCsTUlCgogICAgICAgICAgICAgICBVU0LmqKHlvI/vvJrlt6XkvZznlLXmtYHiiaQxNzVtQSwg5b6F5py655S15rWB4omkNTVtQQogICAgICDnlLUg5rWBCiAgICAgICAgICAgICAgIFVBUlTmqKHlvI/vvJrlt6XkvZznlLXmtYHiiaQxNzRtQSwg5b6F5py655S15rWB4omkNTVtQe+8jOS8keecoOeUtea1geKJpDFtQQogICAgICDlt6XkvZzmuKnluqYgICAgIC0yMOKEg34gNjDihIMK546v5aKDCiAgICAgIOWtmOWCqOa4qeW6piAgICAgLTQw4oSDfiA3MOKEgwrlj4LmlbAgICAg5bel5L2c5rm/5bqmICAgICA1JVJIfjk1JVJI77yI5LiN5Yed57uT77yJCgogICAgICDmipfmnLrmorAgICAgICDpnIfliqggICAgICAgICAgICAgICAgIDV+MjAwSHosIDEwR3JtcywgM2F4ZXMsIDEuNUhyCiAgICAgIOWGsuWHuyAgICAgICDot4zokL0gICAgICAgICAgICAgICAgIOWPr+aJv+WPlyAxLjIg57Gz6LeM6JC96Iez5rC05rOl5Zyw6Z2i5LiKCgrlj6/pnaDmgKcgICAgICAgICAgICDmuKnluqYgICAgICAgICAgICAgICAgIC0yMCDCsEMgKC00IMKwRil+NjAgwrBDICgxNDAgwrBGKQoKICAgICAg5oqX54Ot5Yay5Ye7ICAgICDlvqrnjq/mrKHmlbAgICAgICAgICAgICAgICAzMCDliIbpkp/pq5jmuKnvvJszMCDliIbpkp/kvY7muKkKICAgICAgICAgICAgICAg5ZGo5pyfICAgICAgICAgICAgICAgICAyNAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDooaggMi0gMSDmqKHlnZflj4LmlbAKCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA2CgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMyDmjqXlj6Por7TmmI4KMy4xICAgICDov57mjqXlmagKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQSU4xMiAgICAgICAgIFBJTjEKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5Zu+IDMtIDEg6L+e5o6l5Zmo57q/5bqPCiAgICAgIOagh+WHhiAxMlBJTiDov57mjqXlmagoUElOIOmXtOi3ne+8mjAuNW1tKeivtOaYju+8mgoKICAgICAgICAgICDluo/lj7cgICAgICAg5byV6ISaICAgICAgICAgICAgICAgICAgICAgICAgICAg5o+P6L+wCgogICAgICAgICAgIFBJTjEgICBURVNUMSAgICAgIOWGhemDqOa1i+ivleW8leiEmu+8jOW7uuiuruWklumDqOaCrOepugoKICAgICAgICAgICBQSU4yICAgVkNDICAgICAgICDovpPlhaUrMy4zVgoKICAgICAgICAgICBQSU4zICAgR05EICAgICAgICDlnLAKCiAgICAgICAgICAgUElONCAgIFVBUlRfUlhEICAg5qih5Z2X55qEIFRUTC0yMzIg5Liy5Y+j5o6l5pS2CgogICAgICAgICAgIFBJTjUgICBVQVJUX1RYRCAgIOaooeWdl+eahCBUVEwtMjMyIOS4suWPo+WPkemAgQoKICAgICAgICAgICBQSU42ICAgVVNCX0QtICAgICBVU0IgRE4g5L+h5Y+3CgogICAgICAgICAgIFBJTjcgICBVU0JfRCsgICAgIFVTQiBEUCDkv6Hlj7cKCiAgICAgICAgICAgUElOOCAgIEdORCAgICAgICAg5ZywCgogICAgICAgICAgIFBJTjkgICBCRUVQICAgICAgIOaXoOa6kOicgum4o+WZqOaOp+WItuS/oeWPt++8jOepuumXsuaXtuS4uuS9jueUteW5swoKICAgICAgICAgIFBJTjEwICAgRExFRCAgICAgICDmjIfnpLrnga/mjqfliLbkv6Hlj7fvvIznqbrpl7Lml7bkuLrkvY7nlLXlubMKCiAgICAgICAgICBQSU4xMSAgIFRFU1QyICAgICAg5YaF6YOo5rWL6K+V5byV6ISa77yM5bu66K6u5aSW6YOo5oKs56m6CgogICAgICAgICAgUElOMTIgICBUUklHICAgICAgIOaJq+eggeinpuWPkei+k+WFpeS/oeWPt++8jOS9jueUteW5s+aIluS4i+mZjeayv+acieaViAoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOihqCAzLSAxIOi/nuaOpeWZqOaOpeWPo+aPj+i/sAoKCgoKMy4yICAgICDnur/nvIYKICAgICAgUUwzMzAxTOS9v+eUqOaXtumcgOimgeeUqOS4gOagueS4pOerr+Wdh+S4ujEyUElO77yMMC41bW0g6Ze06Led55qE55u06L+e5ZCM6Z2i5p+U5oCn55S157yG5LiO5aSW6K6+6L+e5o6l44CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA3CgwgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgoKCgrlm74gMy0gMiDnur/nvIbnpLrmhI/lm74KCgoKCiAgICAgIDgKDCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgozLjMgICAg5Y+C6ICD55S16LevCgogICAgICAzLjMuMSAgIOinpuWPkeW8leiEmu+8iFRSSUfvvInpqbHliqjnlLXot68KCiAgICAgIFRSSUfop6blj5HlvJXohJrvvIhQSU4xMu+8ieeUqOS6juaOpeaUtuivhuivu+S/oeWPt++8jOS9jueUteW5s+aIluS4i+mZjeayv+WQr+WKqOaooee7hOivhuivu++8m+aooee7hOeahFRSSUflvJXohJrlnKjmlLbliLAK6K+G6K+75L+h5Y+35pe25Lya5byA5aeL6K+G6K+777yM6K+G6K+75oiQ5Yqf5ZCO5Lya6YCa6L+H6YCa6K6v56uv5Y+j6L6T5Ye66Kej56CB5L+h5oGv5bm25YGc5q2i6K+G6K+744CC6Iul5Zyo5Y2V5qyh6K+756CB5pe26ZW/55qE6KeE5a6aCuaXtumXtOWGheacquivhuivu+WIsDFELzJE56CB77yM5Lmf5Lya5YGc5q2i6K+G6K+744CC5LiL5LiA5qyh55qE6K+G6K+76ZyA6KaB6YeN5paw5Lqn55Sf6K+G6K+75L+h5Y+344CCVFJJR+W8leiEmuinpuWPkeeUtei3r+WmguS4iwrlm77miYDnpLrjgIIKCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICDlm74gMy0gMyDop6blj5HlvJXohJrpqbHliqjnlLXot68KCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgOQoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBRTDMzMDFM6ZuG5oiQ5omL5YaMCgogICAzLjMuMiAgIOaXoOa6kOicgum4o+WZqOW8leiEmumpseWKqOeUtei3rzoKCiAgQkVFUOW8leiEmu+8iFBJTiA577yJ6YCa6L+H6L6T5Ye6UFdNIOaWueW8j+aOp+WItkJlZXBlcuOAguWcqOaooee7hOWQr+WKqOOAgeivhuivu+aIkOWKn+etieaDheWGteS4i+S8muagueaNrumFjee9ruaDheWGte+8jArmjqfliLZCRUVQ5byV6ISa6L6T5Ye6IFBXTSDkv6Hlj7fvvIzor6Xkv6Hlj7fovpPlh7rpgJrov4flpJbpg6jnmoTphY3lpZfnlLXot6/lj6/pqbHliqjonILpuKPlmajlj5Hlh7rmj5DnpLrlo7Dpn7PjgIJCRUVQ5byV6ISaCueahOi0n+i9veiDveWKm+aciemZkO+8jOS4jeWPr+ebtOaOpempseWKqOicgum4o+WZqOWPkeWjsO+8jOS7peWFjeaNn+Wdj+aooee7hOiKr+eJh+OAggoKCgoKICAgICAgICAgICAgICAgICAgICDlm74gMy0gNCDml6DmupDonILpuKPlmajlvJXohJrpqbHliqjnlLXot68KCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAxMAoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKICAgICAzLjMuMyAgIERMRUQg5byV6ISa6amx5Yqo55S16LevCgogICAgIERMRUTlvJXohJrvvIhQSU4xMO+8iemAmui/h+i+k+WHuumrmOS9jueUteW5s+adpeaOp+WItuWklumDqExFROOAgumAmuW4uOeUqOS6juS9nOS4uuWklumDqOino+eggUxFRCDmj5DnpLrnmoTovpPlhaXmjqfliLYK5L+h5Y+344CC5b2T6Kej56CB5oiQ5Yqf5Y+R5Ye65o+Q56S65pe277yMRExFROW8leiEmuWwhuS8mui+k+WHuuS4gOS4quaMgee7reaXtumXtOe6puS4ujMwMG1z55qE6auY55S15bmz6ISJ5Yay77yM5bm25pyA57uI5oGi5aSN5Li6CuS9jueUteW5s+OAgkRMRUTkv6Hlj7fovpPlh7rlvJXohJrnmoTotJ/ovb3og73lipvmnInpmZDvvIzkuI3lj6/nm7TmjqXpqbHliqjlj5HlhYnkuozmnoHnrqHvvIzpnIDkvb/nlKjphY3lpZflj5HlhYnkuozmnoHnrqHpqbHliqjnlLUK6Lev44CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICDlm74gMy0gNSBETEVEIOW8leiEmumpseWKqOeUtei3rwoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxMQoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKMy40ICAgIOmAmuiur+aOpeWPowogICAgICDlh7rljoLpu5jorqTkvb/nlKggVVNCLUhJROaooeW8j+i/m+ihjOmAmuiur+OAgueUqOaIt+WPr+S7pemAmui/h+aJq+eggeiuvue9rui/m+ihjOmAmuiur+err+WPo+i+k+WHuuaooeW8j+S5i+mXtOeahOWIh+aNogrvvIhUVEwtMjMy5Liy5Y+j5qih5byPL+iZmuaLn+S4suWPoy9VU0ItSElE5qih5byP77yJ44CC5b2T55So5oi36ZyA6KaBVVNC5LiO5Liy5Y+j5ZCM5pe26L6T5Ye65pe277yM5Y+v6YCa6L+H6K+G6K+76K6+572u56CB77yMCumAieaLqUhJRCAmIFRUTOWQjOaXtui+k+WHuuaooeW8j+OAguW9k+eUqOaIt+i/m+ihjOmAmuiur+aooeW8j+WIh+aNouaXtu+8jOmcgOimgeetieW+heiuvuWkh+WIneWni+WMluWujOaIkOWQjuWGjei/m+ihjOebuOWFs+aTjeS9nOOAggogICAgICDvgYYg5rOoMe+8muivhuivu+aooeWdl+aPkOS+m+eahOS4suihjOmAmuiur+aOpeWPo+aYr1RUTOeUteW5s+S/oeWPt+OAglRUTC0yMzLnmoTlvaLlvI/lj6/mjqXpqbPlpKflpJrmlbDlupTnlKjmnrbmnoTvvIzkvYblr7kK5LqO5b+F6aG75L2/55SoUlMtMjMy55qE5b2i5byP5pe277yM6ZyA6KaB5Zyo5aSW6YOo5aKe5Yqg6L2s5o2i55S16Lev44CCCiAgICAgIO+BhiDms6gy77ya5b2T5qih5Z2X6K6+572u5Li6VVNC6Jma5ouf5Liy5Y+j77yM5bm26YCa6L+H5q2k56uv5Y+j5LiO5Li75py66L+b6KGM6YCa6K6v5pe277yM5Li75py66ZyA6KaB5a6J6KOF55u45bqU55qE6amx5Yqo56iLCuW6j+OAggogICAgICDvgYYg5rOoM++8mlVTQuS9v+eUqDLkuKrlj7fnoIHmnaXor4bliKvorr7lpIflubbmib7liLDmraPnoa7nmoTorr7lpIfjgIJWSUQmUElE5L+h5oGv5aaC5LiL6KGo77yaCgogICAgICAgICAgICAgICDmjqXlj6PnsbvlnosgICAgICAgIFZJRCgxNui/m+WItikgICAgICAgICBQSUQoMTbov5vliLYpCgogICAgICAgICAgICAgICDomZrmi5/kuLLlj6MgICAgICAgICAgMHgxNTJBICAgICAgICAgICAweDg4MEYKICAgICAgICAgICAgICAgSElELUtCVyAgICAgICAweDM0RUIgICAgICAgICAgIDB4MTUwMgogICAgICAgICAgICAgICBISUQtUE9TICAgICAgIDB4MzRFQiAgICAgICAgICAgMHgxNTAzCgogICAgICAgICAgICAgICAgICAgICAgICAgIOihqCAzLSAyIFZJRCZQSUTkv6Hmga8KCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDEyCgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKCiAgICAgICAgICAgICAgICA0ICAg5bC65a+45Zu+5qGjCgoKCgrms6jvvJrkuIrlm77kuK3nuqLoibJMRUTkuLrlrprkvY3nga/vvIzpu4ToibJMRUTkuLrooaXlhYnnga/jgIIKICAgICAgICAgICAgICAgICAgICDlm74gNC0gMSDlsLrlr7jlm77moaMKCgoKCiAgICAgICAgICAgICAgICAgICAgICAgICAxMwoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKICAgICAgICAgICAgICAgICAgICAgIDUgICDlronoo4Xkvb/nlKjopoHmsYIKNS4xICAgIOmYsuWwmOmYsuaxoQogICAgICDlnKjkvb/nlKjov4fnqIvkuK3vvIzpnIDopoHms6jmhI/kuqflk4HnmoTlr4blsIHmgKfku6XpmLLmraLnsonlsJjmiJbogIXlvILnianpga7mjKHplZzlpLTvvIzmiJbogIXnspjov57liLDnlLXot6/mnb/kuIrvvIzlkKbliJnkvJrkvb8K5b6X5omr56CB5qih57uE55qE5oCn6IO95LiL6ZmN44CCCgo1LjIgICAg6Z2Z55S16Ziy5oqkCiAgICAgIOatpOaooee7hOiuvuiuoeS6humdmeeUteS/neaKpOeUtei3r++8jOS9huaYr+WGjeS9v+eUqOWSjOaLhuWwgei/h+eoi+S4rei/mOaYr+mcgOimgeazqOaEj+mdmeeUtemYsuaKpO+8jOWmguWcqOaOpeinpuaooee7hOeUtei3r+adv+eahArml7blgJnkvanmiLTpnZnnlLXmiYvnjq/nrYnpnZnnlLXpmLLmiqTmjqrmlr3jgIIKCjUuMyAgICDkvb/nlKjnjq/looMKICAgICAgICDnjq/looMgICAgIOW3peS9nOa4qeW6piAgIC0yMOKEg34gNjDihIMKCiAgICAgICAgICAgICAgIOWtmOWCqOa4qeW6piAgIC00MOKEg34gNzDihIMKICAgICAgICDlj4LmlbAgICAgIOW3peS9nOa5v+W6piAgIDUlUkh+OTUlUkjvvIjkuI3lh53nu5PvvIkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg6KGoIDUtIDEg546v5aKD5Y+C5pWwCgoKNS40ICAgIOaVo+eDrQogICAgICDmqKHnu4TlnKjlt6XkvZzml7bkvJrkuqfnlJ/kuIDlrprnmoTmuKnljYfvvIzovoPpq5jnmoTlt6XkvZzmuKnluqblr7nmqKHnu4TnmoTlr7/lkb3kuZ/kvJrpgKDmiJDlvbHlk43jgILlr7nkuo7mqKHlnZfvvIzopoHmsYLkvb/nlKjlnLoK5pmv6ICD6JmR5b+F6KaB55qE5pWj54Ot6K6+6K6h77yM6ICD6JmR54Ot5a+55rWB77yM6aKE55WZ5pWj54Ot6YCa6Lev562J44CCCiAgICAgIFFMMzMwMUzlnKjlt6XkvZzkuK3kvJrmlaPlj5Hlh7rng63ph4/vvIzlnKjlhajpgJ/plb/ml7bpl7Tov57nu63lt6XkvZznmoTmg4XlhrXkuIvvvIzng63ph4/kvJrmnInkuIDlrprntK/np6/jgILlsL3nrqFRTDMzMDFMCuWPr+S7pemAguW6lOWcqOmrmOa4qeeOr+Wig+S4reW3peS9nO+8jOS9huWcqOmrmOa4qeeOr+Wig+S4re+8jOS8muWinuWKoOWbvuWDj+WZquWjsOmZjeS9juWbvuWDj+i0qOmHj++8jOmZjeS9juivhuivu+aAp+iDveOAguiAg+iZkeWunumZheS9vwrnlKjnjq/looPvvIzliKTmlq3mmK/lkKbpgILlvZPnmoTov5vooYzmlaPng63orr7orqHjgIIKICAgICAg74GGIOiuvuiuoeaXtuW6lOiAg+iZkeS4ulFMMzMwMUzpooTnlZnlj6/ku6XlvaLmiJDoh6rnhLblr7nmtYHmiJblvLrliLblr7nmtYHnmoTnqbrpl7TjgIIKICAgICAg74GGIOmBv+WFjeS9v+eUqOapoeiDtuetiemalOeDreeJqei0qOWMheijuVFMMzMwMUzjgIIKCjUuNSAgICDlronoo4XmlrnlkJEKICAgICAg5qih57uE5LiL5pa55pyJNOS4quWumuS9jeWtlOaWueS+v+WuouaIt+i/m+ihjOWbuuWumu+8jOatpOWjs+S9k+S4iumihOeVmeeahOaYr+ebtOW+hDEuMzXnmoTonrrpkonlrZTvvIzpnIDopoHkvb/nlKhtMS436Ieq5pS76J666ZKJCumUgee0p++8m++8iOWuieijheacneWQkeaWueWQkeWmguS4i+WbvuaJgOekuu+8iQoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWbviA1LSAxIOWuieijheaWueWQkeekuuaEj+WbvgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDE0CgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFMMzMwMUzpm4bmiJDmiYvlhowKNS42ICAgICAg5YWJ5a2m55u45YWzCgogICAgICA1LjYuMSAgIOWFiei3r+WbvuahowoKCgoKICAgICAgICAgICAgICAgICAgICAg5Zu+IDUtIDIg5YWJ6Lev5Zu+5qGjCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgIDE1CgwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAogIDUuNi4yICAg56qX5Y+j5pS+572uCgogIOeql+WPo+eahOWuieijheW6lOWwveWPr+iDvei0tOi/kVFMMzMwMUzmqKHlnZfnmoTliY3pg6jvvIzlubblubPooYzkuo7mqKHlnZfliY3nq6/lubPpnaLvvIzlsL3lj6/og73kvb/nhafmmI7lhYnmnZ/lkoznnoTlh4blhYnmnZ8K5bCE5Ye677yM5bm26Ziy5q2i5Y+N5bCE6L+b5YWl5qih5Z2X77yM6Iul5YWJ5p2f5Y+N5bCE5YWl5qih5Z2X77yM5bCG6ZmN5L2O5qih5Z2X55qE6K+G6K+75oCn6IO944CC5omA5Lul5bu66K6u56qX5Y+j55qE6L+R56uv6Z2i5LiO5qih5Z2X5Z6CCuebtOi3neemu+S4jeiDvei2hei/h2HlgLzvvIzkuJTkuI3opoHnorDop6bliLDmqKHlnZfooajpnaLjgILmqKHlnZfnmoTmraPpnaLlkoznqpflj6PnmoTov5Hnq6/kuYvliY3nmoTpl7TpmpnmmK/nlKjmnaXkv53miqTmqKHlnZflkoznqpflj6MK5Y+X5Yiw6LeM6JC95pe255qE5aSW55WM5Yay5Ye744CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICDlm74gNS0gMyDnqpflj6PmlL7nva7npLrmhI/lm74KICDms6jvvJrkuIvooajkuLrlj4LogIPmlbDmja7vvIzoi6XpgInnlKjpnZ7lj4LogIPpobnvvIzor7foh6rooYznoa7orqTlkI7kvb/nlKjjgIIKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOeql+eJh+S4juaooee7hOi/keerr+mdogogIOeql+eJh+adkOi0qCAgICAgICAgICAg6YCP5YWJ5bqmICAgICAg56qX54mH5Y6a5bqmICAgICAgICAgICAgICAgICAgICAgICAgYeWAvAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWAvuinkgogICAgIFBDICAgICAgICAgIDg5JSAgICAgICAxbW0gICAgICAgICAgICAg5bmz6KGMICAgICAgICAwLjVtbQoKICAgIOeOu+eSgyAgICAgICAgICAgOTQlICAgICAgIDFtbSAgICAgICAgICAgICDlubPooYwgICAgICAgIDAuNW1tCiAgIFBNTUEgICAgICAgICAgOTIlICAgICAgIDFtbSAgICAgICAgICAgICDlubPooYwgICAgICAgIDAuNW1tCgogICAgICAgICAgICAgICAgICAgICAgICDooaggNS0yIOeql+WPo+aUvue9ruWPguaVsAoKCiAg6Iul56qX5Y+j6ZyA5YC+5pac6K6+6K6h77yM6Led56a755qE6KaB5rGC5LiO5bmz6KGM5a6J6KOF55u45ZCM77yM5YC+5pac6KeS5bqm5bqU5L+d6K+B5rKh5pyJ5Y+v5Y+N5bCE6ZWc5aS055qE5ZCE56eN5YWJ5p2f77yM5Lul5L+d6K+BCuivhuivu+aAp+iDveOAggoKCiAgNS42LjMgICDnqpflj6PmnZDotKjpopzoibLkuI7pmLLliK7mtoLlsYIKCiAg55Sx5LqO5qih5Z2X6YeH55So5b2x5YOP6YeH6ZuG5pa55byP6L+b6KGM6K+G6K+777yM56qX5Y+j5p2Q6LSo5ZKM6aKc6Imy6YCJ5oup5bqU6ICD6JmR5YWJ57q/6YCP6L+H546H6auY77yM5qih57OK5bqm5L2O77yM5oqY5bCE546H5Z2HCuWMgOadkOi0qOOAguWQjOaXtueql+WPo+S4iueahOWIrueXleiEj+axoeS8mumZjeS9juivhuivu+aAp+iDve+8jOW7uuiuruiuvuiuoeS4iuiAg+iZkeeql+WPo+mYsuWIrumYsuaxoeOAggoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMTYKDCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUUwzMzAxTOmbhuaIkOaJi+WGjAoKICAgICAgICAgICAgICAgICAgICAgICAgIDYgICAg6L6F5Yqp5bel5YW3CjYuMSAgICBERUNPREVfRVZCCiAgICAgIOi+heWKqeaJq+eggeaooee7hOi/m+ihjOW8gOWPkeW6lOeUqO+8jOWPr+S7pemAmui/h+i0reS5sERFQ09ERV9FVkLvvIzluK7liqnnlKjmiLfmm7Tlv6vnmoTlr7nmqKHlnZfov5vooYzmtYvor5Xor4TkvLDjgIIKREVDT0RFX0VWQuS4iuWMheWQq+icgum4o+WZqOWPiumpseWKqOeUtei3r+OAgUxFROaPkOekuuWPiuWFtumpseWKqOeUtei3r+OAgVRUTC0yMzLovaxSUy0yMzLlj4rmjqXlj6PjgIHop6blj5HmjInplK7nrYnjgIIK55So5oi35Y+v5L2/55So5ZCM6Z2iMTItUElO5p+U5oCn57q/57yG5bCG5qih5Z2X6L+e5o6l5LqOREVDT0RFX0VWQuS4iu+8jOWGjemAmui/h0RFQ09ERV9FVkLkuIrnmoRVU0LmiJZSUy0yMzLnq68K5Y+j5LiO5Li75py66L+b6KGM6L+e5o6l44CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWbviA2LSAxIEVWQuato+mdouekuuaEj+WbvgogICAgICDnpLrkvosKICAgICAg5aaC5Zu+Ni0y57qi5qGG5Lit5q2k55m96Imy54K55omA5Zyo55qE5LiA56uv5Li65qih57uE55qEUElOMeOAggoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5Zu+IDYtIDIg5qih57uE56S65oSP5Zu+CiAgICAgIOWbvjYtM+e6ouahhuS4reatpOeZveiJsuWchueCueaJgOWcqOS4gOerr+S4ukRFQ09ERV9FVkLnmoRQSU4x44CCCgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWbviA2LSAzIEVWQuiDjOmdouekuuaEj+WbvgoKCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxNwoMICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFMMzMwMUzpm4bmiJDmiYvlhowKCgrlsIbmqKHnu4TkuI5ERUNPREVfRVZC55qEUElOMeWvueW6lOi/nuaOpe+8iOWbvjYtNOaJgOekuu+8ie+8jOS4iueUteWNs+WPr+i/m+ihjOa1i+ivleS9v+eUqOOAggoKCgoKICAgICAgICAgICAgICAgICAgICAgIOWbviA2LSA0IOi/nuaOpeekuuaEj+WbvgoKCgoKICAgICAgICAgICAgICAgICAgICAgICAgICAgMTgKDA==
+1
+                                     QL3301L集成手册
+
+
+
+                     声明
+  请您在使用本手册描述的产品前仔细阅读本手册的所有内容，以保障产品安全有效地使用。请您妥善
+
+保存本手册以备下次使用时查询。
+
+  本手册中的图片仅供参考，请以实际产品为准。对于本产品的升级更新及改进，本公司有不另行通知
+
+的权利。
+
+  本手册包含的所有信息受版权的保护，未经书面许可，任何单位及个人不得以任何方式或理由对本文
+
+档全部或部分内容进行任何形式的摘抄、复制或与其它产品捆绑使用、销售。
+
+
+
+
+                        1
+                                QL3301L集成手册
+
+
+                   版本记录
+版本        日期             修改内容
+
+V1.0.0   2025.07          初稿
+
+
+
+
+                     2
+                                                                                                                                           QL3301L集成手册
+
+
+                                                                                 目录
+声明 ................................................................................................................................................................................ 1
+版本记录 ........................................................................................................................................................................ 2
+目录 ................................................................................................................................................................................ 3
+图索引 ............................................................................................................................................................................ 4
+表索引 ............................................................................................................................................................................ 4
+1 产品介绍 ..................................................................................................................................................................... 5
+2 模块参数 ..................................................................................................................................................................... 6
+3 接口说明 ..................................................................................................................................................................... 7
+       3.1 连接器 ..............................................................................................................................................................7
+       3.2 线缆 .................................................................................................................................................................. 7
+       3.3 参考电路 ..........................................................................................................................................................9
+               3.3.1 触发引脚（TRIG）驱动电路 ............................................................................................................. 9
+               3.3.2 无源蜂鸣器引脚驱动电路: ............................................................................................................... 10
+               3.3.3 DLED 引脚驱动电路 .........................................................................................................................11
+       3.4 通讯接口 ........................................................................................................................................................12
+4 尺寸图档 ................................................................................................................................................................... 13
+5 安装使用要求 ...........................................................................................................................................................14
+       5.1 防尘防污 ........................................................................................................................................................14
+       5.2 静电防护 ........................................................................................................................................................14
+       5.3 使用环境 ........................................................................................................................................................14
+       5.4 散热 ................................................................................................................................................................ 14
+       5.5 安装方向 ........................................................................................................................................................14
+       5.6 光学相关 ........................................................................................................................................................15
+               5.6.1 光路图档 .............................................................................................................................................15
+               5.6.2 窗口放置 .............................................................................................................................................16
+               5.6.3 窗口材质颜色与防刮涂层 ................................................................................................................ 16
+6 辅助工具 ................................................................................................................................................................... 17
+   6.1 DECODE_EVB ..............................................................................................................................................17
+
+
+
+
+                                                                                           3
+                                                                                                                                 QL3301L集成手册
+
+
+                                                                       图索引
+图 3- 1 连接器线序 .......................................................................................................................................................7
+图 3- 2 线缆示意图 .......................................................................................................................................................8
+图 3- 3 触发引脚驱动电路 ...........................................................................................................................................9
+图 3- 4 无源蜂鸣器引脚驱动电路 .............................................................................................................................10
+图 3- 5 DLED 引脚驱动电路 ..................................................................................................................................... 11
+图 4- 1 尺寸图档 .........................................................................................................................................................13
+图 5- 1 安装方向示意图 .............................................................................................................................................14
+图 5- 2 光路图档 .........................................................................................................................................................15
+图 5- 3 窗口放置示意图 .............................................................................................................................................16
+图 6- 1 EVB正面示意图 .............................................................................................................................................17
+图 6- 2 模组示意图 .....................................................................................................................................................17
+图 6- 3 EVB背面示意图 .............................................................................................................................................17
+图 6- 4 连接示意图 .....................................................................................................................................................18
+
+
+
+
+                                                                       表索引
+表 2- 1 模块参数 ...........................................................................................................................................................6
+表 3- 1 连接器接口描述 ...............................................................................................................................................7
+表 3- 2 VID&PID信息 ................................................................................................................................................ 12
+表 5- 1 环境参数 .........................................................................................................................................................14
+表 5-2 窗口放置参数 ................................................................................................................................................. 16
+
+
+
+
+                                                                                    4
+                                            QL3301L集成手册
+
+
+                       1 产品介绍
+
+
+
+
+   体积小巧，结构紧凑，重量轻，易于装入扫描产品。
+
+
+   第4代I-SUBPIXEL算法。
+
+
+   支持损坏，扭曲，脏，模糊，彩色，反光，褶皱，不完整，折叠的1D/2D条码。
+
+
+   适用于平板电脑、计数机、数据采集器、PDA、环形扫描仪、手持式扫描仪等产品。
+
+
+   在各种照明环境下和较大的温湿度环境下，都可以提供优秀的扫码识读性能。
+
+
+
+
+                              5
+                                                                           QL3301L集成手册
+
+
+                            2 模块参数
+      产品型号     QL3301L
+
+      传感器      640X480 CMOS
+
+      光    源   白光补光LED / 红光 LED 瞄准
+      视    角   水平 32° 垂直24°
+               2D:QRCode(Mode1,Mode2), MicroQR, Data Matrix, PDF417, MicroPDF417, Aztec, Ha
+               nXin, Maxicode, Code 16K
+               1D:Code128, Code39, Code93, EAN13, EAN8, UPC_E(E0,E1), ISBN13, Interleaved 2 o
+               f 5, Industrial 2 of 5, Matrix 2 of 5, RSS14(GS1 Databar), RSS Limited(GS1 Databar Li
+      识读码制     mited), RSS Expanded(GS1 Databar Expanded), RSS14 Stack(GS1 Databar Stack), RSS
+               Expanded(GS1 Databar Expanded Stack), Codebar, MSI Plessey, Code 11, Standard 2 of
+性能             5, Plessey, ChinaPost 2 of 5
+               复合码                     GS1 Composite
+参数
+               EAN13(13mil)            70~315mm(13bytes)
+               Code128(15mil)          75~410mm(6bytes)
+      识读景深
+               Code39(5mil)            45~125mm(4bytes)
+               QR(15mil)               45~240mm(12bytes)
+      识读角度     旋转360°, 倾斜±60°, 偏转±60°
+      识读模式     手动模式, 命令触发模式, 感应模式, 连续模式
+      识读精度     一维 ≥4mil / 二维 ≥10mil
+      符号反差     ≥10%
+
+      重 量      <10g
+
+      外观尺寸     21.5mm x 12.7mm x 11.5mm（长x宽x高）
+      接    口   TTL-UART, USB-KBW/POS/VCP
+物理
+      识读提示     对外提供LED提示、蜂鸣器提示接口
+参数    电 压      +3.3V DC ±5%
+
+               USB模式：工作电流≤175mA, 待机电流≤55mA
+      电 流
+               UART模式：工作电流≤174mA, 待机电流≤55mA，休眠电流≤1mA
+      工作温度     -20℃~ 60℃
+环境
+      存储温度     -40℃~ 70℃
+参数    工作湿度     5%RH~95%RH（不凝结）
+
+      抗机械      震动                 5~200Hz, 10Grms, 3axes, 1.5Hr
+      冲击       跌落                 可承受 1.2 米跌落至水泥地面上
+
+可靠性            温度                 -20 °C (-4 °F)~60 °C (140 °F)
+
+      抗热冲击     循环次数               30 分钟高温；30 分钟低温
+               周期                 24
+                                       表 2- 1 模块参数
+
+
+
+
+                                              6
+                                                      QL3301L集成手册
+
+
+                              3 接口说明
+3.1     连接器
+                                         PIN12         PIN1
+                                    图 3- 1 连接器线序
+      标准 12PIN 连接器(PIN 间距：0.5mm)说明：
+
+           序号       引脚                           描述
+
+           PIN1   TEST1      内部测试引脚，建议外部悬空
+
+           PIN2   VCC        输入+3.3V
+
+           PIN3   GND        地
+
+           PIN4   UART_RXD   模块的 TTL-232 串口接收
+
+           PIN5   UART_TXD   模块的 TTL-232 串口发送
+
+           PIN6   USB_D-     USB DN 信号
+
+           PIN7   USB_D+     USB DP 信号
+
+           PIN8   GND        地
+
+           PIN9   BEEP       无源蜂鸣器控制信号，空闲时为低电平
+
+          PIN10   DLED       指示灯控制信号，空闲时为低电平
+
+          PIN11   TEST2      内部测试引脚，建议外部悬空
+
+          PIN12   TRIG       扫码触发输入信号，低电平或下降沿有效
+
+                                  表 3- 1 连接器接口描述
+
+
+
+
+3.2     线缆
+      QL3301L使用时需要用一根两端均为12PIN，0.5mm 间距的直连同面柔性电缆与外设连接。
+
+
+
+
+                                          7
+               QL3301L集成手册
+
+
+
+
+图 3- 2 线缆示意图
+
+
+
+
+      8
+                                           QL3301L集成手册
+
+3.3    参考电路
+
+      3.3.1   触发引脚（TRIG）驱动电路
+
+      TRIG触发引脚（PIN12）用于接收识读信号，低电平或下降沿启动模组识读；模组的TRIG引脚在收到
+识读信号时会开始识读，识读成功后会通过通讯端口输出解码信息并停止识读。若在单次读码时长的规定
+时间内未识读到1D/2D码，也会停止识读。下一次的识读需要重新产生识读信号。TRIG引脚触发电路如下
+图所示。
+
+
+
+
+                         图 3- 3 触发引脚驱动电路
+
+
+
+
+                                9
+                                         QL3301L集成手册
+
+   3.3.2   无源蜂鸣器引脚驱动电路:
+
+  BEEP引脚（PIN 9）通过输出PWM 方式控制Beeper。在模组启动、识读成功等情况下会根据配置情况，
+控制BEEP引脚输出 PWM 信号，该信号输出通过外部的配套电路可驱动蜂鸣器发出提示声音。BEEP引脚
+的负载能力有限，不可直接驱动蜂鸣器发声，以免损坏模组芯片。
+
+
+
+
+                    图 3- 4 无源蜂鸣器引脚驱动电路
+
+
+
+
+                            10
+                                                QL3301L集成手册
+
+     3.3.3   DLED 引脚驱动电路
+
+     DLED引脚（PIN10）通过输出高低电平来控制外部LED。通常用于作为外部解码LED 提示的输入控制
+信号。当解码成功发出提示时，DLED引脚将会输出一个持续时间约为300ms的高电平脉冲，并最终恢复为
+低电平。DLED信号输出引脚的负载能力有限，不可直接驱动发光二极管，需使用配套发光二极管驱动电
+路。
+
+
+
+
+                           图 3- 5 DLED 引脚驱动电路
+
+
+
+
+                                   11
+                                             QL3301L集成手册
+
+3.4    通讯接口
+      出厂默认使用 USB-HID模式进行通讯。用户可以通过扫码设置进行通讯端口输出模式之间的切换
+（TTL-232串口模式/虚拟串口/USB-HID模式）。当用户需要USB与串口同时输出时，可通过识读设置码，
+选择HID & TTL同时输出模式。当用户进行通讯模式切换时，需要等待设备初始化完成后再进行相关操作。
+       注1：识读模块提供的串行通讯接口是TTL电平信号。TTL-232的形式可接驳大多数应用架构，但对
+于必须使用RS-232的形式时，需要在外部增加转换电路。
+       注2：当模块设置为USB虚拟串口，并通过此端口与主机进行通讯时，主机需要安装相应的驱动程
+序。
+       注3：USB使用2个号码来识别设备并找到正确的设备。VID&PID信息如下表：
+
+               接口类型        VID(16进制)         PID(16进制)
+
+               虚拟串口          0x152A           0x880F
+               HID-KBW       0x34EB           0x1502
+               HID-POS       0x34EB           0x1503
+
+                          表 3- 2 VID&PID信息
+
+
+
+
+                                 12
+                                  QL3301L集成手册
+
+
+                4   尺寸图档
+
+
+
+
+注：上图中红色LED为定位灯，黄色LED为补光灯。
+                    图 4- 1 尺寸图档
+
+
+
+
+                         13
+                                             QL3301L集成手册
+
+                      5   安装使用要求
+5.1    防尘防污
+      在使用过程中，需要注意产品的密封性以防止粉尘或者异物遮挡镜头，或者粘连到电路板上，否则会使
+得扫码模组的性能下降。
+
+5.2    静电防护
+      此模组设计了静电保护电路，但是再使用和拆封过程中还是需要注意静电防护，如在接触模组电路板的
+时候佩戴静电手环等静电防护措施。
+
+5.3    使用环境
+        环境     工作温度   -20℃~ 60℃
+
+               存储温度   -40℃~ 70℃
+        参数     工作湿度   5%RH~95%RH（不凝结）
+                              表 5- 1 环境参数
+
+
+5.4    散热
+      模组在工作时会产生一定的温升，较高的工作温度对模组的寿命也会造成影响。对于模块，要求使用场
+景考虑必要的散热设计，考虑热对流，预留散热通路等。
+      QL3301L在工作中会散发出热量，在全速长时间连续工作的情况下，热量会有一定累积。尽管QL3301L
+可以适应在高温环境中工作，但在高温环境中，会增加图像噪声降低图像质量，降低识读性能。考虑实际使
+用环境，判断是否适当的进行散热设计。
+       设计时应考虑为QL3301L预留可以形成自然对流或强制对流的空间。
+       避免使用橡胶等隔热物质包裹QL3301L。
+
+5.5    安装方向
+      模组下方有4个定位孔方便客户进行固定，此壳体上预留的是直径1.35的螺钉孔，需要使用m1.7自攻螺钉
+锁紧；（安装朝向方向如下图所示）
+
+
+
+
+                            图 5- 1 安装方向示意图
+
+
+
+                                   14
+                                   QL3301L集成手册
+5.6      光学相关
+
+      5.6.1   光路图档
+
+
+
+
+                     图 5- 2 光路图档
+
+
+
+
+                          15
+                                           QL3301L集成手册
+  5.6.2   窗口放置
+
+  窗口的安装应尽可能贴近QL3301L模块的前部，并平行于模块前端平面，尽可能使照明光束和瞄准光束
+射出，并防止反射进入模块，若光束反射入模块，将降低模块的识读性能。所以建议窗口的近端面与模块垂
+直距离不能超过a值，且不要碰触到模块表面。模块的正面和窗口的近端之前的间隙是用来保护模块和窗口
+受到跌落时的外界冲击。
+
+
+
+
+                        图 5- 3 窗口放置示意图
+  注：下表为参考数据，若选用非参考项，请自行确认后使用。
+
+
+                                      窗片与模组近端面
+  窗片材质           透光度      窗片厚度                        a值
+                                      倾角
+     PC          89%       1mm             平行        0.5mm
+
+    玻璃           94%       1mm             平行        0.5mm
+   PMMA          92%       1mm             平行        0.5mm
+
+                        表 5-2 窗口放置参数
+
+
+  若窗口需倾斜设计，距离的要求与平行安装相同，倾斜角度应保证没有可反射镜头的各种光束，以保证
+识读性能。
+
+
+  5.6.3   窗口材质颜色与防刮涂层
+
+  由于模块采用影像采集方式进行识读，窗口材质和颜色选择应考虑光线透过率高，模糊度低，折射率均
+匀材质。同时窗口上的刮痕脏污会降低识读性能，建议设计上考虑窗口防刮防污。
+
+
+
+
+                                 16
+                                               QL3301L集成手册
+
+                         6    辅助工具
+6.1    DECODE_EVB
+      辅助扫码模组进行开发应用，可以通过购买DECODE_EVB，帮助用户更快的对模块进行测试评估。
+DECODE_EVB上包含蜂鸣器及驱动电路、LED提示及其驱动电路、TTL-232转RS-232及接口、触发按键等。
+用户可使用同面12-PIN柔性线缆将模块连接于DECODE_EVB上，再通过DECODE_EVB上的USB或RS-232端
+口与主机进行连接。
+
+
+
+
+                             图 6- 1 EVB正面示意图
+      示例
+      如图6-2红框中此白色点所在的一端为模组的PIN1。
+
+
+
+
+                              图 6- 2 模组示意图
+      图6-3红框中此白色圆点所在一端为DECODE_EVB的PIN1。
+
+
+
+
+                             图 6- 3 EVB背面示意图
+
+
+
+                                    17
+                                     QL3301L集成手册
+
+
+将模组与DECODE_EVB的PIN1对应连接（图6-4所示），上电即可进行测试使用。
+
+
+
+
+                      图 6- 4 连接示意图
+
+
+
+
+                           18
+

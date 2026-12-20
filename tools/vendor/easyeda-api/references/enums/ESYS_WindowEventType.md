@@ -1,1 +1,65 @@
-IyBFU1lTXF9XaW5kb3dFdmVudFR5cGUgZW51bQoKV2luZG93IGV2ZW50IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTWVNfV2luZG93RXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpCTFVSCgo8L3RkPjx0ZD4KCmAnYmx1cidgCgo8L3RkPjx0ZD4KCuWkseWOu+eEpueCuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRFJPUAoKPC90ZD48dGQ+CgpgJ2Ryb3AnYAoKPC90ZD48dGQ+Cgrmlofku7bmi5blhaXmtY/op4jlmajljLrln58KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkZPQ1VTCgo8L3RkPjx0ZD4KCmAnZm9jdXMnYAoKPC90ZD48dGQ+Cgrojrflj5bnhKbngrkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ESYS\_WindowEventType enum
+
+Window event type
+
+## Signature
+
+```typescript
+enum ESYS_WindowEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+BLUR
+
+</td><td>
+
+`'blur'`
+
+</td><td>
+
+失去焦点
+
+</td></tr>
+<tr><td>
+
+DROP
+
+</td><td>
+
+`'drop'`
+
+</td><td>
+
+文件拖入浏览器区域
+
+</td></tr>
+<tr><td>
+
+FOCUS
+
+</td><td>
+
+`'focus'`
+
+</td><td>
+
+获取焦点
+
+</td></tr>
+</tbody></table>

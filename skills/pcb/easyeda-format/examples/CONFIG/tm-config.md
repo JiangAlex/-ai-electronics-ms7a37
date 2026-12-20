@@ -1,1 +1,15 @@
-IyBUTUNvbmZpZyDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTUVUQSIsInRpY2tldCI6MjksImlkIjoiTUVUQSJ9fHx7ImRlZmF1bHRTaGVldCI6ImFlMDM4ZmZmMGI0MmVlNTEifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIENPTkZJRyDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9DT05GSUcubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9DT05GSUcvbWV0YS5tZCkKCg==
+# TMConfig 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":29,"id":"META"}||{"defaultSheet":"ae038fff0b42ee51"}
+```
+
+## 返回文档
+
+- [返回 CONFIG 汇总](../../documents/CONFIG.md)
+- [查看图元定义](../../primitives/CONFIG/meta.md)
+

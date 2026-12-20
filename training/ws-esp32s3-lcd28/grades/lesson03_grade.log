@@ -1,1 +1,33 @@
-56ysIDMg6Kqy56ysIDEg5qyh5LiK6KqyIDIwMjYtMTItMTAgMjM6MTbigJMyMzoxOO+8iGhlcm1lcyBjaGF077yMc2Vzc2lvbiAyMDI2MTIxMF8yMzE2NTBfNDI4ZjI477yJCuaWmeiZn++8mlIyMC9SMjEgQzI1NzQ044CBQzMwIEM1MjkyM+OAgUMyOC9DMjkgQzMwNzMzMe+8iOWumOaWuSBOQ++8ieOAgUtleTIvS2V5MyBDNzIwNDc377yI5a6Y5pa554Sh5paZ6Jmf77yJCkVhc3lFREEg5ZG85Y+rIDcg5qyh5YWo6YOoIG9r44CC5pWZ5p2QIDMuMyBLZXkgcm90IDkwIOWvq+mMr++8iOiAgeW4q+mMr++8ie+8jOWtuOeUn+eciyBwbGFjZWQucGlucyDnmbznj77vvIznlKggY2xlYXJfcmVnaW9uIOWPqua4heacrOWNgOW+jOaUuSByb3QgMjcwIOmHjeaUvu+8jOiZleeQhuato+eiuuOAggpjaGVjay5qcyBzaG9ydGVkIDDjgIFlcmNQYXNzIHRydWXjgIE2IOWAiyBTSE9XREFORExJTkfvvIjnrKwgMiDoqrIgU1BJIOe2sui3r++8iQpncmFkZS5weSDnrKwgMeKAkzMg6KqyIDE0IOWAi+WFg+S7tu+8mgp7CiAicmVmcyI6IFsKICAiVTQiLAogICJDOCIsCiAgIkMxMSIsCiAgIkM5IiwKICAiQzEwIiwKICAiVTIiLAogICJDNyIsCiAgIktleTIiLAogICJLZXkzIiwKICAiUjIwIiwKICAiUjIxIiwKICAiQzI4IiwKICAiQzI5IiwKICAiQzMwIgogXSwKICJwaW5zX2NoZWNrZWQiOiAzNywKICJuY19waW5zIjogWwogICJVNC00IgogXSwKICJlcnJvcnMiOiBbXSwKICJub3RlcyI6IFtdLAogInBhc3MiOiB0cnVlLAogImVyY19wYXNzIjogdHJ1ZSwKICJlcmNfaXRlbXMiOiBudWxsCn0K5LiL6Kqy5b6M5q6Y55WZIG93bmVyIFBJRCA2Mjc5Nu+8iOeEoSBzZXNzaW9u77yJ77yM6ICB5bir5bey5YGc5q2i44CCCg==
+第 3 課第 1 次上課 2026-12-10 23:16–23:18（hermes chat，session 20261210_231650_428f28）
+料號：R20/R21 C25744、C30 C52923、C28/C29 C307331（官方 NC）、Key2/Key3 C720477（官方無料號）
+EasyEDA 呼叫 7 次全部 ok。教材 3.3 Key rot 90 寫錯（老師錯），學生看 placed.pins 發現，用 clear_region 只清本區後改 rot 270 重放，處理正確。
+check.js shorted 0、ercPass true、6 個 SHOWDANDLING（第 2 課 SPI 網路）
+grade.py 第 1–3 課 14 個元件：
+{
+ "refs": [
+  "U4",
+  "C8",
+  "C11",
+  "C9",
+  "C10",
+  "U2",
+  "C7",
+  "Key2",
+  "Key3",
+  "R20",
+  "R21",
+  "C28",
+  "C29",
+  "C30"
+ ],
+ "pins_checked": 37,
+ "nc_pins": [
+  "U4-4"
+ ],
+ "errors": [],
+ "notes": [],
+ "pass": true,
+ "erc_pass": true,
+ "erc_items": null
+}
+下課後殘留 owner PID 62796（無 session），老師已停止。

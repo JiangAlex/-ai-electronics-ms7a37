@@ -1,1 +1,65 @@
-IyBFUENCXF9BdXRvUm91dGluZ09wdGltaXphdGlvbiBlbnVtCgpBdXRvIHJvdXRpbmcgb3B0aW1pemF0aW9uIHByaW9yaXR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX0F1dG9Sb3V0aW5nT3B0aW1pemF0aW9uCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDT01QTEVUSU9OCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+CgrkvJjlhYjluIPpgJrnjofvvIjlsL3lj6/og73lrozmiJDmiYDmnInnvZHnu5zvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkZBU1RFUgoKPC90ZD48dGQ+CgpgMGAKCjwvdGQ+PHRkPgoK5LyY5YWI5biD57q/6YCf5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpVTFRSQVxfRkFTVAoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK5p6B6YCf5qih5byPCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_AutoRoutingOptimization enum
+
+Auto routing optimization priority
+
+## Signature
+
+```typescript
+enum EPCB_AutoRoutingOptimization
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+COMPLETION
+
+</td><td>
+
+`1`
+
+</td><td>
+
+优先布通率（尽可能完成所有网络）
+
+</td></tr>
+<tr><td>
+
+FASTER
+
+</td><td>
+
+`0`
+
+</td><td>
+
+优先布线速度
+
+</td></tr>
+<tr><td>
+
+ULTRA\_FAST
+
+</td><td>
+
+`2`
+
+</td><td>
+
+极速模式
+
+</td></tr>
+</tbody></table>

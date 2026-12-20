@@ -1,1 +1,88 @@
-IyBJUENCXF9EaXNjcmV0aXplZFBvaW50IGludGVyZmFjZQoKRGlzY3JldGl6ZWQgcG9pbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9EaXNjcmV0aXplZFBvaW50CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClt4XSguL0lQQ0JfRGlzY3JldGl6ZWRQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKWCBjb29yZGluYXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JUENCX0Rpc2NyZXRpemVkUG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClkgY29vcmRpbmF0ZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB4CgojIElQQ0JcX0Rpc2NyZXRpemVkUG9pbnQueCBwcm9wZXJ0eQoKWCBjb29yZGluYXRlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElQQ0JcX0Rpc2NyZXRpemVkUG9pbnQueSBwcm9wZXJ0eQoKWSBjb29yZGluYXRlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# IPCB\_DiscretizedPoint interface
+
+Discretized point
+
+## Signature
+
+```typescript
+interface IPCB_DiscretizedPoint
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[x](./IPCB_DiscretizedPoint.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+X coordinate
+
+</td></tr>
+<tr><td>
+
+[y](./IPCB_DiscretizedPoint.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Y coordinate
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### x
+
+# IPCB\_DiscretizedPoint.x property
+
+X coordinate
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPCB\_DiscretizedPoint.y property
+
+Y coordinate
+
+## Signature
+
+```typescript
+y: number;
+```

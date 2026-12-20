@@ -1,1 +1,142 @@
-IyBTZWxlY3RMaXN0SXRlbSBpbnRlcmZhY2UKCuS4i+aLiemAiemhue+8muaUr+aMgeWkmue6p+W1jOWll+WIhue7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBTZWxlY3RMaXN0SXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hpbGRyZW4/XSguL1NlbGVjdExpc3RJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltTZWxlY3RMaXN0SXRlbV0oLi9TZWxlY3RMaXN0SXRlbS5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENoaWxkIG9wdGlvbnMsIHVzZWQgZm9yIG11bHRpLWxldmVsIG5lc3RpbmcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZWxlY3RlZD9dKC4vU2VsZWN0TGlzdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBTZWxlY3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZV0oLi9TZWxlY3RMaXN0SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKT3B0aW9uIHRpdGxlIChyZXF1aXJlZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2YWx1ZT9dKC4vU2VsZWN0TGlzdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBBc3NvY2lhdGVkIHZhbHVlIG9mIHRoZSBvcHRpb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW4KCiMgU2VsZWN0TGlzdEl0ZW0uY2hpbGRyZW4gcHJvcGVydHkKCkNoaWxkIG9wdGlvbnMsIHVzZWQgZm9yIG11bHRpLWxldmVsIG5lc3RpbmcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGlsZHJlbj86IFNlbGVjdExpc3RJdGVtW107CmBgYAoKIyMjIHNlbGVjdGVkCgojIFNlbGVjdExpc3RJdGVtLnNlbGVjdGVkIHByb3BlcnR5CgpXaGV0aGVyIFNlbGVjdAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNlbGVjdGVkPzogYm9vbGVhbjsKYGBgCgojIyMgdGl0bGUKCiMgU2VsZWN0TGlzdEl0ZW0udGl0bGUgcHJvcGVydHkKCk9wdGlvbiB0aXRsZSAocmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU6IHN0cmluZzsKYGBgCgojIyMgdmFsdWUKCiMgU2VsZWN0TGlzdEl0ZW0udmFsdWUgcHJvcGVydHkKCkFzc29jaWF0ZWQgdmFsdWUgb2YgdGhlIG9wdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogc3RyaW5nOwpgYGAK
+# SelectListItem interface
+
+下拉选项：支持多级嵌套分组
+
+## Signature
+
+```typescript
+interface SelectListItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./SelectListItem.md)
+
+</td><td>
+
+</td><td>
+
+[SelectListItem](./SelectListItem.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ Child options, used for multi-level nesting
+
+</td></tr>
+<tr><td>
+
+[selected?](./SelectListItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Select
+
+</td></tr>
+<tr><td>
+
+[title](./SelectListItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Option title (required)
+
+</td></tr>
+<tr><td>
+
+[value?](./SelectListItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Associated value of the option
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# SelectListItem.children property
+
+Child options, used for multi-level nesting
+
+## Signature
+
+```typescript
+children?: SelectListItem[];
+```
+
+### selected
+
+# SelectListItem.selected property
+
+Whether Select
+
+## Signature
+
+```typescript
+selected?: boolean;
+```
+
+### title
+
+# SelectListItem.title property
+
+Option title (required)
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### value
+
+# SelectListItem.value property
+
+Associated value of the option
+
+## Signature
+
+```typescript
+value?: string;
+```

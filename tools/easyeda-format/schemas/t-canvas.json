@@ -1,1 +1,110 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJvcmlnaW5YIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi55S75biD5Y6f54K5IFjvvJrlroPmmK8qKue7neWvueWdkOagh+mHjOeahOS4gOS4quWfuuWHhumUmueCuSoq77yM5ZCM5pe25YWF5b2T5LiJ5Lu25LqL4oCU4oCUXG4qKue9keagvOS4juagh+WwuueahOebuOS9jeWfuuWHhioq44CBKirmiZPlvIDmlofmoaPml7bnm7jmnLrlr7nlh4bnmoTngrkqKuOAgVxu5Lul5Y+KKirlsZ7mgKfpnaLmnb/mmL7npLrlnZDmoIfnmoTpm7bngrkqKu+8iOaYvuekuuWAvCA9IOWbvuWFg+WdkOaghyDiiJIg5Y6f54K577yJ44CCXG5cbuWNleS9jSAqKm1pbCoq77yIPSDlhoXpg6jlgLwgw5cxMO+8jOS4juacrOWbvuWFg+WdkOagh+WQjOWPo+W+hO+8myoq5LiOIGB1bml0YCDlrZfmrrXml6DlhbMqKuKAlOKAlFxuYHVuaXRgIOWPquW9seWTjeaYvuekuu+8ieOAguacrOWfn+WGhemDqCBZIOi9tOWQkeS4iu+8jOaVhSAqKm9yaWdpblkg5aKe5aSnID0g5ZCR5LiKKirjgIJcblxu4pqg77iPICoq5a6D57ud5LiN5piv44CM5Zu+5YWD5Z2Q5qCH55qE5bmz56e76YeP44CNKirvvJrlm77lhYPlrZjnmoTmmK8qKue7neWvueWdkOaghyoq77yMXG7mlLnljp/ngrkqKuS4jeS8mioq5pCs5Yqo5Zu+5YWD77yI5ZSv5LiA5Lya6Lef552A5Yqo55qE5pivIEZPT1RQUklOVCDmlofmoaPph4znmoQqKumakOiXj+WxnuaApyoq77yMXG7kv53mjIHlroPku6znmoTnm7jlr7nlgY/np7vvvInjgIIqKuivu+ebmOaXtuS4jeimgeaLvyBvcmlnaW5YL29yaWdpblkg5Y675bmz56e75Zu+5YWD44CCKipcblxu55yf5py65Yeg5LmO5oGS5Li6IGAwYO+8iOacrOacuuivreaWmSAxODY0IOadoSBDQU5WQVMg6YeMIDE4NTgg5p2h5pivIDDvvInjgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgIm9yaWdpblkiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnlLvluIPljp/ngrkgWe+8muWQq+S5ieOAgeWNleS9jeS4juazqOaEj+S6i+mhueWQjCBgb3JpZ2luWGDvvIgqKuacrOWfnyBZIOWQkeS4iu+8jOWinuWkpyA9IOWQkeS4iioq77yJ44CCXG7nnJ/mnLrlh6DkuY7mgZLkuLogYDBg44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJ1bml0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5pi+56S65Y2V5L2N44CC5Y+W5YC85pivKirlsI/lhpnlrZfpnaLph48gYG1tYCAvIGBtaWxgKirvvIzlhbblroPlgLzvvIjlkKvlpKflhpkgYE1NYCAvIGBNSUxg77yJ5Lya5a+86Ie0XG7mlbTmnaEgQ0FOVkFTIOiiq+S4ouW8g+KAlOKAlOino+eggeerr+aMieWwj+WGmeavlOi+g++8jOecn+acuuagt+acrOWPquaciSBgXCJtaWxcImAgLyBgXCJtbVwiYOOAgeaXoOS4gOWkp+WGmeOAglxuKirkuI3opoHnhafmnprkuL7miJDlkZjlkI3lhpnmiJDlpKflhpnjgIIqKlxuXG7ms6jvvJoqKuWug+WPquW9seWTjeaYvuekuu+8jOS4jeaUueWPmOS7u+S9leaVsOWAvOWtl+auteeahOWNleS9jeWPo+W+hCoqIOKAlOKAlCBgb3JpZ2luWGAgLyBgb3JpZ2luWWDjgIFcbmBncmlkWFNpemVgIC8gYHNuYXBYU2l6ZWAg6L+Z5Lqb5Zyo5pys5qC85byP6YeM5oGS5Li6IG1pbO+8jOS4jemajyBgdW5pdGAg5Y+Y44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIm1tIiwKICAgICAgICAibWlsIgogICAgICBdCiAgICB9LAogICAgImdyaWRYU2l6ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIue9keagvOWwuuWvuCBY77yIKiptaWwqKu+8m+WGmeebmCDDlzEw44CB6K+755uYIMO3MTDvvIzkuI7mnKzlm77lhYPlnZDmoIflkIzlj6PlvoTvvInjgIJcblxu4pqg77iPICoq5a2Y6YeP6YeM5pyJ5LiN5oyJ5q2k5Y+j5b6E5YaZ55qE6K6w5b2VKirvvJrmnKzmnLror63mlpnkuK3nuqYgMjUwIOadoSBgdW5pdDpcIm1tXCJgIOeahCBDQU5WQVMg6YeM77yMXG5gc25hcFhTaXplYCDlvaLlpoIgYDAuMDM5MzdgIC8gYDEuNTc0ODAzYCDigJTigJQg5pWw5YC85LiK5oGw5aW95piv44CMKirmioogbW0g5YC85b2TIGluY2gg5YaZKirjgI3nmoTnu5Pmnpxcbu+8iOWGmeWFpeaWueS4jeaYr+acrOS7k+eahOe8lueggeWZqO+8ieOAgioq6YGH5Yiw6L+Z57G75pWw5YC86K+357uT5ZCIIGB1bml0YCDliKTmlq0qKu+8jOWIq+S4gOW+i+aMiSBtaWwg56Gs6K+744CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJncmlkWVNpemUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnvZHmoLzlsLrlr7ggWe+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJzbmFwWFNpemUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmoIXmoLzlsLrlr7ggWO+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJzbmFwWVNpemUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmoIXmoLzlsLrlr7ggWe+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJhbHRTbmFwWFNpemUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICJBbHQg5qCF5qC85bC65a+4IFjjgIJcblxu4pqg77iPICoq5Y+j5b6E5LiOIGBncmlkWFNpemVgIC8gYHNuYXBYU2l6ZWAg5LiN5ZCMKirvvJrlroPlhpnor7vpg70qKuS4jeWBmiDDlzEwL8O3MTAqKu+8jFxu5Y2V5L2N5pivIGB1bml0YCDlrZfmrrXmiYDmjIflrprnmoQqKuaYvuekuuWNleS9jSoq44CCKirkuI3opoHmjInkuIrpnaLlh6DkuKrlrZfmrrXnmoTmjaLnrpfmlrnlvI/mnaXnrpflroPjgIIqKlxuXG7imqDvuI8gKirnvLrnnIHml7blm57pgIDmiJDor6XlsYIgYGdyaWRYU2l6ZWAgw7cxMCDlkI7nmoTlhoXpg6jlgLwqKu+8iOWPluS4jeWIsOWAvOaXtuWbnumAgOaIkCBgZ3JpZFhTaXplIC8gMTBg77yJ77yMXG7kuI4qKuaYvuW8j+i1i+WAvOaXtueUqOeahOWOn+Wni+ebmOWAvCoq5Y+j5b6EKirkuI3kuIDoh7QqKuOAgioq55Sf5oiQ5pWw5o2u5pe26K+35pi+5byP5YaZ5LiKKirvvIzkuI3opoHkvp3otZbnvLrnnIHjgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgImFsdFNuYXBZU2l6ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIkFsdCDmoIXmoLzlsLrlr7ggWeOAguWPo+W+hOWQjCBgYWx0U25hcFhTaXplYO+8iOS4jeWBmiDDlzEwL8O3MTDvvIzljZXkvY3pmo8gYHVuaXRg77ybXG4qKue8uuecgeaXtuWQjOagt+WbnumAgOS4uiBgZ3JpZFlTaXplYCDDtzEwIOWQjueahOWGhemDqOWAvCoq77yJ44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJncmlkVHlwZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIue9keagvOexu+Wei+OAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJlbnVtIjogWwogICAgICAgICJOT05FIiwKICAgICAgICAiR1JJRCIsCiAgICAgICAgIk9VVExFVFMiCiAgICAgIF0sCiAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICJOT05FIjogIuaXoCIsCiAgICAgICAgIkdSSUQiOiAi572R5qC8IiwKICAgICAgICAiT1VUTEVUUyI6ICLnvZHngrkiCiAgICAgIH0KICAgIH0sCiAgICAibXVsdGlHcmlkVHlwZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWKoOeyl+e9keagvOexu+Wei+OAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJlbnVtIjogWwogICAgICAgICJOT05FIiwKICAgICAgICAiR1JJRCIsCiAgICAgICAgIk9VVExFVFMiCiAgICAgIF0sCiAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICJOT05FIjogIuaXoCIsCiAgICAgICAgIkdSSUQiOiAi572R5qC8IiwKICAgICAgICAiT1VUTEVUUyI6ICLnvZHngrkiCiAgICAgIH0KICAgIH0sCiAgICAibXVsdGlHcmlkUmF0aW8iOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLliqDnspfnvZHmoLzlgI3mlbDjgIJcblxu5ZCI5rOV5Y+W5YC8IOKJpSAx77ybKirlsI/kuo4gMSDml7bkvJrooqvlvLrliLbmiJAgNSoq77yIYGdldEdyaWRSYXRpb2Ag5YWc5bqV77yJ44CCXG7otJ/lgLzmiJYgTmFOIOS8muWvvOiHtOaVtOadoSBDQU5WQVMg6KKr5Lii5byD44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJoaWdobGlnaHRWYWx1ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIumrmOS6ruS6ruW6puWAvO+8mioqMCB+IDAuOTkg55qE5q+U5L6LKirvvIjkuI3mmK/nmb7liIbmr5TjgIHkuI3mmK8gMH4xMDDvvInjgIJcbuWkp+S6jiAwLjk5IOS8muiiq+WkueWIsCAwLjk577yb6buY6K6kIDAuNeOAgiIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAibGF5ZXJCcmlnaHRuZXNzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Zu+5bGC5Lqu5bqm77yMMy4zIOeJiOacrOaWsOWinuOAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJlbnVtIjogWwogICAgICAgICJOT1JNQUwiLAogICAgICAgICJJTkFDVElWRV9HUkFZIiwKICAgICAgICAiSU5BQ1RJVkVfSElEREVOIgogICAgICBdLAogICAgICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICAgICAiTk9STUFMIjogIuato+W4uOS6ruW6piIsCiAgICAgICAgIklOQUNUSVZFX0dSQVkiOiAi6Z2e5r+A5rS75bGC572u54GwIiwKICAgICAgICAiSU5BQ1RJVkVfSElEREVOIjogIumdnua/gOa0u+WxgumakOiXjyIKICAgICAgfQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgIm9yaWdpblgiLAogICAgIm9yaWdpblkiLAogICAgInVuaXQiLAogICAgImdyaWRYU2l6ZSIsCiAgICAiZ3JpZFlTaXplIiwKICAgICJzbmFwWFNpemUiLAogICAgInNuYXBZU2l6ZSIsCiAgICAiZ3JpZFR5cGUiLAogICAgIm11bHRpR3JpZFR5cGUiLAogICAgImhpZ2hsaWdodFZhbHVlIiwKICAgICJsYXllckJyaWdodG5lc3MiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi55S75biD6YWN572uXG5cbuS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKirvvIhgdHlwZTpcIkNBTlZBU1wiYO+8ie+8muaPj+i/sOi/meWdl+eUu+W4gyoq5oCO5LmI55yLKiog4oCU4oCUIOWOn+eCueOAgeaYvuekuuWNleS9jeOAgVxu572R5qC85LiO5qCF5qC85bC65a+444CB572R5qC857G75Z6L44CB6auY5Lqu5Lqu5bqm44CB5Zu+5bGC5Lqu5bqm44CC5a6DKirkuI3mj4/ov7Dku7vkvZXlm77lhYMqKu+8jFxu5LmfKirkuI3mlLnlj5jlm77lhYPmlbDmja7nmoTljZXkvY3lj6PlvoQqKu+8iOWQhOWtl+auteeahOWNleS9jeingeWtl+auteivtOaYju+8ieOAglxuXG7imqDvuI8g5pyA5bi46KeB55qE6K+v55So5piv5ou/IGBvcmlnaW5YYCAvIGBvcmlnaW5ZYCDljrsqKuW5s+enu+WbvuWFgyoq77ya5Zu+5YWD5a2Y55qE5pivKirnu53lr7nlnZDmoIcqKu+8jFxu5Y6f54K55Y+q5piv44CM572R5qC855u45L2NIC8g55u45py65a+55YeG54K5IC8g5Z2Q5qCH5pi+56S66Zu254K544CN5LiJ5Lu25LqL55qE5YWx5ZCM5Z+65YeG77yM5pS55a6DKirkuI3kvJrmkKzliqjlm77lhYMqKuOAglxuXG7imqDvuI8gYHVuaXRgICoq5Y+q5b2x5ZON5pi+56S6KirvvIzkuJTlj5blgLzmmK8qKuWwj+WGmeWtl+mdoumHjyoqIGBtbWAgLyBgbWlsYCDigJTigJQg5YaZ5oiQ5aSn5YaZ5Lya6K6p5pW05p2hIENBTlZBU1xu6KKr5Lii5byD77yb5ZCM55CG5ZCE5bC65a+45a2X5q615oGS5Li6IG1pbO+8jOS4jemajyBgdW5pdGAg5Y+Y44CCXG5cbmlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYFwiQ0FOVkFTXCJg77yI6L+Z57G7Kirlm7rlrprljZXkvosgaWQqKiDop4EgYFRTaW5nbGV0b25FbGVtZW50SWRg77yJ44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "originX": {
+      "description": "画布原点 X：它是**绝对坐标里的一个基准锚点**，同时充当三件事——\n**网格与标尺的相位基准**、**打开文档时相机对准的点**、\n以及**属性面板显示坐标的零点**（显示值 = 图元坐标 − 原点）。\n\n单位 **mil**（= 内部值 ×10，与本图元坐标同口径；**与 `unit` 字段无关**——\n`unit` 只影响显示）。本域内部 Y 轴向上，故 **originY 增大 = 向上**。\n\n⚠️ **它绝不是「图元坐标的平移量」**：图元存的是**绝对坐标**，\n改原点**不会**搬动图元（唯一会跟着动的是 FOOTPRINT 文档里的**隐藏属性**，\n保持它们的相对偏移）。**读盘时不要拿 originX/originY 去平移图元。**\n\n真机几乎恒为 `0`（本机语料 1864 条 CANVAS 里 1858 条是 0）。",
+      "type": "number"
+    },
+    "originY": {
+      "description": "画布原点 Y：含义、单位与注意事项同 `originX`（**本域 Y 向上，增大 = 向上**）。\n真机几乎恒为 `0`。",
+      "type": "number"
+    },
+    "unit": {
+      "description": "显示单位。取值是**小写字面量 `mm` / `mil`**，其它值（含大写 `MM` / `MIL`）会导致\n整条 CANVAS 被丢弃——解码端按小写比较，真机样本只有 `\"mil\"` / `\"mm\"`、无一大写。\n**不要照枚举成员名写成大写。**\n\n注：**它只影响显示，不改变任何数值字段的单位口径** —— `originX` / `originY`、\n`gridXSize` / `snapXSize` 这些在本格式里恒为 mil，不随 `unit` 变。",
+      "type": "string",
+      "enum": [
+        "mm",
+        "mil"
+      ]
+    },
+    "gridXSize": {
+      "description": "网格尺寸 X（**mil**；写盘 ×10、读盘 ÷10，与本图元坐标同口径）。\n\n⚠️ **存量里有不按此口径写的记录**：本机语料中约 250 条 `unit:\"mm\"` 的 CANVAS 里，\n`snapXSize` 形如 `0.03937` / `1.574803` —— 数值上恰好是「**把 mm 值当 inch 写**」的结果\n（写入方不是本仓的编码器）。**遇到这类数值请结合 `unit` 判断**，别一律按 mil 硬读。",
+      "type": "number"
+    },
+    "gridYSize": {
+      "description": "网格尺寸 Y（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize`",
+      "type": "number"
+    },
+    "snapXSize": {
+      "description": "栅格尺寸 X（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize`",
+      "type": "number"
+    },
+    "snapYSize": {
+      "description": "栅格尺寸 Y（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize`",
+      "type": "number"
+    },
+    "altSnapXSize": {
+      "description": "Alt 栅格尺寸 X。\n\n⚠️ **口径与 `gridXSize` / `snapXSize` 不同**：它写读都**不做 ×10/÷10**，\n单位是 `unit` 字段所指定的**显示单位**。**不要按上面几个字段的换算方式来算它。**\n\n⚠️ **缺省时回退成该层 `gridXSize` ÷10 后的内部值**（取不到值时回退成 `gridXSize / 10`），\n与**显式赋值时用的原始盘值**口径**不一致**。**生成数据时请显式写上**，不要依赖缺省。",
+      "type": "number"
+    },
+    "altSnapYSize": {
+      "description": "Alt 栅格尺寸 Y。口径同 `altSnapXSize`（不做 ×10/÷10，单位随 `unit`；\n**缺省时同样回退为 `gridYSize` ÷10 后的内部值**）。",
+      "type": "number"
+    },
+    "gridType": {
+      "description": "网格类型。",
+      "type": "string",
+      "enum": [
+        "NONE",
+        "GRID",
+        "OUTLETS"
+      ],
+      "enumDescriptions": {
+        "NONE": "无",
+        "GRID": "网格",
+        "OUTLETS": "网点"
+      }
+    },
+    "multiGridType": {
+      "description": "加粗网格类型。",
+      "type": "string",
+      "enum": [
+        "NONE",
+        "GRID",
+        "OUTLETS"
+      ],
+      "enumDescriptions": {
+        "NONE": "无",
+        "GRID": "网格",
+        "OUTLETS": "网点"
+      }
+    },
+    "multiGridRatio": {
+      "description": "加粗网格倍数。\n\n合法取值 ≥ 1；**小于 1 时会被强制成 5**（`getGridRatio` 兜底）。\n负值或 NaN 会导致整条 CANVAS 被丢弃。",
+      "type": "number"
+    },
+    "highlightValue": {
+      "description": "高亮亮度值：**0 ~ 0.99 的比例**（不是百分比、不是 0~100）。\n大于 0.99 会被夹到 0.99；默认 0.5。",
+      "type": "number"
+    },
+    "layerBrightness": {
+      "description": "图层亮度，3.3 版本新增。",
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "INACTIVE_GRAY",
+        "INACTIVE_HIDDEN"
+      ],
+      "enumDescriptions": {
+        "NORMAL": "正常亮度",
+        "INACTIVE_GRAY": "非激活层置灰",
+        "INACTIVE_HIDDEN": "非激活层隐藏"
+      }
+    }
+  },
+  "required": [
+    "originX",
+    "originY",
+    "unit",
+    "gridXSize",
+    "gridYSize",
+    "snapXSize",
+    "snapYSize",
+    "gridType",
+    "multiGridType",
+    "highlightValue",
+    "layerBrightness"
+  ],
+  "description": "画布配置\n\n一份文档里**只有一条**（`type:\"CANVAS\"`）：描述这块画布**怎么看** —— 原点、显示单位、\n网格与栅格尺寸、网格类型、高亮亮度、图层亮度。它**不描述任何图元**，\n也**不改变图元数据的单位口径**（各字段的单位见字段说明）。\n\n⚠️ 最常见的误用是拿 `originX` / `originY` 去**平移图元**：图元存的是**绝对坐标**，\n原点只是「网格相位 / 相机对准点 / 坐标显示零点」三件事的共同基准，改它**不会搬动图元**。\n\n⚠️ `unit` **只影响显示**，且取值是**小写字面量** `mm` / `mil` —— 写成大写会让整条 CANVAS\n被丢弃；同理各尺寸字段恒为 mil，不随 `unit` 变。\n\nid 是**固定单例名** `\"CANVAS\"`（这类**固定单例 id** 见 `TSingletonElementId`）。"
+}

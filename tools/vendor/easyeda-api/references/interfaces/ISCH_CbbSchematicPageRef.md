@@ -1,1 +1,119 @@
-IyBJU0NIXF9DYmJTY2hlbWF0aWNQYWdlUmVmIGludGVyZmFjZQoK5aSN55So5qih5Z2X5Y6f55CG5Zu+5Zu+6aG15qCH6K+GCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfQ2JiU2NoZW1hdGljUGFnZVJlZgpgYGAKCiMjIFJlbWFya3MKCmBsaWJyYXJ5VXVpZGAg5pivIENCQiDlt6XnqIvmiYDlnKjlupPnmoQgVVVJRO+8jGBjYmJVdWlkYCDmmK8gQ0JCIOW3peeoi+eahCBVVUlE77yMYHV1aWRgIOaYryBDQkIg5bel56iL5YaF5Y6f55CG5Zu+5Zu+6aG155qEIFVVSUQKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiVXVpZF0oLi9JU0NIX0NiYlNjaGVtYXRpY1BhZ2VSZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkNCQiDlt6XnqIvnmoQgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lTQ0hfQ2JiU2NoZW1hdGljUGFnZVJlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKQ0JCIOW3peeoi+aJgOWcqOW6k+eahCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JU0NIX0NiYlNjaGVtYXRpY1BhZ2VSZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkNCQiDlt6XnqIvlhoXljp/nkIblm77lm77pobXnmoQgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjYmJ1dWlkCgojIElTQ0hcX0NiYlNjaGVtYXRpY1BhZ2VSZWYuY2JiVXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2JiVXVpZDogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJU0NIXF9DYmJTY2hlbWF0aWNQYWdlUmVmLmxpYnJhcnlVdWlkIHByb3BlcnR5CgpDQkIg5bel56iL5omA5Zyo5bqT55qEIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElTQ0hcX0NiYlNjaGVtYXRpY1BhZ2VSZWYudXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+WGheWOn+eQhuWbvuWbvumhteeahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ISCH\_CbbSchematicPageRef interface
+
+复用模块原理图图页标识
+
+## Signature
+
+```typescript
+interface ISCH_CbbSchematicPageRef
+```
+
+## Remarks
+
+`libraryUuid` 是 CBB 工程所在库的 UUID，`cbbUuid` 是 CBB 工程的 UUID，`uuid` 是 CBB 工程内原理图图页的 UUID
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./ISCH_CbbSchematicPageRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程的 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ISCH_CbbSchematicPageRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程所在库的 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./ISCH_CbbSchematicPageRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程内原理图图页的 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_CbbSchematicPageRef.cbbUuid property
+
+CBB 工程的 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### libraryuuid
+
+# ISCH\_CbbSchematicPageRef.libraryUuid property
+
+CBB 工程所在库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# ISCH\_CbbSchematicPageRef.uuid property
+
+CBB 工程内原理图图页的 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

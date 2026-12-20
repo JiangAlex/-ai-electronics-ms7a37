@@ -1,1 +1,119 @@
-IyBJRE1UXF9Tb3VyY2VQY2JVcGRhdGVPcHRpb25zIGludGVyZmFjZQoK5L+u5pS5IFBDQiDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VQY2JVcGRhdGVPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5pS55ZCN55SoIGBuZXdQY2JOYW1lYDwhLS0gLS0+77yM5LiO6Lqr5Lu95a2X5q61IGBwY2JOYW1lYCDljLrliIbvvIzpgb/lhY3jgIzmlLnnmoTmmK/osIHjgI3kuI7jgIzmlLnmiJDku4DkuYjjgI3mt7flnKjkuIDotbcKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmV3UGNiTmFtZT9dKC4vSURNVF9Tb3VyY2VQY2JVcGRhdGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L+u5pS55ZCO55qEIFBDQiDlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JOYW1lXSguL0lETVRfU291cmNlUGNiVXBkYXRlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCHIFBDQiDlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0SWRdKC4vSURNVF9Tb3VyY2VQY2JVcGRhdGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuZXdwY2JuYW1lCgojIElETVRcX1NvdXJjZVBjYlVwZGF0ZU9wdGlvbnMubmV3UGNiTmFtZSBwcm9wZXJ0eQoK5L+u5pS55ZCO55qEIFBDQiDlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXdQY2JOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwY2JuYW1lCgojIElETVRcX1NvdXJjZVBjYlVwZGF0ZU9wdGlvbnMucGNiTmFtZSBwcm9wZXJ0eQoK55uu5qCHIFBDQiDlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VQY2JVcGRhdGVPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourcePcbUpdateOptions interface
+
+修改 PCB 选项
+
+## Signature
+
+```typescript
+interface IDMT_SourcePcbUpdateOptions
+```
+
+## Remarks
+
+改名用 `newPcbName`<!-- -->，与身份字段 `pcbName` 区分，避免「改的是谁」与「改成什么」混在一起
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[newPcbName?](./IDMT_SourcePcbUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 修改后的 PCB 名称
+
+</td></tr>
+<tr><td>
+
+[pcbName](./IDMT_SourcePcbUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标 PCB 名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourcePcbUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### newpcbname
+
+# IDMT\_SourcePcbUpdateOptions.newPcbName property
+
+修改后的 PCB 名称
+
+## Signature
+
+```typescript
+newPcbName?: string;
+```
+
+### pcbname
+
+# IDMT\_SourcePcbUpdateOptions.pcbName property
+
+目标 PCB 名称
+
+## Signature
+
+```typescript
+pcbName: string;
+```
+
+### projectid
+
+# IDMT\_SourcePcbUpdateOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

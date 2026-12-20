@@ -1,1 +1,29 @@
-IyBUUG91clR5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgropobpk5znsbvlnosKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFNPTElEYCB8IHN0cmluZyB8IOWunuW/g+Whq+WFhSB8CnwgYEdSSURfTElORWAgfCBzdHJpbmcgfCDnvZHmoLznur/loavlhYUgfAp8IGBIT1JJWk9OVEFMX0xJTkVgIHwgc3RyaW5nIHwg5rC05bmz57q/5aGr5YWFIHwKfCBgVkVSVElDQUxfTElORWAgfCBzdHJpbmcgfCDlnoLnm7Tnur/loavlhYUgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcG91ci10eXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvdC1wb3VyLXR5cGUubWQpCgo=
+# TPourType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+覆铜类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SOLID` | string | 实心填充 |
+| `GRID_LINE` | string | 网格线填充 |
+| `HORIZONTAL_LINE` | string | 水平线填充 |
+| `VERTICAL_LINE` | string | 垂直线填充 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pour-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-pour-type.md)
+

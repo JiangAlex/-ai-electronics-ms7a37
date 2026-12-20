@@ -1,1 +1,157 @@
-IyDpn4zpq5QgUGxhdGZvcm1JTyDntYToo53pqZforYnloLHlkYrvvIjnkrDlooPpqZforYnvvIzpnZ7oqK3oqIjlt6XkvZzvvIkKCi0g5bCI5qGI77yaZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIKLSDmqqLmn6Xml6XmnJ/vvJoyMDI2LTEyLTIwCi0g5Z+36KGM6KeS6Imy77yaZmlybXdhcmUtYWdlbnTvvIjkvYfliJfmo5LmrKEgZnctYnVpbGQtY2hlY2vvvIwxLzHvvIkKLSDniYjmnKzvvJp2MC4xCi0g5L+u6KiC77yadjAuMS1yZXYx77yIMjAyNi0xMi0yMO+8jFFBIOesrCAxIOasoemAgOWbnuS/ruaUue+8ieKAlCDnrKwgNS4xIOevgCBsY2QyOCDovLjlh7rmlLnngrroiIcgYGxvZ3MvdmVyaWZ5L3FhL19waW9fbGNkMjhfMjAyNjEyMjAubG9nYCDpgJDlrZfkuIDoh7TvvIhERUJVRyDooYzliKrpmaQgYG9saW1leC1hcm0tdXNiLW9jZC10aW55YO+8m+iAl+aZguaUueeCuiA3LjUxIOenkiAvIDAwOjAwOjA3LjUxNO+8ie+8m+acrOajkuacqumHjeaWsOWft+ihjCBwaW/vvIzmsr/nlKjml6LmnInmrbjmqpTljp/lp4vovLjlh7rvvIzmnKrmlLnli5UgcGxhdGZvcm1pby5pbmkg5oiW5Lu75L2V5Y6f5aeL56K844CCCgojIyAxLiDntZDoq5YKCuWFqeWAiyBlbnbvvIhgbGNkMmDjgIFgbGNkMjhg77yJ55qG5Y+v5oiQ5Yqf57WE6KOd77yMUGxhdGZvcm1JTyDnkrDlooPlj6/nlKjjgIIKKirmnKzmrKHlg4Xnt6jora/vvIzmnKrnh5LpjITjgIIqKgoKIyMgMi4gcGxhdGZvcm1pby5pbmkg5a+m6Zqb57WV5bCN6Lev5b6RCgpgYGAKL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvcGxhdGZvcm1pby5pbmkKYGBgCgrvvIjkvp3ogIHpl4YgMjAyNi0xMi0yMCDmjIfnpLrvvIznm7TmjqXkvb/nlKggYH4vcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXJgIOmAmeS4gOS7ve+8jOacquaQrOenu+OAgeacquikh+ijveOAgeacquS/ruaUueOAgu+8iQoKIyMgMy4gZW52IOa4heWWrgoK55SxIGBncmVwIC1uICdeXFsnIHBsYXRmb3JtaW8uaW5pYCDlr6bpmpvliJflh7rvvJoKCnwg6KGM6JmfIHwgc2VjdGlvbiB8IOiqquaYjiB8CnwtLS18LS0tfC0tLXwKfCAxNSB8IGBbcGxhdGZvcm1pb11gIHwgYGRlZmF1bHRfZW52cyA9IGxjZDJgIHwKfCAxOCB8IGBbZW52OmxjZDJdYCB8IFdhdmVzaGFyZSBFU1AzMi1TMy1Ub3VjaC1MQ0QtMu+8iFFMMzMwMUwgKyBjYW1lcmHvvInvvIzpoJDoqK0gZW52IHwKfCA2NCB8IGBbZW52OmxjZDI4XWAgfCBXYXZlc2hhcmUgRVNQMzItUzMtTENELTIuOO+8iFFMMzMwMUwgVUFSVCBzY2Fu77yJ77yMYGV4dGVuZHMgPSBlbnY6bGNkMmAgfAoK56K66KqN6KaB5rGC55qEIGBbZW52OmxjZDJdYCDoiIcgYFtlbnY6bGNkMjhdYCDlhanlgIsgZW52IOeahuWtmOWcqOOAggoK77yI5Y+m5pyJIGBleHBlcmltZW50cy9gIOW6leS4i+WQhOiHqueNqOeri+eahCBwbGF0Zm9ybWlvLmluae+8mmBjb2xvci10ZXN0YOOAgWBzdG9jay1rbGluZS1lc3AzMmDjgIFgdG91Y2gtdGVzdGDjgIFgYW5jcy10ZXN0YO+8m+acrOasoeacquinuOeisO+8jOmdnuacrOWwiOahiOS4uyBlbnbjgILvvIkKCiMjIDQuIOWvpumam+Wft+ihjOeahOaMh+S7pOWOn+aWhwoKcGlvIOWvpumam+S9jee9ru+8iOW3suWcqCBQQVRI77yJ77yaCmBgYAovaG9tZS9hbGV4X2NoaWFuZy8ubG9jYWwvYmluL3BpbwovaG9tZS9hbGV4X2NoaWFuZy8ubG9jYWwvYmluL3BsYXRmb3JtaW8KYGBgCgrmjIfku6TvvJoKYGBgCmNkIC9ob21lL2FsZXhfY2hpYW5nL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyICYmIHBpbyBydW4gLWUgbGNkMjgKY2QgL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIgJiYgcGlvIHJ1biAtZSBsY2QyCmBgYAoK77yI56ys5LiA5qyh5ZiX6Kmm5oqK6Ly45Ye65bCO5ZCRIGAvdG1wLy4uLmAg6KKrIGFwcHJvdmFscy5kZW55IOimj+WJhyBgKi90bXAvKmAg5pOL5LiL77yM5pS55bCO5Yiw5pys5bCI5qGIIGBsb2dzL3ZlcmlmeS9xYS9gIOW6leS4i+W+jOaIkOWKn++8m+atpOeCuui8uOWHuuWwjuWQkeS9jee9ruiqv+aVtO+8jOmdnuaUueWLleioreWumuOAgu+8iQoK5Y6f5aeL5a6M5pW06Ly45Ye65Y+m5a2Y77yaCi0gYGxvZ3MvdmVyaWZ5L3FhL19waW9fbGNkMjhfMjAyNjEyMjAubG9nYAotIGBsb2dzL3ZlcmlmeS9xYS9fcGlvX2xjZDJfMjAyNjEyMjAubG9nYAoKIyMgNS4g6Ly45Ye65pyA5b6MIDQwIOihjO+8iOWOn+aWh++8iQoKIyMjIDUuMSBgcGlvIHJ1biAtZSBsY2QyOGDvvIhleGl0PTDvvIxTVUNDRVNT77yJCgpgYGAKUHJvY2Vzc2luZyBsY2QyOCAocGxhdGZvcm06IGVzcHJlc3NpZjMyOyBib2FyZDogZXNwMzItczMtZGV2a2l0Yy0xOyBmcmFtZXdvcms6IGFyZHVpbm8pCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClZlcmJvc2UgbW9kZSBjYW4gYmUgZW5hYmxlZCB2aWEgYC12LCAtLXZlcmJvc2VgIG9wdGlvbgpDT05GSUdVUkFUSU9OOiBodHRwczovL2RvY3MucGxhdGZvcm1pby5vcmcvcGFnZS9ib2FyZHMvZXNwcmVzc2lmMzIvZXNwMzItczMtZGV2a2l0Yy0xLmh0bWwKUExBVEZPUk06IEVzcHJlc3NpZiAzMiAoNy4xLjMpID4gRXNwcmVzc2lmIEVTUDMyLVMzLURldktpdEMtMS1OOCAoOCBNQiBRRCwgTm8gUFNSQU0pCkhBUkRXQVJFOiBFU1AzMlMzIDI0ME1IeiwgMzIwS0IgUkFNLCA4TUIgRmxhc2gKREVCVUc6IEN1cnJlbnQgKGVzcC1idWlsdGluKSBPbi1ib2FyZCAoZXNwLWJ1aWx0aW4pIEV4dGVybmFsIChjbXNpcy1kYXAsIGVzcC1icmlkZ2UsIGVzcC1wcm9nLCBpb3QtYnVzLWp0YWcsIGpsaW5rLCBtaW5pbW9kdWxlLCBvbGltZXgtYXJtLXVzYi1vY2QsIG9saW1leC1hcm0tdXNiLW9jZC1oLCBvbGltZXgtYXJtLXVzYi10aW55LWgsIG9saW1leC1qdGFnLXRpbnksIHR1bXBhKQpQQUNLQUdFUzogCiAtIGZyYW1ld29yay1hcmR1aW5vZXNwcmVzc2lmMzIgQCA0LjIwMDE3LjI2MDkwNytzaGEuZGNjMTEwNWIgCiAtIHRvb2wtZXNwdG9vbHB5IEAgMi40MTEwMC4yNjA4MzAgKDQuMTEuMCkgCiAtIHRvb2xjaGFpbi1yaXNjdjMyLWVzcCBAIDguNC4wKzIwMjFyMi1wYXRjaDUgCiAtIHRvb2xjaGFpbi14dGVuc2EtZXNwMzJzMyBAIDguNC4wKzIwMjFyMi1wYXRjaDUKTERGOiBMaWJyYXJ5IERlcGVuZGVuY3kgRmluZGVyIC0+IGh0dHBzOi8vYml0Lmx5L2NvbmZpZ3VyZS1waW8tbGRmCkxERiBNb2RlczogRmluZGVyIH4gY2hhaW4sIENvbXBhdGliaWxpdHkgfiBzb2Z0CkZvdW5kIDQyIGNvbXBhdGlibGUgbGlicmFyaWVzClNjYW5uaW5nIGRlcGVuZGVuY2llcy4uLgpEZXBlbmRlbmN5IEdyYXBoCnwtLSBsdmdsIEAgOC40LjAKfC0tIExvdnlhbkdGWCBAIDEuMy4wCnwtLSBBcmR1aW5vSnNvbiBAIDcuNC4zCnwtLSBRUkNvZGUgQCAwLjAuMQp8LS0gUHViU3ViQ2xpZW50IEAgMi44LjAKfC0tIFRvdWNoTGliIEAgMC4wLjIrc2hhLmNjYWVkY2QKfC0tIE5pbUJMRS1BcmR1aW5vIEAgMi41LjIKfC0tIFdpcmUgQCAyLjAuMAp8LS0gV2lGaSBAIDIuMC4wCnwtLSBIVFRQQ2xpZW50IEAgMi4wLjAKfC0tIFByZWZlcmVuY2VzIEAgMi4wLjAKfC0tIFVwZGF0ZSBAIDIuMC4wCnwtLSBTUEkgQCAyLjAuMAp8LS0gRE5TU2VydmVyIEAgMi4wLjAKfC0tIEVFUFJPTSBAIDIuMC4wCnwtLSBXZWJTZXJ2ZXIgQCAyLjAuMAp8LS0gU0QgQCAyLjAuMAp8LS0gU0RfTU1DIEAgMi4wLjAKQnVpbGRpbmcgaW4gcmVsZWFzZSBtb2RlClJldHJpZXZpbmcgbWF4aW11bSBwcm9ncmFtIHNpemUgLnBpby9idWlsZC9sY2QyOC9maXJtd2FyZS5lbGYKQ2hlY2tpbmcgc2l6ZSAucGlvL2J1aWxkL2xjZDI4L2Zpcm13YXJlLmVsZgpBZHZhbmNlZCBNZW1vcnkgVXNhZ2UgaXMgYXZhaWxhYmxlIHZpYSAiUGxhdGZvcm1JTyBIb21lID4gUHJvamVjdCBJbnNwZWN0IgpSQU06ICAgWz09PT09ICAgICBdICA1MS41JSAodXNlZCAxNjg3MTYgYnl0ZXMgZnJvbSAzMjc2ODAgYnl0ZXMpCkZsYXNoOiBbPT09PT09PSAgIF0gIDY2LjYlICh1c2VkIDIwOTU3NTMgYnl0ZXMgZnJvbSAzMTQ1NzI4IGJ5dGVzKQo9PT09PT09PT09PT09PT09PT09PT09PT09IFtTVUNDRVNTXSBUb29rIDcuNTEgc2Vjb25kcyA9PT09PT09PT09PT09PT09PT09PT09PT09CgpFbnZpcm9ubWVudCAgICBTdGF0dXMgICAgRHVyYXRpb24KLS0tLS0tLS0tLS0tLSAgLS0tLS0tLS0gIC0tLS0tLS0tLS0tLQpsY2QyOCAgICAgICAgICBTVUNDRVNTICAgMDA6MDA6MDcuNTE0Cj09PT09PT09PT09PT09PT09PT09PT09PT0gMSBzdWNjZWVkZWQgaW4gMDA6MDA6MDcuNTE0ID09PT09PT09PT09PT09PT09PT09PT09PT0KYGBgCgo+IOiAl+aZguaVuOWtl+WUr+S4gOS+hua6kO+8mmBsb2dzL3ZlcmlmeS9xYS9fcGlvX2xjZDI4XzIwMjYxMjIwLmxvZ2Ag56ysIDQyIOihjO+8iGBUb29rIDcuNTEgc2Vjb25kc2DvvInjgIHnrKwgNDYg6KGM77yIYGxjZDI4IFNVQ0NFU1MgMDA6MDA6MDcuNTE0YO+8ieOAgeesrCA0NyDooYzvvIhgMSBzdWNjZWVkZWQgaW4gMDA6MDA6MDcuNTE0YO+8ieOAguacrOevgOWFp+WuueiIh+ipsuatuOaqlOWOn+Wni+i8uOWHuumAkOWtl+S4gOiHtO+8jOWFqOaWh+WDheatpOS4gOe1hCBsY2QyOCDogJfmmYLmlbjlrZfvvIzkuI3lj6blrZjnrKzkuozlpZfniYjmnKzjgIIKCiMjIyA1LjIgYHBpbyBydW4gLWUgbGNkMmDvvIhleGl0PTDvvIxTVUNDRVNT77yM5pyr5q615Y6f5paH77yJCgpgYGAKQnVpbGRpbmcgaW4gcmVsZWFzZSBtb2RlClJldHJpZXZpbmcgbWF4aW11bSBwcm9ncmFtIHNpemUgLnBpby9idWlsZC9sY2QyL2Zpcm13YXJlLmVsZgpDaGVja2luZyBzaXplIC5waW8vYnVpbGQvbGNkMi9maXJtd2FyZS5lbGYKQWR2YW5jZWQgTWVtb3J5IFVzYWdlIGlzIGF2YWlsYWJsZSB2aWEgIlBsYXRmb3JtSU8gSG9tZSA+IFByb2plY3QgSW5zcGVjdCIKUkFNOiAgIFs9PT09PSAgICAgXSAgNTQuNyUgKHVzZWQgMTc5MjU2IGJ5dGVzIGZyb20gMzI3NjgwIGJ5dGVzKQpGbGFzaDogWz09PT09PT0gICBdICA2OS4yJSAodXNlZCAyMTc1MzI5IGJ5dGVzIGZyb20gMzE0NTcyOCBieXRlcykKPT09PT09PT09PT09PT09PT09PT09PT09PSBbU1VDQ0VTU10gVG9vayA3LjcyIHNlY29uZHMgPT09PT09PT09PT09PT09PT09PT09PT09PQoKRW52aXJvbm1lbnQgICAgU3RhdHVzICAgIER1cmF0aW9uCi0tLS0tLS0tLS0tLS0gIC0tLS0tLS0tICAtLS0tLS0tLS0tLS0KbGNkMiAgICAgICAgICAgU1VDQ0VTUyAgIDAwOjAwOjA3LjcxOQo9PT09PT09PT09PT09PT09PT09PT09PT09IDEgc3VjY2VlZGVkIGluIDAwOjAwOjA3LjcxOSA9PT09PT09PT09PT09PT09PT09PT09PT09CmBgYAoKIyMgNi4g5pyq54eS6YyECgoqKuacrOasoeacqueHkumMhOOAgioqIOWDheWft+ihjCBgcGlvIHJ1bmDvvIjnt6jora/vvI/pgKPntZDvvI/ph4/muKwgc2l6Ze+8ie+8jOWFqOeoi+acquWft+ihjCBgcGlvIHJ1biAtdCB1cGxvYWRg44CB5pyq5Z+36KGMIGBlc3B0b29sYOOAgeacquaOpeinuOS7u+S9lSBmbGFzaCDlr6vlhaXli5XkvZzvvIzmnKrpgKPmjqXku7vkvZXlr6bpq5Too53nva7jgIIKCiMjIDcuIOWUr+iugOaApwoKLSDmnKrkv67mlLkgYHBsYXRmb3JtaW8uaW5pYOOAgeacquS/ruaUuSBgc3JjL2DjgIFgbGliL2DjgIFgdGVzdC9g44CBYGV4cGVyaW1lbnRzL2DjgIFgd2ViLXNpbS9g44CBYGRvY3MvYOOAgWB0b29scy9g44CBYGx2X2NvbmYuaGDjgIFgcGFydGl0aW9ucy5jc3Zg44CBYHNka2NvbmZpZy5kZWZhdWx0c2DjgIFgUkVBRE1FLm1kYCDku7vkvZXlhaflrrnjgIIKLSDllK/kuIDlia/kvZznlKjngrogUGxhdGZvcm1JTyDoh6rouqvnlKLnlJ/nmoTlu7rnva7ovLjlh7rnm67pjIQgYC5waW8vYnVpbGQvbGNkMi9g44CBYC5waW8vYnVpbGQvbGNkMjgvYO+8iFBsYXRmb3JtSU8g5qiZ5rqW6KGM54K677yM6Z2e5Y6f5aeL56K86K6K5pu077yJ44CCCi0g5pyq6Ke456KwIGAwMV9yZXNlYXJjaGAgLyBgMDJfc2NoZW1hdGljYCAvIGAwM19wY2JgIC8gYDA0X21lY2hhbmljYWxgIC8gYDA3X21hbnVmYWN0dXJpbmdg77yM5pyq5pON5L2cIEVhc3lFREHjgIIKCiMjIDguIOW3sumpl+itiSAvIOacqumpl+itiQoK5bey6amX6K2J77yaCi0gcGxhdGZvcm1pby5pbmkg5a2Y5Zyo5LiU5Y+v6Kej5p6QCi0gZW52IOa4heWWru+8mmBsY2QyYOOAgWBsY2QyOGDvvIjlpJbliqAgYFtwbGF0Zm9ybWlvXWAg5Y2A5q6177yJCi0gYHBpbyBydW4gLWUgbGNkMjhgIOe1hOijneaIkOWKnwotIGBwaW8gcnVuIC1lIGxjZDJgIOe1hOijneaIkOWKnwotIOacqueHkumMhAoK5pyq6amX6K2J77yaCi0g5a+m6auU5p2/5LiK54eS6YyE6IiH6YGL6KGM6KGM54K677yI5L6d5oyH56S65LiN5Z+36KGM77yJCi0gYGV4cGVyaW1lbnRzL2Ag5LiL5ZCE5a2Q5bCI5qGI55qE542o56uL57WE6KOdCi0gYHBpbyB0ZXN0YCDmuKzoqabvvIjmnKrln7fooYzvvIkKLSBQbGF0Zm9ybUlPIOmhr+ekuueahOadv+e0muimj+agvOeCuumgkOiorSBgRVNQMzItUzMtRGV2S2l0Qy0xLU44ICg4IE1CIFFELCBObyBQU1JBTSlg77yM5a+m6ZqbIGBib2FyZF91cGxvYWQuZmxhc2hfc2l6ZSA9IDE2TUJgIOiIhyBgcWlvX29waWAgUFNSQU0g6Kit5a6a5LmL5a+m6Zqb56Gs6auU5bCN5oeJ5pyq5Zyo5pys5qOS6amX6K2JCgojIyA5LiDlvoXogIHpl4bnorroqo3kuovpoIUKCjEuIOaYr+WQpumcgOimgeS4i+S4gOajkuWft+ihjCBgcGlvIHRlc3Rg77yI5ZSv6K6A5ris6Kmm77yM5LiN54eS6YyE6ZyA55WZ5oSPIHRlc3Qg55uu5qiZ5Y+v6IO96Ke455m8IHVwbG9hZO+8ie+8nwoyLiBgZXhwZXJpbWVudHMvYCDlupXkuIvlm5vlgIvlrZDlsIjmoYjmmK/lkKbntI3lhaXlvoznuozpqZforYnnr4TlnI3vvJ8K
+# 韌體 PlatformIO 組裝驗證報告（環境驗證，非設計工作）
+
+- 專案：esp32s3-barcode-scanner
+- 檢查日期：2026-12-20
+- 執行角色：firmware-agent（佇列棒次 fw-build-check，1/1）
+- 版本：v0.1
+- 修訂：v0.1-rev1（2026-12-20，QA 第 1 次退回修改）— 第 5.1 節 lcd28 輸出改為與 `logs/verify/qa/_pio_lcd28_20261220.log` 逐字一致（DEBUG 行刪除 `olimex-arm-usb-ocd-tiny`；耗時改為 7.51 秒 / 00:00:07.514）；本棒未重新執行 pio，沿用既有歸檔原始輸出，未改動 platformio.ini 或任何原始碼。
+
+## 1. 結論
+
+兩個 env（`lcd2`、`lcd28`）皆可成功組裝，PlatformIO 環境可用。
+**本次僅編譯，未燒錄。**
+
+## 2. platformio.ini 實際絕對路徑
+
+```
+/home/alex_chiang/projects/esp32s3-barcode-scanner/platformio.ini
+```
+
+（依老闆 2026-12-20 指示，直接使用 `~/projects/esp32s3-barcode-scanner` 這一份，未搬移、未複製、未修改。）
+
+## 3. env 清單
+
+由 `grep -n '^\[' platformio.ini` 實際列出：
+
+| 行號 | section | 說明 |
+|---|---|---|
+| 15 | `[platformio]` | `default_envs = lcd2` |
+| 18 | `[env:lcd2]` | Waveshare ESP32-S3-Touch-LCD-2（QL3301L + camera），預設 env |
+| 64 | `[env:lcd28]` | Waveshare ESP32-S3-LCD-2.8（QL3301L UART scan），`extends = env:lcd2` |
+
+確認要求的 `[env:lcd2]` 與 `[env:lcd28]` 兩個 env 皆存在。
+
+（另有 `experiments/` 底下各自獨立的 platformio.ini：`color-test`、`stock-kline-esp32`、`touch-test`、`ancs-test`；本次未觸碰，非本專案主 env。）
+
+## 4. 實際執行的指令原文
+
+pio 實際位置（已在 PATH）：
+```
+/home/alex_chiang/.local/bin/pio
+/home/alex_chiang/.local/bin/platformio
+```
+
+指令：
+```
+cd /home/alex_chiang/projects/esp32s3-barcode-scanner && pio run -e lcd28
+cd /home/alex_chiang/projects/esp32s3-barcode-scanner && pio run -e lcd2
+```
+
+（第一次嘗試把輸出導向 `/tmp/...` 被 approvals.deny 規則 `*/tmp/*` 擋下，改導到本專案 `logs/verify/qa/` 底下後成功；此為輸出導向位置調整，非改動設定。）
+
+原始完整輸出另存：
+- `logs/verify/qa/_pio_lcd28_20261220.log`
+- `logs/verify/qa/_pio_lcd2_20261220.log`
+
+## 5. 輸出最後 40 行（原文）
+
+### 5.1 `pio run -e lcd28`（exit=0，SUCCESS）
+
+```
+Processing lcd28 (platform: espressif32; board: esp32-s3-devkitc-1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32-s3-devkitc-1.html
+PLATFORM: Espressif 32 (7.1.3) > Espressif ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.20017.260907+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.260830 (4.11.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 42 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- lvgl @ 8.4.0
+|-- LovyanGFX @ 1.3.0
+|-- ArduinoJson @ 7.4.3
+|-- QRCode @ 0.0.1
+|-- PubSubClient @ 2.8.0
+|-- TouchLib @ 0.0.2+sha.ccaedcd
+|-- NimBLE-Arduino @ 2.5.2
+|-- Wire @ 2.0.0
+|-- WiFi @ 2.0.0
+|-- HTTPClient @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- Update @ 2.0.0
+|-- SPI @ 2.0.0
+|-- DNSServer @ 2.0.0
+|-- EEPROM @ 2.0.0
+|-- WebServer @ 2.0.0
+|-- SD @ 2.0.0
+|-- SD_MMC @ 2.0.0
+Building in release mode
+Retrieving maximum program size .pio/build/lcd28/firmware.elf
+Checking size .pio/build/lcd28/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=====     ]  51.5% (used 168716 bytes from 327680 bytes)
+Flash: [=======   ]  66.6% (used 2095753 bytes from 3145728 bytes)
+========================= [SUCCESS] Took 7.51 seconds =========================
+
+Environment    Status    Duration
+-------------  --------  ------------
+lcd28          SUCCESS   00:00:07.514
+========================= 1 succeeded in 00:00:07.514 =========================
+```
+
+> 耗時數字唯一來源：`logs/verify/qa/_pio_lcd28_20261220.log` 第 42 行（`Took 7.51 seconds`）、第 46 行（`lcd28 SUCCESS 00:00:07.514`）、第 47 行（`1 succeeded in 00:00:07.514`）。本節內容與該歸檔原始輸出逐字一致，全文僅此一組 lcd28 耗時數字，不另存第二套版本。
+
+### 5.2 `pio run -e lcd2`（exit=0，SUCCESS，末段原文）
+
+```
+Building in release mode
+Retrieving maximum program size .pio/build/lcd2/firmware.elf
+Checking size .pio/build/lcd2/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=====     ]  54.7% (used 179256 bytes from 327680 bytes)
+Flash: [=======   ]  69.2% (used 2175329 bytes from 3145728 bytes)
+========================= [SUCCESS] Took 7.72 seconds =========================
+
+Environment    Status    Duration
+-------------  --------  ------------
+lcd2           SUCCESS   00:00:07.719
+========================= 1 succeeded in 00:00:07.719 =========================
+```
+
+## 6. 未燒錄
+
+**本次未燒錄。** 僅執行 `pio run`（編譯／連結／量測 size），全程未執行 `pio run -t upload`、未執行 `esptool`、未接觸任何 flash 寫入動作，未連接任何實體裝置。
+
+## 7. 唯讀性
+
+- 未修改 `platformio.ini`、未修改 `src/`、`lib/`、`test/`、`experiments/`、`web-sim/`、`docs/`、`tools/`、`lv_conf.h`、`partitions.csv`、`sdkconfig.defaults`、`README.md` 任何內容。
+- 唯一副作用為 PlatformIO 自身產生的建置輸出目錄 `.pio/build/lcd2/`、`.pio/build/lcd28/`（PlatformIO 標準行為，非原始碼變更）。
+- 未觸碰 `01_research` / `02_schematic` / `03_pcb` / `04_mechanical` / `07_manufacturing`，未操作 EasyEDA。
+
+## 8. 已驗證 / 未驗證
+
+已驗證：
+- platformio.ini 存在且可解析
+- env 清單：`lcd2`、`lcd28`（外加 `[platformio]` 區段）
+- `pio run -e lcd28` 組裝成功
+- `pio run -e lcd2` 組裝成功
+- 未燒錄
+
+未驗證：
+- 實體板上燒錄與運行行為（依指示不執行）
+- `experiments/` 下各子專案的獨立組裝
+- `pio test` 測試（未執行）
+- PlatformIO 顯示的板級規格為預設 `ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)`，實際 `board_upload.flash_size = 16MB` 與 `qio_opi` PSRAM 設定之實際硬體對應未在本棒驗證
+
+## 9. 待老闆確認事項
+
+1. 是否需要下一棒執行 `pio test`（唯讀測試，不燒錄需留意 test 目標可能觸發 upload）？
+2. `experiments/` 底下四個子專案是否納入後續驗證範圍？

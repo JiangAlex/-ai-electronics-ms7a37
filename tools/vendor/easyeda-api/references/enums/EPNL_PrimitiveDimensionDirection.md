@@ -1,1 +1,65 @@
-IyBFUE5MXF9QcmltaXRpdmVEaW1lbnNpb25EaXJlY3Rpb24gZW51bQoK5bC65a+45qCH5rOo5rWL6YeP5pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX1ByaW1pdGl2ZURpbWVuc2lvbkRpcmVjdGlvbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKWAoKPC90ZD48dGQ+CgpgJ3gnYAoKPC90ZD48dGQ+Cgrmsr8gWCDovbTmtYvph48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClhZCgo8L3RkPjx0ZD4KCmAneHknYAoKPC90ZD48dGQ+CgrlkIzml7bmtYvph48gWCAvIFkg5pa55ZCRCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpZCgo8L3RkPjx0ZD4KCmAneSdgCgo8L3RkPjx0ZD4KCuayvyBZIOi9tOa1i+mHjwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPNL\_PrimitiveDimensionDirection enum
+
+尺寸标注测量方向
+
+## Signature
+
+```typescript
+enum EPNL_PrimitiveDimensionDirection
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+X
+
+</td><td>
+
+`'x'`
+
+</td><td>
+
+沿 X 轴测量
+
+</td></tr>
+<tr><td>
+
+XY
+
+</td><td>
+
+`'xy'`
+
+</td><td>
+
+同时测量 X / Y 方向
+
+</td></tr>
+<tr><td>
+
+Y
+
+</td><td>
+
+`'y'`
+
+</td><td>
+
+沿 Y 轴测量
+
+</td></tr>
+</tbody></table>

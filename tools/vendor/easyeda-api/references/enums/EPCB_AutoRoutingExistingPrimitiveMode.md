@@ -1,1 +1,52 @@
-IyBFUENCXF9BdXRvUm91dGluZ0V4aXN0aW5nUHJpbWl0aXZlTW9kZSBlbnVtCgpIb3cgYXV0byByb3V0aW5nIGhhbmRsZXMgZXhpc3Rpbmcgd2lyZXMvdmlhcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBDQl9BdXRvUm91dGluZ0V4aXN0aW5nUHJpbWl0aXZlTW9kZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKS0VFUAoKPC90ZD48dGQ+CgpgJ2tlZXAnYAoKPC90ZD48dGQ+Cgrkv53nlZnlt7LmnInlr7znur/lkozov4flrZTvvIjlnKjlhbbln7rnoYDkuIrnu6fnu63luIPnur/vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClJFTU9WRQoKPC90ZD48dGQ+CgpgJ3JlbW92ZSdgCgo8L3RkPjx0ZD4KCuenu+mZpOW3suacieWvvOe6v+WSjOi/h+WtlO+8iOaOqOWAkumHjeW4g++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_AutoRoutingExistingPrimitiveMode enum
+
+How auto routing handles existing wires/vias
+
+## Signature
+
+```typescript
+enum EPCB_AutoRoutingExistingPrimitiveMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+KEEP
+
+</td><td>
+
+`'keep'`
+
+</td><td>
+
+保留已有导线和过孔（在其基础上继续布线）
+
+</td></tr>
+<tr><td>
+
+REMOVE
+
+</td><td>
+
+`'remove'`
+
+</td><td>
+
+移除已有导线和过孔（推倒重布）
+
+</td></tr>
+</tbody></table>

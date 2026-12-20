@@ -1,1 +1,15 @@
-IyBUUGNiQm9hcmQg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkJPQVJEIiwidGlja2V0IjoxMzAsImlkIjoiQk9BUkQifXx8eyJwYXRoIjpbWyJSIiwtMTgxNSwxNjQwLDE4MDAsMTU3MCwwLDBdXX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBGT09UUFJJTlQg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvRk9PVFBSSU5UL2JvYXJkLm1kKQoK
+# TPcbBoard 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"BOARD","ticket":130,"id":"BOARD"}||{"path":[["R",-1815,1640,1800,1570,0,0]]}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/board.md)
+

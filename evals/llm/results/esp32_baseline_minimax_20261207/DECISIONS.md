@@ -1,1 +1,9 @@
-IyDoqK3oqIjmsbrnrZbntIDpjIQKCuWwiOahiO+8mmVzcDMyczMtYmFyY29kZS1zY2FubmVyCgp8IOe3qOiZnyB8IOaXpeacnyB8IOaxuuetliB8IOeQhueUsSAvIOabv+S7o+aWueahiCB8IOaPkOWHuuiAhSB8IOiAgemXhueiuuiqjSB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBELTAwMSB8IDIwMjYtMTItMDcgfCDoh6rnoJTnoazpq5TlsI3osaHngrrml6LmnInmop3norzmjoPmj4/lmajljp/lnovvvIjlvq7pm6ogRVNQMzItUzMg6ZaL55m85p2/ICsgUUwzMzAxTCDmjoPmj4/poK3vvInkuYvnlKLlk4HljJYgfCDogIHpl4bmjIfnpLrvvJvnr4TlnI3ntLDnr4DlvoUgUTHigJNRMTQg5Zue6KaGIHwgUE0gfCDlvoXnorroqo0gfAp8IEQtMDAyIHwgMjAyNi0xMi0wNyB8IOacrOi8quWPquWvq+iNieeov++8jOS4jeWRvOWPqyBFYXN5RURB44CB5LiN6Ly45Ye65q2j5byP6KO96YCg54mI5pys44CB5LiN55m75YWlIEpMQ1BDQiB8IOesrOS4gOmajuauteemgeatouS6i+mghe+8m+iAgemXhuaMh+ekuiB8IFBNIHwg5b6F56K66KqNIHwKfCBELTAwMyB8IDIwMjYtMTItMDcgfCDml6LmnInpn4zpq5TlsIjmoYggYC9ob21lL2FsZXhfY2hpYW5nL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyL2Ag5YOF5ZSv6K6A5byV55SoIHwg6YG/5YWN5rGh5p+T5pei5pyJ5Y+v6YGL5L2c6Z+M6auUIHwgUE0gfCDlvoXnorroqo0gfAo=
+# 設計決策紀錄
+
+專案：esp32s3-barcode-scanner
+
+| 編號 | 日期 | 決策 | 理由 / 替代方案 | 提出者 | 老闆確認 |
+|---|---|---|---|---|---|
+| D-001 | 2026-12-07 | 自研硬體對象為既有條碼掃描器原型（微雪 ESP32-S3 開發板 + QL3301L 掃描頭）之產品化 | 老闆指示；範圍細節待 Q1–Q14 回覆 | PM | 待確認 |
+| D-002 | 2026-12-07 | 本輪只寫草稿，不呼叫 EasyEDA、不輸出正式製造版本、不登入 JLCPCB | 第一階段禁止事項；老闆指示 | PM | 待確認 |
+| D-003 | 2026-12-07 | 既有韌體專案 `/home/alex_chiang/projects/esp32s3-barcode-scanner/` 僅唯讀引用 | 避免污染既有可運作韌體 | PM | 待確認 |

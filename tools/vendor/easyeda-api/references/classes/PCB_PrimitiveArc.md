@@ -1,1 +1,813 @@
-IyBQQ0JcX1ByaW1pdGl2ZUFyYyBjbGFzcwoKUENCICZhbXA7IGZvb3RwcmludCAvIGFyYyBsaW5lIHByaW1pdGl2ZSBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9QcmltaXRpdmVBcmMgaW1wbGVtZW50cyBJUENCX1ByaW1pdGl2ZUFQSQpgYGAKKipJbXBsZW1lbnRzOioqIFtJUENCXF9QcmltaXRpdmVBUEldKC4uL2ludGVyZmFjZXMvSVBDQl9QcmltaXRpdmVBUEkubWQpCgojIyBSZW1hcmtzCgpCb3RoIGxpbmVzIGFuZCBhcmMgbGluZXMgYXJlIHdpcmVzLCBjb3JyZXNwb25kaW5nIHRvIHRoZSBsaW5lIHRyYWNlcyBhbmQgYXJjIHRyYWNlcyBvbiB0aGUgY2FudmFzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlKG5ldCwgbGF5ZXIsIHN0YXJ0WCwgc3RhcnRZLCBlbmRYLCBlbmRZLCBhcmNBbmdsZSwgbGluZVdpZHRoLCBpbnRlcmFjdGl2ZU1vZGUsIHByaW1pdGl2ZUxvY2spXSguL1BDQl9QcmltaXRpdmVBcmMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENyZWF0ZSBBcmMgbGluZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZShwcmltaXRpdmVJZHMpXSguL1BDQl9QcmltaXRpdmVBcmMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIERlbGV0ZSBBcmMgbGluZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldChwcmltaXRpdmVJZHMpXSguL1BDQl9QcmltaXRpdmVBcmMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCBBcmMgbGluZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldChwcmltaXRpdmVJZHMpXSguL1BDQl9QcmltaXRpdmVBcmMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCBBcmMgbGluZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbChuZXQsIGxheWVyLCBwcmltaXRpdmVMb2NrKV0oLi9QQ0JfUHJpbWl0aXZlQXJjLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgYWxsIEFyYyBsaW5lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsUHJpbWl0aXZlSWQobmV0LCBsYXllciwgcHJpbWl0aXZlTG9jayldKC4vUENCX1ByaW1pdGl2ZUFyYy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IGFsbCBBcmMgbGluZSBwcmltaXRpdmUgSURzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5KHByaW1pdGl2ZUlkLCBwcm9wZXJ0eSldKC4vUENCX1ByaW1pdGl2ZUFyYy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogTW9kaWZ5IEFyYyBsaW5lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGUKCiMgUENCXF9QcmltaXRpdmVBcmMuY3JlYXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDcmVhdGUgQXJjIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjcmVhdGUoCgluZXQ6IHN0cmluZywKCWxheWVyOiBUUENCX0xheWVyc09mTGluZSwKCXN0YXJ0WDogbnVtYmVyLAoJc3RhcnRZOiBudW1iZXIsCgllbmRYOiBudW1iZXIsCgllbmRZOiBudW1iZXIsCglhcmNBbmdsZTogbnVtYmVyLAoJbGluZVdpZHRoPzogbnVtYmVyLAoJaW50ZXJhY3RpdmVNb2RlPzogRVBDQl9QcmltaXRpdmVBcmNJbnRlcmFjdGl2ZU1vZGUsCglwcmltaXRpdmVMb2NrPzogYm9vbGVhbiwKKTogUHJvbWlzZTxJUENCX1ByaW1pdGl2ZUFyYyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm5ldAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxheWVyCgo8L3RkPjx0ZD4KCltUUENCXF9MYXllcnNPZkxpbmVdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZMaW5lLm1kKQoKPC90ZD48dGQ+CgpMYXllcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKc3RhcnRYCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpTdGFydCBwb3NpdGlvbiBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzdGFydFkKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClN0YXJ0IHBvc2l0aW9uIFkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmVuZFgKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCkVuZCBwb3NpdGlvbiBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgplbmRZCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpFbmQgcG9zaXRpb24gWQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYXJjQW5nbGUKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCkFyYyBhbmdsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGluZVdpZHRoCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTGluZSB3aWR0aAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaW50ZXJhY3RpdmVNb2RlCgo8L3RkPjx0ZD4KCltFUENCXF9QcmltaXRpdmVBcmNJbnRlcmFjdGl2ZU1vZGVdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlQXJjSW50ZXJhY3RpdmVNb2RlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSW50ZXJhY3Rpb24gbW9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJpbWl0aXZlTG9jawoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIGl0IGlzIGxvY2tlZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpIFx8IHVuZGVmaW5lZCZndDsKCkFyYyBsaW5lIHByaW1pdGl2ZSBvYmplY3QKCiMjIFJlbWFya3MKCuWIm+W7uuWksei0peaXtuS8mOWFiOaKpeWRiueUu+W4g+i/lOWbnueahOmUmeivr+S/oeaBr++8m+eUu+W4g+acquaPkOS+m+ivpuaDheaXtu+8jOS9v+eUqOmAmueUqOmUmeivr+aPkOekuuOAguivt+WLv+S+nei1luWbuuWumueahOaKpemUmeaWh+ahiOOAggoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlJ/miJDpmo/mnLrotbfngrnlnZDmoIfvvIzpgb/lhY3kuI7nlLvluIPkuIrlt7LmnInnmoTlnIblvKfph43lkIgKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CgovLyAyLiDlnKjpobblsYLpk5zlsYLliJvlu7rkuIDmrrUgOTDCsCDlnIblvKfvvJrotbfngrnvvIh4LCB577yJ77yM57uI54K577yIeCs1MDAsIHkrMzAw77yJ77yM57q/5a69IDEwbWls77yM5Lik54K55ZyG5byn5Lqk5LqS77yIMe+8iQpjb25zdCBhcmMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5jcmVhdGUoJycsIDEsIHgsIHksIHggKyA1MDAsIHkgKyAzMDAsIDkwLCAxMCwgMSwgZmFsc2UpOwoKLy8gMy4g5Yib5bu657G75L+d55WZ546w5Zy677yM5LiN5Yig6Zmk5Zu+5YWDCmNvbnNvbGUubG9nKCdwcmltaXRpdmVJZDonLCBhcmMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSk7CmNvbnNvbGUubG9nKCdwcmltaXRpdmVUeXBlOicsIGFyYy5nZXRTdGF0ZV9QcmltaXRpdmVUeXBlKCkpOwpjb25zb2xlLmxvZygnc3RhcnRYOicsIGFyYy5nZXRTdGF0ZV9TdGFydFgoKSwgJ3N0YXJ0WTonLCBhcmMuZ2V0U3RhdGVfU3RhcnRZKCkpOwpjb25zb2xlLmxvZygnZW5kWDonLCBhcmMuZ2V0U3RhdGVfRW5kWCgpLCAnZW5kWTonLCBhcmMuZ2V0U3RhdGVfRW5kWSgpKTsKY29uc29sZS5sb2coJ2FyY0FuZ2xlOicsIGFyYy5nZXRTdGF0ZV9BcmNBbmdsZSgpKTsKY29uc29sZS5sb2coJ2xpbmVXaWR0aDonLCBhcmMuZ2V0U3RhdGVfTGluZVdpZHRoKCkpOwpgYGAKCiMjIyBkZWxldGUKCiMgUENCXF9QcmltaXRpdmVBcmMuZGVsZXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpEZWxldGUgQXJjIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkZWxldGUocHJpbWl0aXZlSWRzOiBzdHJpbmcgfCBJUENCX1ByaW1pdGl2ZUFyYyB8IEFycmF5PHN0cmluZz4gfCBBcnJheTxJUENCX1ByaW1pdGl2ZUFyYz4pOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsgXHwgQXJyYXkmbHQ7W0lQQ0JcX1ByaW1pdGl2ZUFyY10oLi9JUENCX1ByaW1pdGl2ZUFyYy5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKQXJjIGxpbmUgcHJpbWl0aXZlIElEIG9yIEFyYyBsaW5lIHByaW1pdGl2ZSBvYmplY3QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKRGVsZXRlIFdoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4pOauteW+heWIoOmZpOeahOa1i+ivleWchuW8p++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgYXJjMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmNyZWF0ZSgnJywgMSwgeCwgeSwgeCArIDUwMCwgeSArIDMwMCwgOTAsIDEwLCAxLCBmYWxzZSk7CmNvbnN0IGFyYzIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5jcmVhdGUoJycsIDEsIHgsIHkgKyA1MDAsIHggKyA1MDAsIHkgKyA4MDAsIDYwLCAxMCwgMSwgZmFsc2UpOwoKLy8gMi4g6K6w5b2V5Yig6Zmk5YmN55qE5ZyG5byn5pWw6YePCmNvbnN0IGJlZm9yZUNvdW50ID0gKGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmdldEFsbCgpKS5sZW5ndGg7CgovLyAzLiDku6UgSUQg5pWw57uE5b2i5byP5om56YeP5Yig6Zmk5Lik5q615ZyG5bynCmNvbnN0IGRlbGV0ZWQgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5kZWxldGUoW2FyYzEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSwgYXJjMi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpXSk7CgovLyA0LiDliKDpmaTnsbvkv53nlZnnjrDlnLrvvIjlm77lhYPlt7LliKDpmaTvvIzkuI3mgaLlpI3vvIkKY29uc3QgYWZ0ZXJDb3VudCA9IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5nZXRBbGwoKSkubGVuZ3RoOwoKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmNvbnNvbGUubG9nKCdiZWZvcmVDb3VudDonLCBiZWZvcmVDb3VudCwgJ+KGkiBhZnRlckNvdW50OicsIGFmdGVyQ291bnQpOwpgYGAKCiMjIyBnZXQKCiMgUENCXF9QcmltaXRpdmVBcmMuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgQXJjIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQocHJpbWl0aXZlSWRzOiBzdHJpbmcpOiBQcm9taXNlPElQQ0JfUHJpbWl0aXZlQXJjIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpBcmMgbGluZSBwcmltaXRpdmUgSUQsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpIFx8IHVuZGVmaW5lZCZndDsKCkFyYyBsaW5lIHByaW1pdGl2ZSBvYmplY3QsIGB1bmRlZmluZWRgIGluZGljYXRlcyB0aGF0IHRoZSByZXRyaWV2YWwgZmFpbGVkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4pOautea1i+ivleWchuW8p++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgYXJjMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmNyZWF0ZSgnJywgMSwgeCwgeSwgeCArIDUwMCwgeSArIDMwMCwgOTAsIDEwLCAxLCBmYWxzZSk7CmNvbnN0IGFyYzIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5jcmVhdGUoJycsIDEsIHgsIHkgKyA1MDAsIHggKyA1MDAsIHkgKyA4MDAsIDYwLCAxMCwgMSwgZmFsc2UpOwoKLy8gMi4g5Lyg5Y2V5LiqIElEIOWtl+espuS4su+8jOi/lOWbnuWNleS4quWchuW8p+WvueixoQpjb25zdCBzaW5nbGUgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5nZXQoYXJjMS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpKTsKCi8vIDMuIOS8oCBJRCDmlbDnu4TvvIzov5Tlm57lnIblvKflr7nosaHmlbDnu4QKY29uc3QgYXJyID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVBcmMuZ2V0KFthcmMxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksIGFyYzIuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pOwoKLy8gNC4g5riF55CG5rWL6K+V5Zu+5YWD77yI5p+l6K+i57G76ZyA6KaB5riF55CG77yJCmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmRlbGV0ZShbYXJjMS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLCBhcmMyLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCldKTsKCmNvbnNvbGUubG9nKCdzaW5nbGUgYXJjQW5nbGU6Jywgc2luZ2xlLmdldFN0YXRlX0FyY0FuZ2xlKCkpOwpjb25zb2xlLmxvZygnYXJyYXkgbGVuZ3RoOicsIGFyci5sZW5ndGgpOwpjb25zb2xlLmxvZygnYXJjMiBsaW5lV2lkdGg6JywgYXJyWzFdLmdldFN0YXRlX0xpbmVXaWR0aCgpKTsKYGBgCgojIyMgZ2V0XzEKCiMgUENCXF9QcmltaXRpdmVBcmMuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgQXJjIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQocHJpbWl0aXZlSWRzOiBBcnJheTxzdHJpbmc+KTogUHJvbWlzZTxBcnJheTxJUENCX1ByaW1pdGl2ZUFyYz4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpBcmMgbGluZSBwcmltaXRpdmUgSUQsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKQXJjIGxpbmUgcHJpbWl0aXZlIG9iamVjdDsgYW4gZW1wdHkgYXJyYXkgaW5kaWNhdGVzIHRoYXQgdGhlIHJldHJpZXZhbCBmYWlsZWQKCiMjIFJlbWFya3MKCklmIG11bHRpcGxlIHByaW1pdGl2ZSBJRHMgYXJlIHBhc3NlZCBpbiwgYSBwcmltaXRpdmUgSUQgdGhhdCBpcyBub3QgbWF0Y2hlZCB3aWxsIG5vdCBhZmZlY3QgdGhlIHJldHVybiBvZiBvdGhlciBwcmltaXRpdmVzOyB0aGF0IGlzLCBmZXdlciBwcmltaXRpdmUgb2JqZWN0cyB0aGFuIHRoZSBudW1iZXIgb2YgcHJpbWl0aXZlIElEcyBwYXNzZWQgaW4gbWF5IGJlIHJldHVybmVkLgoKIyMjIGdldGFsbAoKIyBQQ0JcX1ByaW1pdGl2ZUFyYy5nZXRBbGwoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBhbGwgQXJjIGxpbmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGwoCgluZXQ/OiBzdHJpbmcsCglsYXllcj86IFRQQ0JfTGF5ZXJzT2ZMaW5lLAoJcHJpbWl0aXZlTG9jaz86IGJvb2xlYW4sCik6IFByb21pc2U8QXJyYXk8SVBDQl9QcmltaXRpdmVBcmM+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmV0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxheWVyCgo8L3RkPjx0ZD4KCltUUENCXF9MYXllcnNPZkxpbmVdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZMaW5lLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTGF5ZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByaW1pdGl2ZUxvY2sKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBpdCBpcyBsb2NrZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlQXJjXSguL0lQQ0JfUHJpbWl0aXZlQXJjLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkFycmF5IG9mIEFyYyBsaW5lIHByaW1pdGl2ZSBvYmplY3RzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4gOautemhtuWxgua1i+ivleWchuW8p+S9nOS4uui/h+a7pOebruagh++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgYXJjID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVBcmMuY3JlYXRlKCcnLCAxLCB4LCB5LCB4ICsgNTAwLCB5ICsgMzAwLCA5MCwgMTAsIDEsIGZhbHNlKTsKY29uc3QgYXJjSWQgPSBhcmMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOS4jeW4puWPguaVsO+8muiOt+WPliBQQ0Ig5LiK5YWo6YOo5ZyG5bynCmNvbnN0IGFsbCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmdldEFsbCgpOwoKLy8gMy4g5oyJ5bGC6L+H5ruk77ya5Y+q5Y+W6aG25bGC77yIMe+8ieeahOWchuW8pwpjb25zdCB0b3BMYXllciA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmdldEFsbCgnJywgMSk7CgovLyA0LiDmuIXnkIbmtYvor5Xlm77lhYPvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVBcmMuZGVsZXRlKFthcmNJZF0pOwoKY29uc29sZS5sb2coJ3RvdGFsIGFyY3M6JywgYWxsLmxlbmd0aCk7CmNvbnNvbGUubG9nKCd0b3AgbGF5ZXIgYXJjczonLCB0b3BMYXllci5sZW5ndGgpOwpjb25zb2xlLmxvZygnbWFya2VyIGFyYyBmb3VuZCBpbiB0b3AgbGF5ZXI6JywgdG9wTGF5ZXIuc29tZShhID0+IGEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSA9PT0gYXJjSWQpKTsKYGBgCgojIyMgZ2V0YWxscHJpbWl0aXZlaWQKCiMgUENCXF9QcmltaXRpdmVBcmMuZ2V0QWxsUHJpbWl0aXZlSWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBhbGwgQXJjIGxpbmUgcHJpbWl0aXZlIElEcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKAoJbmV0Pzogc3RyaW5nLAoJbGF5ZXI/OiBUUENCX0xheWVyc09mTGluZSwKCXByaW1pdGl2ZUxvY2s/OiBib29sZWFuLAopOiBQcm9taXNlPEFycmF5PHN0cmluZz4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpuZXQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOZXQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGF5ZXIKCjwvdGQ+PHRkPgoKW1RQQ0JcX0xheWVyc09mTGluZV0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZkxpbmUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMYXllcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJpbWl0aXZlTG9jawoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIGl0IGlzIGxvY2tlZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O3N0cmluZyZndDsmZ3Q7CgpBcnJheSBvZiBBcmMgbGluZSBwcmltaXRpdmUgSURzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4gOautemhtuWxgua1i+ivleWchuW8p+S9nOS4uuafpeaJvuebruagh++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgYXJjID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVBcmMuY3JlYXRlKCcnLCAxLCB4LCB5LCB4ICsgNTAwLCB5ICsgMzAwLCA5MCwgMTAsIDEsIGZhbHNlKTsKY29uc3QgYXJjSWQgPSBhcmMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOiOt+WPluWFqOmDqOWchuW8p+eahOWbvuWFgyBJRApjb25zdCBhbGxJZHMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5nZXRBbGxQcmltaXRpdmVJZCgpOwoKLy8gMy4g5oyJ5bGC6L+H5ruk77ya5Y+q5Y+W6aG25bGC77yIMe+8ieWchuW8p+eahOWbvuWFgyBJRApjb25zdCB0b3BMYXllcklkcyA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmdldEFsbFByaW1pdGl2ZUlkKCcnLCAxKTsKCi8vIDQuIOa4heeQhua1i+ivleWbvuWFg++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5kZWxldGUoW2FyY0lkXSk7Cgpjb25zb2xlLmxvZygndG90YWwgYXJjIGlkczonLCBhbGxJZHMubGVuZ3RoKTsKY29uc29sZS5sb2coJ3RvcCBsYXllciBhcmMgaWRzOicsIHRvcExheWVySWRzLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdtYXJrZXIgaWQgaW4gdG9wIGxheWVyIGxpc3Q6JywgdG9wTGF5ZXJJZHMuaW5jbHVkZXMoYXJjSWQpKTsKYGBgCgojIyMgbW9kaWZ5CgojIFBDQlxfUHJpbWl0aXZlQXJjLm1vZGlmeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKTW9kaWZ5IEFyYyBsaW5lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5KAoJcHJpbWl0aXZlSWQ6IHN0cmluZyB8IElQQ0JfUHJpbWl0aXZlQXJjLAoJcHJvcGVydHk6IElQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucywKKTogUHJvbWlzZTxJUENCX1ByaW1pdGl2ZUFyYyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUlkCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVBDQlxfUHJpbWl0aXZlQXJjXSguL0lQQ0JfUHJpbWl0aXZlQXJjLm1kKQoKPC90ZD48dGQ+CgpQcmltaXRpdmUgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BlcnR5Cgo8L3RkPjx0ZD4KCltJUENCXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKTW9kaWZ5IFBhcmFtZXRlcgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpIFx8IHVuZGVmaW5lZCZndDsKCkFyYyBsaW5lIHByaW1pdGl2ZSBvYmplY3QKCiMjIFJlbWFya3MKCmBwcm9wZXJ0eS5hcmNBbmdsZWAg5ZCI5rOV5Z+f5Li6IGAwIDwgfGFyY0FuZ2xlfCA8IDM2MGA8IS0tIC0tPu+8jOS4jeaUr+aMgSAwwrAg5oiWIMKxMzYwwrAg5pW05ZyG77ya5Lik54K55byP5ZyG5byn5peg5rOV6KGo6L6+5pW05ZyG77yM5Lyg5YWl5bCG5oqb6ZSZCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuW+heS/ruaUueeahOa1i+ivleWchuW8p++8iOmaj+acuuWdkOagh+mBv+WFjeS4jueUu+W4g+W3suacieWchuW8p+mHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgYXJjID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVBcmMuY3JlYXRlKCcnLCAxLCB4LCB5LCB4ICsgNTAwLCB5ICsgMzAwLCA5MCwgMTAsIDEsIGZhbHNlKTsKY29uc3QgYXJjSWQgPSBhcmMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOivu+WPluS/ruaUueWJjeeahOe6v+WuveS4juWchuW/g+inkgpjb25zdCBiZWZvcmVXaWR0aCA9IGFyYy5nZXRTdGF0ZV9MaW5lV2lkdGgoKTsKY29uc3QgYmVmb3JlQW5nbGUgPSBhcmMuZ2V0U3RhdGVfQXJjQW5nbGUoKTsKCi8vIDMuIOaJuemHj+S/ruaUue+8mue6v+WuvSAxMCDihpIgMjTvvIzlnIblv4Pop5IgOTAg4oaSIDEyMAphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUFyYy5tb2RpZnkoYXJjSWQsIHsgbGluZVdpZHRoOiAyNCwgYXJjQW5nbGU6IDEyMCB9KTsKCi8vIDQuIG1vZGlmeSDov5Tlm57lkI7pnIDopoHph43mlrAgZ2V0KCkg5omN6IO96K+75Yiw55S75biD5LiK55qE5pyA5paw5YC8CmNvbnN0IHJlZnJlc2hlZCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQXJjLmdldChhcmNJZCk7CgovLyA1LiDkv67mlLnnsbvkv53nlZnnjrDlnLrvvIzkvpvop4Llr5/kv67mlLnnu5PmnpwKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGFyY0lkKTsKY29uc29sZS5sb2coJ2xpbmVXaWR0aDonLCBiZWZvcmVXaWR0aCwgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9MaW5lV2lkdGgoKSk7CmNvbnNvbGUubG9nKCdhcmNBbmdsZTonLCBiZWZvcmVBbmdsZSwgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9BcmNBbmdsZSgpKTsKYGBgCg==
+# PCB\_PrimitiveArc class
+
+PCB &amp; footprint / arc line primitive class
+
+## Signature
+
+```typescript
+class PCB_PrimitiveArc implements IPCB_PrimitiveAPI
+```
+**Implements:** [IPCB\_PrimitiveAPI](../interfaces/IPCB_PrimitiveAPI.md)
+
+## Remarks
+
+Both lines and arc lines are wires, corresponding to the line traces and arc traces on the canvas
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(net, layer, startX, startY, endX, endY, arcAngle, lineWidth, interactiveMode, primitiveLock)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create Arc line
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete Arc line
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Arc line
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Arc line
+
+</td></tr>
+<tr><td>
+
+[getAll(net, layer, primitiveLock)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Arc line
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId(net, layer, primitiveLock)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Arc line primitive IDs
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./PCB_PrimitiveArc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify Arc line
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# PCB\_PrimitiveArc.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create Arc line
+
+## Signature
+
+```typescript
+function create(
+	net: string,
+	layer: TPCB_LayersOfLine,
+	startX: number,
+	startY: number,
+	endX: number,
+	endY: number,
+	arcAngle: number,
+	lineWidth?: number,
+	interactiveMode?: EPCB_PrimitiveArcInteractiveMode,
+	primitiveLock?: boolean,
+): Promise<IPCB_PrimitiveArc | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+Net name
+
+</td></tr>
+<tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfLine](../types/TPCB_LayersOfLine.md)
+
+</td><td>
+
+Layer
+
+</td></tr>
+<tr><td>
+
+startX
+
+</td><td>
+
+number
+
+</td><td>
+
+Start position X
+
+</td></tr>
+<tr><td>
+
+startY
+
+</td><td>
+
+number
+
+</td><td>
+
+Start position Y
+
+</td></tr>
+<tr><td>
+
+endX
+
+</td><td>
+
+number
+
+</td><td>
+
+End position X
+
+</td></tr>
+<tr><td>
+
+endY
+
+</td><td>
+
+number
+
+</td><td>
+
+End position Y
+
+</td></tr>
+<tr><td>
+
+arcAngle
+
+</td><td>
+
+number
+
+</td><td>
+
+Arc angle
+
+</td></tr>
+<tr><td>
+
+lineWidth
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Line width
+
+</td></tr>
+<tr><td>
+
+interactiveMode
+
+</td><td>
+
+[EPCB\_PrimitiveArcInteractiveMode](../enums/EPCB_PrimitiveArcInteractiveMode.md)
+
+</td><td>
+
+_(Optional)_ Interaction mode
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| undefined&gt;
+
+Arc line primitive object
+
+## Remarks
+
+创建失败时优先报告画布返回的错误信息；画布未提供详情时，使用通用错误提示。请勿依赖固定的报错文案。
+
+## Example
+
+```javascript
+// 1. 生成随机起点坐标，避免与画布上已有的圆弧重合
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+
+// 2. 在顶层铜层创建一段 90° 圆弧：起点（x, y），终点（x+500, y+300），线宽 10mil，两点圆弧交互（1）
+const arc = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+
+// 3. 创建类保留现场，不删除图元
+console.log('primitiveId:', arc.getState_PrimitiveId());
+console.log('primitiveType:', arc.getState_PrimitiveType());
+console.log('startX:', arc.getState_StartX(), 'startY:', arc.getState_StartY());
+console.log('endX:', arc.getState_EndX(), 'endY:', arc.getState_EndY());
+console.log('arcAngle:', arc.getState_ArcAngle());
+console.log('lineWidth:', arc.getState_LineWidth());
+```
+
+### delete
+
+# PCB\_PrimitiveArc.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Delete Arc line
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | IPCB_PrimitiveArc | Array<string> | Array<IPCB_PrimitiveArc>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| Array&lt;string&gt; \| Array&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md)<!-- -->&gt;
+
+</td><td>
+
+Arc line primitive ID or Arc line primitive object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Delete Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建两段待删除的测试圆弧（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const arc1 = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+const arc2 = await eda.pcb_PrimitiveArc.create('', 1, x, y + 500, x + 500, y + 800, 60, 10, 1, false);
+
+// 2. 记录删除前的圆弧数量
+const beforeCount = (await eda.pcb_PrimitiveArc.getAll()).length;
+
+// 3. 以 ID 数组形式批量删除两段圆弧
+const deleted = await eda.pcb_PrimitiveArc.delete([arc1.getState_PrimitiveId(), arc2.getState_PrimitiveId()]);
+
+// 4. 删除类保留现场（图元已删除，不恢复）
+const afterCount = (await eda.pcb_PrimitiveArc.getAll()).length;
+
+console.log('deleted:', deleted);
+console.log('beforeCount:', beforeCount, '→ afterCount:', afterCount);
+```
+
+### get
+
+# PCB\_PrimitiveArc.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Arc line
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<IPCB_PrimitiveArc | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+Arc line primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| undefined&gt;
+
+Arc line primitive object, `undefined` indicates that the retrieval failed
+
+## Example
+
+```javascript
+// 1. 创建两段测试圆弧（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const arc1 = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+const arc2 = await eda.pcb_PrimitiveArc.create('', 1, x, y + 500, x + 500, y + 800, 60, 10, 1, false);
+
+// 2. 传单个 ID 字符串，返回单个圆弧对象
+const single = await eda.pcb_PrimitiveArc.get(arc1.getState_PrimitiveId());
+
+// 3. 传 ID 数组，返回圆弧对象数组
+const arr = await eda.pcb_PrimitiveArc.get([arc1.getState_PrimitiveId(), arc2.getState_PrimitiveId()]);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveArc.delete([arc1.getState_PrimitiveId(), arc2.getState_PrimitiveId()]);
+
+console.log('single arcAngle:', single.getState_ArcAngle());
+console.log('array length:', arr.length);
+console.log('arc2 lineWidth:', arr[1].getState_LineWidth());
+```
+
+### get_1
+
+# PCB\_PrimitiveArc.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Arc line
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<IPCB_PrimitiveArc>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Arc line primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md)<!-- -->&gt;&gt;
+
+Arc line primitive object; an empty array indicates that the retrieval failed
+
+## Remarks
+
+If multiple primitive IDs are passed in, a primitive ID that is not matched will not affect the return of other primitives; that is, fewer primitive objects than the number of primitive IDs passed in may be returned.
+
+### getall
+
+# PCB\_PrimitiveArc.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Arc line
+
+## Signature
+
+```typescript
+function getAll(
+	net?: string,
+	layer?: TPCB_LayersOfLine,
+	primitiveLock?: boolean,
+): Promise<Array<IPCB_PrimitiveArc>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfLine](../types/TPCB_LayersOfLine.md)
+
+</td><td>
+
+_(Optional)_ Layer
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md)<!-- -->&gt;&gt;
+
+Array of Arc line primitive objects
+
+## Example
+
+```javascript
+// 1. 创建一段顶层测试圆弧作为过滤目标（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const arc = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+const arcId = arc.getState_PrimitiveId();
+
+// 2. 不带参数：获取 PCB 上全部圆弧
+const all = await eda.pcb_PrimitiveArc.getAll();
+
+// 3. 按层过滤：只取顶层（1）的圆弧
+const topLayer = await eda.pcb_PrimitiveArc.getAll('', 1);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveArc.delete([arcId]);
+
+console.log('total arcs:', all.length);
+console.log('top layer arcs:', topLayer.length);
+console.log('marker arc found in top layer:', topLayer.some(a => a.getState_PrimitiveId() === arcId));
+```
+
+### getallprimitiveid
+
+# PCB\_PrimitiveArc.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Arc line primitive IDs
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(
+	net?: string,
+	layer?: TPCB_LayersOfLine,
+	primitiveLock?: boolean,
+): Promise<Array<string>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfLine](../types/TPCB_LayersOfLine.md)
+
+</td><td>
+
+_(Optional)_ Layer
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Array of Arc line primitive IDs
+
+## Example
+
+```javascript
+// 1. 创建一段顶层测试圆弧作为查找目标（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const arc = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+const arcId = arc.getState_PrimitiveId();
+
+// 2. 获取全部圆弧的图元 ID
+const allIds = await eda.pcb_PrimitiveArc.getAllPrimitiveId();
+
+// 3. 按层过滤：只取顶层（1）圆弧的图元 ID
+const topLayerIds = await eda.pcb_PrimitiveArc.getAllPrimitiveId('', 1);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveArc.delete([arcId]);
+
+console.log('total arc ids:', allIds.length);
+console.log('top layer arc ids:', topLayerIds.length);
+console.log('marker id in top layer list:', topLayerIds.includes(arcId));
+```
+
+### modify
+
+# PCB\_PrimitiveArc.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify Arc line
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | IPCB_PrimitiveArc,
+	property: IPCB_PrimitiveArcModifyOptions,
+): Promise<IPCB_PrimitiveArc | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md)
+
+</td><td>
+
+Primitive ID
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[IPCB\_PrimitiveArcModifyOptions](../interfaces/IPCB_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+Modify Parameter
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| undefined&gt;
+
+Arc line primitive object
+
+## Remarks
+
+`property.arcAngle` 合法域为 `0 < |arcAngle| < 360`<!-- -->，不支持 0° 或 ±360° 整圆：两点式圆弧无法表达整圆，传入将抛错
+
+## Example
+
+```javascript
+// 1. 创建待修改的测试圆弧（随机坐标避免与画布已有圆弧重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const arc = await eda.pcb_PrimitiveArc.create('', 1, x, y, x + 500, y + 300, 90, 10, 1, false);
+const arcId = arc.getState_PrimitiveId();
+
+// 2. 读取修改前的线宽与圆心角
+const beforeWidth = arc.getState_LineWidth();
+const beforeAngle = arc.getState_ArcAngle();
+
+// 3. 批量修改：线宽 10 → 24，圆心角 90 → 120
+await eda.pcb_PrimitiveArc.modify(arcId, { lineWidth: 24, arcAngle: 120 });
+
+// 4. modify 返回后需要重新 get() 才能读到画布上的最新值
+const refreshed = await eda.pcb_PrimitiveArc.get(arcId);
+
+// 5. 修改类保留现场，供观察修改结果
+console.log('primitiveId:', arcId);
+console.log('lineWidth:', beforeWidth, '→', refreshed.getState_LineWidth());
+console.log('arcAngle:', beforeAngle, '→', refreshed.getState_ArcAngle());
+```

@@ -1,1 +1,196 @@
-IyBFZGl0aW5nQ29uZmlnIGludGVyZmFjZQoK57yW6L6R6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIEVkaXRpbmdDb25maWcKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbHVtbnM/XSguL0VkaXRpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVjb3JkJmx0O3N0cmluZywgW0NvbHVtbkVkaXRDb25maWddKC4uL3R5cGVzL0NvbHVtbkVkaXRDb25maWcubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliJfnuqfnvJbovpHlmajphY3nva7vvIhrZXkg5Li6IGNvbEtlee+8jOacqumFjee9rueahOWIl+aMiSBDb2x1bW5UeXBlIOaOqOaWrem7mOiupOe8lui+keWZqO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VkaXRpbmdSb3dJbmRpY2VzP10oLi9FZGl0aW5nQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlclxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPl+aOp++8muato+WcqOe8lui+keeahOihjOe0ouW8lQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9FZGl0aW5nQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IHJvd0tleTogc3RyaW5nOyBjb2xLZXk6IHN0cmluZzsgdmFsdWU6IGFueSB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvJbovpHlgLzlj5jmm7TpgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNvbmZpcm0/XSguL0VkaXRpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgcm93S2V5OiBzdHJpbmc7IGNvbEtleTogc3RyaW5nOyB2YWx1ZTogYW55IH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe8lui+keehruiupOmAmuefpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldEVkaXRpbmdSb3dJbmRleD9dKC4vRWRpdGluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaW5kZXg6IG51bWJlcikgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y+X5o6n77ya6K6+572u57yW6L6R6KGM57Si5byVCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHJpZ2dlcj9dKC4vRWRpdGluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonY2xpY2snIFx8ICdkb3VibGVDbGljaycKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi/m+WFpee8lui+keaAgeeahOinpuWPkeaWueW8j++8jOm7mOiupCAnZG91YmxlQ2xpY2snCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbHVtbnMKCiMgRWRpdGluZ0NvbmZpZy5jb2x1bW5zIHByb3BlcnR5CgrliJfnuqfnvJbovpHlmajphY3nva7vvIhrZXkg5Li6IGNvbEtlee+8jOacqumFjee9rueahOWIl+aMiSBDb2x1bW5UeXBlIOaOqOaWrem7mOiupOe8lui+keWZqO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbHVtbnM/OiBSZWNvcmQ8c3RyaW5nLCBDb2x1bW5FZGl0Q29uZmlnPjsKYGBgCgojIyMgZWRpdGluZ3Jvd2luZGljZXMKCiMgRWRpdGluZ0NvbmZpZy5lZGl0aW5nUm93SW5kaWNlcyBwcm9wZXJ0eQoK5Y+X5o6n77ya5q2j5Zyo57yW6L6R55qE6KGM57Si5byVCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZWRpdGluZ1Jvd0luZGljZXM/OiBudW1iZXJbXTsKYGBgCgojIyMgb25jaGFuZ2UKCiMgRWRpdGluZ0NvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoK57yW6L6R5YC85Y+Y5pu06YCa55+lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DaGFuZ2U/OiAoaW5mbzogeyByb3dLZXk6IHN0cmluZzsgY29sS2V5OiBzdHJpbmc7IHZhbHVlOiBhbnkgfSkgPT4gdm9pZDsKYGBgCgojIyMgb25jb25maXJtCgojIEVkaXRpbmdDb25maWcub25Db25maXJtIHByb3BlcnR5CgrnvJbovpHnoa7orqTpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNvbmZpcm0/OiAoaW5mbzogeyByb3dLZXk6IHN0cmluZzsgY29sS2V5OiBzdHJpbmc7IHZhbHVlOiBhbnkgfSkgPT4gdm9pZDsKYGBgCgojIyMgc2V0ZWRpdGluZ3Jvd2luZGV4CgojIEVkaXRpbmdDb25maWcuc2V0RWRpdGluZ1Jvd0luZGV4IHByb3BlcnR5Cgrlj5fmjqfvvJrorr7nva7nvJbovpHooYzntKLlvJUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZXRFZGl0aW5nUm93SW5kZXg/OiAoaW5kZXg6IG51bWJlcikgPT4gdm9pZDsKYGBgCgojIyMgdHJpZ2dlcgoKIyBFZGl0aW5nQ29uZmlnLnRyaWdnZXIgcHJvcGVydHkKCui/m+WFpee8lui+keaAgeeahOinpuWPkeaWueW8j++8jOm7mOiupCAnZG91YmxlQ2xpY2snCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJpZ2dlcj86ICdjbGljaycgfCAnZG91YmxlQ2xpY2snOwpgYGAK
+# EditingConfig interface
+
+编辑配置
+
+## Signature
+
+```typescript
+interface EditingConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[columns?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, [ColumnEditConfig](../types/ColumnEditConfig.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 列级编辑器配置（key 为 colKey，未配置的列按 ColumnType 推断默认编辑器）
+
+</td></tr>
+<tr><td>
+
+[editingRowIndices?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+number\[\]
+
+</td><td>
+
+_(Optional)_ 受控：正在编辑的行索引
+
+</td></tr>
+<tr><td>
+
+[onChange?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+(info: { rowKey: string; colKey: string; value: any }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 编辑值变更通知
+
+</td></tr>
+<tr><td>
+
+[onConfirm?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+(info: { rowKey: string; colKey: string; value: any }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 编辑确认通知
+
+</td></tr>
+<tr><td>
+
+[setEditingRowIndex?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+(index: number) =&gt; void
+
+</td><td>
+
+_(Optional)_ 受控：设置编辑行索引
+
+</td></tr>
+<tr><td>
+
+[trigger?](./EditingConfig.md)
+
+</td><td>
+
+</td><td>
+
+'click' \| 'doubleClick'
+
+</td><td>
+
+_(Optional)_ 进入编辑态的触发方式，默认 'doubleClick'
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### columns
+
+# EditingConfig.columns property
+
+列级编辑器配置（key 为 colKey，未配置的列按 ColumnType 推断默认编辑器）
+
+## Signature
+
+```typescript
+columns?: Record<string, ColumnEditConfig>;
+```
+
+### editingrowindices
+
+# EditingConfig.editingRowIndices property
+
+受控：正在编辑的行索引
+
+## Signature
+
+```typescript
+editingRowIndices?: number[];
+```
+
+### onchange
+
+# EditingConfig.onChange property
+
+编辑值变更通知
+
+## Signature
+
+```typescript
+onChange?: (info: { rowKey: string; colKey: string; value: any }) => void;
+```
+
+### onconfirm
+
+# EditingConfig.onConfirm property
+
+编辑确认通知
+
+## Signature
+
+```typescript
+onConfirm?: (info: { rowKey: string; colKey: string; value: any }) => void;
+```
+
+### seteditingrowindex
+
+# EditingConfig.setEditingRowIndex property
+
+受控：设置编辑行索引
+
+## Signature
+
+```typescript
+setEditingRowIndex?: (index: number) => void;
+```
+
+### trigger
+
+# EditingConfig.trigger property
+
+进入编辑态的触发方式，默认 'doubleClick'
+
+## Signature
+
+```typescript
+trigger?: 'click' | 'doubleClick';
+```

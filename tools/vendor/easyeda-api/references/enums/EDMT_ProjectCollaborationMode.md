@@ -1,1 +1,52 @@
-IyBFRE1UXF9Qcm9qZWN0Q29sbGFib3JhdGlvbk1vZGUgZW51bQoKUHJvamVjdCBjb2xsYWJvcmF0aW9uIG1vZGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVETVRfUHJvamVjdENvbGxhYm9yYXRpb25Nb2RlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpGUkVFCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+Cgroh6rnlLEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNUUklDVAoKPC90ZD48dGQ+CgpgM2AKCjwvdGQ+PHRkPgoK5Lil5qC8Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EDMT\_ProjectCollaborationMode enum
+
+Project collaboration mode
+
+## Signature
+
+```typescript
+enum EDMT_ProjectCollaborationMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+FREE
+
+</td><td>
+
+`1`
+
+</td><td>
+
+自由
+
+</td></tr>
+<tr><td>
+
+STRICT
+
+</td><td>
+
+`3`
+
+</td><td>
+
+严格
+
+</td></tr>
+</tbody></table>

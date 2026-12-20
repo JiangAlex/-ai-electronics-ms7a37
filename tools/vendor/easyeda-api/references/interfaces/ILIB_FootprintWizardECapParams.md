@@ -1,1 +1,228 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRFQ2FwUGFyYW1zIGludGVyZmFjZQoK55S16Kej55S15a655bCB6KOF55qE5ZCR5a+85Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcyBleHRlbmRzIElMSUJfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zCmBgYAoqKkV4dGVuZHM6KiogW0lMSUJcX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtc10oLi9JTElCX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5tZCkKCiMjIFJlbWFya3MKCuaJgOacieWwuuWvuOeahOWNleS9jeS4uuavq+exswoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2R5TGVuZ3RoP10oLi9JTElCX0Zvb3RwcmludFdpemFyZEVDYXBQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKzkvZPplb/luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib2R5V2lkdGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacrOS9k+WuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2N1c3RvbVBhc3RlTWFzaz9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRFQ2FwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmZhbHNlIFx8IFtJTElCXF9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2tdKC4vSUxJQl9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2subWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoh6rlrprkuYnplKHoho/lsYLvvIxgZmFsc2VgIOihqOekuuS4jeiHquWumuS5iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xlYWRTcGFuP10oLi9JTElCX0Zvb3RwcmludFdpemFyZEVDYXBQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrot6jot50KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5MZW5ndGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmumVv+W6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BpbldpZHRoP10oLi9JTElCX0Zvb3RwcmludFdpemFyZEVDYXBQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrlrr3luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lMSUJfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkVHlwZS5FXF9DQVBdKC4uL2VudW1zL0VMSUJfRm9vdHByaW50V2l6YXJkVHlwZS5tZCkKCjwvdGQ+PHRkPgoK5bCB6KOF5ZCR5a+857G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvZHlsZW5ndGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5ib2R5TGVuZ3RoIHByb3BlcnR5CgrmnKzkvZPplb/luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2R5TGVuZ3RoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGJvZHl3aWR0aAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRFQ2FwUGFyYW1zLmJvZHlXaWR0aCBwcm9wZXJ0eQoK5pys5L2T5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9keVdpZHRoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGN1c3RvbXBhc3RlbWFzawoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRFQ2FwUGFyYW1zLmN1c3RvbVBhc3RlTWFzayBwcm9wZXJ0eQoK6Ieq5a6a5LmJ6ZSh6IaP5bGC77yMYGZhbHNlYCDooajnpLrkuI3oh6rlrprkuYkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjdXN0b21QYXN0ZU1hc2s/OiBmYWxzZSB8IElMSUJfRm9vdHByaW50V2l6YXJkQ3VzdG9tUGFzdGVNYXNrOwpgYGAKCiMjIyBsZWFkc3BhbgoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRFQ2FwUGFyYW1zLmxlYWRTcGFuIHByb3BlcnR5CgrlvJXohJrot6jot50KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZWFkU3Bhbj86IFRMSUJfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uOwpgYGAKCiMjIyBwaW5sZW5ndGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5waW5MZW5ndGggcHJvcGVydHkKCuW8leiEmumVv+W6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbkxlbmd0aD86IG51bWJlcjsKYGBgCgojIyMgcGlud2lkdGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy5waW5XaWR0aCBwcm9wZXJ0eQoK5byV6ISa5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkRUNhcFBhcmFtcy50eXBlIHByb3BlcnR5CgrlsIHoo4XlkJHlr7znsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFTElCX0Zvb3RwcmludFdpemFyZFR5cGUuRV9DQVA7CmBgYAo=
+# ILIB\_FootprintWizardECapParams interface
+
+电解电容封装的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardECapParams extends ILIB_FootprintWizardCommonParams
+```
+**Extends:** [ILIB\_FootprintWizardCommonParams](./ILIB_FootprintWizardCommonParams.md)
+
+## Remarks
+
+所有尺寸的单位为毫米
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyLength?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体长度
+
+</td></tr>
+<tr><td>
+
+[bodyWidth?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体宽度
+
+</td></tr>
+<tr><td>
+
+[customPasteMask?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+false \| [ILIB\_FootprintWizardCustomPasteMask](./ILIB_FootprintWizardCustomPasteMask.md)
+
+</td><td>
+
+_(Optional)_ 自定义锡膏层，`false` 表示不自定义
+
+</td></tr>
+<tr><td>
+
+[leadSpan?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 引脚跨距
+
+</td></tr>
+<tr><td>
+
+[pinLength?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚长度
+
+</td></tr>
+<tr><td>
+
+[pinWidth?](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚宽度
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_FootprintWizardECapParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardType.E\_CAP](../enums/ELIB_FootprintWizardType.md)
+
+</td><td>
+
+封装向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodylength
+
+# ILIB\_FootprintWizardECapParams.bodyLength property
+
+本体长度
+
+## Signature
+
+```typescript
+bodyLength?: TLIB_FootprintWizardDimension;
+```
+
+### bodywidth
+
+# ILIB\_FootprintWizardECapParams.bodyWidth property
+
+本体宽度
+
+## Signature
+
+```typescript
+bodyWidth?: TLIB_FootprintWizardDimension;
+```
+
+### custompastemask
+
+# ILIB\_FootprintWizardECapParams.customPasteMask property
+
+自定义锡膏层，`false` 表示不自定义
+
+## Signature
+
+```typescript
+customPasteMask?: false | ILIB_FootprintWizardCustomPasteMask;
+```
+
+### leadspan
+
+# ILIB\_FootprintWizardECapParams.leadSpan property
+
+引脚跨距
+
+## Signature
+
+```typescript
+leadSpan?: TLIB_FootprintWizardDimension;
+```
+
+### pinlength
+
+# ILIB\_FootprintWizardECapParams.pinLength property
+
+引脚长度
+
+## Signature
+
+```typescript
+pinLength?: number;
+```
+
+### pinwidth
+
+# ILIB\_FootprintWizardECapParams.pinWidth property
+
+引脚宽度
+
+## Signature
+
+```typescript
+pinWidth?: number;
+```
+
+### type
+
+# ILIB\_FootprintWizardECapParams.type property
+
+封装向导类型
+
+## Signature
+
+```typescript
+type: ELIB_FootprintWizardType.E_CAP;
+```

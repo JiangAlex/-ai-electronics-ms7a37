@@ -1,1 +1,293 @@
-IyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbiBpbnRlcmZhY2UKCuWZqOS7tuWIm+W7uuWFs+iBlOWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZUFzc29jaWF0aW9uCmBgYAoKIyMgUmVtYXJrcwoK5aaC5ZCM5pe25Lyg5YWlIGBzeW1ib2xgIOS4jiBgc3ltYm9sVXVpZGA8IS0tIC0tPu+8jOWImeS7pSBgc3ltYm9sYCDkuLrlh4bvvIxgZm9vdHByaW50YCDkuI4gYGZvb3RwcmludFV1aWRgIOS6puaYr+WmguatpO+8myDlpJrnu5HlrprlrZfmrrUgYHN5bWJvbHNgIC8gYGZvb3RwcmludHNgIOS8mOWFiOS6jiBgc3ltYm9sYCAvIGBzeW1ib2xVdWlkYCAvIGBmb290cHJpbnRgIC8gYGZvb3RwcmludFV1aWRgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Zvb3RwcmludD9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXhdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suacieWwgeijhe+8jOWcqCBgbGlicmFyeVV1aWRgIOaMh+WumueahOW6k+WGheWFs+iBlO+8m+S4jiBgZm9vdHByaW50VXVpZGAg5ZCM5pe25Lyg5YWl5pe25Lul5pys5a2X5q615Li65YeGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9vdHByaW50cz9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtXSguL0lMSUJfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uR5a6a55qE5YWo6YOo5bCB6KOFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9vdHByaW50VXVpZD9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suacieWwgeijhSBVVUlE77yM5LiOIGBzeW1ib2xVdWlkYCDlkIzml7bkvKDlhaXml7bku4XlnKjkuI7miYDliJvlu7rlmajku7bnm7jlkIznmoTlupPlhoXlhbPogZQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbWFnZURhdGE/XSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmlsZSBcfCBCbG9iCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlmajku7blm77lg4/mlbDmja4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlbDNEP10oLi9JTElCX0RldmljZUFzc29jaWF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleF0oLi9JTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4Lm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWz6IGU55qE5bey5pyJIDNEIOaooeWeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbD9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXhdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suacieespuWPt++8jOWcqCBgbGlicmFyeVV1aWRgIOaMh+WumueahOW6k+WGheWFs+iBlO+8m+S4jiBgc3ltYm9sVXVpZGAg5ZCM5pe25Lyg5YWl5pe25Lul5pys5a2X5q615Li65YeGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9scz9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfRGV2aWNlU3ltYm9sQXNzb2NpYXRpb25JdGVtXSguL0lMSUJfRGV2aWNlU3ltYm9sQXNzb2NpYXRpb25JdGVtLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uR5a6a55qE5YWo6YOo56ym5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sVHlwZT9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfU3ltYm9sVHlwZV0oLi4vZW51bXMvRUxJQl9TeW1ib2xUeXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g56ym5Y+357G75Z6L77yM5LuF5Zyo5pyq5Lyg5YWlIGBzeW1ib2xgIOS4jiBgc3ltYm9sVXVpZGAg5pe255Sf5pWI77yM5q2k5pe25bCG5Yib5bu66K+l57G75Z6L55qE5paw56ym5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sVXVpZD9dKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suacieespuWPtyBVVUlE77yM5LiOIGBmb290cHJpbnRVdWlkYCDlkIzml7bkvKDlhaXml7bku4XlnKjkuI7miYDliJvlu7rlmajku7bnm7jlkIznmoTlupPlhoXlhbPogZQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZm9vdHByaW50CgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uLmZvb3RwcmludCBwcm9wZXJ0eQoK5YWz6IGU55qE5bey5pyJ5bCB6KOF77yM5ZyoIGBsaWJyYXJ5VXVpZGAg5oyH5a6a55qE5bqT5YaF5YWz6IGU77yb5LiOIGBmb290cHJpbnRVdWlkYCDlkIzml7bkvKDlhaXml7bku6XmnKzlrZfmrrXkuLrlh4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnQ/OiBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4OwpgYGAKCiMjIyBmb290cHJpbnRzCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uLmZvb3RwcmludHMgcHJvcGVydHkKCue7keWumueahOWFqOmDqOWwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludHM/OiBBcnJheTxJTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK5LiOIGBmb290cHJpbnRgIC8gYGZvb3RwcmludFV1aWRgIOWQjOaXtue7meWHuuaXtuS7peacrOWtl+auteS4uuWHhu+8m+WFgeiuuOS4uuepuuaVsOe7hOS7peaYvuW8j+ino+e7keWFqOmDqOWwgeijhQoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIGZvb3RwcmludHV1aWQKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb24uZm9vdHByaW50VXVpZCBwcm9wZXJ0eQoK5YWz6IGU55qE5bey5pyJ5bCB6KOFIFVVSUTvvIzkuI4gYHN5bWJvbFV1aWRgIOWQjOaXtuS8oOWFpeaXtuS7heWcqOS4juaJgOWIm+W7uuWZqOS7tuebuOWQjOeahOW6k+WGheWFs+iBlAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludFV1aWQ/OiBzdHJpbmc7CmBgYAoKIyMjIGltYWdlZGF0YQoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbi5pbWFnZURhdGEgcHJvcGVydHkKCuWZqOS7tuWbvuWDj+aVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmltYWdlRGF0YT86IEZpbGUgfCBCbG9iOwpgYGAKCiMjIyBtb2RlbDNkCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uLm1vZGVsM0QgcHJvcGVydHkKCuWFs+iBlOeahOW3suaciSAzRCDmqKHlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptb2RlbDNEPzogSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleDsKYGBgCgojIyMgc3ltYm9sCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uLnN5bWJvbCBwcm9wZXJ0eQoK5YWz6IGU55qE5bey5pyJ56ym5Y+377yM5ZyoIGBsaWJyYXJ5VXVpZGAg5oyH5a6a55qE5bqT5YaF5YWz6IGU77yb5LiOIGBzeW1ib2xVdWlkYCDlkIzml7bkvKDlhaXml7bku6XmnKzlrZfmrrXkuLrlh4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2w/OiBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4OwpgYGAKCiMjIyBzeW1ib2xzCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uLnN5bWJvbHMgcHJvcGVydHkKCue7keWumueahOWFqOmDqOespuWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbHM/OiBBcnJheTxJTElCX0RldmljZVN5bWJvbEFzc29jaWF0aW9uSXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK5LiOIGBzeW1ib2xgIC8gYHN5bWJvbFV1aWRgIOWQjOaXtue7meWHuuaXtuS7peacrOWtl+auteS4uuWHhu+8m+e6r+aWh+acrOmhue+8iOWPque7mSBgbmFtZWA8IS0tIC0tPu+8ieWwhuaMieS8mOWFiOW6k+i3r+W+hOWMuemFjQoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIHN5bWJvbHR5cGUKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb24uc3ltYm9sVHlwZSBwcm9wZXJ0eQoK56ym5Y+357G75Z6L77yM5LuF5Zyo5pyq5Lyg5YWlIGBzeW1ib2xgIOS4jiBgc3ltYm9sVXVpZGAg5pe255Sf5pWI77yM5q2k5pe25bCG5Yib5bu66K+l57G75Z6L55qE5paw56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sVHlwZT86IEVMSUJfU3ltYm9sVHlwZTsKYGBgCgojIyMgc3ltYm9sdXVpZAoKIyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbi5zeW1ib2xVdWlkIHByb3BlcnR5CgrlhbPogZTnmoTlt7LmnInnrKblj7cgVVVJRO+8jOS4jiBgZm9vdHByaW50VXVpZGAg5ZCM5pe25Lyg5YWl5pe25LuF5Zyo5LiO5omA5Yib5bu65Zmo5Lu255u45ZCM55qE5bqT5YaF5YWz6IGUCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sVXVpZD86IHN0cmluZzsKYGBgCg==
+# ILIB\_DeviceAssociation interface
+
+器件创建关联参数
+
+## Signature
+
+```typescript
+interface ILIB_DeviceAssociation
+```
+
+## Remarks
+
+如同时传入 `symbol` 与 `symbolUuid`<!-- -->，则以 `symbol` 为准，`footprint` 与 `footprintUuid` 亦是如此； 多绑定字段 `symbols` / `footprints` 优先于 `symbol` / `symbolUuid` / `footprint` / `footprintUuid`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprint?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+_(Optional)_ 关联的已有封装，在 `libraryUuid` 指定的库内关联；与 `footprintUuid` 同时传入时以本字段为准
+
+</td></tr>
+<tr><td>
+
+[footprints?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceFootprintAssociationItem](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 绑定的全部封装
+
+</td></tr>
+<tr><td>
+
+[footprintUuid?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 关联的已有封装 UUID，与 `symbolUuid` 同时传入时仅在与所创建器件相同的库内关联
+
+</td></tr>
+<tr><td>
+
+[imageData?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+File \| Blob
+
+</td><td>
+
+_(Optional)_ 器件图像数据
+
+</td></tr>
+<tr><td>
+
+[model3D?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+_(Optional)_ 关联的已有 3D 模型
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+_(Optional)_ 关联的已有符号，在 `libraryUuid` 指定的库内关联；与 `symbolUuid` 同时传入时以本字段为准
+
+</td></tr>
+<tr><td>
+
+[symbols?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceSymbolAssociationItem](./ILIB_DeviceSymbolAssociationItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 绑定的全部符号
+
+</td></tr>
+<tr><td>
+
+[symbolType?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolType](../enums/ELIB_SymbolType.md)
+
+</td><td>
+
+_(Optional)_ 符号类型，仅在未传入 `symbol` 与 `symbolUuid` 时生效，此时将创建该类型的新符号
+
+</td></tr>
+<tr><td>
+
+[symbolUuid?](./ILIB_DeviceAssociation.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 关联的已有符号 UUID，与 `footprintUuid` 同时传入时仅在与所创建器件相同的库内关联
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprint
+
+# ILIB\_DeviceAssociation.footprint property
+
+关联的已有封装，在 `libraryUuid` 指定的库内关联；与 `footprintUuid` 同时传入时以本字段为准
+
+## Signature
+
+```typescript
+footprint?: ILIB_DeviceAssociationItemIndex;
+```
+
+### footprints
+
+# ILIB\_DeviceAssociation.footprints property
+
+绑定的全部封装
+
+## Signature
+
+```typescript
+footprints?: Array<ILIB_DeviceFootprintAssociationItem>;
+```
+
+## Remarks
+
+与 `footprint` / `footprintUuid` 同时给出时以本字段为准；允许为空数组以显式解绑全部封装
+
+ADD since EDA v5
+
+### footprintuuid
+
+# ILIB\_DeviceAssociation.footprintUuid property
+
+关联的已有封装 UUID，与 `symbolUuid` 同时传入时仅在与所创建器件相同的库内关联
+
+## Signature
+
+```typescript
+footprintUuid?: string;
+```
+
+### imagedata
+
+# ILIB\_DeviceAssociation.imageData property
+
+器件图像数据
+
+## Signature
+
+```typescript
+imageData?: File | Blob;
+```
+
+### model3d
+
+# ILIB\_DeviceAssociation.model3D property
+
+关联的已有 3D 模型
+
+## Signature
+
+```typescript
+model3D?: ILIB_DeviceAssociationItemIndex;
+```
+
+### symbol
+
+# ILIB\_DeviceAssociation.symbol property
+
+关联的已有符号，在 `libraryUuid` 指定的库内关联；与 `symbolUuid` 同时传入时以本字段为准
+
+## Signature
+
+```typescript
+symbol?: ILIB_DeviceAssociationItemIndex;
+```
+
+### symbols
+
+# ILIB\_DeviceAssociation.symbols property
+
+绑定的全部符号
+
+## Signature
+
+```typescript
+symbols?: Array<ILIB_DeviceSymbolAssociationItem>;
+```
+
+## Remarks
+
+与 `symbol` / `symbolUuid` 同时给出时以本字段为准；纯文本项（只给 `name`<!-- -->）将按优先库路径匹配
+
+ADD since EDA v5
+
+### symboltype
+
+# ILIB\_DeviceAssociation.symbolType property
+
+符号类型，仅在未传入 `symbol` 与 `symbolUuid` 时生效，此时将创建该类型的新符号
+
+## Signature
+
+```typescript
+symbolType?: ELIB_SymbolType;
+```
+
+### symboluuid
+
+# ILIB\_DeviceAssociation.symbolUuid property
+
+关联的已有符号 UUID，与 `footprintUuid` 同时传入时仅在与所创建器件相同的库内关联
+
+## Signature
+
+```typescript
+symbolUuid?: string;
+```

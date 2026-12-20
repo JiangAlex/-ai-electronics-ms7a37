@@ -1,1 +1,9 @@
-Ly8gU3RlcCAzYjogc3VtbWFyaXplIG5ldGxpc3QgYXMgZGVzaWduYXRvci5waW4gLT4gbmV0Lgpjb25zdCBuID0gSlNPTi5wYXJzZShhd2FpdCBlZGEuc2NoX05ldGxpc3QuZ2V0TmV0bGlzdCgpKTsKY29uc3Qgb3V0ID0ge307CmZvciAoY29uc3QgW2lkLCBjXSBvZiBPYmplY3QuZW50cmllcyhuLmNvbXBvbmVudHMgfHwge30pKSB7CiAgY29uc3QgZGVzID0gKGMucHJvcHMgJiYgYy5wcm9wcy5EZXNpZ25hdG9yKSB8fCBpZDsKICBjb25zdCBwaW5zID0gT2JqZWN0LmZyb21FbnRyaWVzKE9iamVjdC5lbnRyaWVzKGMucGluSW5mb01hcCB8fCB7fSkubWFwKChbaywgdl0pID0+IFtrLCB2Lm5ldF0pKTsKICBmb3IgKGNvbnN0IFtwaW4sIG5ldF0gb2YgT2JqZWN0LmVudHJpZXMocGlucykpIG91dFtgJHtkZXN9LiR7cGlufWBdID0gbmV0Owp9CnJldHVybiB7IGtleXM6IE9iamVjdC5rZXlzKG4pLCBwaW5OZXRzOiBvdXQsIHNhbXBsZTogSlNPTi5zdHJpbmdpZnkoT2JqZWN0LnZhbHVlcyhuLmNvbXBvbmVudHMgfHwge30pWzBdIHx8IHt9KS5zbGljZSgwLCA0MDApIH07Cg==
+// Step 3b: summarize netlist as designator.pin -> net.
+const n = JSON.parse(await eda.sch_Netlist.getNetlist());
+const out = {};
+for (const [id, c] of Object.entries(n.components || {})) {
+  const des = (c.props && c.props.Designator) || id;
+  const pins = Object.fromEntries(Object.entries(c.pinInfoMap || {}).map(([k, v]) => [k, v.net]));
+  for (const [pin, net] of Object.entries(pins)) out[`${des}.${pin}`] = net;
+}
+return { keys: Object.keys(n), pinNets: out, sample: JSON.stringify(Object.values(n.components || {})[0] || {}).slice(0, 400) };

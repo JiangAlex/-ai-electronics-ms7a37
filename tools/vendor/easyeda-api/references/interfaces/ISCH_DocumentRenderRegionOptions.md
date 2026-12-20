@@ -1,1 +1,120 @@
-IyBJU0NIXF9Eb2N1bWVudFJlbmRlclJlZ2lvbk9wdGlvbnMgaW50ZXJmYWNlCgrljLrln5/muLLmn5PpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Eb2N1bWVudFJlbmRlclJlZ2lvbk9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgojIyBSZW1hcmtzCgrkuI3lhpnnm5jjgIHkuI3lkKvot6/lvoTlj4LmlbDvvIzokL3nm5jnlLHosIPnlKjmlrnoh6rooYznu4TlkIggW+aWh+S7tuezu+e7n+aOpeWPo10oLi4vY2xhc3Nlcy9TWVNfRmlsZVN5c3RlbS5tZCk8IS0tIC0tPu+8myDov5Tlm57nmoQgYHZhbHVlYCDkuLogYEZpbGVgIOWvueixoe+8jOS4jeiDveepv+i/hyBKU09OIOi+ueeVjO+8jOWPquiDveWcqOWQjOS4gOi/m+eoi+WGheebtOaOpeiwg+eUqAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltmb3JtYXQ/XSguL0lTQ0hfRG9jdW1lbnRSZW5kZXJSZWdpb25PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L6T5Ye65qC85byP77yM5pSv5oyBIGBwbmdgIC8gYHN2Z2AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWdpb25dKC4vSVNDSF9Eb2N1bWVudFJlbmRlclJlZ2lvbk9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZVJlZ2lvbl0oLi9JU0NIX1NvdXJjZVJlZ2lvbi5tZCkKCjwvdGQ+PHRkPgoK5riy5p+T5Yy65Z+fCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGg/XSguL0lTQ0hfRG9jdW1lbnRSZW5kZXJSZWdpb25PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5riy5p+T5a695bqm77yM55yB55Wl5pe255Sx5YaF6YOo5oyJ5Yy65Z+f5bC65a+45Yaz5a6a5YiG6L6o546HCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGZvcm1hdAoKIyBJU0NIXF9Eb2N1bWVudFJlbmRlclJlZ2lvbk9wdGlvbnMuZm9ybWF0IHByb3BlcnR5CgrovpPlh7rmoLzlvI/vvIzmlK/mjIEgYHBuZ2AgLyBgc3ZnYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvcm1hdD86IHN0cmluZzsKYGBgCgojIyMgcmVnaW9uCgojIElTQ0hcX0RvY3VtZW50UmVuZGVyUmVnaW9uT3B0aW9ucy5yZWdpb24gcHJvcGVydHkKCua4suafk+WMuuWfnwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlZ2lvbjogSVNDSF9Tb3VyY2VSZWdpb247CmBgYAoKIyMjIHdpZHRoCgojIElTQ0hcX0RvY3VtZW50UmVuZGVyUmVnaW9uT3B0aW9ucy53aWR0aCBwcm9wZXJ0eQoK5riy5p+T5a695bqm77yM55yB55Wl5pe255Sx5YaF6YOo5oyJ5Yy65Z+f5bC65a+45Yaz5a6a5YiG6L6o546HCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg/OiBudW1iZXI7CmBgYAo=
+# ISCH\_DocumentRenderRegionOptions interface
+
+区域渲染选项
+
+## Signature
+
+```typescript
+interface ISCH_DocumentRenderRegionOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+不写盘、不含路径参数，落盘由调用方自行组合 [文件系统接口](../classes/SYS_FileSystem.md)<!-- -->； 返回的 `value` 为 `File` 对象，不能穿过 JSON 边界，只能在同一进程内直接调用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[format?](./ISCH_DocumentRenderRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 输出格式，支持 `png` / `svg`
+
+</td></tr>
+<tr><td>
+
+[region](./ISCH_DocumentRenderRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_SourceRegion](./ISCH_SourceRegion.md)
+
+</td><td>
+
+渲染区域
+
+</td></tr>
+<tr><td>
+
+[width?](./ISCH_DocumentRenderRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 渲染宽度，省略时由内部按区域尺寸决定分辨率
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### format
+
+# ISCH\_DocumentRenderRegionOptions.format property
+
+输出格式，支持 `png` / `svg`
+
+## Signature
+
+```typescript
+format?: string;
+```
+
+### region
+
+# ISCH\_DocumentRenderRegionOptions.region property
+
+渲染区域
+
+## Signature
+
+```typescript
+region: ISCH_SourceRegion;
+```
+
+### width
+
+# ISCH\_DocumentRenderRegionOptions.width property
+
+渲染宽度，省略时由内部按区域尺寸决定分辨率
+
+## Signature
+
+```typescript
+width?: number;
+```

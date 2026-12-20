@@ -1,1 +1,19 @@
-IyBCT0FSRAoKPiDov5Tlm54gW1NLSUxMLm1kXSguLi9TS0lMTC5tZCkg5YWl5Y+j5paH5qGjCgojIyDpoobln5/mpoLov7AKCkJPQVJEIOaYr+WYieeri+WImyBFREEg5qC85byP5Lit55qE5p2/5a2Q5paH5qGj57G75Z6L77yM55So5LqO566h55CG6aG555uu5Lit55qE5aSa5LiqIFBDQiDmnb/lrZDjgILljIXlkKvmnb/lrZDnmoTlkI3np7DlkozmjpLluo/lsYLnuqfvvIh6SW5kZXjvvInkv6Hmga/vvIzkuIDkuKrlt6XnqIvlj6/ku6XljIXlkKvlpJrkuKogQk9BUkQg5paH5qGj77yM5q+P5LiqIEJPQVJEIOWvueW6lOS4gOS4qiBQQ0Ig6aG16Z2i77yM5pSv5oyB5aSa5p2/6K6+6K6h5Zy65pmv44CCCiMjIOWbvuWFg+e0ouW8lQoKfCDnsbvlnosgfCDnroDov7AgfCDlm77lhYMgfCDlrprkuYkgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtUTUJvYXJkXSguLi9wcmltaXRpdmVzL0JPQVJEL21ldGEubWQpIHwg5p2/5a2QIE1FVEEg57G75Z6LIHwgTUVUQSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvQk9BUkQvbWV0YS5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# BOARD
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+BOARD 是嘉立创 EDA 格式中的板子文档类型，用于管理项目中的多个 PCB 板子。包含板子的名称和排序层级（zIndex）信息，一个工程可以包含多个 BOARD 文档，每个 BOARD 对应一个 PCB 页面，支持多板设计场景。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMBoard](../primitives/BOARD/meta.md) | 板子 META 类型 | META | [详细](../primitives/BOARD/meta.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

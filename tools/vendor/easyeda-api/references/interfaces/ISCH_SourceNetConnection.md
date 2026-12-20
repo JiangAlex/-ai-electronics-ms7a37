@@ -1,1 +1,142 @@
-IyBJU0NIXF9Tb3VyY2VOZXRDb25uZWN0aW9uIGludGVyZmFjZQoK572R57uc6L+e5o6l54K5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlTmV0Q29ubmVjdGlvbgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGVzaWduYXRvcj9dKC4vSVNDSF9Tb3VyY2VOZXRDb25uZWN0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N5Y+377yI5LuF5Zmo5Lu26L+e5o6l54K55pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluTnVtYmVyP10oLi9JU0NIX1NvdXJjZU5ldENvbm5lY3Rpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrlj7fvvIjku4Xlmajku7blvJXohJrov57mjqXngrnmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JU0NIX1NvdXJjZU5ldENvbm5lY3Rpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGU/XSguL0lTQ0hfU291cmNlTmV0Q29ubmVjdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi/nuaOpeeCueexu+Wei++8jOWmgiBgTmV0RmxhZ2A8IS0tIC0tPu+8iOS7hee9kee7nOespuWPt+i/nuaOpeeCueaQuuW4pu+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXNpZ25hdG9yCgojIElTQ0hcX1NvdXJjZU5ldENvbm5lY3Rpb24uZGVzaWduYXRvciBwcm9wZXJ0eQoK5L2N5Y+377yI5LuF5Zmo5Lu26L+e5o6l54K55pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzaWduYXRvcj86IHN0cmluZzsKYGBgCgojIyMgcGlubnVtYmVyCgojIElTQ0hcX1NvdXJjZU5ldENvbm5lY3Rpb24ucGluTnVtYmVyIHByb3BlcnR5CgrlvJXohJrlj7fvvIjku4Xlmajku7blvJXohJrov57mjqXngrnmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5OdW1iZXI/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX1NvdXJjZU5ldENvbm5lY3Rpb24ucHJpbWl0aXZlSWQgcHJvcGVydHkKCuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAoKIyMjIHR5cGUKCiMgSVNDSFxfU291cmNlTmV0Q29ubmVjdGlvbi50eXBlIHByb3BlcnR5Cgrov57mjqXngrnnsbvlnovvvIzlpoIgYE5ldEZsYWdgPCEtLSAtLT7vvIjku4XnvZHnu5znrKblj7fov57mjqXngrnmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlPzogc3RyaW5nOwpgYGAK
+# ISCH\_SourceNetConnection interface
+
+网络连接点
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetConnection
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator?](./ISCH_SourceNetConnection.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号（仅器件连接点携带）
+
+</td></tr>
+<tr><td>
+
+[pinNumber?](./ISCH_SourceNetConnection.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 引脚号（仅器件引脚连接点携带）
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourceNetConnection.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+<tr><td>
+
+[type?](./ISCH_SourceNetConnection.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 连接点类型，如 `NetFlag`<!-- -->（仅网络符号连接点携带）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourceNetConnection.designator property
+
+位号（仅器件连接点携带）
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### pinnumber
+
+# ISCH\_SourceNetConnection.pinNumber property
+
+引脚号（仅器件引脚连接点携带）
+
+## Signature
+
+```typescript
+pinNumber?: string;
+```
+
+### primitiveid
+
+# ISCH\_SourceNetConnection.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### type
+
+# ISCH\_SourceNetConnection.type property
+
+连接点类型，如 `NetFlag`<!-- -->（仅网络符号连接点携带）
+
+## Signature
+
+```typescript
+type?: string;
+```

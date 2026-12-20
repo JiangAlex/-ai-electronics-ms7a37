@@ -1,1 +1,73 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJjb2xvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWtl+S9k+minOiJsu+8mmBcIiNSUkdHQkJcImAg5Y2B5YWt6L+b5Yi26Imy5YC877ybbnVsbCDooajnpLrph4fnlKjkuLvpopjpu5jorqToibIiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJmaWxsQ29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlrZfkvZPog4zmma/oibLvvJpgXCIjUlJHR0JCXCJgIOWNgeWFrei/m+WItuiJsuWAvO+8m251bGwg6KGo56S65peg6IOM5pmvIC8g6YeH55So5Li76aKY6buY6K6kXG5cbuKaoO+4jyAqKuivreS5iemaj+Wuv+S4u+iAjOWPmCoq77ya5Y+q5pyJICoqVEFCTEUg5Y2V5YWD5qC8KirkuIrnmoTlroPmiY3mmK/nnJ/mraPnmoTog4zmma/oibLvvJtcbuWcqCBURVhUIC8gQVRUUiDkuIrlroPkuI4gYGNvbG9yYCDlkIzmupDvvIjlkIzkuIDkuKrpopzoibLlrZfmrrXvvInvvIzkuJQqKuino+eggeerr+agueacrOS4jeivu+WugyoqXG7vvIjlj6ror7sgYGNvbG9yYO+8ie+8jOS4jeimgeaKiuWug+W9k+eLrOeri+Wtl+auteS+nei1luOAgiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImZvbnRGYW1pbHkiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlrZfkvZPlkI3np7AiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJmb250U2l6ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWtl+S9k+Wkp+Wwj++8jOS4juWdkOagh+etieWNleS9jeebuOWQjCIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgInN0cmlrZW91dCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuWKoOWIoOmZpOe6vyIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJib29sZWFuIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJ1bmRlcmxpbmUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbliqDkuIvliJLnur8iLAogICAgICAidHlwZSI6IFsKICAgICAgICAiYm9vbGVhbiIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAiaXRhbGljIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5piv5ZCm5pac5L2TIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgImJvb2xlYW4iLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImZvbnRXZWlnaHQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbliqDnspciLAogICAgICAidHlwZSI6IFsKICAgICAgICAiYm9vbGVhbiIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJjb2xvciIsCiAgICAiZmlsbENvbG9yIiwKICAgICJmb250RmFtaWx5IiwKICAgICJmb250U2l6ZSIsCiAgICAic3RyaWtlb3V0IiwKICAgICJ1bmRlcmxpbmUiLAogICAgIml0YWxpYyIsCiAgICAiZm9udFdlaWdodCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLlrZfkvZPmoLflvI/ln7rnoYDlrZfmrrUiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "color": {
+      "description": "字体颜色：`\"#RRGGBB\"` 十六进制色值；null 表示采用主题默认色",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fillColor": {
+      "description": "字体背景色：`\"#RRGGBB\"` 十六进制色值；null 表示无背景 / 采用主题默认\n\n⚠️ **语义随宿主而变**：只有 **TABLE 单元格**上的它才是真正的背景色；\n在 TEXT / ATTR 上它与 `color` 同源（同一个颜色字段），且**解码端根本不读它**\n（只读 `color`），不要把它当独立字段依赖。",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontFamily": {
+      "description": "字体名称",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontSize": {
+      "description": "字体大小，与坐标等单位相同",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "strikeout": {
+      "description": "是否加删除线",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "underline": {
+      "description": "是否加下划线",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "italic": {
+      "description": "是否斜体",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "fontWeight": {
+      "description": "是否加粗",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "color",
+    "fillColor",
+    "fontFamily",
+    "fontSize",
+    "strikeout",
+    "underline",
+    "italic",
+    "fontWeight"
+  ],
+  "description": "字体样式基础字段"
+}

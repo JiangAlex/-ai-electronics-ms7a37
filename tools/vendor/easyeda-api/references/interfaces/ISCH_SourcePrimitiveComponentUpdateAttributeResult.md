@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVSZXN1bHQgaW50ZXJmYWNlCgrlmajku7blsZ7mgKfkv67mlLnnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVSZXN1bHQgZXh0ZW5kcyBJU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdApgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2tleV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZUF0dHJpYnV0ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bGe5oCn6ZSuCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGtleQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVSZXN1bHQua2V5IHByb3BlcnR5CgrlsZ7mgKfplK4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAprZXk6IHN0cmluZzsKYGBgCg==
+# ISCH\_SourcePrimitiveComponentUpdateAttributeResult interface
+
+器件属性修改结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentUpdateAttributeResult extends ISCH_SourcePrimitiveResult
+```
+**Extends:** [ISCH\_SourcePrimitiveResult](./ISCH_SourcePrimitiveResult.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[key](./ISCH_SourcePrimitiveComponentUpdateAttributeResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+属性键
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### key
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeResult.key property
+
+属性键
+
+## Signature
+
+```typescript
+key: string;
+```

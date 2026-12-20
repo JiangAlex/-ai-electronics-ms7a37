@@ -1,1 +1,15 @@
-IyBUUGFuZWxQb2x5IOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJQT0xZIiwidGlja2V0IjoyLCJpZCI6ImU3OWIzNDJlMDEwNTE1ZjllIn18fHsiZ3JvdXBJZCI6IjAiLCJsYXllciI6MSwicm90YXRpb24iOjAsInN0cm9rZVdpZHRoIjozLjkzNzAwNzg3NDAxNTc0OCwic3Ryb2tlU3R5bGUiOiJTT0xJRCIsInN0cm9rZUNvbG9yIjoiIzAwMDAwMCIsImZpbGxDb2xvciI6IiIsIm9wYWNpdHkiOjEsImF1dG9DbG9zZSI6ZmFsc2UsInBsb3lzIjpbWyJNIiwyMzcuNDAyLDE4NjQuOTYxLCJBIiwyMjcuNDYyOTUxNjczMjc1NDYsMjI3LjQ2Mjk1MTY3MzI3NTQ2LDAsMSwxLDUyOS45MjEsMTUyNy45NTNdXSwiZGlzcGxheUZpbGwiOnRydWUsImRpc3BsYXlTdHJva2UiOnRydWUsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MSwidmFsaWQiOnRydWUsInZpc2libGUiOnRydWUsImNvdmVyIjoxLCJuYW1lIjoiIiwidHJhbnNTY29wZSI6IlBSSU5UJkNPVkVSIiwidHJhbnNQcmludCI6MCwidHJhbnNXaGl0ZSI6MCwibWF0cml4IjpbMSwwLDAsMCwxLDBdfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBBTkVMIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BBTkVMLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUEFORUwvcG9seS5tZCkKCg==
+# TPanelPoly 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"POLY","ticket":2,"id":"e79b342e010515f9e"}||{"groupId":"0","layer":1,"rotation":0,"strokeWidth":3.937007874015748,"strokeStyle":"SOLID","strokeColor":"#000000","fillColor":"","opacity":1,"autoClose":false,"ploys":[["M",237.402,1864.961,"A",227.46295167327546,227.46295167327546,0,1,1,529.921,1527.953]],"displayFill":true,"displayStroke":true,"locked":false,"zIndex":1,"valid":true,"visible":true,"cover":1,"name":"","transScope":"PRINT&COVER","transPrint":0,"transWhite":0,"matrix":[1,0,0,0,1,0]}
+```
+
+## 返回文档
+
+- [返回 PANEL 汇总](../../documents/PANEL.md)
+- [查看图元定义](../../primitives/PANEL/poly.md)
+

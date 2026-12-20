@@ -1,1 +1,13 @@
-IyBJU1lTXF9FeHRlbnNpb25FeHRlcm5hbEFwaUluZGV4IGludGVyZmFjZQoKZXh0ZXJuYWwgQVBJIOaJgeW5s+e0ouW8le+8iOaMieWRveWQjeepuumXtOWIhue7hO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX0V4dGVuc2lvbkV4dGVybmFsQXBpSW5kZXgKYGBgCgojIyBSZW1hcmtzCgrplK7nu5PmnoTvvJpuYW1lc3BhY2UgLTwhLS0gLS0+Jmd0OyBhcGlOYW1lIC08IS0tIC0tPiZndDsg5rOo5YaM6ICF5YiX6KGo77yI5oyJIHByaW9yaXR5IOWNh+W6j++8iSDkvr/kuo7osIPnlKjml7YgTygxKSDmn6Xmib7lubbmjInkvJjlhYjnuqflj5bnrKzkuIDkuKrvvIjmnIDml6nms6jlhozkvJjlhYjvvIk=
+# ISYS\_ExtensionExternalApiIndex interface
+
+external API 扁平索引（按命名空间分组）
+
+## Signature
+
+```typescript
+interface ISYS_ExtensionExternalApiIndex
+```
+
+## Remarks
+
+键结构：namespace -<!-- -->&gt; apiName -<!-- -->&gt; 注册者列表（按 priority 升序） 便于调用时 O(1) 查找并按优先级取第一个（最早注册优先）

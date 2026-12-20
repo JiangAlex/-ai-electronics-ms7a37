@@ -1,1 +1,156 @@
-IyBJUE5MXF9MYXllclNjaGVtZSBpbnRlcmZhY2UKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zu+5bGC5pa55qGICgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfTGF5ZXJTY2hlbWUKYGBgCgojIyBSZW1hcmtzCgrkuIDlpZfjgIzlk6rkupvlsYLlj6/op4HjgIHlk6rkupvlsYLplIHlrprjgIHlvZPliY3mv4DmtLvlk6rlsYLjgI3nmoTnu4TlkIjvvIzliIfmjaLmlrnmoYjlsLHkuIDmrKHmgKfmiorov5nkuInnsbvnirbmgIHmjaLmjokKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGFiZWxdKC4vSVBOTF9MYXllclNjaGVtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBOTFxfTGF5ZXJGaXhlZFNjaGVtZV0oLi4vZW51bXMvRVBOTF9MYXllckZpeGVkU2NoZW1lLm1kKSBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDmlrnmoYjmoIfor4bvvIjlm7rlrprmlrnmoYjmnprkuL7vvIzmiJboh6rlrprkuYnmlrnmoYjlkI3np7DvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlXSguL0lQTkxfTGF5ZXJTY2hlbWUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVyTW9kZV0oLi4vZW51bXMvRVBOTF9MYXllck1vZGUubWQpCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5pa55qGI5qih5byPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUE5MX0xheWVyU2NoZW1lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaWueahiOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29wdGlvbnNdKC4vSVBOTF9MYXllclNjaGVtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVBOTFxfTGF5ZXJTY2hlbWVPcHRpb25dKC4vSVBOTF9MYXllclNjaGVtZU9wdGlvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlkITlm77lsYLnirbmgIEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGFiZWwKCiMgSVBOTFxfTGF5ZXJTY2hlbWUubGFiZWwgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5pa55qGI5qCH6K+G77yI5Zu65a6a5pa55qGI5p6a5Li+77yM5oiW6Ieq5a6a5LmJ5pa55qGI5ZCN56ew77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGFiZWw6IEVQTkxfTGF5ZXJGaXhlZFNjaGVtZSB8IHN0cmluZzsKYGBgCgojIyMgbW9kZQoKIyBJUE5MXF9MYXllclNjaGVtZS5tb2RlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaWueahiOaooeW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGU6IEVQTkxfTGF5ZXJNb2RlOwpgYGAKCiMjIyBuYW1lCgojIElQTkxcX0xheWVyU2NoZW1lLm5hbWUgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5pa55qGI5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBvcHRpb25zCgojIElQTkxcX0xheWVyU2NoZW1lLm9wdGlvbnMgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5ZCE5Zu+5bGC54q25oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3B0aW9uczogQXJyYXk8SVBOTF9MYXllclNjaGVtZU9wdGlvbj47CmBgYAo=
+# IPNL\_LayerScheme interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层方案
+
+## Signature
+
+```typescript
+interface IPNL_LayerScheme
+```
+
+## Remarks
+
+一套「哪些层可见、哪些层锁定、当前激活哪层」的组合，切换方案就一次性把这三类状态换掉
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[label](./IPNL_LayerScheme.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerFixedScheme](../enums/EPNL_LayerFixedScheme.md) \| string
+
+</td><td>
+
+**_(ALPHA)_** 方案标识（固定方案枚举，或自定义方案名称）
+
+</td></tr>
+<tr><td>
+
+[mode](./IPNL_LayerScheme.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerMode](../enums/EPNL_LayerMode.md)
+
+</td><td>
+
+**_(ALPHA)_** 方案模式
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_LayerScheme.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 方案名称
+
+</td></tr>
+<tr><td>
+
+[options](./IPNL_LayerScheme.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPNL\_LayerSchemeOption](./IPNL_LayerSchemeOption.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_** 各图层状态
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### label
+
+# IPNL\_LayerScheme.label property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+方案标识（固定方案枚举，或自定义方案名称）
+
+## Signature
+
+```typescript
+label: EPNL_LayerFixedScheme | string;
+```
+
+### mode
+
+# IPNL\_LayerScheme.mode property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+方案模式
+
+## Signature
+
+```typescript
+mode: EPNL_LayerMode;
+```
+
+### name
+
+# IPNL\_LayerScheme.name property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+方案名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### options
+
+# IPNL\_LayerScheme.options property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+各图层状态
+
+## Signature
+
+```typescript
+options: Array<IPNL_LayerSchemeOption>;
+```

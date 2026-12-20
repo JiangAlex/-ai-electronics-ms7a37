@@ -1,1 +1,115 @@
-IyBEcmFnU29ydENvbmZpZyBpbnRlcmZhY2UKCuaLluaLveaOkuW6j+mFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBEcmFnU29ydENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGFuZGxlP10oLi9EcmFnU29ydENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonZHJhZy1jb2x1bW4nIFx8ICdyb3cnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmi5bmi73miYvmn4TlvaLlvI/vvJrni6znq4vmi5bmi73liJcgLyDmlbTooYzmi5bmi73vvIzpu5jorqQgJ2RyYWctY29sdW1uJwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uRHJhZ0VuZD9dKC4vRHJhZ1NvcnRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgZnJvbUluZGljZXM6IG51bWJlciBcfCBudW1iZXJcW1xdOyB0b0luZGV4OiBudW1iZXI7IGN1cnJlbnRJbmRpY2VzOiBudW1iZXIgXHwgbnVtYmVyXFtcXSB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmi5bmi73mjpLluo/nu5PmnZ/pgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93RHJhZ0ljb24/XSguL0RyYWdTb3J0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuaYvuekuuaLluaLveWbvuagh++8jOm7mOiupCB0cnVlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGhhbmRsZQoKIyBEcmFnU29ydENvbmZpZy5oYW5kbGUgcHJvcGVydHkKCuaLluaLveaJi+afhOW9ouW8j++8mueLrOeri+aLluaLveWIlyAvIOaVtOihjOaLluaLve+8jOm7mOiupCAnZHJhZy1jb2x1bW4nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGFuZGxlPzogJ2RyYWctY29sdW1uJyB8ICdyb3cnOwpgYGAKCiMjIyBvbmRyYWdlbmQKCiMgRHJhZ1NvcnRDb25maWcub25EcmFnRW5kIHByb3BlcnR5Cgrmi5bmi73mjpLluo/nu5PmnZ/pgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkRyYWdFbmQ/OiAoaW5mbzogeyBmcm9tSW5kaWNlczogbnVtYmVyIHwgbnVtYmVyW107IHRvSW5kZXg6IG51bWJlcjsgY3VycmVudEluZGljZXM6IG51bWJlciB8IG51bWJlcltdIH0pID0+IHZvaWQ7CmBgYAoKIyMjIHNob3dkcmFnaWNvbgoKIyBEcmFnU29ydENvbmZpZy5zaG93RHJhZ0ljb24gcHJvcGVydHkKCuaYr+WQpuaYvuekuuaLluaLveWbvuagh++8jOm7mOiupCB0cnVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd0RyYWdJY29uPzogYm9vbGVhbjsKYGBgCg==
+# DragSortConfig interface
+
+拖拽排序配置
+
+## Signature
+
+```typescript
+interface DragSortConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[handle?](./DragSortConfig.md)
+
+</td><td>
+
+</td><td>
+
+'drag-column' \| 'row'
+
+</td><td>
+
+_(Optional)_ 拖拽手柄形式：独立拖拽列 / 整行拖拽，默认 'drag-column'
+
+</td></tr>
+<tr><td>
+
+[onDragEnd?](./DragSortConfig.md)
+
+</td><td>
+
+</td><td>
+
+(info: { fromIndices: number \| number\[\]; toIndex: number; currentIndices: number \| number\[\] }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 拖拽排序结束通知
+
+</td></tr>
+<tr><td>
+
+[showDragIcon?](./DragSortConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示拖拽图标，默认 true
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### handle
+
+# DragSortConfig.handle property
+
+拖拽手柄形式：独立拖拽列 / 整行拖拽，默认 'drag-column'
+
+## Signature
+
+```typescript
+handle?: 'drag-column' | 'row';
+```
+
+### ondragend
+
+# DragSortConfig.onDragEnd property
+
+拖拽排序结束通知
+
+## Signature
+
+```typescript
+onDragEnd?: (info: { fromIndices: number | number[]; toIndex: number; currentIndices: number | number[] }) => void;
+```
+
+### showdragicon
+
+# DragSortConfig.showDragIcon property
+
+是否显示拖拽图标，默认 true
+
+## Signature
+
+```typescript
+showDragIcon?: boolean;
+```

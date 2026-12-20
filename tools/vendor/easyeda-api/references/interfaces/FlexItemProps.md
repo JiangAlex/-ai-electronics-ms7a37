@@ -1,1 +1,116 @@
-IyBGbGV4SXRlbVByb3BzIGludGVyZmFjZQoKRmxleCDlrZDpobnvvJpGbGV4IOW4g+WxgOS4reeahOWNleS4quWtkOWFg+e0oAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBGbGV4SXRlbVByb3BzIGV4dGVuZHMgU3R5bGVQcm9wcwpgYGAKKipFeHRlbmRzOioqIFtTdHlsZVByb3BzXSguL1N0eWxlUHJvcHMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoaWxkcmVuP10oLi9GbGV4SXRlbVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hpbGQgbm9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZsZXhSYXRpbz9dKC4vRmxleEl0ZW1Qcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEZsZXggcmF0aW8gKGZsZXggZ3JvdyBmYWN0b3IpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25DbGljaz9dKC4vRmxleEl0ZW1Qcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnlh7vlrZDpobnml7bop6blj5EKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW4KCiMgRmxleEl0ZW1Qcm9wcy5jaGlsZHJlbiBwcm9wZXJ0eQoKQ2hpbGQgbm9kZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuPzogYW55OwpgYGAKCiMjIyBmbGV4cmF0aW8KCiMgRmxleEl0ZW1Qcm9wcy5mbGV4UmF0aW8gcHJvcGVydHkKCkZsZXggcmF0aW8gKGZsZXggZ3JvdyBmYWN0b3IpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmxleFJhdGlvPzogbnVtYmVyOwpgYGAKCiMjIyBvbmNsaWNrCgojIEZsZXhJdGVtUHJvcHMub25DbGljayBwcm9wZXJ0eQoK54K55Ye75a2Q6aG55pe26Kem5Y+RCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DbGljaz86ICgpID0+IHZvaWQ7CmBgYAo=
+# FlexItemProps interface
+
+Flex 子项：Flex 布局中的单个子元素
+
+## Signature
+
+```typescript
+interface FlexItemProps extends StyleProps
+```
+**Extends:** [StyleProps](./StyleProps.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./FlexItemProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Child node
+
+</td></tr>
+<tr><td>
+
+[flexRatio?](./FlexItemProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Flex ratio (flex grow factor)
+
+</td></tr>
+<tr><td>
+
+[onClick?](./FlexItemProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击子项时触发
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# FlexItemProps.children property
+
+Child node
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### flexratio
+
+# FlexItemProps.flexRatio property
+
+Flex ratio (flex grow factor)
+
+## Signature
+
+```typescript
+flexRatio?: number;
+```
+
+### onclick
+
+# FlexItemProps.onClick property
+
+点击子项时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```

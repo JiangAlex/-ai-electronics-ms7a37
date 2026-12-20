@@ -1,1 +1,88 @@
-IyBJU0NIXF9Bc3NlbWJseVZhcmlhbnRzQ29uZmlnIGludGVyZmFjZQoK6KOF6YWN5L2T5Y+Y6YeP6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfQXNzZW1ibHlWYXJpYW50c0NvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbdGV4dF0oLi9JU0NIX0Fzc2VtYmx5VmFyaWFudHNDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaYvuekuuaWh+acrAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlXSguL0lTQ0hfQXNzZW1ibHlWYXJpYW50c0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6YWN572u5YC8Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHRleHQKCiMgSVNDSFxfQXNzZW1ibHlWYXJpYW50c0NvbmZpZy50ZXh0IHByb3BlcnR5CgrmmL7npLrmlofmnKwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0OiBzdHJpbmc7CmBgYAoKIyMjIHZhbHVlCgojIElTQ0hcX0Fzc2VtYmx5VmFyaWFudHNDb25maWcudmFsdWUgcHJvcGVydHkKCumFjee9ruWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlOiBzdHJpbmc7CmBgYAo=
+# ISCH\_AssemblyVariantsConfig interface
+
+装配体变量配置
+
+## Signature
+
+```typescript
+interface ISCH_AssemblyVariantsConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[text](./ISCH_AssemblyVariantsConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+显示文本
+
+</td></tr>
+<tr><td>
+
+[value](./ISCH_AssemblyVariantsConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+配置值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### text
+
+# ISCH\_AssemblyVariantsConfig.text property
+
+显示文本
+
+## Signature
+
+```typescript
+text: string;
+```
+
+### value
+
+# ISCH\_AssemblyVariantsConfig.value property
+
+配置值
+
+## Signature
+
+```typescript
+value: string;
+```

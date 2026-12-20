@@ -1,1 +1,62 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEb3dubG9hZCBvZmZpY2lhbCBHU004SyB0ZXN0IGFuZCBNQVRILTUwMCwgc2FtcGxlIE4gZWFjaCB3aXRoIGEgZml4ZWQgc2VlZC4KClNvdXJjZXMgKG9mZmljaWFsIG9ubHkpOgogIEdTTThLICAgOiBnaXRodWIuY29tL29wZW5haS9ncmFkZS1zY2hvb2wtbWF0aCAgKHRlc3QuanNvbmwpCiAgTUFUSC01MDA6IGh1Z2dpbmdmYWNlLmNvL2RhdGFzZXRzL0h1Z2dpbmdGYWNlSDQvTUFUSC01MDAgKHRlc3QuanNvbmwpCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IHJhbmRvbQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmltcG9ydCByZXF1ZXN0cwoKSEVSRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKU09VUkNFUyA9IHsKICAgICJnc204ayI6ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vb3BlbmFpL2dyYWRlLXNjaG9vbC1tYXRoL21hc3Rlci9ncmFkZV9zY2hvb2xfbWF0aC9kYXRhL3Rlc3QuanNvbmwiLAogICAgIm1hdGg1MDAiOiAiaHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9IdWdnaW5nRmFjZUg0L01BVEgtNTAwL3Jlc29sdmUvbWFpbi90ZXN0Lmpzb25sIiwKfQoKCmRlZiBsb2FkKHVybCk6CiAgICByID0gcmVxdWVzdHMuZ2V0KHVybCwgdGltZW91dD02MCkKICAgIHIucmFpc2VfZm9yX3N0YXR1cygpCiAgICByb3dzID0gW2pzb24ubG9hZHMobGluZSkgZm9yIGxpbmUgaW4gci50ZXh0LnNwbGl0bGluZXMoKSBpZiBsaW5lLnN0cmlwKCldCiAgICByZXR1cm4gcm93cywgaGFzaGxpYi5zaGEyNTYoci5jb250ZW50KS5oZXhkaWdlc3QoKQoKCmRlZiBnc204a19pdGVtKGksIHJvdyk6CiAgICByZXR1cm4geyJpZCI6IGYiR3tpOjAyZH0iLCAidHlwZSI6ICJnc204ayIsICJxdWVzdGlvbiI6IHJvd1sicXVlc3Rpb24iXSwKICAgICAgICAgICAgImFuc3dlciI6IHJvd1siYW5zd2VyIl0uc3BsaXQoIiMjIyMiKVstMV0uc3RyaXAoKS5yZXBsYWNlKCIsIiwgIiIpfQoKCmRlZiBtYXRoX2l0ZW0oaSwgcm93KToKICAgIHJldHVybiB7ImlkIjogZiJNe2k6MDJkfSIsICJ0eXBlIjogIm1hdGgiLCAicXVlc3Rpb24iOiByb3dbInByb2JsZW0iXSwKICAgICAgICAgICAgImFuc3dlciI6IHJvd1siYW5zd2VyIl0sICJsZXZlbCI6IHJvdy5nZXQoImxldmVsIiksICJzdWJqZWN0Ijogcm93LmdldCgic3ViamVjdCIpfQoKCmRlZiBtYWluKCk6CiAgICBhcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1uIiwgdHlwZT1pbnQsIGRlZmF1bHQ9MzApCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tc2VlZCIsIHR5cGU9aW50LCBkZWZhdWx0PTQyKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW91dCIsIGRlZmF1bHQ9c3RyKEhFUkUgLyAiZGF0YSIpKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgb3V0ID0gUGF0aChhLm91dCkKICAgIG91dC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBtZXRhID0geyJzZWVkIjogYS5zZWVkLCAibiI6IGEubiwgInNvdXJjZXMiOiB7fX0KICAgIGZvciBuYW1lLCB1cmwgaW4gU09VUkNFUy5pdGVtcygpOgogICAgICAgIHJvd3MsIGRpZ2VzdCA9IGxvYWQodXJsKQogICAgICAgIGlkeCA9IHNvcnRlZChyYW5kb20uUmFuZG9tKGEuc2VlZCkuc2FtcGxlKHJhbmdlKGxlbihyb3dzKSksIGEubikpCiAgICAgICAgbWFrZSA9IGdzbThrX2l0ZW0gaWYgbmFtZSA9PSAiZ3NtOGsiIGVsc2UgbWF0aF9pdGVtCiAgICAgICAgaXRlbXMgPSBbZGljdChtYWtlKGsgKyAxLCByb3dzW2pdKSwgc3JjX2luZGV4PWopIGZvciBrLCBqIGluIGVudW1lcmF0ZShpZHgpXQogICAgICAgIChvdXQgLyBmIntuYW1lfV97YS5ufS5qc29ubCIpLndyaXRlX3RleHQoCiAgICAgICAgICAgICIiLmpvaW4oanNvbi5kdW1wcyh4LCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIiBmb3IgeCBpbiBpdGVtcykpCiAgICAgICAgbWV0YVsic291cmNlcyJdW25hbWVdID0geyJ1cmwiOiB1cmwsICJzaGEyNTYiOiBkaWdlc3QsICJ0b3RhbCI6IGxlbihyb3dzKSwgImluZGljZXMiOiBpZHh9CiAgICAgICAgcHJpbnQoZiJ7bmFtZX06IHtsZW4ocm93cyl9IHJvd3MsIHNhbXBsZWQge2Eubn0iKQogICAgKG91dCAvICJzb3VyY2VzLmpzb24iKS53cml0ZV90ZXh0KGpzb24uZHVtcHMobWV0YSwgaW5kZW50PTIpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Download official GSM8K test and MATH-500, sample N each with a fixed seed.
+
+Sources (official only):
+  GSM8K   : github.com/openai/grade-school-math  (test.jsonl)
+  MATH-500: huggingface.co/datasets/HuggingFaceH4/MATH-500 (test.jsonl)
+"""
+import argparse
+import hashlib
+import json
+import random
+from pathlib import Path
+
+import requests
+
+HERE = Path(__file__).resolve().parent
+SOURCES = {
+    "gsm8k": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "math500": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/main/test.jsonl",
+}
+
+
+def load(url):
+    r = requests.get(url, timeout=60)
+    r.raise_for_status()
+    rows = [json.loads(line) for line in r.text.splitlines() if line.strip()]
+    return rows, hashlib.sha256(r.content).hexdigest()
+
+
+def gsm8k_item(i, row):
+    return {"id": f"G{i:02d}", "type": "gsm8k", "question": row["question"],
+            "answer": row["answer"].split("####")[-1].strip().replace(",", "")}
+
+
+def math_item(i, row):
+    return {"id": f"M{i:02d}", "type": "math", "question": row["problem"],
+            "answer": row["answer"], "level": row.get("level"), "subject": row.get("subject")}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n", type=int, default=30)
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--out", default=str(HERE / "data"))
+    a = ap.parse_args()
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    meta = {"seed": a.seed, "n": a.n, "sources": {}}
+    for name, url in SOURCES.items():
+        rows, digest = load(url)
+        idx = sorted(random.Random(a.seed).sample(range(len(rows)), a.n))
+        make = gsm8k_item if name == "gsm8k" else math_item
+        items = [dict(make(k + 1, rows[j]), src_index=j) for k, j in enumerate(idx)]
+        (out / f"{name}_{a.n}.jsonl").write_text(
+            "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in items))
+        meta["sources"][name] = {"url": url, "sha256": digest, "total": len(rows), "indices": idx}
+        print(f"{name}: {len(rows)} rows, sampled {a.n}")
+    (out / "sources.json").write_text(json.dumps(meta, indent=2))
+
+
+if __name__ == "__main__":
+    main()

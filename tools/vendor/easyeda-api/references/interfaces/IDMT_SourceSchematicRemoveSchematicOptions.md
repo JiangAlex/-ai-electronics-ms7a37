@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNPcHRpb25zIGludGVyZmFjZQoK5Yig6Zmk5Y6f55CG5Zu+6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlU2NoZW1hdGljUmVtb3ZlU2NoZW1hdGljT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlU2NoZW1hdGljUmVtb3ZlU2NoZW1hdGljT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2hlbWF0aWNOYW1lXSguL0lETVRfU291cmNlU2NoZW1hdGljUmVtb3ZlU2NoZW1hdGljT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCH5Y6f55CG5Zu+5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCgojIyMgc2NoZW1hdGljbmFtZQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNPcHRpb25zLnNjaGVtYXRpY05hbWUgcHJvcGVydHkKCuebruagh+WOn+eQhuWbvuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY05hbWU6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceSchematicRemoveSchematicOptions interface
+
+删除原理图选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicRemoveSchematicOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[projectId](./IDMT_SourceSchematicRemoveSchematicOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicRemoveSchematicOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### projectid
+
+# IDMT\_SourceSchematicRemoveSchematicOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicRemoveSchematicOptions.schematicName property
+
+目标原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

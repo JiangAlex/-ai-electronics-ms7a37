@@ -1,1 +1,29 @@
-IyBFU3Ryb2tlU3R5bGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrnur/lnosKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFNPTElEYCB8IHN0cmluZyB8IOWunue6vyB8CnwgYFNIT1JUX0RBU0hgIHwgc3RyaW5nIHwg55+t5YiS57q/IHwKfCBgRE9UYCB8IHN0cmluZyB8IOeCuee6vyB8CnwgYERPVF9EQVNIYCB8IHN0cmluZyB8IOeCueWIkue6vyB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1zdHJva2Utc3R5bGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXN0cm9rZS1zdHlsZS5tZCkKCg==
+# EStrokeStyle
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+线型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SOLID` | string | 实线 |
+| `SHORT_DASH` | string | 短划线 |
+| `DOT` | string | 点线 |
+| `DOT_DASH` | string | 点划线 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-stroke-style.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-stroke-style.md)
+

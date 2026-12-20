@@ -1,1 +1,261 @@
-IyDlhbHnlKjlhYPku7bluqvoiIfos4fmlpnluqvmnrbmp4sgdjEuMAoK5pel5pyf77yaMjAyNi0xMi0xOQrlsI3mh4npl5zljaHvvJpHMe+9nkc1IOmBqeeUqO+8iOaetuani+WxpO+8iQrmsbrnrZbkvp3mk5rvvJoqKkQtMDA0KirvvIhEYXRhc2hlZXQg54K65YWo5Z+f5YWx55So6LOH5rqQ77yJ44CBKipELTAwNSoq77yI6Zu76Lev5ZyW5qih57WE5YyWICsgU1FMaXRlIG1ldGFkYXRh77yJCueLgOaFi++8mioq5bey56K66KqNKirvvIzpnZ7ojYnnqL8KCi0tLQoKIyMgMS4g54K65LuA6bq86YCZ5qij5YGaCgrogIHpl4boo4HnpLrvvIgyMDI2LTEyLTE577yJ77yaCgo+IGRhdGFzaGVldCDlj6/lhbHnlKjvvIzkuI3ku6XlsIjmoYjvvJvogIzpm7vot6/lnJbmmK/lj6/liIblibLmiJDmqKHntYTljJbvvIzmmK/lkKblj6/liKnnlKggc3FsCgrmi4bmiJDlhanlgIvnjajnq4vllY/poYzvvJoKCnwg5ZWP6aGMIHwg562U5qGIIHwg5pys5paH5Lu25bCN5oeJIHwKfC0tLXwtLS18LS0tfAp8IERhdGFzaGVldCDmlL7lk6rvvJ8gfCDmj5DliLDlsIjmoYjkuYvkuIrvvIzorormiJAqKuWFqOWfn+WFseeUqOW6qyoqIHwgwqcy44CBwqczIHwKfCDpm7vot6/lnJbmqKHntYTljJYgKyBTUUwgfCDlj6/ooYzjgIJTUUwg566hKiptZXRhZGF0YSDoiIfpl5zoga8qKu+8jOaqlOahiOS7jeWcqOaqlOahiOezu+e1sSB8IMKnNOOAgcKnNSB8CgoqKuaguOW/g+WOn+WJh++8mlNRTCDkuI3lj5bku6Pljp/lp4vmqpTmoYjjgIIqKgpQREbjgIFFYXN5RURBIOWOn+Wni+aqlOOAgUJPTeOAgVNURVAg5qqU5LiA5b6L55WZ5Zyo5qqU5qGI57O757Wx77yb6LOH5paZ5bqr5Y+q5a2Y44CM6Lev5b6RICsgU0hBLTI1NiArIOeJiOacrCArIOmXnOiBr+OAjeOAggrnkIbnlLHvvJrljp/lp4vmqpTmmK/kuozpgLLkvY3vvI9FREEg5qC85byP77yMU1FMIOWtmOS4jemAsuWOu+S5n+aykuacieaEj+e+qe+8m+ecn+ato+mcgOimgeafpeipoueahOaYr+OAjOmAmeWAi+aWmeiZn+acieWTquS6m+aWh+S7tueJiOacrOOAjeOAjOmAmeWAi+aooee1hOiiq+WTquS6m+WwiOahiOeUqOOAjeOAjDA2MDMg5pS/562W6KaG6JOL546H44CN6YCZ6aGeKirpl5zoga/llY/poYwqKuOAggoKLS0tCgojIyAyLiDnm67pjITntZDmp4sKCmBgYHRleHQKYWktZWxlY3Ryb25pY3MtbXM3YTM3LwrilJzilIDilIAgc2hhcmVkLyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKGkCDlhajln5/lhbHnlKjvvIzkuI3lsazmlrzku7vkvZXllq7kuIDlsIjmoYgK4pSCICAg4pSc4pSA4pSAIHJlZmVyZW5jZS8K4pSCICAg4pSCICAg4pSc4pSA4pSAIGRhdGFzaGVldHMvICAgICAgICAgICAgICAgICAg4oaQIOWFseeUqCBkYXRhc2hlZXQg5pys6auU77yIUERGICsgVFhU77yJCuKUgiAgIOKUgiAgIOKUlOKUgOKUgCBpbmRleGVzLwrilIIgICDilIIgICAgICAg4pSU4pSA4pSAIGRhdGFzaGVldHNfaW5kZXgubWQgICAgICDihpAg5YWx55So5paH5Lu257Si5byV77yI5ZCrIFNIQS0yNTbvvIkK4pSCICAg4pSc4pSA4pSAIG1vZHVsZXMvICAgICAgICAgICAgICAgICAgICAgICAgIOKGkCDlj6/ph43nlKjpm7vot6/mqKHntYTnmoTljp/lp4vmqpQK4pSCICAg4pSc4pSA4pSAIG1ldGFkYXRhLwrilIIgICDilIIgICDilJzilIDilIAgY29tcG9uZW50X2xpYnJhcnkuZGIgICAgICAgICDihpAgU1FMaXRlIOS4u+aqlArilIIgICDilIIgICDilJTilIDilIAgbWlncmF0aW9ucy8K4pSCICAg4pSCICAgICAgIOKUnOKUgOKUgCAwMDFfY29yZS5zcWwgICAgICAgICAgICAg4oaQIHNjaGVtYQrilIIgICDilIIgICAgICAg4pSU4pSA4pSAIDAwMl9zZWVkX3JlZmVyZW5jZS5zcWwgICDihpAg5Y+D6ICD6LOH5paZCuKUgiAgIOKUlOKUgOKUgCBkb2NzLwrilJzilIDilIAgcHJvamVjdHMvCuKUgiAgIOKUlOKUgOKUgCA8cHJvamVjdD4vICAgICAgICAgICAgICAgICAgICAgICDihpAg5bCI5qGI5Y+q5pS+44CM5pys5bCI5qGI54m55pyJ44CN55qE5p2x6KW/CmBgYAoKIyMjIOeVjOe3muimj+WJhwoKfCDlhaflrrkgfCDkvY3nva4gfCDnkIbnlLEgfAp8LS0tfC0tLXwtLS18CnwgRGF0YXNoZWV044CBQXBwIE5vdGXjgIFIVyBHdWlkZWxpbmUgfCBgc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2AgfCDlpJrlsIjmoYjmnIPnlKjliLDlkIzkuIDpoYYgSUMgfAp8IOaooee1hO+8iOmbu+a6kOOAgU1DVSDmoLjlv4PjgIHku4vpnaLvvIkgfCBgc2hhcmVkL21vZHVsZXMvYCB8IOaooee1hOacrOi6q+imgeiDvei3qOWwiOahiOmHjeeUqCB8Cnwg5YWD5Lu2IG1ldGFkYXRh44CB6Zec6IGv44CB54mI5pysIHwgYHNoYXJlZC9tZXRhZGF0YS9jb21wb25lbnRfbGlicmFyeS5kYmAgfCDpnIDopoHmn6XoqaLoiIfntbHoqIggfAp8IOWwiOahiOeJueaciemcgOaxguOAgURFQ0lTSU9OU+OAgUdBVEVT44CB5Y6f55CG5ZyW5Li75qqUIHwgYHByb2plY3RzLzxwcm9qZWN0Pi9gIHwg5bCI5qGI56eB5pyJIHwKCi0tLQoKIyMgMy4gRGF0YXNoZWV0IOWFseeUqOimj+WJhwoKMS4gKirmrbjlsawqKu+8mmRhdGFzaGVldCDlsazmlrzjgIzlhYPku7bjgI3vvIzkuI3lsazmlrzjgIzlsIjmoYjjgI3jgIIKICAg6LOH5paZ5bqr6Zec6IGv6Lev5b6R5pivIGBwcm9qZWN0IOKGkiBjb21wb25lbnQg4oaSIGRhdGFzaGVldGDvvIzkuI3mmK8gYHByb2plY3Qg4oaSIGRhdGFzaGVldGDjgIIKMi4gKirlkb3lkI0qKu+8mmA8a2luZD5fPG1mcj5fPG1wbj5fPHZlcnNpb24+LjxleHQ+YO+8jOS+i+WmggogICBgZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX24xNnI4X3YxLjQucGRmYAozLiAqKue0ouW8lSoq77ya5paw5aKe5oiW5pu05paw5paH5Lu277yM5b+F6aCI5ZyoIGBzaGFyZWQvcmVmZXJlbmNlL2luZGV4ZXMvZGF0YXNoZWV0c19pbmRleC5tZGAg5aKe77yP5pS55LiA5YiX77yM5ZCrIFNIQS0yNTYg6IiH5L6G5rqQ57ay5Z2A44CCCjQuICoq54mI5pysKirvvJrkuI3opobok4vjgILmlrDniYjmlrDlop7mqpTmoYggKyDmlrDlop7ntKLlvJXliJfvvIzoiIrliJfmqJnoqLvjgIzlt7LooqsgWCDlj5bku6PjgI3vvIzos4fmlpnluqsgYGRvY3VtZW50cy5pc19jdXJyZW50PTBgIOS4puaMh+WQkSBgc3VwZXJzZWRlZF9ieWDjgIIKNS4gKirmloflrZfniYgqKu+8mlBERiDoi6XmnInmloflrZfniYjvvIhgLnR4dGDvvInvvIxiYXNlIG5hbWUg5b+F6aCI6IiHIFBERiDlrozlhajnm7jlkIzjgIIKCi0tLQoKIyMgNC4g6Zu76Lev5ZyW5qih57WE5YyWCgojIyMg5qih57WE5a6a576pCgrkuIDlgIvmqKHntYQgPSDkuIDmrrXmnInmmI7norrku4vpnaLjgIHlj6/njajnq4vpqZforYnnmoTpm7vot6/ljYDloYrjgIIKCmBgYHRleHQKTW9kdWxlCuKUnOKUgOKUgCBrZXkgICAgICAgIHBvd2VyLmVzcDMyczNfY29yZSAgICAg77yI5YWo5Z+f5ZSv5LiA77yJCuKUnOKUgOKUgCByZXZpc2lvbiAgIHYwLjEK4pSc4pSA4pSAIHBvcnRzICAgICAgVklOIC8gU1lTXzNWMyAvIEdORCAgICDvvIjku4vpnaLvvIzlsIjmoYjkuYvplpPpnaAgcG9ydCDlsI3mjqXvvIkK4pSU4pSA4pSAIGNvbXBvbmVudHMgQzE9MjJ1RiwgQzI9MTAwbkYgICAgICDvvIjlvJXnlKjlhbHnlKjlhYPku7bluqvvvIkKYGBgCgojIyMg54K65LuA6bq8IHBvcnRzIOW+iOmHjeimgQoK5YWp5YCL5bCI5qGI6KaB55So5ZCM5LiA5qih57WE5pmC77yM5Y+q6KaBICoqcG9ydCDlkI3nqLHoiIfmlrnlkJHkuIDoh7QqKuWwseiDveebtOaOpeWvpuS+i+WMlu+8jArkuI3lv4XopIfoo73lhafpg6jpm7vot6/jgILpgJnmmK/jgIzlj6/ph43nlKjjgI3oiIfjgIzlj6rmmK/opIfoo73osrzkuIrjgI3nmoTlt67liKXjgIIKCmBgYHRleHQKcHJvamVjdF9tb2R1bGVzCiAgcHJvamVjdF9pZCArIGluc3RhbmNlX25hbWUoJ1UxJykgKyBtb2R1bGVfcmV2aXNpb24KYGBgCgpgbW9kdWxlX3JldmlzaW9uYCDopoEgcGluIOS9j++8jOWboOeCuuaooee1hOacg+aUueeJiO+8m+WwiOahiOimgeiDveiqquaYjuOAjOaIkeeUqOeahOaYr+WTquS4gOeJiOOAjeOAggoKIyMjIOaooee1hOeLgOaFiwoKYGBgdGV4dApkcmFmdCDihpIgcmV2aWV3ZWQg4oaSIHJlbGVhc2VkIOKGkiBvYnNvbGV0ZQpgYGAKCmByZWxlYXNlZGAg55qE5qih57WE5omN5YWB6Kix6KKr5paw5bCI5qGI5byV55So44CCYG9ic29sZXRlYCDkuI3liKrpmaTvvIzlj6rmqJnoqJjkuKblgZzmraLmlrDlu7rlvJXnlKjjgIIKCi0tLQoKIyMgNS4gU1FMaXRlIG1ldGFkYXRhIOaetuaniwoKIyMjIOeCuuS7gOm6vOaYryBTUUxpdGUKCi0g5Zau5qmf44CB5Zau5qqU44CB54Sh5Ly65pyN5ZmoIOKGkiDpganlkIjnm67liY3nmoTllq7mqZ/lt6XkvZznq5kKLSDpm7blronoo53vvIjmnKzmqZ/lt7LmnIkgc3FsaXRlMyAzLjQ2LjHvvIkKLSDlj6/niYjmnKzmjqfliLbvvIhzY2hlbWEg55SoIG1pZ3JhdGlvbiDmqpTvvIkKLSDmnKrkvobopoHmnI3li5nljJbvvI/lpJrkurrkuKbooYzmmYLvvIxzY2hlbWEg5Y+v5bmz5ruR5pCs5YiwIFBvc3RncmVTUUwKCuS4jemBuCBQb3N0Z3JlU1FMIOeahOeQhueUse+8muebruWJjeaYr+WWruapn+W3peS9nOermeOAgeWWruS4gOWvq+WFpeiAhe+8jFBvc3RncmVTUUwg5aKe5Yqg6YGL57at5oiQ5pys5Y275rKS5pyJ5bCN5oeJ5pS255uK44CCKirnrYnliLDlh7rnj77lpJrkurrkuKbooYzlr6vlhaXmiJbpnIDopoHntrLot6/mnI3li5nmn6XoqaLvvIzlho3oqZXkvLDpgbfnp7vjgIIqKgoKIyMjIOizh+aWmeihqAoKfCDooaggfCDnlKjpgJQgfAp8LS0tfC0tLXwKfCBgcHJvamVjdHNgIHwg5bCI5qGI55m76KiY77yI6JaE5q6877yM5a+m6Zqb5qqU5qGI5Zyo56OB56Kf77yJIHwKfCBgbWFudWZhY3R1cmVyc2AgfCDoo73pgKDllYYgfAp8IGBjb21wb25lbnRzYCB8IOWFg+S7tuS4u+mrlO+8iOaWmeiZnyA9IOi6q+WIhu+8iSB8CnwgYGNvbXBvbmVudF92ZXJzaW9uc2AgfCDlhYPku7bniYjmnKzvvIhkYXRhc2hlZXQg5L+u6KiC54mI77yJIHwKfCBgZG9jdW1lbnRzYCB8IOS7u+S9leaqlOahiO+8iGRhdGFzaGVldCAvIGFwcCBub3RlIC8gM0QgbW9kZWzigKbvvInlkKsgU0hBLTI1NuOAgeS+hua6kOe2suWdgOOAgeWPluS7o+mXnOS/giB8CnwgYGRhdGFzaGVldHNgIHwg5paH5Lu2IOKGlCDlhYPku7Yg55qE5aSa5bCN5aSa6YCj57WQIHwKfCBgbW9kdWxlc2AgfCDlj6/ph43nlKjpm7vot6/mqKHntYQgfAp8IGBtb2R1bGVfcG9ydHNgIHwg5qih57WE5LuL6Z2iIHwKfCBgbW9kdWxlX2NvbXBvbmVudHNgIHwg5qih57WE5YWn5YWD5Lu277yIcmVmZGVzICsg5pW46YePICsg6KeS6Imy77yJIHwKfCBgcHJvamVjdF9tb2R1bGVzYCB8IOWwiOahiOWvpuS+i+WMluaooee1hO+8iHBpbiByZXZpc2lvbu+8iSB8CnwgYGFydGlmYWN0X3JlbGF0aW9uc2AgfCDpgJrnlKjpl5zoga/vvIh1c2VzIC8gZGVyaXZlZF9mcm9tIC8gc3VwZXJzZWRlcyAvIGNvbnRhaW5zIC8gcmVmZXJlbmNlc++8iSB8CnwgYGNvbXBvbmVudF9yZWxhdGlvbnNgIHwg5YWD5Lu26ZaT6Zec5L+C77yIcG93ZXJzIC8gZGVjb3VwbGVkX2J5IC8gcmVndWxhdGVzIC8gY2hhcmdlc++8iSB8CnwgYHN1cHBsaWVyX3BhcnRzYCB8IOS+m+aHieWVhuaWmeiZn++8iExDU0MgQyDnorznrYnvvInoiIflgb3nt6jomZ/ml5fmqJkgfAp8IGBib21fcmV2aXNpb25zYCB8IEJPTSDniYjmnKzmqJnpoK3vvIjkuLvmjqfmnb/vvI/pnaLmnb/vvI/mjoPnorzmqKHntYTliIbplovvvIkgfAp8IGBib21faXRlbXNgIHwgQk9NIOaYjue0sO+8iOS9jeiZn+OAgeaVuOmHj+OAgeWAvOOAgeWwgeijneOAgXJvbGXjgIF0aWVy44CB5paZ6Jmf77yJIHwKfCBgc291cmNpbmdfZ2Fwc2AgfCDmlpnomZ/nvLrlj6MgTS0x772eTS0xMCDpgJnpoZ7jgIzpgoTmn6XkuI3liLDjgI3nmoTmuIXllq4gfAp8IGBwb3dlcl9yYWlsc2AgfCDpm7vmupDou4zvvIhWQkFU77yPU1lTXzNWM++8j1VTQl81VuKApu+8iSB8CnwgYHNjaGVtYV9taWdyYXRpb25zYCB8IG1pZ3JhdGlvbiDniYjmnKzov73ouaQgfAoKIyMjIEJPTSDoiIfpgbjmlpnos4fmlpnlvp7lk6roo6HkvobvvIjogIHpl4YgMjAyNi0xMi0xOSDov73llY/vvIkKCuOAjOWFg+S7tuOAgeS+m+aHieWVhuOAgeaWmeiZn+iIh+eJiOacrOimgeWOu+WTquaJvu+8n0JPTSDlkaLvvJ/jgI3igJTigJTlr6bmn6XntZDmnpzvvJoKCnwg6LOH5paZIHwg54++5rOB5a+m6Zqb5L2N572uIHwg5qyK5aiB5oCnIHwg5Yyv5YWlIERCIOeahOaWueW8jyB8CnwtLS18LS0tfC0tLXwtLS18CnwgKirmlpnomZ/vvIhDIOeivO+8iSoqIHwgYHRvb2xzL3NjcmlwdHMvcGFydF9sb29rdXAucHlgIOKGkiBFYXN5RURBIOezu+e1seWFg+S7tuW6qyB8IFRpZXIgQSB8IGBzdXBwbGllcl9wYXJ0c2AgfAp8IOijvemAoOWVhiAvIE1QTiB8IOWQjOS4iuafpeipoue1kOaenO+8m+WOn+W7oCBkYXRhc2hlZXQg54K6IFRpZXIgQiB8IEEgLyBCIHwgYG1hbnVmYWN0dXJlcnNgICsgYGNvbXBvbmVudHNgIHwKfCDlsIHoo50gLyDlgLwgLyDpoY3lrpogfCDlkIzkuIogKyDljp/lu6AgZGF0YXNoZWV0IHwgQSAvIEIgfCBgY29tcG9uZW50cy5wYWNrYWdlYCAvIGAudmFsdWVgIHwKfCDniYjmnKwgfCDljp/lu6Dmlofku7bniYjmnKzomZ/vvIhTTFZTOTE2SeOAgVIwMeOAgXYxLjTigKbvvIkgfCBCIHwgYGNvbXBvbmVudF92ZXJzaW9uc2AgKyBgZG9jdW1lbnRzLnZlcnNpb25fbGFiZWxgIHwKfCAqKkJPTSoqIHwg55uu5YmN5Y+q5pyJIG1hcmtkb3duIOiNieeovyBgMDdfbWFudWZhY3R1cmluZy9kcmFmdHMvbWFudWZhY3R1cmluZ19nMV9ib21fdjAuMV8qLm1kYCB8IOiNieeovyB8IGBib21fcmV2aXNpb25zYCArIGBib21faXRlbXNgIHwKfCDmlpnomZ/nvLrlj6MgfCDlkIzkuIrojYnnqL8gwqcxLjTvvIhNLTHvvZ5NLTEw77yJIHwg6I2J56i/IHwgYHNvdXJjaW5nX2dhcHNgIHwKfCDpm7vmupDmqLkgfCBgMDJfc2NoZW1hdGljL2RyYWZ0cy9nMV9wb3dlcl9ncGlvX2ludGVyZmFjZV8qLm1kYCB8IOiNieeovyB8IGBwb3dlcl9yYWlsc2AgfAp8IERhdGFzaGVldCB8IGBzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvYCB8IOW3sue0ouW8lSB8IGBkb2N1bWVudHNgICsgYGRhdGFzaGVldHNgIHwKCioq57WQ6KuW77ya5paZ6Jmf55qE5ZSv5LiA5ZCI5rOV5L6G5rqQ5pivIGBwYXJ0X2xvb2t1cC5weWDvvIhFYXN5RURBIOezu+e1seWFg+S7tuW6q++8ie+8jOS4jeaYr+S6uuW3peaKhOWvq+OAgioqCkJPTSDnj77ms4HmmK8gbWFya2Rvd27vvIzkuI3mmK/ntZDmp4vljJbmqpTvvJtEQiDoo5znmoTlsLHmmK/pgJnkuIDlsaTjgIIKCiMjIyBUaWVyIOitieaTmuWIhue0mu+8iOayv+eUqOWwiOahiOaXouacieaFo+S+i++8jOS4jeWPr+a3t+eUqO+8iQoKfCBUaWVyIHwg5oSP576pIHwKfC0tLXwtLS18CnwgQSB8IGBwYXJ0X2xvb2t1cC5weWAg5p+lIEVhc3lFREEg57O757Wx5YWD5Lu25bqr5a+m5p+lIHwKfCBCIHwg5Y6f5bugIGRhdGFzaGVldO+8j+WumOaWueaWh+S7tuWOn+aWhyB8CnwgQyB8IOW3peeoi+aOqOWwju+8jOacqumpl+itiSB8CnwgWCB8IOS+hua6kOeEoeazleWPluW+l++8iOeEoeaWmeiZn++8iSB8CgoqKuW6q+WtmOOAgeWWruWDueOAgU1PUeOAgeS6pOacn+S4gOW+iyBUaWVyIFgqKu+8jOebtOWIsOiAgemXhuWVn+eUqCBKTENQQ0IgQ29tcG9uZW50cyBBUEnvvIhgcGFydF9sb29rdXAucHkgc3RvY2tgIOebruWJjeWbniAibm90IGNvbmZpZ3VyZWQi77yJ44CCCgoqKuWBvee3qOiZn+itpuWRiioq77yaRWFzeUVEQSDlm57lgrPnmoQgYEM5OXh4eHh4eHhgIOaYr+ekvue+pOWBvee3qOiZn++8jOS4jeWPr+S4i+WWruOAgmBzdXBwbGllcl9wYXJ0cy5pc19wc2V1ZG9gIOWwiOiomOatpOeLgOaFi+OAggoKIyMjIOWGquetieaAp+mZt+mYse+8iOWvpua4rOi4qeWIsO+8jOW3suS/ru+8iQoKYElOU0VSVCBPUiBJR05PUkVgICoq5Y+q5Zyo5pyJIFVOSVFVRSDntITmnZ/mmYLmiY3mnInmlYgqKuOAgui4qeWIsOWFqeWAi+Wdke+8mgoKMS4gYGJvbV9pdGVtc2Ag5Y6f5pys5rKS5pyJIFVOSVFVRSDihpIg6YeN6LeRIHNlZWQg5YiX5pW4IDIxIOKGkiAzNSDihpIgNDkg5oyB57qM5oiQ6ZW344CCCjIuIOWKoOS4iiBgVU5JUVVFIChib21fcmV2aXNpb25faWQsIHJlZmRlcywgc3VwcGxpZXJfY29kZSlgICoq5LuN54S25rKS55SoKirvvJpTUUxpdGUg5oqKIE5VTEwg6KaW54K655u455Ww77yM6ICMIHRpZXIgWCDnmoTkvZTkvY3liJcgYHN1cHBsaWVyX2NvZGVgIOato+aYryBOVUxM44CCCgrmraPnorrlgZrms5XvvIhgMDA3X2RlZHVwZV9leHByX2luZGV4LnNxbGDvvInvvJoKCmBgYHNxbApDUkVBVEUgVU5JUVVFIElOREVYIHVxX2JvbV9pdGVtc19sb2dpY2FsCiAgT04gYm9tX2l0ZW1zKGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBDT0FMRVNDRShzdXBwbGllcl9jb2RlLCcnKSk7CmBgYAoKKiropo/liYfvvJrmr4/lvLUgc2VlZCDooajpg73lv4XpoIjmnInoh6rnhLbpjbXnmoTooajpgZTlvI/llK/kuIDntKLlvJXvvIzkuJQgbWlncmF0aW9uIOW/hemgiOiDveWuieWFqOmHjei3keOAgioqCumpl+aUtuaWueW8j++8mumHjei3kSBzZWVkIOWFqeasoe+8jOWIl+aVuOS4jeW+l+iuiuWLleOAggoKIyMjIOafpeipouevhOS+i++8iOWvpua4rOWPr+eUqO+8iQoKYGBgc3FsCi0tIFExOiDmn5DlhYPku7bmnInlk6rkupsgZGF0YXNoZWV077yI6Leo5bCI5qGI5YWx55So77yJClNFTEVDVCBjLmNvbXBvbmVudF9rZXksIGQuZG9jX2tleSwgZC5maWxlX3BhdGgsIGQuaXNfY3VycmVudApGUk9NIGNvbXBvbmVudHMgYwpMRUZUIEpPSU4gZGF0YXNoZWV0cyBkcyBPTiBkcy5jb21wb25lbnRfaWQgPSBjLmlkCkxFRlQgSk9JTiBkb2N1bWVudHMgIGQgIE9OIGQuaWQgPSBkcy5kb2N1bWVudF9pZDsKCi0tIFEyOiDmn5DlsIjmoYjnlKjkuoblk6rkupvmqKHntYTjgIHmqKHntYTlhaflhYPku7YKU0VMRUNUIHAucHJvamVjdF9rZXksIHBtLmluc3RhbmNlX25hbWUsIG0ubW9kdWxlX2tleSwgbS5yZXZpc2lvbiwKICAgICAgIG1jLnJlZmRlcywgY29tcC5jb21wb25lbnRfa2V5LCBjb21wLnZhbHVlLCBjb21wLnBhY2thZ2UKRlJPTSBwcm9qZWN0X21vZHVsZXMgcG0KSk9JTiBwcm9qZWN0cyBwICAgICAgICBPTiBwLmlkID0gcG0ucHJvamVjdF9pZApKT0lOIG1vZHVsZXMgbSAgICAgICAgIE9OIG0uaWQgPSBwbS5tb2R1bGVfaWQKTEVGVCBKT0lOIG1vZHVsZV9jb21wb25lbnRzIG1jIE9OIG1jLm1vZHVsZV9pZCA9IG0uaWQKTEVGVCBKT0lOIGNvbXBvbmVudHMgY29tcCAgICAgIE9OIGNvbXAuaWQgPSBtYy5jb21wb25lbnRfaWQ7CgotLSBRMzogMDYwMyDmlL/nrZbopobok4vnjocKU0VMRUNUIHBhY2thZ2UsIGNvdW50KCopIEZST00gY29tcG9uZW50cwpXSEVSRSBjb21wb25lbnRfdHlwZSBJTiAoJ2NhcGFjaXRvcicsJ3Jlc2lzdG9yJykgR1JPVVAgQlkgcGFja2FnZTsKYGBgCgojIyMg6YG356e76KaP5YmHCgoxLiDmr4/lgIsgc2NoZW1hIOiuiuabtCA9IOS4gOWAiyBgTk5OX25hbWUuc3FsYCDmqpTvvIzmlL7lnKggYHNoYXJlZC9tZXRhZGF0YS9taWdyYXRpb25zL2DjgIIKMi4g5aWX55So77yaYHNxbGl0ZTMgc2hhcmVkL21ldGFkYXRhL2NvbXBvbmVudF9saWJyYXJ5LmRiIDwgc2hhcmVkL21ldGFkYXRhL21pZ3JhdGlvbnMvTk5OX25hbWUuc3FsYAozLiDmr4/mlK8gbWlncmF0aW9uIOe1kOWwvuW/hemgiCBgSU5TRVJUIE9SIElHTk9SRSBJTlRPIHNjaGVtYV9taWdyYXRpb25zKHZlcnNpb24pIFZBTFVFUyAoJ05OTl9uYW1lJylg44CCCjQuIOawuOS4jeS9v+eUqCBgRFJPUCBUQUJMRWDvvJvmlLnmrITkvY3nlKjmlrDmrITkvY0gKyDmkKzos4fmlpkgKyDmqJnoqJjoiIrmrITkvY0gZGVwcmVjYXRlZOOAggoKLS0tCgojIyA2LiDoqrDlj6/ku6Xli5XpgJnkupvmqpTmoYgKCnwg5YuV5L2cIHwg5qyK6LKsIHwKfC0tLXwtLS18CnwgYHNoYXJlZC9yZWZlcmVuY2UvZGF0YXNoZWV0cy9gIOWinuWIquaqlCB8IGVsZWN0cm9uaWNzIC8gbWFudWZhY3R1cmluZyB8CnwgYHNoYXJlZC9tZXRhZGF0YS9taWdyYXRpb25zL2Ag5paw5aKeIHwgUE3vvIjmnrbmp4vvvIkrIOiyoOiyrOinkuiJsu+8iOWFp+Wuue+8iSB8CnwgYHNoYXJlZC9tb2R1bGVzL2AgfCDosqDosqzoqbLljYDloYrnmoQgQWdlbnQgfAp8IGBzaGFyZWQvbWV0YWRhdGEvY29tcG9uZW50X2xpYnJhcnkuZGJgIOizh+aWmSB8IOaJgOaciSBBZ2VudCDlj6/mlrDlop7vvJtzY2hlbWEg6K6K5pu06aCI6LWwIG1pZ3JhdGlvbiB8CgotLS0KCiMjIDcuIOePvuazge+8iDIwMjYtMTItMTkg5bey6JC95Zyw5Lim5a+m5ris77yJCgpgYGB0ZXh0CnNoYXJlZC9tZXRhZGF0YS9jb21wb25lbnRfbGlicmFyeS5kYgogIGNvbXBvbmVudHMgICAgICAgICAxMQogIHN1cHBsaWVyX3BhcnRzICAgICAgOAogIGRvY3VtZW50cyAgICAgICAgICAgNAogIGRhdGFzaGVldHMgICAgICAgICAgNAogIG1vZHVsZXMgICAgICAgICAgICAgMSAgKHBvd2VyLmVzcDMyczNfY29yZSkKICBtb2R1bGVfcG9ydHMgICAgICAgIDMgIChWSU4gLyBTWVNfM1YzIC8gR05EKQogIG1vZHVsZV9jb21wb25lbnRzICAgMiAgKEMxIDIydUYsIEMyIDEwMG5GKQogIHByb2plY3RfbW9kdWxlcyAgICAgMSAgKGVzcDMyczMtYmFyY29kZS1zY2FubmVyIOKGkiBVMSkKICBib21fcmV2aXNpb25zICAgICAgIDEgICh2MC4xIG1haW4pCiAgYm9tX2l0ZW1zICAgICAgICAgIDIxCiAgc291cmNpbmdfZ2FwcyAgICAgIDEwICAoTS0xLi5NLTEwKQogIHBvd2VyX3JhaWxzICAgICAgICAgNSAgKFZCQVQgLyBTWVNfM1YzIC8gVVNCXzVWIC8gM1YzX1FSIC8gM1YzX1BBTkVMKQpgYGAKCm1pZ3JhdGlvbnPvvJpgMDAxX2NvcmVgIOKGkiBgMDAyX3NlZWRfcmVmZXJlbmNlYCDihpIgYDAwM19ib21fYW5kX3NvdXJjaW5nYCDihpIgYDAwNF9zZWVkX2JvbV9lc3AzMnMzYCDihpIgYDAwNV9maXhfZGF0YV9lcnJvcnNgIOKGkiBgMDA2X2RlZHVwZV9hbmRfY29uc3RyYWluX2JvbWAg4oaSIGAwMDdfZGVkdXBlX2V4cHJfaW5kZXhgCgrlt7Llr6bmuKzmn6XoqaLvvJrmlpnomZ/ihpLlhYPku7blhajmrITjgIEwNjAzIOaUv+etlumBleimj+aqouafpe+8iDAg562G77yJ44CB5L6b5oeJ5ZWG56K84oaSZGF0YXNoZWV0IOmAo+e1kOOAgUJPTSDmnInmlpnomZ/vvI/nhKHmlpnomZ/liIbntYTjgIHlhqrnrYnmgKfvvIjph43ot5Egc2VlZCAzIOasoeWIl+aVuOS4jeiuiu+8ieOAggoKKipQTSDopIfmn6XmmYLnmbznj77kuKblt7Lkv67mraPnmoTos4fmlpnpjK/oqqQqKu+8mgoxLiBFVEE2MDk4RDNLIOWOn+iiq+eZu+iomOWcqOijvemAoOWVhiBgTENTQ2DvvIjliIbpirfllYboqqTmpI3ngrroo73pgKDllYbvvInihpIg5pS554K6IGBFVEEgKEV2ZXJlc3QgU2VtaWNvbmR1Y3Rvcilg44CCCjIuIFIyOC9SMjkg5LuN54K6IDA0MDLvvIzpgZXlj40gRC0wMDIg4oaSIOaUuSAwNjAz44CCCgoqKuWwmuacquWBmioq77ya5qyK5aiBIHJlcG8g5pei5pyJIDMxIOS7vSBQREYg5bCa5pyq5pCs5YWlIGBzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvYO+8m+mcgOa0vuajkue1piBlbGVjdHJvbmljc++8j1JEIOWft+ihjOaQrOmBtyArIOmHjeWRveWQjSArIOeUoueUn+e0ouW8leWIl+OAggoqKuWwmuacquWBmioq77ya6KKr5YuV5YWD5Lu277yIQk9NIOWFpyB0aWVyIEIg576k77yJ55qE5YW36auU5paZ6Jmf5LuN54K65L2U5L2N77yb6aCI55SxIFJEIOeUqCBgcGFydF9sb29rdXAucHlgIOmAkOaJueafpeWbnuS4puWbnuWhqyBgc3VwcGxpZXJfcGFydHNg44CCCgo=
+# 共用元件庫與資料庫架構 v1.0
+
+日期：2026-12-19
+對應關卡：G1～G5 適用（架構層）
+決策依據：**D-004**（Datasheet 為全域共用資源）、**D-005**（電路圖模組化 + SQLite metadata）
+狀態：**已確認**，非草稿
+
+---
+
+## 1. 為什麼這樣做
+
+老闆裁示（2026-12-19）：
+
+> datasheet 可共用，不以專案；而電路圖是可分割成模組化，是否可利用 sql
+
+拆成兩個獨立問題：
+
+| 問題 | 答案 | 本文件對應 |
+|---|---|---|
+| Datasheet 放哪？ | 提到專案之上，變成**全域共用庫** | §2、§3 |
+| 電路圖模組化 + SQL | 可行。SQL 管**metadata 與關聯**，檔案仍在檔案系統 | §4、§5 |
+
+**核心原則：SQL 不取代原始檔案。**
+PDF、EasyEDA 原始檔、BOM、STEP 檔一律留在檔案系統；資料庫只存「路徑 + SHA-256 + 版本 + 關聯」。
+理由：原始檔是二進位／EDA 格式，SQL 存不進去也沒有意義；真正需要查詢的是「這個料號有哪些文件版本」「這個模組被哪些專案用」「0603 政策覆蓋率」這類**關聯問題**。
+
+---
+
+## 2. 目錄結構
+
+```text
+ai-electronics-ms7a37/
+├── shared/                              ← 全域共用，不屬於任何單一專案
+│   ├── reference/
+│   │   ├── datasheets/                  ← 共用 datasheet 本體（PDF + TXT）
+│   │   └── indexes/
+│   │       └── datasheets_index.md      ← 共用文件索引（含 SHA-256）
+│   ├── modules/                         ← 可重用電路模組的原始檔
+│   ├── metadata/
+│   │   ├── component_library.db         ← SQLite 主檔
+│   │   └── migrations/
+│   │       ├── 001_core.sql             ← schema
+│   │       └── 002_seed_reference.sql   ← 參考資料
+│   └── docs/
+├── projects/
+│   └── <project>/                       ← 專案只放「本專案特有」的東西
+```
+
+### 界線規則
+
+| 內容 | 位置 | 理由 |
+|---|---|---|
+| Datasheet、App Note、HW Guideline | `shared/reference/datasheets/` | 多專案會用到同一顆 IC |
+| 模組（電源、MCU 核心、介面） | `shared/modules/` | 模組本身要能跨專案重用 |
+| 元件 metadata、關聯、版本 | `shared/metadata/component_library.db` | 需要查詢與統計 |
+| 專案特有需求、DECISIONS、GATES、原理圖主檔 | `projects/<project>/` | 專案私有 |
+
+---
+
+## 3. Datasheet 共用規則
+
+1. **歸屬**：datasheet 屬於「元件」，不屬於「專案」。
+   資料庫關聯路徑是 `project → component → datasheet`，不是 `project → datasheet`。
+2. **命名**：`<kind>_<mfr>_<mpn>_<version>.<ext>`，例如
+   `datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf`
+3. **索引**：新增或更新文件，必須在 `shared/reference/indexes/datasheets_index.md` 增／改一列，含 SHA-256 與來源網址。
+4. **版本**：不覆蓋。新版新增檔案 + 新增索引列，舊列標註「已被 X 取代」，資料庫 `documents.is_current=0` 並指向 `superseded_by`。
+5. **文字版**：PDF 若有文字版（`.txt`），base name 必須與 PDF 完全相同。
+
+---
+
+## 4. 電路圖模組化
+
+### 模組定義
+
+一個模組 = 一段有明確介面、可獨立驗證的電路區塊。
+
+```text
+Module
+├── key        power.esp32s3_core     （全域唯一）
+├── revision   v0.1
+├── ports      VIN / SYS_3V3 / GND    （介面，專案之間靠 port 對接）
+└── components C1=22uF, C2=100nF      （引用共用元件庫）
+```
+
+### 為什麼 ports 很重要
+
+兩個專案要用同一模組時，只要 **port 名稱與方向一致**就能直接實例化，
+不必複製內部電路。這是「可重用」與「只是複製貼上」的差別。
+
+```text
+project_modules
+  project_id + instance_name('U1') + module_revision
+```
+
+`module_revision` 要 pin 住，因為模組會改版；專案要能說明「我用的是哪一版」。
+
+### 模組狀態
+
+```text
+draft → reviewed → released → obsolete
+```
+
+`released` 的模組才允許被新專案引用。`obsolete` 不刪除，只標記並停止新建引用。
+
+---
+
+## 5. SQLite metadata 架構
+
+### 為什麼是 SQLite
+
+- 單機、單檔、無伺服器 → 適合目前的單機工作站
+- 零安裝（本機已有 sqlite3 3.46.1）
+- 可版本控制（schema 用 migration 檔）
+- 未來要服務化／多人並行時，schema 可平滑搬到 PostgreSQL
+
+不選 PostgreSQL 的理由：目前是單機工作站、單一寫入者，PostgreSQL 增加運維成本卻沒有對應收益。**等到出現多人並行寫入或需要網路服務查詢，再評估遷移。**
+
+### 資料表
+
+| 表 | 用途 |
+|---|---|
+| `projects` | 專案登記（薄殼，實際檔案在磁碟） |
+| `manufacturers` | 製造商 |
+| `components` | 元件主體（料號 = 身分） |
+| `component_versions` | 元件版本（datasheet 修訂版） |
+| `documents` | 任何檔案（datasheet / app note / 3D model…）含 SHA-256、來源網址、取代關係 |
+| `datasheets` | 文件 ↔ 元件 的多對多連結 |
+| `modules` | 可重用電路模組 |
+| `module_ports` | 模組介面 |
+| `module_components` | 模組內元件（refdes + 數量 + 角色） |
+| `project_modules` | 專案實例化模組（pin revision） |
+| `artifact_relations` | 通用關聯（uses / derived_from / supersedes / contains / references） |
+| `component_relations` | 元件間關係（powers / decoupled_by / regulates / charges） |
+| `supplier_parts` | 供應商料號（LCSC C 碼等）與偽編號旗標 |
+| `bom_revisions` | BOM 版本標頭（主控板／面板／掃碼模組分開） |
+| `bom_items` | BOM 明細（位號、數量、值、封裝、role、tier、料號） |
+| `sourcing_gaps` | 料號缺口 M-1～M-10 這類「還查不到」的清單 |
+| `power_rails` | 電源軌（VBAT／SYS_3V3／USB_5V…） |
+| `schema_migrations` | migration 版本追蹤 |
+
+### BOM 與選料資料從哪裡來（老闆 2026-12-19 追問）
+
+「元件、供應商、料號與版本要去哪找？BOM 呢？」——實查結果：
+
+| 資料 | 現況實際位置 | 權威性 | 匯入 DB 的方式 |
+|---|---|---|---|
+| **料號（C 碼）** | `tools/scripts/part_lookup.py` → EasyEDA 系統元件庫 | Tier A | `supplier_parts` |
+| 製造商 / MPN | 同上查詢結果；原廠 datasheet 為 Tier B | A / B | `manufacturers` + `components` |
+| 封裝 / 值 / 額定 | 同上 + 原廠 datasheet | A / B | `components.package` / `.value` |
+| 版本 | 原廠文件版本號（SLVS916I、R01、v1.4…） | B | `component_versions` + `documents.version_label` |
+| **BOM** | 目前只有 markdown 草稿 `07_manufacturing/drafts/manufacturing_g1_bom_v0.1_*.md` | 草稿 | `bom_revisions` + `bom_items` |
+| 料號缺口 | 同上草稿 §1.4（M-1～M-10） | 草稿 | `sourcing_gaps` |
+| 電源樹 | `02_schematic/drafts/g1_power_gpio_interface_*.md` | 草稿 | `power_rails` |
+| Datasheet | `shared/reference/datasheets/` | 已索引 | `documents` + `datasheets` |
+
+**結論：料號的唯一合法來源是 `part_lookup.py`（EasyEDA 系統元件庫），不是人工抄寫。**
+BOM 現況是 markdown，不是結構化檔；DB 補的就是這一層。
+
+### Tier 證據分級（沿用專案既有慣例，不可混用）
+
+| Tier | 意義 |
+|---|---|
+| A | `part_lookup.py` 查 EasyEDA 系統元件庫實查 |
+| B | 原廠 datasheet／官方文件原文 |
+| C | 工程推導，未驗證 |
+| X | 來源無法取得（無料號） |
+
+**庫存、單價、MOQ、交期一律 Tier X**，直到老闆啟用 JLCPCB Components API（`part_lookup.py stock` 目前回 "not configured"）。
+
+**偽編號警告**：EasyEDA 回傳的 `C99xxxxxxx` 是社群偽編號，不可下單。`supplier_parts.is_pseudo` 專記此狀態。
+
+### 冪等性陷阱（實測踩到，已修）
+
+`INSERT OR IGNORE` **只在有 UNIQUE 約束時才有效**。踩到兩個坑：
+
+1. `bom_items` 原本沒有 UNIQUE → 重跑 seed 列數 21 → 35 → 49 持續成長。
+2. 加上 `UNIQUE (bom_revision_id, refdes, supplier_code)` **仍然沒用**：SQLite 把 NULL 視為相異，而 tier X 的佔位列 `supplier_code` 正是 NULL。
+
+正確做法（`007_dedupe_expr_index.sql`）：
+
+```sql
+CREATE UNIQUE INDEX uq_bom_items_logical
+  ON bom_items(bom_revision_id, refdes, COALESCE(supplier_code,''));
+```
+
+**規則：每張 seed 表都必須有自然鍵的表達式唯一索引，且 migration 必須能安全重跑。**
+驗收方式：重跑 seed 兩次，列數不得變動。
+
+### 查詢範例（實測可用）
+
+```sql
+-- Q1: 某元件有哪些 datasheet（跨專案共用）
+SELECT c.component_key, d.doc_key, d.file_path, d.is_current
+FROM components c
+LEFT JOIN datasheets ds ON ds.component_id = c.id
+LEFT JOIN documents  d  ON d.id = ds.document_id;
+
+-- Q2: 某專案用了哪些模組、模組內元件
+SELECT p.project_key, pm.instance_name, m.module_key, m.revision,
+       mc.refdes, comp.component_key, comp.value, comp.package
+FROM project_modules pm
+JOIN projects p        ON p.id = pm.project_id
+JOIN modules m         ON m.id = pm.module_id
+LEFT JOIN module_components mc ON mc.module_id = m.id
+LEFT JOIN components comp      ON comp.id = mc.component_id;
+
+-- Q3: 0603 政策覆蓋率
+SELECT package, count(*) FROM components
+WHERE component_type IN ('capacitor','resistor') GROUP BY package;
+```
+
+### 遷移規則
+
+1. 每個 schema 變更 = 一個 `NNN_name.sql` 檔，放在 `shared/metadata/migrations/`。
+2. 套用：`sqlite3 shared/metadata/component_library.db < shared/metadata/migrations/NNN_name.sql`
+3. 每支 migration 結尾必須 `INSERT OR IGNORE INTO schema_migrations(version) VALUES ('NNN_name')`。
+4. 永不使用 `DROP TABLE`；改欄位用新欄位 + 搬資料 + 標記舊欄位 deprecated。
+
+---
+
+## 6. 誰可以動這些檔案
+
+| 動作 | 權責 |
+|---|---|
+| `shared/reference/datasheets/` 增刪檔 | electronics / manufacturing |
+| `shared/metadata/migrations/` 新增 | PM（架構）+ 負責角色（內容） |
+| `shared/modules/` | 負責該區塊的 Agent |
+| `shared/metadata/component_library.db` 資料 | 所有 Agent 可新增；schema 變更須走 migration |
+
+---
+
+## 7. 現況（2026-12-19 已落地並實測）
+
+```text
+shared/metadata/component_library.db
+  components         11
+  supplier_parts      8
+  documents           4
+  datasheets          4
+  modules             1  (power.esp32s3_core)
+  module_ports        3  (VIN / SYS_3V3 / GND)
+  module_components   2  (C1 22uF, C2 100nF)
+  project_modules     1  (esp32s3-barcode-scanner → U1)
+  bom_revisions       1  (v0.1 main)
+  bom_items          21
+  sourcing_gaps      10  (M-1..M-10)
+  power_rails         5  (VBAT / SYS_3V3 / USB_5V / 3V3_QR / 3V3_PANEL)
+```
+
+migrations：`001_core` → `002_seed_reference` → `003_bom_and_sourcing` → `004_seed_bom_esp32s3` → `005_fix_data_errors` → `006_dedupe_and_constrain_bom` → `007_dedupe_expr_index`
+
+已實測查詢：料號→元件全欄、0603 政策違規檢查（0 筆）、供應商碼→datasheet 連結、BOM 有料號／無料號分組、冪等性（重跑 seed 3 次列數不變）。
+
+**PM 複查時發現並已修正的資料錯誤**：
+1. ETA6098D3K 原被登記在製造商 `LCSC`（分銷商誤植為製造商）→ 改為 `ETA (Everest Semiconductor)`。
+2. R28/R29 仍為 0402，違反 D-002 → 改 0603。
+
+**尚未做**：權威 repo 既有 31 份 PDF 尚未搬入 `shared/reference/datasheets/`；需派棒給 electronics／RD 執行搬遷 + 重命名 + 產生索引列。
+**尚未做**：被動元件（BOM 內 tier B 群）的具體料號仍為佔位；須由 RD 用 `part_lookup.py` 逐批查回並回填 `supplier_parts`。
+

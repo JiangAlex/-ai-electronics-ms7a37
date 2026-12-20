@@ -1,1 +1,81 @@
-IyBJbnZva2luZyB0aGUgRXh0ZW5zaW9uIEFQSQoKIyMgSW52b2tlIE1ldGhvZAoKVGhlcmUgYXJlIG1hbnkgY2xhc3NlcyB1bmRlciB0aGUgRWFzeUVEQSBQcm8gRXh0ZW5zaW9uIEFQSSBtb2R1bGUsIGFsbCAqKkNsYXNzZXMqKiwgKipFbnVtZXJhdGlvbnMqKiwgKipJbnRlcmZhY2VzKiosICoqVHlwZSBBbGlhc2VzKiogYXJlIHJlZ2lzdGVyZWQgdW5kZXIgdGhlIGBFREFgIGJhc2UgY2xhc3MgYnkgZGVmYXVsdCBhbmQgaGF2ZSBiZWVuIGluc3RhbnRpYXRlZCBhcyBbZWRhXSguLi9yZWZlcmVuY2UvcHJvLWFwaS5lZGEpIG9iamVjdCBleGlzdHMgaW4gdGhlIHJvb3Qgc2NvcGUgb2YgZXZlcnkgZXh0ZW5zaW9uIHJ1bnRpbWUsIGFuZCB5b3UgY2FuIGFjY2VzcyBpdCBkaXJlY3RseSB0aHJvdWdoIHRoZSBgZWRhYCBvYmplY3QuCgpBbGwgZXh0ZW5zaW9uJ3MgcnVudGltZSBnZXQgYSBzZXBhcmF0ZSBgZWRhYCBvYmplY3QsIHdoaWNoIGlzIG5vdCBzaGFyZWQgd2l0aCBvdGhlciBleHRlbnNpb25zLiBZb3UgY2FuIG91dHB1dCB0aGlzIG9iamVjdCBvbiB0aGUgY29uc29sZSBpbiBbRGVidWcgTW9kZV0oI2VudGVyaW5nLWRlYnVnLW1vZGUpIHdpdGhpbiBhbiBleHRlbnNpb24gKG9yIGluIFtTdGFuZGFsb25lIFNjcmlwdF0oI2RlYnVnZ2luZy13aXRoLXN0YW5kYWxvbmUtc2NyaXB0aW5nKSkgdXNpbmcgdGhlIGZvbGxvd2luZyBjb2RlOgoKYGBgamF2YXNjcmlwdApjb25zb2xlLmxvZygnW0RFQlVHXSBlZGE6JywgZWRhKTsKYGBgCgpTdGFuZGFyZCBleHRlbnNpb24gQVBJIGNhbGxzIHJlcXVpcmUgdGhlIHNwbGljZSAqKmVkYSoqICsgKipjbGFzcyBpbnN0YW5jZSBvYmplY3QgbmFtZSoqICsgKiptZXRob2QgbmFtZSAvIHZhcmlhYmxlIG5hbWUqKi4gVGhlIG9iamVjdCBuYW1lcyBjb3JyZXNwb25kaW5nIHRvIGNsYXNzZXMgaW5zdGFudGlhdGVkIGluIHRoZSBzeXN0ZW0gYXJlIGluIHRoZSBmb3JtIG9mIHRoZSBmaXJzdCB0aHJlZSBsZXR0ZXJzIG9mIHRoZSB1bmRlcnNjb3JlIGluIGxvd2VyY2FzZSwgZm9yIGV4YW1wbGU6Cgp8IENsYXNzIE5hbWUgICAgICAgfCBDbGFzcyBJbnN0YW5jZSBPYmplY3QgTmFtZSB8CnwgLS0tLS0tLS0tLS0tLS0tLSB8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHwKfCBTWVNfSTE4biAgICAgICAgIHwgc3lzX0kxOG4gICAgICAgICAgICAgICAgICAgfAp8IFNZU19Ub2FzdE1lc3NhZ2UgfCBzeXNfVG9hc3RNZXNzYWdlICAgICAgICAgICB8CgpUaGUgZm9sbG93aW5nIGV4YW1wbGUgY2FsbHMgdGhlIGB0ZXh0YCBtZXRob2QgdW5kZXIgdGhlIGBTWVNfSTE4bmAgY2xhc3MgYW5kIHRoZSBgc2hvd01lc3NhZ2VgIG1ldGhvZCB1bmRlciB0aGUgYFNZU19Ub2FzdE1lc3NhZ2VgIGNsYXNzOgoKYGBgdHlwZXNjcmlwdCB7Mn0KLy8gTm90ZSB0aGF0IHRoZSBgc3lzYCBpbiBgc3lzX0kxOG5gIGlzIGxvd2VyY2FzZSBiZWNhdXNlIHdlIG5lZWQgdG8gdXNlIHRoZSBvYmplY3QgbmFtZSB3aGVuIGNhbGxpbmcgdGhlCmVkYS5zeXNfVG9hc3RNZXNzYWdlLnNob3dNZXNzYWdlKGVkYS5zeXNfSTE4bi50ZXh0KCdEb25lJyksIEVTWVNfVG9hc3RNZXNzYWdlVHlwZS5JTkZPKTsKCmNvbnN0IHQgPSBlZGEuc3lzX0kxOG4udGV4dDsgLy8gQXNzaWduIGBlZGEuc3lzX0kxOG4udGV4dGAgbWV0aG9kIHRvIGB0YAplZGEuc3lzX1RvYXN0TWVzc2FnZS5zaG93TWVzc2FnZSh0KCdEb25lJyksIEVTWVNfVG9hc3RNZXNzYWdlVHlwZS5JTkZPKTsgLy8gVGhpcyB3aWxsIGdpdmUgeW91IGV4YWN0bHkgdGhlIHNhbWUgcmVzdWx0IGFzIGxpbmUgMgpgYGAKCiMjIENvbW1pc3Npb25pbmcgTWV0aG9kcwoKIyMjIEVudGVyaW5nIERlYnVnIE1vZGUKCllvdSBjYW4gYWRkIHRoZSBgY2xsPWRlYnVnYCBwYXJhbWV0ZXIgd2l0aGluIHRoZSBVUkwgb2YgdGhlIEVhc3lFREEgUHJvIGVkaXRvciB0byBlbnRlciBkZWJ1ZyBtb2RlOgoKYGBgZGlmZgotIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tL2VkaXRvcgorIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tL2VkaXRvcj9jbGw9ZGVidWcKYGBgCgpUaGVuIHByZXNzIDxrYmQ+RjEyPC9rYmQ+IHRocmVlIHRpbWVzIGluIHF1aWNrIHN1Y2Nlc3Npb24gdG8gb3BlbiB0aGUgZGV2ZWxvcGVyIHRvb2xzLiBTd2l0Y2ggdG8gdGhlIENvbnNvbGUgdGFiIHRvIG91dHB1dCBkZWJ1Z2dpbmcgaW5mb3JtYXRpb24uCgo6OjogdGlwCgpJZiB5b3UgYXJlIHVzaW5nIHRoZSBkZXNrdG9wIGNsaWVudCwgeW91IGNhbiBwcmVzcyA8a2JkPkYxMjwva2JkPiB0aHJlZSB0aW1lcyBpbiBxdWljayBzdWNjZXNzaW9uIHRvIG9wZW4gdGhlIGRldmVsb3BlciB0b29scywgdGhlbiBlbnRlciB0aGUgZm9sbG93aW5nIGluIHRoZSBjb25zb2xlOgoKYGBgamF2YXNjcmlwdAp3aW5kb3cubG9jYXRpb24uaHJlZiA9ICdodHRwczovL2NsaWVudC9lZGl0b3I/Y2xsPWRlYnVnJzsKYGBgCgpUaGVuIHlvdSBjYW4gZW50ZXIgZGVidWcgbW9kZS4KCjo6OgoKIyMjIERlYnVnZ2luZyB3aXRoIFN0YW5kYWxvbmUgU2NyaXB0aW5nCgpXaGVuIHVzaW5nIHRoZSBleHRlbnNpb24gQVBJIGludGVyZmFjZSwgeW91IG5lZWQgdG8gY29tcGlsZSB0aGUgY2hhbmdlcyBmaXJzdCBhbmQgdXBsb2FkIHRoZSBjb21waWxlZCByZXN1bHQgdG8gRWFzeUVEQSBiZWZvcmUgeW91IGNhbiBzZWUgdGhlIHJlc3VsdC4gSWYgeW91IGhhdmUgc29tZSBsb2dpYyB0aGF0IHlvdSB3YW50IHRvIHNwbGl0IG91dCBmb3IgZGVidWdnaW5nLCB5b3UgY2FuIHRyeSB1c2luZyB0aGUgc3RhbmRhbG9uZSBzY3JpcHQgZmVhdHVyZS4KCjo6OiBkZXRhaWxzIEVhc3lFREEgUHJvIFYyCgpFbnRyeTogKipUb3AgTWVudSoqIC1cPiAqKlNldHRpbmdzKiogLVw+ICoqRXh0ZW5zaW9ucyoqIC1cPiAqKlN0YW5kYWxvbmUgU2NyaXB0KioKCiFbU3RhbmRhbG9uZSBTY3JpcHQgV2luZG93XSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL2d1aWRlL2ludm9rZS1hcGlzL2ludm9rZS1hcGlzXzIwMjUwMzIyXzE0MjQwMy5qcGcpCgo6OjoKCjo6OiBkZXRhaWxzIEVhc3lFREEgUHJvIFYzCgpFbnRyeTogKipUb3AgTWVudSoqIC1cPiAqKkFkdmFuY2VkKiogLVw+ICoqUnVuIFNjcmlwdCoqCgohW1J1biBTY3JpcHQgV2luZG93XSgvc3RvcmFnZS9pbWFnZXMvY24vYXBpL2d1aWRlL2ludm9rZS1hcGlzL2ludm9rZS1hcGlzXzIwMjYwMzEyXzEwMTg0OC5wbmcpCgpZb3UgY2FuIHVzZSBTY3JpcHQgTWFuYWdlciB0byBzYXZlIHN0YW5kYWxvbmUgc2NyaXB0cyBhbmQgcnVuIHRoZW0gcXVpY2tseToKCiFbU2NyaXB0IE1hbmFnZXIgV2luZG93XSgvc3RvcmFnZS9pbWFnZXMvY24vYXBpL2d1aWRlL2ludm9rZS1hcGlzL2ludm9rZS1hcGlzXzIwMjYwMzEyXzEwMjAwNy5wbmcpCgo6OjoKClN0YW5kYWxvbmUgc2NyaXB0cyBnZXQgYSB1bmlxdWUsIHRocm93LWF3YXkgYGVkYWAgb2JqZWN0IGVhY2ggdGltZSB0aGV5IHJ1biwgc28geW91IGRvbid0IGhhdmUgdG8gd29ycnkgYWJvdXQgY29udGFtaW5hdGluZyB0aGUgcnVudGltZSBlbnZpcm9ubWVudCB3aXRoIHRoZSByZXN1bHRzIG9mIHByZXZpb3VzIHJ1bnMuIE5vdGUsIGhvd2V2ZXIsIHRoYXQgc29tZSBvZiB0aGUgZXh0ZW5zaW9uIEFQSSBpbnRlcmZhY2VzLCBzdWNoIGFzIGBTWVNfSUZyYW1lYCwgY2Fubm90IGJlIGNhbGxlZCBmcm9tIHdpdGhpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGJlY2F1c2UgdGhleSB1c2UgZmVhdHVyZXMgZnJvbSBleHRlbnNpb24gcGFja2FnZXMgb3IgZXh0ZXJuYWwgaW50ZXJhY3Rpb25zLgoKVGhlIHN0YW5kYWxvbmUgc2NyaXB0J3Mgc2F2ZSBmZWF0dXJlIHN0b3JlcyBkYXRhIGluIHRoZSBicm93c2VyJ3MgW0xvY2FsU3RvcmFnZV0oaHR0cHM6Ly9kZXZlbG9wZXIubW96aWxsYS5vcmcvZG9jcy9XZWIvQVBJL1dpbmRvdy9sb2NhbFN0b3JhZ2UpIG9yIFtJbmRleGVkREJdKGh0dHBzOi8vZGV2ZWxvcGVyLm1vemlsbGEub3JnL2RvY3MvV2ViL0FQSS9JbmRleGVkREJfQVBJKSwgd2hpY2ggaXMgZ2VuZXJhbGx5IHN1c3RhaW5hYmxlIGxvY2FsbHksIGJ1dCBwbGVhc2Ugbm90ZSB0aGF0IHRoaXMgaXMgYWx3YXlzIGluc2VjdXJlLCBzbyBwbGVhc2UgYmFja3VwIHlvdXIgb3duIHN0YW5kYWxvbmUgc2NyaXB0cy4K
+# Invoking the Extension API
+
+## Invoke Method
+
+There are many classes under the EasyEDA Pro Extension API module, all **Classes**, **Enumerations**, **Interfaces**, **Type Aliases** are registered under the `EDA` base class by default and have been instantiated as [eda](../reference/pro-api.eda) object exists in the root scope of every extension runtime, and you can access it directly through the `eda` object.
+
+All extension's runtime get a separate `eda` object, which is not shared with other extensions. You can output this object on the console in [Debug Mode](#entering-debug-mode) within an extension (or in [Standalone Script](#debugging-with-standalone-scripting)) using the following code:
+
+```javascript
+console.log('[DEBUG] eda:', eda);
+```
+
+Standard extension API calls require the splice **eda** + **class instance object name** + **method name / variable name**. The object names corresponding to classes instantiated in the system are in the form of the first three letters of the underscore in lowercase, for example:
+
+| Class Name       | Class Instance Object Name |
+| ---------------- | -------------------------- |
+| SYS_I18n         | sys_I18n                   |
+| SYS_ToastMessage | sys_ToastMessage           |
+
+The following example calls the `text` method under the `SYS_I18n` class and the `showMessage` method under the `SYS_ToastMessage` class:
+
+```typescript {2}
+// Note that the `sys` in `sys_I18n` is lowercase because we need to use the object name when calling the
+eda.sys_ToastMessage.showMessage(eda.sys_I18n.text('Done'), ESYS_ToastMessageType.INFO);
+
+const t = eda.sys_I18n.text; // Assign `eda.sys_I18n.text` method to `t`
+eda.sys_ToastMessage.showMessage(t('Done'), ESYS_ToastMessageType.INFO); // This will give you exactly the same result as line 2
+```
+
+## Commissioning Methods
+
+### Entering Debug Mode
+
+You can add the `cll=debug` parameter within the URL of the EasyEDA Pro editor to enter debug mode:
+
+```diff
+- https://pro.easyeda.com/editor
++ https://pro.easyeda.com/editor?cll=debug
+```
+
+Then press <kbd>F12</kbd> three times in quick succession to open the developer tools. Switch to the Console tab to output debugging information.
+
+::: tip
+
+If you are using the desktop client, you can press <kbd>F12</kbd> three times in quick succession to open the developer tools, then enter the following in the console:
+
+```javascript
+window.location.href = 'https://client/editor?cll=debug';
+```
+
+Then you can enter debug mode.
+
+:::
+
+### Debugging with Standalone Scripting
+
+When using the extension API interface, you need to compile the changes first and upload the compiled result to EasyEDA before you can see the result. If you have some logic that you want to split out for debugging, you can try using the standalone script feature.
+
+::: details EasyEDA Pro V2
+
+Entry: **Top Menu** -\> **Settings** -\> **Extensions** -\> **Standalone Script**
+
+![Standalone Script Window](/storage/images/en/api/guide/invoke-apis/invoke-apis_20250322_142403.jpg)
+
+:::
+
+::: details EasyEDA Pro V3
+
+Entry: **Top Menu** -\> **Advanced** -\> **Run Script**
+
+![Run Script Window](/storage/images/cn/api/guide/invoke-apis/invoke-apis_20260312_101848.png)
+
+You can use Script Manager to save standalone scripts and run them quickly:
+
+![Script Manager Window](/storage/images/cn/api/guide/invoke-apis/invoke-apis_20260312_102007.png)
+
+:::
+
+Standalone scripts get a unique, throw-away `eda` object each time they run, so you don't have to worry about contaminating the runtime environment with the results of previous runs. Note, however, that some of the extension API interfaces, such as `SYS_IFrame`, cannot be called from within a standalone script because they use features from extension packages or external interactions.
+
+The standalone script's save feature stores data in the browser's [LocalStorage](https://developer.mozilla.org/docs/Web/API/Window/localStorage) or [IndexedDB](https://developer.mozilla.org/docs/Web/API/IndexedDB_API), which is generally sustainable locally, but please note that this is always insecure, so please backup your own standalone scripts.

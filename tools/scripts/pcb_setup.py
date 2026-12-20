@@ -1,1 +1,208 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJwY2Jfc2V0dXAucHkg4oCUIGd1YXJkZWQgUENCIHN0ZXBzIGZvciBHMyAoS2lybyAyMDI2LTEyLTE3LCBSZWRtaW5lICMxNTUpLgoKVGhlIFBDQiB0d2luIG9mIHNjaF9kcmF3LnB5OiBvbmUgb3BlcmF0aW9uIHBlciBjYWxsLCBldmVyeSBvcGVyYXRpb24gcmVhZHMgYmFjayB3aGF0IGl0IGRpZCwgYW5kIHRoZQpyZXN1bHQgaXMgb25lIEpTT04gbGluZS4gSXQgZG9lcyBub3QgcGxhY2Ugb3Igcm91dGU7IEVhc3lFREEncyBvd24gYXV0b0xheW91dCAvIHN0YXJ0QXV0b1JvdXRpbmcgZG8gdGhhdApsYXRlciwgYW5kIHRoaXMgdG9vbCBjaGVja3Mgd2hhdCB0aGV5IGxlYXZlIGJlaGluZC4KCiAgcHl0aG9uMyB0b29scy9zY3JpcHRzL3BjYl9zZXR1cC5weSAtLXNlc3Npb24gPHNpZD4gLS1wY2IgPHBjYlV1aWQ+IHN0YXR1cwogIHB5dGhvbjMgdG9vbHMvc2NyaXB0cy9wY2Jfc2V0dXAucHkgLS1zZXNzaW9uIDxzaWQ+IC0tcGNiIDxwY2JVdWlkPiBsYXllcnMgLS1jb3BwZXIgNAogIHB5dGhvbjMgdG9vbHMvc2NyaXB0cy9wY2Jfc2V0dXAucHkgLS1zZXNzaW9uIDxzaWQ+IC0tcGNiIDxwY2JVdWlkPiBydWxlcyAtLW5hbWUgIkpMQ1BDQiBDYXBhYmlsaXR5KE11bHRpcGxlIExheWVycyBCb2FyZCkiCiAgcHl0aG9uMyB0b29scy9zY3JpcHRzL3BjYl9zZXR1cC5weSAtLXNlc3Npb24gPHNpZD4gLS1wY2IgPHBjYlV1aWQ+IGltcG9ydAogIHB5dGhvbjMgdG9vbHMvc2NyaXB0cy9wY2Jfc2V0dXAucHkgLS1zZXNzaW9uIDxzaWQ+IC0tcGNiIDxwY2JVdWlkPiBwYXJpdHkgLS1uZXRsaXN0IDxkZXNpZ25fbmV0bGlzdC5qc29uPgogIHB5dGhvbjMgdG9vbHMvc2NyaXB0cy9wY2Jfc2V0dXAucHkgLS1zZXNzaW9uIDxzaWQ+IC0tcGNiIDxwY2JVdWlkPiBkcmMKICBweXRob24zIHRvb2xzL3NjcmlwdHMvcGNiX3NldHVwLnB5IC0tc2Vzc2lvbiA8c2lkPiAtLXBjYiA8cGNiVXVpZD4gcGxhY2VfY2hlY2sgLS1zcGVjIDxvdXRsaW5lLmpzb24+IFstLWVkZ2UgMC43NV0gWy0tZXhlbXB0IEoxLEw0LEw1LEpfUUxdCiAgcHl0aG9uMyB0b29scy9zY3JpcHRzL3BjYl9zZXR1cC5weSAtLXNlc3Npb24gPHNpZD4gLS1wY2IgPHBjYlV1aWQ+IG91dGxpbmUgLS1zcGVjIDxvdXRsaW5lLmpzb24+ICAgIyBhbHNvOiBvdXRsaW5lX2NsZWFyCgpwYXJpdHkgY29tcGFyZXMgdGhlIHBhcnRzIGFuZCBwaW7ihpJuZXQgYmluZGluZ3Mgbm93IGluIHRoZSBQQ0Igd2l0aCB0aGUgZGVzaWduIG5ldGxpc3QgSlNPTiAodGhlIHNhbWUKZmlsZSBzY2hfZHJhdyB1c2VzKSBhbmQgbGlzdHMgZXZlcnkgZGlmZmVyZW5jZS4gTm90aGluZyBoZXJlIHdyaXRlcyBvdXRzaWRlIEVhc3lFREEuCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApzeXMucGF0aC5pbnNlcnQoMCwgc3RyKEhFUkUpKQpmcm9tIHNjaF9kcmF3IGltcG9ydCBTSURfUkUsIGZhaWwsIGludm9rZSwgb3V0LCBwcmVmbGlnaHQgICMgbm9xYTogRTQwMgoKUENCX1JFID0gcmUuY29tcGlsZShyIl5bMC05YS1mXXs4LDQwfSQiKQoKCmRlZiBuZXRsaXN0X2JpbmRpbmdzKHBhdGg6IFBhdGgpOgogICAgZCA9IGpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBwaW5zID0gZC5nZXQoInBpbnMiLCBkKQogICAgcmV0dXJuIHtrOiB2IGZvciBrLCB2IGluIHBpbnMuaXRlbXMoKX0sIHNldChkLmdldCgibmMiLCBbXSkpCgoKZGVmIHBhcml0eShwYXJ0cywgbmV0bGlzdF9wYXRoOiBQYXRoKToKICAgICIiIkNvbm5lY3Rpdml0eSBjb21wYXJpc29uLiBFYXN5RURBIG5hbWVzIHVubGFiZWxsZWQgbmV0cyAiJDxwYWdlPk48bj4iIChlLmcuICQ1TjIwKSBpbiB0aGUgUENCLCBzbwogICAgYSBuZXQgd2hvc2UgUENCIG5hbWUgc3RhcnRzIHdpdGggIiQiIG1hdGNoZXMgYnkgaXRzIHBpbiBzZXQgb25seTsgYSBuYW1lZCBuZXQgbXVzdCBtYXRjaCBuYW1lIGFuZCBwaW5zLiIiIgogICAgd2FudCwgbmMgPSBuZXRsaXN0X2JpbmRpbmdzKG5ldGxpc3RfcGF0aCkKICAgIHdhbnRfbmV0czogZGljdFtzdHIsIHNldF0gPSB7fQogICAgZm9yIGssIHYgaW4gd2FudC5pdGVtcygpOgogICAgICAgIHdhbnRfbmV0cy5zZXRkZWZhdWx0KHYsIHNldCgpKS5hZGQoaykKICAgIGhhdmVfbmV0czogZGljdFtzdHIsIHNldF0gPSB7fQogICAgZm9yIHAgaW4gcGFydHM6CiAgICAgICAgZm9yIHBpbiBpbiBwWyJwaW5zIl06CiAgICAgICAgICAgIGlmIHBpblsibmV0Il06CiAgICAgICAgICAgICAgICBoYXZlX25ldHMuc2V0ZGVmYXVsdChwaW5bIm5ldCJdLCBzZXQoKSkuYWRkKGYie3BbJ3JlZiddfS17cGluWydudW0nXX0iKQogICAgcmVmc19wY2IgPSB7cFsicmVmIl0gZm9yIHAgaW4gcGFydHN9CiAgICByZWZzX25ldCA9IHtrLnJzcGxpdCgiLSIsIDEpWzBdIGZvciBrIGluIHdhbnR9IHwge2sucnNwbGl0KCItIiwgMSlbMF0gZm9yIGsgaW4gbmN9CiAgICBwaW5fc2V0ID0ge2Zyb3plbnNldCh2KTogbiBmb3IgbiwgdiBpbiBoYXZlX25ldHMuaXRlbXMoKX0KICAgIHByb2JsZW1zID0gW10KICAgIGZvciBuYW1lLCBwaW5zIGluIHNvcnRlZCh3YW50X25ldHMuaXRlbXMoKSk6CiAgICAgICAgaWYgbGVuKHBpbnMpIDwgMjoKICAgICAgICAgICAgY29udGludWUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyBhIG9uZS1waW4gbmV0IGNhbm5vdCBiZSBjb21wYXJlZCBieSBjb25uZWN0aXZpdHkKICAgICAgICBwY2JfbmFtZSA9IHBpbl9zZXQuZ2V0KGZyb3plbnNldChwaW5zKSkKICAgICAgICBpZiBwY2JfbmFtZSBpcyBOb25lOgogICAgICAgICAgICAjIGZpbmQgdGhlIFBDQiBuZXQgdGhhdCBob2xkcyBtb3N0IG9mIHRoZXNlIHBpbnMgdG8gc2hvdyB3aGF0IGRpZmZlcnMKICAgICAgICAgICAgYmVzdCA9IG1heChoYXZlX25ldHMuaXRlbXMoKSwga2V5PWxhbWJkYSBrdjogbGVuKGt2WzFdICYgcGlucyksIGRlZmF1bHQ9KE5vbmUsIHNldCgpKSkKICAgICAgICAgICAgcHJvYmxlbXMuYXBwZW5kKHsibmV0IjogbmFtZSwgInByb2JsZW0iOiAicGluIHNldCBkaWZmZXJzIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibWlzc2luZ19pbl9wY2IiOiBzb3J0ZWQocGlucyAtIGJlc3RbMV0pLCAiZXh0cmFfaW5fcGNiIjogc29ydGVkKGJlc3RbMV0gLSBwaW5zKSwgInBjYl9uZXQiOiBiZXN0WzBdfSkKICAgICAgICBlbGlmIG5vdCBwY2JfbmFtZS5zdGFydHN3aXRoKCIkIikgYW5kIHBjYl9uYW1lICE9IG5hbWU6CiAgICAgICAgICAgIHByb2JsZW1zLmFwcGVuZCh7Im5ldCI6IG5hbWUsICJwcm9ibGVtIjogIm5hbWUgZGlmZmVycyIsICJwY2JfbmV0IjogcGNiX25hbWV9KQogICAgd2FudF9zZXRzID0ge2Zyb3plbnNldCh2KSBmb3IgdiBpbiB3YW50X25ldHMudmFsdWVzKCkgaWYgbGVuKHYpID4gMX0KICAgIHBjYl9vbmx5ID0gW3sicGNiX25ldCI6IG4sICJwaW5zIjogc29ydGVkKHYpfSBmb3IgbiwgdiBpbiBoYXZlX25ldHMuaXRlbXMoKQogICAgICAgICAgICAgICAgaWYgbGVuKHYpID4gMSBhbmQgZnJvemVuc2V0KHYpIG5vdCBpbiB3YW50X3NldHNdCiAgICBuYW1lZF9vayA9IHN1bSgxIGZvciBuIGluIHdhbnRfbmV0cyBpZiBub3QgYW55KHByWyJuZXQiXSA9PSBuIGZvciBwciBpbiBwcm9ibGVtcykpCiAgICByZXR1cm4gewogICAgICAgICJyZWZzX29ubHlfaW5fbmV0bGlzdCI6IHNvcnRlZChyZWZzX25ldCAtIHJlZnNfcGNiKSwKICAgICAgICAicmVmc19vbmx5X2luX3BjYiI6IHNvcnRlZChyZWZzX3BjYiAtIHJlZnNfbmV0KSwKICAgICAgICAibmV0X3Byb2JsZW1zIjogcHJvYmxlbXMsCiAgICAgICAgInBjYl9uZXRzX25vdF9pbl9uZXRsaXN0IjogcGNiX29ubHksCiAgICAgICAgImNvdW50cyI6IHsicGFydHNfcGNiIjogbGVuKHJlZnNfcGNiKSwgInBhcnRzX25ldGxpc3QiOiBsZW4ocmVmc19uZXQpLAogICAgICAgICAgICAgICAgICAgIm5ldHNfbmV0bGlzdCI6IGxlbih3YW50X25ldHMpLCAibmV0c19wY2IiOiBsZW4oaGF2ZV9uZXRzKSwgIm5ldHNfb2siOiBuYW1lZF9va30sCiAgICB9CgoKZGVmIGNoZWNrX3BsYWNlbWVudChwYXJ0cywgc3BlYywgZWRnZT0wLjc1LCBleGVtcHQ9KCksIGhvbGVfY2xlYXI9MS4wLCBnYXA9MC4wKToKICAgICIiIlBsYWNlbWVudCBydWxlcyBvbiBwYXJ0IGJvdW5kaW5nIGJveGVzIChtbSwgb3JpZ2luIGxvd2VyLWxlZnQpLiBBIHBhcnQgY29tcGxldGVseSBvdXRzaWRlIHRoZSBib2FyZCBpcyAib2ZmX2JvYXJkIgogICAgKG5vdCBwbGFjZWQgeWV0KSwgbm90IGEgdmlvbGF0aW9uLiBSdWxlczogZWRnZSBtYXJnaW4gKGV4ZW1wdCByZWZzIG1heSB0b3VjaCB0aGUgZWRnZSksIGtlZXAtb3V0IHJlZ2lvbnMsIG1vdW50aW5nLWhvbGUKICAgIGNsZWFyYW5jZSwgYW5kIGJib3ggb3ZlcmxhcCBiZXR3ZWVuIHBhcnRzIG9uIHRoZSBzYW1lIHNpZGUgKGdhcCA9IGV4dHJhIHNwYWNpbmcgcmVxdWlyZWQpLiIiIgogICAgVywgSCA9IGZsb2F0KHNwZWNbIlciXSksIGZsb2F0KHNwZWNbIkgiXSkKICAgIGV4ZW1wdCA9IHNldChleGVtcHQpCiAgICByZXMgPSB7Im9mZl9ib2FyZCI6IFtdLCAiZWRnZSI6IFtdLCAia2VlcG91dCI6IFtdLCAiaG9sZSI6IFtdLCAib3ZlcmxhcCI6IFtdLCAibm9fYmJveCI6IFtdfQogICAgb24gPSBbXQogICAgZm9yIHAgaW4gcGFydHM6CiAgICAgICAgYmIgPSBwLmdldCgiYmJveCIpCiAgICAgICAgaWYgbm90IGJiOgogICAgICAgICAgICByZXNbIm5vX2Jib3giXS5hcHBlbmQocFsicmVmIl0pOyBjb250aW51ZQogICAgICAgIHgxLCB5MSwgeDIsIHkyID0gYmIKICAgICAgICBpZiB4MiA8PSAwIG9yIHgxID49IFcgb3IgeTIgPD0gMCBvciB5MSA+PSBIOgogICAgICAgICAgICByZXNbIm9mZl9ib2FyZCJdLmFwcGVuZChwWyJyZWYiXSk7IGNvbnRpbnVlCiAgICAgICAgb24uYXBwZW5kKHApCiAgICAgICAgaWYgcFsicmVmIl0gbm90IGluIGV4ZW1wdDoKICAgICAgICAgICAgbSA9IFtyb3VuZCh4MSwgMiksIHJvdW5kKHkxLCAyKSwgcm91bmQoVyAtIHgyLCAyKSwgcm91bmQoSCAtIHkyLCAyKV0KICAgICAgICAgICAgaWYgbWluKG0pIDwgZWRnZToKICAgICAgICAgICAgICAgIHJlc1siZWRnZSJdLmFwcGVuZCh7InJlZiI6IHBbInJlZiJdLCAibWFyZ2luc19tbShsZWZ0LGJvdHRvbSxyaWdodCx0b3ApIjogbSwgIm5lZWQiOiBlZGdlfSkKICAgICAgICBmb3IgayBpbiBzcGVjLmdldCgia2VlcG91dHMiLCBbXSk6CiAgICAgICAgICAgIGlmIHgxIDwga1sieDIiXSBhbmQgeDIgPiBrWyJ4MSJdIGFuZCB5MSA8IGtbInkyIl0gYW5kIHkyID4ga1sieTEiXToKICAgICAgICAgICAgICAgIHJlc1sia2VlcG91dCJdLmFwcGVuZCh7InJlZiI6IHBbInJlZiJdLCAia2VlcG91dCI6IGsuZ2V0KCJuYW1lIiwgImtlZXBvdXQiKX0pCiAgICAgICAgZm9yIGggaW4gc3BlYy5nZXQoImhvbGVzIiwgW10pOgogICAgICAgICAgICBjeCA9IG1pbihtYXgoaFsieCJdLCB4MSksIHgyKTsgY3kgPSBtaW4obWF4KGhbInkiXSwgeTEpLCB5MikKICAgICAgICAgICAgZCA9ICgoY3ggLSBoWyJ4Il0pICoqIDIgKyAoY3kgLSBoWyJ5Il0pICoqIDIpICoqIDAuNQogICAgICAgICAgICBpZiBkIDwgaFsiZCJdIC8gMiArIGhvbGVfY2xlYXI6CiAgICAgICAgICAgICAgICByZXNbImhvbGUiXS5hcHBlbmQoeyJyZWYiOiBwWyJyZWYiXSwgImRpc3RhbmNlX3RvX2hvbGVfZWRnZV9tbSI6IHJvdW5kKGQgLSBoWyJkIl0gLyAyLCAyKSwgIm5lZWQiOiBob2xlX2NsZWFyfSkKICAgIGZvciBpIGluIHJhbmdlKGxlbihvbikpOgogICAgICAgIGZvciBqIGluIHJhbmdlKGkgKyAxLCBsZW4ob24pKToKICAgICAgICAgICAgYSwgYiA9IG9uW2ldLCBvbltqXQogICAgICAgICAgICBpZiBhWyJsYXllciJdICE9IGJbImxheWVyIl06CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBheDEsIGF5MSwgYXgyLCBheTIgPSBhWyJiYm94Il07IGJ4MSwgYnkxLCBieDIsIGJ5MiA9IGJbImJib3giXQogICAgICAgICAgICBpZiBheDEgPCBieDIgKyBnYXAgYW5kIGF4MiArIGdhcCA+IGJ4MSBhbmQgYXkxIDwgYnkyICsgZ2FwIGFuZCBheTIgKyBnYXAgPiBieTE6CiAgICAgICAgICAgICAgICByZXNbIm92ZXJsYXAiXS5hcHBlbmQoW2FbInJlZiJdLCBiWyJyZWYiXV0pCiAgICByZXNbImNvdW50cyJdID0geyJwYXJ0cyI6IGxlbihwYXJ0cyksICJvbl9ib2FyZCI6IGxlbihvbiksICJvZmZfYm9hcmQiOiBsZW4ocmVzWyJvZmZfYm9hcmQiXSksCiAgICAgICAgICAgICAgICAgICAgICJlZGdlIjogbGVuKHJlc1siZWRnZSJdKSwgImtlZXBvdXQiOiBsZW4ocmVzWyJrZWVwb3V0Il0pLCAiaG9sZSI6IGxlbihyZXNbImhvbGUiXSksCiAgICAgICAgICAgICAgICAgICAgICJvdmVybGFwIjogbGVuKHJlc1sib3ZlcmxhcCJdKSwgIm5vX2Jib3giOiBsZW4ocmVzWyJub19iYm94Il0pfQogICAgcmVzWyJyZXN1bHQiXSA9ICJvayIgaWYgbm90IChyZXNbImVkZ2UiXSBvciByZXNbImtlZXBvdXQiXSBvciByZXNbImhvbGUiXSBvciByZXNbIm92ZXJsYXAiXSBvciByZXNbIm5vX2Jib3giXSkgZWxzZSAiVklPTEFUSU9OUyIKICAgIHJlc1sicGxhY2VkX2FsbCJdID0gbm90IHJlc1sib2ZmX2JvYXJkIl0gYW5kIG5vdCByZXNbIm5vX2Jib3giXQogICAgcmV0dXJuIHJlcwoKCmRlZiBtYWluKCk6CiAgICBhcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1zZXNzaW9uIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1wY2IiLCByZXF1aXJlZD1UcnVlLCBoZWxwPSJQQ0IgZG9jdW1lbnQgdXVpZCAoZnJvbSBkbXRfUGNiLmdldEFsbFBjYnNJbmZvKSIpCiAgICBzdWIgPSBhcC5hZGRfc3VicGFyc2VycyhkZXN0PSJvcCIsIHJlcXVpcmVkPVRydWUpCiAgICBzdWIuYWRkX3BhcnNlcigic3RhdHVzIikKICAgIHNwID0gc3ViLmFkZF9wYXJzZXIoImxheWVycyIpOyBzcC5hZGRfYXJndW1lbnQoIi0tY29wcGVyIiwgdHlwZT1pbnQsIHJlcXVpcmVkPVRydWUsIGNob2ljZXM9KDIsIDQsIDYpKQogICAgc3AgPSBzdWIuYWRkX3BhcnNlcigicnVsZXMiKTsgc3AuYWRkX2FyZ3VtZW50KCItLW5hbWUiLCByZXF1aXJlZD1UcnVlKQogICAgc3ViLmFkZF9wYXJzZXIoImltcG9ydCIpCiAgICBzcCA9IHN1Yi5hZGRfcGFyc2VyKCJwYXJpdHkiKTsgc3AuYWRkX2FyZ3VtZW50KCItLW5ldGxpc3QiLCByZXF1aXJlZD1UcnVlKQogICAgc3ViLmFkZF9wYXJzZXIoImRyYyIpCiAgICBzcCA9IHN1Yi5hZGRfcGFyc2VyKCJvdXRsaW5lIiwgaGVscD0iYm9hcmQgb3V0bGluZSArIE5QVEggaG9sZXMgKyBrZWVwLW91dHMgZnJvbSBhIEpTT04gZmlsZSAobW0sIG9yaWdpbiBsb3dlci1sZWZ0LCBZIHVwKSIpCiAgICBzcC5hZGRfYXJndW1lbnQoIi0tc3BlYyIsIHJlcXVpcmVkPVRydWUpCiAgICBzdWIuYWRkX3BhcnNlcigib3V0bGluZV9jbGVhciIsIGhlbHA9InJlbW92ZSBvdXRsaW5lLCByZWdpb25zIGFuZCBmcmVlIHBhZHMgKHBhcnRzIHVudG91Y2hlZCkiKQogICAgc3AgPSBzdWIuYWRkX3BhcnNlcigiYXV0b2xheW91dCIsIGhlbHA9InJ1biBFYXN5RURBJ3Mgb3duIGF1dG8gcGxhY2VtZW50IChjYW5jZWxsYWJsZSBqb2IpIGFuZCB0aGVuIHBsYWNlX2NoZWNrIikKICAgIHNwLmFkZF9hcmd1bWVudCgiLS1zcGVjIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIHNwLmFkZF9hcmd1bWVudCgiLS1tYXgtd2FpdCIsIHR5cGU9aW50LCBkZWZhdWx0PTYwMCwgaGVscD0ic2Vjb25kcyBiZWZvcmUgdGhlIGpvYiBpcyBjYW5jZWxsZWQiKQogICAgc3AuYWRkX2FyZ3VtZW50KCItLWV4ZW1wdCIsIGRlZmF1bHQ9IiIpCiAgICBzcCA9IHN1Yi5hZGRfcGFyc2VyKCJwbGFjZV9jaGVjayIsIGhlbHA9ImVkZ2UgbWFyZ2luIC8ga2VlcC1vdXQgLyBob2xlIGNsZWFyYW5jZSAvIG92ZXJsYXAgb24gcGFydCBib3VuZGluZyBib3hlcyIpCiAgICBzcC5hZGRfYXJndW1lbnQoIi0tc3BlYyIsIHJlcXVpcmVkPVRydWUsIGhlbHA9InRoZSBzYW1lIG91dGxpbmUgSlNPTiB1c2VkIGJ5IHRoZSBvdXRsaW5lIG9wIikKICAgIHNwLmFkZF9hcmd1bWVudCgiLS1lZGdlIiwgdHlwZT1mbG9hdCwgZGVmYXVsdD0wLjc1LCBoZWxwPSJtaW4gbWFyZ2luIHRvIHRoZSBib2FyZCBlZGdlIGluIG1tIChHNCBmcm96ZW4gMC43NSkiKQogICAgc3AuYWRkX2FyZ3VtZW50KCItLWV4ZW1wdCIsIGRlZmF1bHQ9IiIsIGhlbHA9ImNvbW1hIGxpc3Qgb2YgcmVmcyBhbGxvd2VkIHRvIHRvdWNoIHRoZSBlZGdlIChjb25uZWN0b3JzKSIpCiAgICBzcC5hZGRfYXJndW1lbnQoIi0taG9sZS1jbGVhciIsIHR5cGU9ZmxvYXQsIGRlZmF1bHQ9MS4wKQogICAgc3AuYWRkX2FyZ3VtZW50KCItLWdhcCIsIHR5cGU9ZmxvYXQsIGRlZmF1bHQ9MC4wLCBoZWxwPSJleHRyYSBzcGFjaW5nIGJldHdlZW4gcGFydCBib3VuZGluZyBib3hlcyBpbiBtbSIpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBpZiBub3QgU0lEX1JFLm1hdGNoKGEuc2Vzc2lvbik6CiAgICAgICAgZmFpbCgiLS1zZXNzaW9uIOimgeaYryBFYXN5RURBIG9wZW4g5Zue5YKz55qEIHNlc3Npb25JZCIpCiAgICBpZiBub3QgUENCX1JFLm1hdGNoKGEucGNiKToKICAgICAgICBmYWlsKCItLXBjYiDopoHmmK8gUENCIOaWh+S7tueahCB1dWlkIikKICAgIHByZWZsaWdodChhLnNlc3Npb24pCiAgICBhcmdzID0geyJwY2IiOiBhLnBjYn0KICAgIGlmIGEub3AgPT0gInBhcml0eSI6CiAgICAgICAgbmwgPSBQYXRoKGEubmV0bGlzdCkucmVzb2x2ZSgpCiAgICAgICAgaWYgbm90IG5sLmlzX2ZpbGUoKToKICAgICAgICAgICAgZmFpbChmIuaJvuS4jeWIsOe2suihqCB7bmx9IikKICAgICAgICByID0gaW52b2tlKGEuc2Vzc2lvbiwgInBjYl9vcHMuanMiLCB7KiphcmdzLCAib3AiOiAicGFydHMifSkKICAgICAgICByZXMgPSBwYXJpdHkoclsicGFydHMiXSwgbmwpCiAgICAgICAgb2sgPSBub3QgKHJlc1sicmVmc19vbmx5X2luX25ldGxpc3QiXSBvciByZXNbInJlZnNfb25seV9pbl9wY2IiXSBvciByZXNbIm5ldF9wcm9ibGVtcyJdIG9yIHJlc1sicGNiX25ldHNfbm90X2luX25ldGxpc3QiXSkKICAgICAgICBvdXQoeyJvayI6IFRydWUsICJwYXJpdHkiOiAib2siIGlmIG9rIGVsc2UgIk1JU01BVENIIiwgKipyZXN9KQogICAgaWYgYS5vcCA9PSAiYXV0b2xheW91dCI6CiAgICAgICAgaW1wb3J0IHRpbWUKICAgICAgICBzcGVjID0ganNvbi5sb2FkcyhQYXRoKGEuc3BlYykucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIHN0ID0gaW52b2tlKGEuc2Vzc2lvbiwgInBjYl9vcHMuanMiLCB7KiphcmdzLCAib3AiOiAiYXV0b2xheW91dF9zdGFydCJ9KQogICAgICAgIGpvYiwgdDAsIGxhc3QgPSBzdFsiam9iSWQiXSwgdGltZS50aW1lKCksIE5vbmUKICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICB0aW1lLnNsZWVwKDUpCiAgICAgICAgICAgIGxhc3QgPSBpbnZva2UoYS5zZXNzaW9uLCAicGNiX29wcy5qcyIsIHsqKmFyZ3MsICJvcCI6ICJhdXRvbGF5b3V0X3N0YXR1cyIsICJqb2JJZCI6IGpvYn0pCiAgICAgICAgICAgIHN0YXRlID0gKChsYXN0LmdldCgic3RhdHVzIikgb3Ige30pLmdldCgic3RhdGUiKSBvciAiIikubG93ZXIoKSAgICMgcnVubmluZyAvIGNvbXBsZXRlZCAvIGZhaWxlZCAvIGNhbmNlbGxlZAogICAgICAgICAgICBpZiBzdGF0ZSBhbmQgc3RhdGUgIT0gInJ1bm5pbmciOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgaWYgdGltZS50aW1lKCkgLSB0MCA+IGEubWF4X3dhaXQ6CiAgICAgICAgICAgICAgICBpbnZva2UoYS5zZXNzaW9uLCAicGNiX29wcy5qcyIsIHsqKmFyZ3MsICJvcCI6ICJhdXRvbGF5b3V0X2NhbmNlbCIsICJqb2JJZCI6IGpvYn0pCiAgICAgICAgICAgICAgICBmYWlsKGYi6Ieq5YuV5pO65Lu26LaF6YGOIHthLm1heF93YWl0fSDnp5LvvIzlt7Llj5bmtojvvIjlj5bmtojmnIPkuJ/mo4Tlt7Lnrpflh7rnmoTntZDmnpzvvIkiLCBqb2I9am9iLCBzdGF0dXM9bGFzdC5nZXQoInN0YXR1cyIpKQogICAgICAgIHIgPSBpbnZva2UoYS5zZXNzaW9uLCAicGNiX29wcy5qcyIsIHsqKmFyZ3MsICJvcCI6ICJiYm94ZXMifSkKICAgICAgICByZXMgPSBjaGVja19wbGFjZW1lbnQoclsicGFydHMiXSwgc3BlYywgMC43NSwgW3ggZm9yIHggaW4gYS5leGVtcHQuc3BsaXQoIiwiKSBpZiB4XSkKICAgICAgICBvdXQoeyJvayI6IFRydWUsICJqb2IiOiBqb2IsICJzZWNvbmRzIjogcm91bmQodGltZS50aW1lKCkgLSB0MCksICJzdGF0dXMiOiBsYXN0LmdldCgic3RhdHVzIiksICJsb2dfdGFpbCI6IGxhc3QuZ2V0KCJsb2ciKSwgImNoZWNrIjogcmVzfSkKICAgIGlmIGEub3AgPT0gInBsYWNlX2NoZWNrIjoKICAgICAgICBzcGVjID0ganNvbi5sb2FkcyhQYXRoKGEuc3BlYykucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIHIgPSBpbnZva2UoYS5zZXNzaW9uLCAicGNiX29wcy5qcyIsIHsqKmFyZ3MsICJvcCI6ICJiYm94ZXMifSkKICAgICAgICByZXMgPSBjaGVja19wbGFjZW1lbnQoclsicGFydHMiXSwgc3BlYywgYS5lZGdlLCBbeCBmb3IgeCBpbiBhLmV4ZW1wdC5zcGxpdCgiLCIpIGlmIHhdLCBhLmhvbGVfY2xlYXIsIGEuZ2FwKQogICAgICAgIG91dCh7Im9rIjogVHJ1ZSwgKipyZXN9KQogICAgaWYgYS5vcCA9PSAib3V0bGluZSI6CiAgICAgICAgc3BlYyA9IGpzb24ubG9hZHMoUGF0aChhLnNwZWMpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICBhcmdzLnVwZGF0ZSh7azogc3BlY1trXSBmb3IgayBpbiAoIlciLCAiSCIsICJob2xlcyIsICJrZWVwb3V0cyIpIGlmIGsgaW4gc3BlY30pCiAgICBpZiBhLm9wID09ICJsYXllcnMiOgogICAgICAgIGFyZ3NbImNvcHBlciJdID0gYS5jb3BwZXIKICAgIGlmIGEub3AgPT0gInJ1bGVzIjoKICAgICAgICBhcmdzWyJuYW1lIl0gPSBhLm5hbWUKICAgIHIgPSBpbnZva2UoYS5zZXNzaW9uLCAicGNiX29wcy5qcyIsIHsqKmFyZ3MsICJvcCI6IGEub3B9KQogICAgaWYgYS5vcCA9PSAiZHJjIjoKICAgICAgICAjIEVhc3lFREEgbmVzdHMgdGhlIHJlc3VsdDogY2F0ZWdvcnkgLT4gbmV0IC0+IGl0ZW1zLiBHaXZlIGNvdW50cyBzbyBhIGNhbGxlciBjYW4gc2VlICIwIGVycm9ycyIgYXQgYSBnbGFuY2UuCiAgICAgICAgY2F0cyA9IHt9CiAgICAgICAgZm9yIGNhdCBpbiByLmdldCgiZHJjIikgb3IgW106CiAgICAgICAgICAgIG4gPSAwCiAgICAgICAgICAgIGZvciBncnAgaW4gY2F0LmdldCgibGlzdCIsIFtdKToKICAgICAgICAgICAgICAgIG4gKz0gbGVuKGdycC5nZXQoImxpc3QiLCBbXSkpIGlmIGlzaW5zdGFuY2UoZ3JwLCBkaWN0KSBhbmQgImxpc3QiIGluIGdycCBlbHNlIDEKICAgICAgICAgICAgY2F0c1tjYXQuZ2V0KCJuYW1lIiwgIj8iKV0gPSBuCiAgICAgICAgclsic3VtbWFyeSJdID0geyJ0b3RhbCI6IHN1bShjYXRzLnZhbHVlcygpKSwgImJ5X2NhdGVnb3J5IjogY2F0cywgImNsZWFuIjogc3VtKGNhdHMudmFsdWVzKCkpID09IDB9CiAgICBvdXQoeyJvayI6IFRydWUsICoqcn0pCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""pcb_setup.py — guarded PCB steps for G3 (Kiro 2026-12-17, Redmine #155).
+
+The PCB twin of sch_draw.py: one operation per call, every operation reads back what it did, and the
+result is one JSON line. It does not place or route; EasyEDA's own autoLayout / startAutoRouting do that
+later, and this tool checks what they leave behind.
+
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> status
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> layers --copper 4
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> rules --name "JLCPCB Capability(Multiple Layers Board)"
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> import
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> parity --netlist <design_netlist.json>
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> drc
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> place_check --spec <outline.json> [--edge 0.75] [--exempt J1,L4,L5,J_QL]
+  python3 tools/scripts/pcb_setup.py --session <sid> --pcb <pcbUuid> outline --spec <outline.json>   # also: outline_clear
+
+parity compares the parts and pin→net bindings now in the PCB with the design netlist JSON (the same
+file sch_draw uses) and lists every difference. Nothing here writes outside EasyEDA.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from sch_draw import SID_RE, fail, invoke, out, preflight  # noqa: E402
+
+PCB_RE = re.compile(r"^[0-9a-f]{8,40}$")
+
+
+def netlist_bindings(path: Path):
+    d = json.loads(path.read_text(encoding="utf-8"))
+    pins = d.get("pins", d)
+    return {k: v for k, v in pins.items()}, set(d.get("nc", []))
+
+
+def parity(parts, netlist_path: Path):
+    """Connectivity comparison. EasyEDA names unlabelled nets "$<page>N<n>" (e.g. $5N20) in the PCB, so
+    a net whose PCB name starts with "$" matches by its pin set only; a named net must match name and pins."""
+    want, nc = netlist_bindings(netlist_path)
+    want_nets: dict[str, set] = {}
+    for k, v in want.items():
+        want_nets.setdefault(v, set()).add(k)
+    have_nets: dict[str, set] = {}
+    for p in parts:
+        for pin in p["pins"]:
+            if pin["net"]:
+                have_nets.setdefault(pin["net"], set()).add(f"{p['ref']}-{pin['num']}")
+    refs_pcb = {p["ref"] for p in parts}
+    refs_net = {k.rsplit("-", 1)[0] for k in want} | {k.rsplit("-", 1)[0] for k in nc}
+    pin_set = {frozenset(v): n for n, v in have_nets.items()}
+    problems = []
+    for name, pins in sorted(want_nets.items()):
+        if len(pins) < 2:
+            continue                                  # a one-pin net cannot be compared by connectivity
+        pcb_name = pin_set.get(frozenset(pins))
+        if pcb_name is None:
+            # find the PCB net that holds most of these pins to show what differs
+            best = max(have_nets.items(), key=lambda kv: len(kv[1] & pins), default=(None, set()))
+            problems.append({"net": name, "problem": "pin set differs",
+                             "missing_in_pcb": sorted(pins - best[1]), "extra_in_pcb": sorted(best[1] - pins), "pcb_net": best[0]})
+        elif not pcb_name.startswith("$") and pcb_name != name:
+            problems.append({"net": name, "problem": "name differs", "pcb_net": pcb_name})
+    want_sets = {frozenset(v) for v in want_nets.values() if len(v) > 1}
+    pcb_only = [{"pcb_net": n, "pins": sorted(v)} for n, v in have_nets.items()
+                if len(v) > 1 and frozenset(v) not in want_sets]
+    named_ok = sum(1 for n in want_nets if not any(pr["net"] == n for pr in problems))
+    return {
+        "refs_only_in_netlist": sorted(refs_net - refs_pcb),
+        "refs_only_in_pcb": sorted(refs_pcb - refs_net),
+        "net_problems": problems,
+        "pcb_nets_not_in_netlist": pcb_only,
+        "counts": {"parts_pcb": len(refs_pcb), "parts_netlist": len(refs_net),
+                   "nets_netlist": len(want_nets), "nets_pcb": len(have_nets), "nets_ok": named_ok},
+    }
+
+
+def check_placement(parts, spec, edge=0.75, exempt=(), hole_clear=1.0, gap=0.0):
+    """Placement rules on part bounding boxes (mm, origin lower-left). A part completely outside the board is "off_board"
+    (not placed yet), not a violation. Rules: edge margin (exempt refs may touch the edge), keep-out regions, mounting-hole
+    clearance, and bbox overlap between parts on the same side (gap = extra spacing required)."""
+    W, H = float(spec["W"]), float(spec["H"])
+    exempt = set(exempt)
+    res = {"off_board": [], "edge": [], "keepout": [], "hole": [], "overlap": [], "no_bbox": []}
+    on = []
+    for p in parts:
+        bb = p.get("bbox")
+        if not bb:
+            res["no_bbox"].append(p["ref"]); continue
+        x1, y1, x2, y2 = bb
+        if x2 <= 0 or x1 >= W or y2 <= 0 or y1 >= H:
+            res["off_board"].append(p["ref"]); continue
+        on.append(p)
+        if p["ref"] not in exempt:
+            m = [round(x1, 2), round(y1, 2), round(W - x2, 2), round(H - y2, 2)]
+            if min(m) < edge:
+                res["edge"].append({"ref": p["ref"], "margins_mm(left,bottom,right,top)": m, "need": edge})
+        for k in spec.get("keepouts", []):
+            if x1 < k["x2"] and x2 > k["x1"] and y1 < k["y2"] and y2 > k["y1"]:
+                res["keepout"].append({"ref": p["ref"], "keepout": k.get("name", "keepout")})
+        for h in spec.get("holes", []):
+            cx = min(max(h["x"], x1), x2); cy = min(max(h["y"], y1), y2)
+            d = ((cx - h["x"]) ** 2 + (cy - h["y"]) ** 2) ** 0.5
+            if d < h["d"] / 2 + hole_clear:
+                res["hole"].append({"ref": p["ref"], "distance_to_hole_edge_mm": round(d - h["d"] / 2, 2), "need": hole_clear})
+    for i in range(len(on)):
+        for j in range(i + 1, len(on)):
+            a, b = on[i], on[j]
+            if a["layer"] != b["layer"]:
+                continue
+            ax1, ay1, ax2, ay2 = a["bbox"]; bx1, by1, bx2, by2 = b["bbox"]
+            if ax1 < bx2 + gap and ax2 + gap > bx1 and ay1 < by2 + gap and ay2 + gap > by1:
+                res["overlap"].append([a["ref"], b["ref"]])
+    res["counts"] = {"parts": len(parts), "on_board": len(on), "off_board": len(res["off_board"]),
+                     "edge": len(res["edge"]), "keepout": len(res["keepout"]), "hole": len(res["hole"]),
+                     "overlap": len(res["overlap"]), "no_bbox": len(res["no_bbox"])}
+    res["result"] = "ok" if not (res["edge"] or res["keepout"] or res["hole"] or res["overlap"] or res["no_bbox"]) else "VIOLATIONS"
+    res["placed_all"] = not res["off_board"] and not res["no_bbox"]
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--session", required=True)
+    ap.add_argument("--pcb", required=True, help="PCB document uuid (from dmt_Pcb.getAllPcbsInfo)")
+    sub = ap.add_subparsers(dest="op", required=True)
+    sub.add_parser("status")
+    sp = sub.add_parser("layers"); sp.add_argument("--copper", type=int, required=True, choices=(2, 4, 6))
+    sp = sub.add_parser("rules"); sp.add_argument("--name", required=True)
+    sub.add_parser("import")
+    sp = sub.add_parser("parity"); sp.add_argument("--netlist", required=True)
+    sub.add_parser("drc")
+    sp = sub.add_parser("outline", help="board outline + NPTH holes + keep-outs from a JSON file (mm, origin lower-left, Y up)")
+    sp.add_argument("--spec", required=True)
+    sub.add_parser("outline_clear", help="remove outline, regions and free pads (parts untouched)")
+    sp = sub.add_parser("autolayout", help="run EasyEDA's own auto placement (cancellable job) and then place_check")
+    sp.add_argument("--spec", required=True)
+    sp.add_argument("--max-wait", type=int, default=600, help="seconds before the job is cancelled")
+    sp.add_argument("--exempt", default="")
+    sp = sub.add_parser("place_check", help="edge margin / keep-out / hole clearance / overlap on part bounding boxes")
+    sp.add_argument("--spec", required=True, help="the same outline JSON used by the outline op")
+    sp.add_argument("--edge", type=float, default=0.75, help="min margin to the board edge in mm (G4 frozen 0.75)")
+    sp.add_argument("--exempt", default="", help="comma list of refs allowed to touch the edge (connectors)")
+    sp.add_argument("--hole-clear", type=float, default=1.0)
+    sp.add_argument("--gap", type=float, default=0.0, help="extra spacing between part bounding boxes in mm")
+    a = ap.parse_args()
+    if not SID_RE.match(a.session):
+        fail("--session 要是 EasyEDA open 回傳的 sessionId")
+    if not PCB_RE.match(a.pcb):
+        fail("--pcb 要是 PCB 文件的 uuid")
+    preflight(a.session)
+    args = {"pcb": a.pcb}
+    if a.op == "parity":
+        nl = Path(a.netlist).resolve()
+        if not nl.is_file():
+            fail(f"找不到網表 {nl}")
+        r = invoke(a.session, "pcb_ops.js", {**args, "op": "parts"})
+        res = parity(r["parts"], nl)
+        ok = not (res["refs_only_in_netlist"] or res["refs_only_in_pcb"] or res["net_problems"] or res["pcb_nets_not_in_netlist"])
+        out({"ok": True, "parity": "ok" if ok else "MISMATCH", **res})
+    if a.op == "autolayout":
+        import time
+        spec = json.loads(Path(a.spec).read_text(encoding="utf-8"))
+        st = invoke(a.session, "pcb_ops.js", {**args, "op": "autolayout_start"})
+        job, t0, last = st["jobId"], time.time(), None
+        while True:
+            time.sleep(5)
+            last = invoke(a.session, "pcb_ops.js", {**args, "op": "autolayout_status", "jobId": job})
+            state = ((last.get("status") or {}).get("state") or "").lower()   # running / completed / failed / cancelled
+            if state and state != "running":
+                break
+            if time.time() - t0 > a.max_wait:
+                invoke(a.session, "pcb_ops.js", {**args, "op": "autolayout_cancel", "jobId": job})
+                fail(f"自動擺件超過 {a.max_wait} 秒，已取消（取消會丟棄已算出的結果）", job=job, status=last.get("status"))
+        r = invoke(a.session, "pcb_ops.js", {**args, "op": "bboxes"})
+        res = check_placement(r["parts"], spec, 0.75, [x for x in a.exempt.split(",") if x])
+        out({"ok": True, "job": job, "seconds": round(time.time() - t0), "status": last.get("status"), "log_tail": last.get("log"), "check": res})
+    if a.op == "place_check":
+        spec = json.loads(Path(a.spec).read_text(encoding="utf-8"))
+        r = invoke(a.session, "pcb_ops.js", {**args, "op": "bboxes"})
+        res = check_placement(r["parts"], spec, a.edge, [x for x in a.exempt.split(",") if x], a.hole_clear, a.gap)
+        out({"ok": True, **res})
+    if a.op == "outline":
+        spec = json.loads(Path(a.spec).read_text(encoding="utf-8"))
+        args.update({k: spec[k] for k in ("W", "H", "holes", "keepouts") if k in spec})
+    if a.op == "layers":
+        args["copper"] = a.copper
+    if a.op == "rules":
+        args["name"] = a.name
+    r = invoke(a.session, "pcb_ops.js", {**args, "op": a.op})
+    if a.op == "drc":
+        # EasyEDA nests the result: category -> net -> items. Give counts so a caller can see "0 errors" at a glance.
+        cats = {}
+        for cat in r.get("drc") or []:
+            n = 0
+            for grp in cat.get("list", []):
+                n += len(grp.get("list", [])) if isinstance(grp, dict) and "list" in grp else 1
+            cats[cat.get("name", "?")] = n
+        r["summary"] = {"total": sum(cats.values()), "by_category": cats, "clean": sum(cats.values()) == 0}
+    out({"ok": True, **r})
+
+
+if __name__ == "__main__":
+    main()

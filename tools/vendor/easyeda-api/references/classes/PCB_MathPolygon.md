@@ -1,1 +1,904 @@
-IyBQQ0JcX01hdGhQb2x5Z29uIGNsYXNzCgpQQ0IgJmFtcDsgZm9vdHByaW50IC8gcG9seWdvbiBtYXRoIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUENCX01hdGhQb2x5Z29uCmBgYAoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NhbGN1bGF0ZUJCb3hIZWlnaHQoY29tcGxleFBvbHlnb24pXSguL1BDQl9NYXRoUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgrorqHnrpflpJrovrnlvaLmupDmlbDnu4TnmoQgQkJveCDpq5jluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjYWxjdWxhdGVIZWlnaHQoY29tcGxleFBvbHlnb24pXSguL1BDQl9NYXRoUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ2FsY3VsYXRlIGNvbXBsZXggcG9seWdvbiBCQm94IGhlaWdodAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NhbGN1bGF0ZVdpZHRoKGNvbXBsZXhQb2x5Z29uKV0oLi9QQ0JfTWF0aFBvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENhbGN1bGF0ZSBjb21wbGV4IHBvbHlnb24gQkJveCB3aWR0aAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbnZlcnRJbWFnZVRvQ29tcGxleFBvbHlnb24oaW1hZ2VCbG9iLCBpbWFnZVdpZHRoLCBpbWFnZUhlaWdodCwgdG9sZXJhbmNlLCBzaW1wbGlmaWNhdGlvbiwgc21vb3RoaW5nLCBkZXNwZWNrbGluZywgd2hpdGVBc0JhY2tncm91bmRDb2xvciwgaW52ZXJzaW9uKV0oLi9QQ0JfTWF0aFBvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENvbnZlcnQgSW1hZ2UgdG8gQ29tcGxleCBwb2x5Z29uIG9iamVjdAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NyZWF0ZUNvbXBsZXhQb2x5Z29uKGNvbXBsZXhQb2x5Z29uKV0oLi9QQ0JfTWF0aFBvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQ3JlYXRlIENvbXBsZXggcG9seWdvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NyZWF0ZVBvbHlnb24ocG9seWdvbildKC4vUENCX01hdGhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNyZWF0ZSBTaW5nbGUgcG9seWdvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rpc2NyZXRpemUocG9seWdvbiwgb3B0aW9ucyldKC4vUENCX01hdGhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBEaXNjcmV0aXplIGEgc2luZ2xlIHBvbHlnb24gaW50byBwb2ludCBkYXRhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzcG9zZVRyYWNlKCldKC4vUENCX01hdGhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCumHiuaUvuaPj+aRueS8muivnei1hOa6kO+8iHdvcmtlciArIOWDj+e0oOe8k+WtmO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NwbGl0UG9seWdvbihjb21wbGV4UG9seWdvbnMpXSguL1BDQl9NYXRoUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpTcGxpdCBzaW5nbGUgcG9seWdvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RyYWNlSW1hZ2Uob3B0aW9ucyldKC4vUENCX01hdGhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWwhuWbvueJh+aPj+aRueS4uuefoumHj+i3r+W+hO+8iFNWRyBwYXRo77yJ77yM5bm25a+85Ye66aKE6KeI5Zu+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjYWxjdWxhdGViYm94aGVpZ2h0CgojIFBDQlxfTWF0aFBvbHlnb24uY2FsY3VsYXRlQkJveEhlaWdodCgpIG1ldGhvZAoK6K6h566X5aSa6L655b2i5rqQ5pWw57uE55qEIEJCb3gg6auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY2FsY3VsYXRlQkJveEhlaWdodCgKCWNvbXBsZXhQb2x5Z29uOiBUUENCX1BvbHlnb25Tb3VyY2VBcnJheSB8IEFycmF5PFRQQ0JfUG9seWdvblNvdXJjZUFycmF5PiwKKTogbnVtYmVyOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb21wbGV4UG9seWdvbgoKPC90ZD48dGQ+CgpbVFBDQlxfUG9seWdvblNvdXJjZUFycmF5XSguLi90eXBlcy9UUENCX1BvbHlnb25Tb3VyY2VBcnJheS5tZCkgXHwgQXJyYXkmbHQ7W1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKbnVtYmVyCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWNleS4quefqeW9oua6kOaVsOe7hO+8iOWuvSAxMDDjgIHpq5ggNTDvvInvvIxCQm94IOmrmOW6puS4uiA1MApjb25zb2xlLmxvZygncmVjdEhlaWdodDonLCBlZGEucGNiX01hdGhQb2x5Z29uLmNhbGN1bGF0ZUJCb3hIZWlnaHQoWydSJywgMCwgMCwgMTAwLCA1MCwgMCwgMF0pKTsKCi8vIDIuIOWNleS4quWchua6kOaVsOe7hO+8iOWchuW/g+WcqOWOn+eCueOAgeWNiuW+hCA1MO+8ie+8jEJCb3gg6auY5bqm5Li655u05b6EIDEwMApjb25zb2xlLmxvZygnY2lyY2xlSGVpZ2h0OicsIGVkYS5wY2JfTWF0aFBvbHlnb24uY2FsY3VsYXRlQkJveEhlaWdodChbJ0NJUkNMRScsIDAsIDAsIDUwXSkpOwoKLy8gMy4g5aSa5Z2X57uE5ZCI77ya55+p5b2iIFkg6IyD5Zu0IDDvvZ41MO+8jOWchiBZIOiMg+WbtCAxNzDvvZ4yMzDvvIzmlbTkvZPot6jluqYgMjMwCmNvbnNvbGUubG9nKCdtdWx0aUhlaWdodDonLCBlZGEucGNiX01hdGhQb2x5Z29uLmNhbGN1bGF0ZUJCb3hIZWlnaHQoWwoJWydSJywgMCwgMCwgMTAwLCA1MCwgMCwgMF0sCglbJ0NJUkNMRScsIDIwMCwgMjAwLCAzMF0sCl0pKTsKYGBgCgojIyMgY2FsY3VsYXRlaGVpZ2h0CgojIFBDQlxfTWF0aFBvbHlnb24uY2FsY3VsYXRlSGVpZ2h0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDYWxjdWxhdGUgY29tcGxleCBwb2x5Z29uIEJCb3ggaGVpZ2h0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY2FsY3VsYXRlSGVpZ2h0KAoJY29tcGxleFBvbHlnb246CgkJfCBUUENCX1BvbHlnb25Tb3VyY2VBcnJheQoJCXwgQXJyYXk8VFBDQl9Qb2x5Z29uU291cmNlQXJyYXk+CgkJfCBJUENCX1BvbHlnb24KCQl8IElQQ0JfQ29tcGxleFBvbHlnb24sCik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29tcGxleFBvbHlnb24KCjwvdGQ+PHRkPgoKW1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpIFx8IEFycmF5Jmx0O1tUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKTwhLS0gLS0+Jmd0OyBcfCBbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpIFx8IFtJUENCXF9Db21wbGV4UG9seWdvbl0oLi9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+CgpDb21wbGV4IHBvbHlnb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKbnVtYmVyCgpCQm94IGhlaWdodAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnn6nlvaLmupDmlbDnu4TvvIjlrr0gMTAw44CB6auYIDUw77yJ77yMQkJveCDpq5jluqbkuLogNTAKY29uc29sZS5sb2coJ3JlY3RIZWlnaHQ6JywgZWRhLnBjYl9NYXRoUG9seWdvbi5jYWxjdWxhdGVIZWlnaHQoWydSJywgMCwgMCwgMTAwLCA1MCwgMCwgMF0pKTsKCi8vIDIuIOWchuW/g+WcqOWOn+eCueOAgeWNiuW+hCA1MCDnmoTlnIbvvIxCQm94IOmrmOW6puS4uuebtOW+hCAxMDAKY29uc29sZS5sb2coJ2NpcmNsZUhlaWdodDonLCBlZGEucGNiX01hdGhQb2x5Z29uLmNhbGN1bGF0ZUhlaWdodChbJ0NJUkNMRScsIDAsIDAsIDUwXSkpOwoKLy8gMy4g5Lyg5aSN5p2C5aSa6L655b2i5a+56LGh77ya55+p5b2iIFkg6IyD5Zu0IDDvvZ41MO+8jOWchiBZIOiMg+WbtCAxNzDvvZ4yMzDvvIzmlbTkvZPot6jluqYgMjMwCmNvbnN0IGNvbXBsZXhQb2x5Z29uID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVDb21wbGV4UG9seWdvbihbCglbJ1InLCAwLCAwLCAxMDAsIDUwLCAwLCAwXSwKCVsnQ0lSQ0xFJywgMjAwLCAyMDAsIDMwXSwKXSk7CmNvbnNvbGUubG9nKCdjb21wbGV4SGVpZ2h0OicsIGVkYS5wY2JfTWF0aFBvbHlnb24uY2FsY3VsYXRlSGVpZ2h0KGNvbXBsZXhQb2x5Z29uKSk7CmBgYAoKIyMjIGNhbGN1bGF0ZXdpZHRoCgojIFBDQlxfTWF0aFBvbHlnb24uY2FsY3VsYXRlV2lkdGgoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNhbGN1bGF0ZSBjb21wbGV4IHBvbHlnb24gQkJveCB3aWR0aAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNhbGN1bGF0ZVdpZHRoKAoJY29tcGxleFBvbHlnb246CgkJfCBUUENCX1BvbHlnb25Tb3VyY2VBcnJheQoJCXwgQXJyYXk8VFBDQl9Qb2x5Z29uU291cmNlQXJyYXk+CgkJfCBJUENCX1BvbHlnb24KCQl8IElQQ0JfQ29tcGxleFBvbHlnb24sCik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29tcGxleFBvbHlnb24KCjwvdGQ+PHRkPgoKW1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpIFx8IEFycmF5Jmx0O1tUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKTwhLS0gLS0+Jmd0OyBcfCBbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpIFx8IFtJUENCXF9Db21wbGV4UG9seWdvbl0oLi9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+CgpDb21wbGV4IHBvbHlnb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKbnVtYmVyCgpCQm94IHdpZHRoCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOefqeW9oua6kOaVsOe7hO+8iOWuvSAxMDDjgIHpq5ggNTDvvInvvIxCQm94IOWuveW6puS4uiAxMDAKY29uc29sZS5sb2coJ3JlY3RXaWR0aDonLCBlZGEucGNiX01hdGhQb2x5Z29uLmNhbGN1bGF0ZVdpZHRoKFsnUicsIDAsIDAsIDEwMCwgNTAsIDAsIDBdKSk7CgovLyAyLiDlnIblv4PlnKjljp/ngrnjgIHljYrlvoQgNTAg55qE5ZyG77yMQkJveCDlrr3luqbkuLrnm7TlvoQgMTAwCmNvbnNvbGUubG9nKCdjaXJjbGVXaWR0aDonLCBlZGEucGNiX01hdGhQb2x5Z29uLmNhbGN1bGF0ZVdpZHRoKFsnQ0lSQ0xFJywgMCwgMCwgNTBdKSk7CgovLyAzLiDkvKDlpI3mnYLlpJrovrnlvaLlr7nosaHvvJrnn6nlvaIgWCDojIPlm7QgMO+9njEwMO+8jOWchiBYIOiMg+WbtCAxNzDvvZ4yMzDvvIzmlbTkvZPot6jluqYgMjMwCmNvbnN0IGNvbXBsZXhQb2x5Z29uID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVDb21wbGV4UG9seWdvbihbCglbJ1InLCAwLCAwLCAxMDAsIDUwLCAwLCAwXSwKCVsnQ0lSQ0xFJywgMjAwLCAyMDAsIDMwXSwKXSk7CmNvbnNvbGUubG9nKCdjb21wbGV4V2lkdGg6JywgZWRhLnBjYl9NYXRoUG9seWdvbi5jYWxjdWxhdGVXaWR0aChjb21wbGV4UG9seWdvbikpOwpgYGAKCiMjIyBjb252ZXJ0aW1hZ2V0b2NvbXBsZXhwb2x5Z29uCgojIFBDQlxfTWF0aFBvbHlnb24uY29udmVydEltYWdlVG9Db21wbGV4UG9seWdvbigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ29udmVydCBJbWFnZSB0byBDb21wbGV4IHBvbHlnb24gb2JqZWN0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY29udmVydEltYWdlVG9Db21wbGV4UG9seWdvbigKCWltYWdlQmxvYjogQmxvYiwKCWltYWdlV2lkdGg6IG51bWJlciwKCWltYWdlSGVpZ2h0OiBudW1iZXIsCgl0b2xlcmFuY2U/OiBudW1iZXIsCglzaW1wbGlmaWNhdGlvbj86IG51bWJlciwKCXNtb290aGluZz86IG51bWJlciwKCWRlc3BlY2tsaW5nPzogbnVtYmVyLAoJd2hpdGVBc0JhY2tncm91bmRDb2xvcj86IGJvb2xlYW4sCglpbnZlcnNpb24/OiBib29sZWFuLAopOiBQcm9taXNlPElQQ0JfQ29tcGxleFBvbHlnb24gfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppbWFnZUJsb2IKCjwvdGQ+PHRkPgoKQmxvYgoKPC90ZD48dGQ+CgpJbWFnZSBCbG9iIGZpbGUuIFlvdSBjYW4gdXNlIHRoZSAgbWV0aG9kIHRvIHJlYWQgYSBmaWxlIGZyb20gdGhlIGZpbGUgc3lzdGVtCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgppbWFnZVdpZHRoCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpJbWFnZSB3aWR0aAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaW1hZ2VIZWlnaHQKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCkltYWdlIGhlaWdodAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdG9sZXJhbmNlCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVG9sZXJhbmNlLCB2YWx1ZSByYW5nZSBgMGA8IS0tIC0tPi1gMWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNpbXBsaWZpY2F0aW9uCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU2ltcGxpZmljYXRpb24sIHZhbHVlIHJhbmdlIGAwYDwhLS0gLS0+LWAxYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKc21vb3RoaW5nCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU21vb3RoaW5nLCB2YWx1ZSByYW5nZSBgMGA8IS0tIC0tPi1gMS4zM2AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmRlc3BlY2tsaW5nCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGVzcGVja2xpbmcsIHZhbHVlIHJhbmdlIGAwYDwhLS0gLS0+LWA1YAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKd2hpdGVBc0JhY2tncm91bmRDb2xvcgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIHVzZSB3aGl0ZSBhcyB0aGUgYmFja2dyb3VuZCBjb2xvcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaW52ZXJzaW9uCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgaXQgaXMgaW52ZXJ0ZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfQ29tcGxleFBvbHlnb25dKC4vSVBDQl9Db21wbGV4UG9seWdvbi5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQ29tcGxleCBwb2x5Z29uIG9iamVjdAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlKggY2FudmFzIOeUu+S4gOW8oOa1i+ivleWbvu+8mueZveiJsuiDjOaZr++8jOS4remXtCAxMMOXMTAg5YOP57Sg55qE6buR6Imy5pa55Z2XCmNvbnN0IGNhbnZhcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2NhbnZhcycpOwpjYW52YXMud2lkdGggPSAyMDsKY2FudmFzLmhlaWdodCA9IDIwOwpjb25zdCBjdHggPSBjYW52YXMuZ2V0Q29udGV4dCgnMmQnKTsKY3R4LmZpbGxTdHlsZSA9ICcjZmZmZmZmJzsKY3R4LmZpbGxSZWN0KDAsIDAsIDIwLCAyMCk7CmN0eC5maWxsU3R5bGUgPSAnIzAwMDAwMCc7CmN0eC5maWxsUmVjdCg1LCA1LCAxMCwgMTApOwoKLy8gMi4g5a+85Ye65Li6IFBORyBCbG9iCmNvbnN0IGltYWdlQmxvYiA9IGF3YWl0IG5ldyBQcm9taXNlKHJlc29sdmUgPT4gY2FudmFzLnRvQmxvYihyZXNvbHZlLCAnaW1hZ2UvcG5nJykpOwoKLy8gMy4g5o+P5pG55Li65aSN5p2C5aSa6L655b2i77yI5YWo6YOo5Y+v6YCJ5Y+C5pWw6LWw6buY6K6k5YC877yJCmNvbnN0IGNvbXBsZXhQb2x5Z29uID0gYXdhaXQgZWRhLnBjYl9NYXRoUG9seWdvbi5jb252ZXJ0SW1hZ2VUb0NvbXBsZXhQb2x5Z29uKGltYWdlQmxvYiwgMjAsIDIwKTsKCi8vIDQuIOivu+WPluaPj+aRuee7k+aenO+8muWIhuWdl+aVsOmHj+S4juesrOS4gOWdl+eahOa6kOaVsOaNru+8iOaPj+aRueWHuueahOi9ruW7k+eCue+8jOWdkOagh+eUseeul+azleeUn+aIkO+8iQpjb25zdCBzb3VyY2VzID0gY29tcGxleFBvbHlnb24uZ2V0U291cmNlU3RyaWN0Q29tcGxleCgpOwpjb25zb2xlLmxvZygncG9seWdvbkNvdW50OicsIHNvdXJjZXMubGVuZ3RoKTsKY29uc29sZS5sb2coJ2ZpcnN0U291cmNlOicsIEpTT04uc3RyaW5naWZ5KHNvdXJjZXNbMF0pLnNsaWNlKDAsIDEyMCkpOwpgYGAKCiMjIyBjcmVhdGVjb21wbGV4cG9seWdvbgoKIyBQQ0JcX01hdGhQb2x5Z29uLmNyZWF0ZUNvbXBsZXhQb2x5Z29uKCkgbWV0aG9kCgpDcmVhdGUgQ29tcGxleCBwb2x5Z29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlQ29tcGxleFBvbHlnb24oCgljb21wbGV4UG9seWdvbjoKCQl8IFRQQ0JfUG9seWdvblNvdXJjZUFycmF5CgkJfCBBcnJheTxUUENCX1BvbHlnb25Tb3VyY2VBcnJheT4KCQl8IElQQ0JfUG9seWdvbgoJCXwgQXJyYXk8SVBDQl9Qb2x5Z29uPiwKKTogSVBDQl9Db21wbGV4UG9seWdvbiB8IHVuZGVmaW5lZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29tcGxleFBvbHlnb24KCjwvdGQ+PHRkPgoKW1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpIFx8IEFycmF5Jmx0O1tUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKTwhLS0gLS0+Jmd0OyBcfCBbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpIFx8IEFycmF5Jmx0O1tJUENCXF9Qb2x5Z29uXSguL0lQQ0JfUG9seWdvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKQ29tcGxleCBwb2x5Z29uIGRhdGEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lQQ0JcX0NvbXBsZXhQb2x5Z29uXSguL0lQQ0JfQ29tcGxleFBvbHlnb24ubWQpIFx8IHVuZGVmaW5lZAoKQ29tcGxleCBwb2x5Z29uIG9iamVjdC4gYHVuZGVmaW5lZGAgaW5kaWNhdGVzIHRoYXQgdGhlIGRhdGEgaXMgaW52YWxpZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDkvKDlhaXkuKTkuKrmupDmlbDnu4TnmoTmlbDnu4TvvIzliJvlu7rnn6nlvaLlpJbmoYbliqDlnIblvaLnrKzkuozlnZfnmoTlpI3mnYLlpJrovrnlvaLvvIjnuq/mlbDmja7lr7nosaHvvIznlLvluIPkuIrov5jnnIvkuI3liLDvvIkKY29uc3QgY29tcGxleFBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZUNvbXBsZXhQb2x5Z29uKFsKCVsnUicsIDEwMDAsIDEwMDAsIDUwMCwgMzAwLCAwLCAwXSwKCVsnQ0lSQ0xFJywgMzAwMCwgMTE1MCwgMTAwXSwKXSk7CgovLyAyLiDor7vlj5blpI3mnYLlpJrovrnlvaLnmoTliIblnZfmupDmlbDmja7vvIznoa7orqTkuKTlnZfpg73ooqvop6PmnpAKY29uc3Qgc291cmNlcyA9IGNvbXBsZXhQb2x5Z29uLmdldFNvdXJjZVN0cmljdENvbXBsZXgoKTsKc291cmNlcy5mb3JFYWNoKChzb3VyY2UsIGluZGV4KSA9PiB7Cgljb25zb2xlLmxvZyhgc291cmNlJHtpbmRleCArIDF9OmAsIEpTT04uc3RyaW5naWZ5KHNvdXJjZSkpOwp9KTsKY29uc29sZS5sb2coJ2NvdW50OicsIHNvdXJjZXMubGVuZ3RoKTsKYGBgCgojIyMgY3JlYXRlcG9seWdvbgoKIyBQQ0JcX01hdGhQb2x5Z29uLmNyZWF0ZVBvbHlnb24oKSBtZXRob2QKCkNyZWF0ZSBTaW5nbGUgcG9seWdvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNyZWF0ZVBvbHlnb24ocG9seWdvbjogVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkpOiBJUENCX1BvbHlnb24gfCB1bmRlZmluZWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnBvbHlnb24KCjwvdGQ+PHRkPgoKW1RQQ0JcX1BvbHlnb25Tb3VyY2VBcnJheV0oLi4vdHlwZXMvVFBDQl9Qb2x5Z29uU291cmNlQXJyYXkubWQpCgo8L3RkPjx0ZD4KClNpbmdsZSBwb2x5Z29uIGRhdGEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lQQ0JcX1BvbHlnb25dKC4vSVBDQl9Qb2x5Z29uLm1kKSBcfCB1bmRlZmluZWQKClNpbmdsZSBwb2x5Z29uIG9iamVjdC4gYHVuZGVmaW5lZGAgaW5kaWNhdGVzIHRoYXQgdGhlIGRhdGEgaXMgaW52YWxpZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlKjnn6nlvaLmqKHlvI/mupDmlbDnu4TliJvlu7rljZXlpJrovrnlvaLlr7nosaHvvIh444CBeeOAgeWuveOAgemrmOOAgeaXi+i9rOOAgeWchuinku+8iQpjb25zdCByZWN0UG9seWdvbiA9IGVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlUG9seWdvbihbJ1InLCAxMDAwLCAxMDAwLCA1MDAsIDMwMCwgMCwgMF0pOwoKLy8gMi4g55So5ZyG5b2i5qih5byP5rqQ5pWw57uE5YaN5Yib5bu65LiA5Liq77yI5ZyG5b+DIHjjgIF544CB5Y2K5b6E77yJCmNvbnN0IGNpcmNsZVBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZVBvbHlnb24oWydDSVJDTEUnLCAxMjUwLCAxMTUwLCA4MF0pOwoKLy8gMy4g6K+75Y+W5Y2V5aSa6L655b2i55qE5rqQ5pWw5o2u77yM56Gu6K6k5pWw5o2u6KKr5a6M5pW06Kej5p6QCmNvbnNvbGUubG9nKCdyZWN0U291cmNlOicsIEpTT04uc3RyaW5naWZ5KHJlY3RQb2x5Z29uLmdldFNvdXJjZSgpKSk7CmNvbnNvbGUubG9nKCdjaXJjbGVTb3VyY2U6JywgSlNPTi5zdHJpbmdpZnkoY2lyY2xlUG9seWdvbi5nZXRTb3VyY2UoKSkpOwpgYGAKCiMjIyBkaXNjcmV0aXplCgojIFBDQlxfTWF0aFBvbHlnb24uZGlzY3JldGl6ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKRGlzY3JldGl6ZSBhIHNpbmdsZSBwb2x5Z29uIGludG8gcG9pbnQgZGF0YQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRpc2NyZXRpemUoCglwb2x5Z29uOiBJUENCX1BvbHlnb24gfCBUUENCX1BvbHlnb25Tb3VyY2VBcnJheSwKCW9wdGlvbnM/OiBJUENCX0Rpc2NyZXRpemVPcHRpb25zLAopOiBQcm9taXNlPEFycmF5PElQQ0JfRGlzY3JldGl6ZWRQb2ludD4gfCBudWxsPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcG9seWdvbgoKPC90ZD48dGQ+CgpbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpIFx8IFtUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKQoKPC90ZD48dGQ+CgpTaW5nbGUgcG9seWdvbiBvYmplY3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lQQ0JcX0Rpc2NyZXRpemVPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfRGlzY3JldGl6ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEaXNjcmV0aXphdGlvbiBvcHRpb25zCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lQQ0JcX0Rpc2NyZXRpemVkUG9pbnRdKC4uL2ludGVyZmFjZXMvSVBDQl9EaXNjcmV0aXplZFBvaW50Lm1kKTwhLS0gLS0+Jmd0OyBcfCBudWxsJmd0OwoKRGlzY3JldGl6ZWQgcG9pbnQgZGF0YQoKIyMgUmVtYXJrcwoKRGlzY3JldGl6ZSB0aGUgYm91bmRhcnkgb2YgYSBzaW5nbGUgcG9seWdvbiBpbnRvIGEgc2VyaWVzIG9mIHBvaW50cwoKIyMjIGRpc3Bvc2V0cmFjZQoKIyBQQ0JcX01hdGhQb2x5Z29uLmRpc3Bvc2VUcmFjZSgpIG1ldGhvZAoK6YeK5pS+5o+P5pG55Lya6K+d6LWE5rqQ77yId29ya2VyICsg5YOP57Sg57yT5a2Y77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGlzcG9zZVRyYWNlKCk6IFByb21pc2U8dm9pZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDt2b2lkJmd0OwoKIyMgUmVtYXJrcwoK5o+P5pG55Lya6K+d57uT5p2f77yI5aaC5omp5bGV5by556qX5YWz6Zet77yJ5pe26LCD55So77yM6YeK5pS+IGB0cmFjZUltYWdlYCDmnI3liqHnq6/mjIHmnInnmoQgUG90cmFjZVdvcmtlckFQSSDljZXkvosgd29ya2VyIOS4jiBsb3cvaGlnaCDkuKTmoaPlg4/ntKDnvJPlrZjvvIjnuqYgMTc2TULvvInjgILluYLnrYnvvIzlj6/lpJrmrKHosIPnlKjvvJsg5LiL5qyhIGB0cmFjZUltYWdlYCDpppbmrKHkvKAgYGltYWdlQmxvYmAg5pe26Ieq5Yqo6YeN5bu644CC57qv5riF55CG5o6l5Y+j77yM5peg6L+U5Zue6K+t5LmJ44CCCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIOW8ueeql+WFs+mXreaXtumHiuaUvuaPj+aRuei1hOa6kAphd2FpdCBlZGEucGNiX01hdGhQb2x5Z29uLmRpc3Bvc2VUcmFjZSgpOwpgYGAKCiMjIyBzcGxpdHBvbHlnb24KCiMgUENCXF9NYXRoUG9seWdvbi5zcGxpdFBvbHlnb24oKSBtZXRob2QKClNwbGl0IHNpbmdsZSBwb2x5Z29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3BsaXRQb2x5Z29uKC4uLmNvbXBsZXhQb2x5Z29uczogQXJyYXk8SVBDQl9Db21wbGV4UG9seWdvbj4pOiBBcnJheTxJUENCX1BvbHlnb24+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb21wbGV4UG9seWdvbnMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lQQ0JcX0NvbXBsZXhQb2x5Z29uXSguL0lQQ0JfQ29tcGxleFBvbHlnb24ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCkNvbXBsZXggcG9seWdvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpBcnJheSZsdDtbSVBDQlxfUG9seWdvbl0oLi9JUENCX1BvbHlnb24ubWQpPCEtLSAtLT4mZ3Q7CgpTaW5nbGUgcG9seWdvbiBhcnJheQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmnoTlu7rkuIDkuKrkuKTlnZfnmoTlpI3mnYLlpJrovrnlvaLvvIjnn6nlvaLlpJbmoYYgKyDlnIblvaLvvIkKY29uc3QgY29tcGxleFBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZUNvbXBsZXhQb2x5Z29uKFsKCVsnUicsIDEwMDAsIDEwMDAsIDUwMCwgMzAwLCAwLCAwXSwKCVsnQ0lSQ0xFJywgMzAwMCwgMTE1MCwgMTAwXSwKXSk7CgovLyAyLiDmi4bliIbkuLrljZXlpJrovrnlvaLlr7nosaHmlbDnu4QKY29uc3QgcG9seWdvbnMgPSBlZGEucGNiX01hdGhQb2x5Z29uLnNwbGl0UG9seWdvbihjb21wbGV4UG9seWdvbik7CgovLyAzLiDpgJDkuKror7vlj5bljZXlpJrovrnlvaLnmoTmupDmlbDmja4KcG9seWdvbnMuZm9yRWFjaCgocG9seWdvbiwgaW5kZXgpID0+IHsKCWNvbnNvbGUubG9nKGBwb2x5Z29uJHtpbmRleCArIDF9OmAsIEpTT04uc3RyaW5naWZ5KHBvbHlnb24uZ2V0U291cmNlKCkpKTsKfSk7CmNvbnNvbGUubG9nKCdjb3VudDonLCBwb2x5Z29ucy5sZW5ndGgpOwpgYGAKCiMjIyB0cmFjZWltYWdlCgojIFBDQlxfTWF0aFBvbHlnb24udHJhY2VJbWFnZSgpIG1ldGhvZAoK5bCG5Zu+54mH5o+P5pG55Li655+i6YeP6Lev5b6E77yIU1ZHIHBhdGjvvInvvIzlubblr7zlh7rpooTop4jlm74KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0cmFjZUltYWdlKAoJb3B0aW9uczogSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VPcHRpb25zLAopOiBQcm9taXNlPElQQ0JfTWF0aFBvbHlnb25UcmFjZUltYWdlUmVzdWx0IHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKb3B0aW9ucwoKPC90ZD48dGQ+CgpbSVBDQlxfTWF0aFBvbHlnb25UcmFjZUltYWdlT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JUENCX01hdGhQb2x5Z29uVHJhY2VJbWFnZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCuaPj+aRueWPguaVsO+8iFtJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfTWF0aFBvbHlnb25UcmFjZUltYWdlT3B0aW9ucy5tZCk8IS0tIC0tPu+8ie+8muWbvueJh+OAgemihOiniOeyvuW6puS4juaPj+aRuemYiOWAvO+8jOWdh+WPr+mAiQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQubWQpIFx8IHVuZGVmaW5lZCZndDsKCuaPj+aRuee7k+aenO+8iFtJUENCXF9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVBDQl9NYXRoUG9seWdvblRyYWNlSW1hZ2VSZXN1bHQubWQpPCEtLSAtLT7vvInvvJpTVkcgRCDlrZfnrKbkuLLjgIHljp/lm77kuI7nu5PmnpzpooTop4ggZGF0YVVSTOOAgeaPj+aRuSBiYm94IOWwuuWvuO+8m+epuuaPj+aRue+8iOayoeacieWPr+aPj+aRueeahOi9ruW7k++8iei/lOWbniBgdW5kZWZpbmVkYAoKIyMgUmVtYXJrcwoK57qv6aKE6KeI5o6l5Y+j77yMXCpcKuS4jeinpuWPkeS7u+S9leaUvue9ruW3peWFt1wqXCrvvIjmlL7nva7nlLHkuLTml7bmjqXlj6MgYGVkYS5wY2JfSW1hZ2VUb29sLnN0YXJ0UGxhY2VWZWN0b3JJbWFnZWAg5Y2V54us5om/5ouF77yJ44CC5pyN5Yqh56uv5YaF572u6K+75Y6f5aeL5Zu+54mH5bC65a+477yI5omp5bGV5rKZ55uS5pegIGBuZXcgSW1hZ2UoKWA8IS0tIC0tPi9jYW52YXPvvIzml6Dms5Xmj5Dkvpvljp/lp4vlsLrlr7jvvInvvIzov5Tlm57nmoQgYHdpZHRoYDwhLS0gLS0+L2BoZWlnaHRgIOS4uuWOn+Wni+iHqueEtuWwuuWvuO+8iOmdnuaPj+aRuSBiYm94IOWwuuWvuO+8ieOAgummluasoeiwg+eUqOmcgOS8oCBgaW1hZ2VCbG9iYDwhLS0gLS0+77yI5pyN5Yqh56uv57yT5a2Y5YOP57Sg77yJ77yM5LmL5ZCO5ouW5Yqo5Y+q5Lyg5Y+C5pWwIEFERCBzaW5jZSBFREEgdjUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6aaW5qyh6LCD55So77ya5LygIGltYWdlQmxvYu+8iOacjeWKoeerr+e8k+WtmOWDj+e0oOW5tuivu+WOn+Wni+WwuuWvuO+8iQpjb25zdCB0cmFjZWQgPSBhd2FpdCBlZGEucGNiX01hdGhQb2x5Z29uLnRyYWNlSW1hZ2UoeyBpbWFnZUJsb2IsIHF1YWxpdHk6ICdsb3cnIH0pOwoKLy8gMi4g5ouW5Yqo5ruR5Z2X77ya5Y+q5Lyg5Y+C5pWw77yM5LiN5LygIGltYWdlQmxvYgpjb25zdCB0cmFjZWQyID0gYXdhaXQgZWRhLnBjYl9NYXRoUG9seWdvbi50cmFjZUltYWdlKHsgcXVhbGl0eTogJ2hpZ2gnLCB0b2xlcmFuY2U6IDAuNSwgc2ltcGxpZnk6IDAuMiB9KTsKaWYgKHRyYWNlZDIpIHsKCWNvbnNvbGUubG9nKCfmj4/mkbnmiJDlip/vvJonLCB0cmFjZWQyLnBhdGguc2xpY2UoMCwgODApLCAn5bC65a+4JywgdHJhY2VkMi53aWR0aCwgdHJhY2VkMi5oZWlnaHQpOwp9CmVsc2UgewoJY29uc29sZS5sb2coJ+epuuaPj+aRue+8muaXoOWbvuWPr+aUvue9ricpOwp9CmBgYAo=
+# PCB\_MathPolygon class
+
+PCB &amp; footprint / polygon math class
+
+## Signature
+
+```typescript
+class PCB_MathPolygon
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[calculateBBoxHeight(complexPolygon)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+计算多边形源数组的 BBox 高度
+
+</td></tr>
+<tr><td>
+
+[calculateHeight(complexPolygon)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Calculate complex polygon BBox height
+
+</td></tr>
+<tr><td>
+
+[calculateWidth(complexPolygon)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Calculate complex polygon BBox width
+
+</td></tr>
+<tr><td>
+
+[convertImageToComplexPolygon(imageBlob, imageWidth, imageHeight, tolerance, simplification, smoothing, despeckling, whiteAsBackgroundColor, inversion)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Convert Image to Complex polygon object
+
+</td></tr>
+<tr><td>
+
+[createComplexPolygon(complexPolygon)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Create Complex polygon
+
+</td></tr>
+<tr><td>
+
+[createPolygon(polygon)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Create Single polygon
+
+</td></tr>
+<tr><td>
+
+[discretize(polygon, options)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Discretize a single polygon into point data
+
+</td></tr>
+<tr><td>
+
+[disposeTrace()](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+释放描摹会话资源（worker + 像素缓存）
+
+</td></tr>
+<tr><td>
+
+[splitPolygon(complexPolygons)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+Split single polygon
+
+</td></tr>
+<tr><td>
+
+[traceImage(options)](./PCB_MathPolygon.md)
+
+</td><td>
+
+</td><td>
+
+将图片描摹为矢量路径（SVG path），并导出预览图
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### calculatebboxheight
+
+# PCB\_MathPolygon.calculateBBoxHeight() method
+
+计算多边形源数组的 BBox 高度
+
+## Signature
+
+```typescript
+function calculateBBoxHeight(
+	complexPolygon: TPCB_PolygonSourceArray | Array<TPCB_PolygonSourceArray>,
+): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+## Example
+
+```javascript
+// 1. 单个矩形源数组（宽 100、高 50），BBox 高度为 50
+console.log('rectHeight:', eda.pcb_MathPolygon.calculateBBoxHeight(['R', 0, 0, 100, 50, 0, 0]));
+
+// 2. 单个圆源数组（圆心在原点、半径 50），BBox 高度为直径 100
+console.log('circleHeight:', eda.pcb_MathPolygon.calculateBBoxHeight(['CIRCLE', 0, 0, 50]));
+
+// 3. 多块组合：矩形 Y 范围 0～50，圆 Y 范围 170～230，整体跨度 230
+console.log('multiHeight:', eda.pcb_MathPolygon.calculateBBoxHeight([
+	['R', 0, 0, 100, 50, 0, 0],
+	['CIRCLE', 200, 200, 30],
+]));
+```
+
+### calculateheight
+
+# PCB\_MathPolygon.calculateHeight() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Calculate complex polygon BBox height
+
+## Signature
+
+```typescript
+function calculateHeight(
+	complexPolygon:
+		| TPCB_PolygonSourceArray
+		| Array<TPCB_PolygonSourceArray>
+		| IPCB_Polygon
+		| IPCB_ComplexPolygon,
+): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt; \| [IPCB\_Polygon](./IPCB_Polygon.md) \| [IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+Complex polygon
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+BBox height
+
+## Example
+
+```javascript
+// 1. 矩形源数组（宽 100、高 50），BBox 高度为 50
+console.log('rectHeight:', eda.pcb_MathPolygon.calculateHeight(['R', 0, 0, 100, 50, 0, 0]));
+
+// 2. 圆心在原点、半径 50 的圆，BBox 高度为直径 100
+console.log('circleHeight:', eda.pcb_MathPolygon.calculateHeight(['CIRCLE', 0, 0, 50]));
+
+// 3. 传复杂多边形对象：矩形 Y 范围 0～50，圆 Y 范围 170～230，整体跨度 230
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 0, 0, 100, 50, 0, 0],
+	['CIRCLE', 200, 200, 30],
+]);
+console.log('complexHeight:', eda.pcb_MathPolygon.calculateHeight(complexPolygon));
+```
+
+### calculatewidth
+
+# PCB\_MathPolygon.calculateWidth() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Calculate complex polygon BBox width
+
+## Signature
+
+```typescript
+function calculateWidth(
+	complexPolygon:
+		| TPCB_PolygonSourceArray
+		| Array<TPCB_PolygonSourceArray>
+		| IPCB_Polygon
+		| IPCB_ComplexPolygon,
+): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt; \| [IPCB\_Polygon](./IPCB_Polygon.md) \| [IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md)
+
+</td><td>
+
+Complex polygon
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+BBox width
+
+## Example
+
+```javascript
+// 1. 矩形源数组（宽 100、高 50），BBox 宽度为 100
+console.log('rectWidth:', eda.pcb_MathPolygon.calculateWidth(['R', 0, 0, 100, 50, 0, 0]));
+
+// 2. 圆心在原点、半径 50 的圆，BBox 宽度为直径 100
+console.log('circleWidth:', eda.pcb_MathPolygon.calculateWidth(['CIRCLE', 0, 0, 50]));
+
+// 3. 传复杂多边形对象：矩形 X 范围 0～100，圆 X 范围 170～230，整体跨度 230
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 0, 0, 100, 50, 0, 0],
+	['CIRCLE', 200, 200, 30],
+]);
+console.log('complexWidth:', eda.pcb_MathPolygon.calculateWidth(complexPolygon));
+```
+
+### convertimagetocomplexpolygon
+
+# PCB\_MathPolygon.convertImageToComplexPolygon() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Convert Image to Complex polygon object
+
+## Signature
+
+```typescript
+function convertImageToComplexPolygon(
+	imageBlob: Blob,
+	imageWidth: number,
+	imageHeight: number,
+	tolerance?: number,
+	simplification?: number,
+	smoothing?: number,
+	despeckling?: number,
+	whiteAsBackgroundColor?: boolean,
+	inversion?: boolean,
+): Promise<IPCB_ComplexPolygon | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+imageBlob
+
+</td><td>
+
+Blob
+
+</td><td>
+
+Image Blob file. You can use the  method to read a file from the file system
+
+</td></tr>
+<tr><td>
+
+imageWidth
+
+</td><td>
+
+number
+
+</td><td>
+
+Image width
+
+</td></tr>
+<tr><td>
+
+imageHeight
+
+</td><td>
+
+number
+
+</td><td>
+
+Image height
+
+</td></tr>
+<tr><td>
+
+tolerance
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Tolerance, value range `0`<!-- -->-`1`
+
+</td></tr>
+<tr><td>
+
+simplification
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Simplification, value range `0`<!-- -->-`1`
+
+</td></tr>
+<tr><td>
+
+smoothing
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Smoothing, value range `0`<!-- -->-`1.33`
+
+</td></tr>
+<tr><td>
+
+despeckling
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Despeckling, value range `0`<!-- -->-`5`
+
+</td></tr>
+<tr><td>
+
+whiteAsBackgroundColor
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to use white as the background color
+
+</td></tr>
+<tr><td>
+
+inversion
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is inverted
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md) \| undefined&gt;
+
+Complex polygon object
+
+## Example
+
+```javascript
+// 1. 用 canvas 画一张测试图：白色背景，中间 10×10 像素的黑色方块
+const canvas = document.createElement('canvas');
+canvas.width = 20;
+canvas.height = 20;
+const ctx = canvas.getContext('2d');
+ctx.fillStyle = '#ffffff';
+ctx.fillRect(0, 0, 20, 20);
+ctx.fillStyle = '#000000';
+ctx.fillRect(5, 5, 10, 10);
+
+// 2. 导出为 PNG Blob
+const imageBlob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+
+// 3. 描摹为复杂多边形（全部可选参数走默认值）
+const complexPolygon = await eda.pcb_MathPolygon.convertImageToComplexPolygon(imageBlob, 20, 20);
+
+// 4. 读取描摹结果：分块数量与第一块的源数据（描摹出的轮廓点，坐标由算法生成）
+const sources = complexPolygon.getSourceStrictComplex();
+console.log('polygonCount:', sources.length);
+console.log('firstSource:', JSON.stringify(sources[0]).slice(0, 120));
+```
+
+### createcomplexpolygon
+
+# PCB\_MathPolygon.createComplexPolygon() method
+
+Create Complex polygon
+
+## Signature
+
+```typescript
+function createComplexPolygon(
+	complexPolygon:
+		| TPCB_PolygonSourceArray
+		| Array<TPCB_PolygonSourceArray>
+		| IPCB_Polygon
+		| Array<IPCB_Polygon>,
+): IPCB_ComplexPolygon | undefined;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md) \| Array&lt;[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)<!-- -->&gt; \| [IPCB\_Polygon](./IPCB_Polygon.md) \| Array&lt;[IPCB\_Polygon](./IPCB_Polygon.md)<!-- -->&gt;
+
+</td><td>
+
+Complex polygon data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md) \| undefined
+
+Complex polygon object. `undefined` indicates that the data is invalid
+
+## Example
+
+```javascript
+// 1. 传入两个源数组的数组，创建矩形外框加圆形第二块的复杂多边形（纯数据对象，画布上还看不到）
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 1000, 1000, 500, 300, 0, 0],
+	['CIRCLE', 3000, 1150, 100],
+]);
+
+// 2. 读取复杂多边形的分块源数据，确认两块都被解析
+const sources = complexPolygon.getSourceStrictComplex();
+sources.forEach((source, index) => {
+	console.log(`source${index + 1}:`, JSON.stringify(source));
+});
+console.log('count:', sources.length);
+```
+
+### createpolygon
+
+# PCB\_MathPolygon.createPolygon() method
+
+Create Single polygon
+
+## Signature
+
+```typescript
+function createPolygon(polygon: TPCB_PolygonSourceArray): IPCB_Polygon | undefined;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+polygon
+
+</td><td>
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)
+
+</td><td>
+
+Single polygon data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPCB\_Polygon](./IPCB_Polygon.md) \| undefined
+
+Single polygon object. `undefined` indicates that the data is invalid
+
+## Example
+
+```javascript
+// 1. 用矩形模式源数组创建单多边形对象（x、y、宽、高、旋转、圆角）
+const rectPolygon = eda.pcb_MathPolygon.createPolygon(['R', 1000, 1000, 500, 300, 0, 0]);
+
+// 2. 用圆形模式源数组再创建一个（圆心 x、y、半径）
+const circlePolygon = eda.pcb_MathPolygon.createPolygon(['CIRCLE', 1250, 1150, 80]);
+
+// 3. 读取单多边形的源数据，确认数据被完整解析
+console.log('rectSource:', JSON.stringify(rectPolygon.getSource()));
+console.log('circleSource:', JSON.stringify(circlePolygon.getSource()));
+```
+
+### discretize
+
+# PCB\_MathPolygon.discretize() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Discretize a single polygon into point data
+
+## Signature
+
+```typescript
+function discretize(
+	polygon: IPCB_Polygon | TPCB_PolygonSourceArray,
+	options?: IPCB_DiscretizeOptions,
+): Promise<Array<IPCB_DiscretizedPoint> | null>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+polygon
+
+</td><td>
+
+[IPCB\_Polygon](./IPCB_Polygon.md) \| [TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)
+
+</td><td>
+
+Single polygon object
+
+</td></tr>
+<tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_DiscretizeOptions](../interfaces/IPCB_DiscretizeOptions.md)
+
+</td><td>
+
+_(Optional)_ Discretization options
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_DiscretizedPoint](../interfaces/IPCB_DiscretizedPoint.md)<!-- -->&gt; \| null&gt;
+
+Discretized point data
+
+## Remarks
+
+Discretize the boundary of a single polygon into a series of points
+
+### disposetrace
+
+# PCB\_MathPolygon.disposeTrace() method
+
+释放描摹会话资源（worker + 像素缓存）
+
+## Signature
+
+```typescript
+function disposeTrace(): Promise<void>;
+```
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+描摹会话结束（如扩展弹窗关闭）时调用，释放 `traceImage` 服务端持有的 PotraceWorkerAPI 单例 worker 与 low/high 两档像素缓存（约 176MB）。幂等，可多次调用； 下次 `traceImage` 首次传 `imageBlob` 时自动重建。纯清理接口，无返回语义。
+
+## Example
+
+```javascript
+// 弹窗关闭时释放描摹资源
+await eda.pcb_MathPolygon.disposeTrace();
+```
+
+### splitpolygon
+
+# PCB\_MathPolygon.splitPolygon() method
+
+Split single polygon
+
+## Signature
+
+```typescript
+function splitPolygon(...complexPolygons: Array<IPCB_ComplexPolygon>): Array<IPCB_Polygon>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+complexPolygons
+
+</td><td>
+
+Array&lt;[IPCB\_ComplexPolygon](./IPCB_ComplexPolygon.md)<!-- -->&gt;
+
+</td><td>
+
+Complex polygon
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Array&lt;[IPCB\_Polygon](./IPCB_Polygon.md)<!-- -->&gt;
+
+Single polygon array
+
+## Example
+
+```javascript
+// 1. 构建一个两块的复杂多边形（矩形外框 + 圆形）
+const complexPolygon = eda.pcb_MathPolygon.createComplexPolygon([
+	['R', 1000, 1000, 500, 300, 0, 0],
+	['CIRCLE', 3000, 1150, 100],
+]);
+
+// 2. 拆分为单多边形对象数组
+const polygons = eda.pcb_MathPolygon.splitPolygon(complexPolygon);
+
+// 3. 逐个读取单多边形的源数据
+polygons.forEach((polygon, index) => {
+	console.log(`polygon${index + 1}:`, JSON.stringify(polygon.getSource()));
+});
+console.log('count:', polygons.length);
+```
+
+### traceimage
+
+# PCB\_MathPolygon.traceImage() method
+
+将图片描摹为矢量路径（SVG path），并导出预览图
+
+## Signature
+
+```typescript
+function traceImage(
+	options: IPCB_MathPolygonTraceImageOptions,
+): Promise<IPCB_MathPolygonTraceImageResult | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_MathPolygonTraceImageOptions](../interfaces/IPCB_MathPolygonTraceImageOptions.md)
+
+</td><td>
+
+描摹参数（[IPCB\_MathPolygonTraceImageOptions](../interfaces/IPCB_MathPolygonTraceImageOptions.md)<!-- -->）：图片、预览精度与描摹阈值，均可选
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_MathPolygonTraceImageResult](../interfaces/IPCB_MathPolygonTraceImageResult.md) \| undefined&gt;
+
+描摹结果（[IPCB\_MathPolygonTraceImageResult](../interfaces/IPCB_MathPolygonTraceImageResult.md)<!-- -->）：SVG D 字符串、原图与结果预览 dataURL、描摹 bbox 尺寸；空描摹（没有可描摹的轮廓）返回 `undefined`
+
+## Remarks
+
+纯预览接口，\*\*不触发任何放置工具\*\*（放置由临时接口 `eda.pcb_ImageTool.startPlaceVectorImage` 单独承担）。服务端内置读原始图片尺寸（扩展沙盒无 `new Image()`<!-- -->/canvas，无法提供原始尺寸），返回的 `width`<!-- -->/`height` 为原始自然尺寸（非描摹 bbox 尺寸）。首次调用需传 `imageBlob`<!-- -->（服务端缓存像素），之后拖动只传参数 ADD since EDA v5
+
+## Example
+
+```javascript
+// 1. 首次调用：传 imageBlob（服务端缓存像素并读原始尺寸）
+const traced = await eda.pcb_MathPolygon.traceImage({ imageBlob, quality: 'low' });
+
+// 2. 拖动滑块：只传参数，不传 imageBlob
+const traced2 = await eda.pcb_MathPolygon.traceImage({ quality: 'high', tolerance: 0.5, simplify: 0.2 });
+if (traced2) {
+	console.log('描摹成功：', traced2.path.slice(0, 80), '尺寸', traced2.width, traced2.height);
+}
+else {
+	console.log('空描摹：无图可放置');
+}
+```

@@ -1,1 +1,52 @@
-IyBUTGF5ZXJQaHlzCgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK5bGC54mp55CG54m55oCn6YWN572uCgrkuIDooYzkuIDmnaHvvIhgdHlwZToiTEFZRVJfUEhZUyJg77yJ77yMKirmjInlsYIqKuaPj+i/sOWug+WcqCoq54mp55CG5LiKKirmmK/ku4DkuYjvvJrlsYLmnZDotKjjgIEK6Iqv5p2/IC8g5LuL6LSo5bGC5Y6a5bqm44CB5LuL55S15bi45pWw44CB5o2f6ICX5YiH57q/77yI6Zi75oqX5LiO5Y+g5bGC6K6h566X6KaB55So77yJ77yM5Lul5Y+KIGB6SW5kZXhg44CCCgrimqDvuI8gKipgekluZGV4YCDmiY3mmK/lsYLnmoTniannkIbloIblj6Dpobrluo8qKiDigJTigJQgMy4wIOaKiueJqeeQhuWghuWPoOS7juWxguWPt+S4juihjOW6j+mHjOaLhuS6huWHuuadpe+8jArljZXmlL7lnKjmnKznsbvlnovooajovr7vvIzliKvlho3ku47lsYLlj7fmiJYgYExBWUVSYCDooYznmoTlhYjlkI7pobrluo/mjqjmlq3osIHlnKjosIHkuIrpnaLvvIjor6bop4EgW1RMYXllcldpcmVdKC4vbGF5ZXIubWQp77yJ44CCCgrjgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq5pWw57uE5LiyKiogYFsiTEFZRVJfUEhZUyIsIOWxguWPt11g77yM5bGC5Y+35rK/55SoIFtUTGF5ZXJXaXJlXSguL2xheWVyLm1kKSDpgqPkuIDlpZflsYLnvJblj7fjgIIK4pqg77iPICoq5bGC5Y+35Y+q5a2Y5Zyo5LqOIGlkIOmHjCoqIOKAlOKAlCDmnKznsbvlnovnmoTovb3ojbcqKuayoeaciSoqIGBsYXllcklkYCDlrZfmrrXvvIzopoHmi7/lsYLlj7flv4Xpobvop6PmnpAgaWTjgIIK77yI5pWw57uE5Liy5pivKirplK7lvI8gaWQqKu+8jOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKeOAgu+8iQoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG1hdGVyaWFsIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5bGC5p2Q6LSoIHwKfCB0aGlja25lc3MgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDoiq/mnb8v5LuL6LSo5bGC5Y6a5bqm77yaKirnm5jlgLwgPSDlhoXpg6jljprluqbvvIhtbe+8icOXIDEw77yM5Y2z55uY5LiK5LulIDAuMSBtbSDkuLrljZXkvY0qKiDvvIjnvJbnoIHnq68gYHRvRml4KHRoaWNrbmVzcyAqIDEwLCAzKWDjgIHop6PnoIHnq68gYHRoaWNrbmVzcyAvIDEwYO+8ieOAgiDkvovvvJpgMS40YCA9IDAuMTQgbW3vvIjpk5znrpTvvInjgIFgMTIuNmAgPSAxLjI2IG1t77yIRlItNCDoiq/mnb/vvInjgIIg4pqg77iPIOazqOaEj+S4juaWh+S7tuWFtuS9memVv+W6puWtl+auteeahOWMuuWIq+KAlOKAlOmCo+S6m+aYryBtaWzvvIzmnKzlrZfmrrXmmK8gbW0g57O744CCIHwKfCBwZXJtaXR0aXZpdHkgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDku4vnlLXluLjmlbAgfAp8IGxvc3NUYW5nZW50IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5o2f6ICX5YiH57q/IHwKfCBpc0tlZXBJc2xhbmQgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5YaF55S15bGC5piv5ZCm5L+d55WZ5a2k5bKbIHwKfCB6SW5kZXggfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDpobrluo/lpKflsI8gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtbGF5ZXItcGh5cy5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG1hdGVyaWFsYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRoaWNrbmVzc2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwZXJtaXR0aXZpdHlgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbG9zc1RhbmdlbnRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgaXNLZWVwSXNsYW5kYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHpJbmRleGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9GT09UUFJJTlQvdC1sYXllci1waHlzLm1kKQoK
+# TLayerPhys
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+层物理特性配置
+
+一行一条（`type:"LAYER_PHYS"`），**按层**描述它在**物理上**是什么：层材质、
+芯板 / 介质层厚度、介电常数、损耗切线（阻抗与叠层计算要用），以及 `zIndex`。
+
+⚠️ **`zIndex` 才是层的物理堆叠顺序** —— 3.0 把物理堆叠从层号与行序里拆了出来，
+单放在本类型表达，别再从层号或 `LAYER` 行的先后顺序推断谁在谁上面（详见 [TLayerWire](./layer.md)）。
+
+【外层数据id构造】id 是**数组串** `["LAYER_PHYS", 层号]`，层号沿用 [TLayerWire](./layer.md) 那一套层编号。
+⚠️ **层号只存在于 id 里** —— 本类型的载荷**没有** `layerId` 字段，要拿层号必须解析 id。
+（数组串是**键式 id**，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)。）
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| material | `string` | ✓ | - | 层材质 |
+| thickness | `number` | ✓ | - | 芯板/介质层厚度：**盘值 = 内部厚度（mm）× 10，即盘上以 0.1 mm 为单位** （编码端 `toFix(thickness * 10, 3)`、解码端 `thickness / 10`）。 例：`1.4` = 0.14 mm（铜箔）、`12.6` = 1.26 mm（FR-4 芯板）。 ⚠️ 注意与文件其余长度字段的区别——那些是 mil，本字段是 mm 系。 |
+| permittivity | `number` | ✓ | - | 介电常数 |
+| lossTangent | `number` | ✓ | - | 损耗切线 |
+| isKeepIsland | `boolean` | ✓ | - | 内电层是否保留孤岛 |
+| zIndex | `number` | ✓ | - | 顺序大小 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-layer-phys.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `material`: 必需字段 |
+| required | ERROR | `thickness`: 必需字段 |
+| required | ERROR | `permittivity`: 必需字段 |
+| required | ERROR | `lossTangent`: 必需字段 |
+| required | ERROR | `isKeepIsland`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-layer-phys.md)
+

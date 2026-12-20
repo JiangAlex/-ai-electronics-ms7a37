@@ -1,1 +1,304 @@
-IyBJUENCXF9QcmltaXRpdmVPYmplY3RNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5LqM6L+b5Yi25YaF5bWM5a+56LGh5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYmluYXJ5RGF0YT9dKC4vSVBDQl9QcmltaXRpdmVPYmplY3RNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5LqM6L+b5Yi25pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmlsZU5hbWU/XSguL0lQQ0JfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaWh+S7tuWQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlaWdodD9dKC4vSVBDQl9QcmltaXRpdmVPYmplY3RNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6auYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXI/XSguL0lQQ0JfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZPYmplY3RdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZPYmplY3QubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3I/XSguL0lQQ0JfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmsLTlubPplZzlg48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrP10oLi9JUENCX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lQQ0JfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvcExlZnRYP10oLi9JUENCX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlt6bkuIrngrkgWAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvcExlZnRZP10oLi9JUENCX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlt6bkuIrngrkgWQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoP10oLi9JUENCX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrr0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYmluYXJ5ZGF0YQoKIyBJUENCXF9QcmltaXRpdmVPYmplY3RNb2RpZnlPcHRpb25zLmJpbmFyeURhdGEgcHJvcGVydHkKCuS6jOi/m+WItuaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJpbmFyeURhdGE/OiBzdHJpbmc7CmBgYAoKIyMjIGZpbGVuYW1lCgojIElQQ0JcX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMuZmlsZU5hbWUgcHJvcGVydHkKCuaWh+S7tuWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGVOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBoZWlnaHQKCiMgSVBDQlxfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5oZWlnaHQgcHJvcGVydHkKCumrmAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgbGF5ZXIKCiMgSVBDQlxfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5sYXllciBwcm9wZXJ0eQoK5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBUUENCX0xheWVyc09mT2JqZWN0OwpgYGAKCiMjIyBtaXJyb3IKCiMgSVBDQlxfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5taXJyb3IgcHJvcGVydHkKCuaYr+WQpuawtOW5s+mVnOWDjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvcj86IGJvb2xlYW47CmBgYAoKIyMjIHByaW1pdGl2ZWxvY2sKCiMgSVBDQlxfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5wcmltaXRpdmVMb2NrIHByb3BlcnR5CgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrPzogYm9vbGVhbjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVBDQlxfUHJpbWl0aXZlT2JqZWN0TW9kaWZ5T3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIHRvcGxlZnR4CgojIElQQ0JcX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMudG9wTGVmdFggcHJvcGVydHkKCuW3puS4iueCuSBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9wTGVmdFg/OiBudW1iZXI7CmBgYAoKIyMjIHRvcGxlZnR5CgojIElQQ0JcX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMudG9wTGVmdFkgcHJvcGVydHkKCuW3puS4iueCuSBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9wTGVmdFk/OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElQQ0JcX1ByaW1pdGl2ZU9iamVjdE1vZGlmeU9wdGlvbnMud2lkdGggcHJvcGVydHkKCuWuvQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoPzogbnVtYmVyOwpgYGAK
+# IPCB\_PrimitiveObjectModifyOptions interface
+
+二进制内嵌对象图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveObjectModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[binaryData?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 二进制数据
+
+</td></tr>
+<tr><td>
+
+[fileName?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 文件名
+
+</td></tr>
+<tr><td>
+
+[height?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 高
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfObject](../types/TPCB_LayersOfObject.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[mirror?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否水平镜像
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[topLeftX?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 左上点 X
+
+</td></tr>
+<tr><td>
+
+[topLeftY?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 左上点 Y
+
+</td></tr>
+<tr><td>
+
+[width?](./IPCB_PrimitiveObjectModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 宽
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### binarydata
+
+# IPCB\_PrimitiveObjectModifyOptions.binaryData property
+
+二进制数据
+
+## Signature
+
+```typescript
+binaryData?: string;
+```
+
+### filename
+
+# IPCB\_PrimitiveObjectModifyOptions.fileName property
+
+文件名
+
+## Signature
+
+```typescript
+fileName?: string;
+```
+
+### height
+
+# IPCB\_PrimitiveObjectModifyOptions.height property
+
+高
+
+## Signature
+
+```typescript
+height?: number;
+```
+
+### layer
+
+# IPCB\_PrimitiveObjectModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfObject;
+```
+
+### mirror
+
+# IPCB\_PrimitiveObjectModifyOptions.mirror property
+
+是否水平镜像
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveObjectModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### rotation
+
+# IPCB\_PrimitiveObjectModifyOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### topleftx
+
+# IPCB\_PrimitiveObjectModifyOptions.topLeftX property
+
+左上点 X
+
+## Signature
+
+```typescript
+topLeftX?: number;
+```
+
+### toplefty
+
+# IPCB\_PrimitiveObjectModifyOptions.topLeftY property
+
+左上点 Y
+
+## Signature
+
+```typescript
+topLeftY?: number;
+```
+
+### width
+
+# IPCB\_PrimitiveObjectModifyOptions.width property
+
+宽
+
+## Signature
+
+```typescript
+width?: number;
+```

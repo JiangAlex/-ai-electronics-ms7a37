@@ -1,1 +1,115 @@
-IyBJbWFnZVByb3BzIGludGVyZmFjZQoK5Zu+54mH57uE5Lu277ya5bGV56S65Y2V5byg5Zu+54mHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIEltYWdlUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW29uQ2xpY2s/XSguL0ltYWdlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54K55Ye75Zu+54mH5pe26Kem5Y+RCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3JjXSguL0ltYWdlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkltYWdlIFVSTCAocmVxdWlyZWQpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGU/XSguL0ltYWdlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJbWFnZSB0aXRsZSAoYWx0L3RleHQpCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG9uY2xpY2sKCiMgSW1hZ2VQcm9wcy5vbkNsaWNrIHByb3BlcnR5Cgrngrnlh7vlm77niYfml7bop6blj5EKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNsaWNrPzogKCkgPT4gdm9pZDsKYGBgCgojIyMgc3JjCgojIEltYWdlUHJvcHMuc3JjIHByb3BlcnR5CgpJbWFnZSBVUkwgKHJlcXVpcmVkKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNyYzogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJbWFnZVByb3BzLnRpdGxlIHByb3BlcnR5CgpJbWFnZSB0aXRsZSAoYWx0L3RleHQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU/OiBzdHJpbmc7CmBgYAo=
+# ImageProps interface
+
+图片组件：展示单张图片
+
+## Signature
+
+```typescript
+interface ImageProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[onClick?](./ImageProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击图片时触发
+
+</td></tr>
+<tr><td>
+
+[src](./ImageProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Image URL (required)
+
+</td></tr>
+<tr><td>
+
+[title?](./ImageProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Image title (alt/text)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### onclick
+
+# ImageProps.onClick property
+
+点击图片时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```
+
+### src
+
+# ImageProps.src property
+
+Image URL (required)
+
+## Signature
+
+```typescript
+src: string;
+```
+
+### title
+
+# ImageProps.title property
+
+Image title (alt/text)
+
+## Signature
+
+```typescript
+title?: string;
+```

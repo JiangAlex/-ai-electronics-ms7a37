@@ -1,1 +1,15 @@
-IyBUU2NoVGV4dCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiVEVYVCIsInRpY2tldCI6NTAsImlkIjoiMDQ2NDg5ZWQ5ZTYzMmI3NyJ9fHx7IngiOjc4MCwieSI6LTMyMCwicm90YXRpb24iOjAsImNvbG9yIjpudWxsLCJmb250RmFtaWx5IjpudWxsLCJmb250U2l6ZSI6bnVsbCwiZm9udFdlaWdodCI6bnVsbCwiaXRhbGljIjpudWxsLCJ1bmRlcmxpbmUiOm51bGwsImFsaWduIjoiTEVGVF9CT1RUT00iLCJ2YWx1ZSI6IlRleHQiLCJmaWxsQ29sb3IiOm51bGwsInpJbmRleCI6MjQsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJzdHJpa2VvdXQiOm51bGx9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0NIX1BBR0Ug5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0NIX1BBR0UubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS90ZXh0Lm1kKQoK
+# TSchText 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"TEXT","ticket":50,"id":"046489ed9e632b77"}||{"x":780,"y":-320,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_BOTTOM","value":"Text","fillColor":null,"zIndex":24,"groupId":"","locked":false,"strikeout":null}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/text.md)
+

@@ -1,1 +1,64 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5M0RNb2RlbEZ1bmN0aW9ucyBpbnRlcmZhY2UKCkV4dGVybmFsIGxpYnJhcnkgM0QgbW9kZWwgZnVuY3Rpb25zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRXh0ZW5kTGlicmFyeTNETW9kZWxGdW5jdGlvbnMgZXh0ZW5kcyBJTElCX0V4dGVuZExpYnJhcnlGdW5jdGlvbnMKYGBgCioqRXh0ZW5kczoqKiBbSUxJQlxfRXh0ZW5kTGlicmFyeUZ1bmN0aW9uc10oLi9JTElCX0V4dGVuZExpYnJhcnlGdW5jdGlvbnMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dldExpc3RdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5M0RNb2RlbEZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoocHJvcHM6IFtJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHldKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHkubWQpPCEtLSAtLT4mbHQ7eyB9Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdF0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lMSUJcX0V4dGVuZExpYnJhcnlJdGVtSW5kZXhdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbUluZGV4Lm1kKSAmYW1wOyBbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdERhdGFMaW5lXSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdERhdGFMaW5lLm1kKSAmYW1wOyB7IG1vZGVsVHlwZTogJ3N0ZXAnIH0mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGdldGxpc3QKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeTNETW9kZWxGdW5jdGlvbnMuZ2V0TGlzdCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldExpc3Q6IChwcm9wczogSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHk8e30+KSA9PgoJUHJvbWlzZTwKCQlJTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQ8CgkJCUlMSUJfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleAoJCQkmIElMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdERhdGFMaW5lICYgeyBtb2RlbFR5cGU6ICdzdGVwJyB9CgkJPgoJPjsKYGBgCg==
+# ILIB\_ExtendLibrary3DModelFunctions interface
+
+External library 3D model functions
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibrary3DModelFunctions extends ILIB_ExtendLibraryFunctions
+```
+**Extends:** [ILIB\_ExtendLibraryFunctions](./ILIB_ExtendLibraryFunctions.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getList](./ILIB_ExtendLibrary3DModelFunctions.md)
+
+</td><td>
+
+</td><td>
+
+(props: [ILIB\_ExtendLibrarySearchProperty](./ILIB_ExtendLibrarySearchProperty.md)<!-- -->&lt;{ }&gt;) =&gt; Promise&lt;[ILIB\_ExtendLibrarySearchResult](./ILIB_ExtendLibrarySearchResult.md)<!-- -->&lt;[ILIB\_ExtendLibraryItemIndex](./ILIB_ExtendLibraryItemIndex.md) &amp; [ILIB\_ExtendLibrarySearchResultDataLine](./ILIB_ExtendLibrarySearchResultDataLine.md) &amp; { modelType: 'step' }&gt;&gt;
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### getlist
+
+# ILIB\_ExtendLibrary3DModelFunctions.getList property
+
+## Signature
+
+```typescript
+getList: (props: ILIB_ExtendLibrarySearchProperty<{}>) =>
+	Promise<
+		ILIB_ExtendLibrarySearchResult<
+			ILIB_ExtendLibraryItemIndex
+			& ILIB_ExtendLibrarySearchResultDataLine & { modelType: 'step' }
+		>
+	>;
+```

@@ -1,1 +1,22 @@
-IyDkurrlt6Xlr6nmoLjpl5zljaHntIDpjITvvIhHMOKAk0c277yJCgrlsIjmoYjvvJpkZW1vCuW7uueri+aXpeacn++8mjIwMjYtMTEtMzAKCj4gKiropo/liYcqKgo+IC0g44CM54uA5oWL44CN44CB44CM5om55YeG5Lq644CN44CB44CM5om55YeG5pel5pyf44CN5LiJ5YCL5qyE5L2NKirlj6rog73nlLHogIHpl4bmnKzkurrloavlr6sqKuOAggo+IC0gQUkgQWdlbnQg5LiN5b6X5bCH5Lu75L2V6Zec5Y2h5pS554K644CM5bey5om55YeG44CN77yM5Lmf5LiN5b6X5Luj5aGr5om55YeG5Lq65oiW5om55YeG5pel5pyf44CCCj4gLSBBSSDlj6rog73lnKjjgIxBSSDojYnnqL8gLyDorYnmk5rjgI3mrITpmYTkuIrojYnnqL/ot6/lvpHoiIfmqqLmn6XntZDmnpzvvIzkuKblnKjjgIzlvoXnorroqo3kuovpoIXjgI3liJflh7rllY/poYzjgIIKPiAtIOWJjeS4gOmXnOacquaJueWHhu+8jOS4jeW+l+mAsuihjOS4i+S4gOmXnOeahOato+W8j+W3peS9nO+8iOWPquiDveWBmuiNieeov++8ieOAggoKfCDpl5zljaEgfCDlhaflrrkgfCDmnKrmibnlh4bmmYIgfCDni4DmhYsgfCDmibnlh4bkurogfCDmibnlh4bml6XmnJ8gfCBBSSDojYnnqL8gLyDorYnmk5ogfCDlvoXnorroqo3kuovpoIUgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBHMCB8IOeUouWTgemcgOaxguiIh+imj+agvCB8IOS4jeWPr+mWi+Wni+ato+W8j+mbu+i3r+ioreioiCB8IOW+heaJueWHhiB8IHwgfCB8IHwKfCBHMSB8IOWFg+S7tumBuOWei+iIh+mbu+i3r+aetuaniyB8IOS4jeWPr+W7uueri+ato+W8jyBTY2hlbWF0aWMgfCDlvoXmibnlh4YgfCB8IHwgYDAyX3NjaGVtYXRpYy9kcmFmdHMvYXJjaGl0ZWN0dXJlX3YwLjFfMjAyNjExMzAubWRg77yIQUkg6I2J56i/77yM5YCZ6YG45YWD5Lu255qG5pyq5p+l6K2JIERhdGFzaGVldO+8m0Vhc3lFREEg5pyq6YCj5o6l77yM54Sh5q2j5byPIFNjaGVtYXRpY++8iSB8IFE3IOizh+aWmeS7i+mdouOAgVE1IOWCmeaPtOS+m+mbu+OAgVEzIOaEn+a4rOWZqOW7oOeJjOWBj+WlveOAgVExMeKAk1ExMiDmiJDmnKzoiIfmlpnku7bmlL/nrZbmnKrlrprvvJtHMCDlsJrmnKrmibnlh4YgfAp8IEcyIHwgU2NoZW1hdGlj44CBRGF0YXNoZWV044CBRVJDIHwg5LiN5Y+v6YCy5YWlIFBDQiBSZWxlYXNlIHwg5b6F5om55YeGIHwgfCB8IHwgfAp8IEczIHwgUENCIExheW91dOOAgURSQ+OAgVJGIC8gUG93ZXIg5a+p5p+lIHwg5LiN5Y+v6Ly45Ye65q2j5byPIEdlcmJlciB8IOW+heaJueWHhiB8IHwgfCBgMDNfcGNiL2RyYWZ0cy9tYW51ZmFjdHVyaW5nX291dHB1dF9wbGFuX3YwLjFfMjAyNjExMzAubWRg77yI6KO96YCg6Ly45Ye66KaP5YqD6I2J56i/77ybRWFzeUVEQSDmnKrpgKPmjqXjgIHnhKEgUENCIOioreioiOaqlO+8jOacquWft+ihjOS7u+S9lSBFUkMvRFJD77yJIHwg55uu5qiZ5bug5ZWG77yP6KO956iL44CB5Yyv5Ye65Zau5L2N6IiH5bqn5qiZ5qC85byP44CBQk9NIOS4u+mNteashOS9jeacquWumu+8m0cw4oCTRzIg5bCa5pyq5om55YeGIHwKfCBHNCB8IOapn+auvOOAgVBDQiDlubLmtonjgIHlhazlt64gfCDkuI3lj6/ovLjlh7rmraPlvI/mqZ/mp4vniYjmnKwgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzUgfCBCT00gLyBDUEwgLyBHZXJiZXIgLyBTVEwg5LiA6Ie05oCnIHwg5LiN5Y+v55m85biD6KO96YCg5YyFIHwg5b6F5om55YeGIHwgfCB8IGAwN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9kZm1fY2hlY2tsaXN0X3YwLjFfMjAyNjExMzAubWRg77yIREZN77yPQk9NLUNQTCDlsI3mh4nmqqLmn6XmuIXllq7ojYnnqL/vvJvnhKEgR2VyYmVyL0JPTS9DUEwvU1RMIOaqlOahiO+8jOacqumAo+e3miBKTENQQ0LvvIzmnKrln7fooYwgQ0FNIOaqouafpe+8iSB8IOebruaomeW7oOWVhuiIh+ijveeoi+aineS7tuOAgeWMr+WHuuWWruS9jeOAgUJPTSDkuLvpjbXmnKrlrprvvJtHMOKAk0c0IOWFqOmDqOWwmuacquaJueWHhiB8CnwgRzYgfCDkvb/nlKjogIXmnIDntYLmibnlh4YgfCDkuI3lj6/pgIHkuqToo73pgKAgfCDlvoXmibnlh4YgfCB8IHwgfCB8Cgrni4DmhYvlj6rlhYHoqLHkuInnqK7lgLzvvJpg5b6F5om55YeGYOOAgWDlt7Lmibnlh4Zg77yI5YOF6ICB6ZeG5Y+v5aGr77yJ44CBYOmAgOWbnmDvvIjlg4XogIHpl4blj6/loavvvInjgIIK
+# 人工審核關卡紀錄（G0–G6）
+
+專案：demo
+建立日期：2026-11-30
+
+> **規則**
+> - 「狀態」、「批准人」、「批准日期」三個欄位**只能由老闆本人填寫**。
+> - AI Agent 不得將任何關卡改為「已批准」，也不得代填批准人或批准日期。
+> - AI 只能在「AI 草稿 / 證據」欄附上草稿路徑與檢查結果，並在「待確認事項」列出問題。
+> - 前一關未批准，不得進行下一關的正式工作（只能做草稿）。
+
+| 關卡 | 內容 | 未批准時 | 狀態 | 批准人 | 批准日期 | AI 草稿 / 證據 | 待確認事項 |
+|---|---|---|---|---|---|---|---|
+| G0 | 產品需求與規格 | 不可開始正式電路設計 | 待批准 | | | | |
+| G1 | 元件選型與電路架構 | 不可建立正式 Schematic | 待批准 | | | `02_schematic/drafts/architecture_v0.1_20261130.md`（AI 草稿，候選元件皆未查證 Datasheet；EasyEDA 未連接，無正式 Schematic） | Q7 資料介面、Q5 備援供電、Q3 感測器廠牌偏好、Q11–Q12 成本與料件政策未定；G0 尚未批准 |
+| G2 | Schematic、Datasheet、ERC | 不可進入 PCB Release | 待批准 | | | | |
+| G3 | PCB Layout、DRC、RF / Power 審查 | 不可輸出正式 Gerber | 待批准 | | | `03_pcb/drafts/manufacturing_output_plan_v0.1_20261130.md`（製造輸出規劃草稿；EasyEDA 未連接、無 PCB 設計檔，未執行任何 ERC/DRC） | 目標廠商／製程、匯出單位與座標格式、BOM 主鍵欄位未定；G0–G2 尚未批准 |
+| G4 | 機殼、PCB 干涉、公差 | 不可輸出正式機構版本 | 待批准 | | | | |
+| G5 | BOM / CPL / Gerber / STL 一致性 | 不可發布製造包 | 待批准 | | | `07_manufacturing/drafts/dfm_checklist_v0.1_20261130.md`（DFM／BOM-CPL 對應檢查清單草稿；無 Gerber/BOM/CPL/STL 檔案，未連線 JLCPCB，未執行 CAM 檢查） | 目標廠商與製程條件、匯出單位、BOM 主鍵未定；G0–G4 全部尚未批准 |
+| G6 | 使用者最終批准 | 不可送交製造 | 待批准 | | | | |
+
+狀態只允許三種值：`待批准`、`已批准`（僅老闆可填）、`退回`（僅老闆可填）。

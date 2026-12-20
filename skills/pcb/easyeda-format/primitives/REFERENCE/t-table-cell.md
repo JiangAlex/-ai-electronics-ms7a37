@@ -1,1 +1,65 @@
-IyBUVGFibGVDZWxsCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK6KGo5qC85Y2V5YWD5qC8Cgrms6jmhI/vvJrov5nmmK8qKuWGheW1jOe7k+aehCoq77yM5LiN5piv5pWw5o2u5rWB6YeM55qE54us56uL5Zu+5YWD77yI6KGo5qC855qE5Y6f5a2Q57G75Z6LIFRBQkxFIOeUsSBbVFNjaFRhYmxlXSguLi9TQ0hfUEFHRS90YWJsZS5tZCkg5o+P6L+w77yJ77yMCuWboOatpOi/memHjOS4jeWjsOaYjiBwcmltaXRpdmVUeXBlIOagh+etvuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGlkIHwgYHN0cmluZ2AgfCDinJMgfCBwYXR0ZXJuOiBeWzAtOWEtZl17MTZ9JCB8IOWUr+S4gOe8luWPtyB8CnwgdmFsdWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDlhoXlrrkgfAp8IHJvd0luZGV4IHwgYG51bWJlcmAgfCDinJMgfCBtaW46IDAgfCDooYwgfAp8IGNvbHVtbkluZGV4IHwgYG51bWJlcmAgfCDinJMgfCBtaW46IDAgfCDliJcgfAp8IHJvd1NwYW4gfCBgbnVtYmVyYCB8IOKckyB8IG1pbjogMSB8IOi3qOihjOaVsO+8muacrOWNleWFg+agvOe6teWQkeWNoOWkmuWwkeihjO+8iOWFtumrmOW6piA9IOi/nue7rSByb3dTcGFuIOihjOeahOmrmOW6puS5i+WSjO+8iSB8CnwgY29sU3BhbiB8IGBudW1iZXJgIHwg4pyTIHwgbWluOiAxIHwg6Leo5YiX5pWw77ya5pys5Y2V5YWD5qC85qiq5ZCR5Y2g5aSa5bCR5YiX77yI5YW25a695bqmID0g6L+e57utIGNvbFNwYW4g5YiX55qE5a695bqm5LmL5ZKM77yJIHwKfCB0b3BTdHlsZSB8IGBUTGluZVN0eWxlYCB8IOKckyB8IC0gfCDovrnmoYbnur/lvaLmoLflvI/vvIjkuIrvvIkgfAp8IHJpZ2h0U3R5bGUgfCBgVExpbmVTdHlsZWAgfCDinJMgfCAtIHwg6L655qGG57q/5b2i5qC35byP77yI5Y+z77yJIHwKfCBib3R0b21TdHlsZSB8IGBUTGluZVN0eWxlYCB8IOKckyB8IC0gfCDovrnmoYbnur/lvaLmoLflvI/vvIjkuIvvvIkgfAp8IGxlZnRTdHlsZSB8IGBUTGluZVN0eWxlYCB8IOKckyB8IC0gfCDovrnmoYbnur/lvaLmoLflvI/vvIjlt6bvvIkgfAp8IGZvbnRTdHlsZSB8IGBUVGFibGVGb250U3R5bGVgIHwg4pyTIHwgLSB8IOWtl+S9k+agt+W8jyB8CnwgbGluZUhlaWdodCB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCBtaW46IDAgfCDooYzpq5jlgI3mlbDvvJrnm7jlr7nlrZflj7fnmoTlgI3mlbDvvIjpu5jorqQgMS4y77yJ77yM5a6e6ZmF6KGM6auYID0gbGluZUhlaWdodCDDlyBmb250U2l6Ze+8m251bGwg6KGo56S655So5Li76aKY6buY6K6kIO+8iCoq5YaZ5YWl56uv5pyq6K6+572u5pe25Y2z5Lqn5Ye6IGBudWxsYCoq77yM5Yik56m65LiA5b6L55SoIGA9PSBudWxsYO+8iSDimqDvuI8gKirlroPkuI3mmK/plb/luqbjgIHmsqHmnInljZXkvY0qKuKAlOKAlOWIq+aLv+OAjDAuMDEgaW5jaOOAjeS5i+exu+eahOWPo+W+hOWOu+S5mOWug+OAgiB8CnwgekluZGV4IHwgYG51bWJlciBcfCBudWxsYCB8IOKckyB8IC0gfCDljZXlhYPmoLzni6znq4vlsYLluo/vvJrmjqfliLblkIzkuIDooajmoLzlhoXlkITljZXlhYPmoLznmoTlj6DmlL7mrKHluo8gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtdGFibGUtY2VsbC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGlkYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHZhbHVlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvd0luZGV4YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGNvbHVtbkluZGV4YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvd1NwYW5gOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgY29sU3BhbmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB0b3BTdHlsZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGByaWdodFN0eWxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGJvdHRvbVN0eWxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxlZnRTdHlsZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBmb250U3R5bGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbGluZUhlaWdodGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB6SW5kZXhgOiDlv4XpnIDlrZfmrrUgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBpZGA6IOWMuemFjeaooeW8jzogXlswLTlhLWZdezE2fSQgfAp8IG1pbmltdW0gfCBFUlJPUiB8IGByb3dJbmRleGA6IOacgOWwj+WAvDogMCB8CnwgbWluaW11bSB8IEVSUk9SIHwgYGNvbHVtbkluZGV4YDog5pyA5bCP5YC8OiAwIHwKfCBtaW5pbXVtIHwgRVJST1IgfCBgcm93U3BhbmA6IOacgOWwj+WAvDogMSB8CnwgbWluaW11bSB8IEVSUk9SIHwgYGNvbFNwYW5gOiDmnIDlsI/lgLw6IDEgfAp8IG1pbmltdW0gfCBFUlJPUiB8IGBsaW5lSGVpZ2h0YDog5pyA5bCP5YC8OiAwIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LXRhYmxlLWNlbGwubWQpCgo=
+# TTableCell
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+表格单元格
+
+注意：这是**内嵌结构**，不是数据流里的独立图元（表格的原子类型 TABLE 由 [TSchTable](../SCH_PAGE/table.md) 描述），
+因此这里不声明 primitiveType 标签。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| id | `string` | ✓ | pattern: ^[0-9a-f]{16}$ | 唯一编号 |
+| value | `string` | ✓ | - | 内容 |
+| rowIndex | `number` | ✓ | min: 0 | 行 |
+| columnIndex | `number` | ✓ | min: 0 | 列 |
+| rowSpan | `number` | ✓ | min: 1 | 跨行数：本单元格纵向占多少行（其高度 = 连续 rowSpan 行的高度之和） |
+| colSpan | `number` | ✓ | min: 1 | 跨列数：本单元格横向占多少列（其宽度 = 连续 colSpan 列的宽度之和） |
+| topStyle | `TLineStyle` | ✓ | - | 边框线形样式（上） |
+| rightStyle | `TLineStyle` | ✓ | - | 边框线形样式（右） |
+| bottomStyle | `TLineStyle` | ✓ | - | 边框线形样式（下） |
+| leftStyle | `TLineStyle` | ✓ | - | 边框线形样式（左） |
+| fontStyle | `TTableFontStyle` | ✓ | - | 字体样式 |
+| lineHeight | `number \| null` | ✓ | min: 0 | 行高倍数：相对字号的倍数（默认 1.2），实际行高 = lineHeight × fontSize；null 表示用主题默认 （**写入端未设置时即产出 `null`**，判空一律用 `== null`） ⚠️ **它不是长度、没有单位**——别拿「0.01 inch」之类的口径去乘它。 |
+| zIndex | `number \| null` | ✓ | - | 单元格独立层序：控制同一表格内各单元格的叠放次序 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-table-cell.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `id`: 必需字段 |
+| required | ERROR | `value`: 必需字段 |
+| required | ERROR | `rowIndex`: 必需字段 |
+| required | ERROR | `columnIndex`: 必需字段 |
+| required | ERROR | `rowSpan`: 必需字段 |
+| required | ERROR | `colSpan`: 必需字段 |
+| required | ERROR | `topStyle`: 必需字段 |
+| required | ERROR | `rightStyle`: 必需字段 |
+| required | ERROR | `bottomStyle`: 必需字段 |
+| required | ERROR | `leftStyle`: 必需字段 |
+| required | ERROR | `fontStyle`: 必需字段 |
+| required | ERROR | `lineHeight`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| pattern | ERROR | `id`: 匹配模式: ^[0-9a-f]{16}$ |
+| minimum | ERROR | `rowIndex`: 最小值: 0 |
+| minimum | ERROR | `columnIndex`: 最小值: 0 |
+| minimum | ERROR | `rowSpan`: 最小值: 1 |
+| minimum | ERROR | `colSpan`: 最小值: 1 |
+| minimum | ERROR | `lineHeight`: 最小值: 0 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-table-cell.md)
+

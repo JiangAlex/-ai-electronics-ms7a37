@@ -1,1 +1,302 @@
-IyBJU0NIXF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0gaW50ZXJmYWNlCgrlvJXohJrlh6DkvZXkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvZHlCQm94XSguL0lTQ0hfU291cmNlUGluR2VvbWV0cnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IG1pblg6IG51bWJlcjsgbWluWTogbnVtYmVyOyBtYXhYOiBudW1iZXI7IG1heFk6IG51bWJlcjsgXH0KCjwvdGQ+PHRkPgoK5byV6ISa5omA5bGe6YOo5Lu255qE5pys5L2T5YyF5Zu055uS77yI5rqQ5pWw5o2u5Z2Q5qCH77yM5bey5ZCr6K+l5Zmo5Lu255qE5peL6L2s5LiO6ZWc5YOP77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlyZWN0aW9uXSguL0lTQ0hfU291cmNlUGluR2VvbWV0cnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVQaW5UeXBlXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZVBpblR5cGUubWQpCgo8L3RkPjx0ZD4KCuW8leiEmueUteawlOaWueWQkQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xlbmd0aF0oLi9JU0NIX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5byV6ISa6ZW/5bqm77yI5LuO5pys5L2T6L6557yY5Yiw6L+e5o6l54K577yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluSWRdKC4vSVNDSF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW8leiEmiBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbk5hbWVdKC4vSVNDSF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW8leiEmuWQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbk51bWJlcl0oLi9JU0NIX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5byV6ISa5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2lkZV0oLi9JU0NIX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfU291cmNlUGluU2lkZV0oLi4vZW51bXMvRVNDSF9Tb3VyY2VQaW5TaWRlLm1kKQoKPC90ZD48dGQ+CgrlvJXohJrmiYDlnKjovrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lTQ0hfU291cmNlUGluR2VvbWV0cnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov57mjqXngrkgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5XSguL0lTQ0hfU291cmNlUGluR2VvbWV0cnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov57mjqXngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9keWJib3gKCiMgSVNDSFxfU291cmNlUGluR2VvbWV0cnlJdGVtLmJvZHlCQm94IHByb3BlcnR5CgrlvJXohJrmiYDlsZ7pg6jku7bnmoTmnKzkvZPljIXlm7Tnm5LvvIjmupDmlbDmja7lnZDmoIfvvIzlt7LlkKvor6Xlmajku7bnmoTml4vovazkuI7plZzlg4/vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2R5QkJveDogewoJbWluWDogbnVtYmVyOwoJbWluWTogbnVtYmVyOwoJbWF4WDogbnVtYmVyOwoJbWF4WTogbnVtYmVyOwp9CmBgYAoKIyMgUmVtYXJrcwoK5L6b6YG/6K6p44CB5qCH562+5pS+572u5LiO5byV5Ye657q/5pa55ZCR5Yik5pat5L2/55So77yb5LiN5ZCr5byV6ISa6Ieq6Lqr5Ly45Ye66YOo5YiGCgojIyMgZGlyZWN0aW9uCgojIElTQ0hcX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS5kaXJlY3Rpb24gcHJvcGVydHkKCuW8leiEmueUteawlOaWueWQkQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpcmVjdGlvbjogRVNDSF9QcmltaXRpdmVQaW5UeXBlOwpgYGAKCiMjIFJlbWFya3MKCuS4juespuWPt+eahCBgUGluIFR5cGVgIOWxnuaAp+S4gOS4gOWvueW6lO+8m+aXoOazleWIpOWumuaXtuS4uiBgVW5kZWZpbmVkYAoKIyMjIGxlbmd0aAoKIyBJU0NIXF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0ubGVuZ3RoIHByb3BlcnR5CgrlvJXohJrplb/luqbvvIjku47mnKzkvZPovrnnvJjliLDov57mjqXngrnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZW5ndGg6IG51bWJlcjsKYGBgCgojIyMgcGluaWQKCiMgSVNDSFxfU291cmNlUGluR2VvbWV0cnlJdGVtLnBpbklkIHByb3BlcnR5CgrlvJXohJogSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5JZDogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuW9ouWmgiBgPOWZqOS7tuWbvuWFgyBJRD4tPOaooeadv+W8leiEmiBJRD5gPCEtLSAtLT7vvIzkuI4gW1NDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50LmdldCgpXSguLi9jbGFzc2VzL1NDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnQubWQpIOi/lOWbnueahCBgcGluc1tdLnBpbklkYCDnvJbnoIHkuIDoh7TvvIwg5Y+v55u05o6l5L2c5Li6IFtTQ0hcX1NvdXJjZVByaW1pdGl2ZVdpcmUucmVtb3ZlUGluV2lyZXMoKV0oLi4vY2xhc3Nlcy9TQ0hfU291cmNlUHJpbWl0aXZlV2lyZS5tZCkg55qE5YWl5Y+CCgojIyMgcGlubmFtZQoKIyBJU0NIXF9Tb3VyY2VQaW5HZW9tZXRyeUl0ZW0ucGluTmFtZSBwcm9wZXJ0eQoK5byV6ISa5ZCNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwaW5udW1iZXIKCiMgSVNDSFxfU291cmNlUGluR2VvbWV0cnlJdGVtLnBpbk51bWJlciBwcm9wZXJ0eQoK5byV6ISa5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTnVtYmVyOiBzdHJpbmc7CmBgYAoKIyMjIHNpZGUKCiMgSVNDSFxfU291cmNlUGluR2VvbWV0cnlJdGVtLnNpZGUgcHJvcGVydHkKCuW8leiEmuaJgOWcqOi+uQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNpZGU6IEVTQ0hfU291cmNlUGluU2lkZTsKYGBgCgojIyBSZW1hcmtzCgrosIPnlKjmlrnmja7mraTlhrPlrprlvJXlh7rnur/mlrnlkJEKCiMjIyB4CgojIElTQ0hcX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS54IHByb3BlcnR5Cgrov57mjqXngrkgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4OiBudW1iZXI7CmBgYAoKIyMgUmVtYXJrcwoK5Y2z5a+857q/5bqU5o6l5YWl55qE5L2N572u77yM5LiOIFtTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudC5nZXQoKV0oLi4vY2xhc3Nlcy9TQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Lm1kKSDov5Tlm57nmoQgYHBpbnNbXS54YCDkuIDoh7QKCiMjIyB5CgojIElTQ0hcX1NvdXJjZVBpbkdlb21ldHJ5SXRlbS55IHByb3BlcnR5Cgrov57mjqXngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# ISCH\_SourcePinGeometryItem interface
+
+引脚几何信息
+
+## Signature
+
+```typescript
+interface ISCH_SourcePinGeometryItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyBBox](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ minX: number; minY: number; maxX: number; maxY: number; \}
+
+</td><td>
+
+引脚所属部件的本体包围盒（源数据坐标，已含该器件的旋转与镜像）
+
+</td></tr>
+<tr><td>
+
+[direction](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitivePinType](../enums/ESCH_PrimitivePinType.md)
+
+</td><td>
+
+引脚电气方向
+
+</td></tr>
+<tr><td>
+
+[length](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引脚长度（从本体边缘到连接点）
+
+</td></tr>
+<tr><td>
+
+[pinId](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID
+
+</td></tr>
+<tr><td>
+
+[pinName](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚名
+
+</td></tr>
+<tr><td>
+
+[pinNumber](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚号
+
+</td></tr>
+<tr><td>
+
+[side](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_SourcePinSide](../enums/ESCH_SourcePinSide.md)
+
+</td><td>
+
+引脚所在边
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连接点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePinGeometryItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连接点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodybbox
+
+# ISCH\_SourcePinGeometryItem.bodyBBox property
+
+引脚所属部件的本体包围盒（源数据坐标，已含该器件的旋转与镜像）
+
+## Signature
+
+```typescript
+bodyBBox: {
+	minX: number;
+	minY: number;
+	maxX: number;
+	maxY: number;
+}
+```
+
+## Remarks
+
+供避让、标签放置与引出线方向判断使用；不含引脚自身伸出部分
+
+### direction
+
+# ISCH\_SourcePinGeometryItem.direction property
+
+引脚电气方向
+
+## Signature
+
+```typescript
+direction: ESCH_PrimitivePinType;
+```
+
+## Remarks
+
+与符号的 `Pin Type` 属性一一对应；无法判定时为 `Undefined`
+
+### length
+
+# ISCH\_SourcePinGeometryItem.length property
+
+引脚长度（从本体边缘到连接点）
+
+## Signature
+
+```typescript
+length: number;
+```
+
+### pinid
+
+# ISCH\_SourcePinGeometryItem.pinId property
+
+引脚 ID
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+## Remarks
+
+形如 `<器件图元 ID>-<模板引脚 ID>`<!-- -->，与 [SCH\_SourcePrimitiveComponent.get()](../classes/SCH_SourcePrimitiveComponent.md) 返回的 `pins[].pinId` 编码一致， 可直接作为 [SCH\_SourcePrimitiveWire.removePinWires()](../classes/SCH_SourcePrimitiveWire.md) 的入参
+
+### pinname
+
+# ISCH\_SourcePinGeometryItem.pinName property
+
+引脚名
+
+## Signature
+
+```typescript
+pinName: string;
+```
+
+### pinnumber
+
+# ISCH\_SourcePinGeometryItem.pinNumber property
+
+引脚号
+
+## Signature
+
+```typescript
+pinNumber: string;
+```
+
+### side
+
+# ISCH\_SourcePinGeometryItem.side property
+
+引脚所在边
+
+## Signature
+
+```typescript
+side: ESCH_SourcePinSide;
+```
+
+## Remarks
+
+调用方据此决定引出线方向
+
+### x
+
+# ISCH\_SourcePinGeometryItem.x property
+
+连接点 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+## Remarks
+
+即导线应接入的位置，与 [SCH\_SourcePrimitiveComponent.get()](../classes/SCH_SourcePrimitiveComponent.md) 返回的 `pins[].x` 一致
+
+### y
+
+# ISCH\_SourcePinGeometryItem.y property
+
+连接点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

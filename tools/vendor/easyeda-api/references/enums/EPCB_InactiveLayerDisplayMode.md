@@ -1,1 +1,65 @@
-IyBFUENCXF9JbmFjdGl2ZUxheWVyRGlzcGxheU1vZGUgZW51bQoKSW5hY3RpdmUgbGF5ZXIgZGlzcGxheSBtb2RlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX0luYWN0aXZlTGF5ZXJEaXNwbGF5TW9kZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKSElERQoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK6ZqQ6JePCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpOT1JNQUxcX0JSSUdIVE5FU1MKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCuato+W4uOS6ruW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKVFVSTlxfR1JBWQoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK572u54GwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_InactiveLayerDisplayMode enum
+
+Inactive layer display mode
+
+## Signature
+
+```typescript
+enum EPCB_InactiveLayerDisplayMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+HIDE
+
+</td><td>
+
+`2`
+
+</td><td>
+
+隐藏
+
+</td></tr>
+<tr><td>
+
+NORMAL\_BRIGHTNESS
+
+</td><td>
+
+`0`
+
+</td><td>
+
+正常亮度
+
+</td></tr>
+<tr><td>
+
+TURN\_GRAY
+
+</td><td>
+
+`1`
+
+</td><td>
+
+置灰
+
+</td></tr>
+</tbody></table>

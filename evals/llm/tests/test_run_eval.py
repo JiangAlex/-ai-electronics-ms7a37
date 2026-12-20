@@ -1,1 +1,79 @@
-IiIiRW5kLXRvLWVuZCBydW4gYWdhaW5zdCBhIGZha2Ugc3RyZWFtaW5nIE9wZW5BSS1jb21wYXRpYmxlIHNlcnZlci4iIiIKaW1wb3J0IGpzb24KaW1wb3J0IHN5cwppbXBvcnQgdGhyZWFkaW5nCmZyb20gaHR0cC5zZXJ2ZXIgaW1wb3J0IEJhc2VIVFRQUmVxdWVzdEhhbmRsZXIsIEhUVFBTZXJ2ZXIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwZXMgaW1wb3J0IFNpbXBsZU5hbWVzcGFjZQoKc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSkpCmltcG9ydCBydW5fZXZhbCAgIyBub3FhOiBFNDAyCgpTRUVOID0gW10KCgpjbGFzcyBGYWtlKEJhc2VIVFRQUmVxdWVzdEhhbmRsZXIpOgogICAgZGVmIGxvZ19tZXNzYWdlKHNlbGYsICphKToKICAgICAgICBwYXNzCgogICAgZGVmIGRvX1BPU1Qoc2VsZik6CiAgICAgICAgYm9keSA9IGpzb24ubG9hZHMoc2VsZi5yZmlsZS5yZWFkKGludChzZWxmLmhlYWRlcnNbIkNvbnRlbnQtTGVuZ3RoIl0pKSkKICAgICAgICBTRUVOLmFwcGVuZCgoc2VsZi5oZWFkZXJzLmdldCgiQXV0aG9yaXphdGlvbiIpLCBib2R5KSkKICAgICAgICBpZiBzZWxmLmhlYWRlcnMuZ2V0KCJBdXRob3JpemF0aW9uIikgIT0gIkJlYXJlciB0ZXN0a2V5IjoKICAgICAgICAgICAgc2VsZi5zZW5kX3Jlc3BvbnNlKDQwMSkKICAgICAgICAgICAgc2VsZi5lbmRfaGVhZGVycygpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuc2VuZF9yZXNwb25zZSgyMDApCiAgICAgICAgc2VsZi5zZW5kX2hlYWRlcigiQ29udGVudC1UeXBlIiwgInRleHQvZXZlbnQtc3RyZWFtIikKICAgICAgICBzZWxmLmVuZF9oZWFkZXJzKCkKICAgICAgICBjaHVua3MgPSBbeyJjaG9pY2VzIjogW3siZGVsdGEiOiB7InJlYXNvbmluZ19jb250ZW50IjogInRoaW5raW5nIGFib3V0IGl0In19XX0sCiAgICAgICAgICAgICAgICAgIHsiY2hvaWNlcyI6IFt7ImRlbHRhIjogeyJjb250ZW50IjogIkFOU1dFUjogMzQifX1dfSwKICAgICAgICAgICAgICAgICAgeyJjaG9pY2VzIjogW3siZGVsdGEiOiB7fSwgImZpbmlzaF9yZWFzb24iOiAic3RvcCJ9XSwKICAgICAgICAgICAgICAgICAgICJ0aW1pbmdzIjogeyJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6IDIwLjB9fSwKICAgICAgICAgICAgICAgICAgeyJjaG9pY2VzIjogW10sICJ1c2FnZSI6IHsicHJvbXB0X3Rva2VucyI6IDUwLCAiY29tcGxldGlvbl90b2tlbnMiOiAxMH19XQogICAgICAgIGZvciBjIGluIGNodW5rczoKICAgICAgICAgICAgc2VsZi53ZmlsZS53cml0ZShmImRhdGE6IHtqc29uLmR1bXBzKGMpfVxuXG4iLmVuY29kZSgpKQogICAgICAgIHNlbGYud2ZpbGUud3JpdGUoYiJkYXRhOiBbRE9ORV1cblxuIikKCgpkZWYgdGVzdF9lbmRfdG9fZW5kKHRtcF9wYXRoLCBtb25rZXlwYXRjaCk6CiAgICBzcnYgPSBIVFRQU2VydmVyKCgiMTI3LjAuMC4xIiwgMCksIEZha2UpCiAgICB0aHJlYWRpbmcuVGhyZWFkKHRhcmdldD1zcnYuc2VydmVfZm9yZXZlciwgZGFlbW9uPVRydWUpLnN0YXJ0KCkKICAgIG1vbmtleXBhdGNoLnNldGF0dHIocnVuX2V2YWwsICJSRVNVTFRTIiwgdG1wX3BhdGgpCiAgICBtb25rZXlwYXRjaC5zZXRlbnYoIkxPQ0FMX0xMTV9BUElfS0VZIiwgInRlc3RrZXkiKQogICAgYXJncyA9IFNpbXBsZU5hbWVzcGFjZShjb25maWc9IlE0LW9mZiIsIGJhc2U9ZiJodHRwOi8vMTI3LjAuMC4xOntzcnYuc2VydmVyX3BvcnR9L3YxIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgc2V0cz0icHJvamVjdCIsIGxpbWl0PTIsIG1heF90b2tlbnM9MjU2LCB0aW1lb3V0PTEwKQogICAgcnVuX2V2YWwuY21kX3J1bihhcmdzKQogICAgcmVjcyA9IFtqc29uLmxvYWRzKGwpIGZvciBsIGluICh0bXBfcGF0aCAvICJRNC1vZmYuanNvbmwiKS5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCldCiAgICBhc3NlcnQgW3JbImlkIl0gZm9yIHIgaW4gcmVjc10gPT0gWyJQMDEiLCAiUDAyIl0KICAgIGFzc2VydCByZWNzWzBdWyJjb3JyZWN0Il0gaXMgVHJ1ZSAgICAgICAgICAjIFAwMSBhbnN3ZXIgaXMgMzQKICAgIGFzc2VydCByZWNzWzFdWyJjb3JyZWN0Il0gaXMgRmFsc2UgICAgICAgICAjIFAwMiBhbnN3ZXIgaXMgMC4zMjUKICAgIGFzc2VydCByZWNzWzBdWyJyZWFzb25pbmdfdG9rZW5zX2VzdCJdID4gMAogICAgYXNzZXJ0IHJlY3NbMF1bImdlbl90cHMiXSA9PSAyMC4wCiAgICAjIFF3ZW40ICJvZmYiIHNlbmRzIHJlYXNvbmluZyBjb250cm9scwogICAgYm9keSA9IFNFRU5bLTFdWzFdCiAgICBhc3NlcnQgYm9keVsicmVhc29uaW5nX2VmZm9ydCJdID09ICJvZmYiCiAgICBhc3NlcnQgYm9keVsiY2hhdF90ZW1wbGF0ZV9rd2FyZ3MiXVsiZW5hYmxlX3RoaW5raW5nIl0gaXMgRmFsc2UKICAgIGFzc2VydCBib2R5WyJ0ZW1wZXJhdHVyZSJdID09IDAuNwogICAgIyByZXN1bWU6IHJlcnVuIHNraXBzIGZpbmlzaGVkIGl0ZW1zCiAgICBydW5fZXZhbC5jbWRfcnVuKGFyZ3MpCiAgICByZWNzMiA9ICh0bXBfcGF0aCAvICJRNC1vZmYuanNvbmwiKS5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkKICAgIGFzc2VydCBsZW4ocmVjczIpID09IDQgICMgbmV4dCB0d28gaXRlbXMgKFAwMywgUDA0KSBhcHBlbmRlZCwgUDAxL1AwMiBub3QgcmVwZWF0ZWQKICAgIGFzc2VydCBbanNvbi5sb2FkcyhsKVsiaWQiXSBmb3IgbCBpbiByZWNzMl1bMjpdID09IFsiUDAzIiwgIlAwNCJdCiAgICBydW5fZXZhbC5jbWRfc3VtbWFyaXplKFNpbXBsZU5hbWVzcGFjZSgpKQogICAgYXNzZXJ0ICJRNC1vZmYiIGluICh0bXBfcGF0aCAvICJhY2N1cmFjeV9zdW1tYXJ5Lm1kIikucmVhZF90ZXh0KCkKICAgIHNydi5zaHV0ZG93bigpCgoKZGVmIHRlc3RfYmFkX2tleV9yZWNvcmRlZF9hc19lcnJvcih0bXBfcGF0aCwgbW9ua2V5cGF0Y2gpOgogICAgc3J2ID0gSFRUUFNlcnZlcigoIjEyNy4wLjAuMSIsIDApLCBGYWtlKQogICAgdGhyZWFkaW5nLlRocmVhZCh0YXJnZXQ9c3J2LnNlcnZlX2ZvcmV2ZXIsIGRhZW1vbj1UcnVlKS5zdGFydCgpCiAgICBtb25rZXlwYXRjaC5zZXRhdHRyKHJ1bl9ldmFsLCAiUkVTVUxUUyIsIHRtcF9wYXRoKQogICAgbW9ua2V5cGF0Y2guc2V0ZW52KCJMT0NBTF9MTE1fQVBJX0tFWSIsICJ3cm9uZyIpCiAgICBhcmdzID0gU2ltcGxlTmFtZXNwYWNlKGNvbmZpZz0iUTMtSW5zdCIsIGJhc2U9ZiJodHRwOi8vMTI3LjAuMC4xOntzcnYuc2VydmVyX3BvcnR9L3YxIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgc2V0cz0icHJvamVjdCIsIGxpbWl0PTEsIG1heF90b2tlbnM9NjQsIHRpbWVvdXQ9MTApCiAgICBydW5fZXZhbC5jbWRfcnVuKGFyZ3MpCiAgICByZWMgPSBqc29uLmxvYWRzKCh0bXBfcGF0aCAvICJRMy1JbnN0Lmpzb25sIikucmVhZF90ZXh0KCkpCiAgICBhc3NlcnQgIjQwMSIgaW4gcmVjWyJlcnJvciJdCiAgICBhc3NlcnQgInJlYXNvbmluZ19lZmZvcnQiIG5vdCBpbiBTRUVOWy0xXVsxXQogICAgc3J2LnNodXRkb3duKCkK
+"""End-to-end run against a fake streaming OpenAI-compatible server."""
+import json
+import sys
+import threading
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+from types import SimpleNamespace
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import run_eval  # noqa: E402
+
+SEEN = []
+
+
+class Fake(BaseHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        SEEN.append((self.headers.get("Authorization"), body))
+        if self.headers.get("Authorization") != "Bearer testkey":
+            self.send_response(401)
+            self.end_headers()
+            return
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream")
+        self.end_headers()
+        chunks = [{"choices": [{"delta": {"reasoning_content": "thinking about it"}}]},
+                  {"choices": [{"delta": {"content": "ANSWER: 34"}}]},
+                  {"choices": [{"delta": {}, "finish_reason": "stop"}],
+                   "timings": {"predicted_per_second": 20.0}},
+                  {"choices": [], "usage": {"prompt_tokens": 50, "completion_tokens": 10}}]
+        for c in chunks:
+            self.wfile.write(f"data: {json.dumps(c)}\n\n".encode())
+        self.wfile.write(b"data: [DONE]\n\n")
+
+
+def test_end_to_end(tmp_path, monkeypatch):
+    srv = HTTPServer(("127.0.0.1", 0), Fake)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    monkeypatch.setattr(run_eval, "RESULTS", tmp_path)
+    monkeypatch.setenv("LOCAL_LLM_API_KEY", "testkey")
+    args = SimpleNamespace(config="Q4-off", base=f"http://127.0.0.1:{srv.server_port}/v1",
+                           sets="project", limit=2, max_tokens=256, timeout=10)
+    run_eval.cmd_run(args)
+    recs = [json.loads(l) for l in (tmp_path / "Q4-off.jsonl").read_text().splitlines()]
+    assert [r["id"] for r in recs] == ["P01", "P02"]
+    assert recs[0]["correct"] is True          # P01 answer is 34
+    assert recs[1]["correct"] is False         # P02 answer is 0.325
+    assert recs[0]["reasoning_tokens_est"] > 0
+    assert recs[0]["gen_tps"] == 20.0
+    # Qwen4 "off" sends reasoning controls
+    body = SEEN[-1][1]
+    assert body["reasoning_effort"] == "off"
+    assert body["chat_template_kwargs"]["enable_thinking"] is False
+    assert body["temperature"] == 0.7
+    # resume: rerun skips finished items
+    run_eval.cmd_run(args)
+    recs2 = (tmp_path / "Q4-off.jsonl").read_text().splitlines()
+    assert len(recs2) == 4  # next two items (P03, P04) appended, P01/P02 not repeated
+    assert [json.loads(l)["id"] for l in recs2][2:] == ["P03", "P04"]
+    run_eval.cmd_summarize(SimpleNamespace())
+    assert "Q4-off" in (tmp_path / "accuracy_summary.md").read_text()
+    srv.shutdown()
+
+
+def test_bad_key_recorded_as_error(tmp_path, monkeypatch):
+    srv = HTTPServer(("127.0.0.1", 0), Fake)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    monkeypatch.setattr(run_eval, "RESULTS", tmp_path)
+    monkeypatch.setenv("LOCAL_LLM_API_KEY", "wrong")
+    args = SimpleNamespace(config="Q3-Inst", base=f"http://127.0.0.1:{srv.server_port}/v1",
+                           sets="project", limit=1, max_tokens=64, timeout=10)
+    run_eval.cmd_run(args)
+    rec = json.loads((tmp_path / "Q3-Inst.jsonl").read_text())
+    assert "401" in rec["error"]
+    assert "reasoning_effort" not in SEEN[-1][1]
+    srv.shutdown()

@@ -1,1 +1,23 @@
-ewogImxlc3NvbiI6IDExLAogImF0dGVtcHRzIjogMSwKICJzZXNzaW9uIjogIjIwMjYxMjExXzE1MDAwMl8wYjFmOGMiLAogInNlY29uZHMiOiAyMDIsCiAiZWFzeWVkYV9jYWxscyI6IDksCiAiZmFpbGVkX2NhbGxzIjogMSwKICJjbG9zZWQiOiB0cnVlLAogIm9ycGhhbnNfa2lsbGVkIjogMCwKICJwaW5zX2NoZWNrZWQiOiAzNTMsCiAicmVmcyI6IDExNCwKICJlcnJvcnMiOiBbXSwKICJwYXNzZWQiOiB0cnVlLAogInNob3J0ZWQiOiAwLAogImVyY19wYXNzIjogdHJ1ZSwKICJlcmNfcnVsZXMiOiBbCiAgIk5FVE9CSkVDVE9OR1JJRCIsCiAgIlNIT1dEQU5ETElORyIKIF0sCiAiZmlyc3RfZXJyb3JzIjogWwogICJudWxsIgogXQp9
+{
+ "lesson": 11,
+ "attempts": 1,
+ "session": "20261211_150002_0b1f8c",
+ "seconds": 202,
+ "easyeda_calls": 9,
+ "failed_calls": 1,
+ "closed": true,
+ "orphans_killed": 0,
+ "pins_checked": 353,
+ "refs": 114,
+ "errors": [],
+ "passed": true,
+ "shorted": 0,
+ "erc_pass": true,
+ "erc_rules": [
+  "NETOBJECTONGRID",
+  "SHOWDANDLING"
+ ],
+ "first_errors": [
+  "null"
+ ]
+}

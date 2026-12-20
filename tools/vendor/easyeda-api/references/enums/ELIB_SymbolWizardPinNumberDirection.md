@@ -1,1 +1,56 @@
-IyBFTElCXF9TeW1ib2xXaXphcmRQaW5OdW1iZXJEaXJlY3Rpb24gZW51bQoK56ym5Y+35ZCR5a+855qE5byV6ISa57yW5Y+35pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFTElCX1N5bWJvbFdpemFyZFBpbk51bWJlckRpcmVjdGlvbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQ09VTlRFUlxfQ0xPQ0tXSVNFCgo8L3RkPjx0ZD4KCmAnY291bnRlckNsb2Nrd2lzZSdgCgo8L3RkPjx0ZD4KCumAhuaXtumSiOeOr+e7lee8luWPt++8muW3puWIlyAxLi5OIOmhuuW6j++8jOWPs+WIl+aOpeedgCBOKzEuLjJOIOWPjeWQkee7meW6j++8jOe8luWPt+ayv+WwgeijheWkluWciOi9rOS4gOWciAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUk9XXF9CWVxfUk9XCgo8L3RkPjx0ZD4KCmAncm93QnlSb3cnYAoKPC90ZD48dGQ+Cgrku47lt6bliLDlj7PjgIHku47kuIrliLDkuIvpgJDooYznvJblj7fvvJrlt6bliJflpYfmlbAgMSwzLDXigKbjgIHlj7PliJflgbbmlbAgMiw0LDbigKYg5Lqk6ZSZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuWPquWvuSBgRElQYCDnlJ/mlYjvvIzlhbblroPlkJHlr7znsbvlnovlv73nlaXor6Xlj4LmlbA=
+# ELIB\_SymbolWizardPinNumberDirection enum
+
+符号向导的引脚编号方向
+
+## Signature
+
+```typescript
+enum ELIB_SymbolWizardPinNumberDirection
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+COUNTER\_CLOCKWISE
+
+</td><td>
+
+`'counterClockwise'`
+
+</td><td>
+
+逆时针环绕编号：左列 1..N 顺序，右列接着 N+1..2N 反向给序，编号沿封装外圈转一圈
+
+</td></tr>
+<tr><td>
+
+ROW\_BY\_ROW
+
+</td><td>
+
+`'rowByRow'`
+
+</td><td>
+
+从左到右、从上到下逐行编号：左列奇数 1,3,5…、右列偶数 2,4,6… 交错
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+只对 `DIP` 生效，其它向导类型忽略该参数

@@ -1,1 +1,119 @@
-IyBJRE1UXF9Tb3VyY2VQY2JBZGRPcHRpb25zIGludGVyZmFjZQoK5Yib5bu6IFBDQiDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VQY2JBZGRPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5LiN5oyH5a6aIGBwY2JOYW1lYCDml7bnlLHlhoXpg6jmjInnjrDmnInop4TliJnlkb3lkI0KCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYm9hcmROYW1lP10oLi9JRE1UX1NvdXJjZVBjYkFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQQ0Ig5omA5bGe5p2/5a2Q5ZCN56ew77yM55yB55Wl5YiZ5Li65ri456a7IFBDQgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BjYk5hbWU/XSguL0lETVRfU291cmNlUGNiQWRkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBDQiDlkI3np7DvvIznnIHnlaXliJnnlLHlhoXpg6jmjInnjrDmnInop4TliJnlkb3lkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0SWRdKC4vSURNVF9Tb3VyY2VQY2JBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib2FyZG5hbWUKCiMgSURNVFxfU291cmNlUGNiQWRkT3B0aW9ucy5ib2FyZE5hbWUgcHJvcGVydHkKClBDQiDmiYDlsZ7mnb/lrZDlkI3np7DvvIznnIHnlaXliJnkuLrmuLjnprsgUENCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9hcmROYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwY2JuYW1lCgojIElETVRcX1NvdXJjZVBjYkFkZE9wdGlvbnMucGNiTmFtZSBwcm9wZXJ0eQoKUENCIOWQjeensO+8jOecgeeVpeWImeeUseWGhemDqOaMieeOsOacieinhOWImeWRveWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYk5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VQY2JBZGRPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourcePcbAddOptions interface
+
+创建 PCB 选项
+
+## Signature
+
+```typescript
+interface IDMT_SourcePcbAddOptions
+```
+
+## Remarks
+
+不指定 `pcbName` 时由内部按现有规则命名
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName?](./IDMT_SourcePcbAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ PCB 所属板子名称，省略则为游离 PCB
+
+</td></tr>
+<tr><td>
+
+[pcbName?](./IDMT_SourcePcbAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ PCB 名称，省略则由内部按现有规则命名
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourcePcbAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourcePcbAddOptions.boardName property
+
+PCB 所属板子名称，省略则为游离 PCB
+
+## Signature
+
+```typescript
+boardName?: string;
+```
+
+### pcbname
+
+# IDMT\_SourcePcbAddOptions.pcbName property
+
+PCB 名称，省略则由内部按现有规则命名
+
+## Signature
+
+```typescript
+pcbName?: string;
+```
+
+### projectid
+
+# IDMT\_SourcePcbAddOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

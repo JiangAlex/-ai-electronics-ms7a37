@@ -1,1 +1,52 @@
-IyBFUE5MXF9NYXRlcmlhbCBlbnVtCgrpnaLmnb/mnZDotKgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfTWF0ZXJpYWwKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFDUllMSUMKCjwvdGQ+PHRkPgoKYCdhY3J5bGljJ2AKCjwvdGQ+PHRkPgoK5Lqa5YWL5YqbCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpQVkMKCjwvdGQ+PHRkPgoKYCdQVkMnYAoKPC90ZD48dGQ+CgpQVkMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPNL\_Material enum
+
+面板材质
+
+## Signature
+
+```typescript
+enum EPNL_Material
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ACRYLIC
+
+</td><td>
+
+`'acrylic'`
+
+</td><td>
+
+亚克力
+
+</td></tr>
+<tr><td>
+
+PVC
+
+</td><td>
+
+`'PVC'`
+
+</td><td>
+
+PVC
+
+</td></tr>
+</tbody></table>

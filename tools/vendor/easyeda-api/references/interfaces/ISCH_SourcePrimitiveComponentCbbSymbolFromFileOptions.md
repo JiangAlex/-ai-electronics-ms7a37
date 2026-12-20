@@ -1,1 +1,89 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xGcm9tRmlsZU9wdGlvbnMgaW50ZXJmYWNlCgrku47lpI3nlKjmqKHlnZfmlofku7bmlL7nva7mqKHlnZfnrKblj7fnmoTpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xGcm9tRmlsZU9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkZyb21GaWxlT3B0aW9ucwpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJGcm9tRmlsZU9wdGlvbnMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW21pcnJvcj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xGcm9tRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZWc5YOP77yM57y655yB5Li6IGBmYWxzZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xGcm9tRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDml4vovazop5LluqbvvIjluqbvvIzpgIbml7bpkojkuLrmraPvvInvvIznvLrnnIHkuLogYDBgCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1pcnJvcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJTeW1ib2xGcm9tRmlsZU9wdGlvbnMubWlycm9yIHByb3BlcnR5CgrmmK/lkKbplZzlg4/vvIznvLrnnIHkuLogYGZhbHNlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvcj86IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYlN5bWJvbEZyb21GaWxlT3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yI5bqm77yM6YCG5pe26ZKI5Li65q2j77yJ77yM57y655yB5Li6IGAwYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAK
+# ISCH\_SourcePrimitiveComponentCbbSymbolFromFileOptions interface
+
+从复用模块文件放置模块符号的选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentCbbSymbolFromFileOptions extends ISCH_SourcePrimitiveComponentCbbFromFileOptions
+```
+**Extends:** [ISCH\_SourcePrimitiveComponentCbbFromFileOptions](./ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[mirror?](./ISCH_SourcePrimitiveComponentCbbSymbolFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像，缺省为 `false`
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveComponentCbbSymbolFromFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（度，逆时针为正），缺省为 `0`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### mirror
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolFromFileOptions.mirror property
+
+是否镜像，缺省为 `false`
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentCbbSymbolFromFileOptions.rotation property
+
+旋转角度（度，逆时针为正），缺省为 `0`
+
+## Signature
+
+```typescript
+rotation?: number;
+```

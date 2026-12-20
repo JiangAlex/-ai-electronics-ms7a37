@@ -1,1 +1,16 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0CmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKdXJsID0gKCJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZ29vZ2xlLWdlbWluaS9kZW1vbGFiL21haW4vIgogICAgICAgKyAic2tpbGxzL2dlbWluaS1mcm9udGVuZC1kZXNpZ24vU0tJTEwubWQiKQpvdXQgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvc2hhcmVkL21ldGFkYXRhL3dvcmsvZ2VtaW5pX2Zyb250ZW5kX2Rlc2lnbl9TS0lMTC5tZCIpCm91dC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQp0cnk6CiAgICBkYXRhID0gdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9MzApLnJlYWQoKS5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKQogICAgb3V0LndyaXRlX3RleHQoZGF0YSwgZW5jb2Rpbmc9InV0Zi04IikKICAgIHByaW50KGYiT0sge2xlbihkYXRhKX0gYnl0ZXMgLT4ge291dH0iKQogICAgcHJpbnQoIi0tLS0gZmlyc3QgMTIwIGxpbmVzIC0tLS0iKQogICAgZm9yIGksIGxuIGluIGVudW1lcmF0ZShkYXRhLnNwbGl0bGluZXMoKVs6MTIwXSwgMSk6CiAgICAgICAgcHJpbnQoZiJ7aTo0fXwge2xufSIpCmV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgIHByaW50KCJFUlIiLCBlKQo=
+import urllib.request
+from pathlib import Path
+
+url = ("https://raw.githubusercontent.com/google-gemini/demolab/main/"
+       + "skills/gemini-frontend-design/SKILL.md")
+out = Path("/home/alex_chiang/ai-electronics-ms7a37/shared/metadata/work/gemini_frontend_design_SKILL.md")
+out.parent.mkdir(parents=True, exist_ok=True)
+try:
+    data = urllib.request.urlopen(url, timeout=30).read().decode("utf-8", "replace")
+    out.write_text(data, encoding="utf-8")
+    print(f"OK {len(data)} bytes -> {out}")
+    print("---- first 120 lines ----")
+    for i, ln in enumerate(data.splitlines()[:120], 1):
+        print(f"{i:4}| {ln}")
+except Exception as e:
+    print("ERR", e)

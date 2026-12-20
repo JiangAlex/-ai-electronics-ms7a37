@@ -1,1 +1,150 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleCBpbnRlcmZhY2UKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCkV4dGVybmFsIGxpYnJhcnkgY2xhc3NpZmljYXRpb24gaW5kZXgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleApgYGAKCiMjIFJlbWFya3MKClN1cHBvcnRzIGV4dGVybmFsIGxpYnJhcmllcyB1c2luZyBhIG5hbWUgb3IgVVVJRCBhcyB0aGUgdW5pcXVlIElEIGluZGV4IG9mIHRoZSBjbGFzc2lmaWNhdGlvbgoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lP10oLi9JTElCX0V4dGVuZExpYnJhcnlDbGFzc2lmaWNhdGlvbkluZGV4Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUHJpbWFyeSBjbGFzc2lmaWNhdGlvbiBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZD9dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFByaW1hcnkgY2xhc3NpZmljYXRpb24gVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZT9dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25VdWlkP10oLi9JTElCX0V4dGVuZExpYnJhcnlDbGFzc2lmaWNhdGlvbkluZGV4Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU2Vjb25kYXJ5IGNsYXNzaWZpY2F0aW9uIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWFyeWNsYXNzaWZpY2F0aW9ubmFtZQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleC5wcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lIHByb3BlcnR5CgpQcmltYXJ5IGNsYXNzaWZpY2F0aW9uIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltYXJ5Q2xhc3NpZmljYXRpb25OYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwcmltYXJ5Y2xhc3NpZmljYXRpb251dWlkCgojIElMSUJcX0V4dGVuZExpYnJhcnlDbGFzc2lmaWNhdGlvbkluZGV4LnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQgcHJvcGVydHkKClByaW1hcnkgY2xhc3NpZmljYXRpb24gVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWQ/OiBzdHJpbmc7CmBgYAoKIyMjIHNlY29uZGFyeWNsYXNzaWZpY2F0aW9ubmFtZQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleC5zZWNvbmRhcnlDbGFzc2lmaWNhdGlvbk5hbWUgcHJvcGVydHkKClNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25OYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBzZWNvbmRhcnljbGFzc2lmaWNhdGlvbnV1aWQKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeUNsYXNzaWZpY2F0aW9uSW5kZXguc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25VdWlkIHByb3BlcnR5CgpTZWNvbmRhcnkgY2xhc3NpZmljYXRpb24gVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNlY29uZGFyeUNsYXNzaWZpY2F0aW9uVXVpZD86IHN0cmluZzsKYGBgCg==
+# ILIB\_ExtendLibraryClassificationIndex interface
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+External library classification index
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibraryClassificationIndex
+```
+
+## Remarks
+
+Supports external libraries using a name or UUID as the unique ID index of the classification
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primaryClassificationName?](./ILIB_ExtendLibraryClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary classification name
+
+</td></tr>
+<tr><td>
+
+[primaryClassificationUuid?](./ILIB_ExtendLibraryClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary classification UUID
+
+</td></tr>
+<tr><td>
+
+[secondaryClassificationName?](./ILIB_ExtendLibraryClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Secondary classification name
+
+</td></tr>
+<tr><td>
+
+[secondaryClassificationUuid?](./ILIB_ExtendLibraryClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Secondary classification UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primaryclassificationname
+
+# ILIB\_ExtendLibraryClassificationIndex.primaryClassificationName property
+
+Primary classification name
+
+## Signature
+
+```typescript
+primaryClassificationName?: string;
+```
+
+### primaryclassificationuuid
+
+# ILIB\_ExtendLibraryClassificationIndex.primaryClassificationUuid property
+
+Primary classification UUID
+
+## Signature
+
+```typescript
+primaryClassificationUuid?: string;
+```
+
+### secondaryclassificationname
+
+# ILIB\_ExtendLibraryClassificationIndex.secondaryClassificationName property
+
+Secondary classification name
+
+## Signature
+
+```typescript
+secondaryClassificationName?: string;
+```
+
+### secondaryclassificationuuid
+
+# ILIB\_ExtendLibraryClassificationIndex.secondaryClassificationUuid property
+
+Secondary classification UUID
+
+## Signature
+
+```typescript
+secondaryClassificationUuid?: string;
+```

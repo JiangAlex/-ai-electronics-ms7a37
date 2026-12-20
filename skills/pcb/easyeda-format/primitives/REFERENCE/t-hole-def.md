@@ -1,1 +1,45 @@
-IyBUSG9sZURlZgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWtlOWumuS5ie+8jG51bGwg6KGo56S65peg5a2UCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/lm77lhYPjgIHkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKiDigJTigJQg5a6D5piv54SK55uY77yIW1RQY2JQYWRdKC4uL1BDQi9wYWQubWQp77yJYGhvbGVgIOWtl+auteeahOe7k+aehO+8jArnm5jkuIrlubbkuI3lrZjlnKjjgIzkuIDmnaHni6znq4vnmoTlrZTorrDlvZXjgI3vvIzor7vliLAgYGhvbGVgIOaXtuaMieS4i+mdoueahOe7k+aehOino+mHiuWNs+WPr+OAggoK4pqg77iPIOeEiuebmOS4iueahOWtlCoq6YCa5bi45Y+q5Ye6546w5Zyo5aSa5bGC54SK55uYKirvvIhgbGF5ZXJJZGAg5Li6IDEy77yJ77ya5YaZ55uY5L6n5Y+q5Zyo5aSa5bGC54SK55uY5LiK6L6T5Ye6CmBob2xlYO+8jOivu+ebmOS+p+S4jeiuvuivpemXqOanm++8iOWOhuWPsuaVsOaNrumHjOmdnuWkmuWxgueEiuebmOS5n+WPr+iDveW4puWtlO+8ieOAggrmmK/lkKbkuLoqKumHkeWxnuWMluWtlCoq55yL5omA5bGe54SK55uY55qEIGBwbGF0ZWRgIOWtl+aute+8m+acrOexu+Wei+WPquaPj+i/sOWtlOeahOW9oueKtuS4juWwuuWvuOOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGhvbGVUeXBlIHwgW0VUSG9sZVR5cGVdKC4vZXQtaG9sZS10eXBlLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpST1VORO+8iOWchuW9ouWtlO+8ieOAgVJFQ1TvvIjmlrnlrZTvvInjgIFTTE9U77yI5oyW5qe977yJ44CBUk9VTkRfUkVDVO+8iOWchuinkuefqeW9ou+8iSB8Cnwgd2lkdGggfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDlrr3vvJoqKuWNleS9jSBtaWwqKu+8jOe8lueggeS4uiBgcGFkLmhvbGVMZW5ndGggw5cgMTBg44CCIOKaoO+4jyAqKuS4jeimgeaKiuWug+S4jiBgaGVpZ2h0YCDlvZPmiJDlkIzkuIDkuKrnn6nlvaLnmoTlrr3pq5gqKu+8jOS4pOiAheS4jeaYr+WQjOS4gOe7tOW6pu+8miAtIGBTTE9UYO+8iOaMluanve+8ie+8muacrOWtl+auteaYryoq5qe96ZW/KirvvIxgaGVpZ2h0YCDmmK/lrZTlvoTvvIjmp73plb8g4omlIOWtlOW+hO+8ie+8myAtIGBST1VORGDvvIjlnIblrZTvvInvvJoqKuacrOWtl+auteS4jiBgaGVpZ2h0YCDnm7jnrYnjgIHpg73mmK/lrZTnm7TlvoQqKuKAlOKAlOWchuWtlOeahCBgaG9sZUxlbmd0aGAg5Lit6YCU5Lya6KKr5by65Yi25oiQ55u05b6E77yIYGhvbGVTaGFwZSA9PSBDSVJDTEVgIOaXtiBgaG9sZUxlbmd0aCA9IGRpYW1ldGVyYO+8ie+8jOecn+WunuaVsOaNrumHjCDlnIblrZTlj6rmnIkgYDMzLjQ2NDYvMzMuNDY0NmAg6L+Z56eN44CM5a696auY55u4562J44CN5LiOIGAwLzBgIOS4pOenjeW9ouaAge+8jCoq5LiN5a2Y5ZyoKiog44CM5a69IDAg6ICM6auY5Li65a2U5b6E44CN55qE57uE5ZCI77ybIC0gKipgd2lkdGhgIOS4jiBgaGVpZ2h0YCDlkIzkuLogMCoqIOihqOekuuivpeeEiuebmOayoeacieWtlOOAgiB8CnwgaGVpZ2h0IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg6auY77yaKirljZXkvY0gbWlsKirvvIznvJbnoIHkuLogYHBhZC5ob2xlUmFkaXVzIMOXIDIwYO+8iOWNs+WNiuW+hCDDlzIgw5cxMO+8ie+8jOS5n+WwseaYryoq5a2U55u05b6EKiogfAp8IGNvcm5lclJhZGl1cyB8IGBudW1iZXJgIHwgIHwgLSB8IOWchuinkuefqeW9ou+8iGBST1VORF9SRUNUYO+8iS0g5ZyG6KeS77yMKirljZXkvY0gbWlsKirvvIjnvJbnoIHkuLogYGhvbGVDb3JuZXJSYWRpdXMgw5cgMTBg77yJIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LWhvbGUtZGVmLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgaG9sZVR5cGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgd2lkdGhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgaGVpZ2h0YDog5b+F6ZyA5a2X5q61IHwKfCBlbnVtIHwgRVJST1IgfCBgaG9sZVR5cGVgOiDlhYHorrjlgLw6IFJPVU5ELCBSRUNULCBTTE9ULCBST1VORF9SRUNUIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LWhvbGUtZGVmLm1kKQoK
+# THoleDef
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+孔定义，null 表示无孔
+
+⚠️ **本类型不是图元、不占任何一行数据** —— 它是焊盘（[TPcbPad](../PCB/pad.md)）`hole` 字段的结构，
+盘上并不存在「一条独立的孔记录」，读到 `hole` 时按下面的结构解释即可。
+
+⚠️ 焊盘上的孔**通常只出现在多层焊盘**（`layerId` 为 12）：写盘侧只在多层焊盘上输出
+`hole`，读盘侧不设该门槛（历史数据里非多层焊盘也可能带孔）。
+是否为**金属化孔**看所属焊盘的 `plated` 字段；本类型只描述孔的形状与尺寸。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| holeType | [ETHoleType](./et-hole-type.md) | ✓ | - | 取值范围：ROUND（圆形孔）、RECT（方孔）、SLOT（挖槽）、ROUND_RECT（圆角矩形） |
+| width | `number` | ✓ | - | 宽：**单位 mil**，编码为 `pad.holeLength × 10`。 ⚠️ **不要把它与 `height` 当成同一个矩形的宽高**，两者不是同一维度： - `SLOT`（挖槽）：本字段是**槽长**，`height` 是孔径（槽长 ≥ 孔径）； - `ROUND`（圆孔）：**本字段与 `height` 相等、都是孔直径**——圆孔的 `holeLength` 中途会被强制成直径（`holeShape == CIRCLE` 时 `holeLength = diameter`），真实数据里 圆孔只有 `33.4646/33.4646` 这种「宽高相等」与 `0/0` 两种形态，**不存在** 「宽 0 而高为孔径」的组合； - **`width` 与 `height` 同为 0** 表示该焊盘没有孔。 |
+| height | `number` | ✓ | - | 高：**单位 mil**，编码为 `pad.holeRadius × 20`（即半径 ×2 ×10），也就是**孔直径** |
+| cornerRadius | `number` |  | - | 圆角矩形（`ROUND_RECT`）- 圆角，**单位 mil**（编码为 `holeCornerRadius × 10`） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-hole-def.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `holeType`: 必需字段 |
+| required | ERROR | `width`: 必需字段 |
+| required | ERROR | `height`: 必需字段 |
+| enum | ERROR | `holeType`: 允许值: ROUND, RECT, SLOT, ROUND_RECT |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-hole-def.md)
+

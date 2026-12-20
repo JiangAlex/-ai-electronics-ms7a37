@@ -1,1 +1,15 @@
-IyBUTVNjaENvbXBvbmVudCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQ09NUE9ORU5UIiwidGlja2V0Ijo1MSwiaWQiOiI1NDhjYzdlNGVmY2M4MzVjIn18fHsicGFydElkIjoicGlkOGEwZTc3YmFjYjIxNGUiLCJ4IjoyOTUsInkiOi00OTUsInJvdGF0aW9uIjowLCJpc01pcnJvciI6ZmFsc2UsImF0dHJzIjp7fSwiekluZGV4Ijo1MywiZ3JvdXBJZCI6IiIsImxvY2tlZCI6ZmFsc2V9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0lNVUxBVElPTiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TSU1VTEFUSU9OLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0lNVUxBVElPTi9jb21wb25lbnQubWQpCgo=
+# TMSchComponent 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"COMPONENT","ticket":51,"id":"548cc7e4efcc835c"}||{"partId":"pid8a0e77bacb214e","x":295,"y":-495,"rotation":0,"isMirror":false,"attrs":{},"zIndex":53,"groupId":"","locked":false}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/component.md)
+

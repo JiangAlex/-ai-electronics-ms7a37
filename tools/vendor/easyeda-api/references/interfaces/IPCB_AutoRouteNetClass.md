@@ -1,1 +1,339 @@
-IyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcyBpbnRlcmZhY2UKCuaegemAn+W8leaTjuWNleerr+e9kee7nOexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX0F1dG9Sb3V0ZU5ldENsYXNzCmBgYAoKIyMgUmVtYXJrcwoK5ZCM5LyY5YWI57qn5oyJ5pWw57uE6aG65bqP6aaW5Yy56YWN77yM5ZG95Lit5Y2z5YGc77yM5LiN5Y+g5YqgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RlY291cGxlP10oLi9JUENCX0F1dG9Sb3V0ZU5ldENsYXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4gXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Y+C5LiO5Y676ICm57uR5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJDb3N0P10oLi9JUENCX0F1dG9Sb3V0ZU5ldENsYXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIG51bWJlciZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaMieWxgui/veWKoOeahOmVv+W6puS7o+S7t++8jOW9ouWmgiBgeyAiMiI6IDEuMiB9YAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVycz9dKC4vSVBDQl9BdXRvUm91dGVOZXRDbGFzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtudW1iZXImZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhYHorrjlj4LkuI7luIPnur/nmoTlsYIgSUQg5pWw57uECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSVBDQl9BdXRvUm91dGVOZXRDbGFzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOexu+WQjeagh+etvgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25lY2s/XSguL0lQQ0JfQXV0b1JvdXRlTmV0Q2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnu4bpl7Tot53poojnvKnnur/lrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZWNrQ29zdD9dKC4vSVBDQl9BdXRvUm91dGVOZXRDbGFzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmZjeWuveaho+eahOmVv+W6puS7o+S7twoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldHM/XSguL0lQQ0JfQXV0b1JvdXRlTmV0Q2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g572R57uc5ZCN5qih5byP5pWw57uE77yI5pSv5oyBIGAqYCAvIGA/YCBnbG9iIOS4jiBgL3JlZ2V4L2ZsYWdzYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpb3JpdHk/XSguL0lQQ0JfQXV0b1JvdXRlTmV0Q2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlkIzpmLbmrrXkvJjlhYjnuqfvvIzotorlpKfotorlhYjluIPnur8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2aWFDb3N0P10oLi9JUENCX0F1dG9Sb3V0ZU5ldENsYXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5o2i5bGC5Luj5Lu3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGg/XSguL0lQQ0JfQXV0b1JvdXRlTmV0Q2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnJ/mnJvnur/lrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aHM/XSguL0lQQ0JfQXV0b1JvdXRlTmV0Q2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7bnVtYmVyJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a695bqm5qGj5pWw57uE77yM5YaF6YOo6ZmN5bqP77yM5LyY5YWI5LqOIGB3aWR0aGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGVjb3VwbGUKCiMgSVBDQlxfQXV0b1JvdXRlTmV0Q2xhc3MuZGVjb3VwbGUgcHJvcGVydHkKCuaYr+WQpuWPguS4juWOu+iApue7keWumgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlY291cGxlPzogYm9vbGVhbiB8IG51bGw7CmBgYAoKIyMjIGxheWVyY29zdAoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy5sYXllckNvc3QgcHJvcGVydHkKCuaMieWxgui/veWKoOeahOmVv+W6puS7o+S7t++8jOW9ouWmgiBgeyAiMiI6IDEuMiB9YAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyQ29zdD86IFJlY29yZDxzdHJpbmcsIG51bWJlcj47CmBgYAoKIyMjIGxheWVycwoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy5sYXllcnMgcHJvcGVydHkKCuWFgeiuuOWPguS4juW4g+e6v+eahOWxgiBJRCDmlbDnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcnM/OiBBcnJheTxudW1iZXI+OwpgYGAKCiMjIFJlbWFya3MKCuWPquaOpeWPl+aVsOWtl+aVsOe7hO+8m+S8oOWvueixoe+8iOWmgiBgeyAnMSc6IHRydWUgfWA8IS0tIC0tPu+8ieS8muiuqeW4g+e6v+WcqOWQr+WKqOmYtuauteebtOaOpeaKm+mUme+8jOS4jeS8mumdmem7mOW/veeVpQoKIyMjIG5hbWUKCiMgSVBDQlxfQXV0b1JvdXRlTmV0Q2xhc3MubmFtZSBwcm9wZXJ0eQoK57G75ZCN5qCH562+CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgbmVjawoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy5uZWNrIHByb3BlcnR5Cgrnu4bpl7Tot53poojnvKnnur/lrr0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZWNrPzogbnVtYmVyOwpgYGAKCiMjIyBuZWNrY29zdAoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy5uZWNrQ29zdCBwcm9wZXJ0eQoK6ZmN5a695qGj55qE6ZW/5bqm5Luj5Lu3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmVja0Nvc3Q/OiBudW1iZXI7CmBgYAoKIyMjIG5ldHMKCiMgSVBDQlxfQXV0b1JvdXRlTmV0Q2xhc3MubmV0cyBwcm9wZXJ0eQoK572R57uc5ZCN5qih5byP5pWw57uE77yI5pSv5oyBIGAqYCAvIGA/YCBnbG9iIOS4jiBgL3JlZ2V4L2ZsYWdzYDwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0cz86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIHByaW9yaXR5CgojIElQQ0JcX0F1dG9Sb3V0ZU5ldENsYXNzLnByaW9yaXR5IHByb3BlcnR5CgrlkIzpmLbmrrXkvJjlhYjnuqfvvIzotorlpKfotorlhYjluIPnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmlvcml0eT86IG51bWJlcjsKYGBgCgojIyMgdmlhY29zdAoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy52aWFDb3N0IHByb3BlcnR5CgrmjaLlsYLku6Pku7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2aWFDb3N0PzogbnVtYmVyOwpgYGAKCiMjIyB3aWR0aAoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy53aWR0aCBwcm9wZXJ0eQoK5pyf5pyb57q/5a69CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRocwoKIyBJUENCXF9BdXRvUm91dGVOZXRDbGFzcy53aWR0aHMgcHJvcGVydHkKCuWuveW6puaho+aVsOe7hO+8jOWGhemDqOmZjeW6j++8jOS8mOWFiOS6jiBgd2lkdGhgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGhzPzogQXJyYXk8bnVtYmVyPjsKYGBgCg==
+# IPCB\_AutoRouteNetClass interface
+
+极速引擎单端网络类
+
+## Signature
+
+```typescript
+interface IPCB_AutoRouteNetClass
+```
+
+## Remarks
+
+同优先级按数组顺序首匹配，命中即停，不叠加
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[decouple?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+boolean \| null
+
+</td><td>
+
+_(Optional)_ 是否参与去耦绑定
+
+</td></tr>
+<tr><td>
+
+[layerCost?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, number&gt;
+
+</td><td>
+
+_(Optional)_ 按层追加的长度代价，形如 `{ "2": 1.2 }`
+
+</td></tr>
+<tr><td>
+
+[layers?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 允许参与布线的层 ID 数组
+
+</td></tr>
+<tr><td>
+
+[name?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类名标签
+
+</td></tr>
+<tr><td>
+
+[neck?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 细间距颈缩线宽
+
+</td></tr>
+<tr><td>
+
+[neckCost?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 降宽档的长度代价
+
+</td></tr>
+<tr><td>
+
+[nets?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 网络名模式数组（支持 `*` / `?` glob 与 `/regex/flags`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[priority?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 同阶段优先级，越大越先布线
+
+</td></tr>
+<tr><td>
+
+[viaCost?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 换层代价
+
+</td></tr>
+<tr><td>
+
+[width?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 期望线宽
+
+</td></tr>
+<tr><td>
+
+[widths?](./IPCB_AutoRouteNetClass.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 宽度档数组，内部降序，优先于 `width`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### decouple
+
+# IPCB\_AutoRouteNetClass.decouple property
+
+是否参与去耦绑定
+
+## Signature
+
+```typescript
+decouple?: boolean | null;
+```
+
+### layercost
+
+# IPCB\_AutoRouteNetClass.layerCost property
+
+按层追加的长度代价，形如 `{ "2": 1.2 }`
+
+## Signature
+
+```typescript
+layerCost?: Record<string, number>;
+```
+
+### layers
+
+# IPCB\_AutoRouteNetClass.layers property
+
+允许参与布线的层 ID 数组
+
+## Signature
+
+```typescript
+layers?: Array<number>;
+```
+
+## Remarks
+
+只接受数字数组；传对象（如 `{ '1': true }`<!-- -->）会让布线在启动阶段直接抛错，不会静默忽略
+
+### name
+
+# IPCB\_AutoRouteNetClass.name property
+
+类名标签
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### neck
+
+# IPCB\_AutoRouteNetClass.neck property
+
+细间距颈缩线宽
+
+## Signature
+
+```typescript
+neck?: number;
+```
+
+### neckcost
+
+# IPCB\_AutoRouteNetClass.neckCost property
+
+降宽档的长度代价
+
+## Signature
+
+```typescript
+neckCost?: number;
+```
+
+### nets
+
+# IPCB\_AutoRouteNetClass.nets property
+
+网络名模式数组（支持 `*` / `?` glob 与 `/regex/flags`<!-- -->）
+
+## Signature
+
+```typescript
+nets?: Array<string>;
+```
+
+### priority
+
+# IPCB\_AutoRouteNetClass.priority property
+
+同阶段优先级，越大越先布线
+
+## Signature
+
+```typescript
+priority?: number;
+```
+
+### viacost
+
+# IPCB\_AutoRouteNetClass.viaCost property
+
+换层代价
+
+## Signature
+
+```typescript
+viaCost?: number;
+```
+
+### width
+
+# IPCB\_AutoRouteNetClass.width property
+
+期望线宽
+
+## Signature
+
+```typescript
+width?: number;
+```
+
+### widths
+
+# IPCB\_AutoRouteNetClass.widths property
+
+宽度档数组，内部降序，优先于 `width`
+
+## Signature
+
+```typescript
+widths?: Array<number>;
+```

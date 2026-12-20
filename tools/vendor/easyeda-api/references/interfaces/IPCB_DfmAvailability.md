@@ -1,1 +1,115 @@
-IyBJUENCXF9EZm1BdmFpbGFiaWxpdHkgaW50ZXJmYWNlCgpERk0g5Y+v55So5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfRGZtQXZhaWxhYmlsaXR5CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthdmFpbGFibGVdKC4vSVBDQl9EZm1BdmFpbGFiaWxpdHkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrlvZPliY3njq/looPmmK/lkKblj6/miafooYwgREZNIOajgOafpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2J1aWxkVHlwZV0oLi9JUENCX0RmbUF2YWlsYWJpbGl0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoncHJpdmF0ZScgXHwgJ29ubGluZScgXHwgJ29mZmxpbmUnIFx8ICd1bmtub3duJwoKPC90ZD48dGQ+CgrlvZPliY3mnoTlu7rnsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWFzb24/XSguL0lQQ0JfRGZtQXZhaWxhYmlsaXR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5LiN5Y+v55So5Y6f5ZugCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGF2YWlsYWJsZQoKIyBJUENCXF9EZm1BdmFpbGFiaWxpdHkuYXZhaWxhYmxlIHByb3BlcnR5CgrlvZPliY3njq/looPmmK/lkKblj6/miafooYwgREZNIOajgOafpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmF2YWlsYWJsZTogYm9vbGVhbjsKYGBgCgojIyMgYnVpbGR0eXBlCgojIElQQ0JcX0RmbUF2YWlsYWJpbGl0eS5idWlsZFR5cGUgcHJvcGVydHkKCuW9k+WJjeaehOW7uuexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJ1aWxkVHlwZTogJ3ByaXZhdGUnIHwgJ29ubGluZScgfCAnb2ZmbGluZScgfCAndW5rbm93bic7CmBgYAoKIyMjIHJlYXNvbgoKIyBJUENCXF9EZm1BdmFpbGFiaWxpdHkucmVhc29uIHByb3BlcnR5CgrkuI3lj6/nlKjljp/lm6AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFzb24/OiBzdHJpbmc7CmBgYAo=
+# IPCB\_DfmAvailability interface
+
+DFM 可用性
+
+## Signature
+
+```typescript
+interface IPCB_DfmAvailability
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[available](./IPCB_DfmAvailability.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+当前环境是否可执行 DFM 检查
+
+</td></tr>
+<tr><td>
+
+[buildType](./IPCB_DfmAvailability.md)
+
+</td><td>
+
+</td><td>
+
+'private' \| 'online' \| 'offline' \| 'unknown'
+
+</td><td>
+
+当前构建类型
+
+</td></tr>
+<tr><td>
+
+[reason?](./IPCB_DfmAvailability.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 不可用原因
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### available
+
+# IPCB\_DfmAvailability.available property
+
+当前环境是否可执行 DFM 检查
+
+## Signature
+
+```typescript
+available: boolean;
+```
+
+### buildtype
+
+# IPCB\_DfmAvailability.buildType property
+
+当前构建类型
+
+## Signature
+
+```typescript
+buildType: 'private' | 'online' | 'offline' | 'unknown';
+```
+
+### reason
+
+# IPCB\_DfmAvailability.reason property
+
+不可用原因
+
+## Signature
+
+```typescript
+reason?: string;
+```

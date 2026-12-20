@@ -1,1 +1,60 @@
-IyBUUGNiQ3JlYXNlCgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK5L6n6Z2i5Z+65YeG57q/77yI5oqY55eV77yJCgozRCDlpJblo7Pln5/ph4znmoTkuIDmnaEqKuS+p+mdouWfuuWHhue6vyoq77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6IkNSRUFTRSJg77yJ77ya5aSW5aOzKirkvqfpnaIqKuS4iueahOS4gOadoQrnur/vvIznlKjmnaXnu5nkvqfpnaLnmoTmjJbmp70gLyDlrp7kvZPlrprkvY0g4oCU4oCUIOS+p+mdoueahCBbVFBjYlNoZWxsRW50aXR5XSguL3NoZWxsX2VudGl0eS5tZCkg5Lya6YCa6L+HIGByZWZzYCDlvJXnlKjlroPvvIwK5byV55So5a6D55qE6YKj57G75Yy65Z+f5Y2z44CMKirkvqfpnaLmjJbmp70qKuOAjeOAggoK6LW354K55LiO57uI54K577yIYHN0YXJ0WGAgLyBgc3RhcnRZYCAvIGBlbmRYYCAvIGBlbmRZYO+8iee7meWHuui/meadoee6v++8jGBhbmdsZWAg5piv5oqY5Y+g6KeS5bqm44CCCgrimqDvuI8gYGFuZ2xlYCDlhpnnm5jnq68qKuaBkuWGmeS4gOS4quWbuuWumuW4uOmHjyoq77yM55uY5LiK55qE5YC8KirkuI3pmo/nlKjmiLfmk43kvZzlj5jljJYqKu+8mwror7vnm5jku43mjInjgIzluqYg4oaSIOW8p+W6puOAjeaNoueul+OAggoKaWQg55Sx57yW6L6R5Zmo55Sf5oiQ77yI6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItu+8ie+8jOW9ouaAgeingSBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCnjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBwYXJ0aXRpb25JZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSBcfCBudWxsIHwgIHwgLSB8IOaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkgfAp8IGdyb3VwSWQgfCBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCkgfCDinJMgfCAtIHwg5YiG57uE57yW5Y+377ya55u45ZCM5YC855qE5Zu+5YWD5bGe5LqO5ZCM5LiA57uE77ybKirmnKrliIbnu4Tml7bnmoTlj5blgLzop4HkuIsqKuOAgiDimqDvuI8gKirmnKrliIbnu4TlhpnnmoTmmK/mlbDlrZcgYDBgKirvvIjkuI3mmK/lrZfnrKbkuLIgYCIwImDvvInigJTigJTnnJ/lrp7mlbDmja7ph4wgYCJncm91cElkIjowYCDlh7rnjrAgNSDljYPkvZnmrKHvvIzogIwgYCJncm91cElkIjoiMCJgICoq5LiA5qyh6YO95rKh5pyJKirvvJtGT09UUFJJTlQg5paH5qGj5LiL6K+l5a2X5q61KirmgZLkuLogMCoq44CCIOaIkOe7hOaXtuaJjeaYr+Wtl+espuS4su+8iOe7hOWQiCBpZO+8ie+8m+acquWIhue7hOeahOWIpOWumuaYr+OAjGBncm91cElkYCDkuLrnqbrmiJYgRk9PVFBSSU5UIOaWh+aho+OAje+8jOatpOaXtuWGmSoq5pWw5a2XIDAqKuOAgiDimqDvuI8g5LiK5pa555qE57G75Z6LIGBzdHJpbmdgIOavlOWunumZheW9ouaAgeeqhO+8iOijheS4jeS4i+aVsOWtlyAw77yJ4oCU4oCUKirmlL7lrr3nsbvlnovkvJrms6Llj4ogcHJvLSog5LuT55qEIOa2iOi0ueaWue+8jOmcgOi3qOS7k+WNj+iwg+WQjuWGjeaUuSoq77yM5pWF5q2k5aSE5pqC5Lul6K+05piO5Li65YeG44CC5pys5paH5Lu25ZCEIGBAZXhhbXBsZWAg6YeM55qEIGAiZ3JvdXBJZCI6IjAiYCDkuZ/mmK/lkIzkuIDpl67popjvvIzlkIznkIbmjInigJzor7TmmI7kuLrlh4bigJ3lpITnkIbjgIIgfAp8IGxheWVySWQgfCBudW1iZXIgXHwgW0VMYXllckNvZGVdKC4uL1JFRkVSRU5DRS9lLWxheWVyLWNvZGUubWQpIHwg4pyTIHwgLSB8IOWxgue8luWPt+OAgiAqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkqKiDigJTigJQg6YKj5piv5bGC57yW5Y+355qE5p6a5Li+77yIYDFgID0g6aG25bGC44CBYDQ3YCA9IOWtlOWxgiDigKbvvInvvIwg6YeM6Z2i6YCQ5p2h5YaZ5LqG5q+P5Liq57yW5Y+35a+55bqU55qEKirlsYLnsbvlnovlrZfnrKbkuLLlkI0qKuOAgiDimqDvuI8g57G75Z6L5YaZ5oiQICoqYG51bWJlciBcfCBFTGF5ZXJDb2RlYCoqIOiAjOS4jeaYr+WNleeUqOaemuS4vu+8muWunumZheaVsOaNrumHjOWxguWPt+acrOadpeWwseaYr+aZrumAmuaVsOWtl++8jCDmtojotLnmlrnlpKfph4/mjIkgYG51bWJlcmAg5Lyg5YC877yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p6YKj5Lqb5p6E6YCg54K557yW6K+R5LiN6L+H44CCIHwKfCBsb2NrZWQgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6ZSB5a6a77ya6ZSB5a6a5ZCOKirkuI3og73mi5bmi73jgIHkuI3og73liKDpmaTjgIHkuI3og73nlKjpvKDmoIfplK7nm5josIPmlbTlpKflsI/jgIHkuI3og73osIPmlbTlvaLnirYqKuOAgiDlrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJIOOAjOino+mUgeW5tue7p+e7reOAje+8jOaJgOS7peS4jeaYr+ehrOemgeatouOAgiB8CnwgekluZGV4IHwgYG51bWJlciBcfCBudWxsYCB8IOKckyB8IGRlZmF1bHQ6IC0xIHwg5ZCM5bGC5YaF55qE5Y+g5pS+5qyh5bqP77yI5riy5p+T5o6S5bqP6ZSu77yM5qC85byP6YeM5rKh5pyJ6auY5bqm6K+t5LmJ77yJ44CCICoq5a6D5piv54us56uL5a2X5q6177yM5LiN55SxIGlkIOaOqOWvvCoq77yaMy4wIOmHjOacquiuvue9ruaXtuWGmeebmOS4uiAqKi0xKirvvIjlhoXpg6jlrp7njrDljbMgYF96SW5kZXggXHxcfCAtMWDvvJvnnJ/lrp7mlbDmja4gYCJ6SW5kZXgiOi0xYCDlh7rnjrAgNCDljYPkvZnmrKHvvInjgIIqKuS+i+Wklioq77yaYEFUVFJgIC8gYE1FVEFgIOeahOm7mOiupOS9k+ebtOaOpeWGmSBgbnVsbGDjgIIg44CM55SxIGlkIOWwvumDqOaVsOWtl+aOqOWvvOOAjeaYryAqKjIuMCDnmoTor63kuYkqKu+8iDIuMCDnmoQgYGdldFpJbmRleGAgKyBgaWRSZWdg77yb6YKj5Liq5q2j5YiZ5LmfIOWMuemFjeS4jeS6hiAzLjAg55qE6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItiBpZO+8ieOAgioq5LiN6KaB54Wn5a6D5o6o5a+8IDMuMCDnmoTlgLzjgIIqKiDimqDvuI8gKipWSUEg5piv5Liq54m55L6L77yaMy4wIOWGmeebmOS4jeS8muS6p+WHuuivpemUrioq4oCU4oCU5YaZ55uY56uv55qEIHN3aXRjaCDph4wqKuayoeaciSoqIHpJbmRleCDliIbmlK8g77yI6Jm954S25qe95L2N6KGo6YeM5pyJ6K+l5qe95L2N77yJ77yM5Y+W5YC85Li6IGB1bmRlZmluZWRgIOaXtuS8muiiqyBKU09OIOW6j+WIl+WMluaVtOS4quS4ouW8g+OAgiDkvYYqKuecn+acuuWtmOmHj+mHjOS7jeiDvemBh+WIsCAyLjAg6YGX55WZ55qE5bimIGB6SW5kZXhgIOeahCBWSUEg6KGMKirvvIjmoLfmnKwgMTU0NTUg5p2hIFZJQSDkuK0gMTA0MDQg5p2h6L296I235ZCr6K+l6ZSu77yM5YW25YC85oGw5aW9562J5LqOIGlkIOWwvumDqOeahOaVsOWtl+KAlOKAlOato+aYr+S4iumdouivtOeahOOAjDIuMCDor63kuYnjgI3vvInjgIIgKiror7vnm5jml7bkuI3opoHlgYforr7lroPkuI3lrZjlnKjjgIIqKiB8Cnwgc3RhcnRYIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg6LW35aeLIFjvvIhtaWzvvIkgfAp8IHN0YXJ0WSB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOi1t+WniyBZ77yIbWls77yJIHwKfCBlbmRYIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg57uT5p2fIFjvvIhtaWzvvIkgfAp8IGVuZFkgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnu5PmnZ8gWe+8iG1pbO+8iSB8CnwgYW5nbGUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmipjlj6Dop5LluqbvvIjop5LluqbliLbvvIwqKumAhuaXtumSiOS4uuatoyoq77yJ44CCIOKaoO+4jyAqKuWGmeebmOerr+aBkuWGmeS4gOS4quWbuuWumuW4uOmHjyoq77yM55uY5LiK55qE5YC85LiN6ZqP55So5oi35pON5L2c5Y+Y5YyW77yb6K+755uY5LuN5oyJ44CM5bqmIOKGkiDlvKfluqbjgI3mjaLnrpfjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGNiLWNyZWFzZS5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGdyb3VwSWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbGF5ZXJJZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsb2NrZWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgekluZGV4YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0YXJ0WGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzdGFydFlgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZW5kWGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBlbmRZYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGFuZ2xlYDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL0ZPT1RQUklOVC90LXBjYi1jcmVhc2UubWQpCgo=
+# TPcbCrease
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+侧面基准线（折痕）
+
+3D 外壳域里的一条**侧面基准线**，一行一条（`type:"CREASE"`）：外壳**侧面**上的一条
+线，用来给侧面的挖槽 / 实体定位 —— 侧面的 [TPcbShellEntity](./shell_entity.md) 会通过 `refs` 引用它，
+引用它的那类区域即「**侧面挖槽**」。
+
+起点与终点（`startX` / `startY` / `endX` / `endY`）给出这条线，`angle` 是折叠角度。
+
+⚠️ `angle` 写盘端**恒写一个固定常量**，盘上的值**不随用户操作变化**；
+读盘仍按「度 → 弧度」换算。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：相同值的图元属于同一组；**未分组时的取值见下**。 ⚠️ **未分组写的是数字 `0`**（不是字符串 `"0"`）——真实数据里 `"groupId":0` 出现 5 千余次，而 `"groupId":"0"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。 成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。 ⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的 消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的 `"groupId":"0"` 也是同一问题，同理按“说明为准”处理。 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层编号。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）， 里面逐条写了每个编号对应的**层类型字符串名**。 ⚠️ 类型写成 **`number \| ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字， 消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。 实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选 「解锁并继续」，所以不是硬禁止。 |
+| zIndex | `number \| null` | ✓ | default: -1 | 同层内的叠放次序（渲染排序键，格式里没有高度语义）。 **它是独立字段，不由 id 推导**：3.0 里未设置时写盘为 **-1**（内部实现即 `_zIndex \|\| -1`；真实数据 `"zIndex":-1` 出现 4 千余次）。**例外**：`ATTR` / `META` 的默认体直接写 `null`。 「由 id 尾部数字推导」是 **2.0 的语义**（2.0 的 `getZIndex` + `idReg`；那个正则也 匹配不了 3.0 的随机 16 位十六进制 id）。**不要照它推导 3.0 的值。** ⚠️ **VIA 是个特例：3.0 写盘不会产出该键**——写盘端的 switch 里**没有** zIndex 分支 （虽然槽位表里有该槽位），取值为 `undefined` 时会被 JSON 序列化整个丢弃。 但**真机存量里仍能遇到 2.0 遗留的带 `zIndex` 的 VIA 行**（样本 15455 条 VIA 中 10404 条载荷含该键，其值恰好等于 id 尾部的数字——正是上面说的「2.0 语义」）。 **读盘时不要假设它不存在。** |
+| startX | `number` | ✓ | - | 起始 X（mil） |
+| startY | `number` | ✓ | - | 起始 Y（mil） |
+| endX | `number` | ✓ | - | 结束 X（mil） |
+| endY | `number` | ✓ | - | 结束 Y（mil） |
+| angle | `number` | ✓ | - | 折叠角度（角度制，**逆时针为正**）。 ⚠️ **写盘端恒写一个固定常量**，盘上的值不随用户操作变化；读盘仍按「度 → 弧度」换算。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-crease.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `layerId`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `startX`: 必需字段 |
+| required | ERROR | `startY`: 必需字段 |
+| required | ERROR | `endX`: 必需字段 |
+| required | ERROR | `endY`: 必需字段 |
+| required | ERROR | `angle`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-pcb-crease.md)
+

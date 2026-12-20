@@ -1,1 +1,45 @@
-IyDnoazpq5Tns7vntbHmlrnloYrlnJYgLyDpm7vmupDmqLnvvIjoh6rnoJQgUENCIOeUouWTgeWMlu+8ieKAlCB2MC4xIOiNieeovwoKLSDlsIjmoYjvvJplc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcgotIOWwjeaHiemXnOWNoe+8mkcw77yI5YmN572u77ya55Si5ZOB6ZyA5rGC6IiH6KaP5qC877yJLyDmupblgpkgRzHvvIjlhYPku7bpgbjlnovoiIfpm7vot6/mnrbmp4vvvIkKLSDliY3nva7pl5zljaHni4DmhYvvvJoqKkcwIOWwmuacquaJueWHhioq77yIR0FURVMubWQg5YWo6YOo5b6F5om55YeG77yJ4oaSIOacrOaqlOWDheeCuuiNieeov+iIh+imj+WKg++8jOS4jeW+l+aTmuatpOW7uueri+ato+W8jyBTY2hlbWF0aWMKLSDkvZzogIXvvJplbGVjdHJvbmljcy1hZ2VudOOAgOaXpeacn++8mjIwMjYxMjA3Ci0g5ZSv6K6A5Y+D6ICD5L6G5rqQ77yI6Z+M6auU5bCI5qGI77yM5Y+q6K6A77yJ77yaCiAgLSBgL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvUkVBRE1FLm1kYAogIC0gYC9ob21lL2FsZXhfY2hpYW5nL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyL2RvY3MvZ3Bpby1tYXAubWRgCiAgLSBgL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvZG9jcy9tZW1vcnkubWRgCiAgLSBgL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvZG9jcy9UT0RPLm1kYAogIC0gYC9ob21lL2FsZXhfY2hpYW5nL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyL3NyYy9jb25maWcvcGlub3V0LmhgCi0g5bey56K66KqN5rG6562W77yaREVDSVNJT05TLm1kIOebruWJjeWDheacieepuueZveWIlyBELTAwMe+8iOiAgemXhueiuuiqjeashD3lvoXnorroqo3vvInvvIznhKHlr6bos6rnoazmgKfliY3mj5AKCiMjIOacrOiNieeov+imgeWbnuetlOeahOWVj+mhjAoKMS4g6Ieq56CUIFBDQiDnmoTns7vntbHmlrnloYrlnJbplbfku4DpurzmqKPvvJ/vvIjkuLvmjqcgLyDpoa/npLogLyDmjoPmj48gLyDlhLLlrZggLyDpm7vmupAgLyDpgKPnt5rvvIkKMi4g5q+P5YCL5Yqf6IO95pa55aGK5bCN5oeJ5Yiw54++5pyJIFdhdmVzaGFyZSDmnb/kuIrnmoTlk6rlgIvlr6bpq5TmqKHntYTvvJ/vvIjpgbfnp7vkvobmupDvvIkKMy4g6Zu75rqQ5qi55aaC5L2V5YiG5bGk77yf77yIQUMgLyBVU0IgLyDpm7vmsaAg4oaSIOWTquS6m+mbu+Wjk+Wfn++8iQo0LiDlkITpm7vlo5Pln5/nmoTpm7vmtYHpoJDnrpfooajvvIjlkKvls7DlgLzoiIfkvobmupDkvp3mk5rvvInjgIIKNS4g5ZOq5Lqb6aCF55uu5b6F5p+l6K2JIC8g6ZyA6ICB6ZeG5rG65a6a44CCCgojIyAxLiDns7vntbHmlrnloYrlnJbvvIjmloflrZcvQVNDSUnvvIkKCuW+heafpeitiQoKIyMgMi4g5Yqf6IO95pa55aGKIOKGkiDnj77mnIkgV2F2ZXNoYXJlIOWvpumrlOaooee1hOWwjeeFp+ihqAoK5b6F5p+l6K2JCgojIyAzLiDpm7vmupDmqLkKCuW+heafpeitiQoKIyMgNC4g6Zu75aOT5Z+f6IiH6Zu75rWB6aCQ566X6KGoCgrlvoXmn6XorYkKCiMjIDUuIOW3sumpl+itiSAvIOacqumpl+itiSDmuIXllq4KCuW+heafpeitiQoKIyMgNi4g5b6F6ICB6ZeG56K66KqN5LqL6aCFCgrlvoXmn6XorYkK
+# 硬體系統方塊圖 / 電源樹（自研 PCB 產品化）— v0.1 草稿
+
+- 專案：esp32s3-barcode-scanner
+- 對應關卡：G0（前置：產品需求與規格）/ 準備 G1（元件選型與電路架構）
+- 前置關卡狀態：**G0 尚未批准**（GATES.md 全部待批准）→ 本檔僅為草稿與規劃，不得據此建立正式 Schematic
+- 作者：electronics-agent　日期：20261207
+- 唯讀參考來源（韌體專案，只讀）：
+  - `/home/alex_chiang/projects/esp32s3-barcode-scanner/README.md`
+  - `/home/alex_chiang/projects/esp32s3-barcode-scanner/docs/gpio-map.md`
+  - `/home/alex_chiang/projects/esp32s3-barcode-scanner/docs/memory.md`
+  - `/home/alex_chiang/projects/esp32s3-barcode-scanner/docs/TODO.md`
+  - `/home/alex_chiang/projects/esp32s3-barcode-scanner/src/config/pinout.h`
+- 已確認決策：DECISIONS.md 目前僅有空白列 D-001（老闆確認欄=待確認），無實質硬性前提
+
+## 本草稿要回答的問題
+
+1. 自研 PCB 的系統方塊圖長什麼樣？（主控 / 顯示 / 掃描 / 儲存 / 電源 / 連線）
+2. 每個功能方塊對應到現有 Waveshare 板上的哪個實體模組？（遷移來源）
+3. 電源樹如何分層？（AC / USB / 電池 → 哪些電壓域）
+4. 各電壓域的電流預算表（含峰值與來源依據）。
+5. 哪些項目待查證 / 需老闆決定。
+
+## 1. 系統方塊圖（文字/ASCII）
+
+待查證
+
+## 2. 功能方塊 → 現有 Waveshare 實體模組對照表
+
+待查證
+
+## 3. 電源樹
+
+待查證
+
+## 4. 電壓域與電流預算表
+
+待查證
+
+## 5. 已驗證 / 未驗證 清單
+
+待查證
+
+## 6. 待老闆確認事項
+
+待查證

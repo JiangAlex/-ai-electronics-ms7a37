@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJMNDUiLAogICAgIkw5MCIsCiAgICAiQTkwIgogIF0sCiAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAiTDQ1IjogIjQ15bqmIiwKICAgICJMOTAiOiAiOTDluqbmi5Dop5IiLAogICAgIkE5MCI6ICI5MOW6puWchuW8p+aLkOinkiIKICB9LAogICJkZXNjcmlwdGlvbiI6ICLoh6rliqjluIPnur8gLSDmi5Dop5IiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "L45",
+    "L90",
+    "A90"
+  ],
+  "enumDescriptions": {
+    "L45": "45度",
+    "L90": "90度拐角",
+    "A90": "90度圆弧拐角"
+  },
+  "description": "自动布线 - 拐角"
+}

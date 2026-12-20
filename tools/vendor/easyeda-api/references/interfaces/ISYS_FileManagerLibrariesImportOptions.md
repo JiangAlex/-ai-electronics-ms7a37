@@ -1,1 +1,196 @@
-IyBJU1lTXF9GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMgaW50ZXJmYWNlCgrlr7zlhaXlt6XnqIvlupPlr7zlhaXphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZURldmljZUZvclNpbmdsZVN5bWJvbD9dKC4vSVNZU19GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Li65Y2V5Liq56ym5Y+35Yib5bu65Zmo5Lu2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGV2aWNlQ2xhc3NpZmljYXRpb24/XSguL0lTWVNfRmlsZU1hbmFnZXJMaWJyYXJpZXNJbXBvcnRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWZqOS7tuWIhuexuwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Zvb3RwcmludENsYXNzaWZpY2F0aW9uP10oLi9JU1lTX0ZpbGVNYW5hZ2VyTGlicmFyaWVzSW1wb3J0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsIHoo4XliIbnsbsKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvd25lclRlYW1VdWlkXSguL0lTWVNfRmlsZU1hbmFnZXJMaWJyYXJpZXNJbXBvcnRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJRE1UXF9UZWFtSXRlbV0oLi9JRE1UX1RlYW1JdGVtLm1kKTwhLS0gLS0+XFsndXVpZCdcXQoKPC90ZD48dGQ+CgrlupPlvZLlsZ7lm6LpmJ8gVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbENsYXNzaWZpY2F0aW9uP10oLi9JU1lTX0ZpbGVNYW5hZ2VyTGlicmFyaWVzSW1wb3J0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrKblj7fliIbnsbsKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVFeGlzdGluZ0xpYnJhcmllc1dpdGhUaGVTYW1lTmFtZT9dKC4vSVNZU19GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5pu05paw5ZCM5ZCN55qE5bey5pyJ5bqTCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNyZWF0ZWRldmljZWZvcnNpbmdsZXN5bWJvbAoKIyBJU1lTXF9GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMuY3JlYXRlRGV2aWNlRm9yU2luZ2xlU3ltYm9sIHByb3BlcnR5CgrmmK/lkKbkuLrljZXkuKrnrKblj7fliJvlu7rlmajku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjcmVhdGVEZXZpY2VGb3JTaW5nbGVTeW1ib2w/OiBib29sZWFuOwpgYGAKCiMjIyBkZXZpY2VjbGFzc2lmaWNhdGlvbgoKIyBJU1lTXF9GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMuZGV2aWNlQ2xhc3NpZmljYXRpb24gcHJvcGVydHkKCuWZqOS7tuWIhuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRldmljZUNsYXNzaWZpY2F0aW9uPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgZm9vdHByaW50Y2xhc3NpZmljYXRpb24KCiMgSVNZU1xfRmlsZU1hbmFnZXJMaWJyYXJpZXNJbXBvcnRPcHRpb25zLmZvb3RwcmludENsYXNzaWZpY2F0aW9uIHByb3BlcnR5CgrlsIHoo4XliIbnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnRDbGFzc2lmaWNhdGlvbj86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIG93bmVydGVhbXV1aWQKCiMgSVNZU1xfRmlsZU1hbmFnZXJMaWJyYXJpZXNJbXBvcnRPcHRpb25zLm93bmVyVGVhbVV1aWQgcHJvcGVydHkKCuW6k+W9kuWxnuWboumYnyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3duZXJUZWFtVXVpZDogSURNVF9UZWFtSXRlbS51dWlkOwpgYGAKCiMjIyBzeW1ib2xjbGFzc2lmaWNhdGlvbgoKIyBJU1lTXF9GaWxlTWFuYWdlckxpYnJhcmllc0ltcG9ydE9wdGlvbnMuc3ltYm9sQ2xhc3NpZmljYXRpb24gcHJvcGVydHkKCuespuWPt+WIhuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbENsYXNzaWZpY2F0aW9uPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgdXBkYXRlZXhpc3RpbmdsaWJyYXJpZXN3aXRodGhlc2FtZW5hbWUKCiMgSVNZU1xfRmlsZU1hbmFnZXJMaWJyYXJpZXNJbXBvcnRPcHRpb25zLnVwZGF0ZUV4aXN0aW5nTGlicmFyaWVzV2l0aFRoZVNhbWVOYW1lIHByb3BlcnR5CgrmmK/lkKbmm7TmlrDlkIzlkI3nmoTlt7LmnInlupMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1cGRhdGVFeGlzdGluZ0xpYnJhcmllc1dpdGhUaGVTYW1lTmFtZT86IGJvb2xlYW47CmBgYAo=
+# ISYS\_FileManagerLibrariesImportOptions interface
+
+导入工程库导入配置
+
+## Signature
+
+```typescript
+interface ISYS_FileManagerLibrariesImportOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createDeviceForSingleSymbol?](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否为单个符号创建器件
+
+</td></tr>
+<tr><td>
+
+[deviceClassification?](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 器件分类
+
+</td></tr>
+<tr><td>
+
+[footprintClassification?](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 封装分类
+
+</td></tr>
+<tr><td>
+
+[ownerTeamUuid](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IDMT\_TeamItem](./IDMT_TeamItem.md)<!-- -->\['uuid'\]
+
+</td><td>
+
+库归属团队 UUID
+
+</td></tr>
+<tr><td>
+
+[symbolClassification?](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 符号分类
+
+</td></tr>
+<tr><td>
+
+[updateExistingLibrariesWithTheSameName?](./ISYS_FileManagerLibrariesImportOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否更新同名的已有库
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### createdeviceforsinglesymbol
+
+# ISYS\_FileManagerLibrariesImportOptions.createDeviceForSingleSymbol property
+
+是否为单个符号创建器件
+
+## Signature
+
+```typescript
+createDeviceForSingleSymbol?: boolean;
+```
+
+### deviceclassification
+
+# ISYS\_FileManagerLibrariesImportOptions.deviceClassification property
+
+器件分类
+
+## Signature
+
+```typescript
+deviceClassification?: Array<string>;
+```
+
+### footprintclassification
+
+# ISYS\_FileManagerLibrariesImportOptions.footprintClassification property
+
+封装分类
+
+## Signature
+
+```typescript
+footprintClassification?: Array<string>;
+```
+
+### ownerteamuuid
+
+# ISYS\_FileManagerLibrariesImportOptions.ownerTeamUuid property
+
+库归属团队 UUID
+
+## Signature
+
+```typescript
+ownerTeamUuid: IDMT_TeamItem.uuid;
+```
+
+### symbolclassification
+
+# ISYS\_FileManagerLibrariesImportOptions.symbolClassification property
+
+符号分类
+
+## Signature
+
+```typescript
+symbolClassification?: Array<string>;
+```
+
+### updateexistinglibrarieswiththesamename
+
+# ISYS\_FileManagerLibrariesImportOptions.updateExistingLibrariesWithTheSameName property
+
+是否更新同名的已有库
+
+## Signature
+
+```typescript
+updateExistingLibrariesWithTheSameName?: boolean;
+```

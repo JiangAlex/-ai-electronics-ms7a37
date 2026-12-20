@@ -1,1 +1,198 @@
-IyBTWVNcX0FwaUVycm9yIGNsYXNzCgrmianlsZUgQVBJIOmUmeivrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNZU19BcGlFcnJvciBleHRlbmRzIEVycm9yCmBgYAoqKkV4dGVuZHM6KiogRXJyb3IKCiMjIFJlbWFya3MKCuacquWunueOsOOAgeS4jeaUr+aMgeaIluaJp+ihjOWksei0peeahOaOpeWPo+e7n+S4gOaKm+WHuuivpemUmeivr++8jOiwg+eUqOaWueWPr+mAmui/hyBgZXJyb3IgaW5zdGFuY2VvZiBTWVNfQXBpRXJyb3IgJiYgZXJyb3IuY29kZSA9PT0gRVNZU19BcGlFcnJvckNvZGUuWFhYYCDnsr7noa7liKTliKsKCiMjIENvbnN0cnVjdG9ycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKQ29uc3RydWN0b3IKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbKGNvbnN0cnVjdG9yKShjb2RlLCBtZXNzYWdlLCBkZXRhaWxzKV0oLi9TWVNfQXBpRXJyb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5Yib5bu65omp5bGVIEFQSSDplJnor68KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2RlXSguL1NZU19BcGlFcnJvci5tZCkKCjwvdGQ+PHRkPgoKYHJlYWRvbmx5YAoKPC90ZD48dGQ+CgpbRVNZU1xfQXBpRXJyb3JDb2RlXSguLi9lbnVtcy9FU1lTX0FwaUVycm9yQ29kZS5tZCkKCjwvdGQ+PHRkPgoK6ZSZ6K+v56CBCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGV0YWlscz9dKC4vU1lTX0FwaUVycm9yLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIHVua25vd24mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDplJnor6/kuIrkuIvmlofvvIznlKjkuo7ooaXlhYXlpLHotKXml7bnmoTliKTlrprkvp3mja4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBDb25zdHJ1Y3RvciBEZXRhaWxzCgojIyMgX2NvbnN0cnVjdG9yXwoKIyBTWVNcX0FwaUVycm9yLihjb25zdHJ1Y3RvcikKCuWIm+W7uuaJqeWxlSBBUEkg6ZSZ6K+vCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY29uc3RydWN0b3IoY29kZTogRVNZU19BcGlFcnJvckNvZGUsIG1lc3NhZ2U/OiBzdHJpbmcsIGRldGFpbHM/OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPik7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmNvZGUKCjwvdGQ+PHRkPgoKW0VTWVNcX0FwaUVycm9yQ29kZV0oLi4vZW51bXMvRVNZU19BcGlFcnJvckNvZGUubWQpCgo8L3RkPjx0ZD4KCumUmeivr+eggQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbWVzc2FnZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmUmeivr+aPj+i/sO+8jOm7mOiupOS4jumUmeivr+eggeS4gOiHtAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZGV0YWlscwoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCB1bmtub3duJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6ZSZ6K+v5LiK5LiL5paHCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2RlCgojIFNZU1xfQXBpRXJyb3IuY29kZSBwcm9wZXJ0eQoK6ZSZ6K+v56CBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcmVhZG9ubHkgY29kZTogRVNZU19BcGlFcnJvckNvZGU7CmBgYAoKIyMjIGRldGFpbHMKCiMgU1lTXF9BcGlFcnJvci5kZXRhaWxzIHByb3BlcnR5CgrplJnor6/kuIrkuIvmlofvvIznlKjkuo7ooaXlhYXlpLHotKXml7bnmoTliKTlrprkvp3mja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZWFkb25seSBkZXRhaWxzPzogUmVjb3JkPHN0cmluZywgdW5rbm93bj47CmBgYAo=
+# SYS\_ApiError class
+
+扩展 API 错误
+
+## Signature
+
+```typescript
+class SYS_ApiError extends Error
+```
+**Extends:** Error
+
+## Remarks
+
+未实现、不支持或执行失败的接口统一抛出该错误，调用方可通过 `error instanceof SYS_ApiError && error.code === ESYS_ApiErrorCode.XXX` 精确判别
+
+## Constructors
+
+<table><thead><tr><th>
+
+Constructor
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[(constructor)(code, message, details)](./SYS_ApiError.md)
+
+</td><td>
+
+</td><td>
+
+创建扩展 API 错误
+
+</td></tr>
+</tbody></table>
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[code](./SYS_ApiError.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[ESYS\_ApiErrorCode](../enums/ESYS_ApiErrorCode.md)
+
+</td><td>
+
+错误码
+
+</td></tr>
+<tr><td>
+
+[details?](./SYS_ApiError.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+Record&lt;string, unknown&gt;
+
+</td><td>
+
+_(Optional)_ 错误上下文，用于补充失败时的判定依据
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Constructor Details
+
+### _constructor_
+
+# SYS\_ApiError.(constructor)
+
+创建扩展 API 错误
+
+## Signature
+
+```typescript
+function constructor(code: ESYS_ApiErrorCode, message?: string, details?: Record<string, unknown>);
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+code
+
+</td><td>
+
+[ESYS\_ApiErrorCode](../enums/ESYS_ApiErrorCode.md)
+
+</td><td>
+
+错误码
+
+</td></tr>
+<tr><td>
+
+message
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 错误描述，默认与错误码一致
+
+</td></tr>
+<tr><td>
+
+details
+
+</td><td>
+
+Record&lt;string, unknown&gt;
+
+</td><td>
+
+_(Optional)_ 错误上下文
+
+</td></tr>
+</tbody></table>
+
+
+---
+
+## Property Details
+
+### code
+
+# SYS\_ApiError.code property
+
+错误码
+
+## Signature
+
+```typescript
+function readonly code: ESYS_ApiErrorCode;
+```
+
+### details
+
+# SYS\_ApiError.details property
+
+错误上下文，用于补充失败时的判定依据
+
+## Signature
+
+```typescript
+function readonly details?: Record<string, unknown>;
+```

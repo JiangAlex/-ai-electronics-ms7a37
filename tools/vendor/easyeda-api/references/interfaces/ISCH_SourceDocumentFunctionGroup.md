@@ -1,1 +1,119 @@
-IyBJU0NIXF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXAgaW50ZXJmYWNlCgrlip/og73liIbnu4Tkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXAKYGBgCgojIyBSZW1hcmtzCgpbZ3JvdXBJZF0oLi9JU0NIX1NvdXJjZURvY3VtZW50RnVuY3Rpb25Hcm91cC5tZCkg5Li65LiN6YCP5piO5a2X56ym5Liy77yM6LCD55So5pa55Y+q6IO96YCP5Lyg77yM5LiN6IO96Kej5p6Q77yb5ZCM5LiA5bel56iL5omT5byA5pyf6Ze06YeN5aSN5p+l6K+i5ZCM5LiA6aG15b6X5Yiw55u45ZCMIFtncm91cElkXSguL0lTQ0hfU291cmNlRG9jdW1lbnRGdW5jdGlvbkdyb3VwLm1kKTwhLS0gLS0+77yM5bel56iL6YeN5byA5ZCO5Y+v6IO95Y+Y5YyWCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dyb3VwSWRdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWKn+iDveWIhue7hOe8luWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21lbWJlcnNdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudEZ1bmN0aW9uR3JvdXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgrliIbnu4TlhoXmiJDlkZjlm77lhYMgSUQg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0c10oLi9JU0NIX1NvdXJjZURvY3VtZW50RnVuY3Rpb25Hcm91cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCuWIhue7hOa2ieWPiueahOe9kee7nOWQjeensOWIl+ihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBncm91cGlkCgojIElTQ0hcX1NvdXJjZURvY3VtZW50RnVuY3Rpb25Hcm91cC5ncm91cElkIHByb3BlcnR5Cgrlip/og73liIbnu4TnvJblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cElkOiBzdHJpbmc7CmBgYAoKIyMjIG1lbWJlcnMKCiMgSVNDSFxfU291cmNlRG9jdW1lbnRGdW5jdGlvbkdyb3VwLm1lbWJlcnMgcHJvcGVydHkKCuWIhue7hOWGheaIkOWRmOWbvuWFgyBJRCDliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZW1iZXJzOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBuZXRzCgojIElTQ0hcX1NvdXJjZURvY3VtZW50RnVuY3Rpb25Hcm91cC5uZXRzIHByb3BlcnR5CgrliIbnu4Tmtonlj4rnmoTnvZHnu5zlkI3np7DliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXRzOiBBcnJheTxzdHJpbmc+OwpgYGAK
+# ISCH\_SourceDocumentFunctionGroup interface
+
+功能分组信息
+
+## Signature
+
+```typescript
+interface ISCH_SourceDocumentFunctionGroup
+```
+
+## Remarks
+
+[groupId](./ISCH_SourceDocumentFunctionGroup.md) 为不透明字符串，调用方只能透传，不能解析；同一工程打开期间重复查询同一页得到相同 [groupId](./ISCH_SourceDocumentFunctionGroup.md)<!-- -->，工程重开后可能变化
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[groupId](./ISCH_SourceDocumentFunctionGroup.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+功能分组编号
+
+</td></tr>
+<tr><td>
+
+[members](./ISCH_SourceDocumentFunctionGroup.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+分组内成员图元 ID 列表
+
+</td></tr>
+<tr><td>
+
+[nets](./ISCH_SourceDocumentFunctionGroup.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+分组涉及的网络名称列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### groupid
+
+# ISCH\_SourceDocumentFunctionGroup.groupId property
+
+功能分组编号
+
+## Signature
+
+```typescript
+groupId: string;
+```
+
+### members
+
+# ISCH\_SourceDocumentFunctionGroup.members property
+
+分组内成员图元 ID 列表
+
+## Signature
+
+```typescript
+members: Array<string>;
+```
+
+### nets
+
+# ISCH\_SourceDocumentFunctionGroup.nets property
+
+分组涉及的网络名称列表
+
+## Signature
+
+```typescript
+nets: Array<string>;
+```

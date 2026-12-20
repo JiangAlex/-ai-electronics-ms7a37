@@ -1,1 +1,21 @@
-IyDkuqTmjqXnianntKLlvJXvvIhJTlRFUkZBQ0VT77yJCgrlsIjmoYjvvJp7e1BST0pFQ1RfTkFNRX19Cgo+ICoq6KaP5YmH77yIMjAyNi0xMi0xNiDogIHpl4blrprmoYjvvIkqKgo+IC0g6YCZ5piv5ZCE6KeS6Imy5LmL6ZaT5YWx55So55qE44CM55yf55u45L6G5rqQ5YWl5Y+j44CN77ya6ZaL5bel5YmN5YWI6K6A5pys5qqU77yM5Y+q5L2/55So44CM55uu5YmN54mI5pys6Lev5b6R44CN5qyE55qE5qqU5qGI77yM5LiN6KaB5oaR5qqU5ZCN54yc5pyA5paw54mI44CCCj4gLSDmqpTmoYjmnKzouqvntq3mjIHniYjmnKzmqpTlkI3vvIhgX3ZYLllfWVlZWU1NRERg77yJ77yMKirkuI3opobok4vjgIHlj6blrZjmlrDniYgqKu+8m+acrOaqlOWPquaMh+WQkeacgOaWsOeJiOOAggo+IC0gKirlj6rmnIkgUE0g5Y+v5Lul5L+u5pS55pys5qqUKirvvIjlroPlnKggYDAwX3JlcXVpcmVtZW50cy9g77yJ44CC6LKg6LKs6KeS6Imy5Lqk5LuY5paw54mI5pmC77yM5Zyo5Zue5aCx77yIYGxvZ3MvZGlzcGF0Y2gvYCDnmoTkuqTmo5LnqL/miJbnlKLlh7rmqpTvvInlr6vmmI7jgIxJTlRFUkZBQ0VTLm1kIOmcgOabtOaWsOWTquS4gOWIl+OAje+8jOeUsSBQTSDmm7TmlrDjgIIKPiAtIOi3r+W+keebuOWwjeaWvCBgcHJvamVjdHMvPOWwiOahiD4vYOOAguWwmuacqueUoueUn+eahOS6pOaOpeeJqe+8jOi3r+W+keashOWvq+OAjO+8iOWwmuacqueUoueUn++8ieOAjeOAggo+IC0g44CM54uA5oWL44CN5qyE5Y+q5a+r5LqL5a+m77yI6I2J56i/IC8g5bey6KKr5p+Q6Zec5Y2h5byV55So77yJ77yM5om55YeG6IiH5ZCm5LulIGBHQVRFUy5tZGAg54K65rqW44CCCgp8IOS6pOaOpeeJqSB8IOebruWJjeeJiOacrOi3r+W+kSB8IOeUouWHuuiAhSB8IOS9v+eUqOiAhSB8IOeLgOaFiyB8IOabtOaWsOaXpeacnyB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCDohbPkvY3ooajvvIhQaW5tdXjvvIkgfCDvvIjlsJrmnKrnlKLnlJ/vvIkgfCBlbGVjdHJvbmljcy1hZ2VudCB8IGZpcm13YXJl44CBcGNiLWFnZW50IHwgfCB8Cnwg57ay6KGo77yITmV0bGlzdO+8iSB8IO+8iOWwmuacqueUoueUn++8iSB8IGVsZWN0cm9uaWNzLWFnZW50IHwgcGNiLWFnZW5044CBZmlybXdhcmUgfCB8IHwKfCBFYXN5RURBIOWwiOahiCB8IO+8iOWwmuacqueUoueUn++8iSB8IGVsZWN0cm9uaWNzLWFnZW50IHwgcGNiLWFnZW50IHwgfCB8CnwgQk9NIOiNieeovyB8IO+8iOWwmuacqueUoueUn++8iSB8IGVsZWN0cm9uaWNzLWFnZW50IHwgcGNiLWFnZW5044CBbWFudWZhY3R1cmluZy1hZ2VudCB8IHwgfAp8IOadv+ahhu+8iEJvYXJkIG91dGxpbmXvvIkgfCDvvIjlsJrmnKrnlKLnlJ/vvIkgfCBtZWNoYW5pY2FsLWFnZW50IHwgcGNiLWFnZW50IHwgfCB8CnwgUENCIDNE77yIU1RFUO+8iSB8IO+8iOWwmuacqueUoueUn++8iSB8IHBjYi1hZ2VudCB8IG1lY2hhbmljYWwtYWdlbnQgfCB8IHwKfCDmqZ/mp4vlubLmtonmqqLmn6XloLHlkYogfCDvvIjlsJrmnKrnlKLnlJ/vvIkgfCBtZWNoYW5pY2FsLWFnZW50IHwgcGNiLWFnZW5044CBUE0gfCB8IHwKfCDpn4zpq5TohbPkvY3mqJnpoK3vvIhib2FyZF9waW5zLmjvvIkgfCDvvIjlsJrmnKrnlKLnlJ/vvIkgfCBmaXJtd2FyZSB8IGVsZWN0cm9uaWNzLWFnZW5077yI5qC45bCN77yJIHwgfCB8Cg==
+# 交接物索引（INTERFACES）
+
+專案：{{PROJECT_NAME}}
+
+> **規則（2026-12-16 老闆定案）**
+> - 這是各角色之間共用的「真相來源入口」：開工前先讀本檔，只使用「目前版本路徑」欄的檔案，不要憑檔名猜最新版。
+> - 檔案本身維持版本檔名（`_vX.Y_YYYYMMDD`），**不覆蓋、另存新版**；本檔只指向最新版。
+> - **只有 PM 可以修改本檔**（它在 `00_requirements/`）。負責角色交付新版時，在回報（`logs/dispatch/` 的交棒稿或產出檔）寫明「INTERFACES.md 需更新哪一列」，由 PM 更新。
+> - 路徑相對於 `projects/<專案>/`。尚未產生的交接物，路徑欄寫「（尚未產生）」。
+> - 「狀態」欄只寫事實（草稿 / 已被某關卡引用），批准與否以 `GATES.md` 為準。
+
+| 交接物 | 目前版本路徑 | 產出者 | 使用者 | 狀態 | 更新日期 |
+|---|---|---|---|---|---|
+| 腳位表（Pinmux） | （尚未產生） | electronics-agent | firmware、pcb-agent | | |
+| 網表（Netlist） | （尚未產生） | electronics-agent | pcb-agent、firmware | | |
+| EasyEDA 專案 | （尚未產生） | electronics-agent | pcb-agent | | |
+| BOM 草稿 | （尚未產生） | electronics-agent | pcb-agent、manufacturing-agent | | |
+| 板框（Board outline） | （尚未產生） | mechanical-agent | pcb-agent | | |
+| PCB 3D（STEP） | （尚未產生） | pcb-agent | mechanical-agent | | |
+| 機構干涉檢查報告 | （尚未產生） | mechanical-agent | pcb-agent、PM | | |
+| 韌體腳位標頭（board_pins.h） | （尚未產生） | firmware | electronics-agent（核對） | | |

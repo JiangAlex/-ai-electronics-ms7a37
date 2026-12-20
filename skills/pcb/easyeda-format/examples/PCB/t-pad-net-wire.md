@@ -1,1 +1,15 @@
-IyBUUGFkTmV0V2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUEFEX05FVCIsInRpY2tldCI6MjIsImlkIjoiW1wiUEFEX05FVFwiLFwiVTFcIixcIjFcIixcInBhZDFcIl0ifXx8eyJwYXJ0aXRpb25JZCI6IiIsInBhZE5ldCI6IlZDQyIsInBhZExlbiI6MCwicHJvcGFnYXRpb25EZWxheSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3BhZF9uZXQubWQpCgo=
+# TPadNetWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PAD_NET","ticket":22,"id":"[\"PAD_NET\",\"U1\",\"1\",\"pad1\"]"}||{"partitionId":"","padNet":"VCC","padLen":0,"propagationDelay":0}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/pad_net.md)
+

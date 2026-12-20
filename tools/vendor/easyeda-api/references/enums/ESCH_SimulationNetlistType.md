@@ -1,1 +1,39 @@
-IyBFU0NIXF9TaW11bGF0aW9uTmV0bGlzdFR5cGUgZW51bQoKU2ltdWxhdGlvbiBuZXRsaXN0IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTQ0hfU2ltdWxhdGlvbk5ldGxpc3RUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpOR1NQSUNFCgo8L3RkPjx0ZD4KCmAnTmdzcGljZSdgCgo8L3RkPjx0ZD4KCk5nc3BpY2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ESCH\_SimulationNetlistType enum
+
+Simulation netlist type
+
+## Signature
+
+```typescript
+enum ESCH_SimulationNetlistType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+NGSPICE
+
+</td><td>
+
+`'Ngspice'`
+
+</td><td>
+
+Ngspice
+
+</td></tr>
+</tbody></table>

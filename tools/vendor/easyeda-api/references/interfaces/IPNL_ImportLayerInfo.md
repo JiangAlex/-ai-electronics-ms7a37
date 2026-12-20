@@ -1,1 +1,98 @@
-IyBJUE5MXF9JbXBvcnRMYXllckluZm8gaW50ZXJmYWNlCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkRYRiDmlofku7bph4znmoTlm77lsYLkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9JbXBvcnRMYXllckluZm8KYGBgCgojIyBSZW1hcmtzCgrku44gRFhGIOino+aekOWHuuadpeeahOWbvuWxgua4heWNle+8jOeUqOS6juWGs+Wumuavj+S4quWbvuWxguaYoOWwhOWIsOWTquS4qumdouadv+W3peiJuuWxggoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkeGZMYXllck5hbWVdKC4vSVBOTF9JbXBvcnRMYXllckluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiogRFhGIOaWh+S7tumHjOeahOWbvuWxguWQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NoYXBlQ291bnRdKC4vSVBOTF9JbXBvcnRMYXllckluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6K+l5Zu+5bGC5LiL55qE5Zu+5b2i5pWw6YePCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGR4ZmxheWVybmFtZQoKIyBJUE5MXF9JbXBvcnRMYXllckluZm8uZHhmTGF5ZXJOYW1lIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkRYRiDmlofku7bph4znmoTlm77lsYLlkI0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkeGZMYXllck5hbWU6IHN0cmluZzsKYGBgCgojIyMgc2hhcGVjb3VudAoKIyBJUE5MXF9JbXBvcnRMYXllckluZm8uc2hhcGVDb3VudCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgror6Xlm77lsYLkuIvnmoTlm77lvaLmlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaGFwZUNvdW50OiBudW1iZXI7CmBgYAo=
+# IPNL\_ImportLayerInfo interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+DXF 文件里的图层信息
+
+## Signature
+
+```typescript
+interface IPNL_ImportLayerInfo
+```
+
+## Remarks
+
+从 DXF 解析出来的图层清单，用于决定每个图层映射到哪个面板工艺层
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[dxfLayerName](./IPNL_ImportLayerInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** DXF 文件里的图层名
+
+</td></tr>
+<tr><td>
+
+[shapeCount](./IPNL_ImportLayerInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 该图层下的图形数量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### dxflayername
+
+# IPNL\_ImportLayerInfo.dxfLayerName property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+DXF 文件里的图层名
+
+## Signature
+
+```typescript
+dxfLayerName: string;
+```
+
+### shapecount
+
+# IPNL\_ImportLayerInfo.shapeCount property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+该图层下的图形数量
+
+## Signature
+
+```typescript
+shapeCount: number;
+```

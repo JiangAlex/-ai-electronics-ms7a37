@@ -1,1 +1,4 @@
-aWQsbW9kdWxlX2lkLHBvcnRfbmFtZSxkaXJlY3Rpb24sbmV0X3R5cGUsZGVzY3JpcHRpb24KMSwxLFZJTixpbixwd3IsIk1haW4gaW5wdXQgKEJBVCBvciBVU0IgNVYpIgoyLDEsU1lTXzNWMyxvdXQscHdyLCJTeXN0ZW0gMy4zViByYWlsIHRvIG1vZHVsZSIKMywxLEdORCxiaWRpcixnbmQsR3JvdW5kCg==
+id,module_id,port_name,direction,net_type,description
+1,1,VIN,in,pwr,"Main input (BAT or USB 5V)"
+2,1,SYS_3V3,out,pwr,"System 3.3V rail to module"
+3,1,GND,bidir,gnd,Ground

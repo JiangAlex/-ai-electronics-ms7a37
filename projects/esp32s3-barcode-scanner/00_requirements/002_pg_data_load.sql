@@ -1,1 +1,258 @@
-LS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQotLSAwMDJfcGdfZGF0YV9sb2FkLnNxbAotLSBEYXRhIG1pZ3JhdGlvbjogU1FMaXRlIGNvbXBvbmVudF9saWJyYXJ5LmRiIC0+IFBvc3RncmVTUUwgbXM3YTM3Ci0tIDIwMjYtMTItMTkgLyBQTSAob3JnYXJjaC1wbSkKLS0KLS0gTUVUSE9EOiBDU1YgZXhwb3J0ICsgXGNvcHkuIFRoZSBDU1YgZmlsZXMgbGl2ZSBpbgotLSAgIHNoYXJlZC9tZXRhZGF0YS9wZ19leHBvcnQvPHRhYmxlPi5jc3YKLS0gYW5kIHdlcmUgcHJvZHVjZWQgYnk6Ci0tICAgc3FsaXRlMyAtY3N2IC1oZWFkZXIgc2hhcmVkL21ldGFkYXRhL2NvbXBvbmVudF9saWJyYXJ5LmRiIFwKLS0gICAgICJTRUxFQ1QgKiBGUk9NIDx0YWJsZT47IiA+IHNoYXJlZC9tZXRhZGF0YS9wZ19leHBvcnQvPHRhYmxlPi5jc3YKLS0KLS0gVGhlICdpZCcgY29sdW1uIGlzIGRlbGliZXJhdGVseSBFWENMVURFRDogUG9zdGdyZVNRTCBhc3NpZ25zIGl0Ci0tIHZpYSBCSUdTRVJJQUwuIEZvcmVpZ24ga2V5cyBhcmUgcmVtYXBwZWQgYWZ0ZXJ3YXJkcyBieSBtYXRjaGluZwotLSB0aGUgbmF0dXJhbCBrZXlzLCBiZWNhdXNlIHRoZSBpZCBzZXF1ZW5jZXMgZGlmZmVyIGJldHdlZW4gdGhlCi0tIHR3byBlbmdpbmVzLgotLQotLSBJREVNUE9URU5UOiBldmVyeSBpbnNlcnQgaXMgZ3VhcmRlZCBieSBPTiBDT05GTElDVCBETyBOT1RISU5HCi0tIGFnYWluc3QgdGhlIG5hdHVyYWwga2V5LCBzbyByZS1ydW5uaW5nIGlzIHNhZmUuCi0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCkJFR0lOOwoKLS0gLS0tLS0tLS0tLSBwcm9qZWN0cyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQotLSBOT1RFOiBleHBsaWNpdCBpZCArIHNldHZhbC4gVGhlIHNlcXVlbmNlIG1heSBhbHJlYWR5IGhhdmUgYmVlbgotLSBhZHZhbmNlZCBieSBhbiBlYXJsaWVyIGFib3J0ZWQgcnVuLCBzbyB0aGUgaWQgaXMgcGlubmVkIGhlcmUgYW5kCi0tIHRoZSBzZXF1ZW5jZSBpcyByZXNldCBhZnRlcndhcmRzLiBDaGlsZCB0YWJsZXMgcmVmZXJlbmNlCi0tIHByb2plY3RfaWQgPSAxIGJ5IGxpdGVyYWwsIHNvIHRoaXMgTVVTVCBzdGF5IGRldGVybWluaXN0aWMuCklOU0VSVCBJTlRPIHByb2plY3RzIChpZCwgcHJvamVjdF9rZXksIG5hbWUsIHN0YXR1cywgcm9vdF9wYXRoLCBjcmVhdGVkX2F0LCB1cGRhdGVkX2F0KQpTRUxFQ1QgaWQsIHByb2plY3Rfa2V5LCBuYW1lLCBzdGF0dXMsIHJvb3RfcGF0aCwgY3JlYXRlZF9hdCwgdXBkYXRlZF9hdApGUk9NIChWQUxVRVMKICAoMSwnZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXInLCdFU1AzMi1TMyBCYXJjb2RlIFNjYW5uZXInLCdhY3RpdmUnLCdwcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcicsIG5vdygpLCBub3coKSkKKSBBUyB2KGlkLHByb2plY3Rfa2V5LG5hbWUsc3RhdHVzLHJvb3RfcGF0aCxjcmVhdGVkX2F0LHVwZGF0ZWRfYXQpCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ3Byb2plY3RzX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIHByb2plY3RzKSk7CgotLSAtLS0tLS0tLS0tIG1hbnVmYWN0dXJlcnMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgSU5UTyBtYW51ZmFjdHVyZXJzIChpZCwgbmFtZSwgdXJsKQpTRUxFQ1QgaWQsIG5hbWUsIHVybCBGUk9NIChWQUxVRVMKICAoMSwnRXNwcmVzc2lmJywnaHR0cHM6Ly93d3cuZXNwcmVzc2lmLmNvbScpLAogICgyLCdBbmFsb2cgRGV2aWNlcyAvIE1heGltJywnaHR0cHM6Ly93d3cuYW5hbG9nLmNvbScpLAogICgzLCdUZXhhcyBJbnN0cnVtZW50cycsJ2h0dHBzOi8vd3d3LnRpLmNvbScpLAogICg0LCdTYW1zdW5nIEVsZWN0cm8tTWVjaGFuaWNzJywnaHR0cHM6Ly93d3cuc2Ftc3VuZ3NlbS5jb20nKSwKICAoNSwnWWFnZW8nLCdodHRwczovL3d3dy55YWdlby5jb20nKSwKICAoNiwnTENTQycsJ2h0dHBzOi8vd3d3Lmxjc2MuY29tJyksCiAgKDcsJ0NvaWxjcmFmdCcsJ2h0dHBzOi8vd3d3LmNvaWxjcmFmdC5jb20nKSwKICAoOCwnTUREJywnaHR0cHM6Ly93d3cubWRkY2hpbmEuY29tJyksCiAgKDksJ1hVTlBVJywnaHR0cHM6Ly93d3cueHVucHUuY29tJyksCiAgKDEwLCdMQ0tFTEVDJywnaHR0cHM6Ly93d3cubGNrZWxlYy5jb20nKSwKICAoMTEsJ0VUQSAoRXZlcmVzdCBTZW1pY29uZHVjdG9yKScsJ2h0dHBzOi8vd3d3LmV2ZXJlc3Qtc2VtaS5jb20nKQopIEFTIHYoaWQsbmFtZSx1cmwpCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ21hbnVmYWN0dXJlcnNfaWRfc2VxJywgKFNFTEVDVCBtYXgoaWQpIEZST00gbWFudWZhY3R1cmVycykpOwoKLS0gLS0tLS0tLS0tLSBjb21wb25lbnRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gY29tcG9uZW50cwogKGlkLCBjb21wb25lbnRfa2V5LCBtYW51ZmFjdHVyZXJfaWQsIG1wbiwgZGVzY3JpcHRpb24sIGNvbXBvbmVudF90eXBlLAogIHBhY2thZ2UsIHZhbHVlLCB2b2x0YWdlX3JhdGluZywgbGlmZWN5Y2xlX3N0YXR1cywgc3VwcGxpZXJfcGFydF9jb2RlLAogIG1wbl9jb25maWRlbmNlLCBzb3VyY2VfdGllciwgY3JlYXRlZF9hdCkKU0VMRUNUIGlkLCBjb21wb25lbnRfa2V5LCBtYW51ZmFjdHVyZXJfaWQsIG1wbiwgZGVzY3JpcHRpb24sIGNvbXBvbmVudF90eXBlLAogICAgICAgcGFja2FnZSwgdmFsdWUsIHZvbHRhZ2VfcmF0aW5nLCBsaWZlY3ljbGVfc3RhdHVzLCBzdXBwbGllcl9wYXJ0X2NvZGUsCiAgICAgICBtcG5fY29uZmlkZW5jZSwgc291cmNlX3RpZXIsIGNyZWF0ZWRfYXQKRlJPTSAoVkFMVUVTCiAoMSwnRVNQUkVTU0lGLUVTUDMyLVMzLVdST09NLTEtTjE2UjgnLDEsJ0VTUDMyLVMzLVdST09NLTEtTjE2UjgnLCdXaS1GaSArIEJMRSA1IG1vZHVsZSwgRVNQMzItUzMsIDE2TUIgZmxhc2ggLyA4TUIgT2N0YWwgUFNSQU0nLCdtb2R1bGUnLCdTTUQtNzZQJywnLScsJzMuMycsJ2FjdGl2ZScsJ0MyOTEzMjAyJywnY29uZmlybWVkJywnQScsIG5vdygpKSwKICgyLCdNQVhJTS1NQVgxNzA0OCcsMiwnTUFYMTcwNDgnLCcxUyBMaS1pb24gYmF0dGVyeSBmdWVsIGdhdWdlLCBJMkMnLCdpYycsJ1RRRk4tMTInLCctJywnMy42Jywnb2Jzb2xldGUnLCdDMjY4MjYxNicsJ2NvbmZpcm1lZCcsJ0EnLCBub3coKSksCiAoMywnVEktVFBTNjMwMjAnLDMsJ1RQUzYzMDIwJywnQnVjay1ib29zdCBjb252ZXJ0ZXIsIDEuOC01LjVWIGluLCAzLjNWLzJBIG91dCwgZml4ZWQnLCdpYycsJ1ZTT04tMTAnLCctJywnNS41JywndW5rbm93bicsJ0MxNTQ4MycsJ2NvbmZpcm1lZCcsJ0EnLCBub3coKSksCiAoNCwnU0FNU1VORy1DTDIxQTIyNk1BUU5OTkUnLDQsJ0NMMjFBMjI2TUFRTk5ORScsJ01MQ0MgMjJ1RiAyNVYgWDVSIDA2MDMnLCdjYXBhY2l0b3InLCcwNjAzJywnMjJ1RicsJzI1VicsJ3Vua25vd24nLE5VTEwsJ3Vua25vd24nLCd1bmtub3duJywgbm93KCkpLAogKDUsJ1NBTVNVTkctQ0wxMEExMDZNUThOTk5DJyw0LCdDTDEwQTEwNk1ROE5OTkMnLCdNTENDIDEwdUYgMTZWIFg1UiAwNjAzJywnY2FwYWNpdG9yJywnMDYwMycsJzEwdUYnLCcxNlYnLCd1bmtub3duJyxOVUxMLCd1bmtub3duJywndW5rbm93bicsIG5vdygpKSwKICg2LCdTQU1TVU5HLUNMMTBCMTA0S0I4Tk5OQycsNCwnQ0wxMEIxMDRLQjhOTk5DJywnTUxDQyAxMDBuRiA1MFYgWDdSIDA2MDMnLCdjYXBhY2l0b3InLCcwNjAzJywnMTAwbkYnLCc1MFYnLCd1bmtub3duJyxOVUxMLCd1bmtub3duJywndW5rbm93bicsIG5vdygpKSwKICg3LCdFVEEtRVRBNjA5OEQzSycsMTEsJ0VUQTYwOThEM0snLCdVU0IgTGktaW9uIGNoYXJnZXIsIFRERk4tMTAtRVAgM3gzLCBubyBwb3dlci1wYXRoJywnaWMnLCdUREZOLTEwLUVQJywnLScsJzYuNScsJ3Vua25vd24nLCdDMzAzMzA2MScsJ2NvbmZpcm1lZCcsJ0EnLCBub3coKSksCiAoOCwnQ09JTENSQUZULVhGTDQwMjAtMTUyTUVDJyw3LCdYRkw0MDIwLTE1Mk1FQycsJ1Bvd2VyIGluZHVjdG9yIDEuNXVILCBJc2F0IDQuMUFAMTAlLCBEQ1IgMTQuNG1PaG0sIDR4NG1tJywnaW5kdWN0b3InLCc0MDIwJywnMS41dUgnLCctJywndW5rbm93bicsJ0MzMDMzMDE4JywnY29uZmlybWVkJywnQScsIG5vdygpKSwKICg5LCdNREQtUzgwNTAnLDgsJ1M4MDUwJywnTlBOIHRyYW5zaXN0b3IsIFNPVC0yMycsJ3RyYW5zaXN0b3InLCdTT1QtMjMnLCctJywnLScsJ3Vua25vd24nLCdDMTM5NTE0JywnY29uZmlybWVkJywnQScsIG5vdygpKSwKICgxMCwnWFVOUFUtVEYtMTEwJyw5LCdURi0xMTAnLCdtaWNyb1NEIGNhcmQgc29ja2V0LCBzaWRlLWluc2VydCAxMFAsIGhlaWdodCAxLjMybW0sIE5PIGNhcmQtZGV0ZWN0aW9uIHBpbicsJ2Nvbm5lY3RvcicsJ1NNRC0xMFAnLCctJywnLScsJ3Vua25vd24nLCdDMjY2NjEzJywnY29uZmlybWVkJywnQScsIG5vdygpKSwKICgxMSwnTENLRUxFQy1MQ0stVEYtMTEwSDIzMDktV0xHJywxMCwnTENLLVRGLTExMEgyMzA5LVdMRycsJ21pY3JvU0QgY2FyZCBzb2NrZXQsIHNpZGUtaW5zZXJ0IDEwUCwgaGVpZ2h0IDIuM21tLCBIQVMgY2FyZC1kZXRlY3Rpb24gcGluJywnY29ubmVjdG9yJywnU01ELTEwUCcsJy0nLCctJywndW5rbm93bicsJ0M1MDM4MDY5NScsJ2NvbmZpcm1lZCcsJ0EnLCBub3coKSkKKSBBUyB2KGlkLGNvbXBvbmVudF9rZXksbWFudWZhY3R1cmVyX2lkLG1wbixkZXNjcmlwdGlvbixjb21wb25lbnRfdHlwZSwKICAgICAgIHBhY2thZ2UsdmFsdWUsdm9sdGFnZV9yYXRpbmcsbGlmZWN5Y2xlX3N0YXR1cyxzdXBwbGllcl9wYXJ0X2NvZGUsCiAgICAgICBtcG5fY29uZmlkZW5jZSxzb3VyY2VfdGllcixjcmVhdGVkX2F0KQpPTiBDT05GTElDVCAoaWQpIERPIE5PVEhJTkc7CgpTRUxFQ1Qgc2V0dmFsKCdjb21wb25lbnRzX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIGNvbXBvbmVudHMpKTsKCi0tIC0tLS0tLS0tLS0gZG9jdW1lbnRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCklOU0VSVCBJTlRPIGRvY3VtZW50cwogKGlkLCBkb2Nfa2V5LCBraW5kLCBmaWxlX2V4dCwgZmlsZV9wYXRoLCBmaWxlX25hbWUsIG1mciwgcGFydF9udW1iZXIsCiAgdmVyc2lvbl9sYWJlbCwgZG9jX2RhdGUsIHNvdXJjZV91cmwsIHNoYTI1Niwgc2l6ZV9ieXRlcywgZmV0Y2hlZF9vbiwKICBpc19jdXJyZW50LCBzdXBlcnNlZGVkX2J5LCBub3RlcykKU0VMRUNUIGlkLCBkb2Nfa2V5LCBraW5kLCBmaWxlX2V4dCwgZmlsZV9wYXRoLCBmaWxlX25hbWUsIG1mciwgcGFydF9udW1iZXIsCiAgICAgICB2ZXJzaW9uX2xhYmVsLCBkb2NfZGF0ZSwgc291cmNlX3VybCwgc2hhMjU2LAogICAgICAgc2l6ZV9ieXRlczo6YmlnaW50LCBmZXRjaGVkX29uOjpkYXRlLAogICAgICAgaXNfY3VycmVudCwgc3VwZXJzZWRlZF9ieTo6YmlnaW50LCBub3RlcwpGUk9NIChWQUxVRVMKICgxLCdkYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXdyb29tLTFfbjE2cjhfdjEuNCcsJ2RhdGFzaGVldCcsJ3BkZicsJ3NoYXJlZC9yZWZlcmVuY2UvZGF0YXNoZWV0cy9kYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXdyb29tLTFfbjE2cjhfdjEuNC5wZGYnLCdkYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXdyb29tLTFfbjE2cjhfdjEuNC5wZGYnLCdFc3ByZXNzaWYnLCdFU1AzMi1TMy1XUk9PTS0xLU4xNlI4JywndjEuNCcsTlVMTCwnaHR0cHM6Ly93d3cuZXNwcmVzc2lmLmNvbS9zaXRlcy9kZWZhdWx0L2ZpbGVzL2RvY3VtZW50YXRpb24vZXNwMzItczMtd3Jvb20tMV93cm9vbS0xbjE2cjhfZGF0YXNoZWV0X2VuLnBkZicsTlVMTCxOVUxMLE5VTEwsdHJ1ZSxOVUxMLCdNb2R1bGUgZGF0YXNoZWV0OyAxNk1CIGZsYXNoIC8gOE1CIE9jdGFsIFBTUkFNIHZhcmlhbnQnKSwKICgyLCdkYXRhc2hlZXRfYW5hbG9nLWRldmljZXNfbWF4MTcwNDhfc2x2cycsJ2RhdGFzaGVldCcsJ3BkZicsJ3NoYXJlZC9yZWZlcmVuY2UvZGF0YXNoZWV0cy9kYXRhc2hlZXRfYW5hbG9nLWRldmljZXNfbWF4MTcwNDhfc2x2cy5wZGYnLCdkYXRhc2hlZXRfYW5hbG9nLWRldmljZXNfbWF4MTcwNDhfc2x2cy5wZGYnLCdBbmFsb2cgRGV2aWNlcyAvIE1heGltJywnTUFYMTcwNDgnLCdTTFZTODczJyxOVUxMLCdodHRwczovL3d3dy5hbmFsb2cuY29tL21lZGlhL2VuL3RlY2huaWNhbC1kb2N1bWVudGF0aW9uL2RhdGEtc2hlZXRzL21heDE3MDQ4LnBkZicsTlVMTCxOVUxMLE5VTEwsdHJ1ZSxOVUxMLCdCYXR0ZXJ5IGZ1ZWwgZ2F1Z2U7IHRydWUgcGlub3V0IFZERC9DVEcvQ0VMTC9HTkQvQUxSVC9RU1RSVC9TQ0wvU0RBICsgRVAnKSwKICgzLCdkYXRhc2hlZXRfdGlfdHBzNjMwMjBfc2x2czkxNmknLCdkYXRhc2hlZXQnLCdwZGYnLCdzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvZGF0YXNoZWV0X3RpX3RwczYzMDIwX3NsdnM5MTZpLnBkZicsJ2RhdGFzaGVldF90aV90cHM2MzAyMF9zbHZzOTE2aS5wZGYnLCdUZXhhcyBJbnN0cnVtZW50cycsJ1RQUzYzMDIwJywnU0xWUzkxNkknLE5VTEwsJ2h0dHBzOi8vd3d3LnRpLmNvbS9saXQvZHMvc3ltbGluay90cHM2MzAyMC5wZGYnLE5VTEwsTlVMTCxOVUxMLHRydWUsTlVMTCwnQnVjay1ib29zdDsgb3V0cHV0IGNhcCBzaXppbmcgcGVyIFNMVlM5MTZJIDguMi4yLjMnKSwKICg0LCdkYXRhc2hlZXRfc2Ftc3VuZ19jbDIxYTIyNm1hcW5ubmVfcjAxJywnZGF0YXNoZWV0JywncGRmJywnc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2RhdGFzaGVldF9zYW1zdW5nX2NsMjFhMjI2bWFxbm5uZV9yMDEucGRmJywnZGF0YXNoZWV0X3NhbXN1bmdfY2wyMWEyMjZtYXFubm5lX3IwMS5wZGYnLCdTYW1zdW5nIEVsZWN0cm8tTWVjaGFuaWNzJywnQ0wyMUEyMjZNQVFOTk5FJywnUjAxJyxOVUxMLCdodHRwczovL3Byb2R1Y3Quc2Ftc3VuZ3NlbS5jb20vbWxjYycsTlVMTCxOVUxMLE5VTEwsdHJ1ZSxOVUxMLCcyMnVGIDI1ViBYNVIgMDYwMyBNTENDOyBEQy1iaWFzIGRlcmF0aW5nIHBlciBQcm9kdWN0IE1hbnVhbCAyLTcuMScpCikgQVMgdihpZCxkb2Nfa2V5LGtpbmQsZmlsZV9leHQsZmlsZV9wYXRoLGZpbGVfbmFtZSxtZnIscGFydF9udW1iZXIsCiAgICAgICB2ZXJzaW9uX2xhYmVsLGRvY19kYXRlLHNvdXJjZV91cmwsc2hhMjU2LHNpemVfYnl0ZXMsZmV0Y2hlZF9vbiwKICAgICAgIGlzX2N1cnJlbnQsc3VwZXJzZWRlZF9ieSxub3RlcykKT04gQ09ORkxJQ1QgKGlkKSBETyBOT1RISU5HOwoKU0VMRUNUIHNldHZhbCgnZG9jdW1lbnRzX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIGRvY3VtZW50cykpOwoKLS0gLS0tLS0tLS0tLSBkYXRhc2hlZXRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCklOU0VSVCBJTlRPIGRhdGFzaGVldHMgKGlkLCBkb2N1bWVudF9pZCwgY29tcG9uZW50X2lkLCBjb21wb25lbnRfdmVyc2lvbl9pZCwgZG9jX3ZlcnNpb25fbGFiZWwpClNFTEVDVCBpZCwgZG9jdW1lbnRfaWQsIGNvbXBvbmVudF9pZCwgY29tcG9uZW50X3ZlcnNpb25faWQ6OmJpZ2ludCwgZG9jX3ZlcnNpb25fbGFiZWwKRlJPTSAoVkFMVUVTCiAoMSwxLDEsTlVMTCwndjEuNCcpLAogKDIsMiwyLE5VTEwsJ1NMVlM4NzMnKSwKICgzLDMsMyxOVUxMLCdTTFZTOTE2SScpLAogKDQsNCw0LE5VTEwsJ1IwMScpCikgQVMgdihpZCxkb2N1bWVudF9pZCxjb21wb25lbnRfaWQsY29tcG9uZW50X3ZlcnNpb25faWQsZG9jX3ZlcnNpb25fbGFiZWwpCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ2RhdGFzaGVldHNfaWRfc2VxJywgKFNFTEVDVCBtYXgoaWQpIEZST00gZGF0YXNoZWV0cykpOwoKLS0gLS0tLS0tLS0tLSBzdXBwbGllcl9wYXJ0cyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgSU5UTyBzdXBwbGllcl9wYXJ0cwogKGlkLCBjb21wb25lbnRfaWQsIHN1cHBsaWVyLCBzdXBwbGllcl9jb2RlLCBzdXBwbGllcl91cmwsIGlzX3BzZXVkbywgbm90ZSkKU0VMRUNUIGlkLCBjb21wb25lbnRfaWQsIHN1cHBsaWVyLCBzdXBwbGllcl9jb2RlLCBzdXBwbGllcl91cmwsIGlzX3BzZXVkbywgbm90ZQpGUk9NIChWQUxVRVMKICgxLDEsJ0xDU0MnLCdDMjkxMzIwMicsTlVMTCxmYWxzZSwnRXh0ZW5kZWQgUGFydDsg5o+b5paZ6LK75pyq5p+lJyksCiAoMiwzLCdMQ1NDJywnQzE1NDgzJyxOVUxMLGZhbHNlLE5VTEwpLAogKDMsMiwnTENTQycsJ0MyNjgyNjE2JyxOVUxMLGZhbHNlLCdELTE1MCDlt7Llvp4gQk9NIOenu+mZpCcpLAogKDQsNywnTENTQycsJ0MzMDMzMDYxJyxOVUxMLGZhbHNlLCdDOTkwMDAxOTM4MyDngrrlgb3nt6jomZ/kuI3lj6/nlKgnKSwKICg1LDgsJ0xDU0MnLCdDMzAzMzAxOCcsTlVMTCxmYWxzZSwnVEkg5bu66K2w5LmLIFhGTDQwMjAtMTUyTUwg5pys5bqr54Sh5bCN5oeJJyksCiAoNiw5LCdMQ1NDJywnQzEzOTUxNCcsTlVMTCxmYWxzZSwn6Z+M6auU6Zec5qmf6Y6W5a2Y55So6YCUJyksCiAoNywxMCwnTENTQycsJ0MyNjY2MTMnLE5VTEwsZmFsc2UsJ+eEoSBDRCDohbPvvJvmnb/pq5ggMS4zMm1t77ybUS1QMyDmnKrlh43ntZAnKSwKICg4LDExLCdMQ1NDJywnQzUwMzgwNjk1JyxOVUxMLGZhbHNlLCfmnIkgQ0Qg6IWz77yb5p2/6auYIDIuM21t77ybUS1QMyDmnKrlh43ntZAnKQopIEFTIHYoaWQsY29tcG9uZW50X2lkLHN1cHBsaWVyLHN1cHBsaWVyX2NvZGUsc3VwcGxpZXJfdXJsLGlzX3BzZXVkbyxub3RlKQpPTiBDT05GTElDVCAoaWQpIERPIE5PVEhJTkc7CgpTRUxFQ1Qgc2V0dmFsKCdzdXBwbGllcl9wYXJ0c19pZF9zZXEnLCAoU0VMRUNUIG1heChpZCkgRlJPTSBzdXBwbGllcl9wYXJ0cykpOwoKLS0gLS0tLS0tLS0tLSBtb2R1bGVzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgSU5UTyBtb2R1bGVzIChpZCwgbW9kdWxlX2tleSwgbmFtZSwgcmV2aXNpb24sIGRlc2NyaXB0aW9uLCBzdGF0dXMsIG93bmVyX3JvbGUsIHNvdXJjZV9wYXRoLCBjcmVhdGVkX2F0LCB1cGRhdGVkX2F0KQpTRUxFQ1QgaWQsIG1vZHVsZV9rZXksIG5hbWUsIHJldmlzaW9uLCBkZXNjcmlwdGlvbiwgc3RhdHVzLCBvd25lcl9yb2xlLCBzb3VyY2VfcGF0aCwgY3JlYXRlZF9hdCwgdXBkYXRlZF9hdApGUk9NIChWQUxVRVMKICgxLCdwb3dlci5lc3AzMnMzX2NvcmUnLCdFU1AzMi1TMyBDb3JlIFBvd2VyIEJsb2NrJywndjAuMScsJ1dST09NLTEgc3VwcGx5IHJhaWxzOiAzVjMgYnVjay1ib29zdCArIGJ1bGsvZGVjb3VwbGluZyBwZXIgMDYwMyBwb2xpY3knLCdkcmFmdCcsJ2VsZWN0cm9uaWNzJyxOVUxMLCBub3coKSwgbm93KCkpCikgQVMgdihpZCxtb2R1bGVfa2V5LG5hbWUscmV2aXNpb24sZGVzY3JpcHRpb24sc3RhdHVzLG93bmVyX3JvbGUsc291cmNlX3BhdGgsY3JlYXRlZF9hdCx1cGRhdGVkX2F0KQpPTiBDT05GTElDVCAoaWQpIERPIE5PVEhJTkc7CgpTRUxFQ1Qgc2V0dmFsKCdtb2R1bGVzX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIG1vZHVsZXMpKTsKCi0tIC0tLS0tLS0tLS0gbW9kdWxlX3BvcnRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gbW9kdWxlX3BvcnRzIChpZCwgbW9kdWxlX2lkLCBwb3J0X25hbWUsIGRpcmVjdGlvbiwgbmV0X3R5cGUsIGRlc2NyaXB0aW9uKQpTRUxFQ1QgaWQsIG1vZHVsZV9pZCwgcG9ydF9uYW1lLCBkaXJlY3Rpb24sIG5ldF90eXBlLCBkZXNjcmlwdGlvbgpGUk9NIChWQUxVRVMKICgxLDEsJ1ZJTicsJ2luJywncHdyJywnTWFpbiBpbnB1dCAoQkFUIG9yIFVTQiA1ViknKSwKICgyLDEsJ1NZU18zVjMnLCdvdXQnLCdwd3InLCdTeXN0ZW0gMy4zViByYWlsIHRvIG1vZHVsZScpLAogKDMsMSwnR05EJywnYmlkaXInLCdnbmQnLCdHcm91bmQnKQopIEFTIHYoaWQsbW9kdWxlX2lkLHBvcnRfbmFtZSxkaXJlY3Rpb24sbmV0X3R5cGUsZGVzY3JpcHRpb24pCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ21vZHVsZV9wb3J0c19pZF9zZXEnLCAoU0VMRUNUIG1heChpZCkgRlJPTSBtb2R1bGVfcG9ydHMpKTsKCi0tIC0tLS0tLS0tLS0gbW9kdWxlX2NvbXBvbmVudHMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgSU5UTyBtb2R1bGVfY29tcG9uZW50cyAoaWQsIG1vZHVsZV9pZCwgY29tcG9uZW50X2lkLCByZWZkZXMsIHF1YW50aXR5LCByb2xlLCB2YWx1ZSwgbm90ZXMpClNFTEVDVCBpZCwgbW9kdWxlX2lkLCBjb21wb25lbnRfaWQsIHJlZmRlcywgcXVhbnRpdHksIHJvbGUsIHZhbHVlLCBub3RlcwpGUk9NIChWQUxVRVMKICgxLDEsNCwnQzEnLDEsJ2J1bGsnLCcyMnVGJyxOVUxMKSwKICgyLDEsNiwnQzInLDEsJ2RlY291cGxpbmcnLCcxMDBuRicsTlVMTCkKKSBBUyB2KGlkLG1vZHVsZV9pZCxjb21wb25lbnRfaWQscmVmZGVzLHF1YW50aXR5LHJvbGUsdmFsdWUsbm90ZXMpCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ21vZHVsZV9jb21wb25lbnRzX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIG1vZHVsZV9jb21wb25lbnRzKSk7CgotLSAtLS0tLS0tLS0tIHByb2plY3RfbW9kdWxlcyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gcHJvamVjdF9tb2R1bGVzIChpZCwgcHJvamVjdF9pZCwgbW9kdWxlX2lkLCBpbnN0YW5jZV9uYW1lLCBtb2R1bGVfcmV2aXNpb24sIG5vdGVzKQpTRUxFQ1QgaWQsIHByb2plY3RfaWQsIG1vZHVsZV9pZCwgaW5zdGFuY2VfbmFtZSwgbW9kdWxlX3JldmlzaW9uLCBub3RlcwpGUk9NIChWQUxVRVMKICgxLDEsMSwnVTEnLCd2MC4xJyxOVUxMKQopIEFTIHYoaWQscHJvamVjdF9pZCxtb2R1bGVfaWQsaW5zdGFuY2VfbmFtZSxtb2R1bGVfcmV2aXNpb24sbm90ZXMpCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ3Byb2plY3RfbW9kdWxlc19pZF9zZXEnLCAoU0VMRUNUIG1heChpZCkgRlJPTSBwcm9qZWN0X21vZHVsZXMpKTsKCi0tIC0tLS0tLS0tLS0gYm9tX3JldmlzaW9ucyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpJTlNFUlQgSU5UTyBib21fcmV2aXNpb25zIChpZCwgcHJvamVjdF9pZCwgcmV2aXNpb24sIGJvYXJkX25hbWUsIHNvdXJjZV9kb2MsIHN0YXR1cywgY3JlYXRlZF9hdCkKU0VMRUNUIGlkLCBwcm9qZWN0X2lkLCByZXZpc2lvbiwgYm9hcmRfbmFtZSwgc291cmNlX2RvYywgc3RhdHVzLCBjcmVhdGVkX2F0CkZST00gKFZBTFVFUwogKDEsMSwndjAuMScsJ21haW4nLCcvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9tYW51ZmFjdHVyaW5nX2cxX2JvbV92MC4xXzIwMjYxMjEyLm1kJywnZHJhZnQnLCBub3coKSkKKSBBUyB2KGlkLHByb2plY3RfaWQscmV2aXNpb24sYm9hcmRfbmFtZSxzb3VyY2VfZG9jLHN0YXR1cyxjcmVhdGVkX2F0KQpPTiBDT05GTElDVCAoaWQpIERPIE5PVEhJTkc7CgpTRUxFQ1Qgc2V0dmFsKCdib21fcmV2aXNpb25zX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIGJvbV9yZXZpc2lvbnMpKTsKCi0tIC0tLS0tLS0tLS0gYm9tX2l0ZW1zIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gYm9tX2l0ZW1zCiAoaWQsIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBjb21wb25lbnRfaWQsIHF0eSwgdmFsdWUsIHBhY2thZ2UsIHJvbGUsCiAgdGllciwgc3VwcGxpZXJfY29kZSwgbGlmZWN5Y2xlLCBpc19wbGFjZWhvbGRlciwgbm90ZXMpClNFTEVDVCBpZCwgYm9tX3JldmlzaW9uX2lkLCByZWZkZXMsIGNvbXBvbmVudF9pZDo6YmlnaW50LCBxdHksIHZhbHVlLCBwYWNrYWdlLCByb2xlLAogICAgICAgdGllciwgc3VwcGxpZXJfY29kZSwgbGlmZWN5Y2xlLCBpc19wbGFjZWhvbGRlciwgbm90ZXMKRlJPTSAoVkFMVUVTCiAoMSwxLCdVMScsMSwxLCctJywnU01EIDI1LjV4MThtbScsJ21jdV9tb2R1bGUnLCdBJywnQzI5MTMyMDInLCdhY3RpdmUnLGZhbHNlLCflpKnnt5rlnKjmqKHntYTlhafvvJtFeHRlbmRlZCBQYXJ0IOaPm+aWmeiyu+acquafpScpLAogKDIsMSwnVTInLDMsMSwnLScsJ1ZTT04tMTQtRVAgM3g0JywnYnVja19ib29zdCcsJ0EnLCdDMTU0ODMnLCdhY3RpdmUnLGZhbHNlLCczLjNWLzJB77yb6Led6KKL5oqV5b2x54ShIDhtbSDnoazopoHmsYInKSwKICgzLDEsJ1UzJyw3LDEsJy0nLCdUREZOLTEwLUVQIDN4MycsJ2NoYXJnZXInLCdBJywnQzMwMzMwNjEnLCdhY3RpdmUnLGZhbHNlLCfot53ooovpq5TmipXlvbEgPj04LjBtbSAoRC0xODcp77yb54ShIHBvd2VyLXBhdGjvvJvlhYXpm7vpm7vmtYEgVGllciBYJyksCiAoNCwxLCdMMycsOCwxLCcxLjV1SCcsJzQwMjAnLCdpbmR1Y3RvcicsJ0EnLCdDMzAzMzAxOCcsJ2FjdGl2ZScsZmFsc2UsJ0lzYXQgNC4xQSB2cyBJUEVBSyAwLjgzM0EgKOijleW6piA0Ljl4KScpLAogKDUsMSwnUTMnLDksMSwnLScsJ1NPVC0yMycsJ3RyYW5zaXN0b3InLCdBJywnQzEzOTUxNCcsJ2FjdGl2ZScsZmFsc2UsJ0RMRUQg5piv5ZCm5a+m5L2c5b6F6KOBIChRLUUxMSnvvJvkvY3omZ/lsIfmlrwgRzIg6YeN57eoIChRLUU1KScpLAogKDYsMSwnSl9TRCcsMTAsMSwnLScsJ1NNRCcsJ3NkX3NvY2tldCcsJ0EnLCdDMjY2NjEzJywnYWN0aXZlJyxmYWxzZSwn5YCZ6YG4IDEvMu+8m+eEoSBDRCDohbPjgIHmnb/pq5ggMS4zMm1t77yb5Y6f5bugIGRyYXdpbmcg5pyq5Y+W5b6XIFEtUDMg5pyq5YeN57WQJyksCiAoNywxLCdKX1NEJywxMSwxLCctJywnU01EJywnc2Rfc29ja2V0JywnQScsJ0M1MDM4MDY5NScsJ2FjdGl2ZScsZmFsc2UsJ+WAmemBuCAyLzLvvJvmnIkgQ0Qg6IWz44CB5p2/6auYIDIuM21t77yb5Y6f5bugIGRyYXdpbmcg5pyq5Y+W5b6XIFEtUDMg5pyq5YeN57WQJyksCiAoOCwxLCdMMScsTlVMTCwxLCcyLjJ1SC8xLjlBJywnMjUyMCcsJ2luZHVjdG9yJywnWCcsTlVMTCwnbm90X2ZvdW5kJyx0cnVlLCdjaGFyZ2VyIOmbu+aEn++8m+aWmeiZn+e8uuWPoyBNLTHvvJtELTE0OCDlm54gQk9NJyksCiAoOSwxLCdRMS9RMicsTlVMTCwyLCctJywnU09ULTIzJywnbW9zZmV0JywnWCcsTlVMTCwnbm90X2ZvdW5kJyx0cnVlLCdBTzM0MDEgY2hhcmdlciDliIfmj5vvvJvmlpnomZ/nvLrlj6MgTS0x77yb5L2N6Jmf5bCH5pa8IEcyIOmHjee3qCBRLUU1JyksCiAoMTAsMSwnSjEnLE5VTEwsMSwnLScsJ1NNRCAxNlAnLCd1c2JfY19yZWNlcHRhY2xlJywnWCcsTlVMTCwnbm90X2ZvdW5kJyx0cnVlLCdVU0ItQyDmr43luqfvvJvmlpnomZ/nvLrlj6MgTS0x77yb5aSW5Z6L6aCIIEcyIOWPluW+lycpLAogKDExLDEsJ0pfQkFUJyxOVUxMLDEsJy0nLCdNWDEuMjUgMlAnLCdiYXR0ZXJ5X2Nvbm5lY3RvcicsJ1gnLE5VTEwsJ25vdF9mb3VuZCcsdHJ1ZSwn5paZ6Jmf57y65Y+jIE0tMScpLAogKDEyLDEsJ1NXMS1TVzQnLE5VTEwsNCwnLScsJy0nLCdzd2l0Y2gnLCdYJyxOVUxMLCdub3RfZm91bmQnLHRydWUsJ0JPT1QvUkVTRVQv5o6D5o+PL+a7keWLlembu+a6kO+8m+aWmeiZn+e8uuWPoyBNLTEnKSwKICgxMywxLCdKX1FMJyxOVUxMLDEsJy0nLCdTTUQgMTJQIDAuNW1tJywnZnBjX3NvY2tldCcsJ1gnLE5VTEwsJ25vdF9mb3VuZCcsdHJ1ZSwnUUwzMzAxTCDmnb/nq6/mjqXpoK3vvJvlg4Xlgb3nt6jomZ8gQzk5MDAwMzY1MjAvQzk5MDAwMDAyMDMg5LiN5Y+v55So77yb5paZ6Jmf57y65Y+jIE0tMScpLAogKDE0LDEsJ0w1JyxOVUxMLDEsJy0nLCdTTUQgNlAgMC41bW0nLCdmcGNfc29ja2V0JywnWCcsTlVMTCwnbm90X2ZvdW5kJyx0cnVlLCfop7jmjqcgRlBDIOW6p++8m+WDheWBvee3qOiZn+S4jeWPr+eUqO+8m0QtMTU2IOW+hSBlbGVjdHJvbmljcyDmlrwgRzIg6KSH5qC4JyksCiAoMTUsMSwnRkZDJyxOVUxMLDEsJzIwMG1tIDEyUCcsJ0ZQQycsJ2ZwY19jYWJsZScsJ1gnLE5VTEwsJ25vdF9mb3VuZCcsdHJ1ZSwnMjAwbW0g5ZCM6Z2i55u06YCjIDEyUC8wLjVtbSBGRkPvvJtwYXJ0X2xvb2t1cCAwIOethu+8m+aWmeiZn+e8uuWPoyBNLTInKSwKICgxNiwxLCdEMS9EMicsTlVMTCwyLCctJywnLScsJ2VzZCcsJ1gnLE5VTEwsJ25vdF9mb3VuZCcsdHJ1ZSwnVVNCLUMgRVNEIEI1ODE5V1PvvJvmlpnomZ/nvLrlj6MgTS0xJyksCiAoMTcsMSwnUjI4L1IyOScsTlVMTCwyLCcxTS8xODBrJywnMDYwMycsJ2ZlZWRiYWNrX2RpdmlkZXInLCdCJyxOVUxMLCd1bmtub3duJyx0cnVlLCdUUFM2MzAyMCBGQiDliIblo5PoqK0gMy4zViAoU0xWUzkxNkkgRXEuMynvvJvlgLzmnInkvp3mk5rkvYbmlpnomZ/mnKrliJfvvJtHMiDoo5zvvJvlsIHoo53lt7Lkvp0gRC0wMDIg5pS5IDA2MDMnKSwKICgxOCwxLCdDMS9DMicsTlVMTCwyLCcxMHVGJywnMDYwMycsJ2J1Y2tfYm9vc3RfY2luJywnQicsTlVMTCwndW5rbm93bicsdHJ1ZSwnVFBTNjMwMjAgQ2luIChkYXRhc2hlZXQp77yb56ym5ZCIIDA2MDMg5pS/562WIEQtMDAyJyksCiAoMTksMSwnQzMvQzQvQzE3JyxOVUxMLDMsJzIydUYnLCcwNjAzJywnYnVja19ib29zdF9jb3V0JywnQicsTlVMTCwndW5rbm93bicsdHJ1ZSwnVFBTNjMwMjAgQ291dCBkYXRhc2hlZXQg6KaB5rGCIDN4MjJ1Ru+8m+espuWQiCAwNjAzIOaUv+etliBELTAwMu+8mzA4MDUg5paZ6JmfIEM0NTc4MyDkuI3lj6/msr/nlKgnKSwKICgyMCwxLCdSNS9SMTEnLE5VTEwsMiwnMjAway8xMDBrIDElJywnMDYwMycsJ2JhdHRlcnlfYWRjX2RpdmlkZXInLCdCJyxOVUxMLCd1bmtub3duJyx0cnVlLCdELTE1MCDlrpjmlrnliIblo5Plj5bku6MgTUFYMTcwNDjvvJvlsIHoo53lvoUgMDYwMyDljJYgKEQtMDAyKScpLAogKDIxLDEsJ1I3L1I2JyxOVUxMLDIsJzgyay8zaycsJzA2MDMnLCdjaGFyZ2VyX2lzZXQnLCdCJyxOVUxMLCd1bmtub3duJyx0cnVlLCdFVEE2MDk4IElTRVQgODJrIC8gU1RBVCAzayDlrpjmlrnlgLzvvJvlsIHoo53lvoUgMDYwMyDljJYgKEQtMDAyKScpCikgQVMgdihpZCxib21fcmV2aXNpb25faWQscmVmZGVzLGNvbXBvbmVudF9pZCxxdHksdmFsdWUscGFja2FnZSxyb2xlLAogICAgICAgdGllcixzdXBwbGllcl9jb2RlLGxpZmVjeWNsZSxpc19wbGFjZWhvbGRlcixub3RlcykKT04gQ09ORkxJQ1QgKGlkKSBETyBOT1RISU5HOwoKU0VMRUNUIHNldHZhbCgnYm9tX2l0ZW1zX2lkX3NlcScsIChTRUxFQ1QgbWF4KGlkKSBGUk9NIGJvbV9pdGVtcykpOwoKLS0gLS0tLS0tLS0tLSBzb3VyY2luZ19nYXBzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gc291cmNpbmdfZ2FwcyAoaWQsIHByb2plY3RfaWQsIGdhcF9rZXksIGRlc2NyaXB0aW9uLCBpbXBhY3QsIG93bmVyLCBzdGF0dXMsIHJhaXNlZF9vbikKU0VMRUNUIGlkLCBwcm9qZWN0X2lkLCBnYXBfa2V5LCBkZXNjcmlwdGlvbiwgaW1wYWN0LCBvd25lciwgc3RhdHVzLCByYWlzZWRfb24KRlJPTSAoVkFMVUVTCiAoMSwxLCdNLTEnLCdVU0ItQyDmr43luqfjgIFKX1FMIDEyUCDluqfjgIFMNSA2UCDluqfjgIFNWDEuMjUg6Zu75rGg5bqn44CBTDEgMjUyMOOAgUFPMzQwMeOAgUVTRCBCNTgxOVdT44CB5oyJ6Y21JywnQk9NIOeEoeazleWumuahiOOAgeaIkOacrOeEoeazleS8sCcsJ0cyJywnb3BlbicsIG5vdygpKSwKICgyLDEsJ00tMicsJzIwMG1tIOWQjOmdouebtOmAoyAxMlAgRkZD77yI5paZ6JmfIDAg562G77yJJywn5o6D56K85qih57WE6YCj5o6l5oiQ5pys77yP5Lqk5pyfJywn5o6h6LO856uvJywnb3BlbicsIG5vdygpKSwKICgzLDEsJ00tMycsJ+mdouadv+aooee1hOWWruiyt+WPr+ihjOaApycsJ+WwiOahiOmHjeWkp+miqOmaqicsJ293bmVyJywnb3BlbicsIG5vdygpKSwKICg0LDEsJ00tNCcsJ1RGLTExMCDlhanmoYjmnKrlh43ntZDvvIhDRCDohbPmnInnhKHjgIHmnb/pq5ggMS4zMiB2cyAyLjNtbe+8iScsJ1NEIOi1sOW7iuWwuuWvuOOAgeadv+iDjOW5s+WPsOmWi+WPoycsJ0cyJywnb3BlbicsIG5vdygpKSwKICg1LDEsJ00tNScsJ0VUQTYwOTgg5YWF6Zu76Zu75rWB77yIVGllciBY77yJJywn5YWF6Zu75pmC6ZaT5Lyw566XJywnRzInLCdvcGVuJywgbm93KCkpLAogKDYsMSwnTS02JywnQ1NUMzUzMCBkYXRhc2hlZXTvvIjkvY3lnYDvvI9JTlQg5qW15oCn77yPcmVzZXQg5pmC5bqP77yJJywn6Z+M6auU6amF5YuVJywnRzInLCdvcGVuJywgbm93KCkpLAogKDcsMSwnTS03Jywn6Zu76Iqv5Z6L6Jmf77yPV2jvvI/lrrnph4/vvI/kv53orbfmnb/ljprluqbvvI/mpbXogLPmlrnlkJEnLCfooovpq5ToiIfnuozoiKonLCdvd25lcicsJ29wZW4nLCBub3coKSksCiAoOCwxLCdNLTgnLCdMNCDluqcgQzkzNDkg6Z2e5a6Y5pa55ZCM5paZ6JmfJywn6Z2i5p2/IEZQQyDlsI3kvY3oiIfnhIrmjqUnLCdHMicsJ29wZW4nLCBub3coKSksCiAoOSwxLCdNLTknLCfmjoPnorzmqKHntYQgUUwzMzAxTCAzRCDlpJblvaInLCfpnaLmnb8v5aSW5q686JC95L2NJywnUkQnLCdvcGVuJywgbm93KCkpLAogKDEwLDEsJ00tMTAnLCfmiYDmnInlhYPku7bkuYvluqvlrZjvvI/llq7lg7nvvI9NT1HvvI/kuqTmnJ/vvIjlhajpg6ggVGllciBY77yJJywn54Sh5Lu75L2V5aCx5YO55Z+656SOJywnb3duZXInLCdvcGVuJywgbm93KCkpCikgQVMgdihpZCxwcm9qZWN0X2lkLGdhcF9rZXksZGVzY3JpcHRpb24saW1wYWN0LG93bmVyLHN0YXR1cyxyYWlzZWRfb24pCk9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKClNFTEVDVCBzZXR2YWwoJ3NvdXJjaW5nX2dhcHNfaWRfc2VxJywgKFNFTEVDVCBtYXgoaWQpIEZST00gc291cmNpbmdfZ2FwcykpOwoKLS0gLS0tLS0tLS0tLSBwb3dlcl9yYWlscyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KSU5TRVJUIElOVE8gcG93ZXJfcmFpbHMgKGlkLCBwcm9qZWN0X2lkLCByYWlsX25hbWUsIHNvdXJjZV9jb21wb25lbnRfaWQsIHZvbHRhZ2Vfbm9tLCBtYXhfY3VycmVudF9hLCBub3RlcykKU0VMRUNUIGlkLCBwcm9qZWN0X2lkLCByYWlsX25hbWUsIHNvdXJjZV9jb21wb25lbnRfaWQ6OmJpZ2ludCwgdm9sdGFnZV9ub20sIG1heF9jdXJyZW50X2EsIG5vdGVzCkZST00gKFZBTFVFUwogKDEsMSwnVkJBVCcsTlVMTCwnMy4wLTQuMlYnLE5VTEwsJzFTIOmLsOmbu++8m+mbu+iKr+Wei+iZn+acquWPluW+lyBNLTcnKSwKICgyLDEsJ1NZU18zVjMnLDMsJzMuM1YnLCcyQScsJ1RQUzYzMDIwIGJ1Y2stYm9vc3Qg6Ly45Ye677ybQ291dCAzeDIydUYgKDA2MDMpJyksCiAoMywxLCdVU0JfNVYnLE5VTEwsJzVWJyxOVUxMLCdVU0ItQyDmr43luqfmlpnomZ/nvLrlj6MgTS0x77ybRVRBNjA5OCDnhKEgcG93ZXItcGF0aCcpLAogKDQsMSwnM1YzX1FSJyxOVUxMLCczLjNWJyxOVUxMLCfmjoPnorzmqKHntYTkvpvpm7vmlK/ot6/vvJtSMzEgMFIg6ZqU6ZuiJyksCiAoNSwxLCczVjNfUEFORUwnLE5VTEwsJzMuM1YnLE5VTEwsJ+mdouadv+S+m+mbu+aUr+i3r++8m1IzMiAwUiDpmpTpm6InKQopIEFTIHYoaWQscHJvamVjdF9pZCxyYWlsX25hbWUsc291cmNlX2NvbXBvbmVudF9pZCx2b2x0YWdlX25vbSxtYXhfY3VycmVudF9hLG5vdGVzKQpPTiBDT05GTElDVCAoaWQpIERPIE5PVEhJTkc7CgpTRUxFQ1Qgc2V0dmFsKCdwb3dlcl9yYWlsc19pZF9zZXEnLCAoU0VMRUNUIG1heChpZCkgRlJPTSBwb3dlcl9yYWlscykpOwoKSU5TRVJUIElOVE8gc2NoZW1hX21pZ3JhdGlvbnModmVyc2lvbikgVkFMVUVTICgnMDAyX3BnX2RhdGFfbG9hZCcpCiAgT04gQ09ORkxJQ1QgKHZlcnNpb24pIERPIE5PVEhJTkc7CgpDT01NSVQ7Cg==
+-- =============================================================
+-- 002_pg_data_load.sql
+-- Data migration: SQLite component_library.db -> PostgreSQL ms7a37
+-- 2026-12-19 / PM (orgarch-pm)
+--
+-- METHOD: CSV export + \copy. The CSV files live in
+--   shared/metadata/pg_export/<table>.csv
+-- and were produced by:
+--   sqlite3 -csv -header shared/metadata/component_library.db \
+--     "SELECT * FROM <table>;" > shared/metadata/pg_export/<table>.csv
+--
+-- The 'id' column is deliberately EXCLUDED: PostgreSQL assigns it
+-- via BIGSERIAL. Foreign keys are remapped afterwards by matching
+-- the natural keys, because the id sequences differ between the
+-- two engines.
+--
+-- IDEMPOTENT: every insert is guarded by ON CONFLICT DO NOTHING
+-- against the natural key, so re-running is safe.
+-- =============================================================
+
+BEGIN;
+
+-- ---------- projects --------------------------------------------
+-- NOTE: explicit id + setval. The sequence may already have been
+-- advanced by an earlier aborted run, so the id is pinned here and
+-- the sequence is reset afterwards. Child tables reference
+-- project_id = 1 by literal, so this MUST stay deterministic.
+INSERT INTO projects (id, project_key, name, status, root_path, created_at, updated_at)
+SELECT id, project_key, name, status, root_path, created_at, updated_at
+FROM (VALUES
+  (1,'esp32s3-barcode-scanner','ESP32-S3 Barcode Scanner','active','projects/esp32s3-barcode-scanner', now(), now())
+) AS v(id,project_key,name,status,root_path,created_at,updated_at)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('projects_id_seq', (SELECT max(id) FROM projects));
+
+-- ---------- manufacturers ----------------------------------------
+INSERT INTO manufacturers (id, name, url)
+SELECT id, name, url FROM (VALUES
+  (1,'Espressif','https://www.espressif.com'),
+  (2,'Analog Devices / Maxim','https://www.analog.com'),
+  (3,'Texas Instruments','https://www.ti.com'),
+  (4,'Samsung Electro-Mechanics','https://www.samsungsem.com'),
+  (5,'Yageo','https://www.yageo.com'),
+  (6,'LCSC','https://www.lcsc.com'),
+  (7,'Coilcraft','https://www.coilcraft.com'),
+  (8,'MDD','https://www.mddchina.com'),
+  (9,'XUNPU','https://www.xunpu.com'),
+  (10,'LCKELEC','https://www.lckelec.com'),
+  (11,'ETA (Everest Semiconductor)','https://www.everest-semi.com')
+) AS v(id,name,url)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('manufacturers_id_seq', (SELECT max(id) FROM manufacturers));
+
+-- ---------- components -------------------------------------------
+INSERT INTO components
+ (id, component_key, manufacturer_id, mpn, description, component_type,
+  package, value, voltage_rating, lifecycle_status, supplier_part_code,
+  mpn_confidence, source_tier, created_at)
+SELECT id, component_key, manufacturer_id, mpn, description, component_type,
+       package, value, voltage_rating, lifecycle_status, supplier_part_code,
+       mpn_confidence, source_tier, created_at
+FROM (VALUES
+ (1,'ESPRESSIF-ESP32-S3-WROOM-1-N16R8',1,'ESP32-S3-WROOM-1-N16R8','Wi-Fi + BLE 5 module, ESP32-S3, 16MB flash / 8MB Octal PSRAM','module','SMD-76P','-','3.3','active','C2913202','confirmed','A', now()),
+ (2,'MAXIM-MAX17048',2,'MAX17048','1S Li-ion battery fuel gauge, I2C','ic','TQFN-12','-','3.6','obsolete','C2682616','confirmed','A', now()),
+ (3,'TI-TPS63020',3,'TPS63020','Buck-boost converter, 1.8-5.5V in, 3.3V/2A out, fixed','ic','VSON-10','-','5.5','unknown','C15483','confirmed','A', now()),
+ (4,'SAMSUNG-CL21A226MAQNNNE',4,'CL21A226MAQNNNE','MLCC 22uF 25V X5R 0603','capacitor','0603','22uF','25V','unknown',NULL,'unknown','unknown', now()),
+ (5,'SAMSUNG-CL10A106MQ8NNNC',4,'CL10A106MQ8NNNC','MLCC 10uF 16V X5R 0603','capacitor','0603','10uF','16V','unknown',NULL,'unknown','unknown', now()),
+ (6,'SAMSUNG-CL10B104KB8NNNC',4,'CL10B104KB8NNNC','MLCC 100nF 50V X7R 0603','capacitor','0603','100nF','50V','unknown',NULL,'unknown','unknown', now()),
+ (7,'ETA-ETA6098D3K',11,'ETA6098D3K','USB Li-ion charger, TDFN-10-EP 3x3, no power-path','ic','TDFN-10-EP','-','6.5','unknown','C3033061','confirmed','A', now()),
+ (8,'COILCRAFT-XFL4020-152MEC',7,'XFL4020-152MEC','Power inductor 1.5uH, Isat 4.1A@10%, DCR 14.4mOhm, 4x4mm','inductor','4020','1.5uH','-','unknown','C3033018','confirmed','A', now()),
+ (9,'MDD-S8050',8,'S8050','NPN transistor, SOT-23','transistor','SOT-23','-','-','unknown','C139514','confirmed','A', now()),
+ (10,'XUNPU-TF-110',9,'TF-110','microSD card socket, side-insert 10P, height 1.32mm, NO card-detection pin','connector','SMD-10P','-','-','unknown','C266613','confirmed','A', now()),
+ (11,'LCKELEC-LCK-TF-110H2309-WLG',10,'LCK-TF-110H2309-WLG','microSD card socket, side-insert 10P, height 2.3mm, HAS card-detection pin','connector','SMD-10P','-','-','unknown','C50380695','confirmed','A', now())
+) AS v(id,component_key,manufacturer_id,mpn,description,component_type,
+       package,value,voltage_rating,lifecycle_status,supplier_part_code,
+       mpn_confidence,source_tier,created_at)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('components_id_seq', (SELECT max(id) FROM components));
+
+-- ---------- documents --------------------------------------------
+INSERT INTO documents
+ (id, doc_key, kind, file_ext, file_path, file_name, mfr, part_number,
+  version_label, doc_date, source_url, sha256, size_bytes, fetched_on,
+  is_current, superseded_by, notes)
+SELECT id, doc_key, kind, file_ext, file_path, file_name, mfr, part_number,
+       version_label, doc_date, source_url, sha256,
+       size_bytes::bigint, fetched_on::date,
+       is_current, superseded_by::bigint, notes
+FROM (VALUES
+ (1,'datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4','datasheet','pdf','shared/reference/datasheets/datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf','datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf','Espressif','ESP32-S3-WROOM-1-N16R8','v1.4',NULL,'https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1n16r8_datasheet_en.pdf',NULL,NULL,NULL,true,NULL,'Module datasheet; 16MB flash / 8MB Octal PSRAM variant'),
+ (2,'datasheet_analog-devices_max17048_slvs','datasheet','pdf','shared/reference/datasheets/datasheet_analog-devices_max17048_slvs.pdf','datasheet_analog-devices_max17048_slvs.pdf','Analog Devices / Maxim','MAX17048','SLVS873',NULL,'https://www.analog.com/media/en/technical-documentation/data-sheets/max17048.pdf',NULL,NULL,NULL,true,NULL,'Battery fuel gauge; true pinout VDD/CTG/CELL/GND/ALRT/QSTRT/SCL/SDA + EP'),
+ (3,'datasheet_ti_tps63020_slvs916i','datasheet','pdf','shared/reference/datasheets/datasheet_ti_tps63020_slvs916i.pdf','datasheet_ti_tps63020_slvs916i.pdf','Texas Instruments','TPS63020','SLVS916I',NULL,'https://www.ti.com/lit/ds/symlink/tps63020.pdf',NULL,NULL,NULL,true,NULL,'Buck-boost; output cap sizing per SLVS916I 8.2.2.3'),
+ (4,'datasheet_samsung_cl21a226maqnnne_r01','datasheet','pdf','shared/reference/datasheets/datasheet_samsung_cl21a226maqnnne_r01.pdf','datasheet_samsung_cl21a226maqnnne_r01.pdf','Samsung Electro-Mechanics','CL21A226MAQNNNE','R01',NULL,'https://product.samsungsem.com/mlcc',NULL,NULL,NULL,true,NULL,'22uF 25V X5R 0603 MLCC; DC-bias derating per Product Manual 2-7.1')
+) AS v(id,doc_key,kind,file_ext,file_path,file_name,mfr,part_number,
+       version_label,doc_date,source_url,sha256,size_bytes,fetched_on,
+       is_current,superseded_by,notes)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('documents_id_seq', (SELECT max(id) FROM documents));
+
+-- ---------- datasheets --------------------------------------------
+INSERT INTO datasheets (id, document_id, component_id, component_version_id, doc_version_label)
+SELECT id, document_id, component_id, component_version_id::bigint, doc_version_label
+FROM (VALUES
+ (1,1,1,NULL,'v1.4'),
+ (2,2,2,NULL,'SLVS873'),
+ (3,3,3,NULL,'SLVS916I'),
+ (4,4,4,NULL,'R01')
+) AS v(id,document_id,component_id,component_version_id,doc_version_label)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('datasheets_id_seq', (SELECT max(id) FROM datasheets));
+
+-- ---------- supplier_parts -----------------------------------------
+INSERT INTO supplier_parts
+ (id, component_id, supplier, supplier_code, supplier_url, is_pseudo, note)
+SELECT id, component_id, supplier, supplier_code, supplier_url, is_pseudo, note
+FROM (VALUES
+ (1,1,'LCSC','C2913202',NULL,false,'Extended Part; 換料費未查'),
+ (2,3,'LCSC','C15483',NULL,false,NULL),
+ (3,2,'LCSC','C2682616',NULL,false,'D-150 已從 BOM 移除'),
+ (4,7,'LCSC','C3033061',NULL,false,'C9900019383 為偽編號不可用'),
+ (5,8,'LCSC','C3033018',NULL,false,'TI 建議之 XFL4020-152ML 本庫無對應'),
+ (6,9,'LCSC','C139514',NULL,false,'韌體關機鎖存用途'),
+ (7,10,'LCSC','C266613',NULL,false,'無 CD 腳；板高 1.32mm；Q-P3 未凍結'),
+ (8,11,'LCSC','C50380695',NULL,false,'有 CD 腳；板高 2.3mm；Q-P3 未凍結')
+) AS v(id,component_id,supplier,supplier_code,supplier_url,is_pseudo,note)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('supplier_parts_id_seq', (SELECT max(id) FROM supplier_parts));
+
+-- ---------- modules ---------------------------------------------------
+INSERT INTO modules (id, module_key, name, revision, description, status, owner_role, source_path, created_at, updated_at)
+SELECT id, module_key, name, revision, description, status, owner_role, source_path, created_at, updated_at
+FROM (VALUES
+ (1,'power.esp32s3_core','ESP32-S3 Core Power Block','v0.1','WROOM-1 supply rails: 3V3 buck-boost + bulk/decoupling per 0603 policy','draft','electronics',NULL, now(), now())
+) AS v(id,module_key,name,revision,description,status,owner_role,source_path,created_at,updated_at)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('modules_id_seq', (SELECT max(id) FROM modules));
+
+-- ---------- module_ports ----------------------------------------------
+INSERT INTO module_ports (id, module_id, port_name, direction, net_type, description)
+SELECT id, module_id, port_name, direction, net_type, description
+FROM (VALUES
+ (1,1,'VIN','in','pwr','Main input (BAT or USB 5V)'),
+ (2,1,'SYS_3V3','out','pwr','System 3.3V rail to module'),
+ (3,1,'GND','bidir','gnd','Ground')
+) AS v(id,module_id,port_name,direction,net_type,description)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('module_ports_id_seq', (SELECT max(id) FROM module_ports));
+
+-- ---------- module_components -------------------------------------------
+INSERT INTO module_components (id, module_id, component_id, refdes, quantity, role, value, notes)
+SELECT id, module_id, component_id, refdes, quantity, role, value, notes
+FROM (VALUES
+ (1,1,4,'C1',1,'bulk','22uF',NULL),
+ (2,1,6,'C2',1,'decoupling','100nF',NULL)
+) AS v(id,module_id,component_id,refdes,quantity,role,value,notes)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('module_components_id_seq', (SELECT max(id) FROM module_components));
+
+-- ---------- project_modules ---------------------------------------------
+INSERT INTO project_modules (id, project_id, module_id, instance_name, module_revision, notes)
+SELECT id, project_id, module_id, instance_name, module_revision, notes
+FROM (VALUES
+ (1,1,1,'U1','v0.1',NULL)
+) AS v(id,project_id,module_id,instance_name,module_revision,notes)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('project_modules_id_seq', (SELECT max(id) FROM project_modules));
+
+-- ---------- bom_revisions -----------------------------------------------
+INSERT INTO bom_revisions (id, project_id, revision, board_name, source_doc, status, created_at)
+SELECT id, project_id, revision, board_name, source_doc, status, created_at
+FROM (VALUES
+ (1,1,'v0.1','main','/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/07_manufacturing/drafts/manufacturing_g1_bom_v0.1_20261212.md','draft', now())
+) AS v(id,project_id,revision,board_name,source_doc,status,created_at)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('bom_revisions_id_seq', (SELECT max(id) FROM bom_revisions));
+
+-- ---------- bom_items ----------------------------------------------------
+INSERT INTO bom_items
+ (id, bom_revision_id, refdes, component_id, qty, value, package, role,
+  tier, supplier_code, lifecycle, is_placeholder, notes)
+SELECT id, bom_revision_id, refdes, component_id::bigint, qty, value, package, role,
+       tier, supplier_code, lifecycle, is_placeholder, notes
+FROM (VALUES
+ (1,1,'U1',1,1,'-','SMD 25.5x18mm','mcu_module','A','C2913202','active',false,'天線在模組內；Extended Part 換料費未查'),
+ (2,1,'U2',3,1,'-','VSON-14-EP 3x4','buck_boost','A','C15483','active',false,'3.3V/2A；距袋投影無 8mm 硬要求'),
+ (3,1,'U3',7,1,'-','TDFN-10-EP 3x3','charger','A','C3033061','active',false,'距袋體投影 >=8.0mm (D-187)；無 power-path；充電電流 Tier X'),
+ (4,1,'L3',8,1,'1.5uH','4020','inductor','A','C3033018','active',false,'Isat 4.1A vs IPEAK 0.833A (裕度 4.9x)'),
+ (5,1,'Q3',9,1,'-','SOT-23','transistor','A','C139514','active',false,'DLED 是否實作待裁 (Q-E11)；位號將於 G2 重編 (Q-E5)'),
+ (6,1,'J_SD',10,1,'-','SMD','sd_socket','A','C266613','active',false,'候選 1/2；無 CD 腳、板高 1.32mm；原廠 drawing 未取得 Q-P3 未凍結'),
+ (7,1,'J_SD',11,1,'-','SMD','sd_socket','A','C50380695','active',false,'候選 2/2；有 CD 腳、板高 2.3mm；原廠 drawing 未取得 Q-P3 未凍結'),
+ (8,1,'L1',NULL,1,'2.2uH/1.9A','2520','inductor','X',NULL,'not_found',true,'charger 電感；料號缺口 M-1；D-148 回 BOM'),
+ (9,1,'Q1/Q2',NULL,2,'-','SOT-23','mosfet','X',NULL,'not_found',true,'AO3401 charger 切換；料號缺口 M-1；位號將於 G2 重編 Q-E5'),
+ (10,1,'J1',NULL,1,'-','SMD 16P','usb_c_receptacle','X',NULL,'not_found',true,'USB-C 母座；料號缺口 M-1；外型須 G2 取得'),
+ (11,1,'J_BAT',NULL,1,'-','MX1.25 2P','battery_connector','X',NULL,'not_found',true,'料號缺口 M-1'),
+ (12,1,'SW1-SW4',NULL,4,'-','-','switch','X',NULL,'not_found',true,'BOOT/RESET/掃描/滑動電源；料號缺口 M-1'),
+ (13,1,'J_QL',NULL,1,'-','SMD 12P 0.5mm','fpc_socket','X',NULL,'not_found',true,'QL3301L 板端接頭；僅偽編號 C9900036520/C9900000203 不可用；料號缺口 M-1'),
+ (14,1,'L5',NULL,1,'-','SMD 6P 0.5mm','fpc_socket','X',NULL,'not_found',true,'觸控 FPC 座；僅偽編號不可用；D-156 待 electronics 於 G2 複核'),
+ (15,1,'FFC',NULL,1,'200mm 12P','FPC','fpc_cable','X',NULL,'not_found',true,'200mm 同面直連 12P/0.5mm FFC；part_lookup 0 筆；料號缺口 M-2'),
+ (16,1,'D1/D2',NULL,2,'-','-','esd','X',NULL,'not_found',true,'USB-C ESD B5819WS；料號缺口 M-1'),
+ (17,1,'R28/R29',NULL,2,'1M/180k','0603','feedback_divider','B',NULL,'unknown',true,'TPS63020 FB 分壓設 3.3V (SLVS916I Eq.3)；值有依據但料號未列；G2 補；封裝已依 D-002 改 0603'),
+ (18,1,'C1/C2',NULL,2,'10uF','0603','buck_boost_cin','B',NULL,'unknown',true,'TPS63020 Cin (datasheet)；符合 0603 政策 D-002'),
+ (19,1,'C3/C4/C17',NULL,3,'22uF','0603','buck_boost_cout','B',NULL,'unknown',true,'TPS63020 Cout datasheet 要求 3x22uF；符合 0603 政策 D-002；0805 料號 C45783 不可沿用'),
+ (20,1,'R5/R11',NULL,2,'200k/100k 1%','0603','battery_adc_divider','B',NULL,'unknown',true,'D-150 官方分壓取代 MAX17048；封裝待 0603 化 (D-002)'),
+ (21,1,'R7/R6',NULL,2,'82k/3k','0603','charger_iset','B',NULL,'unknown',true,'ETA6098 ISET 82k / STAT 3k 官方值；封裝待 0603 化 (D-002)')
+) AS v(id,bom_revision_id,refdes,component_id,qty,value,package,role,
+       tier,supplier_code,lifecycle,is_placeholder,notes)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('bom_items_id_seq', (SELECT max(id) FROM bom_items));
+
+-- ---------- sourcing_gaps -------------------------------------------------
+INSERT INTO sourcing_gaps (id, project_id, gap_key, description, impact, owner, status, raised_on)
+SELECT id, project_id, gap_key, description, impact, owner, status, raised_on
+FROM (VALUES
+ (1,1,'M-1','USB-C 母座、J_QL 12P 座、L5 6P 座、MX1.25 電池座、L1 2520、AO3401、ESD B5819WS、按鍵','BOM 無法定案、成本無法估','G2','open', now()),
+ (2,1,'M-2','200mm 同面直連 12P FFC（料號 0 筆）','掃碼模組連接成本／交期','採購端','open', now()),
+ (3,1,'M-3','面板模組單買可行性','專案重大風險','owner','open', now()),
+ (4,1,'M-4','TF-110 兩案未凍結（CD 腳有無、板高 1.32 vs 2.3mm）','SD 走廊尺寸、板背平台開口','G2','open', now()),
+ (5,1,'M-5','ETA6098 充電電流（Tier X）','充電時間估算','G2','open', now()),
+ (6,1,'M-6','CST3530 datasheet（位址／INT 極性／reset 時序）','韌體驅動','G2','open', now()),
+ (7,1,'M-7','電芯型號／Wh／容量／保護板厚度／極耳方向','袋體與續航','owner','open', now()),
+ (8,1,'M-8','L4 座 C9349 非官方同料號','面板 FPC 對位與焊接','G2','open', now()),
+ (9,1,'M-9','掃碼模組 QL3301L 3D 外形','面板/外殼落位','RD','open', now()),
+ (10,1,'M-10','所有元件之庫存／單價／MOQ／交期（全部 Tier X）','無任何報價基礎','owner','open', now())
+) AS v(id,project_id,gap_key,description,impact,owner,status,raised_on)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('sourcing_gaps_id_seq', (SELECT max(id) FROM sourcing_gaps));
+
+-- ---------- power_rails ------------------------------------------------------
+INSERT INTO power_rails (id, project_id, rail_name, source_component_id, voltage_nom, max_current_a, notes)
+SELECT id, project_id, rail_name, source_component_id::bigint, voltage_nom, max_current_a, notes
+FROM (VALUES
+ (1,1,'VBAT',NULL,'3.0-4.2V',NULL,'1S 鋰電；電芯型號未取得 M-7'),
+ (2,1,'SYS_3V3',3,'3.3V','2A','TPS63020 buck-boost 輸出；Cout 3x22uF (0603)'),
+ (3,1,'USB_5V',NULL,'5V',NULL,'USB-C 母座料號缺口 M-1；ETA6098 無 power-path'),
+ (4,1,'3V3_QR',NULL,'3.3V',NULL,'掃碼模組供電支路；R31 0R 隔離'),
+ (5,1,'3V3_PANEL',NULL,'3.3V',NULL,'面板供電支路；R32 0R 隔離')
+) AS v(id,project_id,rail_name,source_component_id,voltage_nom,max_current_a,notes)
+ON CONFLICT (id) DO NOTHING;
+
+SELECT setval('power_rails_id_seq', (SELECT max(id) FROM power_rails));
+
+INSERT INTO schema_migrations(version) VALUES ('002_pg_data_load')
+  ON CONFLICT (version) DO NOTHING;
+
+COMMIT;

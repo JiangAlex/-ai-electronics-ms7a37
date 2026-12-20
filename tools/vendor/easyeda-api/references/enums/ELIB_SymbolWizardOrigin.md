@@ -1,1 +1,52 @@
-IyBFTElCXF9TeW1ib2xXaXphcmRPcmlnaW4gZW51bQoK56ym5Y+35ZCR5a+855qE5Y6f54K55L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFTElCX1N5bWJvbFdpemFyZE9yaWdpbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQ0VOVEVSCgo8L3RkPjx0ZD4KCmAnY2VudGVyJ2AKCjwvdGQ+PHRkPgoK56ym5Y+35Lit5b+DCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpGSVJTVFxfUElOCgo8L3RkPjx0ZD4KCmAnZmlyc3RQaW4nYAoKPC90ZD48dGQ+CgrnrKzkuIDlvJXohJoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ELIB\_SymbolWizardOrigin enum
+
+符号向导的原点位置
+
+## Signature
+
+```typescript
+enum ELIB_SymbolWizardOrigin
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CENTER
+
+</td><td>
+
+`'center'`
+
+</td><td>
+
+符号中心
+
+</td></tr>
+<tr><td>
+
+FIRST\_PIN
+
+</td><td>
+
+`'firstPin'`
+
+</td><td>
+
+第一引脚
+
+</td></tr>
+</tbody></table>

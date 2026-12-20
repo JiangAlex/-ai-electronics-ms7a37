@@ -1,1 +1,200 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJDaXJjdWl0UmVzdWx0IGludGVyZmFjZQoK55S16Lev5pS+572u57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiQ2lyY3VpdFJlc3VsdApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiVXVpZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkNpcmN1aXRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWunumZheiQveW6k+eahOaooeWdl+W3peeoiyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ3JvdXBJZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkNpcmN1aXRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuacrOasoemTuuWFpeWbvuWFg+eahOWkjeeUqOWbvuWdl+WIhue7hOe8luWPt++8jOWPr+eUqOS6juivhuWIq+WQjOS4gOasoeaUvue9rueUn+aIkOeahOWbvuWFgwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dyb3VwTmFtZV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkNpcmN1aXRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWkjeeUqOWbvuWdl+e7hOWQiOWQje+8jOW9ouWmgiBgPOaooeWdl+WQjT5fPOW6j+WPtz5gPCEtLSAtLT7vvJvmr4/mrKHmlL7nva7pg73liIbphY3mlrDluo/lj7fvvIjkuI7lkIzlkI3mlLnlkI3nmoTluo/lj7fnm7jkupLni6znq4vvvInvvIzlpI3nlKjlkIzkuIDmqKHlnZfkuZ/lkIToh6rmiJDnu4QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYW5kaW5nTGlicmFyeVV1aWRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJDaXJjdWl0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmqKHlnZflrp7pmYXokL3lupPnmoTlupMgVVVJRO+8iOaooeWdl+Wni+e7iOWvvOWFpeW9k+WJjeW3peeoi+W6k++8jOWboOatpOS4uuW3peeoiyBVVUlE77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kdWxlTmFtZV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkNpcmN1aXRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaooeWdl+WQje+8iOiQveW6k+WQjueahOWunumZheWQje+8iQoKYFJFTkFNRWAg5pe25ZCr5paw5aKe55qEIGA85bqP5Y+3PmAg5ZCO57yA77yb5aSN55So5bel56iL5bqT5bey5pyJ5qih5Z2X5pe26L+U5Zue5bel56iL5bqT5Lit55qE5ZCN5a2XCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlSWRzXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiQ2lyY3VpdFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCuacrOasoemTuuWFpeeahOWFqOmDqOWbvuWFgyBJRO+8iOespuWPt+OAgeWvvOe6v+OAgee9kee7nOagh+etvuetie+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjYmJ1dWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYkNpcmN1aXRSZXN1bHQuY2JiVXVpZCBwcm9wZXJ0eQoK5a6e6ZmF6JC95bqT55qE5qih5Z2X5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjYmJVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIGdyb3VwaWQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiQ2lyY3VpdFJlc3VsdC5ncm91cElkIHByb3BlcnR5CgrmnKzmrKHpk7rlhaXlm77lhYPnmoTlpI3nlKjlm77lnZfliIbnu4TnvJblj7fvvIzlj6/nlKjkuo7or4bliKvlkIzkuIDmrKHmlL7nva7nlJ/miJDnmoTlm77lhYMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cElkOiBzdHJpbmc7CmBgYAoKIyMjIGdyb3VwbmFtZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJDaXJjdWl0UmVzdWx0Lmdyb3VwTmFtZSBwcm9wZXJ0eQoK5aSN55So5Zu+5Z2X57uE5ZCI5ZCN77yM5b2i5aaCIGA85qih5Z2X5ZCNPl885bqP5Y+3PmA8IS0tIC0tPu+8m+avj+asoeaUvue9rumDveWIhumFjeaWsOW6j+WPt++8iOS4juWQjOWQjeaUueWQjeeahOW6j+WPt+ebuOS6kueLrOeri++8ie+8jOWkjeeUqOWQjOS4gOaooeWdl+S5n+WQhOiHquaIkOe7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmdyb3VwTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBsYW5kaW5nbGlicmFyeXV1aWQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiQ2lyY3VpdFJlc3VsdC5sYW5kaW5nTGlicmFyeVV1aWQgcHJvcGVydHkKCuaooeWdl+WunumZheiQveW6k+eahOW6kyBVVUlE77yI5qih5Z2X5aeL57uI5a+85YWl5b2T5YmN5bel56iL5bqT77yM5Zug5q2k5Li65bel56iLIFVVSUTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYW5kaW5nTGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbW9kdWxlbmFtZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJDaXJjdWl0UmVzdWx0Lm1vZHVsZU5hbWUgcHJvcGVydHkKCuaooeWdl+WQje+8iOiQveW6k+WQjueahOWunumZheWQje+8iQoKYFJFTkFNRWAg5pe25ZCr5paw5aKe55qEIGA85bqP5Y+3PmAg5ZCO57yA77yb5aSN55So5bel56iL5bqT5bey5pyJ5qih5Z2X5pe26L+U5Zue5bel56iL5bqT5Lit55qE5ZCN5a2XCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kdWxlTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVpZHMKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiQ2lyY3VpdFJlc3VsdC5wcmltaXRpdmVJZHMgcHJvcGVydHkKCuacrOasoemTuuWFpeeahOWFqOmDqOWbvuWFgyBJRO+8iOespuWPt+OAgeWvvOe6v+OAgee9kee7nOagh+etvuetie+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPjsKYGBgCg==
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult interface
+
+电路放置结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentCbbCircuitResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+实际落库的模块工程 UUID
+
+</td></tr>
+<tr><td>
+
+[groupId](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+本次铺入图元的复用图块分组编号，可用于识别同一次放置生成的图元
+
+</td></tr>
+<tr><td>
+
+[groupName](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+复用图块组合名，形如 `<模块名>_<序号>`<!-- -->；每次放置都分配新序号（与同名改名的序号相互独立），复用同一模块也各自成组
+
+</td></tr>
+<tr><td>
+
+[landingLibraryUuid](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+模块实际落库的库 UUID（模块始终导入当前工程库，因此为工程 UUID）
+
+</td></tr>
+<tr><td>
+
+[moduleName](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+模块名（落库后的实际名）
+
+`RENAME` 时含新增的 `<序号>` 后缀；复用工程库已有模块时返回工程库中的名字
+
+</td></tr>
+<tr><td>
+
+[primitiveIds](./ISCH_SourcePrimitiveComponentCbbCircuitResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+本次铺入的全部图元 ID（符号、导线、网络标签等）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.cbbUuid property
+
+实际落库的模块工程 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### groupid
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.groupId property
+
+本次铺入图元的复用图块分组编号，可用于识别同一次放置生成的图元
+
+## Signature
+
+```typescript
+groupId: string;
+```
+
+### groupname
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.groupName property
+
+复用图块组合名，形如 `<模块名>_<序号>`<!-- -->；每次放置都分配新序号（与同名改名的序号相互独立），复用同一模块也各自成组
+
+## Signature
+
+```typescript
+groupName: string;
+```
+
+### landinglibraryuuid
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.landingLibraryUuid property
+
+模块实际落库的库 UUID（模块始终导入当前工程库，因此为工程 UUID）
+
+## Signature
+
+```typescript
+landingLibraryUuid: string;
+```
+
+### modulename
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.moduleName property
+
+模块名（落库后的实际名）
+
+`RENAME` 时含新增的 `<序号>` 后缀；复用工程库已有模块时返回工程库中的名字
+
+## Signature
+
+```typescript
+moduleName: string;
+```
+
+### primitiveids
+
+# ISCH\_SourcePrimitiveComponentCbbCircuitResult.primitiveIds property
+
+本次铺入的全部图元 ID（符号、导线、网络标签等）
+
+## Signature
+
+```typescript
+primitiveIds: Array<string>;
+```

@@ -1,1 +1,116 @@
-IyBFYXN5RURBIOagvOW8jyBTa2lsbArlmInnq4vliJtFREHvvIhFYXN5RURB77yJ5qC85byP5pWw5o2u55Sf5oiQ5oqA6IO977yM5L6bIENsYXVkZSBDb2RlIOetiSBBSSBBZ2VudCDkvb/nlKjjgIIKCuagueaNruexu+Wei+WumuS5ieWSjCBKU09OIFNjaGVtYe+8jOeUn+aIkOespuWQiCBFYXN5RURBIOagvOW8j+eahOWOn+eQhuWbviAvIFBDQiAvIOespuWPtyAvIOWwgeijheaVsOaNru+8jOW5tumAmui/h+WGhee9rumqjOivgeiEmuacrOS/neivgei+k+WHuuagvOW8j+ato+ehruOAggoKIyMg5Yqf6IO954m55oCnCgotICoq5YWo6aKG5Z+f6KaG55uWKirvvJrljp/nkIblm77vvIhTQ0hfUEFHRSAvIFNZTUJPTO+8ieOAgVBDQu+8iFBDQiAvIEZPT1RQUklOVO+8ieOAgemdouadv++8iFBBTkVMIC8gUEFORUxfTElC77yJ44CB5Lu/55yf77yIU0lNVUxBVElPTiAvIFNJTVVMQVRJT05fU0NI77yJ44CB5a2X5L2T44CB6KeE5YiZ5LiO5YWD5pWw5o2u562JIDE0IOS4quaWh+aho+mihuWfnwotICoq5riQ6L+b5byP6LWE5paZ5Yqg6L29KirvvJrnsbvlnovntKLlvJUg4oaSIOaWh+aho+WxgiDihpIg5Zu+5YWD5bGCIOKGkiDnpLrkvovlsYIgLyBKU09OIFNjaGVtYe+8jOaMiemcgOWKoOi9ve+8jOmBv+WFjeS4iuS4i+aWh+eIhueCuAotICoq5YWz6IGU5Zu+5YWD6Ieq5Yqo5o6o5patKirvvJrnlJ/miJDkuLvlm77lhYPml7boh6rliqjmjqjmlq3lubbnlJ/miJDlhbPogZTlm77lhYPvvIjniLblrZDjgIHlrrnlmajmiJDlkZjjgIHlhoXltYznu5PmnoTjgIHlvJXnlKjlhbPogZTvvInvvIzml6DpnIDnlKjmiLflubLpooQKLSAqKuW8uuWItumqjOivgSoq77ya5q+P5qyh55Sf5oiQ5ZCO5b+F6aG76LCD55SoIGB2YWxpZGF0ZS5qc2Ag5qCh6aqM77yMYHZhbGlkOiB0cnVlYCDmiY3lhYHorrjov5Tlm57nu5PmnpwKLSAqKuaVtOaWh+S7tuagoemqjCoq77ya55Sf5oiQL+S/ruaUuSoq5a6M5pW055qEKiogZXByajMg5rqQ56CB5paH5pys5paH5Lu25ZCO77yI5ZCO57yA5LiN6ZmQ77yJ77yM55SoIGBub2RlIHZhbGlkYXRlLXNvdXJjZS5qcyA8ZmlsZT5gIOajgOafpee7k+aehOOAgUpTT07jgIHmlofmoaPlpLTjgIHlv4XloavlrZfmrrXjgIHot6jljp/lrZDlvJXnlKjkuI7miJDnu4TlhbPns7vvvIjpm7bkvp3otZbvvIkKLSAqKuWQjOWQjeWbvuWFg+aMieaWh+aho+exu+Wei+WMuuWIhioq77yaYExJTkVgIOWcqOWOn+eQhuWbvumhteaYr+WvvOe6v+OAgeWcqCBQQ0Ig5piv6LWw57q/77yM5qCh6aqM5pe255SoIGA85paH5qGj57G75Z6LPl885Zu+5YWD5ZCNPmAg5YmN57yA5ZCN5oiWIGAtLWRvY2Ag5oyH5a6aCi0gKiroh6rliqjlrZjmoaMqKu+8mumqjOivgemAmui/h+WQjuS/neWtmOWIsCBgZm9ybWF0L3t0eXBlfV97dGltZXN0YW1wfS50eHRgCgojIyDnm67lvZXnu5PmnoQKCmBgYAplYXN5ZWRhLWZvcm1hdC8K4pSc4pSA4pSAIFNLSUxMLm1kICAgICAgICAgICAgIyBTa2lsbCDkuLvmlofmoaPvvIjmoLjlv4PmtYHnqIvjgIHooYzmlbDmja7moLzlvI/jgIFMTE0g5bel5L2c5rWB77yJCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICMg5pys5paH5Lu2CuKUnOKUgOKUgCB0eXBlcy1pbmRleC5tZCAgICAgICMg5YWo6YOo5Zu+5YWD57G75Z6L57Si5byV77yI5Lit5paH5ZCNIOKGkiDnsbvlnovlkI0g4oaSIOaWh+aho+Wxgui3r+W+hO+8iQrilJzilIDilIAgdmFsaWRhdGUuanMgICAgICAgICAjIOagvOW8j+mqjOivgeiEmuacrO+8iOWfuuS6jiBhanbvvIkK4pSc4pSA4pSAIHZhbGlkYXRlLXNvdXJjZS5qcyAgIyDmlbTmlofku7bmoKHpqozlmajvvIjku7vmhI/lrozmlbTmupDnoIHmlofmnKzmlofku7bvvIzpm7bkvp3otZYgQ0pT77yJCuKUnOKUgOKUgCBwYWNrYWdlLmpzb24gICAgICAgICMg6aqM6K+B6ISa5pys55qE5L6d6LWW5aOw5piO77yIYWp2IC8gYWp2LWZvcm1hdHPvvIkK4pSc4pSA4pSAIHBhY2thZ2UtbG9jay5qc29uICAgIyDkvp3otZbniYjmnKzplIHlrpoK4pSc4pSA4pSAIC5naXRpZ25vcmUgICAgICAgICAgIyDlv73nlaUgbm9kZV9tb2R1bGVzLyDkuI7ov5DooYzml7bnmoQgZm9ybWF0LyDnm67lvZUK4pSc4pSA4pSAIExJQ0VOU0UgICAgICAgICAgICAgIyBNSVQK4pSc4pSA4pSAIGRvY3VtZW50cy8gICAgICAgICAgIyDmlofmoaPlsYLvvJoxNCDkuKrpoobln5/nmoTlm77lhYPntKLlvJUK4pSc4pSA4pSAIHByaW1pdGl2ZXMvICAgICAgICAgIyDlm77lhYPlsYLvvJrmr4/np43lm77lhYPnmoTlrZfmrrXlrprkuYnjgIHnuqbmnZ/jgIHlhbPogZTlm77lhYPor7TmmI4K4pSc4pSA4pSAIGV4YW1wbGVzLyAgICAgICAgICAgIyDnpLrkvovlsYLvvJrnnJ/lrp7moLzlvI/mlbDmja7lj4LogIMK4pSc4pSA4pSAIHNjaGVtYXMvICAgICAgICAgICAgIyBKU09OIFNjaGVtYe+8muWtl+autee6p+e6puadn+WumuS5iQrilJTilIDilIAgZm9ybWF0LyAgICAgICAgICAgICAjIOeUn+aIkOe7k+aenOeahOWtmOaho+ebruW9le+8iOi/kOihjOaXtuWIm+W7uu+8iQpgYGAKCiMjIOWuieijhQoK5o6o6I2Q5LuO5LuT5bqT55qEIFJlbGVhc2Ug5LiL6L295a+55bqU6K+t6KiA55qE5Y6L57yp5YyF77yI5peg6ZyAIGdpdO+8ieOAguS7k+W6k+WcsOWdgO+8mjxodHRwczovL2dpdGh1Yi5jb20vZWFzeWVkYS9lYXN5ZWRhLWZvcm1hdC1za2lsbD4KCnwg6K+t6KiAIHwg5LiL6L29IHwKfC0tLS0tLXwtLS0tLS18Cnwg566A5L2T5Lit5paHIHwgPGh0dHBzOi8vZ2l0aHViLmNvbS9lYXN5ZWRhL2Vhc3llZGEtZm9ybWF0LXNraWxsL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9lYXN5ZWRhLWZvcm1hdC1za2lsbF96aC1jbi56aXA+IHwKfCBFbmdsaXNoIHwgPGh0dHBzOi8vZ2l0aHViLmNvbS9lYXN5ZWRhL2Vhc3llZGEtZm9ybWF0LXNraWxsL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9lYXN5ZWRhLWZvcm1hdC1za2lsbF9lbi56aXA+IHwKCuatpemqpO+8mgoKMS4g5LiL6L295bm26Kej5Y6L77yM5b6X5YiwIGBlYXN5ZWRhLWZvcm1hdC9gIOebruW9lQoyLiDmiorlroPmlL7liLAgQ2xhdWRlIENvZGUg55qE5oqA6IO955uu5b2V77yaCiAgIC0g55So5oi357qn77yIbWFjT1MgLyBMaW51eO+8ie+8mmB+Ly5jbGF1ZGUvc2tpbGxzL2Vhc3llZGEtZm9ybWF0YAogICAtIOeUqOaIt+e6p++8iFdpbmRvd3PvvInvvJpgQzpcVXNlcnNcPOeUqOaIt+WQjT5cLmNsYXVkZVxza2lsbHNcZWFzeWVkYS1mb3JtYXRgCiAgIC0g6aG555uu57qn77yaYDzkvaDnmoTpobnnm64+Ly5jbGF1ZGUvc2tpbGxzL2Vhc3llZGEtZm9ybWF0YAozLiDnm67lvZXlkI3pnIDkuI7mioDog73lkI3kuIDoh7TvvIhgZWFzeWVkYS1mb3JtYXRg77yJ77yM5LiUIGBTS0lMTC5tZGAg5b+F6aG75L2N5LqO6K+l55uu5b2V5qC56YOoCgo+IOW3sue7j+WcqOacrOS7k+W6k+mHjOaXtu+8jOS5n+WPr+S7peebtOaOpeaKiuacrOebruW9leWkjeWItui/h+WOu+W5tumHjeWRveWQjeS4uiBgZWFzeWVkYS1mb3JtYXRg44CCCgojIyMg5a6J6KOF6aqM6K+B5L6d6LWWCgrpqozor4HohJrmnKzkvp3otZYgYGFqdmAg5ZKMIGBhanYtZm9ybWF0c2DvvIzlnKjmioDog73nm67lvZXlhoXmiafooYzvvJoKCmBgYGJhc2gKY2Qgfi8uY2xhdWRlL3NraWxscy9lYXN5ZWRhLWZvcm1hdApucG0gaW5zdGFsbCBhanYgYWp2LWZvcm1hdHMKYGBgCgojIyDkvb/nlKjmlrnms5UKCiMjIyDop6blj5HnpLrkvosKCuS7peS4i+S7u+aEj+aPj+i/sOmDveS8muinpuWPkeacrOaKgOiDve+8mgoKfCDpoobln58gfCDop6blj5Hor63npLrkvosgfAp8LS0tLS0tfC0tLS0tLS0tLS0tfAp8IFBDQiB8IOOAjOeUn+aIkOi/h+WtlOOAjeOAjOa3u+WKoOeEiuebmOOAjeOAjOeUu+S4gOautSBQQ0Ig6LWw57q/44CNIHwKfCDljp/nkIblm74gfCDjgIznlLvlr7znur/nmoTmoLzlvI/jgI3jgIzliJvlu7rmgLvnur/jgI3jgIzmt7vliqDmloflrZfmoIfms6jjgI0gfAp8IOWFg+S7tiB8IOOAjOWIm+W7uueUtemYu+WFg+S7tuOAjeOAjOWIm+W7uueUteWuueWFg+S7tuOAjSB8Cnwg5qC85byP5p+l6K+iIHwg44CM55Sf5oiQIFRCdXMg55qE5qC85byP44CN44CM55Sf5oiQIFRTY2hUZXh0IOeahOagvOW8j+OAjSB8Cnwg6Iux5paHIHwg44CMZ2VuZXJhdGUgdmlhIGZvcm1hdOOAjeOAjGRyYXcgd2lyZeOAjeOAjGFkZCBwYWTjgI0gfAoKIyMjIOmqjOivgeiEmuacrAoKYGBgYmFzaApub2RlIHZhbGlkYXRlLmpzIFstLWRvYyA85paH5qGj57G75Z6LPl0gPHR5cGU+ICc8anNvbi1kYXRhPicKCiMg56S65L6LCm5vZGUgdmFsaWRhdGUuanMgRk9OVCAneyJ3aWR0aCI6NTAsImhlaWdodCI6NDAsInBhdGgiOltbMiw1LCJMIiwyLDM1LDQ4LDM1LDQ4LDUsMiw1XV19JwpgYGAKCi0gYDx0eXBlPmDvvJrlm77lhYPnsbvlnovlkI3vvIjlpoIgYEZPTlRg44CBYExJTkVg44CBYFBBRGDjgIFgVklBYO+8ie+8jOivpuingSBbdHlwZXMtaW5kZXgubWRdKHR5cGVzLWluZGV4Lm1kKQotIGA8anNvbi1kYXRhPmDvvJrlm77lhYPlsZ7mgKcgSlNPTgotIGAtLWRvYyA85paH5qGj57G75Z6LPmDvvJrlj6/pgInvvIzmmL7lvI/mjIflrprmlofmoaPnsbvlnosKCj4gKirlkIzlkI3lm77lhYPlnKjkuI3lkIzmlofmoaPnsbvlnovkuIsgc2NoZW1hIOS4jeWQjCoq77yaYExJTkVgIOWcqOWOn+eQhuWbvumhteaYr+WvvOe6v++8jOWcqCBQQ0Ig5piv6LWw57q/44CCCj4g6Leo5paH5qGj57G75Z6L5qCh6aqM5pe25b+F6aG755SoIGA85paH5qGj57G75Z6LPl885Zu+5YWD5ZCNPmAg5YmN57yA5ZCN77yM5oiW55SoIGAtLWRvY2Ag5oyH5a6a77yaCj4KPiBgYGBiYXNoCj4gbm9kZSB2YWxpZGF0ZS5qcyBQQ0JfTElORSAneyJuZXROYW1lIjoiKzVWIiwuLi59Jwo+IG5vZGUgdmFsaWRhdGUuanMgTElORSAneyJuZXROYW1lIjoiKzVWIiwuLi59JyAtLWRvYyBQQ0IKPiBgYGAKPgo+IOebtOaOpeeUqOijuOWQjeS8muaMiSBgU0NIX1BBR0UgPiBTQ0ggPiBTWU1CT0wgPiBQQ0IgPiDlhbbku5ZgIOeahOS8mOWFiOe6p+ino+aekO+8jOS7heWcqOWOn+eQhuWbvuexu+aWh+aho+S4i+WPr+mdoOOAggoKIyMjIOW3peS9nOa1geeoiwoKYGBgCjEuIOafpeivoui1hOaWmSDihpIgMi4g5qOA5p+l5YWz6IGU5Zu+5YWDIOKGkiAzLiDnlJ/miJDmoLzlvI8g4oaSIDQuIOmqjOivgeagvOW8jyDihpIgNS4g5a2Y5qGjCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDihpMg5aSx6LSlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDkv67lpI3lubbph43or5XvvIjmnIDlpJoz5qyh77yJCmBgYAoK55Sf5oiQ55qE6KGM5pWw5o2u5qC85byP5Li6IGB7dHlwZSwgaWQsIHRpY2tldH18fHvlrp7pmYXmlbDmja59YO+8jOavj+S4quaWh+aho+W/hemhu+S7pSBgRE9DSEVBRGAg5byA5aS077yM5LiU5LuF5ZCr55S75biD55qE5paH5qGj57G75Z6L77yIU0NIX1BBR0UgLyBTWU1CT0wgLyBTSU1VTEFUSU9OIC8gUENCIC8gRk9PVFBSSU5UIC8gUEFORUwgLyBQQU5FTF9MSULvvInmiY3mnIkgYENBTlZBU2Ag6KGM44CC5a6M5pW06KeE5YiZ6KeBIFtTS0lMTC5tZF0oU0tJTEwubWQp44CCCgojIyDorrjlj6/or4EKCltNSVRdKExJQ0VOU0UpCgotLS0K
+# EasyEDA 格式 Skill
+嘉立创EDA（EasyEDA）格式数据生成技能，供 Claude Code 等 AI Agent 使用。
+
+根据类型定义和 JSON Schema，生成符合 EasyEDA 格式的原理图 / PCB / 符号 / 封装数据，并通过内置验证脚本保证输出格式正确。
+
+## 功能特性
+
+- **全领域覆盖**：原理图（SCH_PAGE / SYMBOL）、PCB（PCB / FOOTPRINT）、面板（PANEL / PANEL_LIB）、仿真（SIMULATION / SIMULATION_SCH）、字体、规则与元数据等 14 个文档领域
+- **渐进式资料加载**：类型索引 → 文档层 → 图元层 → 示例层 / JSON Schema，按需加载，避免上下文爆炸
+- **关联图元自动推断**：生成主图元时自动推断并生成关联图元（父子、容器成员、内嵌结构、引用关联），无需用户干预
+- **强制验证**：每次生成后必须调用 `validate.js` 校验，`valid: true` 才允许返回结果
+- **整文件校验**：生成/修改**完整的** eprj3 源码文本文件后（后缀不限），用 `node validate-source.js <file>` 检查结构、JSON、文档头、必填字段、跨原子引用与成组关系（零依赖）
+- **同名图元按文档类型区分**：`LINE` 在原理图页是导线、在 PCB 是走线，校验时用 `<文档类型>_<图元名>` 前缀名或 `--doc` 指定
+- **自动存档**：验证通过后保存到 `format/{type}_{timestamp}.txt`
+
+## 目录结构
+
+```
+easyeda-format/
+├── SKILL.md            # Skill 主文档（核心流程、行数据格式、LLM 工作流）
+├── README.md           # 本文件
+├── types-index.md      # 全部图元类型索引（中文名 → 类型名 → 文档层路径）
+├── validate.js         # 格式验证脚本（基于 ajv）
+├── validate-source.js  # 整文件校验器（任意完整源码文本文件，零依赖 CJS）
+├── package.json        # 验证脚本的依赖声明（ajv / ajv-formats）
+├── package-lock.json   # 依赖版本锁定
+├── .gitignore          # 忽略 node_modules/ 与运行时的 format/ 目录
+├── LICENSE             # MIT
+├── documents/          # 文档层：14 个领域的图元索引
+├── primitives/         # 图元层：每种图元的字段定义、约束、关联图元说明
+├── examples/           # 示例层：真实格式数据参考
+├── schemas/            # JSON Schema：字段级约束定义
+└── format/             # 生成结果的存档目录（运行时创建）
+```
+
+## 安装
+
+推荐从仓库的 Release 下载对应语言的压缩包（无需 git）。仓库地址：<https://github.com/easyeda/easyeda-format-skill>
+
+| 语言 | 下载 |
+|------|------|
+| 简体中文 | <https://github.com/easyeda/easyeda-format-skill/releases/latest/download/easyeda-format-skill_zh-cn.zip> |
+| English | <https://github.com/easyeda/easyeda-format-skill/releases/latest/download/easyeda-format-skill_en.zip> |
+
+步骤：
+
+1. 下载并解压，得到 `easyeda-format/` 目录
+2. 把它放到 Claude Code 的技能目录：
+   - 用户级（macOS / Linux）：`~/.claude/skills/easyeda-format`
+   - 用户级（Windows）：`C:\Users\<用户名>\.claude\skills\easyeda-format`
+   - 项目级：`<你的项目>/.claude/skills/easyeda-format`
+3. 目录名需与技能名一致（`easyeda-format`），且 `SKILL.md` 必须位于该目录根部
+
+> 已经在本仓库里时，也可以直接把本目录复制过去并重命名为 `easyeda-format`。
+
+### 安装验证依赖
+
+验证脚本依赖 `ajv` 和 `ajv-formats`，在技能目录内执行：
+
+```bash
+cd ~/.claude/skills/easyeda-format
+npm install ajv ajv-formats
+```
+
+## 使用方法
+
+### 触发示例
+
+以下任意描述都会触发本技能：
+
+| 领域 | 触发语示例 |
+|------|-----------|
+| PCB | 「生成过孔」「添加焊盘」「画一段 PCB 走线」 |
+| 原理图 | 「画导线的格式」「创建总线」「添加文字标注」 |
+| 元件 | 「创建电阻元件」「创建电容元件」 |
+| 格式查询 | 「生成 TBus 的格式」「生成 TSchText 的格式」 |
+| 英文 | 「generate via format」「draw wire」「add pad」 |
+
+### 验证脚本
+
+```bash
+node validate.js [--doc <文档类型>] <type> '<json-data>'
+
+# 示例
+node validate.js FONT '{"width":50,"height":40,"path":[[2,5,"L",2,35,48,35,48,5,2,5]]}'
+```
+
+- `<type>`：图元类型名（如 `FONT`、`LINE`、`PAD`、`VIA`），详见 [types-index.md](types-index.md)
+- `<json-data>`：图元属性 JSON
+- `--doc <文档类型>`：可选，显式指定文档类型
+
+> **同名图元在不同文档类型下 schema 不同**：`LINE` 在原理图页是导线，在 PCB 是走线。
+> 跨文档类型校验时必须用 `<文档类型>_<图元名>` 前缀名，或用 `--doc` 指定：
+>
+> ```bash
+> node validate.js PCB_LINE '{"netName":"+5V",...}'
+> node validate.js LINE '{"netName":"+5V",...}' --doc PCB
+> ```
+>
+> 直接用裸名会按 `SCH_PAGE > SCH > SYMBOL > PCB > 其他` 的优先级解析，仅在原理图类文档下可靠。
+
+### 工作流程
+
+```
+1. 查询资料 → 2. 检查关联图元 → 3. 生成格式 → 4. 验证格式 → 5. 存档
+                                                    ↓ 失败
+                                              修复并重试（最多3次）
+```
+
+生成的行数据格式为 `{type, id, ticket}||{实际数据}`，每个文档必须以 `DOCHEAD` 开头，且仅含画布的文档类型（SCH_PAGE / SYMBOL / SIMULATION / PCB / FOOTPRINT / PANEL / PANEL_LIB）才有 `CANVAS` 行。完整规则见 [SKILL.md](SKILL.md)。
+
+## 许可证
+
+[MIT](LICENSE)
+
+---

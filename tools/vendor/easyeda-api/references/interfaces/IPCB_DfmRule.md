@@ -1,1 +1,223 @@
-IyBJUENCXF9EZm1SdWxlIGludGVyZmFjZQoKREZNIOinhOWImemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX0RmbVJ1bGUKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NhdGVnb3J5XSguL0lQQ0JfRGZtUnVsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6KeE5YiZ57G75YirCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9ybV0oLi9JUENCX0RmbVJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVjb3JkJmx0O3N0cmluZywgbnVtYmVyIFx8IHN0cmluZyBcfCBib29sZWFuJmd0OwoKPC90ZD48dGQ+Cgrop4TliJnlj4LmlbDplK7lgLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc1NldERlZmF1bHRdKC4vSVBDQl9EZm1SdWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5Li66buY6K6k6K6+572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUENCX0RmbVJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuinhOWImeWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3J1bGVUeXBlXSguL0lQQ0JfRGZtUnVsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6KeE5YiZ57G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd1VuaXQ/XSguL0lQQ0JfRGZtUnVsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmmL7npLrljZXkvY0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bml0P10oLi9JUENCX0RmbVJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljZXkvY0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2F0ZWdvcnkKCiMgSVBDQlxfRGZtUnVsZS5jYXRlZ29yeSBwcm9wZXJ0eQoK6KeE5YiZ57G75YirCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2F0ZWdvcnk6IHN0cmluZzsKYGBgCgojIyMgZm9ybQoKIyBJUENCXF9EZm1SdWxlLmZvcm0gcHJvcGVydHkKCuinhOWImeWPguaVsOmUruWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvcm06IFJlY29yZDxzdHJpbmcsIG51bWJlciB8IHN0cmluZyB8IGJvb2xlYW4+OwpgYGAKCiMjIyBpc3NldGRlZmF1bHQKCiMgSVBDQlxfRGZtUnVsZS5pc1NldERlZmF1bHQgcHJvcGVydHkKCuaYr+WQpuS4uum7mOiupOiuvue9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzU2V0RGVmYXVsdDogYm9vbGVhbjsKYGBgCgojIyMgbmFtZQoKIyBJUENCXF9EZm1SdWxlLm5hbWUgcHJvcGVydHkKCuinhOWImeWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgcnVsZXR5cGUKCiMgSVBDQlxfRGZtUnVsZS5ydWxlVHlwZSBwcm9wZXJ0eQoK6KeE5YiZ57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcnVsZVR5cGU6IHN0cmluZzsKYGBgCgojIyMgc2hvd3VuaXQKCiMgSVBDQlxfRGZtUnVsZS5zaG93VW5pdCBwcm9wZXJ0eQoK5piv5ZCm5pi+56S65Y2V5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd1VuaXQ/OiBib29sZWFuOwpgYGAKCiMjIyB1bml0CgojIElQQ0JcX0RmbVJ1bGUudW5pdCBwcm9wZXJ0eQoK5Y2V5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdW5pdD86IHN0cmluZzsKYGBgCg==
+# IPCB\_DfmRule interface
+
+DFM 规则项
+
+## Signature
+
+```typescript
+interface IPCB_DfmRule
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[category](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则类别
+
+</td></tr>
+<tr><td>
+
+[form](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, number \| string \| boolean&gt;
+
+</td><td>
+
+规则参数键值
+
+</td></tr>
+<tr><td>
+
+[isSetDefault](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否为默认设置
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则名称
+
+</td></tr>
+<tr><td>
+
+[ruleType](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则类型
+
+</td></tr>
+<tr><td>
+
+[showUnit?](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示单位
+
+</td></tr>
+<tr><td>
+
+[unit?](./IPCB_DfmRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 单位
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### category
+
+# IPCB\_DfmRule.category property
+
+规则类别
+
+## Signature
+
+```typescript
+category: string;
+```
+
+### form
+
+# IPCB\_DfmRule.form property
+
+规则参数键值
+
+## Signature
+
+```typescript
+form: Record<string, number | string | boolean>;
+```
+
+### issetdefault
+
+# IPCB\_DfmRule.isSetDefault property
+
+是否为默认设置
+
+## Signature
+
+```typescript
+isSetDefault: boolean;
+```
+
+### name
+
+# IPCB\_DfmRule.name property
+
+规则名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### ruletype
+
+# IPCB\_DfmRule.ruleType property
+
+规则类型
+
+## Signature
+
+```typescript
+ruleType: string;
+```
+
+### showunit
+
+# IPCB\_DfmRule.showUnit property
+
+是否显示单位
+
+## Signature
+
+```typescript
+showUnit?: boolean;
+```
+
+### unit
+
+# IPCB\_DfmRule.unit property
+
+单位
+
+## Signature
+
+```typescript
+unit?: string;
+```

@@ -1,1 +1,15 @@
-IyBUU2NoQ2FudmFzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDQU5WQVMiLCJ0aWNrZXQiOjEsImlkIjoiQ0FOVkFTIn18fHsib3JpZ2luWCI6MCwib3JpZ2luWSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTSU1VTEFUSU9OIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT04ubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OL2NhbnZhcy5tZCkKCg==
+# TSchCanvas 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/canvas.md)
+

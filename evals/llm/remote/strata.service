@@ -1,1 +1,25 @@
-IyB+Ly5jb25maWcvc3lzdGVtZC91c2VyL3N0cmF0YS5zZXJ2aWNlIG9uIHRoZSBHUFUgaG9zdCAoMTAwLjcwLjE2Mi4zNikKIyBTdHJhdGEgMC4xLjc3IHNlcnZpbmcgUXdlbjQtMzVCLUEzQiBVRC1JUTRfWFMgKE9wZW5BSS1jb21wYXRpYmxlIEFQSSksIFRhaWxzY2FsZSBhZGRyZXNzIG9ubHksIEFQSSBrZXkgcmVxdWlyZWQuCiMgU3RhcnRzIGF0IGJvb3Qgd2hlbiBsaW5nZXJpbmcgaXMgZW5hYmxlZDogIHN1ZG8gbG9naW5jdGwgZW5hYmxlLWxpbmdlciBhbGV4X2NoaWFuZwojICAgc3lzdGVtY3RsIC0tdXNlciBzdGF0dXN8cmVzdGFydHxzdG9wIHN0cmF0YSAgICAgIGpvdXJuYWxjdGwgLS11c2VyIC11IHN0cmF0YSAtZgpbVW5pdF0KRGVzY3JpcHRpb249U3RyYXRhIExMTSBzZXJ2ZXIgKFF3ZW40LTM1Qi1BM0IgVUQtSVE0X1hTKSBvbiAxMDAuNzAuMTYyLjM2OjgwODAKQWZ0ZXI9bmV0d29yay1vbmxpbmUudGFyZ2V0CldhbnRzPW5ldHdvcmstb25saW5lLnRhcmdldAoKW1NlcnZpY2VdClR5cGU9c2ltcGxlCldvcmtpbmdEaXJlY3Rvcnk9JWgvc3JjL1N0cmF0YS90ZXJtaW5hbAojIFN0cmF0YSBiaW5kcyBvbmx5IHRoZSBUYWlsc2NhbGUgYWRkcmVzczogd2FpdCB1bnRpbCB0YWlsc2NhbGUwIGhhcyBpdCAodXAgdG8gMyBtaW51dGVzKS4KRXhlY1N0YXJ0UHJlPS9iaW4vYmFzaCAtYyAnZm9yIGkgaW4gJChzZXEgMSA5MCk7IGRvIGlwIC00IC1vIGFkZHIgc2hvdyB0YWlsc2NhbGUwIDI+L2Rldi9udWxsIHwgZ3JlcCAtcSAiIDEwMC43MC4xNjIuMzYvIiAmJiBleGl0IDA7IHNsZWVwIDI7IGRvbmU7IGVjaG8gInRhaWxzY2FsZTAgaGFzIG5vIDEwMC43MC4xNjIuMzYiID4mMjsgZXhpdCAxJwojIFRoZSBrZXkgaXMgcmVhZCBmcm9tIHRoZSA2MDAtbW9kZSBmaWxlIGF0IHN0YXJ0OyBpdCBpcyBub3Qgc3RvcmVkIGluIHRoaXMgdW5pdC4KRXhlY1N0YXJ0PS9iaW4vYmFzaCAtYyAnZXhwb3J0IFNUUkFUQV9BUElfS0VZPSIkKGNhdCAlaC9sbG0vYXBpX2tleSkiOyBleGVjICVoL3N0cmF0YS12ZW52L2Jpbi9weXRob24gc2VydmUvc2VydmVyLnB5IC0tZW5naW5lIHN0cmF0YSAtLWNvbmZpZyAlaC9sbG0vc3RyYXRhLXF3ZW40Lmpzb24gLS1ob3N0IDEwMC43MC4xNjIuMzYgLS1wb3J0IDgwODAnClJlc3RhcnQ9b24tZmFpbHVyZQpSZXN0YXJ0U2VjPTEwCiMgTG9hZGluZyB0aGUgbW9kZWwgdGFrZXMgfjEtMiBtaW51dGVzOyBnaXZlIHRoZSBlbmdpbmUgdGltZSB0byBzdG9wIGNsZWFubHkgdG9vLgpUaW1lb3V0U3RhcnRTZWM9MzAwClRpbWVvdXRTdG9wU2VjPTYwCktpbGxNb2RlPWNvbnRyb2wtZ3JvdXAKCltJbnN0YWxsXQpXYW50ZWRCeT1kZWZhdWx0LnRhcmdldAo=
+# ~/.config/systemd/user/strata.service on the GPU host (100.70.162.36)
+# Strata 0.1.77 serving Qwen4-35B-A3B UD-IQ4_XS (OpenAI-compatible API), Tailscale address only, API key required.
+# Starts at boot when lingering is enabled:  sudo loginctl enable-linger alex_chiang
+#   systemctl --user status|restart|stop strata      journalctl --user -u strata -f
+[Unit]
+Description=Strata LLM server (Qwen4-35B-A3B UD-IQ4_XS) on 100.70.162.36:8080
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/src/Strata/terminal
+# Strata binds only the Tailscale address: wait until tailscale0 has it (up to 3 minutes).
+ExecStartPre=/bin/bash -c 'for i in $(seq 1 90); do ip -4 -o addr show tailscale0 2>/dev/null | grep -q " 100.70.162.36/" && exit 0; sleep 2; done; echo "tailscale0 has no 100.70.162.36" >&2; exit 1'
+# The key is read from the 600-mode file at start; it is not stored in this unit.
+ExecStart=/bin/bash -c 'export STRATA_API_KEY="$(cat %h/llm/api_key)"; exec %h/strata-venv/bin/python serve/server.py --engine strata --config %h/llm/strata-qwen4.json --host 100.70.162.36 --port 8080'
+Restart=on-failure
+RestartSec=10
+# Loading the model takes ~1-2 minutes; give the engine time to stop cleanly too.
+TimeoutStartSec=300
+TimeoutStopSec=60
+KillMode=control-group
+
+[Install]
+WantedBy=default.target

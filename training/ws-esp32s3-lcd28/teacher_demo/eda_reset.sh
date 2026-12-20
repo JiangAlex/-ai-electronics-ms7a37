@@ -1,1 +1,13 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFRlYWNoZXIgb25seTogbWFrZSBzdXJlIE5PIEVhc3lFREEgUHJvIHByb2Nlc3MgaXMgbGVmdCAodHdvIG93bmVyIHByb2Nlc3NlcyA9IEJSSURHRV9OT1RfUkVBRFkpLgojIFJ1biBiZWZvcmUgaGFuZGluZyBFYXN5RURBIHRvIHRoZSBzdHVkZW50IGFuZCBiZWZvcmUgZ3JhZGluZy4gTmV2ZXIgd2hpbGUgdGhlIG93bmVyIGhhcyBhIEdVSSB3aW5kb3cgb3Blbi4KdGltZW91dCAzMCBlYXN5ZWRhLXBybyBzdG9wID4gL2Rldi9udWxsIDI+JjEgPCAvZGV2L251bGwKZm9yIGkgaW4gJChzZXEgMSAxNSk7IGRvCiAgcGlkcz0kKHBzIC1lbyBwaWQ9LGFyZ3M9IHwgYXdrICckMiB+IC9eXC9vcHRcL2FwcHNcL2Vhc3llZGEtcHJvXC9lYXN5ZWRhLXBybyQvICYmICQzIH4gL14tLW93bmVyLyB7cHJpbnQgJDF9JykKICBbIC16ICIkcGlkcyIgXSAmJiBicmVhawogIFsgIiRpIiAtZ2UgNSBdICYmIGtpbGwgJHBpZHMgMj4vZGV2L251bGwKICBbICIkaSIgLWdlIDEwIF0gJiYga2lsbCAtOSAkcGlkcyAyPi9kZXYvbnVsbAogIHNsZWVwIDIKZG9uZQpsZWZ0PSQocHMgLWVvIGFyZ3M9IHwgZ3JlcCAtYyAiXi9vcHQvYXBwcy9lYXN5ZWRhLXByby9lYXN5ZWRhLXBybyIpCmVjaG8gImVhc3llZGEgcHJvY2Vzc2VzIGxlZnQ6ICRsZWZ0Igo=
+#!/usr/bin/env bash
+# Teacher only: make sure NO EasyEDA Pro process is left (two owner processes = BRIDGE_NOT_READY).
+# Run before handing EasyEDA to the student and before grading. Never while the owner has a GUI window open.
+timeout 30 easyeda-pro stop > /dev/null 2>&1 < /dev/null
+for i in $(seq 1 15); do
+  pids=$(ps -eo pid=,args= | awk '$2 ~ /^\/opt\/apps\/easyeda-pro\/easyeda-pro$/ && $3 ~ /^--owner/ {print $1}')
+  [ -z "$pids" ] && break
+  [ "$i" -ge 5 ] && kill $pids 2>/dev/null
+  [ "$i" -ge 10 ] && kill -9 $pids 2>/dev/null
+  sleep 2
+done
+left=$(ps -eo args= | grep -c "^/opt/apps/easyeda-pro/easyeda-pro")
+echo "easyeda processes left: $left"

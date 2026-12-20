@@ -1,1 +1,47 @@
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5rOo6KejCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg57Sg5p2Q6KaB5rGC77yaCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDog7boiq8gICAgICAgICDpmLLngavnrYnnuqfvvJoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg6aKc6ImyIOm7keiJsu+8mwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOerr+WtkCAgICAgIO+8jAogICAgICAgICAgICBDICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWkluWjsyAgICAgICAgIO+8jAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOeUtemVgOimgeaxggogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOerr+WtkCDmjqXop6bljLrplYDph5EgICDvvIznhIrohJrljLrln5/plYDpm74KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOmUoSAgIO+9niAgIO+8jOWFqOmDqOWMuuWfn+eUtemVgOmVjeW6lQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDnlLXmsJTmgKfog73opoHmsYLvvJoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDpop3lrprnlLXmtYEgICAgIOmineWumueUteWOiwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDogJDljovkuqTmtYHnlLXljovmnIDlsI8KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg57ud57yY55S16Zi75pyA5bCPICAgIOasp+WnhgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDmjqXop6bnlLXpmLvmnIDlpKcg5q+r5qynCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg546v5aKD5oCn6IO96KaB5rGCCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5L2/55So546v5aKDICAgIOaRhOawj+W6pu+9niDmkYTmsI/luqYKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg6YOo5Lu26ICQ54Ot54SK5o6l5rip5bqm56ym5ZCIICAg5pGE5rCP5bqmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg772eIOenku+8jCAgIOaRhCDmsI/luqYg56eS6KaB5rGCCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEMgICDkuLogIOmHjeeCuemHj+a1i+WwuuWvuAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5Li6ICDph4/mtYvlsLrlr7gKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDpg6jku7bnrKblkIgKCgoKCiAgICAgICAgICAgICAgICBDICAgICAgICAgICAgICAgICAgICBMQ0sgLSBURiAtIDExMCBIWFhYICAgMDkgLSBXICAgTCAgICBHCgoKICAgICAgICAgICAgICAgICAgICAgICDov57mmZ/mrKMgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg55S16ZWA6KeE5qC8CiAgICAgICAgICAgICAgICAgICAgICAgIExDSyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBH77yaZ29sZCBmbGFzaAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRzHvvJoxVQogICAgICAgICAgICAgICAgICAgICAgIOS6p+WTgeexu+WIqyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBHM++8mjNVCiAgICAgICAgICAgICAgICAgICAgICAgVEY6TUlDUk8gU0QgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIO+8iOS7peatpOaOqOexu++8iQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOWMheijheaWueW8jwogICAgICAgICAgICAgICAgICAgICAgIFNEOlNE5Y2h5bqnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTO+8muWchuebmAoKICAgICAgICAgICAgICAgICAgICDkuqflk4HmtYHmsLTmlpnlj7for4bliKvnoIEgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg5pyJ5p+x5peg5p+xCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFnvvJrmnInmn7EKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgV++8muaXoOafsQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIOS6p+WTgemrmOW6piAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDkuqflk4FQSU7kvY0KICAgICAgICAgICAgICAgICAgICAgICAgICAgSDIz77yaMi4zTU0gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDA577yaOVBJTgoK6KeEIOagvCAgIOaWmSDlj7cKDA==
+                                                      注解
+                                                        素材要求：
+                                                          胶芯         防火等级：
+                                                            颜色 黑色；
+                                                           端子      ，
+            C                                              外壳         ，
+                                                        电镀要求
+                                                           端子 接触区镀金   ，焊脚区域镀雾
+                                                          锡   ～   ，全部区域电镀镍底
+
+                                                           电气性能要求：
+                                                              额定电流     额定电压
+                                                               耐压交流电压最小
+                                                               绝缘电阻最小    欧姆
+                                                               接触电阻最大 毫欧
+                                                           环境性能要求
+                                                              使用环境    摄氏度～ 摄氏度
+                                                               部件耐热焊接温度符合   摄氏度
+                                                              ～ 秒，   摄 氏度 秒要求
+                                                            C   为  重点量测尺寸
+                                                                为  量测尺寸
+                                                           部件符合
+
+
+
+
+                C                    LCK - TF - 110 HXXX   09 - W   L    G
+
+
+                       连晟欣                                                          电镀规格
+                        LCK                                                          G：gold flash
+                                                                                     G1：1U
+                       产品类别                                                          G3：3U
+                       TF:MICRO SD                                                  （以此推类）
+                                                                             包装方式
+                       SD:SD卡座
+                                                                             L：圆盘
+
+                    产品流水料号识别码                                           有柱无柱
+                                                                        Y：有柱
+                                                                        W：无柱
+
+                            产品高度                                           产品PIN位
+                           H23：2.3MM                                      09：9PIN
+
+规 格   料 号
+

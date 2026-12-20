@@ -1,1 +1,250 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSdW4gdGhlIHJlYXNvbmluZyBldmFsIGFnYWluc3QgYW4gT3BlbkFJLWNvbXBhdGlibGUgbGxhbWEtc2VydmVyLgoKICBydW5fZXZhbC5weSBydW4gLS1jb25maWcgUTQtb2ZmIFstLWxpbWl0IDNdIFstLXNldHMgcHJvamVjdCxnc204ayxtYXRoXQogIHJ1bl9ldmFsLnB5IHN1bW1hcml6ZQoKUmVzdWx0czogcmVzdWx0cy88Y29uZmlnPi5qc29ubCAob25lIGxpbmUgcGVyIGl0ZW0sIHJlc3VtYWJsZSkuCkFQSSBrZXk6IExPQ0FMX0xMTV9BUElfS0VZIGZyb20gZW52IG9yIGV2YWxzL2xsbS8uZW52IChuZXZlciBwcmludGVkKS4KIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHN5cwppbXBvcnQgdGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmltcG9ydCByZXF1ZXN0cwppbXBvcnQgeWFtbAoKZnJvbSBncmFkaW5nIGltcG9ydCBncmFkZQoKSEVSRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKUkVTVUxUUyA9IEhFUkUgLyAicmVzdWx0cyIKREVGQVVMVF9CQVNFID0gImh0dHA6Ly8xMDAuNzAuMTYyLjM2OjgwODAvdjEiCgpUSElOSyA9IHsidGVtcGVyYXR1cmUiOiAxLjAsICJ0b3BfcCI6IDAuOTUsICJ0b3BfayI6IDIwLCAibWluX3AiOiAwLjAsICJwcmVzZW5jZV9wZW5hbHR5IjogMC4wfQpOT1RISU5LID0geyJ0ZW1wZXJhdHVyZSI6IDAuNywgInRvcF9wIjogMC44LCAidG9wX2siOiAyMCwgIm1pbl9wIjogMC4wLCAicHJlc2VuY2VfcGVuYWx0eSI6IDEuNX0KIyBRd2VuMy0yNTA3IG9mZmljaWFsOiBJbnN0cnVjdCAwLjcvMC44LzIwLCBUaGlua2luZyAwLjYvMC45NS8yMApRM19USElOSyA9IHsidGVtcGVyYXR1cmUiOiAwLjYsICJ0b3BfcCI6IDAuOTUsICJ0b3BfayI6IDIwLCAibWluX3AiOiAwLjAsICJwcmVzZW5jZV9wZW5hbHR5IjogMC4wfQoKQ09ORklHUyA9IHsKICAgICJRNC1vZmYiOiAgIHsic2VydmUiOiAicXdlbjQiLCAic2FtcGxpbmciOiBOT1RISU5LLCAiZWZmb3J0IjogIm9mZiJ9LAogICAgIlE0LWxvdyI6ICAgeyJzZXJ2ZSI6ICJxd2VuNCIsICJzYW1wbGluZyI6IFRISU5LLCAiZWZmb3J0IjogImxvdyJ9LAogICAgIlE0LWhpZ2giOiAgeyJzZXJ2ZSI6ICJxd2VuNCIsICJzYW1wbGluZyI6IFRISU5LLCAiZWZmb3J0IjogImhpZ2gifSwKICAgICJRMy1JbnN0IjogIHsic2VydmUiOiAicXdlbjMtaW5zdCIsICJzYW1wbGluZyI6IE5PVEhJTkssICJlZmZvcnQiOiBOb25lfSwKICAgICJRMy1UaGluayI6IHsic2VydmUiOiAicXdlbjMtdGhpbmsiLCAic2FtcGxpbmciOiBRM19USElOSywgImVmZm9ydCI6IE5vbmV9LAogICAgIyBRd2VuMy41LTlCIChmaXRzIGZ1bGx5IGluIDggR0IpLiBPZmZpY2lhbDogdGhpbmtpbmcgZ2VuZXJhbCAxLjAvMC45NS8yMC9wcDEuNTsKICAgICMgbm9uLXRoaW5raW5nIHJlYXNvbmluZyB0YXNrcyAxLjAvMC45NS8yMC9wcDEuNS4gVGhpbmtpbmcgaXMgdG9nZ2xlZCBieSBlbmFibGVfdGhpbmtpbmcuCiAgICAiUTM1LXRoaW5rIjogeyJzZXJ2ZSI6ICJxd2VuMzUtOWIiLCAiZWZmb3J0IjogTm9uZSwgImt3YXJncyI6IHsiZW5hYmxlX3RoaW5raW5nIjogVHJ1ZX0sCiAgICAgICAgICAgICAgICAgICJzYW1wbGluZyI6IHsidGVtcGVyYXR1cmUiOiAxLjAsICJ0b3BfcCI6IDAuOTUsICJ0b3BfayI6IDIwLCAibWluX3AiOiAwLjAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAicHJlc2VuY2VfcGVuYWx0eSI6IDEuNX19LAogICAgIlEzNS1vZmYiOiAgIHsic2VydmUiOiAicXdlbjM1LTliIiwgImVmZm9ydCI6IE5vbmUsICJrd2FyZ3MiOiB7ImVuYWJsZV90aGlua2luZyI6IEZhbHNlfSwKICAgICAgICAgICAgICAgICAgInNhbXBsaW5nIjogeyJ0ZW1wZXJhdHVyZSI6IDEuMCwgInRvcF9wIjogMC45NSwgInRvcF9rIjogMjAsICJtaW5fcCI6IDAuMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJwcmVzZW5jZV9wZW5hbHR5IjogMS41fX0sCn0KClNVRkZJWCA9IHsKICAgICJudW1lcmljIjogIlxuXG7oq4vpgJDmraXoqIjnrpfjgILmnIDlvozkuIDooYzlj6rlr6sgYEFOU1dFUjogPOaVuOWtlz5g77yI5LiN6KaB5a+r5Zau5L2N77yJ44CCIiwKICAgICJjaG9pY2UiOiAiXG5cbuiri+iqquaYjueQhueUseOAguacgOW+jOS4gOihjOWPquWvqyBgQU5TV0VSOiA86YG46aCF5a2X5q+NPmDjgIIiLAogICAgImdzbThrIjogIlxuXG5Tb2x2ZSBzdGVwIGJ5IHN0ZXAuIE9uIHRoZSBsYXN0IGxpbmUgd3JpdGUgb25seSBgQU5TV0VSOiA8bnVtYmVyPmAuIiwKICAgICJtYXRoIjogIlxuXG5Tb2x2ZSBzdGVwIGJ5IHN0ZXAuIFB1dCB0aGUgZmluYWwgYW5zd2VyIGluIFxcYm94ZWR7fS4iLAp9CgoKZGVmIGxvYWRfZW52KCk6CiAgICBpZiBvcy5lbnZpcm9uLmdldCgiTE9DQUxfTExNX0FQSV9LRVkiKToKICAgICAgICByZXR1cm4KICAgIGYgPSBIRVJFIC8gIi5lbnYiCiAgICBpZiBmLmV4aXN0cygpOgogICAgICAgIGZvciBsaW5lIGluIGYucmVhZF90ZXh0KCkuc3BsaXRsaW5lcygpOgogICAgICAgICAgICBpZiAiPSIgaW4gbGluZSBhbmQgbm90IGxpbmUubHN0cmlwKCkuc3RhcnRzd2l0aCgiIyIpOgogICAgICAgICAgICAgICAgaywgdiA9IGxpbmUuc3BsaXQoIj0iLCAxKQogICAgICAgICAgICAgICAgb3MuZW52aXJvbi5zZXRkZWZhdWx0KGsuc3RyaXAoKSwgdi5zdHJpcCgpLnN0cmlwKCciJykuc3RyaXAoIiciKSkKCgpkZWYgbG9hZF9pdGVtcyhzZXRzKToKICAgIGl0ZW1zID0gW10KICAgIGlmICJwcm9qZWN0IiBpbiBzZXRzOgogICAgICAgIGRvYyA9IHlhbWwuc2FmZV9sb2FkKChIRVJFIC8gInF1ZXN0aW9uc19wcm9qZWN0LnlhbWwiKS5yZWFkX3RleHQoKSkKICAgICAgICBpdGVtcyArPSBkb2NbInF1ZXN0aW9ucyJdCiAgICBmb3IgbmFtZSwgZm4gaW4gKCgiZ3NtOGsiLCAiZ3NtOGtfMzAuanNvbmwiKSwgKCJtYXRoIiwgIm1hdGg1MDBfMzAuanNvbmwiKSk6CiAgICAgICAgaWYgbmFtZSBpbiBzZXRzOgogICAgICAgICAgICBpdGVtcyArPSBbanNvbi5sb2FkcyhsKSBmb3IgbCBpbiAoSEVSRSAvICJkYXRhIiAvIGZuKS5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkgaWYgbC5zdHJpcCgpXQogICAgcmV0dXJuIGl0ZW1zCgoKZGVmIGJ1aWxkX2JvZHkoY2ZnLCBwcm9tcHQsIG1heF90b2tlbnMpOgogICAgYm9keSA9IHsibW9kZWwiOiAibG9jYWwiLCAibWVzc2FnZXMiOiBbeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IHByb21wdH1dLAogICAgICAgICAgICAibWF4X3Rva2VucyI6IG1heF90b2tlbnMsICJzdHJlYW0iOiBUcnVlLAogICAgICAgICAgICAic3RyZWFtX29wdGlvbnMiOiB7ImluY2x1ZGVfdXNhZ2UiOiBUcnVlfSwgKipjZmdbInNhbXBsaW5nIl19CiAgICBpZiBjZmdbImVmZm9ydCJdIGlzIG5vdCBOb25lOgogICAgICAgIGJvZHlbInJlYXNvbmluZ19lZmZvcnQiXSA9IGNmZ1siZWZmb3J0Il0KICAgICAgICBrdyA9IHsicmVhc29uaW5nX2VmZm9ydCI6IGNmZ1siZWZmb3J0Il19CiAgICAgICAgaWYgY2ZnWyJlZmZvcnQiXSA9PSAib2ZmIjoKICAgICAgICAgICAga3dbImVuYWJsZV90aGlua2luZyJdID0gRmFsc2UKICAgICAgICBib2R5WyJjaGF0X3RlbXBsYXRlX2t3YXJncyJdID0ga3cKICAgIGlmIGNmZy5nZXQoImt3YXJncyIpOgogICAgICAgIGJvZHlbImNoYXRfdGVtcGxhdGVfa3dhcmdzIl0gPSB7Kipib2R5LmdldCgiY2hhdF90ZW1wbGF0ZV9rd2FyZ3MiLCB7fSksICoqY2ZnWyJrd2FyZ3MiXX0KICAgIHJldHVybiBib2R5CgoKZGVmIGNhbGwoYmFzZSwga2V5LCBib2R5LCB0aW1lb3V0KToKICAgICIiIlN0cmVhbSBvbmUgY2hhdCBjb21wbGV0aW9uLiBSZXR1cm5zIGRpY3Qgd2l0aCBjb250ZW50LCByZWFzb25pbmcsIHRpbWluZ3MuIiIiCiAgICB0MCA9IHRpbWUudGltZSgpCiAgICB0dGZ0ID0gTm9uZQogICAgY29udGVudCwgcmVhc29uaW5nID0gW10sIFtdCiAgICB1c2FnZSwgZmluaXNoLCB0aW1pbmdzID0gTm9uZSwgTm9uZSwgTm9uZQogICAgd2l0aCByZXF1ZXN0cy5wb3N0KGYie2Jhc2V9L2NoYXQvY29tcGxldGlvbnMiLCBqc29uPWJvZHksIHN0cmVhbT1UcnVlLCB0aW1lb3V0PXRpbWVvdXQsCiAgICAgICAgICAgICAgICAgICAgICAgaGVhZGVycz17IkF1dGhvcml6YXRpb24iOiBmIkJlYXJlciB7a2V5fSJ9KSBhcyByOgogICAgICAgIHIucmFpc2VfZm9yX3N0YXR1cygpCiAgICAgICAgIyBTcGxpdCBvbiBiIlxuIiBvbmx5OiBzdHIuc3BsaXRsaW5lcygpIGFsc28gYnJlYWtzIG9uIFUrMjAyOC9VKzAwODUgZXRjLiwKICAgICAgICAjIHdoaWNoIGNhbiBhcHBlYXIgaW5zaWRlIHN0cmVhbWVkIEpTT04gc3RyaW5ncy4KICAgICAgICBmb3IgcmF3IGluIHIuaXRlcl9saW5lcyhkZWxpbWl0ZXI9YiJcbiIpOgogICAgICAgICAgICByYXcgPSByYXcuZGVjb2RlKCJ1dGYtOCIpLnN0cmlwKCkKICAgICAgICAgICAgaWYgbm90IHJhdy5zdGFydHN3aXRoKCJkYXRhOiIpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZGF0YSA9IHJhd1s1Ol0uc3RyaXAoKQogICAgICAgICAgICBpZiBkYXRhID09ICJbRE9ORV0iOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgY2h1bmsgPSBqc29uLmxvYWRzKGRhdGEpCiAgICAgICAgICAgIHVzYWdlID0gY2h1bmsuZ2V0KCJ1c2FnZSIpIG9yIHVzYWdlCiAgICAgICAgICAgIHRpbWluZ3MgPSBjaHVuay5nZXQoInRpbWluZ3MiKSBvciB0aW1pbmdzCiAgICAgICAgICAgIGZvciBjaCBpbiBjaHVuay5nZXQoImNob2ljZXMiKSBvciBbXToKICAgICAgICAgICAgICAgIGQgPSBjaC5nZXQoImRlbHRhIikgb3Ige30KICAgICAgICAgICAgICAgIHBpZWNlX3IgPSBkLmdldCgicmVhc29uaW5nX2NvbnRlbnQiKSBvciBkLmdldCgicmVhc29uaW5nIikKICAgICAgICAgICAgICAgIHBpZWNlX2MgPSBkLmdldCgiY29udGVudCIpCiAgICAgICAgICAgICAgICBpZiAocGllY2VfciBvciBwaWVjZV9jKSBhbmQgdHRmdCBpcyBOb25lOgogICAgICAgICAgICAgICAgICAgIHR0ZnQgPSB0aW1lLnRpbWUoKSAtIHQwCiAgICAgICAgICAgICAgICBpZiBwaWVjZV9yOgogICAgICAgICAgICAgICAgICAgIHJlYXNvbmluZy5hcHBlbmQocGllY2VfcikKICAgICAgICAgICAgICAgIGlmIHBpZWNlX2M6CiAgICAgICAgICAgICAgICAgICAgY29udGVudC5hcHBlbmQocGllY2VfYykKICAgICAgICAgICAgICAgIGZpbmlzaCA9IGNoLmdldCgiZmluaXNoX3JlYXNvbiIpIG9yIGZpbmlzaAogICAgcmV0dXJuIHsiY29udGVudCI6ICIiLmpvaW4oY29udGVudCksICJyZWFzb25pbmciOiAiIi5qb2luKHJlYXNvbmluZyksICJ1c2FnZSI6IHVzYWdlLAogICAgICAgICAgICAiZmluaXNoIjogZmluaXNoLCAidGltaW5ncyI6IHRpbWluZ3MsICJ0dGZ0IjogdHRmdCwgImVsYXBzZWQiOiB0aW1lLnRpbWUoKSAtIHQwfQoKCmRlZiByZWFzb25pbmdfdG9rZW5zKHJlcyk6CiAgICAiIiJFc3RpbWF0ZSByZWFzb25pbmcgdG9rZW5zIGJ5IGNoYXJhY3RlciBzaGFyZSBvZiBjb21wbGV0aW9uIHRva2Vucy4iIiIKICAgIGNvbXAgPSAocmVzLmdldCgidXNhZ2UiKSBvciB7fSkuZ2V0KCJjb21wbGV0aW9uX3Rva2VucyIpIG9yIDAKICAgIHIsIGMgPSBsZW4ocmVzWyJyZWFzb25pbmciXSksIGxlbihyZXNbImNvbnRlbnQiXSkKICAgIGlmIHIgKyBjID09IDA6CiAgICAgICAgcmV0dXJuIDAKICAgIHJldHVybiByb3VuZChjb21wICogciAvIChyICsgYykpCgoKZGVmIGNtZF9ydW4oYSk6CiAgICBsb2FkX2VudigpCiAgICBrZXkgPSBvcy5lbnZpcm9uLmdldCgiTE9DQUxfTExNX0FQSV9LRVkiKQogICAgaWYgbm90IGtleToKICAgICAgICBzeXMuZXhpdCgiTE9DQUxfTExNX0FQSV9LRVkgbm90IHNldCAoZXZhbHMvbGxtLy5lbnYpIikKICAgIGNmZyA9IENPTkZJR1NbYS5jb25maWddCiAgICBSRVNVTFRTLm1rZGlyKGV4aXN0X29rPVRydWUpCiAgICBvdXQgPSBSRVNVTFRTIC8gZiJ7YS5jb25maWd9Lmpzb25sIgogICAgZG9uZSA9IHNldCgpCiAgICBpZiBvdXQuZXhpc3RzKCk6CiAgICAgICAgZG9uZSA9IHtqc29uLmxvYWRzKGwpWyJpZCJdIGZvciBsIGluIG91dC5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkgaWYgbC5zdHJpcCgpfQogICAgaXRlbXMgPSBbeCBmb3IgeCBpbiBsb2FkX2l0ZW1zKGEuc2V0cy5zcGxpdCgiLCIpKSBpZiB4WyJpZCJdIG5vdCBpbiBkb25lXQogICAgaWYgYS5saW1pdDoKICAgICAgICBpdGVtcyA9IGl0ZW1zWzphLmxpbWl0XQogICAgcHJpbnQoZiJ7YS5jb25maWd9OiB7bGVuKGl0ZW1zKX0gdG8gcnVuLCB7bGVuKGRvbmUpfSBhbHJlYWR5IGRvbmUiLCBmbHVzaD1UcnVlKQogICAgZm9yIGl0IGluIGl0ZW1zOgogICAgICAgIGJvZHkgPSBidWlsZF9ib2R5KGNmZywgaXRbInF1ZXN0aW9uIl0uc3RyaXAoKSArIFNVRkZJWFtpdFsidHlwZSJdXSwgYS5tYXhfdG9rZW5zKQogICAgICAgIHJlYyA9IHsiaWQiOiBpdFsiaWQiXSwgInR5cGUiOiBpdFsidHlwZSJdLCAiY29uZmlnIjogYS5jb25maWcsICJyZWYiOiBpdFsiYW5zd2VyIl19CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXMgPSBjYWxsKGEuYmFzZSwga2V5LCBib2R5LCBhLnRpbWVvdXQpCiAgICAgICAgICAgIG9rLCBnb3QgPSBncmFkZShpdCwgcmVzWyJjb250ZW50Il0gb3IgcmVzWyJyZWFzb25pbmciXSkKICAgICAgICAgICAgdXNhZ2UgPSByZXNbInVzYWdlIl0gb3Ige30KICAgICAgICAgICAgcmVjLnVwZGF0ZShjb3JyZWN0PWJvb2wob2spLCBleHRyYWN0ZWQ9Z290LCBmaW5pc2g9cmVzWyJmaW5pc2giXSwKICAgICAgICAgICAgICAgICAgICAgICB0cnVuY2F0ZWQ9cmVzWyJmaW5pc2giXSA9PSAibGVuZ3RoIiwKICAgICAgICAgICAgICAgICAgICAgICBwcm9tcHRfdG9rZW5zPXVzYWdlLmdldCgicHJvbXB0X3Rva2VucyIpLAogICAgICAgICAgICAgICAgICAgICAgIGNvbXBsZXRpb25fdG9rZW5zPXVzYWdlLmdldCgiY29tcGxldGlvbl90b2tlbnMiKSwKICAgICAgICAgICAgICAgICAgICAgICByZWFzb25pbmdfdG9rZW5zX2VzdD1yZWFzb25pbmdfdG9rZW5zKHJlcyksCiAgICAgICAgICAgICAgICAgICAgICAgdHRmdF9zPXJlc1sidHRmdCJdLCBlbGFwc2VkX3M9cm91bmQocmVzWyJlbGFwc2VkIl0sIDIpLAogICAgICAgICAgICAgICAgICAgICAgIGdlbl90cHM9KHJlc1sidGltaW5ncyJdIG9yIHt9KS5nZXQoInByZWRpY3RlZF9wZXJfc2Vjb25kIiksCiAgICAgICAgICAgICAgICAgICAgICAgY29udGVudD1yZXNbImNvbnRlbnQiXVstNDAwMDpdLCByZWFzb25pbmdfbGVuPWxlbihyZXNbInJlYXNvbmluZyJdKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIHJlY29yZCBhbmQgY29udGludWU7IHJlcnVuIHBpY2tzIGl0IHVwIGFmdGVyIGRlbGV0aW5nIHRoZSBsaW5lCiAgICAgICAgICAgIHJlYy51cGRhdGUoY29ycmVjdD1GYWxzZSwgZXJyb3I9cmVwcihlKVs6NTAwXSkKICAgICAgICB3aXRoIG91dC5vcGVuKCJhIikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZShqc29uLmR1bXBzKHJlYywgZW5zdXJlX2FzY2lpPUZhbHNlKSArICJcbiIpCiAgICAgICAgcHJpbnQoZiIgIHtpdFsnaWQnXX06IHsnT0sgJyBpZiByZWMuZ2V0KCdjb3JyZWN0JykgZWxzZSAnTkcgJ30gIgogICAgICAgICAgICAgIGYie3JlYy5nZXQoJ2VsYXBzZWRfcycsICctJyl9cyB0b2s9e3JlYy5nZXQoJ2NvbXBsZXRpb25fdG9rZW5zJyl9ICIKICAgICAgICAgICAgICBmInsnVFJVTkMnIGlmIHJlYy5nZXQoJ3RydW5jYXRlZCcpIGVsc2UgJyd9e3JlYy5nZXQoJ2Vycm9yJywgJycpfSIsIGZsdXNoPVRydWUpCgoKZGVmIGNtZF9zdW1tYXJpemUoYSk6CiAgICByb3dzID0gW10KICAgIGZvciBuYW1lIGluIENPTkZJR1M6CiAgICAgICAgZiA9IFJFU1VMVFMgLyBmIntuYW1lfS5qc29ubCIKICAgICAgICBpZiBub3QgZi5leGlzdHMoKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICByZWNzID0gW2pzb24ubG9hZHMobCkgZm9yIGwgaW4gZi5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkgaWYgbC5zdHJpcCgpXQogICAgICAgIGdyb3VwcyA9IHsicHJvamVjdCI6ICgibnVtZXJpYyIsICJjaG9pY2UiKSwgImdzbThrIjogKCJnc204ayIsKSwgIm1hdGgiOiAoIm1hdGgiLCl9CiAgICAgICAgYWNjID0ge30KICAgICAgICBmb3IgZywgdHlwZXMgaW4gZ3JvdXBzLml0ZW1zKCk6CiAgICAgICAgICAgIHN1YiA9IFtyIGZvciByIGluIHJlY3MgaWYgclsidHlwZSJdIGluIHR5cGVzXQogICAgICAgICAgICBhY2NbZ10gPSBmIntzdW0oclsnY29ycmVjdCddIGZvciByIGluIHN1Yil9L3tsZW4oc3ViKX0iIGlmIHN1YiBlbHNlICItIgogICAgICAgIG9rID0gW3IgZm9yIHIgaW4gcmVjcyBpZiAiZXJyb3IiIG5vdCBpbiByXQogICAgICAgIG4gPSBtYXgobGVuKG9rKSwgMSkKICAgICAgICByb3dzLmFwcGVuZChbbmFtZSwgYWNjWyJwcm9qZWN0Il0sIGFjY1siZ3NtOGsiXSwgYWNjWyJtYXRoIl0sCiAgICAgICAgICAgICAgICAgICAgIGYie3N1bShyWydjb3JyZWN0J10gZm9yIHIgaW4gcmVjcyl9L3tsZW4ocmVjcyl9IiwKICAgICAgICAgICAgICAgICAgICAgZiJ7c3VtKHJbJ2VsYXBzZWRfcyddIGZvciByIGluIG9rKSAvIG46LjBmfSIsCiAgICAgICAgICAgICAgICAgICAgIGYie3N1bShyLmdldCgncmVhc29uaW5nX3Rva2Vuc19lc3QnKSBvciAwIGZvciByIGluIG9rKSAvIG46LjBmfSIsCiAgICAgICAgICAgICAgICAgICAgIGYie3N1bShyLmdldCgnY29tcGxldGlvbl90b2tlbnMnKSBvciAwIGZvciByIGluIG9rKSAvIG46LjBmfSIsCiAgICAgICAgICAgICAgICAgICAgIHN0cihzdW0oMSBmb3IgciBpbiByZWNzIGlmIHIuZ2V0KCJ0cnVuY2F0ZWQiKSkpLAogICAgICAgICAgICAgICAgICAgICBzdHIoc3VtKDEgZm9yIHIgaW4gcmVjcyBpZiAiZXJyb3IiIGluIHIpKV0pCiAgICBoZWFkID0gWyLoqK3lrpoiLCAi5bCI5qGI6aGMIiwgIkdTTThLIiwgIk1BVEgtNTAwIiwgIuWQiOioiCIsICLlubPlnYfnp5Iv6aGMIiwgIuW5s+Wdh+aAneiAgyB0b2tlbijkvLApIiwKICAgICAgICAgICAgIuW5s+Wdh+i8uOWHuiB0b2tlbiIsICLmiKrmlrciLCAi6Yyv6KqkIl0KICAgIGxpbmVzID0gWyIjIOaOqOeQhuiDveWKm+W9mee4vSIsICIiLCAifCAiICsgIiB8ICIuam9pbihoZWFkKSArICIgfCIsICJ8IiArICItLS18IiAqIGxlbihoZWFkKV0KICAgIGxpbmVzICs9IFsifCAiICsgIiB8ICIuam9pbihyKSArICIgfCIgZm9yIHIgaW4gcm93c10KICAgIHRleHQgPSAiXG4iLmpvaW4obGluZXMpICsgIlxuIgogICAgKFJFU1VMVFMgLyAiYWNjdXJhY3lfc3VtbWFyeS5tZCIpLndyaXRlX3RleHQodGV4dCkKICAgIHByaW50KHRleHQpCgoKZGVmIGNtZF9yZWdyYWRlKGEpOgogICAgIiIiUmUtc2NvcmUgc3RvcmVkIHJlY29yZHMgd2l0aCB0aGUgY3VycmVudCBncmFkZXIgYW5kIGFuc3dlciBrZXkgKG5vIG1vZGVsIGNhbGxzKS4iIiIKICAgIGl0ZW1zID0ge3hbImlkIl06IHggZm9yIHggaW4gbG9hZF9pdGVtcyhbInByb2plY3QiLCAiZ3NtOGsiLCAibWF0aCJdKX0KICAgIGZvciBuYW1lIGluIENPTkZJR1M6CiAgICAgICAgZiA9IFJFU1VMVFMgLyBmIntuYW1lfS5qc29ubCIKICAgICAgICBpZiBub3QgZi5leGlzdHMoKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICByZWNzID0gW2pzb24ubG9hZHMobCkgZm9yIGwgaW4gZi5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkgaWYgbC5zdHJpcCgpXQogICAgICAgIGNoYW5nZWQgPSAwCiAgICAgICAgZm9yIHIgaW4gcmVjczoKICAgICAgICAgICAgaWYgImVycm9yIiBpbiByIG9yIHIuZ2V0KCJjb250ZW50IikgaXMgTm9uZToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGl0ID0gaXRlbXNbclsiaWQiXV0KICAgICAgICAgICAgb2ssIGdvdCA9IGdyYWRlKGl0LCByWyJjb250ZW50Il0pCiAgICAgICAgICAgIGlmIGJvb2wob2spICE9IHJbImNvcnJlY3QiXSBvciBzdHIoaXRbImFuc3dlciJdKSAhPSBzdHIoclsicmVmIl0pOgogICAgICAgICAgICAgICAgY2hhbmdlZCArPSAxCiAgICAgICAgICAgICAgICBwcmludChmIiAge25hbWV9IHtyWydpZCddfToge3JbJ2NvcnJlY3QnXX0gLT4ge2Jvb2wob2spfSIpCiAgICAgICAgICAgIHIudXBkYXRlKGNvcnJlY3Q9Ym9vbChvayksIGV4dHJhY3RlZD1nb3QsIHJlZj1pdFsiYW5zd2VyIl0pCiAgICAgICAgdG1wID0gZi53aXRoX3N1ZmZpeCgiLnRtcCIpCiAgICAgICAgdG1wLndyaXRlX3RleHQoIiIuam9pbihqc29uLmR1bXBzKHIsIGVuc3VyZV9hc2NpaT1GYWxzZSkgKyAiXG4iIGZvciByIGluIHJlY3MpKQogICAgICAgIHRtcC5yZXBsYWNlKGYpCiAgICAgICAgcHJpbnQoZiJ7bmFtZX06IHtjaGFuZ2VkfSBjaGFuZ2VkIikKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBzdWIgPSBhcC5hZGRfc3VicGFyc2VycyhkZXN0PSJjbWQiLCByZXF1aXJlZD1UcnVlKQogICAgciA9IHN1Yi5hZGRfcGFyc2VyKCJydW4iKQogICAgci5hZGRfYXJndW1lbnQoIi0tY29uZmlnIiwgcmVxdWlyZWQ9VHJ1ZSwgY2hvaWNlcz1DT05GSUdTKQogICAgci5hZGRfYXJndW1lbnQoIi0tYmFzZSIsIGRlZmF1bHQ9b3MuZW52aXJvbi5nZXQoIkxPQ0FMX0xMTV9CQVNFIiwgREVGQVVMVF9CQVNFKSkKICAgIHIuYWRkX2FyZ3VtZW50KCItLXNldHMiLCBkZWZhdWx0PSJwcm9qZWN0LGdzbThrLG1hdGgiKQogICAgci5hZGRfYXJndW1lbnQoIi0tbGltaXQiLCB0eXBlPWludCwgZGVmYXVsdD0wKQogICAgci5hZGRfYXJndW1lbnQoIi0tbWF4LXRva2VucyIsIHR5cGU9aW50LCBkZWZhdWx0PTE2Mzg0KQogICAgci5hZGRfYXJndW1lbnQoIi0tdGltZW91dCIsIHR5cGU9aW50LCBkZWZhdWx0PTM2MDApCiAgICByLnNldF9kZWZhdWx0cyhmbj1jbWRfcnVuKQogICAgcyA9IHN1Yi5hZGRfcGFyc2VyKCJzdW1tYXJpemUiKQogICAgcy5zZXRfZGVmYXVsdHMoZm49Y21kX3N1bW1hcml6ZSkKICAgIGcgPSBzdWIuYWRkX3BhcnNlcigicmVncmFkZSIpCiAgICBnLnNldF9kZWZhdWx0cyhmbj1jbWRfcmVncmFkZSkKICAgIGEgPSBhcC5wYXJzZV9hcmdzKCkKICAgIGEuZm4oYSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Run the reasoning eval against an OpenAI-compatible llama-server.
+
+  run_eval.py run --config Q4-off [--limit 3] [--sets project,gsm8k,math]
+  run_eval.py summarize
+
+Results: results/<config>.jsonl (one line per item, resumable).
+API key: LOCAL_LLM_API_KEY from env or evals/llm/.env (never printed).
+"""
+import argparse
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+import requests
+import yaml
+
+from grading import grade
+
+HERE = Path(__file__).resolve().parent
+RESULTS = HERE / "results"
+DEFAULT_BASE = "http://100.70.162.36:8080/v1"
+
+THINK = {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "presence_penalty": 0.0}
+NOTHINK = {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0, "presence_penalty": 1.5}
+# Qwen3-2507 official: Instruct 0.7/0.8/20, Thinking 0.6/0.95/20
+Q3_THINK = {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "presence_penalty": 0.0}
+
+CONFIGS = {
+    "Q4-off":   {"serve": "qwen4", "sampling": NOTHINK, "effort": "off"},
+    "Q4-low":   {"serve": "qwen4", "sampling": THINK, "effort": "low"},
+    "Q4-high":  {"serve": "qwen4", "sampling": THINK, "effort": "high"},
+    "Q3-Inst":  {"serve": "qwen3-inst", "sampling": NOTHINK, "effort": None},
+    "Q3-Think": {"serve": "qwen3-think", "sampling": Q3_THINK, "effort": None},
+    # Qwen3.5-9B (fits fully in 8 GB). Official: thinking general 1.0/0.95/20/pp1.5;
+    # non-thinking reasoning tasks 1.0/0.95/20/pp1.5. Thinking is toggled by enable_thinking.
+    "Q35-think": {"serve": "qwen35-9b", "effort": None, "kwargs": {"enable_thinking": True},
+                  "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0,
+                               "presence_penalty": 1.5}},
+    "Q35-off":   {"serve": "qwen35-9b", "effort": None, "kwargs": {"enable_thinking": False},
+                  "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0,
+                               "presence_penalty": 1.5}},
+}
+
+SUFFIX = {
+    "numeric": "\n\n請逐步計算。最後一行只寫 `ANSWER: <數字>`（不要寫單位）。",
+    "choice": "\n\n請說明理由。最後一行只寫 `ANSWER: <選項字母>`。",
+    "gsm8k": "\n\nSolve step by step. On the last line write only `ANSWER: <number>`.",
+    "math": "\n\nSolve step by step. Put the final answer in \\boxed{}.",
+}
+
+
+def load_env():
+    if os.environ.get("LOCAL_LLM_API_KEY"):
+        return
+    f = HERE / ".env"
+    if f.exists():
+        for line in f.read_text().splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def load_items(sets):
+    items = []
+    if "project" in sets:
+        doc = yaml.safe_load((HERE / "questions_project.yaml").read_text())
+        items += doc["questions"]
+    for name, fn in (("gsm8k", "gsm8k_30.jsonl"), ("math", "math500_30.jsonl")):
+        if name in sets:
+            items += [json.loads(l) for l in (HERE / "data" / fn).read_text().splitlines() if l.strip()]
+    return items
+
+
+def build_body(cfg, prompt, max_tokens):
+    body = {"model": "local", "messages": [{"role": "user", "content": prompt}],
+            "max_tokens": max_tokens, "stream": True,
+            "stream_options": {"include_usage": True}, **cfg["sampling"]}
+    if cfg["effort"] is not None:
+        body["reasoning_effort"] = cfg["effort"]
+        kw = {"reasoning_effort": cfg["effort"]}
+        if cfg["effort"] == "off":
+            kw["enable_thinking"] = False
+        body["chat_template_kwargs"] = kw
+    if cfg.get("kwargs"):
+        body["chat_template_kwargs"] = {**body.get("chat_template_kwargs", {}), **cfg["kwargs"]}
+    return body
+
+
+def call(base, key, body, timeout):
+    """Stream one chat completion. Returns dict with content, reasoning, timings."""
+    t0 = time.time()
+    ttft = None
+    content, reasoning = [], []
+    usage, finish, timings = None, None, None
+    with requests.post(f"{base}/chat/completions", json=body, stream=True, timeout=timeout,
+                       headers={"Authorization": f"Bearer {key}"}) as r:
+        r.raise_for_status()
+        # Split on b"\n" only: str.splitlines() also breaks on U+2028/U+0085 etc.,
+        # which can appear inside streamed JSON strings.
+        for raw in r.iter_lines(delimiter=b"\n"):
+            raw = raw.decode("utf-8").strip()
+            if not raw.startswith("data:"):
+                continue
+            data = raw[5:].strip()
+            if data == "[DONE]":
+                break
+            chunk = json.loads(data)
+            usage = chunk.get("usage") or usage
+            timings = chunk.get("timings") or timings
+            for ch in chunk.get("choices") or []:
+                d = ch.get("delta") or {}
+                piece_r = d.get("reasoning_content") or d.get("reasoning")
+                piece_c = d.get("content")
+                if (piece_r or piece_c) and ttft is None:
+                    ttft = time.time() - t0
+                if piece_r:
+                    reasoning.append(piece_r)
+                if piece_c:
+                    content.append(piece_c)
+                finish = ch.get("finish_reason") or finish
+    return {"content": "".join(content), "reasoning": "".join(reasoning), "usage": usage,
+            "finish": finish, "timings": timings, "ttft": ttft, "elapsed": time.time() - t0}
+
+
+def reasoning_tokens(res):
+    """Estimate reasoning tokens by character share of completion tokens."""
+    comp = (res.get("usage") or {}).get("completion_tokens") or 0
+    r, c = len(res["reasoning"]), len(res["content"])
+    if r + c == 0:
+        return 0
+    return round(comp * r / (r + c))
+
+
+def cmd_run(a):
+    load_env()
+    key = os.environ.get("LOCAL_LLM_API_KEY")
+    if not key:
+        sys.exit("LOCAL_LLM_API_KEY not set (evals/llm/.env)")
+    cfg = CONFIGS[a.config]
+    RESULTS.mkdir(exist_ok=True)
+    out = RESULTS / f"{a.config}.jsonl"
+    done = set()
+    if out.exists():
+        done = {json.loads(l)["id"] for l in out.read_text().splitlines() if l.strip()}
+    items = [x for x in load_items(a.sets.split(",")) if x["id"] not in done]
+    if a.limit:
+        items = items[:a.limit]
+    print(f"{a.config}: {len(items)} to run, {len(done)} already done", flush=True)
+    for it in items:
+        body = build_body(cfg, it["question"].strip() + SUFFIX[it["type"]], a.max_tokens)
+        rec = {"id": it["id"], "type": it["type"], "config": a.config, "ref": it["answer"]}
+        try:
+            res = call(a.base, key, body, a.timeout)
+            ok, got = grade(it, res["content"] or res["reasoning"])
+            usage = res["usage"] or {}
+            rec.update(correct=bool(ok), extracted=got, finish=res["finish"],
+                       truncated=res["finish"] == "length",
+                       prompt_tokens=usage.get("prompt_tokens"),
+                       completion_tokens=usage.get("completion_tokens"),
+                       reasoning_tokens_est=reasoning_tokens(res),
+                       ttft_s=res["ttft"], elapsed_s=round(res["elapsed"], 2),
+                       gen_tps=(res["timings"] or {}).get("predicted_per_second"),
+                       content=res["content"][-4000:], reasoning_len=len(res["reasoning"]))
+        except Exception as e:  # record and continue; rerun picks it up after deleting the line
+            rec.update(correct=False, error=repr(e)[:500])
+        with out.open("a") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        print(f"  {it['id']}: {'OK ' if rec.get('correct') else 'NG '} "
+              f"{rec.get('elapsed_s', '-')}s tok={rec.get('completion_tokens')} "
+              f"{'TRUNC' if rec.get('truncated') else ''}{rec.get('error', '')}", flush=True)
+
+
+def cmd_summarize(a):
+    rows = []
+    for name in CONFIGS:
+        f = RESULTS / f"{name}.jsonl"
+        if not f.exists():
+            continue
+        recs = [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+        groups = {"project": ("numeric", "choice"), "gsm8k": ("gsm8k",), "math": ("math",)}
+        acc = {}
+        for g, types in groups.items():
+            sub = [r for r in recs if r["type"] in types]
+            acc[g] = f"{sum(r['correct'] for r in sub)}/{len(sub)}" if sub else "-"
+        ok = [r for r in recs if "error" not in r]
+        n = max(len(ok), 1)
+        rows.append([name, acc["project"], acc["gsm8k"], acc["math"],
+                     f"{sum(r['correct'] for r in recs)}/{len(recs)}",
+                     f"{sum(r['elapsed_s'] for r in ok) / n:.0f}",
+                     f"{sum(r.get('reasoning_tokens_est') or 0 for r in ok) / n:.0f}",
+                     f"{sum(r.get('completion_tokens') or 0 for r in ok) / n:.0f}",
+                     str(sum(1 for r in recs if r.get("truncated"))),
+                     str(sum(1 for r in recs if "error" in r))])
+    head = ["設定", "專案題", "GSM8K", "MATH-500", "合計", "平均秒/題", "平均思考 token(估)",
+            "平均輸出 token", "截斷", "錯誤"]
+    lines = ["# 推理能力彙總", "", "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+    lines += ["| " + " | ".join(r) + " |" for r in rows]
+    text = "\n".join(lines) + "\n"
+    (RESULTS / "accuracy_summary.md").write_text(text)
+    print(text)
+
+
+def cmd_regrade(a):
+    """Re-score stored records with the current grader and answer key (no model calls)."""
+    items = {x["id"]: x for x in load_items(["project", "gsm8k", "math"])}
+    for name in CONFIGS:
+        f = RESULTS / f"{name}.jsonl"
+        if not f.exists():
+            continue
+        recs = [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+        changed = 0
+        for r in recs:
+            if "error" in r or r.get("content") is None:
+                continue
+            it = items[r["id"]]
+            ok, got = grade(it, r["content"])
+            if bool(ok) != r["correct"] or str(it["answer"]) != str(r["ref"]):
+                changed += 1
+                print(f"  {name} {r['id']}: {r['correct']} -> {bool(ok)}")
+            r.update(correct=bool(ok), extracted=got, ref=it["answer"])
+        tmp = f.with_suffix(".tmp")
+        tmp.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs))
+        tmp.replace(f)
+        print(f"{name}: {changed} changed")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run")
+    r.add_argument("--config", required=True, choices=CONFIGS)
+    r.add_argument("--base", default=os.environ.get("LOCAL_LLM_BASE", DEFAULT_BASE))
+    r.add_argument("--sets", default="project,gsm8k,math")
+    r.add_argument("--limit", type=int, default=0)
+    r.add_argument("--max-tokens", type=int, default=16384)
+    r.add_argument("--timeout", type=int, default=3600)
+    r.set_defaults(fn=cmd_run)
+    s = sub.add_parser("summarize")
+    s.set_defaults(fn=cmd_summarize)
+    g = sub.add_parser("regrade")
+    g.set_defaults(fn=cmd_regrade)
+    a = ap.parse_args()
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()

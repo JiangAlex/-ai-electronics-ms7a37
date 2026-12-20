@@ -1,1 +1,61 @@
-IyBJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudFBhcmFtcyBpbnRlcmZhY2UKCuaWh+aho+S4gOiHtOaAp+etieW+heWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UGFyYW1zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClt0aW1lb3V0TXM/XSguL0lTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmgLvotoXml7bvvIjmr6vnp5LvvInvvIzpu5jorqQgYDYwMDAwYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB0aW1lb3V0bXMKCiMgSVNDSFxfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRQYXJhbXMudGltZW91dE1zIHByb3BlcnR5CgrmgLvotoXml7bvvIjmr6vnp5LvvInvvIzpu5jorqQgYDYwMDAwYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpbWVvdXRNcz86IG51bWJlcjsKYGBgCg==
+# ISCH\_DocumentWaitForAllDocsConsistentParams interface
+
+文档一致性等待参数
+
+## Signature
+
+```typescript
+interface ISCH_DocumentWaitForAllDocsConsistentParams
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[timeoutMs?](./ISCH_DocumentWaitForAllDocsConsistentParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 总超时（毫秒），默认 `60000`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### timeoutms
+
+# ISCH\_DocumentWaitForAllDocsConsistentParams.timeoutMs property
+
+总超时（毫秒），默认 `60000`
+
+## Signature
+
+```typescript
+timeoutMs?: number;
+```

@@ -1,1 +1,27 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJuYW1lIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi562J6ZW/57uE5ZCN56ewIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJzb3J0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5o6S5bqPIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJwYWRzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi54SK55uY5a+55pWw57uE77yaKirmr4/pobnmmK/jgIzkuIDlr7njgI3nhIrnm5gqKu+8iOS4jeaYr+WNleS4queEiuebmO+8ie+8jOS4pOS4quS4suaehOaIkOi/meS4gOWvueetiemVv+WFs+ezu+eahOS4pOerr+OAglxuXG7mr4/kuKrkuLLnmoTmoLzlvI/mmK8gKipg5L2N5Y+3Oue8luWPt2AqKu+8jOS+i++8mmBbXCJVMToxXCIsXCJVMjoxXCJdYCDooajnpLogVTEg55qEIDEg6ISa5LiOIFUyIOeahCAxIOiEmuetiemVv+OAgiIsCiAgICAgICJ0eXBlIjogImFycmF5IiwKICAgICAgIml0ZW1zIjogewogICAgICAgICJ0eXBlIjogImFycmF5IgogICAgICB9CiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAibmFtZSIsCiAgICAic29ydCIsCiAgICAicGFkcyIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLnrYnplb/nu4Rcblxu562J6ZW/5YiG5p6Q55qEKirliIbnu4TljZXkvY0qKu+8jOS4gOihjOS4gOadoe+8iGB0eXBlOlwiRVFMRU5fR1JQXCJg77yJ77ya5oqK6Iul5bmyKirlr7nnhIrnm5gqKuWjsOaYjuS4ulxu44CM6LWw57q/6ZW/5bqm6KaB55u4562J44CN55qE5LiA57uE77yM5biD57q/5pe25o2u5q2k5YGa6ZW/5bqm5Yy56YWN44CCXG5cbumFjeWvueWFs+ezu+WFqOWcqCBgcGFkc2Ag6YeM77yMKirmr4/pobnmmK/kuIDlr7kqKueEiuebmO+8jOeUqCBg5L2N5Y+3Oue8luWPt2Ag5Lmm5YaZ44CCXG5cbuKaoO+4jyDlroMqKuS4jeaYr+eUu+W4g+S4iueahOWbvuW9oioq77yI5rKh5pyJ5bGC44CB5Z2Q5qCH6L+Z5Lqb5a2X5q6177yJ77yM5Y+q5piv5LiA5Lu9562J6ZW/5YWz57O755qE55m76K6w6KGo44CCXG5cbmlkIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInvvIzlvaLmgIHop4EgYFRFbGVtZW50SWRg44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "name": {
+      "description": "等长组名称",
+      "type": "string"
+    },
+    "sort": {
+      "description": "排序",
+      "type": "number"
+    },
+    "pads": {
+      "description": "焊盘对数组：**每项是「一对」焊盘**（不是单个焊盘），两个串构成这一对等长关系的两端。\n\n每个串的格式是 **`位号:编号`**，例：`[\"U1:1\",\"U2:1\"]` 表示 U1 的 1 脚与 U2 的 1 脚等长。",
+      "type": "array",
+      "items": {
+        "type": "array"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "sort",
+    "pads"
+  ],
+  "description": "等长组\n\n等长分析的**分组单位**，一行一条（`type:\"EQLEN_GRP\"`）：把若干**对焊盘**声明为\n「走线长度要相等」的一组，布线时据此做长度匹配。\n\n配对关系全在 `pads` 里，**每项是一对**焊盘，用 `位号:编号` 书写。\n\n⚠️ 它**不是画布上的图形**（没有层、坐标这些字段），只是一份等长关系的登记表。\n\nid 由编辑器生成（随机 16 位十六进制），形态见 `TElementId`。"
+}

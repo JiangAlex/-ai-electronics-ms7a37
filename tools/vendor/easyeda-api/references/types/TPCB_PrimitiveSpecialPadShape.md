@@ -1,1 +1,20 @@
-IyBUUENCXF9QcmltaXRpdmVTcGVjaWFsUGFkU2hhcGUgdHlwZQoKU3BlY2lhbCBwYWQgc2hhcGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlIFRQQ0JfUHJpbWl0aXZlU3BlY2lhbFBhZFNoYXBlID0gQXJyYXk8W251bWJlciwgbnVtYmVyLCBUUENCX1ByaW1pdGl2ZVBhZFNoYXBlXT47CmBgYAojIyBSZWZlcmVuY2VzCgpbVFBDQlxfUHJpbWl0aXZlUGFkU2hhcGVdKC4vVFBDQl9QcmltaXRpdmVQYWRTaGFwZS5tZCkKCiMjIFJlbWFya3MKCmBBcnJheTxbc3RhcnRMYXllciwgZW5kTGF5ZXIsIFRQQ0JfUHJpbWl0aXZlUGFkU2hhcGVdPmAKCi0gYHtudW1iZXJ9YCBgc3RhcnRMYXllcmAgLSBTdGFydCBsYXllcgoKLSBge251bWJlcn1gIGBlbmRMYXllcmAgLSBFbmQgbGF5ZXI=
+# TPCB\_PrimitiveSpecialPadShape type
+
+Special pad shape
+
+## Signature
+
+```typescript
+type TPCB_PrimitiveSpecialPadShape = Array<[number, number, TPCB_PrimitivePadShape]>;
+```
+## References
+
+[TPCB\_PrimitivePadShape](./TPCB_PrimitivePadShape.md)
+
+## Remarks
+
+`Array<[startLayer, endLayer, TPCB_PrimitivePadShape]>`
+
+- `{number}` `startLayer` - Start layer
+
+- `{number}` `endLayer` - End layer

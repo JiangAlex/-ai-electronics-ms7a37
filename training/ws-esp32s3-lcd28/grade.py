@@ -1,1 +1,61 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHcmFkZSBhIHN0dWRlbnQncyBuZXRsaXN0IGFnYWluc3QgdGhlIFdhdmVzaGFyZSBhbnN3ZXIga2V5LgoKICBncmFkZS5weSA8Y2hlY2sub3V0Lmpzb24+IDxkZXNpZ25hdG9yPiBbPGRlc2lnbmF0b3I+IC4uLl0KCk5ldHMgYXJlIGNvbXBhcmVkIGJ5IGNvbm5lY3Rpdml0eSwgbm90IGJ5IG5hbWU6IHR3byBwaW5zIG11c3Qgc2hhcmUgYSBuZXQgaW4gdGhlCnN0dWRlbnQncyBkcmF3aW5nIGV4YWN0bHkgd2hlbiB0aGV5IHNoYXJlIGEgbmV0IGluIHRoZSBhbnN3ZXIga2V5IChuZXQgbmFtZXMgbWF5CmRpZmZlciwgZS5nLiBWQ0MgdnMgVkJVUykuIE5ldCBuYW1lcyB0aGF0IGRpZmZlciBhcmUgcmVwb3J0ZWQgYXMgbm90ZXMuCiIiIgppbXBvcnQganNvbiwgc3lzLCBjb2xsZWN0aW9ucwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKS0VZID0ganNvbi5sb2FkcygoUGF0aChfX2ZpbGVfXykucGFyZW50IC8gInJlZmVyZW5jZSIgLyAiYW5zd2VyX2tleS5qc29uIikucmVhZF90ZXh0KCkpCm91dCA9IGpzb24ubG9hZHMoUGF0aChzeXMuYXJndlsxXSkucmVhZF90ZXh0KCkpCnZhbCA9IG91dC5nZXQoInZhbHVlIiwgb3V0KQpyYXcgPSB2YWxbInBpbk5ldHMiXQpyZWZzID0gc3lzLmFyZ3ZbMjpdCmlmIHJlZnMgPT0gWyJBTEwiXTogICMgZXZlcnkgZ3JhZGVkIGNvbXBvbmVudCBvbiB0aGUgcGFnZSBzbyBmYXIKICAgIHJlZnMgPSBzb3J0ZWQoe2sucnNwbGl0KCItIiwgMSlbMF0gZm9yIGsgaW4gcmF3fSAmIHNldChLRVlbImNvbXBvbmVudHMiXSkpCiMgRWFzeUVEQSBwaW4gbnVtYmVycyAtPiBXYXZlc2hhcmUgcGluIG51bWJlcnMgd2hlcmUgdGhlIHN5bWJvbHMgZGlmZmVyIChyZWZlcmVuY2UvcGluX21hcC5qc29uLAojIG1hZGUgYnkgdGVhY2hlcl9kZW1vL2dlbl9sZXNzb25zLnB5KS4gbnVsbCA9IHBhZCBub3QgaW4gdGhlIG9mZmljaWFsIG5ldGxpc3QgKG5vdCBncmFkZWQpLgpNQVBfRklMRSA9IFBhdGgoX19maWxlX18pLnBhcmVudCAvICJyZWZlcmVuY2UiIC8gInBpbl9tYXAuanNvbiIKUElOX01BUCA9IGpzb24ubG9hZHMoTUFQX0ZJTEUucmVhZF90ZXh0KCkpIGlmIE1BUF9GSUxFLmV4aXN0cygpIGVsc2Uge30Kc3R1ZGVudCwgbWFwX2Vycm9ycyA9IHt9LCBbXQpmb3IgaywgbmV0IGluIHJhdy5pdGVtcygpOgogICAgcmVmLCBwaW4gPSBrLnNwbGl0KCItIiwgMSkgaWYgIi0iIGluIGsgZWxzZSAoaywgIiIpCiAgICBtID0gUElOX01BUC5nZXQocmVmLCB7fSkKICAgIGFucyA9IG1bcGluXSBpZiBwaW4gaW4gbSBlbHNlIHBpbgogICAgaWYgYW5zIGlzIE5vbmU6CiAgICAgICAgY29udGludWUKICAgIGtleSA9IGYie3JlZn0te2Fuc30iCiAgICBpZiBrZXkgaW4gc3R1ZGVudCBhbmQgc3R1ZGVudFtrZXldICE9IG5ldDoKICAgICAgICBtYXBfZXJyb3JzLmFwcGVuZChmIntrZXl977yaRWFzeUVEQSDkuIrlsI3mh4nnmoTlub7mlK/ohbPmjqXliLDkuI3lkIzntrLot68ge3NvcnRlZCh7c3R1ZGVudFtrZXldLCBuZXR9KX0iKQogICAgc3R1ZGVudC5zZXRkZWZhdWx0KGtleSwgbmV0KQp3YW50X3BpbnMgPSBbcCBmb3IgciBpbiByZWZzIGZvciBwIGluIEtFWVsiY29tcG9uZW50cyJdW3JdXQprZXkgPSB7cDogS0VZWyJwaW5fdG9fbmV0Il1bcF0gZm9yIHAgaW4gd2FudF9waW5zfQpuYyA9IHtwIGZvciBwIGluIHdhbnRfcGlucyBpZiBrZXlbcF0uc3RhcnRzd2l0aCgiTmV0IikgYW5kIGxlbihLRVlbIm5ldHMiXVtrZXlbcF1dKSA9PSAxfQplcnJvcnMsIG5vdGVzID0gbGlzdChtYXBfZXJyb3JzKSwgW10KbWlzc2luZyA9IFtwIGZvciBwIGluIHdhbnRfcGlucyBpZiBwIG5vdCBpbiBzdHVkZW50IGFuZCBwIG5vdCBpbiBuY10KaWYgbWlzc2luZzogZXJyb3JzLmFwcGVuZChmIue8uuWwkeaOpeiFs++8iOWFg+S7tuaykuaUvuaIluS9jeiZn+mMr++8ie+8mnttaXNzaW5nfSIpCmZvciBwIGluIHNvcnRlZChuYyk6CiAgICBzID0gc3R1ZGVudC5nZXQocCkKICAgIGlmIHMgYW5kIGFueShxICE9IHAgYW5kIHN0dWRlbnQuZ2V0KHEpID09IHMgZm9yIHEgaW4gc3R1ZGVudCk6IGVycm9ycy5hcHBlbmQoZiJ7cH0g5oeJ6Kmy56m65o6l77yITkPvvInvvIzljbvmjqXliLAge3N9IikKIyBjb25uZWN0aXZpdHk6IGdyb3VwIHBpbnMgb2YgdGhlc2UgcmVmcyBieSBrZXkgbmV0IGFuZCBieSBzdHVkZW50IG5ldAprZyA9IGNvbGxlY3Rpb25zLmRlZmF1bHRkaWN0KHNldCk7IHNnID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3Qoc2V0KQpmb3IgcCBpbiB3YW50X3BpbnM6CiAgICBpZiBwIGluIG5jIG9yIHAgbm90IGluIHN0dWRlbnQ6IGNvbnRpbnVlCiAgICBpZiBub3Qgc3R1ZGVudFtwXToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3B9IOaykuacieaOpee3mu+8iOaomea6luetlOahiO+8mntrZXlbcF1977yJIik7IGNvbnRpbnVlCiAgICBrZ1trZXlbcF1dLmFkZChwKTsgc2dbc3R1ZGVudFtwXV0uYWRkKHApCmZvciBrbmV0LCBwaW5zIGluIGtnLml0ZW1zKCk6CiAgICBzbmV0cyA9IHtzdHVkZW50W3BdIGZvciBwIGluIHBpbnN9CiAgICBpZiBsZW4oc25ldHMpID4gMTogZXJyb3JzLmFwcGVuZChmIue2sui3ryB7a25ldH0g6KKr5ouG5oiQIHtzb3J0ZWQoc25ldHMpfe+8mntzb3J0ZWQocGlucyl9IikKZm9yIHNuZXQsIHBpbnMgaW4gc2cuaXRlbXMoKToKICAgIGtuZXRzID0ge2tleVtwXSBmb3IgcCBpbiBwaW5zfQogICAgaWYgbGVuKGtuZXRzKSA+IDE6IGVycm9ycy5hcHBlbmQoZiLnn63ot6/vvJp7c25ldH0g5oqK5LiN5ZCM57ay6Lev5o6l5Zyo5LiA6LW3IHtzb3J0ZWQoa25ldHMpfe+8mntzb3J0ZWQocGlucyl9IikKICAgIGVsaWYgc25ldCAhPSBuZXh0KGl0ZXIoa25ldHMpKTogbm90ZXMuYXBwZW5kKGYi57ay6Lev5ZCN56ixIHtzbmV0fSDiiaAg5qiZ5rqW562U5qGIIHtuZXh0KGl0ZXIoa25ldHMpKX0iKQplcmMgPSB2YWwuZ2V0KCJlcmNMaXN0IikKcHJpbnQoanNvbi5kdW1wcyh7InJlZnMiOiByZWZzLCAicGluc19jaGVja2VkIjogbGVuKHdhbnRfcGlucyksICJuY19waW5zIjogc29ydGVkKG5jKSwKICAgICAgICAgICAgICAgICAgImVycm9ycyI6IGVycm9ycywgIm5vdGVzIjogc29ydGVkKHNldChub3RlcykpLCAicGFzcyI6IG5vdCBlcnJvcnMsCiAgICAgICAgICAgICAgICAgICJlcmNfcGFzcyI6IHZhbC5nZXQoImVyY1Bhc3MiKSwKICAgICAgICAgICAgICAgICAgImVyY19pdGVtcyI6IGxlbihlcmMpIGlmIGlzaW5zdGFuY2UoZXJjLCBsaXN0KSBlbHNlIGVyY30sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpKQo=
+#!/usr/bin/env python3
+"""Grade a student's netlist against the Waveshare answer key.
+
+  grade.py <check.out.json> <designator> [<designator> ...]
+
+Nets are compared by connectivity, not by name: two pins must share a net in the
+student's drawing exactly when they share a net in the answer key (net names may
+differ, e.g. VCC vs VBUS). Net names that differ are reported as notes.
+"""
+import json, sys, collections
+from pathlib import Path
+KEY = json.loads((Path(__file__).parent / "reference" / "answer_key.json").read_text())
+out = json.loads(Path(sys.argv[1]).read_text())
+val = out.get("value", out)
+raw = val["pinNets"]
+refs = sys.argv[2:]
+if refs == ["ALL"]:  # every graded component on the page so far
+    refs = sorted({k.rsplit("-", 1)[0] for k in raw} & set(KEY["components"]))
+# EasyEDA pin numbers -> Waveshare pin numbers where the symbols differ (reference/pin_map.json,
+# made by teacher_demo/gen_lessons.py). null = pad not in the official netlist (not graded).
+MAP_FILE = Path(__file__).parent / "reference" / "pin_map.json"
+PIN_MAP = json.loads(MAP_FILE.read_text()) if MAP_FILE.exists() else {}
+student, map_errors = {}, []
+for k, net in raw.items():
+    ref, pin = k.split("-", 1) if "-" in k else (k, "")
+    m = PIN_MAP.get(ref, {})
+    ans = m[pin] if pin in m else pin
+    if ans is None:
+        continue
+    key = f"{ref}-{ans}"
+    if key in student and student[key] != net:
+        map_errors.append(f"{key}：EasyEDA 上對應的幾支腳接到不同網路 {sorted({student[key], net})}")
+    student.setdefault(key, net)
+want_pins = [p for r in refs for p in KEY["components"][r]]
+key = {p: KEY["pin_to_net"][p] for p in want_pins}
+nc = {p for p in want_pins if key[p].startswith("Net") and len(KEY["nets"][key[p]]) == 1}
+errors, notes = list(map_errors), []
+missing = [p for p in want_pins if p not in student and p not in nc]
+if missing: errors.append(f"缺少接腳（元件沒放或位號錯）：{missing}")
+for p in sorted(nc):
+    s = student.get(p)
+    if s and any(q != p and student.get(q) == s for q in student): errors.append(f"{p} 應該空接（NC），卻接到 {s}")
+# connectivity: group pins of these refs by key net and by student net
+kg = collections.defaultdict(set); sg = collections.defaultdict(set)
+for p in want_pins:
+    if p in nc or p not in student: continue
+    if not student[p]:
+        errors.append(f"{p} 沒有接線（標準答案：{key[p]}）"); continue
+    kg[key[p]].add(p); sg[student[p]].add(p)
+for knet, pins in kg.items():
+    snets = {student[p] for p in pins}
+    if len(snets) > 1: errors.append(f"網路 {knet} 被拆成 {sorted(snets)}：{sorted(pins)}")
+for snet, pins in sg.items():
+    knets = {key[p] for p in pins}
+    if len(knets) > 1: errors.append(f"短路：{snet} 把不同網路接在一起 {sorted(knets)}：{sorted(pins)}")
+    elif snet != next(iter(knets)): notes.append(f"網路名稱 {snet} ≠ 標準答案 {next(iter(knets))}")
+erc = val.get("ercList")
+print(json.dumps({"refs": refs, "pins_checked": len(want_pins), "nc_pins": sorted(nc),
+                  "errors": errors, "notes": sorted(set(notes)), "pass": not errors,
+                  "erc_pass": val.get("ercPass"),
+                  "erc_items": len(erc) if isinstance(erc, list) else erc}, ensure_ascii=False, indent=1))

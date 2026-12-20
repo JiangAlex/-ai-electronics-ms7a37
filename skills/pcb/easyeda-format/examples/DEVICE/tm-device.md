@@ -1,1 +1,15 @@
-IyBUTURldmljZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTUVUQSIsInRpY2tldCI6MjgsImlkIjoiTUVUQSJ9fHx7InRpdGxlIjoiRHJhd2luZy1TeW1ib2xfQTQiLCJ0YWdzIjpbXSwic291cmNlIjoiYmM2NzYxODRlYzk3NDhkN2IzNzJhZDU0Mzk4MjQwM2F8MDgxOWYwNWM0ZWVmNGM3MWFjZTkwZDgyMmE5OTBlODciLCJpbWFnZXMiOlsiIl0sImF0dHJpYnV0ZXMiOnsiTmFtZSI6IiIsIkNvbG9yIjoiIiwiV2lkdGgiOiIxMTcwIiwiQm9yZGVyIjoiMSIsIkRyYXdlZCI6IiIsIkhlaWdodCI6IjgyNSIsIlN5bWJvbCI6IjhjNTEzYTE3MTNhMjcwZmMiLCJDb21wYW55IjoiSkxDRURBIiwiVmVyc2lvbiI6IlYxLjAiLCJAUGFnZSBObyI6IiIsIlJldmlld2VkIjoiIiwiUGFnZSBTaXplIjoiQTQiLCJAUGFnZSBOYW1lIjoiIiwiQEJvYXJkIE5hbWUiOiIiLCJAUGFnZSBDb3VudCI6IiIsIkJsYWRlIFdpZHRoIjoiMTAiLCJEZXNjcmlwdGlvbiI6IiIsIlBhcnQgTnVtYmVyIjoiIiwiVGl0bGUgQmxvY2siOiIxIiwiQENyZWF0ZSBEYXRlIjoiIiwiQENyZWF0ZSBUaW1lIjoiIiwiQFVwZGF0ZSBEYXRlIjoiIiwiQFVwZGF0ZSBUaW1lIjoiIiwiUmVnaW9uIFN0YXJ0IjoiMSIsIkBQcm9qZWN0IE5hbWUiOiIiLCJYIFJlZ2lvbiBDb3VudCI6IjYiLCJZIFJlZ2lvbiBDb3VudCI6IjQiLCJAU2NoZW1hdGljIE5hbWUiOiIiLCJUaXRsZSBCbG9jayBQb3NpdGlvbiI6IjMifX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBERVZJQ0Ug5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvREVWSUNFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvREVWSUNFL21ldGEubWQpCgo=
+# TMDevice 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":28,"id":"META"}||{"title":"Drawing-Symbol_A4","tags":[],"source":"bc676184ec9748d7b372ad543982403a|0819f05c4eef4c71ace90d822a990e87","images":[""],"attributes":{"Name":"","Color":"","Width":"1170","Border":"1","Drawed":"","Height":"825","Symbol":"8c513a1713a270fc","Company":"JLCEDA","Version":"V1.0","@Page No":"","Reviewed":"","Page Size":"A4","@Page Name":"","@Board Name":"","@Page Count":"","Blade Width":"10","Description":"","Part Number":"","Title Block":"1","@Create Date":"","@Create Time":"","@Update Date":"","@Update Time":"","Region Start":"1","@Project Name":"","X Region Count":"6","Y Region Count":"4","@Schematic Name":"","Title Block Position":"3"}}
+```
+
+## 返回文档
+
+- [返回 DEVICE 汇总](../../documents/DEVICE.md)
+- [查看图元定义](../../primitives/DEVICE/meta.md)
+

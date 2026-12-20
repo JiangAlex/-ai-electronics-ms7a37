@@ -1,1 +1,15 @@
-IyBUUGNiU2hlbGxFbnRpdHkg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlNIRUxMX0VOVElUWSIsInRpY2tldCI6MTM0LCJpZCI6IjMwN2I5YWQ2YjMyYjY4NGUifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibGF5ZXJJZCI6NTMsImRlcHRoIjo1OTAuNTUsInN0cm9rZVdpZHRoIjowLjIsInBhdGgiOltbIlIiLC05NzgwLC0zMjYwLDE4MjUsMjUwMCwwLDBdXSwibG9ja2VkIjpmYWxzZSwidHlwZSI6IlNMT1QiLCJzbG90T3B0aW9ucyI6W10sInJlZnMiOlsiNzk1MDk1NWM2OTg1MTcyOSJdLCJ6SW5kZXgiOm51bGx9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC9zaGVsbF9lbnRpdHkubWQpCgo=
+# TPcbShellEntity 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"SHELL_ENTITY","ticket":134,"id":"307b9ad6b32b684e"}||{"partitionId":"","groupId":"0","layerId":53,"depth":590.55,"strokeWidth":0.2,"path":[["R",-9780,-3260,1825,2500,0,0]],"locked":false,"type":"SLOT","slotOptions":[],"refs":["7950955c69851729"],"zIndex":null}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/shell_entity.md)
+

@@ -1,1 +1,412 @@
-IyBJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZyBpbnRlcmZhY2UKCuWFiei/veWFiea6kOmFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1JheVRyYWNlckxpZ2h0Q29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjYW1lcmFWaXNpYmxlP10oLi9JUENCX1JheVRyYWNlckxpZ2h0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOebuOacuuWPr+ingQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Nhc3RTaGFkb3c/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5oqV5bCE6Zi05b2xCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sb3I/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpopzoibIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjb2xvck1hcD9dKC4vSVBDQl9SYXlUcmFjZXJMaWdodENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOminOiJsui0tOWbvuWQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGU/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmlsZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWJ5rqQ6LS05Zu+5paH5Lu2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGlkZVJlbmRlcj9dKC4vSVBDQl9SYXlUcmFjZXJMaWdodENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmuLLmn5Pml7bpmpDol48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltub3JtYWxpemU/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5b2S5LiA5YyWCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcG9zaXRpb24/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgeD86IG51bWJlcjsgeT86IG51bWJlcjsgej86IG51bWJlciBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcG93ZXI/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlip/njocKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYXlWaXNpYmlsaXR5RGlmZnVzZT9dKC4vSVBDQl9SYXlUcmFjZXJMaWdodENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhYnnur/lj6/op4HmgKct5ryr5Y+N5bCECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmF5VmlzaWJpbGl0eUdsb3NzeT9dKC4vSVBDQl9SYXlUcmFjZXJMaWdodENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhYnnur/lj6/op4HmgKct5YWJ5rO9Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRlP10oLi9JUENCX1JheVRyYWNlckxpZ2h0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IHg/OiBudW1iZXI7IHk/OiBudW1iZXI7IHo/OiBudW1iZXIgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NpemU/XSguL0lQQ0JfUmF5VHJhY2VyTGlnaHRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgd2lkdGg/OiBudW1iZXI7IGhlaWdodD86IG51bWJlciBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bC65a+4Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ByZWFkP10oLi9JUENCX1JheVRyYWNlckxpZ2h0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5omp5pWj6KeSCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNhbWVyYXZpc2libGUKCiMgSVBDQlxfUmF5VHJhY2VyTGlnaHRDb25maWcuY2FtZXJhVmlzaWJsZSBwcm9wZXJ0eQoK55u45py65Y+v6KeBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2FtZXJhVmlzaWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIGNhc3RzaGFkb3cKCiMgSVBDQlxfUmF5VHJhY2VyTGlnaHRDb25maWcuY2FzdFNoYWRvdyBwcm9wZXJ0eQoK5piv5ZCm5oqV5bCE6Zi05b2xCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2FzdFNoYWRvdz86IGJvb2xlYW47CmBgYAoKIyMjIGNvbG9yCgojIElQQ0JcX1JheVRyYWNlckxpZ2h0Q29uZmlnLmNvbG9yIHByb3BlcnR5CgrpopzoibIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZzsKYGBgCgojIyMgY29sb3JtYXAKCiMgSVBDQlxfUmF5VHJhY2VyTGlnaHRDb25maWcuY29sb3JNYXAgcHJvcGVydHkKCuminOiJsui0tOWbvuWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbG9yTWFwPzogc3RyaW5nOwpgYGAKCiMjIyBmaWxlCgojIElQQ0JcX1JheVRyYWNlckxpZ2h0Q29uZmlnLmZpbGUgcHJvcGVydHkKCuWFiea6kOi0tOWbvuaWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGU/OiBGaWxlOwpgYGAKCiMjIyBoaWRlcmVuZGVyCgojIElQQ0JcX1JheVRyYWNlckxpZ2h0Q29uZmlnLmhpZGVSZW5kZXIgcHJvcGVydHkKCua4suafk+aXtumakOiXjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhpZGVSZW5kZXI/OiBib29sZWFuOwpgYGAKCiMjIyBub3JtYWxpemUKCiMgSVBDQlxfUmF5VHJhY2VyTGlnaHRDb25maWcubm9ybWFsaXplIHByb3BlcnR5CgrmmK/lkKblvZLkuIDljJYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApub3JtYWxpemU/OiBib29sZWFuOwpgYGAKCiMjIyBwb3NpdGlvbgoKIyBJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZy5wb3NpdGlvbiBwcm9wZXJ0eQoK5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcG9zaXRpb24/OiB7IHg/OiBudW1iZXI7IHk/OiBudW1iZXI7IHo/OiBudW1iZXIgfTsKYGBgCgojIyMgcG93ZXIKCiMgSVBDQlxfUmF5VHJhY2VyTGlnaHRDb25maWcucG93ZXIgcHJvcGVydHkKCuWKn+eOhwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBvd2VyPzogbnVtYmVyOwpgYGAKCiMjIyByYXl2aXNpYmlsaXR5ZGlmZnVzZQoKIyBJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZy5yYXlWaXNpYmlsaXR5RGlmZnVzZSBwcm9wZXJ0eQoK5YWJ57q/5Y+v6KeB5oCnLea8q+WPjeWwhAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJheVZpc2liaWxpdHlEaWZmdXNlPzogYm9vbGVhbjsKYGBgCgojIyMgcmF5dmlzaWJpbGl0eWdsb3NzeQoKIyBJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZy5yYXlWaXNpYmlsaXR5R2xvc3N5IHByb3BlcnR5CgrlhYnnur/lj6/op4HmgKct5YWJ5rO9CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmF5VmlzaWJpbGl0eUdsb3NzeT86IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0ZQoKIyBJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZy5yb3RhdGUgcHJvcGVydHkKCuaXi+i9rAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0ZT86IHsgeD86IG51bWJlcjsgeT86IG51bWJlcjsgej86IG51bWJlciB9OwpgYGAKCiMjIyBzaXplCgojIElQQ0JcX1JheVRyYWNlckxpZ2h0Q29uZmlnLnNpemUgcHJvcGVydHkKCuWwuuWvuAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNpemU/OiB7IHdpZHRoPzogbnVtYmVyOyBoZWlnaHQ/OiBudW1iZXIgfTsKYGBgCgojIyMgc3ByZWFkCgojIElQQ0JcX1JheVRyYWNlckxpZ2h0Q29uZmlnLnNwcmVhZCBwcm9wZXJ0eQoK5omp5pWj6KeSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ByZWFkPzogbnVtYmVyOwpgYGAK
+# IPCB\_RayTracerLightConfig interface
+
+光追光源配置
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerLightConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cameraVisible?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 相机可见
+
+</td></tr>
+<tr><td>
+
+[castShadow?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否投射阴影
+
+</td></tr>
+<tr><td>
+
+[color?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 颜色
+
+</td></tr>
+<tr><td>
+
+[colorMap?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 颜色贴图名
+
+</td></tr>
+<tr><td>
+
+[file?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+_(Optional)_ 光源贴图文件
+
+</td></tr>
+<tr><td>
+
+[hideRender?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 渲染时隐藏
+
+</td></tr>
+<tr><td>
+
+[normalize?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否归一化
+
+</td></tr>
+<tr><td>
+
+[position?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+\{ x?: number; y?: number; z?: number \}
+
+</td><td>
+
+_(Optional)_ 位置
+
+</td></tr>
+<tr><td>
+
+[power?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 功率
+
+</td></tr>
+<tr><td>
+
+[rayVisibilityDiffuse?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 光线可见性-漫反射
+
+</td></tr>
+<tr><td>
+
+[rayVisibilityGlossy?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 光线可见性-光泽
+
+</td></tr>
+<tr><td>
+
+[rotate?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+\{ x?: number; y?: number; z?: number \}
+
+</td><td>
+
+_(Optional)_ 旋转
+
+</td></tr>
+<tr><td>
+
+[size?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+\{ width?: number; height?: number \}
+
+</td><td>
+
+_(Optional)_ 尺寸
+
+</td></tr>
+<tr><td>
+
+[spread?](./IPCB_RayTracerLightConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 扩散角
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cameravisible
+
+# IPCB\_RayTracerLightConfig.cameraVisible property
+
+相机可见
+
+## Signature
+
+```typescript
+cameraVisible?: boolean;
+```
+
+### castshadow
+
+# IPCB\_RayTracerLightConfig.castShadow property
+
+是否投射阴影
+
+## Signature
+
+```typescript
+castShadow?: boolean;
+```
+
+### color
+
+# IPCB\_RayTracerLightConfig.color property
+
+颜色
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### colormap
+
+# IPCB\_RayTracerLightConfig.colorMap property
+
+颜色贴图名
+
+## Signature
+
+```typescript
+colorMap?: string;
+```
+
+### file
+
+# IPCB\_RayTracerLightConfig.file property
+
+光源贴图文件
+
+## Signature
+
+```typescript
+file?: File;
+```
+
+### hiderender
+
+# IPCB\_RayTracerLightConfig.hideRender property
+
+渲染时隐藏
+
+## Signature
+
+```typescript
+hideRender?: boolean;
+```
+
+### normalize
+
+# IPCB\_RayTracerLightConfig.normalize property
+
+是否归一化
+
+## Signature
+
+```typescript
+normalize?: boolean;
+```
+
+### position
+
+# IPCB\_RayTracerLightConfig.position property
+
+位置
+
+## Signature
+
+```typescript
+position?: { x?: number; y?: number; z?: number };
+```
+
+### power
+
+# IPCB\_RayTracerLightConfig.power property
+
+功率
+
+## Signature
+
+```typescript
+power?: number;
+```
+
+### rayvisibilitydiffuse
+
+# IPCB\_RayTracerLightConfig.rayVisibilityDiffuse property
+
+光线可见性-漫反射
+
+## Signature
+
+```typescript
+rayVisibilityDiffuse?: boolean;
+```
+
+### rayvisibilityglossy
+
+# IPCB\_RayTracerLightConfig.rayVisibilityGlossy property
+
+光线可见性-光泽
+
+## Signature
+
+```typescript
+rayVisibilityGlossy?: boolean;
+```
+
+### rotate
+
+# IPCB\_RayTracerLightConfig.rotate property
+
+旋转
+
+## Signature
+
+```typescript
+rotate?: { x?: number; y?: number; z?: number };
+```
+
+### size
+
+# IPCB\_RayTracerLightConfig.size property
+
+尺寸
+
+## Signature
+
+```typescript
+size?: { width?: number; height?: number };
+```
+
+### spread
+
+# IPCB\_RayTracerLightConfig.spread property
+
+扩散角
+
+## Signature
+
+```typescript
+spread?: number;
+```

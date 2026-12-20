@@ -1,1 +1,111 @@
-IyBUTVBjYkNvbXBvbmVudAoKPiDov5Tlm54gW0ZPT1RQUklOVCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCgojIyDlrprkuYkKCuWZqOS7tuWunuS+i++8iENPTVBPTkVOVCDlm77lhYPnmoQqKue6v+agvOW8jyoq77yJCgoqKuacrOexu+Wei+aPj+i/sOeahOWwseaYr+ebmOS4iueahOW9oueKtioq77yaYGF0dHJzYCDmmK8qKumAkOmUriBKU09OIOWtl+espuS4sioqCu+8iOWmgiBgeyJEZXZpY2VOYW1lIjoie1widXVpZFwiOlwi4oCmXCJ9In1g77yJ44CC6Kej56CB5ZCOIGBhdHRyc2Ag5Lya6KKr6L+Y5Y6f5oiQ5a+56LGh77yMCumCo+S4quW9ouaAgeaYryBgVFBjYkNvbXBvbmVudGDvvIjlrprkuYnlnKggYHR5cGUvcHVibGljLnRzYO+8ieKAlOKAlAoqKueUn+aIkOagvOW8j+aVsOaNruaXtueUqOacrOexu+Weiyoq77yM5LiN6KaB55So6Kej56CB5ZCO55qE6YKj5Liq44CCCgrjgJDogZTliqjlop7liKDCt+W/hemhu+aIkOe7hOaTjeS9nOOAkUNPTVBPTkVOVCDkuI7lhbYgQVRUUuOAgVBBRF9ORVQg5pivKirlkIzkuIDnlJ/lkb3lkajmnJ8qKu+8mgotICoq5paw5aKeIENPTVBPTkVOVCDml7blv4XpobvkuIDlubblhpnlh7rlroPnmoQgQVRUUiDkuI4gUEFEX05FVCoq77ybCi0gKirliKDpmaQgQ09NUE9ORU5UIOaXtuW/hemhu+S4gOW5tuWIoOmZpOWug+eahCBBVFRSIOS4jiBQQURfTkVUKirvvIzlj6rliKAgQ09NUE9ORU5UIOS8mueVmeS4i+aCrOepuuW8leeUqO+8jOaVsOaNruS4jeWQiOazleOAggoKaWQg55Sx57yW6L6R5Zmo55Sf5oiQ77yI6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItu+8ie+8jOW9ouaAgeingSBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCnjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBwYXJ0aXRpb25JZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSBcfCBudWxsIHwgIHwgLSB8IOaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkgfAp8IGdyb3VwSWQgfCBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCkgfCDinJMgfCAtIHwg5YiG57uE57yW5Y+377ya55u45ZCM5YC855qE5Zu+5YWD5bGe5LqO5ZCM5LiA57uE77ybKirmnKrliIbnu4Tml7bnmoTlj5blgLzop4HkuIsqKuOAgiDimqDvuI8gKirmnKrliIbnu4TlhpnnmoTmmK/mlbDlrZcgYDBgKirvvIjkuI3mmK/lrZfnrKbkuLIgYCIwImDvvInigJTigJTnnJ/lrp7mlbDmja7ph4wgYCJncm91cElkIjowYCDlh7rnjrAgNSDljYPkvZnmrKHvvIzogIwgYCJncm91cElkIjoiMCJgICoq5LiA5qyh6YO95rKh5pyJKirvvJtGT09UUFJJTlQg5paH5qGj5LiL6K+l5a2X5q61KirmgZLkuLogMCoq44CCIOaIkOe7hOaXtuaJjeaYr+Wtl+espuS4su+8iOe7hOWQiCBpZO+8ie+8m+acquWIhue7hOeahOWIpOWumuaYr+OAjGBncm91cElkYCDkuLrnqbrmiJYgRk9PVFBSSU5UIOaWh+aho+OAje+8jOatpOaXtuWGmSoq5pWw5a2XIDAqKuOAgiDimqDvuI8g5LiK5pa555qE57G75Z6LIGBzdHJpbmdgIOavlOWunumZheW9ouaAgeeqhO+8iOijheS4jeS4i+aVsOWtlyAw77yJ4oCU4oCUKirmlL7lrr3nsbvlnovkvJrms6Llj4ogcHJvLSog5LuT55qEIOa2iOi0ueaWue+8jOmcgOi3qOS7k+WNj+iwg+WQjuWGjeaUuSoq77yM5pWF5q2k5aSE5pqC5Lul6K+05piO5Li65YeG44CC5pys5paH5Lu25ZCEIGBAZXhhbXBsZWAg6YeM55qEIGAiZ3JvdXBJZCI6IjAiYCDkuZ/mmK/lkIzkuIDpl67popjvvIzlkIznkIbmjInigJzor7TmmI7kuLrlh4bigJ3lpITnkIbjgIIgfAp8IGxheWVySWQgfCBudW1iZXIgXHwgW0VMYXllckNvZGVdKC4uL1JFRkVSRU5DRS9lLWxheWVyLWNvZGUubWQpIHwg4pyTIHwgLSB8IOWxgue8luWPt+OAgiAqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkqKiDigJTigJQg6YKj5piv5bGC57yW5Y+355qE5p6a5Li+77yIYDFgID0g6aG25bGC44CBYDQ3YCA9IOWtlOWxgiDigKbvvInvvIwg6YeM6Z2i6YCQ5p2h5YaZ5LqG5q+P5Liq57yW5Y+35a+55bqU55qEKirlsYLnsbvlnovlrZfnrKbkuLLlkI0qKuOAgiDimqDvuI8g57G75Z6L5YaZ5oiQICoqYG51bWJlciBcfCBFTGF5ZXJDb2RlYCoqIOiAjOS4jeaYr+WNleeUqOaemuS4vu+8muWunumZheaVsOaNrumHjOWxguWPt+acrOadpeWwseaYr+aZrumAmuaVsOWtl++8jCDmtojotLnmlrnlpKfph4/mjIkgYG51bWJlcmAg5Lyg5YC877yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p6YKj5Lqb5p6E6YCg54K557yW6K+R5LiN6L+H44CCIHwKfCBsb2NrZWQgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6ZSB5a6a77ya6ZSB5a6a5ZCOKirkuI3og73mi5bmi73jgIHkuI3og73liKDpmaTjgIHkuI3og73nlKjpvKDmoIfplK7nm5josIPmlbTlpKflsI/jgIHkuI3og73osIPmlbTlvaLnirYqKuOAgiDlrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJIOOAjOino+mUgeW5tue7p+e7reOAje+8jOaJgOS7peS4jeaYr+ehrOemgeatouOAgiB8CnwgekluZGV4IHwgYG51bWJlciBcfCBudWxsYCB8IOKckyB8IGRlZmF1bHQ6IC0xIHwg5ZCM5bGC5YaF55qE5Y+g5pS+5qyh5bqP77yI5riy5p+T5o6S5bqP6ZSu77yM5qC85byP6YeM5rKh5pyJ6auY5bqm6K+t5LmJ77yJ44CCICoq5a6D5piv54us56uL5a2X5q6177yM5LiN55SxIGlkIOaOqOWvvCoq77yaMy4wIOmHjOacquiuvue9ruaXtuWGmeebmOS4uiAqKi0xKirvvIjlhoXpg6jlrp7njrDljbMgYF96SW5kZXggXHxcfCAtMWDvvJvnnJ/lrp7mlbDmja4gYCJ6SW5kZXgiOi0xYCDlh7rnjrAgNCDljYPkvZnmrKHvvInjgIIqKuS+i+Wklioq77yaYEFUVFJgIC8gYE1FVEFgIOeahOm7mOiupOS9k+ebtOaOpeWGmSBgbnVsbGDjgIIg44CM55SxIGlkIOWwvumDqOaVsOWtl+aOqOWvvOOAjeaYryAqKjIuMCDnmoTor63kuYkqKu+8iDIuMCDnmoQgYGdldFpJbmRleGAgKyBgaWRSZWdg77yb6YKj5Liq5q2j5YiZ5LmfIOWMuemFjeS4jeS6hiAzLjAg55qE6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItiBpZO+8ieOAgioq5LiN6KaB54Wn5a6D5o6o5a+8IDMuMCDnmoTlgLzjgIIqKiDimqDvuI8gKipWSUEg5piv5Liq54m55L6L77yaMy4wIOWGmeebmOS4jeS8muS6p+WHuuivpemUrioq4oCU4oCU5YaZ55uY56uv55qEIHN3aXRjaCDph4wqKuayoeaciSoqIHpJbmRleCDliIbmlK8g77yI6Jm954S25qe95L2N6KGo6YeM5pyJ6K+l5qe95L2N77yJ77yM5Y+W5YC85Li6IGB1bmRlZmluZWRgIOaXtuS8muiiqyBKU09OIOW6j+WIl+WMluaVtOS4quS4ouW8g+OAgiDkvYYqKuecn+acuuWtmOmHj+mHjOS7jeiDvemBh+WIsCAyLjAg6YGX55WZ55qE5bimIGB6SW5kZXhgIOeahCBWSUEg6KGMKirvvIjmoLfmnKwgMTU0NTUg5p2hIFZJQSDkuK0gMTA0MDQg5p2h6L296I235ZCr6K+l6ZSu77yM5YW25YC85oGw5aW9562J5LqOIGlkIOWwvumDqOeahOaVsOWtl+KAlOKAlOato+aYr+S4iumdouivtOeahOOAjDIuMCDor63kuYnjgI3vvInjgIIgKiror7vnm5jml7bkuI3opoHlgYforr7lroPkuI3lrZjlnKjjgIIqKiB8CnwgeCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOS9jee9riBY77yIbWls77yJIHwKfCB5IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5L2N572uIFnvvIhtaWzvvIkgfAp8IGFuZ2xlIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5peL6L2s6KeS5bqm77yI6KeS5bqm5Yi277yMKirpgIbml7bpkojkuLrmraMqKu+8iSB8CnwgYXR0cnMgfCBgeyBEZXZpY2VOYW1lOiBzdHJpbmc7IERldmljZXM6IHN0cmluZzsgRm9vdHByaW50czogc3RyaW5nOyAnR3JvdXAgSUQnPzogc3RyaW5nOyAnQ2hhbm5lbCBJRCc/OiBzdHJpbmc7IFtrZXk6IHN0cmluZ106IGFueSB9YCB8IOKckyB8IC0gfCDoh6rlrprkuYnlsZ7mgKcs5Zu65a6aIDNEIE1vZGVsIOS4uiAzRCDmqKHlnovnmoQgdXVpZO+8jOatpCB1dWlkIOS7o+ihqCBjb21wb25lbnRzIOihqOS4rSBkb2N0eXBlID0gMTYg55qE5LiA5p2h6K6w5b2VLOWbuuWumiAzRCBNb2RlbCBUcmFuc2Zvcm0g5Li6IDNEIOaooeWei+WPmOaNouWPguaVsCAjIyBgM0QgTW9kZWwgVHJhbnNmb3JtYCDnmoTlj6PlvoTkuI7nn6npmLXnrpfms5Ug5Zyo5Zmo5Lu26YeM77yM5a6D5Zu65a6a6KGo56S6Kiror6UgM0Qg5qih5Z6L5Yy56YWN5q2k5Zmo5Lu244CM5Zyo6aG25bGCIC8g5Z2Q5qCHIDAsMCAvIOaXi+i9rOinkuW6piAw44CN5pe25omA6ZyA55qE5Y+Y5o2i5Y+C5pWwKirjgIIg5YWxIDkg5LiqKirpgJflj7fliIbpmpQqKueahOWPguaVsO+8jOS+neasoeaYryBgc2l6ZVhg44CBYHNpemVZYOOAgWBzaXplWmDjgIFgcm90WmDjgIFgcm90WGDjgIFgcm90WWDjgIEgYG9mZlhg44CBYG9mZllg44CBYG9mZlpg44CC5paH5qGj56S65L6L77yaYCIyMCwxMCwwLDAsMTUsNDUsMCwwLDIwImDjgIIg4pqg77iPIOino+eggeaXtiAqKmBzaXplWC9ZL1pgIOS4jiBgb2ZmWC9ZL1pgIOmDvemZpOS7pSAxMCoq77yM5LiUIGBvZmZYYCAvIGBvZmZZYCDov5jopoHlho0gKirlh4/ljrvlsIHoo4Xljp/ngrkgYGZvb3RwcmludE9yaWdpbmAqKu+8m2Byb3RaYCAvIGByb3RYYCAvIGByb3RZYCDmmK8qKuW6pioq77yM6L+b55+p6Zi15pe25omN6L2s5byn5bqm44CCIOeUsei/mSA5IOS4quWPguaVsOeUn+aIkOWPmOaNouefqemYte+8iOiusOaooeWei+iHqui6q+WMheWbtOebkueahCBYWSDkuK3ngrnkuLogY3ggLyBjeeOAgSoq5pyA5L2OIFog5Li6IGN6KirvvIwg5LiJ5Liq6L205ZCR5a695bqm5Li6IHd4IC8gd3kgLyB3eu+8ie+8miBgdHJhbnNsYXRlKC1jeCwgLWN5LCAtY3opYCDihpIg6YCQ6L20IGBzY2FsZShzaXplWC93eCwgc2l6ZVkvd3ksIHNpemVaL3d6KWAg4oaSIGByb3RhdGVaKHJvdFopYCDihpIgYHJvdGF0ZVgocm90WClgIOKGkiBgcm90YXRlWShyb3RZKWAg4oaSIGB0cmFuc2xhdGUob2ZmWCwgb2ZmWSwgb2ZmWilg44CCIO+8iCoq5peL6L2s6L205bqP5piv56Gs57yW56CB55qEIFog4oaSIFgg4oaSIFkqKu+8jOWunueOsOmHjOayoeaciSBgcm90YXRlWlhZYCDov5nmoLfkuIDkuKrlh73mlbDjgILvvIkg4pqg77iPIOWPpuWkluS4pOWkhOWuueaYk+WGmemUme+8miAtICoqYHNpemVaID0gMGAg5LiN562J5LqO44CM6Ieq5Yqo6YCC5bqU6auY5bqm44CNKirjgILlj6rmnIkgYHNpemVYYCAvIGBzaXplWWAgLyBgc2l6ZVpgICoq5LiJ6ICF5YWo5Li6IDAqKiDvvIjmiJbljovmoLnmsqHnu5HmqKHlnovvvInml7bmiY3lm57pgIDliLDlmajku7bnmoQgYEhFSUdIVGAg5bGe5oCn5L2c5Li6IFog6auY5bqm44CCIOKaoO+4jyAqKumihOe9ruWFg+S7tuW6k+mHjOaBsOWlveaBkuS4uiBgc2l6ZVogPSAwYCDogIwgYHNpemVYL3NpemVZIOKJoCAwYCoq77yM5q2k5pe25LiN5YGa5Lu75L2V6auY5bqm6YCC6YWN77yaIOaooeWei+WKoOi9veaIkOWKn+aXtiBaIOavlOS+i+S4uiAw77yM5Lya6KKr44CM5Y+q5Y+W5q2j5q+U5L6L44CN55qE562J5q+U57yp5pS+6L+H5ruk5o6J77yM5a6e6ZmF5Y+q5YmpIFgvWSDnrYnmr5TvvJsg5Y+q5pyJ6LWw5Yiw5Zue6YCA5qih5Z6L6YKj5p2h6Lev5omN5pivIGBzY2FsZSgxLCAxLCAwLjEpYOOAgiAtIOWAvOS7pSAqKmB2MjpgIOWJjee8gCoq5byA5aS05pe277yM6L296I236YeM5pivKirnm7TmjqXlrZjnmoTnn6npmLUqKu+8jCoq5LiN5aWX55SoKirkuIrpnaLov5nlpZflhazlvI/jgIIgfAp8IGZvb3RwcmludFByaW1pdGl2ZXMgfCBgYm9vbGVhbmAgfCDinJMgfCBkZWZhdWx0OiB0cnVlIHwg5bCB6KOF5YaF5Zu+5YWD77yM5piv5ZCm6ZSB5a6aLCDpu5jorqTkuLogdHJ1ZSDplIHlrprvvIwzLjMg54mI5pys5paw5aKe5a2X5q61IHwKfCBzcGVjaWFsQ29sb3IgfCBgc3RyaW5nYCB8ICB8IHBhdHRlcm46IF4kXHxeI1swLTlBLUZhLWZdezZ9JCB8IOeJueauiuminOiJsiB8CnwgcGluU3dhcCB8IGBib29sZWFuYCB8ICB8IGRlZmF1bHQ6IGZhbHNlIHwg5piv5ZCm5ZCv55So5byV6ISa5Lqk5o2i77yMMy40IOeJiOacrOaWsOWinu+8jOm7mOiupOS4jeWQr+eUqCB8CnwgcGluU3dhcEluZm8gfCBgeyBbaWQ6IHN0cmluZ106IHsgcGluQ2xhc3M6IHN0cmluZzsgZGlmZmVyZW50aWFsUGFpckNsYXNzOiBzdHJpbmcgfSB9YCB8ICB8IC0gfCDlvJXohJrkuqTmjaLnm7jlhbPkv6Hmga/vvIwzLjQg54mI5pys5paw5aKeIHwKfCBsYXllcklkUmVwbGFjZW1lbnRzIHwgYFJlY29yZDxzdHJpbmcsIG51bWJlcj5gIHwgIHwgLSB8IOWxgklE5pu/5o2i6KGoKG9yaWdpbkxheWVySWQgLT4gbGF5ZXJJZFRvQXBwbHkpIHwKCiMjIOWvueixoeWtl+auteaIkOWRmAoK5Lul5LiL5a2X5q6155qE57G75Z6L5piv5YaF6IGU5a+56LGh77yM5oiQ5ZGY5a6a5LmJ5aaC5LiL77yaCgojIyMgYGF0dHJzYAoK6Ieq5a6a5LmJ5bGe5oCnLOWbuuWumiAzRCBNb2RlbCDkuLogM0Qg5qih5Z6L55qEIHV1aWTvvIzmraQgdXVpZCDku6PooaggY29tcG9uZW50cyDooajkuK0gZG9jdHlwZSA9IDE2IOeahOS4gOadoeiusOW9lSzlm7rlrpogM0QgTW9kZWwgVHJhbnNmb3JtIOS4uiAzRCDmqKHlnovlj5jmjaLlj4LmlbAKCiMjIGAzRCBNb2RlbCBUcmFuc2Zvcm1gIOeahOWPo+W+hOS4juefqemYteeul+azlQoK5Zyo5Zmo5Lu26YeM77yM5a6D5Zu65a6a6KGo56S6Kiror6UgM0Qg5qih5Z6L5Yy56YWN5q2k5Zmo5Lu244CM5Zyo6aG25bGCIC8g5Z2Q5qCHIDAsMCAvIOaXi+i9rOinkuW6piAw44CN5pe25omA6ZyA55qE5Y+Y5o2i5Y+C5pWwKirjgIIK5YWxIDkg5LiqKirpgJflj7fliIbpmpQqKueahOWPguaVsO+8jOS+neasoeaYryBgc2l6ZVhg44CBYHNpemVZYOOAgWBzaXplWmDjgIFgcm90WmDjgIFgcm90WGDjgIFgcm90WWDjgIEKYG9mZlhg44CBYG9mZllg44CBYG9mZlpg44CC5paH5qGj56S65L6L77yaYCIyMCwxMCwwLDAsMTUsNDUsMCwwLDIwImDjgIIKCuKaoO+4jyDop6PnoIHml7YgKipgc2l6ZVgvWS9aYCDkuI4gYG9mZlgvWS9aYCDpg73pmaTku6UgMTAqKu+8jOS4lCBgb2ZmWGAgLyBgb2ZmWWAg6L+Y6KaB5YaNCioq5YeP5Y675bCB6KOF5Y6f54K5IGBmb290cHJpbnRPcmlnaW5gKirvvJtgcm90WmAgLyBgcm90WGAgLyBgcm90WWAg5pivKirluqYqKu+8jOi/m+efqemYteaXtuaJjei9rOW8p+W6puOAggoK55Sx6L+ZIDkg5Liq5Y+C5pWw55Sf5oiQ5Y+Y5o2i55+p6Zi177yI6K6w5qih5Z6L6Ieq6Lqr5YyF5Zu055uS55qEIFhZIOS4reeCueS4uiBjeCAvIGN544CBKirmnIDkvY4gWiDkuLogY3oqKu+8jArkuInkuKrovbTlkJHlrr3luqbkuLogd3ggLyB3eSAvIHd677yJ77yaCmB0cmFuc2xhdGUoLWN4LCAtY3ksIC1jeilgIOKGkiDpgJDovbQgYHNjYWxlKHNpemVYL3d4LCBzaXplWS93eSwgc2l6ZVovd3opYCDihpIKYHJvdGF0ZVoocm90WilgIOKGkiBgcm90YXRlWChyb3RYKWAg4oaSIGByb3RhdGVZKHJvdFkpYCDihpIgYHRyYW5zbGF0ZShvZmZYLCBvZmZZLCBvZmZaKWDjgIIK77yIKirml4vovazovbTluo/mmK/noaznvJbnoIHnmoQgWiDihpIgWCDihpIgWSoq77yM5a6e546w6YeM5rKh5pyJIGByb3RhdGVaWFlgIOi/meagt+S4gOS4quWHveaVsOOAgu+8iQoK4pqg77iPIOWPpuWkluS4pOWkhOWuueaYk+WGmemUme+8mgotICoqYHNpemVaID0gMGAg5LiN562J5LqO44CM6Ieq5Yqo6YCC5bqU6auY5bqm44CNKirjgILlj6rmnIkgYHNpemVYYCAvIGBzaXplWWAgLyBgc2l6ZVpgICoq5LiJ6ICF5YWo5Li6IDAqKgogIO+8iOaIluWOi+agueayoee7keaooeWei++8ieaXtuaJjeWbnumAgOWIsOWZqOS7tueahCBgSEVJR0hUYCDlsZ7mgKfkvZzkuLogWiDpq5jluqbjgIIKICDimqDvuI8gKirpooTnva7lhYPku7blupPph4zmgbDlpb3mgZLkuLogYHNpemVaID0gMGAg6ICMIGBzaXplWC9zaXplWSDiiaAgMGAqKu+8jOatpOaXtuS4jeWBmuS7u+S9lemrmOW6pumAgumFje+8mgogIOaooeWei+WKoOi9veaIkOWKn+aXtiBaIOavlOS+i+S4uiAw77yM5Lya6KKr44CM5Y+q5Y+W5q2j5q+U5L6L44CN55qE562J5q+U57yp5pS+6L+H5ruk5o6J77yM5a6e6ZmF5Y+q5YmpIFgvWSDnrYnmr5TvvJsKICDlj6rmnInotbDliLDlm57pgIDmqKHlnovpgqPmnaHot6/miY3mmK8gYHNjYWxlKDEsIDEsIDAuMSlg44CCCi0g5YC85LulICoqYHYyOmAg5YmN57yAKirlvIDlpLTml7bvvIzovb3ojbfph4zmmK8qKuebtOaOpeWtmOeahOefqemYtSoq77yMKirkuI3lpZfnlKgqKuS4iumdoui/meWll+WFrOW8j+OAggoKfCDmiJDlkZggfCDnsbvlnosgfCDlv4XpnIAgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IERldmljZU5hbWUgfCBgc3RyaW5nYCB8IOKckyB8IOW9k+WJjee7keWumuaWh+acrOWZqOS7tu+8iHV1aWQg5Y+v5Li656m677yJ77yMdjQg5paw5aKeOyBgeyB1dWlkOiBzdHJpbmc7IG5hbWU6IHN0cmluZzsgc291cmNlOiBzdHJpbmcgfWDnmoRKU09OLnN0cmluZ+W6j+WIl+WMluOAgiDimqDvuI8g5a6D5LiO5LiL6Z2i55qEIGBEZXZpY2VzYCAvIGBGb290cHJpbnRzYCDpg73mmK8qKuS4juWZqOS7tu+8iOWwgeijhe+8iem7mOiupOWAvOWBmuW3ruWQjioq5omN5YaZ6L+b5p2l55qE77yaIOWPluWAvOS4jum7mOiupOWAvOS4gOiHtOaXtioq5pW06aG56YO95LiN5YaZKirvvIzlm6DmraQqKuS4ieiAhemDveWPr+S7pee8uuecgSoq77yI56S65L6L6YeM55qEIGBhdHRyc2Ag5bCx5pivIGB7fWDvvInjgIIg57G75Z6L5LiK55uu5YmN5aOw5piO5Li65b+F6ZyAIGBzdHJpbmdg77yM5q+U5a6e6ZmF5b2i5oCB56qE4oCU4oCUKirmmK/lkKbmlL7lrr3kuLrlj6/pgInpnIDot6jku5PljY/osIMqKuOAgiB8CnwgRGV2aWNlcyB8IGBzdHJpbmdgIHwg4pyTIHwg5aSH6YCJ5Zmo5Lu277yMdjQg5paw5aKeOyBgeyB1dWlkOiBzdHJpbmc7IG5hbWU6IHN0cmluZzsgc291cmNlOiBzdHJpbmcgfVtdYOeahEpTT04uc3RyaW5n5bqP5YiX5YyWIHwKfCBGb290cHJpbnRzIHwgYHN0cmluZ2AgfCDinJMgfCDlpIfpgInlsIHoo4XvvIx2NCDmlrDlop47IGB7IHV1aWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nOyBzb3VyY2U6IHN0cmluZyB9W11g55qESlNPTi5zdHJpbmfluo/liJfljJYgfAp8IEdyb3VwIElEIHwgYHN0cmluZ2AgfCAgfCDliIbnu4QgSUQgfAp8IENoYW5uZWwgSUQgfCBgc3RyaW5nYCB8ICB8IOmAmumBkyBJRCB8CnwgW2tleTogc3RyaW5nXSB8IGBhbnlgIHwgIHwg5YW25LuW6Ieq5a6a5LmJIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90bS1wY2ItY29tcG9uZW50Lmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZ3JvdXBJZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsYXllcklkYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxvY2tlZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB6SW5kZXhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgeGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGFuZ2xlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGF0dHJzYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZvb3RwcmludFByaW1pdGl2ZXNgOiDlv4XpnIDlrZfmrrUgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBzcGVjaWFsQ29sb3JgOiDljLnphY3mqKHlvI86IF4kXHxeI1swLTlBLUZhLWZdezZ9JCB8CgojIyMg54i25a2Q5Zu+5YWDCgrmraTlm77lhYPljIXlkKvku6XkuIvlrZDlm77lhYPnsbvlnovvvJoKCi0g5a2Q5Zu+5YWD57G75Z6LOiBbVFBjYkF0dHJdKC4uLy4uL3ByaW1pdGl2ZXMvUENCL2F0dHIubWQpCi0g5a2Q5Zu+5YWD5Lit55qE5YWz6IGU5a2X5q61OiBgcGFyZW50SWRgICjmjIflkJHniLblm77lhYMgaWQpCi0g54i25Zu+5YWD5Lit55qE5byV55So5a2X5q61OiBgaWRgCgpDT01QT05FTlQg5LiL5Y+v57uR5a6a5aSa5LiqIEFUVFLvvIzmr4/kuKogQVRUUiDnmoQgcGFyZW50SWQg5b+F6aG75oyH5ZCRIENPTVBPTkVOVCDnmoQgaWQ7IOWOn+eQhuWbvuW/hemhu+aciSBrZXkg5Li6ICdTeW1ib2wnIOWxnuaAp+aMh+WQkeespuWPtywgdmFsdWUg5YC85Li656ym5Y+355qEIHV1aWQKCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL0ZPT1RQUklOVC90bS1wY2ItY29tcG9uZW50Lm1kKQoK
+# TMPcbComponent
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+器件实例（COMPONENT 图元的**线格式**）
+
+**本类型描述的就是盘上的形状**：`attrs` 是**逐键 JSON 字符串**
+（如 `{"DeviceName":"{\"uuid\":\"…\"}"}`）。解码后 `attrs` 会被还原成对象，
+那个形态是 `TPcbComponent`（定义在 `type/public.ts`）——
+**生成格式数据时用本类型**，不要用解码后的那个。
+
+【联动增删·必须成组操作】COMPONENT 与其 ATTR、PAD_NET 是**同一生命周期**：
+- **新增 COMPONENT 时必须一并写出它的 ATTR 与 PAD_NET**；
+- **删除 COMPONENT 时必须一并删除它的 ATTR 与 PAD_NET**，只删 COMPONENT 会留下悬空引用，数据不合法。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：相同值的图元属于同一组；**未分组时的取值见下**。 ⚠️ **未分组写的是数字 `0`**（不是字符串 `"0"`）——真实数据里 `"groupId":0` 出现 5 千余次，而 `"groupId":"0"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。 成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。 ⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的 消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的 `"groupId":"0"` 也是同一问题，同理按“说明为准”处理。 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层编号。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）， 里面逐条写了每个编号对应的**层类型字符串名**。 ⚠️ 类型写成 **`number \| ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字， 消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。 实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选 「解锁并继续」，所以不是硬禁止。 |
+| zIndex | `number \| null` | ✓ | default: -1 | 同层内的叠放次序（渲染排序键，格式里没有高度语义）。 **它是独立字段，不由 id 推导**：3.0 里未设置时写盘为 **-1**（内部实现即 `_zIndex \|\| -1`；真实数据 `"zIndex":-1` 出现 4 千余次）。**例外**：`ATTR` / `META` 的默认体直接写 `null`。 「由 id 尾部数字推导」是 **2.0 的语义**（2.0 的 `getZIndex` + `idReg`；那个正则也 匹配不了 3.0 的随机 16 位十六进制 id）。**不要照它推导 3.0 的值。** ⚠️ **VIA 是个特例：3.0 写盘不会产出该键**——写盘端的 switch 里**没有** zIndex 分支 （虽然槽位表里有该槽位），取值为 `undefined` 时会被 JSON 序列化整个丢弃。 但**真机存量里仍能遇到 2.0 遗留的带 `zIndex` 的 VIA 行**（样本 15455 条 VIA 中 10404 条载荷含该键，其值恰好等于 id 尾部的数字——正是上面说的「2.0 语义」）。 **读盘时不要假设它不存在。** |
+| x | `number` | ✓ | - | 位置 X（mil） |
+| y | `number` | ✓ | - | 位置 Y（mil） |
+| angle | `number` | ✓ | - | 旋转角度（角度制，**逆时针为正**） |
+| attrs | `{ DeviceName: string; Devices: string; Footprints: string; 'Group ID'?: string; 'Channel ID'?: string; [key: string]: any }` | ✓ | - | 自定义属性,固定 3D Model 为 3D 模型的 uuid，此 uuid 代表 components 表中 doctype = 16 的一条记录,固定 3D Model Transform 为 3D 模型变换参数 ## `3D Model Transform` 的口径与矩阵算法 在器件里，它固定表示**该 3D 模型匹配此器件「在顶层 / 坐标 0,0 / 旋转角度 0」时所需的变换参数**。 共 9 个**逗号分隔**的参数，依次是 `sizeX`、`sizeY`、`sizeZ`、`rotZ`、`rotX`、`rotY`、 `offX`、`offY`、`offZ`。文档示例：`"20,10,0,0,15,45,0,0,20"`。 ⚠️ 解码时 **`sizeX/Y/Z` 与 `offX/Y/Z` 都除以 10**，且 `offX` / `offY` 还要再 **减去封装原点 `footprintOrigin`**；`rotZ` / `rotX` / `rotY` 是**度**，进矩阵时才转弧度。 由这 9 个参数生成变换矩阵（记模型自身包围盒的 XY 中点为 cx / cy、**最低 Z 为 cz**， 三个轴向宽度为 wx / wy / wz）： `translate(-cx, -cy, -cz)` → 逐轴 `scale(sizeX/wx, sizeY/wy, sizeZ/wz)` → `rotateZ(rotZ)` → `rotateX(rotX)` → `rotateY(rotY)` → `translate(offX, offY, offZ)`。 （**旋转轴序是硬编码的 Z → X → Y**，实现里没有 `rotateZXY` 这样一个函数。） ⚠️ 另外两处容易写错： - **`sizeZ = 0` 不等于「自动适应高度」**。只有 `sizeX` / `sizeY` / `sizeZ` **三者全为 0** （或压根没绑模型）时才回退到器件的 `HEIGHT` 属性作为 Z 高度。 ⚠️ **预置元件库里恰好恒为 `sizeZ = 0` 而 `sizeX/sizeY ≠ 0`**，此时不做任何高度适配： 模型加载成功时 Z 比例为 0，会被「只取正比例」的等比缩放过滤掉，实际只剩 X/Y 等比； 只有走到回退模型那条路才是 `scale(1, 1, 0.1)`。 - 值以 **`v2:` 前缀**开头时，载荷里是**直接存的矩阵**，**不套用**上面这套公式。 |
+| footprintPrimitives | `boolean` | ✓ | default: true | 封装内图元，是否锁定, 默认为 true 锁定，3.3 版本新增字段 |
+| specialColor | `string` |  | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 特殊颜色 |
+| pinSwap | `boolean` |  | default: false | 是否启用引脚交换，3.4 版本新增，默认不启用 |
+| pinSwapInfo | `{ [id: string]: { pinClass: string; differentialPairClass: string } }` |  | - | 引脚交换相关信息，3.4 版本新增 |
+| layerIdReplacements | `Record<string, number>` |  | - | 层ID替换表(originLayerId -> layerIdToApply) |
+
+## 对象字段成员
+
+以下字段的类型是内联对象，成员定义如下：
+
+### `attrs`
+
+自定义属性,固定 3D Model 为 3D 模型的 uuid，此 uuid 代表 components 表中 doctype = 16 的一条记录,固定 3D Model Transform 为 3D 模型变换参数
+
+## `3D Model Transform` 的口径与矩阵算法
+
+在器件里，它固定表示**该 3D 模型匹配此器件「在顶层 / 坐标 0,0 / 旋转角度 0」时所需的变换参数**。
+共 9 个**逗号分隔**的参数，依次是 `sizeX`、`sizeY`、`sizeZ`、`rotZ`、`rotX`、`rotY`、
+`offX`、`offY`、`offZ`。文档示例：`"20,10,0,0,15,45,0,0,20"`。
+
+⚠️ 解码时 **`sizeX/Y/Z` 与 `offX/Y/Z` 都除以 10**，且 `offX` / `offY` 还要再
+**减去封装原点 `footprintOrigin`**；`rotZ` / `rotX` / `rotY` 是**度**，进矩阵时才转弧度。
+
+由这 9 个参数生成变换矩阵（记模型自身包围盒的 XY 中点为 cx / cy、**最低 Z 为 cz**，
+三个轴向宽度为 wx / wy / wz）：
+`translate(-cx, -cy, -cz)` → 逐轴 `scale(sizeX/wx, sizeY/wy, sizeZ/wz)` →
+`rotateZ(rotZ)` → `rotateX(rotX)` → `rotateY(rotY)` → `translate(offX, offY, offZ)`。
+（**旋转轴序是硬编码的 Z → X → Y**，实现里没有 `rotateZXY` 这样一个函数。）
+
+⚠️ 另外两处容易写错：
+- **`sizeZ = 0` 不等于「自动适应高度」**。只有 `sizeX` / `sizeY` / `sizeZ` **三者全为 0**
+  （或压根没绑模型）时才回退到器件的 `HEIGHT` 属性作为 Z 高度。
+  ⚠️ **预置元件库里恰好恒为 `sizeZ = 0` 而 `sizeX/sizeY ≠ 0`**，此时不做任何高度适配：
+  模型加载成功时 Z 比例为 0，会被「只取正比例」的等比缩放过滤掉，实际只剩 X/Y 等比；
+  只有走到回退模型那条路才是 `scale(1, 1, 0.1)`。
+- 值以 **`v2:` 前缀**开头时，载荷里是**直接存的矩阵**，**不套用**上面这套公式。
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| DeviceName | `string` | ✓ | 当前绑定文本器件（uuid 可为空），v4 新增; `{ uuid: string; name: string; source: string }`的JSON.string序列化。 ⚠️ 它与下面的 `Devices` / `Footprints` 都是**与器件（封装）默认值做差后**才写进来的： 取值与默认值一致时**整项都不写**，因此**三者都可以缺省**（示例里的 `attrs` 就是 `{}`）。 类型上目前声明为必需 `string`，比实际形态窄——**是否放宽为可选需跨仓协调**。 |
+| Devices | `string` | ✓ | 备选器件，v4 新增; `{ uuid: string; name: string; source: string }[]`的JSON.string序列化 |
+| Footprints | `string` | ✓ | 备选封装，v4 新增; `{ uuid: string; name: string; source: string }[]`的JSON.string序列化 |
+| Group ID | `string` |  | 分组 ID |
+| Channel ID | `string` |  | 通道 ID |
+| [key: string] | `any` |  | 其他自定义 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-pcb-component.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `layerId`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `x`: 必需字段 |
+| required | ERROR | `y`: 必需字段 |
+| required | ERROR | `angle`: 必需字段 |
+| required | ERROR | `attrs`: 必需字段 |
+| required | ERROR | `footprintPrimitives`: 必需字段 |
+| pattern | ERROR | `specialColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+
+### 父子图元
+
+此图元包含以下子图元类型：
+
+- 子图元类型: [TPcbAttr](../../primitives/PCB/attr.md)
+- 子图元中的关联字段: `parentId` (指向父图元 id)
+- 父图元中的引用字段: `id`
+
+COMPONENT 下可绑定多个 ATTR，每个 ATTR 的 parentId 必须指向 COMPONENT 的 id; 原理图必须有 key 为 'Symbol' 属性指向符号, value 值为符号的 uuid
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/tm-pcb-component.md)
+

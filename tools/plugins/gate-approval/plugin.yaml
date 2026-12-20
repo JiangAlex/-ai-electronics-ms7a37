@@ -1,1 +1,3 @@
-bmFtZTogZ2F0ZS1hcHByb3ZhbAp2ZXJzaW9uOiAiMS4wIgpkZXNjcmlwdGlvbjogT3duZXItb25seSAvZ2F0ZSBjb21tYW5kIGluIHRoZSBUZWxlZ3JhbSBncm91cCAoYXBwcm92ZSAvIHN0YXR1cyBmb3IgRzAtRzYpLiBDaGVja3MgdGhlIHNlbmRlcidzIFRlbGVncmFtIHVzZXIgaWQ7IG5ldmVyIGludm9rZXMgdGhlIExMTS4K
+name: gate-approval
+version: "1.0"
+description: Owner-only /gate command in the Telegram group (approve / status for G0-G6). Checks the sender's Telegram user id; never invokes the LLM.

@@ -1,1 +1,223 @@
-IiIiZWFzeWVkYS1ndWFyZDogcG9saWN5IGdhdGUgZm9yIEVhc3lFREEgTUNQIGNhbGxzIChyZXBsYWNlcyBwZXItY2FsbCBhcHByb3ZhbCkuCgpIZXJtZXMnIGB0cnVzdDogdW50cnVzdGVkYCBhc2tzIHRoZSBvd25lciBvbiBFVkVSWSB3cml0ZS1jYXBhYmxlIE1DUCBjYWxsIGFuZCBjYW5ub3QKcmVtZW1iZXIgImFsd2F5cyIgKDIwMjYtMTItMDg6IGRyYXdpbmcgYSBzY2hlbWF0aWMgbmVlZHMgZG96ZW5zIG9mIGNhbGxzKS4gVGhlIEVhc3lFREEKc2VydmVyIGlzIHRoZXJlZm9yZSBjb25maWd1cmVkIGB0cnVzdDogZnVsbGAgYW5kIHRoaXMgYHByZV90b29sX2NhbGxgIGhvb2sgZGVjaWRlczoKCiAgYWxsb3cgICAgIGhlbHAgLyBkaXNjb3ZlciB0b29sczsgY2FsbCBwYXRocyBkb2N0b3IsIGRvYywgZnVuY3Rpb25zLCBmb3JtYXQsIHNlc3Npb24sCiAgICAgICAgICAgIG9wZW4gaW5zaWRlIH4vRG9jdW1lbnRzL0Vhc3lFREEtUHJvL3Byb2plY3RzOyBpbnZva2Ugd2hvc2UgY29kZQogICAgICAgICAgICBoYXMgbm8gYmxvY2tlZCBBUEkKICBibG9jayAgICAgY2FsbCBwYXRocyBtb2RlIChleGNlcHQgbW9kZS5xdWVyeSkgLyBjb25maWcgLyBhY3RpdmF0ZSAvIHN0b3AgKDIwMjYtMTItMTQ6IGFjdGl2YXRlIHN0YXJ0ZWQgYSBzZWNvbmQKICAgICAgICAgICAgRWFzeUVEQSB1bmRlciB0aGUgYWdlbnQncyBnYXRld2F5OyBvbmx5IHRoZSBvd25lciAvIEtpcm8gc3RhcnQgb3Igc3RvcCBFYXN5RURBKTsgaW52b2tlIGNvZGUgdGhhdCBleHBvcnRzIG1hbnVmYWN0dXJpbmcgZmlsZXMsCiAgICAgICAgICAgIGRlbGV0ZXMgcHJvamVjdHMvZG9jdW1lbnRzLCB0b3VjaGVzIHRoZSBmaWxlIHN5c3RlbSBvciB0aGUgbmV0d29yaywgb3Igb3JkZXJzCiAgYXBwcm92ZSAgIChvd25lciBkZWNpZGVzOyBbYV1sd2F5cyBpcyByZW1lbWJlcmVkIHBlciBydWxlIGtleSkgb3BlbiBvdXRzaWRlIHRoZQogICAgICAgICAgICBwcm9qZWN0cyBkaXIsIGludm9rZSB3aXRoIHVucmVhZGFibGUgLS1jb2RlLWZpbGUsIGFueSB1bmtub3duIHBhdGgKCkZhaWwgY2xvc2VkOiBhbnkgaW50ZXJuYWwgZXJyb3IgYmxvY2tzIHRoZSBjYWxsLiBFdmVyeSBkZWNpc2lvbiBpcyBhcHBlbmRlZCB0bwp+L2FpLWVsZWN0cm9uaWNzL2xvZ3MvZWFzeWVkYV9jYWxscy5qc29ubC4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgbG9nZ2luZwppbXBvcnQgb3MKaW1wb3J0IHJlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKbG9nZ2VyID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgpUT09MX1BSRUZJWCA9ICJtY3BfX2Vhc3llZGFfXyIKQ0FMTF9UT09MID0gIm1jcF9fZWFzeWVkYV9fZWFzeWVkYV9wcm9fY2FsbCIKUFJPSkVDVFNfRElSID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvRG9jdW1lbnRzL0Vhc3lFREEtUHJvL3Byb2plY3RzIikKIyAyMDI2LTEyLTE1IChSZWRtaW5lICMxNTcpOiBFYXN5RURBIHByb2plY3RzIGxpdmUgaW5zaWRlIGFpLWVsZWN0cm9uaWNzOgojICAgcHJvamVjdHMvPHByb2plY3Q+LzAyX3NjaGVtYXRpYy9lYXN5ZWRhLywgcHJvamVjdHMvX2VkYV90ZXN0cy9lYXN5ZWRhLywgdHJhaW5pbmcvZWFzeWVkYS8KQUlfUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzNdCk9QRU5fRElSUyA9IFtQUk9KRUNUU19ESVIsIEFJX1JPT1QgLyAicHJvamVjdHMiIC8gIl9lZGFfdGVzdHMiIC8gImVhc3llZGEiLCBBSV9ST09UIC8gInRyYWluaW5nIiAvICJlYXN5ZWRhIl0KCgpkZWYgX29wZW5fYWxsb3dlZChyZXNvbHZlZDogUGF0aCkgLT4gYm9vbDoKICAgIGlmIGFueShyZXNvbHZlZCA9PSBkIG9yIGQgaW4gcmVzb2x2ZWQucGFyZW50cyBmb3IgZCBpbiBPUEVOX0RJUlMpOgogICAgICAgIHJldHVybiBUcnVlCiAgICBwcm9qID0gQUlfUk9PVCAvICJwcm9qZWN0cyIKICAgIGZvciBwYXIgaW4gcmVzb2x2ZWQucGFyZW50czoKICAgICAgICBpZiBwYXIubmFtZSA9PSAiZWFzeWVkYSIgYW5kIHBhci5wYXJlbnQubmFtZSA9PSAiMDJfc2NoZW1hdGljIiBhbmQgcGFyLnBhcmVudC5wYXJlbnQucGFyZW50ID09IHByb2o6CiAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICByZXR1cm4gRmFsc2UKTE9HX0ZJTEUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1szXSAvICJsb2dzIiAvICJlYXN5ZWRhX2NhbGxzLmpzb25sIiAgIyBhaS1lbGVjdHJvbmljcy9sb2dzCgpBTExPV19QQVRIUyA9IHsiZG9jdG9yIiwgImRvYyIsICJmdW5jdGlvbnMiLCAiZm9ybWF0IiwgInNlc3Npb24iLCAiaGVscCJ9CkJMT0NLX1BBVEhTID0geyJtb2RlIjogIuWIh+aPmyBFYXN5RURBIOe3muS4iiAvIOmboue3muaooeW8j+acg+W9semfv+aJgOacieimlueql++8iG1vZGUucXVlcnkg5p+l6Kmi5Y+v5Lul55So77yJIiwKICAgICAgICAgICAgICAgImNvbmZpZyI6ICLkv67mlLkgRWFzeUVEQSDlsIjmoYggLyDlhYPku7bluqvnm67pjIToiIfmqpTmoYjlrZjlj5bnmb3lkI3llq4iLAogICAgICAgICAgICAgICAiYWN0aXZhdGUiOiAi5pyD5Y+m5aSW6ZaL5LiA5YCLIEVhc3lFREHvvIgyMDI2LTEyLTE0IOmAoOaIkOWFqeWAiyBFYXN5RURBIOaQtuWQjOS4gOWAi+ioreWumuebrumMhO+8ie+8m0Vhc3lFREEg5rKS6ZaL5oiW55yL5LiN5YiwIHNlc3Npb24g5pmC5YGc5LiL5Zue5aCx77yM55Sx6ICB6ZeG5oiWIEtpcm8g6JmV55CGIiwKICAgICAgICAgICAgICAgInN0b3AiOiAi5pyD6Zec5o6JIEVhc3lFREHvvIzlvbHpn7/ogIHpl4blkozlhbbku5YgQWdlbnQg5q2j5Zyo55So55qE6KaW56qXIn0KQkxPQ0tfQ09ERSA9IFsKICAgIChyZS5jb21waWxlKHIiTWFudWZhY3R1cmVEYXRhfGdlcmJlciIsIHJlLkkpLCAi5Yyv5Ye6IEdlcmJlciAvIOijvemAoOizh+aWme+8iEcz44CBRzUg5pyq5om55YeG77yMQWdlbnQg5LiA5b6L5LiN5b6X6Ly45Ye677yJIiksCiAgICAocmUuY29tcGlsZShyIlxiYm9tXGJ8Z2V0Qm9tfEJvbUZpbGV8UGlja0FuZFBsYWNlfFxiY3BsXGJ8Z2V0Q3BsIiwgcmUuSSksICLljK/lh7ogQk9NIC8gQ1BM77yIRzUg5pyq5om55YeG77yMQWdlbnQg5LiA5b6L5LiN5b6X6Ly45Ye677yJIiksCiAgICAocmUuY29tcGlsZShyIlxiZXhwb3J0XHcqXHMqXCh8XC5leHBvcnRcdypcYiIsIHJlLkkpLCAi5Yyv5Ye65qqU5qGIIiksCiAgICAocmUuY29tcGlsZShyImRlbGV0ZShQcm9qZWN0fEJvYXJkfERvY3VtZW50fFNjaGVtYXRpY3xQY2J8UGFuZWx8UGFnZSlcYnxcLnJlbW92ZVByb2plY3QiLCByZS5JKSwgIuWIqumZpOWwiOahiOaIluaWh+S7tiIpLAogICAgKHJlLmNvbXBpbGUociJzeXNfRmlsZVN5c3RlbXxzYXZlRmlsZVRvRmlsZVN5c3RlbXxyZWFkRmlsZUZyb21GaWxlU3lzdGVtIiwgcmUuSSksICLnm7TmjqXoroDlr6vmqpTmoYjns7vntbEiKSwKICAgIChyZS5jb21waWxlKHIiXGJmZXRjaFxzKlwofFhNTEh0dHBSZXF1ZXN0fFdlYlNvY2tldHxzeXNfQ2xpZW50VXJsIiwgcmUuSSksICLpgKPnt5rliLDlpJbpg6jntrLot68iKSwKICAgIChyZS5jb21waWxlKHIiamxjcGNifHBsYWNlT3JkZXJ8XGJvcmRlclx3KlxzKlwoIiwgcmUuSSksICLkuIvllq4gLyDpgKPliLAgSkxDUENCIiksCl0KCgpkZWYgX25vcm1fcGF0aChwKSAtPiBzdHI6CiAgICByZXR1cm4gc3RyKHAgb3IgIiIpLnN0cmlwKCkubG93ZXIoKS5yZXBsYWNlKCIvIiwgIi4iKS5zdHJpcCgiLiIpCgoKZGVmIF9jb2RlX3RleHQoaW5wOiBkaWN0KSAtPiB0dXBsZVtzdHIsIHN0ciB8IE5vbmVdOgogICAgIiIiQWxsIGNvZGUgdGhlIGludm9rZSB3b3VsZCBydW46IGlubGluZSBjb2RlIHBsdXMgLS1jb2RlLWZpbGUgY29udGVudC4iIiIKICAgIHBhcnRzID0gW2pzb24uZHVtcHMoaW5wLCBlbnN1cmVfYXNjaWk9RmFsc2UpXQogICAgZm9yIGtleSBpbiAoImNvZGUtZmlsZSIsICJjb2RlRmlsZSIsICJjb2RlX2ZpbGUiLCAiZmlsZSIpOgogICAgICAgIGYgPSBpbnAuZ2V0KGtleSkKICAgICAgICBpZiBmOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBwYXJ0cy5hcHBlbmQoUGF0aChzdHIoZikpLmV4cGFuZHVzZXIoKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIilbOjJfMDAwXzAwMF0pCiAgICAgICAgICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGU6CiAgICAgICAgICAgICAgICByZXR1cm4gIlxuIi5qb2luKHBhcnRzKSwgZiLoroDkuI3liLAgY29kZS1maWxl77yae2Z977yIe3R5cGUoZSkuX19uYW1lX19977yJIgogICAgcmV0dXJuICJcbiIuam9pbihwYXJ0cyksIE5vbmUKCgpkZWYgZGVjaWRlKHRvb2xfbmFtZTogc3RyLCBhcmdzOiBkaWN0KSAtPiB0dXBsZVtzdHIsIHN0ciwgc3RyIHwgTm9uZV06CiAgICAiIiJSZXR1cm4gKGFjdGlvbiwgcmVhc29uLCBydWxlX2tleSkuIGFjdGlvbjogYWxsb3cgfCBibG9jayB8IGFwcHJvdmUuIiIiCiAgICBpZiBub3QgdG9vbF9uYW1lLnN0YXJ0c3dpdGgoVE9PTF9QUkVGSVgpOgogICAgICAgIHJldHVybiAiYWxsb3ciLCAibm90IGVhc3llZGEiLCBOb25lCiAgICBpZiB0b29sX25hbWUgIT0gQ0FMTF9UT09MOgogICAgICAgIHJldHVybiAiYWxsb3ciLCAiaGVscCAvIGRpc2NvdmVy77yI5ZSv6K6A77yJIiwgTm9uZQogICAgcGF0aCA9IF9ub3JtX3BhdGgoYXJncy5nZXQoInBhdGgiKSkKICAgIHRvcCA9IHBhdGguc3BsaXQoIi4iKVswXSBpZiBwYXRoIGVsc2UgIiIKICAgIGlucCA9IGFyZ3MuZ2V0KCJpbnB1dCIpIGlmIGlzaW5zdGFuY2UoYXJncy5nZXQoImlucHV0IiksIGRpY3QpIGVsc2Uge30KICAgIGlmIG5vdCB0b3A6CiAgICAgICAgcmV0dXJuICJhbGxvdyIsICLnvLrlsJEgcGF0aO+8iEhlcm1lcyDmnIPnm7TmjqXloLHpjK/vvIkiLCBOb25lCiAgICBpZiBwYXRoID09ICJtb2RlLnF1ZXJ5IjoKICAgICAgICByZXR1cm4gImFsbG93IiwgIm1vZGUucXVlcnnvvIjllK/oroDvvJrmn6Xnm67liY3nmoTnt5rkuIogLyDpm6Lnt5rmqKHlvI/vvIkiLCBOb25lCiAgICBpZiB0b3AgaW4gQkxPQ0tfUEFUSFM6CiAgICAgICAgcmV0dXJuICJibG9jayIsIGYiRWFzeUVEQSBge3BhdGh9YCDooqvmk4vvvJp7QkxPQ0tfUEFUSFNbdG9wXX3jgILpgJnlgIvmk43kvZzlj6rog73nlLHogIHpl4boh6rlt7HlgZrjgIIiLCBOb25lCiAgICBpZiBwYXRoID09ICJzZXNzaW9uLmFib3J0IjoKICAgICAgICByZXR1cm4gImFwcHJvdmUiLCAi5by35Yi26Zec6ZaJIEVhc3lFREEgc2Vzc2lvbu+8iOWPr+iDveaYr+WIpeeahCBBZ2VudCDmiJbogIHpl4bnmoToppbnqpfvvIzmnKrlrZjmqpTlhaflrrnmnIPpgbrlpLHvvIkiLCAiZWFzeWVkYTpzZXNzaW9uLWFib3J0IgogICAgaWYgdG9wIGluIEFMTE9XX1BBVEhTOgogICAgICAgIHJldHVybiAiYWxsb3ciLCBmIntwYXRofe+8iOWUr+iugCAvIOaUtuWwvu+8iSIsIE5vbmUKICAgIGlmIHRvcCA9PSAib3BlbiI6CiAgICAgICAgdGFyZ2V0ID0gaW5wLmdldCgicGF0aCIpIG9yIGlucC5nZXQoInByb2plY3QiKQogICAgICAgIGlmIG5vdCB0YXJnZXQ6CiAgICAgICAgICAgIHJldHVybiAiYWxsb3ciLCAib3Blbu+8iOS4jeW4tuWwiOahiO+8iSIsIE5vbmUKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJlc29sdmVkID0gUGF0aChzdHIodGFyZ2V0KSkuZXhwYW5kdXNlcigpLnJlc29sdmUoKQogICAgICAgIGV4Y2VwdCAoT1NFcnJvciwgUnVudGltZUVycm9yKToKICAgICAgICAgICAgcmV0dXJuICJhcHByb3ZlIiwgZiJvcGVuIOi3r+W+keeEoeazleino+aekO+8mnt0YXJnZXR9IiwgImVhc3llZGE6b3Blbi1vdXRzaWRlIgogICAgICAgIGlmIF9vcGVuX2FsbG93ZWQocmVzb2x2ZWQpOgogICAgICAgICAgICByZXR1cm4gImFsbG93IiwgZiJvcGVuIHtyZXNvbHZlZH0iLCBOb25lCiAgICAgICAgcmV0dXJuICJhcHByb3ZlIiwgZiJvcGVuIOWwiOahiOebrumMhOS7peWklueahOaqlOahiO+8mntyZXNvbHZlZH0iLCAiZWFzeWVkYTpvcGVuLW91dHNpZGUiCiAgICBpZiB0b3AgPT0gImludm9rZSI6CiAgICAgICAgY29kZSwgZXJyID0gX2NvZGVfdGV4dChpbnApCiAgICAgICAgaWYgZXJyOgogICAgICAgICAgICByZXR1cm4gImFwcHJvdmUiLCBlcnIsICJlYXN5ZWRhOmludm9rZS11bnJlYWRhYmxlIgogICAgICAgIGZvciByeCwgd2h5IGluIEJMT0NLX0NPREU6CiAgICAgICAgICAgIG0gPSByeC5zZWFyY2goY29kZSkKICAgICAgICAgICAgaWYgbToKICAgICAgICAgICAgICAgIHJldHVybiAiYmxvY2siLCAoZiJFYXN5RURBIGludm9rZSDooqvmk4vvvJp7d2h5fe+8iOeoi+W8j+eivOWQq+OAjHttLmdyb3VwKDApfeOAje+8ieOAgiIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIuS4jeimgeaUueWvq+aIlue5numBju+8m+mcgOimgeaZguWvq+mAsuW+heeiuuiqjeS6i+mgheiri+iAgemXhuiZleeQhuOAgiIpLCBOb25lCiAgICAgICAgcmV0dXJuICJhbGxvdyIsICJpbnZva2XvvIjmnKrlkKvnpoHmraLnmoQgQVBJ77yJIiwgTm9uZQogICAgcmV0dXJuICJhcHByb3ZlIiwgZiLmnKrliJflhaXopo/liYfnmoQgRWFzeUVEQSDmjIfku6TvvJp7cGF0aH0iLCBmImVhc3llZGE6e3RvcH0iCgoKZGVmIF9sb2codG9vbF9uYW1lLCBhcmdzLCBhY3Rpb24sIHJlYXNvbiwgcnVsZV9rZXksIHNlc3Npb25faWQpIC0+IE5vbmU6CiAgICB0cnk6CiAgICAgICAgaW5wID0gYXJncy5nZXQoImlucHV0IikgaWYgaXNpbnN0YW5jZShhcmdzLCBkaWN0KSBlbHNlIE5vbmUKICAgICAgICByYXcgPSBqc29uLmR1bXBzKGlucCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBzb3J0X2tleXM9VHJ1ZSkgaWYgaW5wIGlzIG5vdCBOb25lIGVsc2UgIiIKICAgICAgICBlbnRyeSA9IHsKICAgICAgICAgICAgInRpbWUiOiBkdC5kYXRldGltZS5ub3coKS5pc29mb3JtYXQodGltZXNwZWM9InNlY29uZHMiKSwKICAgICAgICAgICAgImV2ZW50IjogImRlY2lzaW9uIiwKICAgICAgICAgICAgInByb2ZpbGUiOiBQYXRoKG9zLmVudmlyb24uZ2V0KCJIRVJNRVNfSE9NRSIsICI/IikpLm5hbWUsCiAgICAgICAgICAgICJzZXNzaW9uIjogc2Vzc2lvbl9pZCwgInRvb2wiOiB0b29sX25hbWUsCiAgICAgICAgICAgICJwYXRoIjogKGFyZ3Mgb3Ige30pLmdldCgicGF0aCIpLCAiYWN0aW9uIjogYWN0aW9uLCAicmVhc29uIjogcmVhc29uLAogICAgICAgICAgICAicnVsZV9rZXkiOiBydWxlX2tleSwgImlucHV0X3NoYTI1NiI6IGhhc2hsaWIuc2hhMjU2KHJhdy5lbmNvZGUoKSkuaGV4ZGlnZXN0KClbOjE2XSwKICAgICAgICAgICAgImlucHV0X2hlYWQiOiByYXdbOjMwMF0sCiAgICAgICAgfQogICAgICAgIExPR19GSUxFLnBhcmVudC5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgICAgIHdpdGggTE9HX0ZJTEUub3BlbigiYSIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoanNvbi5kdW1wcyhlbnRyeSwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICJcbiIpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIGxvZ2dlci5leGNlcHRpb24oImVhc3llZGEtZ3VhcmQ6IGxvZyBmYWlsZWQiKQoKCmRlZiBndWFyZCh0b29sX25hbWU9IiIsIGFyZ3M9Tm9uZSwgc2Vzc2lvbl9pZD0iIiwgKiprd2FyZ3MpOgogICAgaWYgbm90IHN0cih0b29sX25hbWUpLnN0YXJ0c3dpdGgoVE9PTF9QUkVGSVgpOgogICAgICAgIHJldHVybiBOb25lCiAgICB0cnk6CiAgICAgICAgYWN0aW9uLCByZWFzb24sIHJ1bGVfa2V5ID0gZGVjaWRlKHN0cih0b29sX25hbWUpLCBhcmdzIGlmIGlzaW5zdGFuY2UoYXJncywgZGljdCkgZWxzZSB7fSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgZmFpbCBjbG9zZWQKICAgICAgICBsb2dnZXIuZXhjZXB0aW9uKCJlYXN5ZWRhLWd1YXJkOiBkZWNpZGUgZmFpbGVkIikKICAgICAgICBhY3Rpb24sIHJlYXNvbiwgcnVsZV9rZXkgPSAiYmxvY2siLCBmImVhc3llZGEtZ3VhcmQg5YWn6YOo6Yyv6Kqk77yM5bey5pOL5LiL77yIe3R5cGUoZSkuX19uYW1lX19977yJIiwgTm9uZQogICAgX2xvZyh0b29sX25hbWUsIGFyZ3Mgb3Ige30sIGFjdGlvbiwgcmVhc29uLCBydWxlX2tleSwgc2Vzc2lvbl9pZCkKICAgIGlmIGFjdGlvbiA9PSAiYWxsb3ciOgogICAgICAgIHJldHVybiBOb25lCiAgICBpZiBhY3Rpb24gPT0gImJsb2NrIjoKICAgICAgICByZXR1cm4geyJhY3Rpb24iOiAiYmxvY2siLCAibWVzc2FnZSI6IHJlYXNvbn0KICAgIHJldHVybiB7ImFjdGlvbiI6ICJhcHByb3ZlIiwgIm1lc3NhZ2UiOiByZWFzb24sICJydWxlX2tleSI6IHJ1bGVfa2V5fQoKCmRlZiBfZXJyb3JfaW5mbyhyZXN1bHQpIC0+IHR1cGxlW2Jvb2wsIHN0ciB8IE5vbmUsIHN0ciB8IE5vbmVdOgogICAgIiIiKG9rLCBlcnJvcl9jb2RlLCBlcnJvcl9tZXNzYWdlKSBmcm9tIGFuIE1DUCB0b29sIHJlc3VsdCBzdHJpbmcuCgogICAgRWFzeUVEQSBlcnJvcnMgYXJyaXZlIGFzIHsiZXJyb3IiOiAiPEpTT04gdGV4dCB7b2s6ZmFsc2UsIGVycm9yOntjb2RlLCBtZXNzYWdlfX0+In07CiAgICBIZXJtZXMnIG93biBlcnJvcnMgKGNpcmN1aXQgYnJlYWtlciwgbWlzc2luZyBhcmdzKSBhcmUgeyJlcnJvciI6ICI8cGxhaW4gdGV4dD4ifS4KICAgICIiIgogICAgdGV4dCA9IHJlc3VsdCBpZiBpc2luc3RhbmNlKHJlc3VsdCwgc3RyKSBlbHNlIGpzb24uZHVtcHMocmVzdWx0LCBlbnN1cmVfYXNjaWk9RmFsc2UsIGRlZmF1bHQ9c3RyKQogICAgdHJ5OgogICAgICAgIG91dGVyID0ganNvbi5sb2Fkcyh0ZXh0KQogICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHJldHVybiBUcnVlLCBOb25lLCBOb25lCiAgICBpZiBub3QgaXNpbnN0YW5jZShvdXRlciwgZGljdCk6CiAgICAgICAgcmV0dXJuIFRydWUsIE5vbmUsIE5vbmUKICAgIGVyciA9IG91dGVyLmdldCgiZXJyb3IiKQogICAgaWYgZXJyIGlzIE5vbmU6CiAgICAgICAgaW5uZXJfb2sgPSBvdXRlci5nZXQoIm9rIikKICAgICAgICBpZiBpbm5lcl9vayBpcyBGYWxzZSBhbmQgaXNpbnN0YW5jZShvdXRlci5nZXQoImVycm9yIiksIGRpY3QpOgogICAgICAgICAgICBlID0gb3V0ZXJbImVycm9yIl0KICAgICAgICAgICAgcmV0dXJuIEZhbHNlLCBlLmdldCgiY29kZSIpLCBzdHIoZS5nZXQoIm1lc3NhZ2UiKSlbOjUwMF0KICAgICAgICByZXR1cm4gVHJ1ZSwgTm9uZSwgTm9uZQogICAgaWYgaXNpbnN0YW5jZShlcnIsIHN0cik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBpbm5lciA9IGpzb24ubG9hZHMoZXJyKQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICBpbm5lciA9IE5vbmUKICAgICAgICBpZiBpc2luc3RhbmNlKGlubmVyLCBkaWN0KSBhbmQgaXNpbnN0YW5jZShpbm5lci5nZXQoImVycm9yIiksIGRpY3QpOgogICAgICAgICAgICBlID0gaW5uZXJbImVycm9yIl0KICAgICAgICAgICAgcmV0dXJuIEZhbHNlLCBlLmdldCgiY29kZSIpLCBzdHIoZS5nZXQoIm1lc3NhZ2UiKSlbOjUwMF0KICAgICAgICBjb2RlID0gIkhFUk1FU19DSVJDVUlUX09QRU4iIGlmICJ1bnJlYWNoYWJsZSBhZnRlciIgaW4gZXJyIGVsc2UgIkhFUk1FU19FUlJPUiIKICAgICAgICByZXR1cm4gRmFsc2UsIGNvZGUsIGVycls6NTAwXQogICAgaWYgaXNpbnN0YW5jZShlcnIsIGRpY3QpOgogICAgICAgIHJldHVybiBGYWxzZSwgZXJyLmdldCgiY29kZSIpLCBzdHIoZXJyLmdldCgibWVzc2FnZSIpKVs6NTAwXQogICAgcmV0dXJuIEZhbHNlLCAiRVJST1IiLCBzdHIoZXJyKVs6NTAwXQoKCmRlZiByZWNvcmRfcmVzdWx0KHRvb2xfbmFtZT0iIiwgYXJncz1Ob25lLCByZXN1bHQ9Tm9uZSwgc2Vzc2lvbl9pZD0iIiwgc3RhdHVzPU5vbmUsCiAgICAgICAgICAgICAgICAgIGR1cmF0aW9uX21zPU5vbmUsICoqa3dhcmdzKToKICAgICIiInBvc3RfdG9vbF9jYWxsOiBsb2cgdGhlIG91dGNvbWUgKG9rIC8gZXJyb3IgY29kZSAvIG1lc3NhZ2UpIG9mIGV2ZXJ5IEVhc3lFREEgY2FsbC4iIiIKICAgIGlmIG5vdCBzdHIodG9vbF9uYW1lKS5zdGFydHN3aXRoKFRPT0xfUFJFRklYKToKICAgICAgICByZXR1cm4gTm9uZQogICAgdHJ5OgogICAgICAgIG9rLCBjb2RlLCBtc2cgPSBfZXJyb3JfaW5mbyhyZXN1bHQpCiAgICAgICAgZW50cnkgPSB7CiAgICAgICAgICAgICJ0aW1lIjogZHQuZGF0ZXRpbWUubm93KCkuaXNvZm9ybWF0KHRpbWVzcGVjPSJzZWNvbmRzIiksCiAgICAgICAgICAgICJldmVudCI6ICJyZXN1bHQiLAogICAgICAgICAgICAicHJvZmlsZSI6IFBhdGgob3MuZW52aXJvbi5nZXQoIkhFUk1FU19IT01FIiwgIj8iKSkubmFtZSwKICAgICAgICAgICAgInNlc3Npb24iOiBzZXNzaW9uX2lkLCAidG9vbCI6IHRvb2xfbmFtZSwKICAgICAgICAgICAgInBhdGgiOiAoYXJncyBvciB7fSkuZ2V0KCJwYXRoIikgaWYgaXNpbnN0YW5jZShhcmdzLCBkaWN0KSBlbHNlIE5vbmUsCiAgICAgICAgICAgICJvayI6IG9rLCAiZXJyb3JfY29kZSI6IGNvZGUsICJlcnJvcl9tZXNzYWdlIjogbXNnLAogICAgICAgICAgICAic3RhdHVzIjogc3RhdHVzLCAiZHVyYXRpb25fbXMiOiBkdXJhdGlvbl9tcywKICAgICAgICB9CiAgICAgICAgTE9HX0ZJTEUucGFyZW50Lm1rZGlyKGV4aXN0X29rPVRydWUpCiAgICAgICAgd2l0aCBMT0dfRklMRS5vcGVuKCJhIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZShqc29uLmR1bXBzKGVudHJ5LCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIikKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgbG9nZ2VyLmV4Y2VwdGlvbigiZWFzeWVkYS1ndWFyZDogcmVzdWx0IGxvZyBmYWlsZWQiKQogICAgcmV0dXJuIE5vbmUKCgpkZWYgcmVnaXN0ZXIoY3R4KToKICAgIGN0eC5yZWdpc3Rlcl9ob29rKCJwcmVfdG9vbF9jYWxsIiwgZ3VhcmQpCiAgICBjdHgucmVnaXN0ZXJfaG9vaygicG9zdF90b29sX2NhbGwiLCByZWNvcmRfcmVzdWx0KQo=
+"""easyeda-guard: policy gate for EasyEDA MCP calls (replaces per-call approval).
+
+Hermes' `trust: untrusted` asks the owner on EVERY write-capable MCP call and cannot
+remember "always" (2026-12-08: drawing a schematic needs dozens of calls). The EasyEDA
+server is therefore configured `trust: full` and this `pre_tool_call` hook decides:
+
+  allow     help / discover tools; call paths doctor, doc, functions, format, session,
+            open inside ~/Documents/EasyEDA-Pro/projects; invoke whose code
+            has no blocked API
+  block     call paths mode (except mode.query) / config / activate / stop (2026-12-14: activate started a second
+            EasyEDA under the agent's gateway; only the owner / Kiro start or stop EasyEDA); invoke code that exports manufacturing files,
+            deletes projects/documents, touches the file system or the network, or orders
+  approve   (owner decides; [a]lways is remembered per rule key) open outside the
+            projects dir, invoke with unreadable --code-file, any unknown path
+
+Fail closed: any internal error blocks the call. Every decision is appended to
+~/ai-electronics/logs/easyeda_calls.jsonl.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import logging
+import os
+import re
+from pathlib import Path
+
+logger = logging.getLogger(__name__)
+
+TOOL_PREFIX = "mcp__easyeda__"
+CALL_TOOL = "mcp__easyeda__easyeda_pro_call"
+PROJECTS_DIR = Path("/home/alex_chiang/Documents/EasyEDA-Pro/projects")
+# 2026-12-15 (Redmine #157): EasyEDA projects live inside ai-electronics:
+#   projects/<project>/02_schematic/easyeda/, projects/_eda_tests/easyeda/, training/easyeda/
+AI_ROOT = Path(__file__).resolve().parents[3]
+OPEN_DIRS = [PROJECTS_DIR, AI_ROOT / "projects" / "_eda_tests" / "easyeda", AI_ROOT / "training" / "easyeda"]
+
+
+def _open_allowed(resolved: Path) -> bool:
+    if any(resolved == d or d in resolved.parents for d in OPEN_DIRS):
+        return True
+    proj = AI_ROOT / "projects"
+    for par in resolved.parents:
+        if par.name == "easyeda" and par.parent.name == "02_schematic" and par.parent.parent.parent == proj:
+            return True
+    return False
+LOG_FILE = Path(__file__).resolve().parents[3] / "logs" / "easyeda_calls.jsonl"  # ai-electronics/logs
+
+ALLOW_PATHS = {"doctor", "doc", "functions", "format", "session", "help"}
+BLOCK_PATHS = {"mode": "切換 EasyEDA 線上 / 離線模式會影響所有視窗（mode.query 查詢可以用）",
+               "config": "修改 EasyEDA 專案 / 元件庫目錄與檔案存取白名單",
+               "activate": "會另外開一個 EasyEDA（2026-12-14 造成兩個 EasyEDA 搶同一個設定目錄）；EasyEDA 沒開或看不到 session 時停下回報，由老闆或 Kiro 處理",
+               "stop": "會關掉 EasyEDA，影響老闆和其他 Agent 正在用的視窗"}
+BLOCK_CODE = [
+    (re.compile(r"ManufactureData|gerber", re.I), "匯出 Gerber / 製造資料（G3、G5 未批准，Agent 一律不得輸出）"),
+    (re.compile(r"\bbom\b|getBom|BomFile|PickAndPlace|\bcpl\b|getCpl", re.I), "匯出 BOM / CPL（G5 未批准，Agent 一律不得輸出）"),
+    (re.compile(r"\bexport\w*\s*\(|\.export\w*\b", re.I), "匯出檔案"),
+    (re.compile(r"delete(Project|Board|Document|Schematic|Pcb|Panel|Page)\b|\.removeProject", re.I), "刪除專案或文件"),
+    (re.compile(r"sys_FileSystem|saveFileToFileSystem|readFileFromFileSystem", re.I), "直接讀寫檔案系統"),
+    (re.compile(r"\bfetch\s*\(|XMLHttpRequest|WebSocket|sys_ClientUrl", re.I), "連線到外部網路"),
+    (re.compile(r"jlcpcb|placeOrder|\border\w*\s*\(", re.I), "下單 / 連到 JLCPCB"),
+]
+
+
+def _norm_path(p) -> str:
+    return str(p or "").strip().lower().replace("/", ".").strip(".")
+
+
+def _code_text(inp: dict) -> tuple[str, str | None]:
+    """All code the invoke would run: inline code plus --code-file content."""
+    parts = [json.dumps(inp, ensure_ascii=False)]
+    for key in ("code-file", "codeFile", "code_file", "file"):
+        f = inp.get(key)
+        if f:
+            try:
+                parts.append(Path(str(f)).expanduser().read_text(encoding="utf-8", errors="replace")[:2_000_000])
+            except OSError as e:
+                return "\n".join(parts), f"讀不到 code-file：{f}（{type(e).__name__}）"
+    return "\n".join(parts), None
+
+
+def decide(tool_name: str, args: dict) -> tuple[str, str, str | None]:
+    """Return (action, reason, rule_key). action: allow | block | approve."""
+    if not tool_name.startswith(TOOL_PREFIX):
+        return "allow", "not easyeda", None
+    if tool_name != CALL_TOOL:
+        return "allow", "help / discover（唯讀）", None
+    path = _norm_path(args.get("path"))
+    top = path.split(".")[0] if path else ""
+    inp = args.get("input") if isinstance(args.get("input"), dict) else {}
+    if not top:
+        return "allow", "缺少 path（Hermes 會直接報錯）", None
+    if path == "mode.query":
+        return "allow", "mode.query（唯讀：查目前的線上 / 離線模式）", None
+    if top in BLOCK_PATHS:
+        return "block", f"EasyEDA `{path}` 被擋：{BLOCK_PATHS[top]}。這個操作只能由老闆自己做。", None
+    if path == "session.abort":
+        return "approve", "強制關閉 EasyEDA session（可能是別的 Agent 或老闆的視窗，未存檔內容會遺失）", "easyeda:session-abort"
+    if top in ALLOW_PATHS:
+        return "allow", f"{path}（唯讀 / 收尾）", None
+    if top == "open":
+        target = inp.get("path") or inp.get("project")
+        if not target:
+            return "allow", "open（不帶專案）", None
+        try:
+            resolved = Path(str(target)).expanduser().resolve()
+        except (OSError, RuntimeError):
+            return "approve", f"open 路徑無法解析：{target}", "easyeda:open-outside"
+        if _open_allowed(resolved):
+            return "allow", f"open {resolved}", None
+        return "approve", f"open 專案目錄以外的檔案：{resolved}", "easyeda:open-outside"
+    if top == "invoke":
+        code, err = _code_text(inp)
+        if err:
+            return "approve", err, "easyeda:invoke-unreadable"
+        for rx, why in BLOCK_CODE:
+            m = rx.search(code)
+            if m:
+                return "block", (f"EasyEDA invoke 被擋：{why}（程式碼含「{m.group(0)}」）。"
+                                 "不要改寫或繞過；需要時寫進待確認事項請老闆處理。"), None
+        return "allow", "invoke（未含禁止的 API）", None
+    return "approve", f"未列入規則的 EasyEDA 指令：{path}", f"easyeda:{top}"
+
+
+def _log(tool_name, args, action, reason, rule_key, session_id) -> None:
+    try:
+        inp = args.get("input") if isinstance(args, dict) else None
+        raw = json.dumps(inp, ensure_ascii=False, sort_keys=True) if inp is not None else ""
+        entry = {
+            "time": dt.datetime.now().isoformat(timespec="seconds"),
+            "event": "decision",
+            "profile": Path(os.environ.get("HERMES_HOME", "?")).name,
+            "session": session_id, "tool": tool_name,
+            "path": (args or {}).get("path"), "action": action, "reason": reason,
+            "rule_key": rule_key, "input_sha256": hashlib.sha256(raw.encode()).hexdigest()[:16],
+            "input_head": raw[:300],
+        }
+        LOG_FILE.parent.mkdir(exist_ok=True)
+        with LOG_FILE.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    except Exception:
+        logger.exception("easyeda-guard: log failed")
+
+
+def guard(tool_name="", args=None, session_id="", **kwargs):
+    if not str(tool_name).startswith(TOOL_PREFIX):
+        return None
+    try:
+        action, reason, rule_key = decide(str(tool_name), args if isinstance(args, dict) else {})
+    except Exception as e:  # fail closed
+        logger.exception("easyeda-guard: decide failed")
+        action, reason, rule_key = "block", f"easyeda-guard 內部錯誤，已擋下（{type(e).__name__}）", None
+    _log(tool_name, args or {}, action, reason, rule_key, session_id)
+    if action == "allow":
+        return None
+    if action == "block":
+        return {"action": "block", "message": reason}
+    return {"action": "approve", "message": reason, "rule_key": rule_key}
+
+
+def _error_info(result) -> tuple[bool, str | None, str | None]:
+    """(ok, error_code, error_message) from an MCP tool result string.
+
+    EasyEDA errors arrive as {"error": "<JSON text {ok:false, error:{code, message}}>"};
+    Hermes' own errors (circuit breaker, missing args) are {"error": "<plain text>"}.
+    """
+    text = result if isinstance(result, str) else json.dumps(result, ensure_ascii=False, default=str)
+    try:
+        outer = json.loads(text)
+    except (TypeError, ValueError):
+        return True, None, None
+    if not isinstance(outer, dict):
+        return True, None, None
+    err = outer.get("error")
+    if err is None:
+        inner_ok = outer.get("ok")
+        if inner_ok is False and isinstance(outer.get("error"), dict):
+            e = outer["error"]
+            return False, e.get("code"), str(e.get("message"))[:500]
+        return True, None, None
+    if isinstance(err, str):
+        try:
+            inner = json.loads(err)
+        except ValueError:
+            inner = None
+        if isinstance(inner, dict) and isinstance(inner.get("error"), dict):
+            e = inner["error"]
+            return False, e.get("code"), str(e.get("message"))[:500]
+        code = "HERMES_CIRCUIT_OPEN" if "unreachable after" in err else "HERMES_ERROR"
+        return False, code, err[:500]
+    if isinstance(err, dict):
+        return False, err.get("code"), str(err.get("message"))[:500]
+    return False, "ERROR", str(err)[:500]
+
+
+def record_result(tool_name="", args=None, result=None, session_id="", status=None,
+                  duration_ms=None, **kwargs):
+    """post_tool_call: log the outcome (ok / error code / message) of every EasyEDA call."""
+    if not str(tool_name).startswith(TOOL_PREFIX):
+        return None
+    try:
+        ok, code, msg = _error_info(result)
+        entry = {
+            "time": dt.datetime.now().isoformat(timespec="seconds"),
+            "event": "result",
+            "profile": Path(os.environ.get("HERMES_HOME", "?")).name,
+            "session": session_id, "tool": tool_name,
+            "path": (args or {}).get("path") if isinstance(args, dict) else None,
+            "ok": ok, "error_code": code, "error_message": msg,
+            "status": status, "duration_ms": duration_ms,
+        }
+        LOG_FILE.parent.mkdir(exist_ok=True)
+        with LOG_FILE.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    except Exception:
+        logger.exception("easyeda-guard: result log failed")
+    return None
+
+
+def register(ctx):
+    ctx.register_hook("pre_tool_call", guard)
+    ctx.register_hook("post_tool_call", record_result)

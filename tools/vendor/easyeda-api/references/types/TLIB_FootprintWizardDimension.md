@@ -1,1 +1,13 @@
-IyBUTElCXF9Gb290cHJpbnRXaXphcmREaW1lbnNpb24gdHlwZQoK5YWB6K645oyJ5pyA5bCP5YC85LiO5pyA5aSn5YC857uZ5Ye655qE5bC65a+4CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbiA9IG51bWJlciB8IFtudW1iZXIsIG51bWJlcl07CmBgYAoKIyMgUmVtYXJrcwoK5Lyg5YWl5Y2V5Liq5pWw5a2X5pe277yM5pyA5bCP5YC85LiO5pyA5aSn5YC85Y+W5ZCM5LiA5YC877yb5Lyg5YWl5Lik5Liq5YWD57Sg55qE5pWw57uE5pe277yM5oyJIGBb5pyA5bCP5YC8LCDmnIDlpKflgLxdYCDnkIbop6M=
+# TLIB\_FootprintWizardDimension type
+
+允许按最小值与最大值给出的尺寸
+
+## Signature
+
+```typescript
+type TLIB_FootprintWizardDimension = number | [number, number];
+```
+
+## Remarks
+
+传入单个数字时，最小值与最大值取同一值；传入两个元素的数组时，按 `[最小值, 最大值]` 理解

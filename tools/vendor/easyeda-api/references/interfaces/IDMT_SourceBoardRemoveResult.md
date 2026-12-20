@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZFJlbW92ZVJlc3VsdCBpbnRlcmZhY2UKCuWIoOmZpOadv+WtkOe7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZUJvYXJkUmVtb3ZlUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2FyZE5hbWVdKC4vSURNVF9Tb3VyY2VCb2FyZFJlbW92ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5p2/5a2Q5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvYXJkbmFtZQoKIyBJRE1UXF9Tb3VyY2VCb2FyZFJlbW92ZVJlc3VsdC5ib2FyZE5hbWUgcHJvcGVydHkKCuadv+WtkOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkTmFtZTogc3RyaW5nOwpgYGAK
+# IDMT\_SourceBoardRemoveResult interface
+
+删除板子结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardRemoveResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName](./IDMT_SourceBoardRemoveResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+板子名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceBoardRemoveResult.boardName property
+
+板子名称
+
+## Signature
+
+```typescript
+boardName: string;
+```

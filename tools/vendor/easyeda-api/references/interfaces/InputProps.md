@@ -1,1 +1,547 @@
-IyBJbnB1dFByb3BzIGludGVyZmFjZQoK6L6T5YWl5qGG57uE5Lu277ya5pSv5oyB5LiL5ouJ44CB5pCc57Si44CB5riF6Zmk44CB5YmN5ZCO57yA562J5aSa56eN5b2i5oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElucHV0UHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NsZWFyQnRuP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgU2hvdyBjbGVhciBidXR0b24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGlja0J0bj9dKC4vSW5wdXRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIHNob3cgdGhlIGNsaWNrIGJ1dHRvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rpc2FibGVkP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgRGlzYWJsZSBpbnB1dAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Ryb3BEb3duTGlzdD9dKC4vSW5wdXRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbTGlzdENoaWxkcmVuXSguL0xpc3RDaGlsZHJlbi5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERyb3Bkb3duIGxpc3QgZGF0YS4gV2hlbiBwcm92aWRlZCwgdGhlIGlucHV0IGJveCBjYW4gc2VsZWN0IGZyb20gYSBkcm9wZG93bgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQWRkQ2xpY2s/XSguL0lucHV0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGRhdGE6IHN0cmluZykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54K55Ye75re75Yqg5oyJ6ZKu5pe26Kem5Y+R77yM5Y+C5pWw5Li65b2T5YmN6L6T5YWl5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25CbHVyP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihkYXRhOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi+k+WFpeahhuWkseeEpuaXtuinpuWPke+8jOWPguaVsOS4uuW9k+WJjei+k+WFpeWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihkYXRhOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi+k+WFpeWGheWuueWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uuacgOaWsOWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2xpY2s/XSguL0lucHV0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54K55Ye76L6T5YWl5qGG5pe26Kem5Y+RCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25GaWx0ZXJDbGljaz9dKC4vSW5wdXRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooZGF0YTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnlh7vnrZvpgInmjInpkq7ml7bop6blj5HvvIzlj4LmlbDkuLrlvZPliY3ovpPlhaXlgLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvblNlYXJjaENsaWNrP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihkYXRhOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeCueWHu+aQnOe0ouaMiemSruaXtuinpuWPke+8jOWPguaVsOS4uuW9k+WJjei+k+WFpeWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW290aGVyQXR0cj9dKC4vSW5wdXRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBcW2tleTogc3RyaW5nXF06IHN0cmluZyBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gT3RoZXIgYXR0cmlidXRlcyBhdHRhY2hlZCB0byB0aGUgaW5wdXQgZWxlbWVudCAoa2V5LXZhbHVlIHBhaXIgc3RyaW5nKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BsYWNlaG9sZGVyP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUGxhY2Vob2xkZXIgdGV4dAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByZVRleHQ/XSguL0lucHV0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcmVmaXggdGV4dAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlYWRvbmx5P10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgaXQgaXMgcmVhZC1vbmx5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2VhcmNoQnRuP10oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgU2hvdyBzZWFyY2ggYnV0dG9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGVzdFZhbD9dKC4vSW5wdXRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFZhbGlkYXRpb24gdmFsdWUgZm9yIHRlc3RpbmcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZXh0QWxpZ24/XSguL0lucHV0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ2xlZnQnIFx8ICdjZW50ZXInIFx8ICdyaWdodCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi+k+WFpeahhuWGheaWh+Wtl+awtOW5s+Wvuem9kO+8iOaXp+S4lueVjOWbvueJh+WwuuWvuOi+k+WFpeahhuaVsOWtl+WxheS4reeUqCB0ZXh0QWxpZ246ICdjZW50ZXIn77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JbnB1dFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCid0ZXh0JyBcfCAndGVsZXBob25lJyBcfCAnbnVtYmVyJyBcfCAncGFzc3dvcmQnIFx8ICdjb2xvcicgXHwgJ2VtYWlsJwoKPC90ZD48dGQ+CgpJbnB1dCBib3ggdHlwZSAocmVxdWlyZWQpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWU/XSguL0lucHV0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDdXJyZW50IGlucHV0IHZhbHVlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNsZWFyYnRuCgojIElucHV0UHJvcHMuY2xlYXJCdG4gcHJvcGVydHkKCldoZXRoZXIgU2hvdyBjbGVhciBidXR0b24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGVhckJ0bj86IGJvb2xlYW47CmBgYAoKIyMjIGNsaWNrYnRuCgojIElucHV0UHJvcHMuY2xpY2tCdG4gcHJvcGVydHkKCldoZXRoZXIgdG8gc2hvdyB0aGUgY2xpY2sgYnV0dG9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xpY2tCdG4/OiBib29sZWFuOwpgYGAKCiMjIyBkaXNhYmxlZAoKIyBJbnB1dFByb3BzLmRpc2FibGVkIHByb3BlcnR5CgpXaGV0aGVyIERpc2FibGUgaW5wdXQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIGRyb3Bkb3dubGlzdAoKIyBJbnB1dFByb3BzLmRyb3BEb3duTGlzdCBwcm9wZXJ0eQoKRHJvcGRvd24gbGlzdCBkYXRhLiBXaGVuIHByb3ZpZGVkLCB0aGUgaW5wdXQgYm94IGNhbiBzZWxlY3QgZnJvbSBhIGRyb3Bkb3duCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJvcERvd25MaXN0PzogTGlzdENoaWxkcmVuW107CmBgYAoKIyMjIG9uYWRkY2xpY2sKCiMgSW5wdXRQcm9wcy5vbkFkZENsaWNrIHByb3BlcnR5Cgrngrnlh7vmt7vliqDmjInpkq7ml7bop6blj5HvvIzlj4LmlbDkuLrlvZPliY3ovpPlhaXlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkFkZENsaWNrPzogKGRhdGE6IHN0cmluZykgPT4gdm9pZDsKYGBgCgojIyMgb25ibHVyCgojIElucHV0UHJvcHMub25CbHVyIHByb3BlcnR5CgrovpPlhaXmoYblpLHnhKbml7bop6blj5HvvIzlj4LmlbDkuLrlvZPliY3ovpPlhaXlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkJsdXI/OiAoZGF0YTogc3RyaW5nKSA9PiB2b2lkOwpgYGAKCiMjIyBvbmNoYW5nZQoKIyBJbnB1dFByb3BzLm9uQ2hhbmdlIHByb3BlcnR5CgrovpPlhaXlhoXlrrnlj5jljJbml7bop6blj5HvvIzlj4LmlbDkuLrmnIDmlrDlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNoYW5nZT86IChkYXRhOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9uY2xpY2sKCiMgSW5wdXRQcm9wcy5vbkNsaWNrIHByb3BlcnR5Cgrngrnlh7vovpPlhaXmoYbml7bop6blj5EKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNsaWNrPzogKCkgPT4gdm9pZDsKYGBgCgojIyMgb25maWx0ZXJjbGljawoKIyBJbnB1dFByb3BzLm9uRmlsdGVyQ2xpY2sgcHJvcGVydHkKCueCueWHu+etm+mAieaMiemSruaXtuinpuWPke+8jOWPguaVsOS4uuW9k+WJjei+k+WFpeWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uRmlsdGVyQ2xpY2s/OiAoZGF0YTogc3RyaW5nKSA9PiB2b2lkOwpgYGAKCiMjIyBvbnNlYXJjaGNsaWNrCgojIElucHV0UHJvcHMub25TZWFyY2hDbGljayBwcm9wZXJ0eQoK54K55Ye75pCc57Si5oyJ6ZKu5pe26Kem5Y+R77yM5Y+C5pWw5Li65b2T5YmN6L6T5YWl5YC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25TZWFyY2hDbGljaz86IChkYXRhOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG90aGVyYXR0cgoKIyBJbnB1dFByb3BzLm90aGVyQXR0ciBwcm9wZXJ0eQoKT3RoZXIgYXR0cmlidXRlcyBhdHRhY2hlZCB0byB0aGUgaW5wdXQgZWxlbWVudCAoa2V5LXZhbHVlIHBhaXIgc3RyaW5nKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm90aGVyQXR0cj86IHsgW2tleTogc3RyaW5nXTogc3RyaW5nIH07CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIElucHV0UHJvcHMucGxhY2Vob2xkZXIgcHJvcGVydHkKClBsYWNlaG9sZGVyIHRleHQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwbGFjZWhvbGRlcj86IHN0cmluZzsKYGBgCgojIyMgcHJldGV4dAoKIyBJbnB1dFByb3BzLnByZVRleHQgcHJvcGVydHkKClByZWZpeCB0ZXh0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJlVGV4dD86IHN0cmluZzsKYGBgCgojIyMgcmVhZG9ubHkKCiMgSW5wdXRQcm9wcy5yZWFkb25seSBwcm9wZXJ0eQoKV2hldGhlciBpdCBpcyByZWFkLW9ubHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seT86IGJvb2xlYW47CmBgYAoKIyMjIHNlYXJjaGJ0bgoKIyBJbnB1dFByb3BzLnNlYXJjaEJ0biBwcm9wZXJ0eQoKV2hldGhlciBTaG93IHNlYXJjaCBidXR0b24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWFyY2hCdG4/OiBib29sZWFuOwpgYGAKCiMjIyB0ZXN0dmFsCgojIElucHV0UHJvcHMudGVzdFZhbCBwcm9wZXJ0eQoKVmFsaWRhdGlvbiB2YWx1ZSBmb3IgdGVzdGluZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRlc3RWYWw/OiBzdHJpbmc7CmBgYAoKIyMjIHRleHRhbGlnbgoKIyBJbnB1dFByb3BzLnRleHRBbGlnbiBwcm9wZXJ0eQoK6L6T5YWl5qGG5YaF5paH5a2X5rC05bmz5a+56b2Q77yI5pen5LiW55WM5Zu+54mH5bC65a+46L6T5YWl5qGG5pWw5a2X5bGF5Lit55SoIHRleHRBbGlnbjogJ2NlbnRlcifvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0QWxpZ24/OiAnbGVmdCcgfCAnY2VudGVyJyB8ICdyaWdodCc7CmBgYAoKIyMjIHR5cGUKCiMgSW5wdXRQcm9wcy50eXBlIHByb3BlcnR5CgpJbnB1dCBib3ggdHlwZSAocmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogJ3RleHQnIHwgJ3RlbGVwaG9uZScgfCAnbnVtYmVyJyB8ICdwYXNzd29yZCcgfCAnY29sb3InIHwgJ2VtYWlsJzsKYGBgCgojIyMgdmFsdWUKCiMgSW5wdXRQcm9wcy52YWx1ZSBwcm9wZXJ0eQoKQ3VycmVudCBpbnB1dCB2YWx1ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogc3RyaW5nOwpgYGAK
+# InputProps interface
+
+输入框组件：支持下拉、搜索、清除、前后缀等多种形态
+
+## Signature
+
+```typescript
+interface InputProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[clearBtn?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Show clear button
+
+</td></tr>
+<tr><td>
+
+[clickBtn?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to show the click button
+
+</td></tr>
+<tr><td>
+
+[disabled?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Disable input
+
+</td></tr>
+<tr><td>
+
+[dropDownList?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+[ListChildren](./ListChildren.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ Dropdown list data. When provided, the input box can select from a dropdown
+
+</td></tr>
+<tr><td>
+
+[onAddClick?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+(data: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击添加按钮时触发，参数为当前输入值
+
+</td></tr>
+<tr><td>
+
+[onBlur?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+(data: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 输入框失焦时触发，参数为当前输入值
+
+</td></tr>
+<tr><td>
+
+[onChange?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+(data: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 输入内容变化时触发，参数为最新值
+
+</td></tr>
+<tr><td>
+
+[onClick?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击输入框时触发
+
+</td></tr>
+<tr><td>
+
+[onFilterClick?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+(data: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击筛选按钮时触发，参数为当前输入值
+
+</td></tr>
+<tr><td>
+
+[onSearchClick?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+(data: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击搜索按钮时触发，参数为当前输入值
+
+</td></tr>
+<tr><td>
+
+[otherAttr?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+\{ \[key: string\]: string \}
+
+</td><td>
+
+_(Optional)_ Other attributes attached to the input element (key-value pair string)
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Placeholder text
+
+</td></tr>
+<tr><td>
+
+[preText?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Prefix text
+
+</td></tr>
+<tr><td>
+
+[readonly?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is read-only
+
+</td></tr>
+<tr><td>
+
+[searchBtn?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Show search button
+
+</td></tr>
+<tr><td>
+
+[testVal?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Validation value for testing
+
+</td></tr>
+<tr><td>
+
+[textAlign?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+'left' \| 'center' \| 'right'
+
+</td><td>
+
+_(Optional)_ 输入框内文字水平对齐（旧世界图片尺寸输入框数字居中用 textAlign: 'center'）
+
+</td></tr>
+<tr><td>
+
+[type](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+'text' \| 'telephone' \| 'number' \| 'password' \| 'color' \| 'email'
+
+</td><td>
+
+Input box type (required)
+
+</td></tr>
+<tr><td>
+
+[value?](./InputProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Current input value
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### clearbtn
+
+# InputProps.clearBtn property
+
+Whether Show clear button
+
+## Signature
+
+```typescript
+clearBtn?: boolean;
+```
+
+### clickbtn
+
+# InputProps.clickBtn property
+
+Whether to show the click button
+
+## Signature
+
+```typescript
+clickBtn?: boolean;
+```
+
+### disabled
+
+# InputProps.disabled property
+
+Whether Disable input
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### dropdownlist
+
+# InputProps.dropDownList property
+
+Dropdown list data. When provided, the input box can select from a dropdown
+
+## Signature
+
+```typescript
+dropDownList?: ListChildren[];
+```
+
+### onaddclick
+
+# InputProps.onAddClick property
+
+点击添加按钮时触发，参数为当前输入值
+
+## Signature
+
+```typescript
+onAddClick?: (data: string) => void;
+```
+
+### onblur
+
+# InputProps.onBlur property
+
+输入框失焦时触发，参数为当前输入值
+
+## Signature
+
+```typescript
+onBlur?: (data: string) => void;
+```
+
+### onchange
+
+# InputProps.onChange property
+
+输入内容变化时触发，参数为最新值
+
+## Signature
+
+```typescript
+onChange?: (data: string) => void;
+```
+
+### onclick
+
+# InputProps.onClick property
+
+点击输入框时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```
+
+### onfilterclick
+
+# InputProps.onFilterClick property
+
+点击筛选按钮时触发，参数为当前输入值
+
+## Signature
+
+```typescript
+onFilterClick?: (data: string) => void;
+```
+
+### onsearchclick
+
+# InputProps.onSearchClick property
+
+点击搜索按钮时触发，参数为当前输入值
+
+## Signature
+
+```typescript
+onSearchClick?: (data: string) => void;
+```
+
+### otherattr
+
+# InputProps.otherAttr property
+
+Other attributes attached to the input element (key-value pair string)
+
+## Signature
+
+```typescript
+otherAttr?: { [key: string]: string };
+```
+
+### placeholder
+
+# InputProps.placeholder property
+
+Placeholder text
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### pretext
+
+# InputProps.preText property
+
+Prefix text
+
+## Signature
+
+```typescript
+preText?: string;
+```
+
+### readonly
+
+# InputProps.readonly property
+
+Whether it is read-only
+
+## Signature
+
+```typescript
+readonly?: boolean;
+```
+
+### searchbtn
+
+# InputProps.searchBtn property
+
+Whether Show search button
+
+## Signature
+
+```typescript
+searchBtn?: boolean;
+```
+
+### testval
+
+# InputProps.testVal property
+
+Validation value for testing
+
+## Signature
+
+```typescript
+testVal?: string;
+```
+
+### textalign
+
+# InputProps.textAlign property
+
+输入框内文字水平对齐（旧世界图片尺寸输入框数字居中用 textAlign: 'center'）
+
+## Signature
+
+```typescript
+textAlign?: 'left' | 'center' | 'right';
+```
+
+### type
+
+# InputProps.type property
+
+Input box type (required)
+
+## Signature
+
+```typescript
+type: 'text' | 'telephone' | 'number' | 'password' | 'color' | 'email';
+```
+
+### value
+
+# InputProps.value property
+
+Current input value
+
+## Signature
+
+```typescript
+value?: string;
+```

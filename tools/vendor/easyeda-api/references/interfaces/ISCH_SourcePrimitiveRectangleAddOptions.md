@@ -1,1 +1,174 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGVBZGRPcHRpb25zIGludGVyZmFjZQoK55+p5b2i5Yib5bu66YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlUmVjdGFuZ2xlQWRkT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFJlbWFya3MKCuaPj+i+ueS4juWhq+WFheagt+W8j+S4jeWHuueOsOWcqOWPguaVsOS4re+8jOeUseWGhemDqOaMieeOsOacieinhOWImeWGs+WumgoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltoZWlnaHRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGVBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLpq5jluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGVBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5peL6L2s6KeS5bqm77yM57y655yB5Li6IGAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlUmVjdGFuZ2xlQWRkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK55+p5b2i5a695bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZVJlY3RhbmdsZUFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuefqeW9ouW3puS4i+inkiBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGVBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLlt6bkuIvop5IgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaGVpZ2h0CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZVJlY3RhbmdsZUFkZE9wdGlvbnMuaGVpZ2h0IHByb3BlcnR5Cgrnn6nlvaLpq5jluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWlnaHQ6IG51bWJlcjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlUmVjdGFuZ2xlQWRkT3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yM57y655yB5Li6IGAwYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyB3aWR0aAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGVBZGRPcHRpb25zLndpZHRoIHByb3BlcnR5Cgrnn6nlvaLlrr3luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZVJlY3RhbmdsZUFkZE9wdGlvbnMueCBwcm9wZXJ0eQoK55+p5b2i5bem5LiL6KeSIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZVJlY3RhbmdsZUFkZE9wdGlvbnMueSBwcm9wZXJ0eQoK55+p5b2i5bem5LiL6KeSIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# ISCH\_SourcePrimitiveRectangleAddOptions interface
+
+矩形创建选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveRectangleAddOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+描边与填充样式不出现在参数中，由内部按现有规则决定
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./ISCH_SourcePrimitiveRectangleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形高度
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveRectangleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，缺省为 `0`
+
+</td></tr>
+<tr><td>
+
+[width](./ISCH_SourcePrimitiveRectangleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形宽度
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveRectangleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形左下角 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveRectangleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形左下角 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# ISCH\_SourcePrimitiveRectangleAddOptions.height property
+
+矩形高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveRectangleAddOptions.rotation property
+
+旋转角度，缺省为 `0`
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### width
+
+# ISCH\_SourcePrimitiveRectangleAddOptions.width property
+
+矩形宽度
+
+## Signature
+
+```typescript
+width: number;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveRectangleAddOptions.x property
+
+矩形左下角 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveRectangleAddOptions.y property
+
+矩形左下角 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

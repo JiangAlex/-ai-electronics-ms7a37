@@ -1,1 +1,1298 @@
-IyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUgY2xhc3MKCuefqeW9ouWbvuWFgwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlIGltcGxlbWVudHMgSVBOTF9QcmltaXRpdmUKYGBgCioqSW1wbGVtZW50czoqKiBbSVBOTFxfUHJpbWl0aXZlXSguLi9pbnRlcmZhY2VzL0lQTkxfUHJpbWl0aXZlLm1kKQoKIyMgUmVtYXJrcwoK55+p5b2i5Zu+5YWD5a+56LGh77yM6YCa6L+H5pON5L2c57G75Yib5bu65oiW5p+l6K+i6I635b6XCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZG9uZSgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWwhuacrOWcsOWxnuaAp+WQjOatpeWIsOeUu+W4gwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9GaWxsQ29sb3IoKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrojrflj5blsZ7mgKfnirbmgIHvvJrloavlhYXpopzoibIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfSGVpZ2h0KCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya6auY5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX0xheWVyKCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5Zu+5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1ByaW1pdGl2ZUlkKCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5Zu+5YWDIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1ByaW1pdGl2ZUxvY2soKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrojrflj5blsZ7mgKfnirbmgIHvvJrmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZSgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWbvuWFg+exu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9Sb3RhdGlvbigpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9SeCgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWchuinkiBYIOWNiuW+hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9SeSgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWchuinkiBZIOWNiuW+hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9TdHJva2VDb2xvcigpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muaPj+i+ueminOiJsgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9TdHJva2VXaWR0aCgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muaPj+i+ueWuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9XaWR0aCgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9YKCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5Y+C6ICD54K5IFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1koKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrojrflj5blsZ7mgKfnirbmgIHvvJrlj4LogIPngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0FzeW5jKCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5piv5ZCm5Li65byC5q2l5qih5byPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVzZXQoKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrph43nva7mnKzlnLDlsZ7mgKfkuLrnlLvluIPlvZPliY3nirbmgIEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfRmlsbENvbG9yKGZpbGxDb2xvcildKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5aGr5YWF6aKc6ImyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX0hlaWdodChoZWlnaHQpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiuvue9ruWxnuaAp+eKtuaAge+8mumrmOW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9MYXllcihsYXllcildKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5Zu+5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1ByaW1pdGl2ZUxvY2socHJpbWl0aXZlTG9jayldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1JvdGF0aW9uKHJvdGF0aW9uKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrorr7nva7lsZ7mgKfnirbmgIHvvJrml4vovazop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfUngocngpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiuvue9ruWxnuaAp+eKtuaAge+8muWchuinkiBYIOWNiuW+hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9SeShyeSldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5ZyG6KeSIFkg5Y2K5b6ECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1N0cm9rZUNvbG9yKHN0cm9rZUNvbG9yKV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrorr7nva7lsZ7mgKfnirbmgIHvvJrmj4/ovrnpopzoibIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfU3Ryb2tlV2lkdGgoc3Ryb2tlV2lkdGgpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiuvue9ruWxnuaAp+eKtuaAge+8muaPj+i+ueWuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9XaWR0aCh3aWR0aCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5a695bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1goeCldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5Y+C6ICD54K5IFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1koeSldKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5Y+C6ICD54K5IFkg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG9Bc3luYygpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIh+aNouS4uuW8guatpeaooeW8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvU3luYygpXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIh+aNouS4uuWQjOatpeaooeW8jwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZG9uZQoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZG9uZSgpIG1ldGhvZAoK5bCG5pys5Zyw5bGe5oCn5ZCM5q2l5Yiw55S75biDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG9uZSgpOiBQcm9taXNlPElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpPCEtLSAtLT4mZ3Q7Cgrlm77lhYPlr7nosaEKCiMjIyBnZXRzdGF0ZV9maWxsY29sb3IKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldFN0YXRlXF9GaWxsQ29sb3IoKSBtZXRob2QKCuiOt+WPluWxnuaAp+eKtuaAge+8muWhq+WFheminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX0ZpbGxDb2xvcigpOiBzdHJpbmcgfCB1bmRlZmluZWQ7CmBgYAoKIyMgUmV0dXJucwoKc3RyaW5nIFx8IHVuZGVmaW5lZAoK5aGr5YWF6aKc6Imy77yM5peg5aGr5YWF6L+U5ZueIGB1bmRlZmluZWRgCgojIyMgZ2V0c3RhdGVfaGVpZ2h0CgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfSGVpZ2h0KCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrpq5jluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9IZWlnaHQoKTogbnVtYmVyOwpgYGAKCiMjIFJldHVybnMKCm51bWJlcgoK6auY5bqm77yIcHjvvIkKCiMjIyBnZXRzdGF0ZV9sYXllcgoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZ2V0U3RhdGVcX0xheWVyKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlm77lsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9MYXllcigpOiBFUE5MX0xheWVySWQgfCB1bmRlZmluZWQ7CmBgYAoKIyMgUmV0dXJucwoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkgXHwgdW5kZWZpbmVkCgrlm77lsYIgSUQKCiMjIyBnZXRzdGF0ZV9wcmltaXRpdmVpZAoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZ2V0U3RhdGVcX1ByaW1pdGl2ZUlkKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9QcmltaXRpdmVJZCgpOiBzdHJpbmc7CmBgYAoKIyMgUmV0dXJucwoKc3RyaW5nCgrlm77lhYMgSUQKCiMjIyBnZXRzdGF0ZV9wcmltaXRpdmVsb2NrCgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfUHJpbWl0aXZlTG9jaygpIG1ldGhvZAoK6I635Y+W5bGe5oCn54q25oCB77ya5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfUHJpbWl0aXZlTG9jaygpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCuaYr+WQpumUgeWumgoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZXR5cGUKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldFN0YXRlXF9QcmltaXRpdmVUeXBlKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlm77lhYPnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9QcmltaXRpdmVUeXBlKCk6IEVQTkxfUHJpbWl0aXZlVHlwZTsKYGBgCgojIyBSZXR1cm5zCgpbRVBOTFxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVBOTF9QcmltaXRpdmVUeXBlLm1kKQoK5Zu+5YWD57G75Z6LCgojIyMgZ2V0c3RhdGVfcm90YXRpb24KCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldFN0YXRlXF9Sb3RhdGlvbigpIG1ldGhvZAoK6I635Y+W5bGe5oCn54q25oCB77ya5peL6L2s6KeS5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfUm90YXRpb24oKTogbnVtYmVyIHwgdW5kZWZpbmVkOwpgYGAKCiMjIFJldHVybnMKCm51bWJlciBcfCB1bmRlZmluZWQKCuaXi+i9rOinkuW6pu+8iOW6pu+8jOe7leWPguiAg+eCuemAhuaXtumSiOS4uuato++8ie+8jOacquiuvue9rui/lOWbniBgdW5kZWZpbmVkYAoKIyMjIGdldHN0YXRlX3J4CgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfUngoKSBtZXRob2QKCuiOt+WPluWxnuaAp+eKtuaAge+8muWchuinkiBYIOWNiuW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1J4KCk6IG51bWJlciB8IHVuZGVmaW5lZDsKYGBgCgojIyBSZXR1cm5zCgpudW1iZXIgXHwgdW5kZWZpbmVkCgrlnIbop5IgWCDljYrlvoTvvIhweO+8ie+8jOebtOinkui/lOWbniBgdW5kZWZpbmVkYAoKIyMjIGdldHN0YXRlX3J5CgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfUnkoKSBtZXRob2QKCuiOt+WPluWxnuaAp+eKtuaAge+8muWchuinkiBZIOWNiuW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1J5KCk6IG51bWJlciB8IHVuZGVmaW5lZDsKYGBgCgojIyBSZXR1cm5zCgpudW1iZXIgXHwgdW5kZWZpbmVkCgrlnIbop5IgWSDljYrlvoTvvIhweO+8ie+8jOebtOinkui/lOWbniBgdW5kZWZpbmVkYAoKIyMjIGdldHN0YXRlX3N0cm9rZWNvbG9yCgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfU3Ryb2tlQ29sb3IoKSBtZXRob2QKCuiOt+WPluWxnuaAp+eKtuaAge+8muaPj+i+ueminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1N0cm9rZUNvbG9yKCk6IHN0cmluZyB8IHVuZGVmaW5lZDsKYGBgCgojIyBSZXR1cm5zCgpzdHJpbmcgXHwgdW5kZWZpbmVkCgrmj4/ovrnpopzoibLvvIzmnKrorr7nva7ov5Tlm54gYHVuZGVmaW5lZGAKCiMjIyBnZXRzdGF0ZV9zdHJva2V3aWR0aAoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZ2V0U3RhdGVcX1N0cm9rZVdpZHRoKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrmj4/ovrnlrr3luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9TdHJva2VXaWR0aCgpOiBudW1iZXIgfCB1bmRlZmluZWQ7CmBgYAoKIyMgUmV0dXJucwoKbnVtYmVyIFx8IHVuZGVmaW5lZAoK5o+P6L655a695bqm77yIcHjvvInvvIzmnKrorr7nva7ov5Tlm54gYHVuZGVmaW5lZGAKCiMjIyBnZXRzdGF0ZV93aWR0aAoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZ2V0U3RhdGVcX1dpZHRoKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlrr3luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9XaWR0aCgpOiBudW1iZXI7CmBgYAoKIyMgUmV0dXJucwoKbnVtYmVyCgrlrr3luqbvvIhweO+8iQoKIyMjIGdldHN0YXRlX3gKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldFN0YXRlXF9YKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlj4LogIPngrkgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9YKCk6IG51bWJlcjsKYGBgCgojIyBSZXR1cm5zCgpudW1iZXIKCuWPguiAg+eCuSBYIOWdkOagh++8iHB477yM57y655yB5Y+C6ICD54K55Li65bem5LiL6KeS77yMcm90YXRpb249MCDml7bljbPljIXlm7Tnm5Llt6bkuIvop5LvvIkKCiMjIyBnZXRzdGF0ZV95CgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXRTdGF0ZVxfWSgpIG1ldGhvZAoK6I635Y+W5bGe5oCn54q25oCB77ya5Y+C6ICD54K5IFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfWSgpOiBudW1iZXI7CmBgYAoKIyMgUmV0dXJucwoKbnVtYmVyCgrlj4LogIPngrkgWSDlnZDmoIfvvIhweO+8jOesm+WNoeWwlOWQkeS4iuS4uuato++8iQoKIyMjIGlzYXN5bmMKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmlzQXN5bmMoKSBtZXRob2QKCuaYr+WQpuS4uuW8guatpeaooeW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzQXN5bmMoKTogYm9vbGVhbjsKYGBgCgojIyBSZXR1cm5zCgpib29sZWFuCgrlvILmraXmqKHlvI/ov5Tlm54gYHRydWVgCgojIyMgcmVzZXQKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnJlc2V0KCkgbWV0aG9kCgrph43nva7mnKzlnLDlsZ7mgKfkuLrnlLvluIPlvZPliY3nirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXNldCgpOiBQcm9taXNlPElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpPCEtLSAtLT4mZ3Q7Cgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9maWxsY29sb3IKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnNldFN0YXRlXF9GaWxsQ29sb3IoKSBtZXRob2QKCuiuvue9ruWxnuaAp+eKtuaAge+8muWhq+WFheminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX0ZpbGxDb2xvcihmaWxsQ29sb3I/OiBzdHJpbmcpOiBJUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZTsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKZmlsbENvbG9yCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5aGr5YWF6aKc6ImyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9oZWlnaHQKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnNldFN0YXRlXF9IZWlnaHQoKSBtZXRob2QKCuiuvue9ruWxnuaAp+eKtuaAge+8mumrmOW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX0hlaWdodChoZWlnaHQ6IG51bWJlcik6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpoZWlnaHQKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumrmOW6pu+8iHB477yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9sYXllcgoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuc2V0U3RhdGVcX0xheWVyKCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrlm77lsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9MYXllcihsYXllcj86IEVQTkxfTGF5ZXJJZCk6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsYXllcgoKPC90ZD48dGQ+CgpbRVBOTFxfTGF5ZXJJZF0oLi4vZW51bXMvRVBOTF9MYXllcklkLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Zu+5bGCIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9wcmltaXRpdmVsb2NrCgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5zZXRTdGF0ZVxfUHJpbWl0aXZlTG9jaygpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfUHJpbWl0aXZlTG9jayhwcmltaXRpdmVMb2NrOiBib29sZWFuKTogSVBOTF9QcmltaXRpdmVSZWN0YW5nbGU7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUxvY2sKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCuWbvuWFg+WvueixoQoKIyMjIHNldHN0YXRlX3JvdGF0aW9uCgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5zZXRTdGF0ZVxfUm90YXRpb24oKSBtZXRob2QKCuiuvue9ruWxnuaAp+eKtuaAge+8muaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX1JvdGF0aW9uKHJvdGF0aW9uPzogbnVtYmVyKTogSVBOTF9QcmltaXRpdmVSZWN0YW5nbGU7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnJvdGF0aW9uCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5peL6L2s6KeS5bqm77yI5bqm77yM57uV5Y+C6ICD54K56YCG5pe26ZKI5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9yeAoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuc2V0U3RhdGVcX1J4KCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrlnIbop5IgWCDljYrlvoQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9SeChyeD86IG51bWJlcik6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpyeAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuinkiBYIOWNiuW+hO+8iHB477yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9yeQoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuc2V0U3RhdGVcX1J5KCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrlnIbop5IgWSDljYrlvoQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9SeShyeT86IG51bWJlcik6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpyeQoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuinkiBZIOWNiuW+hO+8iHB477yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9zdHJva2Vjb2xvcgoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuc2V0U3RhdGVcX1N0cm9rZUNvbG9yKCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrmj4/ovrnpopzoibIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9TdHJva2VDb2xvcihzdHJva2VDb2xvcj86IHN0cmluZyk6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpzdHJva2VDb2xvcgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaPj+i+ueminOiJsgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoK5Zu+5YWD5a+56LGhCgojIyMgc2V0c3RhdGVfc3Ryb2tld2lkdGgKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnNldFN0YXRlXF9TdHJva2VXaWR0aCgpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5o+P6L655a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfU3Ryb2tlV2lkdGgoc3Ryb2tlV2lkdGg/OiBudW1iZXIpOiBJUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZTsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc3Ryb2tlV2lkdGgKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmj4/ovrnlrr3luqbvvIhweO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoK5Zu+5YWD5a+56LGhCgojIyMgc2V0c3RhdGVfd2lkdGgKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnNldFN0YXRlXF9XaWR0aCgpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfV2lkdGgod2lkdGg6IG51bWJlcik6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp3aWR0aAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5a695bqm77yIcHjvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZV0oLi9JUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCuWbvuWFg+WvueixoQoKIyMjIHNldHN0YXRlX3gKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnNldFN0YXRlXF9YKCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrlj4LogIPngrkgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9YKHg6IG51bWJlcik6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp4Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlj4LogIPngrkgWCDlnZDmoIfvvIhweO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoK5Zu+5YWD5a+56LGhCgojIyMgc2V0c3RhdGVfeQoKIyBJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuc2V0U3RhdGVcX1koKSBtZXRob2QKCuiuvue9ruWxnuaAp+eKtuaAge+8muWPguiAg+eCuSBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX1koeTogbnVtYmVyKTogSVBOTF9QcmltaXRpdmVSZWN0YW5nbGU7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnkKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWPguiAg+eCuSBZIOWdkOagh++8iHB477yM56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyB0b2FzeW5jCgojIElQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS50b0FzeW5jKCkgbWV0aG9kCgrliIfmjaLkuLrlvILmraXmqKHlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0b0FzeW5jKCk6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIyB0b3N5bmMKCiMgSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLnRvU3luYygpIG1ldGhvZAoK5YiH5o2i5Li65ZCM5q2l5qih5byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gdG9TeW5jKCk6IElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgrlm77lhYPlr7nosaEKCiMjIFJlbWFya3MKCuWIh+aNouWJjeS8muaKiuacrOWcsOacquaPkOS6pOeahOS/ruaUueS4gOasoeaAp+aPkOS6pOWIsOeUu+W4gwo=
+# IPNL\_PrimitiveRectangle class
+
+矩形图元
+
+## Signature
+
+```typescript
+class IPNL_PrimitiveRectangle implements IPNL_Primitive
+```
+**Implements:** [IPNL\_Primitive](../interfaces/IPNL_Primitive.md)
+
+## Remarks
+
+矩形图元对象，通过操作类创建或查询获得
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[done()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+将本地属性同步到画布
+
+</td></tr>
+<tr><td>
+
+[getState\_FillColor()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：填充颜色
+
+</td></tr>
+<tr><td>
+
+[getState\_Height()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：高度
+
+</td></tr>
+<tr><td>
+
+[getState\_Layer()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图层
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图元 ID
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveLock()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：是否锁定
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图元类型
+
+</td></tr>
+<tr><td>
+
+[getState\_Rotation()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：旋转角度
+
+</td></tr>
+<tr><td>
+
+[getState\_Rx()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：圆角 X 半径
+
+</td></tr>
+<tr><td>
+
+[getState\_Ry()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：圆角 Y 半径
+
+</td></tr>
+<tr><td>
+
+[getState\_StrokeColor()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：描边颜色
+
+</td></tr>
+<tr><td>
+
+[getState\_StrokeWidth()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：描边宽度
+
+</td></tr>
+<tr><td>
+
+[getState\_Width()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：宽度
+
+</td></tr>
+<tr><td>
+
+[getState\_X()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：参考点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[getState\_Y()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：参考点 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[isAsync()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+是否为异步模式
+
+</td></tr>
+<tr><td>
+
+[reset()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+重置本地属性为画布当前状态
+
+</td></tr>
+<tr><td>
+
+[setState\_FillColor(fillColor)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：填充颜色
+
+</td></tr>
+<tr><td>
+
+[setState\_Height(height)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：高度
+
+</td></tr>
+<tr><td>
+
+[setState\_Layer(layer)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：图层
+
+</td></tr>
+<tr><td>
+
+[setState\_PrimitiveLock(primitiveLock)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：是否锁定
+
+</td></tr>
+<tr><td>
+
+[setState\_Rotation(rotation)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：旋转角度
+
+</td></tr>
+<tr><td>
+
+[setState\_Rx(rx)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：圆角 X 半径
+
+</td></tr>
+<tr><td>
+
+[setState\_Ry(ry)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：圆角 Y 半径
+
+</td></tr>
+<tr><td>
+
+[setState\_StrokeColor(strokeColor)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：描边颜色
+
+</td></tr>
+<tr><td>
+
+[setState\_StrokeWidth(strokeWidth)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：描边宽度
+
+</td></tr>
+<tr><td>
+
+[setState\_Width(width)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：宽度
+
+</td></tr>
+<tr><td>
+
+[setState\_X(x)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：参考点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[setState\_Y(y)](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：参考点 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[toAsync()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+切换为异步模式
+
+</td></tr>
+<tr><td>
+
+[toSync()](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+切换为同步模式
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### done
+
+# IPNL\_PrimitiveRectangle.done() method
+
+将本地属性同步到画布
+
+## Signature
+
+```typescript
+function done(): Promise<IPNL_PrimitiveRectangle>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)<!-- -->&gt;
+
+图元对象
+
+### getstate_fillcolor
+
+# IPNL\_PrimitiveRectangle.getState\_FillColor() method
+
+获取属性状态：填充颜色
+
+## Signature
+
+```typescript
+function getState_FillColor(): string | undefined;
+```
+
+## Returns
+
+string \| undefined
+
+填充颜色，无填充返回 `undefined`
+
+### getstate_height
+
+# IPNL\_PrimitiveRectangle.getState\_Height() method
+
+获取属性状态：高度
+
+## Signature
+
+```typescript
+function getState_Height(): number;
+```
+
+## Returns
+
+number
+
+高度（px）
+
+### getstate_layer
+
+# IPNL\_PrimitiveRectangle.getState\_Layer() method
+
+获取属性状态：图层
+
+## Signature
+
+```typescript
+function getState_Layer(): EPNL_LayerId | undefined;
+```
+
+## Returns
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md) \| undefined
+
+图层 ID
+
+### getstate_primitiveid
+
+# IPNL\_PrimitiveRectangle.getState\_PrimitiveId() method
+
+获取属性状态：图元 ID
+
+## Signature
+
+```typescript
+function getState_PrimitiveId(): string;
+```
+
+## Returns
+
+string
+
+图元 ID
+
+### getstate_primitivelock
+
+# IPNL\_PrimitiveRectangle.getState\_PrimitiveLock() method
+
+获取属性状态：是否锁定
+
+## Signature
+
+```typescript
+function getState_PrimitiveLock(): boolean;
+```
+
+## Returns
+
+boolean
+
+是否锁定
+
+### getstate_primitivetype
+
+# IPNL\_PrimitiveRectangle.getState\_PrimitiveType() method
+
+获取属性状态：图元类型
+
+## Signature
+
+```typescript
+function getState_PrimitiveType(): EPNL_PrimitiveType;
+```
+
+## Returns
+
+[EPNL\_PrimitiveType](../enums/EPNL_PrimitiveType.md)
+
+图元类型
+
+### getstate_rotation
+
+# IPNL\_PrimitiveRectangle.getState\_Rotation() method
+
+获取属性状态：旋转角度
+
+## Signature
+
+```typescript
+function getState_Rotation(): number | undefined;
+```
+
+## Returns
+
+number \| undefined
+
+旋转角度（度，绕参考点逆时针为正），未设置返回 `undefined`
+
+### getstate_rx
+
+# IPNL\_PrimitiveRectangle.getState\_Rx() method
+
+获取属性状态：圆角 X 半径
+
+## Signature
+
+```typescript
+function getState_Rx(): number | undefined;
+```
+
+## Returns
+
+number \| undefined
+
+圆角 X 半径（px），直角返回 `undefined`
+
+### getstate_ry
+
+# IPNL\_PrimitiveRectangle.getState\_Ry() method
+
+获取属性状态：圆角 Y 半径
+
+## Signature
+
+```typescript
+function getState_Ry(): number | undefined;
+```
+
+## Returns
+
+number \| undefined
+
+圆角 Y 半径（px），直角返回 `undefined`
+
+### getstate_strokecolor
+
+# IPNL\_PrimitiveRectangle.getState\_StrokeColor() method
+
+获取属性状态：描边颜色
+
+## Signature
+
+```typescript
+function getState_StrokeColor(): string | undefined;
+```
+
+## Returns
+
+string \| undefined
+
+描边颜色，未设置返回 `undefined`
+
+### getstate_strokewidth
+
+# IPNL\_PrimitiveRectangle.getState\_StrokeWidth() method
+
+获取属性状态：描边宽度
+
+## Signature
+
+```typescript
+function getState_StrokeWidth(): number | undefined;
+```
+
+## Returns
+
+number \| undefined
+
+描边宽度（px），未设置返回 `undefined`
+
+### getstate_width
+
+# IPNL\_PrimitiveRectangle.getState\_Width() method
+
+获取属性状态：宽度
+
+## Signature
+
+```typescript
+function getState_Width(): number;
+```
+
+## Returns
+
+number
+
+宽度（px）
+
+### getstate_x
+
+# IPNL\_PrimitiveRectangle.getState\_X() method
+
+获取属性状态：参考点 X 坐标
+
+## Signature
+
+```typescript
+function getState_X(): number;
+```
+
+## Returns
+
+number
+
+参考点 X 坐标（px，缺省参考点为左下角，rotation=0 时即包围盒左下角）
+
+### getstate_y
+
+# IPNL\_PrimitiveRectangle.getState\_Y() method
+
+获取属性状态：参考点 Y 坐标
+
+## Signature
+
+```typescript
+function getState_Y(): number;
+```
+
+## Returns
+
+number
+
+参考点 Y 坐标（px，笛卡尔向上为正）
+
+### isasync
+
+# IPNL\_PrimitiveRectangle.isAsync() method
+
+是否为异步模式
+
+## Signature
+
+```typescript
+function isAsync(): boolean;
+```
+
+## Returns
+
+boolean
+
+异步模式返回 `true`
+
+### reset
+
+# IPNL\_PrimitiveRectangle.reset() method
+
+重置本地属性为画布当前状态
+
+## Signature
+
+```typescript
+function reset(): Promise<IPNL_PrimitiveRectangle>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)<!-- -->&gt;
+
+图元对象
+
+### setstate_fillcolor
+
+# IPNL\_PrimitiveRectangle.setState\_FillColor() method
+
+设置属性状态：填充颜色
+
+## Signature
+
+```typescript
+function setState_FillColor(fillColor?: string): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+fillColor
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 填充颜色
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_height
+
+# IPNL\_PrimitiveRectangle.setState\_Height() method
+
+设置属性状态：高度
+
+## Signature
+
+```typescript
+function setState_Height(height: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+height
+
+</td><td>
+
+number
+
+</td><td>
+
+高度（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_layer
+
+# IPNL\_PrimitiveRectangle.setState\_Layer() method
+
+设置属性状态：图层
+
+## Signature
+
+```typescript
+function setState_Layer(layer?: EPNL_LayerId): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+_(Optional)_ 图层 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_primitivelock
+
+# IPNL\_PrimitiveRectangle.setState\_PrimitiveLock() method
+
+设置属性状态：是否锁定
+
+## Signature
+
+```typescript
+function setState_PrimitiveLock(primitiveLock: boolean): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否锁定
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_rotation
+
+# IPNL\_PrimitiveRectangle.setState\_Rotation() method
+
+设置属性状态：旋转角度
+
+## Signature
+
+```typescript
+function setState_Rotation(rotation?: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+rotation
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（度，绕参考点逆时针为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_rx
+
+# IPNL\_PrimitiveRectangle.setState\_Rx() method
+
+设置属性状态：圆角 X 半径
+
+## Signature
+
+```typescript
+function setState_Rx(rx?: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+rx
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆角 X 半径（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_ry
+
+# IPNL\_PrimitiveRectangle.setState\_Ry() method
+
+设置属性状态：圆角 Y 半径
+
+## Signature
+
+```typescript
+function setState_Ry(ry?: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ry
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆角 Y 半径（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_strokecolor
+
+# IPNL\_PrimitiveRectangle.setState\_StrokeColor() method
+
+设置属性状态：描边颜色
+
+## Signature
+
+```typescript
+function setState_StrokeColor(strokeColor?: string): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+strokeColor
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 描边颜色
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_strokewidth
+
+# IPNL\_PrimitiveRectangle.setState\_StrokeWidth() method
+
+设置属性状态：描边宽度
+
+## Signature
+
+```typescript
+function setState_StrokeWidth(strokeWidth?: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+strokeWidth
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 描边宽度（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_width
+
+# IPNL\_PrimitiveRectangle.setState\_Width() method
+
+设置属性状态：宽度
+
+## Signature
+
+```typescript
+function setState_Width(width: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+width
+
+</td><td>
+
+number
+
+</td><td>
+
+宽度（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_x
+
+# IPNL\_PrimitiveRectangle.setState\_X() method
+
+设置属性状态：参考点 X 坐标
+
+## Signature
+
+```typescript
+function setState_X(x: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+参考点 X 坐标（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### setstate_y
+
+# IPNL\_PrimitiveRectangle.setState\_Y() method
+
+设置属性状态：参考点 Y 坐标
+
+## Signature
+
+```typescript
+function setState_Y(y: number): IPNL_PrimitiveRectangle;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+参考点 Y 坐标（px，笛卡尔向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### toasync
+
+# IPNL\_PrimitiveRectangle.toAsync() method
+
+切换为异步模式
+
+## Signature
+
+```typescript
+function toAsync(): IPNL_PrimitiveRectangle;
+```
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+### tosync
+
+# IPNL\_PrimitiveRectangle.toSync() method
+
+切换为同步模式
+
+## Signature
+
+```typescript
+function toSync(): IPNL_PrimitiveRectangle;
+```
+
+## Returns
+
+[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+图元对象
+
+## Remarks
+
+切换前会把本地未提交的修改一次性提交到画布

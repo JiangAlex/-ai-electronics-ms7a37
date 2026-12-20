@@ -1,1 +1,9 @@
-IyBQQ0JcX1Rvb2wgY2xhc3MKClBDQiAvIOiuvuiuoeW3peWFt+exuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9Ub29sCmBgYA==
+# PCB\_Tool class
+
+PCB / 设计工具类
+
+## Signature
+
+```typescript
+class PCB_Tool
+```

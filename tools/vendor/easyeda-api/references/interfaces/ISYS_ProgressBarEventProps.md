@@ -1,1 +1,146 @@
-IyBJU1lTXF9Qcm9ncmVzc0JhckV2ZW50UHJvcHMgaW50ZXJmYWNlCgrov5vluqbmnaHkuovku7blj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19Qcm9ncmVzc0JhckV2ZW50UHJvcHMKYGBgCgojIyBSZW1hcmtzCgrnlLEgW1NZU1xfRXZlbnQuYWRkUHJvZ3Jlc3NCYXJFdmVudExpc3RlbmVyKCldKC4uL2NsYXNzZXMvU1lTX0V2ZW50Lm1kKSDnmoTlm57osIPmjqXmlLYKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWN0aW9uXSguL0lTWVNfUHJvZ3Jlc3NCYXJFdmVudFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU1lTXF9Qcm9ncmVzc0JhckFjdGlvbl0oLi4vZW51bXMvRVNZU19Qcm9ncmVzc0JhckFjdGlvbi5tZCkKCjwvdGQ+PHRkPgoK5LqL5Lu25pON5L2c77yM5Y+W5YC86KeBIFtFU1lTXF9Qcm9ncmVzc0JhckFjdGlvbl0oLi4vZW51bXMvRVNZU19Qcm9ncmVzc0JhckFjdGlvbi5tZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9ncmVzc10oLi9JU1lTX1Byb2dyZXNzQmFyRXZlbnRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5b2T5YmN6L+b5bqm77yM5Y+W5YC8IGAwLTEwMGA8IS0tIC0tPu+8m2BzdGFydGAgLyBgdXBkYXRlYCAvIGBjb21wbGV0ZWAg5Li66IGa5ZCI5ZCO55qE5b2T5YmN5pW05pWw6L+b5bqm77yMYGNsb3NlYCAvIGBkZXN0cm95YCDkuLrlhbPpl63nnqzpl7TnmoTov5vluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9ncmVzc0JhcklkXSguL0lTWVNfUHJvZ3Jlc3NCYXJFdmVudFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrov5vluqbmnaEgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZT9dKC4vSVNZU19Qcm9ncmVzc0JhckV2ZW50UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDov5vluqbmnaHmoIfpopjvvIzljbMgW1NZU1xfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dQcm9ncmVzc0JhcigpXSguLi9jbGFzc2VzL1NZU19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIubWQpIOeahCBgdGl0bGVgPCEtLSAtLT7vvIzmnKrorr7nva7ml7bnnIHnlaXor6XlrZfmrrUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWN0aW9uCgojIElTWVNcX1Byb2dyZXNzQmFyRXZlbnRQcm9wcy5hY3Rpb24gcHJvcGVydHkKCuS6i+S7tuaTjeS9nO+8jOWPluWAvOingSBbRVNZU1xfUHJvZ3Jlc3NCYXJBY3Rpb25dKC4uL2VudW1zL0VTWVNfUHJvZ3Jlc3NCYXJBY3Rpb24ubWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWN0aW9uOiBFU1lTX1Byb2dyZXNzQmFyQWN0aW9uOwpgYGAKCiMjIyBwcm9ncmVzcwoKIyBJU1lTXF9Qcm9ncmVzc0JhckV2ZW50UHJvcHMucHJvZ3Jlc3MgcHJvcGVydHkKCuW9k+WJjei/m+W6pu+8jOWPluWAvCBgMC0xMDBgPCEtLSAtLT7vvJtgc3RhcnRgIC8gYHVwZGF0ZWAgLyBgY29tcGxldGVgIOS4uuiBmuWQiOWQjueahOW9k+WJjeaVtOaVsOi/m+W6pu+8jGBjbG9zZWAgLyBgZGVzdHJveWAg5Li65YWz6Zet556s6Ze055qE6L+b5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvZ3Jlc3M6IG51bWJlcjsKYGBgCgojIyMgcHJvZ3Jlc3NiYXJpZAoKIyBJU1lTXF9Qcm9ncmVzc0JhckV2ZW50UHJvcHMucHJvZ3Jlc3NCYXJJZCBwcm9wZXJ0eQoK6L+b5bqm5p2hIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvZ3Jlc3NCYXJJZDogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJU1lTXF9Qcm9ncmVzc0JhckV2ZW50UHJvcHMudGl0bGUgcHJvcGVydHkKCui/m+W6puadoeagh+mimO+8jOWNsyBbU1lTXF9Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuc2hvd1Byb2dyZXNzQmFyKCldKC4uL2NsYXNzZXMvU1lTX0xvYWRpbmdBbmRQcm9ncmVzc0Jhci5tZCkg55qEIGB0aXRsZWA8IS0tIC0tPu+8jOacquiuvue9ruaXtuecgeeVpeivpeWtl+autQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlPzogc3RyaW5nOwpgYGAK
+# ISYS\_ProgressBarEventProps interface
+
+进度条事件参数
+
+## Signature
+
+```typescript
+interface ISYS_ProgressBarEventProps
+```
+
+## Remarks
+
+由 [SYS\_Event.addProgressBarEventListener()](../classes/SYS_Event.md) 的回调接收
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[action](./ISYS_ProgressBarEventProps.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_ProgressBarAction](../enums/ESYS_ProgressBarAction.md)
+
+</td><td>
+
+事件操作，取值见 [ESYS\_ProgressBarAction](../enums/ESYS_ProgressBarAction.md)
+
+</td></tr>
+<tr><td>
+
+[progress](./ISYS_ProgressBarEventProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+当前进度，取值 `0-100`<!-- -->；`start` / `update` / `complete` 为聚合后的当前整数进度，`close` / `destroy` 为关闭瞬间的进度
+
+</td></tr>
+<tr><td>
+
+[progressBarId](./ISYS_ProgressBarEventProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+进度条 ID
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_ProgressBarEventProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 进度条标题，即 [SYS\_LoadingAndProgressBar.showProgressBar()](../classes/SYS_LoadingAndProgressBar.md) 的 `title`<!-- -->，未设置时省略该字段
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### action
+
+# ISYS\_ProgressBarEventProps.action property
+
+事件操作，取值见 [ESYS\_ProgressBarAction](../enums/ESYS_ProgressBarAction.md)
+
+## Signature
+
+```typescript
+action: ESYS_ProgressBarAction;
+```
+
+### progress
+
+# ISYS\_ProgressBarEventProps.progress property
+
+当前进度，取值 `0-100`<!-- -->；`start` / `update` / `complete` 为聚合后的当前整数进度，`close` / `destroy` 为关闭瞬间的进度
+
+## Signature
+
+```typescript
+progress: number;
+```
+
+### progressbarid
+
+# ISYS\_ProgressBarEventProps.progressBarId property
+
+进度条 ID
+
+## Signature
+
+```typescript
+progressBarId: string;
+```
+
+### title
+
+# ISYS\_ProgressBarEventProps.title property
+
+进度条标题，即 [SYS\_LoadingAndProgressBar.showProgressBar()](../classes/SYS_LoadingAndProgressBar.md) 的 `title`<!-- -->，未设置时省略该字段
+
+## Signature
+
+```typescript
+title?: string;
+```

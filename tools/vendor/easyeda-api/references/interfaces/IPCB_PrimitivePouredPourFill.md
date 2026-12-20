@@ -1,1 +1,142 @@
-IyBJUENCXF9QcmltaXRpdmVQb3VyZWRQb3VyRmlsbCBpbnRlcmZhY2UKCkNvcHBlciBmaWxsIHJlZ2lvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZVBvdXJlZFBvdXJGaWxsCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltmaWxsXSguL0lQQ0JfUHJpbWl0aXZlUG91cmVkUG91ckZpbGwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpXaGV0aGVyIHRvIGZpbGwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpZF0oLi9JUENCX1ByaW1pdGl2ZVBvdXJlZFBvdXJGaWxsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVXaWR0aF0oLi9JUENCX1ByaW1pdGl2ZVBvdXJlZFBvdXJGaWxsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpMaW5lIHdpZHRoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGF0aF0oLi9JUENCX1ByaW1pdGl2ZVBvdXJlZFBvdXJGaWxsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJUENCXF9Db21wbGV4UG9seWdvbl0oLi4vY2xhc3Nlcy9JUENCX0NvbXBsZXhQb2x5Z29uLm1kKQoKPC90ZD48dGQ+CgpDb21wbGV4IHBvbHlnb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmlsbAoKIyBJUENCXF9QcmltaXRpdmVQb3VyZWRQb3VyRmlsbC5maWxsIHByb3BlcnR5CgpXaGV0aGVyIHRvIGZpbGwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxsOiBib29sZWFuOwpgYGAKCiMjIyBpZAoKIyBJUENCXF9QcmltaXRpdmVQb3VyZWRQb3VyRmlsbC5pZCBwcm9wZXJ0eQoKSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppZDogc3RyaW5nOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVBDQlxfUHJpbWl0aXZlUG91cmVkUG91ckZpbGwubGluZVdpZHRoIHByb3BlcnR5CgpMaW5lIHdpZHRoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZVdpZHRoOiBudW1iZXI7CmBgYAoKIyMjIHBhdGgKCiMgSVBDQlxfUHJpbWl0aXZlUG91cmVkUG91ckZpbGwucGF0aCBwcm9wZXJ0eQoKQ29tcGxleCBwb2x5Z29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGF0aDogSVBDQl9Db21wbGV4UG9seWdvbjsKYGBgCg==
+# IPCB\_PrimitivePouredPourFill interface
+
+Copper fill region
+
+## Signature
+
+```typescript
+interface IPCB_PrimitivePouredPourFill
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fill](./IPCB_PrimitivePouredPourFill.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether to fill
+
+</td></tr>
+<tr><td>
+
+[id](./IPCB_PrimitivePouredPourFill.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+ID
+
+</td></tr>
+<tr><td>
+
+[lineWidth](./IPCB_PrimitivePouredPourFill.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Line width
+
+</td></tr>
+<tr><td>
+
+[path](./IPCB_PrimitivePouredPourFill.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_ComplexPolygon](../classes/IPCB_ComplexPolygon.md)
+
+</td><td>
+
+Complex polygon
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### fill
+
+# IPCB\_PrimitivePouredPourFill.fill property
+
+Whether to fill
+
+## Signature
+
+```typescript
+fill: boolean;
+```
+
+### id
+
+# IPCB\_PrimitivePouredPourFill.id property
+
+ID
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### linewidth
+
+# IPCB\_PrimitivePouredPourFill.lineWidth property
+
+Line width
+
+## Signature
+
+```typescript
+lineWidth: number;
+```
+
+### path
+
+# IPCB\_PrimitivePouredPourFill.path property
+
+Complex polygon
+
+## Signature
+
+```typescript
+path: IPCB_ComplexPolygon;
+```

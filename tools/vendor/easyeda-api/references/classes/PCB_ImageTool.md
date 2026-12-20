@@ -1,1 +1,349 @@
-IyBQQ0JcX0ltYWdlVG9vbCBjbGFzcwoKUENCIOWbvueJh+W3peWFt+exuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9JbWFnZVRvb2wKYGBgCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1CgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcHJvY2Vzc0ltYWdlKGZpbGUsIG9wdGlvbnMpXSguL1BDQl9JbWFnZVRvb2wubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOmAieWbvuWkhOeQhumXqOmdou+8iOW8ueeql+WGhemHjemAieWbvueJh++8muagoemqjC/ljovnvKkv6K+75bC65a+4L+mihOiniCBkYXRhVVJMIOWFqOeUseacjeWKoeerr+WujOaIkO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3J1bkluc2VydEltYWdlQ29tbWFuZCgpXSguL1BDQl9JbWFnZVRvb2wubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOi/kOihjOezu+e7n+aPkuWFpeWbvueJh+WRveS7pO+8iOaJqeWxleW/q+aNt+mUruahpeaOpe+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0UGxhY2VUcnVlQ29sb3JQaWN0dXJlKG9wdGlvbnMpXSguL1BDQl9JbWFnZVRvb2wubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOW8gOWni+aUvue9ruecn+W9qeWbvueJh++8iOadg+mZkOagoemqjCDihpIg5Zu+54mH5a6h5qC4IOKGkiDlhoXmoLjkuIrkvKAg4oaSIOaooeadv+azqOWGjCDihpIg6Kem5Y+R5pS+572u77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRQbGFjZVZlY3RvckltYWdlKG9wdGlvbnMpXSguL1BDQl9JbWFnZVRvb2wubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOW8gOWni+aUvue9ruefoumHj+WbvueJh++8iOWwhuaPj+aRueWlveeahOi3r+W+hOS6pOe7meWGheaguO+8jOinpuWPkeWNgeWtl+WFieagh+aUvue9ru+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgcHJvY2Vzc2ltYWdlCgojIFBDQlxfSW1hZ2VUb29sLnByb2Nlc3NJbWFnZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiDkuLTml7bmjqXlj6PvvIjmj5LlhaXlm77niYcgUENCIOi/geenu+aJk+mAmua1geeoi+eUqO+8ie+8muetiee7n+S4gOaUvue9ruaOpeWPo+mHjeaehOiQveWcsOWQjuWIoOmZpOabv+aNou+8jOivt+WwveW/q+i/geenu++8jOWLv+WcqOaWsOWKn+iDveS4ree7p+e7reS+nei1lgoK6YCJ5Zu+5aSE55CG6Zeo6Z2i77yI5by556qX5YaF6YeN6YCJ5Zu+54mH77ya5qCh6aqML+WOi+e8qS/or7vlsLrlr7gv6aKE6KeIIGRhdGFVUkwg5YWo55Sx5pyN5Yqh56uv5a6M5oiQ77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcHJvY2Vzc0ltYWdlKAoJZmlsZTogRmlsZSwKCW9wdGlvbnM/OiBJUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZU9wdGlvbnMsCik6IFByb21pc2U8SVBDQl9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpmaWxlCgo8L3RkPjx0ZD4KCkZpbGUKCjwvdGQ+PHRkPgoK5by556qX5YaF6YeN6YCJIGBvcGVuUmVhZEZpbGVEaWFsb2dgIOi/lOWbnueahCBGaWxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPr+mAieWPguaVsO+8iFtJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlT3B0aW9ucy5tZCk8IS0tIC0tPu+8ie+8muWkp+Wwj+S4iumZkOS4juWPr+aOpeWPl+Wkp+Wwj++8iOi2hei/h+WImeWOi+e8qe+8ie+8jOWdh+WPr+S4jeS8oAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVBDQl9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQubWQpPCEtLSAtLT4mZ3Q7CgrlpITnkIbnu5PmnpzvvIhbSVBDQlxfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlUmVzdWx0XSguLi9pbnRlcmZhY2VzL0lQQ0JfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlUmVzdWx0Lm1kKTwhLS0gLS0+77yJ77ya5Y6L57yp5ZCO55qE5paH5Lu244CB6aKE6KeIIGRhdGFVUkzjgIHljp/lp4vlsLrlr7jjgIHlrp7pmYXmoLzlvI/kuI7mj5DnpLrmtojmga8KCiMjIFJlbWFya3MKCuazqOaEj++8mmBtc2dgIOS7heS9nOS4uuaPkOekuuaWh+acrOi/lOWbnu+8jFwqXCrmnI3liqHnq6/lt7LlhoXpg6jlvLnlh7ogVG9hc3RNc2dcKlwq77yIYGdldEltYWdlSW5mb0J5RmlsZVdpdGhQcm9ncmVzc1RpcGAg5YaF6YOoIHRvYXN077yJ77yMIOaJqeWxleS+p1wqXCrml6DpnIDkuZ/kuI3lupRcKlwq5YaN5a+5IGBtc2dgIOiwg+eUqCBgc2hvd01lc3NhZ2VgPCEtLSAtLT7vvIzlkKbliJnkvJrlj4zlvLnvvJvku4XlvZPmianlsZXpnIDopoHoh6rnu5jmj5DnpLrml7bmiY3mtojotLnor6XlrZfmrrXjgIIgQUREIHNpbmNlIEVEQSB2NQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyDlvLnnqpflhoXph43pgInlm77niYfvvJrpgInmi6kg4oaSIOWkhOeQhiDihpIg5pu05paw6aKE6KeI77yI5o+Q56S65bey55Sx5pyN5Yqh56uvIHRvYXN077yM5q2k5aSE5LiN6YeN5aSN5by577yJCmNvbnN0IGZpbGUgPSBhd2FpdCBlZGEuc3lzX0ZpbGVTeXN0ZW0ub3BlblJlYWRGaWxlRGlhbG9nKFsnLnBuZycsICcuanBnJ10pOwppZiAoIWZpbGUpIHsKICByZXR1cm47Cn0KY29uc3QgcmVzID0gYXdhaXQgZWRhLnBjYl9JbWFnZVRvb2wucHJvY2Vzc0ltYWdlKHsgZmlsZSB9KTsKaWYgKHJlcy5kYXRhVVJMKSB7CiAgLy8g5pu05paw6aKE6KeI77yacmVzLmRhdGFVUkzvvIjlm77vvInjgIFyZXMud2lkdGgvcmVzLmhlaWdodO+8iOWOn+Wni+WwuuWvuO+8iQogIGNvbnNvbGUubG9nKCflm77niYflt7LlsLHnu6rvvJonLCByZXMuZmlsZS5uYW1lLCByZXMud2lkdGgsIHJlcy5oZWlnaHQpOwp9CmBgYAoKIyMjIHJ1bmluc2VydGltYWdlY29tbWFuZAoKIyBQQ0JcX0ltYWdlVG9vbC5ydW5JbnNlcnRJbWFnZUNvbW1hbmQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4g5Li05pe25o6l5Y+j77yM562J5b6F57uf5LiA5pS+572u5o6l5Y+j5py65Yi26JC95Zyw5ZCO5pu/5o2iCgrov5DooYzns7vnu5/mj5LlhaXlm77niYflkb3ku6TvvIjmianlsZXlv6vmjbfplK7moaXmjqXvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBydW5JbnNlcnRJbWFnZUNvbW1hbmQoKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrlkb3ku6TmmK/lkKblt7LmtL7lj5EKCiMjIFJlbWFya3MKCuS4juW3peWFt+agj+aMiemSri/ns7vnu5/oj5zljZXlkIzotbAgYGRvQ29tbWFuZCgnaW5zZXJ0SW1hZ2UnKWA8IS0tIC0tPu+8jOeUseWuv+S4u+aMieW9k+WJjeaWh+aho+exu+Wei+i3r+eUse+8miBTQ0gv56ym5Y+3L+S7v+ecny/pnaLmnb8g4oaSIOaXp+ebtOaOpeaUvue9rua1geeoi++8m1BDQi/lsIHoo4Ug4oaSIOaJqeWxleW8ueeql++8iHB1Ymxpc2hJbnNlcnRJbWFnZUV2ZW50IOKGkiDmianlsZUgYWRkSW1hZ2VFdmVudExpc3RlbmVy77yJ44CCIEFERCBzaW5jZSBFREEgdjUKCiMjIyBzdGFydHBsYWNldHJ1ZWNvbG9ycGljdHVyZQoKIyBQQ0JcX0ltYWdlVG9vbC5zdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiDkuLTml7bmjqXlj6PvvIjmj5LlhaXlm77niYcgUENCIOi/geenu+aJk+mAmua1geeoi+eUqO+8ie+8muetiee7n+S4gOaUvue9ruaOpeWPo+mHjeaehOiQveWcsOWQjuWIoOmZpOabv+aNou+8jOivt+WwveW/q+i/geenu++8jOWLv+WcqOaWsOWKn+iDveS4ree7p+e7reS+nei1lgoK5byA5aeL5pS+572u55yf5b2p5Zu+54mH77yI5p2D6ZmQ5qCh6aqMIOKGkiDlm77niYflrqHmoLgg4oaSIOWGheaguOS4iuS8oCDihpIg5qih5p2/5rOo5YaMIOKGkiDop6blj5HmlL7nva7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZSgKCW9wdGlvbnM6IElQQ0JfSW1hZ2VUb29sU3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmVPcHRpb25zLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCuaUvue9ruWPguaVsO+8iFtJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVHJ1ZUNvbG9yUGljdHVyZU9wdGlvbnMubWQpPCEtLSAtLT7vvInvvJrlm77niYfjgIHmlL7nva7lrr3pq5jjgIHljZXkvY3kuI7mlofku7blkI0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5pS+572u5bel5YW35piv5ZCm5oiQ5Yqf6Kem5Y+R77yI5p2D6ZmQ5pyq6L+HL+WuoeaguOacqui/hy/lr7zlhaXlpLHotKXov5Tlm54gZmFsc2XvvIkKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8g5pS+572u55yf5b2p5Zu+54mH77yI5Y6L57yp5Zyo6YCJ5Zu+6Zi25q615bey5a6M5oiQ77yJCmNvbnN0IG9rID0gYXdhaXQgZWRhLnBjYl9JbWFnZVRvb2wuc3RhcnRQbGFjZVRydWVDb2xvclBpY3R1cmUoewoJaW1hZ2VCbG9iOiBmaWxlLAoJd2lkdGg6IDUwLAoJaGVpZ2h0OiAzMCwKCXVuaXQ6ICdtbScsCglmaWxlTmFtZTogJ3Bob3RvLnBuZycsCn0pOwpjb25zb2xlLmxvZygn55yf5b2p5pS+572u5bey6Kem5Y+R77yaJywgb2spOwpgYGAKCiMjIyBzdGFydHBsYWNldmVjdG9yaW1hZ2UKCiMgUENCXF9JbWFnZVRvb2wuc3RhcnRQbGFjZVZlY3RvckltYWdlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOS4tOaXtuaOpeWPo++8iOaPkuWFpeWbvueJhyBQQ0Ig6L+B56e75omT6YCa5rWB56iL55So77yJ77ya562J57uf5LiA5pS+572u5o6l5Y+j6YeN5p6E6JC95Zyw5ZCO5Yig6Zmk5pu/5o2i77yM6K+35bC95b+r6L+B56e777yM5Yu/5Zyo5paw5Yqf6IO95Lit57un57ut5L6d6LWWCgrlvIDlp4vmlL7nva7nn6Lph4/lm77niYfvvIjlsIbmj4/mkbnlpb3nmoTot6/lvoTkuqTnu5nlhoXmoLjvvIzop6blj5HljYHlrZflhYnmoIfmlL7nva7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzdGFydFBsYWNlVmVjdG9ySW1hZ2UoCglvcHRpb25zOiBJUENCX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnMsCik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lQQ0JcX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+CgrmlL7nva7lj4LmlbDvvIhbSVBDQlxfSW1hZ2VUb29sU3RhcnRQbGFjZVZlY3RvckltYWdlT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JUENCX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnMubWQpPCEtLSAtLT7vvInvvJrnn6Lph4/ot6/lvoTjgIHmlL7nva7lrr3pq5jkuI7ljZXkvY0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5pS+572u5bel5YW35piv5ZCm5oiQ5Yqf6Kem5Y+RCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaPj+aRueWbvueJh+W+l+WIsOefoumHj+i3r+W+hApjb25zdCB0cmFjZWQgPSBhd2FpdCBlZGEucGNiX01hdGhQb2x5Z29uLnRyYWNlSW1hZ2UoeyBpbWFnZUJsb2IsIHF1YWxpdHk6ICdoaWdoJyB9KTsKaWYgKCF0cmFjZWQpIHsKICBjb25zb2xlLmxvZygn56m65o+P5pG577ya5peg5Zu+5Y+v5pS+572uJyk7CiAgcmV0dXJuOwp9CgovLyAyLiDop6blj5HmlL7nva7vvIjnlKjmiLfngrnlk6rmlL7lk6rvvIkKY29uc3Qgb2sgPSBhd2FpdCBlZGEucGNiX0ltYWdlVG9vbC5zdGFydFBsYWNlVmVjdG9ySW1hZ2UoewogIHBhdGg6IHRyYWNlZC5wYXRoLAogIHdpZHRoOiA1MCwKICBoZWlnaHQ6IDMwLAogIHVuaXQ6ICdtbScsCn0pOwpjb25zb2xlLmxvZygn55+i6YeP5pS+572u5bey6Kem5Y+R77yaJywgb2spOwpgYGAK
+# PCB\_ImageTool class
+
+PCB 图片工具类
+
+## Signature
+
+```typescript
+class PCB_ImageTool
+```
+
+## Remarks
+
+ADD since EDA v5
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[processImage(file, options)](./PCB_ImageTool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 选图处理门面（弹窗内重选图片：校验/压缩/读尺寸/预览 dataURL 全由服务端完成）
+
+</td></tr>
+<tr><td>
+
+[runInsertImageCommand()](./PCB_ImageTool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 运行系统插入图片命令（扩展快捷键桥接）
+
+</td></tr>
+<tr><td>
+
+[startPlaceTrueColorPicture(options)](./PCB_ImageTool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 开始放置真彩图片（权限校验 → 图片审核 → 内核上传 → 模板注册 → 触发放置）
+
+</td></tr>
+<tr><td>
+
+[startPlaceVectorImage(options)](./PCB_ImageTool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 开始放置矢量图片（将描摹好的路径交给内核，触发十字光标放置）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### processimage
+
+# PCB\_ImageTool.processImage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口（插入图片 PCB 迁移打通流程用）：等统一放置接口重构落地后删除替换，请尽快迁移，勿在新功能中继续依赖
+
+选图处理门面（弹窗内重选图片：校验/压缩/读尺寸/预览 dataURL 全由服务端完成）
+
+## Signature
+
+```typescript
+function processImage(
+	file: File,
+	options?: IPCB_ImageToolProcessImageOptions,
+): Promise<IPCB_ImageToolProcessImageResult>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+File
+
+</td><td>
+
+弹窗内重选 `openReadFileDialog` 返回的 File
+
+</td></tr>
+<tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_ImageToolProcessImageOptions](../interfaces/IPCB_ImageToolProcessImageOptions.md)
+
+</td><td>
+
+_(Optional)_ 可选参数（[IPCB\_ImageToolProcessImageOptions](../interfaces/IPCB_ImageToolProcessImageOptions.md)<!-- -->）：大小上限与可接受大小（超过则压缩），均可不传
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_ImageToolProcessImageResult](../interfaces/IPCB_ImageToolProcessImageResult.md)<!-- -->&gt;
+
+处理结果（[IPCB\_ImageToolProcessImageResult](../interfaces/IPCB_ImageToolProcessImageResult.md)<!-- -->）：压缩后的文件、预览 dataURL、原始尺寸、实际格式与提示消息
+
+## Remarks
+
+注意：`msg` 仅作为提示文本返回，\*\*服务端已内部弹出 ToastMsg\*\*（`getImageInfoByFileWithProgressTip` 内部 toast）， 扩展侧\*\*无需也不应\*\*再对 `msg` 调用 `showMessage`<!-- -->，否则会双弹；仅当扩展需要自绘提示时才消费该字段。 ADD since EDA v5
+
+## Example
+
+```javascript
+// 弹窗内重选图片：选择 → 处理 → 更新预览（提示已由服务端 toast，此处不重复弹）
+const file = await eda.sys_FileSystem.openReadFileDialog(['.png', '.jpg']);
+if (!file) {
+  return;
+}
+const res = await eda.pcb_ImageTool.processImage({ file });
+if (res.dataURL) {
+  // 更新预览：res.dataURL（图）、res.width/res.height（原始尺寸）
+  console.log('图片已就绪：', res.file.name, res.width, res.height);
+}
+```
+
+### runinsertimagecommand
+
+# PCB\_ImageTool.runInsertImageCommand() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口，等待统一放置接口机制落地后替换
+
+运行系统插入图片命令（扩展快捷键桥接）
+
+## Signature
+
+```typescript
+function runInsertImageCommand(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+命令是否已派发
+
+## Remarks
+
+与工具栏按钮/系统菜单同走 `doCommand('insertImage')`<!-- -->，由宿主按当前文档类型路由： SCH/符号/仿真/面板 → 旧直接放置流程；PCB/封装 → 扩展弹窗（publishInsertImageEvent → 扩展 addImageEventListener）。 ADD since EDA v5
+
+### startplacetruecolorpicture
+
+# PCB\_ImageTool.startPlaceTrueColorPicture() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口（插入图片 PCB 迁移打通流程用）：等统一放置接口重构落地后删除替换，请尽快迁移，勿在新功能中继续依赖
+
+开始放置真彩图片（权限校验 → 图片审核 → 内核上传 → 模板注册 → 触发放置）
+
+## Signature
+
+```typescript
+function startPlaceTrueColorPicture(
+	options: IPCB_ImageToolStartPlaceTrueColorPictureOptions,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_ImageToolStartPlaceTrueColorPictureOptions](../interfaces/IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)
+
+</td><td>
+
+放置参数（[IPCB\_ImageToolStartPlaceTrueColorPictureOptions](../interfaces/IPCB_ImageToolStartPlaceTrueColorPictureOptions.md)<!-- -->）：图片、放置宽高、单位与文件名
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+放置工具是否成功触发（权限未过/审核未过/导入失败返回 false）
+
+## Remarks
+
+ADD since EDA v5
+
+## Example
+
+```javascript
+// 放置真彩图片（压缩在选图阶段已完成）
+const ok = await eda.pcb_ImageTool.startPlaceTrueColorPicture({
+	imageBlob: file,
+	width: 50,
+	height: 30,
+	unit: 'mm',
+	fileName: 'photo.png',
+});
+console.log('真彩放置已触发：', ok);
+```
+
+### startplacevectorimage
+
+# PCB\_ImageTool.startPlaceVectorImage() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口（插入图片 PCB 迁移打通流程用）：等统一放置接口重构落地后删除替换，请尽快迁移，勿在新功能中继续依赖
+
+开始放置矢量图片（将描摹好的路径交给内核，触发十字光标放置）
+
+## Signature
+
+```typescript
+function startPlaceVectorImage(
+	options: IPCB_ImageToolStartPlaceVectorImageOptions,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_ImageToolStartPlaceVectorImageOptions](../interfaces/IPCB_ImageToolStartPlaceVectorImageOptions.md)
+
+</td><td>
+
+放置参数（[IPCB\_ImageToolStartPlaceVectorImageOptions](../interfaces/IPCB_ImageToolStartPlaceVectorImageOptions.md)<!-- -->）：矢量路径、放置宽高与单位
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+放置工具是否成功触发
+
+## Remarks
+
+ADD since EDA v5
+
+## Example
+
+```javascript
+// 1. 描摹图片得到矢量路径
+const traced = await eda.pcb_MathPolygon.traceImage({ imageBlob, quality: 'high' });
+if (!traced) {
+  console.log('空描摹：无图可放置');
+  return;
+}
+
+// 2. 触发放置（用户点哪放哪）
+const ok = await eda.pcb_ImageTool.startPlaceVectorImage({
+  path: traced.path,
+  width: 50,
+  height: 30,
+  unit: 'mm',
+});
+console.log('矢量放置已触发：', ok);
+```

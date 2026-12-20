@@ -1,1 +1,54 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEFyY2hpdmUgfi9haS1lbGVjdHJvbmljcyAoZXhjbHVkaW5nIGJhY2t1cHMvIGFuZCBsb2dzLykgaW50byBiYWNrdXBzLywga2VlcCBuZXdlc3QgMTQuCiMgVXNhZ2U6IGJhY2t1cC5zaApzZXQgLWV1byBwaXBlZmFpbAoKUk9PVD0iJChjZCAiJChkaXJuYW1lICIke0JBU0hfU09VUkNFWzBdfSIpLy4uLy4uIiAmJiBwd2QpIgpCQUNLVVBfRElSPSIkUk9PVC9iYWNrdXBzIgpLRUVQPTE0ClRTPSIkKGRhdGUgKyVZJW0lZF8lSCVNJVMpIgpPVVQ9IiRCQUNLVVBfRElSL2FpLWVsZWN0cm9uaWNzLSRUUy50YXIuZ3oiCgpta2RpciAtcCAiJEJBQ0tVUF9ESVIiCnRhciAtY3pmICIkT1VUIiAtQyAiJChkaXJuYW1lICIkUk9PVCIpIiBcCiAgLS1leGNsdWRlPSIkKGJhc2VuYW1lICIkUk9PVCIpL2JhY2t1cHMiIFwKICAtLWV4Y2x1ZGU9IiQoYmFzZW5hbWUgIiRST09UIikvbG9ncyIgXAogICIkKGJhc2VuYW1lICIkUk9PVCIpIgpjaG1vZCA2MDAgIiRPVVQiCnNoYTI1NnN1bSAiJE9VVCIgPiAiJE9VVC5zaGEyNTYiCgojIC0tLSBjb21wb25lbnQgbGlicmFyeSAoU1FMaXRlKSAtLS0KIyBUaGUgb2ZmaWNpYWwgY29tcG9uZW50L3BhcnQgZGF0YWJhc2UgaXMgdGhlIFNRTGl0ZSBmaWxlLiBUaGUgdGFyYmFsbCBhYm92ZQojIG9ubHkgY2F0Y2hlcyBpdCBieSBsdWNrIG9mIHRpbWluZyBhbmQgY2Fubm90IGJlIHRydXN0ZWQgYXMgYSBiYWNrdXAsIHNvIHRoZQojIGRhdGFiYXNlIGdldHMgaXRzIG93biBjb25zaXN0ZW50IHNuYXBzaG90IHVzaW5nIHNxbGl0ZTMncyBvbmxpbmUgYmFja3VwCiMgQVBJIChzYWZlIHdoaWxlIHRoZSBkYXRhYmFzZSBpcyBiZWluZyB3cml0dGVuIHRvKS4KREI9IiRST09UL3NoYXJlZC9tZXRhZGF0YS9jb21wb25lbnRfbGlicmFyeS5kYiIKREJfQkFDS1VQX0RJUj0iJFJPT1Qvc2hhcmVkL21ldGFkYXRhL2JhY2t1cHMiCmlmIFsgLWYgIiREQiIgXTsgdGhlbgogIG1rZGlyIC1wICIkREJfQkFDS1VQX0RJUiIKICBEQl9PVVQ9IiREQl9CQUNLVVBfRElSL2NvbXBvbmVudF9saWJyYXJ5LmRiLmJha18kVFMiCiAgaWYgY29tbWFuZCAtdiBzcWxpdGUzID4vZGV2L251bGwgMj4mMTsgdGhlbgogICAgc3FsaXRlMyAiJERCIiAiLmJhY2t1cCAnJERCX09VVCciCiAgZWxzZQogICAgIyBubyBzcWxpdGUzIENMSTogY29weSB0aGUgZmlsZSAoYW5kIGl0cyBXQUwgc2lkZWNhcnMpIGFzLWlzCiAgICBjcCAtcCAiJERCIiAiJERCX09VVCIKICAgIGZvciBzaWRlIGluIC13YWwgLXNobTsgZG8KICAgICAgWyAtZiAiJERCJHNpZGUiIF0gJiYgY3AgLXAgIiREQiRzaWRlIiAiJERCX09VVCRzaWRlIiB8fCB0cnVlCiAgICBkb25lCiAgZmkKICBzaGEyNTZzdW0gIiREQl9PVVQiID4gIiREQl9PVVQuc2hhMjU2IgogIGNobW9kIDYwMCAiJERCX09VVCIgIiREQl9PVVQuc2hhMjU2IgogICMga2VlcCB0aGUgbmV3ZXN0IDE0IGRhdGFiYXNlIHNuYXBzaG90cwogIGxzIC0xdCAiJERCX0JBQ0tVUF9ESVIiL2NvbXBvbmVudF9saWJyYXJ5LmRiLmJha18qIDI+L2Rldi9udWxsIFwKICAgIHwgZ3JlcCAtdiAnXC5zaGEyNTYkJyB8IHRhaWwgLW4gKyQoKEtFRVAgKyAxKSkgfCB3aGlsZSByZWFkIC1yIG9sZDsgZG8KICAgICAgICBybSAtZiAtLSAiJG9sZCIgIiRvbGQuc2hhMjU2IgogICAgICBkb25lCiAgZWNobyAiQ29tcG9uZW50IGxpYnJhcnkgYmFja3VwOiAkREJfT1VUIgpmaQoKIyBSZXRlbnRpb246IGtlZXAgdGhlIG5ld2VzdCAkS0VFUCBhcmNoaXZlcy4KbHMgLTF0ICIkQkFDS1VQX0RJUiIvYWktZWxlY3Ryb25pY3MtKi50YXIuZ3ogMj4vZGV2L251bGwgfCB0YWlsIC1uICskKChLRUVQICsgMSkpIHwgd2hpbGUgcmVhZCAtciBvbGQ7IGRvCiAgcm0gLWYgLS0gIiRvbGQiICIkb2xkLnNoYTI1NiIKZG9uZQoKZWNobyAiQmFja3VwIHdyaXR0ZW46ICRPVVQiCg==
+#!/usr/bin/env bash
+# Archive ~/ai-electronics (excluding backups/ and logs/) into backups/, keep newest 14.
+# Usage: backup.sh
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+BACKUP_DIR="$ROOT/backups"
+KEEP=14
+TS="$(date +%Y%m%d_%H%M%S)"
+OUT="$BACKUP_DIR/ai-electronics-$TS.tar.gz"
+
+mkdir -p "$BACKUP_DIR"
+tar -czf "$OUT" -C "$(dirname "$ROOT")" \
+  --exclude="$(basename "$ROOT")/backups" \
+  --exclude="$(basename "$ROOT")/logs" \
+  "$(basename "$ROOT")"
+chmod 600 "$OUT"
+sha256sum "$OUT" > "$OUT.sha256"
+
+# --- component library (SQLite) ---
+# The official component/part database is the SQLite file. The tarball above
+# only catches it by luck of timing and cannot be trusted as a backup, so the
+# database gets its own consistent snapshot using sqlite3's online backup
+# API (safe while the database is being written to).
+DB="$ROOT/shared/metadata/component_library.db"
+DB_BACKUP_DIR="$ROOT/shared/metadata/backups"
+if [ -f "$DB" ]; then
+  mkdir -p "$DB_BACKUP_DIR"
+  DB_OUT="$DB_BACKUP_DIR/component_library.db.bak_$TS"
+  if command -v sqlite3 >/dev/null 2>&1; then
+    sqlite3 "$DB" ".backup '$DB_OUT'"
+  else
+    # no sqlite3 CLI: copy the file (and its WAL sidecars) as-is
+    cp -p "$DB" "$DB_OUT"
+    for side in -wal -shm; do
+      [ -f "$DB$side" ] && cp -p "$DB$side" "$DB_OUT$side" || true
+    done
+  fi
+  sha256sum "$DB_OUT" > "$DB_OUT.sha256"
+  chmod 600 "$DB_OUT" "$DB_OUT.sha256"
+  # keep the newest 14 database snapshots
+  ls -1t "$DB_BACKUP_DIR"/component_library.db.bak_* 2>/dev/null \
+    | grep -v '\.sha256$' | tail -n +$((KEEP + 1)) | while read -r old; do
+        rm -f -- "$old" "$old.sha256"
+      done
+  echo "Component library backup: $DB_OUT"
+fi
+
+# Retention: keep the newest $KEEP archives.
+ls -1t "$BACKUP_DIR"/ai-electronics-*.tar.gz 2>/dev/null | tail -n +$((KEEP + 1)) | while read -r old; do
+  rm -f -- "$old" "$old.sha256"
+done
+
+echo "Backup written: $OUT"

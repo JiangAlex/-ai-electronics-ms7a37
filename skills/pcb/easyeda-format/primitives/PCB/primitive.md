@@ -1,1 +1,53 @@
-IyBUUHJpbWl0aXZlCgo+IOi/lOWbniBbUENCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKCiMjIOWumuS5iQoK5Zu+5YWD6YWN572uCgrjgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq5pWw57uE5LiyKiogYFsiUFJJTUlUSVZFIiwg5ZCN56ewXWDvvIwqKuWxguWPt+aYr+WPr+mAieesrOS4ieautSoq77yaCuW4puWxguWPt+aXtui/veWKoOS4uiBgWyJQUklNSVRJVkUiLCDlkI3np7AsIOWxguWPt11g77yM5LiN5bim5bGC5Y+35pe25L+d5oyB5Lik5q6144CCCioq5YaZ55uY57uf5LiA6LWw44CM5bGC5Y+36L+bIGlk44CNKirvvIhQQ0Ig5LiOIEZPT1RQUklOVCDlkIzlvaLvvIxgZW5jb2RlL3ByaW1pdGl2ZS50c2Ag5Y2V54K55p6E6YCg77yJ77ybCuS9hioq5a2Y6YePIEZPT1RQUklOVCDmlofku7YqKumHjOi/mOacieOAjOS4pOautSBpZCArIOi9veiNt+W4piBsYXllcklk44CN55qE5pen5b2i5oCB77yMCuino+aekOaXtuS4pOenjemDveW/hemhu+iupO+8jOS4jeiDveWBh+WumuWbuuWumiAyIOauteOAgeS5n+S4jeiDveWBh+Wumui9veiNt+S4gOWumuayoeaciSBsYXllcklk44CCCi0gKirnrKwgMSDmrrUqKiBgIlBSSU1JVElWRSJgIOKAlOKAlCDlm7rlrprliY3nvIDvvJsKLSAqKuesrCAyIOauteOAjOWQjeensOOAjSoqIOKAlOKAlCAqKuWbvuWFg+eahOmFjee9ruWQjSoq77yI5aaCIGAiQUxMImDvvIzooajnpLrov5nmnaHphY3nva7pgILnlKjkuo7miYDmnInlm77lhYPvvInvvIwKICDmmK/kuIDkuLLmoIfor4bmlofmnKzvvIwqKuS4jeaYr+S7u+S9leihjOeahCBpZCoq77ybCi0gKirlj6/pgInnmoTnrKwgMyDmrrUqKiDigJTigJQg5bGC5Y+377yM5LiOIFtUTGF5ZXJXaXJlXSguL2xheWVyLm1kKSDnmoQgYGxheWVySWRgIOaYr+WQjOS4gOWll+Wxgue8luWPt+OAggrvvIjmlbDnu4TkuLLmmK8qKumUruW8jyBpZCoq77yM6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp44CC77yJCgrliKDpmaTmmK8qKuepuui9veiNt+Wik+eikSoq77ya5bGC5Y+35rKh5pyJ6L296I235Y+v5oyC77yM5Y+q6IO955WZ5ZyoIGlkIOmHjOOAguaJgOS7peWGmeS4juWIoOW/hemhu+WQjOW9ou+8jArlkKbliJnlsLHmmK/kuKTkuKoga2V544CB5aKT56KR5rC46L+c5Yig5LiN5Yiw55uu5qCH6KGM77yIUFJPLTE1OTUwMu+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGRpc3BsYXkgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm5pi+56S6IHwKfCBwaWNrIHwgYGJvb2xlYW5gIHwgIHwgLSB8IOaYr+WQpuWPr+aLvuWPliB8CnwgdHJhbnNwYXJlbmN5IHwgYG51bWJlcmAgfCAgfCAtIHwg6YCP5piO5bqmIHwKfCBjb2xvciB8IGBzdHJpbmdgIHwgIHwgcGF0dGVybjogXiRcfF4jWzAtOUEtRmEtZl17Nn0kIHwg6aKc6ImyIHwKfCBsYXllcklkIHwgbnVtYmVyIFx8IFtFTGF5ZXJDb2RlXSguLi9SRUZFUkVOQ0UvZS1sYXllci1jb2RlLm1kKSB8ICB8IC0gfCDlsYIgaWTjgIIg4pqg77iPICoq5YaZ55uY5pe25a6D5ZyoIGlkIOeahOesrOS4ieaute+8jOS4jeWcqOi9veiNt+mHjCoq77ya57yW56CB56uvIGBlbmNvZGVQcmltaXRpdmVgIOaKiuWxguWPt+aOqOi/m+WkluWjsyBpZO+8iGlkIOWPmOaIkCBgWyJQUklNSVRJVkUiLCDlm77lhYPlkI0sIOWxguWPt11g77yJ5bm25LuO6L296I236YeM5pGY5o6J44CCICoq5L6L5aSW5piv5a2Y6YePIEZPT1RQUklOVCDmlofku7YqKuKAlOKAlOaXp+WGmeazleaKiuWxguWPt+eVmeWcqOi9veiNt+OAgWlkIOWPquacieS4pOaute+8myDop6PnoIHnq6/kvJrmiorlroPor7vlm57mnKzlrZfmrrXvvIzmiYDku6Xor7vliLDov5nkuIDmraXml7bkuKTnp43mnaXmupDnmoQgYGxheWVySWRgIOmDveWcqOOAgiAqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkqKu+8iGAxYCA9IOmhtuWxguOAgWA0N2AgPSDlrZTlsYIg4oCm77yJ44CCIHwKfCB2aWV3TW9kZSB8IFtFUHJpbWl0aXZlVmlld01vZGVdKC4uL1JFRkVSRU5DRS9lLXByaW1pdGl2ZS12aWV3LW1vZGUubWQpIHwgIHwgLSB8IOWPluWAvOiMg+WbtO+8mk5PUk1BTO+8iOato+W4uOinhuWbvu+8ieOAgU9VVExJTkXvvIjova7lu5Pop4blm77vvIkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcHJpbWl0aXZlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGlzcGxheWA6IOW/hemcgOWtl+autSB8CnwgcGF0dGVybiB8IEVSUk9SIHwgYGNvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAp8IGVudW0gfCBFUlJPUiB8IGB2aWV3TW9kZWA6IOWFgeiuuOWAvDogTk9STUFMLCBPVVRMSU5FIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BDQi90LXByaW1pdGl2ZS5tZCkKCg==
+# TPrimitive
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+图元配置
+
+【外层数据id构造】id 是**数组串** `["PRIMITIVE", 名称]`，**层号是可选第三段**：
+带层号时追加为 `["PRIMITIVE", 名称, 层号]`，不带层号时保持两段。
+**写盘统一走「层号进 id」**（PCB 与 FOOTPRINT 同形，`encode/primitive.ts` 单点构造）；
+但**存量 FOOTPRINT 文件**里还有「两段 id + 载荷带 layerId」的旧形态，
+解析时两种都必须认，不能假定固定 2 段、也不能假定载荷一定没有 layerId。
+- **第 1 段** `"PRIMITIVE"` —— 固定前缀；
+- **第 2 段「名称」** —— **图元的配置名**（如 `"ALL"`，表示这条配置适用于所有图元），
+  是一串标识文本，**不是任何行的 id**；
+- **可选的第 3 段** —— 层号，与 [TLayerWire](./layer.md) 的 `layerId` 是同一套层编号。
+（数组串是**键式 id**，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)。）
+
+删除是**空载荷墓碑**：层号没有载荷可挂，只能留在 id 里。所以写与删必须同形，
+否则就是两个 key、墓碑永远删不到目标行（PRO-159502）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| display | `boolean` | ✓ | - | 是否显示 |
+| pick | `boolean` |  | - | 是否可拾取 |
+| transparency | `number` |  | - | 透明度 |
+| color | `string` |  | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 颜色 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) |  | - | 层 id。 ⚠️ **写盘时它在 id 的第三段，不在载荷里**：编码端 `encodePrimitive` 把层号推进外壳 id（id 变成 `["PRIMITIVE", 图元名, 层号]`）并从载荷里摘掉。 **例外是存量 FOOTPRINT 文件**——旧写法把层号留在载荷、id 只有两段； 解码端会把它读回本字段，所以读到这一步时两种来源的 `layerId` 都在。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)**（`1` = 顶层、`47` = 孔层 …）。 |
+| viewMode | [EPrimitiveViewMode](../REFERENCE/e-primitive-view-mode.md) |  | - | 取值范围：NORMAL（正常视图）、OUTLINE（轮廓视图） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-primitive.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `display`: 必需字段 |
+| pattern | ERROR | `color`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+| enum | ERROR | `viewMode`: 允许值: NORMAL, OUTLINE |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-primitive.md)
+

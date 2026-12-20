@@ -1,1 +1,29 @@
-IyBGcmVlQ0FEIGhlYWRsZXNzIHRlc3QgKHNwZWMgwqcxMS4yIC8gwqcxNS1EKTogYm94LCBib29sZWFuIGN1dCwgU1RFUC9TVEwgZXhwb3J0LCBTVEVQIHJlLWltcG9ydC4KaW1wb3J0IG9zCmltcG9ydCBGcmVlQ0FECmltcG9ydCBQYXJ0CmltcG9ydCBNZXNoCgpPVVQgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKc3RlcF9wYXRoID0gb3MucGF0aC5qb2luKE9VVCwgImZyZWVjYWRfYm94LnN0ZXAiKQpzdGxfcGF0aCA9IG9zLnBhdGguam9pbihPVVQsICJmcmVlY2FkX2JveC5zdGwiKQoKZG9jID0gRnJlZUNBRC5uZXdEb2N1bWVudCgiY2FkX3Rlc3QiKQpvdXRlciA9IFBhcnQubWFrZUJveCg2MCwgMzUsIDEyKQppbm5lciA9IFBhcnQubWFrZUJveCg1Ni44LCAzMS44LCAxMiwgRnJlZUNBRC5WZWN0b3IoMS42LCAxLjYsIDEuNikpCnNoZWxsID0gb3V0ZXIuY3V0KGlubmVyKQpvYmogPSBkb2MuYWRkT2JqZWN0KCJQYXJ0OjpGZWF0dXJlIiwgIlNoZWxsIikKb2JqLlNoYXBlID0gc2hlbGwKZG9jLnJlY29tcHV0ZSgpCgpQYXJ0LmV4cG9ydChbb2JqXSwgc3RlcF9wYXRoKQpNZXNoLmV4cG9ydChbb2JqXSwgc3RsX3BhdGgpCgpyZWltcG9ydGVkID0gUGFydC5TaGFwZSgpCnJlaW1wb3J0ZWQucmVhZChzdGVwX3BhdGgpCgpwcmludCgiRlJFRUNBRF9WRVJTSU9OIiwgIi4iLmpvaW4oRnJlZUNBRC5WZXJzaW9uKClbOjNdKSkKcHJpbnQoIlNIRUxMX1ZPTFVNRV9NTTMiLCByb3VuZChzaGVsbC5Wb2x1bWUsIDIpKQpwcmludCgiU1RFUF9CWVRFUyIsIG9zLnBhdGguZ2V0c2l6ZShzdGVwX3BhdGgpKQpwcmludCgiU1RMX0JZVEVTIiwgb3MucGF0aC5nZXRzaXplKHN0bF9wYXRoKSkKcHJpbnQoIlJFSU1QT1JUX1ZBTElEIiwgcmVpbXBvcnRlZC5pc1ZhbGlkKCksICJTT0xJRFMiLCBsZW4ocmVpbXBvcnRlZC5Tb2xpZHMpLCAiVk9MVU1FX01NMyIsIHJvdW5kKHJlaW1wb3J0ZWQuVm9sdW1lLCAyKSkK
+# FreeCAD headless test (spec §11.2 / §15-D): box, boolean cut, STEP/STL export, STEP re-import.
+import os
+import FreeCAD
+import Part
+import Mesh
+
+OUT = os.path.dirname(os.path.abspath(__file__))
+step_path = os.path.join(OUT, "freecad_box.step")
+stl_path = os.path.join(OUT, "freecad_box.stl")
+
+doc = FreeCAD.newDocument("cad_test")
+outer = Part.makeBox(60, 35, 12)
+inner = Part.makeBox(56.8, 31.8, 12, FreeCAD.Vector(1.6, 1.6, 1.6))
+shell = outer.cut(inner)
+obj = doc.addObject("Part::Feature", "Shell")
+obj.Shape = shell
+doc.recompute()
+
+Part.export([obj], step_path)
+Mesh.export([obj], stl_path)
+
+reimported = Part.Shape()
+reimported.read(step_path)
+
+print("FREECAD_VERSION", ".".join(FreeCAD.Version()[:3]))
+print("SHELL_VOLUME_MM3", round(shell.Volume, 2))
+print("STEP_BYTES", os.path.getsize(step_path))
+print("STL_BYTES", os.path.getsize(stl_path))
+print("REIMPORT_VALID", reimported.isValid(), "SOLIDS", len(reimported.Solids), "VOLUME_MM3", round(reimported.Volume, 2))

@@ -1,1 +1,408 @@
-IyBJU1lTXF9IZWFkZXJNZW51cyBpbnRlcmZhY2UKCkhlYWRlciBtZW51IGl0ZW0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19IZWFkZXJNZW51cwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYmxhbms/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJsYW5rIHBhZ2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnQ/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEZvb3RwcmludAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hvbWU/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEhvbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYW5lbD9dKC4vSVNZU19IZWFkZXJNZW51cy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNZU1xfSGVhZGVyTWVudVRvcE1lbnVJdGVtXSguL0lTWVNfSGVhZGVyTWVudVRvcE1lbnVJdGVtLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUGFuZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYW5lbExpYnJhcnk/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBhbmVsIGxpYnJhcnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYW5lbFZpZXc/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBhbmVsIHByZXZpZXcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2I/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBDQgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BjYlZpZXc/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBDQiBwcmV2aWV3IChpbmNsdWRpbmcgMkQgYW5kIDNEIHByZXZpZXcpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NoP10oLi9JU1lTX0hlYWRlck1lbnVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljp/nkIblm74KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2hlbWF0aWM/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNjaGVtYXRpYwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NpbXVsYXRpb25TY2hlbWF0aWNOZ3NwaWNlP10oLi9JU1lTX0hlYWRlck1lbnVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBTaW11bGF0aW9uIHNjaGVtYXRpYzogTmdzcGljZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NpbXVsYXRpb25TY2hlbWF0aWNOR3NwaWNlP10oLi9JU1lTX0hlYWRlck1lbnVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDku7/nnJ/ljp/nkIblm77vvJpOZ3NwaWNlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2ltdWxhdGlvblNjaGVtYXRpY1NpbXVsSURFP10oLi9JU1lTX0hlYWRlck1lbnVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBTaW11bGF0aW9uIHNjaGVtYXRpYzogU2ltdWxJREUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2w/XSguL0lTWVNfSGVhZGVyTWVudXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbV0oLi9JU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFN5bWJvbCAoaW5jbHVkaW5nIENCQiBzeW1ib2xzKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBibGFuawoKIyBJU1lTXF9IZWFkZXJNZW51cy5ibGFuayBwcm9wZXJ0eQoKQmxhbmsgcGFnZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJsYW5rPzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBmb290cHJpbnQKCiMgSVNZU1xfSGVhZGVyTWVudXMuZm9vdHByaW50IHByb3BlcnR5CgpGb290cHJpbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnQ/OiBBcnJheTxJU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbT47CmBgYAoKIyMjIGhvbWUKCiMgSVNZU1xfSGVhZGVyTWVudXMuaG9tZSBwcm9wZXJ0eQoKSG9tZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbWU/OiBBcnJheTxJU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbT47CmBgYAoKIyMjIHBhbmVsCgojIElTWVNcX0hlYWRlck1lbnVzLnBhbmVsIHByb3BlcnR5CgpQYW5lbAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhbmVsPzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBwYW5lbGxpYnJhcnkKCiMgSVNZU1xfSGVhZGVyTWVudXMucGFuZWxMaWJyYXJ5IHByb3BlcnR5CgpQYW5lbCBsaWJyYXJ5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFuZWxMaWJyYXJ5PzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBwYW5lbHZpZXcKCiMgSVNZU1xfSGVhZGVyTWVudXMucGFuZWxWaWV3IHByb3BlcnR5CgpQYW5lbCBwcmV2aWV3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFuZWxWaWV3PzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBwY2IKCiMgSVNZU1xfSGVhZGVyTWVudXMucGNiIHByb3BlcnR5CgpQQ0IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2I/OiBBcnJheTxJU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbT47CmBgYAoKIyMjIHBjYnZpZXcKCiMgSVNZU1xfSGVhZGVyTWVudXMucGNiVmlldyBwcm9wZXJ0eQoKUENCIHByZXZpZXcgKGluY2x1ZGluZyAyRCBhbmQgM0QgcHJldmlldykKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JWaWV3PzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBzY2gKCiMgSVNZU1xfSGVhZGVyTWVudXMuc2NoIHByb3BlcnR5Cgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOivt+S9v+eUqCBgc2NoZW1hdGljYCDmm7/ku6MKCuWOn+eQhuWbvgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaD86IEFycmF5PElTWVNfSGVhZGVyTWVudVRvcE1lbnVJdGVtPjsKYGBgCgojIyMgc2NoZW1hdGljCgojIElTWVNcX0hlYWRlck1lbnVzLnNjaGVtYXRpYyBwcm9wZXJ0eQoKU2NoZW1hdGljCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2NoZW1hdGljPzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBzaW11bGF0aW9uc2NoZW1hdGljbmdzcGljZQoKIyBJU1lTXF9IZWFkZXJNZW51cy5zaW11bGF0aW9uU2NoZW1hdGljTkdzcGljZSBwcm9wZXJ0eQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiDor7fkvb/nlKggYHNpbXVsYXRpb25TY2hlbWF0aWNOZ3NwaWNlYCDmm7/ku6MKCuS7v+ecn+WOn+eQhuWbvu+8mk5nc3BpY2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaW11bGF0aW9uU2NoZW1hdGljTkdzcGljZT86IEFycmF5PElTWVNfSGVhZGVyTWVudVRvcE1lbnVJdGVtPjsKYGBgCgojIyMgc2ltdWxhdGlvbnNjaGVtYXRpY3NpbXVsaWRlCgojIElTWVNcX0hlYWRlck1lbnVzLnNpbXVsYXRpb25TY2hlbWF0aWNTaW11bElERSBwcm9wZXJ0eQoKU2ltdWxhdGlvbiBzY2hlbWF0aWM6IFNpbXVsSURFCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2ltdWxhdGlvblNjaGVtYXRpY1NpbXVsSURFPzogQXJyYXk8SVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0+OwpgYGAKCiMjIyBzeW1ib2wKCiMgSVNZU1xfSGVhZGVyTWVudXMuc3ltYm9sIHByb3BlcnR5CgpTeW1ib2wgKGluY2x1ZGluZyBDQkIgc3ltYm9scykKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2w/OiBBcnJheTxJU1lTX0hlYWRlck1lbnVUb3BNZW51SXRlbT47CmBgYAo=
+# ISYS\_HeaderMenus interface
+
+Header menu item
+
+## Signature
+
+```typescript
+interface ISYS_HeaderMenus
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[blank?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Blank page
+
+</td></tr>
+<tr><td>
+
+[footprint?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Footprint
+
+</td></tr>
+<tr><td>
+
+[home?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Home
+
+</td></tr>
+<tr><td>
+
+[panel?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Panel
+
+</td></tr>
+<tr><td>
+
+[panelLibrary?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Panel library
+
+</td></tr>
+<tr><td>
+
+[panelView?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Panel preview
+
+</td></tr>
+<tr><td>
+
+[pcb?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ PCB
+
+</td></tr>
+<tr><td>
+
+[pcbView?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ PCB preview (including 2D and 3D preview)
+
+</td></tr>
+<tr><td>
+
+[sch?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 原理图
+
+</td></tr>
+<tr><td>
+
+[schematic?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Schematic
+
+</td></tr>
+<tr><td>
+
+[simulationSchematicNgspice?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Simulation schematic: Ngspice
+
+</td></tr>
+<tr><td>
+
+[simulationSchematicNGspice?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 仿真原理图：Ngspice
+
+</td></tr>
+<tr><td>
+
+[simulationSchematicSimulIDE?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Simulation schematic: SimulIDE
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ISYS_HeaderMenus.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuTopMenuItem](./ISYS_HeaderMenuTopMenuItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Symbol (including CBB symbols)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### blank
+
+# ISYS\_HeaderMenus.blank property
+
+Blank page
+
+## Signature
+
+```typescript
+blank?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### footprint
+
+# ISYS\_HeaderMenus.footprint property
+
+Footprint
+
+## Signature
+
+```typescript
+footprint?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### home
+
+# ISYS\_HeaderMenus.home property
+
+Home
+
+## Signature
+
+```typescript
+home?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### panel
+
+# ISYS\_HeaderMenus.panel property
+
+Panel
+
+## Signature
+
+```typescript
+panel?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### panellibrary
+
+# ISYS\_HeaderMenus.panelLibrary property
+
+Panel library
+
+## Signature
+
+```typescript
+panelLibrary?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### panelview
+
+# ISYS\_HeaderMenus.panelView property
+
+Panel preview
+
+## Signature
+
+```typescript
+panelView?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### pcb
+
+# ISYS\_HeaderMenus.pcb property
+
+PCB
+
+## Signature
+
+```typescript
+pcb?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### pcbview
+
+# ISYS\_HeaderMenus.pcbView property
+
+PCB preview (including 2D and 3D preview)
+
+## Signature
+
+```typescript
+pcbView?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### sch
+
+# ISYS\_HeaderMenus.sch property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 `schematic` 替代
+
+原理图
+
+## Signature
+
+```typescript
+sch?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### schematic
+
+# ISYS\_HeaderMenus.schematic property
+
+Schematic
+
+## Signature
+
+```typescript
+schematic?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### simulationschematicngspice
+
+# ISYS\_HeaderMenus.simulationSchematicNGspice property
+
+> Warning: This API is now obsolete.
+>
+> 请使用 `simulationSchematicNgspice` 替代
+
+仿真原理图：Ngspice
+
+## Signature
+
+```typescript
+simulationSchematicNGspice?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### simulationschematicsimulide
+
+# ISYS\_HeaderMenus.simulationSchematicSimulIDE property
+
+Simulation schematic: SimulIDE
+
+## Signature
+
+```typescript
+simulationSchematicSimulIDE?: Array<ISYS_HeaderMenuTopMenuItem>;
+```
+
+### symbol
+
+# ISYS\_HeaderMenus.symbol property
+
+Symbol (including CBB symbols)
+
+## Signature
+
+```typescript
+symbol?: Array<ISYS_HeaderMenuTopMenuItem>;
+```

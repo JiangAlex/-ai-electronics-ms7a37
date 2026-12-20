@@ -1,1 +1,537 @@
-PCMKLlNZTk9QU0lTCiAgRGV0ZWN0IEVhc3lFREEgUHJvIC8gSkxDRURBIFBybyBDTEkgaW5zdGFsbGF0aW9ucyBvbiBXaW5kb3dzLgoKLkRFU0NSSVBUSU9OCiAgTG9jYXRlcyB0aGUgZGVza3RvcCBjbGllbnQsIHJlcG9ydHMgaXRzIGluc3RhbGxhdGlvbiBkaXJlY3RvcnksIGVkaXRpb24KICAobGNlZGEtcHJvID0gbWFpbmxhbmQgQ2hpbmEsIGVhc3llZGEtcHJvID0gaW50ZXJuYXRpb25hbCkgYW5kIHZlcnNpb24uCiAgT25seSB0aGUgY2xpZW50J3Mgb3duIENMSS1jYXBhYmxlIGV4ZWN1dGFibGVzIGFyZSBwcm9iZWQ7IHVuaW5zdGFsbGVycywKICBzaW11bGF0aW9uIGVuZ2luZXMgYW5kIGxlZ2FjeSA2Lnggc3RhbmRhcmQgZWRpdGlvbnMgYXJlIG5ldmVyIGV4ZWN1dGVkLgoKICBGb3IgbWFjT1MgYW5kIExpbnV4IHVzZSBkZXRlY3QtZWFzeWVkYS1jbGkuc2ggaW5zdGVhZC4KCi5QQVJBTUVURVIgVGV4dAogIFByaW50IGEgaHVtYW4tcmVhZGFibGUgc3VtbWFyeSBpbnN0ZWFkIG9mIEpTT04uCgouUEFSQU1FVEVSIE5vUHJvYmUKICBEbyBub3QgcnVuIGA8ZXhlPiAtLWhlbHBgIChmYXN0ZXI7IHZlcnNpb24vY2xpQ2FwYWJsZSBtYXkgYmUgdW5rbm93bikuCgouUEFSQU1FVEVSIERvY3RvcgogIEFsc28gcnVuIGA8ZXhlPiBkb2N0b3JgIHRvIHByb2JlIHRoZSBydW5uaW5nIGVkaXRvciBicmlkZ2UuCgouUEFSQU1FVEVSIFRpbWVvdXRTZWMKICBQZXItcHJvYmUgdGltZW91dCBpbiBzZWNvbmRzLiBEZWZhdWx0OiAyMC4KCi5FWEFNUExFCiAgcG93ZXJzaGVsbCAtTm9Qcm9maWxlIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIC5cZGV0ZWN0LWVhc3llZGEtY2xpLnBzMQoKLkVYQU1QTEUKICAuXGRldGVjdC1lYXN5ZWRhLWNsaS5wczEgLVRleHQgLURvY3RvcgojPgpbQ21kbGV0QmluZGluZygpXQpwYXJhbSgKICAgIFtzd2l0Y2hdJFRleHQsCiAgICBbc3dpdGNoXSROb1Byb2JlLAogICAgW3N3aXRjaF0kRG9jdG9yLAogICAgW1ZhbGlkYXRlUmFuZ2UoMSwgMzAwKV0KICAgIFtpbnRdJFRpbWVvdXRTZWMgPSAyMAopCgokRXJyb3JBY3Rpb25QcmVmZXJlbmNlID0gJ1N0b3AnCgokc2NyaXB0OklzV2luZG93c0hvc3QgPSAkdHJ1ZQppZiAoR2V0LVZhcmlhYmxlIC1OYW1lIElzV2luZG93cyAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZSkgewogICAgJHNjcmlwdDpJc1dpbmRvd3NIb3N0ID0gW2Jvb2xdJElzV2luZG93cwp9IGVsc2VpZiAoJGVudjpPUyAtbmUgJ1dpbmRvd3NfTlQnKSB7CiAgICAkc2NyaXB0OklzV2luZG93c0hvc3QgPSAkZmFsc2UKfQoKaWYgKC1ub3QgJHNjcmlwdDpJc1dpbmRvd3NIb3N0KSB7CiAgICBXcml0ZS1FcnJvciAnVGhpcyBQb3dlclNoZWxsIHNjcmlwdCBpcyBmb3IgV2luZG93cy4gT24gbWFjT1MvTGludXggcnVuOiBiYXNoIHNjcmlwdHMvZGV0ZWN0LWVhc3llZGEtY2xpLnNoJwogICAgZXhpdCAyCn0KCiRzY3JpcHQ6Q2FuZGlkYXRlcyA9IFtTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0W29iamVjdF1dOjpuZXcoKQoKZnVuY3Rpb24gR2V0LUxvd2VyTGVhZihbc3RyaW5nXSRQYXRoKSB7CiAgICByZXR1cm4gW1N5c3RlbS5JTy5QYXRoXTo6R2V0RmlsZU5hbWVXaXRob3V0RXh0ZW5zaW9uKCRQYXRoKS5Ub0xvd2VySW52YXJpYW50KCkKfQoKZnVuY3Rpb24gR2V0LURpc3RyaWJ1dGlvbkZyb21OYW1lKFtzdHJpbmddJE5hbWUpIHsKICAgIHN3aXRjaCAoJE5hbWUuVG9Mb3dlckludmFyaWFudCgpKSB7CiAgICAgICAgJ2xjZWRhLXBybycgeyByZXR1cm4gJ2xjZWRhLXBybycgfQogICAgICAgICdlYXN5ZWRhLXBybycgeyByZXR1cm4gJ2Vhc3llZGEtcHJvJyB9CiAgICAgICAgZGVmYXVsdCB7IHJldHVybiAnJyB9CiAgICB9Cn0KCmZ1bmN0aW9uIEdldC1FZGl0aW9uKFtzdHJpbmddJERpc3RyaWJ1dGlvbikgewogICAgc3dpdGNoICgkRGlzdHJpYnV0aW9uKSB7CiAgICAgICAgJ2xjZWRhLXBybycgeyByZXR1cm4gJ21haW5sYW5kJyB9CiAgICAgICAgJ2Vhc3llZGEtcHJvJyB7IHJldHVybiAnaW50ZXJuYXRpb25hbCcgfQogICAgICAgIGRlZmF1bHQgeyByZXR1cm4gJ3Vua25vd24nIH0KICAgIH0KfQoKZnVuY3Rpb24gR2V0LVByb2R1Y3QoW3N0cmluZ10kRGlzdHJpYnV0aW9uKSB7CiAgICBzd2l0Y2ggKCREaXN0cmlidXRpb24pIHsKICAgICAgICAnbGNlZGEtcHJvJyB7IHJldHVybiAnSkxDRURBIFBybycgfQogICAgICAgICdlYXN5ZWRhLXBybycgeyByZXR1cm4gJ0Vhc3lFREEgUHJvJyB9CiAgICAgICAgZGVmYXVsdCB7IHJldHVybiAnRWFzeUVEQSBQcm8nIH0KICAgIH0KfQoKZnVuY3Rpb24gR2V0LUZvcndhcmRTbGFzaFBhdGgoW3N0cmluZ10kUGF0aCkgewogICAgaWYgKC1ub3QgJFBhdGgpIHsgcmV0dXJuICcnIH0KICAgIHJldHVybiAkUGF0aC5SZXBsYWNlKCdcJywgJy8nKQp9CgpmdW5jdGlvbiBHZXQtSW5zdGFsbERpcihbc3RyaW5nXSRFeGUpIHsKICAgIGlmICgkRXhlIC1tYXRjaCAnXiguKilcLmFwcFxcQ29udGVudHNcXE1hY09TXFxbXlxcXSskJykgewogICAgICAgIHJldHVybiAkTWF0Y2hlc1sxXQogICAgfQogICAgcmV0dXJuIFNwbGl0LVBhdGggLVBhcmVudCAkRXhlCn0KCmZ1bmN0aW9uIEFkZC1DYW5kaWRhdGUgewogICAgcGFyYW0oCiAgICAgICAgW3N0cmluZ10kU291cmNlLAogICAgICAgIFtzdHJpbmddJFBhdGgsCiAgICAgICAgW3N0cmluZ10kRGlzdHJpYnV0aW9uID0gJycKICAgICkKCiAgICBpZiAoW3N0cmluZ106OklzTnVsbE9yV2hpdGVTcGFjZSgkUGF0aCkpIHsgcmV0dXJuIH0KCiAgICAkY2xlYW4gPSAkUGF0aC5UcmltKCkuVHJpbSgnIicpCiAgICBpZiAoLW5vdCAoVGVzdC1QYXRoIC1MaXRlcmFsUGF0aCAkY2xlYW4gLVBhdGhUeXBlIExlYWYpKSB7IHJldHVybiB9CgogICAgJGxlYWYgPSBHZXQtTG93ZXJMZWFmICRjbGVhbgogICAgaWYgKCRsZWFmIC1tYXRjaCAnXnVuaW5zJyAtb3IgJGxlYWYgLW1hdGNoICd1bmluc3RhbGwnIC1vciAkbGVhZiAtbWF0Y2ggJ3NlcnZlcicgLW9yICRsZWFmIC1tYXRjaCAnc2ltJCcpIHsKICAgICAgICByZXR1cm4KICAgIH0KCiAgICBpZiAoLW5vdCAkRGlzdHJpYnV0aW9uKSB7CiAgICAgICAgJERpc3RyaWJ1dGlvbiA9IEdldC1EaXN0cmlidXRpb25Gcm9tTmFtZSAkbGVhZgogICAgfQogICAgaWYgKC1ub3QgJERpc3RyaWJ1dGlvbikgeyByZXR1cm4gfQoKICAgIHRyeSB7CiAgICAgICAgJGZ1bGwgPSBbU3lzdGVtLklPLlBhdGhdOjpHZXRGdWxsUGF0aCgkY2xlYW4pCiAgICB9IGNhdGNoIHsKICAgICAgICAkZnVsbCA9ICRjbGVhbgogICAgfQoKICAgIGZvcmVhY2ggKCRjIGluICRzY3JpcHQ6Q2FuZGlkYXRlcykgewogICAgICAgIGlmICgkYy5QYXRoIC1pZXEgJGZ1bGwpIHsgcmV0dXJuIH0KICAgIH0KCiAgICAkc2NyaXB0OkNhbmRpZGF0ZXMuQWRkKFtwc2N1c3RvbW9iamVjdF1AewogICAgICAgIFNvdXJjZSAgICAgICA9ICRTb3VyY2UKICAgICAgICBQYXRoICAgICAgICAgPSAkZnVsbAogICAgICAgIERpc3RyaWJ1dGlvbiA9ICREaXN0cmlidXRpb24KICAgIH0pCn0KCmZ1bmN0aW9uIEludm9rZS1DbGkgewogICAgcGFyYW0oCiAgICAgICAgW3N0cmluZ10kRXhlLAogICAgICAgIFtzdHJpbmdbXV0kQXJndW1lbnRzLAogICAgICAgIFtpbnRdJFRpbWVvdXRTZWNvbmRzID0gMjAKICAgICkKCiAgICAkcmVzdWx0ID0gW3BzY3VzdG9tb2JqZWN0XUB7CiAgICAgICAgRXhpdENvZGUgID0gJG51bGwKICAgICAgICBTdGRPdXQgICAgPSAnJwogICAgICAgIFN0ZEVyciAgICA9ICcnCiAgICAgICAgVGltZWRPdXQgID0gJGZhbHNlCiAgICAgICAgRXhjZXB0aW9uID0gJycKICAgIH0KCiAgICB0cnkgewogICAgICAgICRwc2kgPSBOZXctT2JqZWN0IFN5c3RlbS5EaWFnbm9zdGljcy5Qcm9jZXNzU3RhcnRJbmZvCiAgICAgICAgJHBzaS5GaWxlTmFtZSA9ICRFeGUKICAgICAgICAkcHNpLkFyZ3VtZW50cyA9ICgkQXJndW1lbnRzIHwgRm9yRWFjaC1PYmplY3QgewogICAgICAgICAgICBpZiAoJF8gLW1hdGNoICdccycpIHsgJyInICsgJF8gKyAnIicgfSBlbHNlIHsgJF8gfQogICAgICAgIH0pIC1qb2luICcgJwogICAgICAgICRwc2kuVXNlU2hlbGxFeGVjdXRlID0gJGZhbHNlCiAgICAgICAgJHBzaS5SZWRpcmVjdFN0YW5kYXJkT3V0cHV0ID0gJHRydWUKICAgICAgICAkcHNpLlJlZGlyZWN0U3RhbmRhcmRFcnJvciA9ICR0cnVlCiAgICAgICAgJHBzaS5DcmVhdGVOb1dpbmRvdyA9ICR0cnVlCiAgICAgICAgJHBzaS5Xb3JraW5nRGlyZWN0b3J5ID0gU3BsaXQtUGF0aCAtUGFyZW50ICRFeGUKCiAgICAgICAgJHByb2Nlc3MgPSBbU3lzdGVtLkRpYWdub3N0aWNzLlByb2Nlc3NdOjpTdGFydCgkcHNpKQogICAgICAgICRzdGRvdXRUYXNrID0gJHByb2Nlc3MuU3RhbmRhcmRPdXRwdXQuUmVhZFRvRW5kQXN5bmMoKQogICAgICAgICRzdGRlcnJUYXNrID0gJHByb2Nlc3MuU3RhbmRhcmRFcnJvci5SZWFkVG9FbmRBc3luYygpCgogICAgICAgIGlmICgtbm90ICRwcm9jZXNzLldhaXRGb3JFeGl0KCRUaW1lb3V0U2Vjb25kcyAqIDEwMDApKSB7CiAgICAgICAgICAgIHRyeSB7ICRwcm9jZXNzLktpbGwoKSB9IGNhdGNoIHsgfQogICAgICAgICAgICAkcmVzdWx0LlRpbWVkT3V0ID0gJHRydWUKICAgICAgICAgICAgJHJlc3VsdC5TdGRPdXQgPSBpZiAoJHN0ZG91dFRhc2suV2FpdCgxMDAwKSkgeyAkc3Rkb3V0VGFzay5SZXN1bHQgfSBlbHNlIHsgJycgfQogICAgICAgICAgICAkcmVzdWx0LlN0ZEVyciA9IGlmICgkc3RkZXJyVGFzay5XYWl0KDEwMDApKSB7ICRzdGRlcnJUYXNrLlJlc3VsdCB9IGVsc2UgeyAnJyB9CiAgICAgICAgICAgIHJldHVybiAkcmVzdWx0CiAgICAgICAgfQoKICAgICAgICAkcmVzdWx0LkV4aXRDb2RlID0gJHByb2Nlc3MuRXhpdENvZGUKICAgICAgICAkcmVzdWx0LlN0ZE91dCA9ICRzdGRvdXRUYXNrLlJlc3VsdAogICAgICAgICRyZXN1bHQuU3RkRXJyID0gJHN0ZGVyclRhc2suUmVzdWx0CiAgICAgICAgJHByb2Nlc3MuRGlzcG9zZSgpCiAgICB9IGNhdGNoIHsKICAgICAgICAkcmVzdWx0LkV4Y2VwdGlvbiA9ICRfLkV4Y2VwdGlvbi5NZXNzYWdlCiAgICB9CgogICAgcmV0dXJuICRyZXN1bHQKfQoKZnVuY3Rpb24gR2V0LUJ1aWxkSWQoW3N0cmluZ10kRXhlKSB7CiAgICAkdmVyc2lvbkZpbGUgPSBKb2luLVBhdGggKFNwbGl0LVBhdGggLVBhcmVudCAkRXhlKSAndmVyc2lvbicKICAgIGlmIChUZXN0LVBhdGggLUxpdGVyYWxQYXRoICR2ZXJzaW9uRmlsZSAtUGF0aFR5cGUgTGVhZikgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiAoR2V0LUNvbnRlbnQgLUxpdGVyYWxQYXRoICR2ZXJzaW9uRmlsZSAtVG90YWxDb3VudCAxKS5UcmltKCkKICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgICAgcmV0dXJuICcnCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuICcnCn0KCmZ1bmN0aW9uIEdldC1WZXJzaW9uS2V5KFtzdHJpbmddJFZlcnNpb24pIHsKICAgICRudW1iZXJzID0gQChbcmVnZXhdOjpNYXRjaGVzKCIkVmVyc2lvbiIsICdcZCsnKSB8CiAgICAgICAgRm9yRWFjaC1PYmplY3QgeyBbaW50NjRdJF8uVmFsdWUgfSB8CiAgICAgICAgU2VsZWN0LU9iamVjdCAtRmlyc3QgNCkKICAgIHdoaWxlICgkbnVtYmVycy5Db3VudCAtbHQgNCkgeyAkbnVtYmVycyArPSAwIH0KICAgIHJldHVybiAoJG51bWJlcnMgfCBGb3JFYWNoLU9iamVjdCB7ICRfLlRvU3RyaW5nKCdEMTAnKSB9KSAtam9pbiAnLicKfQoKZnVuY3Rpb24gVGVzdC1WZXJzaW9uQXRMZWFzdDRfMV83MChbc3RyaW5nXSRWZXJzaW9uKSB7CiAgICBpZiAoW3N0cmluZ106OklzTnVsbE9yV2hpdGVTcGFjZSgkVmVyc2lvbikpIHsgcmV0dXJuICR0cnVlIH0KICAgICRudW1iZXJzID0gQChbcmVnZXhdOjpNYXRjaGVzKCRWZXJzaW9uLCAnXGQrJykgfCBGb3JFYWNoLU9iamVjdCB7IFtpbnQ2NF0kXy5WYWx1ZSB9KQogICAgJG1ham9yID0gaWYgKCRudW1iZXJzLkNvdW50IC1nZSAxKSB7ICRudW1iZXJzWzBdIH0gZWxzZSB7IDAgfQogICAgJG1pbm9yID0gaWYgKCRudW1iZXJzLkNvdW50IC1nZSAyKSB7ICRudW1iZXJzWzFdIH0gZWxzZSB7IDAgfQogICAgJHBhdGNoID0gaWYgKCRudW1iZXJzLkNvdW50IC1nZSAzKSB7ICRudW1iZXJzWzJdIH0gZWxzZSB7IDAgfQogICAgaWYgKCRtYWpvciAtbmUgNCkgeyByZXR1cm4gJG1ham9yIC1ndCA0IH0KICAgIGlmICgkbWlub3IgLW5lIDEpIHsgcmV0dXJuICRtaW5vciAtZ3QgMSB9CiAgICByZXR1cm4gJHBhdGNoIC1nZSA3MAp9CgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBkaXNjb3ZlcnkgLS0KCmZvcmVhY2ggKCRjb21tYW5kTmFtZSBpbiBAKCdsY2VkYS1wcm8nLCAnZWFzeWVkYS1wcm8nKSkgewogICAgJGZvdW5kID0gR2V0LUNvbW1hbmQgJGNvbW1hbmROYW1lIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlCiAgICBmb3JlYWNoICgkaXRlbSBpbiBAKCRmb3VuZCkpIHsKICAgICAgICBpZiAoJG51bGwgLWVxICRpdGVtKSB7IGNvbnRpbnVlIH0KICAgICAgICBpZiAoJGl0ZW0uQ29tbWFuZFR5cGUgLWVxICdBcHBsaWNhdGlvbicgLWFuZCAkaXRlbS5Tb3VyY2UpIHsKICAgICAgICAgICAgQWRkLUNhbmRpZGF0ZSAtU291cmNlICdwYXRoJyAtUGF0aCAkaXRlbS5Tb3VyY2UKICAgICAgICB9CiAgICB9Cn0KCiRyb290cyA9IEAoCiAgICAkZW52OlByb2dyYW1GaWxlcywKICAgICR7ZW52OlByb2dyYW1GaWxlcyh4ODYpfSwKICAgICRlbnY6UHJvZ3JhbVc2NDMyCikgfCBXaGVyZS1PYmplY3QgeyAtbm90IFtzdHJpbmddOjpJc051bGxPcldoaXRlU3BhY2UoJF8pIH0gfCBTZWxlY3QtT2JqZWN0IC1VbmlxdWUKCmZvcmVhY2ggKCRyb290IGluICRyb290cykgewogICAgZm9yZWFjaCAoJGV4ZU5hbWUgaW4gQCgnbGNlZGEtcHJvJywgJ2Vhc3llZGEtcHJvJykpIHsKICAgICAgICBBZGQtQ2FuZGlkYXRlIC1Tb3VyY2UgJ2tub3duLWRpcicgLVBhdGggKEpvaW4tUGF0aCAkcm9vdCAiJGV4ZU5hbWVcJGV4ZU5hbWUuZXhlIikKICAgICAgICBBZGQtQ2FuZGlkYXRlIC1Tb3VyY2UgJ2tub3duLWRpcicgLVBhdGggKEpvaW4tUGF0aCAkcm9vdCAiSkxDRURBIFByb1wkZXhlTmFtZS5leGUiKQogICAgICAgIEFkZC1DYW5kaWRhdGUgLVNvdXJjZSAna25vd24tZGlyJyAtUGF0aCAoSm9pbi1QYXRoICRyb290ICJFYXN5RURBIFByb1wkZXhlTmFtZS5leGUiKQogICAgfQp9CgppZiAoLW5vdCBbc3RyaW5nXTo6SXNOdWxsT3JXaGl0ZVNwYWNlKCRlbnY6TE9DQUxBUFBEQVRBKSkgewogICAgZm9yZWFjaCAoJGV4ZU5hbWUgaW4gQCgnbGNlZGEtcHJvJywgJ2Vhc3llZGEtcHJvJykpIHsKICAgICAgICBBZGQtQ2FuZGlkYXRlIC1Tb3VyY2UgJ2tub3duLWRpcicgLVBhdGggKEpvaW4tUGF0aCAkZW52OkxPQ0FMQVBQREFUQSAiUHJvZ3JhbXNcJGV4ZU5hbWVcJGV4ZU5hbWUuZXhlIikKICAgICAgICBBZGQtQ2FuZGlkYXRlIC1Tb3VyY2UgJ2tub3duLWRpcicgLVBhdGggKEpvaW4tUGF0aCAkZW52OkxPQ0FMQVBQREFUQSAiUHJvZ3JhbXNcSkxDRURBIFByb1wkZXhlTmFtZS5leGUiKQogICAgICAgIEFkZC1DYW5kaWRhdGUgLVNvdXJjZSAna25vd24tZGlyJyAtUGF0aCAoSm9pbi1QYXRoICRlbnY6TE9DQUxBUFBEQVRBICJQcm9ncmFtc1xFYXN5RURBIFByb1wkZXhlTmFtZS5leGUiKQogICAgfQp9CgojIFJlZ2lzdHJ5IHVuaW5zdGFsbCBlbnRyaWVzIGNhdGNoIGN1c3RvbSBpbnN0YWxsIGRpcmVjdG9yaWVzLiBNYXRjaCBvbmx5IHRoZQojIFBybyBleGVjdXRhYmxlcyBzbyBsZWdhY3kgRWFzeUVEQS9sY2VkYSA2LnggYW5kIHVucmVsYXRlZCBFREEgdG9vbHMgYXJlIGlnbm9yZWQuCiR1bmluc3RhbGxSb290cyA9IEAoCiAgICAnSEtMTTpcU09GVFdBUkVcTWljcm9zb2Z0XFdpbmRvd3NcQ3VycmVudFZlcnNpb25cVW5pbnN0YWxsXConLAogICAgJ0hLTE06XFNPRlRXQVJFXFdPVzY0MzJOb2RlXE1pY3Jvc29mdFxXaW5kb3dzXEN1cnJlbnRWZXJzaW9uXFVuaW5zdGFsbFwqJywKICAgICdIS0NVOlxTT0ZUV0FSRVxNaWNyb3NvZnRcV2luZG93c1xDdXJyZW50VmVyc2lvblxVbmluc3RhbGxcKicKKQoKZm9yZWFjaCAoJHJlZ2lzdHJ5Um9vdCBpbiAkdW5pbnN0YWxsUm9vdHMpIHsKICAgICRlbnRyaWVzID0gR2V0LUl0ZW1Qcm9wZXJ0eSAtUGF0aCAkcmVnaXN0cnlSb290IC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlCiAgICBmb3JlYWNoICgkZW50cnkgaW4gQCgkZW50cmllcykpIHsKICAgICAgICBpZiAoJG51bGwgLWVxICRlbnRyeSkgeyBjb250aW51ZSB9CiAgICAgICAgJGhheXN0YWNrID0gIiQoJGVudHJ5LkRpc3BsYXlOYW1lKSAkKCRlbnRyeS5JbnN0YWxsTG9jYXRpb24pICQoJGVudHJ5LlVuaW5zdGFsbFN0cmluZykiCiAgICAgICAgaWYgKCRoYXlzdGFjayAtbm90bWF0Y2ggJyg/aSlsY2VkYS1wcm98ZWFzeWVkYS1wcm8nKSB7IGNvbnRpbnVlIH0KICAgICAgICBpZiAoW3N0cmluZ106OklzTnVsbE9yV2hpdGVTcGFjZSgkZW50cnkuSW5zdGFsbExvY2F0aW9uKSkgeyBjb250aW51ZSB9CiAgICAgICAgJGxvY2F0aW9uID0gJGVudHJ5Lkluc3RhbGxMb2NhdGlvbi5UcmltKCkuVHJpbSgnIicpCiAgICAgICAgZm9yZWFjaCAoJGV4ZU5hbWUgaW4gQCgnbGNlZGEtcHJvJywgJ2Vhc3llZGEtcHJvJykpIHsKICAgICAgICAgICAgQWRkLUNhbmRpZGF0ZSAtU291cmNlICdyZWdpc3RyeScgLVBhdGggKEpvaW4tUGF0aCAkbG9jYXRpb24gIiRleGVOYW1lLmV4ZSIpCiAgICAgICAgfQogICAgfQp9CgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHByb2JpbmcgLS0KCiRyZXN1bHRzID0gW1N5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLkxpc3Rbb2JqZWN0XV06Om5ldygpCiR3YXJuaW5ncyA9IFtTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0W3N0cmluZ11dOjpuZXcoKQokcHJvYmVkQ291bnQgPSAwCiRtYXhQcm9iZSA9IDgKCmZvcmVhY2ggKCRjYW5kaWRhdGUgaW4gJHNjcmlwdDpDYW5kaWRhdGVzKSB7CiAgICAkY2xpQ2FwYWJsZSA9ICRudWxsCiAgICAkdmVyc2lvbiA9ICcnCiAgICAkaGVhZGVyID0gJycKICAgICRwcm9iZUVycm9yID0gJycKICAgICR2ZXJzaW9uU291cmNlID0gJ3Vua25vd24nCiAgICAkYnVpbGRJZCA9IEdldC1CdWlsZElkICRjYW5kaWRhdGUuUGF0aAoKICAgIGlmICgtbm90ICROb1Byb2JlKSB7CiAgICAgICAgJHByb2JlRXJyb3IgPSAnc2tpcHBlZCBwcm9iZSAodG9vIG1hbnkgY2FuZGlkYXRlcyknCiAgICAgICAgaWYgKCRwcm9iZWRDb3VudCAtbHQgJG1heFByb2JlKSB7CiAgICAgICAgICAgICRwcm9iZWRDb3VudCsrCiAgICAgICAgICAgICRydW4gPSBJbnZva2UtQ2xpIC1FeGUgJGNhbmRpZGF0ZS5QYXRoIC1Bcmd1bWVudHMgQCgnLS1oZWxwJykgLVRpbWVvdXRTZWNvbmRzICRUaW1lb3V0U2VjCiAgICAgICAgICAgICRjb21iaW5lZCA9ICgoJHJ1bi5TdGRPdXQgLXJlcGxhY2UgImByIiwgJycpICsgImBuIiArICgkcnVuLlN0ZEVyciAtcmVwbGFjZSAiYHIiLCAnJykpLlRyaW0oKQoKICAgICAgICAgICAgaWYgKCRydW4uVGltZWRPdXQpIHsKICAgICAgICAgICAgICAgICRjbGlDYXBhYmxlID0gJGZhbHNlCiAgICAgICAgICAgICAgICAkcHJvYmVFcnJvciA9ICJwcm9iZSB0aW1lZCBvdXQgYWZ0ZXIgJHtUaW1lb3V0U2VjfXMiCiAgICAgICAgICAgIH0gZWxzZWlmICgkcnVuLkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgJGNsaUNhcGFibGUgPSAkZmFsc2UKICAgICAgICAgICAgICAgICRwcm9iZUVycm9yID0gJHJ1bi5FeGNlcHRpb24KICAgICAgICAgICAgfSBlbHNlaWYgKCRydW4uRXhpdENvZGUgLWVxIDAgLWFuZCAkY29tYmluZWQgLW1hdGNoICcoP20pXihVc2FnZTp8Q29tbWFuZHM6KScpIHsKICAgICAgICAgICAgICAgICRjbGlDYXBhYmxlID0gJHRydWUKICAgICAgICAgICAgICAgICRwcm9iZUVycm9yID0gJycKICAgICAgICAgICAgICAgICRsaW5lcyA9IEAoJGNvbWJpbmVkIC1zcGxpdCAiYG4iIHwgU2VsZWN0LU9iamVjdCAtRmlyc3QgMTIpCiAgICAgICAgICAgICAgICAkaGVhZGVyTGluZSA9ICRsaW5lcyB8IFdoZXJlLU9iamVjdCB7ICRfIC1tYXRjaCAnKEpMQ0VEQXxFYXN5RURBfEVBU1lFREEpLipbMC05XScgfSB8IFNlbGVjdC1PYmplY3QgLUZpcnN0IDEKICAgICAgICAgICAgICAgIGlmICgtbm90ICRoZWFkZXJMaW5lKSB7CiAgICAgICAgICAgICAgICAgICAgJGhlYWRlckxpbmUgPSAkY29tYmluZWQgLXNwbGl0ICJgbiIgfCBXaGVyZS1PYmplY3QgeyAkXy5UcmltKCkgfSB8IFNlbGVjdC1PYmplY3QgLUZpcnN0IDEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICgkaGVhZGVyTGluZSkgewogICAgICAgICAgICAgICAgICAgICRoZWFkZXIgPSAkaGVhZGVyTGluZS5UcmltKCkKICAgICAgICAgICAgICAgICAgICBpZiAoJGhlYWRlciAtbWF0Y2ggJ1xzKFswLTldWzAtOUEtWmEtei5fLV0qKVxzKiQnKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICR2ZXJzaW9uID0gJE1hdGNoZXNbMV0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAkY2xpQ2FwYWJsZSA9ICRmYWxzZQogICAgICAgICAgICAgICAgJGZpcnN0TGluZSA9ICRjb21iaW5lZCAtc3BsaXQgImBuIiB8IFdoZXJlLU9iamVjdCB7ICRfLlRyaW0oKSB9IHwgU2VsZWN0LU9iamVjdCAtRmlyc3QgMQogICAgICAgICAgICAgICAgJHByb2JlRXJyb3IgPSBpZiAoJGZpcnN0TGluZSkgeyAkZmlyc3RMaW5lLlRyaW0oKSB9IGVsc2UgeyAicHJvYmUgZmFpbGVkIChleGl0ICQoJHJ1bi5FeGl0Q29kZSkpIiB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaWYgKC1ub3QgJHZlcnNpb24gLWFuZCAkYnVpbGRJZCkgewogICAgICAgICR2ZXJzaW9uU291cmNlID0gJ3ZlcnNpb24tZmlsZS1vbmx5JwogICAgfSBlbHNlaWYgKCR2ZXJzaW9uKSB7CiAgICAgICAgJHZlcnNpb25Tb3VyY2UgPSAnaGVscCcKICAgIH0KCiAgICAkb25QYXRoID0gKCRjYW5kaWRhdGUuU291cmNlIC1lcSAncGF0aCcpCgogICAgJHJlc3VsdHMuQWRkKFtwc2N1c3RvbW9iamVjdF1AewogICAgICAgIFNvdXJjZSAgICAgICAgPSAkY2FuZGlkYXRlLlNvdXJjZQogICAgICAgIEV4ZWN1dGFibGUgICAgPSAkY2FuZGlkYXRlLlBhdGgKICAgICAgICBEaXN0cmlidXRpb24gID0gJGNhbmRpZGF0ZS5EaXN0cmlidXRpb24KICAgICAgICBPblBhdGggICAgICAgID0gJG9uUGF0aAogICAgICAgIENsaUNhcGFibGUgICAgPSAkY2xpQ2FwYWJsZQogICAgICAgIFZlcnNpb24gICAgICAgPSAkdmVyc2lvbgogICAgICAgIEJ1aWxkSWQgICAgICAgPSAkYnVpbGRJZAogICAgICAgIFZlcnNpb25Tb3VyY2UgPSAkdmVyc2lvblNvdXJjZQogICAgICAgIEhlYWRlciAgICAgICAgPSAkaGVhZGVyCiAgICAgICAgUHJvYmVFcnJvciAgICA9ICRwcm9iZUVycm9yCiAgICB9KQp9CgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHNlbGVjdCAtLS0KCmZ1bmN0aW9uIFNlbGVjdC1CZXN0SW5zdGFsbGF0aW9uIHsKICAgIHBhcmFtKCRJdGVtcykKCiAgICAkaXRlbXMgPSBAKCRJdGVtcyB8IFdoZXJlLU9iamVjdCB7ICRudWxsIC1uZSAkXyB9KQogICAgaWYgKCRpdGVtcy5Db3VudCAtZXEgMCkgeyByZXR1cm4gJG51bGwgfQoKICAgICRjbGlJdGVtcyA9IEAoJGl0ZW1zIHwgV2hlcmUtT2JqZWN0IHsgJF8uQ2xpQ2FwYWJsZSAtZXEgJHRydWUgfSkKICAgICRwb29sID0gaWYgKCRjbGlJdGVtcy5Db3VudCAtZ3QgMCkgeyAkY2xpSXRlbXMgfSBlbHNlIHsgJGl0ZW1zIH0KCiAgICByZXR1cm4gJHBvb2wgfAogICAgICAgIFNvcnQtT2JqZWN0IC1Qcm9wZXJ0eSBAeyBFeHByZXNzaW9uID0geyBHZXQtVmVyc2lvbktleSAkXy5WZXJzaW9uIH0gfSAtRGVzY2VuZGluZyB8CiAgICAgICAgU2VsZWN0LU9iamVjdCAtRmlyc3QgMQp9CgokcGF0aENhbmRpZGF0ZXMgPSBAKCRyZXN1bHRzIHwgV2hlcmUtT2JqZWN0IHsgJF8uT25QYXRoIH0pCiRzZWxlY3RlZCA9ICRudWxsCiRzZWxlY3RlZFJlYXNvbiA9ICcnCgokcGF0aEJlc3QgPSBTZWxlY3QtQmVzdEluc3RhbGxhdGlvbiAtSXRlbXMgJHBhdGhDYW5kaWRhdGVzCiRhbnlCZXN0ID0gU2VsZWN0LUJlc3RJbnN0YWxsYXRpb24gLUl0ZW1zIEAoJHJlc3VsdHMpCgojIEEgYnJva2VuIFBBVEggZW50cnkgbXVzdCBub3Qgc2hhZG93IGEgd29ya2luZyBpbnN0YWxsIGVsc2V3aGVyZS4KaWYgKCRudWxsIC1uZSAkcGF0aEJlc3QgLWFuZCAtbm90ICgkcGF0aEJlc3QuQ2xpQ2FwYWJsZSAtZXEgJGZhbHNlIC1hbmQgJGFueUJlc3QuQ2xpQ2FwYWJsZSAtZXEgJHRydWUpKSB7CiAgICAkc2VsZWN0ZWQgPSAkcGF0aEJlc3QKICAgICRzZWxlY3RlZFJlYXNvbiA9ICdvbiBQQVRIJwp9IGVsc2VpZiAoJG51bGwgLW5lICRhbnlCZXN0KSB7CiAgICAkc2VsZWN0ZWQgPSAkYW55QmVzdAogICAgJHNlbGVjdGVkUmVhc29uID0gJ2hpZ2hlc3QgdmVyc2lvbiAobm90IG9uIFBBVEgpJwp9CgokY2xpRGlzdHJpYnV0aW9ucyA9IEAoJHJlc3VsdHMgfCBXaGVyZS1PYmplY3QgeyAkXy5DbGlDYXBhYmxlIC1lcSAkdHJ1ZSB9IHwKICAgIFNlbGVjdC1PYmplY3QgLUV4cGFuZFByb3BlcnR5IERpc3RyaWJ1dGlvbiAtVW5pcXVlKQokYW1iaWd1b3VzID0gKCRjbGlEaXN0cmlidXRpb25zLkNvdW50IC1ndCAxKQoKaWYgKCRyZXN1bHRzLkNvdW50IC1lcSAwKSB7CiAgICAkd2FybmluZ3MuQWRkKCdObyBFYXN5RURBIFBybyBDTEkgaW5zdGFsbGF0aW9uIGZvdW5kLiBJbnN0YWxsIHRoZSBkZXNrdG9wIGNsaWVudCB2NC4xLjcwIG9yIG5ld2VyIChsY2VkYS5jbiBmb3IgdGhlIG1haW5sYW5kIGVkaXRpb24sIGVhc3llZGEuY29tIGZvciB0aGUgaW50ZXJuYXRpb25hbCBlZGl0aW9uKSwgdGhlbiByZS1ydW4gdGhpcyBzY3JpcHQuJykKfQppZiAoJHJlc3VsdHMuQ291bnQgLWd0IDAgLWFuZCAkcGF0aENhbmRpZGF0ZXMuQ291bnQgLWVxIDApIHsKICAgICR3YXJuaW5ncy5BZGQoJ1RoZSBjbGllbnQgaXMgaW5zdGFsbGVkIGJ1dCBub3Qgb24gUEFUSC4gVXNlIHRoZSBhYnNvbHV0ZSBleGVjdXRhYmxlIHBhdGgsIG9yIGFkZCB0aGUgaW5zdGFsbCBkaXJlY3RvcnkgdG8gUEFUSC4nKQp9CgojIFRydWUgd2hlbiBhIGJyb2tlbiBQQVRIIGVudHJ5IHdhcyBza2lwcGVkIGluIGZhdm91ciBvZiBhIHdvcmtpbmcgaW5zdGFsbAojIHRoYXQgaXMgbm90IG9uIFBBVEguCiRwYXRoRmFsbGJhY2sgPSAoJG51bGwgLW5lICRzZWxlY3RlZCAtYW5kIC1ub3QgJHNlbGVjdGVkLk9uUGF0aCAtYW5kICRwYXRoQ2FuZGlkYXRlcy5Db3VudCAtZ3QgMCkKaWYgKCRwYXRoRmFsbGJhY2spIHsKICAgICRicm9rZW4gPSBAKCRwYXRoQ2FuZGlkYXRlcyB8IFdoZXJlLU9iamVjdCB7ICRfLkNsaUNhcGFibGUgLWVxICRmYWxzZSB9KQogICAgJGJyb2tlbkxpc3QgPSAoJGJyb2tlbiB8IEZvckVhY2gtT2JqZWN0IHsgJF8uRXhlY3V0YWJsZSB9KSAtam9pbiAnLCAnCiAgICAkd2FybmluZ3MuQWRkKCJUaGUgUEFUSCBlbnRyeSBmYWlsZWQgaXRzIC0taGVscCBwcm9iZSAoJGJyb2tlbkxpc3QpOyBzZWxlY3RlZCBhIHdvcmtpbmcgaW5zdGFsbGF0aW9uIHRoYXQgaXMgbm90IG9uIFBBVEg6ICckKCRzZWxlY3RlZC5EaXN0cmlidXRpb24pJyAoJCgkc2VsZWN0ZWQuRXhlY3V0YWJsZSkpLiBVc2UgdGhlIGFic29sdXRlIGV4ZWN1dGFibGUgcGF0aCwgb3IgZml4IG9yIHJlbW92ZSB0aGUgYnJva2VuIFBBVEggZW50cnkuIikKfQppZiAoJHBhdGhDYW5kaWRhdGVzLkNvdW50IC1ndCAxIC1hbmQgLW5vdCAkcGF0aEZhbGxiYWNrKSB7CiAgICAkd2FybmluZ3MuQWRkKCJNdWx0aXBsZSBjbGllbnQgaW5zdGFsbGF0aW9ucyBhcmUgb24gUEFUSDsgc2VsZWN0ZWQgJyQoJHNlbGVjdGVkLkRpc3RyaWJ1dGlvbiknICgkKCRzZWxlY3RlZC5FeGVjdXRhYmxlKSkuIikKfQppZiAoJGFtYmlndW91cykgewogICAgJHdhcm5pbmdzLkFkZCgnQm90aCBsY2VkYS1wcm8gKG1haW5sYW5kKSBhbmQgZWFzeWVkYS1wcm8gKGludGVybmF0aW9uYWwpIGFyZSBhdmFpbGFibGUuIEFzayB0aGUgdXNlciB3aGljaCBlZGl0aW9uIHRvIGRyaXZlOyBkbyBub3QgbWl4IHNlc3Npb25zIGZyb20gZGlmZmVyZW50IGVkaXRpb25zLicpCn0KJG9sZENsaWVudHMgPSBAKCRyZXN1bHRzIHwgV2hlcmUtT2JqZWN0IHsKICAgICRfLkNsaUNhcGFibGUgLWVxICR0cnVlIC1hbmQgJF8uVmVyc2lvbiAtYW5kIC1ub3QgKFRlc3QtVmVyc2lvbkF0TGVhc3Q0XzFfNzAgJF8uVmVyc2lvbikKfSkKaWYgKCRvbGRDbGllbnRzLkNvdW50IC1ndCAwKSB7CiAgICAkd2FybmluZ3MuQWRkKCdBdCBsZWFzdCBvbmUgZGV0ZWN0ZWQgY2xpZW50IGlzIG9sZGVyIHRoYW4gNC4xLjcwLiBUaGUgQ0xJIHJlcXVpcmVzIHY0LjEuNzArOyBhc2sgdGhlIHVzZXIgdG8gdXBkYXRlIGJlZm9yZSByZWx5aW5nIG9uIGl0LicpCn0KCiRkb2N0b3JPdXRwdXQgPSAkbnVsbAppZiAoJERvY3RvciAtYW5kICRudWxsIC1uZSAkc2VsZWN0ZWQpIHsKICAgICRkb2N0b3JSdW4gPSBJbnZva2UtQ2xpIC1FeGUgJHNlbGVjdGVkLkV4ZWN1dGFibGUgLUFyZ3VtZW50cyBAKCdkb2N0b3InKSAtVGltZW91dFNlY29uZHMgJFRpbWVvdXRTZWMKICAgICRkb2N0b3JPayA9ICRmYWxzZQogICAgJGNvbm5lY3RlZCA9ICRmYWxzZQogICAgJGVuZHBvaW50ID0gJycKICAgICRicmlkZ2VWZXJzaW9uID0gJycKICAgIHRyeSB7CiAgICAgICAgJHBhcnNlZCA9ICRkb2N0b3JSdW4uU3RkT3V0IHwgQ29udmVydEZyb20tSnNvbgogICAgICAgICRkb2N0b3JPayA9IFtib29sXSRwYXJzZWQub2sKICAgICAgICBpZiAoJG51bGwgLW5lICRwYXJzZWQudmFsdWUpIHsKICAgICAgICAgICAgJGNvbm5lY3RlZCA9IFtib29sXSRwYXJzZWQudmFsdWUuY29ubmVjdGVkCiAgICAgICAgICAgICRlbmRwb2ludCA9IFtzdHJpbmddJHBhcnNlZC52YWx1ZS5lbmRwb2ludAogICAgICAgICAgICAkYnJpZGdlVmVyc2lvbiA9IFtzdHJpbmddJHBhcnNlZC52YWx1ZS5icmlkZ2VWZXJzaW9uCiAgICAgICAgfQogICAgfSBjYXRjaCB7IH0KCiAgICAkZG9jdG9yT3V0cHV0ID0gW29yZGVyZWRdQHsKICAgICAgICBvayAgICAgICAgICAgID0gJGRvY3Rvck9rCiAgICAgICAgY29ubmVjdGVkICAgICA9ICRjb25uZWN0ZWQKICAgICAgICBlbmRwb2ludCAgICAgID0gJGVuZHBvaW50CiAgICAgICAgYnJpZGdlVmVyc2lvbiA9ICRicmlkZ2VWZXJzaW9uCiAgICAgICAgcmF3ICAgICAgICAgICA9ICRkb2N0b3JSdW4uU3RkT3V0LlRyaW0oKQogICAgfQp9CgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIG91dHB1dCAtLS0KCmZ1bmN0aW9uIEdldC1JbnN0YWxsYXRpb25PYmplY3QgewogICAgcGFyYW0oJEluc3RhbGxhdGlvbikKCiAgICAkY2xpQ2FwYWJsZSA9ICRJbnN0YWxsYXRpb24uQ2xpQ2FwYWJsZQogICAgcmV0dXJuIFtvcmRlcmVkXUB7CiAgICAgICAgZGlzdHJpYnV0aW9uICA9ICRJbnN0YWxsYXRpb24uRGlzdHJpYnV0aW9uCiAgICAgICAgZWRpdGlvbiAgICAgICA9IEdldC1FZGl0aW9uICRJbnN0YWxsYXRpb24uRGlzdHJpYnV0aW9uCiAgICAgICAgcHJvZHVjdCAgICAgICA9IEdldC1Qcm9kdWN0ICRJbnN0YWxsYXRpb24uRGlzdHJpYnV0aW9uCiAgICAgICAgY29tbWFuZCAgICAgICA9ICRJbnN0YWxsYXRpb24uRGlzdHJpYnV0aW9uCiAgICAgICAgaW5zdGFsbERpciAgICA9IEdldC1Gb3J3YXJkU2xhc2hQYXRoIChHZXQtSW5zdGFsbERpciAkSW5zdGFsbGF0aW9uLkV4ZWN1dGFibGUpCiAgICAgICAgZXhlY3V0YWJsZSAgICA9IEdldC1Gb3J3YXJkU2xhc2hQYXRoICRJbnN0YWxsYXRpb24uRXhlY3V0YWJsZQogICAgICAgIG9uUGF0aCAgICAgICAgPSBbYm9vbF0kSW5zdGFsbGF0aW9uLk9uUGF0aAogICAgICAgIGNsaUNhcGFibGUgICAgPSAkY2xpQ2FwYWJsZQogICAgICAgIHByb2JlZCAgICAgICAgPSAoJG51bGwgLW5lICRjbGlDYXBhYmxlKQogICAgICAgIHZlcnNpb24gICAgICAgPSAkSW5zdGFsbGF0aW9uLlZlcnNpb24KICAgICAgICBidWlsZElkICAgICAgID0gJEluc3RhbGxhdGlvbi5CdWlsZElkCiAgICAgICAgdmVyc2lvblNvdXJjZSA9ICRJbnN0YWxsYXRpb24uVmVyc2lvblNvdXJjZQogICAgICAgIHZlcnNpb25IZWFkZXIgPSAkSW5zdGFsbGF0aW9uLkhlYWRlcgogICAgICAgIHByb2JlRXJyb3IgICAgPSAkSW5zdGFsbGF0aW9uLlByb2JlRXJyb3IKICAgICAgICBzb3VyY2UgICAgICAgID0gJEluc3RhbGxhdGlvbi5Tb3VyY2UKICAgIH0KfQoKdHJ5IHsgW0NvbnNvbGVdOjpPdXRwdXRFbmNvZGluZyA9IFtTeXN0ZW0uVGV4dC5FbmNvZGluZ106OlVURjggfSBjYXRjaCB7IH0KCmlmICgkVGV4dCkgewogICAgJGFyY2ggPSBzd2l0Y2ggKCRlbnY6UFJPQ0VTU09SX0FSQ0hJVEVDVFVSRSkgewogICAgICAgICdBTUQ2NCcgeyAneDY0JyB9CiAgICAgICAgJ0FSTTY0JyB7ICdhcm02NCcgfQogICAgICAgICd4ODYnIHsgJ3g4NicgfQogICAgICAgIGRlZmF1bHQgeyAkZW52OlBST0NFU1NPUl9BUkNISVRFQ1RVUkUgfQogICAgfQoKICAgIFdyaXRlLU91dHB1dCAnRWFzeUVEQSBQcm8gQ0xJIGRldGVjdGlvbicKICAgIFdyaXRlLU91dHB1dCAiT1M6IHdpbmRvd3MgKCRhcmNoKSIKICAgIGlmICgkcmVzdWx0cy5Db3VudCAtZXEgMCkgewogICAgICAgIFdyaXRlLU91dHB1dCAnTm8gRWFzeUVEQSBQcm8gQ0xJIGluc3RhbGxhdGlvbiBmb3VuZC4nCiAgICB9IGVsc2UgewogICAgICAgIFdyaXRlLU91dHB1dCAiRm91bmQgJCgkcmVzdWx0cy5Db3VudCkgaW5zdGFsbGF0aW9uKHMpIgogICAgICAgIGZvcmVhY2ggKCRpdGVtIGluICRyZXN1bHRzKSB7CiAgICAgICAgICAgIFdyaXRlLU91dHB1dCAnJwogICAgICAgICAgICBXcml0ZS1PdXRwdXQgIiAgZWRpdGlvbiAgICA6ICQoJGl0ZW0uRGlzdHJpYnV0aW9uKSAoJChHZXQtRWRpdGlvbiAkaXRlbS5EaXN0cmlidXRpb24pKSIKICAgICAgICAgICAgV3JpdGUtT3V0cHV0ICIgIGluc3RhbGxEaXIgOiAkKEdldC1Gb3J3YXJkU2xhc2hQYXRoIChHZXQtSW5zdGFsbERpciAkaXRlbS5FeGVjdXRhYmxlKSkiCiAgICAgICAgICAgIFdyaXRlLU91dHB1dCAiICBleGVjdXRhYmxlIDogJChHZXQtRm9yd2FyZFNsYXNoUGF0aCAkaXRlbS5FeGVjdXRhYmxlKSIKICAgICAgICAgICAgaWYgKCRpdGVtLlZlcnNpb24pIHsgV3JpdGUtT3V0cHV0ICIgIHZlcnNpb24gICAgOiAkKCRpdGVtLlZlcnNpb24pIiB9IGVsc2UgeyBXcml0ZS1PdXRwdXQgJyAgdmVyc2lvbiAgICA6IHVua25vd24nIH0KICAgICAgICAgICAgaWYgKCRpdGVtLkJ1aWxkSWQpIHsgV3JpdGUtT3V0cHV0ICIgIGJ1aWxkSWQgICAgOiAkKCRpdGVtLkJ1aWxkSWQpIiB9CiAgICAgICAgICAgIFdyaXRlLU91dHB1dCAiICBvbiBQQVRIICAgIDogJCgkaXRlbS5PblBhdGguVG9TdHJpbmcoKS5Ub0xvd2VySW52YXJpYW50KCkpIgogICAgICAgICAgICBpZiAoJG51bGwgLWVxICRpdGVtLkNsaUNhcGFibGUpIHsgV3JpdGUtT3V0cHV0ICcgIENMSSB1c2FibGUgOiBub3QgcHJvYmVkJyB9CiAgICAgICAgICAgIGVsc2UgeyBXcml0ZS1PdXRwdXQgIiAgQ0xJIHVzYWJsZSA6ICQoJGl0ZW0uQ2xpQ2FwYWJsZS5Ub1N0cmluZygpLlRvTG93ZXJJbnZhcmlhbnQoKSkiIH0KICAgICAgICAgICAgV3JpdGUtT3V0cHV0ICIgIHNvdXJjZSAgICAgOiAkKCRpdGVtLlNvdXJjZSkiCiAgICAgICAgICAgIGlmICgkaXRlbS5Qcm9iZUVycm9yKSB7IFdyaXRlLU91dHB1dCAiICBwcm9iZSBlcnJvcjogJCgkaXRlbS5Qcm9iZUVycm9yKSIgfQogICAgICAgIH0KICAgICAgICBXcml0ZS1PdXRwdXQgJycKICAgICAgICBXcml0ZS1PdXRwdXQgIlNlbGVjdGVkOiAkc2VsZWN0ZWRSZWFzb24iCiAgICAgICAgV3JpdGUtT3V0cHV0ICIgICQoJHNlbGVjdGVkLkRpc3RyaWJ1dGlvbikgIC0+ICAkKEdldC1Gb3J3YXJkU2xhc2hQYXRoICRzZWxlY3RlZC5FeGVjdXRhYmxlKSIKICAgIH0KICAgIGlmICgkd2FybmluZ3MuQ291bnQgLWd0IDApIHsKICAgICAgICBXcml0ZS1PdXRwdXQgJycKICAgICAgICBXcml0ZS1PdXRwdXQgJ1dhcm5pbmdzOicKICAgICAgICBmb3JlYWNoICgkd2FybmluZyBpbiAkd2FybmluZ3MpIHsgV3JpdGUtT3V0cHV0ICIgIC0gJHdhcm5pbmciIH0KICAgIH0KICAgIFdyaXRlLU91dHB1dCAnJwogICAgaWYgKCRyZXN1bHRzLkNvdW50IC1ndCAwKSB7IGV4aXQgMCB9IGVsc2UgeyBleGl0IDEgfQp9CgokYXJjaCA9IHN3aXRjaCAoJGVudjpQUk9DRVNTT1JfQVJDSElURUNUVVJFKSB7CiAgICAnQU1ENjQnIHsgJ3g2NCcgfQogICAgJ0FSTTY0JyB7ICdhcm02NCcgfQogICAgJ3g4NicgeyAneDg2JyB9CiAgICBkZWZhdWx0IHsgJGVudjpQUk9DRVNTT1JfQVJDSElURUNUVVJFIH0KfQoKJHNlbGVjdGVkT2JqZWN0ID0gaWYgKCRudWxsIC1uZSAkc2VsZWN0ZWQpIHsgR2V0LUluc3RhbGxhdGlvbk9iamVjdCAkc2VsZWN0ZWQgfSBlbHNlIHsgJG51bGwgfQokaW5zdGFsbGF0aW9uT2JqZWN0cyA9IEAoJHJlc3VsdHMgfCBGb3JFYWNoLU9iamVjdCB7IEdldC1JbnN0YWxsYXRpb25PYmplY3QgJF8gfSkKCiRvdXRwdXQgPSBbb3JkZXJlZF1AewogICAgb2sgICAgICAgICAgICAgPSAoJHJlc3VsdHMuQ291bnQgLWd0IDApCiAgICBza2lsbCAgICAgICAgICA9ICdlYXN5ZWRhLWNsaScKICAgIGRldGVjdGVkQXQgICAgID0gKEdldC1EYXRlKS5Ub1VuaXZlcnNhbFRpbWUoKS5Ub1N0cmluZygneXl5eS1NTS1kZFRISDptbTpzc1onKQogICAgb3MgICAgICAgICAgICAgPSAnd2luZG93cycKICAgIGFyY2ggICAgICAgICAgID0gJGFyY2gKICAgIHdzbCAgICAgICAgICAgID0gJGZhbHNlCiAgICBhbWJpZ3VvdXMgICAgICA9ICRhbWJpZ3VvdXMKICAgIGRpc3RyaWJ1dGlvbiAgID0gaWYgKCRudWxsIC1uZSAkc2VsZWN0ZWQpIHsgJHNlbGVjdGVkLkRpc3RyaWJ1dGlvbiB9IGVsc2UgeyAnJyB9CiAgICBlZGl0aW9uICAgICAgICA9IGlmICgkbnVsbCAtbmUgJHNlbGVjdGVkKSB7IEdldC1FZGl0aW9uICRzZWxlY3RlZC5EaXN0cmlidXRpb24gfSBlbHNlIHsgJycgfQogICAgcHJvZHVjdCAgICAgICAgPSBpZiAoJG51bGwgLW5lICRzZWxlY3RlZCkgeyBHZXQtUHJvZHVjdCAkc2VsZWN0ZWQuRGlzdHJpYnV0aW9uIH0gZWxzZSB7ICcnIH0KICAgIGNvbW1hbmQgICAgICAgID0gaWYgKCRudWxsIC1uZSAkc2VsZWN0ZWQpIHsgJHNlbGVjdGVkLkRpc3RyaWJ1dGlvbiB9IGVsc2UgeyAnJyB9CiAgICBpbnN0YWxsRGlyICAgICA9IGlmICgkbnVsbCAtbmUgJHNlbGVjdGVkKSB7IEdldC1Gb3J3YXJkU2xhc2hQYXRoIChHZXQtSW5zdGFsbERpciAkc2VsZWN0ZWQuRXhlY3V0YWJsZSkgfSBlbHNlIHsgJycgfQogICAgZXhlY3V0YWJsZSAgICAgPSBpZiAoJG51bGwgLW5lICRzZWxlY3RlZCkgeyBHZXQtRm9yd2FyZFNsYXNoUGF0aCAkc2VsZWN0ZWQuRXhlY3V0YWJsZSB9IGVsc2UgeyAnJyB9CiAgICB2ZXJzaW9uICAgICAgICA9IGlmICgkbnVsbCAtbmUgJHNlbGVjdGVkKSB7ICRzZWxlY3RlZC5WZXJzaW9uIH0gZWxzZSB7ICcnIH0KICAgIGJ1aWxkSWQgICAgICAgID0gaWYgKCRudWxsIC1uZSAkc2VsZWN0ZWQpIHsgJHNlbGVjdGVkLkJ1aWxkSWQgfSBlbHNlIHsgJycgfQogICAgb25QYXRoICAgICAgICAgPSBpZiAoJG51bGwgLW5lICRzZWxlY3RlZCkgeyBbYm9vbF0kc2VsZWN0ZWQuT25QYXRoIH0gZWxzZSB7ICRmYWxzZSB9CiAgICBzZWxlY3RlZCAgICAgICA9ICRzZWxlY3RlZE9iamVjdAogICAgc2VsZWN0ZWRSZWFzb24gPSAkc2VsZWN0ZWRSZWFzb24KICAgIGluc3RhbGxhdGlvbnMgID0gJGluc3RhbGxhdGlvbk9iamVjdHMKICAgIHdhcm5pbmdzICAgICAgID0gQCgkd2FybmluZ3MpCiAgICBkb2N0b3IgICAgICAgICA9ICRkb2N0b3JPdXRwdXQKfQoKJG91dHB1dCB8IENvbnZlcnRUby1Kc29uIC1EZXB0aCA4CgppZiAoJHJlc3VsdHMuQ291bnQgLWd0IDApIHsgZXhpdCAwIH0gZWxzZSB7IGV4aXQgMSB9Cg==
+<#
+.SYNOPSIS
+  Detect EasyEDA Pro / JLCEDA Pro CLI installations on Windows.
+
+.DESCRIPTION
+  Locates the desktop client, reports its installation directory, edition
+  (lceda-pro = mainland China, easyeda-pro = international) and version.
+  Only the client's own CLI-capable executables are probed; uninstallers,
+  simulation engines and legacy 6.x standard editions are never executed.
+
+  For macOS and Linux use detect-easyeda-cli.sh instead.
+
+.PARAMETER Text
+  Print a human-readable summary instead of JSON.
+
+.PARAMETER NoProbe
+  Do not run `<exe> --help` (faster; version/cliCapable may be unknown).
+
+.PARAMETER Doctor
+  Also run `<exe> doctor` to probe the running editor bridge.
+
+.PARAMETER TimeoutSec
+  Per-probe timeout in seconds. Default: 20.
+
+.EXAMPLE
+  powershell -NoProfile -ExecutionPolicy Bypass -File .\detect-easyeda-cli.ps1
+
+.EXAMPLE
+  .\detect-easyeda-cli.ps1 -Text -Doctor
+#>
+[CmdletBinding()]
+param(
+    [switch]$Text,
+    [switch]$NoProbe,
+    [switch]$Doctor,
+    [ValidateRange(1, 300)]
+    [int]$TimeoutSec = 20
+)
+
+$ErrorActionPreference = 'Stop'
+
+$script:IsWindowsHost = $true
+if (Get-Variable -Name IsWindows -ErrorAction SilentlyContinue) {
+    $script:IsWindowsHost = [bool]$IsWindows
+} elseif ($env:OS -ne 'Windows_NT') {
+    $script:IsWindowsHost = $false
+}
+
+if (-not $script:IsWindowsHost) {
+    Write-Error 'This PowerShell script is for Windows. On macOS/Linux run: bash scripts/detect-easyeda-cli.sh'
+    exit 2
+}
+
+$script:Candidates = [System.Collections.Generic.List[object]]::new()
+
+function Get-LowerLeaf([string]$Path) {
+    return [System.IO.Path]::GetFileNameWithoutExtension($Path).ToLowerInvariant()
+}
+
+function Get-DistributionFromName([string]$Name) {
+    switch ($Name.ToLowerInvariant()) {
+        'lceda-pro' { return 'lceda-pro' }
+        'easyeda-pro' { return 'easyeda-pro' }
+        default { return '' }
+    }
+}
+
+function Get-Edition([string]$Distribution) {
+    switch ($Distribution) {
+        'lceda-pro' { return 'mainland' }
+        'easyeda-pro' { return 'international' }
+        default { return 'unknown' }
+    }
+}
+
+function Get-Product([string]$Distribution) {
+    switch ($Distribution) {
+        'lceda-pro' { return 'JLCEDA Pro' }
+        'easyeda-pro' { return 'EasyEDA Pro' }
+        default { return 'EasyEDA Pro' }
+    }
+}
+
+function Get-ForwardSlashPath([string]$Path) {
+    if (-not $Path) { return '' }
+    return $Path.Replace('\', '/')
+}
+
+function Get-InstallDir([string]$Exe) {
+    if ($Exe -match '^(.*)\.app\\Contents\\MacOS\\[^\\]+$') {
+        return $Matches[1]
+    }
+    return Split-Path -Parent $Exe
+}
+
+function Add-Candidate {
+    param(
+        [string]$Source,
+        [string]$Path,
+        [string]$Distribution = ''
+    )
+
+    if ([string]::IsNullOrWhiteSpace($Path)) { return }
+
+    $clean = $Path.Trim().Trim('"')
+    if (-not (Test-Path -LiteralPath $clean -PathType Leaf)) { return }
+
+    $leaf = Get-LowerLeaf $clean
+    if ($leaf -match '^unins' -or $leaf -match 'uninstall' -or $leaf -match 'server' -or $leaf -match 'sim$') {
+        return
+    }
+
+    if (-not $Distribution) {
+        $Distribution = Get-DistributionFromName $leaf
+    }
+    if (-not $Distribution) { return }
+
+    try {
+        $full = [System.IO.Path]::GetFullPath($clean)
+    } catch {
+        $full = $clean
+    }
+
+    foreach ($c in $script:Candidates) {
+        if ($c.Path -ieq $full) { return }
+    }
+
+    $script:Candidates.Add([pscustomobject]@{
+        Source       = $Source
+        Path         = $full
+        Distribution = $Distribution
+    })
+}
+
+function Invoke-Cli {
+    param(
+        [string]$Exe,
+        [string[]]$Arguments,
+        [int]$TimeoutSeconds = 20
+    )
+
+    $result = [pscustomobject]@{
+        ExitCode  = $null
+        StdOut    = ''
+        StdErr    = ''
+        TimedOut  = $false
+        Exception = ''
+    }
+
+    try {
+        $psi = New-Object System.Diagnostics.ProcessStartInfo
+        $psi.FileName = $Exe
+        $psi.Arguments = ($Arguments | ForEach-Object {
+            if ($_ -match '\s') { '"' + $_ + '"' } else { $_ }
+        }) -join ' '
+        $psi.UseShellExecute = $false
+        $psi.RedirectStandardOutput = $true
+        $psi.RedirectStandardError = $true
+        $psi.CreateNoWindow = $true
+        $psi.WorkingDirectory = Split-Path -Parent $Exe
+
+        $process = [System.Diagnostics.Process]::Start($psi)
+        $stdoutTask = $process.StandardOutput.ReadToEndAsync()
+        $stderrTask = $process.StandardError.ReadToEndAsync()
+
+        if (-not $process.WaitForExit($TimeoutSeconds * 1000)) {
+            try { $process.Kill() } catch { }
+            $result.TimedOut = $true
+            $result.StdOut = if ($stdoutTask.Wait(1000)) { $stdoutTask.Result } else { '' }
+            $result.StdErr = if ($stderrTask.Wait(1000)) { $stderrTask.Result } else { '' }
+            return $result
+        }
+
+        $result.ExitCode = $process.ExitCode
+        $result.StdOut = $stdoutTask.Result
+        $result.StdErr = $stderrTask.Result
+        $process.Dispose()
+    } catch {
+        $result.Exception = $_.Exception.Message
+    }
+
+    return $result
+}
+
+function Get-BuildId([string]$Exe) {
+    $versionFile = Join-Path (Split-Path -Parent $Exe) 'version'
+    if (Test-Path -LiteralPath $versionFile -PathType Leaf) {
+        try {
+            return (Get-Content -LiteralPath $versionFile -TotalCount 1).Trim()
+        } catch {
+            return ''
+        }
+    }
+    return ''
+}
+
+function Get-VersionKey([string]$Version) {
+    $numbers = @([regex]::Matches("$Version", '\d+') |
+        ForEach-Object { [int64]$_.Value } |
+        Select-Object -First 4)
+    while ($numbers.Count -lt 4) { $numbers += 0 }
+    return ($numbers | ForEach-Object { $_.ToString('D10') }) -join '.'
+}
+
+function Test-VersionAtLeast4_1_70([string]$Version) {
+    if ([string]::IsNullOrWhiteSpace($Version)) { return $true }
+    $numbers = @([regex]::Matches($Version, '\d+') | ForEach-Object { [int64]$_.Value })
+    $major = if ($numbers.Count -ge 1) { $numbers[0] } else { 0 }
+    $minor = if ($numbers.Count -ge 2) { $numbers[1] } else { 0 }
+    $patch = if ($numbers.Count -ge 3) { $numbers[2] } else { 0 }
+    if ($major -ne 4) { return $major -gt 4 }
+    if ($minor -ne 1) { return $minor -gt 1 }
+    return $patch -ge 70
+}
+
+# --------------------------------------------------------------- discovery --
+
+foreach ($commandName in @('lceda-pro', 'easyeda-pro')) {
+    $found = Get-Command $commandName -ErrorAction SilentlyContinue
+    foreach ($item in @($found)) {
+        if ($null -eq $item) { continue }
+        if ($item.CommandType -eq 'Application' -and $item.Source) {
+            Add-Candidate -Source 'path' -Path $item.Source
+        }
+    }
+}
+
+$roots = @(
+    $env:ProgramFiles,
+    ${env:ProgramFiles(x86)},
+    $env:ProgramW6432
+) | Where-Object { -not [string]::IsNullOrWhiteSpace($_) } | Select-Object -Unique
+
+foreach ($root in $roots) {
+    foreach ($exeName in @('lceda-pro', 'easyeda-pro')) {
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $root "$exeName\$exeName.exe")
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $root "JLCEDA Pro\$exeName.exe")
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $root "EasyEDA Pro\$exeName.exe")
+    }
+}
+
+if (-not [string]::IsNullOrWhiteSpace($env:LOCALAPPDATA)) {
+    foreach ($exeName in @('lceda-pro', 'easyeda-pro')) {
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $env:LOCALAPPDATA "Programs\$exeName\$exeName.exe")
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $env:LOCALAPPDATA "Programs\JLCEDA Pro\$exeName.exe")
+        Add-Candidate -Source 'known-dir' -Path (Join-Path $env:LOCALAPPDATA "Programs\EasyEDA Pro\$exeName.exe")
+    }
+}
+
+# Registry uninstall entries catch custom install directories. Match only the
+# Pro executables so legacy EasyEDA/lceda 6.x and unrelated EDA tools are ignored.
+$uninstallRoots = @(
+    'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*',
+    'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*',
+    'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*'
+)
+
+foreach ($registryRoot in $uninstallRoots) {
+    $entries = Get-ItemProperty -Path $registryRoot -ErrorAction SilentlyContinue
+    foreach ($entry in @($entries)) {
+        if ($null -eq $entry) { continue }
+        $haystack = "$($entry.DisplayName) $($entry.InstallLocation) $($entry.UninstallString)"
+        if ($haystack -notmatch '(?i)lceda-pro|easyeda-pro') { continue }
+        if ([string]::IsNullOrWhiteSpace($entry.InstallLocation)) { continue }
+        $location = $entry.InstallLocation.Trim().Trim('"')
+        foreach ($exeName in @('lceda-pro', 'easyeda-pro')) {
+            Add-Candidate -Source 'registry' -Path (Join-Path $location "$exeName.exe")
+        }
+    }
+}
+
+# ----------------------------------------------------------------- probing --
+
+$results = [System.Collections.Generic.List[object]]::new()
+$warnings = [System.Collections.Generic.List[string]]::new()
+$probedCount = 0
+$maxProbe = 8
+
+foreach ($candidate in $script:Candidates) {
+    $cliCapable = $null
+    $version = ''
+    $header = ''
+    $probeError = ''
+    $versionSource = 'unknown'
+    $buildId = Get-BuildId $candidate.Path
+
+    if (-not $NoProbe) {
+        $probeError = 'skipped probe (too many candidates)'
+        if ($probedCount -lt $maxProbe) {
+            $probedCount++
+            $run = Invoke-Cli -Exe $candidate.Path -Arguments @('--help') -TimeoutSeconds $TimeoutSec
+            $combined = (($run.StdOut -replace "`r", '') + "`n" + ($run.StdErr -replace "`r", '')).Trim()
+
+            if ($run.TimedOut) {
+                $cliCapable = $false
+                $probeError = "probe timed out after ${TimeoutSec}s"
+            } elseif ($run.Exception) {
+                $cliCapable = $false
+                $probeError = $run.Exception
+            } elseif ($run.ExitCode -eq 0 -and $combined -match '(?m)^(Usage:|Commands:)') {
+                $cliCapable = $true
+                $probeError = ''
+                $lines = @($combined -split "`n" | Select-Object -First 12)
+                $headerLine = $lines | Where-Object { $_ -match '(JLCEDA|EasyEDA|EASYEDA).*[0-9]' } | Select-Object -First 1
+                if (-not $headerLine) {
+                    $headerLine = $combined -split "`n" | Where-Object { $_.Trim() } | Select-Object -First 1
+                }
+                if ($headerLine) {
+                    $header = $headerLine.Trim()
+                    if ($header -match '\s([0-9][0-9A-Za-z._-]*)\s*$') {
+                        $version = $Matches[1]
+                    }
+                }
+            } else {
+                $cliCapable = $false
+                $firstLine = $combined -split "`n" | Where-Object { $_.Trim() } | Select-Object -First 1
+                $probeError = if ($firstLine) { $firstLine.Trim() } else { "probe failed (exit $($run.ExitCode))" }
+            }
+        }
+    }
+
+    if (-not $version -and $buildId) {
+        $versionSource = 'version-file-only'
+    } elseif ($version) {
+        $versionSource = 'help'
+    }
+
+    $onPath = ($candidate.Source -eq 'path')
+
+    $results.Add([pscustomobject]@{
+        Source        = $candidate.Source
+        Executable    = $candidate.Path
+        Distribution  = $candidate.Distribution
+        OnPath        = $onPath
+        CliCapable    = $cliCapable
+        Version       = $version
+        BuildId       = $buildId
+        VersionSource = $versionSource
+        Header        = $header
+        ProbeError    = $probeError
+    })
+}
+
+# ----------------------------------------------------------------- select ---
+
+function Select-BestInstallation {
+    param($Items)
+
+    $items = @($Items | Where-Object { $null -ne $_ })
+    if ($items.Count -eq 0) { return $null }
+
+    $cliItems = @($items | Where-Object { $_.CliCapable -eq $true })
+    $pool = if ($cliItems.Count -gt 0) { $cliItems } else { $items }
+
+    return $pool |
+        Sort-Object -Property @{ Expression = { Get-VersionKey $_.Version } } -Descending |
+        Select-Object -First 1
+}
+
+$pathCandidates = @($results | Where-Object { $_.OnPath })
+$selected = $null
+$selectedReason = ''
+
+$pathBest = Select-BestInstallation -Items $pathCandidates
+$anyBest = Select-BestInstallation -Items @($results)
+
+# A broken PATH entry must not shadow a working install elsewhere.
+if ($null -ne $pathBest -and -not ($pathBest.CliCapable -eq $false -and $anyBest.CliCapable -eq $true)) {
+    $selected = $pathBest
+    $selectedReason = 'on PATH'
+} elseif ($null -ne $anyBest) {
+    $selected = $anyBest
+    $selectedReason = 'highest version (not on PATH)'
+}
+
+$cliDistributions = @($results | Where-Object { $_.CliCapable -eq $true } |
+    Select-Object -ExpandProperty Distribution -Unique)
+$ambiguous = ($cliDistributions.Count -gt 1)
+
+if ($results.Count -eq 0) {
+    $warnings.Add('No EasyEDA Pro CLI installation found. Install the desktop client v4.1.70 or newer (lceda.cn for the mainland edition, easyeda.com for the international edition), then re-run this script.')
+}
+if ($results.Count -gt 0 -and $pathCandidates.Count -eq 0) {
+    $warnings.Add('The client is installed but not on PATH. Use the absolute executable path, or add the install directory to PATH.')
+}
+
+# True when a broken PATH entry was skipped in favour of a working install
+# that is not on PATH.
+$pathFallback = ($null -ne $selected -and -not $selected.OnPath -and $pathCandidates.Count -gt 0)
+if ($pathFallback) {
+    $broken = @($pathCandidates | Where-Object { $_.CliCapable -eq $false })
+    $brokenList = ($broken | ForEach-Object { $_.Executable }) -join ', '
+    $warnings.Add("The PATH entry failed its --help probe ($brokenList); selected a working installation that is not on PATH: '$($selected.Distribution)' ($($selected.Executable)). Use the absolute executable path, or fix or remove the broken PATH entry.")
+}
+if ($pathCandidates.Count -gt 1 -and -not $pathFallback) {
+    $warnings.Add("Multiple client installations are on PATH; selected '$($selected.Distribution)' ($($selected.Executable)).")
+}
+if ($ambiguous) {
+    $warnings.Add('Both lceda-pro (mainland) and easyeda-pro (international) are available. Ask the user which edition to drive; do not mix sessions from different editions.')
+}
+$oldClients = @($results | Where-Object {
+    $_.CliCapable -eq $true -and $_.Version -and -not (Test-VersionAtLeast4_1_70 $_.Version)
+})
+if ($oldClients.Count -gt 0) {
+    $warnings.Add('At least one detected client is older than 4.1.70. The CLI requires v4.1.70+; ask the user to update before relying on it.')
+}
+
+$doctorOutput = $null
+if ($Doctor -and $null -ne $selected) {
+    $doctorRun = Invoke-Cli -Exe $selected.Executable -Arguments @('doctor') -TimeoutSeconds $TimeoutSec
+    $doctorOk = $false
+    $connected = $false
+    $endpoint = ''
+    $bridgeVersion = ''
+    try {
+        $parsed = $doctorRun.StdOut | ConvertFrom-Json
+        $doctorOk = [bool]$parsed.ok
+        if ($null -ne $parsed.value) {
+            $connected = [bool]$parsed.value.connected
+            $endpoint = [string]$parsed.value.endpoint
+            $bridgeVersion = [string]$parsed.value.bridgeVersion
+        }
+    } catch { }
+
+    $doctorOutput = [ordered]@{
+        ok            = $doctorOk
+        connected     = $connected
+        endpoint      = $endpoint
+        bridgeVersion = $bridgeVersion
+        raw           = $doctorRun.StdOut.Trim()
+    }
+}
+
+# ----------------------------------------------------------------- output ---
+
+function Get-InstallationObject {
+    param($Installation)
+
+    $cliCapable = $Installation.CliCapable
+    return [ordered]@{
+        distribution  = $Installation.Distribution
+        edition       = Get-Edition $Installation.Distribution
+        product       = Get-Product $Installation.Distribution
+        command       = $Installation.Distribution
+        installDir    = Get-ForwardSlashPath (Get-InstallDir $Installation.Executable)
+        executable    = Get-ForwardSlashPath $Installation.Executable
+        onPath        = [bool]$Installation.OnPath
+        cliCapable    = $cliCapable
+        probed        = ($null -ne $cliCapable)
+        version       = $Installation.Version
+        buildId       = $Installation.BuildId
+        versionSource = $Installation.VersionSource
+        versionHeader = $Installation.Header
+        probeError    = $Installation.ProbeError
+        source        = $Installation.Source
+    }
+}
+
+try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
+
+if ($Text) {
+    $arch = switch ($env:PROCESSOR_ARCHITECTURE) {
+        'AMD64' { 'x64' }
+        'ARM64' { 'arm64' }
+        'x86' { 'x86' }
+        default { $env:PROCESSOR_ARCHITECTURE }
+    }
+
+    Write-Output 'EasyEDA Pro CLI detection'
+    Write-Output "OS: windows ($arch)"
+    if ($results.Count -eq 0) {
+        Write-Output 'No EasyEDA Pro CLI installation found.'
+    } else {
+        Write-Output "Found $($results.Count) installation(s)"
+        foreach ($item in $results) {
+            Write-Output ''
+            Write-Output "  edition    : $($item.Distribution) ($(Get-Edition $item.Distribution))"
+            Write-Output "  installDir : $(Get-ForwardSlashPath (Get-InstallDir $item.Executable))"
+            Write-Output "  executable : $(Get-ForwardSlashPath $item.Executable)"
+            if ($item.Version) { Write-Output "  version    : $($item.Version)" } else { Write-Output '  version    : unknown' }
+            if ($item.BuildId) { Write-Output "  buildId    : $($item.BuildId)" }
+            Write-Output "  on PATH    : $($item.OnPath.ToString().ToLowerInvariant())"
+            if ($null -eq $item.CliCapable) { Write-Output '  CLI usable : not probed' }
+            else { Write-Output "  CLI usable : $($item.CliCapable.ToString().ToLowerInvariant())" }
+            Write-Output "  source     : $($item.Source)"
+            if ($item.ProbeError) { Write-Output "  probe error: $($item.ProbeError)" }
+        }
+        Write-Output ''
+        Write-Output "Selected: $selectedReason"
+        Write-Output "  $($selected.Distribution)  ->  $(Get-ForwardSlashPath $selected.Executable)"
+    }
+    if ($warnings.Count -gt 0) {
+        Write-Output ''
+        Write-Output 'Warnings:'
+        foreach ($warning in $warnings) { Write-Output "  - $warning" }
+    }
+    Write-Output ''
+    if ($results.Count -gt 0) { exit 0 } else { exit 1 }
+}
+
+$arch = switch ($env:PROCESSOR_ARCHITECTURE) {
+    'AMD64' { 'x64' }
+    'ARM64' { 'arm64' }
+    'x86' { 'x86' }
+    default { $env:PROCESSOR_ARCHITECTURE }
+}
+
+$selectedObject = if ($null -ne $selected) { Get-InstallationObject $selected } else { $null }
+$installationObjects = @($results | ForEach-Object { Get-InstallationObject $_ })
+
+$output = [ordered]@{
+    ok             = ($results.Count -gt 0)
+    skill          = 'easyeda-cli'
+    detectedAt     = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+    os             = 'windows'
+    arch           = $arch
+    wsl            = $false
+    ambiguous      = $ambiguous
+    distribution   = if ($null -ne $selected) { $selected.Distribution } else { '' }
+    edition        = if ($null -ne $selected) { Get-Edition $selected.Distribution } else { '' }
+    product        = if ($null -ne $selected) { Get-Product $selected.Distribution } else { '' }
+    command        = if ($null -ne $selected) { $selected.Distribution } else { '' }
+    installDir     = if ($null -ne $selected) { Get-ForwardSlashPath (Get-InstallDir $selected.Executable) } else { '' }
+    executable     = if ($null -ne $selected) { Get-ForwardSlashPath $selected.Executable } else { '' }
+    version        = if ($null -ne $selected) { $selected.Version } else { '' }
+    buildId        = if ($null -ne $selected) { $selected.BuildId } else { '' }
+    onPath         = if ($null -ne $selected) { [bool]$selected.OnPath } else { $false }
+    selected       = $selectedObject
+    selectedReason = $selectedReason
+    installations  = $installationObjects
+    warnings       = @($warnings)
+    doctor         = $doctorOutput
+}
+
+$output | ConvertTo-Json -Depth 8
+
+if ($results.Count -gt 0) { exit 0 } else { exit 1 }

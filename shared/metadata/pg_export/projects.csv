@@ -1,1 +1,2 @@
-aWQscHJvamVjdF9rZXksbmFtZSxzdGF0dXMscm9vdF9wYXRoLGNyZWF0ZWRfYXQsdXBkYXRlZF9hdAoxLGVzcDMyczMtYmFyY29kZS1zY2FubmVyLCJFU1AzMi1TMyBCYXJjb2RlIFNjYW5uZXIiLGFjdGl2ZSxwcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lciwiMjAyNi0xMi0xOSAxNDoyNzo1NyIsIjIwMjYtMTItMTkgMTQ6Mjc6NTciCg==
+id,project_key,name,status,root_path,created_at,updated_at
+1,esp32s3-barcode-scanner,"ESP32-S3 Barcode Scanner",active,projects/esp32s3-barcode-scanner,"2026-12-19 14:27:57","2026-12-19 14:27:57"

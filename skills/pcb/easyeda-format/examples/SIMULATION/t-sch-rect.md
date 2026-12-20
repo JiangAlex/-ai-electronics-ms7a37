@@ -1,1 +1,15 @@
-IyBUU2NoUmVjdCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUkVDVCIsInRpY2tldCI6MzUsImlkIjoiOTJiY2VkOGM2ZDA2Y2Y4ZiJ9fHx7InBhcnRJZCI6IjEiLCJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZSwiekluZGV4IjoxOCwiZG90WDEiOi0yMCwiZG90WTEiOi0yMCwiZG90WDIiOjIwLCJkb3RZMiI6MjAsInJhZGl1c1giOjAsInJhZGl1c1kiOjAsInJvdGF0aW9uIjowLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsImZpbGxDb2xvciI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwidGV4dCI6eyJ4IjowLCJ5IjowLCJyb3RhdGlvbiI6NDUsImNvbG9yIjpudWxsLCJmb250RmFtaWx5IjpudWxsLCJmb250U2l6ZSI6bnVsbCwiZm9udFdlaWdodCI6bnVsbCwiaXRhbGljIjpudWxsLCJ1bmRlcmxpbmUiOm51bGwsImFsaWduIjoiTEVGVF9NSURETEUiLCJ2YWx1ZSI6IlJlY3RhbmdsZSIsImZpbGxDb2xvciI6bnVsbCwiekluZGV4IjpudWxsLCJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZSwic3RyaWtlb3V0IjpudWxsfX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTSU1VTEFUSU9OIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT04ubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OL3JlY3QubWQpCgo=
+# TSchRect 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"RECT","ticket":35,"id":"92bced8c6d06cf8f"}||{"partId":"1","groupId":"","locked":false,"zIndex":18,"dotX1":-20,"dotY1":-20,"dotX2":20,"dotY2":20,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"text":{"x":0,"y":0,"rotation":45,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_MIDDLE","value":"Rectangle","fillColor":null,"zIndex":null,"groupId":"","locked":false,"strikeout":null}}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/rect.md)
+

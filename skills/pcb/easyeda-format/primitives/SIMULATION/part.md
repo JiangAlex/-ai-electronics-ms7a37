@@ -1,1 +1,116 @@
-IyBUUGFydAoKPiDov5Tlm54gW1NJTVVMQVRJT04g5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKCiMjIOWumuS5iQoK6YOo5Lu2CgoqKuacrOihjOeahOWkluWjsyBpZCDlsLHmmK8gYHBhcnRJZGAqKu+8mmBUTVNjaENvbXBvbmVudC5wYXJ0SWRgIOW/hemhu+aMh+WQkeWug++8jArnlKjkuo7ku47lpJrpg6jku7bvvIjlpJogUEFSVO+8ieeahOespuWPt+mHjOmAieWHuuWFt+S9k+mDqOS7tuOAggoK4pqg77iPICoqUEFSVCDooYzlj6rlrZjlnKjkuo4gU1lNQk9MIOaWh+ahoyoq4oCU4oCU55yf5py6IFNDSCDmlofmoaPph4wqKuS4gOS4qiBQQVJUIOihjOmDveayoeaciSoqCu+8iOWPquaciSBzeW1ib2wtY29uc2lzdGVuY3ktbWFuYWdlciDlrp7njrDkuoYgYG9uUGFydGDvvInjgILmiYDku6XooajpobUgQ09NUE9ORU5UIOeahCBgcGFydElkYArmjIflkJHnmoTmmK/jgIzlroMgYGtleToiU3ltYm9sImAg5bGe5oCn5YC85omA5qCH6K+G55qE6YKj5LiqKirnrKblj7fmlofmoaMqKuOAjemHjOeahCBQQVJUIOihjArvvIjmoLfmnKzph4wgYCJTeW1ib2wiYCDihpIgYDQxMmNhNDc3NTJiYzBhZjRg77yM5q2j5piv6YKj5Liq5ZCrIGB7InR5cGUiOiJQQVJUIizigKYsImlkIjoiLTEifWAK55qEIFNZTUJPTCDmlofmoaPnmoTmlofmoaPlpLQgdXVpZO+8ie+8jCoq5LiN6KaB5Y675Zu+6aG15paH5qGj6YeM5om+KirjgIIKCuKaoO+4jyDnnJ/mnLrovb3ojbfph4zkvJrlpJrlh7rkuIDkuKoqKuexu+Wei+WumuS5ieS5i+Wklioq55qEIGBCQk9YYCDlrZfmrrXvvIjpgI/kvKDlrZfmrrXvvInvvIwqKuS4jeimgeW9k+Wdj+aVsOaNrioq44CCCgrmnKzooYznmoTlpJblo7MgYGlkYCAqKuWwseaYryBgcGFydElkYCoq77yI5YWD5Lu26Z2g5a6D6YCJ5Lit5YW35L2T6YOo5Lu277yJ44CCCueOsOihjOWGmeebmOerr+aWsOW7uiBQQVJUIOihjOaXtueUn+aIkOeahOaYryoq6ZqP5py6IHV1aWQqKu+8iDE2IOS9jeWNgeWFrei/m+WItu+8ie+8mwpgLTFg44CBYFRQUzE2NDE3RFJDUi4xYCDov5nnsbsqKuefreS4sioq6KeB6K+4ICoqMi4wIOi/geenu+aVsOaNrioq77yM5LiN5piv546w6KGM5YaZ5L6n55qE5Lqn54mpCuKAlOKAlCDmiYDku6UqKuWIq+aMieOAjDE2IOS9jSBoZXjjgI3noazmoKHpqowqKuOAguWbvuWFgyBpZCDnmoTlh6DnsbvlvaLmgIHkuI7liKTliKvop4EgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQp44CCCgojIyDlpJrpg6jku7bvvIjlpJogUEFSVO+8ieivreS5iQrkuIDku70gU1lNQk9MIOaWh+aho+mHjOeahCoq5q+P5LiqIFBBUlQg6KGMID0g6K+l56ym5Y+355qE5LiA5Liq6YOo5Lu2KirvvIxgdGl0bGVgIOaYr+mDqOS7tuWQjeOAggrlm77pobXkuIrkuIDkuKrlpJrpg6jku7blmajku7bokL3miJAqKuWkmuadoSBgQ09NUE9ORU5UYCDooYwqKu+8muWug+S7rOaMh+WQkeWQjOS4gOS4qiBTWU1CT0wg5paH5qGj44CBCuWFseeUqOWQjOS4gOS9jeWPt++8jOWQhOiHqumAmui/hyBgcGFydElkYCDpgInkuK3oh6rlt7HopoHmmL7npLrnmoTpgqPkuKogUEFSVOOAggoK6JC955uY5pWw5o2u6YeM5LiO5aSa6YOo5Lu255u45YWz55qE6ZSu77yaCi0gYFBBUlQuaWRgIOKAlOKAlCDpg6jku7bnvJblj7fvvIzlsLHmmK8gYENPTVBPTkVOVC5wYXJ0SWRgIOaMh+WQkeeahOWAvAotIGBQQVJULnRpdGxlYCDigJTigJQg6YOo5Lu25ZCN77yIMi4wIOeahCBgWyJQQVJUIiwgIjzpg6jku7blkI0+Iiwg4oCmXWAg6L2s5o2i5ZCO6JC95Yiw6L+Z6YeM77yJCi0gYEFUVFIua2V5ID0gIk11bHRpLVBhcnQgR3JvdXAiYCDigJTigJQg5aSa6YOo5Lu25YiG57uE77ya5ZCM5LiA5Zmo5Lu255qE5ZCE6YOo5Lu25Y+W55u45ZCM5YC85Lul5L6/5b2S57uE77ybCiAg5L2N5Y+36KKr5riF6Zmk44CB5peg5rOV5YaN5oyJ5L2N5Y+35ZCO57yA5YiG57uE5pe277yM6Z2g5a6D5oqK5ZCM5LiA5Zmo5Lu255qE5ZCE6YOo5Lu26YeN5paw5b2S5bm25Yiw5LiA6LW344CCCiAg5aSa6YOo5Lu256ym5Y+377yIUEFSVCDooYzmlbAgPiAx77yJ5pS+572u5pe255Sx5Y6f55CG5Zu+57yW6L6R5Zmo6Ieq5Yqo6KGl5LiK77yM5YC85Y+v5Lul5piv56m65Liy44CCCgrpnaLmnb/kuIrnmoTlpJrpg6jku7blrZfmrrXvvIjnlLEgUEFSVCDooYzmjqjlr7zvvIwqKuS4jeaYryoq5paH5Lu26YeM55qEIEFUVFIga2V577yJ77yaCi0g6YOo5Lu25ZCNIGBQYXJ0IE5hbWVgIOKAlOKAlCDmiYDpgIkgUEFSVCDooYznmoQgYHRpdGxlYAotIOWkmumDqOS7tuW6j+WPtyBgUGFydE51bWJlcmAg4oCU4oCUIGBwYXJ0SWRgIOWcqCBQQVJUIOihjOmHjOeahCAxIOi1t+W6j+WPt++8jOS9jeWPt+WQjue8gOWPluWugwotIOWkmumDqOS7tuaAu+aVsCBgUGFydENvdW50YCDigJTigJQgUEFSVCDooYzmlbAKCuWkmumDqOS7tuWZqOS7tuWcqOeUu+W4g+WSjOW3puS+p+agkeaYvuekuueahOS9jeWPt+S4uiBge+S9jeWPt30ue+WkmumDqOS7tuW6j+WPt31g77yM5Y2V6YOo5Lu25LiN5ou85ZCO57yA44CCCuWQjOS4gOWkmumDqOS7tuWZqOS7tueahOWQhCBgQ09NUE9ORU5UYCDov5jlv4XpobsqKuWFseeUqOWQjOS4gOS4qiBgVW5pcXVlIElEYCoq77yb572R6KGo5YiG6YWN5Y+R546w5LiN5LiA6Ie05pe2CuS8muW8uuWItue7n+S4gO+8iOW5tui+k+WHuuaXpeW/l++8ie+8jOingSBbVFNjaEF0dHJdKC4vYXR0ci5tZCkg55qE44CM5Zmo5Lu25qCH6K+G55u45YWz55qE6ZSu44CN44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgdGl0bGUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDlkI3np7AgfAp8IERldmljZU5hbWUgfCBgeyB1dWlkOiBzdHJpbmc7IG5hbWU6IHN0cmluZzsgc291cmNlOiBzdHJpbmcgfWAgfCAgfCAtIHwg5b2T5YmN57uR5a6a55qE5Zmo5Lu2KOebruWJjeS4uuepuueUqOS4jeS4iinvvIx2NCDmlrDlop7jgIIg5LiJ5YWD57uE55qE5Y+j5b6E5LiOIGBUTmFtZVNvdXJjZVV1aWRg77yIYHR5cGUvcHVibGljLnRzYO+8ieS4gOiHtCDigJTigJQg6YKj5Liq57G75Z6L5pS25LiN6L+b5p2l77yI5a6D5ZyoIGZvcm1hdCDnm67lvZXkuYvlpJbvvIzogIwgZm9ybWF0IOebruW9leS4jeiDveWPjeWQkSBpbXBvcnQg5a6D44CB5Lya5oiQ546v77yJ77yMIOaVheatpOWkhOWwseWcsOWxleW8gOWQjOS4gOS7veivtOaYjuOAgiB8CnwgRm9vdHByaW50TmFtZSB8IGB7IHV1aWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nOyBzb3VyY2U6IHN0cmluZyB9YCB8ICB8IC0gfCDlvZPliY3nu5HlrprmlofmnKzlsIHoo4XvvIh1dWlkIOWPr+epuu+8ie+8jHY0IOaWsOWinuOAguS4ieWFg+e7hOWPo+W+hOWQjOS4iiB8CnwgRm9vdHByaW50cyB8IGB7IHV1aWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nOyBzb3VyY2U6IHN0cmluZyB9W11gIHwgIHwgLSB8IOWkh+mAieWwgeijhe+8jHY0IOaWsOWinuOAguS4ieWFg+e7hOWPo+W+hOWQjOS4iiB8CgojIyDlr7nosaHlrZfmrrXmiJDlkZgKCuS7peS4i+Wtl+auteeahOexu+Wei+aYr+WGheiBlOWvueixoe+8jOaIkOWRmOWumuS5ieWmguS4i++8mgoKIyMjIGBEZXZpY2VOYW1lYAoK5b2T5YmN57uR5a6a55qE5Zmo5Lu2KOebruWJjeS4uuepuueUqOS4jeS4iinvvIx2NCDmlrDlop7jgIIKCuS4ieWFg+e7hOeahOWPo+W+hOS4jiBgVE5hbWVTb3VyY2VVdWlkYO+8iGB0eXBlL3B1YmxpYy50c2DvvInkuIDoh7Qg4oCU4oCUCumCo+S4quexu+Wei+aUtuS4jei/m+adpe+8iOWug+WcqCBmb3JtYXQg55uu5b2V5LmL5aSW77yM6ICMIGZvcm1hdCDnm67lvZXkuI3og73lj43lkJEgaW1wb3J0IOWug+OAgeS8muaIkOeOr++8ie+8jArmlYXmraTlpITlsLHlnLDlsZXlvIDlkIzkuIDku73or7TmmI7jgIIKCnwg5oiQ5ZGYIHwg57G75Z6LIHwg5b+F6ZyAIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCB1dWlkIHwgYHN0cmluZ2AgfCDinJMgfCDnu5HlrprnmoQgdXVpZO+8iOWPr+epuu+8iSB8CnwgbmFtZSB8IGBzdHJpbmdgIHwg4pyTIHwg5ZCN56ewIHwKfCBzb3VyY2UgfCBgc3RyaW5nYCB8IOKckyB8IOadpea6kO+8mmA85p2l5rqQ5p2h55uuIHV1aWQ+XHw85p2l5rqQ5bel56iLIHV1aWQ+YO+8jOaIluepuuS4su+8iOW3peeoi+WGheiHquW7uuadoeebru+8ieOAgiDimqDvuI8g56ysIDIg5q615pivKirmnaXmupDlt6XnqIvnmoQgdXVpZCoq77yIMzIg5L2N5Y2B5YWt6L+b5Yi277yJ77yMKirkuI3mmK/ot6/lvoQqKuOAgiB8CgojIyMgYEZvb3RwcmludE5hbWVgCgrlvZPliY3nu5HlrprmlofmnKzlsIHoo4XvvIh1dWlkIOWPr+epuu+8ie+8jHY0IOaWsOWinuOAguS4ieWFg+e7hOWPo+W+hOWQjOS4igoKfCDmiJDlkZggfCDnsbvlnosgfCDlv4XpnIAgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHV1aWQgfCBgc3RyaW5nYCB8IOKckyB8IOe7keWumueahCB1dWlk77yI5Y+v56m677yJIHwKfCBuYW1lIHwgYHN0cmluZ2AgfCDinJMgfCDlkI3np7AgfAp8IHNvdXJjZSB8IGBzdHJpbmdgIHwg4pyTIHwg5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD5cfDzmnaXmupDlt6XnqIsgdXVpZD5g77yM5oiW56m65Liy77yI5bel56iL5YaF6Ieq5bu65p2h55uu77yJ44CCIOKaoO+4jyDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIgzMiDkvY3ljYHlha3ov5vliLbvvInvvIwqKuS4jeaYr+i3r+W+hCoq44CCIHwKCiMjIyBgRm9vdHByaW50c2AKCuWkh+mAieWwgeijhe+8jHY0IOaWsOWinuOAguS4ieWFg+e7hOWPo+W+hOWQjOS4igoKfCDmiJDlkZggfCDnsbvlnosgfCDlv4XpnIAgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHV1aWQgfCBgc3RyaW5nYCB8IOKckyB8IOe7keWumueahCB1dWlk77yI5Y+v56m677yJIHwKfCBuYW1lIHwgYHN0cmluZ2AgfCDinJMgfCDlkI3np7AgfAp8IHNvdXJjZSB8IGBzdHJpbmdgIHwg4pyTIHwg5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD5cfDzmnaXmupDlt6XnqIsgdXVpZD5g77yM5oiW56m65Liy77yI5bel56iL5YaF6Ieq5bu65p2h55uu77yJ44CCIOKaoO+4jyDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIgzMiDkvY3ljYHlha3ov5vliLbvvInvvIwqKuS4jeaYr+i3r+W+hCoq44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBhcnQuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB0aXRsZWA6IOW/hemcgOWtl+autSB8CgojIyMg54i25a2Q5Zu+5YWDCgrmraTlm77lhYPljIXlkKvku6XkuIvlrZDlm77lhYPnsbvlnovvvJoKCi0g5a2Q5Zu+5YWD57G75Z6LOiBbVE1TY2hDb21wb25lbnRdKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvY29tcG9uZW50Lm1kKQotIOWtkOWbvuWFg+S4reeahOWFs+iBlOWtl+autTogYHBhcnRJZGAgKOaMh+WQkeeItuWbvuWFgyBpZCkKLSDniLblm77lhYPkuK3nmoTlvJXnlKjlrZfmrrU6IGBpZGAKCkNPTVBPTkVOVCDpgJrov4cgcGFydElkIOaMh+WQkeafkOS4qiBQQVJUIOeahCBpZO+8iOivpSBQQVJUIOihjOWcqOWFtuWFs+iBlOeahCBTWU1CT0wg5paH5qGj6YeM77yJ77yM55So5LqO5LuO5aSa6YOo5Lu256ym5Y+35Lit6YCJ5Ye65YW35L2T6YOo5Lu2CgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9TSU1VTEFUSU9OL3QtcGFydC5tZCkKCg==
+# TPart
+
+> 返回 [SIMULATION 图元索引](../../documents/SIMULATION.md)
+
+## 定义
+
+部件
+
+**本行的外壳 id 就是 `partId`**：`TMSchComponent.partId` 必须指向它，
+用于从多部件（多 PART）的符号里选出具体部件。
+
+⚠️ **PART 行只存在于 SYMBOL 文档**——真机 SCH 文档里**一个 PART 行都没有**
+（只有 symbol-consistency-manager 实现了 `onPart`）。所以表页 COMPONENT 的 `partId`
+指向的是「它 `key:"Symbol"` 属性值所标识的那个**符号文档**」里的 PART 行
+（样本里 `"Symbol"` → `412ca47752bc0af4`，正是那个含 `{"type":"PART",…,"id":"-1"}`
+的 SYMBOL 文档的文档头 uuid），**不要去图页文档里找**。
+
+⚠️ 真机载荷里会多出一个**类型定义之外**的 `BBOX` 字段（透传字段），**不要当坏数据**。
+
+本行的外壳 `id` **就是 `partId`**（元件靠它选中具体部件）。
+现行写盘端新建 PART 行时生成的是**随机 uuid**（16 位十六进制）；
+`-1`、`TPS16417DRCR.1` 这类**短串**见诸 **2.0 迁移数据**，不是现行写侧的产物
+—— 所以**别按「16 位 hex」硬校验**。图元 id 的几类形态与判别见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 多部件（多 PART）语义
+一份 SYMBOL 文档里的**每个 PART 行 = 该符号的一个部件**，`title` 是部件名。
+图页上一个多部件器件落成**多条 `COMPONENT` 行**：它们指向同一个 SYMBOL 文档、
+共用同一位号，各自通过 `partId` 选中自己要显示的那个 PART。
+
+落盘数据里与多部件相关的键：
+- `PART.id` —— 部件编号，就是 `COMPONENT.partId` 指向的值
+- `PART.title` —— 部件名（2.0 的 `["PART", "<部件名>", …]` 转换后落到这里）
+- `ATTR.key = "Multi-Part Group"` —— 多部件分组：同一器件的各部件取相同值以便归组；
+  位号被清除、无法再按位号后缀分组时，靠它把同一器件的各部件重新归并到一起。
+  多部件符号（PART 行数 > 1）放置时由原理图编辑器自动补上，值可以是空串。
+
+面板上的多部件字段（由 PART 行推导，**不是**文件里的 ATTR key）：
+- 部件名 `Part Name` —— 所选 PART 行的 `title`
+- 多部件序号 `PartNumber` —— `partId` 在 PART 行里的 1 起序号，位号后缀取它
+- 多部件总数 `PartCount` —— PART 行数
+
+多部件器件在画布和左侧树显示的位号为 `{位号}.{多部件序号}`，单部件不拼后缀。
+同一多部件器件的各 `COMPONENT` 还必须**共用同一个 `Unique ID`**；网表分配发现不一致时
+会强制统一（并输出日志），见 [TSchAttr](./attr.md) 的「器件标识相关的键」。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 名称 |
+| DeviceName | `{ uuid: string; name: string; source: string }` |  | - | 当前绑定的器件(目前为空用不上)，v4 新增。 三元组的口径与 `TNameSourceUuid`（`type/public.ts`）一致 —— 那个类型收不进来（它在 format 目录之外，而 format 目录不能反向 import 它、会成环）， 故此处就地展开同一份说明。 |
+| FootprintName | `{ uuid: string; name: string; source: string }` |  | - | 当前绑定文本封装（uuid 可空），v4 新增。三元组口径同上 |
+| Footprints | `{ uuid: string; name: string; source: string }[]` |  | - | 备选封装，v4 新增。三元组口径同上 |
+
+## 对象字段成员
+
+以下字段的类型是内联对象，成员定义如下：
+
+### `DeviceName`
+
+当前绑定的器件(目前为空用不上)，v4 新增。
+
+三元组的口径与 `TNameSourceUuid`（`type/public.ts`）一致 ——
+那个类型收不进来（它在 format 目录之外，而 format 目录不能反向 import 它、会成环），
+故此处就地展开同一份说明。
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| uuid | `string` | ✓ | 绑定的 uuid（可空） |
+| name | `string` | ✓ | 名称 |
+| source | `string` | ✓ | 来源：`<来源条目 uuid>\|<来源工程 uuid>`，或空串（工程内自建条目）。 ⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。 |
+
+### `FootprintName`
+
+当前绑定文本封装（uuid 可空），v4 新增。三元组口径同上
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| uuid | `string` | ✓ | 绑定的 uuid（可空） |
+| name | `string` | ✓ | 名称 |
+| source | `string` | ✓ | 来源：`<来源条目 uuid>\|<来源工程 uuid>`，或空串（工程内自建条目）。 ⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。 |
+
+### `Footprints`
+
+备选封装，v4 新增。三元组口径同上
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| uuid | `string` | ✓ | 绑定的 uuid（可空） |
+| name | `string` | ✓ | 名称 |
+| source | `string` | ✓ | 来源：`<来源条目 uuid>\|<来源工程 uuid>`，或空串（工程内自建条目）。 ⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-part.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+
+### 父子图元
+
+此图元包含以下子图元类型：
+
+- 子图元类型: [TMSchComponent](../../primitives/SCH_PAGE/component.md)
+- 子图元中的关联字段: `partId` (指向父图元 id)
+- 父图元中的引用字段: `id`
+
+COMPONENT 通过 partId 指向某个 PART 的 id（该 PART 行在其关联的 SYMBOL 文档里），用于从多部件符号中选出具体部件
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION/t-part.md)
+

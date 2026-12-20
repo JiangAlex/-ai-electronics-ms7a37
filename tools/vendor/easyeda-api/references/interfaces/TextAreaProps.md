@@ -1,1 +1,196 @@
-IyBUZXh0QXJlYVByb3BzIGludGVyZmFjZQoK5aSa6KGM5paH5pys6L6T5YWl57uE5Lu2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFRleHRBcmVhUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rpc2FibGVkP10oLi9UZXh0QXJlYVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgRGlzYWJsZSBpbnB1dAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWU/XSguL1RleHRBcmVhUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJbnB1dCBib3ggbmFtZSAodGhlIGZvcm0gYG5hbWVgIGF0dHJpYnV0ZSkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vVGV4dEFyZWFQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoodmFsdWU6IHN0cmluZykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5paH5pys5Y+Y5YyW5pe26Kem5Y+R77yM5Y+C5pWw5Li65pyA5paw5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGxhY2Vob2xkZXI/XSguL1RleHRBcmVhUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQbGFjZWhvbGRlciB0ZXh0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVzaXphYmxlP10oLi9UZXh0QXJlYVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IHg/OiBib29sZWFuOyB5PzogYm9vbGVhbiBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBpdCBpcyByZXNpemFibGUgKHggaG9yaXpvbnRhbCAvIHkgdmVydGljYWwpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWU/XSguL1RleHRBcmVhUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDdXJyZW50IHRleHQgdmFsdWUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGlzYWJsZWQKCiMgVGV4dEFyZWFQcm9wcy5kaXNhYmxlZCBwcm9wZXJ0eQoKV2hldGhlciBEaXNhYmxlIGlucHV0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWQ/OiBib29sZWFuOwpgYGAKCiMjIyBuYW1lCgojIFRleHRBcmVhUHJvcHMubmFtZSBwcm9wZXJ0eQoKSW5wdXQgYm94IG5hbWUgKHRoZSBmb3JtIGBuYW1lYCBhdHRyaWJ1dGUpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgb25jaGFuZ2UKCiMgVGV4dEFyZWFQcm9wcy5vbkNoYW5nZSBwcm9wZXJ0eQoK5paH5pys5Y+Y5YyW5pe26Kem5Y+R77yM5Y+C5pWw5Li65pyA5paw5YC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DaGFuZ2U/OiAodmFsdWU6IHN0cmluZykgPT4gdm9pZDsKYGBgCgojIyMgcGxhY2Vob2xkZXIKCiMgVGV4dEFyZWFQcm9wcy5wbGFjZWhvbGRlciBwcm9wZXJ0eQoKUGxhY2Vob2xkZXIgdGV4dAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBsYWNlaG9sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyByZXNpemFibGUKCiMgVGV4dEFyZWFQcm9wcy5yZXNpemFibGUgcHJvcGVydHkKCldoZXRoZXIgaXQgaXMgcmVzaXphYmxlICh4IGhvcml6b250YWwgLyB5IHZlcnRpY2FsKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlc2l6YWJsZT86IHsgeD86IGJvb2xlYW47IHk/OiBib29sZWFuIH07CmBgYAoKIyMjIHZhbHVlCgojIFRleHRBcmVhUHJvcHMudmFsdWUgcHJvcGVydHkKCkN1cnJlbnQgdGV4dCB2YWx1ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogc3RyaW5nOwpgYGAK
+# TextAreaProps interface
+
+多行文本输入组件
+
+## Signature
+
+```typescript
+interface TextAreaProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Disable input
+
+</td></tr>
+<tr><td>
+
+[name?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Input box name (the form `name` attribute)
+
+</td></tr>
+<tr><td>
+
+[onChange?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 文本变化时触发，参数为最新值
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Placeholder text
+
+</td></tr>
+<tr><td>
+
+[resizable?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+\{ x?: boolean; y?: boolean \}
+
+</td><td>
+
+_(Optional)_ Whether it is resizable (x horizontal / y vertical)
+
+</td></tr>
+<tr><td>
+
+[value?](./TextAreaProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Current text value
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# TextAreaProps.disabled property
+
+Whether Disable input
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### name
+
+# TextAreaProps.name property
+
+Input box name (the form `name` attribute)
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### onchange
+
+# TextAreaProps.onChange property
+
+文本变化时触发，参数为最新值
+
+## Signature
+
+```typescript
+onChange?: (value: string) => void;
+```
+
+### placeholder
+
+# TextAreaProps.placeholder property
+
+Placeholder text
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### resizable
+
+# TextAreaProps.resizable property
+
+Whether it is resizable (x horizontal / y vertical)
+
+## Signature
+
+```typescript
+resizable?: { x?: boolean; y?: boolean };
+```
+
+### value
+
+# TextAreaProps.value property
+
+Current text value
+
+## Signature
+
+```typescript
+value?: string;
+```

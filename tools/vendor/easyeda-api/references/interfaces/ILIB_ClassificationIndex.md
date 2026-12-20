@@ -1,1 +1,150 @@
-IyBJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4IGludGVyZmFjZQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjMuMjsgZHJvcHBlZCBFREEgdjMuMwoKQ2xhc3NpZmljYXRpb24gaW5kZXgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4CmBgYAoKIyMgUmVtYXJrcwoKVGhpcyBjbGFzc2lmaWNhdGlvbiBpbmRleCBpcyB1c2VkIHRvIGluZGV4IHRoZSBjbGFzc2lmaWNhdGlvbnMgaW4gdGhlIHNwZWNpZmllZCBsaWJyYXJ5LiBUaGUgbGlicmFyeSBVVUlEIGFuZCBsaWJyYXJ5IHR5cGUgYXJlIG9ubHkgdXNlZCBmb3IgaWRlbnRpZmljYXRpb24gcHVycG9zZXMgb2YgdGhpcyBpbmRleCwgdG8gcHJldmVudCBpbmRleGVzIGluIGRpZmZlcmVudCBsaWJyYXJpZXMgZnJvbSByZWZlcmVuY2luZyBlYWNoIG90aGVyIGFuZCBjYXVzaW5nIGVycm9ycwoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaWJyYXJ5VHlwZV0oLi9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VMSUJcX0xpYnJhcnlUeXBlXSguLi9lbnVtcy9FTElCX0xpYnJhcnlUeXBlLm1kKQoKPC90ZD48dGQ+CgpMaWJyYXJ5IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxpYnJhcnkgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1hcnlDbGFzc2lmaWNhdGlvblV1aWRdKC4vSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcmltYXJ5IGNsYXNzaWZpY2F0aW9uIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZWNvbmRhcnlDbGFzc2lmaWNhdGlvblV1aWQ/XSguL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl0eXBlCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXgubGlicmFyeVR5cGUgcHJvcGVydHkKCkxpYnJhcnkgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlUeXBlOiBFTElCX0xpYnJhcnlUeXBlOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4LmxpYnJhcnlVdWlkIHByb3BlcnR5CgpMaWJyYXJ5IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBwcmltYXJ5Y2xhc3NpZmljYXRpb251dWlkCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXgucHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZCBwcm9wZXJ0eQoKUHJpbWFyeSBjbGFzc2lmaWNhdGlvbiBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWFyeUNsYXNzaWZpY2F0aW9uVXVpZDogc3RyaW5nOwpgYGAKCiMjIyBzZWNvbmRhcnljbGFzc2lmaWNhdGlvbnV1aWQKCiMgSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleC5zZWNvbmRhcnlDbGFzc2lmaWNhdGlvblV1aWQgcHJvcGVydHkKClNlY29uZGFyeSBjbGFzc2lmaWNhdGlvbiBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25VdWlkPzogc3RyaW5nOwpgYGAK
+# ILIB\_ClassificationIndex interface
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+Classification index
+
+## Signature
+
+```typescript
+interface ILIB_ClassificationIndex
+```
+
+## Remarks
+
+This classification index is used to index the classifications in the specified library. The library UUID and library type are only used for identification purposes of this index, to prevent indexes in different libraries from referencing each other and causing errors
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryType](./ILIB_ClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_ClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+<tr><td>
+
+[primaryClassificationUuid](./ILIB_ClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Primary classification UUID
+
+</td></tr>
+<tr><td>
+
+[secondaryClassificationUuid?](./ILIB_ClassificationIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Secondary classification UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarytype
+
+# ILIB\_ClassificationIndex.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+libraryType: ELIB_LibraryType;
+```
+
+### libraryuuid
+
+# ILIB\_ClassificationIndex.libraryUuid property
+
+Library UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### primaryclassificationuuid
+
+# ILIB\_ClassificationIndex.primaryClassificationUuid property
+
+Primary classification UUID
+
+## Signature
+
+```typescript
+primaryClassificationUuid: string;
+```
+
+### secondaryclassificationuuid
+
+# ILIB\_ClassificationIndex.secondaryClassificationUuid property
+
+Secondary classification UUID
+
+## Signature
+
+```typescript
+secondaryClassificationUuid?: string;
+```

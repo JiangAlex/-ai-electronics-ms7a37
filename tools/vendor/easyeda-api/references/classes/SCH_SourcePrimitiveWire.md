@@ -1,1 +1,263 @@
-IyBTQ0hcX1NvdXJjZVByaW1pdGl2ZVdpcmUgY2xhc3MKCuWOn+eQhuWbviAmYW1wOyDnrKblj7cgLyDmupDmlbDmja7lr7znur/nsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTQ0hfU291cmNlUHJpbWl0aXZlV2lyZQpgYGAKCiMjIFJlbWFya3MKCuebtOaOpeaTjeS9nOW3peeoi+a6kOaVsOaNrueahOWvvOe6v+aOpeWPo++8jOaMieaVsOaNruagh+ivhuWvu+WdgO+8jOS4jeS+nei1luW9k+WJjeaJk+W8gOeahOWbvumhtQoK5pys57G75o6l5Y+j5pivXCpcKuW8uuWItuW8guatpeiQveebmFwqXCrnmoTvvJrosIPnlKjov5Tlm54gYG9rYCDlj6rooajnpLrmlLnliqjlt7Lov5vlhaXokL3nm5jpmJ/liJfvvIzmlbDmja7lj6/og73ov5jmsqHlhpnliLDno4Hnm5jvvJsg57Sn5o6l552A6LCD55So5YW25a6D5o6l5Y+j77yI5bCk5YW25piv6K+75Y+W57G777yJ5Y+v6IO95ou/5Yiw5bCa5pyq5pu05paw55qE5pWw5o2uCgpcKlwq5L6d6LWW56OB55uY5paH5Lu25pe2XCpcKu+8iOWFs+W3peeoiyAvIOaNouS8muivnSAvIOS6pOS7mCAvIOiiq+WFtuWug+i/m+eoi+ivu+WPliBlcHJqMyDmlofku7bvvInvvIzlhpnlrozkuYvlkI7lv4XpobvnlKggW1NDSFxfU291cmNlRG9jdW1lbnQud2FpdEZvclBlcnNpc3RSZWFkeV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpIOetieWIsOecn+ato+iQveebmO+8myDlj6rmg7Pmn6XlvZPliY3mmK/lkKbov5jlnKjokL3nm5jvvIznlKggW1NDSFxfU291cmNlRG9jdW1lbnQuZ2V0UGVyc2lzdFN0YXRlXSguL1NDSF9Tb3VyY2VEb2N1bWVudC5tZCkKClwqXCrokL3nm5jkuI7nlLvluIPorqHnrpfmmK/kuKTmnaHni6znq4vpk77ot6/vvIzlkITmnInkuIDkuKrnrYnlvoXmjqXlj6NcKlwq77yaCgotIOmcgOimgeejgeebmOaWh+S7tuS4uuacgOaWsO+8iOWFs+W3peeoiyAvIOaNouS8muivnSAvIOS6pOS7mCAvIOiiq+WFtuWug+i/m+eoi+ivu+WPliBlcHJqMyDmlofku7bvvInihpIgW3dhaXRGb3JQZXJzaXN0UmVhZHldKC4vU0NIX1NvdXJjZURvY3VtZW50Lm1kKSAtIOmcgOimgeeUu+W4g+mHjeW7uuWIsOacgOaWsO+8iOivu+e9keihqCAvIERSQyAvIOWMuuWfn+afpeivoiAvIOmjnue6v+etieS+nei1lueUu+W4g+iuoeeul+eahOaOpeWPo++8ieKGkiBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkKCuWQjuiAheetieW+heaWh+aho+WIm+W7uuOAgeWIneWni+WMluOAgeWunuaXtuWQjOatpeaJueasoeS4jua6kOeggeW6lOeUqOWFqOmDqOiQveWumu+8jOW5tuW8uuWItuS4gOi9ruaLieWPluagoemqjOOAguWGmeWujCBTb3VyY2Ug5ZCO5YWI6LCD55So5a6D77yM5Y+v6YG/5YWN6K+75Yiw5bCa5pyq6YeN5bu655qE5pen5pWw5o2uCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWRkKG9wdGlvbnMpXSguL1NDSF9Tb3VyY2VQcmltaXRpdmVXaXJlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIm+W7uuWvvOe6vwoKIGNsaSAtIOacrOaOpeWPo+ebtOaOpeaTjeS9nOW3peeoi+a6kOaVsOaNru+8jOaXoOmcgOWJjeerr+W3suaJk+W8gOWvueW6lOWbvumhte+8m+i/numAmuWFs+ezu+eUseiwg+eUqOaWueiHquihjOS/neivgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZShvcHRpb25zKV0oLi9TQ0hfU291cmNlUHJpbWl0aXZlV2lyZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgrliKDpmaTlr7znur8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdmVQaW5XaXJlcyhvcHRpb25zKV0oLi9TQ0hfU291cmNlUHJpbWl0aXZlV2lyZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgrliKDpmaTmjIflrprlvJXohJrkuIrnmoTotbDnur8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGFkZAoKIyBTQ0hcX1NvdXJjZVByaW1pdGl2ZVdpcmUuYWRkKCkgbWV0aG9kCgrliJvlu7rlr7znur8KCiBjbGkgLSDmnKzmjqXlj6Pnm7TmjqXmk43kvZzlt6XnqIvmupDmlbDmja7vvIzml6DpnIDliY3nq6/lt7LmiZPlvIDlr7nlupTlm77pobXvvJvov57pgJrlhbPns7vnlLHosIPnlKjmlrnoh6rooYzkv53or4EKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGQoCglvcHRpb25zOiBJU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVBZGRPcHRpb25zLAopOiBQcm9taXNlPFRTQ0hfU291cmNlUmVzdWx0PElTQ0hfU291cmNlUHJpbWl0aXZlV2lyZUFkZFJlc3VsdD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgrlr7znur/liJvlu7rpgInpobkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbVFNDSFxfU291cmNlUmVzdWx0XSguLi90eXBlcy9UU0NIX1NvdXJjZVJlc3VsdC5tZCk8IS0tIC0tPiZsdDtbSVNDSFxfU291cmNlUHJpbWl0aXZlV2lyZUFkZFJlc3VsdF0oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVBZGRSZXN1bHQubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5paw5bu65a+857q/57uEIElEIOS4juWGmeWFpeeahOe9kee7nOWQjeensO+8jOWksei0peaXtumAmui/hyBgZXJyb3IuY29kZWAg6L+U5Zue6ZSZ6K+v56CBCgojIyBSZW1hcmtzCgrmjInkvKDlhaXmipjnur9cKlwq6YCQ5q615Y6f5qC35YaZ5YWlXCpcKu+8jOS4jeS8muWQiOW5tuOAgeWQuOmZhOaIluaUueWGmemhtemdouS4iuW3suacieeahOS7u+S9leWvvOe6v+S4juWbvuWFg+OAggoKXCpcKuWGmeWFpeinhOWImVwqXCoKCi0g5q+P5p2h57q/5q615oyJ5YWl5Y+C5Z2Q5qCH5YaZ5YWl77yI5LuF5YGaIEFQSSDkuI7mupDnoIHkuYvpl7TnmoQgWSDovbTmlrnlkJHmjaLnrpfvvInvvJvmipjnur/nmoTmr4/kuKrpobbngrnpg73kvJrkv53nlZnvvIwg5YyF5ous5YWx57q/55qE5Lit6Ze06aG254K577yb6ZW/5bqm5Li6IDAg55qE57q/5q615Lya6KKr6Lez6L+H77ybCgotIOavj+asoeiwg+eUqOWIm+W7uuS4gOS4qlwqXCrmlrDnmoTlr7znur/nu4RcKlwq77yM6L+U5Zue55qEICDljbPor6Xnu4QgSUTvvJsKCi0g5Lyg5YWlIFtuZXRdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkT3B0aW9ucy5tZCkg5pe277yM572R57uc5ZCN5YaZ5YWl6K+l57uEIO+8iOS9jee9ruWPlummluauteS4reeCue+8m+erluebtOWvvOe6v+eahOe9kee7nOWQjeaXi+i9rCA5MMKw77yb5oyJ55S75biD6buY6K6k6K6+572u6Ieq5Yqo6L2s5aSn5YaZ77yJ77yM6L+U5Zue5YC855qEIGBuZXRgIOWNs+WGmeWFpeeahOWQjeensOOAggoKXCpcKui/numAmuWFs+ezu+eUseiwg+eUqOaWueS/neivgVwqXCoKCi0g6ZyA6KaB5LiO5bey5pyJ5a+857q/55u46L+e5pe277yMXCpcKuerr+eCueWdkOagh+W/hemhu+WujOWFqOS4gOiHtFwqXCrvvJvmjqXlj6PkuI3lgZrlkLjpmYTigJTigJTnlLvluIPkuIrnmoTlkLjpmYTmmK/pvKDmoIfnu5jliLbml7bnmoTkuqTkupLvvIwg5omT5byA5paH5Lu25pe25Lmf5LiN5Lya6KGl5YGa77ybCgotIOmcgOimgSBUIOWei+i/nuaOpeaXtu+8jOWFiOWcqOivpeeCueaKiuWOn+acieWvvOe6v+aLhuaIkOS4pOaute+8jOWGjeiuqeaWsOWvvOe6v+eahOerr+eCueS4juaLhuWIhueCuemHjeWQiO+8iOS4pOauteWPr+S4gOasoeS8oOWFpe+8jOS5n+WPr+WIhuS4pOasoSBhZGTvvInvvJsgLSDpnIDopoHov57mjqXlmajku7blvJXohJrmiJbov57mjqXngrnml7bvvIzlv4XpobvorqnlroPkvZzkuLrnur/mrrVcKlwq56uv54K5XCpcKu+8m+WvvOe6v+S7jui/nuaOpeeCueS4iuepv+i/h+S4jeS8mui/numAmu+8myAtIOS4pOadoeWvvOe6v+S6pOWPieWkhOm7mOiupOS4jei/numAmuOAggoKXCpcKmp1bmN0aW9u77yI57uT54K55ZyG54K577yJXCpcKu+8mmp1bmN0aW9uIOS4jeaYr+WPr+S/neWtmOeahOWbvuWFg++8iOaWh+S7tuS4reayoeacieWvueW6lOiusOW9le+8jCBgRVNDSF9QcmltaXRpdmVUeXBlYCAvIGBFU0NIX1NvdXJjZUVsZW1lbnRUeXBlYCDlnYfkuI3lkKsgSnVuY3Rpb27vvInvvIzogIzmmK/nlLHov57pgJrlm77mtL7nlJ/nmoTmuLLmn5PmoIforrDvvJsg5p+Q54K55riy5p+TIGp1bmN0aW9uIOeahOadoeS7tuS4uu+8muivpeeCueaXoOW8leiEmuaXtumcgOaYryBcKlwq4omlIDMg5p2hIGBMSU5FYCDnur/mrrXnmoTnq6/ngrlcKlwq77yMIOaciSAxIOS4quW8leiEmuaXtumcgCDiiaUgMiDmnaHvvIzmnIkg4omlIDIg5Liq5byV6ISa5pe26ZyAIOKJpSAxIOadoeOAguWboOatpOS4gOadoeaoque6v+S4juS4gOadoeerlue6v+eahOerr+eCueiQveWcqOaoque6v+S4reauteaXtu+8jCDor6XngrnnlLXmsJTkuIrov57pgJrkvYbkuI3muLLmn5MganVuY3Rpb27vvIzlubbmmL7npLrkuLrngbDoibLmnKrov57mjqXngrnvvIhgciA9IDFgPCEtLSAtLT7vvInvvIwgRFJDIOWPr+iDveWIpOS4uiBgU0hPV0ZMT0FUSU5HYCAvIGBTSE9XREFORExJTkdgPCEtLSAtLT7jgILlrozmlbTliKTlrprop4TliJnkuI4gVCDlnovov57mjqXnmoTmnIDlsI/mraPnoa7lhpnms5Xop4EgW1NDSFxfUHJpbWl0aXZlV2lyZV0oLi9TQ0hfUHJpbWl0aXZlV2lyZS5tZCkg55qE57G75rOo6YeK44CCCgpcKlwq5Yeg5L2V5qCh6aqMXCpcKu+8muebuOmCu+S4pOeCueW/hemhu+awtOW5s+aIluWeguebtO+8iOS4jeaOpeWPl+aWnOe6v+aute+8ie+8jOWHoOS9lemdnuazleaXtumAmui/hyBbV0lSRVxfR0VPTUVUUllcX0lOVkFMSURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKSDov5Tlm57jgIIKClwqXCrlhpnlhaXlvILmraXnlJ/mlYhcKlwq77ya5pys5o6l5Y+j6L+U5ZueIGBva2Ag5LuF6KGo56S65bey5YaZ5YWlIFNvdXJjZSDmlbDmja7vvJvnvZHooaggLyBEUkMgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PlvILmraXliLfmlrDvvIwg6YCa5bi46ZyA562J5b6F57qmIDEg56eS5omN6IO96K+75Yiw5pys5qyh5pS55Yqo77yb5YaZ5ZCO56uL5Y2z6aqM6K+B6aG75L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIwg5oiW562J5b6F57qmIDEg56eS5ZCO6YeN6K+V77yb57Sn6ZqP5YW25ZCO55qE5pen5b+r54Wn5LiN5Luj6KGo5YaZ5YWl5aSx6LSlIEFERCBzaW5jZSBFREEgdjQuMS44MwoKIyMjIHJlbW92ZQoKIyBTQ0hcX1NvdXJjZVByaW1pdGl2ZVdpcmUucmVtb3ZlKCkgbWV0aG9kCgrliKDpmaTlr7znur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZW1vdmUoCglvcHRpb25zOiBJU0NIX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9ucywKKTogUHJvbWlzZTxUU0NIX1NvdXJjZVJlc3VsdDxJU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJU0NIXF9Tb3VyY2VQcmltaXRpdmVJZE9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VQcmltaXRpdmVJZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCuebruagh+agh+ivhuS4juWvvOe6v+WbvuWFgyBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tUU0NIXF9Tb3VyY2VSZXN1bHRdKC4uL3R5cGVzL1RTQ0hfU291cmNlUmVzdWx0Lm1kKTwhLS0gLS0+Jmx0O1tJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5a+857q/5Zu+5YWDIElE77yM5aSx6LSl5pe26YCa6L+HIGBlcnJvci5jb2RlYCDov5Tlm57plJnor6/noIEKCiMjIFJlbWFya3MKClwqXCrlhpnlhaXlvILmraXnlJ/mlYhcKlwq77ya5pys5o6l5Y+j6L+U5ZueIGBva2Ag5LuF6KGo56S65bey5YaZ5YWlIFNvdXJjZSDmlbDmja7vvJvnvZHooaggLyBEUkMgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PlvILmraXliLfmlrDvvIwg6YCa5bi46ZyA562J5b6F57qmIDEg56eS5omN6IO96K+75Yiw5pys5qyh5pS55Yqo77yb5YaZ5ZCO56uL5Y2z6aqM6K+B6aG75L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIwg5oiW562J5b6F57qmIDEg56eS5ZCO6YeN6K+V77yb57Sn6ZqP5YW25ZCO55qE5pen5b+r54Wn5LiN5Luj6KGo5YaZ5YWl5aSx6LSlIEFERCBzaW5jZSBFREEgdjQuMS44MyAgY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1CgojIyMgcmVtb3ZlcGlud2lyZXMKCiMgU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlLnJlbW92ZVBpbldpcmVzKCkgbWV0aG9kCgrliKDpmaTmjIflrprlvJXohJrkuIrnmoTotbDnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZW1vdmVQaW5XaXJlcygKCW9wdGlvbnM6IElTQ0hfU291cmNlUHJpbWl0aXZlV2lyZVJlbW92ZVBpbldpcmVzT3B0aW9ucywKKTogUHJvbWlzZTxUU0NIX1NvdXJjZVJlc3VsdDxJU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVSZW1vdmVQaW5XaXJlc1Jlc3VsdD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCltJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlUHJpbWl0aXZlV2lyZVJlbW92ZVBpbldpcmVzT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoK5byV6ISa6LWw57q/5Yig6Zmk6YCJ6aG5Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W1RTQ0hcX1NvdXJjZVJlc3VsdF0oLi4vdHlwZXMvVFNDSF9Tb3VyY2VSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lTQ0hcX1NvdXJjZVByaW1pdGl2ZVdpcmVSZW1vdmVQaW5XaXJlc1Jlc3VsdF0oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVSZW1vdmVQaW5XaXJlc1Jlc3VsdC5tZCk8IS0tIC0tPiZndDsmZ3Q7CgrlvJXohJogSUQg5LiO5Yig6Zmk55qE6LWw57q/5pWw6YeP77yM5aSx6LSl5pe26YCa6L+HIGBlcnJvci5jb2RlYCDov5Tlm57plJnor6/noIEKCiMjIFJlbWFya3MKClwqXCrlhpnlhaXlvILmraXnlJ/mlYhcKlwq77ya5pys5o6l5Y+j6L+U5ZueIGBva2Ag5LuF6KGo56S65bey5YaZ5YWlIFNvdXJjZSDmlbDmja7vvJvnvZHooaggLyBEUkMgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PlvILmraXliLfmlrDvvIwg6YCa5bi46ZyA562J5b6F57qmIDEg56eS5omN6IO96K+75Yiw5pys5qyh5pS55Yqo77yb5YaZ5ZCO56uL5Y2z6aqM6K+B6aG75L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIwg5oiW562J5b6F57qmIDEg56eS5ZCO6YeN6K+V77yb57Sn6ZqP5YW25ZCO55qE5pen5b+r54Wn5LiN5Luj6KGo5YaZ5YWl5aSx6LSlIEFERCBzaW5jZSBFREEgdjQuMS44MyAgY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1Cg==
+# SCH\_SourcePrimitiveWire class
+
+原理图 &amp; 符号 / 源数据导线类
+
+## Signature
+
+```typescript
+class SCH_SourcePrimitiveWire
+```
+
+## Remarks
+
+直接操作工程源数据的导线接口，按数据标识寻址，不依赖当前打开的图页
+
+本类接口是\*\*强制异步落盘\*\*的：调用返回 `ok` 只表示改动已进入落盘队列，数据可能还没写到磁盘； 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据
+
+\*\*依赖磁盘文件时\*\*（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件），写完之后必须用 [SCH\_SourceDocument.waitForPersistReady](./SCH_SourceDocument.md) 等到真正落盘； 只想查当前是否还在落盘，用 [SCH\_SourceDocument.getPersistState](./SCH_SourceDocument.md)
+
+\*\*落盘与画布计算是两条独立链路，各有一个等待接口\*\*：
+
+- 需要磁盘文件为最新（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件）→ [waitForPersistReady](./SCH_SourceDocument.md) - 需要画布重建到最新（读网表 / DRC / 区域查询 / 飞线等依赖画布计算的接口）→ [waitForAllDocsConsistent](./SCH_Document.md)
+
+后者等待文档创建、初始化、实时同步批次与源码应用全部落定，并强制一轮拉取校验。写完 Source 后先调用它，可避免读到尚未重建的旧数据
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[add(options)](./SCH_SourcePrimitiveWire.md)
+
+</td><td>
+
+</td><td>
+
+创建导线
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页；连通关系由调用方自行保证
+
+</td></tr>
+<tr><td>
+
+[remove(options)](./SCH_SourcePrimitiveWire.md)
+
+</td><td>
+
+</td><td>
+
+删除导线
+
+</td></tr>
+<tr><td>
+
+[removePinWires(options)](./SCH_SourcePrimitiveWire.md)
+
+</td><td>
+
+</td><td>
+
+删除指定引脚上的走线
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### add
+
+# SCH\_SourcePrimitiveWire.add() method
+
+创建导线
+
+ cli - 本接口直接操作工程源数据，无需前端已打开对应图页；连通关系由调用方自行保证
+
+## Signature
+
+```typescript
+function add(
+	options: ISCH_SourcePrimitiveWireAddOptions,
+): Promise<TSCH_SourceResult<ISCH_SourcePrimitiveWireAddResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourcePrimitiveWireAddOptions](../interfaces/ISCH_SourcePrimitiveWireAddOptions.md)
+
+</td><td>
+
+导线创建选项
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourcePrimitiveWireAddResult](../interfaces/ISCH_SourcePrimitiveWireAddResult.md)<!-- -->&gt;&gt;
+
+新建导线组 ID 与写入的网络名称，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+按传入折线\*\*逐段原样写入\*\*，不会合并、吸附或改写页面上已有的任何导线与图元。
+
+\*\*写入规则\*\*
+
+- 每条线段按入参坐标写入（仅做 API 与源码之间的 Y 轴方向换算）；折线的每个顶点都会保留， 包括共线的中间顶点；长度为 0 的线段会被跳过；
+
+- 每次调用创建一个\*\*新的导线组\*\*，返回的  即该组 ID；
+
+- 传入 [net](../interfaces/ISCH_SourcePrimitiveWireAddOptions.md) 时，网络名写入该组 （位置取首段中点；竖直导线的网络名旋转 90°；按画布默认设置自动转大写），返回值的 `net` 即写入的名称。
+
+\*\*连通关系由调用方保证\*\*
+
+- 需要与已有导线相连时，\*\*端点坐标必须完全一致\*\*；接口不做吸附——画布上的吸附是鼠标绘制时的交互， 打开文件时也不会补做；
+
+- 需要 T 型连接时，先在该点把原有导线拆成两段，再让新导线的端点与拆分点重合（两段可一次传入，也可分两次 add）； - 需要连接器件引脚或连接点时，必须让它作为线段\*\*端点\*\*；导线从连接点上穿过不会连通； - 两条导线交叉处默认不连通。
+
+\*\*junction（结点圆点）\*\*：junction 不是可保存的图元（文件中没有对应记录， `ESCH_PrimitiveType` / `ESCH_SourceElementType` 均不含 Junction），而是由连通图派生的渲染标记； 某点渲染 junction 的条件为：该点无引脚时需是 \*\*≥ 3 条 `LINE` 线段的端点\*\*， 有 1 个引脚时需 ≥ 2 条，有 ≥ 2 个引脚时需 ≥ 1 条。因此一条横线与一条竖线的端点落在横线中段时， 该点电气上连通但不渲染 junction，并显示为灰色未连接点（`r = 1`<!-- -->）， DRC 可能判为 `SHOWFLOATING` / `SHOWDANDLING`<!-- -->。完整判定规则与 T 型连接的最小正确写法见 [SCH\_PrimitiveWire](./SCH_PrimitiveWire.md) 的类注释。
+
+\*\*几何校验\*\*：相邻两点必须水平或垂直（不接受斜线段），几何非法时通过 [WIRE\_GEOMETRY\_INVALID](../enums/ESCH_SourceErrorCode.md) 返回。
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证须使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；紧随其后的旧快照不代表写入失败 ADD since EDA v4.1.83
+
+### remove
+
+# SCH\_SourcePrimitiveWire.remove() method
+
+删除导线
+
+## Signature
+
+```typescript
+function remove(
+	options: ISCH_SourcePrimitiveIdOptions,
+): Promise<TSCH_SourceResult<ISCH_SourcePrimitiveResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourcePrimitiveIdOptions](../interfaces/ISCH_SourcePrimitiveIdOptions.md)
+
+</td><td>
+
+目标标识与导线图元 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourcePrimitiveResult](../interfaces/ISCH_SourcePrimitiveResult.md)<!-- -->&gt;&gt;
+
+导线图元 ID，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证须使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；紧随其后的旧快照不代表写入失败 ADD since EDA v4.1.83  cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+### removepinwires
+
+# SCH\_SourcePrimitiveWire.removePinWires() method
+
+删除指定引脚上的走线
+
+## Signature
+
+```typescript
+function removePinWires(
+	options: ISCH_SourcePrimitiveWireRemovePinWiresOptions,
+): Promise<TSCH_SourceResult<ISCH_SourcePrimitiveWireRemovePinWiresResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourcePrimitiveWireRemovePinWiresOptions](../interfaces/ISCH_SourcePrimitiveWireRemovePinWiresOptions.md)
+
+</td><td>
+
+引脚走线删除选项
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourcePrimitiveWireRemovePinWiresResult](../interfaces/ISCH_SourcePrimitiveWireRemovePinWiresResult.md)<!-- -->&gt;&gt;
+
+引脚 ID 与删除的走线数量，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证须使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；紧随其后的旧快照不代表写入失败 ADD since EDA v4.1.83  cli - 本接口直接操作工程源数据，无需前端已打开对应图页

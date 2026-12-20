@@ -1,1 +1,64 @@
-IyBUUGNiU2luZ2xlUG9seWdvbgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKClBDQiDljZXlpJrovrnlvaIKCuKaoO+4jyAqKuacrOexu+Wei+S4jeaYr+WbvuWFg+OAgeS4jeWNoOS7u+S9leS4gOihjOaVsOaNrioq4oCU4oCU5a6D5pivIGBCT0FSRGAgLyBgUE9MWWAgLyBgRklMTGAgLyBgUkVHSU9OYCAvCmBQT1VSYCAvIGBJTUFHRWAgLyBgVEVBUkRST1BgIOetieWbvuWFg+eahCoq6Lev5b6E5a2X5q6155qE57G75Z6LKirjgILnm5jkuIrlubbkuI3lrZjlnKjjgIzkuIDmnaEKW1RQY2JTaW5nbGVQb2x5Z29uXSguL3QtcGNiLXNpbmdsZS1wb2x5Z29uLm1kKSDorrDlvZXjgI3vvIzor7vliLAgYHBhdGhgIOaXtuaMieS4i+mdoueahOe7k+aehOino+mHiuWNs+WPr+OAggoKKirlrprkuYkqKu+8muS4gOadoSoq6aaW5bC+6YeN5ZCI44CB5LiN6Ze05pat55qE57q/KirmiYDmj4/ov7DnmoTljLrln5/jgILpppblsL7mjqXov5Hml7bor7vlhpnnq6/kvJroh6rliqjpl63lkIjjgIIKCuKaoO+4jyAqKuS9huOAjOiHquWKqOmXreWQiOOAjeaYr+acieadoeS7tueahO+8jOmXreWQiOWei+WbvuWFg+S4jemXreWQiOaXtuS8muaVtOadoeS4ouW8gyoq77yaYFBPVVJgIC8gYFJFR0lPTmAgLwpgVEVBUkRST1BgIC8gYFBST0hJQklUQVJFQWAgLyBgU0xPVGAgLyBgRlBDX1NUSUZGRU5FUmAgLyBgRDNfKmAg6L+Z57G7KiropoHmsYLpl63lkIgqKueahOWbvuWFg++8jAroi6UgcGF0aCDpppblsL7nm7jot53ovoPov5zvvIjlhoXpg6jliKTlrprnuqYgYDAuMWAgbWlsIOS7peS4iu+8ieOAgeaIluW9oueKtuaXoOazlemXreWQiO+8iOWmguWPquacieS4pOauteebtOe6v++8ie+8jAror7vnm5jkvJoqKuaVtOadoeS4ouW8gyoq6K+l5Zu+5YWD77yI5LiN5oql6ZSZ77yJ44CC5Y+q5pyJ6aaW5bC+6Laz5aSf5o6l6L+R77yI57qmIGAwLjFgIG1pbCDlhoXvvInmiY3oh6rliqjpl63lkIjjgIIK5pmu6YCa5bGC55qEIGBQT0xZYCDkuI3opoHmsYLpl63lkIjvvIzkuI3lj5fmraTpmZDvvIjkvYbokL3lnKjmnb/moYblsYIgYFNIRUVURlJBTUVgIOaXtuWQjOagt+imgeaxgumXreWQiO+8ieOAggoK44CQ6K6+6K6h5Yqo5py644CRU1ZHIOeahCBgcGF0aGAg5piv5a+55aSa6L655b2i5b6I5aW955qE5oq96LGh77yM5L2GIFBDQiDnlKjkuI3liLDlhbbkuK3nmoTnm7jlr7nlnZDmoIfnrYnog73lipvvvIwK5LiU5pyJ5p2h5Lu26K6+6K6h5LiA56eNKirmm7TlrrnmmJPop6PmnpAqKueahOW9ouW8j++8jOaJgOS7peS7v+mAoCBTVkcgcGF0aCDpgKDkuobov5nkuIDlpZfooajovr7jgIIK5pys5L2T57O75YaFIGBQT0xZYCAvIGBSRUdJT05gIC8gYFBPVVJgIOS4ieiAhSoq5pSv5oyB5LqS55u46L2s5o2iKioK77yIYFBPTFlgIOS/neeVmeOAjOe7mOWItuaXtui/nue7reeahOS4gOadoee6v+OAjeeahOamguW/te+8jOato+aYr+S4uuS6hui/meenjeS6kui9rO+8ieOAggoK44CQ57q/5qC85byP44CR5omB5bmz5pWw57uE44CCKirliY3kuKTkuKrmlbDlrZfmmK/otbfngrnlnZDmoIcqKu+8jOWFtuWQjuaYr+OAjOaMh+S7pOWQjSArIOivpeaMh+S7pOWPguaVsOOAjeeahOmHjeWkjeW6j+WIl++8mgotIGBMYCDnm7Tnur/vvJpgeCB5IEwgeCB5IHggeSAuLi5g77yM5ZCE54K55L6d5qyh55u057q/55u46L+eCi0gYEFSQ2Ag5ZyG5byn77yaYHN0YXJ0WCBzdGFydFkgQVJDIGFuZ2xlIGVuZFggZW5kWWDvvIhhbmdsZSDpgIbml7bpkojkuLrmraPjgIHpobrml7bpkojkuLrotJ/vvIkKLSBgQ0FSQ2Ag5Lit5b+D5ZyG5byn77yaYHN0YXJ0WCBzdGFydFkgQ0FSQyBhbmdsZSBlbmRYIGVuZFlgCi0gYENgIOS4iemYtui0neWhnuWwlO+8mmB4MSB5MSBDIHgyIHkyIHgzIHkzIHg0IHk0IC4uLmDvvIzlm5vkuKrkuIDnu4TkuLrkuIDmnaHmm7Lnur8KCuKaoO+4jyAqKmBDYCDnmoTmlK/mjIHpnaLmr5Tlj6blpJbkuInkuKrnqoQqKu+8mui9ruW7k+ino+eggeWZqO+8iOWQhCBgKkRlY29kZWAg6LWw55qECmBwYXJzZVNoYXBlTW9kZWxgIOKGkiDmjIfku6Tlvqrnjq/vvIkqKuWPquiupCBgTGAgLyBgQVJDYCAvIGBDQVJDYCoq77yM6YGH5YiwIGBDYCDnm7TmjqXmipvplJnvvJsK5Y+q5pyJ6LWwIGBQYXJzZVBhdGhgIOeahOi3r+W+hO+8iOWmgueEiuebmO+8ieaJjeino+W+l+S6hiBgQ2DjgIIK5YaZIGBDYCDkuYvliY3or7fnoa7orqTnm67moIflm77lhYPnmoTpgqPmnaHop6PmnpDot6/lvoTmlK/mjIHlroPjgIIKCuKaoO+4jyAqKmBBUkNgIC8gYENBUkNgIOaMh+S7pOeahCBgYW5nbGVgIOWuueW3ruavlOeLrOeriyBgQVJDYCDorrDlvZXlrr0qKu+8muaMh+S7pOW+queOr+mHjCBgYW5nbGVgIOS4uiAw77yI5oiWIMKxMzYw77yJCuaXtuivpeW8p+auteiiqyoq6Z2Z6buY6Lez6L+HKirvvIjotbfngrnku43mjqjov5vliLDnu4jngrnvvInvvIwqKuaVtOadoSBgUE9MWWAg5L+d55WZ44CB5LiN5oql6ZSZKirvvJvogIzmnKzln5/nmoTni6znq4sgYEFSQ2AK6K6w5b2V77yIW1RQY2JBcmNdKC4uL1BDQi9hcmMubWQp77yJ6YGH5ZCM5qC36KeS5bqm5Lya6KKrKirmlbTmnaHkuKLlvIMqKuOAguimgeihqOi+vumAgOWMluinkuW6pu+8iOWQqyBgMGDvvInnmoTlvKfmrrXml7bvvIxgUE9MWWAgKyDmjIfku6QK5b2i5byP5pu056iz44CCCgrkuZ/lj6/ku6XmlbTkvZPlhpnmiJDkuIvpnaLkuKTnp40qKuS4juS4iui/sOaMh+S7pOW6j+WIl+S6kuaWpSoq55qE54us56uL5b2i5oCB77yaCi0gYFsiUiIsIHgsIHksIHdpZHRoLCBoZWlnaHQsIHJvdCwgY29ybmVyUmFkaXVzXWAg55+p5b2i77yIeC95IOS4uuW3puS4iuinku+8iQogIOKAlOKAlCDlhbEgKio3IOS4quWFg+e0oCoq77yM5pyr5L2N5pivKirlnIbop5LljYrlvoQqKu+8iCoq5LiN5pivKiogMi4wIOaWh+aho+WGmeeahCBgaXNDQ1dgIC8gYHJvdW5kYO+8ieOAggogIOe8lueggeS4uiBgWydSJywgeCoxMCwgeSoxMCwgdyoxMCwgaCoxMCwgcm90wrAsIHJhZGl1cyoxMF1g77yb6Kej56CB5pe2IGBjb3JuZXJSYWRpdXMgPSBpbmZvWzZdIC8gMTBg44CCCi0gYFsiQ0lSQ0xFIiwgY3gsIGN5LCByXWAg5pW05ZyG77yIKirmsqHmnIkqKiAyLjAg5paH5qGj6YeM55qEIGBpc0NDV2Ag5pyr5L2N5Y+C5pWw77yJCgrimqDvuI8gKirlkITlm77lhYPlr7nov5nkuKTnp43ni6znq4vlvaLmgIHnmoTmlK/mjIHpnaLlubbkuI3kuIDoh7QqKu+8jOS7peWQhOWtl+auteiHquW3seeahOivtOaYjuS4uuWHhgrvvIjkvovlpoLms6rmu7TjgIHlpJrovrnlvaLnhIrnm5jpg73kuI3mlK/mjIEgYFsiUiIsIOKApl1g77yJ44CCCgrlnZDmoIfkuI7plb/luqbljZXkvY3lkIwgUENCIOWfn++8mioqMSBtaWwqKu+8iOingSBgVFBjYkJhc2Vg77yJ44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1wY2Itc2luZ2xlLXBvbHlnb24uanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LXBjYi1zaW5nbGUtcG9seWdvbi5tZCkKCg==
+# TPcbSinglePolygon
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+PCB 单多边形
+
+⚠️ **本类型不是图元、不占任何一行数据**——它是 `BOARD` / `POLY` / `FILL` / `REGION` /
+`POUR` / `IMAGE` / `TEARDROP` 等图元的**路径字段的类型**。盘上并不存在「一条
+[TPcbSinglePolygon](./t-pcb-single-polygon.md) 记录」，读到 `path` 时按下面的结构解释即可。
+
+**定义**：一条**首尾重合、不间断的线**所描述的区域。首尾接近时读写端会自动闭合。
+
+⚠️ **但「自动闭合」是有条件的，闭合型图元不闭合时会整条丢弃**：`POUR` / `REGION` /
+`TEARDROP` / `PROHIBITAREA` / `SLOT` / `FPC_STIFFENER` / `D3_*` 这类**要求闭合**的图元，
+若 path 首尾相距较远（内部判定约 `0.1` mil 以上）、或形状无法闭合（如只有两段直线），
+读盘会**整条丢弃**该图元（不报错）。只有首尾足够接近（约 `0.1` mil 内）才自动闭合。
+普通层的 `POLY` 不要求闭合，不受此限（但落在板框层 `SHEETFRAME` 时同样要求闭合）。
+
+【设计动机】SVG 的 `path` 是对多边形很好的抽象，但 PCB 用不到其中的相对坐标等能力，
+且有条件设计一种**更容易解析**的形式，所以仿造 SVG path 造了这一套表达。
+本体系内 `POLY` / `REGION` / `POUR` 三者**支持互相转换**
+（`POLY` 保留「绘制时连续的一条线」的概念，正是为了这种互转）。
+
+【线格式】扁平数组。**前两个数字是起点坐标**，其后是「指令名 + 该指令参数」的重复序列：
+- `L` 直线：`x y L x y x y ...`，各点依次直线相连
+- `ARC` 圆弧：`startX startY ARC angle endX endY`（angle 逆时针为正、顺时针为负）
+- `CARC` 中心圆弧：`startX startY CARC angle endX endY`
+- `C` 三阶贝塞尔：`x1 y1 C x2 y2 x3 y3 x4 y4 ...`，四个一组为一条曲线
+
+⚠️ **`C` 的支持面比另外三个窄**：轮廓解码器（各 `*Decode` 走的
+`parseShapeModel` → 指令循环）**只认 `L` / `ARC` / `CARC`**，遇到 `C` 直接抛错；
+只有走 `ParsePath` 的路径（如焊盘）才解得了 `C`。
+写 `C` 之前请确认目标图元的那条解析路径支持它。
+
+⚠️ **`ARC` / `CARC` 指令的 `angle` 容差比独立 `ARC` 记录宽**：指令循环里 `angle` 为 0（或 ±360）
+时该弧段被**静默跳过**（起点仍推进到终点），**整条 `POLY` 保留、不报错**；而本域的独立 `ARC`
+记录（[TPcbArc](../PCB/arc.md)）遇同样角度会被**整条丢弃**。要表达退化角度（含 `0`）的弧段时，`POLY` + 指令
+形式更稳。
+
+也可以整体写成下面两种**与上述指令序列互斥**的独立形态：
+- `["R", x, y, width, height, rot, cornerRadius]` 矩形（x/y 为左上角）
+  —— 共 **7 个元素**，末位是**圆角半径**（**不是** 2.0 文档写的 `isCCW` / `round`）。
+  编码为 `['R', x*10, y*10, w*10, h*10, rot°, radius*10]`；解码时 `cornerRadius = info[6] / 10`。
+- `["CIRCLE", cx, cy, r]` 整圆（**没有** 2.0 文档里的 `isCCW` 末位参数）
+
+⚠️ **各图元对这两种独立形态的支持面并不一致**，以各字段自己的说明为准
+（例如泪滴、多边形焊盘都不支持 `["R", …]`）。
+
+坐标与长度单位同 PCB 域：**1 mil**（见 `TPcbBase`）。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-single-polygon.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-pcb-single-polygon.md)
+

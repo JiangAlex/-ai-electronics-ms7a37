@@ -1,1 +1,260 @@
-IyBEYXRhc2hlZXQg5YWo5Z+f5YWx55So5bqr6YG356e75aCx5ZGKCgrml6XmnJ/vvJoyMDI2LTEyLTIwCuWft+ihjOiAhe+8mlBN77yIb3JnYXJjaC1wbe+8iQrkvp3mk5rmsbrnrZbvvJpELTAwNO+8iGRhdGFzaGVldCDngrrlhajln5/lhbHnlKjos4fmupDvvInjgIFELTAwM++8iOWtmOaUvuS9jee9ruiIh+WRveWQjeimj+evhO+8iQrlsI3mh4kgYmF0b27vvJpgbXM3YTM3LWRzLW1pZ3JhdGUtMmDvvIhgbG9ncy9xdWV1ZS9yZXF1ZXN0cy9tczdhMzctZHMtbWlncmF0ZS0yLmpzb25g77yJCgotLS0KCiMjIDAuIOWft+ihjOaRmOimgQoKYGBgdGV4dArkvobmupDnq6/pu54gICAgICDvvJovaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8K55uu5qiZ5YWx55So5bqrICAgIO+8mi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9zaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvCue0ouW8leaqlCAgICAgICAg77yaL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3NoYXJlZC9yZWZlcmVuY2UvaW5kZXhlcy9kYXRhc2hlZXRzX2luZGV4Lm1kCuacrOWgseWRiiAgICAgICAg77yaL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyL2xvZ3MvdmVyaWZ5L3FhL2RzX21pZ3JhdGlvbl9yZXBvcnQubWQKCuacieaViOW3suaQrCAgICAgIO+8mjMyIOWAi+aqlOahiO+8iDE4IOS7vSBQREYgKyAxNCDku73mloflrZfniYjvvIkK5Y676YeNICAgICAgICAgIO+8mjkg57WE77yI6KaLIMKnM++8iQrmrpjmqpTmnKrmkKwgICAgICDvvJoxMCDku73vvIjoposgwqc077yJCuaWh+Wtl+eJiOacquaQrCAgICDvvJo5IOS7ve+8iOimiyDCpzXvvIkK57Si5byV5YiX5pW4ICAgICAg77yaMzIg5YiX77yM5q+P5YiXIFNIQS0yNTYg55qG5a+m6Zqb6KiI566XCmBgYAoK6amX5pS25pa55byP77yI5YWo6YOo54K65a+m5ris77yM6Z2e5o6o6KuW77yJ77yaCgpgYGB0ZXh0CnNoYTI1NnN1bSAgICDpgJDmqpToqIjnrpfmkKzlhaXmqpToiIfkvobmupDmqpTvvIzmr5TlsI0gMzIvMzIg55u456ymCmhlYWQgLWMgNSAgICAxOCDku70gUERGIOeahueCuiAlUERGLQp0YWlsIC1jIDIwNDggMTgg5Lu9IFBERiDnmoblkKsgJSVFT0YKcGRmaW5mbyAgICAgIOe1kOani+WclueCuiAxIOmggSBBNCDntJTlkJHph48KYGBgCgotLS0KCiMjIDEuIOacieaViOW3suaQrOa4heWWru+8iDMyIOWAi+aqlOahiO+8iQoK5pCs5YWl5b6MIFNIQS0yNTYg6IiH5L6G5rqQ6YCQ5LiA55u456ym77yI5L6G5rqQ6Lev5b6R55u45bCN5qyK5aiBIHJlcG8g5qC577yJ44CCCgojIyMgMS4xIFBERu+8iDE4IOS7ve+8iQoKfCDmlrDmqpTlkI0gfCDkvobmupDot6/lvpEgfCDlpKflsI8gfCBTSEEtMjU277yI5YmNIDE2IOeivO+8iSB8IOaQrOWFpeW+jOS4gOiHtCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfAp8IGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtc2VyaWVzX3YyLjIucGRmIHwgMDFfcmVzZWFyY2gvZHJhZnRzL2VzcDMyczNfZGF0YXNoZWV0X2VuLnBkZiB8IDEsMDk4LDExNSB8IDJkNWE3Y2I3ZmQ1NTlkOGQgfCDmmK8gfAp8IGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtd3Jvb20tMV93cm9vbS0xdS5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3Jvb20xLnBkZiB8IDEsMjgwLDUwMSB8IDI3ZDcxOTcxZGEwN2MyODAgfCDmmK8gfAp8IGhhcmR3YXJlX2d1aWRlbGluZV9lc3ByZXNzaWZfZXNwMzItczNfaHdfZ3VpZGVsaW5lcy5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvZXNwMzItczNfaHdfZ3VpZGVsaW5lcy5wZGYgfCAxLDU2NCw2NjAgfCBmMmQyNGE1ODczMzMwN2JhIHwg5pivIHwKfCBkYXRhc2hlZXRfZXRhX2V0YTYwOTgucGRmIHwgMDFfcmVzZWFyY2gvZHJhZnRzL2V0YTYwOTgucGRmIHwgNTQ3LDkzMiB8IDI3YzM1MmVlZWZkMzAyYmIgfCDmmK8gfAp8IGRhdGFzaGVldF90aV90cHM2MzAyMC5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvdHBzNjMwMjAucGRmIHwgMSw4NTUsMjQ0IHwgZDExNzc3M2JiNzM3MGZkNyB8IOaYryB8CnwgZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4LnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9tYXgxNzA0OC5wZGYgfCAxLDEwOSwyNjcgfCA3MGRjOGVlZjBlMDEyMjc2IHwg5pivIHwKfCBkYXRhc2hlZXRfbXVyYXRhX2MwMmUyMV9tbGNjLWdlbmVyYWwucGRmIHwgMDFfcmVzZWFyY2gvZHJhZnRzL2dybTIxXzIyNi5wZGYgfCAxMCw3NjQsMDE2IHwgOWE4YTg5Y2Q3MzBiYTFiMSB8IOaYryB8CnwgZGF0YXNoZWV0X3NhbXN1bmdfY2wxMGEyMjZtcDhucm5jLnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9jbDEwYTIyNm1wLnBkZiB8IDEsNDEwLDU2NCB8IDg0MDQ5NWQ0ZWViZmFjZWQgfCDmmK8gfAp8IGRhdGFzaGVldF9zYW1zdW5nX21sY2NfcHJvZHVjdF9tYW51YWxfMjAxNC5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvc2Ftc3VuZ19jbDEwYTIyNi5wZGYgfCA3LDg1Niw0MDMgfCA5NmJhZWJlNGJkMGNlMzYzIHwg5pivIHwKfCBkYXRhc2hlZXRfZ29vZGl4X2d0OTExLnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9ndDkxMS5wZGYgfCAxLDYzNCwzMDEgfCAyMjdkMjQwZWI0MzQ0YTY0MyB8IOaYryB8CnwgZGF0YXNoZWV0X2xja2VsZWNfbGNrLXRmLTExMGh4eHh4MDktd2xnLnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy90ZjFfbGNrZS5wZGYgfCAxNjgsNTE0IHwgZjQ3NjAxODg3MmZhZWJiYiB8IOaYryB8CnwgZGF0YXNoZWV0X3RpX3RwZDJlMnUwNl9yZXYtYy5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvdHBkMmUydTA2LnBkZiB8IDc4NSw5MjkgfCBhMTMzYjg2ZWEzZDNjM2QzIHwg5pivIHwKfCBkYXRhc2hlZXRfdHhfc243NGx2YzJ0NDUucGRmIHwgMDFfcmVzZWFyY2gvZHJhZnRzL3NuNzRsdmMydDQ1LnBkZiB8IDEsNzA4LDk2OSB8IGU4Zjc1ZTgyMGIwOTc2NjMgfCDmmK8gfAp8IGRhdGFzaGVldF9jb2lsY3JhZnRfeGZsNDAyMC5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMveGZsNDAyMC5wZGYgfCAyMzIsNzUzIHwgNmRjYTkxNWFjMWRhYTQ3MiB8IOaYryB8CnwgaW50ZWdyYXRpb25fbWFudWFsX3F1ZWN0ZWxfcWwzMzAxbF9yMS5wZGYgfCAwMF9yZXF1aXJlbWVudHMvcWwzMzAxbF9yZWYvUUwzMzAxTF9pbnRlZ3JhdGlvbl9tYW51YWwucGRmIHwgMiwyNTEsMzkyIHwgOWEzYTFlNjUwMGVlNTNmYyB8IOaYryB8CnwgZGF0YXNoZWV0X3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44LnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy93czI4X3NjaC5wZGYgfCA4MzYsODQ1IHwgZmY5Yjg0MmI4MjU0ZTQwNCB8IOaYryB8CnwgbWVjaGFuaWNhbF9kcmF3aW5nX3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44X3N0cnVjdHVyZS5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3MyOF8yZC5wZGYgfCAxOTYsNTcwIHwgMTUxOTU1MzBhY2VkMjIxOCB8IOaYryB8CnwgbWVjaGFuaWNhbF9kcmF3aW5nX2w1X2ZwY18yMHBpbl8wLjVtbS5wZGYgfCAwMV9yZXNlYXJjaC9kcmFmdHMvbDVfZnBjLnBkZiB8IDMzNSw3MjUgfCBhYTNjN2I0ZGRlM2E1NjI3IHwg5pivIHwKCiMjIyAxLjIg5paH5a2X54mI77yIMTQg5Lu977yJCgp8IOaWsOaqlOWQjSB8IOS+hua6kOi3r+W+kSB8IOWkp+WwjyB8IFNIQS0yNTbvvIjliY0gMTYg56K877yJIHwg5pCs5YWl5b6M5LiA6Ie0IHwKfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgZGF0YXNoZWV0X2V0YV9ldGE2MDk4LnR4dCB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9ldGE2MDk4LnR4dCB8IDIyLDQ0MiB8IDUxMzI3NTg2ZTE1NTZjYzUgfCDmmK8gfAp8IGRhdGFzaGVldF90aV90cHM2MzAyMC50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvdHBzNjMwMjAudHh0IHwgMTMxLDM1MSB8IDlmNDkxYmI2ZTdlZGEyYWQgfCDmmK8gfAp8IGRhdGFzaGVldF9hbmFsb2ctZGV2aWNlc19tYXgxNzA0OC50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvbWF4MTcwNDgudHh0IHwgMTAwLDgzMCB8IGRhMTEyYTFjOGE4OWI3NDMgfCDmmK8gfAp8IGRhdGFzaGVldF9tdXJhdGFfYzAyZTIxX21sY2MtZ2VuZXJhbC50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvZ3JtMjFfMjI2LnR4dCB8IDMsMTkxLDEyNiB8IDkxNjc2NDNlMzU4OWMzOTkgfCDmmK8gfAp8IGRhdGFzaGVldF9zYW1zdW5nX2NsMTBhMjI2bXA4bnJuYy50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvY2wxMGEyMjZtcC50eHQgfCA2Nyw4MDMgfCBmNTM3NGE2N2RlYjNhMDM4IHwg5pivIHwKfCBkYXRhc2hlZXRfc2Ftc3VuZ19tbGNjX3Byb2R1Y3RfbWFudWFsXzIwMTQudHh0IHwgMDFfcmVzZWFyY2gvZHJhZnRzL3NhbXN1bmdfY2wxMGEyMjYudHh0IHwgNDU2LDg4NCB8IDY2NmEzZWYxMzUwZWJlZDlkIHwg5pivIHwKfCBkYXRhc2hlZXRfZ29vZGl4X2d0OTExLnR4dCB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9ndDkxMS50eHQgfCA5MSwxODUgfCAxYWExOTYzOWRiNDQyOTVjIHwg5pivIHwKfCBkYXRhc2hlZXRfbGNrZWxlY19sY2stdGYtMTEwaHh4eHgwOS13bGcudHh0IHwgMDFfcmVzZWFyY2gvZHJhZnRzL3RmMV9sY2tlLnR4dCB8IDMsMDU4IHwgZmMyYmFlYzVlM2Q0Mjk0NCB8IOaYryB8CnwgZGF0YXNoZWV0X3RpX3RwZDJlMnUwNl9yZXYtYy50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvdHBkMmUydTA2LnR4dCB8IDczLDQ3OSB8IGM3ZjQ0ZGNmMTJkMGFiNjAgfCDmmK8gfAp8IGRhdGFzaGVldF90eF9zbjc0bHZjMnQ0NS50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvc243NGx2YzJ0NDUudHh0IHwgMTM4LDk5MCB8IGIyNGU1MTRjYjY2YjVlZDQ0IHwg5pivIHwKfCBkYXRhc2hlZXRfY29pbGNyYWZ0X3hmbDQwMjAudHh0IHwgMDFfcmVzZWFyY2gvZHJhZnRzL3hmbDQwMjAudHh0IHwgMTgsNTM1IHwgZTZhMjZmM2RlODAyNzg2NiB8IOaYryB8CnwgaW50ZWdyYXRpb25fbWFudWFsX3F1ZWN0ZWxfcWwzMzAxbF9yMS50eHQgfCAwMF9yZXF1aXJlbWVudHMvcWwzMzAxbF9yZWYvUUwzMzAxTF9pbnRlZ3JhdGlvbl9tYW51YWwudHh0IHwgMjIsMzEyIHwgZmIzZGJmMzllZWU2NGQzMCB8IOaYryB8CnwgZGF0YXNoZWV0X3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44LnR4dCB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy93czI4X3NjaC50eHQgfCAzNzIsMTA5IHwgZDBmZDRjOTI3Y2NhNTEwNyB8IOaYryB8CnwgbWVjaGFuaWNhbF9kcmF3aW5nX2w1X2ZwY18yMHBpbl8wLjVtbS50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvbDVfZnBjLnR4dCB8IDExLDM5MiB8IDNkM2UyOGFlZjM4ZGMxOTEgfCDmmK8gfAoKLS0tCgojIyAyLiBQREYg5pyJ5pWI5oCn5Yik5a6a77yI5a+m5ris77yJCgpgYGB0ZXh0CuaqlOWQjSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOmWi+mgrSAgICAgICUlRU9GCmRhdGFzaGVldF9hbmFsb2ctZGV2aWNlc19tYXgxNzA0OC5wZGYgICAgICAgICAgICAgICAgICAgICAgICAgICVQREYtICAgICDmnIkKZGF0YXNoZWV0X2NvaWxjcmFmdF94Zmw0MDIwLnBkZiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQpkYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXNlcmllc192Mi4yLnBkZiAgICAgICAgICAgICAgICAgICAlUERGLSAgICAg5pyJCmRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtd3Jvb20tMV93cm9vbS0xdS5wZGYgICAgICAgICAgICAgICVQREYtICAgICDmnIkKZGF0YXNoZWV0X2V0YV9ldGE2MDk4LnBkZiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQpkYXRhc2hlZXRfZ29vZGl4X2d0OTExLnBkZiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICVQREYtICAgICDmnIkKZGF0YXNoZWV0X2xja2VsZWNfbGNrLXRmLTExMGh4eHh4MDktd2xnLnBkZiAgICAgICAgICAgICAgICAgICAlUERGLSAgICAg5pyJCmRhdGFzaGVldF9tdXJhdGFfYzAyZTIxX21sY2MtZ2VuZXJhbC5wZGYgICAgICAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQpkYXRhc2hlZXRfc2Ftc3VuZ19jbDEwYTIyNm1wOG5ybmMucGRmICAgICAgICAgICAgICAgICAgICAgICAgICAlUERGLSAgICAg5pyJCmRhdGFzaGVldF9zYW1zdW5nX21sY2NfcHJvZHVjdF9tYW51YWxfMjAxNC5wZGYgICAgICAgICAgICAgICAgICVQREYtICAgICDmnIkKZGF0YXNoZWV0X3RpX3RwZDJlMnUwNl9yZXYtYy5wZGYgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQpkYXRhc2hlZXRfdGlfdHBzNjMwMjAucGRmICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAlUERGLSAgICAg5pyJCmRhdGFzaGVldF90eF9zbjc0bHZjMnQ0NS5wZGYgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICVQREYtICAgICDmnIkKZGF0YXNoZWV0X3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44LnBkZiAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQpoYXJkd2FyZV9ndWlkZWxpbmVfZXNwcmVzc2lmX2VzcDMyLXMzX2h3X2d1aWRlbGluZXMucGRmICAgICAgICAlUERGLSAgICAg5pyJCmludGVncmF0aW9uX21hbnVhbF9xdWVjdGVsX3FsMzMwMWxfcjEucGRmICAgICAgICAgICAgICAgICAgICAgJVBERi0gICAgIOaciQptZWNoYW5pY2FsX2RyYXdpbmdfbDVfZnBjXzIwcGluXzAuNW1tLnBkZiAgICAgICAgICAgICAgICAgICAgICAlUERGLSAgICAg5pyJCm1lY2hhbmljYWxfZHJhd2luZ193YXZlc2hhcmVfLi4uX3N0cnVjdHVyZS5wZGYgICAgICAgICAgICAgICAgICVQREYtICAgICDmnIkKYGBgCgoxOC8xOCDnmobngrrnnJ8gUERG77yM54ShIEhUTUwg5q6Y5qqU5re35YWl44CCCgotLS0KCiMjIDMuIOWOu+mHjeWwjeeFp+ihqO+8iDkg57WE77yJCgrlkIzkuIDku73mlofku7blnKjkvobmupDnq6/lrZjlnKjlpJrlgIvlia/mnKzvvIzlg4Xkv53nlZnkuIDku73kuKblpZfnlKggRC0wMDMg5ZG95ZCN44CCCgp8IOS/neeVmSB8IOWOu+mHjeaOiSB8IOWFseWQjCBTSEEtMjU277yI5YmNIDE2IOeivO+8iSB8IOiqquaYjiB8CnwtLS18LS0tfC0tLXwtLS18CnwgZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX3dyb29tLTF1LnBkZiB8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9lc3AzMi1zMy13cm9vbS0xX3dyb29tLTF1X2RhdGFzaGVldF9lbi5wZGYgfCAyN2Q3MTk3MWRhMDdjMjgwIHwg5ZCM5qqU5YWp5ZCNIHwKfCBkYXRhc2hlZXRfd2F2ZXNoYXJlX2VzcDMyLXMzLXRvdWNoLWxjZC0yLjgucGRmIHwgMDBfcmVxdWlyZW1lbnRzL3dhdmVzaGFyZV9yZWYvRVNQMzItUzMtVG91Y2gtTENELTIuOC5wZGYgfCBmZjliODQyYjgyNTRlNDA0IHwg5bCI5qGIIGRyYWZ0cyDoiIcgd2F2ZXNoYXJlX3JlZiDlkITkuIDku70gfAp8IG1lY2hhbmljYWxfZHJhd2luZ193YXZlc2hhcmVfLi4uX3N0cnVjdHVyZS5wZGYgfCAwMF9yZXF1aXJlbWVudHMvd2F2ZXNoYXJlX3JlZi9FU1AzMi1TMy1Ub3VjaC1MQ0QtMi44X3N0cnVjdHVyZS5wZGYgfCAxNTE5NTUzMGFjZWQyMjE4IHwg5ZCM5LiKIHwKfCBkYXRhc2hlZXRfc2Ftc3VuZ19tbGNjX3Byb2R1Y3RfbWFudWFsXzIwMTQudHh0IHwgMDFfcmVzZWFyY2gvZHJhZnRzL3NhbXN1bmdfc3BlYy50eHQgfCA2NjZhM2VmMTM1MGViZWQ5ZCB8IOWQjOaqlOWFqeWQjSB8CnwgaW50ZWdyYXRpb25fbWFudWFsX3F1ZWN0ZWxfcWwzMzAxbF9yMS50eHQgfCAwMF9yZXF1aXJlbWVudHMvcWwzMzAxbF9yZWYvcS50eHQgfCBmYjNkYmYzOWVlZTY0ZDMwIHwg5ZCM5qqU5YWp5ZCNIHwKfCBkYXRhc2hlZXRfd2F2ZXNoYXJlX2VzcDMyLXMzLXRvdWNoLWxjZC0yLjgudHh0IHwgMDBfcmVxdWlyZW1lbnRzL3dhdmVzaGFyZV9yZWYvd3MudHh0IHwgZDBmZDRjOTI3Y2NhNTEwNyB8IHdzLnR4dO+8j3dzX3BkZi50eHTvvI93c19sYXlvdXQudHh0IOS4ieS7veWQjCBoYXNoIHwKfCDlkIzkuIogfCAwMF9yZXF1aXJlbWVudHMvd2F2ZXNoYXJlX3JlZi93c19wZGYudHh0IHwgZDBmZDRjOTI3Y2NhNTEwNyB8IOWQjOS4iiB8Cnwg5ZCM5LiKIHwgMDBfcmVxdWlyZW1lbnRzL3dhdmVzaGFyZV9yZWYvd3NfbGF5b3V0LnR4dCB8IGQwZmQ0YzkyN2NjYTUxMDcgfCDlkIzkuIogfAp8IGRhdGFzaGVldF93YXZlc2hhcmVfZXNwMzItczMtdG91Y2gtbGNkLTIuOC50eHQgfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3MyOF9zY2gudHh0IHwgZDBmZDRjOTI3Y2NhNTEwNyB8IOiIh+S4iumdouWbm+S7veWQjCBoYXNoIHwKCi0tLQoKIyMgNC4g5q6Y5qqU5riF5Zau77yIMTAg5Lu977yM5pyq5pCs44CB5pyq5Yiq77yJCgrlhajpg6jkvY3mlrzmrIrlqIEgcmVwb++8jOS+nSBELTAwNO+8j+asiumZkOimj+WumiBQTSDlj6rog73oroDkuI3og73lr6vvvIzmlYXlg4XoqJjpjITjgIIK6JmV572u5LiA5b6L54K644CM5LiN5pCs5LiN5Yiq77yM5YOF6KiY6YyE44CN44CCCgp8IOS+hua6kOi3r+W+kSB8IOWkp+WwjyB8IFNIQS0yNTbvvIjliY0gMTYg56K877yJIHwg5Yik5a6a5Y6f5ZugIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3VydGhfNjkzMDcxMDEwODExLnBkZiB8IDQzMyB8IDk3MmJkOGFiNDZhZGQzZjUgfCBIVE1M44CMQWNjZXNzIERlbmllZOOAjSB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2NsMTBhMjI2bXEucGRmIHwgMTMsODkzIHwgNzZjOTdhNGRjMDkzZTQyNCB8IEhUTUzjgIxBY2Nlc3MgdG8gdGhpcyBwYWdlIGhhcyBiZWVuIGRlbmllZOOAjSB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2RnX3BkZl90cnkucGRmIHwgNCw4MDggfCAxNjMyZmE3MzFhMDVkMjMwIHwgV2F5YmFjayBNYWNoaW5lIEhUTUwgfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9kZ190cnkucGRmIHwgMTUsNDI5IHwgZjg3MTg0YmNjMzg0OTRhYyB8IEVzcHJlc3NpZiDntrLnq5kgSFRNTCDpppbpoIEgfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9kZ190cnkzLnBkZiB8IDE1LDQyOSB8IGY4NzE4NGJjYzM4NDk0YWMgfCDoiIcgZGdfdHJ5LnBkZiDlkIwgaGFzaCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2VzcDMyLXMzLXdyb29tLTFfZGF0YXNoZWV0LnBkZiB8IDE1LDQyOSB8IGY4NzE4NGJjYzM4NDk0YWMgfCDlkIwgaGFzaCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL19od19sYXRlc3QucGRmIHwgMTUsNDI5IHwgZjg3MTg0YmNjMzg0OTRhYyB8IOWQjCBoYXNoIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZGdfd2IucGRmIHwgNCw1MTEgfCA5YjVmN2I0Y2EwNDg3Yjk1IHwgZ3ppcCDlo5PnuK7nmoQgSFRNTCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2VzcDMyczNfaHdfZGcucGRmIHwgMTUsNTEwIHwgOTNiZDkzNjkzNzJmNmRhNiB8IEhUTUzvvIjmnInmlYjniYjmnKzlt7LmnInvvIkgfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9od19kZy5wZGYgfCA0MDAgfCAyMThjNGY4ZDJlZjI1MzYyIHwgUzMgNDA0IE5vU3VjaEtleSB8CgrmnInmlYjlsI3mh4nniYjmnKzlt7LmjqHnlKjvvJoKCnwg5q6Y5qqUIHwg5pyJ5pWI5pu/5Luj77yI5bey5pCs5YWl5YWx55So5bqr77yJIHwKfC0tLXwtLS18CnwgZGdfdHJ5LnBkZiAvIGRnX3RyeTMucGRmIC8gZXNwMzItczMtd3Jvb20tMV9kYXRhc2hlZXQucGRmIC8gX2h3X2xhdGVzdC5wZGYgfCBkYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXdyb29tLTFfd3Jvb20tMXUucGRmIHwKfCBlc3AzMnMzX2h3X2RnLnBkZiAvIGh3X2RnLnBkZiB8IGhhcmR3YXJlX2d1aWRlbGluZV9lc3ByZXNzaWZfZXNwMzItczNfaHdfZ3VpZGVsaW5lcy5wZGYgfAp8IGNsMTBhMjI2bXEucGRmIHwgZGF0YXNoZWV0X3NhbXN1bmdfY2wxMGEyMjZtcDhucm5jLnBkZu+8iFNhbXN1bmcgMDYwMyAyMiDCtUYgMTAgViDlj4PogIPmlpnomZ/vvIkgfAp8IHd1cnRoXzY5MzA3MTAxMDgxMS5wZGYgfCDnhKHvvIjmnKzluqvnhKEgV3VydGggNjkzMDcxMDEwODExIOeahOacieaViOaWh+S7tu+8jOWIl+WFpSBzb3VyY2luZ19nYXBzIOWPpuihjOiZleeQhu+8iSB8CgotLS0KCiMjIDUuIOaWh+Wtl+eJiOacquaQrOa4heWWru+8iDkg5Lu977yJCgp8IOS+hua6kOi3r+W+kSB8IOWkp+WwjyB8IFNIQS0yNTbvvIjliY0gMTYg56K877yJIHwg5pyq5pCs5Y6f5ZugIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAwMF9yZXF1aXJlbWVudHMvd2F2ZXNoYXJlX3JlZi93c19zdHJ1Y3QudHh0IHwgMSB8IGVmNmNiZDIxNjFlYWVhNzkgfCDntJQgZm9ybSBmZWVk77yM54Sh5paH5a2X5YWn5a6577yb5bCN5oeJIFBERiDngrrntJTlkJHph4/lnJYgfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9kZ190cnkudHh0IHwgMTUsNDI5IHwgZjg3MTg0YmNjMzg0OTRhYyB8IOWFp+WuueeCuiBFc3ByZXNzaWYgSFRNTO+8jOmdnuaWh+Wtl+WxpCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2RnX3BjYi50eHQgfCAyMCwzNDQgfCA3MmY4NDBiOTE3NzZiYzUyIHwgUENCIGtlZXAtb3V0IOaKk+WPluethuiomO+8jOmdniBkYXRhc2hlZXQg5paH5a2X5bGkIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZHMudHh0IHwgMjM2LDcyMiB8IDRlYTJjMTM2N2EzNjVhMDcgfCDoiIcgd3Jvb20xLnR4dO+8j3dyb29tMV9leHQudHh0IOWQjCBoYXNo77yM6Z2e5pys5bqrIFBERiDphY3lsI0gfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9lc3AzMnMzX2RzLnR4dCB8IDI3OSwxNDkgfCBjMDY0MTI4NmIzMzUxNTY5IHwgRVNQMzItUzMgZGF0YXNoZWV0IOeahOWPpuS4gOeJiOaWh+Wtl+WxpO+8jOiIh+W3suaQrCBQREYg5LiN5bCN5oeJIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3Jvb20xLnR4dCB8IDIzNiw3MjIgfCA0ZWEyYzEzNjdhMzY1YTA3IHwg6KaLIGRzLnR4dCDoqqrmmI4gfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy93cm9vbTFfZXh0LnR4dCB8IDIzNiw3MjIgfCA0ZWEyYzEzNjdhMzY1YTA3IHwg6KaLIGRzLnR4dCDoqqrmmI4gfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9ody50eHQgfCAxODIsODU5IHwgMjIyMWE0NzI1OGY4NWUzZSB8IEhXIGd1aWRlbGluZSDnmoTlj6bkuIDniYjmloflrZflsaTvvIzoiIflt7LmkKwgUERGIOS4jeWwjeaHiSB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL3N0Nzc4OXQzLnR4dCB8IDk2OSwzNjQgfCA2YzYxMGE3MmJjYTNhZjRjIHwgU1Q3Nzg5VDMg6J6i5bmVIElDIOaWh+Wtl+WxpO+8jOWwmuacquacieWwjeaHiSBQREYg5pCs5YWlIHwKCi0tLQoKIyMgNi4g57Si5byV5qqUCgpgYGB0ZXh0Cui3r+W+ke+8mi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9zaGFyZWQvcmVmZXJlbmNlL2luZGV4ZXMvZGF0YXNoZWV0c19pbmRleC5tZArlpKflsI/vvJoxMywxODEgYnl0ZXPvvIjkv67mraPntbHoqIjlvozvvIkK5YiX5pW477yaMzIg5YiX77yI5q+P5YCL5qqU5qGI5LiA5YiX77yJCmBgYAoK5q+P5YiX5qyE5L2N5L6dIEQtMDAz77yaCgpgYGB0ZXh0CuaWmeiZnyB8IOaqlOWQjSB8IOmhnuWeiyB8IOS+m+aHieWVhiB8IOeJiOacrO+8j+S4i+i8ieaXpeacnyB8IOS+hua6kOe2suWdgCB8IFNIQS0yNTYgfCDnlKjpgJQKYGBgCgrpqZforYnvvIjlr6bmuKzvvInvvJoKCmBgYHRleHQK6YCQ5LiA5q+U5bCN5YWx55So5bqrIDMyIOWAi+aqlOahiOeahCBzaGEyNTZzdW0g5piv5ZCm5Ye654++5Zyo57Si5byV5LitIOKGkiBtaXNzaW5nPTAKYGBgCgrkvobmupDntrLlnYDmrITkvY3nhKHnlZnnqbrvvJoKCi0g5Y+v6L+95rqv77yINSDku73vvIzkvoboh6ogSFRNTCDpoIHpnaLkuK3nmoTlr6bpmpvpgKPntZDvvInvvJpFc3ByZXNzaWYgMyDku73jgIFXYXZlc2hhcmUgMiDku70KLSDkuI3lj6/ov73muq/vvIjlhbbppJjvvInvvJrmmI7lr6vjgIzmnKrov73muq/vvIhSRCDmipPlj5bvvIzljp/lp4sgVVJMIOacquiomOmMhO+8ieOAjQoKLS0tCgojIyA3LiDoiIcgYmF0b24g54uA5oWL55qE5beu55Ww77yI6Kqg5a+m5o+t6Zyy77yJCgpgYGB0ZXh0CmJhdG9uIG1zN2EzNy1kcy1taWdyYXRlLTIg54uA5oWL77yad2FpdGluZ19vd25lcgpiYXRvbiByY++8mjEyNQpiYXRvbiBwcm9kdWNlZO+8mltdCmBgYAoKUkQgYmF0b24g5YGc5Zyo5ZOq6KOh77yaCgpgYGB0ZXh0ClsyMzoyNDowN10g4pqgIOetieW+heaJueWHhu+8mmNkIC4uLi8wMV9yZXNlYXJjaC9kcmFmdHMgJiYgZm9yIGYgaW4gKi5odG1sOyBkbyByPSQoZ3JlcCAtb0UgJ2h0dHBzPzovLy4uLlwucGRmJyAuLi4pClsyMzoyODo0Ml0gcnVuLmNhbmNlbGxlZApgYGAKCuWug+aDs+Wft+ihjOeahOaYr+OAjOWcqCBIVE1MIOaumOaqlOS4reWPjeafpeWOn+WniyBQREYg5LiL6LyJ57ay5Z2A44CN77yM55So5L6G5oqK5q6Y5qqU6YeN5paw5oqT5oiQ5pyJ5pWIIFBERuOAggoK6ICB6ZeGIDIwMjYtMTItMjAg5oyH56S644CM5om55YeG5ZG95LukIOKGkiDlkKbmsbrjgI3jgILlr6bmuKzln7fooYzvvJoKCmBgYHRleHQKcHl0aG9uMyB0b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IGFwcHJvdmUgLS1jaG9pY2UgZGVueQrihpIg55uu5YmN5rKS5pyJ562J5b6F5om55YeG55qE5oyH5LukCmBgYAoK5Y6f5Zug77ya6KmyIGJhdG9uIOeahCBhcHByb3ZhbCDlt7LlnKggMjcwIHMg6YC+5pmC5b6M6KKr6Ieq5YuV5Lit5q2i77yIcmMgMTI177yJ77yM5L2H5YiX5Lit5rKS5pyJ5b6F5om55YeG55qE6aCF55uu5Y+v5ZCm5rG644CC6Kmy5ZG95Luk5pys6Lqr5Lmf6LaF5Ye6IGJhdG9uIOaOiOasiuevhOWcjeKAlOKAlGJhdG9uIHByb21wdCDmmI7lr6vjgIzkuI3lvpfoh6rooYzpgKPntrLkuIvovInjgI3vvIzkvYboqbLlkb3ku6TnmoTnm67nmoTmraPmmK/mib7kuIvovInntrLlnYDvvIxSRCDooYzngrroiIcgYmF0b24g57SE5p2f5LqS55u455+b55u+77yM5Zug5q2k5LiN5oeJ54Wn5Y6f5qij6YeN6LeR44CCCgrmnKzloLHlkYrnmoTos4fmlpnpnaLmiJDmnpznlLEgUE0g55u05o6l5a6M5oiQ77yI5pCs6YGL5bey5pa85YWI5YmN5a6M5oiQ77yM5pys5qyh6KOc6b2KIGhhc2gg6KiI566X44CB57Si5byV44CB5aCx5ZGK6IiHIERCIOWbnuWhq++8ie+8jOacqumHjei3keipsiBiYXRvbuOAggoKLS0tCgojIyA4LiDmnKzmrKHmlLbmloLlj6blpJbomZXnkIbnmoTkuIDpoIXllY/poYwKCuWIneasoeaQrOWFpeaZgiBgbWVjaGFuaWNhbF9kcmF3aW5nX3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44X3N0cnVjdHVyZS50eHRgIOWPquaciSAxIGJ5dGXvvIjllq7kuIAgZm9ybSBmZWVk77yJ77yM5bCN5oeJIFBERiDntpMgYHBkZnRvdGV4dGAg5oq95Y+W54K6IDAg5a2X5YWD44CBMSDpoIEgQTQg57SU5ZCR6YeP5ZyW77yM5Yik5a6a54K654Sh5a+m55So5YO55YC855qE5paH5a2X5bGk77yM5bey5pa85pys5qyh5pS25paC5Lit6Ieq5YWx55So5bqr56e76Zmk77yM5LiN5YiX54K65pyJ5pWI5paH5Lu244CC5YWx55So5bqr5qqU5qGI5pW455SxIDMzIOmZjeeCuiAzMuOAggoKLS0tCgojIyA5LiDmnKrln7fooYzkuovpoIUKCmBgYHRleHQK5pyq6YCj57ay5LiL6LyJ5Lu75L2V5qqU5qGICuacquS/ruaUueaIluWIqumZpOasiuWogSByZXBvIOWFp+S7u+S9leaqlOahiArmnKrmlLnli5UgREVDSVNJT05TLm1kCuacquiuiuabtCBQb3N0Z3JlU1FMIHNjaGVtYe+8iOWDheaWsOWiniBkb2N1bWVudHMvZGF0YXNoZWV0cyDos4fmlpnliJfvvIzoposgMDEwIG1pZ3JhdGlvbu+8iQrmnKrln7fooYwgcGlvIHJ1buOAgeacqueHkumMhOmfjOmrlApgYGAKCi0tLQoKIyMgMTAuIOmpl+aUtue1kOirlgoKYGBgdGV4dApbT0tdIOacieaViOW3suaQrCAzMiDlgIvmqpTmoYjvvIxTSEEtMjU2IOiIh+S+hua6kOmAkOS4gOebuOespu+8iDMyLzMy77yJCltPS10gMTgg5Lu9IFBERiDmqpTpoK0gJVBERi3jgIHmqpTlsL4gJSVFT0Yg5YWo6YOo6YCa6YGOCltPS10g57Si5byVIDMyIOWIl++8jOavj+WIlyBTSEEtMjU2IOeahuWvpumam+ioiOeul++8jOeEoeepuueZvQpbT0tdIOe0ouW8leiIh+WFseeUqOW6q+aqlOahiOmbhuWQiOWujOWFqOS4gOiHtO+8iG1pc3Npbmc9MO+8iQpbT0tdIOWgseWRiuaYjueiuuWNgOWIhuOAjOacieaViOW3suaQrO+8j+WOu+mHje+8j+aumOaqlOacquaQrO+8j+aWh+Wtl+eJiOacquaQrOOAjeWbm+mhngpbT0tdIOWgseWRiueEoeOAjGZha2Ugb3V0cHV044CN5oiW5Lu75L2V5L2U5L2N5YWn5a65CltPS10g5qyK5aiBIHJlcG8g5pyq6KKr5L+u5pS55oiW5Yiq6ZmkCmBgYAo=
+# Datasheet 全域共用庫遷移報告
+
+日期：2026-12-20
+執行者：PM（orgarch-pm）
+依據決策：D-004（datasheet 為全域共用資源）、D-003（存放位置與命名規範）
+對應 baton：`ms7a37-ds-migrate-2`（`logs/queue/requests/ms7a37-ds-migrate-2.json`）
+
+---
+
+## 0. 執行摘要
+
+```text
+來源端點      ：/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/
+目標共用庫    ：/home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/
+索引檔        ：/home/alex_chiang/ai-electronics-ms7a37/shared/reference/indexes/datasheets_index.md
+本報告        ：/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/logs/verify/qa/ds_migration_report.md
+
+有效已搬      ：32 個檔案（18 份 PDF + 14 份文字版）
+去重          ：9 組（見 §3）
+殘檔未搬      ：10 份（見 §4）
+文字版未搬    ：9 份（見 §5）
+索引列數      ：32 列，每列 SHA-256 皆實際計算
+```
+
+驗收方式（全部為實測，非推論）：
+
+```text
+sha256sum    逐檔計算搬入檔與來源檔，比對 32/32 相符
+head -c 5    18 份 PDF 皆為 %PDF-
+tail -c 2048 18 份 PDF 皆含 %%EOF
+pdfinfo      結構圖為 1 頁 A4 純向量
+```
+
+---
+
+## 1. 有效已搬清單（32 個檔案）
+
+搬入後 SHA-256 與來源逐一相符（來源路徑相對權威 repo 根）。
+
+### 1.1 PDF（18 份）
+
+| 新檔名 | 來源路徑 | 大小 | SHA-256（前 16 碼） | 搬入後一致 |
+|---|---|---|---|---|
+| datasheet_espressif_esp32-s3-series_v2.2.pdf | 01_research/drafts/esp32s3_datasheet_en.pdf | 1,098,115 | 2d5a7cb7fd559d8d | 是 |
+| datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf | 01_research/drafts/wroom1.pdf | 1,280,501 | 27d71971da07c280 | 是 |
+| hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf | 01_research/drafts/esp32-s3_hw_guidelines.pdf | 1,564,660 | f2d24a58733307ba | 是 |
+| datasheet_eta_eta6098.pdf | 01_research/drafts/eta6098.pdf | 547,932 | 27c352eeefd302bb | 是 |
+| datasheet_ti_tps63020.pdf | 01_research/drafts/tps63020.pdf | 1,855,244 | d117773bb7370fd7 | 是 |
+| datasheet_analog-devices_max17048.pdf | 01_research/drafts/max17048.pdf | 1,109,267 | 70dc8eef0e012276 | 是 |
+| datasheet_murata_c02e21_mlcc-general.pdf | 01_research/drafts/grm21_226.pdf | 10,764,016 | 9a8a89cd730ba1b1 | 是 |
+| datasheet_samsung_cl10a226mp8nrnc.pdf | 01_research/drafts/cl10a226mp.pdf | 1,410,564 | 840495d4eebfaced | 是 |
+| datasheet_samsung_mlcc_product_manual_2014.pdf | 01_research/drafts/samsung_cl10a226.pdf | 7,856,403 | 96baebe4bd0ce363 | 是 |
+| datasheet_goodix_gt911.pdf | 01_research/drafts/gt911.pdf | 1,634,301 | 227d240eb4344a643 | 是 |
+| datasheet_lckelec_lck-tf-110hxxxx09-wlg.pdf | 01_research/drafts/tf1_lcke.pdf | 168,514 | f476018872faebbb | 是 |
+| datasheet_ti_tpd2e2u06_rev-c.pdf | 01_research/drafts/tpd2e2u06.pdf | 785,929 | a133b86ea3d3c3d3 | 是 |
+| datasheet_tx_sn74lvc2t45.pdf | 01_research/drafts/sn74lvc2t45.pdf | 1,708,969 | e8f75e820b097663 | 是 |
+| datasheet_coilcraft_xfl4020.pdf | 01_research/drafts/xfl4020.pdf | 232,753 | 6dca915ac1daa472 | 是 |
+| integration_manual_quectel_ql3301l_r1.pdf | 00_requirements/ql3301l_ref/QL3301L_integration_manual.pdf | 2,251,392 | 9a3a1e6500ee53fc | 是 |
+| datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf | 01_research/drafts/ws28_sch.pdf | 836,845 | ff9b842b8254e404 | 是 |
+| mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.pdf | 01_research/drafts/ws28_2d.pdf | 196,570 | 15195530aced2218 | 是 |
+| mechanical_drawing_l5_fpc_20pin_0.5mm.pdf | 01_research/drafts/l5_fpc.pdf | 335,725 | aa3c7b4dde3a5627 | 是 |
+
+### 1.2 文字版（14 份）
+
+| 新檔名 | 來源路徑 | 大小 | SHA-256（前 16 碼） | 搬入後一致 |
+|---|---|---|---|---|
+| datasheet_eta_eta6098.txt | 01_research/drafts/eta6098.txt | 22,442 | 51327586e1556cc5 | 是 |
+| datasheet_ti_tps63020.txt | 01_research/drafts/tps63020.txt | 131,351 | 9f491bb6e7eda2ad | 是 |
+| datasheet_analog-devices_max17048.txt | 01_research/drafts/max17048.txt | 100,830 | da112a1c8a89b743 | 是 |
+| datasheet_murata_c02e21_mlcc-general.txt | 01_research/drafts/grm21_226.txt | 3,191,126 | 9167643e3589c399 | 是 |
+| datasheet_samsung_cl10a226mp8nrnc.txt | 01_research/drafts/cl10a226mp.txt | 67,803 | f5374a67deb3a038 | 是 |
+| datasheet_samsung_mlcc_product_manual_2014.txt | 01_research/drafts/samsung_cl10a226.txt | 456,884 | 666a3ef1350ebed9d | 是 |
+| datasheet_goodix_gt911.txt | 01_research/drafts/gt911.txt | 91,185 | 1aa19639db44295c | 是 |
+| datasheet_lckelec_lck-tf-110hxxxx09-wlg.txt | 01_research/drafts/tf1_lcke.txt | 3,058 | fc2baec5e3d42944 | 是 |
+| datasheet_ti_tpd2e2u06_rev-c.txt | 01_research/drafts/tpd2e2u06.txt | 73,479 | c7f44dcf12d0ab60 | 是 |
+| datasheet_tx_sn74lvc2t45.txt | 01_research/drafts/sn74lvc2t45.txt | 138,990 | b24e514cb66b5ed44 | 是 |
+| datasheet_coilcraft_xfl4020.txt | 01_research/drafts/xfl4020.txt | 18,535 | e6a26f3de8027866 | 是 |
+| integration_manual_quectel_ql3301l_r1.txt | 00_requirements/ql3301l_ref/QL3301L_integration_manual.txt | 22,312 | fb3dbf39eee64d30 | 是 |
+| datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt | 01_research/drafts/ws28_sch.txt | 372,109 | d0fd4c927cca5107 | 是 |
+| mechanical_drawing_l5_fpc_20pin_0.5mm.txt | 01_research/drafts/l5_fpc.txt | 11,392 | 3d3e28aef38dc191 | 是 |
+
+---
+
+## 2. PDF 有效性判定（實測）
+
+```text
+檔名                                                            開頭      %%EOF
+datasheet_analog-devices_max17048.pdf                          %PDF-     有
+datasheet_coilcraft_xfl4020.pdf                                %PDF-     有
+datasheet_espressif_esp32-s3-series_v2.2.pdf                   %PDF-     有
+datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf              %PDF-     有
+datasheet_eta_eta6098.pdf                                      %PDF-     有
+datasheet_goodix_gt911.pdf                                    %PDF-     有
+datasheet_lckelec_lck-tf-110hxxxx09-wlg.pdf                   %PDF-     有
+datasheet_murata_c02e21_mlcc-general.pdf                      %PDF-     有
+datasheet_samsung_cl10a226mp8nrnc.pdf                          %PDF-     有
+datasheet_samsung_mlcc_product_manual_2014.pdf                 %PDF-     有
+datasheet_ti_tpd2e2u06_rev-c.pdf                               %PDF-     有
+datasheet_ti_tps63020.pdf                                      %PDF-     有
+datasheet_tx_sn74lvc2t45.pdf                                   %PDF-     有
+datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf                 %PDF-     有
+hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf        %PDF-     有
+integration_manual_quectel_ql3301l_r1.pdf                     %PDF-     有
+mechanical_drawing_l5_fpc_20pin_0.5mm.pdf                      %PDF-     有
+mechanical_drawing_waveshare_..._structure.pdf                 %PDF-     有
+```
+
+18/18 皆為真 PDF，無 HTML 殘檔混入。
+
+---
+
+## 3. 去重對照表（9 組）
+
+同一份文件在來源端存在多個副本，僅保留一份並套用 D-003 命名。
+
+| 保留 | 去重掉 | 共同 SHA-256（前 16 碼） | 說明 |
+|---|---|---|---|
+| datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf | 01_research/drafts/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf | 27d71971da07c280 | 同檔兩名 |
+| datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf | 00_requirements/waveshare_ref/ESP32-S3-Touch-LCD-2.8.pdf | ff9b842b8254e404 | 專案 drafts 與 waveshare_ref 各一份 |
+| mechanical_drawing_waveshare_..._structure.pdf | 00_requirements/waveshare_ref/ESP32-S3-Touch-LCD-2.8_structure.pdf | 15195530aced2218 | 同上 |
+| datasheet_samsung_mlcc_product_manual_2014.txt | 01_research/drafts/samsung_spec.txt | 666a3ef1350ebed9d | 同檔兩名 |
+| integration_manual_quectel_ql3301l_r1.txt | 00_requirements/ql3301l_ref/q.txt | fb3dbf39eee64d30 | 同檔兩名 |
+| datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt | 00_requirements/waveshare_ref/ws.txt | d0fd4c927cca5107 | ws.txt／ws_pdf.txt／ws_layout.txt 三份同 hash |
+| 同上 | 00_requirements/waveshare_ref/ws_pdf.txt | d0fd4c927cca5107 | 同上 |
+| 同上 | 00_requirements/waveshare_ref/ws_layout.txt | d0fd4c927cca5107 | 同上 |
+| datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt | 01_research/drafts/ws28_sch.txt | d0fd4c927cca5107 | 與上面四份同 hash |
+
+---
+
+## 4. 殘檔清單（10 份，未搬、未刪）
+
+全部位於權威 repo，依 D-004／權限規定 PM 只能讀不能寫，故僅記錄。
+處置一律為「不搬不刪，僅記錄」。
+
+| 來源路徑 | 大小 | SHA-256（前 16 碼） | 判定原因 |
+|---|---|---|---|
+| 01_research/drafts/wurth_693071010811.pdf | 433 | 972bd8ab46add3f5 | HTML「Access Denied」 |
+| 01_research/drafts/cl10a226mq.pdf | 13,893 | 76c97a4dc093e424 | HTML「Access to this page has been denied」 |
+| 01_research/drafts/dg_pdf_try.pdf | 4,808 | 1632fa731a05d230 | Wayback Machine HTML |
+| 01_research/drafts/dg_try.pdf | 15,429 | f87184bcc38494ac | Espressif 網站 HTML 首頁 |
+| 01_research/drafts/dg_try3.pdf | 15,429 | f87184bcc38494ac | 與 dg_try.pdf 同 hash |
+| 01_research/drafts/esp32-s3-wroom-1_datasheet.pdf | 15,429 | f87184bcc38494ac | 同 hash |
+| 01_research/drafts/_hw_latest.pdf | 15,429 | f87184bcc38494ac | 同 hash |
+| 01_research/drafts/dg_wb.pdf | 4,511 | 9b5f7b4ca0487b95 | gzip 壓縮的 HTML |
+| 01_research/drafts/esp32s3_hw_dg.pdf | 15,510 | 93bd9369372f6da6 | HTML（有效版本已有） |
+| 01_research/drafts/hw_dg.pdf | 400 | 218c4f8d2ef25362 | S3 404 NoSuchKey |
+
+有效對應版本已採用：
+
+| 殘檔 | 有效替代（已搬入共用庫） |
+|---|---|
+| dg_try.pdf / dg_try3.pdf / esp32-s3-wroom-1_datasheet.pdf / _hw_latest.pdf | datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf |
+| esp32s3_hw_dg.pdf / hw_dg.pdf | hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf |
+| cl10a226mq.pdf | datasheet_samsung_cl10a226mp8nrnc.pdf（Samsung 0603 22 µF 10 V 參考料號） |
+| wurth_693071010811.pdf | 無（本庫無 Wurth 693071010811 的有效文件，列入 sourcing_gaps 另行處理） |
+
+---
+
+## 5. 文字版未搬清單（9 份）
+
+| 來源路徑 | 大小 | SHA-256（前 16 碼） | 未搬原因 |
+|---|---|---|---|
+| 00_requirements/waveshare_ref/ws_struct.txt | 1 | ef6cbd2161eaea79 | 純 form feed，無文字內容；對應 PDF 為純向量圖 |
+| 01_research/drafts/dg_try.txt | 15,429 | f87184bcc38494ac | 內容為 Espressif HTML，非文字層 |
+| 01_research/drafts/dg_pcb.txt | 20,344 | 72f840b91776bc52 | PCB keep-out 抓取筆記，非 datasheet 文字層 |
+| 01_research/drafts/ds.txt | 236,722 | 4ea2c1367a365a07 | 與 wroom1.txt／wroom1_ext.txt 同 hash，非本庫 PDF 配對 |
+| 01_research/drafts/esp32s3_ds.txt | 279,149 | c0641286b3351569 | ESP32-S3 datasheet 的另一版文字層，與已搬 PDF 不對應 |
+| 01_research/drafts/wroom1.txt | 236,722 | 4ea2c1367a365a07 | 見 ds.txt 說明 |
+| 01_research/drafts/wroom1_ext.txt | 236,722 | 4ea2c1367a365a07 | 見 ds.txt 說明 |
+| 01_research/drafts/hw.txt | 182,859 | 2221a47258f85e3e | HW guideline 的另一版文字層，與已搬 PDF 不對應 |
+| 01_research/drafts/st7789t3.txt | 969,364 | 6c610a72bca3af4c | ST7789T3 螢幕 IC 文字層，尚未有對應 PDF 搬入 |
+
+---
+
+## 6. 索引檔
+
+```text
+路徑：/home/alex_chiang/ai-electronics-ms7a37/shared/reference/indexes/datasheets_index.md
+大小：13,181 bytes（修正統計後）
+列數：32 列（每個檔案一列）
+```
+
+每列欄位依 D-003：
+
+```text
+料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途
+```
+
+驗證（實測）：
+
+```text
+逐一比對共用庫 32 個檔案的 sha256sum 是否出現在索引中 → missing=0
+```
+
+來源網址欄位無留空：
+
+- 可追溯（5 份，來自 HTML 頁面中的實際連結）：Espressif 3 份、Waveshare 2 份
+- 不可追溯（其餘）：明寫「未追溯（RD 抓取，原始 URL 未記錄）」
+
+---
+
+## 7. 與 baton 狀態的差異（誠實揭露）
+
+```text
+baton ms7a37-ds-migrate-2 狀態：waiting_owner
+baton rc：125
+baton produced：[]
+```
+
+RD baton 停在哪裡：
+
+```text
+[23:24:07] ⚠ 等待批准：cd .../01_research/drafts && for f in *.html; do r=$(grep -oE 'https?://...\.pdf' ...)
+[23:28:42] run.cancelled
+```
+
+它想執行的是「在 HTML 殘檔中反查原始 PDF 下載網址」，用來把殘檔重新抓成有效 PDF。
+
+老闆 2026-12-20 指示「批准命令 → 否決」。實測執行：
+
+```text
+python3 tools/scripts/relay_queue.py approve --choice deny
+→ 目前沒有等待批准的指令
+```
+
+原因：該 baton 的 approval 已在 270 s 逾時後被自動中止（rc 125），佇列中沒有待批准的項目可否決。該命令本身也超出 baton 授權範圍——baton prompt 明寫「不得自行連網下載」，但該命令的目的正是找下載網址，RD 行為與 baton 約束互相矛盾，因此不應照原樣重跑。
+
+本報告的資料面成果由 PM 直接完成（搬運已於先前完成，本次補齊 hash 計算、索引、報告與 DB 回填），未重跑該 baton。
+
+---
+
+## 8. 本次收斂另外處理的一項問題
+
+初次搬入時 `mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.txt` 只有 1 byte（單一 form feed），對應 PDF 經 `pdftotext` 抽取為 0 字元、1 頁 A4 純向量圖，判定為無實用價值的文字層，已於本次收斂中自共用庫移除，不列為有效文件。共用庫檔案數由 33 降為 32。
+
+---
+
+## 9. 未執行事項
+
+```text
+未連網下載任何檔案
+未修改或刪除權威 repo 內任何檔案
+未改動 DECISIONS.md
+未變更 PostgreSQL schema（僅新增 documents/datasheets 資料列，見 010 migration）
+未執行 pio run、未燒錄韌體
+```
+
+---
+
+## 10. 驗收結論
+
+```text
+[OK] 有效已搬 32 個檔案，SHA-256 與來源逐一相符（32/32）
+[OK] 18 份 PDF 檔頭 %PDF-、檔尾 %%EOF 全部通過
+[OK] 索引 32 列，每列 SHA-256 皆實際計算，無空白
+[OK] 索引與共用庫檔案集合完全一致（missing=0）
+[OK] 報告明確區分「有效已搬／去重／殘檔未搬／文字版未搬」四類
+[OK] 報告無「fake output」或任何佔位內容
+[OK] 權威 repo 未被修改或刪除
+```

@@ -1,1 +1,3 @@
-bmFtZTogZWFzeWVkYS1ndWFyZAp2ZXJzaW9uOiAiMS4wIgpkZXNjcmlwdGlvbjogUG9saWN5IGdhdGUgZm9yIHRoZSBFYXN5RURBIE1DUCBzZXJ2ZXIgKHRydXN0IGZ1bGwpLiBBbGxvd3MgcmVhZC1vbmx5IGFuZCBkcmF3aW5nIGNhbGxzLCBibG9ja3MgbWFudWZhY3R1cmluZyBleHBvcnQgLyBkZWxldGUgLyBmaWxlc3lzdGVtIC8gbmV0d29yayAvIGNvbmZpZywgZXNjYWxhdGVzIHRoZSByZXN0IHRvIG93bmVyIGFwcHJvdmFsIHdpdGggYSBwZXItY29tbWFuZCBydWxlIGtleS4gTG9ncyBldmVyeSBjYWxsLgo=
+name: easyeda-guard
+version: "1.0"
+description: Policy gate for the EasyEDA MCP server (trust full). Allows read-only and drawing calls, blocks manufacturing export / delete / filesystem / network / config, escalates the rest to owner approval with a per-command rule key. Logs every call.

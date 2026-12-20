@@ -1,1 +1,233 @@
-IyBTUUxpdGUg4oaSIFBvc3RncmVTUUwg6YG356e76IiH5YKZ5Lu957SA6YyECgrml6XmnJ/vvJoyMDI2LTEyLTE5CuWft+ihjOiAhe+8mlBN77yIb3JnYXJjaC1wbe+8iQroo4HnpLrkvp3mk5rvvJrogIHpl4YgMjAyNi0xMi0xOeOAjHVzZSBQb3N0Z3JlU1FM44CN44CB44CMcmVhZCAuZW5244CN44CB44CM55SoIFNRTGl0ZSDlgpnku73kuIDku73oh7MgUG9zdGdyZVNRTOOAjQrlsI3mh4nmsbrnrZbvvJoqKkQtMDA4KioKCi0tLQoKIyMgMS4g57WQ6KuWCgrlt7LlsIflhbHnlKjlhYPku7bluqvnlLEgU1FMaXRlICoq5a6M5pW06YG356e75Lim5YKZ5Lu9Kiroh7PogIHpl4bml6LmnInnmoQgUG9zdGdyZVNRTCDkvLrmnI3lmajjgIIKCmBgYHRleHQK5L6G5rqQ77yaL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3NoYXJlZC9tZXRhZGF0YS9jb21wb25lbnRfbGlicmFyeS5kYgrnm67mqJnvvJpwb3N0Z3Jlc3FsOi8vYmxvZy5zb2Z0c25haWwuY29tOjE0MzIvbXM3YTM3CuWCmeS7ve+8mnNoYXJlZC9tZXRhZGF0YS9iYWNrdXBzL21zN2EzN19jb21wb25lbnRfbGlicmFyeV8yMDI2MTIxOS5kdW1wCmBgYAoKKirmiYDmnIkgMTcg5by16KGo5YiX5pW46IiHIFNRTGl0ZSDlrozlhajkuIDoh7TvvJtCT00gMjEg5YiX6YCQ5qyE5L2NIGRpZmYg5a6M5YWo55u45ZCM77ybbWlncmF0aW9uIOmHjei3keW+jOWIl+aVuOS4jeiuiu+8iOWGquetie+8ie+8m+WCmeS7veW3suWujOaIkOmChOWOn+a8lOe3tOOAgioqCgotLS0KCiMjIDIuIOmAo+e3muioreWumuS+hua6kAoKYC5lbnZg77yI5beyIGdpdC1pZ25vcmXvvInmnKzkvoblsLHmnIkgUG9zdGdyZVNRTCDoqK3lrprvvIwqKueEoemcgOWPpui1t+acrOapnyBQb3N0Z3JlU1FMKirvvJoKCnwg6K6K5pW4IHwg5YC8IHwKfC0tLXwtLS18CnwgUEdIT1NUIHwgYGJsb2cuc29mdHNuYWlsLmNvbWAgfAp8IFBHUE9SVCB8IGAxNDMyYCB8CnwgUEdVU0VSIHwgYHJlZWZgIHwKfCBQR1BBU1NXT1JEIHwgYFtSRURBQ1RFRF1g77yI5LiN6JC95qqU44CB5LiN5YWl5bqr44CB5LiN5YWl5aCx5ZGK77yJIHwKfCBQR0RBVEFCQVNFIHwgYG1zN2EzN2AgfAoKKirlr4bnorzomZXnkIYqKu+8mmByZWFkX2ZpbGVgIOW3peWFt+WxpOS4u+WLleaLkue1leiugOWPliBgLmVudmDvvIjpmLLmhpHorYnlpJbmtKnvvInvvJtQTSDku6UgdGVybWluYWwg5YOF5YiX5Ye66K6K5pW45ZCN56ix6IiH6YGu6JS95YC844CCCumAo+e3muS4gOW+i+eUqCBgZG9ja2VyIHJ1biAtLWVudi1maWxlIC5lbnZg77yM5a+G56K85LiN6YCy5YWl5ZG95Luk5YiX44CCCmAuZW52YCDmrIrpmZDnm67liY3ngrogNjY077yI56+E5pys5bu66K2wIDYwMO+8ie+8m2BjaG1vZGAg6KKrIGBhcHByb3ZhbHMuZGVueWAg55qEIGAqY2htb2QqYCDopo/liYfmk4vkuIvvvIwqKuW+heiAgemXhuaJi+WLleS/ruatoyoq44CCCgotLS0KCiMjIDMuIOWft+ihjOeSsOWigwoK5pys5qmf54ShIGBwc3FsYOOAgeeEoSBwc3ljb3Bn44CB54Sh5YWN5a+GIHN1ZG/jgIFgc3lzdGVtY3RsYCDooqsgZGVueeOAggrop6Pms5XvvJrnlKjlrpjmlrkgYHBvc3RncmVzOjE4LWFscGluZWAgaW1hZ2Ug5YWn55qEIGBwc3FsYCAvIGBwZ19kdW1wYCAvIGBwZ19yZXN0b3JlYO+8jOmAj+mBjiBgLS1lbnYtZmlsZWAg5bi25YWl6Kit5a6a44CCCgpgYGBiYXNoCmRvY2tlciBydW4gLS1ybSAtLWVudi1maWxlIC5lbnYgcG9zdGdyZXM6MTgtYWxwaW5lIHBzcWwgLWMgIi4uLiIKYGBgCgpgbXM3YTM3YCDos4fmlpnluqvljp/mnKzkuI3lrZjlnKjvvIjpgaDnq6/lg4XmnIkgTmFzU2VydmVyIC8gcG9zdGdyZXMgLyB0d3Nlc3RvY2sgLyB3YXJlaG91c2XvvInvvIzlt7Llu7rnq4vvvJoKCmBgYHNxbApDUkVBVEUgREFUQUJBU0UgbXM3YTM3IEVOQ09ESU5HICdVVEY4JzsKYGBgCgotLS0KCiMjIDQuIOmBt+enu+aqlOahiAoKfCDmqpTmoYggfCDnlKjpgJQgfAp8LS0tfC0tLXwKfCBgc2hhcmVkL21ldGFkYXRhL21pZ3JhdGlvbnMvcGcvMDAxX3BnX2NvcmUuc3FsYCB8IFBvc3RncmVTUUwgc2NoZW1h77yIMTgg6KGo77yJIHwKfCBgc2hhcmVkL21ldGFkYXRhL21pZ3JhdGlvbnMvcGcvMDAyX3BnX2RhdGFfbG9hZC5zcWxgIHwg6LOH5paZ6LyJ5YWl77yI5Yaq562J77yJIHwKfCBgcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDBfcmVxdWlyZW1lbnRzLzAwMV9wZ19jb3JlLnNxbGAgfCDlkIzkuIrvvIzlsIjmoYjlhafmraPmnKwgfAp8IGBwcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wMF9yZXF1aXJlbWVudHMvMDAyX3BnX2RhdGFfbG9hZC5zcWxgIHwg5ZCM5LiK77yM5bCI5qGI5YWn5q2j5pysIHwKfCBgc2hhcmVkL21ldGFkYXRhL2JhY2t1cHMvbXM3YTM3X2NvbXBvbmVudF9saWJyYXJ5XzIwMjYxMjE5LmR1bXBgIHwgcGdfZHVtcCBjdXN0b20gZm9ybWF0IOWCmeS7vSB8CnwgYHNoYXJlZC9tZXRhZGF0YS9wZ19leHBvcnQvKi5jc3ZgIHwgU1FMaXRl4oaSQ1NWIOS4ree5vOWMr+WHuiB8CgpTUUxpdGUg5Y6f5aeLIG1pZ3JhdGlvbu+8iGAwMDFfY29yZS5zcWxg772eYDAwN19kZWR1cGVfZXhwcl9pbmRleC5zcWxg77yJKirkv53nlZnkuI3liKoqKu+8jOS9nOeCuumBt+enu+S+hua6kOeahOWPr+i/vea6r+itieaTmuOAggoKLS0tCgojIyA1LiDliJfmlbjmr5TlsI3vvIhTUUxpdGUgdnMgUG9zdGdyZVNRTO+8jOWFqOmDqOS4gOiHtO+8iQoKfCDos4fmlpnooaggfCBTUUxpdGUgfCBQb3N0Z3JlU1FMIHwg5LiA6Ie0IHwKfC0tLXwtLS18LS0tfC0tLXwKfCBwcm9qZWN0cyB8IDEgfCAxIHwg4pyFIHwKfCBtYW51ZmFjdHVyZXJzIHwgMTEgfCAxMSB8IOKchSB8CnwgY29tcG9uZW50cyB8IDExIHwgMTEgfCDinIUgfAp8IGNvbXBvbmVudF92ZXJzaW9ucyB8IDAgfCAwIHwg4pyFIHwKfCBkb2N1bWVudHMgfCA0IHwgNCB8IOKchSB8CnwgZGF0YXNoZWV0cyB8IDQgfCA0IHwg4pyFIHwKfCBzdXBwbGllcl9wYXJ0cyB8IDggfCA4IHwg4pyFIHwKfCBtb2R1bGVzIHwgMSB8IDEgfCDinIUgfAp8IG1vZHVsZV9wb3J0cyB8IDMgfCAzIHwg4pyFIHwKfCBtb2R1bGVfY29tcG9uZW50cyB8IDIgfCAyIHwg4pyFIHwKfCBwcm9qZWN0X21vZHVsZXMgfCAxIHwgMSB8IOKchSB8CnwgYm9tX3JldmlzaW9ucyB8IDEgfCAxIHwg4pyFIHwKfCBib21faXRlbXMgfCAyMSB8IDIxIHwg4pyFIHwKfCBzb3VyY2luZ19nYXBzIHwgMTAgfCAxMCB8IOKchSB8CnwgcG93ZXJfcmFpbHMgfCA1IHwgNSB8IOKchSB8CnwgYXJ0aWZhY3RfcmVsYXRpb25zIHwgMCB8IDAgfCDinIUgfAp8IGNvbXBvbmVudF9yZWxhdGlvbnMgfCAwIHwgMCB8IOKchSB8CgotLS0KCiMjIDYuIOWFp+Wuuempl+itie+8iOS4jeWPquaYr+WIl+aVuO+8iQoKQk9NIDIxIOWIl+S7pSBgaWR8cmVmZGVzfHN1cHBsaWVyX2NvZGV8dGllcnxxdHl8dmFsdWVgIOeCuuato+imj+WMluWtl+S4su+8jFNRTGl0ZSDoiIcgUG9zdGdyZVNRTCDlhanpgorovLjlh7rlvowgYGRpZmZg77yaCgpgYGB0ZXh0CkJPTV9JVEVNU19JREVOVElDQUwKYGBgCgotLS0KCiMjIDcuIOWGquetieaAp+mpl+itiQoK6YeN6LeRIGAwMDJfcGdfZGF0YV9sb2FkLnNxbGAg5b6M77yaCgpgYGB0ZXh0CmNvbXBvbmVudHN8MTEKYm9tX2l0ZW1zfDIxCmRvY3VtZW50c3w0CnN1cHBsaWVyX3BhcnRzfDgKc291cmNpbmdfZ2Fwc3wxMApwb3dlcl9yYWlsc3w1CmBgYAoK5YiX5pW45a6M5YWo5LiN6K6KIOKGkiBtaWdyYXRpb24g5Y+v5a6J5YWo6YeN6LeR44CCCgotLS0KCiMjIDguIOWCmeS7veiIh+mChOWOn+a8lOe3tAoK5YKZ5Lu977yaCgpgYGBiYXNoCmRvY2tlciBydW4gLS1ybSAtLWVudi1maWxlIC5lbnYgLXYgIiRQV0Qvc2hhcmVkL21ldGFkYXRhL2JhY2t1cHM6L291dCIgXAogIHBvc3RncmVzOjE4LWFscGluZSBwZ19kdW1wIC0tZm9ybWF0PWN1c3RvbSBcCiAgLS1maWxlPS9vdXQvbXM3YTM3X2NvbXBvbmVudF9saWJyYXJ5XzIwMjYxMjE5LmR1bXAKYGBgCgrlpKflsI8gNjIsMzI5IGJ5dGVz44CCCgrpgoTljp/mvJTnt7TvvIjlj6blu7ogYG1zN2EzN19yZXN0b3JlX3Rlc3Rg77yJ77yaCgpgYGB0ZXh0CmNvbXBvbmVudHN8MTEKYm9tX2l0ZW1zfDIxCmRvY3VtZW50c3w0CnN1cHBsaWVyX3BhcnRzfDgKc291cmNpbmdfZ2Fwc3wxMApwb3dlcl9yYWlsc3w1Cm1vZHVsZXN8MQpzY2hlbWFfbWlncmF0aW9uc3wyCmBgYAoK6IiH5L6G5rqQ5LiA6Ie0IOKGkiDlgpnku73lj6/pgoTljp/jgILmvJTnt7TlvozmuKzoqabluqvlt7IgYGRyb3BkYmAg5riF6Zmk44CCCgoqKuWUr+S4gOitpuWRiioq77yaYHBnX3Jlc3RvcmVgIOWgsSBgdW5yZWNvZ25pemVkIGNvbmZpZ3VyYXRpb24gcGFyYW1ldGVyICJ0cmFuc2FjdGlvbl90aW1lb3V0ImDjgIIK5Y6f5Zug77yaYHBnX2R1bXBgIDE4IOeJiOWvq+WFpeipsiBTRVQg5oyH5Luk77yM6ICM6Kmy5Y+D5pW46ZyAIFBHIDE3K++8m+acrOapnyBpbWFnZSDngrogMTguNyDkvYboqK3lrprkuI3lkKvmraQgR1VD44CC5bGs54Sh5a6z6K2m5ZGK77yM6LOH5paZ5a6M5pW06YKE5Y6f77yM5bey5a+m5ris5YiX5pW46K2J5a+m44CCCgotLS0KCiMjIDkuIOWvpua4rOafpeipogoKIyMjIFEx77yaQk9NIOWujOaVtOizh+ioiu+8iOaWmeiZnyDihpIg6KO96YCg5ZWGIC8gTVBOIC8g5bCB6KOd77yJCgpgYGB0ZXh0CiByZWZkZXMgfCBxdHkgfCB2YWx1ZSB8ICAgIHBhY2thZ2UgICAgIHwgdGllciB8IHN1cHBsaWVyX2NvZGUgfCAgICAgICAgICAgICBtZnIgICAgICAgICAgICAgfCAgICAgICAgICBtcG4KLS0tLS0tLS0rLS0tLS0rLS0tLS0tLSstLS0tLS0tLS0tLS0tLS0tKy0tLS0tLSstLS0tLS0tLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0KIFUxICAgICB8ICAgMSB8IC0gICAgIHwgU01EIDI1LjV4MThtbSAgfCBBICAgIHwgQzI5MTMyMDIgICAgICB8IEVzcHJlc3NpZiAgICAgICAgICAgICAgICAgICB8IEVTUDMyLVMzLVdST09NLTEtTjE2UjgKIFUyICAgICB8ICAgMSB8IC0gICAgIHwgVlNPTi0xNC1FUCAzeDQgfCBBICAgIHwgQzE1NDgzICAgICAgICB8IFRleGFzIEluc3RydW1lbnRzICAgICAgICAgICB8IFRQUzYzMDIwCiBVMyAgICAgfCAgIDEgfCAtICAgICB8IFRERk4tMTAtRVAgM3gzIHwgQSAgICB8IEMzMDMzMDYxICAgICAgfCBFVEEgKEV2ZXJlc3QgU2VtaWNvbmR1Y3RvcikgfCBFVEE2MDk4RDNLCiBMMyAgICAgfCAgIDEgfCAxLjV1SCB8IDQwMjAgICAgICAgICAgIHwgQSAgICB8IEMzMDMzMDE4ICAgICAgfCBDb2lsY3JhZnQgICAgICAgICAgICAgICAgICAgfCBYRkw0MDIwLTE1Mk1FQwogUTMgICAgIHwgICAxIHwgLSAgICAgfCBTT1QtMjMgICAgICAgICB8IEEgICAgfCBDMTM5NTE0ICAgICAgIHwgTUREICAgICAgICAgICAgICAgICAgICAgICAgIHwgUzgwNTAKIEpfU0QgICB8ICAgMSB8IC0gICAgIHwgU01EICAgICAgICAgICAgfCBBICAgIHwgQzI2NjYxMyAgICAgICB8IFhVTlBVICAgICAgICAgICAgICAgICAgICAgICB8IFRGLTExMAogSl9TRCAgIHwgICAxIHwgLSAgICAgfCBTTUQgICAgICAgICAgICB8IEEgICAgfCBDNTAzODA2OTUgICAgIHwgTENLRUxFQyAgICAgICAgICAgICAgICAgICAgIHwgTENLLVRGLTExMEgyMzA5LVdMRwpgYGAKCiMjIyBRMu+8muWFg+S7tiDihpIgRGF0YXNoZWV077yIRC0wMDQg5YWo5Z+f5YWx55So77yM6Z2e5bCI5qGI5q245bGs77yJCgpgYGB0ZXh0CiAgICAgICAgICBjb21wb25lbnRfa2V5ICAgICAgICAgICB8ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmlsZV9wYXRoCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiBFU1BSRVNTSUYtRVNQMzItUzMtV1JPT00tMS1OMTZSOCB8IHNoYXJlZC9yZWZlcmVuY2UvZGF0YXNoZWV0cy9kYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXdyb29tLTFfbjE2cjhfdjEuNC5wZGYKIE1BWElNLU1BWDE3MDQ4ICAgICAgICAgICAgICAgICAgIHwgc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2RhdGFzaGVldF9hbmFsb2ctZGV2aWNlc19tYXgxNzA0OF9zbHZzLnBkZgogU0FNU1VORy1DTDIxQTIyNk1BUU5OTkUgICAgICAgICAgfCBzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvZGF0YXNoZWV0X3NhbXN1bmdfY2wyMWEyMjZtYXFubm5lX3IwMS5wZGYKIFRJLVRQUzYzMDIwICAgICAgICAgICAgICAgICAgICAgIHwgc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2RhdGFzaGVldF90aV90cHM2MzAyMF9zbHZzOTE2aS5wZGYKYGBgCgojIyMgUTPvvJrlsIjmoYjlvJXnlKjnmoTmqKHntYQKCmBgYHRleHQKICAgICAgICAgcHJvamVjdF9rZXkgICAgICAgfCAgICAgbW9kdWxlX2tleSAgICAgfCByZXZpc2lvbiB8IHN0YXR1cyB8IGluc3RhbmNlX25hbWUKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tLS0tLSstLS0tLS0tLSstLS0tLS0tLS0tLS0tLQogZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIgfCBwb3dlci5lc3AzMnMzX2NvcmUgfCB2MC4xICAgICB8IGRyYWZ0ICB8IFUxCmBgYAoKLS0tCgojIyAxMC4g6YGO56iL5Lit6Lip5Yiw55qE5Z2R77yI5bey5L+u77yJCgojIyMg5Z2RIDHvvJpQb3N0Z3JlU1FMIGBWQUxVRVNgIOaOqOWwjuWei+WIpeaKiiBOVUxMIOimlueCuiB0ZXh0CgpgYGB0ZXh0CkVSUk9SOiBjb2x1bW4gInNpemVfYnl0ZXMiIGlzIG9mIHR5cGUgYmlnaW50IGJ1dCBleHByZXNzaW9uIGlzIG9mIHR5cGUgdGV4dApgYGAKCuS/ruazle+8muWwjeaJgOacieWPr+epuiBGSyAvIOaVuOWAvOashOS9jeWKoOaYjueiuiBDQVNU77yaCgpgYGBzcWwKc2l6ZV9ieXRlczo6YmlnaW50LCBmZXRjaGVkX29uOjpkYXRlLCBzdXBlcnNlZGVkX2J5OjpiaWdpbnQsCmNvbXBvbmVudF92ZXJzaW9uX2lkOjpiaWdpbnQsIGNvbXBvbmVudF9pZDo6YmlnaW50LCBzb3VyY2VfY29tcG9uZW50X2lkOjpiaWdpbnQKYGBgCgojIyMg5Z2RIDLvvJpzZXF1ZW5jZSDlt7LooqvliY3mrKHkuK3mraLnmoTln7fooYzmjqjpgLLvvIzlsI7oh7QgRksg5LiN5Yy56YWNCgpgYGB0ZXh0CkVSUk9SOiBpbnNlcnQgb3IgdXBkYXRlIG9uIHRhYmxlICJwcm9qZWN0X21vZHVsZXMiIHZpb2xhdGVzIGZvcmVpZ24ga2V5IGNvbnN0cmFpbnQKYGBgCgrnl4fni4DvvJpgcHJvamVjdHNgIOWvpumam+WPluW+lyBpZD0077yM5L2G5a2Q6KGo56Gs57eo56K8IGBwcm9qZWN0X2lkPTFg44CCCuS/ruazle+8mmBwcm9qZWN0c2Ag5pS554K6KirmmI7norrmjIflrpogaWQ9MSoq77yM5Lim5Zyo5q+P5by16KGo5b6MIGBzZXR2YWwoJzx0YWJsZT5faWRfc2VxJywgbWF4KGlkKSlg44CCCioq5pWZ6KiT77yabWlncmF0aW9uIOW/hemgiOiHquihjOWbuuWumiBpZCDoiIcgc2VxdWVuY2XvvIzkuI3lj6/kvp3os7Qgc2VxdWVuY2Ug55qE55uu5YmN54uA5oWL44CCKioKCiMjIyDlnZEgM++8muWWruS4gOS6pOaYk+Wbnua7vgoK5YmN5YWp5qyh5aSx5pWX6YO95piv5pW05Lu9IG1pZ3JhdGlvbiDlm57mu77vvIzmiYDku6XjgIznnIvotbfkvobmnInos4fmlpnjgI3lhbblr6bmmK/pjK/oprrigJTigJTlv4XpoIjph43mlrDmn6UgREIg56K66KqN77yM5LiN6IO95Y+q55yLIElOU0VSVCDovLjlh7rjgIIKCi0tLQoKIyMgMTEuIOWwmuacquWujOaIkAoKfCDpoIXnm64gfCDni4DmhYsgfCDljp/lm6AgfAp8LS0tfC0tLXwtLS18CnwgYC5lbnZgIOasiumZkOaUuSA2MDAgfCDlvoXogIHpl4bmiYvli5UgfCBgKmNobW9kKmAg6KKrIGRlbnkg6KaP5YmH5pOL5LiLIHwKfCDooqvli5XlhYPku7bmraPlvI/mlpnomZ/vvIgyMiDCtUYvMTAgwrVGLzEwMCBuRi/pm7vpmLvnvqTvvIkgfCDmnKrlrozmiJAgfCBSRCDmo5LnlKLlh7rngrogYGZha2Ugb3V0cHV0YO+8jOmcgOmHjea0viB8CnwgRGF0YXNoZWV0IOaQrOmBt++8iDMxIOS7vSBQREYg4oaSIGBzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvYO+8iSB8IOacquWujOaIkCB8IOWQjOS4iu+8jFJEIOajkueUouWHuueCuiBgZmFrZSBvdXRwdXRgIHwKfCBTUUxpdGUg5qqU5qGI6JmV572uIHwg5L+d55WZ5L2c5YKZ5Lu9IHwg5bCa5pyq5Y+W5b6X6ICB6ZeG6KOB56S65piv5ZCm5pS554K65ZSv6K6AIHwKfCDmnrbmp4vmlofku7boiIcgc2tpbGwg5pS55a+r54K644CMUG9zdGdyZVNRTCDngrrmraPlvI/nm67mqJnjgI0gfCDlvoXmm7TmlrAgfCDpnIDlhYjnorroqo0gU1FMaXRlIOacgOe1guWumuS9jSB8Cg==
+# SQLite → PostgreSQL 遷移與備份紀錄
+
+日期：2026-12-19
+執行者：PM（orgarch-pm）
+裁示依據：老闆 2026-12-19「use PostgreSQL」、「read .env」、「用 SQLite 備份一份至 PostgreSQL」
+對應決策：**D-008**
+
+---
+
+## 1. 結論
+
+已將共用元件庫由 SQLite **完整遷移並備份**至老闆既有的 PostgreSQL 伺服器。
+
+```text
+來源：/home/alex_chiang/ai-electronics-ms7a37/shared/metadata/component_library.db
+目標：postgresql://blog.softsnail.com:1432/ms7a37
+備份：shared/metadata/backups/ms7a37_component_library_20261219.dump
+```
+
+**所有 17 張表列數與 SQLite 完全一致；BOM 21 列逐欄位 diff 完全相同；migration 重跑後列數不變（冪等）；備份已完成還原演練。**
+
+---
+
+## 2. 連線設定來源
+
+`.env`（已 git-ignore）本來就有 PostgreSQL 設定，**無需另起本機 PostgreSQL**：
+
+| 變數 | 值 |
+|---|---|
+| PGHOST | `blog.softsnail.com` |
+| PGPORT | `1432` |
+| PGUSER | `reef` |
+| PGPASSWORD | `[REDACTED]`（不落檔、不入庫、不入報告） |
+| PGDATABASE | `ms7a37` |
+
+**密碼處理**：`read_file` 工具層主動拒絕讀取 `.env`（防憑證外洩）；PM 以 terminal 僅列出變數名稱與遮蔽值。
+連線一律用 `docker run --env-file .env`，密碼不進入命令列。
+`.env` 權限目前為 664（範本建議 600）；`chmod` 被 `approvals.deny` 的 `*chmod*` 規則擋下，**待老闆手動修正**。
+
+---
+
+## 3. 執行環境
+
+本機無 `psql`、無 psycopg、無免密 sudo、`systemctl` 被 deny。
+解法：用官方 `postgres:18-alpine` image 內的 `psql` / `pg_dump` / `pg_restore`，透過 `--env-file` 帶入設定。
+
+```bash
+docker run --rm --env-file .env postgres:18-alpine psql -c "..."
+```
+
+`ms7a37` 資料庫原本不存在（遠端僅有 NasServer / postgres / twsestock / warehouse），已建立：
+
+```sql
+CREATE DATABASE ms7a37 ENCODING 'UTF8';
+```
+
+---
+
+## 4. 遷移檔案
+
+| 檔案 | 用途 |
+|---|---|
+| `shared/metadata/migrations/pg/001_pg_core.sql` | PostgreSQL schema（18 表） |
+| `shared/metadata/migrations/pg/002_pg_data_load.sql` | 資料載入（冪等） |
+| `projects/esp32s3-barcode-scanner/00_requirements/001_pg_core.sql` | 同上，專案內正本 |
+| `projects/esp32s3-barcode-scanner/00_requirements/002_pg_data_load.sql` | 同上，專案內正本 |
+| `shared/metadata/backups/ms7a37_component_library_20261219.dump` | pg_dump custom format 備份 |
+| `shared/metadata/pg_export/*.csv` | SQLite→CSV 中繼匯出 |
+
+SQLite 原始 migration（`001_core.sql`～`007_dedupe_expr_index.sql`）**保留不刪**，作為遷移來源的可追溯證據。
+
+---
+
+## 5. 列數比對（SQLite vs PostgreSQL，全部一致）
+
+| 資料表 | SQLite | PostgreSQL | 一致 |
+|---|---|---|---|
+| projects | 1 | 1 | ✅ |
+| manufacturers | 11 | 11 | ✅ |
+| components | 11 | 11 | ✅ |
+| component_versions | 0 | 0 | ✅ |
+| documents | 4 | 4 | ✅ |
+| datasheets | 4 | 4 | ✅ |
+| supplier_parts | 8 | 8 | ✅ |
+| modules | 1 | 1 | ✅ |
+| module_ports | 3 | 3 | ✅ |
+| module_components | 2 | 2 | ✅ |
+| project_modules | 1 | 1 | ✅ |
+| bom_revisions | 1 | 1 | ✅ |
+| bom_items | 21 | 21 | ✅ |
+| sourcing_gaps | 10 | 10 | ✅ |
+| power_rails | 5 | 5 | ✅ |
+| artifact_relations | 0 | 0 | ✅ |
+| component_relations | 0 | 0 | ✅ |
+
+---
+
+## 6. 內容驗證（不只是列數）
+
+BOM 21 列以 `id|refdes|supplier_code|tier|qty|value` 為正規化字串，SQLite 與 PostgreSQL 兩邊輸出後 `diff`：
+
+```text
+BOM_ITEMS_IDENTICAL
+```
+
+---
+
+## 7. 冪等性驗證
+
+重跑 `002_pg_data_load.sql` 後：
+
+```text
+components|11
+bom_items|21
+documents|4
+supplier_parts|8
+sourcing_gaps|10
+power_rails|5
+```
+
+列數完全不變 → migration 可安全重跑。
+
+---
+
+## 8. 備份與還原演練
+
+備份：
+
+```bash
+docker run --rm --env-file .env -v "$PWD/shared/metadata/backups:/out" \
+  postgres:18-alpine pg_dump --format=custom \
+  --file=/out/ms7a37_component_library_20261219.dump
+```
+
+大小 62,329 bytes。
+
+還原演練（另建 `ms7a37_restore_test`）：
+
+```text
+components|11
+bom_items|21
+documents|4
+supplier_parts|8
+sourcing_gaps|10
+power_rails|5
+modules|1
+schema_migrations|2
+```
+
+與來源一致 → 備份可還原。演練後測試庫已 `dropdb` 清除。
+
+**唯一警告**：`pg_restore` 報 `unrecognized configuration parameter "transaction_timeout"`。
+原因：`pg_dump` 18 版寫入該 SET 指令，而該參數需 PG 17+；本機 image 為 18.7 但設定不含此 GUC。屬無害警告，資料完整還原，已實測列數證實。
+
+---
+
+## 9. 實測查詢
+
+### Q1：BOM 完整資訊（料號 → 製造商 / MPN / 封裝）
+
+```text
+ refdes | qty | value |    package     | tier | supplier_code |             mfr             |          mpn
+--------+-----+-------+----------------+------+---------------+-----------------------------+--------------------
+ U1     |   1 | -     | SMD 25.5x18mm  | A    | C2913202      | Espressif                   | ESP32-S3-WROOM-1-N16R8
+ U2     |   1 | -     | VSON-14-EP 3x4 | A    | C15483        | Texas Instruments           | TPS63020
+ U3     |   1 | -     | TDFN-10-EP 3x3 | A    | C3033061      | ETA (Everest Semiconductor) | ETA6098D3K
+ L3     |   1 | 1.5uH | 4020           | A    | C3033018      | Coilcraft                   | XFL4020-152MEC
+ Q3     |   1 | -     | SOT-23         | A    | C139514       | MDD                         | S8050
+ J_SD   |   1 | -     | SMD            | A    | C266613       | XUNPU                       | TF-110
+ J_SD   |   1 | -     | SMD            | A    | C50380695     | LCKELEC                     | LCK-TF-110H2309-WLG
+```
+
+### Q2：元件 → Datasheet（D-004 全域共用，非專案歸屬）
+
+```text
+          component_key           |                                    file_path
+----------------------------------+------------------------------------------------------------------------------
+ ESPRESSIF-ESP32-S3-WROOM-1-N16R8 | shared/reference/datasheets/datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf
+ MAXIM-MAX17048                   | shared/reference/datasheets/datasheet_analog-devices_max17048_slvs.pdf
+ SAMSUNG-CL21A226MAQNNNE          | shared/reference/datasheets/datasheet_samsung_cl21a226maqnnne_r01.pdf
+ TI-TPS63020                      | shared/reference/datasheets/datasheet_ti_tps63020_slvs916i.pdf
+```
+
+### Q3：專案引用的模組
+
+```text
+         project_key       |     module_key     | revision | status | instance_name
+--------------------------+--------------------+----------+--------+--------------
+ esp32s3-barcode-scanner | power.esp32s3_core | v0.1     | draft  | U1
+```
+
+---
+
+## 10. 過程中踩到的坑（已修）
+
+### 坑 1：PostgreSQL `VALUES` 推導型別把 NULL 視為 text
+
+```text
+ERROR: column "size_bytes" is of type bigint but expression is of type text
+```
+
+修法：對所有可空 FK / 數值欄位加明確 CAST：
+
+```sql
+size_bytes::bigint, fetched_on::date, superseded_by::bigint,
+component_version_id::bigint, component_id::bigint, source_component_id::bigint
+```
+
+### 坑 2：sequence 已被前次中止的執行推進，導致 FK 不匹配
+
+```text
+ERROR: insert or update on table "project_modules" violates foreign key constraint
+```
+
+症狀：`projects` 實際取得 id=4，但子表硬編碼 `project_id=1`。
+修法：`projects` 改為**明確指定 id=1**，並在每張表後 `setval('<table>_id_seq', max(id))`。
+**教訓：migration 必須自行固定 id 與 sequence，不可依賴 sequence 的目前狀態。**
+
+### 坑 3：單一交易回滾
+
+前兩次失敗都是整份 migration 回滾，所以「看起來有資料」其實是錯覺——必須重新查 DB 確認，不能只看 INSERT 輸出。
+
+---
+
+## 11. 尚未完成
+
+| 項目 | 狀態 | 原因 |
+|---|---|---|
+| `.env` 權限改 600 | 待老闆手動 | `*chmod*` 被 deny 規則擋下 |
+| 被動元件正式料號（22 µF/10 µF/100 nF/電阻群） | 未完成 | RD 棒產出為 `fake output`，需重派 |
+| Datasheet 搬遷（31 份 PDF → `shared/reference/datasheets/`） | 未完成 | 同上，RD 棒產出為 `fake output` |
+| SQLite 檔案處置 | 保留作備份 | 尚未取得老闆裁示是否改為唯讀 |
+| 架構文件與 skill 改寫為「PostgreSQL 為正式目標」 | 待更新 | 需先確認 SQLite 最終定位 |

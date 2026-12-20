@@ -1,1 +1,213 @@
-IyBJU1lTXF9IZWxwQ2xhc3NTdW1tYXJ5IGludGVyZmFjZQoK55SxIGhlbHAg5p+l6K+i6L+U5Zue55qE57G75pGY6KaBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfSGVscENsYXNzU3VtbWFyeQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGVwcmVjYXRlZD9dKC4vSVNZU19IZWxwQ2xhc3NTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57G75bqf5byD6K+05piOCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWV0aG9kc10oLi9JU1lTX0hlbHBDbGFzc1N1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nIFx8IHsgbmFtZTogc3RyaW5nOyBjb21tZW50Pzogc3RyaW5nOyB2aXNpYmlsaXR5Pzogc3RyaW5nOyBoYXNSZW1hcmtzPzogYm9vbGVhbjsgfSZndDsKCjwvdGQ+PHRkPgoK5pa55rOV5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtYXJrcz9dKC4vSVNZU19IZWxwQ2xhc3NTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57G76K+05piOCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGU/XSguL0lTWVNfSGVscENsYXNzU3VtbWFyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOexu+agh+mimAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlcz9dKC4vSVNZU19IZWxwQ2xhc3NTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyBcfCB1bmRlZmluZWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlkITmjqXlj6PmoIfpopjvvIhleHRlcm5hbCDlnLrmma/vvIzplK7kuLrmjqXlj6PlkI3vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2aXNpYmlsaXR5P10oLi9JU1lTX0hlbHBDbGFzc1N1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnsbvlj6/op4HmgKfvvIhgcHVibGljYCAvIGBiZXRhYCAvIGBhbHBoYWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXByZWNhdGVkCgojIElTWVNcX0hlbHBDbGFzc1N1bW1hcnkuZGVwcmVjYXRlZCBwcm9wZXJ0eQoK57G75bqf5byD6K+05piOCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVwcmVjYXRlZD86IHN0cmluZzsKYGBgCgojIyMgcmVtYXJrcwoKIyBJU1lTXF9IZWxwQ2xhc3NTdW1tYXJ5LnJlbWFya3MgcHJvcGVydHkKCuexu+ivtOaYjgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbWFya3M/OiBzdHJpbmc7CmBgYAoKIyMjIHRpdGxlCgojIElTWVNcX0hlbHBDbGFzc1N1bW1hcnkudGl0bGUgcHJvcGVydHkKCuexu+agh+mimAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlPzogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZXMKCiMgSVNZU1xfSGVscENsYXNzU3VtbWFyeS50aXRsZXMgcHJvcGVydHkKCuWQhOaOpeWPo+agh+mimO+8iGV4dGVybmFsIOWcuuaZr++8jOmUruS4uuaOpeWPo+WQje+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlcz86IFJlY29yZDxzdHJpbmcsIHN0cmluZyB8IHVuZGVmaW5lZD47CmBgYAoKIyMjIHZpc2liaWxpdHkKCiMgSVNZU1xfSGVscENsYXNzU3VtbWFyeS52aXNpYmlsaXR5IHByb3BlcnR5Cgrnsbvlj6/op4HmgKfvvIhgcHVibGljYCAvIGBiZXRhYCAvIGBhbHBoYWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2liaWxpdHk/OiBzdHJpbmc7CmBgYAoKCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBtZXRob2RzCgojIElTWVNcX0hlbHBDbGFzc1N1bW1hcnkubWV0aG9kcyBwcm9wZXJ0eQoK5pa55rOV5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWV0aG9kczogQXJyYXk8Cgl8IHN0cmluZwoJfCB7CgkJbmFtZTogc3RyaW5nOwoJCWNvbW1lbnQ/OiBzdHJpbmc7CgkJdmlzaWJpbGl0eT86IHN0cmluZzsKCQloYXNSZW1hcmtzPzogYm9vbGVhbjsKCX0KPjsKYGBgCgojIyBSZW1hcmtzCgrnsbvlnLrmma/kuLrmlrnms5XmnaHnm64gYHsgbmFtZSwgY29tbWVudCwgdmlzaWJpbGl0eSwgaGFzUmVtYXJrcyB9YDwhLS0gLS0+77ybZXh0ZXJuYWwg5Zy65pmv5Li65o6l5Y+j5ZCNIGBzdHJpbmdgPCEtLSAtLT7vvIjml6Dms6jph4rnu5PmnoTvvIkK
+# ISYS\_HelpClassSummary interface
+
+由 help 查询返回的类摘要
+
+## Signature
+
+```typescript
+interface ISYS_HelpClassSummary
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[deprecated?](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类废弃说明
+
+</td></tr>
+<tr><td>
+
+[methods](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string \| { name: string; comment?: string; visibility?: string; hasRemarks?: boolean; }&gt;
+
+</td><td>
+
+方法列表
+
+</td></tr>
+<tr><td>
+
+[remarks?](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类说明
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类标题
+
+</td></tr>
+<tr><td>
+
+[titles?](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string \| undefined&gt;
+
+</td><td>
+
+_(Optional)_ 各接口标题（external 场景，键为接口名）
+
+</td></tr>
+<tr><td>
+
+[visibility?](./ISYS_HelpClassSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类可见性（`public` / `beta` / `alpha`<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### deprecated
+
+# ISYS\_HelpClassSummary.deprecated property
+
+类废弃说明
+
+## Signature
+
+```typescript
+deprecated?: string;
+```
+
+### remarks
+
+# ISYS\_HelpClassSummary.remarks property
+
+类说明
+
+## Signature
+
+```typescript
+remarks?: string;
+```
+
+### title
+
+# ISYS\_HelpClassSummary.title property
+
+类标题
+
+## Signature
+
+```typescript
+title?: string;
+```
+
+### titles
+
+# ISYS\_HelpClassSummary.titles property
+
+各接口标题（external 场景，键为接口名）
+
+## Signature
+
+```typescript
+titles?: Record<string, string | undefined>;
+```
+
+### visibility
+
+# ISYS\_HelpClassSummary.visibility property
+
+类可见性（`public` / `beta` / `alpha`<!-- -->）
+
+## Signature
+
+```typescript
+visibility?: string;
+```
+
+
+---
+
+## Method Details
+
+### methods
+
+# ISYS\_HelpClassSummary.methods property
+
+方法列表
+
+## Signature
+
+```typescript
+methods: Array<
+	| string
+	| {
+		name: string;
+		comment?: string;
+		visibility?: string;
+		hasRemarks?: boolean;
+	}
+>;
+```
+
+## Remarks
+
+类场景为方法条目 `{ name, comment, visibility, hasRemarks }`<!-- -->；external 场景为接口名 `string`<!-- -->（无注释结构）

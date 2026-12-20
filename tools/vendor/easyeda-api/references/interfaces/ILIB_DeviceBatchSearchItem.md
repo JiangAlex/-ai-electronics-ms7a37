@@ -1,1 +1,227 @@
-IyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0gaW50ZXJmYWNlCgrmibnph4/mkJzntKLlkb3kuK3nmoTljZXkuKrlmajku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0KYGBgCgojIyBSZW1hcmtzCgrlrZfmrrXkuLrlmajku7bor6bmg4XvvIxgc3ltYm9sYCAvIGBmb290cHJpbnRgIOWcqOWZqOS7tuacquWFs+iBlOOAgeWFs+iBlOWvueixoeS4jeWtmOWcqOaIluWxnuS6juW3peeoi+W6k+aXtuS4uiBgbnVsbGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYXR0cmlidXRlc10oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBcW2tleTogc3RyaW5nXF06IGJvb2xlYW4gXHwgbnVtYmVyIFx8IHN0cmluZyBcfCB1bmRlZmluZWQgXH0KCjwvdGQ+PHRkPgoK5Zmo5Lu25bGe5oCn77yM6ZSu5ZCN5LiO5ZCO56uv5L+d5oyB5LiA6Ie077yI5aaCIGBWYWx1ZWA8IS0tIC0tPuOAgWBQYWNrYWdlYDwhLS0gLS0+44CBYFN1cHBsaWVyIFBhcnRgPCEtLSAtLT7vvInvvIzlgLzkv53nlZnlkI7nq6/nmoTljp/lp4vnsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXNjcmlwdGlvbl0oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zmo5Lu25o+P6L+wCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzcGxheVRpdGxlXSguL0lMSUJfRGV2aWNlQmF0Y2hTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlmajku7blsZXnpLrmoIfpopgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnRdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0RldmljZUJhdGNoU2VhcmNoRm9vdHByaW50XSguL0lMSUJfRGV2aWNlQmF0Y2hTZWFyY2hGb290cHJpbnQubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoK5YWz6IGU5bCB6KOF77yM5LiN5Y+v55So5pe25Li6IGBudWxsYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbF0oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hTeW1ib2xdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaFN5bWJvbC5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgrlhbPogZTnrKblj7fvvIzkuI3lj6/nlKjml7bkuLogYG51bGxgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGVdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWZqOS7tuagh+mimAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWZqOS7tiBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGF0dHJpYnV0ZXMKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hJdGVtLmF0dHJpYnV0ZXMgcHJvcGVydHkKCuWZqOS7tuWxnuaAp++8jOmUruWQjeS4juWQjuerr+S/neaMgeS4gOiHtO+8iOWmgiBgVmFsdWVgPCEtLSAtLT7jgIFgUGFja2FnZWA8IS0tIC0tPuOAgWBTdXBwbGllciBQYXJ0YDwhLS0gLS0+77yJ77yM5YC85L+d55WZ5ZCO56uv55qE5Y6f5aeL57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYXR0cmlidXRlczogeyBba2V5OiBzdHJpbmddOiBib29sZWFuIHwgbnVtYmVyIHwgc3RyaW5nIHwgdW5kZWZpbmVkIH07CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoSXRlbS5kZXNjcmlwdGlvbiBwcm9wZXJ0eQoK5Zmo5Lu25o+P6L+wCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzY3JpcHRpb246IHN0cmluZzsKYGBgCgojIyMgZGlzcGxheXRpdGxlCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoSXRlbS5kaXNwbGF5VGl0bGUgcHJvcGVydHkKCuWZqOS7tuWxleekuuagh+mimAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc3BsYXlUaXRsZTogc3RyaW5nOwpgYGAKCiMjIyBmb290cHJpbnQKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hJdGVtLmZvb3RwcmludCBwcm9wZXJ0eQoK5YWz6IGU5bCB6KOF77yM5LiN5Y+v55So5pe25Li6IGBudWxsYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludDogSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEZvb3RwcmludCB8IG51bGw7CmBgYAoKIyMjIHN5bWJvbAoKIyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaEl0ZW0uc3ltYm9sIHByb3BlcnR5CgrlhbPogZTnrKblj7fvvIzkuI3lj6/nlKjml7bkuLogYG51bGxgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sOiBJTElCX0RldmljZUJhdGNoU2VhcmNoU3ltYm9sIHwgbnVsbDsKYGBgCgojIyMgdGl0bGUKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hJdGVtLnRpdGxlIHByb3BlcnR5Cgrlmajku7bmoIfpopgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoSXRlbS51dWlkIHByb3BlcnR5Cgrlmajku7YgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_DeviceBatchSearchItem interface
+
+批量搜索命中的单个器件
+
+## Signature
+
+```typescript
+interface ILIB_DeviceBatchSearchItem
+```
+
+## Remarks
+
+字段为器件详情，`symbol` / `footprint` 在器件未关联、关联对象不存在或属于工程库时为 `null`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[attributes](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ \[key: string\]: boolean \| number \| string \| undefined \}
+
+</td><td>
+
+器件属性，键名与后端保持一致（如 `Value`<!-- -->、`Package`<!-- -->、`Supplier Part`<!-- -->），值保留后端的原始类型
+
+</td></tr>
+<tr><td>
+
+[description](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件描述
+
+</td></tr>
+<tr><td>
+
+[displayTitle](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件展示标题
+
+</td></tr>
+<tr><td>
+
+[footprint](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceBatchSearchFootprint](./ILIB_DeviceBatchSearchFootprint.md) \| null
+
+</td><td>
+
+关联封装，不可用时为 `null`
+
+</td></tr>
+<tr><td>
+
+[symbol](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceBatchSearchSymbol](./ILIB_DeviceBatchSearchSymbol.md) \| null
+
+</td><td>
+
+关联符号，不可用时为 `null`
+
+</td></tr>
+<tr><td>
+
+[title](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件标题
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_DeviceBatchSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### attributes
+
+# ILIB\_DeviceBatchSearchItem.attributes property
+
+器件属性，键名与后端保持一致（如 `Value`<!-- -->、`Package`<!-- -->、`Supplier Part`<!-- -->），值保留后端的原始类型
+
+## Signature
+
+```typescript
+attributes: { [key: string]: boolean | number | string | undefined };
+```
+
+### description
+
+# ILIB\_DeviceBatchSearchItem.description property
+
+器件描述
+
+## Signature
+
+```typescript
+description: string;
+```
+
+### displaytitle
+
+# ILIB\_DeviceBatchSearchItem.displayTitle property
+
+器件展示标题
+
+## Signature
+
+```typescript
+displayTitle: string;
+```
+
+### footprint
+
+# ILIB\_DeviceBatchSearchItem.footprint property
+
+关联封装，不可用时为 `null`
+
+## Signature
+
+```typescript
+footprint: ILIB_DeviceBatchSearchFootprint | null;
+```
+
+### symbol
+
+# ILIB\_DeviceBatchSearchItem.symbol property
+
+关联符号，不可用时为 `null`
+
+## Signature
+
+```typescript
+symbol: ILIB_DeviceBatchSearchSymbol | null;
+```
+
+### title
+
+# ILIB\_DeviceBatchSearchItem.title property
+
+器件标题
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### uuid
+
+# ILIB\_DeviceBatchSearchItem.uuid property
+
+器件 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

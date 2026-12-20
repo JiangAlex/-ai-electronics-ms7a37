@@ -1,1 +1,34 @@
-IyBFQWxpZ24KCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlr7npvZDmqKHlvI8KCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYExFRlRfQk9UVE9NYCB8IHN0cmluZyB8IOW3puW6lSB8CnwgYENFTlRFUl9CT1RUT01gIHwgc3RyaW5nIHwg5Lit5bqVIHwKfCBgUklHSFRfQk9UVE9NYCB8IHN0cmluZyB8IOWPs+W6lSB8CnwgYExFRlRfTUlERExFYCB8IHN0cmluZyB8IOW3puS4rSB8CnwgYENFTlRFUl9NSURETEVgIHwgc3RyaW5nIHwg5Lit5LitIHwKfCBgUklHSFRfTUlERExFYCB8IHN0cmluZyB8IOWPs+S4rSB8CnwgYExFRlRfVE9QYCB8IHN0cmluZyB8IOW3pumhtiB8CnwgYENFTlRFUl9UT1BgIHwgc3RyaW5nIHwg5Lit6aG2IHwKfCBgUklHSFRfVE9QYCB8IHN0cmluZyB8IOWPs+mhtiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1hbGlnbi5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtYWxpZ24ubWQpCgo=
+# EAlign
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+对齐模式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `LEFT_BOTTOM` | string | 左底 |
+| `CENTER_BOTTOM` | string | 中底 |
+| `RIGHT_BOTTOM` | string | 右底 |
+| `LEFT_MIDDLE` | string | 左中 |
+| `CENTER_MIDDLE` | string | 中中 |
+| `RIGHT_MIDDLE` | string | 右中 |
+| `LEFT_TOP` | string | 左顶 |
+| `CENTER_TOP` | string | 中顶 |
+| `RIGHT_TOP` | string | 右顶 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-align.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-align.md)
+

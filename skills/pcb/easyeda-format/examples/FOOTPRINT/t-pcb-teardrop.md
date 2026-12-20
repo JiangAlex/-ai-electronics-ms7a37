@@ -1,1 +1,15 @@
-IyBUUGNiVGVhcmRyb3Ag5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlRFQVJEUk9QIiwidGlja2V0IjoxNDIzLCJpZCI6ImJiN2M3MTI5ZWFkYWE0MTIifXx8eyJwYXJ0aXRpb25JZCI6IiIsIm5ldE5hbWUiOiIrMy4zViIsImxheWVySWQiOjEsInBhdGgiOlsxOTA2LjEzMjMsLTE1MjMuNjMyMywiTCIsMTg5MS4xMzIzLC0xNTMyLjc0MjEsMTg3Ny43NTMyLC0xNTY4LjYyMTEsMTkxMS45OTQ5LC0xNTM0LjM3OTUsMTkwNi4xMzIzLC0xNTIzLjYzMjNdLCJncm91cElkIjoiMCIsInJlZnMiOlsiZTE4MTIiLCJlMWU2Il0sImxvY2tlZCI6ZmFsc2V9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC90ZWFyZHJvcC5tZCkKCg==
+# TPcbTeardrop 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"TEARDROP","ticket":1423,"id":"bb7c7129eadaa412"}||{"partitionId":"","netName":"+3.3V","layerId":1,"path":[1906.1323,-1523.6323,"L",1891.1323,-1532.7421,1877.7532,-1568.6211,1911.9949,-1534.3795,1906.1323,-1523.6323],"groupId":"0","refs":["e1812","e1e6"],"locked":false}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/teardrop.md)
+

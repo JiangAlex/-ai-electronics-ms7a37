@@ -1,1 +1,51 @@
-IyBNUy03QTM3IOS9h+WIl+eSsOWigyBnYXRld2F5IHVuaXTvvIhvd25lciDlronoo53mjIflvJXvvIkKCuacrOebrumMhOWPquaUvuOAjOWuieijneWJjeeahOaqlOahiOOAjeOAgmB+Ly5jb25maWcvc3lzdGVtZC91c2VyL2Ag5bGsIG93bmVyIOeuoee3mu+8jAphZ2VudCDkuI3lvpfoh6rooYzlr6vlhaXmiJbllZ/lgZwgc3lzdGVtZO+8iG9yZ2FyY2ggZGVueSDopo/liYfvvJpgKnN5c3RlbWN0bCpg44CBYCouY29uZmlnL3N5c3RlbWQqYOOAgWAqaGVybWVzLWdhdGV3YXkqYO+8ieOAggoKIyMg5qqU5qGICgotIGBtczdhMzctZ3dALnNlcnZpY2Vg77ya5qij5p2/77yMcHJvZmlsZSDlkI3nqLHnlLEgYCVpYCDluLblhaXjgIIKCiMjIOWwjeaHieeahCBwcm9maWxlIOiIhyBBUEkg5Z+g5L2NCgp8IHByb2ZpbGUgfCBBUEkg5Z+g5L2NIHwg6KeS6ImyIHwKfC0tLXwtLS18LS0tfAp8IG1zN2EzNy1wbSB8IDg2NjAgfCBQTe+8iOS9h+WIl+aOp+WItuOAgWdhdGUg5om55YeGIEcw4oCTRzXvvIkgfAp8IG1zN2EzNy1yZCB8IDg2NjEgfCBlbGVjdHJvbmljc++8iOWOn+eQhuWclu+8j+aetuani++8iSB8CnwgbXM3YTM3LXByb2R1Y3QgfCA4NjYyIHwgcGNi77yIUENCIOS9iOWxgOOAgUVSQy9EUkMg5riF5Zau77yJIHwKfCBtczdhMzctY2VvIHwgODY2MyB8IG1lY2hhbmljYWzvvIjmqZ/mp4vjgIHoo53phY3lhazlt67vvIkgfAp8IG1zN2EzNy1xYSB8IDg2NjQgfCBxYe+8iOavj+ajkumpl+aUtu+8jHFhX2NoZWNrPXRydWXvvIkgfAp8IG1zN2EzNy1mdyB8IDg2NjUgfCBmaXJtd2FyZe+8iOmfjOmrlOe3qOitr++8m+eHkumMhOS7jemcgOiAgemXhuaJueWHhu+8iSB8CgojIyDogIHpl4bkuIDmrKHmgKflronoo53vvI/llZ/li5XmjIfku6TvvIjlnKjmnKzmqZ8gc2hlbGwg5Z+36KGM77yM5LiN6KaB5ZyoIEhlcm1lcyDlsI3oqbHoo6Hot5HvvIkKCmBgYGJhc2gKaW5zdGFsbCAtbSA2NDQgL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L2RlcGxveW1lbnQvc3lzdGVtZC9tczdhMzctZ3dALnNlcnZpY2UgXAogIC9ob21lL2FsZXhfY2hpYW5nLy5jb25maWcvc3lzdGVtZC91c2VyL21zN2EzNy1nd0Auc2VydmljZQoKc3lzdGVtY3RsIC0tdXNlciBkYWVtb24tcmVsb2FkCgpmb3IgcCBpbiBtczdhMzctcG0gbXM3YTM3LXJkIG1zN2EzNy1wcm9kdWN0IG1zN2EzNy1jZW8gbXM3YTM3LXFhIG1zN2EzNy1mdzsgZG8KICBzeXN0ZW1jdGwgLS11c2VyIGVuYWJsZSAtLW5vdyAibXM3YTM3LWd3QCRwLnNlcnZpY2UiCmRvbmUKCiMg5qqi5p+l5YWt5YCLIEFQSSBsaXN0ZW5lciDmmK/lkKbotbfkvoYKc3MgLWx0biB8IGdyZXAgLUUgJzooODY2MHw4NjYxfDg2NjJ8ODY2M3w4NjY0fDg2NjUpXGInCmBgYAoKIyMg5LiN5b2x6Z+/5pei5pyJIG9yZ2FyY2gg55Kw5aKDCgotIOaXouaciSBgaGVybWVzLWdhdGV3YXktb3JnYXJjaEBgIOezu+WIlyB1bml0IOiIhyBgfi8uY29uZmlnL29yZ2FyY2gtcXVldWUvYOOAgWB+Ly5jYWNoZS9vcmdhcmNoLXF1ZXVlL2DjgIEKICAxMjcuMC4wLjE6ODY1MOKAkzg2NTQg5YWo6YOo57at5oyB5Y6f54uA77yM5pysIHVuaXQg5LiN6KaG5a+r44CB5LiN5Y+W5Luj44CCCi0gYG1zN2EzN2Ag5YWo6YOo5L2/55SoIDg2NjDigJM4NjY177yM6IiHIDg2NTDigJM4NjU0IOS4jemHjeeWiuOAggoKIyMg5YGc55So77yI6Iul6KaB5Zue5ru+77yJCgpgYGBiYXNoCmZvciBwIGluIG1zN2EzNy1wbSBtczdhMzctcmQgbXM3YTM3LXByb2R1Y3QgbXM3YTM3LWNlbyBtczdhMzctcWEgbXM3YTM3LWZ3OyBkbwogIHN5c3RlbWN0bCAtLXVzZXIgZGlzYWJsZSAtLW5vdyAibXM3YTM3LWd3QCRwLnNlcnZpY2UiCmRvbmUKcm0gLWYgL2hvbWUvYWxleF9jaGlhbmcvLmNvbmZpZy9zeXN0ZW1kL3VzZXIvbXM3YTM3LWd3QC5zZXJ2aWNlCnN5c3RlbWN0bCAtLXVzZXIgZGFlbW9uLXJlbG9hZApgYGAK
+# MS-7A37 佇列環境 gateway unit（owner 安裝指引）
+
+本目錄只放「安裝前的檔案」。`~/.config/systemd/user/` 屬 owner 管線，
+agent 不得自行寫入或啟停 systemd（orgarch deny 規則：`*systemctl*`、`*.config/systemd*`、`*hermes-gateway*`）。
+
+## 檔案
+
+- `ms7a37-gw@.service`：樣板，profile 名稱由 `%i` 帶入。
+
+## 對應的 profile 與 API 埠位
+
+| profile | API 埠位 | 角色 |
+|---|---|---|
+| ms7a37-pm | 8660 | PM（佇列控制、gate 批准 G0–G5） |
+| ms7a37-rd | 8661 | electronics（原理圖／架構） |
+| ms7a37-product | 8662 | pcb（PCB 佈局、ERC/DRC 清單） |
+| ms7a37-ceo | 8663 | mechanical（機構、裝配公差） |
+| ms7a37-qa | 8664 | qa（每棒驗收，qa_check=true） |
+| ms7a37-fw | 8665 | firmware（韌體編譯；燒錄仍需老闆批准） |
+
+## 老闆一次性安裝／啟動指令（在本機 shell 執行，不要在 Hermes 對話裡跑）
+
+```bash
+install -m 644 /home/alex_chiang/ai-electronics-ms7a37/deployment/systemd/ms7a37-gw@.service \
+  /home/alex_chiang/.config/systemd/user/ms7a37-gw@.service
+
+systemctl --user daemon-reload
+
+for p in ms7a37-pm ms7a37-rd ms7a37-product ms7a37-ceo ms7a37-qa ms7a37-fw; do
+  systemctl --user enable --now "ms7a37-gw@$p.service"
+done
+
+# 檢查六個 API listener 是否起來
+ss -ltn | grep -E ':(8660|8661|8662|8663|8664|8665)\b'
+```
+
+## 不影響既有 orgarch 環境
+
+- 既有 `hermes-gateway-orgarch@` 系列 unit 與 `~/.config/orgarch-queue/`、`~/.cache/orgarch-queue/`、
+  127.0.0.1:8650–8654 全部維持原狀，本 unit 不覆寫、不取代。
+- `ms7a37` 全部使用 8660–8665，與 8650–8654 不重疊。
+
+## 停用（若要回滾）
+
+```bash
+for p in ms7a37-pm ms7a37-rd ms7a37-product ms7a37-ceo ms7a37-qa ms7a37-fw; do
+  systemctl --user disable --now "ms7a37-gw@$p.service"
+done
+rm -f /home/alex_chiang/.config/systemd/user/ms7a37-gw@.service
+systemctl --user daemon-reload
+```

@@ -1,1 +1,46 @@
-IyBUU2luZ2xldG9uRWxlbWVudElkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Zu+5YWDIGlk77yIKirlm7rlrprljZXkvosqKu+8ieKAlOKAlCDlj6rmnInkuIDmnaHorrDlvZXnmoTlm77lhYPvvIxpZCDlhpnmrbvmiJDkuIDkuKrlkI3lrZcKCuKaoO+4jyAqKuacrOexu+Wei+S4jeaYr+agvOW8j+WbvuWFgyoq77yI5pys55uu5b2V6YO95piv6L+Z57G7IGlkIOivtOaYju+8ie+8jOWugyoq5LiN5Y2g5Lu75L2V5LiA6KGM5pWw5o2uKirvvIzkuZ8qKuayoeacieWtl+auteeUqOWug+W9k+exu+WeiyoqIOKAlOKAlArlroPmj4/ov7DnmoTmmK/pgqPkupvlm77lhYMqKuihjOWkluWjs+iHquW3seeahCBgaWRgKirjgIIKCiMjIOaAjuS5iOeUn+aIkAoKKirkuI3nlJ/miJAqKu+8mui/meexu+WbvuWFg+WcqOS4gOS7veaWh+aho+mHjOWPquacieS4gOadoe+8jOS4jemcgOimgeWMuuWIhu+8jOS6juaYryBpZCDnm7TmjqXnlKgKKirnsbvlnovlkI3mnKzouqvjgIHmiJbnsbvlnovlkI3liqDlkI7nvIAqKu+8jOeUseWGmeebmOerryoq5YaZ5q27KirjgILmiYDku6XmlbTku73mlbDmja7ph4zlroPnmoTlgLzmgZLlrprjgIIKCiMjIOW3suefpeWPluWAvAoKfCBpZCB8IOiwgeeahOihjOWkluWjs+eUqCB8IOivtOaYjiB8CnwgLS0gfCAtLS0tLS0tLS0tLS0gfCAtLS0tIHwKfCBgTUVUQWAgfCDlkITmlofmoaPnmoQgYE1FVEFgIOihjCB8IOWOn+eQhuWbviAvIFBDQiAvIOmdouadvyAvIOespuWPtyAvIOWwgeijhSDigKYg6YO95piv5a6DIHwKfCBgQ0FOVkFTYCB8IGBDQU5WQVNgIOihjCB8IFBDQiAvIOWwgeijhSAvIOWbvumhtSAvIOespuWPt+Wfn+eahOeUu+W4g+mFjee9riB8CnwgYEJPQVJEYCB8IOadv+WtkOihjCB8IHwKfCBgQUNUSVZFX0xBWUVSYCB8IOW9k+WJjea/gOa0u+WxgiB8IHwKfCBgUFJFRkVSRU5DRWAgfCDlgY/lpb3orr7nva4gfCB8CnwgYFBBTkVMSVpFYCB8IOaLvOadv+iuvue9riB8IHwKfCBgUlVMRV9URU1QTEFURWAgfCDop4TliJnmqKHmnb8gfCDkuI4gYFJVTEVgIC8gYFJVTEVfU0VMRUNUT1JgIOeahOmUruW8jyBpZCDkuI3lkIwgfAp8IGBEM19BVFRSSUJVVEVgIHwgM0Qg5bGe5oCnIHwgfAp8IGBVTklWRVJTQUxgIHwg6YCa55So6K6+572uIHwg5bel56iL5YaF5Y+q5pyJ5LiA5p2hIHwKfCBgTkdfU0VUVElOR2AgfCDku7/nnJ/orr7nva4gfCB8CgrimqDvuI8g5Yik5Yir5pe2KirkuI3og73mjInlrZfnrKbpm4bnjJwqKu+8muWug+aXouS4jeaYryBoZXjjgIHkuZ/kuI3lkKsgYFtg77yM5Y+q6IO95oyJKirlm77lhYPnsbvlnosqKuiupArigJTigJQg6ZqP5py6IGhleCDnmoTmma7pgJrlm77lhYMgaWQg5LiO5a6D5piv5Lik5Zue5LqL77yM5Yir5re3552A5qCh6aqM44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1zaW5nbGV0b24tZWxlbWVudC1pZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQpCgo=
+# TSingletonElementId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图元 id（**固定单例**）—— 只有一条记录的图元，id 写死成一个名字
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型** ——
+它描述的是那些图元**行外壳自己的 `id`**。
+
+## 怎么生成
+
+**不生成**：这类图元在一份文档里只有一条，不需要区分，于是 id 直接用
+**类型名本身、或类型名加后缀**，由写盘端**写死**。所以整份数据里它的值恒定。
+
+## 已知取值
+
+| id | 谁的行外壳用 | 说明 |
+| -- | ------------ | ---- |
+| `META` | 各文档的 `META` 行 | 原理图 / PCB / 面板 / 符号 / 封装 … 都是它 |
+| `CANVAS` | `CANVAS` 行 | PCB / 封装 / 图页 / 符号域的画布配置 |
+| `BOARD` | 板子行 | |
+| `ACTIVE_LAYER` | 当前激活层 | |
+| `PREFERENCE` | 偏好设置 | |
+| `PANELIZE` | 拼板设置 | |
+| `RULE_TEMPLATE` | 规则模板 | 与 `RULE` / `RULE_SELECTOR` 的键式 id 不同 |
+| `D3_ATTRIBUTE` | 3D 属性 | |
+| `UNIVERSAL` | 通用设置 | 工程内只有一条 |
+| `NG_SETTING` | 仿真设置 | |
+
+⚠️ 判别时**不能按字符集猜**：它既不是 hex、也不含 `[`，只能按**图元类型**认
+—— 随机 hex 的普通图元 id 与它是两回事，别混着校验。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-singleton-element-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-singleton-element-id.md)
+

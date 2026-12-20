@@ -1,1 +1,416 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuacquS8oOWFpeeahOWtl+auteS/neaMgeWOn+WAvOS4jeWPmO+8m2BkZXNpZ25hdG9yYDwhLS0gLS0+44CBYG5hbWVgPCEtLSAtLT7jgIFgdW5pcXVlSWRgPCEtLSAtLT7jgIFgbWFudWZhY3R1cmVyYDwhLS0gLS0+44CBYG1hbnVmYWN0dXJlcklkYDwhLS0gLS0+44CBYHN1cHBsaWVyYDwhLS0gLS0+44CBYHN1cHBsaWVySWRgIOS8oOWFpSBgbnVsbGAg6KGo56S65riF56m65a+55bqU5bGe5oCnCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FkZEludG9Cb20/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbliqDlhaUgQk9NCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzaWduYXRvcj9dKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkvY3lj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9MYXllcnNPZkNvbXBvbmVudF0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZkNvbXBvbmVudC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21hbnVmYWN0dXJlcj9dKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliLbpgKDllYbvvIxgbnVsbGAg6KGo56S655WZ56m6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWFudWZhY3R1cmVySWQ/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Yi26YCg5ZWG57yW5Y+377yMYG51bGxgIOihqOekuueVmeepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWU/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZCN56ew77yMYG51bGxgIOihqOekuueVmeepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW290aGVyUHJvcGVydHk/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBhbnkmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbblroPlj4LmlbDvvIzplK7kuLrlsZ7mgKflkI3vvIzlgLzkuLrlsZ7mgKflgLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrP10oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N1cHBsaWVyP10oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS+m+W6lOWVhu+8jGBudWxsYCDooajnpLrnlZnnqboKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdXBwbGllcklkP10oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS+m+W6lOWVhue8luWPt++8jGBudWxsYCDooajnpLrnlZnnqboKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bmlxdWVJZD9dKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDllK/kuIAgSUTvvIxgbnVsbGAg6KGo56S655WZ56m6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeD9dKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Z2Q5qCHIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnZDmoIcgWQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhZGRpbnRvYm9tCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMuYWRkSW50b0JvbSBwcm9wZXJ0eQoK5piv5ZCm5Yqg5YWlIEJPTQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFkZEludG9Cb20/OiBib29sZWFuOwpgYGAKCiMjIyBkZXNpZ25hdG9yCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMuZGVzaWduYXRvciBwcm9wZXJ0eQoK5L2N5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzaWduYXRvcj86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIGxheWVyCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubGF5ZXIgcHJvcGVydHkKCuWxggoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyPzogVFBDQl9MYXllcnNPZkNvbXBvbmVudDsKYGBgCgojIyMgbWFudWZhY3R1cmVyCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWFudWZhY3R1cmVyIHByb3BlcnR5CgrliLbpgKDllYbvvIxgbnVsbGAg6KGo56S655WZ56m6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWFudWZhY3R1cmVyPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgbWFudWZhY3R1cmVyaWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tYW51ZmFjdHVyZXJJZCBwcm9wZXJ0eQoK5Yi26YCg5ZWG57yW5Y+377yMYG51bGxgIOihqOekuueVmeepugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1hbnVmYWN0dXJlcklkPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgbmFtZQoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm5hbWUgcHJvcGVydHkKCuWQjeensO+8jGBudWxsYCDooajnpLrnlZnnqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgb3RoZXJwcm9wZXJ0eQoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm90aGVyUHJvcGVydHkgcHJvcGVydHkKCuWFtuWug+WPguaVsO+8jOmUruS4uuWxnuaAp+WQje+8jOWAvOS4uuWxnuaAp+WAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm90aGVyUHJvcGVydHk/OiBSZWNvcmQ8c3RyaW5nLCBhbnk+OwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMucHJpbWl0aXZlTG9jayBwcm9wZXJ0eQoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlTG9jaz86IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBzdXBwbGllcgoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnN1cHBsaWVyIHByb3BlcnR5CgrkvpvlupTllYbvvIxgbnVsbGAg6KGo56S655WZ56m6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3VwcGxpZXI/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBzdXBwbGllcmlkCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMuc3VwcGxpZXJJZCBwcm9wZXJ0eQoK5L6b5bqU5ZWG57yW5Y+377yMYG51bGxgIOihqOekuueVmeepugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1cHBsaWVySWQ/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyB1bmlxdWVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnVuaXF1ZUlkIHByb3BlcnR5CgrllK/kuIAgSUTvvIxgbnVsbGAg6KGo56S655WZ56m6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdW5pcXVlSWQ/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyB4CgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMueCBwcm9wZXJ0eQoK5Z2Q5qCHIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4PzogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMueSBwcm9wZXJ0eQoK5Z2Q5qCHIFkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5PzogbnVtYmVyOwpgYGAK
+# IPCB\_PrimitiveComponentModifyOptions interface
+
+器件修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentModifyOptions
+```
+
+## Remarks
+
+未传入的字段保持原值不变；`designator`<!-- -->、`name`<!-- -->、`uniqueId`<!-- -->、`manufacturer`<!-- -->、`manufacturerId`<!-- -->、`supplier`<!-- -->、`supplierId` 传入 `null` 表示清空对应属性
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addIntoBom?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否加入 BOM
+
+</td></tr>
+<tr><td>
+
+[designator?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 位号
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfComponent](../types/TPCB_LayersOfComponent.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[manufacturer?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[manufacturerId?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商编号，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[name?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 名称，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, any&gt;
+
+</td><td>
+
+_(Optional)_ 其它参数，键为属性名，值为属性值
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[supplier?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[supplierId?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商编号，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[uniqueId?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 唯一 ID，`null` 表示留空
+
+</td></tr>
+<tr><td>
+
+[x?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 X
+
+</td></tr>
+<tr><td>
+
+[y?](./IPCB_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### addintobom
+
+# IPCB\_PrimitiveComponentModifyOptions.addIntoBom property
+
+是否加入 BOM
+
+## Signature
+
+```typescript
+addIntoBom?: boolean;
+```
+
+### designator
+
+# IPCB\_PrimitiveComponentModifyOptions.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator?: string | null;
+```
+
+### layer
+
+# IPCB\_PrimitiveComponentModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfComponent;
+```
+
+### manufacturer
+
+# IPCB\_PrimitiveComponentModifyOptions.manufacturer property
+
+制造商，`null` 表示留空
+
+## Signature
+
+```typescript
+manufacturer?: string | null;
+```
+
+### manufacturerid
+
+# IPCB\_PrimitiveComponentModifyOptions.manufacturerId property
+
+制造商编号，`null` 表示留空
+
+## Signature
+
+```typescript
+manufacturerId?: string | null;
+```
+
+### name
+
+# IPCB\_PrimitiveComponentModifyOptions.name property
+
+名称，`null` 表示留空
+
+## Signature
+
+```typescript
+name?: string | null;
+```
+
+### otherproperty
+
+# IPCB\_PrimitiveComponentModifyOptions.otherProperty property
+
+其它参数，键为属性名，值为属性值
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, any>;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveComponentModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### rotation
+
+# IPCB\_PrimitiveComponentModifyOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### supplier
+
+# IPCB\_PrimitiveComponentModifyOptions.supplier property
+
+供应商，`null` 表示留空
+
+## Signature
+
+```typescript
+supplier?: string | null;
+```
+
+### supplierid
+
+# IPCB\_PrimitiveComponentModifyOptions.supplierId property
+
+供应商编号，`null` 表示留空
+
+## Signature
+
+```typescript
+supplierId?: string | null;
+```
+
+### uniqueid
+
+# IPCB\_PrimitiveComponentModifyOptions.uniqueId property
+
+唯一 ID，`null` 表示留空
+
+## Signature
+
+```typescript
+uniqueId?: string | null;
+```
+
+### x
+
+# IPCB\_PrimitiveComponentModifyOptions.x property
+
+坐标 X
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# IPCB\_PrimitiveComponentModifyOptions.y property
+
+坐标 Y
+
+## Signature
+
+```typescript
+y?: number;
+```

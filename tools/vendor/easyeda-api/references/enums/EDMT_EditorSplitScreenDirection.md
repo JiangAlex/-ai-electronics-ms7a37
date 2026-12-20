@@ -1,1 +1,52 @@
-IyBFRE1UXF9FZGl0b3JTcGxpdFNjcmVlbkRpcmVjdGlvbiBlbnVtCgpFZGl0b3Igc3BsaXQgc2NyZWVuIGRpcmVjdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRURNVF9FZGl0b3JTcGxpdFNjcmVlbkRpcmVjdGlvbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKSE9SSVpPTlRBTAoKPC90ZD48dGQ+CgpgJ2hvcml6b250YWwnYAoKPC90ZD48dGQ+CgrmsLTlubMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClZFUlRJQ0FMCgo8L3RkPjx0ZD4KCmAndmVydGljYWwnYAoKPC90ZD48dGQ+CgrlnoLnm7QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EDMT\_EditorSplitScreenDirection enum
+
+Editor split screen direction
+
+## Signature
+
+```typescript
+enum EDMT_EditorSplitScreenDirection
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+HORIZONTAL
+
+</td><td>
+
+`'horizontal'`
+
+</td><td>
+
+水平
+
+</td></tr>
+<tr><td>
+
+VERTICAL
+
+</td><td>
+
+`'vertical'`
+
+</td><td>
+
+垂直
+
+</td></tr>
+</tbody></table>

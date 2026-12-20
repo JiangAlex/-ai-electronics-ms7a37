@@ -1,1 +1,218 @@
-IyBJU0NIXF9QcmltaXRpdmUgaW50ZXJmYWNlCgpTY2hlbWF0aWMgcHJpbWl0aXZlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjcmVhdGVdKC4vSVNDSF9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgW0lTQ0hcX1ByaW1pdGl2ZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkgXHwgUHJvbWlzZSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZG9uZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCBQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlSWRdKC4vSVNDSF9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbRVNDSFxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVUeXBlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXNBc3luY10oLi9JU0NIX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBib29sZWFuCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZXNldF0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCBQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b0FzeW5jXSguL0lTQ0hfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFtJU0NIXF9QcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b1N5bmNdKC4vSVNDSF9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgW0lTQ0hcX1ByaW1pdGl2ZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjcmVhdGUKCiMgSVNDSFxfUHJpbWl0aXZlLmNyZWF0ZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNyZWF0ZTogKCkgPT4gSVNDSF9QcmltaXRpdmUgfCBQcm9taXNlPElTQ0hfUHJpbWl0aXZlPjsKYGBgCgojIyMgZG9uZQoKIyBJU0NIXF9QcmltaXRpdmUuZG9uZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRvbmU6ICgpID0+IElTQ0hfUHJpbWl0aXZlIHwgUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZT47CmBgYAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZWlkCgojIElTQ0hcX1ByaW1pdGl2ZS5nZXRTdGF0ZVxfUHJpbWl0aXZlSWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXRTdGF0ZV9QcmltaXRpdmVJZDogKCkgPT4gc3RyaW5nOwpgYGAKCiMjIyBnZXRzdGF0ZV9wcmltaXRpdmV0eXBlCgojIElTQ0hcX1ByaW1pdGl2ZS5nZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldFN0YXRlX1ByaW1pdGl2ZVR5cGU6ICgpID0+IEVTQ0hfUHJpbWl0aXZlVHlwZTsKYGBgCgojIyMgaXNhc3luYwoKIyBJU0NIXF9QcmltaXRpdmUuaXNBc3luYyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzQXN5bmM6ICgpID0+IGJvb2xlYW47CmBgYAoKIyMjIHJlc2V0CgojIElTQ0hcX1ByaW1pdGl2ZS5yZXNldCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlc2V0OiAoKSA9PiBJU0NIX1ByaW1pdGl2ZSB8IFByb21pc2U8SVNDSF9QcmltaXRpdmU+OwpgYGAKCiMjIyB0b2FzeW5jCgojIElTQ0hcX1ByaW1pdGl2ZS50b0FzeW5jIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9Bc3luYzogKCkgPT4gSVNDSF9QcmltaXRpdmU7CmBgYAoKIyMjIHRvc3luYwoKIyBJU0NIXF9QcmltaXRpdmUudG9TeW5jIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9TeW5jOiAoKSA9PiBJU0NIX1ByaW1pdGl2ZTsKYGBgCg==
+# ISCH\_Primitive interface
+
+Schematic primitive
+
+## Signature
+
+```typescript
+interface ISCH_Primitive
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ISCH\_Primitive](./ISCH_Primitive.md) \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[done](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ISCH\_Primitive](./ISCH_Primitive.md) \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ESCH\_PrimitiveType](../enums/ESCH_PrimitiveType.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[isAsync](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; boolean
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[reset](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ISCH\_Primitive](./ISCH_Primitive.md) \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[toAsync](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ISCH\_Primitive](./ISCH_Primitive.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[toSync](./ISCH_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [ISCH\_Primitive](./ISCH_Primitive.md)
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### create
+
+# ISCH\_Primitive.create property
+
+## Signature
+
+```typescript
+create: () => ISCH_Primitive | Promise<ISCH_Primitive>;
+```
+
+### done
+
+# ISCH\_Primitive.done property
+
+## Signature
+
+```typescript
+done: () => ISCH_Primitive | Promise<ISCH_Primitive>;
+```
+
+### getstate_primitiveid
+
+# ISCH\_Primitive.getState\_PrimitiveId property
+
+## Signature
+
+```typescript
+getState_PrimitiveId: () => string;
+```
+
+### getstate_primitivetype
+
+# ISCH\_Primitive.getState\_PrimitiveType property
+
+## Signature
+
+```typescript
+getState_PrimitiveType: () => ESCH_PrimitiveType;
+```
+
+### isasync
+
+# ISCH\_Primitive.isAsync property
+
+## Signature
+
+```typescript
+isAsync: () => boolean;
+```
+
+### reset
+
+# ISCH\_Primitive.reset property
+
+## Signature
+
+```typescript
+reset: () => ISCH_Primitive | Promise<ISCH_Primitive>;
+```
+
+### toasync
+
+# ISCH\_Primitive.toAsync property
+
+## Signature
+
+```typescript
+toAsync: () => ISCH_Primitive;
+```
+
+### tosync
+
+# ISCH\_Primitive.toSync property
+
+## Signature
+
+```typescript
+toSync: () => ISCH_Primitive;
+```

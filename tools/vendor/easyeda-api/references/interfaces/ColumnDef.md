@@ -1,1 +1,605 @@
-IyBDb2x1bW5EZWYgaW50ZXJmYWNlCgrliJflrprkuYkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgQ29sdW1uRGVmPFQgPSBhbnk+CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGlnbj9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltBbGlnbl0oLi4vdHlwZXMvQWxpZ24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlr7npvZDmlrnlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlZGl0YWJsZT9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4gXHwgW0NvbHVtbkVkaXRUcmlnZ2VyXSguL0NvbHVtbkVkaXRUcmlnZ2VyLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Y+v57yW6L6R77yM6buY6K6kIGZhbHNl77yI5LiN5LygID0g5LiN5Y+v57yW6L6R77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZWxsaXBzaXM/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljZXlhYPmoLzmlofmnKzmuqLlh7rnnIHnlaXlj7fvvJp0cnVlIOaXtuWNleihjOaIquaWre+8iOKApu+8iSsgaG92ZXIg5pi+56S65a6M5pW05paH5pysIHRvb2x0aXDjgIIg6buY6K6kIGZhbHNlIOKAlOKAlCDljZXlhYPmoLzpu5jorqTmjaLooYzlrozmlbTmmL7npLrvvIznnIHnlaXlj7fpnIDmmL7lvI/lvIDlkK/jgIIKCuKaoO+4jyDomZrmi5/mu5rliqjnuqbmnZ/vvJrmnKznu4Tku7bomZrmi5/mu5rliqjkuLrjgIzlm7rlrprooYzpq5jjgI3mlrnmoYjvvIjpnZ7liqjmgIHmtYvph4/vvInvvIwg5o2i6KGM5Lya5pKR6auYIGA8dHI+YCDlr7zoh7Tlj6/op4HooYzlrprkvY3plJnkvY3jgILlm6DmraTlvIDlkK8gYHZpcnR1YWxTY3JvbGxgIOaXtu+8jCDmiYDmnInlj6/og73otoXplb/mjaLooYznmoTliJflv4XpobvmmL7lvI8gYGVsbGlwc2lzOiB0cnVlYDwhLS0gLS0+77yI5oiW5L2/55SoIGAkdHJ1bmNhdGVgIOaPkuanve+8ieS/neivgeWNleihjOOAggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbHRlcmFibGU/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblj6/nrZvpgIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaWx0ZXJNYXRjaE1vZGU/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRmlsdGVyTWF0Y2hNb2RlXSguLi90eXBlcy9GaWx0ZXJNYXRjaE1vZGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrZvpgInljLnphY3mqKHlvI/vvIzpu5jorqTnlLEgdHlwZSDmjqjmlq3vvJp0ZXh0PWNvbnRhaW5z77yM5YW25L2Z77yIbnVtYmVyL3NlbGVjdC9jaGVja2JveC9kYXRlL2Jvb2xlYW7vvIk9ZXhhY3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaXhlZD9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidsZWZ0JyBcfCAncmlnaHQnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlm7rlrprliJfkvY3nva4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoaWRkZW4/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbpmpDol48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltrZXldKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmtleW9mIFQgJmFtcDsgc3RyaW5nCgo8L3RkPjx0ZD4KCuWIlyBrZXnvvIjlr7nlupTmlbDmja7lrZfmrrXlkI3vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZXJnZUJ5RmllbGQ/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgprZXlvZiBUICZhbXA7IHN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oyJ5a2X5q615YiG57uE6Ieq5Yqo5ZCI5bm277ya55u45ZCM5YC855qE6L+e57ut6KGM5ZCI5bm25Li65LiA5LiqIGNlbGwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5XaWR0aD9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA5bCP5YiX5a6977yIcHjvvInvvIzpu5jorqQgNTAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZXNpemFibGU/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblj6/mi5bmi73osIPmlbTliJflrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltydWxlcz9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltWYWxpZGF0aW9uUnVsZV0oLi9WYWxpZGF0aW9uUnVsZS5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWjsOaYjuW8j+agoemqjOinhOWIme+8iOe6r+aVsOaNru+8jOWPr+W6j+WIl+WMlu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlbGVjdExpc3Q/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbU2VsZWN0T3B0aW9uXSguL1NlbGVjdE9wdGlvbi5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWGhee9ruS4i+aLiea4suafk++8muaYvuekuumAiemhuSB0ZXh0IOiAjOmdnuWOn+Wni+WAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nsb3Q/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNleWFg+agvOWGhee9ruaPkuanveWQje+8iCQg5YmN57yA77yJ77yM5LuOIE1haW4g5L6n5YaF572u55uu5b2V6Kej5p6Q77yb6Z2eICQg5YmN57yA5oiW5pyq5ZG95Lit5YiZ5Zue6YCA6buY6K6k5riy5p+TCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2xvdFByb3BzP10oLi9Db2x1bW5EZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1NlcmlhbGl6YWJsZV0oLi4vdHlwZXMvU2VyaWFsaXphYmxlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Lyg57uZ5o+S5qe957uE5Lu255qE57qv5pWw5o2u77yIU2VyaWFsaXphYmxl77yM5Y+v6Leo5bm/5pKt77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc29ydGFibGU/XSguL0NvbHVtbkRlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblj6/mjpLluo8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3J0S2V5P10oLi9Db2x1bW5EZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IHN0cmluZ1xbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaOkuW6j+Wtl+aute+8iOm7mOiupOWPliBrZXnvvIzlj6/mjIflrprlrZfmrrXlkI3miJblrZfmrrXot6/lvoTmlbDnu4TvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3J0VHlwZT9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidzdHJpbmcnIFx8ICdudW1iZXInIFx8ICdkYXRlJwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5o6S5bqP57G75Z6L77yI6buY6K6k55SxIHR5cGUg5o6o5pat77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGVdKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrliJfmoIfpopgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlP10oLi9Db2x1bW5EZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0NvbHVtblR5cGVdKC4uL3R5cGVzL0NvbHVtblR5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliJfmlbDmja7nsbvlnovvvIzpu5jorqQgJ3RleHQn44CC5Yaz5a6a6buY6K6k5o6S5bqP57G75Z6L77yIc29ydFR5cGXvvInlkoznrZvpgInljLnphY3mqKHlvI/vvIhmaWx0ZXJNYXRjaE1vZGXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aD9dKC4vQ29sdW1uRGVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlciBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWIl+Wuve+8mm51bWJlciA9IOWDj+e0oOWAvO+8jHN0cmluZyA9IENTUyDlgLzvvIjlpoIgIjUwJSLjgIEiYXV0byLjgIEiMjAwcHgi77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFsaWduCgojIENvbHVtbkRlZi5hbGlnbiBwcm9wZXJ0eQoK5a+56b2Q5pa55byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWxpZ24/OiBBbGlnbjsKYGBgCgojIyMgZWRpdGFibGUKCiMgQ29sdW1uRGVmLmVkaXRhYmxlIHByb3BlcnR5CgrmmK/lkKblj6/nvJbovpHvvIzpu5jorqQgZmFsc2XvvIjkuI3kvKAgPSDkuI3lj6/nvJbovpHvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplZGl0YWJsZT86IGJvb2xlYW4gfCBDb2x1bW5FZGl0VHJpZ2dlcjsKYGBgCgojIyMgZWxsaXBzaXMKCiMgQ29sdW1uRGVmLmVsbGlwc2lzIHByb3BlcnR5CgrljZXlhYPmoLzmlofmnKzmuqLlh7rnnIHnlaXlj7fvvJp0cnVlIOaXtuWNleihjOaIquaWre+8iOKApu+8iSsgaG92ZXIg5pi+56S65a6M5pW05paH5pysIHRvb2x0aXDjgIIg6buY6K6kIGZhbHNlIOKAlOKAlCDljZXlhYPmoLzpu5jorqTmjaLooYzlrozmlbTmmL7npLrvvIznnIHnlaXlj7fpnIDmmL7lvI/lvIDlkK/jgIIKCuKaoO+4jyDomZrmi5/mu5rliqjnuqbmnZ/vvJrmnKznu4Tku7bomZrmi5/mu5rliqjkuLrjgIzlm7rlrprooYzpq5jjgI3mlrnmoYjvvIjpnZ7liqjmgIHmtYvph4/vvInvvIwg5o2i6KGM5Lya5pKR6auYIGA8dHI+YCDlr7zoh7Tlj6/op4HooYzlrprkvY3plJnkvY3jgILlm6DmraTlvIDlkK8gYHZpcnR1YWxTY3JvbGxgIOaXtu+8jCDmiYDmnInlj6/og73otoXplb/mjaLooYznmoTliJflv4XpobvmmL7lvI8gYGVsbGlwc2lzOiB0cnVlYDwhLS0gLS0+77yI5oiW5L2/55SoIGAkdHJ1bmNhdGVgIOaPkuanve+8ieS/neivgeWNleihjOOAggoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVsbGlwc2lzPzogYm9vbGVhbjsKYGBgCgojIyMgZmlsdGVyYWJsZQoKIyBDb2x1bW5EZWYuZmlsdGVyYWJsZSBwcm9wZXJ0eQoK5piv5ZCm5Y+v562b6YCJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsdGVyYWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIGZpbHRlcm1hdGNobW9kZQoKIyBDb2x1bW5EZWYuZmlsdGVyTWF0Y2hNb2RlIHByb3BlcnR5CgrnrZvpgInljLnphY3mqKHlvI/vvIzpu5jorqTnlLEgdHlwZSDmjqjmlq3vvJp0ZXh0PWNvbnRhaW5z77yM5YW25L2Z77yIbnVtYmVyL3NlbGVjdC9jaGVja2JveC9kYXRlL2Jvb2xlYW7vvIk9ZXhhY3QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWx0ZXJNYXRjaE1vZGU/OiBGaWx0ZXJNYXRjaE1vZGU7CmBgYAoKIyMjIGZpeGVkCgojIENvbHVtbkRlZi5maXhlZCBwcm9wZXJ0eQoK5Zu65a6a5YiX5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZml4ZWQ/OiAnbGVmdCcgfCAncmlnaHQnOwpgYGAKCiMjIyBoaWRkZW4KCiMgQ29sdW1uRGVmLmhpZGRlbiBwcm9wZXJ0eQoK5piv5ZCm6ZqQ6JePCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGlkZGVuPzogYm9vbGVhbjsKYGBgCgojIyMga2V5CgojIENvbHVtbkRlZi5rZXkgcHJvcGVydHkKCuWIlyBrZXnvvIjlr7nlupTmlbDmja7lrZfmrrXlkI3vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAprZXk6IGtleW9mIFQgJiBzdHJpbmc7CmBgYAoKIyMjIG1lcmdlYnlmaWVsZAoKIyBDb2x1bW5EZWYubWVyZ2VCeUZpZWxkIHByb3BlcnR5CgrmjInlrZfmrrXliIbnu4Toh6rliqjlkIjlubbvvJrnm7jlkIzlgLznmoTov57nu63ooYzlkIjlubbkuLrkuIDkuKogY2VsbAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1lcmdlQnlGaWVsZD86IGtleW9mIFQgJiBzdHJpbmc7CmBgYAoKIyMjIG1pbndpZHRoCgojIENvbHVtbkRlZi5taW5XaWR0aCBwcm9wZXJ0eQoK5pyA5bCP5YiX5a6977yIcHjvvInvvIzpu5jorqQgNTAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5XaWR0aD86IG51bWJlcjsKYGBgCgojIyMgcmVzaXphYmxlCgojIENvbHVtbkRlZi5yZXNpemFibGUgcHJvcGVydHkKCuaYr+WQpuWPr+aLluaLveiwg+aVtOWIl+WuvQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlc2l6YWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIHJ1bGVzCgojIENvbHVtbkRlZi5ydWxlcyBwcm9wZXJ0eQoK5aOw5piO5byP5qCh6aqM6KeE5YiZ77yI57qv5pWw5o2u77yM5Y+v5bqP5YiX5YyW77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcnVsZXM/OiBWYWxpZGF0aW9uUnVsZVtdOwpgYGAKCiMjIyBzZWxlY3RsaXN0CgojIENvbHVtbkRlZi5zZWxlY3RMaXN0IHByb3BlcnR5CgrlhoXnva7kuIvmi4nmuLLmn5PvvJrmmL7npLrpgInpobkgdGV4dCDogIzpnZ7ljp/lp4vlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWxlY3RMaXN0PzogU2VsZWN0T3B0aW9uW107CmBgYAoKIyMjIHNsb3QKCiMgQ29sdW1uRGVmLnNsb3QgcHJvcGVydHkKCuWNleWFg+agvOWGhee9ruaPkuanveWQje+8iCQg5YmN57yA77yJ77yM5LuOIE1haW4g5L6n5YaF572u55uu5b2V6Kej5p6Q77yb6Z2eICQg5YmN57yA5oiW5pyq5ZG95Lit5YiZ5Zue6YCA6buY6K6k5riy5p+TCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2xvdD86IHN0cmluZzsKYGBgCgojIyMgc2xvdHByb3BzCgojIENvbHVtbkRlZi5zbG90UHJvcHMgcHJvcGVydHkKCuS8oOe7meaPkuanvee7hOS7tueahOe6r+aVsOaNru+8iFNlcmlhbGl6YWJsZe+8jOWPr+i3qOW5v+aSre+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNsb3RQcm9wcz86IFNlcmlhbGl6YWJsZTsKYGBgCgojIyMgc29ydGFibGUKCiMgQ29sdW1uRGVmLnNvcnRhYmxlIHByb3BlcnR5CgrmmK/lkKblj6/mjpLluo8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzb3J0YWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIHNvcnRrZXkKCiMgQ29sdW1uRGVmLnNvcnRLZXkgcHJvcGVydHkKCuaOkuW6j+Wtl+aute+8iOm7mOiupOWPliBrZXnvvIzlj6/mjIflrprlrZfmrrXlkI3miJblrZfmrrXot6/lvoTmlbDnu4TvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzb3J0S2V5Pzogc3RyaW5nIHwgc3RyaW5nW107CmBgYAoKIyMjIHNvcnR0eXBlCgojIENvbHVtbkRlZi5zb3J0VHlwZSBwcm9wZXJ0eQoK5o6S5bqP57G75Z6L77yI6buY6K6k55SxIHR5cGUg5o6o5pat77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc29ydFR5cGU/OiAnc3RyaW5nJyB8ICdudW1iZXInIHwgJ2RhdGUnOwpgYGAKCiMjIyB0aXRsZQoKIyBDb2x1bW5EZWYudGl0bGUgcHJvcGVydHkKCuWIl+agh+mimAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlOiBzdHJpbmc7CmBgYAoKIyMjIHR5cGUKCiMgQ29sdW1uRGVmLnR5cGUgcHJvcGVydHkKCuWIl+aVsOaNruexu+Wei++8jOm7mOiupCAndGV4dCfjgILlhrPlrprpu5jorqTmjpLluo/nsbvlnovvvIhzb3J0VHlwZe+8ieWSjOetm+mAieWMuemFjeaooeW8j++8iGZpbHRlck1hdGNoTW9kZe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU/OiBDb2x1bW5UeXBlOwpgYGAKCiMjIyB3aWR0aAoKIyBDb2x1bW5EZWYud2lkdGggcHJvcGVydHkKCuWIl+Wuve+8mm51bWJlciA9IOWDj+e0oOWAvO+8jHN0cmluZyA9IENTUyDlgLzvvIjlpoIgIjUwJSLjgIEiYXV0byLjgIEiMjAwcHgi77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg/OiBudW1iZXIgfCBzdHJpbmc7CmBgYAo=
+# ColumnDef interface
+
+列定义
+
+## Signature
+
+```typescript
+interface ColumnDef<T = any>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[align?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[Align](../types/Align.md)
+
+</td><td>
+
+_(Optional)_ 对齐方式
+
+</td></tr>
+<tr><td>
+
+[editable?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean \| [ColumnEditTrigger](./ColumnEditTrigger.md)
+
+</td><td>
+
+_(Optional)_ 是否可编辑，默认 false（不传 = 不可编辑）
+
+</td></tr>
+<tr><td>
+
+[ellipsis?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 单元格文本溢出省略号：true 时单行截断（…）+ hover 显示完整文本 tooltip。 默认 false —— 单元格默认换行完整显示，省略号需显式开启。
+
+⚠️ 虚拟滚动约束：本组件虚拟滚动为「固定行高」方案（非动态测量）， 换行会撑高 `<tr>` 导致可见行定位错位。因此开启 `virtualScroll` 时， 所有可能超长换行的列必须显式 `ellipsis: true`<!-- -->（或使用 `$truncate` 插槽）保证单行。
+
+</td></tr>
+<tr><td>
+
+[filterable?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否可筛选
+
+</td></tr>
+<tr><td>
+
+[filterMatchMode?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[FilterMatchMode](../types/FilterMatchMode.md)
+
+</td><td>
+
+_(Optional)_ 筛选匹配模式，默认由 type 推断：text=contains，其余（number/select/checkbox/date/boolean）=exact
+
+</td></tr>
+<tr><td>
+
+[fixed?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+'left' \| 'right'
+
+</td><td>
+
+_(Optional)_ 固定列位置
+
+</td></tr>
+<tr><td>
+
+[hidden?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否隐藏
+
+</td></tr>
+<tr><td>
+
+[key](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+keyof T &amp; string
+
+</td><td>
+
+列 key（对应数据字段名）
+
+</td></tr>
+<tr><td>
+
+[mergeByField?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+keyof T &amp; string
+
+</td><td>
+
+_(Optional)_ 按字段分组自动合并：相同值的连续行合并为一个 cell
+
+</td></tr>
+<tr><td>
+
+[minWidth?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小列宽（px），默认 50
+
+</td></tr>
+<tr><td>
+
+[resizable?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否可拖拽调整列宽
+
+</td></tr>
+<tr><td>
+
+[rules?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[ValidationRule](./ValidationRule.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ 声明式校验规则（纯数据，可序列化）
+
+</td></tr>
+<tr><td>
+
+[selectList?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[SelectOption](./SelectOption.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ 内置下拉渲染：显示选项 text 而非原始值
+
+</td></tr>
+<tr><td>
+
+[slot?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 单元格内置插槽名（$ 前缀），从 Main 侧内置目录解析；非 $ 前缀或未命中则回退默认渲染
+
+</td></tr>
+<tr><td>
+
+[slotProps?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[Serializable](../types/Serializable.md)
+
+</td><td>
+
+_(Optional)_ 传给插槽组件的纯数据（Serializable，可跨广播）
+
+</td></tr>
+<tr><td>
+
+[sortable?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否可排序
+
+</td></tr>
+<tr><td>
+
+[sortKey?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+string \| string\[\]
+
+</td><td>
+
+_(Optional)_ 排序字段（默认取 key，可指定字段名或字段路径数组）
+
+</td></tr>
+<tr><td>
+
+[sortType?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+'string' \| 'number' \| 'date'
+
+</td><td>
+
+_(Optional)_ 排序类型（默认由 type 推断）
+
+</td></tr>
+<tr><td>
+
+[title](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+列标题
+
+</td></tr>
+<tr><td>
+
+[type?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+[ColumnType](../types/ColumnType.md)
+
+</td><td>
+
+_(Optional)_ 列数据类型，默认 'text'。决定默认排序类型（sortType）和筛选匹配模式（filterMatchMode）
+
+</td></tr>
+<tr><td>
+
+[width?](./ColumnDef.md)
+
+</td><td>
+
+</td><td>
+
+number \| string
+
+</td><td>
+
+_(Optional)_ 列宽：number = 像素值，string = CSS 值（如 "50%"、"auto"、"200px"）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### align
+
+# ColumnDef.align property
+
+对齐方式
+
+## Signature
+
+```typescript
+align?: Align;
+```
+
+### editable
+
+# ColumnDef.editable property
+
+是否可编辑，默认 false（不传 = 不可编辑）
+
+## Signature
+
+```typescript
+editable?: boolean | ColumnEditTrigger;
+```
+
+### ellipsis
+
+# ColumnDef.ellipsis property
+
+单元格文本溢出省略号：true 时单行截断（…）+ hover 显示完整文本 tooltip。 默认 false —— 单元格默认换行完整显示，省略号需显式开启。
+
+⚠️ 虚拟滚动约束：本组件虚拟滚动为「固定行高」方案（非动态测量）， 换行会撑高 `<tr>` 导致可见行定位错位。因此开启 `virtualScroll` 时， 所有可能超长换行的列必须显式 `ellipsis: true`<!-- -->（或使用 `$truncate` 插槽）保证单行。
+
+## Signature
+
+```typescript
+ellipsis?: boolean;
+```
+
+### filterable
+
+# ColumnDef.filterable property
+
+是否可筛选
+
+## Signature
+
+```typescript
+filterable?: boolean;
+```
+
+### filtermatchmode
+
+# ColumnDef.filterMatchMode property
+
+筛选匹配模式，默认由 type 推断：text=contains，其余（number/select/checkbox/date/boolean）=exact
+
+## Signature
+
+```typescript
+filterMatchMode?: FilterMatchMode;
+```
+
+### fixed
+
+# ColumnDef.fixed property
+
+固定列位置
+
+## Signature
+
+```typescript
+fixed?: 'left' | 'right';
+```
+
+### hidden
+
+# ColumnDef.hidden property
+
+是否隐藏
+
+## Signature
+
+```typescript
+hidden?: boolean;
+```
+
+### key
+
+# ColumnDef.key property
+
+列 key（对应数据字段名）
+
+## Signature
+
+```typescript
+key: keyof T & string;
+```
+
+### mergebyfield
+
+# ColumnDef.mergeByField property
+
+按字段分组自动合并：相同值的连续行合并为一个 cell
+
+## Signature
+
+```typescript
+mergeByField?: keyof T & string;
+```
+
+### minwidth
+
+# ColumnDef.minWidth property
+
+最小列宽（px），默认 50
+
+## Signature
+
+```typescript
+minWidth?: number;
+```
+
+### resizable
+
+# ColumnDef.resizable property
+
+是否可拖拽调整列宽
+
+## Signature
+
+```typescript
+resizable?: boolean;
+```
+
+### rules
+
+# ColumnDef.rules property
+
+声明式校验规则（纯数据，可序列化）
+
+## Signature
+
+```typescript
+rules?: ValidationRule[];
+```
+
+### selectlist
+
+# ColumnDef.selectList property
+
+内置下拉渲染：显示选项 text 而非原始值
+
+## Signature
+
+```typescript
+selectList?: SelectOption[];
+```
+
+### slot
+
+# ColumnDef.slot property
+
+单元格内置插槽名（$ 前缀），从 Main 侧内置目录解析；非 $ 前缀或未命中则回退默认渲染
+
+## Signature
+
+```typescript
+slot?: string;
+```
+
+### slotprops
+
+# ColumnDef.slotProps property
+
+传给插槽组件的纯数据（Serializable，可跨广播）
+
+## Signature
+
+```typescript
+slotProps?: Serializable;
+```
+
+### sortable
+
+# ColumnDef.sortable property
+
+是否可排序
+
+## Signature
+
+```typescript
+sortable?: boolean;
+```
+
+### sortkey
+
+# ColumnDef.sortKey property
+
+排序字段（默认取 key，可指定字段名或字段路径数组）
+
+## Signature
+
+```typescript
+sortKey?: string | string[];
+```
+
+### sorttype
+
+# ColumnDef.sortType property
+
+排序类型（默认由 type 推断）
+
+## Signature
+
+```typescript
+sortType?: 'string' | 'number' | 'date';
+```
+
+### title
+
+# ColumnDef.title property
+
+列标题
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### type
+
+# ColumnDef.type property
+
+列数据类型，默认 'text'。决定默认排序类型（sortType）和筛选匹配模式（filterMatchMode）
+
+## Signature
+
+```typescript
+type?: ColumnType;
+```
+
+### width
+
+# ColumnDef.width property
+
+列宽：number = 像素值，string = CSS 值（如 "50%"、"auto"、"200px"）
+
+## Signature
+
+```typescript
+width?: number | string;
+```

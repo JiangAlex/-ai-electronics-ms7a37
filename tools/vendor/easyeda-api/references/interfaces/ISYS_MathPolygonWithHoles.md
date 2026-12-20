@@ -1,1 +1,92 @@
-IyBJU1lTXF9NYXRoUG9seWdvbldpdGhIb2xlcyBpbnRlcmZhY2UKClBvbHlnb24gd2l0aCBob2xlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX01hdGhQb2x5Z29uV2l0aEhvbGVzCmBgYAoKIyMgUmVtYXJrcwoKQ29udGFpbnMgb25lIG91dGVyIHJpbmcgYW5kIHplcm8gdG8gbXVsdGlwbGUgaG9sZXMgKGlubmVyIHJpbmdzKSwgcHJlc2VydmluZyB0aGUgY29tcGxldGUgdG9wb2xvZ3kKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaG9sZXNdKC4vSVNZU19NYXRoUG9seWdvbldpdGhIb2xlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtBcnJheSZsdDtbSVNZU1xfTWF0aFBvaW50XSguL0lTWVNfTWF0aFBvaW50Lm1kKTwhLS0gLS0+Jmd0OyZndDsKCjwvdGQ+PHRkPgoKQXJyYXkgb2YgaG9sZXMgKGlubmVyIHJpbmdzKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW291dGVyXSguL0lTWVNfTWF0aFBvbHlnb25XaXRoSG9sZXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX01hdGhQb2ludF0oLi9JU1lTX01hdGhQb2ludC5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKT3V0ZXIgcmluZwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBob2xlcwoKIyBJU1lTXF9NYXRoUG9seWdvbldpdGhIb2xlcy5ob2xlcyBwcm9wZXJ0eQoKQXJyYXkgb2YgaG9sZXMgKGlubmVyIHJpbmdzKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGVzOiBBcnJheTxBcnJheTxJU1lTX01hdGhQb2ludD4+OwpgYGAKCiMjIyBvdXRlcgoKIyBJU1lTXF9NYXRoUG9seWdvbldpdGhIb2xlcy5vdXRlciBwcm9wZXJ0eQoKT3V0ZXIgcmluZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm91dGVyOiBBcnJheTxJU1lTX01hdGhQb2ludD47CmBgYAo=
+# ISYS\_MathPolygonWithHoles interface
+
+Polygon with holes
+
+## Signature
+
+```typescript
+interface ISYS_MathPolygonWithHoles
+```
+
+## Remarks
+
+Contains one outer ring and zero to multiple holes (inner rings), preserving the complete topology
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[holes](./ISYS_MathPolygonWithHoles.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;[ISYS\_MathPoint](./ISYS_MathPoint.md)<!-- -->&gt;&gt;
+
+</td><td>
+
+Array of holes (inner rings)
+
+</td></tr>
+<tr><td>
+
+[outer](./ISYS_MathPolygonWithHoles.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_MathPoint](./ISYS_MathPoint.md)<!-- -->&gt;
+
+</td><td>
+
+Outer ring
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### holes
+
+# ISYS\_MathPolygonWithHoles.holes property
+
+Array of holes (inner rings)
+
+## Signature
+
+```typescript
+holes: Array<Array<ISYS_MathPoint>>;
+```
+
+### outer
+
+# ISYS\_MathPolygonWithHoles.outer property
+
+Outer ring
+
+## Signature
+
+```typescript
+outer: Array<ISYS_MathPoint>;
+```

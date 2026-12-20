@@ -1,1 +1,33 @@
-IyBFU2NoRmlsbFN0eWxlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5aGr5YWF5qC35byPCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBOT05FYCB8IHN0cmluZyB8IOaXoOWhq+WFhSB8CnwgYFNPTElEYCB8IHN0cmluZyB8IOWunuW/g+Whq+WFhSB8CnwgYEdSSURgIHwgc3RyaW5nIHwg572R5qC8IHwKfCBgSE9SSVpPTlRBTF9MSU5FYCB8IHN0cmluZyB8IOaoque6vyB8CnwgYFZFUlRJQ0FMX0xJTkVgIHwgc3RyaW5nIHwg56uW57q/IHwKfCBgUkhPTUJJQ2AgfCBzdHJpbmcgfCDoj7HlvaLnvZHmoLwgfAp8IGBMRUZUX1NMQVNIX0xJTkVgIHwgc3RyaW5nIHwg5bem5pac57q/IHwKfCBgUklHSFRfU0xBU0hfTElORWAgfCBzdHJpbmcgfCDlj7Pmlpznur8gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2Utc2NoLWZpbGwtc3R5bGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXNjaC1maWxsLXN0eWxlLm1kKQoK
+# ESchFillStyle
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+填充样式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NONE` | string | 无填充 |
+| `SOLID` | string | 实心填充 |
+| `GRID` | string | 网格 |
+| `HORIZONTAL_LINE` | string | 横线 |
+| `VERTICAL_LINE` | string | 竖线 |
+| `RHOMBIC` | string | 菱形网格 |
+| `LEFT_SLASH_LINE` | string | 左斜线 |
+| `RIGHT_SLASH_LINE` | string | 右斜线 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-sch-fill-style.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-sch-fill-style.md)
+

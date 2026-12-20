@@ -1,1 +1,56 @@
-IyBFUENCXF9QYW5lbGl6ZURpcmVjdGlvbiBlbnVtCgrmi7zmnb/liIbmnb/mlrnlkJEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUGFuZWxpemVEaXJlY3Rpb24KYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkhPUklaT05UQUwKCjwvdGQ+PHRkPgoKYCdob3Jpem9udGFsJ2AKCjwvdGQ+PHRkPgoK5rC05bmz77ya5LiK5LiL5p2/5LmL6Ze077yI5rC05bmz5YiG5p2/57q/77yJ5L2/55So6YKu56Wo5a2U6L+e5o6l77yM5bem5Y+z5p2/5LmL6Ze05L2/55SoIFYg5YmyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpWRVJUSUNBTAoKPC90ZD48dGQ+CgpgJ3ZlcnRpY2FsJ2AKCjwvdGQ+PHRkPgoK5Z6C55u077ya5bem5Y+z5p2/5LmL6Ze077yI5Z6C55u05YiG5p2/57q/77yJ5L2/55So6YKu56Wo5a2U6L+e5o6l77yM5LiK5LiL5p2/5LmL6Ze05L2/55SoIFYg5YmyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuS7heaLvOadv+i/nuaOpeexu+Wei+S4uiBWIOWJsiArIOmCruelqOWtlOaXtu+8jOeUqOS6juaMh+WumumCruelqOWtlOaJgOWcqOeahOaWueWQkQ==
+# EPCB\_PanelizeDirection enum
+
+拼板分板方向
+
+## Signature
+
+```typescript
+enum EPCB_PanelizeDirection
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+HORIZONTAL
+
+</td><td>
+
+`'horizontal'`
+
+</td><td>
+
+水平：上下板之间（水平分板线）使用邮票孔连接，左右板之间使用 V 割
+
+</td></tr>
+<tr><td>
+
+VERTICAL
+
+</td><td>
+
+`'vertical'`
+
+</td><td>
+
+垂直：左右板之间（垂直分板线）使用邮票孔连接，上下板之间使用 V 割
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+仅拼板连接类型为 V 割 + 邮票孔时，用于指定邮票孔所在的方向

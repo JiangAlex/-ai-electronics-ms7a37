@@ -1,1 +1,67 @@
-IyBFUE5MXF9UZXh0SEFsaWduIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5paH5pys5rC05bmz5a+56b2Q5pa55byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX1RleHRIQWxpZ24KYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkNFTlRFUgoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDmsLTlubPlsYXkuK0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxFRlQKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5bem5a+56b2QCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpSSUdIVAoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlj7Plr7npvZAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPNL\_TextHAlign enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+文本水平对齐方式
+
+## Signature
+
+```typescript
+enum EPNL_TextHAlign
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CENTER
+
+</td><td>
+
+`1`
+
+</td><td>
+
+**_(ALPHA)_** 水平居中
+
+</td></tr>
+<tr><td>
+
+LEFT
+
+</td><td>
+
+`0`
+
+</td><td>
+
+**_(ALPHA)_** 左对齐
+
+</td></tr>
+<tr><td>
+
+RIGHT
+
+</td><td>
+
+`2`
+
+</td><td>
+
+**_(ALPHA)_** 右对齐
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,67 @@
-IyBUUENCXF9QcmltaXRpdmVEaW1lbnNpb25Db29yZGluYXRlU2V0IHR5cGUKCkRpbWVuc2lvbiBjb29yZGluYXRlIHNldAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9QcmltaXRpdmVEaW1lbnNpb25Db29yZGluYXRlU2V0Cgk9IHwgW251bWJlciwgbnVtYmVyLCBudW1iZXIsIG51bWJlciwgbnVtYmVyLCBudW1iZXJdCgkJfCBbbnVtYmVyLCBudW1iZXIsIG51bWJlciwgbnVtYmVyLCBudW1iZXIsIG51bWJlciwgbnVtYmVyLCBudW1iZXJdOwpgYGAKCiMjIFJlbWFya3MKClRoZSBkaW1lbnNpb24gY29vcmRpbmF0ZSBzZXQgaGFzIHRoZSBmb2xsb3dpbmcgdGhyZWUgW2RpbWVuc2lvbiB0eXBlc10oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVEaW1lbnNpb25UeXBlLm1kKTwhLS0gLS0+OgoKMS4gUmFkaXVzIGRpbWVuc2lvbgoKYFt4MSwgeTEsIHgyLCB5MiwgeDMsIHkzXWAKCi0gYHtudW1iZXJ9YCBgeDFgIC0gWCBvZiB0aGUgZW5kcG9pbnQgb24gdGhlIGNpcmNsZS9hcmMKCi0gYHtudW1iZXJ9YCBgeTFgIC0gWSBvZiB0aGUgZW5kcG9pbnQgb24gdGhlIGNpcmNsZS9hcmMKCi0gYHtudW1iZXJ9YCBgeDJgIC0gWCBvZiB0aGUgZW5kcG9pbnQgYXQgdGhlIHRhaWwgb2YgdGhlIGRpbWVuc2lvbiBsaW5lCgotIGB7bnVtYmVyfWAgYHkyYCAtIFkgb2YgdGhlIGVuZHBvaW50IGF0IHRoZSB0YWlsIG9mIHRoZSBkaW1lbnNpb24gbGluZQoKLSBge251bWJlcn1gIGB4M2AgLSBYIG9mIHRoZSBib3R0b20tbGVmdCBlbmRwb2ludCBvZiB0aGUgZGltZW5zaW9uIHRleHQKCi0gYHtudW1iZXJ9YCBgeTNgIC0gWSBvZiB0aGUgYm90dG9tLWxlZnQgZW5kcG9pbnQgb2YgdGhlIGRpbWVuc2lvbiB0ZXh0CgoyLiBMZW5ndGggZGltZW5zaW9uCgpgW3gxLCB5MSwgeDIsIHkyLCB4MywgeTMsIHg0LCB5NF1gCgotIGB7bnVtYmVyfWAgYHgxYCAtIFggb2YgdGhlIGZpcnN0IG1lYXN1cmVtZW50IGVuZHBvaW50CgotIGB7bnVtYmVyfWAgYHkxYCAtIFkgb2YgdGhlIGZpcnN0IG1lYXN1cmVtZW50IGVuZHBvaW50CgotIGB7bnVtYmVyfWAgYHgyYCAtIFggb2YgdGhlIGZpcnN0IGRpbWVuc2lvbiBhcnJvdyBlbmRwb2ludAoKLSBge251bWJlcn1gIGB5MmAgLSBZIG9mIHRoZSBmaXJzdCBkaW1lbnNpb24gYXJyb3cgZW5kcG9pbnQKCi0gYHtudW1iZXJ9YCBgeDNgIC0gWCBvZiB0aGUgc2Vjb25kIGRpbWVuc2lvbiBhcnJvdyBlbmRwb2ludAoKLSBge251bWJlcn1gIGB5M2AgLSBZIG9mIHRoZSBzZWNvbmQgZGltZW5zaW9uIGFycm93IGVuZHBvaW50CgotIGB7bnVtYmVyfWAgYHg0YCAtIFggb2YgdGhlIHNlY29uZCBtZWFzdXJlbWVudCBlbmRwb2ludAoKLSBge251bWJlcn1gIGB5NGAgLSBZIG9mIHRoZSBzZWNvbmQgbWVhc3VyZW1lbnQgZW5kcG9pbnQKCjMuIEFuZ2xlIGRpbWVuc2lvbgoKYFt4MSwgeTEsIHgyLCB5MiwgeDMsIHkzXWAKCi0gYHtudW1iZXJ9YCBgeDFgIC0gWCBvZiB0aGUgZmlyc3Qgc2lkZSBlbmRwb2ludAoKLSBge251bWJlcn1gIGB5MWAgLSBZIG9mIHRoZSBmaXJzdCBzaWRlIGVuZHBvaW50CgotIGB7bnVtYmVyfWAgYHgyYCAtIFggb2YgdGhlIGFuZ2xlIGNlbnRlcgoKLSBge251bWJlcn1gIGB5MmAgLSBZIG9mIHRoZSBhbmdsZSBjZW50ZXIKCi0gYHtudW1iZXJ9YCBgeDNgIC0gWCBvZiB0aGUgc2Vjb25kIHNpZGUgZW5kcG9pbnQKCi0gYHtudW1iZXJ9YCBgeTNgIC0gWSBvZiB0aGUgc2Vjb25kIHNpZGUgZW5kcG9pbnQ=
+# TPCB\_PrimitiveDimensionCoordinateSet type
+
+Dimension coordinate set
+
+## Signature
+
+```typescript
+type TPCB_PrimitiveDimensionCoordinateSet
+	= | [number, number, number, number, number, number]
+		| [number, number, number, number, number, number, number, number];
+```
+
+## Remarks
+
+The dimension coordinate set has the following three [dimension types](../enums/EPCB_PrimitiveDimensionType.md)<!-- -->:
+
+1. Radius dimension
+
+`[x1, y1, x2, y2, x3, y3]`
+
+- `{number}` `x1` - X of the endpoint on the circle/arc
+
+- `{number}` `y1` - Y of the endpoint on the circle/arc
+
+- `{number}` `x2` - X of the endpoint at the tail of the dimension line
+
+- `{number}` `y2` - Y of the endpoint at the tail of the dimension line
+
+- `{number}` `x3` - X of the bottom-left endpoint of the dimension text
+
+- `{number}` `y3` - Y of the bottom-left endpoint of the dimension text
+
+2. Length dimension
+
+`[x1, y1, x2, y2, x3, y3, x4, y4]`
+
+- `{number}` `x1` - X of the first measurement endpoint
+
+- `{number}` `y1` - Y of the first measurement endpoint
+
+- `{number}` `x2` - X of the first dimension arrow endpoint
+
+- `{number}` `y2` - Y of the first dimension arrow endpoint
+
+- `{number}` `x3` - X of the second dimension arrow endpoint
+
+- `{number}` `y3` - Y of the second dimension arrow endpoint
+
+- `{number}` `x4` - X of the second measurement endpoint
+
+- `{number}` `y4` - Y of the second measurement endpoint
+
+3. Angle dimension
+
+`[x1, y1, x2, y2, x3, y3]`
+
+- `{number}` `x1` - X of the first side endpoint
+
+- `{number}` `y1` - Y of the first side endpoint
+
+- `{number}` `x2` - X of the angle center
+
+- `{number}` `y2` - Y of the angle center
+
+- `{number}` `x3` - X of the second side endpoint
+
+- `{number}` `y3` - Y of the second side endpoint

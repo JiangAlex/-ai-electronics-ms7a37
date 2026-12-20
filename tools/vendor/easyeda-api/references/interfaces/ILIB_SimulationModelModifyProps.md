@@ -1,1 +1,115 @@
-IyBJTElCXF9TaW11bGF0aW9uTW9kZWxNb2RpZnlQcm9wcyBpbnRlcmZhY2UKCuS7v+ecn+aooeWei+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX1NpbXVsYXRpb25Nb2RlbE1vZGlmeVByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttb2RlbENhdGVnb3J5P10oLi9JTElCX1NpbXVsYXRpb25Nb2RlbE1vZGlmeVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Lu/55yf5qih5Z6L5YiG57G7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxOYW1lP10oLi9JTElCX1NpbXVsYXRpb25Nb2RlbE1vZGlmeVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Lu/55yf5qih5Z6L5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxQaW4/XSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsTW9kaWZ5UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDku7/nnJ/mqKHlnovlvJXohJrvvIzlpoIgYCcxLDInYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBtb2RlbGNhdGVnb3J5CgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbE1vZGlmeVByb3BzLm1vZGVsQ2F0ZWdvcnkgcHJvcGVydHkKCuS7v+ecn+aooeWei+WIhuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsQ2F0ZWdvcnk/OiBzdHJpbmc7CmBgYAoKIyMjIG1vZGVsbmFtZQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxNb2RpZnlQcm9wcy5tb2RlbE5hbWUgcHJvcGVydHkKCuS7v+ecn+aooeWei+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsTmFtZT86IHN0cmluZzsKYGBgCgojIyMgbW9kZWxwaW4KCiMgSUxJQlxfU2ltdWxhdGlvbk1vZGVsTW9kaWZ5UHJvcHMubW9kZWxQaW4gcHJvcGVydHkKCuS7v+ecn+aooeWei+W8leiEmu+8jOWmgiBgJzEsMidgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxQaW4/OiBzdHJpbmc7CmBgYAo=
+# ILIB\_SimulationModelModifyProps interface
+
+仿真模型修改参数
+
+## Signature
+
+```typescript
+interface ILIB_SimulationModelModifyProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[modelCategory?](./ILIB_SimulationModelModifyProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型分类
+
+</td></tr>
+<tr><td>
+
+[modelName?](./ILIB_SimulationModelModifyProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型名称
+
+</td></tr>
+<tr><td>
+
+[modelPin?](./ILIB_SimulationModelModifyProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 仿真模型引脚，如 `'1,2'`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### modelcategory
+
+# ILIB\_SimulationModelModifyProps.modelCategory property
+
+仿真模型分类
+
+## Signature
+
+```typescript
+modelCategory?: string;
+```
+
+### modelname
+
+# ILIB\_SimulationModelModifyProps.modelName property
+
+仿真模型名称
+
+## Signature
+
+```typescript
+modelName?: string;
+```
+
+### modelpin
+
+# ILIB\_SimulationModelModifyProps.modelPin property
+
+仿真模型引脚，如 `'1,2'`
+
+## Signature
+
+```typescript
+modelPin?: string;
+```

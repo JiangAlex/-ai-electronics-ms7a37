@@ -1,1 +1,9 @@
-IyBDb2x1bW5UeXBlIHR5cGUKCuWIl+aVsOaNruexu+Wei++8jOm7mOiupCAndGV4dCfjgILlhrPlrprpu5jorqTmjpLluo/nsbvlnovvvIhzb3J0VHlwZe+8ieWSjOetm+mAieWMuemFjeaooeW8j++8iGZpbHRlck1hdGNoTW9kZe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgQ29sdW1uVHlwZSA9ICd0ZXh0JyB8ICdudW1iZXInIHwgJ3NlbGVjdCcgfCAnY2hlY2tib3gnIHwgJ2RhdGUnIHwgJ2Jvb2xlYW4nOwpgYGA=
+# ColumnType type
+
+列数据类型，默认 'text'。决定默认排序类型（sortType）和筛选匹配模式（filterMatchMode）
+
+## Signature
+
+```typescript
+type ColumnType = 'text' | 'number' | 'select' | 'checkbox' | 'date' | 'boolean';
+```

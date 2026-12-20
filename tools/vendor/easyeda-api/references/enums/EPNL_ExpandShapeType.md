@@ -1,1 +1,71 @@
-IyBFUE5MXF9FeHBhbmRTaGFwZVR5cGUgZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlvaLnirbmianlsZXmlrnlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfRXhwYW5kU2hhcGVUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpFWFBBTkRcX0lOCgo8L3RkPjx0ZD4KCmAnZXhwYW5kSW4nYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOWQkeWGheaUtue8qQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRVhQQU5EXF9PVVQKCjwvdGQ+PHRkPgoKYCdleHBhbmRPdXQnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOWQkeWkluaJqeWxlQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0NBTEUKCjwvdGQ+PHRkPgoKYCdzY2FsZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5oyJ5q+U5L6L57yp5pS+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuWGs+Wumui9ruW7k+aAjuS5iOWPmO+8muWQkeWGhee8qeOAgeWQkeWkluaJqe+8jOaIluiAheaMieavlOS+i+aVtOS9k+e8qeaUvuOAguWJjeS4pOiAheaYr+etiei3neWPmOWMlu+8iOavj+i+ueWQhOWiniAvIOWHj+WQjOagt+eahOi3neemu++8ie+8jOWQjuiAheaYr+etieavlOe8qeaUvg==
+# EPNL\_ExpandShapeType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+形状扩展方式
+
+## Signature
+
+```typescript
+enum EPNL_ExpandShapeType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+EXPAND\_IN
+
+</td><td>
+
+`'expandIn'`
+
+</td><td>
+
+**_(ALPHA)_** 向内收缩
+
+</td></tr>
+<tr><td>
+
+EXPAND\_OUT
+
+</td><td>
+
+`'expandOut'`
+
+</td><td>
+
+**_(ALPHA)_** 向外扩展
+
+</td></tr>
+<tr><td>
+
+SCALE
+
+</td><td>
+
+`'scale'`
+
+</td><td>
+
+**_(ALPHA)_** 按比例缩放
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+决定轮廓怎么变：向内缩、向外扩，或者按比例整体缩放。前两者是等距变化（每边各增 / 减同样的距离），后者是等比缩放

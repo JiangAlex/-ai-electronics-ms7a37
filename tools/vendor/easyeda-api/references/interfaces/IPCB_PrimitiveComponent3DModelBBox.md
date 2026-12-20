@@ -1,1 +1,264 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveCBpbnRlcmZhY2UKCuWZqOS7tiAzRCDmqKHlnosgQkJveAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94CmBgYAoKIyMgUmVtYXJrcwoK5Z2Q5qCH6K+05piO77yI5YWt5Liq5YC85Z2H5ZyoIFBDQiDmlbDmja7lnZDmoIfns7vkuIvvvIzljZXkvY0gYG1pbGA8IS0tIC0tPu+8ie+8mgoKMS4gWC9Z77ya5LiO5Zmo5Lu25L2N572u5Z2Q5qCH77yIW0lQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRTdGF0ZVxfWCgpXSguLi9jbGFzc2VzL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKTwhLS0gLS0+44CBW0lQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRTdGF0ZVxfWSgpXSguLi9jbGFzc2VzL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKTwhLS0gLS0+77yJ5ZCM5LiA5Z2Q5qCH57O777yM5Y2z56yb5Y2h5bCU5Z2Q5qCH44CB5Y+z5LiK5Li65q2j77yM5Y+v55u05o6l5LiO55S75biD5LiK55qE5Zmo5Lu25Z2Q5qCH5Y+g5ZCI77yb5o2i566X5Li65YmN56uv55S75biD5Z2Q5qCH6K+35L2/55SoIGBlZGEucGNiX0RvY3VtZW50LmNvbnZlcnREYXRhT3JpZ2luVG9DYW52YXNPcmlnaW5gIDIuIFrvvJrlnoLnm7Tmnb/pnaLvvIzlkJHkuIrkuLrmraPvvIxgMGAg5Li66aG25bGC5p2/6Z2i77yM5pW05Z2X5p2/5L2T5Zyo6LSfIFog5LiA5L6nIDMuIOmhtuWxguWZqOS7tu+8muaooeWei+W6lemdouWcqCBgMGA8IS0tIC0tPu+8jOWNoOaNriBaIOKJpSAwIDQuIOW6leWxguWZqOS7tu+8muaooeWei+e7lSBZIOi9tOe/u+i9rCAxODAg5bqm5ZCO5Y2g5o2uIFog4omkIDDvvIznv7vovazpnaLku43kuLogYDBgPCEtLSAtLT7vvIzmnKrmiaPpmaTmnb/ljprvvJvmjInnnJ/lrp7mnb/lupXpnaLmjpLliJflmajku7bml7bvvIzpnIDoh6rooYzlsIblupXlsYLnmoQgWiDlh4/ljrvmnb/ljpoKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbWF4WF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnIDlpKcgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXhZXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50M0RNb2RlbEJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacgOWkpyBZIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21heFpdKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pyA5aSnIFog5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWluWF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnIDlsI8gWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5ZXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50M0RNb2RlbEJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacgOWwjyBZIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pblpdKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pyA5bCPIFog5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWwzRF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IGxpYnJhcnlVdWlkOiBzdHJpbmc7IHV1aWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nIFx9Cgo8L3RkPjx0ZD4KCuWZqOS7tue7keWumueahCAzRCDmqKHlnovvvIzkuI4gW0lQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRTdGF0ZVxfTW9kZWwzRCgpXSguLi9jbGFzc2VzL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKSDlkIzmnoQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlmajku7blm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWF4eAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveC5tYXhYIHByb3BlcnR5CgrmnIDlpKcgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhYOiBudW1iZXI7CmBgYAoKIyMjIG1heHkKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50M0RNb2RlbEJCb3gubWF4WSBwcm9wZXJ0eQoK5pyA5aSnIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WTogbnVtYmVyOwpgYGAKCiMjIyBtYXh6CgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1heFogcHJvcGVydHkKCuacgOWkpyBaIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1heFo6IG51bWJlcjsKYGBgCgojIyMgbWlueAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveC5taW5YIHByb3BlcnR5CgrmnIDlsI8gWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5YOiBudW1iZXI7CmBgYAoKIyMjIG1pbnkKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50M0RNb2RlbEJCb3gubWluWSBwcm9wZXJ0eQoK5pyA5bCPIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluWTogbnVtYmVyOwpgYGAKCiMjIyBtaW56CgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudDNETW9kZWxCQm94Lm1pblogcHJvcGVydHkKCuacgOWwjyBaIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pblo6IG51bWJlcjsKYGBgCgojIyMgbW9kZWwzZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnQzRE1vZGVsQkJveC5tb2RlbDNEIHByb3BlcnR5Cgrlmajku7bnu5HlrprnmoQgM0Qg5qih5Z6L77yM5LiOIFtJUENCXF9QcmltaXRpdmVDb21wb25lbnQuZ2V0U3RhdGVcX01vZGVsM0QoKV0oLi4vY2xhc3Nlcy9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudC5tZCkg5ZCM5p6ECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWwzRDogewoJbGlicmFyeVV1aWQ6IHN0cmluZzsKCXV1aWQ6IHN0cmluZzsKCW5hbWU6IHN0cmluZzsKfQpgYGAKCiMjIFJlbWFya3MKCuaooeWeiyBVVUlEIOWPquWcqOaJgOWxnuW6k+WGheWUr+S4gO+8jOWNleeciyBgdXVpZGAg5peg5rOV5a6a5L2N5qih5Z6L77yM5b+F6aG75LiOIGBsaWJyYXJ5VXVpZGAg57uE5ZCI5L2/55SoCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50M0RNb2RlbEJCb3gucHJpbWl0aXZlSWQgcHJvcGVydHkKCuWZqOS7tuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAo=
+# IPCB\_PrimitiveComponent3DModelBBox interface
+
+器件 3D 模型 BBox
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponent3DModelBBox
+```
+
+## Remarks
+
+坐标说明（六个值均在 PCB 数据坐标系下，单位 `mil`<!-- -->）：
+
+1. X/Y：与器件位置坐标（[IPCB\_PrimitiveComponent.getState\_X()](../classes/IPCB_PrimitiveComponent.md)<!-- -->、[IPCB\_PrimitiveComponent.getState\_Y()](../classes/IPCB_PrimitiveComponent.md)<!-- -->）同一坐标系，即笛卡尔坐标、右上为正，可直接与画布上的器件坐标叠合；换算为前端画布坐标请使用 `eda.pcb_Document.convertDataOriginToCanvasOrigin` 2. Z：垂直板面，向上为正，`0` 为顶层板面，整块板体在负 Z 一侧 3. 顶层器件：模型底面在 `0`<!-- -->，占据 Z ≥ 0 4. 底层器件：模型绕 Y 轴翻转 180 度后占据 Z ≤ 0，翻转面仍为 `0`<!-- -->，未扣除板厚；按真实板底面排列器件时，需自行将底层的 Z 减去板厚
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最大 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最大 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[maxZ](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最大 Z 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最小 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最小 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minZ](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最小 Z 坐标
+
+</td></tr>
+<tr><td>
+
+[model3D](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+\{ libraryUuid: string; uuid: string; name: string \}
+
+</td><td>
+
+器件绑定的 3D 模型，与 [IPCB\_PrimitiveComponent.getState\_Model3D()](../classes/IPCB_PrimitiveComponent.md) 同构
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPCB_PrimitiveComponent3DModelBBox.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# IPCB\_PrimitiveComponent3DModelBBox.maxX property
+
+最大 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# IPCB\_PrimitiveComponent3DModelBBox.maxY property
+
+最大 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### maxz
+
+# IPCB\_PrimitiveComponent3DModelBBox.maxZ property
+
+最大 Z 坐标
+
+## Signature
+
+```typescript
+maxZ: number;
+```
+
+### minx
+
+# IPCB\_PrimitiveComponent3DModelBBox.minX property
+
+最小 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# IPCB\_PrimitiveComponent3DModelBBox.minY property
+
+最小 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```
+
+### minz
+
+# IPCB\_PrimitiveComponent3DModelBBox.minZ property
+
+最小 Z 坐标
+
+## Signature
+
+```typescript
+minZ: number;
+```
+
+### model3d
+
+# IPCB\_PrimitiveComponent3DModelBBox.model3D property
+
+器件绑定的 3D 模型，与 [IPCB\_PrimitiveComponent.getState\_Model3D()](../classes/IPCB_PrimitiveComponent.md) 同构
+
+## Signature
+
+```typescript
+model3D: {
+	libraryUuid: string;
+	uuid: string;
+	name: string;
+}
+```
+
+## Remarks
+
+模型 UUID 只在所属库内唯一，单看 `uuid` 无法定位模型，必须与 `libraryUuid` 组合使用
+
+### primitiveid
+
+# IPCB\_PrimitiveComponent3DModelBBox.primitiveId property
+
+器件图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

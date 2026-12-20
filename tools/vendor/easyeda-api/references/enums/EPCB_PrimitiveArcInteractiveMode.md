@@ -1,1 +1,52 @@
-IyBFUENCXF9QcmltaXRpdmVBcmNJbnRlcmFjdGl2ZU1vZGUgZW51bQoKQXJjIGludGVyYWN0aW9uIG1vZGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUHJpbWl0aXZlQXJjSW50ZXJhY3RpdmVNb2RlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDRU5URVJcX0FSQwoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK5Lit5b+D5ZyG5byn5Lqk5LqSCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpUV09cX1BPSU5UXF9BUkMKCjwvdGQ+PHRkPgoKYDFgCgo8L3RkPjx0ZD4KCuS4pOeCueWchuW8p+S6pOS6kgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_PrimitiveArcInteractiveMode enum
+
+Arc interaction mode
+
+## Signature
+
+```typescript
+enum EPCB_PrimitiveArcInteractiveMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CENTER\_ARC
+
+</td><td>
+
+`2`
+
+</td><td>
+
+中心圆弧交互
+
+</td></tr>
+<tr><td>
+
+TWO\_POINT\_ARC
+
+</td><td>
+
+`1`
+
+</td><td>
+
+两点圆弧交互
+
+</td></tr>
+</tbody></table>

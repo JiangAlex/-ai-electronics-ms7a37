@@ -1,1 +1,201 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRDaGlwUGFyYW1zIGludGVyZmFjZQoK54mH5byP5YWD5Lu25bCB6KOF55qE5ZCR5a+85Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcyBleHRlbmRzIElMSUJfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zCmBgYAoqKkV4dGVuZHM6KiogW0lMSUJcX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtc10oLi9JTElCX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5tZCkKCiMjIFJlbWFya3MKCuaJgOacieWwuuWvuOeahOWNleS9jeS4uuavq+exswoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2R5TGVuZ3RoP10oLi9JTElCX0Zvb3RwcmludFdpemFyZENoaXBQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKzkvZPplb/luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib2R5V2lkdGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacrOS9k+WuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbXBvbmVudFR5cGU/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkQ29tcG9uZW50VHlwZV0oLi4vZW51bXMvRUxJQl9Gb290cHJpbnRXaXphcmRDb21wb25lbnRUeXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Zmo5Lu257G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3VzdG9tUGFzdGVNYXNrP10oLi9JTElCX0Zvb3RwcmludFdpemFyZENoaXBQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKZmFsc2UgXHwgW0lMSUJcX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFza10oLi9JTElCX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFzay5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiHquWumuS5iemUoeiGj+Wxgu+8jGBmYWxzZWAg6KGo56S65LiN6Ieq5a6a5LmJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluV2lkdGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmuWuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSUxJQl9Gb290cHJpbnRXaXphcmRDaGlwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9Gb290cHJpbnRXaXphcmRUeXBlLkNISVBdKC4uL2VudW1zL0VMSUJfRm9vdHByaW50V2l6YXJkVHlwZS5tZCkKCjwvdGQ+PHRkPgoK5bCB6KOF5ZCR5a+857G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvZHlsZW5ndGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5ib2R5TGVuZ3RoIHByb3BlcnR5CgrmnKzkvZPplb/luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2R5TGVuZ3RoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGJvZHl3aWR0aAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRDaGlwUGFyYW1zLmJvZHlXaWR0aCBwcm9wZXJ0eQoK5pys5L2T5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9keVdpZHRoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGNvbXBvbmVudHR5cGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5jb21wb25lbnRUeXBlIHByb3BlcnR5Cgrlmajku7bnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb21wb25lbnRUeXBlPzogRUxJQl9Gb290cHJpbnRXaXphcmRDb21wb25lbnRUeXBlOwpgYGAKCiMjIyBjdXN0b21wYXN0ZW1hc2sKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5jdXN0b21QYXN0ZU1hc2sgcHJvcGVydHkKCuiHquWumuS5iemUoeiGj+Wxgu+8jGBmYWxzZWAg6KGo56S65LiN6Ieq5a6a5LmJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3VzdG9tUGFzdGVNYXNrPzogZmFsc2UgfCBJTElCX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFzazsKYGBgCgojIyMgcGlud2lkdGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy5waW5XaWR0aCBwcm9wZXJ0eQoK5byV6ISa5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ2hpcFBhcmFtcy50eXBlIHByb3BlcnR5CgrlsIHoo4XlkJHlr7znsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFTElCX0Zvb3RwcmludFdpemFyZFR5cGUuQ0hJUDsKYGBgCg==
+# ILIB\_FootprintWizardChipParams interface
+
+片式元件封装的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardChipParams extends ILIB_FootprintWizardCommonParams
+```
+**Extends:** [ILIB\_FootprintWizardCommonParams](./ILIB_FootprintWizardCommonParams.md)
+
+## Remarks
+
+所有尺寸的单位为毫米
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyLength?](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体长度
+
+</td></tr>
+<tr><td>
+
+[bodyWidth?](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体宽度
+
+</td></tr>
+<tr><td>
+
+[componentType?](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardComponentType](../enums/ELIB_FootprintWizardComponentType.md)
+
+</td><td>
+
+_(Optional)_ 器件类型
+
+</td></tr>
+<tr><td>
+
+[customPasteMask?](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+false \| [ILIB\_FootprintWizardCustomPasteMask](./ILIB_FootprintWizardCustomPasteMask.md)
+
+</td><td>
+
+_(Optional)_ 自定义锡膏层，`false` 表示不自定义
+
+</td></tr>
+<tr><td>
+
+[pinWidth?](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚宽度
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_FootprintWizardChipParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardType.CHIP](../enums/ELIB_FootprintWizardType.md)
+
+</td><td>
+
+封装向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodylength
+
+# ILIB\_FootprintWizardChipParams.bodyLength property
+
+本体长度
+
+## Signature
+
+```typescript
+bodyLength?: TLIB_FootprintWizardDimension;
+```
+
+### bodywidth
+
+# ILIB\_FootprintWizardChipParams.bodyWidth property
+
+本体宽度
+
+## Signature
+
+```typescript
+bodyWidth?: TLIB_FootprintWizardDimension;
+```
+
+### componenttype
+
+# ILIB\_FootprintWizardChipParams.componentType property
+
+器件类型
+
+## Signature
+
+```typescript
+componentType?: ELIB_FootprintWizardComponentType;
+```
+
+### custompastemask
+
+# ILIB\_FootprintWizardChipParams.customPasteMask property
+
+自定义锡膏层，`false` 表示不自定义
+
+## Signature
+
+```typescript
+customPasteMask?: false | ILIB_FootprintWizardCustomPasteMask;
+```
+
+### pinwidth
+
+# ILIB\_FootprintWizardChipParams.pinWidth property
+
+引脚宽度
+
+## Signature
+
+```typescript
+pinWidth?: number;
+```
+
+### type
+
+# ILIB\_FootprintWizardChipParams.type property
+
+封装向导类型
+
+## Signature
+
+```typescript
+type: ELIB_FootprintWizardType.CHIP;
+```

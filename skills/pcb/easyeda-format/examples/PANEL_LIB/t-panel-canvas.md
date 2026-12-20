@@ -1,1 +1,15 @@
-IyBUUGFuZWxDYW52YXMg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkNBTlZBUyIsInRpY2tldCI6MSwiaWQiOiJDQU5WQVMifXx8eyJtYXRlcmlhbCI6ImFjcnlsaWMiLCJ0aGlja25lc3MiOiIwLjhtbSIsInByaW50IjoiQm90dG9tIFNpZGUiLCJjcmFmdCI6IlRyYW5zcGFyZW50IiwiZGVzYyI6IiIsImNvdmVyQ29sb3IiOiJ3aGl0ZSIsIndpZHRoIjoiMzkzbW0iLCJoZWlnaHQiOiI1NzltbSIsIm9yaWdpblgiOjAsIm9yaWdpblkiOjAsIm9yZGVyV2lkdGgiOiIzOTNtbSIsIm9yZGVySGVpZ2h0IjoiNTc5bW0iLCJiYWNrZ3JvdW5kQ29sb3IiOiIifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBBTkVMX0xJQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQU5FTF9MSUIubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvY2FudmFzLm1kKQoK
+# TPanelCanvas 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"material":"acrylic","thickness":"0.8mm","print":"Bottom Side","craft":"Transparent","desc":"","coverColor":"white","width":"393mm","height":"579mm","originX":0,"originY":0,"orderWidth":"393mm","orderHeight":"579mm","backgroundColor":""}
+```
+
+## 返回文档
+
+- [返回 PANEL_LIB 汇总](../../documents/PANEL_LIB.md)
+- [查看图元定义](../../primitives/PANEL_LIB/canvas.md)
+

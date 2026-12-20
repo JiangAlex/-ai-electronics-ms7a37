@@ -1,1 +1,19 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJQb2x5aW1pZGUiLAogICAgIkZSNCIsCiAgICAiU3RhaW5sZXNzIFN0ZWVsIiwKICAgICIzTSBUYXBlIiwKICAgICJFTUkgU2hpZWxkaW5nIEZpbG0iCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJQb2x5aW1pZGUiOiAiUEkiLAogICAgIkZSNCI6ICJGUjQiLAogICAgIlN0YWlubGVzcyBTdGVlbCI6ICLpkqLniYciLAogICAgIjNNIFRhcGUiOiAiM03lj4zpnaLog7YiLAogICAgIkVNSSBTaGllbGRpbmcgRmlsbSI6ICLnlLXno4HlsY/olL3ohpwiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi5p+U5oCn5bel6Im66KGl5by65p2/5p2Q6LSoIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "Polyimide",
+    "FR4",
+    "Stainless Steel",
+    "3M Tape",
+    "EMI Shielding Film"
+  ],
+  "enumDescriptions": {
+    "Polyimide": "PI",
+    "FR4": "FR4",
+    "Stainless Steel": "钢片",
+    "3M Tape": "3M双面胶",
+    "EMI Shielding Film": "电磁屏蔽膜"
+  },
+  "description": "柔性工艺补强板材质"
+}

@@ -1,1 +1,116 @@
-IyBJUE5MXF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMgaW50ZXJmYWNlCgrpnaLmnb/lm77lhYPlhazlhbHmoLflvI/lj4LmlbDvvIjlnKjlhazlhbHlj4LmlbDkuIrmianlsZXmj4/ovrkgLyDloavlhYXvvIzkvpvmj4/ovrnnsbvlm77lhYPkvb/nlKjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMgZXh0ZW5kcyBJUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMKYGBgCioqRXh0ZW5kczoqKiBbSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZpbGxDb2xvcj9dKC4vSVBOTF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXpopzoibLvvIzkuI3kvKDnlKjnvJbovpHlmajpu5jorqTmoLflvI/vvIjpg6jliIblm77lhYPlpoLlm77niYfml6DloavlhYXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJva2VDb2xvcj9dKC4vSVBOTF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmj4/ovrnpopzoibLvvIzkuI3kvKDnlKjnvJbovpHlmajpu5jorqTmoLflvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJva2VXaWR0aD9dKC4vSVBOTF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmj4/ovrnlrr3luqbvvIhweO+8ie+8jOS4jeS8oOeUqOe8lui+keWZqOm7mOiupOagt+W8jwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmaWxsY29sb3IKCiMgSVBOTFxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzLmZpbGxDb2xvciBwcm9wZXJ0eQoK5aGr5YWF6aKc6Imy77yM5LiN5Lyg55So57yW6L6R5Zmo6buY6K6k5qC35byP77yI6YOo5YiG5Zu+5YWD5aaC5Zu+54mH5peg5aGr5YWF77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsbENvbG9yPzogc3RyaW5nOwpgYGAKCiMjIyBzdHJva2Vjb2xvcgoKIyBJUE5MXF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMuc3Ryb2tlQ29sb3IgcHJvcGVydHkKCuaPj+i+ueminOiJsu+8jOS4jeS8oOeUqOe8lui+keWZqOm7mOiupOagt+W8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cm9rZUNvbG9yPzogc3RyaW5nOwpgYGAKCiMjIyBzdHJva2V3aWR0aAoKIyBJUE5MXF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMuc3Ryb2tlV2lkdGggcHJvcGVydHkKCuaPj+i+ueWuveW6pu+8iHB477yJ77yM5LiN5Lyg55So57yW6L6R5Zmo6buY6K6k5qC35byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3Ryb2tlV2lkdGg/OiBudW1iZXI7CmBgYAo=
+# IPNL\_PrimitiveStyleParameters interface
+
+面板图元公共样式参数（在公共参数上扩展描边 / 填充，供描边类图元使用）
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveStyleParameters extends IPNL_PrimitiveCommonParameters
+```
+**Extends:** [IPNL\_PrimitiveCommonParameters](./IPNL_PrimitiveCommonParameters.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fillColor?](./IPNL_PrimitiveStyleParameters.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 填充颜色，不传用编辑器默认样式（部分图元如图片无填充）
+
+</td></tr>
+<tr><td>
+
+[strokeColor?](./IPNL_PrimitiveStyleParameters.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 描边颜色，不传用编辑器默认样式
+
+</td></tr>
+<tr><td>
+
+[strokeWidth?](./IPNL_PrimitiveStyleParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 描边宽度（px），不传用编辑器默认样式
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### fillcolor
+
+# IPNL\_PrimitiveStyleParameters.fillColor property
+
+填充颜色，不传用编辑器默认样式（部分图元如图片无填充）
+
+## Signature
+
+```typescript
+fillColor?: string;
+```
+
+### strokecolor
+
+# IPNL\_PrimitiveStyleParameters.strokeColor property
+
+描边颜色，不传用编辑器默认样式
+
+## Signature
+
+```typescript
+strokeColor?: string;
+```
+
+### strokewidth
+
+# IPNL\_PrimitiveStyleParameters.strokeWidth property
+
+描边宽度（px），不传用编辑器默认样式
+
+## Signature
+
+```typescript
+strokeWidth?: number;
+```

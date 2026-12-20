@@ -1,1 +1,38 @@
-IyBUQ29tcG9zaXRlRWxlbWVudElkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Zu+5YWDIGlk77yIKirlpI3lkIgqKu+8ieKAlOKAlCBgPOeItuWbvuWFgyBpZD5gIOS4jiBgPOWtkOWbvuWFg+WxgOmDqCBpZD5gIOebtOaOpeaLvOi1t+adpQoK4pqg77iPICoq5pys57G75Z6L5LiN5piv5qC85byP5Zu+5YWDKirvvIjmnKznm67lvZXpg73mmK/ov5nnsbsgaWQg6K+05piO77yJ77yM5a6DKirkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKu+8jOS5nyoq5rKh5pyJ5a2X5q6155So5a6D5b2T57G75Z6LKiog4oCU4oCUCuWug+aPj+i/sOeahOaYr+WwgeijheWGhemCo+S6myoq5a2Q5Zu+5YWD6KGM5aSW5aOz6Ieq5bex55qEIGBpZGAqKuOAggoKIyMg5oCO5LmI55Sf5oiQCgoqKmA854i25Zu+5YWDIGlkPmAgKyBgPOWtkOWbvuWFg+WxgOmDqCBpZD5g77yM55u05o6l5ou85o6l44CB5peg5YiG6ZqU56ymKirvvJoK5a2Q5Zu+5YWD6Ieq5bex5bim5LiA5Liq5bGA6YOoIGlk77yM5YaZ55uY5pe25oqKKirniLblhYPku7bnmoQgaWQg5YmN57yAKirmi7zkuIrljrvjgIIK55yf5py65LiA5a+577yaYHsidHlwZSI6IkNPTVBPTkVOVCIs4oCmLCJpZCI6IjhiMDNkMjg5YTdjMDQyYWMifWAg6YWNCmB7InR5cGUiOiJBVFRSIizigKYsImlkIjoiOGIwM2QyODlhN2MwNDJhY2JmY2UxNSIsInBhcmVudElkIjoiOGIwM2QyODlhN2MwNDJhYyJ9YOOAggoKIyMg5Li65LuA5LmI6L+Z5LmI5ou8CgrlhYnnnIsgaWQg5bCx55+l6YGT5a6D5oyC5Zyo6LCB6Lqr5LiK77ybKirlhYPku7YgaWQg5Y+Y5pu05pe25oyJ5YmN57yA5pW05L2T6YeN5YaZKirljbPlj6/jgIIK5Luj5Lu35pivKirkuI3og73mjInplb/luqbmiJblrZfnrKbpm4bmoKHpqowqKu+8muWJjee8gOaNouS6huOAgeaVtOadoSBpZCDot5/nnYDmjaLjgIIKCuWug+eahCoq5ZCO5Y2K5q61Kirlj6bmnInnsbvlnovor63kuYnvvIzop4EgW1RMb2NhbEVsZW1lbnRJZF0oLi90LWxvY2FsLWVsZW1lbnQtaWQubWQp77ybCuS4jeaMgueItuWJjee8gOeahOaZrumAmuWbvuWFgyBpZCDliJnmmK8gW1RFbGVtZW50SWRdKC4vdC1lbGVtZW50LWlkLm1kKSDpgqPnp43pmo/mnLogaGV477yM5Lik6ICF5Yir5re3552A5qCh6aqM44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1jb21wb3NpdGUtZWxlbWVudC1pZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtY29tcG9zaXRlLWVsZW1lbnQtaWQubWQpCgo=
+# TCompositeElementId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图元 id（**复合**）—— `<父图元 id>` 与 `<子图元局部 id>` 直接拼起来
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型** ——
+它描述的是封装内那些**子图元行外壳自己的 `id`**。
+
+## 怎么生成
+
+**`<父图元 id>` + `<子图元局部 id>`，直接拼接、无分隔符**：
+子图元自己带一个局部 id，写盘时把**父元件的 id 前缀**拼上去。
+真机一对：`{"type":"COMPONENT",…,"id":"8b03d289a7c042ac"}` 配
+`{"type":"ATTR",…,"id":"8b03d289a7c042acbfce15","parentId":"8b03d289a7c042ac"}`。
+
+## 为什么这么拼
+
+光看 id 就知道它挂在谁身上；**元件 id 变更时按前缀整体重写**即可。
+代价是**不能按长度或字符集校验**：前缀换了、整条 id 跟着换。
+
+它的**后半段**另有类型语义，见 [TLocalElementId](./t-local-element-id.md)；
+不挂父前缀的普通图元 id 则是 [TElementId](./t-element-id.md) 那种随机 hex，两者别混着校验。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-composite-element-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-composite-element-id.md)
+

@@ -1,1 +1,504 @@
-IyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZSBpbnRlcmZhY2UKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6Z2i5p2/5Zu+5YWD5YWs5YWx5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUKYGBgCgojIyBSZW1hcmtzCgropobnm5bpnaLmnb/lm77lhYPnmoTlhazlhbHlhYPmlbDmja7kuI7moLflvI/lsZ7mgKfvvJtgc3Ryb2tlU3R5bGVgIC8gYGRpc3BsYXlTdHJva2VgIC8gYGRpc3BsYXlGaWxsYCDku4Xlr7nmj4/ovrnnsbvlm77lhYPmnInmlYjvvIzlhbbku5blm77lhYPor7vlj5bml7bkuLogYHVuZGVmaW5lZGA8IS0tIC0tPuOAgiBgaGlkZWAg5piv44CM5piv5ZCm55Sf5pWI44CN5byA5YWz77yI5b2x5ZON5a+85Ye65LiO55Sf5Lqn77yJ77yMYHZpc2libGVgIOWPquaYr+eUu+W4g+aYvumakO+8jOS6jOiAheeLrOeri+OAgiDlj5jmjaLnn6npmLXkuI3ljZXni6zmmrTpnLLvvJrlroPnlLHlh6DkvZXlrZfmrrUgKyBgcm90YXRpb25gIOa0vueUn++8jOmcgOimgeaUueWPmOacneWQkeaXtueUqCBgcm90YXRpb25gIOaIliBgUE5MX0VkaXRDb250cm9sYCDnmoTml4vovawgLyDplZzlg4/mjqXlj6PjgIIKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY292ZXJdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5piv5ZCm6YGu55uWCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzcGxheUZpbGw/XSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIF8oT3B0aW9uYWwpXyDmmK/lkKbmmL7npLrloavlhYUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXNwbGF5U3Ryb2tlP10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiBfKE9wdGlvbmFsKV8g5piv5ZCm5pi+56S65o+P6L65Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGlkZV0oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDmmK/lkKbnlJ/mlYjvvIhgZmFsc2VgIOaXtuS4jeWPguS4juWvvOWHuuS4jueUn+S6p++8jOeUu+W4g+S4iuWPr+iDveS7jeeEtuWPr+inge+8m+S4jiBgdmlzaWJsZWAg5piv5Lik5Liq54us56uL5byA5YWz77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXNXaGl0ZUJhY2tncm91bmRdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5piv5ZCm55m95bqVCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXI/XSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiBfKE9wdGlvbmFsKV8g5Zu+5bGCIElE77yb5YWB6K6455qE5Zu+5bGC6ZqP5Zu+5YWD57G75Z6L5Y+X55m95ZCN5Y2V6ZmQ5Yi277yM6KeBIGBQTkxfTGF5ZXJgIOexu+azqOmHigoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlm77lhYPlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvcGFjaXR5XSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5LiN6YCP5piO5bqm77yIMCAtIDHvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrXSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uXSguL0lQTkxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5peL6L2s6KeS5bqm77yI5bqm77yM6YCG5pe26ZKI5Li65q2j77yJ77yM5Zu+5YWD5Zu057uV5Y+C6ICD54K56YCG5pe26ZKI5peL6L2s77yM5Y+C6ICD54K55L+d5oyB5LiN5YqoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NvcGVdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBOTFxfUHJpbnRTY29wZV0oLi4vZW51bXMvRVBOTF9QcmludFNjb3BlLm1kKQoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaJk+WNsOiMg+WbtO+8iOaJk+WNsCAvIOmBruebluS9nOeUqOWfn++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0cm9rZVN0eWxlP10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIF8oT3B0aW9uYWwpXyDmj4/ovrnmoLflvI/nvJblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0cmFuc3BhcmVuY3lQcmludF0oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaJk+WNsOmAj+aYjuW6pu+8iDAgLSAx77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHJhbnNwYXJlbmN5V2hpdGVdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnmb3lupXpgI/mmI7luqbvvIgwIC0gMe+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Zpc2libGVdKC4vSVBOTF9QcmltaXRpdmVDb21tb25TdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5piv5ZCm5Y+v6KeBCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbekluZGV4P10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIF8oT3B0aW9uYWwpXyDlsYLnuqfvvIzmlbDlgLzotorlpKfotorpnaDliY0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY292ZXIKCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uU3RhdGUuY292ZXIgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5piv5ZCm6YGu55uWCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY292ZXI6IGJvb2xlYW47CmBgYAoKIyMjIGRpc3BsYXlmaWxsCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLmRpc3BsYXlGaWxsIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpuaYvuekuuWhq+WFhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc3BsYXlGaWxsPzogYm9vbGVhbjsKYGBgCgojIyMgZGlzcGxheXN0cm9rZQoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS5kaXNwbGF5U3Ryb2tlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpuaYvuekuuaPj+i+uQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc3BsYXlTdHJva2U/OiBib29sZWFuOwpgYGAKCiMjIyBoaWRlCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLmhpZGUgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5piv5ZCm55Sf5pWI77yIYGZhbHNlYCDml7bkuI3lj4LkuI7lr7zlh7rkuI7nlJ/kuqfvvIznlLvluIPkuIrlj6/og73ku43nhLblj6/op4HvvJvkuI4gYHZpc2libGVgIOaYr+S4pOS4queLrOeri+W8gOWFs++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhpZGU6IGJvb2xlYW47CmBgYAoKIyMjIGlzd2hpdGViYWNrZ3JvdW5kCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLmlzV2hpdGVCYWNrZ3JvdW5kIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpueZveW6lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzV2hpdGVCYWNrZ3JvdW5kOiBib29sZWFuOwpgYGAKCiMjIyBsYXllcgoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS5sYXllciBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlm77lsYIgSUTvvJvlhYHorrjnmoTlm77lsYLpmo/lm77lhYPnsbvlnovlj5fnmb3lkI3ljZXpmZDliLbvvIzop4EgYFBOTF9MYXllcmAg57G75rOo6YeKCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBFUE5MX0xheWVySWQ7CmBgYAoKIyMjIG5hbWUKCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uU3RhdGUubmFtZSBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlm77lhYPlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIG9wYWNpdHkKCiMgSVBOTFxfUHJpbWl0aXZlQ29tbW9uU3RhdGUub3BhY2l0eSBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrkuI3pgI/mmI7luqbvvIgwIC0gMe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9wYWNpdHk6IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlbG9jawoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS5wcmltaXRpdmVMb2NrIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpumUgeWumgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUxvY2s6IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLnJvdGF0aW9uIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaXi+i9rOinkuW6pu+8iOW6pu+8jOmAhuaXtumSiOS4uuato++8ie+8jOWbvuWFg+WbtOe7leWPguiAg+eCuemAhuaXtumSiOaXi+i9rO+8jOWPguiAg+eCueS/neaMgeS4jeWKqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMjIHNjb3BlCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLnNjb3BlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaJk+WNsOiMg+WbtO+8iOaJk+WNsCAvIOmBruebluS9nOeUqOWfn++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjb3BlOiBFUE5MX1ByaW50U2NvcGU7CmBgYAoKIyMjIHN0cm9rZXN0eWxlCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLnN0cm9rZVN0eWxlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaPj+i+ueagt+W8j+e8luWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cm9rZVN0eWxlPzogbnVtYmVyOwpgYGAKCiMjIyB0cmFuc3BhcmVuY3lwcmludAoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS50cmFuc3BhcmVuY3lQcmludCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmiZPljbDpgI/mmI7luqbvvIgwIC0gMe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRyYW5zcGFyZW5jeVByaW50OiBudW1iZXI7CmBgYAoKIyMjIHRyYW5zcGFyZW5jeXdoaXRlCgojIElQTkxcX1ByaW1pdGl2ZUNvbW1vblN0YXRlLnRyYW5zcGFyZW5jeVdoaXRlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCueZveW6lemAj+aYjuW6pu+8iDAgLSAx77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhbnNwYXJlbmN5V2hpdGU6IG51bWJlcjsKYGBgCgojIyMgdmlzaWJsZQoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS52aXNpYmxlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpuWPr+ingQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2libGU6IGJvb2xlYW47CmBgYAoKIyMjIHppbmRleAoKIyBJUE5MXF9QcmltaXRpdmVDb21tb25TdGF0ZS56SW5kZXggcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5bGC57qn77yM5pWw5YC86LaK5aSn6LaK6Z2g5YmNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKekluZGV4PzogbnVtYmVyOwpgYGAK
+# IPNL\_PrimitiveCommonState interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板图元公共属性
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveCommonState
+```
+
+## Remarks
+
+覆盖面板图元的公共元数据与样式属性；`strokeStyle` / `displayStroke` / `displayFill` 仅对描边类图元有效，其他图元读取时为 `undefined`<!-- -->。 `hide` 是「是否生效」开关（影响导出与生产），`visible` 只是画布显隐，二者独立。 变换矩阵不单独暴露：它由几何字段 + `rotation` 派生，需要改变朝向时用 `rotation` 或 `PNL_EditControl` 的旋转 / 镜像接口。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cover](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否遮盖
+
+</td></tr>
+<tr><td>
+
+[displayFill?](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 是否显示填充
+
+</td></tr>
+<tr><td>
+
+[displayStroke?](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 是否显示描边
+
+</td></tr>
+<tr><td>
+
+[hide](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否生效（`false` 时不参与导出与生产，画布上可能仍然可见；与 `visible` 是两个独立开关）
+
+</td></tr>
+<tr><td>
+
+[isWhiteBackground](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否白底
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 图层 ID；允许的图层随图元类型受白名单限制，见 `PNL_Layer` 类注释
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 图元名称
+
+</td></tr>
+<tr><td>
+
+[opacity](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 不透明度（0 - 1）
+
+</td></tr>
+<tr><td>
+
+[primitiveLock](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否锁定
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 旋转角度（度，逆时针为正），图元围绕参考点逆时针旋转，参考点保持不动
+
+</td></tr>
+<tr><td>
+
+[scope](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_PrintScope](../enums/EPNL_PrintScope.md)
+
+</td><td>
+
+**_(ALPHA)_** 打印范围（打印 / 遮盖作用域）
+
+</td></tr>
+<tr><td>
+
+[strokeStyle?](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 描边样式编号
+
+</td></tr>
+<tr><td>
+
+[transparencyPrint](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 打印透明度（0 - 1）
+
+</td></tr>
+<tr><td>
+
+[transparencyWhite](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 白底透明度（0 - 1）
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否可见
+
+</td></tr>
+<tr><td>
+
+[zIndex?](./IPNL_PrimitiveCommonState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 层级，数值越大越靠前
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cover
+
+# IPNL\_PrimitiveCommonState.cover property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否遮盖
+
+## Signature
+
+```typescript
+cover: boolean;
+```
+
+### displayfill
+
+# IPNL\_PrimitiveCommonState.displayFill property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否显示填充
+
+## Signature
+
+```typescript
+displayFill?: boolean;
+```
+
+### displaystroke
+
+# IPNL\_PrimitiveCommonState.displayStroke property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否显示描边
+
+## Signature
+
+```typescript
+displayStroke?: boolean;
+```
+
+### hide
+
+# IPNL\_PrimitiveCommonState.hide property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否生效（`false` 时不参与导出与生产，画布上可能仍然可见；与 `visible` 是两个独立开关）
+
+## Signature
+
+```typescript
+hide: boolean;
+```
+
+### iswhitebackground
+
+# IPNL\_PrimitiveCommonState.isWhiteBackground property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否白底
+
+## Signature
+
+```typescript
+isWhiteBackground: boolean;
+```
+
+### layer
+
+# IPNL\_PrimitiveCommonState.layer property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层 ID；允许的图层随图元类型受白名单限制，见 `PNL_Layer` 类注释
+
+## Signature
+
+```typescript
+layer?: EPNL_LayerId;
+```
+
+### name
+
+# IPNL\_PrimitiveCommonState.name property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图元名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### opacity
+
+# IPNL\_PrimitiveCommonState.opacity property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+不透明度（0 - 1）
+
+## Signature
+
+```typescript
+opacity: number;
+```
+
+### primitivelock
+
+# IPNL\_PrimitiveCommonState.primitiveLock property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock: boolean;
+```
+
+### rotation
+
+# IPNL\_PrimitiveCommonState.rotation property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+旋转角度（度，逆时针为正），图元围绕参考点逆时针旋转，参考点保持不动
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### scope
+
+# IPNL\_PrimitiveCommonState.scope property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+打印范围（打印 / 遮盖作用域）
+
+## Signature
+
+```typescript
+scope: EPNL_PrintScope;
+```
+
+### strokestyle
+
+# IPNL\_PrimitiveCommonState.strokeStyle property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+描边样式编号
+
+## Signature
+
+```typescript
+strokeStyle?: number;
+```
+
+### transparencyprint
+
+# IPNL\_PrimitiveCommonState.transparencyPrint property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+打印透明度（0 - 1）
+
+## Signature
+
+```typescript
+transparencyPrint: number;
+```
+
+### transparencywhite
+
+# IPNL\_PrimitiveCommonState.transparencyWhite property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+白底透明度（0 - 1）
+
+## Signature
+
+```typescript
+transparencyWhite: number;
+```
+
+### visible
+
+# IPNL\_PrimitiveCommonState.visible property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否可见
+
+## Signature
+
+```typescript
+visible: boolean;
+```
+
+### zindex
+
+# IPNL\_PrimitiveCommonState.zIndex property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+层级，数值越大越靠前
+
+## Signature
+
+```typescript
+zIndex?: number;
+```

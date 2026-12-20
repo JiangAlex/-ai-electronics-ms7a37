@@ -1,1 +1,106 @@
-IiIiTWFrZSB0aGUgcmVzdWx0IG9mIHByZXNzaW5nIOWVn+WLlSB2aXNpYmxlLgoKVGhlIG93bmVyOiAi5ZWf5YuV5L2H5YiXLT5tczdhMzctcGFydHMtdmVyaWZ5LTEtPueEoeazleaMiSDllZ/li5UgPyIKClRoZSBidXR0b24gZGlkIHdvcmsgLSBQT1NUIC9hcGkvcnVuIHJldHVybmVkIG9rIGFuZCB0aGUgcXVldWUgcmVhbGx5CnN0YXJ0ZWQgKHBpZCBhbGl2ZSwgSFcgdHVybmVkIGdyZWVuKS4gV2hhdCB0aGUgb3duZXIgc2F3IHdhcyBub3RoaW5nOgoKICAqIHRoZSByZXN1bHQgd2FzIGEgYmFyZSA8c3BhbiBpZD0icnVuLW1zZyI+IHdpdGggZGlzcGxheTppbmxpbmUgYW5kCiAgICAweDAgc2l6ZSwgaW4gbXV0ZWQgZ3JleSwgYXQgdGhlIHZlcnkgdG9wIG9mIHRoZSBzZWN0aW9uOwogICogdGhlIG1lc3NhZ2UgY29udGFpbnMgbmV3bGluZXMsIHdoaWNoIEhUTUwgZm9sZHMgaW50byBzcGFjZXMsIHNvIGl0CiAgICBiZWNhbWUgb25lIGxvbmcgdW5yZWFkYWJsZSBsaW5lOwogICogbm90aGluZyBjaGFuZ2VkIGZvciAxLjIgcyBhbmQgdGhlbiB0aGUgc2VjdGlvbiB3YXMgcmUtcmVuZGVyZWQsIHNvIGEKICAgIHByZXNzIGxvb2tlZCBsaWtlIGEgbm8tb3AuCgpOb3cgdGhlIHJlc3VsdCBpcyBhIHZpc2libGUgYmFubmVyOiBpdCBrZWVwcyB0aGUgbGluZSBicmVha3MsIGl0IGlzCmNvbG91cmVkIGJ5IG91dGNvbWUsIGl0IHN0YXlzIHB1dCwgYW5kIHRoZSBidXR0b24gaXMgZGlzYWJsZWQgd2hpbGUgdGhlCnJlcXVlc3QgaXMgaW4gZmxpZ2h0IHNvIGEgc2Vjb25kIHByZXNzIGNhbm5vdCBzdGFydCBpdCB0d2ljZS4KIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0IikKV0VCID0gUk9PVCAvICJ3ZWJfZ3VpX21zN2EzNy5weSIKCndlYiA9IFdFQi5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIENTUwpPTERfQ1NTID0gIiIiLyogYW4gZXhwaXJlZCBhcHByb3ZhbCBpcyBub3QgYSBsaXZlIG9uZSAqLyIiIgpORVdfQ1NTID0gIiIiLyogdGhlIHJlc3VsdCBvZiBwcmVzc2luZyDllZ/li5UgbXVzdCBiZSBpbXBvc3NpYmxlIHRvIG1pc3MgKi8KLnJ1bi1iYW5uZXJ7ZGlzcGxheTpibG9jazttYXJnaW46MCAwIDEwcHg7cGFkZGluZzo5cHggMTFweDtib3JkZXItcmFkaXVzOjZweDsKYm9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItbGVmdDozcHggc29saWQgdmFyKC0tbXV0ZWQpO2JhY2tncm91bmQ6dmFyKC0tcGFuZWwpOwp3aGl0ZS1zcGFjZTpwcmUtd3JhcDtvdmVyZmxvdy13cmFwOmFueXdoZXJlO2ZvbnQtc2l6ZTp2YXIoLS10LXNtKTtjb2xvcjp2YXIoLS1pbmspO2xpbmUtaGVpZ2h0OjEuNDV9Ci5ydW4tYmFubmVyLm9re2JvcmRlci1sZWZ0LWNvbG9yOnZhcigtLWxlZC1vbik7YmFja2dyb3VuZDojZjJmYmY1fQoucnVuLWJhbm5lci5lcnJ7Ym9yZGVyLWxlZnQtY29sb3I6dmFyKC0tbGVkLWJhZCk7YmFja2dyb3VuZDojZmRmNGY0fQoucnVuLWJhbm5lciAucnVuLWhke2Rpc3BsYXk6YmxvY2s7Zm9udC13ZWlnaHQ6NjUwO21hcmdpbi1ib3R0b206M3B4fQoucnVuLWJhbm5lciAucnVuLWJvZHl7ZGlzcGxheTpibG9jaztjb2xvcjp2YXIoLS1tdXRlZCk7Zm9udC1zaXplOnZhcigtLXQteHMpfQovKiBhbiBleHBpcmVkIGFwcHJvdmFsIGlzIG5vdCBhIGxpdmUgb25lICovIiIiCmFzc2VydCB3ZWIuY291bnQoT0xEX0NTUykgPT0gMSwgZiJjc3MgYW5jaG9yIGNvdW50PXt3ZWIuY291bnQoT0xEX0NTUyl9Igp3ZWIgPSB3ZWIucmVwbGFjZShPTERfQ1NTLCBORVdfQ1NTKQpwcmludCgib2s6IHJ1biBiYW5uZXIgY3NzIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIEpTIHN0YXRlCk9MRF9TVEFURSA9ICIiImxldCBSRVFTPVtdOwpsZXQgUlVOTVNHPSIiOyAgIC8vIGtlcHQgYWNyb3NzIHRoZSAzMHMgcmUtcmVuZGVyIHNvIHRoZSByZXN1bHQgaXMgbm90IGxvc3QiIiIKTkVXX1NUQVRFID0gIiIibGV0IFJFUVM9W107CmxldCBSVU5NU0c9IiI7ICAgLy8ga2VwdCBhY3Jvc3MgdGhlIDMwcyByZS1yZW5kZXIgc28gdGhlIHJlc3VsdCBpcyBub3QgbG9zdApsZXQgUlVOT0s9ZmFsc2U7CmxldCBSVU5CVVNZPWZhbHNlOyAgIC8vIGEgcHJlc3MgaXMgaW4gZmxpZ2h0IC0gZG8gbm90IGFsbG93IGEgc2Vjb25kIG9uZSIiIgphc3NlcnQgd2ViLmNvdW50KE9MRF9TVEFURSkgPT0gMSwgZiJzdGF0ZSBhbmNob3IgY291bnQ9e3dlYi5jb3VudChPTERfU1RBVEUpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX1NUQVRFLCBORVdfU1RBVEUpCnByaW50KCJvazogcnVuIHN0YXRlIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHN0YXJ0UXVldWUKT0xEX1NUQVJUID0gIiIiYXN5bmMgZnVuY3Rpb24gc3RhcnRRdWV1ZShyaWQsYnRuKXsKIGlmKGJ0bikgYnRuLmRpc2FibGVkPXRydWU7CiB0cnl7CiAgY29uc3Qgcj1hd2FpdCBmZXRjaCgiL2FwaS9ydW4iLHttZXRob2Q6IlBPU1QiLGhlYWRlcnM6eyJDb250ZW50LVR5cGUiOiJhcHBsaWNhdGlvbi9qc29uIn0sCiAgICBib2R5OkpTT04uc3RyaW5naWZ5KHtyZXF1ZXN0X2lkOnJpZH0pfSk7CiAgY29uc3Qgaj1hd2FpdCByLmpzb24oKTsKICBSVU5NU0c9KGoubWVzc2FnZXx8IiIpOwogIGlmKGoub2spIHNldFRpbWVvdXQoKCk9PmxvYWQoKSwxMjAwKTsKIH1jYXRjaChlKXsgUlVOTVNHPSLlpLHmlZfvvJoiK2U7IH0KIGlmKGJ0bikgYnRuLmRpc2FibGVkPWZhbHNlOwogcmVxdWVzdHMoKTsKfSIiIgpORVdfU1RBUlQgPSAiIiJhc3luYyBmdW5jdGlvbiBzdGFydFF1ZXVlKHJpZCxidG4pewogaWYoUlVOQlVTWSl7IHJldHVybjsgfQogUlVOQlVTWT10cnVlOwogaWYoYnRuKXsgYnRuLmRpc2FibGVkPXRydWU7IGJ0bi50ZXh0Q29udGVudD0i5ZWf5YuV5Lit4oCmIjsgfQogUlVOTVNHPSLmraPlnKjllZ/li5UgIityaWQrIiDigKYiOyBSVU5PSz1mYWxzZTsKIHJlcXVlc3RzKCk7CiB0cnl7CiAgY29uc3Qgcj1hd2FpdCBmZXRjaCgiL2FwaS9ydW4iLHttZXRob2Q6IlBPU1QiLGhlYWRlcnM6eyJDb250ZW50LVR5cGUiOiJhcHBsaWNhdGlvbi9qc29uIn0sCiAgICBib2R5OkpTT04uc3RyaW5naWZ5KHtyZXF1ZXN0X2lkOnJpZH0pfSk7CiAgY29uc3Qgaj1hd2FpdCByLmpzb24oKTsKICBSVU5NU0c9KGoubWVzc2FnZXx8IiIpOwogIFJVTk9LPSEhai5vazsKICBpZihqLm9rKSBzZXRUaW1lb3V0KCgpPT5sb2FkKCksMTIwMCk7CiB9Y2F0Y2goZSl7IFJVTk1TRz0i5aSx5pWX77yaIitlOyBSVU5PSz1mYWxzZTsgfQogUlVOQlVTWT1mYWxzZTsKIGlmKGJ0bil7IGJ0bi5kaXNhYmxlZD1mYWxzZTsgYnRuLnRleHRDb250ZW50PSLllZ/li5UiOyB9CiByZXF1ZXN0cygpOwp9IiIiCmFzc2VydCB3ZWIuY291bnQoT0xEX1NUQVJUKSA9PSAxLCBmInN0YXJ0IGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9TVEFSVCl9Igp3ZWIgPSB3ZWIucmVwbGFjZShPTERfU1RBUlQsIE5FV19TVEFSVCkKcHJpbnQoIm9rOiBzdGFydFF1ZXVlIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGJhbm5lciBtYXJrdXAKT0xEX01TRyA9ICIiIiBsZXQgaHRtbD1gPHNwYW4gY2xhc3M9InNtYWxsIiBpZD0icnVuLW1zZyI+JHtlc2MoUlVOTVNHKX08L3NwYW4+YDsiIiIKTkVXX01TRyA9ICIiIiBsZXQgaHRtbD0iIjsKIGlmKFJVTk1TRyl7CiAgY29uc3QgaGQ9UlVOT0s/IuW3sumAgeWHuiI6IuWVn+WLleWkseaVlyI7CiAgY29uc3QgbGluZXM9UlVOTVNHLnNwbGl0KCJcXG4iKTsKICBjb25zdCBib2R5PWxpbmVzLmxlbmd0aD4xP2xpbmVzLnNsaWNlKDEpLmpvaW4oIlxcbiIpOmxpbmVzWzBdOwogIGh0bWwrPWA8ZGl2IGNsYXNzPSJydW4tYmFubmVyICR7UlVOT0s/Im9rIjoiZXJyIn0iIGlkPSJydW4tbXNnIj4KICAgPHNwYW4gY2xhc3M9InJ1bi1oZCI+JHtlc2MoaGQpfe+8miR7ZXNjKGxpbmVzWzBdKX08L3NwYW4+CiAgICR7Ym9keT9gPHNwYW4gY2xhc3M9InJ1bi1ib2R5Ij4ke2VzYyhib2R5KX08L3NwYW4+YDoiIn08L2Rpdj5gOwogfSIiIgphc3NlcnQgd2ViLmNvdW50KE9MRF9NU0cpID09IDEsIGYibXNnIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9NU0cpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX01TRywgTkVXX01TRykKcHJpbnQoIm9rOiBiYW5uZXIgbWFya3VwIikKCmNvbXBpbGUod2ViLCBzdHIoV0VCKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LICh3ZWIpIikKCldFQi53cml0ZV90ZXh0KHdlYiwgZW5jb2Rpbmc9InV0Zi04IikKcHJpbnQoIndlYiB3cml0dGVuIiwgbGVuKHdlYikpCg==
+"""Make the result of pressing 啟動 visible.
+
+The owner: "啟動佇列->ms7a37-parts-verify-1->無法按 啟動 ?"
+
+The button did work - POST /api/run returned ok and the queue really
+started (pid alive, HW turned green). What the owner saw was nothing:
+
+  * the result was a bare <span id="run-msg"> with display:inline and
+    0x0 size, in muted grey, at the very top of the section;
+  * the message contains newlines, which HTML folds into spaces, so it
+    became one long unreadable line;
+  * nothing changed for 1.2 s and then the section was re-rendered, so a
+    press looked like a no-op.
+
+Now the result is a visible banner: it keeps the line breaks, it is
+coloured by outcome, it stays put, and the button is disabled while the
+request is in flight so a second press cannot start it twice.
+"""
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test")
+WEB = ROOT / "web_gui_ms7a37.py"
+
+web = WEB.read_text(encoding="utf-8")
+
+# ------------------------------------------------------------------ CSS
+OLD_CSS = """/* an expired approval is not a live one */"""
+NEW_CSS = """/* the result of pressing 啟動 must be impossible to miss */
+.run-banner{display:block;margin:0 0 10px;padding:9px 11px;border-radius:6px;
+border:1px solid var(--line);border-left:3px solid var(--muted);background:var(--panel);
+white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--t-sm);color:var(--ink);line-height:1.45}
+.run-banner.ok{border-left-color:var(--led-on);background:#f2fbf5}
+.run-banner.err{border-left-color:var(--led-bad);background:#fdf4f4}
+.run-banner .run-hd{display:block;font-weight:650;margin-bottom:3px}
+.run-banner .run-body{display:block;color:var(--muted);font-size:var(--t-xs)}
+/* an expired approval is not a live one */"""
+assert web.count(OLD_CSS) == 1, f"css anchor count={web.count(OLD_CSS)}"
+web = web.replace(OLD_CSS, NEW_CSS)
+print("ok: run banner css")
+
+# ------------------------------------------------------------------ JS state
+OLD_STATE = """let REQS=[];
+let RUNMSG="";   // kept across the 30s re-render so the result is not lost"""
+NEW_STATE = """let REQS=[];
+let RUNMSG="";   // kept across the 30s re-render so the result is not lost
+let RUNOK=false;
+let RUNBUSY=false;   // a press is in flight - do not allow a second one"""
+assert web.count(OLD_STATE) == 1, f"state anchor count={web.count(OLD_STATE)}"
+web = web.replace(OLD_STATE, NEW_STATE)
+print("ok: run state")
+
+# ------------------------------------------------------------------ startQueue
+OLD_START = """async function startQueue(rid,btn){
+ if(btn) btn.disabled=true;
+ try{
+  const r=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({request_id:rid})});
+  const j=await r.json();
+  RUNMSG=(j.message||"");
+  if(j.ok) setTimeout(()=>load(),1200);
+ }catch(e){ RUNMSG="失敗："+e; }
+ if(btn) btn.disabled=false;
+ requests();
+}"""
+NEW_START = """async function startQueue(rid,btn){
+ if(RUNBUSY){ return; }
+ RUNBUSY=true;
+ if(btn){ btn.disabled=true; btn.textContent="啟動中…"; }
+ RUNMSG="正在啟動 "+rid+" …"; RUNOK=false;
+ requests();
+ try{
+  const r=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({request_id:rid})});
+  const j=await r.json();
+  RUNMSG=(j.message||"");
+  RUNOK=!!j.ok;
+  if(j.ok) setTimeout(()=>load(),1200);
+ }catch(e){ RUNMSG="失敗："+e; RUNOK=false; }
+ RUNBUSY=false;
+ if(btn){ btn.disabled=false; btn.textContent="啟動"; }
+ requests();
+}"""
+assert web.count(OLD_START) == 1, f"start anchor count={web.count(OLD_START)}"
+web = web.replace(OLD_START, NEW_START)
+print("ok: startQueue")
+
+# ------------------------------------------------------------------ banner markup
+OLD_MSG = """ let html=`<span class="small" id="run-msg">${esc(RUNMSG)}</span>`;"""
+NEW_MSG = """ let html="";
+ if(RUNMSG){
+  const hd=RUNOK?"已送出":"啟動失敗";
+  const lines=RUNMSG.split("\\n");
+  const body=lines.length>1?lines.slice(1).join("\\n"):lines[0];
+  html+=`<div class="run-banner ${RUNOK?"ok":"err"}" id="run-msg">
+   <span class="run-hd">${esc(hd)}：${esc(lines[0])}</span>
+   ${body?`<span class="run-body">${esc(body)}</span>`:""}</div>`;
+ }"""
+assert web.count(OLD_MSG) == 1, f"msg anchor count={web.count(OLD_MSG)}"
+web = web.replace(OLD_MSG, NEW_MSG)
+print("ok: banner markup")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK (web)")
+
+WEB.write_text(web, encoding="utf-8")
+print("web written", len(web))

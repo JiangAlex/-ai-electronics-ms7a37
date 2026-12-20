@@ -1,1 +1,19 @@
-IiIiQ3JlYXRlIGEgZ2VudWluZSBvdXRwdXQgZmlsZSBmb3IgdGhlIGd1YXJkIHRlc3QgIzIuCgpUaGUgcG9pbnQgb2YgdGhpcyBmaWxlIGlzIHRvIGJlIHJlYWwgd29yaywgc28gdGhhdCB0aGUgRklSU1QgZ3VhcmQgKHRoZQpwbGFjZWhvbGRlciBjaGVjaykgcGFzc2VzIGFuZCB0aGUgU0VDT05EIGd1YXJkICh0aGUgZmFrZSBRQSBjaGVjaykgaXMgdGhlCm9uZSB1bmRlciB0ZXN0LgoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpwID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyLyIKICAgICAgICAgImxvZ3MvdmVyaWZ5L2d1YXJkdGVzdC9yZWFsX3Byb2R1Y2VkLnR4dCIpCnAucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKcC53cml0ZV90ZXh0KAogICAgIumYsuitt+a4rOippueUqOeUouWHuu+8iOecn+WvpuWFp+Wuue+8jOeUqOS+huiuk+esrOS4gOmBk+mYsuitt+mAmumBju+8iVxuIgogICAgIuacrOaqlOWIu+aEj+Wvq+aIkOacieWvpuizquWFp+WuueeahOaoo+WtkO+8jOiukyBvdXRwdXRfaXNfcmVhbCgpIOWIpOWumueCuuecn++8jFxuIgogICAgIumAmeaoo+esrOS6jOmBk+mYsuitt++8iOWBhyBRQSDloLHlkYrvvInmiY3mmK/ooqvmuKzoqabnmoTpgqPkuIDlgIvjgIJcbiIsCiAgICBlbmNvZGluZz0idXRmLTgiLAopCnByaW50KGYid3JvdGUge3B9ICh7cC5zdGF0KCkuc3Rfc2l6ZX0gYnl0ZXMpIikKcHJpbnQocC5yZWFkX3RleHQoKSkK
+"""Create a genuine output file for the guard test #2.
+
+The point of this file is to be real work, so that the FIRST guard (the
+placeholder check) passes and the SECOND guard (the fake QA check) is the
+one under test.
+"""
+from pathlib import Path
+
+p = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/"
+         "logs/verify/guardtest/real_produced.txt")
+p.parent.mkdir(parents=True, exist_ok=True)
+p.write_text(
+    "防護測試用產出（真實內容，用來讓第一道防護通過）\n"
+    "本檔刻意寫成有實質內容的樣子，讓 output_is_real() 判定為真，\n"
+    "這樣第二道防護（假 QA 報告）才是被測試的那一個。\n",
+    encoding="utf-8",
+)
+print(f"wrote {p} ({p.stat().st_size} bytes)")
+print(p.read_text())

@@ -1,1 +1,196 @@
-IyBCdXR0b25Qcm9wcyBpbnRlcmZhY2UKCuaMiemSrue7hOS7tu+8muWPr+eCueWHu+inpuWPkeeahOaTjeS9nOaMiemSrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBCdXR0b25Qcm9wcwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGlzYWJsZWQ/XSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgRGlzYWJsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ljb24/XSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJY29uUHJvcHNdKC4vSWNvblByb3BzLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQnV0dG9uIGljb24gY29uZmlndXJhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2xpY2s/XSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeCueWHu+aMiemSruaXtuinpuWPkQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHQ/XSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQnV0dG9uIHNob3cgdGV4dAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RyaWdnZXJFbnRlcj9dKC4vQnV0dG9uUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Li65a+56K+d5qGG55qEIEVudGVyIOinpuWPkeaMiemSru+8iOS7hSBEaWFsb2cg5YaF6YOo55Sf5pWI77yM5oyJIEVudGVyIOS8muinpuWPkeivpeaMiemSrueCueWHu++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGU/XSguL0J1dHRvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidkZWZhdWx0JyBcfCAncHJpbWFyeScgXHwgJ2RhbmdlcicgXHwgJ2ZvcmJpZGRlbicgXHwgJ3RleHQnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBCdXR0b24gc3R5bGUgdHlwZTogZGVmYXVsdCAvIHByaW1hcnkgLyBkYW5nZXIgLyBmb3JiaWRkZW4gLyB0ZXh0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc2FibGVkCgojIEJ1dHRvblByb3BzLmRpc2FibGVkIHByb3BlcnR5CgpXaGV0aGVyIERpc2FibGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIGljb24KCiMgQnV0dG9uUHJvcHMuaWNvbiBwcm9wZXJ0eQoKQnV0dG9uIGljb24gY29uZmlndXJhdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmljb24/OiBJY29uUHJvcHM7CmBgYAoKIyMjIG9uY2xpY2sKCiMgQnV0dG9uUHJvcHMub25DbGljayBwcm9wZXJ0eQoK54K55Ye75oyJ6ZKu5pe26Kem5Y+RCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DbGljaz86ICgpID0+IHZvaWQ7CmBgYAoKIyMjIHRleHQKCiMgQnV0dG9uUHJvcHMudGV4dCBwcm9wZXJ0eQoKQnV0dG9uIHNob3cgdGV4dAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRleHQ/OiBzdHJpbmc7CmBgYAoKIyMjIHRyaWdnZXJlbnRlcgoKIyBCdXR0b25Qcm9wcy50cmlnZ2VyRW50ZXIgcHJvcGVydHkKCuaYr+WQpuS4uuWvueivneahhueahCBFbnRlciDop6blj5HmjInpkq7vvIjku4UgRGlhbG9nIOWGhemDqOeUn+aViO+8jOaMiSBFbnRlciDkvJrop6blj5Hor6XmjInpkq7ngrnlh7vvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0cmlnZ2VyRW50ZXI/OiBib29sZWFuOwpgYGAKCiMjIyB0eXBlCgojIEJ1dHRvblByb3BzLnR5cGUgcHJvcGVydHkKCkJ1dHRvbiBzdHlsZSB0eXBlOiBkZWZhdWx0IC8gcHJpbWFyeSAvIGRhbmdlciAvIGZvcmJpZGRlbiAvIHRleHQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlPzogJ2RlZmF1bHQnIHwgJ3ByaW1hcnknIHwgJ2RhbmdlcicgfCAnZm9yYmlkZGVuJyB8ICd0ZXh0JzsKYGBgCg==
+# ButtonProps interface
+
+按钮组件：可点击触发的操作按钮
+
+## Signature
+
+```typescript
+interface ButtonProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Disable
+
+</td></tr>
+<tr><td>
+
+[icon?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+[IconProps](./IconProps.md)
+
+</td><td>
+
+_(Optional)_ Button icon configuration
+
+</td></tr>
+<tr><td>
+
+[onClick?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击按钮时触发
+
+</td></tr>
+<tr><td>
+
+[text?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Button show text
+
+</td></tr>
+<tr><td>
+
+[triggerEnter?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否为对话框的 Enter 触发按钮（仅 Dialog 内部生效，按 Enter 会触发该按钮点击）
+
+</td></tr>
+<tr><td>
+
+[type?](./ButtonProps.md)
+
+</td><td>
+
+</td><td>
+
+'default' \| 'primary' \| 'danger' \| 'forbidden' \| 'text'
+
+</td><td>
+
+_(Optional)_ Button style type: default / primary / danger / forbidden / text
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# ButtonProps.disabled property
+
+Whether Disable
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### icon
+
+# ButtonProps.icon property
+
+Button icon configuration
+
+## Signature
+
+```typescript
+icon?: IconProps;
+```
+
+### onclick
+
+# ButtonProps.onClick property
+
+点击按钮时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```
+
+### text
+
+# ButtonProps.text property
+
+Button show text
+
+## Signature
+
+```typescript
+text?: string;
+```
+
+### triggerenter
+
+# ButtonProps.triggerEnter property
+
+是否为对话框的 Enter 触发按钮（仅 Dialog 内部生效，按 Enter 会触发该按钮点击）
+
+## Signature
+
+```typescript
+triggerEnter?: boolean;
+```
+
+### type
+
+# ButtonProps.type property
+
+Button style type: default / primary / danger / forbidden / text
+
+## Signature
+
+```typescript
+type?: 'default' | 'primary' | 'danger' | 'forbidden' | 'text';
+```

@@ -1,1 +1,119 @@
-IyBJU1lTXF9GaWxlTWFuYWdlckltcG9ydFByb2plY3RTYXZlVG9PZmZsaW5lQ2xpZW50IGludGVyZmFjZQoK5a+85YWl5bel56iL5L+d5a2Y5L2N572u77ya56a757q/5a6i5oi356uv5pys5Zyw6Lev5b6ECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0U2F2ZVRvT2ZmbGluZUNsaWVudApgYGAKCiMjIFJlbWFya3MKCuS7heemu+e6v+WuouaIt+err+WPr+eUqO+8m+ivpeW9ouaAgeWcqCBgZm9sZGVyUGF0aGAg5LiL5Yib5bu65a6i5oi356uv5pys5Zyw5bel56iL77yM5ZCM5ZCN5bel56iL5bey5a2Y5Zyo5pe25oql6ZSZ5LiN6KaG55uW77yb6ZyA6KaB5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZpbGVGb3JtYXQ/XSguL0lTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0U2F2ZVRvT2ZmbGluZUNsaWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRURNVFxfUHJvamVjdEZpbGVGb3JtYXRdKC4uL2VudW1zL0VETVRfUHJvamVjdEZpbGVGb3JtYXQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlt6XnqIvokL3nm5jmoLzlvI/vvIznnIHnlaXml7bpu5jorqQgYEVQUkozYDwhLS0gLS0+77yIYEVQUkoyYCDkuLrljZXmlofku7bmlbDmja7lupPmoLzlvI/vvIxgRVBSSjNgIOS4uuaWh+S7tuWkuSArIOWkmuaWh+S7tuagvOW8j++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZvbGRlclBhdGhdKC4vSVNZU19GaWxlTWFuYWdlckltcG9ydFByb2plY3RTYXZlVG9PZmZsaW5lQ2xpZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlrqLmiLfnq6/mnKzlnLDlt6XnqIvnmoTlrZjmlL7mlofku7blpLnot6/lvoQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvcGVyYXRpb25dKC4vSVNZU19GaWxlTWFuYWdlckltcG9ydFByb2plY3RTYXZlVG9PZmZsaW5lQ2xpZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidPZmZsaW5lIENsaWVudCBMb2NhbCBQYXRoJwoKPC90ZD48dGQ+Cgrkv53lrZjmlrnlvI/vvJrnprvnur/lrqLmiLfnq6/mnKzlnLDot6/lvoQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmlsZWZvcm1hdAoKIyBJU1lTXF9GaWxlTWFuYWdlckltcG9ydFByb2plY3RTYXZlVG9PZmZsaW5lQ2xpZW50LmZpbGVGb3JtYXQgcHJvcGVydHkKCuW3peeoi+iQveebmOagvOW8j++8jOecgeeVpeaXtum7mOiupCBgRVBSSjNgPCEtLSAtLT7vvIhgRVBSSjJgIOS4uuWNleaWh+S7tuaVsOaNruW6k+agvOW8j++8jGBFUFJKM2Ag5Li65paH5Lu25aS5ICsg5aSa5paH5Lu25qC85byP77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsZUZvcm1hdD86IEVETVRfUHJvamVjdEZpbGVGb3JtYXQ7CmBgYAoKIyMjIGZvbGRlcnBhdGgKCiMgSVNZU1xfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0U2F2ZVRvT2ZmbGluZUNsaWVudC5mb2xkZXJQYXRoIHByb3BlcnR5CgrlrqLmiLfnq6/mnKzlnLDlt6XnqIvnmoTlrZjmlL7mlofku7blpLnot6/lvoQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb2xkZXJQYXRoOiBzdHJpbmc7CmBgYAoKIyMjIG9wZXJhdGlvbgoKIyBJU1lTXF9GaWxlTWFuYWdlckltcG9ydFByb2plY3RTYXZlVG9PZmZsaW5lQ2xpZW50Lm9wZXJhdGlvbiBwcm9wZXJ0eQoK5L+d5a2Y5pa55byP77ya56a757q/5a6i5oi356uv5pys5Zyw6Lev5b6ECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3BlcmF0aW9uOiAnT2ZmbGluZSBDbGllbnQgTG9jYWwgUGF0aCc7CmBgYAo=
+# ISYS\_FileManagerImportProjectSaveToOfflineClient interface
+
+导入工程保存位置：离线客户端本地路径
+
+## Signature
+
+```typescript
+interface ISYS_FileManagerImportProjectSaveToOfflineClient
+```
+
+## Remarks
+
+仅离线客户端可用；该形态在 `folderPath` 下创建客户端本地工程，同名工程已存在时报错不覆盖；需要启用扩展的外部交互权限
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fileFormat?](./ISYS_FileManagerImportProjectSaveToOfflineClient.md)
+
+</td><td>
+
+</td><td>
+
+[EDMT\_ProjectFileFormat](../enums/EDMT_ProjectFileFormat.md)
+
+</td><td>
+
+_(Optional)_ 工程落盘格式，省略时默认 `EPRJ3`<!-- -->（`EPRJ2` 为单文件数据库格式，`EPRJ3` 为文件夹 + 多文件格式）
+
+</td></tr>
+<tr><td>
+
+[folderPath](./ISYS_FileManagerImportProjectSaveToOfflineClient.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+客户端本地工程的存放文件夹路径
+
+</td></tr>
+<tr><td>
+
+[operation](./ISYS_FileManagerImportProjectSaveToOfflineClient.md)
+
+</td><td>
+
+</td><td>
+
+'Offline Client Local Path'
+
+</td><td>
+
+保存方式：离线客户端本地路径
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### fileformat
+
+# ISYS\_FileManagerImportProjectSaveToOfflineClient.fileFormat property
+
+工程落盘格式，省略时默认 `EPRJ3`<!-- -->（`EPRJ2` 为单文件数据库格式，`EPRJ3` 为文件夹 + 多文件格式）
+
+## Signature
+
+```typescript
+fileFormat?: EDMT_ProjectFileFormat;
+```
+
+### folderpath
+
+# ISYS\_FileManagerImportProjectSaveToOfflineClient.folderPath property
+
+客户端本地工程的存放文件夹路径
+
+## Signature
+
+```typescript
+folderPath: string;
+```
+
+### operation
+
+# ISYS\_FileManagerImportProjectSaveToOfflineClient.operation property
+
+保存方式：离线客户端本地路径
+
+## Signature
+
+```typescript
+operation: 'Offline Client Local Path';
+```

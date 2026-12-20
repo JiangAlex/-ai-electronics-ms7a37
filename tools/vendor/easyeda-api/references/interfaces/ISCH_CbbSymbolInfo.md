@@ -1,1 +1,146 @@
-IyBJU0NIXF9DYmJTeW1ib2xJbmZvIGludGVyZmFjZQoK5YWz6IGU5aSN55So5qih5Z2X56ym5Y+35L+h5oGvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfQ2JiU3ltYm9sSW5mbwpgYGAKCiMjIFJlbWFya3MKCmBsaWJyYXJ5VXVpZGAg5pivIENCQiDlt6XnqIvmiYDlnKjlupPnmoQgVVVJRO+8jGBjYmJVdWlkYCDmmK8gQ0JCIOW3peeoi+eahCBVVUlE77yMYHV1aWRgIOaYryBDQkIg5bel56iL5YaF56ym5Y+355qEIFVVSUTvvIxgbmFtZWAg5piv56ym5Y+355qE5pi+56S65ZCN56ew77ybIOWQjuS4pOiAheWcqOacquaMh+WumuaXtuS4uiBgdW5kZWZpbmVkYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjYmJVdWlkXSguL0lTQ0hfQ2JiU3ltYm9sSW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKQ0JCIOW3peeoi+eahCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVV1aWRdKC4vSVNDSF9DYmJTeW1ib2xJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpDQkIg5bel56iL5omA5Zyo5bqT55qEIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lP10oLi9JU0NIX0NiYlN5bWJvbEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrKblj7fnmoTmmL7npLrlkI3np7DvvIzmnKrmjIflrprml7bkuLogYHVuZGVmaW5lZGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkP10oLi9JU0NIX0NiYlN5bWJvbEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDQkIg5bel56iL5YaF56ym5Y+355qEIFVVSUTvvIzmnKrmjIflrprml7bkuLogYHVuZGVmaW5lZGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2JidXVpZAoKIyBJU0NIXF9DYmJTeW1ib2xJbmZvLmNiYlV1aWQgcHJvcGVydHkKCkNCQiDlt6XnqIvnmoQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNiYlV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSVNDSFxfQ2JiU3ltYm9sSW5mby5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+aJgOWcqOW6k+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJU0NIXF9DYmJTeW1ib2xJbmZvLm5hbWUgcHJvcGVydHkKCuespuWPt+eahOaYvuekuuWQjeensO+8jOacquaMh+WumuaXtuS4uiBgdW5kZWZpbmVkYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHV1aWQKCiMgSVNDSFxfQ2JiU3ltYm9sSW5mby51dWlkIHByb3BlcnR5CgpDQkIg5bel56iL5YaF56ym5Y+355qEIFVVSUTvvIzmnKrmjIflrprml7bkuLogYHVuZGVmaW5lZGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkPzogc3RyaW5nOwpgYGAK
+# ISCH\_CbbSymbolInfo interface
+
+关联复用模块符号信息
+
+## Signature
+
+```typescript
+interface ISCH_CbbSymbolInfo
+```
+
+## Remarks
+
+`libraryUuid` 是 CBB 工程所在库的 UUID，`cbbUuid` 是 CBB 工程的 UUID，`uuid` 是 CBB 工程内符号的 UUID，`name` 是符号的显示名称； 后两者在未指定时为 `undefined`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./ISCH_CbbSymbolInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程的 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ISCH_CbbSymbolInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程所在库的 UUID
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_CbbSymbolInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 符号的显示名称，未指定时为 `undefined`
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ISCH_CbbSymbolInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ CBB 工程内符号的 UUID，未指定时为 `undefined`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_CbbSymbolInfo.cbbUuid property
+
+CBB 工程的 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### libraryuuid
+
+# ISCH\_CbbSymbolInfo.libraryUuid property
+
+CBB 工程所在库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ISCH\_CbbSymbolInfo.name property
+
+符号的显示名称，未指定时为 `undefined`
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### uuid
+
+# ISCH\_CbbSymbolInfo.uuid property
+
+CBB 工程内符号的 UUID，未指定时为 `undefined`
+
+## Signature
+
+```typescript
+uuid?: string;
+```

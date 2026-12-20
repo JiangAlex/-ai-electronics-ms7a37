@@ -1,1 +1,58 @@
-IyDkuLvopoHlhYPku7blgJnpgbjooagg4oCUIHYwLjEg6I2J56i/CgotIOWwiOahiO+8mmVzcDMyczMtYmFyY29kZS1zY2FubmVyCi0g5bCN5oeJ6Zec5Y2h77yaRzAgLyDmupblgpkgRzHvvIjlhYPku7bpgbjlnovoiIfpm7vot6/mnrbmp4vvvIkKLSDliY3nva7pl5zljaHni4DmhYvvvJoqKkcwIOWwmuacquaJueWHhioqIOKGkiDojYnnqL/vvIzkuI3lj6/mk5rmraTlu7rnq4vmraPlvI8gU2NoZW1hdGljCi0g5L2c6ICF77yaZWxlY3Ryb25pY3MtYWdlbnTjgIDml6XmnJ/vvJoyMDI2MTIwNwotIOimj+WJh++8muavj+mghemgiOWIl+OAjOWKn+iDveimgeaxgiAvIOWAmemBuOaWmeiZn+aIluWei+iZnyAvIOS+hua6kO+8iERhdGFzaGVldCDlkI3nqLEr54mI5pysK+mggeeivCDmiJYg5qqU5qGIK+ihjOiZn++8iS8g5pu/5Luj5paZIC8g5bey55+l6aKo6Zqq44CN77yb5p+l5LiN5Yiw5LiA5omL6LOH5paZ5qiZ44CM5pyq6amX6K2J44CNCgojIyDmnKzojYnnqL/opoHlm57nrZTnmoTllY/poYwKCjEuIOS4u+imgeWKn+iDveaWueWhiuWQhOiHqumcgOimgeS7gOm6vOWFg+S7tu+8n+imj+agvOimgeaxgueCuuS9le+8iOmZhOS+hua6kO+8ie+8nwoyLiDmr4/lgIvmlrnloYrnmoTlgJnpgbjmlpnomZ/mnInlk6rkupvvvJ/mm7/ku6PmlpnmnInlk6rkupvvvJ8KMy4g5q+P5YCL5YCZ6YG455qE5bey55+l6aKo6Zqq77yI5L6b6LKo44CB5bCB6KOd44CB6amF5YuV55u45a6544CB5Yqf6ICX44CB6YeP55Si6aKo6Zqq77yJ77yfCjQuIOWTquS6m+izh+aWmeWwmuacquWPluW+l+S4gOaJi+S+hua6kO+8nwoKIyMgMS4gRVNQMzItUzMg5Li75o6n77yI5qih57WEIHZzIOijuOaZtu+8iQoK5b6F5p+l6K2JCgojIyAyLiBRTDMzMDFMIOaOg+aPj+aooee1hAoK5b6F5p+l6K2JCgojIyAzLiDpoa/npLrpnaLmnb/vvIhTVDc3ODkg5a625peP77yJCgrlvoXmn6XorYkKCiMjIDQuIOW9seWDj+aEn+a4rOWZqO+8iE9WNTY0MO+8iQoK5b6F5p+l6K2JCgojIyA1LiBNaWNyb1NEIOWEsuWtmAoK5b6F5p+l6K2JCgojIyA2LiDpm7vph4/oqIggLyDpm7vmsaDnrqHnkIYKCuW+heafpeitiQoKIyMgNy4g6Zu75rqQ6L2J5o+b77yITERPIC8gREMtREPvvIkKCuW+heafpeitiQoKIyMgOC4g6Zu75rGg5L+d6K23IC8g5YWF6Zu7CgrlvoXmn6XorYkKCiMjIDkuIFVTQiBUeXBlLUMg5LuL6Z2i6IiHIENDIOmbu+mYuwoK5b6F5p+l6K2JCgojIyAxMC4g5YW25LuW77yI5oyJ6Y2144CBTEVE44CBUlRD44CB6YCj57ea4oCm77yJCgrlvoXmn6XorYkKCiMjIDExLiDmnKrpqZforYnmuIXllq4KCuW+heafpeitiQo=
+# 主要元件候選表 — v0.1 草稿
+
+- 專案：esp32s3-barcode-scanner
+- 對應關卡：G0 / 準備 G1（元件選型與電路架構）
+- 前置關卡狀態：**G0 尚未批准** → 草稿，不可據此建立正式 Schematic
+- 作者：electronics-agent　日期：20261207
+- 規則：每項須列「功能要求 / 候選料號或型號 / 來源（Datasheet 名稱+版本+頁碼 或 檔案+行號）/ 替代料 / 已知風險」；查不到一手資料標「未驗證」
+
+## 本草稿要回答的問題
+
+1. 主要功能方塊各自需要什麼元件？規格要求為何（附來源）？
+2. 每個方塊的候選料號有哪些？替代料有哪些？
+3. 每個候選的已知風險（供貨、封裝、驅動相容、功耗、量產風險）？
+4. 哪些資料尚未取得一手來源？
+
+## 1. ESP32-S3 主控（模組 vs 裸晶）
+
+待查證
+
+## 2. QL3301L 掃描模組
+
+待查證
+
+## 3. 顯示面板（ST7789 家族）
+
+待查證
+
+## 4. 影像感測器（OV5640）
+
+待查證
+
+## 5. MicroSD 儲存
+
+待查證
+
+## 6. 電量計 / 電池管理
+
+待查證
+
+## 7. 電源轉換（LDO / DC-DC）
+
+待查證
+
+## 8. 電池保護 / 充電
+
+待查證
+
+## 9. USB Type-C 介面與 CC 電阻
+
+待查證
+
+## 10. 其他（按鍵、LED、RTC、連線…）
+
+待查證
+
+## 11. 未驗證清單
+
+待查證

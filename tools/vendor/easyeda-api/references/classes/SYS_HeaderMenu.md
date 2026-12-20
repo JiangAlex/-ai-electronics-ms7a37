@@ -1,1 +1,467 @@
-IyBTWVNcX0hlYWRlck1lbnUgY2xhc3MKClN5c3RlbSAvIGhlYWRlciBtZW51IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0hlYWRlck1lbnUKYGBgCgojIyBSZW1hcmtzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaW5zZXJ0SGVhZGVyTWVudXMoaGVhZGVyTWVudXMpXSguL1NZU19IZWFkZXJNZW51Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkltcG9ydCB0b3AgbWVudSBkYXRhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5zZXJ0U3lzdGVtSGVhZGVyTWVudUl0ZW0oZW52LCBpZCwgcHJvcHMpXSguL1NZU19IZWFkZXJNZW51Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBJbnNlcnQgYSBzeXN0ZW0gaGVhZGVyIG1lbnUgaXRlbSBhdCB0aGUgc3BlY2lmaWVkIHBvc2l0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtb3ZlSGVhZGVyTWVudXMoKV0oLi9TWVNfSGVhZGVyTWVudS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZW1vdmUgVG9wIG1lbnUgZGF0YQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZVN5c3RlbUhlYWRlck1lbnVJdGVtKGlkLCBwcm9wcyldKC4vU1lTX0hlYWRlck1lbnUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFJlbW92ZSBhIHN5c3RlbSBoZWFkZXIgbWVudSBpdGVtCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVwbGFjZUhlYWRlck1lbnVzKGhlYWRlck1lbnVzKV0oLi9TWVNfSGVhZGVyTWVudS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZXBsYWNlIHRvcCBtZW51IGRhdGEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGluc2VydGhlYWRlcm1lbnVzCgojIFNZU1xfSGVhZGVyTWVudS5pbnNlcnRIZWFkZXJNZW51cygpIG1ldGhvZAoKSW1wb3J0IHRvcCBtZW51IGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpbnNlcnRIZWFkZXJNZW51cyhoZWFkZXJNZW51czogSVNZU19IZWFkZXJNZW51cyk6IFByb21pc2U8dm9pZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmhlYWRlck1lbnVzCgo8L3RkPjx0ZD4KCltJU1lTXF9IZWFkZXJNZW51c10oLi4vaW50ZXJmYWNlcy9JU1lTX0hlYWRlck1lbnVzLm1kKQoKPC90ZD48dGQ+CgpUb3AgbWVudSBkYXRhCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7dm9pZCZndDsKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g57uE6KOF6I+c5Y2V5pWw5o2u77ya546v5aKD6ZSuIOKGkiDkuIDnuqfoj5zljZXmlbDnu4TvvIh0aXRsZSAvIGlkIC8gbWVudUl0ZW1z77yJCmNvbnN0IGhlYWRlck1lbnVzID0gewoJYmxhbms6IFsKCQl7CgkJCWlkOiAn5ZiJ56uL5Yib56S65L6LX+iPnOWNlScsCgkJCXRpdGxlOiAn5ZiJ56uL5Yib56S65L6LJywKCQkJbWVudUl0ZW1zOiBbeyBpZDogJ+WYieeri+WIm+ekuuS+i1/lrZDpobknLCB0aXRsZTogJ+aJk+W8gOekuuS+i+mdouadvycgfV0sCgkJfSwKCV0sCn07CgovLyAyLiDlr7zlhaXpobbpg6joj5zljZXmlbDmja7vvIhibGFuayDnjq/looPnmoTpobbpg6joj5zljZXooqvmm7/mjaLkuLrkuIrov7DlhoXlrrnvvIkKYXdhaXQgZWRhLnN5c19IZWFkZXJNZW51Lmluc2VydEhlYWRlck1lbnVzKGhlYWRlck1lbnVzKTsKY29uc29sZS5sb2coJ+W3suWvvOWFpSBibGFuayDnjq/looPnmoTpobbpg6joj5zljZXmlbDmja4nKTsKCi8vIDMuIOi/mOWOn++8muenu+mZpOWvvOWFpeeahOaVsOaNru+8jOaBouWkjeezu+e7n+m7mOiupOiPnOWNlQplZGEuc3lzX0hlYWRlck1lbnUucmVtb3ZlSGVhZGVyTWVudXMoKTsKY29uc29sZS5sb2coJ+W3sui/mOWOn+ezu+e7n+m7mOiupOiPnOWNlScpOwpgYGAKCiMjIyBpbnNlcnRzeXN0ZW1oZWFkZXJtZW51aXRlbQoKIyBTWVNcX0hlYWRlck1lbnUuaW5zZXJ0U3lzdGVtSGVhZGVyTWVudUl0ZW0oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkluc2VydCBhIHN5c3RlbSBoZWFkZXIgbWVudSBpdGVtIGF0IHRoZSBzcGVjaWZpZWQgcG9zaXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpbnNlcnRTeXN0ZW1IZWFkZXJNZW51SXRlbSgKCWVudjogRVNZU19IZWFkZXJNZW51RW52aXJvbm1lbnQsCglpZDogQXJyYXk8c3RyaW5nPiwKCXByb3BzOiBJU1lTX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnMsCik6IFByb21pc2U8c3RyaW5nIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKZW52Cgo8L3RkPjx0ZD4KCltFU1lTXF9IZWFkZXJNZW51RW52aXJvbm1lbnRdKC4uL2VudW1zL0VTWVNfSGVhZGVyTWVudUVudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+CgpFbnZpcm9ubWVudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpNZW51IGl0ZW0gSUQgdHJlZS4gSXQgd2lsbCBtYXRjaCBtZW51IGl0ZW1zIGJ5IGhpZXJhcmNoeSBpbiBhcnJheSBvcmRlciBhbmQgdXNlIHRoZSBsYXN0IGVsZW1lbnQgb2YgdGhlIGFycmF5IGFzIHRoZSBJRCBvZiB0aGUgbWVudSBpdGVtIHRvIGluc2VydAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcHMKCjwvdGQ+PHRkPgoKW0lTWVNcX0hlYWRlck1lbnVJbnNlcnRTeXN0ZW1NZW51SXRlbU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNZU19IZWFkZXJNZW51SW5zZXJ0U3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+CgpPdGhlciBwYXJhbWV0ZXJzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsKClRoZSBJRCBvZiB0aGUgaGVhZGVyIG1lbnUgaXRlbS4gV2hldGhlciBhIHNlcGFyYXRvciBpcyBpbnNlcnRlZCBkb2VzIG5vdCBhZmZlY3QgdGhlIHJldHVybiB2YWx1ZSBvZiB0aGUgb3BlcmF0aW9uLiBUaGUgSURzIG9mIHN1Yi1pdGVtcyBpbiBtZW51SXRlbXMgYXJlIG5vdCBpbmNsdWRlZAoKIyMgUmVtYXJrcwoKVGhpcyBBUEkgYWRkcyBhIHN1Yi1tZW51IHVuZGVyIGFuIGV4aXN0aW5nIHN5c3RlbSBmaXJzdC1sZXZlbCBtZW51LiBGaXJzdC1sZXZlbCBtZW51cyBjYW5ub3QgYmUgYWRkZWQgb3IgbW9kaWZpZWQuIFRoZSBgaWRgIGFycmF5IHNob3VsZCBjb250YWluIGF0IGxlYXN0IGAyYCB2YWx1ZXMKClRoaXMgQVBJIGZvcmNlcyB0aGUgSUQgb2YgdGhlIG5ld2x5IGNyZWF0ZWQgc3lzdGVtIGhlYWRlciBtZW51IHRvIGluY2x1ZGUgdGhlIGV4dGVuc2lvbiBVVUlELiBGb3IgZXhhbXBsZSwgYW4gaW5wdXQgYGlkID0gJ2V4YW1wbGUnYCB3aWxsIGJlIGF1dG9tYXRpY2FsbHkgcmV3cml0dGVuIHRvIGBlMTQzZDg4MTc5ODc0ZTdmODUxY2M4OTBjZDIyZmM3MXxleGFtcGxlYDwhLS0gLS0+LiBUbyByZW1vdmUgdGhpcyBtZW51IGxhdGVyLCBlbnRlciB0aGUgcmV3cml0dGVuIG5hbWUKClRoaXMgQVBJIGNhbm5vdCBhZGQgYW55IHN1Yi1tZW51IHVuZGVyIHRoZSBcKlwqQWR2YW5jZWRcKlwqIG1lbnUKClN1Yi1tZW51cyBhZGRlZCBieSB0aGlzIEFQSSBhcmUgcGxhY2VkIGF0IHRoZSBlbmQgb2YgdGhlIG9yaWdpbmFsIG1lbnUgYnkgZGVmYXVsdCwgdW5sZXNzIHRoZSBgcHJvcHMuaW5zZXJ0QmVmb3JlYCBwYXJhbWV0ZXIgaXMgc3BlY2lmaWVkCgpOb3RlOiBUaGlzIEFQSSByZXF1aXJlcyB0aGUgdXNlciB0byBlbmFibGUgdGhlIGV4dGVuc2lvbiBleHRlcm5hbCBpbnRlcmFjdGlvbiBwZXJtaXNzaW9uLCBpZiBub3QgZW5hYmxlZCwgaXQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKTm9uLXB1YmxpYyBBUEkgdXNhZ2Ugbm90aWNlOiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcy1pcyB3aXRob3V0IGFkZGl0aW9uYWwgZG9jdW1lbnRhdGlvbiBmb3IgcGFyYW1ldGVycy4gUGFyYW1ldGVycyBtYXkgYmUgY2hhbmdlZCBpbiBhIGJyZWFraW5nIG1hbm5lciBpbiBhbnkgdmVyc2lvbiB3aXRob3V0IG5vdGljZS4KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5ZyoIFBDQiDnjq/looPnmoQg5bel5YW377yIVG9vbHPvvInoj5zljZXkuIvmj5LlhaXlrZDoj5zljZXpobnvvIzlubbluKbkuIrkuKTkuKrkuInnuqfoj5zljZXpobkKY29uc3QgbWVudUlkID0gYXdhaXQgZWRhLnN5c19IZWFkZXJNZW51Lmluc2VydFN5c3RlbUhlYWRlck1lbnVJdGVtKCdwY2InLCBbJ1Rvb2xzJywgJ+WYieeri+WIm+ekuuS+i1/mianlsZXlt6XlhbcnXSwgewoJdGl0bGU6ICflmInnq4vliJvnpLrkvosg5omp5bGV5bel5YW3JywKCW1lbnVJdGVtczogWwoJCXsgaWQ6ICflmInnq4vliJvnpLrkvotf5omT5byA6Z2i5p2/JywgdGl0bGU6ICfmiZPlvIDmianlsZXpnaLmnb8nIH0sCgkJeyBpZDogJ+WYieeri+WIm+ekuuS+i1/mianlsZXorr7nva4nLCB0aXRsZTogJ+aJqeWxleiuvue9ricgfSwKCV0sCn0pOwoKLy8gMi4g6L6T5Ye66YeN5YaZ5ZCO55qE6I+c5Y2VIElE77yI55yf5a6e5omp5bGV5Lit6YCa6L+HIHJlZ2lzdGVyRm4g5oyH5a6a54K55Ye75Zue6LCD77yJCmNvbnNvbGUubG9nKCfmj5LlhaXnmoToj5zljZUgSUTvvJonLCBtZW51SWQpOwoKLy8gMy4g56e76Zmk5Yia5o+S5YWl55qE6I+c5Y2V6aG56L+Y5Y6f6I+c5Y2V5qCP77yI5ZCM5LiAIElEIOmHjeWkjeaPkuWFpeS8mui/lOWbniB1bmRlZmluZWTvvIwKLy8g6Ieq5bu66Ieq5Yig5L+d6K+B5qGI5L6L5Y+v6YeN5aSN6L+Q6KGM77yJCmNvbnN0IHJlbW92ZWQgPSBhd2FpdCBlZGEuc3lzX0hlYWRlck1lbnUucmVtb3ZlU3lzdGVtSGVhZGVyTWVudUl0ZW0oWydUb29scycsIG1lbnVJZF0pOwpjb25zb2xlLmxvZygn56e76Zmk57uT5p6c77yaJywgcmVtb3ZlZCk7CmBgYAoKIyMjIHJlbW92ZWhlYWRlcm1lbnVzCgojIFNZU1xfSGVhZGVyTWVudS5yZW1vdmVIZWFkZXJNZW51cygpIG1ldGhvZAoKUmVtb3ZlIFRvcCBtZW51IGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZW1vdmVIZWFkZXJNZW51cygpOiB2b2lkOwpgYGAKCiMjIFJldHVybnMKCnZvaWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YWI5a+85YWl5LiA5Lu96I+c5Y2V5pWw5o2u77yM6K6p56e76Zmk5pON5L2c5pyJ5a6e6ZmF5a+56LGhCmF3YWl0IGVkYS5zeXNfSGVhZGVyTWVudS5pbnNlcnRIZWFkZXJNZW51cyh7CglibGFuazogW3sgaWQ6ICflmInnq4vliJvnpLrkvotf6I+c5Y2VJywgdGl0bGU6ICflmInnq4vliJvnpLrkvosnLCBtZW51SXRlbXM6IFt7IGlkOiAn5ZiJ56uL5Yib56S65L6LX+WtkOmhuScsIHRpdGxlOiAn56S65L6L5a2Q6aG5JyB9XSB9XSwKfSk7CmNvbnNvbGUubG9nKCflt7Llr7zlhaXoj5zljZXmlbDmja4nKTsKCi8vIDIuIOenu+mZpOWFqOmDqOW3suWvvOWFpeeahOmhtumDqOiPnOWNleaVsOaNru+8iOWQjOatpeaWueazle+8jOaXoOmcgCBhd2FpdO+8iQplZGEuc3lzX0hlYWRlck1lbnUucmVtb3ZlSGVhZGVyTWVudXMoKTsKY29uc29sZS5sb2coJ+W3suenu+mZpOWvvOWFpeeahOmhtumDqOiPnOWNleaVsOaNricpOwpgYGAKCiMjIyByZW1vdmVzeXN0ZW1oZWFkZXJtZW51aXRlbQoKIyBTWVNcX0hlYWRlck1lbnUucmVtb3ZlU3lzdGVtSGVhZGVyTWVudUl0ZW0oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClJlbW92ZSBhIHN5c3RlbSBoZWFkZXIgbWVudSBpdGVtCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcmVtb3ZlU3lzdGVtSGVhZGVyTWVudUl0ZW0oCglpZDogQXJyYXk8c3RyaW5nPiwKCXByb3BzPzogSVNZU19IZWFkZXJNZW51UmVtb3ZlU3lzdGVtTWVudUl0ZW1PcHRpb25zLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCk1lbnUgaXRlbSBJRCB0cmVlLiBJdCB3aWxsIG1hdGNoIG1lbnUgaXRlbXMgYnkgaGllcmFyY2h5IGluIGFycmF5IG9yZGVyIGFuZCByZW1vdmUgdGhlIG1lbnUgaXRlbSBjb3JyZXNwb25kaW5nIHRvIHRoZSBsYXN0IGVsZW1lbnQ7IHdoZW4gb25seSBvbmUgZWxlbWVudCBpcyBwYXNzZWQsIHRoZSBjb3JyZXNwb25kaW5nIGZpcnN0LWxldmVsIG1lbnUgaXMgcmVtb3ZlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcHMKCjwvdGQ+PHRkPgoKW0lTWVNcX0hlYWRlck1lbnVSZW1vdmVTeXN0ZW1NZW51SXRlbU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNZU19IZWFkZXJNZW51UmVtb3ZlU3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gT3RoZXIgcGFyYW1ldGVycy4gV2hldGhlciB0byByZW1vdmUgdGhlIHNlcGFyYXRvcnMgYmVmb3JlIGFuZCBhZnRlciB0aGUgbWVudSBpdGVtIChvbmx5IHRha2VzIGVmZmVjdCB3aGVuIHJlbW92aW5nIGEgc3ViLW1lbnUgaXRlbSkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciB0aGUgcmVtb3ZhbCBvcGVyYXRpb24gd2FzIHN1Y2Nlc3NmdWwuIElmIHRoZSBtZW51IGlzIHJlbW92ZWQgYnV0IHRoZSBzZXBhcmF0b3IgaXMgbm90IGZvdW5kLCBgdHJ1ZWAgaXMgYWxzbyByZXR1cm5lZAoKIyMgUmVtYXJrcwoKT25jZSBhIG1lbnUgaXMgcmVtb3ZlZCwgcmVzdGFydGluZyB0aGUgRWFzeUVEQSBzb2Z0d2FyZSBpcyByZXF1aXJlZCB0byByZXN0b3JlIGl0CgpUaGlzIEFQSSBjYW5ub3QgcmVtb3ZlIHRoZSBzeXN0ZW0gaGVhZGVyIG1lbnUgaXRlbXMgaW1wb3J0ZWQgYnkgdGhlICBBUEkKCldoZW4gdGhlIGBpZGAgYXJyYXkgY29udGFpbnMgb25seSBvbmUgZWxlbWVudCwgdGhlIGNvcnJlc3BvbmRpbmcgZmlyc3QtbGV2ZWwgbWVudSBpcyByZW1vdmVkOyB3aGVuIGl0IGNvbnRhaW5zIG11bHRpcGxlIGVsZW1lbnRzLCB0aGUgbWVudSBpdGVtcyBhcmUgbWF0Y2hlZCBieSBoaWVyYXJjaHkgaW4gYXJyYXkgb3JkZXIsIGFuZCB0aGUgc3ViLW1lbnUgaXRlbSBjb3JyZXNwb25kaW5nIHRvIHRoZSBsYXN0IGVsZW1lbnQgaXMgcmVtb3ZlZAoKVGhpcyBBUEkgY2Fubm90IHJlbW92ZSB0aGUgXCpcKkFkdmFuY2VkXCpcKiBtZW51IGl0c2VsZiBvciBhbnkgc3ViLW1lbnUgdW5kZXIgaXQKCk5vdGUgMTogVGhpcyBBUEkgcmVxdWlyZXMgdGhlIHVzZXIgdG8gZW5hYmxlIHRoZSBleHRlbnNpb24gZXh0ZXJuYWwgaW50ZXJhY3Rpb24gcGVybWlzc2lvbiwgaWYgbm90IGVuYWJsZWQsIGl0IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCk5vdGUgMjogVGhlIFwqXCpyZW1vdmUgZmlyc3QtbGV2ZWwgbWVudVwqXCogZnVuY3Rpb24gb2YgdGhpcyBBUEkgaXMgZXhjbHVzaXZlIHRvIHRoZSBwcml2YXRlIGRlcGxveW1lbnQgZWRpdGlvbi4gQ2FsbGluZyBpdCBpbiBvdGhlciBlZGl0aW9ucyB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgpOb24tcHVibGljIEFQSSB1c2FnZSBub3RpY2U6IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzLWlzIHdpdGhvdXQgYWRkaXRpb25hbCBkb2N1bWVudGF0aW9uIGZvciBwYXJhbWV0ZXJzLiBQYXJhbWV0ZXJzIG1heSBiZSBjaGFuZ2VkIGluIGEgYnJlYWtpbmcgbWFubmVyIGluIGFueSB2ZXJzaW9uIHdpdGhvdXQgbm90aWNlLgoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjmj5LlhaXkuIDkuKrlvoXnp7vpmaTnmoTlrZDoj5zljZXpobnvvIhpZCDmoJHvvJpb5LiA57qn6I+c5Y2VIElELCDmlrDpobkgSURd77yJCmNvbnN0IG1lbnVJZCA9IGF3YWl0IGVkYS5zeXNfSGVhZGVyTWVudS5pbnNlcnRTeXN0ZW1IZWFkZXJNZW51SXRlbSgncGNiJywgWydUb29scycsICflmInnq4vliJvnpLrkvotf5b6F56e76Zmk6aG5J10sIHsKCXRpdGxlOiAn5ZiJ56uL5Yib56S65L6LIOW+heenu+mZpOmhuScsCn0pOwpjb25zb2xlLmxvZygn5b6F56e76Zmk55qE6I+c5Y2VIElE77yaJywgbWVudUlkKTsKCi8vIDIuIOenu+mZpOivpeiPnOWNlemhue+8iGlkIOagke+8mlvkuIDnuqfoj5zljZUgSUQsIGluc2VydCDov5Tlm57nmoTph43lhpkgSURd77yJCmNvbnN0IHJlbW92ZWQgPSBhd2FpdCBlZGEuc3lzX0hlYWRlck1lbnUucmVtb3ZlU3lzdGVtSGVhZGVyTWVudUl0ZW0oWydUb29scycsIG1lbnVJZF0pOwpjb25zb2xlLmxvZygn56e76Zmk57uT5p6c77yaJywgcmVtb3ZlZCk7CmBgYAoKIyMjIHJlcGxhY2VoZWFkZXJtZW51cwoKIyBTWVNcX0hlYWRlck1lbnUucmVwbGFjZUhlYWRlck1lbnVzKCkgbWV0aG9kCgpSZXBsYWNlIHRvcCBtZW51IGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXBsYWNlSGVhZGVyTWVudXMoaGVhZGVyTWVudXM6IElTWVNfSGVhZGVyTWVudXMpOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpoZWFkZXJNZW51cwoKPC90ZD48dGQ+CgpbSVNZU1xfSGVhZGVyTWVudXNdKC4uL2ludGVyZmFjZXMvSVNZU19IZWFkZXJNZW51cy5tZCkKCjwvdGQ+PHRkPgoKVG9wIG1lbnUgZGF0YQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3ZvaWQmZ3Q7CgojIyBSZW1hcmtzCgpUaGlzIEFQSSBpcyBlcXVpdmFsZW50IHRvIGV4ZWN1dGluZyB0aGUgW3JlbW92ZV0oLi9TWVNfSGVhZGVyTWVudS5tZCkgYW5kIFtpbnNlcnRdKC4vU1lTX0hlYWRlck1lbnUubWQpIG9wZXJhdGlvbnMgYXQgdGhlIHNhbWUgdGltZQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjlr7zlhaXkuIDniYjoj5zljZXmlbDmja7kvZzkuLrooqvmm7/mjaLlr7nosaHvvIhibGFuayDnqbrnmb3pobXnjq/looPvvIkKYXdhaXQgZWRhLnN5c19IZWFkZXJNZW51Lmluc2VydEhlYWRlck1lbnVzKHsKCWJsYW5rOiBbeyBpZDogJ+WYieeri+WIm+ekuuS+i1/oj5zljZVBJywgdGl0bGU6ICfoj5zljZUgQScsIG1lbnVJdGVtczogW3sgaWQ6ICflmInnq4vliJvnpLrkvotf5a2QQScsIHRpdGxlOiAn5a2Q6aG5IEEnIH1dIH1dLAp9KTsKY29uc29sZS5sb2coJ+W3suWvvOWFpeesrOS4gOeJiOiPnOWNlScpOwoKLy8gMi4g5pW05L2T5pu/5o2i5Li656ys5LqM54mI6I+c5Y2V5pWw5o2uCmF3YWl0IGVkYS5zeXNfSGVhZGVyTWVudS5yZXBsYWNlSGVhZGVyTWVudXMoewoJYmxhbms6IFt7IGlkOiAn5ZiJ56uL5Yib56S65L6LX+iPnOWNlUInLCB0aXRsZTogJ+iPnOWNlSBCJywgbWVudUl0ZW1zOiBbeyBpZDogJ+WYieeri+WIm+ekuuS+i1/lrZBCJywgdGl0bGU6ICflrZDpobkgQicgfV0gfV0sCn0pOwpjb25zb2xlLmxvZygn5bey5pu/5o2i5Li656ys5LqM54mI6I+c5Y2VJyk7CgovLyAzLiDov5jljp/ns7vnu5/pu5jorqToj5zljZUKZWRhLnN5c19IZWFkZXJNZW51LnJlbW92ZUhlYWRlck1lbnVzKCk7CmNvbnNvbGUubG9nKCflt7Lov5jljp/ns7vnu5/pu5jorqToj5zljZUnKTsKYGBgCg==
+# SYS\_HeaderMenu class
+
+System / header menu class
+
+## Signature
+
+```typescript
+class SYS_HeaderMenu
+```
+
+## Remarks
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[insertHeaderMenus(headerMenus)](./SYS_HeaderMenu.md)
+
+</td><td>
+
+</td><td>
+
+Import top menu data
+
+</td></tr>
+<tr><td>
+
+[insertSystemHeaderMenuItem(env, id, props)](./SYS_HeaderMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Insert a system header menu item at the specified position
+
+</td></tr>
+<tr><td>
+
+[removeHeaderMenus()](./SYS_HeaderMenu.md)
+
+</td><td>
+
+</td><td>
+
+Remove Top menu data
+
+</td></tr>
+<tr><td>
+
+[removeSystemHeaderMenuItem(id, props)](./SYS_HeaderMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Remove a system header menu item
+
+</td></tr>
+<tr><td>
+
+[replaceHeaderMenus(headerMenus)](./SYS_HeaderMenu.md)
+
+</td><td>
+
+</td><td>
+
+Replace top menu data
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### insertheadermenus
+
+# SYS\_HeaderMenu.insertHeaderMenus() method
+
+Import top menu data
+
+## Signature
+
+```typescript
+function insertHeaderMenus(headerMenus: ISYS_HeaderMenus): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+headerMenus
+
+</td><td>
+
+[ISYS\_HeaderMenus](../interfaces/ISYS_HeaderMenus.md)
+
+</td><td>
+
+Top menu data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Example
+
+```javascript
+// 1. 组装菜单数据：环境键 → 一级菜单数组（title / id / menuItems）
+const headerMenus = {
+	blank: [
+		{
+			id: '嘉立创示例_菜单',
+			title: '嘉立创示例',
+			menuItems: [{ id: '嘉立创示例_子项', title: '打开示例面板' }],
+		},
+	],
+};
+
+// 2. 导入顶部菜单数据（blank 环境的顶部菜单被替换为上述内容）
+await eda.sys_HeaderMenu.insertHeaderMenus(headerMenus);
+console.log('已导入 blank 环境的顶部菜单数据');
+
+// 3. 还原：移除导入的数据，恢复系统默认菜单
+eda.sys_HeaderMenu.removeHeaderMenus();
+console.log('已还原系统默认菜单');
+```
+
+### insertsystemheadermenuitem
+
+# SYS\_HeaderMenu.insertSystemHeaderMenuItem() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Insert a system header menu item at the specified position
+
+## Signature
+
+```typescript
+function insertSystemHeaderMenuItem(
+	env: ESYS_HeaderMenuEnvironment,
+	id: Array<string>,
+	props: ISYS_HeaderMenuInsertSystemMenuItemOptions,
+): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+env
+
+</td><td>
+
+[ESYS\_HeaderMenuEnvironment](../enums/ESYS_HeaderMenuEnvironment.md)
+
+</td><td>
+
+Environment
+
+</td></tr>
+<tr><td>
+
+id
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Menu item ID tree. It will match menu items by hierarchy in array order and use the last element of the array as the ID of the menu item to insert
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+[ISYS\_HeaderMenuInsertSystemMenuItemOptions](../interfaces/ISYS_HeaderMenuInsertSystemMenuItemOptions.md)
+
+</td><td>
+
+Other parameters
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+The ID of the header menu item. Whether a separator is inserted does not affect the return value of the operation. The IDs of sub-items in menuItems are not included
+
+## Remarks
+
+This API adds a sub-menu under an existing system first-level menu. First-level menus cannot be added or modified. The `id` array should contain at least `2` values
+
+This API forces the ID of the newly created system header menu to include the extension UUID. For example, an input `id = 'example'` will be automatically rewritten to `e143d88179874e7f851cc890cd22fc71|example`<!-- -->. To remove this menu later, enter the rewritten name
+
+This API cannot add any sub-menu under the \*\*Advanced\*\* menu
+
+Sub-menus added by this API are placed at the end of the original menu by default, unless the `props.insertBefore` parameter is specified
+
+Note: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+Non-public API usage notice: This API is provided as-is without additional documentation for parameters. Parameters may be changed in a breaking manner in any version without notice.
+
+## Example
+
+```javascript
+// 1. 在 PCB 环境的 工具（Tools）菜单下插入子菜单项，并带上两个三级菜单项
+const menuId = await eda.sys_HeaderMenu.insertSystemHeaderMenuItem('pcb', ['Tools', '嘉立创示例_扩展工具'], {
+	title: '嘉立创示例 扩展工具',
+	menuItems: [
+		{ id: '嘉立创示例_打开面板', title: '打开扩展面板' },
+		{ id: '嘉立创示例_扩展设置', title: '扩展设置' },
+	],
+});
+
+// 2. 输出重写后的菜单 ID（真实扩展中通过 registerFn 指定点击回调）
+console.log('插入的菜单 ID：', menuId);
+
+// 3. 移除刚插入的菜单项还原菜单栏（同一 ID 重复插入会返回 undefined，
+// 自建自删保证案例可重复运行）
+const removed = await eda.sys_HeaderMenu.removeSystemHeaderMenuItem(['Tools', menuId]);
+console.log('移除结果：', removed);
+```
+
+### removeheadermenus
+
+# SYS\_HeaderMenu.removeHeaderMenus() method
+
+Remove Top menu data
+
+## Signature
+
+```typescript
+function removeHeaderMenus(): void;
+```
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先导入一份菜单数据，让移除操作有实际对象
+await eda.sys_HeaderMenu.insertHeaderMenus({
+	blank: [{ id: '嘉立创示例_菜单', title: '嘉立创示例', menuItems: [{ id: '嘉立创示例_子项', title: '示例子项' }] }],
+});
+console.log('已导入菜单数据');
+
+// 2. 移除全部已导入的顶部菜单数据（同步方法，无需 await）
+eda.sys_HeaderMenu.removeHeaderMenus();
+console.log('已移除导入的顶部菜单数据');
+```
+
+### removesystemheadermenuitem
+
+# SYS\_HeaderMenu.removeSystemHeaderMenuItem() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Remove a system header menu item
+
+## Signature
+
+```typescript
+function removeSystemHeaderMenuItem(
+	id: Array<string>,
+	props?: ISYS_HeaderMenuRemoveSystemMenuItemOptions,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Menu item ID tree. It will match menu items by hierarchy in array order and remove the menu item corresponding to the last element; when only one element is passed, the corresponding first-level menu is removed
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+[ISYS\_HeaderMenuRemoveSystemMenuItemOptions](../interfaces/ISYS_HeaderMenuRemoveSystemMenuItemOptions.md)
+
+</td><td>
+
+_(Optional)_ Other parameters. Whether to remove the separators before and after the menu item (only takes effect when removing a sub-menu item)
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the removal operation was successful. If the menu is removed but the separator is not found, `true` is also returned
+
+## Remarks
+
+Once a menu is removed, restarting the EasyEDA software is required to restore it
+
+This API cannot remove the system header menu items imported by the  API
+
+When the `id` array contains only one element, the corresponding first-level menu is removed; when it contains multiple elements, the menu items are matched by hierarchy in array order, and the sub-menu item corresponding to the last element is removed
+
+This API cannot remove the \*\*Advanced\*\* menu itself or any sub-menu under it
+
+Note 1: This API requires the user to enable the extension external interaction permission, if not enabled, it will always `throw Error`
+
+Note 2: The \*\*remove first-level menu\*\* function of this API is exclusive to the private deployment edition. Calling it in other editions will always `throw Error`
+
+Non-public API usage notice: This API is provided as-is without additional documentation for parameters. Parameters may be changed in a breaking manner in any version without notice.
+
+## Example
+
+```javascript
+// 1. 先插入一个待移除的子菜单项（id 树：[一级菜单 ID, 新项 ID]）
+const menuId = await eda.sys_HeaderMenu.insertSystemHeaderMenuItem('pcb', ['Tools', '嘉立创示例_待移除项'], {
+	title: '嘉立创示例 待移除项',
+});
+console.log('待移除的菜单 ID：', menuId);
+
+// 2. 移除该菜单项（id 树：[一级菜单 ID, insert 返回的重写 ID]）
+const removed = await eda.sys_HeaderMenu.removeSystemHeaderMenuItem(['Tools', menuId]);
+console.log('移除结果：', removed);
+```
+
+### replaceheadermenus
+
+# SYS\_HeaderMenu.replaceHeaderMenus() method
+
+Replace top menu data
+
+## Signature
+
+```typescript
+function replaceHeaderMenus(headerMenus: ISYS_HeaderMenus): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+headerMenus
+
+</td><td>
+
+[ISYS\_HeaderMenus](../interfaces/ISYS_HeaderMenus.md)
+
+</td><td>
+
+Top menu data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+This API is equivalent to executing the [remove](./SYS_HeaderMenu.md) and [insert](./SYS_HeaderMenu.md) operations at the same time
+
+## Example
+
+```javascript
+// 1. 先导入一版菜单数据作为被替换对象（blank 空白页环境）
+await eda.sys_HeaderMenu.insertHeaderMenus({
+	blank: [{ id: '嘉立创示例_菜单A', title: '菜单 A', menuItems: [{ id: '嘉立创示例_子A', title: '子项 A' }] }],
+});
+console.log('已导入第一版菜单');
+
+// 2. 整体替换为第二版菜单数据
+await eda.sys_HeaderMenu.replaceHeaderMenus({
+	blank: [{ id: '嘉立创示例_菜单B', title: '菜单 B', menuItems: [{ id: '嘉立创示例_子B', title: '子项 B' }] }],
+});
+console.log('已替换为第二版菜单');
+
+// 3. 还原系统默认菜单
+eda.sys_HeaderMenu.removeHeaderMenus();
+console.log('已还原系统默认菜单');
+```

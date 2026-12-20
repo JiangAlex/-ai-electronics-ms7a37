@@ -1,1 +1,76 @@
-IyBFTGF5ZXJUeXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5bGC57G75Z6L77yIYExBWUVSYCDooYznmoQgYGxheWVyVHlwZWAg5a2X5q6177yJCgrimqDvuI8gKirlj5blgLzkuI3lnKjmnKzku5PlrprkuYkqKiDigJTigJQg5a6D5p2l6IeqICoqcHJvLXBjYiDnmoTlsYLnsbvlnovmnprkuL4qKu+8jOacrOexu+Wei+WPquaYr+aKiuWug+aQrOi/m+adpeWNleeLrOaIkOmhte+8jArmlrnkvr/mn6XjgIwqKumDveacieWTquS6m+Wxgioq44CN44CC5pys5LuT55qE5a2X5q615aOw5piO5Li6ICoqYHN0cmluZyB8IEVMYXllclR5cGVgKirvvJrlrp7pmYXmlbDmja7ph4zlroPlsLHmmK8K5pmu6YCa5a2X56ym5Liy77yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p5raI6LS55pa555qE5p6E6YCg54K557yW6K+R5LiN6L+H77yI6IGU5ZCI5YaZ5rOV6K6p5paH5qGj6YeM6IO954K56L+b5p2l77yM5L2G5LiN5pS55Y+v6LWL5YC85oCn77yJ44CCCgoqKuS4juWxgue8luWPt+S4gOS4gOWvueW6lCoq77ya5ZCM5LiA5bGC6L+Y5pyJ5LiqKirmlbDlrZfnvJblj7cqKuWGmeazle+8iGBMQVlFUmAg5aSW5aOzIGlkIOmHjOeahOWxguWPt++8ie+8jArpgqPlpZfop4EgW0VMYXllckNvZGVdKC4vZS1sYXllci1jb2RlLm1kKeOAguS4pOi+uemAkOadoeWvueeFp+i/h++8jOS9hioq5Y+W5YC86ZuG5ZCI5bm25LiN562J5aSnKiog4oCU4oCUIOaVsOWtl+mCo+Wll+i/mOWkmuWHugrlhoXlsYIgYElubmVyMWB+YElubmVyMzJg44CB6aOe57q/5bGCIGBSYXRsaW5lYO+8jOS7peWPiuS4gOaJuSoq5bel5YW35bGCKirvvIzpgqPlh6DnsbvlnKjlrZfnrKbkuLLov5nlpZfph4zmsqHmnInjgIIKCuKaoO+4jyAqKuaIkOWRmOWQjeS4juWPluWAvOW4uOW4uOS4jeS4gOagtyoq77yIYFRPUFNJTEtgIOeahOWAvOaYryBgVE9QX1NJTEtg44CBYEQzX01PREVMYCDnmoTlgLzmmK8gYDNEX01PREVMYO+8iQrigJTigJQg55Sf5oiQ5pWw5o2u5pe26KaB5YaZKirlj5blgLwqKu+8jOS4jeaYr+aIkOWRmOWQjeOAggoK4pqg77iPIOWHoOadoeWuueaYk+eci+mUmeeahO+8mgotICoq5bqV5bGC5L+h5Y+35bGC5pivIGBCT1RUT01gKirvvIgqKuS4jeW4puWJjee8gCoq77yJ77yM6ICM5bqV5bGC5Lid5Y2wIC8g6Zi754SKIC8g5Yqp54SKIC8g6KOF6YWN5pivICoqYEJPVF9gIOWJjee8gCoq77yaCiAgYEJPVF9TSUxLYCAvIGBCT1RfU09MREVSX01BU0tgIC8gYEJPVF9QQVNURV9NQVNLYCAvIGBCT1RfQVNTRU1CTFlg77ybCi0gKirmsqHmnIkgYERSSUxMYCoq77yM6ZK75a2U55u45YWz55qE5pivIGBEUklMTF9EUkFXSU5HYO+8iOmSu+WtlOWbvuWxgu+8ieS4jiBgSE9MRWDvvIjlrZTlsYLvvInvvJsKLSAzRCDlpJblo7Pnm7jlhbPnmoTkuInkuKrlj5blgLwqKuS7peaVsOWtl+W8gOWktCoq77yIYDNEX1NIRUxMXypg77yJ77yM5LiN5piv5oiQ5ZGY5ZCN6YKj5qC355qEIGBEM19TSEVMTF8qYOOAggoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgVE9QYCB8IHN0cmluZyB8IOmhtuWxgiB8CnwgYE1VTFRJYCB8IHN0cmluZyB8IOWkmuWxgiB8CnwgYFNJR05BTGAgfCBzdHJpbmcgfCDkv6Hlj7flsYIgfAp8IGBQTEFORWAgfCBzdHJpbmcgfCDlhoXnlLXlsYIgfAp8IGBCT1RUT01gIHwgc3RyaW5nIHwg5bqV5bGCIHwKfCBgVE9QX1NJTEtgIHwgc3RyaW5nIHwg6aG25bGC5Lid5Y2wIHwKfCBgQk9UX1NJTEtgIHwgc3RyaW5nIHwg5bqV5bGC5Lid5Y2wIHwKfCBgVE9QX1NPTERFUl9NQVNLYCB8IHN0cmluZyB8IOmhtuWxgumYu+eEiiB8CnwgYEJPVF9TT0xERVJfTUFTS2AgfCBzdHJpbmcgfCDlupXlsYLpmLvnhIogfAp8IGBUT1BfUEFTVEVfTUFTS2AgfCBzdHJpbmcgfCDpobblsYLliqnnhIogfAp8IGBCT1RfUEFTVEVfTUFTS2AgfCBzdHJpbmcgfCDlupXlsYLliqnnhIogfAp8IGBET0NVTUVOVGAgfCBzdHJpbmcgfCDmlofmoaMgfAp8IGBPVVRMSU5FYCB8IHN0cmluZyB8IOi+ueahhiB8CnwgYE1FQ0hBTklDQUxgIHwgc3RyaW5nIHwg5py65qKw5bGCIHwKfCBgSE9MRWAgfCBzdHJpbmcgfCDlrZTlsYIgfAp8IGBUT1BfQVNTRU1CTFlgIHwgc3RyaW5nIHwg6aG25bGC6KOF6YWN5bGCIHwKfCBgQk9UX0FTU0VNQkxZYCB8IHN0cmluZyB8IOW6leWxguijhemFjeWxgiB8CnwgYE9USEVSYCB8IHN0cmluZyB8IOWFtuS7luWxgiB8CnwgYENVU1RPTWAgfCBzdHJpbmcgfCDoh6rlrprkuYnlsYIgfAp8IGBDT01QT05FTlRfU0hBUEVgIHwgc3RyaW5nIHwg5YWD5Lu25aSW5b2i5bGCIHwKfCBgQ09NUE9ORU5UX01BUktJTkdgIHwgc3RyaW5nIHwg5YWD5Lu25qCH6K+G5bGCIDIwMjEwMzI25ZCO5q2k57G75Z6L5bGC6buY6K6k5ZCN56ew5pu05pS55Li65YWD5Lu25qCH6K+G5bGC44CQ5YWz6IGUY29kaW5nIzE2MTQ444CRIHwKfCBgUElOX1NPTERFUklOR2AgfCBzdHJpbmcgfCDlvJXohJrnhIrmjqXlsYIgfAp8IGBQSU5fRkxPQVRJTkdgIHwgc3RyaW5nIHwg5byV6ISa5oKs56m65bGCIHwKfCBgQ09NUE9ORU5UX01PREVMYCB8IHN0cmluZyB8IOWFg+S7tuaooeWei+WxgiB8CnwgYDNEX01PREVMYCB8IHN0cmluZyB8IDNk5qih5Z6L5bGCIHwKfCBgM0RfU0hFTExfT1VUTElORWAgfCBzdHJpbmcgfCAzZOWkluWjs+Wxgi3ovrnmoYYgfAp8IGAzRF9TSEVMTF9UT1BgIHwgc3RyaW5nIHwgM2TlpJblo7PlsYIt6aG25bGCIHwKfCBgM0RfU0hFTExfQk9UVE9NYCB8IHN0cmluZyB8IDNk5aSW5aOz5bGCLeW6leWxgiB8CnwgYERSSUxMX0RSQVdJTkdgIHwgc3RyaW5nIHwg6ZK75a2U5Zu+5bGCIHwKfCBgU1VCU1RSQVRFYCB8IHN0cmluZyB8IOWfuuadvyB8CnwgYFRPUF9TVElGRkVORVJgIHwgc3RyaW5nIHwg6aG25bGC6KGl5by6IHwKfCBgQk9UVE9NX1NUSUZGRU5FUmAgfCBzdHJpbmcgfCDlupXlsYLooaXlvLogfAp8IGBQQVJUSVRJT05gIHwgc3RyaW5nIHwg5YiG5Yy6IHwKfCBgQU5BTFlTSVNfT1VUX0xJTkVgIHwgc3RyaW5nIHwgQysr5YiG5p6Q5ZCO55qE5aSW5b2i5bGCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWxheWVyLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLWxheWVyLXR5cGUubWQpCgo=
+# ELayerType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+层类型（`LAYER` 行的 `layerType` 字段）
+
+⚠️ **取值不在本仓定义** —— 它来自 **pro-pcb 的层类型枚举**，本类型只是把它搬进来单独成页，
+方便查「**都有哪些层**」。本仓的字段声明为 **`string | ELayerType`**：实际数据里它就是
+普通字符串，收紧成枚举会让消费方的构造点编译不过（联合写法让文档里能点进来，但不改可赋值性）。
+
+**与层编号一一对应**：同一层还有个**数字编号**写法（`LAYER` 外壳 id 里的层号），
+那套见 [ELayerCode](./e-layer-code.md)。两边逐条对照过，但**取值集合并不等大** —— 数字那套还多出
+内层 `Inner1`~`Inner32`、飞线层 `Ratline`，以及一批**工具层**，那几类在字符串这套里没有。
+
+⚠️ **成员名与取值常常不一样**（`TOPSILK` 的值是 `TOP_SILK`、`D3_MODEL` 的值是 `3D_MODEL`）
+—— 生成数据时要写**取值**，不是成员名。
+
+⚠️ 几条容易看错的：
+- **底层信号层是 `BOTTOM`**（**不带前缀**），而底层丝印 / 阻焊 / 助焊 / 装配是 **`BOT_` 前缀**：
+  `BOT_SILK` / `BOT_SOLDER_MASK` / `BOT_PASTE_MASK` / `BOT_ASSEMBLY`；
+- **没有 `DRILL`**，钻孔相关的是 `DRILL_DRAWING`（钻孔图层）与 `HOLE`（孔层）；
+- 3D 外壳相关的三个取值**以数字开头**（`3D_SHELL_*`），不是成员名那样的 `D3_SHELL_*`。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `TOP` | string | 顶层 |
+| `MULTI` | string | 多层 |
+| `SIGNAL` | string | 信号层 |
+| `PLANE` | string | 内电层 |
+| `BOTTOM` | string | 底层 |
+| `TOP_SILK` | string | 顶层丝印 |
+| `BOT_SILK` | string | 底层丝印 |
+| `TOP_SOLDER_MASK` | string | 顶层阻焊 |
+| `BOT_SOLDER_MASK` | string | 底层阻焊 |
+| `TOP_PASTE_MASK` | string | 顶层助焊 |
+| `BOT_PASTE_MASK` | string | 底层助焊 |
+| `DOCUMENT` | string | 文档 |
+| `OUTLINE` | string | 边框 |
+| `MECHANICAL` | string | 机械层 |
+| `HOLE` | string | 孔层 |
+| `TOP_ASSEMBLY` | string | 顶层装配层 |
+| `BOT_ASSEMBLY` | string | 底层装配层 |
+| `OTHER` | string | 其他层 |
+| `CUSTOM` | string | 自定义层 |
+| `COMPONENT_SHAPE` | string | 元件外形层 |
+| `COMPONENT_MARKING` | string | 元件标识层 20210326后此类型层默认名称更改为元件标识层【关联coding#16148】 |
+| `PIN_SOLDERING` | string | 引脚焊接层 |
+| `PIN_FLOATING` | string | 引脚悬空层 |
+| `COMPONENT_MODEL` | string | 元件模型层 |
+| `3D_MODEL` | string | 3d模型层 |
+| `3D_SHELL_OUTLINE` | string | 3d外壳层-边框 |
+| `3D_SHELL_TOP` | string | 3d外壳层-顶层 |
+| `3D_SHELL_BOTTOM` | string | 3d外壳层-底层 |
+| `DRILL_DRAWING` | string | 钻孔图层 |
+| `SUBSTRATE` | string | 基板 |
+| `TOP_STIFFENER` | string | 顶层补强 |
+| `BOTTOM_STIFFENER` | string | 底层补强 |
+| `PARTITION` | string | 分区 |
+| `ANALYSIS_OUT_LINE` | string | C++分析后的外形层 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-layer-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-layer-type.md)
+

@@ -1,1 +1,142 @@
-IyBDZWxsQ2xpY2tJbmZvIGludGVyZmFjZQoK5Y2V5YWD5qC854K55Ye75L+h5oGvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIENlbGxDbGlja0luZm88VCA9IGFueT4KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbEtleV0oLi9DZWxsQ2xpY2tJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrliJcga2V5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm93XSguL0NlbGxDbGlja0luZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKVAoKPC90ZD48dGQ+CgrooYzmlbDmja4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3dJbmRleF0oLi9DZWxsQ2xpY2tJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrooYzntKLlvJUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2YWx1ZV0oLi9DZWxsQ2xpY2tJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgrljZXlhYPmoLzlgLwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29sa2V5CgojIENlbGxDbGlja0luZm8uY29sS2V5IHByb3BlcnR5CgrliJcga2V5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sS2V5OiBzdHJpbmc7CmBgYAoKIyMjIHJvdwoKIyBDZWxsQ2xpY2tJbmZvLnJvdyBwcm9wZXJ0eQoK6KGM5pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm93OiBUOwpgYGAKCiMjIyByb3dpbmRleAoKIyBDZWxsQ2xpY2tJbmZvLnJvd0luZGV4IHByb3BlcnR5CgrooYzntKLlvJUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3dJbmRleDogbnVtYmVyOwpgYGAKCiMjIyB2YWx1ZQoKIyBDZWxsQ2xpY2tJbmZvLnZhbHVlIHByb3BlcnR5CgrljZXlhYPmoLzlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZTogYW55OwpgYGAK
+# CellClickInfo interface
+
+单元格点击信息
+
+## Signature
+
+```typescript
+interface CellClickInfo<T = any>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[colKey](./CellClickInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+列 key
+
+</td></tr>
+<tr><td>
+
+[row](./CellClickInfo.md)
+
+</td><td>
+
+</td><td>
+
+T
+
+</td><td>
+
+行数据
+
+</td></tr>
+<tr><td>
+
+[rowIndex](./CellClickInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+行索引
+
+</td></tr>
+<tr><td>
+
+[value](./CellClickInfo.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+单元格值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### colkey
+
+# CellClickInfo.colKey property
+
+列 key
+
+## Signature
+
+```typescript
+colKey: string;
+```
+
+### row
+
+# CellClickInfo.row property
+
+行数据
+
+## Signature
+
+```typescript
+row: T;
+```
+
+### rowindex
+
+# CellClickInfo.rowIndex property
+
+行索引
+
+## Signature
+
+```typescript
+rowIndex: number;
+```
+
+### value
+
+# CellClickInfo.value property
+
+单元格值
+
+## Signature
+
+```typescript
+value: any;
+```

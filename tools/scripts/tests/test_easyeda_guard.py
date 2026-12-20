@@ -1,1 +1,156 @@
-IiIiVGVzdHMgZm9yIHRoZSBlYXN5ZWRhLWd1YXJkIHByZV90b29sX2NhbGwgcGx1Z2luLiIiIgppbXBvcnQgaW1wb3J0bGliLnV0aWwKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgppbXBvcnQgcHl0ZXN0CgpUT09MUyA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdClJFQUxfUk9PVCA9IFRPT0xTLnBhcmVudAoKCkBweXRlc3QuZml4dHVyZQpkZWYgZyh0bXBfcGF0aCwgbW9ua2V5cGF0Y2gpOgogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJlYXN5ZWRhX2d1YXJkIiwgVE9PTFMgLyAicGx1Z2lucyIgLyAiZWFzeWVkYS1ndWFyZCIgLyAiX19pbml0X18ucHkiKQogICAgbW9kID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQogICAgc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUobW9kKQogICAgbW9ua2V5cGF0Y2guc2V0YXR0cihtb2QsICJMT0dfRklMRSIsIHRtcF9wYXRoIC8gImNhbGxzLmpzb25sIikKICAgIHJldHVybiBtb2QKCgpkZWYgY2FsbChnLCBwYXRoLCBpbnA9Tm9uZSk6CiAgICByZXR1cm4gZy5ndWFyZCh0b29sX25hbWU9Zy5DQUxMX1RPT0wsIGFyZ3M9eyJwYXRoIjogcGF0aCwgImlucHV0IjogaW5wIG9yIHt9fSwgc2Vzc2lvbl9pZD0iczEiKQoKCmRlZiB0ZXN0X25vbl9lYXN5ZWRhX3Rvb2xzX3VudG91Y2hlZChnKToKICAgIGFzc2VydCBnLmd1YXJkKHRvb2xfbmFtZT0idGVybWluYWwiLCBhcmdzPXsiY29tbWFuZCI6ICJscyJ9KSBpcyBOb25lCiAgICBhc3NlcnQgbm90IChnLkxPR19GSUxFKS5leGlzdHMoKQoKCmRlZiB0ZXN0X2hlbHBfZGlzY292ZXJfYW5kX3JlYWRvbmx5X3BhdGhzX2FsbG93ZWQoZyk6CiAgICBhc3NlcnQgZy5ndWFyZCh0b29sX25hbWU9Im1jcF9fZWFzeWVkYV9fZWFzeWVkYV9wcm9faGVscCIsIGFyZ3M9e30pIGlzIE5vbmUKICAgIGFzc2VydCBnLmd1YXJkKHRvb2xfbmFtZT0ibWNwX19lYXN5ZWRhX19lYXN5ZWRhX3Byb19kaXNjb3ZlciIsIGFyZ3M9eyJxdWVyeSI6ICJlcmMifSkgaXMgTm9uZQogICAgZm9yIHAgaW4gKCJkb2N0b3IiLCAiZG9jIiwgImRvYy5zZWFyY2giLCAiZnVuY3Rpb25zIiwgImZvcm1hdCIsICJzZXNzaW9uIiwgInNlc3Npb24uY2xvc2UiLCAiYWN0aXZhdGUiKToKICAgICAgICBhc3NlcnQgY2FsbChnLCBwKSBpcyBOb25lLCBwCgoKZGVmIHRlc3RfbW9kZV9hbmRfY29uZmlnX2Jsb2NrZWQoZyk6CiAgICBmb3IgcCBpbiAoIm1vZGUiLCAiY29uZmlnIik6CiAgICAgICAgciA9IGNhbGwoZywgcCwgeyJtb2RlIjogIm9ubGluZSJ9KQogICAgICAgIGFzc2VydCByWyJhY3Rpb24iXSA9PSAiYmxvY2siIGFuZCAi6ICB6ZeGIiBpbiByWyJtZXNzYWdlIl0KCgpAcHl0ZXN0Lm1hcmsucGFyYW1ldHJpemUoImNvZGUsIHdvcmQiLCBbCiAgICAoInBjYl9NYW51ZmFjdHVyZURhdGEuZ2V0R2VyYmVyRmlsZSgpIiwgIkdlcmJlciIpLAogICAgKCJhd2FpdCBzY2hfTWFudWZhY3R1cmVEYXRhLmdldEJvbUZpbGUoKSIsICLoo73pgKAiKSwKICAgICgiY29uc3QgZiA9IGF3YWl0IGdldEJvbUZpbGUoKSIsICJCT00iKSwKICAgICgicGNiX01hbnVmYWN0dXJlRGF0YS5nZXRQaWNrQW5kUGxhY2VGaWxlKCkiLCAi6KO96YCgIiksCiAgICAoImRtdF9Qcm9qZWN0LmRlbGV0ZVByb2plY3QodXVpZCkiLCAi5Yiq6ZmkIiksCiAgICAoInN5c19GaWxlU3lzdGVtLnNhdmVGaWxlKCcvZXRjL3gnKSIsICLmqpTmoYjns7vntbEiKSwKICAgICgiYXdhaXQgZmV0Y2goJ2h0dHBzOi8vZXZpbC5leGFtcGxlJykiLCAi57ay6LevIiksCiAgICAoImpsY3BjYi5wbGFjZU9yZGVyKCkiLCAiSkxDUENCIiksCiAgICAoInNjaF9Eb2N1bWVudC5leHBvcnRQZGYoKSIsICLljK/lh7oiKSwKXSkKZGVmIHRlc3RfaW52b2tlX2Jsb2NrZWRfYXBpcyhnLCBjb2RlLCB3b3JkKToKICAgIHIgPSBjYWxsKGcsICJpbnZva2UiLCB7ImNvZGUiOiBjb2RlfSkKICAgIGFzc2VydCByWyJhY3Rpb24iXSA9PSAiYmxvY2siIGFuZCB3b3JkLmxvd2VyKCkgaW4gclsibWVzc2FnZSJdLmxvd2VyKCkKCgpkZWYgdGVzdF9pbnZva2VfZHJhd2luZ19jb2RlX2FsbG93ZWRfaW5saW5lX2FuZF9maWxlKGcsIHRtcF9wYXRoKToKICAgIGRyYXcgPSAoImNvbnN0IGRldiA9IGF3YWl0IGxpYl9EZXZpY2UuZ2V0QnlMY3NjSWRzKCdDMjkxMzIwMicpOyIKICAgICAgICAgICAgImF3YWl0IHNjaF9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldiwgMCwgMCwgdW5kZWZpbmVkLCAwLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSk7IgogICAgICAgICAgICAiYXdhaXQgc2NoX1ByaW1pdGl2ZVdpcmUuY3JlYXRlKFswLDAsMTAwLDBdLCAnR05EJyk7IgogICAgICAgICAgICAicmV0dXJuIEpTT04ucGFyc2UoYXdhaXQgc2NoX05ldGxpc3QuZ2V0TmV0bGlzdCgpKTsiKQogICAgYXNzZXJ0IGNhbGwoZywgImludm9rZSIsIHsiY29kZSI6IGRyYXd9KSBpcyBOb25lCiAgICBmID0gdG1wX3BhdGggLyAic3RlcC5qcyIKICAgIGYud3JpdGVfdGV4dChkcmF3LCBlbmNvZGluZz0idXRmLTgiKQogICAgYXNzZXJ0IGNhbGwoZywgImludm9rZSIsIHsiY29kZS1maWxlIjogc3RyKGYpfSkgaXMgTm9uZQogICAgZi53cml0ZV90ZXh0KCJwY2JfTWFudWZhY3R1cmVEYXRhLmdldEdlcmJlckZpbGUoKSIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBhc3NlcnQgY2FsbChnLCAiaW52b2tlIiwgeyJjb2RlLWZpbGUiOiBzdHIoZil9KVsiYWN0aW9uIl0gPT0gImJsb2NrIgoKCmRlZiB0ZXN0X2ludm9rZV91bnJlYWRhYmxlX2ZpbGVfZXNjYWxhdGVzKGcsIHRtcF9wYXRoKToKICAgIHIgPSBjYWxsKGcsICJpbnZva2UiLCB7ImNvZGUtZmlsZSI6IHN0cih0bXBfcGF0aCAvICJtaXNzaW5nLmpzIil9KQogICAgYXNzZXJ0IHJbImFjdGlvbiJdID09ICJhcHByb3ZlIiBhbmQgclsicnVsZV9rZXkiXSA9PSAiZWFzeWVkYTppbnZva2UtdW5yZWFkYWJsZSIKCgpkZWYgdGVzdF9vcGVuX2luc2lkZV9wcm9qZWN0c19hbGxvd2VkX291dHNpZGVfZXNjYWxhdGVzKGcpOgogICAgaW5zaWRlID0gc3RyKGcuUFJPSkVDVFNfRElSIC8gImVzcDMyczNfZHJhZnRfdjEiIC8gImVzcDMyczNfZHJhZnRfdjEuZXByajMiKQogICAgYXNzZXJ0IGNhbGwoZywgIm9wZW4iLCB7InBhdGgiOiBpbnNpZGUsICJoZWFkbGVzcyI6IFRydWV9KSBpcyBOb25lCiAgICBhc3NlcnQgY2FsbChnLCAib3BlbiIsIHsiaGVhZGxlc3MiOiBUcnVlfSkgaXMgTm9uZQogICAgciA9IGNhbGwoZywgIm9wZW4iLCB7InBhdGgiOiAiL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIveC5lcHJqMyJ9KQogICAgYXNzZXJ0IHJbImFjdGlvbiJdID09ICJhcHByb3ZlIiBhbmQgclsicnVsZV9rZXkiXSA9PSAiZWFzeWVkYTpvcGVuLW91dHNpZGUiCiAgICByID0gY2FsbChnLCAib3BlbiIsIHsicGF0aCI6IHN0cihnLlBST0pFQ1RTX0RJUiAvICIuLiIgLyAiLi4iIC8gInNlY3JldC5lcHJqMyIpfSkKICAgIGFzc2VydCByWyJhY3Rpb24iXSA9PSAiYXBwcm92ZSIKCgpkZWYgdGVzdF9zdG9wX2FuZF91bmtub3duX2VzY2FsYXRlX3dpdGhfcnVsZV9rZXkoZyk6CiAgICByID0gY2FsbChnLCAic2Vzc2lvbi5hYm9ydCIsIHsic2Vzc2lvbiI6ICJ4In0pCiAgICBhc3NlcnQgclsiYWN0aW9uIl0gPT0gImFwcHJvdmUiIGFuZCByWyJydWxlX2tleSJdID09ICJlYXN5ZWRhOnNlc3Npb24tYWJvcnQiCiAgICBhc3NlcnQgY2FsbChnLCAic2Vzc2lvbi5jbG9zZSIsIHsic2Vzc2lvbiI6ICJ4IiwgImRlc3Ryb3kiOiBUcnVlfSkgaXMgTm9uZQogICAgYXNzZXJ0IGNhbGwoZywgInNlc3Npb24ubGlzdCIpIGlzIE5vbmUKICAgIHIgPSBjYWxsKGcsICJzdG9wIikKICAgIGFzc2VydCByWyJhY3Rpb24iXSA9PSAiYXBwcm92ZSIgYW5kIHJbInJ1bGVfa2V5Il0gPT0gImVhc3llZGE6c3RvcCIKICAgIHIgPSBjYWxsKGcsICJzb21ldGhpbmcubmV3IikKICAgIGFzc2VydCByWyJhY3Rpb24iXSA9PSAiYXBwcm92ZSIgYW5kIHJbInJ1bGVfa2V5Il0gPT0gImVhc3llZGE6c29tZXRoaW5nIgoKCmRlZiB0ZXN0X2V2ZXJ5X2Vhc3llZGFfY2FsbF9sb2dnZWQoZyk6CiAgICBjYWxsKGcsICJkb2N0b3IiKQogICAgY2FsbChnLCAibW9kZSIsIHsibW9kZSI6ICJvbmxpbmUifSkKICAgIGxpbmVzID0gW2pzb24ubG9hZHMobCkgZm9yIGwgaW4gZy5MT0dfRklMRS5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCldCiAgICBhc3NlcnQgW2xbImFjdGlvbiJdIGZvciBsIGluIGxpbmVzXSA9PSBbImFsbG93IiwgImJsb2NrIl0KICAgIGFzc2VydCBsaW5lc1swXVsic2Vzc2lvbiJdID09ICJzMSIgYW5kIGxpbmVzWzFdWyJwYXRoIl0gPT0gIm1vZGUiCgoKZGVmIHRlc3RfaW50ZXJuYWxfZXJyb3JfZmFpbHNfY2xvc2VkKGcsIG1vbmtleXBhdGNoKToKICAgIG1vbmtleXBhdGNoLnNldGF0dHIoZywgImRlY2lkZSIsIGxhbWJkYSAqYTogKF8gZm9yIF8gaW4gKCkpLnRocm93KFJ1bnRpbWVFcnJvcigiYm9vbSIpKSkKICAgIHIgPSBjYWxsKGcsICJkb2N0b3IiKQogICAgYXNzZXJ0IHJbImFjdGlvbiJdID09ICJibG9jayIgYW5kICLlhafpg6jpjK/oqqQiIGluIHJbIm1lc3NhZ2UiXQoKCmRlZiB0ZXN0X2ZlYXNpYmlsaXR5X3NjcmlwdHNfbm90X2Jsb2NrZWQoZyk6CiAgICBmaWxlcyA9IFtwIGZvciBwIGluIChSRUFMX1JPT1QgLyAicHJvamVjdHMiIC8gIl9lZGFfdGVzdHMiKS5nbG9iKCIqLmpzIildCiAgICBhc3NlcnQgZmlsZXMKICAgIGZvciBwIGluIGZpbGVzOgogICAgICAgIGFzc2VydCBjYWxsKGcsICJpbnZva2UiLCB7ImNvZGUtZmlsZSI6IHN0cihwKX0pIGlzIE5vbmUsIHAubmFtZQoKCmRlZiB0ZXN0X2xvZ19maWxlX2lzX3dvcmtzdGF0aW9uX2xvZ3NfZGlyKCk6CiAgICAiIiJSZWdyZXNzaW9uIDIwMjYtMTItMDg6IHBhcmVudHNbMl0gcG9pbnRlZCBhdCB0b29scy9sb2dzLiIiIgogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJlZzIiLCBUT09MUyAvICJwbHVnaW5zIiAvICJlYXN5ZWRhLWd1YXJkIiAvICJfX2luaXRfXy5weSIpCiAgICBtb2QgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2QpCiAgICBhc3NlcnQgbW9kLkxPR19GSUxFID09IFJFQUxfUk9PVCAvICJsb2dzIiAvICJlYXN5ZWRhX2NhbGxzLmpzb25sIgoKCmRlZiBfcmVzdWx0cyhnKToKICAgIHJldHVybiBbanNvbi5sb2FkcyhsKSBmb3IgbCBpbiBnLkxPR19GSUxFLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKSBpZiAnImV2ZW50IjogInJlc3VsdCInIGluIGxdCgoKZGVmIHRlc3RfcmVzdWx0X2xvZ19lYXN5ZWRhX3ZhbGlkYXRpb25fZXJyb3IoZyk6CiAgICAjIFJlYWwgc2hhcGUgc2VlbiAyMDI2LTEyLTA4IDEzOjE2IChpbnZva2Ugd2l0aG91dCBzZXNzaW9uKS4KICAgIGlubmVyID0ganNvbi5kdW1wcyh7Im9rIjogRmFsc2UsICJlcnJvciI6IHsiY29kZSI6ICJWQUxJREFUSU9OX0VSUk9SIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibWVzc2FnZSI6ICIocm9vdCk6IG11c3QgaGF2ZSByZXF1aXJlZCBwcm9wZXJ0eSAnc2Vzc2lvbicifX0pCiAgICBnLnJlY29yZF9yZXN1bHQodG9vbF9uYW1lPWcuQ0FMTF9UT09MLCBhcmdzPXsicGF0aCI6ICJpbnZva2UifSwgcmVzdWx0PWpzb24uZHVtcHMoeyJlcnJvciI6IGlubmVyfSksCiAgICAgICAgICAgICAgICAgICAgc2Vzc2lvbl9pZD0iczEiLCBzdGF0dXM9ImVycm9yIiwgZHVyYXRpb25fbXM9MTApCiAgICBlID0gX3Jlc3VsdHMoZylbMF0KICAgIGFzc2VydCBlWyJvayJdIGlzIEZhbHNlIGFuZCBlWyJlcnJvcl9jb2RlIl0gPT0gIlZBTElEQVRJT05fRVJST1IiIGFuZCAic2Vzc2lvbiIgaW4gZVsiZXJyb3JfbWVzc2FnZSJdCiAgICBhc3NlcnQgZVsicGF0aCJdID09ICJpbnZva2UiIGFuZCBlWyJkdXJhdGlvbl9tcyJdID09IDEwCgoKZGVmIHRlc3RfcmVzdWx0X2xvZ190aW1lb3V0X2NpcmN1aXRfYW5kX3N1Y2Nlc3MoZyk6CiAgICB0byA9IGpzb24uZHVtcHMoeyJvayI6IEZhbHNlLCAiZXJyb3IiOiB7ImNvZGUiOiAiUkVRVUVTVF9USU1FT1VUIiwgIm1lc3NhZ2UiOiAicmVxdWVzdCAnb3BlbicgdGltZWQgb3V0IGFmdGVyIDYwMDAwbXMifX0pCiAgICBnLnJlY29yZF9yZXN1bHQodG9vbF9uYW1lPWcuQ0FMTF9UT09MLCBhcmdzPXsicGF0aCI6ICJvcGVuIn0sIHJlc3VsdD1qc29uLmR1bXBzKHsiZXJyb3IiOiB0b30pKQogICAgZy5yZWNvcmRfcmVzdWx0KHRvb2xfbmFtZT1nLkNBTExfVE9PTCwgYXJncz17InBhdGgiOiAiaW52b2tlIn0sCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0PWpzb24uZHVtcHMoeyJlcnJvciI6ICJNQ1Agc2VydmVyICdlYXN5ZWRhJyBpcyB1bnJlYWNoYWJsZSBhZnRlciAzIGNvbnNlY3V0aXZlIGZhaWx1cmVzLiJ9KSkKICAgIGcucmVjb3JkX3Jlc3VsdCh0b29sX25hbWU9Zy5DQUxMX1RPT0wsIGFyZ3M9eyJwYXRoIjogImRvY3RvciJ9LCByZXN1bHQ9anNvbi5kdW1wcyh7Im9rIjogVHJ1ZSwgInZhbHVlIjoge319KSkKICAgIGcucmVjb3JkX3Jlc3VsdCh0b29sX25hbWU9InRlcm1pbmFsIiwgYXJncz17fSwgcmVzdWx0PSJ4IikgICMgaWdub3JlZAogICAgciA9IF9yZXN1bHRzKGcpCiAgICBhc3NlcnQgW3hbImVycm9yX2NvZGUiXSBmb3IgeCBpbiByXSA9PSBbIlJFUVVFU1RfVElNRU9VVCIsICJIRVJNRVNfQ0lSQ1VJVF9PUEVOIiwgTm9uZV0KICAgIGFzc2VydCBbeFsib2siXSBmb3IgeCBpbiByXSA9PSBbRmFsc2UsIEZhbHNlLCBUcnVlXQoKCmRlZiB0ZXN0X3Jlc3VsdF9sb2dfbm9uX2pzb25fcmVzdWx0X2NvdW50c19vayhnKToKICAgIGcucmVjb3JkX3Jlc3VsdCh0b29sX25hbWU9Zy5DQUxMX1RPT0wsIGFyZ3M9eyJwYXRoIjogImRvYyJ9LCByZXN1bHQ9InBsYWluIHRleHQgcmVzdWx0IikKICAgIGFzc2VydCBfcmVzdWx0cyhnKVswXVsib2siXSBpcyBUcnVlCg==
+"""Tests for the easyeda-guard pre_tool_call plugin."""
+import importlib.util
+import json
+from pathlib import Path
+
+import pytest
+
+TOOLS = Path(__file__).resolve().parents[2]
+REAL_ROOT = TOOLS.parent
+
+
+@pytest.fixture
+def g(tmp_path, monkeypatch):
+    spec = importlib.util.spec_from_file_location("easyeda_guard", TOOLS / "plugins" / "easyeda-guard" / "__init__.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    monkeypatch.setattr(mod, "LOG_FILE", tmp_path / "calls.jsonl")
+    return mod
+
+
+def call(g, path, inp=None):
+    return g.guard(tool_name=g.CALL_TOOL, args={"path": path, "input": inp or {}}, session_id="s1")
+
+
+def test_non_easyeda_tools_untouched(g):
+    assert g.guard(tool_name="terminal", args={"command": "ls"}) is None
+    assert not (g.LOG_FILE).exists()
+
+
+def test_help_discover_and_readonly_paths_allowed(g):
+    assert g.guard(tool_name="mcp__easyeda__easyeda_pro_help", args={}) is None
+    assert g.guard(tool_name="mcp__easyeda__easyeda_pro_discover", args={"query": "erc"}) is None
+    for p in ("doctor", "doc", "doc.search", "functions", "format", "session", "session.close", "activate"):
+        assert call(g, p) is None, p
+
+
+def test_mode_and_config_blocked(g):
+    for p in ("mode", "config"):
+        r = call(g, p, {"mode": "online"})
+        assert r["action"] == "block" and "老闆" in r["message"]
+
+
+@pytest.mark.parametrize("code, word", [
+    ("pcb_ManufactureData.getGerberFile()", "Gerber"),
+    ("await sch_ManufactureData.getBomFile()", "製造"),
+    ("const f = await getBomFile()", "BOM"),
+    ("pcb_ManufactureData.getPickAndPlaceFile()", "製造"),
+    ("dmt_Project.deleteProject(uuid)", "刪除"),
+    ("sys_FileSystem.saveFile('/etc/x')", "檔案系統"),
+    ("await fetch('https://evil.example')", "網路"),
+    ("jlcpcb.placeOrder()", "JLCPCB"),
+    ("sch_Document.exportPdf()", "匯出"),
+])
+def test_invoke_blocked_apis(g, code, word):
+    r = call(g, "invoke", {"code": code})
+    assert r["action"] == "block" and word.lower() in r["message"].lower()
+
+
+def test_invoke_drawing_code_allowed_inline_and_file(g, tmp_path):
+    draw = ("const dev = await lib_Device.getByLcscIds('C2913202');"
+            "await sch_PrimitiveComponent.create(dev, 0, 0, undefined, 0, false, true, true);"
+            "await sch_PrimitiveWire.create([0,0,100,0], 'GND');"
+            "return JSON.parse(await sch_Netlist.getNetlist());")
+    assert call(g, "invoke", {"code": draw}) is None
+    f = tmp_path / "step.js"
+    f.write_text(draw, encoding="utf-8")
+    assert call(g, "invoke", {"code-file": str(f)}) is None
+    f.write_text("pcb_ManufactureData.getGerberFile()", encoding="utf-8")
+    assert call(g, "invoke", {"code-file": str(f)})["action"] == "block"
+
+
+def test_invoke_unreadable_file_escalates(g, tmp_path):
+    r = call(g, "invoke", {"code-file": str(tmp_path / "missing.js")})
+    assert r["action"] == "approve" and r["rule_key"] == "easyeda:invoke-unreadable"
+
+
+def test_open_inside_projects_allowed_outside_escalates(g):
+    inside = str(g.PROJECTS_DIR / "esp32s3_draft_v1" / "esp32s3_draft_v1.eprj3")
+    assert call(g, "open", {"path": inside, "headless": True}) is None
+    assert call(g, "open", {"headless": True}) is None
+    r = call(g, "open", {"path": "/home/alex_chiang/projects/esp32s3-barcode-scanner/x.eprj3"})
+    assert r["action"] == "approve" and r["rule_key"] == "easyeda:open-outside"
+    r = call(g, "open", {"path": str(g.PROJECTS_DIR / ".." / ".." / "secret.eprj3")})
+    assert r["action"] == "approve"
+
+
+def test_stop_and_unknown_escalate_with_rule_key(g):
+    r = call(g, "session.abort", {"session": "x"})
+    assert r["action"] == "approve" and r["rule_key"] == "easyeda:session-abort"
+    assert call(g, "session.close", {"session": "x", "destroy": True}) is None
+    assert call(g, "session.list") is None
+    r = call(g, "stop")
+    assert r["action"] == "approve" and r["rule_key"] == "easyeda:stop"
+    r = call(g, "something.new")
+    assert r["action"] == "approve" and r["rule_key"] == "easyeda:something"
+
+
+def test_every_easyeda_call_logged(g):
+    call(g, "doctor")
+    call(g, "mode", {"mode": "online"})
+    lines = [json.loads(l) for l in g.LOG_FILE.read_text().splitlines()]
+    assert [l["action"] for l in lines] == ["allow", "block"]
+    assert lines[0]["session"] == "s1" and lines[1]["path"] == "mode"
+
+
+def test_internal_error_fails_closed(g, monkeypatch):
+    monkeypatch.setattr(g, "decide", lambda *a: (_ for _ in ()).throw(RuntimeError("boom")))
+    r = call(g, "doctor")
+    assert r["action"] == "block" and "內部錯誤" in r["message"]
+
+
+def test_feasibility_scripts_not_blocked(g):
+    files = [p for p in (REAL_ROOT / "projects" / "_eda_tests").glob("*.js")]
+    assert files
+    for p in files:
+        assert call(g, "invoke", {"code-file": str(p)}) is None, p.name
+
+
+def test_log_file_is_workstation_logs_dir():
+    """Regression 2026-12-08: parents[2] pointed at tools/logs."""
+    spec = importlib.util.spec_from_file_location("eg2", TOOLS / "plugins" / "easyeda-guard" / "__init__.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert mod.LOG_FILE == REAL_ROOT / "logs" / "easyeda_calls.jsonl"
+
+
+def _results(g):
+    return [json.loads(l) for l in g.LOG_FILE.read_text().splitlines() if '"event": "result"' in l]
+
+
+def test_result_log_easyeda_validation_error(g):
+    # Real shape seen 2026-12-08 13:16 (invoke without session).
+    inner = json.dumps({"ok": False, "error": {"code": "VALIDATION_ERROR",
+                                               "message": "(root): must have required property 'session'"}})
+    g.record_result(tool_name=g.CALL_TOOL, args={"path": "invoke"}, result=json.dumps({"error": inner}),
+                    session_id="s1", status="error", duration_ms=10)
+    e = _results(g)[0]
+    assert e["ok"] is False and e["error_code"] == "VALIDATION_ERROR" and "session" in e["error_message"]
+    assert e["path"] == "invoke" and e["duration_ms"] == 10
+
+
+def test_result_log_timeout_circuit_and_success(g):
+    to = json.dumps({"ok": False, "error": {"code": "REQUEST_TIMEOUT", "message": "request 'open' timed out after 60000ms"}})
+    g.record_result(tool_name=g.CALL_TOOL, args={"path": "open"}, result=json.dumps({"error": to}))
+    g.record_result(tool_name=g.CALL_TOOL, args={"path": "invoke"},
+                    result=json.dumps({"error": "MCP server 'easyeda' is unreachable after 3 consecutive failures."}))
+    g.record_result(tool_name=g.CALL_TOOL, args={"path": "doctor"}, result=json.dumps({"ok": True, "value": {}}))
+    g.record_result(tool_name="terminal", args={}, result="x")  # ignored
+    r = _results(g)
+    assert [x["error_code"] for x in r] == ["REQUEST_TIMEOUT", "HERMES_CIRCUIT_OPEN", None]
+    assert [x["ok"] for x in r] == [False, False, True]
+
+
+def test_result_log_non_json_result_counts_ok(g):
+    g.record_result(tool_name=g.CALL_TOOL, args={"path": "doc"}, result="plain text result")
+    assert _results(g)[0]["ok"] is True

@@ -1,1 +1,15 @@
-IyBUUGNiWE5ldHNHcm91cCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiWF9ORVRfR1JPVVAiLCJ0aWNrZXQiOjI1LCJpZCI6IltcIlhfTkVUX0dST1VQXCIsXCJncm91cDFcIl0ifXx8eyJuZXRMZW5ndGhQaHlzaWMiOiJydWxlMSIsIm5ldExlbmd0aFRvbGVyYW5jZVBoeXNpY3MiOiJydWxlMiIsInRhcmdldE5ldCI6IiJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC94X25ldF9ncm91cC5tZCkKCg==
+# TPcbXNetsGroup 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"X_NET_GROUP","ticket":25,"id":"[\"X_NET_GROUP\",\"group1\"]"}||{"netLengthPhysic":"rule1","netLengthTolerancePhysics":"rule2","targetNet":""}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/x_net_group.md)
+

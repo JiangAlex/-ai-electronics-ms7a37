@@ -1,1 +1,29 @@
-IyBFUGluU2hhcGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlvJXohJrlvaLnirYKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYE5PTkVgIHwgc3RyaW5nIHwg5pegIHwKfCBgQ0xPQ0tgIHwgc3RyaW5nIHwg5pe26ZKfIHwKfCBgSU5WRVJURURgIHwgc3RyaW5nIHwg5Y+N55u4IHwKfCBgSU5WRVJURURfQ0xPQ0tgIHwgc3RyaW5nIHwg5Y+N55u45pe26ZKfIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLXBpbi1zaGFwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGluLXNoYXBlLm1kKQoK
+# EPinShape
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+引脚形状
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NONE` | string | 无 |
+| `CLOCK` | string | 时钟 |
+| `INVERTED` | string | 反相 |
+| `INVERTED_CLOCK` | string | 反相时钟 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pin-shape.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pin-shape.md)
+

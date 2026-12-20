@@ -1,1 +1,15 @@
-IyBUU2NoTGluZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTElORSIsInRpY2tldCI6MzQsImlkIjoiOGMzZWEyY2QyNDkzMDc5MiJ9fHx7ImZpbGxDb2xvciI6bnVsbCwiZmlsbFN0eWxlIjpudWxsLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsInN0cm9rZVdpZHRoIjpudWxsLCJzdGFydFgiOjczNSwic3RhcnRZIjotNDUwLCJlbmRYIjo3MzUsImVuZFkiOi00NDUsImxpbmVHcm91cCI6Ijg4NmI1ODdlNGI4NzRhMzkifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNZTUJPTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TWU1CT0wvbGluZS5tZCkKCg==
+# TSchLine 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"LINE","ticket":34,"id":"8c3ea2cd24930792"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":735,"startY":-450,"endX":735,"endY":-445,"lineGroup":"886b587e4b874a39"}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/line.md)
+

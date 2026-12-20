@@ -1,1 +1,93 @@
-IyBJU0NIXF9FeHBvcnREb2N1bWVudE9iamVjdFNwZWNpZmljUGFyYW1zIGludGVyZmFjZQoK5a+85Ye65paH5qGj5a+56LGh54m55a6a5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfRXhwb3J0RG9jdW1lbnRPYmplY3RTcGVjaWZpY1BhcmFtcwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbb3V0cHV0TWV0aG9kP10oLi9JU0NIX0V4cG9ydERvY3VtZW50T2JqZWN0U3BlY2lmaWNQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ01lcmdlZCBzaGVldCcgXHwgJ1NlcGFyYXRlZCBzaGVldCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi+k+WHuuaWueW8j++8jGAnU2VwYXJhdGVkIHNoZWV0J2Ag6KGo56S65aSa5Zu+6aG15pe26YCQ6aG15YiG5byg6L6T5Ye6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmFuZ2U/XSguL0lTQ0hfRXhwb3J0RG9jdW1lbnRPYmplY3RTcGVjaWZpY1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonQWxsJyBcfCBcW251bWJlciwgbnVtYmVyXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWvvOWHuuiMg+WbtO+8jGAnQWxsJ2Ag6KGo56S65YWo6YOo77yM5oiW5Lyg5YWl6LW35q2i6aG156CB57uE5oiQ55qE5YWD57uECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHJhbmdlCgojIElTQ0hcX0V4cG9ydERvY3VtZW50T2JqZWN0U3BlY2lmaWNQYXJhbXMucmFuZ2UgcHJvcGVydHkKCuWvvOWHuuiMg+WbtO+8jGAnQWxsJ2Ag6KGo56S65YWo6YOo77yM5oiW5Lyg5YWl6LW35q2i6aG156CB57uE5oiQ55qE5YWD57uECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmFuZ2U/OiAnQWxsJyB8IFtudW1iZXIsIG51bWJlcl07CmBgYAoKCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBvdXRwdXRtZXRob2QKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRPYmplY3RTcGVjaWZpY1BhcmFtcy5vdXRwdXRNZXRob2QgcHJvcGVydHkKCui+k+WHuuaWueW8j++8jGAnU2VwYXJhdGVkIHNoZWV0J2Ag6KGo56S65aSa5Zu+6aG15pe26YCQ6aG15YiG5byg6L6T5Ye6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3V0cHV0TWV0aG9kPzogJ01lcmdlZCBzaGVldCcgfCAnU2VwYXJhdGVkIHNoZWV0JzsKYGBgCg==
+# ISCH\_ExportDocumentObjectSpecificParams interface
+
+导出文档对象特定参数
+
+## Signature
+
+```typescript
+interface ISCH_ExportDocumentObjectSpecificParams
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[outputMethod?](./ISCH_ExportDocumentObjectSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+'Merged sheet' \| 'Separated sheet'
+
+</td><td>
+
+_(Optional)_ 输出方式，`'Separated sheet'` 表示多图页时逐页分张输出
+
+</td></tr>
+<tr><td>
+
+[range?](./ISCH_ExportDocumentObjectSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+'All' \| \[number, number\]
+
+</td><td>
+
+_(Optional)_ 导出范围，`'All'` 表示全部，或传入起止页码组成的元组
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### range
+
+# ISCH\_ExportDocumentObjectSpecificParams.range property
+
+导出范围，`'All'` 表示全部，或传入起止页码组成的元组
+
+## Signature
+
+```typescript
+range?: 'All' | [number, number];
+```
+
+
+---
+
+## Method Details
+
+### outputmethod
+
+# ISCH\_ExportDocumentObjectSpecificParams.outputMethod property
+
+输出方式，`'Separated sheet'` 表示多图页时逐页分张输出
+
+## Signature
+
+```typescript
+outputMethod?: 'Merged sheet' | 'Separated sheet';
+```

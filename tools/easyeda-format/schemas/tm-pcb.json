@@ -1,1 +1,37 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJib2FyZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaJgOWxnuadv+WtkCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAicGFyZW50IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi54i2IFBDQiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAidGl0bGUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmlofmoaPlkI3np7AiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgInNvdXJjZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuadpea6kO+8mmA85p2l5rqQ5p2h55uuIHV1aWQ+fDzmnaXmupDlt6XnqIsgdXVpZD5gIOS4pOauteW8j++8iOW3peeoi+W6k+eLrOacie+8iVxuXG7nrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIjkuI3mmK/lupPlhoXot6/lvoTvvInvvIwqKuW3peeoi+WGheiHquW7uuadoeebruS4uuepuuS4sioq44CCXG5cbuivu+WPluerr+aLv+Wug+WOu+WTquafpe+8muaMiSBgfGAg5YiH5byA5oiQIGBb5p2h55uuIHV1aWQsIOW6k+agh+ivhl1g77yM5YaN55So56ysIDIg5q615b2TICoqYHBhdGhg77yI5bqT5qCH6K+G77yJKipcbuWOu+mCo+S4quW6k+mHjOaMieesrCAxIOauteWPluadoeebruOAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiekluZGV4IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5o6S5bqP5aSn5bCP77yaKirlj6/ku6XmmK8gYG51bGxgKirvvIhgbnVsbGAg6KGo56S644CM5pyq6K6+572u44CN77yM5piv5q2j5bi45Y+W5YC86ICM6Z2e57y65a2X5q6177yJXG5cbuKaoO+4jyAqKuWGmeS+p+W3ruW8gioq77ya5Y6f55CG5Zu+IC8g5Lu/55yf5Y6f55CG5Zu+IC8gUENCIC8g6Z2i5p2/5YaZ55uY5pe25a+5IDAg5oiW57y655yB5LiA5b6L5YaZIGBudWxsYFxu77yIYHpJbmRleDogZGF0YS56SW5kZXggfHwgbnVsbGDvvInvvJvlj6rmnInljp/nkIblm77pobXkuI7ku7/nnJ/pobXmmK/ljp/moLfpgI/kvKDjgIIiLAogICAgICAidHlwZSI6IFsKICAgICAgICAibnVtYmVyIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgImJvYXJkIiwKICAgICJwYXJlbnQiLAogICAgInRpdGxlIiwKICAgICJzb3VyY2UiLAogICAgInpJbmRleCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICJQQ0IgTUVUQSDnsbvlnotcblxuUENCIOaWh+aho++8iGBQQ0Jg77yJ55qEIE1FVEEg6KGM77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6XCJNRVRBXCJg77yJ77ya5paH5qGj5ZCN44CB5p2l5rqQ44CB5o6S5bqP77yMXG7lpJbliqAgYGJvYXJkYO+8iCoq5omA5bGe5p2/5a2QKirvvInkuI4gYHBhcmVudGDvvIgqKueItiBQQ0IqKu+8jOeUqOS6juWIhuWMuiAvIOWtkCBQQ0Ig5Zy65pmv77yb5peg54i257qn5pe25YaZ56m65Liy77yJ44CCXG5cblBDQiDmlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIGBUU2luZ2xldG9uRWxlbWVudElkYO+8ieOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "board": {
+      "description": "所属板子",
+      "type": "string"
+    },
+    "parent": {
+      "description": "父 PCB",
+      "type": "string"
+    },
+    "title": {
+      "description": "文档名称",
+      "type": "string"
+    },
+    "source": {
+      "description": "来源：`<来源条目 uuid>|<来源工程 uuid>` 两段式（工程库独有）\n\n第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。\n\n读取端拿它去哪查：按 `|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）**\n去那个库里按第 1 段取条目。",
+      "type": "string"
+    },
+    "zIndex": {
+      "description": "排序大小：**可以是 `null`**（`null` 表示「未设置」，是正常取值而非缺字段）\n\n⚠️ **写侧差异**：原理图 / 仿真原理图 / PCB / 面板写盘时对 0 或缺省一律写 `null`\n（`zIndex: data.zIndex || null`）；只有原理图页与仿真页是原样透传。",
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "board",
+    "parent",
+    "title",
+    "source",
+    "zIndex"
+  ],
+  "description": "PCB META 类型\n\nPCB 文档（`PCB`）的 META 行，一行一条（`type:\"META\"`）：文档名、来源、排序，\n外加 `board`（**所属板子**）与 `parent`（**父 PCB**，用于分区 / 子 PCB 场景；无父级时写空串）。\n\nPCB 文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 `TSingletonElementId`）。"
+}

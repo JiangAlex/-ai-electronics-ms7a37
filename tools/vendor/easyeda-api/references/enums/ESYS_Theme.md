@@ -1,1 +1,52 @@
-IyBFU1lTXF9UaGVtZSBlbnVtCgpUaGVtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVNZU19UaGVtZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKREFSSwoKPC90ZD48dGQ+CgpgJ2RhcmsnYAoKPC90ZD48dGQ+Cgrmt7HoibIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxJR0hUCgo8L3RkPjx0ZD4KCmAnbGlnaHQnYAoKPC90ZD48dGQ+CgrmtYXoibIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ESYS\_Theme enum
+
+Theme
+
+## Signature
+
+```typescript
+enum ESYS_Theme
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DARK
+
+</td><td>
+
+`'dark'`
+
+</td><td>
+
+深色
+
+</td></tr>
+<tr><td>
+
+LIGHT
+
+</td><td>
+
+`'light'`
+
+</td><td>
+
+浅色
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,216 @@
-IiIiVHdvIGNoYW5nZXMgdGhlIG93bmVyIGFza2VkIGZvciBvbiAyMDI2LTEyLTIwLgoKMS4gVGhlIExFRCBtYXRyaXg6ICJMRUQgIOKXjyDil48g4pePIOKXjyDil48g4pePIC8g6KeS6ImyIFBNIEhXIFBDQiBNRSBRQSBTVyAvCiAgIOeUqExFROmhj+iJsuihqOekuiDplpLnva4sIOWft+ihjCAvIOS4gOecvOWwseaYjueZvXN0YXR1cyIKCiAgIFRoZSBwYW5lbCBoYWQgb25lIGJpZyBtYXN0ZXIgbGFtcCBwbHVzIG9uZSBzbWFsbCBMRUQgaW5zaWRlIGVhY2gKICAgY29sbGFwc2libGUgcm93LCBzbyB0aGUgZXllIGhhZCB0byBmaW5kIGVhY2ggcm93IGFuZCByZWFkIGl0cyBjaGlwLgogICBUaGUgQ1NTIGZvciBgLmxlZC1yb3dgIGV4aXN0ZWQgYnV0IG5vdGhpbmcgcmVuZGVyZWQgaXQuCgogICBOb3cgYSBzdHJpcCBvZiBzaXggY2VsbHMgc2l0cyB1bmRlciB0aGUgbWFzdGVyIGxhbXA6IG9uZSBwZXIgcm9sZSwKICAgZWFjaCB3aXRoIGEgYmlnIGxhbXAsIHRoZSByb2xlJ3Mgc2hvcnQgbmFtZSBhbmQgaXRzIHN0YXRlIHdvcmQuCiAgIENvbG91ciBjYXJyaWVzIHRoZSBzdGF0ZSAtIGdyZWVuIHJ1bm5pbmcsIGFtYmVyIHdhaXRpbmcgZm9yIHRoZQogICBvd25lciwgcmVkIHN0dWNrL29mZmxpbmUvcHJvYmxlbSwgZ3JleSBpZGxlLgoKMi4gQW4gZXhwaXJlZCBhcHByb3ZhbCBtdXN0IG5vdCBsb29rIGxpa2UgYSBsaXZlIG9uZS4KCiAgICLnj77lnKjnmoTni4DmhYvmmK/jgIzkuIrmrKHkuK3mlrfvvIzlj6/ph43ot5HjgI3vvIzkvYblvoXmibnlh4bmuIXllq7oo6HpgqPnrYblt7LntpPpgY7mnJ8KICAgIO+8iOeoi+W6j+mDveatu+S6hu+8ieOAgumAmeWAiyBhcHByb3ZhbCDopoHkuI3opoHmuIXmjonjgIHnhLblvoznlKjph43ot5Hlj5bku6MKICAgIOWcqFdFQuS5n+imgeihqOekuuWHuiIKCiAgIG1zN2EzNy1wYXJ0cy12ZXJpZnktMSBzYXQgaW4gdGhlIHBlbmRpbmcgbGlzdCB3aXRoIHdvcmtpbmcKICAgIuWFgeiosemAmeS4gOasoSAvIOaLkue1lSIgYnV0dG9ucyB3aGlsZSBpdHMgcHJvY2VzcyBoYWQgYmVlbiBkZWFkIGZvcgogICBob3Vycy4gQXBwcm92aW5nIGl0IGRvZXMgbm90aGluZy4KCiAgIHBlbmRpbmdfYXBwcm92YWxzKCkgbm93IG1hcmtzIHN1Y2ggYW4gZW50cnkgYGV4cGlyZWQ6IHRydWVgIGFuZCBkcm9wcwogICB0aGUgY2hvaWNlcywgc28gdGhlIFdlYiBHVUkgc2hvd3MgaXQgYXMgYSBkZWFkIGVudHJ5IHdpdGggYQogICAi6YeN5paw5Z+36KGMIiBidXR0b24gaW5zdGVhZCBvZiBhbiBhcHByb3ZhbCB0aGF0IGNhbm5vdCB3b3JrLgoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyLzA2X3Rlc3QiKQpXRUIgPSBST09UIC8gIndlYl9ndWlfbXM3YTM3LnB5IgpDT1JFID0gUk9PVCAvICJxdWV1ZV9jb3JlLnB5IgoKd2ViID0gV0VCLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQpjb3JlID0gQ09SRS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IG1hdHJpeCBDU1MKT0xEX0NTUyA9ICIiIi5sZWQtcm93e2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjdweH0iIiIKCk5FV19DU1MgPSAiIiIubGVkLXJvd3tkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDo3cHh9Ci8qIHRoZSBnbGFuY2VhYmxlIHN0cmlwOiBvbmUgY2VsbCBwZXIgcm9sZSwgY29sb3VyID0gc3RhdGUgKi8KLm1hdHJpeHtkaXNwbGF5OmZsZXg7Z2FwOjhweDtmbGV4LXdyYXA6d3JhcDttYXJnaW46MCAwIDEycHh9Ci5tYXRyaXggLm1jZWxse2ZsZXg6MSAxIDEwNHB4O21pbi13aWR0aDo5MnB4O2Rpc3BsYXk6ZmxleDtmbGV4LWRpcmVjdGlvbjpjb2x1bW47YWxpZ24taXRlbXM6Y2VudGVyOwpnYXA6NXB4O3BhZGRpbmc6MTBweCA2cHg7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjdweDtiYWNrZ3JvdW5kOnZhcigtLXBhbmVsKTsKYm94LXNoYWRvdzowIDFweCAwIHJnYmEoMjU1LDI1NSwyNTUsLjcpIGluc2V0LDAgMXB4IDJweCByZ2JhKDE2LDI0LDMyLC4wNil9Ci5tYXRyaXggLm1sYW1we3dpZHRoOjI2cHg7aGVpZ2h0OjI2cHg7Ym9yZGVyLXJhZGl1czo1MCU7ZmxleDowIDAgYXV0bzsKYmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtb2ZmKSA0NSUsIzRjNTY2MSAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAycHggcmdiYSgwLDAsMCwuNCkgaW5zZXR9Ci5tYXRyaXggLm1sYW1wLm9ue2JhY2tncm91bmQ6cmFkaWFsLWdyYWRpZW50KGNpcmNsZSBhdCAzNCUgMjglLCNmZmYgMCUsdmFyKC0tbGVkLW9uKSAzNiUsIzBmN2EzZCAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAycHggcmdiYSgwLDAsMCwuNCkgaW5zZXQsMCAwIDEycHggM3B4IGNvbG9yLW1peChpbiBzcmdiLHZhcigtLWxlZC1vbikgNjAlLHRyYW5zcGFyZW50KX0KLm1hdHJpeCAubWxhbXAud2FybntiYWNrZ3JvdW5kOnJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgMzQlIDI4JSwjZmZmIDAlLHZhcigtLWxlZC13YXJuKSAzNiUsI2E4NzkxYSAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAycHggcmdiYSgwLDAsMCwuNCkgaW5zZXQsMCAwIDEycHggM3B4IGNvbG9yLW1peChpbiBzcmdiLHZhcigtLWxlZC13YXJuKSA1NSUsdHJhbnNwYXJlbnQpfQoubWF0cml4IC5tbGFtcC5iYWR7YmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtYmFkKSAzNiUsI2EzMjQyNCAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAycHggcmdiYSgwLDAsMCwuNCkgaW5zZXQsMCAwIDE0cHggNHB4IGNvbG9yLW1peChpbiBzcmdiLHZhcigtLWxlZC1iYWQpIDYwJSx0cmFuc3BhcmVudCl9Ci5tYXRyaXggLm1sYW1wLmlkbGV7YmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtaWRsZSkgMzglLCMzODQyNGQgMTAwJSk7CmJveC1zaGFkb3c6MCAwIDAgMnB4IHJnYmEoMCwwLDAsLjQpIGluc2V0LDAgMCA2cHggMXB4IGNvbG9yLW1peChpbiBzcmdiLHZhcigtLWxlZC1pZGxlKSA0MCUsdHJhbnNwYXJlbnQpfQoubWF0cml4IC5tcm9sZXtmb250LXdlaWdodDo2NTA7Zm9udC1zaXplOnZhcigtLXQtc20pO2xldHRlci1zcGFjaW5nOi0uMDFlbX0KLm1hdHJpeCAubXN0YXRle2ZvbnQtc2l6ZTp2YXIoLS10LXhzKTtjb2xvcjp2YXIoLS1tdXRlZCk7d2hpdGUtc3BhY2U6bm93cmFwfQoubWF0cml4IC5tc3RhdGUub257Y29sb3I6IzRhZGU4MH0KLm1hdHJpeCAubXN0YXRlLndhcm57Y29sb3I6I2ZiYmYyNH0KLm1hdHJpeCAubXN0YXRlLmJhZHtjb2xvcjojZjg3MTcxfQovKiBhbiBleHBpcmVkIGFwcHJvdmFsIGlzIG5vdCBhIGxpdmUgb25lICovCi5hcHByb3ZhbC1pdGVtLmV4cGlyZWR7Ym9yZGVyLWxlZnQ6M3B4IHNvbGlkIHZhcigtLWxlZC1iYWQpO3BhZGRpbmctbGVmdDo5cHh9Ci5hcHByb3ZhbC1pdGVtLmV4cGlyZWQgLmV4cGlyZWQtbm90ZXtjb2xvcjojZjg3MTcxO2ZvbnQtd2VpZ2h0OjYwMH0iIiIKCmFzc2VydCB3ZWIuY291bnQoT0xEX0NTUykgPT0gMSwgZiJjc3MgYW5jaG9yIGNvdW50PXt3ZWIuY291bnQoT0xEX0NTUyl9Igp3ZWIgPSB3ZWIucmVwbGFjZShPTERfQ1NTLCBORVdfQ1NTKQpwcmludCgib2s6IG1hdHJpeCArIGV4cGlyZWQgY3NzIikKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IG1hdHJpeCBKUwpPTERfSlMgPSAiIiIgY29uc3QgbWFzdGVyPWA8ZGl2IGNsYXNzPSJsY2UiPjxzcGFuIGNsYXNzPSJsYW1wICR7by5jbHN9Ij48L3NwYW4+CiAgPHNwYW4gY2xhc3M9ImxjZS10eHQiPjxzcGFuIGNsYXNzPSJsY2Utc3RhdGUiPiR7ZXNjKG8ubGFiZWwpfTwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ibGNlLW5vdGUiPiR7ZXNjKG8ubm90ZSl9PC9zcGFuPjwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ibGNlLWNvdW50cyI+JHtjaGlwc308L3NwYW4+PC9kaXY+YDsiIiIKCk5FV19KUyA9ICIiIiBjb25zdCBtYXN0ZXI9YDxkaXYgY2xhc3M9ImxjZSI+PHNwYW4gY2xhc3M9ImxhbXAgJHtvLmNsc30iPjwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ibGNlLXR4dCI+PHNwYW4gY2xhc3M9ImxjZS1zdGF0ZSI+JHtlc2Moby5sYWJlbCl9PC9zcGFuPgogIDxzcGFuIGNsYXNzPSJsY2Utbm90ZSI+JHtlc2Moby5ub3RlKX08L3NwYW4+PC9zcGFuPgogIDxzcGFuIGNsYXNzPSJsY2UtY291bnRzIj4ke2NoaXBzfTwvc3Bhbj48L2Rpdj5gOwogLy8gdGhlIGdsYW5jZWFibGUgc3RyaXA6IG9uZSBjZWxsIHBlciByb2xlLCBjb2xvdXIgY2FycmllcyB0aGUgc3RhdGUKIGNvbnN0IFNIT1JUPXtydW5uaW5nOiLln7fooYwiLHdhaXRpbmc6IuetieaJueWHhiIsYW5zd2VyOiLnrYnkvaDnrZQiLG93bmVyOiLnrYnkvaDomZXnkIYiLAogICAgICAgICAgICAgIHN0dWNrOiLljaHkvY8iLG9mZmxpbmU6Iumboue3miIsaWRsZToi6ZaS572uIixwcm9ibGVtOiLpjK/oqqQiLHBlbmRpbmc6IuW+heeiuuiqjSJ9OwogY29uc3QgbWF0cml4PWA8ZGl2IGNsYXNzPSJtYXRyaXgiPmArYS5tYXAoeD0+ewogIGNvbnN0IGM9TEVEQ0xBU1NbeC5zdGF0ZV18fCJpZGxlIjsKICBjb25zdCB3b3JkPVNIT1JUW3guc3RhdGVdfHx4LnN0YXRlOwogIGNvbnN0IHJvbGU9KHgucm9sZXx8IiIpLnJlcGxhY2UoL++8iC4qP++8iS9nLCIiKS50cmltKCl8fHgucHJvZmlsZTsKICByZXR1cm4gYDxkaXYgY2xhc3M9Im1jZWxsIiB0aXRsZT0iJHtlc2MoeC5yb2xlKyLvvIgiK3gucHJvZmlsZSsi77yJ77yaIit3b3JkKX0iPgogICA8c3BhbiBjbGFzcz0ibWxhbXAgJHtjfSI+PC9zcGFuPjxzcGFuIGNsYXNzPSJtcm9sZSI+JHtlc2Mocm9sZSl9PC9zcGFuPgogICA8c3BhbiBjbGFzcz0ibXN0YXRlICR7Y30iPiR7ZXNjKHdvcmQpfTwvc3Bhbj48L2Rpdj5gfSkuam9pbigiIikrYDwvZGl2PmA7IiIiCgphc3NlcnQgd2ViLmNvdW50KE9MRF9KUykgPT0gMSwgZiJqcyBhbmNob3IgY291bnQ9e3dlYi5jb3VudChPTERfSlMpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0pTLCBORVdfSlMpCnByaW50KCJvazogbWF0cml4IGpzIikKCk9MRF9VU0UgPSAiIiIgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrYS5tYXAoKHgsaSk9PnsiIiIKTkVXX1VTRSA9ICIiIiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYWdlbnRzIikuaW5uZXJIVE1MPW1hc3RlcittYXRyaXgrYS5tYXAoKHgsaSk9PnsiIiIKYXNzZXJ0IHdlYi5jb3VudChPTERfVVNFKSA9PSAxCndlYiA9IHdlYi5yZXBsYWNlKE9MRF9VU0UsIE5FV19VU0UpCnByaW50KCJvazogbWF0cml4IGluc2VydGVkIikKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IGV4cGlyZWQgYXBwcm92YWwgSlMKT0xEX0lURU0gPSAiIiIgY29uc3Qgbm9idG49IWEuY2hvaWNlc3x8IWEuY2hvaWNlcy5sZW5ndGg7ICAgLy8gZS5nLiBhIGZsYXNoIHJlcXVlc3Q6IG5vIGJ1dHRvbnMKIGNvbnN0IGJvZHk9aW5zdAogID8gYDxkaXYgY2xhc3M9InNtYWxsIj4ke2VzYyhhLmRlc2NyaXB0aW9ufHwi6YCZ5LiA5qC55qOS5a2Q5aSx5pWX5LqG77yM6KuL57Wm5a6D5oyH56S65b6M6YeN6LeRIil9PC9kaXY+CiAgICA8ZGl2IHN0eWxlPSJtYXJnaW4tdG9wOjZweCI+PHRleHRhcmVhIGNsYXNzPSJpbnAiIHJvd3M9IjMiIGRhdGEtZHJhZnQ9IiR7ZXNjKGspfSIgcGxhY2Vob2xkZXI9Iuimgee1pumAmeS4gOagueajkuWtkOeahOaMh+ekuu+8iOS+i++8muaUueeUqCBYIOi3r+W+keOAgeS4jeimgeWLlSBZ44CB6KOc5YGaIFrvvIkiPiR7ZXNjKERSQUZUW2tdfHwiIil9PC90ZXh0YXJlYT48L2Rpdj4KICAgIDxkaXYgc3R5bGU9Im1hcmdpbi10b3A6NnB4Ij48YnV0dG9uIGNsYXNzPSJidG4tb2siIGRhdGEtaW5zdD0iJHtlc2MoYS5xdWV1ZSl9IiBkYXRhLWJhdG9uPSIke2VzYyhhLmJhdG9uKX0iPumAgeWHuuaMh+ekuuS4pumHjei3kTwvYnV0dG9uPgogICAgPHNwYW4gY2xhc3M9InNtYWxsIiBkYXRhLW1zZz0iJHtlc2Moayl9Ij48L3NwYW4+PC9kaXY+YAogIDogYDxkZXRhaWxzIG9wZW4+PHN1bW1hcnk+5oyH5Luk77yI6KuL55yL5riF5qWa5YaN5rG65a6a77yJPC9zdW1tYXJ5PjxwcmU+JHtlc2MoYS5jb21tYW5kKX08L3ByZT48L2RldGFpbHM+CiAgICAke2EuZGVzY3JpcHRpb24/YDxkaXYgY2xhc3M9InNtYWxsIj4ke2VzYyhhLmRlc2NyaXB0aW9uKX08L2Rpdj5gOiIifQogICAgJHtub2J0bj8iIjpgPGRpdiBjbGFzcz0iYWN0Ij48YnV0dG9uIGNsYXNzPSJidG4tb2siIGRhdGEtZmlsZT0iJHtlc2MoYS5maWxlKX0iIGRhdGEtY2hvaWNlPSJvbmNlIiBkYXRhLXJ1bj0iJHtlc2MoYS5ydW5faWQpfSIgZGF0YS1wcm9mPSIke2VzYyhhLnByb2ZpbGUpfSIgZGF0YS1xPSIke2VzYyhhLnF1ZXVlKX0iIGRhdGEtYj0iJHtlc2MoYS5iYXRvbil9Ij7lhYHoqLHpgJnkuIDmrKE8L2J1dHRvbj4KICAgIDxidXR0b24gY2xhc3M9ImJ0bi1ubyIgZGF0YS1maWxlPSIke2VzYyhhLmZpbGUpfSIgZGF0YS1jaG9pY2U9ImRlbnkiIGRhdGEtcnVuPSIke2VzYyhhLnJ1bl9pZCl9IiBkYXRhLXByb2Y9IiR7ZXNjKGEucHJvZmlsZSl9IiBkYXRhLXE9IiR7ZXNjKGEucXVldWUpfSIgZGF0YS1iPSIke2VzYyhhLmJhdG9uKX0iPuaLkue1lTwvYnV0dG9uPgogICAgPHNwYW4gY2xhc3M9InNtYWxsIiBkYXRhLW1zZz0iJHtlc2MoYS5maWxlKX0iPjwvc3Bhbj48L2Rpdj5gfWA7CiByZXR1cm4gYDxkaXYgY2xhc3M9ImFwcHJvdmFsLWl0ZW0iPiR7Ym9keX08L2Rpdj5gOyIiIgoKTkVXX0lURU0gPSAiIiIgY29uc3Qgbm9idG49IWEuY2hvaWNlc3x8IWEuY2hvaWNlcy5sZW5ndGg7ICAgLy8gZS5nLiBhIGZsYXNoIHJlcXVlc3Q6IG5vIGJ1dHRvbnMKIC8vIGFuIGV4cGlyZWQgYXBwcm92YWwgY2Fubm90IGJlIGFjdGVkIG9uOiB0aGUgcnVuIGl0IGJlbG9uZ2VkIHRvIGlzIGRlYWQKIGNvbnN0IGRlYWQ9YS5leHBpcmVkOwogY29uc3QgYm9keT1pbnN0CiAgPyBgPGRpdiBjbGFzcz0ic21hbGwiPiR7ZXNjKGEuZGVzY3JpcHRpb258fCLpgJnkuIDmoLnmo5LlrZDlpLHmlZfkuobvvIzoq4vntablroPmjIfnpLrlvozph43ot5EiKX08L2Rpdj4KICAgIDxkaXYgc3R5bGU9Im1hcmdpbi10b3A6NnB4Ij48dGV4dGFyZWEgY2xhc3M9ImlucCIgcm93cz0iMyIgZGF0YS1kcmFmdD0iJHtlc2Moayl9IiBwbGFjZWhvbGRlcj0i6KaB57Wm6YCZ5LiA5qC55qOS5a2Q55qE5oyH56S677yI5L6L77ya5pS555SoIFgg6Lev5b6R44CB5LiN6KaB5YuVIFnjgIHoo5zlgZogWu+8iSI+JHtlc2MoRFJBRlRba118fCIiKX08L3RleHRhcmVhPjwvZGl2PgogICAgPGRpdiBzdHlsZT0ibWFyZ2luLXRvcDo2cHgiPjxidXR0b24gY2xhc3M9ImJ0bi1vayIgZGF0YS1pbnN0PSIke2VzYyhhLnF1ZXVlKX0iIGRhdGEtYmF0b249IiR7ZXNjKGEuYmF0b24pfSI+6YCB5Ye65oyH56S65Lim6YeN6LeRPC9idXR0b24+CiAgICA8c3BhbiBjbGFzcz0ic21hbGwiIGRhdGEtbXNnPSIke2VzYyhrKX0iPjwvc3Bhbj48L2Rpdj5gCiAgOiBkZWFkCiAgPyBgPGRpdiBjbGFzcz0iZXhwaXJlZC1ub3RlIj7lt7LpgY7mnJ/vvJrpgJnlgIvln7fooYznmoTnqIvluo/lt7LntpPntZDmnZ/vvIzmibnlh4bkuI3mnIPmnInkvZznlKg8L2Rpdj4KICAgIDxkZXRhaWxzPjxzdW1tYXJ5PueVtuaZgueahOaMh+S7pO+8iOWDheS+m+WPg+iAg++8iTwvc3VtbWFyeT48cHJlPiR7ZXNjKGEuY29tbWFuZCl9PC9wcmU+PC9kZXRhaWxzPgogICAgJHthLmRlc2NyaXB0aW9uP2A8ZGl2IGNsYXNzPSJzbWFsbCI+JHtlc2MoYS5kZXNjcmlwdGlvbil9PC9kaXY+YDoiIn0KICAgIDxkaXYgY2xhc3M9ImFjdCI+PGJ1dHRvbiBjbGFzcz0iYnRuLW9rIiBvbmNsaWNrPSJzdGFydFF1ZXVlKCcke2VzYyhhLnF1ZXVlKX0nLHRoaXMpIj7ph43mlrDln7fooYzpgJnlgIsgcmVxdWVzdDwvYnV0dG9uPgogICAgPHNwYW4gY2xhc3M9InNtYWxsIiBkYXRhLW1zZz0iJHtlc2Moayl9Ij48L3NwYW4+PC9kaXY+YAogIDogYDxkZXRhaWxzIG9wZW4+PHN1bW1hcnk+5oyH5Luk77yI6KuL55yL5riF5qWa5YaN5rG65a6a77yJPC9zdW1tYXJ5PjxwcmU+JHtlc2MoYS5jb21tYW5kKX08L3ByZT48L2RldGFpbHM+CiAgICAke2EuZGVzY3JpcHRpb24/YDxkaXYgY2xhc3M9InNtYWxsIj4ke2VzYyhhLmRlc2NyaXB0aW9uKX08L2Rpdj5gOiIifQogICAgJHtub2J0bj8iIjpgPGRpdiBjbGFzcz0iYWN0Ij48YnV0dG9uIGNsYXNzPSJidG4tb2siIGRhdGEtZmlsZT0iJHtlc2MoYS5maWxlKX0iIGRhdGEtY2hvaWNlPSJvbmNlIiBkYXRhLXJ1bj0iJHtlc2MoYS5ydW5faWQpfSIgZGF0YS1wcm9mPSIke2VzYyhhLnByb2ZpbGUpfSIgZGF0YS1xPSIke2VzYyhhLnF1ZXVlKX0iIGRhdGEtYj0iJHtlc2MoYS5iYXRvbil9Ij7lhYHoqLHpgJnkuIDmrKE8L2J1dHRvbj4KICAgIDxidXR0b24gY2xhc3M9ImJ0bi1ubyIgZGF0YS1maWxlPSIke2VzYyhhLmZpbGUpfSIgZGF0YS1jaG9pY2U9ImRlbnkiIGRhdGEtcnVuPSIke2VzYyhhLnJ1bl9pZCl9IiBkYXRhLXByb2Y9IiR7ZXNjKGEucHJvZmlsZSl9IiBkYXRhLXE9IiR7ZXNjKGEucXVldWUpfSIgZGF0YS1iPSIke2VzYyhhLmJhdG9uKX0iPuaLkue1lTwvYnV0dG9uPgogICAgPHNwYW4gY2xhc3M9InNtYWxsIiBkYXRhLW1zZz0iJHtlc2MoYS5maWxlKX0iPjwvc3Bhbj48L2Rpdj5gfWA7CiByZXR1cm4gYDxkaXYgY2xhc3M9ImFwcHJvdmFsLWl0ZW0ke2RlYWQ/IiBleHBpcmVkIjoiIn0iPiR7Ym9keX08L2Rpdj5gOyIiIgoKYXNzZXJ0IHdlYi5jb3VudChPTERfSVRFTSkgPT0gMSwgZiJpdGVtIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9JVEVNKX0iCndlYiA9IHdlYi5yZXBsYWNlKE9MRF9JVEVNLCBORVdfSVRFTSkKcHJpbnQoIm9rOiBleHBpcmVkIGFwcHJvdmFsIGpzIikKCmNvbXBpbGUod2ViLCBzdHIoV0VCKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LICh3ZWIpIikKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IGV4cGlyZWQgYXBwcm92YWwgY29yZQpPTERfUEVORCA9ICIiIiAgICAgICAgICAgIG91dC5hcHBlbmQoewogICAgICAgICAgICAgICAgInNvdXJjZSI6ICJwZW5kaW5nIiwgImZpbGUiOiBmLm5hbWUsCiAgICAgICAgICAgICAgICAicXVldWUiOiByZWRhY3QoeC5nZXQoInF1ZXVlIiwgIiIpKSwgImJhdG9uIjogcmVkYWN0KHguZ2V0KCJiYXRvbiIsICIiKSksCiAgICAgICAgICAgICAgICAicHJvZmlsZSI6IHJlZGFjdCh4LmdldCgicHJvZmlsZSIsICIiKSksICJydW5faWQiOiB4LmdldCgicnVuX2lkIiwgIiIpLAogICAgICAgICAgICAgICAgImNvbW1hbmQiOiByZWRhY3QoeC5nZXQoImNvbW1hbmQiLCAiIikpLAogICAgICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogcmVkYWN0KHguZ2V0KCJkZXNjcmlwdGlvbiIsICIiKSksCiAgICAgICAgICAgICAgICAiY2hvaWNlcyI6IGNob2ljZXMgb3IgbGlzdChBUFBST1ZBTF9DSE9JQ0VTKSwKICAgICAgICAgICAgICAgICJyZXF1ZXN0ZWQiOiB4LmdldCgicmVxdWVzdGVkIiksICJob3N0IjogeC5nZXQoImhvc3QiLCAiIiksCiAgICAgICAgICAgICAgICAiYWdlIjogX2R1cih0aW1lLnRpbWUoKSAtIHguZ2V0KCJyZXF1ZXN0ZWQiLCB0aW1lLnRpbWUoKSkpLAogICAgICAgICAgICAgICAgImJhdG9uX3N0YXR1cyI6ICJ3YWl0aW5nX2FwcHJvdmFsIiwgIm5lZWRzX2luc3RydWN0aW9uIjogRmFsc2UsCiAgICAgICAgICAgIH0pIiIiCgpORVdfUEVORCA9ICIiIiAgICAgICAgICAgICMgSXMgdGhlIHJ1biB0aGF0IGFza2VkIGZvciB0aGlzIGFwcHJvdmFsIHN0aWxsIGFsaXZlPyBJZiBub3QsCiAgICAgICAgICAgICMgdGhlIGFwcHJvdmFsIGNhbm5vdCBiZSBhY3RlZCBvbiBhbmQgbXVzdCBub3QgbG9vayBsaXZlLgogICAgICAgICAgICBzZiA9IFNUQVRFX0RJUiAvIGYie3guZ2V0KCdxdWV1ZScsICcnKX0uc3RhdGUuanNvbiIKICAgICAgICAgICAgZXhwaXJlZCA9IHN0X3BpZF9kZWFkKHNmKSBpZiBzZi5leGlzdHMoKSBlbHNlIEZhbHNlCiAgICAgICAgICAgIG91dC5hcHBlbmQoewogICAgICAgICAgICAgICAgInNvdXJjZSI6ICJwZW5kaW5nIiwgImZpbGUiOiBmLm5hbWUsCiAgICAgICAgICAgICAgICAicXVldWUiOiByZWRhY3QoeC5nZXQoInF1ZXVlIiwgIiIpKSwgImJhdG9uIjogcmVkYWN0KHguZ2V0KCJiYXRvbiIsICIiKSksCiAgICAgICAgICAgICAgICAicHJvZmlsZSI6IHJlZGFjdCh4LmdldCgicHJvZmlsZSIsICIiKSksICJydW5faWQiOiB4LmdldCgicnVuX2lkIiwgIiIpLAogICAgICAgICAgICAgICAgImNvbW1hbmQiOiByZWRhY3QoeC5nZXQoImNvbW1hbmQiLCAiIikpLAogICAgICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogcmVkYWN0KHguZ2V0KCJkZXNjcmlwdGlvbiIsICIiKSksCiAgICAgICAgICAgICAgICAiY2hvaWNlcyI6IFtdIGlmIGV4cGlyZWQgZWxzZSAoY2hvaWNlcyBvciBsaXN0KEFQUFJPVkFMX0NIT0lDRVMpKSwKICAgICAgICAgICAgICAgICJyZXF1ZXN0ZWQiOiB4LmdldCgicmVxdWVzdGVkIiksICJob3N0IjogeC5nZXQoImhvc3QiLCAiIiksCiAgICAgICAgICAgICAgICAiYWdlIjogX2R1cih0aW1lLnRpbWUoKSAtIHguZ2V0KCJyZXF1ZXN0ZWQiLCB0aW1lLnRpbWUoKSkpLAogICAgICAgICAgICAgICAgImJhdG9uX3N0YXR1cyI6ICJleHBpcmVkIiBpZiBleHBpcmVkIGVsc2UgIndhaXRpbmdfYXBwcm92YWwiLAogICAgICAgICAgICAgICAgIm5lZWRzX2luc3RydWN0aW9uIjogRmFsc2UsICJleHBpcmVkIjogZXhwaXJlZCwKICAgICAgICAgICAgfSkiIiIKCmFzc2VydCBjb3JlLmNvdW50KE9MRF9QRU5EKSA9PSAxLCBmInBlbmQgYW5jaG9yIGNvdW50PXtjb3JlLmNvdW50KE9MRF9QRU5EKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xEX1BFTkQsIE5FV19QRU5EKQpwcmludCgib2s6IHBlbmRpbmcgZXhwaXJlZCIpCgojIHRoZSBzdGF0ZS1maWxlIHNvdXJjZSB0b28KT0xEX1NUQVRFID0gIiIiICAgICAgICAgICAgb3V0LmFwcGVuZCh7CiAgICAgICAgICAgICAgICAic291cmNlIjogInN0YXRlIiwgImZpbGUiOiBzZi5uYW1lLAogICAgICAgICAgICAgICAgInF1ZXVlIjogcmVkYWN0KHFuYW1lKSwgImJhdG9uIjogcmVkYWN0KGIuZ2V0KCJpZCIsICIiKSksCiAgICAgICAgICAgICAgICAicHJvZmlsZSI6IHJlZGFjdChiLmdldCgicHJvZmlsZSIsICIiKSksICJydW5faWQiOiBiLmdldCgicnVuX2lkIiwgIiIpLAogICAgICAgICAgICAgICAgImNvbW1hbmQiOiByZWRhY3QoY21kKSwKICAgICAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6IHJlZGFjdChhcC5nZXQoImRlc2NyaXB0aW9uIiwgIiIpIG9yIGIuZ2V0KCJub3RlIiwgIiIpKSwKICAgICAgICAgICAgICAgICJjaG9pY2VzIjogbGlzdChBUFBST1ZBTF9DSE9JQ0VTKSBpZiBjbWQgYW5kIHN0IGluICgid2FpdGluZ19hcHByb3ZhbCIsICJ3YWl0aW5nX293bmVyIikgZWxzZSBbXSwKICAgICAgICAgICAgICAgICJyZXF1ZXN0ZWQiOiBiLmdldCgic3RhcnRlZCIpLCAiaG9zdCI6IHEuZ2V0KCJob3N0IiwgIiIpLAogICAgICAgICAgICAgICAgImFnZSI6IF9kdXIodGltZS50aW1lKCkgLSBiLmdldCgic3RhcnRlZCIsIHRpbWUudGltZSgpKSksCiAgICAgICAgICAgICAgICAiYmF0b25fc3RhdHVzIjogc3QsICJuZWVkc19pbnN0cnVjdGlvbiI6IHN0IGluICgiZmFpbGVkIiwgInN0dWNrIiksCiAgICAgICAgICAgIH0pIiIiCgpORVdfU1RBVEUgPSAiIiIgICAgICAgICAgICAjIFRoZSBzdGF0ZSBmaWxlIHN1cnZpdmVzIHRoZSBwcm9jZXNzLiBJZiB0aGUgcHJvY2VzcyBpcyBnb25lIGFuZAogICAgICAgICAgICAjIHRoZSB3b3JrIGlzIG5vdCBkb25lLCB0aGlzIGFwcHJvdmFsIGlzIGRlYWQgLSBkbyBub3Qgb2ZmZXIgaXQuCiAgICAgICAgICAgIGRlYWQgPSBzdF9waWRfZGVhZChzZikKICAgICAgICAgICAgb3V0LmFwcGVuZCh7CiAgICAgICAgICAgICAgICAic291cmNlIjogInN0YXRlIiwgImZpbGUiOiBzZi5uYW1lLAogICAgICAgICAgICAgICAgInF1ZXVlIjogcmVkYWN0KHFuYW1lKSwgImJhdG9uIjogcmVkYWN0KGIuZ2V0KCJpZCIsICIiKSksCiAgICAgICAgICAgICAgICAicHJvZmlsZSI6IHJlZGFjdChiLmdldCgicHJvZmlsZSIsICIiKSksICJydW5faWQiOiBiLmdldCgicnVuX2lkIiwgIiIpLAogICAgICAgICAgICAgICAgImNvbW1hbmQiOiByZWRhY3QoY21kKSwKICAgICAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6IHJlZGFjdChhcC5nZXQoImRlc2NyaXB0aW9uIiwgIiIpIG9yIGIuZ2V0KCJub3RlIiwgIiIpKSwKICAgICAgICAgICAgICAgICJjaG9pY2VzIjogW10gaWYgZGVhZCBlbHNlIChsaXN0KEFQUFJPVkFMX0NIT0lDRVMpIGlmIGNtZCBhbmQgc3QgaW4gKCJ3YWl0aW5nX2FwcHJvdmFsIiwgIndhaXRpbmdfb3duZXIiKSBlbHNlIFtdKSwKICAgICAgICAgICAgICAgICJyZXF1ZXN0ZWQiOiBiLmdldCgic3RhcnRlZCIpLCAiaG9zdCI6IHEuZ2V0KCJob3N0IiwgIiIpLAogICAgICAgICAgICAgICAgImFnZSI6IF9kdXIodGltZS50aW1lKCkgLSBiLmdldCgic3RhcnRlZCIsIHRpbWUudGltZSgpKSksCiAgICAgICAgICAgICAgICAiYmF0b25fc3RhdHVzIjogImV4cGlyZWQiIGlmIGRlYWQgZWxzZSBzdCwKICAgICAgICAgICAgICAgICJuZWVkc19pbnN0cnVjdGlvbiI6IHN0IGluICgiZmFpbGVkIiwgInN0dWNrIiksICJleHBpcmVkIjogZGVhZCwKICAgICAgICAgICAgfSkiIiIKCmFzc2VydCBjb3JlLmNvdW50KE9MRF9TVEFURSkgPT0gMSwgZiJzdGF0ZSBhbmNob3IgY291bnQ9e2NvcmUuY291bnQoT0xEX1NUQVRFKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xEX1NUQVRFLCBORVdfU1RBVEUpCnByaW50KCJvazogc3RhdGUgZXhwaXJlZCIpCgpjb21waWxlKGNvcmUsIHN0cihDT1JFKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIChjb3JlKSIpCgpXRUIud3JpdGVfdGV4dCh3ZWIsIGVuY29kaW5nPSJ1dGYtOCIpCkNPUkUud3JpdGVfdGV4dChjb3JlLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgid2ViIHdyaXR0ZW4iLCBsZW4od2ViKSwgImNvcmUgd3JpdHRlbiIsIGxlbihjb3JlKSkK
+"""Two changes the owner asked for on 2026-12-20.
+
+1. The LED matrix: "LED  ● ● ● ● ● ● / 角色 PM HW PCB ME QA SW /
+   用LED顏色表示 閒置, 執行 / 一眼就明白status"
+
+   The panel had one big master lamp plus one small LED inside each
+   collapsible row, so the eye had to find each row and read its chip.
+   The CSS for `.led-row` existed but nothing rendered it.
+
+   Now a strip of six cells sits under the master lamp: one per role,
+   each with a big lamp, the role's short name and its state word.
+   Colour carries the state - green running, amber waiting for the
+   owner, red stuck/offline/problem, grey idle.
+
+2. An expired approval must not look like a live one.
+
+   "現在的狀態是「上次中斷，可重跑」，但待批准清單裡那筆已經過期
+    （程序都死了）。這個 approval 要不要清掉、然後用重跑取代
+    在WEB也要表示出"
+
+   ms7a37-parts-verify-1 sat in the pending list with working
+   "允許這一次 / 拒絕" buttons while its process had been dead for
+   hours. Approving it does nothing.
+
+   pending_approvals() now marks such an entry `expired: true` and drops
+   the choices, so the Web GUI shows it as a dead entry with a
+   "重新執行" button instead of an approval that cannot work.
+"""
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test")
+WEB = ROOT / "web_gui_ms7a37.py"
+CORE = ROOT / "queue_core.py"
+
+web = WEB.read_text(encoding="utf-8")
+core = CORE.read_text(encoding="utf-8")
+
+# ================================================================== matrix CSS
+OLD_CSS = """.led-row{display:flex;align-items:center;gap:7px}"""
+
+NEW_CSS = """.led-row{display:flex;align-items:center;gap:7px}
+/* the glanceable strip: one cell per role, colour = state */
+.matrix{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.matrix .mcell{flex:1 1 104px;min-width:92px;display:flex;flex-direction:column;align-items:center;
+gap:5px;padding:10px 6px;border:1px solid var(--line);border-radius:7px;background:var(--panel);
+box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 1px 2px rgba(16,24,32,.06)}
+.matrix .mlamp{width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-off) 45%,#4c5661 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset}
+.matrix .mlamp.on{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-on) 36%,#0f7a3d 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 12px 3px color-mix(in srgb,var(--led-on) 60%,transparent)}
+.matrix .mlamp.warn{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-warn) 36%,#a8791a 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 12px 3px color-mix(in srgb,var(--led-warn) 55%,transparent)}
+.matrix .mlamp.bad{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-bad) 36%,#a32424 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 14px 4px color-mix(in srgb,var(--led-bad) 60%,transparent)}
+.matrix .mlamp.idle{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-idle) 38%,#38424d 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 6px 1px color-mix(in srgb,var(--led-idle) 40%,transparent)}
+.matrix .mrole{font-weight:650;font-size:var(--t-sm);letter-spacing:-.01em}
+.matrix .mstate{font-size:var(--t-xs);color:var(--muted);white-space:nowrap}
+.matrix .mstate.on{color:#4ade80}
+.matrix .mstate.warn{color:#fbbf24}
+.matrix .mstate.bad{color:#f87171}
+/* an expired approval is not a live one */
+.approval-item.expired{border-left:3px solid var(--led-bad);padding-left:9px}
+.approval-item.expired .expired-note{color:#f87171;font-weight:600}"""
+
+assert web.count(OLD_CSS) == 1, f"css anchor count={web.count(OLD_CSS)}"
+web = web.replace(OLD_CSS, NEW_CSS)
+print("ok: matrix + expired css")
+
+# ================================================================== matrix JS
+OLD_JS = """ const master=`<div class="lce"><span class="lamp ${o.cls}"></span>
+  <span class="lce-txt"><span class="lce-state">${esc(o.label)}</span>
+  <span class="lce-note">${esc(o.note)}</span></span>
+  <span class="lce-counts">${chips}</span></div>`;"""
+
+NEW_JS = """ const master=`<div class="lce"><span class="lamp ${o.cls}"></span>
+  <span class="lce-txt"><span class="lce-state">${esc(o.label)}</span>
+  <span class="lce-note">${esc(o.note)}</span></span>
+  <span class="lce-counts">${chips}</span></div>`;
+ // the glanceable strip: one cell per role, colour carries the state
+ const SHORT={running:"執行",waiting:"等批准",answer:"等你答",owner:"等你處理",
+              stuck:"卡住",offline:"離線",idle:"閒置",problem:"錯誤",pending:"待確認"};
+ const matrix=`<div class="matrix">`+a.map(x=>{
+  const c=LEDCLASS[x.state]||"idle";
+  const word=SHORT[x.state]||x.state;
+  const role=(x.role||"").replace(/（.*?）/g,"").trim()||x.profile;
+  return `<div class="mcell" title="${esc(x.role+"（"+x.profile+"）："+word)}">
+   <span class="mlamp ${c}"></span><span class="mrole">${esc(role)}</span>
+   <span class="mstate ${c}">${esc(word)}</span></div>`}).join("")+`</div>`;"""
+
+assert web.count(OLD_JS) == 1, f"js anchor count={web.count(OLD_JS)}"
+web = web.replace(OLD_JS, NEW_JS)
+print("ok: matrix js")
+
+OLD_USE = """ document.getElementById("agents").innerHTML=master+a.map((x,i)=>{"""
+NEW_USE = """ document.getElementById("agents").innerHTML=master+matrix+a.map((x,i)=>{"""
+assert web.count(OLD_USE) == 1
+web = web.replace(OLD_USE, NEW_USE)
+print("ok: matrix inserted")
+
+# ================================================================== expired approval JS
+OLD_ITEM = """ const nobtn=!a.choices||!a.choices.length;   // e.g. a flash request: no buttons
+ const body=inst
+  ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
+    <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(k)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[k]||"")}</textarea></div>
+    <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(a.queue)}" data-baton="${esc(a.baton)}">送出指示並重跑</button>
+    <span class="small" data-msg="${esc(k)}"></span></div>`
+  : `<details open><summary>指令（請看清楚再決定）</summary><pre>${esc(a.command)}</pre></details>
+    ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
+    ${nobtn?"":`<div class="act"><button class="btn-ok" data-file="${esc(a.file)}" data-choice="once" data-run="${esc(a.run_id)}" data-prof="${esc(a.profile)}" data-q="${esc(a.queue)}" data-b="${esc(a.baton)}">允許這一次</button>
+    <button class="btn-no" data-file="${esc(a.file)}" data-choice="deny" data-run="${esc(a.run_id)}" data-prof="${esc(a.profile)}" data-q="${esc(a.queue)}" data-b="${esc(a.baton)}">拒絕</button>
+    <span class="small" data-msg="${esc(a.file)}"></span></div>`}`;
+ return `<div class="approval-item">${body}</div>`;"""
+
+NEW_ITEM = """ const nobtn=!a.choices||!a.choices.length;   // e.g. a flash request: no buttons
+ // an expired approval cannot be acted on: the run it belonged to is dead
+ const dead=a.expired;
+ const body=inst
+  ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
+    <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(k)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[k]||"")}</textarea></div>
+    <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(a.queue)}" data-baton="${esc(a.baton)}">送出指示並重跑</button>
+    <span class="small" data-msg="${esc(k)}"></span></div>`
+  : dead
+  ? `<div class="expired-note">已過期：這個執行的程序已經結束，批准不會有作用</div>
+    <details><summary>當時的指令（僅供參考）</summary><pre>${esc(a.command)}</pre></details>
+    ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
+    <div class="act"><button class="btn-ok" onclick="startQueue('${esc(a.queue)}',this)">重新執行這個 request</button>
+    <span class="small" data-msg="${esc(k)}"></span></div>`
+  : `<details open><summary>指令（請看清楚再決定）</summary><pre>${esc(a.command)}</pre></details>
+    ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
+    ${nobtn?"":`<div class="act"><button class="btn-ok" data-file="${esc(a.file)}" data-choice="once" data-run="${esc(a.run_id)}" data-prof="${esc(a.profile)}" data-q="${esc(a.queue)}" data-b="${esc(a.baton)}">允許這一次</button>
+    <button class="btn-no" data-file="${esc(a.file)}" data-choice="deny" data-run="${esc(a.run_id)}" data-prof="${esc(a.profile)}" data-q="${esc(a.queue)}" data-b="${esc(a.baton)}">拒絕</button>
+    <span class="small" data-msg="${esc(a.file)}"></span></div>`}`;
+ return `<div class="approval-item${dead?" expired":""}">${body}</div>`;"""
+
+assert web.count(OLD_ITEM) == 1, f"item anchor count={web.count(OLD_ITEM)}"
+web = web.replace(OLD_ITEM, NEW_ITEM)
+print("ok: expired approval js")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK (web)")
+
+# ================================================================== expired approval core
+OLD_PEND = """            out.append({
+                "source": "pending", "file": f.name,
+                "queue": redact(x.get("queue", "")), "baton": redact(x.get("baton", "")),
+                "profile": redact(x.get("profile", "")), "run_id": x.get("run_id", ""),
+                "command": redact(x.get("command", "")),
+                "description": redact(x.get("description", "")),
+                "choices": choices or list(APPROVAL_CHOICES),
+                "requested": x.get("requested"), "host": x.get("host", ""),
+                "age": _dur(time.time() - x.get("requested", time.time())),
+                "baton_status": "waiting_approval", "needs_instruction": False,
+            })"""
+
+NEW_PEND = """            # Is the run that asked for this approval still alive? If not,
+            # the approval cannot be acted on and must not look live.
+            sf = STATE_DIR / f"{x.get('queue', '')}.state.json"
+            expired = st_pid_dead(sf) if sf.exists() else False
+            out.append({
+                "source": "pending", "file": f.name,
+                "queue": redact(x.get("queue", "")), "baton": redact(x.get("baton", "")),
+                "profile": redact(x.get("profile", "")), "run_id": x.get("run_id", ""),
+                "command": redact(x.get("command", "")),
+                "description": redact(x.get("description", "")),
+                "choices": [] if expired else (choices or list(APPROVAL_CHOICES)),
+                "requested": x.get("requested"), "host": x.get("host", ""),
+                "age": _dur(time.time() - x.get("requested", time.time())),
+                "baton_status": "expired" if expired else "waiting_approval",
+                "needs_instruction": False, "expired": expired,
+            })"""
+
+assert core.count(OLD_PEND) == 1, f"pend anchor count={core.count(OLD_PEND)}"
+core = core.replace(OLD_PEND, NEW_PEND)
+print("ok: pending expired")
+
+# the state-file source too
+OLD_STATE = """            out.append({
+                "source": "state", "file": sf.name,
+                "queue": redact(qname), "baton": redact(b.get("id", "")),
+                "profile": redact(b.get("profile", "")), "run_id": b.get("run_id", ""),
+                "command": redact(cmd),
+                "description": redact(ap.get("description", "") or b.get("note", "")),
+                "choices": list(APPROVAL_CHOICES) if cmd and st in ("waiting_approval", "waiting_owner") else [],
+                "requested": b.get("started"), "host": q.get("host", ""),
+                "age": _dur(time.time() - b.get("started", time.time())),
+                "baton_status": st, "needs_instruction": st in ("failed", "stuck"),
+            })"""
+
+NEW_STATE = """            # The state file survives the process. If the process is gone and
+            # the work is not done, this approval is dead - do not offer it.
+            dead = st_pid_dead(sf)
+            out.append({
+                "source": "state", "file": sf.name,
+                "queue": redact(qname), "baton": redact(b.get("id", "")),
+                "profile": redact(b.get("profile", "")), "run_id": b.get("run_id", ""),
+                "command": redact(cmd),
+                "description": redact(ap.get("description", "") or b.get("note", "")),
+                "choices": [] if dead else (list(APPROVAL_CHOICES) if cmd and st in ("waiting_approval", "waiting_owner") else []),
+                "requested": b.get("started"), "host": q.get("host", ""),
+                "age": _dur(time.time() - b.get("started", time.time())),
+                "baton_status": "expired" if dead else st,
+                "needs_instruction": st in ("failed", "stuck"), "expired": dead,
+            })"""
+
+assert core.count(OLD_STATE) == 1, f"state anchor count={core.count(OLD_STATE)}"
+core = core.replace(OLD_STATE, NEW_STATE)
+print("ok: state expired")
+
+compile(core, str(CORE), "exec")
+print("SYNTAX OK (core)")
+
+WEB.write_text(web, encoding="utf-8")
+CORE.write_text(core, encoding="utf-8")
+print("web written", len(web), "core written", len(core))

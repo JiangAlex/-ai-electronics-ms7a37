@@ -1,1 +1,33 @@
-IyBFUGFuZWxEYXRhVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuaVsOaNruexu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTUVUQWAgfCBzdHJpbmcgfCDln7rmnKzkv6Hmga8gfAp8IGBDQU5WQVNgIHwgc3RyaW5nIHwg55S75biD6YWN572uIHwKfCBgR1JPVVBgIHwgc3RyaW5nIHwg5YiG57uE5o6n5Yi2IHwKfCBgUE9MWWAgfCBzdHJpbmcgfCDlpJrovrnlvaIgfAp8IGBTVFJJTkdgIHwgc3RyaW5nIHwg5paH5a2XIHwKfCBgQVVYTElORWAgfCBzdHJpbmcgfCDovoXliqnnur8gfAp8IGBESU1FTlNJT05gIHwgc3RyaW5nIHwg5bC65a+45bel5YW36ZuGIHwKfCBgRUxFX1BMQUNFSE9MREVSYCB8IHN0cmluZyB8IOWNoOS9jeespiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wYW5lbC1kYXRhLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXBhbmVsLWRhdGEtdHlwZS5tZCkKCg==
+# EPanelDataType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+数据类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `META` | string | 基本信息 |
+| `CANVAS` | string | 画布配置 |
+| `GROUP` | string | 分组控制 |
+| `POLY` | string | 多边形 |
+| `STRING` | string | 文字 |
+| `AUXLINE` | string | 辅助线 |
+| `DIMENSION` | string | 尺寸工具集 |
+| `ELE_PLACEHOLDER` | string | 占位符 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-panel-data-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-panel-data-type.md)
+

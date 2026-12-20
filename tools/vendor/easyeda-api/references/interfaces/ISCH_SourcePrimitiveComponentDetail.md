@@ -1,1 +1,277 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwgaW50ZXJmYWNlCgrlmajku7bor6bnu4blsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2lnbmF0b3JdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuS9jeWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pcnJvcl0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpumVnOWDjwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BpbnNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFBpbkl0ZW1dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrlvJXohJrlsZ7mgKfliJfooagKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zu+5YWDIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvcGVydGllc10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBcW2tleTogc3RyaW5nXF06IHN0cmluZyBcfQoKPC90ZD48dGQ+CgrkuJrliqHlsZ7mgKfplK7lgLzooagKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbl0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5peL6L2s6KeS5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ViUGFydE5hbWVdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWkmiBQYXJ0IOWZqOS7tueahOmDqOS7tuagh+ivhgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumUmueCuSBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumUmueCuSBZIOWdkOaghwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXNpZ25hdG9yCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5kZXNpZ25hdG9yIHByb3BlcnR5CgrkvY3lj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yOiBzdHJpbmc7CmBgYAoKIyMjIG1pcnJvcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwubWlycm9yIHByb3BlcnR5CgrmmK/lkKbplZzlg48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaXJyb3I6IGJvb2xlYW47CmBgYAoKIyMjIHBpbnMKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50RGV0YWlsLnBpbnMgcHJvcGVydHkKCuW8leiEmuWxnuaAp+WIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbnM6IEFycmF5PElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbT47CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudERldGFpbC5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK5Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCgojIyMgcHJvcGVydGllcwoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwucHJvcGVydGllcyBwcm9wZXJ0eQoK5Lia5Yqh5bGe5oCn6ZSu5YC86KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvcGVydGllczogeyBba2V5OiBzdHJpbmddOiBzdHJpbmcgfTsKYGBgCgojIyMgcm90YXRpb24KCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50RGV0YWlsLnJvdGF0aW9uIHByb3BlcnR5Cgrml4vovazop5LluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbjogbnVtYmVyOwpgYGAKCiMjIyBzdWJwYXJ0bmFtZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwuc3ViUGFydE5hbWUgcHJvcGVydHkKCuWkmiBQYXJ0IOWZqOS7tueahOmDqOS7tuagh+ivhgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1YlBhcnROYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHgKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50RGV0YWlsLnggcHJvcGVydHkKCumUmueCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnREZXRhaWwueSBwcm9wZXJ0eQoK6ZSa54K5IFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# ISCH\_SourcePrimitiveComponentDetail interface
+
+器件详细属性
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentDetail
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+位号
+
+</td></tr>
+<tr><td>
+
+[mirror](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否镜像
+
+</td></tr>
+<tr><td>
+
+[pins](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourcePrimitiveComponentPinItem](./ISCH_SourcePrimitiveComponentPinItem.md)<!-- -->&gt;
+
+</td><td>
+
+引脚属性列表
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+<tr><td>
+
+[properties](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+\{ \[key: string\]: string \}
+
+</td><td>
+
+业务属性键值表
+
+</td></tr>
+<tr><td>
+
+[rotation](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+旋转角度
+
+</td></tr>
+<tr><td>
+
+[subPartName](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+多 Part 器件的部件标识
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+锚点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveComponentDetail.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+锚点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourcePrimitiveComponentDetail.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator: string;
+```
+
+### mirror
+
+# ISCH\_SourcePrimitiveComponentDetail.mirror property
+
+是否镜像
+
+## Signature
+
+```typescript
+mirror: boolean;
+```
+
+### pins
+
+# ISCH\_SourcePrimitiveComponentDetail.pins property
+
+引脚属性列表
+
+## Signature
+
+```typescript
+pins: Array<ISCH_SourcePrimitiveComponentPinItem>;
+```
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveComponentDetail.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### properties
+
+# ISCH\_SourcePrimitiveComponentDetail.properties property
+
+业务属性键值表
+
+## Signature
+
+```typescript
+properties: { [key: string]: string };
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentDetail.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### subpartname
+
+# ISCH\_SourcePrimitiveComponentDetail.subPartName property
+
+多 Part 器件的部件标识
+
+## Signature
+
+```typescript
+subPartName: string;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentDetail.x property
+
+锚点 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentDetail.y property
+
+锚点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

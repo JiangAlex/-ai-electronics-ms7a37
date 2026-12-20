@@ -1,1 +1,1166 @@
-IyBQQ0JcX0V2ZW50IGNsYXNzCgpQQ0IgJmFtcDsgZm9vdHByaW50IC8gZXZlbnQgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQQ0JfRXZlbnQKYGBgCgojIyBSZW1hcmtzCgpSZWdpc3RlciBhbiBldmVudCBjYWxsYmFjawoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FkZENyb3NzUHJvYmVTZWxlY3RFdmVudExpc3RlbmVyKGlkLCBjYWxsRm4pXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgY3Jvc3MtcHJvYmUgc2VsZWN0aW9uIGV2ZW50IGxpc3RlbmVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWRkSW1hZ2VFdmVudExpc3RlbmVyKGlkLCBjYWxsRm4pXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5paw5aKe5o+S5YWl5Zu+54mH5LqL5Lu255uR5ZCsCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWRkTW91c2VFdmVudExpc3RlbmVyKGlkLCBldmVudFR5cGUsIGNhbGxGbiwgb25seU9uY2UpXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgbW91c2UgZXZlbnQgbGlzdGVuZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClthZGROZXRFdmVudExpc3RlbmVyKGlkLCBldmVudFR5cGUsIGNhbGxGbiwgb25seU9uY2UpXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgbmV0IGV2ZW50IGxpc3RlbmVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWRkUHJpbWl0aXZlRXZlbnRMaXN0ZW5lcihpZCwgZXZlbnRUeXBlLCBjYWxsRm4sIG9ubHlPbmNlKV0oLi9QQ0JfRXZlbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEFkZCBhIHByaW1pdGl2ZSBldmVudCBsaXN0ZW5lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2FkZFJheVRyYWNlckVuZ2luZTNEVmlld0NhbWVyYUNoYW5nZUV2ZW50TGlzdGVuZXIoaWQsIGNhbGxGbiwgb25seU9uY2UpXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgcmF5IHRyYWNlciBlbmdpbmUgM0QgcHJldmlldyBjYW1lcmEgY2hhbmdlIChkcmFnZ2luZyB0aGUgM0QgbW9kZWwpIGV2ZW50IGxpc3RlbmVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWRkUmF5VHJhY2VyRW5naW5lM0RWaWV3Q2xpY2tNYXRlcmlhbEV2ZW50TGlzdGVuZXIoaWQsIGNhbGxGbiwgb25seU9uY2UpXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgcmF5IHRyYWNlciBlbmdpbmUgM0QgcHJldmlldyBtYXRlcmlhbCBjbGljayBldmVudCBsaXN0ZW5lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2FkZFJlYWxUaW1lRHJjUmVzdWx0RXZlbnRMaXN0ZW5lcihpZCwgZXZlbnRUeXBlLCBjYWxsRm4pXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQWRkIGEgcmVhbC10aW1lIERSQyByZXN1bHQgZXZlbnQgbGlzdGVuZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QoaWQpXSguL1BDQl9FdmVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpRdWVyeSB3aGV0aGVyIHRoZSBldmVudCBsaXN0ZW5lciBleGlzdHMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdmVFdmVudExpc3RlbmVyKGlkKV0oLi9QQ0JfRXZlbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVtb3ZlIEV2ZW50IGxpc3RlbmVyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBhZGRjcm9zc3Byb2Jlc2VsZWN0ZXZlbnRsaXN0ZW5lcgoKIyBQQ0JcX0V2ZW50LmFkZENyb3NzUHJvYmVTZWxlY3RFdmVudExpc3RlbmVyKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpBZGQgYSBjcm9zcy1wcm9iZSBzZWxlY3Rpb24gZXZlbnQgbGlzdGVuZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGRDcm9zc1Byb2JlU2VsZWN0RXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCgljYWxsRm46IChwcm9wczogYW55KSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElELCB1c2VkIHRvIHByZXZlbnQgZHVwbGljYXRlIGV2ZW50IHJlZ2lzdHJhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbEZuCgo8L3RkPjx0ZD4KCihwcm9wczogYW55KSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoKVGhlIGNhbGxiYWNrIGZ1bmN0aW9uIHRyaWdnZXJlZCB3aGVuIHRoZSBldmVudCBmaXJlcwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpOb3RlOiBUaGlzIEFQSSBpcyBvbmx5IHZhbGlkIGZvciBleHRlbnNpb25zLiBDYWxsaW5nIGl0IGluIGEgc3RhbmRhbG9uZSBzY3JpcHQgZW52aXJvbm1lbnQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i19jcm9zc19wcm9iZSc7CgovLyAxLiDms6jlhozkuqTlj4npgInmi6nkuovku7bnm5HlkKzvvIjlm57osIPlnKjnlKjmiLfmiafooYzkuqTlj4npgInkuK3ml7bop6blj5HvvIzmnKzkvovkuI3kvp3otZblrp7pmYXop6blj5HvvIkKZWRhLnBjYl9FdmVudC5hZGRDcm9zc1Byb2JlU2VsZWN0RXZlbnRMaXN0ZW5lcihsaXN0ZW5lcklkLCAocHJvcHMpID0+IHsKCWNvbnNvbGUubG9nKCdjcm9zc1Byb2JlU2VsZWN0OicsIEpTT04uc3RyaW5naWZ5KHByb3BzKSk7Cn0pOwoKLy8gMi4g5Zue6K+756Gu6K6k5rOo5YaM5oiQ5Yqf77yI5ZCMIGlkIOmHjeWkjeazqOWGjOS8muiiq+mYsumHjeacuuWItuW/veeVpe+8iQpjb25zdCByZWdpc3RlcmVkID0gZWRhLnBjYl9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZWdpc3RlcmVkOicsIHJlZ2lzdGVyZWQpOwoKLy8gMy4g5riF55CG55uR5ZCsCmNvbnN0IHJlbW92ZWQgPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkOicsIHJlbW92ZWQpOwpgYGAKCiMjIyBhZGRpbWFnZWV2ZW50bGlzdGVuZXIKCiMgUENCXF9FdmVudC5hZGRJbWFnZUV2ZW50TGlzdGVuZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4g5Li05pe25o6l5Y+j77yI5o+S5YWl5Zu+54mHIFBDQiDov4Hnp7vmiZPpgJrmtYHnqIvnlKjvvInvvJrnu5/kuIDkuovku7bmnLrliLbokL3lnLDlkI7mm7/mjaLvvIzor7flsL3lv6vov4Hnp7vvvIzli7/lnKjmlrDlip/og73kuK3nu6fnu63kvp3otZYKCuaWsOWinuaPkuWFpeWbvueJh+S6i+S7tuebkeWQrAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGFkZEltYWdlRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCgljYWxsRm46IChtZXNzYWdlOiB7IGZpbGU/OiBGaWxlOyBzb3VyY2U6ICd0b29sYmFyJyB8ICdwYXN0ZScgfSkgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCik6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrkuovku7YgSUTvvIznlKjkuo7pmLLmraLph43lpI3ms6jlhozvvIjlhoXpg6joh6rliqjliqDmianlsZUgdXVpZCDliY3nvIDvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgoobWVzc2FnZTogeyBmaWxlPzogRmlsZTsgc291cmNlOiAndG9vbGJhcicgXHwgJ3Bhc3RlJyB9KSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoK5LqL5Lu26Kem5Y+R5pe255qE5Zue6LCD77yM5o6l5pS2IHByby11aSDop6blj5HnmoTmlL7nva7lm77niYfor7fmsYIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5piv5ZCm5rOo5YaM5oiQ5YqfCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1CgojIyMgYWRkbW91c2VldmVudGxpc3RlbmVyCgojIFBDQlxfRXZlbnQuYWRkTW91c2VFdmVudExpc3RlbmVyKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpBZGQgYSBtb3VzZSBldmVudCBsaXN0ZW5lcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGFkZE1vdXNlRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCglldmVudFR5cGU6ICdhbGwnIHwgRVBDQl9Nb3VzZUV2ZW50VHlwZSwKCWNhbGxGbjogKAoJCWV2ZW50VHlwZTogRVBDQl9Nb3VzZUV2ZW50VHlwZSwKCQlwcm9wczogWwoJCQl7CgkJCQlwcmltaXRpdmVJZDogc3RyaW5nOwoJCQkJcHJpbWl0aXZlVHlwZTogRVBDQl9QcmltaXRpdmVUeXBlOwoJCQkJbmV0Pzogc3RyaW5nOwoJCQkJZGVzaWduYXRvcj86IHN0cmluZzsKCQkJCXBhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkPzogc3RyaW5nOwoJCQkJcGFyZW50Q29tcG9uZW50RGVzaWduYXRvcj86IHN0cmluZzsKCQkJfSwKCQldLAoJKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKCW9ubHlPbmNlPzogYm9vbGVhbiwKKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElELCB1c2VkIHRvIHByZXZlbnQgZHVwbGljYXRlIGV2ZW50IHJlZ2lzdHJhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZXZlbnRUeXBlCgo8L3RkPjx0ZD4KCidhbGwnIFx8IFtFUENCXF9Nb3VzZUV2ZW50VHlwZV0oLi4vZW51bXMvRVBDQl9Nb3VzZUV2ZW50VHlwZS5tZCkKCjwvdGQ+PHRkPgoKRXZlbnQgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbEZuCgo8L3RkPjx0ZD4KCihldmVudFR5cGU6IFtFUENCXF9Nb3VzZUV2ZW50VHlwZV0oLi4vZW51bXMvRVBDQl9Nb3VzZUV2ZW50VHlwZS5tZCk8IS0tIC0tPiwgcHJvcHM6IFxbeyBwcmltaXRpdmVJZDogc3RyaW5nOyBwcmltaXRpdmVUeXBlOiBbRVBDQlxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVUeXBlLm1kKTwhLS0gLS0+OyBuZXQ/OiBzdHJpbmc7IGRlc2lnbmF0b3I/OiBzdHJpbmc7IHBhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkPzogc3RyaW5nOyBwYXJlbnRDb21wb25lbnREZXNpZ25hdG9yPzogc3RyaW5nIH1cXSkgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KClRoZSBjYWxsYmFjayBmdW5jdGlvbiB0cmlnZ2VyZWQgd2hlbiB0aGUgZXZlbnQgZmlyZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9ubHlPbmNlCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdG8gbGlzdGVuIG9ubHkgb25jZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpOb3RlOiBUaGlzIEFQSSBpcyBvbmx5IHZhbGlkIGZvciBleHRlbnNpb25zLiBDYWxsaW5nIGl0IGluIGEgc3RhbmRhbG9uZSBzY3JpcHQgZW52aXJvbm1lbnQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i19tb3VzZV9ldmVudCc7CgovLyAxLiDms6jlhozpvKDmoIfkuovku7bnm5HlkKzvvIxldmVudFR5cGUg55SoICdhbGwnIOaOpeaUtuWFqOmDqOm8oOagh+S6i+S7tu+8jG9ubHlPbmNlIOS4uiBmYWxzZSDmjIHnu63nm5HlkKwKZWRhLnBjYl9FdmVudC5hZGRNb3VzZUV2ZW50TGlzdGVuZXIoCglsaXN0ZW5lcklkLAoJJ2FsbCcsCgkoZXZlbnRUeXBlLCBwcm9wcykgPT4gewoJCS8vIOWbnuiwg+WcqOeUqOaIt+eUu+W4g+aTjeS9nOaXtuinpuWPke+8m3Byb3BzIOaYr+WRveS4reWbvuWFg+eahOS/oeaBr+aVsOe7hAoJCWNvbnNvbGUubG9nKCdtb3VzZUV2ZW50OicsIGV2ZW50VHlwZSwgSlNPTi5zdHJpbmdpZnkocHJvcHMpKTsKCX0sCglmYWxzZQopOwoKLy8gMi4g5Zue6K+756Gu6K6k5rOo5YaM5oiQ5YqfCmNvbnN0IHJlZ2lzdGVyZWQgPSBlZGEucGNiX0V2ZW50LmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlZ2lzdGVyZWQ6JywgcmVnaXN0ZXJlZCk7CgovLyAzLiDmuIXnkIbnm5HlkKwKY29uc3QgcmVtb3ZlZCA9IGVkYS5wY2JfRXZlbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcihsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlbW92ZWQ6JywgcmVtb3ZlZCk7CmBgYAoKIyMjIGFkZG5ldGV2ZW50bGlzdGVuZXIKCiMgUENCXF9FdmVudC5hZGROZXRFdmVudExpc3RlbmVyKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpBZGQgYSBuZXQgZXZlbnQgbGlzdGVuZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGROZXRFdmVudExpc3RlbmVyKAoJaWQ6IHN0cmluZywKCWV2ZW50VHlwZTogJ2FsbCcgfCBFUENCX05ldEV2ZW50VHlwZSwKCWNhbGxGbjogKGV2ZW50VHlwZTogRVBDQl9OZXRFdmVudFR5cGUsIHByb3BzOiBbeyBuZXQ6IHN0cmluZyB9XSkgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCglvbmx5T25jZT86IGJvb2xlYW4sCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpFdmVudCBJRCwgdXNlZCB0byBwcmV2ZW50IGR1cGxpY2F0ZSBldmVudCByZWdpc3RyYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmV2ZW50VHlwZQoKPC90ZD48dGQ+CgonYWxsJyBcfCBbRVBDQlxfTmV0RXZlbnRUeXBlXSguLi9lbnVtcy9FUENCX05ldEV2ZW50VHlwZS5tZCkKCjwvdGQ+PHRkPgoKRXZlbnQgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbEZuCgo8L3RkPjx0ZD4KCihldmVudFR5cGU6IFtFUENCXF9OZXRFdmVudFR5cGVdKC4uL2VudW1zL0VQQ0JfTmV0RXZlbnRUeXBlLm1kKTwhLS0gLS0+LCBwcm9wczogXFt7IG5ldDogc3RyaW5nIH1cXSkgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KClRoZSBjYWxsYmFjayBmdW5jdGlvbiB0cmlnZ2VyZWQgd2hlbiB0aGUgZXZlbnQgZmlyZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9ubHlPbmNlCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdG8gbGlzdGVuIG9ubHkgb25jZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpOZXQgc2VsZWN0IGV2ZW50IG9ubHkKCjEuIFdoZW4gdGhlIG5ldCBvcHRpb24gaXMgc2VsZWN0ZWQgaW4gdGhlIGZpbHRlciBwYW5lbCBhbmQgYSBuZXQgaXMgc2VsZWN0ZWQgb24gdGhlIGNhbnZhcwoKMi4gV2hlbiBhIG5ldCBpcyBzZWxlY3RlZCBpbiBFbmdpbmVlcmluZyBEZXNpZ24gLTwhLS0gLS0+Jmd0OyBOZXRzCgp0aGUgZXZlbnQgd2lsbCBiZSB0cmlnZ2VyZWQKCk5vdGU6IFRoaXMgQVBJIGlzIG9ubHkgdmFsaWQgZm9yIGV4dGVuc2lvbnMuIENhbGxpbmcgaXQgaW4gYSBzdGFuZGFsb25lIHNjcmlwdCBlbnZpcm9ubWVudCB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0CmNvbnN0IGxpc3RlbmVySWQgPSAn5ZiJ56uL5Yib56S65L6LX25ldF9ldmVudCc7CgovLyAxLiDms6jlhoznvZHnu5zkuovku7bnm5HlkKzvvIxldmVudFR5cGUg55SoICdhbGwnIOaOpeaUtuWFqOmDqOe9kee7nOS6i+S7tgplZGEucGNiX0V2ZW50LmFkZE5ldEV2ZW50TGlzdGVuZXIoCglsaXN0ZW5lcklkLAoJJ2FsbCcsCgkoZXZlbnRUeXBlLCBwcm9wcykgPT4gewoJCS8vIOWbnuiwg+WcqOe9kee7nOmAieS4reWPmOWMluaXtuinpuWPke+8m3Byb3BzIOaYr+e9kee7nOS/oeaBr+aVsOe7hAoJCWNvbnNvbGUubG9nKCduZXRFdmVudDonLCBldmVudFR5cGUsIEpTT04uc3RyaW5naWZ5KHByb3BzKSk7Cgl9LAoJZmFsc2UKKTsKCi8vIDIuIOWbnuivu+ehruiupOazqOWGjOaIkOWKnwpjb25zdCByZWdpc3RlcmVkID0gZWRhLnBjYl9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZWdpc3RlcmVkOicsIHJlZ2lzdGVyZWQpOwoKLy8gMy4g5riF55CG55uR5ZCsCmNvbnN0IHJlbW92ZWQgPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkOicsIHJlbW92ZWQpOwpgYGAKCiMjIyBhZGRwcmltaXRpdmVldmVudGxpc3RlbmVyCgojIFBDQlxfRXZlbnQuYWRkUHJpbWl0aXZlRXZlbnRMaXN0ZW5lcigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQWRkIGEgcHJpbWl0aXZlIGV2ZW50IGxpc3RlbmVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkUHJpbWl0aXZlRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCglldmVudFR5cGU6ICdhbGwnIHwgRVBDQl9QcmltaXRpdmVFdmVudFR5cGUsCgljYWxsRm46ICgKCQlldmVudFR5cGU6IEVQQ0JfUHJpbWl0aXZlRXZlbnRUeXBlLAoJCXByb3BzOiBbCgkJCXsKCQkJCXByaW1pdGl2ZUlkOiBzdHJpbmc7CgkJCQlwcmltaXRpdmVUeXBlOiBFUENCX1ByaW1pdGl2ZVR5cGU7CgkJCQluZXQ/OiBzdHJpbmc7CgkJCQlkZXNpZ25hdG9yPzogc3RyaW5nOwoJCQkJcGFyZW50Q29tcG9uZW50UHJpbWl0aXZlSWQ/OiBzdHJpbmc7CgkJCQlwYXJlbnRDb21wb25lbnREZXNpZ25hdG9yPzogc3RyaW5nOwoJCQl9LAoJCV0sCgkpID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+LAoJb25seU9uY2U/OiBib29sZWFuLAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRXZlbnQgSUQsIHVzZWQgdG8gcHJldmVudCBkdXBsaWNhdGUgZXZlbnQgcmVnaXN0cmF0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpldmVudFR5cGUKCjwvdGQ+PHRkPgoKJ2FsbCcgXHwgW0VQQ0JcX1ByaW1pdGl2ZUV2ZW50VHlwZV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVFdmVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCkV2ZW50IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgooZXZlbnRUeXBlOiBbRVBDQlxfUHJpbWl0aXZlRXZlbnRUeXBlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZUV2ZW50VHlwZS5tZCk8IS0tIC0tPiwgcHJvcHM6IFxbeyBwcmltaXRpdmVJZDogc3RyaW5nOyBwcmltaXRpdmVUeXBlOiBbRVBDQlxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVUeXBlLm1kKTwhLS0gLS0+OyBuZXQ/OiBzdHJpbmc7IGRlc2lnbmF0b3I/OiBzdHJpbmc7IHBhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkPzogc3RyaW5nOyBwYXJlbnRDb21wb25lbnREZXNpZ25hdG9yPzogc3RyaW5nIH1cXSkgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KClRoZSBjYWxsYmFjayBmdW5jdGlvbiB0cmlnZ2VyZWQgd2hlbiB0aGUgZXZlbnQgZmlyZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9ubHlPbmNlCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdG8gbGlzdGVuIG9ubHkgb25jZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpOb3RlOiBUaGlzIEFQSSBpcyBvbmx5IHZhbGlkIGZvciBleHRlbnNpb25zLiBDYWxsaW5nIGl0IGluIGEgc3RhbmRhbG9uZSBzY3JpcHQgZW52aXJvbm1lbnQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i19wcmltaXRpdmVfZXZlbnQnOwpjb25zdCBldmVudHMgPSBbXTsKCi8vIDEuIOazqOWGjOWbvuWFg+S6i+S7tuebkeWQrO+8jGV2ZW50VHlwZSDnlKggJ2FsbCcg5o6l5pS25YWo6YOo5Zu+5YWD5LqL5Lu2CmVkYS5wY2JfRXZlbnQuYWRkUHJpbWl0aXZlRXZlbnRMaXN0ZW5lcigKCWxpc3RlbmVySWQsCgknYWxsJywKCShldmVudFR5cGUsIHByb3BzKSA9PiB7CgkJZXZlbnRzLnB1c2goeyBldmVudFR5cGUsIHByaW1pdGl2ZVR5cGU6IHByb3BzPy5bMF0/LnByaW1pdGl2ZVR5cGUgfSk7Cgl9LAoJZmFsc2UKKTsKCi8vIDIuIOWIm+W7uuS4gOS4qua1i+ivleeEiuebmO+8jOinpuWPkeWbvuWFgyBhZGQg5LqL5Lu2CmNvbnN0IHBhZCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUGFkLmNyZWF0ZSgxLCAnMScsIDUwMDAsIDMwMDAsIDAsIFsnRUxMSVBTRScsIDYwLCA2MF0sICcnLCBudWxsLCAwLCAwLCAwLCBmYWxzZSwgMCk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCA1MDApKTsKCi8vIDMuIOWIoOmZpOa1i+ivleeEiuebmO+8jOWGjeinpuWPkeS4gOasoeWbvuWFg+WIoOmZpOS6i+S7tu+8iOWQjOaXtua4heeQhua1i+ivleWbvuWFg++8iQphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5kZWxldGUoW3BhZC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpXSk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCA1MDApKTsKCi8vIDQuIOinguWvn+S4pOasoeaTjeS9nOWIhuWIq+inpuWPkeeahOS6i+S7tgpjb25zb2xlLmxvZygnZXZlbnRzOicsIEpTT04uc3RyaW5naWZ5KGV2ZW50cykpOwoKLy8gNS4g5riF55CG55uR5ZCsCmNvbnN0IHJlbW92ZWQgPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkOicsIHJlbW92ZWQpOwpgYGAKCiMjIyBhZGRyYXl0cmFjZXJlbmdpbmUzZHZpZXdjYW1lcmFjaGFuZ2VldmVudGxpc3RlbmVyCgojIFBDQlxfRXZlbnQuYWRkUmF5VHJhY2VyRW5naW5lM0RWaWV3Q2FtZXJhQ2hhbmdlRXZlbnRMaXN0ZW5lcigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQWRkIGEgcmF5IHRyYWNlciBlbmdpbmUgM0QgcHJldmlldyBjYW1lcmEgY2hhbmdlIChkcmFnZ2luZyB0aGUgM0QgbW9kZWwpIGV2ZW50IGxpc3RlbmVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkUmF5VHJhY2VyRW5naW5lM0RWaWV3Q2FtZXJhQ2hhbmdlRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCgljYWxsRm46IChwcm9wczogewoJCXBvc2l0aW9uOiB7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgfTsKCQlyb3RhdGlvbjogeyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIH07CgkJZm9jYWxMZW5ndGg6IG51bWJlcjsKCX0pID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+LAoJb25seU9uY2U/OiBib29sZWFuLAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgppZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRXZlbnQgSUQsIHVzZWQgdG8gcHJldmVudCBkdXBsaWNhdGUgZXZlbnQgcmVnaXN0cmF0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjYWxsRm4KCjwvdGQ+PHRkPgoKKHByb3BzOiB7IHBvc2l0aW9uOiB7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgfTsgcm90YXRpb246IHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHo6IG51bWJlciB9OyBmb2NhbExlbmd0aDogbnVtYmVyIH0pID0mZ3Q7IHZvaWQgXHwgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+CgpUaGUgY2FsbGJhY2sgZnVuY3Rpb24gdHJpZ2dlcmVkIHdoZW4gdGhlIGV2ZW50IGZpcmVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpvbmx5T25jZQoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIGxpc3RlbiBvbmx5IG9uY2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgaXMgb25seSB2YWxpZCBmb3IgZXh0ZW5zaW9ucy4gQ2FsbGluZyBpdCBpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGVudmlyb25tZW50IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i18zZF9jYW1lcmEnOwoKLy8gMS4g5rOo5YaM55u45py65Y+Y5Yqo55uR5ZCs77yI5Zue6LCD5ZyoIDNEIOmihOiniOaLluWKqOaXtuinpuWPke+8jOacrOS+i+S4jeS+nei1luWunumZheinpuWPke+8iQplZGEucGNiX0V2ZW50LmFkZFJheVRyYWNlckVuZ2luZTNEVmlld0NhbWVyYUNoYW5nZUV2ZW50TGlzdGVuZXIoCglsaXN0ZW5lcklkLAoJKHByb3BzKSA9PiB7CgkJY29uc29sZS5sb2coJ2NhbWVyYUNoYW5nZTonLCBKU09OLnN0cmluZ2lmeShwcm9wcykpOwoJfQopOwoKLy8gMi4g5Zue6K+756Gu6K6k5rOo5YaM5oiQ5YqfCmNvbnN0IHJlZ2lzdGVyZWQgPSBlZGEucGNiX0V2ZW50LmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlZ2lzdGVyZWQ6JywgcmVnaXN0ZXJlZCk7CgovLyAzLiDmuIXnkIbnm5HlkKwKY29uc3QgcmVtb3ZlZCA9IGVkYS5wY2JfRXZlbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcihsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlbW92ZWQ6JywgcmVtb3ZlZCk7CmBgYAoKIyMjIGFkZHJheXRyYWNlcmVuZ2luZTNkdmlld2NsaWNrbWF0ZXJpYWxldmVudGxpc3RlbmVyCgojIFBDQlxfRXZlbnQuYWRkUmF5VHJhY2VyRW5naW5lM0RWaWV3Q2xpY2tNYXRlcmlhbEV2ZW50TGlzdGVuZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkFkZCBhIHJheSB0cmFjZXIgZW5naW5lIDNEIHByZXZpZXcgbWF0ZXJpYWwgY2xpY2sgZXZlbnQgbGlzdGVuZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGRSYXlUcmFjZXJFbmdpbmUzRFZpZXdDbGlja01hdGVyaWFsRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCgljYWxsRm46IChwcm9wczogeyBtYXRlcmlhbElkOiBudW1iZXI7IG1hdGVyaWFsOiBhbnkgfSkgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCglvbmx5T25jZT86IGJvb2xlYW4sCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpFdmVudCBJRCwgdXNlZCB0byBwcmV2ZW50IGR1cGxpY2F0ZSBldmVudCByZWdpc3RyYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgoocHJvcHM6IHsgbWF0ZXJpYWxJZDogbnVtYmVyOyBtYXRlcmlhbDogYW55IH0pID0mZ3Q7IHZvaWQgXHwgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+CgpUaGUgY2FsbGJhY2sgZnVuY3Rpb24gdHJpZ2dlcmVkIHdoZW4gdGhlIGV2ZW50IGZpcmVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpvbmx5T25jZQoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIGxpc3RlbiBvbmx5IG9uY2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgaXMgb25seSB2YWxpZCBmb3IgZXh0ZW5zaW9ucy4gQ2FsbGluZyBpdCBpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGVudmlyb25tZW50IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i18zZF9tYXRlcmlhbCc7CgovLyAxLiDms6jlhozngrnlh7vmnZDotKjnm5HlkKzvvIjlm57osIPlnKggM0Qg6aKE6KeI54K55Ye75p2Q6LSo5pe26Kem5Y+R77yM5pys5L6L5LiN5L6d6LWW5a6e6ZmF6Kem5Y+R77yJCmVkYS5wY2JfRXZlbnQuYWRkUmF5VHJhY2VyRW5naW5lM0RWaWV3Q2xpY2tNYXRlcmlhbEV2ZW50TGlzdGVuZXIoCglsaXN0ZW5lcklkLAoJKHByb3BzKSA9PiB7CgkJY29uc29sZS5sb2coJ2NsaWNrTWF0ZXJpYWw6JywgSlNPTi5zdHJpbmdpZnkocHJvcHMpKTsKCX0KKTsKCi8vIDIuIOWbnuivu+ehruiupOazqOWGjOaIkOWKnwpjb25zdCByZWdpc3RlcmVkID0gZWRhLnBjYl9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZWdpc3RlcmVkOicsIHJlZ2lzdGVyZWQpOwoKLy8gMy4g5riF55CG55uR5ZCsCmNvbnN0IHJlbW92ZWQgPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkOicsIHJlbW92ZWQpOwpgYGAKCiMjIyBhZGRyZWFsdGltZWRyY3Jlc3VsdGV2ZW50bGlzdGVuZXIKCiMgUENCXF9FdmVudC5hZGRSZWFsVGltZURyY1Jlc3VsdEV2ZW50TGlzdGVuZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkFkZCBhIHJlYWwtdGltZSBEUkMgcmVzdWx0IGV2ZW50IGxpc3RlbmVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkUmVhbFRpbWVEcmNSZXN1bHRFdmVudExpc3RlbmVyKAoJaWQ6IHN0cmluZywKCWV2ZW50VHlwZTogJ2FsbCcsCgljYWxsRm46IChldmVudFR5cGU6IHVuZGVmaW5lZCwgcHJvcHM6IFt7IGRyY1Jlc3VsdDogYW55IH1dKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElELCB1c2VkIHRvIHByZXZlbnQgZHVwbGljYXRlIGV2ZW50IHJlZ2lzdHJhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZXZlbnRUeXBlCgo8L3RkPjx0ZD4KCidhbGwnCgo8L3RkPjx0ZD4KCkV2ZW50IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNhbGxGbgoKPC90ZD48dGQ+CgooZXZlbnRUeXBlOiB1bmRlZmluZWQsIHByb3BzOiBcW3sgZHJjUmVzdWx0OiBhbnkgfVxdKSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoKVGhlIGNhbGxiYWNrIGZ1bmN0aW9uIHRyaWdnZXJlZCB3aGVuIHRoZSBldmVudCBmaXJlcwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpOb3RlOiBUaGlzIEFQSSBpcyBvbmx5IHZhbGlkIGZvciBleHRlbnNpb25zLiBDYWxsaW5nIGl0IGluIGEgc3RhbmRhbG9uZSBzY3JpcHQgZW52aXJvbm1lbnQgd2lsbCBhbHdheXMgYHRocm93IEVycm9yYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i19kcmNfcmVzdWx0JzsKCi8vIDEuIOazqOWGjOWunuaXtiBEUkMg57uT5p6c55uR5ZCs77yMZXZlbnRUeXBlIOWbuuWumuS4uiAnYWxsJwplZGEucGNiX0V2ZW50LmFkZFJlYWxUaW1lRHJjUmVzdWx0RXZlbnRMaXN0ZW5lcigKCWxpc3RlbmVySWQsCgknYWxsJywKCShldmVudFR5cGUsIHByb3BzKSA9PiB7CgkJLy8g5Zue6LCD5Zyo5a6e5pe2IERSQyDmo4Dlh7rov53op4Tml7bop6blj5HvvJtwcm9wcyDmmK8gRFJDIOe7k+aenOaVsOe7hAoJCWNvbnNvbGUubG9nKCdkcmNSZXN1bHQ6JywgSlNPTi5zdHJpbmdpZnkocHJvcHMpKTsKCX0KKTsKCi8vIDIuIOWbnuivu+ehruiupOazqOWGjOaIkOWKnwpjb25zdCByZWdpc3RlcmVkID0gZWRhLnBjYl9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZWdpc3RlcmVkOicsIHJlZ2lzdGVyZWQpOwoKLy8gMy4g5riF55CG55uR5ZCsCmNvbnN0IHJlbW92ZWQgPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkOicsIHJlbW92ZWQpOwpgYGAKCiMjIyBpc2V2ZW50bGlzdGVuZXJhbHJlYWR5ZXhpc3QKCiMgUENCXF9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QoKSBtZXRob2QKClF1ZXJ5IHdoZXRoZXIgdGhlIGV2ZW50IGxpc3RlbmVyIGV4aXN0cwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChpZDogc3RyaW5nKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgdGhlIGV2ZW50IGxpc3RlbmVyIGV4aXN0cwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdApjb25zdCBsaXN0ZW5lcklkID0gJ+WYieeri+WIm+ekuuS+i19ldmVudF9leGlzdCc7CgovLyAxLiDms6jlhozliY3mn6Xor6LvvJrlupTkuLogZmFsc2UKY29uc3QgYmVmb3JlID0gZWRhLnBjYl9FdmVudC5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdiZWZvcmU6JywgYmVmb3JlKTsKCi8vIDIuIOazqOWGjOS4gOS4qum8oOagh+S6i+S7tuebkeWQrOS9vyBpZCDnlJ/mlYgKZWRhLnBjYl9FdmVudC5hZGRNb3VzZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCwgJ2FsbCcsICgpID0+IHt9LCBmYWxzZSk7CgovLyAzLiDms6jlhozlkI7mn6Xor6LvvJrlupTkuLogdHJ1ZQpjb25zdCBhZnRlciA9IGVkYS5wY2JfRXZlbnQuaXNFdmVudExpc3RlbmVyQWxyZWFkeUV4aXN0KGxpc3RlbmVySWQpOwpjb25zb2xlLmxvZygnYWZ0ZXI6JywgYWZ0ZXIpOwoKLy8gNC4g56e76Zmk5ZCO5p+l6K+i77ya5bqU5Zue5YiwIGZhbHNlCmVkYS5wY2JfRXZlbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcihsaXN0ZW5lcklkKTsKY29uc3QgYWZ0ZXJSZW1vdmUgPSBlZGEucGNiX0V2ZW50LmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ2FmdGVyUmVtb3ZlOicsIGFmdGVyUmVtb3ZlKTsKYGBgCgojIyMgcmVtb3ZlZXZlbnRsaXN0ZW5lcgoKIyBQQ0JcX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIoKSBtZXRob2QKClJlbW92ZSBFdmVudCBsaXN0ZW5lcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZUV2ZW50TGlzdGVuZXIoaWQ6IHN0cmluZyk6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpFdmVudCBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIFJlbW92ZSBTcGVjaWZ5IGV2ZW50IGxpc3RlbmVyCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0CmNvbnN0IGxpc3RlbmVySWQgPSAn5ZiJ56uL5Yib56S65L6LX2V2ZW50X3JlbW92ZSc7CgovLyAxLiDlhYjms6jlhozkuIDkuKrpvKDmoIfkuovku7bnm5HlkKzkvZzkuLrnp7vpmaTnm67moIcKZWRhLnBjYl9FdmVudC5hZGRNb3VzZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCwgJ2FsbCcsICgpID0+IHt9LCBmYWxzZSk7CmNvbnN0IHJlZ2lzdGVyZWQgPSBlZGEucGNiX0V2ZW50LmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlZ2lzdGVyZWQ6JywgcmVnaXN0ZXJlZCk7CgovLyAyLiDnp7vpmaTor6Xnm5HlkKwKY29uc3QgcmVtb3ZlZCA9IGVkYS5wY2JfRXZlbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcihsaXN0ZW5lcklkKTsKY29uc29sZS5sb2coJ3JlbW92ZWQ6JywgcmVtb3ZlZCk7CgovLyAzLiDlm57or7vnoa7orqTlt7LkuI3lrZjlnKgKY29uc3QgZXhpc3RBZnRlciA9IGVkYS5wY2JfRXZlbnQuaXNFdmVudExpc3RlbmVyQWxyZWFkeUV4aXN0KGxpc3RlbmVySWQpOwpjb25zb2xlLmxvZygnZXhpc3RBZnRlcjonLCBleGlzdEFmdGVyKTsKCi8vIDQuIOmHjeWkjeenu+mZpOWQjOS4gCBpZO+8mui/lOWbniBmYWxzZe+8iOacrOWwseacquazqOWGjO+8iQpjb25zdCByZW1vdmVkQWdhaW4gPSBlZGEucGNiX0V2ZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIobGlzdGVuZXJJZCk7CmNvbnNvbGUubG9nKCdyZW1vdmVkQWdhaW46JywgcmVtb3ZlZEFnYWluKTsKYGBgCg==
+# PCB\_Event class
+
+PCB &amp; footprint / event class
+
+## Signature
+
+```typescript
+class PCB_Event
+```
+
+## Remarks
+
+Register an event callback
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addCrossProbeSelectEventListener(id, callFn)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a cross-probe selection event listener
+
+</td></tr>
+<tr><td>
+
+[addImageEventListener(id, callFn)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 新增插入图片事件监听
+
+</td></tr>
+<tr><td>
+
+[addMouseEventListener(id, eventType, callFn, onlyOnce)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a mouse event listener
+
+</td></tr>
+<tr><td>
+
+[addNetEventListener(id, eventType, callFn, onlyOnce)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a net event listener
+
+</td></tr>
+<tr><td>
+
+[addPrimitiveEventListener(id, eventType, callFn, onlyOnce)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a primitive event listener
+
+</td></tr>
+<tr><td>
+
+[addRayTracerEngine3DViewCameraChangeEventListener(id, callFn, onlyOnce)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a ray tracer engine 3D preview camera change (dragging the 3D model) event listener
+
+</td></tr>
+<tr><td>
+
+[addRayTracerEngine3DViewClickMaterialEventListener(id, callFn, onlyOnce)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a ray tracer engine 3D preview material click event listener
+
+</td></tr>
+<tr><td>
+
+[addRealTimeDrcResultEventListener(id, eventType, callFn)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Add a real-time DRC result event listener
+
+</td></tr>
+<tr><td>
+
+[isEventListenerAlreadyExist(id)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+Query whether the event listener exists
+
+</td></tr>
+<tr><td>
+
+[removeEventListener(id)](./PCB_Event.md)
+
+</td><td>
+
+</td><td>
+
+Remove Event listener
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### addcrossprobeselecteventlistener
+
+# PCB\_Event.addCrossProbeSelectEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a cross-probe selection event listener
+
+## Signature
+
+```typescript
+function addCrossProbeSelectEventListener(
+	id: string,
+	callFn: (props: any) => void | Promise<void>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(props: any) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_cross_probe';
+
+// 1. 注册交叉选择事件监听（回调在用户执行交叉选中时触发，本例不依赖实际触发）
+eda.pcb_Event.addCrossProbeSelectEventListener(listenerId, (props) => {
+	console.log('crossProbeSelect:', JSON.stringify(props));
+});
+
+// 2. 回读确认注册成功（同 id 重复注册会被防重机制忽略）
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addimageeventlistener
+
+# PCB\_Event.addImageEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口（插入图片 PCB 迁移打通流程用）：统一事件机制落地后替换，请尽快迁移，勿在新功能中继续依赖
+
+新增插入图片事件监听
+
+## Signature
+
+```typescript
+function addImageEventListener(
+	id: string,
+	callFn: (message: { file?: File; source: 'toolbar' | 'paste' }) => void | Promise<void>,
+): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+事件 ID，用于防止重复注册（内部自动加扩展 uuid 前缀）
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(message: { file?: File; source: 'toolbar' \| 'paste' }) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+事件触发时的回调，接收 pro-ui 触发的放置图片请求
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+是否注册成功
+
+## Remarks
+
+ADD since EDA v5
+
+### addmouseeventlistener
+
+# PCB\_Event.addMouseEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a mouse event listener
+
+## Signature
+
+```typescript
+function addMouseEventListener(
+	id: string,
+	eventType: 'all' | EPCB_MouseEventType,
+	callFn: (
+		eventType: EPCB_MouseEventType,
+		props: [
+			{
+				primitiveId: string;
+				primitiveType: EPCB_PrimitiveType;
+				net?: string;
+				designator?: string;
+				parentComponentPrimitiveId?: string;
+				parentComponentDesignator?: string;
+			},
+		],
+	) => void | Promise<void>,
+	onlyOnce?: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+eventType
+
+</td><td>
+
+'all' \| [EPCB\_MouseEventType](../enums/EPCB_MouseEventType.md)
+
+</td><td>
+
+Event type
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(eventType: [EPCB\_MouseEventType](../enums/EPCB_MouseEventType.md)<!-- -->, props: \[{ primitiveId: string; primitiveType: [EPCB\_PrimitiveType](../enums/EPCB_PrimitiveType.md)<!-- -->; net?: string; designator?: string; parentComponentPrimitiveId?: string; parentComponentDesignator?: string }\]) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to listen only once
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_mouse_event';
+
+// 1. 注册鼠标事件监听，eventType 用 'all' 接收全部鼠标事件，onlyOnce 为 false 持续监听
+eda.pcb_Event.addMouseEventListener(
+	listenerId,
+	'all',
+	(eventType, props) => {
+		// 回调在用户画布操作时触发；props 是命中图元的信息数组
+		console.log('mouseEvent:', eventType, JSON.stringify(props));
+	},
+	false
+);
+
+// 2. 回读确认注册成功
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addneteventlistener
+
+# PCB\_Event.addNetEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a net event listener
+
+## Signature
+
+```typescript
+function addNetEventListener(
+	id: string,
+	eventType: 'all' | EPCB_NetEventType,
+	callFn: (eventType: EPCB_NetEventType, props: [{ net: string }]) => void | Promise<void>,
+	onlyOnce?: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+eventType
+
+</td><td>
+
+'all' \| [EPCB\_NetEventType](../enums/EPCB_NetEventType.md)
+
+</td><td>
+
+Event type
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(eventType: [EPCB\_NetEventType](../enums/EPCB_NetEventType.md)<!-- -->, props: \[{ net: string }\]) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to listen only once
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Net select event only
+
+1. When the net option is selected in the filter panel and a net is selected on the canvas
+
+2. When a net is selected in Engineering Design -<!-- -->&gt; Nets
+
+the event will be triggered
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_net_event';
+
+// 1. 注册网络事件监听，eventType 用 'all' 接收全部网络事件
+eda.pcb_Event.addNetEventListener(
+	listenerId,
+	'all',
+	(eventType, props) => {
+		// 回调在网络选中变化时触发；props 是网络信息数组
+		console.log('netEvent:', eventType, JSON.stringify(props));
+	},
+	false
+);
+
+// 2. 回读确认注册成功
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addprimitiveeventlistener
+
+# PCB\_Event.addPrimitiveEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a primitive event listener
+
+## Signature
+
+```typescript
+function addPrimitiveEventListener(
+	id: string,
+	eventType: 'all' | EPCB_PrimitiveEventType,
+	callFn: (
+		eventType: EPCB_PrimitiveEventType,
+		props: [
+			{
+				primitiveId: string;
+				primitiveType: EPCB_PrimitiveType;
+				net?: string;
+				designator?: string;
+				parentComponentPrimitiveId?: string;
+				parentComponentDesignator?: string;
+			},
+		],
+	) => void | Promise<void>,
+	onlyOnce?: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+eventType
+
+</td><td>
+
+'all' \| [EPCB\_PrimitiveEventType](../enums/EPCB_PrimitiveEventType.md)
+
+</td><td>
+
+Event type
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(eventType: [EPCB\_PrimitiveEventType](../enums/EPCB_PrimitiveEventType.md)<!-- -->, props: \[{ primitiveId: string; primitiveType: [EPCB\_PrimitiveType](../enums/EPCB_PrimitiveType.md)<!-- -->; net?: string; designator?: string; parentComponentPrimitiveId?: string; parentComponentDesignator?: string }\]) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to listen only once
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_primitive_event';
+const events = [];
+
+// 1. 注册图元事件监听，eventType 用 'all' 接收全部图元事件
+eda.pcb_Event.addPrimitiveEventListener(
+	listenerId,
+	'all',
+	(eventType, props) => {
+		events.push({ eventType, primitiveType: props?.[0]?.primitiveType });
+	},
+	false
+);
+
+// 2. 创建一个测试焊盘，触发图元 add 事件
+const pad = await eda.pcb_PrimitivePad.create(1, '1', 5000, 3000, 0, ['ELLIPSE', 60, 60], '', null, 0, 0, 0, false, 0);
+await new Promise(r => setTimeout(r, 500));
+
+// 3. 删除测试焊盘，再触发一次图元删除事件（同时清理测试图元）
+await eda.pcb_PrimitivePad.delete([pad.getState_PrimitiveId()]);
+await new Promise(r => setTimeout(r, 500));
+
+// 4. 观察两次操作分别触发的事件
+console.log('events:', JSON.stringify(events));
+
+// 5. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addraytracerengine3dviewcamerachangeeventlistener
+
+# PCB\_Event.addRayTracerEngine3DViewCameraChangeEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a ray tracer engine 3D preview camera change (dragging the 3D model) event listener
+
+## Signature
+
+```typescript
+function addRayTracerEngine3DViewCameraChangeEventListener(
+	id: string,
+	callFn: (props: {
+		position: { x: number; y: number; z: number };
+		rotation: { x: number; y: number; z: number };
+		focalLength: number;
+	}) => void | Promise<void>,
+	onlyOnce?: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(props: { position: { x: number; y: number; z: number }; rotation: { x: number; y: number; z: number }; focalLength: number }) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to listen only once
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error` ADD since EDA v4
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_3d_camera';
+
+// 1. 注册相机变动监听（回调在 3D 预览拖动时触发，本例不依赖实际触发）
+eda.pcb_Event.addRayTracerEngine3DViewCameraChangeEventListener(
+	listenerId,
+	(props) => {
+		console.log('cameraChange:', JSON.stringify(props));
+	}
+);
+
+// 2. 回读确认注册成功
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addraytracerengine3dviewclickmaterialeventlistener
+
+# PCB\_Event.addRayTracerEngine3DViewClickMaterialEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a ray tracer engine 3D preview material click event listener
+
+## Signature
+
+```typescript
+function addRayTracerEngine3DViewClickMaterialEventListener(
+	id: string,
+	callFn: (props: { materialId: number; material: any }) => void | Promise<void>,
+	onlyOnce?: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(props: { materialId: number; material: any }) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to listen only once
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error` ADD since EDA v4
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_3d_material';
+
+// 1. 注册点击材质监听（回调在 3D 预览点击材质时触发，本例不依赖实际触发）
+eda.pcb_Event.addRayTracerEngine3DViewClickMaterialEventListener(
+	listenerId,
+	(props) => {
+		console.log('clickMaterial:', JSON.stringify(props));
+	}
+);
+
+// 2. 回读确认注册成功
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### addrealtimedrcresulteventlistener
+
+# PCB\_Event.addRealTimeDrcResultEventListener() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Add a real-time DRC result event listener
+
+## Signature
+
+```typescript
+function addRealTimeDrcResultEventListener(
+	id: string,
+	eventType: 'all',
+	callFn: (eventType: undefined, props: [{ drcResult: any }]) => void | Promise<void>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+eventType
+
+</td><td>
+
+'all'
+
+</td><td>
+
+Event type
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(eventType: undefined, props: \[{ drcResult: any }\]) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_drc_result';
+
+// 1. 注册实时 DRC 结果监听，eventType 固定为 'all'
+eda.pcb_Event.addRealTimeDrcResultEventListener(
+	listenerId,
+	'all',
+	(eventType, props) => {
+		// 回调在实时 DRC 检出违规时触发；props 是 DRC 结果数组
+		console.log('drcResult:', JSON.stringify(props));
+	}
+);
+
+// 2. 回读确认注册成功
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 3. 清理监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+```
+
+### iseventlisteneralreadyexist
+
+# PCB\_Event.isEventListenerAlreadyExist() method
+
+Query whether the event listener exists
+
+## Signature
+
+```typescript
+function isEventListenerAlreadyExist(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the event listener exists
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_event_exist';
+
+// 1. 注册前查询：应为 false
+const before = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('before:', before);
+
+// 2. 注册一个鼠标事件监听使 id 生效
+eda.pcb_Event.addMouseEventListener(listenerId, 'all', () => {}, false);
+
+// 3. 注册后查询：应为 true
+const after = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('after:', after);
+
+// 4. 移除后查询：应回到 false
+eda.pcb_Event.removeEventListener(listenerId);
+const afterRemove = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('afterRemove:', afterRemove);
+```
+
+### removeeventlistener
+
+# PCB\_Event.removeEventListener() method
+
+Remove Event listener
+
+## Signature
+
+```typescript
+function removeEventListener(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether Remove Specify event listener
+
+## Example
+
+```javascript
+const listenerId = '嘉立创示例_event_remove';
+
+// 1. 先注册一个鼠标事件监听作为移除目标
+eda.pcb_Event.addMouseEventListener(listenerId, 'all', () => {}, false);
+const registered = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('registered:', registered);
+
+// 2. 移除该监听
+const removed = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removed:', removed);
+
+// 3. 回读确认已不存在
+const existAfter = eda.pcb_Event.isEventListenerAlreadyExist(listenerId);
+console.log('existAfter:', existAfter);
+
+// 4. 重复移除同一 id：返回 false（本就未注册）
+const removedAgain = eda.pcb_Event.removeEventListener(listenerId);
+console.log('removedAgain:', removedAgain);
+```

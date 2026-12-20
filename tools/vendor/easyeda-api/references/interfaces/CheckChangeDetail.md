@@ -1,1 +1,88 @@
-IyBDaGVja0NoYW5nZURldGFpbCBpbnRlcmZhY2UKCuWLvumAieWPmOabtOivpuaDhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBDaGVja0NoYW5nZURldGFpbApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbcm93P10oLi9DaGVja0NoYW5nZURldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBhbnkmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnm7jlhbPooYzmlbDmja4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0cmlnZ2VyXSguL0NoZWNrQ2hhbmdlRGV0YWlsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidyb3dzVXBkYXRlJyBcfCAnY2hlY2tMaXN0VXBkYXRlJyBcfCAndXNlcicKCjwvdGQ+PHRkPgoK5Y+Y5pu05p2l5rqQCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHJvdwoKIyBDaGVja0NoYW5nZURldGFpbC5yb3cgcHJvcGVydHkKCuebuOWFs+ihjOaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdz86IFJlY29yZDxzdHJpbmcsIGFueT47CmBgYAoKIyMjIHRyaWdnZXIKCiMgQ2hlY2tDaGFuZ2VEZXRhaWwudHJpZ2dlciBwcm9wZXJ0eQoK5Y+Y5pu05p2l5rqQCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJpZ2dlcjogJ3Jvd3NVcGRhdGUnIHwgJ2NoZWNrTGlzdFVwZGF0ZScgfCAndXNlcic7CmBgYAo=
+# CheckChangeDetail interface
+
+勾选变更详情
+
+## Signature
+
+```typescript
+interface CheckChangeDetail
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[row?](./CheckChangeDetail.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, any&gt;
+
+</td><td>
+
+_(Optional)_ 相关行数据
+
+</td></tr>
+<tr><td>
+
+[trigger](./CheckChangeDetail.md)
+
+</td><td>
+
+</td><td>
+
+'rowsUpdate' \| 'checkListUpdate' \| 'user'
+
+</td><td>
+
+变更来源
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### row
+
+# CheckChangeDetail.row property
+
+相关行数据
+
+## Signature
+
+```typescript
+row?: Record<string, any>;
+```
+
+### trigger
+
+# CheckChangeDetail.trigger property
+
+变更来源
+
+## Signature
+
+```typescript
+trigger: 'rowsUpdate' | 'checkListUpdate' | 'user';
+```

@@ -1,1 +1,79 @@
-IyDnlKLlk4HpnIDmsYLojYnnqL8gdjAuMSDigJQgRVNQMzItUzMg5aSa5Yqf6IO95qKd56K85o6D5o+P5Zmo77yI6Ieq56CU56Gs6auU77yJCgrlsI3mh4npl5zljaHvvJpHMO+8iOeUouWTgemcgOaxguiIh+imj+agvO+8iQrlu7rnq4vml6XmnJ/vvJoyMDI2LTEyLTA3CuS9nOiAhe+8mkVsZWN0cm9uaWNzIFBN77yIQUkg6I2J56i/77yJCueLgOaFi++8mioq6I2J56i/77yM562J5b6F6ICB6ZeG5Zue6KaGIFEx4oCTUTEyIOW+jOWNh+eJiCB2MC4yKioKCj4g5pys5paH5Lu254K6IEFJIOiNieeov+OAguaJgOacieOAjOS6i+WvpuS+hua6kOOAjeashOS9jeeahOehrOmrlOWPg+aVuOeahuW8leiHquaXouaciemfjOmrlOWwiOahiCBgL2hvbWUvYWxleF9jaGlhbmcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvYO+8iOWUr+iugOWPg+iAg++8ie+8jOmdnuacrCBBSSDoh6rooYzmn6XorYkgRGF0YXNoZWV044CCCj4g5Yeh5piv5pysIEFJIOacquWPluW+l+S4gOaJiyBEYXRhc2hlZXQg5Y6f5paH5L2Q6K2J6ICF77yM5LiA5b6L5qiZ44CM5pyq6amX6K2J44CN44CCCgotLS0KCiMjIDEuIOWwiOahiOiDjOaZrwoK5pei5pyJ6Z+M6auU5bCI5qGI77yIUGxhdGZvcm1JTyAvIEVTUDMyLVMz77yJ5bey6LeR6YCa5a6M5pW05Yqf6IO977yM5L2G56Gs6auU55uu5YmN5L6d6LO0Kirlvq7pm6ogV2F2ZXNoYXJlIOmWi+eZvOadvyoq77yIRVNQMzItUzMtVG91Y2gtTENELTIg6IiHIEVTUDMyLVMzLUxDRC0yLjgg5YWp56iu54mI5pys77yJ44CCCuacrOWwiOahiOebruaome+8muaKiuWKn+iDveiQveWIsCoq6Ieq56CUIFBDQiArIOiHqueglOapn+aniyoq77yM5oiQ54K65Y+v6YeP55Si55qE55Si5ZOB44CCCgojIyAyLiDnlKLlk4HlrprkvY3vvIjlvoXogIHpl4bnorroqo3vvIkKCuaJi+aMgeW8j+WkmuWKn+iDveaineeivOaOg+aPj+WZqO+8jOmFjSAyLjQiIFRGVCDoiIflpJbmjqUgUUwzMzAxTCDmjoPmj4/mqKHntYTvvIzlj6/pgbjnm7jmqZ/mop3norzovqjorZjjgIIKCiMjIDMuIOWKn+iDvemcgOaxgu+8iEZS77yJCgp8IOe3qOiZnyB8IOmcgOaxgiB8IOS+hua6kCB8CnwtLS18LS0tfC0tLXwKfCBGUi0wMSB8IOaOg+aPjyAxRC8yRCDmop3norzvvIhRTDMzMDFMIOaooee1hO+8jFVBUlQgOTYwMCA4TjHvvIkgfCDpn4zpq5QgUkVBRE1FIHwKfCBGUi0wMiB8IOebuOapn+WNs+aZguino+eivCBRUu+8iHF1aXJj77yJ6IiHIDFE77yI6Ieq6KO9IGxpbmUtc2NhbiDop6PnorzlmajvvIkgfCDpn4zpq5QgUkVBRE1FIHwKfCBGUi0wMyB8IOS9juino+aekOW6puaomeexpOiHquWLleWIhyBTVkdBIDgwMMOXNjAwIOWWruW8teeyvuinoyB8IOmfjOmrlCBUT0RP77yI5bey5a6a5qGI5pa55qGIIDEoYinvvIkgfAp8IEZSLTA0IHwg5Zub56iu5o6D5o+P5qih5byP77ya5p+l6KmiIC8g6Ly45YWlKEJMRSBISUQpIC8g6Ly45YWlKE1RVFQpIC8g55uk6bueIHwg6Z+M6auUIG1lbW9yeS5tZCB8CnwgRlItMDUgfCBCTEUgSElEIOeEoee3muaineeivOanje+8iOijnee9ruWQjSBTb2Z0U25haWzvvIxVUyBsYXlvdXQgKyBFbnRlci9UYWIvTm9uZe+8iSB8IOmfjOmrlCBtZW1vcnkubWQgfAp8IEZSLTA2IHwgTVFUVCDmn6XoqaLlgInnrqHlvoznq6/jgIHpoa/npLrlk4HpoIXos4foqIogfCDpn4zpq5QgUkVBRE1FIHwKfCBGUi0wNyB8IFdpRmkg5pa357ea5pmCIFNEIOWNoeaaq+WtmO+8jOaBouW+qemAo+e3muiHquWLleWQjOatpSB8IOmfjOmrlCBSRUFETUUgfAp8IEZSLTA4IHwg5q+P5pel5bel5L2c5pel6KqMIGAvbG9nX1lZWVktTU0tREQuanNvbmDvvIhOVFAg5pmC6ZaT5oiz77yJIHwg6Z+M6auUIFJFQURNRSB8CnwgRlItMDkgfCDmi43nhafkuIrlgrMgc2VydmVyIOWBmiBBSSBPQ1Ig6Ieq5YuV5aGr5ZauIHwg6Z+M6auUIFJFQURNRSB8CnwgRlItMTAgfCAyNDDDlzMyMCBURlQgKyBMVkdM77yM5Lit6Iux5paHIGkxOG4g5Zau6Y2177yIQk9PVO+8ieWwjuiIqiB8IOmfjOmrlCBSRUFETUUgfAp8IEZSLTExIHwg5o6D5o+P6aCB5YGc55So55yB6Zu76K6K5pqXIHwg6Z+M6auUIFRPRE8gfAoKIyMgNC4g56Gs6auU6ZyA5rGC77yISFLvvInigJQg5bmz5Y+wCgp8IOe3qOiZnyB8IOmcgOaxgiB8IOS+hua6kCB8CnwtLS18LS0tfC0tLXwKfCBIUi0wMSB8IE1DVe+8mkVTUDMyLVMzUjjvvIwxNk1CIEZsYXNo77yMOE1CIE9jdGFsIFBTUkFNIHwg6Z+M6auUIFJFQURNRe+8iOWei+iZn+S+huiHqiBXYXZlc2hhcmUg5p2/77yM6Z2e5pysIEFJIOmpl+itie+8iSB8CnwgSFItMDIgfCDmjoPmj4/mqKHntYTvvJpRTDMzMDFM77yMVFRMLTIzMiBVQVJU77yMOTYwMCA4TjHvvIzos4fmlpnku6UgQ1IoMHgwRCkg57WQ5bC+IHwg6Z+M6auUIG1lbW9yeS5tZCB8CnwgSFItMDMgfCBUUklHIOS9jumbu+W5s+inuOeZvO+8jOWWruasoeiugOeivOacgOmVtyA1IHMgfCDpn4zpq5QgbWVtb3J5Lm1kIHwKfCBIUi0wNCB8IOmhr+ekuu+8mjI0MMOXMzIwIFNQSSBURlTvvIhTVDc3ODkg57O777yJIHwg6Z+M6auUIFJFQURNRSB8CnwgSFItMDUgfCDnm7jmqZ/vvJpPVjU2NDAgNU1Q77yIUkdCNTY177yJ77yMQUYg54mI5pSv5o+0IFZDTSDlsI3nhKbvvIjlg4UgVG91Y2gtTENELTIg54mI5pys77yJIHwg6Z+M6auUIFJFQURNRSB8CnwgSFItMDYgfCDlhLLlrZjvvJpNaWNyb1NEIHwg6Z+M6auUIFJFQURNRSB8CnwgSFItMDcgfCBJTVUgUU1JODY1OCBAIEkyQyAweDZC77ybbGNkMjgg54mI5Y+m5pyJIFBDRjg1MDYzIFJUQyBAIDB4NTEgfCDpn4zpq5QgUkVBRE1FIHwKfCBIUi0wOCB8IOeEoee3mu+8mldpRmkgMi40R0h6ICsgQkxFIDUuMO+8iOWWruS4gCByYWRpb++8jEJMRSDmnJ/plpPmmqvlgZwgV2lGaS9NUVRU77yJIHwg6Z+M6auUIFJFQURNRSB8CnwgSFItMDkgfCDovLjlhaXvvJpCT09UIGJ1dHRvbiAoR1BJTzApIOWWrumNteWwjuiIqu+8m0NTVDgxNkQg6Ke45o6nICoq56Gs6auU5LiN6YCa77yM5LiN5o6h55SoKiogfCDpn4zpq5QgbWVtb3J5Lm1k77yI5a+m5ris57WQ6KuW77yJIHwKfCBIUi0xMCB8IOS+m+mbu++8mumLsOmbu+axoOWFheaUvumbu++8iOmWi+eZvOadv+WFp+W7uu+8ie+8jEFEQyDph4/muKwgR1BJTzUobGNkMikvR1BJTzgobGNkMjgp77yM6Z+M6auU5pyq6K6A5Y+WIHwg6Z+M6auUIFJFQURNRSB8CgojIyA1LiDlt7Lnn6Xnoazpq5TorbDpoYzvvIjoh6rnoJQgUENCIOW/hemgiOino+axuu+8iQoKfCDnt6jomZ8gfCDorbDpoYwgfCDorYnmk5ogfCDlvbHpn78gfAp8LS0tfC0tLXwtLS18LS0tfAp8IElTLTAxIHwgUUwzMzAxTCDkvpvpm7sgNVYgdnMg5omL5YaKIDMuM1Yg6KGd56qBIHwgbWVtb3J5Lm1kOjI5NC8zNTIvMjU1NyB8IEdQSU8g6ICQ5aOTIOKGkiDpnIDmupbkvY3ovYnmj5sv5YiG5aOTIHwKfCBJUy0wMiB8IFFMMzMwMUwg5Ye65bug54K6IFVTQi1ISUQg6Ly45Ye677yM6aCI5YWI5o6D6Kit5a6a56K85YiHIFRUTC0yMzIg5qih5byPIHwgUkVBRE1FIOehrOmrlOihqCB8IOWHuuW7oOa1geeoi+mcgOWvq+WFpSBTT1AgfAp8IElTLTAzIHwgTENEIOiIhyBTRCDlhbHnlKggU1BJIGJ1c++8iOWDhSBDUyDkuI3lkIzvvIkgfCDpn4zpq5QgUkVBRE1FIHwg6aC75a+s6IiHIHB1bGwtdXAg5L2I5bGAIHwKfCBJUy0wNCB8IFRvdWNoIOiIhyBJTVUg5YWx55SoIEkyQyBidXMgfCDpn4zpq5QgUkVBRE1FIHwg5ZCM5LiKIHwKfCBJUy0wNSB8IOWvpua4rOaooee1hCBUWCDngrogMy4zViDmupbkvY3vvIgjMTQx77yJIHwgbWVtb3J5Lm1kOjI1MTQgfCDoiIcgSVMtMDEg5L2155yL77yM6ZyA6ICB6ZeG56K66KqN6YeP5ris5qKd5Lu2IHwKfCBJUy0wNiB8IExDRC0yLjgg6Zu75rqQ6Y6W5a2YIEdQSU8377yMVVNCIOS+m+mbu+S6pue2k+atpOi3r+W+kSB8IG1lbW9yeS5tZDozNTggfCDoh6rnoJTmnb/pnIDph43mlrDoqK3oqIjpm7vmupDnrZbnlaUgfAp8IElTLTA3IHwgR1BJTzE5LzIwIOS/neeVmSBVU0IgT1RH77yMR1BJTzI2LTMyIOS/neeVmSBPY3RhbCBQU1JBTSB8IOmfjOmrlCBSRUFETUUgfCDpgbggcGluIOaZguemgei4qSB8CgojIyA2LiDlvoXnorroqo3kuovpoIXvvIhRMeKAk1ExNO+8ieKAlCDpmLvmk4sgRzAKCuips+imi+WQjOebrumMhCBgcXVlc3Rpb25zX3YwLjJfMjAyNjEyMDcubWRg77yIdjAuMSDniYjmnInoqqTmpI3lt7LkvZzlu6LvvInjgIIK6Zi75pOLIEcwIOeahOmXnOmNtemhjOebru+8mioqUTHvvIjnoazpq5Tnr4TlnI3vvInjgIFRMu+8iOWwjeaHieeJiOacrO+8ieOAgVEz77yIUENCIOWujOaVtOW6pu+8ieOAgVE477yI5L6b6Zu757O757Wx77yJKirjgIIKCiMjIDcuIOmdnuWKn+iDvemcgOaxgu+8iOiNieeov++8jOW+heiAgemXhueiuuiqje+8iQoKfCDnt6jomZ8gfCDpoIXnm64gfCDlu7rorbDlgLwgfCDni4DmhYsgfAp8LS0tfC0tLXwtLS18LS0tfAp8IE5GUi0wMSB8IOS9nOalrea6q+W6piB8IDDigJM0MCDCsEMgfCDmnKrpqZforYkgfAp8IE5GUi0wMiB8IOmbu+axoOe6jOiIqiB8IOW+heWumue+qSB8IOacqumpl+itiSB8CnwgTkZSLTAzIHwg6Ziy5rC06Ziy5aG1IHwg5b6F5a6a576pIHwg5pyq6amX6K2JIHwKfCBORlItMDQgfCDot4zokL0gfCDlvoXlrprnvqkgfCDmnKrpqZforYkgfAp8IE5GUi0wNSB8IEJPTSDmiJDmnKzkuIrpmZAgfCDlvoXogIHpl4blrprnvqkgfCDmnKrpqZforYkgfAp8IE5GUi0wNiB8IOebruaomemHj+eUouaVuOmHjyB8IOW+heiAgemXhuWumue+qSB8IOacqumpl+itiSB8Cg==
+# 產品需求草稿 v0.1 — ESP32-S3 多功能條碼掃描器（自研硬體）
+
+對應關卡：G0（產品需求與規格）
+建立日期：2026-12-07
+作者：Electronics PM（AI 草稿）
+狀態：**草稿，等待老闆回覆 Q1–Q12 後升版 v0.2**
+
+> 本文件為 AI 草稿。所有「事實來源」欄位的硬體參數皆引自既有韌體專案 `/home/alex_chiang/projects/esp32s3-barcode-scanner/`（唯讀參考），非本 AI 自行查證 Datasheet。
+> 凡是本 AI 未取得一手 Datasheet 原文佐證者，一律標「未驗證」。
+
+---
+
+## 1. 專案背景
+
+既有韌體專案（PlatformIO / ESP32-S3）已跑通完整功能，但硬體目前依賴**微雪 Waveshare 開發板**（ESP32-S3-Touch-LCD-2 與 ESP32-S3-LCD-2.8 兩種版本）。
+本專案目標：把功能落到**自研 PCB + 自研機構**，成為可量產的產品。
+
+## 2. 產品定位（待老闆確認）
+
+手持式多功能條碼掃描器，配 2.4" TFT 與外接 QL3301L 掃描模組，可選相機條碼辨識。
+
+## 3. 功能需求（FR）
+
+| 編號 | 需求 | 來源 |
+|---|---|---|
+| FR-01 | 掃描 1D/2D 條碼（QL3301L 模組，UART 9600 8N1） | 韌體 README |
+| FR-02 | 相機即時解碼 QR（quirc）與 1D（自製 line-scan 解碼器） | 韌體 README |
+| FR-03 | 低解析度標籤自動切 SVGA 800×600 單張精解 | 韌體 TODO（已定案方案 1(b)） |
+| FR-04 | 四種掃描模式：查詢 / 輸入(BLE HID) / 輸入(MQTT) / 盤點 | 韌體 memory.md |
+| FR-05 | BLE HID 無線條碼槍（裝置名 SoftSnail，US layout + Enter/Tab/None） | 韌體 memory.md |
+| FR-06 | MQTT 查詢倉管後端、顯示品項資訊 | 韌體 README |
+| FR-07 | WiFi 斷線時 SD 卡暫存，恢復連線自動同步 | 韌體 README |
+| FR-08 | 每日工作日誌 `/log_YYYY-MM-DD.json`（NTP 時間戳） | 韌體 README |
+| FR-09 | 拍照上傳 server 做 AI OCR 自動填單 | 韌體 README |
+| FR-10 | 240×320 TFT + LVGL，中英文 i18n 單鍵（BOOT）導航 | 韌體 README |
+| FR-11 | 掃描頁停用省電變暗 | 韌體 TODO |
+
+## 4. 硬體需求（HR）— 平台
+
+| 編號 | 需求 | 來源 |
+|---|---|---|
+| HR-01 | MCU：ESP32-S3R8，16MB Flash，8MB Octal PSRAM | 韌體 README（型號來自 Waveshare 板，非本 AI 驗證） |
+| HR-02 | 掃描模組：QL3301L，TTL-232 UART，9600 8N1，資料以 CR(0x0D) 結尾 | 韌體 memory.md |
+| HR-03 | TRIG 低電平觸發，單次讀碼最長 5 s | 韌體 memory.md |
+| HR-04 | 顯示：240×320 SPI TFT（ST7789 系） | 韌體 README |
+| HR-05 | 相機：OV5640 5MP（RGB565），AF 版支援 VCM 對焦（僅 Touch-LCD-2 版本） | 韌體 README |
+| HR-06 | 儲存：MicroSD | 韌體 README |
+| HR-07 | IMU QMI8658 @ I2C 0x6B；lcd28 版另有 PCF85063 RTC @ 0x51 | 韌體 README |
+| HR-08 | 無線：WiFi 2.4GHz + BLE 5.0（單一 radio，BLE 期間暫停 WiFi/MQTT） | 韌體 README |
+| HR-09 | 輸入：BOOT button (GPIO0) 單鍵導航；CST816D 觸控 **硬體不通，不採用** | 韌體 memory.md（實測結論） |
+| HR-10 | 供電：鋰電池充放電（開發板內建），ADC 量測 GPIO5(lcd2)/GPIO8(lcd28)，韌體未讀取 | 韌體 README |
+
+## 5. 已知硬體議題（自研 PCB 必須解決）
+
+| 編號 | 議題 | 證據 | 影響 |
+|---|---|---|---|
+| IS-01 | QL3301L 供電 5V vs 手冊 3.3V 衝突 | memory.md:294/352/2557 | GPIO 耐壓 → 需準位轉換/分壓 |
+| IS-02 | QL3301L 出廠為 USB-HID 輸出，須先掃設定碼切 TTL-232 模式 | README 硬體表 | 出廠流程需寫入 SOP |
+| IS-03 | LCD 與 SD 共用 SPI bus（僅 CS 不同） | 韌體 README | 頻寬與 pull-up 佈局 |
+| IS-04 | Touch 與 IMU 共用 I2C bus | 韌體 README | 同上 |
+| IS-05 | 實測模組 TX 為 3.3V 準位（#141） | memory.md:2514 | 與 IS-01 併看，需老闆確認量測條件 |
+| IS-06 | LCD-2.8 電源鎖存 GPIO7，USB 供電亦經此路徑 | memory.md:358 | 自研板需重新設計電源策略 |
+| IS-07 | GPIO19/20 保留 USB OTG，GPIO26-32 保留 Octal PSRAM | 韌體 README | 選 pin 時禁踩 |
+
+## 6. 待確認事項（Q1–Q14）— 阻擋 G0
+
+詳見同目錄 `questions_v0.2_20261207.md`（v0.1 版有誤植已作廢）。
+阻擋 G0 的關鍵題目：**Q1（硬體範圍）、Q2（對應版本）、Q3（PCB 完整度）、Q8（供電系統）**。
+
+## 7. 非功能需求（草稿，待老闆確認）
+
+| 編號 | 項目 | 建議值 | 狀態 |
+|---|---|---|---|
+| NFR-01 | 作業溫度 | 0–40 °C | 未驗證 |
+| NFR-02 | 電池續航 | 待定義 | 未驗證 |
+| NFR-03 | 防水防塵 | 待定義 | 未驗證 |
+| NFR-04 | 跌落 | 待定義 | 未驗證 |
+| NFR-05 | BOM 成本上限 | 待老闆定義 | 未驗證 |
+| NFR-06 | 目標量產數量 | 待老闆定義 | 未驗證 |

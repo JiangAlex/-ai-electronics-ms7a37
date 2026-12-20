@@ -1,1 +1,49 @@
-IyBUUGNiWE5ldHNHcm91cAoKPiDov5Tlm54gW0ZPT1RQUklOVCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCgojIyDlrprkuYkKCnhOZXQg57uECgrjgJDogZTliqjlop7liKDCt+W/hemhu+aIkOe7hOaTjeS9nOOAkVhfTkVUX0dST1VQIOS4juWFtue7hOWGheeahCBYX05FVCDmmK8qKuWQjOS4gOeUn+WRveWRqOacnyoq77yaCioq5paw5aKe57uE5pe25b+F6aG75LiA5bm25YaZ5Ye657uE5YaF55qEIFhfTkVU77yb5Yig6ZmkIFhfTkVUX0dST1VQIOaXtuW/hemhu+aKiue7hOWGheaJgOaciSBYX05FVCDkuIDlubbliKDpmaQqKgrvvIjnu4TlhoUgeE5ldCDmuIXnqbrlkI7miY3og73liKDnu4TvvInvvIzlkKbliJnnlZnkuIvmgqznqbrnmoQgWF9ORVTjgIIKCuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirmlbDnu4TkuLIqKiBgWyJYX05FVF9HUk9VUCIsIOe7hOWQjV1g77yM5Lik5q615ZCE5pyJ5ZCr5LmJ77yI6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp77yJ77yaCioq56ysIDEg5q61KiogYCJYX05FVF9HUk9VUCJgIOaYr+WbuuWumuWJjee8gO+8myoq56ysIDIg5q61KirmmK8qKui/meS4qiB4TmV0IOe7hOeahOWQjeWtlyoq77yMCuWNs+eUqOaIt+WcqOW3peeoi+mHjOe7mei/meS4gOe7hOe9kee7nOi1t+eahOWQjeWtl++8iOWxnuaAp+mdouadv+S4iuWPr+aUueeahOmCo+S4quaWh+acrO+8jCoq5LiN5piv5Lu75L2V6KGM55qEIGlkKirvvInjgIIK5a6D5p2l6Ieq5pys57G75Z6L55qE5a2X5q61IGBncm91cHNOYW1lYO+8jOS9hioq5YaZ55uY5pe2IGBncm91cHNOYW1lYCDkvJrku47ovb3ojbfph4zliKDmjokqKu+8iOWPquWtmOWcqOS6jiBpZO+8ie+8jAror7vnm5jml7blho3ku44gaWQg6L+Y5Y6f77yb5omA5Lul5pys6aG155qE6L296I235a2X5q616KGo6YeMKirnnIvkuI3liLDlroPvvIzkuI3opoHku6XkuLrmmK/mvI/lhpkqKu+8iOWQjOaXj+eahOW9kuS4gOWMluingSBbVFBjYlhOZXRzXSguL3hfbmV0Lm1kKe+8ieOAggrmlbDnu4TkuLLmmK8qKumUruW8jyBpZCoq77yI6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp77yJ44CCCgo+IGBAZG9jVHlwZWAgLyBgQHByaW1pdGl2ZVR5cGVgIOWGmeWcqOmdnuWvvOWHuuexu+WeiyBgVEJhc2VYTmV0c0dyb3VwYCDkuIrvvIzlr7nlpJbmmrTpnLLnmoTlhoXlrZjnsbvlnovmmK8gYFRQY2JYTmV0c0dyb3VwYOOAguacrOmhteeahOWtl+auteS4jiBKU09OIFNjaGVtYSDmj4/ov7DnmoTmmK8qKue6v+agvOW8jyoq77yI5Lul5qCH562+5omA5Zyo57G75Z6LIGBUQmFzZVhOZXRzR3JvdXBgIOS4uuWHhu+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG5ldExlbmd0aFBoeXNpYyB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOe9kee7nOmVv+W6puinhOWImSAtLS0g5a+55bqU57uE55qEIHwKfCBuZXRMZW5ndGhUb2xlcmFuY2VQaHlzaWNzIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg572R57uc6ZW/5bqm5YWs5beu6KeE5YiZIC0tLSDlr7nlupTnu4TnmoQgfAp8IHRhcmdldE5ldCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOebruagh+e9kee7nCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1iYXNlLXgtbmV0cy1ncm91cC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG5ldExlbmd0aFBoeXNpY2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuZXRMZW5ndGhUb2xlcmFuY2VQaHlzaWNzYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRhcmdldE5ldGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9GT09UUFJJTlQvdC1wY2IteC1uZXRzLWdyb3VwLm1kKQoK
+# TPcbXNetsGroup
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+xNet 组
+
+【联动增删·必须成组操作】X_NET_GROUP 与其组内的 X_NET 是**同一生命周期**：
+**新增组时必须一并写出组内的 X_NET；删除 X_NET_GROUP 时必须把组内所有 X_NET 一并删除**
+（组内 xNet 清空后才能删组），否则留下悬空的 X_NET。
+
+【外层数据id构造】id 是**数组串** `["X_NET_GROUP", 组名]`，两段各有含义（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：
+**第 1 段** `"X_NET_GROUP"` 是固定前缀；**第 2 段**是**这个 xNet 组的名字**，
+即用户在工程里给这一组网络起的名字（属性面板上可改的那个文本，**不是任何行的 id**）。
+它来自本类型的字段 `groupsName`，但**写盘时 `groupsName` 会从载荷里删掉**（只存在于 id），
+读盘时再从 id 还原；所以本页的载荷字段表里**看不到它，不要以为是漏写**（同族的归一化见 [TPcbXNets](./x_net.md)）。
+数组串是**键式 id**（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）。
+
+> `@docType` / `@primitiveType` 写在非导出类型 `TBaseXNetsGroup` 上，对外暴露的内存类型是 `TPcbXNetsGroup`。本页的字段与 JSON Schema 描述的是**线格式**（以标签所在类型 `TBaseXNetsGroup` 为准）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| netLengthPhysic | `string` | ✓ | - | 网络长度规则 --- 对应组的 |
+| netLengthTolerancePhysics | `string` | ✓ | - | 网络长度公差规则 --- 对应组的 |
+| targetNet | `string` | ✓ | - | 目标网络 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-base-x-nets-group.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `netLengthPhysic`: 必需字段 |
+| required | ERROR | `netLengthTolerancePhysics`: 必需字段 |
+| required | ERROR | `targetNet`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-pcb-x-nets-group.md)
+

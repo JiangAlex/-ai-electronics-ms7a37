@@ -1,1 +1,29 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJpZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWUr+S4gOagh+ivhiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAic3Ryb2tlV2lkdGgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmj4/ovrnnur/lrr3vvJowIOS4uuS4jeaPj+i+ue+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAiZmlsbCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuWhq+WFhSIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgInBhdGgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLloavlhYXnu5Pmnpzova7lu5PvvJrmlbDnu4TnmoTmr4/kuKrlhYPntKDmmK8qKuS4gOadoeeLrOeri+eahOWNleWkmui+ueW9oioq77yIYFRQY2JTaW5nbGVQb2x5Z29uYO+8ie+8jOWQhOWFg+e0oOW5tuWIl+WtmOWcqOOAgVxuKirkuI3mmK8qKuOAjOWklui9ruW7kyArIOWGhea0nuOAjeeahOW1jOWll+e7k+aehO+8iOatpOWkhOaVsOe7hOWPquacieS4gOWxgu+8ieOAglxuXG7imqDvuI8gKirmraTlpITkuI3kvJrlh7rnjrAgYFtcIlJcIiwg4oCmXWAg55+p5b2i5b2i5oCBKirvvIjkuI4gYFRQY2JQb3VyLnBhdGhgIOetieS4jeWQjO+8ieOAglxu5pys5a2X5q6155SxIGBnZXRQb2x5Z29uc1BhdGhgIOS6p+WHuu+8jOivpeWHveaVsOWPquS6pyBgQ0lSQ0xFYCDmiJbmjIfku6Tluo/liJfvvJtcbuWkmui+ueW9ouino+aekOWPquS6p+WHuiBgWydDSVJDTEUnLCDigKZdYO+8jOWFqOaWh+aXoOS7u+S9lSBgJ1InYCDkuqflh7rngrnjgIIqKuS4jeimgeeFpyBgVFBjYlBvdXJgXG7nmoTmlofmoaPnu5nov5nph4zlhpkgUiDlvaLmgIHjgIIqKiIsCiAgICAgICJ0eXBlIjogImFycmF5IgogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgImlkIiwKICAgICJzdHJva2VXaWR0aCIsCiAgICAiZmlsbCIsCiAgICAicGF0aCIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLopobpk5zloavlhYXnu5PmnpwiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "唯一标识",
+      "type": "string"
+    },
+    "strokeWidth": {
+      "description": "描边线宽：0 为不描边（mil）",
+      "type": "number"
+    },
+    "fill": {
+      "description": "是否填充",
+      "type": "boolean"
+    },
+    "path": {
+      "description": "填充结果轮廓：数组的每个元素是**一条独立的单多边形**（`TPcbSinglePolygon`），各元素并列存在、\n**不是**「外轮廓 + 内洞」的嵌套结构（此处数组只有一层）。\n\n⚠️ **此处不会出现 `[\"R\", …]` 矩形形态**（与 `TPcbPour.path` 等不同）。\n本字段由 `getPolygonsPath` 产出，该函数只产 `CIRCLE` 或指令序列；\n多边形解析只产出 `['CIRCLE', …]`，全文无任何 `'R'` 产出点。**不要照 `TPcbPour`\n的文档给这里写 R 形态。**",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "strokeWidth",
+    "fill",
+    "path"
+  ],
+  "description": "覆铜填充结果"
+}

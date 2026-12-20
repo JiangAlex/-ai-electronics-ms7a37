@@ -1,1 +1,115 @@
-IyBJU0NIXF9FeHBvcnREb2N1bWVudFNpemUgaW50ZXJmYWNlCgrlr7zlh7rmlofmoaPlsLrlr7gKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9FeHBvcnREb2N1bWVudFNpemUKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodF0oLi9JU0NIX0V4cG9ydERvY3VtZW50U2l6ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK6auY5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5pdF0oLi9JU0NIX0V4cG9ydERvY3VtZW50U2l6ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNZU1xfVW5pdC5JTkNIXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0Lk1JTExJTUVURVJdKC4uL2VudW1zL0VTWVNfVW5pdC5tZCkKCjwvdGQ+PHRkPgoK5Y2V5L2NCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGhdKC4vSVNDSF9FeHBvcnREb2N1bWVudFNpemUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWuveW6pgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWlnaHQKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRTaXplLmhlaWdodCBwcm9wZXJ0eQoK6auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIHVuaXQKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRTaXplLnVuaXQgcHJvcGVydHkKCuWNleS9jQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVuaXQ6IEVTWVNfVW5pdC5JTkNIIHwgRVNZU19Vbml0Lk1JTExJTUVURVI7CmBgYAoKIyMjIHdpZHRoCgojIElTQ0hcX0V4cG9ydERvY3VtZW50U2l6ZS53aWR0aCBwcm9wZXJ0eQoK5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg6IG51bWJlcjsKYGBgCg==
+# ISCH\_ExportDocumentSize interface
+
+导出文档尺寸
+
+## Signature
+
+```typescript
+interface ISCH_ExportDocumentSize
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./ISCH_ExportDocumentSize.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+高度
+
+</td></tr>
+<tr><td>
+
+[unit](./ISCH_ExportDocumentSize.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_Unit.INCH](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MILLIMETER](../enums/ESYS_Unit.md)
+
+</td><td>
+
+单位
+
+</td></tr>
+<tr><td>
+
+[width](./ISCH_ExportDocumentSize.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+宽度
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# ISCH\_ExportDocumentSize.height property
+
+高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### unit
+
+# ISCH\_ExportDocumentSize.unit property
+
+单位
+
+## Signature
+
+```typescript
+unit: ESYS_Unit.INCH | ESYS_Unit.MILLIMETER;
+```
+
+### width
+
+# ISCH\_ExportDocumentSize.width property
+
+宽度
+
+## Signature
+
+```typescript
+width: number;
+```

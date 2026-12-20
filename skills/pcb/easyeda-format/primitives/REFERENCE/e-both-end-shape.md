@@ -1,1 +1,33 @@
-IyBFQm90aEVuZFNoYXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5oqY57q/5Lik56uv55qE54K555qE5b2i54q2CgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBOT05FYCB8IHN0cmluZyB8IOaXoCB8CnwgYEFSUk9XYCB8IHN0cmluZyB8IOeureWktCB8CnwgYFNPTElEX0FSUk9XYCB8IHN0cmluZyB8IOWunuW/g+eureWktCB8CnwgYFRBSUxgIHwgc3RyaW5nIHwg5bC+5be0IHwKfCBgU09MSURfVEFJTGAgfCBzdHJpbmcgfCDnh5XlsL7nrq3lpLQgfAp8IGBDSVJDTEVgIHwgc3RyaW5nIHwg5ZyG5b2iIHwKfCBgU1FVQVJFYCB8IHN0cmluZyB8IOaWueW9oiB8CnwgYFJIT01CVVNgIHwgc3RyaW5nIHwg6I+x5b2iIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWJvdGgtZW5kLXNoYXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1ib3RoLWVuZC1zaGFwZS5tZCkKCg==
+# EBothEndShape
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+折线两端的点的形状
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NONE` | string | 无 |
+| `ARROW` | string | 箭头 |
+| `SOLID_ARROW` | string | 实心箭头 |
+| `TAIL` | string | 尾巴 |
+| `SOLID_TAIL` | string | 燕尾箭头 |
+| `CIRCLE` | string | 圆形 |
+| `SQUARE` | string | 方形 |
+| `RHOMBUS` | string | 菱形 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-both-end-shape.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-both-end-shape.md)
+

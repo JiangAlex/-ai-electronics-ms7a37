@@ -1,1 +1,123 @@
-IyBJU0NIXF9Eb2N1bWVudEF1dG9MYXlvdXRPcHRpb25zIGludGVyZmFjZQoK6Ieq5Yqo5biD5bGA5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfRG9jdW1lbnRBdXRvTGF5b3V0T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuS4jeS8oOWFpeaXtuWvueaJgOacieWZqOS7tui/m+ihjOiHquWKqOW4g+WxgAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkZXNpZ25hdG9yRGV2aWNlVHlwZU1hcD9dKC4vSVNDSF9Eb2N1bWVudEF1dG9MYXlvdXRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsICdyZXNpc3RvcicgXHwgJ2NhcGFjaXRvcicgXHwgJ2luZHVjdGl2ZScgXHwgJ2Rpb2RlJyBcfCAndHJpb2RlJyBcfCAnb3NjaWxsYXRvcicgXHwgJ2NoaXAnIFx8ICdvdGhlckRldmljZScmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkvY3lj7fliLDlmajku7bnsbvlnovnmoTmmKDlsIQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXRsaXN0P10oLi9JU0NIX0RvY3VtZW50QXV0b0xheW91dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyBjb21wb25lbnQ6IFJlY29yZCZsdDtzdHJpbmcsIHsgcGluSW5mb01hcDogUmVjb3JkJmx0O3N0cmluZywgeyBuYW1lOiBzdHJpbmc7IG51bWJlcjogc3RyaW5nOyBuZXQ6IHN0cmluZzsgcHJvcHM6IHsgJ1BpbiBOdW1iZXInOiBzdHJpbmcgfSB9Jmd0OyB9Jmd0OyB9Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHooajmupAKCue7k+aehOS4uiBgY29tcG9uZW50YCDihpIg5Zmo5Lu25ZSv5LiAIElEIOKGkiDlvJXohJrkv6Hmga8gYHBpbkluZm9NYXBgPCEtLSAtLT7vvJrlvJXohJrlkI3np7DjgIHnvJblj7fjgIHmiYDov57nvZHnu5zkuI4gYFBpbiBOdW1iZXJgIOWxnuaApwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRzP10oLi9JU0NIX0RvY3VtZW50QXV0b0xheW91dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y+C5LiO6Ieq5Yqo5biD5bGA55qE5a+56LGhIFVVSUQg5YiX6KGoCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRlc2lnbmF0b3JkZXZpY2V0eXBlbWFwCgojIElTQ0hcX0RvY3VtZW50QXV0b0xheW91dE9wdGlvbnMuZGVzaWduYXRvckRldmljZVR5cGVNYXAgcHJvcGVydHkKCuS9jeWPt+WIsOWZqOS7tuexu+Wei+eahOaYoOWwhAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2lnbmF0b3JEZXZpY2VUeXBlTWFwPzogUmVjb3JkPHN0cmluZywgJ3Jlc2lzdG9yJyB8ICdjYXBhY2l0b3InIHwgJ2luZHVjdGl2ZScgfCAnZGlvZGUnIHwgJ3RyaW9kZScgfCAnb3NjaWxsYXRvcicgfCAnY2hpcCcgfCAnb3RoZXJEZXZpY2UnPjsKYGBgCgojIyMgbmV0bGlzdAoKIyBJU0NIXF9Eb2N1bWVudEF1dG9MYXlvdXRPcHRpb25zLm5ldGxpc3QgcHJvcGVydHkKCue9keihqOa6kAoK57uT5p6E5Li6IGBjb21wb25lbnRgIOKGkiDlmajku7bllK/kuIAgSUQg4oaSIOW8leiEmuS/oeaBryBgcGluSW5mb01hcGA8IS0tIC0tPu+8muW8leiEmuWQjeensOOAgee8luWPt+OAgeaJgOi/nue9kee7nOS4jiBgUGluIE51bWJlcmAg5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0bGlzdD86IHsgY29tcG9uZW50OiBSZWNvcmQ8c3RyaW5nLCB7IHBpbkluZm9NYXA6IFJlY29yZDxzdHJpbmcsIHsgbmFtZTogc3RyaW5nOyBudW1iZXI6IHN0cmluZzsgbmV0OiBzdHJpbmc7IHByb3BzOiB7ICdQaW4gTnVtYmVyJzogc3RyaW5nIH0gfT4gfT4gfTsKYGBgCgojIyMgdXVpZHMKCiMgSVNDSFxfRG9jdW1lbnRBdXRvTGF5b3V0T3B0aW9ucy51dWlkcyBwcm9wZXJ0eQoK5Y+C5LiO6Ieq5Yqo5biD5bGA55qE5a+56LGhIFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZHM/OiBBcnJheTxzdHJpbmc+OwpgYGAK
+# ISCH\_DocumentAutoLayoutOptions interface
+
+自动布局参数
+
+## Signature
+
+```typescript
+interface ISCH_DocumentAutoLayoutOptions
+```
+
+## Remarks
+
+不传入时对所有器件进行自动布局
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designatorDeviceTypeMap?](./ISCH_DocumentAutoLayoutOptions.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, 'resistor' \| 'capacitor' \| 'inductive' \| 'diode' \| 'triode' \| 'oscillator' \| 'chip' \| 'otherDevice'&gt;
+
+</td><td>
+
+_(Optional)_ 位号到器件类型的映射
+
+</td></tr>
+<tr><td>
+
+[netlist?](./ISCH_DocumentAutoLayoutOptions.md)
+
+</td><td>
+
+</td><td>
+
+{ component: Record&lt;string, { pinInfoMap: Record&lt;string, { name: string; number: string; net: string; props: { 'Pin Number': string } }&gt; }&gt; }
+
+</td><td>
+
+_(Optional)_ 网表源
+
+结构为 `component` → 器件唯一 ID → 引脚信息 `pinInfoMap`<!-- -->：引脚名称、编号、所连网络与 `Pin Number` 属性
+
+</td></tr>
+<tr><td>
+
+[uuids?](./ISCH_DocumentAutoLayoutOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 参与自动布局的对象 UUID 列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designatordevicetypemap
+
+# ISCH\_DocumentAutoLayoutOptions.designatorDeviceTypeMap property
+
+位号到器件类型的映射
+
+## Signature
+
+```typescript
+designatorDeviceTypeMap?: Record<string, 'resistor' | 'capacitor' | 'inductive' | 'diode' | 'triode' | 'oscillator' | 'chip' | 'otherDevice'>;
+```
+
+### netlist
+
+# ISCH\_DocumentAutoLayoutOptions.netlist property
+
+网表源
+
+结构为 `component` → 器件唯一 ID → 引脚信息 `pinInfoMap`<!-- -->：引脚名称、编号、所连网络与 `Pin Number` 属性
+
+## Signature
+
+```typescript
+netlist?: { component: Record<string, { pinInfoMap: Record<string, { name: string; number: string; net: string; props: { 'Pin Number': string } }> }> };
+```
+
+### uuids
+
+# ISCH\_DocumentAutoLayoutOptions.uuids property
+
+参与自动布局的对象 UUID 列表
+
+## Signature
+
+```typescript
+uuids?: Array<string>;
+```

@@ -1,1 +1,155 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRQaW4gY2xhc3MKCkRldmljZSBwaW4gcHJpbWl0aXZlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgSVNDSF9QcmltaXRpdmVDb21wb25lbnRQaW4gZXh0ZW5kcyBJU0NIX1ByaW1pdGl2ZVBpbgpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9QcmltaXRpdmVQaW5dKC4vSVNDSF9QcmltaXRpdmVQaW4ubWQpCgojIyBSZW1hcmtzCgpBIGRldmljZSBwaW4gcHJpbWl0aXZlIGlzIGEgc3BlY2lhbCBwcmltaXRpdmUuIEl0IHJlZmVycyB0byB0aGUgcGluIGFzc29jaWF0ZWQgd2l0aCBhIHN5bWJvbCBvbiB0aGUgc2NoZW1hdGljIGNhbnZhcwoKRm9yIGEgZGV2aWNlIHBpbiBwcmltaXRpdmUsIG9ubHkgdGhlIGBwaW5OdW1iZXJgIGFuZCBgbm9Db25uZWN0ZWRgIHByb3BlcnRpZXMgY2FuIGJlIGNoYW5nZWQ7IGFsbCBvdGhlciBwcm9wZXJ0aWVzIGFyZSByZWFkLW9ubHkuIEFuZCB5b3UgY2FuIG9ubHkgb2J0YWluIGEgZGV2aWNlIHBpbiBwcmltaXRpdmUgdGhyb3VnaCBbdGhlIGdldEFsbFBpbnNCeVByaW1pdGl2ZUlkIG1ldGhvZCBvZiB0aGUgZGV2aWNlIGNsYXNzXSguL1NDSF9QcmltaXRpdmVDb21wb25lbnQubWQpIG9yIFt0aGUgZ2V0QWxsUGlucyBtZXRob2Qgb2YgdGhlIGRldmljZSBwcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnQubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZVR5cGVdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRQaW4ubWQpCgo8L3RkPjx0ZD4KCmBwcm90ZWN0ZWRgCgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVUeXBlLkNPTVBPTkVOVFxfUElOXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZVR5cGUubWQpCgo8L3RkPjx0ZD4KCuWbvuWFg+exu+WeiwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZG9uZSgpXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50UGluLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBBcHBseSB0aGUgY2hhbmdlcyB0byB0aGUgcHJpbWl0aXZlcyB0byB0aGUgY2FudmFzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHByaW1pdGl2ZXR5cGUKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50UGluLnByaW1pdGl2ZVR5cGUgcHJvcGVydHkKCuWbvuWFg+exu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlYWRvbmx5IHByaW1pdGl2ZVR5cGU6IEVTQ0hfUHJpbWl0aXZlVHlwZS5DT01QT05FTlRfUElOOwpgYGAKCgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZG9uZQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRQaW4uZG9uZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQXBwbHkgdGhlIGNoYW5nZXMgdG8gdGhlIHByaW1pdGl2ZXMgdG8gdGhlIGNhbnZhcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRvbmUoKTogUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZUNvbXBvbmVudFBpbj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50UGluXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50UGluLm1kKTwhLS0gLS0+Jmd0OwoKRGV2aWNlIHBpbiBwcmltaXRpdmUgb2JqZWN0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOeUn+aIkOacrOasoei/kOihjOS4k+eUqOeahOWdkOagh++8jOmBv+WFjeS4juS5i+WJjeS/neeVmeeahOa1i+ivleWZqOS7tumHjeWQiApjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwoKLy8gMi4g5pS+572u5LiA5Liq5rWL6K+V5Zmo5Lu25bm25Y+W5YW25byV6ISaCmNvbnN0IGRldmljZXMgPSBhd2FpdCBlZGEubGliX0RldmljZS5zZWFyY2goJ0MwNDAyJyk7CmNvbnN0IGNvbXAgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2aWNlc1swXSwgeCwgeSk7CmNvbnN0IHBpbnMgPSBhd2FpdCBjb21wLmdldEFsbFBpbnMoKTsKY29uc3QgYmVmb3JlID0gcGluc1swXS5nZXRTdGF0ZV9QaW5OdW1iZXIoKTsKCi8vIDMuIOW8guatpeaooeW8j+aUueS4pOS4quW8leiEmueahOe8luWPt++8iOatpOaXtueUu+W4g+WwmuacquWPmOWMlu+8iQpjb25zdCBwaW4xID0gcGluc1swXS50b0FzeW5jKCk7CnBpbjEuc2V0U3RhdGVfUGluTnVtYmVyKCdBMScpOwpjb25zdCBwaW4yID0gcGluc1sxXS50b0FzeW5jKCk7CnBpbjIuc2V0U3RhdGVfUGluTnVtYmVyKCdBMicpOwoKLy8gNC4g6YCQ5Liq5o+Q5Lqk77yM5L+u5pS55YaZ5YWl55S75biD77yI5L+d55WZ546w5Zy65L6b6KeC5a+f77yJCmF3YWl0IHBpbjEuZG9uZSgpOwphd2FpdCBwaW4yLmRvbmUoKTsKCi8vIDUuIOS7jueUu+W4g+mHjeaWsOWPluW8leiEmu+8jOehruiupOS4pOiEmue8luWPt+mDveW3suabtOaWsApjb25zdCBwaW5zQWZ0ZXIgPSBhd2FpdCBjb21wLmdldEFsbFBpbnMoKTsKCmNvbnNvbGUubG9nKCdwaW4xOicsIGJlZm9yZSwgJ+KGkicsIHBpbnNBZnRlclswXS5nZXRTdGF0ZV9QaW5OdW1iZXIoKSk7CmNvbnNvbGUubG9nKCdwaW4yOicsIHBpbnNBZnRlclsxXS5nZXRTdGF0ZV9QaW5OdW1iZXIoKSk7CmBgYAo=
+# ISCH\_PrimitiveComponentPin class
+
+Device pin primitive
+
+## Signature
+
+```typescript
+class ISCH_PrimitiveComponentPin extends ISCH_PrimitivePin
+```
+**Extends:** [ISCH\_PrimitivePin](./ISCH_PrimitivePin.md)
+
+## Remarks
+
+A device pin primitive is a special primitive. It refers to the pin associated with a symbol on the schematic canvas
+
+For a device pin primitive, only the `pinNumber` and `noConnected` properties can be changed; all other properties are read-only. And you can only obtain a device pin primitive through [the getAllPinsByPrimitiveId method of the device class](./SCH_PrimitiveComponent.md) or [the getAllPins method of the device primitive](./ISCH_PrimitiveComponent.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveType](./ISCH_PrimitiveComponentPin.md)
+
+</td><td>
+
+`protected`
+
+`readonly`
+
+</td><td>
+
+[ESCH\_PrimitiveType.COMPONENT\_PIN](../enums/ESCH_PrimitiveType.md)
+
+</td><td>
+
+图元类型
+
+</td></tr>
+</tbody></table>
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[done()](./ISCH_PrimitiveComponentPin.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Apply the changes to the primitives to the canvas
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitivetype
+
+# ISCH\_PrimitiveComponentPin.primitiveType property
+
+图元类型
+
+## Signature
+
+```typescript
+function readonly primitiveType: ESCH_PrimitiveType.COMPONENT_PIN;
+```
+
+
+---
+
+## Method Details
+
+### done
+
+# ISCH\_PrimitiveComponentPin.done() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Apply the changes to the primitives to the canvas
+
+## Signature
+
+```typescript
+function done(): Promise<ISCH_PrimitiveComponentPin>;
+```
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveComponentPin](./ISCH_PrimitiveComponentPin.md)<!-- -->&gt;
+
+Device pin primitive object
+
+## Example
+
+```javascript
+// 1. 生成本次运行专用的坐标，避免与之前保留的测试器件重合
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+
+// 2. 放置一个测试器件并取其引脚
+const devices = await eda.lib_Device.search('C0402');
+const comp = await eda.sch_PrimitiveComponent.create(devices[0], x, y);
+const pins = await comp.getAllPins();
+const before = pins[0].getState_PinNumber();
+
+// 3. 异步模式改两个引脚的编号（此时画布尚未变化）
+const pin1 = pins[0].toAsync();
+pin1.setState_PinNumber('A1');
+const pin2 = pins[1].toAsync();
+pin2.setState_PinNumber('A2');
+
+// 4. 逐个提交，修改写入画布（保留现场供观察）
+await pin1.done();
+await pin2.done();
+
+// 5. 从画布重新取引脚，确认两脚编号都已更新
+const pinsAfter = await comp.getAllPins();
+
+console.log('pin1:', before, '→', pinsAfter[0].getState_PinNumber());
+console.log('pin2:', pinsAfter[1].getState_PinNumber());
+```

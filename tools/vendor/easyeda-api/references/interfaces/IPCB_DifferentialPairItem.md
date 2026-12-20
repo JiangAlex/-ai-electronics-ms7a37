@@ -1,1 +1,115 @@
-IyBJUENCXF9EaWZmZXJlbnRpYWxQYWlySXRlbSBpbnRlcmZhY2UKCkRpZmZlcmVudGlhbCBwYWlyIHByb3BlcnRpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9EaWZmZXJlbnRpYWxQYWlySXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmFtZV0oLi9JUENCX0RpZmZlcmVudGlhbFBhaXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpEaWZmZXJlbnRpYWwgcGFpciBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmVnYXRpdmVOZXRdKC4vSVBDQl9EaWZmZXJlbnRpYWxQYWlySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTmVnYXRpdmUgbmV0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcG9zaXRpdmVOZXRdKC4vSVBDQl9EaWZmZXJlbnRpYWxQYWlySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUG9zaXRpdmUgbmV0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5hbWUKCiMgSVBDQlxfRGlmZmVyZW50aWFsUGFpckl0ZW0ubmFtZSBwcm9wZXJ0eQoKRGlmZmVyZW50aWFsIHBhaXIgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgbmVnYXRpdmVuZXQKCiMgSVBDQlxfRGlmZmVyZW50aWFsUGFpckl0ZW0ubmVnYXRpdmVOZXQgcHJvcGVydHkKCk5lZ2F0aXZlIG5ldAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5lZ2F0aXZlTmV0OiBzdHJpbmc7CmBgYAoKIyMjIHBvc2l0aXZlbmV0CgojIElQQ0JcX0RpZmZlcmVudGlhbFBhaXJJdGVtLnBvc2l0aXZlTmV0IHByb3BlcnR5CgpQb3NpdGl2ZSBuZXQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwb3NpdGl2ZU5ldDogc3RyaW5nOwpgYGAK
+# IPCB\_DifferentialPairItem interface
+
+Differential pair properties
+
+## Signature
+
+```typescript
+interface IPCB_DifferentialPairItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name](./IPCB_DifferentialPairItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Differential pair name
+
+</td></tr>
+<tr><td>
+
+[negativeNet](./IPCB_DifferentialPairItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Negative net
+
+</td></tr>
+<tr><td>
+
+[positiveNet](./IPCB_DifferentialPairItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Positive net
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# IPCB\_DifferentialPairItem.name property
+
+Differential pair name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### negativenet
+
+# IPCB\_DifferentialPairItem.negativeNet property
+
+Negative net
+
+## Signature
+
+```typescript
+negativeNet: string;
+```
+
+### positivenet
+
+# IPCB\_DifferentialPairItem.positiveNet property
+
+Positive net
+
+## Signature
+
+```typescript
+positiveNet: string;
+```

@@ -1,1 +1,861 @@
-IyBTWVNcX0kxOG4gY2xhc3MKClN5c3RlbSAvIG11bHRpbGluZ3VhbCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNZU19JMThuCmBgYAoKIyMgUmVtYXJrcwoKVXNlIHRoZSBtdWx0aWxpbmd1YWwgc3lzdGVtIHRvIGRpc3BsYXkgbXVsdGlsaW5ndWFsIHRleHQKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthZGRMYW5ndWFnZUNoYW5nZWRFdmVudExpc3RlbmVyKGlkLCBjYWxsRm4sIG9ubHlPbmNlKV0oLi9TWVNfSTE4bi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBZGQgYSBsYW5ndWFnZSBjaGFuZ2UgZXZlbnQgbGlzdGVuZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxTdXBwb3J0ZWRMYW5ndWFnZXMoKV0oLi9TWVNfSTE4bi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpRdWVyeSBhbGwgc3VwcG9ydGVkIGxhbmd1YWdlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEN1cnJlbnRMYW5ndWFnZSgpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCBDdXJyZW50IGxhbmd1YWdlIGVudmlyb25tZW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW1wb3J0TXVsdGlsaW5ndWFsKGxhbmd1YWdlLCBzb3VyY2UpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkltcG9ydCBtdWx0aWxpbmd1YWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbXBvcnRNdWx0aWxpbmd1YWxMYW5ndWFnZShuYW1lc3BhY2UsIGxhbmd1YWdlLCBzb3VyY2UpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkltcG9ydCBtdWx0aWxpbmd1YWw6IHNwZWNpZnkgbmFtZXNwYWNlIGFuZCBsYW5ndWFnZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ltcG9ydE11bHRpbGluZ3VhbE5hbWVzcGFjZShuYW1lc3BhY2UsIHNvdXJjZSldKC4vU1lTX0kxOG4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKSW1wb3J0IG11bHRpbGluZ3VhbDogc3BlY2lmeSBuYW1lc3BhY2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QoaWQpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClF1ZXJ5IHdoZXRoZXIgdGhlIGV2ZW50IGxpc3RlbmVyIGV4aXN0cwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzTGFuZ3VhZ2VTdXBwb3J0ZWQobGFuZ3VhZ2UpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNoZWNrIHdoZXRoZXIgdGhlIGxhbmd1YWdlIGlzIHN1cHBvcnRlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZUV2ZW50TGlzdGVuZXIoaWQpXSguL1NZU19JMThuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlbW92ZSBFdmVudCBsaXN0ZW5lcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHQodGFnLCBuYW1lc3BhY2UsIGxhbmd1YWdlLCBhcmdzKV0oLi9TWVNfSTE4bi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpPdXRwdXQgbGFuZ3VhZ2UgdGV4dAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgYWRkbGFuZ3VhZ2VjaGFuZ2VkZXZlbnRsaXN0ZW5lcgoKIyBTWVNcX0kxOG4uYWRkTGFuZ3VhZ2VDaGFuZ2VkRXZlbnRMaXN0ZW5lcigpIG1ldGhvZAoKQWRkIGEgbGFuZ3VhZ2UgY2hhbmdlIGV2ZW50IGxpc3RlbmVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gYWRkTGFuZ3VhZ2VDaGFuZ2VkRXZlbnRMaXN0ZW5lcigKCWlkOiBzdHJpbmcsCgljYWxsRm46IChuZXdMYW5ndWFnZTogc3RyaW5nLCBsYXN0TGFuZ3VhZ2U6IHN0cmluZykgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCglvbmx5T25jZTogYm9vbGVhbiwKKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElELCB1c2VkIHRvIHByZXZlbnQgZHVwbGljYXRlIGV2ZW50IHJlZ2lzdHJhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbEZuCgo8L3RkPjx0ZD4KCihuZXdMYW5ndWFnZTogc3RyaW5nLCBsYXN0TGFuZ3VhZ2U6IHN0cmluZykgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KClRoZSBjYWxsYmFjayBmdW5jdGlvbiB0cmlnZ2VyZWQgd2hlbiB0aGUgZXZlbnQgZmlyZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9ubHlPbmNlCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOazqOWGjOivreiogOWIh+aNouebkeWQrO+8iOWbnuiwg+imgeetieeUqOaIt+ecn+WunuWIh+aNouivreiogOaXtuaJjeS8muinpuWPke+8iQplZGEuc3lzX0kxOG4uYWRkTGFuZ3VhZ2VDaGFuZ2VkRXZlbnRMaXN0ZW5lcigKCSflmInnq4vliJvnpLrkvotf6K+t6KiA55uR5ZCsJywKCShuZXdMYW5ndWFnZSwgbGFzdExhbmd1YWdlKSA9PiB7CgkJY29uc29sZS5sb2coJ+ivreiogOW3suWIh+aNou+8micsIGxhc3RMYW5ndWFnZSwgJ+KGkicsIG5ld0xhbmd1YWdlKTsKCX0sCglmYWxzZSwKKTsKCi8vIDIuIOehruiupOebkeWQrOW3suazqOWGjApjb25zb2xlLmxvZygn55uR5ZCs5bey5rOo5YaM77yaJywgZWRhLnN5c19JMThuLmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdCgn5ZiJ56uL5Yib56S65L6LX+ivreiogOebkeWQrCcpKTsKCi8vIDMuIOenu+mZpOebkeWQrO+8jOaBouWkjeWOn+eKtu+8iOS/neivgeahiOS+i+WPr+mHjeWkjei/kOihjO+8iQpjb25zb2xlLmxvZygn5bey56e76Zmk55uR5ZCs77yaJywgZWRhLnN5c19JMThuLnJlbW92ZUV2ZW50TGlzdGVuZXIoJ+WYieeri+WIm+ekuuS+i1/or63oqIDnm5HlkKwnKSk7CmBgYAoKIyMjIGdldGFsbHN1cHBvcnRlZGxhbmd1YWdlcwoKIyBTWVNcX0kxOG4uZ2V0QWxsU3VwcG9ydGVkTGFuZ3VhZ2VzKCkgbWV0aG9kCgpRdWVyeSBhbGwgc3VwcG9ydGVkIGxhbmd1YWdlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFN1cHBvcnRlZExhbmd1YWdlcygpOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIFJldHVybnMKCkFycmF5Jmx0O3N0cmluZyZndDsKCkxpc3Qgb2YgYWxsIHN1cHBvcnRlZCBsYW5ndWFnZXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5omA5pyJ5pSv5oyB55qE6K+t6KiA5Luj56CBCmNvbnN0IGxhbmd1YWdlcyA9IGVkYS5zeXNfSTE4bi5nZXRBbGxTdXBwb3J0ZWRMYW5ndWFnZXMoKTsKCi8vIDIuIOi+k+WHuuivreiogOaAu+aVsO+8jOW5tuehruiupOW4uOeUqOivreiogOWcqOWIl+ihqOS4rQpjb25zb2xlLmxvZygn5pSv5oyB55qE6K+t6KiA5pWw6YeP77yaJywgbGFuZ3VhZ2VzLmxlbmd0aCk7CmNvbnNvbGUubG9nKAoJJ+W4uOeUqOivreiogOWPl+aUr+aMge+8micsCglbJ3poLUhhbnMnLCAnemgtSGFudCcsICdlbicsICdqYSddLmV2ZXJ5KGxhbmcgPT4gbGFuZ3VhZ2VzLmluY2x1ZGVzKGxhbmcpKSwKKTsKYGBgCgojIyMgZ2V0Y3VycmVudGxhbmd1YWdlCgojIFNZU1xfSTE4bi5nZXRDdXJyZW50TGFuZ3VhZ2UoKSBtZXRob2QKCkdldCBDdXJyZW50IGxhbmd1YWdlIGVudmlyb25tZW50CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0Q3VycmVudExhbmd1YWdlKCk6IFByb21pc2U8c3RyaW5nPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3N0cmluZyZndDsKCkxhbmd1YWdlCgojIyBSZW1hcmtzCgpUaGUgbGFuZ3VhZ2VzIHRoYXQgY2FuIGJlIG9idGFpbmVkIGFyZSBsaW1pdGVkIGJ5IHRoZSBsYW5ndWFnZXMgY3VycmVudGx5IHN1cHBvcnRlZCBieSBFREEuIExhbmd1YWdlcyBzdXBwb3J0ZWQgYnkgb3RoZXIgQVBJcyBuZWVkIHRvIGV4cGxpY2l0bHkgc3BlY2lmeSB0aGUgYGxhbmd1YWdlYCBwYXJhbWV0ZXIgdG8gYmUgdXNlZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5blvZPliY3mmL7npLror63oqIAKY29uc3QgY3VycmVudCA9IGF3YWl0IGVkYS5zeXNfSTE4bi5nZXRDdXJyZW50TGFuZ3VhZ2UoKTsKCi8vIDIuIOWIpOaWreW9k+WJjeaYr+WQpuS4reaWh+eOr+Wigwpjb25zb2xlLmxvZygn5b2T5YmN6K+t6KiA77yaJywgY3VycmVudCk7CmNvbnNvbGUubG9nKCfmmK/lkKbkuK3mlofnjq/looPvvJonLCBjdXJyZW50LnN0YXJ0c1dpdGgoJ3poJykpOwpgYGAKCiMjIyBpbXBvcnRtdWx0aWxpbmd1YWwKCiMgU1lTXF9JMThuLmltcG9ydE11bHRpbGluZ3VhbCgpIG1ldGhvZAoKSW1wb3J0IG11bHRpbGluZ3VhbAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGltcG9ydE11bHRpbGluZ3VhbChsYW5ndWFnZTogc3RyaW5nLCBzb3VyY2U6IFRTWVNfTGFuZ3VhZ2VLZXlWYWx1ZVBhaXJzKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbGFuZ3VhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxhbmd1YWdlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpzb3VyY2UKCjwvdGQ+PHRkPgoKW1RTWVNcX0xhbmd1YWdlS2V5VmFsdWVQYWlyc10oLi4vdHlwZXMvVFNZU19MYW5ndWFnZUtleVZhbHVlUGFpcnMubWQpCgo8L3RkPjx0ZD4KClRoZSBtdWx0aWxpbmd1YWwgZGF0YSBvYmplY3QgdG8gaW1wb3J0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCkltcG9ydCB3aGV0aGVyIGl0IGlzIHN1Y2Nlc3NmdWwKCiMjIFJlbWFya3MKCk5vdGU6IFRoaXMgQVBJIGlzIG9ubHkgdmFsaWQgZm9yIGV4dGVuc2lvbnMuIENhbGxpbmcgaXQgaW4gYSBzdGFuZGFsb25lIHNjcmlwdCBlbnZpcm9ubWVudCB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWQkem7mOiupOWRveWQjeepuumXtOWvvOWFpeeugOS9k+S4reaWh+aWh+ahiO+8iCR7MX0g5piv5Y2g5L2N56ym77yM5Y+W5paH5qGI5pe25Lyg5a6e6ZmF5Y+C5pWw77yJCmNvbnN0IGltcG9ydGVkID0gZWRhLnN5c19JMThuLmltcG9ydE11bHRpbGluZ3VhbCgnemgtSGFucycsIHsKCeWYieeri+WIm+ekuuS+i1/pl67lgJk6ICfkvaDlpb3vvIwkezF977yB5qyi6L+O5Zue5p2lJywKfSk7CgovLyAyLiDnlKggdGV4dCgpIOaMieagh+etvuWPluWbnuaWh+ahiO+8jOWNoOS9jeespueUseWPguaVsOabv+aNogpjb25zdCBtZXNzYWdlID0gZWRhLnN5c19JMThuLnRleHQoJ+WYieeri+WIm+ekuuS+i1/pl67lgJknLCB1bmRlZmluZWQsICd6aC1IYW5zJywgJ+W3peeoi+W4iCcpOwoKY29uc29sZS5sb2coJ+WvvOWFpee7k+aenO+8micsIGltcG9ydGVkKTsKY29uc29sZS5sb2coJ+WPluWbnuaWh+ahiO+8micsIG1lc3NhZ2UpOwpgYGAKCiMjIyBpbXBvcnRtdWx0aWxpbmd1YWxsYW5ndWFnZQoKIyBTWVNcX0kxOG4uaW1wb3J0TXVsdGlsaW5ndWFsTGFuZ3VhZ2UoKSBtZXRob2QKCkltcG9ydCBtdWx0aWxpbmd1YWw6IHNwZWNpZnkgbmFtZXNwYWNlIGFuZCBsYW5ndWFnZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGltcG9ydE11bHRpbGluZ3VhbExhbmd1YWdlKAoJbmFtZXNwYWNlOiBzdHJpbmcsCglsYW5ndWFnZTogc3RyaW5nLAoJc291cmNlOiBUU1lTX0xhbmd1YWdlS2V5VmFsdWVQYWlycywKKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmFtZXNwYWNlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpOYW1lc3BhY2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxhbmd1YWdlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMYW5ndWFnZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKc291cmNlCgo8L3RkPjx0ZD4KCltUU1lTXF9MYW5ndWFnZUtleVZhbHVlUGFpcnNdKC4uL3R5cGVzL1RTWVNfTGFuZ3VhZ2VLZXlWYWx1ZVBhaXJzLm1kKQoKPC90ZD48dGQ+CgpUaGUgbXVsdGlsaW5ndWFsIGRhdGEgb2JqZWN0IHRvIGltcG9ydAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgpJbXBvcnQgd2hldGhlciBpdCBpcyBzdWNjZXNzZnVsCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWQkeWRveWQjeepuumXtOWvvOWFpee5geS9k+S4reaWh+aWh+ahiApjb25zdCBpbXBvcnRlZCA9IGVkYS5zeXNfSTE4bi5pbXBvcnRNdWx0aWxpbmd1YWxMYW5ndWFnZSgn5ZiJ56uL5Yib56S65L6LX+ivreiogOWMhScsICd6aC1IYW50JywgewoJ56S65L6LX+mXruWAmTogJ+Wms+Wlve+8jCR7MX0nLAp9KTsKCi8vIDIuIOeUqCB0ZXh0KCkg5oyH5a6a5ZG95ZCN56m66Ze05ZKM6K+t6KiA5Y+W5Zue5paH5qGICmNvbnN0IG1lc3NhZ2UgPSBlZGEuc3lzX0kxOG4udGV4dCgn56S65L6LX+mXruWAmScsICflmInnq4vliJvnpLrkvotf6K+t6KiA5YyFJywgJ3poLUhhbnQnLCAn55So5oi2Jyk7Cgpjb25zb2xlLmxvZygn5a+85YWl57uT5p6c77yaJywgaW1wb3J0ZWQpOwpjb25zb2xlLmxvZygn57mB5L2T5paH5qGI77yaJywgbWVzc2FnZSk7CmBgYAoKIyMjIGltcG9ydG11bHRpbGluZ3VhbG5hbWVzcGFjZQoKIyBTWVNcX0kxOG4uaW1wb3J0TXVsdGlsaW5ndWFsTmFtZXNwYWNlKCkgbWV0aG9kCgpJbXBvcnQgbXVsdGlsaW5ndWFsOiBzcGVjaWZ5IG5hbWVzcGFjZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGltcG9ydE11bHRpbGluZ3VhbE5hbWVzcGFjZSgKCW5hbWVzcGFjZTogc3RyaW5nLAoJc291cmNlOiBJU1lTX011bHRpbGluZ3VhbExhbmd1YWdlc0RhdGEsCik6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm5hbWVzcGFjZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTmFtZXNwYWNlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpzb3VyY2UKCjwvdGQ+PHRkPgoKW0lTWVNcX011bHRpbGluZ3VhbExhbmd1YWdlc0RhdGFdKC4uL2ludGVyZmFjZXMvSVNZU19NdWx0aWxpbmd1YWxMYW5ndWFnZXNEYXRhLm1kKQoKPC90ZD48dGQ+CgpUaGUgbXVsdGlsaW5ndWFsIGRhdGEgb2JqZWN0IHRvIGltcG9ydAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgpJbXBvcnQgd2hldGhlciBpdCBpcyBzdWNjZXNzZnVsCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOe7hOijheWkmuivreiogOaVsOaNru+8muivreiogOS7o+eggSDihpIg6ZSu5YC85a+5CmNvbnN0IGxhbmd1YWdlc0RhdGEgPSB7CgknemgtSGFucyc6IHsg56S65L6LX+mXruWAmTogJ+S9oOWlve+8jCR7MX0nIH0sCgknZW4nOiB7IOekuuS+i1/pl67lgJk6ICdIZWxsbywgJHsxfScgfSwKfTsKCi8vIDIuIOS4gOasoeaAp+WvvOWFpeaVtOS4quWRveWQjeepuumXtApjb25zdCBpbXBvcnRlZCA9IGVkYS5zeXNfSTE4bi5pbXBvcnRNdWx0aWxpbmd1YWxOYW1lc3BhY2UoJ+WYieeri+WIm+ekuuS+i1/lpJror63oqIAnLCBsYW5ndWFnZXNEYXRhKTsKCi8vIDMuIOWQjOS4gOagh+etvuWIhuWIq+WPluS4reiLseaWh+aWh+ahiApjb25zdCB6aFRleHQgPSBlZGEuc3lzX0kxOG4udGV4dCgn56S65L6LX+mXruWAmScsICflmInnq4vliJvnpLrkvotf5aSa6K+t6KiAJywgJ3poLUhhbnMnLCAn5bel56iL5biIJyk7CmNvbnN0IGVuVGV4dCA9IGVkYS5zeXNfSTE4bi50ZXh0KCfnpLrkvotf6Zeu5YCZJywgJ+WYieeri+WIm+ekuuS+i1/lpJror63oqIAnLCAnZW4nLCAnZW5naW5lZXInKTsKCmNvbnNvbGUubG9nKCflr7zlhaXnu5PmnpzvvJonLCBpbXBvcnRlZCk7CmNvbnNvbGUubG9nKCfkuK3mlofmlofmoYjvvJonLCB6aFRleHQpOwpjb25zb2xlLmxvZygn6Iux5paH5paH5qGI77yaJywgZW5UZXh0KTsKYGBgCgojIyMgaXNldmVudGxpc3RlbmVyYWxyZWFkeWV4aXN0CgojIFNZU1xfSTE4bi5pc0V2ZW50TGlzdGVuZXJBbHJlYWR5RXhpc3QoKSBtZXRob2QKClF1ZXJ5IHdoZXRoZXIgdGhlIGV2ZW50IGxpc3RlbmVyIGV4aXN0cwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdChpZDogc3RyaW5nKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkV2ZW50IElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgdGhlIGV2ZW50IGxpc3RlbmVyIGV4aXN0cwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDms6jlhozkuIDkuKrmtYvor5Xnm5HlkKzkvZzkuLrmn6Xor6Llr7nosaEKZWRhLnN5c19JMThuLmFkZExhbmd1YWdlQ2hhbmdlZEV2ZW50TGlzdGVuZXIoJ+WYieeri+WIm+ekuuS+i1/mn6Xor6Lnm5HlkKwnLCAoKSA9PiB7fSwgZmFsc2UpOwoKLy8gMi4g5p+l6K+i5bey5rOo5YaM5LiO5pyq5rOo5YaM55qEIElECmNvbnNvbGUubG9nKCflt7Lms6jlhoznmoQgSUQg5a2Y5Zyo77yaJywgZWRhLnN5c19JMThuLmlzRXZlbnRMaXN0ZW5lckFscmVhZHlFeGlzdCgn5ZiJ56uL5Yib56S65L6LX+afpeivouebkeWQrCcpKTsKY29uc29sZS5sb2coJ+acquazqOWGjOeahCBJRCDlrZjlnKjvvJonLCBlZGEuc3lzX0kxOG4uaXNFdmVudExpc3RlbmVyQWxyZWFkeUV4aXN0KCflmInnq4vliJvnpLrkvotf5pyq5rOo5YaMJykpOwoKLy8gMy4g5riF55CG5rWL6K+V55uR5ZCsCmVkYS5zeXNfSTE4bi5yZW1vdmVFdmVudExpc3RlbmVyKCflmInnq4vliJvnpLrkvotf5p+l6K+i55uR5ZCsJyk7CmNvbnNvbGUubG9nKCflt7LmuIXnkIbmtYvor5Xnm5HlkKwnKTsKYGBgCgojIyMgaXNsYW5ndWFnZXN1cHBvcnRlZAoKIyBTWVNcX0kxOG4uaXNMYW5ndWFnZVN1cHBvcnRlZCgpIG1ldGhvZAoKQ2hlY2sgd2hldGhlciB0aGUgbGFuZ3VhZ2UgaXMgc3VwcG9ydGVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaXNMYW5ndWFnZVN1cHBvcnRlZChsYW5ndWFnZTogc3RyaW5nKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbGFuZ3VhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxhbmd1YWdlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgc3VwcG9ydGVkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOajgOafpeWPl+aUr+aMgeeahOivreiogOS7o+eggQpjb25zb2xlLmxvZygnZW4g5piv5ZCm5Y+X5pSv5oyB77yaJywgZWRhLnN5c19JMThuLmlzTGFuZ3VhZ2VTdXBwb3J0ZWQoJ2VuJykpOwpjb25zb2xlLmxvZygnemgtSGFucyDmmK/lkKblj5fmlK/mjIHvvJonLCBlZGEuc3lzX0kxOG4uaXNMYW5ndWFnZVN1cHBvcnRlZCgnemgtSGFucycpKTsKCi8vIDIuIOajgOafpeS4jeWPl+aUr+aMgeeahOWGmeazle+8iHpoLUNOIOS4jeaYryBFREEg55qE6K+t6KiA5Luj56CB6aOO5qC877yJCmNvbnNvbGUubG9nKCd6aC1DTiDmmK/lkKblj5fmlK/mjIHvvJonLCBlZGEuc3lzX0kxOG4uaXNMYW5ndWFnZVN1cHBvcnRlZCgnemgtQ04nKSk7CmBgYAoKIyMjIHJlbW92ZWV2ZW50bGlzdGVuZXIKCiMgU1lTXF9JMThuLnJlbW92ZUV2ZW50TGlzdGVuZXIoKSBtZXRob2QKClJlbW92ZSBFdmVudCBsaXN0ZW5lcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZUV2ZW50TGlzdGVuZXIoaWQ6IHN0cmluZyk6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpFdmVudCBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIFJlbW92ZSBTcGVjaWZ5IGV2ZW50IGxpc3RlbmVyCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWFiOazqOWGjOS4gOS4qua1i+ivleebkeWQrOS9nOS4uuenu+mZpOWvueixoQplZGEuc3lzX0kxOG4uYWRkTGFuZ3VhZ2VDaGFuZ2VkRXZlbnRMaXN0ZW5lcign5ZiJ56uL5Yib56S65L6LX+enu+mZpOebkeWQrCcsICgpID0+IHt9LCBmYWxzZSk7CgovLyAyLiDnrKzkuIDmrKHnp7vpmaTvvJpJRCDlrZjlnKjvvIzov5Tlm54gdHJ1ZQpjb25zb2xlLmxvZygn56ys5LiA5qyh56e76Zmk5oiQ5Yqf77yaJywgZWRhLnN5c19JMThuLnJlbW92ZUV2ZW50TGlzdGVuZXIoJ+WYieeri+WIm+ekuuS+i1/np7vpmaTnm5HlkKwnKSk7CgovLyAzLiDnrKzkuozmrKHnp7vpmaTvvJpJRCDlt7LkuI3lrZjlnKjvvIzov5Tlm54gZmFsc2UKY29uc29sZS5sb2coJ+esrOS6jOasoeenu+mZpOaIkOWKn++8micsIGVkYS5zeXNfSTE4bi5yZW1vdmVFdmVudExpc3RlbmVyKCflmInnq4vliJvnpLrkvotf56e76Zmk55uR5ZCsJykpOwpgYGAKCiMjIyB0ZXh0CgojIFNZU1xfSTE4bi50ZXh0KCkgbWV0aG9kCgpPdXRwdXQgbGFuZ3VhZ2UgdGV4dAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHRleHQodGFnOiBzdHJpbmcsIG5hbWVzcGFjZT86IHN0cmluZywgbGFuZ3VhZ2U/OiBzdHJpbmcsIC4uLmFyZ3M6IEFycmF5PGFueT4pOiBzdHJpbmc7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRhZwoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGV4dCB0YWcsIGNvcnJlc3BvbmRpbmcgdG8gdGhlIGtleSBpbiB0aGUgbXVsdGlsaW5ndWFsIGZpbGUga2V5LXZhbHVlIHBhaXJzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuYW1lc3BhY2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBUZXh0IG5hbWVzcGFjZS4gSW4gdGhlIGV4dGVuc2lvbiBydW50aW1lIGVudmlyb25tZW50LCBpdCBkZWZhdWx0cyB0byB0aGUgZXh0ZW5zaW9uIFVVSUQ7IG90aGVyd2lzZSwgaXQgaXMgdGhlIHN5c3RlbSBkZWZhdWx0IG5hbWVzcGFjZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGFuZ3VhZ2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMYW5ndWFnZS4gYHVuZGVmaW5lZGAgaXMgdGhlIGN1cnJlbnQgZGlzcGxheSBsYW5ndWFnZSBvZiBFREEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFyZ3MKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7YW55Jmd0OwoKPC90ZD48dGQ+CgpBcmd1bWVudHMgZm9yIHJlcGxhY2luZyBwbGFjZWhvbGRlcnMgaW4gdGhlIGxhbmd1YWdlIHRleHQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKc3RyaW5nCgpMYW5ndWFnZSB0ZXh0CgojIyBSZW1hcmtzCgpQbGFjZWhvbGRlcnMgaW4gdGhlIGAkezF9YCBmb3JtYXQgY2FuIGJlIHVzZWQgdG8gcmVwcmVzZW50IHBhcmFtZXRlcnM7CgpMYW5ndWFnZSBwcmlvcml0eTogY3VycmVudCBkaXNwbGF5IGxhbmd1YWdlICZndDsgc3lzdGVtIGRlZmF1bHQgbGFuZ3VhZ2UgJmd0OyB0aGUgZmlyc3QgbGFuZ3VhZ2UgaW4gdGhlIGRhdGEgc2V0IHRoYXQgY29udGFpbnMgdGhlIHRleHQgdGFnICZndDsgdGhlIHRleHQgdGFnCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWFiOWvvOWFpeS4gOS7veWkmuivreiogOaVsOaNruS9nOS4uuWPluaWh+acrOeahOaVsOaNrua6kAplZGEuc3lzX0kxOG4uaW1wb3J0TXVsdGlsaW5ndWFsTmFtZXNwYWNlKCflmInnq4vliJvnpLrkvotf5Y+W5paH5pysJywgewoJJ3poLUhhbnMnOiB7IOekuuS+i1/pl67lgJk6ICfkvaDlpb3vvIwkezF977yB5LuK5aSp5pivJHsyfScgfSwKCSdlbic6IHsg56S65L6LX+mXruWAmTogJ0hlbGxvLCAkezF9ISBUb2RheSBpcyAkezJ9JyB9LAp9KTsKCi8vIDIuIOaMh+WumuivreiogOWPluaWh+ahiO+8jOWNoOS9jeespuaMieWPguaVsOmhuuW6j+abv+aNogpjb25zdCBncmVldGluZyA9IGVkYS5zeXNfSTE4bi50ZXh0KCfnpLrkvotf6Zeu5YCZJywgJ+WYieeri+WIm+ekuuS+i1/lj5bmlofmnKwnLCAnZW4nLCAnVG9tJywgJ01vbmRheScpOwoKLy8gMy4g5LiN5Lyg6K+t6KiA5YiZ55SoIEVEQSDlvZPliY3mmL7npLror63oqIDvvJvnvLrlj4LnmoTljaDkvY3nrKbljp/moLfkv53nlZkKY29uc3QgY3VycmVudCA9IGF3YWl0IGVkYS5zeXNfSTE4bi5nZXRDdXJyZW50TGFuZ3VhZ2UoKTsKY29uc3QgbG9jYWxpemVkID0gZWRhLnN5c19JMThuLnRleHQoJ+ekuuS+i1/pl67lgJknLCAn5ZiJ56uL5Yib56S65L6LX+WPluaWh+acrCcsIHVuZGVmaW5lZCwgJ+WYieeri+WImycpOwoKLy8gNC4g5qCH562+5LiN5a2Y5Zyo5pe25Zue6YCA5Li65qCH562+5pys6LqrCmNvbnN0IG1pc3NpbmcgPSBlZGEuc3lzX0kxOG4udGV4dCgn56S65L6LX+S4jeWtmOWcqOeahOagh+etvicsICflmInnq4vliJvnpLrkvotf5Y+W5paH5pysJyk7Cgpjb25zb2xlLmxvZygn5b2T5YmN6K+t6KiA77yaJywgY3VycmVudCk7CmNvbnNvbGUubG9nKCfoi7HmlofmlofmoYjvvJonLCBncmVldGluZyk7CmNvbnNvbGUubG9nKCflvZPliY3or63oqIDmlofmoYjvvJonLCBsb2NhbGl6ZWQpOwpjb25zb2xlLmxvZygn57y65aSx5qCH562+5Zue6YCA77yaJywgbWlzc2luZyk7CmBgYAo=
+# SYS\_I18n class
+
+System / multilingual class
+
+## Signature
+
+```typescript
+class SYS_I18n
+```
+
+## Remarks
+
+Use the multilingual system to display multilingual text
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addLanguageChangedEventListener(id, callFn, onlyOnce)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Add a language change event listener
+
+</td></tr>
+<tr><td>
+
+[getAllSupportedLanguages()](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Query all supported languages
+
+</td></tr>
+<tr><td>
+
+[getCurrentLanguage()](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Get Current language environment
+
+</td></tr>
+<tr><td>
+
+[importMultilingual(language, source)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Import multilingual
+
+</td></tr>
+<tr><td>
+
+[importMultilingualLanguage(namespace, language, source)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Import multilingual: specify namespace and language
+
+</td></tr>
+<tr><td>
+
+[importMultilingualNamespace(namespace, source)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Import multilingual: specify namespace
+
+</td></tr>
+<tr><td>
+
+[isEventListenerAlreadyExist(id)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Query whether the event listener exists
+
+</td></tr>
+<tr><td>
+
+[isLanguageSupported(language)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Check whether the language is supported
+
+</td></tr>
+<tr><td>
+
+[removeEventListener(id)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Remove Event listener
+
+</td></tr>
+<tr><td>
+
+[text(tag, namespace, language, args)](./SYS_I18n.md)
+
+</td><td>
+
+</td><td>
+
+Output language text
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### addlanguagechangedeventlistener
+
+# SYS\_I18n.addLanguageChangedEventListener() method
+
+Add a language change event listener
+
+## Signature
+
+```typescript
+function addLanguageChangedEventListener(
+	id: string,
+	callFn: (newLanguage: string, lastLanguage: string) => void | Promise<void>,
+	onlyOnce: boolean,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID, used to prevent duplicate event registration
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(newLanguage: string, lastLanguage: string) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+The callback function triggered when the event fires
+
+</td></tr>
+<tr><td>
+
+onlyOnce
+
+</td><td>
+
+boolean
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 注册语言切换监听（回调要等用户真实切换语言时才会触发）
+eda.sys_I18n.addLanguageChangedEventListener(
+	'嘉立创示例_语言监听',
+	(newLanguage, lastLanguage) => {
+		console.log('语言已切换：', lastLanguage, '→', newLanguage);
+	},
+	false,
+);
+
+// 2. 确认监听已注册
+console.log('监听已注册：', eda.sys_I18n.isEventListenerAlreadyExist('嘉立创示例_语言监听'));
+
+// 3. 移除监听，恢复原状（保证案例可重复运行）
+console.log('已移除监听：', eda.sys_I18n.removeEventListener('嘉立创示例_语言监听'));
+```
+
+### getallsupportedlanguages
+
+# SYS\_I18n.getAllSupportedLanguages() method
+
+Query all supported languages
+
+## Signature
+
+```typescript
+function getAllSupportedLanguages(): Array<string>;
+```
+
+## Returns
+
+Array&lt;string&gt;
+
+List of all supported languages
+
+## Example
+
+```javascript
+// 1. 获取所有支持的语言代码
+const languages = eda.sys_I18n.getAllSupportedLanguages();
+
+// 2. 输出语言总数，并确认常用语言在列表中
+console.log('支持的语言数量：', languages.length);
+console.log(
+	'常用语言受支持：',
+	['zh-Hans', 'zh-Hant', 'en', 'ja'].every(lang => languages.includes(lang)),
+);
+```
+
+### getcurrentlanguage
+
+# SYS\_I18n.getCurrentLanguage() method
+
+Get Current language environment
+
+## Signature
+
+```typescript
+function getCurrentLanguage(): Promise<string>;
+```
+
+## Returns
+
+Promise&lt;string&gt;
+
+Language
+
+## Remarks
+
+The languages that can be obtained are limited by the languages currently supported by EDA. Languages supported by other APIs need to explicitly specify the `language` parameter to be used
+
+## Example
+
+```javascript
+// 1. 获取当前显示语言
+const current = await eda.sys_I18n.getCurrentLanguage();
+
+// 2. 判断当前是否中文环境
+console.log('当前语言：', current);
+console.log('是否中文环境：', current.startsWith('zh'));
+```
+
+### importmultilingual
+
+# SYS\_I18n.importMultilingual() method
+
+Import multilingual
+
+## Signature
+
+```typescript
+function importMultilingual(language: string, source: TSYS_LanguageKeyValuePairs): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+language
+
+</td><td>
+
+string
+
+</td><td>
+
+Language
+
+</td></tr>
+<tr><td>
+
+source
+
+</td><td>
+
+[TSYS\_LanguageKeyValuePairs](../types/TSYS_LanguageKeyValuePairs.md)
+
+</td><td>
+
+The multilingual data object to import
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Import whether it is successful
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 向默认命名空间导入简体中文文案（${1} 是占位符，取文案时传实际参数）
+const imported = eda.sys_I18n.importMultilingual('zh-Hans', {
+	嘉立创示例_问候: '你好，${1}！欢迎回来',
+});
+
+// 2. 用 text() 按标签取回文案，占位符由参数替换
+const message = eda.sys_I18n.text('嘉立创示例_问候', undefined, 'zh-Hans', '工程师');
+
+console.log('导入结果：', imported);
+console.log('取回文案：', message);
+```
+
+### importmultilinguallanguage
+
+# SYS\_I18n.importMultilingualLanguage() method
+
+Import multilingual: specify namespace and language
+
+## Signature
+
+```typescript
+function importMultilingualLanguage(
+	namespace: string,
+	language: string,
+	source: TSYS_LanguageKeyValuePairs,
+): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+Namespace
+
+</td></tr>
+<tr><td>
+
+language
+
+</td><td>
+
+string
+
+</td><td>
+
+Language
+
+</td></tr>
+<tr><td>
+
+source
+
+</td><td>
+
+[TSYS\_LanguageKeyValuePairs](../types/TSYS_LanguageKeyValuePairs.md)
+
+</td><td>
+
+The multilingual data object to import
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Import whether it is successful
+
+## Example
+
+```javascript
+// 1. 向命名空间导入繁体中文文案
+const imported = eda.sys_I18n.importMultilingualLanguage('嘉立创示例_语言包', 'zh-Hant', {
+	示例_问候: '妳好，${1}',
+});
+
+// 2. 用 text() 指定命名空间和语言取回文案
+const message = eda.sys_I18n.text('示例_问候', '嘉立创示例_语言包', 'zh-Hant', '用戶');
+
+console.log('导入结果：', imported);
+console.log('繁体文案：', message);
+```
+
+### importmultilingualnamespace
+
+# SYS\_I18n.importMultilingualNamespace() method
+
+Import multilingual: specify namespace
+
+## Signature
+
+```typescript
+function importMultilingualNamespace(
+	namespace: string,
+	source: ISYS_MultilingualLanguagesData,
+): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+Namespace
+
+</td></tr>
+<tr><td>
+
+source
+
+</td><td>
+
+[ISYS\_MultilingualLanguagesData](../interfaces/ISYS_MultilingualLanguagesData.md)
+
+</td><td>
+
+The multilingual data object to import
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Import whether it is successful
+
+## Example
+
+```javascript
+// 1. 组装多语言数据：语言代码 → 键值对
+const languagesData = {
+	'zh-Hans': { 示例_问候: '你好，${1}' },
+	'en': { 示例_问候: 'Hello, ${1}' },
+};
+
+// 2. 一次性导入整个命名空间
+const imported = eda.sys_I18n.importMultilingualNamespace('嘉立创示例_多语言', languagesData);
+
+// 3. 同一标签分别取中英文文案
+const zhText = eda.sys_I18n.text('示例_问候', '嘉立创示例_多语言', 'zh-Hans', '工程师');
+const enText = eda.sys_I18n.text('示例_问候', '嘉立创示例_多语言', 'en', 'engineer');
+
+console.log('导入结果：', imported);
+console.log('中文文案：', zhText);
+console.log('英文文案：', enText);
+```
+
+### iseventlisteneralreadyexist
+
+# SYS\_I18n.isEventListenerAlreadyExist() method
+
+Query whether the event listener exists
+
+## Signature
+
+```typescript
+function isEventListenerAlreadyExist(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether the event listener exists
+
+## Example
+
+```javascript
+// 1. 注册一个测试监听作为查询对象
+eda.sys_I18n.addLanguageChangedEventListener('嘉立创示例_查询监听', () => {}, false);
+
+// 2. 查询已注册与未注册的 ID
+console.log('已注册的 ID 存在：', eda.sys_I18n.isEventListenerAlreadyExist('嘉立创示例_查询监听'));
+console.log('未注册的 ID 存在：', eda.sys_I18n.isEventListenerAlreadyExist('嘉立创示例_未注册'));
+
+// 3. 清理测试监听
+eda.sys_I18n.removeEventListener('嘉立创示例_查询监听');
+console.log('已清理测试监听');
+```
+
+### islanguagesupported
+
+# SYS\_I18n.isLanguageSupported() method
+
+Check whether the language is supported
+
+## Signature
+
+```typescript
+function isLanguageSupported(language: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+language
+
+</td><td>
+
+string
+
+</td><td>
+
+Language
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether it is supported
+
+## Example
+
+```javascript
+// 1. 检查受支持的语言代码
+console.log('en 是否受支持：', eda.sys_I18n.isLanguageSupported('en'));
+console.log('zh-Hans 是否受支持：', eda.sys_I18n.isLanguageSupported('zh-Hans'));
+
+// 2. 检查不受支持的写法（zh-CN 不是 EDA 的语言代码风格）
+console.log('zh-CN 是否受支持：', eda.sys_I18n.isLanguageSupported('zh-CN'));
+```
+
+### removeeventlistener
+
+# SYS\_I18n.removeEventListener() method
+
+Remove Event listener
+
+## Signature
+
+```typescript
+function removeEventListener(id: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Event ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+Whether Remove Specify event listener
+
+## Example
+
+```javascript
+// 1. 先注册一个测试监听作为移除对象
+eda.sys_I18n.addLanguageChangedEventListener('嘉立创示例_移除监听', () => {}, false);
+
+// 2. 第一次移除：ID 存在，返回 true
+console.log('第一次移除成功：', eda.sys_I18n.removeEventListener('嘉立创示例_移除监听'));
+
+// 3. 第二次移除：ID 已不存在，返回 false
+console.log('第二次移除成功：', eda.sys_I18n.removeEventListener('嘉立创示例_移除监听'));
+```
+
+### text
+
+# SYS\_I18n.text() method
+
+Output language text
+
+## Signature
+
+```typescript
+function text(tag: string, namespace?: string, language?: string, ...args: Array<any>): string;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+tag
+
+</td><td>
+
+string
+
+</td><td>
+
+Text tag, corresponding to the key in the multilingual file key-value pairs
+
+</td></tr>
+<tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text namespace. In the extension runtime environment, it defaults to the extension UUID; otherwise, it is the system default namespace
+
+</td></tr>
+<tr><td>
+
+language
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Language. `undefined` is the current display language of EDA
+
+</td></tr>
+<tr><td>
+
+args
+
+</td><td>
+
+Array&lt;any&gt;
+
+</td><td>
+
+Arguments for replacing placeholders in the language text
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+string
+
+Language text
+
+## Remarks
+
+Placeholders in the `${1}` format can be used to represent parameters;
+
+Language priority: current display language &gt; system default language &gt; the first language in the data set that contains the text tag &gt; the text tag
+
+## Example
+
+```javascript
+// 1. 先导入一份多语言数据作为取文本的数据源
+eda.sys_I18n.importMultilingualNamespace('嘉立创示例_取文本', {
+	'zh-Hans': { 示例_问候: '你好，${1}！今天是${2}' },
+	'en': { 示例_问候: 'Hello, ${1}! Today is ${2}' },
+});
+
+// 2. 指定语言取文案，占位符按参数顺序替换
+const greeting = eda.sys_I18n.text('示例_问候', '嘉立创示例_取文本', 'en', 'Tom', 'Monday');
+
+// 3. 不传语言则用 EDA 当前显示语言；缺参的占位符原样保留
+const current = await eda.sys_I18n.getCurrentLanguage();
+const localized = eda.sys_I18n.text('示例_问候', '嘉立创示例_取文本', undefined, '嘉立创');
+
+// 4. 标签不存在时回退为标签本身
+const missing = eda.sys_I18n.text('示例_不存在的标签', '嘉立创示例_取文本');
+
+console.log('当前语言：', current);
+console.log('英文文案：', greeting);
+console.log('当前语言文案：', localized);
+console.log('缺失标签回退：', missing);
+```

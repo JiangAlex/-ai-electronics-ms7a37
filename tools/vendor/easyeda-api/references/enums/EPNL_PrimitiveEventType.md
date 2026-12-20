@@ -1,1 +1,71 @@
-IyBFUE5MXF9QcmltaXRpdmVFdmVudFR5cGUgZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlm77lhYPkuovku7bnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfUHJpbWl0aXZlRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDUkVBVEUKCjwvdGQ+PHRkPgoKYCdhZGQnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaWsOWinuWbvuWFgwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKREVMRVRFCgo8L3RkPjx0ZD4KCmAnZGVsZXRlJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDliKDpmaTlm77lhYMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk1PRElGWQoKPC90ZD48dGQ+CgpgJ21vZGlmeSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu+5YWD5bGe5oCn5Y+Y5pu0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuWbvuWFg+WinuWKoOOAgeS/ruaUueOAgeWIoOmZpOaXtuS4iuaKpeeahOS6i+S7tuexu+Weiw==
+# EPNL\_PrimitiveEventType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图元事件类型
+
+## Signature
+
+```typescript
+enum EPNL_PrimitiveEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CREATE
+
+</td><td>
+
+`'add'`
+
+</td><td>
+
+**_(ALPHA)_** 新增图元
+
+</td></tr>
+<tr><td>
+
+DELETE
+
+</td><td>
+
+`'delete'`
+
+</td><td>
+
+**_(ALPHA)_** 删除图元
+
+</td></tr>
+<tr><td>
+
+MODIFY
+
+</td><td>
+
+`'modify'`
+
+</td><td>
+
+**_(ALPHA)_** 图元属性变更
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+图元增加、修改、删除时上报的事件类型

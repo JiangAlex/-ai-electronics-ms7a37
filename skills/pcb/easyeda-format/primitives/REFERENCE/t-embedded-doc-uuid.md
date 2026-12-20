@@ -1,1 +1,27 @@
-IyBURW1iZWRkZWREb2NVdWlkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5paH5qGjIHV1aWQg4oCU4oCUICoq5a6/5Li75YaF5bWM5paH5qGjKioKCuKaoO+4jyAqKuacrOexu+Wei+S4jeaYr+agvOW8j+WbvuWFgyoq77yI5pys55uu5b2V6YO95piv6L+Z57G7IGlkIOivtOaYju+8ie+8jOWugyoq5LiN5Y2g5Lu75L2V5LiA6KGM5pWw5o2uKirvvIzkuZ8qKuayoeacieWtl+auteeUqOWug+W9k+exu+Weiyoq44CCCgrlvaLlpoIgYDzlrr/kuLsgdXVpZD5fPOWuv+S4u+WGheWjsyBpZD5g77yI5a6/5Li7IHV1aWQg5Y2z5LiA5LiqIFtURG9jVXVpZF0oLi90LWRvYy11dWlkLm1kKe+8myoq5Y2V5Liq5LiL5YiS57q/KirvvIzkuI3kvJrlh7rnjrAgYF8kYO+8ieOAggrlroPmmK/kuLrlrr/kuLvmlofmoaPph4znmoQqKuafkOS4quWbvuWFgyoq5bCx5Zyw5rS+55Sf5Ye65p2l55qE5paH5qGjIOKAlOKAlArkvovlpoIgUENCIOmHjOaKiuafkOS4quWFg+S7tuWFi+mahuaIkOOAjOiHquWumuS5ieWwgeijheOAjeaXtu+8jOWwseeUqOOAjOW9k+WJjSBQQ0Ig55qEIHV1aWQgKyDor6XlhYPku7bnmoTlhoXlo7MgaWTjgI0K5b2T5paw5paH5qGj55qEIHV1aWTjgILlpb3lpITmmK/lhYnnnIsgdXVpZCDlsLHnn6XpgZPlroPmjILlnKjosIHouqvkuIrjgIIKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LWVtYmVkZGVkLWRvYy11dWlkLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvdC1lbWJlZGRlZC1kb2MtdXVpZC5tZCkKCg==
+# TEmbeddedDocUuid
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文档 uuid —— **宿主内嵌文档**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型**。
+
+形如 `<宿主 uuid>_<宿主内壳 id>`（宿主 uuid 即一个 [TDocUuid](./t-doc-uuid.md)；**单个下划线**，不会出现 `_$`）。
+它是为宿主文档里的**某个图元**就地派生出来的文档 ——
+例如 PCB 里把某个元件克隆成「自定义封装」时，就用「当前 PCB 的 uuid + 该元件的内壳 id」
+当新文档的 uuid。好处是光看 uuid 就知道它挂在谁身上。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-embedded-doc-uuid.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-embedded-doc-uuid.md)
+

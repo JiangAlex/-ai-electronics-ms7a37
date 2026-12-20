@@ -1,1 +1,18 @@
-IyBUU0NIXF9Tb3VyY2VSZXN1bHQgdHlwZQoK5rqQ5pWw5o2u5o6l5Y+j6L+U5Zue5L+h5bCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUU0NIX1NvdXJjZVJlc3VsdDxUPiA9IHsgb2s6IHRydWU7IHZhbHVlOiBUIH0gfCB7IG9rOiBmYWxzZTsgZXJyb3I6IElTQ0hfU291cmNlRXJyb3IgfTsKYGBgCiMjIFJlZmVyZW5jZXMKCltJU0NIXF9Tb3VyY2VFcnJvcl0oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZUVycm9yLm1kKQoKIyMgUmVtYXJrcwoKYG9rYCDooajnpLrmnKzmrKHosIPnlKjmmK/lkKbmiJDlip/vvJvlpLHotKXml7YgYG9rYCDkuLogYGZhbHNlYCDlubbmkLrluKYgYGVycm9yYDwhLS0gLS0+77yM5oiQ5Yqf5pe2IGBva2Ag5Li6IGB0cnVlYCDlubbmkLrluKYgYHZhbHVlYDwhLS0gLS0+77yb5aSx6LSl5LiN5oqb5byC5bi4CgpcKlwq5YaZ5YWl5byC5q2l55Sf5pWIXCpcKu+8muWGmeaOpeWPo+i/lOWbniBgb2tgIOWPquihqOekuiBTb3VyY2Ug5pWw5o2u5bey5pu05paw77yb6JC955uY5LiO57yW6L6R5Zmo5paH5qGj5b+r54Wn5byC5q2l5Yi35paw77yMIGBzY2hfTmV0bGlzdGAgLyBgc2NoX0RyY2AgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PpgJrluLjpnIDnrYnlvoXnuqYgMSDnp5LlkI7miY3og73or7vliLDmnKzmrKHmlLnliqjvvJsg5YaZ5ZCO56uL5Y2z6aqM6K+B6K+35L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIzkuI3opoHmiorntKfpmo/lhbblkI7nmoTml6flv6vnhaflvZPmiJDlhpnlhaXlpLHotKU=
+# TSCH\_SourceResult type
+
+源数据接口返回信封
+
+## Signature
+
+```typescript
+type TSCH_SourceResult<T> = { ok: true; value: T } | { ok: false; error: ISCH_SourceError };
+```
+## References
+
+[ISCH\_SourceError](../interfaces/ISCH_SourceError.md)
+
+## Remarks
+
+`ok` 表示本次调用是否成功；失败时 `ok` 为 `false` 并携带 `error`<!-- -->，成功时 `ok` 为 `true` 并携带 `value`<!-- -->；失败不抛异常
+
+\*\*写入异步生效\*\*：写接口返回 `ok` 只表示 Source 数据已更新；落盘与编辑器文档快照异步刷新， `sch_Netlist` / `sch_Drc` / 区域查询等接口通常需等待约 1 秒后才能读到本次改动； 写后立即验证请使用 Source 的 `get` / `getGeometry`<!-- -->，不要把紧随其后的旧快照当成写入失败

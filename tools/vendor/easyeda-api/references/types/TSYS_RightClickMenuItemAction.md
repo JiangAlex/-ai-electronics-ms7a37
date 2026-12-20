@@ -1,1 +1,24 @@
-IyBUU1lTXF9SaWdodENsaWNrTWVudUl0ZW1BY3Rpb24gdHlwZQoK5Y+z6ZSu6I+c5Y2V6aG55Yqo5L2cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbUFjdGlvbgoJPSB8IHsKCQl0eXBlOiAnZXh0ZW5zaW9uQ29tbWFuZCc7CgkJcmVnaXN0ZXJGbjogc3RyaW5nOwoJfQoJfCB7CgkJdHlwZTogJ2J1aWx0aW5Db21tYW5kJzsKCQljb21tYW5kOiBzdHJpbmc7CgkJYXJncz86IFJlY29yZDxzdHJpbmcsIGFueT47Cgl9OwpgYGAKCiMjIFJlbWFya3MKCuiPnOWNlemhueiiq+eCueWHu+WQjuimgeaJp+ihjOeahOWKqOS9nO+8jOWIhuS4pOexu++8miAtIGBleHRlbnNpb25Db21tYW5kYDwhLS0gLS0+77ya5omn6KGM5omp5bGV6Ieq6Lqr55qE5ZG95Luk77yM6ZyA6KaB5Zyo5omp5bGV5YWl5Y+j5paH5Lu25a+85Ye65a+55bqU5pa55rOVIC0gYGJ1aWx0aW5Db21tYW5kYDwhLS0gLS0+77ya5omn6KGMIEVEQSDlhoXpg6jlkb3ku6TvvIzlkb3ku6TlkI3kuI4gRURBIOWGhee9ruWRveS7pOS4gOiHtO+8jOWPr+mAieaQuuW4puWPguaVsAoK5Lik57G75Yqo5L2c5Y+q6IO96YCJ5oup5YW25LiA
+# TSYS\_RightClickMenuItemAction type
+
+右键菜单项动作
+
+## Signature
+
+```typescript
+type TSYS_RightClickMenuItemAction
+	= | {
+		type: 'extensionCommand';
+		registerFn: string;
+	}
+	| {
+		type: 'builtinCommand';
+		command: string;
+		args?: Record<string, any>;
+	};
+```
+
+## Remarks
+
+菜单项被点击后要执行的动作，分两类： - `extensionCommand`<!-- -->：执行扩展自身的命令，需要在扩展入口文件导出对应方法 - `builtinCommand`<!-- -->：执行 EDA 内部命令，命令名与 EDA 内置命令一致，可选携带参数
+
+两类动作只能选择其一

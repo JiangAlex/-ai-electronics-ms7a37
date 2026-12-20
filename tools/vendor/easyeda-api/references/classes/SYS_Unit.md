@@ -1,1 +1,594 @@
-IyBTWVNcX1VuaXQgY2xhc3MKClN5c3RlbSAvIHVuaXQgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTWVNfVW5pdApgYGAKCiMjIFJlbWFya3MKCkNvbnRyb2xzIHRoZSBzeXN0ZW0gZGF0YSB1bml0cyBhbmQgdW5pdCBjb252ZXJzaW9uIGJhc2ljIGZ1bmN0aW9ucy4gQ3VycmVudGx5LCB0aGUgc2NoZW1hdGljIGRhdGEgdW5pdCBzcGFuIGlzIGVxdWl2YWxlbnQgdG8gYDEwbWlsYCBvciBgMC4wMWluY2hgPCEtLSAtLT4sIGFuZCB0aGUgUENCIGRhdGEgdW5pdCBzcGFuIGlzIGVxdWl2YWxlbnQgdG8gYG1pbGAKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRGcm9udGVuZERhdGFVbml0KCldKC4vU1lTX1VuaXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCB0aGUgRURBIGZyb250LWVuZCBkYXRhIHVuaXQgc3BhbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2luY2hUb01pbChpbmNoLCBudW1iZXJPZkRlY2ltYWxzKV0oLi9TWVNfVW5pdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpVbml0IGNvbnZlcnNpb246IGluY2hlcyB0byBtaWxzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5jaFRvTW0oaW5jaCwgbnVtYmVyT2ZEZWNpbWFscyldKC4vU1lTX1VuaXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKVW5pdCBjb252ZXJzaW9uOiBpbmNoZXMgdG8gbWlsbGltZXRlcnMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaWxUb0luY2gobWlsLCBudW1iZXJPZkRlY2ltYWxzKV0oLi9TWVNfVW5pdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpVbml0IGNvbnZlcnNpb246IG1pbHMgdG8gaW5jaGVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWlsVG9NbShtaWwsIG51bWJlck9mRGVjaW1hbHMpXSguL1NZU19Vbml0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClVuaXQgY29udmVyc2lvbjogbWlscyB0byBtaWxsaW1ldGVycwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21tVG9JbmNoKG1tLCBudW1iZXJPZkRlY2ltYWxzKV0oLi9TWVNfVW5pdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpVbml0IGNvbnZlcnNpb246IG1pbGxpbWV0ZXJzIHRvIGluY2hlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21tVG9NaWwobW0sIG51bWJlck9mRGVjaW1hbHMpXSguL1NZU19Vbml0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClVuaXQgY29udmVyc2lvbjogbWlsbGltZXRlcnMgdG8gbWlscwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZ2V0ZnJvbnRlbmRkYXRhdW5pdAoKIyBTWVNcX1VuaXQuZ2V0RnJvbnRlbmREYXRhVW5pdCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IHRoZSBFREEgZnJvbnQtZW5kIGRhdGEgdW5pdCBzcGFuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0RnJvbnRlbmREYXRhVW5pdCgpOiBQcm9taXNlPEVTWVNfVW5pdCB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbRVNZU1xfVW5pdF0oLi4vZW51bXMvRVNZU19Vbml0Lm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpVbml0CgojIyBSZW1hcmtzCgpUaGlzIHJlZmVycyB0byB0aGUgdW5pdHMgdGhhdCBmcm9udC1lbmQgdXNlcnMgY2FuIHN3aXRjaCwgYW5kIGl0IG5lZWRzIHRvIGJlIGNvbXBhdGlibGUgd2l0aCBib3RoIHRoZSBzY2hlbWF0aWMgYW5kIFBDQiBjYW52YXNlcwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDor7vlj5blvZPliY3liY3nq6/ljZXkvY3vvIjov5Tlm54gUHJvbWlzZe+8jOmcgOimgSBhd2FpdO+8m+e7k+aenOS4uiBFU1lTX1VuaXQg5YC877yM5aaCICdtbSfjgIEnbWlsJ+OAgSdpbifvvIkKY29uc3QgdW5pdCA9IGF3YWl0IGVkYS5zeXNfVW5pdC5nZXRGcm9udGVuZERhdGFVbml0KCk7CgovLyAyLiDovpPlh7rlvZPliY3ljZXkvY0KY29uc29sZS5sb2coJ+WJjeerr+W9k+WJjeWNleS9je+8micsIHVuaXQpOwpgYGAKCiMjIyBpbmNodG9taWwKCiMgU1lTXF9Vbml0LmluY2hUb01pbCgpIG1ldGhvZAoKVW5pdCBjb252ZXJzaW9uOiBpbmNoZXMgdG8gbWlscwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGluY2hUb01pbChpbmNoOiBudW1iZXIsIG51bWJlck9mRGVjaW1hbHM/OiBudW1iZXIpOiBudW1iZXI7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmluY2gKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCklucHV0IHZhbHVlIGluIGluY2hlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbnVtYmVyT2ZEZWNpbWFscwoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE51bWJlciBvZiBkZWNpbWFsIHBsYWNlcyB0byBrZWVwLCBkZWZhdWx0IGlzIGA0YAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpudW1iZXIKCk91dHB1dCB2YWx1ZSBpbiBtaWxzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWfuuacrOaNoueul++8mjEg6Iux5a+4ID0gMTAwMCBtaWzvvIjlkIzmraXov5Tlm57mlbDlgLzvvIzml6DpnIAgYXdhaXTvvIkKY29uc29sZS5sb2coJzEg6Iux5a+4ID0nLCBlZGEuc3lzX1VuaXQuaW5jaFRvTWlsKDEpLCAnbWlsJyk7CgovLyAyLiDluLjnlKjoioLot53mjaLnrpfvvJowLjEg6Iux5a+477yIMi41NG1tIOagheagvO+8ieS4jiAwLjAyIOiLseWvuO+8iDUwbWlsIOiKgui3ne+8iQpjb25zb2xlLmxvZygnMC4xIOiLseWvuCA9JywgZWRhLnN5c19Vbml0LmluY2hUb01pbCgwLjEpLCAnbWlsJyk7CmNvbnNvbGUubG9nKCcwLjAyIOiLseWvuCA9JywgZWRhLnN5c19Vbml0LmluY2hUb01pbCgwLjAyKSwgJ21pbCcpOwoKLy8gMy4g5oyH5a6a5L+d55WZIDIg5L2N5bCP5pWw77yI6buY6K6kIDQg5L2N77yJCmNvbnNvbGUubG9nKCcwLjAyNTQg6Iux5a+45L+d55WZIDIg5L2N5bCP5pWwID0nLCBlZGEuc3lzX1VuaXQuaW5jaFRvTWlsKDAuMDI1NCwgMiksICdtaWwnKTsKYGBgCgojIyMgaW5jaHRvbW0KCiMgU1lTXF9Vbml0LmluY2hUb01tKCkgbWV0aG9kCgpVbml0IGNvbnZlcnNpb246IGluY2hlcyB0byBtaWxsaW1ldGVycwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGluY2hUb01tKGluY2g6IG51bWJlciwgbnVtYmVyT2ZEZWNpbWFscz86IG51bWJlcik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaW5jaAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKSW5wdXQgdmFsdWUgaW4gaW5jaGVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpudW1iZXJPZkRlY2ltYWxzCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTnVtYmVyIG9mIGRlY2ltYWwgcGxhY2VzIHRvIGtlZXAsIGRlZmF1bHQgaXMgYDRgCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCm51bWJlcgoKT3V0cHV0IHZhbHVlIGluIG1pbGxpbWV0ZXJzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWfuuacrOaNoueul++8mjEg6Iux5a+4ID0gMjUuNCBtbe+8iOWQjOatpei/lOWbnuaVsOWAvO+8jOaXoOmcgCBhd2FpdO+8iQpjb25zb2xlLmxvZygnMSDoi7Hlr7ggPScsIGVkYS5zeXNfVW5pdC5pbmNoVG9NbSgxKSwgJ21tJyk7CgovLyAyLiDluLjnlKjoioLot53mjaLnrpfvvJowLjEg6Iux5a+45qCF5qC85Y2zIDIuNTQgbW0KY29uc29sZS5sb2coJzAuMSDoi7Hlr7ggPScsIGVkYS5zeXNfVW5pdC5pbmNoVG9NbSgwLjEpLCAnbW0nKTsKCi8vIDMuIOaMh+WumuS/neeVmSAzIOS9jeWwj+aVsO+8iOm7mOiupCA0IOS9je+8iQpjb25zb2xlLmxvZygnMS4yNSDoi7Hlr7jkv53nlZkgMyDkvY3lsI/mlbAgPScsIGVkYS5zeXNfVW5pdC5pbmNoVG9NbSgxLjI1LCAzKSwgJ21tJyk7CmBgYAoKIyMjIG1pbHRvaW5jaAoKIyBTWVNcX1VuaXQubWlsVG9JbmNoKCkgbWV0aG9kCgpVbml0IGNvbnZlcnNpb246IG1pbHMgdG8gaW5jaGVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbWlsVG9JbmNoKG1pbDogbnVtYmVyLCBudW1iZXJPZkRlY2ltYWxzPzogbnVtYmVyKTogbnVtYmVyOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgptaWwKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCklucHV0IHZhbHVlIGluIG1pbHMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm51bWJlck9mRGVjaW1hbHMKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOdW1iZXIgb2YgZGVjaW1hbCBwbGFjZXMgdG8ga2VlcCwgZGVmYXVsdCBpcyBgNGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKbnVtYmVyCgpPdXRwdXQgdmFsdWUgaW4gaW5jaGVzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWfuuacrOaNoueul++8mjEwMDAgbWlsID0gMSDoi7Hlr7jvvIjlkIzmraXov5Tlm57mlbDlgLzvvIzml6DpnIAgYXdhaXTvvIkKY29uc29sZS5sb2coJzEwMDAgbWlsID0nLCBlZGEuc3lzX1VuaXQubWlsVG9JbmNoKDEwMDApLCAn6Iux5a+4Jyk7CgovLyAyLiDluLjnlKjnur/lrr3mjaLnrpfvvJo2IG1pbCDkuI4gMTAgbWlsCmNvbnNvbGUubG9nKCc2IG1pbCA9JywgZWRhLnN5c19Vbml0Lm1pbFRvSW5jaCg2KSwgJ+iLseWvuCcpOwpjb25zb2xlLmxvZygnMTAgbWlsID0nLCBlZGEuc3lzX1VuaXQubWlsVG9JbmNoKDEwKSwgJ+iLseWvuCcpOwoKLy8gMy4g5oyH5a6a5L+d55WZIDYg5L2N5bCP5pWw77yI6buY6K6kIDQg5L2N77yM5bCP5bC65a+46ZyA6KaB5pu05aSa5L2N5omN5LiN5o2f5aSx57K+5bqm77yJCmNvbnNvbGUubG9nKCc2IG1pbCDkv53nlZkgNiDkvY3lsI/mlbAgPScsIGVkYS5zeXNfVW5pdC5taWxUb0luY2goNiwgNiksICfoi7Hlr7gnKTsKYGBgCgojIyMgbWlsdG9tbQoKIyBTWVNcX1VuaXQubWlsVG9NbSgpIG1ldGhvZAoKVW5pdCBjb252ZXJzaW9uOiBtaWxzIHRvIG1pbGxpbWV0ZXJzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbWlsVG9NbShtaWw6IG51bWJlciwgbnVtYmVyT2ZEZWNpbWFscz86IG51bWJlcik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbWlsCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpJbnB1dCB2YWx1ZSBpbiBtaWxzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpudW1iZXJPZkRlY2ltYWxzCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTnVtYmVyIG9mIGRlY2ltYWwgcGxhY2VzIHRvIGtlZXAsIGRlZmF1bHQgaXMgYDRgCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCm51bWJlcgoKT3V0cHV0IHZhbHVlIGluIG1pbGxpbWV0ZXJzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWfuuacrOaNoueul++8mjEwMCBtaWwgPSAyLjU0IG1t77yI5ZCM5q2l6L+U5Zue5pWw5YC877yM5peg6ZyAIGF3YWl077yJCmNvbnNvbGUubG9nKCcxMDAgbWlsID0nLCBlZGEuc3lzX1VuaXQubWlsVG9NbSgxMDApLCAnbW0nKTsKCi8vIDIuIOW4uOeUqOW3peiJuuWAvOaNoueul++8mjYgbWlsIOe6v+WuveS4jiAxMTgxIG1pbO+8iOe6piAzMCBtbSDmnb/lrr3vvIkKY29uc29sZS5sb2coJzYgbWlsID0nLCBlZGEuc3lzX1VuaXQubWlsVG9NbSg2KSwgJ21tJyk7CmNvbnNvbGUubG9nKCcxMTgxIG1pbCA9JywgZWRhLnN5c19Vbml0Lm1pbFRvTW0oMTE4MSksICdtbScpOwoKLy8gMy4g5oyH5a6a5L+d55WZIDIg5L2N5bCP5pWw77yI6buY6K6kIDQg5L2N77yJCmNvbnNvbGUubG9nKCczOTM3IG1pbCDkv53nlZkgMiDkvY3lsI/mlbAgPScsIGVkYS5zeXNfVW5pdC5taWxUb01tKDM5MzcsIDIpLCAnbW0nKTsKYGBgCgojIyMgbW10b2luY2gKCiMgU1lTXF9Vbml0Lm1tVG9JbmNoKCkgbWV0aG9kCgpVbml0IGNvbnZlcnNpb246IG1pbGxpbWV0ZXJzIHRvIGluY2hlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG1tVG9JbmNoKG1tOiBudW1iZXIsIG51bWJlck9mRGVjaW1hbHM/OiBudW1iZXIpOiBudW1iZXI7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm1tCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpJbnB1dCB2YWx1ZSBpbiBtaWxsaW1ldGVycwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbnVtYmVyT2ZEZWNpbWFscwoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE51bWJlciBvZiBkZWNpbWFsIHBsYWNlcyB0byBrZWVwLCBkZWZhdWx0IGlzIGA0YAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpudW1iZXIKCk91dHB1dCB2YWx1ZSBpbiBpbmNoZXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Z+65pys5o2i566X77yaMjUuNCBtbSA9IDEg6Iux5a+477yI5ZCM5q2l6L+U5Zue5pWw5YC877yM5peg6ZyAIGF3YWl077yJCmNvbnNvbGUubG9nKCcyNS40IG1tID0nLCBlZGEuc3lzX1VuaXQubW1Ub0luY2goMjUuNCksICfoi7Hlr7gnKTsKCi8vIDIuIOW4uOeUqOadv+WuveaNoueul++8mjEwMCBtbSDkuI4gMTYwIG1tCmNvbnNvbGUubG9nKCcxMDAgbW0gPScsIGVkYS5zeXNfVW5pdC5tbVRvSW5jaCgxMDApLCAn6Iux5a+4Jyk7CmNvbnNvbGUubG9nKCcxNjAgbW0gPScsIGVkYS5zeXNfVW5pdC5tbVRvSW5jaCgxNjApLCAn6Iux5a+4Jyk7CgovLyAzLiDmjIflrprkv53nlZkgNiDkvY3lsI/mlbDvvIjpu5jorqQgNCDkvY3vvIzlsI/lsLrlr7jpnIDopoHmm7TlpJrkvY3miY3kuI3mjZ/lpLHnsr7luqbvvIkKY29uc29sZS5sb2coJzIuNTQgbW0g5L+d55WZIDYg5L2N5bCP5pWwID0nLCBlZGEuc3lzX1VuaXQubW1Ub0luY2goMi41NCwgNiksICfoi7Hlr7gnKTsKYGBgCgojIyMgbW10b21pbAoKIyBTWVNcX1VuaXQubW1Ub01pbCgpIG1ldGhvZAoKVW5pdCBjb252ZXJzaW9uOiBtaWxsaW1ldGVycyB0byBtaWxzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW1Ub01pbChtbTogbnVtYmVyLCBudW1iZXJPZkRlY2ltYWxzPzogbnVtYmVyKTogbnVtYmVyOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgptbQoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKSW5wdXQgdmFsdWUgaW4gbWlsbGltZXRlcnMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm51bWJlck9mRGVjaW1hbHMKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOdW1iZXIgb2YgZGVjaW1hbCBwbGFjZXMgdG8ga2VlcCwgZGVmYXVsdCBpcyBgNGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKbnVtYmVyCgpPdXRwdXQgdmFsdWUgaW4gbWlscwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDln7rmnKzmjaLnrpfvvJoxIG1tIOKJiCAzOS4zNyBtaWzvvIjlkIzmraXov5Tlm57mlbDlgLzvvIzml6DpnIAgYXdhaXTvvIkKY29uc29sZS5sb2coJzEgbW0gPScsIGVkYS5zeXNfVW5pdC5tbVRvTWlsKDEpLCAnbWlsJyk7CgovLyAyLiDluLjnlKjlsLrlr7jmjaLnrpfvvJo1IG1tIOWuieijheWtlOS4jiAxMDAgbW0g5p2/5a69CmNvbnNvbGUubG9nKCc1IG1tID0nLCBlZGEuc3lzX1VuaXQubW1Ub01pbCg1KSwgJ21pbCcpOwpjb25zb2xlLmxvZygnMTAwIG1tID0nLCBlZGEuc3lzX1VuaXQubW1Ub01pbCgxMDApLCAnbWlsJyk7CgovLyAzLiDmjIflrprkv53nlZkgMCDkvY3lsI/mlbDlj5bmlbTvvIjpu5jorqQgNCDkvY3vvIkKY29uc29sZS5sb2coJzE5LjY4NSBtbSDlj5bmlbQgPScsIGVkYS5zeXNfVW5pdC5tbVRvTWlsKDE5LjY4NSwgMCksICdtaWwnKTsKYGBgCg==
+# SYS\_Unit class
+
+System / unit class
+
+## Signature
+
+```typescript
+class SYS_Unit
+```
+
+## Remarks
+
+Controls the system data units and unit conversion basic functions. Currently, the schematic data unit span is equivalent to `10mil` or `0.01inch`<!-- -->, and the PCB data unit span is equivalent to `mil`
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getFrontendDataUnit()](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the EDA front-end data unit span
+
+</td></tr>
+<tr><td>
+
+[inchToMil(inch, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: inches to mils
+
+</td></tr>
+<tr><td>
+
+[inchToMm(inch, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: inches to millimeters
+
+</td></tr>
+<tr><td>
+
+[milToInch(mil, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: mils to inches
+
+</td></tr>
+<tr><td>
+
+[milToMm(mil, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: mils to millimeters
+
+</td></tr>
+<tr><td>
+
+[mmToInch(mm, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: millimeters to inches
+
+</td></tr>
+<tr><td>
+
+[mmToMil(mm, numberOfDecimals)](./SYS_Unit.md)
+
+</td><td>
+
+</td><td>
+
+Unit conversion: millimeters to mils
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getfrontenddataunit
+
+# SYS\_Unit.getFrontendDataUnit() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the EDA front-end data unit span
+
+## Signature
+
+```typescript
+function getFrontendDataUnit(): Promise<ESYS_Unit | undefined>;
+```
+
+## Returns
+
+Promise&lt;[ESYS\_Unit](../enums/ESYS_Unit.md) \| undefined&gt;
+
+Unit
+
+## Remarks
+
+This refers to the units that front-end users can switch, and it needs to be compatible with both the schematic and PCB canvases
+
+## Example
+
+```javascript
+// 1. 读取当前前端单位（返回 Promise，需要 await；结果为 ESYS_Unit 值，如 'mm'、'mil'、'in'）
+const unit = await eda.sys_Unit.getFrontendDataUnit();
+
+// 2. 输出当前单位
+console.log('前端当前单位：', unit);
+```
+
+### inchtomil
+
+# SYS\_Unit.inchToMil() method
+
+Unit conversion: inches to mils
+
+## Signature
+
+```typescript
+function inchToMil(inch: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+inch
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in inches
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in mils
+
+## Example
+
+```javascript
+// 1. 基本换算：1 英寸 = 1000 mil（同步返回数值，无需 await）
+console.log('1 英寸 =', eda.sys_Unit.inchToMil(1), 'mil');
+
+// 2. 常用节距换算：0.1 英寸（2.54mm 栅格）与 0.02 英寸（50mil 节距）
+console.log('0.1 英寸 =', eda.sys_Unit.inchToMil(0.1), 'mil');
+console.log('0.02 英寸 =', eda.sys_Unit.inchToMil(0.02), 'mil');
+
+// 3. 指定保留 2 位小数（默认 4 位）
+console.log('0.0254 英寸保留 2 位小数 =', eda.sys_Unit.inchToMil(0.0254, 2), 'mil');
+```
+
+### inchtomm
+
+# SYS\_Unit.inchToMm() method
+
+Unit conversion: inches to millimeters
+
+## Signature
+
+```typescript
+function inchToMm(inch: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+inch
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in inches
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in millimeters
+
+## Example
+
+```javascript
+// 1. 基本换算：1 英寸 = 25.4 mm（同步返回数值，无需 await）
+console.log('1 英寸 =', eda.sys_Unit.inchToMm(1), 'mm');
+
+// 2. 常用节距换算：0.1 英寸栅格即 2.54 mm
+console.log('0.1 英寸 =', eda.sys_Unit.inchToMm(0.1), 'mm');
+
+// 3. 指定保留 3 位小数（默认 4 位）
+console.log('1.25 英寸保留 3 位小数 =', eda.sys_Unit.inchToMm(1.25, 3), 'mm');
+```
+
+### miltoinch
+
+# SYS\_Unit.milToInch() method
+
+Unit conversion: mils to inches
+
+## Signature
+
+```typescript
+function milToInch(mil: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mil
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in mils
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in inches
+
+## Example
+
+```javascript
+// 1. 基本换算：1000 mil = 1 英寸（同步返回数值，无需 await）
+console.log('1000 mil =', eda.sys_Unit.milToInch(1000), '英寸');
+
+// 2. 常用线宽换算：6 mil 与 10 mil
+console.log('6 mil =', eda.sys_Unit.milToInch(6), '英寸');
+console.log('10 mil =', eda.sys_Unit.milToInch(10), '英寸');
+
+// 3. 指定保留 6 位小数（默认 4 位，小尺寸需要更多位才不损失精度）
+console.log('6 mil 保留 6 位小数 =', eda.sys_Unit.milToInch(6, 6), '英寸');
+```
+
+### miltomm
+
+# SYS\_Unit.milToMm() method
+
+Unit conversion: mils to millimeters
+
+## Signature
+
+```typescript
+function milToMm(mil: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mil
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in mils
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in millimeters
+
+## Example
+
+```javascript
+// 1. 基本换算：100 mil = 2.54 mm（同步返回数值，无需 await）
+console.log('100 mil =', eda.sys_Unit.milToMm(100), 'mm');
+
+// 2. 常用工艺值换算：6 mil 线宽与 1181 mil（约 30 mm 板宽）
+console.log('6 mil =', eda.sys_Unit.milToMm(6), 'mm');
+console.log('1181 mil =', eda.sys_Unit.milToMm(1181), 'mm');
+
+// 3. 指定保留 2 位小数（默认 4 位）
+console.log('3937 mil 保留 2 位小数 =', eda.sys_Unit.milToMm(3937, 2), 'mm');
+```
+
+### mmtoinch
+
+# SYS\_Unit.mmToInch() method
+
+Unit conversion: millimeters to inches
+
+## Signature
+
+```typescript
+function mmToInch(mm: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mm
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in millimeters
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in inches
+
+## Example
+
+```javascript
+// 1. 基本换算：25.4 mm = 1 英寸（同步返回数值，无需 await）
+console.log('25.4 mm =', eda.sys_Unit.mmToInch(25.4), '英寸');
+
+// 2. 常用板宽换算：100 mm 与 160 mm
+console.log('100 mm =', eda.sys_Unit.mmToInch(100), '英寸');
+console.log('160 mm =', eda.sys_Unit.mmToInch(160), '英寸');
+
+// 3. 指定保留 6 位小数（默认 4 位，小尺寸需要更多位才不损失精度）
+console.log('2.54 mm 保留 6 位小数 =', eda.sys_Unit.mmToInch(2.54, 6), '英寸');
+```
+
+### mmtomil
+
+# SYS\_Unit.mmToMil() method
+
+Unit conversion: millimeters to mils
+
+## Signature
+
+```typescript
+function mmToMil(mm: number, numberOfDecimals?: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mm
+
+</td><td>
+
+number
+
+</td><td>
+
+Input value in millimeters
+
+</td></tr>
+<tr><td>
+
+numberOfDecimals
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of decimal places to keep, default is `4`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+Output value in mils
+
+## Example
+
+```javascript
+// 1. 基本换算：1 mm ≈ 39.37 mil（同步返回数值，无需 await）
+console.log('1 mm =', eda.sys_Unit.mmToMil(1), 'mil');
+
+// 2. 常用尺寸换算：5 mm 安装孔与 100 mm 板宽
+console.log('5 mm =', eda.sys_Unit.mmToMil(5), 'mil');
+console.log('100 mm =', eda.sys_Unit.mmToMil(100), 'mil');
+
+// 3. 指定保留 0 位小数取整（默认 4 位）
+console.log('19.685 mm 取整 =', eda.sys_Unit.mmToMil(19.685, 0), 'mil');
+```

@@ -1,1 +1,142 @@
-IyBDbGlwYm9hcmRDZWxsRGF0YSBpbnRlcmZhY2UKCuWJqui0tOadv+WNleWFg+agvOaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBDbGlwYm9hcmRDZWxsRGF0YQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29udGVudFR5cGVdKC4vQ2xpcGJvYXJkQ2VsbERhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0NlbGxDb250ZW50VHlwZV0oLi4vdHlwZXMvQ2VsbENvbnRlbnRUeXBlLm1kKQoKPC90ZD48dGQ+CgrlhoXlrrnnsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdWJUeXBlP10oLi9DbGlwYm9hcmRDZWxsRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtkOexu+Wei++8iOmihOeVme+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHRdKC4vQ2xpcGJvYXJkQ2VsbERhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCue6r+aWh+acrOihqOekugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlXSguL0NsaXBib2FyZENlbGxEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+Cgrljp/lp4vlgLwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29udGVudHR5cGUKCiMgQ2xpcGJvYXJkQ2VsbERhdGEuY29udGVudFR5cGUgcHJvcGVydHkKCuWGheWuueexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbnRlbnRUeXBlOiBDZWxsQ29udGVudFR5cGU7CmBgYAoKIyMjIHN1YnR5cGUKCiMgQ2xpcGJvYXJkQ2VsbERhdGEuc3ViVHlwZSBwcm9wZXJ0eQoK5a2Q57G75Z6L77yI6aKE55WZ77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ViVHlwZT86IHN0cmluZzsKYGBgCgojIyMgdGV4dAoKIyBDbGlwYm9hcmRDZWxsRGF0YS50ZXh0IHByb3BlcnR5Cgrnuq/mlofmnKzooajnpLoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0OiBzdHJpbmc7CmBgYAoKIyMjIHZhbHVlCgojIENsaXBib2FyZENlbGxEYXRhLnZhbHVlIHByb3BlcnR5Cgrljp/lp4vlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZTogYW55OwpgYGAK
+# ClipboardCellData interface
+
+剪贴板单元格数据
+
+## Signature
+
+```typescript
+interface ClipboardCellData
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[contentType](./ClipboardCellData.md)
+
+</td><td>
+
+</td><td>
+
+[CellContentType](../types/CellContentType.md)
+
+</td><td>
+
+内容类型
+
+</td></tr>
+<tr><td>
+
+[subType?](./ClipboardCellData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 子类型（预留）
+
+</td></tr>
+<tr><td>
+
+[text](./ClipboardCellData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+纯文本表示
+
+</td></tr>
+<tr><td>
+
+[value](./ClipboardCellData.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+原始值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### contenttype
+
+# ClipboardCellData.contentType property
+
+内容类型
+
+## Signature
+
+```typescript
+contentType: CellContentType;
+```
+
+### subtype
+
+# ClipboardCellData.subType property
+
+子类型（预留）
+
+## Signature
+
+```typescript
+subType?: string;
+```
+
+### text
+
+# ClipboardCellData.text property
+
+纯文本表示
+
+## Signature
+
+```typescript
+text: string;
+```
+
+### value
+
+# ClipboardCellData.value property
+
+原始值
+
+## Signature
+
+```typescript
+value: any;
+```

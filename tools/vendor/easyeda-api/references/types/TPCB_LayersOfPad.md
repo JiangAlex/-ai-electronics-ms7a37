@@ -1,1 +1,12 @@
-IyBUUENCXF9MYXllcnNPZlBhZCB0eXBlCgpMYXllcnMgb2YgdGhlIHBhZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9MYXllcnNPZlBhZCA9IEVQQ0JfTGF5ZXJJZC5UT1AgfCBFUENCX0xheWVySWQuQk9UVE9NIHwgRVBDQl9MYXllcklkLk1VTFRJOwpgYGAKIyMgUmVmZXJlbmNlcwoKW0VQQ0JcX0xheWVySWQuVE9QXSguLi9lbnVtcy9FUENCX0xheWVySWQubWQpPCEtLSAtLT4sIFtFUENCXF9MYXllcklkLkJPVFRPTV0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKTwhLS0gLS0+LCBbRVBDQlxfTGF5ZXJJZC5NVUxUSV0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKQ==
+# TPCB\_LayersOfPad type
+
+Layers of the pad
+
+## Signature
+
+```typescript
+type TPCB_LayersOfPad = EPCB_LayerId.TOP | EPCB_LayerId.BOTTOM | EPCB_LayerId.MULTI;
+```
+## References
+
+[EPCB\_LayerId.TOP](../enums/EPCB_LayerId.md)<!-- -->, [EPCB\_LayerId.BOTTOM](../enums/EPCB_LayerId.md)<!-- -->, [EPCB\_LayerId.MULTI](../enums/EPCB_LayerId.md)

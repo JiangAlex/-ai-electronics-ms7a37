@@ -1,1 +1,9 @@
-IyBEYXRhQ2hhbmdlVHlwZSB0eXBlCgrmlbDmja7lj5jmm7TnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlIERhdGFDaGFuZ2VUeXBlID0gJ05PUk1BTCcgfCAnQ0hFQ0tFRCcgfCAnQVNDX1NPUlQnIHwgJ0RFU0NfU09SVCc7CmBgYA==
+# DataChangeType type
+
+数据变更类型
+
+## Signature
+
+```typescript
+type DataChangeType = 'NORMAL' | 'CHECKED' | 'ASC_SORT' | 'DESC_SORT';
+```

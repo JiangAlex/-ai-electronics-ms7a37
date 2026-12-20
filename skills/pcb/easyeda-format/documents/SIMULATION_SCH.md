@@ -1,1 +1,22 @@
-IyBTSU1VTEFUSU9OX1NDSAoKPiDov5Tlm54gW1NLSUxMLm1kXSguLi9TS0lMTC5tZCkg5YWl5Y+j5paH5qGjCgojIyDpoobln5/mpoLov7AKCioq5Lu/55yf5Y6f55CG5Zu+KirvvIhTSU1fU0NI77yJ5piv5Lu/55yf5YiG5p6Q5omA5Zyo55qEKirljp/nkIblm74qKuaWh+aho+OAguWug+S4juWOn+eQhuWbvumhteWQjOaXj+KAlOKAlOWFseeUqOWQjOS4gOWll+WbvuWFg+S4juWdkOagh+ezu++8iOingSBTQ0hfUEFHRSDnmoTor7TmmI7vvInvvIzlm6DogIzkuZ8qKuWFseeUqOWQjOS4gOS4que8luivkeWZqCoq44CC5a6D5LiL6Z2i5oyC552A5LiA5byg5oiW5aSa5bygKirku7/nnJ/pobUqKu+8iFNJTVVMQVRJT07vvInvvIzlhbPns7vmmK8qKuWPjeWQkSoq55qE77ya55Sx5Lu/55yf6aG155qEIE1FVEEg5oyH5Ye66Ieq5bex5bGe5LqO5ZOq5Lu95Lu/55yf5Y6f55CG5Zu+77yM5pys5paH5qGj6Ieq6Lqr5LiN6K6w5oyC6L296ICF44CCCiMjIOWbvuWFg+e0ouW8lQoKfCDnsbvlnosgfCDnroDov7AgfCDlm77lhYMgfCDlrprkuYkgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtUTVNpbVNjaGVtYXRpY10oLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OX1NDSC9tZXRhLm1kKSB8IOS7v+ecn+WOn+eQhuWbviBNRVRBIOexu+WeiyB8IE1FVEEgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NJTVVMQVRJT05fU0NIL21ldGEubWQpIHwKfCBbVERpZmZlcmVudGlhbFBhaXJXaXJlXSguLi9wcmltaXRpdmVzL1NJTVVMQVRJT05fU0NIL2RpZmZlcmVudGlhbF9wYWlyLm1kKSB8IOW3ruWIhuWvuSB8IERJRkZFUkVOVElBTF9QQUlSIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OX1NDSC9kaWZmZXJlbnRpYWxfcGFpci5tZCkgfAp8IFtUTmV0Q2xhc3NXaXJlXSguLi9wcmltaXRpdmVzL1NJTVVMQVRJT05fU0NIL25ldF9jbGFzcy5tZCkgfCDnvZHnu5znsbvvvIgqKue6v+agvOW8jyoq77yJIHwgTkVUX0NMQVNTIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OX1NDSC9uZXRfY2xhc3MubWQpIHwKfCBbVEVRTGVuTmV0R3JwV2lyZV0oLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OX1NDSC9lcWxfbmV0X2dycC5tZCkgfCDnrYnplb/nvZHnu5znu4TvvIgqKue6v+agvOW8jyoq77yJIHwgRVFMX05FVF9HUlAgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NJTVVMQVRJT05fU0NIL2VxbF9uZXRfZ3JwLm1kKSB8CgojIyBSZWxhdGVkIFJlc291cmNlcwoKLSBb6L+U5ZueIFNLSUxMLm1kXSguLi9TS0lMTC5tZCkKLSBb5omA5pyJIHByaW1pdGl2ZXNdKC4uL3ByaW1pdGl2ZXMvKQotIFvmiYDmnIkgZXhhbXBsZXNdKC4uL2V4YW1wbGVzLykKCg==
+# SIMULATION_SCH
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+**仿真原理图**（SIM_SCH）是仿真分析所在的**原理图**文档。它与原理图页同族——共用同一套图元与坐标系（见 SCH_PAGE 的说明），因而也**共用同一个编译器**。它下面挂着一张或多张**仿真页**（SIMULATION），关系是**反向**的：由仿真页的 META 指出自己属于哪份仿真原理图，本文档自身不记挂载者。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMSimSchematic](../primitives/SIMULATION_SCH/meta.md) | 仿真原理图 META 类型 | META | [详细](../primitives/SIMULATION_SCH/meta.md) |
+| [TDifferentialPairWire](../primitives/SIMULATION_SCH/differential_pair.md) | 差分对 | DIFFERENTIAL_PAIR | [详细](../primitives/SIMULATION_SCH/differential_pair.md) |
+| [TNetClassWire](../primitives/SIMULATION_SCH/net_class.md) | 网络类（**线格式**） | NET_CLASS | [详细](../primitives/SIMULATION_SCH/net_class.md) |
+| [TEQLenNetGrpWire](../primitives/SIMULATION_SCH/eql_net_grp.md) | 等长网络组（**线格式**） | EQL_NET_GRP | [详细](../primitives/SIMULATION_SCH/eql_net_grp.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

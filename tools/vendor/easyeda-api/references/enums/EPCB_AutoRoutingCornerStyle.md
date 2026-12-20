@@ -1,1 +1,52 @@
-IyBFUENCXF9BdXRvUm91dGluZ0Nvcm5lclN0eWxlIGVudW0KCkF1dG8gcm91dGluZyBjb3JuZXIgc3R5bGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfQXV0b1JvdXRpbmdDb3JuZXJTdHlsZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKREVHUkVFXF80NQoKPC90ZD48dGQ+CgpgMGAKCjwvdGQ+PHRkPgoKNDUg5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpERUdSRUVcXzkwCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+Cgo5MCDluqYKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_AutoRoutingCornerStyle enum
+
+Auto routing corner style
+
+## Signature
+
+```typescript
+enum EPCB_AutoRoutingCornerStyle
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DEGREE\_45
+
+</td><td>
+
+`0`
+
+</td><td>
+
+45 度
+
+</td></tr>
+<tr><td>
+
+DEGREE\_90
+
+</td><td>
+
+`1`
+
+</td><td>
+
+90 度
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,173 @@
-IyBJU1lTXF9FeHRlcm5hbEFwaUhlbHAgaW50ZXJmYWNlCgrmianlsZXms6jlhaXnmoTkuIrlsYLmjqXlj6MgSGVscCDlhYPmlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19FeHRlcm5hbEFwaUhlbHAKYGBgCgojIyBSZW1hcmtzCgrms6jlhowgZXh0ZXJuYWwg5o6l5Y+j5pe25Y+v6ZmE5bim5pys5YWD5pWw5o2u77yM5L6bIEhlbHAg5qGG5p625riQ6L+b5byP5oqr6Zyy77ybIEFJIOWPr+mAmui/hyBgZWRhLnN5c19IZWxwLmhlbHAoJ2V4dGVybmFsJywgbmFtZXNwYWNlLCBhcGlOYW1lKWAg5p+l6K+iCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2NyaXB0aW9uP10oLi9JU1lTX0V4dGVybmFsQXBpSGVscC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOivpue7huivtOaYjgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V4YW1wbGU/XSguL0lTWVNfRXh0ZXJuYWxBcGlIZWxwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2/55So56S65L6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyYW1zP10oLi9JU1lTX0V4dGVybmFsQXBpSGVscC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDt7IG5hbWU6IHN0cmluZzsgdHlwZT86IHN0cmluZzsgZGVzY3JpcHRpb24/OiBzdHJpbmc7IHJlcXVpcmVkPzogYm9vbGVhbiB9Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWl5Y+C6K+05piOCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmV0dXJucz9dKC4vSVNZU19FeHRlcm5hbEFwaUhlbHAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgdHlwZT86IHN0cmluZzsgZGVzY3JpcHRpb24/OiBzdHJpbmcgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi/lOWbnuWAvOivtOaYjgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlP10oLi9JU1lTX0V4dGVybmFsQXBpSGVscC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaOpeWPo+agh+mimAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXNjcmlwdGlvbgoKIyBJU1lTXF9FeHRlcm5hbEFwaUhlbHAuZGVzY3JpcHRpb24gcHJvcGVydHkKCuivpue7huivtOaYjgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2NyaXB0aW9uPzogc3RyaW5nOwpgYGAKCiMjIyBleGFtcGxlCgojIElTWVNcX0V4dGVybmFsQXBpSGVscC5leGFtcGxlIHByb3BlcnR5Cgrkvb/nlKjnpLrkvosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleGFtcGxlPzogc3RyaW5nOwpgYGAKCiMjIyBwYXJhbXMKCiMgSVNZU1xfRXh0ZXJuYWxBcGlIZWxwLnBhcmFtcyBwcm9wZXJ0eQoK5YWl5Y+C6K+05piOCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFyYW1zPzogQXJyYXk8eyBuYW1lOiBzdHJpbmc7IHR5cGU/OiBzdHJpbmc7IGRlc2NyaXB0aW9uPzogc3RyaW5nOyByZXF1aXJlZD86IGJvb2xlYW4gfT47CmBgYAoKIyMjIHJldHVybnMKCiMgSVNZU1xfRXh0ZXJuYWxBcGlIZWxwLnJldHVybnMgcHJvcGVydHkKCui/lOWbnuWAvOivtOaYjgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJldHVybnM/OiB7IHR5cGU/OiBzdHJpbmc7IGRlc2NyaXB0aW9uPzogc3RyaW5nIH07CmBgYAoKIyMjIHRpdGxlCgojIElTWVNcX0V4dGVybmFsQXBpSGVscC50aXRsZSBwcm9wZXJ0eQoK5o6l5Y+j5qCH6aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU/OiBzdHJpbmc7CmBgYAo=
+# ISYS\_ExternalApiHelp interface
+
+扩展注入的上层接口 Help 元数据
+
+## Signature
+
+```typescript
+interface ISYS_ExternalApiHelp
+```
+
+## Remarks
+
+注册 external 接口时可附带本元数据，供 Help 框架渐进式披露； AI 可通过 `eda.sys_Help.help('external', namespace, apiName)` 查询
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[description?](./ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 详细说明
+
+</td></tr>
+<tr><td>
+
+[example?](./ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 使用示例
+
+</td></tr>
+<tr><td>
+
+[params?](./ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;{ name: string; type?: string; description?: string; required?: boolean }&gt;
+
+</td><td>
+
+_(Optional)_ 入参说明
+
+</td></tr>
+<tr><td>
+
+[returns?](./ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+</td><td>
+
+\{ type?: string; description?: string \}
+
+</td><td>
+
+_(Optional)_ 返回值说明
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 接口标题
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### description
+
+# ISYS\_ExternalApiHelp.description property
+
+详细说明
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### example
+
+# ISYS\_ExternalApiHelp.example property
+
+使用示例
+
+## Signature
+
+```typescript
+example?: string;
+```
+
+### params
+
+# ISYS\_ExternalApiHelp.params property
+
+入参说明
+
+## Signature
+
+```typescript
+params?: Array<{ name: string; type?: string; description?: string; required?: boolean }>;
+```
+
+### returns
+
+# ISYS\_ExternalApiHelp.returns property
+
+返回值说明
+
+## Signature
+
+```typescript
+returns?: { type?: string; description?: string };
+```
+
+### title
+
+# ISYS\_ExternalApiHelp.title property
+
+接口标题
+
+## Signature
+
+```typescript
+title?: string;
+```

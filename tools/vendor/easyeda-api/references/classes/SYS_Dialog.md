@@ -1,1 +1,815 @@
-IyBTWVNcX0RpYWxvZyBjbGFzcwoKU3lzdGVtIC8gZGlhbG9nIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0RpYWxvZwpgYGAKCiMjIFJlbWFya3MKCkdlbmVyYXRlIGRpYWxvZyB3aW5kb3dzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlRGVzaWduUG9ydGFsKCldKC4vU1lTX0RpYWxvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpDcmVhdGUgYSBjb21tdW5pY2F0aW9uIGVudHJ5IGZvciBhIGNvbXBvbmVudGl6ZWQgcG9wdXAgd2luZG93Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd0NvbmZpcm1hdGlvbk1lc3NhZ2UoY29udGVudCwgdGl0bGUsIG1haW5CdXR0b25UaXRsZSwgYnV0dG9uVGl0bGUsIGNhbGxiYWNrRm4pXSguL1NZU19EaWFsb2cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2hvdyBhIGNvbmZpcm1hdGlvbiBkaWFsb2cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93SW5mb3JtYXRpb25NZXNzYWdlKGNvbnRlbnQsIHRpdGxlLCBidXR0b25UaXRsZSldKC4vU1lTX0RpYWxvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpTaG93IGFuIGluZm9ybWF0aW9uIGRpYWxvZwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3dJbnB1dERpYWxvZyhiZWZvcmVDb250ZW50LCBhZnRlckNvbnRlbnQsIHRpdGxlLCB0eXBlLCB2YWx1ZSwgb3RoZXJQcm9wZXJ0eSwgY2FsbGJhY2tGbildKC4vU1lTX0RpYWxvZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2hvdyBhbiBpbnB1dCBkaWFsb2cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93U2VsZWN0RGlhbG9nKG9wdGlvbnMsIGJlZm9yZUNvbnRlbnQsIGFmdGVyQ29udGVudCwgdGl0bGUsIGRlZmF1bHRPcHRpb24sIG11bHRpcGxlLCBjYWxsYmFja0ZuKV0oLi9TWVNfRGlhbG9nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBTaG93IGEgc2VsZWN0IGRpYWxvZwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3dTZWxlY3REaWFsb2cob3B0aW9ucywgYmVmb3JlQ29udGVudCwgYWZ0ZXJDb250ZW50LCB0aXRsZSwgZGVmYXVsdE9wdGlvbiwgbXVsdGlwbGUsIGNhbGxiYWNrRm4pXSguL1NZU19EaWFsb2cubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNob3cgYSBtdWx0aS1zZWxlY3QgZGlhbG9nCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGVkZXNpZ25wb3J0YWwKCiMgU1lTXF9EaWFsb2cuY3JlYXRlRGVzaWduUG9ydGFsKCkgbWV0aG9kCgpDcmVhdGUgYSBjb21tdW5pY2F0aW9uIGVudHJ5IGZvciBhIGNvbXBvbmVudGl6ZWQgcG9wdXAgd2luZG93CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlRGVzaWduUG9ydGFsKCk6IElEZXNpZ25Qb3J0YWw7CmBgYAoKIyMgUmV0dXJucwoKW0lEZXNpZ25Qb3J0YWxdKC4uL2ludGVyZmFjZXMvSURlc2lnblBvcnRhbC5tZCkKCkEgY29tbXVuaWNhdGlvbiBvYmplY3QgaW1wbGVtZW50aW5nIElEZXNpZ25Qb3J0YWwKCiMjIFJlbWFya3MKClJldHVybnMgYW4gSURlc2lnblBvcnRhbCBvYmplY3QsIHVzZWQgYnkgZXh0ZW5zaW9ucyBpbiBjb25qdW5jdGlvbiB3aXRoIHRoZSBWaXJ0dWFsUmVuZGVyIC8gdmlydHVhbCBtYWNoaW5lIGNvbXBvbmVudCBvZiBsYy1lZGl0b3ItZGVzaWduLXJlYWN0LiBBbGwgY29tbXVuaWNhdGlvbiAoc2VuZGluZyBtZXNzYWdlcyArIHJlY2VpdmluZyBldmVudHMpIGlzIGVuY2Fwc3VsYXRlZCBpbnNpZGUgdGhlIG9iamVjdC4KCiMjIyBzaG93Y29uZmlybWF0aW9ubWVzc2FnZQoKIyBTWVNcX0RpYWxvZy5zaG93Q29uZmlybWF0aW9uTWVzc2FnZSgpIG1ldGhvZAoKU2hvdyBhIGNvbmZpcm1hdGlvbiBkaWFsb2cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93Q29uZmlybWF0aW9uTWVzc2FnZSgKCWNvbnRlbnQ6IHN0cmluZywKCXRpdGxlPzogc3RyaW5nLAoJbWFpbkJ1dHRvblRpdGxlPzogc3RyaW5nLAoJYnV0dG9uVGl0bGU/OiBzdHJpbmcsCgljYWxsYmFja0ZuPzogKG1haW5CdXR0b25DbGlja2VkOiBib29sZWFuKSA9PiB2b2lkLAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb250ZW50Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZXNzYWdlIHRleHQuIExpbmUgYnJlYWtzIGNhbiBiZSB1c2VkIHdpdGggYFxuYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQb3B1cCB3aW5kb3cgdGl0bGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm1haW5CdXR0b25UaXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFByaW1hcnkgYnV0dG9uIHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpidXR0b25UaXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFByaW1hcnkgYnV0dG9uIHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCihtYWluQnV0dG9uQ2xpY2tlZDogYm9vbGVhbikgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2FsbGJhY2sgZnVuY3Rpb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKU2hvdyBhIHdpbmRvdyB3aXRoIGNvbmZpcm1hdGlvbiBhbmQgY2FuY2VsIGJ1dHRvbnMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5by55Ye656Gu6K6k56qX5Y+j77yM562J5b6F55So5oi354K55Ye7CmVkYS5zeXNfRGlhbG9nLnNob3dDb25maXJtYXRpb25NZXNzYWdlKAoJJ+WNs+WwhuWIoOmZpOmAieS4reeahCAzIOS4quWbvuWFg++8jOaYr+WQpue7p+e7re+8nycsCgkn5Yig6Zmk56Gu6K6kJywgLy8g56qX5Y+j5qCH6aKYCgkn5Yig6ZmkJywgLy8g5Li75oyJ6ZKu77yI56Gu6K6k77yJCgkn5Y+W5raIJywgLy8g5qyh5oyJ6ZKu77yI5Y+W5raI77yJCgkobWFpbkJ1dHRvbkNsaWNrZWQpID0+IHsKCQlpZiAobWFpbkJ1dHRvbkNsaWNrZWQpIHsKCQkJY29uc29sZS5sb2coJ+eUqOaIt+eCueWHu+S6huS4u+aMiemSru+8iOWIoOmZpO+8iScpOwoJCX0KCQllbHNlIHsKCQkJY29uc29sZS5sb2coJ+eUqOaIt+eCueWHu+S6huasoeaMiemSru+8iOWPlua2iO+8iScpOwoJCX0KCX0KKTsKCi8vIDIuIOeql+WPo+W3suW8ueWHuu+8jOacrOaWueazleaXoOi/lOWbnuWAvO+8m+Wbnuiwg+mcgOeUqOaIt+eCueWHu+aMiemSruWQjuaJjeS8muinpuWPkQpjb25zb2xlLmxvZygn5bey5by55Ye656Gu6K6k56qX5Y+jJyk7CmBgYAoKIyMjIHNob3dpbmZvcm1hdGlvbm1lc3NhZ2UKCiMgU1lTXF9EaWFsb2cuc2hvd0luZm9ybWF0aW9uTWVzc2FnZSgpIG1ldGhvZAoKU2hvdyBhbiBpbmZvcm1hdGlvbiBkaWFsb2cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93SW5mb3JtYXRpb25NZXNzYWdlKGNvbnRlbnQ6IHN0cmluZywgdGl0bGU/OiBzdHJpbmcsIGJ1dHRvblRpdGxlPzogc3RyaW5nKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29udGVudAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTWVzc2FnZSB0ZXh0LiBMaW5lIGJyZWFrcyBjYW4gYmUgdXNlZCB3aXRoIGBcbmAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnRpdGxlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUG9wdXAgd2luZG93IHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpidXR0b25UaXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJ1dHRvbiB0aXRsZS4gSWYgZW1wdHksIHRoZSBidXR0b24gaXMgbm90IGRpc3BsYXllZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpTaG93IGEgdGV4dCBtZXNzYWdlIHdpbmRvdwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlvLnlh7rmtojmga/nqpflj6PvvIhjb250ZW50IOeUqCBcbiDmjaLooYzlsZXnpLrkuKTooYzlhoXlrrnvvIkKZWRhLnN5c19EaWFsb2cuc2hvd0luZm9ybWF0aW9uTWVzc2FnZSgnRFJDIOajgOafpeWujOaIkFxuIOWFseajgOafpSAxMjgg5Liq5Zu+5YWD77yM5pyq5Y+R546w6L+d6KeEJywgJ+ajgOafpee7k+aenCcsICfnn6XpgZPkuoYnKTsKCi8vIDIuIOeql+WPo+eri+WNs+W8ueWHuu+8m+acrOaWueazleaXoOi/lOWbnuWAvO+8jOS5n+S4jemYu+WhnuWQjue7reS7o+eggQpjb25zb2xlLmxvZygn5bey5by55Ye65raI5oGv56qX5Y+jJyk7CmBgYAoKIyMjIHNob3dpbnB1dGRpYWxvZwoKIyBTWVNcX0RpYWxvZy5zaG93SW5wdXREaWFsb2coKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNob3cgYW4gaW5wdXQgZGlhbG9nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2hvd0lucHV0RGlhbG9nKAoJYmVmb3JlQ29udGVudD86IHN0cmluZywKCWFmdGVyQ29udGVudD86IHN0cmluZywKCXRpdGxlPzogc3RyaW5nLAoJdHlwZT86CgkJfCAnY29sb3InCgkJfCAnZGF0ZScKCQl8ICdkYXRldGltZS1sb2NhbCcKCQl8ICdlbWFpbCcKCQl8ICdtb3V0aCcKCQl8ICdudW1iZXInCgkJfCAncGFzc3dvcmQnCgkJfCAndGVsJwoJCXwgJ3RleHQnCgkJfCAndGltZScKCQl8ICd1cmwnCgkJfCAnd2VlaycsCgl2YWx1ZT86IHN0cmluZyB8IG51bWJlciwKCW90aGVyUHJvcGVydHk/OiBJU1lTX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMsCgljYWxsYmFja0ZuPzogKHZhbHVlOiBhbnkpID0+IHZvaWQsCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmJlZm9yZUNvbnRlbnQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBUZXh0IGFib3ZlIHRoZSBpbnB1dCBib3gKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFmdGVyQ29udGVudAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFRleHQgYmVsb3cgdGhlIGlucHV0IGJveAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQb3B1cCB3aW5kb3cgdGl0bGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnR5cGUKCjwvdGQ+PHRkPgoKJ2NvbG9yJyBcfCAnZGF0ZScgXHwgJ2RhdGV0aW1lLWxvY2FsJyBcfCAnZW1haWwnIFx8ICdtb3V0aCcgXHwgJ251bWJlcicgXHwgJ3Bhc3N3b3JkJyBcfCAndGVsJyBcfCAndGV4dCcgXHwgJ3RpbWUnIFx8ICd1cmwnIFx8ICd3ZWVrJwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSW5wdXQgYm94IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnZhbHVlCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERlZmF1bHQgdmFsdWUgb2YgdGhlIGlucHV0IGJveAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKb3RoZXJQcm9wZXJ0eQoKPC90ZD48dGQ+CgpbSVNZU1xfRGlhbG9nU2hvd0lucHV0T3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU1lTX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBPdGhlciBwYXJhbWV0ZXJzLiBSZWZlciB0byBbVGhlIEhUTUwgSW5wdXQgZWxlbWVudF0oaHR0cHM6Ly9kZXZlbG9wZXIubW96aWxsYS5vcmcvZG9jcy9XZWIvSFRNTC9FbGVtZW50L2lucHV0I2F0dHJpYnV0ZXMpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCih2YWx1ZTogYW55KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDYWxsYmFjayBmdW5jdGlvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgpUaGUgdmFsdWUgZW50ZXJlZCBieSB0aGUgdXNlciwgYWx3YXlzIG9mIHR5cGUgYHN0cmluZ2A8IS0tIC0tPiwgdW5sZXNzIHRoZSB1c2VyIGNsaWNrcyB0aGUgXCpcKkNhbmNlbFwqXCogYnV0dG9uCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOW8ueWHuuaVsOWtl+i+k+WFpeeql+WPo++8iOm7mOiupOWAvCA177yM6IyD5Zu0IDHvvZ4xMDDvvIkKZWRhLnN5c19EaWFsb2cuc2hvd0lucHV0RGlhbG9nKAoJJ+ivt+i+k+WFpemTuumTnOmXtOi3nScsIC8vIOi+k+WFpeahhuS4iuaWueaWh+WtlwoJJ+i+k+WFpSAx772eMTAwIOS5i+mXtOeahOaVtOaVsO+8iOWNleS9jSBtaWzvvIknLCAvLyDovpPlhaXmoYbkuIvmlrnmloflrZcKCSfpk7rpk5zorr7nva4nLCAvLyDnqpflj6PmoIfpopgKCSdudW1iZXInLCAvLyDovpPlhaXnsbvlnovvvIjlkIwgSFRNTCBpbnB1dCDnmoQgdHlwZe+8iQoJNSwgLy8g6buY6K6k5YC8Cgl7IG1pbjogMSwgbWF4OiAxMDAsIHN0ZXA6IDEgfSwgLy8g5YW25a6D6L6T5YWl5bGe5oCn77yIbWlu44CBbWF444CBc3RlcCDnrYnvvIkKCSh2YWx1ZSkgPT4gewoJCWNvbnNvbGUubG9nKCfnlKjmiLfovpPlhaXnmoTpl7Tot53vvJonLCB2YWx1ZSk7Cgl9Cik7CgovLyAyLiDnqpflj6Plt7LlvLnlh7rvvJvlm57osIPpnIDnlKjmiLfngrnlh7vnoa7orqTlkI7miY3kvJrop6blj5EKY29uc29sZS5sb2coJ+W3suW8ueWHuui+k+WFpeeql+WPoycpOwpgYGAKCiMjIyBzaG93c2VsZWN0ZGlhbG9nCgojIFNZU1xfRGlhbG9nLnNob3dTZWxlY3REaWFsb2coKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNob3cgYSBzZWxlY3QgZGlhbG9nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2hvd1NlbGVjdERpYWxvZygKCW9wdGlvbnM6IEFycmF5PHN0cmluZz4gfCBBcnJheTxJU1lTX0RpYWxvZ1NlbGVjdE9wdGlvbj4sCgliZWZvcmVDb250ZW50Pzogc3RyaW5nLAoJYWZ0ZXJDb250ZW50Pzogc3RyaW5nLAoJdGl0bGU/OiBzdHJpbmcsCglkZWZhdWx0T3B0aW9uPzogc3RyaW5nLAoJbXVsdGlwbGU/OiBmYWxzZSwKCWNhbGxiYWNrRm4/OiAodmFsdWU6IHN0cmluZykgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCik6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OyBcfCBBcnJheSZsdDtbSVNZU1xfRGlhbG9nU2VsZWN0T3B0aW9uXSguLi9pbnRlcmZhY2VzL0lTWVNfRGlhbG9nU2VsZWN0T3B0aW9uLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpPcHRpb24gbGlzdCwgd2hpY2ggY2FuIGJlIGFuIGFycmF5IG9mIHN0cmluZ3Mgb3IgYW4gYXJyYXkgb2Ygb2JqZWN0cy4gV2hlbiBgZGVmYXVsdE9wdGlvbmAgaXMgbm90IHNwZWNpZmllZCwgdGhlIGRlZmF1bHQgdmFsdWUgaXMgdGhlIGZpcnN0IGl0ZW0gb2YgdGhlIGxpc3QuIElmIGl0IGlzIGFuIGFycmF5IG9mIHN0cmluZ3MsIHRoZSB2YWx1ZSBhbmQgZGlzcGxheSBjb250ZW50IG9mIHRoZSBvcHRpb24gcmVtYWluIHRoZSBzYW1lLiBJZiBpdCBpcyBhbiBhcnJheSBvZiBvYmplY3RzLCBgdmFsdWVgIHJlcHJlc2VudHMgdGhlIHZhbHVlIG9mIHRoZSBvcHRpb24sIGFuZCBgZGlzcGxheUNvbnRlbnRgIHJlcHJlc2VudHMgdGhlIGRpc3BsYXkgY29udGVudCBvZiB0aGUgb3B0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpiZWZvcmVDb250ZW50Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVGV4dCBhYm92ZSB0aGUgc2VsZWN0IGJveAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYWZ0ZXJDb250ZW50Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVGV4dCBiZWxvdyB0aGUgc2VsZWN0IGJveAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBTZWxlY3QgYm94IHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpkZWZhdWx0T3B0aW9uCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGVmYXVsdCBvcHRpb24sIHVzaW5nIHRoZSBvcHRpb24gdmFsdWUgYXMgdGhlIG1hdGNoaW5nIHBhcmFtZXRlci4gSWYgdGhlIGBtdWx0aXBsZWAgcGFyYW1ldGVyIGlzIGB0cnVlYDwhLS0gLS0+LCBhbiBhcnJheSBvZiBzdHJpbmdzIG5lZWRzIHRvIGJlIHBhc3NlZCBoZXJlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgptdWx0aXBsZQoKPC90ZD48dGQ+CgpmYWxzZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBtdWx0aXBsZSBzZWxlY3Rpb24gaXMgc3VwcG9ydGVkLiBCeSBkZWZhdWx0LCBpdCBpcyBhIHNpbmdsZS1zZWxlY3QgYm94Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCih2YWx1ZTogc3RyaW5nKSA9Jmd0OyB2b2lkIFx8IFByb21pc2UmbHQ7dm9pZCZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENhbGxiYWNrIGZ1bmN0aW9uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnZvaWQKClRoZSB2YWx1ZSBzZWxlY3RlZCBieSB0aGUgdXNlciwgY29ycmVzcG9uZGluZyB0byB0aGUgYHZhbHVlYCBmaWVsZCBpbiB0aGUgcGFzc2VkLWluIGBvcHRpb25zYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDljZXpgInvvJrlr7nosaHmlbDnu4TorqkgdmFsdWUg5LiO5bGV56S65paH5qGI5YiG56a777yM6buY6K6k6YCJ5LitIFRPUAplZGEuc3lzX0RpYWxvZy5zaG93U2VsZWN0RGlhbG9nKAoJWwoJCXsgdmFsdWU6ICdUT1AnLCBkaXNwbGF5Q29udGVudDogJ+mhtuWxgicgfSwKCQl7IHZhbHVlOiAnQk9UVE9NJywgZGlzcGxheUNvbnRlbnQ6ICflupXlsYInIH0KCV0sCgkn6K+36YCJ5oup5Lid5Y2w5pS+572u55qE5bGCJywgLy8g6YCJ5oup5qGG5LiK5pa55paH5a2XCgkn6K6+572u5Lya5bqU55So5Yiw5YWo6YOo5Lid5Y2wJywgLy8g6YCJ5oup5qGG5LiL5pa55paH5a2XCgkn5Lid5Y2w5bGC6K6+572uJywgLy8g56qX5Y+j5qCH6aKYCgknVE9QJywgLy8g6buY6K6k6YCJ6aG577yI5Yy56YWN6YCJ6aG555qEIHZhbHVl77yJCglmYWxzZSwgLy8g5Y2V6YCJCgkodmFsdWUpID0+IHsKCQljb25zb2xlLmxvZygn5Y2V6YCJ57uT5p6c77yaJywgdmFsdWUpOwoJfQopOwoKLy8gMi4g5aSa6YCJ77ya5a2X56ym5Liy5pWw57uE5L2c6YCJ6aG577yMbXVsdGlwbGUg5LygIHRydWXvvIzpu5jorqTpgInkuK3kuKTpobkKZWRhLnN5c19EaWFsb2cuc2hvd1NlbGVjdERpYWxvZygKCVsnRFJDJywgJ0JPTScsICdHZXJiZXInXSwKCSfor7fpgInmi6npnIDopoHlr7zlh7rnmoTlhoXlrrknLCAvLyDlpJrpgInmoYbkuIrmlrnmloflrZcKCScnLCAvLyDlpJrpgInmoYbkuIvmlrnmloflrZcKCSflr7zlh7rorr7nva4nLCAvLyDnqpflj6PmoIfpopgKCVsnRFJDJywgJ0JPTSddLCAvLyDpu5jorqTpgInpobnmlbDnu4QKCXRydWUsIC8vIOWkmumAiQoJKHZhbHVlcykgPT4gewoJCWNvbnNvbGUubG9nKCflpJrpgInnu5PmnpzvvJonLCB2YWx1ZXMpOwoJfQopOwoKLy8gMy4g5Lik5Liq56qX5Y+j5bey5by55Ye677yb5Zue6LCD6ZyA55So5oi354K55Ye756Gu6K6k5ZCO5omN5Lya6Kem5Y+RCmNvbnNvbGUubG9nKCflt7LlvLnlh7rpgInmi6nnqpflj6PvvIjljZXpgIkgKyDlpJrpgInvvIknKTsKYGBgCgojIyMgc2hvd3NlbGVjdGRpYWxvZ18xCgojIFNZU1xfRGlhbG9nLnNob3dTZWxlY3REaWFsb2coKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNob3cgYSBtdWx0aS1zZWxlY3QgZGlhbG9nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2hvd1NlbGVjdERpYWxvZygKCW9wdGlvbnM6IEFycmF5PHN0cmluZz4gfCBBcnJheTxJU1lTX0RpYWxvZ1NlbGVjdE9wdGlvbj4sCgliZWZvcmVDb250ZW50Pzogc3RyaW5nLAoJYWZ0ZXJDb250ZW50Pzogc3RyaW5nLAoJdGl0bGU/OiBzdHJpbmcsCglkZWZhdWx0T3B0aW9uPzogQXJyYXk8c3RyaW5nPiwKCW11bHRpcGxlPzogdHJ1ZSwKCWNhbGxiYWNrRm4/OiAodmFsdWU6IEFycmF5PHN0cmluZz4pID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+LAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcHRpb25zCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsgXHwgQXJyYXkmbHQ7W0lTWVNcX0RpYWxvZ1NlbGVjdE9wdGlvbl0oLi4vaW50ZXJmYWNlcy9JU1lTX0RpYWxvZ1NlbGVjdE9wdGlvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKT3B0aW9uIGxpc3QsIHdoaWNoIGNhbiBiZSBhbiBhcnJheSBvZiBzdHJpbmdzIG9yIGFuIGFycmF5IG9mIG9iamVjdHMuIFdoZW4gYGRlZmF1bHRPcHRpb25gIGlzIG5vdCBzcGVjaWZpZWQsIHRoZSBkZWZhdWx0IHZhbHVlIGlzIHRoZSBmaXJzdCBpdGVtIG9mIHRoZSBsaXN0LiBJZiBpdCBpcyBhbiBhcnJheSBvZiBzdHJpbmdzLCB0aGUgdmFsdWUgYW5kIGRpc3BsYXkgY29udGVudCBvZiB0aGUgb3B0aW9uIHJlbWFpbiB0aGUgc2FtZS4gSWYgaXQgaXMgYW4gYXJyYXkgb2Ygb2JqZWN0cywgYHZhbHVlYCByZXByZXNlbnRzIHRoZSB2YWx1ZSBvZiB0aGUgb3B0aW9uLCBhbmQgYGRpc3BsYXlDb250ZW50YCByZXByZXNlbnRzIHRoZSBkaXNwbGF5IGNvbnRlbnQgb2YgdGhlIG9wdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYmVmb3JlQ29udGVudAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFRleHQgYWJvdmUgdGhlIG11bHRpLXNlbGVjdCBib3gKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFmdGVyQ29udGVudAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFRleHQgYmVsb3cgdGhlIG11bHRpLXNlbGVjdCBib3gKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnRpdGxlCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTXVsdGktc2VsZWN0IGJveCB0aXRsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZGVmYXVsdE9wdGlvbgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZWZhdWx0IG9wdGlvbiBhcnJheSwgdXNpbmcgdGhlIG9wdGlvbiB2YWx1ZXMgYXMgbWF0Y2hpbmcgcGFyYW1ldGVycwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbXVsdGlwbGUKCjwvdGQ+PHRkPgoKdHJ1ZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBtdWx0aXBsZSBzZWxlY3Rpb24gaXMgc3VwcG9ydGVkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjYWxsYmFja0ZuCgo8L3RkPjx0ZD4KCih2YWx1ZTogQXJyYXkmbHQ7c3RyaW5nJmd0OykgPSZndDsgdm9pZCBcfCBQcm9taXNlJmx0O3ZvaWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDYWxsYmFjayBmdW5jdGlvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgpBcnJheSBvZiB0aGUgc2V0IG9mIHZhbHVlcyBzZWxlY3RlZCBieSB0aGUgdXNlciwgY29ycmVzcG9uZGluZyB0byB0aGUgYHZhbHVlYCBmaWVsZHMgaW4gdGhlIHBhc3NlZC1pbiBgb3B0aW9uc2AK
+# SYS\_Dialog class
+
+System / dialog class
+
+## Signature
+
+```typescript
+class SYS_Dialog
+```
+
+## Remarks
+
+Generate dialog windows
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createDesignPortal()](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+Create a communication entry for a componentized popup window
+
+</td></tr>
+<tr><td>
+
+[showConfirmationMessage(content, title, mainButtonTitle, buttonTitle, callbackFn)](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+Show a confirmation dialog
+
+</td></tr>
+<tr><td>
+
+[showInformationMessage(content, title, buttonTitle)](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+Show an information dialog
+
+</td></tr>
+<tr><td>
+
+[showInputDialog(beforeContent, afterContent, title, type, value, otherProperty, callbackFn)](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Show an input dialog
+
+</td></tr>
+<tr><td>
+
+[showSelectDialog(options, beforeContent, afterContent, title, defaultOption, multiple, callbackFn)](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Show a select dialog
+
+</td></tr>
+<tr><td>
+
+[showSelectDialog(options, beforeContent, afterContent, title, defaultOption, multiple, callbackFn)](./SYS_Dialog.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Show a multi-select dialog
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### createdesignportal
+
+# SYS\_Dialog.createDesignPortal() method
+
+Create a communication entry for a componentized popup window
+
+## Signature
+
+```typescript
+function createDesignPortal(): IDesignPortal;
+```
+
+## Returns
+
+[IDesignPortal](../interfaces/IDesignPortal.md)
+
+A communication object implementing IDesignPortal
+
+## Remarks
+
+Returns an IDesignPortal object, used by extensions in conjunction with the VirtualRender / virtual machine component of lc-editor-design-react. All communication (sending messages + receiving events) is encapsulated inside the object.
+
+### showconfirmationmessage
+
+# SYS\_Dialog.showConfirmationMessage() method
+
+Show a confirmation dialog
+
+## Signature
+
+```typescript
+function showConfirmationMessage(
+	content: string,
+	title?: string,
+	mainButtonTitle?: string,
+	buttonTitle?: string,
+	callbackFn?: (mainButtonClicked: boolean) => void,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+content
+
+</td><td>
+
+string
+
+</td><td>
+
+Message text. Line breaks can be used with `\n`
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Popup window title
+
+</td></tr>
+<tr><td>
+
+mainButtonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary button title
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary button title
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(mainButtonClicked: boolean) =&gt; void
+
+</td><td>
+
+_(Optional)_ Callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Show a window with confirmation and cancel buttons
+
+## Example
+
+```javascript
+// 1. 弹出确认窗口，等待用户点击
+eda.sys_Dialog.showConfirmationMessage(
+	'即将删除选中的 3 个图元，是否继续？',
+	'删除确认', // 窗口标题
+	'删除', // 主按钮（确认）
+	'取消', // 次按钮（取消）
+	(mainButtonClicked) => {
+		if (mainButtonClicked) {
+			console.log('用户点击了主按钮（删除）');
+		}
+		else {
+			console.log('用户点击了次按钮（取消）');
+		}
+	}
+);
+
+// 2. 窗口已弹出，本方法无返回值；回调需用户点击按钮后才会触发
+console.log('已弹出确认窗口');
+```
+
+### showinformationmessage
+
+# SYS\_Dialog.showInformationMessage() method
+
+Show an information dialog
+
+## Signature
+
+```typescript
+function showInformationMessage(content: string, title?: string, buttonTitle?: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+content
+
+</td><td>
+
+string
+
+</td><td>
+
+Message text. Line breaks can be used with `\n`
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Popup window title
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Button title. If empty, the button is not displayed
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Show a text message window
+
+## Example
+
+```javascript
+// 1. 弹出消息窗口（content 用 \n 换行展示两行内容）
+eda.sys_Dialog.showInformationMessage('DRC 检查完成\n 共检查 128 个图元，未发现违规', '检查结果', '知道了');
+
+// 2. 窗口立即弹出；本方法无返回值，也不阻塞后续代码
+console.log('已弹出消息窗口');
+```
+
+### showinputdialog
+
+# SYS\_Dialog.showInputDialog() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Show an input dialog
+
+## Signature
+
+```typescript
+function showInputDialog(
+	beforeContent?: string,
+	afterContent?: string,
+	title?: string,
+	type?:
+		| 'color'
+		| 'date'
+		| 'datetime-local'
+		| 'email'
+		| 'mouth'
+		| 'number'
+		| 'password'
+		| 'tel'
+		| 'text'
+		| 'time'
+		| 'url'
+		| 'week',
+	value?: string | number,
+	otherProperty?: ISYS_DialogShowInputOptions,
+	callbackFn?: (value: any) => void,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+beforeContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text above the input box
+
+</td></tr>
+<tr><td>
+
+afterContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text below the input box
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Popup window title
+
+</td></tr>
+<tr><td>
+
+type
+
+</td><td>
+
+'color' \| 'date' \| 'datetime-local' \| 'email' \| 'mouth' \| 'number' \| 'password' \| 'tel' \| 'text' \| 'time' \| 'url' \| 'week'
+
+</td><td>
+
+_(Optional)_ Input box type
+
+</td></tr>
+<tr><td>
+
+value
+
+</td><td>
+
+string \| number
+
+</td><td>
+
+_(Optional)_ Default value of the input box
+
+</td></tr>
+<tr><td>
+
+otherProperty
+
+</td><td>
+
+[ISYS\_DialogShowInputOptions](../interfaces/ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+_(Optional)_ Other parameters. Refer to [The HTML Input element](https://developer.mozilla.org/docs/Web/HTML/Element/input#attributes)
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(value: any) =&gt; void
+
+</td><td>
+
+_(Optional)_ Callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+The value entered by the user, always of type `string`<!-- -->, unless the user clicks the \*\*Cancel\*\* button
+
+## Example
+
+```javascript
+// 1. 弹出数字输入窗口（默认值 5，范围 1～100）
+eda.sys_Dialog.showInputDialog(
+	'请输入铺铜间距', // 输入框上方文字
+	'输入 1～100 之间的整数（单位 mil）', // 输入框下方文字
+	'铺铜设置', // 窗口标题
+	'number', // 输入类型（同 HTML input 的 type）
+	5, // 默认值
+	{ min: 1, max: 100, step: 1 }, // 其它输入属性（min、max、step 等）
+	(value) => {
+		console.log('用户输入的间距：', value);
+	}
+);
+
+// 2. 窗口已弹出；回调需用户点击确认后才会触发
+console.log('已弹出输入窗口');
+```
+
+### showselectdialog
+
+# SYS\_Dialog.showSelectDialog() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Show a select dialog
+
+## Signature
+
+```typescript
+function showSelectDialog(
+	options: Array<string> | Array<ISYS_DialogSelectOption>,
+	beforeContent?: string,
+	afterContent?: string,
+	title?: string,
+	defaultOption?: string,
+	multiple?: false,
+	callbackFn?: (value: string) => void | Promise<void>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+Array&lt;string&gt; \| Array&lt;[ISYS\_DialogSelectOption](../interfaces/ISYS_DialogSelectOption.md)<!-- -->&gt;
+
+</td><td>
+
+Option list, which can be an array of strings or an array of objects. When `defaultOption` is not specified, the default value is the first item of the list. If it is an array of strings, the value and display content of the option remain the same. If it is an array of objects, `value` represents the value of the option, and `displayContent` represents the display content of the option
+
+</td></tr>
+<tr><td>
+
+beforeContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text above the select box
+
+</td></tr>
+<tr><td>
+
+afterContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text below the select box
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Select box title
+
+</td></tr>
+<tr><td>
+
+defaultOption
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Default option, using the option value as the matching parameter. If the `multiple` parameter is `true`<!-- -->, an array of strings needs to be passed here
+
+</td></tr>
+<tr><td>
+
+multiple
+
+</td><td>
+
+false
+
+</td><td>
+
+_(Optional)_ Whether multiple selection is supported. By default, it is a single-select box
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(value: string) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ Callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+The value selected by the user, corresponding to the `value` field in the passed-in `options`
+
+## Example
+
+```javascript
+// 1. 单选：对象数组让 value 与展示文案分离，默认选中 TOP
+eda.sys_Dialog.showSelectDialog(
+	[
+		{ value: 'TOP', displayContent: '顶层' },
+		{ value: 'BOTTOM', displayContent: '底层' }
+	],
+	'请选择丝印放置的层', // 选择框上方文字
+	'设置会应用到全部丝印', // 选择框下方文字
+	'丝印层设置', // 窗口标题
+	'TOP', // 默认选项（匹配选项的 value）
+	false, // 单选
+	(value) => {
+		console.log('单选结果：', value);
+	}
+);
+
+// 2. 多选：字符串数组作选项，multiple 传 true，默认选中两项
+eda.sys_Dialog.showSelectDialog(
+	['DRC', 'BOM', 'Gerber'],
+	'请选择需要导出的内容', // 多选框上方文字
+	'', // 多选框下方文字
+	'导出设置', // 窗口标题
+	['DRC', 'BOM'], // 默认选项数组
+	true, // 多选
+	(values) => {
+		console.log('多选结果：', values);
+	}
+);
+
+// 3. 两个窗口已弹出；回调需用户点击确认后才会触发
+console.log('已弹出选择窗口（单选 + 多选）');
+```
+
+### showselectdialog_1
+
+# SYS\_Dialog.showSelectDialog() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Show a multi-select dialog
+
+## Signature
+
+```typescript
+function showSelectDialog(
+	options: Array<string> | Array<ISYS_DialogSelectOption>,
+	beforeContent?: string,
+	afterContent?: string,
+	title?: string,
+	defaultOption?: Array<string>,
+	multiple?: true,
+	callbackFn?: (value: Array<string>) => void | Promise<void>,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+Array&lt;string&gt; \| Array&lt;[ISYS\_DialogSelectOption](../interfaces/ISYS_DialogSelectOption.md)<!-- -->&gt;
+
+</td><td>
+
+Option list, which can be an array of strings or an array of objects. When `defaultOption` is not specified, the default value is the first item of the list. If it is an array of strings, the value and display content of the option remain the same. If it is an array of objects, `value` represents the value of the option, and `displayContent` represents the display content of the option
+
+</td></tr>
+<tr><td>
+
+beforeContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text above the multi-select box
+
+</td></tr>
+<tr><td>
+
+afterContent
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text below the multi-select box
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Multi-select box title
+
+</td></tr>
+<tr><td>
+
+defaultOption
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Default option array, using the option values as matching parameters
+
+</td></tr>
+<tr><td>
+
+multiple
+
+</td><td>
+
+true
+
+</td><td>
+
+_(Optional)_ Whether multiple selection is supported
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(value: Array&lt;string&gt;) =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ Callback function
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+Array of the set of values selected by the user, corresponding to the `value` fields in the passed-in `options`

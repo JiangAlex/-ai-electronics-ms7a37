@@ -1,1 +1,648 @@
-IyBTWVNcX0lGcmFtZSBjbGFzcwoKU3lzdGVtIC8gaWZyYW1lIHdpbmRvdyBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNZU19JRnJhbWUKYGBgCgojIyBSZW1hcmtzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2xvc2VJRnJhbWUoaWQpXSguL1NZU19JRnJhbWUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENsb3NlIGlmcmFtZSB3aW5kb3cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoaWRlSUZyYW1lKGlkKV0oLi9TWVNfSUZyYW1lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBIaWRlIGlmcmFtZSB3aW5kb3cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0lGcmFtZUFscmVhZHlFeGlzdChpZCldKC4vU1lTX0lGcmFtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogV2hldGhlciB0aGUgaWZyYW1lIGFscmVhZHkgZXhpc3RzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5SUZyYW1lKGlkLCBwcm9wcyldKC4vU1lTX0lGcmFtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6LCD5pW05YaF6IGU5qGG5p6256qX5Y+j55qE5qCH6aKY44CB5a696auY5LiO5L2N572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3BlbklGcmFtZShodG1sRmlsZU5hbWUsIHdpZHRoLCBoZWlnaHQsIGlkLCBwcm9wcyldKC4vU1lTX0lGcmFtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogT3BlbiBpZnJhbWUgd2luZG93Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd0lGcmFtZShpZCldKC4vU1lTX0lGcmFtZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2hvdyBpZnJhbWUgd2luZG93Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjbG9zZWlmcmFtZQoKIyBTWVNcX0lGcmFtZS5jbG9zZUlGcmFtZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ2xvc2UgaWZyYW1lIHdpbmRvdwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNsb3NlSUZyYW1lKGlkPzogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJZnJhbWUgd2luZG93IElELiBJZiBub3QgcGFzc2VkIGluLCBhbGwgaWZyYW1lIHdpbmRvd3Mgb3BlbmVkIGJ5IHRoaXMgZXh0ZW5zaW9uIHdpbGwgYmUgY2xvc2VkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpDbG9zZSB0aGUgaWZyYW1lIHdpbmRvdyB3aXRoIHRoZSBzcGVjaWZpZWQgSUQKCk5vdGU6IFRoaXMgQVBJIGlzIG9ubHkgdmFsaWQgZm9yIGV4dGVuc2lvbnMuIENhbGxpbmcgaXQgaW4gYSBzdGFuZGFsb25lIHNjcmlwdCBlbnZpcm9ubWVudCB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgrmjqfliLblhbblroPmianlsZXmiZPlvIDnmoTlhoXogZTmoYbmnrbnqpflj6Pml7bvvIxgaWRgIOmcgOS8oOWFpeWujOaVtCBJRCDmoLzlvI/vvJpgPOWFtuWug+aJqeWxlVVVSUQ+Ljznqpflj6NJRD5gPCEtLSAtLT7vvIjngrnliIbpmpTvvIznqpflj6MgSUQg5Li65omT5byA5pe25Lyg5YWl55qEIGBpZGAg5Y+C5pWw77yJCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaJk+W8gOS4pOS4quWGheiBlOahhuaetueql+WPo++8iOiHquW7uiBmaXh0dXJl77yM5ryU56S65oyJIElEIOWumuWQkeWFs+mXre+8iQphd2FpdCBlZGEuc3lzX0lGcmFtZS5vcGVuSUZyYW1lKCcvZXh0ZW5zaW9uLmpzb24nLCAzMDAsIDIwMCwgJ+WYieeri+WIm+ekuuS+i1/nqpflj6NBJywgeyB0aXRsZTogJ+WYieeri+WIm+ekuuS+iyDnqpflj6NBJyB9KTsKYXdhaXQgZWRhLnN5c19JRnJhbWUub3BlbklGcmFtZSgnL2V4dGVuc2lvbi5qc29uJywgMzAwLCAyMDAsICflmInnq4vliJvnpLrkvotf56qX5Y+jQicsIHsgdGl0bGU6ICflmInnq4vliJvnpLrkvosg56qX5Y+jQicgfSk7CmNvbnNvbGUubG9nKCflt7LmiZPlvIDkuKTkuKrnqpflj6PvvJrlmInnq4vliJvnpLrkvotf56qX5Y+jQSAvIOWYieeri+WIm+ekuuS+i1/nqpflj6NCJyk7CgovLyAyLiDmjIkgSUQg5YWz6Zet5oyH5a6a56qX5Y+jCmNvbnN0IGNsb3NlZEJ5SWQgPSBhd2FpdCBlZGEuc3lzX0lGcmFtZS5jbG9zZUlGcmFtZSgn5ZiJ56uL5Yib56S65L6LX+eql+WPo0EnKTsKY29uc29sZS5sb2coJ+aMiSBJRCDlhbPpl63nqpflj6MgQSDnu5PmnpzvvJonLCBjbG9zZWRCeUlkKTsKCi8vIDMuIOS4jeS8oCBpZO+8jOWFs+mXreacrOaJqeWxleaJk+W8gOeahOWFqOmDqOWJqeS9meeql+WPo++8iOa4heeQhueql+WPoyBC77yM6L+Y5Y6f55WM6Z2i77yJCmNvbnN0IGNsb3NlZEFsbCA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLmNsb3NlSUZyYW1lKCk7CmNvbnNvbGUubG9nKCflhbPpl63lhajpg6jliankvZnnqpflj6Pnu5PmnpzvvJonLCBjbG9zZWRBbGwpOwoKLy8gNC4g5a+55bey5LiN5a2Y5Zyo55qE56qX5Y+j5YaN5YWz6Zet5LiA5qyh77yM6aqM6K+B5bmC562J6K+t5LmJ77yI6L+U5ZueIHRydWUg6ICM6Z2eIGZhbHNl77yJCmNvbnN0IGNsb3NlZEFnYWluID0gYXdhaXQgZWRhLnN5c19JRnJhbWUuY2xvc2VJRnJhbWUoJ+WYieeri+WIm+ekuuS+i1/nqpflj6NBJyk7CmNvbnNvbGUubG9nKCfph43lpI3lhbPpl63lt7LlhbPnqpflj6Pnu5PmnpzvvJonLCBjbG9zZWRBZ2Fpbik7CmBgYAoKIyMjIGhpZGVpZnJhbWUKCiMgU1lTXF9JRnJhbWUuaGlkZUlGcmFtZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKSGlkZSBpZnJhbWUgd2luZG93CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaGlkZUlGcmFtZShpZD86IHN0cmluZyk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSWZyYW1lIHdpbmRvdyBJRC4gSWYgbm90IHBhc3NlZCBpbiwgYWxsIGlmcmFtZSB3aW5kb3dzIGFzc29jaWF0ZWQgd2l0aCB0aGUgZXh0ZW5zaW9uIHdpbGwgYmUgaGlkZGVuCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpUaGlzIEFQSSBpcyByZXN1bHQtb3JpZW50ZWQ6IElmIHRoZSBzcGVjaWZpZWQgaWZyYW1lIHdpbmRvdyBpcyBub3QgZm91bmQsIHRoZSBBUEkgcmV0dXJucyBgZmFsc2VgPCEtLSAtLT47IGlmIHRoZSBpZnJhbWUgd2luZG93IHdhcyBhbHJlYWR5IGhpZGRlbiBiZWZvcmUgdGhlIG9wZXJhdGlvbiwgdGhlIEFQSSByZXR1cm5zIGB0cnVlYAoKTm90ZTogVGhpcyBBUEkgaXMgb25seSB2YWxpZCBmb3IgZXh0ZW5zaW9ucy4gQ2FsbGluZyBpdCBpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGVudmlyb25tZW50IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCuaOp+WItuWFtuWug+aJqeWxleaJk+W8gOeahOWGheiBlOahhuaetueql+WPo+aXtu+8jGBpZGAg6ZyA5Lyg5YWl5a6M5pW0IElEIOagvOW8j++8mmA85YW25a6D5omp5bGVVVVJRD4uPOeql+WPo0lEPmA8IS0tIC0tPu+8iOeCueWIhumalO+8jOeql+WPoyBJRCDkuLrmiZPlvIDml7bkvKDlhaXnmoQgYGlkYCDlj4LmlbDvvIkKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5omT5byA5LiA5Liq5YaF6IGU5qGG5p6256qX5Y+j77yI6Ieq5bu6IGZpeHR1cmXvvIkKY29uc3Qgb3BlbmVkID0gYXdhaXQgZWRhLnN5c19JRnJhbWUub3BlbklGcmFtZSgnL2V4dGVuc2lvbi5qc29uJywgMzIwLCAyMDAsICflmInnq4vliJvnpLrkvotf6ZqQ6JeP5ryU56S6JywgewoJdGl0bGU6ICflmInnq4vliJvnpLrkvosg6ZqQ6JeP5ryU56S656qX5Y+jJywKfSk7CmNvbnNvbGUubG9nKCfmiZPlvIDnu5PmnpzvvJonLCBvcGVuZWQpOwoKLy8gMi4g6ZqQ6JeP6K+l56qX5Y+j77yI56qX5Y+j5LuO55WM6Z2i5raI5aSx77yM5L2G5pyq6KKr6ZSA5q+B77yJCmNvbnN0IGhpZGRlbiA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLmhpZGVJRnJhbWUoJ+WYieeri+WIm+ekuuS+i1/pmpDol4/mvJTnpLonKTsKY29uc29sZS5sb2coJ+makOiXj+e7k+aenO+8micsIGhpZGRlbik7CgovLyAzLiDlr7nlt7LpmpDol4/nmoTnqpflj6Plho3mrKHpmpDol4/vvIzpqozor4HluYLnrYnor63kuYnvvIjov5Tlm54gdHJ1Ze+8iQpjb25zdCBoaWRlQWdhaW4gPSBhd2FpdCBlZGEuc3lzX0lGcmFtZS5oaWRlSUZyYW1lKCflmInnq4vliJvnpLrkvotf6ZqQ6JeP5ryU56S6Jyk7CmNvbnNvbGUubG9nKCfph43lpI3pmpDol4/nu5PmnpzvvJonLCBoaWRlQWdhaW4pOwoKLy8gNC4g5a+55LiN5a2Y5Zyo55qE56qX5Y+jIElEIOmakOiXj++8jOe7k+aenOWvvOWQkei/lOWbniBmYWxzZe+8iOS4jeaKm+mUme+8iQpjb25zdCBoaWRlTWlzc2luZyA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLmhpZGVJRnJhbWUoJ+WYieeri+WIm+ekuuS+i1/kuI3lrZjlnKjnmoTnqpflj6MnKTsKY29uc29sZS5sb2coJ+S4jeWtmOWcqOeahOeql+WPoyBJRCDihpInLCBoaWRlTWlzc2luZyk7CgovLyA1LiDlhbPpl63pmpDol4/nirbmgIHnmoTnqpflj6Pov5jljp/nlYzpnaLvvIjpmpDol4/nmoTnqpflj6Plj6/nm7TmjqXlhbPpl63vvIkKY29uc3QgY2xvc2VkID0gYXdhaXQgZWRhLnN5c19JRnJhbWUuY2xvc2VJRnJhbWUoJ+WYieeri+WIm+ekuuS+i1/pmpDol4/mvJTnpLonKTsKY29uc29sZS5sb2coJ+WFs+mXremakOiXj+eql+WPo+e7k+aenO+8micsIGNsb3NlZCk7CmBgYAoKIyMjIGlzaWZyYW1lYWxyZWFkeWV4aXN0CgojIFNZU1xfSUZyYW1lLmlzSUZyYW1lQWxyZWFkeUV4aXN0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpXaGV0aGVyIHRoZSBpZnJhbWUgYWxyZWFkeSBleGlzdHMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpc0lGcmFtZUFscmVhZHlFeGlzdChpZDogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCklmcmFtZSBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIEV4aXN0cwoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgaXMgb25seSB2YWxpZCBmb3IgZXh0ZW5zaW9ucy4gQ2FsbGluZyBpdCBpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGVudmlyb25tZW50IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCuaOp+WItuWFtuWug+aJqeWxleaJk+W8gOeahOWGheiBlOahhuaetueql+WPo+aXtu+8jGBpZGAg6ZyA5Lyg5YWl5a6M5pW0IElEIOagvOW8j++8mmA85YW25a6D5omp5bGVVVVJRD4uPOeql+WPo0lEPmA8IS0tIC0tPu+8iOeCueWIhumalO+8jOeql+WPoyBJRCDkuLrmiZPlvIDml7bkvKDlhaXnmoQgYGlkYCDlj4LmlbDvvIkgQUREIHNpbmNlIEVEQSB2NC4yCgojIyMgbW9kaWZ5aWZyYW1lCgojIFNZU1xfSUZyYW1lLm1vZGlmeUlGcmFtZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6LCD5pW05YaF6IGU5qGG5p6256qX5Y+j55qE5qCH6aKY44CB5a696auY5LiO5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5SUZyYW1lKAoJaWQ6IHN0cmluZywKCXByb3BzOiB7CgkJdGl0bGU/OiBzdHJpbmc7CgkJd2lkdGg/OiBudW1iZXI7CgkJaGVpZ2h0PzogbnVtYmVyOwoJCXg/OiBudW1iZXI7CgkJeT86IG51bWJlcjsKCX0sCik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhoXogZTmoYbmnrbnqpflj6MgSUTvvJvmjqfliLblhbblroPmianlsZXnmoTnqpflj6Pml7bpnIDkvKAgYDzlhbblroPmianlsZVVVUlEPi4856qX5Y+jSUQ+YAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcHMKCjwvdGQ+PHRkPgoKXHsgdGl0bGU/OiBzdHJpbmc7IHdpZHRoPzogbnVtYmVyOyBoZWlnaHQ/OiBudW1iZXI7IHg/OiBudW1iZXI7IHk/OiBudW1iZXI7IFx9Cgo8L3RkPjx0ZD4KCuiwg+aVtOWPguaVsAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrmk43kvZzmmK/lkKbmiJDlip8KCiMjIFJlbWFya3MKCuacrOaOpeWPo+eUqOS6juWcqOeql+WPo+i/kOihjOacn+mXtOWKqOaAgeiwg+aVtO+8jOaXoOmcgOWFs+mXreWQjumHjeaWsOaJk+W8gO+8jOiwg+aVtOi/h+eoi+S4reWGheiBlOahhuaetuWGheeahOmhtemdoueKtuaAgeS/neaMgeS4jeWPmAoK5qCH6aKY44CB5a696auY5LiO5L2N572u5Z2H5Li65Y+v6YCJ77yM5LuF5Lyg5YWl55qE6aG55Lya6KKr6LCD5pW077ybYHRpdGxlYCDlr7nlupTnqpflj6PmoIfpopjmoI/nmoTmlofmnKzvvIxgd2lkdGhgIOWSjCBgaGVpZ2h0YCDkuI4gW29wZW5JRnJhbWVdKC4vU1lTX0lGcmFtZS5tZCkg5LiA6Ie077yM5Z2H5Li65q2j5paH6YOo5YiG5YaF6IGU5qGG5p6255qE5a696auYCgrmnKzmjqXlj6PkuLrnu5Pmnpzlr7zlkJHnmoTvvJpgaWRgIOaXoOazleino+aekOS4uuWQiOazleeql+WPoyBJRO+8jOaIluacquaJvuWIsOaMh+WumuWGheiBlOahhuaetueql+WPo+aXtui/lOWbniBgZmFsc2VgPCEtLSAtLT7vvJvkvKDlhaXnmoTlj4LmlbDkuI7nqpflj6PlvZPliY3nirbmgIHkuIDoh7Tml7bov5Tlm54gYHRydWVgCgrms6jmhI/vvJrmnKzmjqXlj6Pku4XmianlsZXmnInmlYjvvIzlnKjni6znq4vohJrmnKznjq/looPlhoXosIPnlKjlsIblp4vnu4ggYHRocm93IEVycm9yYAoK5o6n5Yi25YW25a6D5omp5bGV5omT5byA55qE5YaF6IGU5qGG5p6256qX5Y+j5pe277yMYGlkYCDpnIDkvKDlhaXlrozmlbQgSUQg5qC85byP77yaYDzlhbblroPmianlsZVVVUlEPi4856qX5Y+jSUQ+YDwhLS0gLS0+77yI54K55YiG6ZqU77yM56qX5Y+jIElEIOS4uuaJk+W8gOaXtuS8oOWFpeeahCBgaWRgIOWPguaVsO+8iSBBREQgc2luY2UgRURBIHY0LjEuMTAyCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaJk+W8gOS4gOS4quWGheiBlOahhuaetueql+WPo++8iOiHquW7uiBJRCDkvr/kuo7lkI7nu63lrprkvY3vvIkKYXdhaXQgZWRhLnN5c19JRnJhbWUub3BlbklGcmFtZSgnL2V4dGVuc2lvbi5qc29uJywgMzYwLCAyNDAsICflmInnq4vliJvnpLrkvotf56qX5Y+jJywgeyB0aXRsZTogJ+WYieeri+WIm+ekuuS+iyDlhoXogZTmoYbmnrbnqpflj6MnIH0pOwpjb25zb2xlLmxvZygn5bey5omT5byA56qX5Y+j77ya5ZiJ56uL5Yib56S65L6LX+eql+WPoycpOwoKLy8gMi4g5Zyo56qX5Y+j6L+Q6KGM5pyf6Ze06LCD5pW05qCH6aKY44CB5a696auY5LiO5L2N572u77yM56qX5Y+j5YaF55qE6aG16Z2i54q25oCB5L+d5oyB5LiN5Y+YCmNvbnN0IG1vZGlmaWVkID0gYXdhaXQgZWRhLnN5c19JRnJhbWUubW9kaWZ5SUZyYW1lKCflmInnq4vliJvnpLrkvotf56qX5Y+jJywgewoJdGl0bGU6ICflmInnq4vliJvnpLrkvosg6LCD5pW05ZCO55qE56qX5Y+jJywKCXdpZHRoOiA0ODAsCgloZWlnaHQ6IDMyMCwKCXg6IDEyMCwKCXk6IDgwLAp9KTsKY29uc29sZS5sb2coJ+iwg+aVtOe7k+aenO+8micsIG1vZGlmaWVkKTsKCi8vIDMuIOWFs+mXreeql+WPo+i/mOWOn+eVjOmdou+8iOiHquW7uuiHquWIoO+8jOS/neivgeahiOS+i+WPr+mHjeWkjei/kOihjO+8iQpjb25zdCBjbG9zZWQgPSBhd2FpdCBlZGEuc3lzX0lGcmFtZS5jbG9zZUlGcmFtZSgn5ZiJ56uL5Yib56S65L6LX+eql+WPoycpOwpjb25zb2xlLmxvZygn5YWz6Zet57uT5p6c77yaJywgY2xvc2VkKTsKYGBgCgojIyMgb3BlbmlmcmFtZQoKIyBTWVNcX0lGcmFtZS5vcGVuSUZyYW1lKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpPcGVuIGlmcmFtZSB3aW5kb3cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBvcGVuSUZyYW1lKAoJaHRtbEZpbGVOYW1lOiBzdHJpbmcsCgl3aWR0aD86IG51bWJlciwKCWhlaWdodD86IG51bWJlciwKCWlkPzogc3RyaW5nLAoJcHJvcHM/OiBJU1lTX0lGcmFtZU9wZW5PcHRpb25zLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpodG1sRmlsZU5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClRoZSBwYXRoIG9mIHRoZSBIVE1MIGZpbGUgdG8gbG9hZCB3aXRoaW4gdGhlIGV4dGVuc2lvbiBwYWNrYWdlLCBzdGFydGluZyBmcm9tIHRoZSBleHRlbnNpb24gcm9vdCBkaXJlY3RvcnksIGUuZy4gYC9pZnJhbWUvaW5kZXguaHRtbGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCndpZHRoCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2lkdGggb2YgdGhlIGlmcmFtZSB3aW5kb3cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmhlaWdodAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEhlaWdodCBvZiB0aGUgaWZyYW1lIHdpbmRvdwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJZnJhbWUgd2luZG93IElELCB1c2VkIHRvIGNsb3NlIHRoZSBpZnJhbWUgd2luZG93Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpwcm9wcwoKPC90ZD48dGQ+CgpbSVNZU1xfSUZyYW1lT3Blbk9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNZU19JRnJhbWVPcGVuT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE90aGVyIHBhcmFtZXRlcnMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciB0aGUgb3BlcmF0aW9uIGlzIHN1Y2Nlc3NmdWwKCiMjIFJlbWFya3MKClRoaXMgQVBJIGNhbiBvbmx5IGJlIGNhbGxlZCBieSBleHRlbnNpb24gcGFja2FnZXMuIFVzZXJzIG5lZWQgdG8gaW5jbHVkZSBhbiBIVE1MIGZpbGUgZm9yIGVtYmVkZGluZyBpbiB0aGUgZXh0ZW5zaW9uIHBhY2thZ2U7CgpBZnRlciB0aGlzIEFQSSBpcyBjYWxsZWQsIGEgRGlhbG9nIHdpbmRvdyB3aWxsIG9wZW4uIFRoZSB0aXRsZSBvZiB0aGUgRGlhbG9nIHdpbmRvdyBpcyB0aGUgYDx0aXRsZT5gIG9mIHRoZSBIVE1MIGZpbGUsIGFuZCB0aGUgdGl0bGUgYmFyIGhhcyBhIGNsb3NlIGJ1dHRvbjsKClRoZSBib2R5IGlzIGFuIGlmcmFtZS4gYHdpZHRoYCBhbmQgYGhlaWdodGAgYXJlIHRoZSB3aWR0aCBhbmQgaGVpZ2h0IG9mIHRoZSBpZnJhbWUgaW4gdGhlIGJvZHk7CgpUaGUgaWZyYW1lIG5lZWRzIHRvIGRpc3BsYXkgdGhlIGNvbnRlbnQgb2YgYGh0bWxGaWxlTmFtZWA8IS0tIC0tPi4gVGhpcyBIVE1MIGlzIG9idGFpbmVkIGZyb20gdGhlIGV4dGVuc2lvbiBwYWNrYWdlIGFuZCBoYXMgYmVlbiBzdG9yZWQgaW4gSW5kZXhlZERCIGR1cmluZyBpbnN0YWxsYXRpb24KCk5vdGU6IFRoaXMgQVBJIGlzIG9ubHkgdmFsaWQgZm9yIGV4dGVuc2lvbnMuIENhbGxpbmcgaXQgaW4gYSBzdGFuZGFsb25lIHNjcmlwdCBlbnZpcm9ubWVudCB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaJk+W8gOS4gOS4quW4puagh+mimOWSjOacgOWkp+WMli/mnIDlsI/ljJbmjInpkq7nmoTlhoXogZTmoYbmnrbnqpflj6PvvIjoh6rlu7ogSUQg5L6/5LqO5ZCO57ut5a6a5L2N77yJCmNvbnN0IG9wZW5lZCA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLm9wZW5JRnJhbWUoJy9leHRlbnNpb24uanNvbicsIDM2MCwgMjQwLCAn5ZiJ56uL5Yib56S65L6LX+eql+WPoycsIHsKCXRpdGxlOiAn5ZiJ56uL5Yib56S65L6LIOWGheiBlOahhuaetueql+WPoycsCgltaW5pbWl6ZUJ1dHRvbjogdHJ1ZSwKCW1heGltaXplQnV0dG9uOiB0cnVlLAoJZ3JheXNjYWxlTWFzazogZmFsc2UsCn0pOwpjb25zb2xlLmxvZygn5omT5byA57uT5p6c77yaJywgb3BlbmVkKTsKCi8vIDIuIOWFs+mXreWImuaJjeaJk+W8gOeahOeql+WPo+i/mOWOn+eVjOmdou+8iOiHquW7uuiHquWIoO+8jOS/neivgeahiOS+i+WPr+mHjeWkjei/kOihjO+8iQpjb25zdCBjbG9zZWQgPSBhd2FpdCBlZGEuc3lzX0lGcmFtZS5jbG9zZUlGcmFtZSgn5ZiJ56uL5Yib56S65L6LX+eql+WPoycpOwpjb25zb2xlLmxvZygn5YWz6Zet57uT5p6c77yaJywgY2xvc2VkKTsKYGBgCgojIyMgc2hvd2lmcmFtZQoKIyBTWVNcX0lGcmFtZS5zaG93SUZyYW1lKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpTaG93IGlmcmFtZSB3aW5kb3cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93SUZyYW1lKGlkPzogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKaWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJZnJhbWUgd2luZG93IElELiBJZiBub3QgcGFzc2VkIGluLCBhbGwgaWZyYW1lIHdpbmRvd3MgYXNzb2NpYXRlZCB3aXRoIHRoZSBleHRlbnNpb24gd2lsbCBiZSBzaG93bgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgUmVtYXJrcwoKVGhpcyBBUEkgaXMgcmVzdWx0LW9yaWVudGVkOiBJZiB0aGUgc3BlY2lmaWVkIGlmcmFtZSB3aW5kb3cgaXMgbm90IGZvdW5kLCB0aGUgQVBJIHJldHVybnMgYGZhbHNlYDwhLS0gLS0+OyBpZiB0aGUgaWZyYW1lIHdpbmRvdyB3YXMgYWxyZWFkeSBpbiB0aGUgc2hvd24gc3RhdGUgYmVmb3JlIHRoZSBvcGVyYXRpb24sIHRoZSBBUEkgcmV0dXJucyBgdHJ1ZWAKCk5vdGU6IFRoaXMgQVBJIGlzIG9ubHkgdmFsaWQgZm9yIGV4dGVuc2lvbnMuIENhbGxpbmcgaXQgaW4gYSBzdGFuZGFsb25lIHNjcmlwdCBlbnZpcm9ubWVudCB3aWxsIGFsd2F5cyBgdGhyb3cgRXJyb3JgCgrmjqfliLblhbblroPmianlsZXmiZPlvIDnmoTlhoXogZTmoYbmnrbnqpflj6Pml7bvvIxgaWRgIOmcgOS8oOWFpeWujOaVtCBJRCDmoLzlvI/vvJpgPOWFtuWug+aJqeWxlVVVSUQ+Ljznqpflj6NJRD5gPCEtLSAtLT7vvIjngrnliIbpmpTvvIznqpflj6MgSUQg5Li65omT5byA5pe25Lyg5YWl55qEIGBpZGAg5Y+C5pWw77yJCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaJk+W8gOS4gOS4quWGheiBlOahhuaetueql+WPo++8iOiHquW7uiBmaXh0dXJl77yJCmNvbnN0IG9wZW5lZCA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLm9wZW5JRnJhbWUoJy9leHRlbnNpb24uanNvbicsIDMyMCwgMjAwLCAn5ZiJ56uL5Yib56S65L6LX+aYvuekuua8lOekuicsIHsKCXRpdGxlOiAn5ZiJ56uL5Yib56S65L6LIOaYvuekuua8lOekuueql+WPoycsCn0pOwpjb25zb2xlLmxvZygn5omT5byA57uT5p6c77yaJywgb3BlbmVkKTsKCi8vIDIuIOWFiOmakOiXj+eql+WPo++8jOWItumAoCLlvoXmgaLlpI0i54q25oCBCmF3YWl0IGVkYS5zeXNfSUZyYW1lLmhpZGVJRnJhbWUoJ+WYieeri+WIm+ekuuS+i1/mmL7npLrmvJTnpLonKTsKY29uc29sZS5sb2coJ+W3sumakOiXj+eql+WPo++8jOWHhuWkh+aBouWkjeaYvuekuicpOwoKLy8gMy4g5pi+56S66K+l56qX5Y+j77yI5LuO6ZqQ6JeP54q25oCB5oGi5aSN77yM55WM6Z2i6YeN5paw5Y+v6KeB77yJCmNvbnN0IHNob3duID0gYXdhaXQgZWRhLnN5c19JRnJhbWUuc2hvd0lGcmFtZSgn5ZiJ56uL5Yib56S65L6LX+aYvuekuua8lOekuicpOwpjb25zb2xlLmxvZygn5pi+56S657uT5p6c77yaJywgc2hvd24pOwoKLy8gNC4g5a+55bey5pi+56S655qE56qX5Y+j5YaN5qyh5pi+56S677yM6aqM6K+B5bmC562J6K+t5LmJ77yI6L+U5ZueIHRydWXvvIkKY29uc3Qgc2hvd0FnYWluID0gYXdhaXQgZWRhLnN5c19JRnJhbWUuc2hvd0lGcmFtZSgn5ZiJ56uL5Yib56S65L6LX+aYvuekuua8lOekuicpOwpjb25zb2xlLmxvZygn6YeN5aSN5pi+56S657uT5p6c77yaJywgc2hvd0FnYWluKTsKCi8vIDUuIOWvueS4jeWtmOWcqOeahOeql+WPoyBJRCDmmL7npLrvvIznu5Pmnpzlr7zlkJHov5Tlm54gZmFsc2XvvIjkuI3mipvplJnvvIkKY29uc3Qgc2hvd01pc3NpbmcgPSBhd2FpdCBlZGEuc3lzX0lGcmFtZS5zaG93SUZyYW1lKCflmInnq4vliJvnpLrkvotf5LiN5a2Y5Zyo55qE56qX5Y+jJyk7CmNvbnNvbGUubG9nKCfkuI3lrZjlnKjnmoTnqpflj6MgSUQg4oaSJywgc2hvd01pc3NpbmcpOwoKLy8gNi4g5YWz6Zet56qX5Y+j6L+Y5Y6f55WM6Z2iCmNvbnN0IGNsb3NlZCA9IGF3YWl0IGVkYS5zeXNfSUZyYW1lLmNsb3NlSUZyYW1lKCflmInnq4vliJvnpLrkvotf5pi+56S65ryU56S6Jyk7CmNvbnNvbGUubG9nKCflhbPpl63nu5PmnpzvvJonLCBjbG9zZWQpOwpgYGAK
+# SYS\_IFrame class
+
+System / iframe window class
+
+## Signature
+
+```typescript
+class SYS_IFrame
+```
+
+## Remarks
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[closeIFrame(id)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Close iframe window
+
+</td></tr>
+<tr><td>
+
+[hideIFrame(id)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Hide iframe window
+
+</td></tr>
+<tr><td>
+
+[isIFrameAlreadyExist(id)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Whether the iframe already exists
+
+</td></tr>
+<tr><td>
+
+[modifyIFrame(id, props)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 调整内联框架窗口的标题、宽高与位置
+
+</td></tr>
+<tr><td>
+
+[openIFrame(htmlFileName, width, height, id, props)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Open iframe window
+
+</td></tr>
+<tr><td>
+
+[showIFrame(id)](./SYS_IFrame.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Show iframe window
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### closeiframe
+
+# SYS\_IFrame.closeIFrame() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Close iframe window
+
+## Signature
+
+```typescript
+function closeIFrame(id?: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Iframe window ID. If not passed in, all iframe windows opened by this extension will be closed
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+Close the iframe window with the specified ID
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+控制其它扩展打开的内联框架窗口时，`id` 需传入完整 ID 格式：`<其它扩展UUID>.<窗口ID>`<!-- -->（点分隔，窗口 ID 为打开时传入的 `id` 参数）
+
+## Example
+
+```javascript
+// 1. 打开两个内联框架窗口（自建 fixture，演示按 ID 定向关闭）
+await eda.sys_IFrame.openIFrame('/extension.json', 300, 200, '嘉立创示例_窗口A', { title: '嘉立创示例 窗口A' });
+await eda.sys_IFrame.openIFrame('/extension.json', 300, 200, '嘉立创示例_窗口B', { title: '嘉立创示例 窗口B' });
+console.log('已打开两个窗口：嘉立创示例_窗口A / 嘉立创示例_窗口B');
+
+// 2. 按 ID 关闭指定窗口
+const closedById = await eda.sys_IFrame.closeIFrame('嘉立创示例_窗口A');
+console.log('按 ID 关闭窗口 A 结果：', closedById);
+
+// 3. 不传 id，关闭本扩展打开的全部剩余窗口（清理窗口 B，还原界面）
+const closedAll = await eda.sys_IFrame.closeIFrame();
+console.log('关闭全部剩余窗口结果：', closedAll);
+
+// 4. 对已不存在的窗口再关闭一次，验证幂等语义（返回 true 而非 false）
+const closedAgain = await eda.sys_IFrame.closeIFrame('嘉立创示例_窗口A');
+console.log('重复关闭已关窗口结果：', closedAgain);
+```
+
+### hideiframe
+
+# SYS\_IFrame.hideIFrame() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Hide iframe window
+
+## Signature
+
+```typescript
+function hideIFrame(id?: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Iframe window ID. If not passed in, all iframe windows associated with the extension will be hidden
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+This API is result-oriented: If the specified iframe window is not found, the API returns `false`<!-- -->; if the iframe window was already hidden before the operation, the API returns `true`
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+控制其它扩展打开的内联框架窗口时，`id` 需传入完整 ID 格式：`<其它扩展UUID>.<窗口ID>`<!-- -->（点分隔，窗口 ID 为打开时传入的 `id` 参数）
+
+## Example
+
+```javascript
+// 1. 打开一个内联框架窗口（自建 fixture）
+const opened = await eda.sys_IFrame.openIFrame('/extension.json', 320, 200, '嘉立创示例_隐藏演示', {
+	title: '嘉立创示例 隐藏演示窗口',
+});
+console.log('打开结果：', opened);
+
+// 2. 隐藏该窗口（窗口从界面消失，但未被销毁）
+const hidden = await eda.sys_IFrame.hideIFrame('嘉立创示例_隐藏演示');
+console.log('隐藏结果：', hidden);
+
+// 3. 对已隐藏的窗口再次隐藏，验证幂等语义（返回 true）
+const hideAgain = await eda.sys_IFrame.hideIFrame('嘉立创示例_隐藏演示');
+console.log('重复隐藏结果：', hideAgain);
+
+// 4. 对不存在的窗口 ID 隐藏，结果导向返回 false（不抛错）
+const hideMissing = await eda.sys_IFrame.hideIFrame('嘉立创示例_不存在的窗口');
+console.log('不存在的窗口 ID →', hideMissing);
+
+// 5. 关闭隐藏状态的窗口还原界面（隐藏的窗口可直接关闭）
+const closed = await eda.sys_IFrame.closeIFrame('嘉立创示例_隐藏演示');
+console.log('关闭隐藏窗口结果：', closed);
+```
+
+### isiframealreadyexist
+
+# SYS\_IFrame.isIFrameAlreadyExist() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Whether the iframe already exists
+
+## Signature
+
+```typescript
+function isIFrameAlreadyExist(id: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+Iframe ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether Exists
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+控制其它扩展打开的内联框架窗口时，`id` 需传入完整 ID 格式：`<其它扩展UUID>.<窗口ID>`<!-- -->（点分隔，窗口 ID 为打开时传入的 `id` 参数） ADD since EDA v4.2
+
+### modifyiframe
+
+# SYS\_IFrame.modifyIFrame() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+调整内联框架窗口的标题、宽高与位置
+
+## Signature
+
+```typescript
+function modifyIFrame(
+	id: string,
+	props: {
+		title?: string;
+		width?: number;
+		height?: number;
+		x?: number;
+		y?: number;
+	},
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+内联框架窗口 ID；控制其它扩展的窗口时需传 `<其它扩展UUID>.<窗口ID>`
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+\{ title?: string; width?: number; height?: number; x?: number; y?: number; \}
+
+</td><td>
+
+调整参数
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+操作是否成功
+
+## Remarks
+
+本接口用于在窗口运行期间动态调整，无需关闭后重新打开，调整过程中内联框架内的页面状态保持不变
+
+标题、宽高与位置均为可选，仅传入的项会被调整；`title` 对应窗口标题栏的文本，`width` 和 `height` 与 [openIFrame](./SYS_IFrame.md) 一致，均为正文部分内联框架的宽高
+
+本接口为结果导向的：`id` 无法解析为合法窗口 ID，或未找到指定内联框架窗口时返回 `false`<!-- -->；传入的参数与窗口当前状态一致时返回 `true`
+
+注意：本接口仅扩展有效，在独立脚本环境内调用将始终 `throw Error`
+
+控制其它扩展打开的内联框架窗口时，`id` 需传入完整 ID 格式：`<其它扩展UUID>.<窗口ID>`<!-- -->（点分隔，窗口 ID 为打开时传入的 `id` 参数） ADD since EDA v4.1.102
+
+## Example
+
+```javascript
+// 1. 打开一个内联框架窗口（自建 ID 便于后续定位）
+await eda.sys_IFrame.openIFrame('/extension.json', 360, 240, '嘉立创示例_窗口', { title: '嘉立创示例 内联框架窗口' });
+console.log('已打开窗口：嘉立创示例_窗口');
+
+// 2. 在窗口运行期间调整标题、宽高与位置，窗口内的页面状态保持不变
+const modified = await eda.sys_IFrame.modifyIFrame('嘉立创示例_窗口', {
+	title: '嘉立创示例 调整后的窗口',
+	width: 480,
+	height: 320,
+	x: 120,
+	y: 80,
+});
+console.log('调整结果：', modified);
+
+// 3. 关闭窗口还原界面（自建自删，保证案例可重复运行）
+const closed = await eda.sys_IFrame.closeIFrame('嘉立创示例_窗口');
+console.log('关闭结果：', closed);
+```
+
+### openiframe
+
+# SYS\_IFrame.openIFrame() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Open iframe window
+
+## Signature
+
+```typescript
+function openIFrame(
+	htmlFileName: string,
+	width?: number,
+	height?: number,
+	id?: string,
+	props?: ISYS_IFrameOpenOptions,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+htmlFileName
+
+</td><td>
+
+string
+
+</td><td>
+
+The path of the HTML file to load within the extension package, starting from the extension root directory, e.g. `/iframe/index.html`
+
+</td></tr>
+<tr><td>
+
+width
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Width of the iframe window
+
+</td></tr>
+<tr><td>
+
+height
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Height of the iframe window
+
+</td></tr>
+<tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Iframe window ID, used to close the iframe window
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+[ISYS\_IFrameOpenOptions](../interfaces/ISYS_IFrameOpenOptions.md)
+
+</td><td>
+
+_(Optional)_ Other parameters
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+This API can only be called by extension packages. Users need to include an HTML file for embedding in the extension package;
+
+After this API is called, a Dialog window will open. The title of the Dialog window is the `<title>` of the HTML file, and the title bar has a close button;
+
+The body is an iframe. `width` and `height` are the width and height of the iframe in the body;
+
+The iframe needs to display the content of `htmlFileName`<!-- -->. This HTML is obtained from the extension package and has been stored in IndexedDB during installation
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+```javascript
+// 1. 打开一个带标题和最大化/最小化按钮的内联框架窗口（自建 ID 便于后续定位）
+const opened = await eda.sys_IFrame.openIFrame('/extension.json', 360, 240, '嘉立创示例_窗口', {
+	title: '嘉立创示例 内联框架窗口',
+	minimizeButton: true,
+	maximizeButton: true,
+	grayscaleMask: false,
+});
+console.log('打开结果：', opened);
+
+// 2. 关闭刚才打开的窗口还原界面（自建自删，保证案例可重复运行）
+const closed = await eda.sys_IFrame.closeIFrame('嘉立创示例_窗口');
+console.log('关闭结果：', closed);
+```
+
+### showiframe
+
+# SYS\_IFrame.showIFrame() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Show iframe window
+
+## Signature
+
+```typescript
+function showIFrame(id?: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+id
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Iframe window ID. If not passed in, all iframe windows associated with the extension will be shown
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+This API is result-oriented: If the specified iframe window is not found, the API returns `false`<!-- -->; if the iframe window was already in the shown state before the operation, the API returns `true`
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+控制其它扩展打开的内联框架窗口时，`id` 需传入完整 ID 格式：`<其它扩展UUID>.<窗口ID>`<!-- -->（点分隔，窗口 ID 为打开时传入的 `id` 参数）
+
+## Example
+
+```javascript
+// 1. 打开一个内联框架窗口（自建 fixture）
+const opened = await eda.sys_IFrame.openIFrame('/extension.json', 320, 200, '嘉立创示例_显示演示', {
+	title: '嘉立创示例 显示演示窗口',
+});
+console.log('打开结果：', opened);
+
+// 2. 先隐藏窗口，制造"待恢复"状态
+await eda.sys_IFrame.hideIFrame('嘉立创示例_显示演示');
+console.log('已隐藏窗口，准备恢复显示');
+
+// 3. 显示该窗口（从隐藏状态恢复，界面重新可见）
+const shown = await eda.sys_IFrame.showIFrame('嘉立创示例_显示演示');
+console.log('显示结果：', shown);
+
+// 4. 对已显示的窗口再次显示，验证幂等语义（返回 true）
+const showAgain = await eda.sys_IFrame.showIFrame('嘉立创示例_显示演示');
+console.log('重复显示结果：', showAgain);
+
+// 5. 对不存在的窗口 ID 显示，结果导向返回 false（不抛错）
+const showMissing = await eda.sys_IFrame.showIFrame('嘉立创示例_不存在的窗口');
+console.log('不存在的窗口 ID →', showMissing);
+
+// 6. 关闭窗口还原界面
+const closed = await eda.sys_IFrame.closeIFrame('嘉立创示例_显示演示');
+console.log('关闭结果：', closed);
+```

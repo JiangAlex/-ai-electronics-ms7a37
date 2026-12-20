@@ -1,1 +1,15 @@
-IyBUU2lsa09wdHMg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlNJTEtfT1BUUyIsInRpY2tldCI6OCwiaWQiOiJbXCJTSUxLX09QVFNcIiwxXSJ9fHx7ImRlZmF1bHRDb2xvciI6IiNGRkZGRkYiLCJiYXNlQ29sb3IiOiIjMDAwMDAwIn0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBGT09UUFJJTlQg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvRk9PVFBSSU5UL3NpbGtfb3B0cy5tZCkKCg==
+# TSilkOpts 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"SILK_OPTS","ticket":8,"id":"[\"SILK_OPTS\",1]"}||{"defaultColor":"#FFFFFF","baseColor":"#000000"}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/silk_opts.md)
+

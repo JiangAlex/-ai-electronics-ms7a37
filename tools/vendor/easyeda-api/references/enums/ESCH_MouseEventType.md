@@ -1,1 +1,52 @@
-IyBFU0NIXF9Nb3VzZUV2ZW50VHlwZSBlbnVtCgpNb3VzZSBldmVudCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU0NIX01vdXNlRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDTEVBUlxfU0VMRUNURUQKCjwvdGQ+PHRkPgoKYCdjbGVhclNlbGVjdGVkJ2AKCjwvdGQ+PHRkPgoK5Y+W5raI6YCJ5LitCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpTRUxFQ1RFRAoKPC90ZD48dGQ+CgpgJ3NlbGVjdGVkJ2AKCjwvdGQ+PHRkPgoK6YCJ5LitCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# ESCH\_MouseEventType enum
+
+Mouse event type
+
+## Signature
+
+```typescript
+enum ESCH_MouseEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CLEAR\_SELECTED
+
+</td><td>
+
+`'clearSelected'`
+
+</td><td>
+
+取消选中
+
+</td></tr>
+<tr><td>
+
+SELECTED
+
+</td><td>
+
+`'selected'`
+
+</td><td>
+
+选中
+
+</td></tr>
+</tbody></table>

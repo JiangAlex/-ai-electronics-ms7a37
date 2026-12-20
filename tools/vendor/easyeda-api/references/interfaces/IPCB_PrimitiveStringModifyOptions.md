@@ -1,1 +1,385 @@
-IyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5paH5pys5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWxpZ25Nb2RlP10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX1ByaW1pdGl2ZVN0cmluZ0FsaWduTW9kZV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVTdHJpbmdBbGlnbk1vZGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlr7npvZDmqKHlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltleHBhbnNpb24/XSguL0lQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPjeebuOaJqeWxlQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZvbnRGYW1pbHk/XSguL0lQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtl+S9k++8jOmcgOimgemihOWFiOWvvOWFpeWYieeri+WImyBFREHvvIzlrZfkvZPkuI3lrZjlnKjml7bkv67mlLnlsIbmipvplJkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb250U2l6ZT9dKC4vSVBDQl9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2X5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXI/XSguL0lQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZJbWFnZV0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZkltYWdlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVdpZHRoP10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3I/XSguL0lQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplZzlg48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrP10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmV2ZXJzZT9dKC4vSVBDQl9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWPjeebuAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uP10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDml4vovazop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZXh0P10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlofmnKzlhoXlrrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4P10oLi9JUENCX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnZDmoIcgWAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3k/XSguL0lQQ0JfUHJpbWl0aXZlU3RyaW5nTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWdkOaghyBZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFsaWdubW9kZQoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLmFsaWduTW9kZSBwcm9wZXJ0eQoK5a+56b2Q5qih5byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWxpZ25Nb2RlPzogRVBDQl9QcmltaXRpdmVTdHJpbmdBbGlnbk1vZGU7CmBgYAoKIyMjIGV4cGFuc2lvbgoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLmV4cGFuc2lvbiBwcm9wZXJ0eQoK5Y+N55u45omp5bGVCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZXhwYW5zaW9uPzogbnVtYmVyOwpgYGAKCiMjIyBmb250ZmFtaWx5CgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMuZm9udEZhbWlseSBwcm9wZXJ0eQoK5a2X5L2T77yM6ZyA6KaB6aKE5YWI5a+85YWl5ZiJ56uL5YibIEVEQe+8jOWtl+S9k+S4jeWtmOWcqOaXtuS/ruaUueWwhuaKm+mUmQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvbnRGYW1pbHk/OiBzdHJpbmc7CmBgYAoKIyMjIGZvbnRzaXplCgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMuZm9udFNpemUgcHJvcGVydHkKCuWtl+WPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvbnRTaXplPzogbnVtYmVyOwpgYGAKCiMjIyBsYXllcgoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLmxheWVyIHByb3BlcnR5CgrlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IFRQQ0JfTGF5ZXJzT2ZJbWFnZTsKYGBgCgojIyMgbGluZXdpZHRoCgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMubGluZVdpZHRoIHByb3BlcnR5Cgrnur/lrr0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIG1pcnJvcgoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLm1pcnJvciBwcm9wZXJ0eQoK5piv5ZCm6ZWc5YOPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWlycm9yPzogYm9vbGVhbjsKYGBgCgojIyMgcHJpbWl0aXZlbG9jawoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLnByaW1pdGl2ZUxvY2sgcHJvcGVydHkKCuaYr+WQpumUgeWumgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUxvY2s/OiBib29sZWFuOwpgYGAKCiMjIyByZXZlcnNlCgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMucmV2ZXJzZSBwcm9wZXJ0eQoK5piv5ZCm5Y+N55u4CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmV2ZXJzZT86IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyB0ZXh0CgojIElQQ0JcX1ByaW1pdGl2ZVN0cmluZ01vZGlmeU9wdGlvbnMudGV4dCBwcm9wZXJ0eQoK5paH5pys5YaF5a65CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGV4dD86IHN0cmluZzsKYGBgCgojIyMgeAoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLnggcHJvcGVydHkKCuWdkOaghyBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUENCXF9QcmltaXRpdmVTdHJpbmdNb2RpZnlPcHRpb25zLnkgcHJvcGVydHkKCuWdkOaghyBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# IPCB\_PrimitiveStringModifyOptions interface
+
+文本图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveStringModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[alignMode?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitiveStringAlignMode](../enums/EPCB_PrimitiveStringAlignMode.md)
+
+</td><td>
+
+_(Optional)_ 对齐模式
+
+</td></tr>
+<tr><td>
+
+[expansion?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 反相扩展
+
+</td></tr>
+<tr><td>
+
+[fontFamily?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 字体，需要预先导入嘉立创 EDA，字体不存在时修改将抛错
+
+</td></tr>
+<tr><td>
+
+[fontSize?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 字号
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfImage](../types/TPCB_LayersOfImage.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[mirror?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[reverse?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否反相
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[text?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 文本内容
+
+</td></tr>
+<tr><td>
+
+[x?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 X
+
+</td></tr>
+<tr><td>
+
+[y?](./IPCB_PrimitiveStringModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### alignmode
+
+# IPCB\_PrimitiveStringModifyOptions.alignMode property
+
+对齐模式
+
+## Signature
+
+```typescript
+alignMode?: EPCB_PrimitiveStringAlignMode;
+```
+
+### expansion
+
+# IPCB\_PrimitiveStringModifyOptions.expansion property
+
+反相扩展
+
+## Signature
+
+```typescript
+expansion?: number;
+```
+
+### fontfamily
+
+# IPCB\_PrimitiveStringModifyOptions.fontFamily property
+
+字体，需要预先导入嘉立创 EDA，字体不存在时修改将抛错
+
+## Signature
+
+```typescript
+fontFamily?: string;
+```
+
+### fontsize
+
+# IPCB\_PrimitiveStringModifyOptions.fontSize property
+
+字号
+
+## Signature
+
+```typescript
+fontSize?: number;
+```
+
+### layer
+
+# IPCB\_PrimitiveStringModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfImage;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveStringModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### mirror
+
+# IPCB\_PrimitiveStringModifyOptions.mirror property
+
+是否镜像
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveStringModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### reverse
+
+# IPCB\_PrimitiveStringModifyOptions.reverse property
+
+是否反相
+
+## Signature
+
+```typescript
+reverse?: boolean;
+```
+
+### rotation
+
+# IPCB\_PrimitiveStringModifyOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### text
+
+# IPCB\_PrimitiveStringModifyOptions.text property
+
+文本内容
+
+## Signature
+
+```typescript
+text?: string;
+```
+
+### x
+
+# IPCB\_PrimitiveStringModifyOptions.x property
+
+坐标 X
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# IPCB\_PrimitiveStringModifyOptions.y property
+
+坐标 Y
+
+## Signature
+
+```typescript
+y?: number;
+```

@@ -1,1 +1,61 @@
-IyBJUENCXF9Db21tYW5kR3JvdXBSZXN1bHQgaW50ZXJmYWNlCgrlkb3ku6Tnu4TlvIDlkK/nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9Db21tYW5kR3JvdXBSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dyb3VwSWRdKC4vSVBDQl9Db21tYW5kR3JvdXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWRveS7pOe7hCBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBncm91cGlkCgojIElQQ0JcX0NvbW1hbmRHcm91cFJlc3VsdC5ncm91cElkIHByb3BlcnR5Cgrlkb3ku6Tnu4QgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cElkOiBzdHJpbmc7CmBgYAo=
+# IPCB\_CommandGroupResult interface
+
+命令组开启结果
+
+## Signature
+
+```typescript
+interface IPCB_CommandGroupResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[groupId](./IPCB_CommandGroupResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+命令组 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### groupid
+
+# IPCB\_CommandGroupResult.groupId property
+
+命令组 ID
+
+## Signature
+
+```typescript
+groupId: string;
+```

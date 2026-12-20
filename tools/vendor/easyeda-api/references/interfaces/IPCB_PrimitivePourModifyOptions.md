@@ -1,1 +1,282 @@
-IyBJUENCXF9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucyBpbnRlcmZhY2UKCuimhumTnOi+ueahhuWbvuWFg+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZVBvdXJNb2RpZnlPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb21wbGV4UG9seWdvbj9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUG9seWdvbl0oLi4vY2xhc3Nlcy9JUENCX1BvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlpI3mnYLlpJrovrnlvaIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZDb3BwZXJdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZDb3BwZXIubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lV2lkdGg/XSguL0lQQ0JfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXQ/XSguL0lQQ0JfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb3VyRmlsbE1ldGhvZD9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBDQlxfUHJpbWl0aXZlUG91ckZpbGxNZXRob2RdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlUG91ckZpbGxNZXRob2QubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDopobpk5zloavlhYXmlrnms5UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb3VyTmFtZT9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOimhumTnOi+ueahhuWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BvdXJQcmlvcml0eT9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOimhumTnOS8mOWFiOe6pwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByZXNlcnZlU2lsb3M/XSguL0lQQ0JfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5L+d55WZ5a2k5bKbCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlTG9jaz9dKC4vSVBDQl9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29tcGxleHBvbHlnb24KCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMuY29tcGxleFBvbHlnb24gcHJvcGVydHkKCuWkjeadguWkmui+ueW9ogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbXBsZXhQb2x5Z29uPzogSVBDQl9Qb2x5Z29uOwpgYGAKCiMjIyBsYXllcgoKIyBJUENCXF9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5sYXllciBwcm9wZXJ0eQoK5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBUUENCX0xheWVyc09mQ29wcGVyOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMubGluZVdpZHRoIHByb3BlcnR5Cgrnur/lrr0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIG5ldAoKIyBJUENCXF9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldD86IHN0cmluZzsKYGBgCgojIyMgcG91cm5hbWUKCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMucG91ck5hbWUgcHJvcGVydHkKCuimhumTnOi+ueahhuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBvdXJOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwb3VycHJpb3JpdHkKCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMucG91clByaW9yaXR5IHByb3BlcnR5Cgropobpk5zkvJjlhYjnuqcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwb3VyUHJpb3JpdHk/OiBudW1iZXI7CmBgYAoKIyMjIHByZXNlcnZlc2lsb3MKCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMucHJlc2VydmVTaWxvcyBwcm9wZXJ0eQoK5piv5ZCm5L+d55WZ5a2k5bKbCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJlc2VydmVTaWxvcz86IGJvb2xlYW47CmBgYAoKIyMjIHByaW1pdGl2ZWxvY2sKCiMgSVBDQlxfUHJpbWl0aXZlUG91ck1vZGlmeU9wdGlvbnMucHJpbWl0aXZlTG9jayBwcm9wZXJ0eQoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlTG9jaz86IGJvb2xlYW47CmBgYAoKCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBwb3VyZmlsbG1ldGhvZAoKIyBJUENCXF9QcmltaXRpdmVQb3VyTW9kaWZ5T3B0aW9ucy5wb3VyRmlsbE1ldGhvZCBwcm9wZXJ0eQoK6KaG6ZOc5aGr5YWF5pa55rOVCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcG91ckZpbGxNZXRob2Q/OiBFUENCX1ByaW1pdGl2ZVBvdXJGaWxsTWV0aG9kOwpgYGAK
+# IPCB\_PrimitivePourModifyOptions interface
+
+覆铜边框图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitivePourModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[complexPolygon?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_Polygon](../classes/IPCB_Polygon.md)
+
+</td><td>
+
+_(Optional)_ 复杂多边形
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfCopper](../types/TPCB_LayersOfCopper.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[pourFillMethod?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitivePourFillMethod](../enums/EPCB_PrimitivePourFillMethod.md)
+
+</td><td>
+
+_(Optional)_ 覆铜填充方法
+
+</td></tr>
+<tr><td>
+
+[pourName?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 覆铜边框名称
+
+</td></tr>
+<tr><td>
+
+[pourPriority?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 覆铜优先级
+
+</td></tr>
+<tr><td>
+
+[preserveSilos?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否保留孤岛
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitivePourModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### complexpolygon
+
+# IPCB\_PrimitivePourModifyOptions.complexPolygon property
+
+复杂多边形
+
+## Signature
+
+```typescript
+complexPolygon?: IPCB_Polygon;
+```
+
+### layer
+
+# IPCB\_PrimitivePourModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfCopper;
+```
+
+### linewidth
+
+# IPCB\_PrimitivePourModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### net
+
+# IPCB\_PrimitivePourModifyOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### pourname
+
+# IPCB\_PrimitivePourModifyOptions.pourName property
+
+覆铜边框名称
+
+## Signature
+
+```typescript
+pourName?: string;
+```
+
+### pourpriority
+
+# IPCB\_PrimitivePourModifyOptions.pourPriority property
+
+覆铜优先级
+
+## Signature
+
+```typescript
+pourPriority?: number;
+```
+
+### preservesilos
+
+# IPCB\_PrimitivePourModifyOptions.preserveSilos property
+
+是否保留孤岛
+
+## Signature
+
+```typescript
+preserveSilos?: boolean;
+```
+
+### primitivelock
+
+# IPCB\_PrimitivePourModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+
+---
+
+## Method Details
+
+### pourfillmethod
+
+# IPCB\_PrimitivePourModifyOptions.pourFillMethod property
+
+覆铜填充方法
+
+## Signature
+
+```typescript
+pourFillMethod?: EPCB_PrimitivePourFillMethod;
+```

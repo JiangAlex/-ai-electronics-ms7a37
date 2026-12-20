@@ -1,1 +1,74 @@
-IyBUUGFuZWxpemUKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgrmi7zmnb8KCuS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKirvvIhgdHlwZToiUEFORUxJWkUiYO+8ie+8jOaPj+i/sOi/meWdl+adv+aAjuS5iCoq5ou8KirvvJrmiorljZXmnb/mjIkKYHJvd2Agw5cgYGNvbHVtbmAg6Zi15YiX5aSN5Yi25oiQ5LiA5pW05Z2X5Y+v55Sf5Lqn55qE5aSn5p2/77yM5bm257uZ5Ye66KGM5YiX6Ze06Led44CB5piv5ZCm5Y+q5ou86L655qGG77yMCuS7peWPiuWwj+adv+S5i+mXtOeahOi/nuaOpeaWueW8j+OAggoK6L+e5o6l5LiO6L655qGG5Y+C5pWw5ouG5Zyo5Yeg5Liq5a2Q57uT5p6E6YeM77ya6YKu56Wo5a2U6KeBIFtUUGFuZWxpemVTdGFtcF0oLi9wYW5lbGl6ZV9zdGFtcC5tZCnvvIjmsLTlubMgLyDlnoLnm7TlkITkuIDku73vvInvvIwK5Zub5ZGo55qE5bel6Im66L656KeBIFtUUGFuZWxpemVTaWRlXSguL3BhbmVsaXplX3NpZGUubWQp77yI5rC05bmzIC8g5Z6C55u05ZCE5LiA5Lu977yJ77yb5q2k5aSW6L+Y6K6w5LqG6Zi06Ziz5p2/44CBCuWBtuihjCAvIOWBtuWIl+e/u+mdouS4juaXi+i9rOinkuOAgW1hcmsg54K55LiO5a6a5L2N5a2U55u45a+55p2/6L6555qE6Led56a7562J44CCCgrimqDvuI8gKirmsqHlkK/nlKjmi7zmnb/ml7bov5nmnaHorrDlvZXnhafmoLfkvJrokL3nm5gqKu+8iGBvbmAg5Li6IGZhbHNlIOS5n+W4puS4gOS7veWujOaVtOi9veiNt++8ieKAlOKAlArlroPmmK/kuIDku70qKuiuvue9ruW/q+eFpyoq77yM5LiN5piv44CM5pyJ5rKh5pyJ5ou85p2/44CN55qE5byA5YWz77yb5Yik5pat5piv5ZCm5ZCv55So6K+355yLIGBvbmDjgIIKCmlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYCJQQU5FTElaRSJg77yI6L+Z57G7Kirlm7rlrprljZXkvosgaWQqKiDop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG9uIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpuWQr+eUqCB8Cnwgcm93IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg6KGM5pWwIHwKfCBjb2x1bW4gfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDliJfmlbAgfAp8IHJvd1NwYWNpbmcgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDooYzot53vvIhtaWzvvIkgfAp8IGNvbHVtblNwYWNpbmcgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDliJfot53vvIhtaWzvvIkgfAp8IG9ubHlPdXRsaW5lIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpuWPquaLvOi+ueahhiB8CnwgaG9yaXpvbnRhbFN0YW1wIHwgW1RQYW5lbGl6ZVN0YW1wXSguL3BhbmVsaXplX3N0YW1wLm1kKSB8IOKckyB8IC0gfCDpgq7npajlrZTlj4LmlbAgLSDmsLTlubMgfAp8IHZlcnRpY2FsU3RhbXAgfCBbVFBhbmVsaXplU3RhbXBdKC4vcGFuZWxpemVfc3RhbXAubWQpIHwg4pyTIHwgLSB8IOmCruelqOWtlOWPguaVsCAtIOWeguebtCB8CnwgaG9yaXpvbnRhbFNpemUgfCBbVFBhbmVsaXplU2lkZV0oLi9wYW5lbGl6ZV9zaWRlLm1kKSB8IOKckyB8IC0gfCDlt6Xoibrovrnlj4LmlbAgLSDmsLTlubPvvIjmnKzlrZfmrrXnsbvlnovljbMgW1RQYW5lbGl6ZVNpZGVdKC4vcGFuZWxpemVfc2lkZS5tZCnvvJvmlrnlkJHnlLHmnKzlrZfmrrXkvY3nva7ooajovr7igJTigJQg6Kej56CB56uv5Lya5rOo5YWlIGBkaXJlY3Rpb246IDBg77yM5L2GKirnnJ/lrp7moLfmnKzph4zmsqHmnInor6XplK4qKuOAgeivu+ebmOWIq+S+nei1luWug++8iSB8CnwgdmVydGljYWxTaXplIHwgW1RQYW5lbGl6ZVNpZGVdKC4vcGFuZWxpemVfc2lkZS5tZCkgfCDinJMgfCAtIHwg5bel6Im66L655Y+C5pWwIC0g5Z6C55u077yI5pys5a2X5q6157G75Z6L5Y2zIFtUUGFuZWxpemVTaWRlXSguL3BhbmVsaXplX3NpZGUubWQp77yb5pa55ZCR55Sx5pys5a2X5q615L2N572u6KGo6L6+4oCU4oCUIOino+eggeerr+S8muazqOWFpSBgZGlyZWN0aW9uOiAxYO+8jOS9hioq55yf5a6e5qC35pys6YeM5rKh5pyJ6K+l6ZSuKirjgIHor7vnm5jliKvkvp3otZblroPvvIkgfAp8IG1pcnJvckJvYXJkIHwgYGJvb2xlYW4gXHwgdW5kZWZpbmVkYCB8ICB8IC0gfCDpmLTpmLPmnb8gfAp8IG1pcnJvckV2ZW5Sb3cgfCBgYm9vbGVhbiBcfCB1bmRlZmluZWRgIHwgIHwgLSB8IOWBtuaVsOihjOe/u+mdoiB8CnwgbWlycm9yRXZlbkNvbCB8IGBib29sZWFuIFx8IHVuZGVmaW5lZGAgfCAgfCAtIHwg5YG25pWw5YiX57+76Z2iIHwKfCBldmVuUm93Um90YXRpb24gfCBgbnVtYmVyIFx8IHVuZGVmaW5lZGAgfCAgfCAtIHwg5YG25pWw6KGM55qE5peL6L2s6KeS77yI6KeS5bqm5Yi277yMKirpgIbml7bpkojkuLrmraMqKu+8iSB8CnwgZXZlbkNvbFJvdGF0aW9uIHwgYG51bWJlciBcfCB1bmRlZmluZWRgIHwgIHwgLSB8IOWBtuaVsOWIl+eahOaXi+i9rOinku+8iOinkuW6puWItu+8jCoq6YCG5pe26ZKI5Li65q2jKirvvIkgfAp8IHNob3dWQ3V0SW5kaWNhdG9yIHwgYGJvb2xlYW4gXHwgdW5kZWZpbmVkYCB8ICB8IC0gfCB25Ymy5qCH6K+GIHwKfCB2Q3V0TGF5ZXIgfCBgbnVtYmVyIFx8IHVuZGVmaW5lZGAgfCAgfCAtIHwg5bGCIHwKfCBtYXJrUG9zaXRpb24gfCBgQXJyYXk8QXJyYXk8bnVtYmVyPj5gIHwgIHwgLSB8IG1hcmsg54K55L2N572u77yaKirmnIDlpJogNCDkuKoqKu+8iOaMiSDlt6bkuIrjgIHlj7PkuIrjgIHlt6bkuIvjgIHlj7PkuIsg55qE6aG65bqP5a2Y5pS+77yJ44CCIOavj+S4quWFg+e0oOaYryAqKjQg5Liq5pWwKirvvIzkvp3mrKHooajnpLror6UgbWFyayDngrnkuK3lv4PliLDmnIDlpJbkvqcgYmJveCDnmoQgKipgW+WIsOS4iui+uSwg5Yiw5Y+z6L65LCDliLDkuIvovrksIOWIsOW3pui+uV1gKiog5Zub5Liq6Led56a744CCIHwKfCBwb3NpdGlvbkhvbGVQb3NpdGlvbiB8IGBBcnJheTxBcnJheTxudW1iZXI+PmAgfCAgfCAtIHwg5a6a5L2N5a2U5L2N572u77ya57uT5p6E5ZCMIGBtYXJrUG9zaXRpb25g77yI5pyA5aSaIDQg5Liq77yM5q+P5LiqIDQg5Liq5pWwID0gYFvliLDkuIrovrksIOWIsOWPs+i+uSwg5Yiw5LiL6L65LCDliLDlt6bovrldYCDlm5vkuKrot53nprvvvInvvIzlj6rmmK/mib/ovb3nmoTmmK/lrprkvY3lrZTogIzpnZ4gbWFyayDngrnjgIIgfAp8IHBhbmVsaXplVmVyc2lvbiB8IFtFUGFuZWxpemVWZXJzaW9uXSguLi9SRUZFUkVOQ0UvZS1wYW5lbGl6ZS12ZXJzaW9uLm1kKSB8ICB8IC0gfCDlj5blgLzojIPlm7TvvJoxLjDvvIjmi7zmnb/niYjmnKwgMS4w77yJ44CBMS4x77yI5ou85p2/54mI5pysIDEuMe+8m+aLvOadv+eJiOacrCAxLjHvvIjlvZPliY3pu5jorqTlgLzvvIzkuI4gcHJvMiDlkIzlgLzvvIzkuKTkuKrmiJDlkZjmmK/mnInmhI/kv53nlZnnmoTliKvlkI3vvInvvIkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGFuZWxpemUuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvbmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGByb3dgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgY29sdW1uYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvd1NwYWNpbmdgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgY29sdW1uU3BhY2luZ2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvbmx5T3V0bGluZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBob3Jpem9udGFsU3RhbXBgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdmVydGljYWxTdGFtcGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBob3Jpem9udGFsU2l6ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB2ZXJ0aWNhbFNpemVgOiDlv4XpnIDlrZfmrrUgfAp8IGVudW0gfCBFUlJPUiB8IGBwYW5lbGl6ZVZlcnNpb25gOiDlhYHorrjlgLw6IDEuMCwgMS4xIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL0ZPT1RQUklOVC90LXBhbmVsaXplLm1kKQoK
+# TPanelize
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+拼板
+
+一份文档里**只有一条**（`type:"PANELIZE"`），描述这块板怎么**拼**：把单板按
+`row` × `column` 阵列复制成一整块可生产的大板，并给出行列间距、是否只拼边框，
+以及小板之间的连接方式。
+
+连接与边框参数拆在几个子结构里：邮票孔见 [TPanelizeStamp](./panelize_stamp.md)（水平 / 垂直各一份），
+四周的工艺边见 [TPanelizeSide](./panelize_side.md)（水平 / 垂直各一份）；此外还记了阴阳板、
+偶行 / 偶列翻面与旋转角、mark 点与定位孔相对板边的距离等。
+
+⚠️ **没启用拼板时这条记录照样会落盘**（`on` 为 false 也带一份完整载荷）——
+它是一份**设置快照**，不是「有没有拼板」的开关；判断是否启用请看 `on`。
+
+id 是**固定单例名** `"PANELIZE"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| on | `boolean` | ✓ | - | 是否启用 |
+| row | `number` | ✓ | - | 行数 |
+| column | `number` | ✓ | - | 列数 |
+| rowSpacing | `number` | ✓ | - | 行距（mil） |
+| columnSpacing | `number` | ✓ | - | 列距（mil） |
+| onlyOutline | `boolean` | ✓ | - | 是否只拼边框 |
+| horizontalStamp | [TPanelizeStamp](./panelize_stamp.md) | ✓ | - | 邮票孔参数 - 水平 |
+| verticalStamp | [TPanelizeStamp](./panelize_stamp.md) | ✓ | - | 邮票孔参数 - 垂直 |
+| horizontalSize | [TPanelizeSide](./panelize_side.md) | ✓ | - | 工艺边参数 - 水平（本字段类型即 [TPanelizeSide](./panelize_side.md)；方向由本字段位置表达—— 解码端会注入 `direction: 0`，但**真实样本里没有该键**、读盘别依赖它） |
+| verticalSize | [TPanelizeSide](./panelize_side.md) | ✓ | - | 工艺边参数 - 垂直（本字段类型即 [TPanelizeSide](./panelize_side.md)；方向由本字段位置表达—— 解码端会注入 `direction: 1`，但**真实样本里没有该键**、读盘别依赖它） |
+| mirrorBoard | `boolean \| undefined` |  | - | 阴阳板 |
+| mirrorEvenRow | `boolean \| undefined` |  | - | 偶数行翻面 |
+| mirrorEvenCol | `boolean \| undefined` |  | - | 偶数列翻面 |
+| evenRowRotation | `number \| undefined` |  | - | 偶数行的旋转角（角度制，**逆时针为正**） |
+| evenColRotation | `number \| undefined` |  | - | 偶数列的旋转角（角度制，**逆时针为正**） |
+| showVCutIndicator | `boolean \| undefined` |  | - | v割标识 |
+| vCutLayer | `number \| undefined` |  | - | 层 |
+| markPosition | `Array<Array<number>>` |  | - | mark 点位置：**最多 4 个**（按 左上、右上、左下、右下 的顺序存放）。 每个元素是 **4 个数**，依次表示该 mark 点中心到最外侧 bbox 的 **`[到上边, 到右边, 到下边, 到左边]`** 四个距离。 |
+| positionHolePosition | `Array<Array<number>>` |  | - | 定位孔位置：结构同 `markPosition`（最多 4 个，每个 4 个数 = `[到上边, 到右边, 到下边, 到左边]` 四个距离），只是承载的是定位孔而非 mark 点。 |
+| panelizeVersion | [EPanelizeVersion](../REFERENCE/e-panelize-version.md) |  | - | 取值范围：1.0（拼板版本 1.0）、1.1（拼板版本 1.1；拼板版本 1.1（当前默认值，与 pro2 同值，两个成员是有意保留的别名）） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panelize.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `on`: 必需字段 |
+| required | ERROR | `row`: 必需字段 |
+| required | ERROR | `column`: 必需字段 |
+| required | ERROR | `rowSpacing`: 必需字段 |
+| required | ERROR | `columnSpacing`: 必需字段 |
+| required | ERROR | `onlyOutline`: 必需字段 |
+| required | ERROR | `horizontalStamp`: 必需字段 |
+| required | ERROR | `verticalStamp`: 必需字段 |
+| required | ERROR | `horizontalSize`: 必需字段 |
+| required | ERROR | `verticalSize`: 必需字段 |
+| enum | ERROR | `panelizeVersion`: 允许值: 1.0, 1.1 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-panelize.md)
+

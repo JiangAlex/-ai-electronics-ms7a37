@@ -1,1 +1,60 @@
-IyBFRE1UXF9Qcm9qZWN0RmlsZUZvcm1hdCBlbnVtCgrlt6XnqIvmlofku7bmoLzlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVETVRfUHJvamVjdEZpbGVGb3JtYXQKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkVQUkoyCgo8L3RkPjx0ZD4KCmAnZXByajInYAoKPC90ZD48dGQ+CgplcHJqMu+8iOWNleaWh+S7tuaVsOaNruW6k+agvOW8j++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRVBSSjMKCjwvdGQ+PHRkPgoKYCdlcHJqMydgCgo8L3RkPjx0ZD4KCmVwcmoz77yI5paH5Lu25aS5ICsg5aSa5paH5Lu25qC85byP77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCueUqOS6juaMh+WumuWIm+W7uuW3peeoi+aXtueahOiQveebmOaWh+S7tuagvOW8j++8mgoKLSBgRVBSSjJgPCEtLSAtLT7vvJrljZXmlofku7bmlbDmja7lupPmoLzlvI/vvIhTUUxpdGXvvInvvIzlhbzlrrnmgKflpb3vvIzkvYbkuI3kvr/kuo4gR2l0IC8g5LqR5a2Y5YKo5ZCM5q2lIC0gYEVQUkozYDwhLS0gLS0+77ya5paH5Lu25aS5ICsg5aSa5paH5Lu25qC85byP77yISlNPTu+8ie+8jOS+v+S6jiBHaXQg566h55CG5LiO5paH5Lu25ZCM5q2l77yIR2l0IGZyaWVuZGx577yJCgrku4XlnKjlrqLmiLfnq6/ljYrnprvnur8gLyDlhajnprvnur/mqKHlvI/liJvlu7rlt6XnqIvml7bnlJ/mlYjvvIzlnKjnur/njq/looPnlLHmnI3liqHnq6/liJvlu7rvvIzlsIblv73nlaXor6Xlj4LmlbA=
+# EDMT\_ProjectFileFormat enum
+
+工程文件格式
+
+## Signature
+
+```typescript
+enum EDMT_ProjectFileFormat
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+EPRJ2
+
+</td><td>
+
+`'eprj2'`
+
+</td><td>
+
+eprj2（单文件数据库格式）
+
+</td></tr>
+<tr><td>
+
+EPRJ3
+
+</td><td>
+
+`'eprj3'`
+
+</td><td>
+
+eprj3（文件夹 + 多文件格式）
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+用于指定创建工程时的落盘文件格式：
+
+- `EPRJ2`<!-- -->：单文件数据库格式（SQLite），兼容性好，但不便于 Git / 云存储同步 - `EPRJ3`<!-- -->：文件夹 + 多文件格式（JSON），便于 Git 管理与文件同步（Git friendly）
+
+仅在客户端半离线 / 全离线模式创建工程时生效，在线环境由服务端创建，将忽略该参数

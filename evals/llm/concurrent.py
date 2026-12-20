@@ -1,1 +1,101 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGaXJlIE4gSGVybWVzLXNpemVkIHJlcXVlc3RzIGF0IHRoZSBsb2NhbCBMTE0gYXQgdGhlIHNhbWUgdGltZSAoNSBhZ2VudHMgYXQgb25jZSkuCgogIGNvbmN1cnJlbnQucHkgLS10YWcgc3RyYXRhLXAxIFstLW4gNV0gWy0tbWF4LXRva2VucyAyNTZdCgpFYWNoIHJlcXVlc3QgZ2V0cyBhIGRpZmZlcmVudCBmaXJzdCBsaW5lIGluIHRoZSBzeXN0ZW0gcHJvbXB0IHNvIG5vIHJlcXVlc3QgY2FuCnJldXNlIGFub3RoZXIgb25lJ3MgcHJvbXB0IGNhY2hlLiBBcHBlbmRzIG9uZSBKU09OIGxpbmUgcGVyIHJlcXVlc3QgdG8KcmVzdWx0cy9jb25jdXJyZW50Lmpzb25sIGFuZCBwcmludHMgYSBzdW1tYXJ5LgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgdGhyZWFkaW5nCmltcG9ydCB0aW1lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKaW1wb3J0IHJlcXVlc3RzCgpmcm9tIHJ1bl9ldmFsIGltcG9ydCBIRVJFLCBSRVNVTFRTLCBsb2FkX2VudgoKCmRlZiBvbmUoaSwgYmFzZSwga2V5LCBib2R5LCBvdXQpOgogICAgdDAgPSB0aW1lLnRpbWUoKQogICAgdHRmdCwgdXNhZ2UsIGVyciA9IE5vbmUsIE5vbmUsIE5vbmUKICAgIHRyeToKICAgICAgICB3aXRoIHJlcXVlc3RzLnBvc3QoZiJ7YmFzZX0vY2hhdC9jb21wbGV0aW9ucyIsIGpzb249Ym9keSwgc3RyZWFtPVRydWUsIHRpbWVvdXQ9MTgwMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgaGVhZGVycz17IkF1dGhvcml6YXRpb24iOiBmIkJlYXJlciB7a2V5fSJ9KSBhcyByOgogICAgICAgICAgICBpZiByLnN0YXR1c19jb2RlICE9IDIwMDoKICAgICAgICAgICAgICAgIGVyciA9IGYiSFRUUCB7ci5zdGF0dXNfY29kZX06IHtyLnRleHRbOjIwMF19IgogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgZm9yIHJhdyBpbiByLml0ZXJfbGluZXMoZGVsaW1pdGVyPWIiXG4iKToKICAgICAgICAgICAgICAgICAgICByYXcgPSByYXcuZGVjb2RlKCJ1dGYtOCIpLnN0cmlwKCkKICAgICAgICAgICAgICAgICAgICBpZiBub3QgcmF3LnN0YXJ0c3dpdGgoImRhdGE6Iikgb3IgcmF3WzU6XS5zdHJpcCgpID09ICJbRE9ORV0iOgogICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIGMgPSBqc29uLmxvYWRzKHJhd1s1Ol0pCiAgICAgICAgICAgICAgICAgICAgdXNhZ2UgPSBjLmdldCgidXNhZ2UiKSBvciB1c2FnZQogICAgICAgICAgICAgICAgICAgIGZvciBjaCBpbiBjLmdldCgiY2hvaWNlcyIpIG9yIFtdOgogICAgICAgICAgICAgICAgICAgICAgICBkID0gY2guZ2V0KCJkZWx0YSIpIG9yIHt9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIHR0ZnQgaXMgTm9uZSBhbmQgKGQuZ2V0KCJjb250ZW50Iikgb3IgZC5nZXQoInJlYXNvbmluZ19jb250ZW50IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3IgZC5nZXQoInRvb2xfY2FsbHMiKSk6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0dGZ0ID0gdGltZS50aW1lKCkgLSB0MAogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSByZWNvcmQgYW55IGZhaWx1cmUKICAgICAgICBlcnIgPSByZXByKGUpWzoyMDBdCiAgICBvdXRbaV0gPSB7InJlcSI6IGksICJ0dGZ0X3MiOiByb3VuZCh0dGZ0LCAxKSBpZiB0dGZ0IGVsc2UgTm9uZSwKICAgICAgICAgICAgICAidG90YWxfcyI6IHJvdW5kKHRpbWUudGltZSgpIC0gdDAsIDEpLAogICAgICAgICAgICAgICJwcm9tcHRfdG9rZW5zIjogKHVzYWdlIG9yIHt9KS5nZXQoInByb21wdF90b2tlbnMiKSwKICAgICAgICAgICAgICAiZ2VuX3Rva2VucyI6ICh1c2FnZSBvciB7fSkuZ2V0KCJjb21wbGV0aW9uX3Rva2VucyIpLCAiZXJyb3IiOiBlcnJ9CgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXRhZyIsIHJlcXVpcmVkPVRydWUpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tbiIsIHR5cGU9aW50LCBkZWZhdWx0PTUpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tbWF4LXRva2VucyIsIHR5cGU9aW50LCBkZWZhdWx0PTI1NikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1uby1jYWNoZSIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9ImNhY2hlX3Byb21wdD1mYWxzZSAod29yc3QgY2FzZSkiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLWFzayIsIGhlbHA9InJlcGxhY2UgdGhlIGxhc3QgdXNlciBtZXNzYWdlIChlLmcuIGZvcmNlIGEgbG9uZyBhbnN3ZXIpIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1kdW1wIiwgZGVmYXVsdD1zdHIoSEVSRSAvICJkYXRhIiAvICJoZXJtZXNfcmVxdWVzdC5qc29uIikpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBsb2FkX2VudigpCiAgICBiYXNlLCBrZXkgPSBvcy5lbnZpcm9uWyJMT0NBTF9MTE1fQkFTRSJdLCBvcy5lbnZpcm9uWyJMT0NBTF9MTE1fQVBJX0tFWSJdCiAgICB0ZW1wbGF0ZSA9IGpzb24ubG9hZHMoUGF0aChhLmR1bXApLnJlYWRfdGV4dCgpKQogICAgc3RhbXAgPSB0aW1lLnN0cmZ0aW1lKCIlSCVNJVMiKQogICAgYm9kaWVzID0gW10KICAgIGZvciBpIGluIHJhbmdlKGEubik6CiAgICAgICAgYiA9IGpzb24ubG9hZHMoanNvbi5kdW1wcyh0ZW1wbGF0ZSkpCiAgICAgICAgbXNncyA9IGJbIm1lc3NhZ2VzIl0KICAgICAgICBpZiBtc2dzIGFuZCBtc2dzWzBdWyJyb2xlIl0gPT0gInN5c3RlbSIgYW5kIGlzaW5zdGFuY2UobXNnc1swXVsiY29udGVudCJdLCBzdHIpOgogICAgICAgICAgICBtc2dzWzBdWyJjb250ZW50Il0gPSBmIlthZ2VudC17aX0gcnVuLXtzdGFtcH1dXG4iICsgbXNnc1swXVsiY29udGVudCJdCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbXNncy5pbnNlcnQoMCwgeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50IjogZiJbYWdlbnQte2l9IHJ1bi17c3RhbXB9XSJ9KQogICAgICAgIGIudXBkYXRlKG1vZGVsPSJsb2NhbCIsIG1heF90b2tlbnM9YS5tYXhfdG9rZW5zLCBzdHJlYW09VHJ1ZSwKICAgICAgICAgICAgICAgICBzdHJlYW1fb3B0aW9ucz17ImluY2x1ZGVfdXNhZ2UiOiBUcnVlfSkKICAgICAgICBpZiBhLmFzazoKICAgICAgICAgICAgZm9yIG0gaW4gcmV2ZXJzZWQobXNncyk6CiAgICAgICAgICAgICAgICBpZiBtWyJyb2xlIl0gPT0gInVzZXIiOgogICAgICAgICAgICAgICAgICAgIG1bImNvbnRlbnQiXSA9IGEuYXNrCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBpZiBhLm5vX2NhY2hlOgogICAgICAgICAgICBiWyJjYWNoZV9wcm9tcHQiXSA9IEZhbHNlCiAgICAgICAgYm9kaWVzLmFwcGVuZChiKQogICAgb3V0ID0ge30KICAgIHQwID0gdGltZS50aW1lKCkKICAgIHRocyA9IFt0aHJlYWRpbmcuVGhyZWFkKHRhcmdldD1vbmUsIGFyZ3M9KGksIGJhc2UsIGtleSwgYm9kaWVzW2ldLCBvdXQpKSBmb3IgaSBpbiByYW5nZShhLm4pXQogICAgZm9yIHQgaW4gdGhzOgogICAgICAgIHQuc3RhcnQoKQogICAgZm9yIHQgaW4gdGhzOgogICAgICAgIHQuam9pbigpCiAgICB3YWxsID0gcm91bmQodGltZS50aW1lKCkgLSB0MCwgMSkKICAgIFJFU1VMVFMubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKICAgIHdpdGggKFJFU1VMVFMgLyAiY29uY3VycmVudC5qc29ubCIpLm9wZW4oImEiKSBhcyBmOgogICAgICAgIGZvciBpIGluIHJhbmdlKGEubik6CiAgICAgICAgICAgIHJlYyA9IHsidGFnIjogYS50YWcsICJuIjogYS5uLCAid2FsbF9zIjogd2FsbCwgKipvdXRbaV19CiAgICAgICAgICAgIHByaW50KGpzb24uZHVtcHMocmVjKSwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgZi53cml0ZShqc29uLmR1bXBzKHJlYykgKyAiXG4iKQogICAgb2sgPSBbciBmb3IgciBpbiBvdXQudmFsdWVzKCkgaWYgbm90IHJbImVycm9yIl1dCiAgICBwcmludChmIlNVTU1BUlkgdGFnPXthLnRhZ30gbj17YS5ufSBvaz17bGVuKG9rKX0ve2Eubn0gd2FsbD17d2FsbH1zICIKICAgICAgICAgIGYidHRmdF9tYXg9e21heCgoclsndHRmdF9zJ10gb3IgMCkgZm9yIHIgaW4gb2spIGlmIG9rIGVsc2UgJy0nfXMiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Fire N Hermes-sized requests at the local LLM at the same time (5 agents at once).
+
+  concurrent.py --tag strata-p1 [--n 5] [--max-tokens 256]
+
+Each request gets a different first line in the system prompt so no request can
+reuse another one's prompt cache. Appends one JSON line per request to
+results/concurrent.jsonl and prints a summary.
+"""
+import argparse
+import json
+import os
+import threading
+import time
+from pathlib import Path
+
+import requests
+
+from run_eval import HERE, RESULTS, load_env
+
+
+def one(i, base, key, body, out):
+    t0 = time.time()
+    ttft, usage, err = None, None, None
+    try:
+        with requests.post(f"{base}/chat/completions", json=body, stream=True, timeout=1800,
+                           headers={"Authorization": f"Bearer {key}"}) as r:
+            if r.status_code != 200:
+                err = f"HTTP {r.status_code}: {r.text[:200]}"
+            else:
+                for raw in r.iter_lines(delimiter=b"\n"):
+                    raw = raw.decode("utf-8").strip()
+                    if not raw.startswith("data:") or raw[5:].strip() == "[DONE]":
+                        continue
+                    c = json.loads(raw[5:])
+                    usage = c.get("usage") or usage
+                    for ch in c.get("choices") or []:
+                        d = ch.get("delta") or {}
+                        if ttft is None and (d.get("content") or d.get("reasoning_content")
+                                             or d.get("tool_calls")):
+                            ttft = time.time() - t0
+    except Exception as e:  # noqa: BLE001 - record any failure
+        err = repr(e)[:200]
+    out[i] = {"req": i, "ttft_s": round(ttft, 1) if ttft else None,
+              "total_s": round(time.time() - t0, 1),
+              "prompt_tokens": (usage or {}).get("prompt_tokens"),
+              "gen_tokens": (usage or {}).get("completion_tokens"), "error": err}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tag", required=True)
+    ap.add_argument("--n", type=int, default=5)
+    ap.add_argument("--max-tokens", type=int, default=256)
+    ap.add_argument("--no-cache", action="store_true", help="cache_prompt=false (worst case)")
+    ap.add_argument("--ask", help="replace the last user message (e.g. force a long answer)")
+    ap.add_argument("--dump", default=str(HERE / "data" / "hermes_request.json"))
+    a = ap.parse_args()
+    load_env()
+    base, key = os.environ["LOCAL_LLM_BASE"], os.environ["LOCAL_LLM_API_KEY"]
+    template = json.loads(Path(a.dump).read_text())
+    stamp = time.strftime("%H%M%S")
+    bodies = []
+    for i in range(a.n):
+        b = json.loads(json.dumps(template))
+        msgs = b["messages"]
+        if msgs and msgs[0]["role"] == "system" and isinstance(msgs[0]["content"], str):
+            msgs[0]["content"] = f"[agent-{i} run-{stamp}]\n" + msgs[0]["content"]
+        else:
+            msgs.insert(0, {"role": "system", "content": f"[agent-{i} run-{stamp}]"})
+        b.update(model="local", max_tokens=a.max_tokens, stream=True,
+                 stream_options={"include_usage": True})
+        if a.ask:
+            for m in reversed(msgs):
+                if m["role"] == "user":
+                    m["content"] = a.ask
+                    break
+        if a.no_cache:
+            b["cache_prompt"] = False
+        bodies.append(b)
+    out = {}
+    t0 = time.time()
+    ths = [threading.Thread(target=one, args=(i, base, key, bodies[i], out)) for i in range(a.n)]
+    for t in ths:
+        t.start()
+    for t in ths:
+        t.join()
+    wall = round(time.time() - t0, 1)
+    RESULTS.mkdir(exist_ok=True)
+    with (RESULTS / "concurrent.jsonl").open("a") as f:
+        for i in range(a.n):
+            rec = {"tag": a.tag, "n": a.n, "wall_s": wall, **out[i]}
+            print(json.dumps(rec), flush=True)
+            f.write(json.dumps(rec) + "\n")
+    ok = [r for r in out.values() if not r["error"]]
+    print(f"SUMMARY tag={a.tag} n={a.n} ok={len(ok)}/{a.n} wall={wall}s "
+          f"ttft_max={max((r['ttft_s'] or 0) for r in ok) if ok else '-'}s")
+
+
+if __name__ == "__main__":
+    main()

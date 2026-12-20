@@ -1,1 +1,41 @@
-IyBURENTb3VyY2VEYXRhCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Lu/55yf5Zu+6aG1IC0g5Lu/55yf6K6+572u5rqQ5pWw5o2uCgrms6jmhI/vvJrov5nmmK8qKuWGheW1jOe7k+aehCoq77yM5LiN5piv5pWw5o2u5rWB6YeM55qE54us56uL5Zu+5YWD77yI6ZqPIGBOR19TRVRUSU5HYCDnmoQKYGRjU2V0dGluZy5kY1NvdXJjZURhdGExLzJgIOWtl+auteS4gOi1t+WGmeebmO+8ie+8jOWboOatpOi/memHjOS4jeWjsOaYjiBwcmltaXRpdmVUeXBlIOagh+etvuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHNvdXJjZU5hbWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmiavmj4/mupDlkI3np7DvvJrooqvmiavmj4/nmoTni6znq4vmupDlnKjnvZHooajkuK3nmoTlkI3lrZcgfAp8IHN0YXJ0VmFsdWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmiavmj4/otbflp4vlgLzvvJrluKbljZXkvY3nmoTmlbDlgLzvvIzlpoIgYDBg44CBYDFtYCB8Cnwgc3RvcFZhbHVlIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5omr5o+P57uI5q2i5YC877ya5bim5Y2V5L2N55qE5pWw5YC8IHwKfCBpbmNyZW1lbnQgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDov63ku6PmraXplb/vvJrluKbljZXkvY3nmoTmlbDlgLwgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3RkYy1zb3VyY2UtZGF0YS5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHNvdXJjZU5hbWVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3RhcnRWYWx1ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzdG9wVmFsdWVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgaW5jcmVtZW50YDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90ZGMtc291cmNlLWRhdGEubWQpCgo=
+# TDCSourceData
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+仿真图页 - 仿真设置源数据
+
+注意：这是**内嵌结构**，不是数据流里的独立图元（随 `NG_SETTING` 的
+`dcSetting.dcSourceData1/2` 字段一起写盘），因此这里不声明 primitiveType 标签。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| sourceName | `string` | ✓ | - | 扫描源名称：被扫描的独立源在网表中的名字 |
+| startValue | `string` | ✓ | - | 扫描起始值：带单位的数值，如 `0`、`1m` |
+| stopValue | `string` | ✓ | - | 扫描终止值：带单位的数值 |
+| increment | `string` | ✓ | - | 迭代步长：带单位的数值 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tdc-source-data.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `sourceName`: 必需字段 |
+| required | ERROR | `startValue`: 必需字段 |
+| required | ERROR | `stopValue`: 必需字段 |
+| required | ERROR | `increment`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/tdc-source-data.md)
+

@@ -1,1 +1,1411 @@
-ewogIjQiOiB7CiAgInRpdGxlIjogIlRGIOWNoSIsCiAgInJlZnMiOiBbCiAgICJURjEiLAogICAiUjI2IiwKICAgIlIyNyIsCiAgICJSMzAiLAogICAiUjMxIiwKICAgIlIzMiIsCiAgICJSMzMiLAogICAiUjM0IiwKICAgIlIzNSIsCiAgICJSMzciLAogICAiUjM4IiwKICAgIlIzOSIsCiAgICJSNDAiLAogICAiUjQxIiwKICAgIlI0MiIsCiAgICJSNDMiLAogICAiUjQ0IiwKICAgIlI0NSIKICBdLAogICJjYWxscyI6IFsKICAgImxlc3NvbjA0X3BhcnQxLmpzIiwKICAgImxlc3NvbjA0X3BhcnQyLmpzIiwKICAgImxlc3NvbjA0X3BhcnQzLmpzIgogIF0sCiAgInJlZ2lvbiI6IFsKICAgMzAwLAogICAyNjcwLAogICA2MzAwLAogICAyOTAwCiAgXSwKICAicGFydHMiOiBbCiAgIHsKICAgICJyZWYiOiAiVEYxIiwKICAgICJjb2RlIjogIkMyNjY2MTMiLAogICAgIngiOiA0ODAsCiAgICAieSI6IDI3ODAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJURi0xMTAiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIyNiIsCiAgICAiY29kZSI6ICJDMTcxNjgiLAogICAgIngiOiA4MTAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjI3IiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDExMTAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjMwIiwKICAgICJjb2RlIjogIkMyNTc0NCIsCiAgICAieCI6IDEzMjAsCiAgICAieSI6IDI4MTAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMTBLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMzEiLAogICAgImNvZGUiOiAiQzI1NzQ0IiwKICAgICJ4IjogMTQyMCwKICAgICJ5IjogMjgxMCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMEsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIzMiIsCiAgICAiY29kZSI6ICJDMjU3NDQiLAogICAgIngiOiAxNTIwLAogICAgInkiOiAyODEwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjMzIiwKICAgICJjb2RlIjogIkMyNTc0NCIsCiAgICAieCI6IDE2MjAsCiAgICAieSI6IDI4MTAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMTBLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMzQiLAogICAgImNvZGUiOiAiQzI1NzQ0IiwKICAgICJ4IjogMTcyMCwKICAgICJ5IjogMjgxMCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMEsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIzNSIsCiAgICAiY29kZSI6ICJDMjU3NDQiLAogICAgIngiOiAxODIwLAogICAgInkiOiAyODEwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjM3IiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDIwMDAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjM4IiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDIzMzAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjM5IiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDI1OTAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQwIiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDI5MjAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQxIiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDMxODAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQyIiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDM0OTAsCiAgICAieSI6IDI4MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQzIiwKICAgICJjb2RlIjogIkMyNTc0NCIsCiAgICAieCI6IDM2ODAsCiAgICAieSI6IDI4MTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICLlrpjmlrkgTkMvMTBL77yM5pS+IDEwSyIKICAgfSwKICAgewogICAgInJlZiI6ICJSNDQiLAogICAgImNvZGUiOiAiQzI1NzQ0IiwKICAgICJ4IjogMzc4MCwKICAgICJ5IjogMjgxMCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMTBLIiwKICAgICJub3RlIjogIuWQjCBSNDMiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQ1IiwKICAgICJjb2RlIjogIkMyNTc0NCIsCiAgICAieCI6IDM4ODAsCiAgICAieSI6IDI4MTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICLlkIwgUjQzIgogICB9CiAgXQogfSwKICI1IjogewogICJ0aXRsZSI6ICJSVEMiLAogICJyZWZzIjogWwogICAiVTYiLAogICAiWTEiLAogICAiQzE2IiwKICAgIkMxOCIsCiAgICJDMTkiLAogICAiRDUiLAogICAiSjciCiAgXSwKICAiY2FsbHMiOiBbCiAgICJsZXNzb24wNV9wYXJ0MS5qcyIKICBdLAogICJyZWdpb24iOiBbCiAgIDMwMCwKICAgMjMzMCwKICAgNjMwMCwKICAgMjUyMAogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIlU2IiwKICAgICJjb2RlIjogIkM0MDQzNjAiLAogICAgIngiOiA0NzAsCiAgICAieSI6IDI0MjAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJQQ0Y4NTA2M0FUTCIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiWTEiLAogICAgImNvZGUiOiAiQzYyNTY5OTQiLAogICAgIngiOiA4MzAsCiAgICAieSI6IDI0NTAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIzMi43NjhrSHoiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMxNiIsCiAgICAiY29kZSI6ICJDMTU1NSIsCiAgICAieCI6IDEwNTAsCiAgICAieSI6IDI0NDAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjIycEYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMxOCIsCiAgICAiY29kZSI6ICJDMTU1NSIsCiAgICAieCI6IDExNTAsCiAgICAieSI6IDI0NDAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjIycEYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMxOSIsCiAgICAiY29kZSI6ICJDNTI5MjMiLAogICAgIngiOiAxMjUwLAogICAgInkiOiAyNDMwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjF1RiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiRDUiLAogICAgImNvZGUiOiAiQzE5MTAyMyIsCiAgICAieCI6IDEzNTAsCiAgICAieSI6IDI0MzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIkI1ODE5V1MiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIko3IiwKICAgICJjb2RlIjogIkMxNjAzODgiLAogICAgIngiOiAxNTYwLAogICAgInkiOiAyNDIwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiU0gxLjAgMlDvvIhSVEMg6Zu75rGg77yJIiwKICAgICJub3RlIjogIlNIMS4wLTJQIOeUqCBCTTAyQiBDMTYwMzg4IgogICB9CiAgXQogfSwKICI2IjogewogICJ0aXRsZSI6ICJJTVUg6IiHIEkyQyDmjqXpoK0iLAogICJyZWZzIjogWwogICAiVTMiLAogICAiQzEyIiwKICAgIkMxMyIsCiAgICJKNSIKICBdLAogICJjYWxscyI6IFsKICAgImxlc3NvbjA2X3BhcnQxLmpzIgogIF0sCiAgInJlZ2lvbiI6IFsKICAgMzAwLAogICAxOTIwLAogICA2MzAwLAogICAyMTgwCiAgXSwKICAicGFydHMiOiBbCiAgIHsKICAgICJyZWYiOiAiVTMiLAogICAgImNvZGUiOiAiQzI4NDIxNTEiLAogICAgIngiOiA0ODAsCiAgICAieSI6IDIwNTAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJRTUk4NjU4QyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzEyIiwKICAgICJjb2RlIjogIkMzMDczMzEiLAogICAgIngiOiA3NDAsCiAgICAieSI6IDIwOTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMTMiLAogICAgImNvZGUiOiAiQzMwNzMzMSIsCiAgICAieCI6IDg0MCwKICAgICJ5IjogMjA5MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMDBuRiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiSjUiLAogICAgImNvZGUiOiAiQzE2MDM5MCIsCiAgICAieCI6IDEwNDAsCiAgICAieSI6IDIwOTAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJTSDEuMCA0UO+8iEkyQ++8iSIsCiAgICAibm90ZSI6ICLlrpjmlrkgU0gxLjAg6Iel5byP77yM55So55u056uLIEJNMDRCIEMxNjAzOTDvvIjmjqXohbPnm7jlkIzvvIkiCiAgIH0KICBdCiB9LAogIjciOiB7CiAgInRpdGxlIjogIlR5cGUtQyIsCiAgInJlZnMiOiBbCiAgICJKMiIsCiAgICJEMyIsCiAgICJSNCIsCiAgICJSMTAiLAogICAiUjI4IiwKICAgIkxFRDIiLAogICAiQzIiCiAgXSwKICAiY2FsbHMiOiBbCiAgICJsZXNzb24wN19wYXJ0MS5qcyIKICBdLAogICJyZWdpb24iOiBbCiAgIDMwMCwKICAgMTUyMCwKICAgNjMwMCwKICAgMTc3MAogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIkoyIiwKICAgICJjb2RlIjogIkMyNzY1MTg2IiwKICAgICJ4IjogNDUwLAogICAgInkiOiAxNjQwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiVVNCIFR5cGUtQyAxNlAiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkQzIiwKICAgICJjb2RlIjogIkMxOTEwMjMiLAogICAgIngiOiA2NDAsCiAgICAieSI6IDE2ODAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiQjU4MTlXUyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQiLAogICAgImNvZGUiOiAiQzI1OTA1IiwKICAgICJ4IjogNzQwLAogICAgInkiOiAxNjgwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjUuMUsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIxMCIsCiAgICAiY29kZSI6ICJDMjU5MDUiLAogICAgIngiOiA4NDAsCiAgICAieSI6IDE2ODAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiNS4xSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjI4IiwKICAgICJjb2RlIjogIkMyNTg3OSIsCiAgICAieCI6IDk0MCwKICAgICJ5IjogMTY4MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIyLjJLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJMRUQyIiwKICAgICJjb2RlIjogIkMyMjg2IiwKICAgICJ4IjogMTA0MCwKICAgICJ5IjogMTY4MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiUmVkIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMiIsCiAgICAiY29kZSI6ICJDNTI5MjMiLAogICAgIngiOiAxMTQwLAogICAgInkiOiAxNjgwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjF1RiIsCiAgICAibm90ZSI6ICIiCiAgIH0KICBdCiB9LAogIjgiOiB7CiAgInRpdGxlIjogIuWFhembuyIsCiAgInJlZnMiOiBbCiAgICJVMSIsCiAgICJDMSIsCiAgICJDMyIsCiAgICJDNCIsCiAgICJMMSIsCiAgICJMRUQxIiwKICAgIlI2IiwKICAgIlI3IgogIF0sCiAgImNhbGxzIjogWwogICAibGVzc29uMDhfcGFydDEuanMiCiAgXSwKICAicmVnaW9uIjogWwogICAzMDAsCiAgIDExNTAsCiAgIDYzMDAsCiAgIDEzNzAKICBdLAogICJwYXJ0cyI6IFsKICAgewogICAgInJlZiI6ICJVMSIsCiAgICAiY29kZSI6ICJDMzAzMzA2MSIsCiAgICAieCI6IDQ1MCwKICAgICJ5IjogMTI2MCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIkVUQTYwOTgiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMxIiwKICAgICJjb2RlIjogIkM1MjkyMyIsCiAgICAieCI6IDcwMCwKICAgICJ5IjogMTI4MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMXVGIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMyIsCiAgICAiY29kZSI6ICJDMTg4MDk2OCIsCiAgICAieCI6IDgwMCwKICAgICJ5IjogMTI4MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiNDd1RiIsCiAgICAibm90ZSI6ICI0N3VGIOeUqCAwODA1IEMxODgwOTY4IgogICB9LAogICB7CiAgICAicmVmIjogIkM0IiwKICAgICJjb2RlIjogIkMxOTcwMiIsCiAgICAieCI6IDkwMCwKICAgICJ5IjogMTI4MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMHVGIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJMMSIsCiAgICAiY29kZSI6ICJDMzU0NTQwIiwKICAgICJ4IjogMTAwMCwKICAgICJ5IjogMTI4MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMi4ydUgiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkxFRDEiLAogICAgImNvZGUiOiAiQzIyODYiLAogICAgIngiOiAxMjIwLAogICAgInkiOiAxMzAwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiUmVkIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSNiIsCiAgICAiY29kZSI6ICJDMjU3ODQiLAogICAgIngiOiAxNDQwLAogICAgInkiOiAxMjgwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIzSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjciLAogICAgImNvZGUiOiAiQzQxNDIiLAogICAgIngiOiAxNTQwLAogICAgInkiOiAxMjgwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjgySyIsCiAgICAibm90ZSI6ICIiCiAgIH0KICBdCiB9LAogIjkiOiB7CiAgInRpdGxlIjogIumbu+axoOmWi+mXnCIsCiAgInJlZnMiOiBbCiAgICJKMSIsCiAgICJRMSIsCiAgICJRMiIsCiAgICJUMiIsCiAgICJLZXkxIiwKICAgIkQyIiwKICAgIkQ0IiwKICAgIlIxIiwKICAgIlIyIiwKICAgIlI1IiwKICAgIlI5IiwKICAgIlIxMSIsCiAgICJSMTIiLAogICAiUjI5IiwKICAgIkM1IiwKICAgIkM2IgogIF0sCiAgImNhbGxzIjogWwogICAibGVzc29uMDlfcGFydDEuanMiLAogICAibGVzc29uMDlfcGFydDIuanMiCiAgXSwKICAicmVnaW9uIjogWwogICAzMDAsCiAgIDgwMCwKICAgNjMwMCwKICAgMTAwMAogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIkoxIiwKICAgICJjb2RlIjogIkMyNjg4NzY5IiwKICAgICJ4IjogMzkwLAogICAgInkiOiA5MDAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJQSDEuMjUgMlDvvIjpm7vmsaDvvIkiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlExIiwKICAgICJjb2RlIjogIkMxNTEyNyIsCiAgICAieCI6IDY2MCwKICAgICJ5IjogOTEwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiQU8zNDAxIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJRMiIsCiAgICAiY29kZSI6ICJDMTUxMjciLAogICAgIngiOiA5NTAsCiAgICAieSI6IDkxMCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIkFPMzQwMSIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiVDIiLAogICAgImNvZGUiOiAiQzIxNDYiLAogICAgIngiOiAxMjQwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICI4MDUwIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJLZXkxIiwKICAgICJjb2RlIjogIkM3MjA0NzciLAogICAgIngiOiAxNDQwLAogICAgInkiOiA5MDAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIuaMiemNtSIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiRDIiLAogICAgImNvZGUiOiAiQzE5MTAyMyIsCiAgICAieCI6IDE2NTAsCiAgICAieSI6IDkzMCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIkI1ODE5V1MiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkQ0IiwKICAgICJjb2RlIjogIkMxOTEwMjMiLAogICAgIngiOiAxOTMwLAogICAgInkiOiA5MzAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJCNTgxOVdTIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMSIsCiAgICAiY29kZSI6ICJDMjU3NDQiLAogICAgIngiOiAyMTMwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjIiLAogICAgImNvZGUiOiAiQzI1NzQxIiwKICAgICJ4IjogMjIzMCwKICAgICJ5IjogOTEwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIxMDBLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSNSIsCiAgICAiY29kZSI6ICJDMjU3NjQiLAogICAgIngiOiAyMzMwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMjAwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjkiLAogICAgImNvZGUiOiAiQzExNzAyIiwKICAgICJ4IjogMjU3MCwKICAgICJ5IjogOTMwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMUsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIxMSIsCiAgICAiY29kZSI6ICJDMjU3NDEiLAogICAgIngiOiAyNzgwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMTAwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjEyIiwKICAgICJjb2RlIjogIkMyNTc0NCIsCiAgICAieCI6IDI4ODAsCiAgICAieSI6IDkxMCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMEsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIyOSIsCiAgICAiY29kZSI6ICJDMjU3NDEiLAogICAgIngiOiAyOTgwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMEsiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkM1IiwKICAgICJjb2RlIjogIkMzMDczMzEiLAogICAgIngiOiAzMDgwLAogICAgInkiOiA5MTAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDNiIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMzE4MCwKICAgICJ5IjogOTEwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfQogIF0KIH0sCiAiMTAiOiB7CiAgInRpdGxlIjogIkxDRCAvIOinuOaOpyBGUEPjgIHog4zlhYkiLAogICJyZWZzIjogWwogICAiTDQiLAogICAiTDUiLAogICAiVDMiLAogICAiUjE4IiwKICAgIlIxOSIsCiAgICJSMjIiLAogICAiUjIzIiwKICAgIlIyNCIsCiAgICJSMjUiCiAgXSwKICAiY2FsbHMiOiBbCiAgICJsZXNzb24xMF9wYXJ0MS5qcyIsCiAgICJsZXNzb24xMF9wYXJ0Mi5qcyIKICBdLAogICJyZWdpb24iOiBbCiAgIDMwMCwKICAgMjcwLAogICA2MzAwLAogICA2NTAKICBdLAogICJwYXJ0cyI6IFsKICAgewogICAgInJlZiI6ICJMNCIsCiAgICAiY29kZSI6ICJDMjYyNjY2IiwKICAgICJ4IjogNDQwLAogICAgInkiOiA0NjAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJGUEMgMC41bW0gMThQ77yITENE77yJIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJMNSIsCiAgICAiY29kZSI6ICJDMjYyNjU1IiwKICAgICJ4IjogNzAwLAogICAgInkiOiA1MjAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJGUEMgMC41bW0gNlDvvIjop7jmjqfvvIkiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlQzIiwKICAgICJjb2RlIjogIkMyMTQ2IiwKICAgICJ4IjogOTgwLAogICAgInkiOiA1NjAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICI4MDUwIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMTgiLAogICAgImNvZGUiOiAiQzE3MTY4IiwKICAgICJ4IjogMTE2MCwKICAgICJ5IjogNTYwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjE5IiwKICAgICJjb2RlIjogIkMxMTcwMiIsCiAgICAieCI6IDEzMzAsCiAgICAieSI6IDU4MCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIjFLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMjIiLAogICAgImNvZGUiOiAiQzI1MDc3IiwKICAgICJ4IjogMTYzMCwKICAgICJ5IjogNTgwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTBSIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMjMiLAogICAgImNvZGUiOiAiQzI1MDc3IiwKICAgICJ4IjogMTk0MCwKICAgICJ5IjogNTgwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTBSIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMjQiLAogICAgImNvZGUiOiAiQzI1MDc3IiwKICAgICJ4IjogMjI0MCwKICAgICJ5IjogNTgwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTBSIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMjUiLAogICAgImNvZGUiOiAiQzI1MDc3IiwKICAgICJ4IjogMjU0MCwKICAgICJ5IjogNTgwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTBSIiwKICAgICJub3RlIjogIiIKICAgfQogIF0KIH0sCiAiMTEiOiB7CiAgInRpdGxlIjogIumfs+ioiiIsCiAgInJlZnMiOiBbCiAgICJVOCIsCiAgICJVNyIsCiAgICJKOSIsCiAgICJSMyIsCiAgICJSOCIsCiAgICJSMzYiLAogICAiUjQ2IiwKICAgIlI0NyIsCiAgICJSNDgiLAogICAiUjQ5IiwKICAgIlI1MCIsCiAgICJSNTEiLAogICAiUjUzIiwKICAgIlI1NCIsCiAgICJSNTUiLAogICAiQzMxIiwKICAgIkMzMiIsCiAgICJDMzMiLAogICAiQzM0IiwKICAgIkMzNSIsCiAgICJDMzYiLAogICAiQzM3IiwKICAgIkMzOCIsCiAgICJDMzkiLAogICAiQzQwIiwKICAgIkM0MSIsCiAgICJDNDIiLAogICAiQzQzIiwKICAgIkM0NCIsCiAgICJDNDUiLAogICAiQzQ2IgogIF0sCiAgImNhbGxzIjogWwogICAibGVzc29uMTFfcGFydDEuanMiLAogICAibGVzc29uMTFfcGFydDIuanMiLAogICAibGVzc29uMTFfcGFydDMuanMiLAogICAibGVzc29uMTFfcGFydDQuanMiCiAgXSwKICAicmVnaW9uIjogWwogICAzMDAsCiAgIC0xMjIsCiAgIDYzMDAsCiAgIDEyMAogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIlU4IiwKICAgICJjb2RlIjogIkMyNjY3MDI0IiwKICAgICJ4IjogNDYwLAogICAgInkiOiAwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiUENNNTEwMUFQV1IiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlU3IiwKICAgICJjb2RlIjogIkMxMTE0NyIsCiAgICAieCI6IDg1MCwKICAgICJ5IjogLTIwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiQVBBMjA2OEtBSS1UUkciLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIko5IiwKICAgICJjb2RlIjogIkMyOTQxMjMzIiwKICAgICJ4IjogMTE5MCwKICAgICJ5IjogMCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIjEuMjUgNFDvvIjlloflj63vvIkiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIzIiwKICAgICJjb2RlIjogIkMxNzE2OCIsCiAgICAieCI6IDEzNjAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjgiLAogICAgImNvZGUiOiAiQzE3MTY4IiwKICAgICJ4IjogMTQ2MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjBSIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMzYiLAogICAgImNvZGUiOiAiQzI1NzQ0IiwKICAgICJ4IjogMTU2MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQ2IiwKICAgICJjb2RlIjogIkMxMTcwMiIsCiAgICAieCI6IDE2NjAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIxSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQ3IiwKICAgICJjb2RlIjogIkMxMTcwMiIsCiAgICAieCI6IDE3NjAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjFLIiwKICAgICJub3RlIjogIuWumOaWuSBOQy8xS++8jOaUviAxSyIKICAgfSwKICAgewogICAgInJlZiI6ICJSNDgiLAogICAgImNvZGUiOiAiQzI1NzQ0IiwKICAgICJ4IjogMTg2MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwSyIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjQ5IiwKICAgICJjb2RlIjogIkMyNTExNyIsCiAgICAieCI6IDIxMDAsCiAgICAieSI6IDUwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiNDcwUiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjUwIiwKICAgICJjb2RlIjogIkMxMTcwMiIsCiAgICAieCI6IDIzMTAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICIxSyIsCiAgICAibm90ZSI6ICLlkIwgUjQ3IgogICB9LAogICB7CiAgICAicmVmIjogIlI1MSIsCiAgICAiY29kZSI6ICJDMjUxMTciLAogICAgIngiOiAyNTUwLAogICAgInkiOiA1MCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIjQ3MFIiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlI1MyIsCiAgICAiY29kZSI6ICJDNTA0NyIsCiAgICAieCI6IDI4NzAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTBLIHBvdCIsCiAgICAibm90ZSI6ICLlrpjmlrkgMTBLIOWPr+iuiumbu+mYu++8jOeUqCAzMzYyUCBDNTA0NyIKICAgfSwKICAgewogICAgInJlZiI6ICJSNTQiLAogICAgImNvZGUiOiAiQzExNzAyIiwKICAgICJ4IjogMzA3MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjFLIiwKICAgICJub3RlIjogIuWQjCBSNDciCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjU1IiwKICAgICJjb2RlIjogIkM0MTA5IiwKICAgICJ4IjogMzE3MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjJLIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMzEiLAogICAgImNvZGUiOiAiQzE4ODA5NjgiLAogICAgIngiOiAzMjcwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiNDd1RiIsCiAgICAibm90ZSI6ICI0N3VGIOeUqCAwODA1IEMxODgwOTY4IgogICB9LAogICB7CiAgICAicmVmIjogIkMzMiIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMzM3MCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMzMiLAogICAgImNvZGUiOiAiQzMwNzMzMSIsCiAgICAieCI6IDM2MDAsCiAgICAieSI6IDUwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMTAwbkYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMzNCIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMzgyMCwKICAgICJ5IjogMzAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMTAwbkYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMzNSIsCiAgICAiY29kZSI6ICJDNTI5MjMiLAogICAgIngiOiAzOTIwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxdUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMzNiIsCiAgICAiY29kZSI6ICJDMTk3MDIiLAogICAgIngiOiA0MDIwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMTB1RiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzM3IiwKICAgICJjb2RlIjogIkMzMDczMzEiLAogICAgIngiOiA0MTIwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMTAwbkYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMzOCIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogNDM2MCwKICAgICJ5IjogNTAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIxMDBuRiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzM5IiwKICAgICJjb2RlIjogIkMxMjUzMCIsCiAgICAieCI6IDQ2ODAsCiAgICAieSI6IDUwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMi4ydUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkM0MCIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogNDkwMCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDNDEiLAogICAgImNvZGUiOiAiQzEyNTMwIiwKICAgICJ4IjogNTAwMCwKICAgICJ5IjogMzAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMi4ydUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkM0MiIsCiAgICAiY29kZSI6ICJDMTI1MzAiLAogICAgIngiOiA1MTAwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMi4ydUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkM0MyIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogNTIwMCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDNDQiLAogICAgImNvZGUiOiAiQzE5NzAyIiwKICAgICJ4IjogNTMwMCwKICAgICJ5IjogMzAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwdUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkM0NSIsCiAgICAiY29kZSI6ICJDMjE3MTkyNCIsCiAgICAieCI6IDU0MDAsCiAgICAieSI6IDMwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjIuMm5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDNDYiLAogICAgImNvZGUiOiAiQzIxNzE5MjQiLAogICAgIngiOiA1NTAwLAogICAgInkiOiAzMCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIyLjJuRiIsCiAgICAibm90ZSI6ICIiCiAgIH0KICBdCiB9LAogIjEyIjogewogICJ0aXRsZSI6ICJFU1AzMi1TM1I4IOS4u+aZtueJhyIsCiAgInJlZnMiOiBbCiAgICJVNSIsCiAgICJZMiIsCiAgICJKMyIsCiAgICJKNCIsCiAgICJMMiIsCiAgICJMMyIsCiAgICJDMTQiLAogICAiQzE1IiwKICAgIkMxNyIsCiAgICJDMjAiLAogICAiQzIxIiwKICAgIkMyMiIsCiAgICJDMjMiLAogICAiQzI0IiwKICAgIkMyNSIsCiAgICJDMjYiLAogICAiQzI3IiwKICAgIlIxMyIsCiAgICJSMTQiLAogICAiUjE1IiwKICAgIlIxNiIsCiAgICJSMTciCiAgXSwKICAiY2FsbHMiOiBbCiAgICJsZXNzb24xMl9wYXJ0MS5qcyIsCiAgICJsZXNzb24xMl9wYXJ0Mi5qcyIsCiAgICJsZXNzb24xMl9wYXJ0My5qcyIKICBdLAogICJyZWdpb24iOiBbCiAgIDMwMCwKICAgLTcwMiwKICAgNjMwMCwKICAgLTI3MgogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIlU1IiwKICAgICJjb2RlIjogIkMyOTEzMTk0IiwKICAgICJ4IjogNTIwLAogICAgInkiOiAtNDgwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiRVNQMzItUzNSOCIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiWTIiLAogICAgImNvZGUiOiAiQzQ3MDg5NDAxIiwKICAgICJ4IjogOTAwLAogICAgInkiOiAtMzUwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiNDBNSHoiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkozIiwKICAgICJjb2RlIjogIkM0MzQ4MDgiLAogICAgIngiOiAxMjMwLAogICAgInkiOiAtMzkwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiVS5GTCBJUEVYIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJKNCIsCiAgICAiY29kZSI6ICJDMjgzODg0MiIsCiAgICAieCI6IDE0MzAsCiAgICAieSI6IC0zNjAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJDQS1DMDMg6Zm255O35aSp57eaIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJMMiIsCiAgICAiY29kZSI6ICJDMjc5ODIwIiwKICAgICJ4IjogMTYyMCwKICAgICJ5IjogLTM0MCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIjI0bkgiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkwzIiwKICAgICJjb2RlIjogIkM1Nzk4ODAyIiwKICAgICJ4IjogMTg0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMm5IIiwKICAgICJub3RlIjogIuWumOaWuSAybkjvvIznlKggMS42bkggQzU3OTg4MDLvvIjmjqXohbPnm7jlkIzvvIkiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzE0IiwKICAgICJjb2RlIjogIkMzMDczMzEiLAogICAgIngiOiAxOTQwLAogICAgInkiOiAtMzYwLAogICAgInJvdCI6IDI3MCwKICAgICJ2YWx1ZSI6ICJOQyIsCiAgICAibm90ZSI6ICLlrpjmlrkgTkPvvIzmlL4gMTAwbkYg5Y+q54K655Wr5o6l57eaIgogICB9LAogICB7CiAgICAicmVmIjogIkMxNSIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMjA0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiTkMiLAogICAgIm5vdGUiOiAi5a6Y5pa5IE5D77yM5ZCMIEMxNCIKICAgfSwKICAgewogICAgInJlZiI6ICJDMTciLAogICAgImNvZGUiOiAiQzMyOTQ5IiwKICAgICJ4IjogMjE0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiAyNzAsCiAgICAidmFsdWUiOiAiMTBwRiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzIwIiwKICAgICJjb2RlIjogIkMzMjk0OSIsCiAgICAieCI6IDIyNDAsCiAgICAieSI6IC0zNjAsCiAgICAicm90IjogMjcwLAogICAgInZhbHVlIjogIjEwcEYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMyMSIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMjM0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMDBuRiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzIyIiwKICAgICJjb2RlIjogIkMzMDczMzEiLAogICAgIngiOiAyNDQwLAogICAgInkiOiAtMzYwLAogICAgInJvdCI6IDkwLAogICAgInZhbHVlIjogIjEwMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMjMiLAogICAgImNvZGUiOiAiQzE1MTk1IiwKICAgICJ4IjogMjU0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMG5GIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMjQiLAogICAgImNvZGUiOiAiQzUyOTIzIiwKICAgICJ4IjogMjY0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxdUYiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIkMyNSIsCiAgICAiY29kZSI6ICJDMzA3MzMxIiwKICAgICJ4IjogMjc0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMDBuRiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiQzI2IiwKICAgICJjb2RlIjogIkM1MjkyMyIsCiAgICAieCI6IDI4NDAsCiAgICAieSI6IC0zNjAsCiAgICAicm90IjogOTAsCiAgICAidmFsdWUiOiAiMXVGIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJDMjciLAogICAgImNvZGUiOiAiQzE5NzAyIiwKICAgICJ4IjogMjk0MCwKICAgICJ5IjogLTM2MCwKICAgICJyb3QiOiA5MCwKICAgICJ2YWx1ZSI6ICIxMHVGIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMTMiLAogICAgImNvZGUiOiAiQzUwNDciLAogICAgIngiOiAzMTMwLAogICAgInkiOiAtMzYwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMFIgMy1wYWQiLAogICAgIm5vdGUiOiAi5a6Y5pa55pivIDMg6IWz5aSp57ea5YiH5o+bIDBS77yI54SK5o6l6YG46Zm255O35aSp57ea5oiWIElQRVjvvInvvIznt7Tnv5LnlKggMyDohbPlhYPku7YgQzUwNDcg5Luj5pu/77yM5o6l6IWzIDEvMi8zIOebuOWQjCIKICAgfSwKICAgewogICAgInJlZiI6ICJSMTQiLAogICAgImNvZGUiOiAiQzE3MTY4IiwKICAgICJ4IjogMzQzMCwKICAgICJ5IjogLTM0MCwKICAgICJyb3QiOiAwLAogICAgInZhbHVlIjogIjBSIiwKICAgICJub3RlIjogIiIKICAgfSwKICAgewogICAgInJlZiI6ICJSMTUiLAogICAgImNvZGUiOiAiQzQxMjUiLAogICAgIngiOiAzNzIwLAogICAgInkiOiAtMzQwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiNDk5UiIsCiAgICAibm90ZSI6ICIiCiAgIH0sCiAgIHsKICAgICJyZWYiOiAiUjE2IiwKICAgICJjb2RlIjogIkMyNTA5MiIsCiAgICAieCI6IDQwMTAsCiAgICAieSI6IC0zNDAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICIyMlIiLAogICAgIm5vdGUiOiAiIgogICB9LAogICB7CiAgICAicmVmIjogIlIxNyIsCiAgICAiY29kZSI6ICJDMjUwOTIiLAogICAgIngiOiA0MjYwLAogICAgInkiOiAtMzQwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiMjJSIiwKICAgICJub3RlIjogIiIKICAgfQogIF0KIH0sCiAiMTMiOiB7CiAgInRpdGxlIjogIuWwjeWkluaOpemgrSIsCiAgInJlZnMiOiBbCiAgICJKNiIsCiAgICJKOCIKICBdLAogICJjYWxscyI6IFsKICAgImxlc3NvbjEzX3BhcnQxLmpzIgogIF0sCiAgInJlZ2lvbiI6IFsKICAgMzAwLAogICAtMTE0MiwKICAgNjMwMCwKICAgLTg1MgogIF0sCiAgInBhcnRzIjogWwogICB7CiAgICAicmVmIjogIko2IiwKICAgICJjb2RlIjogIkMxNjAzOTAiLAogICAgIngiOiAzOTAsCiAgICAieSI6IC05NDAsCiAgICAicm90IjogMCwKICAgICJ2YWx1ZSI6ICJTSDEuMCA0UO+8iFVBUlTvvIkiLAogICAgIm5vdGUiOiAi5ZCMIEo1IgogICB9LAogICB7CiAgICAicmVmIjogIko4IiwKICAgICJjb2RlIjogIkMxNjA0MTEiLAogICAgIngiOiA1ODAsCiAgICAieSI6IC0xMDAwLAogICAgInJvdCI6IDAsCiAgICAidmFsdWUiOiAiU0gxLjAgMTJQIiwKICAgICJub3RlIjogIiIKICAgfQogIF0KIH0KfQ==
+{
+ "4": {
+  "title": "TF 卡",
+  "refs": [
+   "TF1",
+   "R26",
+   "R27",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R37",
+   "R38",
+   "R39",
+   "R40",
+   "R41",
+   "R42",
+   "R43",
+   "R44",
+   "R45"
+  ],
+  "calls": [
+   "lesson04_part1.js",
+   "lesson04_part2.js",
+   "lesson04_part3.js"
+  ],
+  "region": [
+   300,
+   2670,
+   6300,
+   2900
+  ],
+  "parts": [
+   {
+    "ref": "TF1",
+    "code": "C266613",
+    "x": 480,
+    "y": 2780,
+    "rot": 0,
+    "value": "TF-110",
+    "note": ""
+   },
+   {
+    "ref": "R26",
+    "code": "C17168",
+    "x": 810,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R27",
+    "code": "C17168",
+    "x": 1110,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R30",
+    "code": "C25744",
+    "x": 1320,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R31",
+    "code": "C25744",
+    "x": 1420,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R32",
+    "code": "C25744",
+    "x": 1520,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R33",
+    "code": "C25744",
+    "x": 1620,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R34",
+    "code": "C25744",
+    "x": 1720,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R35",
+    "code": "C25744",
+    "x": 1820,
+    "y": 2810,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R37",
+    "code": "C17168",
+    "x": 2000,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R38",
+    "code": "C17168",
+    "x": 2330,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R39",
+    "code": "C17168",
+    "x": 2590,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R40",
+    "code": "C17168",
+    "x": 2920,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R41",
+    "code": "C17168",
+    "x": 3180,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R42",
+    "code": "C17168",
+    "x": 3490,
+    "y": 2830,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R43",
+    "code": "C25744",
+    "x": 3680,
+    "y": 2810,
+    "rot": 270,
+    "value": "10K",
+    "note": "官方 NC/10K，放 10K"
+   },
+   {
+    "ref": "R44",
+    "code": "C25744",
+    "x": 3780,
+    "y": 2810,
+    "rot": 270,
+    "value": "10K",
+    "note": "同 R43"
+   },
+   {
+    "ref": "R45",
+    "code": "C25744",
+    "x": 3880,
+    "y": 2810,
+    "rot": 270,
+    "value": "10K",
+    "note": "同 R43"
+   }
+  ]
+ },
+ "5": {
+  "title": "RTC",
+  "refs": [
+   "U6",
+   "Y1",
+   "C16",
+   "C18",
+   "C19",
+   "D5",
+   "J7"
+  ],
+  "calls": [
+   "lesson05_part1.js"
+  ],
+  "region": [
+   300,
+   2330,
+   6300,
+   2520
+  ],
+  "parts": [
+   {
+    "ref": "U6",
+    "code": "C404360",
+    "x": 470,
+    "y": 2420,
+    "rot": 0,
+    "value": "PCF85063ATL",
+    "note": ""
+   },
+   {
+    "ref": "Y1",
+    "code": "C6256994",
+    "x": 830,
+    "y": 2450,
+    "rot": 0,
+    "value": "32.768kHz",
+    "note": ""
+   },
+   {
+    "ref": "C16",
+    "code": "C1555",
+    "x": 1050,
+    "y": 2440,
+    "rot": 270,
+    "value": "22pF",
+    "note": ""
+   },
+   {
+    "ref": "C18",
+    "code": "C1555",
+    "x": 1150,
+    "y": 2440,
+    "rot": 270,
+    "value": "22pF",
+    "note": ""
+   },
+   {
+    "ref": "C19",
+    "code": "C52923",
+    "x": 1250,
+    "y": 2430,
+    "rot": 90,
+    "value": "1uF",
+    "note": ""
+   },
+   {
+    "ref": "D5",
+    "code": "C191023",
+    "x": 1350,
+    "y": 2430,
+    "rot": 270,
+    "value": "B5819WS",
+    "note": ""
+   },
+   {
+    "ref": "J7",
+    "code": "C160388",
+    "x": 1560,
+    "y": 2420,
+    "rot": 0,
+    "value": "SH1.0 2P（RTC 電池）",
+    "note": "SH1.0-2P 用 BM02B C160388"
+   }
+  ]
+ },
+ "6": {
+  "title": "IMU 與 I2C 接頭",
+  "refs": [
+   "U3",
+   "C12",
+   "C13",
+   "J5"
+  ],
+  "calls": [
+   "lesson06_part1.js"
+  ],
+  "region": [
+   300,
+   1920,
+   6300,
+   2180
+  ],
+  "parts": [
+   {
+    "ref": "U3",
+    "code": "C2842151",
+    "x": 480,
+    "y": 2050,
+    "rot": 0,
+    "value": "QMI8658C",
+    "note": ""
+   },
+   {
+    "ref": "C12",
+    "code": "C307331",
+    "x": 740,
+    "y": 2090,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C13",
+    "code": "C307331",
+    "x": 840,
+    "y": 2090,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "J5",
+    "code": "C160390",
+    "x": 1040,
+    "y": 2090,
+    "rot": 0,
+    "value": "SH1.0 4P（I2C）",
+    "note": "官方 SH1.0 臥式，用直立 BM04B C160390（接腳相同）"
+   }
+  ]
+ },
+ "7": {
+  "title": "Type-C",
+  "refs": [
+   "J2",
+   "D3",
+   "R4",
+   "R10",
+   "R28",
+   "LED2",
+   "C2"
+  ],
+  "calls": [
+   "lesson07_part1.js"
+  ],
+  "region": [
+   300,
+   1520,
+   6300,
+   1770
+  ],
+  "parts": [
+   {
+    "ref": "J2",
+    "code": "C2765186",
+    "x": 450,
+    "y": 1640,
+    "rot": 0,
+    "value": "USB Type-C 16P",
+    "note": ""
+   },
+   {
+    "ref": "D3",
+    "code": "C191023",
+    "x": 640,
+    "y": 1680,
+    "rot": 90,
+    "value": "B5819WS",
+    "note": ""
+   },
+   {
+    "ref": "R4",
+    "code": "C25905",
+    "x": 740,
+    "y": 1680,
+    "rot": 90,
+    "value": "5.1K",
+    "note": ""
+   },
+   {
+    "ref": "R10",
+    "code": "C25905",
+    "x": 840,
+    "y": 1680,
+    "rot": 90,
+    "value": "5.1K",
+    "note": ""
+   },
+   {
+    "ref": "R28",
+    "code": "C25879",
+    "x": 940,
+    "y": 1680,
+    "rot": 90,
+    "value": "2.2K",
+    "note": ""
+   },
+   {
+    "ref": "LED2",
+    "code": "C2286",
+    "x": 1040,
+    "y": 1680,
+    "rot": 270,
+    "value": "Red",
+    "note": ""
+   },
+   {
+    "ref": "C2",
+    "code": "C52923",
+    "x": 1140,
+    "y": 1680,
+    "rot": 90,
+    "value": "1uF",
+    "note": ""
+   }
+  ]
+ },
+ "8": {
+  "title": "充電",
+  "refs": [
+   "U1",
+   "C1",
+   "C3",
+   "C4",
+   "L1",
+   "LED1",
+   "R6",
+   "R7"
+  ],
+  "calls": [
+   "lesson08_part1.js"
+  ],
+  "region": [
+   300,
+   1150,
+   6300,
+   1370
+  ],
+  "parts": [
+   {
+    "ref": "U1",
+    "code": "C3033061",
+    "x": 450,
+    "y": 1260,
+    "rot": 0,
+    "value": "ETA6098",
+    "note": ""
+   },
+   {
+    "ref": "C1",
+    "code": "C52923",
+    "x": 700,
+    "y": 1280,
+    "rot": 270,
+    "value": "1uF",
+    "note": ""
+   },
+   {
+    "ref": "C3",
+    "code": "C1880968",
+    "x": 800,
+    "y": 1280,
+    "rot": 270,
+    "value": "47uF",
+    "note": "47uF 用 0805 C1880968"
+   },
+   {
+    "ref": "C4",
+    "code": "C19702",
+    "x": 900,
+    "y": 1280,
+    "rot": 90,
+    "value": "10uF",
+    "note": ""
+   },
+   {
+    "ref": "L1",
+    "code": "C354540",
+    "x": 1000,
+    "y": 1280,
+    "rot": 270,
+    "value": "2.2uH",
+    "note": ""
+   },
+   {
+    "ref": "LED1",
+    "code": "C2286",
+    "x": 1220,
+    "y": 1300,
+    "rot": 0,
+    "value": "Red",
+    "note": ""
+   },
+   {
+    "ref": "R6",
+    "code": "C25784",
+    "x": 1440,
+    "y": 1280,
+    "rot": 270,
+    "value": "3K",
+    "note": ""
+   },
+   {
+    "ref": "R7",
+    "code": "C4142",
+    "x": 1540,
+    "y": 1280,
+    "rot": 90,
+    "value": "82K",
+    "note": ""
+   }
+  ]
+ },
+ "9": {
+  "title": "電池開關",
+  "refs": [
+   "J1",
+   "Q1",
+   "Q2",
+   "T2",
+   "Key1",
+   "D2",
+   "D4",
+   "R1",
+   "R2",
+   "R5",
+   "R9",
+   "R11",
+   "R12",
+   "R29",
+   "C5",
+   "C6"
+  ],
+  "calls": [
+   "lesson09_part1.js",
+   "lesson09_part2.js"
+  ],
+  "region": [
+   300,
+   800,
+   6300,
+   1000
+  ],
+  "parts": [
+   {
+    "ref": "J1",
+    "code": "C2688769",
+    "x": 390,
+    "y": 900,
+    "rot": 0,
+    "value": "PH1.25 2P（電池）",
+    "note": ""
+   },
+   {
+    "ref": "Q1",
+    "code": "C15127",
+    "x": 660,
+    "y": 910,
+    "rot": 0,
+    "value": "AO3401",
+    "note": ""
+   },
+   {
+    "ref": "Q2",
+    "code": "C15127",
+    "x": 950,
+    "y": 910,
+    "rot": 0,
+    "value": "AO3401",
+    "note": ""
+   },
+   {
+    "ref": "T2",
+    "code": "C2146",
+    "x": 1240,
+    "y": 910,
+    "rot": 0,
+    "value": "8050",
+    "note": ""
+   },
+   {
+    "ref": "Key1",
+    "code": "C720477",
+    "x": 1440,
+    "y": 900,
+    "rot": 270,
+    "value": "按鍵",
+    "note": ""
+   },
+   {
+    "ref": "D2",
+    "code": "C191023",
+    "x": 1650,
+    "y": 930,
+    "rot": 0,
+    "value": "B5819WS",
+    "note": ""
+   },
+   {
+    "ref": "D4",
+    "code": "C191023",
+    "x": 1930,
+    "y": 930,
+    "rot": 0,
+    "value": "B5819WS",
+    "note": ""
+   },
+   {
+    "ref": "R1",
+    "code": "C25744",
+    "x": 2130,
+    "y": 910,
+    "rot": 270,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R2",
+    "code": "C25741",
+    "x": 2230,
+    "y": 910,
+    "rot": 270,
+    "value": "100K",
+    "note": ""
+   },
+   {
+    "ref": "R5",
+    "code": "C25764",
+    "x": 2330,
+    "y": 910,
+    "rot": 90,
+    "value": "200K",
+    "note": ""
+   },
+   {
+    "ref": "R9",
+    "code": "C11702",
+    "x": 2570,
+    "y": 930,
+    "rot": 0,
+    "value": "1K",
+    "note": ""
+   },
+   {
+    "ref": "R11",
+    "code": "C25741",
+    "x": 2780,
+    "y": 910,
+    "rot": 90,
+    "value": "100K",
+    "note": ""
+   },
+   {
+    "ref": "R12",
+    "code": "C25744",
+    "x": 2880,
+    "y": 910,
+    "rot": 90,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R29",
+    "code": "C25741",
+    "x": 2980,
+    "y": 910,
+    "rot": 270,
+    "value": "100K",
+    "note": ""
+   },
+   {
+    "ref": "C5",
+    "code": "C307331",
+    "x": 3080,
+    "y": 910,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C6",
+    "code": "C307331",
+    "x": 3180,
+    "y": 910,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   }
+  ]
+ },
+ "10": {
+  "title": "LCD / 觸控 FPC、背光",
+  "refs": [
+   "L4",
+   "L5",
+   "T3",
+   "R18",
+   "R19",
+   "R22",
+   "R23",
+   "R24",
+   "R25"
+  ],
+  "calls": [
+   "lesson10_part1.js",
+   "lesson10_part2.js"
+  ],
+  "region": [
+   300,
+   270,
+   6300,
+   650
+  ],
+  "parts": [
+   {
+    "ref": "L4",
+    "code": "C262666",
+    "x": 440,
+    "y": 460,
+    "rot": 0,
+    "value": "FPC 0.5mm 18P（LCD）",
+    "note": ""
+   },
+   {
+    "ref": "L5",
+    "code": "C262655",
+    "x": 700,
+    "y": 520,
+    "rot": 0,
+    "value": "FPC 0.5mm 6P（觸控）",
+    "note": ""
+   },
+   {
+    "ref": "T3",
+    "code": "C2146",
+    "x": 980,
+    "y": 560,
+    "rot": 0,
+    "value": "8050",
+    "note": ""
+   },
+   {
+    "ref": "R18",
+    "code": "C17168",
+    "x": 1160,
+    "y": 560,
+    "rot": 270,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R19",
+    "code": "C11702",
+    "x": 1330,
+    "y": 580,
+    "rot": 0,
+    "value": "1K",
+    "note": ""
+   },
+   {
+    "ref": "R22",
+    "code": "C25077",
+    "x": 1630,
+    "y": 580,
+    "rot": 0,
+    "value": "10R",
+    "note": ""
+   },
+   {
+    "ref": "R23",
+    "code": "C25077",
+    "x": 1940,
+    "y": 580,
+    "rot": 0,
+    "value": "10R",
+    "note": ""
+   },
+   {
+    "ref": "R24",
+    "code": "C25077",
+    "x": 2240,
+    "y": 580,
+    "rot": 0,
+    "value": "10R",
+    "note": ""
+   },
+   {
+    "ref": "R25",
+    "code": "C25077",
+    "x": 2540,
+    "y": 580,
+    "rot": 0,
+    "value": "10R",
+    "note": ""
+   }
+  ]
+ },
+ "11": {
+  "title": "音訊",
+  "refs": [
+   "U8",
+   "U7",
+   "J9",
+   "R3",
+   "R8",
+   "R36",
+   "R46",
+   "R47",
+   "R48",
+   "R49",
+   "R50",
+   "R51",
+   "R53",
+   "R54",
+   "R55",
+   "C31",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C36",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C46"
+  ],
+  "calls": [
+   "lesson11_part1.js",
+   "lesson11_part2.js",
+   "lesson11_part3.js",
+   "lesson11_part4.js"
+  ],
+  "region": [
+   300,
+   -122,
+   6300,
+   120
+  ],
+  "parts": [
+   {
+    "ref": "U8",
+    "code": "C2667024",
+    "x": 460,
+    "y": 0,
+    "rot": 0,
+    "value": "PCM5101APWR",
+    "note": ""
+   },
+   {
+    "ref": "U7",
+    "code": "C11147",
+    "x": 850,
+    "y": -20,
+    "rot": 0,
+    "value": "APA2068KAI-TRG",
+    "note": ""
+   },
+   {
+    "ref": "J9",
+    "code": "C2941233",
+    "x": 1190,
+    "y": 0,
+    "rot": 0,
+    "value": "1.25 4P（喇叭）",
+    "note": ""
+   },
+   {
+    "ref": "R3",
+    "code": "C17168",
+    "x": 1360,
+    "y": 30,
+    "rot": 270,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R8",
+    "code": "C17168",
+    "x": 1460,
+    "y": 30,
+    "rot": 270,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R36",
+    "code": "C25744",
+    "x": 1560,
+    "y": 30,
+    "rot": 270,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R46",
+    "code": "C11702",
+    "x": 1660,
+    "y": 30,
+    "rot": 270,
+    "value": "1K",
+    "note": ""
+   },
+   {
+    "ref": "R47",
+    "code": "C11702",
+    "x": 1760,
+    "y": 30,
+    "rot": 90,
+    "value": "1K",
+    "note": "官方 NC/1K，放 1K"
+   },
+   {
+    "ref": "R48",
+    "code": "C25744",
+    "x": 1860,
+    "y": 30,
+    "rot": 270,
+    "value": "10K",
+    "note": ""
+   },
+   {
+    "ref": "R49",
+    "code": "C25117",
+    "x": 2100,
+    "y": 50,
+    "rot": 0,
+    "value": "470R",
+    "note": ""
+   },
+   {
+    "ref": "R50",
+    "code": "C11702",
+    "x": 2310,
+    "y": 30,
+    "rot": 270,
+    "value": "1K",
+    "note": "同 R47"
+   },
+   {
+    "ref": "R51",
+    "code": "C25117",
+    "x": 2550,
+    "y": 50,
+    "rot": 0,
+    "value": "470R",
+    "note": ""
+   },
+   {
+    "ref": "R53",
+    "code": "C5047",
+    "x": 2870,
+    "y": 30,
+    "rot": 0,
+    "value": "10K pot",
+    "note": "官方 10K 可變電阻，用 3362P C5047"
+   },
+   {
+    "ref": "R54",
+    "code": "C11702",
+    "x": 3070,
+    "y": 30,
+    "rot": 270,
+    "value": "1K",
+    "note": "同 R47"
+   },
+   {
+    "ref": "R55",
+    "code": "C4109",
+    "x": 3170,
+    "y": 30,
+    "rot": 270,
+    "value": "2K",
+    "note": ""
+   },
+   {
+    "ref": "C31",
+    "code": "C1880968",
+    "x": 3270,
+    "y": 30,
+    "rot": 270,
+    "value": "47uF",
+    "note": "47uF 用 0805 C1880968"
+   },
+   {
+    "ref": "C32",
+    "code": "C307331",
+    "x": 3370,
+    "y": 30,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C33",
+    "code": "C307331",
+    "x": 3600,
+    "y": 50,
+    "rot": 0,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C34",
+    "code": "C307331",
+    "x": 3820,
+    "y": 30,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C35",
+    "code": "C52923",
+    "x": 3920,
+    "y": 30,
+    "rot": 90,
+    "value": "1uF",
+    "note": ""
+   },
+   {
+    "ref": "C36",
+    "code": "C19702",
+    "x": 4020,
+    "y": 30,
+    "rot": 270,
+    "value": "10uF",
+    "note": ""
+   },
+   {
+    "ref": "C37",
+    "code": "C307331",
+    "x": 4120,
+    "y": 30,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C38",
+    "code": "C307331",
+    "x": 4360,
+    "y": 50,
+    "rot": 0,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C39",
+    "code": "C12530",
+    "x": 4680,
+    "y": 50,
+    "rot": 0,
+    "value": "2.2uF",
+    "note": ""
+   },
+   {
+    "ref": "C40",
+    "code": "C307331",
+    "x": 4900,
+    "y": 30,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C41",
+    "code": "C12530",
+    "x": 5000,
+    "y": 30,
+    "rot": 90,
+    "value": "2.2uF",
+    "note": ""
+   },
+   {
+    "ref": "C42",
+    "code": "C12530",
+    "x": 5100,
+    "y": 30,
+    "rot": 270,
+    "value": "2.2uF",
+    "note": ""
+   },
+   {
+    "ref": "C43",
+    "code": "C307331",
+    "x": 5200,
+    "y": 30,
+    "rot": 270,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C44",
+    "code": "C19702",
+    "x": 5300,
+    "y": 30,
+    "rot": 270,
+    "value": "10uF",
+    "note": ""
+   },
+   {
+    "ref": "C45",
+    "code": "C2171924",
+    "x": 5400,
+    "y": 30,
+    "rot": 90,
+    "value": "2.2nF",
+    "note": ""
+   },
+   {
+    "ref": "C46",
+    "code": "C2171924",
+    "x": 5500,
+    "y": 30,
+    "rot": 90,
+    "value": "2.2nF",
+    "note": ""
+   }
+  ]
+ },
+ "12": {
+  "title": "ESP32-S3R8 主晶片",
+  "refs": [
+   "U5",
+   "Y2",
+   "J3",
+   "J4",
+   "L2",
+   "L3",
+   "C14",
+   "C15",
+   "C17",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17"
+  ],
+  "calls": [
+   "lesson12_part1.js",
+   "lesson12_part2.js",
+   "lesson12_part3.js"
+  ],
+  "region": [
+   300,
+   -702,
+   6300,
+   -272
+  ],
+  "parts": [
+   {
+    "ref": "U5",
+    "code": "C2913194",
+    "x": 520,
+    "y": -480,
+    "rot": 0,
+    "value": "ESP32-S3R8",
+    "note": ""
+   },
+   {
+    "ref": "Y2",
+    "code": "C47089401",
+    "x": 900,
+    "y": -350,
+    "rot": 0,
+    "value": "40MHz",
+    "note": ""
+   },
+   {
+    "ref": "J3",
+    "code": "C434808",
+    "x": 1230,
+    "y": -390,
+    "rot": 0,
+    "value": "U.FL IPEX",
+    "note": ""
+   },
+   {
+    "ref": "J4",
+    "code": "C2838842",
+    "x": 1430,
+    "y": -360,
+    "rot": 0,
+    "value": "CA-C03 陶瓷天線",
+    "note": ""
+   },
+   {
+    "ref": "L2",
+    "code": "C279820",
+    "x": 1620,
+    "y": -340,
+    "rot": 0,
+    "value": "24nH",
+    "note": ""
+   },
+   {
+    "ref": "L3",
+    "code": "C5798802",
+    "x": 1840,
+    "y": -360,
+    "rot": 270,
+    "value": "2nH",
+    "note": "官方 2nH，用 1.6nH C5798802（接腳相同）"
+   },
+   {
+    "ref": "C14",
+    "code": "C307331",
+    "x": 1940,
+    "y": -360,
+    "rot": 270,
+    "value": "NC",
+    "note": "官方 NC，放 100nF 只為畫接線"
+   },
+   {
+    "ref": "C15",
+    "code": "C307331",
+    "x": 2040,
+    "y": -360,
+    "rot": 270,
+    "value": "NC",
+    "note": "官方 NC，同 C14"
+   },
+   {
+    "ref": "C17",
+    "code": "C32949",
+    "x": 2140,
+    "y": -360,
+    "rot": 270,
+    "value": "10pF",
+    "note": ""
+   },
+   {
+    "ref": "C20",
+    "code": "C32949",
+    "x": 2240,
+    "y": -360,
+    "rot": 270,
+    "value": "10pF",
+    "note": ""
+   },
+   {
+    "ref": "C21",
+    "code": "C307331",
+    "x": 2340,
+    "y": -360,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C22",
+    "code": "C307331",
+    "x": 2440,
+    "y": -360,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C23",
+    "code": "C15195",
+    "x": 2540,
+    "y": -360,
+    "rot": 90,
+    "value": "10nF",
+    "note": ""
+   },
+   {
+    "ref": "C24",
+    "code": "C52923",
+    "x": 2640,
+    "y": -360,
+    "rot": 90,
+    "value": "1uF",
+    "note": ""
+   },
+   {
+    "ref": "C25",
+    "code": "C307331",
+    "x": 2740,
+    "y": -360,
+    "rot": 90,
+    "value": "100nF",
+    "note": ""
+   },
+   {
+    "ref": "C26",
+    "code": "C52923",
+    "x": 2840,
+    "y": -360,
+    "rot": 90,
+    "value": "1uF",
+    "note": ""
+   },
+   {
+    "ref": "C27",
+    "code": "C19702",
+    "x": 2940,
+    "y": -360,
+    "rot": 90,
+    "value": "10uF",
+    "note": ""
+   },
+   {
+    "ref": "R13",
+    "code": "C5047",
+    "x": 3130,
+    "y": -360,
+    "rot": 0,
+    "value": "0R 3-pad",
+    "note": "官方是 3 腳天線切換 0R（焊接選陶瓷天線或 IPEX），練習用 3 腳元件 C5047 代替，接腳 1/2/3 相同"
+   },
+   {
+    "ref": "R14",
+    "code": "C17168",
+    "x": 3430,
+    "y": -340,
+    "rot": 0,
+    "value": "0R",
+    "note": ""
+   },
+   {
+    "ref": "R15",
+    "code": "C4125",
+    "x": 3720,
+    "y": -340,
+    "rot": 0,
+    "value": "499R",
+    "note": ""
+   },
+   {
+    "ref": "R16",
+    "code": "C25092",
+    "x": 4010,
+    "y": -340,
+    "rot": 0,
+    "value": "22R",
+    "note": ""
+   },
+   {
+    "ref": "R17",
+    "code": "C25092",
+    "x": 4260,
+    "y": -340,
+    "rot": 0,
+    "value": "22R",
+    "note": ""
+   }
+  ]
+ },
+ "13": {
+  "title": "對外接頭",
+  "refs": [
+   "J6",
+   "J8"
+  ],
+  "calls": [
+   "lesson13_part1.js"
+  ],
+  "region": [
+   300,
+   -1142,
+   6300,
+   -852
+  ],
+  "parts": [
+   {
+    "ref": "J6",
+    "code": "C160390",
+    "x": 390,
+    "y": -940,
+    "rot": 0,
+    "value": "SH1.0 4P（UART）",
+    "note": "同 J5"
+   },
+   {
+    "ref": "J8",
+    "code": "C160411",
+    "x": 580,
+    "y": -1000,
+    "rot": 0,
+    "value": "SH1.0 12P",
+    "note": ""
+   }
+  ]
+ }
+}

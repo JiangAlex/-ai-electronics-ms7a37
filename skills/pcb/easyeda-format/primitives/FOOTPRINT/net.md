@@ -1,1 +1,55 @@
-IyBUTmV0Cgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK6YWN572u572R57uc5L+h5oGvCgrkuIDooYzkuIDmnaHvvIhgdHlwZToiTkVUImDvvInvvIzmmK8qKuaMiee9kee7nOWQjSoq57uZ572R57uc5oyC6ZmE5Yqg6K6+572u55qE5Zyw5pa577ya572R57uc57G75Z6L44CB54m55q6K6aKc6Imy44CBCuaYr+WQpuaYvuekuumjnue6v+OAgeW3ruWIhuWvueOAgeetiemVv+e7hOOAggoK4pqg77iPIOWug+WPquaJv+i9vSoq572R57uc57qn55qE6ZmE5Yqg6K6+572uKirvvIwqKuS4jeaPj+i/sOe9kee7nOeahOi/nuaOpeWFs+ezuyoqIOKAlOKAlCDmn5DmnaHnvZHnu5zov57kuoblk6rkupvlm77lhYPvvIwK6KaB55yL5ZCE5Zu+5YWD6Ieq5bex55qE572R57uc5ZCN77yM5oiWIFtUUGFkTmV0V2lyZV0oLi9wYWRfbmV0Lm1kKeOAguS4lOWQhOiuvue9rioq5aSn5aSa5Y+v57y655yBKirvvJpgbmV0VHlwZWAgLyBgc3BlY2lhbENvbG9yYCAvCmBkaWZmZXJlbnRpYWxOYW1lYCAvIGBlcXVhbExlbmd0aEdyb3VwTmFtZWAg5Li6IGBudWxsYCDpg73ooajnpLrjgIzmsqHorr7jgI3vvIzliKvlvZPmiJDjgIzmsqHmnInjgI3jgIIKCuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirmlbDnu4TkuLIqKiBgWyJORVQiLCDnvZHnu5zlkI1dYO+8jOS4pOauteWQhOacieWQq+S5ie+8mgoqKuesrCAxIOautSoqIGAiTkVUImAg5piv5Zu65a6a5YmN57yA77ybKirnrKwgMiDmrrUqKuaYryoq572R57uc55qE5ZCN5a2XKirvvIjlpoIgYCJHTkQiYOOAgWAiVkNDImDvvInvvIwK5Y2z5bel56iL6YeM6YKj5p2h572R57uc6Ieq5bex55qE5ZCN56ew5paH5pys77yMKirkuI3mmK/ku7vkvZXlm77lhYPnmoQgaWQqKuOAggrmlbDnu4TkuLLmmK8qKumUruW8jyBpZCoq77yI6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgbmV0VHlwZSB8IGBzdHJpbmcgXHwgbnVsbGAgfCDinJMgfCAtIHwg572R57uc57G75Z6L77yabnVsbCDkuLrml6DnsbvlnosgfAp8IHNwZWNpYWxDb2xvciB8IGBzdHJpbmcgXHwgbnVsbGAgfCDinJMgfCBwYXR0ZXJuOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfCDnibnmrorpopzoibLvvJpudWxsIOS4uuaXoOeJueauiuminOiJsiB8CnwgcmV0TGluZSB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKbmmL7npLrpo57nur8gfAp8IGRpZmZlcmVudGlhbE5hbWUgfCBgc3RyaW5nIFx8IG51bGxgIHwg4pyTIHwgLSB8IOW3ruWIhuWvueWQjeensO+8mm51bGwg5Li66Z2e5beu5YiG5a+5IHwKfCBpc1Bvc2l0aXZlTmV0IHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpuW3ruWIhuWvueato+aegSB8CnwgZXF1YWxMZW5ndGhHcm91cE5hbWUgfCBgc3RyaW5nIFx8IG51bGxgIHwg4pyTIHwgLSB8IOetiemVv+e7hOWQjeensO+8mm51bGwg5Li66Z2e562J6ZW/57uEIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LW5ldC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG5ldFR5cGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3BlY2lhbENvbG9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJldExpbmVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGlmZmVyZW50aWFsTmFtZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBpc1Bvc2l0aXZlTmV0YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGVxdWFsTGVuZ3RoR3JvdXBOYW1lYDog5b+F6ZyA5a2X5q61IHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgc3BlY2lhbENvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3QtbmV0Lm1kKQoK
+# TNet
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+配置网络信息
+
+一行一条（`type:"NET"`），是**按网络名**给网络挂附加设置的地方：网络类型、特殊颜色、
+是否显示飞线、差分对、等长组。
+
+⚠️ 它只承载**网络级的附加设置**，**不描述网络的连接关系** —— 某条网络连了哪些图元，
+要看各图元自己的网络名，或 [TPadNetWire](./pad_net.md)。且各设置**大多可缺省**：`netType` / `specialColor` /
+`differentialName` / `equalLengthGroupName` 为 `null` 都表示「没设」，别当成「没有」。
+
+【外层数据id构造】id 是**数组串** `["NET", 网络名]`，两段各有含义：
+**第 1 段** `"NET"` 是固定前缀；**第 2 段**是**网络的名字**（如 `"GND"`、`"VCC"`），
+即工程里那条网络自己的名称文本，**不是任何图元的 id**。
+数组串是**键式 id**（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| netType | `string \| null` | ✓ | - | 网络类型：null 为无类型 |
+| specialColor | `string \| null` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 特殊颜色：null 为无特殊颜色 |
+| retLine | `boolean` | ✓ | - | 是否显示飞线 |
+| differentialName | `string \| null` | ✓ | - | 差分对名称：null 为非差分对 |
+| isPositiveNet | `boolean` | ✓ | - | 是否差分对正极 |
+| equalLengthGroupName | `string \| null` | ✓ | - | 等长组名称：null 为非等长组 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-net.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `netType`: 必需字段 |
+| required | ERROR | `specialColor`: 必需字段 |
+| required | ERROR | `retLine`: 必需字段 |
+| required | ERROR | `differentialName`: 必需字段 |
+| required | ERROR | `isPositiveNet`: 必需字段 |
+| required | ERROR | `equalLengthGroupName`: 必需字段 |
+| pattern | ERROR | `specialColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-net.md)
+

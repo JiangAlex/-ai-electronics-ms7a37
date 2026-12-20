@@ -1,1 +1,406 @@
-IyBIZXJtZXMgQWdlbnQg5bu6572u6ZyA5rGC6KaP5qC85pu4CueJiOacrO+8mjEuMCAgCueUqOmAlO+8muaPkOS+m+Wft+ihjOS7o+eQhiBLaXJvIENMSe+8iGtpcm8tY2xp77yM5Lul5LiL56ix44CM5Z+36KGM5Luj55CG44CN77yJ77yM5L6d5pys5paH5Lu25bu656uLIEhlcm1lcyBBZ2VudCDln7fooYznkrDlooMgIArlsIjmoYjvvJpBSSBFbGVjdHJvbmljcyBSJkQgV29ya3N0YXRpb27vvIhBSSDpm7vlrZDnlKLlk4HnoJTnmbzlt6XkvZznq5nvvIkKCi0tLQoKIyMgMS4g5bCI5qGI55uu5qiZCgrlu7rnq4vkuIDlgIvlj6/kvpvlvoznuozmlbTlkIggRWFzeUVEQSBQcm/jgIFGcmVlQ0FE44CBT3BlblNDQUTjgIFKTENQQ0Ig6KO96YCg5rWB56iL55qEIEhlcm1lcyBBZ2VudCDkuK3lpK7mjqfliLbmnI3li5njgIIKCkhlcm1lcyDmmK/mnKzlsIjmoYjnmoTkuLvopoEgQWdlbnQg6IiH5Lu75YuZ5Y2U6Kq/5Lit5b+D77yM6LKg6LKs77yaCgoxLiDmjqXmlLbkvb/nlKjogIXku6Xoh6rnhLboqp7oqIDmj5Dlh7rnmoTpm7vlrZDnlKLlk4HoqK3oqIjpnIDmsYLjgIIKMi4g5bCH5Lu75YuZ5YiG5rS+57Wm5LiN5ZCM55qE5bCI5qWtIEFnZW50IC8gU2tpbGzjgIIKMy4g566h55CG5bCI5qGI6KaP5qC844CB6Kit6KiI5rG6562W44CB5qqU5qGI5L2N572u6IiH54mI5pys44CCCjQuIOWcqOmbu+i3r+WcluOAgVBDQuOAgeapn+ani+ioreioiOWPiuijvemAoOizh+aWmeWQhOmajuauteimgeaxguS6uuW3peWvqeaguOOAggo1LiDlkbzlj6vmnKzlnLDmiJbpm7Lnq6/mqKHlnovlrozmiJDmjqjnkIbjgIHnqIvlvI/nlJ/miJDoiIfmlofku7bliIbmnpDjgIIKNi4g5L+d55WZ5a6M5pW05pON5L2c57SA6YyE77yM6YG/5YWNIEFJIOacque2k+aJueWHhuebtOaOpeeZvOW4g+ijvemAoOaqlOaIluS4i+WWruOAggoKKirmnKzpmo7mrrXlj6rlu7rnq4sgSGVybWVzIOWfuuekjueSsOWig+iIh+WPr+aTtOWFheaVtOWQiOaetuani+OAguS4jeimgeWcqOacrOmajuauteiHquWLleioreioiOecn+WvpiBQQ0LjgIHnlKLnlJ/oo73pgKDmqpTmiJblkJEgSkxDUENCIOS4i+WWruOAgioqCgojIyAyLiDph43opoHmnrbmp4vliY3mj5AKCiMjIyAyLjEg5Z+36KGM5Luj55CG6IiHIEFXUyDnmoTop5LoibIKCuacrOaWh+S7tueUsSBLaXJvIENMSe+8iGtpcm8tY2xp77yJ5pOU5Lu7IERldk9wcyDln7fooYzku6PnkIbjgILln7fooYzku6PnkIbnlKggQVdTIOWRveS7pOWIl+W3peWFt++8iGBhd3NgIOaMh+S7pO+8ieW7uueriyBFQzLjgIFJQU3jgIHlronlhajnvqTntYTlj4rlv4XopoHlhLLlrZjos4fmupDvvIzlho3liLDkuLvmqZ/kuIrlronoo50gSGVybWVz44CCS2lybyBDTEkg6LKg6LKs6YOo572y77yMSGVybWVzIOaYr+iiq+mDqOe9sueahOacjeWLme+8jOWFqeiAheaYr+S4jeWQjOeahOezu+e1seOAggoKIyMjIDIuMiDmt7flkIjlvI/mnrbmp4sKCumgkOacn+aOoeeUqOS7peS4i+aetuani++8mgoKLSAqKkFXUyBFQzLvvJoqKiBIZXJtZXMg5Li75o6n5pyN5YuZ44CB5Lu75YuZ5Y2U6Kq/44CBQWdlbnQgLyBTa2lsbOOAgeWwiOahiOe0ouW8leiIh+aXpeiqjOOAggotICoq5qih5Z6L77yaKiog5Yid5pyf5YWB6Kix5o6l6Zuy56uvIExMTSBBUEnvvJvlvoznuozlj6/liqDlhaXmnKzlnLAgT2xsYW1hIC8gdkxMTeOAguaooeWei+S+m+aHieWVhuiIhyBBUEkgS2V5IOW/hemgiOWPr+abv+aPm++8jOS4jeWPr+Wvq+atu+WcqOeoi+W8j+eivOOAggotICoq5L2/55So6ICF5bel5L2c56uZ77yaKiogV2luZG93cyAxMSBQcm/vvIzln7fooYwgRWFzeUVEQSBQcm/jgIFGcmVlQ0FE44CBT3BlblNDQUTjgIFCbGVuZGVyIOWPiuWIh+eJh+i7n+mrlOOAggotICoq5pys5ZywIEJyaWRnZe+8mioqIOacquS+huWcqOS9v+eUqOiAheW3peS9nOermeWuieijneWPl+aOp+eahCBMb2NhbCBCcmlkZ2XvvIzorpMgQVdTIOS4iueahCBIZXJtZXMg57aT6YGO5a6J5YWo6YCa6YGT5ZG85Y+rIEVhc3lFREEgUHJvIEFQSSBHYXRld2F544CBRnJlZUNBRCBQeXRob24vTWFjcm8g6IiH5pys5ZywIENMSeOAggotICoqSkxDUENC77yaKiog5YWI55Si55Sf6KO96YCg5paH5Lu26IiH5qqi5p+l5aCx5ZGK77yM55Sx5L2/55So6ICF55m75YWl57ay56uZ5Lq65bel5a+p5qC45Y+K5LiL5Zau44CCCgoqKumHjeimge+8mkFXUyBFQzIg5LiN5oeJ5YGH6Kit6IO955u05o6l5pON5L2c5L2/55So6ICFIFdpbmRvd3Mg5qGM6Z2i5LiK55qEIEVhc3lFREEgUHJvIOaIliBGcmVlQ0FE44CC5YWp6ICF5b+F6aCI6YCP6YGO5b6M57qM5bu656uL55qE5pys5ZywIEJyaWRnZSAvIEFQSSBHYXRld2F5IOaVtOWQiOOAguatpCBCcmlkZ2Ug5LiN5Zyo5pys5qyh5Z+656SO6YOo572y56+E5ZyN5YWn44CCKioKCiMjIDMuIOesrOS4gOmajuautemDqOe9suevhOWcjQoKIyMjIOW/hemgiOWujOaIkAoKMS4g5Z+36KGM5Luj55CG5qqi5p+lIEFXUyDlkb3ku6TliJflt6XlhbfvvIhgYXdzYO+8ieaYr+WQpuW3suWuieijneOAgeeZu+WFpeWPiuioreWumiBSZWdpb27jgIIKMi4g5qqi5p+lIEFXUyDouqvliIboiIfmrIrpmZDvvJvlj6rkvb/nlKggSUFNIFJvbGUgLyBJQU0gSWRlbnRpdHkgQ2VudGVyIC8gQVdTIENMSSBQcm9maWxlIOetieWuieWFqOaWueW8j+OAggozLiDlu7rnq4vkuIDlj7Dlj6/ln7fooYwgSGVybWVzIOeahCBFQzIgTGludXgg5Li75qmf44CCCjQuIOWuieijneW/heimgeezu+e1seWll+S7tuOAgVB5dGhvbuOAgU5vZGUuanPvvIjoi6UgSGVybWVzIOeJiOacrOaIluebuOmXnOaVtOWQiOmcgOimge+8ieOAggo1LiDkvp0gSGVybWVzIOWumOaWueacgOaWsOaWh+S7tuWuieijnSBIZXJtZXMgQWdlbnTjgIIKNi4g5bu656uL5bCI55So6Z2eIHJvb3QgTGludXgg5L2/55So6ICF5Z+36KGMIEhlcm1lc+OAggo3LiDoqK3lrpogSGVybWVzIOeCuiBzeXN0ZW1kIHNlcnZpY2XvvIjoi6Xlrpjmlrnpg6jnvbLmlrnlvI/mlK/mj7TkuJTpganlkIjvvInjgIIKOC4g6Kit5a6a5a6J5YWo55qE566h55CG5YWl5Y+j77yb6aCQ6Kit5LiN5b6X5bCH566h55CG5LuL6Z2i5oiWIEFnZW50IEdhdGV3YXkg6KO46Zyy5pa85YWs57ay44CCCjkuIOW7uueri+aMgeS5heWMluizh+aWmeebrumMhOiIh+aXpeiqjOebrumMhOOAggoxMC4g6Kit5a6a5Z+65pys5YKZ5Lu96IiH6YKE5Y6f5pa55byP44CCCjExLiDlrozmiJAgSGVybWVzIOWBpeW6t+aqouafpeOAgeeJiOacrOaqouafpeOAgemHjeWVn+a4rOippuWPiuacgOWwj+WKn+iDvea4rOippuOAggoxMi4g5Lqk5LuY6YOo572y57SA6YyE44CB6LOH5rqQ5riF5Zau44CB5pON5L2c5oyH5Luk5Y+K5Zue5b6pIC8g5Yiq6Zmk5pa55byP44CCCgojIyMg5pys6ZqO5q615LiN5YGaCgotIOS4jeiHquWLleW7uueri+aIluS/ruaUueecn+WvpiBBV1Mg55Sf55Si55Kw5aKD5Lul5aSW55qE6LOH5rqQ77yM6Zmk6Z2e5YWI5YiX5Ye66KiI55Wr5Lim5Y+W5b6X5L2/55So6ICF56K66KqN44CCCi0g5LiN5bCHIEFXUyBBY2Nlc3MgS2V544CBU2VjcmV0IEtleeOAgUxMTSBBUEkgS2V5IOWvq+WFpSBzaGVsbCBoaXN0b3J544CBR2l044CB5piO5paH6Kit5a6a5qqU5oiWIFVzZXIgRGF0YeOAggotIOS4jemWi+aUviBTU0ggMjLjgIFIZXJtZXMg566h55CG5Z+g5oiW5Lu75oSPIFdlYlNvY2tldCDln6DntaYgYDAuMC4wLjAvMGDjgIIKLSDkuI3lsIcgSGVybWVzIEdhdGV3YXkg55u05o6l5pq06Zyy5Yiw5YWs57ay44CCCi0g5LiN6Ieq5YuV5ZG85Y+rIEVhc3lFREEg5L+u5pS56Kit6KiI44CCCi0g5LiN6Ieq5YuV5Z+36KGMIEZyZWVDQUQgLyBPcGVuU0NBRCDkv67mlLnmraPlvI/oqK3oqIjjgIIKLSDkuI3oh6rli5XovLjlh7rmiJbnmbzluIPmraPlvI8gR2VyYmVy44CBQk9N44CBQ1BM44CBU1RMIOijvemAoOeJiOacrOOAggotIOS4jeiHquWLleeZu+WFpSBKTENQQ0LjgIHku5jmrL7miJbkuIvllq7jgIIKLSDkuI3lronoo53mnKrntpPnorroqo3nmoTnrKzkuInmlrkgSGVybWVzIFNraWxsIC8gTUNQIFNlcnZlcuOAggoKIyMgNC4gQVdTIOS9iOe9suimgeaxggoKIyMjIDQuMSDlhYjnm6Tpu57vvIzlvozkvYjlu7oKCuWft+ihjOS7u+S9leW7uueri+aIluS/ruaUuSBBV1Mg6LOH5rqQ55qE5ZG95Luk5YmN77yM5YWI6Ly45Ye677yaCgotIEFXUyDlkb3ku6TliJflt6XlhbfvvIhgYXdzYO+8ieeJiOacrAotIOebruWJjSBBV1MgUHJvZmlsZSDlkI3nqLHvvIjkuI3lvpfovLjlh7rmhpHorYnvvIkKLSBgYXdzIHN0cyBnZXQtY2FsbGVyLWlkZW50aXR5YCDnmoQgQWNjb3VudOOAgUFybu+8iOWPr+mBruiUvemdnuW/heimgeitmOWIpeizh+ioiu+8iQotIFJlZ2lvbgotIOebruWJjSBWUEMgLyBTdWJuZXQgLyBTZWN1cml0eSBHcm91cCDlj6/nlKjmg4Xms4EKLSDpoJDoqIjlu7rnq4vnmoTos4fmupDjgIHopo/moLzjgIHosrvnlKjpoqjpmqrlj4rmmK/lkKbmnIPnlKLnlJ/mjIHnuozosrvnlKgKCuiLpSBBV1MgUHJvZmlsZeOAgVJlZ2lvbuOAgeW4s+iZn+aIluasiumZkOS4jeaYjueiuu+8jOWFiOWBnOatouS4puipouWVj++8jOS4jeWPr+eMnOa4rOOAggoKIyMjIDQuMiBFQzIg5Yid5aeL5bu66K2wCgrku6XkvY7miJDmnKzjgIHlj6/ljYfntJrngrrljp/liYfvvIzlhYjpg6jnvbIgSGVybWVzIOaOp+WItuW5s+mdou+8jOS4jeWcqCBFQzIg5LiK5Z+36KGM5aSn5Z6L5pys5ZywIExMTSDmiJYgM0Qg55Sf5oiQ5qih5Z6L44CCCgrlu7rorbDliJ3lp4vopo/moLzvvJoKCi0gT1PvvJpVYnVudHUgU2VydmVyIDI0LjA0IExUU++8iOS7pSBIZXJtZXMg5a6Y5pa55pSv5o+05oOF5rOB54K65rqW77yJCi0gSW5zdGFuY2XvvJrlhYjoqZXkvLAgMuKAkzQgdkNQVeOAgTjigJMxNiBHaUIgUkFNIOeahOS4gOiIrOeUqOmAlOWeiyBFQzIKLSBEaXNr77yaZ3AzIEVCU++8jOWIneWniyA1MOKAkzEwMCBHaULvvIzkvp3lr6bpmpvpnIDopoHoqr/mlbQKLSBHUFXvvJrnrKzkuIDpmo7mrrXkuI3pnIDopoEgR1BVCi0gUmVnaW9u77ya5L2/55So6ICF56K66KqN5b6M6YG45pOH77yM5YSq5YWI6ICD6YeP5bu26YGy44CB5pyN5YuZ5Y+v55So5oCn6IiH5oiQ5pysCi0gSVDvvJrlhKrlhYjkvb/nlKggQVdTIFN5c3RlbXMgTWFuYWdlciBTZXNzaW9uIE1hbmFnZXLvvJvoi6XpnIDopoHlm7rlrprlhaXlj6PvvIzlho3oqZXkvLAgRWxhc3RpYyBJUCAvIExvYWQgQmFsYW5jZXIKLSDkuI3opoHpoJDoqK3kvb/nlKjmmILosrQgR1BVIEVDMgoK5LiK6L+w54K65Yid5aeL6KmV5Lyw6KaP5qC877yM5LiN5piv5Zu65a6a5Z6L6Jmf44CC5Z+36KGM5YmN6ZyA5p+l6Kmi6KmyIFJlZ2lvbiDlr6bpmpvlj6/nlKjnmoQgaW5zdGFuY2UgdHlwZeOAgemFjemhjeWPiuWDueagvO+8jOS4puaPkOWHuuaciOiyu+S8sOeul+OAggoKIyMjIDQuMyDntrLot6/oiIflrZjlj5blronlhagKCuWEquWFiOaOoeeUqO+8mgoKLSBBV1MgU3lzdGVtcyBNYW5hZ2VyIFNlc3Npb24gTWFuYWdlciDnrqHnkIYgRUMy77yM6YG/5YWN5YWs6ZaLIFNTSOOAggotIEVDMiDkvb/nlKggSW5zdGFuY2UgUHJvZmlsZSAvIElBTSBSb2xl44CCCi0gU2VjdXJpdHkgR3JvdXAg5YOF6ZaL5pS+5b+F6KaB5L6G5rqQ6IiH5b+F6KaB5Z+g44CCCi0gSGVybWVzIFdlYiBVSSAvIEdhdGV3YXkg5YOF6YCP6YGOIFZQTuOAgVRhaWxzY2FsZeOAgVNTTSBQb3J0IEZvcndhcmRpbmcg5oiW5YW25LuW57aT5L2/55So6ICF5om55YeG55qE5a6J5YWo6YCa6YGT5a2Y5Y+W44CCCi0g6Iul5L2/55SoIEhUVFBTIOWPjeWQkeS7o+eQhu+8jOmcgOacieiqjeitieiIhyBUTFPjgIIKLSDkuI3lj6/lsIfnrqHnkIYgQVBJ44CBTUNQ44CBV2ViU29ja2V0IOaIluWFp+mDqCBCcmlkZ2Ug55u05o6l5YWs6ZaL6Iez5YWo57ay44CCCgrlpoLmnpzpnIDopoHlu7rnq4sgVGFpbHNjYWxl77yM5YWI5o+Q5Ye65pa55qGI6IiH5omA6ZyA5qyK6ZmQ77yM5LiN5Y+v6Ieq6KGM5L2/55So5pyq5o6I5qyK55qE5biz6Jmf5oiWIEF1dGggS2V544CCCgojIyMgNC40IElBTSDmnIDlsI/mrIrpmZAKCi0g5bu656uL5oiW5L2/55So5bCI55SoIEVDMiBJbnN0YW5jZSBSb2xl44CCCi0g5LiN5L2/55SoIHJvb3QgYWNjZXNzIGtleeOAggotIOS4jeWwh+mVt+acnyBBV1MgQWNjZXNzIEtleSDlr6vlhaUgRUMy44CCCi0g5Y+q5o6I5LqIIFNTTeOAgeW/heimgSBDbG91ZFdhdGNoIExvZ3PjgIHlv4XopoEgUzMg5YKZ5Lu9562J5qyK6ZmQ44CCCi0g6Iul6ZyA5bu656uLIElBTSBSb2xlIC8gUG9saWN577yM5YWI5YiX5Ye6IEpTT04g6IiH5qyK6ZmQ55So6YCU77yM5Y+W5b6X5om55YeG5b6M5YaN5bu656uL44CCCi0g5LiN5o6I5LqIIGBBZG1pbmlzdHJhdG9yQWNjZXNzYCDkvZzngrrluLjmhYvln7fooYzmrIrpmZDjgIIKCiMjIyA0LjUg5oiQ5pys566h55CGCgotIOWFiOS8sOeulyBFQzLjgIFFQlPjgIHlv6vnhafjgIHos4fmlpnlgrPovLjjgIFDbG91ZFdhdGNoIExvZ3PjgIFFbGFzdGljIElQIOetieaIkOacrOOAggotIOS4jeiHquWLleW7uueriyBOQVQgR2F0ZXdheeOAgUxvYWQgQmFsYW5jZXLjgIFHUFUgRUMyIOaIluWkmuWPr+eUqOWNgOaetuani++8jOmZpOmdnuiqquaYjuaIkOacrOS4puWPluW+l+aJueWHhuOAggotIOioreWumiBBV1MgQnVkZ2V0IC8gQmlsbGluZyBBbGVydO+8iOiLpeW4s+iZn+asiumZkOWFgeiose+8ie+8m+W7uueri+WJjeWFiOmhr+ekuumgkOioiOioreWumuOAggotIOWEquWFiOS9v+eUqOWPr+WBnOatoueahCBFQzLvvIzkuKboqqrmmI7lgZzmraLlvozku43mnIPoqIjosrvnmoTos4fmupDjgIIKLSDlrozmiJDlvozmj5DkvpvlgZzmraLjgIHllZ/li5Xlj4rliKrpmaTos4fmupDnmoTmjIfku6TjgIIKCiMjIDUuIEhlcm1lcyDlronoo53oiIfoqK3lrpropoHmsYIKCiMjIyA1LjEg5a6J6KOd5Y6f5YmHCgotIOS7pSBIZXJtZXMg5a6Y5pa55pyA5paw5paH5Lu26IiH5a6Y5pa55a6J6KOd5L6G5rqQ54K65rqW44CCCi0g5a6J6KOd5YmN56K66KqN5a6Y5pa55pSv5o+055qEIE9T44CBUHl0aG9uIC8gTm9kZS5qcyDniYjmnKzjgIHkvp3os7ToiIfmnI3li5nllZ/li5XmlrnlvI/jgIIKLSDoqJjpjIQgSGVybWVzIOeJiOacrOOAgeWuieijneS+hua6kOOAgeWuieijneaXpeacn+WPiuabtOaWsOaWueW8j+OAggotIOS4jeS9v+eUqOS+hua6kOS4jeaYjueahOWuieijneiFs+acrOOAggotIOiLpeWumOaWueaWh+S7tuiIh+acrOimj+agvOihneeqge+8jOWFiOWBnOatouS4puWbnuWgseW3rueVsO+8jOS4jeWPr+iHquihjOeMnOa4rOOAggoK5a6Y5pa55Y+D6ICD5YWl5Y+j77yaCi0gSGVybWVzIEFnZW50IOaWh+S7tu+8mmh0dHBzOi8vaGVybWVzLWFnZW50Lm5vdXNyZXNlYXJjaC5jb20vZG9jcwotIEhlcm1lcyDlrpjmlrnntrLnq5kgLyDlsIjmoYjlhaXlj6PvvJrku6Xlrpjmlrnmlofku7bmj5DkvpvnmoTmnIDmlrDpgKPntZDngrrmupbjgIIKCiMjIyA1LjIg5Z+36KGM5biz6Jmf6IiH55uu6YyECgrlu7rnq4vlsIjnlKjkvb/nlKjogIXvvIzkvovlpoIgYGhlcm1lc2DvvIzkuI3lvpfku6Ugcm9vdCDplbfmnJ/ln7fooYwgQWdlbnTjgIIKCuW7uuitsOebrumMhO+8iOWPr+S+neWumOaWuemgkOioreiqv+aVtO+8ie+8mgoKYGBgdGV4dAovb3B0L2hlcm1lcy8gICAgICAgICAgICAgICAgICMg56iL5byP5oiW6YOo572y5qqU77yI5L6d5a6Y5pa55a6J6KOd5pa55byP77yJCi92YXIvbGliL2hlcm1lcy8gICAgICAgICAgICAgIyDmjIHkuYXljJbni4DmhYvvvIjlpoLlrpjmlrnmlK/mj7TvvIkKL3Zhci9sb2cvaGVybWVzLyAgICAgICAgICAgICAjIOaXpeiqjO+8iOaIliBqb3VybmFsZO+8iQovc3J2L2FpLWVsZWN0cm9uaWNzLyAgICAgICAgICMg5pyq5L6G5bCI5qGI6LOH5paZ5qC555uu6YyECi9zcnYvYWktZWxlY3Ryb25pY3MvcHJvamVjdHMvCi9zcnYvYWktZWxlY3Ryb25pY3MvZGF0YXNoZWV0cy8KL3Nydi9haS1lbGVjdHJvbmljcy9yZWxlYXNlcy8KL3Nydi9haS1lbGVjdHJvbmljcy9iYWNrdXBzLwpgYGAKCuW/hemgiOeiuuiqjSBIZXJtZXMg5a+m6Zqb5L2/55So55qE6Kit5a6a44CB6KiY5oa244CB5bel5L2c55uu6YyE5Y+K6LOH5paZ55uu6YyE77yM5LiN5Y+v5Y+q5bu656uL56m655uu6YyE5b6M5a6j56ix5bey5a6M5oiQ5oyB5LmF5YyW44CCCgojIyMgNS4zIOaooeWei+S+m+aHieWVhgoK5Yid5pyf5o6h55So5Y+v5pu/5o+b55qEIFByb3ZpZGVyIOioreioiO+8mgoKLSBDbG91ZCBMTE3vvJrnlLHkvb/nlKjogIXml6Xlvozpgbjlrprkvpvmh4nllYboiIfmqKHlnovjgIIKLSBMb2NhbCBMTE3vvJrlvoznuozlj6/mjqUgT2xsYW1hIOaIliB2TExN44CCCi0g5LiN5bCH5qih5Z6L5ZCN56ix44CBQVBJIEVuZHBvaW5044CBQVBJIEtleSDlr6vmrbvlnKggQWdlbnQgU2tpbGzjgIIKLSBBUEkgS2V5IOWEquWFiOS9v+eUqCBBV1MgU2VjcmV0cyBNYW5hZ2VyIOaIluWuieWFqOeahOeSsOWig+azqOWFpeaWueW8j++8m+WmguS9v+eUqCBTZWNyZXRzIE1hbmFnZXLvvIzlhYjkvLDnrpfosrvnlKjlj4roqK3oqIggSUFNIOasiumZkOOAggotIOS4jeWcqOaXpeiqjOi8uOWHuiBBUEkgS2V544CBQXV0aG9yaXphdGlvbiBIZWFkZXLjgIHlrozmlbQgU2VjcmV0IOaIluaVj+aEnyBwcm9tcHTjgIIKCioq5pys6ZqO5q615Y+v5Lul5YWI5a6M5oiQIEhlcm1lcyDlronoo53oiIfmqKHlnosgUHJvdmlkZXIg6Kit5a6a5LuL6Z2i77yM5L2G5Zyo5L2/55So6ICF5o+Q5L6b5L6b5oeJ5ZWG6IiH5oaR6K2J5YmN77yM5LiN5b6X5YGH6Kit5bey5pyJ5Y+v55So5qih5Z6L77yM5Lmf5LiN5Y+v6Ieq6KGM5bu656uL5LuY6LK7IEFQSeOAgioqCgojIyMgNS40IENvbnRleHQg6IiH5qih5Z6L55u45a655oCnCgotIOS+nSBIZXJtZXMg5a6Y5pa555uu5YmN54mI5pys55qE6KaB5rGC6YG45pOH5qih5Z6L44CCCi0g6Iul5a6Y5pa55paH5Lu26KaB5rGC54m55a6aIGNvbnRleHQgd2luZG9344CBdG9vbCBjYWxsaW5nIOaIluaooeWei+iDveWKm++8jOW/hemgiOmAkOmghempl+itieOAggotIOS4jeWPr+WPquWboOaooeWei+iDvei8ieWFpe+8jOWwseWIpOWumumBqeWQiCBIZXJtZXPjgIIKLSDlronoo53lvozlgZrkuIDmrKEgdG9vbCBjYWxsaW5nIC8gZnVuY3Rpb24gY2FsbGluZyDmuKzoqabjgIIKLSDlsI3mqKHlnovog73lipvkuI3otrPnmoTmg4Xms4HmmI7norrmqJnoqJjvvIzkuI3lvpflgb3nqLHmiJDlip/jgIIKCiMjIDYuIEFnZW50IC8gU2tpbGwg5Yid5aeL5p625qeLCgrnrKzkuIDpmo7mrrXlhYjlu7rnq4vkuLsgQWdlbnQg6IiH56m655m955qE5bCI5qWt6KeS6Imy6KaP5qC877yM5LiN6KaB5Zyo5rKS5pyJIEVEQSAvIENBRCDmlbTlkIjlt6XlhbfmmYLlgYfoo53og73lrozmiJDoqK3oqIjjgIIKCiMjIyA2LjEg5Li7IEFnZW5077yaRWxlY3Ryb25pY3MgUHJvamVjdCBNYW5hZ2VyCgrogbfosqzvvJoKCi0g5o6l5pS26ZyA5rGC44CCCi0g5bu656uL5bCI5qGI6KaP5qC86IiH5Lu75YuZ5riF5Zau44CCCi0g566h55CG5Zub5YCL5bCI5qWtIEFnZW5044CCCi0g566h55CG5Lq65bel5a+p5qC46Zec5Y2h44CCCi0g57at6K236Kit6KiI5rG6562W57SA6YyE44CCCi0g55Si55Sf5q+P6ZqO5q615pGY6KaB6IiH5b6F56K66KqN5LqL6aCF44CCCgojIyMgNi4yIOWwiOalrSBBZ2VudAoKMS4gYGVsZWN0cm9uaWNzLWFnZW50YAogICAtIOmbu+WtkOaetuani+OAgeWFg+S7tumBuOWei+OAgURhdGFzaGVldCDliIbmnpDjgIHpm7vot6/lnJbopo/lioPjgIIKMi4gYHBjYi1hZ2VudGAKICAgLSDlhYPku7blsIHoo53jgIFOZXRsaXN044CBUENCIExheW91dOOAgUVSQyAvIERSQ+OAgUdlcmJlciAvIEJPTSAvIENQTOOAggozLiBgbWVjaGFuaWNhbC1hZ2VudGAKICAgLSBQQ0IgU1RFUOOAgUZyZWVDQUTjgIFPcGVuU0NBROOAgeapn+auvOOAgeijnemFjeWFrOW3ruOAgVNUTCAvIFNURVDjgIIKNC4gYG1hbnVmYWN0dXJpbmctYWdlbnRgCiAgIC0gSkxDUENCIOijvemAoOizh+aWmeOAgeaWmeiZn+OAgUJPTSAvIENQTCDlsI3mh4njgIFERk0g5paH5Lu25qqi5p+l44CCCgojIyMgNi4zIEFnZW50IOasiumZkAoK5Yid5aeL5YWo6YOo5o6h55So5ZSv6K6A5oiW6I2J56i/5qih5byP77yaCgotIOWPr+S7peiugOWPluS9v+eUqOiAheaYjueiuuaPkOS+m+eahOaWh+S7tuOAggotIOWPr+S7peW7uueri+W3peS9nOWNgOiNieeov+iIh+WgseWRiuOAggotIOS4jeW+l+S/ruaUueato+W8j+ioreioiOeJiOacrOOAggotIOS4jeW+l+eZvOW4g+ijvemAoOeJiOacrOOAggotIOS4jeW+l+S4i+WWruOAgeS7mOasvuaIluWwjeWkluaPkOS6pOOAggoK5LmL5b6M5q+P5YCLIEFnZW50IOeahOWvq+WFpeasiumZkOW/hemgiOmAkOmgheaOiOasiuOAggoKIyMgNy4g5pyq5L6G5pW05ZCI5LuL6Z2i77yI5pys6ZqO5q615Y+q6aCQ55WZ6Kit6KiI77yJCgojIyMgNy4xIEVhc3lFREEgUHJvCgrpoJDoqIjkvb/nlKggRWFzeUVEQSBQcm8g5a6Y5pa5IEFQSSAvIEFQSSBHYXRld2F5IC8g5a6Y5pa5IFNraWxs77yI5Lul55W25pmC5pyA5paw5a6Y5pa55paH5Lu254K65rqW77yJ44CCCgrlj4PogIPvvJoKLSBodHRwczovL3Byb2RvY3MuZWFzeWVkYS5jb20vZW4vYXBpLwotIGh0dHBzOi8vZ2l0aHViLmNvbS9lYXN5ZWRhL2Vhc3llZGEtYXBpLXNraWxsCgrmnKrkvobos4fmlpnmtYHvvJoKCmBIZXJtZXMgLT4gYXV0aGVudGljYXRlZCBjb25uZWN0b3IgLT4gTG9jYWwgQnJpZGdlIC0+IEVhc3lFREEgUHJvIEFQSSBHYXRld2F5IC0+IEVhc3lFREEgUHJvIERlc2t0b3BgCgrms6jmhI/vvJoKLSBFYXN5RURBIFBybyDmoYzpnaLnq6/poJDmnJ/lnKjkvb/nlKjogIUgV2luZG93cyDlt6XkvZznq5nln7fooYzjgIIKLSBBV1MgSGVybWVzIOS4jeWPr+ebtOaOpeWBh+ioreiDveaTjeS9nOipsuahjOmdouerr+OAggotIExvY2FsIEJyaWRnZSDlv4XpoIjmjqHnlKjlh7rnq5npgKPnt5rmiJblronlhaggVlBO77yM5LiN5Y+v6ZaL5pS+5pyq6KqN6K2J5YWs57ayIEFQSeOAggotIOWvpumamyBBUEkg5pa55rOV44CB5o6I5qyK5pa55byP5Y+K54mI5pys55u45a655oCn6ZyA5Zyo56ys5LqM6ZqO5q615L6d5a6Y5pa55paH5Lu26amX6K2J44CCCgojIyMgNy4yIEZyZWVDQUQgLyBPcGVuU0NBRAoK6aCQ6KiI5ZyoIFdpbmRvd3Mg5bel5L2c56uZ5bu656uLIExvY2FsIENBRCBXb3JrZXLvvJoKCi0gRnJlZUNBRCBQeXRob24gQ29uc29sZSAvIE1hY3JvIC8gUHl0aG9uIEFQSeOAggotIE9wZW5TQ0FEIENMSeOAggotIFNURVAgLyBTVEwg5Yyv5YWl5Yyv5Ye644CCCi0g5qih5Z6L5bC65a+444CB5bmy5raJ6IiH57ay5qC85qqi5p+l44CCCi0g5omA5pyJ5a+r5YWl5YWI55Si55Sf5paw54mI5pys77yM5LiN6KaG6JOL5Y6f5aeL6Kit6KiI44CCCgros4fmlpnmtYHvvJoKCmBIZXJtZXMgLT4gYXV0aGVudGljYXRlZCBjb25uZWN0b3IgLT4gTG9jYWwgQnJpZGdlIC0+IENBRCBXb3JrZXIgLT4gRnJlZUNBRCAvIE9wZW5TQ0FEYAoKIyMjIDcuMyBKTENQQ0IKCi0g55Si55SfIEdlcmJlcuOAgURyaWxs44CBQk9N44CBQ1BM44CBQXNzZW1ibHkgRHJhd2luZ+OAgVBDQiBTVEVQ44CBU1RMIC8gU1RFUOOAggotIOWft+ihjOaqlOahiOWujOaVtOaAp+iIh+eJiOacrOS4gOiHtOaAp+aqouafpeOAggotIOeUoueUn+ijvemAoOS6pOS7mCBaSVAg6IiH5qqi5p+l5aCx5ZGK44CCCi0g5pyA57WC5LiK5YKz44CB5aCx5YO556K66KqN44CB5LuY5qy+5Y+K5LiL5Zau55Sx5L2/55So6ICF5Lq65bel5Z+36KGM44CCCi0g5LiN5Y+v5YGH6Kit5pyJ5YWs6ZaLIEFQSSDlj6/oh6rli5XlrozmiJDmiYDmnInkuIvllq7mtYHnqIvjgIIKCiMjIDguIOS6uuW3peWvqeaguOmXnOWNoe+8iOW8t+WItu+8iQoK5omA5pyJ6Kit6KiI5Lu75YuZ6YO95b+F6aCI6YG15b6q5Lul5LiL5rWB56iL77yaCgp8IOmXnOWNoSB8IOWFp+WuuSB8IOacquaJueWHhuaZgiB8CnwtLS18LS0tfC0tLXwKfCBHMCB8IOeUouWTgemcgOaxguiIh+imj+agvCB8IOS4jeWPr+mWi+Wni+ato+W8j+mbu+i3r+ioreioiCB8CnwgRzEgfCDlhYPku7bpgbjlnovoiIfpm7vot6/mnrbmp4sgfCDkuI3lj6/lu7rnq4vmraPlvI8gU2NoZW1hdGljIHwKfCBHMiB8IFNjaGVtYXRpY+OAgURhdGFzaGVldOOAgUVSQyB8IOS4jeWPr+mAsuWFpSBQQ0IgUmVsZWFzZSB8CnwgRzMgfCBQQ0IgTGF5b3V044CBRFJD44CBUkYgLyBQb3dlciDlr6nmn6UgfCDkuI3lj6/ovLjlh7rmraPlvI8gR2VyYmVyIHwKfCBHNCB8IOapn+auvOOAgVBDQiDlubLmtonjgIHlhazlt64gfCDkuI3lj6/ovLjlh7rmraPlvI/mqZ/mp4vniYjmnKwgfAp8IEc1IHwgQk9NIC8gQ1BMIC8gR2VyYmVyIC8gU1RMIOS4gOiHtOaApyB8IOS4jeWPr+eZvOW4g+ijvemAoOWMhSB8CnwgRzYgfCDkvb/nlKjogIXmnIDntYLmibnlh4YgfCDkuI3lj6/pgIHkuqToo73pgKAgfAoKQUkg5Y+v5Lul5o+Q5Ye65bu66K2w6IiH6I2J56i/77yM5L2G5LiN5b6X6Ieq6KGM5bCH5Lu75L2V6Zec5Y2h5qiZ6KiY54K644CM5L2/55So6ICF5bey5om55YeG44CN44CCCgojIyA5LiDlsIjmoYjos4fmlpnoiIfniYjmnKznrqHnkIYKCumgkOioiOW7uueri+S7peS4i+WwiOahiOebrumMhO+8mgoKYGBgdGV4dAovc3J2L2FpLWVsZWN0cm9uaWNzLwrilJzilIDilIAgcHJvamVjdHMvCuKUgiAgIOKUlOKUgOKUgCA8cHJvamVjdC1uYW1lPi8K4pSCICAgICAgIOKUnOKUgOKUgCAwMF9yZXF1aXJlbWVudHMvCuKUgiAgICAgICDilJzilIDilIAgMDFfZGF0YXNoZWV0cy8K4pSCICAgICAgIOKUnOKUgOKUgCAwMl9zY2hlbWF0aWMvCuKUgiAgICAgICDilJzilIDilIAgMDNfcGNiLwrilIIgICAgICAg4pSc4pSA4pSAIDA0X21lY2hhbmljYWwvCuKUgiAgICAgICDilJzilIDilIAgMDVfZmlybXdhcmUvCuKUgiAgICAgICDilJzilIDilIAgMDZfbWFudWZhY3R1cmluZy8K4pSCICAgICAgIOKUnOKUgOKUgCAwN190ZXN0aW5nLwrilIIgICAgICAg4pSU4pSA4pSAIHJlbGVhc2VzLwrilJzilIDilIAgc2hhcmVkX3NraWxscy8K4pSc4pSA4pSAIHRlbXBsYXRlcy8K4pSc4pSA4pSAIGxvZ3MvCuKUlOKUgOKUgCBiYWNrdXBzLwpgYGAKCueJiOacrOeuoeeQhuWOn+WJh++8mgoKLSBHaXQg566h55CG6KaP5qC844CB56iL5byP56K844CB6Kit5a6a44CBT3BlblNDQUTjgIFGcmVlQ0FEIE1hY3Jv44CCCi0g5aSn5Z6LIENBRCAvIFNURVAgLyBTVEwgLyBQREYg5Y+v5L6d6ZyA5rGC5L2/55SoIEdpdCBMRlMg5oiW54mp5Lu25YSy5a2Y44CCCi0gRWFzeUVEQSDljp/nlJ/lsIjmoYjpnIDlrprmnJ/ljK/lh7rlgpnku73jgIIKLSBSZWxlYXNlIOeJiOacrOS4jeWPr+eUsSBBZ2VudCDpnZzpu5jopoblr6vjgIIKLSDmr4/lgIvoo73pgKDljIXlv4XpoIjntoHlrprllK/kuIDniYjomZ/oiIfmqpTmoYjpm5zmuYrlgLzjgIIKCiMjIDEwLiDnm6PmjqfjgIHlgpnku73oiIfntq3orbcKCuW/hemgiOaPkOS+m++8mgoKLSBIZXJtZXMg5pyN5YuZ54uA5oWL6IiH6YeN5ZWf5oyH5Luk44CCCi0g57O757Wx6LOH5rqQ5L2/55So54uA5rOB44CCCi0g56OB56Kf5L2/55So6YeP6K2m56S644CCCi0g5pel6KqM6Lyq5pu/6IiH5L+d55WZ5pS/562W44CCCi0g5q+P5pel5oiW5q+P6YCx5YKZ5Lu9562W55Wl77yI5YWI5o+Q5Ye65oiQ5pys6IiH5L+d55WZ5aSp5pW45L6b56K66KqN77yJ44CCCi0gRUJTIFNuYXBzaG90IOaIliBTMyDlgpnku73mlrnmoYjvvIjpoIjnorroqo3miJDmnKzoiIfmrIrpmZDvvInjgIIKLSBIZXJtZXMg5pu05paw5YmN5YKZ5Lu944CCCi0g5pu05paw5b6M5YGl5bq35qqi5p+l44CCCi0g54G96Zuj5b6p5Y6f5q2l6amf44CCCgojIyAxMS4g6amX5pS25qiZ5rqWCgrlj6rmnInlrozmiJDku6XkuIvmuKzoqabmiY3nrpfnrKzkuIDpmo7mrrXpg6jnvbLlrozmiJDvvJoKCjEuIEFXUyDouqvliIbjgIFSZWdpb27jgIHos4fmupDopo/moLzlj4rmiJDmnKzkvLDnrpflt7Lnorroqo3jgIIKMi4gRUMyIOWPr+ato+W4uOWVn+WLleWPiuWBnOatouOAggozLiDlj6/pgI/pgY4gU1NNIOaIluaguOWHhueahOWuieWFqOmAmumBk+euoeeQhiBFQzLjgIIKNC4gSGVybWVzIOW3suS+neWumOaWueaWueW8j+Wuieijne+8jOS4puiDvemhr+ekuueJiOacrOOAggo1LiBIZXJtZXMg5Y+v5L2c54K66Z2eIHJvb3Qg5L2/55So6ICF5Z+36KGM44CCCjYuIEhlcm1lcyDmnI3li5nlj6/ph43llZ/vvIzph43llZ/lvozlv4XopoHoqK3lrproiIfni4DmhYvku43lrZjlnKjjgIIKNy4g566h55CG5YWl5Y+j5rKS5pyJ5pyq5o6I5qyK5YWs57ay5pq06Zyy44CCCjguIOaXpeiqjOaykuaciea0qea8jyBTZWNyZXTjgIIKOS4g6Iez5bCR5a6M5oiQ5LiA5YCL5Z+65pys5bCN6Kmx5Y+K5bel5YW35ZG85Y+r5ris6Kmm44CCCjEwLiDlsIjmoYjnm67pjITlj6/lu7rnq4vjgIHoroDlr6vlj4rlgpnku73jgIIKMTEuIOaPkOS+m+izh+a6kOa4heWWruOAgemDqOe9suatpempn+OAgeaIkOacrOS8sOeul+OAgeabtOaWsOiIh+WIqumZpOaWueW8j+OAggoxMi4g5riF5qWa5YiX5Ye65bCa5pyq5a6M5oiQ55qEIExvY2FsIEJyaWRnZeOAgUVhc3lFREHjgIFGcmVlQ0FE44CBSkxDUENCIOaVtOWQiOW3peS9nOOAggoKIyMgMTIuIOWft+ihjOS7o+eQhu+8iEtpcm8gQ0xJ77yJ55qE5bel5L2c5pa55byPCgroq4vkvp3nhafku6XkuIvpoIbluo/ln7fooYzvvJoKCiMjIyBTdGVwIEHvvJpEaXNjb3ZlcnnvvIjlj6roroDnm6Tpu57vvIkKCuWft+ihjOS7o+eQhuWFiOaqouafpSBgYXdzYCDmjIfku6TjgIFBV1MgUHJvZmlsZeOAgUFjY291bnTjgIFSZWdpb27jgIHmrIrpmZDjgIHlj6/nlKggVlBDIC8gU3VibmV044CBU1NNIOeLgOaFi+WPiuaIkOacrOizh+ioiuOAggoK5q2k5q2l6amf5LiN5b6X5bu656uL5oiW5L+u5pS55Lu75L2VIEFXUyDos4fmupDjgIIKCiMjIyBTdGVwIELvvJpEZXBsb3ltZW50IFBsYW7vvIjmj5Dlh7roqIjnlavvvIkKCui8uOWHuu+8mgoKLSDpoJDoqIjlu7rnq4vnmoQgQVdTIOizh+a6kOOAggotIEVDMiDlnovomZ/oiIfnkIbnlLHjgIIKLSBPUyDoiIfno4Hnop/opo/moLzjgIIKLSBJQU0gUm9sZSAvIFBvbGljeSDojYnmoYjjgIIKLSBTZWN1cml0eSBHcm91cCDopo/liYfjgIIKLSDnrqHnkIbpgKPnt5rmlrnlvI/jgIIKLSDpoJDkvLDmnIjosrvjgIIKLSDlronoo50gSGVybWVzIOeahOWumOaWueS+neaTmuOAggotIOWPr+iDvemiqOmaquiIh+WbnuW+qeaWueW8j+OAggoK562J5b6F5L2/55So6ICF5om55YeG5b6M5omN5Z+36KGM44CCCgojIyMgU3RlcCBD77yaUHJvdmlzaW9u77yI5L2I5bu677yJCgrlj6rlu7rnq4vlt7Lmibnlh4bnmoTos4fmupDjgILmr4/lgIvph43opoHorormm7TliY3oqqrmmI7lsIfln7fooYznmoTlkb3ku6ToiIflvbHpn7/jgIIKCiMjIyBTdGVwIETvvJpJbnN0YWxs77yI5a6J6KOd77yJCgrkvp0gSGVybWVzIOWumOaWueaWh+S7tuWuieijne+8jOiomOmMhOeJiOacrOiIh+ioreWumuOAguS4jeimgeeMnOa4rOWumOaWuSBDTEkg5oyH5Luk77yb6Iul5paH5Lu25LiN5piO56K677yM5YWI5p+l5a6Y5pa55paH5Lu25oiW5YGc5q2i5Zue5aCx44CCCgojIyMgU3RlcCBF77yaU2VjdXJl77yI5a6J5YWo6Kit5a6a77yJCgrlrozmiJDpnZ4gcm9vdCDln7fooYzjgIFJQU0g5pyA5bCP5qyK6ZmQ44CB56eB5pyJ566h55CG5YWl5Y+j44CBU2VjcmV0IOS/neitt+OAgeaXpeiqjOiIh+WCmeS7veOAggoKIyMjIFN0ZXAgRu+8mlRlc3TvvIjpqZfmlLbvvIkKCumAkOmgheWft+ihjOesrCAxMSDnr4DpqZfmlLbmuKzoqabvvIzmj5Dkvpvlr6bpmpvntZDmnpzjgILkuI3lvpfmiormnKrmuKzoqabpoIXnm67mqJnoqJjngrrpgJrpgY7jgIIKCiMjIyBTdGVwIEfvvJpIYW5kb3Zlcu+8iOS6pOS7mO+8iQoK5Lqk5LuY77yaCgotIEFXUyDos4fmupDmuIXllq7oiIforZjliKXos4foqIrjgIIKLSBIZXJtZXMg54mI5pys6IiH5a6J6KOd5L6G5rqQ44CCCi0g5pyN5YuZ566h55CG5oyH5Luk44CCCi0g5a6J5YWo6YCj57ea5pa55byP44CCCi0g5qih5Z6LIFByb3ZpZGVyIOW+heioreWumumgheebruOAggotIOaIkOacrOS8sOeul+OAggotIOWCmeS7veiIh+mChOWOn+aWueazleOAggotIOWIqumZpOizh+a6kCAvIOWBnOatouioiOiyu+aMh+W8leOAggotIOesrOS6jOmajuautSBMb2NhbCBCcmlkZ2XjgIFFYXN5RURBIFByb+OAgUZyZWVDQUQg5pW05ZCI6KiI55Wr44CCCgotLS0KCiMjIDEzLiDmnIDntYLmiJDlip/lrprnvqkKCuesrOS4gOmajuauteWujOaIkOaZgu+8jOaHieacieS4gOWAi+WuieWFqOOAgeWPr+e2reitt+OAgeWPr+aTtOWFheeahCBIZXJtZXMgQWdlbnQg5Lit5aSu5o6n5Yi25pyN5YuZ44CCCgrlroPog73mjqXmlLbku7vli5njgIHkvb/nlKjlt7LoqK3lrprnmoTmqKHlnovjgIHnrqHnkIYgQWdlbnQgLyBTa2lsbOOAgeS/neWtmOWwiOahiOizh+ioiu+8jOS4pua6luWCmeWlveWcqOesrOS6jOmajuautemAo+aOpSBXaW5kb3dzIOW3peS9nOermeS4iueahCBFYXN5RURBIFBybyDoiIcgRnJlZUNBROOAggoKKirkuI3opoHmiorjgIxIZXJtZXMg5bey5a6J6KOd44CN6Kqk6KqN54K644CMQUkg6Zu75a2Q55Si5ZOB6Kit6KiI6Ieq5YuV5YyW5bey5a6M5oiQ44CN44CC5pys6ZqO5q615Y+q5a6M5oiQIEhlcm1lcyDln7rnpI7lubPlj7DjgIIqKgo=
+# Hermes Agent 建置需求規格書
+版本：1.0  
+用途：提供執行代理 Kiro CLI（kiro-cli，以下稱「執行代理」），依本文件建立 Hermes Agent 執行環境  
+專案：AI Electronics R&D Workstation（AI 電子產品研發工作站）
+
+---
+
+## 1. 專案目標
+
+建立一個可供後續整合 EasyEDA Pro、FreeCAD、OpenSCAD、JLCPCB 製造流程的 Hermes Agent 中央控制服務。
+
+Hermes 是本專案的主要 Agent 與任務協調中心，負責：
+
+1. 接收使用者以自然語言提出的電子產品設計需求。
+2. 將任務分派給不同的專業 Agent / Skill。
+3. 管理專案規格、設計決策、檔案位置與版本。
+4. 在電路圖、PCB、機構設計及製造資料各階段要求人工審核。
+5. 呼叫本地或雲端模型完成推理、程式生成與文件分析。
+6. 保留完整操作紀錄，避免 AI 未經批准直接發布製造檔或下單。
+
+**本階段只建立 Hermes 基礎環境與可擴充整合架構。不要在本階段自動設計真實 PCB、產生製造檔或向 JLCPCB 下單。**
+
+## 2. 重要架構前提
+
+### 2.1 執行代理與 AWS 的角色
+
+本文件由 Kiro CLI（kiro-cli）擔任 DevOps 執行代理。執行代理用 AWS 命令列工具（`aws` 指令）建立 EC2、IAM、安全群組及必要儲存資源，再到主機上安裝 Hermes。Kiro CLI 負責部署，Hermes 是被部署的服務，兩者是不同的系統。
+
+### 2.2 混合式架構
+
+預期採用以下架構：
+
+- **AWS EC2：** Hermes 主控服務、任務協調、Agent / Skill、專案索引與日誌。
+- **模型：** 初期允許接雲端 LLM API；後續可加入本地 Ollama / vLLM。模型供應商與 API Key 必須可替換，不可寫死在程式碼。
+- **使用者工作站：** Windows 11 Pro，執行 EasyEDA Pro、FreeCAD、OpenSCAD、Blender 及切片軟體。
+- **本地 Bridge：** 未來在使用者工作站安裝受控的 Local Bridge，讓 AWS 上的 Hermes 經過安全通道呼叫 EasyEDA Pro API Gateway、FreeCAD Python/Macro 與本地 CLI。
+- **JLCPCB：** 先產生製造文件與檢查報告，由使用者登入網站人工審核及下單。
+
+**重要：AWS EC2 不應假設能直接操作使用者 Windows 桌面上的 EasyEDA Pro 或 FreeCAD。兩者必須透過後續建立的本地 Bridge / API Gateway 整合。此 Bridge 不在本次基礎部署範圍內。**
+
+## 3. 第一階段部署範圍
+
+### 必須完成
+
+1. 執行代理檢查 AWS 命令列工具（`aws`）是否已安裝、登入及設定 Region。
+2. 檢查 AWS 身分與權限；只使用 IAM Role / IAM Identity Center / AWS CLI Profile 等安全方式。
+3. 建立一台可執行 Hermes 的 EC2 Linux 主機。
+4. 安裝必要系統套件、Python、Node.js（若 Hermes 版本或相關整合需要）。
+5. 依 Hermes 官方最新文件安裝 Hermes Agent。
+6. 建立專用非 root Linux 使用者執行 Hermes。
+7. 設定 Hermes 為 systemd service（若官方部署方式支援且適合）。
+8. 設定安全的管理入口；預設不得將管理介面或 Agent Gateway 裸露於公網。
+9. 建立持久化資料目錄與日誌目錄。
+10. 設定基本備份與還原方式。
+11. 完成 Hermes 健康檢查、版本檢查、重啟測試及最小功能測試。
+12. 交付部署紀錄、資源清單、操作指令及回復 / 刪除方式。
+
+### 本階段不做
+
+- 不自動建立或修改真實 AWS 生產環境以外的資源，除非先列出計畫並取得使用者確認。
+- 不將 AWS Access Key、Secret Key、LLM API Key 寫入 shell history、Git、明文設定檔或 User Data。
+- 不開放 SSH 22、Hermes 管理埠或任意 WebSocket 埠給 `0.0.0.0/0`。
+- 不將 Hermes Gateway 直接暴露到公網。
+- 不自動呼叫 EasyEDA 修改設計。
+- 不自動執行 FreeCAD / OpenSCAD 修改正式設計。
+- 不自動輸出或發布正式 Gerber、BOM、CPL、STL 製造版本。
+- 不自動登入 JLCPCB、付款或下單。
+- 不安裝未經確認的第三方 Hermes Skill / MCP Server。
+
+## 4. AWS 佈署要求
+
+### 4.1 先盤點，後佈建
+
+執行任何建立或修改 AWS 資源的命令前，先輸出：
+
+- AWS 命令列工具（`aws`）版本
+- 目前 AWS Profile 名稱（不得輸出憑證）
+- `aws sts get-caller-identity` 的 Account、Arn（可遮蔽非必要識別資訊）
+- Region
+- 目前 VPC / Subnet / Security Group 可用情況
+- 預計建立的資源、規格、費用風險及是否會產生持續費用
+
+若 AWS Profile、Region、帳號或權限不明確，先停止並詢問，不可猜測。
+
+### 4.2 EC2 初始建議
+
+以低成本、可升級為原則，先部署 Hermes 控制平面，不在 EC2 上執行大型本地 LLM 或 3D 生成模型。
+
+建議初始規格：
+
+- OS：Ubuntu Server 24.04 LTS（以 Hermes 官方支援情況為準）
+- Instance：先評估 2–4 vCPU、8–16 GiB RAM 的一般用途型 EC2
+- Disk：gp3 EBS，初始 50–100 GiB，依實際需要調整
+- GPU：第一階段不需要 GPU
+- Region：使用者確認後選擇，優先考量延遲、服務可用性與成本
+- IP：優先使用 AWS Systems Manager Session Manager；若需要固定入口，再評估 Elastic IP / Load Balancer
+- 不要預設使用昂貴 GPU EC2
+
+上述為初始評估規格，不是固定型號。執行前需查詢該 Region 實際可用的 instance type、配額及價格，並提出月費估算。
+
+### 4.3 網路與存取安全
+
+優先採用：
+
+- AWS Systems Manager Session Manager 管理 EC2，避免公開 SSH。
+- EC2 使用 Instance Profile / IAM Role。
+- Security Group 僅開放必要來源與必要埠。
+- Hermes Web UI / Gateway 僅透過 VPN、Tailscale、SSM Port Forwarding 或其他經使用者批准的安全通道存取。
+- 若使用 HTTPS 反向代理，需有認證與 TLS。
+- 不可將管理 API、MCP、WebSocket 或內部 Bridge 直接公開至全網。
+
+如果需要建立 Tailscale，先提出方案與所需權限，不可自行使用未授權的帳號或 Auth Key。
+
+### 4.4 IAM 最小權限
+
+- 建立或使用專用 EC2 Instance Role。
+- 不使用 root access key。
+- 不將長期 AWS Access Key 寫入 EC2。
+- 只授予 SSM、必要 CloudWatch Logs、必要 S3 備份等權限。
+- 若需建立 IAM Role / Policy，先列出 JSON 與權限用途，取得批准後再建立。
+- 不授予 `AdministratorAccess` 作為常態執行權限。
+
+### 4.5 成本管理
+
+- 先估算 EC2、EBS、快照、資料傳輸、CloudWatch Logs、Elastic IP 等成本。
+- 不自動建立 NAT Gateway、Load Balancer、GPU EC2 或多可用區架構，除非說明成本並取得批准。
+- 設定 AWS Budget / Billing Alert（若帳號權限允許）；建立前先顯示預計設定。
+- 優先使用可停止的 EC2，並說明停止後仍會計費的資源。
+- 完成後提供停止、啟動及刪除資源的指令。
+
+## 5. Hermes 安裝與設定要求
+
+### 5.1 安裝原則
+
+- 以 Hermes 官方最新文件與官方安裝來源為準。
+- 安裝前確認官方支援的 OS、Python / Node.js 版本、依賴與服務啟動方式。
+- 記錄 Hermes 版本、安裝來源、安裝日期及更新方式。
+- 不使用來源不明的安裝腳本。
+- 若官方文件與本規格衝突，先停止並回報差異，不可自行猜測。
+
+官方參考入口：
+- Hermes Agent 文件：https://hermes-agent.nousresearch.com/docs
+- Hermes 官方網站 / 專案入口：以官方文件提供的最新連結為準。
+
+### 5.2 執行帳號與目錄
+
+建立專用使用者，例如 `hermes`，不得以 root 長期執行 Agent。
+
+建議目錄（可依官方預設調整）：
+
+```text
+/opt/hermes/                 # 程式或部署檔（依官方安裝方式）
+/var/lib/hermes/             # 持久化狀態（如官方支援）
+/var/log/hermes/             # 日誌（或 journald）
+/srv/ai-electronics/         # 未來專案資料根目錄
+/srv/ai-electronics/projects/
+/srv/ai-electronics/datasheets/
+/srv/ai-electronics/releases/
+/srv/ai-electronics/backups/
+```
+
+必須確認 Hermes 實際使用的設定、記憶、工作目錄及資料目錄，不可只建立空目錄後宣稱已完成持久化。
+
+### 5.3 模型供應商
+
+初期採用可替換的 Provider 設計：
+
+- Cloud LLM：由使用者日後選定供應商與模型。
+- Local LLM：後續可接 Ollama 或 vLLM。
+- 不將模型名稱、API Endpoint、API Key 寫死在 Agent Skill。
+- API Key 優先使用 AWS Secrets Manager 或安全的環境注入方式；如使用 Secrets Manager，先估算費用及設計 IAM 權限。
+- 不在日誌輸出 API Key、Authorization Header、完整 Secret 或敏感 prompt。
+
+**本階段可以先完成 Hermes 安裝與模型 Provider 設定介面，但在使用者提供供應商與憑證前，不得假設已有可用模型，也不可自行建立付費 API。**
+
+### 5.4 Context 與模型相容性
+
+- 依 Hermes 官方目前版本的要求選擇模型。
+- 若官方文件要求特定 context window、tool calling 或模型能力，必須逐項驗證。
+- 不可只因模型能載入，就判定適合 Hermes。
+- 安裝後做一次 tool calling / function calling 測試。
+- 對模型能力不足的情況明確標記，不得偽稱成功。
+
+## 6. Agent / Skill 初始架構
+
+第一階段先建立主 Agent 與空白的專業角色規格，不要在沒有 EDA / CAD 整合工具時假裝能完成設計。
+
+### 6.1 主 Agent：Electronics Project Manager
+
+職責：
+
+- 接收需求。
+- 建立專案規格與任務清單。
+- 管理四個專業 Agent。
+- 管理人工審核關卡。
+- 維護設計決策紀錄。
+- 產生每階段摘要與待確認事項。
+
+### 6.2 專業 Agent
+
+1. `electronics-agent`
+   - 電子架構、元件選型、Datasheet 分析、電路圖規劃。
+2. `pcb-agent`
+   - 元件封裝、Netlist、PCB Layout、ERC / DRC、Gerber / BOM / CPL。
+3. `mechanical-agent`
+   - PCB STEP、FreeCAD、OpenSCAD、機殼、裝配公差、STL / STEP。
+4. `manufacturing-agent`
+   - JLCPCB 製造資料、料號、BOM / CPL 對應、DFM 文件檢查。
+
+### 6.3 Agent 權限
+
+初始全部採用唯讀或草稿模式：
+
+- 可以讀取使用者明確提供的文件。
+- 可以建立工作區草稿與報告。
+- 不得修改正式設計版本。
+- 不得發布製造版本。
+- 不得下單、付款或對外提交。
+
+之後每個 Agent 的寫入權限必須逐項授權。
+
+## 7. 未來整合介面（本階段只預留設計）
+
+### 7.1 EasyEDA Pro
+
+預計使用 EasyEDA Pro 官方 API / API Gateway / 官方 Skill（以當時最新官方文件為準）。
+
+參考：
+- https://prodocs.easyeda.com/en/api/
+- https://github.com/easyeda/easyeda-api-skill
+
+未來資料流：
+
+`Hermes -> authenticated connector -> Local Bridge -> EasyEDA Pro API Gateway -> EasyEDA Pro Desktop`
+
+注意：
+- EasyEDA Pro 桌面端預期在使用者 Windows 工作站執行。
+- AWS Hermes 不可直接假設能操作該桌面端。
+- Local Bridge 必須採用出站連線或安全 VPN，不可開放未認證公網 API。
+- 實際 API 方法、授權方式及版本相容性需在第二階段依官方文件驗證。
+
+### 7.2 FreeCAD / OpenSCAD
+
+預計在 Windows 工作站建立 Local CAD Worker：
+
+- FreeCAD Python Console / Macro / Python API。
+- OpenSCAD CLI。
+- STEP / STL 匯入匯出。
+- 模型尺寸、干涉與網格檢查。
+- 所有寫入先產生新版本，不覆蓋原始設計。
+
+資料流：
+
+`Hermes -> authenticated connector -> Local Bridge -> CAD Worker -> FreeCAD / OpenSCAD`
+
+### 7.3 JLCPCB
+
+- 產生 Gerber、Drill、BOM、CPL、Assembly Drawing、PCB STEP、STL / STEP。
+- 執行檔案完整性與版本一致性檢查。
+- 產生製造交付 ZIP 與檢查報告。
+- 最終上傳、報價確認、付款及下單由使用者人工執行。
+- 不可假設有公開 API 可自動完成所有下單流程。
+
+## 8. 人工審核關卡（強制）
+
+所有設計任務都必須遵循以下流程：
+
+| 關卡 | 內容 | 未批准時 |
+|---|---|---|
+| G0 | 產品需求與規格 | 不可開始正式電路設計 |
+| G1 | 元件選型與電路架構 | 不可建立正式 Schematic |
+| G2 | Schematic、Datasheet、ERC | 不可進入 PCB Release |
+| G3 | PCB Layout、DRC、RF / Power 審查 | 不可輸出正式 Gerber |
+| G4 | 機殼、PCB 干涉、公差 | 不可輸出正式機構版本 |
+| G5 | BOM / CPL / Gerber / STL 一致性 | 不可發布製造包 |
+| G6 | 使用者最終批准 | 不可送交製造 |
+
+AI 可以提出建議與草稿，但不得自行將任何關卡標記為「使用者已批准」。
+
+## 9. 專案資料與版本管理
+
+預計建立以下專案目錄：
+
+```text
+/srv/ai-electronics/
+├── projects/
+│   └── <project-name>/
+│       ├── 00_requirements/
+│       ├── 01_datasheets/
+│       ├── 02_schematic/
+│       ├── 03_pcb/
+│       ├── 04_mechanical/
+│       ├── 05_firmware/
+│       ├── 06_manufacturing/
+│       ├── 07_testing/
+│       └── releases/
+├── shared_skills/
+├── templates/
+├── logs/
+└── backups/
+```
+
+版本管理原則：
+
+- Git 管理規格、程式碼、設定、OpenSCAD、FreeCAD Macro。
+- 大型 CAD / STEP / STL / PDF 可依需求使用 Git LFS 或物件儲存。
+- EasyEDA 原生專案需定期匯出備份。
+- Release 版本不可由 Agent 靜默覆寫。
+- 每個製造包必須綁定唯一版號與檔案雜湊值。
+
+## 10. 監控、備份與維護
+
+必須提供：
+
+- Hermes 服務狀態與重啟指令。
+- 系統資源使用狀況。
+- 磁碟使用量警示。
+- 日誌輪替與保留政策。
+- 每日或每週備份策略（先提出成本與保留天數供確認）。
+- EBS Snapshot 或 S3 備份方案（須確認成本與權限）。
+- Hermes 更新前備份。
+- 更新後健康檢查。
+- 災難復原步驟。
+
+## 11. 驗收標準
+
+只有完成以下測試才算第一階段部署完成：
+
+1. AWS 身分、Region、資源規格及成本估算已確認。
+2. EC2 可正常啟動及停止。
+3. 可透過 SSM 或核准的安全通道管理 EC2。
+4. Hermes 已依官方方式安裝，並能顯示版本。
+5. Hermes 可作為非 root 使用者執行。
+6. Hermes 服務可重啟，重啟後必要設定與狀態仍存在。
+7. 管理入口沒有未授權公網暴露。
+8. 日誌沒有洩漏 Secret。
+9. 至少完成一個基本對話及工具呼叫測試。
+10. 專案目錄可建立、讀寫及備份。
+11. 提供資源清單、部署步驟、成本估算、更新與刪除方式。
+12. 清楚列出尚未完成的 Local Bridge、EasyEDA、FreeCAD、JLCPCB 整合工作。
+
+## 12. 執行代理（Kiro CLI）的工作方式
+
+請依照以下順序執行：
+
+### Step A：Discovery（只讀盤點）
+
+執行代理先檢查 `aws` 指令、AWS Profile、Account、Region、權限、可用 VPC / Subnet、SSM 狀態及成本資訊。
+
+此步驟不得建立或修改任何 AWS 資源。
+
+### Step B：Deployment Plan（提出計畫）
+
+輸出：
+
+- 預計建立的 AWS 資源。
+- EC2 型號與理由。
+- OS 與磁碟規格。
+- IAM Role / Policy 草案。
+- Security Group 規則。
+- 管理連線方式。
+- 預估月費。
+- 安裝 Hermes 的官方依據。
+- 可能風險與回復方式。
+
+等待使用者批准後才執行。
+
+### Step C：Provision（佈建）
+
+只建立已批准的資源。每個重要變更前說明將執行的命令與影響。
+
+### Step D：Install（安裝）
+
+依 Hermes 官方文件安裝，記錄版本與設定。不要猜測官方 CLI 指令；若文件不明確，先查官方文件或停止回報。
+
+### Step E：Secure（安全設定）
+
+完成非 root 執行、IAM 最小權限、私有管理入口、Secret 保護、日誌與備份。
+
+### Step F：Test（驗收）
+
+逐項執行第 11 節驗收測試，提供實際結果。不得把未測試項目標記為通過。
+
+### Step G：Handover（交付）
+
+交付：
+
+- AWS 資源清單與識別資訊。
+- Hermes 版本與安裝來源。
+- 服務管理指令。
+- 安全連線方式。
+- 模型 Provider 待設定項目。
+- 成本估算。
+- 備份與還原方法。
+- 刪除資源 / 停止計費指引。
+- 第二階段 Local Bridge、EasyEDA Pro、FreeCAD 整合計畫。
+
+---
+
+## 13. 最終成功定義
+
+第一階段完成時，應有一個安全、可維護、可擴充的 Hermes Agent 中央控制服務。
+
+它能接收任務、使用已設定的模型、管理 Agent / Skill、保存專案資訊，並準備好在第二階段連接 Windows 工作站上的 EasyEDA Pro 與 FreeCAD。
+
+**不要把「Hermes 已安裝」誤認為「AI 電子產品設計自動化已完成」。本階段只完成 Hermes 基礎平台。**

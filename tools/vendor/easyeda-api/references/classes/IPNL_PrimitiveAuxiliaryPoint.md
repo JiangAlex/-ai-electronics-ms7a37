@@ -1,1 +1,682 @@
-IyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludCBjbGFzcwoK6L6F5Yqp54K55Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludCBpbXBsZW1lbnRzIElQTkxfUHJpbWl0aXZlCmBgYAoqKkltcGxlbWVudHM6KiogW0lQTkxcX1ByaW1pdGl2ZV0oLi4vaW50ZXJmYWNlcy9JUE5MX1ByaW1pdGl2ZS5tZCkKCiMjIFJlbWFya3MKCui+heWKqeeCueWbvuWFg+Wvueixoe+8jOmAmui/h+aTjeS9nOexu+WIm+W7uuaIluafpeivouiOt+W+lwoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RvbmUoKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWwhuacrOWcsOWxnuaAp+WQjOatpeWIsOeUu+W4gwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9GaWxsQ29sb3IoKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWhq+WFheminOiJsgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9MYXllcigpXSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5Zu+5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1ByaW1pdGl2ZUlkKCldKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrojrflj5blsZ7mgKfnirbmgIHvvJrlm77lhYMgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlTG9jaygpXSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1ByaW1pdGl2ZVR5cGUoKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiOt+WPluWxnuaAp+eKtuaAge+8muWbvuWFg+exu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9YKCldKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrojrflj5blsZ7mgKfnirbmgIHvvJrkuK3lv4PngrkgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfWSgpXSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6I635Y+W5bGe5oCn54q25oCB77ya5Lit5b+D54K5IFkg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXNBc3luYygpXSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5piv5ZCm5Li65byC5q2l5qih5byPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVzZXQoKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCumHjee9ruacrOWcsOWxnuaAp+S4uueUu+W4g+W9k+WJjeeKtuaAgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9GaWxsQ29sb3IoZmlsbENvbG9yKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiuvue9ruWxnuaAp+eKtuaAge+8muWhq+WFheminOiJsgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9MYXllcihsYXllcildKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrorr7nva7lsZ7mgKfnirbmgIHvvJrlm77lsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfUHJpbWl0aXZlTG9jayhwcmltaXRpdmVMb2NrKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuiuvue9ruWxnuaAp+eKtuaAge+8muaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9YKHgpXSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK6K6+572u5bGe5oCn54q25oCB77ya5Lit5b+D54K5IFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX1koeSldKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrorr7nva7lsZ7mgKfnirbmgIHvvJrkuK3lv4PngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b0FzeW5jKCldKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgrliIfmjaLkuLrlvILmraXmqKHlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b1N5bmMoKV0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIh+aNouS4uuWQjOatpeaooeW8jwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZG9uZQoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5kb25lKCkgbWV0aG9kCgrlsIbmnKzlnLDlsZ7mgKflkIzmraXliLDnlLvluIMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkb25lKCk6IFByb21pc2U8SVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnRdKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCk8IS0tIC0tPiZndDsKCuWbvuWFg+WvueixoQoKIyMjIGdldHN0YXRlX2ZpbGxjb2xvcgoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5nZXRTdGF0ZVxfRmlsbENvbG9yKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrloavlhYXpopzoibIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9GaWxsQ29sb3IoKTogc3RyaW5nIHwgdW5kZWZpbmVkOwpgYGAKCiMjIFJldHVybnMKCnN0cmluZyBcfCB1bmRlZmluZWQKCuWhq+WFheminOiJsu+8jOacquiuvue9rui/lOWbniBgdW5kZWZpbmVkYAoKIyMjIGdldHN0YXRlX2xheWVyCgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LmdldFN0YXRlXF9MYXllcigpIG1ldGhvZAoK6I635Y+W5bGe5oCn54q25oCB77ya5Zu+5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfTGF5ZXIoKTogRVBOTF9MYXllcklkIHwgdW5kZWZpbmVkOwpgYGAKCiMjIFJldHVybnMKCltFUE5MXF9MYXllcklkXSguLi9lbnVtcy9FUE5MX0xheWVySWQubWQpIFx8IHVuZGVmaW5lZAoK5Zu+5bGCIElECgojIyMgZ2V0c3RhdGVfcHJpbWl0aXZlaWQKCiMgSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQuZ2V0U3RhdGVcX1ByaW1pdGl2ZUlkKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9QcmltaXRpdmVJZCgpOiBzdHJpbmc7CmBgYAoKIyMgUmV0dXJucwoKc3RyaW5nCgrlm77lhYMgSUQKCiMjIyBnZXRzdGF0ZV9wcmltaXRpdmVsb2NrCgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LmdldFN0YXRlXF9QcmltaXRpdmVMb2NrKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9QcmltaXRpdmVMb2NrKCk6IGJvb2xlYW47CmBgYAoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5piv5ZCm6ZSB5a6aCgojIyMgZ2V0c3RhdGVfcHJpbWl0aXZldHlwZQoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5nZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZSgpIG1ldGhvZAoK6I635Y+W5bGe5oCn54q25oCB77ya5Zu+5YWD57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfUHJpbWl0aXZlVHlwZSgpOiBFUE5MX1ByaW1pdGl2ZVR5cGU7CmBgYAoKIyMgUmV0dXJucwoKW0VQTkxcX1ByaW1pdGl2ZVR5cGVdKC4uL2VudW1zL0VQTkxfUHJpbWl0aXZlVHlwZS5tZCkKCuWbvuWFg+exu+WeiwoKIyMjIGdldHN0YXRlX3gKCiMgSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQuZ2V0U3RhdGVcX1goKSBtZXRob2QKCuiOt+WPluWxnuaAp+eKtuaAge+8muS4reW/g+eCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1goKTogbnVtYmVyOwpgYGAKCiMjIFJldHVybnMKCm51bWJlcgoK5Lit5b+D54K5IFgg5Z2Q5qCH77yIcHjvvIkKCiMjIyBnZXRzdGF0ZV95CgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LmdldFN0YXRlXF9ZKCkgbWV0aG9kCgrojrflj5blsZ7mgKfnirbmgIHvvJrkuK3lv4PngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9ZKCk6IG51bWJlcjsKYGBgCgojIyBSZXR1cm5zCgpudW1iZXIKCuS4reW/g+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgojIyMgaXNhc3luYwoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5pc0FzeW5jKCkgbWV0aG9kCgrmmK/lkKbkuLrlvILmraXmqKHlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpc0FzeW5jKCk6IGJvb2xlYW47CmBgYAoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5byC5q2l5qih5byP6L+U5ZueIGB0cnVlYAoKIyMjIHJlc2V0CgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LnJlc2V0KCkgbWV0aG9kCgrph43nva7mnKzlnLDlsZ7mgKfkuLrnlLvluIPlvZPliY3nirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXNldCgpOiBQcm9taXNlPElQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50XSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpPCEtLSAtLT4mZ3Q7Cgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV9maWxsY29sb3IKCiMgSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQuc2V0U3RhdGVcX0ZpbGxDb2xvcigpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5aGr5YWF6aKc6ImyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfRmlsbENvbG9yKGZpbGxDb2xvcj86IHN0cmluZyk6IElQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmZpbGxDb2xvcgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWhq+WFheminOiJsgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnRdKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCuWbvuWFg+WvueixoQoKIyMjIHNldHN0YXRlX2xheWVyCgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LnNldFN0YXRlXF9MYXllcigpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5Zu+5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfTGF5ZXIobGF5ZXI/OiBFUE5MX0xheWVySWQpOiBJUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsYXllcgoKPC90ZD48dGQ+CgpbRVBOTFxfTGF5ZXJJZF0oLi4vZW51bXMvRVBOTF9MYXllcklkLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Zu+5bGCIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludF0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoK5Zu+5YWD5a+56LGhCgojIyMgc2V0c3RhdGVfcHJpbWl0aXZlbG9jawoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5zZXRTdGF0ZVxfUHJpbWl0aXZlTG9jaygpIG1ldGhvZAoK6K6+572u5bGe5oCn54q25oCB77ya5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfUHJpbWl0aXZlTG9jayhwcmltaXRpdmVMb2NrOiBib29sZWFuKTogSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlTG9jawoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnRdKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCuWbvuWFg+WvueixoQoKIyMjIHNldHN0YXRlX3gKCiMgSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQuc2V0U3RhdGVcX1goKSBtZXRob2QKCuiuvue9ruWxnuaAp+eKtuaAge+8muS4reW/g+eCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX1goeDogbnVtYmVyKTogSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKeAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Lit5b+D54K5IFgg5Z2Q5qCH77yIcHjvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKW0lQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50XSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgrlm77lhYPlr7nosaEKCiMjIyBzZXRzdGF0ZV95CgojIElQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50LnNldFN0YXRlXF9ZKCkgbWV0aG9kCgrorr7nva7lsZ7mgKfnirbmgIHvvJrkuK3lv4PngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9ZKHk6IG51bWJlcik6IElQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnkKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuS4reW/g+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludF0oLi9JUE5MX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50Lm1kKQoK5Zu+5YWD5a+56LGhCgojIyMgdG9hc3luYwoKIyBJUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC50b0FzeW5jKCkgbWV0aG9kCgrliIfmjaLkuLrlvILmraXmqKHlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0b0FzeW5jKCk6IElQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQ7CmBgYAoKIyMgUmV0dXJucwoKW0lQTkxcX1ByaW1pdGl2ZUF1eGlsaWFyeVBvaW50XSguL0lQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQubWQpCgrlm77lhYPlr7nosaEKCiMjIyB0b3N5bmMKCiMgSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQudG9TeW5jKCkgbWV0aG9kCgrliIfmjaLkuLrlkIzmraXmqKHlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0b1N5bmMoKTogSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludDsKYGBgCgojIyBSZXR1cm5zCgpbSVBOTFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnRdKC4vSVBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludC5tZCkKCuWbvuWFg+WvueixoQoKIyMgUmVtYXJrcwoK5YiH5o2i5YmN5Lya5oqK5pys5Zyw5pyq5o+Q5Lqk55qE5L+u5pS55LiA5qyh5oCn5o+Q5Lqk5Yiw55S75biDCg==
+# IPNL\_PrimitiveAuxiliaryPoint class
+
+辅助点图元
+
+## Signature
+
+```typescript
+class IPNL_PrimitiveAuxiliaryPoint implements IPNL_Primitive
+```
+**Implements:** [IPNL\_Primitive](../interfaces/IPNL_Primitive.md)
+
+## Remarks
+
+辅助点图元对象，通过操作类创建或查询获得
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[done()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+将本地属性同步到画布
+
+</td></tr>
+<tr><td>
+
+[getState\_FillColor()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：填充颜色
+
+</td></tr>
+<tr><td>
+
+[getState\_Layer()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图层
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图元 ID
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveLock()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：是否锁定
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：图元类型
+
+</td></tr>
+<tr><td>
+
+[getState\_X()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：中心点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[getState\_Y()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+获取属性状态：中心点 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[isAsync()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+是否为异步模式
+
+</td></tr>
+<tr><td>
+
+[reset()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+重置本地属性为画布当前状态
+
+</td></tr>
+<tr><td>
+
+[setState\_FillColor(fillColor)](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：填充颜色
+
+</td></tr>
+<tr><td>
+
+[setState\_Layer(layer)](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：图层
+
+</td></tr>
+<tr><td>
+
+[setState\_PrimitiveLock(primitiveLock)](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：是否锁定
+
+</td></tr>
+<tr><td>
+
+[setState\_X(x)](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：中心点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[setState\_Y(y)](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+设置属性状态：中心点 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[toAsync()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+切换为异步模式
+
+</td></tr>
+<tr><td>
+
+[toSync()](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+</td><td>
+
+</td><td>
+
+切换为同步模式
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### done
+
+# IPNL\_PrimitiveAuxiliaryPoint.done() method
+
+将本地属性同步到画布
+
+## Signature
+
+```typescript
+function done(): Promise<IPNL_PrimitiveAuxiliaryPoint>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)<!-- -->&gt;
+
+图元对象
+
+### getstate_fillcolor
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_FillColor() method
+
+获取属性状态：填充颜色
+
+## Signature
+
+```typescript
+function getState_FillColor(): string | undefined;
+```
+
+## Returns
+
+string \| undefined
+
+填充颜色，未设置返回 `undefined`
+
+### getstate_layer
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_Layer() method
+
+获取属性状态：图层
+
+## Signature
+
+```typescript
+function getState_Layer(): EPNL_LayerId | undefined;
+```
+
+## Returns
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md) \| undefined
+
+图层 ID
+
+### getstate_primitiveid
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_PrimitiveId() method
+
+获取属性状态：图元 ID
+
+## Signature
+
+```typescript
+function getState_PrimitiveId(): string;
+```
+
+## Returns
+
+string
+
+图元 ID
+
+### getstate_primitivelock
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_PrimitiveLock() method
+
+获取属性状态：是否锁定
+
+## Signature
+
+```typescript
+function getState_PrimitiveLock(): boolean;
+```
+
+## Returns
+
+boolean
+
+是否锁定
+
+### getstate_primitivetype
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_PrimitiveType() method
+
+获取属性状态：图元类型
+
+## Signature
+
+```typescript
+function getState_PrimitiveType(): EPNL_PrimitiveType;
+```
+
+## Returns
+
+[EPNL\_PrimitiveType](../enums/EPNL_PrimitiveType.md)
+
+图元类型
+
+### getstate_x
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_X() method
+
+获取属性状态：中心点 X 坐标
+
+## Signature
+
+```typescript
+function getState_X(): number;
+```
+
+## Returns
+
+number
+
+中心点 X 坐标（px）
+
+### getstate_y
+
+# IPNL\_PrimitiveAuxiliaryPoint.getState\_Y() method
+
+获取属性状态：中心点 Y 坐标
+
+## Signature
+
+```typescript
+function getState_Y(): number;
+```
+
+## Returns
+
+number
+
+中心点 Y 坐标（px，向上为正）
+
+### isasync
+
+# IPNL\_PrimitiveAuxiliaryPoint.isAsync() method
+
+是否为异步模式
+
+## Signature
+
+```typescript
+function isAsync(): boolean;
+```
+
+## Returns
+
+boolean
+
+异步模式返回 `true`
+
+### reset
+
+# IPNL\_PrimitiveAuxiliaryPoint.reset() method
+
+重置本地属性为画布当前状态
+
+## Signature
+
+```typescript
+function reset(): Promise<IPNL_PrimitiveAuxiliaryPoint>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)<!-- -->&gt;
+
+图元对象
+
+### setstate_fillcolor
+
+# IPNL\_PrimitiveAuxiliaryPoint.setState\_FillColor() method
+
+设置属性状态：填充颜色
+
+## Signature
+
+```typescript
+function setState_FillColor(fillColor?: string): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+fillColor
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 填充颜色
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### setstate_layer
+
+# IPNL\_PrimitiveAuxiliaryPoint.setState\_Layer() method
+
+设置属性状态：图层
+
+## Signature
+
+```typescript
+function setState_Layer(layer?: EPNL_LayerId): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+_(Optional)_ 图层 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### setstate_primitivelock
+
+# IPNL\_PrimitiveAuxiliaryPoint.setState\_PrimitiveLock() method
+
+设置属性状态：是否锁定
+
+## Signature
+
+```typescript
+function setState_PrimitiveLock(primitiveLock: boolean): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否锁定
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### setstate_x
+
+# IPNL\_PrimitiveAuxiliaryPoint.setState\_X() method
+
+设置属性状态：中心点 X 坐标
+
+## Signature
+
+```typescript
+function setState_X(x: number): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 X 坐标（px）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### setstate_y
+
+# IPNL\_PrimitiveAuxiliaryPoint.setState\_Y() method
+
+设置属性状态：中心点 Y 坐标
+
+## Signature
+
+```typescript
+function setState_Y(y: number): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### toasync
+
+# IPNL\_PrimitiveAuxiliaryPoint.toAsync() method
+
+切换为异步模式
+
+## Signature
+
+```typescript
+function toAsync(): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+### tosync
+
+# IPNL\_PrimitiveAuxiliaryPoint.toSync() method
+
+切换为同步模式
+
+## Signature
+
+```typescript
+function toSync(): IPNL_PrimitiveAuxiliaryPoint;
+```
+
+## Returns
+
+[IPNL\_PrimitiveAuxiliaryPoint](./IPNL_PrimitiveAuxiliaryPoint.md)
+
+图元对象
+
+## Remarks
+
+切换前会把本地未提交的修改一次性提交到画布

@@ -1,1 +1,15 @@
-IyBUTUJvYXJkIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJNRVRBIiwidGlja2V0IjozLCJpZCI6Ik1FVEEifXx8eyJ0aXRsZSI6IkJvYXJkMSIsInpJbmRleCI6MX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBCT0FSRCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9CT0FSRC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0JPQVJEL21ldGEubWQpCgo=
+# TMBoard 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":3,"id":"META"}||{"title":"Board1","zIndex":1}
+```
+
+## 返回文档
+
+- [返回 BOARD 汇总](../../documents/BOARD.md)
+- [查看图元定义](../../primitives/BOARD/meta.md)
+

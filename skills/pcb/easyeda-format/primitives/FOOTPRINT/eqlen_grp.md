@@ -1,1 +1,45 @@
-IyBURVFMZW5HcnAKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgrnrYnplb/nu4QKCuetiemVv+WIhuaekOeahCoq5YiG57uE5Y2V5L2NKirvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiRVFMRU5fR1JQImDvvInvvJrmioroi6XlubIqKuWvueeEiuebmCoq5aOw5piO5Li6CuOAjOi1sOe6v+mVv+W6puimgeebuOetieOAjeeahOS4gOe7hO+8jOW4g+e6v+aXtuaNruatpOWBmumVv+W6puWMuemFjeOAggoK6YWN5a+55YWz57O75YWo5ZyoIGBwYWRzYCDph4zvvIwqKuavj+mhueaYr+S4gOWvuSoq54SK55uY77yM55SoIGDkvY3lj7c657yW5Y+3YCDkuablhpnjgIIKCuKaoO+4jyDlroMqKuS4jeaYr+eUu+W4g+S4iueahOWbvuW9oioq77yI5rKh5pyJ5bGC44CB5Z2Q5qCH6L+Z5Lqb5a2X5q6177yJ77yM5Y+q5piv5LiA5Lu9562J6ZW/5YWz57O755qE55m76K6w6KGo44CCCgppZCDnlLHnvJbovpHlmajnlJ/miJDvvIjpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277yJ77yM5b2i5oCB6KeBIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG5hbWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDnrYnplb/nu4TlkI3np7AgfAp8IHNvcnQgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmjpLluo8gfAp8IHBhZHMgfCBgW3N0cmluZywgc3RyaW5nXVtdYCB8IOKckyB8IC0gfCDnhIrnm5jlr7nmlbDnu4TvvJoqKuavj+mhueaYr+OAjOS4gOWvueOAjeeEiuebmCoq77yI5LiN5piv5Y2V5Liq54SK55uY77yJ77yM5Lik5Liq5Liy5p6E5oiQ6L+Z5LiA5a+5562J6ZW/5YWz57O755qE5Lik56uv44CCIOavj+S4quS4sueahOagvOW8j+aYryAqKmDkvY3lj7c657yW5Y+3YCoq77yM5L6L77yaYFsiVTE6MSIsIlUyOjEiXWAg6KGo56S6IFUxIOeahCAxIOiEmuS4jiBVMiDnmoQgMSDohJrnrYnplb/jgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3RlcS1sZW4tZ3JwLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbmFtZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzb3J0YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhZHNgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3RlcS1sZW4tZ3JwLm1kKQoK
+# TEQLenGrp
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+等长组
+
+等长分析的**分组单位**，一行一条（`type:"EQLEN_GRP"`）：把若干**对焊盘**声明为
+「走线长度要相等」的一组，布线时据此做长度匹配。
+
+配对关系全在 `pads` 里，**每项是一对**焊盘，用 `位号:编号` 书写。
+
+⚠️ 它**不是画布上的图形**（没有层、坐标这些字段），只是一份等长关系的登记表。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| name | `string` | ✓ | - | 等长组名称 |
+| sort | `number` | ✓ | - | 排序 |
+| pads | `[string, string][]` | ✓ | - | 焊盘对数组：**每项是「一对」焊盘**（不是单个焊盘），两个串构成这一对等长关系的两端。 每个串的格式是 **`位号:编号`**，例：`["U1:1","U2:1"]` 表示 U1 的 1 脚与 U2 的 1 脚等长。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/teq-len-grp.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `name`: 必需字段 |
+| required | ERROR | `sort`: 必需字段 |
+| required | ERROR | `pads`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/teq-len-grp.md)
+

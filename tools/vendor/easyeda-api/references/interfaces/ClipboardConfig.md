@@ -1,1 +1,115 @@
-IyBDbGlwYm9hcmRDb25maWcgaW50ZXJmYWNlCgrliarotLTmnb/phY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgQ2xpcGJvYXJkQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltvbkNvcHk/XSguL0NsaXBib2FyZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooZGF0YTogW0NsaXBib2FyZENlbGxEYXRhXSguL0NsaXBib2FyZENlbGxEYXRhLm1kKTwhLS0gLS0+XFtcXVxbXF0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWkjeWItumAmuefpe+8iOazqOaEj++8muWkjeWItui1sOa1j+iniOWZqOWOn+eUn++8jOatpOWbnuiwg+S7heS9nOmAmuefpe+8jOS4jeaOpeeuoeWkjeWItu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uUGFzdGU/XSguL0NsaXBib2FyZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooZGF0YTogW0NsaXBib2FyZENlbGxEYXRhXSguL0NsaXBib2FyZENlbGxEYXRhLm1kKTwhLS0gLS0+XFtcXVxbXF0sIHRhcmdldENlbGw6IFtDZWxsQ29vcmRdKC4vQ2VsbENvb3JkLm1kKTwhLS0gLS0+KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnspjotLTpgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG9ydGN1dHM/XSguL0NsaXBib2FyZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBjb3B5Pzogc3RyaW5nOyBwYXN0ZT86IHN0cmluZzsgY3V0Pzogc3RyaW5nIFx9Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoh6rlrprkuYnlv6vmjbfplK4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgb25jb3B5CgojIENsaXBib2FyZENvbmZpZy5vbkNvcHkgcHJvcGVydHkKCuWkjeWItumAmuefpe+8iOazqOaEj++8muWkjeWItui1sOa1j+iniOWZqOWOn+eUn++8jOatpOWbnuiwg+S7heS9nOmAmuefpe+8jOS4jeaOpeeuoeWkjeWItu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ29weT86IChkYXRhOiBDbGlwYm9hcmRDZWxsRGF0YVtdW10pID0+IHZvaWQ7CmBgYAoKIyMjIG9ucGFzdGUKCiMgQ2xpcGJvYXJkQ29uZmlnLm9uUGFzdGUgcHJvcGVydHkKCueymOi0tOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uUGFzdGU/OiAoZGF0YTogQ2xpcGJvYXJkQ2VsbERhdGFbXVtdLCB0YXJnZXRDZWxsOiBDZWxsQ29vcmQpID0+IHZvaWQ7CmBgYAoKIyMjIHNob3J0Y3V0cwoKIyBDbGlwYm9hcmRDb25maWcuc2hvcnRjdXRzIHByb3BlcnR5Cgroh6rlrprkuYnlv6vmjbfplK4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaG9ydGN1dHM/OiB7IGNvcHk/OiBzdHJpbmc7IHBhc3RlPzogc3RyaW5nOyBjdXQ/OiBzdHJpbmcgfTsKYGBgCg==
+# ClipboardConfig interface
+
+剪贴板配置
+
+## Signature
+
+```typescript
+interface ClipboardConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[onCopy?](./ClipboardConfig.md)
+
+</td><td>
+
+</td><td>
+
+(data: [ClipboardCellData](./ClipboardCellData.md)<!-- -->\[\]\[\]) =&gt; void
+
+</td><td>
+
+_(Optional)_ 复制通知（注意：复制走浏览器原生，此回调仅作通知，不接管复制）
+
+</td></tr>
+<tr><td>
+
+[onPaste?](./ClipboardConfig.md)
+
+</td><td>
+
+</td><td>
+
+(data: [ClipboardCellData](./ClipboardCellData.md)<!-- -->\[\]\[\], targetCell: [CellCoord](./CellCoord.md)<!-- -->) =&gt; void
+
+</td><td>
+
+_(Optional)_ 粘贴通知
+
+</td></tr>
+<tr><td>
+
+[shortcuts?](./ClipboardConfig.md)
+
+</td><td>
+
+</td><td>
+
+\{ copy?: string; paste?: string; cut?: string \}
+
+</td><td>
+
+_(Optional)_ 自定义快捷键
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### oncopy
+
+# ClipboardConfig.onCopy property
+
+复制通知（注意：复制走浏览器原生，此回调仅作通知，不接管复制）
+
+## Signature
+
+```typescript
+onCopy?: (data: ClipboardCellData[][]) => void;
+```
+
+### onpaste
+
+# ClipboardConfig.onPaste property
+
+粘贴通知
+
+## Signature
+
+```typescript
+onPaste?: (data: ClipboardCellData[][], targetCell: CellCoord) => void;
+```
+
+### shortcuts
+
+# ClipboardConfig.shortcuts property
+
+自定义快捷键
+
+## Signature
+
+```typescript
+shortcuts?: { copy?: string; paste?: string; cut?: string };
+```

@@ -1,1 +1,277 @@
-IyBJTElCXF9QYW5lbExpYnJhcnlTZWFyY2hJdGVtIGludGVyZmFjZQoKU2VhcmNoZWQgcGFuZWwgbGlicmFyeSBwcm9wZXJ0aWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYXNjcmlwdGlvbl0oLi9JTElCX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk93bmVyc2hpcAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NsYXNzaWZpY2F0aW9uP10oLi9JTElCX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0NsYXNzaWZpY2F0aW9uSW5kZXhdKC4vSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4Lm1kKSBcfCBBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDbGFzc2lmaWNhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rlc2NyaXB0aW9uP10oLi9JTElCX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xhc3RNb2RpZmllZEJ5XSguL0lMSUJfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTGFzdCBtb2RpZmllcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JTElCX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClBhbmVsIGxpYnJhcnkgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29yZGluYWxdKC4vSUxJQl9QYW5lbExpYnJhcnlTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpTb3J0aW5nCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXBkYXRlVGltZXN0YW1wXSguL0lMSUJfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKVXBkYXRlIHRpbWVzdGFtcAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl9QYW5lbExpYnJhcnlTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQYW5lbCBsaWJyYXJ5IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYXNjcmlwdGlvbgoKIyBJTElCXF9QYW5lbExpYnJhcnlTZWFyY2hJdGVtLmFzY3JpcHRpb24gcHJvcGVydHkKCk93bmVyc2hpcAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFzY3JpcHRpb246IHN0cmluZzsKYGBgCgojIyMgY2xhc3NpZmljYXRpb24KCiMgSUxJQlxfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbS5jbGFzc2lmaWNhdGlvbiBwcm9wZXJ0eQoKQ2xhc3NpZmljYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzc2lmaWNhdGlvbj86IElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCB8IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElMSUJcX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0uZGVzY3JpcHRpb24gcHJvcGVydHkKCkRlc2NyaXB0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzY3JpcHRpb24/OiBzdHJpbmc7CmBgYAoKIyMjIGxhc3Rtb2RpZmllZGJ5CgojIElMSUJcX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubGFzdE1vZGlmaWVkQnkgcHJvcGVydHkKCkxhc3QgbW9kaWZpZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0TW9kaWZpZWRCeTogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJTElCXF9QYW5lbExpYnJhcnlTZWFyY2hJdGVtLmxpYnJhcnlVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBsaWJyYXJ5IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ubmFtZSBwcm9wZXJ0eQoKUGFuZWwgbGlicmFyeSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBvcmRpbmFsCgojIElMSUJcX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0ub3JkaW5hbCBwcm9wZXJ0eQoKU29ydGluZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9yZGluYWw6IG51bWJlcjsKYGBgCgojIyMgdXBkYXRldGltZXN0YW1wCgojIElMSUJcX1BhbmVsTGlicmFyeVNlYXJjaEl0ZW0udXBkYXRlVGltZXN0YW1wIHByb3BlcnR5CgpVcGRhdGUgdGltZXN0YW1wCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXBkYXRlVGltZXN0YW1wOiBudW1iZXI7CmBgYAoKIyMjIHV1aWQKCiMgSUxJQlxfUGFuZWxMaWJyYXJ5U2VhcmNoSXRlbS51dWlkIHByb3BlcnR5CgpQYW5lbCBsaWJyYXJ5IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_PanelLibrarySearchItem interface
+
+Searched panel library properties
+
+## Signature
+
+```typescript
+interface ILIB_PanelLibrarySearchItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[ascription](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Ownership
+
+</td></tr>
+<tr><td>
+
+[classification?](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[lastModifiedBy](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Last modifier
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Panel library name
+
+</td></tr>
+<tr><td>
+
+[ordinal](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Sorting
+
+</td></tr>
+<tr><td>
+
+[updateTimestamp](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Update timestamp
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_PanelLibrarySearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Panel library UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### ascription
+
+# ILIB\_PanelLibrarySearchItem.ascription property
+
+Ownership
+
+## Signature
+
+```typescript
+ascription: string;
+```
+
+### classification
+
+# ILIB\_PanelLibrarySearchItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_PanelLibrarySearchItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### lastmodifiedby
+
+# ILIB\_PanelLibrarySearchItem.lastModifiedBy property
+
+Last modifier
+
+## Signature
+
+```typescript
+lastModifiedBy: string;
+```
+
+### libraryuuid
+
+# ILIB\_PanelLibrarySearchItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_PanelLibrarySearchItem.name property
+
+Panel library name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### ordinal
+
+# ILIB\_PanelLibrarySearchItem.ordinal property
+
+Sorting
+
+## Signature
+
+```typescript
+ordinal: number;
+```
+
+### updatetimestamp
+
+# ILIB\_PanelLibrarySearchItem.updateTimestamp property
+
+Update timestamp
+
+## Signature
+
+```typescript
+updateTimestamp: number;
+```
+
+### uuid
+
+# ILIB\_PanelLibrarySearchItem.uuid property
+
+Panel library UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

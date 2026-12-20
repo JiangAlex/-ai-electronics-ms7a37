@@ -1,1 +1,549 @@
-IyBQQ0JcX1JpZ2h0Q2xpY2tNZW51IGNsYXNzCgpQQ0IgLyDlj7PplK7oj5zljZXnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQQ0JfUmlnaHRDbGlja01lbnUKYGBgCgojIyBSZW1hcmtzCgrnlKjkuo7lnKggUENCIOeUu+W4g+eahOWQhOWkhOWPs+mUruiPnOWNleS4reaPkuWFpeOAgeS/ruaUueOAgeWIoOmZpOiPnOWNlemhuQoK5pys57G75Y+q6IO95pON5L2cIFBDQiDnlLvluIPlhoXnmoTlj7PplK7oj5zljZXvvJtFREEg5qGG5p626Ieq6Lqr55qE5Y+z6ZSu6I+c5Y2V6K+35L2/55SoIGBlZGEuc3lzX1JpZ2h0Q2xpY2tNZW51YDwhLS0gLS0+77yM5Y6f55CG5Zu+55S75biD6K+35L2/55SoIGBlZGEuc2NoX1JpZ2h0Q2xpY2tNZW51YAoK6I+c5Y2V6aG557uT5p6E5aSN55SoIFtJU1lTXF9SaWdodENsaWNrTWVudUl0ZW1dKC4uL2ludGVyZmFjZXMvSVNZU19SaWdodENsaWNrTWVudUl0ZW0ubWQpPCEtLSAtLT7vvIzkuInlpITlj7PplK7oj5zljZXor63kuYnkuIDoh7QKCuaJgOacieaWueazleWdh+mcgOimgeS9v+eUqOiAheWQr+eUqOaJqeWxleeahOWklumDqOS6pOS6kuadg+mZkO+8jOWmguiLpeacquWQr+eUqOWwhuWni+e7iCBgdGhyb3cgRXJyb3JgCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0TWVudSh0YXJnZXQpXSguL1BDQl9SaWdodENsaWNrTWVudS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W5Y+z6ZSu6I+c5Y2VCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5zZXJ0TWVudUl0ZW0odGFyZ2V0LCBtZW51SXRlbSwgcG9zaXRpb24pXSguL1BDQl9SaWdodENsaWNrTWVudS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5o+S5YWl6I+c5Y2V6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtb3ZlTWVudUl0ZW0odGFyZ2V0LCBtZW51SXRlbUlkKV0oLi9QQ0JfUmlnaHRDbGlja01lbnUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOWIoOmZpOiPnOWNlemhuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlcGxhY2VNZW51KHRhcmdldCwgbWVudUl0ZW1zKV0oLi9QQ0JfUmlnaHRDbGlja01lbnUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOWujOWFqOimhuebluWPs+mUruiPnOWNlQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jlc2V0TWVudSh0YXJnZXQpXSguL1BDQl9SaWdodENsaWNrTWVudS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5oGi5aSN6buY6K6k5Y+z6ZSu6I+c5Y2VCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXBkYXRlTWVudUl0ZW0odGFyZ2V0LCBtZW51SXRlbUlkLCBwYXRjaCldKC4vUENCX1JpZ2h0Q2xpY2tNZW51Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDkv67mlLnoj5zljZXpobkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGdldG1lbnUKCiMgUENCXF9SaWdodENsaWNrTWVudS5nZXRNZW51KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5blj7PplK7oj5zljZUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRNZW51KHRhcmdldDogRVBDQl9SaWdodENsaWNrTWVudVRhcmdldCk6IFByb21pc2U8QXJyYXk8SVNZU19SaWdodENsaWNrTWVudUl0ZW0gfCBudWxsPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRhcmdldAoKPC90ZD48dGQ+CgpbRVBDQlxfUmlnaHRDbGlja01lbnVUYXJnZXRdKC4uL2VudW1zL0VQQ0JfUmlnaHRDbGlja01lbnVUYXJnZXQubWQpCgo8L3RkPjx0ZD4KCuebruagh+WPs+mUruiPnOWNleS9jee9rgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJU1lTXF9SaWdodENsaWNrTWVudUl0ZW1dKC4uL2ludGVyZmFjZXMvSVNZU19SaWdodENsaWNrTWVudUl0ZW0ubWQpIFx8IG51bGwmZ3Q7Jmd0OwoK6K+l5L2N572u55qE5a6M5pW06I+c5Y2V6aG55YiX6KGo77yM5L2N572u5LiN5a2Y5Zyo5pe26L+U5Zue56m65pWw57uECgojIyBSZW1hcmtzCgrov5Tlm57mjIflrprkvY3nva7lvZPliY3lrozmlbTnmoTlj7PplK7oj5zljZXvvIzljIXlkKsgRURBIOWGhee9ruiPnOWNlemhueS4juWFtuWug+aJqeWxleaPkuWFpeeahOiPnOWNlemhuQoK6L+U5Zue55qE6I+c5Y2V6aG55Z2H5Li65a6M5pW05pWw5o2u77ya5YaF572u6I+c5Y2V6aG55Lya5bim5pyJ5YW25Y6f5aeL5qCH6aKY44CB5Zu+5qCH44CB5b+r5o236ZSu5LiO5Yqo5L2c77yM5omp5bGV5Y+v5Lul5o2u5q2k5Yaz5a6a5oqK5paw6I+c5Y2V6aG55o+S5Yiw5ZOq5Liq5YaF572u6I+c5Y2V6aG55LmL5YmN5oiW5LmL5ZCOCgrmlbDnu4TkuK3nmoQgYG51bGxgIOS7o+ihqOS4gOadoeWIhumalOespgoK5pys5o6l5Y+j6ZyA6KaB5L2/55So6ICF5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQ77yM5aaC6Iul5pyq5ZCv55So5bCG5aeL57uIIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NQoKIyMjIGluc2VydG1lbnVpdGVtCgojIFBDQlxfUmlnaHRDbGlja01lbnUuaW5zZXJ0TWVudUl0ZW0oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaPkuWFpeiPnOWNlemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGluc2VydE1lbnVJdGVtKAoJdGFyZ2V0OiBFUENCX1JpZ2h0Q2xpY2tNZW51VGFyZ2V0LAoJbWVudUl0ZW06IElTWVNfUmlnaHRDbGlja01lbnVJdGVtLAoJcG9zaXRpb246IElTWVNfUmlnaHRDbGlja01lbnVJdGVtUG9zaXRpb24sCik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRhcmdldAoKPC90ZD48dGQ+CgpbRVBDQlxfUmlnaHRDbGlja01lbnVUYXJnZXRdKC4uL2VudW1zL0VQQ0JfUmlnaHRDbGlja01lbnVUYXJnZXQubWQpCgo8L3RkPjx0ZD4KCuebruagh+WPs+mUruiPnOWNleS9jee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbWVudUl0ZW0KCjwvdGQ+PHRkPgoKW0lTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbV0oLi4vaW50ZXJmYWNlcy9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoK5b6F5o+S5YWl55qE6I+c5Y2V6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpwb3NpdGlvbgoKPC90ZD48dGQ+CgpbSVNZU1xfUmlnaHRDbGlja01lbnVJdGVtUG9zaXRpb25dKC4uL2ludGVyZmFjZXMvSVNZU19SaWdodENsaWNrTWVudUl0ZW1Qb3NpdGlvbi5tZCkKCjwvdGQ+PHRkPgoK5o+S5YWl5L2N572uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCuaYr+WQpuaPkuWFpeaIkOWKnwoKIyMgUmVtYXJrcwoK5Zyo5oyH5a6a5L2N572u55qE5Y+z6ZSu6I+c5Y2V5Lit5o+S5YWl5LiA5Liq6I+c5Y2V6aG577yM5Y6f5pyJ6I+c5Y2V6aG55L+d5oyB5LiN5Y+YCgroi6UgYGlkYCDkuI7or6Xoj5zljZXlhoXlt7LmnInoj5zljZXpobnph43lpI3vvIzliJnmj5LlhaXlpLHotKXlubbov5Tlm54gYGZhbHNlYAoK5paw6I+c5Y2V6aG555qEIElEIOS8muiiq+iHquWKqOWKoOS4iuaJqeWxlSBVVUlEIOWJjee8gO+8jOmBv+WFjeS4juWFtuWug+aJqeWxleWGsueqgQoK5pys5o6l5Y+j6ZyA6KaB5L2/55So6ICF5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQ77yM5aaC6Iul5pyq5ZCv55So5bCG5aeL57uIIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NQoKIyMjIHJlbW92ZW1lbnVpdGVtCgojIFBDQlxfUmlnaHRDbGlja01lbnUucmVtb3ZlTWVudUl0ZW0oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWIoOmZpOiPnOWNlemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZU1lbnVJdGVtKHRhcmdldDogRVBDQl9SaWdodENsaWNrTWVudVRhcmdldCwgbWVudUl0ZW1JZDogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdGFyZ2V0Cgo8L3RkPjx0ZD4KCltFUENCXF9SaWdodENsaWNrTWVudVRhcmdldF0oLi4vZW51bXMvRVBDQl9SaWdodENsaWNrTWVudVRhcmdldC5tZCkKCjwvdGQ+PHRkPgoK55uu5qCH5Y+z6ZSu6I+c5Y2V5L2N572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgptZW51SXRlbUlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvoXliKDpmaTnmoToj5zljZXpobkgSUTvvJrlhoXnva7pobnkvKDlhbYgSUTvvJvmnKzmianlsZXmj5LlhaXnmoTpobnkvKDmj5LlhaXml7bnmoTljp/lp4sgSUTvvIjoh6rliqjlrprkvY3vvInmiJYgZ2V0TWVudSDov5Tlm57nmoTluKbliY3nvIAgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5piv5ZCm5Yig6Zmk5oiQ5Yqf77yM6I+c5Y2V6aG55LiN5a2Y5Zyo5pe26L+U5ZueIGBmYWxzZWAKCiMjIFJlbWFya3MKCuS7juaMh+WumuS9jee9rueahOWPs+mUruiPnOWNleS4reenu+mZpOS4gOS4quiPnOWNlemhue+8jOWFtuWtkOiPnOWNlemhueS4gOWQjOenu+mZpAoK5pei6IO95Yig6Zmk5omp5bGV6Ieq5bex5o+S5YWl55qE6I+c5Y2V6aG577yM5Lmf6IO95Yig6ZmkIEVEQSDlhoXnva7oj5zljZXpobkKCuacrOaOpeWPo+mcgOimgeS9v+eUqOiAheWQr+eUqOaJqeWxleeahOWklumDqOS6pOS6kuadg+mZkO+8jOWmguiLpeacquWQr+eUqOWwhuWni+e7iCBgdGhyb3cgRXJyb3JgIEFERCBzaW5jZSBFREEgdjUKCiMjIyByZXBsYWNlbWVudQoKIyBQQ0JcX1JpZ2h0Q2xpY2tNZW51LnJlcGxhY2VNZW51KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlrozlhajopobnm5blj7PplK7oj5zljZUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXBsYWNlTWVudSgKCXRhcmdldDogRVBDQl9SaWdodENsaWNrTWVudVRhcmdldCwKCW1lbnVJdGVtczogQXJyYXk8SVNZU19SaWdodENsaWNrTWVudUl0ZW0gfCBudWxsPiwKKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdGFyZ2V0Cgo8L3RkPjx0ZD4KCltFUENCXF9SaWdodENsaWNrTWVudVRhcmdldF0oLi4vZW51bXMvRVBDQl9SaWdodENsaWNrTWVudVRhcmdldC5tZCkKCjwvdGQ+PHRkPgoK55uu5qCH5Y+z6ZSu6I+c5Y2V5L2N572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgptZW51SXRlbXMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbV0oLi4vaW50ZXJmYWNlcy9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCkgXHwgbnVsbCZndDsKCjwvdGQ+PHRkPgoK5pu/5o2i5ZCO55qE5a6M5pW06I+c5Y2V6aG55YiX6KGo77yMYG51bGxgIOS7o+ihqOWIhumalOespgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgrmmK/lkKbopobnm5bmiJDlip8KCiMjIFJlbWFya3MKCueUqOS8oOWFpeeahOiPnOWNlemhueWIl+ihqOaVtOS9k+abv+aNouaMh+WumuS9jee9rueahOWPs+mUruiPnOWNle+8jOWOn+acieiPnOWNlemhueWFqOmDqOS4ouW8gwoK6Iul5biM5pyb5L+d55WZ5p+Q5Liq5YaF572u6I+c5Y2V6aG577yM5Zyo5YiX6KGo5Lit5Lyg5YWl5Y+q5bimIGBpZGAg55qE6I+c5Y2V6aG55Y2z5Y+v77yM5YW25Y6f5aeL5qCH6aKY44CB5Zu+5qCH44CB5b+r5o236ZSu5LiO5Yqo5L2c5Lya5L+d5oyB5LiN5Y+YCgrmlbDnu4TkuK3nmoQgYG51bGxgIOS7o+ihqOS4gOadoeWIhumalOespgoK5pys5o6l5Y+j6ZyA6KaB5L2/55So6ICF5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQ77yM5aaC6Iul5pyq5ZCv55So5bCG5aeL57uIIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NQoKIyMjIHJlc2V0bWVudQoKIyBQQ0JcX1JpZ2h0Q2xpY2tNZW51LnJlc2V0TWVudSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5oGi5aSN6buY6K6k5Y+z6ZSu6I+c5Y2VCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcmVzZXRNZW51KHRhcmdldDogRVBDQl9SaWdodENsaWNrTWVudVRhcmdldCk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRhcmdldAoKPC90ZD48dGQ+CgpbRVBDQlxfUmlnaHRDbGlja01lbnVUYXJnZXRdKC4uL2VudW1zL0VQQ0JfUmlnaHRDbGlja01lbnVUYXJnZXQubWQpCgo8L3RkPjx0ZD4KCuebruagh+WPs+mUruiPnOWNleS9jee9rgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgrmmK/lkKbmgaLlpI3miJDlip8KCiMjIFJlbWFya3MKCuaSpOmUgOacrOaJqeWxleWvueaMh+WumuS9jee9ruWPs+mUruiPnOWNleeahOWFqOmDqOaUueWKqO+8jOaBouWkjeWIsCBQQ0Ig6buY6K6k6I+c5Y2V77yb5YW25a6D5omp5bGV55qE5pS55Yqo5LiN5Y+X5b2x5ZONCgrmnKzmjqXlj6PpnIDopoHkvb/nlKjogIXlkK/nlKjmianlsZXnmoTlpJbpg6jkuqTkupLmnYPpmZDvvIzlpoLoi6XmnKrlkK/nlKjlsIblp4vnu4ggYHRocm93IEVycm9yYCBBREQgc2luY2UgRURBIHY1CgojIyMgdXBkYXRlbWVudWl0ZW0KCiMgUENCXF9SaWdodENsaWNrTWVudS51cGRhdGVNZW51SXRlbSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5L+u5pS56I+c5Y2V6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gdXBkYXRlTWVudUl0ZW0oCgl0YXJnZXQ6IEVQQ0JfUmlnaHRDbGlja01lbnVUYXJnZXQsCgltZW51SXRlbUlkOiBzdHJpbmcsCglwYXRjaDogUGFydGlhbDxPbWl0PElTWVNfUmlnaHRDbGlja01lbnVJdGVtLCAnaWQnPj4sCik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRhcmdldAoKPC90ZD48dGQ+CgpbRVBDQlxfUmlnaHRDbGlja01lbnVUYXJnZXRdKC4uL2VudW1zL0VQQ0JfUmlnaHRDbGlja01lbnVUYXJnZXQubWQpCgo8L3RkPjx0ZD4KCuebruagh+WPs+mUruiPnOWNleS9jee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbWVudUl0ZW1JZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5b6F5L+u5pS555qE6I+c5Y2V6aG5IElE77ya5YaF572u6aG55Lyg5YW2IElE77yb5pys5omp5bGV5o+S5YWl55qE6aG55Lyg5o+S5YWl5pe255qE5Y6f5aeLIElE77yI6Ieq5Yqo5a6a5L2N77yJ5oiWIGdldE1lbnUg6L+U5Zue55qE5bim5YmN57yAIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwYXRjaAoKPC90ZD48dGQ+CgpQYXJ0aWFsJmx0O09taXQmbHQ7W0lTWVNcX1JpZ2h0Q2xpY2tNZW51SXRlbV0oLi4vaW50ZXJmYWNlcy9JU1lTX1JpZ2h0Q2xpY2tNZW51SXRlbS5tZCk8IS0tIC0tPiwgJ2lkJyZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCumcgOimgeS/ruaUueeahOWxnuaAp++8jOacquS8oOWFpeeahOWxnuaAp+S/neaMgeS4jeWPmAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgrmmK/lkKbkv67mlLnmiJDlip/vvIzoj5zljZXpobnkuI3lrZjlnKjml7bov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK5L+u5pS55oyH5a6a5L2N572u5Y+z6ZSu6I+c5Y2V5Lit5p+Q5Liq6I+c5Y2V6aG555qE6YOo5YiG5bGe5oCn77yM5pyq5Lyg5YWl55qE5bGe5oCn5L+d5oyB5Y6f5YC8Cgrml6Log73kv67mlLnmianlsZXoh6rlt7Hmj5LlhaXnmoToj5zljZXpobnvvIzkuZ/og73kv67mlLkgRURBIOWGhee9ruiPnOWNlemhue+8m+S/ruaUueWGhee9ruiPnOWNlemhueaXtuS7heW9seWTjeaYvuekuuS4juWPr+eUqOaAp++8jOS4jeS8muaUueWPmOWFtuWOn+acieWKqOS9nAoK6I+c5Y2V6aG5IElEIOS4jeWFgeiuuOS/ruaUue+8jOiLpSBgcGF0Y2hgIOWGheWMheWQqyBgaWRgIOWwhuiiq+W/veeVpQoK5pys5o6l5Y+j6ZyA6KaB5L2/55So6ICF5ZCv55So5omp5bGV55qE5aSW6YOo5Lqk5LqS5p2D6ZmQ77yM5aaC6Iul5pyq5ZCv55So5bCG5aeL57uIIGB0aHJvdyBFcnJvcmAgQUREIHNpbmNlIEVEQSB2NQo=
+# PCB\_RightClickMenu class
+
+PCB / 右键菜单类
+
+## Signature
+
+```typescript
+class PCB_RightClickMenu
+```
+
+## Remarks
+
+用于在 PCB 画布的各处右键菜单中插入、修改、删除菜单项
+
+本类只能操作 PCB 画布内的右键菜单；EDA 框架自身的右键菜单请使用 `eda.sys_RightClickMenu`<!-- -->，原理图画布请使用 `eda.sch_RightClickMenu`
+
+菜单项结构复用 [ISYS\_RightClickMenuItem](../interfaces/ISYS_RightClickMenuItem.md)<!-- -->，三处右键菜单语义一致
+
+所有方法均需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error`
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getMenu(target)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取右键菜单
+
+</td></tr>
+<tr><td>
+
+[insertMenuItem(target, menuItem, position)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 插入菜单项
+
+</td></tr>
+<tr><td>
+
+[removeMenuItem(target, menuItemId)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 删除菜单项
+
+</td></tr>
+<tr><td>
+
+[replaceMenu(target, menuItems)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 完全覆盖右键菜单
+
+</td></tr>
+<tr><td>
+
+[resetMenu(target)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 恢复默认右键菜单
+
+</td></tr>
+<tr><td>
+
+[updateMenuItem(target, menuItemId, patch)](./PCB_RightClickMenu.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改菜单项
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getmenu
+
+# PCB\_RightClickMenu.getMenu() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取右键菜单
+
+## Signature
+
+```typescript
+function getMenu(target: EPCB_RightClickMenuTarget): Promise<Array<ISYS_RightClickMenuItem | null>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISYS\_RightClickMenuItem](../interfaces/ISYS_RightClickMenuItem.md) \| null&gt;&gt;
+
+该位置的完整菜单项列表，位置不存在时返回空数组
+
+## Remarks
+
+返回指定位置当前完整的右键菜单，包含 EDA 内置菜单项与其它扩展插入的菜单项
+
+返回的菜单项均为完整数据：内置菜单项会带有其原始标题、图标、快捷键与动作，扩展可以据此决定把新菜单项插到哪个内置菜单项之前或之后
+
+数组中的 `null` 代表一条分隔符
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5
+
+### insertmenuitem
+
+# PCB\_RightClickMenu.insertMenuItem() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+插入菜单项
+
+## Signature
+
+```typescript
+function insertMenuItem(
+	target: EPCB_RightClickMenuTarget,
+	menuItem: ISYS_RightClickMenuItem,
+	position: ISYS_RightClickMenuItemPosition,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+<tr><td>
+
+menuItem
+
+</td><td>
+
+[ISYS\_RightClickMenuItem](../interfaces/ISYS_RightClickMenuItem.md)
+
+</td><td>
+
+待插入的菜单项
+
+</td></tr>
+<tr><td>
+
+position
+
+</td><td>
+
+[ISYS\_RightClickMenuItemPosition](../interfaces/ISYS_RightClickMenuItemPosition.md)
+
+</td><td>
+
+插入位置
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否插入成功
+
+## Remarks
+
+在指定位置的右键菜单中插入一个菜单项，原有菜单项保持不变
+
+若 `id` 与该菜单内已有菜单项重复，则插入失败并返回 `false`
+
+新菜单项的 ID 会被自动加上扩展 UUID 前缀，避免与其它扩展冲突
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5
+
+### removemenuitem
+
+# PCB\_RightClickMenu.removeMenuItem() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+删除菜单项
+
+## Signature
+
+```typescript
+function removeMenuItem(target: EPCB_RightClickMenuTarget, menuItemId: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+<tr><td>
+
+menuItemId
+
+</td><td>
+
+string
+
+</td><td>
+
+待删除的菜单项 ID：内置项传其 ID；本扩展插入的项传插入时的原始 ID（自动定位）或 getMenu 返回的带前缀 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否删除成功，菜单项不存在时返回 `false`
+
+## Remarks
+
+从指定位置的右键菜单中移除一个菜单项，其子菜单项一同移除
+
+既能删除扩展自己插入的菜单项，也能删除 EDA 内置菜单项
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5
+
+### replacemenu
+
+# PCB\_RightClickMenu.replaceMenu() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+完全覆盖右键菜单
+
+## Signature
+
+```typescript
+function replaceMenu(
+	target: EPCB_RightClickMenuTarget,
+	menuItems: Array<ISYS_RightClickMenuItem | null>,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+<tr><td>
+
+menuItems
+
+</td><td>
+
+Array&lt;[ISYS\_RightClickMenuItem](../interfaces/ISYS_RightClickMenuItem.md) \| null&gt;
+
+</td><td>
+
+替换后的完整菜单项列表，`null` 代表分隔符
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否覆盖成功
+
+## Remarks
+
+用传入的菜单项列表整体替换指定位置的右键菜单，原有菜单项全部丢弃
+
+若希望保留某个内置菜单项，在列表中传入只带 `id` 的菜单项即可，其原始标题、图标、快捷键与动作会保持不变
+
+数组中的 `null` 代表一条分隔符
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5
+
+### resetmenu
+
+# PCB\_RightClickMenu.resetMenu() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+恢复默认右键菜单
+
+## Signature
+
+```typescript
+function resetMenu(target: EPCB_RightClickMenuTarget): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否恢复成功
+
+## Remarks
+
+撤销本扩展对指定位置右键菜单的全部改动，恢复到 PCB 默认菜单；其它扩展的改动不受影响
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5
+
+### updatemenuitem
+
+# PCB\_RightClickMenu.updateMenuItem() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改菜单项
+
+## Signature
+
+```typescript
+function updateMenuItem(
+	target: EPCB_RightClickMenuTarget,
+	menuItemId: string,
+	patch: Partial<Omit<ISYS_RightClickMenuItem, 'id'>>,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+target
+
+</td><td>
+
+[EPCB\_RightClickMenuTarget](../enums/EPCB_RightClickMenuTarget.md)
+
+</td><td>
+
+目标右键菜单位置
+
+</td></tr>
+<tr><td>
+
+menuItemId
+
+</td><td>
+
+string
+
+</td><td>
+
+待修改的菜单项 ID：内置项传其 ID；本扩展插入的项传插入时的原始 ID（自动定位）或 getMenu 返回的带前缀 ID
+
+</td></tr>
+<tr><td>
+
+patch
+
+</td><td>
+
+Partial&lt;Omit&lt;[ISYS\_RightClickMenuItem](../interfaces/ISYS_RightClickMenuItem.md)<!-- -->, 'id'&gt;&gt;
+
+</td><td>
+
+需要修改的属性，未传入的属性保持不变
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否修改成功，菜单项不存在时返回 `false`
+
+## Remarks
+
+修改指定位置右键菜单中某个菜单项的部分属性，未传入的属性保持原值
+
+既能修改扩展自己插入的菜单项，也能修改 EDA 内置菜单项；修改内置菜单项时仅影响显示与可用性，不会改变其原有动作
+
+菜单项 ID 不允许修改，若 `patch` 内包含 `id` 将被忽略
+
+本接口需要使用者启用扩展的外部交互权限，如若未启用将始终 `throw Error` ADD since EDA v5

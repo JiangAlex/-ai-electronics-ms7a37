@@ -1,1 +1,173 @@
-IyBJU1lTXF9Mb2dGaW5kQXR0ciBpbnRlcmZhY2UKCuaXpeW/l+afpeaJvumZhOWKoOWxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX0xvZ0ZpbmRBdHRyCmBgYAoKIyMgUmVtYXJrcwoK5pys57uT5p6E55qE5a2X5q616K+t5LmJ5pqC5peg5Luj56CB5L6n5Y+W6K+B77yM5o+P6L+w5LuF5oyJ5a2X5q615ZCN57uZ5Ye6CgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2lkP10oLi9JU1lTX0xvZ0ZpbmRBdHRyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYXRoP10oLi9JU1lTX0xvZ0ZpbmRBdHRyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6Lev5b6ECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiaWQ/XSguL0lTWVNfTG9nRmluZEF0dHIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQQ0IgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaGVldD9dKC4vSVNZU19Mb2dGaW5kQXR0ci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWbvumhtQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGU/XSguL0lTWVNfTG9nRmluZEF0dHIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaWQKCiMgSVNZU1xfTG9nRmluZEF0dHIuaWQgcHJvcGVydHkKCklECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ/OiBzdHJpbmc7CmBgYAoKIyMjIHBhdGgKCiMgSVNZU1xfTG9nRmluZEF0dHIucGF0aCBwcm9wZXJ0eQoK6Lev5b6ECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGF0aD86IHN0cmluZzsKYGBgCgojIyMgcGNiaWQKCiMgSVNZU1xfTG9nRmluZEF0dHIucGNiaWQgcHJvcGVydHkKClBDQiBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYmlkPzogc3RyaW5nOwpgYGAKCiMjIyBzaGVldAoKIyBJU1lTXF9Mb2dGaW5kQXR0ci5zaGVldCBwcm9wZXJ0eQoK5Zu+6aG1CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hlZXQ/OiBzdHJpbmc7CmBgYAoKIyMjIHR5cGUKCiMgSVNZU1xfTG9nRmluZEF0dHIudHlwZSBwcm9wZXJ0eQoK57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZT86IHN0cmluZzsKYGBgCg==
+# ISYS\_LogFindAttr interface
+
+日志查找附加属性
+
+## Signature
+
+```typescript
+interface ISYS_LogFindAttr
+```
+
+## Remarks
+
+本结构的字段语义暂无代码侧取证，描述仅按字段名给出
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[id?](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ ID
+
+</td></tr>
+<tr><td>
+
+[path?](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 路径
+
+</td></tr>
+<tr><td>
+
+[pcbid?](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ PCB ID
+
+</td></tr>
+<tr><td>
+
+[sheet?](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 图页
+
+</td></tr>
+<tr><td>
+
+[type?](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### id
+
+# ISYS\_LogFindAttr.id property
+
+ID
+
+## Signature
+
+```typescript
+id?: string;
+```
+
+### path
+
+# ISYS\_LogFindAttr.path property
+
+路径
+
+## Signature
+
+```typescript
+path?: string;
+```
+
+### pcbid
+
+# ISYS\_LogFindAttr.pcbid property
+
+PCB ID
+
+## Signature
+
+```typescript
+pcbid?: string;
+```
+
+### sheet
+
+# ISYS\_LogFindAttr.sheet property
+
+图页
+
+## Signature
+
+```typescript
+sheet?: string;
+```
+
+### type
+
+# ISYS\_LogFindAttr.type property
+
+类型
+
+## Signature
+
+```typescript
+type?: string;
+```

@@ -1,1 +1,52 @@
-IyDnrKwgMyDoqrLvvJpCT09UIC8gUkVTRVQg5oyJ6Y21CgrlhYjopIfnv5IgYGxlc3NvbjAwX3Rvb2xzLm1kYO+8iDAuMiDlkbzlj6vmoLzlvI/jgIEwLjYg5a6M5oiQ5qiZ5rqW44CBMC44IOWkseaVl+imj+WJh++8ieOAguesrCAx44CBMiDoqrLlt7LpgJrpgY7vvIxMRE8g6IiHIEZsYXNoIOWNgOWhiuS4jeimgeWLleOAggoKIyMgMy4xIOmAmeWhiumbu+i3r+WcqOWBmuS7gOm6vAoKLSAqKkJPT1TvvIhLZXky77yJKirvvJpHUElPMCDlubPmmYLnlLEgUjIwIDEwayDmi4nliLAgM1Yz77yI6auY6Zu75L2N77yJ44CC5oyJ5L2PIEtleTIg5oqKIEdQSU8wIOaLieWIsCBHTkTvvIzplovmqZ/mmYLlsLHpgLLlhaXkuIvovInmqKHlvI/jgIJDMjgg5piv6aCQ55WZ55qE5r++5rOi6Zu75a6577yM5a6Y5pa55qiZIE5D77yI5LiN5LiK5Lu277yJ77yM5L2G5Y6f55CG5ZyW5LiK5pyJ55Wr44CB5pyJ5o6l57ea44CCCi0gKipSRVNFVO+8iEtleTPvvIkqKu+8mkVTUDMyLVMzIOeahCBDSElQX1BV77yI57ay6Lev5ZCNIFJFU0VU77yJ55SxIFIyMSAxMGsg5ouJ5YiwIDNWM++8jEMzMCAxdUYg5o6l5Zyw5b2i5oiQIFJDIOW7tumBsu+8jOiuk+S4iumbu+W+jOaZmuS4gOm7nuaJjeaUvumWi+mHjee9ruOAguaMieS4iyBLZXkzIOaKiiBSRVNFVCDmi4nliLAgR05EIOmHjeaWsOmWi+apn+OAgkMyOSDlkIzmqKPmmK/poJDnlZnvvIhOQ++8ieOAggoK5Y+D6ICD5ZyW77yaYHJlZmVyZW5jZS93c19ncmlkLnBuZ2Ag56ysIDQg5YiX5Lit6ZaT44CMS2V5MiAvIEtleTPjgI3vvIzlnKggVEYg5Y2h5Y+z6YKK44CCCgojIyAzLjIg5o6l57ea6KGo77yI5a6Y5pa55Y6f55CG5ZyW6K6A5Ye677yJCgp8IOaOpeiFsyB8IOe2sui3ryB8IHwg5o6l6IWzIHwg57ay6LevIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgUjIwLTEgfCAzVjMgfCB8IFIyMS0xIHwgM1YzIHwKfCBSMjAtMiB8IEdQSU8wIHwgfCBSMjEtMiB8IFJFU0VUIHwKfCBDMjgtMSB8IEdORCB8IHwgQzI5LTEgfCBHTkQgfAp8IEMyOC0yIHwgR1BJTzAgfCB8IEMyOS0yIHwgUkVTRVQgfAp8IEtleTItMSB8IEdORCB8IHwgQzMwLTEgfCBHTkQgfAp8IEtleTItMiB8IEdQSU8wIHwgfCBDMzAtMiB8IFJFU0VUIHwKfCB8IHwgfCBLZXkzLTEgfCBHTkQgfAp8IHwgfCB8IEtleTMtMiB8IFJFU0VUIHwKCumAmeS4gOWNgOaykuacieepuuiFs++8jGBuY2Ag57WmIGBbXWDjgIIKCiMjIDMuMyDmlpnomZ/vvIjogIHluKvlt7Lmn6XpgY7jgIHlt7Llr6bmuKzmjqXohbPmlrnlkJHvvIzmnKzoqrLkuI3nlKggcGFydF9sb29rdXDvvIkKCnwg5L2N6JmfIHwg5a6Y5pa5IHwg55So6YCZ5YCL5paZ6JmfIHwg5pO65rOV77yI6ICB5bir5a+m5ris77yJIHwKfC0tLXwtLS18LS0tfC0tLXwKfCBSMjDjgIFSMjEgfCAxMEsgfCAqKkMyNTc0NCoq77yIVU5JLVJPWUFMIDA0MDJXR0YxMDAyVENF77yMMDQwMu+8jEJhc2lj77yJIHwgYHJvdGAgOTAg4oaSIOesrCAxIOiFs+WcqOS4iiB8CnwgQzMwIHwgMXVGIHwgKipDNTI5MjMqKu+8iFNhbXN1bmcgQ0wwNUExMDVLQTVOUU5D77yMMDQwMu+8jEJhc2lj77yJIHwgYHJvdGAgMjcwIOKGkiDnrKwgMSDohbPlnKjkuIsgfAp8IEMyOOOAgUMyOSB8IE5D77yI5LiN5LiK5Lu277yJIHwgKipDMzA3MzMxKirvvIgxMDBuRu+8jOi3n+esrCAxIOiqsuebuOWQjO+8iSB8IGByb3RgIDI3MCDihpIg56ysIDEg6IWz5Zyo5LiLIHwKfCBLZXky44CBS2V5MyB8IOaMiemNte+8iOWumOaWueaykuWvq+aWmeiZn++8iSB8ICoqQzcyMDQ3Nyoq77yIWFVOUFUgVFMtMTA4OC1BUjAyMDE277yMMiDohbPvvIxCYXNpY++8iSB8IGByb3RgIDI3MCDihpIg56ysIDEg6IWz5Zyo5LiL77yIMjAyNi0xMi0xMCDmm7TmraPvvJrljp/lr6sgcm90IDkw77yM5a+m5risIHJvdCA5MCDnrKwgMSDohbPlnKjkuIrvvIkgfAoK5aCx5ZGK6KOh6KaB5a+r77yaQzI444CBQzI5IOWumOaWueaYryBOQ++8jOmAmeijoeaUviBDMzA3MzMxIOWPquaYr+eCuuS6huaKiuaOpee3mueVq+WHuuS+hu+8jOWvpumam+S4jeS4iuS7tu+8m0tleTLjgIFLZXkzIOWumOaWueaykuacieaWmeiZn++8jOeUqCBDNzIwNDc3IOabv+S7o++8iDIg6IWz44CB5o6l6IWz55u45ZCM77yJ44CCCgojIyAzLjQg5L2g6KaB5YGa55qE5LqLCgoxLiAqKumWi+WwiOahiCoq77yIMC4y44CM6ZaL57e057+S5bCI5qGI44CN77yJ77yM6KiY5LiLIHNlc3Npb25JZOOAggoyLiAqKmBpbml0X2RvY3MuanNgKirvvIznorroqo0gYHBhZ2VVdWlkYCDmmK8gYDYzZjQ3OTE0MmQ1OTdjZGRg44CCCjMuICoq5pS+5YWD5Lu26IiH5o6l57eaKirvvJpgYmxvY2tfYnVpbGQuanNg77yM5LiA5qyh5pS+5a6MIDcg5YCL5YWD5Lu244CC5Y2A5Z+fIHggMTcwMOKAkzIzMDDjgIF5IDMwMDDigJMzMjUw44CCCiAgIC0g5L2N572u77yIeSDpg73mmK8gMzEwMO+8ie+8mlIyMCB4IDE3NjDjgIFDMjggeCAxODIw44CBS2V5MiB4IDE5MDDjgIFSMjEgeCAyMDAw44CBQzI5IHggMjA2MOOAgUMzMCB4IDIxMjDjgIFLZXkzIHggMjIwMOOAgmByb3RgIOeFpyAzLjPjgIIKICAgLSBgcG93ZXJgOiBgWyIzVjMiXWDvvIxgZ3JvdW5kYDogYFsiR05EIl1g77yMYG5jYDogYFtdYOOAgkdQSU8w44CBUkVTRVQg5piv57ay6Lev5qiZ57Gk77yMKirkuI3opoEqKuaUvumAsiBgcG93ZXJg44CCCiAgIC0g55yL5Zue5YKz55qEIGBwbGFjZWRbXS5waW5zYO+8jOeiuuiqjeaWueWQkei3nyAzLjMg5LiA5qij77yI5o6lIDNWMyDnmoTohbPlnKjkuIrjgIHmjqUgR05EIOeahOiFs+WcqOS4i++8ieOAguS4jeWwjeWwsSBgY2xlYXJfcmVnaW9uLmpzYO+8iHgxIDE3MDAsIHkxIDMwMDAsIHgyIDIzMDAsIHkyIDMyNTDvvInmuIXmjonjgIHmj5sgYHJvdGAg6YeN5pS+44CCKirkuI3opoHmuIXliLAgeCAxNzAwIOS7peW3pu+8iOesrCAx44CBMiDoqrLnmoTljYDloYrvvInjgIIqKgo0LiAqKuaqouafpSoq77yaYGNoZWNrLmpzYO+8jOeiuuiqjSBgc2hvcnRlZGAgPSAw77yM56ysIDHjgIEyIOiqsueahCAyMyDmlK/ohbPot5/ljp/mnKzkuIDmqKPjgIIKICAgLSBHUElPMOOAgVJFU0VUIOWcqOS4u+aZtueJh++8iOesrCAxMiDoqrLvvInnlavlpb3kuYvliY3vvIxFUkMg5Y+v6IO95aCxIGBTSE9XREFORExJTkdg77yb5aaC5p6c5rKS5aCx5Lmf5q2j5bi477yI5q+P5qKd57ay6Lev5Zyo6YCZ5LiA5Y2A5bey57aT5pyJIDPigJM0IOWAi+iFs++8ieOAguWFtuS7luitpuWRiuimgeiqquaYjuOAggo1LiAqKumXnCBzZXNzaW9uKirvvIznhafnrKwgMCDoqrIgMC42IOWbnuWgseOAggoK6aCQ566X77ya5aSn57SEIDYg5qyhIEVhc3lFREEg5ZG85Y+r44CCCgrkuI3opoHnlavnrKwgMyDoqrLku6XlpJbnmoTlhYPku7bjgIIK
+# 第 3 課：BOOT / RESET 按鍵
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1、2 課已通過，LDO 與 Flash 區塊不要動。
+
+## 3.1 這塊電路在做什麼
+
+- **BOOT（Key2）**：GPIO0 平時由 R20 10k 拉到 3V3（高電位）。按住 Key2 把 GPIO0 拉到 GND，開機時就進入下載模式。C28 是預留的濾波電容，官方標 NC（不上件），但原理圖上有畫、有接線。
+- **RESET（Key3）**：ESP32-S3 的 CHIP_PU（網路名 RESET）由 R21 10k 拉到 3V3，C30 1uF 接地形成 RC 延遲，讓上電後晚一點才放開重置。按下 Key3 把 RESET 拉到 GND 重新開機。C29 同樣是預留（NC）。
+
+參考圖：`reference/ws_grid.png` 第 4 列中間「Key2 / Key3」，在 TF 卡右邊。
+
+## 3.2 接線表（官方原理圖讀出）
+
+| 接腳 | 網路 | | 接腳 | 網路 |
+|---|---|---|---|---|
+| R20-1 | 3V3 | | R21-1 | 3V3 |
+| R20-2 | GPIO0 | | R21-2 | RESET |
+| C28-1 | GND | | C29-1 | GND |
+| C28-2 | GPIO0 | | C29-2 | RESET |
+| Key2-1 | GND | | C30-1 | GND |
+| Key2-2 | GPIO0 | | C30-2 | RESET |
+| | | | Key3-1 | GND |
+| | | | Key3-2 | RESET |
+
+這一區沒有空腳，`nc` 給 `[]`。
+
+## 3.3 料號（老師已查過、已實測接腳方向，本課不用 part_lookup）
+
+| 位號 | 官方 | 用這個料號 | 擺法（老師實測） |
+|---|---|---|---|
+| R20、R21 | 10K | **C25744**（UNI-ROYAL 0402WGF1002TCE，0402，Basic） | `rot` 90 → 第 1 腳在上 |
+| C30 | 1uF | **C52923**（Samsung CL05A105KA5NQNC，0402，Basic） | `rot` 270 → 第 1 腳在下 |
+| C28、C29 | NC（不上件） | **C307331**（100nF，跟第 1 課相同） | `rot` 270 → 第 1 腳在下 |
+| Key2、Key3 | 按鍵（官方沒寫料號） | **C720477**（XUNPU TS-1088-AR02016，2 腳，Basic） | `rot` 270 → 第 1 腳在下（2026-12-10 更正：原寫 rot 90，實測 rot 90 第 1 腳在上） |
+
+報告裡要寫：C28、C29 官方是 NC，這裡放 C307331 只是為了把接線畫出來，實際不上件；Key2、Key3 官方沒有料號，用 C720477 替代（2 腳、接腳相同）。
+
+## 3.4 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **放元件與接線**：`block_build.js`，一次放完 7 個元件。區域 x 1700–2300、y 3000–3250。
+   - 位置（y 都是 3100）：R20 x 1760、C28 x 1820、Key2 x 1900、R21 x 2000、C29 x 2060、C30 x 2120、Key3 x 2200。`rot` 照 3.3。
+   - `power`: `["3V3"]`，`ground`: `["GND"]`，`nc`: `[]`。GPIO0、RESET 是網路標籤，**不要**放進 `power`。
+   - 看回傳的 `placed[].pins`，確認方向跟 3.3 一樣（接 3V3 的腳在上、接 GND 的腳在下）。不對就 `clear_region.js`（x1 1700, y1 3000, x2 2300, y2 3250）清掉、換 `rot` 重放。**不要清到 x 1700 以左（第 1、2 課的區塊）。**
+4. **檢查**：`check.js`，確認 `shorted` = 0，第 1、2 課的 23 支腳跟原本一樣。
+   - GPIO0、RESET 在主晶片（第 12 課）畫好之前，ERC 可能報 `SHOWDANDLING`；如果沒報也正常（每條網路在這一區已經有 3–4 個腳）。其他警告要說明。
+5. **關 session**，照第 0 課 0.6 回報。
+
+預算：大約 6 次 EasyEDA 呼叫。
+
+不要畫第 3 課以外的元件。

@@ -1,1 +1,41 @@
-IyBUTVBhbmVsTGliCgo+IOi/lOWbniBbUEFORUxfTElCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BBTkVMX0xJQi5tZCkKCiMjIOWumuS5iQoK6Z2i5p2/5bqTIE1FVEEg57G75Z6LCgrpnaLmnb/lupPmlofmoaPvvIhgUEFORUxfTElCYO+8ieeahCBNRVRBIOihjO+8jOS4gOihjOS4gOadoe+8iGB0eXBlOiJNRVRBImDvvInvvJrlj6rmib/ovb3lupPmnaHnm67lhYPmlbDmja4K77yI5ZCN56ew44CB5bqT5o+P6L+w44CB5YiG57G75qCH562+77yJ77yMKirmsqHmnIkgYHNvdXJjZWAqKuKAlOKAlOmdouadv+W6k+adoeebruS4jeiusOadpea6kOOAggoK6Z2i5p2/5bqT5paH5qGj55qEIE1FVEEg6KGMIGlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYE1FVEFg77yI5bGeKirlm7rlrprljZXkvosgaWQqKu+8jOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgdGl0bGUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDlkI3np7AgfAp8IGRlc2NyaXB0aW9uIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5bqT5o+P6L+wIHwKfCB0YWdzIHwgYHN0cmluZ1tdYCB8IOKckyB8IC0gfCDoh6rlrprkuYnliIbnsbsgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3RtLXBhbmVsLWxpYi5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRpdGxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGRlc2NyaXB0aW9uYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRhZ3NgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUEFORUxfTElCL3RtLXBhbmVsLWxpYi5tZCkKCg==
+# TMPanelLib
+
+> 返回 [PANEL_LIB 图元索引](../../documents/PANEL_LIB.md)
+
+## 定义
+
+面板库 META 类型
+
+面板库文档（`PANEL_LIB`）的 META 行，一行一条（`type:"META"`）：只承载库条目元数据
+（名称、库描述、分类标签），**没有 `source`**——面板库条目不记来源。
+
+面板库文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 名称 |
+| description | `string` | ✓ | - | 库描述 |
+| tags | `string[]` | ✓ | - | 自定义分类 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-panel-lib.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `description`: 必需字段 |
+| required | ERROR | `tags`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PANEL_LIB/tm-panel-lib.md)
+

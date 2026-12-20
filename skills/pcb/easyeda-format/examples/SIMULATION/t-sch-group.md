@@ -1,1 +1,15 @@
-IyBUU2NoR3JvdXAg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkdST1VQIiwidGlja2V0IjoxMCwiaWQiOiJlN2JiYmI3MThiZGUwM2RjIn18fHsicGFyZW50SWQiOiIiLCJ0aXRsZSI6IkxvZ28ifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vZ3JvdXAubWQpCgo=
+# TSchGroup 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"GROUP","ticket":10,"id":"e7bbbb718bde03dc"}||{"parentId":"","title":"Logo"}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/group.md)
+

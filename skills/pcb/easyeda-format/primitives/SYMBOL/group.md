@@ -1,1 +1,55 @@
-IyBUU2NoR3JvdXAKCj4g6L+U5ZueIFtTWU1CT0wg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU1lNQk9MLm1kKQoKIyMg5a6a5LmJCgrljp/nkIblm77liIbnu4TmjqfliLYKCuKaoO+4jyAqKmBwYXJlbnRJZGAg5ZyoIDMuMCDml6Dlrp7njrAqKu+8iOWtl+auteS/neeVmeS7heS4uuWFvOWuuSAyLjDvvIzkuIvpnaLlkITlhbPogZTmoIfnrb7kuZ/lj6rmj4/ov7AgMi4wIOivreS5ie+8ie+8mgotICoq5YaZ55uY56uv5oGS5YaZ56m65LiyKirvvJozLjAg5LiN5YaZ5YWl5Lu75L2V54i25a2Q5L+h5oGv77ybCi0gKiror7vnm5jnq6/kuKTkuKogYGhhbmRsZUdyb3VwYCDlj6ror7sgYHRpdGxlYCoq77yM57uE5ZCI5qih5Z6LIGBDb21iaW5hdGlvbmAg57G76YeMKirmsqHmnInniLblrZDmpoLlv7UqKu+8jAogIFVJIOeahOe7hOWQiOagkeaYr+mdoCoq5oiQ5ZGY55qEIGBncm91cElkYCDlj43mjqjlsYLnuqcqKueahO+8jOS4jeeci+acrOWtl+aute+8mwotICoq5ZOo5YW15YC8KirvvJrnnJ/lrp7mlbDmja7ph4znlKgqKuepuuS4siBgIiJgKirvvIzkuI3mmK8gYCIwImDvvJsKLSAyLjAg4oaSIDMuMCDovazmjaLohb/vvIhgU2NoVHJhbnNmb3JtYO+8ieS8mioq5Y6f5qC36YCP5LygKirlroPvvIzmlYXlrZfmrrXkuI3og73liKDjgIIKCuKaoO+4jyAqKui3qOWfn+WQjOWQjeS4jeWQjOS5iSoq77yaYFRQYW5lbEdyb3VwLnBhcmVudElkYCAqKuaYr+a0u+eahOWxgue6p+Wtl+autSoq77yI6Z2i5p2/55qE57uE5ZCI5bimCmBjb21iaW5hdGlvbnNgIOWtkOaVsOe7hOOAgemAkuW9kuW7uuagkeOAgemAkuW9kue6p+iBlOWIoO+8ie+8jCoq5LiN6KaB54Wn6Z2i5p2/55qE6K+t5LmJ55CG6Kej5pys5a2X5q61KirjgIIKCuOAkOiBlOWKqOWinuWIoMK36Kej5byV55So5LiN5Yig5oiQ5ZGY44CR5Yig6ZmkIEdST1VQICoq5LiN5Yig6Zmk5oiQ5ZGYKirvvIzlj6rop6PpmaTlhbblvZLlsZ7jgIIKCuacrOihjOeahCBgaWRgIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbvvInvvIzmiJDlkZjpnaAgYGdyb3VwSWRgIOaMh+WbnuWug++8mwrlm77lhYMgaWQg55qE5Yeg57G75b2i5oCB5LiO5Yik5Yir6KeBIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHBhcmVudElkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIHwg4pyTIHwgLSB8IOeItue6p+WIhue7hOe8luWPt++8mzMuMCDml6Dlrp7njrDvvIzlhpnnm5jmgZLkuLrnqbrkuLIgYCIiYO+8iOingeS4iuaWueexu+Wei+ivtOaYju+8iSB8CnwgdGl0bGUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDliIbnu4TlkI3np7DvvIzml6DlkI3np7DkuLrnqbrlrZfnrKbkuLIgIiIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3Qtc2NoLWdyb3VwLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcGFyZW50SWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGl0bGVgOiDlv4XpnIDlrZfmrrUgfAoKIyMjIOeItuWtkOWbvuWFgwoK5q2k5Zu+5YWD5YyF5ZCr5Lul5LiL5a2Q5Zu+5YWD57G75Z6L77yaCgotIOWtkOWbvuWFg+exu+WeizogW1RTY2hHcm91cF0oLi4vLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9ncm91cC5tZCkKLSDlrZDlm77lhYPkuK3nmoTlhbPogZTlrZfmrrU6IGBwYXJlbnRJZGAgKOaMh+WQkeeItuWbvuWFgyBpZCkKLSDniLblm77lhYPkuK3nmoTlvJXnlKjlrZfmrrU6IGBpZGAKCkdST1VQIOWPr+S7peWMheWQq+WkmuS4quWtkCBHUk9VUO+8jOW9ouaIkOagkeW9oue7k+aehO+8jOavj+S4quWtkCBHUk9VUCDnmoQgcGFyZW50SWQg5b+F6aG75oyH5ZCR54i2IEdST1VQIOeahCBpZAoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU1lNQk9ML3Qtc2NoLWdyb3VwLm1kKQoK
+# TSchGroup
+
+> 返回 [SYMBOL 图元索引](../../documents/SYMBOL.md)
+
+## 定义
+
+原理图分组控制
+
+⚠️ **`parentId` 在 3.0 无实现**（字段保留仅为兼容 2.0，下面各关联标签也只描述 2.0 语义）：
+- **写盘端恒写空串**：3.0 不写入任何父子信息；
+- **读盘端两个 `handleGroup` 只读 `title`**，组合模型 `Combination` 类里**没有父子概念**，
+  UI 的组合树是靠**成员的 `groupId` 反推层级**的，不看本字段；
+- **哨兵值**：真实数据里用**空串 `""`**，不是 `"0"`；
+- 2.0 → 3.0 转换腿（`SchTransform`）会**原样透传**它，故字段不能删。
+
+⚠️ **跨域同名不同义**：`TPanelGroup.parentId` **是活的层级字段**（面板的组合带
+`combinations` 子数组、递归建树、递归级联删），**不要照面板的语义理解本字段**。
+
+【联动增删·解引用不删成员】删除 GROUP **不删除成员**，只解除其归属。
+
+本行的 `id` 由编辑器生成（随机 16 位小写十六进制），成员靠 `groupId` 指回它；
+图元 id 的几类形态与判别见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| parentId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 父级分组编号；3.0 无实现，写盘恒为空串 `""`（见上方类型说明） |
+| title | `string` | ✓ | - | 分组名称，无名称为空字符串 "" |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-sch-group.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `parentId`: 必需字段 |
+| required | ERROR | `title`: 必需字段 |
+
+### 父子图元
+
+此图元包含以下子图元类型：
+
+- 子图元类型: [TSchGroup](../../primitives/SCH_PAGE/group.md)
+- 子图元中的关联字段: `parentId` (指向父图元 id)
+- 父图元中的引用字段: `id`
+
+GROUP 可以包含多个子 GROUP，形成树形结构，每个子 GROUP 的 parentId 必须指向父 GROUP 的 id
+
+## 示例
+
+→ [查看示例](../../examples/SYMBOL/t-sch-group.md)
+

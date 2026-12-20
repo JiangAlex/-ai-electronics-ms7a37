@@ -1,1 +1,17 @@
-aW1wb3J0IGpzb24KaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwoKcGFpcnMgPSBbbC5zcGxpdCgiLiIpIGZvciBsIGluIHN5cy5hcmd2WzE6XV0KZm9yIGNscywgbWV0aCBpbiBwYWlyczoKICAgIHdpdGggb3BlbigiLnNpZy5vdXQiLCAidyIpIGFzIGZoOgogICAgICAgIHN1YnByb2Nlc3MucnVuKFsiZWFzeWVkYS1wcm8iLCAiZG9jIiwgImFwaSIsICItLWNsYXNzLW5hbWUiLCBjbHMsICItLW1ldGhvZC1uYW1lIiwgbWV0aF0sCiAgICAgICAgICAgICAgICAgICAgICAgc3Rkb3V0PWZoLCBzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMLCB0aW1lb3V0PTYwKQogICAgdiA9IHt9CiAgICBmb3IgbGluZSBpbiBvcGVuKCIuc2lnLm91dCIsIGVycm9ycz0icmVwbGFjZSIpOgogICAgICAgIGlmIGxpbmUuc3RhcnRzd2l0aCgieyIpOgogICAgICAgICAgICB2ID0ganNvbi5sb2FkcyhsaW5lKS5nZXQoInZhbHVlIiwge30pCiAgICBwYXJhbXMgPSAiLCAiLmpvaW4oZiJ7cFsnbmFtZSddfXsnJyBpZiBwLmdldCgncmVxdWlyZWQnKSBlbHNlICc/J306IHtwWyd0eXBlJ119IiBmb3IgcCBpbiB2LmdldCgicGFyYW1zIiwgW10pKQogICAgcmV0ID0gKHYuZ2V0KCJyZXR1cm5zIikgb3Ige30pLmdldCgidHlwZSIpCiAgICByZW0gPSAodi5nZXQoInJlbWFya3MiKSBvciAiIikucmVwbGFjZSgiXG4iLCAiICIpWzoyNjBdCiAgICBwcmludChmIj09IHtjbHN9LnttZXRofSh7cGFyYW1zfSkgLT4ge3JldH1cbiAgIHt2LmdldCgndGl0bGUnKX0gfCB7cmVtfSIpCg==
+import json
+import subprocess
+import sys
+
+pairs = [l.split(".") for l in sys.argv[1:]]
+for cls, meth in pairs:
+    with open(".sig.out", "w") as fh:
+        subprocess.run(["easyeda-pro", "doc", "api", "--class-name", cls, "--method-name", meth],
+                       stdout=fh, stderr=subprocess.DEVNULL, timeout=60)
+    v = {}
+    for line in open(".sig.out", errors="replace"):
+        if line.startswith("{"):
+            v = json.loads(line).get("value", {})
+    params = ", ".join(f"{p['name']}{'' if p.get('required') else '?'}: {p['type']}" for p in v.get("params", []))
+    ret = (v.get("returns") or {}).get("type")
+    rem = (v.get("remarks") or "").replace("\n", " ")[:260]
+    print(f"== {cls}.{meth}({params}) -> {ret}\n   {v.get('title')} | {rem}")

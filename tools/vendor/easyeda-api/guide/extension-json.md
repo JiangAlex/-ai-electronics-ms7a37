@@ -1,1 +1,135 @@
-IyBFeHRlbnNpb24gQ29uZmlndXJhdGlvbiBGaWxlCgpJbiBvcmRlciB0byBkZWZpbmUgdGhlIHByb3BlcnRpZXMgb2YgYW4gZXh0ZW5zaW9uIGFuZCB0aGUgdmFyaW91cyBmdW5jdGlvbnMgdGhhdCBhbiBleHRlbnNpb24gY2FuIGludm9rZSwgZWFjaCBleHRlbnNpb24gc2hvdWxkIGhhdmUgYW4gZXh0ZW5zaW9uIGNvbmZpZ3VyYXRpb24gZmlsZSBuYW1lZCBgZXh0ZW5zaW9uLmpzb25gIGluIHRoZSByb290IGRpcmVjdG9yeSB3aXRoIHRoZSBmb2xsb3dpbmcgZGVmYXVsdCBjb250ZW50czoKCjw8PCBAL3ByaXZhdGUvZWFzeWVkYS1hcGktc2RrL2V4dGVuc2lvbi5qc29ue2pzb259CgojIyBuYW1lIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4KCkV4dGVuc2lvbiBuYW1lLiBJdCBjYW4gb25seSBjb250YWluIGxvd2VyY2FzZSBFbmdsaXNoIGNoYXJhY3RlcnMgYGEtemAsIG51bWJlcnMgYDAtOWAsIGFuZCB1bmRlcnNjb3JlcyBgLWAsIGFuZCBpcyBgNS0zMGAgY2hhcmFjdGVycyBsb25nLgoKIyMgdXVpZCA8QmFkZ2UgdHlwZT0idGlwIiB0ZXh0PSJzdHJpbmciIC8+CgpVVUlELiBBIHVuaXF1ZSBJRCBmb3IgdGhlIGV4dGVuc2lvbiB0aGF0IGNhbiBjb250YWluIG9ubHkgbG93ZXJjYXNlIEVuZ2xpc2ggY2hhcmFjdGVycyBgYS16YCwgbnVtYmVycyBgMC05YCwgYW5kIGlzIGAzMmAgY2hhcmFjdGVycyBsb25nLgoKIyMgZGlzcGxheU5hbWUgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKRGlzcGxheSBuYW1lLgoKIyMgZGVzY3JpcHRpb24gPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKRGVzY3JpcHRpb24uCgojIyB2ZXJzaW9uIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4KClZlcnNpb24gbnVtYmVyLiBUaGUgZm9ybWF0IGlzIGBtYWpvci5taW5vci5wYXRjaGAuCgojIyBwdWJsaXNoZXIgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKRGV2ZWxvcGVyIEluZm9ybWF0aW9uLgoKIyMgZW5naW5lcyA8QmFkZ2UgdHlwZT0idGlwIiB0ZXh0PSJPYmplY3QiIC8+IDxCYWRnZSB0eXBlPSJ3YXJuaW5nIiB0ZXh0PSJmZWF0dXJlIiAvPgoKVGhlIGVuZ2luZSB0byB3aGljaCB0aGUgZXh0ZW5zaW9uIGFwcGxpZXMuCgojIyMgZW5naW5lcy5lZGEgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4KCkV4dGVuZGVkIGFkYXB0ZWQgdmVyc2lvbiBvZiBFYXN5RURBIFByb2Zlc3Npb25hbCAob25saW5lKS4KCiMjIGxpY2Vuc2UgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKT3Blbi1zb3VyY2UgbGljZW5zaW5nIHRlcm1zLiBJdCBpcyByZWNvbW1lbmRlZCB0byBnbyB0byBbQ2hvb3NlIGEgTGljZW5zZV0oaHR0cHM6Ly9jaG9vc2VhbGljZW5zZS5jb20vKSB0byBzZWxlY3QgdGhlIGFwcHJvcHJpYXRlIG9wZW4gc291cmNlIGxpY2Vuc2UgZm9yIHlvdXIgcHJvamVjdC4KCiMjIHJlcG9zaXRvcnkgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0iT2JqZWN0IiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4gPEJhZGdlIHR5cGU9ImluZm8iIHRleHQ9ImluIHdvcmtpbmciIC8+CgpSZXBvc2l0b3J5IGluZm9ybWF0aW9uIGZvciB0aGUgc291cmNlIGNvZGUgb2YgdGhlIGV4dGVuc2lvbi4KCiMjIyByZXBvc2l0b3J5LnR5cGUgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4gPEJhZGdlIHR5cGU9ImluZm8iIHRleHQ9ImluIHdvcmtpbmciIC8+CgpUaGUgdHlwZSBvZiBzb3VyY2UgY29kZSByZXBvc2l0b3J5LiBPcHRpb25hbCB2YWx1ZXMgYXJlIGBleHRlbnNpb24tc3RvcmVgIGBnaXRgIGBtZXJjdXJpYWxgIGBzdm5gIGBmdHBgIGBnaXRodWJgIGBnaXRsYWJgIGBnaXRsYWItc2VsZmhvc3RlZGAgYGdpdGVlYCBgZ2l0ZWFgIGBiaXRidWNrZXRgIGBjb2RpbmdgIGBnbnUtc2F2YW5uYWhgIGAgZ2l0YnVja2V0YCBgZ29nc2AuCgojIyMgcmVwb3NpdG9yeS51cmwgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4gPEJhZGdlIHR5cGU9ImluZm8iIHRleHQ9ImluIHdvcmtpbmciIC8+CgpTb3VyY2UgY29kZSByZXBvc2l0b3J5IFVSTC4KCiMjIGNhdGVnb3JpZXMgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIHwgQXJyYXk8c3RyaW5nPiIgLz4KClRoZSBleHRlbnNpb24ncyBjbGFzc2lmaWNhdGlvbi4gT3B0aW9uYWwgdmFsdWVzIGFyZSBgU2NoZW1hdGljYCBgU3ltYm9sYCBgUENCYCBgRm9vdHByaW50YCBgUGFuZWxgIGBMaWJyYXJ5YCBgUHJvamVjdGAgYE90aGVyYC4KCiMjIGtleXdvcmRzIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9IkFycmF5PHN0cmluZz4iIC8+CgpLZXl3b3Jkcy4KCiMjIGltYWdlcyA8QmFkZ2UgdHlwZT0idGlwIiB0ZXh0PSJPYmplY3QiIC8+CgpJbWFnZXMuCgojIyMgaW1hZ2VzLmxvZ28gPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKTG9nby4gU2l6ZSBgMToxYCwgUE5HL0pQRUcgZm9ybWF0LiBMb2dvcyBjYW4gYmUgZHJhd24gdXNpbmcgYW4gQUkgZ2VuZXJhdGlvbiB0b29sIHN1Y2ggYXMgW0F1dG9EcmF3XShodHRwczovL3d3dy5hdXRvZHJhdy5jb20vKSBhbmQgYSBtaW5pbXVtIHNpemUgb2YgYDUwMMOXNTAwYCBpcyByZWNvbW1lbmRlZC4KCiMjIyBpbWFnZXMuYmFubmVyIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4gPEJhZGdlIHR5cGU9Indhcm5pbmciIHRleHQ9ImZlYXR1cmUiIC8+CgpCYW5uZXIuIFNpemUgYDY0OjI3YCwgZm9yIHByZXNlbnRhdGlvbiBvZiBleHRlbnNpb24ncyBzdG9yZSBwYWdlLCBKUEVHIGZvcm1hdC4KCiMjIGhvbWVwYWdlIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4KClByb2plY3QgaG9tZXBhZ2UuCgojIyBidWdzIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4KClZ1bG5lcmFiaWxpdHkgZmVlZGJhY2sgY2hhbm5lbC4gUGxlYXNlIGZpbGwgaW4gYSBjb3JyZWN0IFVSSS4KCiMjIGFjdGl2YXRpb25FdmVudHMgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0iT2JqZWN0IiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4gPEJhZGdlIHR5cGU9ImluZm8iIHRleHQ9ImluIHdvcmtpbmciIC8+CgpFeHRlbnNpb24ncyBhY3RpdmF0aW9uIGV2ZW50LgoKIyMgZW50cnkgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKRW50cnkgZmlsZS4gTm8gbW9kaWZpY2F0aW9uIGlzIHJlY29tbWVuZGVkLCBpdCBpcyBjb3JyZWN0bHkgZGVmaW5lZCB3aXRoaW4gdGhlIFNESy4KCiMjIGRlcGVuZGVudEV4dGVuc2lvbnMgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0iT2JqZWN0IiAvPiA8QmFkZ2UgdHlwZT0id2FybmluZyIgdGV4dD0iZmVhdHVyZSIgLz4gPEJhZGdlIHR5cGU9ImluZm8iIHRleHQ9ImluIHdvcmtpbmciIC8+CgpEZXBlbmRlbmNpZXMgb24gb3RoZXIgZXh0ZW5zaW9ucy4gU3VwcG9ydHMgdGhlIHVzZSBvZiAzMi1iaXQgVVVJRHMgb2YgZXh0ZW5zaW9ucyBpbiB0aGUgRXh0ZW5zaW9uIFN0b3JlIChhdXRvbWF0aWMgcHVsbGluZyBzdXBwb3J0ZWQpLCBvciB1c2VyLWRlZmluZWQgZXh0ZW5zaW9uIG5hbWVzIChtYW51YWwgdXBsb2FkIHJlcXVpcmVkKS4KCiMjIGhlYWRlck1lbnVzIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9Ik9iamVjdCIgLz4KClRoZSBoZWFkZXIgbWVudSByZWdpc3RlcmVkIHdoZW4gdGhlIGV4dGVuc2lvbiBpcyBpbml0aWFsaXplZC4KClRoZSBoZWFkZXIgbWVudSBpcyBjdXJyZW50bHkgc3VwcG9ydGVkIHRvIGJlIGNvbmZpZ3VyZWQgc2VwYXJhdGVseSBhY2NvcmRpbmcgdG8gdGhlIGZvbGxvd2luZyBwYWdlczoKCmBgYGpzb24KewoJImhlYWRlck1lbnVzIjogewoJCSJob21lIjogW10sIC8vIFshY29kZSBmb2N1czo5XQoJCSJibGFuayI6IFtdLAoJCSJzY2giOiBbXSwKCQkic3ltYm9sIjogW10sCgkJInBjYiI6IFtdLAoJCSJmb290cHJpbnQiOiBbXSwKCQkicGNiVmlldyI6IFtdLAoJCSJwYW5lbCI6IFtdLAoJCSJwYW5lbFZpZXciOiBbXQoJfQp9CmBgYAoKIyMjIGhlYWRlck1lbnVzW10uaWQgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0ic3RyaW5nIiAvPgoKTWVudSBpdGVtIElELiBtdXN0IGJlIHVuaXF1ZS4KCiMjIyBoZWFkZXJNZW51c1tdLnRpdGxlIDxCYWRnZSB0eXBlPSJ0aXAiIHRleHQ9InN0cmluZyIgLz4KCk1lbnUgaXRlbSB0aXRsZS4KCiMjIyBoZWFkZXJNZW51c1tdLm1lbnVJdGVtcyA8QmFkZ2UgdHlwZT0idGlwIiB0ZXh0PSJPYmplY3QiIC8+CgpNZW51IGl0ZW0gc3ViaXRlbXMuIFVwIHRvIHR3byBsZXZlbHMgb2Ygc3ViaXRlbXMgY2FuIGJlIG5lc3RlZC4KCmBtZW51SXRlbXNgIGNvbmZsaWN0cyB3aXRoIGByZWdpc3RlckZuYCwgb25seSBvbmUgb2YgdGhlbSBpcyBhbGxvd2VkIHRvIGV4aXN0IGluIHRoZSBzYW1lIGxldmVsLgoKIyMjIGhlYWRlck1lbnVzW10ucmVnaXN0ZXJGbiA8QmFkZ2UgdHlwZT0idGlwIiB0ZXh0PSJzdHJpbmciIC8+CgpNZW51IGFzc29jaWF0ZWQgcmVnaXN0ZXJlZCBtZXRob2QuIFRoZSBtZXRob2QgaGVyZSBpcyBhc3NvY2lhdGVkIHdpdGggYSBtZXRob2QgZXhwb3J0ZWQgd2l0aGluIHRoZSBjb2RlIG9mIHRoaXMgZXh0ZW5zaW9uLCB5b3UgbmVlZCB0byBleHBvcnQgdGhlIHNwZWNpZmllZCBtZXRob2QgYXMgYW4gYEVTIE1vZHVsZWAgdXNpbmcgYGV4cG9ydGAgYW5kIGZpbGwgaW4gaXRzIG1ldGhvZCBuYW1lIGhlcmUuCgpgcmVnaXN0ZXJGbmAgY29uZmxpY3RzIHdpdGggYG1lbnVJdGVtc2AsIG9ubHkgb25lIG9mIHRoZW0gaXMgYWxsb3dlZCB0byBleGlzdCBpbiB0aGUgc2FtZSBsZXZlbC4K
+# Extension Configuration File
+
+In order to define the properties of an extension and the various functions that an extension can invoke, each extension should have an extension configuration file named `extension.json` in the root directory with the following default contents:
+
+<<< @/private/easyeda-api-sdk/extension.json{json}
+
+## name <Badge type="tip" text="string" />
+
+Extension name. It can only contain lowercase English characters `a-z`, numbers `0-9`, and underscores `-`, and is `5-30` characters long.
+
+## uuid <Badge type="tip" text="string" />
+
+UUID. A unique ID for the extension that can contain only lowercase English characters `a-z`, numbers `0-9`, and is `32` characters long.
+
+## displayName <Badge type="tip" text="string" />
+
+Display name.
+
+## description <Badge type="tip" text="string" />
+
+Description.
+
+## version <Badge type="tip" text="string" />
+
+Version number. The format is `major.minor.patch`.
+
+## publisher <Badge type="tip" text="string" />
+
+Developer Information.
+
+## engines <Badge type="tip" text="Object" /> <Badge type="warning" text="feature" />
+
+The engine to which the extension applies.
+
+### engines.eda <Badge type="tip" text="string" /> <Badge type="warning" text="feature" />
+
+Extended adapted version of EasyEDA Professional (online).
+
+## license <Badge type="tip" text="string" />
+
+Open-source licensing terms. It is recommended to go to [Choose a License](https://choosealicense.com/) to select the appropriate open source license for your project.
+
+## repository <Badge type="tip" text="Object" /> <Badge type="warning" text="feature" /> <Badge type="info" text="in working" />
+
+Repository information for the source code of the extension.
+
+### repository.type <Badge type="tip" text="string" /> <Badge type="warning" text="feature" /> <Badge type="info" text="in working" />
+
+The type of source code repository. Optional values are `extension-store` `git` `mercurial` `svn` `ftp` `github` `gitlab` `gitlab-selfhosted` `gitee` `gitea` `bitbucket` `coding` `gnu-savannah` ` gitbucket` `gogs`.
+
+### repository.url <Badge type="tip" text="string" /> <Badge type="warning" text="feature" /> <Badge type="info" text="in working" />
+
+Source code repository URL.
+
+## categories <Badge type="tip" text="string | Array<string>" />
+
+The extension's classification. Optional values are `Schematic` `Symbol` `PCB` `Footprint` `Panel` `Library` `Project` `Other`.
+
+## keywords <Badge type="tip" text="Array<string>" />
+
+Keywords.
+
+## images <Badge type="tip" text="Object" />
+
+Images.
+
+### images.logo <Badge type="tip" text="string" />
+
+Logo. Size `1:1`, PNG/JPEG format. Logos can be drawn using an AI generation tool such as [AutoDraw](https://www.autodraw.com/) and a minimum size of `500×500` is recommended.
+
+### images.banner <Badge type="tip" text="string" /> <Badge type="warning" text="feature" />
+
+Banner. Size `64:27`, for presentation of extension's store page, JPEG format.
+
+## homepage <Badge type="tip" text="string" />
+
+Project homepage.
+
+## bugs <Badge type="tip" text="string" />
+
+Vulnerability feedback channel. Please fill in a correct URI.
+
+## activationEvents <Badge type="tip" text="Object" /> <Badge type="warning" text="feature" /> <Badge type="info" text="in working" />
+
+Extension's activation event.
+
+## entry <Badge type="tip" text="string" />
+
+Entry file. No modification is recommended, it is correctly defined within the SDK.
+
+## dependentExtensions <Badge type="tip" text="Object" /> <Badge type="warning" text="feature" /> <Badge type="info" text="in working" />
+
+Dependencies on other extensions. Supports the use of 32-bit UUIDs of extensions in the Extension Store (automatic pulling supported), or user-defined extension names (manual upload required).
+
+## headerMenus <Badge type="tip" text="Object" />
+
+The header menu registered when the extension is initialized.
+
+The header menu is currently supported to be configured separately according to the following pages:
+
+```json
+{
+	"headerMenus": {
+		"home": [], // [!code focus:9]
+		"blank": [],
+		"sch": [],
+		"symbol": [],
+		"pcb": [],
+		"footprint": [],
+		"pcbView": [],
+		"panel": [],
+		"panelView": []
+	}
+}
+```
+
+### headerMenus[].id <Badge type="tip" text="string" />
+
+Menu item ID. must be unique.
+
+### headerMenus[].title <Badge type="tip" text="string" />
+
+Menu item title.
+
+### headerMenus[].menuItems <Badge type="tip" text="Object" />
+
+Menu item subitems. Up to two levels of subitems can be nested.
+
+`menuItems` conflicts with `registerFn`, only one of them is allowed to exist in the same level.
+
+### headerMenus[].registerFn <Badge type="tip" text="string" />
+
+Menu associated registered method. The method here is associated with a method exported within the code of this extension, you need to export the specified method as an `ES Module` using `export` and fill in its method name here.
+
+`registerFn` conflicts with `menuItems`, only one of them is allowed to exist in the same level.

@@ -1,1 +1,174 @@
-IyBJTElCXF9TeW1ib2xXaXphcmRRZnBQYXJhbXMgaW50ZXJmYWNlCgrlm5vovrnlh7rohJrnrKblj7fnmoTlkJHlr7zlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9TeW1ib2xXaXphcmRRZnBQYXJhbXMgZXh0ZW5kcyBJTElCX1N5bWJvbFdpemFyZENvbW1vblBhcmFtcwpgYGAKKipFeHRlbmRzOioqIFtJTElCXF9TeW1ib2xXaXphcmRDb21tb25QYXJhbXNdKC4vSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMubWQpCgojIyBSZW1hcmtzCgrlvJXohJrnlJ/miJDlnKjnrKblj7fnmoTlm5vmnaHovrnkuIrvvIznvJblj7flm7rlrprmjInpgIbml7bpkojmlrnlkJHnjq/nu5XvvIjlt6bovrkg4oaSIOS4i+i+uSDihpIg5Y+z6L65IOKGkiDkuIrovrnvvIkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGluc09uQm90dG9tXSguL0lMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrkuIvkvqflvJXohJrmlbDph48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5zT25MZWZ0XSguL0lMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlt6bkvqflvJXohJrmlbDph48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5zT25SaWdodF0oLi9JTElCX1N5bWJvbFdpemFyZFFmcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+z5L6n5byV6ISa5pWw6YePCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluc09uVG9wXSguL0lMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrkuIrkvqflvJXohJrmlbDph48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9TeW1ib2xXaXphcmRUeXBlLlFGUF0oLi4vZW51bXMvRUxJQl9TeW1ib2xXaXphcmRUeXBlLm1kKQoKPC90ZD48dGQ+CgrnrKblj7flkJHlr7znsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcGluc29uYm90dG9tCgojIElMSUJcX1N5bWJvbFdpemFyZFFmcFBhcmFtcy5waW5zT25Cb3R0b20gcHJvcGVydHkKCuS4i+S+p+W8leiEmuaVsOmHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbnNPbkJvdHRvbTogbnVtYmVyOwpgYGAKCiMjIyBwaW5zb25sZWZ0CgojIElMSUJcX1N5bWJvbFdpemFyZFFmcFBhcmFtcy5waW5zT25MZWZ0IHByb3BlcnR5Cgrlt6bkvqflvJXohJrmlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5zT25MZWZ0OiBudW1iZXI7CmBgYAoKIyMjIHBpbnNvbnJpZ2h0CgojIElMSUJcX1N5bWJvbFdpemFyZFFmcFBhcmFtcy5waW5zT25SaWdodCBwcm9wZXJ0eQoK5Y+z5L6n5byV6ISa5pWw6YePCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluc09uUmlnaHQ6IG51bWJlcjsKYGBgCgojIyMgcGluc29udG9wCgojIElMSUJcX1N5bWJvbFdpemFyZFFmcFBhcmFtcy5waW5zT25Ub3AgcHJvcGVydHkKCuS4iuS+p+W8leiEmuaVsOmHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbnNPblRvcDogbnVtYmVyOwpgYGAKCiMjIyB0eXBlCgojIElMSUJcX1N5bWJvbFdpemFyZFFmcFBhcmFtcy50eXBlIHByb3BlcnR5CgrnrKblj7flkJHlr7znsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFTElCX1N5bWJvbFdpemFyZFR5cGUuUUZQOwpgYGAK
+# ILIB\_SymbolWizardQfpParams interface
+
+四边出脚符号的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_SymbolWizardQfpParams extends ILIB_SymbolWizardCommonParams
+```
+**Extends:** [ILIB\_SymbolWizardCommonParams](./ILIB_SymbolWizardCommonParams.md)
+
+## Remarks
+
+引脚生成在符号的四条边上，编号固定按逆时针方向环绕（左边 → 下边 → 右边 → 上边）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pinsOnBottom](./ILIB_SymbolWizardQfpParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+下侧引脚数量
+
+</td></tr>
+<tr><td>
+
+[pinsOnLeft](./ILIB_SymbolWizardQfpParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+左侧引脚数量
+
+</td></tr>
+<tr><td>
+
+[pinsOnRight](./ILIB_SymbolWizardQfpParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+右侧引脚数量
+
+</td></tr>
+<tr><td>
+
+[pinsOnTop](./ILIB_SymbolWizardQfpParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+上侧引脚数量
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_SymbolWizardQfpParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolWizardType.QFP](../enums/ELIB_SymbolWizardType.md)
+
+</td><td>
+
+符号向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pinsonbottom
+
+# ILIB\_SymbolWizardQfpParams.pinsOnBottom property
+
+下侧引脚数量
+
+## Signature
+
+```typescript
+pinsOnBottom: number;
+```
+
+### pinsonleft
+
+# ILIB\_SymbolWizardQfpParams.pinsOnLeft property
+
+左侧引脚数量
+
+## Signature
+
+```typescript
+pinsOnLeft: number;
+```
+
+### pinsonright
+
+# ILIB\_SymbolWizardQfpParams.pinsOnRight property
+
+右侧引脚数量
+
+## Signature
+
+```typescript
+pinsOnRight: number;
+```
+
+### pinsontop
+
+# ILIB\_SymbolWizardQfpParams.pinsOnTop property
+
+上侧引脚数量
+
+## Signature
+
+```typescript
+pinsOnTop: number;
+```
+
+### type
+
+# ILIB\_SymbolWizardQfpParams.type property
+
+符号向导类型
+
+## Signature
+
+```typescript
+type: ELIB_SymbolWizardType.QFP;
+```

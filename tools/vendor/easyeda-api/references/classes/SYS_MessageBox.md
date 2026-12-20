@@ -1,1 +1,285 @@
-IyBTWVNcX01lc3NhZ2VCb3ggY2xhc3MKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gUmVuYW1lZCB0byBbU1lTXF9EaWFsb2ddKC4vU1lTX0RpYWxvZy5tZCkKClN5c3RlbSAvIG1lc3NhZ2UgYm94IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX01lc3NhZ2VCb3gKYGBgCgojIyBSZW1hcmtzCgpHZW5lcmF0ZSBtZXNzYWdlIGJveGVzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbc2hvd0NvbmZpcm1hdGlvbk1lc3NhZ2UoY29udGVudCwgdGl0bGUsIG1haW5CdXR0b25UaXRsZSwgYnV0dG9uVGl0bGUsIGNhbGxiYWNrRm4pXSguL1NZU19NZXNzYWdlQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClNob3cgYSBjb25maXJtYXRpb24gYm94Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd0luZm9ybWF0aW9uTWVzc2FnZShjb250ZW50LCB0aXRsZSwgYnV0dG9uVGl0bGUpXSguL1NZU19NZXNzYWdlQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClNob3cgYSBtZXNzYWdlIGJveAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgc2hvd2NvbmZpcm1hdGlvbm1lc3NhZ2UKCiMgU1lTXF9NZXNzYWdlQm94LnNob3dDb25maXJtYXRpb25NZXNzYWdlKCkgbWV0aG9kCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IFBsZWFzZSB1c2UgW1NZU1xfRGlhbG9nLnNob3dDb25maXJtYXRpb25NZXNzYWdlKCldKC4vU1lTX0RpYWxvZy5tZCkgaW5zdGVhZAoKU2hvdyBhIGNvbmZpcm1hdGlvbiBib3gKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93Q29uZmlybWF0aW9uTWVzc2FnZSgKCWNvbnRlbnQ6IHN0cmluZywKCXRpdGxlPzogc3RyaW5nLAoJbWFpbkJ1dHRvblRpdGxlPzogc3RyaW5nLAoJYnV0dG9uVGl0bGU/OiBzdHJpbmcsCgljYWxsYmFja0ZuPzogKG1haW5CdXR0b25DbGlja2VkOiBib29sZWFuKSA9PiB2b2lkLAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb250ZW50Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZXNzYWdlIHRleHQuIExpbmUgYnJlYWtzIGNhbiBiZSB1c2VkIHdpdGggYFxuYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDb25maXJtYXRpb24gYm94IHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgptYWluQnV0dG9uVGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcmltYXJ5IGJ1dHRvbiB0aXRsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYnV0dG9uVGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcmltYXJ5IGJ1dHRvbiB0aXRsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbGJhY2tGbgoKPC90ZD48dGQ+CgoobWFpbkJ1dHRvbkNsaWNrZWQ6IGJvb2xlYW4pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENhbGxiYWNrIGZ1bmN0aW9uLiBUbyBjYWxsIGEgZnVuY3Rpb24gaW5zaWRlIHRoZSBleHRlbnNpb24sIHByZWZpeCB0aGUgZnVuY3Rpb24gbmFtZSB3aXRoIHRoZSBleHRlbnNpb24ncyB1bmlxdWUgSUQsIHNlcGFyYXRlZCBieSBhIFdlc3Rlcm4gcGVyaW9kIGAuYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpTaG93IGEgY29uZmlybWF0aW9uIGJveCB3aXRoIGNvbmZpcm0gYW5kIGNhbmNlbCBidXR0b25zCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOW8ueWHuuehruiupOeql+WPo++8jOetieW+heeUqOaIt+eCueWHuwplZGEuc3lzX01lc3NhZ2VCb3guc2hvd0NvbmZpcm1hdGlvbk1lc3NhZ2UoCgkn5Y2z5bCG5Yig6Zmk6YCJ5Lit55qEIDMg5Liq5Zu+5YWD77yM5piv5ZCm57un57ut77yfJywKCSfliKDpmaTnoa7orqQnLCAvLyDnqpflj6PmoIfpopgKCSfliKDpmaQnLCAvLyDkuLvmjInpkq7vvIjnoa7orqTvvIkKCSflj5bmtognLCAvLyDmrKHmjInpkq7vvIjlj5bmtojvvIkKCShtYWluQnV0dG9uQ2xpY2tlZCkgPT4gewoJCWlmIChtYWluQnV0dG9uQ2xpY2tlZCkgewoJCQljb25zb2xlLmxvZygn55So5oi354K55Ye75LqG5Li75oyJ6ZKu77yI5Yig6Zmk77yJJyk7CgkJfQoJCWVsc2UgewoJCQljb25zb2xlLmxvZygn55So5oi354K55Ye75LqG5qyh5oyJ6ZKu77yI5Y+W5raI77yJJyk7CgkJfQoJfQopOwoKLy8gMi4g56qX5Y+j5bey5by55Ye677yM5pys5pa55rOV5peg6L+U5Zue5YC877yb5Zue6LCD6ZyA55So5oi354K55Ye75oyJ6ZKu5ZCO5omN5Lya6Kem5Y+RCmNvbnNvbGUubG9nKCflt7LlvLnlh7rnoa7orqTnqpflj6MnKTsKYGBgCgojIyMgc2hvd2luZm9ybWF0aW9ubWVzc2FnZQoKIyBTWVNcX01lc3NhZ2VCb3guc2hvd0luZm9ybWF0aW9uTWVzc2FnZSgpIG1ldGhvZAoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBQbGVhc2UgdXNlIFtTWVNcX0RpYWxvZy5zaG93SW5mb3JtYXRpb25NZXNzYWdlKCldKC4vU1lTX0RpYWxvZy5tZCkgaW5zdGVhZAoKU2hvdyBhIG1lc3NhZ2UgYm94CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2hvd0luZm9ybWF0aW9uTWVzc2FnZShjb250ZW50OiBzdHJpbmcsIHRpdGxlPzogc3RyaW5nLCBidXR0b25UaXRsZT86IHN0cmluZyk6IHZvaWQ7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmNvbnRlbnQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk1lc3NhZ2UgdGV4dC4gTGluZSBicmVha3MgY2FuIGJlIHVzZWQgd2l0aCBgXG5gCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0aXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1lc3NhZ2UgYm94IHRpdGxlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpidXR0b25UaXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJ1dHRvbiB0aXRsZS4gSWYgZW1wdHksIHRoZSBidXR0b24gaXMgbm90IGRpc3BsYXllZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBSZW1hcmtzCgpTaG93IGEgdGV4dCBtZXNzYWdlIGJveAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlvLnlh7rmtojmga/nqpflj6PvvIhjb250ZW50IOeUqCBcbiDmjaLooYzlsZXnpLrkuKTooYzlhoXlrrnvvIkKZWRhLnN5c19NZXNzYWdlQm94LnNob3dJbmZvcm1hdGlvbk1lc3NhZ2UoJ0RSQyDmo4Dmn6XlrozmiJBcbiDlhbHmo4Dmn6UgMTI4IOS4quWbvuWFg++8jOacquWPkeeOsOi/neinhCcsICfmo4Dmn6Xnu5PmnpwnLCAn55+l6YGT5LqGJyk7CgovLyAyLiDnqpflj6Pnq4vljbPlvLnlh7rvvJvmnKzmlrnms5Xml6Dov5Tlm57lgLzvvIzkuZ/kuI3pmLvloZ7lkI7nu63ku6PnoIEKY29uc29sZS5sb2coJ+W3suW8ueWHuua2iOaBr+eql+WPoycpOwpgYGAK
+# SYS\_MessageBox class
+
+> Warning: This API is now obsolete.
+>
+> Renamed to [SYS\_Dialog](./SYS_Dialog.md)
+
+System / message box class
+
+## Signature
+
+```typescript
+class SYS_MessageBox
+```
+
+## Remarks
+
+Generate message boxes
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[showConfirmationMessage(content, title, mainButtonTitle, buttonTitle, callbackFn)](./SYS_MessageBox.md)
+
+</td><td>
+
+</td><td>
+
+Show a confirmation box
+
+</td></tr>
+<tr><td>
+
+[showInformationMessage(content, title, buttonTitle)](./SYS_MessageBox.md)
+
+</td><td>
+
+</td><td>
+
+Show a message box
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### showconfirmationmessage
+
+# SYS\_MessageBox.showConfirmationMessage() method
+
+> Warning: This API is now obsolete.
+>
+> Please use [SYS\_Dialog.showConfirmationMessage()](./SYS_Dialog.md) instead
+
+Show a confirmation box
+
+## Signature
+
+```typescript
+function showConfirmationMessage(
+	content: string,
+	title?: string,
+	mainButtonTitle?: string,
+	buttonTitle?: string,
+	callbackFn?: (mainButtonClicked: boolean) => void,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+content
+
+</td><td>
+
+string
+
+</td><td>
+
+Message text. Line breaks can be used with `\n`
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Confirmation box title
+
+</td></tr>
+<tr><td>
+
+mainButtonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary button title
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Primary button title
+
+</td></tr>
+<tr><td>
+
+callbackFn
+
+</td><td>
+
+(mainButtonClicked: boolean) =&gt; void
+
+</td><td>
+
+_(Optional)_ Callback function. To call a function inside the extension, prefix the function name with the extension's unique ID, separated by a Western period `.`
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Show a confirmation box with confirm and cancel buttons
+
+## Example
+
+```javascript
+// 1. 弹出确认窗口，等待用户点击
+eda.sys_MessageBox.showConfirmationMessage(
+	'即将删除选中的 3 个图元，是否继续？',
+	'删除确认', // 窗口标题
+	'删除', // 主按钮（确认）
+	'取消', // 次按钮（取消）
+	(mainButtonClicked) => {
+		if (mainButtonClicked) {
+			console.log('用户点击了主按钮（删除）');
+		}
+		else {
+			console.log('用户点击了次按钮（取消）');
+		}
+	}
+);
+
+// 2. 窗口已弹出，本方法无返回值；回调需用户点击按钮后才会触发
+console.log('已弹出确认窗口');
+```
+
+### showinformationmessage
+
+# SYS\_MessageBox.showInformationMessage() method
+
+> Warning: This API is now obsolete.
+>
+> Please use [SYS\_Dialog.showInformationMessage()](./SYS_Dialog.md) instead
+
+Show a message box
+
+## Signature
+
+```typescript
+function showInformationMessage(content: string, title?: string, buttonTitle?: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+content
+
+</td><td>
+
+string
+
+</td><td>
+
+Message text. Line breaks can be used with `\n`
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Message box title
+
+</td></tr>
+<tr><td>
+
+buttonTitle
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Button title. If empty, the button is not displayed
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+Show a text message box
+
+## Example
+
+```javascript
+// 1. 弹出消息窗口（content 用 \n 换行展示两行内容）
+eda.sys_MessageBox.showInformationMessage('DRC 检查完成\n 共检查 128 个图元，未发现违规', '检查结果', '知道了');
+
+// 2. 窗口立即弹出；本方法无返回值，也不阻塞后续代码
+console.log('已弹出消息窗口');
+```

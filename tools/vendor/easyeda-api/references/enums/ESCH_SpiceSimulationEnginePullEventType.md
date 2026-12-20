@@ -1,1 +1,52 @@
-IyBFU0NIXF9TcGljZVNpbXVsYXRpb25FbmdpbmVQdWxsRXZlbnRUeXBlIGVudW0KClNwaWNlIHNpbXVsYXRpb24gZW5naW5lIHB1bGwgZXZlbnQgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVNDSF9TcGljZVNpbXVsYXRpb25FbmdpbmVQdWxsRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpTSU1VTEFURVxfTkVUTElTVAoKPC90ZD48dGQ+CgpgJ1NJTVVMQVRFX05FVExJU1QnYAoKPC90ZD48dGQ+Cgrku7/nnJ/nvZHooagKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClZBTElEQVRFXF9ORVRMSVNUCgo8L3RkPjx0ZD4KCmAnVkFMSURBVEVfTkVUTElTVCdgCgo8L3RkPjx0ZD4KCumqjOivgee9keihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# ESCH\_SpiceSimulationEnginePullEventType enum
+
+Spice simulation engine pull event type
+
+## Signature
+
+```typescript
+enum ESCH_SpiceSimulationEnginePullEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+SIMULATE\_NETLIST
+
+</td><td>
+
+`'SIMULATE_NETLIST'`
+
+</td><td>
+
+仿真网表
+
+</td></tr>
+<tr><td>
+
+VALIDATE\_NETLIST
+
+</td><td>
+
+`'VALIDATE_NETLIST'`
+
+</td><td>
+
+验证网表
+
+</td></tr>
+</tbody></table>

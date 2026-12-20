@@ -1,1 +1,11 @@
-aWQscHJvamVjdF9pZCxnYXBfa2V5LGRlc2NyaXB0aW9uLGltcGFjdCxvd25lcixzdGF0dXMscmFpc2VkX29uCjEsMSxNLTEsIlVTQi1DIOavjeW6p+OAgUpfUUwgMTJQIOW6p+OAgUw1IDZQIOW6p+OAgU1YMS4yNSDpm7vmsaDluqfjgIFMMSAyNTIw44CBQU8zNDAx44CBRVNEIEI1ODE5V1PjgIHmjInpjbUiLCJCT00g54Sh5rOV5a6a5qGI44CB5oiQ5pys54Sh5rOV5LywIixHMixvcGVuLCIyMDI2LTEyLTE5IDE0OjUzOjI5IgoyLDEsTS0yLCIyMDBtbSDlkIzpnaLnm7TpgKMgMTJQIEZGQ++8iOaWmeiZnyAwIOethu+8iSIsIuaOg+eivOaooee1hOmAo+aOpeaIkOacrO+8j+S6pOacnyIsIuaOoeizvOerryIsb3BlbiwiMjAyNi0xMi0xOSAxNDo1MzoyOSIKMywxLE0tMywi6Z2i5p2/5qih57WE5Zau6LK35Y+v6KGM5oCnIiwi5bCI5qGI6YeN5aSn6aKo6ZqqIixvd25lcixvcGVuLCIyMDI2LTEyLTE5IDE0OjUzOjI5Igo0LDEsTS00LCJURi0xMTAg5YWp5qGI5pyq5YeN57WQ77yIQ0Qg6IWz5pyJ54Sh44CB5p2/6auYIDEuMzIgdnMgMi4zbW3vvIkiLCJTRCDotbDlu4rlsLrlr7jjgIHmnb/og4zlubPlj7Dplovlj6MiLEcyLG9wZW4sIjIwMjYtMTItMTkgMTQ6NTM6MjkiCjUsMSxNLTUsIkVUQTYwOTgg5YWF6Zu76Zu75rWB77yIVGllciBY77yJIiwi5YWF6Zu75pmC6ZaT5Lyw566XIixHMixvcGVuLCIyMDI2LTEyLTE5IDE0OjUzOjI5Igo2LDEsTS02LCJDU1QzNTMwIGRhdGFzaGVldO+8iOS9jeWdgO+8j0lOVCDmpbXmgKfvvI9yZXNldCDmmYLluo/vvIkiLCLpn4zpq5TpqYXli5UiLEcyLG9wZW4sIjIwMjYtMTItMTkgMTQ6NTM6MjkiCjcsMSxNLTcsIumbu+iKr+Wei+iZn++8j1do77yP5a656YeP77yP5L+d6K235p2/5Y6a5bqm77yP5qW16ICz5pa55ZCRIiwi6KKL6auU6IiH57qM6IiqIixvd25lcixvcGVuLCIyMDI2LTEyLTE5IDE0OjUzOjI5Igo4LDEsTS04LCJMNCDluqcgQzkzNDkg6Z2e5a6Y5pa55ZCM5paZ6JmfIiwi6Z2i5p2/IEZQQyDlsI3kvY3oiIfnhIrmjqUiLEcyLG9wZW4sIjIwMjYtMTItMTkgMTQ6NTM6MjkiCjksMSxNLTksIuaOg+eivOaooee1hCBRTDMzMDFMIDNEIOWkluW9oiIsIumdouadvy/lpJbmrrzokL3kvY0iLFJELG9wZW4sIjIwMjYtMTItMTkgMTQ6NTM6MjkiCjEwLDEsTS0xMCwi5omA5pyJ5YWD5Lu25LmL5bqr5a2Y77yP5Zau5YO577yPTU9R77yP5Lqk5pyf77yI5YWo6YOoIFRpZXIgWO+8iSIsIueEoeS7u+S9leWgseWDueWfuuekjiIsb3duZXIsb3BlbiwiMjAyNi0xMi0xOSAxNDo1MzoyOSIK
+id,project_id,gap_key,description,impact,owner,status,raised_on
+1,1,M-1,"USB-C 母座、J_QL 12P 座、L5 6P 座、MX1.25 電池座、L1 2520、AO3401、ESD B5819WS、按鍵","BOM 無法定案、成本無法估",G2,open,"2026-12-19 14:53:29"
+2,1,M-2,"200mm 同面直連 12P FFC（料號 0 筆）","掃碼模組連接成本／交期","採購端",open,"2026-12-19 14:53:29"
+3,1,M-3,"面板模組單買可行性","專案重大風險",owner,open,"2026-12-19 14:53:29"
+4,1,M-4,"TF-110 兩案未凍結（CD 腳有無、板高 1.32 vs 2.3mm）","SD 走廊尺寸、板背平台開口",G2,open,"2026-12-19 14:53:29"
+5,1,M-5,"ETA6098 充電電流（Tier X）","充電時間估算",G2,open,"2026-12-19 14:53:29"
+6,1,M-6,"CST3530 datasheet（位址／INT 極性／reset 時序）","韌體驅動",G2,open,"2026-12-19 14:53:29"
+7,1,M-7,"電芯型號／Wh／容量／保護板厚度／極耳方向","袋體與續航",owner,open,"2026-12-19 14:53:29"
+8,1,M-8,"L4 座 C9349 非官方同料號","面板 FPC 對位與焊接",G2,open,"2026-12-19 14:53:29"
+9,1,M-9,"掃碼模組 QL3301L 3D 外形","面板/外殼落位",RD,open,"2026-12-19 14:53:29"
+10,1,M-10,"所有元件之庫存／單價／MOQ／交期（全部 Tier X）","無任何報價基礎",owner,open,"2026-12-19 14:53:29"

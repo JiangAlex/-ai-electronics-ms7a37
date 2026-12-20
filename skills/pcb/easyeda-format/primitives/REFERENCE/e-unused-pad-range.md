@@ -1,1 +1,28 @@
-IyBFVW51c2VkUGFkUmFuZ2UKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrnp7vpmaTmnKrkvb/nlKjnhIrnm5jnmoTojIPlm7QKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYEFMTGAgfCBzdHJpbmcgfCDmiYDmnIkgfAp8IGBQQURgIHwgc3RyaW5nIHwg5LuF54SK55uYIHwKfCBgVklBYCB8IHN0cmluZyB8IOS7hei/h+WtlCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS11bnVzZWQtcGFkLXJhbmdlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS11bnVzZWQtcGFkLXJhbmdlLm1kKQoK
+# EUnusedPadRange
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+移除未使用焊盘的范围
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `ALL` | string | 所有 |
+| `PAD` | string | 仅焊盘 |
+| `VIA` | string | 仅过孔 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-unused-pad-range.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-unused-pad-range.md)
+

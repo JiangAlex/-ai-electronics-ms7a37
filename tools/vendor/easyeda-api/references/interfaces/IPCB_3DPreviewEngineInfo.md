@@ -1,1 +1,119 @@
-IyBJUENCXF8zRFByZXZpZXdFbmdpbmVJbmZvIGludGVyZmFjZQoKUENCIDNEIOmihOiniOWcuuaZr+W8leaTjuS/oeaBrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCXzNEUHJldmlld0VuZ2luZUluZm8KYGBgCgojIyBSZW1hcmtzCgpgZW5naW5lYCDmoIfor4blvZPliY0gM0Qg6aKE6KeI5a6e6ZmF55Sf5pWI55qE5riy5p+T5byV5pOO77yaIGB3ZWJncHVgIOaUr+aMgeW8gOWQr+WFiei/ve+8m2BjcHVgIOS4uumdniBXZWJHUFUg546v5aKD5LiL55qE6ZmN57qn5byV5pOO44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2VuZ2luZV0oLi9JUENCXzNEUHJldmlld0VuZ2luZUluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ3dlYmdwdScgXHwgJ2NwdScKCjwvdGQ+PHRkPgoK5riy5p+T5byV5pOO5qCH6K+G77yId2ViZ3B1IC8gY3B177yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZnBzXSguL0lQQ0JfM0RQcmV2aWV3RW5naW5lSW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5b2T5YmN5riy5p+T5bin546H77yI5binL+enku+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3B0TnVtXSguL0lQQ0JfM0RQcmV2aWV3RW5naW5lSW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Zy65pmv5Zu+5YWD5oC75pWwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGVuZ2luZQoKIyBJUENCXF8zRFByZXZpZXdFbmdpbmVJbmZvLmVuZ2luZSBwcm9wZXJ0eQoK5riy5p+T5byV5pOO5qCH6K+G77yId2ViZ3B1IC8gY3B177yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5naW5lOiAnd2ViZ3B1JyB8ICdjcHUnOwpgYGAKCiMjIyBmcHMKCiMgSVBDQlxfM0RQcmV2aWV3RW5naW5lSW5mby5mcHMgcHJvcGVydHkKCuW9k+WJjea4suafk+W4p+eOh++8iOW4py/np5LvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmcHM6IG51bWJlcjsKYGBgCgojIyMgcHRudW0KCiMgSVBDQlxfM0RQcmV2aWV3RW5naW5lSW5mby5wdE51bSBwcm9wZXJ0eQoK5Zy65pmv5Zu+5YWD5oC75pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHROdW06IG51bWJlcjsKYGBgCg==
+# IPCB\_3DPreviewEngineInfo interface
+
+PCB 3D 预览场景引擎信息
+
+## Signature
+
+```typescript
+interface IPCB_3DPreviewEngineInfo
+```
+
+## Remarks
+
+`engine` 标识当前 3D 预览实际生效的渲染引擎： `webgpu` 支持开启光追；`cpu` 为非 WebGPU 环境下的降级引擎。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[engine](./IPCB_3DPreviewEngineInfo.md)
+
+</td><td>
+
+</td><td>
+
+'webgpu' \| 'cpu'
+
+</td><td>
+
+渲染引擎标识（webgpu / cpu）
+
+</td></tr>
+<tr><td>
+
+[fps](./IPCB_3DPreviewEngineInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+当前渲染帧率（帧/秒）
+
+</td></tr>
+<tr><td>
+
+[ptNum](./IPCB_3DPreviewEngineInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+场景图元总数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### engine
+
+# IPCB\_3DPreviewEngineInfo.engine property
+
+渲染引擎标识（webgpu / cpu）
+
+## Signature
+
+```typescript
+engine: 'webgpu' | 'cpu';
+```
+
+### fps
+
+# IPCB\_3DPreviewEngineInfo.fps property
+
+当前渲染帧率（帧/秒）
+
+## Signature
+
+```typescript
+fps: number;
+```
+
+### ptnum
+
+# IPCB\_3DPreviewEngineInfo.ptNum property
+
+场景图元总数
+
+## Signature
+
+```typescript
+ptNum: number;
+```

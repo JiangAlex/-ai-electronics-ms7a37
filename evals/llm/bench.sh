@@ -1,1 +1,26 @@
-IyEvYmluL2Jhc2gKIyBSdW4gb24gdGhlIEdQVSBob3N0IChjb3BpZWQgdG8gfi9sbG0vYmVuY2guc2gpLiBVc2FnZToKIyAgIGJlbmNoLnNoIDx0YWc+IDxtb2RlbC5nZ3VmPiAiPG5jbW9lIHZhbHVlcyBlLmcuIDM0IDQwPiIgW2V4dHJhIGxsYW1hLWJlbmNoIGFyZ3MuLi5dCiMgRm9yIGVhY2ggbmNtb2UgdmFsdWU6IHByb21wdCBwcm9jZXNzaW5nIChwcDUxMi84MTkyLzMyNzY4KSBhbmQgZ2VuZXJhdGlvbgojICh0ZzEyOCBhdCBkZXB0aCAwIGFuZCAzMjc2OCksIDMgcmVwZXRpdGlvbnMgZWFjaCwgcGx1cyBwZWFrIFZSQU0uCiMgQSB2YWx1ZSB0aGF0IHJ1bnMgb3V0IG9mIFZSQU0gaXMgcmVjb3JkZWQgYXMgRkFJTCBhbmQgdGhlIG5leHQgdmFsdWUgY29udGludWVzLgojIE91dHB1dDogfi9sbG0vYmVuY2gvPHRhZz5fbmNtb2U8Tj4ue3BwLHRnfS5qc29ubCBhbmQgYSBzdW1tYXJ5IGluIHRoZSBsb2cuCnNldCAtdW8gcGlwZWZhaWwKVEFHPSQxOyBNT0RFTD0kMjsgTkNNT0VfTElTVD0kMzsgc2hpZnQgMwpCSU49fi9zcmMvbGxhbWEuY3BwL2J1aWxkL2Jpbi9sbGFtYS1iZW5jaApPVVQ9fi9sbG0vYmVuY2g7IG1rZGlyIC1wICIkT1VUIgp+L2xsbS9zZXJ2ZS5zaCBzdG9wID4vZGV2L251bGwgMj4mMSB8fCB0cnVlCmZvciBOIGluICROQ01PRV9MSVNUOyBkbwogIFQ9IiR7VEFHfV9uY21vZSR7Tn0iCiAgbnZpZGlhLXNtaSAtLXF1ZXJ5LWdwdT1tZW1vcnkudXNlZCAtLWZvcm1hdD1jc3Ysbm9oZWFkZXIsbm91bml0cyAtbG1zIDUwMCA+ICIkT1VULyRULnZyYW0iICYKICBTTUk9JCEKICAiJEJJTiIgLW0gIiRNT0RFTCIgLW5nbCA5OSAtZmEgMSAtdCA2IC1yIDMgLW5jbW9lICIkTiIgXAogICAgLXAgNTEyLDgxOTIsMzI3NjggLW4gMCAtbyBqc29ubCAiJEAiID4gIiRPVVQvJFQucHAuanNvbmwiIDI+ICIkT1VULyRULnBwLmVyciIKICBQUD0kPwogICIkQklOIiAtbSAiJE1PREVMIiAtbmdsIDk5IC1mYSAxIC10IDYgLXIgMyAtbmNtb2UgIiROIiBcCiAgICAtcCAwIC1uIDEyOCAtZCAwLDMyNzY4IC1vIGpzb25sICIkQCIgPiAiJE9VVC8kVC50Zy5qc29ubCIgMj4gIiRPVVQvJFQudGcuZXJyIgogIFRHPSQ/CiAga2lsbCAkU01JIDI+L2Rldi9udWxsOyB3YWl0ICRTTUkgMj4vZGV2L251bGwKICBlY2hvICIkVCBwcF9leGl0PSRQUCB0Z19leGl0PSRURyBwZWFrX3ZyYW1fbWliPSQoc29ydCAtbiAiJE9VVC8kVC52cmFtIiB8IHRhaWwgLTEpIgpkb25lCmVjaG8gIkJFTkNIX0RPTkUgJFRBRyIK
+#!/bin/bash
+# Run on the GPU host (copied to ~/llm/bench.sh). Usage:
+#   bench.sh <tag> <model.gguf> "<ncmoe values e.g. 34 40>" [extra llama-bench args...]
+# For each ncmoe value: prompt processing (pp512/8192/32768) and generation
+# (tg128 at depth 0 and 32768), 3 repetitions each, plus peak VRAM.
+# A value that runs out of VRAM is recorded as FAIL and the next value continues.
+# Output: ~/llm/bench/<tag>_ncmoe<N>.{pp,tg}.jsonl and a summary in the log.
+set -uo pipefail
+TAG=$1; MODEL=$2; NCMOE_LIST=$3; shift 3
+BIN=~/src/llama.cpp/build/bin/llama-bench
+OUT=~/llm/bench; mkdir -p "$OUT"
+~/llm/serve.sh stop >/dev/null 2>&1 || true
+for N in $NCMOE_LIST; do
+  T="${TAG}_ncmoe${N}"
+  nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -lms 500 > "$OUT/$T.vram" &
+  SMI=$!
+  "$BIN" -m "$MODEL" -ngl 99 -fa 1 -t 6 -r 3 -ncmoe "$N" \
+    -p 512,8192,32768 -n 0 -o jsonl "$@" > "$OUT/$T.pp.jsonl" 2> "$OUT/$T.pp.err"
+  PP=$?
+  "$BIN" -m "$MODEL" -ngl 99 -fa 1 -t 6 -r 3 -ncmoe "$N" \
+    -p 0 -n 128 -d 0,32768 -o jsonl "$@" > "$OUT/$T.tg.jsonl" 2> "$OUT/$T.tg.err"
+  TG=$?
+  kill $SMI 2>/dev/null; wait $SMI 2>/dev/null
+  echo "$T pp_exit=$PP tg_exit=$TG peak_vram_mib=$(sort -n "$OUT/$T.vram" | tail -1)"
+done
+echo "BENCH_DONE $TAG"

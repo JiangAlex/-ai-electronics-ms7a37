@@ -1,1 +1,13 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICIxLjAiLAogICAgIjEuMSIKICBdLAogICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgIjEuMCI6ICLmi7zmnb/niYjmnKwgMS4wIiwKICAgICIxLjEiOiAi5ou85p2/54mI5pysIDEuMe+8m+aLvOadv+eJiOacrCAxLjHvvIjlvZPliY3pu5jorqTlgLzvvIzkuI4gcHJvMiDlkIzlgLzvvIzkuKTkuKrmiJDlkZjmmK/mnInmhI/kv53nlZnnmoTliKvlkI3vvIkiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi5ou85p2/55qE54mI5pys5a2X5q61Igp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "1.0",
+    "1.1"
+  ],
+  "enumDescriptions": {
+    "1.0": "拼板版本 1.0",
+    "1.1": "拼板版本 1.1；拼板版本 1.1（当前默认值，与 pro2 同值，两个成员是有意保留的别名）"
+  },
+  "description": "拼板的版本字段"
+}

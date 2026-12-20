@@ -1,1 +1,17 @@
-IyBUTElCXF9TeW1ib2xXaXphcmRQYXJhbXMgdHlwZQoK56ym5Y+35ZCR5a+85Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUTElCX1N5bWJvbFdpemFyZFBhcmFtcwoJPSBJTElCX1N5bWJvbFdpemFyZERpcFBhcmFtcyB8IElMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zIHwgSUxJQl9TeW1ib2xXaXphcmRTaXBQYXJhbXM7CmBgYAojIyBSZWZlcmVuY2VzCgpbSUxJQlxfU3ltYm9sV2l6YXJkRGlwUGFyYW1zXSguLi9pbnRlcmZhY2VzL0lMSUJfU3ltYm9sV2l6YXJkRGlwUGFyYW1zLm1kKTwhLS0gLS0+LCBbSUxJQlxfU3ltYm9sV2l6YXJkUWZwUGFyYW1zXSguLi9pbnRlcmZhY2VzL0lMSUJfU3ltYm9sV2l6YXJkUWZwUGFyYW1zLm1kKTwhLS0gLS0+LCBbSUxJQlxfU3ltYm9sV2l6YXJkU2lwUGFyYW1zXSguLi9pbnRlcmZhY2VzL0lMSUJfU3ltYm9sV2l6YXJkU2lwUGFyYW1zLm1kKQoKIyMgUmVtYXJrcwoK5oyJIGB0eXBlYCDkvKDlhaXlr7nlupTnrKblj7flkJHlr7znsbvlnovnmoTlrZfmrrU=
+# TLIB\_SymbolWizardParams type
+
+符号向导参数
+
+## Signature
+
+```typescript
+type TLIB_SymbolWizardParams
+	= ILIB_SymbolWizardDipParams | ILIB_SymbolWizardQfpParams | ILIB_SymbolWizardSipParams;
+```
+## References
+
+[ILIB\_SymbolWizardDipParams](../interfaces/ILIB_SymbolWizardDipParams.md)<!-- -->, [ILIB\_SymbolWizardQfpParams](../interfaces/ILIB_SymbolWizardQfpParams.md)<!-- -->, [ILIB\_SymbolWizardSipParams](../interfaces/ILIB_SymbolWizardSipParams.md)
+
+## Remarks
+
+按 `type` 传入对应符号向导类型的字段

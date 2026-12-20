@@ -1,1 +1,115 @@
-IyBJU1lTXF9NZXNzYWdlQnVzVGFzayBpbnRlcmZhY2UKCk1lc3NhZ2UgYnVzIHRhc2sKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19NZXNzYWdlQnVzVGFzawpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2FuY2VsXSguL0lTWVNfTWVzc2FnZUJ1c1Rhc2subWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgrosIPnlKjku6Xlj5bmtojku7vliqEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltleGVjdXRlXSguL0lTWVNfTWVzc2FnZUJ1c1Rhc2subWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKG1lc3NhZ2U6IGFueSkgPSZndDsgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+Cgrku7vliqHlpITnkIYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltydW5uaW5nXSguL0lTWVNfTWVzc2FnZUJ1c1Rhc2subWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgYm9vbGVhbgoKPC90ZD48dGQ+Cgrmo4Dmn6Xov5DooYznirbmgIEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2FuY2VsCgojIElTWVNcX01lc3NhZ2VCdXNUYXNrLmNhbmNlbCBwcm9wZXJ0eQoK6LCD55So5Lul5Y+W5raI5Lu75YqhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2FuY2VsOiAoKSA9PiB2b2lkOwpgYGAKCiMjIyBleGVjdXRlCgojIElTWVNcX01lc3NhZ2VCdXNUYXNrLmV4ZWN1dGUgcHJvcGVydHkKCuS7u+WKoeWkhOeQhgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmV4ZWN1dGU6IChtZXNzYWdlOiBhbnkpID0+IFByb21pc2U8dm9pZD47CmBgYAoKIyMjIHJ1bm5pbmcKCiMgSVNZU1xfTWVzc2FnZUJ1c1Rhc2sucnVubmluZyBwcm9wZXJ0eQoK5qOA5p+l6L+Q6KGM54q25oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcnVubmluZzogKCkgPT4gYm9vbGVhbjsKYGBgCg==
+# ISYS\_MessageBusTask interface
+
+Message bus task
+
+## Signature
+
+```typescript
+interface ISYS_MessageBusTask
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cancel](./ISYS_MessageBusTask.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+调用以取消任务
+
+</td></tr>
+<tr><td>
+
+[execute](./ISYS_MessageBusTask.md)
+
+</td><td>
+
+</td><td>
+
+(message: any) =&gt; Promise&lt;void&gt;
+
+</td><td>
+
+任务处理
+
+</td></tr>
+<tr><td>
+
+[running](./ISYS_MessageBusTask.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; boolean
+
+</td><td>
+
+检查运行状态
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cancel
+
+# ISYS\_MessageBusTask.cancel property
+
+调用以取消任务
+
+## Signature
+
+```typescript
+cancel: () => void;
+```
+
+### execute
+
+# ISYS\_MessageBusTask.execute property
+
+任务处理
+
+## Signature
+
+```typescript
+execute: (message: any) => Promise<void>;
+```
+
+### running
+
+# ISYS\_MessageBusTask.running property
+
+检查运行状态
+
+## Signature
+
+```typescript
+running: () => boolean;
+```

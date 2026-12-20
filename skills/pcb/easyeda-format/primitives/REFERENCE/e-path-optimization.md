@@ -1,1 +1,28 @@
-IyBFUGF0aE9wdGltaXphdGlvbgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuiiq+aOqOaMpOWvvOe6v+i3r+W+hOS8mOWMlgoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTk9ORWAgfCBzdHJpbmcgfCDml6AgfAp8IGBTSU5HTEVgIHwgc3RyaW5nIHwg5Y2V5q61IHwKfCBgQUxMYCB8IHN0cmluZyB8IOaVtOautSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wYXRoLW9wdGltaXphdGlvbi5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGF0aC1vcHRpbWl6YXRpb24ubWQpCgo=
+# EPathOptimization
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+被推挤导线路径优化
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NONE` | string | 无 |
+| `SINGLE` | string | 单段 |
+| `ALL` | string | 整段 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-path-optimization.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-path-optimization.md)
+

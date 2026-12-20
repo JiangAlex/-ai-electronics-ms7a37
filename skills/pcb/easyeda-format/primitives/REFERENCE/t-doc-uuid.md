@@ -1,1 +1,28 @@
-IyBURG9jVXVpZAoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuaWh+ahoyB1dWlkIOKAlOKAlCAqKuaZrumAmuaWh+ahoyoqCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/moLzlvI/lm77lhYMqKu+8iOacrOebruW9lemDveaYr+i/meexuyBpZCDor7TmmI7vvInvvIzlroMqKuS4jeWNoOS7u+S9leS4gOihjOaVsOaNrioq44CCCgoqKjE2IOS9jeWwj+WGmeWNgeWFrei/m+WItioq77yM57yW6L6R5Zmo5paw5bu65paH5qGj5pe26ZqP5py655Sf5oiQ77yI5oiW55Sx5LqR56uv5LiL5Y+R77yJ44CCCuaZrumAmuaWh+aho++8iOWOn+eQhuWbviAvIOWbvumhtSAvIFBDQiAvIOmdouadvyAvIOespuWPtyAvIOWwgeijhSAvIOWZqOS7tiAvIOadv+WtkCDigKbvvInpg73nlKjlroPjgIIK5ou/5a6D5Y67Kirlt6XnqIvlupMgLyDnvJPlrZjph4zlj5bpgqPku73mlofmoaMqKuOAggoK4pqg77iPICoq5Yir5LiO5Zu+5YWDIGlkIOa3t+S4uuS4gOiwiCoq77ya5Zu+5YWDIGlkIOagh+ivhuOAjOaWh+aho+mHjOeahOS4gOihjOOAje+8jOaWh+ahoyB1dWlkIOagh+ivhuOAjOWTquS4gOS7veaWh+aho+OAjeOAggoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtZG9jLXV1aWQuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LWRvYy11dWlkLm1kKQoK
+# TDocUuid
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文档 uuid —— **普通文档**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**。
+
+**16 位小写十六进制**，编辑器新建文档时随机生成（或由云端下发）。
+普通文档（原理图 / 图页 / PCB / 面板 / 符号 / 封装 / 器件 / 板子 …）都用它。
+拿它去**工程库 / 缓存里取那份文档**。
+
+⚠️ **别与图元 id 混为一谈**：图元 id 标识「文档里的一行」，文档 uuid 标识「哪一份文档」。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-doc-uuid.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-doc-uuid.md)
+

@@ -1,1 +1,142 @@
-IyBJU0NIXF9Eb2N1bWVudENvbXBvbmVudE92ZXJsYXBSZXN1bHQgaW50ZXJmYWNlCgrljp/nkIblm77lm77pobXnmoTlmajku7bph43lj6Dmo4Dmn6Xnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Eb2N1bWVudENvbXBvbmVudE92ZXJsYXBSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoZWNrZWRDb3VudF0oLi9JU0NIX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+W5b6X5pyJ5pWI5YyF5Zu055uS5bm257qz5YWl5q+U6L6D55qE5Zmo5Lu25pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3ZlcmxhcHNdKC4vSVNDSF9Eb2N1bWVudENvbXBvbmVudE92ZXJsYXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTQ0hcX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcF0oLi9JU0NIX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcC5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK55aR5Ly86YeN5Y+g55qE5Zmo5Lu25a+577yM5q+P5a+55Y+q6L+U5Zue5LiA5qyhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFnZVV1aWRdKC4vSVNDSF9Eb2N1bWVudENvbXBvbmVudE92ZXJsYXBSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuiiq+ajgOafpeeahOWOn+eQhuWbvuWbvumhtSBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5jaGVja2VkQ29tcG9uZW50c10oLi9JU0NIX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNDSFxfRG9jdW1lbnRPdmVybGFwQ29tcG9uZW50XSguL0lTQ0hfRG9jdW1lbnRPdmVybGFwQ29tcG9uZW50Lm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrmnKrog73lj5blvpfmnInmlYjljIXlm7Tnm5LnmoTlmajku7bvvIzpnZ7nqbrooajnpLrmo4Dmn6XmnKropobnm5blhajpg6jlmajku7YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hlY2tlZGNvdW50CgojIElTQ0hcX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcFJlc3VsdC5jaGVja2VkQ291bnQgcHJvcGVydHkKCuWPluW+l+acieaViOWMheWbtOebkuW5tue6s+WFpeavlOi+g+eahOWZqOS7tuaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoZWNrZWRDb3VudDogbnVtYmVyOwpgYGAKCiMjIyBvdmVybGFwcwoKIyBJU0NIXF9Eb2N1bWVudENvbXBvbmVudE92ZXJsYXBSZXN1bHQub3ZlcmxhcHMgcHJvcGVydHkKCueWkeS8vOmHjeWPoOeahOWZqOS7tuWvue+8jOavj+WvueWPqui/lOWbnuS4gOasoQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm92ZXJsYXBzOiBBcnJheTxJU0NIX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcD47CmBgYAoKIyMjIHBhZ2V1dWlkCgojIElTQ0hcX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcFJlc3VsdC5wYWdlVXVpZCBwcm9wZXJ0eQoK6KKr5qOA5p+l55qE5Y6f55CG5Zu+5Zu+6aG1IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWdlVXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1bmNoZWNrZWRjb21wb25lbnRzCgojIElTQ0hcX0RvY3VtZW50Q29tcG9uZW50T3ZlcmxhcFJlc3VsdC51bmNoZWNrZWRDb21wb25lbnRzIHByb3BlcnR5CgrmnKrog73lj5blvpfmnInmlYjljIXlm7Tnm5LnmoTlmajku7bvvIzpnZ7nqbrooajnpLrmo4Dmn6XmnKropobnm5blhajpg6jlmajku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1bmNoZWNrZWRDb21wb25lbnRzOiBBcnJheTxJU0NIX0RvY3VtZW50T3ZlcmxhcENvbXBvbmVudD47CmBgYAo=
+# ISCH\_DocumentComponentOverlapResult interface
+
+原理图图页的器件重叠检查结果
+
+## Signature
+
+```typescript
+interface ISCH_DocumentComponentOverlapResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checkedCount](./ISCH_DocumentComponentOverlapResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+取得有效包围盒并纳入比较的器件数
+
+</td></tr>
+<tr><td>
+
+[overlaps](./ISCH_DocumentComponentOverlapResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_DocumentComponentOverlap](./ISCH_DocumentComponentOverlap.md)<!-- -->&gt;
+
+</td><td>
+
+疑似重叠的器件对，每对只返回一次
+
+</td></tr>
+<tr><td>
+
+[pageUuid](./ISCH_DocumentComponentOverlapResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+被检查的原理图图页 UUID
+
+</td></tr>
+<tr><td>
+
+[uncheckedComponents](./ISCH_DocumentComponentOverlapResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_DocumentOverlapComponent](./ISCH_DocumentOverlapComponent.md)<!-- -->&gt;
+
+</td><td>
+
+未能取得有效包围盒的器件，非空表示检查未覆盖全部器件
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checkedcount
+
+# ISCH\_DocumentComponentOverlapResult.checkedCount property
+
+取得有效包围盒并纳入比较的器件数
+
+## Signature
+
+```typescript
+checkedCount: number;
+```
+
+### overlaps
+
+# ISCH\_DocumentComponentOverlapResult.overlaps property
+
+疑似重叠的器件对，每对只返回一次
+
+## Signature
+
+```typescript
+overlaps: Array<ISCH_DocumentComponentOverlap>;
+```
+
+### pageuuid
+
+# ISCH\_DocumentComponentOverlapResult.pageUuid property
+
+被检查的原理图图页 UUID
+
+## Signature
+
+```typescript
+pageUuid: string;
+```
+
+### uncheckedcomponents
+
+# ISCH\_DocumentComponentOverlapResult.uncheckedComponents property
+
+未能取得有效包围盒的器件，非空表示检查未覆盖全部器件
+
+## Signature
+
+```typescript
+uncheckedComponents: Array<ISCH_DocumentOverlapComponent>;
+```

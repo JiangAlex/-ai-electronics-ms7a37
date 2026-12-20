@@ -1,1 +1,123 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiZGVzY3JpcHRpb24iOiAi54SK55uY5a6a5LmJIiwKICAiYW55T2YiOiBbCiAgICB7CiAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJwYWRUeXBlIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWchueEiuebmO+8iOakreWchuW9oueKtu+8jHdpZHRoL2hlaWdodCDnm7jnrYnljbPkuLrmraPlnIbvvIkiLAogICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICJlbnVtIjogWwogICAgICAgICAgICAiRUxMSVBTRSIKICAgICAgICAgIF0sCiAgICAgICAgICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICAgICAgICAgIkVMTElQU0UiOiAi5ZyG54SK55uYIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgIndpZHRoIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWuve+8iG1pbO+8iSIsCiAgICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgICAgfSwKICAgICAgICAiaGVpZ2h0IjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIumrmO+8iG1pbO+8iSIsCiAgICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgICAgfQogICAgICB9LAogICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgInBhZFR5cGUiLAogICAgICAgICJ3aWR0aCIsCiAgICAgICAgImhlaWdodCIKICAgICAgXSwKICAgICAgImRlc2NyaXB0aW9uIjogIuWchueEiuebmO+8iOakreWchuW9oueKtu+8jHdpZHRoL2hlaWdodCDnm7jnrYnljbPkuLrmraPlnIbvvIkiCiAgICB9LAogICAgewogICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAicGFkVHlwZSI6IHsKICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLnn6nlvaLnhIrnm5jvvIhyYWRpdXMg5Li65ZyG6KeS5Y2K5b6E77yMMCDooajnpLrnm7Top5LvvIkiLAogICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICJlbnVtIjogWwogICAgICAgICAgICAiUkVDVCIKICAgICAgICAgIF0sCiAgICAgICAgICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICAgICAgICAgIlJFQ1QiOiAi55+p5b2i54SK55uYIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgIndpZHRoIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWuve+8iG1pbO+8iSIsCiAgICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgICAgfSwKICAgICAgICAiaGVpZ2h0IjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIumrmO+8iG1pbO+8iSIsCiAgICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgICAgfSwKICAgICAgICAicmFkaXVzIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWchuinkuWNiuW+hO+8iG1pbO+8iSIsCiAgICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgICAgfQogICAgICB9LAogICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgInBhZFR5cGUiLAogICAgICAgICJ3aWR0aCIsCiAgICAgICAgImhlaWdodCIsCiAgICAgICAgInJhZGl1cyIKICAgICAgXSwKICAgICAgImRlc2NyaXB0aW9uIjogIuefqeW9oueEiuebmO+8iHJhZGl1cyDkuLrlnIbop5LljYrlvoTvvIwwIOihqOekuuebtOinku+8iSIKICAgIH0sCiAgICB7CiAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJwYWRUeXBlIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIumVv+WchueEiuebmO+8iOiDtuWbiuW9ou+8muS4pOerr+WNiuWchuOAgeS4remXtOefqeW9ou+8iSIsCiAgICAgICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICJPVkFMIgogICAgICAgICAgXSwKICAgICAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICAgICAiT1ZBTCI6ICLplb/lnIbnhIrnm5giCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICAid2lkdGgiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5a6977yIbWls77yJIiwKICAgICAgICAgICJ0eXBlIjogIm51bWJlciIKICAgICAgICB9LAogICAgICAgICJoZWlnaHQiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi6auY77yIbWls77yJIiwKICAgICAgICAgICJ0eXBlIjogIm51bWJlciIKICAgICAgICB9CiAgICAgIH0sCiAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAicGFkVHlwZSIsCiAgICAgICAgIndpZHRoIiwKICAgICAgICAiaGVpZ2h0IgogICAgICBdLAogICAgICAiZGVzY3JpcHRpb24iOiAi6ZW/5ZyG54SK55uY77yI6IO25ZuK5b2i77ya5Lik56uv5Y2K5ZyG44CB5Lit6Ze055+p5b2i77yJIgogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInBhZFR5cGUiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5aSa6L655b2i54SK55uYIiwKICAgICAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgIlBPTFlHT04iCiAgICAgICAgICBdLAogICAgICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgICAgICJQT0xZR09OIjogIuWkmui+ueW9oueEiuebmCIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgICJwYXRoIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIueEiuebmOWkluW9ou+8mioq5pys6Lqr5bCx5piv5LiA5Liq5Y2V5aSa6L655b2iKirvvIhgVFBjYlNpbmdsZVBvbHlnb25g77yM6aaW5bC+6Ieq5Yqo6Zet5ZCI55qE5LiA5p2h5LiN6Ze05pat57q/77yJ77yMXG7kuI3mmK/lpJrovrnlvaLnmoTmlbDnu4TjgIJcblxu4pqg77iPIOacrOWtl+autSoq5LiN5pSv5oyBKiogYFtcIlJcIiwgLi4uXWAg55+p5b2i5b2i5oCB77yM5LuF5pSv5oyBIGBbXCJDSVJDTEVcIiwgY3gsIGN5LCByXWBcbuaVtOWchuS4juS4iui/sOaMh+S7pOW6j+WIl+OAgiIsCiAgICAgICAgICAidHlwZSI6ICJhcnJheSIKICAgICAgICB9CiAgICAgIH0sCiAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAicGFkVHlwZSIsCiAgICAgICAgInBhdGgiCiAgICAgIF0sCiAgICAgICJkZXNjcmlwdGlvbiI6ICLlpJrovrnlvaLnhIrnm5giCiAgICB9CiAgXQp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "description": "焊盘定义",
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "padType": {
+          "description": "圆焊盘（椭圆形状，width/height 相等即为正圆）",
+          "type": "string",
+          "enum": [
+            "ELLIPSE"
+          ],
+          "enumDescriptions": {
+            "ELLIPSE": "圆焊盘"
+          }
+        },
+        "width": {
+          "description": "宽（mil）",
+          "type": "number"
+        },
+        "height": {
+          "description": "高（mil）",
+          "type": "number"
+        }
+      },
+      "required": [
+        "padType",
+        "width",
+        "height"
+      ],
+      "description": "圆焊盘（椭圆形状，width/height 相等即为正圆）"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "padType": {
+          "description": "矩形焊盘（radius 为圆角半径，0 表示直角）",
+          "type": "string",
+          "enum": [
+            "RECT"
+          ],
+          "enumDescriptions": {
+            "RECT": "矩形焊盘"
+          }
+        },
+        "width": {
+          "description": "宽（mil）",
+          "type": "number"
+        },
+        "height": {
+          "description": "高（mil）",
+          "type": "number"
+        },
+        "radius": {
+          "description": "圆角半径（mil）",
+          "type": "number"
+        }
+      },
+      "required": [
+        "padType",
+        "width",
+        "height",
+        "radius"
+      ],
+      "description": "矩形焊盘（radius 为圆角半径，0 表示直角）"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "padType": {
+          "description": "长圆焊盘（胶囊形：两端半圆、中间矩形）",
+          "type": "string",
+          "enum": [
+            "OVAL"
+          ],
+          "enumDescriptions": {
+            "OVAL": "长圆焊盘"
+          }
+        },
+        "width": {
+          "description": "宽（mil）",
+          "type": "number"
+        },
+        "height": {
+          "description": "高（mil）",
+          "type": "number"
+        }
+      },
+      "required": [
+        "padType",
+        "width",
+        "height"
+      ],
+      "description": "长圆焊盘（胶囊形：两端半圆、中间矩形）"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "padType": {
+          "description": "多边形焊盘",
+          "type": "string",
+          "enum": [
+            "POLYGON"
+          ],
+          "enumDescriptions": {
+            "POLYGON": "多边形焊盘"
+          }
+        },
+        "path": {
+          "description": "焊盘外形：**本身就是一个单多边形**（`TPcbSinglePolygon`，首尾自动闭合的一条不间断线），\n不是多边形的数组。\n\n⚠️ 本字段**不支持** `[\"R\", ...]` 矩形形态，仅支持 `[\"CIRCLE\", cx, cy, r]`\n整圆与上述指令序列。",
+          "type": "array"
+        }
+      },
+      "required": [
+        "padType",
+        "path"
+      ],
+      "description": "多边形焊盘"
+    }
+  ]
+}

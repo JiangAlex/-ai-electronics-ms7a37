@@ -1,1 +1,14 @@
-IyBQTkxcX1ByaW1pdGl2ZUFyYyBjbGFzcwoK6Z2i5p2/IC8g5ZyG5byn5Zu+5YWD57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUE5MX1ByaW1pdGl2ZUFyYyBpbXBsZW1lbnRzIElQTkxfUHJpbWl0aXZlQVBJCmBgYAoqKkltcGxlbWVudHM6KiogW0lQTkxcX1ByaW1pdGl2ZUFQSV0oLi4vaW50ZXJmYWNlcy9JUE5MX1ByaW1pdGl2ZUFQSS5tZCkKCiMjIFJlbWFya3MKCuWchuW8p+eahOWinuWIoOaUueafpe+8jOaUr+aMgeS4pOeCueW8j+S4juWchuW/g+W8j+S4pOenjee7mOWItuaWueW8j++8iOeUsSBgYXJjVHlwZWAg6K6w5b2V77yM5Yeg5L2V5LiA5b6L5Lul6LW354K5IC8g57uI54K5IC8g5Y2K5b6EIC8geCDovbTml4vovazop5Looajovr7vvInvvJvlnZDmoIfkuLrnlLvluIPlnZDmoIfvvIhweOOAgVkg6L205ZCR5LiK5Li65q2j77yJIOWbvuWFgyBJRO+8iGBwcmltaXRpdmVJZGA8IS0tIC0tPu+8ieS4uueos+Wumuagh+ivhu+8jOWvueW6lOaVsOaNruaooeWeiyBgZ0lkYDwhLS0gLS0+77yM5Lya6K+d5YaF5LiN5Y+Y44CB6Leo5L+d5a2Y5pyJ5pWI77yb57yW6L6R5Zmo5bGV56S657yW5Y+377yIYGlkYDwhLS0gLS0+77yM5b2i5aaCIGBlYCArIOW6j+WPt++8ieeUsee8luivkeWZqOmHjeaOkuS4i+WPkeOAgeS8muWPmOWMlu+8jOS4jeS9nOS4uuWbvuWFg+agh+ivhuOAgg==
+# PNL\_PrimitiveArc class
+
+面板 / 圆弧图元类
+
+## Signature
+
+```typescript
+class PNL_PrimitiveArc implements IPNL_PrimitiveAPI
+```
+**Implements:** [IPNL\_PrimitiveAPI](../interfaces/IPNL_PrimitiveAPI.md)
+
+## Remarks
+
+圆弧的增删改查，支持两点式与圆心式两种绘制方式（由 `arcType` 记录，几何一律以起点 / 终点 / 半径 / x 轴旋转角表达）；坐标为画布坐标（px、Y 轴向上为正） 图元 ID（`primitiveId`<!-- -->）为稳定标识，对应数据模型 `gId`<!-- -->，会话内不变、跨保存有效；编辑器展示编号（`id`<!-- -->，形如 `e` + 序号）由编译器重排下发、会变化，不作为图元标识。

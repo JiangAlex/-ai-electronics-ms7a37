@@ -1,1 +1,52 @@
-IyBFUENCXF9Eb2N1bWVudENhbnZhc1VwZGF0ZUNhbGN1bGF0aW9uQWN0aXZlU3RhdHVzIGVudW0KCueUu+W4g+abtOaWsOiuoeeul+WKn+iDveeKtuaAgQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBDQl9Eb2N1bWVudENhbnZhc1VwZGF0ZUNhbGN1bGF0aW9uQWN0aXZlU3RhdHVzCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpBQ1RJVkUKCjwvdGQ+PHRkPgoKYCdhY3RpdmUnYAoKPC90ZD48dGQ+CgrlkK/nlKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCklOQUNUSVZFCgo8L3RkPjx0ZD4KCmAnaW5hY3RpdmUnYAoKPC90ZD48dGQ+CgrlgZznlKgKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_DocumentCanvasUpdateCalculationActiveStatus enum
+
+画布更新计算功能状态
+
+## Signature
+
+```typescript
+enum EPCB_DocumentCanvasUpdateCalculationActiveStatus
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ACTIVE
+
+</td><td>
+
+`'active'`
+
+</td><td>
+
+启用
+
+</td></tr>
+<tr><td>
+
+INACTIVE
+
+</td><td>
+
+`'inactive'`
+
+</td><td>
+
+停用
+
+</td></tr>
+</tbody></table>

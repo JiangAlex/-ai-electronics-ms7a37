@@ -1,1 +1,41 @@
-IyBFUGFuZWxMYXllcgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCumdouadv+WbvuWFg+eahOaJgOWcqOWxgu+8iOmdouadv+WbvuWFgyBgbGF5ZXJgIOWtl+auteeahOWPluWAvO+8iQoK4pqg77iPICoq5Y+W5YC85LiN5Zyo5pys5LuT5a6a5LmJKiog4oCU4oCUIOWug+adpeiHqiBwcm8tcGFuZWwg55qE5bGC5p6a5Li+77yM5pys57G75Z6L5Y+q5piv5pCs6L+b5p2l5Y2V54us5oiQ6aG177yMCuaWueS+v+afpeOAjOesrOWHoOWPt+aYr+WTquS4gOWxguOAjeOAguacrOS7k+Wtl+auteWjsOaYjuS4uiAqKmBudW1iZXIgfCBFUGFuZWxMYXllcmAqKu+8muWunumZheaVsOaNrumHjOWug+WwseaYrwrmma7pgJrmlbDlrZfvvIzmlLbntKfmiJDmnprkuL7kvJrorqnmtojotLnmlrnnmoTmnoTpgKDngrnnvJbor5HkuI3ov4fjgIIKCuKaoO+4jyAqKmA5OWAg5piv6Jma5p6E5bGCKirvvJrlroPkuI3ku6Pooajmn5DkuIDlsYLvvIzogIzmmK/jgIwqKumAguW6lOaJgOaciSoq44CN4oCU4oCU5bGe5LqO5q2k5bGC55qE5LiA5b6L5a+85Ye644CCCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGAtMWAgfCBudW1iZXIgfCDlm77pobUt6L6555WM5bGCIHwKfCBgMWAgfCBudW1iZXIgfCDmiZPljbDlsYIgfAp8IGAyYCB8IG51bWJlciB8IOmAj+aYjuaOp+WItiB8CnwgYDNgIHwgbnVtYmVyIHwg5p2/5qGG5bGCIHwKfCBgNGAgfCBudW1iZXIgfCDmnb/moYbmjJbnqbrvvIjmjJblrZTlsYLvvIkgfAp8IGA1YCB8IG51bWJlciB8IOiDjOiDtuaMluepuiB8CnwgYDZgIHwgbnVtYmVyIHwg54Gv5YWJ5bGCIHwKfCBgN2AgfCBudW1iZXIgfCDpvJPljIXlsYIgfAp8IGA4YCB8IG51bWJlciB8IOi+heWKqee7mOWItuWxgiB8CnwgYDk5YCB8IG51bWJlciB8IOmAguW6lOaJgOacie+8iOiZmuaehOWxgu+8ie+8muWxnuS6juatpOWxgueahOS4gOW+i+WvvOWHuiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wYW5lbC1sYXllci5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGFuZWwtbGF5ZXIubWQpCgo=
+# EPanelLayer
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+面板图元的所在层（面板图元 `layer` 字段的取值）
+
+⚠️ **取值不在本仓定义** —— 它来自 pro-panel 的层枚举，本类型只是搬进来单独成页，
+方便查「第几号是哪一层」。本仓字段声明为 **`number | EPanelLayer`**：实际数据里它就是
+普通数字，收紧成枚举会让消费方的构造点编译不过。
+
+⚠️ **`99` 是虚构层**：它不代表某一层，而是「**适应所有**」——属于此层的一律导出。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `-1` | number | 图页-边界层 |
+| `1` | number | 打印层 |
+| `2` | number | 透明控制 |
+| `3` | number | 板框层 |
+| `4` | number | 板框挖空（挖孔层） |
+| `5` | number | 背胶挖空 |
+| `6` | number | 灯光层 |
+| `7` | number | 鼓包层 |
+| `8` | number | 辅助绘制层 |
+| `99` | number | 适应所有（虚构层）：属于此层的一律导出 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-panel-layer.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-panel-layer.md)
+

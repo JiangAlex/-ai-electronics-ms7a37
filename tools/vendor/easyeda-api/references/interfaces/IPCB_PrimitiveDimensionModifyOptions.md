@@ -1,1 +1,223 @@
-IyBJUENCXF9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5bC65a+45qCH5rOo5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlRGltZW5zaW9uTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29vcmRpbmF0ZVNldD9dKC4vSVBDQl9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9QcmltaXRpdmVEaW1lbnNpb25Db29yZGluYXRlU2V0XSguLi90eXBlcy9UUENCX1ByaW1pdGl2ZURpbWVuc2lvbkNvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnZDmoIfpm4bvvIzlnZDmoIflrprkuYnop4EgW1RQQ0JcX1ByaW1pdGl2ZURpbWVuc2lvbkNvb3JkaW5hdGVTZXRdKC4uL3R5cGVzL1RQQ0JfUHJpbWl0aXZlRGltZW5zaW9uQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaW1lbnNpb25UeXBlP10oLi9JUENCX1ByaW1pdGl2ZURpbWVuc2lvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX1ByaW1pdGl2ZURpbWVuc2lvblR5cGVdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlRGltZW5zaW9uVHlwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWwuuWvuOagh+azqOexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVyP10oLi9JUENCX1ByaW1pdGl2ZURpbWVuc2lvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RQQ0JcX0xheWVyc09mRGltZW5zaW9uXSguLi90eXBlcy9UUENCX0xheWVyc09mRGltZW5zaW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVdpZHRoP10oLi9JUENCX1ByaW1pdGl2ZURpbWVuc2lvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lrr0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmVjaXNpb24/XSguL0lQQ0JfUHJpbWl0aXZlRGltZW5zaW9uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeyvuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUxvY2s/XSguL0lQQ0JfUHJpbWl0aXZlRGltZW5zaW9uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bml0P10oLi9JUENCX1ByaW1pdGl2ZURpbWVuc2lvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTWVNcX1VuaXQuTUlMTElNRVRFUl0oLi4vZW51bXMvRVNZU19Vbml0Lm1kKSBcfCBbRVNZU1xfVW5pdC5DRU5USU1FVEVSXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0LklOQ0hdKC4uL2VudW1zL0VTWVNfVW5pdC5tZCkgXHwgW0VTWVNcX1VuaXQuTUlMXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljZXkvY0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29vcmRpbmF0ZXNldAoKIyBJUENCXF9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zLmNvb3JkaW5hdGVTZXQgcHJvcGVydHkKCuWdkOagh+mbhu+8jOWdkOagh+WumuS5ieingSBbVFBDQlxfUHJpbWl0aXZlRGltZW5zaW9uQ29vcmRpbmF0ZVNldF0oLi4vdHlwZXMvVFBDQl9QcmltaXRpdmVEaW1lbnNpb25Db29yZGluYXRlU2V0Lm1kKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvb3JkaW5hdGVTZXQ/OiBUUENCX1ByaW1pdGl2ZURpbWVuc2lvbkNvb3JkaW5hdGVTZXQ7CmBgYAoKIyMjIGRpbWVuc2lvbnR5cGUKCiMgSVBDQlxfUHJpbWl0aXZlRGltZW5zaW9uTW9kaWZ5T3B0aW9ucy5kaW1lbnNpb25UeXBlIHByb3BlcnR5CgrlsLrlr7jmoIfms6jnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaW1lbnNpb25UeXBlPzogRVBDQl9QcmltaXRpdmVEaW1lbnNpb25UeXBlOwpgYGAKCiMjIyBsYXllcgoKIyBJUENCXF9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zLmxheWVyIHByb3BlcnR5CgrlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IFRQQ0JfTGF5ZXJzT2ZEaW1lbnNpb247CmBgYAoKIyMjIGxpbmV3aWR0aAoKIyBJUENCXF9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zLmxpbmVXaWR0aCBwcm9wZXJ0eQoK57q/5a69CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZVdpZHRoPzogbnVtYmVyOwpgYGAKCiMjIyBwcmVjaXNpb24KCiMgSVBDQlxfUHJpbWl0aXZlRGltZW5zaW9uTW9kaWZ5T3B0aW9ucy5wcmVjaXNpb24gcHJvcGVydHkKCueyvuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByZWNpc2lvbj86IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlbG9jawoKIyBJUENCXF9QcmltaXRpdmVEaW1lbnNpb25Nb2RpZnlPcHRpb25zLnByaW1pdGl2ZUxvY2sgcHJvcGVydHkKCuaYr+WQpumUgeWumgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUxvY2s/OiBib29sZWFuOwpgYGAKCiMjIyB1bml0CgojIElQQ0JcX1ByaW1pdGl2ZURpbWVuc2lvbk1vZGlmeU9wdGlvbnMudW5pdCBwcm9wZXJ0eQoK5Y2V5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdW5pdD86IEVTWVNfVW5pdC5NSUxMSU1FVEVSIHwgRVNZU19Vbml0LkNFTlRJTUVURVIgfCBFU1lTX1VuaXQuSU5DSCB8IEVTWVNfVW5pdC5NSUw7CmBgYAo=
+# IPCB\_PrimitiveDimensionModifyOptions interface
+
+尺寸标注修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveDimensionModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[coordinateSet?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_PrimitiveDimensionCoordinateSet](../types/TPCB_PrimitiveDimensionCoordinateSet.md)
+
+</td><td>
+
+_(Optional)_ 坐标集，坐标定义见 [TPCB\_PrimitiveDimensionCoordinateSet](../types/TPCB_PrimitiveDimensionCoordinateSet.md)
+
+</td></tr>
+<tr><td>
+
+[dimensionType?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitiveDimensionType](../enums/EPCB_PrimitiveDimensionType.md)
+
+</td><td>
+
+_(Optional)_ 尺寸标注类型
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfDimension](../types/TPCB_LayersOfDimension.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[precision?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 精度
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[unit?](./IPCB_PrimitiveDimensionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_Unit.MILLIMETER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.CENTIMETER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.INCH](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MIL](../enums/ESYS_Unit.md)
+
+</td><td>
+
+_(Optional)_ 单位
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### coordinateset
+
+# IPCB\_PrimitiveDimensionModifyOptions.coordinateSet property
+
+坐标集，坐标定义见 [TPCB\_PrimitiveDimensionCoordinateSet](../types/TPCB_PrimitiveDimensionCoordinateSet.md)
+
+## Signature
+
+```typescript
+coordinateSet?: TPCB_PrimitiveDimensionCoordinateSet;
+```
+
+### dimensiontype
+
+# IPCB\_PrimitiveDimensionModifyOptions.dimensionType property
+
+尺寸标注类型
+
+## Signature
+
+```typescript
+dimensionType?: EPCB_PrimitiveDimensionType;
+```
+
+### layer
+
+# IPCB\_PrimitiveDimensionModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfDimension;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveDimensionModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### precision
+
+# IPCB\_PrimitiveDimensionModifyOptions.precision property
+
+精度
+
+## Signature
+
+```typescript
+precision?: number;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveDimensionModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### unit
+
+# IPCB\_PrimitiveDimensionModifyOptions.unit property
+
+单位
+
+## Signature
+
+```typescript
+unit?: ESYS_Unit.MILLIMETER | ESYS_Unit.CENTIMETER | ESYS_Unit.INCH | ESYS_Unit.MIL;
+```

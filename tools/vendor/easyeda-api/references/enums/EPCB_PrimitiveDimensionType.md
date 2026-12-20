@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVEaW1lbnNpb25UeXBlIGVudW0KCkRpbWVuc2lvbiB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX1ByaW1pdGl2ZURpbWVuc2lvblR5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFOR0xFCgo8L3RkPjx0ZD4KCmAnUHJvdHJhY3RvciBEaW1lbnNpb24nYAoKPC90ZD48dGQ+Cgrop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxFTkdUSAoKPC90ZD48dGQ+CgpgJ0xlbmd0aCBEaW1lbnNpb24nYAoKPC90ZD48dGQ+Cgrplb/luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClJBRElVUwoKPC90ZD48dGQ+CgpgJ1JhZGl1cyBEaW1lbnNpb24nYAoKPC90ZD48dGQ+CgrljYrlvoQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_PrimitiveDimensionType enum
+
+Dimension type
+
+## Signature
+
+```typescript
+enum EPCB_PrimitiveDimensionType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ANGLE
+
+</td><td>
+
+`'Protractor Dimension'`
+
+</td><td>
+
+角度
+
+</td></tr>
+<tr><td>
+
+LENGTH
+
+</td><td>
+
+`'Length Dimension'`
+
+</td><td>
+
+长度
+
+</td></tr>
+<tr><td>
+
+RADIUS
+
+</td><td>
+
+`'Radius Dimension'`
+
+</td><td>
+
+半径
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,115 @@
-IyBJUENCXF9OZXRJbmZvIGludGVyZmFjZQoKTmV0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTmV0SW5mbwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sb3JdKC4vSVBDQl9OZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgcjogbnVtYmVyOyBnOiBudW1iZXI7IGI6IG51bWJlcjsgYWxwaGE6IG51bWJlciB9IFx8IG51bGwKCjwvdGQ+PHRkPgoKQ29sb3IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsZW5ndGhdKC4vSVBDQl9OZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpMZW5ndGgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXRdKC4vSVBDQl9OZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpOZXQgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2xvcgoKIyBJUENCXF9OZXRJbmZvLmNvbG9yIHByb3BlcnR5CgpDb2xvcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbG9yOiB7IHI6IG51bWJlcjsgZzogbnVtYmVyOyBiOiBudW1iZXI7IGFscGhhOiBudW1iZXIgfSB8IG51bGw7CmBgYAoKIyMjIGxlbmd0aAoKIyBJUENCXF9OZXRJbmZvLmxlbmd0aCBwcm9wZXJ0eQoKTGVuZ3RoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGVuZ3RoOiBudW1iZXI7CmBgYAoKIyMjIG5ldAoKIyBJUENCXF9OZXRJbmZvLm5ldCBwcm9wZXJ0eQoKTmV0IG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ6IHN0cmluZzsKYGBgCg==
+# IPCB\_NetInfo interface
+
+Net property
+
+## Signature
+
+```typescript
+interface IPCB_NetInfo
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color](./IPCB_NetInfo.md)
+
+</td><td>
+
+</td><td>
+
+{ r: number; g: number; b: number; alpha: number } \| null
+
+</td><td>
+
+Color
+
+</td></tr>
+<tr><td>
+
+[length](./IPCB_NetInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Length
+
+</td></tr>
+<tr><td>
+
+[net](./IPCB_NetInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Net name
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_NetInfo.color property
+
+Color
+
+## Signature
+
+```typescript
+color: { r: number; g: number; b: number; alpha: number } | null;
+```
+
+### length
+
+# IPCB\_NetInfo.length property
+
+Length
+
+## Signature
+
+```typescript
+length: number;
+```
+
+### net
+
+# IPCB\_NetInfo.net property
+
+Net name
+
+## Signature
+
+```typescript
+net: string;
+```

@@ -1,1 +1,15 @@
-IyBUTVN5bWJvbCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTUVUQSIsInRpY2tldCI6MzIsImlkIjoiTUVUQSJ9fHx7InRpdGxlIjoiUmVzaXN0b3IiLCJkZXNjcmlwdGlvbiI6IlJlc2lzdG9yIHN5bWJvbCIsInRhZ3MiOlsicGFzc2l2ZSIsImJhc2ljIl0sInNvdXJjZSI6IjJlYjdiODlkODkxMTM1ZWN8YmFjNmUzNzc5ODI4NDIzOWJlZGFlNjUzYTg4NzQwMTYiLCJkb2NUeXBlIjoyfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNZTUJPTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TWU1CT0wvbWV0YS5tZCkKCg==
+# TMSymbol 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":32,"id":"META"}||{"title":"Resistor","description":"Resistor symbol","tags":["passive","basic"],"source":"2eb7b89d891135ec|bac6e37798284239bedae653a8874016","docType":2}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/meta.md)
+

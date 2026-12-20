@@ -1,1 +1,17 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJFTExJUFNFIiwKICAgICJSRUNUIiwKICAgICJPVkFMIiwKICAgICJQT0xZR09OIgogIF0sCiAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAiRUxMSVBTRSI6ICLlnIbnhIrnm5giLAogICAgIlJFQ1QiOiAi55+p5b2i54SK55uYIiwKICAgICJPVkFMIjogIumVv+WchueEiuebmCIsCiAgICAiUE9MWUdPTiI6ICLlpJrovrnlvaLnhIrnm5giCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi54SK55uY5b2i54q257G75Z6LIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "ELLIPSE",
+    "RECT",
+    "OVAL",
+    "POLYGON"
+  ],
+  "enumDescriptions": {
+    "ELLIPSE": "圆焊盘",
+    "RECT": "矩形焊盘",
+    "OVAL": "长圆焊盘",
+    "POLYGON": "多边形焊盘"
+  },
+  "description": "焊盘形状类型"
+}

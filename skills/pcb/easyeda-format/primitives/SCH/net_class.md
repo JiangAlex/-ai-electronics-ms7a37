@@ -1,1 +1,43 @@
-IyBUTmV0Q2xhc3NXaXJlCgo+IOi/lOWbniBbU0NIIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1NDSC5tZCkKCiMjIOWumuS5iQoK572R57uc57G777yIKirnur/moLzlvI8qKu+8iQoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKuaVsOe7hOS4sioqIGBbIk5FVF9DTEFTUyIsIOWQjeensF1g77yM5Lik5q615ZCE5pyJ5ZCr5LmJ77yaCgotICoq56ysIDEg5q61KiogYCJORVRfQ0xBU1MiYCDigJTigJQg5Zu65a6a5YmN57yA77yM5qCH5Ye66L+Z5piv5ZOq5LiA56eN6K6w5b2V77ybCi0gKirnrKwgMiDmrrUqKiDigJTigJQgKirnvZHnu5znsbvnmoTlkI3lrZcqKu+8jOWNs+eUqOaIt+WcqOW3peeoi+mHjOe7mei/meS4gOe7hOe9kee7nOi1t+eahOWQjeWtlwogIO+8iOWxnuaAp+mdouadv+S4iuaYvuekuuOAgeWPr+S7peaUueeahOmCo+S4quaWh+acrO+8jCoq5LiN5piv5Lu75L2VIGlkKirvvInjgIIKICDlroMqKuS4jeWcqOacrOexu+Wei+mHjCoq77ya5YaZ55uY5pe26KKr57yW56CB6L+bIGlk44CB6K+755uY5pe25YaN5LuOIGlkIOi/mOWOn+aIkOino+eggeWQjuW9ouaAgeeahCBgbmFtZWAKICDvvIjop4EgYFROZXRDbGFzc2DvvInjgILmiYDku6UqKui9veiNt+mHjOeci+S4jeWIsOWQjeWtl++8jOS4jeimgeS7peS4uuaYr+a8j+WGmSoq44CCCgrimqDvuI8g5a6D5pivKirplK7lvI8gaWQqKiDigJTigJQg55uY5LiK5piv5pWw57uE5Liy77yI6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp77yJ77yMCuS4jeimgeaMiSAxNiDkvY0gaGV4IOWOu+agoemqjOOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG5ldHMgfCBgc3RyaW5nW11gIHwg4pyTIHwgLSB8IOe9kee7nOe7hO+8mue9kee7nOWQjeensOaVsOe7hO+8iOWAvOS4uue9kee7nOWQje+8jOS4jeaYr+WbvuWFgyBpZO+8iSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1uZXQtY2xhc3Mtd2lyZS5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG5ldHNgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU0NIL3QtbmV0LWNsYXNzLXdpcmUubWQpCgo=
+# TNetClassWire
+
+> 返回 [SCH 图元索引](../../documents/SCH.md)
+
+## 定义
+
+网络类（**线格式**）
+
+【外层数据id构造】id 是**数组串** `["NET_CLASS", 名称]`，两段各有含义：
+
+- **第 1 段** `"NET_CLASS"` —— 固定前缀，标出这是哪一种记录；
+- **第 2 段** —— **网络类的名字**，即用户在工程里给这一组网络起的名字
+  （属性面板上显示、可以改的那个文本，**不是任何 id**）。
+  它**不在本类型里**：写盘时被编码进 id、读盘时再从 id 还原成解码后形态的 `name`
+  （见 `TNetClass`）。所以**载荷里看不到名字，不要以为是漏写**。
+
+⚠️ 它是**键式 id** —— 盘上是数组串（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)），
+不要按 16 位 hex 去校验。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| nets | `string[]` | ✓ | - | 网络组：网络名称数组（值为网络名，不是图元 id） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-net-class-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `nets`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SCH/t-net-class-wire.md)
+

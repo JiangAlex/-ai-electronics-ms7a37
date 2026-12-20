@@ -1,1 +1,115 @@
-IyBJTElCXF9MaWJyYXJ5SXRlbSBpbnRlcmZhY2UKCkxpYnJhcnkgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9MaWJyYXJ5SXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVR5cGVdKC4vSUxJQl9MaWJyYXJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfTGlicmFyeVR5cGVdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCkxpYnJhcnkgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkP10oLi9JTElCX0xpYnJhcnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX0xpYnJhcnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl0eXBlCgojIElMSUJcX0xpYnJhcnlJdGVtLmxpYnJhcnlUeXBlIHByb3BlcnR5CgpMaWJyYXJ5IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VHlwZTogRUxJQl9MaWJyYXJ5VHlwZTsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSUxJQlxfTGlicmFyeUl0ZW0ubGlicmFyeVV1aWQgcHJvcGVydHkKClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkPzogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0xpYnJhcnlJdGVtLnV1aWQgcHJvcGVydHkKClVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_LibraryItem interface
+
+Library property
+
+## Signature
+
+```typescript
+interface ILIB_LibraryItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryType](./ILIB_LibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_LibraryType](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid?](./ILIB_LibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_LibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarytype
+
+# ILIB\_LibraryItem.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+libraryType: ELIB_LibraryType;
+```
+
+### libraryuuid
+
+# ILIB\_LibraryItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid?: string;
+```
+
+### uuid
+
+# ILIB\_LibraryItem.uuid property
+
+UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

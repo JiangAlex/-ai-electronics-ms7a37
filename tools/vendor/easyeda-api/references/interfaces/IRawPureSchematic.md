@@ -1,1 +1,80 @@
-IyBJUmF3UHVyZVNjaGVtYXRpYyBpbnRlcmZhY2UKCuWOn+Wni+aVsOaNriAtIHB1cmVTY2hlbWF0aWMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVJhd1B1cmVTY2hlbWF0aWMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW25sTmV0V2lyZXNdKC4vSVJhd1B1cmVTY2hlbWF0aWMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lSYXdOZXRdKC4vSVJhd05ldC5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NoZWV0c10oLi9JUmF3UHVyZVNjaGVtYXRpYy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyBcW3V1aWQ6IHN0cmluZ1xdOiBceyB1dWlkOiBzdHJpbmc7IHRpdGxlOiBzdHJpbmc7IGRpc3BsYXlUaXRsZTogc3RyaW5nOyB6SW5kZXg6IG51bWJlciBcfSBcfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5sbmV0d2lyZXMKCiMgSVJhd1B1cmVTY2hlbWF0aWMubmxOZXRXaXJlcyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5sTmV0V2lyZXM6IEFycmF5PElSYXdOZXQ+OwpgYGAKCiMjIyBzaGVldHMKCiMgSVJhd1B1cmVTY2hlbWF0aWMuc2hlZXRzIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hlZXRzOiB7IFt1dWlkOiBzdHJpbmddOiB7IHV1aWQ6IHN0cmluZzsgdGl0bGU6IHN0cmluZzsgZGlzcGxheVRpdGxlOiBzdHJpbmc7IHpJbmRleDogbnVtYmVyIH0gfTsKYGBgCg==
+# IRawPureSchematic interface
+
+原始数据 - pureSchematic
+
+## Signature
+
+```typescript
+interface IRawPureSchematic
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[nlNetWires](./IRawPureSchematic.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IRawNet](./IRawNet.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[sheets](./IRawPureSchematic.md)
+
+</td><td>
+
+</td><td>
+
+\{ \[uuid: string\]: \{ uuid: string; title: string; displayTitle: string; zIndex: number \} \}
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### nlnetwires
+
+# IRawPureSchematic.nlNetWires property
+
+## Signature
+
+```typescript
+nlNetWires: Array<IRawNet>;
+```
+
+### sheets
+
+# IRawPureSchematic.sheets property
+
+## Signature
+
+```typescript
+sheets: { [uuid: string]: { uuid: string; title: string; displayTitle: string; zIndex: number } };
+```

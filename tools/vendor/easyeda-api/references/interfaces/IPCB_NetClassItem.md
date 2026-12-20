@@ -1,1 +1,115 @@
-IyBJUENCXF9OZXRDbGFzc0l0ZW0gaW50ZXJmYWNlCgpOZXQgY2xhc3MgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9OZXRDbGFzc0l0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvbG9yXSguL0lQQ0JfTmV0Q2xhc3NJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgcjogbnVtYmVyOyBnOiBudW1iZXI7IGI6IG51bWJlcjsgYWxwaGE6IG51bWJlciB9IFx8IG51bGwKCjwvdGQ+PHRkPgoKTmV0IGNsYXNzIGNvbG9yCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JUENCX05ldENsYXNzSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTmV0IGNsYXNzIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXRzXSguL0lQQ0JfTmV0Q2xhc3NJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKTmV0IG5hbWUgYXJyYXkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29sb3IKCiMgSVBDQlxfTmV0Q2xhc3NJdGVtLmNvbG9yIHByb3BlcnR5CgpOZXQgY2xhc3MgY29sb3IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcjogeyByOiBudW1iZXI7IGc6IG51bWJlcjsgYjogbnVtYmVyOyBhbHBoYTogbnVtYmVyIH0gfCBudWxsOwpgYGAKCiMjIyBuYW1lCgojIElQQ0JcX05ldENsYXNzSXRlbS5uYW1lIHByb3BlcnR5CgpOZXQgY2xhc3MgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgbmV0cwoKIyBJUENCXF9OZXRDbGFzc0l0ZW0ubmV0cyBwcm9wZXJ0eQoKTmV0IG5hbWUgYXJyYXkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXRzOiBBcnJheTxzdHJpbmc+OwpgYGAK
+# IPCB\_NetClassItem interface
+
+Net class property
+
+## Signature
+
+```typescript
+interface IPCB_NetClassItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color](./IPCB_NetClassItem.md)
+
+</td><td>
+
+</td><td>
+
+{ r: number; g: number; b: number; alpha: number } \| null
+
+</td><td>
+
+Net class color
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_NetClassItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Net class name
+
+</td></tr>
+<tr><td>
+
+[nets](./IPCB_NetClassItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Net name array
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_NetClassItem.color property
+
+Net class color
+
+## Signature
+
+```typescript
+color: { r: number; g: number; b: number; alpha: number } | null;
+```
+
+### name
+
+# IPCB\_NetClassItem.name property
+
+Net class name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### nets
+
+# IPCB\_NetClassItem.nets property
+
+Net name array
+
+## Signature
+
+```typescript
+nets: Array<string>;
+```

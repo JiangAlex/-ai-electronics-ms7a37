@@ -1,1 +1,131 @@
-IiIiQ2xhc3NpZnkgYSByZXF1ZXN0IGludG8gdGhyZWUgaG9uZXN0IHN0YXRlcywgbm90IHR3by4KClRoZSBvd25lciBhc2tlZDogIuWVn+WLleS9h+WIlzog6Zmk5LqGIG1zN2EzNy1kcy1taWdyYXRlLTIsIOmChOacieWFtuS7lueahOS5n+aYr+W3suWujOaIkCwK5L2G5Y+I5ZyoIOWPr+WVn+WLleeahCByZXF1ZXN0ID8iCgpUaGV5IHdlcmUgcmlnaHQuIFRoZSBsaXN0IG9ubHkgaGFkIHR3byBidWNrZXRzLCBzbyB0aHJlZSBkaWZmZXJlbnQKc2l0dWF0aW9ucyBhbGwgbGFuZGVkIGluICLlj6/llZ/li5UiOgoKICAqIG5ldmVyIHJ1biBhdCBhbGwgICAgICAgICAgICAobXM3YTM3LWZ3LWJ1aWxkLTEgLSBubyBzdGF0ZSBmaWxlKQogICogcmFuIGFuZCBmaW5pc2hlZCBhcyBmYWlsZWQgICh0aGUgdGhyZWUgZ3VhcmR0ZXN0IHJlcXVlc3RzKQogICogaW50ZXJydXB0ZWQgaGFsZiB3YXkgICAgICAgIChtczdhMzctcGFydHMtdmVyaWZ5LTEgLSBwcm9jZXNzIGlzIGdvbmUpCgpPbmx5IHRoZSBmaXJzdCBvbmUgaXMgcmVhbGx5ICJ3YWl0aW5nIHRvIGJlIHN0YXJ0ZWQiLiBUaGUgc2Vjb25kIG9uZSBoYXMKYWxyZWFkeSBydW4gdG8gdGhlIGVuZCAtIHJlLXJ1bm5pbmcgaXQgY2hhbmdlcyBub3RoaW5nIHVubGVzcyB0aGUgb3duZXIKd2FudHMgdG8uIFRoZSB0aGlyZCBvbmUgZmFpbGVkIGFuZCBkb2VzIG5lZWQgYSByZS1ydW4uCgpOZXcgY2xhc3NpZmljYXRpb24sIHBlciByZXF1ZXN0OgoKICBuZXZlciAgICAgIG5vIHN0YXRlIGZpbGUgYXQgYWxsICAgICAgICAgICAgICAtPiDlj6/llZ/li5XvvIjlsJrmnKrln7fooYzvvIkKICBmYWlsZWQgICAgIHN0YXRlIHNheXMgZmFpbGVkICAgICAgICAgICAgICAgICAtPiDlt7LntZDmnZ/vvIjlpLHmlZfvvInvvIzlj6/ph43ot5EKICBzdGFsZSAgICAgIHN0YXRlIHNheXMgcnVubmluZy93YWl0aW5nIGJ1dCB0aGUKICAgICAgICAgICAgIHByb2Nlc3MgaXMgZ29uZSBhbmQgdGhlIHdvcmsgaXMKICAgICAgICAgICAgIG5vdCBmaW5pc2hlZCAgICAgICAgICAgICAgICAgICAgICAgIC0+IOS4iuasoeS4reaWt++8jOWPr+mHjei3kQogIGRvbmUgICAgICAgZXZlcnkgZGVjbGFyZWQgb3V0cHV0IGlzIHJlYWxseQogICAgICAgICAgICAgb24gZGlzayAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLT4g5bey5a6M5oiQCgpUaGUgV2ViIEdVSSBzaG93cyBmb3VyIGdyb3VwcyBzbyB0aGUgb3duZXIgY2FuIHNlZSBhdCBhIGdsYW5jZSB3aGljaCBpcwp3aGljaC4gVGhlIGd1YXJkdGVzdCByZXF1ZXN0cyBhcmUgZmluaXNoZWQgc2VsZi10ZXN0czogdGhleSBub3cgc2l0IHVuZGVyCiLlt7LntZDmnZ8iIGluc3RlYWQgb2YgcHJldGVuZGluZyB0byBiZSB3b3JrIHdhaXRpbmcgdG8gc3RhcnQuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkNPUkUgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC9xdWV1ZV9jb3JlLnB5IikKY29yZSA9IENPUkUucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBoZWxwZXIKSEVMUEVSID0gJycnCgpkZWYgY2xhc3NpZnlfcmVxdWVzdChyaWQ6IHN0ciwgcmVxOiBkaWN0KSAtPiBzdHI6CiAgICAiIiJuZXZlciB8IGZhaWxlZCB8IHN0YWxlIHwgZG9uZSAtIHRoZSBob25lc3Qgc3RhdGUgb2YgYSByZXF1ZXN0LgoKICAgIG5ldmVyICAgaXQgaGFzIG5ldmVyIGJlZW4gcnVuCiAgICBmYWlsZWQgIGl0IHJhbiB0byB0aGUgZW5kIGFuZCBlbmRlZCBpbiBmYWlsdXJlCiAgICBzdGFsZSAgIGl0IHdhcyBpbnRlcnJ1cHRlZCAodGhlIHByb2Nlc3MgaXMgZ29uZSwgdGhlIHdvcmsgaXMgbm90IGRvbmUpCiAgICBkb25lICAgIGV2ZXJ5IGRlY2xhcmVkIG91dHB1dCBpcyByZWFsbHkgb24gZGlzawogICAgIiIiCiAgICBzZiA9IFNUQVRFX0RJUiAvIGYie3JpZH0uc3RhdGUuanNvbiIKICAgIHByb2cgPSByZWFsX3Byb2dyZXNzKHJlcSkKICAgIGlmIG5vdCBzZi5leGlzdHMoKToKICAgICAgICByZXR1cm4gIm5ldmVyIgogICAgdHJ5OgogICAgICAgIHN0ID0ganNvbi5sb2FkcyhzZi5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiAibmV2ZXIiCiAgICBzdGF0dXMgPSBzdHIoc3QuZ2V0KCJzdGF0dXMiKSBvciAiIikKICAgIGlmIHN0YXR1cyA9PSAiZG9uZSIgb3IgKHByb2dbInRvdGFsIl0gYW5kIHByb2dbImRvbmUiXSk6CiAgICAgICAgcmV0dXJuICJkb25lIgogICAgaWYgc3RhdHVzID09ICJmYWlsZWQiOgogICAgICAgIHJldHVybiAiZmFpbGVkIgogICAgaWYgc3RhdHVzIGluICgicnVubmluZyIsICJ3YWl0aW5nX2FwcHJvdmFsIiwgIndhaXRpbmdfb3duZXIiLCAid2FpdGluZ19hbnN3ZXIiKToKICAgICAgICByZXR1cm4gInN0YWxlIiBpZiBzdF9waWRfZGVhZChzZikgZWxzZSAicnVubmluZyIKICAgIHJldHVybiAibmV2ZXIiCgonJycKYW5jaG9yID0gImRlZiBfcmVxdWVzdF9zdW1tYXJ5KHJlcTogZGljdCkgLT4gc3RyOiIKYXNzZXJ0IGNvcmUuY291bnQoYW5jaG9yKSA9PSAxCmNvcmUgPSBjb3JlLnJlcGxhY2UoYW5jaG9yLCBIRUxQRVIubHN0cmlwKCJcbiIpICsgYW5jaG9yKQpwcmludCgib2s6IGNsYXNzaWZ5X3JlcXVlc3QiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gZGVzY3JpYmVfcmVxdWVzdHMKT0xEID0gJycnICAgICMgVGhlIHN0YXRlIGZpbGUgY2FuIGJlIHN0YWxlOiB0aGUgYWdlbnQgbWF5IGhhdmUgd3JpdHRlbiB0aGUKICAgICMgZGVsaXZlcmFibGVzIGFuZCB0aGVuIGRpZWQgd2FpdGluZyBmb3IgYW4gYXBwcm92YWwgdGhhdCBuZXZlciBjYW1lLgogICAgIyBBc2sgdGhlIGZpbGVzIG9uIGRpc2sgd2hhdCByZWFsbHkgaGFwcGVuZWQuCiAgICBwcm9nID0gcmVhbF9wcm9ncmVzcyhyZXEpCiAgICBpZiBwcm9nWyJ0b3RhbCJdOgogICAgICAgIGlmIHByb2dbImRvbmUiXSBhbmQgbm90IGRvbmU6CiAgICAgICAgICAgIGRvbmUgPSBUcnVlCiAgICAgICAgICAgIHN0YXRlID0gIuWvpumam+eUouWHuuW3suWIsOS9je+8iHN0YXRlIOaqlOmBjuacn++8iSIKICAgICAgICBlbGlmIG5vdCBwcm9nWyJkb25lIl0gYW5kIHN0YXRlIGluICgicnVubmluZyIsICJ3YWl0aW5nX2FwcHJvdmFsIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAid2FpdGluZ19vd25lciIsICJ3YWl0aW5nX2Fuc3dlciIpOgogICAgICAgICAgICAjIHRoZSBwcm9jZXNzIGlzIGdvbmUgYnV0IHRoZSB3b3JrIGlzIG5vdCBmaW5pc2hlZCAtPiBpdCBmYWlsZWQKICAgICAgICAgICAgaWYgc3RfcGlkX2RlYWQoc2YpOgogICAgICAgICAgICAgICAgc3RhdGUgPSBmIuWkseaVl++8mueoi+W6j+W3suWBnOatou+8jOeUouWHuue8uiB7cHJvZ1sndG90YWwnXSAtIHByb2dbJ2hhdmUnXX0g5YCLIgonJycKCk5FVyA9ICcnJyAgICAjIFRoZSBzdGF0ZSBmaWxlIGNhbiBiZSBzdGFsZTogdGhlIGFnZW50IG1heSBoYXZlIHdyaXR0ZW4gdGhlCiAgICAjIGRlbGl2ZXJhYmxlcyBhbmQgdGhlbiBkaWVkIHdhaXRpbmcgZm9yIGFuIGFwcHJvdmFsIHRoYXQgbmV2ZXIgY2FtZS4KICAgICMgQXNrIHRoZSBmaWxlcyBvbiBkaXNrIHdoYXQgcmVhbGx5IGhhcHBlbmVkLgogICAgcHJvZyA9IHJlYWxfcHJvZ3Jlc3MocmVxKQogICAga2luZCA9IGNsYXNzaWZ5X3JlcXVlc3QocmlkLCByZXEpCiAgICBpZiBraW5kID09ICJkb25lIiBhbmQgbm90IGRvbmU6CiAgICAgICAgZG9uZSA9IFRydWUKICAgICAgICBzdGF0ZSA9ICLlr6bpmpvnlKLlh7rlt7LliLDkvY3vvIhzdGF0ZSDmqpTpgY7mnJ/vvIkiCiAgICBlbGlmIGtpbmQgPT0gImZhaWxlZCIgYW5kIG5vdCBzdGF0ZToKICAgICAgICBzdGF0ZSA9ICLkuIrmrKHln7fooYzlpLHmlZciCiAgICBlbGlmIGtpbmQgPT0gInN0YWxlIjoKICAgICAgICBtaXNzID0gcHJvZ1sidG90YWwiXSAtIHByb2dbImhhdmUiXQogICAgICAgIHN0YXRlID0gZiLkuIrmrKHkuK3mlrfvvIjnqIvluo/lt7LlgZzmraLvvInvvIznlKLlh7rnvLoge21pc3N9IOWAiyIgaWYgcHJvZ1sidG90YWwiXSBlbHNlICLkuIrmrKHkuK3mlrfvvIjnqIvluo/lt7LlgZzmraLvvIkiCicnJwphc3NlcnQgY29yZS5jb3VudChPTEQpID09IDEsIGYiZGVzY3JpYmUgYmxvY2sgY291bnQ9e2NvcmUuY291bnQoT0xEKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xELCBORVcpCnByaW50KCJvazogZGVzY3JpYmVfcmVxdWVzdHMgY2xhc3NpZmljYXRpb24iKQoKT0xEX1JFVCA9ICcnJyAgICAgICAgImRvbmUiOiBkb25lLAogICAgICAgICJoYXZlIjogcHJvZ1siaGF2ZSJdLCcnJwpORVdfUkVUID0gJycnICAgICAgICAiZG9uZSI6IGRvbmUsCiAgICAgICAgImtpbmQiOiBraW5kLAogICAgICAgICJoYXZlIjogcHJvZ1siaGF2ZSJdLCcnJwphc3NlcnQgY29yZS5jb3VudChPTERfUkVUKSA9PSAxLCBmInJldHVybiBjb3VudD17Y29yZS5jb3VudChPTERfUkVUKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xEX1JFVCwgTkVXX1JFVCkKcHJpbnQoIm9rOiBraW5kIGZpZWxkIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIENMSSB0ZXh0Ck9MRF9UWFQgPSAnJycgICAgICAgIGlmIGQuZ2V0KCJkb25lIik6CiAgICAgICAgICAgIGRldGFpbC5hcHBlbmQoIuW3suWujOaIkO+8jOS4jeW/heWGjeWVn+WLlSIpJycnCk5FV19UWFQgPSAnJycgICAgICAgIGlmIGQuZ2V0KCJkb25lIik6CiAgICAgICAgICAgIGRldGFpbC5hcHBlbmQoIuW3suWujOaIkO+8jOS4jeW/heWGjeWVn+WLlSIpCiAgICAgICAgZWxpZiBkLmdldCgia2luZCIpID09ICJmYWlsZWQiOgogICAgICAgICAgICBkZXRhaWwuYXBwZW5kKCLkuIrmrKHlt7Lln7fooYzlrozkvYblpLHmlZfvvIzlj6/ph43ot5EiKQogICAgICAgIGVsaWYgZC5nZXQoImtpbmQiKSA9PSAic3RhbGUiOgogICAgICAgICAgICBkZXRhaWwuYXBwZW5kKCLkuIrmrKHkuK3mlrfvvIzlj6/ph43ot5EiKQogICAgICAgIGVsaWYgZC5nZXQoImtpbmQiKSA9PSAibmV2ZXIiOgogICAgICAgICAgICBkZXRhaWwuYXBwZW5kKCLlsJrmnKrln7fooYzpgY4iKScnJwphc3NlcnQgY29yZS5jb3VudChPTERfVFhUKSA9PSAxLCBmInRleHQgY291bnQ9e2NvcmUuY291bnQoT0xEX1RYVCl9Igpjb3JlID0gY29yZS5yZXBsYWNlKE9MRF9UWFQsIE5FV19UWFQpCnByaW50KCJvazogY2xpIHRleHQiKQoKY29tcGlsZShjb3JlLCBzdHIoQ09SRSksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyIpCkNPUkUud3JpdGVfdGV4dChjb3JlLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgiY29yZSB3cml0dGVuIiwgbGVuKGNvcmUpKQo=
+"""Classify a request into three honest states, not two.
+
+The owner asked: "啟動佇列: 除了 ms7a37-ds-migrate-2, 還有其他的也是已完成,
+但又在 可啟動的 request ?"
+
+They were right. The list only had two buckets, so three different
+situations all landed in "可啟動":
+
+  * never run at all            (ms7a37-fw-build-1 - no state file)
+  * ran and finished as failed  (the three guardtest requests)
+  * interrupted half way        (ms7a37-parts-verify-1 - process is gone)
+
+Only the first one is really "waiting to be started". The second one has
+already run to the end - re-running it changes nothing unless the owner
+wants to. The third one failed and does need a re-run.
+
+New classification, per request:
+
+  never      no state file at all              -> 可啟動（尚未執行）
+  failed     state says failed                 -> 已結束（失敗），可重跑
+  stale      state says running/waiting but the
+             process is gone and the work is
+             not finished                        -> 上次中斷，可重跑
+  done       every declared output is really
+             on disk                             -> 已完成
+
+The Web GUI shows four groups so the owner can see at a glance which is
+which. The guardtest requests are finished self-tests: they now sit under
+"已結束" instead of pretending to be work waiting to start.
+"""
+from pathlib import Path
+
+CORE = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/queue_core.py")
+core = CORE.read_text(encoding="utf-8")
+
+# ------------------------------------------------------------------ helper
+HELPER = '''
+
+def classify_request(rid: str, req: dict) -> str:
+    """never | failed | stale | done - the honest state of a request.
+
+    never   it has never been run
+    failed  it ran to the end and ended in failure
+    stale   it was interrupted (the process is gone, the work is not done)
+    done    every declared output is really on disk
+    """
+    sf = STATE_DIR / f"{rid}.state.json"
+    prog = real_progress(req)
+    if not sf.exists():
+        return "never"
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception:
+        return "never"
+    status = str(st.get("status") or "")
+    if status == "done" or (prog["total"] and prog["done"]):
+        return "done"
+    if status == "failed":
+        return "failed"
+    if status in ("running", "waiting_approval", "waiting_owner", "waiting_answer"):
+        return "stale" if st_pid_dead(sf) else "running"
+    return "never"
+
+'''
+anchor = "def _request_summary(req: dict) -> str:"
+assert core.count(anchor) == 1
+core = core.replace(anchor, HELPER.lstrip("\n") + anchor)
+print("ok: classify_request")
+
+# ------------------------------------------------------------------ describe_requests
+OLD = '''    # The state file can be stale: the agent may have written the
+    # deliverables and then died waiting for an approval that never came.
+    # Ask the files on disk what really happened.
+    prog = real_progress(req)
+    if prog["total"]:
+        if prog["done"] and not done:
+            done = True
+            state = "實際產出已到位（state 檔過期）"
+        elif not prog["done"] and state in ("running", "waiting_approval",
+                                            "waiting_owner", "waiting_answer"):
+            # the process is gone but the work is not finished -> it failed
+            if st_pid_dead(sf):
+                state = f"失敗：程序已停止，產出缺 {prog['total'] - prog['have']} 個"
+'''
+
+NEW = '''    # The state file can be stale: the agent may have written the
+    # deliverables and then died waiting for an approval that never came.
+    # Ask the files on disk what really happened.
+    prog = real_progress(req)
+    kind = classify_request(rid, req)
+    if kind == "done" and not done:
+        done = True
+        state = "實際產出已到位（state 檔過期）"
+    elif kind == "failed" and not state:
+        state = "上次執行失敗"
+    elif kind == "stale":
+        miss = prog["total"] - prog["have"]
+        state = f"上次中斷（程序已停止），產出缺 {miss} 個" if prog["total"] else "上次中斷（程序已停止）"
+'''
+assert core.count(OLD) == 1, f"describe block count={core.count(OLD)}"
+core = core.replace(OLD, NEW)
+print("ok: describe_requests classification")
+
+OLD_RET = '''        "done": done,
+        "have": prog["have"],'''
+NEW_RET = '''        "done": done,
+        "kind": kind,
+        "have": prog["have"],'''
+assert core.count(OLD_RET) == 1, f"return count={core.count(OLD_RET)}"
+core = core.replace(OLD_RET, NEW_RET)
+print("ok: kind field")
+
+# ------------------------------------------------------------------ CLI text
+OLD_TXT = '''        if d.get("done"):
+            detail.append("已完成，不必再啟動")'''
+NEW_TXT = '''        if d.get("done"):
+            detail.append("已完成，不必再啟動")
+        elif d.get("kind") == "failed":
+            detail.append("上次已執行完但失敗，可重跑")
+        elif d.get("kind") == "stale":
+            detail.append("上次中斷，可重跑")
+        elif d.get("kind") == "never":
+            detail.append("尚未執行過")'''
+assert core.count(OLD_TXT) == 1, f"text count={core.count(OLD_TXT)}"
+core = core.replace(OLD_TXT, NEW_TXT)
+print("ok: cli text")
+
+compile(core, str(CORE), "exec")
+print("SYNTAX OK")
+CORE.write_text(core, encoding="utf-8")
+print("core written", len(core))

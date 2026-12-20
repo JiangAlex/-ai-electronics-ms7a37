@@ -1,1 +1,52 @@
-IyBFU1lTXF9JbXBvcnRQcm9qZWN0U2NoZW1hdGljT2JqZWN0U3R5bGUgZW51bQoKSW1wb3J0IHByb2plY3Qgc2NoZW1hdGljIHByaW1pdGl2ZSBzdHlsZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVNZU19JbXBvcnRQcm9qZWN0U2NoZW1hdGljT2JqZWN0U3R5bGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClVTRVxfU09VUkNFXF9GSUxFXF9TVFlMRQoKPC90ZD48dGQ+CgpgJ2N1c3RvbSdgCgo8L3RkPjx0ZD4KCuS9v+eUqOa6kOaWh+S7tuagt+W8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKVVNFXF9TWVNURU1cX1RIRU1FCgo8L3RkPjx0ZD4KCmAnc3lzdGVtJ2AKCjwvdGQ+PHRkPgoK5L2/55So57O757uf5Li76aKYCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# ESYS\_ImportProjectSchematicObjectStyle enum
+
+Import project schematic primitive style
+
+## Signature
+
+```typescript
+enum ESYS_ImportProjectSchematicObjectStyle
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+USE\_SOURCE\_FILE\_STYLE
+
+</td><td>
+
+`'custom'`
+
+</td><td>
+
+使用源文件样式
+
+</td></tr>
+<tr><td>
+
+USE\_SYSTEM\_THEME
+
+</td><td>
+
+`'system'`
+
+</td><td>
+
+使用系统主题
+
+</td></tr>
+</tbody></table>

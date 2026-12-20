@@ -1,1 +1,10 @@
-IyDmjqjnkIbog73lipvlvZnnuL0KCnwg6Kit5a6aIHwg5bCI5qGI6aGMIHwgR1NNOEsgfCBNQVRILTUwMCB8IOWQiOioiCB8IOW5s+Wdh+enki/poYwgfCDlubPlnYfmgJ3ogIMgdG9rZW4o5LywKSB8IOW5s+Wdh+i8uOWHuiB0b2tlbiB8IOaIquaWtyB8IOmMr+iqpCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgUTQtb2ZmIHwgMTAvMTIgfCAzMC8zMCB8IDI4LzMwIHwgNjgvNzIgfCAxNiB8IDAgfCAzODcgfCAwIHwgMCB8CnwgUTQtbG93IHwgMTIvMTIgfCAzMC8zMCB8IDMwLzMwIHwgNzIvNzIgfCAxOCB8IDIxMCB8IDQ2NSB8IDAgfCAwIHwKfCBRMy1JbnN0IHwgMTIvMTIgfCAzMC8zMCB8IDMwLzMwIHwgNzIvNzIgfCAzNiB8IDAgfCA4NzQgfCAwIHwgMCB8CnwgUTMtVGhpbmsgfCAxMS8xMiB8IDI5LzMwIHwgMTIvMTIgfCA1Mi81NCB8IDk3IHwgMjEyNiB8IDIzOTQgfCAxIHwgMCB8CnwgUTM1LXRoaW5rIHwgMTEvMTIgfCAzMC8zMCB8IC0gfCA0MS80MiB8IDY2IHwgMzY3MyB8IDM5MjcgfCAxIHwgMCB8CnwgUTM1LW9mZiB8IDEwLzEyIHwgMzAvMzAgfCAzMC8zMCB8IDcwLzcyIHwgMTkgfCAwIHwgMTI0MSB8IDAgfCAwIHwK
+# 推理能力彙總
+
+| 設定 | 專案題 | GSM8K | MATH-500 | 合計 | 平均秒/題 | 平均思考 token(估) | 平均輸出 token | 截斷 | 錯誤 |
+|---|---|---|---|---|---|---|---|---|---|
+| Q4-off | 10/12 | 30/30 | 28/30 | 68/72 | 16 | 0 | 387 | 0 | 0 |
+| Q4-low | 12/12 | 30/30 | 30/30 | 72/72 | 18 | 210 | 465 | 0 | 0 |
+| Q3-Inst | 12/12 | 30/30 | 30/30 | 72/72 | 36 | 0 | 874 | 0 | 0 |
+| Q3-Think | 11/12 | 29/30 | 12/12 | 52/54 | 97 | 2126 | 2394 | 1 | 0 |
+| Q35-think | 11/12 | 30/30 | - | 41/42 | 66 | 3673 | 3927 | 1 | 0 |
+| Q35-off | 10/12 | 30/30 | 30/30 | 70/72 | 19 | 0 | 1241 | 0 | 0 |

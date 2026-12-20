@@ -1,1 +1,459 @@
-IyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeSBpbnRlcmZhY2UKCuWwgeijheeEiuebmOWHoOS9lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5CmBgYAoKIyMgUmVtYXJrcwoK5Z2Q5qCH5Li65bCB6KOF6Ieq6Lqr5Z2Q5qCH57O777yM5Y2V5L2N5Li6IG1pbO+8jOWOn+eCueS9jeS6juWwgeijhemUmueCue+8myDml4vovazkuI7lsLrlr7jlnYfkuLrnhIrnm5joh6rouqvlj4LmlbDvvIzmnKrlj6DliqDlsIHoo4Xml4vovawKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYmJveF0oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJUENCXF9Eb2N1bWVudEJCb3hdKC4vSVBDQl9Eb2N1bWVudEJCb3gubWQpCgo8L3RkPjx0ZD4KCueEiuebmOiHqui6q+WMheWbtOebkgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlaWdodF0oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrpq5jluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltob2xlRGlhbWV0ZXI/XSguL0lMSUJfRm9vdHByaW50UGFkR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpkrvlrZTnm7TlvoQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltob2xlVHlwZT9dKC4vSUxJQl9Gb290cHJpbnRQYWRHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonUk9VTkQnIFx8ICdSRUNUJyBcfCAnU0xPVCcgXHwgJ1JPVU5EXF9SRUNUJyBcfCAnSEVYQUdPTicgXHwgJ09DVEFHT04nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrZTnsbvlnovvvIzml6DlrZTml7bnnIHnlaUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcklkc10oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O251bWJlciZndDsKCjwvdGQ+PHRkPgoK5bGC5qCH6K+G5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFkSWRdKC4vSUxJQl9Gb290cHJpbnRQYWRHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK54SK55uYIElE77yI5bCB6KOF5YaF5ZSv5LiA77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFkTnVtYmVyXSguL0lMSUJfRm9vdHByaW50UGFkR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCueEiuebmOe8luWPt++8jOWmgiBgMWAgLyBgQTFgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGxhdGVkXSguL0lMSUJfRm9vdHByaW50UGFkR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbph5HlsZ7ljJblrZQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbl0oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrml4vovazop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaGFwZV0oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9Gb290cHJpbnRQYWRTaGFwZV0oLi4vZW51bXMvRUxJQl9Gb290cHJpbnRQYWRTaGFwZS5tZCkKCjwvdGQ+PHRkPgoK54SK55uY5b2i54q2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2xvdFNpemU/XSguL0lMSUJfRm9vdHByaW50UGFkR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgbGVuZ3RoOiBudW1iZXI7IHdpZHRoOiBudW1iZXIgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOanveWtlOWwuuWvuAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSUxJQl9Gb290cHJpbnRQYWRHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50UGFkVHlwZV0oLi4vZW51bXMvRUxJQl9Gb290cHJpbnRQYWRUeXBlLm1kKQoKPC90ZD48dGQ+CgrnhIrnm5jlip/og70KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aF0oLi9JTElCX0Zvb3RwcmludFBhZEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlrr3luqbvvIjlnIblvaLnmoTnm7TlvoTlkIzmoLforrDlvZXlnKjmraTlrZfmrrXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lMSUJfRm9vdHByaW50UGFkR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuS4reW/g+eCuSBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSUxJQl9Gb290cHJpbnRQYWRHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Lit5b+D54K5IFkg5Z2Q5qCHCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJib3gKCiMgSUxJQlxfRm9vdHByaW50UGFkR2VvbWV0cnkuYmJveCBwcm9wZXJ0eQoK54SK55uY6Ieq6Lqr5YyF5Zu055uSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYmJveDogSVBDQl9Eb2N1bWVudEJCb3g7CmBgYAoKIyMgUmVtYXJrcwoK5bey5ZCr5peL6L2s5ZCO55qE5a6e6ZmF5aSW5buT77yM55So5LqO6Ze06Led5LiO6YeN5Y+g5Yik5patCgojIyMgaGVpZ2h0CgojIElMSUJcX0Zvb3RwcmludFBhZEdlb21ldHJ5LmhlaWdodCBwcm9wZXJ0eQoK6auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIGhvbGVkaWFtZXRlcgoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5ob2xlRGlhbWV0ZXIgcHJvcGVydHkKCumSu+WtlOebtOW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGVEaWFtZXRlcj86IG51bWJlcjsKYGBgCgojIyBSZW1hcmtzCgrku4XpgJrlrZTkuI7lrprkvY3lrZTmkLrluKYKCiMjIyBob2xldHlwZQoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5ob2xlVHlwZSBwcm9wZXJ0eQoK5a2U57G75Z6L77yM5peg5a2U5pe255yB55WlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaG9sZVR5cGU/OiAnUk9VTkQnIHwgJ1JFQ1QnIHwgJ1NMT1QnIHwgJ1JPVU5EX1JFQ1QnIHwgJ0hFWEFHT04nIHwgJ09DVEFHT04nOwpgYGAKCiMjIyBsYXllcmlkcwoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5sYXllcklkcyBwcm9wZXJ0eQoK5bGC5qCH6K+G5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXJJZHM6IEFycmF5PG51bWJlcj47CmBgYAoKIyMgUmVtYXJrcwoK6YCa5a2U54SK55uY6KaG55uW5aSa5bGC77yM6KGo6LS054SK55uY6YCa5bi45Y+q5pyJ5Y2V5bGC77yb5Y+W5YC85LiOIGBwY2JfTGF5ZXJgIOeahOWxgiBJRCDkuIDoh7QKCiMjIyBwYWRpZAoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5wYWRJZCBwcm9wZXJ0eQoK54SK55uYIElE77yI5bCB6KOF5YaF5ZSv5LiA77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFkSWQ6IHN0cmluZzsKYGBgCgojIyMgcGFkbnVtYmVyCgojIElMSUJcX0Zvb3RwcmludFBhZEdlb21ldHJ5LnBhZE51bWJlciBwcm9wZXJ0eQoK54SK55uY57yW5Y+377yM5aaCIGAxYCAvIGBBMWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWROdW1iZXI6IHN0cmluZzsKYGBgCgojIyMgcGxhdGVkCgojIElMSUJcX0Zvb3RwcmludFBhZEdlb21ldHJ5LnBsYXRlZCBwcm9wZXJ0eQoK5piv5ZCm6YeR5bGe5YyW5a2UCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGxhdGVkOiBib29sZWFuOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb246IG51bWJlcjsKYGBgCgojIyMgc2hhcGUKCiMgSUxJQlxfRm9vdHByaW50UGFkR2VvbWV0cnkuc2hhcGUgcHJvcGVydHkKCueEiuebmOW9oueKtgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNoYXBlOiBFTElCX0Zvb3RwcmludFBhZFNoYXBlOwpgYGAKCiMjIyBzbG90c2l6ZQoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS5zbG90U2l6ZSBwcm9wZXJ0eQoK5qe95a2U5bC65a+4CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2xvdFNpemU/OiB7IGxlbmd0aDogbnVtYmVyOyB3aWR0aDogbnVtYmVyIH07CmBgYAoKIyMgUmVtYXJrcwoK5LuF5qe95a2U5pC65bim77yM6KGo56S65qe96ZW/5LiO5qe95a69CgojIyMgdHlwZQoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS50eXBlIHByb3BlcnR5CgrnhIrnm5jlip/og70KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFTElCX0Zvb3RwcmludFBhZFR5cGU7CmBgYAoKIyMjIHdpZHRoCgojIElMSUJcX0Zvb3RwcmludFBhZEdlb21ldHJ5LndpZHRoIHByb3BlcnR5Cgrlrr3luqbvvIjlnIblvaLnmoTnm7TlvoTlkIzmoLforrDlvZXlnKjmraTlrZfmrrXvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElMSUJcX0Zvb3RwcmludFBhZEdlb21ldHJ5LnggcHJvcGVydHkKCuS4reW/g+eCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJTElCXF9Gb290cHJpbnRQYWRHZW9tZXRyeS55IHByb3BlcnR5CgrkuK3lv4PngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# ILIB\_FootprintPadGeometry interface
+
+封装焊盘几何
+
+## Signature
+
+```typescript
+interface ILIB_FootprintPadGeometry
+```
+
+## Remarks
+
+坐标为封装自身坐标系，单位为 mil，原点位于封装锚点； 旋转与尺寸均为焊盘自身参数，未叠加封装旋转
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bbox](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_DocumentBBox](./IPCB_DocumentBBox.md)
+
+</td><td>
+
+焊盘自身包围盒
+
+</td></tr>
+<tr><td>
+
+[height](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+高度
+
+</td></tr>
+<tr><td>
+
+[holeDiameter?](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 钻孔直径
+
+</td></tr>
+<tr><td>
+
+[holeType?](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+'ROUND' \| 'RECT' \| 'SLOT' \| 'ROUND\_RECT' \| 'HEXAGON' \| 'OCTAGON'
+
+</td><td>
+
+_(Optional)_ 孔类型，无孔时省略
+
+</td></tr>
+<tr><td>
+
+[layerIds](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+层标识列表
+
+</td></tr>
+<tr><td>
+
+[padId](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+焊盘 ID（封装内唯一）
+
+</td></tr>
+<tr><td>
+
+[padNumber](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+焊盘编号，如 `1` / `A1`
+
+</td></tr>
+<tr><td>
+
+[plated](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否金属化孔
+
+</td></tr>
+<tr><td>
+
+[rotation](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+旋转角度
+
+</td></tr>
+<tr><td>
+
+[shape](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintPadShape](../enums/ELIB_FootprintPadShape.md)
+
+</td><td>
+
+焊盘形状
+
+</td></tr>
+<tr><td>
+
+[slotSize?](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+\{ length: number; width: number \}
+
+</td><td>
+
+_(Optional)_ 槽孔尺寸
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintPadType](../enums/ELIB_FootprintPadType.md)
+
+</td><td>
+
+焊盘功能
+
+</td></tr>
+<tr><td>
+
+[width](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+宽度（圆形的直径同样记录在此字段）
+
+</td></tr>
+<tr><td>
+
+[x](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ILIB_FootprintPadGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bbox
+
+# ILIB\_FootprintPadGeometry.bbox property
+
+焊盘自身包围盒
+
+## Signature
+
+```typescript
+bbox: IPCB_DocumentBBox;
+```
+
+## Remarks
+
+已含旋转后的实际外廓，用于间距与重叠判断
+
+### height
+
+# ILIB\_FootprintPadGeometry.height property
+
+高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### holediameter
+
+# ILIB\_FootprintPadGeometry.holeDiameter property
+
+钻孔直径
+
+## Signature
+
+```typescript
+holeDiameter?: number;
+```
+
+## Remarks
+
+仅通孔与定位孔携带
+
+### holetype
+
+# ILIB\_FootprintPadGeometry.holeType property
+
+孔类型，无孔时省略
+
+## Signature
+
+```typescript
+holeType?: 'ROUND' | 'RECT' | 'SLOT' | 'ROUND_RECT' | 'HEXAGON' | 'OCTAGON';
+```
+
+### layerids
+
+# ILIB\_FootprintPadGeometry.layerIds property
+
+层标识列表
+
+## Signature
+
+```typescript
+layerIds: Array<number>;
+```
+
+## Remarks
+
+通孔焊盘覆盖多层，表贴焊盘通常只有单层；取值与 `pcb_Layer` 的层 ID 一致
+
+### padid
+
+# ILIB\_FootprintPadGeometry.padId property
+
+焊盘 ID（封装内唯一）
+
+## Signature
+
+```typescript
+padId: string;
+```
+
+### padnumber
+
+# ILIB\_FootprintPadGeometry.padNumber property
+
+焊盘编号，如 `1` / `A1`
+
+## Signature
+
+```typescript
+padNumber: string;
+```
+
+### plated
+
+# ILIB\_FootprintPadGeometry.plated property
+
+是否金属化孔
+
+## Signature
+
+```typescript
+plated: boolean;
+```
+
+### rotation
+
+# ILIB\_FootprintPadGeometry.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### shape
+
+# ILIB\_FootprintPadGeometry.shape property
+
+焊盘形状
+
+## Signature
+
+```typescript
+shape: ELIB_FootprintPadShape;
+```
+
+### slotsize
+
+# ILIB\_FootprintPadGeometry.slotSize property
+
+槽孔尺寸
+
+## Signature
+
+```typescript
+slotSize?: { length: number; width: number };
+```
+
+## Remarks
+
+仅槽孔携带，表示槽长与槽宽
+
+### type
+
+# ILIB\_FootprintPadGeometry.type property
+
+焊盘功能
+
+## Signature
+
+```typescript
+type: ELIB_FootprintPadType;
+```
+
+### width
+
+# ILIB\_FootprintPadGeometry.width property
+
+宽度（圆形的直径同样记录在此字段）
+
+## Signature
+
+```typescript
+width: number;
+```
+
+### x
+
+# ILIB\_FootprintPadGeometry.x property
+
+中心点 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ILIB\_FootprintPadGeometry.y property
+
+中心点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

@@ -1,1 +1,803 @@
-IyBETVRcX0ZvbGRlciBjbGFzcwoKRG9jdW1lbnQgdHJlZSAvIEZvbGRlciBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIERNVF9Gb2xkZXIKYGBgCgojIyBSZW1hcmtzCgrmnKznsbvmjqXlj6Pku4XlnKggXCpcKuWcqOe6v+aooeW8j1wqXCog5LiL5Y+v55So77yM5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/546v5aKD5LiL6LCD55So5bCG5aSx6LSlCgrlt6XnqIvmoJHlvILmraXliLfmlrDvvJvlhpnmk43kvZzmiJbor7vlj5bliJfooajlkI7lvpfliLDml6fmlbDmja7ml7bvvIzlhYjosIPnlKggW3dhaXRGb3JSZWFkeV0oLi9ETVRfUHJvamVjdC5tZCkg562J5b6F5ZCO6YeN6K+VCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlRm9sZGVyKGZvbGRlck5hbWUsIHRlYW1VdWlkLCBwYXJlbnRGb2xkZXJVdWlkLCBkZXNjcmlwdGlvbildKC4vRE1UX0ZvbGRlci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ3JlYXRlIEZvbGRlcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZUZvbGRlcih0ZWFtVXVpZCwgZm9sZGVyVXVpZCldKC4vRE1UX0ZvbGRlci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpEZWxldGUgRm9sZGVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsRm9sZGVyc1V1aWQodGVhbVV1aWQpXSguL0RNVF9Gb2xkZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBVVUlEcyBvZiBhbGwgZm9sZGVycwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEZvbGRlckluZm8odGVhbVV1aWQsIGZvbGRlclV1aWQpXSguL0RNVF9Gb2xkZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IEZvbGRlciBkZXRhaWxlZCBwcm9wZXJ0aWVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5Rm9sZGVyRGVzY3JpcHRpb24odGVhbVV1aWQsIGZvbGRlclV1aWQsIGRlc2NyaXB0aW9uKV0oLi9ETVRfRm9sZGVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBNb2RpZnkgRm9sZGVyIGRlc2NyaXB0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5Rm9sZGVyTmFtZSh0ZWFtVXVpZCwgZm9sZGVyVXVpZCwgZm9sZGVyTmFtZSldKC4vRE1UX0ZvbGRlci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpNb2RpZnkgRm9sZGVyIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb3ZlRm9sZGVyVG9Gb2xkZXIodGVhbVV1aWQsIGZvbGRlclV1aWQsIHBhcmVudEZvbGRlclV1aWQpXSguL0RNVF9Gb2xkZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKTW92ZSBmb2xkZXIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNyZWF0ZWZvbGRlcgoKIyBETVRcX0ZvbGRlci5jcmVhdGVGb2xkZXIoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNyZWF0ZSBGb2xkZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjcmVhdGVGb2xkZXIoCglmb2xkZXJOYW1lOiBzdHJpbmcsCgl0ZWFtVXVpZDogc3RyaW5nLAoJcGFyZW50Rm9sZGVyVXVpZD86IHN0cmluZywKCWRlc2NyaXB0aW9uPzogc3RyaW5nLAopOiBQcm9taXNlPHN0cmluZyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmZvbGRlck5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkZvbGRlciBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0ZWFtVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGVhbSBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwYXJlbnRGb2xkZXJVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUGFyZW50IGZvbGRlciBVVUlELiBJZiBub3Qgc3BlY2lmaWVkLCBpdCBpcyB0aGUgcm9vdCBmb2xkZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmRlc2NyaXB0aW9uCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRm9sZGVyIGRlc2NyaXB0aW9uCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsKCkZvbGRlciBVVUlELCBpZiBpdCBpcyBgdW5kZWZpbmVkYCBjcmVhdGlvbiBmYWlscwoKIyMgUmVtYXJrcwoKXCpcKuW3peeoi+agkeW8guatpeabtOaWsFwqXCrvvJrliJvlu7rjgIHkv67mlLnjgIHliKDpmaTjgIHlpI3liLbmiJbnp7vliqjmlofmoaPlkI7or7vlj5blvpfliLDml6fmlbDmja7ml7bvvIzlhYjosIPnlKggW3dhaXRGb3JSZWFkeV0oLi9ETVRfUHJvamVjdC5tZCkg562J5b6F5ZCO6YeN6K+VCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWPluW9k+WJjeW3peeoi+aJgOWxnuWboumYn++8jOS9nOS4uuaWh+S7tuWkueeahOW9kuWxngpjb25zdCBwcm9qZWN0SW5mbyA9IGF3YWl0IGVkYS5kbXRfUHJvamVjdC5nZXRDdXJyZW50UHJvamVjdEluZm8oKTsKY29uc3QgdGVhbVV1aWQgPSBwcm9qZWN0SW5mby50ZWFtVXVpZDsKCi8vIDIuIOWcqOWboumYn+agueebruW9leS4i+WIm+W7uua1i+ivleaWh+S7tuWkuQpjb25zdCBmb2xkZXJVdWlkID0gYXdhaXQgZWRhLmRtdF9Gb2xkZXIuY3JlYXRlRm9sZGVyKCflmInnq4vliJvnpLrkvotf5paH5Lu25aS5JywgdGVhbVV1aWQpOwoKLy8gMy4g562J5b6F5bel5L2c5Yy65ZCM5q2l5ZCO5Zue6K+777yM56Gu6K6k5paH5Lu25aS55bey6JC95ZywCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxNTAwKSk7CmNvbnN0IGZvbGRlckluZm8gPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5nZXRGb2xkZXJJbmZvKHRlYW1VdWlkLCBmb2xkZXJVdWlkKTsKCmNvbnNvbGUubG9nKCdmb2xkZXJVdWlkOicsIGZvbGRlclV1aWQpOwpjb25zb2xlLmxvZygnbmFtZTonLCBmb2xkZXJJbmZvPy5uYW1lKTsKY29uc29sZS5sb2coJ3BhcmVudEZvbGRlclV1aWQ6JywgZm9sZGVySW5mbz8ucGFyZW50Rm9sZGVyVXVpZCA9PT0gdGVhbVV1aWQgPyAnKOWboumYn+agueebruW9lSknIDogZm9sZGVySW5mbz8ucGFyZW50Rm9sZGVyVXVpZCk7CmBgYAoKIyMjIGRlbGV0ZWZvbGRlcgoKIyBETVRcX0ZvbGRlci5kZWxldGVGb2xkZXIoKSBtZXRob2QKCkRlbGV0ZSBGb2xkZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkZWxldGVGb2xkZXIodGVhbVV1aWQ6IHN0cmluZywgZm9sZGVyVXVpZDogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdGVhbVV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClRlYW0gVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZm9sZGVyVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRm9sZGVyIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciB0aGUgb3BlcmF0aW9uIGlzIHN1Y2Nlc3NmdWwKCiMjIFJlbWFya3MKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlj5blvZPliY3lt6XnqIvmiYDlsZ7lm6LpmJ8KY29uc3QgcHJvamVjdEluZm8gPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuZ2V0Q3VycmVudFByb2plY3RJbmZvKCk7CmNvbnN0IHRlYW1VdWlkID0gcHJvamVjdEluZm8udGVhbVV1aWQ7CgovLyAyLiDliJvlu7rkuJPnlKjmtYvor5Xmlofku7blpLnvvIjpgb/lhY3liqjliLDnlKjmiLfnjrDmnInnm67lvZXvvIkKY29uc3QgZm9sZGVyVXVpZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLmNyZWF0ZUZvbGRlcign5ZiJ56uL5Yib56S65L6LX+W+heWIoOmZpCcsIHRlYW1VdWlkKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKCi8vIDMuIOWIoOmZpOivpeaWh+S7tuWkuQpjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLmRtdF9Gb2xkZXIuZGVsZXRlRm9sZGVyKHRlYW1VdWlkLCBmb2xkZXJVdWlkKTsKCi8vIDQuIOWbnuivu+ehruiupOW3suWIoOmZpO+8iOi/lOWbniB1bmRlZmluZWQg6K+05piO5paH5Lu25aS55bey5LiN5a2Y5Zyo77yJCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmNvbnN0IGZvbGRlckluZm8gPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5nZXRGb2xkZXJJbmZvKHRlYW1VdWlkLCBmb2xkZXJVdWlkKTsKCmNvbnNvbGUubG9nKCdkZWxldGVkOicsIGRlbGV0ZWQpOwpjb25zb2xlLmxvZygnZm9sZGVySW5mbyBhZnRlciBkZWxldGU6JywgZm9sZGVySW5mbyA9PT0gdW5kZWZpbmVkID8gJ+W3suS4jeWtmOWcqCcgOiAn5LuN5a2Y5ZyoJyk7CmBgYAoKIyMjIGdldGFsbGZvbGRlcnN1dWlkCgojIERNVFxfRm9sZGVyLmdldEFsbEZvbGRlcnNVdWlkKCkgbWV0aG9kCgpHZXQgdGhlIFVVSURzIG9mIGFsbCBmb2xkZXJzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0QWxsRm9sZGVyc1V1aWQodGVhbVV1aWQ6IHN0cmluZyk6IFByb21pc2U8QXJyYXk8c3RyaW5nPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRlYW1VdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUZWFtIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoKRm9sZGVyIFVVSUQgYXJyYXkKCiMjIFJlbWFya3MKClRoaXMgQVBJIGlnbm9yZXMgaGllcmFyY2h5IGluZm9ybWF0aW9uLiBJdCB3aWxsIHJldHVybiB0aGUgVVVJRHMgb2YgZm9sZGVycyBhdCBhbGwgbGV2ZWxzIGFuZCBwbGFjZSB0aGVtIGluIGEgb25lLWRpbWVuc2lvbmFsIGFycmF5CgpcKlwq5bel56iL5qCR5byC5q2l5pu05pawXCpcKu+8muWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOOAgeWkjeWItuaIluenu+WKqOaWh+aho+WQjuivu+WPluW+l+WIsOaXp+aVsOaNruaXtu+8jOWFiOiwg+eUqCBbd2FpdEZvclJlYWR5XSguL0RNVF9Qcm9qZWN0Lm1kKSDnrYnlvoXlkI7ph43or5UKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Y+W5b2T5YmN5bel56iL5omA5bGe5Zui6ZifCmNvbnN0IHByb2plY3RJbmZvID0gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOwpjb25zdCB0ZWFtVXVpZCA9IHByb2plY3RJbmZvLnRlYW1VdWlkOwoKLy8gMi4g5Yib5bu65LiA5Liq5rWL6K+V5paH5Lu25aS577yM5L+d6K+B5YiX6KGo6YeM5pyJ5paw6L+R5Yib5bu655qE5a+56LGhCmNvbnN0IGZvbGRlclV1aWQgPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5jcmVhdGVGb2xkZXIoJ+WYieeri+WIm+ekuuS+i1/nm5jngrknLCB0ZWFtVXVpZCk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxNTAwKSk7CgovLyAzLiDojrflj5bmiYDmnInmlofku7blpLkgVVVJRO+8jOehruiupOa1i+ivleaWh+S7tuWkueWcqOWIlwpjb25zdCBhbGxVdWlkcyA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLmdldEFsbEZvbGRlcnNVdWlkKHRlYW1VdWlkKTsKCmNvbnNvbGUubG9nKCdmb2xkZXJVdWlkOicsIGZvbGRlclV1aWQpOwpjb25zb2xlLmxvZygndG90YWwgZm9sZGVyczonLCBhbGxVdWlkcy5sZW5ndGgpOwpjb25zb2xlLmxvZygndGVzdCBmb2xkZXIgaW5jbHVkZWQ6JywgYWxsVXVpZHMuaW5jbHVkZXMoZm9sZGVyVXVpZCkpOwoKLy8gNC4g5riF55CG5rWL6K+V5paH5Lu25aS577yI5p+l6K+i57G75qGI5L6L5LiN55WZ5rWL6K+V5a+56LGh77yJCmF3YWl0IGVkYS5kbXRfRm9sZGVyLmRlbGV0ZUZvbGRlcih0ZWFtVXVpZCwgZm9sZGVyVXVpZCk7CmBgYAoKIyMjIGdldGZvbGRlcmluZm8KCiMgRE1UXF9Gb2xkZXIuZ2V0Rm9sZGVySW5mbygpIG1ldGhvZAoKR2V0IEZvbGRlciBkZXRhaWxlZCBwcm9wZXJ0aWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0Rm9sZGVySW5mbyh0ZWFtVXVpZDogc3RyaW5nLCBmb2xkZXJVdWlkOiBzdHJpbmcpOiBQcm9taXNlPElETVRfRm9sZGVySXRlbSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRlYW1VdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUZWFtIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmZvbGRlclV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkZvbGRlciBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lETVRcX0ZvbGRlckl0ZW1dKC4uL2ludGVyZmFjZXMvSURNVF9Gb2xkZXJJdGVtLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpGb2xkZXIgcHJvcGVydHk7IGlmIGl0IGlzIGB1bmRlZmluZWRgPCEtLSAtLT4sIHRoZSByZXRyaWV2YWwgZmFpbGVkCgojIyBSZW1hcmtzCgpXaGVuIFtwYXJlbnRGb2xkZXJVdWlkXSguLi9pbnRlcmZhY2VzL0lETVRfRm9sZGVySXRlbS5tZCkgZXF1YWxzIFt0ZWFtVXVpZF0oLi4vaW50ZXJmYWNlcy9JRE1UX0ZvbGRlckl0ZW0ubWQpPCEtLSAtLT4sIGl0IG1lYW5zIHRoZSBjdXJyZW50IGZvbGRlciBpcyBhIGZpcnN0LWxldmVsIGZvbGRlciB1bmRlciB0aGUgc3BlY2lmaWVkIHRlYW0KClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlj5blvZPliY3lt6XnqIvmiYDlsZ7lm6LpmJ8KY29uc3QgcHJvamVjdEluZm8gPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuZ2V0Q3VycmVudFByb2plY3RJbmZvKCk7CmNvbnN0IHRlYW1VdWlkID0gcHJvamVjdEluZm8udGVhbVV1aWQ7CgovLyAyLiDliJvlu7rluKbmj4/ov7DnmoTmtYvor5Xmlofku7blpLnvvIznrYkgMS41cyDorqnlt6XkvZzljLrlkIzmraUKY29uc3QgZm9sZGVyVXVpZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLmNyZWF0ZUZvbGRlcign5ZiJ56uL5Yib56S65L6LX+afpeivoicsIHRlYW1VdWlkLCB1bmRlZmluZWQsICflmInnq4vliJvnpLrkvovvvJrliJ3lp4vmj4/ov7AnKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKCi8vIDMuIOafpeivouaWh+S7tuWkueivpue7huWxnuaApwpjb25zdCBmb2xkZXJJbmZvID0gYXdhaXQgZWRhLmRtdF9Gb2xkZXIuZ2V0Rm9sZGVySW5mbyh0ZWFtVXVpZCwgZm9sZGVyVXVpZCk7Cgpjb25zb2xlLmxvZygnZm9sZGVyVXVpZDonLCBmb2xkZXJVdWlkKTsKY29uc29sZS5sb2coJ2ZvbGRlckluZm86JywgSlNPTi5zdHJpbmdpZnkoewoJbmFtZTogZm9sZGVySW5mbz8ubmFtZSwKCWRlc2NyaXB0aW9uOiBmb2xkZXJJbmZvPy5kZXNjcmlwdGlvbiwKCXBhcmVudEZvbGRlclV1aWQ6IGZvbGRlckluZm8/LnBhcmVudEZvbGRlclV1aWQsCgl0ZWFtVXVpZDogZm9sZGVySW5mbz8udGVhbVV1aWQsCn0pKTsKCi8vIDQuIOa4heeQhua1i+ivleaWh+S7tuWkue+8iOafpeivouexu+ahiOS+i+S4jeeVmea1i+ivleWvueixoe+8iQphd2FpdCBlZGEuZG10X0ZvbGRlci5kZWxldGVGb2xkZXIodGVhbVV1aWQsIGZvbGRlclV1aWQpOwpgYGAKCiMjIyBtb2RpZnlmb2xkZXJkZXNjcmlwdGlvbgoKIyBETVRcX0ZvbGRlci5tb2RpZnlGb2xkZXJEZXNjcmlwdGlvbigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKTW9kaWZ5IEZvbGRlciBkZXNjcmlwdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG1vZGlmeUZvbGRlckRlc2NyaXB0aW9uKAoJdGVhbVV1aWQ6IHN0cmluZywKCWZvbGRlclV1aWQ6IHN0cmluZywKCWRlc2NyaXB0aW9uPzogc3RyaW5nLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp0ZWFtVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGVhbSBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpmb2xkZXJVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpGb2xkZXIgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZGVzY3JpcHRpb24KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBGb2xkZXIgZGVzY3JpcHRpb24uIElmIGl0IGlzIGB1bmRlZmluZWRgPCEtLSAtLT4sIHRoZSBleGlzdGluZyBwcm9qZWN0IGRlc2NyaXB0aW9uIGlzIGNsZWFyZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoKV2hldGhlciBNb2RpZnkgU3VjY2Vzc2Z1bAoKIyMgUmVtYXJrcwoKTW9kaWZ5aW5nIHRoZSBmb2xkZXIgZGVzY3JpcHRpb24gcmVxdWlyZXMgaW50ZXJhY3Rpb24gd2l0aCB0aGUgd29ya3NwYWNlIHN5c3RlbS4gVGhlIG1vZGlmaWNhdGlvbiBpcyBkZWxheWVkIGFuZCB0YWtlcyBlZmZlY3Qgb25seSBhZnRlciBhIHNob3J0IHdhaXQKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlj5blvZPliY3lt6XnqIvmiYDlsZ7lm6LpmJ8KY29uc3QgcHJvamVjdEluZm8gPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuZ2V0Q3VycmVudFByb2plY3RJbmZvKCk7CmNvbnN0IHRlYW1VdWlkID0gcHJvamVjdEluZm8udGVhbVV1aWQ7CgovLyAyLiDliJvlu7rluKbliJ3lp4vmj4/ov7DnmoTmtYvor5Xmlofku7blpLnvvIznrYkgMS41cyDorqnlt6XkvZzljLrlkIzmraUKY29uc3QgZm9sZGVyVXVpZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLmNyZWF0ZUZvbGRlcign5ZiJ56uL5Yib56S65L6LX+aUueaPj+i/sCcsIHRlYW1VdWlkLCB1bmRlZmluZWQsICflmInnq4vliJvnpLrkvovvvJrml6fmj4/ov7AnKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKCi8vIDMuIOS/ruaUueaWh+S7tuWkueaPj+i/sApjb25zdCBtb2RpZmllZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLm1vZGlmeUZvbGRlckRlc2NyaXB0aW9uKHRlYW1VdWlkLCBmb2xkZXJVdWlkLCAn5ZiJ56uL5Yib56S65L6L77ya5pu05paw5ZCO55qE5o+P6L+wJyk7CgovLyA0LiDnrYkgMXMg6K6p5bel5L2c5Yy65ZCM5q2l77yM5YaN5Zue6K+76aqM6K+BCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmNvbnN0IGZvbGRlckluZm8gPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5nZXRGb2xkZXJJbmZvKHRlYW1VdWlkLCBmb2xkZXJVdWlkKTsKCmNvbnNvbGUubG9nKCdtb2RpZmllZDonLCBtb2RpZmllZCk7CmNvbnNvbGUubG9nKCdkZXNjcmlwdGlvbjonLCBmb2xkZXJJbmZvPy5kZXNjcmlwdGlvbik7CmBgYAoKIyMjIG1vZGlmeWZvbGRlcm5hbWUKCiMgRE1UXF9Gb2xkZXIubW9kaWZ5Rm9sZGVyTmFtZSgpIG1ldGhvZAoKTW9kaWZ5IEZvbGRlciBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5Rm9sZGVyTmFtZSgKCXRlYW1VdWlkOiBzdHJpbmcsCglmb2xkZXJVdWlkOiBzdHJpbmcsCglmb2xkZXJOYW1lOiBzdHJpbmcsCik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnRlYW1VdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUZWFtIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmZvbGRlclV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkZvbGRlciBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpmb2xkZXJOYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpGb2xkZXIgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIE1vZGlmeSBTdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpcKlwq5bel56iL5qCR5byC5q2l5pu05pawXCpcKu+8muWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOOAgeWkjeWItuaIluenu+WKqOaWh+aho+WQjuivu+WPluW+l+WIsOaXp+aVsOaNruaXtu+8jOWFiOiwg+eUqCBbd2FpdEZvclJlYWR5XSguL0RNVF9Qcm9qZWN0Lm1kKSDnrYnlvoXlkI7ph43or5UKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Y+W5b2T5YmN5bel56iL5omA5bGe5Zui6ZifCmNvbnN0IHByb2plY3RJbmZvID0gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOwpjb25zdCB0ZWFtVXVpZCA9IHByb2plY3RJbmZvLnRlYW1VdWlkOwoKLy8gMi4g5Yib5bu65rWL6K+V5paH5Lu25aS55bm2562J5b6F5bel5L2c5Yy65ZCM5q2lCmNvbnN0IGZvbGRlclV1aWQgPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5jcmVhdGVGb2xkZXIoJ+WYieeri+WIm+ekuuS+i1/ml6flkI3np7AnLCB0ZWFtVXVpZCk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxNTAwKSk7CgovLyAzLiDkv67mlLnmlofku7blpLnlkI3np7AKY29uc3QgcmVuYW1lZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLm1vZGlmeUZvbGRlck5hbWUodGVhbVV1aWQsIGZvbGRlclV1aWQsICflmInnq4vliJvnpLrkvotf5paw5ZCN56ewJyk7CgovLyA0LiDnrYkgMXMg5ZCO5Zue6K+777yM6aqM6K+B5ZCN56ew5bey5pu05pawCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmNvbnN0IGZvbGRlckluZm8gPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5nZXRGb2xkZXJJbmZvKHRlYW1VdWlkLCBmb2xkZXJVdWlkKTsKCmNvbnNvbGUubG9nKCdyZW5hbWVkOicsIHJlbmFtZWQpOwpjb25zb2xlLmxvZygnbmFtZTonLCBmb2xkZXJJbmZvPy5uYW1lKTsKYGBgCgojIyMgbW92ZWZvbGRlcnRvZm9sZGVyCgojIERNVFxfRm9sZGVyLm1vdmVGb2xkZXJUb0ZvbGRlcigpIG1ldGhvZAoKTW92ZSBmb2xkZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb3ZlRm9sZGVyVG9Gb2xkZXIoCgl0ZWFtVXVpZDogc3RyaW5nLAoJZm9sZGVyVXVpZDogc3RyaW5nLAoJcGFyZW50Rm9sZGVyVXVpZD86IHN0cmluZywKKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdGVhbVV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClRlYW0gVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZm9sZGVyVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRm9sZGVyIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnBhcmVudEZvbGRlclV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYXJlbnQgZm9sZGVyIFVVSUQuIElmIG5vdCBzcGVjaWZpZWQsIGl0IGRlZmF1bHRzIHRvIHRoZSByb290IGZvbGRlcgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBtb3ZlIGlzIHN1Y2Nlc3NmdWwKCiMjIFJlbWFya3MKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlj5blvZPliY3lt6XnqIvmiYDlsZ7lm6LpmJ8KY29uc3QgcHJvamVjdEluZm8gPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuZ2V0Q3VycmVudFByb2plY3RJbmZvKCk7CmNvbnN0IHRlYW1VdWlkID0gcHJvamVjdEluZm8udGVhbVV1aWQ7CgovLyAyLiDliJvlu7rniLbjgIHlrZDkuKTkuKrmtYvor5Xmlofku7blpLnvvIznrYkgMS41cyDorqnlt6XkvZzljLrlkIzmraUKY29uc3QgcGFyZW50VXVpZCA9IGF3YWl0IGVkYS5kbXRfRm9sZGVyLmNyZWF0ZUZvbGRlcign5ZiJ56uL5Yib56S65L6LX+eItuebruW9lScsIHRlYW1VdWlkKTsKY29uc3QgY2hpbGRVdWlkID0gYXdhaXQgZWRhLmRtdF9Gb2xkZXIuY3JlYXRlRm9sZGVyKCflmInnq4vliJvnpLrkvotf5a2Q55uu5b2VJywgdGVhbVV1aWQpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTUwMCkpOwoKLy8gMy4g5oqK5a2Q55uu5b2V56e75Yqo5Yiw54i255uu5b2V5LiLCmNvbnN0IG1vdmVkID0gYXdhaXQgZWRhLmRtdF9Gb2xkZXIubW92ZUZvbGRlclRvRm9sZGVyKHRlYW1VdWlkLCBjaGlsZFV1aWQsIHBhcmVudFV1aWQpOwoKLy8gNC4g562JIDFzIOWQjuWbnuivu++8jOmqjOivgeWtkOebruW9leeahOeItue6p+W3suWPmOS4uueItuebruW9lQphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTAwMCkpOwpjb25zdCBjaGlsZEluZm8gPSBhd2FpdCBlZGEuZG10X0ZvbGRlci5nZXRGb2xkZXJJbmZvKHRlYW1VdWlkLCBjaGlsZFV1aWQpOwoKY29uc29sZS5sb2coJ21vdmVkOicsIG1vdmVkKTsKY29uc29sZS5sb2coJ2NoaWxkIHBhcmVudEZvbGRlclV1aWQ6JywgY2hpbGRJbmZvPy5wYXJlbnRGb2xkZXJVdWlkLCAnKGV4cGVjdDonLCBgJHtwYXJlbnRVdWlkfSlgKTsKYGBgCg==
+# DMT\_Folder class
+
+Document tree / Folder class
+
+## Signature
+
+```typescript
+class DMT_Folder
+```
+
+## Remarks
+
+本类接口仅在 \*\*在线模式\*\* 下可用，客户端半离线 / 全离线环境下调用将失败
+
+工程树异步刷新；写操作或读取列表后得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createFolder(folderName, teamUuid, parentFolderUuid, description)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create Folder
+
+</td></tr>
+<tr><td>
+
+[deleteFolder(teamUuid, folderUuid)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+Delete Folder
+
+</td></tr>
+<tr><td>
+
+[getAllFoldersUuid(teamUuid)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+Get the UUIDs of all folders
+
+</td></tr>
+<tr><td>
+
+[getFolderInfo(teamUuid, folderUuid)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+Get Folder detailed properties
+
+</td></tr>
+<tr><td>
+
+[modifyFolderDescription(teamUuid, folderUuid, description)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify Folder description
+
+</td></tr>
+<tr><td>
+
+[modifyFolderName(teamUuid, folderUuid, folderName)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+Modify Folder name
+
+</td></tr>
+<tr><td>
+
+[moveFolderToFolder(teamUuid, folderUuid, parentFolderUuid)](./DMT_Folder.md)
+
+</td><td>
+
+</td><td>
+
+Move folder
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### createfolder
+
+# DMT\_Folder.createFolder() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create Folder
+
+## Signature
+
+```typescript
+function createFolder(
+	folderName: string,
+	teamUuid: string,
+	parentFolderUuid?: string,
+	description?: string,
+): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+folderName
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder name
+
+</td></tr>
+<tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+parentFolderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Parent folder UUID. If not specified, it is the root folder
+
+</td></tr>
+<tr><td>
+
+description
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Folder description
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+Folder UUID, if it is `undefined` creation fails
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队，作为文件夹的归属
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 在团队根目录下创建测试文件夹
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_文件夹', teamUuid);
+
+// 3. 等待工作区同步后回读，确认文件夹已落地
+await new Promise(r => setTimeout(r, 1500));
+const folderInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, folderUuid);
+
+console.log('folderUuid:', folderUuid);
+console.log('name:', folderInfo?.name);
+console.log('parentFolderUuid:', folderInfo?.parentFolderUuid === teamUuid ? '(团队根目录)' : folderInfo?.parentFolderUuid);
+```
+
+### deletefolder
+
+# DMT\_Folder.deleteFolder() method
+
+Delete Folder
+
+## Signature
+
+```typescript
+function deleteFolder(teamUuid: string, folderUuid: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+folderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建专用测试文件夹（避免动到用户现有目录）
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_待删除', teamUuid);
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 删除该文件夹
+const deleted = await eda.dmt_Folder.deleteFolder(teamUuid, folderUuid);
+
+// 4. 回读确认已删除（返回 undefined 说明文件夹已不存在）
+await new Promise(r => setTimeout(r, 1000));
+const folderInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, folderUuid);
+
+console.log('deleted:', deleted);
+console.log('folderInfo after delete:', folderInfo === undefined ? '已不存在' : '仍存在');
+```
+
+### getallfoldersuuid
+
+# DMT\_Folder.getAllFoldersUuid() method
+
+Get the UUIDs of all folders
+
+## Signature
+
+```typescript
+function getAllFoldersUuid(teamUuid: string): Promise<Array<string>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Folder UUID array
+
+## Remarks
+
+This API ignores hierarchy information. It will return the UUIDs of folders at all levels and place them in a one-dimensional array
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建一个测试文件夹，保证列表里有新近创建的对象
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_盘点', teamUuid);
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 获取所有文件夹 UUID，确认测试文件夹在列
+const allUuids = await eda.dmt_Folder.getAllFoldersUuid(teamUuid);
+
+console.log('folderUuid:', folderUuid);
+console.log('total folders:', allUuids.length);
+console.log('test folder included:', allUuids.includes(folderUuid));
+
+// 4. 清理测试文件夹（查询类案例不留测试对象）
+await eda.dmt_Folder.deleteFolder(teamUuid, folderUuid);
+```
+
+### getfolderinfo
+
+# DMT\_Folder.getFolderInfo() method
+
+Get Folder detailed properties
+
+## Signature
+
+```typescript
+function getFolderInfo(teamUuid: string, folderUuid: string): Promise<IDMT_FolderItem | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+folderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IDMT\_FolderItem](../interfaces/IDMT_FolderItem.md) \| undefined&gt;
+
+Folder property; if it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+When [parentFolderUuid](../interfaces/IDMT_FolderItem.md) equals [teamUuid](../interfaces/IDMT_FolderItem.md)<!-- -->, it means the current folder is a first-level folder under the specified team
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建带描述的测试文件夹，等 1.5s 让工作区同步
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_查询', teamUuid, undefined, '嘉立创示例：初始描述');
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 查询文件夹详细属性
+const folderInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, folderUuid);
+
+console.log('folderUuid:', folderUuid);
+console.log('folderInfo:', JSON.stringify({
+	name: folderInfo?.name,
+	description: folderInfo?.description,
+	parentFolderUuid: folderInfo?.parentFolderUuid,
+	teamUuid: folderInfo?.teamUuid,
+}));
+
+// 4. 清理测试文件夹（查询类案例不留测试对象）
+await eda.dmt_Folder.deleteFolder(teamUuid, folderUuid);
+```
+
+### modifyfolderdescription
+
+# DMT\_Folder.modifyFolderDescription() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify Folder description
+
+## Signature
+
+```typescript
+function modifyFolderDescription(
+	teamUuid: string,
+	folderUuid: string,
+	description?: string,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+folderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+<tr><td>
+
+description
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Folder description. If it is `undefined`<!-- -->, the existing project description is cleared
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether Modify Successful
+
+## Remarks
+
+Modifying the folder description requires interaction with the workspace system. The modification is delayed and takes effect only after a short wait
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建带初始描述的测试文件夹，等 1.5s 让工作区同步
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_改描述', teamUuid, undefined, '嘉立创示例：旧描述');
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 修改文件夹描述
+const modified = await eda.dmt_Folder.modifyFolderDescription(teamUuid, folderUuid, '嘉立创示例：更新后的描述');
+
+// 4. 等 1s 让工作区同步，再回读验证
+await new Promise(r => setTimeout(r, 1000));
+const folderInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, folderUuid);
+
+console.log('modified:', modified);
+console.log('description:', folderInfo?.description);
+```
+
+### modifyfoldername
+
+# DMT\_Folder.modifyFolderName() method
+
+Modify Folder name
+
+## Signature
+
+```typescript
+function modifyFolderName(
+	teamUuid: string,
+	folderUuid: string,
+	folderName: string,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+folderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+<tr><td>
+
+folderName
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether Modify Successful
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建测试文件夹并等待工作区同步
+const folderUuid = await eda.dmt_Folder.createFolder('嘉立创示例_旧名称', teamUuid);
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 修改文件夹名称
+const renamed = await eda.dmt_Folder.modifyFolderName(teamUuid, folderUuid, '嘉立创示例_新名称');
+
+// 4. 等 1s 后回读，验证名称已更新
+await new Promise(r => setTimeout(r, 1000));
+const folderInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, folderUuid);
+
+console.log('renamed:', renamed);
+console.log('name:', folderInfo?.name);
+```
+
+### movefoldertofolder
+
+# DMT\_Folder.moveFolderToFolder() method
+
+Move folder
+
+## Signature
+
+```typescript
+function moveFolderToFolder(
+	teamUuid: string,
+	folderUuid: string,
+	parentFolderUuid?: string,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+teamUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Team UUID
+
+</td></tr>
+<tr><td>
+
+folderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+<tr><td>
+
+parentFolderUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Parent folder UUID. If not specified, it defaults to the root folder
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the move is successful
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取当前工程所属团队
+const projectInfo = await eda.dmt_Project.getCurrentProjectInfo();
+const teamUuid = projectInfo.teamUuid;
+
+// 2. 创建父、子两个测试文件夹，等 1.5s 让工作区同步
+const parentUuid = await eda.dmt_Folder.createFolder('嘉立创示例_父目录', teamUuid);
+const childUuid = await eda.dmt_Folder.createFolder('嘉立创示例_子目录', teamUuid);
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 把子目录移动到父目录下
+const moved = await eda.dmt_Folder.moveFolderToFolder(teamUuid, childUuid, parentUuid);
+
+// 4. 等 1s 后回读，验证子目录的父级已变为父目录
+await new Promise(r => setTimeout(r, 1000));
+const childInfo = await eda.dmt_Folder.getFolderInfo(teamUuid, childUuid);
+
+console.log('moved:', moved);
+console.log('child parentFolderUuid:', childInfo?.parentFolderUuid, '(expect:', `${parentUuid})`);
+```

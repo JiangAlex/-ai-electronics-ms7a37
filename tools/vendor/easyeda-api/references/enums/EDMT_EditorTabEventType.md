@@ -1,1 +1,69 @@
-IyBFRE1UXF9FZGl0b3JUYWJFdmVudFR5cGUgZW51bQoKRWRpdG9yIHRhYiBldmVudCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFRE1UX0VkaXRvclRhYkV2ZW50VHlwZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQ0xPU0UKCjwvdGQ+PHRkPgoKYCdjbG9zZSdgCgo8L3RkPjx0ZD4KCuWFs+mXrQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKT1BFTgoKPC90ZD48dGQ+CgpgJ29wZW4nYAoKPC90ZD48dGQ+CgrmiZPlvIAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClRPR0dMRQoKPC90ZD48dGQ+CgpgJ3RvZ2dsZSdgCgo8L3RkPjx0ZD4KCuWIh+aNogoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZW1hcmtzCgpXaGVuIHRoZSB0eXBlIGlzIFtjbG9zZV0oLi9FRE1UX0VkaXRvclRhYkV2ZW50VHlwZS5tZCkgb3IgW29wZW5dKC4vRURNVF9FZGl0b3JUYWJFdmVudFR5cGUubWQpPCEtLSAtLT4sIHRoZSBbc3dpdGNoXSguL0VETVRfRWRpdG9yVGFiRXZlbnRUeXBlLm1kKSBldmVudCB3aWxsIGFsc28gYmUgdHJpZ2dlcmVk
+# EDMT\_EditorTabEventType enum
+
+Editor tab event type
+
+## Signature
+
+```typescript
+enum EDMT_EditorTabEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CLOSE
+
+</td><td>
+
+`'close'`
+
+</td><td>
+
+关闭
+
+</td></tr>
+<tr><td>
+
+OPEN
+
+</td><td>
+
+`'open'`
+
+</td><td>
+
+打开
+
+</td></tr>
+<tr><td>
+
+TOGGLE
+
+</td><td>
+
+`'toggle'`
+
+</td><td>
+
+切换
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+When the type is [close](./EDMT_EditorTabEventType.md) or [open](./EDMT_EditorTabEventType.md)<!-- -->, the [switch](./EDMT_EditorTabEventType.md) event will also be triggered

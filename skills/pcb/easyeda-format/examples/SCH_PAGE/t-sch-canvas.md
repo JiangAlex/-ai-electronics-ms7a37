@@ -1,1 +1,15 @@
-IyBUU2NoQ2FudmFzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDQU5WQVMiLCJ0aWNrZXQiOjEsImlkIjoiQ0FOVkFTIn18fHsib3JpZ2luWCI6MCwib3JpZ2luWSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTQ0hfUEFHRSDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TQ0hfUEFHRS5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NDSF9QQUdFL2NhbnZhcy5tZCkKCg==
+# TSchCanvas 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/canvas.md)
+

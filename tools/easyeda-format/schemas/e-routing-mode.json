@@ -1,1 +1,19 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJOT05FIiwKICAgICJQVVNIIiwKICAgICJTVVJST1VORCIsCiAgICAiT0JTVFJVQ1QiLAogICAgIlNVUlJPVU5EJlBVU0giCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJOT05FIjogIuaXoCIsCiAgICAiUFVTSCI6ICLmjqjmjKQiLAogICAgIlNVUlJPVU5EIjogIueOr+e7lSIsCiAgICAiT0JTVFJVQ1QiOiAi6Zi75oyhIiwKICAgICJTVVJST1VORCZQVVNIIjogIueOr+e7leW5tuaOqOaMpCIKICB9LAogICJkZXNjcmlwdGlvbiI6ICLluIPnur/mqKHlvI8iCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "NONE",
+    "PUSH",
+    "SURROUND",
+    "OBSTRUCT",
+    "SURROUND&PUSH"
+  ],
+  "enumDescriptions": {
+    "NONE": "无",
+    "PUSH": "推挤",
+    "SURROUND": "环绕",
+    "OBSTRUCT": "阻挡",
+    "SURROUND&PUSH": "环绕并推挤"
+  },
+  "description": "布线模式"
+}

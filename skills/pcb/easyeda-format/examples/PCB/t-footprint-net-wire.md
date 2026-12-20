@@ -1,1 +1,15 @@
-IyBURm9vdHByaW50TmV0V2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiRk9PVFBSSU5UX05FVCIsInRpY2tldCI6MjEsImlkIjoiW1wiRk9PVFBSSU5UX05FVFwiLFwiVTFcIixcInBhZDFcIl0ifXx8eyJuZXQiOiJWQ0MifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvZm9vdHByaW50X25ldC5tZCkKCg==
+# TFootprintNetWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"FOOTPRINT_NET","ticket":21,"id":"[\"FOOTPRINT_NET\",\"U1\",\"pad1\"]"}||{"net":"VCC"}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/footprint_net.md)
+

@@ -1,1 +1,3 @@
-MXwxfFZJTnxpbnxwd3J8TWFpbiBpbnB1dCAoQkFUIG9yIFVTQiA1VikKMnwxfFNZU18zVjN8b3V0fHB3cnxTeXN0ZW0gMy4zViByYWlsIHRvIG1vZHVsZQozfDF8R05EfGJpZGlyfGduZHxHcm91bmQK
+1|1|VIN|in|pwr|Main input (BAT or USB 5V)
+2|1|SYS_3V3|out|pwr|System 3.3V rail to module
+3|1|GND|bidir|gnd|Ground

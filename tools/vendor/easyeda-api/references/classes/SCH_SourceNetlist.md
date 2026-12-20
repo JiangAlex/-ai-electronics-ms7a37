@@ -1,1 +1,17 @@
-IyBTQ0hcX1NvdXJjZU5ldGxpc3QgY2xhc3MKCuWOn+eQhuWbviAmYW1wOyDnrKblj7cgLyDmupDmlbDmja7nvZHooajnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTQ0hfU291cmNlTmV0bGlzdApgYGAKCiMjIFJlbWFya3MKCuaPkOS+m+a6kOaVsOaNruWxgueahOe9keihqOafpeivou+8jOaMieaVsOaNruagh+ivhuWvu+WdgO+8jOS4jeS+nei1luW9k+WJjeaJk+W8gOeahOWbvumhtQoKXCpcKuW9k+WJjeS4uuWNoOS9jeWunueOsFwqXCrvvJrmiYDmnInmlrnms5XlnYfov5Tlm54gW05PVFxfSU1QTEVNRU5URURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKTwhLS0gLS0+77ybIOaWueazlSBKU0RvYyDkuK3liJflh7rnmoTkuJrliqHplJnor6/noIHmmK/mnKrmnaXlrp7njrDnm67moIfvvIzlvZPliY3kuI3kvJrov5Tlm54KCuacrOexu+aOpeWPo+aYr+W8uuWItuW8guatpeiQveebmOeahO+8muiwg+eUqOi/lOWbnuW5tuS4jeihqOekuuaVsOaNruW3suiQveebmOeUn+aViO+8jCDntKfmjqXnnYDosIPnlKjlhbblroPmjqXlj6PvvIjlsKTlhbbmmK/or7vlj5bnsbvvvInlj6/og73mi7/liLDlsJrmnKrmm7TmlrDnmoTmlbDmja4=
+# SCH\_SourceNetlist class
+
+原理图 &amp; 符号 / 源数据网表类
+
+## Signature
+
+```typescript
+class SCH_SourceNetlist
+```
+
+## Remarks
+
+提供源数据层的网表查询，按数据标识寻址，不依赖当前打开的图页
+
+\*\*当前为占位实现\*\*：所有方法均返回 [NOT\_IMPLEMENTED](../enums/ESCH_SourceErrorCode.md)<!-- -->； 方法 JSDoc 中列出的业务错误码是未来实现目标，当前不会返回
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

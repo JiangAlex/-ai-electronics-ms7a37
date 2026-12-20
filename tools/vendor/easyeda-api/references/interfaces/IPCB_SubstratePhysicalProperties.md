@@ -1,1 +1,88 @@
-IyBJUENCXF9TdWJzdHJhdGVQaHlzaWNhbFByb3BlcnRpZXMgaW50ZXJmYWNlCgrln7rmnb/niannkIblsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9TdWJzdHJhdGVQaHlzaWNhbFByb3BlcnRpZXMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW251bWJlck9mTGF5ZXJzXSguL0lQQ0JfU3Vic3RyYXRlUGh5c2ljYWxQcm9wZXJ0aWVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9OdW1iZXJPZkNvcHBlckxheWVyc10oLi4vdHlwZXMvVFBDQl9OdW1iZXJPZkNvcHBlckxheWVycy5tZCkKCjwvdGQ+PHRkPgoK6ZOc566U5bGC5pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3Vic3RyYXRlTWF0ZXJpYWxdKC4vSVBDQl9TdWJzdHJhdGVQaHlzaWNhbFByb3BlcnRpZXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ0NvbW1vbicgXHwgJ0ZQQyBGbGV4aWJsZScKCjwvdGQ+PHRkPgoK5Z+65p2/5p2Q5paZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG51bWJlcm9mbGF5ZXJzCgojIElQQ0JcX1N1YnN0cmF0ZVBoeXNpY2FsUHJvcGVydGllcy5udW1iZXJPZkxheWVycyBwcm9wZXJ0eQoK6ZOc566U5bGC5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbnVtYmVyT2ZMYXllcnM6IFRQQ0JfTnVtYmVyT2ZDb3BwZXJMYXllcnM7CmBgYAoKIyMjIHN1YnN0cmF0ZW1hdGVyaWFsCgojIElQQ0JcX1N1YnN0cmF0ZVBoeXNpY2FsUHJvcGVydGllcy5zdWJzdHJhdGVNYXRlcmlhbCBwcm9wZXJ0eQoK5Z+65p2/5p2Q5paZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3Vic3RyYXRlTWF0ZXJpYWw6ICdDb21tb24nIHwgJ0ZQQyBGbGV4aWJsZSc7CmBgYAo=
+# IPCB\_SubstratePhysicalProperties interface
+
+基板物理属性
+
+## Signature
+
+```typescript
+interface IPCB_SubstratePhysicalProperties
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[numberOfLayers](./IPCB_SubstratePhysicalProperties.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_NumberOfCopperLayers](../types/TPCB_NumberOfCopperLayers.md)
+
+</td><td>
+
+铜箔层数
+
+</td></tr>
+<tr><td>
+
+[substrateMaterial](./IPCB_SubstratePhysicalProperties.md)
+
+</td><td>
+
+</td><td>
+
+'Common' \| 'FPC Flexible'
+
+</td><td>
+
+基板材料
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### numberoflayers
+
+# IPCB\_SubstratePhysicalProperties.numberOfLayers property
+
+铜箔层数
+
+## Signature
+
+```typescript
+numberOfLayers: TPCB_NumberOfCopperLayers;
+```
+
+### substratematerial
+
+# IPCB\_SubstratePhysicalProperties.substrateMaterial property
+
+基板材料
+
+## Signature
+
+```typescript
+substrateMaterial: 'Common' | 'FPC Flexible';
+```

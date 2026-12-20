@@ -1,1 +1,88 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNSZXN1bHQgaW50ZXJmYWNlCgrlvJXohJrotbDnur/liKDpmaTnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3BpbklkXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlV2lyZVJlbW92ZVBpbldpcmVzUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvJXohJogSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdmVkV2lyZXNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWIoOmZpOeahOi1sOe6v+aVsOmHjwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwaW5pZAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNSZXN1bHQucGluSWQgcHJvcGVydHkKCuW8leiEmiBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbklkOiBzdHJpbmc7CmBgYAoKIyMjIHJlbW92ZWR3aXJlcwoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlUmVtb3ZlUGluV2lyZXNSZXN1bHQucmVtb3ZlZFdpcmVzIHByb3BlcnR5CgrliKDpmaTnmoTotbDnur/mlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZW1vdmVkV2lyZXM6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourcePrimitiveWireRemovePinWiresResult interface
+
+引脚走线删除结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveWireRemovePinWiresResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pinId](./ISCH_SourcePrimitiveWireRemovePinWiresResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID
+
+</td></tr>
+<tr><td>
+
+[removedWires](./ISCH_SourcePrimitiveWireRemovePinWiresResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+删除的走线数量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pinid
+
+# ISCH\_SourcePrimitiveWireRemovePinWiresResult.pinId property
+
+引脚 ID
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+### removedwires
+
+# ISCH\_SourcePrimitiveWireRemovePinWiresResult.removedWires property
+
+删除的走线数量
+
+## Signature
+
+```typescript
+removedWires: number;
+```

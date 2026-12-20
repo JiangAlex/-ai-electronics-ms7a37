@@ -1,1 +1,250 @@
-IyBJUENCXF9QcmltaXRpdmVTdW1tYXJ5IGludGVyZmFjZQoK5Zu+5YWD5pGY6KaBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlU3VtbWFyeQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYmJveF0oLi9JUENCX1ByaW1pdGl2ZVN1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX0JCb3hdKC4vSVBDQl9CQm94Lm1kKQoKPC90ZD48dGQ+CgrljIXlm7Tnm5IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjb21wb25lbnRJZD9dKC4vSVBDQl9QcmltaXRpdmVTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5omA5bGe5Zmo5Lu2IElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzaWduYXRvcj9dKC4vSVBDQl9QcmltaXRpdmVTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5omA5bGe5Zmo5Lu25L2N5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJJZF0oLi9JUENCX1ByaW1pdGl2ZVN1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWbvuWxgiBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xvY2tlZF0oLi9JUENCX1ByaW1pdGl2ZVN1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXRdKC4vSVBDQl9QcmltaXRpdmVTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JUENCX1ByaW1pdGl2ZVN1bW1hcnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSVBDQl9QcmltaXRpdmVTdW1tYXJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUENCXF9QcmltaXRpdmVUeXBlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZVR5cGUubWQpCgo8L3RkPjx0ZD4KCuWbvuWFg+exu+WeiwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBiYm94CgojIElQQ0JcX1ByaW1pdGl2ZVN1bW1hcnkuYmJveCBwcm9wZXJ0eQoK5YyF5Zu055uSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYmJveDogSVBDQl9CQm94OwpgYGAKCiMjIyBjb21wb25lbnRpZAoKIyBJUENCXF9QcmltaXRpdmVTdW1tYXJ5LmNvbXBvbmVudElkIHByb3BlcnR5CgrmiYDlsZ7lmajku7YgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb21wb25lbnRJZD86IHN0cmluZzsKYGBgCgojIyMgZGVzaWduYXRvcgoKIyBJUENCXF9QcmltaXRpdmVTdW1tYXJ5LmRlc2lnbmF0b3IgcHJvcGVydHkKCuaJgOWxnuWZqOS7tuS9jeWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2lnbmF0b3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxheWVyaWQKCiMgSVBDQlxfUHJpbWl0aXZlU3VtbWFyeS5sYXllcklkIHByb3BlcnR5Cgrlm77lsYIgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcklkOiBudW1iZXI7CmBgYAoKIyMjIGxvY2tlZAoKIyBJUENCXF9QcmltaXRpdmVTdW1tYXJ5LmxvY2tlZCBwcm9wZXJ0eQoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbG9ja2VkOiBib29sZWFuOwpgYGAKCiMjIyBuZXQKCiMgSVBDQlxfUHJpbWl0aXZlU3VtbWFyeS5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVpZAoKIyBJUENCXF9QcmltaXRpdmVTdW1tYXJ5LnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyB0eXBlCgojIElQQ0JcX1ByaW1pdGl2ZVN1bW1hcnkudHlwZSBwcm9wZXJ0eQoK5Zu+5YWD57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogRVBDQl9QcmltaXRpdmVUeXBlOwpgYGAK
+# IPCB\_PrimitiveSummary interface
+
+图元摘要
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveSummary
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bbox](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_BBox](./IPCB_BBox.md)
+
+</td><td>
+
+包围盒
+
+</td></tr>
+<tr><td>
+
+[componentId?](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 所属器件 ID
+
+</td></tr>
+<tr><td>
+
+[designator?](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 所属器件位号
+
+</td></tr>
+<tr><td>
+
+[layerId](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+图层 ID
+
+</td></tr>
+<tr><td>
+
+[locked](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否锁定
+
+</td></tr>
+<tr><td>
+
+[net](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+<tr><td>
+
+[type](./IPCB_PrimitiveSummary.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PrimitiveType](../enums/EPCB_PrimitiveType.md)
+
+</td><td>
+
+图元类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bbox
+
+# IPCB\_PrimitiveSummary.bbox property
+
+包围盒
+
+## Signature
+
+```typescript
+bbox: IPCB_BBox;
+```
+
+### componentid
+
+# IPCB\_PrimitiveSummary.componentId property
+
+所属器件 ID
+
+## Signature
+
+```typescript
+componentId?: string;
+```
+
+### designator
+
+# IPCB\_PrimitiveSummary.designator property
+
+所属器件位号
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### layerid
+
+# IPCB\_PrimitiveSummary.layerId property
+
+图层 ID
+
+## Signature
+
+```typescript
+layerId: number;
+```
+
+### locked
+
+# IPCB\_PrimitiveSummary.locked property
+
+是否锁定
+
+## Signature
+
+```typescript
+locked: boolean;
+```
+
+### net
+
+# IPCB\_PrimitiveSummary.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### primitiveid
+
+# IPCB\_PrimitiveSummary.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### type
+
+# IPCB\_PrimitiveSummary.type property
+
+图元类型
+
+## Signature
+
+```typescript
+type: EPCB_PrimitiveType;
+```

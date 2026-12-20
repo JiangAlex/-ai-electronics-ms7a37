@@ -1,1 +1,28 @@
-IyBFUGFkRnVuY1R5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrnhIrnm5jlip/og73nsbvlnosKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYE5PUk1BTGAgfCBzdHJpbmcgfCDmma7pgJrnhIrnm5ggfAp8IGBURVNUYCB8IHN0cmluZyB8IOa1i+ivleeCuSB8CnwgYE1BUktFUmAgfCBzdHJpbmcgfCDmoIfor4bngrkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcGFkLWZ1bmMtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGFkLWZ1bmMtdHlwZS5tZCkKCg==
+# EPadFuncType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+焊盘功能类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NORMAL` | string | 普通焊盘 |
+| `TEST` | string | 测试点 |
+| `MARKER` | string | 标识点 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pad-func-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pad-func-type.md)
+

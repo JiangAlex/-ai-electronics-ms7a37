@@ -1,1 +1,42 @@
-IyBURWxlbWVudElkCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Zu+5YWDIGlk77yIKirmma7pgJrlvaLmgIEqKu+8ieKAlOKAlCDmnKzmlofmoaPlhoXmn5DkuIDooYznmoQgYGlkYAoK4pqg77iPICoq5pys57G75Z6L5LiN5piv5qC85byP5Zu+5YWDKirvvIjmnKznm67lvZXpg73mmK/ov5nnsbsgaWQg6K+05piO77yJ77yM5a6DKirkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKuOAggoK5Y2z6KGM5aSW5aOzIGB7InR5cGUiOuKApiwiaWQiOuKApiwidGlja2V0IjrigKZ9YCDph4znmoTpgqPkuKogYGlkYO+8jCoq5paH5qGj5YaF5ZSv5LiAKirjgIIK5byV55SoKirmnKzmlofmoaPph4znmoTkuIDooYwqKuaXtuWtmOeahOWwseaYr+Wug++8m+imgeW8leeUqCoq5Y+m5LiA5Lu95paH5qGjKirph4znmoTkuJzopb/or7fnlKggW1REb2NVdWlkXSguL3QtZG9jLXV1aWQubWQp44CCCgojIyDmma7pgJrlvaLmgIHplb/ku4DkuYjmoLcKCioq6ZqP5py6IDE2IOS9jeWwj+WGmeWNgeWFrei/m+WItioq77yI57yW6L6R5Zmo5paw5bu65Zu+5YWD5pe255Sf5oiQ77yJ44CC55yf5py65aaCCmAiMTZiN2M0YTFlOWQyYjZmOCJg44CBYCI4YjdjOTFiZTU0NjhiMjY2ImDjgIFgIjMxZWU0N2U5ZmMzNWQ2ZjAiYOOAggrpnaLmnb/ln58qKuW/heW4piBgZWAg5YmN57yA44CB5YWxIDE3IOWtl+espioq77yI5aaCIGAiZTc5YjM0MmUwMTA1MTVmOWUiYO+8ieOAggoKIyMg5ou/5Yiw5LiA5LiqIGlk77yM5oCO5LmI5Yik5pat5a6D5bGe5LqO5ZOq5LiA57G7CgoxLiAqKuWwseaYryAxNiDkvY0gYFswLTlhLWZdYCoq77yI6Z2i5p2/5pivIGBlYCArIDE2IOS9je+8ieKGkiDmnKznsbvlnovvvIjmma7pgJrlvaLmgIHvvInvvIwqKuWkmuaVsOWbvuWFg+mDveaYr+Wugyoq77ybCjIuICoq5LulIGBbYCDlvIDlpLQqKiDihpIgKirplK7lvI8gaWQqKu+8jOingSBbVEtleWVkRWxlbWVudElkXSguL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnvvJsKMy4gKirmmK/nsbvlnovlkI3jgIHmiJblkKvkuIvliJLnur8gLyDlpKflhpnlrZfmr40qKiDihpIgKirlm7rlrprljZXkvosgaWQqKu+8jOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8mwo0LiAqKuaYjuaYvuabtOmVv+OAgeS4lOS7peafkOS4quWbvuWFgyBpZCDkuLrliY3nvIAqKiDihpIgKirlpI3lkIggaWQqKu+8iOWwgeijheWGheWtkOWbvuWFg++8ie+8jOingSBbVENvbXBvc2l0ZUVsZW1lbnRJZF0oLi90LWNvbXBvc2l0ZS1lbGVtZW50LWlkLm1kKQogICDvvIjlroPnmoTlkI7ljYrmrrXlj6bmnInor63kuYnvvIzop4EgW1RMb2NhbEVsZW1lbnRJZF0oLi90LWxvY2FsLWVsZW1lbnQtaWQubWQp77yJ44CCCgrimqDvuI8gKirliKvmiorjgIwxNiDkvY0gaGV444CN5b2T5oiQ5qCh6aqM6KeE5YiZKirvvJoyLjAg6L+B56e75pWw5o2u55qEIGlkIOaYryBgaWUwYCAvIGBpZTFgIC8gYGUzYArov5nnsbsqKuefreS4sioq77yM5Zu65a6a5Y2V5L6L5LiO6ZSu5byPIGlkIOS5n+mDveS4jeespuWQiCDigJTigJQg5oyJ6ZW/5bqm5oiW5a2X56ym6ZuG56Gs5qCh6aqM5a2Y6YeP5pWw5o2u5LiA5a6a5Lya6K+v5Yik44CCCgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1lbGVtZW50LWlkLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKQoK
+# TElementId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图元 id（**普通形态**）—— 本文档内某一行的 `id`
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**。
+
+即行外壳 `{"type":…,"id":…,"ticket":…}` 里的那个 `id`，**文档内唯一**。
+引用**本文档里的一行**时存的就是它；要引用**另一份文档**里的东西请用 [TDocUuid](./t-doc-uuid.md)。
+
+## 普通形态长什么样
+
+**随机 16 位小写十六进制**（编辑器新建图元时生成）。真机如
+`"16b7c4a1e9d2b6f8"`、`"8b7c91be5468b266"`、`"31ee47e9fc35d6f0"`。
+面板域**必带 `e` 前缀、共 17 字符**（如 `"e79b342e010515f9e"`）。
+
+## 拿到一个 id，怎么判断它属于哪一类
+
+1. **就是 16 位 `[0-9a-f]`**（面板是 `e` + 16 位）→ 本类型（普通形态），**多数图元都是它**；
+2. **以 `[` 开头** → **键式 id**，见 [TKeyedElementId](./t-keyed-element-id.md)；
+3. **是类型名、或含下划线 / 大写字母** → **固定单例 id**，见 [TSingletonElementId](./t-singleton-element-id.md)；
+4. **明显更长、且以某个图元 id 为前缀** → **复合 id**（封装内子图元），见 [TCompositeElementId](./t-composite-element-id.md)
+   （它的后半段另有语义，见 [TLocalElementId](./t-local-element-id.md)）。
+
+⚠️ **别把「16 位 hex」当成校验规则**：2.0 迁移数据的 id 是 `ie0` / `ie1` / `e3`
+这类**短串**，固定单例与键式 id 也都不符合 —— 按长度或字符集硬校验存量数据一定会误判。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-element-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-element-id.md)
+

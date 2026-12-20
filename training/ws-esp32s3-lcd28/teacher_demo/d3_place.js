@@ -1,1 +1,16 @@
-Ly8gRGVtbyBzdGVwIDM6IG9wZW4gdGhlIHBhZ2UsIHBsYWNlIHBhcnRzIGJ5IExDU0MgY29kZSwgc2V0IGRlc2lnbmF0b3JzLCByZWFkIHBpbnMgYmFjay4KY29uc3QgeyBwYWdlLCBwbGFuIH0gPSBfX0NMSV9fLmFyZ3M7ICAgICAgICAgICAgICAvLyBwbGFuOiBbe3JlZiwgY29kZSwgeCwgeSwgcm90fV0KYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChwYWdlKTsKaWYgKGVkYS5kbXRfRWRpdG9yQ29udHJvbC53YWl0Rm9yRG9jdW1lbnRSZWFkeSkgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLndhaXRGb3JEb2N1bWVudFJlYWR5KHBhZ2UsIDMwMDAwKTsKY29uc3Qgb3V0ID0gW107CmZvciAoY29uc3QgcCBvZiBwbGFuKSB7CiAgY29uc3QgZGV2ID0gYXdhaXQgZWRhLmxpYl9EZXZpY2UuZ2V0QnlMY3NjSWRzKHAuY29kZSk7CiAgaWYgKCFkZXYpIHRocm93IG5ldyBFcnJvcihgJHtwLnJlZn06ICR7cC5jb2RlfSBub3QgZm91bmQgaW4gbGlicmFyeWApOwogIGNvbnN0IGMgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2LCBwLngsIHAueSwgdW5kZWZpbmVkLCBwLnJvdCB8fCAwLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSk7CiAgY29uc3QgaWQgPSBjLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CiAgYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQubW9kaWZ5KGlkLCB7IGRlc2lnbmF0b3I6IHAucmVmIH0pOwogIGNvbnN0IHBpbnMgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGxQaW5zQnlQcmltaXRpdmVJZChpZCk7CiAgb3V0LnB1c2goeyByZWY6IHAucmVmLCBjb2RlOiBwLmNvZGUsIGlkLCB4OiBwLngsIHk6IHAueSwKICAgIHBpbnM6IHBpbnMubWFwKHEgPT4gKHsgbnVtOiBxLmdldFN0YXRlX1Bpbk51bWJlcigpLCBuYW1lOiBxLmdldFN0YXRlX1Bpbk5hbWUoKSwgeDogcS5nZXRTdGF0ZV9YKCksIHk6IHEuZ2V0U3RhdGVfWSgpIH0pKSB9KTsKfQpyZXR1cm4gb3V0Owo=
+// Demo step 3: open the page, place parts by LCSC code, set designators, read pins back.
+const { page, plan } = __CLI__.args;              // plan: [{ref, code, x, y, rot}]
+await eda.dmt_EditorControl.openDocument(page);
+if (eda.dmt_EditorControl.waitForDocumentReady) await eda.dmt_EditorControl.waitForDocumentReady(page, 30000);
+const out = [];
+for (const p of plan) {
+  const dev = await eda.lib_Device.getByLcscIds(p.code);
+  if (!dev) throw new Error(`${p.ref}: ${p.code} not found in library`);
+  const c = await eda.sch_PrimitiveComponent.create(dev, p.x, p.y, undefined, p.rot || 0, false, true, true);
+  const id = c.getState_PrimitiveId();
+  await eda.sch_PrimitiveComponent.modify(id, { designator: p.ref });
+  const pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(id);
+  out.push({ ref: p.ref, code: p.code, id, x: p.x, y: p.y,
+    pins: pins.map(q => ({ num: q.getState_PinNumber(), name: q.getState_PinName(), x: q.getState_X(), y: q.getState_Y() })) });
+}
+return out;

@@ -1,1 +1,26 @@
-Ly8gU3RlcCAyOiBvcGVuIHNjaGVtYXRpYyBwYWdlLCBwbGFjZSBwYXJ0cyBmcm9tIHRoZSBFYXN5RURBIHN5c3RlbSBsaWJyYXJ5IGJ5IExDU0MgY29kZSwgcmVhZCBwaW5zLgpjb25zdCBwYWdlID0gX19DTElfXy5hcmdzLnBhZ2U7CmF3YWl0IGVkYS5kbXRfRWRpdG9yQ29udHJvbC5vcGVuRG9jdW1lbnQocGFnZSk7CmlmIChlZGEuZG10X0VkaXRvckNvbnRyb2wud2FpdEZvckRvY3VtZW50UmVhZHkpIGF3YWl0IGVkYS5kbXRfRWRpdG9yQ29udHJvbC53YWl0Rm9yRG9jdW1lbnRSZWFkeShwYWdlLCAzMDAwMCk7Cgpjb25zdCBwbGFuID0gWwogIHsgcmVmOiAiVTEiLCBjb2RlOiAiQzI4NDgzMDYiLCB4OiA0MDAsIHk6IDMwMCB9LCAgIC8vIFNIVDQwLUFEMUItUjMKICB7IHJlZjogIkMxIiwgY29kZTogIkMxNTI1IiwgICAgeDogMjAwLCB5OiAzMDAgfSwgICAvLyAxMDBuRiAwNDAyIChCYXNpYykKICB7IHJlZjogIlIxIiwgY29kZTogIkMyNTkwNSIsICAgeDogNjUwLCB5OiA0MjAgfSwgICAvLyA1LjFrIDA0MDIgKEJhc2ljKSBTREEgcHVsbC11cAogIHsgcmVmOiAiUjIiLCBjb2RlOiAiQzI1OTA1IiwgICB4OiA3NTAsIHk6IDQyMCB9LCAgIC8vIDUuMWsgMDQwMiAoQmFzaWMpIFNDTCBwdWxsLXVwCl07CmNvbnN0IG91dCA9IFtdOwpmb3IgKGNvbnN0IHAgb2YgcGxhbikgewogIGNvbnN0IGRldiA9IGF3YWl0IGVkYS5saWJfRGV2aWNlLmdldEJ5TGNzY0lkcyhwLmNvZGUpOwogIGlmICghZGV2KSB7IG91dC5wdXNoKHsgcmVmOiBwLnJlZiwgY29kZTogcC5jb2RlLCBlcnJvcjogImRldmljZSBub3QgZm91bmQiIH0pOyBjb250aW51ZTsgfQogIHRyeSB7CiAgICBjb25zdCBjID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldiwgcC54LCBwLnksIHVuZGVmaW5lZCwgMCwgZmFsc2UsIHRydWUsIHRydWUpOwogICAgY29uc3QgaWQgPSBjLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CiAgICBjb25zdCBwaW5zID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQoaWQpOwogICAgb3V0LnB1c2goeyByZWY6IHAucmVmLCBjb2RlOiBwLmNvZGUsIGlkLCBuYW1lOiBkZXYubmFtZSwKICAgICAgZGVzaWduYXRvcjogYy5nZXRTdGF0ZV9EZXNpZ25hdG9yID8gYy5nZXRTdGF0ZV9EZXNpZ25hdG9yKCkgOiB1bmRlZmluZWQsCiAgICAgIHBpbnM6IChwaW5zIHx8IFtdKS5tYXAocSA9PiAoeyBudW06IHEuZ2V0U3RhdGVfUGluTnVtYmVyKCksIG5hbWU6IHEuZ2V0U3RhdGVfUGluTmFtZSgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB4OiBxLmdldFN0YXRlX1goKSwgeTogcS5nZXRTdGF0ZV9ZKCkgfSkpIH0pOwogIH0gY2F0Y2ggKGUpIHsgb3V0LnB1c2goeyByZWY6IHAucmVmLCBjb2RlOiBwLmNvZGUsIGVycm9yOiBTdHJpbmcoZSkgfSk7IH0KfQpyZXR1cm4gb3V0Owo=
+// Step 2: open schematic page, place parts from the EasyEDA system library by LCSC code, read pins.
+const page = __CLI__.args.page;
+await eda.dmt_EditorControl.openDocument(page);
+if (eda.dmt_EditorControl.waitForDocumentReady) await eda.dmt_EditorControl.waitForDocumentReady(page, 30000);
+
+const plan = [
+  { ref: "U1", code: "C2848306", x: 400, y: 300 },   // SHT40-AD1B-R3
+  { ref: "C1", code: "C1525",    x: 200, y: 300 },   // 100nF 0402 (Basic)
+  { ref: "R1", code: "C25905",   x: 650, y: 420 },   // 5.1k 0402 (Basic) SDA pull-up
+  { ref: "R2", code: "C25905",   x: 750, y: 420 },   // 5.1k 0402 (Basic) SCL pull-up
+];
+const out = [];
+for (const p of plan) {
+  const dev = await eda.lib_Device.getByLcscIds(p.code);
+  if (!dev) { out.push({ ref: p.ref, code: p.code, error: "device not found" }); continue; }
+  try {
+    const c = await eda.sch_PrimitiveComponent.create(dev, p.x, p.y, undefined, 0, false, true, true);
+    const id = c.getState_PrimitiveId();
+    const pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(id);
+    out.push({ ref: p.ref, code: p.code, id, name: dev.name,
+      designator: c.getState_Designator ? c.getState_Designator() : undefined,
+      pins: (pins || []).map(q => ({ num: q.getState_PinNumber(), name: q.getState_PinName(),
+                                    x: q.getState_X(), y: q.getState_Y() })) });
+  } catch (e) { out.push({ ref: p.ref, code: p.code, error: String(e) }); }
+}
+return out;

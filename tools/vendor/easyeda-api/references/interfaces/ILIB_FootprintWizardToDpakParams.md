@@ -1,1 +1,363 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMgaW50ZXJmYWNlCgpUTy1EUEFLIOWKn+eOh+WwgeijheeahOWQkeWvvOWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcyBleHRlbmRzIElMSUJfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zCmBgYAoqKkV4dGVuZHM6KiogW0lMSUJcX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtc10oLi9JTElCX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5tZCkKCiMjIFJlbWFya3MKCuaJgOacieWwuuWvuOeahOWNleS9jeS4uuavq+exswoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2R5TGVuZ3RoP10oLi9JTElCX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacrOS9k+mVv+W6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2JvZHlXaWR0aD9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKzkvZPlrr3luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjdXN0b21QYXN0ZU1hc2s/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmZhbHNlIFx8IFtJTElCXF9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2tdKC4vSUxJQl9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2subWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoh6rlrprkuYnplKHoho/lsYLvvIxgZmFsc2VgIOihqOekuuS4jeiHquWumuS5iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xlYWRTcGFuP10oLi9JTElCX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmui3qOi3nQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbkxlbmd0aD9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrplb/luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5MZW5ndGgxP10oLi9JTElCX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmuWunumZhemVv+W6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbkxlbmd0aDI/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6ZW/5bqm77yIM0Qg5qih5Z6L5Y+C5pWw77yJ77yM5b2T5YmN54mI5pys5LiN55Sf5pWICgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluUGl0Y2g/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6Ze06LedCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGlucz9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrmgLvmlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5XaWR0aD9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrlrr3luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5XaWR0aDE/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUTElCXF9Gb290cHJpbnRXaXphcmREaW1lbnNpb25dKC4uL3R5cGVzL1RMSUJfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6auY5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JTElCX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkVHlwZS5UT1xfRFBBS10oLi4vZW51bXMvRUxJQl9Gb290cHJpbnRXaXphcmRUeXBlLm1kKQoKPC90ZD48dGQ+CgrlsIHoo4XlkJHlr7znsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9keWxlbmd0aAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMuYm9keUxlbmd0aCBwcm9wZXJ0eQoK5pys5L2T6ZW/5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9keUxlbmd0aD86IFRMSUJfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uOwpgYGAKCiMjIyBib2R5d2lkdGgKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLmJvZHlXaWR0aCBwcm9wZXJ0eQoK5pys5L2T5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9keVdpZHRoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGN1c3RvbXBhc3RlbWFzawoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMuY3VzdG9tUGFzdGVNYXNrIHByb3BlcnR5Cgroh6rlrprkuYnplKHoho/lsYLvvIxgZmFsc2VgIOihqOekuuS4jeiHquWumuS5iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmN1c3RvbVBhc3RlTWFzaz86IGZhbHNlIHwgSUxJQl9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2s7CmBgYAoKIyMjIGxlYWRzcGFuCgojIElMSUJcX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5sZWFkU3BhbiBwcm9wZXJ0eQoK5byV6ISa6Leo6LedCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGVhZFNwYW4/OiBUTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbjsKYGBgCgojIyMgcGlubGVuZ3RoCgojIElMSUJcX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5waW5MZW5ndGggcHJvcGVydHkKCuW8leiEmumVv+W6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbkxlbmd0aD86IG51bWJlcjsKYGBgCgojIyMgcGlubGVuZ3RoMQoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMucGluTGVuZ3RoMSBwcm9wZXJ0eQoK5byV6ISa5a6e6ZmF6ZW/5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTGVuZ3RoMT86IFRMSUJfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uOwpgYGAKCiMjIyBwaW5sZW5ndGgyCgojIElMSUJcX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5waW5MZW5ndGgyIHByb3BlcnR5CgrlvJXohJrplb/luqbvvIgzRCDmqKHlnovlj4LmlbDvvInvvIzlvZPliY3niYjmnKzkuI3nlJ/mlYgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5MZW5ndGgyPzogbnVtYmVyOwpgYGAKCiMjIyBwaW5waXRjaAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMucGluUGl0Y2ggcHJvcGVydHkKCuW8leiEmumXtOi3nQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpblBpdGNoPzogbnVtYmVyOwpgYGAKCiMjIyBwaW5zCgojIElMSUJcX0Zvb3RwcmludFdpemFyZFRvRHBha1BhcmFtcy5waW5zIHByb3BlcnR5CgrlvJXohJrmgLvmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5zPzogbnVtYmVyOwpgYGAKCiMjIyBwaW53aWR0aAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUb0RwYWtQYXJhbXMucGluV2lkdGggcHJvcGVydHkKCuW8leiEmuWuveW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbldpZHRoPzogbnVtYmVyOwpgYGAKCiMjIyBwaW53aWR0aDEKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLnBpbldpZHRoMSBwcm9wZXJ0eQoK5byV6ISa6auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluV2lkdGgxPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIHR5cGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkVG9EcGFrUGFyYW1zLnR5cGUgcHJvcGVydHkKCuWwgeijheWQkeWvvOexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6IEVMSUJfRm9vdHByaW50V2l6YXJkVHlwZS5UT19EUEFLOwpgYGAK
+# ILIB\_FootprintWizardToDpakParams interface
+
+TO-DPAK 功率封装的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardToDpakParams extends ILIB_FootprintWizardCommonParams
+```
+**Extends:** [ILIB\_FootprintWizardCommonParams](./ILIB_FootprintWizardCommonParams.md)
+
+## Remarks
+
+所有尺寸的单位为毫米
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyLength?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体长度
+
+</td></tr>
+<tr><td>
+
+[bodyWidth?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体宽度
+
+</td></tr>
+<tr><td>
+
+[customPasteMask?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+false \| [ILIB\_FootprintWizardCustomPasteMask](./ILIB_FootprintWizardCustomPasteMask.md)
+
+</td><td>
+
+_(Optional)_ 自定义锡膏层，`false` 表示不自定义
+
+</td></tr>
+<tr><td>
+
+[leadSpan?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 引脚跨距
+
+</td></tr>
+<tr><td>
+
+[pinLength?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚长度
+
+</td></tr>
+<tr><td>
+
+[pinLength1?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 引脚实际长度
+
+</td></tr>
+<tr><td>
+
+[pinLength2?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚长度（3D 模型参数），当前版本不生效
+
+</td></tr>
+<tr><td>
+
+[pinPitch?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚间距
+
+</td></tr>
+<tr><td>
+
+[pins?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚总数
+
+</td></tr>
+<tr><td>
+
+[pinWidth?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚宽度
+
+</td></tr>
+<tr><td>
+
+[pinWidth1?](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 引脚高度
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_FootprintWizardToDpakParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardType.TO\_DPAK](../enums/ELIB_FootprintWizardType.md)
+
+</td><td>
+
+封装向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodylength
+
+# ILIB\_FootprintWizardToDpakParams.bodyLength property
+
+本体长度
+
+## Signature
+
+```typescript
+bodyLength?: TLIB_FootprintWizardDimension;
+```
+
+### bodywidth
+
+# ILIB\_FootprintWizardToDpakParams.bodyWidth property
+
+本体宽度
+
+## Signature
+
+```typescript
+bodyWidth?: TLIB_FootprintWizardDimension;
+```
+
+### custompastemask
+
+# ILIB\_FootprintWizardToDpakParams.customPasteMask property
+
+自定义锡膏层，`false` 表示不自定义
+
+## Signature
+
+```typescript
+customPasteMask?: false | ILIB_FootprintWizardCustomPasteMask;
+```
+
+### leadspan
+
+# ILIB\_FootprintWizardToDpakParams.leadSpan property
+
+引脚跨距
+
+## Signature
+
+```typescript
+leadSpan?: TLIB_FootprintWizardDimension;
+```
+
+### pinlength
+
+# ILIB\_FootprintWizardToDpakParams.pinLength property
+
+引脚长度
+
+## Signature
+
+```typescript
+pinLength?: number;
+```
+
+### pinlength1
+
+# ILIB\_FootprintWizardToDpakParams.pinLength1 property
+
+引脚实际长度
+
+## Signature
+
+```typescript
+pinLength1?: TLIB_FootprintWizardDimension;
+```
+
+### pinlength2
+
+# ILIB\_FootprintWizardToDpakParams.pinLength2 property
+
+引脚长度（3D 模型参数），当前版本不生效
+
+## Signature
+
+```typescript
+pinLength2?: number;
+```
+
+### pinpitch
+
+# ILIB\_FootprintWizardToDpakParams.pinPitch property
+
+引脚间距
+
+## Signature
+
+```typescript
+pinPitch?: number;
+```
+
+### pins
+
+# ILIB\_FootprintWizardToDpakParams.pins property
+
+引脚总数
+
+## Signature
+
+```typescript
+pins?: number;
+```
+
+### pinwidth
+
+# ILIB\_FootprintWizardToDpakParams.pinWidth property
+
+引脚宽度
+
+## Signature
+
+```typescript
+pinWidth?: number;
+```
+
+### pinwidth1
+
+# ILIB\_FootprintWizardToDpakParams.pinWidth1 property
+
+引脚高度
+
+## Signature
+
+```typescript
+pinWidth1?: TLIB_FootprintWizardDimension;
+```
+
+### type
+
+# ILIB\_FootprintWizardToDpakParams.type property
+
+封装向导类型
+
+## Signature
+
+```typescript
+type: ELIB_FootprintWizardType.TO_DPAK;
+```

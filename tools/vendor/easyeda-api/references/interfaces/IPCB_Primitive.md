@@ -1,1 +1,218 @@
-IyBJUENCXF9QcmltaXRpdmUgaW50ZXJmYWNlCgpQQ0IgcHJpbWl0aXZlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjcmVhdGVdKC4vSVBDQl9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgW0lQQ0JcX1ByaW1pdGl2ZV0oLi9JUENCX1ByaW1pdGl2ZS5tZCkgXHwgUHJvbWlzZSZsdDtbSVBDQlxfUHJpbWl0aXZlXSguL0lQQ0JfUHJpbWl0aXZlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZG9uZV0oLi9JUENCX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVBDQlxfUHJpbWl0aXZlXSguL0lQQ0JfUHJpbWl0aXZlLm1kKSBcfCBQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVdKC4vSVBDQl9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlSWRdKC4vSVBDQl9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZV0oLi9JUENCX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbRVBDQlxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVUeXBlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXNBc3luY10oLi9JUENCX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBib29sZWFuCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZXNldF0oLi9JUENCX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVBDQlxfUHJpbWl0aXZlXSguL0lQQ0JfUHJpbWl0aXZlLm1kKSBcfCBQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVdKC4vSVBDQl9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b0FzeW5jXSguL0lQQ0JfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFtJUENCXF9QcmltaXRpdmVdKC4vSVBDQl9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b1N5bmNdKC4vSVBDQl9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgW0lQQ0JcX1ByaW1pdGl2ZV0oLi9JUENCX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjcmVhdGUKCiMgSVBDQlxfUHJpbWl0aXZlLmNyZWF0ZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNyZWF0ZTogKCkgPT4gSVBDQl9QcmltaXRpdmUgfCBQcm9taXNlPElQQ0JfUHJpbWl0aXZlPjsKYGBgCgojIyMgZG9uZQoKIyBJUENCXF9QcmltaXRpdmUuZG9uZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRvbmU6ICgpID0+IElQQ0JfUHJpbWl0aXZlIHwgUHJvbWlzZTxJUENCX1ByaW1pdGl2ZT47CmBgYAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZWlkCgojIElQQ0JcX1ByaW1pdGl2ZS5nZXRTdGF0ZVxfUHJpbWl0aXZlSWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXRTdGF0ZV9QcmltaXRpdmVJZDogKCkgPT4gc3RyaW5nOwpgYGAKCiMjIyBnZXRzdGF0ZV9wcmltaXRpdmV0eXBlCgojIElQQ0JcX1ByaW1pdGl2ZS5nZXRTdGF0ZVxfUHJpbWl0aXZlVHlwZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldFN0YXRlX1ByaW1pdGl2ZVR5cGU6ICgpID0+IEVQQ0JfUHJpbWl0aXZlVHlwZTsKYGBgCgojIyMgaXNhc3luYwoKIyBJUENCXF9QcmltaXRpdmUuaXNBc3luYyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzQXN5bmM6ICgpID0+IGJvb2xlYW47CmBgYAoKIyMjIHJlc2V0CgojIElQQ0JcX1ByaW1pdGl2ZS5yZXNldCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlc2V0OiAoKSA9PiBJUENCX1ByaW1pdGl2ZSB8IFByb21pc2U8SVBDQl9QcmltaXRpdmU+OwpgYGAKCiMjIyB0b2FzeW5jCgojIElQQ0JcX1ByaW1pdGl2ZS50b0FzeW5jIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9Bc3luYzogKCkgPT4gSVBDQl9QcmltaXRpdmU7CmBgYAoKIyMjIHRvc3luYwoKIyBJUENCXF9QcmltaXRpdmUudG9TeW5jIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9TeW5jOiAoKSA9PiBJUENCX1ByaW1pdGl2ZTsKYGBgCg==
+# IPCB\_Primitive interface
+
+PCB primitive
+
+## Signature
+
+```typescript
+interface IPCB_Primitive
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPCB\_Primitive](./IPCB_Primitive.md) \| Promise&lt;[IPCB\_Primitive](./IPCB_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[done](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPCB\_Primitive](./IPCB_Primitive.md) \| Promise&lt;[IPCB\_Primitive](./IPCB_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [EPCB\_PrimitiveType](../enums/EPCB_PrimitiveType.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[isAsync](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; boolean
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[reset](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPCB\_Primitive](./IPCB_Primitive.md) \| Promise&lt;[IPCB\_Primitive](./IPCB_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[toAsync](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPCB\_Primitive](./IPCB_Primitive.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[toSync](./IPCB_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPCB\_Primitive](./IPCB_Primitive.md)
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### create
+
+# IPCB\_Primitive.create property
+
+## Signature
+
+```typescript
+create: () => IPCB_Primitive | Promise<IPCB_Primitive>;
+```
+
+### done
+
+# IPCB\_Primitive.done property
+
+## Signature
+
+```typescript
+done: () => IPCB_Primitive | Promise<IPCB_Primitive>;
+```
+
+### getstate_primitiveid
+
+# IPCB\_Primitive.getState\_PrimitiveId property
+
+## Signature
+
+```typescript
+getState_PrimitiveId: () => string;
+```
+
+### getstate_primitivetype
+
+# IPCB\_Primitive.getState\_PrimitiveType property
+
+## Signature
+
+```typescript
+getState_PrimitiveType: () => EPCB_PrimitiveType;
+```
+
+### isasync
+
+# IPCB\_Primitive.isAsync property
+
+## Signature
+
+```typescript
+isAsync: () => boolean;
+```
+
+### reset
+
+# IPCB\_Primitive.reset property
+
+## Signature
+
+```typescript
+reset: () => IPCB_Primitive | Promise<IPCB_Primitive>;
+```
+
+### toasync
+
+# IPCB\_Primitive.toAsync property
+
+## Signature
+
+```typescript
+toAsync: () => IPCB_Primitive;
+```
+
+### tosync
+
+# IPCB\_Primitive.toSync property
+
+## Signature
+
+```typescript
+toSync: () => IPCB_Primitive;
+```

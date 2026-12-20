@@ -1,1 +1,211 @@
-IyBTZWxlY3RFZGl0Q29uZmlnIGludGVyZmFjZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBTZWxlY3RFZGl0Q29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNhYmxlZD9dKC4vU2VsZWN0RWRpdENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW211bHRpcGxlP10oLi9TZWxlY3RFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWkmumAiQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9TZWxlY3RFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih2YWx1ZTogc3RyaW5nIFx8IG51bWJlciBcfCBBcnJheSZsdDtzdHJpbmcgXHwgbnVtYmVyJmd0OykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvcHRpb25zXSguL1NlbGVjdEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1NlbGVjdE9wdGlvbl0oLi9TZWxlY3RPcHRpb24ubWQpPCEtLSAtLT5cW1xdCgo8L3RkPjx0ZD4KCuS4i+aLiemAiemhuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BsYWNlaG9sZGVyP10oLi9TZWxlY3RFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZWFyY2hhYmxlP10oLi9TZWxlY3RFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWPr+aQnOe0oui/h+a7pAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vU2VsZWN0RWRpdENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc2VsZWN0JwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc2FibGVkCgojIFNlbGVjdEVkaXRDb25maWcuZGlzYWJsZWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIG11bHRpcGxlCgojIFNlbGVjdEVkaXRDb25maWcubXVsdGlwbGUgcHJvcGVydHkKCuaYr+WQpuWkmumAiQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm11bHRpcGxlPzogYm9vbGVhbjsKYGBgCgojIyMgb25jaGFuZ2UKCiMgU2VsZWN0RWRpdENvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBzdHJpbmcgfCBudW1iZXIgfCBBcnJheTxzdHJpbmcgfCBudW1iZXI+KSA9PiB2b2lkOwpgYGAKCiMjIyBvcHRpb25zCgojIFNlbGVjdEVkaXRDb25maWcub3B0aW9ucyBwcm9wZXJ0eQoK5LiL5ouJ6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3B0aW9uczogU2VsZWN0T3B0aW9uW107CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIFNlbGVjdEVkaXRDb25maWcucGxhY2Vob2xkZXIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwbGFjZWhvbGRlcj86IHN0cmluZzsKYGBgCgojIyMgc2VhcmNoYWJsZQoKIyBTZWxlY3RFZGl0Q29uZmlnLnNlYXJjaGFibGUgcHJvcGVydHkKCuaYr+WQpuWPr+aQnOe0oui/h+a7pAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNlYXJjaGFibGU/OiBib29sZWFuOwpgYGAKCiMjIyB0eXBlCgojIFNlbGVjdEVkaXRDb25maWcudHlwZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6ICdzZWxlY3QnOwpgYGAK
+# SelectEditConfig interface
+
+## Signature
+
+```typescript
+interface SelectEditConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[multiple?](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否多选
+
+</td></tr>
+<tr><td>
+
+[onChange?](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: string \| number \| Array&lt;string \| number&gt;) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[options](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+[SelectOption](./SelectOption.md)<!-- -->\[\]
+
+</td><td>
+
+下拉选项
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[searchable?](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否可搜索过滤
+
+</td></tr>
+<tr><td>
+
+[type](./SelectEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'select'
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# SelectEditConfig.disabled property
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### multiple
+
+# SelectEditConfig.multiple property
+
+是否多选
+
+## Signature
+
+```typescript
+multiple?: boolean;
+```
+
+### onchange
+
+# SelectEditConfig.onChange property
+
+## Signature
+
+```typescript
+onChange?: (value: string | number | Array<string | number>) => void;
+```
+
+### options
+
+# SelectEditConfig.options property
+
+下拉选项
+
+## Signature
+
+```typescript
+options: SelectOption[];
+```
+
+### placeholder
+
+# SelectEditConfig.placeholder property
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### searchable
+
+# SelectEditConfig.searchable property
+
+是否可搜索过滤
+
+## Signature
+
+```typescript
+searchable?: boolean;
+```
+
+### type
+
+# SelectEditConfig.type property
+
+## Signature
+
+```typescript
+type: 'select';
+```

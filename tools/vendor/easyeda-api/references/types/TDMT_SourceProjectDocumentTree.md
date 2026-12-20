@@ -1,1 +1,18 @@
-IyBURE1UXF9Tb3VyY2VQcm9qZWN0RG9jdW1lbnRUcmVlIHR5cGUKCua6kOaVsOaNruW3peeoi+aWh+aho+agkQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVERNVF9Tb3VyY2VQcm9qZWN0RG9jdW1lbnRUcmVlID0gQXJyYXk8CglJRE1UX0JvYXJkSXRlbSB8IElETVRfU2NoZW1hdGljSXRlbSB8IElETVRfUGNiSXRlbSB8IElETVRfUGFuZWxJdGVtCj47CmBgYAojIyBSZWZlcmVuY2VzCgpbSURNVFxfQm9hcmRJdGVtXSguLi9pbnRlcmZhY2VzL0lETVRfQm9hcmRJdGVtLm1kKTwhLS0gLS0+LCBbSURNVFxfU2NoZW1hdGljSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1NjaGVtYXRpY0l0ZW0ubWQpPCEtLSAtLT4sIFtJRE1UXF9QY2JJdGVtXSguLi9pbnRlcmZhY2VzL0lETVRfUGNiSXRlbS5tZCk8IS0tIC0tPiwgW0lETVRcX1BhbmVsSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1BhbmVsSXRlbS5tZCkKCiMjIFJlbWFya3MKCuS4juW3peeoi+WGheaWh+aho+aVsOaNruWQjOaehO+8jOS+m+aMiSBgc2NoZW1hdGljTmFtZWAgLyBgcGFnZU5hbWVgIOi/m+S4gOatpeWumuS9jeWFt+S9k+aWh+ahow==
+# TDMT\_SourceProjectDocumentTree type
+
+源数据工程文档树
+
+## Signature
+
+```typescript
+type TDMT_SourceProjectDocumentTree = Array<
+	IDMT_BoardItem | IDMT_SchematicItem | IDMT_PcbItem | IDMT_PanelItem
+>;
+```
+## References
+
+[IDMT\_BoardItem](../interfaces/IDMT_BoardItem.md)<!-- -->, [IDMT\_SchematicItem](../interfaces/IDMT_SchematicItem.md)<!-- -->, [IDMT\_PcbItem](../interfaces/IDMT_PcbItem.md)<!-- -->, [IDMT\_PanelItem](../interfaces/IDMT_PanelItem.md)
+
+## Remarks
+
+与工程内文档数据同构，供按 `schematicName` / `pageName` 进一步定位具体文档

@@ -1,1 +1,15 @@
-IyBUUGFydCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUEFSVCIsInRpY2tldCI6MSwiaWQiOiIzYzQ5ZmYzMGUzOTU0MzVkIn18fHsidGl0bGUiOiJwYXJ0LjEifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNZTUJPTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TWU1CT0wubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TWU1CT0wvcGFydC5tZCkKCg==
+# TPart 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PART","ticket":1,"id":"3c49ff30e395435d"}||{"title":"part.1"}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/part.md)
+

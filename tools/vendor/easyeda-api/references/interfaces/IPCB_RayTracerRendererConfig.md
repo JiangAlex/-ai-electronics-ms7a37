@@ -1,1 +1,196 @@
-IyBJUENCXF9SYXlUcmFjZXJSZW5kZXJlckNvbmZpZyBpbnRlcmZhY2UKCuWFiei/vea4suafk+WZqOmFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNwbGF5RGV2aWNlP10oLi9JUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pi+56S66K6+5aSHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbHV0TmFtZT9dKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExVVCDmlofku7blkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXhSYXlCb3VuY2VzP10oLi9JUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA5aSn5YWJ57q/5Y+N5by55qyh5pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVuZGVyZXJFbmFibGVEZW5vaXNlP10oLi9JUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWQr+eUqOmZjeWZqgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbmRlcmVyTWF4U2FtcGxlP10oLi9JUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA5aSn6YeH5qC35pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbdmlld1RyYW5zZm9ybT9dKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOinhuWbvuWPmOaNogoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkaXNwbGF5ZGV2aWNlCgojIElQQ0JcX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLmRpc3BsYXlEZXZpY2UgcHJvcGVydHkKCuaYvuekuuiuvuWkhwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc3BsYXlEZXZpY2U/OiBzdHJpbmc7CmBgYAoKIyMjIGx1dG5hbWUKCiMgSVBDQlxfUmF5VHJhY2VyUmVuZGVyZXJDb25maWcubHV0TmFtZSBwcm9wZXJ0eQoKTFVUIOaWh+S7tuWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmx1dE5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIG1heHJheWJvdW5jZXMKCiMgSVBDQlxfUmF5VHJhY2VyUmVuZGVyZXJDb25maWcubWF4UmF5Qm91bmNlcyBwcm9wZXJ0eQoK5pyA5aSn5YWJ57q/5Y+N5by55qyh5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4UmF5Qm91bmNlcz86IG51bWJlcjsKYGBgCgojIyMgcmVuZGVyZXJlbmFibGVkZW5vaXNlCgojIElQQ0JcX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLnJlbmRlcmVyRW5hYmxlRGVub2lzZSBwcm9wZXJ0eQoK5piv5ZCm5ZCv55So6ZmN5ZmqCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVuZGVyZXJFbmFibGVEZW5vaXNlPzogYm9vbGVhbjsKYGBgCgojIyMgcmVuZGVyZXJtYXhzYW1wbGUKCiMgSVBDQlxfUmF5VHJhY2VyUmVuZGVyZXJDb25maWcucmVuZGVyZXJNYXhTYW1wbGUgcHJvcGVydHkKCuacgOWkp+mHh+agt+aVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbmRlcmVyTWF4U2FtcGxlPzogbnVtYmVyOwpgYGAKCiMjIyB2aWV3dHJhbnNmb3JtCgojIElQQ0JcX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnLnZpZXdUcmFuc2Zvcm0gcHJvcGVydHkKCuinhuWbvuWPmOaNogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpZXdUcmFuc2Zvcm0/OiBzdHJpbmc7CmBgYAo=
+# IPCB\_RayTracerRendererConfig interface
+
+光追渲染器配置
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerRendererConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[displayDevice?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 显示设备
+
+</td></tr>
+<tr><td>
+
+[lutName?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ LUT 文件名
+
+</td></tr>
+<tr><td>
+
+[maxRayBounces?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最大光线反弹次数
+
+</td></tr>
+<tr><td>
+
+[rendererEnableDenoise?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否启用降噪
+
+</td></tr>
+<tr><td>
+
+[rendererMaxSample?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最大采样数
+
+</td></tr>
+<tr><td>
+
+[viewTransform?](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 视图变换
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### displaydevice
+
+# IPCB\_RayTracerRendererConfig.displayDevice property
+
+显示设备
+
+## Signature
+
+```typescript
+displayDevice?: string;
+```
+
+### lutname
+
+# IPCB\_RayTracerRendererConfig.lutName property
+
+LUT 文件名
+
+## Signature
+
+```typescript
+lutName?: string;
+```
+
+### maxraybounces
+
+# IPCB\_RayTracerRendererConfig.maxRayBounces property
+
+最大光线反弹次数
+
+## Signature
+
+```typescript
+maxRayBounces?: number;
+```
+
+### rendererenabledenoise
+
+# IPCB\_RayTracerRendererConfig.rendererEnableDenoise property
+
+是否启用降噪
+
+## Signature
+
+```typescript
+rendererEnableDenoise?: boolean;
+```
+
+### renderermaxsample
+
+# IPCB\_RayTracerRendererConfig.rendererMaxSample property
+
+最大采样数
+
+## Signature
+
+```typescript
+rendererMaxSample?: number;
+```
+
+### viewtransform
+
+# IPCB\_RayTracerRendererConfig.viewTransform property
+
+视图变换
+
+## Signature
+
+```typescript
+viewTransform?: string;
+```

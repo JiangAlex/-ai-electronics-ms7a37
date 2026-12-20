@@ -1,1 +1,12 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJBQyIsCiAgICAiREMiLAogICAgIlRSIiwKICAgICJNT05URSBDQVJMTyIsCiAgICAiV09SU1QgQ0FTRSIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLlvZPliY3liIbmnpDnsbvlnosiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "AC",
+    "DC",
+    "TR",
+    "MONTE CARLO",
+    "WORST CASE"
+  ],
+  "description": "当前分析类型"
+}

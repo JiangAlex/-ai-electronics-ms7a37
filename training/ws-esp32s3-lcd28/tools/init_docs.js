@@ -1,1 +1,18 @@
-Ly8gaW5pdF9kb2NzLmpzIOKAlCBLaXJvIHRlYWNoaW5nIHRvb2wgKHRlc3RlZCAyMDI2LTEyLTEwKS4gUnVuIGluIGEgc2Vzc2lvbiBvcGVuZWQgT04gdGhlIHByb2plY3QgKC5lcHJqMyBwYXRoKS4KLy8gTWFrZXMgc3VyZSB0aGUgcHJvamVjdCBoYXMgQm9hcmQxID0gU2NoZW1hdGljMSArIFBDQjEgYW5kIHJldHVybnMgdGhlIHNjaGVtYXRpYyBwYWdlIHV1aWQuCi8vIGNyZWF0ZVNjaGVtYXRpYyAvIGNyZWF0ZVBjYiByZXR1cm4gdW5kZWZpbmVkIGFuZCB0aGUgcHJvamVjdCB0cmVlIHVwZGF0ZXMgYSBmZXcgc2Vjb25kcyBsYXRlciwKLy8gc28gdGhpcyBwb2xscyBnZXRBbGxCb2FyZHNJbmZvKCkgaW5zdGVhZCBvZiB0cnVzdGluZyB0aGUgcmV0dXJuIHZhbHVlcy4gU2FmZSB0byBydW4gYWdhaW4uCmNvbnN0IHNsZWVwID0gbXMgPT4gbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIG1zKSk7CmNvbnN0IGJvYXJkc05vdyA9IGFzeW5jICgpID0+ICgoYXdhaXQgZWRhLmRtdF9Cb2FyZC5nZXRBbGxCb2FyZHNJbmZvKCkpIHx8IFtdKS5maWx0ZXIoYiA9PiBiLnNjaGVtYXRpYyAmJiAoYi5zY2hlbWF0aWMucGFnZSB8fCBbXSkubGVuZ3RoKTsKbGV0IGJvYXJkcyA9IGF3YWl0IGJvYXJkc05vdygpOwpsZXQgY3JlYXRlZCA9IGZhbHNlOwppZiAoIWJvYXJkcy5sZW5ndGgpIHsKICBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5jcmVhdGVTY2hlbWF0aWMoIkJvYXJkMSIpOwogIGF3YWl0IGVkYS5kbXRfUGNiLmNyZWF0ZVBjYigiQm9hcmQxIik7CiAgY3JlYXRlZCA9IHRydWU7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCAzMCAmJiAhYm9hcmRzLmxlbmd0aDsgaSsrKSB7IGF3YWl0IHNsZWVwKDEwMDApOyBib2FyZHMgPSBhd2FpdCBib2FyZHNOb3coKTsgfQp9CmlmICghYm9hcmRzLmxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKCJubyBib2FyZCB3aXRoIGEgc2NoZW1hdGljIHBhZ2UgYWZ0ZXIgMzAgcyIpOwpjb25zdCBiID0gYm9hcmRzWzBdOwpyZXR1cm4geyBjcmVhdGVkLCBib2FyZDogYi5uYW1lLCBzY2hlbWF0aWNVdWlkOiBiLnNjaGVtYXRpYy51dWlkLCBwYWdlVXVpZDogYi5zY2hlbWF0aWMucGFnZVswXS51dWlkLAogICAgICAgICBwYWdlTmFtZTogYi5zY2hlbWF0aWMucGFnZVswXS5uYW1lLCBwY2JVdWlkOiBiLnBjYiA/IGIucGNiLnV1aWQgOiBudWxsIH07Cg==
+// init_docs.js — Kiro teaching tool (tested 2026-12-10). Run in a session opened ON the project (.eprj3 path).
+// Makes sure the project has Board1 = Schematic1 + PCB1 and returns the schematic page uuid.
+// createSchematic / createPcb return undefined and the project tree updates a few seconds later,
+// so this polls getAllBoardsInfo() instead of trusting the return values. Safe to run again.
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const boardsNow = async () => ((await eda.dmt_Board.getAllBoardsInfo()) || []).filter(b => b.schematic && (b.schematic.page || []).length);
+let boards = await boardsNow();
+let created = false;
+if (!boards.length) {
+  await eda.dmt_Schematic.createSchematic("Board1");
+  await eda.dmt_Pcb.createPcb("Board1");
+  created = true;
+  for (let i = 0; i < 30 && !boards.length; i++) { await sleep(1000); boards = await boardsNow(); }
+}
+if (!boards.length) throw new Error("no board with a schematic page after 30 s");
+const b = boards[0];
+return { created, board: b.name, schematicUuid: b.schematic.uuid, pageUuid: b.schematic.page[0].uuid,
+         pageName: b.schematic.page[0].name, pcbUuid: b.pcb ? b.pcb.uuid : null };

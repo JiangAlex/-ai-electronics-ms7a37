@@ -1,1 +1,67 @@
-IyBFUE5MXF9QcmludFNjb3BlIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zu+5YWD5omT5Y2w6IyD5Zu077yI5omT5Y2wIC8g6YGu55uW5L2c55So5Z+f77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX1ByaW50U2NvcGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkNPVkVSCgo8L3RkPjx0ZD4KCmAzYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOS7heWPguS4jumBrueblgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUFJJTlQKCjwvdGQ+PHRkPgoKYDJgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5LuF5Y+C5LiO5omT5Y2wCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpQUklOVFxfQU5EXF9DT1ZFUgoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlkIzml7blj4LkuI7miZPljbDkuI7pga7nm5YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPNL\_PrintScope enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图元打印范围（打印 / 遮盖作用域）
+
+## Signature
+
+```typescript
+enum EPNL_PrintScope
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+COVER
+
+</td><td>
+
+`3`
+
+</td><td>
+
+**_(ALPHA)_** 仅参与遮盖
+
+</td></tr>
+<tr><td>
+
+PRINT
+
+</td><td>
+
+`2`
+
+</td><td>
+
+**_(ALPHA)_** 仅参与打印
+
+</td></tr>
+<tr><td>
+
+PRINT\_AND\_COVER
+
+</td><td>
+
+`1`
+
+</td><td>
+
+**_(ALPHA)_** 同时参与打印与遮盖
+
+</td></tr>
+</tbody></table>

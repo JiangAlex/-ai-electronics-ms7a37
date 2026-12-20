@@ -1,1 +1,15 @@
-IyBUU2NoQnVzRW50cnkg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsib3JkZXIiOjAsInBvaW50WCI6MzA1LCJwb2ludFkiOi0zMzUsInJvdGF0aW9uIjo5MCwiZ3JvdXBJZCI6IiIsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6OX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBSRUZFUkVOQ0Ug5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUkVGRVJFTkNFL3Qtc2NoLWJ1cy1lbnRyeS5tZCkKCg==
+# TSchBusEntry 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"order":0,"pointX":305,"pointY":-335,"rotation":90,"groupId":"","locked":false,"zIndex":9}
+```
+
+## 返回文档
+
+- [返回 REFERENCE 汇总](../../documents/REFERENCE.md)
+- [查看图元定义](../../primitives/REFERENCE/t-sch-bus-entry.md)
+

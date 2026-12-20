@@ -1,1 +1,43 @@
-IyAwMSDigJQg5a6J6KOd6KiI55Wr6IiH5qC45YeG57SA6YyECgrkvp3mk5rvvJpgZG9jcy9LaXJvX0NMSV9IZXJtZXNfVWJ1bnR1MjRfMDRfRGVwbG95bWVudF9SZXF1aXJlbWVudHMubWRgCuWvpumam+W5s+WPsO+8mlVidW50dSAyNi4wNC4xIExUU++8iOimj+agvOabuOWvqyAyNC4wNO+8jOW3rueVsOimiyBgMDAtZGlzY292ZXJ5LXJlcG9ydC5tZGAgwqcx77yJCgojIyDmoLjlh4bntIDpjIQKCnwg5pel5pyfIHwg6aCF55uuIHwg5L2/55So6ICF5rG65a6a77yI5Y6f6Kmx5pGY6KaB77yJIHwKfC0tLXwtLS18LS0tfAp8IDIwMjYtMTEtMzAgfCDpg6jnvbLkvY3nva4gfCDmnKzmqZ8gTGludXjvvIzmsr/nlKggb3JnYXJjaCA1IOWAiyBwcm9maWxl77yIMT1hLCAyPWHvvIkgfAp8IDIwMjYtMTEtMzAgfCDmqKHlnosgfCDmsr/nlKggTWluaU1heC1NMi4377yIMz1h77yJIHwKfCAyMDI2LTExLTMwIHwg6KeS6Imy5bCN5oeJIHwgb3JnYXJjaD1QTeOAgXJkPWVsZWN0cm9uaWNz44CBcHJvZHVjdD1wY2LjgIFjZW89bWVjaGFuaWNhbOOAgXFhPW1hbnVmYWN0dXJpbmfvvIgyOmHvvIkgfAp8IDIwMjYtMTEtMzAgfCDoiIroqJjmhrYgfCDlgpnku73lvozmuIXnqbrvvIgyOmHvvIkgfAp8IDIwMjYtMTItMDEgfCBhcHByb3ZhbHMgfCDjgIzlhYjnlKjnrKzkuInlgIvjgI3vvJrntq3mjIEgbWFudWFs77yM6KiO6KuW5pmC6YG444CM5pysIHNlc3Npb24g5YWB6Kix44CNIHwKfCAyMDI2LTEyLTAxIHwg5pS55Lul5paw6KaP5qC85pu454K65rqWIHwg44CM5LulIEtpcm9fQ0xJX0hlcm1lc+KApiDngrrkuLvjgI0gfAp8IDIwMjYtMTItMDEgfCBPbGxhbWEgfCDjgIxPbGxhbWEg5LiN5Zyo5pys5qmf5ZyoIDEwMC4xMTQuMTg4LjIy44CNIHwKfCAyMDI2LTEyLTAxIHwg55uu6YyEIHwg44CMQu+8muimgeaUueWQjeOAjSB8CnwgMjAyNi0xMi0wMSB8IENBRCDlubPlj7AgfCDjgIzmn6UgMjYuMDQg55qE5aWX5Lu25piv5ZCm5pSv5o+05oiW5piv6ZyA6KaB5Y+m5LiA5Y+wIFdpbjEx44CN4oaSIOafpeitieW+jOWQjOaEjyB8CnwgMjAyNi0xMi0wMSB8IOacrOapnyBPbGxhbWEgfCDlhYjoqqrjgIzliKrpmaTjgI3kuKblkIzmhI/kuI3lgpnku73mqKHlnovvvIgxOuWPr+S7pe+8ie+8m+eZvOePviBgbG9jYWxg44CBYHF3ZW4xNWDjgIFFZGdlLUFJLU1mZ1Rlc3Qg5LuN5oyH5ZCR5pys5qmf5b6M5pS554K644CMY++8muWFiOS4jeWIquOAjSB8CnwgMjAyNi0xMi0wMSB8IFBoYXNlIDUgfCDjgIwyOmHjgI3mjqXpgaDnq6/vvIzlhYjnlKggMSDlgIvmuKzoqaYgcHJvZmlsZSB8CnwgMjAyNi0xMi0wMSB8IEZyZWVDQUQgfCBTbmFw77yIMjrlj6/vvIkgfAp8IDIwMjYtMTItMDEgfCBDQUQg5a6J6KOdIHwg5L2/55So6ICF6Ieq6KGM5Z+36KGMIHN1ZG8g5ZG95Luk77yM5Zue5aCx44CMVGFzayA177ya5a6M5oiQ44CNIHwKfCAyMDI2LTEyLTAxIHwgbG9jYWzjgIFxd2VuMTUgcHJvZmlsZSB8IOOAjOS7peW7uuitsOOAje+8muaUuemAoyAxMDAuMTE0LjE4OC4yMu+8iOW3suWujOaIkO+8iSB8CnwgMjAyNi0xMi0wMSB8IFRlbGVncmFtIHRva2VuIC8gTWluaU1heCBLZXkg6YeN5paw55Si55SfIHwg44CM5LiN5o+b44CN77ya57at5oyB5Y6fIHRva2VuIOiIhyBLZXnvvIzmjqXlj5fpoqjpmqogfAp8IDIwMjYtMTItMDEgfCBFZGdlLUFJLU1mZ1Rlc3QgYE9MTEFNQV9IT1NUYCB8IOOAjOS4jeaUueOAje+8mue2reaMgeaMh+WQkeacrOapnyB8CnwgMjAyNi0xMi0wMSB8IOacrOapnyBPbGxhbWEgfCDjgIzlhYjkuI3liKrjgI3vvJrkv53nlZnmnI3li5noiIfmqKHlnovvvIwxMTQzNCDntq3mjIHlsI3lpJbplovmlL4gfAp8IOKAlCB8IEtpQ2FkIHwg6YG46YWN77yM5pyq5qC45YeG77yM5pyq5a6J6KOdIHwKCiMjIOmajuauteioiOeVq+iIh+eLgOaFiwoKfCDpmo7mrrXvvIjCpzE277yJIHwg5YWn5a65IHwg54uA5oWLIHwKfC0tLXwtLS18LS0tfAp8IFBoYXNlIDAgfCBEaXNjb3ZlcnkgfCDinIUgYDAwLWRpc2NvdmVyeS1yZXBvcnQubWRgIHwKfCBQaGFzZSAxIHwg5Z+656SO5aWX5Lu2IHwg4pyFIOaXouacie+8iGdpdOOAgXB5dGhvbjPjgIFwaXB444CBbm9kZSB2MjTjgIFkb2NrZXLjgIFzbmFwZO+8ie+8m+acquWKoOijnSB1diAvIHRyZWXvvIjmnKrpnIDopoHvvIkgfAp8IFBoYXNlIDIgfCBLaXJvIENMSSB8IOKchSDml6LmnIkgMi4zNS4xIHwKfCBQaGFzZSAzIHwgSGVybWVzIHwg4pyFIOaXouaciSB2MC4yMC4x77yMZG9jdG9yIOmAmumBjiB8CnwgUGhhc2UgNCB8IEFnZW50IOinkuiJsiB8IOKchSA1IOWAiyBwcm9maWxlICsgYGFnZW50cy8qLm1kYCB8CnwgUGhhc2UgNSB8IE9sbGFtYSAvIFF3ZW4gfCDinIUg6YGg56uvIDEwMC4xMTQuMTg4LjIyIOa4rOippiBwcm9maWxl77yb4o+4IOacrOapnyBPbGxhbWEg5L6d5L2/55So6ICF5rG65a6a5L+d55WZIHwKfCBQaGFzZSA2IHwgRURBIC8gQ0FEIHwg4pyFIEVhc3lFREEgUHJv44CBRnJlZUNBROOAgU9wZW5TQ0FE44CBQmxlbmRlciB8CnwgUGhhc2UgNyB8IE1DUCAvIFNraWxscyB8IOKchSAxIOWAi+iHquW7uiBza2lsbO+8m01DUCDnhKHvvIjoposgYG1jcC9SRUFETUUubWRg77yJIHwKfCBQaGFzZSA4IHwg55uu6YyE6IiHIEdpdCB8IOKchSDCpzEzIOe1kOaniyB8CnwgUGhhc2UgOSB8IOWCmeS7veiIh+W4uOmnkCB8IOKchSBgdG9vbHMvc2NyaXB0cy9iYWNrdXAuc2hg44CBYHJlc3RvcmUuc2hg44CBZ2F0ZXdheSB1c2VyIHNlcnZpY2UgfAp8IFBoYXNlIDEwIHwg6amX5pS2IHwg4pyFIGAwMy12YWxpZGF0aW9uLXJlcG9ydC5tZGAgfAo=
+# 01 — 安裝計畫與核准紀錄
+
+依據：`docs/Kiro_CLI_Hermes_Ubuntu24_04_Deployment_Requirements.md`
+實際平台：Ubuntu 26.04.1 LTS（規格書寫 24.04，差異見 `00-discovery-report.md` §1）
+
+## 核准紀錄
+
+| 日期 | 項目 | 使用者決定（原話摘要） |
+|---|---|---|
+| 2026-11-30 | 部署位置 | 本機 Linux，沿用 orgarch 5 個 profile（1=a, 2=a） |
+| 2026-11-30 | 模型 | 沿用 MiniMax-M2.7（3=a） |
+| 2026-11-30 | 角色對應 | orgarch=PM、rd=electronics、product=pcb、ceo=mechanical、qa=manufacturing（2:a） |
+| 2026-11-30 | 舊記憶 | 備份後清空（2:a） |
+| 2026-12-01 | approvals | 「先用第三個」：維持 manual，討論時選「本 session 允許」 |
+| 2026-12-01 | 改以新規格書為準 | 「以 Kiro_CLI_Hermes… 為主」 |
+| 2026-12-01 | Ollama | 「Ollama 不在本機在 100.114.188.22」 |
+| 2026-12-01 | 目錄 | 「B：要改名」 |
+| 2026-12-01 | CAD 平台 | 「查 26.04 的套件是否支援或是需要另一台 Win11」→ 查證後同意 |
+| 2026-12-01 | 本機 Ollama | 先說「刪除」並同意不備份模型（1:可以）；發現 `local`、`qwen15`、Edge-AI-MfgTest 仍指向本機後改為「c：先不刪」 |
+| 2026-12-01 | Phase 5 | 「2:a」接遠端，先用 1 個測試 profile |
+| 2026-12-01 | FreeCAD | Snap（2:可） |
+| 2026-12-01 | CAD 安裝 | 使用者自行執行 sudo 命令，回報「Task 5：完成」 |
+| 2026-12-01 | local、qwen15 profile | 「以建議」：改連 100.114.188.22（已完成） |
+| 2026-12-01 | Telegram token / MiniMax Key 重新產生 | 「不換」：維持原 token 與 Key，接受風險 |
+| 2026-12-01 | Edge-AI-MfgTest `OLLAMA_HOST` | 「不改」：維持指向本機 |
+| 2026-12-01 | 本機 Ollama | 「先不刪」：保留服務與模型，11434 維持對外開放 |
+| — | KiCad | 選配，未核准，未安裝 |
+
+## 階段計畫與狀態
+
+| 階段（§16） | 內容 | 狀態 |
+|---|---|---|
+| Phase 0 | Discovery | ✅ `00-discovery-report.md` |
+| Phase 1 | 基礎套件 | ✅ 既有（git、python3、pipx、node v24、docker、snapd）；未加裝 uv / tree（未需要） |
+| Phase 2 | Kiro CLI | ✅ 既有 2.35.1 |
+| Phase 3 | Hermes | ✅ 既有 v0.20.1，doctor 通過 |
+| Phase 4 | Agent 角色 | ✅ 5 個 profile + `agents/*.md` |
+| Phase 5 | Ollama / Qwen | ✅ 遠端 100.114.188.22 測試 profile；⏸ 本機 Ollama 依使用者決定保留 |
+| Phase 6 | EDA / CAD | ✅ EasyEDA Pro、FreeCAD、OpenSCAD、Blender |
+| Phase 7 | MCP / Skills | ✅ 1 個自建 skill；MCP 無（見 `mcp/README.md`） |
+| Phase 8 | 目錄與 Git | ✅ §13 結構 |
+| Phase 9 | 備份與常駐 | ✅ `tools/scripts/backup.sh`、`restore.sh`、gateway user service |
+| Phase 10 | 驗收 | ✅ `03-validation-report.md` |

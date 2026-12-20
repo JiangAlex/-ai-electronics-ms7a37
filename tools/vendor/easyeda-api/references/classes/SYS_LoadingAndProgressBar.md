@@ -1,1 +1,246 @@
-IyBTWVNcX0xvYWRpbmdBbmRQcm9ncmVzc0JhciBjbGFzcwoKU3lzdGVtIC8gbG9hZGluZyBhbmQgcHJvZ3Jlc3MgYmFyIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0xvYWRpbmdBbmRQcm9ncmVzc0JhcgpgYGAKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkZXN0cm95TG9hZGluZygpXSguL1NZU19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRGVzdHJveSB0aGUgbm8tcHJvZ3Jlc3MgbG9hZGluZyBvdmVybGF5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzdHJveVByb2dyZXNzQmFyKCldKC4vU1lTX0xvYWRpbmdBbmRQcm9ncmVzc0Jhci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpEZXN0cm95IHRoZSBwcm9ncmVzcyBiYXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93TG9hZGluZygpXSguL1NZU19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKU2hvdyB0aGUgbm8tcHJvZ3Jlc3MgbG9hZGluZyBvdmVybGF5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd1Byb2dyZXNzQmFyKHByb2dyZXNzLCB0aXRsZSldKC4vU1lTX0xvYWRpbmdBbmRQcm9ncmVzc0Jhci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpTaG93IHRoZSBwcm9ncmVzcyBiYXIgb3Igc2V0IGl0cyBwcm9ncmVzcwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZGVzdHJveWxvYWRpbmcKCiMgU1lTXF9Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuZGVzdHJveUxvYWRpbmcoKSBtZXRob2QKCkRlc3Ryb3kgdGhlIG5vLXByb2dyZXNzIGxvYWRpbmcgb3ZlcmxheQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRlc3Ryb3lMb2FkaW5nKCk6IHZvaWQ7CmBgYAoKIyMgUmV0dXJucwoKdm9pZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjmmL7npLrliqDovb3opobnm5bkvZzkuLrplIDmr4Hlr7nosaHvvIjkuI4gc2hvd0xvYWRpbmcg5oiQ5a+55ryU56S677yJCmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dMb2FkaW5nKCk7CmNvbnNvbGUubG9nKCfliqDovb3opobnm5blt7LmmL7npLonKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDgwMCkpOwoKLy8gMi4g6ZSA5q+B6KaG55uW77yM57yW6L6R5Zmo5oGi5aSN5Y+v5pON5L2c77yI5ZCM5q2l6LCD55So77yM5peg6L+U5Zue5YC877yJCmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLmRlc3Ryb3lMb2FkaW5nKCk7CmNvbnNvbGUubG9nKCfliqDovb3opobnm5blt7LplIDmr4HvvIznvJbovpHlmajmgaLlpI3lj6/mk43kvZwnKTsKYGBgCgojIyMgZGVzdHJveXByb2dyZXNzYmFyCgojIFNZU1xfTG9hZGluZ0FuZFByb2dyZXNzQmFyLmRlc3Ryb3lQcm9ncmVzc0JhcigpIG1ldGhvZAoKRGVzdHJveSB0aGUgcHJvZ3Jlc3MgYmFyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVzdHJveVByb2dyZXNzQmFyKCk6IHZvaWQ7CmBgYAoKIyMgUmV0dXJucwoKdm9pZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjmmL7npLrkuIDkuKrov5vluqbmnKrmu6HnmoTov5vluqbmnaHkvZzkuLrplIDmr4Hlr7nosaEKZWRhLnN5c19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuc2hvd1Byb2dyZXNzQmFyKDUwLCAn5ZiJ56uL5Yib56S65L6LIOato+WcqOWkhOeQhicpOwpjb25zb2xlLmxvZygn6L+b5bqm5p2h5bey5pi+56S677yM5b2T5YmN6L+b5bqmIDUwJScpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgODAwKSk7CgovLyAyLiDplIDmr4Hov5vluqbmnaHvvIjlkIzmraXosIPnlKjvvIzml6Dov5Tlm57lgLzvvIkKZWRhLnN5c19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuZGVzdHJveVByb2dyZXNzQmFyKCk7CmNvbnNvbGUubG9nKCfov5vluqbmnaHlt7LplIDmr4EnKTsKYGBgCgojIyMgc2hvd2xvYWRpbmcKCiMgU1lTXF9Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuc2hvd0xvYWRpbmcoKSBtZXRob2QKClNob3cgdGhlIG5vLXByb2dyZXNzIGxvYWRpbmcgb3ZlcmxheQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNob3dMb2FkaW5nKCk6IHZvaWQ7CmBgYAoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKVGhlcmUgaXMgbm8gcHJvZ3Jlc3MgaW5kaWNhdG9yLCBidXQgYSBncmF5IG92ZXJsYXkgY29uc2lzdGVudCB3aXRoIHRoZSBwcm9ncmVzcyBiYXIgd2lsbCBhcHBlYXIgdG8gcHJldmVudCBmdXJ0aGVyIHVzZXIgb3BlcmF0aW9ucwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmmL7npLrml6Dov5vluqbliqDovb3opobnm5bvvIjlkIzmraXosIPnlKjvvIzml6Dov5Tlm57lgLzvvIkKZWRhLnN5c19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXIuc2hvd0xvYWRpbmcoKTsKY29uc29sZS5sb2coJ+WKoOi9veimhuebluW3suaYvuekuu+8jOe8lui+keWZqOiiq+eBsOiJsuimhueblumUgeWumicpOwoKLy8gMi4g5YGc55WZ54mH5Yi75L6/5LqO6KeC5a+f77yM6ZqP5ZCO6ZSA5q+B6KaG55uW6L+Y5Y6f55WM6Z2i77yI6Ieq5bu66Ieq5Yig77yM5L+d6K+B5qGI5L6L5Y+v6YeN5aSN6L+Q6KGM77yJCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLmRlc3Ryb3lMb2FkaW5nKCk7CmNvbnNvbGUubG9nKCfliqDovb3opobnm5blt7LplIDmr4HvvIznvJbovpHlmajmgaLlpI3lj6/mk43kvZwnKTsKYGBgCgojIyMgc2hvd3Byb2dyZXNzYmFyCgojIFNZU1xfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dQcm9ncmVzc0JhcigpIG1ldGhvZAoKU2hvdyB0aGUgcHJvZ3Jlc3MgYmFyIG9yIHNldCBpdHMgcHJvZ3Jlc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzaG93UHJvZ3Jlc3NCYXIocHJvZ3Jlc3M/OiBudW1iZXIsIHRpdGxlPzogc3RyaW5nKTogdm9pZDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJvZ3Jlc3MKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcm9ncmVzcyB2YWx1ZSwgdmFsdWUgcmFuZ2UgYDAtMTAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdGl0bGUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcm9ncmVzcyBiYXIgdGl0bGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKdm9pZAoKIyMgUmVtYXJrcwoKV2hlbiB0aGUgcHJvZ3Jlc3MgcmVhY2hlcyBgMTAwYDwhLS0gLS0+LCB0aGUgcHJvZ3Jlc3MgYmFyIHdpbGwgYmUgYXV0b21hdGljYWxseSBkZXN0cm95ZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pi+56S66L+b5bqm5p2h5bm25oyH5a6a5qCH6aKY77yI5ZCM5q2l6LCD55So77yM5peg6L+U5Zue5YC877yJCmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dQcm9ncmVzc0JhcigzMCwgJ+WYieeri+WIm+ekuuS+iyDmraPlnKjlpITnkIYnKTsKY29uc29sZS5sb2coJ+i/m+W6puadoeW3suaYvuekuu+8jOW9k+WJjei/m+W6piAzMCUnKTsKCi8vIDIuIOmHjeWkjeiwg+eUqOWIt+aWsOi/m+W6pu+8iOWIhuaJueS7u+WKoemAkOatpeaOqOi/m+eahOWFuOWei+aWueW8j++8iQphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgODAwKSk7CmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dQcm9ncmVzc0Jhcig3MCwgJ+WYieeri+WIm+ekuuS+iyDmraPlnKjlpITnkIYnKTsKY29uc29sZS5sb2coJ+i/m+W6puW3suabtOaWsOWIsCA3MCUnKTsKCi8vIDMuIOi/m+W6pui+vuWIsCAxMDDvvIzov5vluqbmnaHoh6rliqjplIDmr4HvvIjoh6rmuIXnkIbvvIzml6DpnIDmiYvliqggZGVzdHJvee+8iQphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgODAwKSk7CmVkYS5zeXNfTG9hZGluZ0FuZFByb2dyZXNzQmFyLnNob3dQcm9ncmVzc0JhcigxMDAsICflmInnq4vliJvnpLrkvosg5q2j5Zyo5aSE55CGJyk7CmNvbnNvbGUubG9nKCfov5vluqbovr7liLAgMTAwJe+8jOi/m+W6puadoeW3suiHquWKqOmUgOavgScpOwpgYGAK
+# SYS\_LoadingAndProgressBar class
+
+System / loading and progress bar class
+
+## Signature
+
+```typescript
+class SYS_LoadingAndProgressBar
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[destroyLoading()](./SYS_LoadingAndProgressBar.md)
+
+</td><td>
+
+</td><td>
+
+Destroy the no-progress loading overlay
+
+</td></tr>
+<tr><td>
+
+[destroyProgressBar()](./SYS_LoadingAndProgressBar.md)
+
+</td><td>
+
+</td><td>
+
+Destroy the progress bar
+
+</td></tr>
+<tr><td>
+
+[showLoading()](./SYS_LoadingAndProgressBar.md)
+
+</td><td>
+
+</td><td>
+
+Show the no-progress loading overlay
+
+</td></tr>
+<tr><td>
+
+[showProgressBar(progress, title)](./SYS_LoadingAndProgressBar.md)
+
+</td><td>
+
+</td><td>
+
+Show the progress bar or set its progress
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### destroyloading
+
+# SYS\_LoadingAndProgressBar.destroyLoading() method
+
+Destroy the no-progress loading overlay
+
+## Signature
+
+```typescript
+function destroyLoading(): void;
+```
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先显示加载覆盖作为销毁对象（与 showLoading 成对演示）
+eda.sys_LoadingAndProgressBar.showLoading();
+console.log('加载覆盖已显示');
+await new Promise(r => setTimeout(r, 800));
+
+// 2. 销毁覆盖，编辑器恢复可操作（同步调用，无返回值）
+eda.sys_LoadingAndProgressBar.destroyLoading();
+console.log('加载覆盖已销毁，编辑器恢复可操作');
+```
+
+### destroyprogressbar
+
+# SYS\_LoadingAndProgressBar.destroyProgressBar() method
+
+Destroy the progress bar
+
+## Signature
+
+```typescript
+function destroyProgressBar(): void;
+```
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 1. 先显示一个进度未满的进度条作为销毁对象
+eda.sys_LoadingAndProgressBar.showProgressBar(50, '嘉立创示例 正在处理');
+console.log('进度条已显示，当前进度 50%');
+await new Promise(r => setTimeout(r, 800));
+
+// 2. 销毁进度条（同步调用，无返回值）
+eda.sys_LoadingAndProgressBar.destroyProgressBar();
+console.log('进度条已销毁');
+```
+
+### showloading
+
+# SYS\_LoadingAndProgressBar.showLoading() method
+
+Show the no-progress loading overlay
+
+## Signature
+
+```typescript
+function showLoading(): void;
+```
+
+## Returns
+
+void
+
+## Remarks
+
+There is no progress indicator, but a gray overlay consistent with the progress bar will appear to prevent further user operations
+
+## Example
+
+```javascript
+// 1. 显示无进度加载覆盖（同步调用，无返回值）
+eda.sys_LoadingAndProgressBar.showLoading();
+console.log('加载覆盖已显示，编辑器被灰色覆盖锁定');
+
+// 2. 停留片刻便于观察，随后销毁覆盖还原界面（自建自删，保证案例可重复运行）
+await new Promise(r => setTimeout(r, 1000));
+eda.sys_LoadingAndProgressBar.destroyLoading();
+console.log('加载覆盖已销毁，编辑器恢复可操作');
+```
+
+### showprogressbar
+
+# SYS\_LoadingAndProgressBar.showProgressBar() method
+
+Show the progress bar or set its progress
+
+## Signature
+
+```typescript
+function showProgressBar(progress?: number, title?: string): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+progress
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Progress value, value range `0-100`
+
+</td></tr>
+<tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Progress bar title
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Remarks
+
+When the progress reaches `100`<!-- -->, the progress bar will be automatically destroyed
+
+## Example
+
+```javascript
+// 1. 显示进度条并指定标题（同步调用，无返回值）
+eda.sys_LoadingAndProgressBar.showProgressBar(30, '嘉立创示例 正在处理');
+console.log('进度条已显示，当前进度 30%');
+
+// 2. 重复调用刷新进度（分批任务逐步推进的典型方式）
+await new Promise(r => setTimeout(r, 800));
+eda.sys_LoadingAndProgressBar.showProgressBar(70, '嘉立创示例 正在处理');
+console.log('进度已更新到 70%');
+
+// 3. 进度达到 100，进度条自动销毁（自清理，无需手动 destroy）
+await new Promise(r => setTimeout(r, 800));
+eda.sys_LoadingAndProgressBar.showProgressBar(100, '嘉立创示例 正在处理');
+console.log('进度达到 100%，进度条已自动销毁');
+```

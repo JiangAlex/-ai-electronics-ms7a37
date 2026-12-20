@@ -1,1 +1,27 @@
-IyBFQXJjVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWchuW8p+exu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgRE9UYCB8IHN0cmluZyB8IOS4pOeCueWchuW8pyB8CnwgYENFTlRgIHwgc3RyaW5nIHwg5Lit5b+D5ZyG5bynIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWFyYy10eXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1hcmMtdHlwZS5tZCkKCg==
+# EArcType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+圆弧类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `DOT` | string | 两点圆弧 |
+| `CENT` | string | 中心圆弧 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-arc-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-arc-type.md)
+

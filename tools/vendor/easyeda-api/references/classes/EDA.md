@@ -1,1 +1,1411 @@
-IyBlZGEgdmFyaWFibGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplZGE6IEVEQTsKYGBgCgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkbXRfYm9hcmQKCiMgRURBLmRtdFxfQm9hcmQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkbXRfQm9hcmQ6IERNVF9Cb2FyZDsKYGBgCgojIyMgZG10X2VkaXRvcmNvbnRyb2wKCiMgRURBLmRtdFxfRWRpdG9yQ29udHJvbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRtdF9FZGl0b3JDb250cm9sOiBETVRfRWRpdG9yQ29udHJvbDsKYGBgCgojIyMgZG10X2V2ZW50CgojIEVEQS5kbXRcX0V2ZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X0V2ZW50OiBETVRfRXZlbnQ7CmBgYAoKIyMjIGRtdF9mb2xkZXIKCiMgRURBLmRtdFxfRm9sZGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X0ZvbGRlcjogRE1UX0ZvbGRlcjsKYGBgCgojIyMgZG10X3BhbmVsCgojIEVEQS5kbXRcX1BhbmVsIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X1BhbmVsOiBETVRfUGFuZWw7CmBgYAoKIyMjIGRtdF9wY2IKCiMgRURBLmRtdFxfUGNiIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X1BjYjogRE1UX1BjYjsKYGBgCgojIyMgZG10X3Byb2plY3QKCiMgRURBLmRtdFxfUHJvamVjdCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRtdF9Qcm9qZWN0OiBETVRfUHJvamVjdDsKYGBgCgojIyMgZG10X3NjaGVtYXRpYwoKIyBFREEuZG10XF9TY2hlbWF0aWMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkbXRfU2NoZW1hdGljOiBETVRfU2NoZW1hdGljOwpgYGAKCiMjIyBkbXRfc2VsZWN0Y29udHJvbAoKIyBFREEuZG10XF9TZWxlY3RDb250cm9sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X1NlbGVjdENvbnRyb2w6IERNVF9TZWxlY3RDb250cm9sOwpgYGAKCiMjIyBkbXRfc291cmNlYm9hcmQKCiMgRURBLmRtdFxfU291cmNlQm9hcmQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkbXRfU291cmNlQm9hcmQ6IERNVF9Tb3VyY2VCb2FyZDsKYGBgCgojIyMgZG10X3NvdXJjZXBjYgoKIyBFREEuZG10XF9Tb3VyY2VQY2IgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkbXRfU291cmNlUGNiOiBETVRfU291cmNlUGNiOwpgYGAKCiMjIyBkbXRfc291cmNlcHJvamVjdAoKIyBFREEuZG10XF9Tb3VyY2VQcm9qZWN0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X1NvdXJjZVByb2plY3Q6IERNVF9Tb3VyY2VQcm9qZWN0OwpgYGAKCiMjIyBkbXRfc291cmNlc2NoZW1hdGljCgojIEVEQS5kbXRcX1NvdXJjZVNjaGVtYXRpYyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRtdF9Tb3VyY2VTY2hlbWF0aWM6IERNVF9Tb3VyY2VTY2hlbWF0aWM7CmBgYAoKIyMjIGRtdF90ZWFtCgojIEVEQS5kbXRcX1RlYW0gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkbXRfVGVhbTogRE1UX1RlYW07CmBgYAoKIyMjIGRtdF93b3Jrc3BhY2UKCiMgRURBLmRtdFxfV29ya3NwYWNlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG10X1dvcmtzcGFjZTogRE1UX1dvcmtzcGFjZTsKYGBgCgojIyMgbGliXzNkbW9kZWwKCiMgRURBLmxpYlxfM0RNb2RlbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGxpYl8zRE1vZGVsOiBMSUJfM0RNb2RlbDsKYGBgCgojIyMgbGliX2NiYgoKIyBFREEubGliXF9DYmIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBsaWJfQ2JiOiBMSUJfQ2JiOwpgYGAKCiMjIyBsaWJfY2xhc3NpZmljYXRpb24KCiMgRURBLmxpYlxfQ2xhc3NpZmljYXRpb24gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBsaWJfQ2xhc3NpZmljYXRpb246IExJQl9DbGFzc2lmaWNhdGlvbjsKYGBgCgojIyMgbGliX2RldmljZQoKIyBFREEubGliXF9EZXZpY2UgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBsaWJfRGV2aWNlOiBMSUJfRGV2aWNlOwpgYGAKCiMjIyBsaWJfZm9vdHByaW50CgojIEVEQS5saWJcX0Zvb3RwcmludCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGxpYl9Gb290cHJpbnQ6IExJQl9Gb290cHJpbnQ7CmBgYAoKIyMjIGxpYl9saWJyYXJpZXNsaXN0CgojIEVEQS5saWJcX0xpYnJhcmllc0xpc3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBsaWJfTGlicmFyaWVzTGlzdDogTElCX0xpYnJhcmllc0xpc3Q7CmBgYAoKIyMjIGxpYl9wYW5lbGxpYnJhcnkKCiMgRURBLmxpYlxfUGFuZWxMaWJyYXJ5IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbGliX1BhbmVsTGlicmFyeTogTElCX1BhbmVsTGlicmFyeTsKYGBgCgojIyMgbGliX3NlbGVjdGNvbnRyb2wKCiMgRURBLmxpYlxfU2VsZWN0Q29udHJvbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGxpYl9TZWxlY3RDb250cm9sOiBMSUJfU2VsZWN0Q29udHJvbDsKYGBgCgojIyMgbGliX3NpbXVsYXRpb25tb2RlbAoKIyBFREEubGliXF9TaW11bGF0aW9uTW9kZWwgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBsaWJfU2ltdWxhdGlvbk1vZGVsOiBMSUJfU2ltdWxhdGlvbk1vZGVsOwpgYGAKCiMjIyBsaWJfc3ltYm9sCgojIEVEQS5saWJcX1N5bWJvbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGxpYl9TeW1ib2w6IExJQl9TeW1ib2w7CmBgYAoKIyMjIHBjYl8zZHByZXZpZXcKCiMgRURBLnBjYlxfM0RQcmV2aWV3IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiXzNEUHJldmlldzogUENCXzNEUHJldmlldzsKYGBgCgojIyMgcGNiX2RvY3VtZW50CgojIEVEQS5wY2JcX0RvY3VtZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX0RvY3VtZW50OiBQQ0JfRG9jdW1lbnQ7CmBgYAoKIyMjIHBjYl9kcmMKCiMgRURBLnBjYlxfRHJjIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX0RyYzogUENCX0RyYzsKYGBgCgojIyMgcGNiX2V2ZW50CgojIEVEQS5wY2JcX0V2ZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX0V2ZW50OiBQQ0JfRXZlbnQ7CmBgYAoKIyMjIHBjYl9pbWFnZXRvb2wKCiMgRURBLnBjYlxfSW1hZ2VUb29sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX0ltYWdlVG9vbDogUENCX0ltYWdlVG9vbDsKYGBgCgojIyMgcGNiX2xheWVyCgojIEVEQS5wY2JcX0xheWVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX0xheWVyOiBQQ0JfTGF5ZXI7CmBgYAoKIyMjIHBjYl9tYW51ZmFjdHVyZWRhdGEKCiMgRURBLnBjYlxfTWFudWZhY3R1cmVEYXRhIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX01hbnVmYWN0dXJlRGF0YTogUENCX01hbnVmYWN0dXJlRGF0YTsKYGBgCgojIyMgcGNiX21hdGhwb2x5Z29uCgojIEVEQS5wY2JcX01hdGhQb2x5Z29uIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX01hdGhQb2x5Z29uOiBQQ0JfTWF0aFBvbHlnb247CmBgYAoKIyMjIHBjYl9uZXQKCiMgRURBLnBjYlxfTmV0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX05ldDogUENCX05ldDsKYGBgCgojIyMgcGNiX3ByaW1pdGl2ZQoKIyBFREEucGNiXF9QcmltaXRpdmUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUHJpbWl0aXZlOiBQQ0JfUHJpbWl0aXZlOwpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlYXJjCgojIEVEQS5wY2JcX1ByaW1pdGl2ZUFyYyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9QcmltaXRpdmVBcmM6IFBDQl9QcmltaXRpdmVBcmM7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVhdHRyaWJ1dGUKCiMgRURBLnBjYlxfUHJpbWl0aXZlQXR0cmlidXRlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZUF0dHJpYnV0ZTogUENCX1ByaW1pdGl2ZUF0dHJpYnV0ZTsKYGBgCgojIyMgcGNiX3ByaW1pdGl2ZWNvbXBvbmVudAoKIyBFREEucGNiXF9QcmltaXRpdmVDb21wb25lbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUHJpbWl0aXZlQ29tcG9uZW50OiBQQ0JfUHJpbWl0aXZlQ29tcG9uZW50OwpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlZGltZW5zaW9uCgojIEVEQS5wY2JcX1ByaW1pdGl2ZURpbWVuc2lvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9QcmltaXRpdmVEaW1lbnNpb246IFBDQl9QcmltaXRpdmVEaW1lbnNpb247CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVmaWxsCgojIEVEQS5wY2JcX1ByaW1pdGl2ZUZpbGwgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUHJpbWl0aXZlRmlsbDogUENCX1ByaW1pdGl2ZUZpbGw7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVpbWFnZQoKIyBFREEucGNiXF9QcmltaXRpdmVJbWFnZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9QcmltaXRpdmVJbWFnZTogUENCX1ByaW1pdGl2ZUltYWdlOwpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlbGluZQoKIyBFREEucGNiXF9QcmltaXRpdmVMaW5lIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZUxpbmU6IFBDQl9QcmltaXRpdmVMaW5lOwpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlb2JqZWN0CgojIEVEQS5wY2JcX1ByaW1pdGl2ZU9iamVjdCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9QcmltaXRpdmVPYmplY3Q6IFBDQl9QcmltaXRpdmVPYmplY3Q7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVwYWQKCiMgRURBLnBjYlxfUHJpbWl0aXZlUGFkIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZVBhZDogUENCX1ByaW1pdGl2ZVBhZDsKYGBgCgojIyMgcGNiX3ByaW1pdGl2ZXBvbHlsaW5lCgojIEVEQS5wY2JcX1ByaW1pdGl2ZVBvbHlsaW5lIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZVBvbHlsaW5lOiBQQ0JfUHJpbWl0aXZlUG9seWxpbmU7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVwb3VyCgojIEVEQS5wY2JcX1ByaW1pdGl2ZVBvdXIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUHJpbWl0aXZlUG91cjogUENCX1ByaW1pdGl2ZVBvdXI7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVwb3VyZWQKCiMgRURBLnBjYlxfUHJpbWl0aXZlUG91cmVkIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZVBvdXJlZDogUENCX1ByaW1pdGl2ZVBvdXJlZDsKYGBgCgojIyMgcGNiX3ByaW1pdGl2ZXJlZ2lvbgoKIyBFREEucGNiXF9QcmltaXRpdmVSZWdpb24gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUHJpbWl0aXZlUmVnaW9uOiBQQ0JfUHJpbWl0aXZlUmVnaW9uOwpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlc3RyaW5nCgojIEVEQS5wY2JcX1ByaW1pdGl2ZVN0cmluZyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9QcmltaXRpdmVTdHJpbmc6IFBDQl9QcmltaXRpdmVTdHJpbmc7CmBgYAoKIyMjIHBjYl9wcmltaXRpdmV2aWEKCiMgRURBLnBjYlxfUHJpbWl0aXZlVmlhIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1ByaW1pdGl2ZVZpYTogUENCX1ByaW1pdGl2ZVZpYTsKYGBgCgojIyMgcGNiX3JheXRyYWNlcmVuZ2luZQoKIyBFREEucGNiXF9SYXlUcmFjZXJFbmdpbmUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUmF5VHJhY2VyRW5naW5lOiBQQ0JfUmF5VHJhY2VyRW5naW5lOwpgYGAKCiMjIyBwY2JfcmlnaHRjbGlja21lbnUKCiMgRURBLnBjYlxfUmlnaHRDbGlja01lbnUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfUmlnaHRDbGlja01lbnU6IFBDQl9SaWdodENsaWNrTWVudTsKYGBgCgojIyMgcGNiX3NlbGVjdGNvbnRyb2wKCiMgRURBLnBjYlxfU2VsZWN0Q29udHJvbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYl9TZWxlY3RDb250cm9sOiBQQ0JfU2VsZWN0Q29udHJvbDsKYGBgCgojIyMgcGNiX3NvdXJjZXByaW1pdGl2ZWNvbXBvbmVudAoKIyBFREEucGNiXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwY2JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50OiBQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50OwpgYGAKCiMjIyBwY2JfdG9vbAoKIyBFREEucGNiXF9Ub29sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcGNiX1Rvb2w6IFBDQl9Ub29sOwpgYGAKCiMjIyBwbmxfY29tYmluYXRpb24KCiMgRURBLnBubFxfQ29tYmluYXRpb24gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfQ29tYmluYXRpb246IFBOTF9Db21iaW5hdGlvbjsKYGBgCgojIyMgcG5sX2RvY3VtZW50CgojIEVEQS5wbmxcX0RvY3VtZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX0RvY3VtZW50OiBQTkxfRG9jdW1lbnQ7CmBgYAoKIyMjIHBubF9kcmMKCiMgRURBLnBubFxfRHJjIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX0RyYzogUE5MX0RyYzsKYGBgCgojIyMgcG5sX2VkaXRjb250cm9sCgojIEVEQS5wbmxcX0VkaXRDb250cm9sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX0VkaXRDb250cm9sOiBQTkxfRWRpdENvbnRyb2w7CmBgYAoKIyMjIHBubF9ldmVudAoKIyBFREEucG5sXF9FdmVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBubF9FdmVudDogUE5MX0V2ZW50OwpgYGAKCiMjIyBwbmxfaW1wb3J0CgojIEVEQS5wbmxcX0ltcG9ydCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBubF9JbXBvcnQ6IFBOTF9JbXBvcnQ7CmBgYAoKIyMjIHBubF9sYXllcgoKIyBFREEucG5sXF9MYXllciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBubF9MYXllcjogUE5MX0xheWVyOwpgYGAKCiMjIyBwbmxfbWFudWZhY3R1cmVkYXRhCgojIEVEQS5wbmxcX01hbnVmYWN0dXJlRGF0YSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBubF9NYW51ZmFjdHVyZURhdGE6IFBOTF9NYW51ZmFjdHVyZURhdGE7CmBgYAoKIyMjIHBubF9wcmltaXRpdmUKCiMgRURBLnBubFxfUHJpbWl0aXZlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX1ByaW1pdGl2ZTogUE5MX1ByaW1pdGl2ZTsKYGBgCgojIyMgcG5sX3ByaW1pdGl2ZWFyYwoKIyBFREEucG5sXF9QcmltaXRpdmVBcmMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfUHJpbWl0aXZlQXJjOiBQTkxfUHJpbWl0aXZlQXJjOwpgYGAKCiMjIyBwbmxfcHJpbWl0aXZlYXV4aWxpYXJ5bGluZQoKIyBFREEucG5sXF9QcmltaXRpdmVBdXhpbGlhcnlMaW5lIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX1ByaW1pdGl2ZUF1eGlsaWFyeUxpbmU6IFBOTF9QcmltaXRpdmVBdXhpbGlhcnlMaW5lOwpgYGAKCiMjIyBwbmxfcHJpbWl0aXZlYXV4aWxpYXJ5cG9pbnQKCiMgRURBLnBubFxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfUHJpbWl0aXZlQXV4aWxpYXJ5UG9pbnQ6IFBOTF9QcmltaXRpdmVBdXhpbGlhcnlQb2ludDsKYGBgCgojIyMgcG5sX3ByaW1pdGl2ZWRpbWVuc2lvbgoKIyBFREEucG5sXF9QcmltaXRpdmVEaW1lbnNpb24gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfUHJpbWl0aXZlRGltZW5zaW9uOiBQTkxfUHJpbWl0aXZlRGltZW5zaW9uOwpgYGAKCiMjIyBwbmxfcHJpbWl0aXZlZWxsaXBzZQoKIyBFREEucG5sXF9QcmltaXRpdmVFbGxpcHNlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX1ByaW1pdGl2ZUVsbGlwc2U6IFBOTF9QcmltaXRpdmVFbGxpcHNlOwpgYGAKCiMjIyBwbmxfcHJpbWl0aXZlaW1hZ2UKCiMgRURBLnBubFxfUHJpbWl0aXZlSW1hZ2UgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfUHJpbWl0aXZlSW1hZ2U6IFBOTF9QcmltaXRpdmVJbWFnZTsKYGBgCgojIyMgcG5sX3ByaW1pdGl2ZXBhdGgKCiMgRURBLnBubFxfUHJpbWl0aXZlUGF0aCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBubF9QcmltaXRpdmVQYXRoOiBQTkxfUHJpbWl0aXZlUGF0aDsKYGBgCgojIyMgcG5sX3ByaW1pdGl2ZXJlY3RhbmdsZQoKIyBFREEucG5sXF9QcmltaXRpdmVSZWN0YW5nbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwbmxfUHJpbWl0aXZlUmVjdGFuZ2xlOiBQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIyBwbmxfcHJpbWl0aXZldGV4dAoKIyBFREEucG5sXF9QcmltaXRpdmVUZXh0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX1ByaW1pdGl2ZVRleHQ6IFBOTF9QcmltaXRpdmVUZXh0OwpgYGAKCiMjIyBwbmxfc2VsZWN0Y29udHJvbAoKIyBFREEucG5sXF9TZWxlY3RDb250cm9sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gcG5sX1NlbGVjdENvbnRyb2w6IFBOTF9TZWxlY3RDb250cm9sOwpgYGAKCiMjIyBzY2hfZG9jdW1lbnQKCiMgRURBLnNjaFxfRG9jdW1lbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfRG9jdW1lbnQ6IFNDSF9Eb2N1bWVudDsKYGBgCgojIyMgc2NoX2RyYwoKIyBFREEuc2NoXF9EcmMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfRHJjOiBTQ0hfRHJjOwpgYGAKCiMjIyBzY2hfZXZlbnQKCiMgRURBLnNjaFxfRXZlbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfRXZlbnQ6IFNDSF9FdmVudDsKYGBgCgojIyMgc2NoX21hbnVmYWN0dXJlZGF0YQoKIyBFREEuc2NoXF9NYW51ZmFjdHVyZURhdGEgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfTWFudWZhY3R1cmVEYXRhOiBTQ0hfTWFudWZhY3R1cmVEYXRhOwpgYGAKCiMjIyBzY2hfbmV0CgojIEVEQS5zY2hcX05ldCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9OZXQ6IFNDSF9OZXQ7CmBgYAoKIyMjIHNjaF9uZXRsaXN0CgojIEVEQS5zY2hcX05ldGxpc3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfTmV0bGlzdDogU0NIX05ldGxpc3Q7CmBgYAoKIyMjIHNjaF9wcmltaXRpdmUKCiMgRURBLnNjaFxfUHJpbWl0aXZlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1ByaW1pdGl2ZTogU0NIX1ByaW1pdGl2ZTsKYGBgCgojIyMgc2NoX3ByaW1pdGl2ZWFyYwoKIyBFREEuc2NoXF9QcmltaXRpdmVBcmMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfUHJpbWl0aXZlQXJjOiBTQ0hfUHJpbWl0aXZlQXJjOwpgYGAKCiMjIyBzY2hfcHJpbWl0aXZlYXR0cmlidXRlCgojIEVEQS5zY2hcX1ByaW1pdGl2ZUF0dHJpYnV0ZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9QcmltaXRpdmVBdHRyaWJ1dGU6IFNDSF9QcmltaXRpdmVBdHRyaWJ1dGU7CmBgYAoKIyMjIHNjaF9wcmltaXRpdmVidXMKCiMgRURBLnNjaFxfUHJpbWl0aXZlQnVzIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1ByaW1pdGl2ZUJ1czogU0NIX1ByaW1pdGl2ZUJ1czsKYGBgCgojIyMgc2NoX3ByaW1pdGl2ZWNpcmNsZQoKIyBFREEuc2NoXF9QcmltaXRpdmVDaXJjbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfUHJpbWl0aXZlQ2lyY2xlOiBTQ0hfUHJpbWl0aXZlQ2lyY2xlOwpgYGAKCiMjIyBzY2hfcHJpbWl0aXZlY29tcG9uZW50CgojIEVEQS5zY2hcX1ByaW1pdGl2ZUNvbXBvbmVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9QcmltaXRpdmVDb21wb25lbnQ6IFNDSF9QcmltaXRpdmVDb21wb25lbnQ7CmBgYAoKIyMjIHNjaF9wcmltaXRpdmVnZW5lcmljcG9ydAoKIyBFREEuc2NoXF9QcmltaXRpdmVHZW5lcmljUG9ydCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9QcmltaXRpdmVHZW5lcmljUG9ydDogU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0OwpgYGAKCiMjIyBzY2hfcHJpbWl0aXZlb2JqZWN0CgojIEVEQS5zY2hcX1ByaW1pdGl2ZU9iamVjdCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9QcmltaXRpdmVPYmplY3Q6IFNDSF9QcmltaXRpdmVPYmplY3Q7CmBgYAoKIyMjIHNjaF9wcmltaXRpdmVwaW4KCiMgRURBLnNjaFxfUHJpbWl0aXZlUGluIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1ByaW1pdGl2ZVBpbjogU0NIX1ByaW1pdGl2ZVBpbjsKYGBgCgojIyMgc2NoX3ByaW1pdGl2ZXBvbHlnb24KCiMgRURBLnNjaFxfUHJpbWl0aXZlUG9seWdvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9QcmltaXRpdmVQb2x5Z29uOiBTQ0hfUHJpbWl0aXZlUG9seWdvbjsKYGBgCgojIyMgc2NoX3ByaW1pdGl2ZXJlY3RhbmdsZQoKIyBFREEuc2NoXF9QcmltaXRpdmVSZWN0YW5nbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfUHJpbWl0aXZlUmVjdGFuZ2xlOiBTQ0hfUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIyBzY2hfcHJpbWl0aXZldGV4dAoKIyBFREEuc2NoXF9QcmltaXRpdmVUZXh0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1ByaW1pdGl2ZVRleHQ6IFNDSF9QcmltaXRpdmVUZXh0OwpgYGAKCiMjIyBzY2hfcHJpbWl0aXZld2lyZQoKIyBFREEuc2NoXF9QcmltaXRpdmVXaXJlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1ByaW1pdGl2ZVdpcmU6IFNDSF9QcmltaXRpdmVXaXJlOwpgYGAKCiMjIyBzY2hfcmlnaHRjbGlja21lbnUKCiMgRURBLnNjaFxfUmlnaHRDbGlja01lbnUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfUmlnaHRDbGlja01lbnU6IFNDSF9SaWdodENsaWNrTWVudTsKYGBgCgojIyMgc2NoX3NlbGVjdGNvbnRyb2wKCiMgRURBLnNjaFxfU2VsZWN0Q29udHJvbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9TZWxlY3RDb250cm9sOiBTQ0hfU2VsZWN0Q29udHJvbDsKYGBgCgojIyMgc2NoX3NpbXVsYXRpb25lbmdpbmUKCiMgRURBLnNjaFxfU2ltdWxhdGlvbkVuZ2luZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9TaW11bGF0aW9uRW5naW5lOiBTQ0hfU2ltdWxhdGlvbkVuZ2luZTsKYGBgCgojIyMgc2NoX3NvdXJjZWRvY3VtZW50CgojIEVEQS5zY2hcX1NvdXJjZURvY3VtZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZURvY3VtZW50OiBTQ0hfU291cmNlRG9jdW1lbnQ7CmBgYAoKIyMjIHNjaF9zb3VyY2VkcmMKCiMgRURBLnNjaFxfU291cmNlRHJjIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZURyYzogU0NIX1NvdXJjZURyYzsKYGBgCgojIyMgc2NoX3NvdXJjZW5ldAoKIyBFREEuc2NoXF9Tb3VyY2VOZXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfU291cmNlTmV0OiBTQ0hfU291cmNlTmV0OwpgYGAKCiMjIyBzY2hfc291cmNlbmV0bGlzdAoKIyBFREEuc2NoXF9Tb3VyY2VOZXRsaXN0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZU5ldGxpc3Q6IFNDSF9Tb3VyY2VOZXRsaXN0OwpgYGAKCiMjIyBzY2hfc291cmNlcGluCgojIEVEQS5zY2hcX1NvdXJjZVBpbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9Tb3VyY2VQaW46IFNDSF9Tb3VyY2VQaW47CmBgYAoKIyMjIHNjaF9zb3VyY2VwcmltaXRpdmVhcmMKCiMgRURBLnNjaFxfU291cmNlUHJpbWl0aXZlQXJjIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZVByaW1pdGl2ZUFyYzogU0NIX1NvdXJjZVByaW1pdGl2ZUFyYzsKYGBgCgojIyMgc2NoX3NvdXJjZXByaW1pdGl2ZWF0dHJpYnV0ZQoKIyBFREEuc2NoXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlOiBTQ0hfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlOwpgYGAKCiMjIyBzY2hfc291cmNlcHJpbWl0aXZlY2lyY2xlCgojIEVEQS5zY2hcX1NvdXJjZVByaW1pdGl2ZUNpcmNsZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9Tb3VyY2VQcmltaXRpdmVDaXJjbGU6IFNDSF9Tb3VyY2VQcmltaXRpdmVDaXJjbGU7CmBgYAoKIyMjIHNjaF9zb3VyY2VwcmltaXRpdmVjb21wb25lbnQKCiMgRURBLnNjaFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudDogU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudDsKYGBgCgojIyMgc2NoX3NvdXJjZXByaW1pdGl2ZXBvbHlnb24KCiMgRURBLnNjaFxfU291cmNlUHJpbWl0aXZlUG9seWdvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNjaF9Tb3VyY2VQcmltaXRpdmVQb2x5Z29uOiBTQ0hfU291cmNlUHJpbWl0aXZlUG9seWdvbjsKYGBgCgojIyMgc2NoX3NvdXJjZXByaW1pdGl2ZXJlY3RhbmdsZQoKIyBFREEuc2NoXF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfU291cmNlUHJpbWl0aXZlUmVjdGFuZ2xlOiBTQ0hfU291cmNlUHJpbWl0aXZlUmVjdGFuZ2xlOwpgYGAKCiMjIyBzY2hfc291cmNlcHJpbWl0aXZldGV4dAoKIyBFREEuc2NoXF9Tb3VyY2VQcmltaXRpdmVUZXh0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZVByaW1pdGl2ZVRleHQ6IFNDSF9Tb3VyY2VQcmltaXRpdmVUZXh0OwpgYGAKCiMjIyBzY2hfc291cmNlcHJpbWl0aXZld2lyZQoKIyBFREEuc2NoXF9Tb3VyY2VQcmltaXRpdmVXaXJlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoX1NvdXJjZVByaW1pdGl2ZVdpcmU6IFNDSF9Tb3VyY2VQcmltaXRpdmVXaXJlOwpgYGAKCiMjIyBzY2hfdXRpbHMKCiMgRURBLnNjaFxfVXRpbHMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzY2hfVXRpbHM6IFNDSF9VdGlsczsKYGBgCgojIyMgc3lzX2NsaWVudHVybAoKIyBFREEuc3lzXF9DbGllbnRVcmwgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfQ2xpZW50VXJsOiBTWVNfQ2xpZW50VXJsOwpgYGAKCiMjIyBzeXNfZGlhbG9nCgojIEVEQS5zeXNcX0RpYWxvZyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19EaWFsb2c6IFNZU19EaWFsb2c7CmBgYAoKIyMjIHN5c19lbnZpcm9ubWVudAoKIyBFREEuc3lzXF9FbnZpcm9ubWVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19FbnZpcm9ubWVudDogU1lTX0Vudmlyb25tZW50OwpgYGAKCiMjIyBzeXNfZXZlbnQKCiMgRURBLnN5c1xfRXZlbnQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfRXZlbnQ6IFNZU19FdmVudDsKYGBgCgojIyMgc3lzX2V4dGVybmFsYXBpCgojIEVEQS5zeXNcX0V4dGVybmFsQXBpIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3lzX0V4dGVybmFsQXBpOiBTWVNfRXh0ZXJuYWxBcGk7CmBgYAoKIyMjIHN5c19maWxlbWFuYWdlcgoKIyBFREEuc3lzXF9GaWxlTWFuYWdlciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19GaWxlTWFuYWdlcjogU1lTX0ZpbGVNYW5hZ2VyOwpgYGAKCiMjIyBzeXNfZmlsZXN5c3RlbQoKIyBFREEuc3lzXF9GaWxlU3lzdGVtIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3lzX0ZpbGVTeXN0ZW06IFNZU19GaWxlU3lzdGVtOwpgYGAKCiMjIyBzeXNfZm9udG1hbmFnZXIKCiMgRURBLnN5c1xfRm9udE1hbmFnZXIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfRm9udE1hbmFnZXI6IFNZU19Gb250TWFuYWdlcjsKYGBgCgojIyMgc3lzX2Zvcm1hdGNvbnZlcnNpb24KCiMgRURBLnN5c1xfRm9ybWF0Q29udmVyc2lvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19Gb3JtYXRDb252ZXJzaW9uOiBTWVNfRm9ybWF0Q29udmVyc2lvbjsKYGBgCgojIyMgc3lzX2hlYWRlcm1lbnUKCiMgRURBLnN5c1xfSGVhZGVyTWVudSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19IZWFkZXJNZW51OiBTWVNfSGVhZGVyTWVudTsKYGBgCgojIyMgc3lzX2hlbHAKCiMgRURBLnN5c1xfSGVscCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19IZWxwOiBTWVNfSGVscDsKYGBgCgojIyMgc3lzX2kxOG4KCiMgRURBLnN5c1xfSTE4biBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19JMThuOiBTWVNfSTE4bjsKYGBgCgojIyMgc3lzX2lmcmFtZQoKIyBFREEuc3lzXF9JRnJhbWUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfSUZyYW1lOiBTWVNfSUZyYW1lOwpgYGAKCiMjIyBzeXNfbG9hZGluZ2FuZHByb2dyZXNzYmFyCgojIEVEQS5zeXNcX0xvYWRpbmdBbmRQcm9ncmVzc0JhciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXI6IFNZU19Mb2FkaW5nQW5kUHJvZ3Jlc3NCYXI7CmBgYAoKIyMjIHN5c19sb2cKCiMgRURBLnN5c1xfTG9nIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3lzX0xvZzogU1lTX0xvZzsKYGBgCgojIyMgc3lzX21hdGgKCiMgRURBLnN5c1xfTWF0aCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19NYXRoOiBTWVNfTWF0aDsKYGBgCgojIyMgc3lzX21lc3NhZ2UKCiMgRURBLnN5c1xfTWVzc2FnZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19NZXNzYWdlOiBTWVNfTWVzc2FnZTsKYGBgCgojIyMgc3lzX21lc3NhZ2Vib3gKCiMgRURBLnN5c1xfTWVzc2FnZUJveCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19NZXNzYWdlQm94OiBTWVNfTWVzc2FnZUJveDsKYGBgCgojIyMgc3lzX21lc3NhZ2VidXMKCiMgRURBLnN5c1xfTWVzc2FnZUJ1cyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19NZXNzYWdlQnVzOiBTWVNfTWVzc2FnZUJ1czsKYGBgCgojIyMgc3lzX3BhbmVsY29udHJvbAoKIyBFREEuc3lzXF9QYW5lbENvbnRyb2wgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfUGFuZWxDb250cm9sOiBTWVNfUGFuZWxDb250cm9sOwpgYGAKCiMjIyBzeXNfcmlnaHRjbGlja21lbnUKCiMgRURBLnN5c1xfUmlnaHRDbGlja01lbnUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfUmlnaHRDbGlja01lbnU6IFNZU19SaWdodENsaWNrTWVudTsKYGBgCgojIyMgc3lzX3NldHRpbmcKCiMgRURBLnN5c1xfU2V0dGluZyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19TZXR0aW5nOiBTWVNfU2V0dGluZzsKYGBgCgojIyMgc3lzX3Nob3J0Y3V0a2V5CgojIEVEQS5zeXNcX1Nob3J0Y3V0S2V5IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3lzX1Nob3J0Y3V0S2V5OiBTWVNfU2hvcnRjdXRLZXk7CmBgYAoKIyMjIHN5c19zdG9yYWdlCgojIEVEQS5zeXNcX1N0b3JhZ2UgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfU3RvcmFnZTogU1lTX1N0b3JhZ2U7CmBgYAoKIyMjIHN5c190aW1lcgoKIyBFREEuc3lzXF9UaW1lciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19UaW1lcjogU1lTX1RpbWVyOwpgYGAKCiMjIyBzeXNfdG9hc3RtZXNzYWdlCgojIEVEQS5zeXNcX1RvYXN0TWVzc2FnZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHN5c19Ub2FzdE1lc3NhZ2U6IFNZU19Ub2FzdE1lc3NhZ2U7CmBgYAoKIyMjIHN5c190b29sCgojIEVEQS5zeXNcX1Rvb2wgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfVG9vbDogU1lTX1Rvb2w7CmBgYAoKIyMjIHN5c191bml0CgojIEVEQS5zeXNcX1VuaXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfVW5pdDogU1lTX1VuaXQ7CmBgYAoKIyMjIHN5c193ZWJzb2NrZXQKCiMgRURBLnN5c1xfV2ViU29ja2V0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc3lzX1dlYlNvY2tldDogU1lTX1dlYlNvY2tldDsKYGBgCgojIyMgc3lzX3dpbmRvdwoKIyBFREEuc3lzXF9XaW5kb3cgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzeXNfV2luZG93OiBTWVNfV2luZG93OwpgYGAK
+# eda variable
+
+## Signature
+
+```typescript
+eda: EDA;
+```
+
+---
+
+## Property Details
+
+### dmt_board
+
+# EDA.dmt\_Board property
+
+## Signature
+
+```typescript
+function dmt_Board: DMT_Board;
+```
+
+### dmt_editorcontrol
+
+# EDA.dmt\_EditorControl property
+
+## Signature
+
+```typescript
+function dmt_EditorControl: DMT_EditorControl;
+```
+
+### dmt_event
+
+# EDA.dmt\_Event property
+
+## Signature
+
+```typescript
+function dmt_Event: DMT_Event;
+```
+
+### dmt_folder
+
+# EDA.dmt\_Folder property
+
+## Signature
+
+```typescript
+function dmt_Folder: DMT_Folder;
+```
+
+### dmt_panel
+
+# EDA.dmt\_Panel property
+
+## Signature
+
+```typescript
+function dmt_Panel: DMT_Panel;
+```
+
+### dmt_pcb
+
+# EDA.dmt\_Pcb property
+
+## Signature
+
+```typescript
+function dmt_Pcb: DMT_Pcb;
+```
+
+### dmt_project
+
+# EDA.dmt\_Project property
+
+## Signature
+
+```typescript
+function dmt_Project: DMT_Project;
+```
+
+### dmt_schematic
+
+# EDA.dmt\_Schematic property
+
+## Signature
+
+```typescript
+function dmt_Schematic: DMT_Schematic;
+```
+
+### dmt_selectcontrol
+
+# EDA.dmt\_SelectControl property
+
+## Signature
+
+```typescript
+function dmt_SelectControl: DMT_SelectControl;
+```
+
+### dmt_sourceboard
+
+# EDA.dmt\_SourceBoard property
+
+## Signature
+
+```typescript
+function dmt_SourceBoard: DMT_SourceBoard;
+```
+
+### dmt_sourcepcb
+
+# EDA.dmt\_SourcePcb property
+
+## Signature
+
+```typescript
+function dmt_SourcePcb: DMT_SourcePcb;
+```
+
+### dmt_sourceproject
+
+# EDA.dmt\_SourceProject property
+
+## Signature
+
+```typescript
+function dmt_SourceProject: DMT_SourceProject;
+```
+
+### dmt_sourceschematic
+
+# EDA.dmt\_SourceSchematic property
+
+## Signature
+
+```typescript
+function dmt_SourceSchematic: DMT_SourceSchematic;
+```
+
+### dmt_team
+
+# EDA.dmt\_Team property
+
+## Signature
+
+```typescript
+function dmt_Team: DMT_Team;
+```
+
+### dmt_workspace
+
+# EDA.dmt\_Workspace property
+
+## Signature
+
+```typescript
+function dmt_Workspace: DMT_Workspace;
+```
+
+### lib_3dmodel
+
+# EDA.lib\_3DModel property
+
+## Signature
+
+```typescript
+function lib_3DModel: LIB_3DModel;
+```
+
+### lib_cbb
+
+# EDA.lib\_Cbb property
+
+## Signature
+
+```typescript
+function lib_Cbb: LIB_Cbb;
+```
+
+### lib_classification
+
+# EDA.lib\_Classification property
+
+## Signature
+
+```typescript
+function lib_Classification: LIB_Classification;
+```
+
+### lib_device
+
+# EDA.lib\_Device property
+
+## Signature
+
+```typescript
+function lib_Device: LIB_Device;
+```
+
+### lib_footprint
+
+# EDA.lib\_Footprint property
+
+## Signature
+
+```typescript
+function lib_Footprint: LIB_Footprint;
+```
+
+### lib_librarieslist
+
+# EDA.lib\_LibrariesList property
+
+## Signature
+
+```typescript
+function lib_LibrariesList: LIB_LibrariesList;
+```
+
+### lib_panellibrary
+
+# EDA.lib\_PanelLibrary property
+
+## Signature
+
+```typescript
+function lib_PanelLibrary: LIB_PanelLibrary;
+```
+
+### lib_selectcontrol
+
+# EDA.lib\_SelectControl property
+
+## Signature
+
+```typescript
+function lib_SelectControl: LIB_SelectControl;
+```
+
+### lib_simulationmodel
+
+# EDA.lib\_SimulationModel property
+
+## Signature
+
+```typescript
+function lib_SimulationModel: LIB_SimulationModel;
+```
+
+### lib_symbol
+
+# EDA.lib\_Symbol property
+
+## Signature
+
+```typescript
+function lib_Symbol: LIB_Symbol;
+```
+
+### pcb_3dpreview
+
+# EDA.pcb\_3DPreview property
+
+## Signature
+
+```typescript
+function pcb_3DPreview: PCB_3DPreview;
+```
+
+### pcb_document
+
+# EDA.pcb\_Document property
+
+## Signature
+
+```typescript
+function pcb_Document: PCB_Document;
+```
+
+### pcb_drc
+
+# EDA.pcb\_Drc property
+
+## Signature
+
+```typescript
+function pcb_Drc: PCB_Drc;
+```
+
+### pcb_event
+
+# EDA.pcb\_Event property
+
+## Signature
+
+```typescript
+function pcb_Event: PCB_Event;
+```
+
+### pcb_imagetool
+
+# EDA.pcb\_ImageTool property
+
+## Signature
+
+```typescript
+function pcb_ImageTool: PCB_ImageTool;
+```
+
+### pcb_layer
+
+# EDA.pcb\_Layer property
+
+## Signature
+
+```typescript
+function pcb_Layer: PCB_Layer;
+```
+
+### pcb_manufacturedata
+
+# EDA.pcb\_ManufactureData property
+
+## Signature
+
+```typescript
+function pcb_ManufactureData: PCB_ManufactureData;
+```
+
+### pcb_mathpolygon
+
+# EDA.pcb\_MathPolygon property
+
+## Signature
+
+```typescript
+function pcb_MathPolygon: PCB_MathPolygon;
+```
+
+### pcb_net
+
+# EDA.pcb\_Net property
+
+## Signature
+
+```typescript
+function pcb_Net: PCB_Net;
+```
+
+### pcb_primitive
+
+# EDA.pcb\_Primitive property
+
+## Signature
+
+```typescript
+function pcb_Primitive: PCB_Primitive;
+```
+
+### pcb_primitivearc
+
+# EDA.pcb\_PrimitiveArc property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveArc: PCB_PrimitiveArc;
+```
+
+### pcb_primitiveattribute
+
+# EDA.pcb\_PrimitiveAttribute property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveAttribute: PCB_PrimitiveAttribute;
+```
+
+### pcb_primitivecomponent
+
+# EDA.pcb\_PrimitiveComponent property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveComponent: PCB_PrimitiveComponent;
+```
+
+### pcb_primitivedimension
+
+# EDA.pcb\_PrimitiveDimension property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveDimension: PCB_PrimitiveDimension;
+```
+
+### pcb_primitivefill
+
+# EDA.pcb\_PrimitiveFill property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveFill: PCB_PrimitiveFill;
+```
+
+### pcb_primitiveimage
+
+# EDA.pcb\_PrimitiveImage property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveImage: PCB_PrimitiveImage;
+```
+
+### pcb_primitiveline
+
+# EDA.pcb\_PrimitiveLine property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveLine: PCB_PrimitiveLine;
+```
+
+### pcb_primitiveobject
+
+# EDA.pcb\_PrimitiveObject property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveObject: PCB_PrimitiveObject;
+```
+
+### pcb_primitivepad
+
+# EDA.pcb\_PrimitivePad property
+
+## Signature
+
+```typescript
+function pcb_PrimitivePad: PCB_PrimitivePad;
+```
+
+### pcb_primitivepolyline
+
+# EDA.pcb\_PrimitivePolyline property
+
+## Signature
+
+```typescript
+function pcb_PrimitivePolyline: PCB_PrimitivePolyline;
+```
+
+### pcb_primitivepour
+
+# EDA.pcb\_PrimitivePour property
+
+## Signature
+
+```typescript
+function pcb_PrimitivePour: PCB_PrimitivePour;
+```
+
+### pcb_primitivepoured
+
+# EDA.pcb\_PrimitivePoured property
+
+## Signature
+
+```typescript
+function pcb_PrimitivePoured: PCB_PrimitivePoured;
+```
+
+### pcb_primitiveregion
+
+# EDA.pcb\_PrimitiveRegion property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveRegion: PCB_PrimitiveRegion;
+```
+
+### pcb_primitivestring
+
+# EDA.pcb\_PrimitiveString property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveString: PCB_PrimitiveString;
+```
+
+### pcb_primitivevia
+
+# EDA.pcb\_PrimitiveVia property
+
+## Signature
+
+```typescript
+function pcb_PrimitiveVia: PCB_PrimitiveVia;
+```
+
+### pcb_raytracerengine
+
+# EDA.pcb\_RayTracerEngine property
+
+## Signature
+
+```typescript
+function pcb_RayTracerEngine: PCB_RayTracerEngine;
+```
+
+### pcb_rightclickmenu
+
+# EDA.pcb\_RightClickMenu property
+
+## Signature
+
+```typescript
+function pcb_RightClickMenu: PCB_RightClickMenu;
+```
+
+### pcb_selectcontrol
+
+# EDA.pcb\_SelectControl property
+
+## Signature
+
+```typescript
+function pcb_SelectControl: PCB_SelectControl;
+```
+
+### pcb_sourceprimitivecomponent
+
+# EDA.pcb\_SourcePrimitiveComponent property
+
+## Signature
+
+```typescript
+function pcb_SourcePrimitiveComponent: PCB_SourcePrimitiveComponent;
+```
+
+### pcb_tool
+
+# EDA.pcb\_Tool property
+
+## Signature
+
+```typescript
+function pcb_Tool: PCB_Tool;
+```
+
+### pnl_combination
+
+# EDA.pnl\_Combination property
+
+## Signature
+
+```typescript
+function pnl_Combination: PNL_Combination;
+```
+
+### pnl_document
+
+# EDA.pnl\_Document property
+
+## Signature
+
+```typescript
+function pnl_Document: PNL_Document;
+```
+
+### pnl_drc
+
+# EDA.pnl\_Drc property
+
+## Signature
+
+```typescript
+function pnl_Drc: PNL_Drc;
+```
+
+### pnl_editcontrol
+
+# EDA.pnl\_EditControl property
+
+## Signature
+
+```typescript
+function pnl_EditControl: PNL_EditControl;
+```
+
+### pnl_event
+
+# EDA.pnl\_Event property
+
+## Signature
+
+```typescript
+function pnl_Event: PNL_Event;
+```
+
+### pnl_import
+
+# EDA.pnl\_Import property
+
+## Signature
+
+```typescript
+function pnl_Import: PNL_Import;
+```
+
+### pnl_layer
+
+# EDA.pnl\_Layer property
+
+## Signature
+
+```typescript
+function pnl_Layer: PNL_Layer;
+```
+
+### pnl_manufacturedata
+
+# EDA.pnl\_ManufactureData property
+
+## Signature
+
+```typescript
+function pnl_ManufactureData: PNL_ManufactureData;
+```
+
+### pnl_primitive
+
+# EDA.pnl\_Primitive property
+
+## Signature
+
+```typescript
+function pnl_Primitive: PNL_Primitive;
+```
+
+### pnl_primitivearc
+
+# EDA.pnl\_PrimitiveArc property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveArc: PNL_PrimitiveArc;
+```
+
+### pnl_primitiveauxiliaryline
+
+# EDA.pnl\_PrimitiveAuxiliaryLine property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveAuxiliaryLine: PNL_PrimitiveAuxiliaryLine;
+```
+
+### pnl_primitiveauxiliarypoint
+
+# EDA.pnl\_PrimitiveAuxiliaryPoint property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveAuxiliaryPoint: PNL_PrimitiveAuxiliaryPoint;
+```
+
+### pnl_primitivedimension
+
+# EDA.pnl\_PrimitiveDimension property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveDimension: PNL_PrimitiveDimension;
+```
+
+### pnl_primitiveellipse
+
+# EDA.pnl\_PrimitiveEllipse property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveEllipse: PNL_PrimitiveEllipse;
+```
+
+### pnl_primitiveimage
+
+# EDA.pnl\_PrimitiveImage property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveImage: PNL_PrimitiveImage;
+```
+
+### pnl_primitivepath
+
+# EDA.pnl\_PrimitivePath property
+
+## Signature
+
+```typescript
+function pnl_PrimitivePath: PNL_PrimitivePath;
+```
+
+### pnl_primitiverectangle
+
+# EDA.pnl\_PrimitiveRectangle property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveRectangle: PNL_PrimitiveRectangle;
+```
+
+### pnl_primitivetext
+
+# EDA.pnl\_PrimitiveText property
+
+## Signature
+
+```typescript
+function pnl_PrimitiveText: PNL_PrimitiveText;
+```
+
+### pnl_selectcontrol
+
+# EDA.pnl\_SelectControl property
+
+## Signature
+
+```typescript
+function pnl_SelectControl: PNL_SelectControl;
+```
+
+### sch_document
+
+# EDA.sch\_Document property
+
+## Signature
+
+```typescript
+function sch_Document: SCH_Document;
+```
+
+### sch_drc
+
+# EDA.sch\_Drc property
+
+## Signature
+
+```typescript
+function sch_Drc: SCH_Drc;
+```
+
+### sch_event
+
+# EDA.sch\_Event property
+
+## Signature
+
+```typescript
+function sch_Event: SCH_Event;
+```
+
+### sch_manufacturedata
+
+# EDA.sch\_ManufactureData property
+
+## Signature
+
+```typescript
+function sch_ManufactureData: SCH_ManufactureData;
+```
+
+### sch_net
+
+# EDA.sch\_Net property
+
+## Signature
+
+```typescript
+function sch_Net: SCH_Net;
+```
+
+### sch_netlist
+
+# EDA.sch\_Netlist property
+
+## Signature
+
+```typescript
+function sch_Netlist: SCH_Netlist;
+```
+
+### sch_primitive
+
+# EDA.sch\_Primitive property
+
+## Signature
+
+```typescript
+function sch_Primitive: SCH_Primitive;
+```
+
+### sch_primitivearc
+
+# EDA.sch\_PrimitiveArc property
+
+## Signature
+
+```typescript
+function sch_PrimitiveArc: SCH_PrimitiveArc;
+```
+
+### sch_primitiveattribute
+
+# EDA.sch\_PrimitiveAttribute property
+
+## Signature
+
+```typescript
+function sch_PrimitiveAttribute: SCH_PrimitiveAttribute;
+```
+
+### sch_primitivebus
+
+# EDA.sch\_PrimitiveBus property
+
+## Signature
+
+```typescript
+function sch_PrimitiveBus: SCH_PrimitiveBus;
+```
+
+### sch_primitivecircle
+
+# EDA.sch\_PrimitiveCircle property
+
+## Signature
+
+```typescript
+function sch_PrimitiveCircle: SCH_PrimitiveCircle;
+```
+
+### sch_primitivecomponent
+
+# EDA.sch\_PrimitiveComponent property
+
+## Signature
+
+```typescript
+function sch_PrimitiveComponent: SCH_PrimitiveComponent;
+```
+
+### sch_primitivegenericport
+
+# EDA.sch\_PrimitiveGenericPort property
+
+## Signature
+
+```typescript
+function sch_PrimitiveGenericPort: SCH_PrimitiveGenericPort;
+```
+
+### sch_primitiveobject
+
+# EDA.sch\_PrimitiveObject property
+
+## Signature
+
+```typescript
+function sch_PrimitiveObject: SCH_PrimitiveObject;
+```
+
+### sch_primitivepin
+
+# EDA.sch\_PrimitivePin property
+
+## Signature
+
+```typescript
+function sch_PrimitivePin: SCH_PrimitivePin;
+```
+
+### sch_primitivepolygon
+
+# EDA.sch\_PrimitivePolygon property
+
+## Signature
+
+```typescript
+function sch_PrimitivePolygon: SCH_PrimitivePolygon;
+```
+
+### sch_primitiverectangle
+
+# EDA.sch\_PrimitiveRectangle property
+
+## Signature
+
+```typescript
+function sch_PrimitiveRectangle: SCH_PrimitiveRectangle;
+```
+
+### sch_primitivetext
+
+# EDA.sch\_PrimitiveText property
+
+## Signature
+
+```typescript
+function sch_PrimitiveText: SCH_PrimitiveText;
+```
+
+### sch_primitivewire
+
+# EDA.sch\_PrimitiveWire property
+
+## Signature
+
+```typescript
+function sch_PrimitiveWire: SCH_PrimitiveWire;
+```
+
+### sch_rightclickmenu
+
+# EDA.sch\_RightClickMenu property
+
+## Signature
+
+```typescript
+function sch_RightClickMenu: SCH_RightClickMenu;
+```
+
+### sch_selectcontrol
+
+# EDA.sch\_SelectControl property
+
+## Signature
+
+```typescript
+function sch_SelectControl: SCH_SelectControl;
+```
+
+### sch_simulationengine
+
+# EDA.sch\_SimulationEngine property
+
+## Signature
+
+```typescript
+function sch_SimulationEngine: SCH_SimulationEngine;
+```
+
+### sch_sourcedocument
+
+# EDA.sch\_SourceDocument property
+
+## Signature
+
+```typescript
+function sch_SourceDocument: SCH_SourceDocument;
+```
+
+### sch_sourcedrc
+
+# EDA.sch\_SourceDrc property
+
+## Signature
+
+```typescript
+function sch_SourceDrc: SCH_SourceDrc;
+```
+
+### sch_sourcenet
+
+# EDA.sch\_SourceNet property
+
+## Signature
+
+```typescript
+function sch_SourceNet: SCH_SourceNet;
+```
+
+### sch_sourcenetlist
+
+# EDA.sch\_SourceNetlist property
+
+## Signature
+
+```typescript
+function sch_SourceNetlist: SCH_SourceNetlist;
+```
+
+### sch_sourcepin
+
+# EDA.sch\_SourcePin property
+
+## Signature
+
+```typescript
+function sch_SourcePin: SCH_SourcePin;
+```
+
+### sch_sourceprimitivearc
+
+# EDA.sch\_SourcePrimitiveArc property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveArc: SCH_SourcePrimitiveArc;
+```
+
+### sch_sourceprimitiveattribute
+
+# EDA.sch\_SourcePrimitiveAttribute property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveAttribute: SCH_SourcePrimitiveAttribute;
+```
+
+### sch_sourceprimitivecircle
+
+# EDA.sch\_SourcePrimitiveCircle property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveCircle: SCH_SourcePrimitiveCircle;
+```
+
+### sch_sourceprimitivecomponent
+
+# EDA.sch\_SourcePrimitiveComponent property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveComponent: SCH_SourcePrimitiveComponent;
+```
+
+### sch_sourceprimitivepolygon
+
+# EDA.sch\_SourcePrimitivePolygon property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitivePolygon: SCH_SourcePrimitivePolygon;
+```
+
+### sch_sourceprimitiverectangle
+
+# EDA.sch\_SourcePrimitiveRectangle property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveRectangle: SCH_SourcePrimitiveRectangle;
+```
+
+### sch_sourceprimitivetext
+
+# EDA.sch\_SourcePrimitiveText property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveText: SCH_SourcePrimitiveText;
+```
+
+### sch_sourceprimitivewire
+
+# EDA.sch\_SourcePrimitiveWire property
+
+## Signature
+
+```typescript
+function sch_SourcePrimitiveWire: SCH_SourcePrimitiveWire;
+```
+
+### sch_utils
+
+# EDA.sch\_Utils property
+
+## Signature
+
+```typescript
+function sch_Utils: SCH_Utils;
+```
+
+### sys_clienturl
+
+# EDA.sys\_ClientUrl property
+
+## Signature
+
+```typescript
+function sys_ClientUrl: SYS_ClientUrl;
+```
+
+### sys_dialog
+
+# EDA.sys\_Dialog property
+
+## Signature
+
+```typescript
+function sys_Dialog: SYS_Dialog;
+```
+
+### sys_environment
+
+# EDA.sys\_Environment property
+
+## Signature
+
+```typescript
+function sys_Environment: SYS_Environment;
+```
+
+### sys_event
+
+# EDA.sys\_Event property
+
+## Signature
+
+```typescript
+function sys_Event: SYS_Event;
+```
+
+### sys_externalapi
+
+# EDA.sys\_ExternalApi property
+
+## Signature
+
+```typescript
+function sys_ExternalApi: SYS_ExternalApi;
+```
+
+### sys_filemanager
+
+# EDA.sys\_FileManager property
+
+## Signature
+
+```typescript
+function sys_FileManager: SYS_FileManager;
+```
+
+### sys_filesystem
+
+# EDA.sys\_FileSystem property
+
+## Signature
+
+```typescript
+function sys_FileSystem: SYS_FileSystem;
+```
+
+### sys_fontmanager
+
+# EDA.sys\_FontManager property
+
+## Signature
+
+```typescript
+function sys_FontManager: SYS_FontManager;
+```
+
+### sys_formatconversion
+
+# EDA.sys\_FormatConversion property
+
+## Signature
+
+```typescript
+function sys_FormatConversion: SYS_FormatConversion;
+```
+
+### sys_headermenu
+
+# EDA.sys\_HeaderMenu property
+
+## Signature
+
+```typescript
+function sys_HeaderMenu: SYS_HeaderMenu;
+```
+
+### sys_help
+
+# EDA.sys\_Help property
+
+## Signature
+
+```typescript
+function sys_Help: SYS_Help;
+```
+
+### sys_i18n
+
+# EDA.sys\_I18n property
+
+## Signature
+
+```typescript
+function sys_I18n: SYS_I18n;
+```
+
+### sys_iframe
+
+# EDA.sys\_IFrame property
+
+## Signature
+
+```typescript
+function sys_IFrame: SYS_IFrame;
+```
+
+### sys_loadingandprogressbar
+
+# EDA.sys\_LoadingAndProgressBar property
+
+## Signature
+
+```typescript
+function sys_LoadingAndProgressBar: SYS_LoadingAndProgressBar;
+```
+
+### sys_log
+
+# EDA.sys\_Log property
+
+## Signature
+
+```typescript
+function sys_Log: SYS_Log;
+```
+
+### sys_math
+
+# EDA.sys\_Math property
+
+## Signature
+
+```typescript
+function sys_Math: SYS_Math;
+```
+
+### sys_message
+
+# EDA.sys\_Message property
+
+## Signature
+
+```typescript
+function sys_Message: SYS_Message;
+```
+
+### sys_messagebox
+
+# EDA.sys\_MessageBox property
+
+## Signature
+
+```typescript
+function sys_MessageBox: SYS_MessageBox;
+```
+
+### sys_messagebus
+
+# EDA.sys\_MessageBus property
+
+## Signature
+
+```typescript
+function sys_MessageBus: SYS_MessageBus;
+```
+
+### sys_panelcontrol
+
+# EDA.sys\_PanelControl property
+
+## Signature
+
+```typescript
+function sys_PanelControl: SYS_PanelControl;
+```
+
+### sys_rightclickmenu
+
+# EDA.sys\_RightClickMenu property
+
+## Signature
+
+```typescript
+function sys_RightClickMenu: SYS_RightClickMenu;
+```
+
+### sys_setting
+
+# EDA.sys\_Setting property
+
+## Signature
+
+```typescript
+function sys_Setting: SYS_Setting;
+```
+
+### sys_shortcutkey
+
+# EDA.sys\_ShortcutKey property
+
+## Signature
+
+```typescript
+function sys_ShortcutKey: SYS_ShortcutKey;
+```
+
+### sys_storage
+
+# EDA.sys\_Storage property
+
+## Signature
+
+```typescript
+function sys_Storage: SYS_Storage;
+```
+
+### sys_timer
+
+# EDA.sys\_Timer property
+
+## Signature
+
+```typescript
+function sys_Timer: SYS_Timer;
+```
+
+### sys_toastmessage
+
+# EDA.sys\_ToastMessage property
+
+## Signature
+
+```typescript
+function sys_ToastMessage: SYS_ToastMessage;
+```
+
+### sys_tool
+
+# EDA.sys\_Tool property
+
+## Signature
+
+```typescript
+function sys_Tool: SYS_Tool;
+```
+
+### sys_unit
+
+# EDA.sys\_Unit property
+
+## Signature
+
+```typescript
+function sys_Unit: SYS_Unit;
+```
+
+### sys_websocket
+
+# EDA.sys\_WebSocket property
+
+## Signature
+
+```typescript
+function sys_WebSocket: SYS_WebSocket;
+```
+
+### sys_window
+
+# EDA.sys\_Window property
+
+## Signature
+
+```typescript
+function sys_Window: SYS_Window;
+```

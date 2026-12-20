@@ -1,1 +1,88 @@
-IyBTb3J0U3RhdGUgaW50ZXJmYWNlCgrmjpLluo/nirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgU29ydFN0YXRlCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2x1bW5LZXldKC4vU29ydFN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlj4LkuI7mjpLluo/nmoTliJcga2V5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3JkZXJdKC4vU29ydFN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltTb3J0T3JkZXJdKC4uL3R5cGVzL1NvcnRPcmRlci5tZCkKCjwvdGQ+PHRkPgoK5o6S5bqP5pa55ZCRCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbHVtbmtleQoKIyBTb3J0U3RhdGUuY29sdW1uS2V5IHByb3BlcnR5Cgrlj4LkuI7mjpLluo/nmoTliJcga2V5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sdW1uS2V5OiBzdHJpbmc7CmBgYAoKIyMjIG9yZGVyCgojIFNvcnRTdGF0ZS5vcmRlciBwcm9wZXJ0eQoK5o6S5bqP5pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3JkZXI6IFNvcnRPcmRlcjsKYGBgCg==
+# SortState interface
+
+排序状态
+
+## Signature
+
+```typescript
+interface SortState
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[columnKey](./SortState.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+参与排序的列 key
+
+</td></tr>
+<tr><td>
+
+[order](./SortState.md)
+
+</td><td>
+
+</td><td>
+
+[SortOrder](../types/SortOrder.md)
+
+</td><td>
+
+排序方向
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### columnkey
+
+# SortState.columnKey property
+
+参与排序的列 key
+
+## Signature
+
+```typescript
+columnKey: string;
+```
+
+### order
+
+# SortState.order property
+
+排序方向
+
+## Signature
+
+```typescript
+order: SortOrder;
+```

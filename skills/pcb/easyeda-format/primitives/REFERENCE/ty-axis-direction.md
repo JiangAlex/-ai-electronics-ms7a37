@@ -1,1 +1,96 @@
-IyBUWUF4aXNEaXJlY3Rpb24KCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrljp/lrZAgZGF0YSDph4znmoQgWSDovbTmlrnlkJHmoIforrDvvIgqKuS7hSBlcHJqMyDmnKzlnLDmlofku7bmoLzlvI/kvb/nlKgqKu+8ieOAggoKLS0tCgojIyDimqDvuI8g5YWI5piO56Gu77ya6L+Z5pivKirkuKTlpZflnZDmoIfns7sqKuS5i+mXtOeahOagh+iusAoKfCDlj5blgLwgfCDmjIflk6rlpZflnZDmoIfns7sgfCB5IOWinuWkp+eahOaWueWQkSB8IOiwgeWcqOeUqCB8CnwgLS0tLSB8IC0tLS0tLS0tLS0tLSB8IC0tLS0tLS0tLS0tLSB8IC0tLS0tLSB8CnwgYGRvd25gIHwgKirlsY/luZXlnZDmoIfns7sqKu+8iOWbvuW9ouWtpuaDr+S+i++8iSB8ICoq5ZCR5LiLKiog4oCU4oCUIOWOn+eCueWcqOW3puS4iu+8jHkg6LaK5aSn6LaK6Z2g6L+R5bGP5bmV5bqV6YOoIHwg57yW6L6R5Zmo5YaF6YOo44CB5LqR56uv44CCKirkupHmoLzlvI/kuIDlvovmmK/lroMqKu+8jOS5n+aYr+acrOWtl+auteeahOm7mOiupOivreS5iSB8CnwgYHVwYCB8ICoq56yb5Y2h5bCU5Z2Q5qCH57O7KirvvIjmlbDlrabmg6/kvovvvIkgfCAqKuWQkeS4iioqIOKAlOKAlCB5IOi2iuWkp+i2iumdoOS4iiB8ICoq5Y+q5pyJKiogZXByajMg5pys5Zyw5paH5Lu25aS55bel56iL77ya5o+S5Lu244CBSlMgQVBJIGBlZGEuKmDjgIHlupPmupDkvZPns7vpg73mjIkgWSDlkJHkuIrnkIbop6PlnZDmoIcgfAoK5a6D5qCH55qE5piv44CMKirov5nnu4TlnZDmoIfmlbDlrZfnlKjnmoTmmK/lk6rlpZflnZDmoIfns7sqKuOAje+8jCoq5LiN5pivKirlm77lhYPlnKjlsY/luZXkuIrnmoTmnJ3lkJHvvIwK5Lmf5LiOIGByb3RhdGlvbmAgLyBgaXNNaXJyb3JgIOaXoOWFs+OAggoK5ZCM5LiA5Liq5Yeg5L2V5b2i54q25Zyo5Lik5aWX5Z2Q5qCH57O75LiL55qEKirmlbDlrZfkupLkuLrnm7jlj43mlbAqKu+8iOWPque/uyB544CBeCDkuI3lj5jvvInvvJoK5omA5Lul44CM5YaZIGVwcmozIOacrOWcsOaWh+S7tuOAjT0g5oqK5bGP5bmV5Z2Q5qCH55qEIHkg5Y+W5Y+N5oiQ56yb5Y2h5bCU5Z2Q5qCH44CB5YaN5omT5LiKIGB1cGDvvJsK44CM6K+75Zue5p2l44CNPSDlho3lj5blj43lm57lsY/luZXlnZDmoIfjgIHlkIzml7bmiormnKzlrZfmrrXliaXmjokg4oCU4oCUICoq57+75Lik5qyh5b+F54S25Zue5Yiw5Y6f5qC3KirjgIIKCiMjIOWPluWAvAoKLSBgdXBgIOKAlOKAlCAqKuesm+WNoeWwlOWdkOagh+ezu++8iFkg5ZCR5LiK77yJKirjgILmnKzooYznmoTlnZDmoIflt7LmjIkgWSDlkJHkuIrlhpnlh7rvvIzljbMqKuW3sue7j+e/u+i9rOi/hyoq44CCCiAg5YaZIGVwcmozIOacrOWcsOaWh+S7tuaXtioq5LiA5b6L5YaZ5a6DKirjgIIKLSBgZG93bmAg4oCU4oCUICoq5bGP5bmV5Z2Q5qCH57O777yIWSDlkJHkuIvvvIkqKu+8jOWNs+e8lui+keWZqOWGhemDqOS4juS6keerr+eahOW4uOaAgeivreS5ieOAggogIOKaoO+4jyAqKuWtl+autee8uuWkseetieS7t+S6jiBgZG93bmAqKu+8iOS6keagvOW8jyAvIOS6keerryAvIOe8k+WtmCAvIOWunuaXtuWQjOatpSAvIOaUueWKqOWJjeeahOiAgeacrOWcsOaWh+S7tgogIOmDveS4jeW4pui/meS4quWtl+aute+8ieOAguaJgOS7peOAjOivu+WIsCBgZG93bmDjgI3lkozjgIzmoLnmnKzmsqHov5nkuKrlrZfmrrXjgI3mmK8qKuWQjOS4gOS7tuS6iyoq77yMCiAg5LiN6KaB55So44CM5pyJ5rKh5pyJ6K+l5a2X5q6144CN5Y675Yy65YiG6L+Z5Lik56eN5oOF5Ya144CCCgror6XlrZfmrrXnmoTliqAv5Y675LiO5Z2Q5qCH57+76L2s55Sx5a6e546w5L6n55qE57+76L2s6KGo6LSf6LSj77yIYGFkZFVwQW5kRmxpcFlgIC8gYHN0cmlwVXBBbmRGbGlwWWDvvInvvIwKKirkuJrliqHlsYLkuI3or6XmhJ/nn6XlroMqKu+8iOivu+ebmOaXtuWwseiiq+WJpeemu+S6hu+8ieOAggrlrp7njrDlj6rorqTlrZfpnaLph48gYCd1cCdg77ya6K+75Yiw5Yir55qE5YC877yI5oiW5bey6KKr5Yml6L+H55qE6KGM77yJ5LiA5b6L5oyJ5LqR5qC85byP5aSE55CG44CB5LiN57+75Lmf5LiN5Yig44CCCgotLS0KCiMjIOWTquS6m+Wtl+auteS8muiiq+e/u+i9rO+8iCoq55Sf5oiQ5pWw5o2u5pe254Wn6L+Z5byg6KGo5YaZL+ivuyoq77yJCgrog4zmma/vvJplcHJqMyDmlofku7blpLnlt6XnqIvmmK/llK/kuIDpnaLlkJHlpJbpg6jlj6/or7vnmoTovb3kvZPvvIjmj5Lku7bjgIFKUyBBUEnjgIHlupPmupDkvZPns7vpg73mjIkKKipZIOWQkeS4iioq55CG6Kej5Z2Q5qCH77yJ77yM6ICM57yW6L6R5Zmo5YaF6YOo5LiO5LqR56uv5LiA5b6L5pivICoqWSDlkJHkuIsqKuOAguWGmeacrOWcsOaWh+S7tuaXtuaKiiB5IOWPluWPjeOAgQrlkIzml7bmiZPkuIrmnKzlrZfmrrXvvJvor7vlm57ml7blho3lj5blj43kuIDmrKHlubbliaXmjonmnKzlrZfmrrXjgIIKCioq5Y+q5pyJ5Y6f55CG5Zu+5peP5Y+C5LiOKirvvIhgU0NIYCAvIGBTQ0hfUEFHRWAgLyBgU0lNX1NDSGAgLyBgU0lNVUxBVElPTmAgLyBgU1lNQk9MYO+8ieOAggpgRk9PVFBSSU5UYCAvIGBERVZJQ0VgIC8gYEJMT0JgIC8gYFBDQmAg5q61KirmlbTmrrXljp/moLfpgI/kvKAqKuKAlOKAlFBDQiDnmoQgeSDor63kuYnoh6ogMi4wIOi1twrlsLHkuI4gMy4wIOS4gOiHtO+8jOS7juacquWPluWPje+8jOS4jeWcqOivpei9rOaNouiMg+WbtOWGheOAggoKfCDlm77lhYMgfCDnv7vovaznmoTlrZfmrrUgfAp8IC0tLS0gfCAtLS0tLS0tLS0tIHwKfCBgQVRUUmAgLyBgVEVYVGAgLyBgUElOYCAvIGBDT01QT05FTlRgIHwgYHlgIHwKfCBgQ0FOVkFTYCB8IGBvcmlnaW5ZYCB8CnwgYExJTkVgIHwgYHN0YXJ0WWDjgIFgZW5kWWAgfAp8IGBBUkNgIHwgYHN0YXJ0WWDjgIFgcmVmZXJZYOOAgWBlbmRZYCB8CnwgYE9CSmAgLyBgVEFCTEVgIHwgYHN0YXJ0WWAgfAp8IGBDSVJDTEVgIC8gYEVMTElQU0VgIHwgYGNlbnRlcllg77yM5Lul5Y+KKirlhoXltYwgYHRleHQueWAqKiB8CnwgYFJFQ1RgIC8gYE1BU0tfUkVHSU9OYCB8IGBkb3RZMWDjgIFgZG90WTJg77yIYFJFQ1RgIOWPpuacieWGheW1jCBgdGV4dC55YO+8iSB8CnwgYFBPTFlgIHwgYHBvaW50c2Ag5pWw57uE6YeMKirmr4/kuKrlhYPntKAqKueahCBgeWAgfAp8IGBCRVpJRVJgIHwgYGNvbnRyb2xzYCDmlbDnu4TnmoQqKuWlh+aVsOS4i+aghyoq77yI5Y2z5q+P5Liq54K555qEIHkg5YiG6YeP77yJIHwKfCBgQlVTRU5UUllgIHwgYHBvaW50WWAgfAp8IGBCVVNgIHwgYGJ1c0VudHJ5YCDph4wqKuavj+S4quaOpeWFpeeCuSoq55qEIGBwb2ludFlgIHwKCioq5Lul5LiL5YaF5a655LiA5b6L5LiN57+76L2sKirvvJoKLSAqKuaVtOS4quWbvuWFg+S4jeW4puWdkOagh+eahCoq77yaYE1FVEFgIC8gYEdST1VQYCAvIGBXSVJFYCAvIGBQQVJUYCAvIGBOR19TRVRUSU5HYCAvCiAgYEVMRV9QTEFDRUhPTERFUmAg4oCU4oCUIOi/meexu+ihjCoq5Y6f5qC36YCP5LygKirvvIjov54gSlNPTiDop6PmnpDpg73kuI3lgZrvvIzlm6DmraTkuZ/kuI3kvJrluKbmnKzlrZfmrrXvvInjgIIKICDimqDvuI8g5rOo5oSPIGBXSVJFYCDkuI3nv7vvvIzkvYblroPnmoTmiJDlkZggYExJTkVgIOaYr+e/u+eahO+8m2BQQVJUYCDkuI3nv7vvvIznnJ/mnLrkuIrlroPlpJrlh7rnmoQKICBgQkJPWGAg5ZCM5qC36YCP5Lyg5LiN566h44CCCi0gKirpnZ7lnZDmoIfnmoTlrZfmrrUqKu+8mmByb3RhdGlvbmDjgIFgaXNNaXJyb3Jg44CBYHpJbmRleGDvvIzku6Xlj4oqKuaJgOacieW5heWAvOWtl+autSoqCiAg77yIYGhlaWdodGAgLyBgcmFkaXVzYCAvIGByYWRpdXNYYCAvIGByYWRpdXNZYCAvIGBsZW5ndGhgIC8gYGV4cGFuZEhlaWdodGAgLwogIGByb3dTaXplc2AgLyBgY29sU2l6ZXNgIC8gYGxpbmVIZWlnaHRg77yJ44CC5a6D5Lus5LiN5piv5Z2Q5qCH5YC877yM5Lik6L655a+556ew5Zyw5LiN56Kw5omN6IO95L+d6K+BCiAg44CM57+76L2s5Lik5qyh5Zue5Yiw5Y6f5qC344CN44CCCgrimqDvuI8g5Yik5Yir6KeE5YiZ5pivICoq77yI5paH5qGj57G75Z6LLCDlm77lhYPnsbvlnovvvInlj4zplK4qKu+8jOS4jeaYr+WPqueci+WbvuWFg+WQje+8mmBQT0xZYCDlnKjljp/nkIblm77ln5/mmK8KYHBvaW50c2DvvIjngrnmlbDnu4TvvInjgIHlnKjlsIHoo4Xln5/mmK8gYHBhdGhg77yI6Lev5b6E5Liy77yJ77yMKirlkIzlkI3kuI3lkIzkuYkqKu+8jOWPquaMieWbvuWFg+WQjeWIhua0vuS8muaKigrlsIHoo4XnmoTlpJrovrnlvaLkuZ/nv7vmjonkuJTkuI3miqXplJnjgIIKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYHVwYCB8IHN0cmluZyB8ICB8CnwgYGRvd25gIHwgc3RyaW5nIHwgIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90eS1heGlzLWRpcmVjdGlvbi5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3R5LWF4aXMtZGlyZWN0aW9uLm1kKQoK
+# TYAxisDirection
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+原子 data 里的 Y 轴方向标记（**仅 eprj3 本地文件格式使用**）。
+
+---
+
+## ⚠️ 先明确：这是**两套坐标系**之间的标记
+
+| 取值 | 指哪套坐标系 | y 增大的方向 | 谁在用 |
+| ---- | ------------ | ------------ | ------ |
+| `down` | **屏幕坐标系**（图形学惯例） | **向下** —— 原点在左上，y 越大越靠近屏幕底部 | 编辑器内部、云端。**云格式一律是它**，也是本字段的默认语义 |
+| `up` | **笛卡尔坐标系**（数学惯例） | **向上** —— y 越大越靠上 | **只有** eprj3 本地文件夹工程：插件、JS API `eda.*`、库源体系都按 Y 向上理解坐标 |
+
+它标的是「**这组坐标数字用的是哪套坐标系**」，**不是**图元在屏幕上的朝向，
+也与 `rotation` / `isMirror` 无关。
+
+同一个几何形状在两套坐标系下的**数字互为相反数**（只翻 y、x 不变）：
+所以「写 eprj3 本地文件」= 把屏幕坐标的 y 取反成笛卡尔坐标、再打上 `up`；
+「读回来」= 再取反回屏幕坐标、同时把本字段剥掉 —— **翻两次必然回到原样**。
+
+## 取值
+
+- `up` —— **笛卡尔坐标系（Y 向上）**。本行的坐标已按 Y 向上写出，即**已经翻转过**。
+  写 eprj3 本地文件时**一律写它**。
+- `down` —— **屏幕坐标系（Y 向下）**，即编辑器内部与云端的常态语义。
+  ⚠️ **字段缺失等价于 `down`**（云格式 / 云端 / 缓存 / 实时同步 / 改动前的老本地文件
+  都不带这个字段）。所以「读到 `down`」和「根本没这个字段」是**同一件事**，
+  不要用「有没有该字段」去区分这两种情况。
+
+该字段的加/去与坐标翻转由实现侧的翻转表负责（`addUpAndFlipY` / `stripUpAndFlipY`），
+**业务层不该感知它**（读盘时就被剥离了）。
+实现只认字面量 `'up'`：读到别的值（或已被剥过的行）一律按云格式处理、不翻也不删。
+
+---
+
+## 哪些字段会被翻转（**生成数据时照这张表写/读**）
+
+背景：eprj3 文件夹工程是唯一面向外部可读的载体（插件、JS API、库源体系都按
+**Y 向上**理解坐标），而编辑器内部与云端一律是 **Y 向下**。写本地文件时把 y 取反、
+同时打上本字段；读回时再取反一次并剥掉本字段。
+
+**只有原理图族参与**（`SCH` / `SCH_PAGE` / `SIM_SCH` / `SIMULATION` / `SYMBOL`）。
+`FOOTPRINT` / `DEVICE` / `BLOB` / `PCB` 段**整段原样透传**——PCB 的 y 语义自 2.0 起
+就与 3.0 一致，从未取反，不在该转换范围内。
+
+| 图元 | 翻转的字段 |
+| ---- | ---------- |
+| `ATTR` / `TEXT` / `PIN` / `COMPONENT` | `y` |
+| `CANVAS` | `originY` |
+| `LINE` | `startY`、`endY` |
+| `ARC` | `startY`、`referY`、`endY` |
+| `OBJ` / `TABLE` | `startY` |
+| `CIRCLE` / `ELLIPSE` | `centerY`，以及**内嵌 `text.y`** |
+| `RECT` / `MASK_REGION` | `dotY1`、`dotY2`（`RECT` 另有内嵌 `text.y`） |
+| `POLY` | `points` 数组里**每个元素**的 `y` |
+| `BEZIER` | `controls` 数组的**奇数下标**（即每个点的 y 分量） |
+| `BUSENTRY` | `pointY` |
+| `BUS` | `busEntry` 里**每个接入点**的 `pointY` |
+
+**以下内容一律不翻转**：
+- **整个图元不带坐标的**：`META` / `GROUP` / `WIRE` / `PART` / `NG_SETTING` /
+  `ELE_PLACEHOLDER` —— 这类行**原样透传**（连 JSON 解析都不做，因此也不会带本字段）。
+  ⚠️ 注意 `WIRE` 不翻，但它的成员 `LINE` 是翻的；`PART` 不翻，真机上它多出的
+  `BBOX` 同样透传不管。
+- **非坐标的字段**：`rotation`、`isMirror`、`zIndex`，以及**所有幅值字段**
+  （`height` / `radius` / `radiusX` / `radiusY` / `length` / `expandHeight` /
+  `rowSizes` / `colSizes` / `lineHeight`）。它们不是坐标值，两边对称地不碰才能保证
+  「翻转两次回到原样」。
+
+⚠️ 判别规则是 **（文档类型, 图元类型）双键**，不是只看图元名：`POLY` 在原理图域是
+`points`（点数组）、在封装域是 `path`（路径串），**同名不同义**，只按图元名分派会把
+封装的多边形也翻掉且不报错。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `up` | string |  |
+| `down` | string |  |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/ty-axis-direction.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/ty-axis-direction.md)
+

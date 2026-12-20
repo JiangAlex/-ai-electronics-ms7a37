@@ -1,1 +1,169 @@
-IyBDb2xvclBpY2tlclByb3BzIGludGVyZmFjZQoK6aKc6Imy5ou+5Y+W57uE5Lu277ya5aSN55SoIElucHV0IGNvbG9yIOexu+Wei++8jOeCueWHu+W8ueWHuuWGhee9ruWbuuWumuiJsuadv++8jOaUr+aMgemihOiniC/lupTnlKgv5omL6L6TL+a4hemZpC/pu5jorqQv5YWz6ZetCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIENvbG9yUGlja2VyUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rpc2FibGVkP10oLi9Db2xvclBpY2tlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuemgeeUqO+8muS4jeWPr+eCueWHu+OAgeS4jeW8ueWxguOAgeaXoOS6pOS6kgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9Db2xvclBpY2tlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihjb2xvcjogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpopzoibLlgLzokL3lrprml7bop6blj5HvvJrngrnoibLlnZcgLyDiiJog56Gu6K6k5ZCI5rOVIGhleCAvIOa4hemZpO+8m+mihOiniC/lhbPpl60v5Y+W5raI5LiN6Kem5Y+R44CC6L296I235Li657uf5LiA5aSn5YaZ55qEIGAjUlJHR0JCYDwhLS0gLS0+77yM5riF6Zmk5Li6IGAnJ2AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkRlZmF1bHQ/XSguL0NvbG9yUGlja2VyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54K55Ye744CM6buY6K6k44CN5oyJ6ZKu5pe26Kem5Y+R77yI57qv6Ieq5a6a5LmJ5Zue6LCD77yM5peg5YaF572u6buY6K6k6Imy5Zue6YCA77yJ77yM6Kem5Y+R5ZCO5YWz6Zet5by55bGC77yM5peg5Y+CCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVhZG9ubHk/XSguL0NvbG9yUGlja2VyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Y+q6K+777ya5LiN5Y+v5omL6L6TIGhleO+8jOS9huWPr+aJk+W8gOiJsuadv+mAieiJsu+8iOmAieiJsuS7jeinpuWPkSBvbkNoYW5nZe+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlP10oLi9Db2xvclBpY2tlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5b2T5YmN6aKc6Imy5YC877yI5Y+X5o6n77yJ77yM5ZCI5rOV5b2i5byPIGAjUkdCYCAvIGAjUlJHR0JCYDwhLS0gLS0+77yb56m65LiyL+aXoCA9IOaXoOminOiJsgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkaXNhYmxlZAoKIyBDb2xvclBpY2tlclByb3BzLmRpc2FibGVkIHByb3BlcnR5CgrmmK/lkKbnpoHnlKjvvJrkuI3lj6/ngrnlh7vjgIHkuI3lvLnlsYLjgIHml6DkuqTkupIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIG9uY2hhbmdlCgojIENvbG9yUGlja2VyUHJvcHMub25DaGFuZ2UgcHJvcGVydHkKCuminOiJsuWAvOiQveWumuaXtuinpuWPke+8mueCueiJsuWdlyAvIOKImiDnoa7orqTlkIjms5UgaGV4IC8g5riF6Zmk77yb6aKE6KeIL+WFs+mXrS/lj5bmtojkuI3op6blj5HjgILovb3ojbfkuLrnu5/kuIDlpKflhpnnmoQgYCNSUkdHQkJgPCEtLSAtLT7vvIzmuIXpmaTkuLogYCcnYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKGNvbG9yOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9uZGVmYXVsdAoKIyBDb2xvclBpY2tlclByb3BzLm9uRGVmYXVsdCBwcm9wZXJ0eQoK54K55Ye744CM6buY6K6k44CN5oyJ6ZKu5pe26Kem5Y+R77yI57qv6Ieq5a6a5LmJ5Zue6LCD77yM5peg5YaF572u6buY6K6k6Imy5Zue6YCA77yJ77yM6Kem5Y+R5ZCO5YWz6Zet5by55bGC77yM5peg5Y+CCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25EZWZhdWx0PzogKCkgPT4gdm9pZDsKYGBgCgojIyMgcmVhZG9ubHkKCiMgQ29sb3JQaWNrZXJQcm9wcy5yZWFkb25seSBwcm9wZXJ0eQoK5piv5ZCm5Y+q6K+777ya5LiN5Y+v5omL6L6TIGhleO+8jOS9huWPr+aJk+W8gOiJsuadv+mAieiJsu+8iOmAieiJsuS7jeinpuWPkSBvbkNoYW5nZe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5PzogYm9vbGVhbjsKYGBgCgojIyMgdmFsdWUKCiMgQ29sb3JQaWNrZXJQcm9wcy52YWx1ZSBwcm9wZXJ0eQoK5b2T5YmN6aKc6Imy5YC877yI5Y+X5o6n77yJ77yM5ZCI5rOV5b2i5byPIGAjUkdCYCAvIGAjUlJHR0JCYDwhLS0gLS0+77yb56m65LiyL+aXoCA9IOaXoOminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogc3RyaW5nOwpgYGAK
+# ColorPickerProps interface
+
+颜色拾取组件：复用 Input color 类型，点击弹出内置固定色板，支持预览/应用/手输/清除/默认/关闭
+
+## Signature
+
+```typescript
+interface ColorPickerProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./ColorPickerProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否禁用：不可点击、不弹层、无交互
+
+</td></tr>
+<tr><td>
+
+[onChange?](./ColorPickerProps.md)
+
+</td><td>
+
+</td><td>
+
+(color: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 颜色值落定时触发：点色块 / √ 确认合法 hex / 清除；预览/关闭/取消不触发。载荷为统一大写的 `#RRGGBB`<!-- -->，清除为 `''`
+
+</td></tr>
+<tr><td>
+
+[onDefault?](./ColorPickerProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击「默认」按钮时触发（纯自定义回调，无内置默认色回退），触发后关闭弹层，无参
+
+</td></tr>
+<tr><td>
+
+[readonly?](./ColorPickerProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否只读：不可手输 hex，但可打开色板选色（选色仍触发 onChange）
+
+</td></tr>
+<tr><td>
+
+[value?](./ColorPickerProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 当前颜色值（受控），合法形式 `#RGB` / `#RRGGBB`<!-- -->；空串/无 = 无颜色
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# ColorPickerProps.disabled property
+
+是否禁用：不可点击、不弹层、无交互
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### onchange
+
+# ColorPickerProps.onChange property
+
+颜色值落定时触发：点色块 / √ 确认合法 hex / 清除；预览/关闭/取消不触发。载荷为统一大写的 `#RRGGBB`<!-- -->，清除为 `''`
+
+## Signature
+
+```typescript
+onChange?: (color: string) => void;
+```
+
+### ondefault
+
+# ColorPickerProps.onDefault property
+
+点击「默认」按钮时触发（纯自定义回调，无内置默认色回退），触发后关闭弹层，无参
+
+## Signature
+
+```typescript
+onDefault?: () => void;
+```
+
+### readonly
+
+# ColorPickerProps.readonly property
+
+是否只读：不可手输 hex，但可打开色板选色（选色仍触发 onChange）
+
+## Signature
+
+```typescript
+readonly?: boolean;
+```
+
+### value
+
+# ColorPickerProps.value property
+
+当前颜色值（受控），合法形式 `#RGB` / `#RRGGBB`<!-- -->；空串/无 = 无颜色
+
+## Signature
+
+```typescript
+value?: string;
+```

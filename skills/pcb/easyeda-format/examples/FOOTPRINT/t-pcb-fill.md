@@ -1,1 +1,15 @@
-IyBUUGNiRmlsbCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiRklMTCIsInRpY2tldCI6MTQ5LCJpZCI6IjMxYzQxZDIzYjlhNjQyMzEifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibmV0TmFtZSI6IiIsImxheWVySWQiOjQ5LCJ3aWR0aCI6MC4yLCJmaWxsU3R5bGUiOiJTT0xJRCIsInBhdGgiOltbIkNJUkNMRSIsLTU5MC42LC0xMDgyLjYsMi40XV0sImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MjIsImlzQnJpZGdpbmdDb3BwZXIiOmZhbHNlLCJuZXR3b3JrTGlzdCI6W10sInJlZnMiOltdfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvZmlsbC5tZCkKCg==
+# TPcbFill 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"FILL","ticket":149,"id":"31c41d23b9a64231"}||{"partitionId":"","groupId":"0","netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-590.6,-1082.6,2.4]],"locked":false,"zIndex":22,"isBridgingCopper":false,"networkList":[],"refs":[]}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/fill.md)
+

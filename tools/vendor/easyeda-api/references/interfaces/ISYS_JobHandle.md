@@ -1,1 +1,65 @@
-IyBJU1lTXF9Kb2JIYW5kbGUgaW50ZXJmYWNlCgrkvZzkuJrlj6Xmn4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19Kb2JIYW5kbGUKYGBgCgojIyBSZW1hcmtzCgrlkK/liqjplb/ku7vliqHkvZzkuJrlkI7nq4vljbPov5Tlm57nmoTmoIfor4bvvIzlkI7nu63lh63mraTmn6Xor6LnirbmgIHjgIHlj5bmtojkvZzkuJrkuI7or7vlj5bml6Xlv5cKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbam9iSWRdKC4vSVNZU19Kb2JIYW5kbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuS9nOS4miBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBqb2JpZAoKIyBJU1lTXF9Kb2JIYW5kbGUuam9iSWQgcHJvcGVydHkKCuS9nOS4miBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmpvYklkOiBzdHJpbmc7CmBgYAo=
+# ISYS\_JobHandle interface
+
+作业句柄
+
+## Signature
+
+```typescript
+interface ISYS_JobHandle
+```
+
+## Remarks
+
+启动长任务作业后立即返回的标识，后续凭此查询状态、取消作业与读取日志
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[jobId](./ISYS_JobHandle.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+作业 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### jobid
+
+# ISYS\_JobHandle.jobId property
+
+作业 ID
+
+## Signature
+
+```typescript
+jobId: string;
+```

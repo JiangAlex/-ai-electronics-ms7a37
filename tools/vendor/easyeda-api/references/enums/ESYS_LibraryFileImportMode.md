@@ -1,1 +1,58 @@
-IyBFU1lTXF9MaWJyYXJ5RmlsZUltcG9ydE1vZGUgZW51bQoK5bqT5paH5Lu25a+85YWl5pa55byP77yI5p2h55uu57qn77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU1lTX0xpYnJhcnlGaWxlSW1wb3J0TW9kZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQ1JFQVRFCgo8L3RkPjx0ZD4KCmAnY3JlYXRlJ2AKCjwvdGQ+PHRkPgoK5paw5bu677ya5pys5qyh5a+85YWl5rKh5pyJ5Lu75L2V5p2h55uu5ZG95Lit55uu5qCH5bqT5Lit55qE5ZCM5ZCN5p2h55uu77yM5YWo6YOo5L2c5Li65paw5p2h55uu5YaZ5YWlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpPVkVSV1JJVEUKCjwvdGQ+PHRkPgoKYCdvdmVyd3JpdGUnYAoKPC90ZD48dGQ+Cgropobnm5bvvJrmnKzmrKHlr7zlhaXoh7PlsJHmnInkuIDkuKrmnaHnm67lkb3kuK3nm67moIflupPkuK3nmoTlkIzlkI3mnaHnm67lubbooqvopobnm5bmm7TmlrDvvIzlhbbkvZnmnaHnm67kvZzkuLrmlrDmnaHnm67lhpnlhaUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK55uu5qCH5bqT5Zyo5a+85YWl5YmN5b+F54S25bey5a2Y5Zyo77yM5Zug5q2k5pys5p6a5Li+5o+P6L+w55qE5piv5pys5qyh5a+85YWl5a+5XCpcKuW6k+WGheadoeebrlwqXCrnmoTlvbHlk43vvIzogIzpnZ7nm67moIflupPmnKzouqvnmoTmlrDlu7ogLyDopobnm5YKCuWIpOWumuS+neaNruaYr+acrOasoeWvvOWFpeaYr+WQpuWRveS4reebruagh+W6k+S4reeahOWQjOWQjeadoeebru+8jOS4juebruagh+W6k+acrOi6q+aYr+WQpuWtmOWcqOaXoOWFsw==
+# ESYS\_LibraryFileImportMode enum
+
+库文件导入方式（条目级）
+
+## Signature
+
+```typescript
+enum ESYS_LibraryFileImportMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CREATE
+
+</td><td>
+
+`'create'`
+
+</td><td>
+
+新建：本次导入没有任何条目命中目标库中的同名条目，全部作为新条目写入
+
+</td></tr>
+<tr><td>
+
+OVERWRITE
+
+</td><td>
+
+`'overwrite'`
+
+</td><td>
+
+覆盖：本次导入至少有一个条目命中目标库中的同名条目并被覆盖更新，其余条目作为新条目写入
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+目标库在导入前必然已存在，因此本枚举描述的是本次导入对\*\*库内条目\*\*的影响，而非目标库本身的新建 / 覆盖
+
+判定依据是本次导入是否命中目标库中的同名条目，与目标库本身是否存在无关

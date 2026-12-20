@@ -1,1 +1,65 @@
-IyBFUENCXF9OZXRFdmVudFR5cGUgZW51bQoKTmV0IGV2ZW50IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfTmV0RXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpBREQKCjwvdGQ+PHRkPgoKYCdhZGQnYAoKPC90ZD48dGQ+CgrmlrDlop4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClJFTU9WRQoKPC90ZD48dGQ+CgpgJ3JlbW92ZSdgCgo8L3RkPjx0ZD4KCuenu+mZpAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0VMRUNURUQKCjwvdGQ+PHRkPgoKYCdzZWxlY3RlZCdgCgo8L3RkPjx0ZD4KCumAieS4re+8iOS7heW9k+mAieS4reaVtOS4que9kee7nOaXtuinpuWPke+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_NetEventType enum
+
+Net event type
+
+## Signature
+
+```typescript
+enum EPCB_NetEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ADD
+
+</td><td>
+
+`'add'`
+
+</td><td>
+
+新增
+
+</td></tr>
+<tr><td>
+
+REMOVE
+
+</td><td>
+
+`'remove'`
+
+</td><td>
+
+移除
+
+</td></tr>
+<tr><td>
+
+SELECTED
+
+</td><td>
+
+`'selected'`
+
+</td><td>
+
+选中（仅当选中整个网络时触发）
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,169 @@
-IyBTZWxlY3RQcm9wcyBpbnRlcmZhY2UKCuS4i+aLiemAieaLqeWZqO+8muWfuuS6jui+k+WFpeahhueahOS4i+aLiemAieaLqeaOp+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBTZWxlY3RQcm9wcwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGlzYWJsZWQ/XSguL1NlbGVjdFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgRGlzYWJsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Ryb3BEb3duTGlzdD9dKC4vU2VsZWN0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1NlbGVjdExpc3RJdGVtXSguL1NlbGVjdExpc3RJdGVtLm1kKTwhLS0gLS0+XFtcXQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRHJvcGRvd24gb3B0aW9uIGxpc3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vU2VsZWN0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHZhbHVlOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmAieS4reWAvOWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uumAieS4remhueeahOWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlYWRvbmx5P10oLi9TZWxlY3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIGl0IGlzIHJlYWQtb25seQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlP10oLi9TZWxlY3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEN1cnJlbnQgc2VsZWN0IHZhbHVlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc2FibGVkCgojIFNlbGVjdFByb3BzLmRpc2FibGVkIHByb3BlcnR5CgpXaGV0aGVyIERpc2FibGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIGRyb3Bkb3dubGlzdAoKIyBTZWxlY3RQcm9wcy5kcm9wRG93bkxpc3QgcHJvcGVydHkKCkRyb3Bkb3duIG9wdGlvbiBsaXN0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJvcERvd25MaXN0PzogU2VsZWN0TGlzdEl0ZW1bXTsKYGBgCgojIyMgb25jaGFuZ2UKCiMgU2VsZWN0UHJvcHMub25DaGFuZ2UgcHJvcGVydHkKCumAieS4reWAvOWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uumAieS4remhueeahOWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIHJlYWRvbmx5CgojIFNlbGVjdFByb3BzLnJlYWRvbmx5IHByb3BlcnR5CgpXaGV0aGVyIGl0IGlzIHJlYWQtb25seQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5PzogYm9vbGVhbjsKYGBgCgojIyMgdmFsdWUKCiMgU2VsZWN0UHJvcHMudmFsdWUgcHJvcGVydHkKCkN1cnJlbnQgc2VsZWN0IHZhbHVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmFsdWU/OiBzdHJpbmc7CmBgYAo=
+# SelectProps interface
+
+下拉选择器：基于输入框的下拉选择控件
+
+## Signature
+
+```typescript
+interface SelectProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./SelectProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Disable
+
+</td></tr>
+<tr><td>
+
+[dropDownList?](./SelectProps.md)
+
+</td><td>
+
+</td><td>
+
+[SelectListItem](./SelectListItem.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ Dropdown option list
+
+</td></tr>
+<tr><td>
+
+[onChange?](./SelectProps.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 选中值变化时触发，参数为选中项的值
+
+</td></tr>
+<tr><td>
+
+[readonly?](./SelectProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is read-only
+
+</td></tr>
+<tr><td>
+
+[value?](./SelectProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Current select value
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# SelectProps.disabled property
+
+Whether Disable
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### dropdownlist
+
+# SelectProps.dropDownList property
+
+Dropdown option list
+
+## Signature
+
+```typescript
+dropDownList?: SelectListItem[];
+```
+
+### onchange
+
+# SelectProps.onChange property
+
+选中值变化时触发，参数为选中项的值
+
+## Signature
+
+```typescript
+onChange?: (value: string) => void;
+```
+
+### readonly
+
+# SelectProps.readonly property
+
+Whether it is read-only
+
+## Signature
+
+```typescript
+readonly?: boolean;
+```
+
+### value
+
+# SelectProps.value property
+
+Current select value
+
+## Signature
+
+```typescript
+value?: string;
+```

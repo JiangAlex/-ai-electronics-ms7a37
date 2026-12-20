@@ -1,1 +1,256 @@
-IyBJTElCXF9Gb290cHJpbnRJdGVtIGludGVyZmFjZQoKRm9vdHByaW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRm9vdHByaW50SXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2xhc3NpZmljYXRpb24/XSguL0lMSUJfRm9vdHByaW50SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENsYXNzaWZpY2F0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lMSUJfRm9vdHByaW50SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERlc2NyaXB0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVR5cGVdKC4vSUxJQl9Gb290cHJpbnRJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZS5GT09UUFJJTlRdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCkxpYnJhcnkgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfRm9vdHByaW50SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWwzRD9dKC4vSUxJQl9Gb290cHJpbnRJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IG5hbWU6IHN0cmluZzsgdXVpZDogc3RyaW5nOyBsaWJyYXJ5VXVpZDogc3RyaW5nIFx9Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbPogZQgM0Qg5qih5Z6LCgpBREQgc2luY2UgdjQuMS4yMgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl9Gb290cHJpbnRJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpGb290cHJpbnQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW290aGVyUHJvcGVydHk/XSguL0lMSUJfRm9vdHByaW50SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBib29sZWFuIFx8IG51bWJlciBcfCBzdHJpbmcgXHwgdW5kZWZpbmVkJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YW25a6D5bGe5oCnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX0Zvb3RwcmludEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkZvb3RwcmludCBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNsYXNzaWZpY2F0aW9uCgojIElMSUJcX0Zvb3RwcmludEl0ZW0uY2xhc3NpZmljYXRpb24gcHJvcGVydHkKCkNsYXNzaWZpY2F0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3NpZmljYXRpb24/OiBJTElCX0NsYXNzaWZpY2F0aW9uSW5kZXggfCBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBkZXNjcmlwdGlvbgoKIyBJTElCXF9Gb290cHJpbnRJdGVtLmRlc2NyaXB0aW9uIHByb3BlcnR5CgpEZXNjcmlwdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2NyaXB0aW9uPzogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dHlwZQoKIyBJTElCXF9Gb290cHJpbnRJdGVtLmxpYnJhcnlUeXBlIHByb3BlcnR5CgpMaWJyYXJ5IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seSBsaWJyYXJ5VHlwZTogRUxJQl9MaWJyYXJ5VHlwZS5GT09UUFJJTlQ7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcX0Zvb3RwcmludEl0ZW0ubGlicmFyeVV1aWQgcHJvcGVydHkKClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG1vZGVsM2QKCiMgSUxJQlxfRm9vdHByaW50SXRlbS5tb2RlbDNEIHByb3BlcnR5CgrlhbPogZQgM0Qg5qih5Z6LCgpBREQgc2luY2UgdjQuMS4yMgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsM0Q/OiB7IG5hbWU6IHN0cmluZzsgdXVpZDogc3RyaW5nOyBsaWJyYXJ5VXVpZDogc3RyaW5nIH07CmBgYAoKIyMjIG5hbWUKCiMgSUxJQlxfRm9vdHByaW50SXRlbS5uYW1lIHByb3BlcnR5CgpGb290cHJpbnQgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgb3RoZXJwcm9wZXJ0eQoKIyBJTElCXF9Gb290cHJpbnRJdGVtLm90aGVyUHJvcGVydHkgcHJvcGVydHkKCuWFtuWug+WxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm90aGVyUHJvcGVydHk/OiBSZWNvcmQ8c3RyaW5nLCBib29sZWFuIHwgbnVtYmVyIHwgc3RyaW5nIHwgdW5kZWZpbmVkPjsKYGBgCgojIyMgdXVpZAoKIyBJTElCXF9Gb290cHJpbnRJdGVtLnV1aWQgcHJvcGVydHkKCkZvb3RwcmludCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_FootprintItem interface
+
+Footprint property
+
+## Signature
+
+```typescript
+interface ILIB_FootprintItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[classification?](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[libraryType](./ILIB_FootprintItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[ELIB\_LibraryType.FOOTPRINT](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[model3D?](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+\{ name: string; uuid: string; libraryUuid: string \}
+
+</td><td>
+
+_(Optional)_ 关联 3D 模型
+
+ADD since v4.1.22
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Footprint name
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, boolean \| number \| string \| undefined&gt;
+
+</td><td>
+
+_(Optional)_ 其它属性
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_FootprintItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Footprint UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### classification
+
+# ILIB\_FootprintItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_FootprintItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### librarytype
+
+# ILIB\_FootprintItem.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+readonly libraryType: ELIB_LibraryType.FOOTPRINT;
+```
+
+### libraryuuid
+
+# ILIB\_FootprintItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### model3d
+
+# ILIB\_FootprintItem.model3D property
+
+关联 3D 模型
+
+ADD since v4.1.22
+
+## Signature
+
+```typescript
+model3D?: { name: string; uuid: string; libraryUuid: string };
+```
+
+### name
+
+# ILIB\_FootprintItem.name property
+
+Footprint name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### otherproperty
+
+# ILIB\_FootprintItem.otherProperty property
+
+其它属性
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, boolean | number | string | undefined>;
+```
+
+### uuid
+
+# ILIB\_FootprintItem.uuid property
+
+Footprint UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

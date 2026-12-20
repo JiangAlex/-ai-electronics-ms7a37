@@ -1,1 +1,48 @@
-IyBFU2NoRGF0YVR5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrljp/nkIblm77mlbDmja7nsbvlnovmnprkuL4KCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYE1FVEFgIHwgc3RyaW5nIHwg5Z+65pys6YWN572uIHwKfCBgQ0FOVkFTYCB8IHN0cmluZyB8IOeUu+W4g+mFjee9riB8CnwgYEdST1VQYCB8IHN0cmluZyB8IOWIhue7hOaOp+WItiB8CnwgYEFUVFJgIHwgc3RyaW5nIHwg5bGe5oCnIHwKfCBgTElORWAgfCBzdHJpbmcgfCAo5a+857q/L+aAu+e6vynnur/mrrXvvIjljp/nkIblm77kuJPmnInvvIkgfAp8IGBXSVJFYCB8IHN0cmluZyB8IOWvvOe6v+e7hCDvvIjljp/nkIblm77kuJPmnInvvIkgfAp8IGBCVVNgIHwgc3RyaW5nIHwg5oC757q/57uE77yI5Y6f55CG5Zu+5LiT5pyJ77yJIHwKfCBgVEVYVGAgfCBzdHJpbmcgfCDmlofmnKwgfAp8IGBQT0xZYCB8IHN0cmluZyB8IOWkmui+ueW9oiB8CnwgYENJUkNMRWAgfCBzdHJpbmcgfCDlnIYgfAp8IGBBUkNgIHwgc3RyaW5nIHwg5ZyG5bynIHwKfCBgQlVTRU5UUllgIHwgc3RyaW5nIHwg5oC757q/5o6l5YWl5qCH6K+GIHwKfCBgUkVDVGAgfCBzdHJpbmcgfCDnn6nlvaIgfAp8IGBNQVNLX1JFR0lPTmAgfCBzdHJpbmcgfCDlsY/olL3ljLrln58gfAp8IGBQSU5gIHwgc3RyaW5nIHwg5qCH5Y+377yI5a+55bqUIFRTY2hQaW7vvJvmmL7npLrlkI3msr/nlKjlrqLmiLfnq6/kuK3mloflj6PlvoTjgIzmoIflj7fjgI3vvIkgfAp8IGBPQkpgIHwgc3RyaW5nIHwg5LqM6L+b5Yi25YaF5bWM5a+56LGhIHwKfCBgQ09NUE9ORU5UYCB8IHN0cmluZyB8IOWFg+S7tu+8iOWOn+eQhuWbvuS4k+acie+8iSB8CnwgYFBBUlRgIHwgc3RyaW5nIHwg6YOo5Lu277yI56ym5Y+35LiT5pyJ77yJIHwKfCBgRUxMSVBTRWAgfCBzdHJpbmcgfCDmpK3lnIYgfAp8IGBCRVpJRVJgIHwgc3RyaW5nIHwg6LSd5aGe5bCUIHwKfCBgVEFCTEVgIHwgc3RyaW5nIHwg6KGo5qC8IHwKfCBgRUxFX1BMQUNFSE9MREVSYCB8IHN0cmluZyB8IOWNoOS9jeespiB8CnwgYE5HX1NFVFRJTkdgIHwgc3RyaW5nIHwg5Lu/55yf5Zu+6aG1IC0g5Lu/55yf6K6+572uIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLXNjaC1kYXRhLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXNjaC1kYXRhLXR5cGUubWQpCgo=
+# ESchDataType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+原理图数据类型枚举
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `META` | string | 基本配置 |
+| `CANVAS` | string | 画布配置 |
+| `GROUP` | string | 分组控制 |
+| `ATTR` | string | 属性 |
+| `LINE` | string | (导线/总线)线段（原理图专有） |
+| `WIRE` | string | 导线组 （原理图专有） |
+| `BUS` | string | 总线组（原理图专有） |
+| `TEXT` | string | 文本 |
+| `POLY` | string | 多边形 |
+| `CIRCLE` | string | 圆 |
+| `ARC` | string | 圆弧 |
+| `BUSENTRY` | string | 总线接入标识 |
+| `RECT` | string | 矩形 |
+| `MASK_REGION` | string | 屏蔽区域 |
+| `PIN` | string | 标号（对应 TSchPin；显示名沿用客户端中文口径「标号」） |
+| `OBJ` | string | 二进制内嵌对象 |
+| `COMPONENT` | string | 元件（原理图专有） |
+| `PART` | string | 部件（符号专有） |
+| `ELLIPSE` | string | 椭圆 |
+| `BEZIER` | string | 贝塞尔 |
+| `TABLE` | string | 表格 |
+| `ELE_PLACEHOLDER` | string | 占位符 |
+| `NG_SETTING` | string | 仿真图页 - 仿真设置 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-sch-data-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-sch-data-type.md)
+

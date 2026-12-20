@@ -1,1 +1,15 @@
-IyBUQXV4TGluZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQVVYTElORSIsInRpY2tldCI6NCwiaWQiOiJlNTQwNjY4NmM1ZTMxNjFmZSJ9fHx7Imdyb3VwSWQiOiIwIiwibGF5ZXIiOjgsIngiOjM2OC41MDQsInkiOjExOTUuMjc2LCJyb3RhdGlvbiI6MCwic3Ryb2tlV2lkdGgiOjAsImxlbmd0aCI6MTAwLCJsb2NrZWQiOmZhbHNlLCJ2aXNpYmxlIjp0cnVlLCJjb3ZlciI6MCwibmFtZSI6IiIsInpJbmRleCI6Nywic3Ryb2tlU3R5bGUiOm51bGwsImNvbG9yIjoiIn0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQU5FTCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQU5FTC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BBTkVML2F1eGxpbmUubWQpCgo=
+# TAuxLine 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"AUXLINE","ticket":4,"id":"e5406686c5e3161fe"}||{"groupId":"0","layer":8,"x":368.504,"y":1195.276,"rotation":0,"strokeWidth":0,"length":100,"locked":false,"visible":true,"cover":0,"name":"","zIndex":7,"strokeStyle":null,"color":""}
+```
+
+## 返回文档
+
+- [返回 PANEL 汇总](../../documents/PANEL.md)
+- [查看图元定义](../../primitives/PANEL/auxline.md)
+

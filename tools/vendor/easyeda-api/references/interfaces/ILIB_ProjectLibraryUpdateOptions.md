@@ -1,1 +1,127 @@
-IyBJTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZU9wdGlvbnMgaW50ZXJmYWNlCgrlt6XnqIvlupPmm7TmlrDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9Qcm9qZWN0TGlicmFyeVVwZGF0ZU9wdGlvbnMKYGBgCgojIyBSZW1hcmtzCgrnm67moIflt6XnqIvml6DpnIDlnKjliY3nq6/miZPlvIDvvJtgcHJpbWl0aXZlSWRzYCDnnIHnlaXml7bmm7TmlrDor6Xlt6XnqIvlupPkuK3lhajpg6jlj6/mm7TmlrDlr7nosaEKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVBhdGhzP10oLi9JTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjInlkI3np7DljLnphY3ml7bkvb/nlKjnmoTlupPmnaXmupDpobrluo8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZHM/XSguL0lMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW+heabtOaWsOeahOW3peeoi+W6k+WvueixoSBVVUlEIOWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2plY3RVdWlkXSguL0lMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrnm67moIflt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBsaWJyYXJ5cGF0aHMKCiMgSUxJQlxfUHJvamVjdExpYnJhcnlVcGRhdGVPcHRpb25zLmxpYnJhcnlQYXRocyBwcm9wZXJ0eQoK5oyJ5ZCN56ew5Yy56YWN5pe25L2/55So55qE5bqT5p2l5rqQ6aG65bqPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVBhdGhzPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyBSZW1hcmtzCgrku4UgW05BTUVdKC4uL2VudW1zL0VMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVNb2RlLm1kKSDmqKHlvI/nlJ/mlYjvvIzpobrluo/ljbPljLnphY3kvJjlhYjnuqfvvIzlj5bpppbkuKrlkb3kuK3pobnvvJsg55yB55Wl5pe25Y+WICDnmoTlvZPliY3phY3nva4KCiMjIyBwcmltaXRpdmVpZHMKCiMgSUxJQlxfUHJvamVjdExpYnJhcnlVcGRhdGVPcHRpb25zLnByaW1pdGl2ZUlkcyBwcm9wZXJ0eQoK5b6F5pu05paw55qE5bel56iL5bqT5a+56LGhIFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWRzPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyBSZW1hcmtzCgrnnIHnlaXml7bmm7TmlrDor6Xlt6XnqIvlupPkuK3lhajpg6jlj6/mm7TmlrDlr7nosaHvvJvkvKDlhaXml7bku4XlpITnkIbliJfooajlhoXnmoTlr7nosaHvvIzmnKrljLnphY3liLDnmoQgVVVJRCDkvJrooqvlv73nlaUKCiMjIyBwcm9qZWN0dXVpZAoKIyBJTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZU9wdGlvbnMucHJvamVjdFV1aWQgcHJvcGVydHkKCuebruagh+W3peeoiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvamVjdFV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_ProjectLibraryUpdateOptions interface
+
+工程库更新选项
+
+## Signature
+
+```typescript
+interface ILIB_ProjectLibraryUpdateOptions
+```
+
+## Remarks
+
+目标工程无需在前端打开；`primitiveIds` 省略时更新该工程库中全部可更新对象
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryPaths?](./ILIB_ProjectLibraryUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 按名称匹配时使用的库来源顺序
+
+</td></tr>
+<tr><td>
+
+[primitiveIds?](./ILIB_ProjectLibraryUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 待更新的工程库对象 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[projectUuid](./ILIB_ProjectLibraryUpdateOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarypaths
+
+# ILIB\_ProjectLibraryUpdateOptions.libraryPaths property
+
+按名称匹配时使用的库来源顺序
+
+## Signature
+
+```typescript
+libraryPaths?: Array<string>;
+```
+
+## Remarks
+
+仅 [NAME](../enums/ELIB_ProjectLibraryUpdateMode.md) 模式生效，顺序即匹配优先级，取首个命中项； 省略时取  的当前配置
+
+### primitiveids
+
+# ILIB\_ProjectLibraryUpdateOptions.primitiveIds property
+
+待更新的工程库对象 UUID 列表
+
+## Signature
+
+```typescript
+primitiveIds?: Array<string>;
+```
+
+## Remarks
+
+省略时更新该工程库中全部可更新对象；传入时仅处理列表内的对象，未匹配到的 UUID 会被忽略
+
+### projectuuid
+
+# ILIB\_ProjectLibraryUpdateOptions.projectUuid property
+
+目标工程 UUID
+
+## Signature
+
+```typescript
+projectUuid: string;
+```

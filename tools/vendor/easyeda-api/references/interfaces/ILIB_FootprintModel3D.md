@@ -1,1 +1,115 @@
-IyBJTElCXF9Gb290cHJpbnRNb2RlbDNEIGludGVyZmFjZQoK5bCB6KOF5YWz6IGUIDNEIOaooeWeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0Zvb3RwcmludE1vZGVsM0QKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfRm9vdHByaW50TW9kZWwzRC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0Qg5qih5Z6L5omA5bGe5bqTIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lMSUJfRm9vdHByaW50TW9kZWwzRC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0Qg5qih5Z6L5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX0Zvb3RwcmludE1vZGVsM0QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjNEIOaooeWeiyBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcX0Zvb3RwcmludE1vZGVsM0QubGlicmFyeVV1aWQgcHJvcGVydHkKCjNEIOaooeWei+aJgOWxnuW6kyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJTElCXF9Gb290cHJpbnRNb2RlbDNELm5hbWUgcHJvcGVydHkKCjNEIOaooeWei+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJTElCXF9Gb290cHJpbnRNb2RlbDNELnV1aWQgcHJvcGVydHkKCjNEIOaooeWeiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_FootprintModel3D interface
+
+封装关联 3D 模型
+
+## Signature
+
+```typescript
+interface ILIB_FootprintModel3D
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./ILIB_FootprintModel3D.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D 模型所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_FootprintModel3D.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D 模型名称
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_FootprintModel3D.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D 模型 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ILIB\_FootprintModel3D.libraryUuid property
+
+3D 模型所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_FootprintModel3D.name property
+
+3D 模型名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_FootprintModel3D.uuid property
+
+3D 模型 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

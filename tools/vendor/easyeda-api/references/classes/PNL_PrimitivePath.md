@@ -1,1 +1,14 @@
-IyBQTkxcX1ByaW1pdGl2ZVBhdGggY2xhc3MKCumdouadvyAvIOWkjeWQiOi3r+W+hOWbvuWFg+exuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBOTF9QcmltaXRpdmVQYXRoIGltcGxlbWVudHMgSVBOTF9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVBOTFxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lQTkxfUHJpbWl0aXZlQVBJLm1kKQoKIyMgUmVtYXJrcwoK6Z2i5p2/6YeM5omA5pyJ6Ieq55Sx5b2i54q255qE5YWl5Y+j77ya5oqY57q/44CB5aSa6L655b2i44CB5bim5puy57q/55qE5aSN5ZCI6Lev5b6E6YO955So5a6D77yM5a6D5Lus5ZCM5bGe57yW6L6R5ZmoIGBDbWRLZXkuZ3JvdXBgIOaVsOaNruahtu+8jOWPquaYr+i3r+W+hOaMh+S7pOS4jeWQjOOAguW4g+WwlOWQiOW5tuOAgemSoueslOOAgeaPj+i+uei9rOW9oueKtueahOS6p+eJqeS5n+aYr+Wug+OAguS4jue7hOWQiOWuueWZqOaXoOWFs++8iOe7hOWQiOaYr+Wvueixoeagke+8jOS4jeaYr+WHoOS9leW9oueKtu+8ieOAguWdkOagh+S4uueUu+W4g+WdkOagh++8iHB444CBWSDovbTlkJHkuIrkuLrmraPvvIkg5Zu+5YWDIElE77yIYHByaW1pdGl2ZUlkYDwhLS0gLS0+77yJ5Li656iz5a6a5qCH6K+G77yM5a+55bqU5pWw5o2u5qih5Z6LIGBnSWRgPCEtLSAtLT7vvIzkvJror53lhoXkuI3lj5jjgIHot6jkv53lrZjmnInmlYjvvJvnvJbovpHlmajlsZXnpLrnvJblj7fvvIhgaWRgPCEtLSAtLT7vvIzlvaLlpoIgYGVgICsg5bqP5Y+377yJ55Sx57yW6K+R5Zmo6YeN5o6S5LiL5Y+R44CB5Lya5Y+Y5YyW77yM5LiN5L2c5Li65Zu+5YWD5qCH6K+G44CC
+# PNL\_PrimitivePath class
+
+面板 / 复合路径图元类
+
+## Signature
+
+```typescript
+class PNL_PrimitivePath implements IPNL_PrimitiveAPI
+```
+**Implements:** [IPNL\_PrimitiveAPI](../interfaces/IPNL_PrimitiveAPI.md)
+
+## Remarks
+
+面板里所有自由形状的入口：折线、多边形、带曲线的复合路径都用它，它们同属编辑器 `CmdKey.group` 数据桶，只是路径指令不同。布尔合并、钢笔、描边转形状的产物也是它。与组合容器无关（组合是对象树，不是几何形状）。坐标为画布坐标（px、Y 轴向上为正） 图元 ID（`primitiveId`<!-- -->）为稳定标识，对应数据模型 `gId`<!-- -->，会话内不变、跨保存有效；编辑器展示编号（`id`<!-- -->，形如 `e` + 序号）由编译器重排下发、会变化，不作为图元标识。

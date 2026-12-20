@@ -1,1 +1,101 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJncm91cElkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5YiG57uE57yW5Y+377ya55u45ZCM5YC855qE5Zu+5YWD5bGe5LqO5ZCM5LiA57uE77ybKirmnKrliIbnu4Tml7bnmoTlj5blgLzop4HkuIsqKuOAglxuXG7imqDvuI8gKirmnKrliIbnu4TlhpnnmoTmmK/mlbDlrZcgYDBgKirvvIjkuI3mmK/lrZfnrKbkuLIgYFwiMFwiYO+8ieKAlOKAlOecn+WunuaVsOaNrumHjCBgXCJncm91cElkXCI6MGAg5Ye6546wXG41IOWNg+S9measoe+8jOiAjCBgXCJncm91cElkXCI6XCIwXCJgICoq5LiA5qyh6YO95rKh5pyJKirvvJtGT09UUFJJTlQg5paH5qGj5LiL6K+l5a2X5q61KirmgZLkuLogMCoq44CCXG7miJDnu4Tml7bmiY3mmK/lrZfnrKbkuLLvvIjnu4TlkIggaWTvvInvvJvmnKrliIbnu4TnmoTliKTlrprmmK/jgIxgZ3JvdXBJZGAg5Li656m65oiWIEZPT1RQUklOVCDmlofmoaPjgI3vvIzmraTml7blhpkqKuaVsOWtlyAwKirjgIJcblxu4pqg77iPIOS4iuaWueeahOexu+WeiyBgc3RyaW5nYCDmr5Tlrp7pmYXlvaLmgIHnqoTvvIjoo4XkuI3kuIvmlbDlrZcgMO+8ieKAlOKAlCoq5pS+5a6957G75Z6L5Lya5rOi5Y+KIHByby0qIOS7k+eahFxu5raI6LS55pa577yM6ZyA6Leo5LuT5Y2P6LCD5ZCO5YaN5pS5KirvvIzmlYXmraTlpITmmoLku6Xor7TmmI7kuLrlh4bjgILmnKzmlofku7blkIQgYEBleGFtcGxlYCDph4znmoRcbmBcImdyb3VwSWRcIjpcIjBcImAg5Lmf5piv5ZCM5LiA6Zeu6aKY77yM5ZCM55CG5oyJ4oCc6K+05piO5Li65YeG4oCd5aSE55CG44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJsb2NrZWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbplIHlrprvvJrplIHlrprlkI4qKuS4jeiDveaLluaLveOAgeS4jeiDveWIoOmZpOOAgeS4jeiDveeUqOm8oOagh+mUruebmOiwg+aVtOWkp+Wwj+OAgeS4jeiDveiwg+aVtOW9oueKtioq44CCXG7lrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJXG7jgIzop6PplIHlubbnu6fnu63jgI3vvIzmiYDku6XkuI3mmK/noaznpoHmraLjgIIiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJ6SW5kZXgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlkIzlsYLlhoXnmoTlj6DmlL7mrKHluo/vvIjmuLLmn5PmjpLluo/plK7vvIzmoLzlvI/ph4zmsqHmnInpq5jluqbor63kuYnvvInjgIJcblxuKirlroPmmK/ni6znq4vlrZfmrrXvvIzkuI3nlLEgaWQg5o6o5a+8KirvvJozLjAg6YeM5pyq6K6+572u5pe25YaZ55uY5Li6ICoqLTEqKu+8iOWGhemDqOWunueOsOWNs1xuYF96SW5kZXggfHwgLTFg77yb55yf5a6e5pWw5o2uIGBcInpJbmRleFwiOi0xYCDlh7rnjrAgNCDljYPkvZnmrKHvvInjgIIqKuS+i+Wklioq77yaYEFUVFJgIC8gYE1FVEFgXG7nmoTpu5jorqTkvZPnm7TmjqXlhpkgYG51bGxg44CCXG5cbuOAjOeUsSBpZCDlsL7pg6jmlbDlrZfmjqjlr7zjgI3mmK8gKioyLjAg55qE6K+t5LmJKirvvIgyLjAg55qEIGBnZXRaSW5kZXhgICsgYGlkUmVnYO+8m+mCo+S4quato+WImeS5n1xu5Yy56YWN5LiN5LqGIDMuMCDnmoTpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi2IGlk77yJ44CCKirkuI3opoHnhaflroPmjqjlr7wgMy4wIOeahOWAvOOAgioqXG5cbuKaoO+4jyAqKlZJQSDmmK/kuKrnibnkvovvvJozLjAg5YaZ55uY5LiN5Lya5Lqn5Ye66K+l6ZSuKirigJTigJTlhpnnm5jnq6/nmoQgc3dpdGNoIOmHjCoq5rKh5pyJKiogekluZGV4IOWIhuaUr1xu77yI6Jm954S25qe95L2N6KGo6YeM5pyJ6K+l5qe95L2N77yJ77yM5Y+W5YC85Li6IGB1bmRlZmluZWRgIOaXtuS8muiiqyBKU09OIOW6j+WIl+WMluaVtOS4quS4ouW8g+OAglxu5L2GKirnnJ/mnLrlrZjph4/ph4zku43og73pgYfliLAgMi4wIOmBl+eVmeeahOW4piBgekluZGV4YCDnmoQgVklBIOihjCoq77yI5qC35pysIDE1NDU1IOadoSBWSUEg5LitXG4xMDQwNCDmnaHovb3ojbflkKvor6XplK7vvIzlhbblgLzmgbDlpb3nrYnkuo4gaWQg5bC+6YOo55qE5pWw5a2X4oCU4oCU5q2j5piv5LiK6Z2i6K+055qE44CMMi4wIOivreS5ieOAje+8ieOAglxuKiror7vnm5jml7bkuI3opoHlgYforr7lroPkuI3lrZjlnKjjgIIqKiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdLAogICAgICAiZGVmYXVsdCI6IC0xCiAgICB9LAogICAgInBhcnRpdGlvbklkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5omA5bGe5YiG5Yy657yW5Y+377yM5Li6bnVsbOihqOekuuaXoOWIhuWMuu+8mioq5YC85pivIGBQQVJUSVRJT05gIOihjOeahOWkluWjsyBgaWRgKirvvIjlm77lhYMgaWTvvIzkuI3mmK8gdXVpZO+8iSIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgInNoZWxsVHlwZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWkluWjs+exu+Wei+OAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJlbnVtIjogWwogICAgICAgICJEUkFXRVIiLAogICAgICAgICJUJkIiCiAgICAgIF0sCiAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICJEUkFXRVIiOiAi5o6o55uWIiwKICAgICAgICAiVCZCIjogIuS4iuS4i+WjsyIKICAgICAgfQogICAgfSwKICAgICJzaGVsbEhlaWdodCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWkluWjs+mrmOW6pu+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAicGNiSGVpZ2h0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAiUENCIOmrmOW6pu+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAic3Ryb2tlV2lkdGgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnur/lrr3vvIjlvIPnlKjvvInvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgInBhdGgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICIzRCDlpJblo7PlpJbova7lu5PvvIgqKuWkjeadguWkmui+ueW9oioq77yM5Y2zIGBUUGNiQ29tcGxleFBvbHlnb25g77yJ77ya5aSW5bGC5pWw57uE55qE5q+P5Liq5YWD57Sg5piv5LiA5p2h5a2Q6Lev5b6E77yMXG7mr4/kuKrlhYPntKDmnKzouqvlj4jmmK/kuIDkuKrljZXlpJrovrnlvaLvvIhgVFBjYlNpbmdsZVBvbHlnb25g77yJ44CCXG5cbuivu+azleS4uiAqKuOAkOWklui9ruW7kyArIOWGhea0nuOAkSoq77yM5LiUKirlj6rlj5bpppbkuKrlrZDot6/lvoQqKlxu77yI6Kej56CB5Zmo55qEIGBmaW5pc2goKWAg5Lya5omn6KGMIGBwYXRoID0gcGF0aFswXWDvvIzlkI7nu63lhoXmtJ7lvZPliY3kuI3kvJrooqvkvb/nlKjvvInjgIIiLAogICAgICAidHlwZSI6ICJhcnJheSIKICAgIH0sCiAgICAidGhpY2tuZXNzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5aSW5aOz5Y6a5bqm77yIbWls77yJIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJkaXJlY3Rpb24iOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmjqjnm5YgLSDmjqjnm5bmlrnlkJHjgIJcbmBZX0FYSVNfUE9TSVRJVkVgIFnovbTmraPlkJHjgIFgWV9BWElTX05FR0FUSVZFYCBZ6L206LSf5ZCR44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIlhfQVhJU19QT1NJVElWRSIsCiAgICAgICAgIlhfQVhJU19ORUdBVElWRSIsCiAgICAgICAgIllfQVhJU19QT1NJVElWRSIsCiAgICAgICAgIllfQVhJU19ORUdBVElWRSIKICAgICAgXSwKICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgIlhfQVhJU19QT1NJVElWRSI6ICJY6L205q2j5ZCRIiwKICAgICAgICAiWF9BWElTX05FR0FUSVZFIjogIljovbTotJ/lkJEiLAogICAgICAgICJZX0FYSVNfUE9TSVRJVkUiOiAiWei9tOato+WQkSIsCiAgICAgICAgIllfQVhJU19ORUdBVElWRSI6ICJZ6L206LSf5ZCRIgogICAgICB9CiAgICB9LAogICAgImJvdHRvbUhlaWdodCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS4iuS4i+WjsyAtIOS4i+Wjs+mrmOW6pu+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAidG9wSW5uZXJIZWlnaHQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLkuIrkuIvlo7MgLSDkuIrlo7PlhoXlo4Hpq5jluqbvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgImJvdHRvbUlubmVySGVpZ2h0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5LiK5LiL5aOzIC0g5LiL5aOz5YaF5aOB6auY5bqm77yIbWls77yJIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgImdyb3VwSWQiLAogICAgImxvY2tlZCIsCiAgICAiekluZGV4IiwKICAgICJzaGVsbFR5cGUiLAogICAgInNoZWxsSGVpZ2h0IiwKICAgICJwY2JIZWlnaHQiLAogICAgInN0cm9rZVdpZHRoIiwKICAgICJwYXRoIiwKICAgICJ0aGlja25lc3MiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi5aSW5aOzXG5cbjNEIOWkluWjs+Wfn+mHjOeahCoq5aSW5aOz6L2u5buTKirvvIzkuIDooYzkuIDmnaHvvIhgdHlwZTpcIlNIRUxMXCJg77yJ77ya5Li66L+Z5Z2XIFBDQiDmj4/ov7DkuIDkuKrog73nlJ/miJBcbuWHuuadpeeahCoq56uL5L2T5aSW5aOzKirvvIznlKjkuo4gM0Qg6aKE6KeI5LiO5aSW5aOz5LiL5Y2V44CCXG5cbmBzaGVsbFR5cGVgIOWIhioq5o6o55uWKirkuI4qKuS4iuS4i+Wjsyoq5Lik57G777yM5Lik6ICF55So5Yiw55qE6ZmE5Yqg5a2X5q615LiN5ZCM77ya5o6o55uW55SoIGBkaXJlY3Rpb25gXG7vvIjmjqjnm5bmlrnlkJHvvInvvIzkuIrkuIvlo7PnlKggYGJvdHRvbUhlaWdodGAgLyBgdG9wSW5uZXJIZWlnaHRgIC8gYGJvdHRvbUlubmVySGVpZ2h0YOOAglxuXG7imqDvuI8g5a6DKirkuI3lsZ7kuo7ku7vkvZXkuIDlsYIqKu+8iOacrOexu+Wei+WOu+aOieS6hiBgbGF5ZXJJZGDvvInvvJvlpJblo7PnmoTlubPpnaLova7lu5PnlLEgYHBhdGhgIOe7meWHuuOAglxuXG5pZCDnlLHnvJbovpHlmajnlJ/miJDvvIjpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277yJ77yM5b2i5oCB6KeBIGBURWxlbWVudElkYOOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "groupId": {
+      "description": "分组编号：相同值的图元属于同一组；**未分组时的取值见下**。\n\n⚠️ **未分组写的是数字 `0`**（不是字符串 `\"0\"`）——真实数据里 `\"groupId\":0` 出现\n5 千余次，而 `\"groupId\":\"0\"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。\n成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。\n\n⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的\n消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的\n`\"groupId\":\"0\"` 也是同一问题，同理按“说明为准”处理。",
+      "type": "string"
+    },
+    "locked": {
+      "description": "是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。\n实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选\n「解锁并继续」，所以不是硬禁止。",
+      "type": "boolean"
+    },
+    "zIndex": {
+      "description": "同层内的叠放次序（渲染排序键，格式里没有高度语义）。\n\n**它是独立字段，不由 id 推导**：3.0 里未设置时写盘为 **-1**（内部实现即\n`_zIndex || -1`；真实数据 `\"zIndex\":-1` 出现 4 千余次）。**例外**：`ATTR` / `META`\n的默认体直接写 `null`。\n\n「由 id 尾部数字推导」是 **2.0 的语义**（2.0 的 `getZIndex` + `idReg`；那个正则也\n匹配不了 3.0 的随机 16 位十六进制 id）。**不要照它推导 3.0 的值。**\n\n⚠️ **VIA 是个特例：3.0 写盘不会产出该键**——写盘端的 switch 里**没有** zIndex 分支\n（虽然槽位表里有该槽位），取值为 `undefined` 时会被 JSON 序列化整个丢弃。\n但**真机存量里仍能遇到 2.0 遗留的带 `zIndex` 的 VIA 行**（样本 15455 条 VIA 中\n10404 条载荷含该键，其值恰好等于 id 尾部的数字——正是上面说的「2.0 语义」）。\n**读盘时不要假设它不存在。**",
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": -1
+    },
+    "partitionId": {
+      "description": "所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid）",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "shellType": {
+      "description": "外壳类型。",
+      "type": "string",
+      "enum": [
+        "DRAWER",
+        "T&B"
+      ],
+      "enumDescriptions": {
+        "DRAWER": "推盖",
+        "T&B": "上下壳"
+      }
+    },
+    "shellHeight": {
+      "description": "外壳高度（mil）",
+      "type": "number"
+    },
+    "pcbHeight": {
+      "description": "PCB 高度（mil）",
+      "type": "number"
+    },
+    "strokeWidth": {
+      "description": "线宽（弃用）（mil）",
+      "type": "number"
+    },
+    "path": {
+      "description": "3D 外壳外轮廓（**复杂多边形**，即 `TPcbComplexPolygon`）：外层数组的每个元素是一条子路径，\n每个元素本身又是一个单多边形（`TPcbSinglePolygon`）。\n\n读法为 **【外轮廓 + 内洞】**，且**只取首个子路径**\n（解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。",
+      "type": "array"
+    },
+    "thickness": {
+      "description": "外壳厚度（mil）",
+      "type": "number"
+    },
+    "direction": {
+      "description": "推盖 - 推盖方向。\n`Y_AXIS_POSITIVE` Y轴正向、`Y_AXIS_NEGATIVE` Y轴负向。",
+      "type": "string",
+      "enum": [
+        "X_AXIS_POSITIVE",
+        "X_AXIS_NEGATIVE",
+        "Y_AXIS_POSITIVE",
+        "Y_AXIS_NEGATIVE"
+      ],
+      "enumDescriptions": {
+        "X_AXIS_POSITIVE": "X轴正向",
+        "X_AXIS_NEGATIVE": "X轴负向",
+        "Y_AXIS_POSITIVE": "Y轴正向",
+        "Y_AXIS_NEGATIVE": "Y轴负向"
+      }
+    },
+    "bottomHeight": {
+      "description": "上下壳 - 下壳高度（mil）",
+      "type": "number"
+    },
+    "topInnerHeight": {
+      "description": "上下壳 - 上壳内壁高度（mil）",
+      "type": "number"
+    },
+    "bottomInnerHeight": {
+      "description": "上下壳 - 下壳内壁高度（mil）",
+      "type": "number"
+    }
+  },
+  "required": [
+    "groupId",
+    "locked",
+    "zIndex",
+    "shellType",
+    "shellHeight",
+    "pcbHeight",
+    "strokeWidth",
+    "path",
+    "thickness"
+  ],
+  "description": "外壳\n\n3D 外壳域里的**外壳轮廓**，一行一条（`type:\"SHELL\"`）：为这块 PCB 描述一个能生成\n出来的**立体外壳**，用于 3D 预览与外壳下单。\n\n`shellType` 分**推盖**与**上下壳**两类，两者用到的附加字段不同：推盖用 `direction`\n（推盖方向），上下壳用 `bottomHeight` / `topInnerHeight` / `bottomInnerHeight`。\n\n⚠️ 它**不属于任何一层**（本类型去掉了 `layerId`）；外壳的平面轮廓由 `path` 给出。\n\nid 由编辑器生成（随机 16 位十六进制），形态见 `TElementId`。"
+}

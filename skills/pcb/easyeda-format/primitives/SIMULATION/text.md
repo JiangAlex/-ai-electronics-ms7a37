@@ -1,1 +1,82 @@
-IyBUU2NoVGV4dAoKPiDov5Tlm54gW1NJTVVMQVRJT04g5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKCiMjIOWumuS5iQoK5paH5pysCgoqKuWOn+eQhuWbvuaXj+mHjOeahOS4gOauteeUu+W4g+aWh+Wtlyoq77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6IlRFWFQiYO+8ie+8muWbvuS4iuWGmeeahOivtOaYjiAvIOazqOmHiu+8jArlj6rmjInoh6rlt7HnmoTlnZDmoIfkuI7lrZfkvZPmoLflvI/nu5jliLbvvIwqKuS4jeaMguWuv+S4uyoq77yI6L+Z5LiA54K55LiO5Zmo5Lu25bGe5oCnIFtUU2NoQXR0cl0oLi9hdHRyLm1kKSDkuI3lkIzvvInjgIIKCuagt+W8j+adpeiHqiBgVEZvbnRTdHlsZWDvvJvmlofmnKzplJrlnKggYHhgIC8gYHlgIOS4iu+8jGByb3RhdGlvbmAg5pivKirnu5Xor6XngrnpgIbml7bpkogqKueahOinkuW6puOAggpgdmVyc2lvbmAg5Li6IGAnMi4wJ2Ag6KGo56S66L+Z5p2h5pWw5o2u55SxIDIuMCDovazmjaLogIzmnaXigJTigJTkuKTniYjnmoQqKuaWh+acrOWOn+eCueino+aekOS4jeS4gOiHtCoq77yM6Z2g5a6D5Yy65YiG44CCCgrimqDvuI8g5pys57G75Z6L5Lmf5pivIENJUkNMRSAvIFJFQ1QgLyBFTExJUFNFIOWGheW1jCBgdGV4dGAg5a2X5q6155qE5p2l5rqQ77yM5L2GKirnm5jkuIrlhoXltYznmoTpgqPku73mmK/nvKnlh4/lvaLmgIEqKu+8mgpgYWxpZ25gIOS4jiBgZ3JvdXBJZGAgLyBgbG9ja2VkYCAvIGB6SW5kZXhgIOaBkuS4uiBgbnVsbGDvvIzlj6blpJrkuIDkuKrmnKznsbvlnosqKuayoeacieaUtuW9lSoq55qECmBsaW5lSGVpZ2h0YO+8iOihjOmrmOWAjeaVsO+8jGBudWxsYCA9IOS4u+mimOm7mOiupO+8ieKAlOKAlOmCo+aYr+acieaEj+S/neeVmeeahOaJqeWxleWtl+aute+8jOino+eggeerr+S8muivu+OAggoK4pqg77iPICoqYHZhbHVlYCDkuLrnqbrkuLLml7bor7vnm5jkvJrooqvmlbTmnaHkuKLlvIMqKu+8iOino+eggeS+p+WIpCBgIXZhbHVlYCDljbPpnZ7ms5XvvIzpnZnpu5jot7Pov4fvvInigJTigJTkuI3pnIDopoHnmoTmloflrZfor7fnm7TmjqXkuI3lhpnor6XorrDlvZXjgIIKCuacrOihjOeahCBgaWRgIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbvvInvvIzlm77lhYMgaWQg55qE5Yeg57G75b2i5oCB5LiO5Yik5Yir6KeBIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGdyb3VwSWQgfCBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCkgfCAgfCAtIHwg5YiG57uE57yW5Y+377ybKirkuKTnp43jgIzmnKrmiJDnu4TjgI3lvaLmgIHpg73ooajnpLrmnKrmiJDnu4QqKu+8miAtICoqMy4wIOWGmeebmOaXtuivpemUruagueacrOS4jeWtmOWcqCoq77ya5YaZ5YWl56uv5Y+WIGBtb2RlbC5jb21iaW5hdGlvbj8uaWRg77yM5pyq5oiQ57uE5Y2zIGB1bmRlZmluZWRg77yMIOe7jyBgSlNPTi5zdHJpbmdpZnlgIOWQjuaVtOmUruiiq+S4ouW8g++8jOa2iOi0ueaWuemhuyoq5oyJ5Y+v6YCJ6ZSu5aSE55CGKirvvJsgLSAqKmAiImAg5Y+q5Ye6546w5ZyoIDIuMCDov4Hnp7vmlbDmja7ph4wqKu+8iDIuMCDihpIgMy4wIOi9rOaNouiFv+WOn+agt+W4puedgOWug++8ieOAgiDih5Ig57G75Z6L5LiK5qCH5Li6Kirlj6/pgIkqKu+8iGBncm91cElkPzpg77yJ77yM5LiO5YaZ55uY56uv44CM5pyq5oiQ57uE5LiN5Lqn5Ye66K+l6ZSu44CN5LiA6Ie044CCIHwKfCB6SW5kZXggfCBgbnVtYmVyIFx8IG51bGxgIHwg4pyTIHwgLSB8IOWQjOWxguWGheeahOWPoOaUvuasoeW6j++8mua4suafk+aOkuW6j+mUru+8jOaVsOWAvOi2iuWwj+i2iumdoOS4i++8iOagvOW8j+mHjOayoeaciemrmOW6puivreS5ie+8iSB8CnwgcGFydElkIHwgW1RQYXJ0SWRdKC4uL1JFRkVSRU5DRS90LXBhcnQtaWQubWQpIHwgIHwgLSB8IOaJgOWxnumDqOS7tue8luWPt++8iCoq5Y+v6YCJKirvvIznnJ/mnLrlrZjlnKjmlbTplK7nvLrlpLHnmoQgQ09NUE9ORU5U77yJ77yaICoq56ym5Y+36aG1KirkuIrooajnpLroh6rouqvlvZLlsZ7kuo7lk6rkuKrpg6jku7bvvIwqKuWbvumhtSoq55qE5YWD5Lu25YiZ5oyH5ZCR5a6DKirlhbPogZTnmoTnrKblj7fmlofmoaMqKumHjOeahOmDqOS7tuOAgiDlj5blgLzljbPnm67moIcgYFBBUlRgIOihjOeahCBgaWRg77yIYFBBUlRgIOihjOWPquWtmOWcqOS6jiBTWU1CT0wg5paH5qGj77yM6KeBIFtUUGFydF0oLi9wYXJ0Lm1kKe+8ieOAgiB8CnwgeUF4aXNEaXJlY3Rpb24gfCBbVFlBeGlzRGlyZWN0aW9uXSguLi9SRUZFUkVOQ0UvdHktYXhpcy1kaXJlY3Rpb24ubWQpIHwgIHwgLSB8IFkg6L205pa55ZCR5qCH6K6w77yaKirku4UgZXByajMg5pys5Zyw5paH5Lu25qC85byP5Lya5bimKirvvIzor7vnm5jml7booqvliaXnprvjgIIg5Y+W5YC877yaYHVwYCA9ICoq56yb5Y2h5bCU5Z2Q5qCH57O777yIWSDlkJHkuIrvvIkqKu+8jOacrOihjOWdkOagh+W3suaMieWug+WGmeWHuu+8iOacrOWcsOaWh+S7tuWbuuWumueUqOWug++8ie+8jGBkb3duYCA9ICoq5bGP5bmV5Z2Q5qCH57O777yIWSDlkJHkuIvvvIkqKu+8iOe8lui+keWZqOWGhemDqOS4juS6keerr+eahOW4uOaAge+8iSDigJTigJQqKuWtl+autee8uuWkseetieS7t+S6juWugyoq77yM5Lik6ICF5piv5ZCM5LiA5Lu25LqL77yb5Lik5aWX5Z2Q5qCH57O75LiL5ZCM5LiA5Liq5b2i54q255qEIHkgKirkupLkuLrnm7jlj43mlbAqKuOAguWujOaVtOivreS5ieingSBbVFlBeGlzRGlyZWN0aW9uXSguLi9SRUZFUkVOQ0UvdHktYXhpcy1kaXJlY3Rpb24ubWQp44CCIOKaoO+4jyDmnKzln7rnsbvooqvlpJrkuKrlm77lhYPnu6fmib/vvIwqKuWQhOiHquiiq+e/u+i9rOeahOWtl+auteS4jeWQjCoq4oCU4oCU5a6M5pW05a+554Wn6KGo6KeBIFtUWUF4aXNEaXJlY3Rpb25dKC4uL1JFRkVSRU5DRS90eS1heGlzLWRpcmVjdGlvbi5tZCnjgIIg5pys5Z+657G755u05o6l6KaG55uW55qE77yaYEFUVFJgL2BURVhUYC9gUElOYC9gQ09NUE9ORU5UYCDnv7sgYHlg77ybYE9CSmAvYFRBQkxFYCDnv7sgYHN0YXJ0WWDvvJsgYEFSQ2Ag57+7IGBzdGFydFlgL2ByZWZlcllgL2BlbmRZYO+8m2BDSVJDTEVgL2BFTExJUFNFYCDnv7sgYGNlbnRlcllgICsg5YaF5bWMIGB0ZXh0Lnlg77ybIGBSRUNUYCDnv7sgYGRvdFkxYC9gZG90WTJgICsgYHRleHQueWDvvJtgTUFTS19SRUdJT05gIOe/uyBgZG90WTFgL2Bkb3RZMmDvvJtgUE9MWWAg57+7IGBwb2ludHNgIOWQhOmhueeahCBgeWDvvJtgQkVaSUVSYCDnv7sgYGNvbnRyb2xzYCDnmoTlpYfmlbDkuIvmoIfjgIIgYHJvdGF0aW9uYCAvIGBpc01pcnJvcmAgLyBgekluZGV4YCDkuI7miYDmnInluYXlgLzlrZfmrrUqKuS4jee/uyoq44CCIHwKfCBsb2NrZWQgfCBgYm9vbGVhbmAgfCAgfCAtIHwg5piv5ZCm6ZSB5a6a44CC5a2Y6YeP55yf5a6e5a+85Ye66YeM6K+l6ZSu57O757uf5oCn57y65aSx77yM5pWF5pys57G75Z6L5qCH5Li65Y+v6YCJ77yI5YW25L2Z5a2X5q615Y+j5b6E5ZCMIGBUU2NoQmFzZS5sb2NrZWRg77yJ44CCIHwKfCB4IHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5paH5pys5Z2Q5qCHIFjvvIgwLjAxIGluY2jvvIkgfAp8IHkgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmlofmnKzlnZDmoIcgWe+8iDAuMDEgaW5jaO+8iSB8Cnwgcm90YXRpb24gfCBgbnVtYmVyYCB8IOKckyB8IG1pbjogMCwgbWF4OiAzNjAgfCDml4vovazop5LluqbvvIjop5LluqbliLbvvIwqKumAhuaXtumSiOS4uuatoyoq77yJ77yM57uVIOaWh+acrOWdkOaghyDml4vovawg5rOo5oSP77ya5pys5a2X5q615ZyoIFJFQ1QgLyBFTExJUFNFIOS4iuaYryoq5Zu+5b2i5peL6L2s6KeS55qE5a6e6ZmF6L295L2TKirigJTigJTov5nkuKTkuKrnsbvlnovnmoQg6aG25bGCIGByb3RhdGlvbmAg5bey5bqf5byD77yI5YaZ55uY5oGSIDDvvInvvIzml4vovazlgLzlhpnlnKjov5nph4zvvJtDSVJDTEUg5rKh5pyJ6aG25bGCIHJvdGF0aW9uIOWtl+aute+8jOaXi+i9rOinkuWQjOagt+eUsei/memHjOaJv+i9veOAgiB8CnwgdmFsdWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmlofmnKzlhoXlrrnvvJrku7vmhI/lrZfnrKYgfAp8IHZlcnNpb24gfCBgJzIuMCdgIHwgIHwgLSB8IOihqOekuuadpeiHqiAyLjAg54mI5pysIHwKfCBjb2xvciB8IGBzdHJpbmcgXHwgbnVsbGAgfCDinJMgfCAtIHwg5a2X5L2T6aKc6Imy77yaYCIjUlJHR0JCImAg5Y2B5YWt6L+b5Yi26Imy5YC877ybbnVsbCDooajnpLrph4fnlKjkuLvpopjpu5jorqToibIgfAp8IGZpbGxDb2xvciB8IGBzdHJpbmcgXHwgbnVsbGAgfCDinJMgfCAtIHwg5a2X5L2T6IOM5pmv6Imy77yaYCIjUlJHR0JCImAg5Y2B5YWt6L+b5Yi26Imy5YC877ybbnVsbCDooajnpLrml6Dog4zmma8gLyDph4fnlKjkuLvpopjpu5jorqQg4pqg77iPICoq6K+t5LmJ6ZqP5a6/5Li76ICM5Y+YKirvvJrlj6rmnIkgKipUQUJMRSDljZXlhYPmoLwqKuS4iueahOWug+aJjeaYr+ecn+ato+eahOiDjOaZr+iJsu+8myDlnKggVEVYVCAvIEFUVFIg5LiK5a6D5LiOIGBjb2xvcmAg5ZCM5rqQ77yI5ZCM5LiA5Liq6aKc6Imy5a2X5q6177yJ77yM5LiUKirop6PnoIHnq6/moLnmnKzkuI3or7vlroMqKiDvvIjlj6ror7sgYGNvbG9yYO+8ie+8jOS4jeimgeaKiuWug+W9k+eLrOeri+Wtl+auteS+nei1luOAgiB8CnwgZm9udEZhbWlseSB8IGBzdHJpbmcgXHwgbnVsbGAgfCDinJMgfCAtIHwg5a2X5L2T5ZCN56ewIHwKfCBmb250U2l6ZSB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCAtIHwg5a2X5L2T5aSn5bCP77yM5LiO5Z2Q5qCH562J5Y2V5L2N55u45ZCMIHwKfCBzdHJpa2VvdXQgfCBgYm9vbGVhbiBcfCBudWxsYCB8IOKckyB8IC0gfCDmmK/lkKbliqDliKDpmaTnur8gfAp8IHVuZGVybGluZSB8IGBib29sZWFuIFx8IG51bGxgIHwg4pyTIHwgLSB8IOaYr+WQpuWKoOS4i+WIkue6vyB8CnwgaXRhbGljIHwgYGJvb2xlYW4gXHwgbnVsbGAgfCDinJMgfCAtIHwg5piv5ZCm5pac5L2TIHwKfCBmb250V2VpZ2h0IHwgYGJvb2xlYW4gXHwgbnVsbGAgfCDinJMgfCAtIHwg5piv5ZCm5Yqg57KXIHwKfCBhbGlnbiB8IFtFQWxpZ25dKC4uL1JFRkVSRU5DRS9lLWFsaWduLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpMRUZUX0JPVFRPTe+8iOW3puW6le+8ieOAgUNFTlRFUl9CT1RUT03vvIjkuK3lupXvvInjgIFSSUdIVF9CT1RUT03vvIjlj7PlupXvvInjgIFMRUZUX01JRERMRe+8iOW3puS4re+8ieOAgUNFTlRFUl9NSURETEXvvIjkuK3kuK3vvInjgIFSSUdIVF9NSURETEXvvIjlj7PkuK3vvInjgIFMRUZUX1RPUO+8iOW3pumhtu+8ieOAgUNFTlRFUl9UT1DvvIjkuK3pobbvvInjgIFSSUdIVF9UT1DvvIjlj7PpobbvvIkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3Qtc2NoLXRleHQuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB6SW5kZXhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgeGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvdGF0aW9uYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHZhbHVlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGNvbG9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZpbGxDb2xvcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBmb250RmFtaWx5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZvbnRTaXplYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0cmlrZW91dGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB1bmRlcmxpbmVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgaXRhbGljYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZvbnRXZWlnaHRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgYWxpZ25gOiDlv4XpnIDlrZfmrrUgfAp8IGVudW0gfCBFUlJPUiB8IGB5QXhpc0RpcmVjdGlvbmA6IOWFgeiuuOWAvDogdXAsIGRvd24gfAp8IG1pbmltdW0gfCBFUlJPUiB8IGByb3RhdGlvbmA6IOacgOWwj+WAvDogMCB8CnwgbWF4aW11bSB8IEVSUk9SIHwgYHJvdGF0aW9uYDog5pyA5aSn5YC8OiAzNjAgfAp8IGVudW0gfCBFUlJPUiB8IGB2ZXJzaW9uYDog5YWB6K645YC8OiAyLjAgfAp8IGVudW0gfCBFUlJPUiB8IGBhbGlnbmA6IOWFgeiuuOWAvDogTEVGVF9CT1RUT00sIENFTlRFUl9CT1RUT00sIFJJR0hUX0JPVFRPTSwgTEVGVF9NSURETEUsIENFTlRFUl9NSURETEUsIFJJR0hUX01JRERMRSwgTEVGVF9UT1AsIENFTlRFUl9UT1AsIFJJR0hUX1RPUCB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9TSU1VTEFUSU9OL3Qtc2NoLXRleHQubWQpCgo=
+# TSchText
+
+> 返回 [SIMULATION 图元索引](../../documents/SIMULATION.md)
+
+## 定义
+
+文本
+
+**原理图族里的一段画布文字**，一行一条（`type:"TEXT"`）：图上写的说明 / 注释，
+只按自己的坐标与字体样式绘制，**不挂宿主**（这一点与器件属性 [TSchAttr](./attr.md) 不同）。
+
+样式来自 `TFontStyle`；文本锚在 `x` / `y` 上，`rotation` 是**绕该点逆时针**的角度。
+`version` 为 `'2.0'` 表示这条数据由 2.0 转换而来——两版的**文本原点解析不一致**，靠它区分。
+
+⚠️ 本类型也是 CIRCLE / RECT / ELLIPSE 内嵌 `text` 字段的来源，但**盘上内嵌的那份是缩减形态**：
+`align` 与 `groupId` / `locked` / `zIndex` 恒为 `null`，另多一个本类型**没有收录**的
+`lineHeight`（行高倍数，`null` = 主题默认）——那是有意保留的扩展字段，解码端会读。
+
+⚠️ **`value` 为空串时读盘会被整条丢弃**（解码侧判 `!value` 即非法，静默跳过）——不需要的文字请直接不写该记录。
+
+本行的 `id` 由编辑器生成（随机 16 位小写十六进制），图元 id 的几类形态与判别见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) |  | - | 分组编号；**两种「未成组」形态都表示未成组**： - **3.0 写盘时该键根本不存在**：写入端取 `model.combination?.id`，未成组即 `undefined`， 经 `JSON.stringify` 后整键被丢弃，消费方须**按可选键处理**； - **`""` 只出现在 2.0 迁移数据里**（2.0 → 3.0 转换腿原样带着它）。 ⇒ 类型上标为**可选**（`groupId?:`），与写盘端「未成组不产出该键」一致。 |
+| zIndex | `number \| null` | ✓ | - | 同层内的叠放次序：渲染排序键，数值越小越靠下（格式里没有高度语义） |
+| partId | [TPartId](../REFERENCE/t-part-id.md) |  | - | 所属部件编号（**可选**，真机存在整键缺失的 COMPONENT）： **符号页**上表示自身归属于哪个部件，**图页**的元件则指向它**关联的符号文档**里的部件。 取值即目标 `PART` 行的 `id`（`PART` 行只存在于 SYMBOL 文档，见 [TPart](./part.md)）。 |
+| yAxisDirection | [TYAxisDirection](../REFERENCE/ty-axis-direction.md) |  | - | Y 轴方向标记：**仅 eprj3 本地文件格式会带**，读盘时被剥离。 取值：`up` = **笛卡尔坐标系（Y 向上）**，本行坐标已按它写出（本地文件固定用它），`down` = **屏幕坐标系（Y 向下）**（编辑器内部与云端的常态） ——**字段缺失等价于它**，两者是同一件事；两套坐标系下同一个形状的 y **互为相反数**。完整语义见 [TYAxisDirection](../REFERENCE/ty-axis-direction.md)。 ⚠️ 本基类被多个图元继承，**各自被翻转的字段不同**——完整对照表见 [TYAxisDirection](../REFERENCE/ty-axis-direction.md)。 本基类直接覆盖的：`ATTR`/`TEXT`/`PIN`/`COMPONENT` 翻 `y`；`OBJ`/`TABLE` 翻 `startY`； `ARC` 翻 `startY`/`referY`/`endY`；`CIRCLE`/`ELLIPSE` 翻 `centerY` + 内嵌 `text.y`； `RECT` 翻 `dotY1`/`dotY2` + `text.y`；`MASK_REGION` 翻 `dotY1`/`dotY2`；`POLY` 翻 `points` 各项的 `y`；`BEZIER` 翻 `controls` 的奇数下标。 `rotation` / `isMirror` / `zIndex` 与所有幅值字段**不翻**。 |
+| locked | `boolean` |  | - | 是否锁定。存量真实导出里该键系统性缺失，故本类型标为可选（其余字段口径同 `TSchBase.locked`）。 |
+| x | `number` | ✓ | - | 文本坐标 X（0.01 inch） |
+| y | `number` | ✓ | - | 文本坐标 Y（0.01 inch） |
+| rotation | `number` | ✓ | min: 0, max: 360 | 旋转角度（角度制，**逆时针为正**），绕 文本坐标 旋转 注意：本字段在 RECT / ELLIPSE 上是**图形旋转角的实际载体**——这两个类型的 顶层 `rotation` 已废弃（写盘恒 0），旋转值写在这里；CIRCLE 没有顶层 rotation 字段，旋转角同样由这里承载。 |
+| value | `string` | ✓ | - | 文本内容：任意字符 |
+| version | `'2.0'` |  | - | 表示来自 2.0 版本 |
+| color | `string \| null` | ✓ | - | 字体颜色：`"#RRGGBB"` 十六进制色值；null 表示采用主题默认色 |
+| fillColor | `string \| null` | ✓ | - | 字体背景色：`"#RRGGBB"` 十六进制色值；null 表示无背景 / 采用主题默认 ⚠️ **语义随宿主而变**：只有 **TABLE 单元格**上的它才是真正的背景色； 在 TEXT / ATTR 上它与 `color` 同源（同一个颜色字段），且**解码端根本不读它** （只读 `color`），不要把它当独立字段依赖。 |
+| fontFamily | `string \| null` | ✓ | - | 字体名称 |
+| fontSize | `number \| null` | ✓ | - | 字体大小，与坐标等单位相同 |
+| strikeout | `boolean \| null` | ✓ | - | 是否加删除线 |
+| underline | `boolean \| null` | ✓ | - | 是否加下划线 |
+| italic | `boolean \| null` | ✓ | - | 是否斜体 |
+| fontWeight | `boolean \| null` | ✓ | - | 是否加粗 |
+| align | [EAlign](../REFERENCE/e-align.md) | ✓ | - | 取值范围：LEFT_BOTTOM（左底）、CENTER_BOTTOM（中底）、RIGHT_BOTTOM（右底）、LEFT_MIDDLE（左中）、CENTER_MIDDLE（中中）、RIGHT_MIDDLE（右中）、LEFT_TOP（左顶）、CENTER_TOP（中顶）、RIGHT_TOP（右顶） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-sch-text.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `x`: 必需字段 |
+| required | ERROR | `y`: 必需字段 |
+| required | ERROR | `rotation`: 必需字段 |
+| required | ERROR | `value`: 必需字段 |
+| required | ERROR | `color`: 必需字段 |
+| required | ERROR | `fillColor`: 必需字段 |
+| required | ERROR | `fontFamily`: 必需字段 |
+| required | ERROR | `fontSize`: 必需字段 |
+| required | ERROR | `strikeout`: 必需字段 |
+| required | ERROR | `underline`: 必需字段 |
+| required | ERROR | `italic`: 必需字段 |
+| required | ERROR | `fontWeight`: 必需字段 |
+| required | ERROR | `align`: 必需字段 |
+| enum | ERROR | `yAxisDirection`: 允许值: up, down |
+| minimum | ERROR | `rotation`: 最小值: 0 |
+| maximum | ERROR | `rotation`: 最大值: 360 |
+| enum | ERROR | `version`: 允许值: 2.0 |
+| enum | ERROR | `align`: 允许值: LEFT_BOTTOM, CENTER_BOTTOM, RIGHT_BOTTOM, LEFT_MIDDLE, CENTER_MIDDLE, RIGHT_MIDDLE, LEFT_TOP, CENTER_TOP, RIGHT_TOP |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION/t-sch-text.md)
+

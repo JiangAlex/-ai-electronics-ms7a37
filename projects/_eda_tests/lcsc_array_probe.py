@@ -1,1 +1,103 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGFuZGFsb25lIHByb2JlOiBkb2VzIGVkYS5saWJfRGV2aWNlLmdldEJ5TGNzY0lkcyB3b3JrIHdoZW4gZ2l2ZW4gYW4gQVJSQVkgb2YgQyBudW1iZXJzPwoKRG9lcyBub3QgaW1wb3J0IG9yIG1vZGlmeSB0b29scy9zY3JpcHRzL3BhcnRfbG9va3VwLnB5LiBSZWFkLW9ubHk6IG9wZW5zIGEgaGVhZGxlc3MKc2Vzc2lvbiBvbiB0aGUgcnVubmluZyBFYXN5RURBLCBxdWVyaWVzIHRoZSBzeXN0ZW0gbGlicmFyeSwgY2xvc2VzIHRoZSBzZXNzaW9uLgoKVXNhZ2U6CiAgbGNzY19hcnJheV9wcm9iZS5weSBbQ+e8luWPtyAuLi5dICAgICAgICAgICAgIyBkZWZhdWx0OiBDMjg0ODMwNgogIGxjc2NfYXJyYXlfcHJvYmUucHkgLS1zdHJpbmcgQzI4NDgzMDYgICAgICAjIHRoZSBvbGQgc3RyaW5nIGZvcm0sIGZvciBjb21wYXJpc29uCgpPbmx5IHdlbGwtZm9ybWVkIGNvZGVzICheQ1xcZHsxLDl9JCkgYXJlIHNlbnQ6IGEgbWFsZm9ybWVkL3Vua25vd24gY29kZSBtYWRlIGludm9rZQpyZXR1cm4gbm90aGluZyBhdCBhbGwgKDIwMjYtMTItMTkpLCBzbyBpdCBpcyByZWplY3RlZCBoZXJlIGJlZm9yZSByZWFjaGluZyBFYXN5RURBLgoiIiIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkNPREVfUkUgPSByZS5jb21waWxlKHIiXkNcZHsxLDl9JCIpClRJTUVPVVQgPSA2MApFTlYgPSB7Kipvcy5lbnZpcm9uLCAiVE1QRElSIjogIi90bXAifSAgIyBDTEkgZmluZHMgdGhlIG93bmVyJ3Mgc29ja2V0IGluIC90bXAKCkpTX0FSUkFZID0gciIiIgpjb25zdCByID0gYXdhaXQgZWRhLmxpYl9EZXZpY2UuZ2V0QnlMY3NjSWRzKF9fQ0xJX18uYXJncy5jb2Rlcyk7CnJldHVybiB7CiAgaXNBcnJheTogQXJyYXkuaXNBcnJheShyKSwKICBsZW5ndGg6IEFycmF5LmlzQXJyYXkocikgPyByLmxlbmd0aCA6IG51bGwsCiAgaXRlbXM6IChBcnJheS5pc0FycmF5KHIpID8gciA6IFtyXSkubWFwKHggPT4geCA/IHsKICAgIG5hbWU6IHgubmFtZSwKICAgIHN1cHBsaWVyX3BhcnQ6ICh4Lm90aGVyUHJvcGVydHkgfHwge30pWyJTdXBwbGllciBQYXJ0Il0gfHwgbnVsbCwKICAgIG1hbnVmYWN0dXJlcl9wYXJ0OiAoeC5vdGhlclByb3BlcnR5IHx8IHt9KVsiTWFudWZhY3R1cmVyIFBhcnQiXSB8fCBudWxsLAogICAga2V5czogT2JqZWN0LmtleXMoeCkuc2xpY2UoMCwgMTIpLAogIH0gOiBudWxsKSwKfTsKIiIiCgpKU19TVFJJTkcgPSByIiIiCmNvbnN0IHIgPSBhd2FpdCBlZGEubGliX0RldmljZS5nZXRCeUxjc2NJZHMoX19DTElfXy5hcmdzLmNvZGVzWzBdKTsKcmV0dXJuIHIgPyB7IG5hbWU6IHIubmFtZSB9IDogbnVsbDsKIiIiCgoKZGVmIGNsaShhcmdzKToKICAgICIiIlJ1biBlYXN5ZWRhLXBybzsgc3Rkb3V0IHRvIGEgZmlsZSAobm90IGEgcGlwZSksIHN0ZGVyciBrZXB0IGZvciBkaWFnbm9zaXMuIiIiCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGQ6CiAgICAgICAgb3V0LCBlcnIgPSBQYXRoKGQsICJvdXQiKSwgUGF0aChkLCAiZXJyIikKICAgICAgICB3aXRoIG9wZW4ob3V0LCAidyIpIGFzIGZvLCBvcGVuKGVyciwgInciKSBhcyBmZToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcmMgPSBzdWJwcm9jZXNzLnJ1bihbImVhc3llZGEtcHJvIiwgKmFyZ3NdLCBzdGRvdXQ9Zm8sIHN0ZGVycj1mZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD1USU1FT1VULCBzdGFydF9uZXdfc2Vzc2lvbj1UcnVlLCBlbnY9RU5WKS5yZXR1cm5jb2RlCiAgICAgICAgICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgICAgICAgICAgcmV0dXJuIE5vbmUsICJUSU1FT1VUIiwgTm9uZQogICAgICAgIHRleHQsIGV0ZXh0ID0gb3V0LnJlYWRfdGV4dChlcnJvcnM9InJlcGxhY2UiKSwgZXJyLnJlYWRfdGV4dChlcnJvcnM9InJlcGxhY2UiKQogICAgZm9yIGxpbmUgaW4gcmV2ZXJzZWQodGV4dC5zcGxpdGxpbmVzKCkpOgogICAgICAgIGlmIGxpbmUuc3RyaXAoKS5zdGFydHN3aXRoKCJ7Iik6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHJldHVybiBqc29uLmxvYWRzKGxpbmUpLCBldGV4dCwgcmMKICAgICAgICAgICAgZXhjZXB0IGpzb24uSlNPTkRlY29kZUVycm9yOgogICAgICAgICAgICAgICAgcGFzcwogICAgcmV0dXJuIE5vbmUsIGV0ZXh0LCByYwoKCmRlZiBtYWluKCk6CiAgICBhcmd2ID0gc3lzLmFyZ3ZbMTpdCiAgICB1c2Vfc3RyaW5nID0gIi0tc3RyaW5nIiBpbiBhcmd2CiAgICBjb2RlcyA9IFtjLnVwcGVyKCkgZm9yIGMgaW4gYXJndiBpZiBjICE9ICItLXN0cmluZyJdIG9yIFsiQzI4NDgzMDYiXQogICAgYmFkID0gW2MgZm9yIGMgaW4gY29kZXMgaWYgbm90IENPREVfUkUubWF0Y2goYyldCiAgICBpZiBiYWQ6CiAgICAgICAgc3lzLmV4aXQoZiJiYWQgY29kZShzKToge2JhZH0iKQoKICAgIGRvYywgZXRleHQsIHJjID0gY2xpKFsiZG9jdG9yIl0pCiAgICBpZiBub3QgZG9jIG9yIG5vdCBkb2MuZ2V0KCJ2YWx1ZSIsIHt9KS5nZXQoImNvbm5lY3RlZCIpOgogICAgICAgIHN5cy5leGl0KGYiRWFzeUVEQSBlZGl0b3Igbm90IGNvbm5lY3RlZDoge2RvY30ge2V0ZXh0WzoyMDBdfSIpCgogICAgb3BlbmVkLCBldGV4dCwgcmMgPSBjbGkoWyJvcGVuIiwgIi0taGVhZGxlc3MiLCAidHJ1ZSJdKQogICAgaWYgbm90IG9wZW5lZCBvciBub3Qgb3BlbmVkLmdldCgib2siKToKICAgICAgICBzeXMuZXhpdChmIm9wZW4gZmFpbGVkOiB7b3BlbmVkfSB7ZXRleHRbOjMwMF19IikKICAgIHNpZCA9IG9wZW5lZFsidmFsdWUiXVsic2Vzc2lvbklkIl0KICAgIHRyeToKICAgICAgICB3aXRoIHRlbXBmaWxlLk5hbWVkVGVtcG9yYXJ5RmlsZSgidyIsIHN1ZmZpeD0iLmpzIiwgZGVsZXRlPUZhbHNlKSBhcyBmaDoKICAgICAgICAgICAgZmgud3JpdGUoSlNfU1RSSU5HIGlmIHVzZV9zdHJpbmcgZWxzZSBKU19BUlJBWSkKICAgICAgICAgICAganMgPSBmaC5uYW1lCiAgICAgICAgcmVzLCBldGV4dCwgcmMgPSBjbGkoWyJpbnZva2UiLCAiLS1zZXNzaW9uIiwgc2lkLCAiLS10aW1lb3V0Iiwgc3RyKChUSU1FT1VUIC0gNSkgKiAxMDAwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIi0tY29kZS1maWxlIiwganMsICItLWFyZ3MiLCBqc29uLmR1bXBzKHsiY29kZXMiOiBjb2Rlc30pXSkKICAgICAgICBvcy51bmxpbmsoanMpCiAgICBmaW5hbGx5OgogICAgICAgIGNsaShbInNlc3Npb24iLCAiY2xvc2UiLCAiLS1zZXNzaW9uIiwgc2lkLCAiLS1kZXN0cm95IiwgInRydWUiXSkKCiAgICBtb2RlID0gInN0cmluZyIgaWYgdXNlX3N0cmluZyBlbHNlICJhcnJheSIKICAgIGlmIHJlcyBpcyBOb25lOgogICAgICAgIHByaW50KGpzb24uZHVtcHMoeyJtb2RlIjogbW9kZSwgImNvZGVzIjogY29kZXMsICJnb3RfanNvbiI6IEZhbHNlLCAicmMiOiByYywKICAgICAgICAgICAgICAgICAgICAgICAgICAic3RkZXJyX2hlYWQiOiBldGV4dFs6MzAwXX0sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQogICAgICAgIHN5cy5leGl0KDEpCiAgICBwcmludChqc29uLmR1bXBzKHsibW9kZSI6IG1vZGUsICJjb2RlcyI6IGNvZGVzLCAiZ290X2pzb24iOiBUcnVlLCAicmMiOiByYywgInJlc3VsdCI6IHJlc30sCiAgICAgICAgICAgICAgICAgICAgIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQogICAgc3lzLmV4aXQoMCBpZiByZXMuZ2V0KCJvayIpIGVsc2UgMSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Standalone probe: does eda.lib_Device.getByLcscIds work when given an ARRAY of C numbers?
+
+Does not import or modify tools/scripts/part_lookup.py. Read-only: opens a headless
+session on the running EasyEDA, queries the system library, closes the session.
+
+Usage:
+  lcsc_array_probe.py [C编号 ...]            # default: C2848306
+  lcsc_array_probe.py --string C2848306      # the old string form, for comparison
+
+Only well-formed codes (^C\\d{1,9}$) are sent: a malformed/unknown code made invoke
+return nothing at all (2026-12-19), so it is rejected here before reaching EasyEDA.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+CODE_RE = re.compile(r"^C\d{1,9}$")
+TIMEOUT = 60
+ENV = {**os.environ, "TMPDIR": "/tmp"}  # CLI finds the owner's socket in /tmp
+
+JS_ARRAY = r"""
+const r = await eda.lib_Device.getByLcscIds(__CLI__.args.codes);
+return {
+  isArray: Array.isArray(r),
+  length: Array.isArray(r) ? r.length : null,
+  items: (Array.isArray(r) ? r : [r]).map(x => x ? {
+    name: x.name,
+    supplier_part: (x.otherProperty || {})["Supplier Part"] || null,
+    manufacturer_part: (x.otherProperty || {})["Manufacturer Part"] || null,
+    keys: Object.keys(x).slice(0, 12),
+  } : null),
+};
+"""
+
+JS_STRING = r"""
+const r = await eda.lib_Device.getByLcscIds(__CLI__.args.codes[0]);
+return r ? { name: r.name } : null;
+"""
+
+
+def cli(args):
+    """Run easyeda-pro; stdout to a file (not a pipe), stderr kept for diagnosis."""
+    with tempfile.TemporaryDirectory() as d:
+        out, err = Path(d, "out"), Path(d, "err")
+        with open(out, "w") as fo, open(err, "w") as fe:
+            try:
+                rc = subprocess.run(["easyeda-pro", *args], stdout=fo, stderr=fe,
+                                    timeout=TIMEOUT, start_new_session=True, env=ENV).returncode
+            except subprocess.TimeoutExpired:
+                return None, "TIMEOUT", None
+        text, etext = out.read_text(errors="replace"), err.read_text(errors="replace")
+    for line in reversed(text.splitlines()):
+        if line.strip().startswith("{"):
+            try:
+                return json.loads(line), etext, rc
+            except json.JSONDecodeError:
+                pass
+    return None, etext, rc
+
+
+def main():
+    argv = sys.argv[1:]
+    use_string = "--string" in argv
+    codes = [c.upper() for c in argv if c != "--string"] or ["C2848306"]
+    bad = [c for c in codes if not CODE_RE.match(c)]
+    if bad:
+        sys.exit(f"bad code(s): {bad}")
+
+    doc, etext, rc = cli(["doctor"])
+    if not doc or not doc.get("value", {}).get("connected"):
+        sys.exit(f"EasyEDA editor not connected: {doc} {etext[:200]}")
+
+    opened, etext, rc = cli(["open", "--headless", "true"])
+    if not opened or not opened.get("ok"):
+        sys.exit(f"open failed: {opened} {etext[:300]}")
+    sid = opened["value"]["sessionId"]
+    try:
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as fh:
+            fh.write(JS_STRING if use_string else JS_ARRAY)
+            js = fh.name
+        res, etext, rc = cli(["invoke", "--session", sid, "--timeout", str((TIMEOUT - 5) * 1000),
+                              "--code-file", js, "--args", json.dumps({"codes": codes})])
+        os.unlink(js)
+    finally:
+        cli(["session", "close", "--session", sid, "--destroy", "true"])
+
+    mode = "string" if use_string else "array"
+    if res is None:
+        print(json.dumps({"mode": mode, "codes": codes, "got_json": False, "rc": rc,
+                          "stderr_head": etext[:300]}, ensure_ascii=False, indent=2))
+        sys.exit(1)
+    print(json.dumps({"mode": mode, "codes": codes, "got_json": True, "rc": rc, "result": res},
+                     ensure_ascii=False, indent=2))
+    sys.exit(0 if res.get("ok") else 1)
+
+
+if __name__ == "__main__":
+    main()

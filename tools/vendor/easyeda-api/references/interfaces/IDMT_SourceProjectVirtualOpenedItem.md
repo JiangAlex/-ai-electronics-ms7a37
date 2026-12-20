@@ -1,1 +1,115 @@
-IyBJRE1UXF9Tb3VyY2VQcm9qZWN0VmlydHVhbE9wZW5lZEl0ZW0gaW50ZXJmYWNlCgrlt7LomZrmi5/miZPlvIDnmoTlt6XnqIvmnaHnm64KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VQcm9qZWN0VmlydHVhbE9wZW5lZEl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZyaWVuZGx5TmFtZT9dKC4vSURNVF9Tb3VyY2VQcm9qZWN0VmlydHVhbE9wZW5lZEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlt6XnqIvlj4vlpb3lkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lP10oLi9JRE1UX1NvdXJjZVByb2plY3RWaXJ0dWFsT3BlbmVkSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3peeoi+mTvuaOpeWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2plY3RJZF0oLi9JRE1UX1NvdXJjZVByb2plY3RWaXJ0dWFsT3BlbmVkSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZnJpZW5kbHluYW1lCgojIElETVRcX1NvdXJjZVByb2plY3RWaXJ0dWFsT3BlbmVkSXRlbS5mcmllbmRseU5hbWUgcHJvcGVydHkKCuW3peeoi+WPi+WlveWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZyaWVuZGx5TmFtZT86IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJRE1UXF9Tb3VyY2VQcm9qZWN0VmlydHVhbE9wZW5lZEl0ZW0ubmFtZSBwcm9wZXJ0eQoK5bel56iL6ZO+5o6l5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZVByb2plY3RWaXJ0dWFsT3BlbmVkSXRlbS5wcm9qZWN0SWQgcHJvcGVydHkKCuW3peeoiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvamVjdElkOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceProjectVirtualOpenedItem interface
+
+已虚拟打开的工程条目
+
+## Signature
+
+```typescript
+interface IDMT_SourceProjectVirtualOpenedItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[friendlyName?](./IDMT_SourceProjectVirtualOpenedItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 工程友好名称
+
+</td></tr>
+<tr><td>
+
+[name?](./IDMT_SourceProjectVirtualOpenedItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 工程链接名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceProjectVirtualOpenedItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### friendlyname
+
+# IDMT\_SourceProjectVirtualOpenedItem.friendlyName property
+
+工程友好名称
+
+## Signature
+
+```typescript
+friendlyName?: string;
+```
+
+### name
+
+# IDMT\_SourceProjectVirtualOpenedItem.name property
+
+工程链接名称
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### projectid
+
+# IDMT\_SourceProjectVirtualOpenedItem.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

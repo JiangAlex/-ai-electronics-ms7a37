@@ -1,1 +1,62 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ0aXRsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWQjeensCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiRGV2aWNlTmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuW9k+WJjee7keWumueahOWZqOS7tijnm67liY3kuLrnqbrnlKjkuI3kuIop77yMdjQg5paw5aKe44CCXG5cbuS4ieWFg+e7hOeahOWPo+W+hOS4jiBgVE5hbWVTb3VyY2VVdWlkYO+8iGB0eXBlL3B1YmxpYy50c2DvvInkuIDoh7Qg4oCU4oCUXG7pgqPkuKrnsbvlnovmlLbkuI3ov5vmnaXvvIjlroPlnKggZm9ybWF0IOebruW9leS5i+Wklu+8jOiAjCBmb3JtYXQg55uu5b2V5LiN6IO95Y+N5ZCRIGltcG9ydCDlroPjgIHkvJrmiJDnjq/vvInvvIxcbuaVheatpOWkhOWwseWcsOWxleW8gOWQjOS4gOS7veivtOaYjuOAgiIsCiAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJ1dWlkIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIue7keWumueahCB1dWlk77yI5Y+v56m677yJIgogICAgICAgIH0sCiAgICAgICAgIm5hbWUiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5ZCN56ewIgogICAgICAgIH0sCiAgICAgICAgInNvdXJjZSI6IHsKICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLmnaXmupDvvJpgPOadpea6kOadoeebriB1dWlkPnw85p2l5rqQ5bel56iLIHV1aWQ+YO+8jOaIluepuuS4su+8iOW3peeoi+WGheiHquW7uuadoeebru+8ieOAglxuXG7imqDvuI8g56ysIDIg5q615pivKirmnaXmupDlt6XnqIvnmoQgdXVpZCoq77yIMzIg5L2N5Y2B5YWt6L+b5Yi277yJ77yMKirkuI3mmK/ot6/lvoQqKuOAgiIKICAgICAgICB9CiAgICAgIH0KICAgIH0sCiAgICAiRm9vdHByaW50TmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuW9k+WJjee7keWumuaWh+acrOWwgeijhe+8iHV1aWQg5Y+v56m677yJ77yMdjQg5paw5aKe44CC5LiJ5YWD57uE5Y+j5b6E5ZCM5LiKIiwKICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInV1aWQiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi57uR5a6a55qEIHV1aWTvvIjlj6/nqbrvvIkiCiAgICAgICAgfSwKICAgICAgICAibmFtZSI6IHsKICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlkI3np7AiCiAgICAgICAgfSwKICAgICAgICAic291cmNlIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuadpea6kO+8mmA85p2l5rqQ5p2h55uuIHV1aWQ+fDzmnaXmupDlt6XnqIsgdXVpZD5g77yM5oiW56m65Liy77yI5bel56iL5YaF6Ieq5bu65p2h55uu77yJ44CCXG5cbuKaoO+4jyDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIgzMiDkvY3ljYHlha3ov5vliLbvvInvvIwqKuS4jeaYr+i3r+W+hCoq44CCIgogICAgICAgIH0KICAgICAgfQogICAgfSwKICAgICJGb290cHJpbnRzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5aSH6YCJ5bCB6KOF77yMdjQg5paw5aKe44CC5LiJ5YWD57uE5Y+j5b6E5ZCM5LiKIiwKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICJ1dWlkIjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi57uR5a6a55qEIHV1aWTvvIjlj6/nqbrvvIkiCiAgICAgICAgICB9LAogICAgICAgICAgIm5hbWUiOiB7CiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlkI3np7AiCiAgICAgICAgICB9LAogICAgICAgICAgInNvdXJjZSI6IHsKICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogIuadpea6kO+8mmA85p2l5rqQ5p2h55uuIHV1aWQ+fDzmnaXmupDlt6XnqIsgdXVpZD5g77yM5oiW56m65Liy77yI5bel56iL5YaF6Ieq5bu65p2h55uu77yJ44CCXG5cbuKaoO+4jyDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIgzMiDkvY3ljYHlha3ov5vliLbvvInvvIwqKuS4jeaYr+i3r+W+hCoq44CCIgogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgInRpdGxlIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIumDqOS7tlxuXG4qKuacrOihjOeahOWkluWjsyBpZCDlsLHmmK8gYHBhcnRJZGAqKu+8mmBUTVNjaENvbXBvbmVudC5wYXJ0SWRgIOW/hemhu+aMh+WQkeWug++8jFxu55So5LqO5LuO5aSa6YOo5Lu277yI5aSaIFBBUlTvvInnmoTnrKblj7fph4zpgInlh7rlhbfkvZPpg6jku7bjgIJcblxu4pqg77iPICoqUEFSVCDooYzlj6rlrZjlnKjkuo4gU1lNQk9MIOaWh+ahoyoq4oCU4oCU55yf5py6IFNDSCDmlofmoaPph4wqKuS4gOS4qiBQQVJUIOihjOmDveayoeaciSoqXG7vvIjlj6rmnIkgc3ltYm9sLWNvbnNpc3RlbmN5LW1hbmFnZXIg5a6e546w5LqGIGBvblBhcnRg77yJ44CC5omA5Lul6KGo6aG1IENPTVBPTkVOVCDnmoQgYHBhcnRJZGBcbuaMh+WQkeeahOaYr+OAjOWugyBga2V5OlwiU3ltYm9sXCJgIOWxnuaAp+WAvOaJgOagh+ivhueahOmCo+S4qioq56ym5Y+35paH5qGjKirjgI3ph4znmoQgUEFSVCDooYxcbu+8iOagt+acrOmHjCBgXCJTeW1ib2xcImAg4oaSIGA0MTJjYTQ3NzUyYmMwYWY0YO+8jOato+aYr+mCo+S4quWQqyBge1widHlwZVwiOlwiUEFSVFwiLOKApixcImlkXCI6XCItMVwifWBcbueahCBTWU1CT0wg5paH5qGj55qE5paH5qGj5aS0IHV1aWTvvInvvIwqKuS4jeimgeWOu+WbvumhteaWh+aho+mHjOaJvioq44CCXG5cbuKaoO+4jyDnnJ/mnLrovb3ojbfph4zkvJrlpJrlh7rkuIDkuKoqKuexu+Wei+WumuS5ieS5i+Wklioq55qEIGBCQk9YYCDlrZfmrrXvvIjpgI/kvKDlrZfmrrXvvInvvIwqKuS4jeimgeW9k+Wdj+aVsOaNrioq44CCXG5cbuacrOihjOeahOWkluWjsyBgaWRgICoq5bCx5pivIGBwYXJ0SWRgKirvvIjlhYPku7bpnaDlroPpgInkuK3lhbfkvZPpg6jku7bvvInjgIJcbueOsOihjOWGmeebmOerr+aWsOW7uiBQQVJUIOihjOaXtueUn+aIkOeahOaYryoq6ZqP5py6IHV1aWQqKu+8iDE2IOS9jeWNgeWFrei/m+WItu+8ie+8m1xuYC0xYOOAgWBUUFMxNjQxN0RSQ1IuMWAg6L+Z57G7Kirnn63kuLIqKuingeivuCAqKjIuMCDov4Hnp7vmlbDmja4qKu+8jOS4jeaYr+eOsOihjOWGmeS+p+eahOS6p+eJqVxu4oCU4oCUIOaJgOS7pSoq5Yir5oyJ44CMMTYg5L2NIGhleOOAjeehrOagoemqjCoq44CC5Zu+5YWDIGlkIOeahOWHoOexu+W9ouaAgeS4juWIpOWIq+ingSBgVEVsZW1lbnRJZGDjgIJcblxuIyMg5aSa6YOo5Lu277yI5aSaIFBBUlTvvInor63kuYlcbuS4gOS7vSBTWU1CT0wg5paH5qGj6YeM55qEKirmr4/kuKogUEFSVCDooYwgPSDor6XnrKblj7fnmoTkuIDkuKrpg6jku7YqKu+8jGB0aXRsZWAg5piv6YOo5Lu25ZCN44CCXG7lm77pobXkuIrkuIDkuKrlpJrpg6jku7blmajku7bokL3miJAqKuWkmuadoSBgQ09NUE9ORU5UYCDooYwqKu+8muWug+S7rOaMh+WQkeWQjOS4gOS4qiBTWU1CT0wg5paH5qGj44CBXG7lhbHnlKjlkIzkuIDkvY3lj7fvvIzlkIToh6rpgJrov4cgYHBhcnRJZGAg6YCJ5Lit6Ieq5bex6KaB5pi+56S655qE6YKj5LiqIFBBUlTjgIJcblxu6JC955uY5pWw5o2u6YeM5LiO5aSa6YOo5Lu255u45YWz55qE6ZSu77yaXG4tIGBQQVJULmlkYCDigJTigJQg6YOo5Lu257yW5Y+377yM5bCx5pivIGBDT01QT05FTlQucGFydElkYCDmjIflkJHnmoTlgLxcbi0gYFBBUlQudGl0bGVgIOKAlOKAlCDpg6jku7blkI3vvIgyLjAg55qEIGBbXCJQQVJUXCIsIFwiPOmDqOS7tuWQjT5cIiwg4oCmXWAg6L2s5o2i5ZCO6JC95Yiw6L+Z6YeM77yJXG4tIGBBVFRSLmtleSA9IFwiTXVsdGktUGFydCBHcm91cFwiYCDigJTigJQg5aSa6YOo5Lu25YiG57uE77ya5ZCM5LiA5Zmo5Lu255qE5ZCE6YOo5Lu25Y+W55u45ZCM5YC85Lul5L6/5b2S57uE77ybXG4gIOS9jeWPt+iiq+a4hemZpOOAgeaXoOazleWGjeaMieS9jeWPt+WQjue8gOWIhue7hOaXtu+8jOmdoOWug+aKiuWQjOS4gOWZqOS7tueahOWQhOmDqOS7tumHjeaWsOW9kuW5tuWIsOS4gOi1t+OAglxuICDlpJrpg6jku7bnrKblj7fvvIhQQVJUIOihjOaVsCA+IDHvvInmlL7nva7ml7bnlLHljp/nkIblm77nvJbovpHlmajoh6rliqjooaXkuIrvvIzlgLzlj6/ku6XmmK/nqbrkuLLjgIJcblxu6Z2i5p2/5LiK55qE5aSa6YOo5Lu25a2X5q6177yI55SxIFBBUlQg6KGM5o6o5a+877yMKirkuI3mmK8qKuaWh+S7tumHjOeahCBBVFRSIGtlee+8ie+8mlxuLSDpg6jku7blkI0gYFBhcnQgTmFtZWAg4oCU4oCUIOaJgOmAiSBQQVJUIOihjOeahCBgdGl0bGVgXG4tIOWkmumDqOS7tuW6j+WPtyBgUGFydE51bWJlcmAg4oCU4oCUIGBwYXJ0SWRgIOWcqCBQQVJUIOihjOmHjOeahCAxIOi1t+W6j+WPt++8jOS9jeWPt+WQjue8gOWPluWug1xuLSDlpJrpg6jku7bmgLvmlbAgYFBhcnRDb3VudGAg4oCU4oCUIFBBUlQg6KGM5pWwXG5cbuWkmumDqOS7tuWZqOS7tuWcqOeUu+W4g+WSjOW3puS+p+agkeaYvuekuueahOS9jeWPt+S4uiBge+S9jeWPt30ue+WkmumDqOS7tuW6j+WPt31g77yM5Y2V6YOo5Lu25LiN5ou85ZCO57yA44CCXG7lkIzkuIDlpJrpg6jku7blmajku7bnmoTlkIQgYENPTVBPTkVOVGAg6L+Y5b+F6aG7KirlhbHnlKjlkIzkuIDkuKogYFVuaXF1ZSBJRGAqKu+8m+e9keihqOWIhumFjeWPkeeOsOS4jeS4gOiHtOaXtlxu5Lya5by65Yi257uf5LiA77yI5bm26L6T5Ye65pel5b+X77yJ77yM6KeBIGBUU2NoQXR0cmAg55qE44CM5Zmo5Lu25qCH6K+G55u45YWz55qE6ZSu44CN44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "title": {
+      "description": "名称",
+      "type": "string"
+    },
+    "DeviceName": {
+      "description": "当前绑定的器件(目前为空用不上)，v4 新增。\n\n三元组的口径与 `TNameSourceUuid`（`type/public.ts`）一致 ——\n那个类型收不进来（它在 format 目录之外，而 format 目录不能反向 import 它、会成环），\n故此处就地展开同一份说明。",
+      "type": "object",
+      "properties": {
+        "uuid": {
+          "description": "绑定的 uuid（可空）"
+        },
+        "name": {
+          "description": "名称"
+        },
+        "source": {
+          "description": "来源：`<来源条目 uuid>|<来源工程 uuid>`，或空串（工程内自建条目）。\n\n⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。"
+        }
+      }
+    },
+    "FootprintName": {
+      "description": "当前绑定文本封装（uuid 可空），v4 新增。三元组口径同上",
+      "type": "object",
+      "properties": {
+        "uuid": {
+          "description": "绑定的 uuid（可空）"
+        },
+        "name": {
+          "description": "名称"
+        },
+        "source": {
+          "description": "来源：`<来源条目 uuid>|<来源工程 uuid>`，或空串（工程内自建条目）。\n\n⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。"
+        }
+      }
+    },
+    "Footprints": {
+      "description": "备选封装，v4 新增。三元组口径同上",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uuid": {
+            "description": "绑定的 uuid（可空）"
+          },
+          "name": {
+            "description": "名称"
+          },
+          "source": {
+            "description": "来源：`<来源条目 uuid>|<来源工程 uuid>`，或空串（工程内自建条目）。\n\n⚠️ 第 2 段是**来源工程的 uuid**（32 位十六进制），**不是路径**。"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "title"
+  ],
+  "description": "部件\n\n**本行的外壳 id 就是 `partId`**：`TMSchComponent.partId` 必须指向它，\n用于从多部件（多 PART）的符号里选出具体部件。\n\n⚠️ **PART 行只存在于 SYMBOL 文档**——真机 SCH 文档里**一个 PART 行都没有**\n（只有 symbol-consistency-manager 实现了 `onPart`）。所以表页 COMPONENT 的 `partId`\n指向的是「它 `key:\"Symbol\"` 属性值所标识的那个**符号文档**」里的 PART 行\n（样本里 `\"Symbol\"` → `412ca47752bc0af4`，正是那个含 `{\"type\":\"PART\",…,\"id\":\"-1\"}`\n的 SYMBOL 文档的文档头 uuid），**不要去图页文档里找**。\n\n⚠️ 真机载荷里会多出一个**类型定义之外**的 `BBOX` 字段（透传字段），**不要当坏数据**。\n\n本行的外壳 `id` **就是 `partId`**（元件靠它选中具体部件）。\n现行写盘端新建 PART 行时生成的是**随机 uuid**（16 位十六进制）；\n`-1`、`TPS16417DRCR.1` 这类**短串**见诸 **2.0 迁移数据**，不是现行写侧的产物\n—— 所以**别按「16 位 hex」硬校验**。图元 id 的几类形态与判别见 `TElementId`。\n\n## 多部件（多 PART）语义\n一份 SYMBOL 文档里的**每个 PART 行 = 该符号的一个部件**，`title` 是部件名。\n图页上一个多部件器件落成**多条 `COMPONENT` 行**：它们指向同一个 SYMBOL 文档、\n共用同一位号，各自通过 `partId` 选中自己要显示的那个 PART。\n\n落盘数据里与多部件相关的键：\n- `PART.id` —— 部件编号，就是 `COMPONENT.partId` 指向的值\n- `PART.title` —— 部件名（2.0 的 `[\"PART\", \"<部件名>\", …]` 转换后落到这里）\n- `ATTR.key = \"Multi-Part Group\"` —— 多部件分组：同一器件的各部件取相同值以便归组；\n  位号被清除、无法再按位号后缀分组时，靠它把同一器件的各部件重新归并到一起。\n  多部件符号（PART 行数 > 1）放置时由原理图编辑器自动补上，值可以是空串。\n\n面板上的多部件字段（由 PART 行推导，**不是**文件里的 ATTR key）：\n- 部件名 `Part Name` —— 所选 PART 行的 `title`\n- 多部件序号 `PartNumber` —— `partId` 在 PART 行里的 1 起序号，位号后缀取它\n- 多部件总数 `PartCount` —— PART 行数\n\n多部件器件在画布和左侧树显示的位号为 `{位号}.{多部件序号}`，单部件不拼后缀。\n同一多部件器件的各 `COMPONENT` 还必须**共用同一个 `Unique ID`**；网表分配发现不一致时\n会强制统一（并输出日志），见 `TSchAttr` 的「器件标识相关的键」。"
+}

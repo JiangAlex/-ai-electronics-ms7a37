@@ -1,1 +1,174 @@
-IyBJU0NIXF9QcmltaXRpdmVBUEkgaW50ZXJmYWNlCgpTY2hlbWF0aWMgcHJpbWl0aXZlIEFQSQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1ByaW1pdGl2ZUFQSQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlXSguL0lTQ0hfUHJpbWl0aXZlQVBJLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCiguLi5hcmdzOiBhbnlcW1xdKSA9Jmd0OyBbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCB1bmRlZmluZWQgXHwgUHJvbWlzZSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKTwhLS0gLS0+Jmd0OyBcfCBQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmUubWQpIFx8IHVuZGVmaW5lZCZndDsKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZV0oLi9JU0NIX1ByaW1pdGl2ZUFQSS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoocHJpbWl0aXZlSWRzOiBzdHJpbmcgXHwgYW55IFx8IEFycmF5Jmx0O3N0cmluZyZndDsgXHwgQXJyYXkmbHQ7YW55Jmd0OykgPSZndDsgYm9vbGVhbiBcfCBQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRdKC4vSVNDSF9QcmltaXRpdmVBUEkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyAocHJpbWl0aXZlSWRzOiBzdHJpbmcpOiBbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCB1bmRlZmluZWQgXHwgUHJvbWlzZSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCB1bmRlZmluZWQmZ3Q7OyAocHJpbWl0aXZlSWRzOiBBcnJheSZsdDtzdHJpbmcmZ3Q7KTogQXJyYXkmbHQ7W0lTQ0hcX1ByaW1pdGl2ZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCk8IS0tIC0tPiZndDsgXHwgUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKTwhLS0gLS0+Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsXSguL0lTQ0hfUHJpbWl0aXZlQVBJLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCiguLi5hcmdzOiBhbnlcW1xdKSA9Jmd0OyBBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKTwhLS0gLS0+Jmd0OyBcfCBQcm9taXNlJmx0O0FycmF5Jmx0O1tJU0NIXF9QcmltaXRpdmVdKC4vSVNDSF9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsUHJpbWl0aXZlSWRdKC4vSVNDSF9QcmltaXRpdmVBUEkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKC4uLmFyZ3M6IGFueVxbXF0pID0mZ3Q7IEFycmF5Jmx0O3N0cmluZyZndDsgXHwgUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5XSguL0lTQ0hfUHJpbWl0aXZlQVBJLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihwcmltaXRpdmVJZDogc3RyaW5nIFx8IGFueSwgLi4uYXJnczogYW55XFtcXSkgPSZndDsgW0lTQ0hcX1ByaW1pdGl2ZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCkgXHwgdW5kZWZpbmVkIFx8IFByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZV0oLi9JU0NIX1ByaW1pdGl2ZS5tZCk8IS0tIC0tPiZndDsgXHwgUHJvbWlzZSZsdDtbSVNDSFxfUHJpbWl0aXZlXSguL0lTQ0hfUHJpbWl0aXZlLm1kKSBcfCB1bmRlZmluZWQmZ3Q7Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY3JlYXRlCgojIElTQ0hcX1ByaW1pdGl2ZUFQSS5jcmVhdGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjcmVhdGU6ICguLi5hcmdzOiBhbnlbXSkgPT4KCUlTQ0hfUHJpbWl0aXZlIHwgdW5kZWZpbmVkIHwgUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZT4gfCBQcm9taXNlPElTQ0hfUHJpbWl0aXZlIHwgdW5kZWZpbmVkPjsKYGBgCgojIyMgZGVsZXRlCgojIElTQ0hcX1ByaW1pdGl2ZUFQSS5kZWxldGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZWxldGU6IChwcmltaXRpdmVJZHM6IHN0cmluZyB8IGFueSB8IEFycmF5PHN0cmluZz4gfCBBcnJheTxhbnk+KSA9PiBib29sZWFuIHwgUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyMgZ2V0CgojIElTQ0hcX1ByaW1pdGl2ZUFQSS5nZXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXQ6IHsgKHByaW1pdGl2ZUlkczogc3RyaW5nKTogSVNDSF9QcmltaXRpdmUgfCB1bmRlZmluZWQgfCBQcm9taXNlPElTQ0hfUHJpbWl0aXZlIHwgdW5kZWZpbmVkPjsgKHByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPik6IEFycmF5PElTQ0hfUHJpbWl0aXZlPiB8IFByb21pc2U8QXJyYXk8SVNDSF9QcmltaXRpdmU+PiB9OwpgYGAKCiMjIyBnZXRhbGwKCiMgSVNDSFxfUHJpbWl0aXZlQVBJLmdldEFsbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldEFsbDogKC4uLmFyZ3M6IGFueVtdKSA9PiBBcnJheTxJU0NIX1ByaW1pdGl2ZT4gfCBQcm9taXNlPEFycmF5PElTQ0hfUHJpbWl0aXZlPj47CmBgYAoKIyMjIGdldGFsbHByaW1pdGl2ZWlkCgojIElTQ0hcX1ByaW1pdGl2ZUFQSS5nZXRBbGxQcmltaXRpdmVJZCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldEFsbFByaW1pdGl2ZUlkOiAoLi4uYXJnczogYW55W10pID0+IEFycmF5PHN0cmluZz4gfCBQcm9taXNlPEFycmF5PHN0cmluZz4+OwpgYGAKCiMjIyBtb2RpZnkKCiMgSVNDSFxfUHJpbWl0aXZlQVBJLm1vZGlmeSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGlmeTogKHByaW1pdGl2ZUlkOiBzdHJpbmcgfCBhbnksIC4uLmFyZ3M6IGFueVtdKSA9PgoJSVNDSF9QcmltaXRpdmUgfCB1bmRlZmluZWQgfCBQcm9taXNlPElTQ0hfUHJpbWl0aXZlPiB8IFByb21pc2U8SVNDSF9QcmltaXRpdmUgfCB1bmRlZmluZWQ+OwpgYGAK
+# ISCH\_PrimitiveAPI interface
+
+Schematic primitive API
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveAPI
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+(...args: any\[\]) =&gt; [ISCH\_Primitive](./ISCH_Primitive.md) \| undefined \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt; \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md) \| undefined&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[delete](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+(primitiveIds: string \| any \| Array&lt;string&gt; \| Array&lt;any&gt;) =&gt; boolean \| Promise&lt;boolean&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[get](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+{ (primitiveIds: string): [ISCH\_Primitive](./ISCH_Primitive.md) \| undefined \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md) \| undefined&gt;; (primitiveIds: Array&lt;string&gt;): Array&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt; \| Promise&lt;Array&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getAll](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+(...args: any\[\]) =&gt; Array&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt; \| Promise&lt;Array&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt;&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+(...args: any\[\]) =&gt; Array&lt;string&gt; \| Promise&lt;Array&lt;string&gt;&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[modify](./ISCH_PrimitiveAPI.md)
+
+</td><td>
+
+</td><td>
+
+(primitiveId: string \| any, ...args: any\[\]) =&gt; [ISCH\_Primitive](./ISCH_Primitive.md) \| undefined \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md)<!-- -->&gt; \| Promise&lt;[ISCH\_Primitive](./ISCH_Primitive.md) \| undefined&gt;
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### create
+
+# ISCH\_PrimitiveAPI.create property
+
+## Signature
+
+```typescript
+create: (...args: any[]) =>
+	ISCH_Primitive | undefined | Promise<ISCH_Primitive> | Promise<ISCH_Primitive | undefined>;
+```
+
+### delete
+
+# ISCH\_PrimitiveAPI.delete property
+
+## Signature
+
+```typescript
+delete: (primitiveIds: string | any | Array<string> | Array<any>) => boolean | Promise<boolean>;
+```
+
+### get
+
+# ISCH\_PrimitiveAPI.get property
+
+## Signature
+
+```typescript
+get: { (primitiveIds: string): ISCH_Primitive | undefined | Promise<ISCH_Primitive | undefined>; (primitiveIds: Array<string>): Array<ISCH_Primitive> | Promise<Array<ISCH_Primitive>> };
+```
+
+### getall
+
+# ISCH\_PrimitiveAPI.getAll property
+
+## Signature
+
+```typescript
+getAll: (...args: any[]) => Array<ISCH_Primitive> | Promise<Array<ISCH_Primitive>>;
+```
+
+### getallprimitiveid
+
+# ISCH\_PrimitiveAPI.getAllPrimitiveId property
+
+## Signature
+
+```typescript
+getAllPrimitiveId: (...args: any[]) => Array<string> | Promise<Array<string>>;
+```
+
+### modify
+
+# ISCH\_PrimitiveAPI.modify property
+
+## Signature
+
+```typescript
+modify: (primitiveId: string | any, ...args: any[]) =>
+	ISCH_Primitive | undefined | Promise<ISCH_Primitive> | Promise<ISCH_Primitive | undefined>;
+```

@@ -1,1 +1,38 @@
-IyBUTUNvbmZpZwoKPiDov5Tlm54gW0NPTkZJRyDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9DT05GSUcubWQpCgojIyDlrprkuYkKCuW3peeoi+mFjee9riBNRVRBIOexu+WeiwoK5bel56iL6YWN572u5paH5qGj77yIYENPTkZJR2DvvInnmoQgTUVUQSDooYzvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiTUVUQSJg77yJ77ya5Y+q5om/6L29Kirpu5jorqTljp/nkIblm77pobUqKueahOaMh+WQkQrvvIhgZGVmYXVsdFNoZWV0YO+8jOepuuS4suihqOekuuacquiuvue9ru+8ieOAguWug+S4juWQjOS4gOS7veaWh+aho+mHjOeahCBbVFVuaXZlcnNhbF0oLi91bml2ZXJzYWwubWQpIOS4gOi1t+aehOaIkOW3peeoi+iuvue9ruOAggoK5bel56iL6YWN572u5paH5qGj55qEIE1FVEEg6KGMIGlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYE1FVEFg77yI5bGeKirlm7rlrprljZXkvosgaWQqKu+8jOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgZGVmYXVsdFNoZWV0IHwgYHN0cmluZ2AgfCDinJMgfCBwYXR0ZXJuOiBeJFx8XlswLTlhLWZdezE2fSQgfCDpu5jorqTljp/nkIblm77pobUgSUTvvJoqKuepuuS4suWQiOazlSoq77yI55yf5py65a2Y5ZyoIGB7ImRlZmF1bHRTaGVldCI6IiJ9YO+8jOihqOekuuacquiuvue9rum7mOiupOWbvumhte+8iSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG0tY29uZmlnLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGVmYXVsdFNoZWV0YDog5b+F6ZyA5a2X5q61IHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgZGVmYXVsdFNoZWV0YDog5Yy56YWN5qih5byPOiBeJFx8XlswLTlhLWZdezE2fSQgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvQ09ORklHL3RtLWNvbmZpZy5tZCkKCg==
+# TMConfig
+
+> 返回 [CONFIG 图元索引](../../documents/CONFIG.md)
+
+## 定义
+
+工程配置 META 类型
+
+工程配置文档（`CONFIG`）的 META 行，一行一条（`type:"META"`）：只承载**默认原理图页**的指向
+（`defaultSheet`，空串表示未设置）。它与同一份文档里的 [TUniversal](./universal.md) 一起构成工程设置。
+
+工程配置文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| defaultSheet | `string` | ✓ | pattern: ^$\|^[0-9a-f]{16}$ | 默认原理图页 ID：**空串合法**（真机存在 `{"defaultSheet":""}`，表示未设置默认图页） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-config.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `defaultSheet`: 必需字段 |
+| pattern | ERROR | `defaultSheet`: 匹配模式: ^$\|^[0-9a-f]{16}$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/CONFIG/tm-config.md)
+

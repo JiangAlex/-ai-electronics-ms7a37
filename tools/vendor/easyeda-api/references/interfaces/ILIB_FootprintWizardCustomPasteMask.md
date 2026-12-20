@@ -1,1 +1,88 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2sgaW50ZXJmYWNlCgroh6rlrprkuYnplKHoho/lsYLlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2sKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Nvcm5lcl0oLi9JTElCX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFzay5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkQ29ybmVyXSguLi9lbnVtcy9FTElCX0Zvb3RwcmludFdpemFyZENvcm5lci5tZCkKCjwvdGQ+PHRkPgoK5ouQ6KeS57G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZXhwYW5zaW9uU2l6ZV0oLi9JTElCX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFzay5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5omp5bGV5bC65a+477yM5Y2V5L2N5Li65q+r57GzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvcm5lcgoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRDdXN0b21QYXN0ZU1hc2suY29ybmVyIHByb3BlcnR5Cgrmi5Dop5LnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb3JuZXI6IEVMSUJfRm9vdHByaW50V2l6YXJkQ29ybmVyOwpgYGAKCiMjIyBleHBhbnNpb25zaXplCgojIElMSUJcX0Zvb3RwcmludFdpemFyZEN1c3RvbVBhc3RlTWFzay5leHBhbnNpb25TaXplIHByb3BlcnR5CgrmianlsZXlsLrlr7jvvIzljZXkvY3kuLrmr6vnsbMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleHBhbnNpb25TaXplOiBudW1iZXI7CmBgYAo=
+# ILIB\_FootprintWizardCustomPasteMask interface
+
+自定义锡膏层参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardCustomPasteMask
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[corner](./ILIB_FootprintWizardCustomPasteMask.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardCorner](../enums/ELIB_FootprintWizardCorner.md)
+
+</td><td>
+
+拐角类型
+
+</td></tr>
+<tr><td>
+
+[expansionSize](./ILIB_FootprintWizardCustomPasteMask.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+扩展尺寸，单位为毫米
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### corner
+
+# ILIB\_FootprintWizardCustomPasteMask.corner property
+
+拐角类型
+
+## Signature
+
+```typescript
+corner: ELIB_FootprintWizardCorner;
+```
+
+### expansionsize
+
+# ILIB\_FootprintWizardCustomPasteMask.expansionSize property
+
+扩展尺寸，单位为毫米
+
+## Signature
+
+```typescript
+expansionSize: number;
+```

@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRSZW1vdmVSZXN1bHQgaW50ZXJmYWNlCgrlmajku7bliKDpmaTnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRSZW1vdmVSZXN1bHQgZXh0ZW5kcyBJU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdApgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3JlbW92ZWRXaXJlc10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFJlbW92ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK6L+e5bim5Yig6Zmk55qE6LWw57q/5pWw6YePCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHJlbW92ZWR3aXJlcwoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRSZW1vdmVSZXN1bHQucmVtb3ZlZFdpcmVzIHByb3BlcnR5Cgrov57luKbliKDpmaTnmoTotbDnur/mlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZW1vdmVkV2lyZXM6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourcePrimitiveComponentRemoveResult interface
+
+器件删除结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentRemoveResult extends ISCH_SourcePrimitiveResult
+```
+**Extends:** [ISCH\_SourcePrimitiveResult](./ISCH_SourcePrimitiveResult.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[removedWires](./ISCH_SourcePrimitiveComponentRemoveResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连带删除的走线数量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### removedwires
+
+# ISCH\_SourcePrimitiveComponentRemoveResult.removedWires property
+
+连带删除的走线数量
+
+## Signature
+
+```typescript
+removedWires: number;
+```

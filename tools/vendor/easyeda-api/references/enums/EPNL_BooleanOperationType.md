@@ -1,1 +1,80 @@
-IyBFUE5MXF9Cb29sZWFuT3BlcmF0aW9uVHlwZSBlbnVtCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCumdouadv+WbvuWFg+W4g+WwlOi/kOeul+exu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBOTF9Cb29sZWFuT3BlcmF0aW9uVHlwZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKQUdHUkVHQVRFCgo8L3RkPjx0ZD4KCmAnYm9vbEFnZ3JlZ2F0ZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5bm26ZuGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpFWENMVVNJVkUKCjwvdGQ+PHRkPgoKYCdib29sRXhjbHVzaXZlJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDkupLmlqUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCklOVEVSU0VDVElPTgoKPC90ZD48dGQ+CgpgJ2Jvb2xJbnRlcnNlY3Rpb24nYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOS6pOmbhgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU1VCVFJBQ1RJT04KCjwvdGQ+PHRkPgoKYCdib29sU3VidHJhY3Rpb24nYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOW3rumbhgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPNL\_BooleanOperationType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板图元布尔运算类型
+
+## Signature
+
+```typescript
+enum EPNL_BooleanOperationType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+AGGREGATE
+
+</td><td>
+
+`'boolAggregate'`
+
+</td><td>
+
+**_(ALPHA)_** 并集
+
+</td></tr>
+<tr><td>
+
+EXCLUSIVE
+
+</td><td>
+
+`'boolExclusive'`
+
+</td><td>
+
+**_(ALPHA)_** 互斥
+
+</td></tr>
+<tr><td>
+
+INTERSECTION
+
+</td><td>
+
+`'boolIntersection'`
+
+</td><td>
+
+**_(ALPHA)_** 交集
+
+</td></tr>
+<tr><td>
+
+SUBTRACTION
+
+</td><td>
+
+`'boolSubtraction'`
+
+</td><td>
+
+**_(ALPHA)_** 差集
+
+</td></tr>
+</tbody></table>

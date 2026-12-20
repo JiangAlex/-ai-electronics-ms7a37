@@ -1,1 +1,18 @@
-IyB7e1BST0pFQ1RfTkFNRX19Cgrlu7rnq4vml6XmnJ/vvJp7e0NSRUFURURfREFURX19Cgp8IOebrumMhCB8IOeUqOmAlCB8IOiyoOiyrCBBZ2VudO+8iOWPquiDveWvqyBkcmFmdHMv77yJIHwKfC0tLXwtLS18LS0tfAp8IGAwMF9yZXF1aXJlbWVudHMvYCB8IOeUouWTgemcgOaxguiIh+imj+agvO+8iEcw77yJ77ybYElOVEVSRkFDRVMubWRgIOaYr+WQhOinkuiJsuS6pOaOpeeJqeeahOacgOaWsOeJiOe0ouW8le+8iOWPquaciSBQTSDlj6/mlLnvvIkgfCBFbGVjdHJvbmljcyBQTSB8CnwgYDAxX3Jlc2VhcmNoL2AgfCBEYXRhc2hlZXQg6IiH5YWD5Lu25YiG5p6QIHwgZWxlY3Ryb25pY3MtYWdlbnQgfAp8IGAwMl9zY2hlbWF0aWMvYCB8IOmbu+i3r+aetuani+iIhyBTY2hlbWF0aWMg6KaP5YqD77yIRzHjgIFHMu+8iSB8IGVsZWN0cm9uaWNzLWFnZW50IHwKfCBgMDNfcGNiL2AgfCDlsIHoo53jgIFOZXRsaXN044CBTGF5b3V044CBRVJDIC8gRFJD77yIRzPvvIkgfCBwY2ItYWdlbnQgfAp8IGAwNF9tZWNoYW5pY2FsL2AgfCDmqZ/mrrzjgIFTVEVQ44CBRnJlZUNBRCAvIE9wZW5TQ0FE77yIRzTvvIkgfCBtZWNoYW5pY2FsLWFnZW50IHwKfCBgMDVfZmlybXdhcmUvYCB8IOmfjOmrlCB8IO+8iOesrOS4gOmajuauteacquaMh+a0vu+8iSB8CnwgYDA2X3Rlc3QvYCB8IOa4rOippuioiOeVq+iIh+e0gOmMhCB8IEVsZWN0cm9uaWNzIFBNIHwKfCBgMDdfbWFudWZhY3R1cmluZy9gIHwgR2VyYmVyIC8gQk9NIC8gQ1BMIOWwjeaHieOAgURGTSDmqqLmn6XvvIhHNe+8iSB8IG1hbnVmYWN0dXJpbmctYWdlbnQgfAp8IGAwOF9yZWxlYXNlL2AgfCDmraPlvI/niYjmnKzvvIwqKkFJIOS4jeWPr+Wvq+WFpSoq77yM5YOF6ICB6ZeG5pa8IEc2IOaJueWHhuW+jOW7uueriyB8IOKAlCB8CnwgYGxvZ3MvYCB8IOWwiOahiOW3peS9nOe0gOmMhO+8iEFnZW50IOWft+ihjOaRmOimgeOAgeW3peWFt+i8uOWHuu+8iSB8IOS7u+S9lSBBZ2VudO+8iOWPquaWsOWinu+8jOS4jeaUueiIiue0gOmMhO+8iSB8Cgrlr6nmoLjntIDpjIToposgYEdBVEVTLm1kYO+8jOioreioiOaxuuetlue0gOmMhOimiyBgREVDSVNJT05TLm1kYOOAggo=
+# {{PROJECT_NAME}}
+
+建立日期：{{CREATED_DATE}}
+
+| 目錄 | 用途 | 負責 Agent（只能寫 drafts/） |
+|---|---|---|
+| `00_requirements/` | 產品需求與規格（G0）；`INTERFACES.md` 是各角色交接物的最新版索引（只有 PM 可改） | Electronics PM |
+| `01_research/` | Datasheet 與元件分析 | electronics-agent |
+| `02_schematic/` | 電路架構與 Schematic 規劃（G1、G2） | electronics-agent |
+| `03_pcb/` | 封裝、Netlist、Layout、ERC / DRC（G3） | pcb-agent |
+| `04_mechanical/` | 機殼、STEP、FreeCAD / OpenSCAD（G4） | mechanical-agent |
+| `05_firmware/` | 韌體 | （第一階段未指派） |
+| `06_test/` | 測試計畫與紀錄 | Electronics PM |
+| `07_manufacturing/` | Gerber / BOM / CPL 對應、DFM 檢查（G5） | manufacturing-agent |
+| `08_release/` | 正式版本，**AI 不可寫入**，僅老闆於 G6 批准後建立 | — |
+| `logs/` | 專案工作紀錄（Agent 執行摘要、工具輸出） | 任何 Agent（只新增，不改舊紀錄） |
+
+審核紀錄見 `GATES.md`，設計決策紀錄見 `DECISIONS.md`。

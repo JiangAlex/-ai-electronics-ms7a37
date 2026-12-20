@@ -1,1 +1,29 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAibnVtYmVyIiwKICAiZW51bSI6IFsKICAgIC0xLAogICAgMSwKICAgIDIsCiAgICAzLAogICAgNCwKICAgIDUsCiAgICA2LAogICAgNywKICAgIDgsCiAgICA5OQogIF0sCiAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAiMSI6ICLmiZPljbDlsYIiLAogICAgIjIiOiAi6YCP5piO5o6n5Yi2IiwKICAgICIzIjogIuadv+ahhuWxgiIsCiAgICAiNCI6ICLmnb/moYbmjJbnqbrvvIjmjJblrZTlsYLvvIkiLAogICAgIjUiOiAi6IOM6IO25oyW56m6IiwKICAgICI2IjogIueBr+WFieWxgiIsCiAgICAiNyI6ICLpvJPljIXlsYIiLAogICAgIjgiOiAi6L6F5Yqp57uY5Yi25bGCIiwKICAgICI5OSI6ICLpgILlupTmiYDmnInvvIjomZrmnoTlsYLvvInvvJrlsZ7kuo7mraTlsYLnmoTkuIDlvovlr7zlh7oiLAogICAgIi0xIjogIuWbvumhtS3ovrnnlYzlsYIiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi6Z2i5p2/5Zu+5YWD55qE5omA5Zyo5bGC77yI6Z2i5p2/5Zu+5YWDIGBsYXllcmAg5a2X5q6155qE5Y+W5YC877yJXG5cbuKaoO+4jyAqKuWPluWAvOS4jeWcqOacrOS7k+WumuS5iSoqIOKAlOKAlCDlroPmnaXoh6ogcHJvLXBhbmVsIOeahOWxguaemuS4vu+8jOacrOexu+Wei+WPquaYr+aQrOi/m+adpeWNleeLrOaIkOmhte+8jFxu5pa55L6/5p+l44CM56ys5Yeg5Y+35piv5ZOq5LiA5bGC44CN44CC5pys5LuT5a2X5q615aOw5piO5Li6ICoqYG51bWJlciB8IEVQYW5lbExheWVyYCoq77ya5a6e6ZmF5pWw5o2u6YeM5a6D5bCx5pivXG7mma7pgJrmlbDlrZfvvIzmlLbntKfmiJDmnprkuL7kvJrorqnmtojotLnmlrnnmoTmnoTpgKDngrnnvJbor5HkuI3ov4fjgIJcblxu4pqg77iPICoqYDk5YCDmmK/omZrmnoTlsYIqKu+8muWug+S4jeS7o+ihqOafkOS4gOWxgu+8jOiAjOaYr+OAjCoq6YCC5bqU5omA5pyJKirjgI3igJTigJTlsZ7kuo7mraTlsYLnmoTkuIDlvovlr7zlh7rjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "number",
+  "enum": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    99
+  ],
+  "enumDescriptions": {
+    "1": "打印层",
+    "2": "透明控制",
+    "3": "板框层",
+    "4": "板框挖空（挖孔层）",
+    "5": "背胶挖空",
+    "6": "灯光层",
+    "7": "鼓包层",
+    "8": "辅助绘制层",
+    "99": "适应所有（虚构层）：属于此层的一律导出",
+    "-1": "图页-边界层"
+  },
+  "description": "面板图元的所在层（面板图元 `layer` 字段的取值）\n\n⚠️ **取值不在本仓定义** —— 它来自 pro-panel 的层枚举，本类型只是搬进来单独成页，\n方便查「第几号是哪一层」。本仓字段声明为 **`number | EPanelLayer`**：实际数据里它就是\n普通数字，收紧成枚举会让消费方的构造点编译不过。\n\n⚠️ **`99` 是虚构层**：它不代表某一层，而是「**适应所有**」——属于此层的一律导出。"
+}

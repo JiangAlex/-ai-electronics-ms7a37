@@ -1,1 +1,561 @@
-IyBETVRcX0JvYXJkIGNsYXNzCgpEb2N1bWVudCB0cmVlIC8gQm9hcmQgbWFuYWdlbWVudCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIERNVF9Cb2FyZApgYGAKCiMjIFJlbWFya3MKCk9wZXJhdGlvbnMgcmVsYXRlZCB0byBib2FyZCBtYW5hZ2VtZW50IGluIHRoZSBjdXJyZW50bHkgb3BlbiBwcm9qZWN0Cgrlt6XnqIvmoJHlvILmraXliLfmlrDvvJvlhpnmk43kvZzmiJbor7vlj5bliJfooajlkI7lvpfliLDml6fmlbDmja7ml7bvvIzlhYjosIPnlKggW3dhaXRGb3JSZWFkeV0oLi9ETVRfUHJvamVjdC5tZCkg562J5b6F5ZCO6YeN6K+VCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29weUJvYXJkKHNvdXJjZUJvYXJkTmFtZSldKC4vRE1UX0JvYXJkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNvcHkgQm9hcmQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjcmVhdGVCb2FyZChzY2hlbWF0aWNVdWlkLCBwY2JVdWlkKV0oLi9ETVRfQm9hcmQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENyZWF0ZSBCb2FyZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZUJvYXJkKGJvYXJkTmFtZSldKC4vRE1UX0JvYXJkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkRlbGV0ZSBCb2FyZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbEJvYXJkc0luZm8oKV0oLi9ETVRfQm9hcmQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IGFsbCBpbiB0aGUgcHJvamVjdCBib2FyZCBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Qm9hcmRJbmZvKGJvYXJkTmFtZSldKC4vRE1UX0JvYXJkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIEJvYXJkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Q3VycmVudEJvYXJkSW5mbygpXSguL0RNVF9Cb2FyZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgZGV0YWlsZWQgcHJvcGVydGllcyBvZiBDdXJyZW50IGJvYXJkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5Qm9hcmROYW1lKG9yaWdpbmFsQm9hcmROYW1lLCBib2FyZE5hbWUpXSguL0RNVF9Cb2FyZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpNb2RpZnkgQm9hcmQgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgY29weWJvYXJkCgojIERNVFxfQm9hcmQuY29weUJvYXJkKCkgbWV0aG9kCgpDb3B5IEJvYXJkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY29weUJvYXJkKHNvdXJjZUJvYXJkTmFtZTogc3RyaW5nKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpzb3VyY2VCb2FyZE5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNvdXJjZSBib2FyZCBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsKCk5ldyBib2FyZCBuYW1lLCBpZiBpdCBpcyBgdW5kZWZpbmVkYCB0aGUgY29weSBmYWlscwoKIyMgUmVtYXJrcwoKXCpcKuW3peeoi+agkeW8guatpeabtOaWsFwqXCrvvJrliJvlu7rjgIHkv67mlLnjgIHliKDpmaTjgIHlpI3liLbmiJbnp7vliqjmlofmoaPlkI7or7vlj5blvpfliLDml6fmlbDmja7ml7bvvIzlhYjosIPnlKggW3dhaXRGb3JSZWFkeV0oLi9ETVRfUHJvamVjdC5tZCkg562J5b6F5ZCO6YeN6K+VCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWPluesrOS4gOWdl+adv+WtkOeahOWQjeensOS9nOS4uuWkjeWItua6kApjb25zdCBib2FyZHMgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmdldEFsbEJvYXJkc0luZm8oKTsKY29uc3Qgc291cmNlTmFtZSA9IGJvYXJkc1swXS5uYW1lOwoKLy8gMi4g5aSN5Yi25p2/5a2Q77yM6L+U5Zue5paw5p2/5a2Q5ZCN56ewCmNvbnN0IG5ld0JvYXJkTmFtZSA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuY29weUJvYXJkKHNvdXJjZU5hbWUpOwpjb25zb2xlLmxvZygnc291cmNlOicsIHNvdXJjZU5hbWUpOwpjb25zb2xlLmxvZygnY29weTonLCBuZXdCb2FyZE5hbWUpOwoKLy8gMy4g5Yig6Zmk5aSN5Yi255qE5p2/5a2Q77yM5L+d5oyB5bel56iL5pW05rSBCmNvbnN0IGRlbGV0ZWQgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmRlbGV0ZUJvYXJkKG5ld0JvYXJkTmFtZSk7CmNvbnNvbGUubG9nKCdkZWxldGVkOicsIGRlbGV0ZWQpOwpgYGAKCiMjIyBjcmVhdGVib2FyZAoKIyBETVRcX0JvYXJkLmNyZWF0ZUJvYXJkKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDcmVhdGUgQm9hcmQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjcmVhdGVCb2FyZChzY2hlbWF0aWNVdWlkPzogc3RyaW5nLCBwY2JVdWlkPzogc3RyaW5nKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpzY2hlbWF0aWNVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQXNzb2NpYXRlZCBzY2hlbWF0aWMgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcGNiVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEFzc29jaWF0ZWQgUENCIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtzdHJpbmcgXHwgdW5kZWZpbmVkJmd0OwoKQm9hcmQgbmFtZSwgaWYgaXQgaXMgYHVuZGVmaW5lZGAgY3JlYXRpb24gZmFpbHMKCiMjIFJlbWFya3MKCmBzY2hlbWF0aWNVdWlkYCDlv4XpobvkvKAgXCpcKuWOn+eQhuWbvuWunuS9kyBVVUlEXCpcKu+8iOS8oOWbvumhtSBVVUlEIOWwhuS8miBcKlwq6L+U5ZueIGB1bmRlZmluZWRgPCEtLSAtLT5cKlwq77yJCgpcKlwq5bel56iL5qCR5byC5q2l5pu05pawXCpcKu+8muWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOOAgeWkjeWItuaIluenu+WKqOaWh+aho+WQjuivu+WPluW+l+WIsOaXp+aVsOaNruaXtu+8jOWFiOiwg+eUqCBbd2FpdEZvclJlYWR5XSguL0RNVF9Qcm9qZWN0Lm1kKSDnrYnlvoXlkI7ph43or5UKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5peg5Y+C6LCD55So77yM55Sx57O757uf6Ieq5Yqo5Yib5bu65LiA5a+55Y6f55CG5Zu+L1BDQiDmlofmoaPlubblhbPogZQKY29uc3QgYm9hcmROYW1lID0gYXdhaXQgZWRhLmRtdF9Cb2FyZC5jcmVhdGVCb2FyZCgpOwpjb25zb2xlLmxvZygnY3JlYXRlOicsIGJvYXJkTmFtZSk7CgovLyAyLiDliKDpmaTmlrDmnb/lrZDvvIjlhbblhbPogZTmlofmoaPmmK/mnKzkvovmlrDlu7rnmoTvvIzliKDpmaTkuI3lvbHlk43lhbbku5bmnb/lrZDvvInvvIzkv53mjIHlt6XnqIvmlbTmtIEKY29uc3QgZGVsZXRlZCA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuZGVsZXRlQm9hcmQoYm9hcmROYW1lKTsKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmBgYAoKIyMjIGRlbGV0ZWJvYXJkCgojIERNVFxfQm9hcmQuZGVsZXRlQm9hcmQoKSBtZXRob2QKCkRlbGV0ZSBCb2FyZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGRlbGV0ZUJvYXJkKGJvYXJkTmFtZTogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKYm9hcmROYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpCb2FyZCBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpJZiB0aGUgc3BlY2lmaWVkIGJvYXJkIGRvZXMgbm90IGV4aXN0LCB0aGUgQVBJIHdpbGwgcmV0dXJuIGBmYWxzZWA8IS0tIC0tPiwgaW5kaWNhdGluZyB0aGF0IHRoZSBvcGVyYXRpb24gZmFpbGVkCgpcKlwq5bel56iL5qCR5byC5q2l5pu05pawXCpcKu+8muWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOOAgeWkjeWItuaIluenu+WKqOaWh+aho+WQjuivu+WPluW+l+WIsOaXp+aVsOaNruaXtu+8jOWFiOiwg+eUqCBbd2FpdEZvclJlYWR5XSguL0RNVF9Qcm9qZWN0Lm1kKSDnrYnlvoXlkI7ph43or5UKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5aSN5Yi25LiA5Z2X5p2/5a2Q5L2c5Li65Yig6Zmk55uu5qCH77yM6YG/5YWN6K+v5Yig5bel56iL6YeM5pyJ55So55qE5p2/5a2QCmNvbnN0IGJvYXJkcyA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuZ2V0QWxsQm9hcmRzSW5mbygpOwpjb25zdCB0ZW1wTmFtZSA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuY29weUJvYXJkKGJvYXJkc1swXS5uYW1lKTsKY29uc29sZS5sb2coJ3RlbXAgYm9hcmQ6JywgdGVtcE5hbWUpOwoKLy8gMi4g5Yig6Zmk6K+l5p2/5a2QCmNvbnN0IGRlbGV0ZWQgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmRlbGV0ZUJvYXJkKHRlbXBOYW1lKTsKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmBgYAoKIyMjIGdldGFsbGJvYXJkc2luZm8KCiMgRE1UXF9Cb2FyZC5nZXRBbGxCb2FyZHNJbmZvKCkgbWV0aG9kCgpHZXQgYWxsIGluIHRoZSBwcm9qZWN0IGJvYXJkIGRldGFpbGVkIHByb3BlcnRpZXMgb2YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxCb2FyZHNJbmZvKCk6IFByb21pc2U8QXJyYXk8SURNVF9Cb2FyZEl0ZW0+PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJRE1UXF9Cb2FyZEl0ZW1dKC4uL2ludGVyZmFjZXMvSURNVF9Cb2FyZEl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKQXJyYXkgb2YgZGV0YWlsZWQgcHJvcGVydGllcyBvZiBhbGwgQm9hcmQKCiMjIFJlbWFya3MKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5blt6XnqIvlhoXmiYDmnInmnb/lrZAKY29uc3QgYm9hcmRzID0gYXdhaXQgZWRhLmRtdF9Cb2FyZC5nZXRBbGxCb2FyZHNJbmZvKCk7CgovLyAyLiDovpPlh7rmr4/lnZfmnb/lrZDnmoTlkI3np7DkuI7kuIvlsZ7mlofmoaMKYm9hcmRzLmZvckVhY2goKGJvYXJkLCBpKSA9PiB7Cgljb25zb2xlLmxvZyhgYm9hcmRbJHtpfV06YCwgYm9hcmQubmFtZSwgJ3NjaGVtYXRpYzonLCBib2FyZC5zY2hlbWF0aWM/LnV1aWQsICdwY2I6JywgYm9hcmQucGNiPy51dWlkKTsKfSk7Cgpjb25zb2xlLmxvZygndG90YWw6JywgYm9hcmRzLmxlbmd0aCk7CmBgYAoKIyMjIGdldGJvYXJkaW5mbwoKIyBETVRcX0JvYXJkLmdldEJvYXJkSW5mbygpIG1ldGhvZAoKR2V0IGRldGFpbGVkIHByb3BlcnRpZXMgb2YgQm9hcmQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRCb2FyZEluZm8oYm9hcmROYW1lOiBzdHJpbmcpOiBQcm9taXNlPElETVRfQm9hcmRJdGVtIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKYm9hcmROYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpCb2FyZCBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lETVRcX0JvYXJkSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX0JvYXJkSXRlbS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQm9hcmQgZGV0YWlsZWQgcHJvcGVydGllcyBvZjsgaWYgaXQgaXMgYHVuZGVmaW5lZGA8IS0tIC0tPiwgdGhlIHJldHJpZXZhbCBmYWlsZWQKCiMjIFJlbWFya3MKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDlhYjnm5jngrnmiYDmnInmnb/lrZDvvIzlj5bnrKzkuIDlnZfnmoTlkI3np7DkvZzkuLrmn6Xor6Lnm67moIcKY29uc3QgYm9hcmRzID0gYXdhaXQgZWRhLmRtdF9Cb2FyZC5nZXRBbGxCb2FyZHNJbmZvKCk7CmNvbnN0IHRhcmdldE5hbWUgPSBib2FyZHNbMF0ubmFtZTsKCi8vIDIuIOaMieWQjeensOafpeivouivpeadv+WtkOeahOivpue7huWxnuaApwpjb25zdCBib2FyZCA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuZ2V0Qm9hcmRJbmZvKHRhcmdldE5hbWUpOwoKLy8gMy4g6L6T5Ye65p2/5a2Q5bGe5oCnCmNvbnNvbGUubG9nKCduYW1lOicsIGJvYXJkLm5hbWUpOwpjb25zb2xlLmxvZygncGFyZW50UHJvamVjdFV1aWQ6JywgYm9hcmQucGFyZW50UHJvamVjdFV1aWQpOwpjb25zb2xlLmxvZygnc2NoZW1hdGljOicsIGJvYXJkLnNjaGVtYXRpYz8udXVpZCk7CmNvbnNvbGUubG9nKCdwY2I6JywgYm9hcmQucGNiPy51dWlkKTsKYGBgCgojIyMgZ2V0Y3VycmVudGJvYXJkaW5mbwoKIyBETVRcX0JvYXJkLmdldEN1cnJlbnRCb2FyZEluZm8oKSBtZXRob2QKCkdldCBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIEN1cnJlbnQgYm9hcmQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50Qm9hcmRJbmZvKCk6IFByb21pc2U8SURNVF9Cb2FyZEl0ZW0gfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lETVRcX0JvYXJkSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX0JvYXJkSXRlbS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQm9hcmQgZGV0YWlsZWQgcHJvcGVydGllcyBvZjsgaWYgaXQgaXMgYHVuZGVmaW5lZGA8IS0tIC0tPiwgdGhlIHJldHJpZXZhbCBmYWlsZWQKCiMjIFJlbWFya3MKCkl0IHdpbGwgZ2V0IHRoZSBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIHRoZSBib2FyZCBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnRseSBvcGVuIHNjaGVtYXRpYyBvciBQQ0IgdGhhdCBoYXMgdGhlIGxhc3QgaW5wdXQgZm9jdXMKClwqXCrlt6XnqIvmoJHlvILmraXmm7TmlrBcKlwq77ya5Yib5bu644CB5L+u5pS544CB5Yig6Zmk44CB5aSN5Yi25oiW56e75Yqo5paH5qGj5ZCO6K+75Y+W5b6X5Yiw5pen5pWw5o2u5pe277yM5YWI6LCD55SoIFt3YWl0Rm9yUmVhZHldKC4vRE1UX1Byb2plY3QubWQpIOetieW+heWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliIfmjaLliLDnrKzkuIDlnZfmnb/lrZDkuIvlsZ7nmoQgUENCIOaWh+aho++8iOW3peeoi+mHjOWPr+iDveWtmOWcqOS4jeWxnuS6juS7u+S9leadv+WtkOeahCBQQ0LvvIzkuI3og73nm7TmjqXlj5YgZ2V0QWxsUGNic0luZm8oKVswXe+8iQpjb25zdCBib2FyZHMgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmdldEFsbEJvYXJkc0luZm8oKTsKYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChib2FyZHNbMF0ucGNiLnV1aWQpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgNTAwKSk7CgovLyAyLiDojrflj5blvZPliY3nhKbngrnlr7nlupTnmoTmnb/lrZAKY29uc3QgYm9hcmQgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmdldEN1cnJlbnRCb2FyZEluZm8oKTsKCi8vIDMuIOi+k+WHuuadv+WtkOWxnuaApwpjb25zb2xlLmxvZygnbmFtZTonLCBib2FyZC5uYW1lKTsKY29uc29sZS5sb2coJ3NjaGVtYXRpYzonLCBib2FyZC5zY2hlbWF0aWM/LnV1aWQpOwpjb25zb2xlLmxvZygncGNiOicsIGJvYXJkLnBjYj8udXVpZCk7CmBgYAoKIyMjIG1vZGlmeWJvYXJkbmFtZQoKIyBETVRcX0JvYXJkLm1vZGlmeUJvYXJkTmFtZSgpIG1ldGhvZAoKTW9kaWZ5IEJvYXJkIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb2RpZnlCb2FyZE5hbWUob3JpZ2luYWxCb2FyZE5hbWU6IHN0cmluZywgYm9hcmROYW1lOiBzdHJpbmcpOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpvcmlnaW5hbEJvYXJkTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKT3JpZ2luYWwgYm9hcmQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYm9hcmROYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpOZXcgYm9hcmQgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIE1vZGlmeSBTdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpcKlwq5bel56iL5qCR5byC5q2l5pu05pawXCpcKu+8muWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOOAgeWkjeWItuaIluenu+WKqOaWh+aho+WQjuivu+WPluW+l+WIsOaXp+aVsOaNruaXtu+8jOWFiOiwg+eUqCBbd2FpdEZvclJlYWR5XSguL0RNVF9Qcm9qZWN0Lm1kKSDnrYnlvoXlkI7ph43or5UKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Y+W56ys5LiA5Z2X5p2/5a2Q77yM6K6w5b2V5Y6f5ZCN56ewCmNvbnN0IGJvYXJkcyA9IGF3YWl0IGVkYS5kbXRfQm9hcmQuZ2V0QWxsQm9hcmRzSW5mbygpOwpjb25zdCBvcmlnaW5hbE5hbWUgPSBib2FyZHNbMF0ubmFtZTsKY29uc3QgbmV3TmFtZSA9IGAke29yaWdpbmFsTmFtZX1fdG1wYDsKCi8vIDIuIOaUueWQjeW5tui+k+WHuue7k+aenApjb25zdCBtb2RpZmllZCA9IGF3YWl0IGVkYS5kbXRfQm9hcmQubW9kaWZ5Qm9hcmROYW1lKG9yaWdpbmFsTmFtZSwgbmV3TmFtZSk7CmNvbnNvbGUubG9nKCdvcmlnaW5hbDonLCBvcmlnaW5hbE5hbWUpOwpjb25zb2xlLmxvZygnbmV3OicsIG5ld05hbWUpOwpjb25zb2xlLmxvZygnbW9kaWZpZWQ6JywgbW9kaWZpZWQpOwoKLy8gMy4g562J5b6F5pS55ZCN55Sf5pWI5ZCO5pS55Zue5Y6f5ZCN56ew77yI5pS55ZCN5piv5byC5q2l5o+Q5Lqk77yM57Sn6Lef55qE56ys5LqM5qyh5pS55ZCN5Lya6L+U5ZueIGZhbHNl77yJCmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CmNvbnN0IHJlc3RvcmVkID0gYXdhaXQgZWRhLmRtdF9Cb2FyZC5tb2RpZnlCb2FyZE5hbWUobmV3TmFtZSwgb3JpZ2luYWxOYW1lKTsKY29uc29sZS5sb2coJ3Jlc3RvcmVkOicsIHJlc3RvcmVkKTsKYGBgCg==
+# DMT\_Board class
+
+Document tree / Board management class
+
+## Signature
+
+```typescript
+class DMT_Board
+```
+
+## Remarks
+
+Operations related to board management in the currently open project
+
+工程树异步刷新；写操作或读取列表后得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[copyBoard(sourceBoardName)](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Copy Board
+
+</td></tr>
+<tr><td>
+
+[createBoard(schematicUuid, pcbUuid)](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create Board
+
+</td></tr>
+<tr><td>
+
+[deleteBoard(boardName)](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Delete Board
+
+</td></tr>
+<tr><td>
+
+[getAllBoardsInfo()](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Get all in the project board detailed properties of
+
+</td></tr>
+<tr><td>
+
+[getBoardInfo(boardName)](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Get detailed properties of Board
+
+</td></tr>
+<tr><td>
+
+[getCurrentBoardInfo()](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Get detailed properties of Current board
+
+</td></tr>
+<tr><td>
+
+[modifyBoardName(originalBoardName, boardName)](./DMT_Board.md)
+
+</td><td>
+
+</td><td>
+
+Modify Board name
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### copyboard
+
+# DMT\_Board.copyBoard() method
+
+Copy Board
+
+## Signature
+
+```typescript
+function copyBoard(sourceBoardName: string): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+sourceBoardName
+
+</td><td>
+
+string
+
+</td><td>
+
+Source board name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+New board name, if it is `undefined` the copy fails
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取第一块板子的名称作为复制源
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+const sourceName = boards[0].name;
+
+// 2. 复制板子，返回新板子名称
+const newBoardName = await eda.dmt_Board.copyBoard(sourceName);
+console.log('source:', sourceName);
+console.log('copy:', newBoardName);
+
+// 3. 删除复制的板子，保持工程整洁
+const deleted = await eda.dmt_Board.deleteBoard(newBoardName);
+console.log('deleted:', deleted);
+```
+
+### createboard
+
+# DMT\_Board.createBoard() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create Board
+
+## Signature
+
+```typescript
+function createBoard(schematicUuid?: string, pcbUuid?: string): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+schematicUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Associated schematic UUID
+
+</td></tr>
+<tr><td>
+
+pcbUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Associated PCB UUID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+Board name, if it is `undefined` creation fails
+
+## Remarks
+
+`schematicUuid` 必须传 \*\*原理图实体 UUID\*\*（传图页 UUID 将会 \*\*返回 `undefined`<!-- -->\*\*）
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 无参调用，由系统自动创建一对原理图/PCB 文档并关联
+const boardName = await eda.dmt_Board.createBoard();
+console.log('create:', boardName);
+
+// 2. 删除新板子（其关联文档是本例新建的，删除不影响其他板子），保持工程整洁
+const deleted = await eda.dmt_Board.deleteBoard(boardName);
+console.log('deleted:', deleted);
+```
+
+### deleteboard
+
+# DMT\_Board.deleteBoard() method
+
+Delete Board
+
+## Signature
+
+```typescript
+function deleteBoard(boardName: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+boardName
+
+</td><td>
+
+string
+
+</td><td>
+
+Board name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+If the specified board does not exist, the API will return `false`<!-- -->, indicating that the operation failed
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 复制一块板子作为删除目标，避免误删工程里有用的板子
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+const tempName = await eda.dmt_Board.copyBoard(boards[0].name);
+console.log('temp board:', tempName);
+
+// 2. 删除该板子
+const deleted = await eda.dmt_Board.deleteBoard(tempName);
+console.log('deleted:', deleted);
+```
+
+### getallboardsinfo
+
+# DMT\_Board.getAllBoardsInfo() method
+
+Get all in the project board detailed properties of
+
+## Signature
+
+```typescript
+function getAllBoardsInfo(): Promise<Array<IDMT_BoardItem>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IDMT\_BoardItem](../interfaces/IDMT_BoardItem.md)<!-- -->&gt;&gt;
+
+Array of detailed properties of all Board
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 获取工程内所有板子
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+
+// 2. 输出每块板子的名称与下属文档
+boards.forEach((board, i) => {
+	console.log(`board[${i}]:`, board.name, 'schematic:', board.schematic?.uuid, 'pcb:', board.pcb?.uuid);
+});
+
+console.log('total:', boards.length);
+```
+
+### getboardinfo
+
+# DMT\_Board.getBoardInfo() method
+
+Get detailed properties of Board
+
+## Signature
+
+```typescript
+function getBoardInfo(boardName: string): Promise<IDMT_BoardItem | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+boardName
+
+</td><td>
+
+string
+
+</td><td>
+
+Board name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IDMT\_BoardItem](../interfaces/IDMT_BoardItem.md) \| undefined&gt;
+
+Board detailed properties of; if it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 先盘点所有板子，取第一块的名称作为查询目标
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+const targetName = boards[0].name;
+
+// 2. 按名称查询该板子的详细属性
+const board = await eda.dmt_Board.getBoardInfo(targetName);
+
+// 3. 输出板子属性
+console.log('name:', board.name);
+console.log('parentProjectUuid:', board.parentProjectUuid);
+console.log('schematic:', board.schematic?.uuid);
+console.log('pcb:', board.pcb?.uuid);
+```
+
+### getcurrentboardinfo
+
+# DMT\_Board.getCurrentBoardInfo() method
+
+Get detailed properties of Current board
+
+## Signature
+
+```typescript
+function getCurrentBoardInfo(): Promise<IDMT_BoardItem | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IDMT\_BoardItem](../interfaces/IDMT_BoardItem.md) \| undefined&gt;
+
+Board detailed properties of; if it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+It will get the detailed properties of the board associated with the currently open schematic or PCB that has the last input focus
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 切换到第一块板子下属的 PCB 文档（工程里可能存在不属于任何板子的 PCB，不能直接取 getAllPcbsInfo()[0]）
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+await eda.dmt_EditorControl.openDocument(boards[0].pcb.uuid);
+await new Promise(r => setTimeout(r, 500));
+
+// 2. 获取当前焦点对应的板子
+const board = await eda.dmt_Board.getCurrentBoardInfo();
+
+// 3. 输出板子属性
+console.log('name:', board.name);
+console.log('schematic:', board.schematic?.uuid);
+console.log('pcb:', board.pcb?.uuid);
+```
+
+### modifyboardname
+
+# DMT\_Board.modifyBoardName() method
+
+Modify Board name
+
+## Signature
+
+```typescript
+function modifyBoardName(originalBoardName: string, boardName: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+originalBoardName
+
+</td><td>
+
+string
+
+</td><td>
+
+Original board name
+
+</td></tr>
+<tr><td>
+
+boardName
+
+</td><td>
+
+string
+
+</td><td>
+
+New board name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether Modify Successful
+
+## Remarks
+
+\*\*工程树异步更新\*\*：创建、修改、删除、复制或移动文档后读取得到旧数据时，先调用 [waitForReady](./DMT_Project.md) 等待后重试
+
+## Example
+
+```javascript
+// 1. 取第一块板子，记录原名称
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+const originalName = boards[0].name;
+const newName = `${originalName}_tmp`;
+
+// 2. 改名并输出结果
+const modified = await eda.dmt_Board.modifyBoardName(originalName, newName);
+console.log('original:', originalName);
+console.log('new:', newName);
+console.log('modified:', modified);
+
+// 3. 等待改名生效后改回原名称（改名是异步提交，紧跟的第二次改名会返回 false）
+await new Promise(r => setTimeout(r, 1000));
+const restored = await eda.dmt_Board.modifyBoardName(newName, originalName);
+console.log('restored:', restored);
+```

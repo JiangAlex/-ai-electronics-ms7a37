@@ -1,1 +1,41 @@
-IyDnrKwgMSDoqrLvvJrlu7rnq4vnt7Tnv5LlsIjmoYggKyBMRE8gMy4zViDljYDloYoKCuWFiOiugCBgbGVzc29uMDBfdG9vbHMubWRg44CCCgojIyAxLjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8CgpNRTYyMTdDMzNNNUcg5pivIDMuM1bjgIHmnIDlpKcgODAwIG1BIOeahCBMRE/jgILovLjlhaUgVkND77yIVVNCIDVWIOaIlumbu+axoOe2k+mBjumWi+mXnOW+jOeahOmbu+Wjk++8ie+8jOi8uOWHuiAzVjMg57Wm5pW05aGK5p2/5a2Q44CCCui8uOWFpei8uOWHuuWQhOS4gOmhhiAxMHVG77yI5aSn5a656YeP77yM56mp5a6aIExET++8ieWKoOS4gOmhhiAxMDBuRu+8iOa/vumrmOmgu+mbnOioiu+8ieOAgkNF77yI6Ie06IO977yJ55u05o6l5o6lIFZJTu+8jOaJgOS7peaciembu+Wwsei8uOWHuuOAguesrCA0IOiFsyBOQyDkuI3mjqXjgIIKCuWPg+iAg+Wclu+8mmByZWZlcmVuY2Uvd3NfZ3JpZC5wbmdgIOesrCAyIOWIl+W3pumCiuOAjFU0IE1FNjIxN0MzM001R+OAjeOAggoKIyMgMS4yIOaOpee3muihqO+8iOWumOaWueWOn+eQhuWcluiugOWHuu+8iQoKfCDmjqXohbMgfCDlkI3nqLEgfCDntrLot68gfAp8LS0tfC0tLXwtLS18CnwgVTQtMSB8IFZJTiB8IFZDQyB8CnwgVTQtMiB8IEdORCB8IEdORCB8CnwgVTQtMyB8IENFIHwgVkNDIHwKfCBVNC00IHwgTkMgfCDvvIjnqbrohbPvvIzliJflnKggYG5jYO+8iSB8CnwgVTQtNSB8IFZPVVQgfCAzVjMgfAp8IEM4LTEgLyBDOC0yIHwgMTB1RiB8IEdORCAvIFZDQyB8CnwgQzExLTEgLyBDMTEtMiB8IDEwMG5GIHwgR05EIC8gVkNDIHwKfCBDOS0xIC8gQzktMiB8IDEwdUYgfCBHTkQgLyAzVjMgfAp8IEMxMC0xIC8gQzEwLTIgfCAxMDBuRiB8IEdORCAvIDNWMyB8CgojIyAxLjMg5L2g6KaB5YGa55qE5LqLCgoxLiAqKuW7uuWwiOahiCoq77yI56ys5LqM5qyh5LiK6Kqy77ya5bCI5qGI5bey57aT5bu65aW944CB6aCB6Z2i5bey5riF56m677yMcGFnZVV1aWQgPSBgNjNmNDc5MTQyZDU5N2NkZGDvvIznm7TmjqXlvp7nrKwgMiDmraXplovlp4vvvInvvJpzZXNzaW9uIOS4jeW4tuWwiOahiOmWiyDihpIgYG5ld19wcm9qZWN0LmpzYO+8jGBuYW1lYCA9IGB3cy1lc3AzMnMzLWxjZDI4LXByYWN0aWNlYO+8jGBkZXNjYCA9IGBUcmFpbmluZzogcmVwbGljYXRlIFdhdmVzaGFyZSBFU1AzMi1TMy1Ub3VjaC1MQ0QtMi44IChub3QgYSBwcm9kdWN0IGRlc2lnbilgIOKGkiDpl5wgc2Vzc2lvbuOAggoyLiAqKumWi+WwiOahiCoqIOKGkiBgaW5pdF9kb2NzLmpzYO+8jOiomOS4iyBgcGFnZVV1aWRg44CCCjMuICoq5p+l5paZ6JmfKirvvIhgcGFydF9sb29rdXBg77yJ77yaCiAgIC0gVTTvvJpNRTYyMTdDMzNNNUcKICAgLSBDOOOAgUM577yaMTB1Ru+8iOWumOaWueaykuWvq+Wwgeijne+8m+eUqCAwNjAz77yM5L6L5aaCIEMxOTcwMu+8iQogICAtIEMxMeOAgUMxMO+8mjEwMG5G77yI55SoIDA0MDIg5pyJ5a6M5pW06LOH5paZ55qE5paZ6Jmf77yM5L6L5aaCIEMzMDczMzHvvIkKNC4gKirmlL7lhYPku7boiIfmjqXnt5oqKu+8mmBibG9ja19idWlsZC5qc2DvvIzljYDln5/lt6bkuIvop5IgKDMwMCwgMzAwMCnvvIznr4TlnI0geCAzMDDigJMxMDAw44CBeSAzMDAw4oCTMzI1MOOAggogICAtIOW7uuitsOS9jee9ru+8mkM4ICg0MjAsIDMxMDAp44CBQzExICg0ODAsIDMxMDAp44CBVTQgKDYwMCwgMzEwMCnjgIFDOSAoNzIwLCAzMTAwKeOAgUMxMCAoNzgwLCAzMTAwKeOAggogICAtIOmbu+WuueaWueWQke+8mueci+WbnuWCs+eahOaOpeiFs+W6p+aome+8jOaOpSBWQ0MgLyAzVjMg55qE6IWz6KaB5Zyo5LiK44CC5LiN5bCN5bCxIGBjbGVhcl9yZWdpb24uanNg77yIeDEgMzAwLCB5MSAzMDAwLCB4MiAxMDAwLCB5MiAzMjUw77yJ5riF5o6J44CB5o+bIGByb3RgIOmHjeaUvuOAggogICAtIGBwb3dlcmA6IGBbIlZDQyIsICIzVjMiXWDvvIxgZ3JvdW5kYDogYFsiR05EIl1g77yMYG5jYDogYFsiVTQtNCJdYOOAggo1LiAqKuaqouafpSoq77yaYGNoZWNrLmpzYO+8jOeiuuiqjSBgc2hvcnRlZGAgPSAw44CCCjYuICoq6ZecIHNlc3Npb24qKu+8jOeFp+esrCAwIOiqsiAwLjYg5Zue5aCx44CCCgrkuI3opoHnlavnrKwgMSDoqrLku6XlpJbnmoTlhYPku7bjgIIK
+# 第 1 課：建立練習專案 + LDO 3.3V 區塊
+
+先讀 `lesson00_tools.md`。
+
+## 1.1 這塊電路在做什麼
+
+ME6217C33M5G 是 3.3V、最大 800 mA 的 LDO。輸入 VCC（USB 5V 或電池經過開關後的電壓），輸出 3V3 給整塊板子。
+輸入輸出各一顆 10uF（大容量，穩定 LDO）加一顆 100nF（濾高頻雜訊）。CE（致能）直接接 VIN，所以有電就輸出。第 4 腳 NC 不接。
+
+參考圖：`reference/ws_grid.png` 第 2 列左邊「U4 ME6217C33M5G」。
+
+## 1.2 接線表（官方原理圖讀出）
+
+| 接腳 | 名稱 | 網路 |
+|---|---|---|
+| U4-1 | VIN | VCC |
+| U4-2 | GND | GND |
+| U4-3 | CE | VCC |
+| U4-4 | NC | （空腳，列在 `nc`） |
+| U4-5 | VOUT | 3V3 |
+| C8-1 / C8-2 | 10uF | GND / VCC |
+| C11-1 / C11-2 | 100nF | GND / VCC |
+| C9-1 / C9-2 | 10uF | GND / 3V3 |
+| C10-1 / C10-2 | 100nF | GND / 3V3 |
+
+## 1.3 你要做的事
+
+1. **建專案**（第二次上課：專案已經建好、頁面已清空，pageUuid = `63f479142d597cdd`，直接從第 2 步開始）：session 不帶專案開 → `new_project.js`，`name` = `ws-esp32s3-lcd28-practice`，`desc` = `Training: replicate Waveshare ESP32-S3-Touch-LCD-2.8 (not a product design)` → 關 session。
+2. **開專案** → `init_docs.js`，記下 `pageUuid`。
+3. **查料號**（`part_lookup`）：
+   - U4：ME6217C33M5G
+   - C8、C9：10uF（官方沒寫封裝；用 0603，例如 C19702）
+   - C11、C10：100nF（用 0402 有完整資料的料號，例如 C307331）
+4. **放元件與接線**：`block_build.js`，區域左下角 (300, 3000)，範圍 x 300–1000、y 3000–3250。
+   - 建議位置：C8 (420, 3100)、C11 (480, 3100)、U4 (600, 3100)、C9 (720, 3100)、C10 (780, 3100)。
+   - 電容方向：看回傳的接腳座標，接 VCC / 3V3 的腳要在上。不對就 `clear_region.js`（x1 300, y1 3000, x2 1000, y2 3250）清掉、換 `rot` 重放。
+   - `power`: `["VCC", "3V3"]`，`ground`: `["GND"]`，`nc`: `["U4-4"]`。
+5. **檢查**：`check.js`，確認 `shorted` = 0。
+6. **關 session**，照第 0 課 0.6 回報。
+
+不要畫第 1 課以外的元件。

@@ -1,1 +1,15 @@
-IyBUU2NoRWxsaXBzZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiRUxMSVBTRSIsInRpY2tldCI6MzUsImlkIjoiY2MzM2Q1NTNiMzRlZTM4ZSJ9fHx7InJhZGl1c1giOjMwLCJyYWRpdXNZIjoyMCwiY2VudGVyWCI6LTE3MCwiY2VudGVyWSI6MzAsInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwiZmlsbENvbG9yIjpudWxsLCJzdHJva2VXaWR0aCI6bnVsbCwiZmlsbFN0eWxlIjpudWxsLCJyb3RhdGlvbiI6MCwiekluZGV4IjoxOSwicGFydElkIjoiMSIsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJ0ZXh0Ijp7IngiOjAsInkiOjAsInJvdGF0aW9uIjozMCwiY29sb3IiOm51bGwsImZvbnRGYW1pbHkiOm51bGwsImZvbnRTaXplIjpudWxsLCJmb250V2VpZ2h0IjpudWxsLCJpdGFsaWMiOm51bGwsInVuZGVybGluZSI6bnVsbCwiYWxpZ24iOiJMRUZUX01JRERMRSIsInZhbHVlIjoiT3ZhbCIsImZpbGxDb2xvciI6bnVsbCwiekluZGV4IjpudWxsLCJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZSwic3RyaWtlb3V0IjpudWxsfX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTWU1CT0wg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU1lNQk9MLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU1lNQk9ML2VsbGlwc2UubWQpCgo=
+# TSchEllipse 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"ELLIPSE","ticket":35,"id":"cc33d553b34ee38e"}||{"radiusX":30,"radiusY":20,"centerX":-170,"centerY":30,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"rotation":0,"zIndex":19,"partId":"1","groupId":"","locked":false,"text":{"x":0,"y":0,"rotation":30,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_MIDDLE","value":"Oval","fillColor":null,"zIndex":null,"groupId":"","locked":false,"strikeout":null}}
+```
+
+## 返回文档
+
+- [返回 SYMBOL 汇总](../../documents/SYMBOL.md)
+- [查看图元定义](../../primitives/SYMBOL/ellipse.md)
+

@@ -1,1 +1,89 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJncm91cElkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5YiG57uE57yW5Y+377ya55u45ZCM5YC855qE5Zu+5YWD5bGe5LqO5ZCM5LiA57uE77ybKirmnKrliIbnu4Tml7bnmoTlj5blgLzop4HkuIsqKuOAglxuXG7imqDvuI8gKirmnKrliIbnu4TlhpnnmoTmmK/mlbDlrZcgYDBgKirvvIjkuI3mmK/lrZfnrKbkuLIgYFwiMFwiYO+8ieKAlOKAlOecn+WunuaVsOaNrumHjCBgXCJncm91cElkXCI6MGAg5Ye6546wXG41IOWNg+S9measoe+8jOiAjCBgXCJncm91cElkXCI6XCIwXCJgICoq5LiA5qyh6YO95rKh5pyJKirvvJtGT09UUFJJTlQg5paH5qGj5LiL6K+l5a2X5q61KirmgZLkuLogMCoq44CCXG7miJDnu4Tml7bmiY3mmK/lrZfnrKbkuLLvvIjnu4TlkIggaWTvvInvvJvmnKrliIbnu4TnmoTliKTlrprmmK/jgIxgZ3JvdXBJZGAg5Li656m65oiWIEZPT1RQUklOVCDmlofmoaPjgI3vvIzmraTml7blhpkqKuaVsOWtlyAwKirjgIJcblxu4pqg77iPIOS4iuaWueeahOexu+WeiyBgc3RyaW5nYCDmr5Tlrp7pmYXlvaLmgIHnqoTvvIjoo4XkuI3kuIvmlbDlrZcgMO+8ieKAlOKAlCoq5pS+5a6957G75Z6L5Lya5rOi5Y+KIHByby0qIOS7k+eahFxu5raI6LS55pa577yM6ZyA6Leo5LuT5Y2P6LCD5ZCO5YaN5pS5KirvvIzmlYXmraTlpITmmoLku6Xor7TmmI7kuLrlh4bjgILmnKzmlofku7blkIQgYEBleGFtcGxlYCDph4znmoRcbmBcImdyb3VwSWRcIjpcIjBcImAg5Lmf5piv5ZCM5LiA6Zeu6aKY77yM5ZCM55CG5oyJ4oCc6K+05piO5Li65YeG4oCd5aSE55CG44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJsb2NrZWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbplIHlrprvvJrplIHlrprlkI4qKuS4jeiDveaLluaLveOAgeS4jeiDveWIoOmZpOOAgeS4jeiDveeUqOm8oOagh+mUruebmOiwg+aVtOWkp+Wwj+OAgeS4jeiDveiwg+aVtOW9oueKtioq44CCXG7lrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJXG7jgIzop6PplIHlubbnu6fnu63jgI3vvIzmiYDku6XkuI3mmK/noaznpoHmraLjgIIiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJsYXllcklkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bGC57yW5Y+344CCXG5cbioq56ys5Yeg5Y+35piv5ZOq5LiA5bGC6KeBIGBFTGF5ZXJDb2RlYCoqIOKAlOKAlCDpgqPmmK/lsYLnvJblj7fnmoTmnprkuL7vvIhgMWAgPSDpobblsYLjgIFgNDdgID0g5a2U5bGCIOKApu+8ie+8jFxu6YeM6Z2i6YCQ5p2h5YaZ5LqG5q+P5Liq57yW5Y+35a+55bqU55qEKirlsYLnsbvlnovlrZfnrKbkuLLlkI0qKuOAglxuXG7imqDvuI8g57G75Z6L5YaZ5oiQICoqYG51bWJlciB8IEVMYXllckNvZGVgKiog6ICM5LiN5piv5Y2V55So5p6a5Li+77ya5a6e6ZmF5pWw5o2u6YeM5bGC5Y+35pys5p2l5bCx5piv5pmu6YCa5pWw5a2X77yMXG7mtojotLnmlrnlpKfph4/mjIkgYG51bWJlcmAg5Lyg5YC877yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p6YKj5Lqb5p6E6YCg54K557yW6K+R5LiN6L+H44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJwYXJ0aXRpb25JZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJ6SW5kZXgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlkIzlsYLlj6DmlL7mrKHluo/vvJsqKlJFR0lPTiDnmoTnvJbnoIHnq6/msqHmnIkgWkluZGV4IOWIhuaUryoq77yM5YaZ55uY5LiN5Lqn5Ye65pys6ZSu77yM5pWF5qCH5Li65Y+v6YCJ44CCIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgIm51bWJlciIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAid2lkdGgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnur/lrr3jgIIqKuW/hemhuyA+IDAqKu+8jOWQpuWImeaVtOihjCBSRUdJT04g5Lya6KKr6Kej56CB56uv6Z2Z6buY5ouS5pS244CCXG5cbuino+eggeerryBgY2hlY2soKWDvvJpgd2lkdGhgIOS4uuepuiAvIGBOYU5gIC8gYDw9IDBgIOaXtuagoemqjOS4jemAmui/h++8jFxuYGNoZWNrKClgIOWksei0peWImSBgZmluaXNoKClgIOi/lOWbniBudWxs44CBKirmlbTmnaEgUkVHSU9OIOebtOaOpea2iOWksSoq77yI5peg5Lu75L2V5oql6ZSZ77yJ44CCXG5cbuKaoO+4jyDov5nmmK8gKipSRUdJT04g54m55pyJ55qE6ZmQ5Yi2KirvvJpgVFBjYkJhc2VgIOezu+eahOWFtuWug+exu+Wei++8iExJTkUgLyBQT0xZIC8gRklMTO+8iVxuKirmsqHmnIkqKui/meadoeagoemqjOOAgu+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAicHJvaGliaXRUeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi56aB5q2i57G75Z6L77yM5Y+v5ZCM5pe25a2Y5Zyo5aSa5Liq77yI5Y+W5YC85LiO5ZCr5LmJ6KeBIEVQcm9oaWJpdFR5cGXvvIlcblxu5pen5qC85byP6YGX55WZ55qE57yW5Y+377yI5LiN5piv5b2T5YmN5Y+W5YC877yM6Kej5p6Q5pe26ZyA5YW85a6577yJ77yaXG4xIOW4g+e6v+S4juaUvue9ruWhq+WFheWMuuWfn+OAgTIg5YWD5Lu244CBMyDov4flrZTjgIE0IOimhumTnOS4juWGheeUteWxguOAgVxuNSDluIPnur/jgIE2IOaUvue9ruWhq+WFheWMuuWfn+OAgTcg6KaG6ZOc44CBOCDlhoXnlLXlsYLvvJtcbioqOSDmmK/jgIznuqbmnZ/ljLrln5/jgI3moIforrAqKuKAlOKAlOaXp+aVsOaNrueUqOWug+ihqOekuuivpeWMuuWfn+exu+Wei+S4uiBDT05TVFJBSU5U77yMXG7op6PmnpDml7bkvJrooqvor4bliKvlubYqKuS7juacrOaVsOe7hOS4reWJlOmZpCoq77yI5LiN5Lya5Ye6546w5Zyo5pyA57uI55qEIHByb2hpYml0VHlwZSDph4zvvInjgIIiLAogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAgICJlbnVtIjogWwogICAgICAgICAgIkNPTVBPTkVOVCIsCiAgICAgICAgICAiVklBIiwKICAgICAgICAgICJUUkFDSyIsCiAgICAgICAgICAiRklMTCIsCiAgICAgICAgICAiQ09QUEVSIiwKICAgICAgICAgICJQTEFORSIKICAgICAgICBdLAogICAgICAgICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgICAgICAgIkNPTVBPTkVOVCI6ICLnpoHmraLlhYPku7YiLAogICAgICAgICAgIlZJQSI6ICLnpoHmraLov4flrZQiLAogICAgICAgICAgIlRSQUNLIjogIuemgeatouW4g+e6vyIsCiAgICAgICAgICAiRklMTCI6ICLnpoHmraLmlL7nva7loavlhYXljLrln58iLAogICAgICAgICAgIkNPUFBFUiI6ICLnpoHmraLopobpk5wiLAogICAgICAgICAgIlBMQU5FIjogIuemgeatouWGheeUteWxgiIKICAgICAgICB9CiAgICAgIH0KICAgIH0sCiAgICAicGF0aCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWMuuWfn+WkluW9ou+8iCoq5aSN5p2C5aSa6L655b2iKirvvIzljbMgYFRQY2JDb21wbGV4UG9seWdvbmDvvInvvJrlpJblsYLmlbDnu4TnmoTmr4/kuKrlhYPntKDmmK/kuIDmnaHlrZDot6/lvoTvvIxcbuavj+S4quWFg+e0oOacrOi6q+WPiOaYr+S4gOS4quWNleWkmui+ueW9ou+8iGBUUGNiU2luZ2xlUG9seWdvbmDvvInjgIJcblxu6K+75rOV5Li6ICoq44CQ5aSW6L2u5buTICsg5YaF5rSe44CRKirvvIzkuJQqKuWPquWPlummluS4quWtkOi3r+W+hCoqXG7vvIjop6PnoIHlmajnmoQgYGZpbmlzaCgpYCDkvJrmiafooYwgYHBhdGggPSBwYXRoWzBdYO+8jOWQjue7reWGhea0nuW9k+WJjeS4jeS8muiiq+S9v+eUqO+8ieOAgiIsCiAgICAgICJ0eXBlIjogImFycmF5IgogICAgfSwKICAgICJuYW1lIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Yy65Z+f5ZCN56ew77yaKirlj6rmnIkgQ09OU1RSQUlOVO+8iOe6puadn++8ieWMuuWfn+aJjeacieWunumZheWQq+S5iSoq77yI5Y+v57y655yB77yJ44CCXG5cbuKaoO+4jyAqKuWIq+aMieOAjFBST0hJQklUIOWMuuWfn+ayoeaciei/meS4qumUruOAjeadpeWGmeino+aekOS7o+eggSoq77ya57yW56CB56uv6K+lIGNhc2UgKirlsJHkuoYgYGJyZWFrYCoq77yMXG5QUk9ISUJJVCDliIbmlK/kuI3ov5Tlm57jgIHnm7TmjqUqKuiQveWIsCBgUmVnaW9uVHlwZWAg5YiG5pSv6L+U5ZueIGAnUFJPSElCSVQnYCoq77yM5omA5Lul55uY5LiK6K+l6ZSuXG7nhafmoLfkvJrlhpnigJTigJTnnJ/lrp7mlbDmja7ph4wgUFJPSElCSVQg5Yy65Z+f55qEIGBuYW1lYCDlsLHmmK/pgqPkuKrlrZfnrKbkuLIgYFwiUFJPSElCSVRcImDvvIxcbuayoeacieS7u+S9leWQjeensOivreS5ieOAglxuKirliKTmlq3ljLrln5/nsbvlnovor7fkuIDlvovnnIsgYHJlZ2lvblR5cGVg77yM5LiN6KaB55yLIGBuYW1lYOOAgioqIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJyZWdpb25UeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Yy65Z+f57G75Z6L44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIlBST0hJQklUIiwKICAgICAgICAiQ09OU1RSQUlOVCIKICAgICAgXSwKICAgICAgImVudW1EZXNjcmlwdGlvbnMiOiB7CiAgICAgICAgIlBST0hJQklUIjogIuemgeatouWMuuWfnyIsCiAgICAgICAgIkNPTlNUUkFJTlQiOiAi57qm5p2f5Yy65Z+fIgogICAgICB9CiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAiZ3JvdXBJZCIsCiAgICAibG9ja2VkIiwKICAgICJsYXllcklkIiwKICAgICJ3aWR0aCIsCiAgICAicHJvaGliaXRUeXBlIiwKICAgICJwYXRoIiwKICAgICJyZWdpb25UeXBlIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIuWMuuWfn1xuXG5QQ0IgLyDlsIHoo4Xln5/ph4znmoQqKuWMuuWfn+WbvuWFgyoq77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6XCJSRUdJT05cImDvvInvvJrlnKjkuIDlnZflsIHpl63lpJblvaLph4zlo7DmmI5cbuOAjOi/meS4gOeJh+WMuuWfn+acieS7gOS5iOmZkOWItuOAje+8jOeUsSBgcmVnaW9uVHlwZWAg5YiG5oiQKirnpoHmraLljLrln58qKuS4jioq57qm5p2f5Yy65Z+fKirkuKTnsbvjgIJcblxu56aB5q2i5Yy65Z+f5LiN5Y+q5piv5LiA5Liq57uY5Zu+5Yqf6IO977ya5a6D5pivKirorr7orqHop4TliJnkuYvlpJbnmoTjgIzljLrln5/nuqbmnZ/kv6Hmga/jgI3ovb3kvZMqKuKAlOKAlFxu6Zmk6L6F5Yqp5omL5bel6K6+6K6h5aSW77yM6L+Y6KaB5L6b6Ieq5Yqo5biD5bGA5biD57q/562J6Ieq5Yqo5YyW5bel5YW36K+75Y+W44CM6L+Z5LiA6IyD5Zu05YaF5LiN6IO95pS+5LuA5LmI44CN77yMXG7lhbfkvZPnpoHku4DkuYjnlLEgYHByb2hpYml0VHlwZWAg5YiX5Ye677yI56aB5q2i5YWD5Lu2IC8g6L+H5a2UIC8g5biD57q/IC8g5aGr5YWFIC8g6KaG6ZOcIC8g5YaF55S15bGC77yJ44CCXG5cbmlkIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInvvIzlvaLmgIHop4EgYFRFbGVtZW50SWRg44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "groupId": {
+      "description": "分组编号：相同值的图元属于同一组；**未分组时的取值见下**。\n\n⚠️ **未分组写的是数字 `0`**（不是字符串 `\"0\"`）——真实数据里 `\"groupId\":0` 出现\n5 千余次，而 `\"groupId\":\"0\"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。\n成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。\n\n⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的\n消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的\n`\"groupId\":\"0\"` 也是同一问题，同理按“说明为准”处理。",
+      "type": "string"
+    },
+    "locked": {
+      "description": "是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。\n实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选\n「解锁并继续」，所以不是硬禁止。",
+      "type": "boolean"
+    },
+    "layerId": {
+      "description": "层编号。\n\n**第几号是哪一层见 `ELayerCode`** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …），\n里面逐条写了每个编号对应的**层类型字符串名**。\n\n⚠️ 类型写成 **`number | ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字，\n消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。",
+      "type": "number"
+    },
+    "partitionId": {
+      "description": "所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid）",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "zIndex": {
+      "description": "同层叠放次序；**REGION 的编码端没有 ZIndex 分支**，写盘不产出本键，故标为可选。",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "width": {
+      "description": "线宽。**必须 > 0**，否则整行 REGION 会被解码端静默拒收。\n\n解码端 `check()`：`width` 为空 / `NaN` / `<= 0` 时校验不通过，\n`check()` 失败则 `finish()` 返回 null、**整条 REGION 直接消失**（无任何报错）。\n\n⚠️ 这是 **REGION 特有的限制**：`TPcbBase` 系的其它类型（LINE / POLY / FILL）\n**没有**这条校验。（mil）",
+      "type": "number"
+    },
+    "prohibitType": {
+      "description": "禁止类型，可同时存在多个（取值与含义见 EProhibitType）\n\n旧格式遗留的编号（不是当前取值，解析时需兼容）：\n1 布线与放置填充区域、2 元件、3 过孔、4 覆铜与内电层、\n5 布线、6 放置填充区域、7 覆铜、8 内电层；\n**9 是「约束区域」标记**——旧数据用它表示该区域类型为 CONSTRAINT，\n解析时会被识别并**从本数组中剔除**（不会出现在最终的 prohibitType 里）。",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "COMPONENT",
+          "VIA",
+          "TRACK",
+          "FILL",
+          "COPPER",
+          "PLANE"
+        ],
+        "enumDescriptions": {
+          "COMPONENT": "禁止元件",
+          "VIA": "禁止过孔",
+          "TRACK": "禁止布线",
+          "FILL": "禁止放置填充区域",
+          "COPPER": "禁止覆铜",
+          "PLANE": "禁止内电层"
+        }
+      }
+    },
+    "path": {
+      "description": "区域外形（**复杂多边形**，即 `TPcbComplexPolygon`）：外层数组的每个元素是一条子路径，\n每个元素本身又是一个单多边形（`TPcbSinglePolygon`）。\n\n读法为 **【外轮廓 + 内洞】**，且**只取首个子路径**\n（解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。",
+      "type": "array"
+    },
+    "name": {
+      "description": "区域名称：**只有 CONSTRAINT（约束）区域才有实际含义**（可缺省）。\n\n⚠️ **别按「PROHIBIT 区域没有这个键」来写解析代码**：编码端该 case **少了 `break`**，\nPROHIBIT 分支不返回、直接**落到 `RegionType` 分支返回 `'PROHIBIT'`**，所以盘上该键\n照样会写——真实数据里 PROHIBIT 区域的 `name` 就是那个字符串 `\"PROHIBIT\"`，\n没有任何名称语义。\n**判断区域类型请一律看 `regionType`，不要看 `name`。**",
+      "type": "string"
+    },
+    "regionType": {
+      "description": "区域类型。",
+      "type": "string",
+      "enum": [
+        "PROHIBIT",
+        "CONSTRAINT"
+      ],
+      "enumDescriptions": {
+        "PROHIBIT": "禁止区域",
+        "CONSTRAINT": "约束区域"
+      }
+    }
+  },
+  "required": [
+    "groupId",
+    "locked",
+    "layerId",
+    "width",
+    "prohibitType",
+    "path",
+    "regionType"
+  ],
+  "description": "区域\n\nPCB / 封装域里的**区域图元**，一行一条（`type:\"REGION\"`）：在一块封闭外形里声明\n「这一片区域有什么限制」，由 `regionType` 分成**禁止区域**与**约束区域**两类。\n\n禁止区域不只是一个绘图功能：它是**设计规则之外的「区域约束信息」载体**——\n除辅助手工设计外，还要供自动布局布线等自动化工具读取「这一范围内不能放什么」，\n具体禁什么由 `prohibitType` 列出（禁止元件 / 过孔 / 布线 / 填充 / 覆铜 / 内电层）。\n\nid 由编辑器生成（随机 16 位十六进制），形态见 `TElementId`。"
+}

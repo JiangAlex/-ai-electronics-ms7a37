@@ -1,1 +1,52 @@
-IyBFTElCXF9EZXZpY2VKbGNMaWJyYXJ5Q2F0ZWdvcnkgZW51bQoKRWFzeUVEQSBTTVQgbGlicmFyeSBjYXRlZ29yeQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRUxJQl9EZXZpY2VKbGNMaWJyYXJ5Q2F0ZWdvcnkKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkVYVEVORAoKPC90ZD48dGQ+CgpgJ2V4dGVuZCdgCgo8L3RkPjx0ZD4KCuaJqeWxleW6kwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU1RBTkRBUkQKCjwvdGQ+PHRkPgoKYCdzdGFuZGFyZCdgCgo8L3RkPjx0ZD4KCuWfuuehgOW6kwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# ELIB\_DeviceJlcLibraryCategory enum
+
+EasyEDA SMT library category
+
+## Signature
+
+```typescript
+enum ELIB_DeviceJlcLibraryCategory
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+EXTEND
+
+</td><td>
+
+`'extend'`
+
+</td><td>
+
+扩展库
+
+</td></tr>
+<tr><td>
+
+STANDARD
+
+</td><td>
+
+`'standard'`
+
+</td><td>
+
+基础库
+
+</td></tr>
+</tbody></table>

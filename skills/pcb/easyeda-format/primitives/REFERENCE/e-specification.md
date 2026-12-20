@@ -1,1 +1,30 @@
-IyBFU3BlY2lmaWNhdGlvbgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuieuuS4neWei+WPtwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTTJgIHwgc3RyaW5nIHwgTTIg6J665LidIHwKfCBgTTNgIHwgc3RyaW5nIHwgTTMg6J665LidIHwKfCBgTTRgIHwgc3RyaW5nIHwgTTQg6J665LidIHwKfCBgTTVgIHwgc3RyaW5nIHwgTTUg6J665LidIHwKfCBgTTZgIHwgc3RyaW5nIHwgTTYg6J665LidIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLXNwZWNpZmljYXRpb24uanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXNwZWNpZmljYXRpb24ubWQpCgo=
+# ESpecification
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+螺丝型号
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `M2` | string | M2 螺丝 |
+| `M3` | string | M3 螺丝 |
+| `M4` | string | M4 螺丝 |
+| `M5` | string | M5 螺丝 |
+| `M6` | string | M6 螺丝 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-specification.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-specification.md)
+

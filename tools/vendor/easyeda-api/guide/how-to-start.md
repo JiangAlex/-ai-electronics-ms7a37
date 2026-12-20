@@ -1,1 +1,316 @@
-IyBIb3cgdG8gR2V0IFN0YXJ0ZWQgPEJhZGdlIHR5cGU9InRpcCIgdGV4dD0iSW50cm8iIC8+Cgo6OjogdGlwIEZvciBBSSBjb2RpbmcgYXNzaXN0YW50czogaW5pdGlhbGl6aW5nIGFuIGV4dGVuc2lvbiBwcm9qZWN0CgpJZiB5b3UgYXJlIHVzaW5nIGFuIEFJIGNvZGluZyBhc3Npc3RhbnQgKHN1Y2ggYXMgQ2xhdWRlIENvZGUsIE9wZW5Db2RlLCBRd2VuQ29kZSwgR2l0SHViIENvcGlsb3QsIGV0Yy4pIHRvIGhlbHAgaW5pdGlhbGl6ZSBhbiBleHRlbnNpb24gcHJvamVjdCwgYXNrIHRoZSBBSSB0byBmb2xsb3cgdGhlIFtGb3IgQUkgaW5pdGlhbGl6YXRpb24gZG9jdW1lbnRdKGh0dHBzOi8vcHJvZG9jcy5lYXN5ZWRhLmNvbS9kb2NzL2hvdy10by1zdGFydC1mb3ItYWkubWQpLiBUaGF0IGRvY3VtZW50IHJlbW92ZXMgR1VJIHN0ZXBzIGFuZCBpcyB3cml0dGVuIGZvciBBSS1kcml2ZW4gZXhlY3V0aW9uLCB3aGlsZSB0aGlzIGRvY3VtZW50IGlzIGludGVuZGVkIGZvciBodW1hbiBkZXZlbG9wZXJzLgoKWW91IGNhbiBhbHNvIGNvcHkgdGhlIHByb21wdCBiZWxvdyBkaXJlY3RseSB0byB5b3VyIEFJIGNvZGluZyBhc3Npc3RhbnQ6CgpgYGB0ZXh0ClBsZWFzZSBoZWxwIG1lIGluaXRpYWxpemUgYSBuZXcgRWFzeUVEQSBQcm8gZXh0ZW5zaW9uIHByb2plY3QgYXMgZm9sbG93czoKMS4gU3RyaWN0bHkgZm9sbG93IHRoZSBzdGVwcyBpbiBodHRwczovL3Byb2RvY3MuZWFzeWVkYS5jb20vZG9jcy9ob3ctdG8tc3RhcnQtZm9yLWFpLm1kOwoyLiBDb25maXJtIHRoZSBleHRlbnNpb24gaW5mb3JtYXRpb24gd2l0aCBtZSBmaXJzdCAobmFtZSwgZGlzcGxheU5hbWUsIGRlc2NyaXB0aW9uLCBwdWJsaXNoZXIsIGxpY2Vuc2UsIGFuZCBwcm9qZWN0IHB1cnBvc2UpOwozLiBWZXJpZnkgdGhlIHJlc3VsdCBhZnRlciBlYWNoIGtleSBjb21tYW5kLCB0aGVuIHJlcG9ydCB0aGUgcGF0aCBvZiB0aGUgLmVleHQgYXJ0aWZhY3QgYW5kIHRoZSBmb2xsb3ctdXAgc3RlcHMgcmVxdWlyZWQgdG8gaW1wb3J0IGl0IGludG8gRWFzeUVEQSBQcm8uCmBgYAoKOjo6CgpJbiB0aGUgRWFzeUVEQSBQcm9mZXNzaW9uYWwgZXh0ZW5zaW9uIGVuZ2luZSwgYWxsIGV4dGVuc2lvbnMgYXJlIGluZGVwZW5kZW50IEphdmFTY3JpcHQgc2NyaXB0cyBydW5uaW5nIHVuZGVyIHRoZWlyIG93biBzY29wZSBjaGFpbnMuCgpFYWNoIGV4dGVuc2lvbiByZXF1aXJlcyBhIFVVSUQgYXMgdGhlIHVuaXF1ZWx5IGlkZW50aWZpYWJsZSBuYW1lIG9mIHRoZSBleHRlbnNpb24sIGFuZCB0aGlzIFVVSUQgZXhpc3RzIGluIHR3byBjYXNlczoKCjEuIHRoZSBleHRlbnNpb24gaGFzIGJlZW4gaW5jbHVkZWQgYW5kIHJlZmVyZW5jZWQgZnJvbSB0aGUgRWFzeUVEQSBQcm8gRXh0ZW5zaW9uIFN0b3JlLCBvciB0aGUgZXh0ZW5zaW9uIGRldmVsb3BlciBoYXMgcmVxdWVzdGVkIGEgVVVJRCBmb3IgdGhlIGV4dGVuc2lvbiBhbmQgZmlsbGVkIGluIHRoZSBgdXVpZGAgZmllbGQgaW4gYGV4dGVuc2lvbi5qc29uYCwgaW4gdGhpcyBjYXNlLCB0aGUgVVVJRCBpcyBhbiBhdXRvLWdlbmVyYXRlZCAzMi1iaXQgc3RyaW5nLCBhbmQgeW91IGNhbiBmaW5kIGl0IG9uIHRoZSBFeHRlbnNpb24gU3RvcmUgcGFnZSBmb3IgdGhlIGV4dGVuc2lvbjsKMi4gaWYgdGhlIGV4dGVuc2lvbiBpcyBub3QgaW5jbHVkZWQgYW5kIGRvZXMgbm90IGZpbGwgaW4gdGhlIGB1dWlkYCBmaWVsZCwgdGhlbiB0aGUgVVVJRCBpcyB0aGUgYG5hbWVgIGZpZWxkIGRlZmluZWQgYnkgdGhlIGV4dGVuc2lvbiBkZXZlbG9wZXIgaW4gYGV4dGVuc2lvbi5qc29uYCwgcGxlYXNlIGJlIGNhcmVmdWwgYWJvdXQgdXNpbmcgdGhpcyBmaWVsZCBhcyB0aGUgbmFtZSBvZiB0aGUgZXh0ZW5zaW9uJ3MgaW50ZXJkZXBlbmRlbnQgcmVmZXJlbmNlcyBhcyBpdCBpcyBhbHdheXMgdmFyaWFibGUgYW5kIG1heSBiZSByZW5hbWVkLgoKOjo6IGluZm8KCklmIHlvdSBhcmUgdXNpbmcgW2Vhc3llZGEtYXBpLXNka10oLi9hbmNpbGxhcnktcHJvamVjdHMvZWFzeWVkYS1hcGktc2RrKSwgYSBuZXcgVVVJRCB3aWxsIGJlIGF1dG9tYXRpY2FsbHkgZ2VuZXJhdGVkIGZvciB5b3UgdGhlIGZpcnN0IHRpbWUgeW91IHJ1biBgbnBtIHJ1biBidWlsZGAuCgpJZiB5b3Ugd2lzaCB0byBidWlsZCB0aGUgZnVsbCBkZXZlbG9wbWVudCBlbnZpcm9ubWVudCBtYW51YWxseSwgeW91IGNhbiBhbHNvIHNhZmVseSB1c2UgPGNvZGUgaWQ9ImdlbmVyYXRlZFV1aWQiPjwvY29kZT4gYXMgdGhlIFVVSUQgZm9yIHRoZSBuZXcgZXh0ZW5zaW9uLCB3aGljaCBpcyByYW5kb21seSBnZW5lcmF0ZWQgd2hlbiB5b3UgdmlzaXQgdGhlIGN1cnJlbnQgcGFnZS4KCjo6OgoKQWxsIHVzZXIgZXh0ZW5zaW9ucyBydW4gbG9jYWxseSBvbiB0aGUgY2xpZW50LCB3aGljaCBtZWFucyB5b3UgY2FuIHdyaXRlIHRoZW0gaW4gSmF2YVNjcmlwdCBhY2NvcmRpbmcgdG8gdGhlIFtFQ01BU2NyaXB0IE5leHRdKGh0dHBzOi8vMjYyLmVjbWEtaW50ZXJuYXRpb25hbC5vcmcvKSBzcGVjaWZpY2F0aW9uLCBidXQgbm90ZSB0aGF0IGluIHRoZSBtYWluIHRocmVhZCwgdGhlcmUgYXJlIGxpbWl0YXRpb25zIG9uIGFjY2Vzc2luZyB0aGUgRE9NLCBleHRlcm5hbCByZXF1ZXN0cywgbG9jYWwgZmlsZSBzeXN0ZW0sIGFuZCBvdGhlciBicm93c2VyIEFQSXMuIEhvd2V2ZXIsIGl0IHNob3VsZCBiZSBub3RlZCB0aGF0IGluIHRoZSBtYWluIHRocmVhZCwgY2FsbHMgdG8gdGhlIERPTSwgZXh0ZXJuYWwgcmVxdWVzdHMsIGxvY2FsIGZpbGVzeXN0ZW0sIGFuZCBvdGhlciBicm93c2VyIEFQSXMgd2lsbCBiZSBsaW1pdGVkLCBhbmQgd2Ugd2lsbCBwcm92aWRlIHByZWRlZmluZWQgaW50ZXJmYWNlcyBpbiB0aGUgZXh0ZW5zaW9uIEFQSXMgdG8gYWRkcmVzcyB0aGUgbmVlZCBmb3IgdGhpcyB0eXBlIG9mIGFjY2Vzcy4KCjo6OiB0aXAKCkVhc3lFREEgb2ZmZXJzIGEgd2lkZSByYW5nZSBvZiBleHRlbnNpb24gZXhhbXBsZXMsIGFsbG93aW5nIHVzZXJzIHRvIHZpZXcgdGhlIHNvdXJjZSBjb2RlIGFuZCBjb21waWxlIGl0IGZvciB1c2U6CkV4dGVuc2lvbnMgc291cmNlIGNvZGU6IFtodHRwczovL2dpdGh1Yi5jb20vZWFzeWVkYV0oaHR0cHM6Ly9naXRodWIuY29tL2Vhc3llZGEpCkV4dGVuc2lvbnMgbWFya2V0cGxhY2UgOiBbaHR0cHM6Ly9qbGNleHQuY29tL10oaHR0cHM6Ly9qbGNleHQuY29tLykKCjo6OgoKIyMgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQgKENvbXB1dGVyKQoKSW4gb3JkZXIgdG8gZmFjaWxpdGF0ZSB0aGUgZW52aXJvbm1lbnQgY29uZmlndXJhdGlvbiwgd2UgcHJvdmlkZSBbZWFzeWVkYS1hcGktc2RrXShodHRwczovL2dpdGVlLmNvbS9qbGNlZGEvZWFzeWVkYS1hcGktc2RrKSwgYW5kIHdlIHJlY29tbWVuZCBhbGwgZGV2ZWxvcGVycyB0byB1c2UgdGhpcyBTREsgZm9yIGRldmVsb3BtZW50LCBhbmQgdGhpcyBkb2N1bWVudCB3aWxsIGJlIGJhc2VkIG9uIHRoaXMgU0RLIHRvIGV4cGxhaW4uIFlvdSBjYW4gZ2V0IGFuZCBjb25maWd1cmUgdGhlIFNESyBlbnZpcm9ubWVudCBpbiB0aGUgZm9sbG93aW5nIHdheXM6CgojIyMgSS4gSW5zdGFsbCBWaXN1YWwgU3R1ZGlvIENvZGUKClZpc3VhbCBTdHVkaW8gQ29kZSBpcyB0aGUgbW9zdCByZWNvbW1lbmRlZCBJREUgZm9yIG5vdmljZSBkZXZlbG9wZXJzLCBoZXJlYWZ0ZXIgcmVmZXJyZWQgdG8gYXMgKipWU0NvZGUqKiwgYW5kIHlvdSBjYW4gZG93bmxvYWQgaXQgZnJvbSBpdHMgW29mZmljaWFsIHdlYnNpdGVdKGh0dHBzOi8vY29kZS52aXN1YWxzdHVkaW8uY29tLyNhbHQtZG93bmxvYWRzKS4KCklmIHlvdSBkb24ndCB1bmRlcnN0YW5kIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gdGhlIHZlcnNpb25zLCBwbGVhc2UgZG93bmxvYWQgdGhlIHZlcnNpb24gaW5kaWNhdGVkIGluIHRoZSBmaWd1cmUgYmVsb3cgKFdpbmRvd3MgU3lzdGVtIEluc3RhbGxlciB4NjQpOgoKIVtWUyBDb2RlIFdpbmRvd3MgU3lzdGVtIEluc3RhbGxlciB4NjRdKC9zdG9yYWdlL2ltYWdlcy9jbi9hcGkvZ3VpZGUvaG93LXRvLXN0YXJ0L2hvdy10by1zdGFydF8yMDI0MDcyOV8xNzA2NTEucG5nKQoKIyMjIElJLiBJbnN0YWxsIEdpdAoKR2l0IGlzIHRoZSByZWNvbW1lbmRlZCB0b29sIGZvciBwdWxsaW5nIFNES3MsIGFuZCB5b3UgY2FuIGRvd25sb2FkIGl0IGZyb20gaXRzIFtvZmZpY2lhbCB3ZWJzaXRlXShodHRwczovL2dpdC1zY20uY29tL2Rvd25sb2FkKS4KCk9uIHRoZSByaWdodCBzaWRlIG9mIHRoZSBvZmZpY2lhbCBkb3dubG9hZCBwYWdlLCBjbGljayBgRG93bmxvYWQgZm9yIFdpbmRvd3NgOgoKIVtHaXQgRG93bmxvYWQgZm9yIFdpbmRvd3NdKC9zdG9yYWdlL2ltYWdlcy9jbi9hcGkvZ3VpZGUvaG93LXRvLXN0YXJ0L2hvdy10by1zdGFydF8yMDI0MDcyOV8xNzA3NDYucG5nKQoKIyMjIElJSS4gSW5zdGFsbCBOb2RlLmpzCgpOb2RlLmpzIGlzIHRoZSBydW50aW1lIHNvZnR3YXJlIG5lY2Vzc2FyeSB0byBidWlsZCBUeXBlU2NyaXB0IG5hdGl2ZWx5LCBhbmQgeW91IGNhbiBkb3dubG9hZCBpdCBmcm9tIGl0cyBbb2ZmaWNpYWwgd2Vic2l0ZV0oaHR0cHM6Ly9ub2RlanMub3JnL2VuL2Rvd25sb2FkL3ByZWJ1aWx0LWluc3RhbGxlcikuCgpUaGUgb2ZmaWNpYWwgZG93bmxvYWQgcGFnZSBpcyBhIGd1aWRlZCBpbnRlcmFjdGl2ZSBwYWdlLCBzbyBpZiB5b3UgZG9uJ3QgbmVlZCBpdCwganVzdCBmb2xsb3cgdGhlIGluc3RydWN0aW9ucyBiZWxvdzoKCkkgd2FudCBgQ3VycmVudGAgdmVyc2lvbiBvZiBOb2RlLmpzIGZvciBgV2luZG93c2AgcnVubmluZyBgeDY0YAoKVGhlbiBjbGljayB0aGUgYERvd25sb2FkIE5vZGUuanNgIGJ1dHRvbiB0byBkb3dubG9hZCB0aGUgTm9kZS5qcyBpbnN0YWxsZXIuCgo6Ojogd2FybmluZwoKSWYgeW91IHdpc2ggdG8gdXNlIGEgY3VzdG9taXplZCB2ZXJzaW9uIG9mIE5vZGUuanMsIG1ha2Ugc3VyZSBpdCBpcyBubyBsb3dlciB0aGFuIGAyMC41LjBgLCB3aGljaCBpcyB0aGUgbWluaW11bSB2ZXJzaW9uIHJlcXVpcmVkIGZvciB0aGlzIHByb2plY3QuCgo6OjoKCjo6OiB0aXAKCllvdSBjYW4gY2hlY2sgdGhlIHZlcnNpb24gb2YgTm9kZS5qcyB5b3UgaGF2ZSBpbnN0YWxsZWQgYnkgdHlwaW5nIGBub2RlIC12YCBpbiB0aGUgY29uc29sZSwgaWYgdGhlIHZlcnNpb24gaXMgbG93ZXIgdGhhbiBgMjAuNS4wYCwgZm9sbG93IHRoZSBzdGVwcyBhYm92ZSB0byBpbnN0YWxsIE5vZGUuanMuCgo6OjoKCiMjIyBJVi4gR2V0dGluZyBTREsgTG9jYWxseQoKTm93IHlvdSBjYW4gY2hvb3NlIGVpdGhlciBvZiB0aGUgZm9sbG93aW5nIHR3byB3YXlzIHRvIGdldCB0aGUgU0RLLCB5b3UgY2FuIGNob29zZSBvbmUgYWNjb3JkaW5nIHRvIHlvdXIgcHJlZmVyZW5jZToKCjo6OiBkZXRhaWxzIEluaXRpYWxpemUgdXNpbmcgbnB4IGNvbW1hbmQKCjEuIEJlZm9yZSB5b3Ugc3RhcnQsIHlvdSBuZWVkIHRvIGZpcnN0IGNyZWF0ZSBhIHN1YmZvbGRlciBvbiB5b3VyIGxvY2FsIGRpc2Mgd2hlcmUgeW91IHdpbGwga2VlcCBhbGwgeW91ciBkZXZlbG9wbWVudCBtYXRlcmlhbHMuIEZvciBleGFtcGxlLCB5b3UgY2FuIGNyZWF0ZSBhIHN1YmZvbGRlciBuYW1lZCBgZWFzeWVkYS1leHRlbnNpb25gIHVuZGVyIHRoZSBgRDpgIGRpc2MuCgogICAgOjo6IHdhcm5pbmcKCiAgICBQbGVhc2UgdHJ5IG5vdCB0byBpbmNsdWRlIGBzcGFjZXNgIGBub24tQVNDSUkgY2hhcmFjdGVyc2AgaW4gdGhlIHBhdGggdG8gYXZvaWQgc3VycHJpc2VzIGluIHN1YnNlcXVlbnQgb3BlcmF0aW9ucy4KCiAgICA6OjoKCjIuIE9uY2UgY3JlYXRlZCwgb3BlbiB0aGUgV2luZG93cyBQb3dlclNoZWxsIHRvb2wgKHJpZ2h0LWNsaWNrIG9uIHRoZSBgV2luZG93cyBMb2dvIEtleWAgYW5kIHNlbGVjdCB0aGUgYFdpbmRvd3MgUG93ZXJTaGVsbCAoQWRtaW5pc3RyYXRvcilgIG9wdGlvbikuCgozLiBOYXZpZ2F0ZSB3aXRoaW4gV2luZG93cyBQb3dlclNoZWxsIHRvIHRoZSBmb2xkZXIgeW91IGp1c3QgY3JlYXRlZCwgaW4gdGhpcyBjYXNlIHRoZSBgRDpcZWFzeWVkYS1leHRlbnNpb25gIGZvbGRlciwgYW5kIGV4ZWN1dGUgYGNkICJEOlxlYXN5ZWRhLWV4dGVuc2lvbiJgOgoKICAgICFbUG93ZXJTaGVsbCBjZF0oL3N0b3JhZ2UvaW1hZ2VzL2VuL2FwaS9ndWlkZS9ob3ctdG8tc3RhcnQvaG93LXRvLXN0YXJ0XzIwMjQwODAyXzE1NDkzMy5wbmcpCgogICAgOjo6IHRpcAoKICAgIFRoZSBkb3VibGUgcXVvdGVzIGAiImAgaGVyZSBhcmUgaGFsZi13aWR0aCBjaGFyYWN0ZXJzLCBhbmQgdGhleSBjYW5ub3QgYmUgb21pdHRlZCB3aGVuIHRoZSBwYXRoIGNvbnRhaW5zIGBzcGFjZXNgLgoKICAgIDo6OgoKNC4gRXhlY3V0ZSB0aGUgZm9sbG93aW5nIGNvbW1hbmQ6CgogICAgYGBgc2hlbGwKICAgIG5weCBnaXRodWI6ZWFzeWVkYS9lYXN5ZWRhLWFwaS1zZGsgbXktZXh0ZW5zaW9uCiAgICBgYGAKCjo6OgoKOjo6IGRldGFpbHMgSW5pdGlhbGl6ZSB1c2luZyBnaXQgY29tbWFuZAoKMS4gQmVmb3JlIHlvdSBzdGFydCwgeW91IG5lZWQgdG8gZmlyc3QgY3JlYXRlIGEgc3ViZm9sZGVyIG9uIHlvdXIgbG9jYWwgZGlzYyB3aGVyZSB5b3Ugd2lsbCBrZWVwIGFsbCB5b3VyIGRldmVsb3BtZW50IG1hdGVyaWFscy4gRm9yIGV4YW1wbGUsIHlvdSBjYW4gY3JlYXRlIGEgc3ViZm9sZGVyIG5hbWVkIGBlYXN5ZWRhLWV4dGVuc2lvbmAgdW5kZXIgdGhlIGBEOmAgZGlzYy4KCiAgICA6Ojogd2FybmluZwoKICAgIFBsZWFzZSB0cnkgbm90IHRvIGluY2x1ZGUgYHNwYWNlc2AgYG5vbi1BU0NJSSBjaGFyYWN0ZXJzYCBpbiB0aGUgcGF0aCB0byBhdm9pZCBzdXJwcmlzZXMgaW4gc3Vic2VxdWVudCBvcGVyYXRpb25zLgoKICAgIDo6OgoKMi4gT25jZSBjcmVhdGVkLCBvcGVuIHRoZSBXaW5kb3dzIFBvd2VyU2hlbGwgdG9vbCAocmlnaHQtY2xpY2sgb24gdGhlIGBXaW5kb3dzIExvZ28gS2V5YCBhbmQgc2VsZWN0IHRoZSBgV2luZG93cyBQb3dlclNoZWxsIChBZG1pbmlzdHJhdG9yKWAgb3B0aW9uKS4KCjMuIE5hdmlnYXRlIHdpdGhpbiBXaW5kb3dzIFBvd2VyU2hlbGwgdG8gdGhlIGZvbGRlciB5b3UganVzdCBjcmVhdGVkLCBpbiB0aGlzIGNhc2UgdGhlIGBEOlxlYXN5ZWRhLWV4dGVuc2lvbmAgZm9sZGVyLCBhbmQgZXhlY3V0ZSBgY2QgIkQ6XGVhc3llZGEtZXh0ZW5zaW9uImA6CgogICAgIVtQb3dlclNoZWxsIGNkXSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL2d1aWRlL2hvdy10by1zdGFydC9ob3ctdG8tc3RhcnRfMjAyNDA4MDJfMTU0OTMzLnBuZykKCiAgICA6OjogdGlwCgogICAgVGhlIGRvdWJsZSBxdW90ZXMgYCIiYCBoZXJlIGNhbm5vdCBiZSBvbWl0dGVkIHdoZW4gdGhlIHBhdGggY29udGFpbnMgYHNwYWNlc2AuCgogICAgOjo6Cgo0LiBEZXBlbmRpbmcgb24geW91ciBuZXR3b3JrIGVudmlyb25tZW50LCBleGVjdXRlIG9uZSBvZiB0aGUgZm9sbG93aW5nIGNvbW1hbmRzOgoKICAgIGBgYHNoZWxsCiAgICBnaXQgY2xvbmUgLS1kZXB0aD0xIGh0dHBzOi8vZ2l0aHViLmNvbS9lYXN5ZWRhL2Vhc3llZGEtYXBpLXNkay5naXQgbXktZXh0ZW5zaW9uCiAgICBgYGAKCjo6OgoKIyMjIFYuIEdldCBWUyBDb2RlIEV4dGVuc2lvbgoKMS4gRmlyc3QgeW91IG5lZWQgdG8gc3RhcnQgVlMgQ29kZSBhbmQgb3BlbiB0aGUgZm9sZGVyIG9mIHRoZSBwcm9qZWN0IHlvdSBwdWxsZWQgaW4gdGhlIHByZXZpb3VzIHN0YWdlIGluc2lkZSBpdCAoZS5nLiBgRDpcZWFzeWVkYS1leHRlbnNpb25cbXktZXh0ZW5zaW9uYCkuCgogICAgIVtWUyBDb2RlIE9wZW4gRm9sZGVyXSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL2d1aWRlL2hvdy10by1zdGFydC9ob3ctdG8tc3RhcnRfMjAyNDA4MDJfMTU1MTQ0LnBuZykKCjIuIFRoZW4gc3dpdGNoIHRvIHRoZSBFeHRlbnNpb25zIHBhZ2UgKHNob3J0Y3V0IDxrYmQ+Q3RybDwva2JkPiArIDxrYmQ+U2hpZnQ8L2tiZD4gKyA8a2JkPlg8L2tiZD4pIGFuZCBzZWFyY2ggZm9yIGFuZCBpbnN0YWxsIHRoZSBmb2xsb3dpbmcgYXBwcyBpbiB0aGUgc2VhcmNoIGJveCBhdCB0aGUgdG9wOgoKICAgIDEuIGBDb2RlIFNwZWxsIENoZWNrZXJgIGJ5IFN0cmVldCBTaWRlIFNvZnR3YXJlCiAgICAyLiBgRVNMaW50YCBieSBNaWNyb3NvZnQKICAgIDMuIGBFZGl0b3JDb25maWcgZm9yIFZTIENvZGVgIGJ5IEVkaXRvckNvbmZpZwoKICAgICFbVlMgQ29kZSBTZWFyY2ggRXh0ZW5zaW9uc10oL3N0b3JhZ2UvaW1hZ2VzL2VuL2FwaS9ndWlkZS9ob3ctdG8tc3RhcnQvaG93LXRvLXN0YXJ0XzIwMjQwODAyXzE1NTI0OS5wbmcpCgozLiBBbGwgZXh0ZW5zaW9ucyBhcmUgcHJlLWNvbmZpZ3VyZWQgd2l0aGluIHRoZSBTREsgYW5kIHNhdmVkIGluIHRoZWlyIGNvcnJlc3BvbmRpbmcgY29uZmlndXJhdGlvbiBmaWxlcywgYW5kIHlvdSBkb24ndCBuZWVkIHRvIGRvIGFueSBhZGRpdGlvbmFsIGNvbmZpZ3VyYXRpb24gb24gdGhlbSB1bmxlc3MgeW91IHVuZGVyc3RhbmQgd2hhdCB5b3UncmUgZG9pbmcuCgojIyBCdWlsZCB0aGUgRmlyc3QgRWFzeUVEQSBQcm9mZXNzaW9uYWwgRXh0ZW5zaW9uCgojIyMgSS4gTGlzdCBvZiBGaWxlcwoKVGhlIFNESyBjb21lcyBwcmUtY29uZmlndXJlZCB3aXRoIGFsbCB0aGUgbmVjZXNzYXJ5IGNvbXBvbmVudHMgb2YgdGhlIGRldmVsb3BtZW50IGVudmlyb25tZW50LCBzbyB5b3UgY2FuIHJlZmVyIHRvIHRoZSBmb2xsb3dpbmcgbGlzdCBvZiBmaWxlcyB0byBzZWUgd2hhdCBlYWNoIG9uZSBkb2VzOgoKYGBgCuKUnOKUgOKUgOKUgC5odXNreSAgICAgICAgICAgICAgQXV0byBTY3JpcHQgRGlyZWN0b3J5CuKUnOKUgOKUgOKUgC52c2NvZGUgICAgICAgICAgICAgVlMgQ29kZSBDb25maWd1cmF0aW9uIEZpbGUgRGlyZWN0b3J5CuKUgiAgIOKUnOKUgOKUgOKUgGV4dGVuc2lvbnMuanNvbiBSZWNvbW1lbmRlZCBFeHRlbnNpb25zCuKUgiAgIOKUlOKUgOKUgOKUgHNldHRpbmdzLmpzb24gICBFeHRlbnNpb24gQ29uZmlndXJhdGlvbgrilJzilIDilIDilIBidWlsZCAgICAgICAgICAgICAgIEV4dGVuc2lvbiBQYWNrIENvbXBpbGF0aW9uIERpcmVjdG9yeQrilIIgICDilJzilIDilIDilIBkaXN0ICAgICAgICAgICAgRXh0ZW5zaW9uIFBhY2sgQ29tcGlsYXRpb24gUmVzdWx0IERpcmVjdG9yeQrilIIgICDilJTilIDilIDilIBwYWNrYWdlZC50cyAgICAgQ29tcGlsZSBTY3JpcHRzCuKUnOKUgOKUgOKUgGNvbmZpZyAgICAgICAgICAgICAgRVNCdWlsZCBDb25maWd1cmF0aW9uIERpcmVjdG9yeQrilJzilIDilIDilIBkaXN0ICAgICAgICAgICAgICAgIENvbXBpbGF0aW9uIFJlc3VsdHMgRGlyZWN0b3J5CuKUnOKUgOKUgOKUgGlmcmFtZSAgICAgICAgICAgICAgSUZyYW1lIElubGluZSBGcmFtZSBEaXJlY3RvcnkK4pSc4pSA4pSA4pSAaW1hZ2VzICAgICAgICAgICAgICBFeHRlbnNpb24gUHJldmlldyBJbWFnZSBEaXJlY3RvcnkK4pSCICAg4pSc4pSA4pSA4pSAYmFubmVyLnBuZyAgICAgIEV4dGVuc2lvbiBCYW5uZXIgSW1hZ2UK4pSCICAg4pSU4pSA4pSA4pSAbG9nby5wbmcgICAgICAgIEV4dGVuc2lvbiBMb2dvIEltYWdlCuKUnOKUgOKUgOKUgGxvY2FsZXMgICAgICAgICAgICAgRXh0ZW5kZWQgTXVsdGlsaW5ndWFsIERpcmVjdG9yeQrilIIgICDilJzilIDilIDilIBlbi5qc29uICAgICAgICAgRW5nbGlzaCBMYW5ndWFnZSBUcmFuc2xhdGlvbiBGaWxlCuKUgiAgIOKUlOKUgOKUgOKUgHpoLUhhbnMuanNvbiAgICBTaW1wbGlmaWVkIENoaW5lc2UgTGFuZ3VhZ2UgVHJhbnNsYXRpb24gRmlsZQrilJzilIDilIDilIBub2RlX21vZHVsZXMgICAgICAgIE5QTSBEZXBlbmRlbmN5IE1vZHVsZSBEaXJlY3RvcnkK4pSc4pSA4pSA4pSAc3JjICAgICAgICAgICAgICAgICBFeHRlbnNpb24ncyBNYWluIFNvdXJjZSBDb2RlIERpcmVjdG9yeQrilJzilIDilIDilIAuZWRhaWdub3JlICAgICAgICAgIEVEQSBJZ25vcmUgRmlsZSBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgC5lZGl0b3Jjb25maWcgICAgICAgRWRpdG9yIEJhc2UgRm9ybWF0IENvbmZpZ3VyYXRpb24K4pSc4pSA4pSA4pSALmVzbGludHJjLmpzICAgICAgICBFU0xpbnQgQXV0b21hdGljIENvZGUgQ29uc3RyYWludCBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgC5naXRhdHRyaWJ1dGVzICAgICAgR2l0IEF0dHJpYnV0ZSBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgC5naXRpZ25vcmUgICAgICAgICAgR2l0IElnbm9yZXMgRmlsZSBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgC5wcmV0dGllcmlnbm9yZSAgICAgUHJldHRpZXIgSWdub3JlcyBGaWxlIENvbmZpZ3VyYXRpb24K4pSc4pSA4pSA4pSALnByZXR0aWVycmMuanMgICAgICBQcmV0dGllciBBdXRvIEZvcm1hdCBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgExJQ0VOU0UgICAgICAgICAgICAgT3BlbiBTb3VyY2UgTGljZW5zZQrilJzilIDilIDilIBSRUFETUUubWQgICAgICAgICAgIFByb2plY3QgSW50cm9kdWN0aW9uCuKUnOKUgOKUgOKUgGV4dGVuc2lvbi5qc29uICAgICAgRWFzeUVEQSBQcm9mZXNzaW9uYWwgRXh0ZW5zaW9uIENvbmZpZ3VyYXRpb24K4pSc4pSA4pSA4pSAcGFja2FnZS5qc29uICAgICAgICBOUE0gUGFja2FnZSBDb25maWd1cmF0aW9uCuKUnOKUgOKUgOKUgHBhY2thZ2UtbG9jay5qc29uICAgTlBNIFBhY2thZ2UgRGVwZW5kZW5jeSBMb2NraW5nIENvbmZpZ3VyYXRpb24K4pSU4pSA4pSA4pSAdHNjb25maWcuanNvbiAgICAgICBUeXBlU2NyaXB0IENvbXBpbGF0aW9uIENvbmZpZ3VyYXRpb24KYGBgCgojIyMgSUkuIEV4dGVuc2lvbiBDb25maWd1cmF0aW9uCgpFYXN5RURBIFByb2Zlc3Npb25hbCBoYXMgYSBjdXN0b20gY29uZmlndXJhdGlvbiBmaWxlLCBpLmUuIGBleHRlbnNpb24uanNvbmAgZmlsZSBpbiB0aGUgcm9vdCBkaXJlY3Rvcnkgb2YgdGhlIFNESywgdGhlIGNvbnRlbnRzIG9mIHdoaWNoIHdpbGwgYmUgZnVsbHkgcmVhZCBieSBFYXN5RURBIFByb2Zlc3Npb25hbCBhbmQgd2lsbCBiZSBzaG93biBpbiB0aGUgZGlzcGxheSBhbmQgcnVubmluZyBwcm9jZXNzIG9mIHRoZSBleHRlbnNpb24gcGFja2FnZSwgdGhlIGZvbGxvd2luZyBpcyB0aGUgZGVmYXVsdCBjb250ZW50cyBvZiB0aGlzIGZpbGU6Cgo8PDwgQC9wcml2YXRlL2Vhc3llZGEtYXBpLXNkay9leHRlbnNpb24uanNvbnsyLDQtNSw3LDExIGpzb259CgpOb3csIHdlIG9ubHkgbmVlZCB0byBjaGFuZ2UgYSBmZXcgb2YgdGhlIGtleSB2YWx1ZXM6Cgp8IFByb3BlcnR5ICAgIHwgVHlwZSAgICAgfCBFeGFtcGxlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwgRGVzY3JpcHRpb24gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8CnwgLS0tLS0tLS0tLS0gfCAtLS0tLS0tLSB8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHwKfCBuYW1lICAgICAgICB8IGBzdHJpbmdgIHwgYHJ1bi1hcGktZ2F0ZXdheWAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IEV4dGVuc2lvbiBuYW1lLiBJdCBjYW4gb25seSBjb250YWluIGxvd2VyY2FzZSBFbmdsaXNoIGxldHRlcnMgYGEtemAsIGRpZ2l0cyBgMC05YCwgYW5kIGh5cGhlbnMgYC1gLCBhbmQgbXVzdCBiZSBgNS0zMGAgY2hhcmFjdGVycyBsb25nLiB8CnwgZGlzcGxheU5hbWUgfCBgc3RyaW5nYCB8IGBSdW4gQVBJIEdhdGV3YXlgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfCBEaXNwbGF5IG5hbWUuIEl0IGNhbiBiZSBpbiBDaGluZXNlLiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8IGRlc2NyaXB0aW9uIHwgYHN0cmluZ2AgfCBgUHJvdmlkZXMgV2ViU29ja2V0IGdhdGV3YXkgYnJpZGdpbmcgZm9yIEFJIGNvZGluZyB0b29sc2AgfCBEZXNjcmlwdGlvbi4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwKfCBwdWJsaXNoZXIgICB8IGBzdHJpbmdgIHwgYEpMQ0VEQWAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IERldmVsb3BlciBpbmZvcm1hdGlvbi4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8IGxpY2Vuc2UgICAgIHwgYHN0cmluZ2AgfCBgQXBhY2hlLTIuMGAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwgT3Blbi1zb3VyY2UgbGljZW5zaW5nIHRlcm1zLiBJdCBpcyByZWNvbW1lbmRlZCB0byBnbyB0byBbQ2hvb3NlIGEgTGljZW5zZV0oaHR0cHM6Ly9jaG9vc2VhbGljZW5zZS5jb20vKSB0byBzZWxlY3QgdGhlIGFwcHJvcHJpYXRlIG9wZW4gc291cmNlIGxpY2Vuc2UgZm9yIHlvdXIgcHJvamVjdC4gfAoKIyMjIElJSS4gSW5pdGlhbGl6YXRpb24gRW52aXJvbm1lbnQKCkluaXRpYWxpemluZyB0aGUgZW52aXJvbm1lbnQgYW5kIHN0YXJ0aW5nIHRoZSBidWlsZCBhcmUgdmVyeSBzaW1wbGUgc2luZ2xlIGNvbW1hbmRzLCBpbiBvcmRlciB0byBleGVjdXRlIHRoZXNlIGNvbW1hbmRzIHlvdSBmaXJzdCBuZWVkIHRvIHN0YXJ0IGEgVlMgQ29kZSB0ZXJtaW5hbDoKCiFbTmV3IFZTIENvZGUgVGVybWluYWxdKC9zdG9yYWdlL2ltYWdlcy9lbi9hcGkvZ3VpZGUvaG93LXRvLXN0YXJ0L2hvdy10by1zdGFydF8yMDI0MDgwMl8xNTUzNTkucG5nKQoKVGhlIHRlcm1pbmFsIHdpbGwgYXBwZWFyIGJlbG93IGJ5IGRlZmF1bHQsIGFuZCB5b3UgY2FuIGV4ZWN1dGUgYWxsIHRoZSBuZXh0IGNvbW1hbmRzIGZyb20gd2l0aGluIHRoZSB0ZXJtaW5hbC4gTm93LCB3ZSBuZWVkIHRvIGluaXRpYWxpemUgdGhlIGVudmlyb25tZW50IGZvciB0aGUgU0RLIHByb2plY3QsIGluY2x1ZGluZyBpbnN0YWxsaW5nIGFsbCB0aGUgZGVwZW5kZW50IGxpYnJhcmllcywgaW5pdGlhbGl6aW5nIHRoZSBydW50aW1lIGhvb2tzLCBhbmQgbW9yZSB0aGluZ3MgdGhhdCBjYW4gYmUgYXV0b21hdGVkLCBhbmQgeW91J2xsIG5lZWQgdG8gZXhlY3V0ZSB0aGUgZm9sbG93aW5nIGNvbW1hbmRzIGZyb20gd2l0aGluIHRoZSB0ZXJtaW5hbDoKCmBgYHNoZWxsCm5wbSBpbnN0YWxsCmBgYAoKOjo6IHRpcAoKSWYgeW91IGVuY291bnRlciBhbiBlcnJvciBsaWtlIHRoaXM6CgpgYGAKRmlsZSBDOlxleGFtcGxlLnBzMSBjYW5ub3QgYmUgbG9hZGVkIGJlY2F1c2UgcnVubmluZyBzY3JpcHRzIGlzIGRpc2FibGVkIG9uIHRoaXMgc3lzdGVtLiBGb3IgbW9yZSBpbmZvcm1hdGlvbiwgc2VlIGFib3V0X0V4ZWN1dGlvbl9Qb2xpY2llcyBhdCBodHRwczovZ28ubWljcm9zb2Z0LmNvbS9md2xpbmsvP0xpbmtJRD0xMzUxNzAuCmBgYAoKWW91IG5lZWQgdG8gcnVuIHRoZSBmb2xsb3dpbmcgY29tbWFuZCBpbiBQb3dlclNoZWxsIHdpdGggYWRtaW5pc3RyYXRvciBwcml2aWxlZ2VzOgoKYGBgcG93ZXJzaGVsbApTZXQtRXhlY3V0aW9uUG9saWN5IFJlbW90ZVNpZ25lZApgYGAKClRoaXMgY2hhbmdlcyB0aGUgZXhlY3V0aW9uIHBvbGljeSB0byBhbGxvdyBzY3JpcHQgZXhlY3V0aW9uLiBJdCBpcyByZXF1aXJlZCB0byBydW4gTlBNIHZpYSBOb2RlLmpzIG9uIHRoZSBkZXZpY2UsIGJ1dCBiZSBhd2FyZSB0aGF0IGNoYW5naW5nIHRoZSBleGVjdXRpb24gcG9saWN5IG1heSBhZmZlY3QgdGhlIHNlY3VyaXR5IG9mIHRoZSBzeXN0ZW0uCgpJZiB5b3UgYXJlIGRldmVsb3Bpbmcgd2l0aGluIGFuIG9yZ2FuaXphdGlvbiwgeW91IG1heSBuZWVkIHRvIGNvbnN1bHQgeW91ciBJVCBkZXBhcnRtZW50LCBiZWNhdXNlIHRoZSBvcmdhbml6YXRpb24gbWF5IGhhdmUgaXRzIG93biBzZWN1cml0eSBwb2xpY2llcy4KCjo6OgoKIyMjIElWLiBNb2RpZnkgdGhlIENvZGUgRmlsZQoKSW4gdGhlIGRlZmF1bHQgZW52aXJvbm1lbnQgcHJvdmlkZWQgYnkgdGhlIFNESywgeW91ciBlbnRyeSBjb2RlIGZpbGUgaXMgYC9zcmMvaW5kZXgudHNgLgoKSWYgdGhlIGZpbGUgaGFzIHRoZSBzYW1lIHN1ZmZpeCwgd2UgaGlnaGx5IHJlY29tbWVuZCBhbmQgc3VwcG9ydCB3cml0aW5nIEVhc3lFREEgUHJvIGV4dGVuc2lvbnMgaW4gVHlwZVNjcmlwdCBieSBkZWZhdWx0LCByZWx5aW5nIG9uIHRoZSB0eXBlIHN5c3RlbSBwcm92aWRlZCBieSBUeXBlU2NyaXB0IGFuZCBvdXIgW3Byby1hcGktdHlwZXNdKGh0dHBzOi8vd3d3Lm5wbWpzLmNvbS9wYWNrYWdlL0BqbGNlZGEvcHJvLWFwaS10eXBlcykgdHlwZSBkZWZpbml0aW9uIGZpbGUsIHlvdSBjYW4gZWFzaWx5IGdldCBjb21wbGV0ZSBzdXBwb3J0IGZvciB0eXBlIGluZmVyZW5jZSBhbmQgc3ludGF4IGhpbnRzLgoKOjo6IGluZm8KCklmIHlvdSBzdGlsbCB3YW50IHRvIGNvZGUgaW4gbmF0aXZlIEphdmFTY3JpcHQsIHlvdSBjYW4gcmVuYW1lIGAvc3JjL2luZGV4LnRzYCB0byBgL3NyYy9pbmRleC5qc2AgYW5kIHJlbW92ZSBhbnl0aGluZyBpbnNpZGUgdGhhdCBkb2Vzbid0IGNvbmZvcm0gdG8gSmF2YVNjcmlwdCBzeW50YXguCgo6OjoKCiMjIyBWLiBCdWlsZAoKQWZ0ZXIgZWFjaCBjb2RlIGNoYW5nZSwgeW91IHNob3VsZCBwZXJmb3JtIGEgYnVpbGQgdG8gZ2V0IHRoZSBsYXRlc3QgZXh0ZW5zaW9uIHBhY2thZ2UsIGFuZCB5b3UgbWF5IG5lZWQgdG8gY2hhbmdlIHRoZSB2ZXJzaW9uIG51bWJlciB3aXRoaW4gdGhlIGBleHRlbnNpb24uanNvbmAgZmlsZSBiZWZvcmUgZG9pbmcgdGhlIGJ1aWxkOgoKfCBQcm9wZXJ0eSB8IFR5cGUgICAgIHwgRGVzY3JpcHRpb24gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwKfCAtLS0tLS0tLSB8IC0tLS0tLS0tIHwgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHwKfCB2ZXJzaW9uICB8IGBzdHJpbmdgIHwgU2VtYW50aWMgdmVyc2lvbiBudW1iZXIgaW4gYG1ham9yLm1pbm9yLnBhdGNoYCBmb3JtYXQgfAoKVGhlbiwgZXhlY3V0ZSB0aGUgZm9sbG93aW5nIGNvbW1hbmQgaW4gdGhlIHRlcm1pbmFsIHRvIGJ1aWxkIHRoZSBleHRlbnNpb24gcGFja2FnZToKCmBgYHNoZWxsCm5wbSBydW4gYnVpbGQKYGBgCgpUaGUgZXh0ZW5zaW9uIHBhY2thZ2VzIHlvdSBidWlsZCB3aWxsIGJlIGdlbmVyYXRlZCBpbiB0aGUgYC9idWlsZC9kaXN0L2AgZGlyZWN0b3J5LgoKOjo6IHRpcAoKVGhlIGJ1aWxkIHdpbGwgcmVhZCB0aGUgYC5lZGFpZ25vcmVgIGZpbGUgaW4gdGhlIHJvb3QgZGlyZWN0b3J5LCB3aGljaCBjb250cm9scyB3aGF0IHdpbGwgYmUgZXhjbHVkZWQgZnJvbSB0aGUgcGFja2FnZSBhdCBidWlsZCB0aW1lLCBhbmQgaGFzIHRoZSBzYW1lIHN5bnRheCBhcyBgLmdpdGlnbm9yZWAuCgo6OjoKCiMjIEltcG9ydCBFeHRlbnNpb25zIHRvIEVhc3lFREEgUHJvCgpUaGUgaW1wb3J0IG9wZXJhdGlvbiBjdXJyZW50bHkgaGFzIGEgZGlmZmVyZW50IGxvY2F0aW9uOgoKOjo6IGRldGFpbHMgRWFzeUVEQSBQcm8gVjIKCioqVG9wIE1lbnUgQmFyKiogLVw+ICoqU2V0dGluZ3MqKiAtXD4gKipFeHRlbnNpb25zKiogLVw+ICoqRXh0ZW5zaW9uIE1hbmFnZXIuLi4qKiAtXD4gKipJbXBvcnQgRXh0ZW5zaW9ucyoqCgohW0ltcG9ydCBFeHRlbnNpb25dKC9zdG9yYWdlL2ltYWdlcy9jbi9hcGkvZ3VpZGUvaG93LXRvLXN0YXJ0L2hvdy10by1zdGFydF8yMDI2MDIwOV8xMzM0NTQucG5nKQoKSW1wb3J0IHRoZSBgLmVleHRgIGZpbGUgeW91IGdlbmVyYXRlZCBpbiB0aGUgYC9idWlsZC9kaXN0L2AgZGlyZWN0b3J5IGR1cmluZyB0aGUgbGFzdCBidWlsZC4KCjo6OgoKOjo6IGRldGFpbHMgRWFzeUVEQSBQcm8gVjMKCioqVG9wIE1lbnUgQmFyKiogLVw+ICoqQWR2YW5jZWQqKiAtXD4gKipFeHRlbnNpb24gTWFuYWdlci4uLioqIC1cPiAqKkltcG9ydCoqCgohW0ltcG9ydCBFeHRlbnNpb25dKC9zdG9yYWdlL2ltYWdlcy9jbi9hcGkvZ3VpZGUvaG93LXRvLXN0YXJ0L2hvdy10by1zdGFydF8yMDI2MDIwOV8xMzM0MTgucG5nKQoKSW1wb3J0IHRoZSBgLmVleHRgIGZpbGUgeW91IGdlbmVyYXRlZCBpbiB0aGUgYC9idWlsZC9kaXN0L2AgZGlyZWN0b3J5IGR1cmluZyB0aGUgbGFzdCBidWlsZC4KCjo6OgoKPHNjcmlwdCBzZXR1cD4KICAgIGltcG9ydCB7IG9uTW91bnRlZCB9IGZyb20gJ3Z1ZScKICAgIG9uTW91bnRlZCgoKSA9PiB7CiAgICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2dlbmVyYXRlZFV1aWQnKS5pbm5lckhUTUwgPSBjcnlwdG8ucmFuZG9tVVVJRCgpLnJlcGxhY2VBbGwoJy0nLCAnJyk7CiAgICB9KQo8L3NjcmlwdD4K
+# How to Get Started <Badge type="tip" text="Intro" />
+
+::: tip For AI coding assistants: initializing an extension project
+
+If you are using an AI coding assistant (such as Claude Code, OpenCode, QwenCode, GitHub Copilot, etc.) to help initialize an extension project, ask the AI to follow the [For AI initialization document](https://prodocs.easyeda.com/docs/how-to-start-for-ai.md). That document removes GUI steps and is written for AI-driven execution, while this document is intended for human developers.
+
+You can also copy the prompt below directly to your AI coding assistant:
+
+```text
+Please help me initialize a new EasyEDA Pro extension project as follows:
+1. Strictly follow the steps in https://prodocs.easyeda.com/docs/how-to-start-for-ai.md;
+2. Confirm the extension information with me first (name, displayName, description, publisher, license, and project purpose);
+3. Verify the result after each key command, then report the path of the .eext artifact and the follow-up steps required to import it into EasyEDA Pro.
+```
+
+:::
+
+In the EasyEDA Professional extension engine, all extensions are independent JavaScript scripts running under their own scope chains.
+
+Each extension requires a UUID as the uniquely identifiable name of the extension, and this UUID exists in two cases:
+
+1. the extension has been included and referenced from the EasyEDA Pro Extension Store, or the extension developer has requested a UUID for the extension and filled in the `uuid` field in `extension.json`, in this case, the UUID is an auto-generated 32-bit string, and you can find it on the Extension Store page for the extension;
+2. if the extension is not included and does not fill in the `uuid` field, then the UUID is the `name` field defined by the extension developer in `extension.json`, please be careful about using this field as the name of the extension's interdependent references as it is always variable and may be renamed.
+
+::: info
+
+If you are using [easyeda-api-sdk](./ancillary-projects/easyeda-api-sdk), a new UUID will be automatically generated for you the first time you run `npm run build`.
+
+If you wish to build the full development environment manually, you can also safely use <code id="generatedUuid"></code> as the UUID for the new extension, which is randomly generated when you visit the current page.
+
+:::
+
+All user extensions run locally on the client, which means you can write them in JavaScript according to the [ECMAScript Next](https://262.ecma-international.org/) specification, but note that in the main thread, there are limitations on accessing the DOM, external requests, local file system, and other browser APIs. However, it should be noted that in the main thread, calls to the DOM, external requests, local filesystem, and other browser APIs will be limited, and we will provide predefined interfaces in the extension APIs to address the need for this type of access.
+
+::: tip
+
+EasyEDA offers a wide range of extension examples, allowing users to view the source code and compile it for use:
+Extensions source code: [https://github.com/easyeda](https://github.com/easyeda)
+Extensions marketplace : [https://jlcext.com/](https://jlcext.com/)
+
+:::
+
+## Development Environment (Computer)
+
+In order to facilitate the environment configuration, we provide [easyeda-api-sdk](https://gitee.com/jlceda/easyeda-api-sdk), and we recommend all developers to use this SDK for development, and this document will be based on this SDK to explain. You can get and configure the SDK environment in the following ways:
+
+### I. Install Visual Studio Code
+
+Visual Studio Code is the most recommended IDE for novice developers, hereafter referred to as **VSCode**, and you can download it from its [official website](https://code.visualstudio.com/#alt-downloads).
+
+If you don't understand the difference between the versions, please download the version indicated in the figure below (Windows System Installer x64):
+
+![VS Code Windows System Installer x64](/storage/images/cn/api/guide/how-to-start/how-to-start_20240729_170651.png)
+
+### II. Install Git
+
+Git is the recommended tool for pulling SDKs, and you can download it from its [official website](https://git-scm.com/download).
+
+On the right side of the official download page, click `Download for Windows`:
+
+![Git Download for Windows](/storage/images/cn/api/guide/how-to-start/how-to-start_20240729_170746.png)
+
+### III. Install Node.js
+
+Node.js is the runtime software necessary to build TypeScript natively, and you can download it from its [official website](https://nodejs.org/en/download/prebuilt-installer).
+
+The official download page is a guided interactive page, so if you don't need it, just follow the instructions below:
+
+I want `Current` version of Node.js for `Windows` running `x64`
+
+Then click the `Download Node.js` button to download the Node.js installer.
+
+::: warning
+
+If you wish to use a customized version of Node.js, make sure it is no lower than `20.5.0`, which is the minimum version required for this project.
+
+:::
+
+::: tip
+
+You can check the version of Node.js you have installed by typing `node -v` in the console, if the version is lower than `20.5.0`, follow the steps above to install Node.js.
+
+:::
+
+### IV. Getting SDK Locally
+
+Now you can choose either of the following two ways to get the SDK, you can choose one according to your preference:
+
+::: details Initialize using npx command
+
+1. Before you start, you need to first create a subfolder on your local disc where you will keep all your development materials. For example, you can create a subfolder named `easyeda-extension` under the `D:` disc.
+
+    ::: warning
+
+    Please try not to include `spaces` `non-ASCII characters` in the path to avoid surprises in subsequent operations.
+
+    :::
+
+2. Once created, open the Windows PowerShell tool (right-click on the `Windows Logo Key` and select the `Windows PowerShell (Administrator)` option).
+
+3. Navigate within Windows PowerShell to the folder you just created, in this case the `D:\easyeda-extension` folder, and execute `cd "D:\easyeda-extension"`:
+
+    ![PowerShell cd](/storage/images/en/api/guide/how-to-start/how-to-start_20240802_154933.png)
+
+    ::: tip
+
+    The double quotes `""` here are half-width characters, and they cannot be omitted when the path contains `spaces`.
+
+    :::
+
+4. Execute the following command:
+
+    ```shell
+    npx github:easyeda/easyeda-api-sdk my-extension
+    ```
+
+:::
+
+::: details Initialize using git command
+
+1. Before you start, you need to first create a subfolder on your local disc where you will keep all your development materials. For example, you can create a subfolder named `easyeda-extension` under the `D:` disc.
+
+    ::: warning
+
+    Please try not to include `spaces` `non-ASCII characters` in the path to avoid surprises in subsequent operations.
+
+    :::
+
+2. Once created, open the Windows PowerShell tool (right-click on the `Windows Logo Key` and select the `Windows PowerShell (Administrator)` option).
+
+3. Navigate within Windows PowerShell to the folder you just created, in this case the `D:\easyeda-extension` folder, and execute `cd "D:\easyeda-extension"`:
+
+    ![PowerShell cd](/storage/images/en/api/guide/how-to-start/how-to-start_20240802_154933.png)
+
+    ::: tip
+
+    The double quotes `""` here cannot be omitted when the path contains `spaces`.
+
+    :::
+
+4. Depending on your network environment, execute one of the following commands:
+
+    ```shell
+    git clone --depth=1 https://github.com/easyeda/easyeda-api-sdk.git my-extension
+    ```
+
+:::
+
+### V. Get VS Code Extension
+
+1. First you need to start VS Code and open the folder of the project you pulled in the previous stage inside it (e.g. `D:\easyeda-extension\my-extension`).
+
+    ![VS Code Open Folder](/storage/images/en/api/guide/how-to-start/how-to-start_20240802_155144.png)
+
+2. Then switch to the Extensions page (shortcut <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd>) and search for and install the following apps in the search box at the top:
+
+    1. `Code Spell Checker` by Street Side Software
+    2. `ESLint` by Microsoft
+    3. `EditorConfig for VS Code` by EditorConfig
+
+    ![VS Code Search Extensions](/storage/images/en/api/guide/how-to-start/how-to-start_20240802_155249.png)
+
+3. All extensions are pre-configured within the SDK and saved in their corresponding configuration files, and you don't need to do any additional configuration on them unless you understand what you're doing.
+
+## Build the First EasyEDA Professional Extension
+
+### I. List of Files
+
+The SDK comes pre-configured with all the necessary components of the development environment, so you can refer to the following list of files to see what each one does:
+
+```
+├───.husky              Auto Script Directory
+├───.vscode             VS Code Configuration File Directory
+│   ├───extensions.json Recommended Extensions
+│   └───settings.json   Extension Configuration
+├───build               Extension Pack Compilation Directory
+│   ├───dist            Extension Pack Compilation Result Directory
+│   └───packaged.ts     Compile Scripts
+├───config              ESBuild Configuration Directory
+├───dist                Compilation Results Directory
+├───iframe              IFrame Inline Frame Directory
+├───images              Extension Preview Image Directory
+│   ├───banner.png      Extension Banner Image
+│   └───logo.png        Extension Logo Image
+├───locales             Extended Multilingual Directory
+│   ├───en.json         English Language Translation File
+│   └───zh-Hans.json    Simplified Chinese Language Translation File
+├───node_modules        NPM Dependency Module Directory
+├───src                 Extension's Main Source Code Directory
+├───.edaignore          EDA Ignore File Configuration
+├───.editorconfig       Editor Base Format Configuration
+├───.eslintrc.js        ESLint Automatic Code Constraint Configuration
+├───.gitattributes      Git Attribute Configuration
+├───.gitignore          Git Ignores File Configuration
+├───.prettierignore     Prettier Ignores File Configuration
+├───.prettierrc.js      Prettier Auto Format Configuration
+├───LICENSE             Open Source License
+├───README.md           Project Introduction
+├───extension.json      EasyEDA Professional Extension Configuration
+├───package.json        NPM Package Configuration
+├───package-lock.json   NPM Package Dependency Locking Configuration
+└───tsconfig.json       TypeScript Compilation Configuration
+```
+
+### II. Extension Configuration
+
+EasyEDA Professional has a custom configuration file, i.e. `extension.json` file in the root directory of the SDK, the contents of which will be fully read by EasyEDA Professional and will be shown in the display and running process of the extension package, the following is the default contents of this file:
+
+<<< @/private/easyeda-api-sdk/extension.json{2,4-5,7,11 json}
+
+Now, we only need to change a few of the key values:
+
+| Property    | Type     | Example                                                 | Description                                                                                 |
+| ----------- | -------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| name        | `string` | `run-api-gateway`                                       | Extension name. It can only contain lowercase English letters `a-z`, digits `0-9`, and hyphens `-`, and must be `5-30` characters long. |
+| displayName | `string` | `Run API Gateway`                                       | Display name. It can be in Chinese.                                                        |
+| description | `string` | `Provides WebSocket gateway bridging for AI coding tools` | Description.                                                                                |
+| publisher   | `string` | `JLCEDA`                                                | Developer information.                                                                      |
+| license     | `string` | `Apache-2.0`                                            | Open-source licensing terms. It is recommended to go to [Choose a License](https://choosealicense.com/) to select the appropriate open source license for your project. |
+
+### III. Initialization Environment
+
+Initializing the environment and starting the build are very simple single commands, in order to execute these commands you first need to start a VS Code terminal:
+
+![New VS Code Terminal](/storage/images/en/api/guide/how-to-start/how-to-start_20240802_155359.png)
+
+The terminal will appear below by default, and you can execute all the next commands from within the terminal. Now, we need to initialize the environment for the SDK project, including installing all the dependent libraries, initializing the runtime hooks, and more things that can be automated, and you'll need to execute the following commands from within the terminal:
+
+```shell
+npm install
+```
+
+::: tip
+
+If you encounter an error like this:
+
+```
+File C:\example.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+```
+
+You need to run the following command in PowerShell with administrator privileges:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+This changes the execution policy to allow script execution. It is required to run NPM via Node.js on the device, but be aware that changing the execution policy may affect the security of the system.
+
+If you are developing within an organization, you may need to consult your IT department, because the organization may have its own security policies.
+
+:::
+
+### IV. Modify the Code File
+
+In the default environment provided by the SDK, your entry code file is `/src/index.ts`.
+
+If the file has the same suffix, we highly recommend and support writing EasyEDA Pro extensions in TypeScript by default, relying on the type system provided by TypeScript and our [pro-api-types](https://www.npmjs.com/package/@jlceda/pro-api-types) type definition file, you can easily get complete support for type inference and syntax hints.
+
+::: info
+
+If you still want to code in native JavaScript, you can rename `/src/index.ts` to `/src/index.js` and remove anything inside that doesn't conform to JavaScript syntax.
+
+:::
+
+### V. Build
+
+After each code change, you should perform a build to get the latest extension package, and you may need to change the version number within the `extension.json` file before doing the build:
+
+| Property | Type     | Description                                      |
+| -------- | -------- | ------------------------------------------------ |
+| version  | `string` | Semantic version number in `major.minor.patch` format |
+
+Then, execute the following command in the terminal to build the extension package:
+
+```shell
+npm run build
+```
+
+The extension packages you build will be generated in the `/build/dist/` directory.
+
+::: tip
+
+The build will read the `.edaignore` file in the root directory, which controls what will be excluded from the package at build time, and has the same syntax as `.gitignore`.
+
+:::
+
+## Import Extensions to EasyEDA Pro
+
+The import operation currently has a different location:
+
+::: details EasyEDA Pro V2
+
+**Top Menu Bar** -\> **Settings** -\> **Extensions** -\> **Extension Manager...** -\> **Import Extensions**
+
+![Import Extension](/storage/images/cn/api/guide/how-to-start/how-to-start_20260209_133454.png)
+
+Import the `.eext` file you generated in the `/build/dist/` directory during the last build.
+
+:::
+
+::: details EasyEDA Pro V3
+
+**Top Menu Bar** -\> **Advanced** -\> **Extension Manager...** -\> **Import**
+
+![Import Extension](/storage/images/cn/api/guide/how-to-start/how-to-start_20260209_133418.png)
+
+Import the `.eext` file you generated in the `/build/dist/` directory during the last build.
+
+:::
+
+<script setup>
+    import { onMounted } from 'vue'
+    onMounted(() => {
+        document.getElementById('generatedUuid').innerHTML = crypto.randomUUID().replaceAll('-', '');
+    })
+</script>

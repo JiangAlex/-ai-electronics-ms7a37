@@ -1,1 +1,142 @@
-IyBTZWxlY3RPcHRpb24gaW50ZXJmYWNlCgrkuIvmi4npgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgU2VsZWN0T3B0aW9uCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2xvcj9dKC4vU2VsZWN0T3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YCJ6aG56aKc6Imy77yI5aaC54q25oCB6Imy5qCH77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzYWJsZWQ/XSguL1NlbGVjdE9wdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbnpoHnlKjor6XpgInpobkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZXh0XSguL1NlbGVjdE9wdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5pi+56S65paH5pysCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWVdKC4vU2VsZWN0T3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudW1iZXIKCjwvdGQ+PHRkPgoK6YCJ6aG55YC8Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbG9yCgojIFNlbGVjdE9wdGlvbi5jb2xvciBwcm9wZXJ0eQoK6YCJ6aG56aKc6Imy77yI5aaC54q25oCB6Imy5qCH77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGRpc2FibGVkCgojIFNlbGVjdE9wdGlvbi5kaXNhYmxlZCBwcm9wZXJ0eQoK5piv5ZCm56aB55So6K+l6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWQ/OiBib29sZWFuOwpgYGAKCiMjIyB0ZXh0CgojIFNlbGVjdE9wdGlvbi50ZXh0IHByb3BlcnR5CgrmmL7npLrmlofmnKwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0OiBzdHJpbmc7CmBgYAoKIyMjIHZhbHVlCgojIFNlbGVjdE9wdGlvbi52YWx1ZSBwcm9wZXJ0eQoK6YCJ6aG55YC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmFsdWU6IHN0cmluZyB8IG51bWJlcjsKYGBgCg==
+# SelectOption interface
+
+下拉选项
+
+## Signature
+
+```typescript
+interface SelectOption
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./SelectOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 选项颜色（如状态色标）
+
+</td></tr>
+<tr><td>
+
+[disabled?](./SelectOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否禁用该选项
+
+</td></tr>
+<tr><td>
+
+[text](./SelectOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+显示文本
+
+</td></tr>
+<tr><td>
+
+[value](./SelectOption.md)
+
+</td><td>
+
+</td><td>
+
+string \| number
+
+</td><td>
+
+选项值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# SelectOption.color property
+
+选项颜色（如状态色标）
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### disabled
+
+# SelectOption.disabled property
+
+是否禁用该选项
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### text
+
+# SelectOption.text property
+
+显示文本
+
+## Signature
+
+```typescript
+text: string;
+```
+
+### value
+
+# SelectOption.value property
+
+选项值
+
+## Signature
+
+```typescript
+value: string | number;
+```

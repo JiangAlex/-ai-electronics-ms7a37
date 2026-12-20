@@ -1,1 +1,13 @@
-IyBQTkxcX0ltcG9ydCBjbGFzcwoK6Z2i5p2/5a+85YWl57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUE5MX0ltcG9ydApgYGAKCiMjIFJlbWFya3MKCumdouadvyBEWEYg5a+85YWl5rWB56iL77ya5YWI5Yid5aeL5YyW6aKE6KeI77yM5YaN5oyJ6ZyA6LCD5pW05Y+C5pWw77yM5pyA5ZCO5a+85YWl5Yiw55S75biD77yb6aKE6KeI5ZKM5a+85YWl5Z2H5L2/55So5ZCM5LiA5Lu9IERYRiDmlbDmja4=
+# PNL\_Import class
+
+面板导入类
+
+## Signature
+
+```typescript
+class PNL_Import
+```
+
+## Remarks
+
+面板 DXF 导入流程：先初始化预览，再按需调整参数，最后导入到画布；预览和导入均使用同一份 DXF 数据

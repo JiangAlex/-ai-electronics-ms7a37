@@ -1,1 +1,25 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIE1ha2UgYWdlbnQtZmFjaW5nIGNvbmZpZyByZWFkLW9ubHkgc28gSGVybWVzIGFnZW50cyBjYW5ub3QgZWRpdCB0aGVpciBvd24KIyBpbnN0cnVjdGlvbnMgb3IgdG9vbHMgKHNraWxsX21hbmFnZSAvIHdyaXRlX2ZpbGUgLyBwYXRjaCBnZXQgUGVybWlzc2lvbkVycm9yKS4KIyBBZ2VudHMgcnVuIGFzIHRoZSBzYW1lIFVuaXggdXNlciwgc28gdGhpcyBpcyBhIGd1YXJkIHJhaWwsIG5vdCBhIHNhbmRib3g7CiMgYGdpdCBzdGF0dXNgIHNob3dzIGFueSBjaGFuZ2UgdGhhdCBzbGlwcyB0aHJvdWdoLgojCiMgVXNhZ2U6CiMgICBsb2NrLnNoICAgICAgICAgICMgcmVhZC1vbmx5IChkZWZhdWx0IHN0YXRlKQojICAgbG9jay5zaCB1bmxvY2sgICAjIHdyaXRhYmxlLCBmb3IgbWFpbnRlbmFuY2UgYnkgS2lybyAvIHRoZSBvd25lcgojICAgbG9jay5zaCBzdGF0dXMKc2V0IC1ldW8gcGlwZWZhaWwKClJPT1Q9IiQoY2QgIiQoZGlybmFtZSAiJHtCQVNIX1NPVVJDRVswXX0iKS8uLi8uLiIgJiYgcHdkKSIKVEFSR0VUUz0oIiRST09UL3NraWxscyIgIiRST09UL2FnZW50cyIgIiRST09UL3Rvb2xzL3NjcmlwdHMiICIkUk9PVC90b29scy9wbHVnaW5zIiAiJFJPT1QvdG9vbHMvZWFzeWVkYSIgIiRST09UL3Rvb2xzL2Vhc3llZGEtZm9ybWF0IiAiJFJPT1QvUFJPSkVDVF9SVUxFUy5tZCIpCgpjYXNlICIkezE6LWxvY2t9IiBpbgogIGxvY2spICAgY2htb2QgLVIgYS13ICIke1RBUkdFVFNbQF19IjsgZWNobyAibG9ja2VkIChyZWFkLW9ubHkpOiAke1RBUkdFVFNbKl0jJFJPT1QvfSIgOzsKICB1bmxvY2spIGNobW9kIC1SIHUrdyAiJHtUQVJHRVRTW0BdfSI7IGVjaG8gInVubG9ja2VkICh3cml0YWJsZSk6ICR7VEFSR0VUU1sqXSMkUk9PVC99IiA7OwogIHN0YXR1cykKICAgIGZvciB0IGluICIke1RBUkdFVFNbQF19IjsgZG8KICAgICAgaWYgW1sgLW4gIiQoZmluZCAiJHQiIC1wZXJtIC11K3cgLXByaW50IC1xdWl0KSIgXV07IHRoZW4gcz13cml0YWJsZTsgZWxzZSBzPXJlYWQtb25seTsgZmkKICAgICAgcHJpbnRmICclLTIycyAlc1xuJyAiJHt0IyRST09UL30iICIkcyIKICAgIGRvbmUgOzsKICAqKSBlY2hvICJ1c2FnZTogJDAgW2xvY2t8dW5sb2NrfHN0YXR1c10iID4mMjsgZXhpdCAxIDs7CmVzYWMK
+#!/usr/bin/env bash
+# Make agent-facing config read-only so Hermes agents cannot edit their own
+# instructions or tools (skill_manage / write_file / patch get PermissionError).
+# Agents run as the same Unix user, so this is a guard rail, not a sandbox;
+# `git status` shows any change that slips through.
+#
+# Usage:
+#   lock.sh          # read-only (default state)
+#   lock.sh unlock   # writable, for maintenance by Kiro / the owner
+#   lock.sh status
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+TARGETS=("$ROOT/skills" "$ROOT/agents" "$ROOT/tools/scripts" "$ROOT/tools/plugins" "$ROOT/tools/easyeda" "$ROOT/tools/easyeda-format" "$ROOT/PROJECT_RULES.md")
+
+case "${1:-lock}" in
+  lock)   chmod -R a-w "${TARGETS[@]}"; echo "locked (read-only): ${TARGETS[*]#$ROOT/}" ;;
+  unlock) chmod -R u+w "${TARGETS[@]}"; echo "unlocked (writable): ${TARGETS[*]#$ROOT/}" ;;
+  status)
+    for t in "${TARGETS[@]}"; do
+      if [[ -n "$(find "$t" -perm -u+w -print -quit)" ]]; then s=writable; else s=read-only; fi
+      printf '%-22s %s\n' "${t#$ROOT/}" "$s"
+    done ;;
+  *) echo "usage: $0 [lock|unlock|status]" >&2; exit 1 ;;
+esac

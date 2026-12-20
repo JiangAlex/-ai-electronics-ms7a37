@@ -1,1 +1,107 @@
-IyBFTGF5ZXJDb2RlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5bGC57yW5Y+377yIYExBWUVSYCDooYznmoQgYGxheWVySWRg77yM5Lul5Y+K5ZCE5aSE5oyJ5bGC57Si5byV55qE44CM5bGC5Y+344CN77yJCgoqKuS4pOWll+WGmeazleS4gOS4gOWvueW6lCoq77ya5ZCM5LiA5bGC6Zmk5LqG5pys57G75Z6L55qEKirmlbDlrZfnvJblj7cqKu+8jOi/mOacieS4gOS4qioq5a2X56ym5Liy5ZCNKirlhpnms5UK77yI5bCx5pivIGBMQVlFUmAg6KGM55qEIGBsYXllclR5cGVgIOWtl+aute+8jOWmgumhtuWxguaYryBgIlRPUCJg77yJ44CCCuWvueeFp+WFs+ezu+mAkOadoeWGmeWcqOS4i+mdouavj+S4quaIkOWRmOeahOazqOmHiumHjO+8iCoq5LiN6KaB5oyJ5oiQ5ZGY5ZCN56Gs5o6oKiog4oCU4oCUIGBUb3BTb2xkZXJgIOWvueW6lOeahOaYrwpgIlRPUF9TT0xERVJfTUFTSyJgIOiAjOS4jeaYryBgIlRPUF9TT0xERVIiYO+8ieOAggoK4pqg77iPICoq5Lik5aWX55qE5Y+W5YC86ZuG5ZCI5bm25LiN562J5aSnKirvvJrmlbDlrZfov5nlpZflpJrlh7oqKuWGheWxgioqIGBJbm5lcjFgfmBJbm5lcjMyYO+8iOWtl+espuS4sumCo+Wll+mHjArlj6rnrLznu5/lj6sgYCJTSUdOQUwiYO+8ieOAgSoq6aOe57q/5bGCKiogYFJhdGxpbmVg77yM5Lul5Y+KIGAxMDAxYCDlvoDlkI7nmoTkuIDmibkqKuW3peWFt+WxgioqCu+8iGBEUkNSRVNVTFRgIC8gYE1hc2tgIC8gYFRleHRDb2xvcmAgLyBgQm9hcmRgIOKApu+8ieKAlOKAlCDpgqPlh6DnsbvlnKjlrZfnrKbkuLLpgqPlpZfph4zmsqHmnInlr7nlupTlj5blgLzjgIIKCuKaoO+4jyAqKuWPluWAvOS4jeWcqOacrOS7k+WumuS5iSoqIOKAlOKAlCDlroPmnaXoh6ogcHJvLXBjYiDnmoTlsYLnvJblj7fmnprkuL7vvIhgTGF5ZXJDb2RlYO+8ie+8jOacrOexu+Wei+WPquaYr+aKiuWug+aQrOi/m+adpQrljZXni6zmiJDpobXvvIzmlrnkvr/mn6XjgIznrKzlh6Dlj7fmmK/lk6rkuIDlsYLjgI3jgILmnKzku5PnmoTlrZfmrrXku43mjIkgYG51bWJlcmAg5pS277yMKirmsqHmnInmlLbnqoTmiJDov5nkuKrmnprkuL4qKuOAggrkuIvpnaLliJfnmoTmmK8qKuacieWQjeWtl+eahCoq57yW5Y+377yb5q2k5aSW6L+Y5pyJ5oyJKirmrrUqKuWIhumFjeeahOWxguWPt++8iOiHquWumuS5ieWxguOAgeWfuuadv+etie+8ie+8jOauteS9jeS7pee8lui+keWZqOWunueOsOS4uuWHhuOAggoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgMWAgfCBudW1iZXIgfCDpobblsYLpk5zlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiVE9QImDvvIkgfAp8IGAzYCB8IG51bWJlciB8IOmhtuWxguS4neWNsOWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJUT1BfU0lMSyJg77yJIHwKfCBgNWAgfCBudW1iZXIgfCDpobblsYLpmLvnhIrlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiVE9QX1NPTERFUl9NQVNLImDvvIkgfAp8IGA3YCB8IG51bWJlciB8IOmhtuWxgumUoeiGj+WxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJUT1BfUEFTVEVfTUFTSyJg77yJIHwKfCBgOWAgfCBudW1iZXIgfCDpobblsYLoo4XphY3lsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiVE9QX0FTU0VNQkxZImDvvIkgfAp8IGA1OGAgfCBudW1iZXIgfCDpobblsYLooaXlvLrmnb/lsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiVE9QX1NUSUZGRU5FUiJg77yJIHwKfCBgMmAgfCBudW1iZXIgfCDlupXlsYLpk5zlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiQk9UVE9NImDvvIkgfAp8IGA0YCB8IG51bWJlciB8IOW6leWxguS4neWNsOWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJCT1RfU0lMSyJg77yJIHwKfCBgNmAgfCBudW1iZXIgfCDlupXlsYLpmLvnhIrlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiQk9UX1NPTERFUl9NQVNLImDvvIkgfAp8IGA4YCB8IG51bWJlciB8IOW6leWxgumUoeiGj+WxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJCT1RfUEFTVEVfTUFTSyJg77yJIHwKfCBgMTBgIHwgbnVtYmVyIHwg5bqV5bGC6KOF6YWN5bGCIO+8iOWxguexu+Wei+WGmeazlSBgIkJPVF9BU1NFTUJMWSJg77yJIHwKfCBgNTlgIHwgbnVtYmVyIHwg5bqV5bGC6KGl5by65p2/5bGCIO+8iOWxguexu+Wei+WGmeazlSBgIkJPVFRPTV9TVElGRkVORVIiYO+8iSB8CnwgYDExYCB8IG51bWJlciB8IOadv+ahhuWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJPVVRMSU5FImDvvIkgfAp8IGAxMmAgfCBudW1iZXIgfCDlpJrlsYIgLSDot6jlsYLlr7nosaHmiJbpgJrnlKjlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiTVVMVEkiYO+8iSB8CnwgYDEzYCB8IG51bWJlciB8IOaWh+aho+WxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJET0NVTUVOVCJg77yJIHwKfCBgMTRgIHwgbnVtYmVyIHwg5py65qKw5bGCIO+8iOWxguexu+Wei+WGmeazlSBgIk1FQ0hBTklDQUwiYO+8iSB8CnwgYDU3YCB8IG51bWJlciB8IOmjnue6v+WxgiAtIOaYvuekuuacqui/nuaOpee9kee7nOeahOmjnue6vyDvvIjlsYLnsbvlnovlhpnms5UgYCJSQVRMSU5FImDvvIkgfAp8IGAxNWAgfCBudW1iZXIgfCDlhoXpg6jlsYIxIC0g56ys5LiA5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAxNmAgfCBudW1iZXIgfCDlhoXpg6jlsYIyIC0g56ys5LqM5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAxN2AgfCBudW1iZXIgfCDlhoXpg6jlsYIzIC0g56ys5LiJ5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAxOGAgfCBudW1iZXIgfCDlhoXpg6jlsYI0IC0g56ys5Zub5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAxOWAgfCBudW1iZXIgfCDlhoXpg6jlsYI1IC0g56ys5LqU5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyMGAgfCBudW1iZXIgfCDlhoXpg6jlsYI2IC0g56ys5YWt5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyMWAgfCBudW1iZXIgfCDlhoXpg6jlsYI3IC0g56ys5LiD5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyMmAgfCBudW1iZXIgfCDlhoXpg6jlsYI4IC0g56ys5YWr5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyM2AgfCBudW1iZXIgfCDlhoXpg6jlsYI5IC0g56ys5Lmd5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyNGAgfCBudW1iZXIgfCDlhoXpg6jlsYIxMCAtIOesrOWNgeS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgMjVgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMTEgLSDnrKzljYHkuIDkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDI2YCB8IG51bWJlciB8IOWGhemDqOWxgjEyIC0g56ys5Y2B5LqM5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAyN2AgfCBudW1iZXIgfCDlhoXpg6jlsYIxMyAtIOesrOWNgeS4ieS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgMjhgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMTQgLSDnrKzljYHlm5vkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDI5YCB8IG51bWJlciB8IOWGhemDqOWxgjE1IC0g56ys5Y2B5LqU5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAzMGAgfCBudW1iZXIgfCDlhoXpg6jlsYIxNiAtIOesrOWNgeWFreS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgMzFgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMTcgLSDnrKzljYHkuIPkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDMyYCB8IG51bWJlciB8IOWGhemDqOWxgjE4IC0g56ys5Y2B5YWr5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAzM2AgfCBudW1iZXIgfCDlhoXpg6jlsYIxOSAtIOesrOWNgeS5neS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgMzRgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMjAgLSDnrKzkuozljYHkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDM1YCB8IG51bWJlciB8IOWGhemDqOWxgjIxIC0g56ys5LqM5Y2B5LiA5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAzNmAgfCBudW1iZXIgfCDlhoXpg6jlsYIyMiAtIOesrOS6jOWNgeS6jOS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgMzdgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMjMgLSDnrKzkuozljYHkuInkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDM4YCB8IG51bWJlciB8IOWGhemDqOWxgjI0IC0g56ys5LqM5Y2B5Zub5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGAzOWAgfCBudW1iZXIgfCDlhoXpg6jlsYIyNSAtIOesrOS6jOWNgeS6lOS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgNDBgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMjYgLSDnrKzkuozljYHlha3kuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDQxYCB8IG51bWJlciB8IOWGhemDqOWxgjI3IC0g56ys5LqM5Y2B5LiD5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGA0MmAgfCBudW1iZXIgfCDlhoXpg6jlsYIyOCAtIOesrOS6jOWNgeWFq+S4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgNDNgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMjkgLSDnrKzkuozljYHkuZ3kuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDQ0YCB8IG51bWJlciB8IOWGhemDqOWxgjMwIC0g56ys5LiJ5Y2B5Liq5YaF6YOo5biD57q/5bGCL+eUtea6kC/lnLDlubPpnaLlsaQgfAp8IGA0NWAgfCBudW1iZXIgfCDlhoXpg6jlsYIzMSAtIOesrOS4ieWNgeS4gOS4quWGhemDqOW4g+e6v+Wxgi/nlLXmupAv5Zyw5bmz6Z2i5bGkIHwKfCBgNDZgIHwgbnVtYmVyIHwg5YaF6YOo5bGCMzIgLSDnrKzkuInljYHkuozkuKrlhoXpg6jluIPnur/lsYIv55S15rqQL+WcsOW5s+mdouWxpCB8CnwgYDcxYCB8IG51bWJlciB8IOiHquWumuS5ieWxgjEgfAp8IGAyNzBgIHwgbnVtYmVyIHwg6Ieq5a6a5LmJ5bGCMzAgfAp8IGAzNjFgIHwgbnVtYmVyIHwg5Z+65p2/5bGCMSB8CnwgYDQ3YCB8IG51bWJlciB8IOmSu+WtlOWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJIT0xFImDvvIkgfAp8IGA0OGAgfCBudW1iZXIgfCDlhYPku7bova7lu5PlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiQ09NUE9ORU5UX1NIQVBFImDvvIkgfAp8IGA0OWAgfCBudW1iZXIgfCDlhYPku7bmoIforrDlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiQ09NUE9ORU5UX01BUktJTkciYO+8iSB8CnwgYDUwYCB8IG51bWJlciB8IOW8leiEmueEiuaOpeWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCJQSU5fU09MREVSSU5HImDvvIkgfAp8IGA1MWAgfCBudW1iZXIgfCDmta7liqjlvJXohJrlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiUElOX0ZMT0FUSU5HImDvvIkgfAp8IGA1MmAgfCBudW1iZXIgfCDlhYPku7bmqKHlnovlsYIg77yI5bGC57G75Z6L5YaZ5rOVIGAiQ09NUE9ORU5UX01PREVMImDvvIkgfAp8IGA1M2AgfCBudW1iZXIgfCAzROWkluWjs+i9ruW7k+WxgiDvvIjlsYLnsbvlnovlhpnms5UgYCIzRF9TSEVMTF9PVVRMSU5FImDvvIkgfAp8IGA1NGAgfCBudW1iZXIgfCAzROWkluWjs+mhtuWxgiDvvIjlsYLnsbvlnovlhpnms5UgYCIzRF9TSEVMTF9UT1AiYO+8iSB8CnwgYDU1YCB8IG51bWJlciB8IDNE5aSW5aOz5bqV5bGCIO+8iOWxguexu+Wei+WGmeazlSBgIjNEX1NIRUxMX0JPVFRPTSJg77yJIHwKfCBgNTZgIHwgbnVtYmVyIHwg6ZK75a2U57uY5Zu+5bGCIO+8iOWxguexu+Wei+WGmeazlSBgIkRSSUxMX0RSQVdJTkciYO+8iSB8CnwgYDEwMDFgIHwgbnVtYmVyIHwgRFJD6ZSZ6K+v57uT5p6c5pi+56S65bGCIHwKfCBgMTAwMmAgfCBudW1iZXIgfCDpga7nvanlsYIgfAp8IGAxMDAzYCB8IG51bWJlciB8IOaWh+acrOminOiJsuWxgiB8CnwgYDEwMDRgIHwgbnVtYmVyIHwg5YiG5Yy65bGCIHwKfCBgMTAwNWAgfCBudW1iZXIgfCDpga7nvanlsYIyIC0g55u46L6D5LqOTWFza++8jOayoeacieWNiumAj+aYjuaViOaenCB8CnwgYDEwMDZgIHwgbnVtYmVyIHwg5p2/5a2Q5bGCIHwKfCBgMTAwN2AgfCBudW1iZXIgfCAzROaooeWei+adv+WtkOaVsOaNruWxgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1sYXllci1jb2RlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1sYXllci1jb2RlLm1kKQoK
+# ELayerCode
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+层编号（`LAYER` 行的 `layerId`，以及各处按层索引的「层号」）
+
+**两套写法一一对应**：同一层除了本类型的**数字编号**，还有一个**字符串名**写法
+（就是 `LAYER` 行的 `layerType` 字段，如顶层是 `"TOP"`）。
+对照关系逐条写在下面每个成员的注释里（**不要按成员名硬推** —— `TopSolder` 对应的是
+`"TOP_SOLDER_MASK"` 而不是 `"TOP_SOLDER"`）。
+
+⚠️ **两套的取值集合并不等大**：数字这套多出**内层** `Inner1`~`Inner32`（字符串那套里
+只笼统叫 `"SIGNAL"`）、**飞线层** `Ratline`，以及 `1001` 往后的一批**工具层**
+（`DRCRESULT` / `Mask` / `TextColor` / `Board` …）—— 那几类在字符串那套里没有对应取值。
+
+⚠️ **取值不在本仓定义** —— 它来自 pro-pcb 的层编号枚举（`LayerCode`），本类型只是把它搬进来
+单独成页，方便查「第几号是哪一层」。本仓的字段仍按 `number` 收，**没有收窄成这个枚举**。
+下面列的是**有名字的**编号；此外还有按**段**分配的层号（自定义层、基板等），段位以编辑器实现为准。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `1` | number | 顶层铜层 （层类型写法 `"TOP"`） |
+| `3` | number | 顶层丝印层 （层类型写法 `"TOP_SILK"`） |
+| `5` | number | 顶层阻焊层 （层类型写法 `"TOP_SOLDER_MASK"`） |
+| `7` | number | 顶层锡膏层 （层类型写法 `"TOP_PASTE_MASK"`） |
+| `9` | number | 顶层装配层 （层类型写法 `"TOP_ASSEMBLY"`） |
+| `58` | number | 顶层补强板层 （层类型写法 `"TOP_STIFFENER"`） |
+| `2` | number | 底层铜层 （层类型写法 `"BOTTOM"`） |
+| `4` | number | 底层丝印层 （层类型写法 `"BOT_SILK"`） |
+| `6` | number | 底层阻焊层 （层类型写法 `"BOT_SOLDER_MASK"`） |
+| `8` | number | 底层锡膏层 （层类型写法 `"BOT_PASTE_MASK"`） |
+| `10` | number | 底层装配层 （层类型写法 `"BOT_ASSEMBLY"`） |
+| `59` | number | 底层补强板层 （层类型写法 `"BOTTOM_STIFFENER"`） |
+| `11` | number | 板框层 （层类型写法 `"OUTLINE"`） |
+| `12` | number | 多层 - 跨层对象或通用层 （层类型写法 `"MULTI"`） |
+| `13` | number | 文档层 （层类型写法 `"DOCUMENT"`） |
+| `14` | number | 机械层 （层类型写法 `"MECHANICAL"`） |
+| `57` | number | 飞线层 - 显示未连接网络的飞线 （层类型写法 `"RATLINE"`） |
+| `15` | number | 内部层1 - 第一个内部布线层/电源/地平面層 |
+| `16` | number | 内部层2 - 第二个内部布线层/电源/地平面層 |
+| `17` | number | 内部层3 - 第三个内部布线层/电源/地平面層 |
+| `18` | number | 内部层4 - 第四个内部布线层/电源/地平面層 |
+| `19` | number | 内部层5 - 第五个内部布线层/电源/地平面層 |
+| `20` | number | 内部层6 - 第六个内部布线层/电源/地平面層 |
+| `21` | number | 内部层7 - 第七个内部布线层/电源/地平面層 |
+| `22` | number | 内部层8 - 第八个内部布线层/电源/地平面層 |
+| `23` | number | 内部层9 - 第九个内部布线层/电源/地平面層 |
+| `24` | number | 内部层10 - 第十个内部布线层/电源/地平面層 |
+| `25` | number | 内部层11 - 第十一个内部布线层/电源/地平面層 |
+| `26` | number | 内部层12 - 第十二个内部布线层/电源/地平面層 |
+| `27` | number | 内部层13 - 第十三个内部布线层/电源/地平面層 |
+| `28` | number | 内部层14 - 第十四个内部布线层/电源/地平面層 |
+| `29` | number | 内部层15 - 第十五个内部布线层/电源/地平面層 |
+| `30` | number | 内部层16 - 第十六个内部布线层/电源/地平面層 |
+| `31` | number | 内部层17 - 第十七个内部布线层/电源/地平面層 |
+| `32` | number | 内部层18 - 第十八个内部布线层/电源/地平面層 |
+| `33` | number | 内部层19 - 第十九个内部布线层/电源/地平面層 |
+| `34` | number | 内部层20 - 第二十个内部布线层/电源/地平面層 |
+| `35` | number | 内部层21 - 第二十一个内部布线层/电源/地平面層 |
+| `36` | number | 内部层22 - 第二十二个内部布线层/电源/地平面層 |
+| `37` | number | 内部层23 - 第二十三个内部布线层/电源/地平面層 |
+| `38` | number | 内部层24 - 第二十四个内部布线层/电源/地平面層 |
+| `39` | number | 内部层25 - 第二十五个内部布线层/电源/地平面層 |
+| `40` | number | 内部层26 - 第二十六个内部布线层/电源/地平面層 |
+| `41` | number | 内部层27 - 第二十七个内部布线层/电源/地平面層 |
+| `42` | number | 内部层28 - 第二十八个内部布线层/电源/地平面層 |
+| `43` | number | 内部层29 - 第二十九个内部布线层/电源/地平面層 |
+| `44` | number | 内部层30 - 第三十个内部布线层/电源/地平面層 |
+| `45` | number | 内部层31 - 第三十一个内部布线层/电源/地平面層 |
+| `46` | number | 内部层32 - 第三十二个内部布线层/电源/地平面層 |
+| `71` | number | 自定义层1 |
+| `270` | number | 自定义层30 |
+| `361` | number | 基板层1 |
+| `47` | number | 钻孔层 （层类型写法 `"HOLE"`） |
+| `48` | number | 元件轮廓层 （层类型写法 `"COMPONENT_SHAPE"`） |
+| `49` | number | 元件标记层 （层类型写法 `"COMPONENT_MARKING"`） |
+| `50` | number | 引脚焊接层 （层类型写法 `"PIN_SOLDERING"`） |
+| `51` | number | 浮动引脚层 （层类型写法 `"PIN_FLOATING"`） |
+| `52` | number | 元件模型层 （层类型写法 `"COMPONENT_MODEL"`） |
+| `53` | number | 3D外壳轮廓层 （层类型写法 `"3D_SHELL_OUTLINE"`） |
+| `54` | number | 3D外壳顶层 （层类型写法 `"3D_SHELL_TOP"`） |
+| `55` | number | 3D外壳底层 （层类型写法 `"3D_SHELL_BOTTOM"`） |
+| `56` | number | 钻孔绘图层 （层类型写法 `"DRILL_DRAWING"`） |
+| `1001` | number | DRC错误结果显示层 |
+| `1002` | number | 遮罩层 |
+| `1003` | number | 文本颜色层 |
+| `1004` | number | 分区层 |
+| `1005` | number | 遮罩层2 - 相较于Mask，没有半透明效果 |
+| `1006` | number | 板子层 |
+| `1007` | number | 3D模型板子数据层 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-layer-code.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-layer-code.md)
+

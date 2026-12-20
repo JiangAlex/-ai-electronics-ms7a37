@@ -1,1 +1,15 @@
-IyBUUHJlZmVyZW5jZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUFJFRkVSRU5DRSIsInRpY2tldCI6OSwiaWQiOiJQUkVGRVJFTkNFIn18fHsic3RhcnRUcmFja1dpZHRoRm9sbG93TGFzdCI6dHJ1ZSwibGFzdFRyYWNrV2lkdGgiOjYsInN0YXJ0VmlhU2l6ZUZvbGxvd0xhc3QiOnRydWUsImxhc3RWaWFJbm5lckRpYW1ldGVyIjoxMCwibGFzdFZpYURpYW1ldGVyIjoyNCwic25hcCI6dHJ1ZSwic25hcFNjb3BlIjoiQUxMX0xBWUVSUyIsInJvdXRpbmdNb2RlIjoiTk9ORSIsInJvdXRpbmdDb3JuZXIiOiJMNDUiLCJyZW1vdmVMb29wIjp0cnVlLCJyb3RhdGluZ09iamVjdCI6ZmFsc2UsInRyYWNrRm9sbG93Ijp0cnVlLCJzdHJldGNoVHJhY2tNaW5Db3JuZXIiOjIsInByZWZlcmVuY2VDb25maWciOiJ1c2VyIiwicmVhbFRpbWVVcGRhdGVVbnVzZWRMYXllcnMiOnRydWUsInVudXNlZFBhZFJhbmdlIjoiQUxMIiwicHVzaFZpYSI6Ik9QVElNSVpBX09QRU4iLCJwYXRoT3B0aW1pemF0aW9uNEJlUHVzaGVkIjoiTk9ORSIsImN1cnJlbnRQYXRoT3B0aW1pemF0aW9uNEJlUHVzaGVkIjoiT1BUSU1JWkFfU1RST05HIiwicmVtb3ZlQ2lyY3VpdHNDb250YWluaW5nVmlhcyI6ZmFsc2UsInJlbW92ZUFudGVubmEiOmZhbHNlfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvcHJlZmVyZW5jZS5tZCkKCg==
+# TPreference 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PREFERENCE","ticket":9,"id":"PREFERENCE"}||{"startTrackWidthFollowLast":true,"lastTrackWidth":6,"startViaSizeFollowLast":true,"lastViaInnerDiameter":10,"lastViaDiameter":24,"snap":true,"snapScope":"ALL_LAYERS","routingMode":"NONE","routingCorner":"L45","removeLoop":true,"rotatingObject":false,"trackFollow":true,"stretchTrackMinCorner":2,"preferenceConfig":"user","realTimeUpdateUnusedLayers":true,"unusedPadRange":"ALL","pushVia":"OPTIMIZA_OPEN","pathOptimization4BePushed":"NONE","currentPathOptimization4BePushed":"OPTIMIZA_STRONG","removeCircuitsContainingVias":false,"removeAntenna":false}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/preference.md)
+

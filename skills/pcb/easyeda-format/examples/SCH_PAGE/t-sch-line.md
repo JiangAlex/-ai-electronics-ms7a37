@@ -1,1 +1,15 @@
-IyBUU2NoTGluZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTElORSIsInRpY2tldCI6MzQsImlkIjoiOGMzZWEyY2QyNDkzMDc5MiJ9fHx7ImZpbGxDb2xvciI6bnVsbCwiZmlsbFN0eWxlIjpudWxsLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsInN0cm9rZVdpZHRoIjpudWxsLCJzdGFydFgiOjczNSwic3RhcnRZIjotNDUwLCJlbmRYIjo3MzUsImVuZFkiOi00NDUsImxpbmVHcm91cCI6Ijg4NmI1ODdlNGI4NzRhMzkifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNDSF9QQUdFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSF9QQUdFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvbGluZS5tZCkKCg==
+# TSchLine 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"LINE","ticket":34,"id":"8c3ea2cd24930792"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":735,"startY":-450,"endX":735,"endY":-445,"lineGroup":"886b587e4b874a39"}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/line.md)
+

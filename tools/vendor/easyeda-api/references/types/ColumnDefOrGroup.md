@@ -1,1 +1,12 @@
-IyBDb2x1bW5EZWZPckdyb3VwIHR5cGUKCuWIl+WumuS5ie+8iOaUr+aMgeaZrumAmuWIl+WSjOWIl+WIhue7hO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgQ29sdW1uRGVmT3JHcm91cDxUID0gYW55PiA9IENvbHVtbkRlZjxUPiB8IENvbHVtbkdyb3VwRGVmPFQ+OwpgYGAKIyMgUmVmZXJlbmNlcwoKW0NvbHVtbkRlZl0oLi4vaW50ZXJmYWNlcy9Db2x1bW5EZWYubWQpPCEtLSAtLT4sIFtDb2x1bW5Hcm91cERlZl0oLi4vaW50ZXJmYWNlcy9Db2x1bW5Hcm91cERlZi5tZCk=
+# ColumnDefOrGroup type
+
+列定义（支持普通列和列分组）
+
+## Signature
+
+```typescript
+type ColumnDefOrGroup<T = any> = ColumnDef<T> | ColumnGroupDef<T>;
+```
+## References
+
+[ColumnDef](../interfaces/ColumnDef.md)<!-- -->, [ColumnGroupDef](../interfaces/ColumnGroupDef.md)

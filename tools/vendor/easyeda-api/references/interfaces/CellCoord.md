@@ -1,1 +1,88 @@
-IyBDZWxsQ29vcmQgaW50ZXJmYWNlCgrljZXlhYPmoLzlnZDmoIfvvIhyb3dLZXkgKyBjb2xLZXkg5a6a5L2N5LiA5Liq5Y2V5YWD5qC877yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIENlbGxDb29yZApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sS2V5XSguL0NlbGxDb29yZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YiXIGtlee+8iENvbHVtbkRlZi5rZXnvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3dLZXldKC4vQ2VsbENvb3JkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrooYzllK/kuIDmoIfor4bvvIjnlLEgcm93S2V5IOaPkOWPlu+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2xrZXkKCiMgQ2VsbENvb3JkLmNvbEtleSBwcm9wZXJ0eQoK5YiXIGtlee+8iENvbHVtbkRlZi5rZXnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xLZXk6IHN0cmluZzsKYGBgCgojIyMgcm93a2V5CgojIENlbGxDb29yZC5yb3dLZXkgcHJvcGVydHkKCuihjOWUr+S4gOagh+ivhu+8iOeUsSByb3dLZXkg5o+Q5Y+W77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm93S2V5OiBzdHJpbmc7CmBgYAo=
+# CellCoord interface
+
+单元格坐标（rowKey + colKey 定位一个单元格）
+
+## Signature
+
+```typescript
+interface CellCoord
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[colKey](./CellCoord.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+列 key（ColumnDef.key）
+
+</td></tr>
+<tr><td>
+
+[rowKey](./CellCoord.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+行唯一标识（由 rowKey 提取）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### colkey
+
+# CellCoord.colKey property
+
+列 key（ColumnDef.key）
+
+## Signature
+
+```typescript
+colKey: string;
+```
+
+### rowkey
+
+# CellCoord.rowKey property
+
+行唯一标识（由 rowKey 提取）
+
+## Signature
+
+```typescript
+rowKey: string;
+```

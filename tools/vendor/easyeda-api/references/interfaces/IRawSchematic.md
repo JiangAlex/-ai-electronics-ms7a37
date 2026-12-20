@@ -1,1 +1,103 @@
-IyBJUmF3U2NoZW1hdGljIGludGVyZmFjZQoK5Y6f5aeL5pWw5o2uIC0gc2NoZW1hdGljCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElSYXdTY2hlbWF0aWMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvYXJkXSguL0lSYXdTY2hlbWF0aWMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXNwbGF5VGl0bGVdKC4vSVJhd1NjaGVtYXRpYy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lSYXdTY2hlbWF0aWMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9hcmQKCiMgSVJhd1NjaGVtYXRpYy5ib2FyZCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkOiBzdHJpbmc7CmBgYAoKIyMjIGRpc3BsYXl0aXRsZQoKIyBJUmF3U2NoZW1hdGljLmRpc3BsYXlUaXRsZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc3BsYXlUaXRsZTogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJUmF3U2NoZW1hdGljLnRpdGxlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU6IHN0cmluZzsKYGBgCg==
+# IRawSchematic interface
+
+原始数据 - schematic
+
+## Signature
+
+```typescript
+interface IRawSchematic
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[board](./IRawSchematic.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[displayTitle](./IRawSchematic.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[title](./IRawSchematic.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### board
+
+# IRawSchematic.board property
+
+## Signature
+
+```typescript
+board: string;
+```
+
+### displaytitle
+
+# IRawSchematic.displayTitle property
+
+## Signature
+
+```typescript
+displayTitle: string;
+```
+
+### title
+
+# IRawSchematic.title property
+
+## Signature
+
+```typescript
+title: string;
+```

@@ -1,1 +1,19 @@
-IyBGT05UCgo+IOi/lOWbniBbU0tJTEwubWRdKC4uL1NLSUxMLm1kKSDlhaXlj6PmlofmoaMKCiMjIOmihuWfn+amgui/sAoKRk9OVCDmmK/lmInnq4vliJsgRURBIOagvOW8j+S4reeahOWtl+S9k+e8k+WtmOaWh+aho+exu+Wei++8jOeUqOS6juWtmOWCqOa4suafk+WQjueahOaWh+Wtl+i3r+W+hOaVsOaNruOAguWtl+S9k+i3r+W+hOWFqOW3peeoi+WFseeUqO+8jOmBv+WFjemHjeWkjeiuoeeul+ebuOWQjOeahOaWh+Wtl+a4suafk+e7k+aenOOAgkZPTlQg5pWw5o2u5YyF5ZCr5paH5a2X55qE5a695bqm44CB6auY5bqm5ZKM6Lev5b6E5L+h5oGv77yI5Y+C6ICDIFBDQiDlpI3mnYLlpJrovrnlvaLlrprkuYnvvInvvIzlhbYgSUQg5piv5LiA5LiqIEpTT04g5pWw57uE77yM5YyF5ZCr5paH5a2X5YaF5a6544CB5a2X5L2T5ZCN56ew44CB5a2X5Y+344CB57KX57uG44CB5piv5ZCm5Yqg57KX44CB5piv5ZCm5pac5L2T44CB5piv5ZCm5Y+N55u45omp5bGV562J5Y+C5pWw44CCCiMjIOWbvuWFg+e0ouW8lQoKfCDnsbvlnosgfCDnroDov7AgfCDlm77lhYMgfCDlrprkuYkgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtUTUZvbnRdKC4uL3ByaW1pdGl2ZXMvRk9OVC9mb250Lm1kKSB8IOWtl+S9k+e8k+WtmCB8IEZPTlQgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL0ZPTlQvZm9udC5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# FONT
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+FONT 是嘉立创 EDA 格式中的字体缓存文档类型，用于存储渲染后的文字路径数据。字体路径全工程共用，避免重复计算相同的文字渲染结果。FONT 数据包含文字的宽度、高度和路径信息（参考 PCB 复杂多边形定义），其 ID 是一个 JSON 数组，包含文字内容、字体名称、字号、粗细、是否加粗、是否斜体、是否反相扩展等参数。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMFont](../primitives/FONT/font.md) | 字体缓存 | FONT | [详细](../primitives/FONT/font.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

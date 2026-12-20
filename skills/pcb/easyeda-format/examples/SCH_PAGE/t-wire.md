@@ -1,1 +1,15 @@
-IyBUV2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiV0lSRSIsInRpY2tldCI6MzMsImlkIjoiODg2YjU4N2U0Yjg3NGEzOSJ9fHx7Imdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOjF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0NIX1BBR0Ug5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0NIX1BBR0UubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS93aXJlLm1kKQoK
+# TWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"WIRE","ticket":33,"id":"886b587e4b874a39"}||{"groupId":"","locked":false,"zIndex":1}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/wire.md)
+

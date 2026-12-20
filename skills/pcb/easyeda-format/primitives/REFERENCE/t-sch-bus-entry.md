@@ -1,1 +1,61 @@
-IyBUU2NoQnVzRW50cnkKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrmgLvnur/mjqXlhaXmoIfor4YKCuKaoO+4jyAqKui/meaYr+OAjOWGheW1jOe7k+aehOOAje+8jOS4jeaYr+aVsOaNrua1gemHjOeahOeLrOeri+WbvuWFgyoq4oCU4oCU5a6DKirkuI3ljZXni6zljaDkuIDooYzmlbDmja4qKu+8jArogIzmmK/kvZzkuLogYFRCdXMuYnVzRW50cnlgIOi/meS4qiBtYXAg55qEICoqdmFsdWUqKu+8iOmUruS4uuaOpeWFpeeCuSBpZO+8iemajyBCVVMg6KGM5LiA6LW35YaZ55uY44CCCuWuouaIt+err+WGmeebmOaXtuWPquS6p+WHuuWGheW1jOW9ouaAge+8mzMuMCDop6PnoIHlmajkuZ/kvJoqKuW/veeVpSoq54us56uL5Ye6546w55qEIEJVU0VOVFJZIOiusOW9leOAggrlm6DmraQqKuS4jeimgeS4uuWug+WNleeLrOeUn+aIkOS4gOihjCoq44CCCgrjgJDogZTliqjlop7liKDjgJHmjqXlhaXngrnkuI7lhbbmiJDlkZggTElOReOAgUFUVFIg5ZCM5bGe5LiA5LiqIEJVUyDnmoTnlJ/lkb3lkajmnJ/vvJoK5Yig6ZmkIEJVUyDml7blv4XpobvkuIDlubbliKDpmaTlroPnmoQgTElORSDkuI4gQVRUUu+8iEJVUyDooYzmnKzouqvop4EgW1RCdXNdKC4uL1NDSF9QQUdFL2J1cy5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBncm91cElkIHwgW1RFbGVtZW50SWRdKC4vdC1lbGVtZW50LWlkLm1kKSB8ICB8IC0gfCDliIbnu4TnvJblj7fvvJsqKuS4pOenjeOAjOacquaIkOe7hOOAjeW9ouaAgemDveihqOekuuacquaIkOe7hCoq77yaIC0gKiozLjAg5YaZ55uY5pe26K+l6ZSu5qC55pys5LiN5a2Y5ZyoKirvvJrlhpnlhaXnq6/lj5YgYG1vZGVsLmNvbWJpbmF0aW9uPy5pZGDvvIzmnKrmiJDnu4TljbMgYHVuZGVmaW5lZGDvvIwg57uPIGBKU09OLnN0cmluZ2lmeWAg5ZCO5pW06ZSu6KKr5Lii5byD77yM5raI6LS55pa56aG7KirmjInlj6/pgInplK7lpITnkIYqKu+8myAtICoqYCIiYCDlj6rlh7rnjrDlnKggMi4wIOi/geenu+aVsOaNrumHjCoq77yIMi4wIOKGkiAzLjAg6L2s5o2i6IW/5Y6f5qC35bim552A5a6D77yJ44CCIOKHkiDnsbvlnovkuIrmoIfkuLoqKuWPr+mAiSoq77yIYGdyb3VwSWQ/OmDvvInvvIzkuI7lhpnnm5jnq6/jgIzmnKrmiJDnu4TkuI3kuqflh7ror6XplK7jgI3kuIDoh7TjgIIgfAp8IGxvY2tlZCB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKbplIHlrprjgIIg4pqg77iPICoq5Y6f55CG5Zu+5L6n55uu5YmN5Y+q5piv5pWw5o2u5a2X5q61KirvvJpwcm8tc2NoIOmHjOayoeacieS7u+S9leaMieWug+aLpuaIquaLluaLvSAvIOWIoOmZpCAvIOaUueWkp+WwjyAvIOaUueW9oueKtueahOWunueOsO+8iOi/nuOAjOmUgeWumiAvIOino+mUgeOAjeWRveS7pOacrOi6q+mDveaYr+epuuWunueOsO+8jOWPqiBwdWJsaXNoIOWxnuaAp+mdouadv+WIt+aWsO+8ieOAgiDpgqPlm5vmnaHooYzkuLrnibnlvoHlj6rlnKggKipQQ0IgLyDpnaLmnb8qKuS+p+iQveWunuOAgueUn+aIkOaVsOaNruaXtueFp+W4uOWGmeWFpeacrOWtl+aute+8jCDkvYYqKuS4jeimgeaMh+acm+WOn+eQhuWbvuerr+S8muWboOS4uuWug+iAjOemgeatouaTjeS9nCoq44CCIHwKfCB6SW5kZXggfCBgbnVtYmVyIFx8IG51bGxgIHwg4pyTIHwgLSB8IOWQjOWxguWGheeahOWPoOaUvuasoeW6j++8mua4suafk+aOkuW6j+mUru+8jOaVsOWAvOi2iuWwj+i2iumdoOS4i++8iOagvOW8j+mHjOayoeaciemrmOW6puivreS5ie+8iSB8CnwgeUF4aXNEaXJlY3Rpb24gfCBbVFlBeGlzRGlyZWN0aW9uXSguL3R5LWF4aXMtZGlyZWN0aW9uLm1kKSB8ICB8IC0gfCBZIOi9tOaWueWQkeagh+iusO+8mioq5LuFIGVwcmozIOacrOWcsOaWh+S7tuagvOW8j+S8muW4pioq77yM6K+755uY5pe26KKr5Yml56a744CCIOWPluWAvO+8mmB1cGAgPSAqKuesm+WNoeWwlOWdkOagh+ezu++8iFkg5ZCR5LiK77yJKirvvIzmnKzooYzlnZDmoIflt7LmjInlroPlhpnlh7rvvIjmnKzlnLDmlofku7blm7rlrprnlKjlroPvvInvvIxgZG93bmAgPSAqKuWxj+W5leWdkOagh+ezu++8iFkg5ZCR5LiL77yJKirvvIjnvJbovpHlmajlhoXpg6jkuI7kupHnq6/nmoTluLjmgIHvvIkg4oCU4oCUKirlrZfmrrXnvLrlpLHnrYnku7fkuo7lroMqKu+8jOS4pOiAheaYr+WQjOS4gOS7tuS6i++8m+S4pOWll+WdkOagh+ezu+S4i+WQjOS4gOS4quW9oueKtueahCB5ICoq5LqS5Li655u45Y+N5pWwKirjgILlrozmlbTor63kuYnop4EgW1RZQXhpc0RpcmVjdGlvbl0oLi90eS1heGlzLWRpcmVjdGlvbi5tZCnjgIIg4pqg77iPIOacrOWfuuexu+iiq+WkmuS4quWbvuWFg+e7p+aJv++8jCoq5ZCE6Ieq6KKr57+76L2s55qE5a2X5q615LiN5ZCMKirigJTigJTlrozmlbTlr7nnhafooajop4EgW1RZQXhpc0RpcmVjdGlvbl0oLi90eS1heGlzLWRpcmVjdGlvbi5tZCnjgIIg5pys5Z+657G755u05o6l6KaG55uW55qE77yaYEFUVFJgL2BURVhUYC9gUElOYC9gQ09NUE9ORU5UYCDnv7sgYHlg77ybYE9CSmAvYFRBQkxFYCDnv7sgYHN0YXJ0WWDvvJsgYEFSQ2Ag57+7IGBzdGFydFlgL2ByZWZlcllgL2BlbmRZYO+8m2BDSVJDTEVgL2BFTExJUFNFYCDnv7sgYGNlbnRlcllgICsg5YaF5bWMIGB0ZXh0Lnlg77ybIGBSRUNUYCDnv7sgYGRvdFkxYC9gZG90WTJgICsgYHRleHQueWDvvJtgTUFTS19SRUdJT05gIOe/uyBgZG90WTFgL2Bkb3RZMmDvvJtgUE9MWWAg57+7IGBwb2ludHNgIOWQhOmhueeahCBgeWDvvJtgQkVaSUVSYCDnv7sgYGNvbnRyb2xzYCDnmoTlpYfmlbDkuIvmoIfjgIIgYHJvdGF0aW9uYCAvIGBpc01pcnJvcmAgLyBgekluZGV4YCDkuI7miYDmnInluYXlgLzlrZfmrrUqKuS4jee/uyoq44CCIHwKfCBvcmRlciB8IGBudW1iZXJgIHwg4pyTIHwgbWluOiAwIHwg6aG65bqP57yW5Y+377ya5Zyo6Zq25bGe55qEIEJVUyDph4znmoTpobrluo/nvJblj7fvvIzlj6/ph43lpI0gfAp8IHBvaW50WCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOerr+eCuSBY77yIMC4wMSBpbmNo77yJIHwKfCBwb2ludFkgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnq6/ngrkgWe+8iDAuMDEgaW5jaO+8iSB8Cnwgcm90YXRpb24gfCBgbnVtYmVyYCB8IOKckyB8IG1pbjogMCwgbWF4OiAzNjAgfCDml4vovazop5LluqbvvIjop5LluqbliLbvvIwqKumAhuaXtumSiOS4uuatoyoq77yJ77ya57uVIOerr+eCuSDml4vovazjgILlj5blgLzmjInnlKjpgJTkuLogYDBgIC8gYDkwYO+8iDAg5rC05bmz44CBOTAg56uW55u077yJIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXNjaC1idXMtZW50cnkuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsb2NrZWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgekluZGV4YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG9yZGVyYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBvaW50WGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwb2ludFlgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcm90YXRpb25gOiDlv4XpnIDlrZfmrrUgfAp8IGVudW0gfCBFUlJPUiB8IGB5QXhpc0RpcmVjdGlvbmA6IOWFgeiuuOWAvDogdXAsIGRvd24gfAp8IG1pbmltdW0gfCBFUlJPUiB8IGBvcmRlcmA6IOacgOWwj+WAvDogMCB8CnwgbWluaW11bSB8IEVSUk9SIHwgYHJvdGF0aW9uYDog5pyA5bCP5YC8OiAwIHwKfCBtYXhpbXVtIHwgRVJST1IgfCBgcm90YXRpb25gOiDmnIDlpKflgLw6IDM2MCB8CgojIyMg5YaF5bWM57uT5p6ECgrmraTlm77lhYPljIXlkKvku6XkuIvlhoXltYznu5PmnoTvvJoKCi0g5YaF5bWM57G75Z6LOiBbVFNjaExpbmVdKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvbGluZS5tZCkKLSDljIXlkKvlhoXltYznu5PmnoTnmoTlrZfmrrU6IGBsaW5lR3JvdXBgCgrmjqXlhaXngrnmmK8gQlVTIOeahOWGheW1jOaIkOWRmO+8muavj+S4quaIkOWRmCBMSU5FIOeahCBsaW5lR3JvdXAg5b+F6aG75oyH5ZCR5omA5bGeIEJVUyDnmoQgaWQKCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS90LXNjaC1idXMtZW50cnkubWQpCgo=
+# TSchBusEntry
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+总线接入标识
+
+⚠️ **这是「内嵌结构」，不是数据流里的独立图元**——它**不单独占一行数据**，
+而是作为 `TBus.busEntry` 这个 map 的 **value**（键为接入点 id）随 BUS 行一起写盘。
+客户端写盘时只产出内嵌形态；3.0 解码器也会**忽略**独立出现的 BUSENTRY 记录。
+因此**不要为它单独生成一行**。
+
+【联动增删】接入点与其成员 LINE、ATTR 同属一个 BUS 的生命周期：
+删除 BUS 时必须一并删除它的 LINE 与 ATTR（BUS 行本身见 [TBus](../SCH_PAGE/bus.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](./t-element-id.md) |  | - | 分组编号；**两种「未成组」形态都表示未成组**： - **3.0 写盘时该键根本不存在**：写入端取 `model.combination?.id`，未成组即 `undefined`， 经 `JSON.stringify` 后整键被丢弃，消费方须**按可选键处理**； - **`""` 只出现在 2.0 迁移数据里**（2.0 → 3.0 转换腿原样带着它）。 ⇒ 类型上标为**可选**（`groupId?:`），与写盘端「未成组不产出该键」一致。 |
+| locked | `boolean` | ✓ | - | 是否锁定。 ⚠️ **原理图侧目前只是数据字段**：pro-sch 里没有任何按它拦截拖拽 / 删除 / 改大小 / 改形状的实现（连「锁定 / 解锁」命令本身都是空实现，只 publish 属性面板刷新）。 那四条行为特征只在 **PCB / 面板**侧落实。生成数据时照常写入本字段， 但**不要指望原理图端会因为它而禁止操作**。 |
+| zIndex | `number \| null` | ✓ | - | 同层内的叠放次序：渲染排序键，数值越小越靠下（格式里没有高度语义） |
+| yAxisDirection | [TYAxisDirection](./ty-axis-direction.md) |  | - | Y 轴方向标记：**仅 eprj3 本地文件格式会带**，读盘时被剥离。 取值：`up` = **笛卡尔坐标系（Y 向上）**，本行坐标已按它写出（本地文件固定用它），`down` = **屏幕坐标系（Y 向下）**（编辑器内部与云端的常态） ——**字段缺失等价于它**，两者是同一件事；两套坐标系下同一个形状的 y **互为相反数**。完整语义见 [TYAxisDirection](./ty-axis-direction.md)。 ⚠️ 本基类被多个图元继承，**各自被翻转的字段不同**——完整对照表见 [TYAxisDirection](./ty-axis-direction.md)。 本基类直接覆盖的：`ATTR`/`TEXT`/`PIN`/`COMPONENT` 翻 `y`；`OBJ`/`TABLE` 翻 `startY`； `ARC` 翻 `startY`/`referY`/`endY`；`CIRCLE`/`ELLIPSE` 翻 `centerY` + 内嵌 `text.y`； `RECT` 翻 `dotY1`/`dotY2` + `text.y`；`MASK_REGION` 翻 `dotY1`/`dotY2`；`POLY` 翻 `points` 各项的 `y`；`BEZIER` 翻 `controls` 的奇数下标。 `rotation` / `isMirror` / `zIndex` 与所有幅值字段**不翻**。 |
+| order | `number` | ✓ | min: 0 | 顺序编号：在隶属的 BUS 里的顺序编号，可重复 |
+| pointX | `number` | ✓ | - | 端点 X（0.01 inch） |
+| pointY | `number` | ✓ | - | 端点 Y（0.01 inch） |
+| rotation | `number` | ✓ | min: 0, max: 360 | 旋转角度（角度制，**逆时针为正**）：绕 端点 旋转。取值按用途为 `0` / `90`（0 水平、90 竖直） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-sch-bus-entry.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `order`: 必需字段 |
+| required | ERROR | `pointX`: 必需字段 |
+| required | ERROR | `pointY`: 必需字段 |
+| required | ERROR | `rotation`: 必需字段 |
+| enum | ERROR | `yAxisDirection`: 允许值: up, down |
+| minimum | ERROR | `order`: 最小值: 0 |
+| minimum | ERROR | `rotation`: 最小值: 0 |
+| maximum | ERROR | `rotation`: 最大值: 360 |
+
+### 内嵌结构
+
+此图元包含以下内嵌结构：
+
+- 内嵌类型: [TSchLine](../../primitives/SCH_PAGE/line.md)
+- 包含内嵌结构的字段: `lineGroup`
+
+接入点是 BUS 的内嵌成员：每个成员 LINE 的 lineGroup 必须指向所属 BUS 的 id
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-sch-bus-entry.md)
+

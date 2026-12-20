@@ -1,1 +1,16 @@
-IyBUU1lTXF9NYXRoUG9seWdvbkdyb3VwIHR5cGUKClBvbHlnb24gZ3JvdXAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlIFRTWVNfTWF0aFBvbHlnb25Hcm91cCA9IEFycmF5PElTWVNfTWF0aFBvbHlnb25XaXRoSG9sZXM+OwpgYGAKIyMgUmVmZXJlbmNlcwoKW0lTWVNcX01hdGhQb2x5Z29uV2l0aEhvbGVzXSguLi9pbnRlcmZhY2VzL0lTWVNfTWF0aFBvbHlnb25XaXRoSG9sZXMubWQpCgojIyBSZW1hcmtzCgpUaGUgcmV0dXJuIHR5cGUgb2YgQm9vbGVhbiBvcGVyYXRpb25zLCBjb21wb3NlZCBvZiBtdWx0aXBsZSBwb2x5Z29ucyB3aXRoIGhvbGVzLCBwcmVzZXJ2aW5nIHRoZSBhc3NvY2lhdGlvbiBiZXR3ZWVuIG91dGVyIHJpbmdzIGFuZCBob2xlcw==
+# TSYS\_MathPolygonGroup type
+
+Polygon group
+
+## Signature
+
+```typescript
+type TSYS_MathPolygonGroup = Array<ISYS_MathPolygonWithHoles>;
+```
+## References
+
+[ISYS\_MathPolygonWithHoles](../interfaces/ISYS_MathPolygonWithHoles.md)
+
+## Remarks
+
+The return type of Boolean operations, composed of multiple polygons with holes, preserving the association between outer rings and holes

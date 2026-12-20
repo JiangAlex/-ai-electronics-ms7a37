@@ -1,1 +1,92 @@
-IyBJU0NIXF9Tb3VyY2VFcnJvciBpbnRlcmZhY2UKCua6kOaVsOaNruaOpeWPo+mUmeivr+S/oeaBrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZUVycm9yCmBgYAoKIyMgUmVtYXJrcwoKYG1lc3NhZ2VgIOW/hemhu+S4uuS4muWKoeaYjuaWh++8jOemgeatouWHuueOsCBgdW5kZWZpbmVkYDwhLS0gLS0+44CBYG51bGxgPCEtLSAtLT7jgIHlhoXpg6jlvILluLjmoIjmiJbnqbrlrZfnrKbkuLIKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29kZV0oLi9JU0NIX1NvdXJjZUVycm9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU0NIXF9Tb3VyY2VFcnJvckNvZGVdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKQoKPC90ZD48dGQ+CgrplJnor6/noIEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZXNzYWdlXSguL0lTQ0hfU291cmNlRXJyb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCumUmeivr+aPj+i/sAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2RlCgojIElTQ0hcX1NvdXJjZUVycm9yLmNvZGUgcHJvcGVydHkKCumUmeivr+eggQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvZGU6IEVTQ0hfU291cmNlRXJyb3JDb2RlOwpgYGAKCiMjIyBtZXNzYWdlCgojIElTQ0hcX1NvdXJjZUVycm9yLm1lc3NhZ2UgcHJvcGVydHkKCumUmeivr+aPj+i/sAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1lc3NhZ2U6IHN0cmluZzsKYGBgCg==
+# ISCH\_SourceError interface
+
+源数据接口错误信息
+
+## Signature
+
+```typescript
+interface ISCH_SourceError
+```
+
+## Remarks
+
+`message` 必须为业务明文，禁止出现 `undefined`<!-- -->、`null`<!-- -->、内部异常栈或空字符串
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[code](./ISCH_SourceError.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_SourceErrorCode](../enums/ESCH_SourceErrorCode.md)
+
+</td><td>
+
+错误码
+
+</td></tr>
+<tr><td>
+
+[message](./ISCH_SourceError.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+错误描述
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### code
+
+# ISCH\_SourceError.code property
+
+错误码
+
+## Signature
+
+```typescript
+code: ESCH_SourceErrorCode;
+```
+
+### message
+
+# ISCH\_SourceError.message property
+
+错误描述
+
+## Signature
+
+```typescript
+message: string;
+```

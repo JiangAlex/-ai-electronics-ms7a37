@@ -1,1 +1,47 @@
-IyBHZXR0aW5nIGFuZCBVc2luZyBFeHRlbnNpb25zCgojIyBHZXR0aW5nIEV4dGVuc2lvbnMKCkVhc3lFREEgUHJvIG5vdyBwcm92aWRlcyB0aGUgb2ZmaWNpYWwgW0V4dGVuc2lvbnMgTWFya2V0cGxhY2VdKGh0dHBzOi8vamxjZXh0LmNvbSksIHdoZXJlIHlvdSBjYW4gY29udmVuaWVudGx5IG9idGFpbiBhIHdpZGUgcmFuZ2Ugb2YgRWFzeUVEQSBQcm8gZXh0ZW5zaW9ucyBwcm92aWRlZCBieSBib3RoIG9mZmljaWFsIGFuZCB0aGlyZC1wYXJ0eSBkZXZlbG9wZXJzLgoKIVtHZXR0aW5nIEV4dGVuc2lvbnNdKC9zdG9yYWdlL2ltYWdlcy9jbi9hcGkvZ3VpZGUvaG93LXRvLWluc3RhbGwvaG93LXRvLWluc3RhbGxfMjAyNTA0MjdfMTY0MjI0LmpwZykKCiMjIEluc3RhbGxpbmcgRXh0ZW5zaW9ucwoKIyMjIFYzIEluc3RhbGxhdGlvbgoKMS4gT3BlbiB0aGUgW0Vhc3lFREEgUHJvIEVkaXRvcl0oaHR0cHM6Ly9wcm8uZWFzeWVkYS5jb20vZWRpdG9yKS4KCjIuIEluIHRoZSB0b3AgbWVudSwgY2xpY2sgKipBZHZhbmNlZCoqIC1cPiAqKkV4dGVuc2lvbiBNYW5hZ2VyKio6CgohW+WbviAwXSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL3VzZXItZ3VpZGUvdXNpbmctZXh0ZW5zaW9uL3VzaW5nLWV4dGVuc2lvbl8yMDI2MDYwM18xNTAzMTkucG5nKQoKMy4gV2hpbGUgb25saW5lLCB5b3UgY2FuIHNlYXJjaCBmb3IgZXh0ZW5zaW9ucyBhbmQgaW5zdGFsbCB0aGVtIGRpcmVjdGx5LiBJZiB5b3UgYWxyZWFkeSBoYXZlIGFuIGV4dGVuc2lvbiBmaWxlLCB5b3UgY2FuIGFsc28gY2xpY2sgKipJbXBvcnQqKiB0byBpbXBvcnQgaXQ6CgohW+WbviAxXSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL3VzZXItZ3VpZGUvdXNpbmctZXh0ZW5zaW9uL3VzaW5nLWV4dGVuc2lvbl8yMDI2MDYwM18xNTAzNTkucG5nKQoKNC4gU3dpdGNoIHRvIHRoZSAqKkluc3RhbGxlZCoqIGxpc3QgYW5kIGNsaWNrIGFuIGluc3RhbGxlZCBleHRlbnNpb24gdG8gY29uZmlndXJlIGl0cyBlbmFibGVkIHN0YXRlIGFuZCBwZXJtaXNzaW9ucy4gSWYgKipTaG93IGluIHRvcCBtZW51KiogaXMgbm90IGNoZWNrZWQsIHRoZSBleHRlbnNpb24gZW50cnkgd2lsbCBhcHBlYXIgdW5kZXIgdGhlICoqQWR2YW5jZWQqKiBtZW51IGJ5IGRlZmF1bHQ6CgohW+WbviAyXSgvc3RvcmFnZS9pbWFnZXMvZW4vYXBpL3VzZXItZ3VpZGUvdXNpbmctZXh0ZW5zaW9uL3VzaW5nLWV4dGVuc2lvbl8yMDI2MDYwM18xNTA0NTEucG5nKQoKIyMjIFYyIEluc3RhbGxhdGlvbgoKMS4gT3BlbiB0aGUgW0Vhc3lFREEgUHJvIEVkaXRvcl0oaHR0cHM6Ly9wcm8uZWFzeWVkYS5jb20vZWRpdG9yKS4KCjIuIEluIHRoZSB0b3AgbWVudSBiYXIsIGNsaWNrICoqU2V0dGluZ3MqKiAtXD4gKipFeHRlbnNpb25zKiogLVw+ICoqRXh0ZW5zaW9uIE1hbmFnZXIuLi4qKiBpbiBzZXF1ZW5jZToKCiAgIVvlm74gM10oL3N0b3JhZ2UvaW1hZ2VzL2VuL2FwaS91c2VyLWd1aWRlL3VzaW5nLWV4dGVuc2lvbi91c2luZy1leHRlbnNpb25fMjAyNjA2MDNfMTUwNjM0LnBuZykKCjMuIEluIHRoZSBwb3AtdXAgd2luZG93LCBjbGljayAqKkltcG9ydCBFeHRlbnNpb24qKiwgdGhlbiBzZWxlY3QgdGhlIGRvd25sb2FkZWQgYC5lZXh0YCBmaWxlIHRvIGNvbXBsZXRlIHRoZSBpbXBvcnQuCgogICFb5Zu+IDRdKC9zdG9yYWdlL2ltYWdlcy9lbi9hcGkvdXNlci1ndWlkZS91c2luZy1leHRlbnNpb24vdXNpbmctZXh0ZW5zaW9uXzIwMjYwNjAzXzE1MDcwNi5wbmcpCgo0LiBFeHRlbnNpb24gc2V0dGluZ3MKCi0gSW5zdGFsbGVkIGV4dGVuc2lvbnMgY2FuIGJlIGVuYWJsZWQgb3IgZGlzYWJsZWQuIFRoZSByZWdpc3RlcmVkIG1lbnUgb2YgYW4gZW5hYmxlZCBleHRlbnNpb24gd2lsbCBiZSBkaXNwbGF5ZWQgaW4gdGhlIHRvcCBtZW51IGJhcjoKCiAgIVvlm74gNV0oL3N0b3JhZ2UvaW1hZ2VzL2VuL2FwaS91c2VyLWd1aWRlL3VzaW5nLWV4dGVuc2lvbi91c2luZy1leHRlbnNpb25fMjAyNjA2MDNfMTUwNzMxLnBuZykKCi0gU29tZSBleHRlbnNpb25zIGludm9sdmUgZXh0ZXJuYWwgaW50ZXJhY3Rpb25zLCBzdWNoIGFzIG5ldHdvcmsgYWNjZXNzLiBZb3UgbmVlZCB0byBlbmFibGUgdGhlIGV4dGVuc2lvbidzICoqRXh0ZXJuYWwgSW50ZXJhY3Rpb25zKiogcGVybWlzc2lvbiB0byBlbnN1cmUgcHJvcGVyIG9wZXJhdGlvbjoKCiAgIVvlm74gNl0oL3N0b3JhZ2UvaW1hZ2VzL2VuL2FwaS91c2VyLWd1aWRlL3VzaW5nLWV4dGVuc2lvbi91c2luZy1leHRlbnNpb25fMjAyNjA2MDNfMTUwNzQ2LnBuZykK
+# Getting and Using Extensions
+
+## Getting Extensions
+
+EasyEDA Pro now provides the official [Extensions Marketplace](https://jlcext.com), where you can conveniently obtain a wide range of EasyEDA Pro extensions provided by both official and third-party developers.
+
+![Getting Extensions](/storage/images/cn/api/guide/how-to-install/how-to-install_20250427_164224.jpg)
+
+## Installing Extensions
+
+### V3 Installation
+
+1. Open the [EasyEDA Pro Editor](https://pro.easyeda.com/editor).
+
+2. In the top menu, click **Advanced** -\> **Extension Manager**:
+
+![图 0](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150319.png)
+
+3. While online, you can search for extensions and install them directly. If you already have an extension file, you can also click **Import** to import it:
+
+![图 1](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150359.png)
+
+4. Switch to the **Installed** list and click an installed extension to configure its enabled state and permissions. If **Show in top menu** is not checked, the extension entry will appear under the **Advanced** menu by default:
+
+![图 2](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150451.png)
+
+### V2 Installation
+
+1. Open the [EasyEDA Pro Editor](https://pro.easyeda.com/editor).
+
+2. In the top menu bar, click **Settings** -\> **Extensions** -\> **Extension Manager...** in sequence:
+
+  ![图 3](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150634.png)
+
+3. In the pop-up window, click **Import Extension**, then select the downloaded `.eext` file to complete the import.
+
+  ![图 4](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150706.png)
+
+4. Extension settings
+
+- Installed extensions can be enabled or disabled. The registered menu of an enabled extension will be displayed in the top menu bar:
+
+  ![图 5](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150731.png)
+
+- Some extensions involve external interactions, such as network access. You need to enable the extension's **External Interactions** permission to ensure proper operation:
+
+  ![图 6](/storage/images/en/api/user-guide/using-extension/using-extension_20260603_150746.png)

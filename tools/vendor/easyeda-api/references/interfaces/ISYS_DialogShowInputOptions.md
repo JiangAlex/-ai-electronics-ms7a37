@@ -1,1 +1,281 @@
-IyBJU1lTXF9EaWFsb2dTaG93SW5wdXRPcHRpb25zIGludGVyZmFjZQoK6L6T5YWl56qX5Y+j6ZmE5Yqg5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfRGlhbG9nU2hvd0lucHV0T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuWvueW6lCBIVE1MIGBpbnB1dGAg5YWD57Sg55qE5bGe5oCnCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW21heD9dKC4vSVNZU19EaWFsb2dTaG93SW5wdXRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWB6K646L6T5YWl55qE5pyA5aSn5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4bGVuZ3RoP10oLi9JU1lTX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhYHorrjovpPlhaXnmoTmnIDlpKflrZfnrKbmlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW4/XSguL0lTWVNfRGlhbG9nU2hvd0lucHV0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFgeiuuOi+k+WFpeeahOacgOWwj+WAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pbmxlbmd0aD9dKC4vSVNZU19EaWFsb2dTaG93SW5wdXRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWB6K646L6T5YWl55qE5pyA5bCP5a2X56ym5pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbXVsdGlwbGU/XSguL0lTWVNfRGlhbG9nU2hvd0lucHV0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblhYHorrjlpJrkuKrlgLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYXR0ZXJuP10oLi9JU1lTX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVnRXhwCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDovpPlhaXlgLzpnIDljLnphY3nmoTmraPliJnooajovr7lvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwbGFjZWhvbGRlcj9dKC4vSVNZU19EaWFsb2dTaG93SW5wdXRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L6T5YWl5qGG5Y2g5L2N5o+Q56S65paH5pysCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVhZG9ubHk/XSguL0lTWVNfRGlhbG9nU2hvd0lucHV0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblj6ror7sKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGVwP10oLi9JU1lTX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlbDlgLzovpPlhaXnmoTmraXplb8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWF4CgojIElTWVNcX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWF4IHByb3BlcnR5CgrlhYHorrjovpPlhaXnmoTmnIDlpKflgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXg/OiBudW1iZXI7CmBgYAoKIyMjIG1heGxlbmd0aAoKIyBJU1lTXF9EaWFsb2dTaG93SW5wdXRPcHRpb25zLm1heGxlbmd0aCBwcm9wZXJ0eQoK5YWB6K646L6T5YWl55qE5pyA5aSn5a2X56ym5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4bGVuZ3RoPzogbnVtYmVyOwpgYGAKCiMjIyBtaW4KCiMgSVNZU1xfRGlhbG9nU2hvd0lucHV0T3B0aW9ucy5taW4gcHJvcGVydHkKCuWFgeiuuOi+k+WFpeeahOacgOWwj+WAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pbj86IG51bWJlcjsKYGBgCgojIyMgbWlubGVuZ3RoCgojIElTWVNcX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubWlubGVuZ3RoIHByb3BlcnR5CgrlhYHorrjovpPlhaXnmoTmnIDlsI/lrZfnrKbmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5sZW5ndGg/OiBudW1iZXI7CmBgYAoKIyMjIG11bHRpcGxlCgojIElTWVNcX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMubXVsdGlwbGUgcHJvcGVydHkKCuaYr+WQpuWFgeiuuOWkmuS4quWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm11bHRpcGxlPzogYm9vbGVhbjsKYGBgCgojIyMgcGF0dGVybgoKIyBJU1lTXF9EaWFsb2dTaG93SW5wdXRPcHRpb25zLnBhdHRlcm4gcHJvcGVydHkKCui+k+WFpeWAvOmcgOWMuemFjeeahOato+WImeihqOi+vuW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhdHRlcm4/OiBSZWdFeHA7CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIElTWVNcX0RpYWxvZ1Nob3dJbnB1dE9wdGlvbnMucGxhY2Vob2xkZXIgcHJvcGVydHkKCui+k+WFpeahhuWNoOS9jeaPkOekuuaWh+acrAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBsYWNlaG9sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyByZWFkb25seQoKIyBJU1lTXF9EaWFsb2dTaG93SW5wdXRPcHRpb25zLnJlYWRvbmx5IHByb3BlcnR5CgrmmK/lkKblj6ror7sKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seT86IGJvb2xlYW47CmBgYAoKIyMjIHN0ZXAKCiMgSVNZU1xfRGlhbG9nU2hvd0lucHV0T3B0aW9ucy5zdGVwIHByb3BlcnR5CgrmlbDlgLzovpPlhaXnmoTmraXplb8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGVwPzogbnVtYmVyOwpgYGAK
+# ISYS\_DialogShowInputOptions interface
+
+输入窗口附加属性
+
+## Signature
+
+```typescript
+interface ISYS_DialogShowInputOptions
+```
+
+## Remarks
+
+对应 HTML `input` 元素的属性
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[max?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 允许输入的最大值
+
+</td></tr>
+<tr><td>
+
+[maxlength?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 允许输入的最大字符数
+
+</td></tr>
+<tr><td>
+
+[min?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 允许输入的最小值
+
+</td></tr>
+<tr><td>
+
+[minlength?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 允许输入的最小字符数
+
+</td></tr>
+<tr><td>
+
+[multiple?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否允许多个值
+
+</td></tr>
+<tr><td>
+
+[pattern?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+RegExp
+
+</td><td>
+
+_(Optional)_ 输入值需匹配的正则表达式
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 输入框占位提示文本
+
+</td></tr>
+<tr><td>
+
+[readonly?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否只读
+
+</td></tr>
+<tr><td>
+
+[step?](./ISYS_DialogShowInputOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 数值输入的步长
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### max
+
+# ISYS\_DialogShowInputOptions.max property
+
+允许输入的最大值
+
+## Signature
+
+```typescript
+max?: number;
+```
+
+### maxlength
+
+# ISYS\_DialogShowInputOptions.maxlength property
+
+允许输入的最大字符数
+
+## Signature
+
+```typescript
+maxlength?: number;
+```
+
+### min
+
+# ISYS\_DialogShowInputOptions.min property
+
+允许输入的最小值
+
+## Signature
+
+```typescript
+min?: number;
+```
+
+### minlength
+
+# ISYS\_DialogShowInputOptions.minlength property
+
+允许输入的最小字符数
+
+## Signature
+
+```typescript
+minlength?: number;
+```
+
+### multiple
+
+# ISYS\_DialogShowInputOptions.multiple property
+
+是否允许多个值
+
+## Signature
+
+```typescript
+multiple?: boolean;
+```
+
+### pattern
+
+# ISYS\_DialogShowInputOptions.pattern property
+
+输入值需匹配的正则表达式
+
+## Signature
+
+```typescript
+pattern?: RegExp;
+```
+
+### placeholder
+
+# ISYS\_DialogShowInputOptions.placeholder property
+
+输入框占位提示文本
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### readonly
+
+# ISYS\_DialogShowInputOptions.readonly property
+
+是否只读
+
+## Signature
+
+```typescript
+readonly?: boolean;
+```
+
+### step
+
+# ISYS\_DialogShowInputOptions.step property
+
+数值输入的步长
+
+## Signature
+
+```typescript
+step?: number;
+```

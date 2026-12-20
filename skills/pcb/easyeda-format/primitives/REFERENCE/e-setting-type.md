@@ -1,1 +1,27 @@
-IyBFU2V0dGluZ1R5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlt6XnqIvorr7nva7nmoTmlbDmja7nsbvlnovlgLwKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFVOSVZFUlNBTGAgfCBzdHJpbmcgfCDpgJrnlKjorr7nva4gfAp8IGBNRVRBYCB8IHN0cmluZyB8IOWfuuehgOS/oeaBryB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1zZXR0aW5nLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXNldHRpbmctdHlwZS5tZCkKCg==
+# ESettingType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+工程设置的数据类型值
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `UNIVERSAL` | string | 通用设置 |
+| `META` | string | 基础信息 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-setting-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-setting-type.md)
+

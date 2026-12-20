@@ -1,1 +1,88 @@
-IyBJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VPcHRpb25zIGludGVyZmFjZQoK5Zu+54mH5aSE55CG5YWl5Y+CCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWNjZXB0YWJsZUJ5dGVzP10oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlj6/mjqXlj5flpKflsI/vvIjotoXov4fliJnljovnvKnvvInvvIzpu5jorqQgMk0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXhCeXRlcz9dKC4vSVBDQl9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5aSn5bCP5LiK6ZmQ77yM6buY6K6kIDUwTQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhY2NlcHRhYmxlYnl0ZXMKCiMgSVBDQlxfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlT3B0aW9ucy5hY2NlcHRhYmxlQnl0ZXMgcHJvcGVydHkKCuWPr+aOpeWPl+Wkp+Wwj++8iOi2hei/h+WImeWOi+e8qe+8ie+8jOm7mOiupCAyTQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFjY2VwdGFibGVCeXRlcz86IG51bWJlcjsKYGBgCgojIyMgbWF4Ynl0ZXMKCiMgSVBDQlxfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlT3B0aW9ucy5tYXhCeXRlcyBwcm9wZXJ0eQoK5aSn5bCP5LiK6ZmQ77yM6buY6K6kIDUwTQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1heEJ5dGVzPzogbnVtYmVyOwpgYGAK
+# IPCB\_ImageToolProcessImageOptions interface
+
+图片处理入参
+
+## Signature
+
+```typescript
+interface IPCB_ImageToolProcessImageOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[acceptableBytes?](./IPCB_ImageToolProcessImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 可接受大小（超过则压缩），默认 2M
+
+</td></tr>
+<tr><td>
+
+[maxBytes?](./IPCB_ImageToolProcessImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 大小上限，默认 50M
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### acceptablebytes
+
+# IPCB\_ImageToolProcessImageOptions.acceptableBytes property
+
+可接受大小（超过则压缩），默认 2M
+
+## Signature
+
+```typescript
+acceptableBytes?: number;
+```
+
+### maxbytes
+
+# IPCB\_ImageToolProcessImageOptions.maxBytes property
+
+大小上限，默认 50M
+
+## Signature
+
+```typescript
+maxBytes?: number;
+```

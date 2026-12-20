@@ -1,1 +1,13 @@
-IyBJU1lTXF9NdWx0aWxpbmd1YWxMYW5ndWFnZXNEYXRhIGludGVyZmFjZQoKTXVsdGlsaW5ndWFsIGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19NdWx0aWxpbmd1YWxMYW5ndWFnZXNEYXRhCmBgYAoKIyMgUmVtYXJrcwoKQ29udGFpbnMgZGF0YSBvZiBtdWx0aXBsZSBsYW5ndWFnZXMgdW5kZXIgdGhlIHNhbWUgbmFtZXNwYWNl
+# ISYS\_MultilingualLanguagesData interface
+
+Multilingual data
+
+## Signature
+
+```typescript
+interface ISYS_MultilingualLanguagesData
+```
+
+## Remarks
+
+Contains data of multiple languages under the same namespace

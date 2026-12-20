@@ -1,1 +1,200 @@
-IyBJTElCXF9TeW1ib2xUZXh0QW5jaG9yIGludGVyZmFjZQoK56ym5Y+35paH5pys6ZSa54K5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfU3ltYm9sVGV4dEFuY2hvcgpgYGAKCiMjIFJlbWFya3MKCuS9jeWPt+OAgeWAvOetieaWh+acrOWcqOespuWPt+WGheeahOm7mOiupOaRhuaUvuS9jee9ru+8jOWPr+ebtOaOpeeUqOS6juWIpOaWreaWh+acrOaYr+WQpuS4juWvvOe6v+mHjeWPoAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGlnbkhvcml6b250YWw/XSguL0lMSUJfU3ltYm9sVGV4dEFuY2hvci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonbGVmdCcgXHwgJ2NlbnRlcicgXHwgJ3JpZ2h0JwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5rC05bmz5a+56b2Q5pa55byPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWxpZ25WZXJ0aWNhbD9dKC4vSUxJQl9TeW1ib2xUZXh0QW5jaG9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCid0b3AnIFx8ICdtaWRkbGUnIFx8ICdib3R0b20nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnoLnm7Tlr7npvZDmlrnlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltrZXldKC4vSUxJQl9TeW1ib2xUZXh0QW5jaG9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmlofmnKzlr7nlupTnmoTlsZ7mgKfplK7vvIzlpoIgYERlc2lnbmF0b3JgIC8gYFZhbHVlYCAvIGBOYW1lYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uXSguL0lMSUJfU3ltYm9sVGV4dEFuY2hvci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5peL6L2s6KeS5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeF0oLi9JTElCX1N5bWJvbFRleHRBbmNob3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumUmueCuSBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSUxJQl9TeW1ib2xUZXh0QW5jaG9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrplJrngrkgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWxpZ25ob3Jpem9udGFsCgojIElMSUJcX1N5bWJvbFRleHRBbmNob3IuYWxpZ25Ib3Jpem9udGFsIHByb3BlcnR5CgrmsLTlubPlr7npvZDmlrnlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbGlnbkhvcml6b250YWw/OiAnbGVmdCcgfCAnY2VudGVyJyB8ICdyaWdodCc7CmBgYAoKIyMjIGFsaWdudmVydGljYWwKCiMgSUxJQlxfU3ltYm9sVGV4dEFuY2hvci5hbGlnblZlcnRpY2FsIHByb3BlcnR5CgrlnoLnm7Tlr7npvZDmlrnlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbGlnblZlcnRpY2FsPzogJ3RvcCcgfCAnbWlkZGxlJyB8ICdib3R0b20nOwpgYGAKCiMjIyBrZXkKCiMgSUxJQlxfU3ltYm9sVGV4dEFuY2hvci5rZXkgcHJvcGVydHkKCuaWh+acrOWvueW6lOeahOWxnuaAp+mUru+8jOWmgiBgRGVzaWduYXRvcmAgLyBgVmFsdWVgIC8gYE5hbWVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKa2V5OiBzdHJpbmc7CmBgYAoKIyMjIHJvdGF0aW9uCgojIElMSUJcX1N5bWJvbFRleHRBbmNob3Iucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMjIHgKCiMgSUxJQlxfU3ltYm9sVGV4dEFuY2hvci54IHByb3BlcnR5CgrplJrngrkgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4OiBudW1iZXI7CmBgYAoKIyMjIHkKCiMgSUxJQlxfU3ltYm9sVGV4dEFuY2hvci55IHByb3BlcnR5CgrplJrngrkgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# ILIB\_SymbolTextAnchor interface
+
+符号文本锚点
+
+## Signature
+
+```typescript
+interface ILIB_SymbolTextAnchor
+```
+
+## Remarks
+
+位号、值等文本在符号内的默认摆放位置，可直接用于判断文本是否与导线重叠
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[alignHorizontal?](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+'left' \| 'center' \| 'right'
+
+</td><td>
+
+_(Optional)_ 水平对齐方式
+
+</td></tr>
+<tr><td>
+
+[alignVertical?](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+'top' \| 'middle' \| 'bottom'
+
+</td><td>
+
+_(Optional)_ 垂直对齐方式
+
+</td></tr>
+<tr><td>
+
+[key](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文本对应的属性键，如 `Designator` / `Value` / `Name`
+
+</td></tr>
+<tr><td>
+
+[rotation](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+旋转角度
+
+</td></tr>
+<tr><td>
+
+[x](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+锚点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ILIB_SymbolTextAnchor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+锚点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### alignhorizontal
+
+# ILIB\_SymbolTextAnchor.alignHorizontal property
+
+水平对齐方式
+
+## Signature
+
+```typescript
+alignHorizontal?: 'left' | 'center' | 'right';
+```
+
+### alignvertical
+
+# ILIB\_SymbolTextAnchor.alignVertical property
+
+垂直对齐方式
+
+## Signature
+
+```typescript
+alignVertical?: 'top' | 'middle' | 'bottom';
+```
+
+### key
+
+# ILIB\_SymbolTextAnchor.key property
+
+文本对应的属性键，如 `Designator` / `Value` / `Name`
+
+## Signature
+
+```typescript
+key: string;
+```
+
+### rotation
+
+# ILIB\_SymbolTextAnchor.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### x
+
+# ILIB\_SymbolTextAnchor.x property
+
+锚点 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ILIB\_SymbolTextAnchor.y property
+
+锚点 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

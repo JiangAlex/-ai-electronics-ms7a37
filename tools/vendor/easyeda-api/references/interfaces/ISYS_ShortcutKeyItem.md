@@ -1,1 +1,146 @@
-IyBJU1lTXF9TaG9ydGN1dEtleUl0ZW0gaW50ZXJmYWNlCgrlv6vmjbfplK7liJfooajpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19TaG9ydGN1dEtleUl0ZW0KYGBgCgojIyBSZW1hcmtzCgrmnKznu5PmnoTkuLogW2dldFNob3J0Y3V0S2V5c10oLi4vY2xhc3Nlcy9TWVNfU2hvcnRjdXRLZXkubWQpIOeahOi/lOWbnumhue+8m+S4jiBbSVNZU1xfU2hvcnRjdXRLZXlEYXRhXSguL0lTWVNfU2hvcnRjdXRLZXlEYXRhLm1kKSDnmoTljLrliKvvvJrnlJ/mlYjpobXpnaLojIPlm7TlrZfmrrXlkI3kuLogYGRvY3VtZW50VHlwZWA8IS0tIC0tPu+8iOaXouaciee7k+aehOS4uiBgcmFuZ2VgPCEtLSAtLT7vvInvvIzkuJTkuI3lkKsgYHJlbWFya2AKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZG9jdW1lbnRUeXBlXSguL0lTWVNfU2hvcnRjdXRLZXlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tFU1lTXF9TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclJhbmdlXSguLi9lbnVtcy9FU1lTX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yUmFuZ2UubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCueUn+aViOeahOe8lui+keWZqOaWh+aho+exu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjZW5lXSguL0lTWVNfU2hvcnRjdXRLZXlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tFU1lTXF9TaG9ydGN1dEtleUVmZmVjdGl2ZUVkaXRvclNjZW5lXSguLi9lbnVtcy9FU1lTX1Nob3J0Y3V0S2V5RWZmZWN0aXZlRWRpdG9yU2NlbmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCueUn+aViOWcuuaZrwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3J0Y3V0S2V5XSguL0lTWVNfU2hvcnRjdXRLZXlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUU1lTXF9TaG9ydGN1dEtleXNdKC4uL3R5cGVzL1RTWVNfU2hvcnRjdXRLZXlzLm1kKQoKPC90ZD48dGQ+Cgrlv6vmjbfplK7vvIzmlbDnu4TkuK3ljIXlkKvlpJrkuKrlhYPntKDliJnooajnpLrnu4TlkIjlv6vmjbfplK4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZV0oLi9JU1lTX1Nob3J0Y3V0S2V5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5b+r5o236ZSu5qCH6aKY77yI5Y+L5aW95ZCN56ew77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRvY3VtZW50dHlwZQoKIyBJU1lTXF9TaG9ydGN1dEtleUl0ZW0uZG9jdW1lbnRUeXBlIHByb3BlcnR5CgrnlJ/mlYjnmoTnvJbovpHlmajmlofmoaPnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkb2N1bWVudFR5cGU6IEFycmF5PEVTWVNfU2hvcnRjdXRLZXlFZmZlY3RpdmVFZGl0b3JSYW5nZT47CmBgYAoKIyMjIHNjZW5lCgojIElTWVNcX1Nob3J0Y3V0S2V5SXRlbS5zY2VuZSBwcm9wZXJ0eQoK55Sf5pWI5Zy65pmvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2NlbmU6IEFycmF5PEVTWVNfU2hvcnRjdXRLZXlFZmZlY3RpdmVFZGl0b3JTY2VuZT47CmBgYAoKIyMjIHNob3J0Y3V0a2V5CgojIElTWVNcX1Nob3J0Y3V0S2V5SXRlbS5zaG9ydGN1dEtleSBwcm9wZXJ0eQoK5b+r5o236ZSu77yM5pWw57uE5Lit5YyF5ZCr5aSa5Liq5YWD57Sg5YiZ6KGo56S657uE5ZCI5b+r5o236ZSuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvcnRjdXRLZXk6IFRTWVNfU2hvcnRjdXRLZXlzOwpgYGAKCiMjIyB0aXRsZQoKIyBJU1lTXF9TaG9ydGN1dEtleUl0ZW0udGl0bGUgcHJvcGVydHkKCuW/q+aNt+mUruagh+mimO+8iOWPi+WlveWQjeensO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlOiBzdHJpbmc7CmBgYAo=
+# ISYS\_ShortcutKeyItem interface
+
+快捷键列表项
+
+## Signature
+
+```typescript
+interface ISYS_ShortcutKeyItem
+```
+
+## Remarks
+
+本结构为 [getShortcutKeys](../classes/SYS_ShortcutKey.md) 的返回项；与 [ISYS\_ShortcutKeyData](./ISYS_ShortcutKeyData.md) 的区别：生效页面范围字段名为 `documentType`<!-- -->（既有结构为 `range`<!-- -->），且不含 `remark`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[documentType](./ISYS_ShortcutKeyItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorRange](../enums/ESYS_ShortcutKeyEffectiveEditorRange.md)<!-- -->&gt;
+
+</td><td>
+
+生效的编辑器文档类型
+
+</td></tr>
+<tr><td>
+
+[scene](./ISYS_ShortcutKeyItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ESYS\_ShortcutKeyEffectiveEditorScene](../enums/ESYS_ShortcutKeyEffectiveEditorScene.md)<!-- -->&gt;
+
+</td><td>
+
+生效场景
+
+</td></tr>
+<tr><td>
+
+[shortcutKey](./ISYS_ShortcutKeyItem.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)
+
+</td><td>
+
+快捷键，数组中包含多个元素则表示组合快捷键
+
+</td></tr>
+<tr><td>
+
+[title](./ISYS_ShortcutKeyItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+快捷键标题（友好名称）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### documenttype
+
+# ISYS\_ShortcutKeyItem.documentType property
+
+生效的编辑器文档类型
+
+## Signature
+
+```typescript
+documentType: Array<ESYS_ShortcutKeyEffectiveEditorRange>;
+```
+
+### scene
+
+# ISYS\_ShortcutKeyItem.scene property
+
+生效场景
+
+## Signature
+
+```typescript
+scene: Array<ESYS_ShortcutKeyEffectiveEditorScene>;
+```
+
+### shortcutkey
+
+# ISYS\_ShortcutKeyItem.shortcutKey property
+
+快捷键，数组中包含多个元素则表示组合快捷键
+
+## Signature
+
+```typescript
+shortcutKey: TSYS_ShortcutKeys;
+```
+
+### title
+
+# ISYS\_ShortcutKeyItem.title property
+
+快捷键标题（友好名称）
+
+## Signature
+
+```typescript
+title: string;
+```

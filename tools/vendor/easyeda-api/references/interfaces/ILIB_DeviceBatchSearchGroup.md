@@ -1,1 +1,115 @@
-IyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaEdyb3VwIGludGVyZmFjZQoK5om56YeP5pCc57Si5Lit5Y2V5Liq5pCc57Si6K+N55qE5YiG57uE57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRGV2aWNlQmF0Y2hTZWFyY2hHcm91cApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGV2aWNlc10oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoR3JvdXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0RldmljZUJhdGNoU2VhcmNoSXRlbV0oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK6K+l6K+N5ZG95Lit55qE5Zmo5Lu277yM5pyA5aSaIGBsaW1pdGAg5p2h77yM5oyJ5pCc57Si5b6X5YiG6ZmN5bqPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG90YWxdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEdyb3VwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgror6Xor43lnKjlupPkuK3nmoTnnJ/lrp7lkb3kuK3mgLvmlbDvvIzlj6/og73lpKfkuo4gYGRldmljZXMubGVuZ3RoYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dkXSguL0lMSUJfRGV2aWNlQmF0Y2hTZWFyY2hHcm91cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5riF5rSX5ZCO55qE5pCc57Si6K+N77yM5LiO5YWl5Y+CIGB3ZGAg5a+55bqU77yM5L+d55WZ6aaW5qyh5Ye6546w55qE5Y6f5aeL5aSn5bCP5YaZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRldmljZXMKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hHcm91cC5kZXZpY2VzIHByb3BlcnR5Cgror6Xor43lkb3kuK3nmoTlmajku7bvvIzmnIDlpJogYGxpbWl0YCDmnaHvvIzmjInmkJzntKLlvpfliIbpmY3luo8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXZpY2VzOiBBcnJheTxJTElCX0RldmljZUJhdGNoU2VhcmNoSXRlbT47CmBgYAoKIyMjIHRvdGFsCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoR3JvdXAudG90YWwgcHJvcGVydHkKCuivpeivjeWcqOW6k+S4reeahOecn+WunuWRveS4reaAu+aVsO+8jOWPr+iDveWkp+S6jiBgZGV2aWNlcy5sZW5ndGhgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG90YWw6IG51bWJlcjsKYGBgCgojIyMgd2QKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hHcm91cC53ZCBwcm9wZXJ0eQoK5riF5rSX5ZCO55qE5pCc57Si6K+N77yM5LiO5YWl5Y+CIGB3ZGAg5a+55bqU77yM5L+d55WZ6aaW5qyh5Ye6546w55qE5Y6f5aeL5aSn5bCP5YaZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2Q6IHN0cmluZzsKYGBgCg==
+# ILIB\_DeviceBatchSearchGroup interface
+
+批量搜索中单个搜索词的分组结果
+
+## Signature
+
+```typescript
+interface ILIB_DeviceBatchSearchGroup
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[devices](./ILIB_DeviceBatchSearchGroup.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceBatchSearchItem](./ILIB_DeviceBatchSearchItem.md)<!-- -->&gt;
+
+</td><td>
+
+该词命中的器件，最多 `limit` 条，按搜索得分降序
+
+</td></tr>
+<tr><td>
+
+[total](./ILIB_DeviceBatchSearchGroup.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+该词在库中的真实命中总数，可能大于 `devices.length`
+
+</td></tr>
+<tr><td>
+
+[wd](./ILIB_DeviceBatchSearchGroup.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+清洗后的搜索词，与入参 `wd` 对应，保留首次出现的原始大小写
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### devices
+
+# ILIB\_DeviceBatchSearchGroup.devices property
+
+该词命中的器件，最多 `limit` 条，按搜索得分降序
+
+## Signature
+
+```typescript
+devices: Array<ILIB_DeviceBatchSearchItem>;
+```
+
+### total
+
+# ILIB\_DeviceBatchSearchGroup.total property
+
+该词在库中的真实命中总数，可能大于 `devices.length`
+
+## Signature
+
+```typescript
+total: number;
+```
+
+### wd
+
+# ILIB\_DeviceBatchSearchGroup.wd property
+
+清洗后的搜索词，与入参 `wd` 对应，保留首次出现的原始大小写
+
+## Signature
+
+```typescript
+wd: string;
+```

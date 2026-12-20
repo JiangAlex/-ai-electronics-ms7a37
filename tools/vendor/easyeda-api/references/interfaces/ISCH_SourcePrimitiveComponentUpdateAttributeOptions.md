@@ -1,1 +1,201 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25bGe5oCn5pi+56S65LiO5L2N572u5L+u5pS56YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50VXBkYXRlQXR0cmlidXRlT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zCmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9uc10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9ucy5tZCkKCiMjIFJlbWFya3MKCuS7peOAjOeItuWZqOS7tiBJRCArIGtleeOAjeWumuS9jeWxnuaAp+adoeebru+8jOS4jeS9v+eUqOWxnuaAp+WbvuWFg+iHqui6q+eahOWbvuWFgyBJRAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltrZXldKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlsZ7mgKfplK7vvIzlpoIgYERlc2lnbmF0b3JgIC8gYFZhbHVlYCAvIGBOYW1lYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2tleVZpc2libGU/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50VXBkYXRlQXR0cmlidXRlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsZ7mgKfplK7lkI3mmK/lkKbmmL7npLoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGe5oCn6Ieq6Lqr5peL6L2s6KeS5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWVWaXNpYmxlP10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZUF0dHJpYnV0ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGe5oCn5YC85piv5ZCm5pi+56S6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeD9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGe5oCn6Ieq6LqrIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeT9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGe5oCn6Ieq6LqrIFkg5Z2Q5qCHCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGtleQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLmtleSBwcm9wZXJ0eQoK5bGe5oCn6ZSu77yM5aaCIGBEZXNpZ25hdG9yYCAvIGBWYWx1ZWAgLyBgTmFtZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAprZXk6IHN0cmluZzsKYGBgCgojIyMga2V5dmlzaWJsZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLmtleVZpc2libGUgcHJvcGVydHkKCuWxnuaAp+mUruWQjeaYr+WQpuaYvuekugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmtleVZpc2libGU/OiBib29sZWFuOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLnJvdGF0aW9uIHByb3BlcnR5CgrlsZ7mgKfoh6rouqvml4vovazop5LluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgdmFsdWV2aXNpYmxlCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZUF0dHJpYnV0ZU9wdGlvbnMudmFsdWVWaXNpYmxlIHByb3BlcnR5CgrlsZ7mgKflgLzmmK/lkKbmmL7npLoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZVZpc2libGU/OiBib29sZWFuOwpgYGAKCiMjIyB4CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFVwZGF0ZUF0dHJpYnV0ZU9wdGlvbnMueCBwcm9wZXJ0eQoK5bGe5oCn6Ieq6LqrIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRVcGRhdGVBdHRyaWJ1dGVPcHRpb25zLnkgcHJvcGVydHkKCuWxnuaAp+iHqui6qyBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions interface
+
+器件属性显示与位置修改选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentUpdateAttributeOptions extends ISCH_SourcePrimitiveIdOptions
+```
+**Extends:** [ISCH\_SourcePrimitiveIdOptions](./ISCH_SourcePrimitiveIdOptions.md)
+
+## Remarks
+
+以「父器件 ID + key」定位属性条目，不使用属性图元自身的图元 ID
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[key](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+属性键，如 `Designator` / `Value` / `Name`
+
+</td></tr>
+<tr><td>
+
+[keyVisible?](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 属性键名是否显示
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 属性自身旋转角度
+
+</td></tr>
+<tr><td>
+
+[valueVisible?](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 属性值是否显示
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 属性自身 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_SourcePrimitiveComponentUpdateAttributeOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 属性自身 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### key
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.key property
+
+属性键，如 `Designator` / `Value` / `Name`
+
+## Signature
+
+```typescript
+key: string;
+```
+
+### keyvisible
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.keyVisible property
+
+属性键名是否显示
+
+## Signature
+
+```typescript
+keyVisible?: boolean;
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.rotation property
+
+属性自身旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### valuevisible
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.valueVisible property
+
+属性值是否显示
+
+## Signature
+
+```typescript
+valueVisible?: boolean;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.x property
+
+属性自身 X 坐标
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentUpdateAttributeOptions.y property
+
+属性自身 Y 坐标
+
+## Signature
+
+```typescript
+y?: number;
+```

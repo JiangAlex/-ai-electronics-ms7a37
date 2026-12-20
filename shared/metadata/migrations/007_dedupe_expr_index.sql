@@ -1,1 +1,62 @@
-LS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQotLSAwMDdfZGVkdXBlX2V4cHJfaW5kZXguc3FsCi0tIFJPT1QgQ0FVU0Ugb2YgdGhlIDIxIC0+IDM1IC0+IDQ5IGdyb3d0aDoKLS0gICBTUUxpdGUgdHJlYXRzIE5VTEwgYXMgRElTVElOQ1QgaW4gYSBVTklRVUUgY29uc3RyYWludC4KLS0gICBib21faXRlbXMgcm93cyB3aXRoIHN1cHBsaWVyX2NvZGUgPSBOVUxMICh0aGUgdGllciBYCi0tICAgcGxhY2Vob2xkZXJzLCBpLmUuIGV4YWN0bHkgdGhlIHJvd3MgdGhhdCBtb3N0IG5lZWQgZGVkdXBlCi0tICAgcHJvdGVjdGlvbikgd2VyZSB0aGVyZWZvcmUgbmV2ZXIgYmxvY2tlZCBieQotLSAgIFVOSVFVRSAoYm9tX3JldmlzaW9uX2lkLCByZWZkZXMsIHN1cHBsaWVyX2NvZGUpLgotLQotLSBGSVg6Ci0tICAgMS4gZGVsZXRlIGR1cGxpY2F0ZXMgYWdhaW4gKGtlZXAgbG93ZXN0IGlkIHBlciBsb2dpY2FsIGtleSkKLS0gICAyLiByZWJ1aWxkIHRoZSB0YWJsZSB3aXRoIGFuIEVYUFJFU1NJT04gVU5JUVVFIElOREVYIHVzaW5nCi0tICAgICAgQ09BTEVTQ0Uoc3VwcGxpZXJfY29kZSwnJykgc28gTlVMTCByb3dzIGFyZSBjb3ZlcmVkIHRvbwotLSAgIDMuIHZlcmlmeSBieSByZS1ydW5uaW5nIHRoZSBzZWVkOiByb3cgY291bnQgbXVzdCBub3QgbW92ZQotLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CgpQUkFHTUEgZm9yZWlnbl9rZXlzID0gT047CgotLSAtLS0tIDEuIGRlZHVwZSAoa2VlcCBsb3dlc3QgaWQgcGVyIGxvZ2ljYWwga2V5KSAtLS0tLS0tLS0tLS0tLS0tLQpERUxFVEUgRlJPTSBib21faXRlbXMKV0hFUkUgaWQgTk9UIElOICgKICBTRUxFQ1QgTUlOKGlkKSBGUk9NIGJvbV9pdGVtcwogIEdST1VQIEJZIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBDT0FMRVNDRShzdXBwbGllcl9jb2RlLCcnKQopOwoKLS0gLS0tLSAyLiByZWJ1aWxkIHdpdGggZXhwcmVzc2lvbiB1bmlxdWUgaW5kZXggLS0tLS0tLS0tLS0tLS0tLS0tLS0KQ1JFQVRFIFRBQkxFIGJvbV9pdGVtc19uZXcgKAogIGlkICAgICAgICAgICAgIElOVEVHRVIgUFJJTUFSWSBLRVksCiAgYm9tX3JldmlzaW9uX2lkIElOVEVHRVIgTk9UIE5VTEwgUkVGRVJFTkNFUyBib21fcmV2aXNpb25zKGlkKSBPTiBERUxFVEUgQ0FTQ0FERSwKICByZWZkZXMgICAgICAgICBURVhULAogIGNvbXBvbmVudF9pZCAgIElOVEVHRVIgUkVGRVJFTkNFUyBjb21wb25lbnRzKGlkKSwKICBxdHkgICAgICAgICAgICBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMSwKICB2YWx1ZSAgICAgICAgICBURVhULAogIHBhY2thZ2UgICAgICAgIFRFWFQsCiAgcm9sZSAgICAgICAgICAgVEVYVCwKICB0aWVyICAgICAgICAgICBURVhUIE5PVCBOVUxMIERFRkFVTFQgJ1gnLAogIHN1cHBsaWVyX2NvZGUgIFRFWFQsCiAgbGlmZWN5Y2xlICAgICAgVEVYVCwKICBpc19wbGFjZWhvbGRlciBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMCBDSEVDSyAoaXNfcGxhY2Vob2xkZXIgSU4gKDAsMSkpLAogIG5vdGVzICAgICAgICAgIFRFWFQKKTsKCklOU0VSVCBJTlRPIGJvbV9pdGVtc19uZXcKICAoaWQsIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBjb21wb25lbnRfaWQsIHF0eSwgdmFsdWUsIHBhY2thZ2UsIHJvbGUsCiAgIHRpZXIsIHN1cHBsaWVyX2NvZGUsIGxpZmVjeWNsZSwgaXNfcGxhY2Vob2xkZXIsIG5vdGVzKQpTRUxFQ1QKICBpZCwgYm9tX3JldmlzaW9uX2lkLCByZWZkZXMsIGNvbXBvbmVudF9pZCwgcXR5LCB2YWx1ZSwgcGFja2FnZSwgcm9sZSwKICB0aWVyLCBzdXBwbGllcl9jb2RlLCBsaWZlY3ljbGUsIGlzX3BsYWNlaG9sZGVyLCBub3RlcwpGUk9NIGJvbV9pdGVtczsKCkRST1AgVEFCTEUgYm9tX2l0ZW1zOwpBTFRFUiBUQUJMRSBib21faXRlbXNfbmV3IFJFTkFNRSBUTyBib21faXRlbXM7CgotLSBleHByZXNzaW9uIGluZGV4OiBDT0FMRVNDRSBtYWtlcyBOVUxMIGVxdWFsIHRvICcnIHNvIHBsYWNlaG9sZGVyCi0tIHJvd3MgYXJlIHByb3RlY3RlZCBhcyB3ZWxsCkNSRUFURSBVTklRVUUgSU5ERVggSUYgTk9UIEVYSVNUUyB1cV9ib21faXRlbXNfbG9naWNhbAogIE9OIGJvbV9pdGVtcyhib21fcmV2aXNpb25faWQsIHJlZmRlcywgQ09BTEVTQ0Uoc3VwcGxpZXJfY29kZSwnJykpOwoKQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgaWR4X2JvbV9pdGVtc19yZXYgIE9OIGJvbV9pdGVtcyhib21fcmV2aXNpb25faWQpOwpDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBpZHhfYm9tX2l0ZW1zX2NvbXAgT04gYm9tX2l0ZW1zKGNvbXBvbmVudF9pZCk7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gc2NoZW1hX21pZ3JhdGlvbnModmVyc2lvbikgVkFMVUVTICgnMDA3X2RlZHVwZV9leHByX2luZGV4Jyk7Cg==
+-- =============================================================
+-- 007_dedupe_expr_index.sql
+-- ROOT CAUSE of the 21 -> 35 -> 49 growth:
+--   SQLite treats NULL as DISTINCT in a UNIQUE constraint.
+--   bom_items rows with supplier_code = NULL (the tier X
+--   placeholders, i.e. exactly the rows that most need dedupe
+--   protection) were therefore never blocked by
+--   UNIQUE (bom_revision_id, refdes, supplier_code).
+--
+-- FIX:
+--   1. delete duplicates again (keep lowest id per logical key)
+--   2. rebuild the table with an EXPRESSION UNIQUE INDEX using
+--      COALESCE(supplier_code,'') so NULL rows are covered too
+--   3. verify by re-running the seed: row count must not move
+-- =============================================================
+
+PRAGMA foreign_keys = ON;
+
+-- ---- 1. dedupe (keep lowest id per logical key) -----------------
+DELETE FROM bom_items
+WHERE id NOT IN (
+  SELECT MIN(id) FROM bom_items
+  GROUP BY bom_revision_id, refdes, COALESCE(supplier_code,'')
+);
+
+-- ---- 2. rebuild with expression unique index --------------------
+CREATE TABLE bom_items_new (
+  id             INTEGER PRIMARY KEY,
+  bom_revision_id INTEGER NOT NULL REFERENCES bom_revisions(id) ON DELETE CASCADE,
+  refdes         TEXT,
+  component_id   INTEGER REFERENCES components(id),
+  qty            INTEGER NOT NULL DEFAULT 1,
+  value          TEXT,
+  package        TEXT,
+  role           TEXT,
+  tier           TEXT NOT NULL DEFAULT 'X',
+  supplier_code  TEXT,
+  lifecycle      TEXT,
+  is_placeholder INTEGER NOT NULL DEFAULT 0 CHECK (is_placeholder IN (0,1)),
+  notes          TEXT
+);
+
+INSERT INTO bom_items_new
+  (id, bom_revision_id, refdes, component_id, qty, value, package, role,
+   tier, supplier_code, lifecycle, is_placeholder, notes)
+SELECT
+  id, bom_revision_id, refdes, component_id, qty, value, package, role,
+  tier, supplier_code, lifecycle, is_placeholder, notes
+FROM bom_items;
+
+DROP TABLE bom_items;
+ALTER TABLE bom_items_new RENAME TO bom_items;
+
+-- expression index: COALESCE makes NULL equal to '' so placeholder
+-- rows are protected as well
+CREATE UNIQUE INDEX IF NOT EXISTS uq_bom_items_logical
+  ON bom_items(bom_revision_id, refdes, COALESCE(supplier_code,''));
+
+CREATE INDEX IF NOT EXISTS idx_bom_items_rev  ON bom_items(bom_revision_id);
+CREATE INDEX IF NOT EXISTS idx_bom_items_comp ON bom_items(component_id);
+
+INSERT OR IGNORE INTO schema_migrations(version) VALUES ('007_dedupe_expr_index');

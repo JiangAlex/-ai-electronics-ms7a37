@@ -1,1 +1,13 @@
-IyBQTkxcX1NlbGVjdENvbnRyb2wgY2xhc3MKCumdouadvyAvIOmAieaLqeaOp+WItuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBOTF9TZWxlY3RDb250cm9sCmBgYAoKIyMgUmVtYXJrcwoK6I635Y+W5oiW5pON5L2c5b2T5YmN55S75biD55qE6YCJ5oup6ZuG77yM5bm25o+Q5L6b6auY5Lqu44CB6YCJ5oup5qih5byP44CB6YeN5Y+g6YCJ5oup562J57yW6L6R5Zmo57qn6YCJ5oup6IO95Yqb
+# PNL\_SelectControl class
+
+面板 / 选择控制类
+
+## Signature
+
+```typescript
+class PNL_SelectControl
+```
+
+## Remarks
+
+获取或操作当前画布的选择集，并提供高亮、选择模式、重叠选择等编辑器级选择能力

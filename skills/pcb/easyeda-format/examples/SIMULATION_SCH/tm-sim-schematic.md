@@ -1,1 +1,15 @@
-IyBUTVNpbVNjaGVtYXRpYyDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTUVUQSIsInRpY2tldCI6MzcsImlkIjoiTUVUQSJ9fHx7InRpdGxlIjoiU2ltdWxhdGlvbiBTY2hlbWF0aWMiLCJzb3VyY2UiOiIyZWI3Yjg5ZDg5MTEzNWVjfGJhYzZlMzc3OTgyODQyMzliZWRhZTY1M2E4ODc0MDE2IiwiekluZGV4IjpudWxsfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT05fU0NIIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT05fU0NILm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0lNVUxBVElPTl9TQ0gvbWV0YS5tZCkKCg==
+# TMSimSchematic 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":37,"id":"META"}||{"title":"Simulation Schematic","source":"2eb7b89d891135ec|bac6e37798284239bedae653a8874016","zIndex":null}
+```
+
+## 返回文档
+
+- [返回 SIMULATION_SCH 汇总](../../documents/SIMULATION_SCH.md)
+- [查看图元定义](../../primitives/SIMULATION_SCH/meta.md)
+

@@ -1,1 +1,174 @@
-IyBJUE5MXF9JbWFnZU1vZGlmeVBhcmFtZXRlcnMgaW50ZXJmYWNlCgrlm77niYflm77lhYPkv67mlLnlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9JbWFnZU1vZGlmeVBhcmFtZXRlcnMgZXh0ZW5kcyBJUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMKYGBgCioqRXh0ZW5kczoqKiBbSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMubWQpCgojIyBSZW1hcmtzCgrpg6jliIbmm7TmlrDor63kuYnvvJrku4Xopobnm5bkvKDlhaXnmoTlrZfmrrXvvIzmnKrkvKDlhaXlrZfmrrXkv53mjIHljp/lgLzvvJtgcm90YXRpb25gIOe7leW6leW6p+S4reW/g+mAhuaXtumSiOaXi+i9rAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltoZWlnaHQ/XSguL0lQTkxfSW1hZ2VNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyq5peL6L2s5bqV5bqn6auY5bqm77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3VyY2U/XSguL0lQTkxfSW1hZ2VNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkZpbGUgXHwgQmxvYiBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWbvueJh+adpea6kO+8mmBGaWxlYCAvIGBCbG9iYCDlr7nosaHvvIjlrp7njrDlsYLor7vlj5bkuLogZGF0YSBVUkwg5ZCO5Lyg6L6T77yJ5oiWIGRhdGEgVVJMIOWtl+espuS4su+8iHBuZyAvIGdpZiAvIGpwZWcgLyB3ZWJw77yJ77yb5Lyg5YWl5pe25pu/5o2i5Zu+54mH5YaF5a65Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGg/XSguL0lQTkxfSW1hZ2VNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyq5peL6L2s5bqV5bqn5a695bqm77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4P10oLi9JUE5MX0ltYWdlTW9kaWZ5UGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacquaXi+i9rOW6leW6p+W3puS4iuinkiBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3k/XSguL0lQTkxfSW1hZ2VNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyq5peL6L2s5bqV5bqn5bem5LiK6KeSIFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGhlaWdodAoKIyBJUE5MXF9JbWFnZU1vZGlmeVBhcmFtZXRlcnMuaGVpZ2h0IHByb3BlcnR5CgrmnKrml4vovazlupXluqfpq5jluqbvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgc291cmNlCgojIElQTkxcX0ltYWdlTW9kaWZ5UGFyYW1ldGVycy5zb3VyY2UgcHJvcGVydHkKCuWbvueJh+adpea6kO+8mmBGaWxlYCAvIGBCbG9iYCDlr7nosaHvvIjlrp7njrDlsYLor7vlj5bkuLogZGF0YSBVUkwg5ZCO5Lyg6L6T77yJ5oiWIGRhdGEgVVJMIOWtl+espuS4su+8iHBuZyAvIGdpZiAvIGpwZWcgLyB3ZWJw77yJ77yb5Lyg5YWl5pe25pu/5o2i5Zu+54mH5YaF5a65CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc291cmNlPzogRmlsZSB8IEJsb2IgfCBzdHJpbmc7CmBgYAoKIyMjIHdpZHRoCgojIElQTkxcX0ltYWdlTW9kaWZ5UGFyYW1ldGVycy53aWR0aCBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn5a695bqm77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aD86IG51bWJlcjsKYGBgCgojIyMgeAoKIyBJUE5MXF9JbWFnZU1vZGlmeVBhcmFtZXRlcnMueCBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn5bem5LiK6KeSIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUE5MXF9JbWFnZU1vZGlmeVBhcmFtZXRlcnMueSBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn5bem5LiK6KeSIFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# IPNL\_ImageModifyParameters interface
+
+图片图元修改参数
+
+## Signature
+
+```typescript
+interface IPNL_ImageModifyParameters extends IPNL_PrimitiveCommonParameters
+```
+**Extends:** [IPNL\_PrimitiveCommonParameters](./IPNL_PrimitiveCommonParameters.md)
+
+## Remarks
+
+部分更新语义：仅覆盖传入的字段，未传入字段保持原值；`rotation` 绕底座中心逆时针旋转
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height?](./IPNL_ImageModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 未旋转底座高度（px）
+
+</td></tr>
+<tr><td>
+
+[source?](./IPNL_ImageModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+File \| Blob \| string
+
+</td><td>
+
+_(Optional)_ 图片来源：`File` / `Blob` 对象（实现层读取为 data URL 后传输）或 data URL 字符串（png / gif / jpeg / webp）；传入时替换图片内容
+
+</td></tr>
+<tr><td>
+
+[width?](./IPNL_ImageModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 未旋转底座宽度（px）
+
+</td></tr>
+<tr><td>
+
+[x?](./IPNL_ImageModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 未旋转底座左上角 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y?](./IPNL_ImageModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# IPNL\_ImageModifyParameters.height property
+
+未旋转底座高度（px）
+
+## Signature
+
+```typescript
+height?: number;
+```
+
+### source
+
+# IPNL\_ImageModifyParameters.source property
+
+图片来源：`File` / `Blob` 对象（实现层读取为 data URL 后传输）或 data URL 字符串（png / gif / jpeg / webp）；传入时替换图片内容
+
+## Signature
+
+```typescript
+source?: File | Blob | string;
+```
+
+### width
+
+# IPNL\_ImageModifyParameters.width property
+
+未旋转底座宽度（px）
+
+## Signature
+
+```typescript
+width?: number;
+```
+
+### x
+
+# IPNL\_ImageModifyParameters.x property
+
+未旋转底座左上角 X 坐标
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# IPNL\_ImageModifyParameters.y property
+
+未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+y?: number;
+```

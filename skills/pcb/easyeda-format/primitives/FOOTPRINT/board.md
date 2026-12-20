@@ -1,1 +1,38 @@
-IyBUUGNiQm9hcmQKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgrmnb/lrZDvvIjmnb/moYbvvIkKClBDQiAvIOWwgeijheWfn+mHjCoq5pW05Z2X5p2/55qE5aSW5b2iKirvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiQk9BUkQiYO+8ie+8mgrlroPnu5nlh7rmnb/moYbova7lu5PvvIzkuZ/lsLHmmK/jgIzov5nlnZfmnb/plb/ku4DkuYjmoLfjgI3jgIIKCuKaoO+4jyDlroPmmK/mnKzln5/lsJHop4HnmoQqKuWbuuWumuWNleS+iyoq5Zu+5YWD77yaaWQg5YaZ5q275oiQIGAiQk9BUkQiYO+8jOS4gOS7veaWh+aho+mHjCoq5Y+q5pyJ5LiA5p2hKioK77yI6L+Z57G7IGlkIOeahOWGmeazleingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcGF0aCB8IFtUUGNiQ29tcGxleFBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBjYi1jb21wbGV4LXBvbHlnb24ubWQpIHwg4pyTIHwgLSB8IOadv+ahhuWkluW9ou+8iCoq5aSN5p2C5aSa6L655b2iKirvvIzljbMgW1RQY2JDb21wbGV4UG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLWNvbXBsZXgtcG9seWdvbi5tZCnvvInvvJrlpJblsYLmlbDnu4TnmoTmr4/kuKrlhYPntKDmmK/kuIDmnaHlrZDot6/lvoTvvIwg5q+P5Liq5YWD57Sg5pys6Lqr5Y+I5piv5LiA5Liq5Y2V5aSa6L655b2i77yIW1RQY2JTaW5nbGVQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wY2Itc2luZ2xlLXBvbHlnb24ubWQp77yJ44CCIOivu+azleS4uiAqKuOAkOWklui9ruW7kyArIOWGhea0nuOAkSoq77yM5LiUKirlj6rlj5bpppbkuKrlrZDot6/lvoQqKiDvvIjop6PnoIHlmajnmoQgYGZpbmlzaCgpYCDkvJrmiafooYwgYHBhdGggPSBwYXRoWzBdYO+8jOWQjue7reWGhea0nuW9k+WJjeS4jeS8muiiq+S9v+eUqO+8ieOAgiDmnKzlm77lhYPnmoQgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgIkJPQVJEImDvvIjov5nnsbsqKuWbuuWumuWNleS+iyBpZCoqIOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBjYi1ib2FyZC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhdGhgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3QtcGNiLWJvYXJkLm1kKQoK
+# TPcbBoard
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+板子（板框）
+
+PCB / 封装域里**整块板的外形**，一行一条（`type:"BOARD"`）：
+它给出板框轮廓，也就是「这块板长什么样」。
+
+⚠️ 它是本域少见的**固定单例**图元：id 写死成 `"BOARD"`，一份文档里**只有一条**
+（这类 id 的写法见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| path | [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md) | ✓ | - | 板框外形（**复杂多边形**，即 [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md)）：外层数组的每个元素是一条子路径， 每个元素本身又是一个单多边形（[TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md)）。 读法为 **【外轮廓 + 内洞】**，且**只取首个子路径** （解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。 本图元的 id 是**固定单例名** `"BOARD"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-board.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `path`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-pcb-board.md)
+

@@ -1,1 +1,58 @@
-IyBFUE5MXF9MYXllck1vZGUgZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlm77lsYLmlrnmoYjmqKHlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfTGF5ZXJNb2RlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDVVNUT00KCjwvdGQ+PHRkPgoKYCdjdXN0b20nYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOiHquWumuS5ieaWueahiO+8iOeUqOaIt+iHquihjOS/neWtmO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRklYRUQKCjwvdGQ+PHRkPgoKYCdmaXhlZCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu65a6a5pa55qGI77yI5oyJ5bel6Im6546v6IqC6aKE6K6+77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuWGs+Wumui/meWll+WbvuWxgueKtuaAgeaYr+e8lui+keWZqOaMieW3peiJuueOr+iKgumihOWFiOWumuWlveeahOWbuuWumuaWueahiO+8jOi/mOaYr+eUqOaIt+iHquW3seWtmOS4i+adpeeahOaWueahiA==
+# EPNL\_LayerMode enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层方案模式
+
+## Signature
+
+```typescript
+enum EPNL_LayerMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CUSTOM
+
+</td><td>
+
+`'custom'`
+
+</td><td>
+
+**_(ALPHA)_** 自定义方案（用户自行保存）
+
+</td></tr>
+<tr><td>
+
+FIXED
+
+</td><td>
+
+`'fixed'`
+
+</td><td>
+
+**_(ALPHA)_** 固定方案（按工艺环节预设）
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+决定这套图层状态是编辑器按工艺环节预先定好的固定方案，还是用户自己存下来的方案

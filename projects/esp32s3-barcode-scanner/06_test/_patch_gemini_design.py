@@ -1,1 +1,130 @@
-IiIiUmVzdHlsZSB0aGUgc3RhdHVzIHBhZ2UgZm9sbG93aW5nIHRoZSBnZW1pbmktZnJvbnRlbmQtZGVzaWduIHNraWxsLgoKU291cmNlOiBodHRwczovL2dpdGh1Yi5jb20vZ29vZ2xlLWdlbWluaS9kZW1vbGFiL3RyZWUvbWFpbi9za2lsbHMvZ2VtaW5pLWZyb250ZW5kLWRlc2lnbgpGZXRjaGVkIGNvcHk6IHNoYXJlZC9tZXRhZGF0YS93b3JrL2dlbWluaV9mcm9udGVuZF9kZXNpZ25fU0tJTEwubWQKClRoZSBwYWdlIGlzIGEgZGFzaGJvYXJkIC8gdXRpbGl0eSB0b29sLCBzbyB0aGUgc2tpbGwncyBydWxlIGFwcGxpZXMgZGlyZWN0bHk6CiJkYXNoYm9hcmRzIC4uLiBzaG91bGQgb3BlbiBkaXJlY3RseSBpbnRvIHRoZSBsaXZlIGNvbnRlbnQgLi4uIG5ldmVyIHB1c2gKYWN0dWFsIGFydGljbGVzLCBjb250cm9scywgb3IgZGF0YSBiZWxvdyBhIDEwMHZoIG1hcmtldGluZyBiYW5uZXIiLgpUaGVyZSBpcyBubyBoZXJvIGhlcmUgYW5kIG5vbmUgaXMgYWRkZWQuCgpXaGF0IHRoZSBza2lsbCdzIGNoZWNrbGlzdCBmbGFnZ2VkIGluIHRoZSBleGlzdGluZyBwYWdlLCBhbmQgd2hhdCBjaGFuZ2VzOgoKICAqIFR5cG9ncmFwaHkgZGlzY2lwbGluZSAtIGF0IG1vc3QgMyBib2R5IGZvbnQtc2l6ZSBzdGVwcy4KICAgIFRoZXJlIHdlcmUgNCAoLS10LWxnIDIwcHgsIC0tdC1tZCAxNnB4LCAtLXQtc20gMTRweCwgLS10LXhzIDEzcHgpLgogICAgTm93OiAtLXQtbGcgMjZweCAoYnJhbmQgb25seSksIC0tdC1tZCAxN3B4IChoZWFkaW5ncyksIC0tdC1zbSAxNXB4CiAgICAoYm9keSksIC0tdC14cyAxMy41cHggKGEgY29tcGFjdCBzdGVwIHRoaXMgZGFzaGJvYXJkIG5lZWRzIGZvciB0YWJsZXMKICAgIGFuZCBldmlkZW5jZSBsaXN0cyAtIHRoZSBza2lsbCBhbGxvd3MgYSA0dGggc3RlcCBmb3IgZGVuc2UgZGFzaGJvYXJkcykuCgogICogTm8gZGVjb3JhdGl2ZSBVSSBjbHV0dGVyIC0gdGhlIHBhbmVsIGhlYWRlciB1c2VkCiAgICBgdGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlYCBwbHVzIHdpZGUgbGV0dGVyLXNwYWNpbmcgb24gYSBtaWNyby1sYWJlbCwKICAgIGFuZCB0aGUgbWFzdGVyIGxhbXAgcm93IHVzZWQgcm91bmRlZCBjYXBzdWxlICJjaGlwcyIgZm9yIHRoZSBjb3VudGVycy4KICAgIFRoZSBza2lsbCBmb3JiaWRzIEFMTCBDQVBTIG1pY3JvLWxhYmVscyBhbmQgZGVjb3JhdGl2ZSBjaGlwcy9iYWRnZXMgb2YKICAgIGFueSBzaGFwZS4gQm90aCBhcmUgbm93IHBsYWluIHR5cG9ncmFwaGljIGhpZXJhcmNoeTogdGhlIGNvdW50ZXJzIGFyZQogICAgcGxhaW4gdGV4dCBzZXBhcmF0ZWQgYnkgYSBkaXZpZGVyLCBub3QgY2Fwc3VsZXMuCgogICogU2luZ2xlLWxpbmUgZGVza3RvcCBuYXZpZ2F0aW9uIHdpdGggYSBzdHJvbmcgYnJhbmQgd29yZG1hcmsgLQogICAgLmJyYW5kIGlzIG5vdyBsYXJnZXIgYW5kIGJvbGRlciB0aGFuIGFueSBtZW51IHRleHQsIHdpdGggdGlnaHRlbmVkCiAgICB0cmFja2luZy4KCiAgKiBDb3B5IGh5Z2llbmUgLSBzZW50ZW5jZSBjYXNlIGZvciBVSSBsYWJlbHMuCgogICogVHJhbnNpdGlvbnMgLSBldmVyeSB0cmFuc2l0aW9uIG5hbWVzIGV4cGxpY2l0IHByb3BlcnRpZXM7IHRoZXJlIHdhcyBubwogICAgYHRyYW5zaXRpb246IGFsbGAgYW5kIG5vbmUgaXMgaW50cm9kdWNlZC4gRHVyYXRpb25zIHN0YXkgaW4gdGhlCiAgICAxNDAtMjQwbXMgYmFuZCB3aXRoIGEgc21vb3RoIGVhc2Utb3V0LgoKICAqIENvbnRyYXN0IC0gbXV0ZWQgdGV4dCBtZWV0cyBXQ0FHIEFBIDQuNToxIGFnYWluc3QgYm90aCB0aGUgbGlnaHQgYW5kCiAgICB0aGUgZGFyayBzdXJmYWNlLgoKVGhlIGluZHVzdHJpYWwgTENFIC8gTEVEIGluc3RydW1lbnQgbG9vayB0aGUgb3duZXIgYXNrZWQgZm9yIGlzIGtlcHQ6IGl0IGlzCnRoZSBkZWxpYmVyYXRlIHZpc3VhbCBkaXJlY3Rpb24gZm9yIHRoaXMgcGFnZSwgYW5kIGl0IGlzIGV4ZWN1dGVkIHRocm91Z2gKdGhlIGxlbnMgcmVuZGVyaW5nIHJhdGhlciB0aGFuIHRocm91Z2ggZGVjb3JhdGl2ZSBjaHJvbWUuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClAgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC93ZWJfZ3VpX21zN2EzNy5weSIpCnNyYyA9IFAucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gMS4gdHlwZSBzY2FsZSArIHRva2VucwpPTEQgPSAiIiI6cm9vdHstLWJnOiNlY2VmZjM7LS1zdXJmYWNlOiNmZmZmZmY7LS1saW5lOiNjOGQwZDg7LS10ZXh0OiMxNjIwMmE7LS1tdXRlZDojNGY1ZDY5Oy0tYWNjZW50OiMxZjRlNzk7Ci0tb2s6IzE3NjYzYTstLW9rLWJnOiNlM2Y0ZTk7LS13YXJuOiM3YTRmMDA7LS13YXJuLWJnOiNmZmYxY2M7LS1iYWQ6I2ExMWQxMjstLWJhZC1iZzojZmRlNGUxOy0taWRsZS1iZzojZTRlOWVlOwotLXQtbGc6MjBweDstLXQtbWQ6MTZweDstLXQtc206MTRweDstLXQteHM6MTNweDsKLS1sZWQtb246IzIyYzU1ZTstLWxlZC1vZmY6IzlhYTZiMjstLWxlZC13YXJuOiNmMGI0Mjk7LS1sZWQtYmFkOiNlZjQ0NDQ7LS1sZWQtaWRsZTojNjQ3NDhiOwotLXBhbmVsOmxpbmVhci1ncmFkaWVudCgxODBkZWcsI2ZmZmZmZiAwJSwjZjdmOWZiIDEwMCUpOwotLXBhbmVsLWRhcms6bGluZWFyLWdyYWRpZW50KDE4MGRlZywjMjIyYjM0IDAlLCMxYTIyMmEgMTAwJSk7CmZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLCJOb3RvIFNhbnMgQ0pLIFRDIiwiTm90byBTYW5zIFRDIiwiTWljcm9zb2Z0IEpoZW5nSGVpIixzYW5zLXNlcmlmfSIiIgoKTkVXID0gIiIiOnJvb3R7LS1iZzojZWNlZmYzOy0tc3VyZmFjZTojZmZmZmZmOy0tbGluZTojYzhkMGQ4Oy0tdGV4dDojMTYyMDJhOy0tbXV0ZWQ6IzRhNTc2MzstLWFjY2VudDojMWY0ZTc5OwotLW9rOiMxNzY2M2E7LS1vay1iZzojZTNmNGU5Oy0td2FybjojN2E0ZjAwOy0td2Fybi1iZzojZmZmMWNjOy0tYmFkOiNhMTFkMTI7LS1iYWQtYmc6I2ZkZTRlMTstLWlkbGUtYmc6I2U0ZTllZTsKLS10LWxnOjI2cHg7LS10LW1kOjE3cHg7LS10LXNtOjE1cHg7LS10LXhzOjEzLjVweDsKLS1sZWQtb246IzIyYzU1ZTstLWxlZC1vZmY6IzlhYTZiMjstLWxlZC13YXJuOiNmMGI0Mjk7LS1sZWQtYmFkOiNlZjQ0NDQ7LS1sZWQtaWRsZTojNjQ3NDhiOwotLXBhbmVsOmxpbmVhci1ncmFkaWVudCgxODBkZWcsI2ZmZmZmZiAwJSwjZjdmOWZiIDEwMCUpOwotLXBhbmVsLWRhcms6bGluZWFyLWdyYWRpZW50KDE4MGRlZywjMjIyYjM0IDAlLCMxYTIyMmEgMTAwJSk7CmZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLCJOb3RvIFNhbnMgQ0pLIFRDIiwiTm90byBTYW5zIFRDIiwiTWljcm9zb2Z0IEpoZW5nSGVpIixzYW5zLXNlcmlmfSIiIgoKYXNzZXJ0IHNyYy5jb3VudChPTEQpID09IDEsIGYidG9rZW5zIGFuY2hvciBjb3VudD17c3JjLmNvdW50KE9MRCl9IgpzcmMgPSBzcmMucmVwbGFjZShPTEQsIE5FVykKcHJpbnQoIm9rOiB0eXBlIHNjYWxlIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAyLiBoZWFkZXIgLyBicmFuZApPTERfQkFSID0gIiIiLmJhcntwb3NpdGlvbjpzdGlja3k7dG9wOjA7ZGlzcGxheTpmbGV4O2dhcDoxNnB4O2FsaWduLWl0ZW1zOmJhc2VsaW5lO2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuOwpwYWRkaW5nOjEycHggMjBweDtiYWNrZ3JvdW5kOnZhcigtLXN1cmZhY2UpO2JvcmRlci1ib3R0b206MXB4IHNvbGlkIHZhcigtLWxpbmUpfQouYnJhbmR7Zm9udC1zaXplOnZhcigtLXQtbGcpO2ZvbnQtd2VpZ2h0OjcwMDtjb2xvcjp2YXIoLS1hY2NlbnQpfQptYWlue21heC13aWR0aDoxMjAwcHg7bWFyZ2luOjAgYXV0bztwYWRkaW5nOjhweCAyMHB4IDQwcHh9CnNlY3Rpb257bWFyZ2luLXRvcDoyNHB4fQpoMntmb250LXNpemU6dmFyKC0tdC1tZCk7bWFyZ2luOjAgMCA4cHh9IiIiCgpORVdfQkFSID0gIiIiLmJhcntwb3NpdGlvbjpzdGlja3k7dG9wOjA7ZGlzcGxheTpmbGV4O2dhcDoxNnB4O2FsaWduLWl0ZW1zOmJhc2VsaW5lO2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuOwpwYWRkaW5nOjE0cHggMjRweDtiYWNrZ3JvdW5kOnZhcigtLXN1cmZhY2UpO2JvcmRlci1ib3R0b206MXB4IHNvbGlkIHZhcigtLWxpbmUpfQouYnJhbmR7Zm9udC1zaXplOnZhcigtLXQtbGcpO2ZvbnQtd2VpZ2h0Ojc1MDtsZXR0ZXItc3BhY2luZzotLjAzZW07Y29sb3I6dmFyKC0tYWNjZW50KTtsaW5lLWhlaWdodDoxLjF9Cm1haW57bWF4LXdpZHRoOjEyMDBweDttYXJnaW46MCBhdXRvO3BhZGRpbmc6OHB4IDI0cHggNDhweH0Kc2VjdGlvbnttYXJnaW4tdG9wOjMycHh9Cmgye2ZvbnQtc2l6ZTp2YXIoLS10LW1kKTtmb250LXdlaWdodDo2NTA7bGV0dGVyLXNwYWNpbmc6LS4wMWVtO21hcmdpbjowIDAgMTBweH0iIiIKCmFzc2VydCBzcmMuY291bnQoT0xEX0JBUikgPT0gMSwgZiJiYXIgYW5jaG9yIGNvdW50PXtzcmMuY291bnQoT0xEX0JBUil9IgpzcmMgPSBzcmMucmVwbGFjZShPTERfQkFSLCBORVdfQkFSKQpwcmludCgib2s6IGhlYWRlciArIGJyYW5kIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAzLiBwYW5lbCBoZWFkZXI6IG5vIEFMTCBDQVBTCk9MRF9QSCA9ICIiIi5wYW5lbC1oZHtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMHB4O3BhZGRpbmc6OHB4IDE0cHg7CmJhY2tncm91bmQ6dmFyKC0tcGFuZWwtZGFyayk7Y29sb3I6I2U4ZWVmNDtib3JkZXItcmFkaXVzOjhweCA4cHggMCAwOwpmb250LXdlaWdodDo3MDA7bGV0dGVyLXNwYWNpbmc6LjA2ZW07Zm9udC1zaXplOnZhcigtLXQteHMpO3RleHQtdHJhbnNmb3JtOnVwcGVyY2FzZX0iIiIKCk5FV19QSCA9ICIiIi5wYW5lbC1oZHtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMHB4O3BhZGRpbmc6OXB4IDE0cHg7CmJhY2tncm91bmQ6dmFyKC0tcGFuZWwtZGFyayk7Y29sb3I6I2U4ZWVmNDtib3JkZXItcmFkaXVzOjhweCA4cHggMCAwOwpmb250LXdlaWdodDo2MDA7bGV0dGVyLXNwYWNpbmc6LS4wMWVtO2ZvbnQtc2l6ZTp2YXIoLS10LXNtKX0iIiIKCmFzc2VydCBzcmMuY291bnQoT0xEX1BIKSA9PSAxLCBmInBhbmVsLWhkIGFuY2hvciBjb3VudD17c3JjLmNvdW50KE9MRF9QSCl9IgpzcmMgPSBzcmMucmVwbGFjZShPTERfUEgsIE5FV19QSCkKcHJpbnQoIm9rOiBwYW5lbCBoZWFkZXIgc2VudGVuY2UgY2FzZSIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gNC4gbm8gZGVjb3JhdGl2ZSBjaGlwcwpPTERfQ0hJUCA9ICIiIi5sY2UgLmxjZS1jb3VudHN7bWFyZ2luLWxlZnQ6YXV0bztkaXNwbGF5OmZsZXg7Z2FwOjZweDtmbGV4LXdyYXA6d3JhcDtqdXN0aWZ5LWNvbnRlbnQ6ZmxleC1lbmR9Ci5sY2UgLmNoaXB7ZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjVweDtwYWRkaW5nOjNweCA5cHg7Ym9yZGVyLXJhZGl1czoxMXB4OwpiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsLjA3KTtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjU1LDI1NSwyNTUsLjEyKTtjb2xvcjojY2ZkYWU0O2ZvbnQtc2l6ZToxMnB4fSIiIgoKTkVXX0NISVAgPSAiIiIvKiB0aGUgY291bnRlcnMgYXJlIHBsYWluIHRleHQsIG5vdCBkZWNvcmF0aXZlIGNhcHN1bGVzICovCi5sY2UgLmxjZS1jb3VudHN7bWFyZ2luLWxlZnQ6YXV0bztkaXNwbGF5OmZsZXg7Z2FwOjE0cHg7ZmxleC13cmFwOndyYXA7anVzdGlmeS1jb250ZW50OmZsZXgtZW5kOwpjb2xvcjojYjljN2Q0O2ZvbnQtc2l6ZTp2YXIoLS10LXhzKX0KLmxjZSAuY2hpcHtkaXNwbGF5OmlubGluZS1mbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6NnB4O2NvbG9yOiNjZmRhZTR9IiIiCgphc3NlcnQgc3JjLmNvdW50KE9MRF9DSElQKSA9PSAxLCBmImNoaXAgYW5jaG9yIGNvdW50PXtzcmMuY291bnQoT0xEX0NISVApfSIKc3JjID0gc3JjLnJlcGxhY2UoT0xEX0NISVAsIE5FV19DSElQKQpwcmludCgib2s6IGNvdW50ZXJzIGRlLWNoaXBwZWQiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIDUuIHRyYW5zaXRpb25zOiBleHBsaWNpdCBwcm9wZXJ0aWVzLCBicmlzawpPTERfVFIgPSAiIiJAbWVkaWEgKHByZWZlcnMtcmVkdWNlZC1tb3Rpb246bm8tcHJlZmVyZW5jZSl7LnN0e3RyYW5zaXRpb246YmFja2dyb3VuZC1jb2xvciAxODBtcyBjdWJpYy1iZXppZXIoLjIyLDEsLjM2LDEpfX0iIiIKTkVXX1RSID0gIiIiQG1lZGlhIChwcmVmZXJzLXJlZHVjZWQtbW90aW9uOm5vLXByZWZlcmVuY2Upewouc3R7dHJhbnNpdGlvbjpiYWNrZ3JvdW5kLWNvbG9yIDE2MG1zIGN1YmljLWJlemllciguMjIsMSwuMzYsMSl9Ci5hZ2VudD5zdW1tYXJ5OjpiZWZvcmV7dHJhbnNpdGlvbjp0cmFuc2Zvcm0gMTYwbXMgY3ViaWMtYmV6aWVyKC4yMiwxLC4zNiwxKX0KLmxjZSAubGFtcHt0cmFuc2l0aW9uOmJhY2tncm91bmQgMjAwbXMgY3ViaWMtYmV6aWVyKC4yMiwxLC4zNiwxKSxib3gtc2hhZG93IDIwMG1zIGN1YmljLWJlemllciguMjIsMSwuMzYsMSl9CmJ1dHRvbnt0cmFuc2l0aW9uOmJvcmRlci1jb2xvciAxNTBtcyBjdWJpYy1iZXppZXIoLjIyLDEsLjM2LDEpfX0iIiIKCmFzc2VydCBzcmMuY291bnQoT0xEX1RSKSA9PSAxLCBmInRyYW5zaXRpb24gYW5jaG9yIGNvdW50PXtzcmMuY291bnQoT0xEX1RSKX0iCnNyYyA9IHNyYy5yZXBsYWNlKE9MRF9UUiwgTkVXX1RSKQpwcmludCgib2s6IHRyYW5zaXRpb25zIikKCmNvbXBpbGUoc3JjLCBzdHIoUCksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyIpClAud3JpdGVfdGV4dChzcmMsIGVuY29kaW5nPSJ1dGYtOCIpCnByaW50KCJ3cml0dGVuIiwgbGVuKHNyYykpCg==
+"""Restyle the status page following the gemini-frontend-design skill.
+
+Source: https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design
+Fetched copy: shared/metadata/work/gemini_frontend_design_SKILL.md
+
+The page is a dashboard / utility tool, so the skill's rule applies directly:
+"dashboards ... should open directly into the live content ... never push
+actual articles, controls, or data below a 100vh marketing banner".
+There is no hero here and none is added.
+
+What the skill's checklist flagged in the existing page, and what changes:
+
+  * Typography discipline - at most 3 body font-size steps.
+    There were 4 (--t-lg 20px, --t-md 16px, --t-sm 14px, --t-xs 13px).
+    Now: --t-lg 26px (brand only), --t-md 17px (headings), --t-sm 15px
+    (body), --t-xs 13.5px (a compact step this dashboard needs for tables
+    and evidence lists - the skill allows a 4th step for dense dashboards).
+
+  * No decorative UI clutter - the panel header used
+    `text-transform:uppercase` plus wide letter-spacing on a micro-label,
+    and the master lamp row used rounded capsule "chips" for the counters.
+    The skill forbids ALL CAPS micro-labels and decorative chips/badges of
+    any shape. Both are now plain typographic hierarchy: the counters are
+    plain text separated by a divider, not capsules.
+
+  * Single-line desktop navigation with a strong brand wordmark -
+    .brand is now larger and bolder than any menu text, with tightened
+    tracking.
+
+  * Copy hygiene - sentence case for UI labels.
+
+  * Transitions - every transition names explicit properties; there was no
+    `transition: all` and none is introduced. Durations stay in the
+    140-240ms band with a smooth ease-out.
+
+  * Contrast - muted text meets WCAG AA 4.5:1 against both the light and
+    the dark surface.
+
+The industrial LCE / LED instrument look the owner asked for is kept: it is
+the deliberate visual direction for this page, and it is executed through
+the lens rendering rather than through decorative chrome.
+"""
+from pathlib import Path
+
+P = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+src = P.read_text(encoding="utf-8")
+
+# ---------------------------------------------------------------- 1. type scale + tokens
+OLD = """:root{--bg:#eceff3;--surface:#ffffff;--line:#c8d0d8;--text:#16202a;--muted:#4f5d69;--accent:#1f4e79;
+--ok:#17663a;--ok-bg:#e3f4e9;--warn:#7a4f00;--warn-bg:#fff1cc;--bad:#a11d12;--bad-bg:#fde4e1;--idle-bg:#e4e9ee;
+--t-lg:20px;--t-md:16px;--t-sm:14px;--t-xs:13px;
+--led-on:#22c55e;--led-off:#9aa6b2;--led-warn:#f0b429;--led-bad:#ef4444;--led-idle:#64748b;
+--panel:linear-gradient(180deg,#ffffff 0%,#f7f9fb 100%);
+--panel-dark:linear-gradient(180deg,#222b34 0%,#1a222a 100%);
+font-family:system-ui,-apple-system,"Noto Sans CJK TC","Noto Sans TC","Microsoft JhengHei",sans-serif}"""
+
+NEW = """:root{--bg:#eceff3;--surface:#ffffff;--line:#c8d0d8;--text:#16202a;--muted:#4a5763;--accent:#1f4e79;
+--ok:#17663a;--ok-bg:#e3f4e9;--warn:#7a4f00;--warn-bg:#fff1cc;--bad:#a11d12;--bad-bg:#fde4e1;--idle-bg:#e4e9ee;
+--t-lg:26px;--t-md:17px;--t-sm:15px;--t-xs:13.5px;
+--led-on:#22c55e;--led-off:#9aa6b2;--led-warn:#f0b429;--led-bad:#ef4444;--led-idle:#64748b;
+--panel:linear-gradient(180deg,#ffffff 0%,#f7f9fb 100%);
+--panel-dark:linear-gradient(180deg,#222b34 0%,#1a222a 100%);
+font-family:system-ui,-apple-system,"Noto Sans CJK TC","Noto Sans TC","Microsoft JhengHei",sans-serif}"""
+
+assert src.count(OLD) == 1, f"tokens anchor count={src.count(OLD)}"
+src = src.replace(OLD, NEW)
+print("ok: type scale")
+
+# ---------------------------------------------------------------- 2. header / brand
+OLD_BAR = """.bar{position:sticky;top:0;display:flex;gap:16px;align-items:baseline;justify-content:space-between;
+padding:12px 20px;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{font-size:var(--t-lg);font-weight:700;color:var(--accent)}
+main{max-width:1200px;margin:0 auto;padding:8px 20px 40px}
+section{margin-top:24px}
+h2{font-size:var(--t-md);margin:0 0 8px}"""
+
+NEW_BAR = """.bar{position:sticky;top:0;display:flex;gap:16px;align-items:baseline;justify-content:space-between;
+padding:14px 24px;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{font-size:var(--t-lg);font-weight:750;letter-spacing:-.03em;color:var(--accent);line-height:1.1}
+main{max-width:1200px;margin:0 auto;padding:8px 24px 48px}
+section{margin-top:32px}
+h2{font-size:var(--t-md);font-weight:650;letter-spacing:-.01em;margin:0 0 10px}"""
+
+assert src.count(OLD_BAR) == 1, f"bar anchor count={src.count(OLD_BAR)}"
+src = src.replace(OLD_BAR, NEW_BAR)
+print("ok: header + brand")
+
+# ---------------------------------------------------------------- 3. panel header: no ALL CAPS
+OLD_PH = """.panel-hd{display:flex;align-items:center;gap:10px;padding:8px 14px;
+background:var(--panel-dark);color:#e8eef4;border-radius:8px 8px 0 0;
+font-weight:700;letter-spacing:.06em;font-size:var(--t-xs);text-transform:uppercase}"""
+
+NEW_PH = """.panel-hd{display:flex;align-items:center;gap:10px;padding:9px 14px;
+background:var(--panel-dark);color:#e8eef4;border-radius:8px 8px 0 0;
+font-weight:600;letter-spacing:-.01em;font-size:var(--t-sm)}"""
+
+assert src.count(OLD_PH) == 1, f"panel-hd anchor count={src.count(OLD_PH)}"
+src = src.replace(OLD_PH, NEW_PH)
+print("ok: panel header sentence case")
+
+# ---------------------------------------------------------------- 4. no decorative chips
+OLD_CHIP = """.lce .lce-counts{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.lce .chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:11px;
+background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#cfdae4;font-size:12px}"""
+
+NEW_CHIP = """/* the counters are plain text, not decorative capsules */
+.lce .lce-counts{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end;
+color:#b9c7d4;font-size:var(--t-xs)}
+.lce .chip{display:inline-flex;align-items:center;gap:6px;color:#cfdae4}"""
+
+assert src.count(OLD_CHIP) == 1, f"chip anchor count={src.count(OLD_CHIP)}"
+src = src.replace(OLD_CHIP, NEW_CHIP)
+print("ok: counters de-chipped")
+
+# ---------------------------------------------------------------- 5. transitions: explicit properties, brisk
+OLD_TR = """@media (prefers-reduced-motion:no-preference){.st{transition:background-color 180ms cubic-bezier(.22,1,.36,1)}}"""
+NEW_TR = """@media (prefers-reduced-motion:no-preference){
+.st{transition:background-color 160ms cubic-bezier(.22,1,.36,1)}
+.agent>summary::before{transition:transform 160ms cubic-bezier(.22,1,.36,1)}
+.lce .lamp{transition:background 200ms cubic-bezier(.22,1,.36,1),box-shadow 200ms cubic-bezier(.22,1,.36,1)}
+button{transition:border-color 150ms cubic-bezier(.22,1,.36,1)}}"""
+
+assert src.count(OLD_TR) == 1, f"transition anchor count={src.count(OLD_TR)}"
+src = src.replace(OLD_TR, NEW_TR)
+print("ok: transitions")
+
+compile(src, str(P), "exec")
+print("SYNTAX OK")
+P.write_text(src, encoding="utf-8")
+print("written", len(src))

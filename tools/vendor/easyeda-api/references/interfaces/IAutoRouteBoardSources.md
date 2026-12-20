@@ -1,1 +1,391 @@
-IyBJQXV0b1JvdXRlQm9hcmRTb3VyY2VzIGludGVyZmFjZQoK5p6E5bu65p2/5qih5Z6L5omA6ZyA55qE5omp5bGVIEFQSSDlj6Xmn4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcwpgYGAKCiMjIFJlbWFya3MKCueUseiwg+eUqOaWueS8oOWFpSBgZWRhYCDkuIrnmoTlrp7kvovvvIzkvr/kuo7mtYvor5Xmm7/mjaIKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGNiXF9EcmNdKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbERpZmZlcmVudGlhbFBhaXJzOiAoKSA9Jmd0OyBQcm9taXNlJmx0O2FueSZndDs7IGdldEFsbEVxdWFsTGVuZ3RoTmV0R3JvdXBzOiAoKSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O2FueSZndDsmZ3Q7OyBnZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb246ICgpID0mZ3Q7IFByb21pc2UmbHQ7UmVjb3JkJmx0O3N0cmluZywgYW55Jmd0OyBcfCB1bmRlZmluZWQmZ3Q7OyBnZXROZXRSdWxlczogKCkgPSZndDsgUHJvbWlzZSZsdDtBcnJheSZsdDtSZWNvcmQmbHQ7c3RyaW5nLCBhbnkmZ3Q7Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9MYXllcl0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0QWxsTGF5ZXJzOiAoKSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O1tJUENCXF9MYXllckl0ZW1dKC4vSVBDQl9MYXllckl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Jmd0OyB9Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JcX05ldF0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0QWxsTmV0c05hbWU6ICgpID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7c3RyaW5nJmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVBcmNdKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVDb21wb25lbnRdKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVGaWxsXSguL0lBdXRvUm91dGVCb2FyZFNvdXJjZXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyBnZXRBbGw6ICguLi5hcmdzOiBBcnJheSZsdDthbnkmZ3Q7KSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O2FueSZndDsmZ3Q7IH0KCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BjYlxfUHJpbWl0aXZlTGluZV0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0QWxsOiAoLi4uYXJnczogQXJyYXkmbHQ7YW55Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtBcnJheSZsdDthbnkmZ3Q7Jmd0OyB9Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JcX1ByaW1pdGl2ZVBhZF0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0QWxsOiAoLi4uYXJnczogQXJyYXkmbHQ7YW55Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlUGFkXSguLi9jbGFzc2VzL0lQQ0JfUHJpbWl0aXZlUGFkLm1kKTwhLS0gLS0+Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVQb2x5bGluZV0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0QWxsOiAoLi4uYXJnczogQXJyYXkmbHQ7YW55Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtBcnJheSZsdDthbnkmZ3Q7Jmd0OyB9Cgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JcX1ByaW1pdGl2ZVBvdXJdKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVSZWdpb25dKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVTdHJpbmddKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiXF9QcmltaXRpdmVWaWFdKC4vSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IGdldEFsbDogKC4uLmFyZ3M6IEFycmF5Jmx0O2FueSZndDspID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7YW55Jmd0OyZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3lzXF9GaWxlTWFuYWdlcl0oLi9JQXV0b1JvdXRlQm9hcmRTb3VyY2VzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgZ2V0RG9jdW1lbnRTb3VyY2U6ICgpID0mZ3Q7IFByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsgfQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHBjYl9kcmMKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX0RyYyBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYl9EcmM6IHsKCWdldEFsbERpZmZlcmVudGlhbFBhaXJzOiAoKSA9PiBQcm9taXNlPGFueT47CglnZXRBbGxFcXVhbExlbmd0aE5ldEdyb3VwczogKCkgPT4gUHJvbWlzZTxBcnJheTxhbnk+PjsKCWdldEN1cnJlbnRSdWxlQ29uZmlndXJhdGlvbjogKCkgPT4gUHJvbWlzZTxSZWNvcmQ8c3RyaW5nLCBhbnk+IHwgdW5kZWZpbmVkPjsKCWdldE5ldFJ1bGVzOiAoKSA9PiBQcm9taXNlPEFycmF5PFJlY29yZDxzdHJpbmcsIGFueT4+PjsKfQpgYGAKCiMjIyBwY2JfbGF5ZXIKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX0xheWVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiX0xheWVyOiB7CglnZXRBbGxMYXllcnM6ICgpID0+IFByb21pc2U8QXJyYXk8SVBDQl9MYXllckl0ZW0+PjsKfQpgYGAKCiMjIyBwY2JfbmV0CgojIElBdXRvUm91dGVCb2FyZFNvdXJjZXMucGNiXF9OZXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JfTmV0OiB7CglnZXRBbGxOZXRzTmFtZTogKCkgPT4gUHJvbWlzZTxBcnJheTxzdHJpbmc+PjsKfQpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlYXJjCgojIElBdXRvUm91dGVCb2FyZFNvdXJjZXMucGNiXF9QcmltaXRpdmVBcmMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JfUHJpbWl0aXZlQXJjOiB7CglnZXRBbGw6ICguLi5hcmdzOiBBcnJheTxhbnk+KSA9PiBQcm9taXNlPEFycmF5PGFueT4+Owp9CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVjb21wb25lbnQKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX1ByaW1pdGl2ZUNvbXBvbmVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYl9QcmltaXRpdmVDb21wb25lbnQ6IHsKCWdldEFsbDogKC4uLmFyZ3M6IEFycmF5PGFueT4pID0+IFByb21pc2U8QXJyYXk8YW55Pj47Cn0KYGBgCgojIyMgcGNiX3ByaW1pdGl2ZWZpbGwKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX1ByaW1pdGl2ZUZpbGwgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JfUHJpbWl0aXZlRmlsbDogewoJZ2V0QWxsOiAoLi4uYXJnczogQXJyYXk8YW55PikgPT4gUHJvbWlzZTxBcnJheTxhbnk+PjsKfQpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlbGluZQoKIyBJQXV0b1JvdXRlQm9hcmRTb3VyY2VzLnBjYlxfUHJpbWl0aXZlTGluZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYl9QcmltaXRpdmVMaW5lOiB7CglnZXRBbGw6ICguLi5hcmdzOiBBcnJheTxhbnk+KSA9PiBQcm9taXNlPEFycmF5PGFueT4+Owp9CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVwYWQKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX1ByaW1pdGl2ZVBhZCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYl9QcmltaXRpdmVQYWQ6IHsKCWdldEFsbDogKC4uLmFyZ3M6IEFycmF5PGFueT4pID0+IFByb21pc2U8QXJyYXk8SVBDQl9QcmltaXRpdmVQYWQ+PjsKfQpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlcG9seWxpbmUKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX1ByaW1pdGl2ZVBvbHlsaW5lIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiX1ByaW1pdGl2ZVBvbHlsaW5lOiB7CglnZXRBbGw6ICguLi5hcmdzOiBBcnJheTxhbnk+KSA9PiBQcm9taXNlPEFycmF5PGFueT4+Owp9CmBgYAoKIyMjIHBjYl9wcmltaXRpdmVwb3VyCgojIElBdXRvUm91dGVCb2FyZFNvdXJjZXMucGNiXF9QcmltaXRpdmVQb3VyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiX1ByaW1pdGl2ZVBvdXI6IHsKCWdldEFsbDogKC4uLmFyZ3M6IEFycmF5PGFueT4pID0+IFByb21pc2U8QXJyYXk8YW55Pj47Cn0KYGBgCgojIyMgcGNiX3ByaW1pdGl2ZXJlZ2lvbgoKIyBJQXV0b1JvdXRlQm9hcmRTb3VyY2VzLnBjYlxfUHJpbWl0aXZlUmVnaW9uIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiX1ByaW1pdGl2ZVJlZ2lvbjogewoJZ2V0QWxsOiAoLi4uYXJnczogQXJyYXk8YW55PikgPT4gUHJvbWlzZTxBcnJheTxhbnk+PjsKfQpgYGAKCiMjIyBwY2JfcHJpbWl0aXZlc3RyaW5nCgojIElBdXRvUm91dGVCb2FyZFNvdXJjZXMucGNiXF9QcmltaXRpdmVTdHJpbmcgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JfUHJpbWl0aXZlU3RyaW5nOiB7CglnZXRBbGw6ICguLi5hcmdzOiBBcnJheTxhbnk+KSA9PiBQcm9taXNlPEFycmF5PGFueT4+Owp9CmBgYAoKIyMjIHBjYl9wcmltaXRpdmV2aWEKCiMgSUF1dG9Sb3V0ZUJvYXJkU291cmNlcy5wY2JcX1ByaW1pdGl2ZVZpYSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBjYl9QcmltaXRpdmVWaWE6IHsKCWdldEFsbDogKC4uLmFyZ3M6IEFycmF5PGFueT4pID0+IFByb21pc2U8QXJyYXk8YW55Pj47Cn0KYGBgCgojIyMgc3lzX2ZpbGVtYW5hZ2VyCgojIElBdXRvUm91dGVCb2FyZFNvdXJjZXMuc3lzXF9GaWxlTWFuYWdlciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5c19GaWxlTWFuYWdlcjogewoJZ2V0RG9jdW1lbnRTb3VyY2U6ICgpID0+IFByb21pc2U8c3RyaW5nIHwgdW5kZWZpbmVkPjsKfQpgYGAK
+# IAutoRouteBoardSources interface
+
+构建板模型所需的扩展 API 句柄
+
+## Signature
+
+```typescript
+interface IAutoRouteBoardSources
+```
+
+## Remarks
+
+由调用方传入 `eda` 上的实例，便于测试替换
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pcb\_Drc](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAllDifferentialPairs: () =&gt; Promise&lt;any&gt;; getAllEqualLengthNetGroups: () =&gt; Promise&lt;Array&lt;any&gt;&gt;; getCurrentRuleConfiguration: () =&gt; Promise&lt;Record&lt;string, any&gt; \| undefined&gt;; getNetRules: () =&gt; Promise&lt;Array&lt;Record&lt;string, any&gt;&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_Layer](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAllLayers: () =&gt; Promise&lt;Array&lt;[IPCB\_LayerItem](./IPCB_LayerItem.md)<!-- -->&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_Net](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAllNetsName: () =&gt; Promise&lt;Array&lt;string&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveArc](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveComponent](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveFill](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveLine](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitivePad](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;[IPCB\_PrimitivePad](../classes/IPCB_PrimitivePad.md)<!-- -->&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitivePolyline](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitivePour](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveRegion](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveString](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[pcb\_PrimitiveVia](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getAll: (...args: Array&lt;any&gt;) =&gt; Promise&lt;Array&lt;any&gt;&gt; }
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[sys\_FileManager](./IAutoRouteBoardSources.md)
+
+</td><td>
+
+</td><td>
+
+{ getDocumentSource: () =&gt; Promise&lt;string \| undefined&gt; }
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pcb_drc
+
+# IAutoRouteBoardSources.pcb\_Drc property
+
+## Signature
+
+```typescript
+pcb_Drc: {
+	getAllDifferentialPairs: () => Promise<any>;
+	getAllEqualLengthNetGroups: () => Promise<Array<any>>;
+	getCurrentRuleConfiguration: () => Promise<Record<string, any> | undefined>;
+	getNetRules: () => Promise<Array<Record<string, any>>>;
+}
+```
+
+### pcb_layer
+
+# IAutoRouteBoardSources.pcb\_Layer property
+
+## Signature
+
+```typescript
+pcb_Layer: {
+	getAllLayers: () => Promise<Array<IPCB_LayerItem>>;
+}
+```
+
+### pcb_net
+
+# IAutoRouteBoardSources.pcb\_Net property
+
+## Signature
+
+```typescript
+pcb_Net: {
+	getAllNetsName: () => Promise<Array<string>>;
+}
+```
+
+### pcb_primitivearc
+
+# IAutoRouteBoardSources.pcb\_PrimitiveArc property
+
+## Signature
+
+```typescript
+pcb_PrimitiveArc: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivecomponent
+
+# IAutoRouteBoardSources.pcb\_PrimitiveComponent property
+
+## Signature
+
+```typescript
+pcb_PrimitiveComponent: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivefill
+
+# IAutoRouteBoardSources.pcb\_PrimitiveFill property
+
+## Signature
+
+```typescript
+pcb_PrimitiveFill: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitiveline
+
+# IAutoRouteBoardSources.pcb\_PrimitiveLine property
+
+## Signature
+
+```typescript
+pcb_PrimitiveLine: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivepad
+
+# IAutoRouteBoardSources.pcb\_PrimitivePad property
+
+## Signature
+
+```typescript
+pcb_PrimitivePad: {
+	getAll: (...args: Array<any>) => Promise<Array<IPCB_PrimitivePad>>;
+}
+```
+
+### pcb_primitivepolyline
+
+# IAutoRouteBoardSources.pcb\_PrimitivePolyline property
+
+## Signature
+
+```typescript
+pcb_PrimitivePolyline: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivepour
+
+# IAutoRouteBoardSources.pcb\_PrimitivePour property
+
+## Signature
+
+```typescript
+pcb_PrimitivePour: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitiveregion
+
+# IAutoRouteBoardSources.pcb\_PrimitiveRegion property
+
+## Signature
+
+```typescript
+pcb_PrimitiveRegion: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivestring
+
+# IAutoRouteBoardSources.pcb\_PrimitiveString property
+
+## Signature
+
+```typescript
+pcb_PrimitiveString: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### pcb_primitivevia
+
+# IAutoRouteBoardSources.pcb\_PrimitiveVia property
+
+## Signature
+
+```typescript
+pcb_PrimitiveVia: {
+	getAll: (...args: Array<any>) => Promise<Array<any>>;
+}
+```
+
+### sys_filemanager
+
+# IAutoRouteBoardSources.sys\_FileManager property
+
+## Signature
+
+```typescript
+sys_FileManager: {
+	getDocumentSource: () => Promise<string | undefined>;
+}
+```

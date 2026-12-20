@@ -1,1 +1,15 @@
-IyBJU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydERhdGEgdHlwZQoK572R57uc56uv5Y+j5p+l6K+i57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBJU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0RGF0YSA9IElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnRQcm9wcwoJJiBSZXF1aXJlZDxQaWNrPElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnRQcm9wcywgJ3gnIHwgJ3knIHwgJ3ZhbHVlJyB8ICdyb3RhdGlvbic+PiAmIHsKCQlwcmltaXRpdmVJZDogc3RyaW5nOwoJfTsKYGBgCiMjIFJlZmVyZW5jZXMKCltJU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydFByb3BzXSguLi9pbnRlcmZhY2VzL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnRQcm9wcy5tZCk=
+# ISCH\_PrimitiveGenericPortData type
+
+网络端口查询结果
+
+## Signature
+
+```typescript
+type ISCH_PrimitiveGenericPortData = ISCH_PrimitiveGenericPortProps
+	& Required<Pick<ISCH_PrimitiveGenericPortProps, 'x' | 'y' | 'value' | 'rotation'>> & {
+		primitiveId: string;
+	};
+```
+## References
+
+[ISCH\_PrimitiveGenericPortProps](../interfaces/ISCH_PrimitiveGenericPortProps.md)

@@ -1,1 +1,39 @@
-IyBTQ0hfUEFHRQoKPiDov5Tlm54gW1NLSUxMLm1kXSguLi9TS0lMTC5tZCkg5YWl5Y+j5paH5qGjCgojIyDpoobln5/mpoLov7AKCuWOn+eQhuWbvumhteaYr+WYieeri+WImyBFREEg5qC85byP5Lit55So5LqO57uY5Yi255S16Lev5Y6f55CG5Zu+55qE5paH5qGj57G75Z6L44CC5a6D5LiO56ym5Y+36aG15ZKM5Lu/55yf6aG15YWx55So5LiA5aWX5Zu+5YWD5bGe5oCn57O757uf77yM5LuF5Zyo5Liq5Yir5a2X5q615LiK5a2Y5Zyo5beu5byC44CC5Y6f55CG5Zu+6aG15YyF5ZCr55S16Lev5YWD5Lu256ym5Y+344CB6L+e5o6l57q/6Lev44CB572R57uc5qCH6K+G562J5Z+656GA5Zu+5YWD77yM55So5LqO5o+P6L+w55S16Lev55qE6YC76L6R6L+e5o6l5YWz57O744CCCiMjIOWbvuWFg+e0ouW8lQoKfCDnsbvlnosgfCDnroDov7AgfCDlm77lhYMgfCDlrprkuYkgfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtUTVNoZWV0XSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL21ldGEubWQpIHwg5Y6f55CG5Zu+6aG1IE1FVEEg57G75Z6LIHwgTUVUQSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvbWV0YS5tZCkgfAp8IFtUU2NoTGluZV0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9saW5lLm1kKSB8IOWNlee6v+autSB8IExJTkUgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2xpbmUubWQpIHwKfCBbVFdpcmVdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0Uvd2lyZS5tZCkgfCDlr7znur/nu4QgfCBXSVJFIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS93aXJlLm1kKSB8CnwgW1RCdXNdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvYnVzLm1kKSB8IOaAu+e6v+e7hCB8IEJVUyB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvYnVzLm1kKSB8CnwgW1RTY2hHcm91cF0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9ncm91cC5tZCkgfCDljp/nkIblm77liIbnu4TmjqfliLYgfCBHUk9VUCB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvZ3JvdXAubWQpIHwKfCBbVFNjaEJlemllcl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9iZXppZXIubWQpIHwg6LSd5aGe5bCUIHwgQkVaSUVSIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9iZXppZXIubWQpIHwKfCBbVFNjaFRleHRdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvdGV4dC5tZCkgfCDmlofmnKwgfCBURVhUIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS90ZXh0Lm1kKSB8CnwgW1RTY2hQb2x5XSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL3BvbHkubWQpIHwg5Y6f55CG5Zu+5aSa6L655b2iIHwgUE9MWSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvcG9seS5tZCkgfAp8IFtUU2NoQ2lyY2xlXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2NpcmNsZS5tZCkgfCDlnIYgfCBDSVJDTEUgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2NpcmNsZS5tZCkgfAp8IFtUU2NoQXJjXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2FyYy5tZCkgfCDlnIblvKcgfCBBUkMgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2FyYy5tZCkgfAp8IFtUU2NoUmVjdF0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9yZWN0Lm1kKSB8IOefqeW9oiB8IFJFQ1QgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL3JlY3QubWQpIHwKfCBbVFNjaFBpbl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9waW4ubWQpIHwg5qCH5Y+3IHwgUElOIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9waW4ubWQpIHwKfCBbVFNjaE9ial0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9vYmoubWQpIHwg5Y6f55CG5Zu+5LqM6L+b5Yi25YaF5bWM5a+56LGhIHwgT0JKIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9vYmoubWQpIHwKfCBbVE1TY2hDb21wb25lbnRdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvY29tcG9uZW50Lm1kKSB8IOWFg+S7tu+8iENPTVBPTkVOVCDlm77lhYPnmoQqKue6v+agvOW8jyoq77yJIHwgQ09NUE9ORU5UIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9jb21wb25lbnQubWQpIHwKfCBbVFNjaEVsbGlwc2VdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvZWxsaXBzZS5tZCkgfCDmpK3lnIYgfCBFTExJUFNFIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9lbGxpcHNlLm1kKSB8CnwgW1RTY2hUYWJsZV0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS90YWJsZS5tZCkgfCDooajmoLwgfCBUQUJMRSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvdGFibGUubWQpIHwKfCBbVFNjaEF0dHJdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvYXR0ci5tZCkgfCDljp/nkIblm77lsZ7mgKcgfCBBVFRSIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9hdHRyLm1kKSB8CnwgW1RQYXJ0XSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL3BhcnQubWQpIHwg6YOo5Lu2IHwgUEFSVCB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvcGFydC5tZCkgfAp8IFtUU2NoQ2FudmFzXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2NhbnZhcy5tZCkgfCDnlLvluIPphY3nva7kv6Hmga8gfCBDQU5WQVMgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL2NhbnZhcy5tZCkgfAp8IFtUU2NoTWFza1JlZ2lvbl0oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9tYXNrX3JlZ2lvbi5tZCkgfCDlsY/olL3ljLrln58gfCBNQVNLX1JFR0lPTiB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvbWFza19yZWdpb24ubWQpIHwKfCBbVE5HU2V0dGluZ10oLi4vcHJpbWl0aXZlcy9TQ0hfUEFHRS9uZ19zZXR0aW5nLm1kKSB8IOS7v+ecn+WbvumhtSAtIOS7v+ecn+iuvue9riB8IE5HX1NFVFRJTkcgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSF9QQUdFL25nX3NldHRpbmcubWQpIHwKCiMjIFJlbGF0ZWQgUmVzb3VyY2VzCgotIFvov5Tlm54gU0tJTEwubWRdKC4uL1NLSUxMLm1kKQotIFvmiYDmnIkgcHJpbWl0aXZlc10oLi4vcHJpbWl0aXZlcy8pCi0gW+aJgOaciSBleGFtcGxlc10oLi4vZXhhbXBsZXMvKQoK
+# SCH_PAGE
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+原理图页是嘉立创 EDA 格式中用于绘制电路原理图的文档类型。它与符号页和仿真页共用一套图元属性系统，仅在个别字段上存在差异。原理图页包含电路元件符号、连接线路、网络标识等基础图元，用于描述电路的逻辑连接关系。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMSheet](../primitives/SCH_PAGE/meta.md) | 原理图页 META 类型 | META | [详细](../primitives/SCH_PAGE/meta.md) |
+| [TSchLine](../primitives/SCH_PAGE/line.md) | 单线段 | LINE | [详细](../primitives/SCH_PAGE/line.md) |
+| [TWire](../primitives/SCH_PAGE/wire.md) | 导线组 | WIRE | [详细](../primitives/SCH_PAGE/wire.md) |
+| [TBus](../primitives/SCH_PAGE/bus.md) | 总线组 | BUS | [详细](../primitives/SCH_PAGE/bus.md) |
+| [TSchGroup](../primitives/SCH_PAGE/group.md) | 原理图分组控制 | GROUP | [详细](../primitives/SCH_PAGE/group.md) |
+| [TSchBezier](../primitives/SCH_PAGE/bezier.md) | 贝塞尔 | BEZIER | [详细](../primitives/SCH_PAGE/bezier.md) |
+| [TSchText](../primitives/SCH_PAGE/text.md) | 文本 | TEXT | [详细](../primitives/SCH_PAGE/text.md) |
+| [TSchPoly](../primitives/SCH_PAGE/poly.md) | 原理图多边形 | POLY | [详细](../primitives/SCH_PAGE/poly.md) |
+| [TSchCircle](../primitives/SCH_PAGE/circle.md) | 圆 | CIRCLE | [详细](../primitives/SCH_PAGE/circle.md) |
+| [TSchArc](../primitives/SCH_PAGE/arc.md) | 圆弧 | ARC | [详细](../primitives/SCH_PAGE/arc.md) |
+| [TSchRect](../primitives/SCH_PAGE/rect.md) | 矩形 | RECT | [详细](../primitives/SCH_PAGE/rect.md) |
+| [TSchPin](../primitives/SCH_PAGE/pin.md) | 标号 | PIN | [详细](../primitives/SCH_PAGE/pin.md) |
+| [TSchObj](../primitives/SCH_PAGE/obj.md) | 原理图二进制内嵌对象 | OBJ | [详细](../primitives/SCH_PAGE/obj.md) |
+| [TMSchComponent](../primitives/SCH_PAGE/component.md) | 元件（COMPONENT 图元的**线格式**） | COMPONENT | [详细](../primitives/SCH_PAGE/component.md) |
+| [TSchEllipse](../primitives/SCH_PAGE/ellipse.md) | 椭圆 | ELLIPSE | [详细](../primitives/SCH_PAGE/ellipse.md) |
+| [TSchTable](../primitives/SCH_PAGE/table.md) | 表格 | TABLE | [详细](../primitives/SCH_PAGE/table.md) |
+| [TSchAttr](../primitives/SCH_PAGE/attr.md) | 原理图属性 | ATTR | [详细](../primitives/SCH_PAGE/attr.md) |
+| [TPart](../primitives/SCH_PAGE/part.md) | 部件 | PART | [详细](../primitives/SCH_PAGE/part.md) |
+| [TSchCanvas](../primitives/SCH_PAGE/canvas.md) | 画布配置信息 | CANVAS | [详细](../primitives/SCH_PAGE/canvas.md) |
+| [TSchMaskRegion](../primitives/SCH_PAGE/mask_region.md) | 屏蔽区域 | MASK_REGION | [详细](../primitives/SCH_PAGE/mask_region.md) |
+| [TNGSetting](../primitives/SCH_PAGE/ng_setting.md) | 仿真图页 - 仿真设置 | NG_SETTING | [详细](../primitives/SCH_PAGE/ng_setting.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

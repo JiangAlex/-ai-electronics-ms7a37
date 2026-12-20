@@ -1,1 +1,15 @@
-IyBURDNBdHRyaWJ1dGUg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkQzX0FUVFJJQlVURSIsInRpY2tldCI6MjYsImlkIjoiRDNfQVRUUklCVVRFIn18fHsibWF0ZXJpYWxzIjoiRlI0Iiwic2lsa1RlY2hub2xvZ3kiOiJTdGFuZGFyZCIsImJhY2tncm91bmRDb2xvciI6IiMwMEZGMDAiLCJib2FyZENvbG9yIjoiIzAwMDBGRiIsInNwcmF5Q29sb3IiOiIjRkYwMDAwIiwibGF5ZXJFeHBvc2UiOjEsInN1YnN0cmF0ZUhlaWdodCI6MS42fQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvZDNfYXR0cmlidXRlLm1kKQoK
+# TD3Attribute 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"D3_ATTRIBUTE","ticket":26,"id":"D3_ATTRIBUTE"}||{"materials":"FR4","silkTechnology":"Standard","backgroundColor":"#00FF00","boardColor":"#0000FF","sprayColor":"#FF0000","layerExpose":1,"substrateHeight":1.6}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/d3_attribute.md)
+

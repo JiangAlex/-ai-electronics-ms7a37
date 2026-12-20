@@ -1,1 +1,25 @@
-IyBQQU5FTF9MSUIKCj4g6L+U5ZueIFtTS0lMTC5tZF0oLi4vU0tJTEwubWQpIOWFpeWPo+aWh+ahowoKIyMg6aKG5Z+f5qaC6L+wCgrpnaLmnb/lupPmmK/lmInnq4vliJsgRURBIOagvOW8j+S4reeUqOS6juWtmOWCqOWPr+mHjeeUqOmdouadv+e7hOS7tueahOW6k+aWh+aho+exu+Wei+OAguWug+S4jumdouadv+mhteWFseeUqOS4gOWll+WbvuWFg++8jOaUr+aMgeebuOWQjOeahOminOiJsuaooeW8j+OAgumdouadv+W6k+WMheWQq+e7hOS7tueahOWQjeensOOAgeaPj+i/sOOAgeWIhuexu+etieWFg+aVsOaNru+8jOWumuS5ieeahOmdouadv+e7hOS7tuWPr+WcqOmdouadv+iuvuiuoeS4reW8leeUqOWkjeeUqOOAggojIyDlm77lhYPntKLlvJUKCnwg57G75Z6LIHwg566A6L+wIHwg5Zu+5YWDIHwg5a6a5LmJIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBbVE1QYW5lbExpYl0oLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvbWV0YS5tZCkgfCDpnaLmnb/lupMgTUVUQSDnsbvlnosgfCBNRVRBIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvbWV0YS5tZCkgfAp8IFtUUGFuZWxQb2x5XSguLi9wcmltaXRpdmVzL1BBTkVMX0xJQi9wb2x5Lm1kKSB8IOmdouadv+Wkmui+ueW9oiB8IFBPTFkgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVMX0xJQi9wb2x5Lm1kKSB8CnwgW1RQYW5lbFN0cmluZ10oLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvc3RyaW5nLm1kKSB8IOmdouadv+aWh+WtlyB8IFNUUklORyB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL3N0cmluZy5tZCkgfAp8IFtUUGFuZWxEaW1lbnNpb25dKC4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL2RpbWVuc2lvbi5tZCkgfCDpnaLmnb/lsLrlr7jlt6Xlhbfpm4YgfCBESU1FTlNJT04gfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVMX0xJQi9kaW1lbnNpb24ubWQpIHwKfCBbVEF1eExpbmVdKC4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL2F1eGxpbmUubWQpIHwg6L6F5Yqp57q/IHwgQVVYTElORSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL2F1eGxpbmUubWQpIHwKfCBbVFBhbmVsR3JvdXBdKC4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL2dyb3VwLm1kKSB8IOmdouadv+WIhue7hOaOp+WItiB8IEdST1VQIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvZ3JvdXAubWQpIHwKfCBbVFBhbmVsQ2FudmFzXSguLi9wcmltaXRpdmVzL1BBTkVMX0xJQi9jYW52YXMubWQpIHwg57yW6L6R5Zmo6ZmE5Yqg5L+h5oGvIHwgQ0FOVkFTIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9QQU5FTF9MSUIvY2FudmFzLm1kKSB8CgojIyBSZWxhdGVkIFJlc291cmNlcwoKLSBb6L+U5ZueIFNLSUxMLm1kXSguLi9TS0lMTC5tZCkKLSBb5omA5pyJIHByaW1pdGl2ZXNdKC4uL3ByaW1pdGl2ZXMvKQotIFvmiYDmnIkgZXhhbXBsZXNdKC4uL2V4YW1wbGVzLykKCg==
+# PANEL_LIB
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+面板库是嘉立创 EDA 格式中用于存储可重用面板组件的库文档类型。它与面板页共用一套图元，支持相同的颜色模式。面板库包含组件的名称、描述、分类等元数据，定义的面板组件可在面板设计中引用复用。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMPanelLib](../primitives/PANEL_LIB/meta.md) | 面板库 META 类型 | META | [详细](../primitives/PANEL_LIB/meta.md) |
+| [TPanelPoly](../primitives/PANEL_LIB/poly.md) | 面板多边形 | POLY | [详细](../primitives/PANEL_LIB/poly.md) |
+| [TPanelString](../primitives/PANEL_LIB/string.md) | 面板文字 | STRING | [详细](../primitives/PANEL_LIB/string.md) |
+| [TPanelDimension](../primitives/PANEL_LIB/dimension.md) | 面板尺寸工具集 | DIMENSION | [详细](../primitives/PANEL_LIB/dimension.md) |
+| [TAuxLine](../primitives/PANEL_LIB/auxline.md) | 辅助线 | AUXLINE | [详细](../primitives/PANEL_LIB/auxline.md) |
+| [TPanelGroup](../primitives/PANEL_LIB/group.md) | 面板分组控制 | GROUP | [详细](../primitives/PANEL_LIB/group.md) |
+| [TPanelCanvas](../primitives/PANEL_LIB/canvas.md) | 编辑器附加信息 | CANVAS | [详细](../primitives/PANEL_LIB/canvas.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

@@ -1,1 +1,15 @@
-IyBUUGFuZWxpemVTaWRlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJQQU5FTElaRV9TSURFIiwidGlja2V0IjoyOCwiaWQiOiJiMDNlMDFiNGU1ZmMxZjNlIn18fHsib24iOnRydWUsInNpZGVIZWlnaHQiOjEwMCwicG9zaXRpb25Ib2xlRGlhbWV0ZXIiOjMwLCJtYXJrRGlhbWV0ZXIiOjUwLCJtYXJrRXhwYW5zaW9uIjoyMCwiYm9yZGVyUmFkaXVzIjowfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvcGFuZWxpemVfc2lkZS5tZCkKCg==
+# TPanelizeSide 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PANELIZE_SIDE","ticket":28,"id":"b03e01b4e5fc1f3e"}||{"on":true,"sideHeight":100,"positionHoleDiameter":30,"markDiameter":50,"markExpansion":20,"borderRadius":0}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/panelize_side.md)
+

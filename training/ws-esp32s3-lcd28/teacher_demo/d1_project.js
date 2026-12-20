@@ -1,1 +1,4 @@
-Ly8gRGVtbyBzdGVwIDE6IGNyZWF0ZSBlcHJqMyBwcm9qZWN0ICsgc2NoZW1hdGljICsgUENCICsgYm9hcmQgKHBhdHRlcm4gdmVyaWZpZWQgaW4gX2VkYV90ZXN0cy9zMSkuCmNvbnN0IG5hbWUgPSBfX0NMSV9fLmFyZ3MubmFtZTsKY29uc3QgcHJvamVjdFV1aWQgPSBhd2FpdCBlZGEuZG10X1Byb2plY3QuY3JlYXRlUHJvamVjdChuYW1lLCBuYW1lLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgX19DTElfXy5hcmdzLmRlc2MsIHVuZGVmaW5lZCwgImVwcmozIik7CnJldHVybiB7IHByb2plY3RVdWlkOiBwcm9qZWN0VXVpZCA9PT0gdW5kZWZpbmVkID8gInVuZGVmaW5lZCAoZXhwZWN0ZWQ7IGNoZWNrIGZvbGRlcikiIDogcHJvamVjdFV1aWQgfTsK
+// Demo step 1: create eprj3 project + schematic + PCB + board (pattern verified in _eda_tests/s1).
+const name = __CLI__.args.name;
+const projectUuid = await eda.dmt_Project.createProject(name, name, undefined, undefined, __CLI__.args.desc, undefined, "eprj3");
+return { projectUuid: projectUuid === undefined ? "undefined (expected; check folder)" : projectUuid };

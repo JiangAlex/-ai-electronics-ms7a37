@@ -1,1 +1,15 @@
-IyBUUGNiQm9zcyDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQk9TUyIsInRpY2tldCI6MTMyLCJpZCI6ImQwODdjZTI1MzNkNjNkZmEifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibGF5ZXJJZCI6NTQsImNlbnRlclgiOi05ODgwLCJjZW50ZXJZIjotMjIxNSwic3BlY2lmaWNhdGlvbiI6Ik0yIiwiZGVwdGgiOjM5My43LCJ0aGlja25lc3MiOjUwLCJob2xlRGlhbWV0ZXIiOjg2LjYxNDIsImNvdW50ZXJCb3JlIjp7ImhlaWdodCI6OTguNDI1MiwiZGlhbWV0ZXIiOjE1Ny40ODAzfSwic3RpZmZlbmVyIjpudWxsLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOi0xfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvYm9zcy5tZCkKCg==
+# TPcbBoss 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"BOSS","ticket":132,"id":"d087ce2533d63dfa"}||{"partitionId":"","groupId":"0","layerId":54,"centerX":-9880,"centerY":-2215,"specification":"M2","depth":393.7,"thickness":50,"holeDiameter":86.6142,"counterBore":{"height":98.4252,"diameter":157.4803},"stiffener":null,"locked":false,"zIndex":-1}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/boss.md)
+

@@ -1,1 +1,22 @@
-IyBUUENCXF9GYW5vdXRUeXBlIHR5cGUKCuaJh+WHuuaWueW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9GYW5vdXRUeXBlCgk9IHwgJ0JHQScKCQl8ICdWaWFJblBhZCcKCQl8ICdUb3AnCgkJfCAnQm90dG9tJwoJCXwgJ0xlZnQnCgkJfCAnUmlnaHQnCgkJfCAnVXBwZXJMZWZ0JwoJCXwgJ0xvd2VyTGVmdCcKCQl8ICdVcHBlclJpZ2h0JwoJCXwgJ0xvd2VyUmlnaHQnCgkJfCAnT3V0d2FyZCcKCQl8ICdJbndhcmQnCgkJfCAnT3V0T3JJbic7CmBgYA==
+# TPCB\_FanoutType type
+
+扇出方式
+
+## Signature
+
+```typescript
+type TPCB_FanoutType
+	= | 'BGA'
+		| 'ViaInPad'
+		| 'Top'
+		| 'Bottom'
+		| 'Left'
+		| 'Right'
+		| 'UpperLeft'
+		| 'LowerLeft'
+		| 'UpperRight'
+		| 'LowerRight'
+		| 'Outward'
+		| 'Inward'
+		| 'OutOrIn';
+```

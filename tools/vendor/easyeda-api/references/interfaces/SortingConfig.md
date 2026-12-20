@@ -1,1 +1,169 @@
-IyBTb3J0aW5nQ29uZmlnIGludGVyZmFjZQoK5o6S5bqP6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFNvcnRpbmdDb25maWcKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RlZmF1bHRTdGF0ZT9dKC4vU29ydGluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbU29ydFN0YXRlXSguL1NvcnRTdGF0ZS5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmdnuWPl+aOp++8muWIneWni+aOkuW6j+eKtuaAgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW211bHRpcGxlP10oLi9Tb3J0aW5nQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuaUr+aMgeWkmuWIl+aOkuW6j++8jOm7mOiupCBmYWxzZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9Tb3J0aW5nQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihzdGF0ZTogW1NvcnRTdGF0ZV0oLi9Tb3J0U3RhdGUubWQpPCEtLSAtLT5cW1xdKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjpLluo/lj5jmm7TpgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW1vdGU/XSguL1NvcnRpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L+c56uv5o6S5bqP77yadHJ1ZSDml7bku4Xop6blj5Egb25DaGFuZ2XvvIzkuI3mnKzlnLDmjpLluo/vvIzpu5jorqQgZmFsc2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGF0ZT9dKC4vU29ydGluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbU29ydFN0YXRlXSguL1NvcnRTdGF0ZS5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPl+aOp++8muWklumDqOe7tOaKpOeahOaOkuW6j+eKtuaAgQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZWZhdWx0c3RhdGUKCiMgU29ydGluZ0NvbmZpZy5kZWZhdWx0U3RhdGUgcHJvcGVydHkKCumdnuWPl+aOp++8muWIneWni+aOkuW6j+eKtuaAgQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlZmF1bHRTdGF0ZT86IFNvcnRTdGF0ZVtdOwpgYGAKCiMjIyBtdWx0aXBsZQoKIyBTb3J0aW5nQ29uZmlnLm11bHRpcGxlIHByb3BlcnR5CgrmmK/lkKbmlK/mjIHlpJrliJfmjpLluo/vvIzpu5jorqQgZmFsc2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptdWx0aXBsZT86IGJvb2xlYW47CmBgYAoKIyMjIG9uY2hhbmdlCgojIFNvcnRpbmdDb25maWcub25DaGFuZ2UgcHJvcGVydHkKCuaOkuW6j+WPmOabtOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHN0YXRlOiBTb3J0U3RhdGVbXSkgPT4gdm9pZDsKYGBgCgojIyMgcmVtb3RlCgojIFNvcnRpbmdDb25maWcucmVtb3RlIHByb3BlcnR5Cgrov5znq6/mjpLluo/vvJp0cnVlIOaXtuS7heinpuWPkSBvbkNoYW5nZe+8jOS4jeacrOWcsOaOkuW6j++8jOm7mOiupCBmYWxzZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbW90ZT86IGJvb2xlYW47CmBgYAoKIyMjIHN0YXRlCgojIFNvcnRpbmdDb25maWcuc3RhdGUgcHJvcGVydHkKCuWPl+aOp++8muWklumDqOe7tOaKpOeahOaOkuW6j+eKtuaAgQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXRlPzogU29ydFN0YXRlW107CmBgYAo=
+# SortingConfig interface
+
+排序配置
+
+## Signature
+
+```typescript
+interface SortingConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[defaultState?](./SortingConfig.md)
+
+</td><td>
+
+</td><td>
+
+[SortState](./SortState.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ 非受控：初始排序状态
+
+</td></tr>
+<tr><td>
+
+[multiple?](./SortingConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否支持多列排序，默认 false
+
+</td></tr>
+<tr><td>
+
+[onChange?](./SortingConfig.md)
+
+</td><td>
+
+</td><td>
+
+(state: [SortState](./SortState.md)<!-- -->\[\]) =&gt; void
+
+</td><td>
+
+_(Optional)_ 排序变更通知
+
+</td></tr>
+<tr><td>
+
+[remote?](./SortingConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 远端排序：true 时仅触发 onChange，不本地排序，默认 false
+
+</td></tr>
+<tr><td>
+
+[state?](./SortingConfig.md)
+
+</td><td>
+
+</td><td>
+
+[SortState](./SortState.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ 受控：外部维护的排序状态
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### defaultstate
+
+# SortingConfig.defaultState property
+
+非受控：初始排序状态
+
+## Signature
+
+```typescript
+defaultState?: SortState[];
+```
+
+### multiple
+
+# SortingConfig.multiple property
+
+是否支持多列排序，默认 false
+
+## Signature
+
+```typescript
+multiple?: boolean;
+```
+
+### onchange
+
+# SortingConfig.onChange property
+
+排序变更通知
+
+## Signature
+
+```typescript
+onChange?: (state: SortState[]) => void;
+```
+
+### remote
+
+# SortingConfig.remote property
+
+远端排序：true 时仅触发 onChange，不本地排序，默认 false
+
+## Signature
+
+```typescript
+remote?: boolean;
+```
+
+### state
+
+# SortingConfig.state property
+
+受控：外部维护的排序状态
+
+## Signature
+
+```typescript
+state?: SortState[];
+```

@@ -1,1 +1,33 @@
-IyBFU25hcFNjb3BlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5ZC46ZmE6IyD5Zu0CgpQQ0IgLyDlsIHoo4XnlLvluIPnmoTjgIzlr7nosaHlkLjpmYTojIPlm7TjgI3vvIzooqsgW1RQcmVmZXJlbmNlXSguLi9QQ0IvcHJlZmVyZW5jZS5tZCkg55qEIGBzbmFwU2NvcGVgIOWtl+auteS9v+eUqCDigJTigJQK5Yaz5a6a6byg5qCH5ZC46ZmE5pe2KirlnKjlk6rkupvlsYLkuIrmib7lkLjpmYTnm67moIcqKuOAggoK4pqg77iPICoq55uY5LiK5YaZ55qE5bCx5piv5oiQ5ZGY5YC85pys6LqrKirvvIhgIkFMTF9MQVlFUlMiYCAvIGAiQ1VSUkVOVF9MQVlFUiJg77yJ77yMKirkuI3mmK/mlbDlrZfnvJblj7cqKiDigJTigJQK55Sf5oiQ5pWw5o2u5pe25Yir5YaZ5oiQIGAiMCJgIC8gYCIxImDjgIIKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYEFMTF9MQVlFUlNgIHwgc3RyaW5nIHwg5omA5pyJ5bGC77ya5Lu75oSP5Y+v6KeB5bGC5LiK55qE5a+56LGh6YO95Y+v5L2c5Li65ZC46ZmE55uu5qCHIHwKfCBgQ1VSUkVOVF9MQVlFUmAgfCBzdHJpbmcgfCDku4XlvZPliY3mv4DmtLvlsYLvvJrlj6rlkLjpmYTlvZPliY3mv4DmtLvlsYLkuIrnmoTlr7nosaEgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2Utc25hcC1zY29wZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2Utc25hcC1zY29wZS5tZCkKCg==
+# ESnapScope
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+吸附范围
+
+PCB / 封装画布的「对象吸附范围」，被 [TPreference](../PCB/preference.md) 的 `snapScope` 字段使用 ——
+决定鼠标吸附时**在哪些层上找吸附目标**。
+
+⚠️ **盘上写的就是成员值本身**（`"ALL_LAYERS"` / `"CURRENT_LAYER"`），**不是数字编号** ——
+生成数据时别写成 `"0"` / `"1"`。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `ALL_LAYERS` | string | 所有层：任意可见层上的对象都可作为吸附目标 |
+| `CURRENT_LAYER` | string | 仅当前激活层：只吸附当前激活层上的对象 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-snap-scope.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-snap-scope.md)
+

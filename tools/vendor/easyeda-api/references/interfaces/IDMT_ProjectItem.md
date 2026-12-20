@@ -1,1 +1,180 @@
-IyBJRE1UXF9Qcm9qZWN0SXRlbSBpbnRlcmZhY2UKClByb2plY3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Qcm9qZWN0SXRlbSBleHRlbmRzIElETVRfQnJpZWZQcm9qZWN0SXRlbQpgYGAKKipFeHRlbmRzOioqIFtJRE1UXF9CcmllZlByb2plY3RJdGVtXSguL0lETVRfQnJpZWZQcm9qZWN0SXRlbS5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sbGFib3JhdGlvbk1vZGU/XSguL0lETVRfUHJvamVjdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VETVRcX1Byb2plY3RDb2xsYWJvcmF0aW9uTW9kZV0oLi4vZW51bXMvRURNVF9Qcm9qZWN0Q29sbGFib3JhdGlvbk1vZGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQcm9qZWN0IGNvbGxhYm9yYXRpb24gbW9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RhdGFdKC4vSURNVF9Qcm9qZWN0SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSURNVFxfQm9hcmRJdGVtXSguL0lETVRfQm9hcmRJdGVtLm1kKSBcfCBbSURNVFxfU2NoZW1hdGljSXRlbV0oLi9JRE1UX1NjaGVtYXRpY0l0ZW0ubWQpIFx8IFtJRE1UXF9QY2JJdGVtXSguL0lETVRfUGNiSXRlbS5tZCkgXHwgW0lETVRcX1BhbmVsSXRlbV0oLi9JRE1UX1BhbmVsSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKUHJvamVjdCBpbiBkb2N1bWVudCBkYXRhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lETVRfUHJvamVjdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xhc3RNb2RpZmllZEF0P10oLi9JRE1UX1Byb2plY3RJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bel56iL5pyA5ZCO5L+u5pS55pe26Ze0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JRE1UX1Byb2plY3RJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcm9qZWN0IGxpbmsgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2xsYWJvcmF0aW9ubW9kZQoKIyBJRE1UXF9Qcm9qZWN0SXRlbS5jb2xsYWJvcmF0aW9uTW9kZSBwcm9wZXJ0eQoKUHJvamVjdCBjb2xsYWJvcmF0aW9uIG1vZGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xsYWJvcmF0aW9uTW9kZT86IEVETVRfUHJvamVjdENvbGxhYm9yYXRpb25Nb2RlOwpgYGAKCiMjIyBkYXRhCgojIElETVRcX1Byb2plY3RJdGVtLmRhdGEgcHJvcGVydHkKClByb2plY3QgaW4gZG9jdW1lbnQgZGF0YQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRhdGE6IEFycmF5PElETVRfQm9hcmRJdGVtIHwgSURNVF9TY2hlbWF0aWNJdGVtIHwgSURNVF9QY2JJdGVtIHwgSURNVF9QYW5lbEl0ZW0+OwpgYGAKCiMjIyBkZXNjcmlwdGlvbgoKIyBJRE1UXF9Qcm9qZWN0SXRlbS5kZXNjcmlwdGlvbiBwcm9wZXJ0eQoKRGVzY3JpcHRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjcmlwdGlvbj86IHN0cmluZzsKYGBgCgojIyMgbGFzdG1vZGlmaWVkYXQKCiMgSURNVFxfUHJvamVjdEl0ZW0ubGFzdE1vZGlmaWVkQXQgcHJvcGVydHkKCuW3peeoi+acgOWQjuS/ruaUueaXtumXtAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmxhc3RNb2RpZmllZEF0Pzogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCklTTyA4NjAxIOagvOW8j+Wtl+espuS4su+8jOWmgiBgMjAyNi0xMS0yMFQxMzo1MToyMC4xNTdaYAoKXCpcKuS4jeWQjOi/kOihjOeOr+Wig+eahOivreS5ieacieWMuuWIq1wqXCrvvJoKCi0gXCpcKuWcqOe6vyAvIOengeacieWMlumDqOe9slwqXCrvvJrlj5bmnI3liqHnq6/orrDlvZXnmoTlt6XnqIvmm7TmlrDml7bpl7TvvIzmmK/lt6XnqIvlhoXlrrnnnJ/lrp7lj5HnlJ/lj5jmm7TnmoTml7bpl7QgLSBcKlwq5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/XCpcKu+8muacrOWcsOW3peeoi+aWh+S7tuayoeacieWPr+eUqOeahOWPmOabtOaXtumXtOaIs++8jOacrOWtl+autei/lOWbnuivpeW3peeoi+eahFwqXCrmnIDlkI7miZPlvIDml7bpl7RcKlwq44CCIOaJk+W8gOW3peeoi+S9huS4jeWBmuS7u+S9leS/ruaUue+8jOacrOWtl+auteWQjOagt+S8muabtOaWsAoK5pys5a2X5q6155qE6K+t5LmJ5Y+W5Yaz5LqO6L+Q6KGM546v5aKD77ya5Zyo57q/IC8g56eB5pyJ5YyW6YOo572y5LiL5piv5pyN5Yqh56uv6K6w5b2V55qE5pu05paw5pe26Ze077yM5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/546v5aKD5LiL5piv5pyA5ZCO5omT5byA5pe26Ze077yMIOi3qOeOr+Wig+ebtOaOpeavlOi+g+acrOWtl+auteayoeacieaEj+S5iQoKIyMjIG5hbWUKCiMgSURNVFxfUHJvamVjdEl0ZW0ubmFtZSBwcm9wZXJ0eQoKUHJvamVjdCBsaW5rIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_ProjectItem interface
+
+Project property
+
+## Signature
+
+```typescript
+interface IDMT_ProjectItem extends IDMT_BriefProjectItem
+```
+**Extends:** [IDMT\_BriefProjectItem](./IDMT_BriefProjectItem.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[collaborationMode?](./IDMT_ProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+[EDMT\_ProjectCollaborationMode](../enums/EDMT_ProjectCollaborationMode.md)
+
+</td><td>
+
+_(Optional)_ Project collaboration mode
+
+</td></tr>
+<tr><td>
+
+[data](./IDMT_ProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_BoardItem](./IDMT_BoardItem.md) \| [IDMT\_SchematicItem](./IDMT_SchematicItem.md) \| [IDMT\_PcbItem](./IDMT_PcbItem.md) \| [IDMT\_PanelItem](./IDMT_PanelItem.md)<!-- -->&gt;
+
+</td><td>
+
+Project in document data
+
+</td></tr>
+<tr><td>
+
+[description?](./IDMT_ProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[lastModifiedAt?](./IDMT_ProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 工程最后修改时间
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_ProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Project link name
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### collaborationmode
+
+# IDMT\_ProjectItem.collaborationMode property
+
+Project collaboration mode
+
+## Signature
+
+```typescript
+collaborationMode?: EDMT_ProjectCollaborationMode;
+```
+
+### data
+
+# IDMT\_ProjectItem.data property
+
+Project in document data
+
+## Signature
+
+```typescript
+data: Array<IDMT_BoardItem | IDMT_SchematicItem | IDMT_PcbItem | IDMT_PanelItem>;
+```
+
+### description
+
+# IDMT\_ProjectItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### lastmodifiedat
+
+# IDMT\_ProjectItem.lastModifiedAt property
+
+工程最后修改时间
+
+## Signature
+
+```typescript
+lastModifiedAt?: string;
+```
+
+## Remarks
+
+ISO 8601 格式字符串，如 `2026-11-20T13:51:20.157Z`
+
+\*\*不同运行环境的语义有区别\*\*：
+
+- \*\*在线 / 私有化部署\*\*：取服务端记录的工程更新时间，是工程内容真实发生变更的时间 - \*\*客户端半离线 / 全离线\*\*：本地工程文件没有可用的变更时间戳，本字段返回该工程的\*\*最后打开时间\*\*。 打开工程但不做任何修改，本字段同样会更新
+
+本字段的语义取决于运行环境：在线 / 私有化部署下是服务端记录的更新时间，客户端半离线 / 全离线环境下是最后打开时间， 跨环境直接比较本字段没有意义
+
+### name
+
+# IDMT\_ProjectItem.name property
+
+Project link name
+
+## Signature
+
+```typescript
+name: string;
+```

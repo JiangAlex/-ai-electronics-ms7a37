@@ -1,1 +1,94 @@
-IyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaE9wdGlvbnMgaW50ZXJmYWNlCgrmibnph4/mkJzntKLnmoTlhaXlj4IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9EZXZpY2VCYXRjaFNlYXJjaE9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3F1ZXJpZXNdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0RldmljZUJhdGNoU2VhcmNoUXVlcnldKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaFF1ZXJ5Lm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrmkJzntKLor43liJfooajvvIzmnIDlpJogMTAwIOS4qu+8m+i2heWHuumDqOWIhuS8muiiq+aIquaWrQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VpZD9dKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlupPmnaXmupAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcXVlcmllcwoKIyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaE9wdGlvbnMucXVlcmllcyBwcm9wZXJ0eQoK5pCc57Si6K+N5YiX6KGo77yM5pyA5aSaIDEwMCDkuKrvvJvotoXlh7rpg6jliIbkvJrooqvmiKrmlq0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApxdWVyaWVzOiBBcnJheTxJTElCX0RldmljZUJhdGNoU2VhcmNoUXVlcnk+OwpgYGAKCiMjIyB1aWQKCiMgSUxJQlxfRGV2aWNlQmF0Y2hTZWFyY2hPcHRpb25zLnVpZCBwcm9wZXJ0eQoK5bqT5p2l5rqQCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdWlkPzogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuWPluWAvOS4uiBgbGNzY2Ag57O757uf5bqT44CBYG1pbmVgIOaIkeeahOS4quS6uuW6k+OAgWB1c2VyYCDmiYDmnInpnZ7ns7vnu5/lupPvvIzmiJbmjIflrpogb3duZXIgVVVJRO+8m+S4jeS8oOaXtuS4uuezu+e7n+W6kwoK5Yy/5ZCN6LCD55So5pe25LuFIGBsY3NjYCDlj6/nlKjvvIzlhbbkvZnlj5blgLzov5Tlm57nqbrnu5PmnpzogIzkuI3mmK/mipvplJkK
+# ILIB\_DeviceBatchSearchOptions interface
+
+批量搜索的入参
+
+## Signature
+
+```typescript
+interface ILIB_DeviceBatchSearchOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[queries](./ILIB_DeviceBatchSearchOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceBatchSearchQuery](./ILIB_DeviceBatchSearchQuery.md)<!-- -->&gt;
+
+</td><td>
+
+搜索词列表，最多 100 个；超出部分会被截断
+
+</td></tr>
+<tr><td>
+
+[uid?](./ILIB_DeviceBatchSearchOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 库来源
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### queries
+
+# ILIB\_DeviceBatchSearchOptions.queries property
+
+搜索词列表，最多 100 个；超出部分会被截断
+
+## Signature
+
+```typescript
+queries: Array<ILIB_DeviceBatchSearchQuery>;
+```
+
+### uid
+
+# ILIB\_DeviceBatchSearchOptions.uid property
+
+库来源
+
+## Signature
+
+```typescript
+uid?: string;
+```
+
+## Remarks
+
+取值为 `lcsc` 系统库、`mine` 我的个人库、`user` 所有非系统库，或指定 owner UUID；不传时为系统库
+
+匿名调用时仅 `lcsc` 可用，其余取值返回空结果而不是抛错

@@ -1,1 +1,200 @@
-IyBJUENCXF9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9ucyBpbnRlcmZhY2UKCuWFiei/vea4suafk+mFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5ZCE5a2X5q615Y+v6YCJ77yM5oyJ5a2X5q616YOo5YiG5pu05paw55Sf5pWICgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JhY2tncm91bmQ/XSguL0lQQ0JfUmF5VHJhY2VyUmVuZGVyQ29uZmlndXJhdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX1JheVRyYWNlckJhY2tncm91bmRDb25maWddKC4vSVBDQl9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6IOM5pmv6YWN572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmlsZT9dKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpGaWxlCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpmYTliqDotYTmupDmlofku7bvvIjog4zmma8gSERSIC8g5riy5p+T5ZmoIExVVO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpZ2h0P10oLi9JUENCX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIFtJUENCXF9SYXlUcmFjZXJMaWdodENvbmZpZ10oLi9JUENCX1JheVRyYWNlckxpZ2h0Q29uZmlnLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWJ5rqQ6YWN572u77yM5oyJ5YWJ5rqQ5ZCN57Si5byVCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF0ZXJpYWxDb25maWc/XSguL0lQQ0JfUmF5VHJhY2VyUmVuZGVyQ29uZmlndXJhdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX1JheVRyYWNlck1hdGVyaWFsQ29uZmlnXSguL0lQQ0JfUmF5VHJhY2VyTWF0ZXJpYWxDb25maWcubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpgInkuK3mnZDotKjphY3nva4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JNYXRlcmlhbENvbmZpZz9dKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWddKC4vSVBDQl9SYXlUcmFjZXJQY2JNYXRlcmlhbENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBDQiDmnZDotKjphY3nva4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW5kZXJlcj9dKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUmF5VHJhY2VyUmVuZGVyZXJDb25maWddKC4vSVBDQl9SYXlUcmFjZXJSZW5kZXJlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOa4suafk+WZqOmFjee9rgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBiYWNrZ3JvdW5kCgojIElQQ0JcX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zLmJhY2tncm91bmQgcHJvcGVydHkKCuiDjOaZr+mFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJhY2tncm91bmQ/OiBJUENCX1JheVRyYWNlckJhY2tncm91bmRDb25maWc7CmBgYAoKIyMjIGZpbGUKCiMgSVBDQlxfUmF5VHJhY2VyUmVuZGVyQ29uZmlndXJhdGlvbnMuZmlsZSBwcm9wZXJ0eQoK6ZmE5Yqg6LWE5rqQ5paH5Lu277yI6IOM5pmvIEhEUiAvIOa4suafk+WZqCBMVVTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxlPzogRmlsZTsKYGBgCgojIyMgbGlnaHQKCiMgSVBDQlxfUmF5VHJhY2VyUmVuZGVyQ29uZmlndXJhdGlvbnMubGlnaHQgcHJvcGVydHkKCuWFiea6kOmFjee9ru+8jOaMieWFiea6kOWQjee0ouW8lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpZ2h0PzogUmVjb3JkPHN0cmluZywgSVBDQl9SYXlUcmFjZXJMaWdodENvbmZpZz47CmBgYAoKIyMjIG1hdGVyaWFsY29uZmlnCgojIElQQ0JcX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zLm1hdGVyaWFsQ29uZmlnIHByb3BlcnR5CgrpgInkuK3mnZDotKjphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXRlcmlhbENvbmZpZz86IElQQ0JfUmF5VHJhY2VyTWF0ZXJpYWxDb25maWc7CmBgYAoKIyMjIHBjYm1hdGVyaWFsY29uZmlnCgojIElQQ0JcX1JheVRyYWNlclJlbmRlckNvbmZpZ3VyYXRpb25zLnBjYk1hdGVyaWFsQ29uZmlnIHByb3BlcnR5CgpQQ0Ig5p2Q6LSo6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiTWF0ZXJpYWxDb25maWc/OiBJUENCX1JheVRyYWNlclBjYk1hdGVyaWFsQ29uZmlnOwpgYGAKCiMjIyByZW5kZXJlcgoKIyBJUENCXF9SYXlUcmFjZXJSZW5kZXJDb25maWd1cmF0aW9ucy5yZW5kZXJlciBwcm9wZXJ0eQoK5riy5p+T5Zmo6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVuZGVyZXI/OiBJUENCX1JheVRyYWNlclJlbmRlcmVyQ29uZmlnOwpgYGAK
+# IPCB\_RayTracerRenderConfigurations interface
+
+光追渲染配置
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerRenderConfigurations
+```
+
+## Remarks
+
+各字段可选，按字段部分更新生效
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[background?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_RayTracerBackgroundConfig](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+_(Optional)_ 背景配置
+
+</td></tr>
+<tr><td>
+
+[file?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+_(Optional)_ 附加资源文件（背景 HDR / 渲染器 LUT）
+
+</td></tr>
+<tr><td>
+
+[light?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, [IPCB\_RayTracerLightConfig](./IPCB_RayTracerLightConfig.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 光源配置，按光源名索引
+
+</td></tr>
+<tr><td>
+
+[materialConfig?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_RayTracerMaterialConfig](./IPCB_RayTracerMaterialConfig.md)
+
+</td><td>
+
+_(Optional)_ 选中材质配置
+
+</td></tr>
+<tr><td>
+
+[pcbMaterialConfig?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_RayTracerPcbMaterialConfig](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+_(Optional)_ PCB 材质配置
+
+</td></tr>
+<tr><td>
+
+[renderer?](./IPCB_RayTracerRenderConfigurations.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_RayTracerRendererConfig](./IPCB_RayTracerRendererConfig.md)
+
+</td><td>
+
+_(Optional)_ 渲染器配置
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### background
+
+# IPCB\_RayTracerRenderConfigurations.background property
+
+背景配置
+
+## Signature
+
+```typescript
+background?: IPCB_RayTracerBackgroundConfig;
+```
+
+### file
+
+# IPCB\_RayTracerRenderConfigurations.file property
+
+附加资源文件（背景 HDR / 渲染器 LUT）
+
+## Signature
+
+```typescript
+file?: File;
+```
+
+### light
+
+# IPCB\_RayTracerRenderConfigurations.light property
+
+光源配置，按光源名索引
+
+## Signature
+
+```typescript
+light?: Record<string, IPCB_RayTracerLightConfig>;
+```
+
+### materialconfig
+
+# IPCB\_RayTracerRenderConfigurations.materialConfig property
+
+选中材质配置
+
+## Signature
+
+```typescript
+materialConfig?: IPCB_RayTracerMaterialConfig;
+```
+
+### pcbmaterialconfig
+
+# IPCB\_RayTracerRenderConfigurations.pcbMaterialConfig property
+
+PCB 材质配置
+
+## Signature
+
+```typescript
+pcbMaterialConfig?: IPCB_RayTracerPcbMaterialConfig;
+```
+
+### renderer
+
+# IPCB\_RayTracerRenderConfigurations.renderer property
+
+渲染器配置
+
+## Signature
+
+```typescript
+renderer?: IPCB_RayTracerRendererConfig;
+```

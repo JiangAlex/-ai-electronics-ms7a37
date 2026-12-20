@@ -1,1 +1,65 @@
-IyBFUENCXF9QYW5lbGl6ZUNvbm5lY3RUeXBlIGVudW0KCuaLvOadv+i/nuaOpeexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBDQl9QYW5lbGl6ZUNvbm5lY3RUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpTVEFNUFxfSE9MRQoKPC90ZD48dGQ+CgpgJ3N0YW1wSG9sZSdgCgo8L3RkPjx0ZD4KCumCruelqOWtlAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKVlxfQ1VUCgo8L3RkPjx0ZD4KCmAndkN1dCdgCgo8L3RkPjx0ZD4KClYg5YmyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpWXF9DVVRcX0FORFxfU1RBTVBcX0hPTEUKCjwvdGQ+PHRkPgoKYCd2Q3V0QW5kU3RhbXBIb2xlJ2AKCjwvdGQ+PHRkPgoKViDlibIgKyDpgq7npajlrZTvvJrkuIDkuKrmlrnlkJHkvb/nlKggViDlibLvvIzlj6bkuIDmlrnlkJHkvb/nlKjpgq7npajlrZQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_PanelizeConnectType enum
+
+拼板连接类型
+
+## Signature
+
+```typescript
+enum EPCB_PanelizeConnectType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+STAMP\_HOLE
+
+</td><td>
+
+`'stampHole'`
+
+</td><td>
+
+邮票孔
+
+</td></tr>
+<tr><td>
+
+V\_CUT
+
+</td><td>
+
+`'vCut'`
+
+</td><td>
+
+V 割
+
+</td></tr>
+<tr><td>
+
+V\_CUT\_AND\_STAMP\_HOLE
+
+</td><td>
+
+`'vCutAndStampHole'`
+
+</td><td>
+
+V 割 + 邮票孔：一个方向使用 V 割，另一方向使用邮票孔
+
+</td></tr>
+</tbody></table>

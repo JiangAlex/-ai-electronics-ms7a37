@@ -1,1 +1,68 @@
-aW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0pKQpmcm9tIGdyYWRpbmcgaW1wb3J0IChleHRyYWN0X2Nob2ljZSwgZXh0cmFjdF9udW1iZXIsIGdyYWRlLCBsYXN0X2JveGVkLCBtYXRoX29rLCAgIyBub3FhOiBFNDAyCiAgICAgICAgICAgICAgICAgICAgIG51bWVyaWNfb2ssIHN0cmlwX3RoaW5rKQoKCmRlZiB0ZXN0X2Fuc3dlcl9maWVsZF93aW5zX292ZXJfb3RoZXJfbnVtYmVycygpOgogICAgYXNzZXJ0IGV4dHJhY3RfbnVtYmVyKCLlip/njocgPSAxLjcgViDDlyAyMCBtQVxuQU5TV0VSOiAzNCIpID09IDM0LjAKCgpkZWYgdGVzdF9hbnN3ZXJfZmllbGRfd2l0aF91bml0X2FuZF9tYXJrZG93bigpOgogICAgYXNzZXJ0IGV4dHJhY3RfbnVtYmVyKCIuLi5cbioqQU5TV0VSOiAwLjQxNyBWKioiKSA9PSAwLjQxNwoKCmRlZiB0ZXN0X2ZhbGxiYWNrX2xhc3RfbnVtYmVyKCk6CiAgICBhc3NlcnQgZXh0cmFjdF9udW1iZXIoInNvIHRoZSB0b3RhbCBpcyAxLDI1MCBkb2xsYXJzIikgPT0gMTI1MC4wCgoKZGVmIHRlc3RfdGhpbmtfYmxvY2tfaWdub3JlZCgpOgogICAgYXNzZXJ0IGV4dHJhY3RfbnVtYmVyKCI8dGhpbms+bWF5YmUgOTk8L3RoaW5rPkFOU1dFUjogMTAiKSA9PSAxMC4wCiAgICBhc3NlcnQgc3RyaXBfdGhpbmsoImFiYzwvdGhpbms+IGZpbmFsIikgPT0gImZpbmFsIgoKCmRlZiB0ZXN0X251bWVyaWNfdG9sZXJhbmNlKCk6CiAgICBhc3NlcnQgbnVtZXJpY19vaygxOTkuMSwgMTk5LCAwLjA1KQogICAgYXNzZXJ0IG51bWVyaWNfb2soMjA4LjksIDE5OSwgMC4wNSkKICAgIGFzc2VydCBub3QgbnVtZXJpY19vaygyMDkuMCwgMTk5LCAwLjA1KQogICAgYXNzZXJ0IG5vdCBudW1lcmljX29rKE5vbmUsIDEsIDAuMDUpCgoKZGVmIHRlc3RfY2hvaWNlKCk6CiAgICBhc3NlcnQgZXh0cmFjdF9jaG9pY2UoIueQhueUsS4uLlxuQU5TV0VSOiBCIikgPT0gIkIiCiAgICBhc3NlcnQgZXh0cmFjdF9jaG9pY2UoIkkgcGljayBvcHRpb24gQy5cbkFOU1dFUjogKGMpIikgPT0gIkMiCiAgICBhc3NlcnQgZXh0cmFjdF9jaG9pY2UoIlRoZSBhbnN3ZXIgaXMgXFxib3hlZHtEfSIpID09ICJEIgoKCmRlZiB0ZXN0X2JveGVkX25lc3RlZCgpOgogICAgYXNzZXJ0IGxhc3RfYm94ZWQociJ4IFxib3hlZHtcZnJhY3sxfXsyfX0geSIpID09IHIiXGZyYWN7MX17Mn0iCiAgICBhc3NlcnQgbGFzdF9ib3hlZCgibm9uZSIpIGlzIE5vbmUKCgpkZWYgdGVzdF9tYXRoX25vcm1hbGl6YXRpb24oKToKICAgIGFzc2VydCBtYXRoX29rKHIiXGJveGVke1xkZnJhY3sxfXsyfX0iLCByIlxmcmFjMTIiKVswXQogICAgYXNzZXJ0IG1hdGhfb2sociJcYm94ZWR7MC41fSIsIHIiXGZyYWN7MX17Mn0iKVswXQogICAgYXNzZXJ0IG1hdGhfb2sociJcYm94ZWR7NyBccGl9IiwgciI3XHBpIilbMF0KICAgIGFzc2VydCBtYXRoX29rKHIiXGJveGVke3ggPSAtNX0iLCAiLTUiKVswXQogICAgYXNzZXJ0IG1hdGhfb2sociJcYm94ZWR7OTBeXGNpcmN9IiwgIjkwIilbMF0KICAgIGFzc2VydCBub3QgbWF0aF9vayhyIlxib3hlZHs2KzVpfSIsICI2IC0gNWkiKVswXQogICAgYXNzZXJ0IG5vdCBtYXRoX29rKCJubyBib3ggaGVyZSIsICI1IilbMF0KICAgICMgb3JkaW5hbCAvIHRyYWlsaW5nIHdvcmRzLCB1bm9yZGVyZWQgc29sdXRpb24gbGlzdHMKICAgIGFzc2VydCBtYXRoX29rKHIiXGJveGVkezEyXntcdGV4dHt0aH19IFx0ZXh0eyBncmFkZX19IiwgIjEyIilbMF0KICAgIGFzc2VydCBtYXRoX29rKHIiXGJveGVkezEyXntcdGV4dHt0aH19fSIsICIxMiIpWzBdCiAgICBhc3NlcnQgbWF0aF9vayhyIlxib3hlZHsxLCBcIC0yfSIsICItMiwxIilbMF0KICAgIGFzc2VydCBub3QgbWF0aF9vayhyIlxib3hlZHsxLCAyfSIsICItMiwxIilbMF0KICAgIGFzc2VydCBub3QgbWF0aF9vayhyIlxib3hlZHsyMjE2Xzh9IiwgIjI1MTZfOCIpWzBdCiAgICBhc3NlcnQgbWF0aF9vayhyIlxib3hlZHsyNTE2fSIsICIyNTE2XzgiKVswXQogICAgYXNzZXJ0IG1hdGhfb2sociJcYm94ZWR7MjUxNl97OH19IiwgIjI1MTZfOCIpWzBdCiAgICBhc3NlcnQgbm90IG1hdGhfb2sociJcYm94ZWR7MjIxNn0iLCAiMjUxNl84IilbMF0KICAgIGFzc2VydCBub3QgbWF0aF9vayhyIlxib3hlZHtcZnJhY3szXHNxcnR7M30gKyAyfXsyfX0iLCByIjErMlxzcXJ0ezN9IilbMF0KCgpkZWYgdGVzdF9ncmFkZV9kaXNwYXRjaCgpOgogICAgYXNzZXJ0IGdyYWRlKHsidHlwZSI6ICJnc204ayIsICJhbnN3ZXIiOiAiMTgifSwgIkFOU1dFUjogMTgiKVswXQogICAgYXNzZXJ0IG5vdCBncmFkZSh7InR5cGUiOiAiZ3NtOGsiLCAiYW5zd2VyIjogIjE4In0sICJBTlNXRVI6IDE4LjUiKVswXQogICAgYXNzZXJ0IGdyYWRlKHsidHlwZSI6ICJudW1lcmljIiwgImFuc3dlciI6IDE0LjcsICJ0b2wiOiAwLjA1fSwgIkFOU1dFUjogMTQuNzEiKVswXQogICAgYXNzZXJ0IGdyYWRlKHsidHlwZSI6ICJjaG9pY2UiLCAiYW5zd2VyIjogIkIifSwgIkFOU1dFUjogQiIpWzBdCg==
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from grading import (extract_choice, extract_number, grade, last_boxed, math_ok,  # noqa: E402
+                     numeric_ok, strip_think)
+
+
+def test_answer_field_wins_over_other_numbers():
+    assert extract_number("功率 = 1.7 V × 20 mA\nANSWER: 34") == 34.0
+
+
+def test_answer_field_with_unit_and_markdown():
+    assert extract_number("...\n**ANSWER: 0.417 V**") == 0.417
+
+
+def test_fallback_last_number():
+    assert extract_number("so the total is 1,250 dollars") == 1250.0
+
+
+def test_think_block_ignored():
+    assert extract_number("<think>maybe 99</think>ANSWER: 10") == 10.0
+    assert strip_think("abc</think> final") == "final"
+
+
+def test_numeric_tolerance():
+    assert numeric_ok(199.1, 199, 0.05)
+    assert numeric_ok(208.9, 199, 0.05)
+    assert not numeric_ok(209.0, 199, 0.05)
+    assert not numeric_ok(None, 1, 0.05)
+
+
+def test_choice():
+    assert extract_choice("理由...\nANSWER: B") == "B"
+    assert extract_choice("I pick option C.\nANSWER: (c)") == "C"
+    assert extract_choice("The answer is \\boxed{D}") == "D"
+
+
+def test_boxed_nested():
+    assert last_boxed(r"x \boxed{\frac{1}{2}} y") == r"\frac{1}{2}"
+    assert last_boxed("none") is None
+
+
+def test_math_normalization():
+    assert math_ok(r"\boxed{\dfrac{1}{2}}", r"\frac12")[0]
+    assert math_ok(r"\boxed{0.5}", r"\frac{1}{2}")[0]
+    assert math_ok(r"\boxed{7 \pi}", r"7\pi")[0]
+    assert math_ok(r"\boxed{x = -5}", "-5")[0]
+    assert math_ok(r"\boxed{90^\circ}", "90")[0]
+    assert not math_ok(r"\boxed{6+5i}", "6 - 5i")[0]
+    assert not math_ok("no box here", "5")[0]
+    # ordinal / trailing words, unordered solution lists
+    assert math_ok(r"\boxed{12^{\text{th}} \text{ grade}}", "12")[0]
+    assert math_ok(r"\boxed{12^{\text{th}}}", "12")[0]
+    assert math_ok(r"\boxed{1, \ -2}", "-2,1")[0]
+    assert not math_ok(r"\boxed{1, 2}", "-2,1")[0]
+    assert not math_ok(r"\boxed{2216_8}", "2516_8")[0]
+    assert math_ok(r"\boxed{2516}", "2516_8")[0]
+    assert math_ok(r"\boxed{2516_{8}}", "2516_8")[0]
+    assert not math_ok(r"\boxed{2216}", "2516_8")[0]
+    assert not math_ok(r"\boxed{\frac{3\sqrt{3} + 2}{2}}", r"1+2\sqrt{3}")[0]
+
+
+def test_grade_dispatch():
+    assert grade({"type": "gsm8k", "answer": "18"}, "ANSWER: 18")[0]
+    assert not grade({"type": "gsm8k", "answer": "18"}, "ANSWER: 18.5")[0]
+    assert grade({"type": "numeric", "answer": 14.7, "tol": 0.05}, "ANSWER: 14.71")[0]
+    assert grade({"type": "choice", "answer": "B"}, "ANSWER: B")[0]

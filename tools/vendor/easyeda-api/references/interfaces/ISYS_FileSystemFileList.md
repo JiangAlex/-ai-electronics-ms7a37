@@ -1,1 +1,169 @@
-IyBJU1lTXF9GaWxlU3lzdGVtRmlsZUxpc3QgaW50ZXJmYWNlCgpGaWxlIHN5c3RlbSBmaWxlIHBhdGgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19GaWxlU3lzdGVtRmlsZUxpc3QKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Z1bGxQYXRoXSguL0lTWVNfRmlsZVN5c3RlbUZpbGVMaXN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpGdWxsIHBhdGgsIGFuIGFic29sdXRlIHBhdGggaW5jbHVkaW5nIHRoZSBmaWxlIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0RpcmVjdG9yeV0oLi9JU1lTX0ZpbGVTeXN0ZW1GaWxlTGlzdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCldoZXRoZXIgaXQgaXMgYSBkaXJlY3RvcnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lTWVNfRmlsZVN5c3RlbUZpbGVMaXN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmlofku7blkI3vvIjliY3lkI7lnYfml6DmlpzmnaDvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWxhdGl2ZVBhdGg/XSguL0lTWVNfRmlsZVN5c3RlbUZpbGVMaXN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUmVsYXRpdmUgcGF0aCwgbm90IGluY2x1ZGluZyB0aGUgcGFzc2VkLWluIHBhdGggYW5kIGZpbGUgbmFtZSAod2hlbiBubyBwYXRoIGlzIHBhc3NlZCBpbiwgdGhlcmUgaXMgbm8gcmVsYXRpdmUgcGF0aCksIHdpdGggbm8gc2xhc2hlcyBhdCB0aGUgYmVnaW5uaW5nIG9yIGVuZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N1YkZpbGVzP10oLi9JU1lTX0ZpbGVTeXN0ZW1GaWxlTGlzdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNZU1xfRmlsZVN5c3RlbUZpbGVMaXN0XSguL0lTWVNfRmlsZVN5c3RlbUZpbGVMaXN0Lm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU3ViLWZpbGVzIG9mIHRoZSBkaXJlY3RvcnkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZnVsbHBhdGgKCiMgSVNZU1xfRmlsZVN5c3RlbUZpbGVMaXN0LmZ1bGxQYXRoIHByb3BlcnR5CgpGdWxsIHBhdGgsIGFuIGFic29sdXRlIHBhdGggaW5jbHVkaW5nIHRoZSBmaWxlIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdWxsUGF0aDogc3RyaW5nOwpgYGAKCiMjIyBpc2RpcmVjdG9yeQoKIyBJU1lTXF9GaWxlU3lzdGVtRmlsZUxpc3QuaXNEaXJlY3RvcnkgcHJvcGVydHkKCldoZXRoZXIgaXQgaXMgYSBkaXJlY3RvcnkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppc0RpcmVjdG9yeTogYm9vbGVhbjsKYGBgCgojIyMgbmFtZQoKIyBJU1lTXF9GaWxlU3lzdGVtRmlsZUxpc3QubmFtZSBwcm9wZXJ0eQoK5paH5Lu25ZCN77yI5YmN5ZCO5Z2H5peg5pac5p2g77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyByZWxhdGl2ZXBhdGgKCiMgSVNZU1xfRmlsZVN5c3RlbUZpbGVMaXN0LnJlbGF0aXZlUGF0aCBwcm9wZXJ0eQoKUmVsYXRpdmUgcGF0aCwgbm90IGluY2x1ZGluZyB0aGUgcGFzc2VkLWluIHBhdGggYW5kIGZpbGUgbmFtZSAod2hlbiBubyBwYXRoIGlzIHBhc3NlZCBpbiwgdGhlcmUgaXMgbm8gcmVsYXRpdmUgcGF0aCksIHdpdGggbm8gc2xhc2hlcyBhdCB0aGUgYmVnaW5uaW5nIG9yIGVuZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbGF0aXZlUGF0aD86IHN0cmluZzsKYGBgCgojIyMgc3ViZmlsZXMKCiMgSVNZU1xfRmlsZVN5c3RlbUZpbGVMaXN0LnN1YkZpbGVzIHByb3BlcnR5CgpTdWItZmlsZXMgb2YgdGhlIGRpcmVjdG9yeQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1YkZpbGVzPzogQXJyYXk8SVNZU19GaWxlU3lzdGVtRmlsZUxpc3Q+OwpgYGAK
+# ISYS\_FileSystemFileList interface
+
+File system file path
+
+## Signature
+
+```typescript
+interface ISYS_FileSystemFileList
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fullPath](./ISYS_FileSystemFileList.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Full path, an absolute path including the file name
+
+</td></tr>
+<tr><td>
+
+[isDirectory](./ISYS_FileSystemFileList.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether it is a directory
+
+</td></tr>
+<tr><td>
+
+[name](./ISYS_FileSystemFileList.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文件名（前后均无斜杠）
+
+</td></tr>
+<tr><td>
+
+[relativePath?](./ISYS_FileSystemFileList.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Relative path, not including the passed-in path and file name (when no path is passed in, there is no relative path), with no slashes at the beginning or end
+
+</td></tr>
+<tr><td>
+
+[subFiles?](./ISYS_FileSystemFileList.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_FileSystemFileList](./ISYS_FileSystemFileList.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Sub-files of the directory
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### fullpath
+
+# ISYS\_FileSystemFileList.fullPath property
+
+Full path, an absolute path including the file name
+
+## Signature
+
+```typescript
+fullPath: string;
+```
+
+### isdirectory
+
+# ISYS\_FileSystemFileList.isDirectory property
+
+Whether it is a directory
+
+## Signature
+
+```typescript
+isDirectory: boolean;
+```
+
+### name
+
+# ISYS\_FileSystemFileList.name property
+
+文件名（前后均无斜杠）
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### relativepath
+
+# ISYS\_FileSystemFileList.relativePath property
+
+Relative path, not including the passed-in path and file name (when no path is passed in, there is no relative path), with no slashes at the beginning or end
+
+## Signature
+
+```typescript
+relativePath?: string;
+```
+
+### subfiles
+
+# ISYS\_FileSystemFileList.subFiles property
+
+Sub-files of the directory
+
+## Signature
+
+```typescript
+subFiles?: Array<ISYS_FileSystemFileList>;
+```

@@ -1,1 +1,154 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRDb21tb25QYXJhbXMgaW50ZXJmYWNlCgrlsIHoo4XlkJHlr7znmoTlhazlhbHlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9Gb290cHJpbnRXaXphcmRDb21tb25QYXJhbXMKYGBgCgojIyBSZW1hcmtzCgrmiYDmnInlsLrlr7jnmoTljZXkvY3kuLrmr6vnsbPvvJvmnKrkvKDlhaXnmoTlrZfmrrXkvb/nlKjor6XlsIHoo4XlkJHlr7znsbvlnovnmoTpu5jorqTlgLwKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZm9vdHByaW50TmFtZT9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRDb21tb25QYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsIHoo4XlkI3np7DvvIzkvKDlhaXlkI7lhpnlhaXlsIHoo4XnmoQgYEZvb3RwcmludGAg5bGe5oCn77yM57y655yB5LiN5L+u5pS56K+l5bGe5oCnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9vdHByaW50T3JpZ2luP10oLi9JTElCX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkT3JpZ2luXSguLi9lbnVtcy9FTElCX0Zvb3RwcmludFdpemFyZE9yaWdpbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWwgeijheWOn+eCueS9jee9ru+8jOe8uuecgeS4uiBgRUxJQl9Gb290cHJpbnRXaXphcmRPcmlnaW4uUEFEU19DRU5URVJgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2VuZXJhdGUzRD9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRDb21tb25QYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Zyo55Sf5oiQ5bCB6KOF5ZCO55Sf5oiQIDNEIOaooeWei+W5tuWFs+iBlOWIsOWwgeijheWxnuaAp++8jOe8uuecgeS4uiBgZmFsc2VgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGVpZ2h0P10oLi9JTElCX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWZqOS7tumrmOW6pgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmb290cHJpbnRuYW1lCgojIElMSUJcX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5mb290cHJpbnROYW1lIHByb3BlcnR5CgrlsIHoo4XlkI3np7DvvIzkvKDlhaXlkI7lhpnlhaXlsIHoo4XnmoQgYEZvb3RwcmludGAg5bGe5oCn77yM57y655yB5LiN5L+u5pS56K+l5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50TmFtZT86IHN0cmluZzsKYGBgCgojIyMgZm9vdHByaW50b3JpZ2luCgojIElMSUJcX0Zvb3RwcmludFdpemFyZENvbW1vblBhcmFtcy5mb290cHJpbnRPcmlnaW4gcHJvcGVydHkKCuWwgeijheWOn+eCueS9jee9ru+8jOe8uuecgeS4uiBgRUxJQl9Gb290cHJpbnRXaXphcmRPcmlnaW4uUEFEU19DRU5URVJgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9vdHByaW50T3JpZ2luPzogRUxJQl9Gb290cHJpbnRXaXphcmRPcmlnaW47CmBgYAoKIyMjIGdlbmVyYXRlM2QKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zLmdlbmVyYXRlM0QgcHJvcGVydHkKCuaYr+WQpuWcqOeUn+aIkOWwgeijheWQjueUn+aIkCAzRCDmqKHlnovlubblhbPogZTliLDlsIHoo4XlsZ7mgKfvvIznvLrnnIHkuLogYGZhbHNlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdlbmVyYXRlM0Q/OiBib29sZWFuOwpgYGAKCiMjIFJlbWFya3MKClwqXCrpooTnlZnlrZfmrrXvvIzlvZPliY3niYjmnKzku4XpgI/kvKDjgIHkuI3kvJrnlJ/miJAgM0Qg5qih5Z6LXCpcKu+8iDNEIOaooeWei+WIm+W7uumcgOaMh+WumuW9kuWxnuW6k+S4juWIhuexu++8jOWwmuW+heivhOS8sO+8ie+8myDkvKAgYHRydWVgIOS4jeS8muiuqeS7u+S9lSAzRCDmqKHlnovlj4LmlbDnlJ/mlYgKCiMjIyBoZWlnaHQKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zLmhlaWdodCBwcm9wZXJ0eQoK5Zmo5Lu26auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0PzogbnVtYmVyOwpgYGAKCiMjIFJlbWFya3MKCjNEIOaooeWei+eahOS9k+mrmO+8m+WQjOaXtuWPguS4jiBgQ2hpcGAg5bCB6KOF54SK55uY6ZSh6IaP5aGr5YWF6YeP55qE6K6h566X77yM5LiOIGBnZW5lcmF0ZTNEYCDml6DlhbMK
+# ILIB\_FootprintWizardCommonParams interface
+
+封装向导的公共参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardCommonParams
+```
+
+## Remarks
+
+所有尺寸的单位为毫米；未传入的字段使用该封装向导类型的默认值
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprintName?](./ILIB_FootprintWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装名称，传入后写入封装的 `Footprint` 属性，缺省不修改该属性
+
+</td></tr>
+<tr><td>
+
+[footprintOrigin?](./ILIB_FootprintWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardOrigin](../enums/ELIB_FootprintWizardOrigin.md)
+
+</td><td>
+
+_(Optional)_ 封装原点位置，缺省为 `ELIB_FootprintWizardOrigin.PADS_CENTER`
+
+</td></tr>
+<tr><td>
+
+[generate3D?](./ILIB_FootprintWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否在生成封装后生成 3D 模型并关联到封装属性，缺省为 `false`
+
+</td></tr>
+<tr><td>
+
+[height?](./ILIB_FootprintWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 器件高度
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprintname
+
+# ILIB\_FootprintWizardCommonParams.footprintName property
+
+封装名称，传入后写入封装的 `Footprint` 属性，缺省不修改该属性
+
+## Signature
+
+```typescript
+footprintName?: string;
+```
+
+### footprintorigin
+
+# ILIB\_FootprintWizardCommonParams.footprintOrigin property
+
+封装原点位置，缺省为 `ELIB_FootprintWizardOrigin.PADS_CENTER`
+
+## Signature
+
+```typescript
+footprintOrigin?: ELIB_FootprintWizardOrigin;
+```
+
+### generate3d
+
+# ILIB\_FootprintWizardCommonParams.generate3D property
+
+是否在生成封装后生成 3D 模型并关联到封装属性，缺省为 `false`
+
+## Signature
+
+```typescript
+generate3D?: boolean;
+```
+
+## Remarks
+
+\*\*预留字段，当前版本仅透传、不会生成 3D 模型\*\*（3D 模型创建需指定归属库与分类，尚待评估）； 传 `true` 不会让任何 3D 模型参数生效
+
+### height
+
+# ILIB\_FootprintWizardCommonParams.height property
+
+器件高度
+
+## Signature
+
+```typescript
+height?: number;
+```
+
+## Remarks
+
+3D 模型的体高；同时参与 `Chip` 封装焊盘锡膏填充量的计算，与 `generate3D` 无关

@@ -1,1 +1,13 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJTUEVFRF9GSVJTVCIsCiAgICAiQ09NUExFVElPTl9GSVJTVCIKICBdLAogICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgIlNQRUVEX0ZJUlNUIjogIumAn+W6puS8mOWFiCIsCiAgICAiQ09NUExFVElPTl9GSVJTVCI6ICLlrozmiJDluqbkvJjlhYgiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi6Ieq5Yqo5biD57q/IC0g5pWI5p6c5LyY5YWI57qnIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "SPEED_FIRST",
+    "COMPLETION_FIRST"
+  ],
+  "enumDescriptions": {
+    "SPEED_FIRST": "速度优先",
+    "COMPLETION_FIRST": "完成度优先"
+  },
+  "description": "自动布线 - 效果优先级"
+}

@@ -1,1 +1,103 @@
-IyBJRGVzaWduUG9ydGFsIGludGVyZmFjZQoKQ29tcG9uZW50IHRyZWUgb3BlcmF0aW9uIGNvbnRyYWN0LgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRGVzaWduUG9ydGFsPFQgZXh0ZW5kcyBrZXlvZiBDb21wb25lbnRQcm9wc01hcCA9IGtleW9mIENvbXBvbmVudFByb3BzTWFwPgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlQ29tcG9uZW50XSguL0lEZXNpZ25Qb3J0YWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGhhbmRsZTogc3RyaW5nLCB0eXBlOiBULCBwcm9wczogW0NvbXBvbmVudFByb3BzTWFwXSguL0NvbXBvbmVudFByb3BzTWFwLm1kKTwhLS0gLS0+XFtUXF0sIGV2ZW50RGlzcGF0Y2hlcjogKGV2OiBhbnkpID0mZ3Q7IHZvaWQsIHBhcmVudD86IHN0cmluZykgPSZndDsgdm9pZAoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGV0YWNoQ29tcG9uZW50XSguL0lEZXNpZ25Qb3J0YWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGhhbmRsZTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVDb21wb25lbnRdKC4vSURlc2lnblBvcnRhbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaGFuZGxlOiBzdHJpbmcsIHR5cGU6IFQsIHByb3BzOiBbQ29tcG9uZW50UHJvcHNNYXBdKC4vQ29tcG9uZW50UHJvcHNNYXAubWQpPCEtLSAtLT5cW1RcXSwgZXZlbnREaXNwYXRjaGVyOiAoZXY6IGFueSkgPSZndDsgdm9pZCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNyZWF0ZWNvbXBvbmVudAoKIyBJRGVzaWduUG9ydGFsLmNyZWF0ZUNvbXBvbmVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNyZWF0ZUNvbXBvbmVudDogKGhhbmRsZTogc3RyaW5nLCB0eXBlOiBULCBwcm9wczogQ29tcG9uZW50UHJvcHNNYXBbVF0sIGV2ZW50RGlzcGF0Y2hlcjogKGV2OiBhbnkpID0+IHZvaWQsIHBhcmVudD86IHN0cmluZykgPT4gdm9pZDsKYGBgCgojIyMgZGV0YWNoY29tcG9uZW50CgojIElEZXNpZ25Qb3J0YWwuZGV0YWNoQ29tcG9uZW50IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGV0YWNoQ29tcG9uZW50OiAoaGFuZGxlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIHVwZGF0ZWNvbXBvbmVudAoKIyBJRGVzaWduUG9ydGFsLnVwZGF0ZUNvbXBvbmVudCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVwZGF0ZUNvbXBvbmVudDogKGhhbmRsZTogc3RyaW5nLCB0eXBlOiBULCBwcm9wczogQ29tcG9uZW50UHJvcHNNYXBbVF0sIGV2ZW50RGlzcGF0Y2hlcjogKGV2OiBhbnkpID0+IHZvaWQpID0+IHZvaWQ7CmBgYAo=
+# IDesignPortal interface
+
+Component tree operation contract.
+
+## Signature
+
+```typescript
+interface IDesignPortal<T extends keyof ComponentPropsMap = keyof ComponentPropsMap>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createComponent](./IDesignPortal.md)
+
+</td><td>
+
+</td><td>
+
+(handle: string, type: T, props: [ComponentPropsMap](./ComponentPropsMap.md)<!-- -->\[T\], eventDispatcher: (ev: any) =&gt; void, parent?: string) =&gt; void
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[detachComponent](./IDesignPortal.md)
+
+</td><td>
+
+</td><td>
+
+(handle: string) =&gt; void
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[updateComponent](./IDesignPortal.md)
+
+</td><td>
+
+</td><td>
+
+(handle: string, type: T, props: [ComponentPropsMap](./ComponentPropsMap.md)<!-- -->\[T\], eventDispatcher: (ev: any) =&gt; void) =&gt; void
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### createcomponent
+
+# IDesignPortal.createComponent property
+
+## Signature
+
+```typescript
+createComponent: (handle: string, type: T, props: ComponentPropsMap[T], eventDispatcher: (ev: any) => void, parent?: string) => void;
+```
+
+### detachcomponent
+
+# IDesignPortal.detachComponent property
+
+## Signature
+
+```typescript
+detachComponent: (handle: string) => void;
+```
+
+### updatecomponent
+
+# IDesignPortal.updateComponent property
+
+## Signature
+
+```typescript
+updateComponent: (handle: string, type: T, props: ComponentPropsMap[T], eventDispatcher: (ev: any) => void) => void;
+```

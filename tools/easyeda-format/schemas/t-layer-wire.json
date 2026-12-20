@@ -1,1 +1,64 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJsYXllcklkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bGC5Y+344CCXG5cbuS4juWkluWjsyBpZCBgW1wiTEFZRVJcIiwg5bGC5Y+3XWAg6YeM55qE5bGC5Y+35ZCM5YC877yIKirlhpfkvZkqKu+8ie+8jOS9huWGmeebmOS9k+mHjOehruWunuS8muW4puivpemUruOAglxuKirnrKzlh6Dlj7fmmK/lk6rkuIDlsYLop4EgYEVMYXllckNvZGVgKiog4oCU4oCUIOmCo+aYr+Wxgue8luWPt+eahOaemuS4vu+8iGAxYCA9IOmhtuWxguOAgWA0N2AgPSDlrZTlsYIg4oCm77yJ44CCXG5cbuKaoO+4jyDmoIfkuLoqKuWPr+mAiSoq5piv5Li65LqG5LiN56C05Z2P5pei5pyJ5p6E6YCg54K577ya5pys5YyF55qEIGAyLjBUbzMuMC9QY2JUcmFuc2Zvcm1gIOS4jlxuYEZvb3RwcmludFRyYW5zZm9ybWAg6LWw55qE5pivIGBlbmNvZGVMYXllcihsYXllcklkLCB74oCmfSlg4oCU4oCU5bGC5Y+36LWwKirni6znq4vlvaLlj4IqKuOAgVxu5LiN5Zyo6L296I235a+56LGh6YeM77yb6Kej56CB56uv5Lmf6Z2g5Lqk5Y+J57G75Z6LIGB7IGxheWVySWQ6IG51bWJlciB9ICYgVExheWVyYCDooaXlroPjgIJcbuagh+aIkOW/heWhq+S8muiuqei/meS6m+eCueWFqOmDqOe8luivkeS4jei/h+OAgiIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAibGF5ZXJUeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bGC57G75Z6LLCDmmK/lm7rlrprmnprkuL7lgLzjgIJcblxuKipQQ0Ig5LiO5bCB6KOF5paH5qGj5YWx55So5ZCM5LiA5aWX5Y+W5YC8KirvvIjop4Hnsbvlnovor7TmmI7ph4znmoTjgIzlsIHoo4XnmoTlsYLjgI3kuIDoioLvvInjgIJcbioq5Y+W5YC86KGo6KeBIGBFTGF5ZXJUeXBlYCoqIOKAlOKAlCDpgqPph4zmiormr4/kuIDlsYLnmoQqKuWtl+espuS4suWQjeS4juS4reaWh+WQq+S5iSoq5YiX5YWo5LqG77yI6K+l5p6a5Li+5LiN5Zyo5pys5LuTXG7lrprkuYnvvIzmnaXoh6ogcHJvLXBjYu+8ieOAguWtl+auteexu+Wei+WGmeaIkCAqKmBzdHJpbmcgfCBFTGF5ZXJUeXBlYCoqIOiAjOS4jeaYr+WNleeUqOaemuS4vu+8muWunumZheaVsOaNrumHjFxu5a6D5bCx5piv5pmu6YCa5a2X56ym5Liy77yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p5raI6LS55pa555qE5p6E6YCg54K557yW6K+R5LiN6L+H44CC5ZCM5LiA5bGC55qEKirmlbDlrZfnvJblj7cqKuingSBgRUxheWVyQ29kZWDjgIJcblxu4pqg77iPIOWHoOadoeacgOWuueaYk+eci+mUmeeahO+8mlxuLSAqKuW6leWxguS/oeWPt+WxguaYryBgQk9UVE9NYCoq77yIKirkuI3luKbliY3nvIAqKu+8ie+8m+iAjOW6leWxguS4neWNsCAvIOmYu+eEiiAvIOWKqeeEiiAvIOijhemFjeaYryAqKmBCT1RfYCDliY3nvIAqKu+8mlxuICBgQk9UX1NJTEtgIC8gYEJPVF9TT0xERVJfTUFTS2AgLyBgQk9UX1BBU1RFX01BU0tgIC8gYEJPVF9BU1NFTUJMWWDvvJtcbi0gKirmsqHmnIkgYERSSUxMYCoqIOKAlOKAlCDpkrvlrZTnm7jlhbPnmoTmmK8gYERSSUxMX0RSQVdJTkdg77yI6ZK75a2U5Zu+5bGC77yJ5LiOIGBIT0xFYO+8iOWtlOWxgu+8ie+8m1xuLSAzRCDlpJblo7Pnm7jlhbPnmoTkuInkuKrlj5blgLwqKuS7peaVsOWtl+W8gOWktCoq77yIYDNEX1NIRUxMX09VVExJTkVgIC8gYDNEX1NIRUxMX1RPUGAgLyBgM0RfU0hFTExfQk9UVE9NYO+8ieOAglxuXG7imqDvuI8g5pen54mI5pys5rOo6YeK6YeM5YiX55qEIGBHUk9VTkRgIC8gYFBPV0VSYCAvIGBNSVhFRGAgLyBgSlVNUEVSYCAvIGBEUkNgIC9cbmBCT0FSRF9PVVRMSU5FYCAvIGBNVUxUSV9MQVlFUmAgKirpg73kuI3mmK/lkIjms5Xlj5blgLwqKu+8jOW3suWIoOmZpOKAlOKAlOWug+S7rOaYr+aKiuWIq+WkhOeahFxu5ZCM5ZCN5qaC5b+16K+v5oqE6L+b5p2l55qE44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJsYXllck5hbWUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlsYLliKvlkI3vvIzpnIDopoHllK/kuIAiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgInVzZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuS9v+eUqCIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgInNob3ciOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbmmL7npLoiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJsb2NrZWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbplIHlrpoiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJhY3RpdmVDb2xvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIua/gOa0u+minOiJsiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl4kfF4jWzAtOUEtRmEtZl17Nn0kIgogICAgfSwKICAgICJhY3RpdmF0ZVRyYW5zcGFyZW5jeSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIua/gOa0u+mAj+aYjuW6piIsCiAgICAgICJ0eXBlIjogIm51bWJlciIsCiAgICAgICJtaW5pbXVtIjogMCwKICAgICAgIm1heGltdW0iOiAxCiAgICB9LAogICAgImluYWN0aXZlQ29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpnZ7mv4DmtLvpopzoibIiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAicGF0dGVybiI6ICJeJHxeI1swLTlBLUZhLWZdezZ9JCIKICAgIH0sCiAgICAiaW5hY3RpdmVUcmFuc3BhcmVuY3kiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpnZ7mv4DmtLvpgI/mmI7luqYiLAogICAgICAidHlwZSI6ICJudW1iZXIiLAogICAgICAibWluaW11bSI6IDAsCiAgICAgICJtYXhpbXVtIjogMQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgImxheWVyVHlwZSIsCiAgICAibGF5ZXJOYW1lIiwKICAgICJ1c2UiLAogICAgInNob3ciLAogICAgImxvY2tlZCIsCiAgICAiYWN0aXZlQ29sb3IiLAogICAgImFjdGl2YXRlVHJhbnNwYXJlbmN5IiwKICAgICJpbmFjdGl2ZUNvbG9yIiwKICAgICJpbmFjdGl2ZVRyYW5zcGFyZW5jeSIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLlsYLphY3nva5cblxu4pqg77iPICoq5LiN6KaB5LuO5bGC5Y+344CB5Lmf5LiN6KaB5LuOIGBMQVlFUmAg6KGM55qE5YWI5ZCO6aG65bqP5o6o5pat5bGC5Zyo54mp55CG5LiK55qE5aCG5Y+g5L2N572uKirvvJpcbjMuMCDmiorniannkIbloIblj6Dmi4bliLDkuoYgKipgTEFZRVJfUEhZU2AqKiDph4zljZXni6zooajovr7vvIjlhbYgYHpJbmRleGAg5omN5piv5aCG5Y+g6aG65bqP77yJ77yMXG7mnKznsbvlnovlj6rmj4/ov7Dmr4/kuIDlsYLoh6rouqvnmoTnsbvlnosgLyDliKvlkI0gLyDpopzoibLnrYnlsZ7mgKfjgIJcbu+8iDIuMCDnmoTkvY3nva7ljJbmoLzlvI/ph4znoa7lrp7mmK/jgIxgU0lHTkFMYCAvIGBQTEFORWAgLyBgU1VCU1RSQVRFYCDnmoTlh7rnjrDpobrluo/pmpDlkKvniannkIbloIblj6Dpobrluo/jgI3vvIxcbumCo+adoeWPo+W+hOWcqCAzLjAg5bey5LiN6YCC55So77yMKirliKvnhaflroPop6PmnpAqKuOAgu+8iVxu5bGC55qE5pWw6YeP5LiN5Y+X6ZmQ5Yi244CCXG5cbiMjIOWwgeijhe+8iEZPT1RQUklOVO+8ieeahOWxglxuXG7lsIHoo4XmlofmoaPkuI4gUENCICoq5YWx55So5ZCM5LiA5aWX5bGC5py65Yi2KirvvIzlj6rmmK/luLjnlKjnmoTlsYLkuI3lkIzvvJtgbGF5ZXJUeXBlYCDnmoTlj5blgLzpm4blkIjmmK/lkIzkuIDlpZdcbu+8iOingeS4i+aWuSBgbGF5ZXJUeXBlYCDlrZfmrrXvvInjgILpmaTmraTkuYvlpJblsIHoo4Xov5jmnIkgKio1IOS4quS4k+eUqOWxgioq4oCU4oCUXG7ov5kgNSDkuKrlsYLlnKggKipQQ0Ig5paH5qGj6YeM5ZCM5qC35a2Y5ZyoKirvvIzpgqPovrnnmoTlkKvkuYnmmK/jgIzlsIHoo4XlhoXpg6jnmoTlsYLjgI3vvIznlKjkuo4qKuimhuebluWwgeijheWGheWbvuWFgyoq77yaXG5cbnwg5bGC5Y+3IHwgYGxheWVyVHlwZWAgfCDlkKvkuYkgfFxufCAtLS0tIHwgLS0tLS0tLS0tLS0gfCAtLS0tIHxcbnwgNDggfCBgQ09NUE9ORU5UX1NIQVBFYCB8IOWFg+S7tui9ruW7k++8iOWFg+S7tuWkluW9ouaYvuekuu+8iSB8XG58IDQ5IHwgYENPTVBPTkVOVF9NQVJLSU5HYCB8IOWFg+S7tuagh+iusO+8iOWFg+S7tuagh+ivhuS/oeaBr++8iSB8XG58IDUwIHwgYFBJTl9TT0xERVJJTkdgIHwg5byV6ISa54SK5o6l5bGCIHxcbnwgNTEgfCBgUElOX0ZMT0FUSU5HYCB8IOa1ruWKqOW8leiEmuWxgiB8XG58IDUyIHwgYENPTVBPTkVOVF9NT0RFTGAgfCDlhYPku7bmqKHlnovlsYIgfFxuXG7imqDvuI8g5a6e546w5oqKICoqNDggLyA0OSAvIDUwIC8gNTEqKiDov5nlm5vkuKrlsYLlvZLkuLrjgIwqKuWPquiDveaciSBgUkVHSU9OYCAvIGBMSU5FYCoq44CN55qE5bGCXG7vvIjlsZ7mgKfpnaLmnb/mja7mraTov4fmu6Tlj6/pgInlsYLvvInigJTigJTlvoDov5nlh6DlsYLmlL7liKvnmoTlm77lhYPvvIzlnKjnvJbovpHlmajph4zpgInkuI3kuK3jgIJcblxu5penIDIuMCDmlofmoaPlj6bmnInkuIDmnaHlj6PlvoTlj6/lj4LogIPvvJrlsIHoo4XjgIzog73ph4fnlKjnmoTlm77lhYPmnInpmZDjgI3vvIzkuJQqKue7neS4jeW6lOWHuueOsFxuYERFVklDRWAgLyBgRk9PVFBSSU5UYCAvIGBDT01QT05FTlRgIOWbvuWFgyoq77yI5bCB6KOF5LiN5b6X5YaN6LCD55So5bCB6KOF44CB5Lul5YWN6YCS5b2S5a6a5LmJ77yJ44CCXG5cbuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirmlbDnu4TkuLIqKiBgW1wiTEFZRVJcIiwg5bGC5Y+3XWAg4oCU4oCUIOWxguWPt+WwseaYr+acrOexu+Wei+eahOWtl+autSBgbGF5ZXJJZGBcbu+8iOS4pOi+ueWQhOacieS4gOS7ve+8jCoq5YaX5L2ZKirvvInjgILimqDvuI8gM0Qg5bGC55qEIGlkIOWJjee8gOaYryBgTEFZRVJfM0RgIOiAjOmdniBgTEFZRVJgXG7igJTigJQgM0Qg5LiO5ZCmKirkuI3lnKjovb3ojbfph4wqKu+8jOino+eggeWQjueUsSBgVExheWVyV2lyZWAg55qEIGBpczNEYCDlrZfmrrXkvZPnjrDjgIJcbui/meenjSoq5pWw57uE5LiyKirmmK8qKumUruW8jyBpZCoq77yI6KeBIGBUS2V5ZWRFbGVtZW50SWRg77yJ77ybXG7lkIzml4/nmoTmlbDnu4TkuLIgaWQg6L+Y5pyJIGBUTGF5ZXJQaHlzYCDnmoQgYFtcIkxBWUVSX1BIWVNcIiwg5bGC5Y+3XWDjgIFgVExheWVyRmlsbGAg55qEXG5gW1wiTEFZRVJfRklMTFwiLCDlsYLlj7ddYOOAgWBUU2lsa09wdHNgIOeahCBgW1wiU0lMS19PUFRTXCIsIOWxguWPt11g44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "layerId": {
+      "description": "层号。\n\n与外壳 id `[\"LAYER\", 层号]` 里的层号同值（**冗余**），但写盘体里确实会带该键。\n**第几号是哪一层见 `ELayerCode`** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）。\n\n⚠️ 标为**可选**是为了不破坏既有构造点：本包的 `2.0To3.0/PcbTransform` 与\n`FootprintTransform` 走的是 `encodeLayer(layerId, {…})`——层号走**独立形参**、\n不在载荷对象里；解码端也靠交叉类型 `{ layerId: number } & TLayer` 补它。\n标成必填会让这些点全部编译不过。",
+      "type": "number"
+    },
+    "layerType": {
+      "description": "层类型, 是固定枚举值。\n\n**PCB 与封装文档共用同一套取值**（见类型说明里的「封装的层」一节）。\n**取值表见 `ELayerType`** —— 那里把每一层的**字符串名与中文含义**列全了（该枚举不在本仓\n定义，来自 pro-pcb）。字段类型写成 **`string | ELayerType`** 而不是单用枚举：实际数据里\n它就是普通字符串，收紧成枚举会让消费方的构造点编译不过。同一层的**数字编号**见 `ELayerCode`。\n\n⚠️ 几条最容易看错的：\n- **底层信号层是 `BOTTOM`**（**不带前缀**）；而底层丝印 / 阻焊 / 助焊 / 装配是 **`BOT_` 前缀**：\n  `BOT_SILK` / `BOT_SOLDER_MASK` / `BOT_PASTE_MASK` / `BOT_ASSEMBLY`；\n- **没有 `DRILL`** —— 钻孔相关的是 `DRILL_DRAWING`（钻孔图层）与 `HOLE`（孔层）；\n- 3D 外壳相关的三个取值**以数字开头**（`3D_SHELL_OUTLINE` / `3D_SHELL_TOP` / `3D_SHELL_BOTTOM`）。\n\n⚠️ 旧版本注释里列的 `GROUND` / `POWER` / `MIXED` / `JUMPER` / `DRC` /\n`BOARD_OUTLINE` / `MULTI_LAYER` **都不是合法取值**，已删除——它们是把别处的\n同名概念误抄进来的。",
+      "type": "string"
+    },
+    "layerName": {
+      "description": "层别名，需要唯一",
+      "type": "string"
+    },
+    "use": {
+      "description": "是否使用",
+      "type": "boolean"
+    },
+    "show": {
+      "description": "是否显示",
+      "type": "boolean"
+    },
+    "locked": {
+      "description": "是否锁定",
+      "type": "boolean"
+    },
+    "activeColor": {
+      "description": "激活颜色",
+      "type": "string",
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$"
+    },
+    "activateTransparency": {
+      "description": "激活透明度",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "inactiveColor": {
+      "description": "非激活颜色",
+      "type": "string",
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$"
+    },
+    "inactiveTransparency": {
+      "description": "非激活透明度",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "layerType",
+    "layerName",
+    "use",
+    "show",
+    "locked",
+    "activeColor",
+    "activateTransparency",
+    "inactiveColor",
+    "inactiveTransparency"
+  ],
+  "description": "层配置\n\n⚠️ **不要从层号、也不要从 `LAYER` 行的先后顺序推断层在物理上的堆叠位置**：\n3.0 把物理堆叠拆到了 **`LAYER_PHYS`** 里单独表达（其 `zIndex` 才是堆叠顺序），\n本类型只描述每一层自身的类型 / 别名 / 颜色等属性。\n（2.0 的位置化格式里确实是「`SIGNAL` / `PLANE` / `SUBSTRATE` 的出现顺序隐含物理堆叠顺序」，\n那条口径在 3.0 已不适用，**别照它解析**。）\n层的数量不受限制。\n\n## 封装（FOOTPRINT）的层\n\n封装文档与 PCB **共用同一套层机制**，只是常用的层不同；`layerType` 的取值集合是同一套\n（见下方 `layerType` 字段）。除此之外封装还有 **5 个专用层**——\n这 5 个层在 **PCB 文档里同样存在**，那边的含义是「封装内部的层」，用于**覆盖封装内图元**：\n\n| 层号 | `layerType` | 含义 |\n| ---- | ----------- | ---- |\n| 48 | `COMPONENT_SHAPE` | 元件轮廓（元件外形显示） |\n| 49 | `COMPONENT_MARKING` | 元件标记（元件标识信息） |\n| 50 | `PIN_SOLDERING` | 引脚焊接层 |\n| 51 | `PIN_FLOATING` | 浮动引脚层 |\n| 52 | `COMPONENT_MODEL` | 元件模型层 |\n\n⚠️ 实现把 **48 / 49 / 50 / 51** 这四个层归为「**只能有 `REGION` / `LINE`**」的层\n（属性面板据此过滤可选层）——往这几层放别的图元，在编辑器里选不中。\n\n旧 2.0 文档另有一条口径可参考：封装「能采用的图元有限」，且**绝不应出现\n`DEVICE` / `FOOTPRINT` / `COMPONENT` 图元**（封装不得再调用封装、以免递归定义）。\n\n【外层数据id构造】id 是**数组串** `[\"LAYER\", 层号]` —— 层号就是本类型的字段 `layerId`\n（两边各有一份，**冗余**）。⚠️ 3D 层的 id 前缀是 `LAYER_3D` 而非 `LAYER`\n—— 3D 与否**不在载荷里**，解码后由 `TLayerWire` 的 `is3D` 字段体现。\n这种**数组串**是**键式 id**（见 `TKeyedElementId`）；\n同族的数组串 id 还有 `TLayerPhys` 的 `[\"LAYER_PHYS\", 层号]`、`TLayerFill` 的\n`[\"LAYER_FILL\", 层号]`、`TSilkOpts` 的 `[\"SILK_OPTS\", 层号]`。"
+}

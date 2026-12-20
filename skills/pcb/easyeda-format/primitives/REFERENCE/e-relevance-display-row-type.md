@@ -1,1 +1,27 @@
-IyBFUmVsZXZhbmNlRGlzcGxheVJvd1R5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlhbPogZTmmL7npLrmlrnlvI8KCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFNJTkdMRWAgfCBzdHJpbmcgfCDljZXooYzmmL7npLogfAp8IGBNVUxUSVBMRWAgfCBzdHJpbmcgfCDlpJrooYzmmL7npLogfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcmVsZXZhbmNlLWRpc3BsYXktcm93LXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXJlbGV2YW5jZS1kaXNwbGF5LXJvdy10eXBlLm1kKQoK
+# ERelevanceDisplayRowType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+关联显示方式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SINGLE` | string | 单行显示 |
+| `MULTIPLE` | string | 多行显示 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-relevance-display-row-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-relevance-display-row-type.md)
+

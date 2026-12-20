@@ -1,1 +1,169 @@
-IyBJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudFJlc3VsdCBpbnRlcmZhY2UKCuaWh+aho+S4gOiHtOaAp+etieW+hee7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkZXRhaWxzP10oLi9JU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU0NIXF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudERvY0RldGFpbF0oLi9JU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50RG9jRGV0YWlsLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g562J5b6F6LaF5pe25pe255qE6K+K5pat5L+h5oGv77yM55So5LqO5a6a5L2N5pyq56iz5a6a55qE5paH5qGjCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZW5kVGltZV0oLi9JU0NIX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrnrYnlvoXnu5PmnZ/ml7bpl7TngrnvvIzogJfml7bnrYnkuo4gYGVuZFRpbWUgLSBzdGFydFRpbWVgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb2tdKC4vSVNDSF9Eb2N1bWVudFdhaXRGb3JBbGxEb2NzQ29uc2lzdGVudFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuWFqOmDqOaWh+aho+aYr+WQpuW3sueos+Wumu+8jOS4uiBgdHJ1ZWAg5pe25Y+v5a6J5YWo6K+75Y+W55S75biD5LiO5rqQ5pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRUaW1lXSguL0lTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuetieW+heW8gOWni+aXtumXtOeCue+8jGBEYXRlLm5vdygpYCDmr6vnp5Lml7bpl7TmiLMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aW1lb3V0XSguL0lTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKblm6DnrYnlvoXotoXml7bov5Tlm57vvJtgb2tgIOS4jiBgdGltZW91dGAg5ZCM5Li6IGBmYWxzZWAg6KGo56S65o6l5Y+j5LiN5Y+v55So5oiW6LCD55So5aSx6LSl77yM6ICM6Z2e562J5b6F6LaF5pe2Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRldGFpbHMKCiMgSVNDSFxfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRSZXN1bHQuZGV0YWlscyBwcm9wZXJ0eQoK562J5b6F6LaF5pe25pe255qE6K+K5pat5L+h5oGv77yM55So5LqO5a6a5L2N5pyq56iz5a6a55qE5paH5qGjCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGV0YWlscz86IEFycmF5PElTQ0hfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnREb2NEZXRhaWw+OwpgYGAKCiMjIyBlbmR0aW1lCgojIElTQ0hcX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UmVzdWx0LmVuZFRpbWUgcHJvcGVydHkKCuetieW+hee7k+adn+aXtumXtOeCue+8jOiAl+aXtuetieS6jiBgZW5kVGltZSAtIHN0YXJ0VGltZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRUaW1lOiBudW1iZXI7CmBgYAoKIyMjIG9rCgojIElTQ0hcX0RvY3VtZW50V2FpdEZvckFsbERvY3NDb25zaXN0ZW50UmVzdWx0Lm9rIHByb3BlcnR5Cgrlhajpg6jmlofmoaPmmK/lkKblt7LnqLPlrprvvIzkuLogYHRydWVgIOaXtuWPr+WuieWFqOivu+WPlueUu+W4g+S4jua6kOaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9rOiBib29sZWFuOwpgYGAKCiMjIyBzdGFydHRpbWUKCiMgSVNDSFxfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRSZXN1bHQuc3RhcnRUaW1lIHByb3BlcnR5CgrnrYnlvoXlvIDlp4vml7bpl7TngrnvvIxgRGF0ZS5ub3coKWAg5q+r56eS5pe26Ze05oizCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRUaW1lOiBudW1iZXI7CmBgYAoKIyMjIHRpbWVvdXQKCiMgSVNDSFxfRG9jdW1lbnRXYWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRSZXN1bHQudGltZW91dCBwcm9wZXJ0eQoK5piv5ZCm5Zug562J5b6F6LaF5pe26L+U5Zue77ybYG9rYCDkuI4gYHRpbWVvdXRgIOWQjOS4uiBgZmFsc2VgIOihqOekuuaOpeWPo+S4jeWPr+eUqOaIluiwg+eUqOWksei0pe+8jOiAjOmdnuetieW+hei2heaXtgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpbWVvdXQ6IGJvb2xlYW47CmBgYAo=
+# ISCH\_DocumentWaitForAllDocsConsistentResult interface
+
+文档一致性等待结果
+
+## Signature
+
+```typescript
+interface ISCH_DocumentWaitForAllDocsConsistentResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[details?](./ISCH_DocumentWaitForAllDocsConsistentResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_DocumentWaitForAllDocsConsistentDocDetail](./ISCH_DocumentWaitForAllDocsConsistentDocDetail.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 等待超时时的诊断信息，用于定位未稳定的文档
+
+</td></tr>
+<tr><td>
+
+[endTime](./ISCH_DocumentWaitForAllDocsConsistentResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+等待结束时间点，耗时等于 `endTime - startTime`
+
+</td></tr>
+<tr><td>
+
+[ok](./ISCH_DocumentWaitForAllDocsConsistentResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+全部文档是否已稳定，为 `true` 时可安全读取画布与源数据
+
+</td></tr>
+<tr><td>
+
+[startTime](./ISCH_DocumentWaitForAllDocsConsistentResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+等待开始时间点，`Date.now()` 毫秒时间戳
+
+</td></tr>
+<tr><td>
+
+[timeout](./ISCH_DocumentWaitForAllDocsConsistentResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否因等待超时返回；`ok` 与 `timeout` 同为 `false` 表示接口不可用或调用失败，而非等待超时
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### details
+
+# ISCH\_DocumentWaitForAllDocsConsistentResult.details property
+
+等待超时时的诊断信息，用于定位未稳定的文档
+
+## Signature
+
+```typescript
+details?: Array<ISCH_DocumentWaitForAllDocsConsistentDocDetail>;
+```
+
+### endtime
+
+# ISCH\_DocumentWaitForAllDocsConsistentResult.endTime property
+
+等待结束时间点，耗时等于 `endTime - startTime`
+
+## Signature
+
+```typescript
+endTime: number;
+```
+
+### ok
+
+# ISCH\_DocumentWaitForAllDocsConsistentResult.ok property
+
+全部文档是否已稳定，为 `true` 时可安全读取画布与源数据
+
+## Signature
+
+```typescript
+ok: boolean;
+```
+
+### starttime
+
+# ISCH\_DocumentWaitForAllDocsConsistentResult.startTime property
+
+等待开始时间点，`Date.now()` 毫秒时间戳
+
+## Signature
+
+```typescript
+startTime: number;
+```
+
+### timeout
+
+# ISCH\_DocumentWaitForAllDocsConsistentResult.timeout property
+
+是否因等待超时返回；`ok` 与 `timeout` 同为 `false` 表示接口不可用或调用失败，而非等待超时
+
+## Signature
+
+```typescript
+timeout: boolean;
+```

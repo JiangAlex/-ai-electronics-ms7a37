@@ -1,1 +1,49 @@
-IyBUUGFuZWxpemVTaWRlCgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK5bel6Im66L655Y+C5pWwCgrimqDvuI8gKirkuI3opoHlvoDnpLrkvovph4zooaUgYGRpcmVjdGlvbmAqKu+8muecn+Wunuagt+acrOeahCBgaG9yaXpvbnRhbFNpemVgIC8gYHZlcnRpY2FsU2l6ZWAg6YeM6YO95rKh5pyJ6K+l6ZSu77yMCuWMuuWIhuawtOW5sy/lnoLnm7TpnaDnmoTmmK/lroPlnKggUEFORUxJWkUg6YeM55qEKirkvY3nva4qKu+8iGBob3Jpem9udGFsU2l6ZWAg6L+Y5pivIGB2ZXJ0aWNhbFNpemVg77yJ44CCCuino+eggeerr+S8muiHquW3seW+gOmHjOazqOWFpeS4gOS4qiBgZGlyZWN0aW9uYCDlrZfmrrXvvIjmsLTlubPms6jlhaUgYDBg44CB5Z6C55u05rOo5YWlIGAxYO+8ie+8jArmiYDku6UqKuivu+ebmOaXtuS4jeimgeS+nei1lui/meS4qumUrioq44CCCgrlnKggUENCIC8g5bCB6KOF5paH5qGj6YeM77yM5a6D5pivIFtUUGFuZWxpemVdKC4vcGFuZWxpemUubWQpIOeahCBgaG9yaXpvbnRhbFNpemVgIC8gYHZlcnRpY2FsU2l6ZWAg5Lik5Liq5a2X5q6155qE6L295L2T77ybCuWFtiBgaWRg77yI5aaC5Y2V54us5Ye6546w5Zyo55uY5LiK77yJ5b2i5oCB6KeBIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKe+8iOaZrumAmuW9ouaAgeS4uumaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBvbiB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKblkK/nlKjvvIjkuI3lkK/nlKjliJnkuI3kvb/nlKjlt6XoibrovrnvvIkgfAp8IHNpZGVIZWlnaHQgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDlt6Xoibrovrnpq5jluqbvvIhtaWzvvIkgfAp8IHBvc2l0aW9uSG9sZURpYW1ldGVyIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5a6a5L2N5a2U55u05b6E77yIMCDooajnpLrml6DlrprkvY3lrZTvvInvvIhtaWzvvIkgfAp8IG1hcmtEaWFtZXRlciB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IE1hcmsg54K555u05b6E77yIMCDooajnpLrkuI3lkK/nlKggTWFyayDngrnvvInvvIhtaWzvvIkgfAp8IG1hcmtFeHBhbnNpb24gfCBgbnVtYmVyYCB8IOKckyB8IC0gfCBNYXJrIOeCuemYu+eEiuaJqeWxlSB8CnwgYm9yZGVyUmFkaXVzIHwgYG51bWJlciBcfCB1bmRlZmluZWRgIHwgIHwgLSB8IOW3peiJuui+ueWchuinkuWNiuW+hO+8iG1pbO+8iSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1wYW5lbGl6ZS1zaWRlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgb25gOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc2lkZUhlaWdodGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwb3NpdGlvbkhvbGVEaWFtZXRlcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBtYXJrRGlhbWV0ZXJgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbWFya0V4cGFuc2lvbmA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9GT09UUFJJTlQvdC1wYW5lbGl6ZS1zaWRlLm1kKQoK
+# TPanelizeSide
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+工艺边参数
+
+⚠️ **不要往示例里补 `direction`**：真实样本的 `horizontalSize` / `verticalSize` 里都没有该键，
+区分水平/垂直靠的是它在 PANELIZE 里的**位置**（`horizontalSize` 还是 `verticalSize`）。
+解码端会自己往里注入一个 `direction` 字段（水平注入 `0`、垂直注入 `1`），
+所以**读盘时不要依赖这个键**。
+
+在 PCB / 封装文档里，它是 [TPanelize](./panelize.md) 的 `horizontalSize` / `verticalSize` 两个字段的载体；
+其 `id`（如单独出现在盘上）形态见 [TElementId](../REFERENCE/t-element-id.md)（普通形态为随机 16 位十六进制）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| on | `boolean` | ✓ | - | 是否启用（不启用则不使用工艺边） |
+| sideHeight | `number` | ✓ | - | 工艺边高度（mil） |
+| positionHoleDiameter | `number` | ✓ | - | 定位孔直径（0 表示无定位孔）（mil） |
+| markDiameter | `number` | ✓ | - | Mark 点直径（0 表示不启用 Mark 点）（mil） |
+| markExpansion | `number` | ✓ | - | Mark 点阻焊扩展 |
+| borderRadius | `number \| undefined` |  | - | 工艺边圆角半径（mil） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panelize-side.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `on`: 必需字段 |
+| required | ERROR | `sideHeight`: 必需字段 |
+| required | ERROR | `positionHoleDiameter`: 必需字段 |
+| required | ERROR | `markDiameter`: 必需字段 |
+| required | ERROR | `markExpansion`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-panelize-side.md)
+

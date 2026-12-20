@@ -1,1 +1,115 @@
-IyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaEZvb3RwcmludCBpbnRlcmZhY2UKCuaJuemHj+aQnOe0ouWRveS4reeahOWFs+iBlOWwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZUJhdGNoU2VhcmNoRm9vdHByaW50CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNwbGF5VGl0bGVdKC4vSUxJQl9EZXZpY2VCYXRjaFNlYXJjaEZvb3RwcmludC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bCB6KOF5bGV56S65qCH6aKY77yM55So5LqO55WM6Z2i5pi+56S677yb5ZCO56uv5pyq5o+Q5L6b5pe25Zue6YCA5Li6IGB0aXRsZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZV0oLi9JTElCX0RldmljZUJhdGNoU2VhcmNoRm9vdHByaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlsIHoo4Xljp/lp4vmoIfpopjvvIzlj6/og73kuLrnqboKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lMSUJfRGV2aWNlQmF0Y2hTZWFyY2hGb290cHJpbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWwgeijhSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc3BsYXl0aXRsZQoKIyBJTElCXF9EZXZpY2VCYXRjaFNlYXJjaEZvb3RwcmludC5kaXNwbGF5VGl0bGUgcHJvcGVydHkKCuWwgeijheWxleekuuagh+mimO+8jOeUqOS6jueVjOmdouaYvuekuu+8m+WQjuerr+acquaPkOS+m+aXtuWbnumAgOS4uiBgdGl0bGVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzcGxheVRpdGxlOiBzdHJpbmc7CmBgYAoKIyMjIHRpdGxlCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoRm9vdHByaW50LnRpdGxlIHByb3BlcnR5CgrlsIHoo4Xljp/lp4vmoIfpopjvvIzlj6/og73kuLrnqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0RldmljZUJhdGNoU2VhcmNoRm9vdHByaW50LnV1aWQgcHJvcGVydHkKCuWwgeijhSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_DeviceBatchSearchFootprint interface
+
+批量搜索命中的关联封装
+
+## Signature
+
+```typescript
+interface ILIB_DeviceBatchSearchFootprint
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[displayTitle](./ILIB_DeviceBatchSearchFootprint.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装展示标题，用于界面显示；后端未提供时回退为 `title`
+
+</td></tr>
+<tr><td>
+
+[title](./ILIB_DeviceBatchSearchFootprint.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装原始标题，可能为空
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_DeviceBatchSearchFootprint.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### displaytitle
+
+# ILIB\_DeviceBatchSearchFootprint.displayTitle property
+
+封装展示标题，用于界面显示；后端未提供时回退为 `title`
+
+## Signature
+
+```typescript
+displayTitle: string;
+```
+
+### title
+
+# ILIB\_DeviceBatchSearchFootprint.title property
+
+封装原始标题，可能为空
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### uuid
+
+# ILIB\_DeviceBatchSearchFootprint.uuid property
+
+封装 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

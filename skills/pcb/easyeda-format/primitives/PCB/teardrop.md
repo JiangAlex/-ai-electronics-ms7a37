@@ -1,1 +1,54 @@
-IyBUUGNiVGVhcmRyb3AKCj4g6L+U5ZueIFtQQ0Ig5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQoKIyMg5a6a5LmJCgrms6rmu7QKCioq6KGM5Li657qm5a6aKirvvJrlvZPlroPlhbPogZTnmoTlm77lhYPvvIjnhIrnm5ggLyDlpJrovrnlvaLnhIrnm5ggLyDotbDnur8gLyDlnIblvKfotbDnur8gLyDov4flrZTvvInooqsKKirkv67mlLnmiJbliKDpmaQqKuaXtu+8jEVEQSDkvJoqKuiHquWKqOaKiuazqua7tOWIoOaOiSoq77yIYFRlYXJTZXJ2aWNlYCDnm5HlkKzov5nkupvlm77lhYPnmoQKTU9ESUZZIC8gREVMRVRFIOWQjua0vuWPkeWIoOmZpO+8m2BrZWVwVGVhcmAg5Li655yf5pe26Zmk5aSW77yJ44CCCgrimqDvuI8gMi4wIOaWh+aho+mHjOeahOOAjOazqua7tCoq5LiN5Y+v6YCJ5Lit44CB5LiN5Y+v55u05o6l5pON5L2cKirjgI0qKuWcqCAzLjAg5LiN5oiQ56uLKirvvJoK5rOq5ru06buY6K6k5Y+v5ou+5Y+W44CB5pyJ5LiT6Zeo55qE6YCJ5Lit5Y+z6ZSu6I+c5Y2V77yM5Lmf5Lya6KKr6aG254K55o6n5Yi254K55bel5YW35b2T5oiQ5pmu6YCa5aSa6L655b2i5aSE55CG44CCCgrjgJDogZTliqjlop7liKDCt+W/hemhu+aIkOe7hOaTjeS9nOOAkeazqua7tOeUsSBgcmVmc2Ag5oyH5ZCR5a6D5L6d6ZmE55qE54SK55uYL+i/h+WtlC/otbDnur/vvIzmmK8qKuS7juWxnuaVsOaNrioq77yaCioq6KKr5a6D5byV55So55qE5Zu+5YWD6KKr5Yig6Zmk5pe277yM5b+F6aG75oqK5rOq5ru05LiA5bm25Yig6ZmkKirvvIjkuI3og73nlZnkuIvmgqznqbrnmoQgcmVmc++8ieOAggoKaWQg55Sx57yW6L6R5Zmo55Sf5oiQ77yI6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItu+8ie+8jOW9ouaAgeingSBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCnjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBncm91cElkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIHwg4pyTIHwgLSB8IOWIhue7hOe8luWPt++8muebuOWQjOWAvOeahOWbvuWFg+WxnuS6juWQjOS4gOe7hO+8myoq5pyq5YiG57uE5pe255qE5Y+W5YC86KeB5LiLKirjgIIg4pqg77iPICoq5pyq5YiG57uE5YaZ55qE5piv5pWw5a2XIGAwYCoq77yI5LiN5piv5a2X56ym5LiyIGAiMCJg77yJ4oCU4oCU55yf5a6e5pWw5o2u6YeMIGAiZ3JvdXBJZCI6MGAg5Ye6546wIDUg5Y2D5L2Z5qyh77yM6ICMIGAiZ3JvdXBJZCI6IjAiYCAqKuS4gOasoemDveayoeaciSoq77ybRk9PVFBSSU5UIOaWh+aho+S4i+ivpeWtl+autSoq5oGS5Li6IDAqKuOAgiDmiJDnu4Tml7bmiY3mmK/lrZfnrKbkuLLvvIjnu4TlkIggaWTvvInvvJvmnKrliIbnu4TnmoTliKTlrprmmK/jgIxgZ3JvdXBJZGAg5Li656m65oiWIEZPT1RQUklOVCDmlofmoaPjgI3vvIzmraTml7blhpkqKuaVsOWtlyAwKirjgIIg4pqg77iPIOS4iuaWueeahOexu+WeiyBgc3RyaW5nYCDmr5Tlrp7pmYXlvaLmgIHnqoTvvIjoo4XkuI3kuIvmlbDlrZcgMO+8ieKAlOKAlCoq5pS+5a6957G75Z6L5Lya5rOi5Y+KIHByby0qIOS7k+eahCDmtojotLnmlrnvvIzpnIDot6jku5PljY/osIPlkI7lho3mlLkqKu+8jOaVheatpOWkhOaaguS7peivtOaYjuS4uuWHhuOAguacrOaWh+S7tuWQhCBgQGV4YW1wbGVgIOmHjOeahCBgImdyb3VwSWQiOiIwImAg5Lmf5piv5ZCM5LiA6Zeu6aKY77yM5ZCM55CG5oyJ4oCc6K+05piO5Li65YeG4oCd5aSE55CG44CCIHwKfCBsb2NrZWQgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6ZSB5a6a77ya6ZSB5a6a5ZCOKirkuI3og73mi5bmi73jgIHkuI3og73liKDpmaTjgIHkuI3og73nlKjpvKDmoIfplK7nm5josIPmlbTlpKflsI/jgIHkuI3og73osIPmlbTlvaLnirYqKuOAgiDlrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJIOOAjOino+mUgeW5tue7p+e7reOAje+8jOaJgOS7peS4jeaYr+ehrOemgeatouOAgiB8CnwgbGF5ZXJJZCB8IG51bWJlciBcfCBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkgfCDinJMgfCAtIHwg5bGC57yW5Y+344CCICoq56ys5Yeg5Y+35piv5ZOq5LiA5bGC6KeBIFtFTGF5ZXJDb2RlXSguLi9SRUZFUkVOQ0UvZS1sYXllci1jb2RlLm1kKSoqIOKAlOKAlCDpgqPmmK/lsYLnvJblj7fnmoTmnprkuL7vvIhgMWAgPSDpobblsYLjgIFgNDdgID0g5a2U5bGCIOKApu+8ie+8jCDph4zpnaLpgJDmnaHlhpnkuobmr4/kuKrnvJblj7flr7nlupTnmoQqKuWxguexu+Wei+Wtl+espuS4suWQjSoq44CCIOKaoO+4jyDnsbvlnovlhpnmiJAgKipgbnVtYmVyIFx8IEVMYXllckNvZGVgKiog6ICM5LiN5piv5Y2V55So5p6a5Li+77ya5a6e6ZmF5pWw5o2u6YeM5bGC5Y+35pys5p2l5bCx5piv5pmu6YCa5pWw5a2X77yMIOa2iOi0ueaWueWkp+mHj+aMiSBgbnVtYmVyYCDkvKDlgLzvvIzmlLbntKfmiJDmnprkuL7kvJrorqnpgqPkupvmnoTpgKDngrnnvJbor5HkuI3ov4fjgIIgfAp8IHBhcnRpdGlvbklkIHwgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIFx8IG51bGwgfCAgfCAtIHwg5omA5bGe5YiG5Yy657yW5Y+377yM5Li6bnVsbOihqOekuuaXoOWIhuWMuu+8mioq5YC85pivIGBQQVJUSVRJT05gIOihjOeahOWkluWjsyBgaWRgKirvvIjlm77lhYMgaWTvvIzkuI3mmK8gdXVpZO+8iSB8CnwgbmV0TmFtZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IE5FVO+8jOe9kee7nOWQjeensCB8CnwgcGF0aCB8IFtUUGNiU2luZ2xlUG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLXNpbmdsZS1wb2x5Z29uLm1kKSB8IOKckyB8IC0gfCDms6rmu7TlvaLnirbvvJoqKuacrOi6q+WwseaYr+S4gOS4quWNleWkmui+ueW9oioq77yIW1RQY2JTaW5nbGVQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wY2Itc2luZ2xlLXBvbHlnb24ubWQp77yM6aaW5bC+6Ieq5Yqo6Zet5ZCI55qE5LiA5p2h5LiN6Ze05pat57q/77yJ77yMIOS4jeaYr+Wkmui+ueW9oueahOaVsOe7hOOAgiDms6rmu7Top6PmnpDotbAgYFBhcnNlUGF0aGDvvIwqKuS4jeaUr+aMgSoqIGBbIlIiLCAuLi5dYCDnn6nlvaLlvaLmgIEg77yI5LuF5pSv5oyBIGBbIkNJUkNMRSIsIGN4LCBjeSwgcl1gIOaVtOWchuS4juaMh+S7pOW6j+WIl++8ieOAgiB8CnwgcmVmcyB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKVtdIHwgIHwgLSB8ICoq5q2j5ZCRKirlhbPogZTnmoTlm77lhYPnvJblj7fvvJrorrDlvZXnmoTmmK/jgIzmnKzlm77lhYPlvJXnlKjkuoblk6rkupvlm77lhYPjgI3vvIjlpoLlvJXnlKjnmoTln7rlh4bnur8gaWQg5pS+5Zyo6aaW5L2N77yJ44CCIOOAkOiBlOWKqOWinuWIoMK36Kej5byV55So5LiN5Yig5a+55pa544CR6KKr5byV55So55qE5Zu+5YWD6KKr5Yig6Zmk5pe277yM5pys5Zu+5YWDKirkv53nlZkqKu+8jCDlj6rmiorlvJXnlKjlrZfmrrXmuIXnqbrlubbph43mlrDkuIrkvKDvvIjkuI3mmK/ov57luKbliKDpmaTvvInjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGNiLXRlYXJkcm9wLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZ3JvdXBJZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsb2NrZWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbGF5ZXJJZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuZXROYW1lYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhdGhgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUENCL3QtcGNiLXRlYXJkcm9wLm1kKQoK
+# TPcbTeardrop
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+泪滴
+
+**行为约定**：当它关联的图元（焊盘 / 多边形焊盘 / 走线 / 圆弧走线 / 过孔）被
+**修改或删除**时，EDA 会**自动把泪滴删掉**（`TearService` 监听这些图元的
+MODIFY / DELETE 后派发删除；`keepTear` 为真时除外）。
+
+⚠️ 2.0 文档里的「泪滴**不可选中、不可直接操作**」**在 3.0 不成立**：
+泪滴默认可拾取、有专门的选中右键菜单，也会被顶点控制点工具当成普通多边形处理。
+
+【联动增删·必须成组操作】泪滴由 `refs` 指向它依附的焊盘/过孔/走线，是**从属数据**：
+**被它引用的图元被删除时，必须把泪滴一并删除**（不能留下悬空的 refs）。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：相同值的图元属于同一组；**未分组时的取值见下**。 ⚠️ **未分组写的是数字 `0`**（不是字符串 `"0"`）——真实数据里 `"groupId":0` 出现 5 千余次，而 `"groupId":"0"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。 成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。 ⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的 消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的 `"groupId":"0"` 也是同一问题，同理按“说明为准”处理。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。 实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选 「解锁并继续」，所以不是硬禁止。 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层编号。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）， 里面逐条写了每个编号对应的**层类型字符串名**。 ⚠️ 类型写成 **`number \| ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字， 消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。 |
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| netName | `string` | ✓ | - | NET，网络名称 |
+| path | [TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md) | ✓ | - | 泪滴形状：**本身就是一个单多边形**（[TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md)，首尾自动闭合的一条不间断线）， 不是多边形的数组。 泪滴解析走 `ParsePath`，**不支持** `["R", ...]` 矩形形态 （仅支持 `["CIRCLE", cx, cy, r]` 整圆与指令序列）。 |
+| refs | [TElementId](../REFERENCE/t-element-id.md)[] |  | - | **正向**关联的图元编号：记录的是「本图元引用了哪些图元」（如引用的基准线 id 放在首位）。 【联动增删·解引用不删对方】被引用的图元被删除时，本图元**保留**， 只把引用字段清空并重新上传（不是连带删除）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-teardrop.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `layerId`: 必需字段 |
+| required | ERROR | `netName`: 必需字段 |
+| required | ERROR | `path`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-pcb-teardrop.md)
+

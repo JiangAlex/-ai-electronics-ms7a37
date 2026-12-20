@@ -1,1 +1,173 @@
-IyBJU0NIXF9FeHBvcnREb2N1bWVudFR5cGVTcGVjaWZpY1BhcmFtcyBpbnRlcmZhY2UKCuWvvOWHuuaWh+aho+exu+Wei+eJueWumuWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0V4cG9ydERvY3VtZW50VHlwZVNwZWNpZmljUGFyYW1zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNwbGF5QXR0cmlidXRlc0FzTWVudT9dKC4vSVNDSF9FeHBvcnREb2N1bWVudFR5cGVTcGVjaWZpY1BhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblsIblsZ7mgKfku6Xoj5zljZXlvaLlvI/mmL7npLoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltleHBvcnRXaXRoaW5GcmFtZU9ubHk/XSguL0lTQ0hfRXhwb3J0RG9jdW1lbnRUeXBlU3BlY2lmaWNQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5LuF5a+85Ye65Zu+5qGG5YaFCgrku4UgYGZpbGVUeXBlYCDkuLogYFBERmAg5pe255Sf5pWI77yMYFBOR2AgLyBgU1ZHYCDlv73nlaXvvJvnvLrnnIEgYGZhbHNlYDwhLS0gLS0+77yM5L+d5oyB5Y6f5pyJ6KGM5Li6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVdpZHRoP10oLi9JU0NIX0V4cG9ydERvY3VtZW50VHlwZVNwZWNpZmljUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidEZWZhdWx0JyBcfCAnQWx3YXlzIDFweCcgXHwgJ0ZvbGxvdyB0aGUgWm9vbSBDaGFuZ2UnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lrr3mmL7npLrmlrnlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaXplP10oLi9JU0NIX0V4cG9ydERvY3VtZW50VHlwZVNwZWNpZmljUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidPcmlnaW5hbCBTaXplJyBcfCBzdHJpbmcgXHwgW0lTQ0hcX0V4cG9ydERvY3VtZW50U2l6ZV0oLi9JU0NIX0V4cG9ydERvY3VtZW50U2l6ZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWvvOWHuuWwuuWvuO+8jGAnT3JpZ2luYWwgU2l6ZSdgIOihqOekuuaMieWOn+Wni+WwuuWvuOi+k+WHuu+8jOaIluS8oOWFpeWFt+S9k+WuvemrmOS4juWNleS9jQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RoZW1lP10oLi9JU0NIX0V4cG9ydERvY3VtZW50VHlwZVNwZWNpZmljUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidEZWZhdWx0JyBcfCAnV2hpdGUgb24gQmxhY2snIFx8ICdCbGFjayBvbiBXaGl0ZScKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4u+mimAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkaXNwbGF5YXR0cmlidXRlc2FzbWVudQoKIyBJU0NIXF9FeHBvcnREb2N1bWVudFR5cGVTcGVjaWZpY1BhcmFtcy5kaXNwbGF5QXR0cmlidXRlc0FzTWVudSBwcm9wZXJ0eQoK5piv5ZCm5bCG5bGe5oCn5Lul6I+c5Y2V5b2i5byP5pi+56S6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzcGxheUF0dHJpYnV0ZXNBc01lbnU/OiBib29sZWFuOwpgYGAKCiMjIyBleHBvcnR3aXRoaW5mcmFtZW9ubHkKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRUeXBlU3BlY2lmaWNQYXJhbXMuZXhwb3J0V2l0aGluRnJhbWVPbmx5IHByb3BlcnR5CgrmmK/lkKbku4Xlr7zlh7rlm77moYblhoUKCuS7hSBgZmlsZVR5cGVgIOS4uiBgUERGYCDml7bnlJ/mlYjvvIxgUE5HYCAvIGBTVkdgIOW/veeVpe+8m+e8uuecgSBgZmFsc2VgPCEtLSAtLT7vvIzkv53mjIHljp/mnInooYzkuLoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleHBvcnRXaXRoaW5GcmFtZU9ubHk/OiBib29sZWFuOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRUeXBlU3BlY2lmaWNQYXJhbXMubGluZVdpZHRoIHByb3BlcnR5Cgrnur/lrr3mmL7npLrmlrnlvI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiAnRGVmYXVsdCcgfCAnQWx3YXlzIDFweCcgfCAnRm9sbG93IHRoZSBab29tIENoYW5nZSc7CmBgYAoKIyMjIHNpemUKCiMgSVNDSFxfRXhwb3J0RG9jdW1lbnRUeXBlU3BlY2lmaWNQYXJhbXMuc2l6ZSBwcm9wZXJ0eQoK5a+85Ye65bC65a+477yMYCdPcmlnaW5hbCBTaXplJ2Ag6KGo56S65oyJ5Y6f5aeL5bC65a+46L6T5Ye677yM5oiW5Lyg5YWl5YW35L2T5a696auY5LiO5Y2V5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2l6ZT86ICdPcmlnaW5hbCBTaXplJyB8IHN0cmluZyB8IElTQ0hfRXhwb3J0RG9jdW1lbnRTaXplOwpgYGAKCiMjIyB0aGVtZQoKIyBJU0NIXF9FeHBvcnREb2N1bWVudFR5cGVTcGVjaWZpY1BhcmFtcy50aGVtZSBwcm9wZXJ0eQoK5Li76aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGhlbWU/OiAnRGVmYXVsdCcgfCAnV2hpdGUgb24gQmxhY2snIHwgJ0JsYWNrIG9uIFdoaXRlJzsKYGBgCg==
+# ISCH\_ExportDocumentTypeSpecificParams interface
+
+导出文档类型特定参数
+
+## Signature
+
+```typescript
+interface ISCH_ExportDocumentTypeSpecificParams
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[displayAttributesAsMenu?](./ISCH_ExportDocumentTypeSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否将属性以菜单形式显示
+
+</td></tr>
+<tr><td>
+
+[exportWithinFrameOnly?](./ISCH_ExportDocumentTypeSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否仅导出图框内
+
+仅 `fileType` 为 `PDF` 时生效，`PNG` / `SVG` 忽略；缺省 `false`<!-- -->，保持原有行为
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./ISCH_ExportDocumentTypeSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+'Default' \| 'Always 1px' \| 'Follow the Zoom Change'
+
+</td><td>
+
+_(Optional)_ 线宽显示方式
+
+</td></tr>
+<tr><td>
+
+[size?](./ISCH_ExportDocumentTypeSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+'Original Size' \| string \| [ISCH\_ExportDocumentSize](./ISCH_ExportDocumentSize.md)
+
+</td><td>
+
+_(Optional)_ 导出尺寸，`'Original Size'` 表示按原始尺寸输出，或传入具体宽高与单位
+
+</td></tr>
+<tr><td>
+
+[theme?](./ISCH_ExportDocumentTypeSpecificParams.md)
+
+</td><td>
+
+</td><td>
+
+'Default' \| 'White on Black' \| 'Black on White'
+
+</td><td>
+
+_(Optional)_ 主题
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### displayattributesasmenu
+
+# ISCH\_ExportDocumentTypeSpecificParams.displayAttributesAsMenu property
+
+是否将属性以菜单形式显示
+
+## Signature
+
+```typescript
+displayAttributesAsMenu?: boolean;
+```
+
+### exportwithinframeonly
+
+# ISCH\_ExportDocumentTypeSpecificParams.exportWithinFrameOnly property
+
+是否仅导出图框内
+
+仅 `fileType` 为 `PDF` 时生效，`PNG` / `SVG` 忽略；缺省 `false`<!-- -->，保持原有行为
+
+## Signature
+
+```typescript
+exportWithinFrameOnly?: boolean;
+```
+
+### linewidth
+
+# ISCH\_ExportDocumentTypeSpecificParams.lineWidth property
+
+线宽显示方式
+
+## Signature
+
+```typescript
+lineWidth?: 'Default' | 'Always 1px' | 'Follow the Zoom Change';
+```
+
+### size
+
+# ISCH\_ExportDocumentTypeSpecificParams.size property
+
+导出尺寸，`'Original Size'` 表示按原始尺寸输出，或传入具体宽高与单位
+
+## Signature
+
+```typescript
+size?: 'Original Size' | string | ISCH_ExportDocumentSize;
+```
+
+### theme
+
+# ISCH\_ExportDocumentTypeSpecificParams.theme property
+
+主题
+
+## Signature
+
+```typescript
+theme?: 'Default' | 'White on Black' | 'Black on White';
+```

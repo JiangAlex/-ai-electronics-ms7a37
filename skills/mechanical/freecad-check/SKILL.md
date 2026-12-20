@@ -1,1 +1,52 @@
-LS0tCm5hbWU6IGZyZWVjYWQtY2hlY2sKZGVzY3JpcHRpb246ICJtZWNoYW5pY2FsLWFnZW50IOWwiOeUqO+8mueUqCBGcmVlQ0FEIOaJueasoeaqouafpeWkluauvOiNieeov+OAguafpSBTVEVQL1NUTCDlsLrlr7joiIfpq5TnqY3jgIHlpJbmrrzoiIcgUENCIC8g6Zu25Lu255qE5bmy5raJ6auU56mN6IiH5pyA5bCP6ZaT6ZqZ44CB5oqKIE9wZW5TQ0FEIOeahCBTVEwg6L2J5oiQIFNURVDjgILlgZogRzQg5YmN572u55qE5bmy5raJ44CB6KOd6YWN56m66ZaT5qqi5p+l5pmC5L2/55So44CCIgp2ZXJzaW9uOiAwLjEuMApwbGF0Zm9ybXM6IFtsaW51eF0KbWV0YWRhdGE6CiAgaGVybWVzOgogICAgdGFnczogW01lY2hhbmljYWwsIEZyZWVDQUQsIFNURVAsIEludGVyZmVyZW5jZV0KLS0tCgojIGZyZWVjYWQtY2hlY2vvvJpGcmVlQ0FEIOaJueasoeaqouafpQoK5YWI6YG15a6IIGBhaS1lbGVjdHJvbmljcy13b3JrZmxvd2DjgILlpJbmrrzmnKzouqvnlKggYG9wZW5zY2FkLXJlbmRlcmAg55Si55Sf77yb5pysIHNraWxsIOiyoOiyrOaqouafpeiIh+i9ieaqlOOAggoKIyMg5oyH5Luk77yI5ZSv5LiA5YWB6Kix55qE55So5rOV77yM55SoIGB0ZXJtaW5hbGAg5Z+36KGM77yM5LiA5qyh5LiA5YCL77yM5LiN5Yqg566h57ea5oiW6YeN5bCO5ZCR77yJCgpgYGAKL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdG9vbHMvc2NyaXB0cy9mcmVlY2FkX2NoZWNrLnB5IGluZm8gPOe1leWwjei3r+W+kS5zdGVwfC5zdGw+Ci9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvZnJlZWNhZF9jaGVjay5weSBpbnRlcmZlcmVuY2UgPOWkluauvOe1leWwjei3r+W+kT4gPOmbtuS7tue1leWwjei3r+W+kT4gW3gseSx6XQovaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL2ZyZWVjYWRfY2hlY2sucHkgdG8tc3RlcCA857WV5bCN6Lev5b6RLnN0bD4KYGBgCgotIOS4jeimgeebtOaOpeWRvOWPqyBgZnJlZWNhZGAgLyBgZnJlZWNhZC5jbWRg77yM5LiN6KaB55SoIGBleGVjdXRlX2NvZGVg77yM5LiN6KaB6Ieq5bex5a+r56iL5byP5YiG5p6Q5qih5Z6L44CCCgojIyDlkITmjIfku6QKCnwg5oyH5LukIHwg6K6A5Y+WIHwg6Ly45Ye6IHwg55So6YCUIHwKfC0tLXwtLS18LS0tfC0tLXwKfCBgaW5mb2AgfCBgMDRfbWVjaGFuaWNhbC9kcmFmdHMvYCDmiJYgYDAzX3BjYi9kcmFmdHMvYCDnmoQgU1RFUC9TVEwgfCDlj6rlm57lgrMgSlNPTiB8IOWwuuWvuOOAgemrlOepjeOAgeaYr+WQpueCuuacieaViOWvpumrlCB8CnwgYGludGVyZmVyZW5jZWAgfCDlpJbmrrzvvJpgMDRfbWVjaGFuaWNhbC9kcmFmdHMvYO+8m+mbtuS7tu+8muWQjOWwiOahiCBgMDRfbWVjaGFuaWNhbC9kcmFmdHMvYCDmiJYgYDAzX3BjYi9kcmFmdHMvYCB8IGAwNF9tZWNoYW5pY2FsL2RyYWZ0cy885aSW5q68Pl9fPOmbtuS7tj5bX29mZuKApl1faW50ZXJmZXJlbmNlLmpzb25gIHwg5bmy5raJ6auU56mN44CB5pyA5bCP6ZaT6ZqZ44CB5bmy5raJ5L2N572u5aSW5qGGIHwKfCBgdG8tc3RlcGAgfCBgMDRfbWVjaGFuaWNhbC9kcmFmdHMvYCDnmoQgU1RMIHwg5ZCM5ZCNIGAuc3RlcGAgfCDmioogT3BlblNDQUQgU1RMIOi9ieaIkOiNieeovyBTVEVQIHwKCmBbeCx5LHpdYCDmmK/miorpm7bku7blubPnp7vnmoTph4/vvIhtbe+8ie+8jOeUqOS+huippuS4jeWQjOaTuuaUvuS9jee9ruOAggoKIyMg57WQ5p6c5oCO6bq855yLCgotIGBpbnRlcmZlcmVuY2Vfdm9sdW1lX21tMyA+IDBg77ya5pyJ5bmy5raJ77yM55yLIGBpbnRlcmZlcmVuY2VfYmJveF9taW4vbWF4YCDmib7kvY3nva7jgIIKLSBgaW50ZXJmZXJlbmNlX3ZvbHVtZV9tbTMgPSAwYCDkuJQgYG1pbl9jbGVhcmFuY2VfbW1gIOW+iOWwj++8muiyvOWQiOaIlumWk+mameS4jei2s++8jOWwjeeFp+WFrOW3rumcgOaxguWIpOaWt+OAggotIGBwYXJ0X291dHNpZGVfZW5jbG9zdXJlX2Jib3g6IHRydWVg77ya6Zu25Lu26LaF5Ye65aSW5q685aSW5qGG44CCCi0g57WQ5p6c6IiH6Ly45YWl5qqU6YO96KiY5LqGIFNIQTI1Nu+8m+S4jeacg+imhuiTi+iIiue1kOaenO+8jOimgeaUueWwseWPpuWtmOaWsOeJiOacrOWGjeaqouafpeOAggoKIyMg5rKS5pyJIFBDQiAzRCDmqKHlnovmmYIKCi0g5Y+v5Lul5YWI55SoIGBvcGVuc2NhZC1yZW5kZXJgIOWcqCBgMDRfbWVjaGFuaWNhbC9kcmFmdHMvYCDlgZrkuIDlgIsgKipQQ0Ig5aSW5b2i5Lyw566X5qih5Z6LKirvvIjmnb/lrZDvvIvkuLvopoHpq5jlhYPku7bnmoTmlrnloYrvvInvvIzmqpTlkI3lr6sgYHBjYl9lbnZlbG9wZV9lc3RpbWF0ZV92MC4xXzzml6XmnJ8+LnNjYWRg77yM5Y+D5pW45Y2A5q+P5YCL5bC65a+45qiZ44CM5Lyw566XIC8g5b6F6YeP5ris44CN6IiH5L6G5rqQ44CCCi0g5Zue5aCx5pmC5b+F6aCI5a+r5piO44CM6Zu25Lu25qih5Z6L54K65Lyw566X44CN77yM57WQ5p6c5Y+q6IO955W25Yid5q2l5Y+D6ICD44CCCi0g55yf5q2j55qEIFBDQiBTVEVQIOimgeetiSBwY2ItYWdlbnQgLyBFYXN5RURBIOWMr+WHuuWIsCBgMDNfcGNiL2RyYWZ0cy9g44CCCgojIyDlm57loLHmmYLopoHlr6vmuIXmpZoKCi0g6YCZ5piv6I2J56i/5qqi5p+l77yM5LiN5Luj6KGoIEc0IOmAmumBjuOAggotIFNUTCDmmK8gbWVzaO+8jOi9ieaPm+acieWwj+iqpOW3ru+8m+acquWQq+WFrOW3ruWghueWiuOAggotIOWTquS6m+mbtuS7tuaooeWei+aYr+S8sOeul+OAggo=
+---
+name: freecad-check
+description: "mechanical-agent 專用：用 FreeCAD 批次檢查外殼草稿。查 STEP/STL 尺寸與體積、外殼與 PCB / 零件的干涉體積與最小間隙、把 OpenSCAD 的 STL 轉成 STEP。做 G4 前置的干涉、裝配空間檢查時使用。"
+version: 0.1.0
+platforms: [linux]
+metadata:
+  hermes:
+    tags: [Mechanical, FreeCAD, STEP, Interference]
+---
+
+# freecad-check：FreeCAD 批次檢查
+
+先遵守 `ai-electronics-workflow`。外殼本身用 `openscad-render` 產生；本 skill 負責檢查與轉檔。
+
+## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
+
+```
+/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py info <絕對路徑.step|.stl>
+/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py interference <外殼絕對路徑> <零件絕對路徑> [x,y,z]
+/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py to-step <絕對路徑.stl>
+```
+
+- 不要直接呼叫 `freecad` / `freecad.cmd`，不要用 `execute_code`，不要自己寫程式分析模型。
+
+## 各指令
+
+| 指令 | 讀取 | 輸出 | 用途 |
+|---|---|---|---|
+| `info` | `04_mechanical/drafts/` 或 `03_pcb/drafts/` 的 STEP/STL | 只回傳 JSON | 尺寸、體積、是否為有效實體 |
+| `interference` | 外殼：`04_mechanical/drafts/`；零件：同專案 `04_mechanical/drafts/` 或 `03_pcb/drafts/` | `04_mechanical/drafts/<外殼>__<零件>[_off…]_interference.json` | 干涉體積、最小間隙、干涉位置外框 |
+| `to-step` | `04_mechanical/drafts/` 的 STL | 同名 `.step` | 把 OpenSCAD STL 轉成草稿 STEP |
+
+`[x,y,z]` 是把零件平移的量（mm），用來試不同擺放位置。
+
+## 結果怎麼看
+
+- `interference_volume_mm3 > 0`：有干涉，看 `interference_bbox_min/max` 找位置。
+- `interference_volume_mm3 = 0` 且 `min_clearance_mm` 很小：貼合或間隙不足，對照公差需求判斷。
+- `part_outside_enclosure_bbox: true`：零件超出外殼外框。
+- 結果與輸入檔都記了 SHA256；不會覆蓋舊結果，要改就另存新版本再檢查。
+
+## 沒有 PCB 3D 模型時
+
+- 可以先用 `openscad-render` 在 `04_mechanical/drafts/` 做一個 **PCB 外形估算模型**（板子＋主要高元件的方塊），檔名寫 `pcb_envelope_estimate_v0.1_<日期>.scad`，參數區每個尺寸標「估算 / 待量測」與來源。
+- 回報時必須寫明「零件模型為估算」，結果只能當初步參考。
+- 真正的 PCB STEP 要等 pcb-agent / EasyEDA 匯出到 `03_pcb/drafts/`。
+
+## 回報時要寫清楚
+
+- 這是草稿檢查，不代表 G4 通過。
+- STL 是 mesh，轉換有小誤差；未含公差堆疊。
+- 哪些零件模型是估算。

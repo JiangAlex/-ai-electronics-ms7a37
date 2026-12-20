@@ -1,1 +1,28 @@
-IyBFQXV0b1JvdXRpbmdDb3JuZXIKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgroh6rliqjluIPnur8gLSDmi5Dop5IKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYEw0NWAgfCBzdHJpbmcgfCA0NeW6piB8CnwgYEw5MGAgfCBzdHJpbmcgfCA5MOW6puaLkOinkiB8CnwgYEE5MGAgfCBzdHJpbmcgfCA5MOW6puWchuW8p+aLkOinkiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1hdXRvLXJvdXRpbmctY29ybmVyLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1hdXRvLXJvdXRpbmctY29ybmVyLm1kKQoK
+# EAutoRoutingCorner
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+自动布线 - 拐角
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `L45` | string | 45度 |
+| `L90` | string | 90度拐角 |
+| `A90` | string | 90度圆弧拐角 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-auto-routing-corner.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-auto-routing-corner.md)
+

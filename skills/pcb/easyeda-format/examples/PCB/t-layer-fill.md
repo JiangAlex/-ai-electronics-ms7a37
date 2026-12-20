@@ -1,1 +1,15 @@
-IyBUTGF5ZXJGaWxsIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJMQVlFUl9GSUxMIiwidGlja2V0IjoxOCwiaWQiOiJbXCJMQVlFUl9GSUxMXCIsMV0ifXx8eyJmaWxsIjpbeyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibmV0TmFtZSI6IkdORCIsIndpZHRoIjowLjIsInBhdGgiOltbIlIiLDEwMCwxMDAsMjAwLDEwMCwwLDBdXSwibG9ja2VkIjpmYWxzZSwiekluZGV4IjoxLCJyZWZzIjpbXSwic3BlY2lhbENvbG9yIjoiIn1dfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvbGF5ZXJfZmlsbC5tZCkKCg==
+# TLayerFill 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"LAYER_FILL","ticket":18,"id":"[\"LAYER_FILL\",1]"}||{"fill":[{"partitionId":"","groupId":"0","netName":"GND","width":0.2,"path":[["R",100,100,200,100,0,0]],"locked":false,"zIndex":1,"refs":[],"specialColor":""}]}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/layer_fill.md)
+

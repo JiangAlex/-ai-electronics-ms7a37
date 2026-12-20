@@ -1,1 +1,40 @@
-IyBCbGVuZGVyIGhlYWRsZXNzIHRlc3QgKHNwZWMgwqcxMS40IC8gwqcxNS1EKTogaW1wb3J0IFNUTCwgcmVuZGVyIGEgUE5HIHdpdGggQ3ljbGVzIChDUFUpLgppbXBvcnQgb3MKaW1wb3J0IGJweQoKT1VUID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCnN0bCA9IG9zLnBhdGguam9pbihPVVQsICJib3guc3RsIikKcG5nID0gb3MucGF0aC5qb2luKE9VVCwgImJsZW5kZXJfcmVuZGVyLnBuZyIpCgpicHkub3BzLndtLnJlYWRfZmFjdG9yeV9zZXR0aW5ncyh1c2VfZW1wdHk9VHJ1ZSkKYnB5Lm9wcy53bS5zdGxfaW1wb3J0KGZpbGVwYXRoPXN0bCkKb2JqID0gYnB5LmNvbnRleHQuc2VsZWN0ZWRfb2JqZWN0c1swXQoKY2FtX2RhdGEgPSBicHkuZGF0YS5jYW1lcmFzLm5ldygiY2FtIikKY2FtID0gYnB5LmRhdGEub2JqZWN0cy5uZXcoImNhbSIsIGNhbV9kYXRhKQpicHkuY29udGV4dC5zY2VuZS5jb2xsZWN0aW9uLm9iamVjdHMubGluayhjYW0pCmNhbS5sb2NhdGlvbiA9ICgxMTAsIC05MCwgODApCmRpcmVjdGlvbiA9IG9iai5sb2NhdGlvbi5jb3B5KCkKZGlyZWN0aW9uLnggKz0gMzA7IGRpcmVjdGlvbi55ICs9IDE3OyBkaXJlY3Rpb24ueiArPSA2CnJvdCA9IChkaXJlY3Rpb24gLSBjYW0ubG9jYXRpb24pLnRvX3RyYWNrX3F1YXQoIi1aIiwgIlkiKQpjYW0ucm90YXRpb25fZXVsZXIgPSByb3QudG9fZXVsZXIoKQpicHkuY29udGV4dC5zY2VuZS5jYW1lcmEgPSBjYW0KCmxpZ2h0X2RhdGEgPSBicHkuZGF0YS5saWdodHMubmV3KCJzdW4iLCB0eXBlPSJTVU4iKQpsaWdodF9kYXRhLmVuZXJneSA9IDMKbGlnaHQgPSBicHkuZGF0YS5vYmplY3RzLm5ldygic3VuIiwgbGlnaHRfZGF0YSkKbGlnaHQucm90YXRpb25fZXVsZXIgPSAoMC44LCAwLjIsIDAuNikKYnB5LmNvbnRleHQuc2NlbmUuY29sbGVjdGlvbi5vYmplY3RzLmxpbmsobGlnaHQpCgpzY2VuZSA9IGJweS5jb250ZXh0LnNjZW5lCnNjZW5lLnJlbmRlci5lbmdpbmUgPSAiQ1lDTEVTIgpzY2VuZS5jeWNsZXMuZGV2aWNlID0gIkNQVSIKc2NlbmUuY3ljbGVzLnNhbXBsZXMgPSAxNgpzY2VuZS5yZW5kZXIucmVzb2x1dGlvbl94ID0gNjQwCnNjZW5lLnJlbmRlci5yZXNvbHV0aW9uX3kgPSA0MDAKc2NlbmUucmVuZGVyLmZpbGVwYXRoID0gcG5nCmJweS5vcHMucmVuZGVyLnJlbmRlcih3cml0ZV9zdGlsbD1UcnVlKQoKcHJpbnQoIkJMRU5ERVJfVkVSU0lPTiIsIGJweS5hcHAudmVyc2lvbl9zdHJpbmcpCnByaW50KCJJTVBPUlRFRCIsIG9iai5uYW1lLCAiVkVSVFMiLCBsZW4ob2JqLmRhdGEudmVydGljZXMpKQpwcmludCgiUE5HX0JZVEVTIiwgb3MucGF0aC5nZXRzaXplKHBuZykpCg==
+# Blender headless test (spec §11.4 / §15-D): import STL, render a PNG with Cycles (CPU).
+import os
+import bpy
+
+OUT = os.path.dirname(os.path.abspath(__file__))
+stl = os.path.join(OUT, "box.stl")
+png = os.path.join(OUT, "blender_render.png")
+
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.wm.stl_import(filepath=stl)
+obj = bpy.context.selected_objects[0]
+
+cam_data = bpy.data.cameras.new("cam")
+cam = bpy.data.objects.new("cam", cam_data)
+bpy.context.scene.collection.objects.link(cam)
+cam.location = (110, -90, 80)
+direction = obj.location.copy()
+direction.x += 30; direction.y += 17; direction.z += 6
+rot = (direction - cam.location).to_track_quat("-Z", "Y")
+cam.rotation_euler = rot.to_euler()
+bpy.context.scene.camera = cam
+
+light_data = bpy.data.lights.new("sun", type="SUN")
+light_data.energy = 3
+light = bpy.data.objects.new("sun", light_data)
+light.rotation_euler = (0.8, 0.2, 0.6)
+bpy.context.scene.collection.objects.link(light)
+
+scene = bpy.context.scene
+scene.render.engine = "CYCLES"
+scene.cycles.device = "CPU"
+scene.cycles.samples = 16
+scene.render.resolution_x = 640
+scene.render.resolution_y = 400
+scene.render.filepath = png
+bpy.ops.render.render(write_still=True)
+
+print("BLENDER_VERSION", bpy.app.version_string)
+print("IMPORTED", obj.name, "VERTS", len(obj.data.vertices))
+print("PNG_BYTES", os.path.getsize(png))

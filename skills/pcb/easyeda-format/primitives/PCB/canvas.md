@@ -1,1 +1,71 @@
-IyBUQ2FudmFzCgo+IOi/lOWbniBbUENCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKCiMjIOWumuS5iQoK55S75biD6YWN572uCgrkuIDku73mlofmoaPph4wqKuWPquacieS4gOadoSoq77yIYHR5cGU6IkNBTlZBUyJg77yJ77ya5o+P6L+w6L+Z5Z2X55S75biDKirmgI7kuYjnnIsqKiDigJTigJQg5Y6f54K544CB5pi+56S65Y2V5L2N44CBCue9keagvOS4juagheagvOWwuuWvuOOAgee9keagvOexu+Wei+OAgemrmOS6ruS6ruW6puOAgeWbvuWxguS6ruW6puOAguWugyoq5LiN5o+P6L+w5Lu75L2V5Zu+5YWDKirvvIwK5LmfKirkuI3mlLnlj5jlm77lhYPmlbDmja7nmoTljZXkvY3lj6PlvoQqKu+8iOWQhOWtl+auteeahOWNleS9jeingeWtl+auteivtOaYju+8ieOAggoK4pqg77iPIOacgOW4uOingeeahOivr+eUqOaYr+aLvyBgb3JpZ2luWGAgLyBgb3JpZ2luWWAg5Y67KirlubPnp7vlm77lhYMqKu+8muWbvuWFg+WtmOeahOaYryoq57ud5a+55Z2Q5qCHKirvvIwK5Y6f54K55Y+q5piv44CM572R5qC855u45L2NIC8g55u45py65a+55YeG54K5IC8g5Z2Q5qCH5pi+56S66Zu254K544CN5LiJ5Lu25LqL55qE5YWx5ZCM5Z+65YeG77yM5pS55a6DKirkuI3kvJrmkKzliqjlm77lhYMqKuOAggoK4pqg77iPIGB1bml0YCAqKuWPquW9seWTjeaYvuekuioq77yM5LiU5Y+W5YC85pivKirlsI/lhpnlrZfpnaLph48qKiBgbW1gIC8gYG1pbGAg4oCU4oCUIOWGmeaIkOWkp+WGmeS8muiuqeaVtOadoSBDQU5WQVMK6KKr5Lii5byD77yb5ZCM55CG5ZCE5bC65a+45a2X5q615oGS5Li6IG1pbO+8jOS4jemajyBgdW5pdGAg5Y+Y44CCCgppZCDmmK8qKuWbuuWumuWNleS+i+WQjSoqIGAiQ0FOVkFTImDvvIjov5nnsbsqKuWbuuWumuWNleS+iyBpZCoqIOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwgb3JpZ2luWCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOeUu+W4g+WOn+eCuSBY77ya5a6D5pivKirnu53lr7nlnZDmoIfph4znmoTkuIDkuKrln7rlh4bplJrngrkqKu+8jOWQjOaXtuWFheW9k+S4ieS7tuS6i+KAlOKAlCAqKue9keagvOS4juagh+WwuueahOebuOS9jeWfuuWHhioq44CBKirmiZPlvIDmlofmoaPml7bnm7jmnLrlr7nlh4bnmoTngrkqKuOAgSDku6Xlj4oqKuWxnuaAp+mdouadv+aYvuekuuWdkOagh+eahOmbtueCuSoq77yI5pi+56S65YC8ID0g5Zu+5YWD5Z2Q5qCHIOKIkiDljp/ngrnvvInjgIIg5Y2V5L2NICoqbWlsKirvvIg9IOWGhemDqOWAvCDDlzEw77yM5LiO5pys5Zu+5YWD5Z2Q5qCH5ZCM5Y+j5b6E77ybKirkuI4gYHVuaXRgIOWtl+auteaXoOWFsyoq4oCU4oCUIGB1bml0YCDlj6rlvbHlk43mmL7npLrvvInjgILmnKzln5/lhoXpg6ggWSDovbTlkJHkuIrvvIzmlYUgKipvcmlnaW5ZIOWinuWkpyA9IOWQkeS4iioq44CCIOKaoO+4jyAqKuWug+e7neS4jeaYr+OAjOWbvuWFg+WdkOagh+eahOW5s+enu+mHj+OAjSoq77ya5Zu+5YWD5a2Y55qE5pivKirnu53lr7nlnZDmoIcqKu+8jCDmlLnljp/ngrkqKuS4jeS8mioq5pCs5Yqo5Zu+5YWD77yI5ZSv5LiA5Lya6Lef552A5Yqo55qE5pivIEZPT1RQUklOVCDmlofmoaPph4znmoQqKumakOiXj+WxnuaApyoq77yMIOS/neaMgeWug+S7rOeahOebuOWvueWBj+enu++8ieOAgioq6K+755uY5pe25LiN6KaB5ou/IG9yaWdpblgvb3JpZ2luWSDljrvlubPnp7vlm77lhYPjgIIqKiDnnJ/mnLrlh6DkuY7mgZLkuLogYDBg77yI5pys5py66K+t5paZIDE4NjQg5p2hIENBTlZBUyDph4wgMTg1OCDmnaHmmK8gMO+8ieOAgiB8Cnwgb3JpZ2luWSB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOeUu+W4g+WOn+eCuSBZ77ya5ZCr5LmJ44CB5Y2V5L2N5LiO5rOo5oSP5LqL6aG55ZCMIGBvcmlnaW5YYO+8iCoq5pys5Z+fIFkg5ZCR5LiK77yM5aKe5aSnID0g5ZCR5LiKKirvvInjgIIg55yf5py65Yeg5LmO5oGS5Li6IGAwYOOAgiB8CnwgdW5pdCB8IGBzdHJpbmdgIHwg4pyTIHwgZW51bTogbW0sIG1pbCB8IOaYvuekuuWNleS9jeOAguWPluWAvOaYryoq5bCP5YaZ5a2X6Z2i6YePIGBtbWAgLyBgbWlsYCoq77yM5YW25a6D5YC877yI5ZCr5aSn5YaZIGBNTWAgLyBgTUlMYO+8ieS8muWvvOiHtCDmlbTmnaEgQ0FOVkFTIOiiq+S4ouW8g+KAlOKAlOino+eggeerr+aMieWwj+WGmeavlOi+g++8jOecn+acuuagt+acrOWPquaciSBgIm1pbCJgIC8gYCJtbSJg44CB5peg5LiA5aSn5YaZ44CCICoq5LiN6KaB54Wn5p6a5Li+5oiQ5ZGY5ZCN5YaZ5oiQ5aSn5YaZ44CCKiog5rOo77yaKirlroPlj6rlvbHlk43mmL7npLrvvIzkuI3mlLnlj5jku7vkvZXmlbDlgLzlrZfmrrXnmoTljZXkvY3lj6PlvoQqKiDigJTigJQgYG9yaWdpblhgIC8gYG9yaWdpbllg44CBIGBncmlkWFNpemVgIC8gYHNuYXBYU2l6ZWAg6L+Z5Lqb5Zyo5pys5qC85byP6YeM5oGS5Li6IG1pbO+8jOS4jemajyBgdW5pdGAg5Y+Y44CCIHwKfCBncmlkWFNpemUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnvZHmoLzlsLrlr7ggWO+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yM5LiO5pys5Zu+5YWD5Z2Q5qCH5ZCM5Y+j5b6E77yJ44CCIOKaoO+4jyAqKuWtmOmHj+mHjOacieS4jeaMieatpOWPo+W+hOWGmeeahOiusOW9lSoq77ya5pys5py66K+t5paZ5Lit57qmIDI1MCDmnaEgYHVuaXQ6Im1tImAg55qEIENBTlZBUyDph4zvvIwgYHNuYXBYU2l6ZWAg5b2i5aaCIGAwLjAzOTM3YCAvIGAxLjU3NDgwM2Ag4oCU4oCUIOaVsOWAvOS4iuaBsOWlveaYr+OAjCoq5oqKIG1tIOWAvOW9kyBpbmNoIOWGmSoq44CN55qE57uT5p6cIO+8iOWGmeWFpeaWueS4jeaYr+acrOS7k+eahOe8lueggeWZqO+8ieOAgioq6YGH5Yiw6L+Z57G75pWw5YC86K+357uT5ZCIIGB1bml0YCDliKTmlq0qKu+8jOWIq+S4gOW+i+aMiSBtaWwg56Gs6K+744CCIHwKfCBncmlkWVNpemUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnvZHmoLzlsLrlr7ggWe+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIHwKfCBzbmFwWFNpemUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmoIXmoLzlsLrlr7ggWO+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIHwKfCBzbmFwWVNpemUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmoIXmoLzlsLrlr7ggWe+8iCoqbWlsKirvvJvlhpnnm5ggw5cxMOOAgeivu+ebmCDDtzEw77yJ44CC5Y+j5b6E5LiO5Z2R5ZCMIGBncmlkWFNpemVgIHwKfCBhbHRTbmFwWFNpemUgfCBgbnVtYmVyYCB8ICB8IC0gfCBBbHQg5qCF5qC85bC65a+4IFjjgIIg4pqg77iPICoq5Y+j5b6E5LiOIGBncmlkWFNpemVgIC8gYHNuYXBYU2l6ZWAg5LiN5ZCMKirvvJrlroPlhpnor7vpg70qKuS4jeWBmiDDlzEwL8O3MTAqKu+8jCDljZXkvY3mmK8gYHVuaXRgIOWtl+auteaJgOaMh+WumueahCoq5pi+56S65Y2V5L2NKirjgIIqKuS4jeimgeaMieS4iumdouWHoOS4quWtl+auteeahOaNoueul+aWueW8j+adpeeul+Wug+OAgioqIOKaoO+4jyAqKue8uuecgeaXtuWbnumAgOaIkOivpeWxgiBgZ3JpZFhTaXplYCDDtzEwIOWQjueahOWGhemDqOWAvCoq77yI5Y+W5LiN5Yiw5YC85pe25Zue6YCA5oiQIGBncmlkWFNpemUgLyAxMGDvvInvvIwg5LiOKirmmL7lvI/otYvlgLzml7bnlKjnmoTljp/lp4vnm5jlgLwqKuWPo+W+hCoq5LiN5LiA6Ie0KirjgIIqKueUn+aIkOaVsOaNruaXtuivt+aYvuW8j+WGmeS4iioq77yM5LiN6KaB5L6d6LWW57y655yB44CCIHwKfCBhbHRTbmFwWVNpemUgfCBgbnVtYmVyYCB8ICB8IC0gfCBBbHQg5qCF5qC85bC65a+4IFnjgILlj6PlvoTlkIwgYGFsdFNuYXBYU2l6ZWDvvIjkuI3lgZogw5cxMC/DtzEw77yM5Y2V5L2N6ZqPIGB1bml0YO+8myAqKue8uuecgeaXtuWQjOagt+WbnumAgOS4uiBgZ3JpZFlTaXplYCDDtzEwIOWQjueahOWGhemDqOWAvCoq77yJ44CCIHwKfCBncmlkVHlwZSB8IFtFR3JpZFR5cGVdKC4uL1JFRkVSRU5DRS9lLWdyaWQtdHlwZS5tZCkgfCDinJMgfCAtIHwg5Y+W5YC86IyD5Zu077yaTk9ORe+8iOaXoO+8ieOAgUdSSUTvvIjnvZHmoLzvvInjgIFPVVRMRVRT77yI572R54K577yJIHwKfCBtdWx0aUdyaWRUeXBlIHwgW0VHcmlkVHlwZV0oLi4vUkVGRVJFTkNFL2UtZ3JpZC10eXBlLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpOT05F77yI5peg77yJ44CBR1JJRO+8iOe9keagvO+8ieOAgU9VVExFVFPvvIjnvZHngrnvvIkgfAp8IG11bHRpR3JpZFJhdGlvIHwgYG51bWJlcmAgfCAgfCAtIHwg5Yqg57KX572R5qC85YCN5pWw44CCIOWQiOazleWPluWAvCDiiaUgMe+8myoq5bCP5LqOIDEg5pe25Lya6KKr5by65Yi25oiQIDUqKu+8iGBnZXRHcmlkUmF0aW9gIOWFnOW6le+8ieOAgiDotJ/lgLzmiJYgTmFOIOS8muWvvOiHtOaVtOadoSBDQU5WQVMg6KKr5Lii5byD44CCIHwKfCBoaWdobGlnaHRWYWx1ZSB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOmrmOS6ruS6ruW6puWAvO+8mioqMCB+IDAuOTkg55qE5q+U5L6LKirvvIjkuI3mmK/nmb7liIbmr5TjgIHkuI3mmK8gMH4xMDDvvInjgIIg5aSn5LqOIDAuOTkg5Lya6KKr5aS55YiwIDAuOTnvvJvpu5jorqQgMC4144CCIHwKfCBsYXllckJyaWdodG5lc3MgfCBbRUxheWVyQnJpZ2h0bmVzc10oLi4vUkVGRVJFTkNFL2UtbGF5ZXItYnJpZ2h0bmVzcy5tZCkgfCDinJMgfCAtIHwg5Y+W5YC86IyD5Zu077yaTk9STUFM77yI5q2j5bi45Lqu5bqm77yJ44CBSU5BQ1RJVkVfR1JBWe+8iOmdnua/gOa0u+Wxgue9rueBsO+8ieOAgUlOQUNUSVZFX0hJRERFTu+8iOmdnua/gOa0u+WxgumakOiXj++8iSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1jYW52YXMuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvcmlnaW5YYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG9yaWdpbllgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdW5pdGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBncmlkWFNpemVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZ3JpZFlTaXplYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHNuYXBYU2l6ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzbmFwWVNpemVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZ3JpZFR5cGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbXVsdGlHcmlkVHlwZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBoaWdobGlnaHRWYWx1ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsYXllckJyaWdodG5lc3NgOiDlv4XpnIDlrZfmrrUgfAp8IGVudW0gfCBFUlJPUiB8IGB1bml0YDog5YWB6K645YC8OiBtbSwgbWlsIHwKfCBlbnVtIHwgRVJST1IgfCBgZ3JpZFR5cGVgOiDlhYHorrjlgLw6IE5PTkUsIEdSSUQsIE9VVExFVFMgfAp8IGVudW0gfCBFUlJPUiB8IGBtdWx0aUdyaWRUeXBlYDog5YWB6K645YC8OiBOT05FLCBHUklELCBPVVRMRVRTIHwKfCBlbnVtIHwgRVJST1IgfCBgbGF5ZXJCcmlnaHRuZXNzYDog5YWB6K645YC8OiBOT1JNQUwsIElOQUNUSVZFX0dSQVksIElOQUNUSVZFX0hJRERFTiB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1jYW52YXMubWQpCgo=
+# TCanvas
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+画布配置
+
+一份文档里**只有一条**（`type:"CANVAS"`）：描述这块画布**怎么看** —— 原点、显示单位、
+网格与栅格尺寸、网格类型、高亮亮度、图层亮度。它**不描述任何图元**，
+也**不改变图元数据的单位口径**（各字段的单位见字段说明）。
+
+⚠️ 最常见的误用是拿 `originX` / `originY` 去**平移图元**：图元存的是**绝对坐标**，
+原点只是「网格相位 / 相机对准点 / 坐标显示零点」三件事的共同基准，改它**不会搬动图元**。
+
+⚠️ `unit` **只影响显示**，且取值是**小写字面量** `mm` / `mil` —— 写成大写会让整条 CANVAS
+被丢弃；同理各尺寸字段恒为 mil，不随 `unit` 变。
+
+id 是**固定单例名** `"CANVAS"`（这类**固定单例 id** 见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| originX | `number` | ✓ | - | 画布原点 X：它是**绝对坐标里的一个基准锚点**，同时充当三件事—— **网格与标尺的相位基准**、**打开文档时相机对准的点**、 以及**属性面板显示坐标的零点**（显示值 = 图元坐标 − 原点）。 单位 **mil**（= 内部值 ×10，与本图元坐标同口径；**与 `unit` 字段无关**—— `unit` 只影响显示）。本域内部 Y 轴向上，故 **originY 增大 = 向上**。 ⚠️ **它绝不是「图元坐标的平移量」**：图元存的是**绝对坐标**， 改原点**不会**搬动图元（唯一会跟着动的是 FOOTPRINT 文档里的**隐藏属性**， 保持它们的相对偏移）。**读盘时不要拿 originX/originY 去平移图元。** 真机几乎恒为 `0`（本机语料 1864 条 CANVAS 里 1858 条是 0）。 |
+| originY | `number` | ✓ | - | 画布原点 Y：含义、单位与注意事项同 `originX`（**本域 Y 向上，增大 = 向上**）。 真机几乎恒为 `0`。 |
+| unit | `string` | ✓ | enum: mm, mil | 显示单位。取值是**小写字面量 `mm` / `mil`**，其它值（含大写 `MM` / `MIL`）会导致 整条 CANVAS 被丢弃——解码端按小写比较，真机样本只有 `"mil"` / `"mm"`、无一大写。 **不要照枚举成员名写成大写。** 注：**它只影响显示，不改变任何数值字段的单位口径** —— `originX` / `originY`、 `gridXSize` / `snapXSize` 这些在本格式里恒为 mil，不随 `unit` 变。 |
+| gridXSize | `number` | ✓ | - | 网格尺寸 X（**mil**；写盘 ×10、读盘 ÷10，与本图元坐标同口径）。 ⚠️ **存量里有不按此口径写的记录**：本机语料中约 250 条 `unit:"mm"` 的 CANVAS 里， `snapXSize` 形如 `0.03937` / `1.574803` —— 数值上恰好是「**把 mm 值当 inch 写**」的结果 （写入方不是本仓的编码器）。**遇到这类数值请结合 `unit` 判断**，别一律按 mil 硬读。 |
+| gridYSize | `number` | ✓ | - | 网格尺寸 Y（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize` |
+| snapXSize | `number` | ✓ | - | 栅格尺寸 X（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize` |
+| snapYSize | `number` | ✓ | - | 栅格尺寸 Y（**mil**；写盘 ×10、读盘 ÷10）。口径与坑同 `gridXSize` |
+| altSnapXSize | `number` |  | - | Alt 栅格尺寸 X。 ⚠️ **口径与 `gridXSize` / `snapXSize` 不同**：它写读都**不做 ×10/÷10**， 单位是 `unit` 字段所指定的**显示单位**。**不要按上面几个字段的换算方式来算它。** ⚠️ **缺省时回退成该层 `gridXSize` ÷10 后的内部值**（取不到值时回退成 `gridXSize / 10`）， 与**显式赋值时用的原始盘值**口径**不一致**。**生成数据时请显式写上**，不要依赖缺省。 |
+| altSnapYSize | `number` |  | - | Alt 栅格尺寸 Y。口径同 `altSnapXSize`（不做 ×10/÷10，单位随 `unit`； **缺省时同样回退为 `gridYSize` ÷10 后的内部值**）。 |
+| gridType | [EGridType](../REFERENCE/e-grid-type.md) | ✓ | - | 取值范围：NONE（无）、GRID（网格）、OUTLETS（网点） |
+| multiGridType | [EGridType](../REFERENCE/e-grid-type.md) | ✓ | - | 取值范围：NONE（无）、GRID（网格）、OUTLETS（网点） |
+| multiGridRatio | `number` |  | - | 加粗网格倍数。 合法取值 ≥ 1；**小于 1 时会被强制成 5**（`getGridRatio` 兜底）。 负值或 NaN 会导致整条 CANVAS 被丢弃。 |
+| highlightValue | `number` | ✓ | - | 高亮亮度值：**0 ~ 0.99 的比例**（不是百分比、不是 0~100）。 大于 0.99 会被夹到 0.99；默认 0.5。 |
+| layerBrightness | [ELayerBrightness](../REFERENCE/e-layer-brightness.md) | ✓ | - | 取值范围：NORMAL（正常亮度）、INACTIVE_GRAY（非激活层置灰）、INACTIVE_HIDDEN（非激活层隐藏） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-canvas.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `originX`: 必需字段 |
+| required | ERROR | `originY`: 必需字段 |
+| required | ERROR | `unit`: 必需字段 |
+| required | ERROR | `gridXSize`: 必需字段 |
+| required | ERROR | `gridYSize`: 必需字段 |
+| required | ERROR | `snapXSize`: 必需字段 |
+| required | ERROR | `snapYSize`: 必需字段 |
+| required | ERROR | `gridType`: 必需字段 |
+| required | ERROR | `multiGridType`: 必需字段 |
+| required | ERROR | `highlightValue`: 必需字段 |
+| required | ERROR | `layerBrightness`: 必需字段 |
+| enum | ERROR | `unit`: 允许值: mm, mil |
+| enum | ERROR | `gridType`: 允许值: NONE, GRID, OUTLETS |
+| enum | ERROR | `multiGridType`: 允许值: NONE, GRID, OUTLETS |
+| enum | ERROR | `layerBrightness`: 允许值: NORMAL, INACTIVE_GRAY, INACTIVE_HIDDEN |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-canvas.md)
+

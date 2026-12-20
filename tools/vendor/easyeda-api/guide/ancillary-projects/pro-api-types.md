@@ -1,1 +1,5 @@
-LS0tCm5leHQ6IGZhbHNlCi0tLQoKPCEtLUBpbmNsdWRlOiBAL25vZGVfbW9kdWxlcy9AamxjZWRhL3Byby1hcGktdHlwZXMvUkVBRE1FLmVuLm1kezMsfS0tPgo=
+---
+next: false
+---
+
+<!--@include: @/node_modules/@jlceda/pro-api-types/README.en.md{3,}-->

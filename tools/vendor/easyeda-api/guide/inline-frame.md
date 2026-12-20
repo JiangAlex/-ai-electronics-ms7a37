@@ -1,1 +1,20 @@
-IyBJbmxpbmUgRnJhbWUgU3VwcG9ydAoKSW4gc29tZSBhcHBsaWNhdGlvbiBzY2VuYXJpb3Mgd2hlcmUgZXh0ZW5zaW9ucyB3YW50IHRvIGhhdmUgZnVsbHkgY3VzdG9taXplZCB3aW5kb3dzIHRoYXQgYXJlIG5vdCBsaW1pdGVkIHRvIHRoZSBwb3B1cHMgYW5kIGNvbnRyb2xzIHByb3ZpZGVkIGJ5IEVhc3lFREEsIHdlIHByb3ZpZGUgYSB3YXkgdG8gYnVpbGQgd2luZG93cyB1c2luZyBpbmxpbmUgZnJhbWVzLgoKVG8gdXNlIGlubGluZSBmcmFtZXMsIHlvdSBuZWVkIHRvIHNhdmUgYWxsIGZpbGVzIGluIHRoZSBleHRlbnNpb24ncyBgL2lmcmFtZS9gIGRpcmVjdG9yeSBhbmQgdXNlIFtTWVNfSUZyYW1lLm9wZW5JRnJhbWUoKV0oLi4vcmVmZXJlbmNlL3Byby1hcGkuc3lzX2lmcmFtZS5vcGVuaWZyYW1lKSBtZXRob2QgdG8gbG9hZCB0aGUgc3BlY2lmaWVkIGBodG1sYCBmaWxlIGFzIHRoZSBjb250ZW50IG9mIHRoZSBpbmxpbmUgZnJhbWUuCgpgYGB0eXBlc2NyaXB0Ci8vIFRoaXMgZXhhbXBsZSBsb2FkcyB0aGUgaW5kZXguaHRtbCBmaWxlIGluIHRoZSAvaWZyYW1lLyBkaXJlY3Rvcnkgd2l0aCBhIHdpbmRvdyBvZiA1MDBweCBpbiBoZWlnaHQgYW5kIHdpZHRoCmVkYS5zeXNfSUZyYW1lLm9wZW5JRnJhbWUoJy9pZnJhbWUvaW5kZXguaHRtbCcsIDUwMCwgNTAwKTsKYGBgCgo6OjogdGlwCkZpbGVzIGNhbiBiZSBsb2FkZWQgYW5kIGluZGV4ZWQgd2l0aG91dCBiZWluZyBzdG9yZWQgaW4gdGhlIGAvaWZyYW1lL2AgZGlyZWN0b3J5LCBidXQgaXQgaXMgcmVjb21tZW5kZWQgdGhhdCB0aGUgYC9pZnJhbWUvYCBkaXJlY3RvcnkgYmUgdXNlZCBhcyB0aGUgc3RvcmFnZSBkaXJlY3RvcnkgZm9yIGlubGluZSBmcmFtZSBmaWxlcyBmb3IgYSBtb3JlIGludHVpdGl2ZSBvcmdhbml6YXRpb24gb2YgdGhlIGZpbGVzLgoKVGhlIFVSSSByZWZlcnJlZCB0byBieSB0aGUgYGh0bWxGaWxlTmFtZWAgcGFyYW1ldGVyIHN0YXJ0cyBhdCB0aGUgcm9vdCBwYXRoIG9mIHRoZSBleHRlbnNpb24gcGFja2FnZSwgeW91IGNhbiB1c2UgYC9gIG9yIHN0YXJ0IGRpcmVjdGx5IHdpdGggdGhlIGBpZnJhbWUvYCBmb2xkZXIgbmFtZS4KOjo6CgpUaGUgZXh0ZW5zaW9uIEFQSSB3aWxsIGF1dG9tYXRpY2FsbHkgcmVhZCB0aGUgc3BlY2lmaWVkIGBodG1sYCBmaWxlIGFuZCBvdGhlciBmaWxlcyBhc3NvY2lhdGVkIHdpdGggaXQsIGJ1dCB3aWxsIG5vdCBjb250aW51ZSB0byByZWN1cnNpdmVseSBwYXJzZSBpdCwgZHVlIHRvIHRoZSBsaW1pdGF0aW9ucyBvZiBvdXIgc2VjdXJlIHJlc291cmNlIGFjY2VzcyBydWxlcy4KClRvIG9wZW4gbXVsdGlwbGUgSUZyYW1lIHdpbmRvd3Mgd2l0aGluIGEgc2luZ2xlIGV4dGVuc2lvbiwgc3BlY2lmeSBhbiBJRCBmb3IgZWFjaCBJRnJhbWUuCg==
+# Inline Frame Support
+
+In some application scenarios where extensions want to have fully customized windows that are not limited to the popups and controls provided by EasyEDA, we provide a way to build windows using inline frames.
+
+To use inline frames, you need to save all files in the extension's `/iframe/` directory and use [SYS_IFrame.openIFrame()](../reference/pro-api.sys_iframe.openiframe) method to load the specified `html` file as the content of the inline frame.
+
+```typescript
+// This example loads the index.html file in the /iframe/ directory with a window of 500px in height and width
+eda.sys_IFrame.openIFrame('/iframe/index.html', 500, 500);
+```
+
+::: tip
+Files can be loaded and indexed without being stored in the `/iframe/` directory, but it is recommended that the `/iframe/` directory be used as the storage directory for inline frame files for a more intuitive organization of the files.
+
+The URI referred to by the `htmlFileName` parameter starts at the root path of the extension package, you can use `/` or start directly with the `iframe/` folder name.
+:::
+
+The extension API will automatically read the specified `html` file and other files associated with it, but will not continue to recursively parse it, due to the limitations of our secure resource access rules.
+
+To open multiple IFrame windows within a single extension, specify an ID for each IFrame.

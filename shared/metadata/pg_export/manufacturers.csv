@@ -1,1 +1,12 @@
-aWQsbmFtZSx1cmwKMSxFc3ByZXNzaWYsaHR0cHM6Ly93d3cuZXNwcmVzc2lmLmNvbQoyLCJBbmFsb2cgRGV2aWNlcyAvIE1heGltIixodHRwczovL3d3dy5hbmFsb2cuY29tCjMsIlRleGFzIEluc3RydW1lbnRzIixodHRwczovL3d3dy50aS5jb20KNCwiU2Ftc3VuZyBFbGVjdHJvLU1lY2hhbmljcyIsaHR0cHM6Ly93d3cuc2Ftc3VuZ3NlbS5jb20KNSxZYWdlbyxodHRwczovL3d3dy55YWdlby5jb20KNixMQ1NDLGh0dHBzOi8vd3d3Lmxjc2MuY29tCjcsQ29pbGNyYWZ0LGh0dHBzOi8vd3d3LmNvaWxjcmFmdC5jb20KOCxNREQsaHR0cHM6Ly93d3cubWRkY2hpbmEuY29tCjksWFVOUFUsaHR0cHM6Ly93d3cueHVucHUuY29tCjEwLExDS0VMRUMsaHR0cHM6Ly93d3cubGNrZWxlYy5jb20KMTEsIkVUQSAoRXZlcmVzdCBTZW1pY29uZHVjdG9yKSIsaHR0cHM6Ly93d3cuZXZlcmVzdC1zZW1pLmNvbQo=
+id,name,url
+1,Espressif,https://www.espressif.com
+2,"Analog Devices / Maxim",https://www.analog.com
+3,"Texas Instruments",https://www.ti.com
+4,"Samsung Electro-Mechanics",https://www.samsungsem.com
+5,Yageo,https://www.yageo.com
+6,LCSC,https://www.lcsc.com
+7,Coilcraft,https://www.coilcraft.com
+8,MDD,https://www.mddchina.com
+9,XUNPU,https://www.xunpu.com
+10,LCKELEC,https://www.lckelec.com
+11,"ETA (Everest Semiconductor)",https://www.everest-semi.com

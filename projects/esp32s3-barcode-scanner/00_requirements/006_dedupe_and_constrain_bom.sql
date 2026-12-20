@@ -1,1 +1,70 @@
-LS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQotLSAwMDZfZGVkdXBlX2FuZF9jb25zdHJhaW5fYm9tLnNxbAotLSBCVUcgRk9VTkQgQlkgUE0gUkVWSUVXICgyMDI2LTEyLTE5KToKLS0gICAwMDRfc2VlZF9ib21fZXNwMzJzMy5zcWwgd2FzIHJlLXJ1biBhZnRlciAwMDUsIGFuZAotLSAgIGBJTlNFUlQgT1IgSUdOT1JFYCBkaWQgTk9UIHByZXZlbnQgZHVwbGljYXRlcyBiZWNhdXNlCi0tICAgYm9tX2l0ZW1zIGhhZCBOTyB1bmlxdWUgY29uc3RyYWludC4gUm93IGNvdW50IHdlbnQgMjEgLT4gNDIuCi0tCi0tIEZJWDoKLS0gICAxLiBkZWxldGUgdGhlIGR1cGxpY2F0ZWQgcm93cyAoa2VlcCB0aGUgZWFybGllc3QgaWQgcGVyCi0tICAgICAgbG9naWNhbCBrZXkgPSBib21fcmV2aXNpb25faWQgKyByZWZkZXMgKyBzdXBwbGllcl9jb2RlKQotLSAgIDIuIGFkZCB0aGUgbWlzc2luZyB1bmlxdWUgY29uc3RyYWludCB2aWEgYSBORVcgaW5kZXgKLS0gICAgICAoU1FMaXRlIGNhbm5vdCBBTFRFUiBUQUJMRSBBREQgQ09OU1RSQUlOVDsgYSBVTklRVUUKLS0gICAgICBpbmRleCBpcyB0aGUgc3VwcG9ydGVkIHdheSBhbmQgaXMgZW5mb3JjZWQgaWRlbnRpY2FsbHkpCi0tICAgMy4gcmVidWlsZCBib21faXRlbXMgc28gdGhlIGNvbnN0cmFpbnQgaXMgYSB0cnVlIHRhYmxlCi0tICAgICAgY29uc3RyYWludCwgdGhlbiByZS1pbnNlcnQgdGhlIGNsZWFuZWQgcm93cwotLSAgIDQuIHNhbWUgdHJlYXRtZW50IGZvciBib21fcmV2aXNpb25zIC8gc3VwcGxpZXJfcGFydHMgd2hpY2gKLS0gICAgICBETyBoYXZlIFVOSVFVRSBjb25zdHJhaW50cyBhbHJlYWR5IC0+IG9ubHkgdmVyaWZ5Ci0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KClBSQUdNQSBmb3JlaWduX2tleXMgPSBPTjsKCi0tIC0tLS0gMS4gZmluZCBhbmQgcmVwb3J0IGR1cGxpY2F0ZXMgYmVmb3JlIGRlbGV0aW5nIC0tLS0tLS0tLS0tLQpDUkVBVEUgVEVNUCBUQUJMRSBJRiBOT1QgRVhJU1RTIF9kdXBfY2hlY2sgQVMKU0VMRUNUIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBDT0FMRVNDRShzdXBwbGllcl9jb2RlLCcobm9uZSknKSBBUyBjb2RlLCBDT1VOVCgqKSBBUyBuLAogICAgICAgTUlOKGlkKSBBUyBrZWVwX2lkLCBNQVgoaWQpIEFTIGRyb3BfbWF4CkZST00gYm9tX2l0ZW1zCkdST1VQIEJZIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBDT0FMRVNDRShzdXBwbGllcl9jb2RlLCcobm9uZSknKQpIQVZJTkcgQ09VTlQoKikgPiAxOwoKLS0gLS0tLSAyLiBkZWxldGUgYWxsIGJ1dCB0aGUgZWFybGllc3Qgcm93IHBlciBsb2dpY2FsIGtleSAtLS0tLS0tLQpERUxFVEUgRlJPTSBib21faXRlbXMKV0hFUkUgaWQgTk9UIElOICgKICBTRUxFQ1QgTUlOKGlkKSBGUk9NIGJvbV9pdGVtcwogIEdST1VQIEJZIGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBDT0FMRVNDRShzdXBwbGllcl9jb2RlLCcobm9uZSknKQopOwoKLS0gLS0tLSAzLiByZWJ1aWxkIHdpdGggYSByZWFsIFVOSVFVRSBjb25zdHJhaW50IC0tLS0tLS0tLS0tLS0tLS0tLQpDUkVBVEUgVEFCTEUgYm9tX2l0ZW1zX25ldyAoCiAgaWQgICAgICAgICAgICAgSU5URUdFUiBQUklNQVJZIEtFWSwKICBib21fcmV2aXNpb25faWQgSU5URUdFUiBOT1QgTlVMTCBSRUZFUkVOQ0VTIGJvbV9yZXZpc2lvbnMoaWQpIE9OIERFTEVURSBDQVNDQURFLAogIHJlZmRlcyAgICAgICAgIFRFWFQsCiAgY29tcG9uZW50X2lkICAgSU5URUdFUiBSRUZFUkVOQ0VTIGNvbXBvbmVudHMoaWQpLAogIHF0eSAgICAgICAgICAgIElOVEVHRVIgTk9UIE5VTEwgREVGQVVMVCAxLAogIHZhbHVlICAgICAgICAgIFRFWFQsCiAgcGFja2FnZSAgICAgICAgVEVYVCwKICByb2xlICAgICAgICAgICBURVhULAogIHRpZXIgICAgICAgICAgIFRFWFQgTk9UIE5VTEwgREVGQVVMVCAnWCcsCiAgc3VwcGxpZXJfY29kZSAgVEVYVCwKICBsaWZlY3ljbGUgICAgICBURVhULAogIGlzX3BsYWNlaG9sZGVyIElOVEVHRVIgTk9UIE5VTEwgREVGQVVMVCAwIENIRUNLIChpc19wbGFjZWhvbGRlciBJTiAoMCwxKSksCiAgbm90ZXMgICAgICAgICAgVEVYVCwKICBVTklRVUUgKGJvbV9yZXZpc2lvbl9pZCwgcmVmZGVzLCBzdXBwbGllcl9jb2RlKQopOwoKSU5TRVJUIElOVE8gYm9tX2l0ZW1zX25ldwogIChpZCwgYm9tX3JldmlzaW9uX2lkLCByZWZkZXMsIGNvbXBvbmVudF9pZCwgcXR5LCB2YWx1ZSwgcGFja2FnZSwgcm9sZSwKICAgdGllciwgc3VwcGxpZXJfY29kZSwgbGlmZWN5Y2xlLCBpc19wbGFjZWhvbGRlciwgbm90ZXMpClNFTEVDVAogIGlkLCBib21fcmV2aXNpb25faWQsIHJlZmRlcywgY29tcG9uZW50X2lkLCBxdHksIHZhbHVlLCBwYWNrYWdlLCByb2xlLAogIHRpZXIsIHN1cHBsaWVyX2NvZGUsIGxpZmVjeWNsZSwgaXNfcGxhY2Vob2xkZXIsIG5vdGVzCkZST00gYm9tX2l0ZW1zOwoKRFJPUCBUQUJMRSBib21faXRlbXM7CkFMVEVSIFRBQkxFIGJvbV9pdGVtc19uZXcgUkVOQU1FIFRPIGJvbV9pdGVtczsKCkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGlkeF9ib21faXRlbXNfcmV2ICBPTiBib21faXRlbXMoYm9tX3JldmlzaW9uX2lkKTsKQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgaWR4X2JvbV9pdGVtc19jb21wIE9OIGJvbV9pdGVtcyhjb21wb25lbnRfaWQpOwoKLS0gLS0tLSA0LiBrZWVwIHRoZSBzZWVkIG1pZ3JhdGlvbiBzdGFtcHMgY29uc2lzdGVudCAtLS0tLS0tLS0tLS0tLQpJTlNFUlQgT1IgSUdOT1JFIElOVE8gc2NoZW1hX21pZ3JhdGlvbnModmVyc2lvbikgVkFMVUVTICgnMDA2X2RlZHVwZV9hbmRfY29uc3RyYWluX2JvbScpOwo=
+-- =============================================================
+-- 006_dedupe_and_constrain_bom.sql
+-- BUG FOUND BY PM REVIEW (2026-12-19):
+--   004_seed_bom_esp32s3.sql was re-run after 005, and
+--   `INSERT OR IGNORE` did NOT prevent duplicates because
+--   bom_items had NO unique constraint. Row count went 21 -> 42.
+--
+-- FIX:
+--   1. delete the duplicated rows (keep the earliest id per
+--      logical key = bom_revision_id + refdes + supplier_code)
+--   2. add the missing unique constraint via a NEW index
+--      (SQLite cannot ALTER TABLE ADD CONSTRAINT; a UNIQUE
+--      index is the supported way and is enforced identically)
+--   3. rebuild bom_items so the constraint is a true table
+--      constraint, then re-insert the cleaned rows
+--   4. same treatment for bom_revisions / supplier_parts which
+--      DO have UNIQUE constraints already -> only verify
+-- =============================================================
+
+PRAGMA foreign_keys = ON;
+
+-- ---- 1. find and report duplicates before deleting ------------
+CREATE TEMP TABLE IF NOT EXISTS _dup_check AS
+SELECT bom_revision_id, refdes, COALESCE(supplier_code,'(none)') AS code, COUNT(*) AS n,
+       MIN(id) AS keep_id, MAX(id) AS drop_max
+FROM bom_items
+GROUP BY bom_revision_id, refdes, COALESCE(supplier_code,'(none)')
+HAVING COUNT(*) > 1;
+
+-- ---- 2. delete all but the earliest row per logical key --------
+DELETE FROM bom_items
+WHERE id NOT IN (
+  SELECT MIN(id) FROM bom_items
+  GROUP BY bom_revision_id, refdes, COALESCE(supplier_code,'(none)')
+);
+
+-- ---- 3. rebuild with a real UNIQUE constraint ------------------
+CREATE TABLE bom_items_new (
+  id             INTEGER PRIMARY KEY,
+  bom_revision_id INTEGER NOT NULL REFERENCES bom_revisions(id) ON DELETE CASCADE,
+  refdes         TEXT,
+  component_id   INTEGER REFERENCES components(id),
+  qty            INTEGER NOT NULL DEFAULT 1,
+  value          TEXT,
+  package        TEXT,
+  role           TEXT,
+  tier           TEXT NOT NULL DEFAULT 'X',
+  supplier_code  TEXT,
+  lifecycle      TEXT,
+  is_placeholder INTEGER NOT NULL DEFAULT 0 CHECK (is_placeholder IN (0,1)),
+  notes          TEXT,
+  UNIQUE (bom_revision_id, refdes, supplier_code)
+);
+
+INSERT INTO bom_items_new
+  (id, bom_revision_id, refdes, component_id, qty, value, package, role,
+   tier, supplier_code, lifecycle, is_placeholder, notes)
+SELECT
+  id, bom_revision_id, refdes, component_id, qty, value, package, role,
+  tier, supplier_code, lifecycle, is_placeholder, notes
+FROM bom_items;
+
+DROP TABLE bom_items;
+ALTER TABLE bom_items_new RENAME TO bom_items;
+
+CREATE INDEX IF NOT EXISTS idx_bom_items_rev  ON bom_items(bom_revision_id);
+CREATE INDEX IF NOT EXISTS idx_bom_items_comp ON bom_items(component_id);
+
+-- ---- 4. keep the seed migration stamps consistent --------------
+INSERT OR IGNORE INTO schema_migrations(version) VALUES ('006_dedupe_and_constrain_bom');

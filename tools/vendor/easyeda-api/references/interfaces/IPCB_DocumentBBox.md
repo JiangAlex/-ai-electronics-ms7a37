@@ -1,1 +1,140 @@
-IyBJUENCXF9Eb2N1bWVudEJCb3ggaW50ZXJmYWNlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfRG9jdW1lbnRCQm94CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttYXhYXSguL0lQQ0JfRG9jdW1lbnRCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlj7PovrnnlYwgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXhZXSguL0lQQ0JfRG9jdW1lbnRCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrkuIrovrnnlYwgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5YXSguL0lQQ0JfRG9jdW1lbnRCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlt6bovrnnlYwgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5ZXSguL0lQQ0JfRG9jdW1lbnRCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrkuIvovrnnlYwgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWF4eAoKIyBJUENCXF9Eb2N1bWVudEJCb3gubWF4WCBwcm9wZXJ0eQoK5Y+z6L6555WMIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WDogbnVtYmVyOwpgYGAKCiMjIyBtYXh5CgojIElQQ0JcX0RvY3VtZW50QkJveC5tYXhZIHByb3BlcnR5CgrkuIrovrnnlYwgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhZOiBudW1iZXI7CmBgYAoKIyMjIG1pbngKCiMgSVBDQlxfRG9jdW1lbnRCQm94Lm1pblggcHJvcGVydHkKCuW3pui+ueeVjCBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pblg6IG51bWJlcjsKYGBgCgojIyMgbWlueQoKIyBJUENCXF9Eb2N1bWVudEJCb3gubWluWSBwcm9wZXJ0eQoK5LiL6L6555WMIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluWTogbnVtYmVyOwpgYGAK
+# IPCB\_DocumentBBox interface
+
+## Signature
+
+```typescript
+interface IPCB_DocumentBBox
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./IPCB_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+右边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./IPCB_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+上边界 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./IPCB_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+左边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./IPCB_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+下边界 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# IPCB\_DocumentBBox.maxX property
+
+右边界 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# IPCB\_DocumentBBox.maxY property
+
+上边界 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# IPCB\_DocumentBBox.minX property
+
+左边界 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# IPCB\_DocumentBBox.minY property
+
+下边界 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```

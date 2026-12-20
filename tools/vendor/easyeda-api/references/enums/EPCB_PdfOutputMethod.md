@@ -1,1 +1,65 @@
-IyBFUENCXF9QZGZPdXRwdXRNZXRob2QgZW51bQoKUERGIG91dHB1dCBtZXRob2QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUGRmT3V0cHV0TWV0aG9kCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpNVUxUSVxfUEFHRVxfUERGCgo8L3RkPjx0ZD4KCmAncGFnZWQnYAoKPC90ZD48dGQ+CgrljZXkuKrlpJrpobUgUERGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpNVUxUSVBMRVxfU0lOR0xFXF9QQUdFXF9QREYKCjwvdGQ+PHRkPgoKYCdzZXBhcmF0ZWQnYAoKPC90ZD48dGQ+CgrlpJrkuKrljZXpobUgUERG77yI5bCG5Lya6L6T5Ye65YyF5ZCr5omA5pyJ5YiG6Kej5Zu+5bGCIFBERiDmlofku7bnmoTljovnvKnljIXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNJTkdMRVxfUEFHRVxfUERGCgo8L3RkPjx0ZD4KCmAnbWVyZ2VkJ2AKCjwvdGQ+PHRkPgoK5Y2V5Liq5Y2V6aG1IFBERu+8iOWwhuS8mui+k+WHuuWMheWQq+avj+WxguS4gOS4qiBQREYg5paH5Lu255qE5Y6L57yp5YyF77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_PdfOutputMethod enum
+
+PDF output method
+
+## Signature
+
+```typescript
+enum EPCB_PdfOutputMethod
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+MULTI\_PAGE\_PDF
+
+</td><td>
+
+`'paged'`
+
+</td><td>
+
+单个多页 PDF
+
+</td></tr>
+<tr><td>
+
+MULTIPLE\_SINGLE\_PAGE\_PDF
+
+</td><td>
+
+`'separated'`
+
+</td><td>
+
+多个单页 PDF（将会输出包含所有分解图层 PDF 文件的压缩包）
+
+</td></tr>
+<tr><td>
+
+SINGLE\_PAGE\_PDF
+
+</td><td>
+
+`'merged'`
+
+</td><td>
+
+单个单页 PDF（将会输出包含每层一个 PDF 文件的压缩包）
+
+</td></tr>
+</tbody></table>

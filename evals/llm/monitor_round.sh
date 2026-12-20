@@ -1,1 +1,29 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIE1vbml0b3Igb25lIFRlbGVncmFtIGdyb3VwIHJvdW5kIG9uIHRoZSA1IHByb2R1Y3Rpb24gcHJvZmlsZXMuCiMgICBtb25pdG9yX3JvdW5kLnNoICIyMDI2LTEyLTA3IDIxOjI3IiAgIChzdGFydCB0aW1lLCBsb2NhbCkKIyBQcmludHMgcGVyLXByb2ZpbGU6IGluYm91bmQgLyByZXNwb25zZXMsIEFQSSBjYWxscyAobW9kZWwsIGxhdGVuY3ksIGlucHV0IHRva2VucyksCiMgZmFsbGJhY2sgLyBjb21wcmVzc2lvbiBldmVudHM7IHJlbGF5IGRlY2lzaW9uczsgbmV3IHByb2plY3QgZmlsZXM7IHJlZmVyZW5jZSByZXBvIHN0YXR1cy4Kc2V0IC11byBwaXBlZmFpbApTVEFSVD0kezE6P3N0YXJ0IHRpbWUgIllZWVktTU0tREQgSEg6TU0ifQpQUk9KPSRIT01FL2FpLWVsZWN0cm9uaWNzL3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyClJFRj0kSE9NRS9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcgphZnRlcigpIHsgYXdrIC12IHM9IiRTVEFSVCIgJ3N1YnN0cigkMCwxLDE2KSA+PSBzJzsgfQpmb3IgcCBpbiBvcmdhcmNoIG9yZ2FyY2gtcmQgb3JnYXJjaC1wcm9kdWN0IG9yZ2FyY2gtY2VvIG9yZ2FyY2gtcWE7IGRvCiAgTD0kSE9NRS8uaGVybWVzL3Byb2ZpbGVzLyRwL2xvZ3MKICBjYWxscz0kKGFmdGVyIDwgIiRML2FnZW50LmxvZyIgfCBncmVwIC1jICJBUEkgY2FsbCAjIikKICBsb2NhbF9jYWxscz0kKGFmdGVyIDwgIiRML2FnZW50LmxvZyIgfCBncmVwICJBUEkgY2FsbCAjIiB8IGdyZXAgLWMgInByb3ZpZGVyPWN1c3RvbSIpCiAgbW1fY2FsbHM9JChhZnRlciA8ICIkTC9hZ2VudC5sb2ciIHwgZ3JlcCAiQVBJIGNhbGwgIyIgfCBncmVwIC1jICJwcm92aWRlcj1taW5pbWF4IikKICBpbmI9JChhZnRlciA8ICIkTC9nYXRld2F5LmxvZyIgfCBncmVwIC1jICJpbmJvdW5kIG1lc3NhZ2UiKQogIHJlc3A9JChhZnRlciA8ICIkTC9nYXRld2F5LmxvZyIgfCBncmVwIC1jICJyZXNwb25zZSByZWFkeSIpCiAgZmI9JChhZnRlciA8ICIkTC9hZ2VudC5sb2ciIHwgZ3JlcCAtY2lFICJmYWxsYmFjayAoYWN0aXZhdGVkfHRvKXxzd2l0Y2hpbmcgdG8gZmFsbGJhY2t8YWN0aXZhdGluZyBmYWxsYmFjayIpCiAgY21wPSQoYWZ0ZXIgPCAiJEwvYWdlbnQubG9nIiB8IGdyZXAgLWNpRSAiY29tcHJlc3Npb24iKQogIGxhc3Q9JChhZnRlciA8ICIkTC9hZ2VudC5sb2ciIHwgZ3JlcCAiQVBJIGNhbGwgIyIgfCB0YWlsIC0xIHwgc2VkIC1FICdzL14oWzAtOS1dKyBbMC05Ol0rKS4qaW49KFswLTldKykuKmxhdGVuY3k9KFswLTkuXStzKS4qL1wxIGluPVwyIFwzLycpCiAgcHJpbnRmICIlLTE2cyBpbmJvdW5kPSVzIHJlc3A9JXMgY2FsbHM9JXMgKGxvY2FsICVzIC8gbWluaW1heCAlcykgZmFsbGJhY2s9JXMgY29tcHJlc3M9JXMgbGFzdD1bJXNdXG4iIFwKICAgICIkcCIgIiRpbmIiICIkcmVzcCIgIiRjYWxscyIgIiRsb2NhbF9jYWxscyIgIiRtbV9jYWxscyIgIiRmYiIgIiRjbXAiICIkbGFzdCIKICBhZnRlciA8ICIkTC9nYXRld2F5LmxvZyIgfCBncmVwICJyZXNwb25zZSByZWFkeSIgfCBzZWQgLUUgJ3MvXihbMC05LV0rIFswLTk6XSspLip0aW1lPShbMC05Ll0rcykgYXBpX2NhbGxzPShbMC05XSspLiovICAgIHJlc3BvbnNlIFwxIHRpbWU9XDIgY2FsbHM9XDMvJwpkb25lCmVjaG8gIi0tIHJlbGF5Igphd2sgLXYgcz0iJHtTVEFSVDoxMTo1fSIgLUYnInQiOiAiJyAne3NwbGl0KCQyLGEsIlwiIik7IGlmIChhWzFdID49IHMpIHByaW50fScgIiRIT01FLy5oZXJtZXMvYm90LXJlbGF5LWd1YXJkL2RlY2lzaW9ucy5sb2ciIHwgY3V0IC1jMS0xNDAKZWNobyAiLS0gcHJvamVjdCBmaWxlcyBjaGFuZ2VkIHNpbmNlIHN0YXJ0IgpmaW5kICIkUFJPSiIgLXR5cGUgZiAtbmV3ZXJtdCAiJFNUQVJUIiAtcHJpbnRmICIlVFQgJVBcbiIgfCBjdXQgLWMxLTgsMjAtIHwgc29ydAplY2hvICItLSByZWZlcmVuY2UgcmVwbzogJChnaXQgLUMgIiRSRUYiIHN0YXR1cyAtLXNob3J0IHwgd2MgLWwpIGNoYW5nZXMiCg==
+#!/usr/bin/env bash
+# Monitor one Telegram group round on the 5 production profiles.
+#   monitor_round.sh "2026-12-07 21:27"   (start time, local)
+# Prints per-profile: inbound / responses, API calls (model, latency, input tokens),
+# fallback / compression events; relay decisions; new project files; reference repo status.
+set -uo pipefail
+START=${1:?start time "YYYY-MM-DD HH:MM"}
+PROJ=$HOME/ai-electronics/projects/esp32s3-barcode-scanner
+REF=$HOME/projects/esp32s3-barcode-scanner
+after() { awk -v s="$START" 'substr($0,1,16) >= s'; }
+for p in orgarch orgarch-rd orgarch-product orgarch-ceo orgarch-qa; do
+  L=$HOME/.hermes/profiles/$p/logs
+  calls=$(after < "$L/agent.log" | grep -c "API call #")
+  local_calls=$(after < "$L/agent.log" | grep "API call #" | grep -c "provider=custom")
+  mm_calls=$(after < "$L/agent.log" | grep "API call #" | grep -c "provider=minimax")
+  inb=$(after < "$L/gateway.log" | grep -c "inbound message")
+  resp=$(after < "$L/gateway.log" | grep -c "response ready")
+  fb=$(after < "$L/agent.log" | grep -ciE "fallback (activated|to)|switching to fallback|activating fallback")
+  cmp=$(after < "$L/agent.log" | grep -ciE "compression")
+  last=$(after < "$L/agent.log" | grep "API call #" | tail -1 | sed -E 's/^([0-9-]+ [0-9:]+).*in=([0-9]+).*latency=([0-9.]+s).*/\1 in=\2 \3/')
+  printf "%-16s inbound=%s resp=%s calls=%s (local %s / minimax %s) fallback=%s compress=%s last=[%s]\n" \
+    "$p" "$inb" "$resp" "$calls" "$local_calls" "$mm_calls" "$fb" "$cmp" "$last"
+  after < "$L/gateway.log" | grep "response ready" | sed -E 's/^([0-9-]+ [0-9:]+).*time=([0-9.]+s) api_calls=([0-9]+).*/    response \1 time=\2 calls=\3/'
+done
+echo "-- relay"
+awk -v s="${START:11:5}" -F'"t": "' '{split($2,a,"\""); if (a[1] >= s) print}' "$HOME/.hermes/bot-relay-guard/decisions.log" | cut -c1-140
+echo "-- project files changed since start"
+find "$PROJ" -type f -newermt "$START" -printf "%TT %P\n" | cut -c1-8,20- | sort
+echo "-- reference repo: $(git -C "$REF" status --short | wc -l) changes"

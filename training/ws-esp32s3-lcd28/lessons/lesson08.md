@@ -1,1 +1,37 @@
-IyDnrKwgOCDoqrLvvJrlhYXpm7sKCuWFiOikh+e/kiBgbGVzc29uMDBfdG9vbHMubWRg77yIMC4yIOWRvOWPq+agvOW8j+OAgTAuNiDlrozmiJDmqJnmupbjgIEwLjgg5aSx5pWX6KaP5YmH77yJ44CC56ysIDEg6Kqy5Yiw56ysIDcg6Kqy5bey6YCa6YGO77yM6YKj5Lqb5Y2A5aGK5LiN6KaB5YuV44CCCgojIyA4LjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8Cgrpi7Dpm7vmsaDlhYXpm7sgVTEgRVRBNjA5OO+8mlVTQl81ViDpgLLjgIFCQVQg5Ye677yMTDEgMi4ydUgg5piv6ZaL6Zec6Zu75oSf77yMUjcg6Kit5a6a5YWF6Zu76Zu75rWB77yMTEVEMSArIFI2IOaYr+WFhembu+aMh+ekuueHiO+8jEMx44CBQzPjgIFDNCDmv77ms6LjgIIKCuWPg+iAg+Wclu+8mmByZWZlcmVuY2Uvd3NfZ3JpZC5wbmdg77yI5a6Y5pa55Y6f55CG5ZyW77yJ44CCCgojIyA4LjIg5YWD5Lu277yI6ICB5bir5bey5p+l5paZ6Jmf44CB5bey5Zyo6ICB5bir5bCI5qGI5a+m5ris5o6l6IWz6IiH5pa55ZCR77yJCgrmnKzoqrIgOCDlgIvlhYPku7bvvIzljYDln58geCAzMDDigJM2MzAw44CBeSAxMTUw4oCTMTM3MOOAggoKfCDkvY3omZ8gfCDlgLwgfCDmlpnomZ8gfCDkvY3nva4gfCByb3QgfCDlgpnoqLsgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgVTEgfCBFVEE2MDk4IHwgQzMwMzMwNjEgfCAoNDUwLCAxMjYwKSB8IDAgfCAgfAp8IEMxIHwgMXVGIHwgQzUyOTIzIHwgKDcwMCwgMTI4MCkgfCAyNzAgfCAgfAp8IEMzIHwgNDd1RiB8IEMxODgwOTY4IHwgKDgwMCwgMTI4MCkgfCAyNzAgfCA0N3VGIOeUqCAwODA1IEMxODgwOTY4IHwKfCBDNCB8IDEwdUYgfCBDMTk3MDIgfCAoOTAwLCAxMjgwKSB8IDkwIHwgIHwKfCBMMSB8IDIuMnVIIHwgQzM1NDU0MCB8ICgxMDAwLCAxMjgwKSB8IDI3MCB8ICB8CnwgTEVEMSB8IFJlZCB8IEMyMjg2IHwgKDEyMjAsIDEzMDApIHwgMCB8ICB8CnwgUjYgfCAzSyB8IEMyNTc4NCB8ICgxNDQwLCAxMjgwKSB8IDI3MCB8ICB8CnwgUjcgfCA4MksgfCBDNDE0MiB8ICgxNTQwLCAxMjgwKSB8IDkwIHwgIHwKCuaOpee3mu+8iOavj+aUr+iFs+aOpeWTquainee2sui3r+OAgeWTquS6m+iFs+epuuaOpe+8ieW3sue2k+Wvq+WcqOiAgeW4q+eahOeoi+W8j+ijoe+8jOS+neWumOaWueWOn+eQhuWclueUoueUn++8jOiAgeW4q+W3suWcqOiAgeW4q+WwiOahiOmAkOiFs+mpl+itiemBjuOAgumDqOWIhuWFg+S7tueahCBFYXN5RURBIOiFs+iZn+i3n+WumOaWueS4jeWQjO+8iOS+i+WmgiBVU0ItQyDnmoQgQTFCMTLjgIHmjqXpoK3lm7rlrprohbPjgIHkuozmpbXpq5QgMS8yIOiFs+ebuOWPje+8ie+8jOiAgeW4q+aJueaUueaZguacg+aPm+eul++8jOS9oOS4jeeUqOiZleeQhuOAggoKIyMgOC4zIOS9oOimgeWBmueahOS6iwoKMS4gKirplovlsIjmoYgqKu+8iDAuMuOAjOmWi+e3tOe/kuWwiOahiOOAje+8ie+8jOiomOS4iyBzZXNzaW9uSWTjgIIKMi4gKipgaW5pdF9kb2NzLmpzYCoq77yM56K66KqNIGBwYWdlVXVpZGAg5pivIGA2M2Y0NzkxNDJkNTk3Y2RkYOOAggozLiAqKuS+neW6j+Wft+ihjOmAmSAxIOWAi+eoi+W8jyoq77yI5q+P5YCL6YO96KaB5Zue5YKzIGBtaXNtYXRjaGVzOiBbXWAg5omN5YGa5LiL5LiA5YCL77yb5LiN6KaB5pS5IGFyZ3PjgIHkuI3opoHoh6rlt7HliqDlhYPku7bvvInvvJoKICAgMS4gYHsicGF0aCI6ICJpbnZva2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiY29kZUZpbGUiOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC9sZXNzb25zL2NvZGUvbGVzc29uMDhfcGFydDEuanMiLCAiYXJncyI6IHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn0sICJ0aW1lb3V0IjogMTcwMDAwfX1gCjQuICoq5qqi5p+lKirvvJpgY2hlY2suanNg77yIYHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn1g77yJ77yM56K66KqNIGBzaG9ydGVkYCA9IDDjgILntrLot6/lj6rmnInkuIDnq6/nmoQgYFNIT1dEQU5ETElOR2Ag5Zyo5Yil55qE5Y2A5aGK55Wr5aW95LmL5YmN5piv5q2j5bi455qE77yb5YW25LuW6K2m5ZGK6KaB5a+r5Ye65L6G44CCCjUuICoq6ZecIHNlc3Npb24qKu+8jOeFp+esrCAwIOiqsiAwLjYg5Zue5aCx77yI5paZ6Jmf5aGr5LiK6KGo5Y2z5Y+v77yJ44CCCgrlh7rnj77pjK/oqqTvvJrnhacgMC4477yM5ZCM5LiA5YCL6Yyv6KqkIDIg5qyh5bCx5YGc77yM5Zue5aCx6Yyv6Kqk5Luj56K86IiH5Y6f5paH44CC56iL5byP5ZueIGBkZXNpZ25hdG9yIGRpZCBub3Qgc3RpY2tgIOaIliBgaXMgYWxyZWFkeSBvbiB0aGUgcGFnZWAg5pmC5Lmf5YGc5LiL5Zue5aCx77yM5LiN6KaB6Ieq5bexIGNsZWFyX3JlZ2lvbuOAggo=
+# 第 8 課：充電
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課到第 7 課已通過，那些區塊不要動。
+
+## 8.1 這塊電路在做什麼
+
+鋰電池充電 U1 ETA6098：USB_5V 進、BAT 出，L1 2.2uH 是開關電感，R7 設定充電電流，LED1 + R6 是充電指示燈，C1、C3、C4 濾波。
+
+參考圖：`reference/ws_grid.png`（官方原理圖）。
+
+## 8.2 元件（老師已查料號、已在老師專案實測接腳與方向）
+
+本課 8 個元件，區域 x 300–6300、y 1150–1370。
+
+| 位號 | 值 | 料號 | 位置 | rot | 備註 |
+|---|---|---|---|---|---|
+| U1 | ETA6098 | C3033061 | (450, 1260) | 0 |  |
+| C1 | 1uF | C52923 | (700, 1280) | 270 |  |
+| C3 | 47uF | C1880968 | (800, 1280) | 270 | 47uF 用 0805 C1880968 |
+| C4 | 10uF | C19702 | (900, 1280) | 90 |  |
+| L1 | 2.2uH | C354540 | (1000, 1280) | 270 |  |
+| LED1 | Red | C2286 | (1220, 1300) | 0 |  |
+| R6 | 3K | C25784 | (1440, 1280) | 270 |  |
+| R7 | 82K | C4142 | (1540, 1280) | 90 |  |
+
+接線（每支腳接哪條網路、哪些腳空接）已經寫在老師的程式裡，依官方原理圖產生，老師已在老師專案逐腳驗證過。部分元件的 EasyEDA 腳號跟官方不同（例如 USB-C 的 A1B12、接頭固定腳、二極體 1/2 腳相反），老師批改時會換算，你不用處理。
+
+## 8.3 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **依序執行這 1 個程式**（每個都要回傳 `mismatches: []` 才做下一個；不要改 args、不要自己加元件）：
+   1. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson08_part1.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+4. **檢查**：`check.js`（`{"page": "63f479142d597cdd"}`），確認 `shorted` = 0。網路只有一端的 `SHOWDANDLING` 在別的區塊畫好之前是正常的；其他警告要寫出來。
+5. **關 session**，照第 0 課 0.6 回報（料號填上表即可）。
+
+出現錯誤：照 0.8，同一個錯誤 2 次就停，回報錯誤代碼與原文。程式回 `designator did not stick` 或 `is already on the page` 時也停下回報，不要自己 clear_region。

@@ -1,1 +1,144 @@
-IyBJRE1UXF9QYW5lbEl0ZW0gaW50ZXJmYWNlCgpQYW5lbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1BhbmVsSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaXRlbVR5cGVdKC4vSURNVF9QYW5lbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCmByZWFkb25seWAKCjwvdGQ+PHRkPgoKW0VETVRcX0l0ZW1UeXBlLlBBTkVMXSguLi9lbnVtcy9FRE1UX0l0ZW1UeXBlLm1kKQoKPC90ZD48dGQ+CgpQcm9qZWN0IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lETVRfUGFuZWxJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQYW5lbCBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50UHJvamVjdFV1aWRdKC4vSURNVF9QYW5lbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVVSUQgb2YgdGhlIHByb2plY3QgaXQgYmVsb25ncyB0bwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSURNVF9QYW5lbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClBhbmVsIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaXRlbXR5cGUKCiMgSURNVFxfUGFuZWxJdGVtLml0ZW1UeXBlIHByb3BlcnR5CgpQcm9qZWN0IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seSBpdGVtVHlwZTogRURNVF9JdGVtVHlwZS5QQU5FTDsKYGBgCgojIyMgbmFtZQoKIyBJRE1UXF9QYW5lbEl0ZW0ubmFtZSBwcm9wZXJ0eQoKUGFuZWwgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgcGFyZW50cHJvamVjdHV1aWQKCiMgSURNVFxfUGFuZWxJdGVtLnBhcmVudFByb2plY3RVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBwcm9qZWN0IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYXJlbnRQcm9qZWN0VXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElETVRcX1BhbmVsSXRlbS51dWlkIHByb3BlcnR5CgpQYW5lbCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IDMT\_PanelItem interface
+
+Panel property
+
+## Signature
+
+```typescript
+interface IDMT_PanelItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[itemType](./IDMT_PanelItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.PANEL](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_PanelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Panel name
+
+</td></tr>
+<tr><td>
+
+[parentProjectUuid](./IDMT_PanelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the project it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_PanelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Panel UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### itemtype
+
+# IDMT\_PanelItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.PANEL;
+```
+
+### name
+
+# IDMT\_PanelItem.name property
+
+Panel name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### parentprojectuuid
+
+# IDMT\_PanelItem.parentProjectUuid property
+
+UUID of the project it belongs to
+
+## Signature
+
+```typescript
+parentProjectUuid: string;
+```
+
+### uuid
+
+# IDMT\_PanelItem.uuid property
+
+Panel UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

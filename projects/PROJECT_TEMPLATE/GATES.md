@@ -1,1 +1,22 @@
-IyDkurrlt6Xlr6nmoLjpl5zljaHntIDpjITvvIhHMOKAk0c277yJCgrlsIjmoYjvvJp7e1BST0pFQ1RfTkFNRX19CuW7uueri+aXpeacn++8mnt7Q1JFQVRFRF9EQVRFfX0KCj4gKiropo/liYcqKgo+IC0g44CM54uA5oWL44CN44CB44CM5om55YeG5Lq644CN44CB44CM5om55YeG5pel5pyf44CN5LiJ5YCL5qyE5L2NKirlj6rog73nlLHogIHpl4bmnKzkurrmibnlh4YqKu+8mue+pOe1hCBgQFR3UGFQYTAyX2JvdCAvZ2F0ZSBhcHByb3ZlIDzlsIjmoYg+IDxHeD5g77yM5oiWIGhlcm1lcyBjaGF0IOi8uOWFpSBgIS9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvZ2F0ZV9hcHByb3ZlLnB5IGFwcHJvdmUgPOWwiOahiD4gPEd4PmDvvIjmnIPnlZnntIDpjITmlrwgYGxvZ3MvZ2F0ZV9hcHByb3ZhbHMuanNvbmxgIOS4piBnaXQgY29tbWl077yJ44CCCj4gLSBBSSBBZ2VudCDkuI3lvpflsIfku7vkvZXpl5zljaHmlLnngrrjgIzlt7Lmibnlh4bjgI3vvIzkuZ/kuI3lvpfku6Ploavmibnlh4bkurrmiJbmibnlh4bml6XmnJ/vvIzkuZ/kuI3lvpfln7fooYwgZ2F0ZV9hcHByb3ZlLnB544CCCj4gLSBBSSDlj6rog73lnKjjgIxBSSDojYnnqL8gLyDorYnmk5rjgI3mrITpmYTkuIrojYnnqL/ot6/lvpHoiIfmqqLmn6XntZDmnpzvvIzkuKblnKjjgIzlvoXnorroqo3kuovpoIXjgI3liJflh7rllY/poYzvvJvojYnnqL/pvYrlgpnmmYIgUE0g5a+r5a+p5qC45YyF5pa8IGByZXZpZXdzL2DjgIIKPiAtIOWJjeS4gOmXnOacquaJueWHhu+8jOS4jeW+l+mAsuihjOS4i+S4gOmXnOeahOato+W8j+W3peS9nO+8iOWPquiDveWBmuiNieeov++8ie+8m+mXnOWNoeS+neW6j+aJueWHhuOAggoKfCDpl5zljaEgfCDlhaflrrkgfCDmnKrmibnlh4bmmYIgfCDni4DmhYsgfCDmibnlh4bkurogfCDmibnlh4bml6XmnJ8gfCBBSSDojYnnqL8gLyDorYnmk5ogfCDlvoXnorroqo3kuovpoIUgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBHMCB8IOeUouWTgemcgOaxguiIh+imj+agvCB8IOS4jeWPr+mWi+Wni+ato+W8j+mbu+i3r+ioreioiCB8IOW+heaJueWHhiB8IHwgfCB8IHwKfCBHMSB8IOWFg+S7tumBuOWei+iIh+mbu+i3r+aetuaniyB8IOS4jeWPr+W7uueri+ato+W8jyBTY2hlbWF0aWMgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzIgfCBTY2hlbWF0aWPjgIFEYXRhc2hlZXTjgIFFUkMgfCDkuI3lj6/pgLLlhaUgUENCIFJlbGVhc2UgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzMgfCBQQ0IgTGF5b3V044CBRFJD44CBUkYgLyBQb3dlciDlr6nmn6UgfCDkuI3lj6/ovLjlh7rmraPlvI8gR2VyYmVyIHwg5b6F5om55YeGIHwgfCB8IHwgfAp8IEc0IHwg5qmf5q6844CBUENCIOW5sua2ieOAgeWFrOW3riB8IOS4jeWPr+i8uOWHuuato+W8j+apn+ani+eJiOacrCB8IOW+heaJueWHhiB8IHwgfCB8IHwKfCBHNSB8IEJPTSAvIENQTCAvIEdlcmJlciAvIFNUTCDkuIDoh7TmgKcgfCDkuI3lj6/nmbzluIPoo73pgKDljIUgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzYgfCDkvb/nlKjogIXmnIDntYLmibnlh4YgfCDkuI3lj6/pgIHkuqToo73pgKAgfCDlvoXmibnlh4YgfCB8IHwgfCB8Cgrni4DmhYvlj6rlhYHoqLHkuInnqK7lgLzvvJpg5b6F5om55YeGYOOAgWDlt7Lmibnlh4Zg77yI5YOF6ICB6ZeG5Y+v5aGr77yJ44CBYOmAgOWbnmDvvIjlg4XogIHpl4blj6/loavvvInjgIIK
+# 人工審核關卡紀錄（G0–G6）
+
+專案：{{PROJECT_NAME}}
+建立日期：{{CREATED_DATE}}
+
+> **規則**
+> - 「狀態」、「批准人」、「批准日期」三個欄位**只能由老闆本人批准**：群組 `@TwPaPa02_bot /gate approve <專案> <Gx>`，或 hermes chat 輸入 `!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py approve <專案> <Gx>`（會留紀錄於 `logs/gate_approvals.jsonl` 並 git commit）。
+> - AI Agent 不得將任何關卡改為「已批准」，也不得代填批准人或批准日期，也不得執行 gate_approve.py。
+> - AI 只能在「AI 草稿 / 證據」欄附上草稿路徑與檢查結果，並在「待確認事項」列出問題；草稿齊備時 PM 寫審核包於 `reviews/`。
+> - 前一關未批准，不得進行下一關的正式工作（只能做草稿）；關卡依序批准。
+
+| 關卡 | 內容 | 未批准時 | 狀態 | 批准人 | 批准日期 | AI 草稿 / 證據 | 待確認事項 |
+|---|---|---|---|---|---|---|---|
+| G0 | 產品需求與規格 | 不可開始正式電路設計 | 待批准 | | | | |
+| G1 | 元件選型與電路架構 | 不可建立正式 Schematic | 待批准 | | | | |
+| G2 | Schematic、Datasheet、ERC | 不可進入 PCB Release | 待批准 | | | | |
+| G3 | PCB Layout、DRC、RF / Power 審查 | 不可輸出正式 Gerber | 待批准 | | | | |
+| G4 | 機殼、PCB 干涉、公差 | 不可輸出正式機構版本 | 待批准 | | | | |
+| G5 | BOM / CPL / Gerber / STL 一致性 | 不可發布製造包 | 待批准 | | | | |
+| G6 | 使用者最終批准 | 不可送交製造 | 待批准 | | | | |
+
+狀態只允許三種值：`待批准`、`已批准`（僅老闆可填）、`退回`（僅老闆可填）。

@@ -1,1 +1,17 @@
-IyBETVRcX1NvdXJjZUJvYXJkIGNsYXNzCgrmlofmoaPmoJEgLyDmupDmlbDmja7mnb/lrZDnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBETVRfU291cmNlQm9hcmQKYGBgCgojIyBSZW1hcmtzCgrmjInlkI3np7Dlr7vlnYDmk43kvZzlt6XnqIvmupDmlbDmja7nmoTmnb/lrZDvvIzkuI3kvp3otZbliY3nq6/lt7LmiZPlvIDlr7nlupTlt6XnqIvvvJsg5p2/5a2Q5piv5LiA5a+544CM5Y6f55CG5Zu+ICsgUENC44CN5paH5qGj55qE57uE5ZCI77yM5Yib5bu65Y6f55CG5Zu+5pe25Y+v6YCa6L+HIGBib2FyZE5hbWVgIOaMh+WumuW9kuWxnuadvwoKXCpcKuW9k+WJjeS4uuWNoOS9jeWunueOsFwqXCrvvJrmiYDmnInmlrnms5XlnYfov5Tlm54gW05PVFxfSU1QTEVNRU5URURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKTwhLS0gLS0+77ybIOaWueazlSBKU0RvYyDkuK3liJflh7rnmoTkuJrliqHplJnor6/noIHmmK/mnKrmnaXlrp7njrDnm67moIfvvIzlvZPliY3kuI3kvJrov5Tlm54KCuacrOexu+aOpeWPo+aYr+W8uuWItuW8guatpeiQveebmOeahO+8muiwg+eUqOi/lOWbnuW5tuS4jeihqOekuuaVsOaNruW3suiQveebmOeUn+aViO+8jCDntKfmjqXnnYDosIPnlKjlhbblroPmjqXlj6PvvIjlsKTlhbbmmK/or7vlj5bnsbvvvInlj6/og73mi7/liLDlsJrmnKrmm7TmlrDnmoTmlbDmja4=
+# DMT\_SourceBoard class
+
+文档树 / 源数据板子类
+
+## Signature
+
+```typescript
+class DMT_SourceBoard
+```
+
+## Remarks
+
+按名称寻址操作工程源数据的板子，不依赖前端已打开对应工程； 板子是一对「原理图 + PCB」文档的组合，创建原理图时可通过 `boardName` 指定归属板
+
+\*\*当前为占位实现\*\*：所有方法均返回 [NOT\_IMPLEMENTED](../enums/ESCH_SourceErrorCode.md)<!-- -->； 方法 JSDoc 中列出的业务错误码是未来实现目标，当前不会返回
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

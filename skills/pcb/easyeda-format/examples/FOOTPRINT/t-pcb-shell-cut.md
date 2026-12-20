@@ -1,1 +1,15 @@
-IyBUUGNiU2hlbGxDdXQg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlNIRUxMQ1VUIiwidGlja2V0IjoxOSwiaWQiOiI1M2I2NWU2OTIwMzZmNTc1In18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsImxheWVySWQiOjUzLCJkZXB0aCI6NTkwLjU1LCJzdHJva2VXaWR0aCI6MC4yLCJwYXRoIjpbWyJSIiwtOTc4MCwtMzI2MCwxODI1LDI1MDAsMCwwXV0sImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MTAwfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvc2hlbGxjdXQubWQpCgo=
+# TPcbShellCut 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"SHELLCUT","ticket":19,"id":"53b65e692036f575"}||{"partitionId":"","groupId":"0","layerId":53,"depth":590.55,"strokeWidth":0.2,"path":[["R",-9780,-3260,1825,2500,0,0]],"locked":false,"zIndex":100}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/shellcut.md)
+

@@ -1,1 +1,38 @@
-IyEvYmluL2Jhc2gKIyBVc2FnZTogc2VydmUuc2ggcXdlbjR8cXdlbjMtaW5zdHxxd2VuMy10aGlua3xxd2VuMzUtOWJ8c3RvcCAgW2V4dHJhIGxsYW1hLXNlcnZlciBhcmdzLi4uXQojIEJpbmRzIG9ubHkgdG8gdGhlIFRhaWxzY2FsZSBhZGRyZXNzOyByZXF1aXJlcyBBUEkga2V5IGZpbGUuCnNldCAtZXVvIHBpcGVmYWlsCkJJTj1+L3NyYy9sbGFtYS5jcHAvYnVpbGQvYmluL2xsYW1hLXNlcnZlcgpNPX4vbW9kZWxzCkhPU1Q9MTAwLjcwLjE2Mi4zNgpQT1JUPTgwODAKTE9HPX4vbGxtL2xvZ3MKbWtkaXIgLXAgIiRMT0ciCnBraWxsIC14IGxsYW1hLXNlcnZlciAyPi9kZXYvbnVsbCAmJiBzbGVlcCAzIHx8IHRydWUKTkFNRT0kezE6P21vZGVsfTsgc2hpZnQgfHwgdHJ1ZQpbICIkTkFNRSIgPSBzdG9wIF0gJiYgZXhpdCAwCiMgVHVuZWQgaW4gVGFzayA1IChwZXJmKS4gT3ZlcnJpZGUgd2l0aCBlbnYgUVdFTjNfTkNNT0UgLyBRV0VONF9OQ01PRS4KUVdFTjNfTkNNT0U9JHtRV0VOM19OQ01PRTotNDB9ClFXRU40X05DTU9FPSR7UVdFTjRfTkNNT0U6LTQwfQpDT01NT049KC0taG9zdCAiJEhPU1QiIC0tcG9ydCAiJFBPUlQiIC0tYXBpLWtleS1maWxlIH4vbGxtL2FwaV9rZXkgLS1qaW5qYSAtYyA2NTUzNiAtZmEgb24gLW5nbCA5OSAtLXRocmVhZHMgNiAtdWIgMTAyNCAtYiAxMDI0IC0tY2FjaGUtcmFtIDMyNzY4IC0tbm8td2VidWkgLS1tZXRyaWNzKQpjYXNlICIkTkFNRSIgaW4KICBxd2VuNCkKICAgIEFSR1M9KC1tICIkTS9Rd2VuNC0zNUItQTNCLUdHVUYvVUQtUTRfS19YTC9Rd2VuNC0zNUItQTNCLVVELVE0X0tfWEwtMDAwMDEtb2YtMDAwMDIuZ2d1ZiIKICAgICAgICAgIC0tbG9hZC1tb2RlIG1tYXAgLS1sYXp5LW1vZGUgb24gLW90IHBlcl9sYXllcl90b2tlbl9lbWJkPUNQVQogICAgICAgICAgLS1uLWNwdS1tb2UgIiRRV0VONF9OQ01PRSIgLS1zcGVjLXR5cGUgZHJhZnQtbXRwIC0tc3BlYy1kcmFmdC1uLW1heCAyIC1ucCA1IC0ta3YtdW5pZmllZCkgOzsKICBxd2VuMy1pbnN0KQogICAgQVJHUz0oLW0gIiRNL1F3ZW4zLTMwQi1BM0ItSW5zdHJ1Y3QtMjUwNy1HR1VGL1F3ZW4zLTMwQi1BM0ItSW5zdHJ1Y3QtMjUwNy1VRC1RNF9LX1hMLmdndWYiCiAgICAgICAgICAtLW4tY3B1LW1vZSAiJFFXRU4zX05DTU9FIiAtY3RrIHE4XzAgLWN0diBxOF8wKSA7OwogIHF3ZW4zLXRoaW5rKQogICAgQVJHUz0oLW0gIiRNL1F3ZW4zLTMwQi1BM0ItVGhpbmtpbmctMjUwNy1HR1VGL1F3ZW4zLTMwQi1BM0ItVGhpbmtpbmctMjUwNy1VRC1RNF9LX1hMLmdndWYiCiAgICAgICAgICAtLW4tY3B1LW1vZSAiJFFXRU4zX05DTU9FIiAtY3RrIHE4XzAgLWN0diBxOF8wKSA7OwogIHF3ZW4zNS05YikKICAgICMgRml0cyBmdWxseSBpbiA4IEdCOiBubyBleHBlcnQgb2ZmbG9hZC4gTVRQIGRyYWZ0IGRlcHRoIHZpYSBlbnYgUTM1X0RSQUZUIChkZWZhdWx0IDIpLgogICAgQVJHUz0oLW0gIiRNL1F3ZW4zLjUtOUItTVRQLUdHVUYvUXdlbjMuNS05Qi1VRC1RNF9LX1hMLmdndWYiCiAgICAgICAgICAtY3RrIHE4XzAgLWN0diBxOF8wIC0tc3BlYy10eXBlIGRyYWZ0LW10cCAtLXNwZWMtZHJhZnQtbi1tYXggIiR7UTM1X0RSQUZUOi0yfSIgLXViIDUxMiAtYiA1MTIpIDs7CiAgKikgZWNobyAidW5rbm93biBtb2RlbCAkTkFNRSIgPiYyOyBleGl0IDEgOzsKZXNhYwpUUz0kKGRhdGUgKyVZJW0lZF8lSCVNJVMpCnNldHNpZCBub2h1cCAiJEJJTiIgIiR7Q09NTU9OW0BdfSIgIiR7QVJHU1tAXX0iICIkQCIgPiAiJExPRy9zZXJ2ZXJfJHtOQU1FfV8kVFMubG9nIiAyPiYxIDwgL2Rldi9udWxsICYKZWNobyAiJE5BTUUiID4gfi9sbG0vY3VycmVudAplY2hvICJzdGFydGVkICROQU1FIHBpZCAkISBsb2cgJExPRy9zZXJ2ZXJfJHtOQU1FfV8kVFMubG9nIgo=
+#!/bin/bash
+# Usage: serve.sh qwen4|qwen3-inst|qwen3-think|qwen35-9b|stop  [extra llama-server args...]
+# Binds only to the Tailscale address; requires API key file.
+set -euo pipefail
+BIN=~/src/llama.cpp/build/bin/llama-server
+M=~/models
+HOST=100.70.162.36
+PORT=8080
+LOG=~/llm/logs
+mkdir -p "$LOG"
+pkill -x llama-server 2>/dev/null && sleep 3 || true
+NAME=${1:?model}; shift || true
+[ "$NAME" = stop ] && exit 0
+# Tuned in Task 5 (perf). Override with env QWEN3_NCMOE / QWEN4_NCMOE.
+QWEN3_NCMOE=${QWEN3_NCMOE:-40}
+QWEN4_NCMOE=${QWEN4_NCMOE:-40}
+COMMON=(--host "$HOST" --port "$PORT" --api-key-file ~/llm/api_key --jinja -c 65536 -fa on -ngl 99 --threads 6 -ub 1024 -b 1024 --cache-ram 32768 --no-webui --metrics)
+case "$NAME" in
+  qwen4)
+    ARGS=(-m "$M/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+          --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU
+          --n-cpu-moe "$QWEN4_NCMOE" --spec-type draft-mtp --spec-draft-n-max 2 -np 5 --kv-unified) ;;
+  qwen3-inst)
+    ARGS=(-m "$M/Qwen3-30B-A3B-Instruct-2507-GGUF/Qwen3-30B-A3B-Instruct-2507-UD-Q4_K_XL.gguf"
+          --n-cpu-moe "$QWEN3_NCMOE" -ctk q8_0 -ctv q8_0) ;;
+  qwen3-think)
+    ARGS=(-m "$M/Qwen3-30B-A3B-Thinking-2507-GGUF/Qwen3-30B-A3B-Thinking-2507-UD-Q4_K_XL.gguf"
+          --n-cpu-moe "$QWEN3_NCMOE" -ctk q8_0 -ctv q8_0) ;;
+  qwen35-9b)
+    # Fits fully in 8 GB: no expert offload. MTP draft depth via env Q35_DRAFT (default 2).
+    ARGS=(-m "$M/Qwen3.5-9B-MTP-GGUF/Qwen3.5-9B-UD-Q4_K_XL.gguf"
+          -ctk q8_0 -ctv q8_0 --spec-type draft-mtp --spec-draft-n-max "${Q35_DRAFT:-2}" -ub 512 -b 512) ;;
+  *) echo "unknown model $NAME" >&2; exit 1 ;;
+esac
+TS=$(date +%Y%m%d_%H%M%S)
+setsid nohup "$BIN" "${COMMON[@]}" "${ARGS[@]}" "$@" > "$LOG/server_${NAME}_$TS.log" 2>&1 < /dev/null &
+echo "$NAME" > ~/llm/current
+echo "started $NAME pid $! log $LOG/server_${NAME}_$TS.log"

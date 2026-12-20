@@ -1,1 +1,15 @@
-IyBURm9vdHByaW50TmV0V2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiRk9PVFBSSU5UX05FVCIsInRpY2tldCI6MjEsImlkIjoiW1wiRk9PVFBSSU5UX05FVFwiLFwiVTFcIixcInBhZDFcIl0ifXx8eyJuZXQiOiJWQ0MifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIEZPT1RQUklOVCDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9GT09UUFJJTlQvZm9vdHByaW50X25ldC5tZCkKCg==
+# TFootprintNetWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"FOOTPRINT_NET","ticket":21,"id":"[\"FOOTPRINT_NET\",\"U1\",\"pad1\"]"}||{"net":"VCC"}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/footprint_net.md)
+

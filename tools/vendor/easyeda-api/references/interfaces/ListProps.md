@@ -1,1 +1,250 @@
-IyBMaXN0UHJvcHMgaW50ZXJmYWNlCgrliJfooajnu4Tku7bvvJrmlK/mjIHlpJrnuqfltYzlpZfjgIHlm77moIfjgIHlsZXlvIDnmoTliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgTGlzdFByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib3JkZXI/XSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIHNob3cgdGhlIGJvcmRlcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V4cGFuZEVuYWJsZT9dKC4vTGlzdFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgbmVzdGVkIGNoaWxkIGl0ZW1zIGFyZSBhbGxvd2VkIHRvIGV4cGFuZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0ZW1IZWlnaHQ/XSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExpc3QgaXRlbSBoZWlnaHQgKHBpeGVscykKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaXN0XSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbTGlzdENoaWxkcmVuXSguL0xpc3RDaGlsZHJlbi5tZCk8IS0tIC0tPlxbXF0KCjwvdGQ+PHRkPgoKTGlzdCBkYXRhICggcmVxdWlyZWQpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4SGVpZ2h0P10oLi9MaXN0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliJfooajmnIDlpKfpq5jluqbvvIjlg4/ntKDvvInjgILmj5Dkvpvml7bliJfooajop4blj6Ppq5jluqblj5YgbWluKOWGheWuuemrmOW6piwg6K+l5YC8Ke+8jOeUqOS6juWmguS4i+aLieiPnOWNleetieeItuWuueWZqOaXoOWumuWAvOmrmOW6pueahOWcuuaZr++8jOS9v+iZmuaLn+WIl+ihqOWPr+ato+W4uOa7muWKqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uSXRlbUNsaWNrP10oLi9MaXN0UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGlkOiBzdHJpbmcsIGl0ZW06IFtMaXN0Q2hpbGRyZW5dKC4vTGlzdENoaWxkcmVuLm1kKTwhLS0gLS0+KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnlh7vliJfooajpobnml7bop6blj5HvvIzlj4LmlbDkuLogaWQg5LiO5YiX6KGo6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25JdGVtQ29udGV4dG1lbnU/XSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaWQ6IHN0cmluZykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y+z6ZSu54K55Ye75YiX6KGo6aG55pe26Kem5Y+R77yM5Y+C5pWw5Li6IGlkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25JdGVtRGJsY2xpY2s/XSguL0xpc3RQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaWQ6IHN0cmluZykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y+M5Ye75YiX6KGo6aG55pe26Kem5Y+R77yM5Y+C5pWw5Li6IGlkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvcmRlcgoKIyBMaXN0UHJvcHMuYm9yZGVyIHByb3BlcnR5CgpXaGV0aGVyIHRvIHNob3cgdGhlIGJvcmRlcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvcmRlcj86IGJvb2xlYW47CmBgYAoKIyMjIGV4cGFuZGVuYWJsZQoKIyBMaXN0UHJvcHMuZXhwYW5kRW5hYmxlIHByb3BlcnR5CgpXaGV0aGVyIG5lc3RlZCBjaGlsZCBpdGVtcyBhcmUgYWxsb3dlZCB0byBleHBhbmQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleHBhbmRFbmFibGU/OiBib29sZWFuOwpgYGAKCiMjIyBpdGVtaGVpZ2h0CgojIExpc3RQcm9wcy5pdGVtSGVpZ2h0IHByb3BlcnR5CgpMaXN0IGl0ZW0gaGVpZ2h0IChwaXhlbHMpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXRlbUhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgbGlzdAoKIyBMaXN0UHJvcHMubGlzdCBwcm9wZXJ0eQoKTGlzdCBkYXRhICggcmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlzdDogTGlzdENoaWxkcmVuW107CmBgYAoKIyMjIG1heGhlaWdodAoKIyBMaXN0UHJvcHMubWF4SGVpZ2h0IHByb3BlcnR5CgrliJfooajmnIDlpKfpq5jluqbvvIjlg4/ntKDvvInjgILmj5Dkvpvml7bliJfooajop4blj6Ppq5jluqblj5YgbWluKOWGheWuuemrmOW6piwg6K+l5YC8Ke+8jOeUqOS6juWmguS4i+aLieiPnOWNleetieeItuWuueWZqOaXoOWumuWAvOmrmOW6pueahOWcuuaZr++8jOS9v+iZmuaLn+WIl+ihqOWPr+ato+W4uOa7muWKqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1heEhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgb25pdGVtY2xpY2sKCiMgTGlzdFByb3BzLm9uSXRlbUNsaWNrIHByb3BlcnR5Cgrngrnlh7vliJfooajpobnml7bop6blj5HvvIzlj4LmlbDkuLogaWQg5LiO5YiX6KGo6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25JdGVtQ2xpY2s/OiAoaWQ6IHN0cmluZywgaXRlbTogTGlzdENoaWxkcmVuKSA9PiB2b2lkOwpgYGAKCiMjIyBvbml0ZW1jb250ZXh0bWVudQoKIyBMaXN0UHJvcHMub25JdGVtQ29udGV4dG1lbnUgcHJvcGVydHkKCuWPs+mUrueCueWHu+WIl+ihqOmhueaXtuinpuWPke+8jOWPguaVsOS4uiBpZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uSXRlbUNvbnRleHRtZW51PzogKGlkOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9uaXRlbWRibGNsaWNrCgojIExpc3RQcm9wcy5vbkl0ZW1EYmxjbGljayBwcm9wZXJ0eQoK5Y+M5Ye75YiX6KGo6aG55pe26Kem5Y+R77yM5Y+C5pWw5Li6IGlkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25JdGVtRGJsY2xpY2s/OiAoaWQ6IHN0cmluZykgPT4gdm9pZDsKYGBgCg==
+# ListProps interface
+
+列表组件：支持多级嵌套、图标、展开的列表
+
+## Signature
+
+```typescript
+interface ListProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[border?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to show the border
+
+</td></tr>
+<tr><td>
+
+[expandEnable?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether nested child items are allowed to expand
+
+</td></tr>
+<tr><td>
+
+[itemHeight?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ List item height (pixels)
+
+</td></tr>
+<tr><td>
+
+[list](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+[ListChildren](./ListChildren.md)<!-- -->\[\]
+
+</td><td>
+
+List data ( required)
+
+</td></tr>
+<tr><td>
+
+[maxHeight?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 列表最大高度（像素）。提供时列表视口高度取 min(内容高度, 该值)，用于如下拉菜单等父容器无定值高度的场景，使虚拟列表可正常滚动
+
+</td></tr>
+<tr><td>
+
+[onItemClick?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+(id: string, item: [ListChildren](./ListChildren.md)<!-- -->) =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击列表项时触发，参数为 id 与列表项
+
+</td></tr>
+<tr><td>
+
+[onItemContextmenu?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+(id: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 右键点击列表项时触发，参数为 id
+
+</td></tr>
+<tr><td>
+
+[onItemDblclick?](./ListProps.md)
+
+</td><td>
+
+</td><td>
+
+(id: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 双击列表项时触发，参数为 id
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### border
+
+# ListProps.border property
+
+Whether to show the border
+
+## Signature
+
+```typescript
+border?: boolean;
+```
+
+### expandenable
+
+# ListProps.expandEnable property
+
+Whether nested child items are allowed to expand
+
+## Signature
+
+```typescript
+expandEnable?: boolean;
+```
+
+### itemheight
+
+# ListProps.itemHeight property
+
+List item height (pixels)
+
+## Signature
+
+```typescript
+itemHeight?: number;
+```
+
+### list
+
+# ListProps.list property
+
+List data ( required)
+
+## Signature
+
+```typescript
+list: ListChildren[];
+```
+
+### maxheight
+
+# ListProps.maxHeight property
+
+列表最大高度（像素）。提供时列表视口高度取 min(内容高度, 该值)，用于如下拉菜单等父容器无定值高度的场景，使虚拟列表可正常滚动
+
+## Signature
+
+```typescript
+maxHeight?: number;
+```
+
+### onitemclick
+
+# ListProps.onItemClick property
+
+点击列表项时触发，参数为 id 与列表项
+
+## Signature
+
+```typescript
+onItemClick?: (id: string, item: ListChildren) => void;
+```
+
+### onitemcontextmenu
+
+# ListProps.onItemContextmenu property
+
+右键点击列表项时触发，参数为 id
+
+## Signature
+
+```typescript
+onItemContextmenu?: (id: string) => void;
+```
+
+### onitemdblclick
+
+# ListProps.onItemDblclick property
+
+双击列表项时触发，参数为 id
+
+## Signature
+
+```typescript
+onItemDblclick?: (id: string) => void;
+```

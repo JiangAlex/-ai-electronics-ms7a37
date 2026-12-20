@@ -1,1 +1,15 @@
-IyBURVFMZW5OZXRHcnBXaXJlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJFUUxfTkVUX0dSUCIsInRpY2tldCI6NDA3LCJpZCI6IltcIkVRTF9ORVRfR1JQXCIsXCJBQVNEXCJdIn18fHsibmV0cyI6W119CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0NIIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NDSC9lcWxfbmV0X2dycC5tZCkKCg==
+# TEQLenNetGrpWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"EQL_NET_GRP","ticket":407,"id":"[\"EQL_NET_GRP\",\"AASD\"]"}||{"nets":[]}
+```
+
+## 返回文档
+
+- [返回 SCH 汇总](../../documents/SCH.md)
+- [查看图元定义](../../primitives/SCH/eql_net_grp.md)
+

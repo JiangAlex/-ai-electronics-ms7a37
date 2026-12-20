@@ -1,1 +1,177 @@
-IyBJU0NIXF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZSBpbnRlcmZhY2UKCuiQveebmOeKtuaAgeW/q+eFpwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZURvY3VtZW50UGVyc2lzdFN0YXRlCmBgYAoKIyMgUmVtYXJrcwoK57qv6K+75YaF5a2Y77yM5LiN6Kem5Y+R6JC955uY77yM5q+r56eS57qn6L+U5Zue77yb5LuF5ZyoIGZvbGRlcu+8iGVwcmoz77yJ5bel56iL5LiL5pyJ5a6e6ZmF5YaF5a65CgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2lzRm9sZGVyXSguL0lTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKYgZm9sZGVy77yIZXByajPvvInlt6XnqIvvvJvkuLogYGZhbHNlYDwhLS0gLS0+77yI5LqR56uv5bel56iL77yJ5pe25YW25L2Z5a2X5q615oGS5Li656m6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGFzdEVycm9yP10oLi9JU0NIX1NvdXJjZURvY3VtZW50UGVyc2lzdFN0YXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA6L+R5LiA5qyh6JC955uY55qE5aSx6LSl5paH5qGI77yb5oiQ5Yqf5ZCO5riF6ZmkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGFzdFBlcnNpc3RBdD9dKC4vSVNDSF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacgOi/keS4gOasoeaIkOWKn+iQveebmOeahOaXtumXtOaIs++8iOavq+enku+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BlbmRpbmdEb2NzXSguL0lTQ0hfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgrmnInlvoXokL3nm5jlhoXlrrnnmoTmlofmoaMgVVVJRCDliJfooagKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwZW5kaW5nTWFuaWZlc3RdKC4vSVNDSF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuW3peeoi+a4heWNleaYr+WQpuS7jeacieacquWujOaIkOeahOWGmeWFpQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBpc2ZvbGRlcgoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZS5pc0ZvbGRlciBwcm9wZXJ0eQoK5piv5ZCmIGZvbGRlcu+8iGVwcmoz77yJ5bel56iL77yb5Li6IGBmYWxzZWA8IS0tIC0tPu+8iOS6keerr+W3peeoi++8ieaXtuWFtuS9meWtl+auteaBkuS4uuepugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzRm9sZGVyOiBib29sZWFuOwpgYGAKCiMjIyBsYXN0ZXJyb3IKCiMgSVNDSFxfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubGFzdEVycm9yIHByb3BlcnR5CgrmnIDov5HkuIDmrKHokL3nm5jnmoTlpLHotKXmlofmoYjvvJvmiJDlip/lkI7muIXpmaQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0RXJyb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxhc3RwZXJzaXN0YXQKCiMgSVNDSFxfU291cmNlRG9jdW1lbnRQZXJzaXN0U3RhdGUubGFzdFBlcnNpc3RBdCBwcm9wZXJ0eQoK5pyA6L+R5LiA5qyh5oiQ5Yqf6JC955uY55qE5pe26Ze05oiz77yI5q+r56eS77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGFzdFBlcnNpc3RBdD86IG51bWJlcjsKYGBgCgojIyBSZW1hcmtzCgrmnKzmrKHkvJror53ku47mnKrmiJDlip/okL3nm5jov4fml7ZcKlwq55yB55Wl6K+l5a2X5q61XCpcKu+8jOS4jeaYryBgMGAKCiMjIyBwZW5kaW5nZG9jcwoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZS5wZW5kaW5nRG9jcyBwcm9wZXJ0eQoK5pyJ5b6F6JC955uY5YaF5a6555qE5paH5qGjIFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGVuZGluZ0RvY3M6IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIHBlbmRpbmdtYW5pZmVzdAoKIyBJU0NIXF9Tb3VyY2VEb2N1bWVudFBlcnNpc3RTdGF0ZS5wZW5kaW5nTWFuaWZlc3QgcHJvcGVydHkKCuW3peeoi+a4heWNleaYr+WQpuS7jeacieacquWujOaIkOeahOWGmeWFpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBlbmRpbmdNYW5pZmVzdDogYm9vbGVhbjsKYGBgCg==
+# ISCH\_SourceDocumentPersistState interface
+
+落盘状态快照
+
+## Signature
+
+```typescript
+interface ISCH_SourceDocumentPersistState
+```
+
+## Remarks
+
+纯读内存，不触发落盘，毫秒级返回；仅在 folder（eprj3）工程下有实际内容
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[isFolder](./ISCH_SourceDocumentPersistState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否 folder（eprj3）工程；为 `false`<!-- -->（云端工程）时其余字段恒为空
+
+</td></tr>
+<tr><td>
+
+[lastError?](./ISCH_SourceDocumentPersistState.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 最近一次落盘的失败文案；成功后清除
+
+</td></tr>
+<tr><td>
+
+[lastPersistAt?](./ISCH_SourceDocumentPersistState.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最近一次成功落盘的时间戳（毫秒）
+
+</td></tr>
+<tr><td>
+
+[pendingDocs](./ISCH_SourceDocumentPersistState.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+有待落盘内容的文档 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[pendingManifest](./ISCH_SourceDocumentPersistState.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+工程清单是否仍有未完成的写入
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### isfolder
+
+# ISCH\_SourceDocumentPersistState.isFolder property
+
+是否 folder（eprj3）工程；为 `false`<!-- -->（云端工程）时其余字段恒为空
+
+## Signature
+
+```typescript
+isFolder: boolean;
+```
+
+### lasterror
+
+# ISCH\_SourceDocumentPersistState.lastError property
+
+最近一次落盘的失败文案；成功后清除
+
+## Signature
+
+```typescript
+lastError?: string;
+```
+
+### lastpersistat
+
+# ISCH\_SourceDocumentPersistState.lastPersistAt property
+
+最近一次成功落盘的时间戳（毫秒）
+
+## Signature
+
+```typescript
+lastPersistAt?: number;
+```
+
+## Remarks
+
+本次会话从未成功落盘过时\*\*省略该字段\*\*，不是 `0`
+
+### pendingdocs
+
+# ISCH\_SourceDocumentPersistState.pendingDocs property
+
+有待落盘内容的文档 UUID 列表
+
+## Signature
+
+```typescript
+pendingDocs: Array<string>;
+```
+
+### pendingmanifest
+
+# ISCH\_SourceDocumentPersistState.pendingManifest property
+
+工程清单是否仍有未完成的写入
+
+## Signature
+
+```typescript
+pendingManifest: boolean;
+```

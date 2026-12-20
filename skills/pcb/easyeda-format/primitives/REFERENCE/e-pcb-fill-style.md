@@ -1,1 +1,28 @@
-IyBFUGNiRmlsbFN0eWxlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoKUENCIOWhq+WFheexu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgU09MSURgIHwgc3RyaW5nIHwg5a6e5b+D5aGr5YWFIHwKfCBgR1JJRGAgfCBzdHJpbmcgfCDnvZHmoLzloavlhYUgfAp8IGBQTEFORWAgfCBzdHJpbmcgfCDlhoXnlLXlsYLloavlhYUgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcGNiLWZpbGwtc3R5bGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXBjYi1maWxsLXN0eWxlLm1kKQoK
+# EPcbFillStyle
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+PCB 填充类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SOLID` | string | 实心填充 |
+| `GRID` | string | 网格填充 |
+| `PLANE` | string | 内电层填充 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pcb-fill-style.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pcb-fill-style.md)
+

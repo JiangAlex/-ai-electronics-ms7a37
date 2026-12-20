@@ -1,1 +1,1357 @@
-IyBSaWNoVGFibGVQcm9wcyBpbnRlcmZhY2UKClJpY2hUYWJsZSDnu4Tku7blsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgUmljaFRhYmxlUHJvcHM8VCBleHRlbmRzIFJlY29yZDxzdHJpbmcsIGFueT4gPSBSZWNvcmQ8c3RyaW5nLCBhbnk+PgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYm9yZGVyP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuIFx8IFtCb3JkZXJDb25maWddKC4vQm9yZGVyQ29uZmlnLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L655qGG77yadHJ1ZSA9IOWFqOi+ueahhu+8jG9iamVjdCA9IOeyvue7huaOp+WItgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NsYXNzTmFtZT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrrnlmajnsbvlkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGlwYm9hcmQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltDbGlwYm9hcmRDb25maWddKC4vQ2xpcGJvYXJkQ29uZmlnLm1kKSBcfCB0cnVlCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliarotLTmnb/vvIjnspjotLQv5Ymq5YiH77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sdW1uUmVzaXplP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbQ29sdW1uUmVzaXplQ29uZmlnXSguL0NvbHVtblJlc2l6ZUNvbmZpZy5tZCkgXHwgdHJ1ZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YiX5a695ouW5ou9Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sdW1uc10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbQ29sdW1uRGVmT3JHcm91cF0oLi4vdHlwZXMvQ29sdW1uRGVmT3JHcm91cC5tZCk8IS0tIC0tPiZsdDtUJmd0O1xbXF0KCjwvdGQ+PHRkPgoK5YiX5a6a5LmJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3VzdG9tSGVhZGVyP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbQ3VzdG9tSGVhZGVyQ29uZmlnXSguL0N1c3RvbUhlYWRlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiHquWumuS5ieihqOWktO+8iOWIl+WPr+ingeaAp++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RhdGFdKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKVFxbXF0KCjwvdGQ+PHRkPgoK6KGM5pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZHJhZ1NvcnQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltEcmFnU29ydENvbmZpZ10oLi9EcmFnU29ydENvbmZpZy5tZCkgXHwgdHJ1ZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ouW5ou95o6S5bqPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZWRpdGluZz9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VkaXRpbmdDb25maWddKC4vRWRpdGluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNleWFg+agvOe8lui+kQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VtcHR5VGV4dD9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnqbrmlbDmja7mj5DnpLrmlofmnKzvvIzpu5jorqQgIuaaguaXoOaVsOaNriIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaWx0ZXJpbmc/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltGaWx0ZXJpbmdDb25maWddKC4vRmlsdGVyaW5nQ29uZmlnLm1kKSBcfCB0cnVlCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrZvpgIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmaXhlZENvbHVtbnM/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltGaXhlZENvbHVtbkNvbmZpZ10oLi9GaXhlZENvbHVtbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWbuuWumuWIlwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpeGVkSGVhZGVyP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblm7rlrprooajlpLTvvIzpu5jorqQgdHJ1ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlYWRIZWlnaHQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGo5aS06auY5bqm77yM6buY6K6kIDMyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGVpZ2h0P10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIgXHwgc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrrnlmajpq5jluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltrZXlib2FyZD9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0tleWJvYXJkQ29uZmlnXSguL0tleWJvYXJkQ29uZmlnLm1kKSBcfCB0cnVlCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDplK7nm5jlr7zoiKoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsb2FkaW5nP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliqDovb3kuK3nirbmgIEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkFsbENoZWNrZWQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IGRhdGE6IFRcW1xdOyBjaGVja2VkOiBib29sZWFuIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFqOmAiS/lj5bmtojlhajpgInpgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNlbGxDbGljaz9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IFtDZWxsQ2xpY2tJbmZvXSguL0NlbGxDbGlja0luZm8ubWQpPCEtLSAtLT4mbHQ7VCZndDspID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNleWFg+agvOeCueWHuwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hlY2tDaGFuZ2U/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IGNoZWNrZWRSb3dzOiBUXFtcXTsgY2hlY2tlZEtleXM6IHN0cmluZ1xbXF07IGRldGFpbDogW0NoZWNrQ2hhbmdlRGV0YWlsXSguL0NoZWNrQ2hhbmdlRGV0YWlsLm1kKSB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDli77pgInlj5jmm7TpgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNvbFNpemVDaGFuZ2U/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IGNvbEtleTogc3RyaW5nOyB3aWR0aDogbnVtYmVyIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWIl+WuveWPmOabtOmAmuefpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uRGF0YUNoYW5nZT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgZGF0YTogVFxbXF07IGNoYW5nZWRSb3c/OiBUOyB0eXBlPzogW0RhdGFDaGFuZ2VUeXBlXSguLi90eXBlcy9EYXRhQ2hhbmdlVHlwZS5tZCkgfSkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pWw5o2u5Y+Y5pu06YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25EcmFnTW92ZUVuZD9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgZnJvbUluZGljZXM6IG51bWJlciBcfCBudW1iZXJcW1xdOyB0b0luZGV4OiBudW1iZXI7IGN1cnJlbnRJbmRpY2VzOiBudW1iZXIgXHwgbnVtYmVyXFtcXSB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmi5bmi73mjpLluo/nu5PmnZ/pgJrnn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkVkaXRDb21taXQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IHJvdzogVDsgY29sS2V5OiBzdHJpbmc7IHZhbHVlOiBhbnk7IG9sZFZhbHVlOiBhbnkgfSkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57yW6L6R5o+Q5Lqk6YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25FZGl0U3RhdGVDaGFuZ2U/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihjZWxsOiBbQ2VsbENvb3JkXSguL0NlbGxDb29yZC5tZCkgXHwgbnVsbCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57yW6L6R54q25oCB5Y+Y5pu06YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25FcnJvcj9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgbWVzc2FnZTogc3RyaW5nIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmUmeivr+WbnuiwgwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uRmlsdGVyQ2hhbmdlP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooZmlsdGVyczogUmVjb3JkJmx0O3N0cmluZywgc3RyaW5nJmd0OykgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g562b6YCJ5Y+Y5pu06YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25IZWFkZXJDb250ZXh0TWVudT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGNvbEtleTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDooajlpLTlj7PplK7oj5zljZUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvblJvd0NsaWNrP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaW5mbzogeyByb3c6IFQ7IGluZGV4OiBudW1iZXIgfSkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGM5Y2V5Ye7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25Sb3dDb250ZXh0TWVudT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgcm93OiBUOyBpbmRleDogbnVtYmVyIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOihjOWPs+mUruiPnOWNlQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uUm93RG91YmxlQ2xpY2s/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IHJvdzogVDsgaW5kZXg6IG51bWJlciB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDooYzlj4zlh7sKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvblJvd01vdXNlRW50ZXI/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IHJvdzogVDsgaW5kZXg6IG51bWJlciB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDooYzpvKDmoIfov5vlhaUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvblJvd01vdXNlTGVhdmU/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IHJvdzogVDsgaW5kZXg6IG51bWJlciB9KSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDooYzpvKDmoIfnprvlvIAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvblNlbGVjdGlvbkNoYW5nZT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGluZm86IHsgc2VsZWN0ZWRLZXlzOiBzdHJpbmdcW1xdOyBzZWxlY3RlZFJvd3M6IFRcW1xdIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmAieaLqeWPmOabtOmAmuefpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uU29ydENoYW5nZT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHNvcnQ6IFtTb3J0U3RhdGVdKC4vU29ydFN0YXRlLm1kKTwhLS0gLS0+XFtcXSkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5o6S5bqP5Y+Y5pu06YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm93SGVpZ2h0P10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOihjOmrmO+8jOm7mOiupCAyOAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jvd0hpZ2hsaWdodE9uSG92ZXI/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOihjOaCrOa1rumrmOS6ru+8jOm7mOiupCBmYWxzZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jvd0tleT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKa2V5b2YgVCBcfCAoKHJvdzogVCwgaW5kZXg6IG51bWJlcikgPSZndDsgc3RyaW5nKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGM5ZSv5LiA5qCH6K+G5a2X5q615oiW5o+Q5Y+W5Ye95pWw77yM6buY6K6kICdpZCcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZWFyY2hIaWdobGlnaHQ/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pCc57Si6auY5Lqu6K+N77yI5a+55Y2V5YWD5qC85paH5pys5aSn5bCP5YaZ5LiN5pWP5oSf5YWo5Yy56YWN6auY5Lqu77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2VsZWN0aW9uP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbU2VsZWN0aW9uQ29uZmlnXSguL1NlbGVjdGlvbkNvbmZpZy5tZCkgXHwgdHJ1ZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGM6YCJ5oupCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd0hlYWRlcj9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5pi+56S66KGo5aS077yM6buY6K6kIHRydWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzaG93Um93TnVtYmVyP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmmL7npLrooYzlj7fliJcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3J0aW5nP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbU29ydGluZ0NvbmZpZ10oLi9Tb3J0aW5nQ29uZmlnLm1kKSBcfCB0cnVlCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjpLluo8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJpcGVkP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlpHpqaznurkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHlsZT9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVjb3JkJmx0O3N0cmluZywgc3RyaW5nIFx8IG51bWJlciZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWuueWZqOagt+W8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RhYmxlQm9keVN0eWxlP10oLi9SaWNoVGFibGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDooajkvZPmoLflvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZXh0QWxpZ24/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltBbGlnbl0oLi4vdHlwZXMvQWxpZ24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhajlsYDmlofmnKzlr7npvZDvvIjliJfnmoQgYWxpZ24g5LyY5YWI57qn5pu06auY77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlydHVhbFNjcm9sbD9dKC4vUmljaFRhYmxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1ZpcnR1YWxTY3JvbGxDb25maWddKC4vVmlydHVhbFNjcm9sbENvbmZpZy5tZCkgXHwgdHJ1ZQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6Jma5ouf5rua5Yqo77yI5LuF5Zu65a6a6KGM6auY77yM6Z2e5Yqo5oCB5rWL6YeP77yJ44CCIOKaoO+4jyDnuqbmnZ/vvJrlvIDlkK/lkI7mr4/ooYzpq5jluqbmgZLnrYnkuo4gcm93SGVpZ2h077yM5Y2V5YWD5qC85o2i6KGM5Lya5pKR6auY6KGM5a+86Ie05a6a5L2N6ZSZ5L2N44CCIOWboOatpOaJgOacieWPr+iDvei2hemVv+aNouihjOeahOWIl+W/hemhu+mFjSBgZWxsaXBzaXM6IHRydWVgPCEtLSAtLT7vvIjmiJYgYCR0cnVuY2F0ZWAg5o+S5qe977yJ5L+d5oyB5Y2V6KGM44CCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGg/XSguL1JpY2hUYWJsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlciBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWuueWZqOWuveW6pgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib3JkZXIKCiMgUmljaFRhYmxlUHJvcHMuYm9yZGVyIHByb3BlcnR5CgrovrnmoYbvvJp0cnVlID0g5YWo6L655qGG77yMb2JqZWN0ID0g57K+57uG5o6n5Yi2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9yZGVyPzogYm9vbGVhbiB8IEJvcmRlckNvbmZpZzsKYGBgCgojIyMgY2xhc3NuYW1lCgojIFJpY2hUYWJsZVByb3BzLmNsYXNzTmFtZSBwcm9wZXJ0eQoK5a655Zmo57G75ZCNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3NOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBjbGlwYm9hcmQKCiMgUmljaFRhYmxlUHJvcHMuY2xpcGJvYXJkIHByb3BlcnR5CgrliarotLTmnb/vvIjnspjotLQv5Ymq5YiH77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xpcGJvYXJkPzogQ2xpcGJvYXJkQ29uZmlnIHwgdHJ1ZTsKYGBgCgojIyMgY29sdW1ucmVzaXplCgojIFJpY2hUYWJsZVByb3BzLmNvbHVtblJlc2l6ZSBwcm9wZXJ0eQoK5YiX5a695ouW5ou9CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sdW1uUmVzaXplPzogQ29sdW1uUmVzaXplQ29uZmlnIHwgdHJ1ZTsKYGBgCgojIyMgY29sdW1ucwoKIyBSaWNoVGFibGVQcm9wcy5jb2x1bW5zIHByb3BlcnR5CgrliJflrprkuYkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2x1bW5zOiBDb2x1bW5EZWZPckdyb3VwIDwgVCA+IFtdOwpgYGAKCiMjIyBjdXN0b21oZWFkZXIKCiMgUmljaFRhYmxlUHJvcHMuY3VzdG9tSGVhZGVyIHByb3BlcnR5Cgroh6rlrprkuYnooajlpLTvvIjliJflj6/op4HmgKfvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjdXN0b21IZWFkZXI/OiBDdXN0b21IZWFkZXJDb25maWc7CmBgYAoKIyMjIGRhdGEKCiMgUmljaFRhYmxlUHJvcHMuZGF0YSBwcm9wZXJ0eQoK6KGM5pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGF0YTogVFtdOwpgYGAKCiMjIyBkcmFnc29ydAoKIyBSaWNoVGFibGVQcm9wcy5kcmFnU29ydCBwcm9wZXJ0eQoK5ouW5ou95o6S5bqPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJhZ1NvcnQ/OiBEcmFnU29ydENvbmZpZyB8IHRydWU7CmBgYAoKIyMjIGVkaXRpbmcKCiMgUmljaFRhYmxlUHJvcHMuZWRpdGluZyBwcm9wZXJ0eQoK5Y2V5YWD5qC857yW6L6RCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZWRpdGluZz86IEVkaXRpbmdDb25maWc7CmBgYAoKIyMjIGVtcHR5dGV4dAoKIyBSaWNoVGFibGVQcm9wcy5lbXB0eVRleHQgcHJvcGVydHkKCuepuuaVsOaNruaPkOekuuaWh+acrO+8jOm7mOiupCAi5pqC5peg5pWw5o2uIgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVtcHR5VGV4dD86IHN0cmluZzsKYGBgCgojIyMgZmlsdGVyaW5nCgojIFJpY2hUYWJsZVByb3BzLmZpbHRlcmluZyBwcm9wZXJ0eQoK562b6YCJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsdGVyaW5nPzogRmlsdGVyaW5nQ29uZmlnIHwgdHJ1ZTsKYGBgCgojIyMgZml4ZWRjb2x1bW5zCgojIFJpY2hUYWJsZVByb3BzLmZpeGVkQ29sdW1ucyBwcm9wZXJ0eQoK5Zu65a6a5YiXCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZml4ZWRDb2x1bW5zPzogRml4ZWRDb2x1bW5Db25maWc7CmBgYAoKIyMjIGZpeGVkaGVhZGVyCgojIFJpY2hUYWJsZVByb3BzLmZpeGVkSGVhZGVyIHByb3BlcnR5CgrmmK/lkKblm7rlrprooajlpLTvvIzpu5jorqQgdHJ1ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpeGVkSGVhZGVyPzogYm9vbGVhbjsKYGBgCgojIyMgaGVhZGhlaWdodAoKIyBSaWNoVGFibGVQcm9wcy5oZWFkSGVpZ2h0IHByb3BlcnR5CgrooajlpLTpq5jluqbvvIzpu5jorqQgMzIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWFkSGVpZ2h0PzogbnVtYmVyOwpgYGAKCiMjIyBoZWlnaHQKCiMgUmljaFRhYmxlUHJvcHMuaGVpZ2h0IHByb3BlcnR5Cgrlrrnlmajpq5jluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWlnaHQ/OiBudW1iZXIgfCBzdHJpbmc7CmBgYAoKIyMjIGtleWJvYXJkCgojIFJpY2hUYWJsZVByb3BzLmtleWJvYXJkIHByb3BlcnR5CgrplK7nm5jlr7zoiKoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAprZXlib2FyZD86IEtleWJvYXJkQ29uZmlnIHwgdHJ1ZTsKYGBgCgojIyMgbG9hZGluZwoKIyBSaWNoVGFibGVQcm9wcy5sb2FkaW5nIHByb3BlcnR5CgrliqDovb3kuK3nirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsb2FkaW5nPzogYm9vbGVhbjsKYGBgCgojIyMgb25hbGxjaGVja2VkCgojIFJpY2hUYWJsZVByb3BzLm9uQWxsQ2hlY2tlZCBwcm9wZXJ0eQoK5YWo6YCJL+WPlua2iOWFqOmAiemAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQWxsQ2hlY2tlZD86IChpbmZvOiB7IGRhdGE6IFRbXTsgY2hlY2tlZDogYm9vbGVhbiB9KSA9PiB2b2lkOwpgYGAKCiMjIyBvbmNlbGxjbGljawoKIyBSaWNoVGFibGVQcm9wcy5vbkNlbGxDbGljayBwcm9wZXJ0eQoK5Y2V5YWD5qC854K55Ye7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DZWxsQ2xpY2s/OiAoaW5mbzogQ2VsbENsaWNrSW5mbzxUPikgPT4gdm9pZDsKYGBgCgojIyMgb25jaGVja2NoYW5nZQoKIyBSaWNoVGFibGVQcm9wcy5vbkNoZWNrQ2hhbmdlIHByb3BlcnR5Cgrli77pgInlj5jmm7TpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNoZWNrQ2hhbmdlPzogKGluZm86IHsgY2hlY2tlZFJvd3M6IFRbXTsgY2hlY2tlZEtleXM6IHN0cmluZ1tdOyBkZXRhaWw6IENoZWNrQ2hhbmdlRGV0YWlsIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9uY29sc2l6ZWNoYW5nZQoKIyBSaWNoVGFibGVQcm9wcy5vbkNvbFNpemVDaGFuZ2UgcHJvcGVydHkKCuWIl+WuveWPmOabtOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ29sU2l6ZUNoYW5nZT86IChpbmZvOiB7IGNvbEtleTogc3RyaW5nOyB3aWR0aDogbnVtYmVyIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9uZGF0YWNoYW5nZQoKIyBSaWNoVGFibGVQcm9wcy5vbkRhdGFDaGFuZ2UgcHJvcGVydHkKCuaVsOaNruWPmOabtOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uRGF0YUNoYW5nZT86IChpbmZvOiB7IGRhdGE6IFRbXTsgY2hhbmdlZFJvdz86IFQ7IHR5cGU/OiBEYXRhQ2hhbmdlVHlwZSB9KSA9PiB2b2lkOwpgYGAKCiMjIyBvbmRyYWdtb3ZlZW5kCgojIFJpY2hUYWJsZVByb3BzLm9uRHJhZ01vdmVFbmQgcHJvcGVydHkKCuaLluaLveaOkuW6j+e7k+adn+mAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uRHJhZ01vdmVFbmQ/OiAoaW5mbzogeyBmcm9tSW5kaWNlczogbnVtYmVyIHwgbnVtYmVyW107IHRvSW5kZXg6IG51bWJlcjsgY3VycmVudEluZGljZXM6IG51bWJlciB8IG51bWJlcltdIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9uZWRpdGNvbW1pdAoKIyBSaWNoVGFibGVQcm9wcy5vbkVkaXRDb21taXQgcHJvcGVydHkKCue8lui+keaPkOS6pOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uRWRpdENvbW1pdD86IChpbmZvOiB7IHJvdzogVDsgY29sS2V5OiBzdHJpbmc7IHZhbHVlOiBhbnk7IG9sZFZhbHVlOiBhbnkgfSkgPT4gdm9pZDsKYGBgCgojIyMgb25lZGl0c3RhdGVjaGFuZ2UKCiMgUmljaFRhYmxlUHJvcHMub25FZGl0U3RhdGVDaGFuZ2UgcHJvcGVydHkKCue8lui+keeKtuaAgeWPmOabtOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uRWRpdFN0YXRlQ2hhbmdlPzogKGNlbGw6IENlbGxDb29yZCB8IG51bGwpID0+IHZvaWQ7CmBgYAoKIyMjIG9uZXJyb3IKCiMgUmljaFRhYmxlUHJvcHMub25FcnJvciBwcm9wZXJ0eQoK6ZSZ6K+v5Zue6LCDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25FcnJvcj86IChpbmZvOiB7IG1lc3NhZ2U6IHN0cmluZyB9KSA9PiB2b2lkOwpgYGAKCiMjIyBvbmZpbHRlcmNoYW5nZQoKIyBSaWNoVGFibGVQcm9wcy5vbkZpbHRlckNoYW5nZSBwcm9wZXJ0eQoK562b6YCJ5Y+Y5pu06YCa55+lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25GaWx0ZXJDaGFuZ2U/OiAoZmlsdGVyczogUmVjb3JkPHN0cmluZywgc3RyaW5nPikgPT4gdm9pZDsKYGBgCgojIyMgb25oZWFkZXJjb250ZXh0bWVudQoKIyBSaWNoVGFibGVQcm9wcy5vbkhlYWRlckNvbnRleHRNZW51IHByb3BlcnR5CgrooajlpLTlj7PplK7oj5zljZUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkhlYWRlckNvbnRleHRNZW51PzogKGNvbEtleTogc3RyaW5nKSA9PiB2b2lkOwpgYGAKCiMjIyBvbnJvd2NsaWNrCgojIFJpY2hUYWJsZVByb3BzLm9uUm93Q2xpY2sgcHJvcGVydHkKCuihjOWNleWHuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uUm93Q2xpY2s/OiAoaW5mbzogeyByb3c6IFQ7IGluZGV4OiBudW1iZXIgfSkgPT4gdm9pZDsKYGBgCgojIyMgb25yb3djb250ZXh0bWVudQoKIyBSaWNoVGFibGVQcm9wcy5vblJvd0NvbnRleHRNZW51IHByb3BlcnR5CgrooYzlj7PplK7oj5zljZUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvblJvd0NvbnRleHRNZW51PzogKGluZm86IHsgcm93OiBUOyBpbmRleDogbnVtYmVyIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9ucm93ZG91YmxlY2xpY2sKCiMgUmljaFRhYmxlUHJvcHMub25Sb3dEb3VibGVDbGljayBwcm9wZXJ0eQoK6KGM5Y+M5Ye7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25Sb3dEb3VibGVDbGljaz86IChpbmZvOiB7IHJvdzogVDsgaW5kZXg6IG51bWJlciB9KSA9PiB2b2lkOwpgYGAKCiMjIyBvbnJvd21vdXNlZW50ZXIKCiMgUmljaFRhYmxlUHJvcHMub25Sb3dNb3VzZUVudGVyIHByb3BlcnR5CgrooYzpvKDmoIfov5vlhaUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvblJvd01vdXNlRW50ZXI/OiAoaW5mbzogeyByb3c6IFQ7IGluZGV4OiBudW1iZXIgfSkgPT4gdm9pZDsKYGBgCgojIyMgb25yb3dtb3VzZWxlYXZlCgojIFJpY2hUYWJsZVByb3BzLm9uUm93TW91c2VMZWF2ZSBwcm9wZXJ0eQoK6KGM6byg5qCH56a75byACgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25Sb3dNb3VzZUxlYXZlPzogKGluZm86IHsgcm93OiBUOyBpbmRleDogbnVtYmVyIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9uc2VsZWN0aW9uY2hhbmdlCgojIFJpY2hUYWJsZVByb3BzLm9uU2VsZWN0aW9uQ2hhbmdlIHByb3BlcnR5CgrpgInmi6nlj5jmm7TpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvblNlbGVjdGlvbkNoYW5nZT86IChpbmZvOiB7IHNlbGVjdGVkS2V5czogc3RyaW5nW107IHNlbGVjdGVkUm93czogVFtdIH0pID0+IHZvaWQ7CmBgYAoKIyMjIG9uc29ydGNoYW5nZQoKIyBSaWNoVGFibGVQcm9wcy5vblNvcnRDaGFuZ2UgcHJvcGVydHkKCuaOkuW6j+WPmOabtOmAmuefpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uU29ydENoYW5nZT86IChzb3J0OiBTb3J0U3RhdGVbXSkgPT4gdm9pZDsKYGBgCgojIyMgcm93aGVpZ2h0CgojIFJpY2hUYWJsZVByb3BzLnJvd0hlaWdodCBwcm9wZXJ0eQoK6KGM6auY77yM6buY6K6kIDI4CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm93SGVpZ2h0PzogbnVtYmVyOwpgYGAKCiMjIyByb3doaWdobGlnaHRvbmhvdmVyCgojIFJpY2hUYWJsZVByb3BzLnJvd0hpZ2hsaWdodE9uSG92ZXIgcHJvcGVydHkKCuihjOaCrOa1rumrmOS6ru+8jOm7mOiupCBmYWxzZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvd0hpZ2hsaWdodE9uSG92ZXI/OiBib29sZWFuOwpgYGAKCiMjIyByb3drZXkKCiMgUmljaFRhYmxlUHJvcHMucm93S2V5IHByb3BlcnR5CgrooYzllK/kuIDmoIfor4blrZfmrrXmiJbmj5Dlj5blh73mlbDvvIzpu5jorqQgJ2lkJwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvd0tleT86IGtleW9mIFQgfCAoKHJvdzogVCwgaW5kZXg6IG51bWJlcikgPT4gc3RyaW5nKTsKYGBgCgojIyMgc2VhcmNoaGlnaGxpZ2h0CgojIFJpY2hUYWJsZVByb3BzLnNlYXJjaEhpZ2hsaWdodCBwcm9wZXJ0eQoK5pCc57Si6auY5Lqu6K+N77yI5a+55Y2V5YWD5qC85paH5pys5aSn5bCP5YaZ5LiN5pWP5oSf5YWo5Yy56YWN6auY5Lqu77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2VhcmNoSGlnaGxpZ2h0Pzogc3RyaW5nOwpgYGAKCiMjIyBzZWxlY3Rpb24KCiMgUmljaFRhYmxlUHJvcHMuc2VsZWN0aW9uIHByb3BlcnR5CgrooYzpgInmi6kKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWxlY3Rpb24/OiBTZWxlY3Rpb25Db25maWcgfCB0cnVlOwpgYGAKCiMjIyBzaG93aGVhZGVyCgojIFJpY2hUYWJsZVByb3BzLnNob3dIZWFkZXIgcHJvcGVydHkKCuaYr+WQpuaYvuekuuihqOWktO+8jOm7mOiupCB0cnVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd0hlYWRlcj86IGJvb2xlYW47CmBgYAoKIyMjIHNob3dyb3dudW1iZXIKCiMgUmljaFRhYmxlUHJvcHMuc2hvd1Jvd051bWJlciBwcm9wZXJ0eQoK5piv5ZCm5pi+56S66KGM5Y+35YiXCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd1Jvd051bWJlcj86IGJvb2xlYW47CmBgYAoKIyMjIHNvcnRpbmcKCiMgUmljaFRhYmxlUHJvcHMuc29ydGluZyBwcm9wZXJ0eQoK5o6S5bqPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc29ydGluZz86IFNvcnRpbmdDb25maWcgfCB0cnVlOwpgYGAKCiMjIyBzdHJpcGVkCgojIFJpY2hUYWJsZVByb3BzLnN0cmlwZWQgcHJvcGVydHkKCuaWkemprOe6uQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cmlwZWQ/OiBib29sZWFuOwpgYGAKCiMjIyBzdHlsZQoKIyBSaWNoVGFibGVQcm9wcy5zdHlsZSBwcm9wZXJ0eQoK5a655Zmo5qC35byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3R5bGU/OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmcgfCBudW1iZXI+OwpgYGAKCiMjIyB0YWJsZWJvZHlzdHlsZQoKIyBSaWNoVGFibGVQcm9wcy50YWJsZUJvZHlTdHlsZSBwcm9wZXJ0eQoK6KGo5L2T5qC35byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGFibGVCb2R5U3R5bGU/OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+OwpgYGAKCiMjIyB0ZXh0YWxpZ24KCiMgUmljaFRhYmxlUHJvcHMudGV4dEFsaWduIHByb3BlcnR5CgrlhajlsYDmlofmnKzlr7npvZDvvIjliJfnmoQgYWxpZ24g5LyY5YWI57qn5pu06auY77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGV4dEFsaWduPzogQWxpZ247CmBgYAoKIyMjIHZpcnR1YWxzY3JvbGwKCiMgUmljaFRhYmxlUHJvcHMudmlydHVhbFNjcm9sbCBwcm9wZXJ0eQoK6Jma5ouf5rua5Yqo77yI5LuF5Zu65a6a6KGM6auY77yM6Z2e5Yqo5oCB5rWL6YeP77yJ44CCIOKaoO+4jyDnuqbmnZ/vvJrlvIDlkK/lkI7mr4/ooYzpq5jluqbmgZLnrYnkuo4gcm93SGVpZ2h077yM5Y2V5YWD5qC85o2i6KGM5Lya5pKR6auY6KGM5a+86Ie05a6a5L2N6ZSZ5L2N44CCIOWboOatpOaJgOacieWPr+iDvei2hemVv+aNouihjOeahOWIl+W/hemhu+mFjSBgZWxsaXBzaXM6IHRydWVgPCEtLSAtLT7vvIjmiJYgYCR0cnVuY2F0ZWAg5o+S5qe977yJ5L+d5oyB5Y2V6KGM44CCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmlydHVhbFNjcm9sbD86IFZpcnR1YWxTY3JvbGxDb25maWcgfCB0cnVlOwpgYGAKCiMjIyB3aWR0aAoKIyBSaWNoVGFibGVQcm9wcy53aWR0aCBwcm9wZXJ0eQoK5a655Zmo5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg/OiBudW1iZXIgfCBzdHJpbmc7CmBgYAo=
+# RichTableProps interface
+
+RichTable 组件属性
+
+## Signature
+
+```typescript
+interface RichTableProps<T extends Record<string, any> = Record<string, any>>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[border?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean \| [BorderConfig](./BorderConfig.md)
+
+</td><td>
+
+_(Optional)_ 边框：true = 全边框，object = 精细控制
+
+</td></tr>
+<tr><td>
+
+[className?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 容器类名
+
+</td></tr>
+<tr><td>
+
+[clipboard?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[ClipboardConfig](./ClipboardConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 剪贴板（粘贴/剪切）
+
+</td></tr>
+<tr><td>
+
+[columnResize?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[ColumnResizeConfig](./ColumnResizeConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 列宽拖拽
+
+</td></tr>
+<tr><td>
+
+[columns](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[ColumnDefOrGroup](../types/ColumnDefOrGroup.md)<!-- -->&lt;T&gt;\[\]
+
+</td><td>
+
+列定义
+
+</td></tr>
+<tr><td>
+
+[customHeader?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[CustomHeaderConfig](./CustomHeaderConfig.md)
+
+</td><td>
+
+_(Optional)_ 自定义表头（列可见性）
+
+</td></tr>
+<tr><td>
+
+[data](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+T\[\]
+
+</td><td>
+
+行数据
+
+</td></tr>
+<tr><td>
+
+[dragSort?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[DragSortConfig](./DragSortConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 拖拽排序
+
+</td></tr>
+<tr><td>
+
+[editing?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[EditingConfig](./EditingConfig.md)
+
+</td><td>
+
+_(Optional)_ 单元格编辑
+
+</td></tr>
+<tr><td>
+
+[emptyText?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 空数据提示文本，默认 "暂无数据"
+
+</td></tr>
+<tr><td>
+
+[filtering?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[FilteringConfig](./FilteringConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 筛选
+
+</td></tr>
+<tr><td>
+
+[fixedColumns?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[FixedColumnConfig](./FixedColumnConfig.md)
+
+</td><td>
+
+_(Optional)_ 固定列
+
+</td></tr>
+<tr><td>
+
+[fixedHeader?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否固定表头，默认 true
+
+</td></tr>
+<tr><td>
+
+[headHeight?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 表头高度，默认 32
+
+</td></tr>
+<tr><td>
+
+[height?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| string
+
+</td><td>
+
+_(Optional)_ 容器高度
+
+</td></tr>
+<tr><td>
+
+[keyboard?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[KeyboardConfig](./KeyboardConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 键盘导航
+
+</td></tr>
+<tr><td>
+
+[loading?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 加载中状态
+
+</td></tr>
+<tr><td>
+
+[onAllChecked?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { data: T\[\]; checked: boolean }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 全选/取消全选通知
+
+</td></tr>
+<tr><td>
+
+[onCellClick?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: [CellClickInfo](./CellClickInfo.md)<!-- -->&lt;T&gt;) =&gt; void
+
+</td><td>
+
+_(Optional)_ 单元格点击
+
+</td></tr>
+<tr><td>
+
+[onCheckChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { checkedRows: T\[\]; checkedKeys: string\[\]; detail: [CheckChangeDetail](./CheckChangeDetail.md) }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 勾选变更通知
+
+</td></tr>
+<tr><td>
+
+[onColSizeChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { colKey: string; width: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 列宽变更通知
+
+</td></tr>
+<tr><td>
+
+[onDataChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { data: T\[\]; changedRow?: T; type?: [DataChangeType](../types/DataChangeType.md) }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 数据变更通知
+
+</td></tr>
+<tr><td>
+
+[onDragMoveEnd?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { fromIndices: number \| number\[\]; toIndex: number; currentIndices: number \| number\[\] }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 拖拽排序结束通知
+
+</td></tr>
+<tr><td>
+
+[onEditCommit?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; colKey: string; value: any; oldValue: any }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 编辑提交通知
+
+</td></tr>
+<tr><td>
+
+[onEditStateChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(cell: [CellCoord](./CellCoord.md) \| null) =&gt; void
+
+</td><td>
+
+_(Optional)_ 编辑状态变更通知
+
+</td></tr>
+<tr><td>
+
+[onError?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { message: string }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 错误回调
+
+</td></tr>
+<tr><td>
+
+[onFilterChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(filters: Record&lt;string, string&gt;) =&gt; void
+
+</td><td>
+
+_(Optional)_ 筛选变更通知
+
+</td></tr>
+<tr><td>
+
+[onHeaderContextMenu?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(colKey: string) =&gt; void
+
+</td><td>
+
+_(Optional)_ 表头右键菜单
+
+</td></tr>
+<tr><td>
+
+[onRowClick?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; index: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 行单击
+
+</td></tr>
+<tr><td>
+
+[onRowContextMenu?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; index: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 行右键菜单
+
+</td></tr>
+<tr><td>
+
+[onRowDoubleClick?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; index: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 行双击
+
+</td></tr>
+<tr><td>
+
+[onRowMouseEnter?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; index: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 行鼠标进入
+
+</td></tr>
+<tr><td>
+
+[onRowMouseLeave?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { row: T; index: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 行鼠标离开
+
+</td></tr>
+<tr><td>
+
+[onSelectionChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(info: { selectedKeys: string\[\]; selectedRows: T\[\] }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 选择变更通知
+
+</td></tr>
+<tr><td>
+
+[onSortChange?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+(sort: [SortState](./SortState.md)<!-- -->\[\]) =&gt; void
+
+</td><td>
+
+_(Optional)_ 排序变更通知
+
+</td></tr>
+<tr><td>
+
+[rowHeight?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 行高，默认 28
+
+</td></tr>
+<tr><td>
+
+[rowHighlightOnHover?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 行悬浮高亮，默认 false
+
+</td></tr>
+<tr><td>
+
+[rowKey?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+keyof T \| ((row: T, index: number) =&gt; string)
+
+</td><td>
+
+_(Optional)_ 行唯一标识字段或提取函数，默认 'id'
+
+</td></tr>
+<tr><td>
+
+[searchHighlight?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 搜索高亮词（对单元格文本大小写不敏感全匹配高亮）
+
+</td></tr>
+<tr><td>
+
+[selection?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[SelectionConfig](./SelectionConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 行选择
+
+</td></tr>
+<tr><td>
+
+[showHeader?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示表头，默认 true
+
+</td></tr>
+<tr><td>
+
+[showRowNumber?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示行号列
+
+</td></tr>
+<tr><td>
+
+[sorting?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[SortingConfig](./SortingConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 排序
+
+</td></tr>
+<tr><td>
+
+[striped?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 斑马纹
+
+</td></tr>
+<tr><td>
+
+[style?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string \| number&gt;
+
+</td><td>
+
+_(Optional)_ 容器样式
+
+</td></tr>
+<tr><td>
+
+[tableBodyStyle?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string&gt;
+
+</td><td>
+
+_(Optional)_ 表体样式
+
+</td></tr>
+<tr><td>
+
+[textAlign?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[Align](../types/Align.md)
+
+</td><td>
+
+_(Optional)_ 全局文本对齐（列的 align 优先级更高）
+
+</td></tr>
+<tr><td>
+
+[virtualScroll?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+[VirtualScrollConfig](./VirtualScrollConfig.md) \| true
+
+</td><td>
+
+_(Optional)_ 虚拟滚动（仅固定行高，非动态测量）。 ⚠️ 约束：开启后每行高度恒等于 rowHeight，单元格换行会撑高行导致定位错位。 因此所有可能超长换行的列必须配 `ellipsis: true`<!-- -->（或 `$truncate` 插槽）保持单行。
+
+</td></tr>
+<tr><td>
+
+[width?](./RichTableProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| string
+
+</td><td>
+
+_(Optional)_ 容器宽度
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### border
+
+# RichTableProps.border property
+
+边框：true = 全边框，object = 精细控制
+
+## Signature
+
+```typescript
+border?: boolean | BorderConfig;
+```
+
+### classname
+
+# RichTableProps.className property
+
+容器类名
+
+## Signature
+
+```typescript
+className?: string;
+```
+
+### clipboard
+
+# RichTableProps.clipboard property
+
+剪贴板（粘贴/剪切）
+
+## Signature
+
+```typescript
+clipboard?: ClipboardConfig | true;
+```
+
+### columnresize
+
+# RichTableProps.columnResize property
+
+列宽拖拽
+
+## Signature
+
+```typescript
+columnResize?: ColumnResizeConfig | true;
+```
+
+### columns
+
+# RichTableProps.columns property
+
+列定义
+
+## Signature
+
+```typescript
+columns: ColumnDefOrGroup < T > [];
+```
+
+### customheader
+
+# RichTableProps.customHeader property
+
+自定义表头（列可见性）
+
+## Signature
+
+```typescript
+customHeader?: CustomHeaderConfig;
+```
+
+### data
+
+# RichTableProps.data property
+
+行数据
+
+## Signature
+
+```typescript
+data: T[];
+```
+
+### dragsort
+
+# RichTableProps.dragSort property
+
+拖拽排序
+
+## Signature
+
+```typescript
+dragSort?: DragSortConfig | true;
+```
+
+### editing
+
+# RichTableProps.editing property
+
+单元格编辑
+
+## Signature
+
+```typescript
+editing?: EditingConfig;
+```
+
+### emptytext
+
+# RichTableProps.emptyText property
+
+空数据提示文本，默认 "暂无数据"
+
+## Signature
+
+```typescript
+emptyText?: string;
+```
+
+### filtering
+
+# RichTableProps.filtering property
+
+筛选
+
+## Signature
+
+```typescript
+filtering?: FilteringConfig | true;
+```
+
+### fixedcolumns
+
+# RichTableProps.fixedColumns property
+
+固定列
+
+## Signature
+
+```typescript
+fixedColumns?: FixedColumnConfig;
+```
+
+### fixedheader
+
+# RichTableProps.fixedHeader property
+
+是否固定表头，默认 true
+
+## Signature
+
+```typescript
+fixedHeader?: boolean;
+```
+
+### headheight
+
+# RichTableProps.headHeight property
+
+表头高度，默认 32
+
+## Signature
+
+```typescript
+headHeight?: number;
+```
+
+### height
+
+# RichTableProps.height property
+
+容器高度
+
+## Signature
+
+```typescript
+height?: number | string;
+```
+
+### keyboard
+
+# RichTableProps.keyboard property
+
+键盘导航
+
+## Signature
+
+```typescript
+keyboard?: KeyboardConfig | true;
+```
+
+### loading
+
+# RichTableProps.loading property
+
+加载中状态
+
+## Signature
+
+```typescript
+loading?: boolean;
+```
+
+### onallchecked
+
+# RichTableProps.onAllChecked property
+
+全选/取消全选通知
+
+## Signature
+
+```typescript
+onAllChecked?: (info: { data: T[]; checked: boolean }) => void;
+```
+
+### oncellclick
+
+# RichTableProps.onCellClick property
+
+单元格点击
+
+## Signature
+
+```typescript
+onCellClick?: (info: CellClickInfo<T>) => void;
+```
+
+### oncheckchange
+
+# RichTableProps.onCheckChange property
+
+勾选变更通知
+
+## Signature
+
+```typescript
+onCheckChange?: (info: { checkedRows: T[]; checkedKeys: string[]; detail: CheckChangeDetail }) => void;
+```
+
+### oncolsizechange
+
+# RichTableProps.onColSizeChange property
+
+列宽变更通知
+
+## Signature
+
+```typescript
+onColSizeChange?: (info: { colKey: string; width: number }) => void;
+```
+
+### ondatachange
+
+# RichTableProps.onDataChange property
+
+数据变更通知
+
+## Signature
+
+```typescript
+onDataChange?: (info: { data: T[]; changedRow?: T; type?: DataChangeType }) => void;
+```
+
+### ondragmoveend
+
+# RichTableProps.onDragMoveEnd property
+
+拖拽排序结束通知
+
+## Signature
+
+```typescript
+onDragMoveEnd?: (info: { fromIndices: number | number[]; toIndex: number; currentIndices: number | number[] }) => void;
+```
+
+### oneditcommit
+
+# RichTableProps.onEditCommit property
+
+编辑提交通知
+
+## Signature
+
+```typescript
+onEditCommit?: (info: { row: T; colKey: string; value: any; oldValue: any }) => void;
+```
+
+### oneditstatechange
+
+# RichTableProps.onEditStateChange property
+
+编辑状态变更通知
+
+## Signature
+
+```typescript
+onEditStateChange?: (cell: CellCoord | null) => void;
+```
+
+### onerror
+
+# RichTableProps.onError property
+
+错误回调
+
+## Signature
+
+```typescript
+onError?: (info: { message: string }) => void;
+```
+
+### onfilterchange
+
+# RichTableProps.onFilterChange property
+
+筛选变更通知
+
+## Signature
+
+```typescript
+onFilterChange?: (filters: Record<string, string>) => void;
+```
+
+### onheadercontextmenu
+
+# RichTableProps.onHeaderContextMenu property
+
+表头右键菜单
+
+## Signature
+
+```typescript
+onHeaderContextMenu?: (colKey: string) => void;
+```
+
+### onrowclick
+
+# RichTableProps.onRowClick property
+
+行单击
+
+## Signature
+
+```typescript
+onRowClick?: (info: { row: T; index: number }) => void;
+```
+
+### onrowcontextmenu
+
+# RichTableProps.onRowContextMenu property
+
+行右键菜单
+
+## Signature
+
+```typescript
+onRowContextMenu?: (info: { row: T; index: number }) => void;
+```
+
+### onrowdoubleclick
+
+# RichTableProps.onRowDoubleClick property
+
+行双击
+
+## Signature
+
+```typescript
+onRowDoubleClick?: (info: { row: T; index: number }) => void;
+```
+
+### onrowmouseenter
+
+# RichTableProps.onRowMouseEnter property
+
+行鼠标进入
+
+## Signature
+
+```typescript
+onRowMouseEnter?: (info: { row: T; index: number }) => void;
+```
+
+### onrowmouseleave
+
+# RichTableProps.onRowMouseLeave property
+
+行鼠标离开
+
+## Signature
+
+```typescript
+onRowMouseLeave?: (info: { row: T; index: number }) => void;
+```
+
+### onselectionchange
+
+# RichTableProps.onSelectionChange property
+
+选择变更通知
+
+## Signature
+
+```typescript
+onSelectionChange?: (info: { selectedKeys: string[]; selectedRows: T[] }) => void;
+```
+
+### onsortchange
+
+# RichTableProps.onSortChange property
+
+排序变更通知
+
+## Signature
+
+```typescript
+onSortChange?: (sort: SortState[]) => void;
+```
+
+### rowheight
+
+# RichTableProps.rowHeight property
+
+行高，默认 28
+
+## Signature
+
+```typescript
+rowHeight?: number;
+```
+
+### rowhighlightonhover
+
+# RichTableProps.rowHighlightOnHover property
+
+行悬浮高亮，默认 false
+
+## Signature
+
+```typescript
+rowHighlightOnHover?: boolean;
+```
+
+### rowkey
+
+# RichTableProps.rowKey property
+
+行唯一标识字段或提取函数，默认 'id'
+
+## Signature
+
+```typescript
+rowKey?: keyof T | ((row: T, index: number) => string);
+```
+
+### searchhighlight
+
+# RichTableProps.searchHighlight property
+
+搜索高亮词（对单元格文本大小写不敏感全匹配高亮）
+
+## Signature
+
+```typescript
+searchHighlight?: string;
+```
+
+### selection
+
+# RichTableProps.selection property
+
+行选择
+
+## Signature
+
+```typescript
+selection?: SelectionConfig | true;
+```
+
+### showheader
+
+# RichTableProps.showHeader property
+
+是否显示表头，默认 true
+
+## Signature
+
+```typescript
+showHeader?: boolean;
+```
+
+### showrownumber
+
+# RichTableProps.showRowNumber property
+
+是否显示行号列
+
+## Signature
+
+```typescript
+showRowNumber?: boolean;
+```
+
+### sorting
+
+# RichTableProps.sorting property
+
+排序
+
+## Signature
+
+```typescript
+sorting?: SortingConfig | true;
+```
+
+### striped
+
+# RichTableProps.striped property
+
+斑马纹
+
+## Signature
+
+```typescript
+striped?: boolean;
+```
+
+### style
+
+# RichTableProps.style property
+
+容器样式
+
+## Signature
+
+```typescript
+style?: Record<string, string | number>;
+```
+
+### tablebodystyle
+
+# RichTableProps.tableBodyStyle property
+
+表体样式
+
+## Signature
+
+```typescript
+tableBodyStyle?: Record<string, string>;
+```
+
+### textalign
+
+# RichTableProps.textAlign property
+
+全局文本对齐（列的 align 优先级更高）
+
+## Signature
+
+```typescript
+textAlign?: Align;
+```
+
+### virtualscroll
+
+# RichTableProps.virtualScroll property
+
+虚拟滚动（仅固定行高，非动态测量）。 ⚠️ 约束：开启后每行高度恒等于 rowHeight，单元格换行会撑高行导致定位错位。 因此所有可能超长换行的列必须配 `ellipsis: true`<!-- -->（或 `$truncate` 插槽）保持单行。
+
+## Signature
+
+```typescript
+virtualScroll?: VirtualScrollConfig | true;
+```
+
+### width
+
+# RichTableProps.width property
+
+容器宽度
+
+## Signature
+
+```typescript
+width?: number | string;
+```

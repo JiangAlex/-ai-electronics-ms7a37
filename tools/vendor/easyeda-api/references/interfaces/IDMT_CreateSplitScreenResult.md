@@ -1,1 +1,88 @@
-IyBJRE1UXF9DcmVhdGVTcGxpdFNjcmVlblJlc3VsdCBpbnRlcmZhY2UKCuWIm+W7uuWIhuWxj+e7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX0NyZWF0ZVNwbGl0U2NyZWVuUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuZXdTcGxpdFNjcmVlbklkXSguL0lETVRfQ3JlYXRlU3BsaXRTY3JlZW5SZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaWsOWIhuWxjyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NvdXJjZVNwbGl0U2NyZWVuSWRdKC4vSURNVF9DcmVhdGVTcGxpdFNjcmVlblJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5rqQ5YiG5bGPIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5ld3NwbGl0c2NyZWVuaWQKCiMgSURNVFxfQ3JlYXRlU3BsaXRTY3JlZW5SZXN1bHQubmV3U3BsaXRTY3JlZW5JZCBwcm9wZXJ0eQoK5paw5YiG5bGPIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV3U3BsaXRTY3JlZW5JZDogc3RyaW5nOwpgYGAKCiMjIyBzb3VyY2VzcGxpdHNjcmVlbmlkCgojIElETVRcX0NyZWF0ZVNwbGl0U2NyZWVuUmVzdWx0LnNvdXJjZVNwbGl0U2NyZWVuSWQgcHJvcGVydHkKCua6kOWIhuWxjyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNvdXJjZVNwbGl0U2NyZWVuSWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_CreateSplitScreenResult interface
+
+创建分屏结果
+
+## Signature
+
+```typescript
+interface IDMT_CreateSplitScreenResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[newSplitScreenId](./IDMT_CreateSplitScreenResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+新分屏 ID
+
+</td></tr>
+<tr><td>
+
+[sourceSplitScreenId](./IDMT_CreateSplitScreenResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+源分屏 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### newsplitscreenid
+
+# IDMT\_CreateSplitScreenResult.newSplitScreenId property
+
+新分屏 ID
+
+## Signature
+
+```typescript
+newSplitScreenId: string;
+```
+
+### sourcesplitscreenid
+
+# IDMT\_CreateSplitScreenResult.sourceSplitScreenId property
+
+源分屏 ID
+
+## Signature
+
+```typescript
+sourceSplitScreenId: string;
+```

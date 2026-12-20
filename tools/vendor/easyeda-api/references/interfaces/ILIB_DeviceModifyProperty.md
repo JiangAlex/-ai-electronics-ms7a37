@@ -1,1 +1,308 @@
-IyBJTElCXF9EZXZpY2VNb2RpZnlQcm9wZXJ0eSBpbnRlcmZhY2UKCuWZqOS7tuS/ruaUueaJqeWxleWxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZU1vZGlmeVByb3BlcnR5CmBgYAoKIyMgUmVtYXJrcwoK5aaC5biM5pyb5riF6Zmk5p+Q6aG55bGe5oCn77yM5YiZ5bCG5YW255qE5YC86K6+572u5Li6IGBudWxsYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthZGRJbnRvQm9tP10oLi9JTElCX0RldmljZU1vZGlmeVByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWKoOWFpSBCT00KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClthZGRJbnRvUGNiP10oLi9JTElCX0RldmljZU1vZGlmeVByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi9rOWIsCBQQ0IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXNpZ25hdG9yP10oLi9JTElCX0RldmljZU1vZGlmeVByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWFudWZhY3R1cmVyP10oLi9JTElCX0RldmljZU1vZGlmeVByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliLbpgKDllYYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYW51ZmFjdHVyZXJJZD9dKC4vSUxJQl9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Yi26YCg5ZWG57yW5Y+3Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSUxJQl9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0P10oLi9JTElCX0RldmljZU1vZGlmeVByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g572R57ucCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3RoZXJQcm9wZXJ0eT9dKC4vSUxJQl9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBib29sZWFuIFx8IG51bWJlciBcfCBzdHJpbmcgXHwgdW5kZWZpbmVkIFx8IG51bGwmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbblroPlsZ7mgKcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdXBwbGllcj9dKC4vSUxJQl9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L6b5bqU5ZWGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3VwcGxpZXJJZD9dKC4vSUxJQl9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L6b5bqU5ZWG57yW5Y+3Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFkZGludG9ib20KCiMgSUxJQlxfRGV2aWNlTW9kaWZ5UHJvcGVydHkuYWRkSW50b0JvbSBwcm9wZXJ0eQoK5Yqg5YWlIEJPTQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFkZEludG9Cb20/OiBib29sZWFuOwpgYGAKCiMjIyBhZGRpbnRvcGNiCgojIElMSUJcX0RldmljZU1vZGlmeVByb3BlcnR5LmFkZEludG9QY2IgcHJvcGVydHkKCui9rOWIsCBQQ0IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphZGRJbnRvUGNiPzogYm9vbGVhbjsKYGBgCgojIyMgZGVzaWduYXRvcgoKIyBJTElCXF9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5kZXNpZ25hdG9yIHByb3BlcnR5CgrkvY3lj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yPzogc3RyaW5nOwpgYGAKCiMjIyBtYW51ZmFjdHVyZXIKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5UHJvcGVydHkubWFudWZhY3R1cmVyIHByb3BlcnR5CgrliLbpgKDllYYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYW51ZmFjdHVyZXI/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBtYW51ZmFjdHVyZXJpZAoKIyBJTElCXF9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5tYW51ZmFjdHVyZXJJZCBwcm9wZXJ0eQoK5Yi26YCg5ZWG57yW5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWFudWZhY3R1cmVySWQ/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX0RldmljZU1vZGlmeVByb3BlcnR5Lm5hbWUgcHJvcGVydHkKCuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBuZXQKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5UHJvcGVydHkubmV0IHByb3BlcnR5CgrnvZHnu5wKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ/OiBzdHJpbmc7CmBgYAoKIyMjIG90aGVycHJvcGVydHkKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5UHJvcGVydHkub3RoZXJQcm9wZXJ0eSBwcm9wZXJ0eQoK5YW25a6D5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3RoZXJQcm9wZXJ0eT86IFJlY29yZDxzdHJpbmcsIGJvb2xlYW4gfCBudW1iZXIgfCBzdHJpbmcgfCB1bmRlZmluZWQgfCBudWxsPjsKYGBgCgojIyMgc3VwcGxpZXIKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5UHJvcGVydHkuc3VwcGxpZXIgcHJvcGVydHkKCuS+m+W6lOWVhgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1cHBsaWVyPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgc3VwcGxpZXJpZAoKIyBJTElCXF9EZXZpY2VNb2RpZnlQcm9wZXJ0eS5zdXBwbGllcklkIHByb3BlcnR5CgrkvpvlupTllYbnvJblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdXBwbGllcklkPzogc3RyaW5nIHwgbnVsbDsKYGBgCg==
+# ILIB\_DeviceModifyProperty interface
+
+器件修改扩展属性
+
+## Signature
+
+```typescript
+interface ILIB_DeviceModifyProperty
+```
+
+## Remarks
+
+如希望清除某项属性，则将其的值设置为 `null`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addIntoBom?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 加入 BOM
+
+</td></tr>
+<tr><td>
+
+[addIntoPcb?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 转到 PCB
+
+</td></tr>
+<tr><td>
+
+[designator?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号
+
+</td></tr>
+<tr><td>
+
+[manufacturer?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商
+
+</td></tr>
+<tr><td>
+
+[manufacturerId?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商编号
+
+</td></tr>
+<tr><td>
+
+[name?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 名称
+
+</td></tr>
+<tr><td>
+
+[net?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, boolean \| number \| string \| undefined \| null&gt;
+
+</td><td>
+
+_(Optional)_ 其它属性
+
+</td></tr>
+<tr><td>
+
+[supplier?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商
+
+</td></tr>
+<tr><td>
+
+[supplierId?](./ILIB_DeviceModifyProperty.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商编号
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### addintobom
+
+# ILIB\_DeviceModifyProperty.addIntoBom property
+
+加入 BOM
+
+## Signature
+
+```typescript
+addIntoBom?: boolean;
+```
+
+### addintopcb
+
+# ILIB\_DeviceModifyProperty.addIntoPcb property
+
+转到 PCB
+
+## Signature
+
+```typescript
+addIntoPcb?: boolean;
+```
+
+### designator
+
+# ILIB\_DeviceModifyProperty.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### manufacturer
+
+# ILIB\_DeviceModifyProperty.manufacturer property
+
+制造商
+
+## Signature
+
+```typescript
+manufacturer?: string | null;
+```
+
+### manufacturerid
+
+# ILIB\_DeviceModifyProperty.manufacturerId property
+
+制造商编号
+
+## Signature
+
+```typescript
+manufacturerId?: string | null;
+```
+
+### name
+
+# ILIB\_DeviceModifyProperty.name property
+
+名称
+
+## Signature
+
+```typescript
+name?: string | null;
+```
+
+### net
+
+# ILIB\_DeviceModifyProperty.net property
+
+网络
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### otherproperty
+
+# ILIB\_DeviceModifyProperty.otherProperty property
+
+其它属性
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, boolean | number | string | undefined | null>;
+```
+
+### supplier
+
+# ILIB\_DeviceModifyProperty.supplier property
+
+供应商
+
+## Signature
+
+```typescript
+supplier?: string | null;
+```
+
+### supplierid
+
+# ILIB\_DeviceModifyProperty.supplierId property
+
+供应商编号
+
+## Signature
+
+```typescript
+supplierId?: string | null;
+```

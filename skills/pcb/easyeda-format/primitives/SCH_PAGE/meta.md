@@ -1,1 +1,45 @@
-IyBUTVNoZWV0Cgo+IOi/lOWbniBbU0NIX1BBR0Ug5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU0NIX1BBR0UubWQpCgojIyDlrprkuYkKCuWOn+eQhuWbvumhtSBNRVRBIOexu+WeiwoK5Y6f55CG5Zu+6aG15paH5qGj77yIYFNDSF9QQUdFYO+8ieeahCBNRVRBIOihjO+8jOS4gOihjOS4gOadoe+8iGB0eXBlOiJNRVRBImDvvInvvJrmlofmoaPlkI3jgIHmnaXmupDjgIHmjpLluo/vvIwK5aSW5YqgIGBzY2hlbWF0aWNg4oCU4oCU5a6DKirlsZ7kuo7lk6rku73ljp/nkIblm74qKu+8iOWOn+eQhuWbvuaYr+WuueWZqO+8jOWbvumhteaYr+WFtuS4reWFt+S9k+eahOS4gOmhte+8ieOAggoK4pqg77iPIOacrOexu+Wei+eahCBgekluZGV4YCDmmK8qKuWOn+agt+mAj+S8oCoq77yM5LiN5YOP5YW25a6D5paH5qGj6YKj5qC35oqKIDAgLyDnvLrnnIHmlLnlhpnmiJAgYG51bGxg44CCCgrljp/nkIblm77pobXmlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIFtUU2luZ2xldG9uRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1zaW5nbGV0b24tZWxlbWVudC1pZC5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBzY2hlbWF0aWMgfCBbVERvY1V1aWRdKC4uL1JFRkVSRU5DRS90LWRvYy11dWlkLm1kKSB8IOKckyB8IC0gfCDmiYDlsZ7ljp/nkIblm74gfAp8IHRpdGxlIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5paH5qGj5ZCN56ewIHwKfCBzb3VyY2UgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmnaXmupDvvJpgPOadpea6kOadoeebriB1dWlkPlx8POadpea6kOW3peeoiyB1dWlkPmAg5Lik5q615byP77yI5bel56iL5bqT54us5pyJ77yJIOesrCAyIOauteaYryoq5p2l5rqQ5bel56iL55qEIHV1aWQqKu+8iOS4jeaYr+W6k+WGhei3r+W+hO+8ie+8jCoq5bel56iL5YaF6Ieq5bu65p2h55uu5Li656m65LiyKirjgIIg6K+75Y+W56uv5ou/5a6D5Y675ZOq5p+l77ya5oyJIGBcfGAg5YiH5byA5oiQIGBb5p2h55uuIHV1aWQsIOW6k+agh+ivhl1g77yM5YaN55So56ysIDIg5q615b2TICoqYHBhdGhg77yI5bqT5qCH6K+G77yJKiog5Y676YKj5Liq5bqT6YeM5oyJ56ysIDEg5q615Y+W5p2h55uu44CCIHwKfCB6SW5kZXggfCBgbnVtYmVyIFx8IG51bGxgIHwg4pyTIHwgLSB8IOaOkuW6j+Wkp+Wwj++8mioq5Y+v5Lul5pivIGBudWxsYCoq77yIYG51bGxgIOihqOekuuOAjOacquiuvue9ruOAje+8jOaYr+ato+W4uOWPluWAvOiAjOmdnue8uuWtl+aute+8iSDimqDvuI8gKirlhpnkvqflt67lvIIqKu+8muWOn+eQhuWbviAvIOS7v+ecn+WOn+eQhuWbviAvIFBDQiAvIOmdouadv+WGmeebmOaXtuWvuSAwIOaIlue8uuecgeS4gOW+i+WGmSBgbnVsbGAg77yIYHpJbmRleDogZGF0YS56SW5kZXggXHxcfCBudWxsYO+8ie+8m+WPquacieWOn+eQhuWbvumhteS4juS7v+ecn+mhteaYr+WOn+agt+mAj+S8oOOAgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG0tc2hlZXQuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzY2hlbWF0aWNgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGl0bGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc291cmNlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHpJbmRleGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9TQ0hfUEFHRS90bS1zaGVldC5tZCkKCg==
+# TMSheet
+
+> 返回 [SCH_PAGE 图元索引](../../documents/SCH_PAGE.md)
+
+## 定义
+
+原理图页 META 类型
+
+原理图页文档（`SCH_PAGE`）的 META 行，一行一条（`type:"META"`）：文档名、来源、排序，
+外加 `schematic`——它**属于哪份原理图**（原理图是容器，图页是其中具体的一页）。
+
+⚠️ 本类型的 `zIndex` 是**原样透传**，不像其它文档那样把 0 / 缺省改写成 `null`。
+
+原理图页文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| schematic | [TDocUuid](../REFERENCE/t-doc-uuid.md) | ✓ | - | 所属原理图 |
+| title | `string` | ✓ | - | 文档名称 |
+| source | `string` | ✓ | - | 来源：`<来源条目 uuid>\|<来源工程 uuid>` 两段式（工程库独有） 第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。 读取端拿它去哪查：按 `\|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）** 去那个库里按第 1 段取条目。 |
+| zIndex | `number \| null` | ✓ | - | 排序大小：**可以是 `null`**（`null` 表示「未设置」，是正常取值而非缺字段） ⚠️ **写侧差异**：原理图 / 仿真原理图 / PCB / 面板写盘时对 0 或缺省一律写 `null` （`zIndex: data.zIndex \|\| null`）；只有原理图页与仿真页是原样透传。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-sheet.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `schematic`: 必需字段 |
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `source`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SCH_PAGE/tm-sheet.md)
+

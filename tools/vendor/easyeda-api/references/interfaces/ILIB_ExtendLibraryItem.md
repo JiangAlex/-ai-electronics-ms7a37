@@ -1,1 +1,97 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbSBpbnRlcmZhY2UKCkV4dGVybmFsIGxpYnJhcnkgaXRlbQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0V4dGVuZExpYnJhcnlJdGVtIGV4dGVuZHMgSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbUluZGV4CmBgYAoqKkV4dGVuZHM6KiogW0lMSUJcX0V4dGVuZExpYnJhcnlJdGVtSW5kZXhdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbUluZGV4Lm1kKQoKIyMgUmVtYXJrcwoKSGVyZSB0aGUgYHVybGAgb3IgYGRhdGFgIGZpZWxkIG5lZWRzIHRvIGJlIHBhc3NlZC4gSWYgYm90aCBhcmUgcGFzc2VkLCB0aGUgZGF0YSBvZiBgZGF0YWAgaXMgdXNlZCBhbmQgdGhlIGB1cmxgIGZpZWxkIGlzIGlnbm9yZWQKCklmIG9ubHkgdGhlIGB1cmxgIGZpZWxkIGlzIHBhc3NlZCBpbiwgYSByZXF1ZXN0IHdpbGwgYmUgbWFkZSB0byBpdCB0byB0cnkgdG8gb2J0YWluIGl0cyBsaWJyYXJ5IGZpbGUKClRoZSBkYXRhIG9mIGBkYXRhYCBjYW4gYmUgaW4gQmxvYiBvciBEYXRhVVJMIGZvcm1hdAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkYXRhP10oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBCbG9iCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaWJyYXJ5IGZpbGUgZGF0YQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VybD9dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExpYnJhcnkgZmlsZSBVUkwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGF0YQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbS5kYXRhIHByb3BlcnR5CgpMaWJyYXJ5IGZpbGUgZGF0YQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRhdGE/OiBzdHJpbmcgfCBCbG9iOwpgYGAKCiMjIyB1cmwKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeUl0ZW0udXJsIHByb3BlcnR5CgpMaWJyYXJ5IGZpbGUgVVJMCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXJsPzogc3RyaW5nOwpgYGAK
+# ILIB\_ExtendLibraryItem interface
+
+External library item
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibraryItem extends ILIB_ExtendLibraryItemIndex
+```
+**Extends:** [ILIB\_ExtendLibraryItemIndex](./ILIB_ExtendLibraryItemIndex.md)
+
+## Remarks
+
+Here the `url` or `data` field needs to be passed. If both are passed, the data of `data` is used and the `url` field is ignored
+
+If only the `url` field is passed in, a request will be made to it to try to obtain its library file
+
+The data of `data` can be in Blob or DataURL format
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[data?](./ILIB_ExtendLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string \| Blob
+
+</td><td>
+
+_(Optional)_ Library file data
+
+</td></tr>
+<tr><td>
+
+[url?](./ILIB_ExtendLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Library file URL
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### data
+
+# ILIB\_ExtendLibraryItem.data property
+
+Library file data
+
+## Signature
+
+```typescript
+data?: string | Blob;
+```
+
+### url
+
+# ILIB\_ExtendLibraryItem.url property
+
+Library file URL
+
+## Signature
+
+```typescript
+url?: string;
+```

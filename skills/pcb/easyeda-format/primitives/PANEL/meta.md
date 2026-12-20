@@ -1,1 +1,39 @@
-IyBUTVBhbmVsCgo+IOi/lOWbniBbUEFORUwg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUEFORUwubWQpCgojIyDlrprkuYkKCumdouadvyBNRVRBIOexu+WeiwoK6Z2i5p2/5paH5qGj77yIYFBBTkVMYO+8ieeahCBNRVRBIOihjO+8jOS4gOihjOS4gOadoe+8iGB0eXBlOiJNRVRBImDvvInvvJrlj6rmnInmlofmoaPlkI3kuI7mjpLluo/jgIIK6Z2i5p2/5piv54us56uL5paH5qGj77yM5pei5LiN5oyC5p2/5a2Q44CB5Lmf5LiN6K6w5p2l5rqQ77yI5pWF5pys57G75Z6L5LiN57un5om/IGBUTURvY3VtZW50YO+8ieOAggoK6Z2i5p2/5paH5qGj55qEIE1FVEEg6KGMIGlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYE1FVEFg77yI5bGeKirlm7rlrprljZXkvosgaWQqKu+8jOingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp77yJ44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgdGl0bGUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmlofmoaPlkI3np7AgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCAtIHwg5o6S5bqP5aSn5bCP77yaKirlj6/ku6XmmK8gYG51bGxgKiog4pqg77iPIOacrOexu+Weiyoq5LiN57un5om/IGBUTURvY3VtZW50YCoq77yM5pWF5Zyo5q2k5Y2V54us6K+05piO5YaZ5L6n6KeE5YiZ77ya6Z2i5p2/5YaZ55uY5pe25a+5IDAg5oiW57y655yBICoq5LiA5b6L5YaZIGBudWxsYCoq77yIYHpJbmRleDogZGF0YS56SW5kZXggXHxcfCBudWxsYO+8ie+8jOivu+WPluerr+mhu+WuueW/jSBgbnVsbGDvvJsg5q2j5Zug5Li6IGBudWxsYCDmmK/nvLrnnIHooajnpLrvvIzmnKzlrZfmrrUqKuS4jeiuvuS4i+mZkCoq44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90bS1wYW5lbC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRpdGxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHpJbmRleGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQU5FTC90bS1wYW5lbC5tZCkKCg==
+# TMPanel
+
+> 返回 [PANEL 图元索引](../../documents/PANEL.md)
+
+## 定义
+
+面板 META 类型
+
+面板文档（`PANEL`）的 META 行，一行一条（`type:"META"`）：只有文档名与排序。
+面板是独立文档，既不挂板子、也不记来源（故本类型不继承 `TMDocument`）。
+
+面板文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 文档名称 |
+| zIndex | `number \| null` | ✓ | - | 排序大小：**可以是 `null`** ⚠️ 本类型**不继承 `TMDocument`**，故在此单独说明写侧规则：面板写盘时对 0 或缺省 **一律写 `null`**（`zIndex: data.zIndex \|\| null`），读取端须容忍 `null`； 正因为 `null` 是缺省表示，本字段**不设下限**。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-panel.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PANEL/tm-panel.md)
+

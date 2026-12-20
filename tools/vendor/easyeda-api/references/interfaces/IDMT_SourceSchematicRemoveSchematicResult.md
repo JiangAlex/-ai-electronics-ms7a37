@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNSZXN1bHQgaW50ZXJmYWNlCgrliKDpmaTljp/nkIblm77nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3JlbW92ZWRQYWdlQ291bnRdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCui/nuW4puWIoOmZpOeahOWbvumhteaVsOmHjwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjaGVtYXRpY05hbWVdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNSZW1vdmVTY2hlbWF0aWNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWOn+eQhuWbvuWQjeensAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByZW1vdmVkcGFnZWNvdW50CgojIElETVRcX1NvdXJjZVNjaGVtYXRpY1JlbW92ZVNjaGVtYXRpY1Jlc3VsdC5yZW1vdmVkUGFnZUNvdW50IHByb3BlcnR5Cgrov57luKbliKDpmaTnmoTlm77pobXmlbDph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZW1vdmVkUGFnZUNvdW50OiBudW1iZXI7CmBgYAoKIyMjIHNjaGVtYXRpY25hbWUKCiMgSURNVFxfU291cmNlU2NoZW1hdGljUmVtb3ZlU2NoZW1hdGljUmVzdWx0LnNjaGVtYXRpY05hbWUgcHJvcGVydHkKCuWOn+eQhuWbvuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY05hbWU6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceSchematicRemoveSchematicResult interface
+
+删除原理图结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicRemoveSchematicResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[removedPageCount](./IDMT_SourceSchematicRemoveSchematicResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+连带删除的图页数量
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicRemoveSchematicResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### removedpagecount
+
+# IDMT\_SourceSchematicRemoveSchematicResult.removedPageCount property
+
+连带删除的图页数量
+
+## Signature
+
+```typescript
+removedPageCount: number;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicRemoveSchematicResult.schematicName property
+
+原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

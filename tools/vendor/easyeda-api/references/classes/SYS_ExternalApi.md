@@ -1,1 +1,246 @@
-IyBTWVNcX0V4dGVybmFsQXBpIGNsYXNzCgrlpJbpg6jmjqXlj6Pms6jlhaXnrqHnkIbnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTWVNfRXh0ZXJuYWxBcGkKYGBgCgojIyBSZW1hcmtzCgrmj5DkvpvmianlsZXms6jlhaXoh6rlt7HlvIDlj5HnmoTkuIrlsYLmjqXlj6PnmoTog73lipvvvIzkvpvlhbbku5bmianlsZXjgIHni6znq4vohJrmnKzkuI4gcnVuQXBpIOiwg+eUqO+8mwoKLSDmlK/mjIHlkb3lkI3lhrLnqoHmo4DmtYvvvJrlpJrkuKrmianlsZXms6jlhozlkIzlkI3mjqXlj6Pml7bvvIzovpPlh7rlhrLnqoHorablkYrml6Xlv5fvvIzosIPnlKjml7bpu5jorqTotbDmnIDml6nms6jlhoznmoTpgqPkuKrvvJsgLSDmlK/mjIHnlJ/lkb3lkajmnJ/nrqHnkIbvvJrmianlsZXljbjovb3ml7boh6rliqjms6jplIDlhbbms6jlhoznmoTmjqXlj6PvvIzlhbbku5bmianlsZXlho3mrKHosIPnlKjor6XmjqXlj6PlsIbmiqXplJnvvJsgLSDmlK/mjIHms6jlhaUgSGVscCDlhYPmlbDmja7vvJrms6jlhozml7bpmYTluKbor7TmmI7jgIHlj4LmlbDjgIHov5Tlm57lgLzjgIHnpLrkvovvvIzkvpsgW1NZU1xfSGVscF0oLi9TWVNfSGVscC5tZCkg5riQ6L+b5byP5oqr6ZyyCgrosIPnlKjlhaXlj6PkuLrmspnnm5LlhoXnmoQgYGV4dGVybmFsYCDlr7nosaHvvIhQcm94eSDliqjmgIHosIPnlKjvvInvvIzms6jlhowgLyDms6jplIDnu5/kuIDpgJrov4fmnKznsbvnmoQgYHJlZ2lzdGVyYCAvIGB1bnJlZ2lzdGVyYAoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3JlZ2lzdGVyKG5hbWVzcGFjZSwgYXBpTmFtZSwgY2FsbEZuLCBoZWxwKV0oLi9TWVNfRXh0ZXJuYWxBcGkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5rOo5YaM5LiA5Liq5LiK5bGC5o6l5Y+jCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5yZWdpc3RlcihuYW1lc3BhY2UsIGFwaU5hbWUpXSguL1NZU19FeHRlcm5hbEFwaS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgrms6jplIDmjIflrprmjqXlj6MKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIHJlZ2lzdGVyCgojIFNZU1xfRXh0ZXJuYWxBcGkucmVnaXN0ZXIoKSBtZXRob2QKCuazqOWGjOS4gOS4quS4iuWxguaOpeWPowoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlZ2lzdGVyKAoJbmFtZXNwYWNlOiBzdHJpbmcsCglhcGlOYW1lOiBzdHJpbmcsCgljYWxsRm46ICguLi5hcmdzOiBhbnlbXSkgPT4gYW55IHwgUHJvbWlzZTxhbnk+LAoJaGVscD86IElTWVNfRXh0ZXJuYWxBcGlIZWxwLAopOiB2b2lkOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpuYW1lc3BhY2UKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWRveWQjeepuumXtO+8iOWmgiBgJ2NvbXBvbmVudCdgPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmFwaU5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaOpeWPo+WQje+8iOWmgiBgJ3BsYWNlQ29tcG9uZW50J2A8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY2FsbEZuCgo8L3RkPjx0ZD4KCiguLi5hcmdzOiBhbnlcW1xdKSA9Jmd0OyBhbnkgXHwgUHJvbWlzZSZsdDthbnkmZ3Q7Cgo8L3RkPjx0ZD4KCuiwg+eUqOWHveaVsO+8jOaOpeaUtuS7u+aEj+WPguaVsO+8jOi/lOWbnuS7u+aEj+WAvOaIliBQcm9taXNlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpoZWxwCgo8L3RkPjx0ZD4KCltJU1lTXF9FeHRlcm5hbEFwaUhlbHBdKC4uL2ludGVyZmFjZXMvSVNZU19FeHRlcm5hbEFwaUhlbHAubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlj6/pgIkgSGVscCDlhYPmlbDmja7vvIzkvpsgYGVkYS5zeXNfSGVscC5oZWxwKCdleHRlcm5hbCcsIG5hbWVzcGFjZSwgYXBpTmFtZSlgIOafpeivogoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgp2b2lkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIOazqOWGjOS4gOS4quOAjOS4gOmUruaUvue9ruWZqOS7tuOAjeeahOS4iuWxguaOpeWPowplZGEuc3lzX0V4dGVybmFsQXBpLnJlZ2lzdGVyKAoJJ2NvbXBvbmVudCcsCgkncGxhY2VDb21wb25lbnQnLAoJYXN5bmMgKHByb3BzKSA9PiB7CgkJY29uc3QgZGV2aWNlID0gYXdhaXQgZWRhLmxpYl9EZXZpY2Uuc2VhcmNoKHsgbmFtZTogcHJvcHMuZGV2aWNlTmFtZSB9KTsKCQlhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5wbGFjZShkZXZpY2VbMF0udXVpZCwgcHJvcHMueCwgcHJvcHMueSk7CgkJcmV0dXJuIHsgc3VjY2VzczogdHJ1ZSwgZGV2aWNlVXVpZDogZGV2aWNlWzBdLnV1aWQgfTsKCX0sCgl7CgkJdGl0bGU6ICfmlL7nva7lmajku7bvvIjkuIDmraXlrozmiJDvvIknLAoJCWRlc2NyaXB0aW9uOiAn5oyJ5Zmo5Lu25ZCN56ew5p+l6K+i5bm25pS+572u5Yiw5Y6f55CG5Zu+5oyH5a6a5Z2Q5qCHJywKCQlwYXJhbXM6IFsKCQkJeyBuYW1lOiAnZGV2aWNlTmFtZScsIHR5cGU6ICdzdHJpbmcnLCBkZXNjcmlwdGlvbjogJ+WZqOS7tuWQjeensCcsIHJlcXVpcmVkOiB0cnVlIH0sCgkJCXsgbmFtZTogJ3gnLCB0eXBlOiAnbnVtYmVyJywgZGVzY3JpcHRpb246ICdYIOWdkOaghycsIHJlcXVpcmVkOiB0cnVlIH0sCgkJCXsgbmFtZTogJ3knLCB0eXBlOiAnbnVtYmVyJywgZGVzY3JpcHRpb246ICdZIOWdkOaghycsIHJlcXVpcmVkOiB0cnVlIH0sCgkJXSwKCQlyZXR1cm5zOiB7IHR5cGU6ICdQcm9taXNlPHtzdWNjZXNzLCBkZXZpY2VVdWlkfT4nLCBkZXNjcmlwdGlvbjogJ+aUvue9rue7k+aenOS4juWZqOS7tiBVVUlEJyB9LAoJfSwKKTsKCi8vIOiwg+eUqAphd2FpdCBleHRlcm5hbC5jb21wb25lbnQucGxhY2VDb21wb25lbnQoeyBkZXZpY2VOYW1lOiAnUjA0MDInLCB4OiAxMDAsIHk6IDEwMCB9KTsKYGBgCgojIyMgdW5yZWdpc3RlcgoKIyBTWVNcX0V4dGVybmFsQXBpLnVucmVnaXN0ZXIoKSBtZXRob2QKCuazqOmUgOaMh+WumuaOpeWPowoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHVucmVnaXN0ZXIobmFtZXNwYWNlOiBzdHJpbmcsIGFwaU5hbWU6IHN0cmluZyk6IGJvb2xlYW47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm5hbWVzcGFjZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5ZG95ZCN56m66Ze0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgphcGlOYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmjqXlj6PlkI0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5piv5ZCm5oiQ5Yqf5rOo6ZSACgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIOazqOmUgOatpOWJjeazqOWGjOeahOaOpeWPowpjb25zdCByZW1vdmVkID0gZWRhLnN5c19FeHRlcm5hbEFwaS51bnJlZ2lzdGVyKCdjb21wb25lbnQnLCAncGxhY2VDb21wb25lbnQnKTsKYGBgCg==
+# SYS\_ExternalApi class
+
+外部接口注入管理类
+
+## Signature
+
+```typescript
+class SYS_ExternalApi
+```
+
+## Remarks
+
+提供扩展注入自己开发的上层接口的能力，供其他扩展、独立脚本与 runApi 调用；
+
+- 支持命名冲突检测：多个扩展注册同名接口时，输出冲突警告日志，调用时默认走最早注册的那个； - 支持生命周期管理：扩展卸载时自动注销其注册的接口，其他扩展再次调用该接口将报错； - 支持注入 Help 元数据：注册时附带说明、参数、返回值、示例，供 [SYS\_Help](./SYS_Help.md) 渐进式披露
+
+调用入口为沙盒内的 `external` 对象（Proxy 动态调用），注册 / 注销统一通过本类的 `register` / `unregister`
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[register(namespace, apiName, callFn, help)](./SYS_ExternalApi.md)
+
+</td><td>
+
+</td><td>
+
+注册一个上层接口
+
+</td></tr>
+<tr><td>
+
+[unregister(namespace, apiName)](./SYS_ExternalApi.md)
+
+</td><td>
+
+</td><td>
+
+注销指定接口
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### register
+
+# SYS\_ExternalApi.register() method
+
+注册一个上层接口
+
+## Signature
+
+```typescript
+function register(
+	namespace: string,
+	apiName: string,
+	callFn: (...args: any[]) => any | Promise<any>,
+	help?: ISYS_ExternalApiHelp,
+): void;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+命名空间（如 `'component'`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+apiName
+
+</td><td>
+
+string
+
+</td><td>
+
+接口名（如 `'placeComponent'`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+callFn
+
+</td><td>
+
+(...args: any\[\]) =&gt; any \| Promise&lt;any&gt;
+
+</td><td>
+
+调用函数，接收任意参数，返回任意值或 Promise
+
+</td></tr>
+<tr><td>
+
+help
+
+</td><td>
+
+[ISYS\_ExternalApiHelp](../interfaces/ISYS_ExternalApiHelp.md)
+
+</td><td>
+
+_(Optional)_ 可选 Help 元数据，供 `eda.sys_Help.help('external', namespace, apiName)` 查询
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+void
+
+## Example
+
+```javascript
+// 注册一个「一键放置器件」的上层接口
+eda.sys_ExternalApi.register(
+	'component',
+	'placeComponent',
+	async (props) => {
+		const device = await eda.lib_Device.search({ name: props.deviceName });
+		await eda.sch_PrimitiveComponent.place(device[0].uuid, props.x, props.y);
+		return { success: true, deviceUuid: device[0].uuid };
+	},
+	{
+		title: '放置器件（一步完成）',
+		description: '按器件名称查询并放置到原理图指定坐标',
+		params: [
+			{ name: 'deviceName', type: 'string', description: '器件名称', required: true },
+			{ name: 'x', type: 'number', description: 'X 坐标', required: true },
+			{ name: 'y', type: 'number', description: 'Y 坐标', required: true },
+		],
+		returns: { type: 'Promise<{success, deviceUuid}>', description: '放置结果与器件 UUID' },
+	},
+);
+
+// 调用
+await external.component.placeComponent({ deviceName: 'R0402', x: 100, y: 100 });
+```
+
+### unregister
+
+# SYS\_ExternalApi.unregister() method
+
+注销指定接口
+
+## Signature
+
+```typescript
+function unregister(namespace: string, apiName: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+命名空间
+
+</td></tr>
+<tr><td>
+
+apiName
+
+</td><td>
+
+string
+
+</td><td>
+
+接口名
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+是否成功注销
+
+## Example
+
+```javascript
+// 注销此前注册的接口
+const removed = eda.sys_ExternalApi.unregister('component', 'placeComponent');
+```

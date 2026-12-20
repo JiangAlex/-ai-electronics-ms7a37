@@ -1,1 +1,45 @@
-IyBUUGFydGl0aW9uCgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK5YiG5Yy6CgpQQ0Ig5Z+f55qEKirliIbljLoqKu+8jOS4gOihjOS4gOadoe+8iGB0eXBlOiJQQVJUSVRJT04iYO+8ie+8muaKiuS4gOWdlyBQQ0Ig5YiS5YiG5Li66Iul5bmy5Yy65Z+f77yMCuavj+S4quWMuuWfn+WvueW6lOS4gOS7vSoq54us56uL55qE5a2QIFBDQiDmlofmoaMqKu+8jOeUqOadpeaMieaooeWdl+aLhuWIhuiuvuiuoSDigJTigJQK5a2Q5Zu+5Y+v5Lul5Y2V54us5omT5byA57yW6L6R77yM5Lmf5Y+v5Lul5YaN5ZCI5Zue5Li75Zu+44CCCgrlm77lhYPpgJrov4flkIToh6rnmoQgYHBhcnRpdGlvbklkYCDorqTpoobmiYDlsZ7liIbljLrvvJvliIbljLrov5nkuIDkvqfliJnpnaAgYGZpbGVVdWlkYCDorqTpooblrZDlm74K77yI5a2Q5paH5qGj55qE5paH5qGj5aS0IGB1dWlkYCDkuI7lroPnm7jnrYnml7bvvIzmiY3or7TmmI7jgIzmnKzlm77mmK/pgqPkuKrliIbljLrnmoTlrZDlm77jgI3vvInjgIIKCmlkIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInvvIzlvaLmgIHop4EgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQp44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgbmFtZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOWIhuWMuuWQjeensCB8CnwgZmlsZVV1aWQgfCBbVERvY1V1aWRdKC4uL1JFRkVSRU5DRS90LWRvYy11dWlkLm1kKSB8IOKckyB8IC0gfCDlrZDlm74gVVVJRO+8mioqPSDor6XliIbljLrlr7nlupTnmoTpgqPkuKrlrZAgUENCIOaWh+aho+eahOaWh+aho+WktCBgdXVpZGAqKuOAgiDliIbljLrml7bnjrDnlJ/miJDkuIDkuKogdXVpZCDljrvlu7rlrZDmlofmoaPvvIzlho3miorlroPlhpnliLDov5nph4zvvJvor7vlj5bnq6/pnaDlroMqKuiupOmihuWIhuWMuioq4oCU4oCUICoq5b2T5pys5paH5qGj55qE5paH5qGj5aS0IGB1dWlkYCDnrYnkuo7mn5DkuKogYFBBUlRJVElPTi5maWxlVXVpZGAg5pe277yM5omN566X44CM5pys5Zu+5piv6YKj5Liq5YiG5Yy655qE5a2Q5Zu+44CNKirjgIIg44CQ6IGU5Yqo5aKe5Yig44CR5YiG5Yy65LiO5a2Q5Zu+5oiQ5a+55a2Y5Zyo77yaKirliKDpmaTliIbljLrml7bkvJrov57luKbliKDpmaTlr7nlupTnmoTlrZAgUENCIOaWh+ahoyoqIO+8iOmcgOeUqOaIt+ehruiupO+8ie+8m+WPjei/h+adpeWtkCBQQ0Ig5paH5qGj6KKr5Yig6Zmk5pe277yM5YiG5Yy65L+d55WZ44CB5pys5a2X5q616KKr5riF56m65bm26YeN5Lyg44CCIHwKfCBwYXRoIHwgW1RQY2JDb21wbGV4UG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLWNvbXBsZXgtcG9seWdvbi5tZCkgfCDinJMgfCAtIHwg5YiG5Yy65b2i54q277yIKirlpI3mnYLlpJrovrnlvaIqKu+8jOWNsyBbVFBjYkNvbXBsZXhQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wY2ItY29tcGxleC1wb2x5Z29uLm1kKe+8ie+8muWkluWxguaVsOe7hOeahOavj+S4quWFg+e0oOaYr+S4gOadoeWtkOi3r+W+hO+8jCDmr4/kuKrlhYPntKDmnKzouqvlj4jmmK/kuIDkuKrljZXlpJrovrnlvaLvvIhbVFBjYlNpbmdsZVBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBjYi1zaW5nbGUtcG9seWdvbi5tZCnvvInjgIIg6K+75rOV5Li6ICoq44CQ5aSW6L2u5buTICsg5YaF5rSe44CRKirvvIzkuJQqKuWPquWPlummluS4quWtkOi3r+W+hCoqIO+8iOino+eggeWZqOeahCBgZmluaXNoKClgIOS8muaJp+ihjCBgcGF0aCA9IHBhdGhbMF1g77yM5ZCO57ut5YaF5rSe5b2T5YmN5LiN5Lya6KKr5L2/55So77yJ44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBhcnRpdGlvbi5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG5hbWVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZmlsZVV1aWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcGF0aGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9GT09UUFJJTlQvdC1wYXJ0aXRpb24ubWQpCgo=
+# TPartition
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+分区
+
+PCB 域的**分区**，一行一条（`type:"PARTITION"`）：把一块 PCB 划分为若干区域，
+每个区域对应一份**独立的子 PCB 文档**，用来按模块拆分设计 ——
+子图可以单独打开编辑，也可以再合回主图。
+
+图元通过各自的 `partitionId` 认领所属分区；分区这一侧则靠 `fileUuid` 认领子图
+（子文档的文档头 `uuid` 与它相等时，才说明「本图是那个分区的子图」）。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| name | `string` | ✓ | - | 分区名称 |
+| fileUuid | [TDocUuid](../REFERENCE/t-doc-uuid.md) | ✓ | - | 子图 UUID：**= 该分区对应的那个子 PCB 文档的文档头 `uuid`**。 分区时现生成一个 uuid 去建子文档，再把它写到这里；读取端靠它**认领分区**—— **当本文档的文档头 `uuid` 等于某个 `PARTITION.fileUuid` 时，才算「本图是那个分区的子图」**。 【联动增删】分区与子图成对存在：**删除分区时会连带删除对应的子 PCB 文档** （需用户确认）；反过来子 PCB 文档被删除时，分区保留、本字段被清空并重传。 |
+| path | [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md) | ✓ | - | 分区形状（**复杂多边形**，即 [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md)）：外层数组的每个元素是一条子路径， 每个元素本身又是一个单多边形（[TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md)）。 读法为 **【外轮廓 + 内洞】**，且**只取首个子路径** （解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-partition.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `name`: 必需字段 |
+| required | ERROR | `fileUuid`: 必需字段 |
+| required | ERROR | `path`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-partition.md)
+

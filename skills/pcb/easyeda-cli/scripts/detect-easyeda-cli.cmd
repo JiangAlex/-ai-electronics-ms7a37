@@ -1,1 +1,5 @@
-QGVjaG8gb2ZmCnJlbSBXaW5kb3dzIGNtZCB3cmFwcGVyIGZvciBkZXRlY3QtZWFzeWVkYS1jbGkucHMxCnNldGxvY2FsCnBvd2Vyc2hlbGwuZXhlIC1Ob1Byb2ZpbGUgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3MgLUZpbGUgIiV+ZHAwZGV0ZWN0LWVhc3llZGEtY2xpLnBzMSIgJSoKZXhpdCAvYiAlRVJST1JMRVZFTCUK
+@echo off
+rem Windows cmd wrapper for detect-easyeda-cli.ps1
+setlocal
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0detect-easyeda-cli.ps1" %*
+exit /b %ERRORLEVEL%

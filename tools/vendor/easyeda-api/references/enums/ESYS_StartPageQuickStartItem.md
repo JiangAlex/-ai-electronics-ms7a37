@@ -1,1 +1,238 @@
-IyBFU1lTXF9TdGFydFBhZ2VRdWlja1N0YXJ0SXRlbSBlbnVtCgpTdGFydCBwYWdlIHF1aWNrIHN0YXJ0IGl0ZW0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTWVNfU3RhcnRQYWdlUXVpY2tTdGFydEl0ZW0KYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFCT1VUCgo8L3RkPjx0ZD4KCmAnQWJvdXQnYAoKPC90ZD48dGQ+CgrlhbPkuo4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCklNUE9SVFxfQUxUSVVNCgo8L3RkPjx0ZD4KCmAnSW1wb3J0IEFsdGl1bSdgCgo8L3RkPjx0ZD4KCuWvvOWFpSBBbHRpdW0g5bel56iLCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpJTVBPUlRcX0tJQ0FECgo8L3RkPjx0ZD4KCmAnSW1wb3J0IEtpQ2FkJ2AKCjwvdGQ+PHRkPgoK5a+85YWlIEtpQ2FkIOW3peeoiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKSU1QT1JUXF9PVEhFUgoKPC90ZD48dGQ+CgpgJ0ltcG9ydCBPdGhlcidgCgo8L3RkPjx0ZD4KCuWvvOWFpeWFtuS7luagvOW8j+W3peeoiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKSU1QT1JUXF9QUk9GRVNTSU9OQUwKCjwvdGQ+PHRkPgoKYCdJbXBvcnQgUHJvZmVzc2lvbmFsJ2AKCjwvdGQ+PHRkPgoK5a+85YWl5LiT5Lia54mI5bel56iLCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpJTVBPUlRcX1NUQU5EQVJECgo8L3RkPjx0ZD4KCmAnSW1wb3J0IFN0YW5kYXJkJ2AKCjwvdGQ+PHRkPgoK5a+85YWl5qCH5YeG54mI5bel56iLCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpNSUdSQVRFXF9TVEFOREFSRAoKPC90ZD48dGQ+CgpgJ01pZ3JhdGUgU3RhbmRhcmQnYAoKPC90ZD48dGQ+Cgrov4Hnp7vmoIflh4bniYjlt6XnqIsKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk5FV1xfM0RcX01PREVMCgo8L3RkPjx0ZD4KCmAnTmV3IDNEIE1vZGVsJ2AKCjwvdGQ+PHRkPgoK5paw5bu6IDNEIOaooeWeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTkVXXF9DT01QT05FTlQKCjwvdGQ+PHRkPgoKYCdOZXcgQ29tcG9uZW50J2AKCjwvdGQ+PHRkPgoK5paw5bu65YWD5Lu2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpORVdcX0ZPT1RQUklOVAoKPC90ZD48dGQ+CgpgJ05ldyBGb290cHJpbnQnYAoKPC90ZD48dGQ+CgrmlrDlu7rlsIHoo4UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk5FV1xfTElCUkFSWQoKPC90ZD48dGQ+CgpgJ05ldyBMaWJyYXJ5J2AKCjwvdGQ+PHRkPgoK5paw5bu65bqTCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpORVdcX1BST0pFQ1QKCjwvdGQ+PHRkPgoKYCdOZXcgUHJvamVjdCdgCgo8L3RkPjx0ZD4KCuaWsOW7uuW3peeoiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTkVXXF9SRVVTRVxfQkxPQ0sKCjwvdGQ+PHRkPgoKYCdOZXcgUmV1c2UgQmxvY2snYAoKPC90ZD48dGQ+CgrmlrDlu7rlpI3nlKjlnZcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk5FV1xfU1lNQk9MCgo8L3RkPjx0ZD4KCmAnTmV3IFN5bWJvbCdgCgo8L3RkPjx0ZD4KCuaWsOW7uuespuWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKT1BFTlxfUFJPSkVDVAoKPC90ZD48dGQ+CgpgJ09wZW4gUHJvamVjdCdgCgo8L3RkPjx0ZD4KCuaJk+W8gOW3peeoiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0VUVElORwoKPC90ZD48dGQ+CgpgJ1NldHRpbmcnYAoKPC90ZD48dGQ+Cgrorr7nva4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoKQ29ycmVzcG9uZHMgdG8gdGhlIGl0ZW1zIGluIHRoZSBxdWljayBzdGFydCBtb2R1bGUgb2YgdGhlIHN0YXJ0IHBhZ2U=
+# ESYS\_StartPageQuickStartItem enum
+
+Start page quick start item
+
+## Signature
+
+```typescript
+enum ESYS_StartPageQuickStartItem
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ABOUT
+
+</td><td>
+
+`'About'`
+
+</td><td>
+
+关于
+
+</td></tr>
+<tr><td>
+
+IMPORT\_ALTIUM
+
+</td><td>
+
+`'Import Altium'`
+
+</td><td>
+
+导入 Altium 工程
+
+</td></tr>
+<tr><td>
+
+IMPORT\_KICAD
+
+</td><td>
+
+`'Import KiCad'`
+
+</td><td>
+
+导入 KiCad 工程
+
+</td></tr>
+<tr><td>
+
+IMPORT\_OTHER
+
+</td><td>
+
+`'Import Other'`
+
+</td><td>
+
+导入其他格式工程
+
+</td></tr>
+<tr><td>
+
+IMPORT\_PROFESSIONAL
+
+</td><td>
+
+`'Import Professional'`
+
+</td><td>
+
+导入专业版工程
+
+</td></tr>
+<tr><td>
+
+IMPORT\_STANDARD
+
+</td><td>
+
+`'Import Standard'`
+
+</td><td>
+
+导入标准版工程
+
+</td></tr>
+<tr><td>
+
+MIGRATE\_STANDARD
+
+</td><td>
+
+`'Migrate Standard'`
+
+</td><td>
+
+迁移标准版工程
+
+</td></tr>
+<tr><td>
+
+NEW\_3D\_MODEL
+
+</td><td>
+
+`'New 3D Model'`
+
+</td><td>
+
+新建 3D 模型
+
+</td></tr>
+<tr><td>
+
+NEW\_COMPONENT
+
+</td><td>
+
+`'New Component'`
+
+</td><td>
+
+新建元件
+
+</td></tr>
+<tr><td>
+
+NEW\_FOOTPRINT
+
+</td><td>
+
+`'New Footprint'`
+
+</td><td>
+
+新建封装
+
+</td></tr>
+<tr><td>
+
+NEW\_LIBRARY
+
+</td><td>
+
+`'New Library'`
+
+</td><td>
+
+新建库
+
+</td></tr>
+<tr><td>
+
+NEW\_PROJECT
+
+</td><td>
+
+`'New Project'`
+
+</td><td>
+
+新建工程
+
+</td></tr>
+<tr><td>
+
+NEW\_REUSE\_BLOCK
+
+</td><td>
+
+`'New Reuse Block'`
+
+</td><td>
+
+新建复用块
+
+</td></tr>
+<tr><td>
+
+NEW\_SYMBOL
+
+</td><td>
+
+`'New Symbol'`
+
+</td><td>
+
+新建符号
+
+</td></tr>
+<tr><td>
+
+OPEN\_PROJECT
+
+</td><td>
+
+`'Open Project'`
+
+</td><td>
+
+打开工程
+
+</td></tr>
+<tr><td>
+
+SETTING
+
+</td><td>
+
+`'Setting'`
+
+</td><td>
+
+设置
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+Corresponds to the items in the quick start module of the start page

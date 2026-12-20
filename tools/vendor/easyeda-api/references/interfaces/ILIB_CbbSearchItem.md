@@ -1,1 +1,277 @@
-IyBJTElCXF9DYmJTZWFyY2hJdGVtIGludGVyZmFjZQoKU2VhcmNoZWQgcmV1c2UgYmxvY2sgcHJvcGVydGllcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0NiYlNlYXJjaEl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FzY3JpcHRpb25dKC4vSUxJQl9DYmJTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpPd25lcnNoaXAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGFzc2lmaWNhdGlvbj9dKC4vSUxJQl9DYmJTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2xhc3NpZmljYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXNjcmlwdGlvbj9dKC4vSUxJQl9DYmJTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRGVzY3JpcHRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXN0TW9kaWZpZWRCeV0oLi9JTElCX0NiYlNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxhc3QgbW9kaWZpZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JTElCX0NiYlNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVVSUQgb2YgdGhlIGxpYnJhcnkgaXQgYmVsb25ncyB0bwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl9DYmJTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpSZXVzZSBibG9jayBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3JkaW5hbF0oLi9JTElCX0NiYlNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClNvcnRpbmcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVUaW1lc3RhbXBdKC4vSUxJQl9DYmJTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpVcGRhdGUgdGltZXN0YW1wCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX0NiYlNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClJldXNlIGJsb2NrIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYXNjcmlwdGlvbgoKIyBJTElCXF9DYmJTZWFyY2hJdGVtLmFzY3JpcHRpb24gcHJvcGVydHkKCk93bmVyc2hpcAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFzY3JpcHRpb246IHN0cmluZzsKYGBgCgojIyMgY2xhc3NpZmljYXRpb24KCiMgSUxJQlxfQ2JiU2VhcmNoSXRlbS5jbGFzc2lmaWNhdGlvbiBwcm9wZXJ0eQoKQ2xhc3NpZmljYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzc2lmaWNhdGlvbj86IElMSUJfQ2xhc3NpZmljYXRpb25JbmRleCB8IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElMSUJcX0NiYlNlYXJjaEl0ZW0uZGVzY3JpcHRpb24gcHJvcGVydHkKCkRlc2NyaXB0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzY3JpcHRpb24/OiBzdHJpbmc7CmBgYAoKIyMjIGxhc3Rtb2RpZmllZGJ5CgojIElMSUJcX0NiYlNlYXJjaEl0ZW0ubGFzdE1vZGlmaWVkQnkgcHJvcGVydHkKCkxhc3QgbW9kaWZpZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0TW9kaWZpZWRCeTogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJTElCXF9DYmJTZWFyY2hJdGVtLmxpYnJhcnlVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBsaWJyYXJ5IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX0NiYlNlYXJjaEl0ZW0ubmFtZSBwcm9wZXJ0eQoKUmV1c2UgYmxvY2sgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgb3JkaW5hbAoKIyBJTElCXF9DYmJTZWFyY2hJdGVtLm9yZGluYWwgcHJvcGVydHkKClNvcnRpbmcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvcmRpbmFsOiBudW1iZXI7CmBgYAoKIyMjIHVwZGF0ZXRpbWVzdGFtcAoKIyBJTElCXF9DYmJTZWFyY2hJdGVtLnVwZGF0ZVRpbWVzdGFtcCBwcm9wZXJ0eQoKVXBkYXRlIHRpbWVzdGFtcAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVwZGF0ZVRpbWVzdGFtcDogbnVtYmVyOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0NiYlNlYXJjaEl0ZW0udXVpZCBwcm9wZXJ0eQoKUmV1c2UgYmxvY2sgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_CbbSearchItem interface
+
+Searched reuse block properties
+
+## Signature
+
+```typescript
+interface ILIB_CbbSearchItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[ascription](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Ownership
+
+</td></tr>
+<tr><td>
+
+[classification?](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[lastModifiedBy](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Last modifier
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Reuse block name
+
+</td></tr>
+<tr><td>
+
+[ordinal](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Sorting
+
+</td></tr>
+<tr><td>
+
+[updateTimestamp](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Update timestamp
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_CbbSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Reuse block UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### ascription
+
+# ILIB\_CbbSearchItem.ascription property
+
+Ownership
+
+## Signature
+
+```typescript
+ascription: string;
+```
+
+### classification
+
+# ILIB\_CbbSearchItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_CbbSearchItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### lastmodifiedby
+
+# ILIB\_CbbSearchItem.lastModifiedBy property
+
+Last modifier
+
+## Signature
+
+```typescript
+lastModifiedBy: string;
+```
+
+### libraryuuid
+
+# ILIB\_CbbSearchItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_CbbSearchItem.name property
+
+Reuse block name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### ordinal
+
+# ILIB\_CbbSearchItem.ordinal property
+
+Sorting
+
+## Signature
+
+```typescript
+ordinal: number;
+```
+
+### updatetimestamp
+
+# ILIB\_CbbSearchItem.updateTimestamp property
+
+Update timestamp
+
+## Signature
+
+```typescript
+updateTimestamp: number;
+```
+
+### uuid
+
+# ILIB\_CbbSearchItem.uuid property
+
+Reuse block UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

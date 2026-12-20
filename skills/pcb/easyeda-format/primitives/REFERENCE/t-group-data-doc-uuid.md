@@ -1,1 +1,39 @@
-IyBUR3JvdXBEYXRhRG9jVXVpZAoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuaWh+ahoyB1dWlkIOKAlOKAlCAqKuWIhue7hOaVsOaNruaWh+ahoyoqCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/moLzlvI/lm77lhYMqKu+8iOacrOebruW9lemDveaYr+i/meexuyBpZCDor7TmmI7vvInvvIzlroMqKuS4jeWNoOS7u+S9leS4gOihjOaVsOaNrioq77yM5LmfKirmsqHmnInlrZfmrrXnlKjlroPlvZPnsbvlnosqKuOAggoK5b2i5aaCIGA8aW5zdGFuY2VQYXRoPkA8Z3JvdXBVdWlkPmAg4oCU4oCUIOeUqCBgQGAg5oqK5Lik5q615ou86LW35p2l77yaCgp8IOautSB8IOaYr+S7gOS5iCB8IOWAvOS7juWTquadpSB8CnwgLS0gfCAtLS0tLS0gfCAtLS0tLS0tLSB8CnwgYEBgICoq5YmNKiogfCAqKuWunuS+i+i3r+W+hCoqIOKAlOKAlCDlsLHmmK8gW1RJbnN0YW5jZURvY1V1aWRdKC4vdC1pbnN0YW5jZS1kb2MtdXVpZC5tZCkg6YKj56eN5qCH6K+GIHwg6L+Z5Lu95YiG57uE5pWw5o2u5L2c55So55qE6YKj5Liq5a6e5L6L6aG16Lev5b6EIHwKfCBgQGAgKirlkI4qKiB8ICoq5YWD5Lu25YiG57uE5paH5qGj77yIYENPTVBPTkVOVF9HUk9VUGDvvInnmoQgdXVpZCoqIHwg5paw5bu65YWD5Lu25YiG57uE5pe2546w55Sf5oiQ55qE5LiA5p6a6ZqP5py6IHV1aWQgfAoK5LiA5Liq57uE5ZCI5a+5ID0gKirkuIDkuKrlrp7kvovot6/lvoQgw5cg5LiA5Liq5YWD5Lu25YiG57uEKirvvJvnlKjlnKjlj5jkvZMgLyDoo4XphY3lj5jph4/ml4/kuIrjgIIKCiMjIOS4uuS7gOS5iOi/meS5iOaLvAoK5Zug5Li66K+75Y+W56uv6KaB6IO9KirlhYnnnIvmlofmoaPmoIfor4blsLHlj43mjqjlroPlsZ7kuo7lk6rkuKrljp/nkIblm74qKu+8mgrlhYggYHNwbGl0KCdAJylgIOWPluWHuuWQjuWNiuauteeahOWFg+S7tuWIhue7hCB1dWlk77yM5YaN5Y676YKj5Lu95YWD5Lu25YiG57uE55qEIGBNRVRBLnNjaGVtYXRpY0lkYCDmi7/liLDljp/nkIblm74gdXVpZArigJTigJQgYC5ldmFyYCDmlofku7bnmoTot6/lvoTop6PmnpDjgIHku6Xlj4rjgIzmjInljp/nkIblm77kvZznlKjln5/mlbTmlofku7bltYzlhaXjgI3pg73kvp3otZbov5nkuIDmraXjgIIKCuKaoO+4jyDmjIkgYEBgIOWIh+WIhuaYr+WuieWFqOeahO+8mioq5YmN5Y2K5q6155qE5a6e5L6L6Lev5b6E5pys6Lqr5LiN5ZCrIGBAYCoq77yI5a6D5Y+q55SoIGBfJGAg5LiOIGB+YO+8ieOAggoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtZ3JvdXAtZGF0YS1kb2MtdXVpZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtZ3JvdXAtZGF0YS1kb2MtdXVpZC5tZCkKCg==
+# TGroupDataDocUuid
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文档 uuid —— **分组数据文档**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型**。
+
+形如 `<instancePath>@<groupUuid>` —— 用 `@` 把两段拼起来：
+
+| 段 | 是什么 | 值从哪来 |
+| -- | ------ | -------- |
+| `@` **前** | **实例路径** —— 就是 [TInstanceDocUuid](./t-instance-doc-uuid.md) 那种标识 | 这份分组数据作用的那个实例页路径 |
+| `@` **后** | **元件分组文档（`COMPONENT_GROUP`）的 uuid** | 新建元件分组时现生成的一枚随机 uuid |
+
+一个组合对 = **一个实例路径 × 一个元件分组**；用在变体 / 装配变量族上。
+
+## 为什么这么拼
+
+因为读取端要能**光看文档标识就反推它属于哪个原理图**：
+先 `split('@')` 取出后半段的元件分组 uuid，再去那份元件分组的 `META.schematicId` 拿到原理图 uuid
+—— `.evar` 文件的路径解析、以及「按原理图作用域整文件嵌入」都依赖这一步。
+
+⚠️ 按 `@` 切分是安全的：**前半段的实例路径本身不含 `@`**（它只用 `_$` 与 `~`）。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-group-data-doc-uuid.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-group-data-doc-uuid.md)
+

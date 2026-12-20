@@ -1,1 +1,92 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZFJlbW92ZU9wdGlvbnMgaW50ZXJmYWNlCgrliKDpmaTmnb/lrZDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VCb2FyZFJlbW92ZU9wdGlvbnMKYGBgCgojIyBSZW1hcmtzCgrov57luKbliKDpmaTor6Xmnb/lrZDlj4rlhbblhbPogZTnmoTljp/nkIblm77kuI4gUENCIOaWh+ahowoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2FyZE5hbWVdKC4vSURNVF9Tb3VyY2VCb2FyZFJlbW92ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuadv+WtkOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2plY3RJZF0oLi9JRE1UX1NvdXJjZUJvYXJkUmVtb3ZlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9hcmRuYW1lCgojIElETVRcX1NvdXJjZUJvYXJkUmVtb3ZlT3B0aW9ucy5ib2FyZE5hbWUgcHJvcGVydHkKCuadv+WtkOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwcm9qZWN0aWQKCiMgSURNVFxfU291cmNlQm9hcmRSZW1vdmVPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceBoardRemoveOptions interface
+
+删除板子选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardRemoveOptions
+```
+
+## Remarks
+
+连带删除该板子及其关联的原理图与 PCB 文档
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName](./IDMT_SourceBoardRemoveOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+板子名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceBoardRemoveOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceBoardRemoveOptions.boardName property
+
+板子名称
+
+## Signature
+
+```typescript
+boardName: string;
+```
+
+### projectid
+
+# IDMT\_SourceBoardRemoveOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

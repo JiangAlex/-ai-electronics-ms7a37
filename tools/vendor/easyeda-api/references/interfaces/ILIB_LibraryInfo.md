@@ -1,1 +1,92 @@
-IyBJTElCXF9MaWJyYXJ5SW5mbyBpbnRlcmZhY2UKCkxpYnJhcnkgaW5mb3JtYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9MaWJyYXJ5SW5mbwpgYGAKCiMjIFJlbWFya3MKCkNvbnRhaW5zIHRoZSBuYW1lIG9mIHRoZSBsaWJyYXJ5IGFuZCBpdHMgVVVJRAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuYW1lXSguL0lMSUJfTGlicmFyeUluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxpYnJhcnkgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl9MaWJyYXJ5SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTGlicmFyeSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5hbWUKCiMgSUxJQlxfTGlicmFyeUluZm8ubmFtZSBwcm9wZXJ0eQoKTGlicmFyeSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0xpYnJhcnlJbmZvLnV1aWQgcHJvcGVydHkKCkxpYnJhcnkgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_LibraryInfo interface
+
+Library information
+
+## Signature
+
+```typescript
+interface ILIB_LibraryInfo
+```
+
+## Remarks
+
+Contains the name of the library and its UUID
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name](./ILIB_LibraryInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Library name
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_LibraryInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ILIB\_LibraryInfo.name property
+
+Library name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_LibraryInfo.uuid property
+
+Library UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

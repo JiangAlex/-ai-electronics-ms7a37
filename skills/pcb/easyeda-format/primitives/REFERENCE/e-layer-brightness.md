@@ -1,1 +1,28 @@
-IyBFTGF5ZXJCcmlnaHRuZXNzCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Zu+5bGC5Lqu5bqm57G75Z6LCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBOT1JNQUxgIHwgc3RyaW5nIHwg5q2j5bi45Lqu5bqmIHwKfCBgSU5BQ1RJVkVfR1JBWWAgfCBzdHJpbmcgfCDpnZ7mv4DmtLvlsYLnva7ngbAgfAp8IGBJTkFDVElWRV9ISURERU5gIHwgc3RyaW5nIHwg6Z2e5r+A5rS75bGC6ZqQ6JePIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWxheWVyLWJyaWdodG5lc3MuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLWxheWVyLWJyaWdodG5lc3MubWQpCgo=
+# ELayerBrightness
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+图层亮度类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NORMAL` | string | 正常亮度 |
+| `INACTIVE_GRAY` | string | 非激活层置灰 |
+| `INACTIVE_HIDDEN` | string | 非激活层隐藏 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-layer-brightness.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-layer-brightness.md)
+

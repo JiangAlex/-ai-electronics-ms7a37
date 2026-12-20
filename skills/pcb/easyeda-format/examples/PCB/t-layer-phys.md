@@ -1,1 +1,15 @@
-IyBUTGF5ZXJQaHlzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJMQVlFUl9QSFlTIiwidGlja2V0IjozLCJpZCI6IltcIkxBWUVSX1BIWVNcIiwxXSJ9fHx7Im1hdGVyaWFsIjoiRlItNCIsInRoaWNrbmVzcyI6MTIuNiwicGVybWl0dGl2aXR5Ijo0LjQsImxvc3NUYW5nZW50IjowLjAyLCJpc0tlZXBJc2xhbmQiOmZhbHNlLCJ6SW5kZXgiOjF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9sYXllcl9waHlzLm1kKQoK
+# TLayerPhys 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"LAYER_PHYS","ticket":3,"id":"[\"LAYER_PHYS\",1]"}||{"material":"FR-4","thickness":12.6,"permittivity":4.4,"lossTangent":0.02,"isKeepIsland":false,"zIndex":1}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/layer_phys.md)
+

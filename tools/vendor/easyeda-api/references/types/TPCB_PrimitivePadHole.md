@@ -1,1 +1,52 @@
-IyBUUENCXF9QcmltaXRpdmVQYWRIb2xlIHR5cGUKClBhZCBkcmlsbGluZwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9QcmltaXRpdmVQYWRIb2xlCgk9IHwgW0VQQ0JfUHJpbWl0aXZlUGFkSG9sZVR5cGUuUk9VTkQsIG51bWJlcl0KCQl8IFtFUENCX1ByaW1pdGl2ZVBhZEhvbGVUeXBlLlNRVUFSRSwgbnVtYmVyXQoJCXwgW0VQQ0JfUHJpbWl0aXZlUGFkSG9sZVR5cGUuU0xPVCwgbnVtYmVyLCBudW1iZXJdCgkJfCBbRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5ST1VORF9SRUNULCBudW1iZXIsIG51bWJlciwgbnVtYmVyXTsKYGBgCiMjIFJlZmVyZW5jZXMKCltFUENCXF9QcmltaXRpdmVQYWRIb2xlVHlwZS5ST1VORF0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5tZCk8IS0tIC0tPiwgW0VQQ0JcX1ByaW1pdGl2ZVBhZEhvbGVUeXBlLlNRVUFSRV0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5tZCk8IS0tIC0tPiwgW0VQQ0JcX1ByaW1pdGl2ZVBhZEhvbGVUeXBlLlNMT1RdKC4uL2VudW1zL0VQQ0JfUHJpbWl0aXZlUGFkSG9sZVR5cGUubWQpPCEtLSAtLT4sIFtFUENCXF9QcmltaXRpdmVQYWRIb2xlVHlwZS5ST1VORFxfUkVDVF0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5tZCkKCiMjIFJlbWFya3MKClBhZCBkcmlsbGluZyBjdXJyZW50bHkgaGFzIHRoZSBmb2xsb3dpbmcgdHdvIFt0eXBlc10oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5tZCk8IS0tIC0tPjoKCjEuIENpcmNsZQoKYFtFUENCX1ByaW1pdGl2ZVBhZEhvbGVUeXBlLlJPVU5ELCBkaWFtZXRlcl1gCgotIGB7bnVtYmVyfWAgYGRpYW1ldGVyYCAtIGRpYW1ldGVyCgoyLiBTbG90CgpgW0VQQ0JfUHJpbWl0aXZlUGFkSG9sZVR5cGUuU0xPVCwgZGlhbWV0ZXIsIGxlbmd0aF1gCgotIGB7bnVtYmVyfWAgYGxlbmd0aGAgLSBMZW5ndGguIFRoZSBsZW5ndGggY2Fubm90IGJlIHNtYWxsZXIgdGhhbiB0aGUgZGlhbWV0ZXI7IGlmIGl0IGlzLCB0aGUgbGVuZ3RoIHZhbHVlIGZvbGxvd3MgdGhlIGRpYW1ldGVyCgotIGB7bnVtYmVyfWAgYGRpYW1ldGVyYCAtIGRpYW1ldGVyCgotIGB7bnVtYmVyfWAgYGxlbmd0aGAgLSDmp73plb/vvIzljZXkvY0gYG1pbGA8IS0tIC0tPu+8m+mVv+W6puS4jeiDveWwj+S6juanveWuve+8jOWwj+S6juaXtuaMieanveWuveWkhOeQhgoK4pGiIOaWueWtlAoKYFtFUENCX1ByaW1pdGl2ZVBhZEhvbGVUeXBlLlNRVUFSRSwgZGlhbWV0ZXJdYAoKLSBge251bWJlcn1gIGBkaWFtZXRlcmAgLSDovrnplb/vvIzljZXkvY0gYG1pbGAKCuKRoyDlnIbop5Lnn6nlvaLlrZQKCmBbRVBDQl9QcmltaXRpdmVQYWRIb2xlVHlwZS5ST1VORF9SRUNULCB3aWR0aCwgbGVuZ3RoLCBjb3JuZXJSYWRpdXNdYAoKLSBge251bWJlcn1gIGB3aWR0aGAgLSDlrr3vvIzljZXkvY0gYG1pbGAKCi0gYHtudW1iZXJ9YCBgbGVuZ3RoYCAtIOmVv++8jOWNleS9jSBgbWlsYAoKLSBge251bWJlcn1gIGBjb3JuZXJSYWRpdXNgIC0g5ZyG6KeS5Y2K5b6E77yM5Y2V5L2NIGBtaWxg
+# TPCB\_PrimitivePadHole type
+
+Pad drilling
+
+## Signature
+
+```typescript
+type TPCB_PrimitivePadHole
+	= | [EPCB_PrimitivePadHoleType.ROUND, number]
+		| [EPCB_PrimitivePadHoleType.SQUARE, number]
+		| [EPCB_PrimitivePadHoleType.SLOT, number, number]
+		| [EPCB_PrimitivePadHoleType.ROUND_RECT, number, number, number];
+```
+## References
+
+[EPCB\_PrimitivePadHoleType.ROUND](../enums/EPCB_PrimitivePadHoleType.md)<!-- -->, [EPCB\_PrimitivePadHoleType.SQUARE](../enums/EPCB_PrimitivePadHoleType.md)<!-- -->, [EPCB\_PrimitivePadHoleType.SLOT](../enums/EPCB_PrimitivePadHoleType.md)<!-- -->, [EPCB\_PrimitivePadHoleType.ROUND\_RECT](../enums/EPCB_PrimitivePadHoleType.md)
+
+## Remarks
+
+Pad drilling currently has the following two [types](../enums/EPCB_PrimitivePadHoleType.md)<!-- -->:
+
+1. Circle
+
+`[EPCB_PrimitivePadHoleType.ROUND, diameter]`
+
+- `{number}` `diameter` - diameter
+
+2. Slot
+
+`[EPCB_PrimitivePadHoleType.SLOT, diameter, length]`
+
+- `{number}` `length` - Length. The length cannot be smaller than the diameter; if it is, the length value follows the diameter
+
+- `{number}` `diameter` - diameter
+
+- `{number}` `length` - 槽长，单位 `mil`<!-- -->；长度不能小于槽宽，小于时按槽宽处理
+
+③ 方孔
+
+`[EPCB_PrimitivePadHoleType.SQUARE, diameter]`
+
+- `{number}` `diameter` - 边长，单位 `mil`
+
+④ 圆角矩形孔
+
+`[EPCB_PrimitivePadHoleType.ROUND_RECT, width, length, cornerRadius]`
+
+- `{number}` `width` - 宽，单位 `mil`
+
+- `{number}` `length` - 长，单位 `mil`
+
+- `{number}` `cornerRadius` - 圆角半径，单位 `mil`

@@ -1,1 +1,8 @@
-Ly8gVGVhY2hlciBvbmx5OiBjbGVhciB0aGUgZGVtbyBwYWdlIChhbGwgd2lyZXMsIGNvbXBvbmVudHMsIGZsYWdzLCBsYWJlbHMpLgpjb25zdCB7IHBhZ2UgfSA9IF9fQ0xJX18uYXJnczsKYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChwYWdlKTsKY29uc3QgdyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlV2lyZS5nZXRBbGwoKTsgaWYgKHcubGVuZ3RoKSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZVdpcmUuZGVsZXRlKHcpOwpjb25zdCBjID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCk7IGlmIChjLmxlbmd0aCkgYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZGVsZXRlKGMpOwpjb25zdCBhID0gZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUgJiYgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsID8gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsKCkgOiBbXTsKcmV0dXJuIHsgd2lyZXM6IHcubGVuZ3RoLCBjb21wczogYy5sZW5ndGgsIGF0dHJzOiBhLmxlbmd0aCwKICAgICAgICAgbGVmdDogKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlV2lyZS5nZXRBbGwoKSkubGVuZ3RoICsgKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbCgpKS5sZW5ndGggfTsK
+// Teacher only: clear the demo page (all wires, components, flags, labels).
+const { page } = __CLI__.args;
+await eda.dmt_EditorControl.openDocument(page);
+const w = await eda.sch_PrimitiveWire.getAll(); if (w.length) await eda.sch_PrimitiveWire.delete(w);
+const c = await eda.sch_PrimitiveComponent.getAll(); if (c.length) await eda.sch_PrimitiveComponent.delete(c);
+const a = eda.sch_PrimitiveAttribute && eda.sch_PrimitiveAttribute.getAll ? await eda.sch_PrimitiveAttribute.getAll() : [];
+return { wires: w.length, comps: c.length, attrs: a.length,
+         left: (await eda.sch_PrimitiveWire.getAll()).length + (await eda.sch_PrimitiveComponent.getAll()).length };

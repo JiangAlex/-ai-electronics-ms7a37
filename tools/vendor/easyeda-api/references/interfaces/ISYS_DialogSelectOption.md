@@ -1,1 +1,88 @@
-IyBJU1lTXF9EaWFsb2dTZWxlY3RPcHRpb24gaW50ZXJmYWNlCgrpgInmi6nnqpflj6PpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19EaWFsb2dTZWxlY3RPcHRpb24KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rpc3BsYXlDb250ZW50XSguL0lTWVNfRGlhbG9nU2VsZWN0T3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrpgInpobnnmoTlsZXnpLrlhoXlrrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2YWx1ZV0oLi9JU1lTX0RpYWxvZ1NlbGVjdE9wdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6YCJ6aG555qE5YC8Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc3BsYXljb250ZW50CgojIElTWVNcX0RpYWxvZ1NlbGVjdE9wdGlvbi5kaXNwbGF5Q29udGVudCBwcm9wZXJ0eQoK6YCJ6aG555qE5bGV56S65YaF5a65CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzcGxheUNvbnRlbnQ6IHN0cmluZzsKYGBgCgojIyMgdmFsdWUKCiMgSVNZU1xfRGlhbG9nU2VsZWN0T3B0aW9uLnZhbHVlIHByb3BlcnR5CgrpgInpobnnmoTlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZTogc3RyaW5nOwpgYGAK
+# ISYS\_DialogSelectOption interface
+
+选择窗口选项
+
+## Signature
+
+```typescript
+interface ISYS_DialogSelectOption
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[displayContent](./ISYS_DialogSelectOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+选项的展示内容
+
+</td></tr>
+<tr><td>
+
+[value](./ISYS_DialogSelectOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+选项的值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### displaycontent
+
+# ISYS\_DialogSelectOption.displayContent property
+
+选项的展示内容
+
+## Signature
+
+```typescript
+displayContent: string;
+```
+
+### value
+
+# ISYS\_DialogSelectOption.value property
+
+选项的值
+
+## Signature
+
+```typescript
+value: string;
+```

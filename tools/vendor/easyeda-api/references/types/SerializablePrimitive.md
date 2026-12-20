@@ -1,1 +1,9 @@
-IyBTZXJpYWxpemFibGVQcmltaXRpdmUgdHlwZQoK5Y+v5bqP5YiX5YyW57qv5pWw5o2u77yI5Y+v6LeoIEJyb2FkY2FzdENoYW5uZWwg57uT5p6E5YyW5YWL6ZqG77yJ44CCIOe8luivkeacn+aLkue7neWHveaVsCAvIERhdGUgLyBSZWFjdCDlhYPntKDnrYnkuI3lj6/luo/liJfljJblgLzigJTigJRzbG90UHJvcHMg562J6Leo5bm/5pKt5a2X5q615b+F6aG755So5a6D44CCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBTZXJpYWxpemFibGVQcmltaXRpdmUgPSBzdHJpbmcgfCBudW1iZXIgfCBib29sZWFuIHwgbnVsbDsKYGBg
+# SerializablePrimitive type
+
+可序列化纯数据（可跨 BroadcastChannel 结构化克隆）。 编译期拒绝函数 / Date / React 元素等不可序列化值——slotProps 等跨广播字段必须用它。
+
+## Signature
+
+```typescript
+type SerializablePrimitive = string | number | boolean | null;
+```

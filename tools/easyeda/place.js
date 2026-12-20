@@ -1,1 +1,76 @@
-Ly8gcGxhY2UuanMg4oCUIHN0ZXAgMSBvZiB0b29scy9zY3JpcHRzL3NjaF9kcmF3LnB5IChLaXJvIDIwMjYtMTItMTEpLiBQbGFjZSB0aGUgcGFydHMgb2Ygb25lIGJsb2NrCi8vIGFuZCByZXR1cm4gd2hlcmUgRWFzeUVEQSBwdXQgZXZlcnkgcGluLCBzbyB0aGUgcm91dGVyIGNhbiB3b3JrIHdpdGggdGhlIHJlYWwgcG9zaXRpb25zLgovLyBhcmdzID0geyBwYWdlLCBwYXJ0czogW3sgcmVmLCBjb2RlLCB4LCB5LCByb3QgfV0gfSAgIChTQ0ggdW5pdHMgPSAxMCBtaWwsIHkgdXAsIHJvdCBjbG9ja3dpc2UpCmNvbnN0IEEgPSBfX0NMSV9fLmFyZ3M7CmNvbnN0IG51bSA9ICh2LCB3aGF0KSA9PiB7IGNvbnN0IG4gPSBOdW1iZXIodik7IGlmICh2ID09PSAiIiB8fCB2ID09PSBudWxsIHx8IHYgPT09IHVuZGVmaW5lZCB8fCAhTnVtYmVyLmlzRmluaXRlKG4pKSB0aHJvdyBuZXcgRXJyb3IoYCR7d2hhdH0gaXMgbm90IGEgbnVtYmVyOiAke0pTT04uc3RyaW5naWZ5KHYpfWApOyByZXR1cm4gbjsgfTsKZm9yIChjb25zdCBwIG9mIEEucGFydHMgfHwgW10pIHsgcC54ID0gbnVtKHAueCwgYCR7cC5yZWZ9LnhgKTsgcC55ID0gbnVtKHAueSwgYCR7cC5yZWZ9LnlgKTsgcC5yb3QgPSBwLnJvdCA9PT0gdW5kZWZpbmVkID8gMCA6IG51bShwLnJvdCwgYCR7cC5yZWZ9LnJvdGApOyBwLmNvZGUgPSBTdHJpbmcocC5jb2RlKS50cmltKCk7IH0KYXN5bmMgZnVuY3Rpb24gb3BlblBhZ2UodXVpZCkgewogIGZvciAobGV0IGkgPSAwOyBpIDwgNDA7IGkrKykgewogICAgdHJ5IHsgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudCh1dWlkKTsgYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCk7IHJldHVybjsgfQogICAgY2F0Y2ggKGUpIHsgaWYgKGkgPT09IDM5KSB0aHJvdyBuZXcgRXJyb3IoYHBhZ2UgJHt1dWlkfSBkaWQgbm90IGJlY29tZSBhY3RpdmU6ICR7ZX1gKTsgfQogICAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDUwMCkpOwogIH0KfQphd2FpdCBvcGVuUGFnZShBLnBhZ2UpOwpjb25zdCBleGlzdGluZyA9IG5ldyBTZXQoKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbCgpKS5tYXAoYyA9PiBjLmdldFN0YXRlX0Rlc2lnbmF0b3IgJiYgYy5nZXRTdGF0ZV9EZXNpZ25hdG9yKCkpLmZpbHRlcihCb29sZWFuKSk7CmNvbnN0IHBsYWNlZCA9IFtdOwpmb3IgKGNvbnN0IHAgb2YgQS5wYXJ0cykgewogIGlmIChleGlzdGluZy5oYXMocC5yZWYpKSB0aHJvdyBuZXcgRXJyb3IoYCR7cC5yZWZ9IGlzIGFscmVhZHkgb24gdGhlIHBhZ2UgKGNsZWFyIHRoYXQgYmxvY2sgZmlyc3QpYCk7CiAgY29uc3QgZGV2ID0gYXdhaXQgZWRhLmxpYl9EZXZpY2UuZ2V0QnlMY3NjSWRzKHAuY29kZSk7CiAgaWYgKCFkZXYpIHRocm93IG5ldyBFcnJvcihgJHtwLnJlZn06ICR7cC5jb2RlfSBub3QgZm91bmQgaW4gdGhlIGxpYnJhcnlgKTsKICBjb25zdCBjID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldiwgcC54LCBwLnksIHVuZGVmaW5lZCwgcC5yb3QsIGZhbHNlLCB0cnVlLCB0cnVlKTsKICBpZiAoIWMpIHRocm93IG5ldyBFcnJvcihgJHtwLnJlZn06IGNyZWF0ZSBmYWlsZWRgKTsKICBjb25zdCBpZCA9IGMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKICBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5tb2RpZnkoaWQsIHsgZGVzaWduYXRvcjogcC5yZWYgfSk7CiAgLy8gMjAyNi0xMi0xNSAoUmVkbWluZSAjMTU1KTogcmVwb3J0IHdoYXQgd2FzIGFjdHVhbGx5IHBsYWNlZCwgc28gYSB3cm9uZyBjb2RlICgxMCBrzqkgdnMgMTAwIGvOqSkgaXMgdmlzaWJsZQogIGNvbnN0IGQwID0gQXJyYXkuaXNBcnJheShkZXYpID8gZGV2WzBdIDogZGV2OwogIGNvbnN0IGRlc2MgPSBTdHJpbmcoKGQwICYmIGQwLmRlc2NyaXB0aW9uKSB8fCAiIik7CiAgY29uc3Qga2V5ID0gZGVzYy5tYXRjaCgvKD86UmVzaXN0YW5jZXxDYXBhY2l0YW5jZXxJbmR1Y3RhbmNlfFplbmVyIFZvbHRhZ2VcKE5vbVwpfFJldmVyc2UgU3RhbmQtT2ZmIFZvbHRhZ2UgXChWcndtXCl8SWxsdW1pbmF0aW9uIENvbG9yfEVtaXR0ZWQgQ29sb3J8Q29sb3J8RnJlcXVlbmN5fEN1cnJlbnQgUmF0aW5nfFZvbHRhZ2UgLSBCcmVha2Rvd258UGlucyBTdHJ1Y3R1cmV8TnVtYmVyIG9mIFBpbnMpXHMqOlxzKlteOl0rPyg/PVxzK1tBLVpdW0EtWmEteiAoKVwtXSo6fCQpL2cpIHx8IFtdOwogIHBsYWNlZC5wdXNoKHsgcmVmOiBwLnJlZiwgaWQsIHg6IHAueCwgeTogcC55LCBjb2RlOiBwLmNvZGUsIG5hbWU6IFN0cmluZygoZDAgJiYgZDAubmFtZSkgfHwgIiIpLCB2YWx1ZToga2V5LnNsaWNlKDAsIDMpLmpvaW4oIjsgIikgfSk7Cn0KLy8gMjAyNi0xMi0xMjogY2FudmFzIC8gbmV0bGlzdCBjb25zaXN0ZW5jeSBiYXJyaWVyIChTQ0hfRG9jdW1lbnQud2FpdEZvckFsbERvY3NDb25zaXN0ZW50LCBFREEKLy8gdjQuMS4xMTgrKS4gT2xkZXIgY2xpZW50cyAoNC4xLjExNykgZmFsbCBiYWNrIHRvIHdhaXRpbmcgYW5kIHJldHJ5aW5nLgphc3luYyBmdW5jdGlvbiBzZXR0bGUoKSB7CiAgaWYgKHR5cGVvZiBlZGEuc2NoX0RvY3VtZW50LndhaXRGb3JBbGxEb2NzQ29uc2lzdGVudCAhPT0gImZ1bmN0aW9uIikgeyBhd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTUwMCkpOyByZXR1cm4gInVuYXZhaWxhYmxlIjsgfQogIGNvbnN0IHIgPSBhd2FpdCBlZGEuc2NoX0RvY3VtZW50LndhaXRGb3JBbGxEb2NzQ29uc2lzdGVudCh7IHRpbWVvdXRNczogNjAwMDAgfSk7CiAgaWYgKHIgJiYgci5vaykgcmV0dXJuICJvayI7CiAgcmV0dXJuIHIgJiYgci50aW1lb3V0ID8gYHRpbWVvdXQgJHtKU09OLnN0cmluZ2lmeShyLmRldGFpbHMgfHwge30pLnNsaWNlKDAsIDMwMCl9YCA6ICJub3QtYWN0aXZlIjsKfQpjb25zdCBjb25zaXN0ZW50ID0gYXdhaXQgc2V0dGxlKCk7Ci8vIEVhc3lFREEgbmFtZXMgYSBuZXcgcGFydCB3aXRoIHRoZSBsb3dlc3QgZnJlZSBudW1iZXIgKGUuZy4gUjEzKSBhbmQgdGhlIHJlbmFtZSBkb2VzIG5vdCBhbHdheXMgc3RpY2sKZm9yIChsZXQgaSA9IDA7IGkgPCA0OyBpKyspIHsKICBhd2FpdCBuZXcgUHJvbWlzZShyZXMgPT4gc2V0VGltZW91dChyZXMsIDUwMCkpOwogIGNvbnN0IGJhZCA9IFtdOwogIGZvciAoY29uc3QgcCBvZiBwbGFjZWQpIHsKICAgIGNvbnN0IGMgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXQocC5pZCk7CiAgICBjb25zdCBkID0gYyAmJiBjLmdldFN0YXRlX0Rlc2lnbmF0b3IgJiYgYy5nZXRTdGF0ZV9EZXNpZ25hdG9yKCk7CiAgICBpZiAoZCAhPT0gcC5yZWYpIHsgYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQubW9kaWZ5KHAuaWQsIHsgZGVzaWduYXRvcjogcC5yZWYgfSk7IGJhZC5wdXNoKGAke3AucmVmfSh3YXMgJHtkfSlgKTsgfQogIH0KICBpZiAoIWJhZC5sZW5ndGgpIGJyZWFrOwogIGlmIChpID09PSAzKSB0aHJvdyBuZXcgRXJyb3IoYGRlc2lnbmF0b3IgZGlkIG5vdCBzdGljazogJHtiYWQuam9pbigiLCAiKX1gKTsKfQovLyAyMDI2LTEyLTEyOiBvZmZpY2lhbCBwaW4gZ2VvbWV0cnkgKFNDSF9Tb3VyY2VQaW4uZ2V0R2VvbWV0cnksIEVEQSB2NC4xLjkxKyk6IHdoaWNoIHNpZGUgZWFjaCBwaW4KLy8gbGVhdmVzIHRoZSBib2R5IGFuZCB0aGUgYm9keSdzIGJvdW5kaW5nIGJveCB3aXRoIHJvdGF0aW9uIGFwcGxpZWQuIEZhbGxzIGJhY2sgdG8gYmFyZSBwaW4KLy8gcG9zaXRpb25zIGlmIHRoZSBBUEkgaXMgbWlzc2luZyBvciBmYWlscy4KY29uc3QgcHJvamVjdElkID0gKGF3YWl0IGVkYS5kbXRfUHJvamVjdC5nZXRDdXJyZW50UHJvamVjdEluZm8oKSkudXVpZDsKY29uc3Qgc2NoID0gKGF3YWl0IGVkYS5kbXRfU2NoZW1hdGljLmdldEFsbFNjaGVtYXRpY3NJbmZvKCkpLmZpbmQocyA9PiAocy5wYWdlIHx8IFtdKS5zb21lKHBnID0+IHBnLnV1aWQgPT09IEEucGFnZSkpOwpjb25zdCBwYWdlTmFtZSA9IHNjaC5wYWdlLmZpbmQocGcgPT4gcGcudXVpZCA9PT0gQS5wYWdlKS5uYW1lOwpjb25zdCBTSURFID0geyB0b3A6ICJ1cCIsIGJvdHRvbTogImRvd24iLCBsZWZ0OiAibGVmdCIsIHJpZ2h0OiAicmlnaHQiIH07CmNvbnN0IHBpbnMgPSB7fTsKZm9yIChjb25zdCBwIG9mIHBsYWNlZCkgewogIGxldCBnZW8gPSBudWxsOwogIHRyeSB7CiAgICBjb25zdCByID0gYXdhaXQgZWRhLnNjaF9Tb3VyY2VQaW4uZ2V0R2VvbWV0cnkoeyBwcm9qZWN0SWQsIHNjaGVtYXRpY05hbWU6IHNjaC5uYW1lLCBwYWdlTmFtZSwgcHJpbWl0aXZlSWQ6IHAuaWQgfSk7CiAgICBpZiAociAmJiByLm9rICYmIEFycmF5LmlzQXJyYXkoci52YWx1ZSkgJiYgci52YWx1ZS5sZW5ndGgpIGdlbyA9IHIudmFsdWU7CiAgfSBjYXRjaCAoZSkgeyBnZW8gPSBudWxsOyB9CiAgaWYgKGdlbykgewogICAgcGluc1twLnJlZl0gPSBnZW8ubWFwKGcgPT4gKHsgbnVtOiBTdHJpbmcoZy5waW5OdW1iZXIpLCBuYW1lOiBnLnBpbk5hbWUsIHg6IGcueCwgeTogZy55LAogICAgICBzaWRlOiBTSURFW2cuc2lkZV0gfHwgbnVsbCwgbGVuZ3RoOiBnLmxlbmd0aCwgYmJveDogZy5ib2R5QkJveCA/IFtnLmJvZHlCQm94Lm1pblgsIGcuYm9keUJCb3gubWluWSwgZy5ib2R5QkJveC5tYXhYLCBnLmJvZHlCQm94Lm1heFldIDogbnVsbCB9KSk7CiAgfSBlbHNlIHsKICAgIHBpbnNbcC5yZWZdID0gKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbFBpbnNCeVByaW1pdGl2ZUlkKHAuaWQpKS5tYXAocSA9PiAoewogICAgICBudW06IHEuZ2V0U3RhdGVfUGluTnVtYmVyKCksIG5hbWU6IHEuZ2V0U3RhdGVfUGluTmFtZSgpLCB4OiBxLmdldFN0YXRlX1goKSwgeTogcS5nZXRTdGF0ZV9ZKCkgfSkpOwogIH0KfQphd2FpdCBlZGEuc2NoX0RvY3VtZW50LnNhdmUoKTsKcmV0dXJuIHsgYW5jaG9yczogT2JqZWN0LmZyb21FbnRyaWVzKHBsYWNlZC5tYXAocCA9PiBbcC5yZWYsIFtwLngsIHAueV1dKSksIHBpbnMsIGNvbnNpc3RlbnQsCiAgYm9tOiBwbGFjZWQubWFwKHAgPT4gKHsgcmVmOiBwLnJlZiwgY29kZTogcC5jb2RlLCBuYW1lOiBwLm5hbWUsIHZhbHVlOiBwLnZhbHVlIH0pKSB9Owo=
+// place.js — step 1 of tools/scripts/sch_draw.py (Kiro 2026-12-11). Place the parts of one block
+// and return where EasyEDA put every pin, so the router can work with the real positions.
+// args = { page, parts: [{ ref, code, x, y, rot }] }   (SCH units = 10 mil, y up, rot clockwise)
+const A = __CLI__.args;
+const num = (v, what) => { const n = Number(v); if (v === "" || v === null || v === undefined || !Number.isFinite(n)) throw new Error(`${what} is not a number: ${JSON.stringify(v)}`); return n; };
+for (const p of A.parts || []) { p.x = num(p.x, `${p.ref}.x`); p.y = num(p.y, `${p.ref}.y`); p.rot = p.rot === undefined ? 0 : num(p.rot, `${p.ref}.rot`); p.code = String(p.code).trim(); }
+async function openPage(uuid) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(uuid); await eda.sch_PrimitiveComponent.getAll(); return; }
+    catch (e) { if (i === 39) throw new Error(`page ${uuid} did not become active: ${e}`); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+await openPage(A.page);
+const existing = new Set((await eda.sch_PrimitiveComponent.getAll()).map(c => c.getState_Designator && c.getState_Designator()).filter(Boolean));
+const placed = [];
+for (const p of A.parts) {
+  if (existing.has(p.ref)) throw new Error(`${p.ref} is already on the page (clear that block first)`);
+  const dev = await eda.lib_Device.getByLcscIds(p.code);
+  if (!dev) throw new Error(`${p.ref}: ${p.code} not found in the library`);
+  const c = await eda.sch_PrimitiveComponent.create(dev, p.x, p.y, undefined, p.rot, false, true, true);
+  if (!c) throw new Error(`${p.ref}: create failed`);
+  const id = c.getState_PrimitiveId();
+  await eda.sch_PrimitiveComponent.modify(id, { designator: p.ref });
+  // 2026-12-15 (Redmine #155): report what was actually placed, so a wrong code (10 kΩ vs 100 kΩ) is visible
+  const d0 = Array.isArray(dev) ? dev[0] : dev;
+  const desc = String((d0 && d0.description) || "");
+  const key = desc.match(/(?:Resistance|Capacitance|Inductance|Zener Voltage\(Nom\)|Reverse Stand-Off Voltage \(Vrwm\)|Illumination Color|Emitted Color|Color|Frequency|Current Rating|Voltage - Breakdown|Pins Structure|Number of Pins)\s*:\s*[^:]+?(?=\s+[A-Z][A-Za-z ()\-]*:|$)/g) || [];
+  placed.push({ ref: p.ref, id, x: p.x, y: p.y, code: p.code, name: String((d0 && d0.name) || ""), value: key.slice(0, 3).join("; ") });
+}
+// 2026-12-12: canvas / netlist consistency barrier (SCH_Document.waitForAllDocsConsistent, EDA
+// v4.1.118+). Older clients (4.1.117) fall back to waiting and retrying.
+async function settle() {
+  if (typeof eda.sch_Document.waitForAllDocsConsistent !== "function") { await new Promise(r => setTimeout(r, 1500)); return "unavailable"; }
+  const r = await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
+  if (r && r.ok) return "ok";
+  return r && r.timeout ? `timeout ${JSON.stringify(r.details || {}).slice(0, 300)}` : "not-active";
+}
+const consistent = await settle();
+// EasyEDA names a new part with the lowest free number (e.g. R13) and the rename does not always stick
+for (let i = 0; i < 4; i++) {
+  await new Promise(res => setTimeout(res, 500));
+  const bad = [];
+  for (const p of placed) {
+    const c = await eda.sch_PrimitiveComponent.get(p.id);
+    const d = c && c.getState_Designator && c.getState_Designator();
+    if (d !== p.ref) { await eda.sch_PrimitiveComponent.modify(p.id, { designator: p.ref }); bad.push(`${p.ref}(was ${d})`); }
+  }
+  if (!bad.length) break;
+  if (i === 3) throw new Error(`designator did not stick: ${bad.join(", ")}`);
+}
+// 2026-12-12: official pin geometry (SCH_SourcePin.getGeometry, EDA v4.1.91+): which side each pin
+// leaves the body and the body's bounding box with rotation applied. Falls back to bare pin
+// positions if the API is missing or fails.
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo()).uuid;
+const sch = (await eda.dmt_Schematic.getAllSchematicsInfo()).find(s => (s.page || []).some(pg => pg.uuid === A.page));
+const pageName = sch.page.find(pg => pg.uuid === A.page).name;
+const SIDE = { top: "up", bottom: "down", left: "left", right: "right" };
+const pins = {};
+for (const p of placed) {
+  let geo = null;
+  try {
+    const r = await eda.sch_SourcePin.getGeometry({ projectId, schematicName: sch.name, pageName, primitiveId: p.id });
+    if (r && r.ok && Array.isArray(r.value) && r.value.length) geo = r.value;
+  } catch (e) { geo = null; }
+  if (geo) {
+    pins[p.ref] = geo.map(g => ({ num: String(g.pinNumber), name: g.pinName, x: g.x, y: g.y,
+      side: SIDE[g.side] || null, length: g.length, bbox: g.bodyBBox ? [g.bodyBBox.minX, g.bodyBBox.minY, g.bodyBBox.maxX, g.bodyBBox.maxY] : null }));
+  } else {
+    pins[p.ref] = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(p.id)).map(q => ({
+      num: q.getState_PinNumber(), name: q.getState_PinName(), x: q.getState_X(), y: q.getState_Y() }));
+  }
+}
+await eda.sch_Document.save();
+return { anchors: Object.fromEntries(placed.map(p => [p.ref, [p.x, p.y]])), pins, consistent,
+  bom: placed.map(p => ({ ref: p.ref, code: p.code, name: p.name, value: p.value })) };

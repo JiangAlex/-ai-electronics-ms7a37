@@ -1,1 +1,6 @@
-aWQscHJvamVjdF9pZCxyYWlsX25hbWUsc291cmNlX2NvbXBvbmVudF9pZCx2b2x0YWdlX25vbSxtYXhfY3VycmVudF9hLG5vdGVzCjEsMSxWQkFULCwzLjAtNC4yViwsIjFTIOmLsOmbu++8m+mbu+iKr+Wei+iZn+acquWPluW+lyBNLTciCjIsMSxTWVNfM1YzLDMsMy4zViwyQSwiVFBTNjMwMjAgYnVjay1ib29zdCDovLjlh7rvvJtDb3V0IDN4MjJ1RiAoMDYwMykiCjMsMSxVU0JfNVYsLDVWLCwiVVNCLUMg5q+N5bqn5paZ6Jmf57y65Y+jIE0tMe+8m0VUQTYwOTgg54ShIHBvd2VyLXBhdGgiCjQsMSwzVjNfUVIsLDMuM1YsLCLmjoPnorzmqKHntYTkvpvpm7vmlK/ot6/vvJtSMzEgMFIg6ZqU6ZuiIgo1LDEsM1YzX1BBTkVMLCwzLjNWLCwi6Z2i5p2/5L6b6Zu75pSv6Lev77ybUjMyIDBSIOmalOmboiIK
+id,project_id,rail_name,source_component_id,voltage_nom,max_current_a,notes
+1,1,VBAT,,3.0-4.2V,,"1S 鋰電；電芯型號未取得 M-7"
+2,1,SYS_3V3,3,3.3V,2A,"TPS63020 buck-boost 輸出；Cout 3x22uF (0603)"
+3,1,USB_5V,,5V,,"USB-C 母座料號缺口 M-1；ETA6098 無 power-path"
+4,1,3V3_QR,,3.3V,,"掃碼模組供電支路；R31 0R 隔離"
+5,1,3V3_PANEL,,3.3V,,"面板供電支路；R32 0R 隔離"

@@ -1,1 +1,306 @@
-IyBTWVNcX1Rvb2wgY2xhc3MKClN5c3RlbSAvIHRvb2wgY2xhc3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTWVNfVG9vbApgYGAKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuZXRsaXN0Q29tcGFyaXNvbihuZXRsaXN0MSwgbmV0bGlzdDIpXSguL1NZU19Ub29sLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBOZXRsaXN0IGNvbXBhcmlzb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JDb21wYXJpc29uKHBjYjEsIHBjYjIsIG9wdGlvbnMpXSguL1NZU19Ub29sLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBQQ0IgY29tcGFyaXNvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjaGVtYXRpY0NvbXBhcmlzb24oc2NoZW1hdGljVXVpZDEsIHNjaGVtYXRpY1V1aWQyKV0oLi9TWVNfVG9vbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2NoZW1hdGljIGNvbXBhcmlzb24KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIG5ldGxpc3Rjb21wYXJpc29uCgojIFNZU1xfVG9vbC5uZXRsaXN0Q29tcGFyaXNvbigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKTmV0bGlzdCBjb21wYXJpc29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbmV0bGlzdENvbXBhcmlzb24oCgluZXRsaXN0MTogc3RyaW5nIHwgSVNZU19Ub29sTmV0bGlzdFNvdXJjZSB8IEZpbGUsCgluZXRsaXN0Mjogc3RyaW5nIHwgSVNZU19Ub29sTmV0bGlzdFNvdXJjZSB8IEZpbGUsCik6IFByb21pc2U8QXJyYXk8SVNZU19Ub29sTmV0bGlzdENvbXBhcmlzb25JdGVtPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm5ldGxpc3QxCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVNZU1xfVG9vbE5ldGxpc3RTb3VyY2VdKC4uL2ludGVyZmFjZXMvSVNZU19Ub29sTmV0bGlzdFNvdXJjZS5tZCkgXHwgRmlsZQoKPC90ZD48dGQ+CgpOZXRsaXN0IDEsIHdoaWNoIGNhbiBiZTogMS4gVGhlIFVVSUQgb2YgYSBzY2hlbWF0aWMgb3IgUENCIGluIHRoZSBjdXJyZW50IHByb2plY3Q7IDIuIFRoZSBwcm9qZWN0IFVVSUQgYW5kIHNjaGVtYXRpYy9QQ0IgVVVJRCBvZiBhbm90aGVyIHByb2plY3Q7IDMuIFNjaGVtYXRpYyBvciBQQ0IgZmlsZSBkYXRhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuZXRsaXN0MgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgW0lTWVNcX1Rvb2xOZXRsaXN0U291cmNlXSguLi9pbnRlcmZhY2VzL0lTWVNfVG9vbE5ldGxpc3RTb3VyY2UubWQpIFx8IEZpbGUKCjwvdGQ+PHRkPgoKTmV0bGlzdCAyLCB3aGljaCBjYW4gYmU6IDEuIFRoZSBVVUlEIG9mIGEgc2NoZW1hdGljIG9yIFBDQiBpbiB0aGUgY3VycmVudCBwcm9qZWN0OyAyLiBUaGUgcHJvamVjdCBVVUlEIGFuZCBzY2hlbWF0aWMvUENCIFVVSUQgb2YgYW5vdGhlciBwcm9qZWN0OyAzLiBTY2hlbWF0aWMgb3IgUENCIGZpbGUgZGF0YQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJU1lTXF9Ub29sTmV0bGlzdENvbXBhcmlzb25JdGVtXSguLi9pbnRlcmZhY2VzL0lTWVNfVG9vbE5ldGxpc3RDb21wYXJpc29uSXRlbS5tZCk8IS0tIC0tPiZndDsmZ3Q7CgpOZXRsaXN0IGNvbXBhcmlzb24gcmVzdWx0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWPluW3peeoi+WGheWJjeS4pOW8oCBQQ0Ig5L2c5Li65Lik5Lu9572R6KGo55qE5p2l5rqQCmNvbnN0IHBjYnMgPSBhd2FpdCBlZGEuZG10X1BjYi5nZXRBbGxQY2JzSW5mbygpOwpjb25zdCBkb2NBID0gcGNic1swXTsKY29uc3QgZG9jQiA9IHBjYnNbMV07CgovLyAyLiDlkIzkuIDmlofmoaPkuI7oh6rouqvlr7nmr5TvvJrnvZHooajlrozlhajkuIDoh7TvvIzov5Tlm57nqbrmlbDnu4TvvIjml6Dlt67lvILvvIkKY29uc3Qgc2VsZkRpZmYgPSBhd2FpdCBlZGEuc3lzX1Rvb2wubmV0bGlzdENvbXBhcmlzb24oZG9jQS51dWlkLCBkb2NBLnV1aWQpOwpjb25zb2xlLmxvZygn6Ieq6Lqr5a+55q+U5beu5byC5p2h5pWw77yaJywgc2VsZkRpZmYubGVuZ3RoKTsKCi8vIDMuIOS4pOW8oOS4jeWQjCBQQ0Ig5a+55q+U77ya6L+U5Zue5beu5byC5riF5Y2VCmNvbnN0IGRpZmYgPSBhd2FpdCBlZGEuc3lzX1Rvb2wubmV0bGlzdENvbXBhcmlzb24oZG9jQS51dWlkLCBkb2NCLnV1aWQpOwpjb25zb2xlLmxvZygn5Lik5paH5qGj5a+55q+U5beu5byC5p2h5pWw77yaJywgZGlmZi5sZW5ndGgpOwoKLy8gNC4g5bGV56S65beu5byC57uT5p6E77yadHlwZSDkuLrlt67lvILnsbvlnovvvIxvYmplY3Qg5Li65beu5byC5a+56LGh77yMCi8vIG5ldDEgLyBuZXQyIOWIhuWIq+aYr+ivpeWvueixoeWcqOS4pOS7vee9keihqOS4reeahOWQjeensOWIl+ihqO+8iOi/kOihjOaXtuWtl+auteWQje+8iQpmb3IgKGNvbnN0IGl0ZW0gb2YgZGlmZi5zbGljZSgwLCA1KSkgewoJY29uc29sZS5sb2coJ+W3ruW8gu+8micsIGl0ZW0udHlwZSwgaXRlbS5vYmplY3QsICfnvZHooaggMe+8micsIGl0ZW0ubmV0MS5qb2luKCfjgIEnKSB8fCAn77yI5peg77yJJywgJ+e9keihqCAy77yaJywgaXRlbS5uZXQyLmpvaW4oJ+OAgScpIHx8ICfvvIjml6DvvIknKTsKfQpgYGAKCiMjIyBwY2Jjb21wYXJpc29uCgojIFNZU1xfVG9vbC5wY2JDb21wYXJpc29uKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpQQ0IgY29tcGFyaXNvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHBjYkNvbXBhcmlzb24oCglwY2IxOiBzdHJpbmcgfCBJU1lTX1Rvb2xQY2JTb3VyY2UgfCBGaWxlLAoJcGNiMjogc3RyaW5nIHwgSVNZU19Ub29sUGNiU291cmNlIHwgRmlsZSwKCW9wdGlvbnM/OiBJU1lTX1Rvb2xQY2JDb21wYXJpc29uT3B0aW9ucywKKTogUHJvbWlzZTxJU1lTX0NvbXBhcmlzb25SZXNwb25zZT47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnBjYjEKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJU1lTXF9Ub29sUGNiU291cmNlXSguLi9pbnRlcmZhY2VzL0lTWVNfVG9vbFBjYlNvdXJjZS5tZCkgXHwgRmlsZQoKPC90ZD48dGQ+CgpQQ0IgMSwgd2hpY2ggY2FuIGJlOiAxLiBUaGUgVVVJRCBvZiBhIFBDQiBpbiB0aGUgY3VycmVudCBwcm9qZWN0OyAyLiBUaGUgcHJvamVjdCBVVUlEIGFuZCBQQ0IgVVVJRCBvZiBhbm90aGVyIHByb2plY3Q7IDMuIFBDQiBmaWxlIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnBjYjIKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJU1lTXF9Ub29sUGNiU291cmNlXSguLi9pbnRlcmZhY2VzL0lTWVNfVG9vbFBjYlNvdXJjZS5tZCkgXHwgRmlsZQoKPC90ZD48dGQ+CgpQQ0IgMiwgd2hpY2ggY2FuIGJlOiAxLiBUaGUgVVVJRCBvZiBhIFBDQiBpbiB0aGUgY3VycmVudCBwcm9qZWN0OyAyLiBUaGUgcHJvamVjdCBVVUlEIGFuZCBQQ0IgVVVJRCBvZiBhbm90aGVyIHByb2plY3Q7IDMuIFBDQiBmaWxlIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lTWVNcX1Rvb2xQY2JDb21wYXJpc29uT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU1lTX1Rvb2xQY2JDb21wYXJpc29uT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWvueavlOWPguaVsO+8iFtJU1lTXF9Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNZU19Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnMubWQpPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVNZU1xfQ29tcGFyaXNvblJlc3BvbnNlXSguLi9pbnRlcmZhY2VzL0lTWVNfQ29tcGFyaXNvblJlc3BvbnNlLm1kKTwhLS0gLS0+Jmd0OwoKUENCIGNvbXBhcmlzb24gcmVzcG9uc2U6IHdoZW4gYHN1Y2Nlc3MgPSB0cnVlYDwhLS0gLS0+LCBgZGF0YWAgaXMgdGhlIGNvbXBhcmlzb24gcmVzdWx0OyB3aGVuIGBzdWNjZXNzID0gZmFsc2VgPCEtLSAtLT4sIGBlcnJvcmAgY29udGFpbnMgdGhlIGVycm9yIGNvZGUgYW5kIG1lc3NhZ2UKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjMuMi4yMDUgLyBFREEgdjQuMS42MgoKIyMjIHNjaGVtYXRpY2NvbXBhcmlzb24KCiMgU1lTXF9Ub29sLnNjaGVtYXRpY0NvbXBhcmlzb24oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNjaGVtYXRpYyBjb21wYXJpc29uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2NoZW1hdGljQ29tcGFyaXNvbigKCXNjaGVtYXRpY1V1aWQxOiBzdHJpbmcsCglzY2hlbWF0aWNVdWlkMjogc3RyaW5nLAopOiBQcm9taXNlPElTWVNfQ29tcGFyaXNvblJlc3BvbnNlPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc2NoZW1hdGljVXVpZDEKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWOn+eQhuWbviAxIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnNjaGVtYXRpY1V1aWQyCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrljp/nkIblm74gMiBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTWVNcX0NvbXBhcmlzb25SZXNwb25zZV0oLi4vaW50ZXJmYWNlcy9JU1lTX0NvbXBhcmlzb25SZXNwb25zZS5tZCk8IS0tIC0tPiZndDsKClNjaGVtYXRpYyBjb21wYXJpc29uIHJlc3VsdAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2My4yLjIwNSAvIEVEQSB2NC4xLjYyCg==
+# SYS\_Tool class
+
+System / tool class
+
+## Signature
+
+```typescript
+class SYS_Tool
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[netlistComparison(netlist1, netlist2)](./SYS_Tool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Netlist comparison
+
+</td></tr>
+<tr><td>
+
+[pcbComparison(pcb1, pcb2, options)](./SYS_Tool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** PCB comparison
+
+</td></tr>
+<tr><td>
+
+[schematicComparison(schematicUuid1, schematicUuid2)](./SYS_Tool.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Schematic comparison
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### netlistcomparison
+
+# SYS\_Tool.netlistComparison() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Netlist comparison
+
+## Signature
+
+```typescript
+function netlistComparison(
+	netlist1: string | ISYS_ToolNetlistSource | File,
+	netlist2: string | ISYS_ToolNetlistSource | File,
+): Promise<Array<ISYS_ToolNetlistComparisonItem>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+netlist1
+
+</td><td>
+
+string \| [ISYS\_ToolNetlistSource](../interfaces/ISYS_ToolNetlistSource.md) \| File
+
+</td><td>
+
+Netlist 1, which can be: 1. The UUID of a schematic or PCB in the current project; 2. The project UUID and schematic/PCB UUID of another project; 3. Schematic or PCB file data
+
+</td></tr>
+<tr><td>
+
+netlist2
+
+</td><td>
+
+string \| [ISYS\_ToolNetlistSource](../interfaces/ISYS_ToolNetlistSource.md) \| File
+
+</td><td>
+
+Netlist 2, which can be: 1. The UUID of a schematic or PCB in the current project; 2. The project UUID and schematic/PCB UUID of another project; 3. Schematic or PCB file data
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISYS\_ToolNetlistComparisonItem](../interfaces/ISYS_ToolNetlistComparisonItem.md)<!-- -->&gt;&gt;
+
+Netlist comparison result
+
+## Example
+
+```javascript
+// 1. 取工程内前两张 PCB 作为两份网表的来源
+const pcbs = await eda.dmt_Pcb.getAllPcbsInfo();
+const docA = pcbs[0];
+const docB = pcbs[1];
+
+// 2. 同一文档与自身对比：网表完全一致，返回空数组（无差异）
+const selfDiff = await eda.sys_Tool.netlistComparison(docA.uuid, docA.uuid);
+console.log('自身对比差异条数：', selfDiff.length);
+
+// 3. 两张不同 PCB 对比：返回差异清单
+const diff = await eda.sys_Tool.netlistComparison(docA.uuid, docB.uuid);
+console.log('两文档对比差异条数：', diff.length);
+
+// 4. 展示差异结构：type 为差异类型，object 为差异对象，
+// net1 / net2 分别是该对象在两份网表中的名称列表（运行时字段名）
+for (const item of diff.slice(0, 5)) {
+	console.log('差异：', item.type, item.object, '网表 1：', item.net1.join('、') || '（无）', '网表 2：', item.net2.join('、') || '（无）');
+}
+```
+
+### pcbcomparison
+
+# SYS\_Tool.pcbComparison() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+PCB comparison
+
+## Signature
+
+```typescript
+function pcbComparison(
+	pcb1: string | ISYS_ToolPcbSource | File,
+	pcb2: string | ISYS_ToolPcbSource | File,
+	options?: ISYS_ToolPcbComparisonOptions,
+): Promise<ISYS_ComparisonResponse>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+pcb1
+
+</td><td>
+
+string \| [ISYS\_ToolPcbSource](../interfaces/ISYS_ToolPcbSource.md) \| File
+
+</td><td>
+
+PCB 1, which can be: 1. The UUID of a PCB in the current project; 2. The project UUID and PCB UUID of another project; 3. PCB file data
+
+</td></tr>
+<tr><td>
+
+pcb2
+
+</td><td>
+
+string \| [ISYS\_ToolPcbSource](../interfaces/ISYS_ToolPcbSource.md) \| File
+
+</td><td>
+
+PCB 2, which can be: 1. The UUID of a PCB in the current project; 2. The project UUID and PCB UUID of another project; 3. PCB file data
+
+</td></tr>
+<tr><td>
+
+options
+
+</td><td>
+
+[ISYS\_ToolPcbComparisonOptions](../interfaces/ISYS_ToolPcbComparisonOptions.md)
+
+</td><td>
+
+_(Optional)_ 对比参数（[ISYS\_ToolPcbComparisonOptions](../interfaces/ISYS_ToolPcbComparisonOptions.md)<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISYS\_ComparisonResponse](../interfaces/ISYS_ComparisonResponse.md)<!-- -->&gt;
+
+PCB comparison response: when `success = true`<!-- -->, `data` is the comparison result; when `success = false`<!-- -->, `error` contains the error code and message
+
+## Remarks
+
+ADD since EDA v3.2.205 / EDA v4.1.62
+
+### schematiccomparison
+
+# SYS\_Tool.schematicComparison() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Schematic comparison
+
+## Signature
+
+```typescript
+function schematicComparison(
+	schematicUuid1: string,
+	schematicUuid2: string,
+): Promise<ISYS_ComparisonResponse>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+schematicUuid1
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图 1 UUID
+
+</td></tr>
+<tr><td>
+
+schematicUuid2
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图 2 UUID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISYS\_ComparisonResponse](../interfaces/ISYS_ComparisonResponse.md)<!-- -->&gt;
+
+Schematic comparison result
+
+## Remarks
+
+ADD since EDA v3.2.205 / EDA v4.1.62

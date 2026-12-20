@@ -1,1 +1,176 @@
-Ly8gcGNiX29wcy5qcyDigJQgS2lybyB0b29sICgyMDI2LTEyLTE3KS4gT25lIFBDQiBvcGVyYXRpb24gcGVyIGNhbGwsIGV2ZXJ5IG9wIHJlYWRzIGJhY2sgd2hhdCBpdCBkaWQuCi8vIGFyZ3MgPSB7IHBjYjogcGNiVXVpZCwgb3A6ICJzdGF0dXMiIHwgImxheWVycyIgfCAicnVsZXMiIHwgImltcG9ydCIgfCAicGFydHMiIHwgImRyYyIsIGNvcHBlcj86IDJ8NHw2IH0KLy8gICBzdGF0dXMgOiByZWFkLW9ubHkgc3VtbWFyeSAocGFydHMsIG5ldHMsIGNvcHBlciBsYXllcnMsIHRyYWNrcywgdmlhcywgb3V0bGluZSwgcmF0bGluZXMsIHJ1bGUgc2V0KQovLyAgIGxheWVycyA6IHNldCB0aGUgbnVtYmVyIG9mIGNvcHBlciBsYXllcnMgKGluc2lkZSBhIGNvbW1hbmQgZ3JvdXA7IHJvbGxlZCBiYWNrIG9uIGVycm9yKQovLyAgIHJ1bGVzICA6IG1ha2UgYSBuYW1lZCBKTENQQ0IgcnVsZSBzZXQgdGhlIGN1cnJlbnQgb25lIChuYW1lID0gZS5nLiAiSkxDUENCIENhcGFiaWxpdHkoTXVsdGlwbGUgTGF5ZXJzIEJvYXJkKSIpCi8vICAgb3V0bGluZSAvIG91dGxpbmVfY2xlYXIgOiBib2FyZCBvdXRsaW5lLCBOUFRIIGhvbGVzLCBrZWVwLW91dCByZWdpb25zIChhcmdzIFcsIEgsIGhvbGVzW3t4LHksZH1dLCBrZWVwb3V0c1t7eDEseTEseDIseTIsbmFtZX1dLCBtbSkKLy8gICBiYm94ZXMgOiBldmVyeSBwYXJ0J3MgYm91bmRpbmcgYm94IGluIG1tIChmb3IgcGxhY2VtZW50IGNoZWNrcykKLy8gICBhdXRvbGF5b3V0X3N0YXJ0IC8gYXV0b2xheW91dF9zdGF0dXMgLyBhdXRvbGF5b3V0X2NhbmNlbCA6IEVhc3lFREEncyBvd24gYXV0byBwbGFjZW1lbnQgYXMgYSBjYW5jZWxsYWJsZSBqb2IKLy8gICBpbXBvcnQgOiBzY2hlbWF0aWMgLT4gUENCIChpbXBvcnRDaGFuZ2VzLCBmb3JjZSkgYW5kIHJlcG9ydCBwYXJ0cyAvIG5ldHMgYWZ0ZXJ3YXJkcwovLyAgIHBhcnRzICA6IGV2ZXJ5IHBhcnQgeyByZWYsIGNvZGUsIG5hbWUsIHgsIHksIHJvdCwgbGF5ZXIsIHBpbnM6IFt7bnVtLCBuZXR9XSB9IGZvciBuZXRsaXN0IHBhcml0eQovLyAgIGRyYyAgICA6IHN0cmljdCBEUkMsIHJldHVybnMgdGhlIGl0ZW0gbGlzdApjb25zdCBBID0gX19DTElfXy5hcmdzOwpjb25zdCBvdXQgPSB7IG9wOiBBLm9wIH07CmFzeW5jIGZ1bmN0aW9uIG9wZW5QY2IodXVpZCkgewogIGZvciAobGV0IGkgPSAwOyBpIDwgNDA7IGkrKykgewogICAgdHJ5IHsgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudCh1dWlkKTsgYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCk7IHJldHVybjsgfQogICAgY2F0Y2ggKGUpIHsgaWYgKGkgPT09IDM5KSB0aHJvdyBuZXcgRXJyb3IoInBjYiAiICsgdXVpZCArICIgZGlkIG5vdCBiZWNvbWUgYWN0aXZlOiAiICsgZSk7IH0KICAgIGF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCA1MDApKTsKICB9Cn0KYXdhaXQgb3BlblBjYihBLnBjYik7CmNvbnN0IHNhZmUgPSBhc3luYyAoZiwgZCkgPT4geyB0cnkgeyByZXR1cm4gYXdhaXQgZigpOyB9IGNhdGNoIChlKSB7IHJldHVybiBkID09PSB1bmRlZmluZWQgPyB7IGVycm9yOiBTdHJpbmcoZSkuc2xpY2UoMCwgMjAwKSB9IDogZDsgfSB9OwovLyBnZXRTdGFja3VwKCkgaXMgc3RhbGUgYWZ0ZXIgc2V0VGhlTnVtYmVyT2ZDb3BwZXJMYXllcnM7IGdldEFsbExheWVycygpIGxheWVyU3RhdHVzIGlzIHRoZSB0cnV0aCAoMSA9IHVzZWQpCmNvbnN0IGNvcHBlckxheWVycyA9IGFzeW5jICgpID0+CiAgKGF3YWl0IGVkYS5wY2JfTGF5ZXIuZ2V0QWxsTGF5ZXJzKCkpLmZpbHRlcihsID0+IC9eKFRvcCBMYXllcnxCb3R0b20gTGF5ZXJ8SW5uZXJcZCspJC8udGVzdChsLm5hbWUgfHwgIiIpICYmIGwubGF5ZXJTdGF0dXMgPT09IDEpLm1hcChsID0+IGwubmFtZSk7CgppZiAoQS5vcCA9PT0gInN0YXR1cyIpIHsKICBvdXQucGFydHMgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCkpLmxlbmd0aDsKICBvdXQubmV0cyA9IChhd2FpdCBlZGEucGNiX05ldC5nZXRBbGxOZXRzTmFtZSgpKS5sZW5ndGg7CiAgb3V0LmNvcHBlciA9IGF3YWl0IGNvcHBlckxheWVycygpOwogIG91dC50cmFja3MgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVMaW5lLmdldEFsbCgpKS5sZW5ndGg7CiAgb3V0LnZpYXMgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVWaWEuZ2V0QWxsKCkpLmxlbmd0aDsKICBvdXQub3V0bGluZSA9IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBvbHlsaW5lLmdldEFsbCgpKS5sZW5ndGg7CiAgb3V0LnJhdGxpbmVzID0gYXdhaXQgc2FmZShhc3luYyAoKSA9PiAoYXdhaXQgZWRhLnBjYl9Eb2N1bWVudC5nZXRSYXRsaW5lcygpKS5sZW5ndGgpOwogIG91dC5ydWxlcyA9IGF3YWl0IHNhZmUoKCkgPT4gZWRhLnBjYl9EcmMuZ2V0Q3VycmVudFJ1bGVDb25maWd1cmF0aW9uTmFtZSgpKTsKICBvdXQuZGZtID0gYXdhaXQgc2FmZSgoKSA9PiBlZGEucGNiX0RmbS5nZXREZm1BdmFpbGFiaWxpdHkoKSk7Cn0gZWxzZSBpZiAoQS5vcCA9PT0gImxheWVycyIpIHsKICBjb25zdCBuID0gTnVtYmVyKEEuY29wcGVyKTsKICBpZiAoIVsyLCA0LCA2XS5pbmNsdWRlcyhuKSkgdGhyb3cgbmV3IEVycm9yKCJjb3BwZXIgbXVzdCBiZSAyLCA0IG9yIDYiKTsKICBvdXQuYmVmb3JlID0gYXdhaXQgY29wcGVyTGF5ZXJzKCk7CiAgY29uc3QgZyA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuYmVnaW5Db21tYW5kR3JvdXAoInBjYl9vcHMgbGF5ZXJzICIgKyBuKTsKICBjb25zdCBnaWQgPSBnICYmIGcuZ3JvdXBJZDsKICBpZiAoIWdpZCkgdGhyb3cgbmV3IEVycm9yKCJiZWdpbkNvbW1hbmRHcm91cCByZXR1cm5lZCBubyBncm91cElkIik7CiAgdHJ5IHsKICAgIGF3YWl0IGVkYS5wY2JfTGF5ZXIuc2V0VGhlTnVtYmVyT2ZDb3BwZXJMYXllcnMobik7CiAgICBhd2FpdCBlZGEucGNiX0RvY3VtZW50LmNvbW1pdENvbW1hbmRHcm91cChnaWQpOwogIH0gY2F0Y2ggKGUpIHsKICAgIGNvbnN0IHJiID0gYXdhaXQgc2FmZSgoKSA9PiBlZGEucGNiX0RvY3VtZW50LnJvbGxiYWNrQ29tbWFuZEdyb3VwKGdpZCkpOwogICAgdGhyb3cgbmV3IEVycm9yKCJzZXRUaGVOdW1iZXJPZkNvcHBlckxheWVycyBmYWlsZWQgKGdyb3VwICIgKyBnaWQgKyAiIHJvbGxlZCBiYWNrOiAiICsgSlNPTi5zdHJpbmdpZnkocmIpICsgIik6ICIgKyBlKTsKICB9CiAgb3V0LmFmdGVyID0gYXdhaXQgY29wcGVyTGF5ZXJzKCk7CiAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDgwMCkpOwogIG91dC5hZnRlciA9IGF3YWl0IGNvcHBlckxheWVycygpOwogIGlmIChvdXQuYWZ0ZXIubGVuZ3RoICE9PSBuKSB0aHJvdyBuZXcgRXJyb3IoImNvcHBlciBsYXllcnMgYWZ0ZXIgPSAiICsgb3V0LmFmdGVyLmxlbmd0aCArICIsIHdhbnRlZCAiICsgbik7Cn0gZWxzZSBpZiAoQS5vcCA9PT0gInJ1bGVzIikgewogIGNvbnN0IHdhbnQgPSBTdHJpbmcoQS5uYW1lIHx8ICIiKTsKICBjb25zdCBhbGwgPSBhd2FpdCBlZGEucGNiX0RyYy5nZXRBbGxSdWxlQ29uZmlndXJhdGlvbnMoKTsKICBjb25zdCBoaXQgPSBhbGwuZmluZChjID0+IGMubmFtZSA9PT0gd2FudCk7CiAgaWYgKCFoaXQpIHRocm93IG5ldyBFcnJvcigicnVsZSBzZXQgbm90IGZvdW5kOiAiICsgd2FudCArICI7IGhhdmU6ICIgKyBhbGwubWFwKGMgPT4gYy5uYW1lKS5qb2luKCIgfCAiKSk7CiAgb3V0LmJlZm9yZSA9IGF3YWl0IGVkYS5wY2JfRHJjLmdldEN1cnJlbnRSdWxlQ29uZmlndXJhdGlvbk5hbWUoKTsKICBvdXQub3ZlcndyaXRlID0gYXdhaXQgZWRhLnBjYl9EcmMub3ZlcndyaXRlQ3VycmVudFJ1bGVDb25maWd1cmF0aW9uKGhpdC5jb25maWcpOwogIG91dC5hZnRlciA9IGF3YWl0IGVkYS5wY2JfRHJjLmdldEN1cnJlbnRSdWxlQ29uZmlndXJhdGlvbk5hbWUoKTsKICAvLyBUaGUgcmVhZC1iYWNrIG9mIHRoZSBjdXJyZW50IHNldCBpcyBzaGFwZWQgZGlmZmVyZW50bHkgZnJvbSB0aGUgc3RvcmVkIG9uZSwgc28gZXF1YWxpdHkgY2Fubm90IGJlIHByb3ZlbiBoZXJlOwogIC8vIHRoZSBuYW1lIGxhYmVsIGFsc28gc3RheXMgdW5jaGFuZ2VkLiBUcmVhdCB0aGUgcnVsZXMgYXMgYXBwbGllZCBvbmx5IGFmdGVyIGEgRFJDIHJ1biBzaG93cyB0aGUgZXhwZWN0ZWQgbGltaXRzLgogIG91dC52ZXJpZmllZCA9IGZhbHNlOwp9IGVsc2UgaWYgKEEub3AgPT09ICJvdXRsaW5lIiB8fCBBLm9wID09PSAib3V0bGluZV9jbGVhciIpIHsKICAvLyBCb2FyZCBvdXRsaW5lIChsYXllciAxMSksIE5QVEggbW91bnRpbmcgaG9sZXMgYW5kIGtlZXAtb3V0IHJlZ2lvbnMuIEJvYXJkIGNvb3JkaW5hdGVzIGFyZSBtbSwgb3JpZ2luID0gbG93ZXItbGVmdCBjb3JuZXIsCiAgLy8gWSB1cCAoc2FtZSBhcyB0aGUgRzQgZG9jdW1lbnRzKS4gRWFzeUVEQTogdW5pdCBtaWwsIHkgdXA7IHJlY3RhbmdsZSBwb2x5Z29ucyBhcmUgYW5jaG9yZWQgYXQgdGhlaXIgdG9wLWxlZnQgY29ybmVyLgogIGNvbnN0IEsgPSAzOS4zNzAwNzg3NDsKICBjb25zdCBpc091dGxpbmUgPSBwID0+IHAuZ2V0U3RhdGVfTGF5ZXIgJiYgcC5nZXRTdGF0ZV9MYXllcigpID09PSAxMTsKICAvLyBwYWRzIGhhdmUgbm8gcGFyZW50IGFjY2Vzc29yOyB0aGUgbW91bnRpbmcgaG9sZXMgdGhpcyBvcCBjcmVhdGVzIGFyZSB0aGUgb25seSBwYWRzIHdpdGggYW4gZW1wdHkgcGFkIG51bWJlciAocGFydCBwYWRzIGFsd2F5cyBoYXZlIG9uZSkKICBjb25zdCBmcmVlUGFkcyA9IGFzeW5jICgpID0+IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5nZXRBbGwoKSkuZmlsdGVyKHAgPT4gU3RyaW5nKHAuZ2V0U3RhdGVfUGFkTnVtYmVyKCkpID09PSAiIik7CiAgY29uc3Qgc3RhdGUgPSBhc3luYyAoKSA9PiAoewogICAgb3V0bGluZTogKGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUG9seWxpbmUuZ2V0QWxsKCkpLmZpbHRlcihpc091dGxpbmUpLmxlbmd0aCwKICAgIHJlZ2lvbnM6IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVJlZ2lvbi5nZXRBbGwoKSkubGVuZ3RoLAogICAgZnJlZVBhZHM6IChhd2FpdCBmcmVlUGFkcygpKS5sZW5ndGgsCiAgfSk7CiAgb3V0LmJlZm9yZSA9IGF3YWl0IHN0YXRlKCk7CiAgY29uc3QgZyA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuYmVnaW5Db21tYW5kR3JvdXAoInBjYl9vcHMgIiArIEEub3ApOwogIGNvbnN0IGdpZCA9IGcgJiYgZy5ncm91cElkOwogIGlmICghZ2lkKSB0aHJvdyBuZXcgRXJyb3IoImJlZ2luQ29tbWFuZEdyb3VwIHJldHVybmVkIG5vIGdyb3VwSWQiKTsKICB0cnkgewogICAgaWYgKEEub3AgPT09ICJvdXRsaW5lX2NsZWFyIikgewogICAgICBjb25zdCBwbCA9IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBvbHlsaW5lLmdldEFsbCgpKS5maWx0ZXIoaXNPdXRsaW5lKTsKICAgICAgaWYgKHBsLmxlbmd0aCkgYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVQb2x5bGluZS5kZWxldGUocGwubWFwKHAgPT4gcC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpKSk7CiAgICAgIGNvbnN0IHJnID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVSZWdpb24uZ2V0QWxsKCk7CiAgICAgIGlmIChyZy5sZW5ndGgpIGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlUmVnaW9uLmRlbGV0ZShyZy5tYXAocCA9PiBwLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpKTsKICAgICAgY29uc3QgZnAgPSBhd2FpdCBmcmVlUGFkcygpOwogICAgICBpZiAoZnAubGVuZ3RoKSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5kZWxldGUoZnAubWFwKHAgPT4gcC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpKSk7CiAgICB9IGVsc2UgewogICAgICBpZiAob3V0LmJlZm9yZS5vdXRsaW5lIHx8IG91dC5iZWZvcmUucmVnaW9ucyB8fCBvdXQuYmVmb3JlLmZyZWVQYWRzKSB0aHJvdyBuZXcgRXJyb3IoIm91dGxpbmUgLyByZWdpb25zIC8gZnJlZSBwYWRzIGFscmVhZHkgZXhpc3Q7IHJ1biBvdXRsaW5lX2NsZWFyIGZpcnN0Iik7CiAgICAgIGNvbnN0IFcgPSBOdW1iZXIoQS5XKSwgSCA9IE51bWJlcihBLkgpOwogICAgICBpZiAoIShXID4gMTAgJiYgSCA+IDEwICYmIFcgPCAzMDAgJiYgSCA8IDMwMCkpIHRocm93IG5ldyBFcnJvcigiVywgSCBtdXN0IGJlIDEw4oCTMzAwIG1tIik7CiAgICAgIC8vICJSIiwgeCwgeSwgdywgaDogKHgsIHkpIGlzIHRoZSBUT1AtbGVmdCBjb3JuZXIgaW4gdGhlIHNhbWUgeS11cCBmcmFtZSBhcyBwYXJ0cyBhbmQgcGFkcyAodGhlIHJlY3RhbmdsZSBleHRlbmRzIGRvd253YXJkKS4KICAgICAgLy8gVG8gY292ZXIgWSAwLi5IIHRoZSBhbmNob3IgaXMgeSA9ICtILiAoRmlyc3QgdmVyc2lvbiB1c2VkIC1IIGFuZCBwdXQgdGhlIGJvYXJkIGF0IFkgLTJILi4tSDsgYXV0b0xheW91dCdzIGJvYXJkT3V0bGluZSBzaG93ZWQgaXQuKQogICAgICBjb25zdCBwb2x5ID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsiUiIsIDAsIEggKiBLLCBXICogSywgSCAqIEssIDAsIDBdKTsKICAgICAgY29uc3QgcGxjID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVQb2x5bGluZS5jcmVhdGUoIiIsIDExLCBwb2x5LCAxMCwgZmFsc2UpOwogICAgICBjb25zdCBvYiA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlLmdldFByaW1pdGl2ZXNCQm94KFtwbGMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pOwogICAgICBjb25zdCBnb3QgPSBbb2IubWluWCAvIEssIG9iLm1pblkgLyBLLCBvYi5tYXhYIC8gSywgb2IubWF4WSAvIEtdOwogICAgICAvLyB0aGUgb3V0bGluZSBsaW5lIGhhcyB3aWR0aCAxMCBtaWwsIHNvIGFsbG93IDAuMyBtbSBhcm91bmQgdGhlIG5vbWluYWwgcmVjdGFuZ2xlCiAgICAgIGlmIChNYXRoLmFicyhnb3RbMF0pID4gMC4zIHx8IE1hdGguYWJzKGdvdFsxXSkgPiAwLjMgfHwgTWF0aC5hYnMoZ290WzJdIC0gVykgPiAwLjMgfHwgTWF0aC5hYnMoZ290WzNdIC0gSCkgPiAwLjMpCiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCJvdXRsaW5lIGxhbmRlZCBhdCAiICsgSlNPTi5zdHJpbmdpZnkoZ290Lm1hcCh2ID0+ICt2LnRvRml4ZWQoMikpKSArICIgbW0gaW5zdGVhZCBvZiBbMCwwLCIgKyBXICsgIiwiICsgSCArICJdIik7CiAgICAgIG91dC5vdXRsaW5lQkJveF9tbSA9IGdvdC5tYXAodiA9PiArdi50b0ZpeGVkKDMpKTsKICAgICAgZm9yIChjb25zdCBoIG9mIChBLmhvbGVzIHx8IFtdKSkgewogICAgICAgIGlmICghKGgueCA+PSAwICYmIGgueCA8PSBXICYmIGgueSA+PSAwICYmIGgueSA8PSBIICYmIGguZCA+IDAuNSAmJiBoLmQgPCAxMCkpIHRocm93IG5ldyBFcnJvcigiYmFkIGhvbGUgIiArIEpTT04uc3RyaW5naWZ5KGgpKTsKICAgICAgICBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZVBhZC5jcmVhdGUoMTIsICIiLCBoLnggKiBLLCBoLnkgKiBLLCAwLCBbIkVMTElQU0UiLCBoLmQgKiBLLCBoLmQgKiBLXSwgIiIsIFsiUk9VTkQiLCBoLmQgKiBLXSwgMCwgMCwgMCwgZmFsc2UpOwogICAgICB9CiAgICAgIGZvciAoY29uc3QgayBvZiAoQS5rZWVwb3V0cyB8fCBbXSkpIHsKICAgICAgICBpZiAoIShrLngxID49IDAgJiYgay54MiA8PSBXICsgMC4wMDEgJiYgay55MSA+PSAwICYmIGsueTIgPD0gSCArIDAuMDAxICYmIGsueDIgPiBrLngxICYmIGsueTIgPiBrLnkxKSkgdGhyb3cgbmV3IEVycm9yKCJiYWQga2VlcG91dCAiICsgSlNPTi5zdHJpbmdpZnkoaykpOwogICAgICAgIGNvbnN0IHJwID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsiUiIsIGsueDEgKiBLLCBrLnkyICogSywgKGsueDIgLSBrLngxKSAqIEssIChrLnkyIC0gay55MSkgKiBLLCAwLCAwXSk7CiAgICAgICAgY29uc3QgUiA9IEVQQ0JfUHJpbWl0aXZlUmVnaW9uUnVsZVR5cGU7CiAgICAgICAgYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVSZWdpb24uY3JlYXRlKDEyLCBycCwgW1IuTk9fQ09NUE9ORU5UUywgUi5OT19XSVJFUywgUi5OT19QT1VSUywgUi5OT19GSUxMU10sIGsubmFtZSB8fCAia2VlcG91dCIsIDEwLCBmYWxzZSk7CiAgICAgIH0KICAgIH0KICAgIGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuY29tbWl0Q29tbWFuZEdyb3VwKGdpZCk7CiAgfSBjYXRjaCAoZSkgewogICAgY29uc3QgcmIgPSBhd2FpdCBzYWZlKCgpID0+IGVkYS5wY2JfRG9jdW1lbnQucm9sbGJhY2tDb21tYW5kR3JvdXAoZ2lkKSk7CiAgICB0aHJvdyBuZXcgRXJyb3IoQS5vcCArICIgZmFpbGVkIChyb2xsZWQgYmFjazogIiArIEpTT04uc3RyaW5naWZ5KHJiKSArICIpOiAiICsgZSk7CiAgfQogIG91dC5hZnRlciA9IGF3YWl0IHN0YXRlKCk7CiAgaWYgKEEub3AgPT09ICJvdXRsaW5lIikgewogICAgY29uc3QgcGwgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVQb2x5bGluZS5nZXRBbGwoKSkuZmlsdGVyKGlzT3V0bGluZSlbMF07CiAgICBvdXQub3V0bGluZVNvdXJjZSA9IHBsID8gSlNPTi5zdHJpbmdpZnkocGwuZ2V0U3RhdGVfUG9seWdvbigpLmdldFNvdXJjZSgpKSA6IG51bGw7CiAgICBvdXQuaG9sZXMgPSAoYXdhaXQgZnJlZVBhZHMoKSkubWFwKHAgPT4gKHsgeF9tbTogKyhwLmdldFN0YXRlX1goKSAvIEspLnRvRml4ZWQoMyksIHlfbW06ICsocC5nZXRTdGF0ZV9ZKCkgLyBLKS50b0ZpeGVkKDMpLCBob2xlOiBKU09OLnN0cmluZ2lmeShwLmdldFN0YXRlX0hvbGUgJiYgcC5nZXRTdGF0ZV9Ib2xlKCkpLCBwbGF0ZWQ6IHAuZ2V0U3RhdGVfTWV0YWxsaXphdGlvbiAmJiBwLmdldFN0YXRlX01ldGFsbGl6YXRpb24oKSB9KSk7CiAgICBvdXQua2VlcG91dHMgPSAoYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVSZWdpb24uZ2V0QWxsKCkpLm1hcChyID0+ICh7IG5hbWU6IHIuZ2V0U3RhdGVfUmVnaW9uTmFtZSAmJiByLmdldFN0YXRlX1JlZ2lvbk5hbWUoKSwgcnVsZXM6IHIuZ2V0U3RhdGVfUnVsZVR5cGUgJiYgci5nZXRTdGF0ZV9SdWxlVHlwZSgpIH0pKTsKICB9Cn0gZWxzZSBpZiAoQS5vcCA9PT0gImJib3hlcyIpIHsKICAvLyBldmVyeSBwYXJ0OiBkZXNpZ25hdG9yLCBzaWRlLCBjZW50cmUsIHJvdGF0aW9uIGFuZCBib3VuZGluZyBib3ggKG1tLCBzYW1lIGZyYW1lIGFzIG91dGxpbmU6IG9yaWdpbiBsb3dlci1sZWZ0LCBZIHVwKQogIGNvbnN0IEsgPSAzOS4zNzAwNzg3NDsKICBjb25zdCBjb21wcyA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbCgpOwogIG91dC5wYXJ0cyA9IFtdOwogIGZvciAoY29uc3QgYyBvZiBjb21wcykgewogICAgY29uc3QgaWQgPSBjLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CiAgICBjb25zdCBiYiA9IGF3YWl0IHNhZmUoKCkgPT4gZWRhLnBjYl9QcmltaXRpdmUuZ2V0UHJpbWl0aXZlc0JCb3goW2lkXSkpOwogICAgb3V0LnBhcnRzLnB1c2goewogICAgICByZWY6IGMuZ2V0U3RhdGVfRGVzaWduYXRvciAmJiBjLmdldFN0YXRlX0Rlc2lnbmF0b3IoKSwKICAgICAgbGF5ZXI6IGMuZ2V0U3RhdGVfTGF5ZXIgJiYgYy5nZXRTdGF0ZV9MYXllcigpLAogICAgICB4OiBjLmdldFN0YXRlX1goKSAvIEssIHk6IGMuZ2V0U3RhdGVfWSgpIC8gSywgcm90OiBjLmdldFN0YXRlX1JvdGF0aW9uICYmIGMuZ2V0U3RhdGVfUm90YXRpb24oKSwKICAgICAgYmJveDogYmIgJiYgYmIubWluWCAhPT0gdW5kZWZpbmVkID8gW2JiLm1pblggLyBLLCBiYi5taW5ZIC8gSywgYmIubWF4WCAvIEssIGJiLm1heFkgLyBLXSA6IG51bGwsCiAgICB9KTsKICB9Cn0gZWxzZSBpZiAoQS5vcCA9PT0gImF1dG9sYXlvdXRfc3RhcnQiKSB7CiAgb3V0LmJlZm9yZSA9IHsgcGFydHM6IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKSkubGVuZ3RoIH07CiAgY29uc3QgaCA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuc3RhcnRBdXRvTGF5b3V0KCk7CiAgb3V0LmpvYklkID0gaCAmJiBoLmpvYklkOwogIGlmICghb3V0LmpvYklkKSB0aHJvdyBuZXcgRXJyb3IoInN0YXJ0QXV0b0xheW91dCByZXR1cm5lZCBubyBqb2JJZDogIiArIEpTT04uc3RyaW5naWZ5KGgpKTsKfSBlbHNlIGlmIChBLm9wID09PSAiYXV0b2xheW91dF9zdGF0dXMiIHx8IEEub3AgPT09ICJhdXRvbGF5b3V0X2NhbmNlbCIpIHsKICBpZiAoIS9eW0EtWmEtejAtOV8uOi1dezEsODB9JC8udGVzdChTdHJpbmcoQS5qb2JJZCB8fCAiIikpKSB0aHJvdyBuZXcgRXJyb3IoImJhZCBqb2JJZCIpOwogIGlmIChBLm9wID09PSAiYXV0b2xheW91dF9jYW5jZWwiKSBvdXQuY2FuY2VsID0gYXdhaXQgZWRhLnBjYl9Eb2N1bWVudC5jYW5jZWxBdXRvSm9iKEEuam9iSWQpOwogIG91dC5zdGF0dXMgPSBhd2FpdCBlZGEucGNiX0RvY3VtZW50LmdldEF1dG9Kb2JTdGF0dXMoQS5qb2JJZCk7CiAgb3V0LmxvZyA9IGF3YWl0IHNhZmUoYXN5bmMgKCkgPT4geyBjb25zdCBsID0gYXdhaXQgZWRhLnBjYl9Eb2N1bWVudC5nZXRBdXRvSm9iTG9nKEEuam9iSWQpOyByZXR1cm4gSlNPTi5zdHJpbmdpZnkobCkuc2xpY2UoLTYwMCk7IH0pOwp9IGVsc2UgaWYgKEEub3AgPT09ICJpbXBvcnQiKSB7CiAgb3V0LmJlZm9yZSA9IHsgcGFydHM6IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKSkubGVuZ3RoIH07CiAgb3V0LnJlc3VsdCA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuaW1wb3J0Q2hhbmdlcyh1bmRlZmluZWQsIHRydWUpOwogIGF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAyNTAwKSk7CiAgb3V0LmFmdGVyID0geyBwYXJ0czogKGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbCgpKS5sZW5ndGgsIG5ldHM6IChhd2FpdCBlZGEucGNiX05ldC5nZXRBbGxOZXRzTmFtZSgpKS5sZW5ndGggfTsKfSBlbHNlIGlmIChBLm9wID09PSAicGFydHMiKSB7CiAgY29uc3QgY29tcHMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKTsKICBvdXQucGFydHMgPSBbXTsKICBmb3IgKGNvbnN0IGMgb2YgY29tcHMpIHsKICAgIGNvbnN0IGlkID0gYy5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwogICAgY29uc3QgcGlucyA9IGF3YWl0IHNhZmUoKCkgPT4gZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQoaWQpLCBbXSk7CiAgICBvdXQucGFydHMucHVzaCh7CiAgICAgIHJlZjogYy5nZXRTdGF0ZV9EZXNpZ25hdG9yICYmIGMuZ2V0U3RhdGVfRGVzaWduYXRvcigpLAogICAgICB4OiBjLmdldFN0YXRlX1goKSwgeTogYy5nZXRTdGF0ZV9ZKCksIHJvdDogYy5nZXRTdGF0ZV9Sb3RhdGlvbiAmJiBjLmdldFN0YXRlX1JvdGF0aW9uKCksCiAgICAgIGxheWVyOiBjLmdldFN0YXRlX0xheWVyICYmIGMuZ2V0U3RhdGVfTGF5ZXIoKSwKICAgICAgcGluczogcGlucy5tYXAocCA9PiAoeyBudW06IHAuZ2V0U3RhdGVfUGFkTnVtYmVyID8gcC5nZXRTdGF0ZV9QYWROdW1iZXIoKSA6IHAucGFkTnVtYmVyLCBuZXQ6IHAuZ2V0U3RhdGVfTmV0ID8gcC5nZXRTdGF0ZV9OZXQoKSA6IHAubmV0IH0pKSwKICAgIH0pOwogIH0KfSBlbHNlIGlmIChBLm9wID09PSAiZHJjIikgewogIGNvbnN0IHIgPSBhd2FpdCBlZGEucGNiX0RyYy5jaGVjayh0cnVlLCB0cnVlLCB0cnVlKTsKICBvdXQuZHJjID0gcjsKfSBlbHNlIHsKICB0aHJvdyBuZXcgRXJyb3IoInVua25vd24gb3AgIiArIEEub3ApOwp9CnJldHVybiBvdXQ7Cg==
+// pcb_ops.js — Kiro tool (2026-12-17). One PCB operation per call, every op reads back what it did.
+// args = { pcb: pcbUuid, op: "status" | "layers" | "rules" | "import" | "parts" | "drc", copper?: 2|4|6 }
+//   status : read-only summary (parts, nets, copper layers, tracks, vias, outline, ratlines, rule set)
+//   layers : set the number of copper layers (inside a command group; rolled back on error)
+//   rules  : make a named JLCPCB rule set the current one (name = e.g. "JLCPCB Capability(Multiple Layers Board)")
+//   outline / outline_clear : board outline, NPTH holes, keep-out regions (args W, H, holes[{x,y,d}], keepouts[{x1,y1,x2,y2,name}], mm)
+//   bboxes : every part's bounding box in mm (for placement checks)
+//   autolayout_start / autolayout_status / autolayout_cancel : EasyEDA's own auto placement as a cancellable job
+//   import : schematic -> PCB (importChanges, force) and report parts / nets afterwards
+//   parts  : every part { ref, code, name, x, y, rot, layer, pins: [{num, net}] } for netlist parity
+//   drc    : strict DRC, returns the item list
+const A = __CLI__.args;
+const out = { op: A.op };
+async function openPcb(uuid) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(uuid); await eda.pcb_PrimitiveComponent.getAll(); return; }
+    catch (e) { if (i === 39) throw new Error("pcb " + uuid + " did not become active: " + e); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+await openPcb(A.pcb);
+const safe = async (f, d) => { try { return await f(); } catch (e) { return d === undefined ? { error: String(e).slice(0, 200) } : d; } };
+// getStackup() is stale after setTheNumberOfCopperLayers; getAllLayers() layerStatus is the truth (1 = used)
+const copperLayers = async () =>
+  (await eda.pcb_Layer.getAllLayers()).filter(l => /^(Top Layer|Bottom Layer|Inner\d+)$/.test(l.name || "") && l.layerStatus === 1).map(l => l.name);
+
+if (A.op === "status") {
+  out.parts = (await eda.pcb_PrimitiveComponent.getAll()).length;
+  out.nets = (await eda.pcb_Net.getAllNetsName()).length;
+  out.copper = await copperLayers();
+  out.tracks = (await eda.pcb_PrimitiveLine.getAll()).length;
+  out.vias = (await eda.pcb_PrimitiveVia.getAll()).length;
+  out.outline = (await eda.pcb_PrimitivePolyline.getAll()).length;
+  out.ratlines = await safe(async () => (await eda.pcb_Document.getRatlines()).length);
+  out.rules = await safe(() => eda.pcb_Drc.getCurrentRuleConfigurationName());
+  out.dfm = await safe(() => eda.pcb_Dfm.getDfmAvailability());
+} else if (A.op === "layers") {
+  const n = Number(A.copper);
+  if (![2, 4, 6].includes(n)) throw new Error("copper must be 2, 4 or 6");
+  out.before = await copperLayers();
+  const g = await eda.pcb_Document.beginCommandGroup("pcb_ops layers " + n);
+  const gid = g && g.groupId;
+  if (!gid) throw new Error("beginCommandGroup returned no groupId");
+  try {
+    await eda.pcb_Layer.setTheNumberOfCopperLayers(n);
+    await eda.pcb_Document.commitCommandGroup(gid);
+  } catch (e) {
+    const rb = await safe(() => eda.pcb_Document.rollbackCommandGroup(gid));
+    throw new Error("setTheNumberOfCopperLayers failed (group " + gid + " rolled back: " + JSON.stringify(rb) + "): " + e);
+  }
+  out.after = await copperLayers();
+  await new Promise(r => setTimeout(r, 800));
+  out.after = await copperLayers();
+  if (out.after.length !== n) throw new Error("copper layers after = " + out.after.length + ", wanted " + n);
+} else if (A.op === "rules") {
+  const want = String(A.name || "");
+  const all = await eda.pcb_Drc.getAllRuleConfigurations();
+  const hit = all.find(c => c.name === want);
+  if (!hit) throw new Error("rule set not found: " + want + "; have: " + all.map(c => c.name).join(" | "));
+  out.before = await eda.pcb_Drc.getCurrentRuleConfigurationName();
+  out.overwrite = await eda.pcb_Drc.overwriteCurrentRuleConfiguration(hit.config);
+  out.after = await eda.pcb_Drc.getCurrentRuleConfigurationName();
+  // The read-back of the current set is shaped differently from the stored one, so equality cannot be proven here;
+  // the name label also stays unchanged. Treat the rules as applied only after a DRC run shows the expected limits.
+  out.verified = false;
+} else if (A.op === "outline" || A.op === "outline_clear") {
+  // Board outline (layer 11), NPTH mounting holes and keep-out regions. Board coordinates are mm, origin = lower-left corner,
+  // Y up (same as the G4 documents). EasyEDA: unit mil, y up; rectangle polygons are anchored at their top-left corner.
+  const K = 39.37007874;
+  const isOutline = p => p.getState_Layer && p.getState_Layer() === 11;
+  // pads have no parent accessor; the mounting holes this op creates are the only pads with an empty pad number (part pads always have one)
+  const freePads = async () => (await eda.pcb_PrimitivePad.getAll()).filter(p => String(p.getState_PadNumber()) === "");
+  const state = async () => ({
+    outline: (await eda.pcb_PrimitivePolyline.getAll()).filter(isOutline).length,
+    regions: (await eda.pcb_PrimitiveRegion.getAll()).length,
+    freePads: (await freePads()).length,
+  });
+  out.before = await state();
+  const g = await eda.pcb_Document.beginCommandGroup("pcb_ops " + A.op);
+  const gid = g && g.groupId;
+  if (!gid) throw new Error("beginCommandGroup returned no groupId");
+  try {
+    if (A.op === "outline_clear") {
+      const pl = (await eda.pcb_PrimitivePolyline.getAll()).filter(isOutline);
+      if (pl.length) await eda.pcb_PrimitivePolyline.delete(pl.map(p => p.getState_PrimitiveId()));
+      const rg = await eda.pcb_PrimitiveRegion.getAll();
+      if (rg.length) await eda.pcb_PrimitiveRegion.delete(rg.map(p => p.getState_PrimitiveId()));
+      const fp = await freePads();
+      if (fp.length) await eda.pcb_PrimitivePad.delete(fp.map(p => p.getState_PrimitiveId()));
+    } else {
+      if (out.before.outline || out.before.regions || out.before.freePads) throw new Error("outline / regions / free pads already exist; run outline_clear first");
+      const W = Number(A.W), H = Number(A.H);
+      if (!(W > 10 && H > 10 && W < 300 && H < 300)) throw new Error("W, H must be 10–300 mm");
+      // "R", x, y, w, h: (x, y) is the TOP-left corner in the same y-up frame as parts and pads (the rectangle extends downward).
+      // To cover Y 0..H the anchor is y = +H. (First version used -H and put the board at Y -2H..-H; autoLayout's boardOutline showed it.)
+      const poly = eda.pcb_MathPolygon.createPolygon(["R", 0, H * K, W * K, H * K, 0, 0]);
+      const plc = await eda.pcb_PrimitivePolyline.create("", 11, poly, 10, false);
+      const ob = await eda.pcb_Primitive.getPrimitivesBBox([plc.getState_PrimitiveId()]);
+      const got = [ob.minX / K, ob.minY / K, ob.maxX / K, ob.maxY / K];
+      // the outline line has width 10 mil, so allow 0.3 mm around the nominal rectangle
+      if (Math.abs(got[0]) > 0.3 || Math.abs(got[1]) > 0.3 || Math.abs(got[2] - W) > 0.3 || Math.abs(got[3] - H) > 0.3)
+        throw new Error("outline landed at " + JSON.stringify(got.map(v => +v.toFixed(2))) + " mm instead of [0,0," + W + "," + H + "]");
+      out.outlineBBox_mm = got.map(v => +v.toFixed(3));
+      for (const h of (A.holes || [])) {
+        if (!(h.x >= 0 && h.x <= W && h.y >= 0 && h.y <= H && h.d > 0.5 && h.d < 10)) throw new Error("bad hole " + JSON.stringify(h));
+        await eda.pcb_PrimitivePad.create(12, "", h.x * K, h.y * K, 0, ["ELLIPSE", h.d * K, h.d * K], "", ["ROUND", h.d * K], 0, 0, 0, false);
+      }
+      for (const k of (A.keepouts || [])) {
+        if (!(k.x1 >= 0 && k.x2 <= W + 0.001 && k.y1 >= 0 && k.y2 <= H + 0.001 && k.x2 > k.x1 && k.y2 > k.y1)) throw new Error("bad keepout " + JSON.stringify(k));
+        const rp = eda.pcb_MathPolygon.createPolygon(["R", k.x1 * K, k.y2 * K, (k.x2 - k.x1) * K, (k.y2 - k.y1) * K, 0, 0]);
+        const R = EPCB_PrimitiveRegionRuleType;
+        await eda.pcb_PrimitiveRegion.create(12, rp, [R.NO_COMPONENTS, R.NO_WIRES, R.NO_POURS, R.NO_FILLS], k.name || "keepout", 10, false);
+      }
+    }
+    await eda.pcb_Document.commitCommandGroup(gid);
+  } catch (e) {
+    const rb = await safe(() => eda.pcb_Document.rollbackCommandGroup(gid));
+    throw new Error(A.op + " failed (rolled back: " + JSON.stringify(rb) + "): " + e);
+  }
+  out.after = await state();
+  if (A.op === "outline") {
+    const pl = (await eda.pcb_PrimitivePolyline.getAll()).filter(isOutline)[0];
+    out.outlineSource = pl ? JSON.stringify(pl.getState_Polygon().getSource()) : null;
+    out.holes = (await freePads()).map(p => ({ x_mm: +(p.getState_X() / K).toFixed(3), y_mm: +(p.getState_Y() / K).toFixed(3), hole: JSON.stringify(p.getState_Hole && p.getState_Hole()), plated: p.getState_Metallization && p.getState_Metallization() }));
+    out.keepouts = (await eda.pcb_PrimitiveRegion.getAll()).map(r => ({ name: r.getState_RegionName && r.getState_RegionName(), rules: r.getState_RuleType && r.getState_RuleType() }));
+  }
+} else if (A.op === "bboxes") {
+  // every part: designator, side, centre, rotation and bounding box (mm, same frame as outline: origin lower-left, Y up)
+  const K = 39.37007874;
+  const comps = await eda.pcb_PrimitiveComponent.getAll();
+  out.parts = [];
+  for (const c of comps) {
+    const id = c.getState_PrimitiveId();
+    const bb = await safe(() => eda.pcb_Primitive.getPrimitivesBBox([id]));
+    out.parts.push({
+      ref: c.getState_Designator && c.getState_Designator(),
+      layer: c.getState_Layer && c.getState_Layer(),
+      x: c.getState_X() / K, y: c.getState_Y() / K, rot: c.getState_Rotation && c.getState_Rotation(),
+      bbox: bb && bb.minX !== undefined ? [bb.minX / K, bb.minY / K, bb.maxX / K, bb.maxY / K] : null,
+    });
+  }
+} else if (A.op === "autolayout_start") {
+  out.before = { parts: (await eda.pcb_PrimitiveComponent.getAll()).length };
+  const h = await eda.pcb_Document.startAutoLayout();
+  out.jobId = h && h.jobId;
+  if (!out.jobId) throw new Error("startAutoLayout returned no jobId: " + JSON.stringify(h));
+} else if (A.op === "autolayout_status" || A.op === "autolayout_cancel") {
+  if (!/^[A-Za-z0-9_.:-]{1,80}$/.test(String(A.jobId || ""))) throw new Error("bad jobId");
+  if (A.op === "autolayout_cancel") out.cancel = await eda.pcb_Document.cancelAutoJob(A.jobId);
+  out.status = await eda.pcb_Document.getAutoJobStatus(A.jobId);
+  out.log = await safe(async () => { const l = await eda.pcb_Document.getAutoJobLog(A.jobId); return JSON.stringify(l).slice(-600); });
+} else if (A.op === "import") {
+  out.before = { parts: (await eda.pcb_PrimitiveComponent.getAll()).length };
+  out.result = await eda.pcb_Document.importChanges(undefined, true);
+  await new Promise(r => setTimeout(r, 2500));
+  out.after = { parts: (await eda.pcb_PrimitiveComponent.getAll()).length, nets: (await eda.pcb_Net.getAllNetsName()).length };
+} else if (A.op === "parts") {
+  const comps = await eda.pcb_PrimitiveComponent.getAll();
+  out.parts = [];
+  for (const c of comps) {
+    const id = c.getState_PrimitiveId();
+    const pins = await safe(() => eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId(id), []);
+    out.parts.push({
+      ref: c.getState_Designator && c.getState_Designator(),
+      x: c.getState_X(), y: c.getState_Y(), rot: c.getState_Rotation && c.getState_Rotation(),
+      layer: c.getState_Layer && c.getState_Layer(),
+      pins: pins.map(p => ({ num: p.getState_PadNumber ? p.getState_PadNumber() : p.padNumber, net: p.getState_Net ? p.getState_Net() : p.net })),
+    });
+  }
+} else if (A.op === "drc") {
+  const r = await eda.pcb_Drc.check(true, true, true);
+  out.drc = r;
+} else {
+  throw new Error("unknown op " + A.op);
+}
+return out;

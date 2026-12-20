@@ -1,1 +1,15 @@
-IyBUU2NoVGFibGUg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlRBQkxFIiwidGlja2V0IjozNiwiaWQiOiI5YTEyOTlmMTE3NTI3NDJiIn18fHsic3RhcnRYIjotMTgwLCJzdGFydFkiOjEzMCwicm90YXRpb24iOjAsInJvd1NpemVzIjpbMjBdLCJjb2xTaXplcyI6WzgwXSwicm93TG9ja2VkIjpbMF0sImNvbExvY2tlZCI6WzBdLCJ0YWJsZUNlbGwiOlt7ImlkIjoiZGFhY2QyOGI0OTVkNDI5OCIsInpJbmRleCI6MCwibGluZUhlaWdodCI6bnVsbCwidmFsdWUiOiIiLCJyb3dJbmRleCI6MCwicm93U3BhbiI6MSwiY29sdW1uSW5kZXgiOjAsImNvbFNwYW4iOjEsInRvcFN0eWxlIjp7InN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwiZmlsbENvbG9yIjpudWxsfSwicmlnaHRTdHlsZSI6eyJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsInN0cm9rZVdpZHRoIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsImZpbGxDb2xvciI6bnVsbH0sImJvdHRvbVN0eWxlIjp7InN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwiZmlsbENvbG9yIjpudWxsfSwibGVmdFN0eWxlIjp7InN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwiZmlsbENvbG9yIjpudWxsfSwiZm9udFN0eWxlIjp7ImhBbGlnbiI6bnVsbCwidkFsaWduIjpudWxsLCJjb2xvciI6bnVsbCwiZmlsbENvbG9yIjpudWxsLCJmb250RmFtaWx5IjpudWxsLCJmb250U2l6ZSI6bnVsbCwiZm9udFdlaWdodCI6bnVsbCwiaXRhbGljIjpudWxsLCJ1bmRlcmxpbmUiOm51bGwsInN0cmlrZW91dCI6bnVsbH19XSwiekluZGV4IjoyNCwicGFydElkIjoiMSIsImdyb3VwSWQiOiIifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNDSF9QQUdFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSF9QQUdFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvdGFibGUubWQpCgo=
+# TSchTable 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"TABLE","ticket":36,"id":"9a1299f11752742b"}||{"startX":-180,"startY":130,"rotation":0,"rowSizes":[20],"colSizes":[80],"rowLocked":[0],"colLocked":[0],"tableCell":[{"id":"daacd28b495d4298","zIndex":0,"lineHeight":null,"value":"","rowIndex":0,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}}],"zIndex":24,"partId":"1","groupId":""}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/table.md)
+

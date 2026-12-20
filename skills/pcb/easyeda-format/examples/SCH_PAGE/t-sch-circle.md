@@ -1,1 +1,15 @@
-IyBUU2NoQ2lyY2xlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDSVJDTEUiLCJ0aWNrZXQiOjI4LCJpZCI6ImNkYTE1NWY5NDQ4MjI4ZGYifXx8eyJjZW50ZXJYIjotNDAsImNlbnRlclkiOjEwLCJyYWRpdXMiOjEwLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsImZpbGxDb2xvciI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsImZpbGxTdHlsZSI6bnVsbCwiekluZGV4IjoxNSwicGFydElkIjoiMSIsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJ0ZXh0Ijp7IngiOjAsInkiOjAsInJvdGF0aW9uIjo5MCwiY29sb3IiOm51bGwsImZvbnRGYW1pbHkiOm51bGwsImZvbnRTaXplIjpudWxsLCJmb250V2VpZ2h0IjpudWxsLCJpdGFsaWMiOm51bGwsInVuZGVybGluZSI6bnVsbCwiYWxpZ24iOiJMRUZUX01JRERMRSIsInZhbHVlIjoiQ2lyY2xlIiwiZmlsbENvbG9yIjpudWxsLCJ6SW5kZXgiOm51bGwsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJzdHJpa2VvdXQiOm51bGx9fQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNDSF9QQUdFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NDSF9QQUdFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0NIX1BBR0UvY2lyY2xlLm1kKQoK
+# TSchCircle 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CIRCLE","ticket":28,"id":"cda155f9448228df"}||{"centerX":-40,"centerY":10,"radius":10,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"zIndex":15,"partId":"1","groupId":"","locked":false,"text":{"x":0,"y":0,"rotation":90,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_MIDDLE","value":"Circle","fillColor":null,"zIndex":null,"groupId":"","locked":false,"strikeout":null}}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/circle.md)
+

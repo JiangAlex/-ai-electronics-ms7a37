@@ -1,1 +1,25 @@
-Ly8gU3RlcCA2OiBtb3ZlIHBhcnRzIGF3YXkgZnJvbSB0aGUgb3V0bGluZSwgY2xlYXIgcm91dGluZywgcmUtcm91dGUsIERSQywgc2F2ZS4KY29uc3QgcGxhY2UgPSBfX0NMSV9fLmFyZ3MucGxhY2U7ICAgLy8ge2Rlc2lnbmF0b3I6IFt4LCB5XX0gaW4gbWlsLCBjYXJ0ZXNpYW4gKGJvYXJkIHkgZnJvbSAwIHRvIC04MjcpCmNvbnN0IGxvZyA9IFtdOwpjb25zdCBpZHMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGxQcmltaXRpdmVJZCgpOwpmb3IgKGNvbnN0IGlkIG9mIGlkcykgewogIGNvbnN0IGMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXQoaWQpOwogIGNvbnN0IGQgPSBjLmdldFN0YXRlX0Rlc2lnbmF0b3IoKTsKICBpZiAocGxhY2VbZF0pIHsKICAgIHRyeSB7IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQ29tcG9uZW50Lm1vZGlmeShpZCwgeyB4OiBwbGFjZVtkXVswXSwgeTogcGxhY2VbZF1bMV0gfSk7IGxvZy5wdXNoKHsgW2RdOiAibW92ZWQiIH0pOyB9CiAgICBjYXRjaCAoZSkgeyBsb2cucHVzaCh7IFtkXTogU3RyaW5nKGUpIH0pOyB9CiAgfQp9CnRyeSB7IGxvZy5wdXNoKHsgY2xlYXJSb3V0aW5nOiBhd2FpdCBlZGEucGNiX0RvY3VtZW50LmNsZWFyUm91dGluZygpIH0pOyB9IGNhdGNoIChlKSB7IGxvZy5wdXNoKHsgY2xlYXJSb3V0aW5nOiBTdHJpbmcoZSkgfSk7IH0KdHJ5IHsgY29uc3QgciA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuYXV0b1JvdXRpbmcoKTsgbG9nLnB1c2goeyBhdXRvUm91dGluZzogSlNPTi5zdHJpbmdpZnkocikgfSk7IH0KY2F0Y2ggKGUpIHsgbG9nLnB1c2goeyBhdXRvUm91dGluZzogU3RyaW5nKGUpIH0pOyB9CmNvbnN0IGxpbmVzID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVMaW5lLmdldEFsbFByaW1pdGl2ZUlkKCk7CmNvbnN0IHJhdHMgPSBhd2FpdCBlZGEucGNiX0RvY3VtZW50LmdldFJhdGxpbmVzKCk7CmxvZy5wdXNoKHsgdHJhY2tzOiBsaW5lcy5sZW5ndGgsIHJhdGxpbmVzOiByYXRzICYmIHJhdHMudG90YWwsIHJhdE5ldHM6IHJhdHMgJiYgKHJhdHMuaXRlbXMgfHwgW10pLm1hcChyID0+IHIubmV0KSB9KTsKbG9nLnB1c2goeyBkcmNQYXNzOiBhd2FpdCBlZGEucGNiX0RyYy5jaGVjayhmYWxzZSwgZmFsc2UsIGZhbHNlKSB9KTsKY29uc3QgZGV0YWlsID0gYXdhaXQgZWRhLnBjYl9EcmMuY2hlY2soZmFsc2UsIGZhbHNlLCB0cnVlKTsKY29uc3Qgc3VtbWFyeSA9IFtdOwpmb3IgKGNvbnN0IGNhdCBvZiBkZXRhaWwgfHwgW10pIGZvciAoY29uc3Qgc3ViIG9mIGNhdC5saXN0IHx8IFtdKSBzdW1tYXJ5LnB1c2goYCR7Y2F0Lm5hbWV9IC8gJHtzdWIubmFtZX06ICR7c3ViLmNvdW50ID8/IChzdWIubGlzdCB8fCBbXSkubGVuZ3RofWApOwpsb2cucHVzaCh7IGRyY1N1bW1hcnk6IHN1bW1hcnkgfSk7CmxvZy5wdXNoKHsgc2F2ZWQ6IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuc2F2ZSgpIH0pOwpyZXR1cm4gbG9nOwo=
+// Step 6: move parts away from the outline, clear routing, re-route, DRC, save.
+const place = __CLI__.args.place;   // {designator: [x, y]} in mil, cartesian (board y from 0 to -827)
+const log = [];
+const ids = await eda.pcb_PrimitiveComponent.getAllPrimitiveId();
+for (const id of ids) {
+  const c = await eda.pcb_PrimitiveComponent.get(id);
+  const d = c.getState_Designator();
+  if (place[d]) {
+    try { await eda.pcb_PrimitiveComponent.modify(id, { x: place[d][0], y: place[d][1] }); log.push({ [d]: "moved" }); }
+    catch (e) { log.push({ [d]: String(e) }); }
+  }
+}
+try { log.push({ clearRouting: await eda.pcb_Document.clearRouting() }); } catch (e) { log.push({ clearRouting: String(e) }); }
+try { const r = await eda.pcb_Document.autoRouting(); log.push({ autoRouting: JSON.stringify(r) }); }
+catch (e) { log.push({ autoRouting: String(e) }); }
+const lines = await eda.pcb_PrimitiveLine.getAllPrimitiveId();
+const rats = await eda.pcb_Document.getRatlines();
+log.push({ tracks: lines.length, ratlines: rats && rats.total, ratNets: rats && (rats.items || []).map(r => r.net) });
+log.push({ drcPass: await eda.pcb_Drc.check(false, false, false) });
+const detail = await eda.pcb_Drc.check(false, false, true);
+const summary = [];
+for (const cat of detail || []) for (const sub of cat.list || []) summary.push(`${cat.name} / ${sub.name}: ${sub.count ?? (sub.list || []).length}`);
+log.push({ drcSummary: summary });
+log.push({ saved: await eda.pcb_Document.save() });
+return log;

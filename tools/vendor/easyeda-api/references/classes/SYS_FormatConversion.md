@@ -1,1 +1,349 @@
-IyBTWVNcX0Zvcm1hdENvbnZlcnNpb24gY2xhc3MKClN5c3RlbSAvIGZvcm1hdCBjb252ZXJzaW9uIChDaGFtZWxlb24pIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0Zvcm1hdENvbnZlcnNpb24KYGBgCgojIyBSZW1hcmtzCgpQZXJmb3JtIGNyb3NzIGZpbGUgZm9ybWF0IGNvbnZlcnNpb24gd2l0aCBvdGhlciBib2FyZC1sZXZlbCBFREEgc29mdHdhcmUKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb252ZXJ0QWx0aXVtRGVzaWduZXJMaWJyYXJpZXNUb0Vhc3lFREFNdWx0aUZpbGVzKGZpbGUpXSguL1NZU19Gb3JtYXRDb252ZXJzaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBDb252ZXJ0IEFsdGl1bSBEZXNpZ25lciBsaWJyYXJpZXMgdG8gbXVsdGlwbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGVzIChvbmUgZmlsZSBwZXIgZGV2aWNlKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbnZlcnRBbHRpdW1EZXNpZ25lckxpYnJhcmllc1RvRWFzeUVEQVNpbmdsZUZpbGUoZmlsZSldKC4vU1lTX0Zvcm1hdENvbnZlcnNpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENvbnZlcnQgQWx0aXVtIERlc2lnbmVyIGxpYnJhcmllcyB0byBhIHNpbmdsZSBFYXN5RURBIGxpYnJhcnkgZmlsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcyhmaWxlKV0oLi9TWVNfRm9ybWF0Q29udmVyc2lvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ29udmVydCBUL0RJU0EgNDAwMSBsaWJyYXJpZXMgdG8gbXVsdGlwbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGVzIChvbmUgZmlsZSBwZXIgZGV2aWNlKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBU2luZ2xlRmlsZShmaWxlKV0oLi9TWVNfRm9ybWF0Q29udmVyc2lvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQ29udmVydCBUL0RJU0EgNDAwMSBsaWJyYXJpZXMgdG8gYSBzaW5nbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNvbnZlcnRhbHRpdW1kZXNpZ25lcmxpYnJhcmllc3RvZWFzeWVkYW11bHRpZmlsZXMKCiMgU1lTXF9Gb3JtYXRDb252ZXJzaW9uLmNvbnZlcnRBbHRpdW1EZXNpZ25lckxpYnJhcmllc1RvRWFzeUVEQU11bHRpRmlsZXMoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNvbnZlcnQgQWx0aXVtIERlc2lnbmVyIGxpYnJhcmllcyB0byBtdWx0aXBsZSBFYXN5RURBIGxpYnJhcnkgZmlsZXMgKG9uZSBmaWxlIHBlciBkZXZpY2UpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY29udmVydEFsdGl1bURlc2lnbmVyTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcygKCWZpbGU6IEZpbGUgfCBBcnJheTxGaWxlPiwKKTogUHJvbWlzZTxBcnJheTxGaWxlPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmZpbGUKCjwvdGQ+PHRkPgoKRmlsZSBcfCBBcnJheSZsdDtGaWxlJmd0OwoKPC90ZD48dGQ+CgpBbHRpdW0gRGVzaWduZXIgbGlicmFyeSBmaWxlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7RmlsZSZndDsmZ3Q7CgpNdWx0aXBsZSBFYXN5RURBIGxpYnJhcnkgZmlsZXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YeG5aSHIEFsdGl1bSBEZXNpZ25lciDlupPmlofku7bvvIjnnJ/lrp7lnLrmma/nlKggc3lzX0ZpbGVTeXN0ZW0ub3BlblJlYWRGaWxlRGlhbG9nCi8vIOmAieWPlueUqOaIt+aWh+S7tu+8jOatpOWkhOebtOaOpeaehOmAoCBGaWxlIOWvueixoea8lOekuuiwg+eUqO+8iQpjb25zdCBzY2hMaWIgPSBuZXcgRmlsZShbJ+WNoOS9jeWGheWuue+8jOecn+WunuWcuuaZr+S4uiAuU2NoTGliIOaWh+S7tuWGheWuuSddLCAn5ZiJ56uL5Yib56S65L6LX+WFg+S7tuW6ky5TY2hMaWInKTsKY29uc3QgcGNiTGliID0gbmV3IEZpbGUoWyfljaDkvY3lhoXlrrnvvIznnJ/lrp7lnLrmma/kuLogLlBjYkxpYiDmlofku7blhoXlrrknXSwgJ+WYieeri+WIm+ekuuS+i1/lsIHoo4XlupMuUGNiTGliJyk7CgovLyAyLiDovazmjaLkuLrlpJrkuKrlmInnq4vliJvlupPmlofku7bvvIjmr4/kuKrlmajku7bkuIDkuKrmlofku7bvvIkKY29uc3QgbGliRmlsZXMgPSBhd2FpdCBlZGEuc3lzX0Zvcm1hdENvbnZlcnNpb24uY29udmVydEFsdGl1bURlc2lnbmVyTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcyhbc2NoTGliLCBwY2JMaWJdKTsKCi8vIDMuIOi+k+WHuui9rOaNouW+l+WIsOeahOW6k+aWh+S7tuWIl+ihqApjb25zb2xlLmxvZygn6L2s5o2i5b6X5Yiw5bqT5paH5Lu25pWw77yaJywgbGliRmlsZXMubGVuZ3RoKTsKbGliRmlsZXMuZm9yRWFjaCgoZmlsZSwgaW5kZXgpID0+IHsKCWNvbnNvbGUubG9nKGDnrKwgJHtpbmRleCArIDF9IOS4quaWh+S7tu+8mmAsIGZpbGUubmFtZSk7Cn0pOwpgYGAKCiMjIyBjb252ZXJ0YWx0aXVtZGVzaWduZXJsaWJyYXJpZXN0b2Vhc3llZGFzaW5nbGVmaWxlCgojIFNZU1xfRm9ybWF0Q29udmVyc2lvbi5jb252ZXJ0QWx0aXVtRGVzaWduZXJMaWJyYXJpZXNUb0Vhc3lFREFTaW5nbGVGaWxlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDb252ZXJ0IEFsdGl1bSBEZXNpZ25lciBsaWJyYXJpZXMgdG8gYSBzaW5nbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjb252ZXJ0QWx0aXVtRGVzaWduZXJMaWJyYXJpZXNUb0Vhc3lFREFTaW5nbGVGaWxlKAoJZmlsZTogRmlsZSB8IEFycmF5PEZpbGU+LAopOiBQcm9taXNlPEZpbGUgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpmaWxlCgo8L3RkPjx0ZD4KCkZpbGUgXHwgQXJyYXkmbHQ7RmlsZSZndDsKCjwvdGQ+PHRkPgoKQWx0aXVtIERlc2lnbmVyIGxpYnJhcnkgZmlsZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0ZpbGUgXHwgdW5kZWZpbmVkJmd0OwoKRWFzeUVEQSBsaWJyYXJ5IGZpbGUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5YeG5aSHIEFsdGl1bSBEZXNpZ25lciDlupPmlofku7bvvIjnnJ/lrp7lnLrmma/nlKggc3lzX0ZpbGVTeXN0ZW0ub3BlblJlYWRGaWxlRGlhbG9nCi8vIOmAieWPlueUqOaIt+aWh+S7tu+8jOatpOWkhOebtOaOpeaehOmAoCBGaWxlIOWvueixoea8lOekuuiwg+eUqO+8iQpjb25zdCBzY2hMaWIgPSBuZXcgRmlsZShbJ+WNoOS9jeWGheWuue+8jOecn+WunuWcuuaZr+S4uiAuU2NoTGliIOaWh+S7tuWGheWuuSddLCAn5ZiJ56uL5Yib56S65L6LX+WFg+S7tuW6ky5TY2hMaWInKTsKCi8vIDIuIOi9rOaNouS4uuWNleS4quWYieeri+WIm+W6k+aWh+S7tgpjb25zdCBlYXN5ZWRhTGliID0gYXdhaXQgZWRhLnN5c19Gb3JtYXRDb252ZXJzaW9uLmNvbnZlcnRBbHRpdW1EZXNpZ25lckxpYnJhcmllc1RvRWFzeUVEQVNpbmdsZUZpbGUoc2NoTGliKTsKCi8vIDMuIOi+k+WHuui9rOaNouW+l+WIsOeahOW6k+aWh+S7tuS/oeaBrwpjb25zb2xlLmxvZygn5bqT5paH5Lu25ZCN77yaJywgZWFzeWVkYUxpYi5uYW1lKTsKY29uc29sZS5sb2coJ+aWh+S7tuWkp+Wwj++8micsIGVhc3llZGFMaWIuc2l6ZSwgJ+Wtl+iKgicpOwpgYGAKCiMjIyBjb252ZXJ0ZGlzYWxpYnJhcmllc3RvZWFzeWVkYW11bHRpZmlsZXMKCiMgU1lTXF9Gb3JtYXRDb252ZXJzaW9uLmNvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ29udmVydCBUL0RJU0EgNDAwMSBsaWJyYXJpZXMgdG8gbXVsdGlwbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGVzIChvbmUgZmlsZSBwZXIgZGV2aWNlKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcyhmaWxlOiBGaWxlIHwgQXJyYXk8RmlsZT4pOiBQcm9taXNlPEFycmF5PEZpbGU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKZmlsZQoKPC90ZD48dGQ+CgpGaWxlIFx8IEFycmF5Jmx0O0ZpbGUmZ3Q7Cgo8L3RkPjx0ZD4KClQvRElTQSA0MDAxIGxpYnJhcnkgZmlsZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O0ZpbGUmZ3Q7Jmd0OwoKTXVsdGlwbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGVzCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWHhuWkhyBUL0RJU0EgNDAwMSDlupPmlofku7bvvIjnnJ/lrp7lnLrmma/nlKggc3lzX0ZpbGVTeXN0ZW0ub3BlblJlYWRGaWxlRGlhbG9nCi8vIOmAieWPlueUqOaIt+aWh+S7tu+8jOatpOWkhOebtOaOpeaehOmAoCBGaWxlIOWvueixoea8lOekuuiwg+eUqO+8iQpjb25zdCBkaXNhTGliID0gbmV3IEZpbGUoWyfljaDkvY3lhoXlrrnvvIznnJ/lrp7lnLrmma/kuLogVC9ESVNBIDQwMDEg5bqT5paH5Lu25YaF5a65J10sICflmInnq4vliJvnpLrkvotf5pen54mI5Zmo5Lu25bqTLmxpYicpOwoKLy8gMi4g6L2s5o2i5Li65aSa5Liq5ZiJ56uL5Yib5bqT5paH5Lu277yI5q+P5Liq5Zmo5Lu25LiA5Liq5paH5Lu277yJCmNvbnN0IGxpYkZpbGVzID0gYXdhaXQgZWRhLnN5c19Gb3JtYXRDb252ZXJzaW9uLmNvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBTXVsdGlGaWxlcyhkaXNhTGliKTsKCi8vIDMuIOi+k+WHuui9rOaNouW+l+WIsOeahOW6k+aWh+S7tuWIl+ihqO+8iOepuuaVsOe7hOihqOekuuayoeacieWPr+i9rOaNoueahOWZqOS7tu+8iQpjb25zb2xlLmxvZygn6L2s5o2i5b6X5Yiw5bqT5paH5Lu25pWw77yaJywgbGliRmlsZXMubGVuZ3RoKTsKbGliRmlsZXMuZm9yRWFjaCgoZmlsZSwgaW5kZXgpID0+IHsKCWNvbnNvbGUubG9nKGDnrKwgJHtpbmRleCArIDF9IOS4quaWh+S7tu+8mmAsIGZpbGUubmFtZSk7Cn0pOwpgYGAKCiMjIyBjb252ZXJ0ZGlzYWxpYnJhcmllc3RvZWFzeWVkYXNpbmdsZWZpbGUKCiMgU1lTXF9Gb3JtYXRDb252ZXJzaW9uLmNvbnZlcnREaXNhTGlicmFyaWVzVG9FYXN5RURBU2luZ2xlRmlsZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ29udmVydCBUL0RJU0EgNDAwMSBsaWJyYXJpZXMgdG8gYSBzaW5nbGUgRWFzeUVEQSBsaWJyYXJ5IGZpbGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjb252ZXJ0RGlzYUxpYnJhcmllc1RvRWFzeUVEQVNpbmdsZUZpbGUoCglmaWxlOiBGaWxlIHwgQXJyYXk8RmlsZT4sCik6IFByb21pc2U8RmlsZSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmZpbGUKCjwvdGQ+PHRkPgoKRmlsZSBcfCBBcnJheSZsdDtGaWxlJmd0OwoKPC90ZD48dGQ+CgpUL0RJU0EgNDAwMSBsaWJyYXJ5IGZpbGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtGaWxlIFx8IHVuZGVmaW5lZCZndDsKCkVhc3lFREEgbGlicmFyeSBmaWxlCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWHhuWkhyBUL0RJU0EgNDAwMSDlupPmlofku7bvvIjnnJ/lrp7lnLrmma/nlKggc3lzX0ZpbGVTeXN0ZW0ub3BlblJlYWRGaWxlRGlhbG9nCi8vIOmAieWPlueUqOaIt+aWh+S7tu+8jOatpOWkhOebtOaOpeaehOmAoCBGaWxlIOWvueixoea8lOekuuiwg+eUqO+8iQpjb25zdCBkaXNhTGliID0gbmV3IEZpbGUoWyfljaDkvY3lhoXlrrnvvIznnJ/lrp7lnLrmma/kuLogVC9ESVNBIDQwMDEg5bqT5paH5Lu25YaF5a65J10sICflmInnq4vliJvnpLrkvotf5pen54mI5Zmo5Lu25bqTLmxpYicpOwoKLy8gMi4g6L2s5o2i5Li65Y2V5Liq5ZiJ56uL5Yib5bqT5paH5Lu2CmNvbnN0IGVhc3llZGFMaWIgPSBhd2FpdCBlZGEuc3lzX0Zvcm1hdENvbnZlcnNpb24uY29udmVydERpc2FMaWJyYXJpZXNUb0Vhc3lFREFTaW5nbGVGaWxlKGRpc2FMaWIpOwoKLy8gMy4g6L6T5Ye66L2s5o2i5b6X5Yiw55qE5bqT5paH5Lu25L+h5oGvCmNvbnNvbGUubG9nKCflupPmlofku7blkI3vvJonLCBlYXN5ZWRhTGliLm5hbWUpOwpjb25zb2xlLmxvZygn5paH5Lu25aSn5bCP77yaJywgZWFzeWVkYUxpYi5zaXplLCAn5a2X6IqCJyk7CmBgYAo=
+# SYS\_FormatConversion class
+
+System / format conversion (Chameleon) class
+
+## Signature
+
+```typescript
+class SYS_FormatConversion
+```
+
+## Remarks
+
+Perform cross file format conversion with other board-level EDA software
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[convertAltiumDesignerLibrariesToEasyEDAMultiFiles(file)](./SYS_FormatConversion.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Convert Altium Designer libraries to multiple EasyEDA library files (one file per device)
+
+</td></tr>
+<tr><td>
+
+[convertAltiumDesignerLibrariesToEasyEDASingleFile(file)](./SYS_FormatConversion.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Convert Altium Designer libraries to a single EasyEDA library file
+
+</td></tr>
+<tr><td>
+
+[convertDisaLibrariesToEasyEDAMultiFiles(file)](./SYS_FormatConversion.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Convert T/DISA 4001 libraries to multiple EasyEDA library files (one file per device)
+
+</td></tr>
+<tr><td>
+
+[convertDisaLibrariesToEasyEDASingleFile(file)](./SYS_FormatConversion.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Convert T/DISA 4001 libraries to a single EasyEDA library file
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### convertaltiumdesignerlibrariestoeasyedamultifiles
+
+# SYS\_FormatConversion.convertAltiumDesignerLibrariesToEasyEDAMultiFiles() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Convert Altium Designer libraries to multiple EasyEDA library files (one file per device)
+
+## Signature
+
+```typescript
+function convertAltiumDesignerLibrariesToEasyEDAMultiFiles(
+	file: File | Array<File>,
+): Promise<Array<File>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+File \| Array&lt;File&gt;
+
+</td><td>
+
+Altium Designer library file
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;File&gt;&gt;
+
+Multiple EasyEDA library files
+
+## Example
+
+```javascript
+// 1. 准备 Altium Designer 库文件（真实场景用 sys_FileSystem.openReadFileDialog
+// 选取用户文件，此处直接构造 File 对象演示调用）
+const schLib = new File(['占位内容，真实场景为 .SchLib 文件内容'], '嘉立创示例_元件库.SchLib');
+const pcbLib = new File(['占位内容，真实场景为 .PcbLib 文件内容'], '嘉立创示例_封装库.PcbLib');
+
+// 2. 转换为多个嘉立创库文件（每个器件一个文件）
+const libFiles = await eda.sys_FormatConversion.convertAltiumDesignerLibrariesToEasyEDAMultiFiles([schLib, pcbLib]);
+
+// 3. 输出转换得到的库文件列表
+console.log('转换得到库文件数：', libFiles.length);
+libFiles.forEach((file, index) => {
+	console.log(`第 ${index + 1} 个文件：`, file.name);
+});
+```
+
+### convertaltiumdesignerlibrariestoeasyedasinglefile
+
+# SYS\_FormatConversion.convertAltiumDesignerLibrariesToEasyEDASingleFile() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Convert Altium Designer libraries to a single EasyEDA library file
+
+## Signature
+
+```typescript
+function convertAltiumDesignerLibrariesToEasyEDASingleFile(
+	file: File | Array<File>,
+): Promise<File | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+File \| Array&lt;File&gt;
+
+</td><td>
+
+Altium Designer library file
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;File \| undefined&gt;
+
+EasyEDA library file
+
+## Example
+
+```javascript
+// 1. 准备 Altium Designer 库文件（真实场景用 sys_FileSystem.openReadFileDialog
+// 选取用户文件，此处直接构造 File 对象演示调用）
+const schLib = new File(['占位内容，真实场景为 .SchLib 文件内容'], '嘉立创示例_元件库.SchLib');
+
+// 2. 转换为单个嘉立创库文件
+const easyedaLib = await eda.sys_FormatConversion.convertAltiumDesignerLibrariesToEasyEDASingleFile(schLib);
+
+// 3. 输出转换得到的库文件信息
+console.log('库文件名：', easyedaLib.name);
+console.log('文件大小：', easyedaLib.size, '字节');
+```
+
+### convertdisalibrariestoeasyedamultifiles
+
+# SYS\_FormatConversion.convertDisaLibrariesToEasyEDAMultiFiles() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Convert T/DISA 4001 libraries to multiple EasyEDA library files (one file per device)
+
+## Signature
+
+```typescript
+function convertDisaLibrariesToEasyEDAMultiFiles(file: File | Array<File>): Promise<Array<File>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+File \| Array&lt;File&gt;
+
+</td><td>
+
+T/DISA 4001 library file
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;File&gt;&gt;
+
+Multiple EasyEDA library files
+
+## Example
+
+```javascript
+// 1. 准备 T/DISA 4001 库文件（真实场景用 sys_FileSystem.openReadFileDialog
+// 选取用户文件，此处直接构造 File 对象演示调用）
+const disaLib = new File(['占位内容，真实场景为 T/DISA 4001 库文件内容'], '嘉立创示例_旧版器件库.lib');
+
+// 2. 转换为多个嘉立创库文件（每个器件一个文件）
+const libFiles = await eda.sys_FormatConversion.convertDisaLibrariesToEasyEDAMultiFiles(disaLib);
+
+// 3. 输出转换得到的库文件列表（空数组表示没有可转换的器件）
+console.log('转换得到库文件数：', libFiles.length);
+libFiles.forEach((file, index) => {
+	console.log(`第 ${index + 1} 个文件：`, file.name);
+});
+```
+
+### convertdisalibrariestoeasyedasinglefile
+
+# SYS\_FormatConversion.convertDisaLibrariesToEasyEDASingleFile() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Convert T/DISA 4001 libraries to a single EasyEDA library file
+
+## Signature
+
+```typescript
+function convertDisaLibrariesToEasyEDASingleFile(
+	file: File | Array<File>,
+): Promise<File | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+file
+
+</td><td>
+
+File \| Array&lt;File&gt;
+
+</td><td>
+
+T/DISA 4001 library file
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;File \| undefined&gt;
+
+EasyEDA library file
+
+## Example
+
+```javascript
+// 1. 准备 T/DISA 4001 库文件（真实场景用 sys_FileSystem.openReadFileDialog
+// 选取用户文件，此处直接构造 File 对象演示调用）
+const disaLib = new File(['占位内容，真实场景为 T/DISA 4001 库文件内容'], '嘉立创示例_旧版器件库.lib');
+
+// 2. 转换为单个嘉立创库文件
+const easyedaLib = await eda.sys_FormatConversion.convertDisaLibrariesToEasyEDASingleFile(disaLib);
+
+// 3. 输出转换得到的库文件信息
+console.log('库文件名：', easyedaLib.name);
+console.log('文件大小：', easyedaLib.size, '字节');
+```

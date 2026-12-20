@@ -1,1 +1,13 @@
-IyBQTkxcX01hbnVmYWN0dXJlRGF0YSBjbGFzcwoK6Z2i5p2/IC8g5Yi26YCg5pWw5o2u57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUE5MX01hbnVmYWN0dXJlRGF0YQpgYGAKCiMjIFJlbWFya3MKCumdouadv+WItumAoOaVsOaNruS4juWvvOWHuuiDveWKm++8jOimhuebliBTVkcgLyBQREYg5a+85Ye65ZKM5LiL5Y2V55Sf5Lqn5paH5Lu255Sf5oiQ77yb55Sf5Lqn5paH5Lu25Li65Yqg5a+G5YyF77yM5YW35L2T5qC85byP55Sx5pyN5Yqh56uvIC8g55Sf5Lqn6ZO+6Lev57qm5a6a
+# PNL\_ManufactureData class
+
+面板 / 制造数据类
+
+## Signature
+
+```typescript
+class PNL_ManufactureData
+```
+
+## Remarks
+
+面板制造数据与导出能力，覆盖 SVG / PDF 导出和下单生产文件生成；生产文件为加密包，具体格式由服务端 / 生产链路约定

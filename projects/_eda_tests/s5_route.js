@@ -1,1 +1,21 @@
-Ly8gU3RlcCA1OiBhdXRvLXJvdXRlLCBEUkMsIHJhdGxpbmUgLyB0cmFjayBjb3VudHMsIHNhdmUuCmNvbnN0IGxvZyA9IFtdOwpjb25zdCBjb3VudCA9IGFzeW5jICgpID0+IHsKICBsZXQgbGluZXMgPSBbXSwgcmF0cyA9IG51bGw7CiAgdHJ5IHsgbGluZXMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUxpbmUuZ2V0QWxsUHJpbWl0aXZlSWQoKTsgfSBjYXRjaCAoZSkgeyBsb2cucHVzaCh7IGxpbmVzOiBTdHJpbmcoZSkgfSk7IH0KICB0cnkgeyBjb25zdCByID0gYXdhaXQgZWRhLnBjYl9Eb2N1bWVudC5nZXRSYXRsaW5lcygpOyByYXRzID0gQXJyYXkuaXNBcnJheShyKSA/IHIubGVuZ3RoIDogcjsgfSBjYXRjaCAoZSkgeyByYXRzID0gU3RyaW5nKGUpOyB9CiAgcmV0dXJuIHsgdHJhY2tzOiAobGluZXMgfHwgW10pLmxlbmd0aCwgcmF0bGluZXM6IHJhdHMgfTsKfTsKbG9nLnB1c2goeyBiZWZvcmU6IGF3YWl0IGNvdW50KCkgfSk7CnRyeSB7CiAgY29uc3QgciA9IGF3YWl0IGVkYS5wY2JfRG9jdW1lbnQuYXV0b1JvdXRpbmcoKTsKICBsb2cucHVzaCh7IGF1dG9Sb3V0aW5nOiBKU09OLnN0cmluZ2lmeShyKS5zbGljZSgwLCA2MDApIH0pOwp9IGNhdGNoIChlKSB7IGxvZy5wdXNoKHsgYXV0b1JvdXRpbmc6IFN0cmluZyhlKSB9KTsgfQpsb2cucHVzaCh7IGFmdGVyOiBhd2FpdCBjb3VudCgpIH0pOwp0cnkgeyBsb2cucHVzaCh7IGRyY1Bhc3M6IGF3YWl0IGVkYS5wY2JfRHJjLmNoZWNrKGZhbHNlLCBmYWxzZSwgZmFsc2UpIH0pOyB9IGNhdGNoIChlKSB7IGxvZy5wdXNoKHsgZHJjOiBTdHJpbmcoZSkgfSk7IH0KdHJ5IHsKICBjb25zdCBkZXRhaWwgPSBhd2FpdCBlZGEucGNiX0RyYy5jaGVjayhmYWxzZSwgZmFsc2UsIHRydWUpOwogIGxvZy5wdXNoKHsgZHJjRGV0YWlsOiBKU09OLnN0cmluZ2lmeShkZXRhaWwpLnNsaWNlKDAsIDEyMDApIH0pOwp9IGNhdGNoIChlKSB7IGxvZy5wdXNoKHsgZHJjRGV0YWlsOiBTdHJpbmcoZSkgfSk7IH0KdHJ5IHsgbG9nLnB1c2goeyBzYXZlZDogYXdhaXQgZWRhLnBjYl9Eb2N1bWVudC5zYXZlKCkgfSk7IH0gY2F0Y2ggKGUpIHsgbG9nLnB1c2goeyBzYXZlOiBTdHJpbmcoZSkgfSk7IH0KcmV0dXJuIGxvZzsK
+// Step 5: auto-route, DRC, ratline / track counts, save.
+const log = [];
+const count = async () => {
+  let lines = [], rats = null;
+  try { lines = await eda.pcb_PrimitiveLine.getAllPrimitiveId(); } catch (e) { log.push({ lines: String(e) }); }
+  try { const r = await eda.pcb_Document.getRatlines(); rats = Array.isArray(r) ? r.length : r; } catch (e) { rats = String(e); }
+  return { tracks: (lines || []).length, ratlines: rats };
+};
+log.push({ before: await count() });
+try {
+  const r = await eda.pcb_Document.autoRouting();
+  log.push({ autoRouting: JSON.stringify(r).slice(0, 600) });
+} catch (e) { log.push({ autoRouting: String(e) }); }
+log.push({ after: await count() });
+try { log.push({ drcPass: await eda.pcb_Drc.check(false, false, false) }); } catch (e) { log.push({ drc: String(e) }); }
+try {
+  const detail = await eda.pcb_Drc.check(false, false, true);
+  log.push({ drcDetail: JSON.stringify(detail).slice(0, 1200) });
+} catch (e) { log.push({ drcDetail: String(e) }); }
+try { log.push({ saved: await eda.pcb_Document.save() }); } catch (e) { log.push({ save: String(e) }); }
+return log;

@@ -1,1 +1,152 @@
-IyBJUE5MXF9Nb3VzZUV2ZW50UGF5bG9hZCBpbnRlcmZhY2UKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6byg5qCH5LqL5Lu25pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfTW91c2VFdmVudFBheWxvYWQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZUlkP10oLi9JUE5MX01vdXNlRXZlbnRQYXlsb2FkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIF8oT3B0aW9uYWwpXyDlkb3kuK3nmoTlm77lhYMgSUTvvIzpvKDmoIfkuI3lnKjku7vkvZXlm77lhYPkuIrml7bkuLogYHVuZGVmaW5lZGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVUeXBlP10oLi9JUE5MX01vdXNlRXZlbnRQYXlsb2FkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9QcmltaXRpdmVUeXBlXSguLi9lbnVtcy9FUE5MX1ByaW1pdGl2ZVR5cGUubWQpCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiogXyhPcHRpb25hbClfIOWRveS4reWbvuWFg+eahOexu+Wei++8jOacquWRveS4reaXtuS4uiBgdW5kZWZpbmVkYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSVBOTF9Nb3VzZUV2ZW50UGF5bG9hZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDpvKDmoIfnlLvluIPlnZDmoIcgWO+8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JUE5MX01vdXNlRXZlbnRQYXlsb2FkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOm8oOagh+eUu+W4g+WdkOaghyBZ77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBOTFxfTW91c2VFdmVudFBheWxvYWQucHJpbWl0aXZlSWQgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5ZG95Lit55qE5Zu+5YWDIElE77yM6byg5qCH5LiN5Zyo5Lu75L2V5Zu+5YWD5LiK5pe25Li6IGB1bmRlZmluZWRgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZXR5cGUKCiMgSVBOTFxfTW91c2VFdmVudFBheWxvYWQucHJpbWl0aXZlVHlwZSBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlkb3kuK3lm77lhYPnmoTnsbvlnovvvIzmnKrlkb3kuK3ml7bkuLogYHVuZGVmaW5lZGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVUeXBlPzogRVBOTF9QcmltaXRpdmVUeXBlOwpgYGAKCiMjIyB4CgojIElQTkxcX01vdXNlRXZlbnRQYXlsb2FkLnggcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6byg5qCH55S75biD5Z2Q5qCHIFjvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUE5MXF9Nb3VzZUV2ZW50UGF5bG9hZC55IHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCum8oOagh+eUu+W4g+WdkOaghyBZ77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# IPNL\_MouseEventPayload interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+鼠标事件数据
+
+## Signature
+
+```typescript
+interface IPNL_MouseEventPayload
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId?](./IPNL_MouseEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 命中的图元 ID，鼠标不在任何图元上时为 `undefined`
+
+</td></tr>
+<tr><td>
+
+[primitiveType?](./IPNL_MouseEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_PrimitiveType](../enums/EPNL_PrimitiveType.md)
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 命中图元的类型，未命中时为 `undefined`
+
+</td></tr>
+<tr><td>
+
+[x](./IPNL_MouseEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 鼠标画布坐标 X（px）
+
+</td></tr>
+<tr><td>
+
+[y](./IPNL_MouseEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+**_(ALPHA)_** 鼠标画布坐标 Y（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# IPNL\_MouseEventPayload.primitiveId property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+命中的图元 ID，鼠标不在任何图元上时为 `undefined`
+
+## Signature
+
+```typescript
+primitiveId?: string;
+```
+
+### primitivetype
+
+# IPNL\_MouseEventPayload.primitiveType property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+命中图元的类型，未命中时为 `undefined`
+
+## Signature
+
+```typescript
+primitiveType?: EPNL_PrimitiveType;
+```
+
+### x
+
+# IPNL\_MouseEventPayload.x property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+鼠标画布坐标 X（px）
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPNL\_MouseEventPayload.y property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+鼠标画布坐标 Y（px，向上为正）
+
+## Signature
+
+```typescript
+y: number;
+```

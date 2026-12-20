@@ -1,1 +1,7 @@
-eyJwYXJ0cyI6W3sicmVmIjoiVTQiLCJjb2RlIjoiQzQyNzYwMiIsIngiOjYwMCwieSI6MzEwMCwicm90IjowfSwKICAgICAgICAgIHsicmVmIjoiQzgiLCJjb2RlIjoiQzE5NzAyIiwieCI6NDQwLCJ5IjozMDQwLCJyb3QiOjI3MH0sCiAgICAgICAgICB7InJlZiI6IkMxMSIsImNvZGUiOiJDMzA3MzMxIiwieCI6NDkwLCJ5IjozMDQwLCJyb3QiOjI3MH0sCiAgICAgICAgICB7InJlZiI6IkM5IiwiY29kZSI6IkMxOTcwMiIsIngiOjcxMCwieSI6MzA0MCwicm90IjoyNzB9LAogICAgICAgICAgeyJyZWYiOiJDMTAiLCJjb2RlIjoiQzMwNzMzMSIsIngiOjc2MCwieSI6MzA0MCwicm90IjoyNzB9XSwKICJuZXRzIjp7IlU0LTEiOiJWQ0MiLCJVNC0yIjoiR05EIiwiVTQtMyI6IlZDQyIsIlU0LTUiOiIzVjMiLCJDOC0xIjoiR05EIiwiQzgtMiI6IlZDQyIsIkMxMS0xIjoiR05EIiwiQzExLTIiOiJWQ0MiLCJDOS0xIjoiR05EIiwiQzktMiI6IjNWMyIsIkMxMC0xIjoiR05EIiwiQzEwLTIiOiIzVjMifSwKICJuYyI6WyJVNC00Il0sInBvd2VyIjpbIlZDQyIsIjNWMyJdLCJncm91bmQiOlsiR05EIl0sImV4dGVybmFsIjpbXX0K
+{"parts":[{"ref":"U4","code":"C427602","x":600,"y":3100,"rot":0},
+          {"ref":"C8","code":"C19702","x":440,"y":3040,"rot":270},
+          {"ref":"C11","code":"C307331","x":490,"y":3040,"rot":270},
+          {"ref":"C9","code":"C19702","x":710,"y":3040,"rot":270},
+          {"ref":"C10","code":"C307331","x":760,"y":3040,"rot":270}],
+ "nets":{"U4-1":"VCC","U4-2":"GND","U4-3":"VCC","U4-5":"3V3","C8-1":"GND","C8-2":"VCC","C11-1":"GND","C11-2":"VCC","C9-1":"GND","C9-2":"3V3","C10-1":"GND","C10-2":"3V3"},
+ "nc":["U4-4"],"power":["VCC","3V3"],"ground":["GND"],"external":[]}

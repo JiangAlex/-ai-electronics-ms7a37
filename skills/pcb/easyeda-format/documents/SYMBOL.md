@@ -1,1 +1,39 @@
-IyBTWU1CT0wKCj4g6L+U5ZueIFtTS0lMTC5tZF0oLi4vU0tJTEwubWQpIOWFpeWPo+aWh+ahowoKIyMg6aKG5Z+f5qaC6L+wCgrnrKblj7fpobXmmK/lmInnq4vliJsgRURBIOagvOW8j+S4reeUqOS6juWumuS5ieWFg+S7tuespuWPt+eahOaWh+aho+exu+Wei+OAguWug+S4juWOn+eQhuWbvumhteWSjOS7v+ecn+mhteWFseeUqOS4gOWll+WbvuWFg+WxnuaAp+ezu+e7n+OAguespuWPt+mhteeUqOS6juWIm+W7uuWPr+mHjeWkjeS9v+eUqOeahOWFg+S7tuWbvuW9ouespuWPt++8jOWMheWQq+W8leiEmuWumuS5ieOAgeWbvuW9oui9ruW7k+OAgeWxnuaAp+agh+azqOetieS/oeaBr++8jOespuWPt+WumuS5ieWQjuWPr+WcqOWOn+eQhuWbvuS4remAmui/h+WFg+S7tuW8leeUqOS9v+eUqOOAggojIyDlm77lhYPntKLlvJUKCnwg57G75Z6LIHwg566A6L+wIHwg5Zu+5YWDIHwg5a6a5LmJIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBbVE1TeW1ib2xdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML21ldGEubWQpIHwg56ym5Y+3IE1FVEEg57G75Z6LIHwgTUVUQSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML21ldGEubWQpIHwKfCBbVFNjaExpbmVdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2xpbmUubWQpIHwg5Y2V57q/5q61IHwgTElORSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2xpbmUubWQpIHwKfCBbVFdpcmVdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3dpcmUubWQpIHwg5a+857q/57uEIHwgV0lSRSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3dpcmUubWQpIHwKfCBbVEJ1c10oLi4vcHJpbWl0aXZlcy9TWU1CT0wvYnVzLm1kKSB8IOaAu+e6v+e7hCB8IEJVUyB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2J1cy5tZCkgfAp8IFtUU2NoR3JvdXBdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2dyb3VwLm1kKSB8IOWOn+eQhuWbvuWIhue7hOaOp+WItiB8IEdST1VQIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvZ3JvdXAubWQpIHwKfCBbVFNjaEJlemllcl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvYmV6aWVyLm1kKSB8IOi0neWhnuWwlCB8IEJFWklFUiB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2Jlemllci5tZCkgfAp8IFtUU2NoVGV4dF0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvdGV4dC5tZCkgfCDmlofmnKwgfCBURVhUIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvdGV4dC5tZCkgfAp8IFtUU2NoUG9seV0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvcG9seS5tZCkgfCDljp/nkIblm77lpJrovrnlvaIgfCBQT0xZIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvcG9seS5tZCkgfAp8IFtUU2NoQ2lyY2xlXSguLi9wcmltaXRpdmVzL1NZTUJPTC9jaXJjbGUubWQpIHwg5ZyGIHwgQ0lSQ0xFIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvY2lyY2xlLm1kKSB8CnwgW1RTY2hBcmNdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2FyYy5tZCkgfCDlnIblvKcgfCBBUkMgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NZTUJPTC9hcmMubWQpIHwKfCBbVFNjaFJlY3RdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3JlY3QubWQpIHwg55+p5b2iIHwgUkVDVCB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3JlY3QubWQpIHwKfCBbVFNjaFBpbl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvcGluLm1kKSB8IOagh+WPtyB8IFBJTiB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3Bpbi5tZCkgfAp8IFtUU2NoT2JqXSguLi9wcmltaXRpdmVzL1NZTUJPTC9vYmoubWQpIHwg5Y6f55CG5Zu+5LqM6L+b5Yi25YaF5bWM5a+56LGhIHwgT0JKIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvb2JqLm1kKSB8CnwgW1RNU2NoQ29tcG9uZW50XSguLi9wcmltaXRpdmVzL1NZTUJPTC9jb21wb25lbnQubWQpIHwg5YWD5Lu277yIQ09NUE9ORU5UIOWbvuWFg+eahCoq57q/5qC85byPKirvvIkgfCBDT01QT05FTlQgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NZTUJPTC9jb21wb25lbnQubWQpIHwKfCBbVFNjaEVsbGlwc2VdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2VsbGlwc2UubWQpIHwg5qSt5ZyGIHwgRUxMSVBTRSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2VsbGlwc2UubWQpIHwKfCBbVFNjaFRhYmxlXSguLi9wcmltaXRpdmVzL1NZTUJPTC90YWJsZS5tZCkgfCDooajmoLwgfCBUQUJMRSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML3RhYmxlLm1kKSB8CnwgW1RTY2hBdHRyXSguLi9wcmltaXRpdmVzL1NZTUJPTC9hdHRyLm1kKSB8IOWOn+eQhuWbvuWxnuaApyB8IEFUVFIgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NZTUJPTC9hdHRyLm1kKSB8CnwgW1RQYXJ0XSguLi9wcmltaXRpdmVzL1NZTUJPTC9wYXJ0Lm1kKSB8IOmDqOS7tiB8IFBBUlQgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NZTUJPTC9wYXJ0Lm1kKSB8CnwgW1RTY2hDYW52YXNdKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML2NhbnZhcy5tZCkgfCDnlLvluIPphY3nva7kv6Hmga8gfCBDQU5WQVMgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NZTUJPTC9jYW52YXMubWQpIHwKfCBbVFNjaE1hc2tSZWdpb25dKC4uL3ByaW1pdGl2ZXMvU1lNQk9ML21hc2tfcmVnaW9uLm1kKSB8IOWxj+iUveWMuuWfnyB8IE1BU0tfUkVHSU9OIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvbWFza19yZWdpb24ubWQpIHwKfCBbVE5HU2V0dGluZ10oLi4vcHJpbWl0aXZlcy9TWU1CT0wvbmdfc2V0dGluZy5tZCkgfCDku7/nnJ/lm77pobUgLSDku7/nnJ/orr7nva4gfCBOR19TRVRUSU5HIHwgW+ivpue7hl0oLi4vcHJpbWl0aXZlcy9TWU1CT0wvbmdfc2V0dGluZy5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# SYMBOL
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+符号页是嘉立创 EDA 格式中用于定义元件符号的文档类型。它与原理图页和仿真页共用一套图元属性系统。符号页用于创建可重复使用的元件图形符号，包含引脚定义、图形轮廓、属性标注等信息，符号定义后可在原理图中通过元件引用使用。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMSymbol](../primitives/SYMBOL/meta.md) | 符号 META 类型 | META | [详细](../primitives/SYMBOL/meta.md) |
+| [TSchLine](../primitives/SYMBOL/line.md) | 单线段 | LINE | [详细](../primitives/SYMBOL/line.md) |
+| [TWire](../primitives/SYMBOL/wire.md) | 导线组 | WIRE | [详细](../primitives/SYMBOL/wire.md) |
+| [TBus](../primitives/SYMBOL/bus.md) | 总线组 | BUS | [详细](../primitives/SYMBOL/bus.md) |
+| [TSchGroup](../primitives/SYMBOL/group.md) | 原理图分组控制 | GROUP | [详细](../primitives/SYMBOL/group.md) |
+| [TSchBezier](../primitives/SYMBOL/bezier.md) | 贝塞尔 | BEZIER | [详细](../primitives/SYMBOL/bezier.md) |
+| [TSchText](../primitives/SYMBOL/text.md) | 文本 | TEXT | [详细](../primitives/SYMBOL/text.md) |
+| [TSchPoly](../primitives/SYMBOL/poly.md) | 原理图多边形 | POLY | [详细](../primitives/SYMBOL/poly.md) |
+| [TSchCircle](../primitives/SYMBOL/circle.md) | 圆 | CIRCLE | [详细](../primitives/SYMBOL/circle.md) |
+| [TSchArc](../primitives/SYMBOL/arc.md) | 圆弧 | ARC | [详细](../primitives/SYMBOL/arc.md) |
+| [TSchRect](../primitives/SYMBOL/rect.md) | 矩形 | RECT | [详细](../primitives/SYMBOL/rect.md) |
+| [TSchPin](../primitives/SYMBOL/pin.md) | 标号 | PIN | [详细](../primitives/SYMBOL/pin.md) |
+| [TSchObj](../primitives/SYMBOL/obj.md) | 原理图二进制内嵌对象 | OBJ | [详细](../primitives/SYMBOL/obj.md) |
+| [TMSchComponent](../primitives/SYMBOL/component.md) | 元件（COMPONENT 图元的**线格式**） | COMPONENT | [详细](../primitives/SYMBOL/component.md) |
+| [TSchEllipse](../primitives/SYMBOL/ellipse.md) | 椭圆 | ELLIPSE | [详细](../primitives/SYMBOL/ellipse.md) |
+| [TSchTable](../primitives/SYMBOL/table.md) | 表格 | TABLE | [详细](../primitives/SYMBOL/table.md) |
+| [TSchAttr](../primitives/SYMBOL/attr.md) | 原理图属性 | ATTR | [详细](../primitives/SYMBOL/attr.md) |
+| [TPart](../primitives/SYMBOL/part.md) | 部件 | PART | [详细](../primitives/SYMBOL/part.md) |
+| [TSchCanvas](../primitives/SYMBOL/canvas.md) | 画布配置信息 | CANVAS | [详细](../primitives/SYMBOL/canvas.md) |
+| [TSchMaskRegion](../primitives/SYMBOL/mask_region.md) | 屏蔽区域 | MASK_REGION | [详细](../primitives/SYMBOL/mask_region.md) |
+| [TNGSetting](../primitives/SYMBOL/ng_setting.md) | 仿真图页 - 仿真设置 | NG_SETTING | [详细](../primitives/SYMBOL/ng_setting.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

@@ -1,1 +1,52 @@
-IyBFTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZU1vZGUgZW51bQoK5bel56iL5bqT5pu05paw5pa55byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlTW9kZQpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKTkFNRQoKPC90ZD48dGQ+CgpgJ25hbWUnYAoKPC90ZD48dGQ+CgrmjInlkI3np7DljLnphY3vvJrnsbvlnovkuIDoh7TkuJTlkI3np7DlrozlhajkuIDoh7TvvIzlnKjkvJjlhYjlupPot6/lvoTkuK3mjInpobrluo/mo4DntKLvvIzlj5bpppbkuKrlkb3kuK3pobnmm7TmlrAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNPVVJDRQoKPC90ZD48dGQ+CgpgJ3NvdXJjZSdgCgo8L3RkPjx0ZD4KCuaMieadpea6kOWMuemFje+8muayv+eUqOW3peeoi+W6k+WvueixoeiHqui6q+iusOW9leeahOadpea6kOW6k++8iOWvueixoSBVVUlEICsg5bqT6Lev5b6E77yJ5pu05pawCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# ELIB\_ProjectLibraryUpdateMode enum
+
+工程库更新方式
+
+## Signature
+
+```typescript
+enum ELIB_ProjectLibraryUpdateMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+NAME
+
+</td><td>
+
+`'name'`
+
+</td><td>
+
+按名称匹配：类型一致且名称完全一致，在优先库路径中按顺序检索，取首个命中项更新
+
+</td></tr>
+<tr><td>
+
+SOURCE
+
+</td><td>
+
+`'source'`
+
+</td><td>
+
+按来源匹配：沿用工程库对象自身记录的来源库（对象 UUID + 库路径）更新
+
+</td></tr>
+</tbody></table>

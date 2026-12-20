@@ -1,1 +1,15 @@
-IyBUUGNiQXJjIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJBUkMiLCJ0aWNrZXQiOjIwLCJpZCI6ImIwNjkxMDJkOWU3ZTkyNDkifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibGF5ZXJJZCI6MSwibmV0TmFtZSI6IiIsInN0YXJ0WCI6MTUsInN0YXJ0WSI6LTEsImVuZFgiOjE1LCJlbmRZIjotMC45OSwiYW5nbGUiOjkwLCJ3aWR0aCI6MSwiYXJjVHlwZSI6IkRPVCIsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MTN9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9hcmMubWQpCgo=
+# TPcbArc 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"ARC","ticket":20,"id":"b069102d9e7e9249"}||{"partitionId":"","groupId":"0","layerId":1,"netName":"","startX":15,"startY":-1,"endX":15,"endY":-0.99,"angle":90,"width":1,"arcType":"DOT","locked":false,"zIndex":13}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/arc.md)
+

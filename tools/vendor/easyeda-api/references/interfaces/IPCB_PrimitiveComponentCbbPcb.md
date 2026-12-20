@@ -1,1 +1,115 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRDYmJQY2IgaW50ZXJmYWNlCgrlpI3nlKjmqKHlnZfvvIhDQkLvvIlQQ0Ig55qE5a6a5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Q2JiUGNiCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjYmJVdWlkXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Q2JiUGNiLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpDQkIg5bel56iL55qEIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudENiYlBjYi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKQ0JCIOW3peeoi+aJgOWcqOW6k+eahCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudENiYlBjYi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKQ0JCIOW3peeoi+WGhSBQQ0Ig55qEIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2JidXVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRDYmJQY2IuY2JiVXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2JiVXVpZDogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRDYmJQY2IubGlicmFyeVV1aWQgcHJvcGVydHkKCkNCQiDlt6XnqIvmiYDlnKjlupPnmoQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIHV1aWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50Q2JiUGNiLnV1aWQgcHJvcGVydHkKCkNCQiDlt6XnqIvlhoUgUENCIOeahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IPCB\_PrimitiveComponentCbbPcb interface
+
+复用模块（CBB）PCB 的定位
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentCbbPcb
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./IPCB_PrimitiveComponentCbbPcb.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程的 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./IPCB_PrimitiveComponentCbbPcb.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程所在库的 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./IPCB_PrimitiveComponentCbbPcb.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程内 PCB 的 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# IPCB\_PrimitiveComponentCbbPcb.cbbUuid property
+
+CBB 工程的 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### libraryuuid
+
+# IPCB\_PrimitiveComponentCbbPcb.libraryUuid property
+
+CBB 工程所在库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# IPCB\_PrimitiveComponentCbbPcb.uuid property
+
+CBB 工程内 PCB 的 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

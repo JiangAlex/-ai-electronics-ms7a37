@@ -1,1 +1,200 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucyBpbnRlcmZhY2UKCuWbvumhteWxnuaAp+S/ruaUuemAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5pS55ZCN55SoIGBuZXdQYWdlTmFtZWAgLyBgbmV3U2NoZW1hdGljTmFtZWA8IS0tIC0tPu+8jOS4jui6q+S7veWtl+autSBgcGFnZU5hbWVgIC8gYHNjaGVtYXRpY05hbWVgIOWMuuWIhu+8jOmBv+WFjeOAjOaUueeahOaYr+iwgeOAjeS4juOAjOaUueaIkOS7gOS5iOOAjea3t+WcqOS4gOi1twoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltncmlkP10oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJRE1UXF9Tb3VyY2VTY2hlbWF0aWNHcmlkXSguL0lETVRfU291cmNlU2NoZW1hdGljR3JpZC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOagvOagheWxnuaApwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ld1BhZ2VOYW1lP10oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L+u5pS55ZCO55qE5Zu+6aG15ZCN56ew77yM5Y2zIGBQYWdlLm5hbWVgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV3U2NoZW1hdGljTmFtZT9dKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS/ruaUueWQjueahOWOn+eQhuWbvuWQjeensO+8jOWNsyBgU2NoZW1hdGljLm5hbWVgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFnZU5hbWVdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCH5Zu+6aG15ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlU2NoZW1hdGljVXBkYXRlUGFnZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW3peeoiyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NoZW1hdGljTmFtZV0oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrnm67moIfljp/nkIblm77lkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ3JpZAoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5ncmlkIHByb3BlcnR5CgrmoLzmoIXlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncmlkPzogSURNVF9Tb3VyY2VTY2hlbWF0aWNHcmlkOwpgYGAKCiMjIyBuZXdwYWdlbmFtZQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5uZXdQYWdlTmFtZSBwcm9wZXJ0eQoK5L+u5pS55ZCO55qE5Zu+6aG15ZCN56ew77yM5Y2zIGBQYWdlLm5hbWVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV3UGFnZU5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIG5ld3NjaGVtYXRpY25hbWUKCiMgSURNVFxfU291cmNlU2NoZW1hdGljVXBkYXRlUGFnZU9wdGlvbnMubmV3U2NoZW1hdGljTmFtZSBwcm9wZXJ0eQoK5L+u5pS55ZCO55qE5Y6f55CG5Zu+5ZCN56ew77yM5Y2zIGBTY2hlbWF0aWMubmFtZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXdTY2hlbWF0aWNOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwYWdlbmFtZQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5wYWdlTmFtZSBwcm9wZXJ0eQoK55uu5qCH5Zu+6aG15ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFnZU5hbWU6IHN0cmluZzsKYGBgCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCgojIyMgc2NoZW1hdGljbmFtZQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlT3B0aW9ucy5zY2hlbWF0aWNOYW1lIHByb3BlcnR5Cgrnm67moIfljp/nkIblm77lkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceSchematicUpdatePageOptions interface
+
+图页属性修改选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicUpdatePageOptions
+```
+
+## Remarks
+
+改名用 `newPageName` / `newSchematicName`<!-- -->，与身份字段 `pageName` / `schematicName` 区分，避免「改的是谁」与「改成什么」混在一起
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[grid?](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IDMT\_SourceSchematicGrid](./IDMT_SourceSchematicGrid.md)
+
+</td><td>
+
+_(Optional)_ 格栅属性
+
+</td></tr>
+<tr><td>
+
+[newPageName?](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 修改后的图页名称，即 `Page.name`
+
+</td></tr>
+<tr><td>
+
+[newSchematicName?](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 修改后的原理图名称，即 `Schematic.name`
+
+</td></tr>
+<tr><td>
+
+[pageName](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标图页名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicUpdatePageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### grid
+
+# IDMT\_SourceSchematicUpdatePageOptions.grid property
+
+格栅属性
+
+## Signature
+
+```typescript
+grid?: IDMT_SourceSchematicGrid;
+```
+
+### newpagename
+
+# IDMT\_SourceSchematicUpdatePageOptions.newPageName property
+
+修改后的图页名称，即 `Page.name`
+
+## Signature
+
+```typescript
+newPageName?: string;
+```
+
+### newschematicname
+
+# IDMT\_SourceSchematicUpdatePageOptions.newSchematicName property
+
+修改后的原理图名称，即 `Schematic.name`
+
+## Signature
+
+```typescript
+newSchematicName?: string;
+```
+
+### pagename
+
+# IDMT\_SourceSchematicUpdatePageOptions.pageName property
+
+目标图页名称
+
+## Signature
+
+```typescript
+pageName: string;
+```
+
+### projectid
+
+# IDMT\_SourceSchematicUpdatePageOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicUpdatePageOptions.schematicName property
+
+目标原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

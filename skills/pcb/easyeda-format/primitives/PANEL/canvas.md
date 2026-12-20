@@ -1,1 +1,66 @@
-IyBUUGFuZWxDYW52YXMKCj4g6L+U5ZueIFtQQU5FTCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9QQU5FTC5tZCkKCiMjIOWumuS5iQoK57yW6L6R5Zmo6ZmE5Yqg5L+h5oGvCgrjgJDluLjop4Hlj5blgLzkuI7nvLrnnIHmnaXmupDjgJHnvJbovpHlmajlnKjmlofmoaPph4wqKuayoeaciSoqIENBTlZBUyDorrDlvZXml7bmjInkuIDlvKDnvLrnnIHooajooaXlhagK77yIYHByby1wYW5lbGAg55qEIGBEZWZhdWx0SGVhZGDvvInvvJoKYG1hdGVyaWFsOidhY3J5bGljJ2DjgIFgdGhpY2tuZXNzOicwLjhtbSdg44CBYHByaW50OidCb3R0b20gU2lkZSdg44CBYGNyYWZ0OidUcmFuc3BhcmVudCdg44CBCmBjb3ZlckNvbG9yOid3aGl0ZSdg44CBYHdpZHRoOiczOTNtbSdg44CBYGhlaWdodDonNTc5bW0nYOOAgWBkZXNjOicnYOOAggrimqDvuI8g5rOo5oSPIGBjb3ZlckNvbG9yYCDnvLrnnIHmmK8qKuWtl+espuS4suiJsuWQjSBgIndoaXRlImAqKu+8jOS4jeaYr+minOiJsueggeKAlOKAlOivu+WPluerr+S4jeimgeWBh+iuvuacrOexu+Wei+eahArlrZfmrrXlv4XkuLrpopzoibLnoIHmiJbnuq/mlbDlgLzjgIIKCuacrOexu+Wei+aYryoq5Y2V5L6L6K6w5b2VKirvvIjooYzlpJblo7MgYGlkYCDmgZLkuLogYCJDQU5WQVMiYO+8ie+8jOWxnioq5Zu65a6a5Y2V5L6LIGlkKirvvIzop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG9yaWdpblggfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnlLvluIPljp/ngrkgWO+8mioq57ud5a+55Z2Q5qCH6YeM55qE5LiA5Liq5Z+65YeG6ZSa54K5KirigJTigJQqKue9keagvOS4juagh+WwuueahOebuOS9jeWfuuWHhioq44CBICoq5omT5byA6Z2i5p2/5pe26KeG5Zu+5bGF5Lit55qE54K5KirvvIzkuZ/mmK8qKuWxnuaAp+mdouadv+aYvuekuuWdkOagh+eahOmbtueCuSoq44CCIOS4juWbvuWFg+WdkOagh+WQjOS4gOWPo+W+hO+8jOWNleS9jSAqKjAuMDEgaW5jaCoq77yIMTAwRFBJIOS4i+eahCAxcHjvvInjgILmnKzln5/lhoXpg6jmmK8gKipTVkcg5Z2Q5qCH57O777yIWSDlkJHkuIvvvIkqKu+8jOm7mOiupOWOn+eCueiQveWcqCoq5p2Q5paZ5qGG5bem5LiL6KeSKirjgIIg4pqg77iPICoq5a6D5LiN5piv44CM5Zu+5YWD5Z2Q5qCH55qE5bmz56e76YeP44CNKirvvJrlm77lhYPlnZDmoIfmmK8qKue7neWvueWdkOaghyoq77yM5pS55Y6f54K55LiN5pCs5Zu+5YWD44CCIOazqO+8muacrOexu+Weiyoq5LiN57un5om/IGBUUGFuZWxCYXNlYCoq77yM5pWF5YW25LiK6YKj5Liq6YCa55So57qm5a6a5Z2X5LiN6KaG55uW5pys57G75Z6L77ybIOacrOexu+Wei+eahOWwuuWvuOWtl+aute+8iHdpZHRoL2hlaWdodC90aGlja25lc3Mg562J77yJ5Y+m6KGM5LulKirluKbljZXkvY3lrZfnrKbkuLIqKuihqOi+vuOAgiB8Cnwgb3JpZ2luWSB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOeUu+W4g+WOn+eCuSBZ77ya5ZCr5LmJ5LiO5Y2V5L2N5ZCMIGBvcmlnaW5YYO+8iCoqMC4wMSBpbmNoKirvvJvlhoXpg6ggWSDlkJHkuIvvvIzlop7lpKcgPSDlkJHkuIvvvInjgIIg4pqg77iPICoq5ZCM5LiA5Liq6Z2i5p2/5paH5qGj5pyJ5Lik5p2h5bqP5YiX5YyW6Lev5b6E77yMYG9yaWdpbllgIOeahOespuWPt+ebuOWPjSoq77yaIDMuMCDnmoQgQ0FOVkFTIOWOn+WtkOaYryoq5Y6f5qC3KirvvJvogIwqKumdouadvyAyLjAg5Y6L57yp5LiyKirvvIhQQU5FTF9MSUIg6JC955uYIC8g5a+85YWl6LWw6L+Z5p2h77yJIOWGmeivu+S4pOerr+mDveS8mioq5Y+W6LSfKirjgILlr7nmr5TmiJbmjaLnrpfliY3lhYjliIbmuIXmi7/liLDnmoTmmK/lk6rkuIDnp43jgIIg5Y+m5aSWKirmlrDlu7rpnaLmnb/ml7bov5nkuKTkuKrplK7lj6/og73moLnmnKzkuI3lrZjlnKgqKu+8iOWGmeebmOaXtiBgdW5kZWZpbmVkYCDooqvmlbTplK7kuKLlvIPvvInvvIwg6K+75Y+W56uv5oyJIGAwYCDlhZzlupXjgIIgfAp8IHdpZHRoIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg55S75biD5a695bqm77yaKirluKbljZXkvY3nmoTlrZfnrKbkuLIqKu+8iOWmgiBgIjM5M21tImDvvInvvIzkuI3mmK/nuq/mlbDlgLwgfAp8IGhlaWdodCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOeUu+W4g+mrmOW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYCI1NzltbSJg77yJ77yM5LiN5piv57qv5pWw5YC8IHwKfCBtYXRlcmlhbCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOadkOi0qCB8CnwgdGhpY2tuZXNzIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5p2/5p2Q5Y6a5bqm77yaKirluKbljZXkvY3nmoTlrZfnrKbkuLIqKu+8iOWmgiBgIjAuOG1tImDvvInvvIzkuI3mmK/nuq/mlbDlgLwgfAp8IHByaW50IHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5omT5Y2w5pa55byPIHwKfCBjcmFmdCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOihqOmdouW3peiJuiB8CnwgZGVzYyB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOaPj+i/sCB8CnwgY292ZXJDb2xvciB8IGBzdHJpbmdgIHwg4pyTIHwgcGF0dGVybjogXigjWzAtOUEtRmEtZl17Nn0pXHwocmdiXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfVwpKVx8KGNteWtcKFxkezEsM30sXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSlcfCQgfCDpga7nm5bpopzoibLvvJrnvLrnnIHmmK8qKuWtl+espuS4suiJsuWQjSBgIndoaXRlImAqKu+8iOingeacrOexu+Wei+W8gOWktOeahOe8uuecgeihqO+8ie+8jOS4jeaYr+minOiJsueggSB8CnwgYmFja2dyb3VuZENvbG9yIHwgYHN0cmluZ2AgfCAgfCBwYXR0ZXJuOiBeKCNbMC05QS1GYS1mXXs2fSlcfChyZ2JcKFxkezEsM30sXGR7MSwzfSxcZHsxLDN9XCkpXHwoY215a1woXGR7MSwzfSxcZHsxLDN9LFxkezEsM30sXGR7MSwzfVwpKVx8JCB8IOiDjOaZr+minOiJsiB8Cnwgb3JkZXJXaWR0aCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOS4i+WNleadv+ahhuacgOWkp+WuveW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYCIzOTNtbSJg77yJ77yM55Sx5p2/5qGG5bGC5LiO55S75biD5rGC5Lqk5ZCO55qE5YyF5Zu055uS5o2i566X5b6X5YiwIHwKfCBvcmRlckhlaWdodCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOS4i+WNleadv+ahhuacgOWkp+mrmOW6pu+8mioq5bim5Y2V5L2N55qE5a2X56ym5LiyKirvvIjlpoIgYCI1NzltbSJg77yJIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBhbmVsLWNhbnZhcy5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG9yaWdpblhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgb3JpZ2luWWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB3aWR0aGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBoZWlnaHRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbWF0ZXJpYWxgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGhpY2tuZXNzYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHByaW50YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGNyYWZ0YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGRlc2NgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgY292ZXJDb2xvcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvcmRlcldpZHRoYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG9yZGVySGVpZ2h0YDog5b+F6ZyA5a2X5q61IHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgY292ZXJDb2xvcmA6IOWMuemFjeaooeW8jzogXigjWzAtOUEtRmEtZl17Nn0pXHwocmdiXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfVwpKVx8KGNteWtcKFxkezEsM30sXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSlcfCQgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBiYWNrZ3JvdW5kQ29sb3JgOiDljLnphY3mqKHlvI86IF4oI1swLTlBLUZhLWZdezZ9KVx8KHJnYlwoXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSlcfChjbXlrXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfSxcZHsxLDN9XCkpXHwkIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BBTkVML3QtcGFuZWwtY2FudmFzLm1kKQoK
+# TPanelCanvas
+
+> 返回 [PANEL 图元索引](../../documents/PANEL.md)
+
+## 定义
+
+编辑器附加信息
+
+【常见取值与缺省来源】编辑器在文档里**没有** CANVAS 记录时按一张缺省表补全
+（`pro-panel` 的 `DefaultHead`）：
+`material:'acrylic'`、`thickness:'0.8mm'`、`print:'Bottom Side'`、`craft:'Transparent'`、
+`coverColor:'white'`、`width:'393mm'`、`height:'579mm'`、`desc:''`。
+⚠️ 注意 `coverColor` 缺省是**字符串色名 `"white"`**，不是颜色码——读取端不要假设本类型的
+字段必为颜色码或纯数值。
+
+本类型是**单例记录**（行外壳 `id` 恒为 `"CANVAS"`），属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| originX | `number` | ✓ | - | 画布原点 X：**绝对坐标里的一个基准锚点**——**网格与标尺的相位基准**、 **打开面板时视图居中的点**，也是**属性面板显示坐标的零点**。 与图元坐标同一口径，单位 **0.01 inch**（100DPI 下的 1px）。本域内部是 **SVG 坐标系（Y 向下）**，默认原点落在**材料框左下角**。 ⚠️ **它不是「图元坐标的平移量」**：图元坐标是**绝对坐标**，改原点不搬图元。 注：本类型**不继承 `TPanelBase`**，故其上那个通用约定块不覆盖本类型； 本类型的尺寸字段（width/height/thickness 等）另行以**带单位字符串**表达。 |
+| originY | `number` | ✓ | - | 画布原点 Y：含义与单位同 `originX`（**0.01 inch**；内部 Y 向下，增大 = 向下）。 ⚠️ **同一个面板文档有两条序列化路径，`originY` 的符号相反**： 3.0 的 CANVAS 原子是**原样**；而**面板 2.0 压缩串**（PANEL_LIB 落盘 / 导入走这条） 写读两端都会**取负**。对比或换算前先分清拿到的是哪一种。 另外**新建面板时这两个键可能根本不存在**（写盘时 `undefined` 被整键丢弃）， 读取端按 `0` 兜底。 |
+| width | `string` | ✓ | - | 画布宽度：**带单位的字符串**（如 `"393mm"`），不是纯数值 |
+| height | `string` | ✓ | - | 画布高度：**带单位的字符串**（如 `"579mm"`），不是纯数值 |
+| material | `string` | ✓ | - | 材质 |
+| thickness | `string` | ✓ | - | 板材厚度：**带单位的字符串**（如 `"0.8mm"`），不是纯数值 |
+| print | `string` | ✓ | - | 打印方式 |
+| craft | `string` | ✓ | - | 表面工艺 |
+| desc | `string` | ✓ | - | 描述 |
+| coverColor | `string` | ✓ | pattern: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ | 遮盖颜色：缺省是**字符串色名 `"white"`**（见本类型开头的缺省表），不是颜色码 |
+| backgroundColor | `string` |  | pattern: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ | 背景颜色 |
+| orderWidth | `string` | ✓ | - | 下单板框最大宽度：**带单位的字符串**（如 `"393mm"`），由板框层与画布求交后的包围盒换算得到 |
+| orderHeight | `string` | ✓ | - | 下单板框最大高度：**带单位的字符串**（如 `"579mm"`） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panel-canvas.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `originX`: 必需字段 |
+| required | ERROR | `originY`: 必需字段 |
+| required | ERROR | `width`: 必需字段 |
+| required | ERROR | `height`: 必需字段 |
+| required | ERROR | `material`: 必需字段 |
+| required | ERROR | `thickness`: 必需字段 |
+| required | ERROR | `print`: 必需字段 |
+| required | ERROR | `craft`: 必需字段 |
+| required | ERROR | `desc`: 必需字段 |
+| required | ERROR | `coverColor`: 必需字段 |
+| required | ERROR | `orderWidth`: 必需字段 |
+| required | ERROR | `orderHeight`: 必需字段 |
+| pattern | ERROR | `coverColor`: 匹配模式: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ |
+| pattern | ERROR | `backgroundColor`: 匹配模式: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PANEL/t-panel-canvas.md)
+

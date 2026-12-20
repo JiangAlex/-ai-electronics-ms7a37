@@ -1,1 +1,174 @@
-IyBTQ0hcX1NvdXJjZVByaW1pdGl2ZVBvbHlnb24gY2xhc3MKCuWOn+eQhuWbviAmYW1wOyDnrKblj7cgLyDmupDmlbDmja7lpJrovrnlvaLnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBTQ0hfU291cmNlUHJpbWl0aXZlUG9seWdvbgpgYGAKCiMjIFJlbWFya3MKCuebtOaOpeaTjeS9nOW3peeoi+a6kOaVsOaNrueahOWkmui+ueW9ouaOpeWPo++8jOaMieaVsOaNruagh+ivhuWvu+WdgO+8jOS4jeS+nei1luW9k+WJjeaJk+W8gOeahOWbvumhtQoK5pys57G75o6l5Y+j5pivXCpcKuW8uuWItuW8guatpeiQveebmFwqXCrnmoTvvJrosIPnlKjov5Tlm54gYG9rYCDlj6rooajnpLrmlLnliqjlt7Lov5vlhaXokL3nm5jpmJ/liJfvvIzmlbDmja7lj6/og73ov5jmsqHlhpnliLDno4Hnm5jvvJsg57Sn5o6l552A6LCD55So5YW25a6D5o6l5Y+j77yI5bCk5YW25piv6K+75Y+W57G777yJ5Y+v6IO95ou/5Yiw5bCa5pyq5pu05paw55qE5pWw5o2uCgpcKlwq5L6d6LWW56OB55uY5paH5Lu25pe2XCpcKu+8iOWFs+W3peeoiyAvIOaNouS8muivnSAvIOS6pOS7mCAvIOiiq+WFtuWug+i/m+eoi+ivu+WPliBlcHJqMyDmlofku7bvvInvvIzlhpnlrozkuYvlkI7lv4XpobvnlKggW1NDSFxfU291cmNlRG9jdW1lbnQud2FpdEZvclBlcnNpc3RSZWFkeV0oLi9TQ0hfU291cmNlRG9jdW1lbnQubWQpIOetieWIsOecn+ato+iQveebmO+8myDlj6rmg7Pmn6XlvZPliY3mmK/lkKbov5jlnKjokL3nm5jvvIznlKggW1NDSFxfU291cmNlRG9jdW1lbnQuZ2V0UGVyc2lzdFN0YXRlXSguL1NDSF9Tb3VyY2VEb2N1bWVudC5tZCkKClwqXCrokL3nm5jkuI7nlLvluIPorqHnrpfmmK/kuKTmnaHni6znq4vpk77ot6/vvIzlkITmnInkuIDkuKrnrYnlvoXmjqXlj6NcKlwq77yaCgotIOmcgOimgeejgeebmOaWh+S7tuS4uuacgOaWsO+8iOWFs+W3peeoiyAvIOaNouS8muivnSAvIOS6pOS7mCAvIOiiq+WFtuWug+i/m+eoi+ivu+WPliBlcHJqMyDmlofku7bvvInihpIgW3dhaXRGb3JQZXJzaXN0UmVhZHldKC4vU0NIX1NvdXJjZURvY3VtZW50Lm1kKSAtIOmcgOimgeeUu+W4g+mHjeW7uuWIsOacgOaWsO+8iOivu+e9keihqCAvIERSQyAvIOWMuuWfn+afpeivoiAvIOmjnue6v+etieS+nei1lueUu+W4g+iuoeeul+eahOaOpeWPo++8ieKGkiBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkKCuWQjuiAheetieW+heaWh+aho+WIm+W7uuOAgeWIneWni+WMluOAgeWunuaXtuWQjOatpeaJueasoeS4jua6kOeggeW6lOeUqOWFqOmDqOiQveWumu+8jOW5tuW8uuWItuS4gOi9ruaLieWPluagoemqjOOAguWGmeWujCBTb3VyY2Ug5ZCO5YWI6LCD55So5a6D77yM5Y+v6YG/5YWN6K+75Yiw5bCa5pyq6YeN5bu655qE5pen5pWw5o2uCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWRkKG9wdGlvbnMpXSguL1NDSF9Tb3VyY2VQcmltaXRpdmVQb2x5Z29uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIm+W7uuWkmui+ueW9ogoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbW92ZShvcHRpb25zKV0oLi9TQ0hfU291cmNlUHJpbWl0aXZlUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgrliKDpmaTlpJrovrnlvaIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGFkZAoKIyBTQ0hcX1NvdXJjZVByaW1pdGl2ZVBvbHlnb24uYWRkKCkgbWV0aG9kCgrliJvlu7rlpJrovrnlvaIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhZGQoCglvcHRpb25zOiBJU0NIX1NvdXJjZVByaW1pdGl2ZVBvbHlnb25BZGRPcHRpb25zLAopOiBQcm9taXNlPFRTQ0hfU291cmNlUmVzdWx0PElTQ0hfU291cmNlUHJpbWl0aXZlUmVzdWx0Pj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZVByaW1pdGl2ZVBvbHlnb25BZGRPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlUHJpbWl0aXZlUG9seWdvbkFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCuWkmui+ueW9ouWIm+W7uumAiemhuQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tUU0NIXF9Tb3VyY2VSZXN1bHRdKC4uL3R5cGVzL1RTQ0hfU291cmNlUmVzdWx0Lm1kKTwhLS0gLS0+Jmx0O1tJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5aSa6L655b2i5Zu+5YWDIElE77yM5aSx6LSl5pe26YCa6L+HIGBlcnJvci5jb2RlYCDov5Tlm57plJnor6/noIEKCiMjIFJlbWFya3MKClwqXCrlhpnlhaXlvILmraXnlJ/mlYhcKlwq77ya5pys5o6l5Y+j6L+U5ZueIGBva2Ag5LuF6KGo56S65bey5YaZ5YWlIFNvdXJjZSDmlbDmja7vvJvnvZHooaggLyBEUkMgLyDljLrln5/mn6Xor6LnrYnmjqXlj6PlvILmraXliLfmlrDvvIwg6YCa5bi46ZyA562J5b6F57qmIDEg56eS5omN6IO96K+75Yiw5pys5qyh5pS55Yqo77yb5YaZ5ZCO56uL5Y2z6aqM6K+B6aG75L2/55SoIFNvdXJjZSDnmoQgYGdldGAgLyBgZ2V0R2VvbWV0cnlgPCEtLSAtLT7vvIwg5oiW562J5b6F57qmIDEg56eS5ZCO6YeN6K+V77yb57Sn6ZqP5YW25ZCO55qE5pen5b+r54Wn5LiN5Luj6KGo5YaZ5YWl5aSx6LSlIEFERCBzaW5jZSBFREEgdjQuMS44MyAgY2xpIC0g5pys5o6l5Y+j55u05o6l5pON5L2c5bel56iL5rqQ5pWw5o2u77yM5peg6ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG1CgojIyMgcmVtb3ZlCgojIFNDSFxfU291cmNlUHJpbWl0aXZlUG9seWdvbi5yZW1vdmUoKSBtZXRob2QKCuWIoOmZpOWkmui+ueW9ogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlbW92ZSgKCW9wdGlvbnM6IElTQ0hfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zLAopOiBQcm9taXNlPFRTQ0hfU291cmNlUmVzdWx0PElTQ0hfU291cmNlUHJpbWl0aXZlUmVzdWx0Pj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZVByaW1pdGl2ZUlkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoK55uu5qCH5qCH6K+G5LiO5aSa6L655b2i5Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W1RTQ0hcX1NvdXJjZVJlc3VsdF0oLi4vdHlwZXMvVFNDSF9Tb3VyY2VSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lTQ0hcX1NvdXJjZVByaW1pdGl2ZVJlc3VsdF0oLi4vaW50ZXJmYWNlcy9JU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdC5tZCk8IS0tIC0tPiZndDsmZ3Q7CgrlpJrovrnlvaLlm77lhYMgSUTvvIzlpLHotKXml7bpgJrov4cgYGVycm9yLmNvZGVgIOi/lOWbnumUmeivr+eggQoKIyMgUmVtYXJrcwoKXCpcKuWGmeWFpeW8guatpeeUn+aViFwqXCrvvJrmnKzmjqXlj6Pov5Tlm54gYG9rYCDku4XooajnpLrlt7LlhpnlhaUgU291cmNlIOaVsOaNru+8m+e9keihqCAvIERSQyAvIOWMuuWfn+afpeivouetieaOpeWPo+W8guatpeWIt+aWsO+8jCDpgJrluLjpnIDnrYnlvoXnuqYgMSDnp5LmiY3og73or7vliLDmnKzmrKHmlLnliqjvvJvlhpnlkI7nq4vljbPpqozor4Hpobvkvb/nlKggU291cmNlIOeahCBgZ2V0YCAvIGBnZXRHZW9tZXRyeWA8IS0tIC0tPu+8jCDmiJbnrYnlvoXnuqYgMSDnp5LlkI7ph43or5XvvJvntKfpmo/lhbblkI7nmoTml6flv6vnhafkuI3ku6PooajlhpnlhaXlpLHotKUgQUREIHNpbmNlIEVEQSB2NC4xLjgzICBjbGkgLSDmnKzmjqXlj6Pnm7TmjqXmk43kvZzlt6XnqIvmupDmlbDmja7vvIzml6DpnIDliY3nq6/lt7LmiZPlvIDlr7nlupTlm77pobUK
+# SCH\_SourcePrimitivePolygon class
+
+原理图 &amp; 符号 / 源数据多边形类
+
+## Signature
+
+```typescript
+class SCH_SourcePrimitivePolygon
+```
+
+## Remarks
+
+直接操作工程源数据的多边形接口，按数据标识寻址，不依赖当前打开的图页
+
+本类接口是\*\*强制异步落盘\*\*的：调用返回 `ok` 只表示改动已进入落盘队列，数据可能还没写到磁盘； 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据
+
+\*\*依赖磁盘文件时\*\*（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件），写完之后必须用 [SCH\_SourceDocument.waitForPersistReady](./SCH_SourceDocument.md) 等到真正落盘； 只想查当前是否还在落盘，用 [SCH\_SourceDocument.getPersistState](./SCH_SourceDocument.md)
+
+\*\*落盘与画布计算是两条独立链路，各有一个等待接口\*\*：
+
+- 需要磁盘文件为最新（关工程 / 换会话 / 交付 / 被其它进程读取 eprj3 文件）→ [waitForPersistReady](./SCH_SourceDocument.md) - 需要画布重建到最新（读网表 / DRC / 区域查询 / 飞线等依赖画布计算的接口）→ [waitForAllDocsConsistent](./SCH_Document.md)
+
+后者等待文档创建、初始化、实时同步批次与源码应用全部落定，并强制一轮拉取校验。写完 Source 后先调用它，可避免读到尚未重建的旧数据
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[add(options)](./SCH_SourcePrimitivePolygon.md)
+
+</td><td>
+
+</td><td>
+
+创建多边形
+
+</td></tr>
+<tr><td>
+
+[remove(options)](./SCH_SourcePrimitivePolygon.md)
+
+</td><td>
+
+</td><td>
+
+删除多边形
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### add
+
+# SCH\_SourcePrimitivePolygon.add() method
+
+创建多边形
+
+## Signature
+
+```typescript
+function add(
+	options: ISCH_SourcePrimitivePolygonAddOptions,
+): Promise<TSCH_SourceResult<ISCH_SourcePrimitiveResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourcePrimitivePolygonAddOptions](../interfaces/ISCH_SourcePrimitivePolygonAddOptions.md)
+
+</td><td>
+
+多边形创建选项
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourcePrimitiveResult](../interfaces/ISCH_SourcePrimitiveResult.md)<!-- -->&gt;&gt;
+
+多边形图元 ID，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证须使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；紧随其后的旧快照不代表写入失败 ADD since EDA v4.1.83  cli - 本接口直接操作工程源数据，无需前端已打开对应图页
+
+### remove
+
+# SCH\_SourcePrimitivePolygon.remove() method
+
+删除多边形
+
+## Signature
+
+```typescript
+function remove(
+	options: ISCH_SourcePrimitiveIdOptions,
+): Promise<TSCH_SourceResult<ISCH_SourcePrimitiveResult>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[ISCH\_SourcePrimitiveIdOptions](../interfaces/ISCH_SourcePrimitiveIdOptions.md)
+
+</td><td>
+
+目标标识与多边形图元 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[TSCH\_SourceResult](../types/TSCH_SourceResult.md)<!-- -->&lt;[ISCH\_SourcePrimitiveResult](../interfaces/ISCH_SourcePrimitiveResult.md)<!-- -->&gt;&gt;
+
+多边形图元 ID，失败时通过 `error.code` 返回错误码
+
+## Remarks
+
+\*\*写入异步生效\*\*：本接口返回 `ok` 仅表示已写入 Source 数据；网表 / DRC / 区域查询等接口异步刷新， 通常需等待约 1 秒才能读到本次改动；写后立即验证须使用 Source 的 `get` / `getGeometry`<!-- -->， 或等待约 1 秒后重试；紧随其后的旧快照不代表写入失败 ADD since EDA v4.1.83  cli - 本接口直接操作工程源数据，无需前端已打开对应图页

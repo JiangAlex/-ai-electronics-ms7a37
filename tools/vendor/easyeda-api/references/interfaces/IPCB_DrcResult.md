@@ -1,1 +1,196 @@
-IyBJUENCXF9EcmNSZXN1bHQgaW50ZXJmYWNlCgpEUkMg57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfRHJjUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGVja2VkQXQ/XSguL0lQQ0JfRHJjUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA6L+R5LiA5qyh5qOA5p+l5pe26Ze05oizCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmFpbGVkSXRlbXNdKC4vSVBDQl9EcmNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuajgOafpeWksei0peeahOinhOWImeaVsOmHj++8jOWkp+S6jiBgMGAg6KGo56S657uT5p6c5LiN5a6M5pW0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ3JvdXBzP10oLi9JUENCX0RyY1Jlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDt7IG5hbWU6IHN0cmluZzsgY291bnQ6IG51bWJlciB9Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YiG57uE57uf6K6h77yI5LuFIGBjaGVja0RldGFpbGVkKHsgaW5jbHVkZUdyb3VwczogdHJ1ZSB9KWAg6L+U5Zue77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhdGVdKC4vSVBDQl9EcmNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ25vdENoZWNrZWQnIFx8ICdjaGVja2luZycgXHwgJ3Bhc3NlZCcgXHwgJ2ZhaWxlZCcgXHwgJ2luY29tcGxldGUnCgo8L3RkPjx0ZD4KCuajgOafpeeKtuaAgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvdGFsQ291bnRdKC4vSVBDQl9EcmNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCui/neinhOaAu+aVsAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Zpb2xhdGlvbnNdKC4vSVBDQl9EcmNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lQQ0JcX0RyY1Zpb2xhdGlvbl0oLi9JUENCX0RyY1Zpb2xhdGlvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK6L+d6KeE5piO57uGCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNoZWNrZWRhdAoKIyBJUENCXF9EcmNSZXN1bHQuY2hlY2tlZEF0IHByb3BlcnR5CgrmnIDov5HkuIDmrKHmo4Dmn6Xml7bpl7TmiLMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGVja2VkQXQ/OiBudW1iZXI7CmBgYAoKIyMjIGZhaWxlZGl0ZW1zCgojIElQQ0JcX0RyY1Jlc3VsdC5mYWlsZWRJdGVtcyBwcm9wZXJ0eQoK5qOA5p+l5aSx6LSl55qE6KeE5YiZ5pWw6YeP77yM5aSn5LqOIGAwYCDooajnpLrnu5PmnpzkuI3lrozmlbQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmYWlsZWRJdGVtczogbnVtYmVyOwpgYGAKCiMjIyBncm91cHMKCiMgSVBDQlxfRHJjUmVzdWx0Lmdyb3VwcyBwcm9wZXJ0eQoK5YiG57uE57uf6K6h77yI5LuFIGBjaGVja0RldGFpbGVkKHsgaW5jbHVkZUdyb3VwczogdHJ1ZSB9KWAg6L+U5Zue77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ3JvdXBzPzogQXJyYXk8eyBuYW1lOiBzdHJpbmc7IGNvdW50OiBudW1iZXIgfT47CmBgYAoKIyMjIHN0YXRlCgojIElQQ0JcX0RyY1Jlc3VsdC5zdGF0ZSBwcm9wZXJ0eQoK5qOA5p+l54q25oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhdGU6ICdub3RDaGVja2VkJyB8ICdjaGVja2luZycgfCAncGFzc2VkJyB8ICdmYWlsZWQnIHwgJ2luY29tcGxldGUnOwpgYGAKCiMjIyB0b3RhbGNvdW50CgojIElQQ0JcX0RyY1Jlc3VsdC50b3RhbENvdW50IHByb3BlcnR5Cgrov53op4TmgLvmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3RhbENvdW50OiBudW1iZXI7CmBgYAoKIyMjIHZpb2xhdGlvbnMKCiMgSVBDQlxfRHJjUmVzdWx0LnZpb2xhdGlvbnMgcHJvcGVydHkKCui/neinhOaYjue7hgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpb2xhdGlvbnM6IEFycmF5PElQQ0JfRHJjVmlvbGF0aW9uPjsKYGBgCg==
+# IPCB\_DrcResult interface
+
+DRC 结果
+
+## Signature
+
+```typescript
+interface IPCB_DrcResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checkedAt?](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最近一次检查时间戳
+
+</td></tr>
+<tr><td>
+
+[failedItems](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+检查失败的规则数量，大于 `0` 表示结果不完整
+
+</td></tr>
+<tr><td>
+
+[groups?](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;{ name: string; count: number }&gt;
+
+</td><td>
+
+_(Optional)_ 分组统计（仅 `checkDetailed({ includeGroups: true })` 返回）
+
+</td></tr>
+<tr><td>
+
+[state](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+'notChecked' \| 'checking' \| 'passed' \| 'failed' \| 'incomplete'
+
+</td><td>
+
+检查状态
+
+</td></tr>
+<tr><td>
+
+[totalCount](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+违规总数
+
+</td></tr>
+<tr><td>
+
+[violations](./IPCB_DrcResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPCB\_DrcViolation](./IPCB_DrcViolation.md)<!-- -->&gt;
+
+</td><td>
+
+违规明细
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checkedat
+
+# IPCB\_DrcResult.checkedAt property
+
+最近一次检查时间戳
+
+## Signature
+
+```typescript
+checkedAt?: number;
+```
+
+### faileditems
+
+# IPCB\_DrcResult.failedItems property
+
+检查失败的规则数量，大于 `0` 表示结果不完整
+
+## Signature
+
+```typescript
+failedItems: number;
+```
+
+### groups
+
+# IPCB\_DrcResult.groups property
+
+分组统计（仅 `checkDetailed({ includeGroups: true })` 返回）
+
+## Signature
+
+```typescript
+groups?: Array<{ name: string; count: number }>;
+```
+
+### state
+
+# IPCB\_DrcResult.state property
+
+检查状态
+
+## Signature
+
+```typescript
+state: 'notChecked' | 'checking' | 'passed' | 'failed' | 'incomplete';
+```
+
+### totalcount
+
+# IPCB\_DrcResult.totalCount property
+
+违规总数
+
+## Signature
+
+```typescript
+totalCount: number;
+```
+
+### violations
+
+# IPCB\_DrcResult.violations property
+
+违规明细
+
+## Signature
+
+```typescript
+violations: Array<IPCB_DrcViolation>;
+```

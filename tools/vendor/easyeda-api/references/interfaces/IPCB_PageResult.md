@@ -1,1 +1,142 @@
-IyBJUENCXF9QYWdlUmVzdWx0IGludGVyZmFjZQoK5YiG6aG157uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUGFnZVJlc3VsdDxUPgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGFzTW9yZV0oLi9JUENCX1BhZ2VSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbov5jmnInkuIvkuIDpobUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpdGVtc10oLi9JUENCX1BhZ2VSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7VCZndDsKCjwvdGQ+PHRkPgoK5b2T5YmN6aG15pWw5o2uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV4dEN1cnNvcj9dKC4vSVBDQl9QYWdlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5LiL5LiA6aG15ri45qCH77yM5peg5pu05aSa5pWw5o2u5pe25Li6IGB1bmRlZmluZWRgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG90YWw/XSguL0lQQ0JfUGFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOespuWQiOadoeS7tueahOaAu+aVsAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoYXNtb3JlCgojIElQQ0JcX1BhZ2VSZXN1bHQuaGFzTW9yZSBwcm9wZXJ0eQoK5piv5ZCm6L+Y5pyJ5LiL5LiA6aG1CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGFzTW9yZTogYm9vbGVhbjsKYGBgCgojIyMgaXRlbXMKCiMgSVBDQlxfUGFnZVJlc3VsdC5pdGVtcyBwcm9wZXJ0eQoK5b2T5YmN6aG15pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXRlbXM6IEFycmF5PFQ+OwpgYGAKCiMjIyBuZXh0Y3Vyc29yCgojIElQQ0JcX1BhZ2VSZXN1bHQubmV4dEN1cnNvciBwcm9wZXJ0eQoK5LiL5LiA6aG15ri45qCH77yM5peg5pu05aSa5pWw5o2u5pe25Li6IGB1bmRlZmluZWRgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV4dEN1cnNvcj86IHN0cmluZzsKYGBgCgojIyMgdG90YWwKCiMgSVBDQlxfUGFnZVJlc3VsdC50b3RhbCBwcm9wZXJ0eQoK56ym5ZCI5p2h5Lu255qE5oC75pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG90YWw/OiBudW1iZXI7CmBgYAo=
+# IPCB\_PageResult interface
+
+分页结果
+
+## Signature
+
+```typescript
+interface IPCB_PageResult<T>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[hasMore](./IPCB_PageResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否还有下一页
+
+</td></tr>
+<tr><td>
+
+[items](./IPCB_PageResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;T&gt;
+
+</td><td>
+
+当前页数据
+
+</td></tr>
+<tr><td>
+
+[nextCursor?](./IPCB_PageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 下一页游标，无更多数据时为 `undefined`
+
+</td></tr>
+<tr><td>
+
+[total?](./IPCB_PageResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 符合条件的总数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### hasmore
+
+# IPCB\_PageResult.hasMore property
+
+是否还有下一页
+
+## Signature
+
+```typescript
+hasMore: boolean;
+```
+
+### items
+
+# IPCB\_PageResult.items property
+
+当前页数据
+
+## Signature
+
+```typescript
+items: Array<T>;
+```
+
+### nextcursor
+
+# IPCB\_PageResult.nextCursor property
+
+下一页游标，无更多数据时为 `undefined`
+
+## Signature
+
+```typescript
+nextCursor?: string;
+```
+
+### total
+
+# IPCB\_PageResult.total property
+
+符合条件的总数
+
+## Signature
+
+```typescript
+total?: number;
+```

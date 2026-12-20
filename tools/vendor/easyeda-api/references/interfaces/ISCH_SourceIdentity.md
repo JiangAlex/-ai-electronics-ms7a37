@@ -1,1 +1,150 @@
-IyBJU0NIXF9Tb3VyY2VJZGVudGl0eSBpbnRlcmZhY2UKCua6kOaVsOaNruaOpeWPo+ebruagh+agh+ivhgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoKIyMgUmVtYXJrcwoK5rqQ5pWw5o2u5o6l5Y+j5LiN5a2Y5Zyo44CM5b2T5YmN5Zu+6aG144CN6L+Z5LiA6ZqQ5byP5LiK5LiL5paH77yM5q+P5Liq5pa55rOV55qE5YWl5Y+C5b+F6aG75ZCM5pe25pC65bimIGBwcm9qZWN0SWRgIC8gYHNjaGVtYXRpY05hbWVgIC8gYHBhZ2VOYW1lYCDkuInmrrXvvJsgYHNjaGVtYXRpY05hbWVgIOWcqOW3peeoi+WGheWUr+S4gO+8jGBwYWdlTmFtZWAg5Zyo5YW25omA5bGe5Y6f55CG5Zu+5YaF5ZSv5LiA77yM5Lik6ICF57uE5ZCI5Y2z5YWo5bGA5ZSv5LiA44CCIOW3peeoi+WkmuW8gO+8iFBSTy0xNTYzNjTvvInkuIvov5jpnIAgYGJyYW5jaFV1aWRgIOaJjeiDveWumuS9jeW3peeoi+mAmumBk++8muaYvuW8j+e7meWHuuaXtuS8mOWFiO+8jCDnnIHnlaXml7bmjInlvZPliY3mv4DmtLvlt6XnqIvnmoTlvZPliY3liIbmlK/lm57pgIDvvIjlhaXlj4Llt6XnqIvkuI3mmK/mv4DmtLvlt6XnqIvml7bml6Dms5Xlm57pgIDvvIzlsIbov5Tlm54gYFBBUkFNX1JFUVVJUkVEYDwhLS0gLS0+77yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JyYW5jaFV1aWQ/XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliIbmlK8gVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BhZ2VOYW1lXSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvumhteWQjeensO+8jOWcqOWFtuaJgOWxnuWOn+eQhuWbvuWGheWUr+S4gAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2plY3RJZF0oLi9JU0NIX1NvdXJjZUlkZW50aXR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjaGVtYXRpY05hbWVdKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Y6f55CG5Zu+5ZCN56ew77yM5Zyo5bel56iL5YaF5ZSv5LiACgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJyYW5jaHV1aWQKCiMgSVNDSFxfU291cmNlSWRlbnRpdHkuYnJhbmNoVXVpZCBwcm9wZXJ0eQoK5YiG5pSvIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApicmFuY2hVdWlkPzogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuaYvuW8j+e7meWHuuaXtuS8mOWFiO+8m+ecgeeVpeaXtuWbnumAgOW9k+WJjea/gOa0u+W3peeoi+eahOW9k+WJjeWIhuaUr+OAgiB2MiAvIOaXoOWIhuaUr+W3peeoi+ivt+aYvuW8j+S8oCBgJydgPCEtLSAtLT7vvIjnvLrnnIHkuI7jgIzml6DliIbmlK/jgI3lnKjpgJrpgZPlkI3kuIrkuI3lj6/ljLrliIbvvIkKCiMjIyBwYWdlbmFtZQoKIyBJU0NIXF9Tb3VyY2VJZGVudGl0eS5wYWdlTmFtZSBwcm9wZXJ0eQoK5Zu+6aG15ZCN56ew77yM5Zyo5YW25omA5bGe5Y6f55CG5Zu+5YaF5ZSv5LiACgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFnZU5hbWU6IHN0cmluZzsKYGBgCgojIyMgcHJvamVjdGlkCgojIElTQ0hcX1NvdXJjZUlkZW50aXR5LnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCgojIyMgc2NoZW1hdGljbmFtZQoKIyBJU0NIXF9Tb3VyY2VJZGVudGl0eS5zY2hlbWF0aWNOYW1lIHByb3BlcnR5Cgrljp/nkIblm77lkI3np7DvvIzlnKjlt6XnqIvlhoXllK/kuIAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAo=
+# ISCH\_SourceIdentity interface
+
+源数据接口目标标识
+
+## Signature
+
+```typescript
+interface ISCH_SourceIdentity
+```
+
+## Remarks
+
+源数据接口不存在「当前图页」这一隐式上下文，每个方法的入参必须同时携带 `projectId` / `schematicName` / `pageName` 三段； `schematicName` 在工程内唯一，`pageName` 在其所属原理图内唯一，两者组合即全局唯一。 工程多开（PRO-156364）下还需 `branchUuid` 才能定位工程通道：显式给出时优先， 省略时按当前激活工程的当前分支回退（入参工程不是激活工程时无法回退，将返回 `PARAM_REQUIRED`<!-- -->）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[branchUuid?](./ISCH_SourceIdentity.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 分支 UUID
+
+</td></tr>
+<tr><td>
+
+[pageName](./ISCH_SourceIdentity.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图页名称，在其所属原理图内唯一
+
+</td></tr>
+<tr><td>
+
+[projectId](./ISCH_SourceIdentity.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[schematicName](./ISCH_SourceIdentity.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图名称，在工程内唯一
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### branchuuid
+
+# ISCH\_SourceIdentity.branchUuid property
+
+分支 UUID
+
+## Signature
+
+```typescript
+branchUuid?: string;
+```
+
+## Remarks
+
+显式给出时优先；省略时回退当前激活工程的当前分支。 v2 / 无分支工程请显式传 `''`<!-- -->（缺省与「无分支」在通道名上不可区分）
+
+### pagename
+
+# ISCH\_SourceIdentity.pageName property
+
+图页名称，在其所属原理图内唯一
+
+## Signature
+
+```typescript
+pageName: string;
+```
+
+### projectid
+
+# ISCH\_SourceIdentity.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### schematicname
+
+# ISCH\_SourceIdentity.schematicName property
+
+原理图名称，在工程内唯一
+
+## Signature
+
+```typescript
+schematicName: string;
+```

@@ -1,1 +1,22 @@
-IyEvYmluL2Jhc2gKIyBUYXNrIDc6IHJ1biBhbGwgNSBjb25maWdzIGluIG9yZGVyLCBzd2l0Y2hpbmcgdGhlIHJlbW90ZSBtb2RlbCBhcyBuZWVkZWQuCiMgUmVzdW1hYmxlOiBydW5fZXZhbC5weSBza2lwcyBpdGVtcyBhbHJlYWR5IGluIHJlc3VsdHMvPGNvbmZpZz4uanNvbmwuCiMgICBub2h1cCAuL3J1bl9hbGwuc2ggPiByZXN1bHRzL3J1bl9hbGwubG9nIDI+JjEgJgpzZXQgLXVvIHBpcGVmYWlsCmNkICIkKGRpcm5hbWUgIiQwIikiCkhPU1Q9YWxleF9jaGlhbmdAMTAwLjcwLjE2Mi4zNgpkZWNsYXJlIC1BIFNFUlZFPShbUTMtSW5zdF09cXdlbjMtaW5zdCBbUTQtb2ZmXT1xd2VuNCBbUTQtbG93XT1xd2VuNCBbUTMtVGhpbmtdPXF3ZW4zLXRoaW5rIFtRNC1oaWdoXT1xd2VuNCBbUTM1LW9mZl09cXdlbjM1LTliIFtRMzUtdGhpbmtdPXF3ZW4zNS05YikKQ1VSUkVOVD0iIgpmb3IgQyBpbiAke0NPTkZJR1M6LVEzLUluc3QgUTQtb2ZmIFE0LWxvdyBRMy1UaGluayBRNC1oaWdofTsgZG8KICBNPSR7U0VSVkVbJENdfQogIGlmIFsgIiRNIiAhPSAiJENVUlJFTlQiIF07IHRoZW4KICAgIGVjaG8gIiQoZGF0ZSAnKyVGICVUJykgc3RhcnQgc2VydmVyICRNIgogICAgc3NoIC1vIEJhdGNoTW9kZT15ZXMgIiRIT1NUIiAifi9sbG0vc2VydmUuc2ggJE0gPi9kZXYvbnVsbDsgZm9yIGkgaW4gXCQoc2VxIDEgMTAwKTsgZG8gc2xlZXAgMzsgTD1+L2xsbS9sb2dzL1wkKGxzIC10IH4vbGxtL2xvZ3MgfCBncmVwIHNlcnZlcl8kTSB8IGhlYWQgLTEpOyBncmVwIC1xRSAnbGlzdGVuaW5nfGV4aXRpbmcnIFwkTCAmJiBicmVhazsgZG9uZTsgZ3JlcCAtcSBsaXN0ZW5pbmcgXCRMIiBcCiAgICAgIHx8IHsgZWNobyAic2VydmVyICRNIGZhaWxlZCB0byBzdGFydCI7IGV4aXQgMTsgfQogICAgQ1VSUkVOVD0kTQogIGZpCiAgZWNobyAiJChkYXRlICcrJUYgJVQnKSBydW4gJEMiCiAgcHl0aG9uMyBydW5fZXZhbC5weSBydW4gLS1jb25maWcgIiRDIgogIHB5dGhvbjMgcnVuX2V2YWwucHkgc3VtbWFyaXplID4gL2Rldi9udWxsCmRvbmUKZWNobyAiJChkYXRlICcrJUYgJVQnKSBBTExfRE9ORSIK
+#!/bin/bash
+# Task 7: run all 5 configs in order, switching the remote model as needed.
+# Resumable: run_eval.py skips items already in results/<config>.jsonl.
+#   nohup ./run_all.sh > results/run_all.log 2>&1 &
+set -uo pipefail
+cd "$(dirname "$0")"
+HOST=alex_chiang@100.70.162.36
+declare -A SERVE=([Q3-Inst]=qwen3-inst [Q4-off]=qwen4 [Q4-low]=qwen4 [Q3-Think]=qwen3-think [Q4-high]=qwen4 [Q35-off]=qwen35-9b [Q35-think]=qwen35-9b)
+CURRENT=""
+for C in ${CONFIGS:-Q3-Inst Q4-off Q4-low Q3-Think Q4-high}; do
+  M=${SERVE[$C]}
+  if [ "$M" != "$CURRENT" ]; then
+    echo "$(date '+%F %T') start server $M"
+    ssh -o BatchMode=yes "$HOST" "~/llm/serve.sh $M >/dev/null; for i in \$(seq 1 100); do sleep 3; L=~/llm/logs/\$(ls -t ~/llm/logs | grep server_$M | head -1); grep -qE 'listening|exiting' \$L && break; done; grep -q listening \$L" \
+      || { echo "server $M failed to start"; exit 1; }
+    CURRENT=$M
+  fi
+  echo "$(date '+%F %T') run $C"
+  python3 run_eval.py run --config "$C"
+  python3 run_eval.py summarize > /dev/null
+done
+echo "$(date '+%F %T') ALL_DONE"

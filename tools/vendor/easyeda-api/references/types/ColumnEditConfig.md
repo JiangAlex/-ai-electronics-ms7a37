@@ -1,1 +1,13 @@
-IyBDb2x1bW5FZGl0Q29uZmlnIHR5cGUKCuS6lOenjee8lui+keWZqOexu+Wei+mFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgQ29sdW1uRWRpdENvbmZpZwoJPSBJbnB1dEVkaXRDb25maWcgfCBOdW1iZXJFZGl0Q29uZmlnIHwgU2VsZWN0RWRpdENvbmZpZyB8IFRleHRhcmVhRWRpdENvbmZpZyB8IENoZWNrYm94RWRpdENvbmZpZzsKYGBgCiMjIFJlZmVyZW5jZXMKCltJbnB1dEVkaXRDb25maWddKC4uL2ludGVyZmFjZXMvSW5wdXRFZGl0Q29uZmlnLm1kKTwhLS0gLS0+LCBbTnVtYmVyRWRpdENvbmZpZ10oLi4vaW50ZXJmYWNlcy9OdW1iZXJFZGl0Q29uZmlnLm1kKTwhLS0gLS0+LCBbU2VsZWN0RWRpdENvbmZpZ10oLi4vaW50ZXJmYWNlcy9TZWxlY3RFZGl0Q29uZmlnLm1kKTwhLS0gLS0+LCBbVGV4dGFyZWFFZGl0Q29uZmlnXSguLi9pbnRlcmZhY2VzL1RleHRhcmVhRWRpdENvbmZpZy5tZCk8IS0tIC0tPiwgW0NoZWNrYm94RWRpdENvbmZpZ10oLi4vaW50ZXJmYWNlcy9DaGVja2JveEVkaXRDb25maWcubWQp
+# ColumnEditConfig type
+
+五种编辑器类型配置
+
+## Signature
+
+```typescript
+type ColumnEditConfig
+	= InputEditConfig | NumberEditConfig | SelectEditConfig | TextareaEditConfig | CheckboxEditConfig;
+```
+## References
+
+[InputEditConfig](../interfaces/InputEditConfig.md)<!-- -->, [NumberEditConfig](../interfaces/NumberEditConfig.md)<!-- -->, [SelectEditConfig](../interfaces/SelectEditConfig.md)<!-- -->, [TextareaEditConfig](../interfaces/TextareaEditConfig.md)<!-- -->, [CheckboxEditConfig](../interfaces/CheckboxEditConfig.md)

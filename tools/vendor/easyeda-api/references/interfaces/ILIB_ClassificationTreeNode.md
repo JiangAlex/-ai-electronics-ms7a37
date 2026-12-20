@@ -1,1 +1,123 @@
-IyBJTElCXF9DbGFzc2lmaWNhdGlvblRyZWVOb2RlIGludGVyZmFjZQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjMuMjsgZHJvcHBlZCBFREEgdjMuMwoK5YiG57G75qCR6IqC54K577yI5bimIFVVSUTvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9DbGFzc2lmaWNhdGlvblRyZWVOb2RlCmBgYAoKIyMgUmVtYXJrcwoK5LiOIFtJTElCXF9DbGFzc2lmaWNhdGlvbk5vZGVdKC4vSUxJQl9DbGFzc2lmaWNhdGlvbk5vZGUubWQpIOeahOWMuuWIq++8muacrOexu+Wei+iKgueCueW4puWIhuexuyBVVUlE77yM5LiUIGBjaGlsZHJlbmAg55qE5YWD57Sg5LiN5YaN5bWM5aWXIGBjaGlsZHJlbmAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hpbGRyZW4/XSguL0lMSUJfQ2xhc3NpZmljYXRpb25UcmVlTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfQ2xhc3NpZmljYXRpb25SZWZdKC4vSUxJQl9DbGFzc2lmaWNhdGlvblJlZi5tZCk8IS0tIC0tPiZndDsgXHwgdW5kZWZpbmVkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrZDliIbnsbvoioLngrnmlbDnu4TvvIzlhYPntKDkuI3lho3ltYzlpZcgYGNoaWxkcmVuYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSUxJQl9DbGFzc2lmaWNhdGlvblRyZWVOb2RlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrliIbnsbvlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lMSUJfQ2xhc3NpZmljYXRpb25UcmVlTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YiG57G7IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW4KCiMgSUxJQlxfQ2xhc3NpZmljYXRpb25UcmVlTm9kZS5jaGlsZHJlbiBwcm9wZXJ0eQoK5a2Q5YiG57G76IqC54K55pWw57uE77yM5YWD57Sg5LiN5YaN5bWM5aWXIGBjaGlsZHJlbmAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGlsZHJlbj86IEFycmF5PElMSUJfQ2xhc3NpZmljYXRpb25SZWY+IHwgdW5kZWZpbmVkOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uVHJlZU5vZGUubmFtZSBwcm9wZXJ0eQoK5YiG57G75ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uVHJlZU5vZGUudXVpZCBwcm9wZXJ0eQoK5YiG57G7IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_ClassificationTreeNode interface
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+分类树节点（带 UUID）
+
+## Signature
+
+```typescript
+interface ILIB_ClassificationTreeNode
+```
+
+## Remarks
+
+与 [ILIB\_ClassificationNode](./ILIB_ClassificationNode.md) 的区别：本类型节点带分类 UUID，且 `children` 的元素不再嵌套 `children`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./ILIB_ClassificationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_ClassificationRef](./ILIB_ClassificationRef.md)<!-- -->&gt; \| undefined
+
+</td><td>
+
+_(Optional)_ 子分类节点数组，元素不再嵌套 `children`
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_ClassificationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分类名称
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_ClassificationTreeNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分类 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# ILIB\_ClassificationTreeNode.children property
+
+子分类节点数组，元素不再嵌套 `children`
+
+## Signature
+
+```typescript
+children?: Array<ILIB_ClassificationRef> | undefined;
+```
+
+### name
+
+# ILIB\_ClassificationTreeNode.name property
+
+分类名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_ClassificationTreeNode.uuid property
+
+分类 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

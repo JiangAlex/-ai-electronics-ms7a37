@@ -1,1 +1,119 @@
-IyBJUE5MXF9GaWx0ZXJHcm91cCBpbnRlcmZhY2UKCui/h+a7pOWIhue7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0ZpbHRlckdyb3VwCmBgYAoKIyMgUmVtYXJrcwoK5oqK6L+H5ruk6aG55oyJ5ZCr5LmJ5b2S5oiQ5LiA57uE77yM6L+H5ruk6Z2i5p2/5LiK5bCx5piv5LiA5Z2X5Yy65Z+f77yM5q+U5aaC5oyJ5a+56LGh54q25oCB5YiG5LiA57uE44CB5oyJ5Zu+5YWD57G75Z6L5YiG5LiA57uE44CCIOavj+e7hOacieS4gOS4quS7o+ihqOOAjOWFqOmDqOOAjeeahOmhue+8jOWLvuWug+etieS6juaKiui/meS4gOe7hOmHjOeahOmhueaVtOS9k+aJk+W8gOaIluWFs+mXreOAggoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGxLZXldKC4vSVBOTF9GaWx0ZXJHcm91cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5pys57uE44CM5YWo6YOo44CN6aG555qE5qCH6K+G77yM5Yu+6YCJ5a6D562J5LqO5pW057uE5LiA6LW35byA5YWzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXRlbXNdKC4vSVBOTF9GaWx0ZXJHcm91cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVBOTFxfRmlsdGVySXRlbV0oLi9JUE5MX0ZpbHRlckl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuacrOe7hOWMheWQq+eahOi/h+a7pOmhuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lQTkxfRmlsdGVyR3JvdXAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWIhue7hOWQje+8jOWmguaMieWvueixoeeKtuaAgeWIhue7hOOAgeaMieWbvuWFg+exu+Wei+WIhue7hAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhbGxrZXkKCiMgSVBOTFxfRmlsdGVyR3JvdXAuYWxsS2V5IHByb3BlcnR5CgrmnKznu4TjgIzlhajpg6jjgI3pobnnmoTmoIfor4bvvIzli77pgInlroPnrYnkuo7mlbTnu4TkuIDotbflvIDlhbMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbGxLZXk6IHN0cmluZzsKYGBgCgojIyMgaXRlbXMKCiMgSVBOTFxfRmlsdGVyR3JvdXAuaXRlbXMgcHJvcGVydHkKCuacrOe7hOWMheWQq+eahOi/h+a7pOmhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cml0ZW1zOiBBcnJheTxJUE5MX0ZpbHRlckl0ZW0+OwpgYGAKCiMjIyB0aXRsZQoKIyBJUE5MXF9GaWx0ZXJHcm91cC50aXRsZSBwcm9wZXJ0eQoK5YiG57uE5ZCN77yM5aaC5oyJ5a+56LGh54q25oCB5YiG57uE44CB5oyJ5Zu+5YWD57G75Z6L5YiG57uECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU6IHN0cmluZzsKYGBgCg==
+# IPNL\_FilterGroup interface
+
+过滤分组
+
+## Signature
+
+```typescript
+interface IPNL_FilterGroup
+```
+
+## Remarks
+
+把过滤项按含义归成一组，过滤面板上就是一块区域，比如按对象状态分一组、按图元类型分一组。 每组有一个代表「全部」的项，勾它等于把这一组里的项整体打开或关闭。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[allKey](./IPNL_FilterGroup.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+本组「全部」项的标识，勾选它等于整组一起开关
+
+</td></tr>
+<tr><td>
+
+[items](./IPNL_FilterGroup.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPNL\_FilterItem](./IPNL_FilterItem.md)<!-- -->&gt;
+
+</td><td>
+
+本组包含的过滤项
+
+</td></tr>
+<tr><td>
+
+[title](./IPNL_FilterGroup.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分组名，如按对象状态分组、按图元类型分组
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### allkey
+
+# IPNL\_FilterGroup.allKey property
+
+本组「全部」项的标识，勾选它等于整组一起开关
+
+## Signature
+
+```typescript
+allKey: string;
+```
+
+### items
+
+# IPNL\_FilterGroup.items property
+
+本组包含的过滤项
+
+## Signature
+
+```typescript
+items: Array<IPNL_FilterItem>;
+```
+
+### title
+
+# IPNL\_FilterGroup.title property
+
+分组名，如按对象状态分组、按图元类型分组
+
+## Signature
+
+```typescript
+title: string;
+```

@@ -1,1 +1,250 @@
-IyBJUENCXF9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucyBpbnRlcmZhY2UKCuebtOe6v+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltlbmRYP10oLi9JUENCX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uI5q2i5L2N572uIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRZP10oLi9JUENCX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uI5q2i5L2N572uIFkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVBDQl9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZMaW5lXSguLi90eXBlcy9UUENCX0xheWVyc09mTGluZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVXaWR0aD9dKC4vSVBDQl9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+WuvQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldD9dKC4vSVBDQl9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe9kee7nOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUxvY2s/XSguL0lQQ0JfUHJpbWl0aXZlTGluZU1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRYP10oLi9JUENCX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6LW35aeL5L2N572uIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFk/XSguL0lQQ0JfUHJpbWl0aXZlTGluZU1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDotbflp4vkvY3nva4gWQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBlbmR4CgojIElQQ0JcX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLmVuZFggcHJvcGVydHkKCue7iOatouS9jee9riBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kWD86IG51bWJlcjsKYGBgCgojIyMgZW5keQoKIyBJUENCXF9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5lbmRZIHByb3BlcnR5Cgrnu4jmraLkvY3nva4gWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFk/OiBudW1iZXI7CmBgYAoKIyMjIGxheWVyCgojIElQQ0JcX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLmxheWVyIHByb3BlcnR5CgrlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IFRQQ0JfTGF5ZXJzT2ZMaW5lOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVBDQlxfUHJpbWl0aXZlTGluZU1vZGlmeU9wdGlvbnMubGluZVdpZHRoIHByb3BlcnR5Cgrnur/lrr0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIG5ldAoKIyBJUENCXF9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldD86IHN0cmluZzsKYGBgCgojIyMgcHJpbWl0aXZlbG9jawoKIyBJUENCXF9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5wcmltaXRpdmVMb2NrIHByb3BlcnR5CgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrPzogYm9vbGVhbjsKYGBgCgojIyMgc3RhcnR4CgojIElQQ0JcX1ByaW1pdGl2ZUxpbmVNb2RpZnlPcHRpb25zLnN0YXJ0WCBwcm9wZXJ0eQoK6LW35aeL5L2N572uIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGFydFg/OiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eQoKIyBJUENCXF9QcmltaXRpdmVMaW5lTW9kaWZ5T3B0aW9ucy5zdGFydFkgcHJvcGVydHkKCui1t+Wni+S9jee9riBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRZPzogbnVtYmVyOwpgYGAK
+# IPCB\_PrimitiveLineModifyOptions interface
+
+直线修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveLineModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[endX?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止位置 X
+
+</td></tr>
+<tr><td>
+
+[endY?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止位置 Y
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfLine](../types/TPCB_LayersOfLine.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[startX?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始位置 X
+
+</td></tr>
+<tr><td>
+
+[startY?](./IPCB_PrimitiveLineModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始位置 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### endx
+
+# IPCB\_PrimitiveLineModifyOptions.endX property
+
+终止位置 X
+
+## Signature
+
+```typescript
+endX?: number;
+```
+
+### endy
+
+# IPCB\_PrimitiveLineModifyOptions.endY property
+
+终止位置 Y
+
+## Signature
+
+```typescript
+endY?: number;
+```
+
+### layer
+
+# IPCB\_PrimitiveLineModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfLine;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveLineModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### net
+
+# IPCB\_PrimitiveLineModifyOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveLineModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### startx
+
+# IPCB\_PrimitiveLineModifyOptions.startX property
+
+起始位置 X
+
+## Signature
+
+```typescript
+startX?: number;
+```
+
+### starty
+
+# IPCB\_PrimitiveLineModifyOptions.startY property
+
+起始位置 Y
+
+## Signature
+
+```typescript
+startY?: number;
+```

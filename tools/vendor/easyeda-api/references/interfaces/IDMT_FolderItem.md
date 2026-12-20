@@ -1,1 +1,225 @@
-IyBJRE1UXF9Gb2xkZXJJdGVtIGludGVyZmFjZQoKRm9sZGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfRm9sZGVySXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hpbGRyZW5Gb2xkZXJzVXVpZD9dKC4vSURNVF9Gb2xkZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExpc3Qgb2YgY2hpbGQgZm9sZGVyIFVVSURzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lETVRfRm9sZGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEZvbGRlciBkZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0ZW1UeXBlXSguL0lETVRfRm9sZGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKYHJlYWRvbmx5YAoKPC90ZD48dGQ+CgpbRURNVFxfSXRlbVR5cGUuRk9MREVSXSguLi9lbnVtcy9FRE1UX0l0ZW1UeXBlLm1kKQoKPC90ZD48dGQ+CgpQcm9qZWN0IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lETVRfRm9sZGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRm9sZGVyIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYXJlbnRGb2xkZXJVdWlkXSguL0lETVRfRm9sZGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUGFyZW50IGZvbGRlciBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGVhbVV1aWRdKC4vSURNVF9Gb2xkZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpVVUlEIG9mIHRoZSB0ZWFtIGl0IGJlbG9uZ3MgdG8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lETVRfRm9sZGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRm9sZGVyIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW5mb2xkZXJzdXVpZAoKIyBJRE1UXF9Gb2xkZXJJdGVtLmNoaWxkcmVuRm9sZGVyc1V1aWQgcHJvcGVydHkKCkxpc3Qgb2YgY2hpbGQgZm9sZGVyIFVVSURzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hpbGRyZW5Gb2xkZXJzVXVpZD86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElETVRcX0ZvbGRlckl0ZW0uZGVzY3JpcHRpb24gcHJvcGVydHkKCkZvbGRlciBkZXNjcmlwdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlc2NyaXB0aW9uPzogc3RyaW5nOwpgYGAKCiMjIyBpdGVtdHlwZQoKIyBJRE1UXF9Gb2xkZXJJdGVtLml0ZW1UeXBlIHByb3BlcnR5CgpQcm9qZWN0IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seSBpdGVtVHlwZTogRURNVF9JdGVtVHlwZS5GT0xERVI7CmBgYAoKIyMjIG5hbWUKCiMgSURNVFxfRm9sZGVySXRlbS5uYW1lIHByb3BlcnR5CgpGb2xkZXIgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgcGFyZW50Zm9sZGVydXVpZAoKIyBJRE1UXF9Gb2xkZXJJdGVtLnBhcmVudEZvbGRlclV1aWQgcHJvcGVydHkKClBhcmVudCBmb2xkZXIgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhcmVudEZvbGRlclV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdGVhbXV1aWQKCiMgSURNVFxfRm9sZGVySXRlbS50ZWFtVXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgdGVhbSBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGVhbVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJRE1UXF9Gb2xkZXJJdGVtLnV1aWQgcHJvcGVydHkKCkZvbGRlciBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IDMT\_FolderItem interface
+
+Folder property
+
+## Signature
+
+```typescript
+interface IDMT_FolderItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[childrenFoldersUuid?](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ List of child folder UUIDs
+
+</td></tr>
+<tr><td>
+
+[description?](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Folder description
+
+</td></tr>
+<tr><td>
+
+[itemType](./IDMT_FolderItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.FOLDER](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder name
+
+</td></tr>
+<tr><td>
+
+[parentFolderUuid](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Parent folder UUID
+
+</td></tr>
+<tr><td>
+
+[teamUuid](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the team it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_FolderItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Folder UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### childrenfoldersuuid
+
+# IDMT\_FolderItem.childrenFoldersUuid property
+
+List of child folder UUIDs
+
+## Signature
+
+```typescript
+childrenFoldersUuid?: Array<string>;
+```
+
+### description
+
+# IDMT\_FolderItem.description property
+
+Folder description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### itemtype
+
+# IDMT\_FolderItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.FOLDER;
+```
+
+### name
+
+# IDMT\_FolderItem.name property
+
+Folder name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### parentfolderuuid
+
+# IDMT\_FolderItem.parentFolderUuid property
+
+Parent folder UUID
+
+## Signature
+
+```typescript
+parentFolderUuid: string;
+```
+
+### teamuuid
+
+# IDMT\_FolderItem.teamUuid property
+
+UUID of the team it belongs to
+
+## Signature
+
+```typescript
+teamUuid: string;
+```
+
+### uuid
+
+# IDMT\_FolderItem.uuid property
+
+Folder UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

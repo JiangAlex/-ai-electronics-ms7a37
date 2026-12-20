@@ -1,1 +1,181 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ0b2xlcmFuY2VMaXN0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5a655beu5YiX6KGoIiwKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICJpZCI6IHsKICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogIuihjOWUr+S4gCBpZCIsCiAgICAgICAgICAgICJ0eXBlIjogInN0cmluZyIKICAgICAgICAgIH0sCiAgICAgICAgICAicGFyYW1ldGVyVHlwZSI6IHsKICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWPguaVsOexu+Wei++8muWZqOS7tuWPguaVsHzmqKHlnovlj4LmlbAiLAogICAgICAgICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgICAiZGV2aWNlIiwKICAgICAgICAgICAgICAibW9kZWwiCiAgICAgICAgICAgIF0KICAgICAgICAgIH0sCiAgICAgICAgICAidGFyZ2V0SWQiOiB7CiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlmajku7blrp7kvosgaWQiLAogICAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgICB9LAogICAgICAgICAgImRlc2lnbmF0b3IiOiB7CiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLkvY3lj7ciLAogICAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgICB9LAogICAgICAgICAgImRldmljZUtpbmQiOiB7CiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlmajku7Yv5qih5Z6L57G75Z6L5Ymv5qCH6aKYIiwKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICAgICAgfSwKICAgICAgICAgICJwYXJhbWV0ZXIiOiB7CiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlj4LmlbDlkI0iLAogICAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgICB9LAogICAgICAgICAgImZpZWxkIjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAic3BpY2Ug5L6n5a2X5q615qCH6K+G77yM5qih5Z6L5Y+C5pWw6KGMPeWPguaVsOmUriIsCiAgICAgICAgICAgICJ0eXBlIjogInN0cmluZyIKICAgICAgICAgIH0sCiAgICAgICAgICAiY3VycmVudFZhbHVlIjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5b2T5YmN5YC8IiwKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICAgICAgfSwKICAgICAgICAgICJ1bml0IjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5Y2V5L2NIiwKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICAgICAgfSwKICAgICAgICAgICJ0b2xlcmFuY2VUeXBlIjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5a655beu57G75YirIiwKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICAgInBlcmNlbnQiLAogICAgICAgICAgICAgICJhYnNvbHV0ZSIKICAgICAgICAgICAgXQogICAgICAgICAgfSwKICAgICAgICAgICJ0b2xlcmFuY2VWYWx1ZSI6IHsKICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWuueW3ruWAvCIsCiAgICAgICAgICAgICJ0eXBlIjogInN0cmluZyIKICAgICAgICAgIH0sCiAgICAgICAgICAiZGlzdHJpYnV0aW9uIjogewogICAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5YiG5biD77yM5LuF6JKZ54m55Y2h5rSbIiwKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICAgImdhdXNzaWFuIiwKICAgICAgICAgICAgICAidW5pZm9ybSIKICAgICAgICAgICAgXQogICAgICAgICAgfSwKICAgICAgICAgICJkZXNjcmlwdGlvbiI6IHsKICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogIuWPguaVsOaPj+i/sCIsCiAgICAgICAgICAgICJ0eXBlIjogInN0cmluZyIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAgICJpZCIsCiAgICAgICAgICAicGFyYW1ldGVyVHlwZSIsCiAgICAgICAgICAidGFyZ2V0SWQiLAogICAgICAgICAgImRlc2lnbmF0b3IiLAogICAgICAgICAgImRldmljZUtpbmQiLAogICAgICAgICAgInBhcmFtZXRlciIsCiAgICAgICAgICAiY3VycmVudFZhbHVlIiwKICAgICAgICAgICJ0b2xlcmFuY2VUeXBlIiwKICAgICAgICAgICJ0b2xlcmFuY2VWYWx1ZSIKICAgICAgICBdLAogICAgICAgICJkZXNjcmlwdGlvbiI6ICLlrrnlt67liJfooajmnaHnm67vvIhNQy9XQyDlhbHnlKjnu5PmnoTvvIkiCiAgICAgIH0KICAgIH0sCiAgICAiYmFzZUFuYWx5c2lzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Z+656GA5YiG5p6QIiwKICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInR5cGUiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi5Z+656GA5YiG5p6Q57G75Z6LIiwKICAgICAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgInRyYW5zaWVudCIsCiAgICAgICAgICAgICJhYyIsCiAgICAgICAgICAgICJkYyIKICAgICAgICAgIF0KICAgICAgICB9LAogICAgICAgICJ0cmFuc2llbnQiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAiIiwKICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIKICAgICAgICB9LAogICAgICAgICJhYyI6IHsKICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICIiLAogICAgICAgICAgInR5cGUiOiAib2JqZWN0IgogICAgICAgIH0sCiAgICAgICAgImRjIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIiIsCiAgICAgICAgICAidHlwZSI6ICJvYmplY3QiCiAgICAgICAgfSwKICAgICAgICAiY29tcGF0TW9kZSI6IHsKICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICLlhbzlrrnmqKHlvI8iLAogICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICJlbnVtIjogWwogICAgICAgICAgICAiaHNhIiwKICAgICAgICAgICAgImx0YSIsCiAgICAgICAgICAgICJwc2EiLAogICAgICAgICAgICAibHRwc2EiCiAgICAgICAgICBdCiAgICAgICAgfQogICAgICB9LAogICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgInR5cGUiCiAgICAgIF0KICAgIH0sCiAgICAib3V0cHV0VmFyaWFibGUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLovpPlh7rlj5jph4/vvIjmjqLpkojkvY3lj7fvvIkiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgIm1lYXN1cmVtZW50VGltZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIueerOaAgcK35rWL6YeP5pe26Ze0IiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJtZWFzdXJlbWVudEZyZXF1ZW5jeSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS6pOa1gcK35rWL6YeP6aKR546HIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJtZWFzdXJlbWVudFZvbHRhZ2UiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnm7TmtYHCt+a1i+mHj+eUteWOi++8iOeVmeepuueUqOaJq+aPj+acgOWQjueCue+8iSIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiZXhwZWN0ZWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpooTmnJ/ojIPlm7QiLAogICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAibWluIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIiIsCiAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgfSwKICAgICAgICAibWF4IjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIiIsCiAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgfQogICAgICB9CiAgICB9LAogICAgImV4cGVjdGVkUGhhc2UiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLkuqTmtYHliIbmnpDnmoTpooTmnJ/nm7jkvY3ojIPlm7QiLAogICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAibWluIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIiIsCiAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgfSwKICAgICAgICAibWF4IjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIiIsCiAgICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAidG9sZXJhbmNlTGlzdCIsCiAgICAiYmFzZUFuYWx5c2lzIiwKICAgICJvdXRwdXRWYXJpYWJsZSIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLmnIDlnY/mg4XlhrXliIbmnpDorr7nva4iCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "toleranceList": {
+      "description": "容差列表",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "行唯一 id",
+            "type": "string"
+          },
+          "parameterType": {
+            "description": "参数类型：器件参数|模型参数",
+            "type": "string",
+            "enum": [
+              "device",
+              "model"
+            ]
+          },
+          "targetId": {
+            "description": "器件实例 id",
+            "type": "string"
+          },
+          "designator": {
+            "description": "位号",
+            "type": "string"
+          },
+          "deviceKind": {
+            "description": "器件/模型类型副标题",
+            "type": "string"
+          },
+          "parameter": {
+            "description": "参数名",
+            "type": "string"
+          },
+          "field": {
+            "description": "spice 侧字段标识，模型参数行=参数键",
+            "type": "string"
+          },
+          "currentValue": {
+            "description": "当前值",
+            "type": "string"
+          },
+          "unit": {
+            "description": "单位",
+            "type": "string"
+          },
+          "toleranceType": {
+            "description": "容差类别",
+            "type": "string",
+            "enum": [
+              "percent",
+              "absolute"
+            ]
+          },
+          "toleranceValue": {
+            "description": "容差值",
+            "type": "string"
+          },
+          "distribution": {
+            "description": "分布，仅蒙特卡洛",
+            "type": "string",
+            "enum": [
+              "gaussian",
+              "uniform"
+            ]
+          },
+          "description": {
+            "description": "参数描述",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "parameterType",
+          "targetId",
+          "designator",
+          "deviceKind",
+          "parameter",
+          "currentValue",
+          "toleranceType",
+          "toleranceValue"
+        ],
+        "description": "容差列表条目（MC/WC 共用结构）"
+      }
+    },
+    "baseAnalysis": {
+      "description": "基础分析",
+      "type": "object",
+      "properties": {
+        "type": {
+          "description": "基础分析类型",
+          "type": "string",
+          "enum": [
+            "transient",
+            "ac",
+            "dc"
+          ]
+        },
+        "transient": {
+          "description": "",
+          "type": "object"
+        },
+        "ac": {
+          "description": "",
+          "type": "object"
+        },
+        "dc": {
+          "description": "",
+          "type": "object"
+        },
+        "compatMode": {
+          "description": "兼容模式",
+          "type": "string",
+          "enum": [
+            "hsa",
+            "lta",
+            "psa",
+            "ltpsa"
+          ]
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "outputVariable": {
+      "description": "输出变量（探针位号）",
+      "type": "string"
+    },
+    "measurementTime": {
+      "description": "瞬态·测量时间",
+      "type": "string"
+    },
+    "measurementFrequency": {
+      "description": "交流·测量频率",
+      "type": "string"
+    },
+    "measurementVoltage": {
+      "description": "直流·测量电压（留空用扫描最后点）",
+      "type": "string"
+    },
+    "expected": {
+      "description": "预期范围",
+      "type": "object",
+      "properties": {
+        "min": {
+          "description": "",
+          "type": "string"
+        },
+        "max": {
+          "description": "",
+          "type": "string"
+        }
+      }
+    },
+    "expectedPhase": {
+      "description": "交流分析的预期相位范围",
+      "type": "object",
+      "properties": {
+        "min": {
+          "description": "",
+          "type": "string"
+        },
+        "max": {
+          "description": "",
+          "type": "string"
+        }
+      }
+    }
+  },
+  "required": [
+    "toleranceList",
+    "baseAnalysis",
+    "outputVariable"
+  ],
+  "description": "最坏情况分析设置"
+}

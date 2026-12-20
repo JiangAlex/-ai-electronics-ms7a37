@@ -1,1 +1,30 @@
-IiIiQnJpbmcgdGhlIHJlbWFpbmluZyBoYXJkLWNvZGVkIGZvbnQgc2l6ZXMgb250byB0aGUgdHlwZSBzY2FsZS4KClRoZSBza2lsbCdzIHJ1bGUgaXMgYXQgbW9zdCAzIGJvZHkgc2l6ZSBzdGVwcyAoYSA0dGggY29tcGFjdCBzdGVwIGlzCmFsbG93ZWQgZm9yIGEgZGVuc2UgZGFzaGJvYXJkKS4gVGhlc2UgZm91ciBydWxlcyB3ZXJlIHN0aWxsIG9uIGxpdGVyYWwKcGl4ZWwgdmFsdWVzLCB3aGljaCBtYWRlIHRoZSBzY2FsZSBpbXBvc3NpYmxlIHRvIGtlZXAgY29uc2lzdGVudC4KIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUCA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0L3dlYl9ndWlfbXM3YTM3LnB5IikKc3JjID0gUC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKClJFUEwgPSBbCiAgICAoIi5sY2UgLmxjZS1zdGF0ZXtjb2xvcjojZWVmNGY5O2ZvbnQtd2VpZ2h0OjcwMDtmb250LXNpemU6MTVweDtsZXR0ZXItc3BhY2luZzouMDRlbX0iLAogICAgICIubGNlIC5sY2Utc3RhdGV7Y29sb3I6I2VlZjRmOTtmb250LXdlaWdodDo2NTA7Zm9udC1zaXplOnZhcigtLXQtc20pO2xldHRlci1zcGFjaW5nOi0uMDFlbX0iKSwKICAgICgiLmxjZSAubGNlLW5vdGV7Y29sb3I6IzlmYjBiZjtmb250LXNpemU6MTJweH0iLAogICAgICIubGNlIC5sY2Utbm90ZXtjb2xvcjojYThiOGM2O2ZvbnQtc2l6ZTp2YXIoLS10LXhzKX0iKSwKICAgICgiLmFnZW50IC5hZGV0YWlsIGR0e2NvbG9yOnZhcigtLW11dGVkKTtmb250LXNpemU6MTJweH0iLAogICAgICIuYWdlbnQgLmFkZXRhaWwgZHR7Y29sb3I6dmFyKC0tbXV0ZWQpO2ZvbnQtc2l6ZTp2YXIoLS10LXhzKX0iKSwKICAgICgiLmFnZW50IC5hZGV0YWlsIGRke21hcmdpbjowO2ZvbnQtc2l6ZToxM3B4fSIsCiAgICAgIi5hZ2VudCAuYWRldGFpbCBkZHttYXJnaW46MDtmb250LXNpemU6dmFyKC0tdC1zbSl9IiksCl0KZm9yIG9sZCwgbmV3IGluIFJFUEw6CiAgICBhc3NlcnQgc3JjLmNvdW50KG9sZCkgPT0gMSwgZiJhbmNob3IgY291bnQgZm9yIHtvbGRbOjQwXX06IHtzcmMuY291bnQob2xkKX0iCiAgICBzcmMgPSBzcmMucmVwbGFjZShvbGQsIG5ldykKICAgIHByaW50KGYib2s6IHtvbGRbOjQ2XX0iKQoKY29tcGlsZShzcmMsIHN0cihQKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIikKUC53cml0ZV90ZXh0KHNyYywgZW5jb2Rpbmc9InV0Zi04IikKcHJpbnQoIndyaXR0ZW4iLCBsZW4oc3JjKSkK
+"""Bring the remaining hard-coded font sizes onto the type scale.
+
+The skill's rule is at most 3 body size steps (a 4th compact step is
+allowed for a dense dashboard). These four rules were still on literal
+pixel values, which made the scale impossible to keep consistent.
+"""
+from pathlib import Path
+
+P = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+src = P.read_text(encoding="utf-8")
+
+REPL = [
+    (".lce .lce-state{color:#eef4f9;font-weight:700;font-size:15px;letter-spacing:.04em}",
+     ".lce .lce-state{color:#eef4f9;font-weight:650;font-size:var(--t-sm);letter-spacing:-.01em}"),
+    (".lce .lce-note{color:#9fb0bf;font-size:12px}",
+     ".lce .lce-note{color:#a8b8c6;font-size:var(--t-xs)}"),
+    (".agent .adetail dt{color:var(--muted);font-size:12px}",
+     ".agent .adetail dt{color:var(--muted);font-size:var(--t-xs)}"),
+    (".agent .adetail dd{margin:0;font-size:13px}",
+     ".agent .adetail dd{margin:0;font-size:var(--t-sm)}"),
+]
+for old, new in REPL:
+    assert src.count(old) == 1, f"anchor count for {old[:40]}: {src.count(old)}"
+    src = src.replace(old, new)
+    print(f"ok: {old[:46]}")
+
+compile(src, str(P), "exec")
+print("SYNTAX OK")
+P.write_text(src, encoding="utf-8")
+print("written", len(src))

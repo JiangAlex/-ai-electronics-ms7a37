@@ -1,1 +1,70 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVQb2x5Z29uQWRkT3B0aW9ucyBpbnRlcmZhY2UKCuWkmui+ueW9ouWIm+W7uumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZVByaW1pdGl2ZVBvbHlnb25BZGRPcHRpb25zIGV4dGVuZHMgSVNDSF9Tb3VyY2VJZGVudGl0eQpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VJZGVudGl0eV0oLi9JU0NIX1NvdXJjZUlkZW50aXR5Lm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwb2ludHNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVQb2x5Z29uQWRkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtBcnJheSZsdDtudW1iZXImZ3Q7Jmd0OwoKPC90ZD48dGQ+CgrlpJrovrnlvaLpobbngrnlnZDmoIfnu4QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcG9pbnRzCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZVBvbHlnb25BZGRPcHRpb25zLnBvaW50cyBwcm9wZXJ0eQoK5aSa6L655b2i6aG254K55Z2Q5qCH57uECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcG9pbnRzOiBBcnJheTxBcnJheTxudW1iZXI+PjsKYGBgCgojIyBSZW1hcmtzCgrkuKXmoLzkuLogYFtbeCwgeV0sIC4uLl1gPCEtLSAtLT7vvIzkuKTkuKrliIbph4/lnYfpobvkuLpcKlwq5pyJ6ZmQ5pWw5a2XXCpcKu+8jOS4lOiHs+WwkSAzIOS4qumhtueCuQoK6aG254K56aG75Li65Z2Q5qCH5a+577yMXCpcKuS4jeiDveWGmSBgWmA8IS0tIC0tPlwqXCrvvJpgWmAg5Lya5L2/5YaF5qC45pS25Yiw6Z2e5pWw5YC86aG254K577yM5bm25Zyo5ZCO57ut6K+75Y+W5o6l5Y+j5Lit5Lul5YaF6YOo6ZSZ6K+v5pq06ZyyIOmcgOimgemXreWQiOaXtuecgeeVpeacq+eCueWNs+WPr++8jOacrOaOpeWPo+S8muiHquWKqOihpeS4iummlueCue+8iOetieS7t+S6jiBgWmA8IS0tIC0tPu+8ie+8m+efqeW9ouW9oueKtuS5n+WPr+aUueeUqCBbYWRkXSguLi9jbGFzc2VzL1NDSF9Tb3VyY2VQcmltaXRpdmVSZWN0YW5nbGUubWQpIOeahCBgUmAg5qih5byPCgrpobbngrnpnZ7ms5Xml7bov5Tlm54gYFBBUkFNX0lOVkFMSURgIOWksei0peS/oeWwge+8iGBtZXNzYWdlYCDluKbkuIvmoIflrprkvY3vvInvvIzkuI3kvJrkuqfnlJ/ku7vkvZXmupDmlbDmja7mlLnliqgK
+# ISCH\_SourcePrimitivePolygonAddOptions interface
+
+多边形创建选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitivePolygonAddOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[points](./ISCH_SourcePrimitivePolygonAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+多边形顶点坐标组
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### points
+
+# ISCH\_SourcePrimitivePolygonAddOptions.points property
+
+多边形顶点坐标组
+
+## Signature
+
+```typescript
+points: Array<Array<number>>;
+```
+
+## Remarks
+
+严格为 `[[x, y], ...]`<!-- -->，两个分量均须为\*\*有限数字\*\*，且至少 3 个顶点
+
+顶点须为坐标对，\*\*不能写 `Z`<!-- -->\*\*：`Z` 会使内核收到非数值顶点，并在后续读取接口中以内部错误暴露 需要闭合时省略末点即可，本接口会自动补上首点（等价于 `Z`<!-- -->）；矩形形状也可改用 [add](../classes/SCH_SourcePrimitiveRectangle.md) 的 `R` 模式
+
+顶点非法时返回 `PARAM_INVALID` 失败信封（`message` 带下标定位），不会产生任何源数据改动

@@ -1,1 +1,49 @@
-IyBFSGVhZGVyVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuaWh+S7tuWktOexu+Wei+aemuS4vgoK5Y6f5aOw5piO5ZyoIGB0eXBlL3B1YmxpYy50c2DvvIwyMDI2LTA5LTE4IOi/geWIsOi/memHjO+8mmZvcm1hdC1za2lsbCDnlJ/miJDlmajmjIkgZ2xvYiDmlLbnsbvlnovjgIHkuI3msr8KaW1wb3J0IOmAkuW9ku+8jOaUvuWcqCBwdWJsaWMudHMg5LiL5pS25LiN5Yiw77yI5Lya6L+e5bimIERPQ0hFQUQg5qCh6aqM5aSx5pWI77yJ44CCcHVibGljLnRzIOS7jeWOn+agtyByZS1leHBvcnTvvIwK5a+55aSWIEFQSSDkuI3lj5jjgILov5nph4zkuZ/pobrluKblj5bku6PkuobmnKzmlofku7bph4zpgqPku73nvLogRE9DSEVBRCAvIEVESVRfSEVBRCDnmoTov4fmnJ/lia/mnKzjgIIKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYERPQ0hFQURgIHwgc3RyaW5nIHwg5paH5qGj5aS05qCH6K+GIHwKfCBgRURJVF9IRUFEYCB8IHN0cmluZyB8IOe8lui+keWktOagh+ivhiB8CnwgYFNDSGAgfCBzdHJpbmcgfCDljp/nkIblm74gfAp8IGBTQ0hfUEFHRWAgfCBzdHJpbmcgfCDljp/nkIblm77pobUgfAp8IGBQQ0JgIHwgc3RyaW5nIHwgUENCIHwKfCBgUEFORUxgIHwgc3RyaW5nIHwg6Z2i5p2/IHwKfCBgUEFORUxfTElCYCB8IHN0cmluZyB8IOmdouadv+W6kyB8CnwgYFNZTUJPTGAgfCBzdHJpbmcgfCDnrKblj7cgfAp8IGBGT09UUFJJTlRgIHwgc3RyaW5nIHwg5bCB6KOFIHwKfCBgREVWSUNFYCB8IHN0cmluZyB8IOWZqOS7tiB8CnwgYEJMT0JgIHwgc3RyaW5nIHwg5LqM6L+b5Yi25pWw5o2uIHwKfCBgSU5TVEFOQ0VgIHwgc3RyaW5nIHwg5a6e5L6L5bGe5oCnIHwKfCBgQ09ORklHYCB8IHN0cmluZyB8IOmFjee9ruaWh+S7tiB8CnwgYEJPQVJEYCB8IHN0cmluZyB8IOadv+WtkCB8CnwgYEZPTlRgIHwgc3RyaW5nIHwg5a2X5L2TIHwKfCBgVkFSSUFOVGAgfCBzdHJpbmcgfCDlj5jkvZMgfAp8IGBDT01QT05FTlRfR1JPVVBgIHwgc3RyaW5nIHwg5YWD5Lu25YiG57uEIHwKfCBgQ09NUE9ORU5UX0dST1VQX0RBVEFgIHwgc3RyaW5nIHwg5YWD5Lu25YiG57uE5bGe5oCnIHwKfCBgU0lNVUxBVElPTmAgfCBzdHJpbmcgfCDku7/nnJ/pobUgfAp8IGBTSU1VTEFUSU9OX1NDSGAgfCBzdHJpbmcgfCDku7/nnJ/ljp/nkIblm74gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtaGVhZGVyLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLWhlYWRlci10eXBlLm1kKQoK
+# EHeaderType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+文件头类型枚举
+
+原声明在 `type/public.ts`，2026-09-18 迁到这里：format-skill 生成器按 glob 收类型、不沿
+import 递归，放在 public.ts 下收不到（会连带 DOCHEAD 校验失效）。public.ts 仍原样 re-export，
+对外 API 不变。这里也顺带取代了本文件里那份缺 DOCHEAD / EDIT_HEAD 的过期副本。
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `DOCHEAD` | string | 文档头标识 |
+| `EDIT_HEAD` | string | 编辑头标识 |
+| `SCH` | string | 原理图 |
+| `SCH_PAGE` | string | 原理图页 |
+| `PCB` | string | PCB |
+| `PANEL` | string | 面板 |
+| `PANEL_LIB` | string | 面板库 |
+| `SYMBOL` | string | 符号 |
+| `FOOTPRINT` | string | 封装 |
+| `DEVICE` | string | 器件 |
+| `BLOB` | string | 二进制数据 |
+| `INSTANCE` | string | 实例属性 |
+| `CONFIG` | string | 配置文件 |
+| `BOARD` | string | 板子 |
+| `FONT` | string | 字体 |
+| `VARIANT` | string | 变体 |
+| `COMPONENT_GROUP` | string | 元件分组 |
+| `COMPONENT_GROUP_DATA` | string | 元件分组属性 |
+| `SIMULATION` | string | 仿真页 |
+| `SIMULATION_SCH` | string | 仿真原理图 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-header-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-header-type.md)
+

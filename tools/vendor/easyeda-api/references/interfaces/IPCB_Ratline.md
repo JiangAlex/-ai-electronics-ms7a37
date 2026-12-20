@@ -1,1 +1,256 @@
-IyBJUENCXF9SYXRsaW5lIGludGVyZmFjZQoK6aOe57q/CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUmF0bGluZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZW5kXSguL0lQQ0JfUmF0bGluZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyB4OiBudW1iZXI7IHk6IG51bWJlciBcfQoKPC90ZD48dGQ+Cgrnu4jngrnlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRJZF0oLi9JUENCX1JhdGxpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCue7iOeCueWbvuWFgyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xlbmd0aF0oLi9JUENCX1JhdGxpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCumjnue6v+mVv+W6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xvY2tlZF0oLi9JUENCX1JhdGxpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgrmmK/lkKbplIHlrpoKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXRdKC4vSVBDQl9SYXRsaW5lLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JUENCX1JhdGxpbmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCumjnue6vyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0XSguL0lQQ0JfUmF0bGluZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyB4OiBudW1iZXI7IHk6IG51bWJlciBcfQoKPC90ZD48dGQ+CgrotbfngrnlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydElkXSguL0lQQ0JfUmF0bGluZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6LW354K55Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGVuZAoKIyBJUENCXF9SYXRsaW5lLmVuZCBwcm9wZXJ0eQoK57uI54K55Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kOiB7Cgl4OiBudW1iZXI7Cgl5OiBudW1iZXI7Cn0KYGBgCgojIyMgZW5kaWQKCiMgSVBDQlxfUmF0bGluZS5lbmRJZCBwcm9wZXJ0eQoK57uI54K55Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kSWQ6IHN0cmluZzsKYGBgCgojIyMgbGVuZ3RoCgojIElQQ0JcX1JhdGxpbmUubGVuZ3RoIHByb3BlcnR5Cgrpo57nur/plb/luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZW5ndGg6IG51bWJlcjsKYGBgCgojIyMgbG9ja2VkCgojIElQQ0JcX1JhdGxpbmUubG9ja2VkIHByb3BlcnR5CgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsb2NrZWQ6IGJvb2xlYW47CmBgYAoKIyMjIG5ldAoKIyBJUENCXF9SYXRsaW5lLm5ldCBwcm9wZXJ0eQoK572R57uc5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElQQ0JcX1JhdGxpbmUucHJpbWl0aXZlSWQgcHJvcGVydHkKCumjnue6vyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAoKIyMjIHN0YXJ0CgojIElQQ0JcX1JhdGxpbmUuc3RhcnQgcHJvcGVydHkKCui1t+eCueWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0OiB7Cgl4OiBudW1iZXI7Cgl5OiBudW1iZXI7Cn0KYGBgCgojIyMgc3RhcnRpZAoKIyBJUENCXF9SYXRsaW5lLnN0YXJ0SWQgcHJvcGVydHkKCui1t+eCueWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0SWQ6IHN0cmluZzsKYGBgCg==
+# IPCB\_Ratline interface
+
+飞线
+
+## Signature
+
+```typescript
+interface IPCB_Ratline
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[end](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number \}
+
+</td><td>
+
+终点坐标
+
+</td></tr>
+<tr><td>
+
+[endId](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+终点图元 ID
+
+</td></tr>
+<tr><td>
+
+[length](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+飞线长度
+
+</td></tr>
+<tr><td>
+
+[locked](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否锁定
+
+</td></tr>
+<tr><td>
+
+[net](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+飞线 ID
+
+</td></tr>
+<tr><td>
+
+[start](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number \}
+
+</td><td>
+
+起点坐标
+
+</td></tr>
+<tr><td>
+
+[startId](./IPCB_Ratline.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+起点图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### end
+
+# IPCB\_Ratline.end property
+
+终点坐标
+
+## Signature
+
+```typescript
+end: {
+	x: number;
+	y: number;
+}
+```
+
+### endid
+
+# IPCB\_Ratline.endId property
+
+终点图元 ID
+
+## Signature
+
+```typescript
+endId: string;
+```
+
+### length
+
+# IPCB\_Ratline.length property
+
+飞线长度
+
+## Signature
+
+```typescript
+length: number;
+```
+
+### locked
+
+# IPCB\_Ratline.locked property
+
+是否锁定
+
+## Signature
+
+```typescript
+locked: boolean;
+```
+
+### net
+
+# IPCB\_Ratline.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### primitiveid
+
+# IPCB\_Ratline.primitiveId property
+
+飞线 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### start
+
+# IPCB\_Ratline.start property
+
+起点坐标
+
+## Signature
+
+```typescript
+start: {
+	x: number;
+	y: number;
+}
+```
+
+### startid
+
+# IPCB\_Ratline.startId property
+
+起点图元 ID
+
+## Signature
+
+```typescript
+startId: string;
+```

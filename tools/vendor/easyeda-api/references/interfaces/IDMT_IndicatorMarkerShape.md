@@ -1,1 +1,393 @@
-IyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJTaGFwZSBpbnRlcmZhY2UKCkluZGljYXRvciBtYXJrZXIgc2hhcGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9JbmRpY2F0b3JNYXJrZXJTaGFwZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYW5nbGU/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnIblvKfvvJrop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib3R0b20/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnn6nlvaLvvJrkuIsgWQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFg/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/mrrUgXHwg5ZyG5byn77ya57uI5q2i54K5IFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRZP10oLi9JRE1UX0luZGljYXRvck1hcmtlclNoYXBlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57q/5q61IFx8IOWchuW8p++8mue7iOatoueCuSBZCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGVmdD9dKC4vSURNVF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOefqeW9ou+8muW3piBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcj9dKC4vSURNVF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuW9ou+8muWNiuW+hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JpZ2h0P10oLi9JRE1UX0luZGljYXRvck1hcmtlclNoYXBlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g55+p5b2i77ya5Y+zIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFg/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/mrrUgXHwg5ZyG5byn77ya6LW35aeL54K5IFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFk/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/mrrUgXHwg5ZyG5byn77ya6LW35aeL54K5IFkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b3A/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnn6nlvaLvvJrkuIogWQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSURNVF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRURNVFxfSW5kaWNhdG9yTWFya2VyVHlwZV0oLi4vZW51bXMvRURNVF9JbmRpY2F0b3JNYXJrZXJUeXBlLm1kKQoKPC90ZD48dGQ+CgpUeXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeD9dKC4vSURNVF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeCue+8muWdkOaghyBYCgrlnIblvaLvvJrlnIblv4MgWAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3k/XSguL0lETVRfSW5kaWNhdG9yTWFya2VyU2hhcGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnvvJrlnZDmoIcgWQoK5ZyG5b2i77ya5ZyG5b+DIFkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYW5nbGUKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyU2hhcGUuYW5nbGUgcHJvcGVydHkKCuWchuW8p++8muinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFuZ2xlPzogbnVtYmVyOwpgYGAKCiMjIyBib3R0b20KCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyU2hhcGUuYm90dG9tIHByb3BlcnR5Cgrnn6nlvaLvvJrkuIsgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvdHRvbT86IG51bWJlcjsKYGBgCgojIyMgZW5keAoKIyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5lbmRYIHByb3BlcnR5Cgrnur/mrrUgXHwg5ZyG5byn77ya57uI5q2i54K5IFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRYPzogbnVtYmVyOwpgYGAKCiMjIyBlbmR5CgojIElETVRcX0luZGljYXRvck1hcmtlclNoYXBlLmVuZFkgcHJvcGVydHkKCue6v+autSBcfCDlnIblvKfvvJrnu4jmraLngrkgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFk/OiBudW1iZXI7CmBgYAoKIyMjIGxlZnQKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyU2hhcGUubGVmdCBwcm9wZXJ0eQoK55+p5b2i77ya5bemIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZWZ0PzogbnVtYmVyOwpgYGAKCiMjIyByCgojIElETVRcX0luZGljYXRvck1hcmtlclNoYXBlLnIgcHJvcGVydHkKCuWchuW9ou+8muWNiuW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnI/OiBudW1iZXI7CmBgYAoKIyMjIHJpZ2h0CgojIElETVRcX0luZGljYXRvck1hcmtlclNoYXBlLnJpZ2h0IHByb3BlcnR5Cgrnn6nlvaLvvJrlj7MgWAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJpZ2h0PzogbnVtYmVyOwpgYGAKCiMjIyBzdGFydHgKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyU2hhcGUuc3RhcnRYIHByb3BlcnR5Cgrnur/mrrUgXHwg5ZyG5byn77ya6LW35aeL54K5IFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGFydFg/OiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eQoKIyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJTaGFwZS5zdGFydFkgcHJvcGVydHkKCue6v+autSBcfCDlnIblvKfvvJrotbflp4vngrkgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WT86IG51bWJlcjsKYGBgCgojIyMgdG9wCgojIElETVRcX0luZGljYXRvck1hcmtlclNoYXBlLnRvcCBwcm9wZXJ0eQoK55+p5b2i77ya5LiKIFkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3A/OiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyU2hhcGUudHlwZSBwcm9wZXJ0eQoKVHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6IEVETVRfSW5kaWNhdG9yTWFya2VyVHlwZTsKYGBgCgojIyMgeAoKIyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJTaGFwZS54IHByb3BlcnR5CgrngrnvvJrlnZDmoIcgWAoK5ZyG5b2i77ya5ZyG5b+DIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4PzogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElETVRcX0luZGljYXRvck1hcmtlclNoYXBlLnkgcHJvcGVydHkKCueCue+8muWdkOaghyBZCgrlnIblvaLvvJrlnIblv4MgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# IDMT\_IndicatorMarkerShape interface
+
+Indicator marker shape
+
+## Signature
+
+```typescript
+interface IDMT_IndicatorMarkerShape
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[angle?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆弧：角度
+
+</td></tr>
+<tr><td>
+
+[bottom?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形：下 Y
+
+</td></tr>
+<tr><td>
+
+[endX?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线段 \| 圆弧：终止点 X
+
+</td></tr>
+<tr><td>
+
+[endY?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线段 \| 圆弧：终止点 Y
+
+</td></tr>
+<tr><td>
+
+[left?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形：左 X
+
+</td></tr>
+<tr><td>
+
+[r?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆形：半径
+
+</td></tr>
+<tr><td>
+
+[right?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形：右 X
+
+</td></tr>
+<tr><td>
+
+[startX?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线段 \| 圆弧：起始点 X
+
+</td></tr>
+<tr><td>
+
+[startY?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线段 \| 圆弧：起始点 Y
+
+</td></tr>
+<tr><td>
+
+[top?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形：上 Y
+
+</td></tr>
+<tr><td>
+
+[type](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+[EDMT\_IndicatorMarkerType](../enums/EDMT_IndicatorMarkerType.md)
+
+</td><td>
+
+Type
+
+</td></tr>
+<tr><td>
+
+[x?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 点：坐标 X
+
+圆形：圆心 X
+
+</td></tr>
+<tr><td>
+
+[y?](./IDMT_IndicatorMarkerShape.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 点：坐标 Y
+
+圆形：圆心 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### angle
+
+# IDMT\_IndicatorMarkerShape.angle property
+
+圆弧：角度
+
+## Signature
+
+```typescript
+angle?: number;
+```
+
+### bottom
+
+# IDMT\_IndicatorMarkerShape.bottom property
+
+矩形：下 Y
+
+## Signature
+
+```typescript
+bottom?: number;
+```
+
+### endx
+
+# IDMT\_IndicatorMarkerShape.endX property
+
+线段 \| 圆弧：终止点 X
+
+## Signature
+
+```typescript
+endX?: number;
+```
+
+### endy
+
+# IDMT\_IndicatorMarkerShape.endY property
+
+线段 \| 圆弧：终止点 Y
+
+## Signature
+
+```typescript
+endY?: number;
+```
+
+### left
+
+# IDMT\_IndicatorMarkerShape.left property
+
+矩形：左 X
+
+## Signature
+
+```typescript
+left?: number;
+```
+
+### r
+
+# IDMT\_IndicatorMarkerShape.r property
+
+圆形：半径
+
+## Signature
+
+```typescript
+r?: number;
+```
+
+### right
+
+# IDMT\_IndicatorMarkerShape.right property
+
+矩形：右 X
+
+## Signature
+
+```typescript
+right?: number;
+```
+
+### startx
+
+# IDMT\_IndicatorMarkerShape.startX property
+
+线段 \| 圆弧：起始点 X
+
+## Signature
+
+```typescript
+startX?: number;
+```
+
+### starty
+
+# IDMT\_IndicatorMarkerShape.startY property
+
+线段 \| 圆弧：起始点 Y
+
+## Signature
+
+```typescript
+startY?: number;
+```
+
+### top
+
+# IDMT\_IndicatorMarkerShape.top property
+
+矩形：上 Y
+
+## Signature
+
+```typescript
+top?: number;
+```
+
+### type
+
+# IDMT\_IndicatorMarkerShape.type property
+
+Type
+
+## Signature
+
+```typescript
+type: EDMT_IndicatorMarkerType;
+```
+
+### x
+
+# IDMT\_IndicatorMarkerShape.x property
+
+点：坐标 X
+
+圆形：圆心 X
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# IDMT\_IndicatorMarkerShape.y property
+
+点：坐标 Y
+
+圆形：圆心 Y
+
+## Signature
+
+```typescript
+y?: number;
+```

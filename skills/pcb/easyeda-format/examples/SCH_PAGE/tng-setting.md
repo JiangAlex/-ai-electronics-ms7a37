@@ -1,1 +1,15 @@
-IyBUTkdTZXR0aW5nIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJOR19TRVRUSU5HIiwidGlja2V0IjoxLCJpZCI6Ik5HX1NFVFRJTkcifXx8eyJhY1NldHRpbmciOnsiYWNBbmFseXNpc1R5cGUiOiJERUMiLCJmcmVNdWx0IjoiMTAiLCJzdGFydEZyZXF1ZW5jeSI6IjUwMCIsInN0b3BGcmVxdWVuY3kiOiI1RyJ9LCJkY1NldHRpbmciOnsiZGNTb3VyY2VEYXRhMSI6eyJzb3VyY2VOYW1lIjoiIiwic3RhcnRWYWx1ZSI6IiIsInN0b3BWYWx1ZSI6IiIsImluY3JlbWVudCI6IiJ9LCJkY1NvdXJjZURhdGEyIjp7InNvdXJjZU5hbWUiOiIiLCJzdGFydFZhbHVlIjoiIiwic3RvcFZhbHVlIjoiIiwiaW5jcmVtZW50IjoiIn0sInNvdXJjZVN0YXR1cyI6ZmFsc2V9LCJ0clNldHRpbmciOnsidGltZVN0ZXAiOiI1dSIsInN0b3BUaW1lIjoiMjVtIiwic3RhcnRUaW1lIjoiMCIsIm1heFRpbWVTdGVwIjoiIiwiY2FsY0RjQmlhc1BvaW50IjpmYWxzZX0sIm1jU2V0dGluZyI6eyJ0b2xlcmFuY2VMaXN0IjpbXSwiYmFzZUFuYWx5c2lzIjp7InR5cGUiOiJ0cmFuc2llbnQiLCJ0cmFuc2llbnQiOnsidGltZVN0ZXAiOiIiLCJzdG9wVGltZSI6IiIsInN0YXJ0VGltZSI6IiIsIm1heFRpbWVTdGVwIjoiIiwiY2FsY0RjQmlhc1BvaW50IjpmYWxzZX19LCJydW5Db3VudCI6MSwic2VlZCI6MSwib3V0cHV0VmFyaWFibGUiOiIifSwid2NTZXR0aW5nIjp7InRvbGVyYW5jZUxpc3QiOltdLCJiYXNlQW5hbHlzaXMiOnsidHlwZSI6InRyYW5zaWVudCIsInRyYW5zaWVudCI6eyJ0aW1lU3RlcCI6IiIsInN0b3BUaW1lIjoiIiwic3RhcnRUaW1lIjoiIiwibWF4VGltZVN0ZXAiOiIiLCJjYWxjRGNCaWFzUG9pbnQiOmZhbHNlfX0sIm91dHB1dFZhcmlhYmxlIjoiIn0sImN1cnJlbnRTZXR0aW5nIjoiVFIiLCJzdGFydERpc2FibGUiOnsiREMiOnRydWUsIkFDIjpmYWxzZSwidHIiOmZhbHNlfX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTQ0hfUEFHRSDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9TQ0hfUEFHRS5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NDSF9QQUdFL25nX3NldHRpbmcubWQpCgo=
+# TNGSetting 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"NG_SETTING","ticket":1,"id":"NG_SETTING"}||{"acSetting":{"acAnalysisType":"DEC","freMult":"10","startFrequency":"500","stopFrequency":"5G"},"dcSetting":{"dcSourceData1":{"sourceName":"","startValue":"","stopValue":"","increment":""},"dcSourceData2":{"sourceName":"","startValue":"","stopValue":"","increment":""},"sourceStatus":false},"trSetting":{"timeStep":"5u","stopTime":"25m","startTime":"0","maxTimeStep":"","calcDcBiasPoint":false},"mcSetting":{"toleranceList":[],"baseAnalysis":{"type":"transient","transient":{"timeStep":"","stopTime":"","startTime":"","maxTimeStep":"","calcDcBiasPoint":false}},"runCount":1,"seed":1,"outputVariable":""},"wcSetting":{"toleranceList":[],"baseAnalysis":{"type":"transient","transient":{"timeStep":"","stopTime":"","startTime":"","maxTimeStep":"","calcDcBiasPoint":false}},"outputVariable":""},"currentSetting":"TR","startDisable":{"DC":true,"AC":false,"tr":false}}
+```
+
+## 返回文档
+
+- [返回 SCH_PAGE 汇总](../../documents/SCH_PAGE.md)
+- [查看图元定义](../../primitives/SCH_PAGE/ng_setting.md)
+

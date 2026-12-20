@@ -1,1 +1,110 @@
-IiIiQ2xvc2UgdGhlIHR3byBob2xlcyB0aGUgZ3VhcmQgcmVncmVzc2lvbiB0ZXN0IGZvdW5kLgoKMS4gb3V0cHV0X2lzX3JlYWwoKSBvbmx5IHJlamVjdGVkIHRoZSBsaXRlcmFsIHRleHQgImZha2Ugb3V0cHV0IiBhbmQgdGhlCiAgIGxpdGVyYWwgIkZBS0VfUUFfUEFTUyIuIFRoZSBmYWtlIGFnZW50IGFsc28gd3JpdGVzIHRoZSBGQUtFX1FBX1BBU1MKICAgKnN0cnVjdHVyZSogYXMgSlNPTiAtIHsicmVzdWx0IjogInBhc3MiLCAiY2hlY2tzIjogW3siaXRlbSI6ICJmYWtlIiwgLi4ufV19IC0KICAgYW5kIHRoYXQgd2FzIGFjY2VwdGVkIGFzIGEgcmVhbCBhcnRlZmFjdC4gSXQgaXMgbm93IHJlamVjdGVkLgoKMi4gQSBmaWxlIHdob3NlIHdob2xlIGJvZHkgaXMgYSB0cml2aWFsIHBsYWNlaG9sZGVyIGxpa2UgIk9LIiBpcyBub3QgcmVhbAogICB3b3JrIGVpdGhlci4gSXQgd2FzIGFjY2VwdGVkIGJlZm9yZS4gTm93IGEgZmlsZSBoYXMgdG8gY2Fycnkgc29tZQogICBzdWJzdGFuY2U6IGVub3VnaCBieXRlcywgYW5kIG5vdCBqdXN0IG9uZSBvZiB0aGUga25vd24gZmlsbGVyIHdvcmRzLgoKVGhlIGZ1bmN0aW9uIGtlZXBzIGl0cyAob2ssIHdoeSkgdHVwbGUgaW50ZXJmYWNlLCB3aGljaCBpcyB3aGF0IHRoZSBjYWxsZXIKaW4gdGhlIGJhdG9uLWRvbmUgcGF0aCB1c2VzLgoiIiIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpSUSA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IikKc3JjID0gUlEucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgpPTEQgPSAnJydQTEFDRUhPTERFUl9CT0RJRVMgPSAoCiAgICAiZmFrZSBvdXRwdXQiLAogICAgIkZBS0VfUUFfUEFTUyIsCikKCgpkZWYgb3V0cHV0X2lzX3JlYWwocGF0aCk6CiAgICAiIiJUcnVlIHdoZW4gdGhlIGZpbGUgZXhpc3RzIGFuZCBjYXJyaWVzIHJlYWwgY29udGVudC4KCiAgICBUaGUgZmFrZSBhZ2VudCB3cm90ZSB0aGUgbGl0ZXJhbCB0ZXh0ICJmYWtlIG91dHB1dCIgaW50byBldmVyeSBmaWxlIGl0CiAgICB0b3VjaGVkLCBhbmQgdGhlIGZha2UgUUEgd3JvdGUgIkZBS0VfUUFfUEFTUyIgaW50byBpdHMgcmV2aWV3IGZpbGUuCiAgICBFeGlzdGVuY2UgYWxvbmUgd2FzIG5vdCBlbm91Z2ggdG8gY2FsbCBhIGJhdG9uIGZpbmlzaGVkLgogICAgIiIiCiAgICB0cnk6CiAgICAgICAgYm9keSA9IFBhdGgocGF0aCkucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIsIGVycm9ycz0icmVwbGFjZSIpLnN0cmlwKCkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIEZhbHNlLCAi6K6A5LiN5YiwIgogICAgaWYgbm90IGJvZHk6CiAgICAgICAgcmV0dXJuIEZhbHNlLCAi5YWn5a655piv56m655qEIgogICAgaWYgYm9keSBpbiBQTEFDRUhPTERFUl9CT0RJRVMgb3IgYm9keS5sb3dlcigpIGluICgiZmFrZSBvdXRwdXQiLCAiZmFrZV9xYV9wYXNzIik6CiAgICAgICAgcmV0dXJuIEZhbHNlLCBmIuWPquacieS9lOS9jeaWh+Wtl++8iHtib2R5Wzo0MF1977yJIgogICAgcmV0dXJuIFRydWUsICIiCicnJwoKTkVXID0gJycnUExBQ0VIT0xERVJfQk9ESUVTID0gKAogICAgImZha2Ugb3V0cHV0IiwKICAgICJGQUtFX1FBX1BBU1MiLAopCgojIGZpbGxlciB0aGF0IGNhcnJpZXMgbm8gd29yazogYSBjb3VwbGUgb2Ygd29yZHMgYW5kIG5vdGhpbmcgZWxzZQpUUklWSUFMX0JPRElFUyA9IHsKICAgICJvayIsICJva2F5IiwgImRvbmUiLCAicGFzcyIsICJwYXNzZWQiLCAib2suIiwgImRvbmUuIiwgInBhc3MuIiwKICAgICJ0ZXN0IiwgImhlbGxvIiwgIm4vYSIsICJuYSIsICJub25lIiwgInRiZCIsICJ0b2RvIiwgIngiLCAiLSIsCn0KCk1JTl9SRUFMX0JZVEVTID0gMTYKCgpkZWYgX2xvb2tzX2xpa2VfZmFrZV9xYV9qc29uKGJvZHk6IHN0cikgLT4gYm9vbDoKICAgICIiIlRydWUgZm9yIHRoZSBGQUtFX1FBX1BBU1Mgc3RydWN0dXJlIHdyaXR0ZW4gYXMgSlNPTi4iIiIKICAgIHRyeToKICAgICAgICBydiA9IGpzb24ubG9hZHMoYm9keSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBpZiBub3QgaXNpbnN0YW5jZShydiwgZGljdCk6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBjaGVja3MgPSBydi5nZXQoImNoZWNrcyIpCiAgICBpZiBub3QgaXNpbnN0YW5jZShjaGVja3MsIGxpc3QpIG9yIG5vdCBjaGVja3M6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBpdGVtcyA9IFtzdHIoYy5nZXQoIml0ZW0iLCAiIikpLnN0cmlwKCkubG93ZXIoKSBmb3IgYyBpbiBjaGVja3MgaWYgaXNpbnN0YW5jZShjLCBkaWN0KV0KICAgIHJldHVybiBib29sKGl0ZW1zKSBhbmQgYWxsKGkgPT0gImZha2UiIGZvciBpIGluIGl0ZW1zKQoKCmRlZiBvdXRwdXRfaXNfcmVhbChwYXRoKToKICAgICIiIlRydWUgd2hlbiB0aGUgZmlsZSBleGlzdHMgYW5kIGNhcnJpZXMgcmVhbCBjb250ZW50LgoKICAgIFRoZSBmYWtlIGFnZW50IHdyb3RlIHRoZSBsaXRlcmFsIHRleHQgImZha2Ugb3V0cHV0IiBpbnRvIGV2ZXJ5IGZpbGUgaXQKICAgIHRvdWNoZWQsIGFuZCB0aGUgZmFrZSBRQSB3cm90ZSAiRkFLRV9RQV9QQVNTIiBpbnRvIGl0cyByZXZpZXcgZmlsZS4KICAgIEV4aXN0ZW5jZSBhbG9uZSB3YXMgbm90IGVub3VnaCB0byBjYWxsIGEgYmF0b24gZmluaXNoZWQuCgogICAgUmV0dXJucyAob2ssIHJlYXNvbikuIG9rIGlzIEZhbHNlIGZvcjogdW5yZWFkYWJsZSwgZW1wdHksIGEga25vd24KICAgIHBsYWNlaG9sZGVyLCB0aGUgRkFLRV9RQV9QQVNTIHN0cnVjdHVyZSBpbiBKU09OIGZvcm0sIGFuZCBhIGJvZHkgdGhhdCBpcwogICAgb25seSBhIHRyaXZpYWwgZmlsbGVyIHdvcmQuCiAgICAiIiIKICAgIHRyeToKICAgICAgICByYXcgPSBQYXRoKHBhdGgpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiLCBlcnJvcnM9InJlcGxhY2UiKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gRmFsc2UsICLoroDkuI3liLAiCiAgICBib2R5ID0gcmF3LnN0cmlwKCkKICAgIGlmIG5vdCBib2R5OgogICAgICAgIHJldHVybiBGYWxzZSwgIuWFp+WuueaYr+epuueahCIKICAgIGlmIGJvZHkgaW4gUExBQ0VIT0xERVJfQk9ESUVTIG9yIGJvZHkubG93ZXIoKSBpbiAoImZha2Ugb3V0cHV0IiwgImZha2VfcWFfcGFzcyIpOgogICAgICAgIHJldHVybiBGYWxzZSwgZiLlj6rmnInkvZTkvY3mloflrZfvvIh7Ym9keVs6NDBdfe+8iSIKICAgIGlmIF9sb29rc19saWtlX2Zha2VfcWFfanNvbihib2R5KToKICAgICAgICByZXR1cm4gRmFsc2UsICLlhaflrrnmmK/lgYcgUUEg5aCx5ZGK55qE57WQ5qeL77yIY2hlY2tzIOWFqOaYryBmYWtl77yJIgogICAgaWYgYm9keS5sb3dlcigpIGluIFRSSVZJQUxfQk9ESUVTOgogICAgICAgIHJldHVybiBGYWxzZSwgZiLlj6rmnInnhKHlr6bos6rlhaflrrnnmoTkvZTkvY3lrZfvvIh7Ym9keVs6NDBdfe+8iSIKICAgIGlmIGxlbihib2R5KSA8IE1JTl9SRUFMX0JZVEVTOgogICAgICAgIHJldHVybiBGYWxzZSwgZiLlhaflrrnlpKrnn63vvIh7bGVuKGJvZHkpfSDlrZflhYPvvInvvIzkuI3lg4/mmK/nnJ/nmoTnlKLlh7oiCiAgICByZXR1cm4gVHJ1ZSwgIiIKJycnCgphc3NlcnQgc3JjLmNvdW50KE9MRCkgPT0gMSwgZiJhbmNob3IgY291bnQ9e3NyYy5jb3VudChPTEQpfSIKc3JjID0gc3JjLnJlcGxhY2UoT0xELCBORVcpCnByaW50KCJvazogb3V0cHV0X2lzX3JlYWwgaGFyZGVuZWQiKQoKY29tcGlsZShzcmMsIHN0cihSUSksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyIpClJRLndyaXRlX3RleHQoc3JjLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgid3JpdHRlbiIsIGxlbihzcmMpKQo=
+"""Close the two holes the guard regression test found.
+
+1. output_is_real() only rejected the literal text "fake output" and the
+   literal "FAKE_QA_PASS". The fake agent also writes the FAKE_QA_PASS
+   *structure* as JSON - {"result": "pass", "checks": [{"item": "fake", ...}]} -
+   and that was accepted as a real artefact. It is now rejected.
+
+2. A file whose whole body is a trivial placeholder like "OK" is not real
+   work either. It was accepted before. Now a file has to carry some
+   substance: enough bytes, and not just one of the known filler words.
+
+The function keeps its (ok, why) tuple interface, which is what the caller
+in the baton-done path uses.
+"""
+import json
+from pathlib import Path
+
+RQ = Path("/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py")
+src = RQ.read_text(encoding="utf-8")
+
+OLD = '''PLACEHOLDER_BODIES = (
+    "fake output",
+    "FAKE_QA_PASS",
+)
+
+
+def output_is_real(path):
+    """True when the file exists and carries real content.
+
+    The fake agent wrote the literal text "fake output" into every file it
+    touched, and the fake QA wrote "FAKE_QA_PASS" into its review file.
+    Existence alone was not enough to call a baton finished.
+    """
+    try:
+        body = Path(path).read_text(encoding="utf-8", errors="replace").strip()
+    except Exception:
+        return False, "讀不到"
+    if not body:
+        return False, "內容是空的"
+    if body in PLACEHOLDER_BODIES or body.lower() in ("fake output", "fake_qa_pass"):
+        return False, f"只有佔位文字（{body[:40]}）"
+    return True, ""
+'''
+
+NEW = '''PLACEHOLDER_BODIES = (
+    "fake output",
+    "FAKE_QA_PASS",
+)
+
+# filler that carries no work: a couple of words and nothing else
+TRIVIAL_BODIES = {
+    "ok", "okay", "done", "pass", "passed", "ok.", "done.", "pass.",
+    "test", "hello", "n/a", "na", "none", "tbd", "todo", "x", "-",
+}
+
+MIN_REAL_BYTES = 16
+
+
+def _looks_like_fake_qa_json(body: str) -> bool:
+    """True for the FAKE_QA_PASS structure written as JSON."""
+    try:
+        rv = json.loads(body)
+    except Exception:
+        return False
+    if not isinstance(rv, dict):
+        return False
+    checks = rv.get("checks")
+    if not isinstance(checks, list) or not checks:
+        return False
+    items = [str(c.get("item", "")).strip().lower() for c in checks if isinstance(c, dict)]
+    return bool(items) and all(i == "fake" for i in items)
+
+
+def output_is_real(path):
+    """True when the file exists and carries real content.
+
+    The fake agent wrote the literal text "fake output" into every file it
+    touched, and the fake QA wrote "FAKE_QA_PASS" into its review file.
+    Existence alone was not enough to call a baton finished.
+
+    Returns (ok, reason). ok is False for: unreadable, empty, a known
+    placeholder, the FAKE_QA_PASS structure in JSON form, and a body that is
+    only a trivial filler word.
+    """
+    try:
+        raw = Path(path).read_text(encoding="utf-8", errors="replace")
+    except Exception:
+        return False, "讀不到"
+    body = raw.strip()
+    if not body:
+        return False, "內容是空的"
+    if body in PLACEHOLDER_BODIES or body.lower() in ("fake output", "fake_qa_pass"):
+        return False, f"只有佔位文字（{body[:40]}）"
+    if _looks_like_fake_qa_json(body):
+        return False, "內容是假 QA 報告的結構（checks 全是 fake）"
+    if body.lower() in TRIVIAL_BODIES:
+        return False, f"只有無實質內容的佔位字（{body[:40]}）"
+    if len(body) < MIN_REAL_BYTES:
+        return False, f"內容太短（{len(body)} 字元），不像是真的產出"
+    return True, ""
+'''
+
+assert src.count(OLD) == 1, f"anchor count={src.count(OLD)}"
+src = src.replace(OLD, NEW)
+print("ok: output_is_real hardened")
+
+compile(src, str(RQ), "exec")
+print("SYNTAX OK")
+RQ.write_text(src, encoding="utf-8")
+print("written", len(src))

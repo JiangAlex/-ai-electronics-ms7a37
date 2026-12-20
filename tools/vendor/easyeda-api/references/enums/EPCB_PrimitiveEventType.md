@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVFdmVudFR5cGUgZW51bQoKUHJpbWl0aXZlIGV2ZW50IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUHJpbWl0aXZlRXZlbnRUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpDUkVBVEUKCjwvdGQ+PHRkPgoKYCdhZGQnYAoKPC90ZD48dGQ+CgrliJvlu7oKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkRFTEVURQoKPC90ZD48dGQ+CgpgJ2RlbGV0ZSdgCgo8L3RkPjx0ZD4KCuWIoOmZpAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTU9ESUZZCgo8L3RkPjx0ZD4KCmAnbW9kaWZ5J2AKCjwvdGQ+PHRkPgoK5bGe5oCn5Y+Y5pu0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_PrimitiveEventType enum
+
+Primitive event type
+
+## Signature
+
+```typescript
+enum EPCB_PrimitiveEventType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CREATE
+
+</td><td>
+
+`'add'`
+
+</td><td>
+
+创建
+
+</td></tr>
+<tr><td>
+
+DELETE
+
+</td><td>
+
+`'delete'`
+
+</td><td>
+
+删除
+
+</td></tr>
+<tr><td>
+
+MODIFY
+
+</td><td>
+
+`'modify'`
+
+</td><td>
+
+属性变更
+
+</td></tr>
+</tbody></table>

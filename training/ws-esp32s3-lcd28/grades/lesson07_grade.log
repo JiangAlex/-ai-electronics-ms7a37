@@ -1,1 +1,19 @@
-ewogImxlc3NvbiI6IDcsCiAic2Vzc2lvbiI6ICIyMDI2MTIxMV8xNDQ1NTRfNGYyNmIyIiwKICJzZWNvbmRzIjogODIsCiAiZWFzeWVkYV9jYWxscyI6IDUsCiAiZmFpbGVkX2NhbGxzIjogMCwKICJjbG9zZWQiOiB0cnVlLAogIm9ycGhhbnNfa2lsbGVkIjogMCwKICJwaW5zX2NoZWNrZWQiOiAxNTMsCiAicmVmcyI6IDUwLAogImVycm9ycyI6IFtdLAogInBhc3NlZCI6IHRydWUsCiAic2hvcnRlZCI6IDAsCiAiZXJjX3Bhc3MiOiB0cnVlLAogImVyY19ydWxlcyI6IFsKICAiU0hPV0RBTkRMSU5HIgogXSwKICJmaXJzdF9lcnJvcnMiOiBbXQp9
+{
+ "lesson": 7,
+ "session": "20261211_144554_4f26b2",
+ "seconds": 82,
+ "easyeda_calls": 5,
+ "failed_calls": 0,
+ "closed": true,
+ "orphans_killed": 0,
+ "pins_checked": 153,
+ "refs": 50,
+ "errors": [],
+ "passed": true,
+ "shorted": 0,
+ "erc_pass": true,
+ "erc_rules": [
+  "SHOWDANDLING"
+ ],
+ "first_errors": []
+}

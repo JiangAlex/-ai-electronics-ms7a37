@@ -1,1 +1,92 @@
-IyBJUENCXF9DYW52YXNPcmlnaW5PZmZzZXQgaW50ZXJmYWNlCgrnlLvluIPljp/ngrnlgY/np7sKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9DYW52YXNPcmlnaW5PZmZzZXQKYGBgCgojIyBSZW1hcmtzCgrlgY/np7vljZXkvY3kuLrmlbDmja7lsYLpnaLljZXkvY3vvIzlnKjot6jluqbkuIrnrYnlkIzkuo7nlLvluIPlsYLpnaLnmoQgbWlsCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW29mZnNldFhdKC4vSVBDQl9DYW52YXNPcmlnaW5PZmZzZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCueUu+W4g+WOn+eCueebuOWvueaVsOaNruWOn+eCueeahCBYIOaWueWQkeWBj+enu++8iOWQkeWPs+S4uuato++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29mZnNldFldKC4vSVBDQl9DYW52YXNPcmlnaW5PZmZzZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCueUu+W4g+WOn+eCueebuOWvueaVsOaNruWOn+eCueeahCBZIOaWueWQkeWBj+enu++8iOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBvZmZzZXR4CgojIElQQ0JcX0NhbnZhc09yaWdpbk9mZnNldC5vZmZzZXRYIHByb3BlcnR5CgrnlLvluIPljp/ngrnnm7jlr7nmlbDmja7ljp/ngrnnmoQgWCDmlrnlkJHlgY/np7vvvIjlkJHlj7PkuLrmraPvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvZmZzZXRYOiBudW1iZXI7CmBgYAoKIyMjIG9mZnNldHkKCiMgSVBDQlxfQ2FudmFzT3JpZ2luT2Zmc2V0Lm9mZnNldFkgcHJvcGVydHkKCueUu+W4g+WOn+eCueebuOWvueaVsOaNruWOn+eCueeahCBZIOaWueWQkeWBj+enu++8iOWQkeS4iuS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9mZnNldFk6IG51bWJlcjsKYGBgCg==
+# IPCB\_CanvasOriginOffset interface
+
+画布原点偏移
+
+## Signature
+
+```typescript
+interface IPCB_CanvasOriginOffset
+```
+
+## Remarks
+
+偏移单位为数据层面单位，在跨度上等同于画布层面的 mil
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[offsetX](./IPCB_CanvasOriginOffset.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+画布原点相对数据原点的 X 方向偏移（向右为正）
+
+</td></tr>
+<tr><td>
+
+[offsetY](./IPCB_CanvasOriginOffset.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+画布原点相对数据原点的 Y 方向偏移（向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### offsetx
+
+# IPCB\_CanvasOriginOffset.offsetX property
+
+画布原点相对数据原点的 X 方向偏移（向右为正）
+
+## Signature
+
+```typescript
+offsetX: number;
+```
+
+### offsety
+
+# IPCB\_CanvasOriginOffset.offsetY property
+
+画布原点相对数据原点的 Y 方向偏移（向上为正）
+
+## Signature
+
+```typescript
+offsetY: number;
+```

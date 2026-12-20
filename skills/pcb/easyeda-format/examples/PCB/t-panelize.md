@@ -1,1 +1,15 @@
-IyBUUGFuZWxpemUg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IlBBTkVMSVpFIiwidGlja2V0IjoyOSwiaWQiOiJQQU5FTElaRSJ9fHx7Im9uIjp0cnVlLCJyb3ciOjIsImNvbHVtbiI6Mywicm93U3BhY2luZyI6MTAwLCJjb2x1bW5TcGFjaW5nIjoxMDAsIm9ubHlPdXRsaW5lIjpmYWxzZSwiaG9yaXpvbnRhbFN0YW1wIjp7Im9uIjp0cnVlLCJzdGFtcEhvbGVHcm91cFF1YW50aXR5IjoyLCJzdGFtcEhvbGVEaWFtZXRlciI6MjAsInN0YW1wSG9sZVF1YW50aXR5UGVyR3JvdXAiOjMsInN0YW1wSG9sZVNwYWNpbmciOjUwfSwidmVydGljYWxTdGFtcCI6eyJvbiI6ZmFsc2UsInN0YW1wSG9sZUdyb3VwUXVhbnRpdHkiOjAsInN0YW1wSG9sZURpYW1ldGVyIjowLCJzdGFtcEhvbGVRdWFudGl0eVBlckdyb3VwIjowLCJzdGFtcEhvbGVTcGFjaW5nIjowfSwiaG9yaXpvbnRhbFNpemUiOnsib24iOnRydWUsInNpZGVIZWlnaHQiOjEwMCwicG9zaXRpb25Ib2xlRGlhbWV0ZXIiOjMwLCJtYXJrRGlhbWV0ZXIiOjUwLCJtYXJrRXhwYW5zaW9uIjoyMCwiYm9yZGVyUmFkaXVzIjowfSwidmVydGljYWxTaXplIjp7Im9uIjpmYWxzZSwic2lkZUhlaWdodCI6MCwicG9zaXRpb25Ib2xlRGlhbWV0ZXIiOjAsIm1hcmtEaWFtZXRlciI6MCwibWFya0V4cGFuc2lvbiI6MCwiYm9yZGVyUmFkaXVzIjowfSwibWlycm9yQm9hcmQiOmZhbHNlLCJtaXJyb3JFdmVuUm93IjpmYWxzZSwibWlycm9yRXZlbkNvbCI6ZmFsc2UsImV2ZW5Sb3dSb3RhdGlvbiI6MCwiZXZlbkNvbFJvdGF0aW9uIjowLCJzaG93VkN1dEluZGljYXRvciI6ZmFsc2UsInZDdXRMYXllciI6MCwicGFuZWxpemVWZXJzaW9uIjoiMS4wIn0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3BhbmVsaXplLm1kKQoK
+# TPanelize 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PANELIZE","ticket":29,"id":"PANELIZE"}||{"on":true,"row":2,"column":3,"rowSpacing":100,"columnSpacing":100,"onlyOutline":false,"horizontalStamp":{"on":true,"stampHoleGroupQuantity":2,"stampHoleDiameter":20,"stampHoleQuantityPerGroup":3,"stampHoleSpacing":50},"verticalStamp":{"on":false,"stampHoleGroupQuantity":0,"stampHoleDiameter":0,"stampHoleQuantityPerGroup":0,"stampHoleSpacing":0},"horizontalSize":{"on":true,"sideHeight":100,"positionHoleDiameter":30,"markDiameter":50,"markExpansion":20,"borderRadius":0},"verticalSize":{"on":false,"sideHeight":0,"positionHoleDiameter":0,"markDiameter":0,"markExpansion":0,"borderRadius":0},"mirrorBoard":false,"mirrorEvenRow":false,"mirrorEvenCol":false,"evenRowRotation":0,"evenColRotation":0,"showVCutIndicator":false,"vCutLayer":0,"panelizeVersion":"1.0"}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/panelize.md)
+

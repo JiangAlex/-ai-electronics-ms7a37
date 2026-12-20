@@ -1,1 +1,141 @@
-IyBTWVNcX0hlbHAgY2xhc3MKCkhlbHAg5riQ6L+b5byP5oqr6Zyy57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0hlbHAKYGBgCgojIyBSZW1hcmtzCgrnlKjkuo7muJDov5vlvI/miqvpnLLlpJbpg6ggQVBJ77yIYGVkYWA8IS0tIC0tPu+8ieOAgWxjLXByb3RvY29sIOagvOW8j+exu+Wei++8iGBmb3JtYXRgPCEtLSAtLT7vvInkuI7mianlsZXms6jlhaXmjqXlj6PvvIhgZXh0ZXJuYWxgPCEtLSAtLT7vvInnmoTkv6Hmga/vvJsKCkFJIOWPr+WFiOiOt+WPliBBUEkg5oC76KeI77yI5ZCE5ZG95ZCN56m66Ze05LiL5YWo6YOo57G75Z6L5p2h55uuIGB7IG5hbWUsIGNvbW1lbnQgfWA8IS0tIC0tPu+8ie+8jCDlho3mjInpnIDmn6Xor6LljZXkuKrlkb3lkI3nqbrpl7TjgIHljZXkuKrnsbsgLyDnsbvlnovjgIHljZXkuKrmlrnms5XnmoTor6bnu4bnlKjms5XvvIjlhaXlj4LjgIHlh7rlj4LjgIHov5Tlm57lgLzvvInvvIwg5peg6ZyA57+76ZiF5aSn6YeP5aSW6YOo5paH5qGjCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGVscChuYW1lc3BhY2UsIGNsYXNzTmFtZSwgbWV0aG9kTmFtZSldKC4vU1lTX0hlbHAubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoK5p+l6K+iIEhlbHAg5L+h5oGv77yI5riQ6L+b5byP77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBoZWxwCgojIFNZU1xfSGVscC5oZWxwKCkgbWV0aG9kCgrmn6Xor6IgSGVscCDkv6Hmga/vvIjmuJDov5vlvI/vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBoZWxwKAoJbmFtZXNwYWNlPzogc3RyaW5nLAoJY2xhc3NOYW1lPzogc3RyaW5nLAoJbWV0aG9kTmFtZT86IHN0cmluZywKKTogUHJvbWlzZTxJU1lTX0hlbHBEYXRhIHwgUmVjb3JkPHN0cmluZywgYW55PiB8IElTWVNfSGVscENsYXNzU3VtbWFyeSB8IElTWVNfSGVscE1ldGhvZERldGFpbD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm5hbWVzcGFjZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWRveWQjeepuumXtO+8mmAnZWRhJ2A8IS0tIC0tPu+8iOmdmeaAgeWklumDqCBBUEnvvInjgIFgJ2Zvcm1hdCdgPCEtLSAtLT7vvIhsYy1wcm90b2NvbCDmoLzlvI/nsbvlnovvvInmiJYgYCdleHRlcm5hbCdgPCEtLSAtLT7vvIjmianlsZXms6jlhaXmjqXlj6PvvInvvIznvLrnnIHov5Tlm57mgLvop4gKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNsYXNzTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOexu+WQjSAvIOexu+Wei+WQjSAvIOWRveWQjeepuumXtOS4i+eahOWIhue7hOWQje+8iGV4dGVybmFsIOWcuuaZr+S4uuazqOWGjOaXtueahCBuYW1lc3BhY2XvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm1ldGhvZE5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlrnms5XlkI0gLyDmjqXlj6PlkI0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVNZU1xfSGVscERhdGFdKC4uL2ludGVyZmFjZXMvSVNZU19IZWxwRGF0YS5tZCkgXHwgUmVjb3JkJmx0O3N0cmluZywgYW55Jmd0OyBcfCBbSVNZU1xfSGVscENsYXNzU3VtbWFyeV0oLi4vaW50ZXJmYWNlcy9JU1lTX0hlbHBDbGFzc1N1bW1hcnkubWQpIFx8IFtJU1lTXF9IZWxwTWV0aG9kRGV0YWlsXSguLi9pbnRlcmZhY2VzL0lTWVNfSGVscE1ldGhvZERldGFpbC5tZCk8IS0tIC0tPiZndDsKCua4kOi/m+W8j+afpeivoue7k+aenO+8miAtIOaXoOWPgu+8mui/lOWbnuaAu+iniCBgeyBkZXNjcmlwdGlvbiwgZWRhOiBbeyBuYW1lLCBjb21tZW50IH0g5YWo6YOo57G75Z6L5p2h55uuXSwgZXh0ZXJuYWw6IHsgbmFtZXNwYWNlOiB7IGFwaU5hbWU6IOagh+mimCB9IH0sIGNhbGxDb252ZW50aW9ucyB9YDwhLS0gLS0+77yMIGBkZXNjcmlwdGlvbmAg6K+05piO5aaC5L2V5p+l6K+i57G7IC8g5o6l5Y+jIC8g5p6a5Li+IC8g57G75Z6L77ybYGNhbGxDb252ZW50aW9uc2Ag5piv57uZIEFJIOeahOiwg+eUqOe6puWumuaAu+e6su+8jOWMheWQq++8miDlhoXnva7lhaXlj6PkuI4gYGV4dGVybmFsYCDlhaXlj6PmgLvop4jvvIhgZW50cnlgIC8gYGVudHJpZXNgPCEtLSAtLT7vvInjgIHnsbvlkI3liLDov5DooYzml7blsZ7mgKflkI3nmoTmmKDlsITvvIhgY2xhc3NUb1Byb3BlcnR5YDwhLS0gLS0+77yJ44CBIOafpeivouWFpeWPo+ivtOaYju+8iGBxdWVyeUd1aWRlYDwhLS0gLS0+77ya57G7IC8g5o6l5Y+jIC8g5p6a5Li+IC8g57G75Z6L57uf5LiA55SoIGAtLWNsYXNzLW5hbWVgPCEtLSAtLT7vvInjgIHlvILmraXnuqblrpog77yIYGFzeW5jQ29udmVudGlvbmAgLyBgZXh0ZXJuYWxBc3luY0NvbnZlbnRpb25gPCEtLSAtLT7vvInjgIHosIPnlKjnpLrkvovvvIhgZXhhbXBsZWAgLyBgZXh0ZXJuYWxFeGFtcGxlYDwhLS0gLS0+77yJ44CBIGBTb3VyY2VgIOezu+WIl+a6kCBBUEkg55qE5byC5q2l6JC955uY5pe25bqP57qm5p2f77yIYHNvdXJjZUFwaUNvbnZlbnRpb25gPCEtLSAtLT7vvInjgIEg5Y6f55CG5Zu+57uY5Yi25bu66K6u77yIYHNjaGVtYXRpY0RyYXdpbmdDb252ZW50aW9uYDwhLS0gLS0+77yM5ZCr5LyY5YWI55So5a+857q/5LqS6L+e44CB5pyq6L+e5o6l5byV6ISa6K6+6Z2e6L+e5o6l5qih5byP44CB5a2k56uL5Zmo5Lu25aSN5qC477yJ44CBIOmdouWQkSBBSSDnmoTlrozmlbTosIPnlKjmlofmoaPpk77mjqXvvIhgZG9jdW1lbnRhdGlvbmA8IS0tIC0tPu+8ie+8myAtIOS7hSBgbmFtZXNwYWNlYDwhLS0gLS0+77yIYCdlZGEnYCAvIGAnZm9ybWF0J2A8IS0tIC0tPu+8ie+8mui/lOWbniBgeyBkZXNjcmlwdGlvbiwgdHlwZXMgfWA8IS0tIC0tPu+8jGB0eXBlc2Ag5Li66K+l5ZG95ZCN56m66Ze05LiL5YWo6YOo57G75Z6L5p2h55uuIGBbeyBuYW1lLCBjb21tZW50IH1dYDwhLS0gLS0+77yI57G7IC8g5p6a5Li+IC8g5o6l5Y+jIC8g57G75Z6L77yJ77ybYCdlZGEnYCDlnLrmma/pop3lpJbov5Tlm54gYGNhbGxDb252ZW50aW9uc2A8IS0tIC0tPu+8myAtIGBuYW1lc3BhY2VgICsgYGNsYXNzTmFtZWA8IS0tIC0tPu+8muexu+i/lOWbniBgeyB0aXRsZSwgbWV0aG9kczogW3sgbmFtZSwgY29tbWVudCB9XSB9YCDmlrnms5XmkZjopoHvvIwg5p6a5Li+IC8g5o6l5Y+jIC8g57G75Z6L6L+U5Zue57G75Z6L6K+m5oOF77yIYHsgbmFtZSwgY29tbWVudCwgdmFsdWVzIH1gIOaemuS4vuWAvOWIl+ihqOaIliBgeyBuYW1lLCBjb21tZW50LCBmaWVsZHMgfWAg5a2X5q615YiX6KGo77yJ77ybIC0g5LiJ5Liq5Y+C5pWw6b2Q5YWo77yIYCdlZGEnYCDlnLrmma/vvInvvJrov5Tlm57ljZXmlrnms5XnmoTlrozmlbTor6bmg4XvvIjlhaXlj4LjgIHlh7rlj4LjgIHov5Tlm57lgLzvvInvvJsgLSBgJ2Zvcm1hdCdgIOWcuuaZr++8muS7hSBgbmFtZXNwYWNlYCDov5Tlm54gYHsgZGVzY3JpcHRpb24sIHR5cGVzIH1gPCEtLSAtLT7vvIhlcHJqMyDnprvnur/mnKzlnLDmlofku7bmoLzlvI/vvInvvIwgYG5hbWVzcGFjZWAgKyBgY2xhc3NOYW1lYCDov5Tlm57or6XnsbvlnovnmoTor6bmg4XvvIjml6AgYG1ldGhvZE5hbWVgIOWxgue6p++8iQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmgLvop4gKY29uc3Qgb3ZlcnZpZXcgPSBhd2FpdCBlZGEuc3lzX0hlbHAuaGVscCgpOwoKLy8gMi4g5p+l55yLIGVkYSDkuIsgbGliX0RldmljZSDnsbvnmoTmlrnms5UKY29uc3QgZGV2aWNlTWV0aG9kcyA9IGF3YWl0IGVkYS5zeXNfSGVscC5oZWxwKCdlZGEnLCAnbGliX0RldmljZScpOwoKLy8gMy4g5p+l55yLIGNyZWF0ZSDmlrnms5XnmoTlrozmlbTnlKjms5UKY29uc3QgY3JlYXRlRG9jID0gYXdhaXQgZWRhLnN5c19IZWxwLmhlbHAoJ2VkYScsICdsaWJfRGV2aWNlJywgJ2NyZWF0ZScpOwoKLy8gNC4g5p+l55yL5aSW6YOo5rOo5YWl5o6l5Y+jCmNvbnN0IGV4dGVybmFsSW5mbyA9IGF3YWl0IGVkYS5zeXNfSGVscC5oZWxwKCdleHRlcm5hbCcsICdjb21wb25lbnQnLCAncGxhY2VDb21wb25lbnQnKTsKYGBgCg==
+# SYS\_Help class
+
+Help 渐进式披露类
+
+## Signature
+
+```typescript
+class SYS_Help
+```
+
+## Remarks
+
+用于渐进式披露外部 API（`eda`<!-- -->）、lc-protocol 格式类型（`format`<!-- -->）与扩展注入接口（`external`<!-- -->）的信息；
+
+AI 可先获取 API 总览（各命名空间下全部类型条目 `{ name, comment }`<!-- -->）， 再按需查询单个命名空间、单个类 / 类型、单个方法的详细用法（入参、出参、返回值）， 无需翻阅大量外部文档
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[help(namespace, className, methodName)](./SYS_Help.md)
+
+</td><td>
+
+</td><td>
+
+查询 Help 信息（渐进式）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### help
+
+# SYS\_Help.help() method
+
+查询 Help 信息（渐进式）
+
+## Signature
+
+```typescript
+function help(
+	namespace?: string,
+	className?: string,
+	methodName?: string,
+): Promise<ISYS_HelpData | Record<string, any> | ISYS_HelpClassSummary | ISYS_HelpMethodDetail>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+namespace
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 命名空间：`'eda'`<!-- -->（静态外部 API）、`'format'`<!-- -->（lc-protocol 格式类型）或 `'external'`<!-- -->（扩展注入接口），缺省返回总览
+
+</td></tr>
+<tr><td>
+
+className
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类名 / 类型名 / 命名空间下的分组名（external 场景为注册时的 namespace）
+
+</td></tr>
+<tr><td>
+
+methodName
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 方法名 / 接口名
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISYS\_HelpData](../interfaces/ISYS_HelpData.md) \| Record&lt;string, any&gt; \| [ISYS\_HelpClassSummary](../interfaces/ISYS_HelpClassSummary.md) \| [ISYS\_HelpMethodDetail](../interfaces/ISYS_HelpMethodDetail.md)<!-- -->&gt;
+
+渐进式查询结果： - 无参：返回总览 `{ description, eda: [{ name, comment } 全部类型条目], external: { namespace: { apiName: 标题 } }, callConventions }`<!-- -->， `description` 说明如何查询类 / 接口 / 枚举 / 类型；`callConventions` 是给 AI 的调用约定总纲，包含： 内置入口与 `external` 入口总览（`entry` / `entries`<!-- -->）、类名到运行时属性名的映射（`classToProperty`<!-- -->）、 查询入口说明（`queryGuide`<!-- -->：类 / 接口 / 枚举 / 类型统一用 `--class-name`<!-- -->）、异步约定 （`asyncConvention` / `externalAsyncConvention`<!-- -->）、调用示例（`example` / `externalExample`<!-- -->）、 `Source` 系列源 API 的异步落盘时序约束（`sourceApiConvention`<!-- -->）、 原理图绘制建议（`schematicDrawingConvention`<!-- -->，含优先用导线互连、未连接引脚设非连接模式、孤立器件复核）、 面向 AI 的完整调用文档链接（`documentation`<!-- -->）； - 仅 `namespace`<!-- -->（`'eda'` / `'format'`<!-- -->）：返回 `{ description, types }`<!-- -->，`types` 为该命名空间下全部类型条目 `[{ name, comment }]`<!-- -->（类 / 枚举 / 接口 / 类型）；`'eda'` 场景额外返回 `callConventions`<!-- -->； - `namespace` + `className`<!-- -->：类返回 `{ title, methods: [{ name, comment }] }` 方法摘要， 枚举 / 接口 / 类型返回类型详情（`{ name, comment, values }` 枚举值列表或 `{ name, comment, fields }` 字段列表）； - 三个参数齐全（`'eda'` 场景）：返回单方法的完整详情（入参、出参、返回值）； - `'format'` 场景：仅 `namespace` 返回 `{ description, types }`<!-- -->（eprj3 离线本地文件格式）， `namespace` + `className` 返回该类型的详情（无 `methodName` 层级）
+
+## Example
+
+```javascript
+// 1. 总览
+const overview = await eda.sys_Help.help();
+
+// 2. 查看 eda 下 lib_Device 类的方法
+const deviceMethods = await eda.sys_Help.help('eda', 'lib_Device');
+
+// 3. 查看 create 方法的完整用法
+const createDoc = await eda.sys_Help.help('eda', 'lib_Device', 'create');
+
+// 4. 查看外部注入接口
+const externalInfo = await eda.sys_Help.help('external', 'component', 'placeComponent');
+```

@@ -1,1 +1,1261 @@
-IyBQTkxcX0RvY3VtZW50IGNsYXNzCgpQYW5lbCAvIGRvY3VtZW50IG9wZXJhdGlvbiBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBOTF9Eb2N1bWVudApgYGAKCiMjIFJlbWFya3MKCk9wZXJhdGlvbnMgcGVyZm9ybWVkIG9uIHRoZSBkZXNpZ24gZG9jdW1lbnQgYXMgYSB3aG9sZQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FwcGx5RmlsdGVyQ29uZmlndXJhdGlvbihuYW1lKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOW6lOeUqOi/h+a7pOaWueahiAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldENhbnZhc09yaWdpbigpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W55S75biD5Y6f54K5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0Q3VycmVudEZpbHRlckNvbmZpZ3VyYXRpb24oKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluW9k+WJjeeUn+aViOeahOi/h+a7pOaWueahiAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldERvY3VtZW50SW5mbygpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W5paH5qGj5aS05bGe5oCnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0RG9jdW1lbnRTdGF0dXMoKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluaWh+aho+eKtuaAgeW/q+eFpwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEZpbHRlckNvbmZpZ3VyYXRpb25zKCldKC4vUE5MX0RvY3VtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5blhajpg6jov4fmu6TmlrnmoYgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRHcmlkU2V0dGluZygpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W5qCF5qC86K6+572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0UHJpbWl0aXZlQXRQb2ludCh4LCB5KV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluWdkOagh+eCueS4iueahOWbvuWFgwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFByaW1pdGl2ZXNJblJlZ2lvbihsZWZ0LCByaWdodCwgdG9wLCBib3R0b20pXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W55+p5b2i5Yy65Z+f5YaF55qE5Zu+5YWDCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0UHJvZHVjdFNpemUoKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluS6p+WTgeWwuuWvuAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21tVG9QaXhlbChtbSldKC4vUE5MX0RvY3VtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDmr6vnsbPovazlg4/ntKAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RpZnlEb2N1bWVudEluZm8ocHJvcGVydHkpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5L+u5pS55paH5qGj5aS05bGe5oCnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmF2aWdhdGVUb0Nvb3JkaW5hdGVzKHgsIHkpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5a6a5L2N5Yiw5oyH5a6a5Z2Q5qCH54K5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmF2aWdhdGVUb1JlZ2lvbihsZWZ0LCByaWdodCwgdG9wLCBib3R0b20pXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5a6a5L2N5Yiw5oyH5a6a55+p5b2i5Yy65Z+fCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGl4ZWxUb01tKHBpeGVsKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOWDj+e0oOi9rOavq+exswoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlZG8oKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOmHjeWBmuS4gOatpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NhdmUoKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNhdmUgRG9jdW1lbnQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRDYW52YXNPcmlnaW4oeCwgeSldKC4vUE5MX0RvY3VtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDorr7nva7nlLvluIPljp/ngrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRHcmlkU2V0dGluZyhwcm9wZXJ0eSldKC4vUE5MX0RvY3VtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDkv67mlLnmoIXmoLzorr7nva4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRPcmlnaW5CeUNlbnRlcigpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5Lul5p2/5qGG5Lit5b+D5L2c5Li655S75biD5Y6f54K5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5kbygpXSguL1BOTF9Eb2N1bWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5pKk6ZSA5LiA5q2lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5kb0RyYXcoKV0oLi9QTkxfRG9jdW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOWbnumAgOS4gOasoee7mOWItgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgYXBwbHlmaWx0ZXJjb25maWd1cmF0aW9uCgojIFBOTFxfRG9jdW1lbnQuYXBwbHlGaWx0ZXJDb25maWd1cmF0aW9uKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlupTnlKjov4fmu6TmlrnmoYgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBhcHBseUZpbHRlckNvbmZpZ3VyYXRpb24obmFtZTogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5pa55qGI5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCuW6lOeUqOaYr+WQpuaIkOWKn++8jOaWueahiOS4jeWtmOWcqOaIluaJp+ihjOWksei0pei/lOWbniBgZmFsc2VgCgojIyBSZW1hcmtzCgrmjInlkI3np7DmlbTlpZfliIfmjaLov4fmu6TmlrnmoYjvvIzlkI3np7Dku47lhajpg6jmlrnmoYjmjqXlj6Pph4zlj5bjgIIg5YiH5o2i5ZCO5Y6f5pys6YCJ5Lit44CB5L2G5paw5pa55qGI6YeM5bey5LiN5Y+v6YCJ55qE5a+56LGh5Lya6KKr5Y+W5raI6YCJ5Lit77yM5omp5bGV6Ieq5bex57u05oqk55qE6YCJ5Lit5YiX6KGo6KaB6YeN5paw6K+75LiA5qyh44CCIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBnZXRjYW52YXNvcmlnaW4KCiMgUE5MXF9Eb2N1bWVudC5nZXRDYW52YXNPcmlnaW4oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPlueUu+W4g+WOn+eCuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldENhbnZhc09yaWdpbigpOiBQcm9taXNlPHsgeDogbnVtYmVyOyB5OiBudW1iZXIgfSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDt7IHg6IG51bWJlcjsgeTogbnVtYmVyIH0gXHwgdW5kZWZpbmVkJmd0OwoK5Y6f54K55Z2Q5qCH77yM5paH5qGj5pyq5omT5byA5oiW5omn6KGM5aSx6LSl6L+U5ZueIGB1bmRlZmluZWRgCgojIyBSZW1hcmtzCgrnlLvluIPljp/ngrnlhrPlrprmiYDmnInlm77lhYPlnZDmoIfnmoTlj4LogIPkvY3nva7vvIjlr7nlupTmlofmoaPlpLQgYG9yaWdpblggLyBvcmlnaW5ZYDwhLS0gLS0+77yJ77yb5Y2V5L2N5Li655S75biD5YOP57Sg77yM6buY6K6k5Zyo55S75biD5bem5LiK6KeSIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBnZXRjdXJyZW50ZmlsdGVyY29uZmlndXJhdGlvbgoKIyBQTkxcX0RvY3VtZW50LmdldEN1cnJlbnRGaWx0ZXJDb25maWd1cmF0aW9uKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5blvZPliY3nlJ/mlYjnmoTov4fmu6TmlrnmoYgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50RmlsdGVyQ29uZmlndXJhdGlvbigpOiBQcm9taXNlPElQTkxfRmlsdGVyQ29uZmlndXJhdGlvbiB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBOTFxfRmlsdGVyQ29uZmlndXJhdGlvbl0oLi4vaW50ZXJmYWNlcy9JUE5MX0ZpbHRlckNvbmZpZ3VyYXRpb24ubWQpIFx8IHVuZGVmaW5lZCZndDsKCuW9k+WJjei/h+a7pOaWueahiO+8jOacquWQr+eUqOi/h+a7pOaIluaJp+ihjOWksei0pei/lOWbniBgdW5kZWZpbmVkYAoKIyMgUmVtYXJrcwoK6K+75b2T5YmN5q2j5Zyo6LW35L2c55So55qE6YKj5aWX6L+H5ruk5pa55qGI77yM5LuO6YeM6Z2i6IO955yL5Ye65q+P57G75a+56LGh546w5Zyo6IO95LiN6IO96KKr6YCJ5Lit44CB5pi+5LiN5pi+56S644CCIOaJqeWxleaDs+ehruiupOOAjOaIkeimgemAieeahOWvueixoeS8muS4jeS8muiiq+i/h+a7pOaOieOAjeaXtuWFiOivu+Wug++8jOavlOebtOaOpeWOu+mAieWGjeWksei0peecgeS6i+OAgiBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgZ2V0ZG9jdW1lbnRpbmZvCgojIFBOTFxfRG9jdW1lbnQuZ2V0RG9jdW1lbnRJbmZvKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5bmlofmoaPlpLTlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXREb2N1bWVudEluZm8oKTogUHJvbWlzZTxJUE5MX0RvY3VtZW50SW5mbyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBOTFxfRG9jdW1lbnRJbmZvXSguLi9pbnRlcmZhY2VzL0lQTkxfRG9jdW1lbnRJbmZvLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgrmlofmoaPlpLTlsZ7mgKfvvIzmlofmoaPmnKrmiZPlvIDmiJbmiafooYzlpLHotKXov5Tlm54gYHVuZGVmaW5lZGAKCiMjIFJlbWFya3MKCui/lOWbnuW9k+WJjemdouadv+aWh+aho+eahOS6p+WTgeWxnuaAp++8iOWQjeensOOAgeWwuuWvuOOAgeadkOi0qOOAgeWOmuW6puOAgeW3peiJuuetie+8ie+8mwoK5pys5o6l5Y+j5LiOIGBlZGEuZG10X1BhbmVsLmdldFBhbmVsSW5mb2Ag55qE5Yy65Yir77ya5pys5o6l5Y+j6K+75Y+W5bey5omT5byA5paH5qGj55qE5paH5qGj5aS077yI6ZyA5YWI5omT5byA6Z2i5p2/5paH5qGj77yM5bGe5oCn6ZqP57yW6L6R5a6e5pe25Y+Y5YyW77yJ77yM5ZCO6ICF6K+75Y+W6Z2i5p2/5bel56iL5p2h55uu55qE5YWD5L+h5oGv77yI5peg6ZyA5omT5byA5paH5qGj77yM5LiN6ZqP57yW6L6R5Y+Y5YyW77yJIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBnZXRkb2N1bWVudHN0YXR1cwoKIyBQTkxcX0RvY3VtZW50LmdldERvY3VtZW50U3RhdHVzKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5bmlofmoaPnirbmgIHlv6vnhacKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXREb2N1bWVudFN0YXR1cygpOiBQcm9taXNlPElQTkxfRG9jdW1lbnRTdGF0dXMgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQTkxcX0RvY3VtZW50U3RhdHVzXSguLi9pbnRlcmZhY2VzL0lQTkxfRG9jdW1lbnRTdGF0dXMubWQpIFx8IHVuZGVmaW5lZCZndDsKCuaWh+aho+eKtuaAgeW/q+eFp++8jOaWh+aho+acquaJk+W8gOaIluaJp+ihjOWksei0pei/lOWbniBgdW5kZWZpbmVkYAoKIyMgUmVtYXJrcwoK5LiA5qyh6LCD55So6L+U5Zue5omp5bGV5bi455So55qE57yW6L6R5Zmo54q25oCB77yI6IO95ZCm5pKk6ZSAIC8g6YeN5YGa44CB57yp5pS+44CB5qGG6YCJ5qih5byP44CB6YCJ5Lit5pWw6YeP44CB5ZCE57G75ZG95Luk5piv5ZCm5Y+v55So562J77yJ77yMIOWFjeWOu+aJqeWxlembtuaVo+iwg+WkmuS4quafpeivouaOpeWPo+WOu+aOqOa1i+eKtuaAge+8m+ivu+WIsOeahOaYr+S4gOasoeaAp+W/q+eFp++8jOWBmui/h+eUu+W4g+aTjeS9nOimgemHjeaWsOivu+OAgiBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgZ2V0ZmlsdGVyY29uZmlndXJhdGlvbnMKCiMgUE5MXF9Eb2N1bWVudC5nZXRGaWx0ZXJDb25maWd1cmF0aW9ucygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W5YWo6YOo6L+H5ruk5pa55qGICgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0RmlsdGVyQ29uZmlndXJhdGlvbnMoKTogUHJvbWlzZTxBcnJheTxJUE5MX0ZpbHRlckNvbmZpZ3VyYXRpb24+PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUE5MXF9GaWx0ZXJDb25maWd1cmF0aW9uXSguLi9pbnRlcmZhY2VzL0lQTkxfRmlsdGVyQ29uZmlndXJhdGlvbi5tZCk8IS0tIC0tPiZndDsmZ3Q7Cgrov4fmu6TmlrnmoYjmlbDnu4TvvIzml6DmlrnmoYjmiJbmiafooYzlpLHotKXov5Tlm57nqbrmlbDnu4QKCiMjIFJlbWFya3MKCuivu+mdouadv+eahOWFqOmDqOmAieaLqei/h+a7pOWZqOaWueahiO+8iOWQq+mdouadv+iHquW4pueahOaWueahiO+8ieOAgiDmlrnmoYjlhrPlrprlk6rkupvnsbvlnovnmoTlm77lhYPog73ooqvpgInkuK3jgIHlk6rkupvlnKjnlLvluIPkuIrmmL7npLrvvJvmi7/liLDlkI3lrZflkI7lj6/ku6XmlbTlpZfliIfmjaLjgIIgQUREIHNpbmNlIEVEQSB2NC4xLjEyNAoKIyMjIGdldGdyaWRzZXR0aW5nCgojIFBOTFxfRG9jdW1lbnQuZ2V0R3JpZFNldHRpbmcoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluagheagvOiuvue9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEdyaWRTZXR0aW5nKCk6IFByb21pc2U8SVBOTF9HcmlkU2V0dGluZyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBOTFxfR3JpZFNldHRpbmddKC4uL2ludGVyZmFjZXMvSVBOTF9HcmlkU2V0dGluZy5tZCkgXHwgdW5kZWZpbmVkJmd0OwoK5qCF5qC86K6+572u77yM5paH5qGj5pyq5omT5byA5oiW5omn6KGM5aSx6LSl6L+U5ZueIGB1bmRlZmluZWRgCgojIyBSZW1hcmtzCgror7vnlLvluIPkuIrnvZHmoLznmoTpl7Tot53jgIHmoLflvI/vvIzku6Xlj4rnu5jliLbml7bmmK/lkKblkLjpmYTliLDnvZHmoLzjgIIg572R5qC85Y+q5piv5a+56b2Q6L6F5Yqp77yM5LiN5Y+C5LiO5a+85Ye65ZKM55Sf5oiQ44CCIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBnZXRwcmltaXRpdmVhdHBvaW50CgojIFBOTFxfRG9jdW1lbnQuZ2V0UHJpbWl0aXZlQXRQb2ludCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W5Z2Q5qCH54K55LiK55qE5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0UHJpbWl0aXZlQXRQb2ludCh4OiBudW1iZXIsIHk6IG51bWJlcik6IFByb21pc2U8SVBOTF9QcmltaXRpdmUgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp4Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrlnZDmoIfngrkgWO+8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp5Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrlnZDmoIfngrkgWe+8iHB477yM5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQTkxcX1ByaW1pdGl2ZV0oLi4vaW50ZXJmYWNlcy9JUE5MX1ByaW1pdGl2ZS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoK5Z2Q5qCH54K55LiK55qE5Zu+5YWD77yM5Z2Q5qCH54K55peg5rOV5ZG95Lit5Zu+5YWD5oiW5omn6KGM5aSx6LSl6L+U5ZueIGB1bmRlZmluZWRgCgojIyBSZW1hcmtzCgrmnKzmk43kvZzlkozliY3nq6/pvKDmoIfngrnlh7vmk43kvZznsbvkvLzvvIzlsIbkvJrojrflj5bmjIflrprlnZDmoIfngrnkuIrnmoTlm77lhYPvvJsKCui/lOWbnueahOW8leeUqOWPquaPkOS+m+WbvuWFg+exu+Wei+WSjCBJROOAgumcgOimgeWHoOS9leaVsOaNruaXtu+8jOivt+aMieWbvuWFg+exu+Wei+WSjCBJRCDosIPnlKjlr7nlupTnmoTmn6Xor6LmjqXlj6MgQUREIHNpbmNlIEVEQSB2NC4xLjEyNAoKIyMjIGdldHByaW1pdGl2ZXNpbnJlZ2lvbgoKIyBQTkxcX0RvY3VtZW50LmdldFByaW1pdGl2ZXNJblJlZ2lvbigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W55+p5b2i5Yy65Z+f5YaF55qE5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0UHJpbWl0aXZlc0luUmVnaW9uKAoJbGVmdDogbnVtYmVyLAoJcmlnaHQ6IG51bWJlciwKCXRvcDogbnVtYmVyLAoJYm90dG9tOiBudW1iZXIsCik6IFByb21pc2U8QXJyYXk8SVBOTF9QcmltaXRpdmU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbGVmdAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK55+p5b2i5qGG56ys5LiAIFgg5Z2Q5qCH77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnJpZ2h0Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLmoYbnrKzkuowgWCDlnZDmoIfvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdG9wCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLmoYbnrKzkuIAgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKYm90dG9tCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLmoYbnrKzkuowgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUE5MXF9QcmltaXRpdmVdKC4uL2ludGVyZmFjZXMvSVBOTF9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5Yy65Z+f5YaF55qE5Zu+5YWD5pWw57uE77yM5Yy65Z+f5peg5Zu+5YWD5oiW5omn6KGM5aSx6LSl6L+U5Zue56m65pWw57uECgojIyBSZW1hcmtzCgrojrflj5bkuI7mjIflrprnn6nlvaLljLrln5/lrZjlnKjnm7jkuqTnmoTlm77lhYPpm4blkIjvvJsKCui/lOWbnueahOW8leeUqOWPquaPkOS+m+WbvuWFg+exu+Wei+WSjCBJROOAgumcgOimgeWHoOS9leaVsOaNruaXtu+8jOivt+aMieWbvuWFg+exu+Wei+WSjCBJRCDosIPnlKjlr7nlupTnmoTmn6Xor6LmjqXlj6MgQUREIHNpbmNlIEVEQSB2NC4xLjEyNAoKIyMjIGdldHByb2R1Y3RzaXplCgojIFBOTFxfRG9jdW1lbnQuZ2V0UHJvZHVjdFNpemUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluS6p+WTgeWwuuWvuAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFByb2R1Y3RTaXplKCk6IFByb21pc2U8eyB3aWR0aDogc3RyaW5nOyBoZWlnaHQ6IHN0cmluZyB9IHwgdW5kZWZpbmVkPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3sgd2lkdGg6IHN0cmluZzsgaGVpZ2h0OiBzdHJpbmcgfSBcfCB1bmRlZmluZWQmZ3Q7Cgrkuqflk4Hlrr3pq5jvvIjluKbljZXkvY3lrZfnrKbkuLLvvInvvIzml6Dmnb/moYbova7lu5PmiJbmiafooYzlpLHotKXov5Tlm54gYHVuZGVmaW5lZGAKCiMjIFJlbWFya3MKCuWPluadv+ahhuWxgui9ruW7k+eahOWunumZheeUn+S6p+WwuuWvuO+8jOWuvemrmOS4uuW4puWNleS9jeWtl+espuS4su+8iOWmgiBgJzM5M21tJ2A8IS0tIC0tPu+8ie+8jOeUseWunueOsOWxguWcqOWGhemDqOWujOaIkOWDj+e0oOWIsOavq+exs+eahOaNoueulyBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgbW10b3BpeGVsCgojIFBOTFxfRG9jdW1lbnQubW1Ub1BpeGVsKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmr6vnsbPovazlg4/ntKAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtbVRvUGl4ZWwobW06IG51bWJlcik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbW0KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuavq+exs+WAvAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpudW1iZXIKCuWvueW6lOeahOWDj+e0oOWAvO+8iOS4jeWBmuWPluaVtO+8jOS4juS4muWKoeaNoueul+S/neaMgeWQjOS4gOeyvuW6pu+8ie+8jOmdnuazleWFpeWPgui/lOWbniBgMGAKCiMjIFJlbWFya3MKCuaMiSAxMDAgRFBJIOaNoueul++8jDEgcHggPSAwLjI1NCBtbe+8jOe7k+aenOS4jeWPluaVtCBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgbW9kaWZ5ZG9jdW1lbnRpbmZvCgojIFBOTFxfRG9jdW1lbnQubW9kaWZ5RG9jdW1lbnRJbmZvKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrkv67mlLnmlofmoaPlpLTlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb2RpZnlEb2N1bWVudEluZm8oCglwcm9wZXJ0eTogUGFydGlhbDxPbWl0PElQTkxfRG9jdW1lbnRJbmZvLCAnZG9jVHlwZSc+PiwKKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJvcGVydHkKCjwvdGQ+PHRkPgoKUGFydGlhbCZsdDtPbWl0Jmx0O1tJUE5MXF9Eb2N1bWVudEluZm9dKC4uL2ludGVyZmFjZXMvSVBOTF9Eb2N1bWVudEluZm8ubWQpPCEtLSAtLT4sICdkb2NUeXBlJyZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCuW+heabtOaWsOeahOaWh+aho+WktOWxnuaAp++8iOS8oOmcgOimgeS/ruaUueeahOWtl+auteWNs+WPr++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrkv67mlLnmmK/lkKbmiJDlip/vvIzmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK6YOo5YiG5pu05paw6K+t5LmJ77ya6YCa5bi45Y+q5L+u5pS55Lyg5YWl55qE5a2X5q6177yM5p2Q6LSo5Y+Y5pu05pe255qE6IGU5Yqo6KeE5YiZ6KeB5LiL5paHCgrkuI3mlK/mjIHkv67mlLnmlofmoaPnsbvlnosgYGRvY1R5cGVgCgrmnZDotKjlhrPlrprlj6/nlKjnmoTljprluqbjgIHooajpnaLlt6Xoibrlkozpga7nm5bpopzoibLjgILkvKDlhaXkuI3mlK/mjIHnmoTlgLzml7bvvIzkvb/nlKjlr7nlupTliJfooajkuK3nmoTpppbkuKrlgLzjgIIg5LuF5L+u5pS5IGBtYXRlcmlhbGAg5pe277yM5Y6a5bqm5ZKM6KGo6Z2i5bel6Im65L2/55So5paw5p2Q6LSo55qE6buY6K6k5YC8IEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBuYXZpZ2F0ZXRvY29vcmRpbmF0ZXMKCiMgUE5MXF9Eb2N1bWVudC5uYXZpZ2F0ZVRvQ29vcmRpbmF0ZXMoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWumuS9jeWIsOaMh+WumuWdkOagh+eCuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG5hdmlnYXRlVG9Db29yZGluYXRlcyh4OiBudW1iZXIsIHk6IG51bWJlcik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCngKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuS4reW/g+eCuSBYIOWdkOagh++8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp5Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrkuK3lv4PngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrmk43kvZzmmK/lkKbmiJDlip/vvIzmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK5pys5o6l5Y+j5Zyo55S75biD5LiK5a6a5L2N5Yiw5Lul5Lyg5YWl5Z2Q5qCH5Li65Lit5b+D55qE6KeG6YeO77ybIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBuYXZpZ2F0ZXRvcmVnaW9uCgojIFBOTFxfRG9jdW1lbnQubmF2aWdhdGVUb1JlZ2lvbigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5a6a5L2N5Yiw5oyH5a6a55+p5b2i5Yy65Z+fCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbmF2aWdhdGVUb1JlZ2lvbigKCWxlZnQ6IG51bWJlciwKCXJpZ2h0OiBudW1iZXIsCgl0b3A6IG51bWJlciwKCWJvdHRvbTogbnVtYmVyLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsZWZ0Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnn6nlvaLmoYbnrKzkuIAgWCDlnZDmoIfvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcmlnaHQKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuefqeW9ouahhuesrOS6jCBYIOWdkOagh++8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0b3AKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuefqeW9ouahhuesrOS4gCBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpib3R0b20KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuefqeW9ouahhuesrOS6jCBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCuaTjeS9nOaYr+WQpuaIkOWKn++8jOaJp+ihjOWksei0pei/lOWbniBgZmFsc2VgCgojIyBSZW1hcmtzCgrmnKzmjqXlj6PlnKjliY3nq6/nlLvluIPkuIrlrprkvY3liLDmjIflrprnmoTljLrln5/vvIzljLrln5/mlbDmja7kuLrnm7jlr7nkuo7nlLvluIPljp/ngrnnmoTlgY/np7vvvJsKCuS+i+Wmgu+8muS8oOWFpeaVsOaNruS4uiBge2xlZnQ6IDAsIHJpZ2h0OiA2MCwgdG9wOiAxMDAsIGJvdHRvbTogLTIwfWAgPTwhLS0gLS0+Jmd0OyBgbmF2aWdhdGVUb1JlZ2lvbigwLCA2MCwgMTAwLCAtMjApYDwhLS0gLS0+77yMIOWImeeUu+W4g+WwhuS8muWumuS9jeWIsOS7pSBgWzMwLCA0MF1gIOS4uuS4reW/g+eahO+8jGB4YCDovbTmlrnlkJHplb/luqbkuLogYDYwYDwhLS0gLS0+77yMYHlgIOi9tOaWueWQkemVv+W6puS4uiBgMTIwYCDnmoTnn6nlvaLojIPlm7TvvJsKCuacrOaOpeWPo+S4jei/m+ihjOe8qeaUvuaTjeS9nO+8jOS9huS8mueUn+aIkOaMh+ekuuWumuS9jeS4reW/g+WPiuihqOekuuWMuuWfn+iMg+WbtOeahOefqeW9ouahhu+8myBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgcGl4ZWx0b21tCgojIFBOTFxfRG9jdW1lbnQucGl4ZWxUb01tKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlg4/ntKDovazmr6vnsbMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBwaXhlbFRvTW0ocGl4ZWw6IG51bWJlcik6IG51bWJlcjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcGl4ZWwKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWDj+e0oOWAvAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpudW1iZXIKCuWvueW6lOeahOavq+exs+WAvO+8jOmdnuazleWFpeWPgui/lOWbniBgMGAKCiMjIFJlbWFya3MKCuaMiSAxMDAgRFBJIOaNoueul++8jDEgcHggPSAwLjI1NCBtbe+8jOe7k+aenOS4jeWPluaVtCBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgcmVkbwoKIyBQTkxcX0RvY3VtZW50LnJlZG8oKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCumHjeWBmuS4gOatpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlZG8oKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgrmmK/lkKblrp7pmYXmiafooYzkuobph43lgZrvvIzml6Dlj6/ph43lgZrlhoXlrrnmiJbmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK6YeN5YGa5pyA6L+R5LiA5qyh6KKr5pKk6ZSA55qE6K6w5b2V77yb5omn6KGM5paw55qE5YaZ5pON5L2c5Lya5riF56m65Y+v6YeN5YGa5Y6G5Y+yIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyBzYXZlCgojIFBOTFxfRG9jdW1lbnQuc2F2ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKU2F2ZSBEb2N1bWVudAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNhdmUoKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBzYXZlIG9wZXJhdGlvbiB3YXMgc3VjY2Vzc2Z1bC4gRXJyb3JzIHN1Y2ggYXMgc2F2ZSBmYWlsdXJlIGFuZCB1cGxvYWQgZmFpbHVyZSBhbGwgcmV0dXJuIGBmYWxzZWAKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65rWL6K+V6Z2i5p2/5bm25omT5byA77yIc2F2ZSDlj6rlr7nlt7LmiZPlvIDnmoTpnaLmnb/nlJ/mlYjvvIkKY29uc3QgcGFuZWxVdWlkID0gYXdhaXQgZWRhLmRtdF9QYW5lbC5jcmVhdGVQYW5lbCgpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTUwMCkpOwphd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wub3BlbkRvY3VtZW50KHBhbmVsVXVpZCk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDAwKSk7CgovLyAyLiDkv53lrZjpnaLmnb/mlofmoaMKY29uc3Qgc2F2ZWQgPSBhd2FpdCBlZGEucG5sX0RvY3VtZW50LnNhdmUoKTsKY29uc29sZS5sb2coJ3NhdmVkOicsIHNhdmVkKTsKCi8vIDMuIOWIoOmZpOacrOS+i+WIm+W7uueahOa1i+ivlemdouadv++8jOS/neaMgeW3peeoi+aVtOa0gQpjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLmRtdF9QYW5lbC5kZWxldGVQYW5lbChwYW5lbFV1aWQpOwpjb25zb2xlLmxvZygnZGVsZXRlZDonLCBkZWxldGVkKTsKYGBgCgojIyMgc2V0Y2FudmFzb3JpZ2luCgojIFBOTFxfRG9jdW1lbnQuc2V0Q2FudmFzT3JpZ2luKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrorr7nva7nlLvluIPljp/ngrkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRDYW52YXNPcmlnaW4oeDogbnVtYmVyLCB5OiBudW1iZXIpOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp4Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrljp/ngrkgWCDlnZDmoIfvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKeQoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y6f54K5IFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK6K6+572u5piv5ZCm5oiQ5Yqf77yM5omn6KGM5aSx6LSl6L+U5ZueIGBmYWxzZWAKCiMjIFJlbWFya3MKCuS/ruaUueWQjuaJgOacieWbvuWFg+WdkOagh+eahOWPguiAg+S9jee9rumaj+S5i+aUueWPmO+8jOS9huWbvuWFg+WcqOeUu+W4g+S4iueahOWunumZheS9jee9ruS4jeWPmO+8m+WdkOagh+S4uueUu+W4g+WDj+e0oCBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgc2V0Z3JpZHNldHRpbmcKCiMgUE5MXF9Eb2N1bWVudC5zZXRHcmlkU2V0dGluZygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5L+u5pS55qCF5qC86K6+572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0R3JpZFNldHRpbmcocHJvcGVydHk6IFBhcnRpYWw8SVBOTF9HcmlkU2V0dGluZz4pOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpwcm9wZXJ0eQoKPC90ZD48dGQ+CgpQYXJ0aWFsJmx0O1tJUE5MXF9HcmlkU2V0dGluZ10oLi4vaW50ZXJmYWNlcy9JUE5MX0dyaWRTZXR0aW5nLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrlvoXmm7TmlrDnmoTmoIXmoLzlrZfmrrUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5L+u5pS55piv5ZCm5oiQ5Yqf77yM5omn6KGM5aSx6LSl6L+U5ZueIGBmYWxzZWAKCiMjIFJlbWFya3MKCuWPquaUueS8oOWFpeeahOWtl+aute+8jOayoeS8oOeahOS/neaMgeWOn+WAvO+8m+mXtOi3neWNleS9jeaYr+eUu+W4g+WDj+e0oOOAgiBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgc2V0b3JpZ2luYnljZW50ZXIKCiMgUE5MXF9Eb2N1bWVudC5zZXRPcmlnaW5CeUNlbnRlcigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Lul5p2/5qGG5Lit5b+D5L2c5Li655S75biD5Y6f54K5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0T3JpZ2luQnlDZW50ZXIoKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrorr7nva7mmK/lkKbmiJDlip/vvIzml6Dmnb/moYbmiJbmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK5a+55bqU57yW6L6R5Zmo5ZG95Luk44CM5Y6f54K56K6+5Li65p2/5qGG5Lit5b+D44CN77yM5bi455So5LqO5oyJ5Lit5b+D5a+556ew5biD5bGA55qE5Zy65pmvIEFERCBzaW5jZSBFREEgdjQuMS4xMjQKCiMjIyB1bmRvCgojIFBOTFxfRG9jdW1lbnQudW5kbygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5pKk6ZSA5LiA5q2lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gdW5kbygpOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCuaYr+WQpuWunumZheaJp+ihjOS6huaSpOmUgO+8jOaXoOWPr+aSpOmUgOWGheWuueaIluaJp+ihjOWksei0pei/lOWbniBgZmFsc2VgCgojIyBSZW1hcmtzCgrkuI7nvJbovpHlmajoj5zljZXkuIrnmoTjgIzmkqTplIDjgI3mmK/lkIzkuIDkuKrmk43kvZzvvJrlm57pgIDmnIDov5HkuIDmraXkv67mlLnvvIzmsqHmnInlj6/lm57pgIDlhoXlrrnml7bku4DkuYjkuZ/kuI3lgZrlubbov5Tlm54gYGZhbHNlYDwhLS0gLS0+44CCIOaJqeWxleiwg+S4gOasoeWGmeexu+aOpeWPo++8iOWIm+W7uuOAgeS/ruaUueOAgeWIoOmZpOWbvuWFg+etie+8ieWwseeul+S4gOatpe+8jOS4jeeuoei/meS4gOasoeWunumZheaUueS6huWHoOS4quWbvuWFg++8jOmDveWPquaSpOS4gOasoeOAgiBBREQgc2luY2UgRURBIHY0LjEuMTI0CgojIyMgdW5kb2RyYXcKCiMgUE5MXF9Eb2N1bWVudC51bmRvRHJhdygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zue6YCA5LiA5qyh57uY5Yi2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gdW5kb0RyYXcoKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7Cgrlm57pgIDmmK/lkKbmiJDlip/vvIzkuI3lnKjnu5jliLbnirbmgIHmiJbmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoK5LuF55So5LqO57uY5Yi26L+H56iL5Lit5Zue6YCA5LiK5LiA5Liq6IqC54K577yI5LiO44CM5pKk6ZSA5Y6G5Y+y6K6w5b2V44CN5peg5YWz77yJ77yb5LiN5Zyo57uY5Yi254q25oCB5pe26L+U5ZueIGBmYWxzZWAgQUREIHNpbmNlIEVEQSB2NC4xLjEyNAo=
+# PNL\_Document class
+
+Panel / document operation class
+
+## Signature
+
+```typescript
+class PNL_Document
+```
+
+## Remarks
+
+Operations performed on the design document as a whole
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[applyFilterConfiguration(name)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 应用过滤方案
+
+</td></tr>
+<tr><td>
+
+[getCanvasOrigin()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取画布原点
+
+</td></tr>
+<tr><td>
+
+[getCurrentFilterConfiguration()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取当前生效的过滤方案
+
+</td></tr>
+<tr><td>
+
+[getDocumentInfo()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取文档头属性
+
+</td></tr>
+<tr><td>
+
+[getDocumentStatus()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取文档状态快照
+
+</td></tr>
+<tr><td>
+
+[getFilterConfigurations()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取全部过滤方案
+
+</td></tr>
+<tr><td>
+
+[getGridSetting()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取栅格设置
+
+</td></tr>
+<tr><td>
+
+[getPrimitiveAtPoint(x, y)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取坐标点上的图元
+
+</td></tr>
+<tr><td>
+
+[getPrimitivesInRegion(left, right, top, bottom)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取矩形区域内的图元
+
+</td></tr>
+<tr><td>
+
+[getProductSize()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取产品尺寸
+
+</td></tr>
+<tr><td>
+
+[mmToPixel(mm)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 毫米转像素
+
+</td></tr>
+<tr><td>
+
+[modifyDocumentInfo(property)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改文档头属性
+
+</td></tr>
+<tr><td>
+
+[navigateToCoordinates(x, y)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 定位到指定坐标点
+
+</td></tr>
+<tr><td>
+
+[navigateToRegion(left, right, top, bottom)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 定位到指定矩形区域
+
+</td></tr>
+<tr><td>
+
+[pixelToMm(pixel)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 像素转毫米
+
+</td></tr>
+<tr><td>
+
+[redo()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 重做一步
+
+</td></tr>
+<tr><td>
+
+[save()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Save Document
+
+</td></tr>
+<tr><td>
+
+[setCanvasOrigin(x, y)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 设置画布原点
+
+</td></tr>
+<tr><td>
+
+[setGridSetting(property)](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改栅格设置
+
+</td></tr>
+<tr><td>
+
+[setOriginByCenter()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 以板框中心作为画布原点
+
+</td></tr>
+<tr><td>
+
+[undo()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 撤销一步
+
+</td></tr>
+<tr><td>
+
+[undoDraw()](./PNL_Document.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 回退一次绘制
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### applyfilterconfiguration
+
+# PNL\_Document.applyFilterConfiguration() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+应用过滤方案
+
+## Signature
+
+```typescript
+function applyFilterConfiguration(name: string): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+name
+
+</td><td>
+
+string
+
+</td><td>
+
+方案名称
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+应用是否成功，方案不存在或执行失败返回 `false`
+
+## Remarks
+
+按名称整套切换过滤方案，名称从全部方案接口里取。 切换后原本选中、但新方案里已不可选的对象会被取消选中，扩展自己维护的选中列表要重新读一次。 ADD since EDA v4.1.124
+
+### getcanvasorigin
+
+# PNL\_Document.getCanvasOrigin() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取画布原点
+
+## Signature
+
+```typescript
+function getCanvasOrigin(): Promise<{ x: number; y: number } | undefined>;
+```
+
+## Returns
+
+Promise&lt;{ x: number; y: number } \| undefined&gt;
+
+原点坐标，文档未打开或执行失败返回 `undefined`
+
+## Remarks
+
+画布原点决定所有图元坐标的参考位置（对应文档头 `originX / originY`<!-- -->）；单位为画布像素，默认在画布左上角 ADD since EDA v4.1.124
+
+### getcurrentfilterconfiguration
+
+# PNL\_Document.getCurrentFilterConfiguration() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取当前生效的过滤方案
+
+## Signature
+
+```typescript
+function getCurrentFilterConfiguration(): Promise<IPNL_FilterConfiguration | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_FilterConfiguration](../interfaces/IPNL_FilterConfiguration.md) \| undefined&gt;
+
+当前过滤方案，未启用过滤或执行失败返回 `undefined`
+
+## Remarks
+
+读当前正在起作用的那套过滤方案，从里面能看出每类对象现在能不能被选中、显不显示。 扩展想确认「我要选的对象会不会被过滤掉」时先读它，比直接去选再失败省事。 ADD since EDA v4.1.124
+
+### getdocumentinfo
+
+# PNL\_Document.getDocumentInfo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取文档头属性
+
+## Signature
+
+```typescript
+function getDocumentInfo(): Promise<IPNL_DocumentInfo | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_DocumentInfo](../interfaces/IPNL_DocumentInfo.md) \| undefined&gt;
+
+文档头属性，文档未打开或执行失败返回 `undefined`
+
+## Remarks
+
+返回当前面板文档的产品属性（名称、尺寸、材质、厚度、工艺等）；
+
+本接口与 `eda.dmt_Panel.getPanelInfo` 的区别：本接口读取已打开文档的文档头（需先打开面板文档，属性随编辑实时变化），后者读取面板工程条目的元信息（无需打开文档，不随编辑变化） ADD since EDA v4.1.124
+
+### getdocumentstatus
+
+# PNL\_Document.getDocumentStatus() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取文档状态快照
+
+## Signature
+
+```typescript
+function getDocumentStatus(): Promise<IPNL_DocumentStatus | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_DocumentStatus](../interfaces/IPNL_DocumentStatus.md) \| undefined&gt;
+
+文档状态快照，文档未打开或执行失败返回 `undefined`
+
+## Remarks
+
+一次调用返回扩展常用的编辑器状态（能否撤销 / 重做、缩放、框选模式、选中数量、各类命令是否可用等）， 免去扩展零散调多个查询接口去推测状态；读到的是一次性快照，做过画布操作要重新读。 ADD since EDA v4.1.124
+
+### getfilterconfigurations
+
+# PNL\_Document.getFilterConfigurations() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取全部过滤方案
+
+## Signature
+
+```typescript
+function getFilterConfigurations(): Promise<Array<IPNL_FilterConfiguration>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IPNL\_FilterConfiguration](../interfaces/IPNL_FilterConfiguration.md)<!-- -->&gt;&gt;
+
+过滤方案数组，无方案或执行失败返回空数组
+
+## Remarks
+
+读面板的全部选择过滤器方案（含面板自带的方案）。 方案决定哪些类型的图元能被选中、哪些在画布上显示；拿到名字后可以整套切换。 ADD since EDA v4.1.124
+
+### getgridsetting
+
+# PNL\_Document.getGridSetting() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取栅格设置
+
+## Signature
+
+```typescript
+function getGridSetting(): Promise<IPNL_GridSetting | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IPNL\_GridSetting](../interfaces/IPNL_GridSetting.md) \| undefined&gt;
+
+栅格设置，文档未打开或执行失败返回 `undefined`
+
+## Remarks
+
+读画布上网格的间距、样式，以及绘制时是否吸附到网格。 网格只是对齐辅助，不参与导出和生成。 ADD since EDA v4.1.124
+
+### getprimitiveatpoint
+
+# PNL\_Document.getPrimitiveAtPoint() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取坐标点上的图元
+
+## Signature
+
+```typescript
+function getPrimitiveAtPoint(x: number, y: number): Promise<IPNL_Primitive | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标点 X（px）
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标点 Y（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPNL\_Primitive](../interfaces/IPNL_Primitive.md) \| undefined&gt;
+
+坐标点上的图元，坐标点无法命中图元或执行失败返回 `undefined`
+
+## Remarks
+
+本操作和前端鼠标点击操作类似，将会获取指定坐标点上的图元；
+
+返回的引用只提供图元类型和 ID。需要几何数据时，请按图元类型和 ID 调用对应的查询接口 ADD since EDA v4.1.124
+
+### getprimitivesinregion
+
+# PNL\_Document.getPrimitivesInRegion() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取矩形区域内的图元
+
+## Signature
+
+```typescript
+function getPrimitivesInRegion(
+	left: number,
+	right: number,
+	top: number,
+	bottom: number,
+): Promise<Array<IPNL_Primitive>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+left
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第一 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+right
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第二 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+top
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第一 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+bottom
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第二 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPNL\_Primitive](../interfaces/IPNL_Primitive.md)<!-- -->&gt;&gt;
+
+区域内的图元数组，区域无图元或执行失败返回空数组
+
+## Remarks
+
+获取与指定矩形区域存在相交的图元集合；
+
+返回的引用只提供图元类型和 ID。需要几何数据时，请按图元类型和 ID 调用对应的查询接口 ADD since EDA v4.1.124
+
+### getproductsize
+
+# PNL\_Document.getProductSize() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取产品尺寸
+
+## Signature
+
+```typescript
+function getProductSize(): Promise<{ width: string; height: string } | undefined>;
+```
+
+## Returns
+
+Promise&lt;{ width: string; height: string } \| undefined&gt;
+
+产品宽高（带单位字符串），无板框轮廓或执行失败返回 `undefined`
+
+## Remarks
+
+取板框层轮廓的实际生产尺寸，宽高为带单位字符串（如 `'393mm'`<!-- -->），由实现层在内部完成像素到毫米的换算 ADD since EDA v4.1.124
+
+### mmtopixel
+
+# PNL\_Document.mmToPixel() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+毫米转像素
+
+## Signature
+
+```typescript
+function mmToPixel(mm: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mm
+
+</td><td>
+
+number
+
+</td><td>
+
+毫米值
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+对应的像素值（不做取整，与业务换算保持同一精度），非法入参返回 `0`
+
+## Remarks
+
+按 100 DPI 换算，1 px = 0.254 mm，结果不取整 ADD since EDA v4.1.124
+
+### modifydocumentinfo
+
+# PNL\_Document.modifyDocumentInfo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改文档头属性
+
+## Signature
+
+```typescript
+function modifyDocumentInfo(
+	property: Partial<Omit<IPNL_DocumentInfo, 'docType'>>,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+property
+
+</td><td>
+
+Partial&lt;Omit&lt;[IPNL\_DocumentInfo](../interfaces/IPNL_DocumentInfo.md)<!-- -->, 'docType'&gt;&gt;
+
+</td><td>
+
+待更新的文档头属性（传需要修改的字段即可）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+修改是否成功，执行失败返回 `false`
+
+## Remarks
+
+部分更新语义：通常只修改传入的字段，材质变更时的联动规则见下文
+
+不支持修改文档类型 `docType`
+
+材质决定可用的厚度、表面工艺和遮盖颜色。传入不支持的值时，使用对应列表中的首个值。 仅修改 `material` 时，厚度和表面工艺使用新材质的默认值 ADD since EDA v4.1.124
+
+### navigatetocoordinates
+
+# PNL\_Document.navigateToCoordinates() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+定位到指定坐标点
+
+## Signature
+
+```typescript
+function navigateToCoordinates(x: number, y: number): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+中心点 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+操作是否成功，执行失败返回 `false`
+
+## Remarks
+
+本接口在画布上定位到以传入坐标为中心的视野； ADD since EDA v4.1.124
+
+### navigatetoregion
+
+# PNL\_Document.navigateToRegion() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+定位到指定矩形区域
+
+## Signature
+
+```typescript
+function navigateToRegion(
+	left: number,
+	right: number,
+	top: number,
+	bottom: number,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+left
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第一 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+right
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第二 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+top
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第一 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+bottom
+
+</td><td>
+
+number
+
+</td><td>
+
+矩形框第二 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+操作是否成功，执行失败返回 `false`
+
+## Remarks
+
+本接口在前端画布上定位到指定的区域，区域数据为相对于画布原点的偏移；
+
+例如：传入数据为 `{left: 0, right: 60, top: 100, bottom: -20}` =<!-- -->&gt; `navigateToRegion(0, 60, 100, -20)`<!-- -->， 则画布将会定位到以 `[30, 40]` 为中心的，`x` 轴方向长度为 `60`<!-- -->，`y` 轴方向长度为 `120` 的矩形范围；
+
+本接口不进行缩放操作，但会生成指示定位中心及表示区域范围的矩形框； ADD since EDA v4.1.124
+
+### pixeltomm
+
+# PNL\_Document.pixelToMm() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+像素转毫米
+
+## Signature
+
+```typescript
+function pixelToMm(pixel: number): number;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+pixel
+
+</td><td>
+
+number
+
+</td><td>
+
+像素值
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+number
+
+对应的毫米值，非法入参返回 `0`
+
+## Remarks
+
+按 100 DPI 换算，1 px = 0.254 mm，结果不取整 ADD since EDA v4.1.124
+
+### redo
+
+# PNL\_Document.redo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+重做一步
+
+## Signature
+
+```typescript
+function redo(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否实际执行了重做，无可重做内容或执行失败返回 `false`
+
+## Remarks
+
+重做最近一次被撤销的记录；执行新的写操作会清空可重做历史 ADD since EDA v4.1.124
+
+### save
+
+# PNL\_Document.save() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Save Document
+
+## Signature
+
+```typescript
+function save(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the save operation was successful. Errors such as save failure and upload failure all return `false`
+
+## Example
+
+```javascript
+// 1. 创建测试面板并打开（save 只对已打开的面板生效）
+const panelUuid = await eda.dmt_Panel.createPanel();
+await new Promise(r => setTimeout(r, 1500));
+await eda.dmt_EditorControl.openDocument(panelUuid);
+await new Promise(r => setTimeout(r, 1000));
+
+// 2. 保存面板文档
+const saved = await eda.pnl_Document.save();
+console.log('saved:', saved);
+
+// 3. 删除本例创建的测试面板，保持工程整洁
+const deleted = await eda.dmt_Panel.deletePanel(panelUuid);
+console.log('deleted:', deleted);
+```
+
+### setcanvasorigin
+
+# PNL\_Document.setCanvasOrigin() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+设置画布原点
+
+## Signature
+
+```typescript
+function setCanvasOrigin(x: number, y: number): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+原点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+原点 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+设置是否成功，执行失败返回 `false`
+
+## Remarks
+
+修改后所有图元坐标的参考位置随之改变，但图元在画布上的实际位置不变；坐标为画布像素 ADD since EDA v4.1.124
+
+### setgridsetting
+
+# PNL\_Document.setGridSetting() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改栅格设置
+
+## Signature
+
+```typescript
+function setGridSetting(property: Partial<IPNL_GridSetting>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+property
+
+</td><td>
+
+Partial&lt;[IPNL\_GridSetting](../interfaces/IPNL_GridSetting.md)<!-- -->&gt;
+
+</td><td>
+
+待更新的栅格字段
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+修改是否成功，执行失败返回 `false`
+
+## Remarks
+
+只改传入的字段，没传的保持原值；间距单位是画布像素。 ADD since EDA v4.1.124
+
+### setoriginbycenter
+
+# PNL\_Document.setOriginByCenter() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+以板框中心作为画布原点
+
+## Signature
+
+```typescript
+function setOriginByCenter(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+设置是否成功，无板框或执行失败返回 `false`
+
+## Remarks
+
+对应编辑器命令「原点设为板框中心」，常用于按中心对称布局的场景 ADD since EDA v4.1.124
+
+### undo
+
+# PNL\_Document.undo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+撤销一步
+
+## Signature
+
+```typescript
+function undo(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否实际执行了撤销，无可撤销内容或执行失败返回 `false`
+
+## Remarks
+
+与编辑器菜单上的「撤销」是同一个操作：回退最近一步修改，没有可回退内容时什么也不做并返回 `false`<!-- -->。 扩展调一次写类接口（创建、修改、删除图元等）就算一步，不管这一次实际改了几个图元，都只撤一次。 ADD since EDA v4.1.124
+
+### undodraw
+
+# PNL\_Document.undoDraw() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+回退一次绘制
+
+## Signature
+
+```typescript
+function undoDraw(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+回退是否成功，不在绘制状态或执行失败返回 `false`
+
+## Remarks
+
+仅用于绘制过程中回退上一个节点（与「撤销历史记录」无关）；不在绘制状态时返回 `false` ADD since EDA v4.1.124

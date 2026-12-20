@@ -1,1 +1,185 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYgaW50ZXJmYWNlCgrlhbPogZTlupPlmajku7bmoIfor4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYKYGBgCgojIyBSZW1hcmtzCgrnlKjkuo4gW2NyZWF0ZV0oLi4vY2xhc3Nlcy9TQ0hfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKTwhLS0gLS0+77yMYGxpYnJhcnlUeXBlYCDnnIHnlaXml7bmjInlmajku7blpITnkIYKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVR5cGU/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50RGV2aWNlUmVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZS5ERVZJQ0VdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlupPnsbvlnovvvIzlm7rlrprkuLogYEVMSUJfTGlicmFyeVR5cGUuREVWSUNFYDwhLS0gLS0+77yM55yB55Wl5pe25oyJ5Zmo5Lu25aSE55CGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVV1aWRdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaJgOWxnuW6kyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudERldmljZVJlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sVGFyZ2V0XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sVGFyZ2V0Lm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oyH5a6a5L2/55So55qE56ym5Y+377yIW0lTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFRhcmdldF0oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudFN5bWJvbFRhcmdldC5tZCk8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbE5hbWU/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50RGV2aWNlUmVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oyH5a6a5L2/55So55qE56ym5Y+35ZCN56ew77yI57qv5paH5pys77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudERldmljZVJlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zmo5Lu2IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGlicmFyeXR5cGUKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50RGV2aWNlUmVmLmxpYnJhcnlUeXBlIHByb3BlcnR5CgrlupPnsbvlnovvvIzlm7rlrprkuLogYEVMSUJfTGlicmFyeVR5cGUuREVWSUNFYDwhLS0gLS0+77yM55yB55Wl5pe25oyJ5Zmo5Lu25aSE55CGCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVR5cGU/OiBFTElCX0xpYnJhcnlUeXBlLkRFVklDRTsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50RGV2aWNlUmVmLmxpYnJhcnlVdWlkIHByb3BlcnR5CgrmiYDlsZ7lupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIHN5bWJvbAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYuc3ltYm9sIHByb3BlcnR5CgrmjIflrprkvb/nlKjnmoTnrKblj7fvvIhbSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sVGFyZ2V0XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50U3ltYm9sVGFyZ2V0Lm1kKTwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sPzogSVNDSF9QcmltaXRpdmVDb21wb25lbnRTeW1ib2xUYXJnZXQ7CmBgYAoKIyMgUmVtYXJrcwoKYHV1aWRgIOS4jiBgbGlicmFyeVV1aWRgIOaIkOWvuee7meWHuu+8jOaMh+WQkeW6k+S4reehruWumuespuWPt++8m+S4jiBgc3ltYm9sTmFtZWAg5ZCM5pe257uZ5Ye65pe25Lul5pys5a2X5q615Li65YeGCgpBREQgc2luY2UgRURBIHY1CgojIyMgc3ltYm9sbmFtZQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYuc3ltYm9sTmFtZSBwcm9wZXJ0eQoK5oyH5a6a5L2/55So55qE56ym5Y+35ZCN56ew77yI57qv5paH5pys77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sTmFtZT86IHN0cmluZzsKYGBgCgojIyBSZW1hcmtzCgrnnIHnlaUgYHN5bWJvbGAg5pe25oyJ6K6+572u5YaF55qE5LyY5YWI5bqT6Lev5b6E5L6d5qyh5Yy56YWN5bqT5Lit5ZCM5ZCN56ym5Y+377yM6aaW5Liq5ZG95Lit6aG55Y2z5Li65a6e6ZmF56ym5Y+377yb5Lik6ICF5Z2H55yB55Wl5pe25L2/55So5Zmo5Lu255qE5Li756ym5Y+3CgpBREQgc2luY2UgRURBIHY1CgojIyMgdXVpZAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnREZXZpY2VSZWYudXVpZCBwcm9wZXJ0eQoK5Zmo5Lu2IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ISCH\_PrimitiveComponentDeviceRef interface
+
+关联库器件标识
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentDeviceRef
+```
+
+## Remarks
+
+用于 [create](../classes/SCH_PrimitiveComponent.md)<!-- -->，`libraryType` 省略时按器件处理
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryType?](./ISCH_PrimitiveComponentDeviceRef.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_LibraryType.DEVICE](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+_(Optional)_ 库类型，固定为 `ELIB_LibraryType.DEVICE`<!-- -->，省略时按器件处理
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ISCH_PrimitiveComponentDeviceRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ISCH_PrimitiveComponentDeviceRef.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_PrimitiveComponentSymbolTarget](./ISCH_PrimitiveComponentSymbolTarget.md)
+
+</td><td>
+
+_(Optional)_ 指定使用的符号（[ISCH\_PrimitiveComponentSymbolTarget](./ISCH_PrimitiveComponentSymbolTarget.md)<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[symbolName?](./ISCH_PrimitiveComponentDeviceRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 指定使用的符号名称（纯文本）
+
+</td></tr>
+<tr><td>
+
+[uuid](./ISCH_PrimitiveComponentDeviceRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarytype
+
+# ISCH\_PrimitiveComponentDeviceRef.libraryType property
+
+库类型，固定为 `ELIB_LibraryType.DEVICE`<!-- -->，省略时按器件处理
+
+## Signature
+
+```typescript
+libraryType?: ELIB_LibraryType.DEVICE;
+```
+
+### libraryuuid
+
+# ISCH\_PrimitiveComponentDeviceRef.libraryUuid property
+
+所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### symbol
+
+# ISCH\_PrimitiveComponentDeviceRef.symbol property
+
+指定使用的符号（[ISCH\_PrimitiveComponentSymbolTarget](./ISCH_PrimitiveComponentSymbolTarget.md)<!-- -->）
+
+## Signature
+
+```typescript
+symbol?: ISCH_PrimitiveComponentSymbolTarget;
+```
+
+## Remarks
+
+`uuid` 与 `libraryUuid` 成对给出，指向库中确定符号；与 `symbolName` 同时给出时以本字段为准
+
+ADD since EDA v5
+
+### symbolname
+
+# ISCH\_PrimitiveComponentDeviceRef.symbolName property
+
+指定使用的符号名称（纯文本）
+
+## Signature
+
+```typescript
+symbolName?: string;
+```
+
+## Remarks
+
+省略 `symbol` 时按设置内的优先库路径依次匹配库中同名符号，首个命中项即为实际符号；两者均省略时使用器件的主符号
+
+ADD since EDA v5
+
+### uuid
+
+# ISCH\_PrimitiveComponentDeviceRef.uuid property
+
+器件 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

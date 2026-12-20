@@ -1,1 +1,96 @@
-IyBJTElCXF9DbGFzc2lmaWNhdGlvbk5hbWVJbmZvIGludGVyZmFjZQoKPiBXYXJuaW5nOiBUaGlzIEFQSSBpcyBub3cgb2Jzb2xldGUuCj4KPiBzaW5jZSBFREEgdjMuMjsgZHJvcHBlZCBFREEgdjMuMwoK5YiG57G75ZCN56ew5L+h5oGvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfQ2xhc3NpZmljYXRpb25OYW1lSW5mbwpgYGAKCiMjIFJlbWFya3MKCuS7heWQq+WQjeensOOAgeS4jeWQqyBVVUlE77ybYHNlY29uZGFyeUNsYXNzaWZpY2F0aW9uTmFtZWAg5LuF5Zyo5ZCM5pe25p+l6K+i5LqM57qn5YiG57G75pe26L+U5ZueCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1hcnlDbGFzc2lmaWNhdGlvbk5hbWVdKC4vSUxJQl9DbGFzc2lmaWNhdGlvbk5hbWVJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrkuIDnuqfliIbnsbvlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZWNvbmRhcnlDbGFzc2lmaWNhdGlvbk5hbWU/XSguL0lMSUJfQ2xhc3NpZmljYXRpb25OYW1lSW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgdW5kZWZpbmVkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkuoznuqfliIbnsbvlkI3np7DvvIzku4Xmn6Xor6LkuoznuqfliIbnsbvml7bov5Tlm54KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWFyeWNsYXNzaWZpY2F0aW9ubmFtZQoKIyBJTElCXF9DbGFzc2lmaWNhdGlvbk5hbWVJbmZvLnByaW1hcnlDbGFzc2lmaWNhdGlvbk5hbWUgcHJvcGVydHkKCuS4gOe6p+WIhuexu+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1hcnlDbGFzc2lmaWNhdGlvbk5hbWU6IHN0cmluZzsKYGBgCgojIyMgc2Vjb25kYXJ5Y2xhc3NpZmljYXRpb25uYW1lCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uTmFtZUluZm8uc2Vjb25kYXJ5Q2xhc3NpZmljYXRpb25OYW1lIHByb3BlcnR5CgrkuoznuqfliIbnsbvlkI3np7DvvIzku4Xmn6Xor6LkuoznuqfliIbnsbvml7bov5Tlm54KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWNvbmRhcnlDbGFzc2lmaWNhdGlvbk5hbWU/OiBzdHJpbmcgfCB1bmRlZmluZWQ7CmBgYAo=
+# ILIB\_ClassificationNameInfo interface
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+分类名称信息
+
+## Signature
+
+```typescript
+interface ILIB_ClassificationNameInfo
+```
+
+## Remarks
+
+仅含名称、不含 UUID；`secondaryClassificationName` 仅在同时查询二级分类时返回
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primaryClassificationName](./ILIB_ClassificationNameInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+一级分类名称
+
+</td></tr>
+<tr><td>
+
+[secondaryClassificationName?](./ILIB_ClassificationNameInfo.md)
+
+</td><td>
+
+</td><td>
+
+string \| undefined
+
+</td><td>
+
+_(Optional)_ 二级分类名称，仅查询二级分类时返回
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primaryclassificationname
+
+# ILIB\_ClassificationNameInfo.primaryClassificationName property
+
+一级分类名称
+
+## Signature
+
+```typescript
+primaryClassificationName: string;
+```
+
+### secondaryclassificationname
+
+# ILIB\_ClassificationNameInfo.secondaryClassificationName property
+
+二级分类名称，仅查询二级分类时返回
+
+## Signature
+
+```typescript
+secondaryClassificationName?: string | undefined;
+```

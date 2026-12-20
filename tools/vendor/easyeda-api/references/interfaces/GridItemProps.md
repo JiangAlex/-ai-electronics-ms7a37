@@ -1,1 +1,143 @@
-IyBHcmlkSXRlbVByb3BzIGludGVyZmFjZQoKR3JpZCDlrZDpobnvvJrnvZHmoLzkuK3nmoTljZXkuKrlrZDlhYPntKAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgR3JpZEl0ZW1Qcm9wcyBleHRlbmRzIFN0eWxlUHJvcHMKYGBgCioqRXh0ZW5kczoqKiBbU3R5bGVQcm9wc10oLi9TdHlsZVByb3BzLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGlnbj9dKC4vR3JpZEl0ZW1Qcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc3RhcnQnIFx8ICdjZW50ZXInIFx8ICdlbmQnIFx8ICdzdHJldGNoJwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQWxpZ25tZW50IHdpdGhpbiB0aGUgY2VsbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NoaWxkcmVuP10oLi9HcmlkSXRlbVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hpbGQgbm9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbFNwYW4/XSguL0dyaWRJdGVtUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDb2x1bW4gc3BhbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jvd1NwYW4/XSguL0dyaWRJdGVtUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBSb3cgc3BhbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhbGlnbgoKIyBHcmlkSXRlbVByb3BzLmFsaWduIHByb3BlcnR5CgpBbGlnbm1lbnQgd2l0aGluIHRoZSBjZWxsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWxpZ24/OiAnc3RhcnQnIHwgJ2NlbnRlcicgfCAnZW5kJyB8ICdzdHJldGNoJzsKYGBgCgojIyMgY2hpbGRyZW4KCiMgR3JpZEl0ZW1Qcm9wcy5jaGlsZHJlbiBwcm9wZXJ0eQoKQ2hpbGQgbm9kZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuPzogYW55OwpgYGAKCiMjIyBjb2xzcGFuCgojIEdyaWRJdGVtUHJvcHMuY29sU3BhbiBwcm9wZXJ0eQoKQ29sdW1uIHNwYW4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xTcGFuPzogbnVtYmVyOwpgYGAKCiMjIyByb3dzcGFuCgojIEdyaWRJdGVtUHJvcHMucm93U3BhbiBwcm9wZXJ0eQoKUm93IHNwYW4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3dTcGFuPzogbnVtYmVyOwpgYGAK
+# GridItemProps interface
+
+Grid 子项：网格中的单个子元素
+
+## Signature
+
+```typescript
+interface GridItemProps extends StyleProps
+```
+**Extends:** [StyleProps](./StyleProps.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[align?](./GridItemProps.md)
+
+</td><td>
+
+</td><td>
+
+'start' \| 'center' \| 'end' \| 'stretch'
+
+</td><td>
+
+_(Optional)_ Alignment within the cell
+
+</td></tr>
+<tr><td>
+
+[children?](./GridItemProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Child node
+
+</td></tr>
+<tr><td>
+
+[colSpan?](./GridItemProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Column span
+
+</td></tr>
+<tr><td>
+
+[rowSpan?](./GridItemProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Row span
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### align
+
+# GridItemProps.align property
+
+Alignment within the cell
+
+## Signature
+
+```typescript
+align?: 'start' | 'center' | 'end' | 'stretch';
+```
+
+### children
+
+# GridItemProps.children property
+
+Child node
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### colspan
+
+# GridItemProps.colSpan property
+
+Column span
+
+## Signature
+
+```typescript
+colSpan?: number;
+```
+
+### rowspan
+
+# GridItemProps.rowSpan property
+
+Row span
+
+## Signature
+
+```typescript
+rowSpan?: number;
+```

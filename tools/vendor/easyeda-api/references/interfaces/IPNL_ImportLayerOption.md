@@ -1,1 +1,127 @@
-IyBJUE5MXF9JbXBvcnRMYXllck9wdGlvbiBpbnRlcmZhY2UKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKRFhGIOWvvOWFpeeahOWbvuWxguaYoOWwhOmhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0ltcG9ydExheWVyT3B0aW9uCmBgYAoKIyMgUmVtYXJrcwoK5oyH5a6aIERYRiDph4znmoTmn5DkuKrlm77lsYLokL3liLDlk6rkuKrpnaLmnb/lt6XoibrlsYLjgIHmmK/lkKblj6/op4HvvJvkuIDooYzlr7nlupTkuIDkuKogRFhGIOWbvuWxggoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkeGZMYXllck5hbWVdKC4vSVBOTF9JbXBvcnRMYXllck9wdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiBEWEYg5paH5Lu26YeM55qE5Zu+5bGC5ZCN77yM5Y+W6IeqIERYRiDmnKzouqsKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcklkXSguL0lQTkxfSW1wb3J0TGF5ZXJPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnm67moIfpnaLmnb/lm77lsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2aXNpYmxlXSguL0lQTkxfSW1wb3J0TGF5ZXJPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaYr+WQpuWPr+ingQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkeGZsYXllcm5hbWUKCiMgSVBOTFxfSW1wb3J0TGF5ZXJPcHRpb24uZHhmTGF5ZXJOYW1lIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkRYRiDmlofku7bph4znmoTlm77lsYLlkI3vvIzlj5boh6ogRFhGIOacrOi6qwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmR4ZkxheWVyTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBsYXllcmlkCgojIElQTkxcX0ltcG9ydExheWVyT3B0aW9uLmxheWVySWQgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK55uu5qCH6Z2i5p2/5Zu+5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXJJZDogRVBOTF9MYXllcklkOwpgYGAKCiMjIyB2aXNpYmxlCgojIElQTkxcX0ltcG9ydExheWVyT3B0aW9uLnZpc2libGUgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5piv5ZCm5Y+v6KeBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmlzaWJsZTogYm9vbGVhbjsKYGBgCg==
+# IPNL\_ImportLayerOption interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+DXF 导入的图层映射项
+
+## Signature
+
+```typescript
+interface IPNL_ImportLayerOption
+```
+
+## Remarks
+
+指定 DXF 里的某个图层落到哪个面板工艺层、是否可见；一行对应一个 DXF 图层
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[dxfLayerName](./IPNL_ImportLayerOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** DXF 文件里的图层名，取自 DXF 本身
+
+</td></tr>
+<tr><td>
+
+[layerId](./IPNL_ImportLayerOption.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+**_(ALPHA)_** 目标面板图层
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_ImportLayerOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否可见
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### dxflayername
+
+# IPNL\_ImportLayerOption.dxfLayerName property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+DXF 文件里的图层名，取自 DXF 本身
+
+## Signature
+
+```typescript
+dxfLayerName: string;
+```
+
+### layerid
+
+# IPNL\_ImportLayerOption.layerId property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+目标面板图层
+
+## Signature
+
+```typescript
+layerId: EPNL_LayerId;
+```
+
+### visible
+
+# IPNL\_ImportLayerOption.visible property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否可见
+
+## Signature
+
+```typescript
+visible: boolean;
+```

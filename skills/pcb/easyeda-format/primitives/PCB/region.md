@@ -1,1 +1,57 @@
-IyBUUGNiUmVnaW9uCgo+IOi/lOWbniBbUENCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKCiMjIOWumuS5iQoK5Yy65Z+fCgpQQ0IgLyDlsIHoo4Xln5/ph4znmoQqKuWMuuWfn+WbvuWFgyoq77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6IlJFR0lPTiJg77yJ77ya5Zyo5LiA5Z2X5bCB6Zet5aSW5b2i6YeM5aOw5piOCuOAjOi/meS4gOeJh+WMuuWfn+acieS7gOS5iOmZkOWItuOAje+8jOeUsSBgcmVnaW9uVHlwZWAg5YiG5oiQKirnpoHmraLljLrln58qKuS4jioq57qm5p2f5Yy65Z+fKirkuKTnsbvjgIIKCuemgeatouWMuuWfn+S4jeWPquaYr+S4gOS4que7mOWbvuWKn+iDve+8muWug+aYryoq6K6+6K6h6KeE5YiZ5LmL5aSW55qE44CM5Yy65Z+f57qm5p2f5L+h5oGv44CN6L295L2TKirigJTigJQK6Zmk6L6F5Yqp5omL5bel6K6+6K6h5aSW77yM6L+Y6KaB5L6b6Ieq5Yqo5biD5bGA5biD57q/562J6Ieq5Yqo5YyW5bel5YW36K+75Y+W44CM6L+Z5LiA6IyD5Zu05YaF5LiN6IO95pS+5LuA5LmI44CN77yMCuWFt+S9k+emgeS7gOS5iOeUsSBgcHJvaGliaXRUeXBlYCDliJflh7rvvIjnpoHmraLlhYPku7YgLyDov4flrZQgLyDluIPnur8gLyDloavlhYUgLyDopobpk5wgLyDlhoXnlLXlsYLvvInjgIIKCmlkIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInvvIzlvaLmgIHop4EgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQp44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgZ3JvdXBJZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSB8IOKckyB8IC0gfCDliIbnu4TnvJblj7fvvJrnm7jlkIzlgLznmoTlm77lhYPlsZ7kuo7lkIzkuIDnu4TvvJsqKuacquWIhue7hOaXtueahOWPluWAvOingeS4iyoq44CCIOKaoO+4jyAqKuacquWIhue7hOWGmeeahOaYr+aVsOWtlyBgMGAqKu+8iOS4jeaYr+Wtl+espuS4siBgIjAiYO+8ieKAlOKAlOecn+WunuaVsOaNrumHjCBgImdyb3VwSWQiOjBgIOWHuueOsCA1IOWNg+S9measoe+8jOiAjCBgImdyb3VwSWQiOiIwImAgKirkuIDmrKHpg73msqHmnIkqKu+8m0ZPT1RQUklOVCDmlofmoaPkuIvor6XlrZfmrrUqKuaBkuS4uiAwKirjgIIg5oiQ57uE5pe25omN5piv5a2X56ym5Liy77yI57uE5ZCIIGlk77yJ77yb5pyq5YiG57uE55qE5Yik5a6a5piv44CMYGdyb3VwSWRgIOS4uuepuuaIliBGT09UUFJJTlQg5paH5qGj44CN77yM5q2k5pe25YaZKirmlbDlrZcgMCoq44CCIOKaoO+4jyDkuIrmlrnnmoTnsbvlnosgYHN0cmluZ2Ag5q+U5a6e6ZmF5b2i5oCB56qE77yI6KOF5LiN5LiL5pWw5a2XIDDvvInigJTigJQqKuaUvuWuveexu+Wei+S8muazouWPiiBwcm8tKiDku5PnmoQg5raI6LS55pa577yM6ZyA6Leo5LuT5Y2P6LCD5ZCO5YaN5pS5KirvvIzmlYXmraTlpITmmoLku6Xor7TmmI7kuLrlh4bjgILmnKzmlofku7blkIQgYEBleGFtcGxlYCDph4znmoQgYCJncm91cElkIjoiMCJgIOS5n+aYr+WQjOS4gOmXrumimO+8jOWQjOeQhuaMieKAnOivtOaYjuS4uuWHhuKAneWkhOeQhuOAgiB8CnwgbG9ja2VkIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpumUgeWumu+8mumUgeWumuWQjioq5LiN6IO95ouW5ou944CB5LiN6IO95Yig6Zmk44CB5LiN6IO955So6byg5qCH6ZSu55uY6LCD5pW05aSn5bCP44CB5LiN6IO96LCD5pW05b2i54q2KirjgIIg5a6e6ZmF5piv5LulKirplIHlvLnnqpcqKu+8iGBBY3Rpb25Gb3JMb2NrZWRPYmplY3RzRGlhbG9nYO+8ieaLpuaIqu+8jOeUqOaIt+WPr+WcqOW8ueeql+mHjOmAiSDjgIzop6PplIHlubbnu6fnu63jgI3vvIzmiYDku6XkuI3mmK/noaznpoHmraLjgIIgfAp8IGxheWVySWQgfCBudW1iZXIgXHwgW0VMYXllckNvZGVdKC4uL1JFRkVSRU5DRS9lLWxheWVyLWNvZGUubWQpIHwg4pyTIHwgLSB8IOWxgue8luWPt+OAgiAqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkqKiDigJTigJQg6YKj5piv5bGC57yW5Y+355qE5p6a5Li+77yIYDFgID0g6aG25bGC44CBYDQ3YCA9IOWtlOWxgiDigKbvvInvvIwg6YeM6Z2i6YCQ5p2h5YaZ5LqG5q+P5Liq57yW5Y+35a+55bqU55qEKirlsYLnsbvlnovlrZfnrKbkuLLlkI0qKuOAgiDimqDvuI8g57G75Z6L5YaZ5oiQICoqYG51bWJlciBcfCBFTGF5ZXJDb2RlYCoqIOiAjOS4jeaYr+WNleeUqOaemuS4vu+8muWunumZheaVsOaNrumHjOWxguWPt+acrOadpeWwseaYr+aZrumAmuaVsOWtl++8jCDmtojotLnmlrnlpKfph4/mjIkgYG51bWJlcmAg5Lyg5YC877yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p6YKj5Lqb5p6E6YCg54K557yW6K+R5LiN6L+H44CCIHwKfCBwYXJ0aXRpb25JZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSBcfCBudWxsIHwgIHwgLSB8IOaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCAgfCAtIHwg5ZCM5bGC5Y+g5pS+5qyh5bqP77ybKipSRUdJT04g55qE57yW56CB56uv5rKh5pyJIFpJbmRleCDliIbmlK8qKu+8jOWGmeebmOS4jeS6p+WHuuacrOmUru+8jOaVheagh+S4uuWPr+mAieOAgiB8Cnwgd2lkdGggfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDnur/lrr3jgIIqKuW/hemhuyA+IDAqKu+8jOWQpuWImeaVtOihjCBSRUdJT04g5Lya6KKr6Kej56CB56uv6Z2Z6buY5ouS5pS244CCIOino+eggeerryBgY2hlY2soKWDvvJpgd2lkdGhgIOS4uuepuiAvIGBOYU5gIC8gYDw9IDBgIOaXtuagoemqjOS4jemAmui/h++8jCBgY2hlY2soKWAg5aSx6LSl5YiZIGBmaW5pc2goKWAg6L+U5ZueIG51bGzjgIEqKuaVtOadoSBSRUdJT04g55u05o6l5raI5aSxKirvvIjml6Dku7vkvZXmiqXplJnvvInjgIIg4pqg77iPIOi/meaYryAqKlJFR0lPTiDnibnmnInnmoTpmZDliLYqKu+8mmBUUGNiQmFzZWAg57O755qE5YW25a6D57G75Z6L77yITElORSAvIFBPTFkgLyBGSUxM77yJICoq5rKh5pyJKirov5nmnaHmoKHpqozjgILvvIhtaWzvvIkgfAp8IHByb2hpYml0VHlwZSB8IFtFUHJvaGliaXRUeXBlXSguLi9SRUZFUkVOQ0UvZS1wcm9oaWJpdC10eXBlLm1kKVtdIHwg4pyTIHwgLSB8IOemgeatouexu+Wei++8jOWPr+WQjOaXtuWtmOWcqOWkmuS4qu+8iOWPluWAvOS4juWQq+S5ieingSBFUHJvaGliaXRUeXBl77yJIOaXp+agvOW8j+mBl+eVmeeahOe8luWPt++8iOS4jeaYr+W9k+WJjeWPluWAvO+8jOino+aekOaXtumcgOWFvOWuue+8ie+8miAxIOW4g+e6v+S4juaUvue9ruWhq+WFheWMuuWfn+OAgTIg5YWD5Lu244CBMyDov4flrZTjgIE0IOimhumTnOS4juWGheeUteWxguOAgSA1IOW4g+e6v+OAgTYg5pS+572u5aGr5YWF5Yy65Z+f44CBNyDopobpk5zjgIE4IOWGheeUteWxgu+8myAqKjkg5piv44CM57qm5p2f5Yy65Z+f44CN5qCH6K6wKirigJTigJTml6fmlbDmja7nlKjlroPooajnpLror6XljLrln5/nsbvlnovkuLogQ09OU1RSQUlOVO+8jCDop6PmnpDml7bkvJrooqvor4bliKvlubYqKuS7juacrOaVsOe7hOS4reWJlOmZpCoq77yI5LiN5Lya5Ye6546w5Zyo5pyA57uI55qEIHByb2hpYml0VHlwZSDph4zvvInjgIIgfAp8IHBhdGggfCBbVFBjYkNvbXBsZXhQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wY2ItY29tcGxleC1wb2x5Z29uLm1kKSB8IOKckyB8IC0gfCDljLrln5/lpJblvaLvvIgqKuWkjeadguWkmui+ueW9oioq77yM5Y2zIFtUUGNiQ29tcGxleFBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBjYi1jb21wbGV4LXBvbHlnb24ubWQp77yJ77ya5aSW5bGC5pWw57uE55qE5q+P5Liq5YWD57Sg5piv5LiA5p2h5a2Q6Lev5b6E77yMIOavj+S4quWFg+e0oOacrOi6q+WPiOaYr+S4gOS4quWNleWkmui+ueW9ou+8iFtUUGNiU2luZ2xlUG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLXNpbmdsZS1wb2x5Z29uLm1kKe+8ieOAgiDor7vms5XkuLogKirjgJDlpJbova7lu5MgKyDlhoXmtJ7jgJEqKu+8jOS4lCoq5Y+q5Y+W6aaW5Liq5a2Q6Lev5b6EKiog77yI6Kej56CB5Zmo55qEIGBmaW5pc2goKWAg5Lya5omn6KGMIGBwYXRoID0gcGF0aFswXWDvvIzlkI7nu63lhoXmtJ7lvZPliY3kuI3kvJrooqvkvb/nlKjvvInjgIIgfAp8IG5hbWUgfCBgc3RyaW5nYCB8ICB8IC0gfCDljLrln5/lkI3np7DvvJoqKuWPquaciSBDT05TVFJBSU5U77yI57qm5p2f77yJ5Yy65Z+f5omN5pyJ5a6e6ZmF5ZCr5LmJKirvvIjlj6/nvLrnnIHvvInjgIIg4pqg77iPICoq5Yir5oyJ44CMUFJPSElCSVQg5Yy65Z+f5rKh5pyJ6L+Z5Liq6ZSu44CN5p2l5YaZ6Kej5p6Q5Luj56CBKirvvJrnvJbnoIHnq6/or6UgY2FzZSAqKuWwkeS6hiBgYnJlYWtgKirvvIwgUFJPSElCSVQg5YiG5pSv5LiN6L+U5Zue44CB55u05o6lKirokL3liLAgYFJlZ2lvblR5cGVgIOWIhuaUr+i/lOWbniBgJ1BST0hJQklUJ2AqKu+8jOaJgOS7peebmOS4iuivpemUriDnhafmoLfkvJrlhpnigJTigJTnnJ/lrp7mlbDmja7ph4wgUFJPSElCSVQg5Yy65Z+f55qEIGBuYW1lYCDlsLHmmK/pgqPkuKrlrZfnrKbkuLIgYCJQUk9ISUJJVCJg77yMIOayoeacieS7u+S9leWQjeensOivreS5ieOAgiAqKuWIpOaWreWMuuWfn+exu+Wei+ivt+S4gOW+i+eciyBgcmVnaW9uVHlwZWDvvIzkuI3opoHnnIsgYG5hbWVg44CCKiogfAp8IHJlZ2lvblR5cGUgfCBbRVJlZ2lvblR5cGVdKC4uL1JFRkVSRU5DRS9lLXJlZ2lvbi10eXBlLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpQUk9ISUJJVO+8iOemgeatouWMuuWfn++8ieOAgUNPTlNUUkFJTlTvvIjnuqbmnZ/ljLrln5/vvIkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGNiLXJlZ2lvbi5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGdyb3VwSWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbG9ja2VkYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxheWVySWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgd2lkdGhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcHJvaGliaXRUeXBlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhdGhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcmVnaW9uVHlwZWA6IOW/hemcgOWtl+autSB8CnwgZW51bSB8IEVSUk9SIHwgYHJlZ2lvblR5cGVgOiDlhYHorrjlgLw6IFBST0hJQklULCBDT05TVFJBSU5UIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BDQi90LXBjYi1yZWdpb24ubWQpCgo=
+# TPcbRegion
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+区域
+
+PCB / 封装域里的**区域图元**，一行一条（`type:"REGION"`）：在一块封闭外形里声明
+「这一片区域有什么限制」，由 `regionType` 分成**禁止区域**与**约束区域**两类。
+
+禁止区域不只是一个绘图功能：它是**设计规则之外的「区域约束信息」载体**——
+除辅助手工设计外，还要供自动布局布线等自动化工具读取「这一范围内不能放什么」，
+具体禁什么由 `prohibitType` 列出（禁止元件 / 过孔 / 布线 / 填充 / 覆铜 / 内电层）。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：相同值的图元属于同一组；**未分组时的取值见下**。 ⚠️ **未分组写的是数字 `0`**（不是字符串 `"0"`）——真实数据里 `"groupId":0` 出现 5 千余次，而 `"groupId":"0"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。 成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。 ⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的 消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的 `"groupId":"0"` 也是同一问题，同理按“说明为准”处理。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。 实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选 「解锁并继续」，所以不是硬禁止。 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层编号。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）， 里面逐条写了每个编号对应的**层类型字符串名**。 ⚠️ 类型写成 **`number \| ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字， 消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。 |
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| zIndex | `number \| null` |  | - | 同层叠放次序；**REGION 的编码端没有 ZIndex 分支**，写盘不产出本键，故标为可选。 |
+| width | `number` | ✓ | - | 线宽。**必须 > 0**，否则整行 REGION 会被解码端静默拒收。 解码端 `check()`：`width` 为空 / `NaN` / `<= 0` 时校验不通过， `check()` 失败则 `finish()` 返回 null、**整条 REGION 直接消失**（无任何报错）。 ⚠️ 这是 **REGION 特有的限制**：`TPcbBase` 系的其它类型（LINE / POLY / FILL） **没有**这条校验。（mil） |
+| prohibitType | [EProhibitType](../REFERENCE/e-prohibit-type.md)[] | ✓ | - | 禁止类型，可同时存在多个（取值与含义见 EProhibitType） 旧格式遗留的编号（不是当前取值，解析时需兼容）： 1 布线与放置填充区域、2 元件、3 过孔、4 覆铜与内电层、 5 布线、6 放置填充区域、7 覆铜、8 内电层； **9 是「约束区域」标记**——旧数据用它表示该区域类型为 CONSTRAINT， 解析时会被识别并**从本数组中剔除**（不会出现在最终的 prohibitType 里）。 |
+| path | [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md) | ✓ | - | 区域外形（**复杂多边形**，即 [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md)）：外层数组的每个元素是一条子路径， 每个元素本身又是一个单多边形（[TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md)）。 读法为 **【外轮廓 + 内洞】**，且**只取首个子路径** （解码器的 `finish()` 会执行 `path = path[0]`，后续内洞当前不会被使用）。 |
+| name | `string` |  | - | 区域名称：**只有 CONSTRAINT（约束）区域才有实际含义**（可缺省）。 ⚠️ **别按「PROHIBIT 区域没有这个键」来写解析代码**：编码端该 case **少了 `break`**， PROHIBIT 分支不返回、直接**落到 `RegionType` 分支返回 `'PROHIBIT'`**，所以盘上该键 照样会写——真实数据里 PROHIBIT 区域的 `name` 就是那个字符串 `"PROHIBIT"`， 没有任何名称语义。 **判断区域类型请一律看 `regionType`，不要看 `name`。** |
+| regionType | [ERegionType](../REFERENCE/e-region-type.md) | ✓ | - | 取值范围：PROHIBIT（禁止区域）、CONSTRAINT（约束区域） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-region.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `layerId`: 必需字段 |
+| required | ERROR | `width`: 必需字段 |
+| required | ERROR | `prohibitType`: 必需字段 |
+| required | ERROR | `path`: 必需字段 |
+| required | ERROR | `regionType`: 必需字段 |
+| enum | ERROR | `regionType`: 允许值: PROHIBIT, CONSTRAINT |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-pcb-region.md)
+

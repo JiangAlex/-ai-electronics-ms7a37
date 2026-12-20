@@ -1,1 +1,297 @@
-IyBJUE5MXF9FbGxpcHNlRGF0YSBpbnRlcmZhY2UKCuakreWchuWbvuWFg+aVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0VsbGlwc2VEYXRhCmBgYAoKIyMgUmVtYXJrcwoKYHByaW1pdGl2ZUlkYCDlr7nlupTnlLvluIPmlbDmja7mqKHlnovnmoQgYGdJZGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2VudGVyWF0oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2VudGVyWV0oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmlsbENvbG9yP10oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcl0oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlSWRdKC4vSVBOTF9FbGxpcHNlRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUxvY2tdKC4vSVBOTF9FbGxpcHNlRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNYXSguL0lQTkxfRWxsaXBzZURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNZXSguL0lQTkxfRWxsaXBzZURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbl0oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3Ryb2tlQ29sb3I/XSguL0lQTkxfRWxsaXBzZURhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0cm9rZVdpZHRoP10oLi9JUE5MX0VsbGlwc2VEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2VudGVyeAoKIyBJUE5MXF9FbGxpcHNlRGF0YS5jZW50ZXJYIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2VudGVyWDogbnVtYmVyOwpgYGAKCiMjIyBjZW50ZXJ5CgojIElQTkxcX0VsbGlwc2VEYXRhLmNlbnRlclkgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjZW50ZXJZOiBudW1iZXI7CmBgYAoKIyMjIGZpbGxjb2xvcgoKIyBJUE5MXF9FbGxpcHNlRGF0YS5maWxsQ29sb3IgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxsQ29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxheWVyCgojIElQTkxcX0VsbGlwc2VEYXRhLmxheWVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI6IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBOTFxfRWxsaXBzZURhdGEucHJpbWl0aXZlSWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQTkxcX0VsbGlwc2VEYXRhLnByaW1pdGl2ZUxvY2sgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVMb2NrOiBib29sZWFuOwpgYGAKCiMjIyByYWRpdXN4CgojIElQTkxcX0VsbGlwc2VEYXRhLnJhZGl1c1ggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyYWRpdXNYOiBudW1iZXI7CmBgYAoKIyMjIHJhZGl1c3kKCiMgSVBOTFxfRWxsaXBzZURhdGEucmFkaXVzWSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1c1k6IG51bWJlcjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVBOTFxfRWxsaXBzZURhdGEucm90YXRpb24gcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbjogbnVtYmVyOwpgYGAKCiMjIyBzdHJva2Vjb2xvcgoKIyBJUE5MXF9FbGxpcHNlRGF0YS5zdHJva2VDb2xvciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cm9rZUNvbG9yPzogc3RyaW5nOwpgYGAKCiMjIyBzdHJva2V3aWR0aAoKIyBJUE5MXF9FbGxpcHNlRGF0YS5zdHJva2VXaWR0aCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cm9rZVdpZHRoPzogbnVtYmVyOwpgYGAK
+# IPNL\_EllipseData interface
+
+椭圆图元数据
+
+## Signature
+
+```typescript
+interface IPNL_EllipseData
+```
+
+## Remarks
+
+`primitiveId` 对应画布数据模型的 `gId`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[centerX](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[centerY](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[layer](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveLock](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[radiusX](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[radiusY](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[strokeColor?](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[strokeWidth?](./IPNL_EllipseData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### centerx
+
+# IPNL\_EllipseData.centerX property
+
+## Signature
+
+```typescript
+centerX: number;
+```
+
+### centery
+
+# IPNL\_EllipseData.centerY property
+
+## Signature
+
+```typescript
+centerY: number;
+```
+
+### fillcolor
+
+# IPNL\_EllipseData.fillColor property
+
+## Signature
+
+```typescript
+fillColor?: string;
+```
+
+### layer
+
+# IPNL\_EllipseData.layer property
+
+## Signature
+
+```typescript
+layer: number;
+```
+
+### primitiveid
+
+# IPNL\_EllipseData.primitiveId property
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### primitivelock
+
+# IPNL\_EllipseData.primitiveLock property
+
+## Signature
+
+```typescript
+primitiveLock: boolean;
+```
+
+### radiusx
+
+# IPNL\_EllipseData.radiusX property
+
+## Signature
+
+```typescript
+radiusX: number;
+```
+
+### radiusy
+
+# IPNL\_EllipseData.radiusY property
+
+## Signature
+
+```typescript
+radiusY: number;
+```
+
+### rotation
+
+# IPNL\_EllipseData.rotation property
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### strokecolor
+
+# IPNL\_EllipseData.strokeColor property
+
+## Signature
+
+```typescript
+strokeColor?: string;
+```
+
+### strokewidth
+
+# IPNL\_EllipseData.strokeWidth property
+
+## Signature
+
+```typescript
+strokeWidth?: number;
+```

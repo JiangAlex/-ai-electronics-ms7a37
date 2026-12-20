@@ -1,1 +1,169 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0IGludGVyZmFjZQoKRXh0ZXJuYWwgbGlicmFyeSBzZWFyY2ggcmVzdWx0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdDxUPgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY291bnRdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpUb3RhbCBpdGVtIGNvdW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlzdHNdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1QmZ3Q7Cgo8L3RkPjx0ZD4KClJlc3VsdCBsaXN0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFnZV0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCkN1cnJlbnQgcGFnZSBjb3VudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BhZ2VTaXplXSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKTnVtYmVyIG9mIGVudHJpZXMgcGVyIHBhZ2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0b3RhbFBhZ2VdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpUb3RhbCBwYWdlIGNvdW50Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvdW50CgojIElMSUJcX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQuY291bnQgcHJvcGVydHkKClRvdGFsIGl0ZW0gY291bnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb3VudDogbnVtYmVyOwpgYGAKCiMjIyBsaXN0cwoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0Lmxpc3RzIHByb3BlcnR5CgpSZXN1bHQgbGlzdAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmxpc3RzOiBBcnJheTxUPjsKYGBgCgojIyMgcGFnZQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0LnBhZ2UgcHJvcGVydHkKCkN1cnJlbnQgcGFnZSBjb3VudAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZ2U6IG51bWJlcjsKYGBgCgojIyMgcGFnZXNpemUKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdC5wYWdlU2l6ZSBwcm9wZXJ0eQoKTnVtYmVyIG9mIGVudHJpZXMgcGVyIHBhZ2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWdlU2l6ZTogbnVtYmVyOwpgYGAKCiMjIyB0b3RhbHBhZ2UKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdC50b3RhbFBhZ2UgcHJvcGVydHkKClRvdGFsIHBhZ2UgY291bnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3RhbFBhZ2U6IG51bWJlcjsKYGBgCg==
+# ILIB\_ExtendLibrarySearchResult interface
+
+External library search result
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibrarySearchResult<T>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[count](./ILIB_ExtendLibrarySearchResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Total item count
+
+</td></tr>
+<tr><td>
+
+[lists](./ILIB_ExtendLibrarySearchResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;T&gt;
+
+</td><td>
+
+Result list
+
+</td></tr>
+<tr><td>
+
+[page](./ILIB_ExtendLibrarySearchResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Current page count
+
+</td></tr>
+<tr><td>
+
+[pageSize](./ILIB_ExtendLibrarySearchResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Number of entries per page
+
+</td></tr>
+<tr><td>
+
+[totalPage](./ILIB_ExtendLibrarySearchResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Total page count
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### count
+
+# ILIB\_ExtendLibrarySearchResult.count property
+
+Total item count
+
+## Signature
+
+```typescript
+count: number;
+```
+
+### lists
+
+# ILIB\_ExtendLibrarySearchResult.lists property
+
+Result list
+
+## Signature
+
+```typescript
+lists: Array<T>;
+```
+
+### page
+
+# ILIB\_ExtendLibrarySearchResult.page property
+
+Current page count
+
+## Signature
+
+```typescript
+page: number;
+```
+
+### pagesize
+
+# ILIB\_ExtendLibrarySearchResult.pageSize property
+
+Number of entries per page
+
+## Signature
+
+```typescript
+pageSize: number;
+```
+
+### totalpage
+
+# ILIB\_ExtendLibrarySearchResult.totalPage property
+
+Total page count
+
+## Signature
+
+```typescript
+totalPage: number;
+```

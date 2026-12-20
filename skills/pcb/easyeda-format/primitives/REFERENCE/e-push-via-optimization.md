@@ -1,1 +1,27 @@
-IyBFUHVzaFZpYU9wdGltaXphdGlvbgoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuaOqOaMpOi/h+WtlAoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgT1BUSU1JWkFfT1BFTmAgfCBzdHJpbmcgfCDlvIDlkK8gfAp8IGBPUFRJTUlaQV9OT05FYCB8IHN0cmluZyB8IOWFs+mXrSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wdXNoLXZpYS1vcHRpbWl6YXRpb24uanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXB1c2gtdmlhLW9wdGltaXphdGlvbi5tZCkKCg==
+# EPushViaOptimization
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+推挤过孔
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `OPTIMIZA_OPEN` | string | 开启 |
+| `OPTIMIZA_NONE` | string | 关闭 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-push-via-optimization.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-push-via-optimization.md)
+

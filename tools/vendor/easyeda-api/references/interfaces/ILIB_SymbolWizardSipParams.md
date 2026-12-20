@@ -1,1 +1,93 @@
-IyBJTElCXF9TeW1ib2xXaXphcmRTaXBQYXJhbXMgaW50ZXJmYWNlCgrljZXliJfnm7Tmj5LnrKblj7fnmoTlkJHlr7zlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9TeW1ib2xXaXphcmRTaXBQYXJhbXMgZXh0ZW5kcyBJTElCX1N5bWJvbFdpemFyZENvbW1vblBhcmFtcwpgYGAKKipFeHRlbmRzOioqIFtJTElCXF9TeW1ib2xXaXphcmRDb21tb25QYXJhbXNdKC4vSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMubWQpCgojIyBSZW1hcmtzCgrlvJXohJrlj6rnlJ/miJDlnKjnrKblj7fnmoTlt6bkvqcKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGluc09uTGVmdF0oLi9JTElCX1N5bWJvbFdpemFyZFNpcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5bem5L6n5byV6ISa5pWw6YePCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JTElCX1N5bWJvbFdpemFyZFNpcFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfU3ltYm9sV2l6YXJkVHlwZS5TSVBdKC4uL2VudW1zL0VMSUJfU3ltYm9sV2l6YXJkVHlwZS5tZCkKCjwvdGQ+PHRkPgoK56ym5Y+35ZCR5a+857G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHBpbnNvbmxlZnQKCiMgSUxJQlxfU3ltYm9sV2l6YXJkU2lwUGFyYW1zLnBpbnNPbkxlZnQgcHJvcGVydHkKCuW3puS+p+W8leiEmuaVsOmHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbnNPbkxlZnQ6IG51bWJlcjsKYGBgCgojIyMgdHlwZQoKIyBJTElCXF9TeW1ib2xXaXphcmRTaXBQYXJhbXMudHlwZSBwcm9wZXJ0eQoK56ym5Y+35ZCR5a+857G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogRUxJQl9TeW1ib2xXaXphcmRUeXBlLlNJUDsKYGBgCg==
+# ILIB\_SymbolWizardSipParams interface
+
+单列直插符号的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_SymbolWizardSipParams extends ILIB_SymbolWizardCommonParams
+```
+**Extends:** [ILIB\_SymbolWizardCommonParams](./ILIB_SymbolWizardCommonParams.md)
+
+## Remarks
+
+引脚只生成在符号的左侧
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pinsOnLeft](./ILIB_SymbolWizardSipParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+左侧引脚数量
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_SymbolWizardSipParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolWizardType.SIP](../enums/ELIB_SymbolWizardType.md)
+
+</td><td>
+
+符号向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pinsonleft
+
+# ILIB\_SymbolWizardSipParams.pinsOnLeft property
+
+左侧引脚数量
+
+## Signature
+
+```typescript
+pinsOnLeft: number;
+```
+
+### type
+
+# ILIB\_SymbolWizardSipParams.type property
+
+符号向导类型
+
+## Signature
+
+```typescript
+type: ELIB_SymbolWizardType.SIP;
+```

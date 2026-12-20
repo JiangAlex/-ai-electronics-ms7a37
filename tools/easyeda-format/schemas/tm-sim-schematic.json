@@ -1,1 +1,27 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ0aXRsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaWh+aho+WQjeensCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAic291cmNlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD58POadpea6kOW3peeoiyB1dWlkPmAg5Lik5q615byP77yI5bel56iL5bqT54us5pyJ77yJXG5cbuesrCAyIOauteaYryoq5p2l5rqQ5bel56iL55qEIHV1aWQqKu+8iOS4jeaYr+W6k+WGhei3r+W+hO+8ie+8jCoq5bel56iL5YaF6Ieq5bu65p2h55uu5Li656m65LiyKirjgIJcblxu6K+75Y+W56uv5ou/5a6D5Y675ZOq5p+l77ya5oyJIGB8YCDliIflvIDmiJAgYFvmnaHnm64gdXVpZCwg5bqT5qCH6K+GXWDvvIzlho3nlKjnrKwgMiDmrrXlvZMgKipgcGF0aGDvvIjlupPmoIfor4bvvIkqKlxu5Y676YKj5Liq5bqT6YeM5oyJ56ysIDEg5q615Y+W5p2h55uu44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ6SW5kZXgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmjpLluo/lpKflsI/vvJoqKuWPr+S7peaYryBgbnVsbGAqKu+8iGBudWxsYCDooajnpLrjgIzmnKrorr7nva7jgI3vvIzmmK/mraPluLjlj5blgLzogIzpnZ7nvLrlrZfmrrXvvIlcblxu4pqg77iPICoq5YaZ5L6n5beu5byCKirvvJrljp/nkIblm74gLyDku7/nnJ/ljp/nkIblm74gLyBQQ0IgLyDpnaLmnb/lhpnnm5jml7blr7kgMCDmiJbnvLrnnIHkuIDlvovlhpkgYG51bGxgXG7vvIhgekluZGV4OiBkYXRhLnpJbmRleCB8fCBudWxsYO+8ie+8m+WPquacieWOn+eQhuWbvumhteS4juS7v+ecn+mhteaYr+WOn+agt+mAj+S8oOOAgiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAidGl0bGUiLAogICAgInNvdXJjZSIsCiAgICAiekluZGV4IgogIF0sCiAgImRlc2NyaXB0aW9uIjogIuS7v+ecn+WOn+eQhuWbviBNRVRBIOexu+Wei1xuXG7ku7/nnJ/ljp/nkIblm77mlofmoaPvvIhgU0lNVUxBVElPTl9TQ0hg77yJ55qEIE1FVEEg6KGM77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6XCJNRVRBXCJg77yJ77ya5Y+q5pyJ5paH5qGj5ZCN44CB5p2l5rqQ44CB5o6S5bqP5LiJ6aG577yMXG7lroPmnKzouqvkuI3mjIflkJHku7vkvZXniLbnuqfjgILlroPkuI7ku7/nnJ/pobXnmoTlhbPns7vmmK8qKuWPjeWQkSoq55qE4oCU4oCU55SxIGBUTVNpbXVsYXRpb25gIOeahCBgc2ltU2NoZW1hdGljYCDmjIfov4fmnaXjgIJcblxu5Lu/55yf5Y6f55CG5Zu+5paH5qGj55qEIE1FVEEg6KGMIGlkIOaYryoq5Zu65a6a5Y2V5L6L5ZCNKiogYE1FVEFg77yI5bGeKirlm7rlrprljZXkvosgaWQqKu+8jOingSBgVFNpbmdsZXRvbkVsZW1lbnRJZGDvvInjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "title": {
+      "description": "文档名称",
+      "type": "string"
+    },
+    "source": {
+      "description": "来源：`<来源条目 uuid>|<来源工程 uuid>` 两段式（工程库独有）\n\n第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。\n\n读取端拿它去哪查：按 `|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）**\n去那个库里按第 1 段取条目。",
+      "type": "string"
+    },
+    "zIndex": {
+      "description": "排序大小：**可以是 `null`**（`null` 表示「未设置」，是正常取值而非缺字段）\n\n⚠️ **写侧差异**：原理图 / 仿真原理图 / PCB / 面板写盘时对 0 或缺省一律写 `null`\n（`zIndex: data.zIndex || null`）；只有原理图页与仿真页是原样透传。",
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "source",
+    "zIndex"
+  ],
+  "description": "仿真原理图 META 类型\n\n仿真原理图文档（`SIMULATION_SCH`）的 META 行，一行一条（`type:\"META\"`）：只有文档名、来源、排序三项，\n它本身不指向任何父级。它与仿真页的关系是**反向**的——由 `TMSimulation` 的 `simSchematic` 指过来。\n\n仿真原理图文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 `TSingletonElementId`）。"
+}

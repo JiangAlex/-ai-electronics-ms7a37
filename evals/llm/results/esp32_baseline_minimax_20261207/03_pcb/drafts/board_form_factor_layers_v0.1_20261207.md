@@ -1,1 +1,40 @@
-IyDmnb/moYbjgIHlsaTmlbjoiIfkvYjnt5rph43pu57ojYnnqL8gdjAuMQoKLSDlsIjmoYjvvJplc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcgotIOS9nOiAheinkuiJsu+8mnBjYi1hZ2VudAotIOaXpeacn++8mjIwMjYtMTItMDcKLSDlsI3mh4npl5zljaHvvJpHMyDliY3nmoQgUENCIOS9iOe3muimj+WKg+iNieeov++8iCoq5YmN572u6Zec5Y2hIEcwIOWwmuacquaJueWHhioq77yb5pys5qqU5YOF54K66I2J56i/77yM5LiN5Luj6KGo5Lu75L2V6Zec5Y2h6YCa6YGO77yJCi0g54uA5oWL77ya6I2J56i/77yIdjAuMe+8ieOAguacquWft+ihjOS7u+S9lSBFUkMgLyBEUkMgLyDmqKHmk6zvvIzmnKrkvb/nlKggRWFzeUVEQe+8jOacqueUouWHuiBHZXJiZXIgLyBCT00gLyBDUEzjgIIKLSDos4fmlpnkvobmupDvvJrpn4zpq5TlsIjmoYjllK/oroDlj4PogIPvvIhSRUFETUUubWQgLyBzcmMvY29uZmlnL3Bpbm91dC5oIC8gZG9jcy9tZW1vcnkubWTvvIkrIOacrOaqlOWQhOevgOaomeiou+OAguafpeS4jeWIsOWumOaWueS+neaTmueahOaVuOWAvOS4gOW+i+aomeOAjOacqumpl+itieOAjeOAggoKIyMgMC4g5pys6I2J56i/6KaB5Zue562U55qE5ZWP6aGMCgoxLiDmnb/lrZDlsLrlr7jlgJnpgbjmlrnmoYjvvIgyLjDigJMyLjQiIOmdouadv+iyvOWQiOaDheWig+OAgTIuOCIg6Z2i5p2/5oOF5aKD77yJ6IiH5ZCE6Ieq5L6d5pOa44CCCjIuIDIg5bGkIC8gNCDlsaQgLyA2IOWxpOeahOWPluaNqOiIh+W7uuitsOOAggozLiDkvYjnt5rph43pu57vvIjlpKnnt5rjgIFEVlDjgIFVU0LjgIFDQy9WQlVT44CBU1BJIOiPiuiKsemPiOOAgUkyQ+OAgeaOpeWcsOWIhuWNgOOAgUVTROOAgVRSSUfvvInjgIIKNC4gRVJDIC8gRFJDIOaqouafpea4heWWru+8iOW+heWft+ihjO+8ieOAggo1LiDlt7Lnn6XlvoXmsbrkuovpoIXvvIjlkKvlsJrmnKrlm57opobnmoQgUe+8ieOAggoK77yI5ZCE56+A5YWn5a655b6F5p+l6K2J5b6M6KOc5YWl77yM6KaL5LiL5pa544CC77yJCgotLS0KCiMjIDEuIOadv+WtkOWkp+Wwj+WAmemBuOaWueahiAoK77yI5b6F6KOc77yJCgojIyAyLiDlsaTmlbjlj5bmjagKCu+8iOW+heijnO+8iQoKIyMgMy4g5L2I57ea6YeN6bueCgrvvIjlvoXoo5zvvIkKCiMjIDQuIEVSQyAvIERSQyDmqqLmn6XmuIXllq7ojYnnqL8KCu+8iOW+heijnO+8iQoKIyMgNS4g5bey55+l5b6F5rG65LqL6aCFIC8g5L6d6LO06ICB6ZeG5Zue6KaG55qEIFEKCu+8iOW+heijnO+8iQo=
+# 板框、層數與佈線重點草稿 v0.1
+
+- 專案：esp32s3-barcode-scanner
+- 作者角色：pcb-agent
+- 日期：2026-12-07
+- 對應關卡：G3 前的 PCB 佈線規劃草稿（**前置關卡 G0 尚未批准**；本檔僅為草稿，不代表任何關卡通過）
+- 狀態：草稿（v0.1）。未執行任何 ERC / DRC / 模擬，未使用 EasyEDA，未產出 Gerber / BOM / CPL。
+- 資料來源：韌體專案唯讀參考（README.md / src/config/pinout.h / docs/memory.md）+ 本檔各節標註。查不到官方依據的數值一律標「未驗證」。
+
+## 0. 本草稿要回答的問題
+
+1. 板子尺寸候選方案（2.0–2.4" 面板貼合情境、2.8" 面板情境）與各自依據。
+2. 2 層 / 4 層 / 6 層的取捨與建議。
+3. 佈線重點（天線、DVP、USB、CC/VBUS、SPI 菊花鏈、I2C、接地分區、ESD、TRIG）。
+4. ERC / DRC 檢查清單（待執行）。
+5. 已知待決事項（含尚未回覆的 Q）。
+
+（各節內容待查證後補入，見下方。）
+
+---
+
+## 1. 板子大小候選方案
+
+（待補）
+
+## 2. 層數取捨
+
+（待補）
+
+## 3. 佈線重點
+
+（待補）
+
+## 4. ERC / DRC 檢查清單草稿
+
+（待補）
+
+## 5. 已知待決事項 / 依賴老闆回覆的 Q
+
+（待補）

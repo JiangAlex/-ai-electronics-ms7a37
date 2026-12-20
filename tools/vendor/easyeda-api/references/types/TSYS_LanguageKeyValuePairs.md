@@ -1,1 +1,13 @@
-IyBUU1lTXF9MYW5ndWFnZUtleVZhbHVlUGFpcnMgdHlwZQoK6K+t6KiA5pWw5o2u6ZSu5YC85a+5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUU1lTX0xhbmd1YWdlS2V5VmFsdWVQYWlycyA9IFJlY29yZDxzdHJpbmcsIHN0cmluZz47CmBgYAoKIyMgUmVtYXJrcwoK5Y2V5LiA6K+t6KiA55qE5pWw5o2u
+# TSYS\_LanguageKeyValuePairs type
+
+语言数据键值对
+
+## Signature
+
+```typescript
+type TSYS_LanguageKeyValuePairs = Record<string, string>;
+```
+
+## Remarks
+
+单一语言的数据

@@ -1,1 +1,56 @@
-IyBFU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRDYmJOYW1lQ29uZmxpY3QgZW51bQoK5ZCM5ZCN5aSN55So5qih5Z2X5aSE55CG562W55WlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudENiYk5hbWVDb25mbGljdApgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKUkVKRUNUCgo8L3RkPjx0ZD4KCmAncmVqZWN0J2AKCjwvdGQ+PHRkPgoK6L+U5ZueIGBDQkJfTkFNRV9DT05GTElDVGA8IS0tIC0tPu+8jOeUseiwg+eUqOaWueWGs+WumuaUueWQjeaIluaUvuW8gwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUkVOQU1FCgo8L3RkPjx0ZD4KCmAncmVuYW1lJ2AKCjwvdGQ+PHRkPgoK6Ieq5Yqo5oyJIGA85qih5Z2X5ZCNPl885bqP5Y+3PmAg5pS55ZCN5paw5bu677yM5bqP5Y+35Y+W5bel56iL5YaF5pyq5Y2g55So55qE5pyA5bCP5YC8Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJlbWFya3MKCuatpOetlueVpeS7heeUqOS6juWQjOWQjeS4lOacquWRveS4reWkjeeUqOadoeS7tueahOaooeWdl++8m+WkjeeUqOadoeS7tuingSBbSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50Q2JiRnJvbUZpbGVPcHRpb25zLm1kKQ==
+# ESCH\_SourcePrimitiveComponentCbbNameConflict enum
+
+同名复用模块处理策略
+
+## Signature
+
+```typescript
+enum ESCH_SourcePrimitiveComponentCbbNameConflict
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+REJECT
+
+</td><td>
+
+`'reject'`
+
+</td><td>
+
+返回 `CBB_NAME_CONFLICT`<!-- -->，由调用方决定改名或放弃
+
+</td></tr>
+<tr><td>
+
+RENAME
+
+</td><td>
+
+`'rename'`
+
+</td><td>
+
+自动按 `<模块名>_<序号>` 改名新建，序号取工程内未占用的最小值
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+此策略仅用于同名且未命中复用条件的模块；复用条件见 [ISCH\_SourcePrimitiveComponentCbbFromFileOptions](../interfaces/ISCH_SourcePrimitiveComponentCbbFromFileOptions.md)

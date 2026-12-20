@@ -1,1 +1,146 @@
-IyBJUENCXF9QcmltaXRpdmVCQm94IGludGVyZmFjZQoK5Zu+5YWD5YyF5Zu055uSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlQkJveApgYGAKCiMjIFJlbWFya3MKCuWdkOagh+WNleS9jeS4uiBtaWwKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbWF4WF0oLi9JUENCX1ByaW1pdGl2ZUJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacgOWkpyBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21heFldKC4vSVBDQl9QcmltaXRpdmVCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnIDlpKcgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5YXSguL0lQQ0JfUHJpbWl0aXZlQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pyA5bCPIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWluWV0oLi9JUENCX1ByaW1pdGl2ZUJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacgOWwjyBZIOWdkOaghwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBtYXh4CgojIElQQ0JcX1ByaW1pdGl2ZUJCb3gubWF4WCBwcm9wZXJ0eQoK5pyA5aSnIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WDogbnVtYmVyOwpgYGAKCiMjIyBtYXh5CgojIElQQ0JcX1ByaW1pdGl2ZUJCb3gubWF4WSBwcm9wZXJ0eQoK5pyA5aSnIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WTogbnVtYmVyOwpgYGAKCiMjIyBtaW54CgojIElQQ0JcX1ByaW1pdGl2ZUJCb3gubWluWCBwcm9wZXJ0eQoK5pyA5bCPIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluWDogbnVtYmVyOwpgYGAKCiMjIyBtaW55CgojIElQQ0JcX1ByaW1pdGl2ZUJCb3gubWluWSBwcm9wZXJ0eQoK5pyA5bCPIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluWTogbnVtYmVyOwpgYGAK
+# IPCB\_PrimitiveBBox interface
+
+图元包围盒
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveBBox
+```
+
+## Remarks
+
+坐标单位为 mil
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./IPCB_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最大 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./IPCB_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最大 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./IPCB_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最小 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./IPCB_PrimitiveBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+最小 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# IPCB\_PrimitiveBBox.maxX property
+
+最大 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# IPCB\_PrimitiveBBox.maxY property
+
+最大 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# IPCB\_PrimitiveBBox.minX property
+
+最小 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# IPCB\_PrimitiveBBox.minY property
+
+最小 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```

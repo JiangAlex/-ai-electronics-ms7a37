@@ -1,1 +1,115 @@
-IyBJUENCXF9SYXRsaW5lUXVlcnlPcHRpb25zIGludGVyZmFjZQoK6aOe57q/5p+l6K+i5YWl5Y+CCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUmF0bGluZVF1ZXJ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3Vyc29yP10oLi9JUENCX1JhdGxpbmVRdWVyeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliIbpobXmuLjmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW1pdD9dKC4vSVBDQl9SYXRsaW5lUXVlcnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y2V6aG15pWw6YeP5LiK6ZmQ77yM6buY6K6kIGAyMDBgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0P10oLi9JUENCX1JhdGxpbmVRdWVyeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHnu5zlkI3np7Dov4fmu6QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY3Vyc29yCgojIElQQ0JcX1JhdGxpbmVRdWVyeU9wdGlvbnMuY3Vyc29yIHByb3BlcnR5CgrliIbpobXmuLjmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjdXJzb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxpbWl0CgojIElQQ0JcX1JhdGxpbmVRdWVyeU9wdGlvbnMubGltaXQgcHJvcGVydHkKCuWNlemhteaVsOmHj+S4iumZkO+8jOm7mOiupCBgMjAwYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbWl0PzogbnVtYmVyOwpgYGAKCiMjIyBuZXQKCiMgSVBDQlxfUmF0bGluZVF1ZXJ5T3B0aW9ucy5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensOi/h+a7pAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldD86IHN0cmluZzsKYGBgCg==
+# IPCB\_RatlineQueryOptions interface
+
+飞线查询入参
+
+## Signature
+
+```typescript
+interface IPCB_RatlineQueryOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cursor?](./IPCB_RatlineQueryOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 分页游标
+
+</td></tr>
+<tr><td>
+
+[limit?](./IPCB_RatlineQueryOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 单页数量上限，默认 `200`
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_RatlineQueryOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称过滤
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cursor
+
+# IPCB\_RatlineQueryOptions.cursor property
+
+分页游标
+
+## Signature
+
+```typescript
+cursor?: string;
+```
+
+### limit
+
+# IPCB\_RatlineQueryOptions.limit property
+
+单页数量上限，默认 `200`
+
+## Signature
+
+```typescript
+limit?: number;
+```
+
+### net
+
+# IPCB\_RatlineQueryOptions.net property
+
+网络名称过滤
+
+## Signature
+
+```typescript
+net?: string;
+```

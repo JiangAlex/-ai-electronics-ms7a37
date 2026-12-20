@@ -1,1 +1,339 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJNYW51ZmFjdHVyaW5nIHBhY2thZ2UgY29uc2lzdGVuY3kgY2hlY2sgZm9yIG1hbnVmYWN0dXJpbmctcWEgKHBoYXNlIDIsIGl0ZW0gNCkuCgpSZWFkLW9ubHkgY2hlY2sgb2YgYSBHZXJiZXIgLyBEcmlsbCAvIEJPTSAvIENQTCBwYWNrYWdlIChmb2xkZXIgb3IgLnppcCk6CiAgKiByZXF1aXJlZCBsYXllcnMgcHJlc2VudCAoYnkgUHJvdGVsL0Vhc3lFREEgZXh0ZW5zaW9uKQogICogR2VyYmVyIFJTLTI3NFggc2FuaXR5OiAlRlMgLyAlTU8gaGVhZGVyLCBNMDIgZW5kLCB1bml0cyBjb25zaXN0ZW50CiAgKiBkcmlsbCAoRXhjZWxsb24pIHVuaXRzIHZzIEdlcmJlciB1bml0cwogICogZmlsZS1uYW1lIHZlcnNpb24gdGFncyBjb25zaXN0ZW50ICh2WC5ZKQogICogQk9NIDwtPiBDUEwgZGVzaWduYXRvcnM6IG1pc3Npbmcgb24gZWl0aGVyIHNpZGUsIEJPTSBxdWFudGl0eSB2cyBkZXNpZ25hdG9yIGNvdW50CiAgKiBib2FyZCBvdXRsaW5lIGV4dGVudCAoZnJvbSBvdXRsaW5lIGxheWVyKQogICogU0hBMjU2IG1hbmlmZXN0IG9mIGV2ZXJ5IGZpbGUKCkd1YXJkIHJhaWxzOgogICogUGFja2FnZSBtdXN0IGJlIGluc2lkZSBwcm9qZWN0cy88cHJvamVjdD4vMDdfbWFudWZhY3R1cmluZy9kcmFmdHMvIG9yCiAgICBwcm9qZWN0cy88cHJvamVjdD4vMDNfcGNiL2RyYWZ0cy8uIFppcCBpcyByZWFkIGluIHBsYWNlLCBuZXZlciBleHRyYWN0ZWQuCiAgKiBSZXBvcnQgd3JpdHRlbiBvbmx5IHRvIHByb2plY3RzLzxwcm9qZWN0Pi8wN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy8sCiAgICBuZXZlciBvdmVyd3JpdHRlbi4gRXZlcnkgcnVuIGFwcGVuZGVkIHRvIHByb2plY3RzLzxwcm9qZWN0Pi9sb2dzL21mZ19jaGVjay5sb2cuCgpVc2FnZToKICBtZmdfY2hlY2sucHkgPGFic29sdXRlIHBhdGggdG8gcGFja2FnZSBmb2xkZXIgb3IgLnppcD4KClByaW50cyBvbmUgSlNPTiBzdW1tYXJ5LiBFeGl0IDAgd2hlbiB0aGUgY2hlY2sgcmFuIChldmVuIGlmIGl0IGZvdW5kIHByb2JsZW1zKTsKZXhpdCAxIHdoZW4gdGhlIGNoZWNrIGNvdWxkIG5vdCBydW4uCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgY3N2CmltcG9ydCBoYXNobGliCmltcG9ydCBpbwppbXBvcnQganNvbgppbXBvcnQgcmUKaW1wb3J0IHN5cwppbXBvcnQgdGltZQppbXBvcnQgemlwZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkhFUkUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50ClBST0pFQ1RTX1JPT1QgPSBIRVJFLnBhcmVudHNbMV0gLyAicHJvamVjdHMiClJFQURfRElSUyA9IHsoIjA3X21hbnVmYWN0dXJpbmciLCAiZHJhZnRzIiksICgiMDNfcGNiIiwgImRyYWZ0cyIpfQpSRVBPUlRfRElSID0gKCIwN19tYW51ZmFjdHVyaW5nIiwgImRyYWZ0cyIpCk1BWF9GSUxFUyA9IDIwMApNQVhfVE9UQUxfQllURVMgPSAxMDAgKiAxMDI0ICogMTAyNAoKTEFZRVJTID0geyAgIyBleHRlbnNpb24gLT4gKHJvbGUsIHJlcXVpcmVkKQogICAgIi5ndGwiOiAoInRvcCBjb3BwZXIiLCBUcnVlKSwgIi5nYmwiOiAoImJvdHRvbSBjb3BwZXIiLCBUcnVlKSwKICAgICIuZ3RvIjogKCJ0b3Agc2lsa3NjcmVlbiIsIFRydWUpLCAiLmdibyI6ICgiYm90dG9tIHNpbGtzY3JlZW4iLCBGYWxzZSksCiAgICAiLmd0cyI6ICgidG9wIHNvbGRlcm1hc2siLCBUcnVlKSwgIi5nYnMiOiAoImJvdHRvbSBzb2xkZXJtYXNrIiwgVHJ1ZSksCiAgICAiLmd0cCI6ICgidG9wIHBhc3RlIiwgRmFsc2UpLCAiLmdicCI6ICgiYm90dG9tIHBhc3RlIiwgRmFsc2UpLAogICAgIi5na28iOiAoImJvYXJkIG91dGxpbmUiLCBOb25lKSwgIi5nbTEiOiAoImJvYXJkIG91dGxpbmUiLCBOb25lKSwgIi5nbWwiOiAoImJvYXJkIG91dGxpbmUiLCBOb25lKSwKICAgICIuZzEiOiAoImlubmVyIDEiLCBGYWxzZSksICIuZzIiOiAoImlubmVyIDIiLCBGYWxzZSksCn0KRFJJTExfRVhUID0geyIuZHJsIiwgIi54bG4iLCAiLmV4YyJ9ClZFUlNJT05fUkUgPSByZS5jb21waWxlKHIiKD9pKSg/Ol58W19cLS4gXSl2KFxkKyg/OlwuXGQrKSopIikKCkJPTV9ERVNJRyA9ICgiZGVzaWduYXRvciIsICJkZXNpZ25hdG9ycyIsICJyZWZlcmVuY2UiLCAicmVmZXJlbmNlcyIsICLkvY3omZ8iKQpCT01fUVRZID0gKCJxdWFudGl0eSIsICJxdHkiLCAi5pW46YePIikKQ1BMX0RFU0lHID0gKCJkZXNpZ25hdG9yIiwgInJlZiIsICJyZWZlcmVuY2UiKQpDUExfSElOVCA9ICgibWlkIHgiLCAiY2VudGVyLXgiLCAicG9zeCIsICJwb3MgeCIsICJ4IikKCgpkZWYgZmFpbChtc2c6IHN0ciwgKipleHRyYSkgLT4gTm9uZToKICAgIHByaW50KGpzb24uZHVtcHMoeyJvayI6IEZhbHNlLCAiZXJyb3IiOiBtc2csICoqZXh0cmF9LCBlbnN1cmVfYXNjaWk9RmFsc2UpKQogICAgc3lzLmV4aXQoMSkKCgpkZWYgbG9jYXRlKGFyZzogc3RyKSAtPiB0dXBsZVtQYXRoLCBQYXRoXToKICAgIHAgPSBQYXRoKGFyZykKICAgIGlmIG5vdCBwLmlzX2Fic29sdXRlKCk6CiAgICAgICAgZmFpbCgi6KuL5L2/55So57WV5bCN6Lev5b6RIiwgaW5wdXQ9YXJnKQogICAgcCA9IHAucmVzb2x2ZSgpCiAgICBpZiBub3QgcC5leGlzdHMoKToKICAgICAgICBmYWlsKCLmib7kuI3liLDoo73pgKDljIUiLCBpbnB1dD1zdHIocCkpCiAgICB0cnk6CiAgICAgICAgcGFydHMgPSBwLnJlbGF0aXZlX3RvKFBST0pFQ1RTX1JPT1QpLnBhcnRzCiAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICBmYWlsKCLoo73pgKDljIXkuI3lnKggcHJvamVjdHMvIOW6leS4iyIsIGlucHV0PXN0cihwKSkKICAgIGlmIGxlbihwYXJ0cykgIT0gNCBvciB0dXBsZShwYXJ0c1sxOjNdKSBub3QgaW4gUkVBRF9ESVJTIG9yIHBhcnRzWzBdLnN0YXJ0c3dpdGgoIi4iKToKICAgICAgICBmYWlsKCLoo73pgKDljIXlv4XpoIjnm7TmjqXmlL7lnKggcHJvamVjdHMvPOWwiOahiD4vMDdfbWFudWZhY3R1cmluZy9kcmFmdHMvIOaIliAwM19wY2IvZHJhZnRzLyDlupXkuIsiLCBpbnB1dD1zdHIocCkpCiAgICBpZiBwLmlzX2ZpbGUoKSBhbmQgcC5zdWZmaXgubG93ZXIoKSAhPSAiLnppcCI6CiAgICAgICAgZmFpbCgi5Y+q5o6l5Y+X6LOH5paZ5aS+5oiWIC56aXAiLCBpbnB1dD1zdHIocCkpCiAgICByZXR1cm4gcCwgUFJPSkVDVFNfUk9PVCAvIHBhcnRzWzBdCgoKZGVmIHJlYWRfcGFja2FnZShwa2c6IFBhdGgpIC0+IGRpY3Rbc3RyLCBieXRlc106CiAgICBmaWxlczogZGljdFtzdHIsIGJ5dGVzXSA9IHt9CiAgICB0b3RhbCA9IDAKICAgIGlmIHBrZy5pc19kaXIoKToKICAgICAgICBmb3IgZiBpbiBzb3J0ZWQocGtnLnJnbG9iKCIqIikpOgogICAgICAgICAgICBpZiBmLmlzX3N5bWxpbmsoKToKICAgICAgICAgICAgICAgIGZhaWwoIuijvemAoOWMheWFp+S4jeWPr+aciSBzeW1saW5rIiwgZmlsZT1zdHIoZikpCiAgICAgICAgICAgIGlmIGYuaXNfZmlsZSgpIGFuZCBub3QgZi5uYW1lLnN0YXJ0c3dpdGgoIi4iKToKICAgICAgICAgICAgICAgIHRvdGFsICs9IGYuc3RhdCgpLnN0X3NpemUKICAgICAgICAgICAgICAgIGlmIGxlbihmaWxlcykgPj0gTUFYX0ZJTEVTIG9yIHRvdGFsID4gTUFYX1RPVEFMX0JZVEVTOgogICAgICAgICAgICAgICAgICAgIGZhaWwoIuijvemAoOWMheaqlOahiOWkquWkmuaIluWkquWkpyIpCiAgICAgICAgICAgICAgICBmaWxlc1tzdHIoZi5yZWxhdGl2ZV90byhwa2cpKV0gPSBmLnJlYWRfYnl0ZXMoKQogICAgZWxzZToKICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShwa2cpIGFzIHo6CiAgICAgICAgICAgIGZvciBpbmZvIGluIHouaW5mb2xpc3QoKToKICAgICAgICAgICAgICAgIGlmIGluZm8uaXNfZGlyKCkgb3IgUGF0aChpbmZvLmZpbGVuYW1lKS5uYW1lLnN0YXJ0c3dpdGgoIi4iKToKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgaWYgIi4uIiBpbiBQYXRoKGluZm8uZmlsZW5hbWUpLnBhcnRzIG9yIGluZm8uZmlsZW5hbWUuc3RhcnRzd2l0aCgiLyIpOgogICAgICAgICAgICAgICAgICAgIGZhaWwoInppcCDlhafmnInkuI3lronlhajnmoTot6/lvpEiLCBmaWxlPWluZm8uZmlsZW5hbWUpCiAgICAgICAgICAgICAgICB0b3RhbCArPSBpbmZvLmZpbGVfc2l6ZQogICAgICAgICAgICAgICAgaWYgbGVuKGZpbGVzKSA+PSBNQVhfRklMRVMgb3IgdG90YWwgPiBNQVhfVE9UQUxfQllURVM6CiAgICAgICAgICAgICAgICAgICAgZmFpbCgi6KO96YCg5YyF5qqU5qGI5aSq5aSa5oiW5aSq5aSn77yI6Kej5aOT5b6M77yJIikKICAgICAgICAgICAgICAgIGZpbGVzW2luZm8uZmlsZW5hbWVdID0gei5yZWFkKGluZm8pCiAgICBpZiBub3QgZmlsZXM6CiAgICAgICAgZmFpbCgi6KO96YCg5YyF5piv56m655qEIikKICAgIHJldHVybiBmaWxlcwoKCmRlZiBnZXJiZXJfaW5mbyhkYXRhOiBieXRlcykgLT4gZGljdDoKICAgIHQgPSBkYXRhLmRlY29kZSgiYXNjaWkiLCBlcnJvcnM9InJlcGxhY2UiKQogICAgZnMgPSByZS5zZWFyY2gociIlRlMoW0xUXSkoW0FJXSlYKFxkKShcZClZKFxkKShcZClcKiUiLCB0KQogICAgbW8gPSByZS5zZWFyY2gociIlTU8oTU18SU4pXColIiwgdCkKICAgIHVuaXRzID0gbW8uZ3JvdXAoMSkgaWYgbW8gZWxzZSAoIk1NIiBpZiAiRzcxIiBpbiB0IGVsc2UgIklOIiBpZiAiRzcwIiBpbiB0IGVsc2UgTm9uZSkKICAgIGluZm8gPSB7Imhhc19mcyI6IGJvb2woZnMpLCAidW5pdHMiOiB1bml0cywgImVuZHNfd2l0aF9tMDIiOiBib29sKHJlLnNlYXJjaChyIk0wMlwqXHMqJCIsIHQuc3RyaXAoKSArICJcbiIpKX0KICAgIGlmIGZzOgogICAgICAgIGRlYyA9IGludChmcy5ncm91cCg0KSkKICAgICAgICB4cywgeXMsIHgsIHkgPSBbXSwgW10sIE5vbmUsIE5vbmUKICAgICAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyIig/OlgoLT9cZCspKT8oPzpZKC0/XGQrKSk/RDA/WzEyM11cKiIsIHQpOgogICAgICAgICAgICBpZiBtLmdyb3VwKDEpIGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgeCA9IGludChtLmdyb3VwKDEpKSAvIDEwICoqIGRlYwogICAgICAgICAgICBpZiBtLmdyb3VwKDIpIGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgeSA9IGludChtLmdyb3VwKDIpKSAvIDEwICoqIGRlYwogICAgICAgICAgICBpZiB4IGlzIG5vdCBOb25lIGFuZCB5IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgeHMuYXBwZW5kKHgpOyB5cy5hcHBlbmQoeSkKICAgICAgICBpZiB4czoKICAgICAgICAgICAgaW5mb1siZXh0ZW50Il0gPSB7Im1pbiI6IFtyb3VuZChtaW4oeHMpLCAzKSwgcm91bmQobWluKHlzKSwgMyldLCAibWF4IjogW3JvdW5kKG1heCh4cyksIDMpLCByb3VuZChtYXgoeXMpLCAzKV0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJzaXplIjogW3JvdW5kKG1heCh4cykgLSBtaW4oeHMpLCAzKSwgcm91bmQobWF4KHlzKSAtIG1pbih5cyksIDMpXX0KICAgIHJldHVybiBpbmZvCgoKZGVmIGRyaWxsX2luZm8oZGF0YTogYnl0ZXMpIC0+IGRpY3Q6CiAgICB0ID0gZGF0YS5kZWNvZGUoImFzY2lpIiwgZXJyb3JzPSJyZXBsYWNlIikudXBwZXIoKQogICAgdW5pdHMgPSAiTU0iIGlmICJNRVRSSUMiIGluIHQgZWxzZSAiSU4iIGlmICJJTkNIIiBpbiB0IGVsc2UgTm9uZQogICAgdG9vbHMgPSByZS5maW5kYWxsKHIiXlQoXGQrKUMoW1xkLl0rKSIsIHQsIHJlLk0pCiAgICBoaXRzID0gbGVuKHJlLmZpbmRhbGwociJeWC0/W1xkLl0rWS0/W1xkLl0rIiwgdCwgcmUuTSkpCiAgICByZXR1cm4geyJ1bml0cyI6IHVuaXRzLCAidG9vbHMiOiBsZW4odG9vbHMpLCAiaGl0cyI6IGhpdHMsICJlbmRzX3dpdGhfbTMwIjogIk0zMCIgaW4gdH0KCgpkZWYgcmVhZF9jc3YoZGF0YTogYnl0ZXMpIC0+IHR1cGxlW2xpc3Rbc3RyXSwgbGlzdFtkaWN0XV06CiAgICBmb3IgZW5jIGluICgidXRmLTgtc2lnIiwgInV0Zi0xNiIsICJnYjE4MDMwIiwgImxhdGluLTEiKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHRleHQgPSBkYXRhLmRlY29kZShlbmMpCiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgZXhjZXB0IFVuaWNvZGVEZWNvZGVFcnJvcjoKICAgICAgICAgICAgY29udGludWUKICAgIHNhbXBsZSA9IHRleHRbOjIwNDhdCiAgICB0cnk6CiAgICAgICAgZGlhbGVjdCA9IGNzdi5TbmlmZmVyKCkuc25pZmYoc2FtcGxlLCBkZWxpbWl0ZXJzPSIsXHQ7IikKICAgIGV4Y2VwdCBjc3YuRXJyb3I6CiAgICAgICAgZGlhbGVjdCA9IGNzdi5leGNlbAogICAgcm93cyA9IGxpc3QoY3N2LkRpY3RSZWFkZXIoaW8uU3RyaW5nSU8odGV4dCksIGRpYWxlY3Q9ZGlhbGVjdCkpCiAgICBoZWFkZXJzID0gW2guc3RyaXAoKSBmb3IgaCBpbiAocm93c1swXS5rZXlzKCkgaWYgcm93cyBlbHNlIFtdKSBpZiBpc2luc3RhbmNlKGgsIHN0cildCiAgICBjbGVhbiA9IFtdCiAgICBmb3IgciBpbiByb3dzOgogICAgICAgICMgRGljdFJlYWRlciBwdXRzIGV4dHJhIGZpZWxkcyB1bmRlciBrZXkgTm9uZSBhcyBhIGxpc3Q7IGlnbm9yZSB0aGVtLgogICAgICAgIGNsZWFuLmFwcGVuZCh7ay5zdHJpcCgpLmxvd2VyKCk6ICh2IG9yICIiKS5zdHJpcCgpIGZvciBrLCB2IGluIHIuaXRlbXMoKSBpZiBpc2luc3RhbmNlKGssIHN0cikgYW5kIGlzaW5zdGFuY2UodiwgKHN0ciwgdHlwZShOb25lKSkpfSkKICAgIHJldHVybiBoZWFkZXJzLCBjbGVhbgoKCmRlZiBmaW5kX2NvbChoZWFkZXJzOiBsaXN0W3N0cl0sIG5hbWVzOiB0dXBsZVtzdHIsIC4uLl0pIC0+IHN0ciB8IE5vbmU6CiAgICBsb3cgPSBbaC5sb3dlcigpIGZvciBoIGluIGhlYWRlcnNdCiAgICBmb3IgbiBpbiBuYW1lczoKICAgICAgICBpZiBuIGluIGxvdzoKICAgICAgICAgICAgcmV0dXJuIG4KICAgIHJldHVybiBOb25lCgoKZGVmIHNwbGl0X2Rlc2lnKHM6IHN0cikgLT4gbGlzdFtzdHJdOgogICAgcmV0dXJuIFtkLnN0cmlwKCkudXBwZXIoKSBmb3IgZCBpbiByZS5zcGxpdChyIlssXHM7XSsiLCBzKSBpZiBkLnN0cmlwKCldCgoKZGVmIGNsYXNzaWZ5X2NzdihuYW1lOiBzdHIsIGhlYWRlcnM6IGxpc3Rbc3RyXSkgLT4gc3RyIHwgTm9uZToKICAgIGxvdyA9IG5hbWUubG93ZXIoKQogICAgaHMgPSBbaC5sb3dlcigpIGZvciBoIGluIGhlYWRlcnNdCiAgICBpZiBhbnkoayBpbiBsb3cgZm9yIGsgaW4gKCJjcGwiLCAicGljayIsICJwbGFjZSIsICJwbnAiLCAicG9zaXRpb24iLCAiY2VudHJvaWQiKSkgb3IgXAogICAgICAgKGZpbmRfY29sKGhlYWRlcnMsIENQTF9ERVNJRykgYW5kIGFueShoIGluIGhzIGZvciBoIGluICgibWlkIHgiLCAiY2VudGVyLXgiLCAicG9zeCIsICJwb3MgeCIsICJyb3RhdGlvbiIsICJyb3QiKSkpOgogICAgICAgIHJldHVybiAiY3BsIgogICAgaWYgImJvbSIgaW4gbG93IG9yIGZpbmRfY29sKGhlYWRlcnMsIEJPTV9RVFkpOgogICAgICAgIHJldHVybiAiYm9tIgogICAgcmV0dXJuIE5vbmUKCgpkZWYgbWFpbigpIC0+IE5vbmU6CiAgICBpZiBsZW4oc3lzLmFyZ3YpICE9IDI6CiAgICAgICAgZmFpbCgi55So5rOV77yabWZnX2NoZWNrLnB5IDzoo73pgKDljIXos4fmlpnlpL7miJYgLnppcCDnmoTntZXlsI3ot6/lvpE+IikKICAgIHBrZywgcHJvamVjdCA9IGxvY2F0ZShzeXMuYXJndlsxXSkKICAgIGZpbGVzID0gcmVhZF9wYWNrYWdlKHBrZykKCiAgICBpc3N1ZXMsIHdhcm5pbmdzID0gW10sIFtdCiAgICBtYW5pZmVzdCA9IHtuOiB7ImJ5dGVzIjogbGVuKGIpLCAic2hhMjU2IjogaGFzaGxpYi5zaGEyNTYoYikuaGV4ZGlnZXN0KCl9IGZvciBuLCBiIGluIGZpbGVzLml0ZW1zKCl9CiAgICBsYXllcnMsIGRyaWxscywgYm9tcywgY3Bscywgb3RoZXJzID0ge30sIHt9LCB7fSwge30sIFtdCiAgICBnZXJiZXJfdW5pdHMgPSBzZXQoKQoKICAgIGZvciBuYW1lLCBkYXRhIGluIGZpbGVzLml0ZW1zKCk6CiAgICAgICAgZXh0ID0gUGF0aChuYW1lKS5zdWZmaXgubG93ZXIoKQogICAgICAgIGlmIGV4dCBpbiBMQVlFUlM6CiAgICAgICAgICAgIGdpID0gZ2VyYmVyX2luZm8oZGF0YSkKICAgICAgICAgICAgbGF5ZXJzW25hbWVdID0geyJyb2xlIjogTEFZRVJTW2V4dF1bMF0sICoqZ2l9CiAgICAgICAgICAgIGlmIG5vdCBnaVsiaGFzX2ZzIl06CiAgICAgICAgICAgICAgICBpc3N1ZXMuYXBwZW5kKGYie25hbWV9OiDnvLrlsJEgJUZTIOagvOW8j+Wuo+WRiiIpCiAgICAgICAgICAgIGlmIG5vdCBnaVsidW5pdHMiXToKICAgICAgICAgICAgICAgIGlzc3Vlcy5hcHBlbmQoZiJ7bmFtZX06IOaJvuS4jeWIsOWWruS9je+8iCVNT++8iSIpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBnZXJiZXJfdW5pdHMuYWRkKGdpWyJ1bml0cyJdKQogICAgICAgICAgICBpZiBub3QgZ2lbImVuZHNfd2l0aF9tMDIiXToKICAgICAgICAgICAgICAgIGlzc3Vlcy5hcHBlbmQoZiJ7bmFtZX06IOaykuacieS7pSBNMDIqIOe1kOWwvu+8iOaqlOahiOWPr+iDveS4jeWujOaVtO+8iSIpCiAgICAgICAgZWxpZiBleHQgaW4gRFJJTExfRVhUOgogICAgICAgICAgICBkaSA9IGRyaWxsX2luZm8oZGF0YSkKICAgICAgICAgICAgZHJpbGxzW25hbWVdID0gZGkKICAgICAgICAgICAgaWYgbm90IGRpWyJ1bml0cyJdOgogICAgICAgICAgICAgICAgaXNzdWVzLmFwcGVuZChmIntuYW1lfTog6ZG95a2U5qqU5om+5LiN5Yiw5Zau5L2N77yITUVUUklDL0lOQ0jvvIkiKQogICAgICAgICAgICBpZiBkaVsidG9vbHMiXSA9PSAwIG9yIGRpWyJoaXRzIl0gPT0gMDoKICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZChmIntuYW1lfTog6ZG95a2U5qqU5rKS5pyJ5YiA5YW35oiW5a2U5L2NIikKICAgICAgICBlbGlmIGV4dCBpbiAoIi5jc3YiLCAiLnR4dCIsICIudHN2Iik6CiAgICAgICAgICAgIGhlYWRlcnMsIHJvd3MgPSByZWFkX2NzdihkYXRhKQogICAgICAgICAgICBraW5kID0gY2xhc3NpZnlfY3N2KG5hbWUsIGhlYWRlcnMpCiAgICAgICAgICAgIGlmIGtpbmQgPT0gImJvbSI6CiAgICAgICAgICAgICAgICBib21zW25hbWVdID0gKGhlYWRlcnMsIHJvd3MpCiAgICAgICAgICAgIGVsaWYga2luZCA9PSAiY3BsIjoKICAgICAgICAgICAgICAgIGNwbHNbbmFtZV0gPSAoaGVhZGVycywgcm93cykKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIG90aGVycy5hcHBlbmQobmFtZSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBvdGhlcnMuYXBwZW5kKG5hbWUpCgogICAgcm9sZXMgPSB7dlsicm9sZSJdIGZvciB2IGluIGxheWVycy52YWx1ZXMoKX0KICAgIGZvciBleHQsIChyb2xlLCByZXEpIGluIExBWUVSUy5pdGVtcygpOgogICAgICAgIGlmIHJlcSBhbmQgcm9sZSBub3QgaW4gcm9sZXM6CiAgICAgICAgICAgIGlzc3Vlcy5hcHBlbmQoZiLnvLrlsJHlv4XopoEgR2VyYmVyIOWxpO+8mntyb2xlfe+8iHtleHQudXBwZXIoKX3vvIkiKQogICAgaWYgImJvYXJkIG91dGxpbmUiIG5vdCBpbiByb2xlczoKICAgICAgICBpc3N1ZXMuYXBwZW5kKCLnvLrlsJHmnb/moYblsaTvvIguR0tPIC8gLkdNMSAvIC5HTUzvvIkiKQogICAgaWYgbm90IGRyaWxsczoKICAgICAgICBpc3N1ZXMuYXBwZW5kKCLnvLrlsJHpkb3lrZTmqpTvvIguRFJMIC8gLlhMTu+8iSIpCiAgICBpZiBsZW4oZ2VyYmVyX3VuaXRzKSA+IDE6CiAgICAgICAgaXNzdWVzLmFwcGVuZChmIkdlcmJlciDllq7kvY3kuI3kuIDoh7TvvJp7c29ydGVkKGdlcmJlcl91bml0cyl9IikKICAgIGRyaWxsX3VuaXRzID0ge2RbInVuaXRzIl0gZm9yIGQgaW4gZHJpbGxzLnZhbHVlcygpIGlmIGRbInVuaXRzIl19CiAgICBpZiBnZXJiZXJfdW5pdHMgYW5kIGRyaWxsX3VuaXRzIGFuZCBkcmlsbF91bml0cyAhPSBnZXJiZXJfdW5pdHM6CiAgICAgICAgd2FybmluZ3MuYXBwZW5kKGYi6ZG95a2U5qqU5Zau5L2NIHtzb3J0ZWQoZHJpbGxfdW5pdHMpfSDoiIcgR2VyYmVyIHtzb3J0ZWQoZ2VyYmVyX3VuaXRzKX0g5LiN5ZCM77yI5aSa5pW45bug5ZWG5Y+v5o6l5Y+X77yM6ZyA56K66KqN77yJIikKCiAgICB2ZXJzaW9ucyA9IHt9CiAgICBmb3IgbiBpbiBmaWxlczoKICAgICAgICBtID0gVkVSU0lPTl9SRS5zZWFyY2goUGF0aChuKS5zdGVtKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIHZlcnNpb25zW25dID0gbS5ncm91cCgxKQogICAgaWYgbGVuKHNldCh2ZXJzaW9ucy52YWx1ZXMoKSkpID4gMToKICAgICAgICBpc3N1ZXMuYXBwZW5kKGYi5qqU5ZCN54mI6Jmf5LiN5LiA6Ie077yae3NvcnRlZChzZXQodmVyc2lvbnMudmFsdWVzKCkpKX0iKQogICAgaWYgbm90IHZlcnNpb25zOgogICAgICAgIHdhcm5pbmdzLmFwcGVuZCgi5qqU5ZCN5rKS5pyJ54mI6Jmf77yI5bu66K2w5YqgIHZYLlnvvIkiKQoKICAgIGJvbV9jaGVjayA9IE5vbmUKICAgIGlmIG5vdCBib21zOgogICAgICAgIGlzc3Vlcy5hcHBlbmQoIue8uuWwkSBCT03vvIguY3N277yJIikKICAgIGlmIG5vdCBjcGxzOgogICAgICAgIGlzc3Vlcy5hcHBlbmQoIue8uuWwkSBDUEwgLyBQaWNrLWFuZC1QbGFjZe+8iC5jc3bvvIkiKQogICAgaWYgbGVuKGJvbXMpID09IDEgYW5kIGxlbihjcGxzKSA9PSAxOgogICAgICAgIChibiwgKGJoLCBicm93cykpLCAoY24sIChjaCwgY3Jvd3MpKSA9IG5leHQoaXRlcihib21zLml0ZW1zKCkpKSwgbmV4dChpdGVyKGNwbHMuaXRlbXMoKSkpCiAgICAgICAgYmQsIGJxLCBjZCA9IGZpbmRfY29sKGJoLCBCT01fREVTSUcpLCBmaW5kX2NvbChiaCwgQk9NX1FUWSksIGZpbmRfY29sKGNoLCBDUExfREVTSUcpCiAgICAgICAgaWYgbm90IGJkIG9yIG5vdCBjZDoKICAgICAgICAgICAgaXNzdWVzLmFwcGVuZCgiQk9NIOaIliBDUEwg5om+5LiN5YiwIERlc2lnbmF0b3Ig5qyE5L2NIikKICAgICAgICBlbHNlOgogICAgICAgICAgICBib21fc2V0LCBkdXAgPSBzZXQoKSwgc2V0KCkKICAgICAgICAgICAgZm9yIHIgaW4gYnJvd3M6CiAgICAgICAgICAgICAgICBkcyA9IHNwbGl0X2Rlc2lnKHIuZ2V0KGJkLCAiIikpCiAgICAgICAgICAgICAgICBmb3IgZCBpbiBkczoKICAgICAgICAgICAgICAgICAgICAoZHVwIGlmIGQgaW4gYm9tX3NldCBlbHNlIGJvbV9zZXQpLmFkZChkKQogICAgICAgICAgICAgICAgaWYgYnEgYW5kIHIuZ2V0KGJxLCAiIikuc3RyaXAoKToKICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgIHEgPSBpbnQoZmxvYXQoclticV0pKQogICAgICAgICAgICAgICAgICAgICAgICBpZiBxICE9IGxlbihkcyk6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc3N1ZXMuYXBwZW5kKGYiQk9NIOaVuOmHj+S4jeespu+8mntyLmdldChiZCl9IOWvqyB7cX3vvIzkvY3omZ8ge2xlbihkcyl9IOWAiyIpCiAgICAgICAgICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZChmIkJPTSDmlbjph4/kuI3mmK/mlbjlrZfvvJp7ci5nZXQoYnEpfSIpCiAgICAgICAgICAgIGNwbF9saXN0ID0gW3IuZ2V0KGNkLCAiIikuc3RyaXAoKS51cHBlcigpIGZvciByIGluIGNyb3dzIGlmIHIuZ2V0KGNkLCAiIikuc3RyaXAoKV0KICAgICAgICAgICAgY3BsX3NldCA9IHNldChjcGxfbGlzdCkKICAgICAgICAgICAgY2R1cCA9IHtkIGZvciBkIGluIGNwbF9saXN0IGlmIGNwbF9saXN0LmNvdW50KGQpID4gMX0KICAgICAgICAgICAgb25seV9ib20sIG9ubHlfY3BsID0gc29ydGVkKGJvbV9zZXQgLSBjcGxfc2V0KSwgc29ydGVkKGNwbF9zZXQgLSBib21fc2V0KQogICAgICAgICAgICBpZiBvbmx5X2JvbToKICAgICAgICAgICAgICAgIGlzc3Vlcy5hcHBlbmQoZiJCT00g5pyJ44CBQ1BMIOaykuacie+8iOacquaTuuS7tuaIliBDUEwg5ryP77yJ77yae29ubHlfYm9tfSIpCiAgICAgICAgICAgIGlmIG9ubHlfY3BsOgogICAgICAgICAgICAgICAgaXNzdWVzLmFwcGVuZChmIkNQTCDmnInjgIFCT00g5rKS5pyJ77yae29ubHlfY3BsfSIpCiAgICAgICAgICAgIGlmIGR1cDoKICAgICAgICAgICAgICAgIGlzc3Vlcy5hcHBlbmQoZiJCT00g5L2N6Jmf6YeN6KSH77yae3NvcnRlZChkdXApfSIpCiAgICAgICAgICAgIGlmIGNkdXA6CiAgICAgICAgICAgICAgICBpc3N1ZXMuYXBwZW5kKGYiQ1BMIOS9jeiZn+mHjeikh++8mntzb3J0ZWQoY2R1cCl9IikKICAgICAgICAgICAgYm9tX2NoZWNrID0geyJib20iOiBibiwgImNwbCI6IGNuLCAiYm9tX2Rlc2lnbmF0b3JzIjogbGVuKGJvbV9zZXQpLCAiY3BsX2Rlc2lnbmF0b3JzIjogbGVuKGNwbF9zZXQpLAogICAgICAgICAgICAgICAgICAgICAgICAgIm9ubHlfaW5fYm9tIjogb25seV9ib20sICJvbmx5X2luX2NwbCI6IG9ubHlfY3BsfQogICAgZWxpZiBsZW4oYm9tcykgPiAxIG9yIGxlbihjcGxzKSA+IDE6CiAgICAgICAgd2FybmluZ3MuYXBwZW5kKGYiQk9NIHtsZW4oYm9tcyl9IOS7veOAgUNQTCB7bGVuKGNwbHMpfSDku73vvIznhKHms5Xoh6rli5XphY3lsI0iKQoKICAgIG91dGxpbmUgPSBuZXh0KCh2LmdldCgiZXh0ZW50IikgZm9yIHYgaW4gbGF5ZXJzLnZhbHVlcygpIGlmIHZbInJvbGUiXSA9PSAiYm9hcmQgb3V0bGluZSIpLCBOb25lKQogICAgdHMgPSB0aW1lLnN0cmZ0aW1lKCIlWSVtJWRfJUglTSVTIikKICAgIHN0ZW0gPSBwa2cuc3RlbSBpZiBwa2cuaXNfZmlsZSgpIGVsc2UgcGtnLm5hbWUKICAgIG91dF9kaXIgPSBwcm9qZWN0LmpvaW5wYXRoKCpSRVBPUlRfRElSKQogICAgb3V0X2pzb24gPSBvdXRfZGlyIC8gZiJ7c3RlbX1fbWZnY2hlY2tfe3RzfS5qc29uIgogICAgb3V0X21kID0gb3V0X2RpciAvIGYie3N0ZW19X21mZ2NoZWNrX3t0c30ubWQiCiAgICBpZiBvdXRfanNvbi5leGlzdHMoKSBvciBvdXRfbWQuZXhpc3RzKCk6CiAgICAgICAgZmFpbCgi5aCx5ZGK5bey5a2Y5Zyo77yM5LiN6KaG6JOLIiwgb3V0cHV0PXN0cihvdXRfanNvbikpCgogICAgcmVzdWx0ID0gewogICAgICAgICJvayI6IFRydWUsICJwYWNrYWdlIjogc3RyKHBrZyksICJjaGVja2VkX2F0IjogdGltZS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU06JVMiKSwKICAgICAgICAidmVyZGljdCI6ICJGQUlMIiBpZiBpc3N1ZXMgZWxzZSAoIldBUk4iIGlmIHdhcm5pbmdzIGVsc2UgIlBBU1MiKSwKICAgICAgICAiaXNzdWVzIjogaXNzdWVzLCAid2FybmluZ3MiOiB3YXJuaW5ncywKICAgICAgICAibGF5ZXJzIjoge246IHtrOiB2IGZvciBrLCB2IGluIGQuaXRlbXMoKSBpZiBrICE9ICJleHRlbnQifSBmb3IgbiwgZCBpbiBsYXllcnMuaXRlbXMoKX0sCiAgICAgICAgImRyaWxscyI6IGRyaWxscywgImJvYXJkX291dGxpbmVfZXh0ZW50Ijogb3V0bGluZSwgImJvbV9jcGwiOiBib21fY2hlY2ssCiAgICAgICAgInZlcnNpb25zIjogdmVyc2lvbnMsICJ1bmNsYXNzaWZpZWQiOiBvdGhlcnMsICJtYW5pZmVzdCI6IG1hbmlmZXN0LAogICAgICAgICJub3RlIjogIuiHquWLleaqouafpeWPqua2teiTi+aqlOahiOm9iuWFqOW6puiIh+S4gOiHtOaAp++8m+S4jeS7o+ihqCBEUkPjgIFERk0g5oiW5Y+v6KO96YCg44CCRzUg6ZyA6ICB6ZeG5om55YeG44CCIiwKICAgIH0KICAgIG91dF9qc29uLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZXN1bHQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpLCBlbmNvZGluZz0idXRmLTgiKQoKICAgIG1kID0gW2YiIyDoo73pgKDljIXkuIDoh7TmgKfmqqLmn6XvvJp7c3RlbX0iLCAiIiwgZiItIOaqouafpeaZgumWk++8mntyZXN1bHRbJ2NoZWNrZWRfYXQnXX0iLCBmIi0g6KO96YCg5YyF77yaYHtwa2d9YCIsCiAgICAgICAgICBmIi0g57WQ6KuW77yaKip7cmVzdWx0Wyd2ZXJkaWN0J119KirvvIh7bGVuKGlzc3Vlcyl9IOWAi+WVj+mhjOOAgXtsZW4od2FybmluZ3MpfSDlgIvorablkYrvvIkiLCAiIl0KICAgIG1kICs9IFsiIyMg5ZWP6aGMIiwgIiJdICsgKFtmIi0ge2l9IiBmb3IgaSBpbiBpc3N1ZXNdIG9yIFsiLSDnhKEiXSkgKyBbIiJdCiAgICBtZCArPSBbIiMjIOitpuWRiiIsICIiXSArIChbZiItIHt3fSIgZm9yIHcgaW4gd2FybmluZ3NdIG9yIFsiLSDnhKEiXSkgKyBbIiJdCiAgICBpZiBvdXRsaW5lOgogICAgICAgIG1kICs9IFtmIiMjIOadv+ahhuWkluW9oiIsICIiLCBmIi0ge291dGxpbmVbJ3NpemUnXVswXX0gw5cge291dGxpbmVbJ3NpemUnXVsxXX3vvIhHZXJiZXIg5Zau5L2NIHtzb3J0ZWQoZ2VyYmVyX3VuaXRzKX3vvIkiLCAiIl0KICAgIGlmIGJvbV9jaGVjazoKICAgICAgICBtZCArPSBbIiMjIEJPTSDihpQgQ1BMIiwgIiIsIGYiLSBCT00g5L2N6JmfIHtib21fY2hlY2tbJ2JvbV9kZXNpZ25hdG9ycyddfSDlgIvjgIFDUEwg5L2N6JmfIHtib21fY2hlY2tbJ2NwbF9kZXNpZ25hdG9ycyddfSDlgIsiLCAiIl0KICAgIG1kICs9IFsiIyMg5qqU5qGI5riF5Zau77yIU0hBMjU277yJIiwgIiIsICJ8IOaqlOahiCB8IGJ5dGVzIHwgU0hBMjU2IHwiLCAifC0tLXwtLS18LS0tfCJdCiAgICBtZCArPSBbZiJ8IHtufSB8IHttWydieXRlcyddfSB8IGB7bVsnc2hhMjU2J119YCB8IiBmb3IgbiwgbSBpbiBtYW5pZmVzdC5pdGVtcygpXQogICAgbWQgKz0gWyIiLCBmIj4ge3Jlc3VsdFsnbm90ZSddfSIsICIiXQogICAgb3V0X21kLndyaXRlX3RleHQoIlxuIi5qb2luKG1kKSwgZW5jb2Rpbmc9InV0Zi04IikKCiAgICBsb2dzID0gcHJvamVjdCAvICJsb2dzIgogICAgbG9ncy5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgd2l0aCBvcGVuKGxvZ3MgLyAibWZnX2NoZWNrLmxvZyIsICJhIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgZmgud3JpdGUoanNvbi5kdW1wcyh7InRpbWUiOiByZXN1bHRbImNoZWNrZWRfYXQiXSwgInBhY2thZ2UiOiBzdHIocGtnKSwgInZlcmRpY3QiOiByZXN1bHRbInZlcmRpY3QiXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiaXNzdWVzIjogbGVuKGlzc3VlcyksICJ3YXJuaW5ncyI6IGxlbih3YXJuaW5ncyksICJyZXBvcnQiOiBzdHIob3V0X21kKX0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIikKCiAgICBwcmludChqc29uLmR1bXBzKHsib2siOiBUcnVlLCAidmVyZGljdCI6IHJlc3VsdFsidmVyZGljdCJdLCAiaXNzdWVzIjogaXNzdWVzLCAid2FybmluZ3MiOiB3YXJuaW5ncywKICAgICAgICAgICAgICAgICAgICAgICJib2FyZF9vdXRsaW5lX2V4dGVudCI6IG91dGxpbmUsICJib21fY3BsIjogYm9tX2NoZWNrLCAiZmlsZXMiOiBsZW4obWFuaWZlc3QpLAogICAgICAgICAgICAgICAgICAgICAgInJlcG9ydF9tZCI6IHN0cihvdXRfbWQpLCAicmVwb3J0X2pzb24iOiBzdHIob3V0X2pzb24pfSwgZW5zdXJlX2FzY2lpPUZhbHNlKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Manufacturing package consistency check for manufacturing-qa (phase 2, item 4).
+
+Read-only check of a Gerber / Drill / BOM / CPL package (folder or .zip):
+  * required layers present (by Protel/EasyEDA extension)
+  * Gerber RS-274X sanity: %FS / %MO header, M02 end, units consistent
+  * drill (Excellon) units vs Gerber units
+  * file-name version tags consistent (vX.Y)
+  * BOM <-> CPL designators: missing on either side, BOM quantity vs designator count
+  * board outline extent (from outline layer)
+  * SHA256 manifest of every file
+
+Guard rails:
+  * Package must be inside projects/<project>/07_manufacturing/drafts/ or
+    projects/<project>/03_pcb/drafts/. Zip is read in place, never extracted.
+  * Report written only to projects/<project>/07_manufacturing/drafts/,
+    never overwritten. Every run appended to projects/<project>/logs/mfg_check.log.
+
+Usage:
+  mfg_check.py <absolute path to package folder or .zip>
+
+Prints one JSON summary. Exit 0 when the check ran (even if it found problems);
+exit 1 when the check could not run.
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import io
+import json
+import re
+import sys
+import time
+import zipfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PROJECTS_ROOT = HERE.parents[1] / "projects"
+READ_DIRS = {("07_manufacturing", "drafts"), ("03_pcb", "drafts")}
+REPORT_DIR = ("07_manufacturing", "drafts")
+MAX_FILES = 200
+MAX_TOTAL_BYTES = 100 * 1024 * 1024
+
+LAYERS = {  # extension -> (role, required)
+    ".gtl": ("top copper", True), ".gbl": ("bottom copper", True),
+    ".gto": ("top silkscreen", True), ".gbo": ("bottom silkscreen", False),
+    ".gts": ("top soldermask", True), ".gbs": ("bottom soldermask", True),
+    ".gtp": ("top paste", False), ".gbp": ("bottom paste", False),
+    ".gko": ("board outline", None), ".gm1": ("board outline", None), ".gml": ("board outline", None),
+    ".g1": ("inner 1", False), ".g2": ("inner 2", False),
+}
+DRILL_EXT = {".drl", ".xln", ".exc"}
+VERSION_RE = re.compile(r"(?i)(?:^|[_\-. ])v(\d+(?:\.\d+)*)")
+
+BOM_DESIG = ("designator", "designators", "reference", "references", "位號")
+BOM_QTY = ("quantity", "qty", "數量")
+CPL_DESIG = ("designator", "ref", "reference")
+CPL_HINT = ("mid x", "center-x", "posx", "pos x", "x")
+
+
+def fail(msg: str, **extra) -> None:
+    print(json.dumps({"ok": False, "error": msg, **extra}, ensure_ascii=False))
+    sys.exit(1)
+
+
+def locate(arg: str) -> tuple[Path, Path]:
+    p = Path(arg)
+    if not p.is_absolute():
+        fail("請使用絕對路徑", input=arg)
+    p = p.resolve()
+    if not p.exists():
+        fail("找不到製造包", input=str(p))
+    try:
+        parts = p.relative_to(PROJECTS_ROOT).parts
+    except ValueError:
+        fail("製造包不在 projects/ 底下", input=str(p))
+    if len(parts) != 4 or tuple(parts[1:3]) not in READ_DIRS or parts[0].startswith("."):
+        fail("製造包必須直接放在 projects/<專案>/07_manufacturing/drafts/ 或 03_pcb/drafts/ 底下", input=str(p))
+    if p.is_file() and p.suffix.lower() != ".zip":
+        fail("只接受資料夾或 .zip", input=str(p))
+    return p, PROJECTS_ROOT / parts[0]
+
+
+def read_package(pkg: Path) -> dict[str, bytes]:
+    files: dict[str, bytes] = {}
+    total = 0
+    if pkg.is_dir():
+        for f in sorted(pkg.rglob("*")):
+            if f.is_symlink():
+                fail("製造包內不可有 symlink", file=str(f))
+            if f.is_file() and not f.name.startswith("."):
+                total += f.stat().st_size
+                if len(files) >= MAX_FILES or total > MAX_TOTAL_BYTES:
+                    fail("製造包檔案太多或太大")
+                files[str(f.relative_to(pkg))] = f.read_bytes()
+    else:
+        with zipfile.ZipFile(pkg) as z:
+            for info in z.infolist():
+                if info.is_dir() or Path(info.filename).name.startswith("."):
+                    continue
+                if ".." in Path(info.filename).parts or info.filename.startswith("/"):
+                    fail("zip 內有不安全的路徑", file=info.filename)
+                total += info.file_size
+                if len(files) >= MAX_FILES or total > MAX_TOTAL_BYTES:
+                    fail("製造包檔案太多或太大（解壓後）")
+                files[info.filename] = z.read(info)
+    if not files:
+        fail("製造包是空的")
+    return files
+
+
+def gerber_info(data: bytes) -> dict:
+    t = data.decode("ascii", errors="replace")
+    fs = re.search(r"%FS([LT])([AI])X(\d)(\d)Y(\d)(\d)\*%", t)
+    mo = re.search(r"%MO(MM|IN)\*%", t)
+    units = mo.group(1) if mo else ("MM" if "G71" in t else "IN" if "G70" in t else None)
+    info = {"has_fs": bool(fs), "units": units, "ends_with_m02": bool(re.search(r"M02\*\s*$", t.strip() + "\n"))}
+    if fs:
+        dec = int(fs.group(4))
+        xs, ys, x, y = [], [], None, None
+        for m in re.finditer(r"(?:X(-?\d+))?(?:Y(-?\d+))?D0?[123]\*", t):
+            if m.group(1) is not None:
+                x = int(m.group(1)) / 10 ** dec
+            if m.group(2) is not None:
+                y = int(m.group(2)) / 10 ** dec
+            if x is not None and y is not None:
+                xs.append(x); ys.append(y)
+        if xs:
+            info["extent"] = {"min": [round(min(xs), 3), round(min(ys), 3)], "max": [round(max(xs), 3), round(max(ys), 3)],
+                              "size": [round(max(xs) - min(xs), 3), round(max(ys) - min(ys), 3)]}
+    return info
+
+
+def drill_info(data: bytes) -> dict:
+    t = data.decode("ascii", errors="replace").upper()
+    units = "MM" if "METRIC" in t else "IN" if "INCH" in t else None
+    tools = re.findall(r"^T(\d+)C([\d.]+)", t, re.M)
+    hits = len(re.findall(r"^X-?[\d.]+Y-?[\d.]+", t, re.M))
+    return {"units": units, "tools": len(tools), "hits": hits, "ends_with_m30": "M30" in t}
+
+
+def read_csv(data: bytes) -> tuple[list[str], list[dict]]:
+    for enc in ("utf-8-sig", "utf-16", "gb18030", "latin-1"):
+        try:
+            text = data.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    sample = text[:2048]
+    try:
+        dialect = csv.Sniffer().sniff(sample, delimiters=",\t;")
+    except csv.Error:
+        dialect = csv.excel
+    rows = list(csv.DictReader(io.StringIO(text), dialect=dialect))
+    headers = [h.strip() for h in (rows[0].keys() if rows else []) if isinstance(h, str)]
+    clean = []
+    for r in rows:
+        # DictReader puts extra fields under key None as a list; ignore them.
+        clean.append({k.strip().lower(): (v or "").strip() for k, v in r.items() if isinstance(k, str) and isinstance(v, (str, type(None)))})
+    return headers, clean
+
+
+def find_col(headers: list[str], names: tuple[str, ...]) -> str | None:
+    low = [h.lower() for h in headers]
+    for n in names:
+        if n in low:
+            return n
+    return None
+
+
+def split_desig(s: str) -> list[str]:
+    return [d.strip().upper() for d in re.split(r"[,\s;]+", s) if d.strip()]
+
+
+def classify_csv(name: str, headers: list[str]) -> str | None:
+    low = name.lower()
+    hs = [h.lower() for h in headers]
+    if any(k in low for k in ("cpl", "pick", "place", "pnp", "position", "centroid")) or \
+       (find_col(headers, CPL_DESIG) and any(h in hs for h in ("mid x", "center-x", "posx", "pos x", "rotation", "rot"))):
+        return "cpl"
+    if "bom" in low or find_col(headers, BOM_QTY):
+        return "bom"
+    return None
+
+
+def main() -> None:
+    if len(sys.argv) != 2:
+        fail("用法：mfg_check.py <製造包資料夾或 .zip 的絕對路徑>")
+    pkg, project = locate(sys.argv[1])
+    files = read_package(pkg)
+
+    issues, warnings = [], []
+    manifest = {n: {"bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for n, b in files.items()}
+    layers, drills, boms, cpls, others = {}, {}, {}, {}, []
+    gerber_units = set()
+
+    for name, data in files.items():
+        ext = Path(name).suffix.lower()
+        if ext in LAYERS:
+            gi = gerber_info(data)
+            layers[name] = {"role": LAYERS[ext][0], **gi}
+            if not gi["has_fs"]:
+                issues.append(f"{name}: 缺少 %FS 格式宣告")
+            if not gi["units"]:
+                issues.append(f"{name}: 找不到單位（%MO）")
+            else:
+                gerber_units.add(gi["units"])
+            if not gi["ends_with_m02"]:
+                issues.append(f"{name}: 沒有以 M02* 結尾（檔案可能不完整）")
+        elif ext in DRILL_EXT:
+            di = drill_info(data)
+            drills[name] = di
+            if not di["units"]:
+                issues.append(f"{name}: 鑽孔檔找不到單位（METRIC/INCH）")
+            if di["tools"] == 0 or di["hits"] == 0:
+                warnings.append(f"{name}: 鑽孔檔沒有刀具或孔位")
+        elif ext in (".csv", ".txt", ".tsv"):
+            headers, rows = read_csv(data)
+            kind = classify_csv(name, headers)
+            if kind == "bom":
+                boms[name] = (headers, rows)
+            elif kind == "cpl":
+                cpls[name] = (headers, rows)
+            else:
+                others.append(name)
+        else:
+            others.append(name)
+
+    roles = {v["role"] for v in layers.values()}
+    for ext, (role, req) in LAYERS.items():
+        if req and role not in roles:
+            issues.append(f"缺少必要 Gerber 層：{role}（{ext.upper()}）")
+    if "board outline" not in roles:
+        issues.append("缺少板框層（.GKO / .GM1 / .GML）")
+    if not drills:
+        issues.append("缺少鑽孔檔（.DRL / .XLN）")
+    if len(gerber_units) > 1:
+        issues.append(f"Gerber 單位不一致：{sorted(gerber_units)}")
+    drill_units = {d["units"] for d in drills.values() if d["units"]}
+    if gerber_units and drill_units and drill_units != gerber_units:
+        warnings.append(f"鑽孔檔單位 {sorted(drill_units)} 與 Gerber {sorted(gerber_units)} 不同（多數廠商可接受，需確認）")
+
+    versions = {}
+    for n in files:
+        m = VERSION_RE.search(Path(n).stem)
+        if m:
+            versions[n] = m.group(1)
+    if len(set(versions.values())) > 1:
+        issues.append(f"檔名版號不一致：{sorted(set(versions.values()))}")
+    if not versions:
+        warnings.append("檔名沒有版號（建議加 vX.Y）")
+
+    bom_check = None
+    if not boms:
+        issues.append("缺少 BOM（.csv）")
+    if not cpls:
+        issues.append("缺少 CPL / Pick-and-Place（.csv）")
+    if len(boms) == 1 and len(cpls) == 1:
+        (bn, (bh, brows)), (cn, (ch, crows)) = next(iter(boms.items())), next(iter(cpls.items()))
+        bd, bq, cd = find_col(bh, BOM_DESIG), find_col(bh, BOM_QTY), find_col(ch, CPL_DESIG)
+        if not bd or not cd:
+            issues.append("BOM 或 CPL 找不到 Designator 欄位")
+        else:
+            bom_set, dup = set(), set()
+            for r in brows:
+                ds = split_desig(r.get(bd, ""))
+                for d in ds:
+                    (dup if d in bom_set else bom_set).add(d)
+                if bq and r.get(bq, "").strip():
+                    try:
+                        q = int(float(r[bq]))
+                        if q != len(ds):
+                            issues.append(f"BOM 數量不符：{r.get(bd)} 寫 {q}，位號 {len(ds)} 個")
+                    except ValueError:
+                        warnings.append(f"BOM 數量不是數字：{r.get(bq)}")
+            cpl_list = [r.get(cd, "").strip().upper() for r in crows if r.get(cd, "").strip()]
+            cpl_set = set(cpl_list)
+            cdup = {d for d in cpl_list if cpl_list.count(d) > 1}
+            only_bom, only_cpl = sorted(bom_set - cpl_set), sorted(cpl_set - bom_set)
+            if only_bom:
+                issues.append(f"BOM 有、CPL 沒有（未擺件或 CPL 漏）：{only_bom}")
+            if only_cpl:
+                issues.append(f"CPL 有、BOM 沒有：{only_cpl}")
+            if dup:
+                issues.append(f"BOM 位號重複：{sorted(dup)}")
+            if cdup:
+                issues.append(f"CPL 位號重複：{sorted(cdup)}")
+            bom_check = {"bom": bn, "cpl": cn, "bom_designators": len(bom_set), "cpl_designators": len(cpl_set),
+                         "only_in_bom": only_bom, "only_in_cpl": only_cpl}
+    elif len(boms) > 1 or len(cpls) > 1:
+        warnings.append(f"BOM {len(boms)} 份、CPL {len(cpls)} 份，無法自動配對")
+
+    outline = next((v.get("extent") for v in layers.values() if v["role"] == "board outline"), None)
+    ts = time.strftime("%Y%m%d_%H%M%S")
+    stem = pkg.stem if pkg.is_file() else pkg.name
+    out_dir = project.joinpath(*REPORT_DIR)
+    out_json = out_dir / f"{stem}_mfgcheck_{ts}.json"
+    out_md = out_dir / f"{stem}_mfgcheck_{ts}.md"
+    if out_json.exists() or out_md.exists():
+        fail("報告已存在，不覆蓋", output=str(out_json))
+
+    result = {
+        "ok": True, "package": str(pkg), "checked_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+        "verdict": "FAIL" if issues else ("WARN" if warnings else "PASS"),
+        "issues": issues, "warnings": warnings,
+        "layers": {n: {k: v for k, v in d.items() if k != "extent"} for n, d in layers.items()},
+        "drills": drills, "board_outline_extent": outline, "bom_cpl": bom_check,
+        "versions": versions, "unclassified": others, "manifest": manifest,
+        "note": "自動檢查只涵蓋檔案齊全度與一致性；不代表 DRC、DFM 或可製造。G5 需老闆批准。",
+    }
+    out_json.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    md = [f"# 製造包一致性檢查：{stem}", "", f"- 檢查時間：{result['checked_at']}", f"- 製造包：`{pkg}`",
+          f"- 結論：**{result['verdict']}**（{len(issues)} 個問題、{len(warnings)} 個警告）", ""]
+    md += ["## 問題", ""] + ([f"- {i}" for i in issues] or ["- 無"]) + [""]
+    md += ["## 警告", ""] + ([f"- {w}" for w in warnings] or ["- 無"]) + [""]
+    if outline:
+        md += [f"## 板框外形", "", f"- {outline['size'][0]} × {outline['size'][1]}（Gerber 單位 {sorted(gerber_units)}）", ""]
+    if bom_check:
+        md += ["## BOM ↔ CPL", "", f"- BOM 位號 {bom_check['bom_designators']} 個、CPL 位號 {bom_check['cpl_designators']} 個", ""]
+    md += ["## 檔案清單（SHA256）", "", "| 檔案 | bytes | SHA256 |", "|---|---|---|"]
+    md += [f"| {n} | {m['bytes']} | `{m['sha256']}` |" for n, m in manifest.items()]
+    md += ["", f"> {result['note']}", ""]
+    out_md.write_text("\n".join(md), encoding="utf-8")
+
+    logs = project / "logs"
+    logs.mkdir(exist_ok=True)
+    with open(logs / "mfg_check.log", "a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"time": result["checked_at"], "package": str(pkg), "verdict": result["verdict"],
+                             "issues": len(issues), "warnings": len(warnings), "report": str(out_md)},
+                            ensure_ascii=False) + "\n")
+
+    print(json.dumps({"ok": True, "verdict": result["verdict"], "issues": issues, "warnings": warnings,
+                      "board_outline_extent": outline, "bom_cpl": bom_check, "files": len(manifest),
+                      "report_md": str(out_md), "report_json": str(out_json)}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

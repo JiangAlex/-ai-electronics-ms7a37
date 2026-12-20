@@ -1,1 +1,304 @@
-IyBJU0NIXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5ZyG5byn5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sb3I/XSguL0lTQ0hfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFg/XSguL0lTQ0hfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe7iOatoueCuSBYIOWdkOagh++8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFk/XSguL0lTQ0hfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe7iOatoueCuSBZIOWdkOagh++8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGxDb2xvcj9dKC4vSVNDSF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXpopzoibLvvIxgbm9uZWAg6KGo56S65peg5aGr5YWF77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVUeXBlP10oLi9JU0NIX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTQ0hcX1ByaW1pdGl2ZUxpbmVUeXBlXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZUxpbmVUeXBlLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lnovvvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVdpZHRoP10oLi9JU0NIX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+Wuve+8jOiMg+WbtCBgMS0xMGA8IS0tIC0tPu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWZlcmVuY2VYP10oLi9JU0NIX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlj4LogIPngrkgWCDlnZDmoIfvvIjnlLvluIPljZXkvY0gMTBtaWzvvInvvIzlj4LogIPngrnkvY3nva7lhrPlrprlnIblvKfnmoTlvK/mm7LnqIvluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWZlcmVuY2VZP10oLi9JU0NIX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlj4LogIPngrkgWSDlnZDmoIfvvIjnlLvluIPljZXkvY0gMTBtaWzvvInvvIzlj4LogIPngrnkvY3nva7lhrPlrprlnIblvKfnmoTlvIDlj6PmlrnlkJEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFg/XSguL0lTQ0hfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi1t+Wni+eCuSBYIOWdkOagh++8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0WT9dKC4vSVNDSF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6LW35aeL54K5IFkg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbG9yCgojIElTQ0hcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuY29sb3IgcHJvcGVydHkKCuminOiJsu+8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIGVuZHgKCiMgSVNDSFxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5lbmRYIHByb3BlcnR5Cgrnu4jmraLngrkgWCDlnZDmoIfvvIjnlLvluIPljZXkvY0gMTBtaWzvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRYPzogbnVtYmVyOwpgYGAKCiMjIyBlbmR5CgojIElTQ0hcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuZW5kWSBwcm9wZXJ0eQoK57uI5q2i54K5IFkg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kWT86IG51bWJlcjsKYGBgCgojIyMgZmlsbGNvbG9yCgojIElTQ0hcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMuZmlsbENvbG9yIHByb3BlcnR5CgrloavlhYXpopzoibLvvIxgbm9uZWAg6KGo56S65peg5aGr5YWF77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGxDb2xvcj86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIGxpbmV0eXBlCgojIElTQ0hcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMubGluZVR5cGUgcHJvcGVydHkKCue6v+Wei++8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lVHlwZT86IEVTQ0hfUHJpbWl0aXZlTGluZVR5cGUgfCBudWxsOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVNDSFxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5saW5lV2lkdGggcHJvcGVydHkKCue6v+Wuve+8jOiMg+WbtCBgMS0xMGA8IS0tIC0tPu+8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiBudW1iZXIgfCBudWxsOwpgYGAKCiMjIyByZWZlcmVuY2V4CgojIElTQ0hcX1ByaW1pdGl2ZUFyY01vZGlmeU9wdGlvbnMucmVmZXJlbmNlWCBwcm9wZXJ0eQoK5Y+C6ICD54K5IFgg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJ77yM5Y+C6ICD54K55L2N572u5Yaz5a6a5ZyG5byn55qE5byv5puy56iL5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVmZXJlbmNlWD86IG51bWJlcjsKYGBgCgojIyMgcmVmZXJlbmNleQoKIyBJU0NIXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLnJlZmVyZW5jZVkgcHJvcGVydHkKCuWPguiAg+eCuSBZIOWdkOagh++8iOeUu+W4g+WNleS9jSAxMG1pbO+8ie+8jOWPguiAg+eCueS9jee9ruWGs+WumuWchuW8p+eahOW8gOWPo+aWueWQkQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlZmVyZW5jZVk/OiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eAoKIyBJU0NIXF9QcmltaXRpdmVBcmNNb2RpZnlPcHRpb25zLnN0YXJ0WCBwcm9wZXJ0eQoK6LW35aeL54K5IFgg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRYPzogbnVtYmVyOwpgYGAKCiMjIyBzdGFydHkKCiMgSVNDSFxfUHJpbWl0aXZlQXJjTW9kaWZ5T3B0aW9ucy5zdGFydFkgcHJvcGVydHkKCui1t+Wni+eCuSBZIOWdkOagh++8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WT86IG51bWJlcjsKYGBgCg==
+# ISCH\_PrimitiveArcModifyOptions interface
+
+圆弧图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveArcModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[endX?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止点 X 坐标（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[endY?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终止点 Y 坐标（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 填充颜色，`none` 表示无填充，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineType?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveLineType](../enums/ESCH_PrimitiveLineType.md) \| null
+
+</td><td>
+
+_(Optional)_ 线型，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[referenceX?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 参考点 X 坐标（画布单位 10mil），参考点位置决定圆弧的弯曲程度
+
+</td></tr>
+<tr><td>
+
+[referenceY?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 参考点 Y 坐标（画布单位 10mil），参考点位置决定圆弧的开口方向
+
+</td></tr>
+<tr><td>
+
+[startX?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始点 X 坐标（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[startY?](./ISCH_PrimitiveArcModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起始点 Y 坐标（画布单位 10mil）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# ISCH\_PrimitiveArcModifyOptions.color property
+
+颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+color?: string | null;
+```
+
+### endx
+
+# ISCH\_PrimitiveArcModifyOptions.endX property
+
+终止点 X 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+endX?: number;
+```
+
+### endy
+
+# ISCH\_PrimitiveArcModifyOptions.endY property
+
+终止点 Y 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+endY?: number;
+```
+
+### fillcolor
+
+# ISCH\_PrimitiveArcModifyOptions.fillColor property
+
+填充颜色，`none` 表示无填充，`null` 表示默认
+
+## Signature
+
+```typescript
+fillColor?: string | null;
+```
+
+### linetype
+
+# ISCH\_PrimitiveArcModifyOptions.lineType property
+
+线型，`null` 表示默认
+
+## Signature
+
+```typescript
+lineType?: ESCH_PrimitiveLineType | null;
+```
+
+### linewidth
+
+# ISCH\_PrimitiveArcModifyOptions.lineWidth property
+
+线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+## Signature
+
+```typescript
+lineWidth?: number | null;
+```
+
+### referencex
+
+# ISCH\_PrimitiveArcModifyOptions.referenceX property
+
+参考点 X 坐标（画布单位 10mil），参考点位置决定圆弧的弯曲程度
+
+## Signature
+
+```typescript
+referenceX?: number;
+```
+
+### referencey
+
+# ISCH\_PrimitiveArcModifyOptions.referenceY property
+
+参考点 Y 坐标（画布单位 10mil），参考点位置决定圆弧的开口方向
+
+## Signature
+
+```typescript
+referenceY?: number;
+```
+
+### startx
+
+# ISCH\_PrimitiveArcModifyOptions.startX property
+
+起始点 X 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+startX?: number;
+```
+
+### starty
+
+# ISCH\_PrimitiveArcModifyOptions.startY property
+
+起始点 Y 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+startY?: number;
+```

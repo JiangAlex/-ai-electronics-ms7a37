@@ -1,1 +1,115 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGUgaW50ZXJmYWNlCgpQREYg5rC05Y2w5a2X5L2T5qC35byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFN0eWxlCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2xkXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFN0eWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5Yqg57KXCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaXRhbGljXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFN0eWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5pac5L2TCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5kZXJsaW5lXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFN0eWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5LiL5YiS57q/Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvbGQKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFN0eWxlLmJvbGQgcHJvcGVydHkKCuaYr+WQpuWKoOeylwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvbGQ6IGJvb2xlYW47CmBgYAoKIyMjIGl0YWxpYwoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGUuaXRhbGljIHByb3BlcnR5CgrmmK/lkKbmlpzkvZMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppdGFsaWM6IGJvb2xlYW47CmBgYAoKIyMjIHVuZGVybGluZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGUudW5kZXJsaW5lIHByb3BlcnR5CgrmmK/lkKbkuIvliJLnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1bmRlcmxpbmU6IGJvb2xlYW47CmBgYAo=
+# IPCB\_ManufactureDataPdfWatermarkFontStyle interface
+
+PDF 水印字体样式
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataPdfWatermarkFontStyle
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bold](./IPCB_ManufactureDataPdfWatermarkFontStyle.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否加粗
+
+</td></tr>
+<tr><td>
+
+[italic](./IPCB_ManufactureDataPdfWatermarkFontStyle.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否斜体
+
+</td></tr>
+<tr><td>
+
+[underline](./IPCB_ManufactureDataPdfWatermarkFontStyle.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否下划线
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bold
+
+# IPCB\_ManufactureDataPdfWatermarkFontStyle.bold property
+
+是否加粗
+
+## Signature
+
+```typescript
+bold: boolean;
+```
+
+### italic
+
+# IPCB\_ManufactureDataPdfWatermarkFontStyle.italic property
+
+是否斜体
+
+## Signature
+
+```typescript
+italic: boolean;
+```
+
+### underline
+
+# IPCB\_ManufactureDataPdfWatermarkFontStyle.underline property
+
+是否下划线
+
+## Signature
+
+```typescript
+underline: boolean;
+```

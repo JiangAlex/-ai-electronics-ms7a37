@@ -1,1 +1,88 @@
-IyBJUENCXF9GYW5vdXRSZXN1bHQgaW50ZXJmYWNlCgrmiYflh7rnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9GYW5vdXRSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FjY2VwdGVkXSguL0lQQ0JfRmFub3V0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm5bey5o6l5Y+X5omH5Ye65Lu75YqhCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbam9iSWQ/XSguL0lQQ0JfRmFub3V0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5omH5Ye65L2c5LiaIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFjY2VwdGVkCgojIElQQ0JcX0Zhbm91dFJlc3VsdC5hY2NlcHRlZCBwcm9wZXJ0eQoK5piv5ZCm5bey5o6l5Y+X5omH5Ye65Lu75YqhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYWNjZXB0ZWQ6IGJvb2xlYW47CmBgYAoKIyMjIGpvYmlkCgojIElQQ0JcX0Zhbm91dFJlc3VsdC5qb2JJZCBwcm9wZXJ0eQoK5omH5Ye65L2c5LiaIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKam9iSWQ/OiBzdHJpbmc7CmBgYAo=
+# IPCB\_FanoutResult interface
+
+扇出结果
+
+## Signature
+
+```typescript
+interface IPCB_FanoutResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[accepted](./IPCB_FanoutResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否已接受扇出任务
+
+</td></tr>
+<tr><td>
+
+[jobId?](./IPCB_FanoutResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 扇出作业 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### accepted
+
+# IPCB\_FanoutResult.accepted property
+
+是否已接受扇出任务
+
+## Signature
+
+```typescript
+accepted: boolean;
+```
+
+### jobid
+
+# IPCB\_FanoutResult.jobId property
+
+扇出作业 ID
+
+## Signature
+
+```typescript
+jobId?: string;
+```

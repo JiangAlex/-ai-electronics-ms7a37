@@ -1,1 +1,115 @@
-IyBJUENCXF9TdGFja3VwIGludGVyZmFjZQoK54mp55CG5Y+g5bGC5pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfU3RhY2t1cApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGF5ZXJzXSguL0lQQ0JfU3RhY2t1cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVBDQlxfU3RhY2t1cExheWVyXSguL0lQQ0JfU3RhY2t1cExheWVyLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+Cgrlj6DlsYLliJfooajvvIzmjIkgYHpJbmRleGAg5LuO6aG25bGC5Yiw5bqV5bGC5o6S5YiXCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG90YWxUaGlja25lc3NdKC4vSVBDQl9TdGFja3VwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrmnb/ljprlkIjorqEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1bml0XSguL0lQQ0JfU3RhY2t1cC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6ZW/5bqm5Y2V5L2NCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxheWVycwoKIyBJUENCXF9TdGFja3VwLmxheWVycyBwcm9wZXJ0eQoK5Y+g5bGC5YiX6KGo77yM5oyJIGB6SW5kZXhgIOS7jumhtuWxguWIsOW6leWxguaOkuWIlwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyczogQXJyYXk8SVBDQl9TdGFja3VwTGF5ZXI+OwpgYGAKCiMjIyB0b3RhbHRoaWNrbmVzcwoKIyBJUENCXF9TdGFja3VwLnRvdGFsVGhpY2tuZXNzIHByb3BlcnR5Cgrmnb/ljprlkIjorqEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3RhbFRoaWNrbmVzczogbnVtYmVyOwpgYGAKCiMjIyB1bml0CgojIElQQ0JcX1N0YWNrdXAudW5pdCBwcm9wZXJ0eQoK6ZW/5bqm5Y2V5L2NCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdW5pdDogc3RyaW5nOwpgYGAK
+# IPCB\_Stackup interface
+
+物理叠层数据
+
+## Signature
+
+```typescript
+interface IPCB_Stackup
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[layers](./IPCB_Stackup.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPCB\_StackupLayer](./IPCB_StackupLayer.md)<!-- -->&gt;
+
+</td><td>
+
+叠层列表，按 `zIndex` 从顶层到底层排列
+
+</td></tr>
+<tr><td>
+
+[totalThickness](./IPCB_Stackup.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+板厚合计
+
+</td></tr>
+<tr><td>
+
+[unit](./IPCB_Stackup.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+长度单位
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### layers
+
+# IPCB\_Stackup.layers property
+
+叠层列表，按 `zIndex` 从顶层到底层排列
+
+## Signature
+
+```typescript
+layers: Array<IPCB_StackupLayer>;
+```
+
+### totalthickness
+
+# IPCB\_Stackup.totalThickness property
+
+板厚合计
+
+## Signature
+
+```typescript
+totalThickness: number;
+```
+
+### unit
+
+# IPCB\_Stackup.unit property
+
+长度单位
+
+## Signature
+
+```typescript
+unit: string;
+```

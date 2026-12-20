@@ -1,1 +1,11 @@
-IyBFQXV0b1JvdXRpbmdDb3JuZXIg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCuaaguaXoOekuuS+i+OAggoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUkVGRVJFTkNFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1JFRkVSRU5DRS9lLWF1dG8tcm91dGluZy1jb3JuZXIubWQpCgo=
+# EAutoRoutingCorner 案例
+
+## 使用示例
+
+暂无示例。
+
+## 返回文档
+
+- [返回 REFERENCE 汇总](../../documents/REFERENCE.md)
+- [查看图元定义](../../primitives/REFERENCE/e-auto-routing-corner.md)
+

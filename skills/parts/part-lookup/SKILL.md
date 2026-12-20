@@ -1,1 +1,47 @@
-LS0tCm5hbWU6IHBhcnQtbG9va3VwCmRlc2NyaXB0aW9uOiAiZWxlY3Ryb25pY3MtYWdlbnQg6IiHIG1hbnVmYWN0dXJpbmctYWdlbnQg55So77ya5b6eIEVhc3lFREEgUHJvIOWumOaWueezu+e1seWFg+S7tuW6q+afpSBMQ1NDIC8gSkxDUENCIOaWmeiZn++8iEMg57eo6Jmf5p+l6Kmz5oOF44CB6Zec6Y215a2X5qih57OK5pCc5bCL77yJ77yM5Y+W5b6XIE1QTuOAgeijvemAoOWVhuOAgeWwgeijneOAgUJhc2ljL0V4dGVuZGVkIOmhnuWIpeOAgWRhdGFzaGVldCDoiIflj4PmlbjjgILlhYPku7bpgbjlnovjgIFCT00g5paZ6Jmf5qC45bCN5pmC5L2/55So44CC55uu5YmN5LiN5ZCr5bqr5a2Y6IiH5YO55qC844CCIgp2ZXJzaW9uOiAwLjEuMApwbGF0Zm9ybXM6IFtsaW51eF0KbWV0YWRhdGE6CiAgaGVybWVzOgogICAgdGFnczogW0xDU0MsIEpMQ1BDQiwgQk9NLCBQYXJ0cywgRWFzeUVEQV0KLS0tCgojIHBhcnQtbG9va3Vw77yaTENTQyAvIEpMQ1BDQiDmlpnomZ/mn6XoqaIKCuWFiOmBteWuiCBgYWktZWxlY3Ryb25pY3Mtd29ya2Zsb3dg44CC5pysIHNraWxsIOWPquafpeipouWFg+S7tuW6q++8jCoq5LiN5p+l5bqr5a2Y6IiH5YO55qC844CB5LiN5LiL5ZauKirjgIIKCiMjIOaMh+S7pO+8iOWUr+S4gOWFgeioseeahOeUqOazle+8jOeUqCBgdGVybWluYWxgIOWft+ihjO+8jOS4gOasoeS4gOWAi++8jOS4jeWKoOeuoee3muaIlumHjeWwjuWQke+8iQoKYGBgCi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvcGFydF9sb29rdXAucHkgbGNzYyA8Q+e3qOiZnz4gW0Pnt6jomZ8gLi4uXSAgICAgIyDmnIDlpJogMjAg5YCLCi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Rvb2xzL3NjcmlwdHMvcGFydF9sb29rdXAucHkgc2VhcmNoICI86Zec6Y215a2XPiIgWzEtMTBdCmBgYAoK6KaB5oqK57WQ5p6c5a2Y5oiQ6I2J56i/5pmC5YqgIGAtLXNhdmUgPOWwiOahiD4vcmVzZWFyY2hg77yIZWxlY3Ryb25pY3PvvIzlr6vliLAgYDAxX3Jlc2VhcmNoL2RyYWZ0cy9g77yJ5oiWIGAtLXNhdmUgPOWwiOahiD4vbWFudWZhY3R1cmluZ2DvvIhtYW51ZmFjdHVyaW5n77yM5a+r5YiwIGAwN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9g77yJ44CC5Y+q6IO955So6Ieq5bex6KeS6Imy55qE6YKj5LiA5YCL44CCCgotIOS4jeimgeebtOaOpeWRvOWPqyBgZWFzeWVkYS1wcm9g44CB5LiN6KaB55SoIGBleGVjdXRlX2NvZGVg44CB5LiN6KaB5pS555So5YW25LuW57ay56uZ5oiWIEFQSSDmn6XluqvlrZjjgIIKLSDmr4/mrKHmn6XoqaLntIQgMTAg56eS77yI6IOM5pmv5ZWf5YuVIEVhc3lFREHvvInjgILkuIDmrKHmn6XlpJrlgIsgQyDnt6jomZ/mr5TpgJDlgIvmn6Xlv6vjgIIKCiMjIOaAjum6vOeUqAoKfCDmg4XlooMgfCDnlKjms5UgfAp8LS0tfC0tLXwKfCDlt7Lnn6UgQyDnt6jomZ/vvIzopoHnorroqo0gTVBO44CB5bCB6KOd44CBQmFzaWMvRXh0ZW5kZWQgfCBgbGNzY2AgfAp8IOmBuOWei+aZguaJvuWAmemBuOaWmSB8IGBzZWFyY2hg77yM5YaN5oqK5YCZ6YG455qEIEMg57eo6Jmf55SoIGBsY3NjYCDnorroqo0gfAp8IEJPTSDmoLjlsI0gfCDmioogQk9NIOeahCBMQ1NDIOashOS9jeS4gOasoeS4n+e1piBgbGNzY2DvvIzmr5TlsI0gTVBOIOiIh+WwgeijnSB8CgojIyDntZDmnpzmgI7purznnIsKCi0gYEpMQ1BDQiBQYXJ0IENsYXNzYO+8mmBCYXNpYyBQYXJ0YCDpgJrluLjmspLmnInpoY3lpJbmj5vmlpnosrvvvJtgRXh0ZW5kZWQgUGFydGAg5pyD5pyJ5o+b5paZ6LK777yI6LK755So5LulIEpMQ1BDQiDlrpjntrLngrrmupbvvInjgIIKLSBgc2VhcmNoYCDmmK8qKuaooeeziuaQnOWwiyoq77yaCiAgLSDmjpLluo/kuI3kv53orYnmnIDluLjnlKjnmoTmlpnlnKjliY3pnaLjgIIKICAtIGBwc2V1ZG9fY29kZTogdHJ1ZWDvvIhDOTkg6ZaL6aCt77yJ5piv56S+576k5YG957eo6Jmf77yM5LiN6IO955u05o6l55W25q2j5byP5paZ6Jmf44CCCi0gYGxjc2NgIOafpeS4jeWIsOaZguWbnuWCsyBgbnVsbGDvvJrnt6jomZ/lj6/og73pjK/oqqTmiJblt7LkuIvmnrbjgIIKCiMjIOWbnuWgseaZguimgeWvq+a4healmgoKLSDkvobmupDvvJpFYXN5RURBIOezu+e1seWFg+S7tuW6q+OAggotICoq5bqr5a2Y6IiH5YO55qC85pyq5p+lKirvvIhKTENQQ0Ig5a6Y5pa5IEFQSSDlsJrmnKroqK3lrprvvInjgIIKLSDmlpnomZ/lj6rmmK/lgJnpgbjvvIzlhYPku7blrprmoYjopoHogIHpl4blnKggRzEg5om55YeG44CCCg==
+---
+name: part-lookup
+description: "electronics-agent 與 manufacturing-agent 用：從 EasyEDA Pro 官方系統元件庫查 LCSC / JLCPCB 料號（C 編號查詳情、關鍵字模糊搜尋），取得 MPN、製造商、封裝、Basic/Extended 類別、datasheet 與參數。元件選型、BOM 料號核對時使用。目前不含庫存與價格。"
+version: 0.1.0
+platforms: [linux]
+metadata:
+  hermes:
+    tags: [LCSC, JLCPCB, BOM, Parts, EasyEDA]
+---
+
+# part-lookup：LCSC / JLCPCB 料號查詢
+
+先遵守 `ai-electronics-workflow`。本 skill 只查詢元件庫，**不查庫存與價格、不下單**。
+
+## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
+
+```
+/home/alex_chiang/ai-electronics/tools/scripts/part_lookup.py lcsc <C編號> [C編號 ...]     # 最多 20 個
+/home/alex_chiang/ai-electronics/tools/scripts/part_lookup.py search "<關鍵字>" [1-10]
+```
+
+要把結果存成草稿時加 `--save <專案>/research`（electronics，寫到 `01_research/drafts/`）或 `--save <專案>/manufacturing`（manufacturing，寫到 `07_manufacturing/drafts/`）。只能用自己角色的那一個。
+
+- 不要直接呼叫 `easyeda-pro`、不要用 `execute_code`、不要改用其他網站或 API 查庫存。
+- 每次查詢約 10 秒（背景啟動 EasyEDA）。一次查多個 C 編號比逐個查快。
+
+## 怎麼用
+
+| 情境 | 用法 |
+|---|---|
+| 已知 C 編號，要確認 MPN、封裝、Basic/Extended | `lcsc` |
+| 選型時找候選料 | `search`，再把候選的 C 編號用 `lcsc` 確認 |
+| BOM 核對 | 把 BOM 的 LCSC 欄位一次丟給 `lcsc`，比對 MPN 與封裝 |
+
+## 結果怎麼看
+
+- `JLCPCB Part Class`：`Basic Part` 通常沒有額外換料費；`Extended Part` 會有換料費（費用以 JLCPCB 官網為準）。
+- `search` 是**模糊搜尋**：
+  - 排序不保證最常用的料在前面。
+  - `pseudo_code: true`（C99 開頭）是社群偽編號，不能直接當正式料號。
+- `lcsc` 查不到時回傳 `null`：編號可能錯誤或已下架。
+
+## 回報時要寫清楚
+
+- 來源：EasyEDA 系統元件庫。
+- **庫存與價格未查**（JLCPCB 官方 API 尚未設定）。
+- 料號只是候選，元件定案要老闆在 G1 批准。

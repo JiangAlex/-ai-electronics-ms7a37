@@ -1,1 +1,142 @@
-IyBJU1lTXF9NYXRoQkJveCBpbnRlcmZhY2UKCkJCb3ggKG1pbmltdW0gYm91bmRpbmcgcmVjdGFuZ2xlKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX01hdGhCQm94CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttYXhYXSguL0lTWVNfTWF0aEJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCk1heGltdW0gWCBjb29yZGluYXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4WV0oLi9JU1lTX01hdGhCQm94Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpNYXhpbXVtIFkgY29vcmRpbmF0ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pblhdKC4vSVNZU19NYXRoQkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKTWluaW11bSBYIGNvb3JkaW5hdGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5ZXSguL0lTWVNfTWF0aEJCb3gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCk1pbmltdW0gWSBjb29yZGluYXRlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1heHgKCiMgSVNZU1xfTWF0aEJCb3gubWF4WCBwcm9wZXJ0eQoKTWF4aW11bSBYIGNvb3JkaW5hdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhYOiBudW1iZXI7CmBgYAoKIyMjIG1heHkKCiMgSVNZU1xfTWF0aEJCb3gubWF4WSBwcm9wZXJ0eQoKTWF4aW11bSBZIGNvb3JkaW5hdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhZOiBudW1iZXI7CmBgYAoKIyMjIG1pbngKCiMgSVNZU1xfTWF0aEJCb3gubWluWCBwcm9wZXJ0eQoKTWluaW11bSBYIGNvb3JkaW5hdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5YOiBudW1iZXI7CmBgYAoKIyMjIG1pbnkKCiMgSVNZU1xfTWF0aEJCb3gubWluWSBwcm9wZXJ0eQoKTWluaW11bSBZIGNvb3JkaW5hdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5ZOiBudW1iZXI7CmBgYAo=
+# ISYS\_MathBBox interface
+
+BBox (minimum bounding rectangle)
+
+## Signature
+
+```typescript
+interface ISYS_MathBBox
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./ISYS_MathBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Maximum X coordinate
+
+</td></tr>
+<tr><td>
+
+[maxY](./ISYS_MathBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Maximum Y coordinate
+
+</td></tr>
+<tr><td>
+
+[minX](./ISYS_MathBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Minimum X coordinate
+
+</td></tr>
+<tr><td>
+
+[minY](./ISYS_MathBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Minimum Y coordinate
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# ISYS\_MathBBox.maxX property
+
+Maximum X coordinate
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# ISYS\_MathBBox.maxY property
+
+Maximum Y coordinate
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# ISYS\_MathBBox.minX property
+
+Minimum X coordinate
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# ISYS\_MathBBox.minY property
+
+Minimum Y coordinate
+
+## Signature
+
+```typescript
+minY: number;
+```

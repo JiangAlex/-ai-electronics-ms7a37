@@ -1,1 +1,196 @@
-IyBJUENCXF9SYXlUcmFjZXJQY2JNYXRlcmlhbENvbmZpZyBpbnRlcmZhY2UKCuWFiei/vSBQQ0Ig5p2Q6LSo6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xhc3RTb2xkZXI/XSguL0lQQ0JfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkuIrkuIDmrKHpmLvnhIrmnZDotKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXN0U3ByYXk/XSguL0lQQ0JfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkuIrkuIDmrKHllrfplYDmnZDotKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXN0U3Vic3RyYXRlP10oLi9JUENCX1JheVRyYWNlclBjYk1hdGVyaWFsQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5LiK5LiA5qyh5Z+65p2/5p2Q6LSo77yI55So5LqO5pu/5o2i77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc29sZGVyP10oLi9JUENCX1JheVRyYWNlclBjYk1hdGVyaWFsQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6Zi754SK5p2Q6LSoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ByYXk/XSguL0lQQ0JfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDllrfplYDmnZDotKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdWJzdHJhdGU/XSguL0lQQ0JfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDln7rmnb/mnZDotKgKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGFzdHNvbGRlcgoKIyBJUENCXF9SYXlUcmFjZXJQY2JNYXRlcmlhbENvbmZpZy5sYXN0U29sZGVyIHByb3BlcnR5CgrkuIrkuIDmrKHpmLvnhIrmnZDotKgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0U29sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyBsYXN0c3ByYXkKCiMgSVBDQlxfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubGFzdFNwcmF5IHByb3BlcnR5CgrkuIrkuIDmrKHllrfplYDmnZDotKgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0U3ByYXk/OiBzdHJpbmc7CmBgYAoKIyMjIGxhc3RzdWJzdHJhdGUKCiMgSVBDQlxfUmF5VHJhY2VyUGNiTWF0ZXJpYWxDb25maWcubGFzdFN1YnN0cmF0ZSBwcm9wZXJ0eQoK5LiK5LiA5qyh5Z+65p2/5p2Q6LSo77yI55So5LqO5pu/5o2i77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGFzdFN1YnN0cmF0ZT86IHN0cmluZzsKYGBgCgojIyMgc29sZGVyCgojIElQQ0JcX1JheVRyYWNlclBjYk1hdGVyaWFsQ29uZmlnLnNvbGRlciBwcm9wZXJ0eQoK6Zi754SK5p2Q6LSoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc29sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyBzcHJheQoKIyBJUENCXF9SYXlUcmFjZXJQY2JNYXRlcmlhbENvbmZpZy5zcHJheSBwcm9wZXJ0eQoK5Za36ZWA5p2Q6LSoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ByYXk/OiBzdHJpbmc7CmBgYAoKIyMjIHN1YnN0cmF0ZQoKIyBJUENCXF9SYXlUcmFjZXJQY2JNYXRlcmlhbENvbmZpZy5zdWJzdHJhdGUgcHJvcGVydHkKCuWfuuadv+adkOi0qAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1YnN0cmF0ZT86IHN0cmluZzsKYGBgCg==
+# IPCB\_RayTracerPcbMaterialConfig interface
+
+光追 PCB 材质配置
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerPcbMaterialConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[lastSolder?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 上一次阻焊材质
+
+</td></tr>
+<tr><td>
+
+[lastSpray?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 上一次喷镀材质
+
+</td></tr>
+<tr><td>
+
+[lastSubstrate?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 上一次基板材质（用于替换）
+
+</td></tr>
+<tr><td>
+
+[solder?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 阻焊材质
+
+</td></tr>
+<tr><td>
+
+[spray?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 喷镀材质
+
+</td></tr>
+<tr><td>
+
+[substrate?](./IPCB_RayTracerPcbMaterialConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 基板材质
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### lastsolder
+
+# IPCB\_RayTracerPcbMaterialConfig.lastSolder property
+
+上一次阻焊材质
+
+## Signature
+
+```typescript
+lastSolder?: string;
+```
+
+### lastspray
+
+# IPCB\_RayTracerPcbMaterialConfig.lastSpray property
+
+上一次喷镀材质
+
+## Signature
+
+```typescript
+lastSpray?: string;
+```
+
+### lastsubstrate
+
+# IPCB\_RayTracerPcbMaterialConfig.lastSubstrate property
+
+上一次基板材质（用于替换）
+
+## Signature
+
+```typescript
+lastSubstrate?: string;
+```
+
+### solder
+
+# IPCB\_RayTracerPcbMaterialConfig.solder property
+
+阻焊材质
+
+## Signature
+
+```typescript
+solder?: string;
+```
+
+### spray
+
+# IPCB\_RayTracerPcbMaterialConfig.spray property
+
+喷镀材质
+
+## Signature
+
+```typescript
+spray?: string;
+```
+
+### substrate
+
+# IPCB\_RayTracerPcbMaterialConfig.substrate property
+
+基板材质
+
+## Signature
+
+```typescript
+substrate?: string;
+```

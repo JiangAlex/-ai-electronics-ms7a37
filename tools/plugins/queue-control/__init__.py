@@ -1,1 +1,385 @@
-IiIicXVldWUtY29udHJvbDogb3duZXItb25seSBgL3FgIGNvbW1hbmQgaW4gdGhlIFBNIHByaXZhdGUgY2hhdCAoTVMtN0EzNykuCgogIC9xIHN0YXR1cyAgICAgICAgICAgICAgICAgICAgICAgICAgcXVldWVzLCBwZW5kaW5nIGFwcHJvdmFscywgb3BlbiBxdWVzdGlvbnMKICAvcSBydW4gPGlkPiBbLS1kcnktcnVuXSAgICAgICAgICAgIHN0YXJ0IGxvZ3MvcXVldWUvcmVxdWVzdHMvPGlkPi5qc29uICh3cml0dGVuIGJ5IHRoZSBQTSkKICAvcSBhcHByb3ZlICAgICAgICAgICAgICAgICAgICAgICAgIGxpc3QgcGVuZGluZyBjb21tYW5kIGFwcHJvdmFscyAvIGZsYXNoIHJlcXVlc3RzCiAgL3EgYXBwcm92ZSA8b25jZXxzZXNzaW9ufGFsd2F5c3xkZW55PiBbbl0KICAvcSBhbnN3ZXIgICAgICAgICAgICAgICAgICAgICAgICAgIHNob3cgdGhlIG9wZW4gUE0gcXVlc3Rpb25zIGFuZCB0aGUgYW5zd2VycyBzbyBmYXIKICAvcSBhbnN3ZXIgPOmhjOiZnz4gPOmBuOmghee3qOiZn3xhfGLigKZ8c2tpcHzmloflrZc+CiAgL3EgYW5zd2VyIGRvbmUgICAgICAgICAgICAgICAgICAgICBzYXZlICh1bmFuc3dlcmVkID0gc2tpcHBlZCkgYW5kIHJlc3VtZSB0aGUgcXVldWUKICAvcSBhbnN3ZXIgcmVzZXQgICAgICAgICAgICAgICAgICAgIGRyb3AgdGhlIGFuc3dlcnMgdHlwZWQgc28gZmFyCgpSdW5zIGluIHRoZSBQTSAob3JnYXJjaCkgZ2F0ZXdheSBhcyBhIGBwcmVfZ2F0ZXdheV9kaXNwYXRjaGAgaG9vaywgYmVmb3JlIHRoZSBMTE0uCk9ubHkgdGhlIG93bmVyJ3MgVGVsZWdyYW0gaWQgaW4gYSBwcml2YXRlIGNoYXQgaXMgYWNjZXB0ZWQ7IGV2ZXJ5dGhpbmcgZWxzZSBpcyBpZ25vcmVkLgpUaGUgUE0gaXRzZWxmIGNhbiB3cml0ZSByZXF1ZXN0IGZpbGVzIGJ1dCBjYW5ub3Qgc3RhcnQgcXVldWVzIChkZW55IHJ1bGUgKnJlbGF5X3F1ZXVlKik7CnN0YXJ0aW5nLCBhcHByb3ZpbmcgYW5kIGFuc3dlcmluZyBzdGF5IG93bmVyIGFjdGlvbnMuCgpRdWV1ZXMgYXJlIHN0YXJ0ZWQgd2l0aCBgc3lzdGVtZC1ydW4gLS11c2VyYCBpbiB0aGVpciBvd24gdW5pdCwgc28gYSBnYXRld2F5IHJlc3RhcnQKKEtpbGxNb2RlPW1peGVkKSBkb2VzIG5vdCBraWxsIGEgcnVubmluZyBxdWV1ZS4gVGhlIHdvcmsgaXRzZWxmIGlzIGRvbmUgYnkKdG9vbHMvc2NyaXB0cy9yZWxheV9xdWV1ZS5weSAobG9hZF9xdWV1ZSAvIHJlc29sdmVfcGVuZGluZyAvIHNhdmVfYW5zd2VycyksIHNvIHRoZQpyZXN1bHRzIGFyZSB0aGUgc2FtZSBhcyB0aGUgQ0xJIGNvbW1hbmRzLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmltcG9ydCBsb2dnaW5nCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHNobGV4CmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpsb2dnZXIgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCk9XTkVSX1RFTEVHUkFNX0lEID0gIjEwOTI5NDQ1OTMiClJPT1QgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzciKQpRVUVVRV9TQ1JJUFQgPSBST09UIC8gInRvb2xzIiAvICJzY3JpcHRzIiAvICJyZWxheV9xdWV1ZS5weSIKTUFYX1JFUExZID0gMzgwMApWSUEgPSAi6ICB6ZeG57aTIFRlbGVncmFtIC9xIgpVU0FHRSA9ICgi55So5rOV77yaXG4iCiAgICAgICAgICIvcSBzdGF0dXPjgIDkvYfliJfjgIHlvoXmibnlh4bjgIHlvoXlm57nrZRcbiIKICAgICAgICAgIi9xIHJ1biA8aWQ+IFstLWRyeS1ydW5d44CA5ZWf5YuVIFBNIOWvq+WlveeahCBsb2dzL3F1ZXVlL3JlcXVlc3RzLzxpZD4uanNvblxuIgogICAgICAgICAiL3EgYXBwcm92ZeOAgOWIl+WHuuW+heaJueWHhlxuIgogICAgICAgICAiL3EgYXBwcm92ZSA8b25jZXxzZXNzaW9ufGFsd2F5c3xkZW55PiBb57eo6JmfXVxuIgogICAgICAgICAiL3EgYW5zd2Vy44CA55yLIFBNIOeahOmhjOebruWSjOebruWJjeetlOahiFxuIgogICAgICAgICAiL3EgYW5zd2VyIDzpoYzomZ8+IDzpgbjpoIXnt6jomZ98YXxi4oCmfHNraXB85paH5a2XPlxuIgogICAgICAgICAiL3EgYW5zd2VyIGRvbmXjgIDpgIHlh7rvvIjmspLnrZTnmoTnlbbot7PpgY7vvInvvIzkvYfliJfmjqXokZfot5FcbiIKICAgICAgICAgIi9xIGFuc3dlciByZXNldOOAgOa4heaOieW3sui8uOWFpeeahOetlOahiCIpCkNIT0lDRV9aSCA9IHsib25jZSI6ICLlhYHoqLHpgJnkuIDmrKEiLCAic2Vzc2lvbiI6ICLpgJnlgIvku7vli5npg73lhYHoqLEiLCAiYWx3YXlzIjogIuawuOmBoOWFgeiosSIsICJkZW55IjogIuaLkue1lSJ9CkNMRUFOX1BBVEggPSBmIntQYXRoLmhvbWUoKX0vLmxvY2FsL2JpbjovdXNyL2xvY2FsL2JpbjovdXNyL2JpbjovYmluIgoKCmNsYXNzIF9PdXQ6CiAgICBkZWYgX19pbml0X18oc2VsZik6CiAgICAgICAgc2VsZi5saW5lczogbGlzdFtzdHJdID0gW10KCiAgICBkZWYgX19jYWxsX18oc2VsZiwgKmEsIHNlcD0iICIsIGVuZD0iXG4iLCAqKl9rKToKICAgICAgICBzZWxmLmxpbmVzLmFwcGVuZChzZXAuam9pbihzdHIoeCkgZm9yIHggaW4gYSkpCgogICAgZGVmIHRleHQoc2VsZikgLT4gc3RyOgogICAgICAgIHJldHVybiAiXG4iLmpvaW4oc2VsZi5saW5lcykuc3RyaXAoKQoKCmRlZiBfbG9hZCgpOgogICAgIiIiRnJlc2ggY29weSBvZiByZWxheV9xdWV1ZSBlYWNoIGNhbGwgKHNjcmlwdCBmaXhlcyBhcHBseSB3aXRob3V0IHJlc3RhcnQpOwogICAgaXRzIHByaW50KCkgZ29lcyBpbnRvIGEgYnVmZmVyIGluc3RlYWQgb2YgdGhlIGdhdGV3YXkncyBzdGRvdXQuIiIiCiAgICBzcGVjID0gaW1wb3J0bGliLnV0aWwuc3BlY19mcm9tX2ZpbGVfbG9jYXRpb24oInJlbGF5X3F1ZXVlX3FjdGwiLCBRVUVVRV9TQ1JJUFQpCiAgICBtb2QgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2QpCiAgICBvdXQgPSBfT3V0KCkKICAgIG1vZC5wcmludCA9IG91dAogICAgcmV0dXJuIG1vZCwgb3V0CgoKZGVmIF9hbGl2ZShwaWQpIC0+IGJvb2w6CiAgICByZXR1cm4gYm9vbChwaWQpIGFuZCBQYXRoKGYiL3Byb2Mve3BpZH0iKS5leGlzdHMoKQoKCmRlZiBfbGF1bmNoKHJxLCBxdWV1ZV9maWxlOiBzdHIsIG5hbWU6IHN0ciwgZHJ5OiBib29sKSAtPiBzdHI6CiAgICBycS5TVEFURV9ESVIubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgbG9nID0gcnEuU1RBVEVfRElSIC8gZiJ7bmFtZX0ucnVubmVyLmxvZyIKICAgIHB5ID0gc2h1dGlsLndoaWNoKCJweXRob24zIiwgcGF0aD1DTEVBTl9QQVRIKSBvciAiL3Vzci9iaW4vcHl0aG9uMyIKICAgIGFyZ3YgPSBbcHksIHN0cihRVUVVRV9TQ1JJUFQpLCAicnVuIiwgcXVldWVfZmlsZV0gKyAoWyItLWRyeS1ydW4iXSBpZiBkcnkgZWxzZSBbXSkKICAgIGlmIHNodXRpbC53aGljaCgic3lzdGVtZC1ydW4iKToKICAgICAgICB1bml0ID0gZiJtczdhMzctcXVldWUte25hbWV9LXt0aW1lLnN0cmZ0aW1lKCclbSVkJUglTSVTJyl9IgogICAgICAgIGNtZCA9IFsic3lzdGVtZC1ydW4iLCAiLS11c2VyIiwgIi0tY29sbGVjdCIsICItLXF1aWV0IiwgZiItLXVuaXQ9e3VuaXR9IiwKICAgICAgICAgICAgICAgZiItLXdvcmtpbmctZGlyZWN0b3J5PXtST09UfSIsICItcCIsIGYiU3RhbmRhcmRPdXRwdXQ9YXBwZW5kOntsb2d9IiwKICAgICAgICAgICAgICAgIi1wIiwgZiJTdGFuZGFyZEVycm9yPWFwcGVuZDp7bG9nfSIsIGYiLS1zZXRlbnY9UEFUSD17Q0xFQU5fUEFUSH0iLAogICAgICAgICAgICAgICBmIi0tc2V0ZW52PUxBTkc9e29zLmVudmlyb24uZ2V0KCdMQU5HJywgJ0MuVVRGLTgnKX0iXSArIGFyZ3YKICAgICAgICByID0gc3VicHJvY2Vzcy5ydW4oY21kLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIHRpbWVvdXQ9MzApCiAgICAgICAgaWYgci5yZXR1cm5jb2RlICE9IDA6CiAgICAgICAgICAgIHJldHVybiBmIuKdjCBzeXN0ZW1kLXJ1biDlpLHmlZfvvIhyYz17ci5yZXR1cm5jb2Rlfe+8ie+8mnsoci5zdGRlcnIgb3Igci5zdGRvdXQpLnN0cmlwKClbOjMwMF19IgogICAgICAgIHJldHVybiBmIuKWtiDkvYfliJcge25hbWV9IOW3suWVn+WLlXsn77yIZHJ5LXJ1bu+8iScgaWYgZHJ5IGVsc2UgJyd9XG51bml077yae3VuaXR9XG5sb2fvvJp7bG9nfSIKICAgIGVudiA9IHtrOiBvcy5lbnZpcm9uW2tdIGZvciBrIGluICgiSE9NRSIsICJVU0VSIiwgIkxPR05BTUUiLCAiTEFORyIsICJYREdfUlVOVElNRV9ESVIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJEQlVTX1NFU1NJT05fQlVTX0FERFJFU1MiKSBpZiBrIGluIG9zLmVudmlyb259CiAgICBlbnZbIlBBVEgiXSA9IENMRUFOX1BBVEgKICAgIHdpdGggb3Blbihsb2csICJhIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgc3VicHJvY2Vzcy5Qb3Blbihhcmd2LCBzdGRvdXQ9ZmgsIHN0ZGVycj1zdWJwcm9jZXNzLlNURE9VVCwgc3RkaW49c3VicHJvY2Vzcy5ERVZOVUxMLAogICAgICAgICAgICAgICAgICAgICAgICAgY3dkPXN0cihST09UKSwgZW52PWVudiwgc3RhcnRfbmV3X3Nlc3Npb249VHJ1ZSkKICAgIHJldHVybiBmIuKWtiDkvYfliJcge25hbWV9IOW3suWVn+WLlXsn77yIZHJ5LXJ1bu+8iScgaWYgZHJ5IGVsc2UgJyd9XG5sb2fvvJp7bG9nfSIKCgojIC0tLS0tLS0tLS0gc3RhdHVzIC0tLS0tLS0tLS0KCmRlZiBfcGVuZGluZyhycSkgLT4gbGlzdFt0dXBsZVtQYXRoLCBkaWN0XV06CiAgICBpdGVtcyA9IFtdCiAgICBmb3IgZiBpbiBzb3J0ZWQocnEuUEVORElOR19ESVIuZ2xvYigiKi5qc29uIikpIGlmIHJxLlBFTkRJTkdfRElSLmV4aXN0cygpIGVsc2UgW106CiAgICAgICAgdHJ5OgogICAgICAgICAgICBpdGVtcy5hcHBlbmQoKGYsIGpzb24ubG9hZHMoZi5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBjb250aW51ZQogICAgcmV0dXJuIGl0ZW1zCgoKZGVmIF9xdWVzdGlvbnMocnEpIC0+IGxpc3RbdHVwbGVbUGF0aCwgZGljdF1dOgogICAgaXRlbXMgPSBbXQogICAgZm9yIGYgaW4gc29ydGVkKHJxLlFVRVNUSU9OU19ESVIuZ2xvYigiKi5qc29uIikpIGlmIHJxLlFVRVNUSU9OU19ESVIuZXhpc3RzKCkgZWxzZSBbXToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZCgoZiwganNvbi5sb2FkcyhmLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgX3JlcXVlc3RzKHJxKSAtPiBsaXN0W3N0cl06CiAgICBkID0gcnEuU1RBVEVfRElSIC8gInJlcXVlc3RzIgogICAgcmV0dXJuIHNvcnRlZChmLnN0ZW0gZm9yIGYgaW4gZC5nbG9iKCIqLmpzb24iKSkgaWYgZC5leGlzdHMoKSBlbHNlIFtdCgoKZGVmIGNtZF9zdGF0dXMocnEsIG91dCkgLT4gc3RyOgogICAgcnEuY21kX3N0YXR1cyhOb25lKQogICAgcGFydHMgPSBbb3V0LnRleHQoKSBvciAi77yI5rKS5pyJ5L2H5YiX57SA6YyE77yJIl0KICAgIHBlbmQsIHFzLCByZXFzID0gX3BlbmRpbmcocnEpLCBfcXVlc3Rpb25zKHJxKSwgX3JlcXVlc3RzKHJxKQogICAgcGFydHMuYXBwZW5kKGYiXG7lvoXmibnlh4bvvJp7bGVuKHBlbmQpfSIgKyAoIuOAgOKGkiAvcSBhcHByb3ZlIiBpZiBwZW5kIGVsc2UgIiIpKQogICAgcGFydHMuYXBwZW5kKGYi5b6F5Zue562U77yae2xlbihxcyl9IOe1hCIgKyAoIuOAgOKGkiAvcSBhbnN3ZXIiIGlmIHFzIGVsc2UgIiIpKQogICAgaWYgcmVxczoKICAgICAgICBwYXJ0cy5hcHBlbmQoIlBNIOeahOS9h+WIl+iri+axgu+8miIgKyAi44CBIi5qb2luKHJlcXMpICsgIuOAgOKGkiAvcSBydW4gPGlkPiIpCiAgICByZXR1cm4gIlxuIi5qb2luKHBhcnRzKQoKCiMgLS0tLS0tLS0tLSBydW4gLS0tLS0tLS0tLQoKZGVmIGNtZF9ydW4ocnEsIGFyZ3M6IGxpc3Rbc3RyXSkgLT4gc3RyOgogICAgZHJ5ID0gIi0tZHJ5LXJ1biIgaW4gYXJncwogICAgaWRzID0gW2EgZm9yIGEgaW4gYXJncyBpZiBhICE9ICItLWRyeS1ydW4iXQogICAgaWYgbGVuKGlkcykgIT0gMToKICAgICAgICByZXFzID0gX3JlcXVlc3RzKHJxKQogICAgICAgIHJldHVybiAi55So5rOV77yaL3EgcnVuIDxpZD4gWy0tZHJ5LXJ1bl1cbuWPr+eUqO+8miIgKyAoIuOAgSIuam9pbihyZXFzKSBpZiByZXFzIGVsc2UgIu+8iGxvZ3MvcXVldWUvcmVxdWVzdHMvIOaykuacieiri+axgu+8iSIpCiAgICByaWQgPSBpZHNbMF0KICAgIGlmIG5vdCBycS5OQU1FX1JYLm1hdGNoKHJpZCk6CiAgICAgICAgcmV0dXJuICLinYwgaWQg5Y+q6IO955So6Iux5pW444CBLeOAgV8iCiAgICBwYXRoID0gcnEuU1RBVEVfRElSIC8gInJlcXVlc3RzIiAvIGYie3JpZH0uanNvbiIKICAgIGlmIG5vdCBwYXRoLmV4aXN0cygpOgogICAgICAgIHJldHVybiBmIuKdjCDmib7kuI3liLAgbG9ncy9xdWV1ZS9yZXF1ZXN0cy97cmlkfS5qc29uIgogICAgdHJ5OgogICAgICAgIHEgPSBycS5sb2FkX3F1ZXVlKHBhdGgpCiAgICBleGNlcHQgU3lzdGVtRXhpdCBhcyBlOgogICAgICAgIHJldHVybiBmIuKdjCDkvYfliJfmqpTkuI3lkIjmoLzvvJp7ZX0iCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcmV0dXJuIGYi4p2MIOS9h+WIl+aqlOiugOS4jeWIsO+8mnt0eXBlKGUpLl9fbmFtZV9ffToge2V9IgogICAgc3BhdGggPSBycS5TVEFURV9ESVIgLyBmIntxWyduYW1lJ119LnN0YXRlLmpzb24iCiAgICByYXdfcSA9IGpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBwYXJ0cyA9IChyYXdfcS5nZXQoInN0YWdlcyIpIG9yIFtdKSArIChyYXdfcS5nZXQoImJhdG9ucyIpIG9yIFtdKQogICAgaWYgbm90IGRyeSBhbmQgYW55KCJmYWtlIiBpbiB4IGZvciB4IGluIHBhcnRzKToKICAgICAgICByZXR1cm4gIuKdjCDoq4vmsYLoo6HmnIkgZmFrZSDmrITkvY3vvIjlj6rntaYgLS1kcnktcnVuIOa4rOippueUqO+8ie+8jOS4jeWVn+WLlSIKICAgIGlmIHJhd19xLmdldCgibm90aWZ5Iikgbm90IGluIChOb25lLCAibm9uZSIsIHJxLmRlZmF1bHRfbm90aWZ5KCkpOgogICAgICAgIHJldHVybiBmIuKdjCDoq4vmsYLmjIflrprkuobliKXnmoTpgJrnn6XlsI3osaHvvIh7cmF3X3EuZ2V0KCdub3RpZnknKX3vvInvvIzkuI3llZ/li5XvvJvoq4sgUE0g5ou/5o6JIG5vdGlmeSDmrITkvY0iCiAgICBpZiBzcGF0aC5leGlzdHMoKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIG9sZCA9IGpzb24ubG9hZHMoc3BhdGgucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIG9sZCA9IHt9CiAgICAgICAgaWYgb2xkLmdldCgic3RhdHVzIikgPT0gInJ1bm5pbmciIGFuZCBfYWxpdmUob2xkLmdldCgicGlkIikpOgogICAgICAgICAgICByZXR1cm4gZiLinYwg5L2H5YiXIHtxWyduYW1lJ119IOW3sue2k+WcqOi3ke+8iHBpZCB7b2xkWydwaWQnXX3vvIkiCiAgICBraW5kID0gKGYi6Zec5Y2hIHsn4oaSJy5qb2luKHNbJ2dhdGUnXSBmb3IgcyBpbiBxWydzdGFnZXMnXSl977yI5bCI5qGIIHtxWydwcm9qZWN0J11977yJIiBpZiBxLmdldCgic3RhZ2VzIikgaXMgbm90IE5vbmUKICAgICAgICAgICAgZWxzZSBmIntsZW4ocVsnYmF0b25zJ10pfSDmo5LvvJoiICsgIuOAgSIuam9pbihmIntiWydpZCddfSh7YlsncHJvZmlsZSddfSkiIGZvciBiIGluIHFbImJhdG9ucyJdKSkKICAgIHJldHVybiBmIuS9h+WIlyB7cVsnbmFtZSddfe+8mntraW5kfVxuIiArIF9sYXVuY2gocnEsIHN0cihwYXRoKSwgcVsibmFtZSJdLCBkcnkpCgoKIyAtLS0tLS0tLS0tIGFwcHJvdmUgLS0tLS0tLS0tLQoKZGVmIF9kZXNjKGk6IGludCwgcDogZGljdCkgLT4gc3RyOgogICAgd2FpdGVkID0gcnFfZHVyKHRpbWUudGltZSgpIC0gcC5nZXQoInJlcXVlc3RlZCIsIHRpbWUudGltZSgpKSkKICAgIGhlYWQgPSAi54eS6YyE55Sz6KuLIiBpZiBwLmdldCgia2luZCIpID09ICJmbGFzaCIgZWxzZSAi5oyH5Luk6ZyA6KaB5om55YeGIgogICAgY2hvaWNlcyA9IFtjIGZvciBjIGluIHAuZ2V0KCJjaG9pY2VzIikgb3IgW10gaWYgYyBpbiBDSE9JQ0VfWkhdIG9yIGxpc3QoQ0hPSUNFX1pIKQogICAgbGFiZWxzID0geyJvbmNlIjogIueHkumMhCIsICJkZW55IjogIuaLkue1lSJ9IGlmIHAuZ2V0KCJraW5kIikgPT0gImZsYXNoIiBlbHNlIENIT0lDRV9aSAogICAgcmV0dXJuIChmIiN7aX0g4pqgIHtoZWFkfeOAgHtwLmdldCgncXVldWUnLCAnJyl9IC8ge3AuZ2V0KCdiYXRvbicsICcnKX3vvIh7cC5nZXQoJ3Byb2ZpbGUnLCAnJyl977yJ5bey562JIHt3YWl0ZWR9XG4iCiAgICAgICAgICAgIGYi6Kqq5piO77yae3AuZ2V0KCdkZXNjcmlwdGlvbicpIG9yICfigJQnfVxu5oyH5Luk77yae3N0cihwLmdldCgnY29tbWFuZCcsICcnKSlbOjYwMF19XG4iCiAgICAgICAgICAgIGYi5Y+v6YG477yaIiArICLjgIAiLmpvaW4oZiJ7Y309e2xhYmVscy5nZXQoYywgYyl9IiBmb3IgYyBpbiBjaG9pY2VzKSkKCgpkZWYgcnFfZHVyKHNlYzogZmxvYXQpIC0+IHN0cjoKICAgIHNlYyA9IGludChtYXgoc2VjLCAwKSkKICAgIHJldHVybiBmIntzZWMgLy8gNjB9IOWIhiB7c2VjICUgNjB9IOenkiIgaWYgc2VjID49IDYwIGVsc2UgZiJ7c2VjfSDnp5IiCgoKZGVmIGNtZF9hcHByb3ZlKHJxLCBvdXQsIGFyZ3M6IGxpc3Rbc3RyXSkgLT4gc3RyOgogICAgaXRlbXMgPSBfcGVuZGluZyhycSkKICAgIGlmIG5vdCBpdGVtczoKICAgICAgICByZXR1cm4gIuebruWJjeaykuacieetieW+heaJueWHhueahOaMh+S7pCIKICAgIGlmIG5vdCBhcmdzOgogICAgICAgIHJldHVybiAiXG5cbiIuam9pbihfZGVzYyhpLCBwKSBmb3IgaSwgKF8sIHApIGluIGVudW1lcmF0ZShpdGVtcywgMSkpICsgXAogICAgICAgICAgICAiXG5cbuWbnuimhu+8mi9xIGFwcHJvdmUgPOmBuOmghT4gW+e3qOiZn10iCiAgICBjaG9pY2UgPSBhcmdzWzBdLmxvd2VyKCkKICAgIGlmIGNob2ljZSA9PSAiZmxhc2giOgogICAgICAgIGNob2ljZSA9ICJvbmNlIgogICAgaWYgY2hvaWNlIG5vdCBpbiBDSE9JQ0VfWkggb3IgbGVuKGFyZ3MpID4gMjoKICAgICAgICByZXR1cm4gIueUqOazle+8mi9xIGFwcHJvdmUgPG9uY2V8c2Vzc2lvbnxhbHdheXN8ZGVueT4gW+e3qOiZn10iCiAgICBpZiBsZW4oYXJncykgPT0gMjoKICAgICAgICBpZiBub3QgYXJnc1sxXS5sc3RyaXAoIiMiKS5pc2RpZ2l0KCkgb3Igbm90IDEgPD0gaW50KGFyZ3NbMV0ubHN0cmlwKCIjIikpIDw9IGxlbihpdGVtcyk6CiAgICAgICAgICAgIHJldHVybiBmIuKdjCDnt6jomZ/opoHlnKggMe+9nntsZW4oaXRlbXMpfSIKICAgICAgICBmLCBwID0gaXRlbXNbaW50KGFyZ3NbMV0ubHN0cmlwKCIjIikpIC0gMV0KICAgIGVsaWYgbGVuKGl0ZW1zKSA9PSAxOgogICAgICAgIGYsIHAgPSBpdGVtc1swXQogICAgZWxzZToKICAgICAgICByZXR1cm4gZiLmnIkge2xlbihpdGVtcyl9IOWAi+W+heaJueWHhu+8jOiri+WKoOe3qOiZn++8mi9xIGFwcHJvdmUge2Nob2ljZX0gPOe3qOiZnz7vvIgvcSBhcHByb3ZlIOeci+a4heWWru+8iSIKICAgIGFsbG93ZWQgPSBbYyBmb3IgYyBpbiBwLmdldCgiY2hvaWNlcyIpIG9yIFtdIGlmIGMgaW4gQ0hPSUNFX1pIXSBvciBsaXN0KENIT0lDRV9aSCkKICAgIGlmIGNob2ljZSBub3QgaW4gYWxsb3dlZDoKICAgICAgICByZXR1cm4gZiLinYwg6YCZ5YCL6KuL5rGC5LiN6IO96YG4IHtjaG9pY2V977yb5Y+v6YG477yaeyfjgIEnLmpvaW4oYWxsb3dlZCl9IgogICAgaWYgbm90IGYuZXhpc3RzKCk6CiAgICAgICAgcmV0dXJuICLpgJnlgIvoq4vmsYLlt7LntpPntZDmnZ/vvIjlt7Llm57opobmiJbpgL7mmYLvvIkiCiAgICByYyA9IHJxLnJlc29sdmVfcGVuZGluZyhmLCBwLCBjaG9pY2UsIGYie1ZJQX0gYXBwcm92ZSIpCiAgICB0eHQgPSBvdXQudGV4dCgpCiAgICBpZiBwLmdldCgia2luZCIpID09ICJmbGFzaCIgYW5kIGNob2ljZSA9PSAib25jZSIgYW5kIGxlbih0eHQpID4gMTUwMDoKICAgICAgICB0eHQgPSB0eHRbOjMwMF0gKyAiXG7igKZcbiIgKyB0eHRbLTEwMDA6XQogICAgcmV0dXJuICgi4pyFICIgaWYgcmMgPT0gMCBlbHNlICLinYwgIikgKyAodHh0IG9yIGYicmM9e3JjfSIpCgoKIyAtLS0tLS0tLS0tIGFuc3dlciAtLS0tLS0tLS0tCgpkZWYgX2RyYWZ0X3BhdGgocnEsIHFpOiBkaWN0KSAtPiBQYXRoOgogICAgcmV0dXJuIHJxLkFOU1dFUlNfRElSIC8gZiIue3FpWydxdWV1ZSddfV9fe3FpWydnYXRlJ119LmRyYWZ0Lmpzb24iCgoKZGVmIF9yZWFkX2RyYWZ0KHJxLCBxaTogZGljdCkgLT4gZGljdDoKICAgIHRyeToKICAgICAgICByZXR1cm4ganNvbi5sb2FkcyhfZHJhZnRfcGF0aChycSwgcWkpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIHt9CgoKZGVmIF9zaG93KHFpOiBkaWN0LCBkcmFmdDogZGljdCwgbW9yZTogaW50KSAtPiBzdHI6CiAgICBsaW5lcyA9IFtmIuS9h+WIlyB7cWlbJ3F1ZXVlJ119772c5bCI5qGIIHtxaS5nZXQoJ3Byb2plY3QnLCAnJyl9772ce3FpWydnYXRlJ119772ce2xlbihxaS5nZXQoJ3F1ZXN0aW9ucycsIFtdKSl9IOmhjCJdCiAgICBmb3IgcXEgaW4gcWkuZ2V0KCJxdWVzdGlvbnMiLCBbXSk6CiAgICAgICAgcWlkID0gcXEuZ2V0KCJpZCIsICIiKQogICAgICAgIGxpbmVzLmFwcGVuZChmIlxu44CQe3FpZH3jgJF7cXEuZ2V0KCd0ZXh0JywgJycpfSIpCiAgICAgICAgaWYgcXEuZ2V0KCJ0eXBlIikgPT0gImNob2ljZSIgYW5kIHFxLmdldCgib3B0aW9ucyIpOgogICAgICAgICAgICBzdWcgPSAocXEuZ2V0KCJzdWdnZXN0Iikgb3IgIiIpLnN0cmlwKCkubG93ZXIoKQogICAgICAgICAgICBmb3IgbiwgbyBpbiBlbnVtZXJhdGUocXFbIm9wdGlvbnMiXSwgMSk6CiAgICAgICAgICAgICAgICB0YWcgPSAi77yIUE0g5bu66K2w77yJIiBpZiBzdWcgYW5kIG8uc3RyaXAoKS5sb3dlcigpLnN0YXJ0c3dpdGgoc3VnKSBlbHNlICIiCiAgICAgICAgICAgICAgICBsaW5lcy5hcHBlbmQoZiIgIHtufS4ge299e3RhZ30iKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiICDvvIjmloflrZfpoYzvvIkiKQogICAgICAgIGEgPSBkcmFmdC5nZXQocWlkKQogICAgICAgIGxpbmVzLmFwcGVuZCgiICDnm67liY3vvJoiICsgKCLot7PpgY4iIGlmIGEgYW5kIGEuZ2V0KCJza2lwcGVkIikgZWxzZSAoYVsiYW5zd2VyIl0gaWYgYSBlbHNlICLmnKrnrZQiKSkpCiAgICBkb25lID0gc3VtKDEgZm9yIHFxIGluIHFpLmdldCgicXVlc3Rpb25zIiwgW10pIGlmIHFxLmdldCgiaWQiKSBpbiBkcmFmdCkKICAgIGxpbmVzLmFwcGVuZChmIlxu5bey562UIHtkb25lfS97bGVuKHFpLmdldCgncXVlc3Rpb25zJywgW10pKX3jgILlm57opobvvJovcSBhbnN3ZXIgPOmhjOiZnz4gPOmBuOmghee3qOiZn3xza2lwfOaWh+Wtlz7vvJvlhajpg6jnrZTlrozmnIPoh6rli5XpgIHlh7rvvIzmiJYgL3EgYW5zd2VyIGRvbmUiKQogICAgaWYgbW9yZToKICAgICAgICBsaW5lcy5hcHBlbmQoZiLvvIjlj6blpJbpgoTmnIkge21vcmV9IOe1hOmhjOebru+8jOmAmee1hOmAgeWHuuW+jOWGjemhr+ekuu+8iSIpCiAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKCmRlZiBfc3VibWl0KHJxLCBvdXQsIGY6IFBhdGgsIHFpOiBkaWN0LCBkcmFmdDogZGljdCkgLT4gc3RyOgogICAgYW5zd2VycyA9IFtkcmFmdC5nZXQocXEuZ2V0KCJpZCIpKSBvciB7ImlkIjogcXEuZ2V0KCJpZCIpLCAic2tpcHBlZCI6IFRydWV9IGZvciBxcSBpbiBxaS5nZXQoInF1ZXN0aW9ucyIsIFtdKV0KICAgIHNhdmVkID0gcnEuc2F2ZV9hbnN3ZXJzKHFpLCBhbnN3ZXJzLCBmIntWSUF9IGFuc3dlciIpCiAgICBfZHJhZnRfcGF0aChycSwgcWkpLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICBuID0gc3VtKG5vdCBhLmdldCgic2tpcHBlZCIpIGZvciBhIGluIGFuc3dlcnMpCiAgICBtc2cgPSBmIuKchSDlt7LlhLLlrZjvvJrlm57nrZQge259IOmhjOOAgei3s+mBjiB7bGVuKGFuc3dlcnMpIC0gbn0g6aGM77yIe3NhdmVkLm5hbWV977yJIgogICAgaWYgcWkuZ2V0KCJxdWV1ZV9maWxlIik6CiAgICAgICAgbXNnICs9ICJcbiIgKyBfbGF1bmNoKHJxLCBxaVsicXVldWVfZmlsZSJdLCBxaVsicXVldWUiXSwgYm9vbChxaS5nZXQoImRyeV9ydW4iKSkpCiAgICByZXR1cm4gbXNnCgoKZGVmIGNtZF9hbnN3ZXIocnEsIG91dCwgYXJnczogbGlzdFtzdHJdLCByYXc6IHN0cikgLT4gc3RyOgogICAgaXRlbXMgPSBfcXVlc3Rpb25zKHJxKQogICAgaWYgbm90IGl0ZW1zOgogICAgICAgIHJldHVybiAi55uu5YmN5rKS5pyJ562J5b6F5Zue562U55qE6aGM55uuIgogICAgZiwgcWkgPSBpdGVtc1swXQogICAgZHJhZnQgPSBfcmVhZF9kcmFmdChycSwgcWkpCiAgICBpZiBub3QgYXJnczoKICAgICAgICByZXR1cm4gX3Nob3cocWksIGRyYWZ0LCBsZW4oaXRlbXMpIC0gMSkKICAgIGlmIGFyZ3NbMF0ubG93ZXIoKSA9PSAicmVzZXQiIGFuZCBsZW4oYXJncykgPT0gMToKICAgICAgICBfZHJhZnRfcGF0aChycSwgcWkpLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICAgICAgcmV0dXJuICLlt7LmuIXmjonpgJnntYTnmoTnrZTmoYhcblxuIiArIF9zaG93KHFpLCB7fSwgbGVuKGl0ZW1zKSAtIDEpCiAgICBpZiBhcmdzWzBdLmxvd2VyKCkgPT0gImRvbmUiIGFuZCBsZW4oYXJncykgPT0gMToKICAgICAgICByZXR1cm4gX3N1Ym1pdChycSwgb3V0LCBmLCBxaSwgZHJhZnQpCiAgICBpZiBsZW4oYXJncykgPCAyOgogICAgICAgIHJldHVybiAi55So5rOV77yaL3EgYW5zd2VyIDzpoYzomZ8+IDzpgbjpoIXnt6jomZ98YXxi4oCmfHNraXB85paH5a2XPiIKICAgIHFtYXAgPSB7c3RyKHFxLmdldCgiaWQiLCAiIikpLmxvd2VyKCk6IHFxIGZvciBxcSBpbiBxaS5nZXQoInF1ZXN0aW9ucyIsIFtdKX0KICAgIHFxID0gcW1hcC5nZXQoYXJnc1swXS5sb3dlcigpKQogICAgaWYgcXEgaXMgTm9uZToKICAgICAgICByZXR1cm4gZiLinYwg5rKS5pyJ6aGM6JmfIHthcmdzWzBdfe+8m+mAmee1hOacie+8mnsn44CBJy5qb2luKHN0cih4LmdldCgnaWQnKSkgZm9yIHggaW4gcWkuZ2V0KCdxdWVzdGlvbnMnLCBbXSkpfSIKICAgIHFpZCA9IHFxLmdldCgiaWQiKQogICAgIyB2YWx1ZSA9IGV2ZXJ5dGhpbmcgYWZ0ZXIgdGhlIHF1ZXN0aW9uIGlkIGluIHRoZSBvcmlnaW5hbCB0ZXh0IChrZWVwcyBzcGFjZXMgLyBuZXdsaW5lcykKICAgIG0gPSByZS5tYXRjaChyIlxzKmFuc3dlclxzK1xTK1xzKyguKilcWiIsIHJhdywgcmUuUyB8IHJlLkkpCiAgICB2YWx1ZSA9IChtLmdyb3VwKDEpIGlmIG0gZWxzZSAiICIuam9pbihhcmdzWzE6XSkpLnN0cmlwKCkKICAgIGlmIHZhbHVlLmxvd2VyKCkgPT0gInNraXAiOgogICAgICAgIGRyYWZ0W3FpZF0gPSB7ImlkIjogcWlkLCAic2tpcHBlZCI6IFRydWV9CiAgICBlbGlmIHFxLmdldCgidHlwZSIpID09ICJjaG9pY2UiIGFuZCBxcS5nZXQoIm9wdGlvbnMiKToKICAgICAgICBvcHRzID0gcXFbIm9wdGlvbnMiXQogICAgICAgIHBpY2sgPSBOb25lCiAgICAgICAgaWYgdmFsdWUuaXNkaWdpdCgpIGFuZCAxIDw9IGludCh2YWx1ZSkgPD0gbGVuKG9wdHMpOgogICAgICAgICAgICBwaWNrID0gb3B0c1tpbnQodmFsdWUpIC0gMV0KICAgICAgICBlbHNlOgogICAgICAgICAgICBoaXRzID0gW28gZm9yIG8gaW4gb3B0cyBpZiBvLnN0cmlwKCkubG93ZXIoKS5zdGFydHN3aXRoKHZhbHVlLmxvd2VyKCkpXQogICAgICAgICAgICBwaWNrID0gaGl0c1swXSBpZiBsZW4oaGl0cykgPT0gMSBlbHNlIE5vbmUKICAgICAgICBpZiBwaWNrIGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiBmIuKdjCB7cWlkfSDmmK/pgbjmk4fpoYzvvIzoq4vlm57pgbjpoIXnt6jomZ8gMe+9nntsZW4ob3B0cyl944CB6YG46aCF6ZaL6aCt5a2X5q+N77yM5oiWIHNraXAiCiAgICAgICAgZHJhZnRbcWlkXSA9IHsiaWQiOiBxaWQsICJhbnN3ZXIiOiBwaWNrfQogICAgZWxzZToKICAgICAgICBkcmFmdFtxaWRdID0geyJpZCI6IHFpZCwgImFuc3dlciI6IHZhbHVlfQogICAgcnEuQU5TV0VSU19ESVIubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgX2RyYWZ0X3BhdGgocnEsIHFpKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZHJhZnQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpLCBlbmNvZGluZz0idXRmLTgiKQogICAgaWYgYWxsKHguZ2V0KCJpZCIpIGluIGRyYWZ0IGZvciB4IGluIHFpLmdldCgicXVlc3Rpb25zIiwgW10pKToKICAgICAgICByZXR1cm4gX3N1Ym1pdChycSwgb3V0LCBmLCBxaSwgZHJhZnQpCiAgICBsZWZ0ID0gW3N0cih4LmdldCgiaWQiKSkgZm9yIHggaW4gcWkuZ2V0KCJxdWVzdGlvbnMiLCBbXSkgaWYgeC5nZXQoImlkIikgbm90IGluIGRyYWZ0XQogICAgYSA9IGRyYWZ0W3FpZF0KICAgIHJldHVybiBmIuW3suiomOS4iyB7cWlkfe+8mnsn6Lez6YGOJyBpZiBhLmdldCgnc2tpcHBlZCcpIGVsc2UgYVsnYW5zd2VyJ119XG7pgoTmspLnrZTvvJp7J+OAgScuam9pbihsZWZ0KX0iCgoKIyAtLS0tLS0tLS0tIGRpc3BhdGNoIC0tLS0tLS0tLS0KCmRlZiBfcnVuKGFyZ3M6IGxpc3Rbc3RyXSwgcmF3OiBzdHIpIC0+IHN0cjoKICAgIHJxLCBvdXQgPSBfbG9hZCgpCiAgICBzdWIgPSBhcmdzWzBdLmxvd2VyKCkgaWYgYXJncyBlbHNlICIiCiAgICBpZiBzdWIgPT0gInN0YXR1cyI6CiAgICAgICAgcmV0dXJuIGNtZF9zdGF0dXMocnEsIG91dCkKICAgIGlmIHN1YiA9PSAicnVuIjoKICAgICAgICByZXR1cm4gY21kX3J1bihycSwgYXJnc1sxOl0pCiAgICBpZiBzdWIgPT0gImFwcHJvdmUiOgogICAgICAgIHJldHVybiBjbWRfYXBwcm92ZShycSwgb3V0LCBhcmdzWzE6XSkKICAgIGlmIHN1YiA9PSAiYW5zd2VyIjoKICAgICAgICByZXR1cm4gY21kX2Fuc3dlcihycSwgb3V0LCBhcmdzWzE6XSwgcmF3KQogICAgcmV0dXJuIFVTQUdFCgoKYXN5bmMgZGVmIF9oYW5kbGUoZ2F0ZXdheSwgZXZlbnQsIGFyZ3M6IGxpc3Rbc3RyXSwgcmF3OiBzdHIpIC0+IE5vbmU6CiAgICBzb3VyY2UgPSBldmVudC5zb3VyY2UKICAgIGxvb3AgPSBhc3luY2lvLmdldF9ydW5uaW5nX2xvb3AoKQogICAgdHJ5OgogICAgICAgIHRleHQgPSBhd2FpdCBsb29wLnJ1bl9pbl9leGVjdXRvcihOb25lLCBfcnVuLCBhcmdzLCByYXcpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgbG9nZ2VyLmV4Y2VwdGlvbigicXVldWUtY29udHJvbCBmYWlsZWQiKQogICAgICAgIHRleHQgPSBmIuKdjCDln7fooYzlpLHmlZfvvJp7dHlwZShlKS5fX25hbWVfX306IHtlfSIKICAgIGlmIGxlbih0ZXh0KSA+IE1BWF9SRVBMWToKICAgICAgICB0ZXh0ID0gdGV4dFs6TUFYX1JFUExZIC0gMjBdICsgIlxu4oCm77yI5aSq6ZW377yM5bey5oiq5pa377yJIgogICAgdHJ5OgogICAgICAgIGFkYXB0ZXIgPSBnYXRld2F5Ll9hZGFwdGVyX2Zvcl9zb3VyY2Uoc291cmNlKQogICAgICAgIG1ldGEgPSBnYXRld2F5Ll90aHJlYWRfbWV0YWRhdGFfZm9yX3NvdXJjZShzb3VyY2UpCiAgICAgICAgYXdhaXQgYWRhcHRlci5zZW5kKHNvdXJjZS5jaGF0X2lkLCB0ZXh0LCByZXBseV90bz1ldmVudC5tZXNzYWdlX2lkLCBtZXRhZGF0YT1tZXRhKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBsb2dnZXIuZXhjZXB0aW9uKCJxdWV1ZS1jb250cm9sIHJlcGx5IGZhaWxlZCIpCgoKZGVmIHFfaG9vayhldmVudCwgZ2F0ZXdheT1Ob25lLCAqKmt3YXJncyk6CiAgICB0cnk6CiAgICAgICAgaWYgbm90IGV2ZW50LmlzX2NvbW1hbmQoKSBvciBldmVudC5nZXRfY29tbWFuZCgpICE9ICJxIjoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHNvdXJjZSA9IGdldGF0dHIoZXZlbnQsICJzb3VyY2UiLCBOb25lKQogICAgcGxhdGZvcm0gPSBnZXRhdHRyKGdldGF0dHIoc291cmNlLCAicGxhdGZvcm0iLCBOb25lKSwgInZhbHVlIiwgTm9uZSkKICAgIGlmIHNvdXJjZSBpcyBOb25lIG9yIHBsYXRmb3JtICE9ICJ0ZWxlZ3JhbSIgb3IgZ2F0ZXdheSBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lCiAgICB1c2VyX2lkID0gc3RyKGdldGF0dHIoc291cmNlLCAidXNlcl9pZCIsICIiKSBvciAiIikKICAgIGlmIChnZXRhdHRyKHNvdXJjZSwgImlzX2JvdCIsIEZhbHNlKSBvciB1c2VyX2lkICE9IE9XTkVSX1RFTEVHUkFNX0lECiAgICAgICAgICAgIG9yIGdldGF0dHIoc291cmNlLCAiY2hhdF90eXBlIiwgIiIpICE9ICJkbSIgb3Igc3RyKHNvdXJjZS5jaGF0X2lkKSAhPSBPV05FUl9URUxFR1JBTV9JRCk6CiAgICAgICAgbG9nZ2VyLndhcm5pbmcoInF1ZXVlLWNvbnRyb2w6IGlnbm9yZWQgL3EgZnJvbSB1c2VyX2lkPSVzIGNoYXRfdHlwZT0lcyBpc19ib3Q9JXMiLCB1c2VyX2lkLAogICAgICAgICAgICAgICAgICAgICAgIGdldGF0dHIoc291cmNlLCAiY2hhdF90eXBlIiwgIiIpLCBnZXRhdHRyKHNvdXJjZSwgImlzX2JvdCIsIEZhbHNlKSkKICAgICAgICByZXR1cm4geyJhY3Rpb24iOiAic2tpcCIsICJyZWFzb24iOiAicXVldWUtY29udHJvbDpub3Qtb3duZXItZG0ifQogICAgcmF3ID0gZXZlbnQuZ2V0X2NvbW1hbmRfYXJncygpIG9yICIiCiAgICB0cnk6CiAgICAgICAgYXJncyA9IHNobGV4LnNwbGl0KHJhdykKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIGFyZ3MgPSByYXcuc3BsaXQoKQogICAgYXN5bmNpby5nZXRfcnVubmluZ19sb29wKCkuY3JlYXRlX3Rhc2soX2hhbmRsZShnYXRld2F5LCBldmVudCwgYXJncywgcmF3KSkKICAgIGxvZ2dlci5pbmZvKCJxdWV1ZS1jb250cm9sOiBvd25lciAvcSAlcyIsICIgIi5qb2luKGFyZ3NbOjJdKVs6NjBdKQogICAgcmV0dXJuIHsiYWN0aW9uIjogInNraXAiLCAicmVhc29uIjogInF1ZXVlLWNvbnRyb2w6aGFuZGxlZCJ9CgoKZGVmIHJlZ2lzdGVyKGN0eCk6CiAgICBjdHgucmVnaXN0ZXJfaG9vaygicHJlX2dhdGV3YXlfZGlzcGF0Y2giLCBxX2hvb2spCg==
+"""queue-control: owner-only `/q` command in the PM private chat (MS-7A37).
+
+  /q status                          queues, pending approvals, open questions
+  /q run <id> [--dry-run]            start logs/queue/requests/<id>.json (written by the PM)
+  /q approve                         list pending command approvals / flash requests
+  /q approve <once|session|always|deny> [n]
+  /q answer                          show the open PM questions and the answers so far
+  /q answer <題號> <選項編號|a|b…|skip|文字>
+  /q answer done                     save (unanswered = skipped) and resume the queue
+  /q answer reset                    drop the answers typed so far
+
+Runs in the PM (orgarch) gateway as a `pre_gateway_dispatch` hook, before the LLM.
+Only the owner's Telegram id in a private chat is accepted; everything else is ignored.
+The PM itself can write request files but cannot start queues (deny rule *relay_queue*);
+starting, approving and answering stay owner actions.
+
+Queues are started with `systemd-run --user` in their own unit, so a gateway restart
+(KillMode=mixed) does not kill a running queue. The work itself is done by
+tools/scripts/relay_queue.py (load_queue / resolve_pending / save_answers), so the
+results are the same as the CLI commands.
+"""
+from __future__ import annotations
+
+import asyncio
+import importlib.util
+import json
+import logging
+import os
+import re
+import shlex
+import shutil
+import subprocess
+import time
+from pathlib import Path
+
+logger = logging.getLogger(__name__)
+
+OWNER_TELEGRAM_ID = "1092944593"
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+QUEUE_SCRIPT = ROOT / "tools" / "scripts" / "relay_queue.py"
+MAX_REPLY = 3800
+VIA = "老闆經 Telegram /q"
+USAGE = ("用法：\n"
+         "/q status　佇列、待批准、待回答\n"
+         "/q run <id> [--dry-run]　啟動 PM 寫好的 logs/queue/requests/<id>.json\n"
+         "/q approve　列出待批准\n"
+         "/q approve <once|session|always|deny> [編號]\n"
+         "/q answer　看 PM 的題目和目前答案\n"
+         "/q answer <題號> <選項編號|a|b…|skip|文字>\n"
+         "/q answer done　送出（沒答的當跳過），佇列接著跑\n"
+         "/q answer reset　清掉已輸入的答案")
+CHOICE_ZH = {"once": "允許這一次", "session": "這個任務都允許", "always": "永遠允許", "deny": "拒絕"}
+CLEAN_PATH = f"{Path.home()}/.local/bin:/usr/local/bin:/usr/bin:/bin"
+
+
+class _Out:
+    def __init__(self):
+        self.lines: list[str] = []
+
+    def __call__(self, *a, sep=" ", end="\n", **_k):
+        self.lines.append(sep.join(str(x) for x in a))
+
+    def text(self) -> str:
+        return "\n".join(self.lines).strip()
+
+
+def _load():
+    """Fresh copy of relay_queue each call (script fixes apply without restart);
+    its print() goes into a buffer instead of the gateway's stdout."""
+    spec = importlib.util.spec_from_file_location("relay_queue_qctl", QUEUE_SCRIPT)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    out = _Out()
+    mod.print = out
+    return mod, out
+
+
+def _alive(pid) -> bool:
+    return bool(pid) and Path(f"/proc/{pid}").exists()
+
+
+def _launch(rq, queue_file: str, name: str, dry: bool) -> str:
+    rq.STATE_DIR.mkdir(parents=True, exist_ok=True)
+    log = rq.STATE_DIR / f"{name}.runner.log"
+    py = shutil.which("python3", path=CLEAN_PATH) or "/usr/bin/python3"
+    argv = [py, str(QUEUE_SCRIPT), "run", queue_file] + (["--dry-run"] if dry else [])
+    if shutil.which("systemd-run"):
+        unit = f"ms7a37-queue-{name}-{time.strftime('%m%d%H%M%S')}"
+        cmd = ["systemd-run", "--user", "--collect", "--quiet", f"--unit={unit}",
+               f"--working-directory={ROOT}", "-p", f"StandardOutput=append:{log}",
+               "-p", f"StandardError=append:{log}", f"--setenv=PATH={CLEAN_PATH}",
+               f"--setenv=LANG={os.environ.get('LANG', 'C.UTF-8')}"] + argv
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+        if r.returncode != 0:
+            return f"❌ systemd-run 失敗（rc={r.returncode}）：{(r.stderr or r.stdout).strip()[:300]}"
+        return f"▶ 佇列 {name} 已啟動{'（dry-run）' if dry else ''}\nunit：{unit}\nlog：{log}"
+    env = {k: os.environ[k] for k in ("HOME", "USER", "LOGNAME", "LANG", "XDG_RUNTIME_DIR",
+                                      "DBUS_SESSION_BUS_ADDRESS") if k in os.environ}
+    env["PATH"] = CLEAN_PATH
+    with open(log, "a", encoding="utf-8") as fh:
+        subprocess.Popen(argv, stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                         cwd=str(ROOT), env=env, start_new_session=True)
+    return f"▶ 佇列 {name} 已啟動{'（dry-run）' if dry else ''}\nlog：{log}"
+
+
+# ---------- status ----------
+
+def _pending(rq) -> list[tuple[Path, dict]]:
+    items = []
+    for f in sorted(rq.PENDING_DIR.glob("*.json")) if rq.PENDING_DIR.exists() else []:
+        try:
+            items.append((f, json.loads(f.read_text(encoding="utf-8"))))
+        except Exception:
+            continue
+    return items
+
+
+def _questions(rq) -> list[tuple[Path, dict]]:
+    items = []
+    for f in sorted(rq.QUESTIONS_DIR.glob("*.json")) if rq.QUESTIONS_DIR.exists() else []:
+        try:
+            items.append((f, json.loads(f.read_text(encoding="utf-8"))))
+        except Exception:
+            continue
+    return items
+
+
+def _requests(rq) -> list[str]:
+    d = rq.STATE_DIR / "requests"
+    return sorted(f.stem for f in d.glob("*.json")) if d.exists() else []
+
+
+def cmd_status(rq, out) -> str:
+    rq.cmd_status(None)
+    parts = [out.text() or "（沒有佇列紀錄）"]
+    pend, qs, reqs = _pending(rq), _questions(rq), _requests(rq)
+    parts.append(f"\n待批准：{len(pend)}" + ("　→ /q approve" if pend else ""))
+    parts.append(f"待回答：{len(qs)} 組" + ("　→ /q answer" if qs else ""))
+    if reqs:
+        parts.append("PM 的佇列請求：" + "、".join(reqs) + "　→ /q run <id>")
+    return "\n".join(parts)
+
+
+# ---------- run ----------
+
+def cmd_run(rq, args: list[str]) -> str:
+    dry = "--dry-run" in args
+    ids = [a for a in args if a != "--dry-run"]
+    if len(ids) != 1:
+        reqs = _requests(rq)
+        return "用法：/q run <id> [--dry-run]\n可用：" + ("、".join(reqs) if reqs else "（logs/queue/requests/ 沒有請求）")
+    rid = ids[0]
+    if not rq.NAME_RX.match(rid):
+        return "❌ id 只能用英數、-、_"
+    path = rq.STATE_DIR / "requests" / f"{rid}.json"
+    if not path.exists():
+        return f"❌ 找不到 logs/queue/requests/{rid}.json"
+    try:
+        q = rq.load_queue(path)
+    except SystemExit as e:
+        return f"❌ 佇列檔不合格：{e}"
+    except Exception as e:
+        return f"❌ 佇列檔讀不到：{type(e).__name__}: {e}"
+    spath = rq.STATE_DIR / f"{q['name']}.state.json"
+    raw_q = json.loads(path.read_text(encoding="utf-8"))
+    parts = (raw_q.get("stages") or []) + (raw_q.get("batons") or [])
+    if not dry and any("fake" in x for x in parts):
+        return "❌ 請求裡有 fake 欄位（只給 --dry-run 測試用），不啟動"
+    if raw_q.get("notify") not in (None, "none", rq.default_notify()):
+        return f"❌ 請求指定了別的通知對象（{raw_q.get('notify')}），不啟動；請 PM 拿掉 notify 欄位"
+    if spath.exists():
+        try:
+            old = json.loads(spath.read_text(encoding="utf-8"))
+        except Exception:
+            old = {}
+        if old.get("status") == "running" and _alive(old.get("pid")):
+            return f"❌ 佇列 {q['name']} 已經在跑（pid {old['pid']}）"
+    kind = (f"關卡 {'→'.join(s['gate'] for s in q['stages'])}（專案 {q['project']}）" if q.get("stages") is not None
+            else f"{len(q['batons'])} 棒：" + "、".join(f"{b['id']}({b['profile']})" for b in q["batons"]))
+    return f"佇列 {q['name']}：{kind}\n" + _launch(rq, str(path), q["name"], dry)
+
+
+# ---------- approve ----------
+
+def _desc(i: int, p: dict) -> str:
+    waited = rq_dur(time.time() - p.get("requested", time.time()))
+    head = "燒錄申請" if p.get("kind") == "flash" else "指令需要批准"
+    choices = [c for c in p.get("choices") or [] if c in CHOICE_ZH] or list(CHOICE_ZH)
+    labels = {"once": "燒錄", "deny": "拒絕"} if p.get("kind") == "flash" else CHOICE_ZH
+    return (f"#{i} ⚠ {head}　{p.get('queue', '')} / {p.get('baton', '')}（{p.get('profile', '')}）已等 {waited}\n"
+            f"說明：{p.get('description') or '—'}\n指令：{str(p.get('command', ''))[:600]}\n"
+            f"可選：" + "　".join(f"{c}={labels.get(c, c)}" for c in choices))
+
+
+def rq_dur(sec: float) -> str:
+    sec = int(max(sec, 0))
+    return f"{sec // 60} 分 {sec % 60} 秒" if sec >= 60 else f"{sec} 秒"
+
+
+def cmd_approve(rq, out, args: list[str]) -> str:
+    items = _pending(rq)
+    if not items:
+        return "目前沒有等待批准的指令"
+    if not args:
+        return "\n\n".join(_desc(i, p) for i, (_, p) in enumerate(items, 1)) + \
+            "\n\n回覆：/q approve <選項> [編號]"
+    choice = args[0].lower()
+    if choice == "flash":
+        choice = "once"
+    if choice not in CHOICE_ZH or len(args) > 2:
+        return "用法：/q approve <once|session|always|deny> [編號]"
+    if len(args) == 2:
+        if not args[1].lstrip("#").isdigit() or not 1 <= int(args[1].lstrip("#")) <= len(items):
+            return f"❌ 編號要在 1～{len(items)}"
+        f, p = items[int(args[1].lstrip("#")) - 1]
+    elif len(items) == 1:
+        f, p = items[0]
+    else:
+        return f"有 {len(items)} 個待批准，請加編號：/q approve {choice} <編號>（/q approve 看清單）"
+    allowed = [c for c in p.get("choices") or [] if c in CHOICE_ZH] or list(CHOICE_ZH)
+    if choice not in allowed:
+        return f"❌ 這個請求不能選 {choice}；可選：{'、'.join(allowed)}"
+    if not f.exists():
+        return "這個請求已經結束（已回覆或逾時）"
+    rc = rq.resolve_pending(f, p, choice, f"{VIA} approve")
+    txt = out.text()
+    if p.get("kind") == "flash" and choice == "once" and len(txt) > 1500:
+        txt = txt[:300] + "\n…\n" + txt[-1000:]
+    return ("✅ " if rc == 0 else "❌ ") + (txt or f"rc={rc}")
+
+
+# ---------- answer ----------
+
+def _draft_path(rq, qi: dict) -> Path:
+    return rq.ANSWERS_DIR / f".{qi['queue']}__{qi['gate']}.draft.json"
+
+
+def _read_draft(rq, qi: dict) -> dict:
+    try:
+        return json.loads(_draft_path(rq, qi).read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _show(qi: dict, draft: dict, more: int) -> str:
+    lines = [f"佇列 {qi['queue']}｜專案 {qi.get('project', '')}｜{qi['gate']}｜{len(qi.get('questions', []))} 題"]
+    for qq in qi.get("questions", []):
+        qid = qq.get("id", "")
+        lines.append(f"\n【{qid}】{qq.get('text', '')}")
+        if qq.get("type") == "choice" and qq.get("options"):
+            sug = (qq.get("suggest") or "").strip().lower()
+            for n, o in enumerate(qq["options"], 1):
+                tag = "（PM 建議）" if sug and o.strip().lower().startswith(sug) else ""
+                lines.append(f"  {n}. {o}{tag}")
+        else:
+            lines.append("  （文字題）")
+        a = draft.get(qid)
+        lines.append("  目前：" + ("跳過" if a and a.get("skipped") else (a["answer"] if a else "未答")))
+    done = sum(1 for qq in qi.get("questions", []) if qq.get("id") in draft)
+    lines.append(f"\n已答 {done}/{len(qi.get('questions', []))}。回覆：/q answer <題號> <選項編號|skip|文字>；全部答完會自動送出，或 /q answer done")
+    if more:
+        lines.append(f"（另外還有 {more} 組題目，這組送出後再顯示）")
+    return "\n".join(lines)
+
+
+def _submit(rq, out, f: Path, qi: dict, draft: dict) -> str:
+    answers = [draft.get(qq.get("id")) or {"id": qq.get("id"), "skipped": True} for qq in qi.get("questions", [])]
+    saved = rq.save_answers(qi, answers, f"{VIA} answer")
+    _draft_path(rq, qi).unlink(missing_ok=True)
+    n = sum(not a.get("skipped") for a in answers)
+    msg = f"✅ 已儲存：回答 {n} 題、跳過 {len(answers) - n} 題（{saved.name}）"
+    if qi.get("queue_file"):
+        msg += "\n" + _launch(rq, qi["queue_file"], qi["queue"], bool(qi.get("dry_run")))
+    return msg
+
+
+def cmd_answer(rq, out, args: list[str], raw: str) -> str:
+    items = _questions(rq)
+    if not items:
+        return "目前沒有等待回答的題目"
+    f, qi = items[0]
+    draft = _read_draft(rq, qi)
+    if not args:
+        return _show(qi, draft, len(items) - 1)
+    if args[0].lower() == "reset" and len(args) == 1:
+        _draft_path(rq, qi).unlink(missing_ok=True)
+        return "已清掉這組的答案\n\n" + _show(qi, {}, len(items) - 1)
+    if args[0].lower() == "done" and len(args) == 1:
+        return _submit(rq, out, f, qi, draft)
+    if len(args) < 2:
+        return "用法：/q answer <題號> <選項編號|a|b…|skip|文字>"
+    qmap = {str(qq.get("id", "")).lower(): qq for qq in qi.get("questions", [])}
+    qq = qmap.get(args[0].lower())
+    if qq is None:
+        return f"❌ 沒有題號 {args[0]}；這組有：{'、'.join(str(x.get('id')) for x in qi.get('questions', []))}"
+    qid = qq.get("id")
+    # value = everything after the question id in the original text (keeps spaces / newlines)
+    m = re.match(r"\s*answer\s+\S+\s+(.*)\Z", raw, re.S | re.I)
+    value = (m.group(1) if m else " ".join(args[1:])).strip()
+    if value.lower() == "skip":
+        draft[qid] = {"id": qid, "skipped": True}
+    elif qq.get("type") == "choice" and qq.get("options"):
+        opts = qq["options"]
+        pick = None
+        if value.isdigit() and 1 <= int(value) <= len(opts):
+            pick = opts[int(value) - 1]
+        else:
+            hits = [o for o in opts if o.strip().lower().startswith(value.lower())]
+            pick = hits[0] if len(hits) == 1 else None
+        if pick is None:
+            return f"❌ {qid} 是選擇題，請回選項編號 1～{len(opts)}、選項開頭字母，或 skip"
+        draft[qid] = {"id": qid, "answer": pick}
+    else:
+        draft[qid] = {"id": qid, "answer": value}
+    rq.ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
+    _draft_path(rq, qi).write_text(json.dumps(draft, ensure_ascii=False, indent=1), encoding="utf-8")
+    if all(x.get("id") in draft for x in qi.get("questions", [])):
+        return _submit(rq, out, f, qi, draft)
+    left = [str(x.get("id")) for x in qi.get("questions", []) if x.get("id") not in draft]
+    a = draft[qid]
+    return f"已記下 {qid}：{'跳過' if a.get('skipped') else a['answer']}\n還沒答：{'、'.join(left)}"
+
+
+# ---------- dispatch ----------
+
+def _run(args: list[str], raw: str) -> str:
+    rq, out = _load()
+    sub = args[0].lower() if args else ""
+    if sub == "status":
+        return cmd_status(rq, out)
+    if sub == "run":
+        return cmd_run(rq, args[1:])
+    if sub == "approve":
+        return cmd_approve(rq, out, args[1:])
+    if sub == "answer":
+        return cmd_answer(rq, out, args[1:], raw)
+    return USAGE
+
+
+async def _handle(gateway, event, args: list[str], raw: str) -> None:
+    source = event.source
+    loop = asyncio.get_running_loop()
+    try:
+        text = await loop.run_in_executor(None, _run, args, raw)
+    except Exception as e:
+        logger.exception("queue-control failed")
+        text = f"❌ 執行失敗：{type(e).__name__}: {e}"
+    if len(text) > MAX_REPLY:
+        text = text[:MAX_REPLY - 20] + "\n…（太長，已截斷）"
+    try:
+        adapter = gateway._adapter_for_source(source)
+        meta = gateway._thread_metadata_for_source(source)
+        await adapter.send(source.chat_id, text, reply_to=event.message_id, metadata=meta)
+    except Exception:
+        logger.exception("queue-control reply failed")
+
+
+def q_hook(event, gateway=None, **kwargs):
+    try:
+        if not event.is_command() or event.get_command() != "q":
+            return None
+    except Exception:
+        return None
+    source = getattr(event, "source", None)
+    platform = getattr(getattr(source, "platform", None), "value", None)
+    if source is None or platform != "telegram" or gateway is None:
+        return None
+    user_id = str(getattr(source, "user_id", "") or "")
+    if (getattr(source, "is_bot", False) or user_id != OWNER_TELEGRAM_ID
+            or getattr(source, "chat_type", "") != "dm" or str(source.chat_id) != OWNER_TELEGRAM_ID):
+        logger.warning("queue-control: ignored /q from user_id=%s chat_type=%s is_bot=%s", user_id,
+                       getattr(source, "chat_type", ""), getattr(source, "is_bot", False))
+        return {"action": "skip", "reason": "queue-control:not-owner-dm"}
+    raw = event.get_command_args() or ""
+    try:
+        args = shlex.split(raw)
+    except ValueError:
+        args = raw.split()
+    asyncio.get_running_loop().create_task(_handle(gateway, event, args, raw))
+    logger.info("queue-control: owner /q %s", " ".join(args[:2])[:60])
+    return {"action": "skip", "reason": "queue-control:handled"}
+
+
+def register(ctx):
+    ctx.register_hook("pre_gateway_dispatch", q_hook)

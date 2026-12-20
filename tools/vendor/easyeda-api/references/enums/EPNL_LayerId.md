@@ -1,1 +1,162 @@
-IyBFUE5MXF9MYXllcklkIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6Z2i5p2/5bel6Im65Zu+5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX0xheWVySWQKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFQUExZXF9BTEwKCjwvdGQ+PHRkPgoKYDk5YAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOiZmuaehOeahOWvvOWHuuWxgu+8muW9kuWFpeatpOWxgueahOWbvuWFg+mDveS8muiiq+WvvOWHuu+8iOeUqOS6jui+k+WHuuaWh+S7tuaXtui/veWKoOmineWkluWbvuWFg++8ie+8jCDkuI3mmK/jgIzlupTnlKjliLDlhajpg6jlsYLjgI3nmoTmk43kvZzor63kuYnvvIzkuZ/kuI3lr7nnlKjmiLfnu5jliLblvIDmlL4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkFTU0lTVAoKPC90ZD48dGQ+CgpgOGAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDovoXliqnnu5jlm77lsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkJPQVJECgo8L3RkPjx0ZD4KCmAzYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOadv+ahhuWxgu+8iOWkluW9oui9ruW7k++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKQk9BUkRcX0hPTEUKCjwvdGQ+PHRkPgoKYDRgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5qe95a2U5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpCT1VOREFSWQoKPC90ZD48dGQ+CgpgLTFgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu+6aG1Lei+ueeVjOWxgu+8mueUu+W4g+adkOi0qOWkluahhu+8iOadv+ahhuWklueahOadkOaWmeiMg+WbtO+8ie+8jOS4jeaYr+W3peiJuuWxgu+8jOS4jeWPguS4juWbvuWxgueahOWPr+ingeaApyAvIOmUgeWumuW3peiJuuivreS5iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKQlVOCgo8L3RkPjx0ZD4KCmA3YAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOm8k+WMheWxgu+8iOWHuOi1t+e7k+aehO+8jOWvvOWHuuaXtuiHquWKqOeUn+aIkOWkluaJqeiDjOiDtue6v++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKR0xVRVxfSE9MRQoKPC90ZD48dGQ+CgpgNWAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDog4zog7bmjJbliIflsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkxJR0hUCgo8L3RkPjx0ZD4KCmA2YAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOeBr+WFieS7v+ecn+WxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKT1BBQ0lUWQoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDpga7nm5bmjqfliLblsYLvvIjnmb3lupUgLyDpu5HlupXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClBSSU5UCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaJk+WNsOWxgu+8iFVWIOaJk+WNsOWbvuahiO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZW1hcmtzCgrpnaLmnb/lj6rmnInkuIDlpZflm7rlrprlm77lsYLvvJrmnZDotKjlpJbmoYbkuIDlsYLvvIzliqDmiZPljbDjgIHpga7nm5bjgIHmnb/moYbjgIHmp73lrZTjgIHog4zog7bjgIHnga/lhYnjgIHpvJPljIXjgIHovoXliqnlhavkuKrlt6XoibrlsYLvvIznlKjmiLfkuI3og73oh6rlt7HliqDlsYLjgIIg5pWw5YC85LiN5Y+v6YeN57yW5Y+377yb44CM5YWo6YOo5bGC44CN6YKj6aG55piv5a+85Ye65pe255So55qE6Jma5ouf5bGC77yM5LiN5a+55bqU55S75biD5LiK55qE55yf5a6e5Zu+5bGC44CC
+# EPNL\_LayerId enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板工艺图层
+
+## Signature
+
+```typescript
+enum EPNL_LayerId
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+APPLY\_ALL
+
+</td><td>
+
+`99`
+
+</td><td>
+
+**_(ALPHA)_** 虚构的导出层：归入此层的图元都会被导出（用于输出文件时追加额外图元）， 不是「应用到全部层」的操作语义，也不对用户绘制开放
+
+</td></tr>
+<tr><td>
+
+ASSIST
+
+</td><td>
+
+`8`
+
+</td><td>
+
+**_(ALPHA)_** 辅助绘图层
+
+</td></tr>
+<tr><td>
+
+BOARD
+
+</td><td>
+
+`3`
+
+</td><td>
+
+**_(ALPHA)_** 板框层（外形轮廓）
+
+</td></tr>
+<tr><td>
+
+BOARD\_HOLE
+
+</td><td>
+
+`4`
+
+</td><td>
+
+**_(ALPHA)_** 槽孔层
+
+</td></tr>
+<tr><td>
+
+BOUNDARY
+
+</td><td>
+
+`-1`
+
+</td><td>
+
+**_(ALPHA)_** 图页-边界层：画布材质外框（板框外的材料范围），不是工艺层，不参与图层的可见性 / 锁定工艺语义
+
+</td></tr>
+<tr><td>
+
+BUN
+
+</td><td>
+
+`7`
+
+</td><td>
+
+**_(ALPHA)_** 鼓包层（凸起结构，导出时自动生成外扩背胶线）
+
+</td></tr>
+<tr><td>
+
+GLUE\_HOLE
+
+</td><td>
+
+`5`
+
+</td><td>
+
+**_(ALPHA)_** 背胶挖切层
+
+</td></tr>
+<tr><td>
+
+LIGHT
+
+</td><td>
+
+`6`
+
+</td><td>
+
+**_(ALPHA)_** 灯光仿真层
+
+</td></tr>
+<tr><td>
+
+OPACITY
+
+</td><td>
+
+`2`
+
+</td><td>
+
+**_(ALPHA)_** 遮盖控制层（白底 / 黑底）
+
+</td></tr>
+<tr><td>
+
+PRINT
+
+</td><td>
+
+`1`
+
+</td><td>
+
+**_(ALPHA)_** 打印层（UV 打印图案）
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+面板只有一套固定图层：材质外框一层，加打印、遮盖、板框、槽孔、背胶、灯光、鼓包、辅助八个工艺层，用户不能自己加层。 数值不可重编号；「全部层」那项是导出时用的虚拟层，不对应画布上的真实图层。

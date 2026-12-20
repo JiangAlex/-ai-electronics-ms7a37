@@ -1,1 +1,83 @@
-Ly8gd2lyZS5qcyDigJQgc3RlcCAyIG9mIHRvb2xzL3NjcmlwdHMvc2NoX2RyYXcucHkgKEtpcm8gMjAyNi0xMi0xMSkuIERyYXcgdGhlIHdpcmVzIHRoZSByb3V0ZXIKLy8gY29tcHV0ZWQsIHRoZSBwb3dlciAvIGdyb3VuZCBzeW1ib2xzLCB0aGUgbmV0IGxhYmVscyBhbmQgdGhlIG5vLWNvbm5lY3QgbWFya3Mgb2Ygb25lIGJsb2NrLCB0aGVuCi8vIHJlYWQgdGhlIG5ldGxpc3QgYmFjayBhbmQgY2hlY2sgdGhhdCBldmVyeSBuZXQgbGFuZGVkIG9uIGV4YWN0bHkgaXRzIG93biBwaW5zLgovLyBhcmdzID0geyBwYWdlLCByZWZzOiBbLi5dLCB3aXJlczogW3sgcHRzOiBbW3gseV0sLi4uXSB9XSwgZmxhZ3M6IFt7IGtpbmQsIG5ldCwgeCwgeSwgZGlyIH1dLAovLyAgICAgICAgICBsYWJlbHM6IFt7IG5ldCwgeCwgeSB9XSwgbmM6IFsiVTQtNCJdLCBncm91cHM6IHsgbmV0OiBbIlU0LTEiLCAuLi5dIH0gfQpjb25zdCBBID0gX19DTElfXy5hcmdzOwphc3luYyBmdW5jdGlvbiBvcGVuUGFnZSh1dWlkKSB7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCA0MDsgaSsrKSB7CiAgICB0cnkgeyBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wub3BlbkRvY3VtZW50KHV1aWQpOyBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKTsgcmV0dXJuOyB9CiAgICBjYXRjaCAoZSkgeyBpZiAoaSA9PT0gMzkpIHRocm93IG5ldyBFcnJvcihgcGFnZSAke3V1aWR9IGRpZCBub3QgYmVjb21lIGFjdGl2ZTogJHtlfWApOyB9CiAgICBhd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgNTAwKSk7CiAgfQp9CmF3YWl0IG9wZW5QYWdlKEEucGFnZSk7CmZvciAoY29uc3QgdyBvZiBBLndpcmVzIHx8IFtdKSB7CiAgaWYgKCEoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVXaXJlLmNyZWF0ZSh3LnB0cy5mbGF0KCkpKSkgdGhyb3cgbmV3IEVycm9yKGB3aXJlICR7SlNPTi5zdHJpbmdpZnkody5wdHMpfSBmYWlsZWRgKTsKfQpjb25zdCBST1QgPSB7IFBvd2VyOiB7IHVwOiAwLCBsZWZ0OiA5MCwgZG93bjogMTgwLCByaWdodDogMjcwIH0sIEdyb3VuZDogeyBkb3duOiAwLCByaWdodDogOTAsIHVwOiAxODAsIGxlZnQ6IDI3MCB9IH07CmZvciAoY29uc3QgZiBvZiBBLmZsYWdzIHx8IFtdKSB7CiAgY29uc3QgZmwgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGVOZXRGbGFnKGYua2luZCwgZi5uZXQsIGYueCwgZi55LCBST1RbZi5raW5kXVtmLmRpcl0sIGZhbHNlKTsKICBjb25zdCBmaWQgPSBmbC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwogIGxldCBmcCA9IChhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGxQaW5zQnlQcmltaXRpdmVJZChmaWQpKVswXTsKICBjb25zdCBveCA9IGYueCAtIGZwLmdldFN0YXRlX1goKSwgb3kgPSBmLnkgLSBmcC5nZXRTdGF0ZV9ZKCk7CiAgaWYgKE1hdGguYWJzKG94KSA+IDAuMDEgfHwgTWF0aC5hYnMob3kpID4gMC4wMSkgewogICAgYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQubW9kaWZ5KGZpZCwgeyB4OiBmbC5nZXRTdGF0ZV9YKCkgKyBveCwgeTogZmwuZ2V0U3RhdGVfWSgpICsgb3kgfSk7CiAgICBmcCA9IChhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGxQaW5zQnlQcmltaXRpdmVJZChmaWQpKVswXTsKICB9CiAgaWYgKE1hdGguaHlwb3QoZi54IC0gZnAuZ2V0U3RhdGVfWCgpLCBmLnkgLSBmcC5nZXRTdGF0ZV9ZKCkpID4gMC4wMSkgdGhyb3cgbmV3IEVycm9yKGBmbGFnICR7Zi5uZXR9IG5vdCBvbiBpdHMgcG9pbnRgKTsKfQpmb3IgKGNvbnN0IGwgb2YgQS5sYWJlbHMgfHwgW10pIGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQXR0cmlidXRlLmNyZWF0ZU5ldExhYmVsKGwueCwgbC55LCBsLm5ldCk7CmNvbnN0IGNvbXBzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCk7CmNvbnN0IGJ5UmVmID0ge307CmZvciAoY29uc3QgYyBvZiBjb21wcykgeyBjb25zdCBkID0gYy5nZXRTdGF0ZV9EZXNpZ25hdG9yICYmIGMuZ2V0U3RhdGVfRGVzaWduYXRvcigpOyBpZiAoZCkgYnlSZWZbZF0gPSBjLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7IH0KaWYgKChBLm5jIHx8IFtdKS5sZW5ndGgpIHsKICBjb25zdCBwcm9qID0gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOwogIGNvbnN0IHNjaCA9IChhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5nZXRBbGxTY2hlbWF0aWNzSW5mbygpKS5maW5kKHMgPT4gKHMucGFnZSB8fCBbXSkuc29tZShwZyA9PiBwZy51dWlkID09PSBBLnBhZ2UpKTsKICBjb25zdCBwYWdlTmFtZSA9IHNjaC5wYWdlLmZpbmQocGcgPT4gcGcudXVpZCA9PT0gQS5wYWdlKS5uYW1lOwogIGZvciAoY29uc3QgayBvZiBBLm5jKSB7CiAgICBjb25zdCBpID0gay5sYXN0SW5kZXhPZigiLSIpLCByZWYgPSBrLnNsaWNlKDAsIGkpLCBwbiA9IGsuc2xpY2UoaSArIDEpOwogICAgY29uc3QgaWQgPSBieVJlZltyZWZdOyBpZiAoIWlkKSB0aHJvdyBuZXcgRXJyb3IoYG5jICR7a306ICR7cmVmfSBub3Qgb24gdGhlIHBhZ2VgKTsKICAgIGNvbnN0IHEgPSAoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQoaWQpKS5maW5kKHFxID0+IHFxLmdldFN0YXRlX1Bpbk51bWJlcigpID09PSBwbik7CiAgICBpZiAoIXEpIHRocm93IG5ldyBFcnJvcihgbmMgJHtrfTogbm8gc3VjaCBwaW5gKTsKICAgIGNvbnN0IHIgPSBhd2FpdCBlZGEuc2NoX1NvdXJjZVBpbi5zZXROb0Nvbm5lY3QoeyBwcm9qZWN0SWQ6IHByb2oudXVpZCwgc2NoZW1hdGljTmFtZTogc2NoLm5hbWUsIHBhZ2VOYW1lLCBwcmltaXRpdmVJZDogaWQsIHBpbklkOiBxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksIG5vQ29ubmVjdDogdHJ1ZSB9KTsKICAgIGlmICghciB8fCByLm9rID09PSBmYWxzZSkgdGhyb3cgbmV3IEVycm9yKGBuYyAke2t9OiAke0pTT04uc3RyaW5naWZ5KHIgJiYgci5lcnJvcil9YCk7CiAgfQp9Ci8vIDIwMjYtMTItMTI6IGNhbnZhcyAvIG5ldGxpc3QgY29uc2lzdGVuY3kgYmFycmllciAoU0NIX0RvY3VtZW50LndhaXRGb3JBbGxEb2NzQ29uc2lzdGVudCwgRURBCi8vIHY0LjEuMTE4KykuIE9sZGVyIGNsaWVudHMgKDQuMS4xMTcpIGZhbGwgYmFjayB0byB3YWl0aW5nIGFuZCByZXRyeWluZy4KYXN5bmMgZnVuY3Rpb24gc2V0dGxlKCkgewogIGlmICh0eXBlb2YgZWRhLnNjaF9Eb2N1bWVudC53YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnQgIT09ICJmdW5jdGlvbiIpIHsgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsgcmV0dXJuICJ1bmF2YWlsYWJsZSI7IH0KICBjb25zdCByID0gYXdhaXQgZWRhLnNjaF9Eb2N1bWVudC53YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnQoeyB0aW1lb3V0TXM6IDYwMDAwIH0pOwogIGlmIChyICYmIHIub2spIHJldHVybiAib2siOwogIHJldHVybiByICYmIHIudGltZW91dCA/IGB0aW1lb3V0ICR7SlNPTi5zdHJpbmdpZnkoci5kZXRhaWxzIHx8IHt9KS5zbGljZSgwLCAzMDApfWAgOiAibm90LWFjdGl2ZSI7Cn0KY29uc3QgcmVmcyA9IG5ldyBTZXQoQS5yZWZzIHx8IFtdKTsKbGV0IHJlc3VsdCA9IHt9LCBwcm9ibGVtcyA9IFtdLCBjb25zaXN0ZW50ID0gbnVsbDsKZm9yIChsZXQgaSA9IDA7IGkgPCA1OyBpKyspIHsKICBpZiAoaSA9PT0gMCkgY29uc2lzdGVudCA9IGF3YWl0IHNldHRsZSgpOyBlbHNlIGF3YWl0IG5ldyBQcm9taXNlKHJlcyA9PiBzZXRUaW1lb3V0KHJlcywgMjAwMCkpOwogIGNvbnN0IG4gPSBKU09OLnBhcnNlKGF3YWl0IGVkYS5zY2hfTmV0bGlzdC5nZXROZXRsaXN0KCkpOwogIHJlc3VsdCA9IHt9OwogIGZvciAoY29uc3QgYyBvZiBPYmplY3QudmFsdWVzKG4uY29tcG9uZW50cyB8fCB7fSkpIHsKICAgIGNvbnN0IGQgPSBjLnByb3BzICYmIGMucHJvcHMuRGVzaWduYXRvcjsKICAgIGlmIChyZWZzLmhhcyhkKSkgZm9yIChjb25zdCBbcGluLCB2XSBvZiBPYmplY3QuZW50cmllcyhjLnBpbkluZm9NYXAgfHwge30pKSByZXN1bHRbYCR7ZH0tJHtwaW59YF0gPSB2Lm5ldDsKICB9CiAgcHJvYmxlbXMgPSBbXTsKICBjb25zdCBvd25lciA9IHt9OwogIGZvciAoY29uc3QgW2csIHBpbnNdIG9mIE9iamVjdC5lbnRyaWVzKEEuZ3JvdXBzIHx8IHt9KSkgewogICAgY29uc3QgbmV0cyA9IFsuLi5uZXcgU2V0KHBpbnMubWFwKGsgPT4gcmVzdWx0W2tdKSldOwogICAgaWYgKG5ldHMubGVuZ3RoICE9PSAxIHx8ICFuZXRzWzBdKSBwcm9ibGVtcy5wdXNoKGAke2d9IOaykuacieaOpeaIkOWQjOS4gOainee2sui3r++8miR7cGlucy5tYXAoayA9PiBgJHtrfT0ke3Jlc3VsdFtrXX1gKS5qb2luKCIsICIpfWApOwogICAgZm9yIChjb25zdCBubiBvZiBuZXRzKSB7IGlmIChubiAmJiBvd25lcltubl0gJiYgb3duZXJbbm5dICE9PSBnKSBwcm9ibGVtcy5wdXNoKGDnn63ot6/vvJoke293bmVyW25uXX0g6IiHICR7Z30g6YO95ZyoICR7bm59YCk7IGlmIChubikgb3duZXJbbm5dID0gZzsgfQogIH0KICBpZiAoIXByb2JsZW1zLmxlbmd0aCB8fCBjb25zaXN0ZW50ID09PSAib2siKSBicmVhazsgICAvLyB3aXRoIHRoZSBiYXJyaWVyIG9uZSByZWFkIGlzIGF1dGhvcml0YXRpdmUKfQphd2FpdCBlZGEuc2NoX0RvY3VtZW50LnNhdmUoKTsKLy8gMjAyNi0xMi0xMjogd2FpdCB1bnRpbCB0aGUgY2hhbmdlIGlzIG9uIGRpc2sgKFNDSF9Tb3VyY2VEb2N1bWVudC53YWl0Rm9yUGVyc2lzdFJlYWR5LCB2NC4xLjEwNispCi8vIGJlZm9yZSBhbnlvbmUgY2xvc2VzIHRoZSBzZXNzaW9uIG9yIGhhbmRzIHRoZSBwcm9qZWN0IHRvIGFub3RoZXIgYWdlbnQKbGV0IHBlcnNpc3QgPSBudWxsOwp0cnkgewogIGNvbnN0IHByb2plY3RJZCA9IChhd2FpdCBlZGEuZG10X1Byb2plY3QuZ2V0Q3VycmVudFByb2plY3RJbmZvKCkpLnV1aWQ7CiAgY29uc3QgciA9IGF3YWl0IGVkYS5zY2hfU291cmNlRG9jdW1lbnQud2FpdEZvclBlcnNpc3RSZWFkeSh7IHByb2plY3RJZCwgdGltZW91dE1zOiAzMDAwMCB9KTsKICBwZXJzaXN0ID0gciAmJiByLm9rID8gIm9rIiA6IGAke3IgJiYgci5lcnJvciAmJiByLmVycm9yLmNvZGV9OiAke3IgJiYgci5lcnJvciAmJiByLmVycm9yLm1lc3NhZ2V9YDsKfSBjYXRjaCAoZSkgeyBwZXJzaXN0ID0gYHVuYXZhaWxhYmxlOiAke2V9YDsgfQpyZXR1cm4geyBuZXRsaXN0OiByZXN1bHQsIHByb2JsZW1zLCBwZXJzaXN0LCBjb25zaXN0ZW50IH07Cg==
+// wire.js — step 2 of tools/scripts/sch_draw.py (Kiro 2026-12-11). Draw the wires the router
+// computed, the power / ground symbols, the net labels and the no-connect marks of one block, then
+// read the netlist back and check that every net landed on exactly its own pins.
+// args = { page, refs: [..], wires: [{ pts: [[x,y],...] }], flags: [{ kind, net, x, y, dir }],
+//          labels: [{ net, x, y }], nc: ["U4-4"], groups: { net: ["U4-1", ...] } }
+const A = __CLI__.args;
+async function openPage(uuid) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(uuid); await eda.sch_PrimitiveComponent.getAll(); return; }
+    catch (e) { if (i === 39) throw new Error(`page ${uuid} did not become active: ${e}`); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+await openPage(A.page);
+for (const w of A.wires || []) {
+  if (!(await eda.sch_PrimitiveWire.create(w.pts.flat()))) throw new Error(`wire ${JSON.stringify(w.pts)} failed`);
+}
+const ROT = { Power: { up: 0, left: 90, down: 180, right: 270 }, Ground: { down: 0, right: 90, up: 180, left: 270 } };
+for (const f of A.flags || []) {
+  const fl = await eda.sch_PrimitiveComponent.createNetFlag(f.kind, f.net, f.x, f.y, ROT[f.kind][f.dir], false);
+  const fid = fl.getState_PrimitiveId();
+  let fp = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(fid))[0];
+  const ox = f.x - fp.getState_X(), oy = f.y - fp.getState_Y();
+  if (Math.abs(ox) > 0.01 || Math.abs(oy) > 0.01) {
+    await eda.sch_PrimitiveComponent.modify(fid, { x: fl.getState_X() + ox, y: fl.getState_Y() + oy });
+    fp = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(fid))[0];
+  }
+  if (Math.hypot(f.x - fp.getState_X(), f.y - fp.getState_Y()) > 0.01) throw new Error(`flag ${f.net} not on its point`);
+}
+for (const l of A.labels || []) await eda.sch_PrimitiveAttribute.createNetLabel(l.x, l.y, l.net);
+const comps = await eda.sch_PrimitiveComponent.getAll();
+const byRef = {};
+for (const c of comps) { const d = c.getState_Designator && c.getState_Designator(); if (d) byRef[d] = c.getState_PrimitiveId(); }
+if ((A.nc || []).length) {
+  const proj = await eda.dmt_Project.getCurrentProjectInfo();
+  const sch = (await eda.dmt_Schematic.getAllSchematicsInfo()).find(s => (s.page || []).some(pg => pg.uuid === A.page));
+  const pageName = sch.page.find(pg => pg.uuid === A.page).name;
+  for (const k of A.nc) {
+    const i = k.lastIndexOf("-"), ref = k.slice(0, i), pn = k.slice(i + 1);
+    const id = byRef[ref]; if (!id) throw new Error(`nc ${k}: ${ref} not on the page`);
+    const q = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(id)).find(qq => qq.getState_PinNumber() === pn);
+    if (!q) throw new Error(`nc ${k}: no such pin`);
+    const r = await eda.sch_SourcePin.setNoConnect({ projectId: proj.uuid, schematicName: sch.name, pageName, primitiveId: id, pinId: q.getState_PrimitiveId(), noConnect: true });
+    if (!r || r.ok === false) throw new Error(`nc ${k}: ${JSON.stringify(r && r.error)}`);
+  }
+}
+// 2026-12-12: canvas / netlist consistency barrier (SCH_Document.waitForAllDocsConsistent, EDA
+// v4.1.118+). Older clients (4.1.117) fall back to waiting and retrying.
+async function settle() {
+  if (typeof eda.sch_Document.waitForAllDocsConsistent !== "function") { await new Promise(r => setTimeout(r, 1500)); return "unavailable"; }
+  const r = await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
+  if (r && r.ok) return "ok";
+  return r && r.timeout ? `timeout ${JSON.stringify(r.details || {}).slice(0, 300)}` : "not-active";
+}
+const refs = new Set(A.refs || []);
+let result = {}, problems = [], consistent = null;
+for (let i = 0; i < 5; i++) {
+  if (i === 0) consistent = await settle(); else await new Promise(res => setTimeout(res, 2000));
+  const n = JSON.parse(await eda.sch_Netlist.getNetlist());
+  result = {};
+  for (const c of Object.values(n.components || {})) {
+    const d = c.props && c.props.Designator;
+    if (refs.has(d)) for (const [pin, v] of Object.entries(c.pinInfoMap || {})) result[`${d}-${pin}`] = v.net;
+  }
+  problems = [];
+  const owner = {};
+  for (const [g, pins] of Object.entries(A.groups || {})) {
+    const nets = [...new Set(pins.map(k => result[k]))];
+    if (nets.length !== 1 || !nets[0]) problems.push(`${g} 沒有接成同一條網路：${pins.map(k => `${k}=${result[k]}`).join(", ")}`);
+    for (const nn of nets) { if (nn && owner[nn] && owner[nn] !== g) problems.push(`短路：${owner[nn]} 與 ${g} 都在 ${nn}`); if (nn) owner[nn] = g; }
+  }
+  if (!problems.length || consistent === "ok") break;   // with the barrier one read is authoritative
+}
+await eda.sch_Document.save();
+// 2026-12-12: wait until the change is on disk (SCH_SourceDocument.waitForPersistReady, v4.1.106+)
+// before anyone closes the session or hands the project to another agent
+let persist = null;
+try {
+  const projectId = (await eda.dmt_Project.getCurrentProjectInfo()).uuid;
+  const r = await eda.sch_SourceDocument.waitForPersistReady({ projectId, timeoutMs: 30000 });
+  persist = r && r.ok ? "ok" : `${r && r.error && r.error.code}: ${r && r.error && r.error.message}`;
+} catch (e) { persist = `unavailable: ${e}`; }
+return { netlist: result, problems, persist, consistent };

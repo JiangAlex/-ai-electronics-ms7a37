@@ -1,1 +1,131 @@
-IiIiTWFrZSB0aGUgQWdlbnQgcGFuZWwgcmVhZGFibGUgYXQgYSBnbGFuY2UuCgpUaGUgb3duZXIgYXNrZWQ6ICJBZ2VudCDni4DmhYvpnaLmnb/vvJropoHkuIDnnLzlsLHmmI7nmb0gc3RhdHVzIi4KClVudGlsIG5vdyB0aGUgc3VtbWFyeSByb3cgY2FycmllZCBvbmx5IHRoZSByb2xlLCB0aGUgcHJvZmlsZSBwbGF0ZSBhbmQgYQpzdGF0dXMgY2hpcDsgZXZlcnl0aGluZyB0aGF0IHNheXMgV0hBVCB0aGUgYWdlbnQgaXMgYWN0dWFsbHkgZG9pbmcgKHRoZQpjdXJyZW50IHRhc2ssIGhvdyBsb25nIGl0IGhhcyBiZWVuIHJ1bm5pbmcsIHRoZSBsYXN0IHRvb2wpIHdhcyBoaWRkZW4KYmVoaW5kIGEgY2xpY2suCgpUaGUgZmlyc3QgbGF5ZXIgbm93IGNhcnJpZXMsIHdpdGhvdXQgYW55IGNsaWNrOgogICAgTEVEIHwgcm9sZSB8IHByb2ZpbGUgfCBzdGF0dXMgd29yZCB8IGN1cnJlbnQgdGFzayB8IGVsYXBzZWQgdGltZQoKYW5kIHRoZSBkZXRhaWxzICh0b29sIGNhbGxzLCBsYXN0IGFjdGlvbiwgZ2F0ZXdheSkgc3RheSBpbiB0aGUgZXhwYW5kYWJsZQpwYXJ0LgoKQWxzbzogdGhlIG92ZXJhbGwgc3RhdGUgZ2V0cyBhIHBsYWluIHNlbnRlbmNlIGluc3RlYWQgb2YgIkFnZW50IHN0YXR1c++8miIKc28gdGhlIHRvcCBsaW5lIHJlYWRzIGFzIGEgY29uY2x1c2lvbiwgbm90IGEgbGFiZWwuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCldFQiA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0L3dlYl9ndWlfbXM3YTM3LnB5IikKd2ViID0gV0VCLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gQ1NTCk9MRF9DU1MgPSAiIiIuYWdlbnQgLmFzdGF0ZXttYXJnaW4tbGVmdDphdXRvO2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjhweH0iIiIKCk5FV19DU1MgPSAiIiIuYWdlbnQgLmFzdGF0ZXttYXJnaW4tbGVmdDphdXRvO2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjhweH0KLyogdGhlIGZpcnN0IGxheWVyIGhhcyB0byBhbnN3ZXIgIndoYXQgaXMgaXQgZG9pbmciIHdpdGhvdXQgYSBjbGljayAqLwouYWdlbnQgLmF0YXNre2ZvbnQtd2VpZ2h0OjUwMDtjb2xvcjp2YXIoLS10ZXh0KTttYXgtd2lkdGg6NDZjaDtvdmVyZmxvdzpoaWRkZW47CnRleHQtb3ZlcmZsb3c6ZWxsaXBzaXM7d2hpdGUtc3BhY2U6bm93cmFwfQouYWdlbnQgLmF0YXNrLmVtcHR5e2NvbG9yOnZhcigtLW11dGVkKTtmb250LXdlaWdodDo0MDB9Ci5hZ2VudCAuYXRpbWV7Zm9udC12YXJpYW50LW51bWVyaWM6dGFidWxhci1udW1zO2NvbG9yOnZhcigtLW11dGVkKTtmb250LXNpemU6dmFyKC0tdC14cyk7CndoaXRlLXNwYWNlOm5vd3JhcH0KLmFnZW50IC5hc3RhdGUgLnN0e2ZvbnQtc2l6ZTp2YXIoLS10LXNtKX0KLmFnZW50IC5hbGVhZHtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMHB4O21pbi13aWR0aDowO2ZsZXg6MX0KLmFnZW50IC5hbGVhZCAuYXJvbGV7ZmxleDowIDAgYXV0b30iIiIKCmFzc2VydCB3ZWIuY291bnQoT0xEX0NTUykgPT0gMSwgZiJjc3MgYW5jaG9yIGNvdW50PXt3ZWIuY291bnQoT0xEX0NTUyl9Igp3ZWIgPSB3ZWIucmVwbGFjZShPTERfQ1NTLCBORVdfQ1NTKQpwcmludCgib2s6IGNzcyIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBKUwpPTERfSlMgPSAiIiIgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrYS5tYXAoKHgsaSk9PnsKICBjb25zdCBzPXguc2Vzc2lvbnx8e307Y29uc3QgdGFzaz14Lmxhc3RfaW5ib3VuZHx8cy50aXRsZXx8IiI7CiAgY29uc3QgY2FsbHM9cy50b29sX2NhbGxzIT1udWxsP2DntK/oqIggJHtzLnRvb2xfY2FsbHN9JHt4Lm1heF90dXJucz9g44CA5q+P6Lyq5LiK6ZmQICR7eC5tYXhfdHVybnN9YDoiIn1gOiLnhKEiOwogIGNvbnN0IGxhc3Q9cy5sYXN0X3Rvb2w/YCR7ZXNjKHMubGFzdF90b29sKX0gPHNwYW4gY2xhc3M9InNtYWxsIj4ke3RtKHMubGFzdF90b29sX2F0KX08L3NwYW4+YDoi54ShIjsKICBjb25zdCBndz1gJHtlc2MoeC5nYXRld2F5KX0ke3guY2xpLmxlbmd0aD9g44CAQ0xJICR7eC5jbGkubGVuZ3RofSDlgItgOiIifWA7CiAgY29uc3QgcHJvYj14Lmxhc3RfcHJvYmxlbT9gPGRpdiBjbGFzcz0ic21hbGwiPiR7c3QoInByb2JsZW0iKX0gJHtlc2MoeC5sYXN0X3Byb2JsZW0udGV4dCl9IDxzcGFuIGNsYXNzPSJzbWFsbCI+JHt0bSh4Lmxhc3RfcHJvYmxlbS5hdCl9PC9zcGFuPjwvZGl2PmA6IiI7CiAgY29uc3QgZmxhZ3M9KHguZmxhZ3N8fFtdKS5tYXAoZj0+YDxkaXYgY2xhc3M9InNtYWxsIj4ke2VzYyhmKX08L2Rpdj5gKS5qb2luKCIiKTsKICByZXR1cm4gYDxkZXRhaWxzIGNsYXNzPSJhZ2VudCIgaWQ9ImFnZW50LSR7aX0iPgogIDxzdW1tYXJ5PjxzcGFuIGNsYXNzPSJhcm9sZSI+JHtsZWQoeC5zdGF0ZSl9PHNwYW4+JHtlc2MoeC5yb2xlKX08L3NwYW4+CiAgICA8c3BhbiBjbGFzcz0ibmFtZXBsYXRlIj4ke2VzYyh4LnByb2ZpbGUpfTwvc3Bhbj48L3NwYW4+CiAgIDxzcGFuIGNsYXNzPSJhc3RhdGUiPiR7c3QoeC5zdGF0ZSl9PHNwYW4gY2xhc3M9InNtYWxsIj4ke2VzYyh4Lm5vdGUpfTwvc3Bhbj48L3NwYW4+PC9zdW1tYXJ5PgogIDxkaXYgY2xhc3M9ImFkZXRhaWwiPgogICAke2ZsYWdzfSR7cHJvYn0KICAgPGRsPgogICAgPGR0PuebruWJjeS7u+WLmTwvZHQ+PGRkPiR7ZXNjKHRhc2spfHwi54ShIn0ke3Muc291cmNlfHxzLmFjdGl2aXR5P2AgPHNwYW4gY2xhc3M9InNtYWxsIj4ke2VzYyhzLnNvdXJjZXx8IiIpfSAke2VzYyhzLmFjdGl2aXR5fHwiIil9PC9zcGFuPmA6IiJ9PC9kZD4KICAgIDxkdD7lt6Xlhbflkbzlj6s8L2R0PjxkZD4ke2NhbGxzfTwvZGQ+CiAgICA8ZHQ+5pyA5b6M5YuV5L2cPC9kdD48ZGQ+JHtsYXN0fTwvZGQ+CiAgICA8ZHQ+Z2F0ZXdheTwvZHQ+PGRkPiR7Z3d9PC9kZD4KICAgPC9kbD4KICA8L2Rpdj48L2RldGFpbHM+YH0pLmpvaW4oIiIpOwp9IiIiCgpORVdfSlMgPSAiIiIgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrYS5tYXAoKHgsaSk9PnsKICBjb25zdCBzPXguc2Vzc2lvbnx8e307CiAgY29uc3QgZnVsbD14Lmxhc3RfaW5ib3VuZHx8cy50aXRsZXx8IiI7CiAgLy8gd2hhdCBpdCBpcyBkb2luZywgcmVhZGFibGUgYXQgYSBnbGFuY2UKICBjb25zdCBkb2luZz0oeC5zdGF0ZT09PSJydW5uaW5nIiYmeC5sYXN0X2luYm91bmQpP3gubGFzdF9pbmJvdW5kCiAgICAgICAgICAgICAgOihzLnNvdXJjZT09PSJhcGlfc2VydmVyIj8ocy5hY3Rpdml0eXx8cy50aXRsZXx8IiIpCiAgICAgICAgICAgICAgOihzLnRpdGxlfHwiIikpOwogIGNvbnN0IHRhc2s9ZG9pbmd8fCIiOwogIGNvbnN0IGNhbGxzPXMudG9vbF9jYWxscyE9bnVsbD9g57Sv6KiIICR7cy50b29sX2NhbGxzfSR7eC5tYXhfdHVybnM/YOOAgOavj+i8quS4iumZkCAke3gubWF4X3R1cm5zfWA6IiJ9YDoi54ShIjsKICBjb25zdCBsYXN0PXMubGFzdF90b29sP2Ake2VzYyhzLmxhc3RfdG9vbCl9IDxzcGFuIGNsYXNzPSJzbWFsbCI+JHt0bShzLmxhc3RfdG9vbF9hdCl9PC9zcGFuPmA6IueEoSI7CiAgY29uc3QgZ3c9YCR7ZXNjKHguZ2F0ZXdheSl9JHt4LmNsaS5sZW5ndGg/YOOAgENMSSAke3guY2xpLmxlbmd0aH0g5YCLYDoiIn1gOwogIGNvbnN0IHByb2I9eC5sYXN0X3Byb2JsZW0/YDxkaXYgY2xhc3M9InNtYWxsIj4ke3N0KCJwcm9ibGVtIil9ICR7ZXNjKHgubGFzdF9wcm9ibGVtLnRleHQpfSA8c3BhbiBjbGFzcz0ic21hbGwiPiR7dG0oeC5sYXN0X3Byb2JsZW0uYXQpfTwvc3Bhbj48L2Rpdj5gOiIiOwogIGNvbnN0IGZsYWdzPSh4LmZsYWdzfHxbXSkubWFwKGY9PmA8ZGl2IGNsYXNzPSJzbWFsbCI+JHtlc2MoZil9PC9kaXY+YCkuam9pbigiIik7CiAgLy8gdGhlIGZpcnN0IGxheWVyIHNheXMgd2hhdCBpcyBoYXBwZW5pbmc7IHRoZSBkZXRhaWwgYmxvY2sga2VlcHMgdGhlIHJlc3QKICBjb25zdCBicmllZj14LnN0YXRlPT09InJ1bm5pbmciPyh0YXNrfHwi6JmV55CG5LitIikKICAgICAgICAgICAgICA6eC5zdGF0ZT09PSJ3YWl0aW5nIj8i562J5L2g5om55YeGIgogICAgICAgICAgICAgIDp4LnN0YXRlPT09ImFuc3dlciI/IuetieS9oOWbnuetlCIKICAgICAgICAgICAgICA6eC5zdGF0ZT09PSJvd25lciI/IuetieS9oOiZleeQhiIKICAgICAgICAgICAgICA6eC5zdGF0ZT09PSJzdHVjayI/IueWkeS8vOWNoeS9jyIKICAgICAgICAgICAgICA6eC5zdGF0ZT09PSJvZmZsaW5lIj8iZ2F0ZXdheSDmnKrlm57mh4kiCiAgICAgICAgICAgICAgOnguc3RhdGU9PT0icHJvYmxlbSI/IuaciemMr+iqpCIKICAgICAgICAgICAgICA6IuaykuaciemAsuihjOS4reeahOW3peS9nCI7CiAgY29uc3QgYWdlPXguYWN0aXZpdHlfYWdlIT1udWxsP2R1clNob3J0KHguYWN0aXZpdHlfYWdlKToiIjsKICByZXR1cm4gYDxkZXRhaWxzIGNsYXNzPSJhZ2VudCIgaWQ9ImFnZW50LSR7aX0iPgogIDxzdW1tYXJ5PjxzcGFuIGNsYXNzPSJhbGVhZCI+PHNwYW4gY2xhc3M9ImFyb2xlIj4ke2xlZCh4LnN0YXRlKX08c3Bhbj4ke2VzYyh4LnJvbGUpfTwvc3Bhbj4KICAgIDxzcGFuIGNsYXNzPSJuYW1lcGxhdGUiPiR7ZXNjKHgucHJvZmlsZSl9PC9zcGFuPjwvc3Bhbj4KICAgPHNwYW4gY2xhc3M9ImF0YXNrJHt0YXNrPyIiOiIgZW1wdHkifSIgdGl0bGU9IiR7ZXNjKGZ1bGx8fHRhc2spfSI+JHtlc2MoYnJpZWYpfTwvc3Bhbj48L3NwYW4+CiAgIDxzcGFuIGNsYXNzPSJhc3RhdGUiPiR7c3QoeC5zdGF0ZSl9JHthZ2U/YDxzcGFuIGNsYXNzPSJhdGltZSI+JHtlc2MoYWdlKX08L3NwYW4+YDoiIn08L3NwYW4+PC9zdW1tYXJ5PgogIDxkaXYgY2xhc3M9ImFkZXRhaWwiPgogICAke2ZsYWdzfSR7cHJvYn0KICAgPGRsPgogICAgPGR0PuebruWJjeS7u+WLmTwvZHQ+PGRkPiR7ZXNjKGZ1bGwpfHwi54ShIn0ke3Muc291cmNlfHxzLmFjdGl2aXR5P2AgPHNwYW4gY2xhc3M9InNtYWxsIj4ke2VzYyhzLnNvdXJjZXx8IiIpfSAke2VzYyhzLmFjdGl2aXR5fHwiIil9PC9zcGFuPmA6IiJ9PC9kZD4KICAgIDxkdD7lt6Xlhbflkbzlj6s8L2R0PjxkZD4ke2NhbGxzfTwvZGQ+CiAgICA8ZHQ+5pyA5b6M5YuV5L2cPC9kdD48ZGQ+JHtsYXN0fTwvZGQ+CiAgICA8ZHQ+Z2F0ZXdheTwvZHQ+PGRkPiR7Z3d9PC9kZD4KICAgPC9kbD4KICA8L2Rpdj48L2RldGFpbHM+YH0pLmpvaW4oIiIpOwp9IiIiCgphc3NlcnQgd2ViLmNvdW50KE9MRF9KUykgPT0gMSwgZiJqcyBhbmNob3IgY291bnQ9e3dlYi5jb3VudChPTERfSlMpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0pTLCBORVdfSlMpCnByaW50KCJvazoganMiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gdGhlIGVsYXBzZWQgaGVscGVyCk9MRF9UTSA9ICIiImNvbnN0IHRtPXQ9PnQ/bmV3IERhdGUodCoxMDAwKS50b0xvY2FsZVN0cmluZygiemgtVFciLHtob3VyMTI6ZmFsc2UsbW9udGg6IjItZGlnaXQiLGRheToiMi1kaWdpdCIsaG91cjoiMi1kaWdpdCIsbWludXRlOiIyLWRpZ2l0In0pOiIiOyIiIgpORVdfVE0gPSBPTERfVE0gKyAiIiIKLy8gc2hvcnQgZWxhcHNlZCB0aW1lLCBmb3IgdGhlIGF0LWEtZ2xhbmNlIGNvbHVtbgpjb25zdCBkdXJTaG9ydD1zPT57cz1NYXRoLm1heCgwLE1hdGguZmxvb3IocykpO2lmKHM8NjApcmV0dXJuIHMrIiDnp5IiOwogaWYoczwzNjAwKXJldHVybiBNYXRoLmZsb29yKHMvNjApKyIg5YiGIjtyZXR1cm4gTWF0aC5mbG9vcihzLzM2MDApKyIg5bCP5pmCICIrTWF0aC5mbG9vcihzJTM2MDAvNjApKyIg5YiGIjt9OyIiIgphc3NlcnQgd2ViLmNvdW50KE9MRF9UTSkgPT0gMSwgZiJ0bSBhbmNob3IgY291bnQ9e3dlYi5jb3VudChPTERfVE0pfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX1RNLCBORVdfVE0pCnByaW50KCJvazogZHVyU2hvcnQiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gdGhlIHRvcCBsaW5lIHJlYWRzIGFzIGEgY29uY2x1c2lvbgpPTERfTSA9ICIiIiAgPHNwYW4gY2xhc3M9ImxjZS10eHQiPjxzcGFuIGNsYXNzPSJsY2Utc3RhdGUiPkFnZW50IHN0YXR1c++8miR7ZXNjKG8ubGFiZWwpfTwvc3Bhbj4iIiIKTkVXX00gPSAiIiIgIDxzcGFuIGNsYXNzPSJsY2UtdHh0Ij48c3BhbiBjbGFzcz0ibGNlLXN0YXRlIj5BZ2VudCBzdGF0dXPvvJoke2VzYyhvLmxhYmVsKX08L3NwYW4+IiIiCk5FV19NID0gTkVXX00ucmVwbGFjZSgnQWdlbnQgc3RhdHVz77yaJHtlc2Moby5sYWJlbCl9JywgJyR7ZXNjKG8ubGFiZWwpfScpCk9MRF9NID0gIiIiPHNwYW4gY2xhc3M9ImxjZS1zdGF0ZSI+QWdlbnQgc3RhdHVz77yaJHtlc2Moby5sYWJlbCl9PC9zcGFuPiIiIgpORVdfTSA9ICIiIjxzcGFuIGNsYXNzPSJsY2Utc3RhdGUiPiR7ZXNjKG8ubGFiZWwpfTwvc3Bhbj4iIiIKYXNzZXJ0IHdlYi5jb3VudChPTERfTSkgPT0gMSwgZiJtYXN0ZXIgYW5jaG9yIGNvdW50PXt3ZWIuY291bnQoT0xEX00pfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX00sIE5FV19NKQpwcmludCgib2s6IG1hc3RlciBsaW5lIikKCmNvbXBpbGUod2ViLCBzdHIoV0VCKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIikKV0VCLndyaXRlX3RleHQod2ViLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgid2ViIHdyaXR0ZW4iLCBsZW4od2ViKSkK
+"""Make the Agent panel readable at a glance.
+
+The owner asked: "Agent 狀態面板：要一眼就明白 status".
+
+Until now the summary row carried only the role, the profile plate and a
+status chip; everything that says WHAT the agent is actually doing (the
+current task, how long it has been running, the last tool) was hidden
+behind a click.
+
+The first layer now carries, without any click:
+    LED | role | profile | status word | current task | elapsed time
+
+and the details (tool calls, last action, gateway) stay in the expandable
+part.
+
+Also: the overall state gets a plain sentence instead of "Agent status："
+so the top line reads as a conclusion, not a label.
+"""
+from pathlib import Path
+
+WEB = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+web = WEB.read_text(encoding="utf-8")
+
+# ------------------------------------------------------------------ CSS
+OLD_CSS = """.agent .astate{margin-left:auto;display:flex;align-items:center;gap:8px}"""
+
+NEW_CSS = """.agent .astate{margin-left:auto;display:flex;align-items:center;gap:8px}
+/* the first layer has to answer "what is it doing" without a click */
+.agent .atask{font-weight:500;color:var(--text);max-width:46ch;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+.agent .atask.empty{color:var(--muted);font-weight:400}
+.agent .atime{font-variant-numeric:tabular-nums;color:var(--muted);font-size:var(--t-xs);
+white-space:nowrap}
+.agent .astate .st{font-size:var(--t-sm)}
+.agent .alead{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.agent .alead .arole{flex:0 0 auto}"""
+
+assert web.count(OLD_CSS) == 1, f"css anchor count={web.count(OLD_CSS)}"
+web = web.replace(OLD_CSS, NEW_CSS)
+print("ok: css")
+
+# ------------------------------------------------------------------ JS
+OLD_JS = """ document.getElementById("agents").innerHTML=master+a.map((x,i)=>{
+  const s=x.session||{};const task=x.last_inbound||s.title||"";
+  const calls=s.tool_calls!=null?`累計 ${s.tool_calls}${x.max_turns?`　每輪上限 ${x.max_turns}`:""}`:"無";
+  const last=s.last_tool?`${esc(s.last_tool)} <span class="small">${tm(s.last_tool_at)}</span>`:"無";
+  const gw=`${esc(x.gateway)}${x.cli.length?`　CLI ${x.cli.length} 個`:""}`;
+  const prob=x.last_problem?`<div class="small">${st("problem")} ${esc(x.last_problem.text)} <span class="small">${tm(x.last_problem.at)}</span></div>`:"";
+  const flags=(x.flags||[]).map(f=>`<div class="small">${esc(f)}</div>`).join("");
+  return `<details class="agent" id="agent-${i}">
+  <summary><span class="arole">${led(x.state)}<span>${esc(x.role)}</span>
+    <span class="nameplate">${esc(x.profile)}</span></span>
+   <span class="astate">${st(x.state)}<span class="small">${esc(x.note)}</span></span></summary>
+  <div class="adetail">
+   ${flags}${prob}
+   <dl>
+    <dt>目前任務</dt><dd>${esc(task)||"無"}${s.source||s.activity?` <span class="small">${esc(s.source||"")} ${esc(s.activity||"")}</span>`:""}</dd>
+    <dt>工具呼叫</dt><dd>${calls}</dd>
+    <dt>最後動作</dt><dd>${last}</dd>
+    <dt>gateway</dt><dd>${gw}</dd>
+   </dl>
+  </div></details>`}).join("");
+}"""
+
+NEW_JS = """ document.getElementById("agents").innerHTML=master+a.map((x,i)=>{
+  const s=x.session||{};
+  const full=x.last_inbound||s.title||"";
+  // what it is doing, readable at a glance
+  const doing=(x.state==="running"&&x.last_inbound)?x.last_inbound
+              :(s.source==="api_server"?(s.activity||s.title||"")
+              :(s.title||""));
+  const task=doing||"";
+  const calls=s.tool_calls!=null?`累計 ${s.tool_calls}${x.max_turns?`　每輪上限 ${x.max_turns}`:""}`:"無";
+  const last=s.last_tool?`${esc(s.last_tool)} <span class="small">${tm(s.last_tool_at)}</span>`:"無";
+  const gw=`${esc(x.gateway)}${x.cli.length?`　CLI ${x.cli.length} 個`:""}`;
+  const prob=x.last_problem?`<div class="small">${st("problem")} ${esc(x.last_problem.text)} <span class="small">${tm(x.last_problem.at)}</span></div>`:"";
+  const flags=(x.flags||[]).map(f=>`<div class="small">${esc(f)}</div>`).join("");
+  // the first layer says what is happening; the detail block keeps the rest
+  const brief=x.state==="running"?(task||"處理中")
+              :x.state==="waiting"?"等你批准"
+              :x.state==="answer"?"等你回答"
+              :x.state==="owner"?"等你處理"
+              :x.state==="stuck"?"疑似卡住"
+              :x.state==="offline"?"gateway 未回應"
+              :x.state==="problem"?"有錯誤"
+              :"沒有進行中的工作";
+  const age=x.activity_age!=null?durShort(x.activity_age):"";
+  return `<details class="agent" id="agent-${i}">
+  <summary><span class="alead"><span class="arole">${led(x.state)}<span>${esc(x.role)}</span>
+    <span class="nameplate">${esc(x.profile)}</span></span>
+   <span class="atask${task?"":" empty"}" title="${esc(full||task)}">${esc(brief)}</span></span>
+   <span class="astate">${st(x.state)}${age?`<span class="atime">${esc(age)}</span>`:""}</span></summary>
+  <div class="adetail">
+   ${flags}${prob}
+   <dl>
+    <dt>目前任務</dt><dd>${esc(full)||"無"}${s.source||s.activity?` <span class="small">${esc(s.source||"")} ${esc(s.activity||"")}</span>`:""}</dd>
+    <dt>工具呼叫</dt><dd>${calls}</dd>
+    <dt>最後動作</dt><dd>${last}</dd>
+    <dt>gateway</dt><dd>${gw}</dd>
+   </dl>
+  </div></details>`}).join("");
+}"""
+
+assert web.count(OLD_JS) == 1, f"js anchor count={web.count(OLD_JS)}"
+web = web.replace(OLD_JS, NEW_JS)
+print("ok: js")
+
+# ------------------------------------------------------------------ the elapsed helper
+OLD_TM = """const tm=t=>t?new Date(t*1000).toLocaleString("zh-TW",{hour12:false,month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}):"";"""
+NEW_TM = OLD_TM + """
+// short elapsed time, for the at-a-glance column
+const durShort=s=>{s=Math.max(0,Math.floor(s));if(s<60)return s+" 秒";
+ if(s<3600)return Math.floor(s/60)+" 分";return Math.floor(s/3600)+" 小時 "+Math.floor(s%3600/60)+" 分";};"""
+assert web.count(OLD_TM) == 1, f"tm anchor count={web.count(OLD_TM)}"
+web = web.replace(OLD_TM, NEW_TM)
+print("ok: durShort")
+
+# ------------------------------------------------------------------ the top line reads as a conclusion
+OLD_M = """  <span class="lce-txt"><span class="lce-state">Agent status：${esc(o.label)}</span>"""
+NEW_M = """  <span class="lce-txt"><span class="lce-state">Agent status：${esc(o.label)}</span>"""
+NEW_M = NEW_M.replace('Agent status：${esc(o.label)}', '${esc(o.label)}')
+OLD_M = """<span class="lce-state">Agent status：${esc(o.label)}</span>"""
+NEW_M = """<span class="lce-state">${esc(o.label)}</span>"""
+assert web.count(OLD_M) == 1, f"master anchor count={web.count(OLD_M)}"
+web = web.replace(OLD_M, NEW_M)
+print("ok: master line")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK")
+WEB.write_text(web, encoding="utf-8")
+print("web written", len(web))

@@ -1,1 +1,119 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRGb290cHJpbnRMaWJyYXJ5SXRlbSBpbnRlcmZhY2UKCuS7peWwgeijhei6q+S7veaUvue9rueahOW6k+mhueWumuS9jQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1ByaW1pdGl2ZUNvbXBvbmVudEZvb3RwcmludExpYnJhcnlJdGVtCmBgYAoKIyMgUmVtYXJrcwoK5Lyg5YWlICDml7bvvIxgbGlicmFyeVR5cGVgIOWbuuWumuS4uiBgRUxJQl9MaWJyYXJ5VHlwZS5GT09UUFJJTlRgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xpYnJhcnlUeXBlXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Rm9vdHByaW50TGlicmFyeUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VMSUJcX0xpYnJhcnlUeXBlLkZPT1RQUklOVF0oLi4vZW51bXMvRUxJQl9MaWJyYXJ5VHlwZS5tZCkKCjwvdGQ+PHRkPgoK5bqT57G75Z6L77yM5Zu65a6a5Li6IGBFTElCX0xpYnJhcnlUeXBlLkZPT1RQUklOVGA8IS0tIC0tPu+8jOihqOekuuaMieWwgeijhei6q+S7veaUvue9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Rm9vdHByaW50TGlicmFyeUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWFs+iBlOW6k+eahCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudEZvb3RwcmludExpYnJhcnlJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlupPlsIHoo4XnmoQgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBsaWJyYXJ5dHlwZQoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRGb290cHJpbnRMaWJyYXJ5SXRlbS5saWJyYXJ5VHlwZSBwcm9wZXJ0eQoK5bqT57G75Z6L77yM5Zu65a6a5Li6IGBFTElCX0xpYnJhcnlUeXBlLkZPT1RQUklOVGA8IS0tIC0tPu+8jOihqOekuuaMieWwgeijhei6q+S7veaUvue9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlUeXBlOiBFTElCX0xpYnJhcnlUeXBlLkZPT1RQUklOVDsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50Rm9vdHByaW50TGlicmFyeUl0ZW0ubGlicmFyeVV1aWQgcHJvcGVydHkKCuWFs+iBlOW6k+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRGb290cHJpbnRMaWJyYXJ5SXRlbS51dWlkIHByb3BlcnR5CgrlupPlsIHoo4XnmoQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# IPCB\_PrimitiveComponentFootprintLibraryItem interface
+
+以封装身份放置的库项定位
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentFootprintLibraryItem
+```
+
+## Remarks
+
+传入  时，`libraryType` 固定为 `ELIB_LibraryType.FOOTPRINT`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryType](./IPCB_PrimitiveComponentFootprintLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_LibraryType.FOOTPRINT](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+库类型，固定为 `ELIB_LibraryType.FOOTPRINT`<!-- -->，表示按封装身份放置
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./IPCB_PrimitiveComponentFootprintLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联库的 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./IPCB_PrimitiveComponentFootprintLibraryItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+库封装的 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### librarytype
+
+# IPCB\_PrimitiveComponentFootprintLibraryItem.libraryType property
+
+库类型，固定为 `ELIB_LibraryType.FOOTPRINT`<!-- -->，表示按封装身份放置
+
+## Signature
+
+```typescript
+libraryType: ELIB_LibraryType.FOOTPRINT;
+```
+
+### libraryuuid
+
+# IPCB\_PrimitiveComponentFootprintLibraryItem.libraryUuid property
+
+关联库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# IPCB\_PrimitiveComponentFootprintLibraryItem.uuid property
+
+库封装的 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

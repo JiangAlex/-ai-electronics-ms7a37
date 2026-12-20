@@ -1,1 +1,175 @@
-IyBJRE1UXF9UZWFtVHJlZUl0ZW0gaW50ZXJmYWNlCgrlm6LpmJ/moJHoioLngrnlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9UZWFtVHJlZUl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZvbGRlcnNdKC4vSURNVF9UZWFtVHJlZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lETVRcX0ZvbGRlclRyZWVJdGVtXSguL0lETVRfRm9sZGVyVHJlZUl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuWboumYn+S4i+eahOaWh+S7tuWkueWIl+ihqO+8jOS7heWMheWQq+S4gOe6p+aWh+S7tuWkuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0ZW1UeXBlXSguL0lETVRfVGVhbVRyZWVJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFRE1UXF9JdGVtVHlwZS5URUFNXSguLi9lbnVtcy9FRE1UX0l0ZW1UeXBlLm1kKQoKPC90ZD48dGQ+Cgrpobnnm67nsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lETVRfVGVhbVRyZWVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlm6LpmJ/lkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0c10oLi9JRE1UX1RlYW1UcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSURNVFxfV29ya3NwYWNlVHJlZVByb2plY3RJdGVtXSguLi90eXBlcy9JRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK55u05o6l5oyC5Zyo5Zui6Zif5qC555uu5b2V5LiL55qE5bel56iL5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JRE1UX1RlYW1UcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zui6ZifIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZm9sZGVycwoKIyBJRE1UXF9UZWFtVHJlZUl0ZW0uZm9sZGVycyBwcm9wZXJ0eQoK5Zui6Zif5LiL55qE5paH5Lu25aS55YiX6KGo77yM5LuF5YyF5ZCr5LiA57qn5paH5Lu25aS5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9sZGVyczogQXJyYXk8SURNVF9Gb2xkZXJUcmVlSXRlbT47CmBgYAoKIyMjIGl0ZW10eXBlCgojIElETVRcX1RlYW1UcmVlSXRlbS5pdGVtVHlwZSBwcm9wZXJ0eQoK6aG555uu57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVhZG9ubHkgaXRlbVR5cGU6IEVETVRfSXRlbVR5cGUuVEVBTTsKYGBgCgojIyMgbmFtZQoKIyBJRE1UXF9UZWFtVHJlZUl0ZW0ubmFtZSBwcm9wZXJ0eQoK5Zui6Zif5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwcm9qZWN0cwoKIyBJRE1UXF9UZWFtVHJlZUl0ZW0ucHJvamVjdHMgcHJvcGVydHkKCuebtOaOpeaMguWcqOWboumYn+agueebruW9leS4i+eahOW3peeoi+WIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RzOiBBcnJheTxJRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK5LiN5ZCrIGBkYXRhYCAvIGBkZXNjcmlwdGlvbmAgLyBgY29sbGFib3JhdGlvbk1vZGVgPCEtLSAtLT7vvIzor6bop4EgW2dldFdvcmtzcGFjZVRyZWVdKC4uL2NsYXNzZXMvRE1UX1dvcmtzcGFjZS5tZCkKCiMjIyB1dWlkCgojIElETVRcX1RlYW1UcmVlSXRlbS51dWlkIHByb3BlcnR5Cgrlm6LpmJ8gVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_TeamTreeItem interface
+
+团队树节点属性
+
+## Signature
+
+```typescript
+interface IDMT_TeamTreeItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[folders](./IDMT_TeamTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_FolderTreeItem](./IDMT_FolderTreeItem.md)<!-- -->&gt;
+
+</td><td>
+
+团队下的文件夹列表，仅包含一级文件夹
+
+</td></tr>
+<tr><td>
+
+[itemType](./IDMT_TeamTreeItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.TEAM](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+项目类型
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_TeamTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+团队名称
+
+</td></tr>
+<tr><td>
+
+[projects](./IDMT_TeamTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_WorkspaceTreeProjectItem](../types/IDMT_WorkspaceTreeProjectItem.md)<!-- -->&gt;
+
+</td><td>
+
+直接挂在团队根目录下的工程列表
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_TeamTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+团队 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### folders
+
+# IDMT\_TeamTreeItem.folders property
+
+团队下的文件夹列表，仅包含一级文件夹
+
+## Signature
+
+```typescript
+folders: Array<IDMT_FolderTreeItem>;
+```
+
+### itemtype
+
+# IDMT\_TeamTreeItem.itemType property
+
+项目类型
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.TEAM;
+```
+
+### name
+
+# IDMT\_TeamTreeItem.name property
+
+团队名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### projects
+
+# IDMT\_TeamTreeItem.projects property
+
+直接挂在团队根目录下的工程列表
+
+## Signature
+
+```typescript
+projects: Array<IDMT_WorkspaceTreeProjectItem>;
+```
+
+## Remarks
+
+不含 `data` / `description` / `collaborationMode`<!-- -->，详见 [getWorkspaceTree](../classes/DMT_Workspace.md)
+
+### uuid
+
+# IDMT\_TeamTreeItem.uuid property
+
+团队 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

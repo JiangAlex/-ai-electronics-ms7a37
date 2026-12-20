@@ -1,1 +1,119 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlTeW1ib2xPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu256ym5Y+35YiH5o2i5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5U3ltYm9sT3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCue7meWHuiBgdXVpZGAgKyBgbGlicmFyeVV1aWRgIOaXtuWIh+aNouWIsOivpeW6k+WGheespuWPt++8m+WPque7mSBgbmFtZWA8IS0tIC0tPu+8iOe6r+aWh+acrO+8ieaXtuaMieS8mOWFiOW6k+i3r+W+hOWMuemFjeWQjOWQjeespuWPt+OAgiDor6XpobnkuLpcKlwq5Li756ym5Y+3XCpcKuaXtu+8jOe6r+aWh+acrOS8muiiq+iHquWKqOino+aekOS4uuW6k+WGhSBVVUlE77yb6K+l6aG55Li6XCpcKuWkh+mAieespuWPt1wqXCrml7bkv53nlZnnuq/mlofmnKwKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVV1aWQ/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5U3ltYm9sT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOespuWPt+aJgOWxnuW6kyBVVUlE77yM5LiOIGB1dWlkYCDmiJDlr7nnu5nlh7rml7bliIfmjaLliLDor6XlupPlhoXnrKblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeVN5bWJvbE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrKblj7flkI3np7DvvIjnuq/mlofmnKzvvInvvIxgdXVpZGAgLyBgbGlicmFyeVV1aWRgIOWdh+ecgeeVpeaXtuaMieS8mOWFiOW6k+i3r+W+hOWMuemFjeWQjOWQjeespuWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWQ/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5U3ltYm9sT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOespuWPtyBVVUlE77yM5LiOIGBsaWJyYXJ5VXVpZGAg5oiQ5a+557uZ5Ye65pe25YiH5o2i5Yiw6K+l5bqT5YaF56ym5Y+3Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeVN5bWJvbE9wdGlvbnMubGlicmFyeVV1aWQgcHJvcGVydHkKCuespuWPt+aJgOWxnuW6kyBVVUlE77yM5LiOIGB1dWlkYCDmiJDlr7nnu5nlh7rml7bliIfmjaLliLDor6XlupPlhoXnrKblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZD86IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlTeW1ib2xPcHRpb25zLm5hbWUgcHJvcGVydHkKCuespuWPt+WQjeensO+8iOe6r+aWh+acrO+8ie+8jGB1dWlkYCAvIGBsaWJyYXJ5VXVpZGAg5Z2H55yB55Wl5pe25oyJ5LyY5YWI5bqT6Lev5b6E5Yy56YWN5ZCM5ZCN56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlTeW1ib2xPcHRpb25zLnV1aWQgcHJvcGVydHkKCuespuWPtyBVVUlE77yM5LiOIGBsaWJyYXJ5VXVpZGAg5oiQ5a+557uZ5Ye65pe25YiH5o2i5Yiw6K+l5bqT5YaF56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZD86IHN0cmluZzsKYGBgCg==
+# ISCH\_PrimitiveComponentModifySymbolOptions interface
+
+器件符号切换参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentModifySymbolOptions
+```
+
+## Remarks
+
+给出 `uuid` + `libraryUuid` 时切换到该库内符号；只给 `name`<!-- -->（纯文本）时按优先库路径匹配同名符号。 该项为\*\*主符号\*\*时，纯文本会被自动解析为库内 UUID；该项为\*\*备选符号\*\*时保留纯文本
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid?](./ISCH_PrimitiveComponentModifySymbolOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 符号所属库 UUID，与 `uuid` 成对给出时切换到该库内符号
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_PrimitiveComponentModifySymbolOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 符号名称（纯文本），`uuid` / `libraryUuid` 均省略时按优先库路径匹配同名符号
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ISCH_PrimitiveComponentModifySymbolOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 符号 UUID，与 `libraryUuid` 成对给出时切换到该库内符号
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ISCH\_PrimitiveComponentModifySymbolOptions.libraryUuid property
+
+符号所属库 UUID，与 `uuid` 成对给出时切换到该库内符号
+
+## Signature
+
+```typescript
+libraryUuid?: string;
+```
+
+### name
+
+# ISCH\_PrimitiveComponentModifySymbolOptions.name property
+
+符号名称（纯文本），`uuid` / `libraryUuid` 均省略时按优先库路径匹配同名符号
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### uuid
+
+# ISCH\_PrimitiveComponentModifySymbolOptions.uuid property
+
+符号 UUID，与 `libraryUuid` 成对给出时切换到该库内符号
+
+## Signature
+
+```typescript
+uuid?: string;
+```

@@ -1,1 +1,146 @@
-IyBJUE5MXF9GaWx0ZXJJdGVtIGludGVyZmFjZQoK6L+H5ruk6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfRmlsdGVySXRlbQpgYGAKCiMjIFJlbWFya3MKCumAieaLqei/h+a7pOWZqOmHjOWPr+S7peWNleeLrOW8gOWFs+eahOS4gOexu+Wvueixoe+8jOavlOWmguOAjOaWh+acrOOAjeOAjOWchuW8p+OAjeOAjOmUgeWumueahOWbvuWFg+OAjeOAgiDkuIDkuKrov4fmu6Tpobnlr7nlupTnlLvluIPkuIrnmoTkuKTkuKrlvIDlhbPvvJrli77pgInmoYblhrPlrprmoYbpgInjgIHngrnpgInml7bov5nnsbvlr7nosaHog73kuI3og73ooqvpgInkuK3vvIznnLznnZvlm77moIflhrPlrprlroPlnKjnlLvluIPkuIrmmK/lkKbmmL7npLrjgIIg5Lik5Liq5byA5YWz5LqS5LiN5b2x5ZON77ya5Y+q5Y+W5raI5Yu+6YCJ5pe25a+56LGh6YCJ5LiN5Lit5L2G5LuN54S255S75Zyo55S75biD5LiK77yM5Y+q54K55o6J55y8552b5pe25a+56LGh55yL5LiN6KeB5L2G5LuN54S25Y+v6YCJ44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoZWNrZWQ/XSguL0lQTkxfRmlsdGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDli77pgInmoYbvvJrmoYbpgInjgIHngrnpgInml7bov5nnsbvlr7nosaHog73lkKbooqvpgInkuK0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltrZXldKC4vSVBOTF9GaWx0ZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrov4fmu6TpobnmoIfor4bvvIzli77pgInnirbmgIHmjInlroPorrDlvZXvvIzliIfmjaLmlrnmoYjkuI3lj5gKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZV0oLi9JUE5MX0ZpbHRlckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCueVjOmdouS4iuaYvuekuueahOWQjeWtlwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Zpc2libGU/XSguL0lQTkxfRmlsdGVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnnLznnZvlvIDlhbPvvJrov5nnsbvlr7nosaHlnKjnlLvluIPkuIrmmK/lkKbmmL7npLoKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hlY2tlZAoKIyBJUE5MXF9GaWx0ZXJJdGVtLmNoZWNrZWQgcHJvcGVydHkKCuWLvumAieahhu+8muahhumAieOAgeeCuemAieaXtui/meexu+WvueixoeiDveWQpuiiq+mAieS4rQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoZWNrZWQ/OiBib29sZWFuOwpgYGAKCiMjIyBrZXkKCiMgSVBOTFxfRmlsdGVySXRlbS5rZXkgcHJvcGVydHkKCui/h+a7pOmhueagh+ivhu+8jOWLvumAieeKtuaAgeaMieWug+iusOW9le+8jOWIh+aNouaWueahiOS4jeWPmAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmtleTogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJUE5MXF9GaWx0ZXJJdGVtLnRpdGxlIHByb3BlcnR5CgrnlYzpnaLkuIrmmL7npLrnmoTlkI3lrZcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAKCiMjIyB2aXNpYmxlCgojIElQTkxcX0ZpbHRlckl0ZW0udmlzaWJsZSBwcm9wZXJ0eQoK55y8552b5byA5YWz77ya6L+Z57G75a+56LGh5Zyo55S75biD5LiK5piv5ZCm5pi+56S6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmlzaWJsZT86IGJvb2xlYW47CmBgYAo=
+# IPNL\_FilterItem interface
+
+过滤项
+
+## Signature
+
+```typescript
+interface IPNL_FilterItem
+```
+
+## Remarks
+
+选择过滤器里可以单独开关的一类对象，比如「文本」「圆弧」「锁定的图元」。 一个过滤项对应画布上的两个开关：勾选框决定框选、点选时这类对象能不能被选中，眼睛图标决定它在画布上是否显示。 两个开关互不影响：只取消勾选时对象选不中但仍然画在画布上，只点掉眼睛时对象看不见但仍然可选。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checked?](./IPNL_FilterItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 勾选框：框选、点选时这类对象能否被选中
+
+</td></tr>
+<tr><td>
+
+[key](./IPNL_FilterItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+过滤项标识，勾选状态按它记录，切换方案不变
+
+</td></tr>
+<tr><td>
+
+[title](./IPNL_FilterItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+界面上显示的名字
+
+</td></tr>
+<tr><td>
+
+[visible?](./IPNL_FilterItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 眼睛开关：这类对象在画布上是否显示
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checked
+
+# IPNL\_FilterItem.checked property
+
+勾选框：框选、点选时这类对象能否被选中
+
+## Signature
+
+```typescript
+checked?: boolean;
+```
+
+### key
+
+# IPNL\_FilterItem.key property
+
+过滤项标识，勾选状态按它记录，切换方案不变
+
+## Signature
+
+```typescript
+key: string;
+```
+
+### title
+
+# IPNL\_FilterItem.title property
+
+界面上显示的名字
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### visible
+
+# IPNL\_FilterItem.visible property
+
+眼睛开关：这类对象在画布上是否显示
+
+## Signature
+
+```typescript
+visible?: boolean;
+```

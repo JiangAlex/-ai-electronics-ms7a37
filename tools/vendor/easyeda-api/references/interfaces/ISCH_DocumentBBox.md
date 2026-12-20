@@ -1,1 +1,148 @@
-IyBJU0NIXF9Eb2N1bWVudEJCb3ggaW50ZXJmYWNlCgrovbTlr7npvZDljIXlm7Tnm5IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Eb2N1bWVudEJCb3gKYGBgCgojIyBSZW1hcmtzCgrlnZDmoIfns7vkuLrljp/nkIblm77oh6rouqvlnZDmoIfns7vvvIzlnZDmoIfljZXkvY3kuLogXCpcKjEwIG1pbFwqXCrvvIjkuI7ljp/nkIblm77lm77lhYPlnZDmoIfkuIDoh7TvvInvvJsgYG1pblggPD0gbWF4WGA8IS0tIC0tPuOAgWBtaW5ZIDw9IG1heFlgCgrkuI4gUENCIOS+p+eahCBbSVBDQlxfRG9jdW1lbnRCQm94XSguL0lQQ0JfRG9jdW1lbnRCQm94Lm1kKSDnu5PmnoTnm7jlkIzkvYbljZXkvY3kuI3lkIzvvIzkuKTogIXkuI3lj6/mt7fnlKgKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbWF4WF0oLi9JU0NIX0RvY3VtZW50QkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+z6L6555WMIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4WV0oLi9JU0NIX0RvY3VtZW50QkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5LiK6L6555WMIFkg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWluWF0oLi9JU0NIX0RvY3VtZW50QkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5bem6L6555WMIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWluWV0oLi9JU0NIX0RvY3VtZW50QkJveC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5LiL6L6555WMIFkg5Z2Q5qCHCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1heHgKCiMgSVNDSFxfRG9jdW1lbnRCQm94Lm1heFggcHJvcGVydHkKCuWPs+i+ueeVjCBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1heFg6IG51bWJlcjsKYGBgCgojIyMgbWF4eQoKIyBJU0NIXF9Eb2N1bWVudEJCb3gubWF4WSBwcm9wZXJ0eQoK5LiK6L6555WMIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WTogbnVtYmVyOwpgYGAKCiMjIyBtaW54CgojIElTQ0hcX0RvY3VtZW50QkJveC5taW5YIHByb3BlcnR5Cgrlt6bovrnnlYwgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5YOiBudW1iZXI7CmBgYAoKIyMjIG1pbnkKCiMgSVNDSFxfRG9jdW1lbnRCQm94Lm1pblkgcHJvcGVydHkKCuS4i+i+ueeVjCBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pblk6IG51bWJlcjsKYGBgCg==
+# ISCH\_DocumentBBox interface
+
+轴对齐包围盒
+
+## Signature
+
+```typescript
+interface ISCH_DocumentBBox
+```
+
+## Remarks
+
+坐标系为原理图自身坐标系，坐标单位为 \*\*10 mil\*\*（与原理图图元坐标一致）； `minX <= maxX`<!-- -->、`minY <= maxY`
+
+与 PCB 侧的 [IPCB\_DocumentBBox](./IPCB_DocumentBBox.md) 结构相同但单位不同，两者不可混用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+右边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+上边界 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+左边界 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+下边界 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# ISCH\_DocumentBBox.maxX property
+
+右边界 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# ISCH\_DocumentBBox.maxY property
+
+上边界 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# ISCH\_DocumentBBox.minX property
+
+左边界 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# ISCH\_DocumentBBox.minY property
+
+下边界 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```

@@ -1,1 +1,142 @@
-IyBJU1lTXF9JRnJhbWVPcGVuVG9QYW5lbE9wdGlvbnMgaW50ZXJmYWNlCgrlhoXogZTmoYbmnrbpnaLmnb/nqpflj6PmiZPlvIDlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19JRnJhbWVPcGVuVG9QYW5lbE9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2J1dHRvbkNhbGxiYWNrRm4/XSguL0lTWVNfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihidXR0b246ICdjbG9zZScpID0mZ3Q7IHZvaWQgXHwgUHJvbWlzZSZsdDt2b2lkJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oyJ6ZKu54K55Ye75Zue6LCDCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2xvc2VCdXR0b24/XSguL0lTWVNfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuaYvuekuuWFs+mXreaMiemSrgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQmVmb3JlQ2xvc2VDYWxsRm4/XSguL0lTWVNfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IGJvb2xlYW4gXHwgdW5kZWZpbmVkIFx8IFByb21pc2UmbHQ7Ym9vbGVhbiBcfCB1bmRlZmluZWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbPpl63liY3lm57osIPvvJrlm57osIPov5Tlm54gYGZhbHNlYCDml7bpmLvmraLmjInpkq7op6blj5EKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZT9dKC4vSVNZU19JRnJhbWVPcGVuVG9QYW5lbE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJRnJhbWUg5qCH6aKYCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJ1dHRvbmNhbGxiYWNrZm4KCiMgSVNZU1xfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLmJ1dHRvbkNhbGxiYWNrRm4gcHJvcGVydHkKCuaMiemSrueCueWHu+WbnuiwgwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJ1dHRvbkNhbGxiYWNrRm4/OiAoYnV0dG9uOiAnY2xvc2UnKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPjsKYGBgCgojIyMgY2xvc2VidXR0b24KCiMgSVNZU1xfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLmNsb3NlQnV0dG9uIHByb3BlcnR5CgrmmK/lkKbmmL7npLrlhbPpl63mjInpkq4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbG9zZUJ1dHRvbj86IGJvb2xlYW47CmBgYAoKIyMjIG9uYmVmb3JlY2xvc2VjYWxsZm4KCiMgSVNZU1xfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLm9uQmVmb3JlQ2xvc2VDYWxsRm4gcHJvcGVydHkKCuWFs+mXreWJjeWbnuiwg++8muWbnuiwg+i/lOWbniBgZmFsc2VgIOaXtumYu+atouaMiemSruinpuWPkQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQmVmb3JlQ2xvc2VDYWxsRm4/OiAoKSA9PiBib29sZWFuIHwgdW5kZWZpbmVkIHwgUHJvbWlzZTxib29sZWFuIHwgdW5kZWZpbmVkPjsKYGBgCgojIyMgdGl0bGUKCiMgSVNZU1xfSUZyYW1lT3BlblRvUGFuZWxPcHRpb25zLnRpdGxlIHByb3BlcnR5CgpJRnJhbWUg5qCH6aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU/OiBzdHJpbmc7CmBgYAo=
+# ISYS\_IFrameOpenToPanelOptions interface
+
+内联框架面板窗口打开参数
+
+## Signature
+
+```typescript
+interface ISYS_IFrameOpenToPanelOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[buttonCallbackFn?](./ISYS_IFrameOpenToPanelOptions.md)
+
+</td><td>
+
+</td><td>
+
+(button: 'close') =&gt; void \| Promise&lt;void&gt;
+
+</td><td>
+
+_(Optional)_ 按钮点击回调
+
+</td></tr>
+<tr><td>
+
+[closeButton?](./ISYS_IFrameOpenToPanelOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示关闭按钮
+
+</td></tr>
+<tr><td>
+
+[onBeforeCloseCallFn?](./ISYS_IFrameOpenToPanelOptions.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; boolean \| undefined \| Promise&lt;boolean \| undefined&gt;
+
+</td><td>
+
+_(Optional)_ 关闭前回调：回调返回 `false` 时阻止按钮触发
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_IFrameOpenToPanelOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ IFrame 标题
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### buttoncallbackfn
+
+# ISYS\_IFrameOpenToPanelOptions.buttonCallbackFn property
+
+按钮点击回调
+
+## Signature
+
+```typescript
+buttonCallbackFn?: (button: 'close') => void | Promise<void>;
+```
+
+### closebutton
+
+# ISYS\_IFrameOpenToPanelOptions.closeButton property
+
+是否显示关闭按钮
+
+## Signature
+
+```typescript
+closeButton?: boolean;
+```
+
+### onbeforeclosecallfn
+
+# ISYS\_IFrameOpenToPanelOptions.onBeforeCloseCallFn property
+
+关闭前回调：回调返回 `false` 时阻止按钮触发
+
+## Signature
+
+```typescript
+onBeforeCloseCallFn?: () => boolean | undefined | Promise<boolean | undefined>;
+```
+
+### title
+
+# ISYS\_IFrameOpenToPanelOptions.title property
+
+IFrame 标题
+
+## Signature
+
+```typescript
+title?: string;
+```

@@ -1,1 +1,177 @@
-LS0tCm5hbWU6IGVhc3llZGEtZGVzaWduLXJlY2lwZQpkZXNjcmlwdGlvbjogImVsZWN0cm9uaWNzLWFnZW5077yI5Y6f55CG5ZyW77yJ6IiHIHBjYi1hZ2VudO+8iFBDQu+8ieWFseeUqO+8mueUqCBFYXN5RURBIE1DUCDlnKggRWFzeUVEQSBQcm8g55Wr5Y6f55CG5ZyW6IiHIFBDQiDnmoTlt7LpqZforYnmraXpqZ/vvIhLaXJvIDIwMjYtMTItMDMg5a+m5ris77yJ77ya6ZaL5bCI5qGI44CB5L6dIExDU0Mg57eo6Jmf5pS+5YWD5Lu244CB5bi257ay6Lev5ZCN56ix5o6l57ea44CB57ay6KGo5qC45bCN44CBRVJD77yI5pyq6amX6K2J77yJ44CB5Yyv5YWlIFBDQuOAgeadv+ahhuOAgeaTuuS7tuOAgeiHquWLleS9iOe3muOAgURSQ+OAgeWtmOaqlOOAguimgeWcqCBFYXN5RURBIOW7uueri+aIluS/ruaUueioreioiOaZguWFiOiugOOAgiIKdmVyc2lvbjogMC40LjQKcGxhdGZvcm1zOiBbbGludXhdCm1ldGFkYXRhOgogIGhlcm1lczoKICAgIHRhZ3M6IFtFYXN5RURBLCBTY2hlbWF0aWMsIFBDQiwgQXV0b1JvdXRlLCBEUkNdCi0tLQoKIyBlYXN5ZWRhLWRlc2lnbi1yZWNpcGXvvJpFYXN5RURBIOWOn+eQhuWcliDihpIgUENCIOW3sumpl+itieatpempnwoK5YWI6YG15a6IIGBhaS1lbGVjdHJvbmljcy13b3JrZmxvd2DjgIIqKkcxIOacque2k+iAgemXhuaJueWHhu+8jOS4jeW+l+W7uueri+ato+W8jyBTY2hlbWF0aWPvvJtHMyDmnKrmibnlh4bvvIzkuI3lvpfovLjlh7rmraPlvI8gR2VyYmVy44CCKiog5om55YeG5YmN5Y+q6IO95YGa6I2J56i/5bCI5qGI77yM5bCI5qGI5ZCN56ix6KaB5ZCrIGBkcmFmdGDjgIIKCiMjIOWIhuW3pe+8iDIwMjYtMTItMDgg6ICB6ZeG5rG65a6a77yJCgp8IOiqsCB8IOWBmuWTquW5vuatpSB8IOWwjeaHiemXnOWNoSB8CnwtLS18LS0tfC0tLXwKfCBlbGVjdHJvbmljcy1hZ2VudO+8iG9yZ2FyY2gtcmTvvJtNUy03QTM3IOeCuiBvcmdhcmNoLWh377yJIHwgMeKAkzgg6IiHIEVSQ++8muW7uuWwiOahiOiIh+WOn+eQhuWclumggeOAgeaUvuWFg+S7tuOAgeS9jeiZn+OAgeaOpee3muOAgee2suihqOaguOWwjeOAgUVSQ+OAgeWtmOWOn+eQhuWcliB8IEcyIHwKfCBwY2ItYWdlbnTvvIhvcmdhcmNoLXByb2R1Y3TvvJtNUy03QTM3IOeCuiBvcmdhcmNoLXBjYu+8iSB8IDnigJMxNe+8muW+niBlbGVjdHJvbmljcyDlrZjlpb3nmoTlsIjmoYjljK/lhaUgUENC44CB5p2/5qGG44CB5pO65Lu244CB5L2I57ea44CBRFJD44CB5a2YIFBDQiB8IEczIHwKCi0gKirlkIzkuIDmmYLplpPlj6rog73mnInkuIDlgIsgQWdlbnQg5pON5L2c5ZCM5LiA5YCLIEVhc3lFREEg5bCI5qGI44CCKiogZWxlY3Ryb25pY3Mg5Lqk5qOS5YmN5b+F6aCIIGBzY2hfRG9jdW1lbnQuc2F2ZSgpYCDkuKbpl5zplokgc2Vzc2lvbu+8iOesrCAxNSDmraXvvInvvIzlnKjkuqTmo5LoqIrmga/lr6vmmI7lsIjmoYjot6/lvpHvvIhgfi9Eb2N1bWVudHMvRWFzeUVEQS1Qcm8vcHJvamVjdHMvPG5hbWU+LzxuYW1lPi5lcHJqM2DvvInjgIHljp/nkIblnJbpoIEgVVVJROOAgee2suihqOaguOWwjeiIhyBFUkMg57WQ5p6c44CCCi0gcGNiLWFnZW50IOS4jeaUueWOn+eQhuWclu+8m+eZvOePvuWOn+eQhuWclumMr+iqpOaZguWvq+mAsuW+heeiuuiqjeS6i+mghe+8jOS6pOWbniBlbGVjdHJvbmljc+OAgmVsZWN0cm9uaWNzIOS4jeWBmiBQQ0Ig5q2l6amf44CCCgojIyDlt6XlhbcKCi0g5Y+q55SoIEVhc3lFREEgTUNQ77yaYG1jcF9fZWFzeWVkYV9fZWFzeWVkYV9wcm9faGVscGDjgIFgLi4uX2Rpc2NvdmVyYOOAgWAuLi5fY2FsbGDjgILmr4/mrKHlkbzlj6vpg73ntpPpgY4gYGVhc3llZGEtZ3VhcmRgIOWkluaOm+aqouafpe+8iDIwMjYtMTItMDgg6LW377yJ77ya5LiA6Iis55Wr5ZyW6IiH5ZSv6K6A5p+l6Kmi55u05o6l5Z+36KGM77yb5Yyv5Ye6IEdlcmJlciAvIEJPTSAvIENQTOOAgeWIqumZpOWwiOahiOaIluaWh+S7tuOAgeiugOWvq+aqlOahiOezu+e1seOAgemAo+e2suOAgWBtb2RlYCAvIGBjb25maWdgIOacg+iiq+aTi+S4i++8iOiiq+aTi+WwseWBnOS4i+S4puWvq+mAsuW+heeiuuiqjeS6i+mghe+8jCoq5LiN6KaB5pS55a+r56iL5byP56K857me6YGOKirvvInvvJtgc3RvcGDjgIHplovlsIjmoYjnm67pjITlpJbnmoTmqpTmoYjmnIPot7Plh7rogIHpl4bmibnlh4bjgILmiYDmnInlkbzlj6vpg73oqJjpjITlnKggYGFpLWVsZWN0cm9uaWNzL2xvZ3MvZWFzeWVkYV9jYWxscy5qc29ubGDjgIIKLSAqKmBlYXN5ZWRhX3Byb19jYWxsYCDkuIDlrpropoHluLYgYHBhdGhgKirvvIjlkb3ku6Tot6/lvpHvvIzkvovlpoIgYGludm9rZWDvvJvkuI3norrlrprmmYLlhYjnlKggYGVhc3llZGFfcHJvX2hlbHBgIOS4jeW4tiBwYXRoIOeci+mgguWxpO+8jOaIliBgZWFzeWVkYV9wcm9fZGlzY292ZXJgIOaQnOWwi++8ie+8jOWPg+aVuOaUvuWcqCBgaW5wdXRgIOeJqeS7tuOAgua8j+aOiSBgcGF0aGAg5pyD55u05o6l5aCx6Yyv44CB5LiN5pyD5Z+36KGM44CCCi0g5Zue5YKz5aSq5aSn5pmC77yMSGVybWVzIOacg+aKiuWujOaVtOe1kOaenOWtmOWIsCBgJFRNUERJUi9oZXJtZXMtcmVzdWx0cy88aWQ+LnR4dGDvvIjmr4/lgIsgcHJvZmlsZSDoh6rlt7HnmoQgYGNhY2hlL3NjcmF0Y2hg77yM5LiN5pivIC90bXDvvInvvIznlKggYHJlYWRfZmlsZWAg6K6A6Kmy6Lev5b6R5Y2z5Y+v77yM5LiN6KaB5pS555SoIHRlcm1pbmFsIOe5nui3r+OAggotIOWFiOeUqCBgaGVscGAgLyBgY2FsbCBkb2MuYXBpYCDnorroqo3nsL3lkI3vvIwqKuS4jeimgeaGkeiomOaGtuWvq+WPg+aVuCoq44CCCi0g56iL5byP56K855SoIGBjYWxsYCDln7fooYwgYGludm9rZWDvvIhgLS1jb2RlYCDmiJYgYC0tY29kZS1maWxlYO+8jOizh+aWmeeUqCBgX19DTElfXy5hcmdzYCDlgrPvvInvvIwqKuavj+S4gOatpeS4gOWAiyBpbnZva2UqKu+8jOWkseaVl+aJjeWuueaYk+WumuS9jeOAggotIOavj+S4gOatpeWJjeWcqOWbnuimhuS4reiqquaYjumAmeS4gOatpeimgeWBmuS7gOm6vO+8iOiAgemXhuWcqOe+pOe1hOeci+W+l+WIsOmAsuW6pu+8ie+8m+i3s+WHuuaJueWHhuaZguetieiAgemXhuaxuuWumuOAggoKPiBFYXN5RURBIOaTjeS9nOWPg+iAg++8iFNvdXJjZSBBUEnjgIHnrYnlvoXlkIzmraXpu57jgIFzZXNzaW9u44CBZG9jIOafpeipou+8ie+8mnNraWxsIGBlYXN5ZWRhLWNsaWDvvIhFYXN5RURBIOWumOaWue+8jDIwMjYtMTItMTIg5a6J6KOd77yJ44CCCj4g5qqU5qGI5qC85byP5Y+D6ICD77yI5qyE5L2N5a6a576p44CB5qqU5qGI6amX6K2J77yJ77yac2tpbGwgYGVhc3llZGEtZm9ybWF0YO+8iEVhc3lFREEg5a6Y5pa577yMMjAyNi0xMi0xMiDlronoo53vvInjgILlroPlj6rnlKjkvobmn6XmoLzlvI/oiIfmqqLmn6XmqpTmoYjvvIwqKueVq+WcluS7jeeFp+S4i+evgOeUqCBgc2NoX2RyYXcucHlgKirjgIIKCiMjIOWOn+eQhuWclueVq+azle+8iDIwMjYtMTItMTEg6LW377yM5by35Yi277yJCgrljp/nkIblnJbopoHnlavmiJDkurrnnIvlvpfmh4LnmoTlnJbvvJoqKuS+neWKn+iDveaTuuaUvuWFg+S7tu+8jOWFg+S7tuS5i+mWk+eVq+ecn+ato+eahOe3mioq44CC5LiN6KaB5YaN55So44CM5q+P5pSv6IWz5ouJ5LiA5bCP5q6157ea5Yqg5qiZ57Gk44CN55qE55Wr5rOV77yI6YKj5Y+q5pyJ57ay6KGo5bCN77yM5Lq655yL5LiN5Ye66Zu76Lev77yJ44CCCgojIyMg5pO65pS+6KaP5YmH77yI5L2g5rG65a6a77yM5a+r6YCyIGxheW91dCBzcGVj77yJCgoxLiAqKuS4gOW8teWcluWIhuWNgOWhiioq77yM5LiA5YCL5Yqf6IO95LiA5YCL5Y2A5aGK77yI6Zu75rqQ6Ly45YWl44CB5YWF6Zu744CB56mp5aOT44CBTUNV44CBVVNC44CBSTJD44CB6aGv56S644CBU0TjgIHlsI3lpJbmjqXpoK3igKbvvInjgILljYDloYrkuYvplpPnlZkg4omlIDE1MCDnmoTnqbrnmb3vvIzkuIDlgIvljYDloYrkuIDlgIsgc3BlY+OAggoyLiAqKuioiuiZn+W3pumAsuWPs+WHuioq77ya6Ly45YWl77yI6Zu75rqQ6YCy5L6G44CB5o6l6aCt44CB5oSf5ris5Zmo77yJ5pS+5bem6YKK77yM6Ly45Ye677yI6LKg6LyJ44CB5LiL5LiA57Sa77yJ5pS+5Y+z6YKK77ybSUMg5pS+5Y2A5aGK5Lit6ZaT44CCCjMuICoq6Zu75rqQ5Zyo5LiK44CB5Zyw5Zyo5LiLKirvvJrlhanohbPlhYPku7bvvIhS44CBQ+OAgUzjgIHkuozmpbXpq5TvvInnm7TmlL7vvIzmjqXpm7vmupDmiJboqIromZ/nmoTohbPlnKjkuIrvvIzmjqXlnLDnmoTohbPlnKjkuIvjgIIqKuWPquiDveeUqCBgcm90YCDoqr/mlrnlkJEqKu+8iDAgLyA5MCAvIDE4MCAvIDI3MO+8jOmghuaZgumHne+8m+eUqCBgLS1waW5zYCDmn6XlkITop5Lluqblk6rmlK/ohbPmnJ3kuIrvvInvvIwqKue1leWwjeS4jeimgeeCuuS6huaWueWQkeWwjeiqv+WFqeaUr+iFs+eahOe2sui3ryoq77yI5pyJ5qW15oCn55qE5YWD5Lu25pyD5o6l5Y+N77ybMjAyNi0xMi0xMSBDMzEgLyBDMzIg5bCx5piv6YCZ5qij6Yyv55qE77yJ44CCCjQuICoq5Y676ICm6Zu75a6557eK6Z2g5a6D5pyN5YuZ55qE6Zu75rqQ6IWzKirvvIjlkIzkuIDlgbTjgIHot53pm6IgNTDigJMxMjDvvInvvJvkuIrmi4kgLyDkuIvmi4npm7vpmLvpnaDov5HlroPnmoToqIromZ/ohbPvvJvmmbbmjK/oiIfosqDovInpm7vlrrnpnaDov5EgSUMg55qE5pm25oyv6IWz44CCCjUuICoq6ZaT6LedKirvvJrlhYPku7bkuYvplpMg4omlIDYw77yMSUMg5aSW5ZyN6KaB55WZ5Ye65ouJ57ea55qE6LWw6YGT77yI5q+P5YG0IOKJpSA4MO+8ieOAguW6p+aomeeUqCA1IOeahOWAjeaVuO+8jOaVuOWtl+S4jeimgeWvq+aIkOWtl+S4suOAggo2LiAqKue2sui3r+WQjeeosSoq77ya6Zu75rqQIC8g5Zyw5pS+6YCyIGBwb3dlcmAgLyBgZ3JvdW5kYO+8iOW3peWFt+acg+iHquWLleaUvumbu+a6kOespuiZn+OAgeavj+aUr+WcsOiFs+WQhOS4gOWAi+WcsOespuiZn++8ie+8m+acg+mAo+WIsOWFtuS7luWNgOWhiueahOe2sui3r+aUvumAsiBgZXh0ZXJuYWxg77yI5bel5YW35pyD5pS+5LiA5YCL57ay6Lev5qiZ57Gk77yJ77yb5Y2A5aGK5YWn6YOo55qE57ay6Lev5bel5YW35pyD55u05o6l55Wr57ea6YCj6LW35L6G44CCCgojIyMg6Kit6KiI57ay6KGo77yIMjAyNi0xMi0xMiDotbfvvIzlvLfliLbvvIkKCueVq+S7u+S9leWNgOWhiuS5i+WJje+8jOWFiOaKiuaVtOW8teadv+WtkOeahOaOpee3muWvq+aIkCoq5LiA5Lu96Kit6KiI57ay6KGoKirvvIzpgJnmmK/llK/kuIDnmoTmjqXnt5rkvp3mk5rvvJoKYHByb2plY3RzLzzlsIjmoYg+LzAyX3NjaGVtYXRpYy9kcmFmdHMvZGVzaWduX25ldGxpc3RfdjzniYg+Xzzml6XmnJ8+Lmpzb25gCmBgYGpzb24KeyJwaW5zIjogeyJVNC0xIjogIlZDQyIsICJVNC0yIjogIkdORCIsICJDOC0xIjogIkdORCIsICJDOC0yIjogIlZDQyJ9LCAibmMiOiBbIlU0LTQiXX0KYGBgCu+8iOS5n+WPr+S7peWvq+aIkCBgeyJuZXRzIjogeyJWQ0MiOiBbIlU0LTEiLCAiQzgtMiJdLCAuLi59LCAibmMiOiBbLi4uXX1g77yb6IWz6Jmf5pivIEVhc3lFREEg56ym6Jmf5LiK55qE6Jmf56K877yM55SoIGAtLXBpbnNgIOafpeOAgu+8iQotIOavj+WAiyBsYXlvdXQgc3BlYyDnmoQgYG5ldHNgIC8gYG5jYCDlv4XpoIjlkozoqK3oqIjntrLooajlrozlhajkuIDoh7TvvJpgc2NoX2RyYXcucHkgLS1uZXRsaXN0IDzoqK3oqIjntrLooag+YO+8iOaIliBzcGVjIOijoeWvqyBgIm5ldGxpc3QiOiAiPOi3r+W+kT4iYO+8ieacg+WcqOeVq+S5i+WJjemAkOiFs+avlOWwje+8jOS4jeS4gOiHtOWwsSoq5LuA6bq86YO95LiN55WrKirvvIzliJflh7rlk6rlub7mlK/ohbPkuI3lkIzjgIJgcHJvamVjdHMvYCDlupXkuIvnmoQgc3BlYyDmspLntaboqK3oqIjntrLooajmnIPooqvmi5LntZXjgIIKLSDopoHmlLnmjqXnt5rvvJrlhYjmlLnoqK3oqIjntrLooajvvIjlj6blrZjmlrDniYjmnKzjgIHlr6vpgLIgREVDSVNJT05TIOaIluW+heeiuuiqjeS6i+mghe+8ie+8jOWGjeaUuSBzcGVj44CC5LiN6KaB5Y+q5pS5IHNwZWMg6K6T5a6D44CM6YGO6Zec44CN44CCCgojIyMg5bel5YW377yaYHNjaF9kcmF3LnB5YO+8iOaTuuaUvuS5i+W+jOeahOS6i+mDveS6pOe1puWug++8iQoKMS4g55SoIE1DUCBgb3BlbmAg6ZaL5bCI5qGI5Y+W5b6XIGBzZXNzaW9uSWRg77yM55SoIGBpbml0X2RvY3NgIOaIliBgZG10X0JvYXJkLmdldEFsbEJvYXJkc0luZm8oKWAg5Y+W5b6X5Y6f55CG5ZyW6aCBIGBwYWdlVXVpZGDjgIIKMi4gKirlhYjmn6XohbPkvY3lho3mk7oqKu+8iOS4jeimgeiHquW3seaUvua4rOippuWFg+S7tu+8ie+8mgogICBgcHl0aG9uMyAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL3NjaF9kcmF3LnB5IC0tc2Vzc2lvbiA8c2Vzc2lvbklkPiAtLXBhZ2UgPHBhZ2VVdWlkPiAtLXBpbnMgPEPnt6jomZ8+IDxD57eo6JmfPiAuLi5g77yI5LiA5qyh5pyA5aSaIDgg5YCL77yb5ZCM5LiA5om56KaB5LiA5qyh5p+l5a6M77yM5LiN6KaB5Y+N6KaG6Kmm77ya5q+P5qyh5pS+572u5YaN5Yiq6Zmk6YO95pyD5Zyo6aCB6Z2i5qqU55WZ5LiL56m657SA6YyE77yJCiAgIOWbnuWCs+avj+WAi+aWmeiZn+WcqCByb3QgMCAvIDkwIC8gMTgwIC8gMjcwIOaZgu+8jOavj+aUr+iFs+eahOiFs+iZn+OAgeiFs+WQjeOAgeebuOWwjeWFg+S7tiB4LCB5IOeahOS9jee9ru+8iGBkeGAsIGBkeWDvvInoiIflh7rnt5rmlrnlkJHvvIhgbGVhdmVzYO+8ieOAgueUqOWug+axuuWumiByb3TvvIjlhanohbPlhYPku7bvvJrmjqXpm7vmupAgLyDoqIromZ/nmoTohbMgYGxlYXZlczogdXBg44CB5o6l5Zyw55qE6IWzIGBsZWF2ZXM6IGRvd25g77yJ6IiH5YWD5Lu26ZaT6Led77yI5byV6IWz5YmN5pa56KaB55WZIOKJpSAyNe+8ieOAggozLiDnlKggYHdyaXRlX2ZpbGVgIOWvqyBsYXlvdXQgc3BlY++8mmBwcm9qZWN0cy885bCI5qGIPi8wMl9zY2hlbWF0aWMvZHJhZnRzLzzljYDloYo+X2xheW91dF92POeJiD5fPOaXpeacnz4uanNvbmDvvJoKICAgYGBganNvbgogICB7InBhZ2UiOiAiPHBhZ2VVdWlkPiIsCiAgICAicGFydHMiOiBbeyJyZWYiOiAiVTQiLCAiY29kZSI6ICJDNDI3NjAyIiwgIngiOiA2MDAsICJ5IjogMzEwMCwgInJvdCI6IDB9LAogICAgICAgICAgICAgIHsicmVmIjogIkM4IiwgImNvZGUiOiAiQzE5NzAyIiwgIngiOiA0NDAsICJ5IjogMzA0MCwgInJvdCI6IDI3MH1dLAogICAgIm5ldHMiOiB7IlU0LTEiOiAiVkNDIiwgIlU0LTIiOiAiR05EIiwgIlU0LTMiOiAiVkNDIiwgIlU0LTUiOiAiM1YzIiwgIkM4LTEiOiAiR05EIiwgIkM4LTIiOiAiVkNDIn0sCiAgICAibmMiOiBbIlU0LTQiXSwgInBvd2VyIjogWyJWQ0MiLCAiM1YzIl0sICJncm91bmQiOiBbIkdORCJdLCAiZXh0ZXJuYWwiOiBbXX0KICAgYGBgCiAgIGBuZXRzYCDopoHliJflh7oqKuavj+S4gOaUr+imgeaOpeeahOiFsyoq77yI44CM5L2N6JmfLeiFs+iZn+OAje+8jOiFs+iZn+aYryBFYXN5RURBIOespuiZn+S4iueahOiZn+eivO+8ie+8m+S4jeaOpeeahOiFs+aUviBgbmNg44CCCjQuIHRlcm1pbmFsIOWft+ihjO+8iOS4gOWumueUqCBgcHl0aG9uM2Ag6ZaL6aCt77yM5LiN6KaB5YqgIGAyPiYxYCDnrYnph43lsI7lkJHvvInvvJoKICAgYHB5dGhvbjMgL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdG9vbHMvc2NyaXB0cy9zY2hfZHJhdy5weSAtLXNlc3Npb24gPHNlc3Npb25JZD4gLS1uZXRsaXN0IDzoqK3oqIjntrLooajlrozmlbTot6/lvpE+IDxzcGVjIOWujOaVtOi3r+W+kT5gCiAgIOW3peWFt+acg++8muaUvuWFg+S7tiDihpIg6K6A5Zue55yf5q2j55qE6IWz5L2NIOKGkiDnuZ7nt5rvvIjlj6rotbDmsLTlubMgLyDlnoLnm7TvvIzkuI3norDliKXmop3ntrLot6/nmoTohbPjgIHkuI3lnKjliKXmop3ntrLot6/nmoTnt5rkuIrovYnlvY7miJblgZzkuIvvvJvkuqTlj4nlj6/ku6XvvIxFYXN5RURBIOS6pOWPieS4jeacg+ebuOmAo++8ieKGkiDnlavnt5rjgIHpm7vmupAgLyDlnLDnrKbomZ/jgIHmqJnnsaTjgIFOQyDihpIg6K6A5Zue57ay6KGo6YCQ5qKd5qC45bCNIOKGkiDlnKggc3BlYyDml4HlrZggUE5H44CCCjUuIOeci+WbnuWCsyBKU09O77yaCiAgIC0gYG1pc21hdGNoZXNg77yI6Yyv6Kqk77yM5rKS5pyJ55Wr5Lu75L2V5p2x6KW/77yJ77yac3BlYyDlkozoqK3oqIjntrLooajkuI3kuIDoh7TvvIzpgJDmop3nhafokZfmlLkgc3BlY++8m2BoaW50c2Ag5pyD5oyH5Ye65bCN6Kq/57ay6Lev55qE5YWp6IWz5YWD5Lu2IOKGkiDmlLkgcm9044CCCiAgIC0gYG9rOiB0cnVlYCDkuJQgYHByb2JsZW1zOiBbXWAg5omN566X55Wr5aW944CCCiAgIC0gYGxhYmVsX2ZhbGxiYWNrYO+8mumAmeS6m+e2sui3r+aJvuS4jeWIsOS5vua3qOeahOi3r++8jOaUueeUqOaomeexpOmAo++8iOmAo+e3muS7jeato+eiuu+8jOS9huWcluS4jeWlveeci++8ieKGkiDmiornm7jpl5zlhYPku7bmi4nplovmiJbmj5vkvY3nva7vvIzph43nlavjgIIKICAgLSBgcGluc19ub3RfaW5fc3BlY2DvvJrnrKbomZ/kuIrmnInjgIFzcGVjIOaykuWvq+eahOiFsyDihpIg6KOc6YCyIGBuZXRzYCDmiJYgYG5jYOOAggogICAtIGBtaXNzaW5nYO+8iOmMr+iqpO+8ie+8muiFs+iZn+i3nyBFYXN5RURBIOespuiZn+WwjeS4jeS4iiDihpIg6Yyv6Kqk6KiK5oGv6KOh5pyJ56ym6Jmf55qE55yf5a+m6IWz6Jmf6IiH6IWz5ZCN77yM54Wn6JGX5pS544CCCjYuICoq5LiA5a6a6KaB55yLIFBORyoq77yIYHZpc2lvbl9hbmFseXplYCDoroAgc3BlYyDml4HnmoQgYC5wbmdg77yJ77ya5YWD5Lu25pyJ5rKS5pyJ54Wn5Yqf6IO95o6S44CB57ea5pyJ5rKS5pyJ5pOg5Zyo5LiA6LW344CB5pyJ5rKS5pyJ6Zuj5Lul6L6o6KqN55qE5Lqk5Y+J44CC5LiN5aW95bCx6YeN55Wr44CCCjcuIOmHjeeVq++8mk1DUCBgaW52b2tlYCDln7fooYwgYGNvZGVGaWxlOiAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9lYXN5ZWRhL2NsZWFyX3JlZ2lvbi5qc2DvvIxhcmdzIGB7InBhZ2UiLCAieDEiLCAieTEiLCAieDIiLCAieTIifWDvvIjnlKjlm57lgrPnmoQgYHJlZ2lvbmDvvInvvIzlho3mlLkgc3BlYyDph43ot5HjgIIqKuWPqua4heiHquW3semAmeWAi+WNgOWhiueahOevhOWcjeOAgioqCjguIOWFqOmDqOWNgOWhiueVq+WujO+8mk1DUCBgaW52b2tlYCDln7fooYwgYGNvZGVGaWxlOiAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9lYXN5ZWRhL2NoZWNrLmpzYO+8jGFyZ3MgYHsicGFnZSJ9YO+8mmBzaG9ydGVkYCDlv4XpoIjmmK8gMO+8jEVSQyDorablkYrpgJDmop3oqqrmmI7jgIIKOS4g5a2Y5qqU44CB6ZecIHNlc3Npb27vvIjopovkuIvnr4DvvInvvIzkuqTku5jmmYLpmYTmr4/lgIvljYDloYrnmoQgc3BlY+OAgVBORyDot6/lvpHoiIcgY2hlY2sg57WQ5p6c44CCCgojIyDkuqTku7bliY3oh6rmiJHmqqLmn6XvvIjlv4XlgZrvvIwyMDI2LTEyLTE2IOiAgemXhuaMh+ekuu+8iQoKYHNjaF9kcmF3LnB5YCDnmoQgYGNvbnNpc3RlbnQ6IG9rYCDlj6rku6PooajjgIzlnJblkozntrLooajkuIDoh7TjgI3vvIwqKuS4jeS7o+ihqOe2suihqOaIluaWmeiZn+aYr+WwjeeahCoq77yIMTItMTUgWjXvvJpSMTgg5pS+6Yyv5oiQIDEwMCBrzqnjgIFENSDpvYrntI3mjqXlj43vvIzlt6Xlhbfpg73poa/npLrpgJrpgY7vvInjgILmr4/nlavlrozkuIDljYDvvIzkuqTku7bliY3oh6rlt7HlgZrlrozkuIvpnaIgNCDpoIXvvIzntZDmnpzlr6vpgLLlm57loLHvvIzkuI3opoHnrYnogIHpl4bmiJYgS2lybyDmqqLmn6XvvJoKCjEuICoq5paZ6Jmf5bCN5pW45YC8KirvvJroroAgcmVzdWx0Lmpzb24g55qEIGBib21g77yI5a+m6Zqb5pS+5LiK55qE5Z6L6Jmf6IiH5pW45YC877yJ77yM6YCQ5LiA5bCN54Wn5paZ6Jmf6KGo55qE44CM55So6YCU77yP5oeJ5pyJ5YC844CN44CC5LiN56ym5bCx5pS5IHNwZWMg5Y+m5a2Y5paw54mI6YeN55Wr44CCCjIuICoq5qW15oCnKirvvJroroAgcmVzdWx0Lmpzb24g55qEIGBwb2xhcml0eWDvvIjmr4/poYbmnInmpbXmgKflhYPku7bnmoTohbPlkI0g4oaSIOe2sui3r++8ieOAguS6jOaltemrlOOAgUxFROOAgembu+aZtumrlOOAgeaciealteaAp+mbu+WuuemAkOmhhuWvq+WHuumbu+a1geaWueWQkeS4pueiuuiqjeWQiOeQhu+8jOS+i+Wmgu+8mgogICAtIOS4iumJl+S9jeS6jOaltemrlO+8mkHvvJ3oqIromZ/jgIFL77yd6Zu75rqQ77yb5LiL6YmX5L2N77yaS++8neioiuiZn+OAgUHvvJ1HTkTjgIIKICAgLSBMRUTvvJpBIOaOpemZkOa1gembu+mYu++8iOW+gOmbu+a6kO+8ie+8jEsg5o6l6ZaL6Zec77yI5b6AIEdORO+8ieOAggogICAtIE5QTu+8mkUg5o6lIEdORO+8iOS9juWBtOmWi+mXnO+8ie+8jEIg57aT6Zu76Zi75o6l5o6n5Yi26KiK6Jmf44CCCiAgIOaPm+aWmeiZn+aZgu+8jCoq5paw5paZ6Jmf55qEIHBpbjEg5Y+v6IO95pivIEEg5Lmf5Y+v6IO95pivIEsqKu+8iDEyLTE177yaYW1iZXIgQzcyOTI5MSBwaW4xPUHvvIzntqDoibIgQzUyNTI5ODQgcGluMT1L77yJ77yM5LiA5a6a6KaB6YeN5p+lIGAtLXBpbnNg44CCCjMuICoq55yL5ZyWKirvvJrnlKggYHZpc2lvbl9hbmFseXplYCDnnIsgcmVzdWx0Lmpzb24g55qEIFBOR++8muWFg+S7tuWSjOe3mumDveacieeVq+WHuuS+hu+8iOS4jeaYr+epuueZve+8ieOAgeaWh+Wtl+aykuacieWatOmHjemHjeeWiuOAgeaykuacieiiq+eVq+mdouWIh+aOieOAggo0LiAqKuS/ruatoyoq77ya5YmNIDMg6aCF5pyJ6Yyv5bCx6Ieq5bex5pS577yIc3BlYyDmiJbntrLooajlj6blrZjmlrDniYjvvInvvIzmr4/ljYDmnIDlpJogMyDmrKHvvJvntrLooajnmoTmlLnli5XopoHlj6blr6vkuIDku73orormm7ToqqrmmI7jgILlj6rmnInjgIzpnIDopoHnlKLlk4HmsbrlrprjgI3nmoTkuovvvIjkvovlpoIgTEVEIOmhj+iJsu+8ieaJjeWVj+iAgemXhuOAggoK5Zue5aCx56ys5LiA6KGM5Zu65a6a5a+r77ya44CM6Ieq5oiR5qqi5p+l77ya5paZ6JmfIE9L77yP5qW15oCnIE9L77yP5ZyW6Z2iIE9L44CN77yM5pyJ5ZWP6aGM5bCx5a+r5Ye65ZWP6aGM6IiH5L+u5q2j5pa55byP44CCCgojIyMg6auY6Kej5p6Q5bqmIFBOR++8iOmAkOWtl+aguOWwjeS9jeiZn++8j+mYu+WAvO+8jDIwMjYtMTItMTbvvIkKCnJlc3VsdC5qc29uIOeahCBQTkcg6Kej5p6Q5bqm5LiN5aSg6K6A5bCP5a2X44CC6KaB6YCQ5a2X5qC45bCN77yIRzIg5YWo6YOo55Wr5a6M55qE5pW06auU5qqi6KaW5b+F5YGa77yM5Zau5Y2A5pyJ55aR5ZWP5pmC5Lmf5Y+v55So77yJ77yaCgpgYGAKcHl0aG9uMyB0b29scy9zY3JpcHRzL3NjaF9leHBvcnRfcG5nLnB5IC0tc2Vzc2lvbiA8c2lkPiAtLXByb2plY3QgPOWwiOahiD4gWy0tcGFnZSBaNV0gWy0td2lkdGggMzYwMF0gWy0tdGlsZXMgMl0KYGBgCgotIOi8uOWHuuWIsCBgcHJvamVjdHMvPOWwiOahiD4vMDJfc2NoZW1hdGljL2RyYWZ0cy9oZC88WVlZWU1NREQ+LzzpoIHlkI0+LnBuZ2DvvJtgLS10aWxlcyAyYO+8iOaIliAz77yJ5Y+m5aSW5YiH5oiQIDLDlzLvvIgzw5cz77yJ5by15pyJ6YeN55aK55qE5bCP5ZyW44CCCi0g5LiN57WmIGAtLXBhZ2VgIOWwseWMr+WHuuWFqOmDqOmgge+8iOepuueZvemggeiHquWLleeVpemBju+8ieOAggotIOeUqCBgdmlzaW9uX2FuYWx5emVgIOS4gOasoeeci+S4gOW8teWwj+Wclu+8jOmAkOmhhuWwjeeFpyBgYm9tYCDnmoTkvY3omZ/jgIHmlbjlgLzjgIHmlpnomZ/jgIIKCiMjIOieouW5lemOluWumuacg+iukyBFYXN5RURBIOWBnOatou+8iDIwMjYtMTItMTXvvIkKCi0gRDUwME1BIOieouW5lemOluWumuaZgu+8jEVhc3lFREEg5LiN6JmV55CG5Lu75L2V5oyH5Luk77yM5Y+q5pyD562J5Yiw6YC+5pmC77yIMTItMTUgMTg6MTLvvZ4yMjozMiDlr6bkvovvvInjgIIKLSBgc2NoX2RyYXcucHlg44CBYHBhcnRfbG9va3VwLnB5YCDln7fooYzmmYLmnIPoh6rli5XorpPonqLluZXkv53mjIHkuI3pjpbvvIjmnIDlvozkuIDmrKHkvb/nlKjlvowgMzAg5YiG6ZCY77yJ77yM5Lim5YWI55SoIDE1IOenkueiuuiqjSBFYXN5RURBIOacieWbnuaHieOAggotIOWbnuWgseOAjOieouW5leW3sumOluWumuOAjeaIluOAjDE1IOenkuWFp+aykuacieWbnuaHieOAjeaZgu+8mioq5YGc5LiL5L6G5Zue5aCx6ICB6ZeG77yM5LiN6KaB6YeN6Kmm44CB5LiN6KaB6YeN6ZaLIEVhc3lFREHjgIHkuI3opoHlkbzlj6sgYWN0aXZhdGXvvI9vcGVuKirjgIIKCiMjIFNlc3Npb27vvIgqKuavj+WAiyBpbnZva2Ug6YO96KaB5bi2IHNlc3Npb24qKu+8jDIwMjYtMTItMDgg5a+m5ris77yJCgpgaW52b2tlYCDmspLluLYgYHNlc3Npb25gIOacg+iiqyBFYXN5RURBIOaLkue1le+8mmBWQUxJREFUSU9OX0VSUk9SOiAocm9vdCk6IG11c3QgaGF2ZSByZXF1aXJlZCBwcm9wZXJ0eSAnc2Vzc2lvbidg44CC5q2j56K66aCG5bqP77yaCgoxLiDplovlsIjmoYjlj5blvpcgc2Vzc2lvbu+8mgogICBgZWFzeWVkYV9wcm9fY2FsbGAg4oaSIGB7InBhdGgiOiAib3BlbiIsICJpbnB1dCI6IHsicGF0aCI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy885bCI5qGIPi8wMl9zY2hlbWF0aWMvZWFzeWVkYS88bmFtZT4vPG5hbWU+LmVwcmozIiwgImhlYWRsZXNzIjogdHJ1ZX19YAogICDihpIg5b6e5Zue5YKz55qEIGB2YWx1ZWAg5Y+W5Ye6IGBzZXNzaW9uSWRg77yI6KiY5LiL5L6G77yM5pW05YCL5q2l6amf6YO96KaB55So77yJ44CCCjIuIOavj+S4gOatpe+8mgogICBgZWFzeWVkYV9wcm9fY2FsbGAg4oaSIGB7InBhdGgiOiAiaW52b2tlIiwgImlucHV0IjogeyJzZXNzaW9uIjogIjxzZXNzaW9uSWQ+IiwgImNvZGUiOiAiPGFzeW5jIOWHveW8j+WFp+WuuT4iLCAiYXJncyI6IHsuLi59fX1gCiAgIC0gYGFyZ3NgIOW/hemgiOaYr+eJqeS7tu+8iOS4jeiDveaYr+mZo+WIl++8ie+8m+eoi+W8j+eivOeUqCBgX19DTElfXy5hcmdzYCDoroDjgIIKICAgLSDlm57lgrMgYG9rOnRydWVgIOWPquS7o+ihqOeoi+W8j+aciei3ke+8jOS4jeS7o+ihqOaTjeS9nOaIkOWKn++8muWcqOeoi+W8j+eivOijoeiHquW3seaqouafpee1kOaenO+8jOS4jeWwjeWwsSBgdGhyb3dg44CCCjMuIOaUtuWwvu+8mmB7InBhdGgiOiAic2Vzc2lvbi5jbG9zZSIsICJpbnB1dCI6IHsic2Vzc2lvbiI6ICI8c2Vzc2lvbklkPiIsICJkZXN0cm95IjogdHJ1ZX19YAo0LiDkuI3norrlrpogc2Vzc2lvbiDpgoTlnKjkuI3lnKjvvJpgeyJwYXRoIjogInNlc3Npb24ubGlzdCJ9YOOAggoKYHNlc3Npb24uYWJvcnRgIOacg+W8t+WItumXnOaOieS7u+S9leimlueql++8iOWMheaLrOWIpeeahCBBZ2VudCDnmoTvvInvvIzmnKrlrZjmqpTlhaflrrnmnIPpgbrlpLEg4oaSIOacg+i3s+WHuuiAgemXhuaJueWHhu+8jOW5s+W4uOS4jeimgeeUqOOAggoKIyMg5aSx5pWX6JmV55CG6IiH5Zue5aCx77yI5by35Yi277yJCgotICoq5q+P5qyh5aSx5pWX6YO96KaB5Zue5aCxIEVhc3lFREEg55qE6Yyv6Kqk5Luj56K86IiH5Y6f5paHKirvvIjkvovlpoIgYFZBTElEQVRJT05fRVJST1I6IChyb290KTogbXVzdCBoYXZlIHJlcXVpcmVkIHByb3BlcnR5ICdzZXNzaW9uJ2DvvInvvIzkuI3opoHlj6rlr6vjgIxzZXNzaW9uIOWkseaViOOAjeOAjOapi+aOpemAvuaZguOAjemAmemhnue1kOirluOAggotICoq5ZCM5LiA5YCL6Yyv6Kqk5Ye654++IDIg5qyh5bCx5YGcKirvvIzlnKjlm57opobkuK3liJflh7rvvJrlk6rkuIDmraXjgIHpgIHlh7rnmoQgYHBhdGhgIOiIhyBgaW5wdXRg77yI56iL5byP56K85Y+v56+A6YyE77yJ44CB6Yyv6Kqk5Luj56K86IiH5Y6f5paH44CB5L2g5Yik5pa355qE5Y6f5Zug44CB5LiL5LiA5q2l5bu66K2w44CC5LiN6KaB5LiA55u06YeN6Kmm44CCCi0g6YCj57qM5aSx5pWXIDMg5qyh77yMSGVybWVzIOacg+aaq+WBnOmAmeWAiyBNQ1Ag57SEIDYwIOenku+8iGBNQ1Agc2VydmVyICdlYXN5ZWRhJyBpcyB1bnJlYWNoYWJsZSBhZnRlciAzIGNvbnNlY3V0aXZlIGZhaWx1cmVzYO+8ieOAgumAmemAmuW4uOaYryoq6Ieq5bex55qE5Y+D5pW46Yyv6KqkKirpgKDmiJDvvIzkuI3mmK/kvLrmnI3lmajlo57mjonvvJvlhYjkv67lj4PmlbjvvIzkuI3opoHnrYnlroPmgaLlvqnlvozph43pgIHlkIzmqKPnmoTlkbzlj6vjgIIKLSBgb3BlbmAg5ZueIGBSRVFVRVNUX1RJTUVPVVRg77yIRWFzeUVEQSDoh6rlt7HnmoQgNjAg56eS5LiK6ZmQ77yJ77ya5pON5L2c5Y+v6IO95YW25a+m6YKE5Zyo6YCy6KGM44CC5YWI562JIDMwIOenku+8jOeUqCBgZG9jdG9yYCDnorroqo3kvLrmnI3lmajlnKjnt5rvvIzlho3nlKggYHNlc3Npb24ubGlzdGAg55yL6Kmy5bCI5qGI5piv5ZCm5bey57aT5pyJIHNlc3Npb27vvJvmnInlsLHnm7TmjqXnlKjvvIzmspLmnInmiY3ph43pgIHkuIDmrKEgYG9wZW5g44CC56ys5LqM5qyh5LuN6YC+5pmC5bCx5YGc5LiL5Zue5aCx44CCCi0g5q+P5qyh5ZG85Y+r55qE5pS+6KGMIC8g5pOL5LiL6IiH57WQ5p6c77yI5oiQ5Yqf5oiW6Yyv6Kqk5Luj56K844CB6KiK5oGv77yJ6YO96KiY5ZyoIGAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9sb2dzL2Vhc3llZGFfY2FsbHMuanNvbmxg77yM5Zue5aCx5pmC5Y+v5Lul5byV55So44CCCgojIyDmraXpqZ/vvIjmr4/kuIDmraXpg73opoHmqqLmn6Xlm57lgrMgYG9rYO+8iQoKfCAjIHwg5YuV5L2cIHwg5bey6amX6K2J6KaB6bueIHwKfC0tLXwtLS18LS0tfAp8IDEgfCDlu7rlsIjmoYggfCBgZG10X1Byb2plY3QuY3JlYXRlUHJvamVjdChuYW1lLCBuYW1lLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgZGVzYywgdW5kZWZpbmVkLCAiZXByajMiKWAg5Y+v6IO95Zue5YKzIGB1bmRlZmluZWRgIOS9huWvpumam+W3suW7uueri+WcqCBgfi9Eb2N1bWVudHMvRWFzeUVEQS1Qcm8vcHJvamVjdHMvPG5hbWU+L2DjgILkuYvlvoznlKggYG9wZW5g77yI5bi2IGBwYXRoYCDmjIflkJEgYDxuYW1lPi5lcHJqM2DjgIFgaGVhZGxlc3M6IHRydWVg77yJ6ZaL5ZWf5Y+W5b6XIHNlc3Npb27vvIzopovkuIrmlrnjgIxTZXNzaW9u44CNIHwKfCAyIHwg5bu65Y6f55CG5ZyWIC8gUENCIC8g5p2/5a2QIHwgYGRtdF9TY2hlbWF0aWMuY3JlYXRlU2NoZW1hdGljYOOAgWBkbXRfUGNiLmNyZWF0ZVBjYmDvvJvlm57oroAgYGdldFNjaGVtYXRpY0luZm9gIOeahCBgcGFyZW50Qm9hcmROYW1lYO+8jOaykuacieaJjSBgZG10X0JvYXJkLmNyZWF0ZUJvYXJkKHNjaFV1aWQsIHBjYlV1aWQpYOOAgueUqCBgZG10X0JvYXJkLmdldEFsbEJvYXJkc0luZm8oKWAg5Y+W5b6X5Y6f55CG5ZyW6aCBIFVVSUQg6IiHIFBDQiBVVUlEIHwKfCAzIHwg6ZaL5paH5Lu2IHwgYGRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudCh1dWlkKWAg5YaNIGB3YWl0Rm9yRG9jdW1lbnRSZWFkeWDvvJvkuI3plovmlofku7bvvIznlavluIMgQVBJIOmDveeEoeaViCB8CnwgNOKAkzcgfCAqKuaUvuWFg+S7tuOAgeS9jeiZn+OAgeaOpee3muOAgeaguOWwjee2suihqO+8muS4gOW+i+eUqOS4iuS4gOevgOeahCBgc2NoX2RyYXcucHlgKirvvIgyMDI2LTEyLTExIOi1t++8ieOAguS7peS4iyA04oCTNyDmmK/lt6Xlhbflhafpg6jlgZrnmoTkuovvvIzlj6rlnKjpmaTpjK/mmYLlj4PogIMgfCB8CnwgNCB8IOaUvuWFg+S7tiB8IGBsaWJfRGV2aWNlLmdldEJ5TGNzY0lkcygiQ+KApiIpYCDlj5blvpflmajku7Yg4oaSIGBzY2hfUHJpbWl0aXZlQ29tcG9uZW50LmNyZWF0ZShkZXYsIHgsIHksIHVuZGVmaW5lZCwgMCwgZmFsc2UsIHRydWUsIHRydWUpYO+8m+eUqCBgZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWRgIOiugOW8leiFs+eahCBgZ2V0U3RhdGVfUGluTnVtYmVyL1Bpbk5hbWUvWC9ZYCB8CnwgNSB8IOS9jeiZnyB8IGBzY2hfUHJpbWl0aXZlQ29tcG9uZW50Lm1vZGlmeShpZCwgeyBkZXNpZ25hdG9yOiAiVTEiIH0pYCB8CnwgNiB8IOaOpee3miB8IGBzY2hfUHJpbWl0aXZlV2lyZS5jcmVhdGUoW3gxLCB5MSwgeDIsIHkyXSwgIjzntrLot6/lkI0+Iilg77ya6LW36bue55SoKirlvJXohbPljp/lp4vluqfmqJkqKu+8iOS4jeimgeWbm+aNqOS6lOWFpe+8ie+8jOWQjOWQjee2sui3r+iHquWLlemAo+mAmiB8CnwgNyB8IOaguOWwjee2suihqCB8IGBKU09OLnBhcnNlKGF3YWl0IHNjaF9OZXRsaXN0LmdldE5ldGxpc3QoKSlgIOKGkiBgY29tcG9uZW50c1sqXS5wcm9wcy5EZXNpZ25hdG9yYCArIGBwaW5JbmZvTWFwW3Bpbl0ubmV0YO+8jOWSjOioreioiOaEj+WclumAkOiFs+avlOWwje+8jOS4jeS4gOiHtOWwseWBnCB8CnwgN2IgfCBFUkPvvIgqKuacque2kyBLaXJvIOmpl+itiSoq77yJIHwg5YWI55SoIGBoZWxwYCAvIGBjYWxsIGRvYy5hcGlgIOaJvuWOn+eQhuWcliBFUkMg55qEIEFQSe+8iOWPr+iDveWPqyBgc2NoX0RyYy5jaGVja2Ag5oiW6aGe5Ly85ZCN56ix77yJ77yM56K66KqN57C95ZCN5b6M5YaN5ZG85Y+r77yM5Y+W5b6X6YCa6YGO6IiH5ZCm6IiH5piO57Sw44CC56ys5LiA5qyh5L2/55So5pmC5oqK5om+5Yiw55qEIEFQSeOAgeWPg+aVuOOAgeWbnuWCs+agvOW8j+iIh+e1kOaenOWvq+mAsuWwiOahiCBgbG9ncy9g77yM5Lim5Zyo5Zue6KaG5Lit5Zue5aCx77yb5om+5LiN5Yiw5oiW5aSx5pWX5pmC5qiZ44CMRVJDIOacquWft+ihjOOAje+8jOS4jeimgeaNj+mAoOe1kOaenCB8CnwgOCB8IOWtmOWOn+eQhuWcliB8IGBzY2hfRG9jdW1lbnQuc2F2ZSgpYCB8CnwgOSB8IOWMr+WFpSBQQ0IgfCDplosgUENCIOaWh+S7tiDihpIgYHBjYl9Eb2N1bWVudC5pbXBvcnRDaGFuZ2VzKHVuZGVmaW5lZCwgdHJ1ZSlg77yIYGZvcmNlPXRydWVgIOS4jei3s+imlueql++8iSB8CnwgMTAgfCDmnb/moYYgfCBgcGNiX01hdGhQb2x5Z29uLmNyZWF0ZVBvbHlnb24oWyJSIiwgMCwgMCwgVywgSCwgMCwgMF0pYCDihpIgYHBjYl9QcmltaXRpdmVQb2x5bGluZS5jcmVhdGUoIiIsIDExLCBwb2x5LCAxMCwgZmFsc2UpYOOAgioqUENCIOWWruS9jSBtaWwqKu+8iDEgbW0gPSAzOS4zNyBtaWzvvInvvJvlpJrpgorlvaLnlKggU1ZHIOW6p+aome+8iHkg5ZCR5LiL77yJ77yM5YWD5Lu25bqn5qiZ55So56yb5Y2h5YWS77yIeSDlkJHkuIrvvInihpIg5p2/5YWnIHkg54K66LKg5YC8IHwKfCAxMSB8IOaTuuS7tiB8IGBwY2JfUHJpbWl0aXZlQ29tcG9uZW50Lm1vZGlmeShpZCwgeyB4LCB5IH0pYO+8m+mbouadv+ahhuiHs+WwkSAwLjUgbW0gfAp8IDEyIHwg6Ieq5YuV5L2I57eaIHwgYHBjYl9Eb2N1bWVudC5jbGVhclJvdXRpbmcoKWAg4oaSIGBwY2JfRG9jdW1lbnQuYXV0b1JvdXRpbmcoKWDvvIjpm6Lnt5rlj6/nlKjvvIzmnIDlpJogOTAwIOenku+8ie+8m+aqouafpSBgc3VjY2Vzc05ldHNDb3VudCA9PSB0b3RhbE5ldHNDb3VudGDvvIzlho3nlKggYGdldFJhdGxpbmVzKClgIOeiuuiqjSBgdG90YWwgPT0gMGAgfAp8IDEzIHwgRFJDIHwgYHBjYl9EcmMuY2hlY2soZmFsc2UsIGZhbHNlLCBmYWxzZSlgIOWbnuWCs+aYr+WQpumAmumBju+8m2BjaGVjayhmYWxzZSwgZmFsc2UsIHRydWUpYCDlj5blvpfmmI7ntLAgfAp8IDE0IHwg5a2YIFBDQiB8IGBwY2JfRG9jdW1lbnQuc2F2ZSgpYO+8m2hlYWRsZXNzIOWPr+iDveWbniB0cnVlIOS9huacquiQveebpCDihpIg5Zue5aCx5pmC5YiX5Ye6IGAuZXBjYjJgIOaqlOahiOaZgumWk+iIh+Wkp+WwjyB8CnwgMTUgfCDmlLblsL4gfCBgeyJwYXRoIjogInNlc3Npb24uY2xvc2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiZGVzdHJveSI6IHRydWV9fWAgfAoKIyMg5Zue5aCx5pmC6KaB5a+r5riF5qWaCgotIOWwiOahiOi3r+W+keOAgeWOn+eQhuWclumggeiIhyBQQ0IgVVVJROOAgeavj+S4gOatpee1kOaenOOAggotIOe2suihqOaguOWwjee1kOaenO+8iOW5vuWAi+W8leiFs+OAgeacieaykuacieS4jeS4gOiHtO+8ie+8m0VSQyDntZDmnpzoiIfmmI7ntLDvvIzmiJbjgIxFUkMg5pyq5Z+36KGM44CN6IiH5Y6f5Zug44CCCi0g6Ieq5YuV5L2I57ea57ay6Lev5pW444CB5Ymp6aSY6aOb57ea44CBRFJDIOe1kOaenOiIh+aYjue0sOOAggotIOmAmeaYr+iNieeov++8m+iHquWLleS9iOe3muacquWBmumYu+aKl+OAgembu+a1geOAgVJGIOiAg+mHj++8jCoq5LiN5Luj6KGoIEcyIC8gRzMg6YCa6YGOKirjgIIKLSDkuI3ovLjlh7ogR2VyYmVyIC8gQk9NIC8gQ1BM77yIRzPjgIFHNSDmnKrmibnlh4bvvInjgIIKCuWPg+iAg+WvpuS9nO+8iEtpcm8g6amX6K2J6IWz5pys77yM5ZSv6K6A77yJ77yaYC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Byb2plY3RzL19lZGFfdGVzdHMvYAo=
+---
+name: easyeda-design-recipe
+description: "electronics-agent（原理圖）與 pcb-agent（PCB）共用：用 EasyEDA MCP 在 EasyEDA Pro 畫原理圖與 PCB 的已驗證步驟（Kiro 2026-12-03 實測）：開專案、依 LCSC 編號放元件、帶網路名稱接線、網表核對、ERC（未驗證）、匯入 PCB、板框、擺件、自動佈線、DRC、存檔。要在 EasyEDA 建立或修改設計時先讀。"
+version: 0.4.4
+platforms: [linux]
+metadata:
+  hermes:
+    tags: [EasyEDA, Schematic, PCB, AutoRoute, DRC]
+---
+
+# easyeda-design-recipe：EasyEDA 原理圖 → PCB 已驗證步驟
+
+先遵守 `ai-electronics-workflow`。**G1 未經老闆批准，不得建立正式 Schematic；G3 未批准，不得輸出正式 Gerber。** 批准前只能做草稿專案，專案名稱要含 `draft`。
+
+## 分工（2026-12-08 老闆決定）
+
+| 誰 | 做哪幾步 | 對應關卡 |
+|---|---|---|
+| electronics-agent（orgarch-rd；MS-7A37 為 orgarch-hw） | 1–8 與 ERC：建專案與原理圖頁、放元件、位號、接線、網表核對、ERC、存原理圖 | G2 |
+| pcb-agent（orgarch-product；MS-7A37 為 orgarch-pcb） | 9–15：從 electronics 存好的專案匯入 PCB、板框、擺件、佈線、DRC、存 PCB | G3 |
+
+- **同一時間只能有一個 Agent 操作同一個 EasyEDA 專案。** electronics 交棒前必須 `sch_Document.save()` 並關閉 session（第 15 步），在交棒訊息寫明專案路徑（`~/Documents/EasyEDA-Pro/projects/<name>/<name>.eprj3`）、原理圖頁 UUID、網表核對與 ERC 結果。
+- pcb-agent 不改原理圖；發現原理圖錯誤時寫進待確認事項，交回 electronics。electronics 不做 PCB 步驟。
+
+## 工具
+
+- 只用 EasyEDA MCP：`mcp__easyeda__easyeda_pro_help`、`..._discover`、`..._call`。每次呼叫都經過 `easyeda-guard` 外掛檢查（2026-12-08 起）：一般畫圖與唯讀查詢直接執行；匯出 Gerber / BOM / CPL、刪除專案或文件、讀寫檔案系統、連網、`mode` / `config` 會被擋下（被擋就停下並寫進待確認事項，**不要改寫程式碼繞過**）；`stop`、開專案目錄外的檔案會跳出老闆批准。所有呼叫都記錄在 `ai-electronics/logs/easyeda_calls.jsonl`。
+- **`easyeda_pro_call` 一定要帶 `path`**（命令路徑，例如 `invoke`；不確定時先用 `easyeda_pro_help` 不帶 path 看頂層，或 `easyeda_pro_discover` 搜尋），參數放在 `input` 物件。漏掉 `path` 會直接報錯、不會執行。
+- 回傳太大時，Hermes 會把完整結果存到 `$TMPDIR/hermes-results/<id>.txt`（每個 profile 自己的 `cache/scratch`，不是 /tmp），用 `read_file` 讀該路徑即可，不要改用 terminal 繞路。
+- 先用 `help` / `call doc.api` 確認簽名，**不要憑記憶寫參數**。
+- 程式碼用 `call` 執行 `invoke`（`--code` 或 `--code-file`，資料用 `__CLI__.args` 傳），**每一步一個 invoke**，失敗才容易定位。
+- 每一步前在回覆中說明這一步要做什麼（老闆在群組看得到進度）；跳出批准時等老闆決定。
+
+> EasyEDA 操作參考（Source API、等待同步點、session、doc 查詢）：skill `easyeda-cli`（EasyEDA 官方，2026-12-12 安裝）。
+> 檔案格式參考（欄位定義、檔案驗證）：skill `easyeda-format`（EasyEDA 官方，2026-12-12 安裝）。它只用來查格式與檢查檔案，**畫圖仍照下節用 `sch_draw.py`**。
+
+## 原理圖畫法（2026-12-11 起，強制）
+
+原理圖要畫成人看得懂的圖：**依功能擺放元件，元件之間畫真正的線**。不要再用「每支腳拉一小段線加標籤」的畫法（那只有網表對，人看不出電路）。
+
+### 擺放規則（你決定，寫進 layout spec）
+
+1. **一張圖分區塊**，一個功能一個區塊（電源輸入、充電、穩壓、MCU、USB、I2C、顯示、SD、對外接頭…）。區塊之間留 ≥ 150 的空白，一個區塊一個 spec。
+2. **訊號左進右出**：輸入（電源進來、接頭、感測器）放左邊，輸出（負載、下一級）放右邊；IC 放區塊中間。
+3. **電源在上、地在下**：兩腳元件（R、C、L、二極體）直放，接電源或訊號的腳在上，接地的腳在下。**只能用 `rot` 調方向**（0 / 90 / 180 / 270，順時針；用 `--pins` 查各角度哪支腳朝上），**絕對不要為了方向對調兩支腳的網路**（有極性的元件會接反；2026-12-11 C31 / C32 就是這樣錯的）。
+4. **去耦電容緊靠它服務的電源腳**（同一側、距離 50–120）；上拉 / 下拉電阻靠近它的訊號腳；晶振與負載電容靠近 IC 的晶振腳。
+5. **間距**：元件之間 ≥ 60，IC 外圍要留出拉線的走道（每側 ≥ 80）。座標用 5 的倍數，數字不要寫成字串。
+6. **網路名稱**：電源 / 地放進 `power` / `ground`（工具會自動放電源符號、每支地腳各一個地符號）；會連到其他區塊的網路放進 `external`（工具會放一個網路標籤）；區塊內部的網路工具會直接畫線連起來。
+
+### 設計網表（2026-12-12 起，強制）
+
+畫任何區塊之前，先把整張板子的接線寫成**一份設計網表**，這是唯一的接線依據：
+`projects/<專案>/02_schematic/drafts/design_netlist_v<版>_<日期>.json`
+```json
+{"pins": {"U4-1": "VCC", "U4-2": "GND", "C8-1": "GND", "C8-2": "VCC"}, "nc": ["U4-4"]}
+```
+（也可以寫成 `{"nets": {"VCC": ["U4-1", "C8-2"], ...}, "nc": [...]}`；腳號是 EasyEDA 符號上的號碼，用 `--pins` 查。）
+- 每個 layout spec 的 `nets` / `nc` 必須和設計網表完全一致：`sch_draw.py --netlist <設計網表>`（或 spec 裡寫 `"netlist": "<路徑>"`）會在畫之前逐腳比對，不一致就**什麼都不畫**，列出哪幾支腳不同。`projects/` 底下的 spec 沒給設計網表會被拒絕。
+- 要改接線：先改設計網表（另存新版本、寫進 DECISIONS 或待確認事項），再改 spec。不要只改 spec 讓它「過關」。
+
+### 工具：`sch_draw.py`（擺放之後的事都交給它）
+
+1. 用 MCP `open` 開專案取得 `sessionId`，用 `init_docs` 或 `dmt_Board.getAllBoardsInfo()` 取得原理圖頁 `pageUuid`。
+2. **先查腳位再擺**（不要自己放測試元件）：
+   `python3 /home/alex_chiang/ai-electronics/tools/scripts/sch_draw.py --session <sessionId> --page <pageUuid> --pins <C編號> <C編號> ...`（一次最多 8 個；同一批要一次查完，不要反覆試：每次放置再刪除都會在頁面檔留下空紀錄）
+   回傳每個料號在 rot 0 / 90 / 180 / 270 時，每支腳的腳號、腳名、相對元件 x, y 的位置（`dx`, `dy`）與出線方向（`leaves`）。用它決定 rot（兩腳元件：接電源 / 訊號的腳 `leaves: up`、接地的腳 `leaves: down`）與元件間距（引腳前方要留 ≥ 25）。
+3. 用 `write_file` 寫 layout spec：`projects/<專案>/02_schematic/drafts/<區塊>_layout_v<版>_<日期>.json`：
+   ```json
+   {"page": "<pageUuid>",
+    "parts": [{"ref": "U4", "code": "C427602", "x": 600, "y": 3100, "rot": 0},
+              {"ref": "C8", "code": "C19702", "x": 440, "y": 3040, "rot": 270}],
+    "nets": {"U4-1": "VCC", "U4-2": "GND", "U4-3": "VCC", "U4-5": "3V3", "C8-1": "GND", "C8-2": "VCC"},
+    "nc": ["U4-4"], "power": ["VCC", "3V3"], "ground": ["GND"], "external": []}
+   ```
+   `nets` 要列出**每一支要接的腳**（「位號-腳號」，腳號是 EasyEDA 符號上的號碼）；不接的腳放 `nc`。
+4. terminal 執行（一定用 `python3` 開頭，不要加 `2>&1` 等重導向）：
+   `python3 /home/alex_chiang/ai-electronics/tools/scripts/sch_draw.py --session <sessionId> --netlist <設計網表完整路徑> <spec 完整路徑>`
+   工具會：放元件 → 讀回真正的腳位 → 繞線（只走水平 / 垂直，不碰別條網路的腳、不在別條網路的線上轉彎或停下；交叉可以，EasyEDA 交叉不會相連）→ 畫線、電源 / 地符號、標籤、NC → 讀回網表逐條核對 → 在 spec 旁存 PNG。
+5. 看回傳 JSON：
+   - `mismatches`（錯誤，沒有畫任何東西）：spec 和設計網表不一致，逐條照著改 spec；`hints` 會指出對調網路的兩腳元件 → 改 rot。
+   - `ok: true` 且 `problems: []` 才算畫好。
+   - `label_fallback`：這些網路找不到乾淨的路，改用標籤連（連線仍正確，但圖不好看）→ 把相關元件拉開或換位置，重畫。
+   - `pins_not_in_spec`：符號上有、spec 沒寫的腳 → 補進 `nets` 或 `nc`。
+   - `missing`（錯誤）：腳號跟 EasyEDA 符號對不上 → 錯誤訊息裡有符號的真實腳號與腳名，照著改。
+6. **一定要看 PNG**（`vision_analyze` 讀 spec 旁的 `.png`）：元件有沒有照功能排、線有沒有擠在一起、有沒有難以辨認的交叉。不好就重畫。
+7. 重畫：MCP `invoke` 執行 `codeFile: /home/alex_chiang/ai-electronics/tools/easyeda/clear_region.js`，args `{"page", "x1", "y1", "x2", "y2"}`（用回傳的 `region`），再改 spec 重跑。**只清自己這個區塊的範圍。**
+8. 全部區塊畫完：MCP `invoke` 執行 `codeFile: /home/alex_chiang/ai-electronics/tools/easyeda/check.js`，args `{"page"}`：`shorted` 必須是 0，ERC 警告逐條說明。
+9. 存檔、關 session（見下節），交付時附每個區塊的 spec、PNG 路徑與 check 結果。
+
+## 交件前自我檢查（必做，2026-12-16 老闆指示）
+
+`sch_draw.py` 的 `consistent: ok` 只代表「圖和網表一致」，**不代表網表或料號是對的**（12-15 Z5：R18 放錯成 100 kΩ、D5 齊納接反，工具都顯示通過）。每畫完一區，交件前自己做完下面 4 項，結果寫進回報，不要等老闆或 Kiro 檢查：
+
+1. **料號對數值**：讀 result.json 的 `bom`（實際放上的型號與數值），逐一對照料號表的「用途／應有值」。不符就改 spec 另存新版重畫。
+2. **極性**：讀 result.json 的 `polarity`（每顆有極性元件的腳名 → 網路）。二極體、LED、電晶體、有極性電容逐顆寫出電流方向並確認合理，例如：
+   - 上鉗位二極體：A＝訊號、K＝電源；下鉗位：K＝訊號、A＝GND。
+   - LED：A 接限流電阻（往電源），K 接開關（往 GND）。
+   - NPN：E 接 GND（低側開關），B 經電阻接控制訊號。
+   換料號時，**新料號的 pin1 可能是 A 也可能是 K**（12-15：amber C729291 pin1=A，綠色 C5252984 pin1=K），一定要重查 `--pins`。
+3. **看圖**：用 `vision_analyze` 看 result.json 的 PNG：元件和線都有畫出來（不是空白）、文字沒有嚴重重疊、沒有被畫面切掉。
+4. **修正**：前 3 項有錯就自己改（spec 或網表另存新版），每區最多 3 次；網表的改動要另寫一份變更說明。只有「需要產品決定」的事（例如 LED 顏色）才問老闆。
+
+回報第一行固定寫：「自我檢查：料號 OK／極性 OK／圖面 OK」，有問題就寫出問題與修正方式。
+
+### 高解析度 PNG（逐字核對位號／阻值，2026-12-16）
+
+result.json 的 PNG 解析度不夠讀小字。要逐字核對（G2 全部畫完的整體檢視必做，單區有疑問時也可用）：
+
+```
+python3 tools/scripts/sch_export_png.py --session <sid> --project <專案> [--page Z5] [--width 3600] [--tiles 2]
+```
+
+- 輸出到 `projects/<專案>/02_schematic/drafts/hd/<YYYYMMDD>/<頁名>.png`；`--tiles 2`（或 3）另外切成 2×2（3×3）張有重疊的小圖。
+- 不給 `--page` 就匯出全部頁（空白頁自動略過）。
+- 用 `vision_analyze` 一次看一張小圖，逐顆對照 `bom` 的位號、數值、料號。
+
+## 螢幕鎖定會讓 EasyEDA 停止（2026-12-15）
+
+- D500MA 螢幕鎖定時，EasyEDA 不處理任何指令，只會等到逾時（12-15 18:12～22:32 實例）。
+- `sch_draw.py`、`part_lookup.py` 執行時會自動讓螢幕保持不鎖（最後一次使用後 30 分鐘），並先用 15 秒確認 EasyEDA 有回應。
+- 回報「螢幕已鎖定」或「15 秒內沒有回應」時：**停下來回報老闆，不要重試、不要重開 EasyEDA、不要呼叫 activate／open**。
+
+## Session（**每個 invoke 都要帶 session**，2026-12-08 實測）
+
+`invoke` 沒帶 `session` 會被 EasyEDA 拒絕：`VALIDATION_ERROR: (root): must have required property 'session'`。正確順序：
+
+1. 開專案取得 session：
+   `easyeda_pro_call` → `{"path": "open", "input": {"path": "/home/alex_chiang/ai-electronics/projects/<專案>/02_schematic/easyeda/<name>/<name>.eprj3", "headless": true}}`
+   → 從回傳的 `value` 取出 `sessionId`（記下來，整個步驟都要用）。
+2. 每一步：
+   `easyeda_pro_call` → `{"path": "invoke", "input": {"session": "<sessionId>", "code": "<async 函式內容>", "args": {...}}}`
+   - `args` 必須是物件（不能是陣列）；程式碼用 `__CLI__.args` 讀。
+   - 回傳 `ok:true` 只代表程式有跑，不代表操作成功：在程式碼裡自己檢查結果，不對就 `throw`。
+3. 收尾：`{"path": "session.close", "input": {"session": "<sessionId>", "destroy": true}}`
+4. 不確定 session 還在不在：`{"path": "session.list"}`。
+
+`session.abort` 會強制關掉任何視窗（包括別的 Agent 的），未存檔內容會遺失 → 會跳出老闆批准，平常不要用。
+
+## 失敗處理與回報（強制）
+
+- **每次失敗都要回報 EasyEDA 的錯誤代碼與原文**（例如 `VALIDATION_ERROR: (root): must have required property 'session'`），不要只寫「session 失效」「橋接逾時」這類結論。
+- **同一個錯誤出現 2 次就停**，在回覆中列出：哪一步、送出的 `path` 與 `input`（程式碼可節錄）、錯誤代碼與原文、你判斷的原因、下一步建議。不要一直重試。
+- 連續失敗 3 次，Hermes 會暫停這個 MCP 約 60 秒（`MCP server 'easyeda' is unreachable after 3 consecutive failures`）。這通常是**自己的參數錯誤**造成，不是伺服器壞掉；先修參數，不要等它恢復後重送同樣的呼叫。
+- `open` 回 `REQUEST_TIMEOUT`（EasyEDA 自己的 60 秒上限）：操作可能其實還在進行。先等 30 秒，用 `doctor` 確認伺服器在線，再用 `session.list` 看該專案是否已經有 session；有就直接用，沒有才重送一次 `open`。第二次仍逾時就停下回報。
+- 每次呼叫的放行 / 擋下與結果（成功或錯誤代碼、訊息）都記在 `/home/alex_chiang/ai-electronics/logs/easyeda_calls.jsonl`，回報時可以引用。
+
+## 步驟（每一步都要檢查回傳 `ok`）
+
+| # | 動作 | 已驗證要點 |
+|---|---|---|
+| 1 | 建專案 | `dmt_Project.createProject(name, name, undefined, undefined, desc, undefined, "eprj3")` 可能回傳 `undefined` 但實際已建立在 `~/Documents/EasyEDA-Pro/projects/<name>/`。之後用 `open`（帶 `path` 指向 `<name>.eprj3`、`headless: true`）開啟取得 session，見上方「Session」 |
+| 2 | 建原理圖 / PCB / 板子 | `dmt_Schematic.createSchematic`、`dmt_Pcb.createPcb`；回讀 `getSchematicInfo` 的 `parentBoardName`，沒有才 `dmt_Board.createBoard(schUuid, pcbUuid)`。用 `dmt_Board.getAllBoardsInfo()` 取得原理圖頁 UUID 與 PCB UUID |
+| 3 | 開文件 | `dmt_EditorControl.openDocument(uuid)` 再 `waitForDocumentReady`；不開文件，畫布 API 都無效 |
+| 4–7 | **放元件、位號、接線、核對網表：一律用上一節的 `sch_draw.py`**（2026-12-11 起）。以下 4–7 是工具內部做的事，只在除錯時參考 | |
+| 4 | 放元件 | `lib_Device.getByLcscIds("C…")` 取得器件 → `sch_PrimitiveComponent.create(dev, x, y, undefined, 0, false, true, true)`；用 `getAllPinsByPrimitiveId` 讀引腳的 `getState_PinNumber/PinName/X/Y` |
+| 5 | 位號 | `sch_PrimitiveComponent.modify(id, { designator: "U1" })` |
+| 6 | 接線 | `sch_PrimitiveWire.create([x1, y1, x2, y2], "<網路名>")`：起點用**引腳原始座標**（不要四捨五入），同名網路自動連通 |
+| 7 | 核對網表 | `JSON.parse(await sch_Netlist.getNetlist())` → `components[*].props.Designator` + `pinInfoMap[pin].net`，和設計意圖逐腳比對，不一致就停 |
+| 7b | ERC（**未經 Kiro 驗證**） | 先用 `help` / `call doc.api` 找原理圖 ERC 的 API（可能叫 `sch_Drc.check` 或類似名稱），確認簽名後再呼叫，取得通過與否與明細。第一次使用時把找到的 API、參數、回傳格式與結果寫進專案 `logs/`，並在回覆中回報；找不到或失敗時標「ERC 未執行」，不要捏造結果 |
+| 8 | 存原理圖 | `sch_Document.save()` |
+| 9 | 匯入 PCB | 開 PCB 文件 → `pcb_Document.importChanges(undefined, true)`（`force=true` 不跳視窗） |
+| 10 | 板框 | `pcb_MathPolygon.createPolygon(["R", 0, 0, W, H, 0, 0])` → `pcb_PrimitivePolyline.create("", 11, poly, 10, false)`。**PCB 單位 mil**（1 mm = 39.37 mil）；多邊形用 SVG 座標（y 向下），元件座標用笛卡兒（y 向上）→ 板內 y 為負值 |
+| 11 | 擺件 | `pcb_PrimitiveComponent.modify(id, { x, y })`；離板框至少 0.5 mm |
+| 12 | 自動佈線 | `pcb_Document.clearRouting()` → `pcb_Document.autoRouting()`（離線可用，最多 900 秒）；檢查 `successNetsCount == totalNetsCount`，再用 `getRatlines()` 確認 `total == 0` |
+| 13 | DRC | `pcb_Drc.check(false, false, false)` 回傳是否通過；`check(false, false, true)` 取得明細 |
+| 14 | 存 PCB | `pcb_Document.save()`；headless 可能回 true 但未落盤 → 回報時列出 `.epcb2` 檔案時間與大小 |
+| 15 | 收尾 | `{"path": "session.close", "input": {"session": "<sessionId>", "destroy": true}}` |
+
+## 回報時要寫清楚
+
+- 專案路徑、原理圖頁與 PCB UUID、每一步結果。
+- 網表核對結果（幾個引腳、有沒有不一致）；ERC 結果與明細，或「ERC 未執行」與原因。
+- 自動佈線網路數、剩餘飛線、DRC 結果與明細。
+- 這是草稿；自動佈線未做阻抗、電流、RF 考量，**不代表 G2 / G3 通過**。
+- 不輸出 Gerber / BOM / CPL（G3、G5 未批准）。
+
+參考實作（Kiro 驗證腳本，唯讀）：`/home/alex_chiang/ai-electronics/projects/_eda_tests/`

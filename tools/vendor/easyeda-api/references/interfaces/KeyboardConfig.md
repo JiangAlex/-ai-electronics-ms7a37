@@ -1,1 +1,61 @@
-IyBLZXlib2FyZENvbmZpZyBpbnRlcmZhY2UKCumUruebmOWvvOiIqumFjee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBLZXlib2FyZENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbdXNlRXhjZWxEZWZhdWx0cz9dKC4vS2V5Ym9hcmRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5ZCv55SoIEV4Y2VsIOm7mOiupOW/q+aNt+mUru+8iOKGkeKGky9Ib21lL0VuZC9FbnRlci9GMi9DdHJsK0EvRXNjYXBlIOetie+8ie+8jOm7mOiupCB0cnVlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHVzZWV4Y2VsZGVmYXVsdHMKCiMgS2V5Ym9hcmRDb25maWcudXNlRXhjZWxEZWZhdWx0cyBwcm9wZXJ0eQoK5piv5ZCm5ZCv55SoIEV4Y2VsIOm7mOiupOW/q+aNt+mUru+8iOKGkeKGky9Ib21lL0VuZC9FbnRlci9GMi9DdHJsK0EvRXNjYXBlIOetie+8ie+8jOm7mOiupCB0cnVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXNlRXhjZWxEZWZhdWx0cz86IGJvb2xlYW47CmBgYAo=
+# KeyboardConfig interface
+
+键盘导航配置
+
+## Signature
+
+```typescript
+interface KeyboardConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[useExcelDefaults?](./KeyboardConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否启用 Excel 默认快捷键（↑↓/Home/End/Enter/F2/Ctrl+A/Escape 等），默认 true
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### useexceldefaults
+
+# KeyboardConfig.useExcelDefaults property
+
+是否启用 Excel 默认快捷键（↑↓/Home/End/Enter/F2/Ctrl+A/Escape 等），默认 true
+
+## Signature
+
+```typescript
+useExcelDefaults?: boolean;
+```

@@ -1,1 +1,254 @@
-IyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0IGludGVyZmFjZQoK5Y2K5b6E5qCH5rOo5Z2Q5qCH6ZuGCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUHJpbWl0aXZlRGltZW5zaW9uUmFkaXVzQ29vcmRpbmF0ZVNldApgYGAKCiMjIFJlbWFya3MKCuWNiuW+hOWAvOS4jemaj+WdkOagh+e7meWumu+8jOeUseiiq+agh+azqOeahOakreWchiAvIOWchuW8p+W9k+WJjeWHoOS9leeul+WHuu+8jOWbvuW9ouS4gOaUueagh+azqOWAvOiHquWKqOabtOaWsO+8m+S4ieS4quaOp+WItueCueWIhuWIq+aYr+eureWktOiQveeCueOAgeW8lee6v+Wkluerr+OAgeagh+azqOaWh+Wtl+mUmueCue+8m+WIoOmZpOiiq+agh+azqOeahOakreWchiAvIOWchuW8p+WbvuWFg+aXtu+8jOWFs+iBlOeahOWNiuW+hOagh+azqOS8muiiq+e6p+iBlOWIoOmZpAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltlbGxpcHNlSWRdKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrooqvmoIfms6jnmoTmpK3lnIYgLyDlnIblvKflm77lhYMgSUTvvIzmoIfms6jlgLzlj5boh6ror6Xlm77lhYMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoZWFkWF0oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCueureWktOiQveeCuSBYIOWdkOagh++8iHB477yJ77yM6aG76JC95Zyo6KKr5qCH5rOo55qE5qSt5ZyGIC8g5ZyG5byn5LiKCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaGVhZFldKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrnrq3lpLTokL3ngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uP10oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDml4vovazop5LluqbvvIjluqbvvIzpgIbml7bpkojkuLrmraPvvInvvIzkuI3kvKDkuLogMAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RhaWxYXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uUmFkaXVzQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5byV57q/5aSW56uvIFgg5Z2Q5qCH77yIcHjvvInvvIzlj6rlhrPlrprlvJXnur/plb/luqbkuI7mnJ3lkJEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0YWlsWV0oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuW8lee6v+WkluerryBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGV4dFhdKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmoIfms6jmloflrZfkvY3nva4gWCDlnZDmoIfvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHRZXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uUmFkaXVzQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5qCH5rOo5paH5a2X5L2N572uIFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZWxsaXBzZWlkCgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQuZWxsaXBzZUlkIHByb3BlcnR5CgrooqvmoIfms6jnmoTmpK3lnIYgLyDlnIblvKflm77lhYMgSUTvvIzmoIfms6jlgLzlj5boh6ror6Xlm77lhYMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbGxpcHNlSWQ6IHN0cmluZzsKYGBgCgojIyMgaGVhZHgKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uUmFkaXVzQ29vcmRpbmF0ZVNldC5oZWFkWCBwcm9wZXJ0eQoK566t5aS06JC954K5IFgg5Z2Q5qCH77yIcHjvvInvvIzpobvokL3lnKjooqvmoIfms6jnmoTmpK3lnIYgLyDlnIblvKfkuIoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWFkWDogbnVtYmVyOwpgYGAKCiMjIyBoZWFkeQoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0LmhlYWRZIHByb3BlcnR5Cgrnrq3lpLTokL3ngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlYWRZOiBudW1iZXI7CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pu+8iOW6pu+8jOmAhuaXtumSiOS4uuato++8ie+8jOS4jeS8oOS4uiAwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIHRhaWx4CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQudGFpbFggcHJvcGVydHkKCuW8lee6v+WkluerryBYIOWdkOagh++8iHB477yJ77yM5Y+q5Yaz5a6a5byV57q/6ZW/5bqm5LiO5pyd5ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGFpbFg6IG51bWJlcjsKYGBgCgojIyMgdGFpbHkKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uUmFkaXVzQ29vcmRpbmF0ZVNldC50YWlsWSBwcm9wZXJ0eQoK5byV57q/5aSW56uvIFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0YWlsWTogbnVtYmVyOwpgYGAKCiMjIyB0ZXh0eAoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25SYWRpdXNDb29yZGluYXRlU2V0LnRleHRYIHByb3BlcnR5CgrmoIfms6jmloflrZfkvY3nva4gWCDlnZDmoIfvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRleHRYOiBudW1iZXI7CmBgYAoKIyMjIHRleHR5CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvblJhZGl1c0Nvb3JkaW5hdGVTZXQudGV4dFkgcHJvcGVydHkKCuagh+azqOaWh+Wtl+S9jee9riBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGV4dFk6IG51bWJlcjsKYGBgCg==
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet interface
+
+半径标注坐标集
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveDimensionRadiusCoordinateSet
+```
+
+## Remarks
+
+半径值不随坐标给定，由被标注的椭圆 / 圆弧当前几何算出，图形一改标注值自动更新；三个控制点分别是箭头落点、引线外端、标注文字锚点；删除被标注的椭圆 / 圆弧图元时，关联的半径标注会被级联删除
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[ellipseId](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+被标注的椭圆 / 圆弧图元 ID，标注值取自该图元
+
+</td></tr>
+<tr><td>
+
+[headX](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+箭头落点 X 坐标（px），须落在被标注的椭圆 / 圆弧上
+
+</td></tr>
+<tr><td>
+
+[headY](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+箭头落点 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（度，逆时针为正），不传为 0
+
+</td></tr>
+<tr><td>
+
+[tailX](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引线外端 X 坐标（px），只决定引线长度与朝向
+
+</td></tr>
+<tr><td>
+
+[tailY](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引线外端 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+[textX](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+标注文字位置 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+[textY](./IPNL_PrimitiveDimensionRadiusCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+标注文字位置 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### ellipseid
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.ellipseId property
+
+被标注的椭圆 / 圆弧图元 ID，标注值取自该图元
+
+## Signature
+
+```typescript
+ellipseId: string;
+```
+
+### headx
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.headX property
+
+箭头落点 X 坐标（px），须落在被标注的椭圆 / 圆弧上
+
+## Signature
+
+```typescript
+headX: number;
+```
+
+### heady
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.headY property
+
+箭头落点 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+headY: number;
+```
+
+### rotation
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.rotation property
+
+旋转角度（度，逆时针为正），不传为 0
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### tailx
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.tailX property
+
+引线外端 X 坐标（px），只决定引线长度与朝向
+
+## Signature
+
+```typescript
+tailX: number;
+```
+
+### taily
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.tailY property
+
+引线外端 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+tailY: number;
+```
+
+### textx
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.textX property
+
+标注文字位置 X 坐标（px）
+
+## Signature
+
+```typescript
+textX: number;
+```
+
+### texty
+
+# IPNL\_PrimitiveDimensionRadiusCoordinateSet.textY property
+
+标注文字位置 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+textY: number;
+```

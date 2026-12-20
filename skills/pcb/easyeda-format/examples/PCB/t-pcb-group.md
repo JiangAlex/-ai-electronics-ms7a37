@@ -1,1 +1,15 @@
-IyBUUGNiR3JvdXAg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkdST1VQIiwidGlja2V0Ijo3LCJpZCI6ImI3ZGJjZWIyMDMwMDk0ODIifXx8eyJncm91cE5hbWUiOiJHcm91cDEifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvZ3JvdXAubWQpCgo=
+# TPcbGroup 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"GROUP","ticket":7,"id":"b7dbceb203009482"}||{"groupName":"Group1"}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/group.md)
+

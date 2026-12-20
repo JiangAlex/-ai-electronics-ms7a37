@@ -1,1 +1,169 @@
-IyBTY3JvbGxlclByb3BzIGludGVyZmFjZQoK5rua5Yqo57uE5Lu277ya6Jma5ouf5rua5Yqo5YiX6KGo77yM5LuF5riy5p+T5Y+v6KeB6KGMCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFNjcm9sbGVyUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2J1ZmZlcj9dKC4vU2Nyb2xsZXJQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE51bWJlciBvZiBleHRyYSBidWZmZXJlZCByb3dzIHRvIHJlbmRlcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NoaWxkcmVuP10oLi9TY3JvbGxlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hpbGQgbm9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0ZW1Db3VudF0oLi9TY3JvbGxlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpUb3RhbCByb3cgY291bnQgKHJlcXVpcmVkKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0ZW1IZWlnaHRdKC4vU2Nyb2xsZXJQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKSGVpZ2h0IG9mIGVhY2ggcm93IChwaXhlbHMsIHJlcXVpcmVkKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uVmlzaWJsZVJvd3NDaGFuZ2U/XSguL1Njcm9sbGVyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHZpc2libGVSb3dzOiB7IGluZGV4OiBudW1iZXI7IHNsb3ROYW1lOiBzdHJpbmcgfVxbXF0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPr+ingeihjOWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uuWPr+ingeihjOe0ouW8leS4juWvueW6lOaPkuanveWQjeWIl+ihqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBidWZmZXIKCiMgU2Nyb2xsZXJQcm9wcy5idWZmZXIgcHJvcGVydHkKCk51bWJlciBvZiBleHRyYSBidWZmZXJlZCByb3dzIHRvIHJlbmRlcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJ1ZmZlcj86IG51bWJlcjsKYGBgCgojIyMgY2hpbGRyZW4KCiMgU2Nyb2xsZXJQcm9wcy5jaGlsZHJlbiBwcm9wZXJ0eQoKQ2hpbGQgbm9kZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuPzogYW55OwpgYGAKCiMjIyBpdGVtY291bnQKCiMgU2Nyb2xsZXJQcm9wcy5pdGVtQ291bnQgcHJvcGVydHkKClRvdGFsIHJvdyBjb3VudCAocmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXRlbUNvdW50OiBudW1iZXI7CmBgYAoKIyMjIGl0ZW1oZWlnaHQKCiMgU2Nyb2xsZXJQcm9wcy5pdGVtSGVpZ2h0IHByb3BlcnR5CgpIZWlnaHQgb2YgZWFjaCByb3cgKHBpeGVscywgcmVxdWlyZWQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXRlbUhlaWdodDogbnVtYmVyOwpgYGAKCiMjIyBvbnZpc2libGVyb3dzY2hhbmdlCgojIFNjcm9sbGVyUHJvcHMub25WaXNpYmxlUm93c0NoYW5nZSBwcm9wZXJ0eQoK5Y+v6KeB6KGM5Y+Y5YyW5pe26Kem5Y+R77yM5Y+C5pWw5Li65Y+v6KeB6KGM57Si5byV5LiO5a+55bqU5o+S5qe95ZCN5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25WaXNpYmxlUm93c0NoYW5nZT86ICh2aXNpYmxlUm93czogeyBpbmRleDogbnVtYmVyOyBzbG90TmFtZTogc3RyaW5nIH1bXSkgPT4gdm9pZDsKYGBgCg==
+# ScrollerProps interface
+
+滚动组件：虚拟滚动列表，仅渲染可见行
+
+## Signature
+
+```typescript
+interface ScrollerProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[buffer?](./ScrollerProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of extra buffered rows to render
+
+</td></tr>
+<tr><td>
+
+[children?](./ScrollerProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Child node
+
+</td></tr>
+<tr><td>
+
+[itemCount](./ScrollerProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Total row count (required)
+
+</td></tr>
+<tr><td>
+
+[itemHeight](./ScrollerProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Height of each row (pixels, required)
+
+</td></tr>
+<tr><td>
+
+[onVisibleRowsChange?](./ScrollerProps.md)
+
+</td><td>
+
+</td><td>
+
+(visibleRows: { index: number; slotName: string }\[\]) =&gt; void
+
+</td><td>
+
+_(Optional)_ 可见行变化时触发，参数为可见行索引与对应插槽名列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### buffer
+
+# ScrollerProps.buffer property
+
+Number of extra buffered rows to render
+
+## Signature
+
+```typescript
+buffer?: number;
+```
+
+### children
+
+# ScrollerProps.children property
+
+Child node
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### itemcount
+
+# ScrollerProps.itemCount property
+
+Total row count (required)
+
+## Signature
+
+```typescript
+itemCount: number;
+```
+
+### itemheight
+
+# ScrollerProps.itemHeight property
+
+Height of each row (pixels, required)
+
+## Signature
+
+```typescript
+itemHeight: number;
+```
+
+### onvisiblerowschange
+
+# ScrollerProps.onVisibleRowsChange property
+
+可见行变化时触发，参数为可见行索引与对应插槽名列表
+
+## Signature
+
+```typescript
+onVisibleRowsChange?: (visibleRows: { index: number; slotName: string }[]) => void;
+```

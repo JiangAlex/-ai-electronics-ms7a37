@@ -1,1 +1,15 @@
-IyBUUGNiRGltZW5zaW9uIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJESU1FTlNJT04iLCJ0aWNrZXQiOjI3LCJpZCI6IjdhMWM5ZjNlNWIyZDgwNDYifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwibGF5ZXJJZCI6OCwidHlwZSI6IkxFTkdUSCIsInVuaXQiOiJtaWwiLCJzdHJva2VXaWR0aCI6NiwicHJlY2lzaW9uIjoxLCJ0ZXh0Rm9sbG93Ijp0cnVlLCJjb29yZHMiOlstMTEzNTAsLTc3ODAsLTExMjkwLC03NzgwLC0xMTA4MCwtNzc4MCwtMTEwODAsLTc3ODVdLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOi0xLCJ0ZXh0Ijp7ImxheWVySWQiOjEzLCJncm91cElkIjoiMCIsIngiOi0xMTM1MC45OSwieSI6LTc3MjMuNTMsInRleHQiOiIwLjBtaWwiLCJmb250RmFtaWx5IjoiZGVmYXVsdCIsImZvbnRTaXplIjoxMDAsInN0cm9rZVdpZHRoIjo2LCJib2xkIjpmYWxzZSwiaXRhbGljIjpmYWxzZSwib3JpZ2luIjoiTEVGVF9CT1RUT00iLCJhbmdsZSI6MCwicmV2ZXJzZSI6ZmFsc2UsImV4cGFuc2lvbiI6MCwibWlycm9yIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiekluZGV4IjotMX0sInNwZWNpYWxDb2xvciI6IiJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9kaW1lbnNpb24ubWQpCgo=
+# TPcbDimension 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"DIMENSION","ticket":27,"id":"7a1c9f3e5b2d8046"}||{"partitionId":"","groupId":"0","layerId":8,"type":"LENGTH","unit":"mil","strokeWidth":6,"precision":1,"textFollow":true,"coords":[-11350,-7780,-11290,-7780,-11080,-7780,-11080,-7785],"locked":false,"zIndex":-1,"text":{"layerId":13,"groupId":"0","x":-11350.99,"y":-7723.53,"text":"0.0mil","fontFamily":"default","fontSize":100,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1},"specialColor":""}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/dimension.md)
+

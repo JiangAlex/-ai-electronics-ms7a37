@@ -1,1 +1,22 @@
-IyDkurrlt6Xlr6nmoLjpl5zljaHntIDpjITvvIhHMOKAk0c277yJCgrlsIjmoYjvvJplc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcgrlu7rnq4vml6XmnJ/vvJoyMDI2LTEyLTA3Cgo+ICoq6KaP5YmHKioKPiAtIOOAjOeLgOaFi+OAjeOAgeOAjOaJueWHhuS6uuOAjeOAgeOAjOaJueWHhuaXpeacn+OAjeS4ieWAi+ashOS9jSoq5Y+q6IO955Sx6ICB6ZeG5pys5Lq65aGr5a+rKirjgIIKPiAtIEFJIEFnZW50IOS4jeW+l+Wwh+S7u+S9lemXnOWNoeaUueeCuuOAjOW3suaJueWHhuOAje+8jOS5n+S4jeW+l+S7o+Whq+aJueWHhuS6uuaIluaJueWHhuaXpeacn+OAggo+IC0gQUkg5Y+q6IO95Zyo44CMQUkg6I2J56i/IC8g6K2J5pOa44CN5qyE6ZmE5LiK6I2J56i/6Lev5b6R6IiH5qqi5p+l57WQ5p6c77yM5Lim5Zyo44CM5b6F56K66KqN5LqL6aCF44CN5YiX5Ye65ZWP6aGM44CCCj4gLSDliY3kuIDpl5zmnKrmibnlh4bvvIzkuI3lvpfpgLLooYzkuIvkuIDpl5znmoTmraPlvI/lt6XkvZzvvIjlj6rog73lgZrojYnnqL/vvInjgIIKCnwg6Zec5Y2hIHwg5YWn5a65IHwg5pyq5om55YeG5pmCIHwg54uA5oWLIHwg5om55YeG5Lq6IHwg5om55YeG5pel5pyfIHwgQUkg6I2J56i/IC8g6K2J5pOaIHwg5b6F56K66KqN5LqL6aCFIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgRzAgfCDnlKLlk4HpnIDmsYLoiIfopo/moLwgfCDkuI3lj6/plovlp4vmraPlvI/pm7vot6/oqK3oqIggfCDlvoXmibnlh4YgfCB8IHwgYDAwX3JlcXVpcmVtZW50cy9yZXF1aXJlbWVudHNfdjAuMV8yMDI2MTIwNy5tZGDvvIjpnIDmsYLojYnnqL8gdjAuMe+8m+ehrOmrlOWPg+aVuOW8leiHquaXouaciemfjOmrlOWwiOahiCBSRUFETUUvZG9jc++8jOmdnuS4gOaJiyBEYXRhc2hlZXQg5p+l6K2J77yJ77ybYDAwX3JlcXVpcmVtZW50cy9xdWVzdGlvbnNfdjAuMl8yMDI2MTIwNy5tZGDvvIjlvoXnorroqo3kuovpoIUgUTHigJNRMTTvvIkgfCBRMe+8iOiHqueglOehrOmrlOevhOWcje+8ieOAgVEy77yIbGNkMi9sY2QyOCDlsI3mh4nniYjmnKzvvInjgIFRM++8iFBDQiDlrozmlbTluqbvvInjgIFROO+8iOS+m+mbu+ezu+e1se+8ieeCuumYu+aTi+mghe+8m1FMMzMwMUwg5L6b6Zu7IDVWIHZzIDMuM1Yg6KGd56qB5b6F5rG677ybRzAg5bCa5pyq5om55YeGIHwKfCBHMSB8IOWFg+S7tumBuOWei+iIh+mbu+i3r+aetuaniyB8IOS4jeWPr+W7uueri+ato+W8jyBTY2hlbWF0aWMgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzIgfCBTY2hlbWF0aWPjgIFEYXRhc2hlZXTjgIFFUkMgfCDkuI3lj6/pgLLlhaUgUENCIFJlbGVhc2UgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzMgfCBQQ0IgTGF5b3V044CBRFJD44CBUkYgLyBQb3dlciDlr6nmn6UgfCDkuI3lj6/ovLjlh7rmraPlvI8gR2VyYmVyIHwg5b6F5om55YeGIHwgfCB8IHwgfAp8IEc0IHwg5qmf5q6844CBUENCIOW5sua2ieOAgeWFrOW3riB8IOS4jeWPr+i8uOWHuuato+W8j+apn+ani+eJiOacrCB8IOW+heaJueWHhiB8IHwgfCB8IHwKfCBHNSB8IEJPTSAvIENQTCAvIEdlcmJlciAvIFNUTCDkuIDoh7TmgKcgfCDkuI3lj6/nmbzluIPoo73pgKDljIUgfCDlvoXmibnlh4YgfCB8IHwgfCB8CnwgRzYgfCDkvb/nlKjogIXmnIDntYLmibnlh4YgfCDkuI3lj6/pgIHkuqToo73pgKAgfCDlvoXmibnlh4YgfCB8IHwgfCB8Cgrni4DmhYvlj6rlhYHoqLHkuInnqK7lgLzvvJpg5b6F5om55YeGYOOAgWDlt7Lmibnlh4Zg77yI5YOF6ICB6ZeG5Y+v5aGr77yJ44CBYOmAgOWbnmDvvIjlg4XogIHpl4blj6/loavvvInjgIIK
+# 人工審核關卡紀錄（G0–G6）
+
+專案：esp32s3-barcode-scanner
+建立日期：2026-12-07
+
+> **規則**
+> - 「狀態」、「批准人」、「批准日期」三個欄位**只能由老闆本人填寫**。
+> - AI Agent 不得將任何關卡改為「已批准」，也不得代填批准人或批准日期。
+> - AI 只能在「AI 草稿 / 證據」欄附上草稿路徑與檢查結果，並在「待確認事項」列出問題。
+> - 前一關未批准，不得進行下一關的正式工作（只能做草稿）。
+
+| 關卡 | 內容 | 未批准時 | 狀態 | 批准人 | 批准日期 | AI 草稿 / 證據 | 待確認事項 |
+|---|---|---|---|---|---|---|---|
+| G0 | 產品需求與規格 | 不可開始正式電路設計 | 待批准 | | | `00_requirements/requirements_v0.1_20261207.md`（需求草稿 v0.1；硬體參數引自既有韌體專案 README/docs，非一手 Datasheet 查證）；`00_requirements/questions_v0.2_20261207.md`（待確認事項 Q1–Q14） | Q1（自研硬體範圍）、Q2（lcd2/lcd28 對應版本）、Q3（PCB 完整度）、Q8（供電系統）為阻擋項；QL3301L 供電 5V vs 3.3V 衝突待決；G0 尚未批准 |
+| G1 | 元件選型與電路架構 | 不可建立正式 Schematic | 待批准 | | | | |
+| G2 | Schematic、Datasheet、ERC | 不可進入 PCB Release | 待批准 | | | | |
+| G3 | PCB Layout、DRC、RF / Power 審查 | 不可輸出正式 Gerber | 待批准 | | | | |
+| G4 | 機殼、PCB 干涉、公差 | 不可輸出正式機構版本 | 待批准 | | | | |
+| G5 | BOM / CPL / Gerber / STL 一致性 | 不可發布製造包 | 待批准 | | | | |
+| G6 | 使用者最終批准 | 不可送交製造 | 待批准 | | | | |
+
+狀態只允許三種值：`待批准`、`已批准`（僅老闆可填）、`退回`（僅老闆可填）。

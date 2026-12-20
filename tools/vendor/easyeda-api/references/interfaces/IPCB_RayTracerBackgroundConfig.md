@@ -1,1 +1,223 @@
-IyBJUENCXF9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnIGludGVyZmFjZQoK5YWJ6L+96IOM5pmv6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sb3I/XSguL0lQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiDjOaZr+minOiJsgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hpZGU/XSguL0lQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbpmpDol48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoaWRlQ29sb3I/XSguL0lQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmakOiXj+aXtueahOminOiJsgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ludGVuc2l0eT9dKC4vSVBDQl9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5by65bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHR1cmU/XSguL0lQQ0JfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEhEUiDotLTlm77lkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1c2VDb2xvcj9dKC4vSVBDQl9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuS9v+eUqOe6r+iJsuiDjOaZrwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb2xvcgoKIyBJUENCXF9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnLmNvbG9yIHByb3BlcnR5Cgrog4zmma/popzoibIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZzsKYGBgCgojIyMgaGlkZQoKIyBJUENCXF9SYXlUcmFjZXJCYWNrZ3JvdW5kQ29uZmlnLmhpZGUgcHJvcGVydHkKCuaYr+WQpumakOiXjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhpZGU/OiBib29sZWFuOwpgYGAKCiMjIyBoaWRlY29sb3IKCiMgSVBDQlxfUmF5VHJhY2VyQmFja2dyb3VuZENvbmZpZy5oaWRlQ29sb3IgcHJvcGVydHkKCumakOiXj+aXtueahOminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhpZGVDb2xvcj86IHN0cmluZzsKYGBgCgojIyMgaW50ZW5zaXR5CgojIElQQ0JcX1JheVRyYWNlckJhY2tncm91bmRDb25maWcuaW50ZW5zaXR5IHByb3BlcnR5CgrlvLrluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlbnNpdHk/OiBudW1iZXI7CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQQ0JcX1JheVRyYWNlckJhY2tncm91bmRDb25maWcucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyB0ZXh0dXJlCgojIElQQ0JcX1JheVRyYWNlckJhY2tncm91bmRDb25maWcudGV4dHVyZSBwcm9wZXJ0eQoKSERSIOi0tOWbvuWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRleHR1cmU/OiBzdHJpbmc7CmBgYAoKIyMjIHVzZWNvbG9yCgojIElQQ0JcX1JheVRyYWNlckJhY2tncm91bmRDb25maWcudXNlQ29sb3IgcHJvcGVydHkKCuaYr+WQpuS9v+eUqOe6r+iJsuiDjOaZrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVzZUNvbG9yPzogYm9vbGVhbjsKYGBgCg==
+# IPCB\_RayTracerBackgroundConfig interface
+
+光追背景配置
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerBackgroundConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 背景颜色
+
+</td></tr>
+<tr><td>
+
+[hide?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否隐藏
+
+</td></tr>
+<tr><td>
+
+[hideColor?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 隐藏时的颜色
+
+</td></tr>
+<tr><td>
+
+[intensity?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 强度
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[texture?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ HDR 贴图名
+
+</td></tr>
+<tr><td>
+
+[useColor?](./IPCB_RayTracerBackgroundConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否使用纯色背景
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_RayTracerBackgroundConfig.color property
+
+背景颜色
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### hide
+
+# IPCB\_RayTracerBackgroundConfig.hide property
+
+是否隐藏
+
+## Signature
+
+```typescript
+hide?: boolean;
+```
+
+### hidecolor
+
+# IPCB\_RayTracerBackgroundConfig.hideColor property
+
+隐藏时的颜色
+
+## Signature
+
+```typescript
+hideColor?: string;
+```
+
+### intensity
+
+# IPCB\_RayTracerBackgroundConfig.intensity property
+
+强度
+
+## Signature
+
+```typescript
+intensity?: number;
+```
+
+### rotation
+
+# IPCB\_RayTracerBackgroundConfig.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### texture
+
+# IPCB\_RayTracerBackgroundConfig.texture property
+
+HDR 贴图名
+
+## Signature
+
+```typescript
+texture?: string;
+```
+
+### usecolor
+
+# IPCB\_RayTracerBackgroundConfig.useColor property
+
+是否使用纯色背景
+
+## Signature
+
+```typescript
+useColor?: boolean;
+```

@@ -1,1 +1,15 @@
-IyBUTVBhbmVsTGliIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJNRVRBIiwidGlja2V0IjozMywiaWQiOiJNRVRBIn18fHsidGl0bGUiOiJEZWZhdWx0IFBhbmVsIiwiZGVzY3JpcHRpb24iOiJEZWZhdWx0IHBhbmVsIGxpYnJhcnkiLCJ0YWdzIjpbImRlZmF1bHQiXX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQU5FTF9MSUIg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUEFORUxfTElCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUEFORUxfTElCL21ldGEubWQpCgo=
+# TMPanelLib 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"META","ticket":33,"id":"META"}||{"title":"Default Panel","description":"Default panel library","tags":["default"]}
+```
+
+## 返回文档
+
+- [返回 PANEL_LIB 汇总](../../documents/PANEL_LIB.md)
+- [查看图元定义](../../primitives/PANEL_LIB/meta.md)
+

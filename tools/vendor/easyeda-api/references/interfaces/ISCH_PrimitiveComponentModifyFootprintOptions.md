@@ -1,1 +1,119 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlGb290cHJpbnRPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25bCB6KOF5YiH5o2i5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5Rm9vdHByaW50T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCue7meWHuiBgdXVpZGAgKyBgbGlicmFyeVV1aWRgIOaXtuWIh+aNouWIsOivpeW6k+WGheWwgeijhe+8m+WPque7mSBgbmFtZWA8IS0tIC0tPu+8iOe6r+aWh+acrO+8ieaXtuaMieS8mOWFiOW6k+i3r+W+hOWMuemFjeWQjOWQjeWwgeijhQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaWJyYXJ5VXVpZD9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlGb290cHJpbnRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bCB6KOF5omA5bGe5bqTIFVVSUTvvIzkuI4gYHV1aWRgIOaIkOWvuee7meWHuuaXtuWIh+aNouWIsOivpeW6k+WGheWwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWU/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5Rm9vdHByaW50T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWwgeijheWQjeensO+8iOe6r+aWh+acrO+8ie+8jGB1dWlkYCAvIGBsaWJyYXJ5VXVpZGAg5Z2H55yB55Wl5pe25oyJ5LyY5YWI5bqT6Lev5b6E5Yy56YWN5ZCM5ZCN5bCB6KOFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZD9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlGb290cHJpbnRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bCB6KOFIFVVSUTvvIzkuI4gYGxpYnJhcnlVdWlkYCDmiJDlr7nnu5nlh7rml7bliIfmjaLliLDor6XlupPlhoXlsIHoo4UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGlicmFyeXV1aWQKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5Rm9vdHByaW50T3B0aW9ucy5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoK5bCB6KOF5omA5bGe5bqTIFVVSUTvvIzkuI4gYHV1aWRgIOaIkOWvuee7meWHuuaXtuWIh+aNouWIsOivpeW6k+WGheWwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkPzogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeUZvb3RwcmludE9wdGlvbnMubmFtZSBwcm9wZXJ0eQoK5bCB6KOF5ZCN56ew77yI57qv5paH5pys77yJ77yMYHV1aWRgIC8gYGxpYnJhcnlVdWlkYCDlnYfnnIHnlaXml7bmjInkvJjlhYjlupPot6/lvoTljLnphY3lkIzlkI3lsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lPzogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeUZvb3RwcmludE9wdGlvbnMudXVpZCBwcm9wZXJ0eQoK5bCB6KOFIFVVSUTvvIzkuI4gYGxpYnJhcnlVdWlkYCDmiJDlr7nnu5nlh7rml7bliIfmjaLliLDor6XlupPlhoXlsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkPzogc3RyaW5nOwpgYGAK
+# ISCH\_PrimitiveComponentModifyFootprintOptions interface
+
+器件封装切换参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentModifyFootprintOptions
+```
+
+## Remarks
+
+给出 `uuid` + `libraryUuid` 时切换到该库内封装；只给 `name`<!-- -->（纯文本）时按优先库路径匹配同名封装
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid?](./ISCH_PrimitiveComponentModifyFootprintOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装所属库 UUID，与 `uuid` 成对给出时切换到该库内封装
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_PrimitiveComponentModifyFootprintOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装名称（纯文本），`uuid` / `libraryUuid` 均省略时按优先库路径匹配同名封装
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ISCH_PrimitiveComponentModifyFootprintOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装 UUID，与 `libraryUuid` 成对给出时切换到该库内封装
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ISCH\_PrimitiveComponentModifyFootprintOptions.libraryUuid property
+
+封装所属库 UUID，与 `uuid` 成对给出时切换到该库内封装
+
+## Signature
+
+```typescript
+libraryUuid?: string;
+```
+
+### name
+
+# ISCH\_PrimitiveComponentModifyFootprintOptions.name property
+
+封装名称（纯文本），`uuid` / `libraryUuid` 均省略时按优先库路径匹配同名封装
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### uuid
+
+# ISCH\_PrimitiveComponentModifyFootprintOptions.uuid property
+
+封装 UUID，与 `libraryUuid` 成对给出时切换到该库内封装
+
+## Signature
+
+```typescript
+uuid?: string;
+```

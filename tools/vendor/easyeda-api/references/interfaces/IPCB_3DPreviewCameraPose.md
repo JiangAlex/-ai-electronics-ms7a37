@@ -1,1 +1,173 @@
-IyBJUENCXF8zRFByZXZpZXdDYW1lcmFQb3NlIGludGVyZmFjZQoKUENCIDNEIOmihOiniOebuOacuuWnv+aAgQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCXzNEUHJldmlld0NhbWVyYVBvc2UKYGBgCgojIyBSZW1hcmtzCgrorr7nva7nm7jmnLrlp7/mgIHml7bvvIzku4Xmm7TmlrDkvKDlhaXnmoTlrZfmrrUKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaXNPcnRoP10oLi9JUENCXzNEUHJldmlld0NhbWVyYVBvc2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5q2j5Lqk5oqV5b2x77yIdHJ1ZSDmraPkuqQgLyBmYWxzZSDpgI/op4bvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb3NpdGlvbj9dKC4vSVBDQl8zRFByZXZpZXdDYW1lcmFQb3NlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOebuOacuuS4lueVjOWdkOagh+S9jee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjYWxlP10oLi9JUENCXzNEUHJldmlld0NhbWVyYVBvc2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvKnmlL4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0YXJnZXQ/XSguL0lQQ0JfM0RQcmV2aWV3Q2FtZXJhUG9zZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpceyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIFx9Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDop4Llr5/nm67moIfngrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cD9dKC4vSVBDQl8zRFByZXZpZXdDYW1lcmFQb3NlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgXH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4iuaWueWQkQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBpc29ydGgKCiMgSVBDQlxfM0RQcmV2aWV3Q2FtZXJhUG9zZS5pc09ydGggcHJvcGVydHkKCuato+S6pOaKleW9se+8iHRydWUg5q2j5LqkIC8gZmFsc2Ug6YCP6KeG77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXNPcnRoPzogYm9vbGVhbjsKYGBgCgojIyMgcG9zaXRpb24KCiMgSVBDQlxfM0RQcmV2aWV3Q2FtZXJhUG9zZS5wb3NpdGlvbiBwcm9wZXJ0eQoK55u45py65LiW55WM5Z2Q5qCH5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcG9zaXRpb24/OiB7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgfTsKYGBgCgojIyMgc2NhbGUKCiMgSVBDQlxfM0RQcmV2aWV3Q2FtZXJhUG9zZS5zY2FsZSBwcm9wZXJ0eQoK57yp5pS+CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2NhbGU/OiBudW1iZXI7CmBgYAoKIyMjIHRhcmdldAoKIyBJUENCXF8zRFByZXZpZXdDYW1lcmFQb3NlLnRhcmdldCBwcm9wZXJ0eQoK6KeC5a+f55uu5qCH54K5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGFyZ2V0PzogeyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIH07CmBgYAoKIyMjIHVwCgojIElQQ0JcXzNEUHJldmlld0NhbWVyYVBvc2UudXAgcHJvcGVydHkKCuS4iuaWueWQkQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVwPzogeyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIH07CmBgYAo=
+# IPCB\_3DPreviewCameraPose interface
+
+PCB 3D 预览相机姿态
+
+## Signature
+
+```typescript
+interface IPCB_3DPreviewCameraPose
+```
+
+## Remarks
+
+设置相机姿态时，仅更新传入的字段
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[isOrth?](./IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 正交投影（true 正交 / false 透视）
+
+</td></tr>
+<tr><td>
+
+[position?](./IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number; z: number \}
+
+</td><td>
+
+_(Optional)_ 相机世界坐标位置
+
+</td></tr>
+<tr><td>
+
+[scale?](./IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 缩放
+
+</td></tr>
+<tr><td>
+
+[target?](./IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number; z: number \}
+
+</td><td>
+
+_(Optional)_ 观察目标点
+
+</td></tr>
+<tr><td>
+
+[up?](./IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number; z: number \}
+
+</td><td>
+
+_(Optional)_ 上方向
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### isorth
+
+# IPCB\_3DPreviewCameraPose.isOrth property
+
+正交投影（true 正交 / false 透视）
+
+## Signature
+
+```typescript
+isOrth?: boolean;
+```
+
+### position
+
+# IPCB\_3DPreviewCameraPose.position property
+
+相机世界坐标位置
+
+## Signature
+
+```typescript
+position?: { x: number; y: number; z: number };
+```
+
+### scale
+
+# IPCB\_3DPreviewCameraPose.scale property
+
+缩放
+
+## Signature
+
+```typescript
+scale?: number;
+```
+
+### target
+
+# IPCB\_3DPreviewCameraPose.target property
+
+观察目标点
+
+## Signature
+
+```typescript
+target?: { x: number; y: number; z: number };
+```
+
+### up
+
+# IPCB\_3DPreviewCameraPose.up property
+
+上方向
+
+## Signature
+
+```typescript
+up?: { x: number; y: number; z: number };
+```

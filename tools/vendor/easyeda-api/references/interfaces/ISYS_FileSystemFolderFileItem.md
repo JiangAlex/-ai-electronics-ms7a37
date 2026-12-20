@@ -1,1 +1,88 @@
-IyBJU1lTXF9GaWxlU3lzdGVtRm9sZGVyRmlsZUl0ZW0gaW50ZXJmYWNlCgrmlofku7blpLnor7vlj5bnu5PmnpzpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19GaWxlU3lzdGVtRm9sZGVyRmlsZUl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZpbGVdKC4vSVNZU19GaWxlU3lzdGVtRm9sZGVyRmlsZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmlsZQoKPC90ZD48dGQ+Cgrmlofku7bmlbDmja7vvIhgRmlsZWAg5a+56LGh77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVsYXRpdmVQYXRoXSguL0lTWVNfRmlsZVN5c3RlbUZvbGRlckZpbGVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmlofku7bnm7jlr7not6/lvoQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmlsZQoKIyBJU1lTXF9GaWxlU3lzdGVtRm9sZGVyRmlsZUl0ZW0uZmlsZSBwcm9wZXJ0eQoK5paH5Lu25pWw5o2u77yIYEZpbGVgIOWvueixoe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGU6IEZpbGU7CmBgYAoKIyMjIHJlbGF0aXZlcGF0aAoKIyBJU1lTXF9GaWxlU3lzdGVtRm9sZGVyRmlsZUl0ZW0ucmVsYXRpdmVQYXRoIHByb3BlcnR5Cgrmlofku7bnm7jlr7not6/lvoQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWxhdGl2ZVBhdGg6IHN0cmluZzsKYGBgCg==
+# ISYS\_FileSystemFolderFileItem interface
+
+文件夹读取结果项
+
+## Signature
+
+```typescript
+interface ISYS_FileSystemFolderFileItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[file](./ISYS_FileSystemFolderFileItem.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+文件数据（`File` 对象）
+
+</td></tr>
+<tr><td>
+
+[relativePath](./ISYS_FileSystemFolderFileItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文件相对路径
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### file
+
+# ISYS\_FileSystemFolderFileItem.file property
+
+文件数据（`File` 对象）
+
+## Signature
+
+```typescript
+file: File;
+```
+
+### relativepath
+
+# ISYS\_FileSystemFolderFileItem.relativePath property
+
+文件相对路径
+
+## Signature
+
+```typescript
+relativePath: string;
+```

@@ -1,1 +1,277 @@
-IyBJUENCXF9MYXllckl0ZW0gaW50ZXJmYWNlCgpMYXllciBwcm9wZXJ0aWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTGF5ZXJJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2xvcl0oLi9JUENCX0xheWVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKQ29sb3IgKFJHQiBIRVggZm9ybWF0KQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lkXSguL0lQQ0JfTGF5ZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUENCXF9MYXllcklkXSguLi9lbnVtcy9FUENCX0xheWVySWQubWQpCgo8L3RkPjx0ZD4KCkxheWVyIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaW5hY3RpdmVDb2xvcl0oLi9JUENCX0xheWVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKSW5hY3RpdmUgY29sb3IgKFJHQiBIRVggZm9ybWF0KQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2luYWN0aXZlVHJhbnNwYXJlbmN5XSguL0lQQ0JfTGF5ZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpJbmFjdGl2ZSB0cmFuc3BhcmVuY3kgKCUpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJTdGF0dXNdKC4vSVBDQl9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX0xheWVyU3RhdHVzXSguLi9lbnVtcy9FUENCX0xheWVyU3RhdHVzLm1kKQoKPC90ZD48dGQ+CgpMYXllciBzdGF0dXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsb2NrZWRdKC4vSVBDQl9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpXaGV0aGVyIGl0IGlzIGxvY2tlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVBDQl9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0cmFuc3BhcmVuY3ldKC4vSVBDQl9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClRyYW5zcGFyZW5jeSAoJSkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lQQ0JfTGF5ZXJJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUENCXF9MYXllclR5cGVdKC4uL2VudW1zL0VQQ0JfTGF5ZXJUeXBlLm1kKQoKPC90ZD48dGQ+CgpUeXBlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbG9yCgojIElQQ0JcX0xheWVySXRlbS5jb2xvciBwcm9wZXJ0eQoKQ29sb3IgKFJHQiBIRVggZm9ybWF0KQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbG9yOiBzdHJpbmc7CmBgYAoKIyMjIGlkCgojIElQQ0JcX0xheWVySXRlbS5pZCBwcm9wZXJ0eQoKTGF5ZXIgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppZDogRVBDQl9MYXllcklkOwpgYGAKCiMjIyBpbmFjdGl2ZWNvbG9yCgojIElQQ0JcX0xheWVySXRlbS5pbmFjdGl2ZUNvbG9yIHByb3BlcnR5CgpJbmFjdGl2ZSBjb2xvciAoUkdCIEhFWCBmb3JtYXQpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW5hY3RpdmVDb2xvcjogc3RyaW5nOwpgYGAKCiMjIyBpbmFjdGl2ZXRyYW5zcGFyZW5jeQoKIyBJUENCXF9MYXllckl0ZW0uaW5hY3RpdmVUcmFuc3BhcmVuY3kgcHJvcGVydHkKCkluYWN0aXZlIHRyYW5zcGFyZW5jeSAoJSkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbmFjdGl2ZVRyYW5zcGFyZW5jeTogbnVtYmVyOwpgYGAKCiMjIyBsYXllcnN0YXR1cwoKIyBJUENCXF9MYXllckl0ZW0ubGF5ZXJTdGF0dXMgcHJvcGVydHkKCkxheWVyIHN0YXR1cwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyU3RhdHVzOiBFUENCX0xheWVyU3RhdHVzOwpgYGAKCiMjIyBsb2NrZWQKCiMgSVBDQlxfTGF5ZXJJdGVtLmxvY2tlZCBwcm9wZXJ0eQoKV2hldGhlciBpdCBpcyBsb2NrZWQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsb2NrZWQ6IGJvb2xlYW47CmBgYAoKIyMjIG5hbWUKCiMgSVBDQlxfTGF5ZXJJdGVtLm5hbWUgcHJvcGVydHkKCk5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHRyYW5zcGFyZW5jeQoKIyBJUENCXF9MYXllckl0ZW0udHJhbnNwYXJlbmN5IHByb3BlcnR5CgpUcmFuc3BhcmVuY3kgKCUpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhbnNwYXJlbmN5OiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgSVBDQlxfTGF5ZXJJdGVtLnR5cGUgcHJvcGVydHkKClR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFUENCX0xheWVyVHlwZTsKYGBgCg==
+# IPCB\_LayerItem interface
+
+Layer properties
+
+## Signature
+
+```typescript
+interface IPCB_LayerItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Color (RGB HEX format)
+
+</td></tr>
+<tr><td>
+
+[id](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_LayerId](../enums/EPCB_LayerId.md)
+
+</td><td>
+
+Layer ID
+
+</td></tr>
+<tr><td>
+
+[inactiveColor](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Inactive color (RGB HEX format)
+
+</td></tr>
+<tr><td>
+
+[inactiveTransparency](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Inactive transparency (%)
+
+</td></tr>
+<tr><td>
+
+[layerStatus](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_LayerStatus](../enums/EPCB_LayerStatus.md)
+
+</td><td>
+
+Layer status
+
+</td></tr>
+<tr><td>
+
+[locked](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether it is locked
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Name
+
+</td></tr>
+<tr><td>
+
+[transparency](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Transparency (%)
+
+</td></tr>
+<tr><td>
+
+[type](./IPCB_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_LayerType](../enums/EPCB_LayerType.md)
+
+</td><td>
+
+Type
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_LayerItem.color property
+
+Color (RGB HEX format)
+
+## Signature
+
+```typescript
+color: string;
+```
+
+### id
+
+# IPCB\_LayerItem.id property
+
+Layer ID
+
+## Signature
+
+```typescript
+id: EPCB_LayerId;
+```
+
+### inactivecolor
+
+# IPCB\_LayerItem.inactiveColor property
+
+Inactive color (RGB HEX format)
+
+## Signature
+
+```typescript
+inactiveColor: string;
+```
+
+### inactivetransparency
+
+# IPCB\_LayerItem.inactiveTransparency property
+
+Inactive transparency (%)
+
+## Signature
+
+```typescript
+inactiveTransparency: number;
+```
+
+### layerstatus
+
+# IPCB\_LayerItem.layerStatus property
+
+Layer status
+
+## Signature
+
+```typescript
+layerStatus: EPCB_LayerStatus;
+```
+
+### locked
+
+# IPCB\_LayerItem.locked property
+
+Whether it is locked
+
+## Signature
+
+```typescript
+locked: boolean;
+```
+
+### name
+
+# IPCB\_LayerItem.name property
+
+Name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### transparency
+
+# IPCB\_LayerItem.transparency property
+
+Transparency (%)
+
+## Signature
+
+```typescript
+transparency: number;
+```
+
+### type
+
+# IPCB\_LayerItem.type property
+
+Type
+
+## Signature
+
+```typescript
+type: EPCB_LayerType;
+```

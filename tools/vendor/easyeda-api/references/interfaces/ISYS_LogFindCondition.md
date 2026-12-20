@@ -1,1 +1,88 @@
-IyBJU1lTXF9Mb2dGaW5kQ29uZGl0aW9uIGludGVyZmFjZQoK5pel5b+X5p+l5om+5p2h5Lu2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfTG9nRmluZENvbmRpdGlvbgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYXR0cj9dKC4vSVNZU19Mb2dGaW5kQ29uZGl0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJU1lTXF9Mb2dGaW5kQXR0cl0oLi9JU1lTX0xvZ0ZpbmRBdHRyLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5p+l5om+6ZmE5Yqg5bGe5oCnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGV4dF0oLi9JU1lTX0xvZ0ZpbmRDb25kaXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuafpeaJvuWGheWuuQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhdHRyCgojIElTWVNcX0xvZ0ZpbmRDb25kaXRpb24uYXR0ciBwcm9wZXJ0eQoK5p+l5om+6ZmE5Yqg5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYXR0cj86IElTWVNfTG9nRmluZEF0dHI7CmBgYAoKIyMjIHRleHQKCiMgSVNZU1xfTG9nRmluZENvbmRpdGlvbi50ZXh0IHByb3BlcnR5Cgrmn6Xmib7lhoXlrrkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0OiBzdHJpbmc7CmBgYAo=
+# ISYS\_LogFindCondition interface
+
+日志查找条件
+
+## Signature
+
+```typescript
+interface ISYS_LogFindCondition
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[attr?](./ISYS_LogFindCondition.md)
+
+</td><td>
+
+</td><td>
+
+[ISYS\_LogFindAttr](./ISYS_LogFindAttr.md)
+
+</td><td>
+
+_(Optional)_ 查找附加属性
+
+</td></tr>
+<tr><td>
+
+[text](./ISYS_LogFindCondition.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+查找内容
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### attr
+
+# ISYS\_LogFindCondition.attr property
+
+查找附加属性
+
+## Signature
+
+```typescript
+attr?: ISYS_LogFindAttr;
+```
+
+### text
+
+# ISYS\_LogFindCondition.text property
+
+查找内容
+
+## Signature
+
+```typescript
+text: string;
+```

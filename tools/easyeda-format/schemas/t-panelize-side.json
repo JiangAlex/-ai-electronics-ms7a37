@@ -1,1 +1,38 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuWQr+eUqO+8iOS4jeWQr+eUqOWImeS4jeS9v+eUqOW3peiJuui+ue+8iSIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgInNpZGVIZWlnaHQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlt6Xoibrovrnpq5jluqbvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgInBvc2l0aW9uSG9sZURpYW1ldGVyIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5a6a5L2N5a2U55u05b6E77yIMCDooajnpLrml6DlrprkvY3lrZTvvInvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgIm1hcmtEaWFtZXRlciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIk1hcmsg54K555u05b6E77yIMCDooajnpLrkuI3lkK/nlKggTWFyayDngrnvvInvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgIm1hcmtFeHBhbnNpb24iOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICJNYXJrIOeCuemYu+eEiuaJqeWxlSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAiYm9yZGVyUmFkaXVzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bel6Im66L655ZyG6KeS5Y2K5b6E77yIbWls77yJIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgIm9uIiwKICAgICJzaWRlSGVpZ2h0IiwKICAgICJwb3NpdGlvbkhvbGVEaWFtZXRlciIsCiAgICAibWFya0RpYW1ldGVyIiwKICAgICJtYXJrRXhwYW5zaW9uIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIuW3peiJuui+ueWPguaVsFxuXG7imqDvuI8gKirkuI3opoHlvoDnpLrkvovph4zooaUgYGRpcmVjdGlvbmAqKu+8muecn+Wunuagt+acrOeahCBgaG9yaXpvbnRhbFNpemVgIC8gYHZlcnRpY2FsU2l6ZWAg6YeM6YO95rKh5pyJ6K+l6ZSu77yMXG7ljLrliIbmsLTlubMv5Z6C55u06Z2g55qE5piv5a6D5ZyoIFBBTkVMSVpFIOmHjOeahCoq5L2N572uKirvvIhgaG9yaXpvbnRhbFNpemVgIOi/mOaYryBgdmVydGljYWxTaXplYO+8ieOAglxu6Kej56CB56uv5Lya6Ieq5bex5b6A6YeM5rOo5YWl5LiA5LiqIGBkaXJlY3Rpb25gIOWtl+aute+8iOawtOW5s+azqOWFpSBgMGDjgIHlnoLnm7Tms6jlhaUgYDFg77yJ77yMXG7miYDku6UqKuivu+ebmOaXtuS4jeimgeS+nei1lui/meS4qumUrioq44CCXG5cbuWcqCBQQ0IgLyDlsIHoo4XmlofmoaPph4zvvIzlroPmmK8gYFRQYW5lbGl6ZWAg55qEIGBob3Jpem9udGFsU2l6ZWAgLyBgdmVydGljYWxTaXplYCDkuKTkuKrlrZfmrrXnmoTovb3kvZPvvJtcbuWFtiBgaWRg77yI5aaC5Y2V54us5Ye6546w5Zyo55uY5LiK77yJ5b2i5oCB6KeBIGBURWxlbWVudElkYO+8iOaZrumAmuW9ouaAgeS4uumaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "on": {
+      "description": "是否启用（不启用则不使用工艺边）",
+      "type": "boolean"
+    },
+    "sideHeight": {
+      "description": "工艺边高度（mil）",
+      "type": "number"
+    },
+    "positionHoleDiameter": {
+      "description": "定位孔直径（0 表示无定位孔）（mil）",
+      "type": "number"
+    },
+    "markDiameter": {
+      "description": "Mark 点直径（0 表示不启用 Mark 点）（mil）",
+      "type": "number"
+    },
+    "markExpansion": {
+      "description": "Mark 点阻焊扩展",
+      "type": "number"
+    },
+    "borderRadius": {
+      "description": "工艺边圆角半径（mil）",
+      "type": "number"
+    }
+  },
+  "required": [
+    "on",
+    "sideHeight",
+    "positionHoleDiameter",
+    "markDiameter",
+    "markExpansion"
+  ],
+  "description": "工艺边参数\n\n⚠️ **不要往示例里补 `direction`**：真实样本的 `horizontalSize` / `verticalSize` 里都没有该键，\n区分水平/垂直靠的是它在 PANELIZE 里的**位置**（`horizontalSize` 还是 `verticalSize`）。\n解码端会自己往里注入一个 `direction` 字段（水平注入 `0`、垂直注入 `1`），\n所以**读盘时不要依赖这个键**。\n\n在 PCB / 封装文档里，它是 `TPanelize` 的 `horizontalSize` / `verticalSize` 两个字段的载体；\n其 `id`（如单独出现在盘上）形态见 `TElementId`（普通形态为随机 16 位十六进制）。"
+}

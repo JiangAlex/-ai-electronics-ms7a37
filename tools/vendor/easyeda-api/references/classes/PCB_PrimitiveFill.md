@@ -1,1 +1,780 @@
-IyBQQ0JcX1ByaW1pdGl2ZUZpbGwgY2xhc3MKClBDQiAmYW1wOyBmb290cHJpbnQgLyBmaWxsIHByaW1pdGl2ZSBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9QcmltaXRpdmVGaWxsIGltcGxlbWVudHMgSVBDQl9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVBDQlxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lQQ0JfUHJpbWl0aXZlQVBJLm1kKQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZShsYXllciwgY29tcGxleFBvbHlnb24sIG5ldCwgZmlsbE1vZGUsIGxpbmVXaWR0aCwgcHJpbWl0aXZlTG9jayldKC4vUENCX1ByaW1pdGl2ZUZpbGwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENyZWF0ZSBhIGZpbGwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZWxldGUocHJpbWl0aXZlSWRzKV0oLi9QQ0JfUHJpbWl0aXZlRmlsbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogRGVsZXRlIHRoZSBmaWxsCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0KHByaW1pdGl2ZUlkcyldKC4vUENCX1ByaW1pdGl2ZUZpbGwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCB0aGUgZmlsbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldChwcmltaXRpdmVJZHMpXSguL1BDQl9QcmltaXRpdmVGaWxsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgdGhlIGZpbGwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGwobGF5ZXIsIG5ldCwgcHJpbWl0aXZlTG9jayldKC4vUENCX1ByaW1pdGl2ZUZpbGwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCBhbGwgZmlsbHMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxQcmltaXRpdmVJZChsYXllciwgbmV0LCBwcmltaXRpdmVMb2NrKV0oLi9QQ0JfUHJpbWl0aXZlRmlsbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IHRoZSBwcmltaXRpdmUgSURzIG9mIGFsbCBmaWxscwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGlmeShwcmltaXRpdmVJZCwgcHJvcGVydHkpXSguL1BDQl9QcmltaXRpdmVGaWxsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBNb2RpZnkgdGhlIGZpbGwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNyZWF0ZQoKIyBQQ0JcX1ByaW1pdGl2ZUZpbGwuY3JlYXRlKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDcmVhdGUgYSBmaWxsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlKAoJbGF5ZXI6IFRQQ0JfTGF5ZXJzT2ZGaWxsLAoJY29tcGxleFBvbHlnb246IElQQ0JfUG9seWdvbiwKCW5ldD86IHN0cmluZywKCWZpbGxNb2RlPzogRVBDQl9QcmltaXRpdmVGaWxsTW9kZSwKCWxpbmVXaWR0aD86IG51bWJlciwKCXByaW1pdGl2ZUxvY2s/OiBib29sZWFuLAopOiBQcm9taXNlPElQQ0JfUHJpbWl0aXZlRmlsbCB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCmxheWVyCgo8L3RkPjx0ZD4KCltUUENCXF9MYXllcnNPZkZpbGxdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZGaWxsLm1kKQoKPC90ZD48dGQ+CgpMYXllcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKY29tcGxleFBvbHlnb24KCjwvdGQ+PHRkPgoKW0lQQ0JcX1BvbHlnb25dKC4vSVBDQl9Qb2x5Z29uLm1kKQoKPC90ZD48dGQ+CgpDb21wbGV4IHBvbHlnb24gb2JqZWN0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuZXQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOZXQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZmlsbE1vZGUKCjwvdGQ+PHRkPgoKW0VQQ0JcX1ByaW1pdGl2ZUZpbGxNb2RlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZUZpbGxNb2RlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gRmlsbCBtb2RlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpsaW5lV2lkdGgKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaW5lIHdpZHRoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltaXRpdmVMb2NrCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgaXQgaXMgbG9ja2VkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQQ0JcX1ByaW1pdGl2ZUZpbGxdKC4vSVBDQl9QcmltaXRpdmVGaWxsLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpGaWxsIHByaW1pdGl2ZSBvYmplY3QKCiMjIFJlbWFya3MKCuWIm+W7uuWksei0peaXtuS8mOWFiOaKpeWRiueUu+W4g+i/lOWbnueahOmUmeivr+S/oeaBr++8m+eUu+W4g+acquaPkOS+m+ivpuaDheaXtu+8jOS9v+eUqOmAmueUqOmUmeivr+aPkOekuuOAguivt+WLv+S+nei1luWbuuWumueahOaKpemUmeaWh+ahiOOAggoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlJ/miJDpmo/mnLrln7rlh4blnZDmoIfvvIzpgb/lhY3kuI7nlLvluIPkuIrlt7LmnInnmoTloavlhYXph43lkIgKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CgovLyAyLiDmnoTpgKDnn6nlvaLova7lu5PvvIjlrr0gNTAwbWls44CB6auYIDMwMG1pbO+8ie+8jOWhq+WFhei9ruW7k+W/hemhu+aYryBNYXRoUG9seWdvbiDlr7nosaEKY29uc3QgcG9seWdvbiA9IGVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlUG9seWdvbihbJ1InLCB4LCB5LCA1MDAsIDMwMCwgMCwgMF0pOwoKLy8gMy4g5Zyo6aG25bGC6ZOc5bGC77yIMe+8ieWIm+W7uuWunuW/g+Whq+WFhe+8iFNPTElEPTDvvInvvIzkuI3mjILnvZHnu5zvvIzkuI3plIHlrpoKY29uc3QgZmlsbCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoMSwgcG9seWdvbiwgJycsIDAsIDEwLCBmYWxzZSk7CgovLyA0LiDliJvlu7rnsbvkv53nlZnnjrDlnLrvvIzkuI3liKDpmaTlm77lhYMKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGZpbGwuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSk7CmNvbnNvbGUubG9nKCdsYXllcjonLCBmaWxsLmdldFN0YXRlX0xheWVyKCkpOwpjb25zb2xlLmxvZygnZmlsbE1vZGU6JywgZmlsbC5nZXRTdGF0ZV9GaWxsTW9kZSgpKTsKY29uc29sZS5sb2coJ25ldDonLCBmaWxsLmdldFN0YXRlX05ldCgpKTsKY29uc29sZS5sb2coJ3ByaW1pdGl2ZVR5cGU6JywgZmlsbC5nZXRTdGF0ZV9QcmltaXRpdmVUeXBlKCkpOwpgYGAKCiMjIyBkZWxldGUKCiMgUENCXF9QcmltaXRpdmVGaWxsLmRlbGV0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKRGVsZXRlIHRoZSBmaWxsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKHByaW1pdGl2ZUlkczogc3RyaW5nIHwgSVBDQl9QcmltaXRpdmVGaWxsIHwgQXJyYXk8c3RyaW5nPiB8IEFycmF5PElQQ0JfUHJpbWl0aXZlRmlsbD4pOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJUENCXF9QcmltaXRpdmVGaWxsXSguL0lQQ0JfUHJpbWl0aXZlRmlsbC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OyBcfCBBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlRmlsbF0oLi9JUENCX1ByaW1pdGl2ZUZpbGwubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRCBvZiB0aGUgZmlsbCBvciB0aGUgZmlsbCBwcmltaXRpdmUgb2JqZWN0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCkRlbGV0ZSBXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rkuKTkuKrlvoXliKDpmaTnmoTmtYvor5XloavlhYXvvIjpmo/mnLrlnZDmoIfpgb/lhY3kuI7nlLvluIPlt7LmnInloavlhYXph43lkIjvvIkKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHBvbHlnb24xID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsnUicsIHgsIHksIDUwMCwgMzAwLCAwLCAwXSk7CmNvbnN0IHBvbHlnb24yID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsnUicsIHgsIHkgKyAxMDAwLCA1MDAsIDMwMCwgMCwgMF0pOwpjb25zdCBmaWxsMSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoMSwgcG9seWdvbjEsICcnLCAwLCAxMCwgZmFsc2UpOwpjb25zdCBmaWxsMiA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoMSwgcG9seWdvbjIsICcnLCAwLCAxMCwgZmFsc2UpOwoKLy8gMi4g6K6w5b2V5Yig6Zmk5YmN55qE5aGr5YWF5pWw6YePCmNvbnN0IGJlZm9yZUNvdW50ID0gKGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5nZXRBbGwoKSkubGVuZ3RoOwoKLy8gMy4g5LulIElEIOaVsOe7hOW9ouW8j+aJuemHj+WIoOmZpOS4pOS4quWhq+WFhQpjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVGaWxsLmRlbGV0ZShbCglmaWxsMS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLAoJZmlsbDIuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKQpdKTsKCi8vIDQuIOWIoOmZpOexu+S/neeVmeeOsOWcuu+8iOWbvuWFg+W3suWIoOmZpO+8jOS4jeaBouWkje+8iQpjb25zdCBhZnRlckNvdW50ID0gKGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5nZXRBbGwoKSkubGVuZ3RoOwoKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmNvbnNvbGUubG9nKCdiZWZvcmVDb3VudDonLCBiZWZvcmVDb3VudCwgJ+KGkiBhZnRlckNvdW50OicsIGFmdGVyQ291bnQpOwpgYGAKCiMjIyBnZXQKCiMgUENCXF9QcmltaXRpdmVGaWxsLmdldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IHRoZSBmaWxsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KHByaW1pdGl2ZUlkczogc3RyaW5nKTogUHJvbWlzZTxJUENCX1ByaW1pdGl2ZUZpbGwgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRCBvZiB0aGUgZmlsbCwgd2hpY2ggY2FuIGJlIGEgc3RyaW5nIG9yIGFuIGFycmF5IG9mIHN0cmluZ3MuIElmIGl0IGlzIGFuIGFycmF5LCBhbiBhcnJheSBpcyBhbHNvIHJldHVybmVkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQQ0JcX1ByaW1pdGl2ZUZpbGxdKC4vSVBDQl9QcmltaXRpdmVGaWxsLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpGaWxsIHByaW1pdGl2ZSBvYmplY3QsIGB1bmRlZmluZWRgIGluZGljYXRlcyB0aGF0IHRoZSByZXRyaWV2YWwgZmFpbGVkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4pOS4qua1i+ivleWhq+WFhe+8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgZmlsbDEgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuY3JlYXRlKAoJMSwKCWVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlUG9seWdvbihbJ1InLCB4LCB5LCA1MDAsIDMwMCwgMCwgMF0pLAoJJycsCgkwLAoJMTAsCglmYWxzZQopOwpjb25zdCBmaWxsMiA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoCgkyLAoJZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsnUicsIHgsIHkgKyAxMDAwLCA1MDAsIDMwMCwgMCwgMF0pLAoJJycsCgkwLAoJMTAsCglmYWxzZQopOwoKLy8gMi4g5Lyg5Y2V5LiqIElEIOWtl+espuS4su+8jOi/lOWbnuWNleS4quWhq+WFheWvueixoQpjb25zdCBzaW5nbGUgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuZ2V0KGZpbGwxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkpOwoKLy8gMy4g5LygIElEIOaVsOe7hO+8jOi/lOWbnuWhq+WFheWvueixoeaVsOe7hApjb25zdCBhcnIgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuZ2V0KFsKCWZpbGwxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCksCglmaWxsMi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpCl0pOwoKLy8gNC4g5riF55CG5rWL6K+V5Zu+5YWD77yI5p+l6K+i57G76ZyA6KaB5riF55CG77yJCmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5kZWxldGUoWwoJZmlsbDEuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSwKCWZpbGwyLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkKXSk7Cgpjb25zb2xlLmxvZygnc2luZ2xlIGxheWVyOicsIHNpbmdsZS5nZXRTdGF0ZV9MYXllcigpKTsKY29uc29sZS5sb2coJ3NpbmdsZSBmaWxsTW9kZTonLCBzaW5nbGUuZ2V0U3RhdGVfRmlsbE1vZGUoKSk7CmNvbnNvbGUubG9nKCdhcnJheSBsZW5ndGg6JywgYXJyLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdmaWxsMiBsYXllcjonLCBhcnJbMV0uZ2V0U3RhdGVfTGF5ZXIoKSk7CmBgYAoKIyMjIGdldF8xCgojIFBDQlxfUHJpbWl0aXZlRmlsbC5nZXQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCB0aGUgZmlsbAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldChwcmltaXRpdmVJZHM6IEFycmF5PHN0cmluZz4pOiBQcm9taXNlPEFycmF5PElQQ0JfUHJpbWl0aXZlRmlsbD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpQcmltaXRpdmUgSUQgb2YgdGhlIGZpbGwsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUENCXF9QcmltaXRpdmVGaWxsXSguL0lQQ0JfUHJpbWl0aXZlRmlsbC5tZCk8IS0tIC0tPiZndDsmZ3Q7CgpGaWxsIHByaW1pdGl2ZSBvYmplY3Q7IGFuIGVtcHR5IGFycmF5IGluZGljYXRlcyB0aGF0IHRoZSByZXRyaWV2YWwgZmFpbGVkCgojIyBSZW1hcmtzCgpJZiBtdWx0aXBsZSBwcmltaXRpdmUgSURzIGFyZSBwYXNzZWQgaW4sIGEgcHJpbWl0aXZlIElEIHRoYXQgaXMgbm90IG1hdGNoZWQgd2lsbCBub3QgYWZmZWN0IHRoZSByZXR1cm4gb2Ygb3RoZXIgcHJpbWl0aXZlczsgdGhhdCBpcywgZmV3ZXIgcHJpbWl0aXZlIG9iamVjdHMgdGhhbiB0aGUgbnVtYmVyIG9mIHByaW1pdGl2ZSBJRHMgcGFzc2VkIGluIG1heSBiZSByZXR1cm5lZC4KCiMjIyBnZXRhbGwKCiMgUENCXF9QcmltaXRpdmVGaWxsLmdldEFsbCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IGFsbCBmaWxscwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbCgKCWxheWVyPzogVFBDQl9MYXllcnNPZkZpbGwsCgluZXQ/OiBzdHJpbmcsCglwcmltaXRpdmVMb2NrPzogYm9vbGVhbiwKKTogUHJvbWlzZTxBcnJheTxJUENCX1ByaW1pdGl2ZUZpbGw+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbGF5ZXIKCjwvdGQ+PHRkPgoKW1RQQ0JcX0xheWVyc09mRmlsbF0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZkZpbGwubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMYXllcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbmV0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTmV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByaW1pdGl2ZUxvY2sKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBpdCBpcyBsb2NrZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlRmlsbF0oLi9JUENCX1ByaW1pdGl2ZUZpbGwubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKRmlsbCBwcmltaXRpdmUgb2JqZWN0IGFycmF5CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuS4gOS4qumhtuWxgumTnOWxgu+8iDHvvInmtYvor5XloavlhYXkvZzkuLrov4fmu6Tnm67moIfvvIjpmo/mnLrlnZDmoIfpgb/lhY3ph43lkIjvvIkKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZVBvbHlnb24oWydSJywgeCwgeSwgNTAwLCAzMDAsIDAsIDBdKTsKY29uc3QgZmlsbCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoMSwgcG9seWdvbiwgJycsIDAsIDEwLCBmYWxzZSk7CmNvbnN0IGZpbGxJZCA9IGZpbGwuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOS4jeW4puWPguaVsO+8muiOt+WPliBQQ0Ig5LiK5YWo6YOo5aGr5YWFCmNvbnN0IGFsbCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5nZXRBbGwoKTsKCi8vIDMuIOaMieWxgui/h+a7pO+8muWPquWPlumhtuWxgumTnOWxgu+8iDHvvInnmoTloavlhYUKY29uc3QgdG9wQ29wcGVyID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVGaWxsLmdldEFsbCgxKTsKCi8vIDQuIOa4heeQhua1i+ivleWbvuWFg++8iOafpeivouexu+mcgOimgea4heeQhu+8iQphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuZGVsZXRlKFtmaWxsSWRdKTsKCmNvbnNvbGUubG9nKCd0b3RhbCBmaWxsczonLCBhbGwubGVuZ3RoKTsKY29uc29sZS5sb2coJ3RvcCBjb3BwZXIgZmlsbHM6JywgdG9wQ29wcGVyLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdtYXJrZXIgZmlsbCBmb3VuZDonLCB0b3BDb3BwZXIuc29tZShmID0+IGYuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSA9PT0gZmlsbElkKSk7CmBgYAoKIyMjIGdldGFsbHByaW1pdGl2ZWlkCgojIFBDQlxfUHJpbWl0aXZlRmlsbC5nZXRBbGxQcmltaXRpdmVJZCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IHRoZSBwcmltaXRpdmUgSURzIG9mIGFsbCBmaWxscwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKAoJbGF5ZXI/OiBUUENCX0xheWVyc09mRmlsbCwKCW5ldD86IHN0cmluZywKCXByaW1pdGl2ZUxvY2s/OiBib29sZWFuLAopOiBQcm9taXNlPEFycmF5PHN0cmluZz4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsYXllcgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZGaWxsXSguLi90eXBlcy9UUENCX0xheWVyc09mRmlsbC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExheWVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuZXQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOZXQgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJpbWl0aXZlTG9jawoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIGl0IGlzIGxvY2tlZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O3N0cmluZyZndDsmZ3Q7CgpBcnJheSBvZiBmaWxsIHByaW1pdGl2ZSBJRHMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65LiA5Liq6aG25bGC6ZOc5bGC77yIMe+8iea1i+ivleWhq+WFheS9nOS4uuafpeaJvuebruagh++8iOmaj+acuuWdkOagh+mBv+WFjemHjeWQiO+8iQpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMDAwKTsKY29uc3QgcG9seWdvbiA9IGVkYS5wY2JfTWF0aFBvbHlnb24uY3JlYXRlUG9seWdvbihbJ1InLCB4LCB5LCA1MDAsIDMwMCwgMCwgMF0pOwpjb25zdCBmaWxsID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVGaWxsLmNyZWF0ZSgxLCBwb2x5Z29uLCAnJywgMCwgMTAsIGZhbHNlKTsKY29uc3QgZmlsbElkID0gZmlsbC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g6I635Y+W5YWo6YOo5aGr5YWF55qE5Zu+5YWDIElECmNvbnN0IGFsbElkcyA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5nZXRBbGxQcmltaXRpdmVJZCgpOwoKLy8gMy4g5oyJ5bGC6L+H5ruk77ya5Y+q5Y+W6aG25bGC6ZOc5bGC77yIMe+8ieWhq+WFheeahOWbvuWFgyBJRApjb25zdCB0b3BDb3BwZXJJZHMgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuZ2V0QWxsUHJpbWl0aXZlSWQoMSk7CgovLyA0LiDmuIXnkIbmtYvor5Xlm77lhYPvvIjmn6Xor6LnsbvpnIDopoHmuIXnkIbvvIkKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVGaWxsLmRlbGV0ZShbZmlsbElkXSk7Cgpjb25zb2xlLmxvZygndG90YWwgZmlsbCBpZHM6JywgYWxsSWRzLmxlbmd0aCk7CmNvbnNvbGUubG9nKCd0b3AgY29wcGVyIGZpbGwgaWRzOicsIHRvcENvcHBlcklkcy5sZW5ndGgpOwpjb25zb2xlLmxvZygnbWFya2VyIGlkIGluIHRvcCBjb3BwZXIgbGlzdDonLCB0b3BDb3BwZXJJZHMuaW5jbHVkZXMoZmlsbElkKSk7CmBgYAoKIyMjIG1vZGlmeQoKIyBQQ0JcX1ByaW1pdGl2ZUZpbGwubW9kaWZ5KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpNb2RpZnkgdGhlIGZpbGwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb2RpZnkoCglwcmltaXRpdmVJZDogc3RyaW5nIHwgSVBDQl9QcmltaXRpdmVGaWxsLAoJcHJvcGVydHk6IElQQ0JfUHJpbWl0aXZlRmlsbE1vZGlmeU9wdGlvbnMsCik6IFByb21pc2U8SVBDQl9QcmltaXRpdmVGaWxsIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWQKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJUENCXF9QcmltaXRpdmVGaWxsXSguL0lQQ0JfUHJpbWl0aXZlRmlsbC5tZCkKCjwvdGQ+PHRkPgoKUHJpbWl0aXZlIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpwcm9wZXJ0eQoKPC90ZD48dGQ+CgpbSVBDQlxfUHJpbWl0aXZlRmlsbE1vZGlmeU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVBDQl9QcmltaXRpdmVGaWxsTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKTW9kaWZ5IFBhcmFtZXRlcgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUENCXF9QcmltaXRpdmVGaWxsXSguL0lQQ0JfUHJpbWl0aXZlRmlsbC5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKRmlsbCBwcmltaXRpdmUgb2JqZWN0LCBgdW5kZWZpbmVkYCBpbmRpY2F0ZXMgdGhhdCB0aGUgbW9kaWZpY2F0aW9uIGZhaWxlZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliJvlu7rlvoXkv67mlLnnmoTmtYvor5XloavlhYXvvIjpmo/mnLrlnZDmoIfpgb/lhY3kuI7nlLvluIPlt7LmnInloavlhYXph43lkIjvvIkKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAxMDAwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDEwMDAwMCk7CmNvbnN0IHBvbHlnb24gPSBlZGEucGNiX01hdGhQb2x5Z29uLmNyZWF0ZVBvbHlnb24oWydSJywgeCwgeSwgNTAwLCAzMDAsIDAsIDBdKTsKY29uc3QgZmlsbCA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlRmlsbC5jcmVhdGUoMSwgcG9seWdvbiwgJycsIDAsIDEwLCBmYWxzZSk7CmNvbnN0IGZpbGxJZCA9IGZpbGwuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOivu+WPluS/ruaUueWJjeeahOWxguS4jumUgeWumueKtuaAgQpjb25zdCBiZWZvcmVMYXllciA9IGZpbGwuZ2V0U3RhdGVfTGF5ZXIoKTsKY29uc3QgYmVmb3JlTG9jayA9IGZpbGwuZ2V0U3RhdGVfUHJpbWl0aXZlTG9jaygpOwoKLy8gMy4g5om56YeP5L+u5pS577ya6aG25bGC6ZOc5bGC77yIMe+8ieKGkiDlupXlsYLpk5zlsYLvvIgy77yJ77yM5pyq6ZSB5a6aIOKGkiDplIHlrpoKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVGaWxsLm1vZGlmeShmaWxsSWQsIHsgbGF5ZXI6IDIsIHByaW1pdGl2ZUxvY2s6IHRydWUgfSk7CgovLyA0LiBtb2RpZnkg6L+U5Zue5ZCO6ZyA6KaB6YeN5pawIGdldCgpIOaJjeiDveivu+WIsOeUu+W4g+S4iueahOacgOaWsOWAvApjb25zdCByZWZyZXNoZWQgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUZpbGwuZ2V0KGZpbGxJZCk7CgovLyA1LiDkv67mlLnnsbvkv53nlZnnjrDlnLrvvIzkvpvop4Llr5/kv67mlLnnu5PmnpwKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGZpbGxJZCk7CmNvbnNvbGUubG9nKCdsYXllcjonLCBiZWZvcmVMYXllciwgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9MYXllcigpKTsKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUxvY2s6JywgYmVmb3JlTG9jaywgJ+KGkicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9QcmltaXRpdmVMb2NrKCkpOwpgYGAK
+# PCB\_PrimitiveFill class
+
+PCB &amp; footprint / fill primitive class
+
+## Signature
+
+```typescript
+class PCB_PrimitiveFill implements IPCB_PrimitiveAPI
+```
+**Implements:** [IPCB\_PrimitiveAPI](../interfaces/IPCB_PrimitiveAPI.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(layer, complexPolygon, net, fillMode, lineWidth, primitiveLock)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create a fill
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete the fill
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the fill
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the fill
+
+</td></tr>
+<tr><td>
+
+[getAll(layer, net, primitiveLock)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all fills
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId(layer, net, primitiveLock)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get the primitive IDs of all fills
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./PCB_PrimitiveFill.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify the fill
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# PCB\_PrimitiveFill.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create a fill
+
+## Signature
+
+```typescript
+function create(
+	layer: TPCB_LayersOfFill,
+	complexPolygon: IPCB_Polygon,
+	net?: string,
+	fillMode?: EPCB_PrimitiveFillMode,
+	lineWidth?: number,
+	primitiveLock?: boolean,
+): Promise<IPCB_PrimitiveFill | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfFill](../types/TPCB_LayersOfFill.md)
+
+</td><td>
+
+Layer
+
+</td></tr>
+<tr><td>
+
+complexPolygon
+
+</td><td>
+
+[IPCB\_Polygon](./IPCB_Polygon.md)
+
+</td><td>
+
+Complex polygon object
+
+</td></tr>
+<tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+fillMode
+
+</td><td>
+
+[EPCB\_PrimitiveFillMode](../enums/EPCB_PrimitiveFillMode.md)
+
+</td><td>
+
+_(Optional)_ Fill mode
+
+</td></tr>
+<tr><td>
+
+lineWidth
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Line width
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md) \| undefined&gt;
+
+Fill primitive object
+
+## Remarks
+
+创建失败时优先报告画布返回的错误信息；画布未提供详情时，使用通用错误提示。请勿依赖固定的报错文案。
+
+## Example
+
+```javascript
+// 1. 生成随机基准坐标，避免与画布上已有的填充重合
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+
+// 2. 构造矩形轮廓（宽 500mil、高 300mil），填充轮廓必须是 MathPolygon 对象
+const polygon = eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]);
+
+// 3. 在顶层铜层（1）创建实心填充（SOLID=0），不挂网络，不锁定
+const fill = await eda.pcb_PrimitiveFill.create(1, polygon, '', 0, 10, false);
+
+// 4. 创建类保留现场，不删除图元
+console.log('primitiveId:', fill.getState_PrimitiveId());
+console.log('layer:', fill.getState_Layer());
+console.log('fillMode:', fill.getState_FillMode());
+console.log('net:', fill.getState_Net());
+console.log('primitiveType:', fill.getState_PrimitiveType());
+```
+
+### delete
+
+# PCB\_PrimitiveFill.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Delete the fill
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | IPCB_PrimitiveFill | Array<string> | Array<IPCB_PrimitiveFill>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md) \| Array&lt;string&gt; \| Array&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md)<!-- -->&gt;
+
+</td><td>
+
+Primitive ID of the fill or the fill primitive object
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Delete Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 创建两个待删除的测试填充（随机坐标避免与画布已有填充重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const polygon1 = eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]);
+const polygon2 = eda.pcb_MathPolygon.createPolygon(['R', x, y + 1000, 500, 300, 0, 0]);
+const fill1 = await eda.pcb_PrimitiveFill.create(1, polygon1, '', 0, 10, false);
+const fill2 = await eda.pcb_PrimitiveFill.create(1, polygon2, '', 0, 10, false);
+
+// 2. 记录删除前的填充数量
+const beforeCount = (await eda.pcb_PrimitiveFill.getAll()).length;
+
+// 3. 以 ID 数组形式批量删除两个填充
+const deleted = await eda.pcb_PrimitiveFill.delete([
+	fill1.getState_PrimitiveId(),
+	fill2.getState_PrimitiveId()
+]);
+
+// 4. 删除类保留现场（图元已删除，不恢复）
+const afterCount = (await eda.pcb_PrimitiveFill.getAll()).length;
+
+console.log('deleted:', deleted);
+console.log('beforeCount:', beforeCount, '→ afterCount:', afterCount);
+```
+
+### get
+
+# PCB\_PrimitiveFill.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the fill
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<IPCB_PrimitiveFill | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+Primitive ID of the fill, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md) \| undefined&gt;
+
+Fill primitive object, `undefined` indicates that the retrieval failed
+
+## Example
+
+```javascript
+// 1. 创建两个测试填充（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const fill1 = await eda.pcb_PrimitiveFill.create(
+	1,
+	eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]),
+	'',
+	0,
+	10,
+	false
+);
+const fill2 = await eda.pcb_PrimitiveFill.create(
+	2,
+	eda.pcb_MathPolygon.createPolygon(['R', x, y + 1000, 500, 300, 0, 0]),
+	'',
+	0,
+	10,
+	false
+);
+
+// 2. 传单个 ID 字符串，返回单个填充对象
+const single = await eda.pcb_PrimitiveFill.get(fill1.getState_PrimitiveId());
+
+// 3. 传 ID 数组，返回填充对象数组
+const arr = await eda.pcb_PrimitiveFill.get([
+	fill1.getState_PrimitiveId(),
+	fill2.getState_PrimitiveId()
+]);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveFill.delete([
+	fill1.getState_PrimitiveId(),
+	fill2.getState_PrimitiveId()
+]);
+
+console.log('single layer:', single.getState_Layer());
+console.log('single fillMode:', single.getState_FillMode());
+console.log('array length:', arr.length);
+console.log('fill2 layer:', arr[1].getState_Layer());
+```
+
+### get_1
+
+# PCB\_PrimitiveFill.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the fill
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<IPCB_PrimitiveFill>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Primitive ID of the fill, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md)<!-- -->&gt;&gt;
+
+Fill primitive object; an empty array indicates that the retrieval failed
+
+## Remarks
+
+If multiple primitive IDs are passed in, a primitive ID that is not matched will not affect the return of other primitives; that is, fewer primitive objects than the number of primitive IDs passed in may be returned.
+
+### getall
+
+# PCB\_PrimitiveFill.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all fills
+
+## Signature
+
+```typescript
+function getAll(
+	layer?: TPCB_LayersOfFill,
+	net?: string,
+	primitiveLock?: boolean,
+): Promise<Array<IPCB_PrimitiveFill>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfFill](../types/TPCB_LayersOfFill.md)
+
+</td><td>
+
+_(Optional)_ Layer
+
+</td></tr>
+<tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md)<!-- -->&gt;&gt;
+
+Fill primitive object array
+
+## Example
+
+```javascript
+// 1. 创建一个顶层铜层（1）测试填充作为过滤目标（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const polygon = eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]);
+const fill = await eda.pcb_PrimitiveFill.create(1, polygon, '', 0, 10, false);
+const fillId = fill.getState_PrimitiveId();
+
+// 2. 不带参数：获取 PCB 上全部填充
+const all = await eda.pcb_PrimitiveFill.getAll();
+
+// 3. 按层过滤：只取顶层铜层（1）的填充
+const topCopper = await eda.pcb_PrimitiveFill.getAll(1);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveFill.delete([fillId]);
+
+console.log('total fills:', all.length);
+console.log('top copper fills:', topCopper.length);
+console.log('marker fill found:', topCopper.some(f => f.getState_PrimitiveId() === fillId));
+```
+
+### getallprimitiveid
+
+# PCB\_PrimitiveFill.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get the primitive IDs of all fills
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(
+	layer?: TPCB_LayersOfFill,
+	net?: string,
+	primitiveLock?: boolean,
+): Promise<Array<string>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[TPCB\_LayersOfFill](../types/TPCB_LayersOfFill.md)
+
+</td><td>
+
+_(Optional)_ Layer
+
+</td></tr>
+<tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Net name
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether it is locked
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Array of fill primitive IDs
+
+## Example
+
+```javascript
+// 1. 创建一个顶层铜层（1）测试填充作为查找目标（随机坐标避免重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const polygon = eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]);
+const fill = await eda.pcb_PrimitiveFill.create(1, polygon, '', 0, 10, false);
+const fillId = fill.getState_PrimitiveId();
+
+// 2. 获取全部填充的图元 ID
+const allIds = await eda.pcb_PrimitiveFill.getAllPrimitiveId();
+
+// 3. 按层过滤：只取顶层铜层（1）填充的图元 ID
+const topCopperIds = await eda.pcb_PrimitiveFill.getAllPrimitiveId(1);
+
+// 4. 清理测试图元（查询类需要清理）
+await eda.pcb_PrimitiveFill.delete([fillId]);
+
+console.log('total fill ids:', allIds.length);
+console.log('top copper fill ids:', topCopperIds.length);
+console.log('marker id in top copper list:', topCopperIds.includes(fillId));
+```
+
+### modify
+
+# PCB\_PrimitiveFill.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify the fill
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | IPCB_PrimitiveFill,
+	property: IPCB_PrimitiveFillModifyOptions,
+): Promise<IPCB_PrimitiveFill | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md)
+
+</td><td>
+
+Primitive ID
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[IPCB\_PrimitiveFillModifyOptions](../interfaces/IPCB_PrimitiveFillModifyOptions.md)
+
+</td><td>
+
+Modify Parameter
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md) \| undefined&gt;
+
+Fill primitive object, `undefined` indicates that the modification failed
+
+## Example
+
+```javascript
+// 1. 创建待修改的测试填充（随机坐标避免与画布已有填充重合）
+const x = 2000 + Math.floor(Math.random() * 100000);
+const y = 2000 + Math.floor(Math.random() * 100000);
+const polygon = eda.pcb_MathPolygon.createPolygon(['R', x, y, 500, 300, 0, 0]);
+const fill = await eda.pcb_PrimitiveFill.create(1, polygon, '', 0, 10, false);
+const fillId = fill.getState_PrimitiveId();
+
+// 2. 读取修改前的层与锁定状态
+const beforeLayer = fill.getState_Layer();
+const beforeLock = fill.getState_PrimitiveLock();
+
+// 3. 批量修改：顶层铜层（1）→ 底层铜层（2），未锁定 → 锁定
+await eda.pcb_PrimitiveFill.modify(fillId, { layer: 2, primitiveLock: true });
+
+// 4. modify 返回后需要重新 get() 才能读到画布上的最新值
+const refreshed = await eda.pcb_PrimitiveFill.get(fillId);
+
+// 5. 修改类保留现场，供观察修改结果
+console.log('primitiveId:', fillId);
+console.log('layer:', beforeLayer, '→', refreshed.getState_Layer());
+console.log('primitiveLock:', beforeLock, '→', refreshed.getState_PrimitiveLock());
+```

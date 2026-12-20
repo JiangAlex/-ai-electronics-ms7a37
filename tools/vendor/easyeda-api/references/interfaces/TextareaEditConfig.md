@@ -1,1 +1,182 @@
-IyBUZXh0YXJlYUVkaXRDb25maWcgaW50ZXJmYWNlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFRleHRhcmVhRWRpdENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbWF4TGVuZ3RoP10oLi9UZXh0YXJlYUVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9UZXh0YXJlYUVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHZhbHVlOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25Db25maXJtP10oLi9UZXh0YXJlYUVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHZhbHVlOiBzdHJpbmcpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGxhY2Vob2xkZXI/XSguL1RleHRhcmVhRWRpdENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm93cz9dKC4vVGV4dGFyZWFFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGM5pWw77yM6buY6K6kIDMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL1RleHRhcmVhRWRpdENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgondGV4dGFyZWEnCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWF4bGVuZ3RoCgojIFRleHRhcmVhRWRpdENvbmZpZy5tYXhMZW5ndGggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhMZW5ndGg/OiBudW1iZXI7CmBgYAoKIyMjIG9uY2hhbmdlCgojIFRleHRhcmVhRWRpdENvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9uY29uZmlybQoKIyBUZXh0YXJlYUVkaXRDb25maWcub25Db25maXJtIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25Db25maXJtPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIFRleHRhcmVhRWRpdENvbmZpZy5wbGFjZWhvbGRlciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBsYWNlaG9sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyByb3dzCgojIFRleHRhcmVhRWRpdENvbmZpZy5yb3dzIHByb3BlcnR5CgrooYzmlbDvvIzpu5jorqQgMwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvd3M/OiBudW1iZXI7CmBgYAoKIyMjIHR5cGUKCiMgVGV4dGFyZWFFZGl0Q29uZmlnLnR5cGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiAndGV4dGFyZWEnOwpgYGAK
+# TextareaEditConfig interface
+
+## Signature
+
+```typescript
+interface TextareaEditConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxLength?](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onChange?](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onConfirm?](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[rows?](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 行数，默认 3
+
+</td></tr>
+<tr><td>
+
+[type](./TextareaEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'textarea'
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxlength
+
+# TextareaEditConfig.maxLength property
+
+## Signature
+
+```typescript
+maxLength?: number;
+```
+
+### onchange
+
+# TextareaEditConfig.onChange property
+
+## Signature
+
+```typescript
+onChange?: (value: string) => void;
+```
+
+### onconfirm
+
+# TextareaEditConfig.onConfirm property
+
+## Signature
+
+```typescript
+onConfirm?: (value: string) => void;
+```
+
+### placeholder
+
+# TextareaEditConfig.placeholder property
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### rows
+
+# TextareaEditConfig.rows property
+
+行数，默认 3
+
+## Signature
+
+```typescript
+rows?: number;
+```
+
+### type
+
+# TextareaEditConfig.type property
+
+## Signature
+
+```typescript
+type: 'textarea';
+```

@@ -1,1 +1,18 @@
-IyBkZW1vCgrlu7rnq4vml6XmnJ/vvJoyMDI2LTExLTMwCgp8IOebrumMhCB8IOeUqOmAlCB8IOiyoOiyrCBBZ2VudO+8iOWPquiDveWvqyBkcmFmdHMv77yJIHwKfC0tLXwtLS18LS0tfAp8IGAwMF9yZXF1aXJlbWVudHMvYCB8IOeUouWTgemcgOaxguiIh+imj+agvO+8iEcw77yJIHwgRWxlY3Ryb25pY3MgUE0gfAp8IGAwMV9yZXNlYXJjaC9gIHwgRGF0YXNoZWV0IOiIh+WFg+S7tuWIhuaekCB8IGVsZWN0cm9uaWNzLWFnZW50IHwKfCBgMDJfc2NoZW1hdGljL2AgfCDpm7vot6/mnrbmp4voiIcgU2NoZW1hdGljIOimj+WKg++8iEcx44CBRzLvvIkgfCBlbGVjdHJvbmljcy1hZ2VudCB8CnwgYDAzX3BjYi9gIHwg5bCB6KOd44CBTmV0bGlzdOOAgUxheW91dOOAgUVSQyAvIERSQ++8iEcz77yJIHwgcGNiLWFnZW50IHwKfCBgMDRfbWVjaGFuaWNhbC9gIHwg5qmf5q6844CBU1RFUOOAgUZyZWVDQUQgLyBPcGVuU0NBRO+8iEc077yJIHwgbWVjaGFuaWNhbC1hZ2VudCB8CnwgYDA1X2Zpcm13YXJlL2AgfCDpn4zpq5QgfCDvvIjnrKzkuIDpmo7mrrXmnKrmjIfmtL7vvIkgfAp8IGAwNl90ZXN0L2AgfCDmuKzoqaboqIjnlavoiIfntIDpjIQgfCBFbGVjdHJvbmljcyBQTSB8CnwgYDA3X21hbnVmYWN0dXJpbmcvYCB8IEdlcmJlciAvIEJPTSAvIENQTCDlsI3mh4njgIFERk0g5qqi5p+l77yIRzXvvIkgfCBtYW51ZmFjdHVyaW5nLWFnZW50IHwKfCBgMDhfcmVsZWFzZS9gIHwg5q2j5byP54mI5pys77yMKipBSSDkuI3lj6/lr6vlhaUqKu+8jOWDheiAgemXhuaWvCBHNiDmibnlh4blvozlu7rnq4sgfCDigJQgfAp8IGBsb2dzL2AgfCDlsIjmoYjlt6XkvZzntIDpjITvvIhBZ2VudCDln7fooYzmkZjopoHjgIHlt6XlhbfovLjlh7rvvIkgfCDku7vkvZUgQWdlbnTvvIjlj6rmlrDlop7vvIzkuI3mlLnoiIrntIDpjITvvIkgfAoK5a+p5qC457SA6YyE6KaLIGBHQVRFUy5tZGDvvIzoqK3oqIjmsbrnrZbntIDpjIToposgYERFQ0lTSU9OUy5tZGDjgIIK
+# demo
+
+建立日期：2026-11-30
+
+| 目錄 | 用途 | 負責 Agent（只能寫 drafts/） |
+|---|---|---|
+| `00_requirements/` | 產品需求與規格（G0） | Electronics PM |
+| `01_research/` | Datasheet 與元件分析 | electronics-agent |
+| `02_schematic/` | 電路架構與 Schematic 規劃（G1、G2） | electronics-agent |
+| `03_pcb/` | 封裝、Netlist、Layout、ERC / DRC（G3） | pcb-agent |
+| `04_mechanical/` | 機殼、STEP、FreeCAD / OpenSCAD（G4） | mechanical-agent |
+| `05_firmware/` | 韌體 | （第一階段未指派） |
+| `06_test/` | 測試計畫與紀錄 | Electronics PM |
+| `07_manufacturing/` | Gerber / BOM / CPL 對應、DFM 檢查（G5） | manufacturing-agent |
+| `08_release/` | 正式版本，**AI 不可寫入**，僅老闆於 G6 批准後建立 | — |
+| `logs/` | 專案工作紀錄（Agent 執行摘要、工具輸出） | 任何 Agent（只新增，不改舊紀錄） |
+
+審核紀錄見 `GATES.md`，設計決策紀錄見 `DECISIONS.md`。

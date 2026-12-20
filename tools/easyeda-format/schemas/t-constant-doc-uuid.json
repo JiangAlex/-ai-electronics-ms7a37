@@ -1,1 +1,5 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZGVzY3JpcHRpb24iOiAi5paH5qGjIHV1aWQg4oCU4oCUICoq5bi46YeP5paH5qGjKipcblxu4pqg77iPICoq5pys57G75Z6L5LiN5piv5qC85byP5Zu+5YWDKirvvIjmnKznm67lvZXpg73mmK/ov5nnsbsgaWQg6K+05piO77yJ77yM5a6DKirkuI3ljaDku7vkvZXkuIDooYzmlbDmja4qKu+8jOS5nyoq5rKh5pyJ5a2X5q6155So5a6D5b2T57G75Z6LKirjgIJcblxuKirlgLzlsLHmmK/nsbvlnovlkI3mnKzouqsqKu+8jGBGT05UYCAvIGBDT05GSUdgIC8gYEJMT0JgIOS4ieenjeOAglxu6L+Z57G75paH5qGj5YWo5bel56iL5Y+q5pyJ5LiA5Lu977yM5LiN6ZyA6KaB55So6ZqP5py6IHV1aWQg5Y675Yy65YiG77yM5omA5Lul55u05o6l5ou/57G75Z6L5ZCN5b2T5qCH6K+G44CCXG5cbuKaoO+4jyAqKuWIpOWIq+aXtuS4jeiDveeci+Wtl+espioq77ya5a6D5pei5rKh5pyJIGBfYCAvIGB+YCAvIGBAYCDov5nkupvmoIforrDjgIHkuZ/kuI3mmK8gaGV477yMXG7lj6rog73mjIkqKuaWh+aho+exu+Weiyoq6K6k44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "description": "文档 uuid —— **常量文档**\n\n⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**，也**没有字段用它当类型**。\n\n**值就是类型名本身**，`FONT` / `CONFIG` / `BLOB` 三种。\n这类文档全工程只有一份，不需要用随机 uuid 去区分，所以直接拿类型名当标识。\n\n⚠️ **判别时不能看字符**：它既没有 `_` / `~` / `@` 这些标记、也不是 hex，\n只能按**文档类型**认。"
+}

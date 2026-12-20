@@ -1,1 +1,30 @@
-IyDlhbHnlKjlhYPku7bmlofku7bntKLlvJXvvIhEYXRhc2hlZXQgSW5kZXjvvIkKCuacrOaqlOeCuioq5YWo5Z+f5YWx55SoKirntKLlvJXvvIzkuI3lsazmlrzku7vkvZXllq7kuIDlsIjmoYjjgIIK5bCN5oeJ5rG6562W77yaRC0wMDPvvIjlkb3lkI3vvI/mrITkvY3opo/nr4TvvInjgIFELTAwNO+8iOWFseeUqOatuOWxrO+8jDIwMjYtMTItMTnvvInjgIIKCuimj+WJh++8mgoxLiDmlrDlop7miJbmm7TmlrDku7vkvZXlhbHnlKjmlofku7bvvIwqKuW/hemgiCoq5Zyo5pys6KGo5aKe77yP5pS55LiA5YiX44CCCjIuIOaqlOWQjeagvOW8j++8mmA8a2luZD5fPG1mcj5fPG1wbj5fPHZlcnNpb24+LjxleHQ+YO+8jOWFqOWwj+Wvq+OAgeW6lee3muWIhumalOOAggozLiDniYjmnKzmm7TmlrAqKuS4jeimhuiTiyoq6IiK5qqU77ya5paw5qqUICsg5paw5YiX77yb6IiK5YiX5qiZ6Ki744CM5bey6KKrIFgg5Y+W5Luj44CN77yM5Lim5oqKIGBpc19jdXJyZW50YCDoqK3ngrogMOOAggo0LiDjgIznlKjpgJTjgI3mrITkuI3lj6/nlZnnqbrvvIzpoIjlr6vmmI7mmK/lk6rpoYblhYPku7bvvI/lk6rmop3pm7vot6/jgIIKNS4gU0hBLTI1NiDnlLEgYHNoYTI1NnN1bSA8ZmlsZT5gIOeUoueUn+OAggoKLS0tCgojIyDntKLlvJUKCnwg5paZ6JmfIC8g5Z6L6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pysIC8g5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IEVTUDMyLVMzLVdST09NLTEtTjE2UjggfCBgZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX24xNnI4X3YxLjQucGRmYCB8IGRhdGFzaGVldCB8IEVzcHJlc3NpZiB8IHYxLjQgfCBodHRwczovL3d3dy5lc3ByZXNzaWYuY29tL3NpdGVzL2RlZmF1bHQvZmlsZXMvZG9jdW1lbnRhdGlvbi9lc3AzMi1zMy13cm9vbS0xX3dyb29tLTFuMTZyOF9kYXRhc2hlZXRfZW4ucGRmIHwg77yI5b6F5aGr77yM5qqU5qGI5bCa5pyq5pCs5YWl77yJIHwgRVNQMzItUzMg5Li75o6n5qih57WE77yb6IWz5L2N44CBRmxhc2gvUFNSQU0g5a656YeP44CBc3RyYXBwaW5nIOiFsyB8CnwgTUFYMTcwNDggfCBgZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4X3NsdnMucGRmYCB8IGRhdGFzaGVldCB8IEFuYWxvZyBEZXZpY2VzIC8gTWF4aW0gfCBTTFZTODczIHwgaHR0cHM6Ly93d3cuYW5hbG9nLmNvbS9tZWRpYS9lbi90ZWNobmljYWwtZG9jdW1lbnRhdGlvbi9kYXRhLXNoZWV0cy9tYXgxNzA0OC5wZGYgfCDvvIjlvoXloavvvIzmqpTmoYjlsJrmnKrmkKzlhaXvvIkgfCAxUyDpi7Dpm7sgZnVlbCBnYXVnZe+8m+ecn+iFs+S9jSBWREQvQ1RHL0NFTEwvR05EL0FMUlQvUVNUUlQvU0NML1NEQSArIEVQIHwKfCBUUFM2MzAyMCB8IGBkYXRhc2hlZXRfdGlfdHBzNjMwMjBfc2x2czkxNmkucGRmYCB8IGRhdGFzaGVldCB8IFRleGFzIEluc3RydW1lbnRzIHwgU0xWUzkxNkkgfCBodHRwczovL3d3dy50aS5jb20vbGl0L2RzL3N5bWxpbmsvdHBzNjMwMjAucGRmIHwg77yI5b6F5aGr77yM5qqU5qGI5bCa5pyq5pCs5YWl77yJIHwgQnVjay1ib29zdCDpm7vmupDvvJvovLjlh7rpm7vlrrkgc2l6aW5nIMKnOC4yLjIuM+OAgUlTRVQg6KiI566XIHwKfCBDTDIxQTIyNk1BUU5OTkUgfCBgZGF0YXNoZWV0X3NhbXN1bmdfY2wyMWEyMjZtYXFubm5lX3IwMS5wZGZgIHwgZGF0YXNoZWV0IHwgU2Ftc3VuZyBFbGVjdHJvLU1lY2hhbmljcyB8IFIwMSB8IGh0dHBzOi8vcHJvZHVjdC5zYW1zdW5nc2VtLmNvbS9tbGNjIHwg77yI5b6F5aGr77yM5qqU5qGI5bCa5pyq5pCs5YWl77yJIHwgMjIgwrVGIDI1IFYgWDVSIDA2MDMg6Zu75rqQ6Zu75a6577ybREMtYmlhcyDpmY3lrrnkvp0gUHJvZHVjdCBNYW51YWwgwqcyLTcuMSB8CgotLS0KCiMjIOeLgOaFiwoKLSDos4fmlpnluqvlhaflt7LnmbvoqJggNCDku73mlofku7bvvIhgc2hhcmVkL21ldGFkYXRhL2NvbXBvbmVudF9saWJyYXJ5LmRiYCDnmoQgYGRvY3VtZW50c2Ag6KGo77yJ44CCCi0gKirmqpTmoYjmnKzpq5TlsJrmnKrmkKzlhaUqKiBgc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2DvvJvpnIDmtL7mo5LntaYgZWxlY3Ryb25pY3PvvI9SRCDln7fooYzmkKzpgbfjgIHph43lkb3lkI3jgIHnrpcgU0hBLTI1Nu+8jOWGjeWbnuWhq+acrOihqOOAggotIOasiuWogSByZXBvIGAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci9gIOWFp+aXouaciSAzMSDku70gUERGIOW+heaVtOayu++8iOWQq+ippuaKk+aumOaqlCBgZGdfdHJ5LnBkZmDjgIFgZGdfdHJ5My5wZGZg44CBYGRnX3BkZl90cnkucGRmYOOAgWBfaHdfbGF0ZXN0LnBkZmDvvIzku6Xlj4rlkb3lkI3kuI3op4TojIPnmoQgYHhmbDQwMjAucGRmYOOAgWBncm0yMV8yMjYucGRmYOOAgWB3czI4X3NjaC5wZGZg44CBYHEudHh0YO+8ieOAggo=
+# 共用元件文件索引（Datasheet Index）
+
+本檔為**全域共用**索引，不屬於任何單一專案。
+對應決策：D-003（命名／欄位規範）、D-004（共用歸屬，2026-12-19）。
+
+規則：
+1. 新增或更新任何共用文件，**必須**在本表增／改一列。
+2. 檔名格式：`<kind>_<mfr>_<mpn>_<version>.<ext>`，全小寫、底線分隔。
+3. 版本更新**不覆蓋**舊檔：新檔 + 新列；舊列標註「已被 X 取代」，並把 `is_current` 設為 0。
+4. 「用途」欄不可留空，須寫明是哪顆元件／哪條電路。
+5. SHA-256 由 `sha256sum <file>` 產生。
+
+---
+
+## 索引
+
+| 料號 / 型號 | 檔名 | 類型 | 供應商 | 版本 / 日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| ESP32-S3-WROOM-1-N16R8 | `datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf` | datasheet | Espressif | v1.4 | https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1n16r8_datasheet_en.pdf | （待填，檔案尚未搬入） | ESP32-S3 主控模組；腳位、Flash/PSRAM 容量、strapping 腳 |
+| MAX17048 | `datasheet_analog-devices_max17048_slvs.pdf` | datasheet | Analog Devices / Maxim | SLVS873 | https://www.analog.com/media/en/technical-documentation/data-sheets/max17048.pdf | （待填，檔案尚未搬入） | 1S 鋰電 fuel gauge；真腳位 VDD/CTG/CELL/GND/ALRT/QSTRT/SCL/SDA + EP |
+| TPS63020 | `datasheet_ti_tps63020_slvs916i.pdf` | datasheet | Texas Instruments | SLVS916I | https://www.ti.com/lit/ds/symlink/tps63020.pdf | （待填，檔案尚未搬入） | Buck-boost 電源；輸出電容 sizing §8.2.2.3、ISET 計算 |
+| CL21A226MAQNNNE | `datasheet_samsung_cl21a226maqnnne_r01.pdf` | datasheet | Samsung Electro-Mechanics | R01 | https://product.samsungsem.com/mlcc | （待填，檔案尚未搬入） | 22 µF 25 V X5R 0603 電源電容；DC-bias 降容依 Product Manual §2-7.1 |
+
+---
+
+## 狀態
+
+- 資料庫內已登記 4 份文件（`shared/metadata/component_library.db` 的 `documents` 表）。
+- **檔案本體尚未搬入** `shared/reference/datasheets/`；需派棒給 electronics／RD 執行搬遷、重命名、算 SHA-256，再回填本表。
+- 權威 repo `/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/` 內既有 31 份 PDF 待整治（含試抓殘檔 `dg_try.pdf`、`dg_try3.pdf`、`dg_pdf_try.pdf`、`_hw_latest.pdf`，以及命名不规范的 `xfl4020.pdf`、`grm21_226.pdf`、`ws28_sch.pdf`、`q.txt`）。

@@ -1,1 +1,19 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJNMiIsCiAgICAiTTMiLAogICAgIk00IiwKICAgICJNNSIsCiAgICAiTTYiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJNMiI6ICJNMiDonrrkuJ0iLAogICAgIk0zIjogIk0zIOieuuS4nSIsCiAgICAiTTQiOiAiTTQg6J665LidIiwKICAgICJNNSI6ICJNNSDonrrkuJ0iLAogICAgIk02IjogIk02IOieuuS4nSIKICB9LAogICJkZXNjcmlwdGlvbiI6ICLonrrkuJ3lnovlj7ciCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "enumDescriptions": {
+    "M2": "M2 螺丝",
+    "M3": "M3 螺丝",
+    "M4": "M4 螺丝",
+    "M5": "M5 螺丝",
+    "M6": "M6 螺丝"
+  },
+  "description": "螺丝型号"
+}

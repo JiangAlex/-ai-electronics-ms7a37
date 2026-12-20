@@ -1,1 +1,15 @@
-IyBUU2NoTGluZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiTElORSIsInRpY2tldCI6MzQsImlkIjoiOGMzZWEyY2QyNDkzMDc5MiJ9fHx7ImZpbGxDb2xvciI6bnVsbCwiZmlsbFN0eWxlIjpudWxsLCJzdHJva2VDb2xvciI6bnVsbCwic3Ryb2tlU3R5bGUiOm51bGwsInN0cm9rZVdpZHRoIjpudWxsLCJzdGFydFgiOjczNSwic3RhcnRZIjotNDUwLCJlbmRYIjo3MzUsImVuZFkiOi00NDUsImxpbmVHcm91cCI6Ijg4NmI1ODdlNGI4NzRhMzkifQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vbGluZS5tZCkKCg==
+# TSchLine 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"LINE","ticket":34,"id":"8c3ea2cd24930792"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":735,"startY":-450,"endX":735,"endY":-445,"lineGroup":"886b587e4b874a39"}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/line.md)
+

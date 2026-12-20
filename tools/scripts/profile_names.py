@@ -1,1 +1,49 @@
-IiIiUGVyLWhvc3QgSGVybWVzIHByb2ZpbGUgbmFtZXMgKDIwMjYtMTItMTcsIG93bmVyOiB1bmlmeSBuYW1lcyBvbiBNUy03QTM3LCBvcHRpb24gQSkuCgpUaGUgY29kZSByZWZlcnMgdG8gZWFjaCByb2xlIGJ5IGl0cyBvcmlnaW5hbCBwcm9maWxlIGlkICh0aGUgImtleSIpOiBvcmdhcmNoLCBvcmdhcmNoLXJkLApvcmdhcmNoLXByb2R1Y3QsIG9yZ2FyY2gtY2VvLCBvcmdhcmNoLXFhLCBvcmdhcmNoLWZ3LiBBIGhvc3QgbWF5IHJlbmFtZSBpdHMgcHJvZmlsZXMgd2l0aApob3N0X292ZXJyaWRlcy5qc29uICJwcm9maWxlX25hbWVzIiAoe2tleTogYWN0dWFsIG5hbWV9KTsgTVMtN0EzNyB1c2VzIG9yZ2FyY2gtcG0gLyAtaHcgLyAtcGNiIC8KLW1lIC8gLXFhIC8gLXN3LiBIb3N0cyB3aXRob3V0IHRoZSBlbnRyeSAodGhlIHdvcmtzdGF0aW9uKSBrZWVwIHRoZSBvcmlnaW5hbCBuYW1lcy4KSGVybWVzIHByb2ZpbGUgaWRzIGFyZSBsb3dlcmNhc2U7IG5hbWVzIGdpdmVuIGluIHVwcGVyIGNhc2UgKG9yZ2FyY2gtUE0pIGFyZSBhY2NlcHRlZC4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdCktFWVMgPSAoIm9yZ2FyY2giLCAib3JnYXJjaC1yZCIsICJvcmdhcmNoLXByb2R1Y3QiLCAib3JnYXJjaC1jZW8iLCAib3JnYXJjaC1xYSIsICJvcmdhcmNoLWZ3IikKCgpkZWYgX2xvYWQoKSAtPiBkaWN0W3N0ciwgc3RyXToKICAgIHRyeToKICAgICAgICBtID0ganNvbi5sb2FkcygoUk9PVCAvICJob3N0X292ZXJyaWRlcy5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKS5nZXQoInByb2ZpbGVfbmFtZXMiKSBvciB7fQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBtID0ge30KICAgIG5hbWVzID0ge2s6IHN0cihtLmdldChrLCBrKSkuc3RyaXAoKS5sb3dlcigpIGZvciBrIGluIEtFWVN9CiAgICBpZiBsZW4oc2V0KG5hbWVzLnZhbHVlcygpKSkgIT0gbGVuKG5hbWVzKToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYiaG9zdF9vdmVycmlkZXMuanNvbiBwcm9maWxlX25hbWVzIOaciemHjeikh+eahOWQjeeose+8mntuYW1lc30iKQogICAgcmV0dXJuIG5hbWVzCgoKTkFNRVMgPSBfbG9hZCgpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICMga2V5IC0+IGFjdHVhbCBwcm9maWxlIG5hbWUgb24gdGhpcyBob3N0CkJZX05BTUUgPSB7djogayBmb3IgaywgdiBpbiBOQU1FUy5pdGVtcygpfSAgICAjIGFjdHVhbCBwcm9maWxlIG5hbWUgLT4ga2V5CgoKZGVmIG5hbWUoa2V5OiBzdHIpIC0+IHN0cjoKICAgICIiIkFjdHVhbCBwcm9maWxlIG5hbWUgb2YgYSByb2xlIGtleS4iIiIKICAgIHJldHVybiBOQU1FU1trZXldCgoKZGVmIHJlc29sdmUocHJvZmlsZTogc3RyIHwgTm9uZSkgLT4gc3RyIHwgTm9uZToKICAgICIiIkFjdHVhbCBwcm9maWxlIG5hbWUgZm9yIGFuIGFjdHVhbCBuYW1lIG9yIGFuIG9yaWdpbmFsIGtleSAoYW55IGNhc2UpOyBOb25lIGlmIHVua25vd24uIiIiCiAgICBwID0gc3RyKHByb2ZpbGUgb3IgIiIpLnN0cmlwKCkubG93ZXIoKQogICAgaWYgcCBpbiBCWV9OQU1FOgogICAgICAgIHJldHVybiBwCiAgICByZXR1cm4gTkFNRVMuZ2V0KHApCgoKZGVmIGtleShwcm9maWxlOiBzdHIgfCBOb25lKSAtPiBzdHIgfCBOb25lOgogICAgIiIiUm9sZSBrZXkgZm9yIGFuIGFjdHVhbCBuYW1lIG9yIGFuIG9yaWdpbmFsIGtleSAoYW55IGNhc2UpOyBOb25lIGlmIHVua25vd24uIiIiCiAgICBwID0gcmVzb2x2ZShwcm9maWxlKQogICAgcmV0dXJuIEJZX05BTUUuZ2V0KHApIGlmIHAgZWxzZSBOb25lCg==
+"""Per-host Hermes profile names (2026-12-17, owner: unify names on MS-7A37, option A).
+
+The code refers to each role by its original profile id (the "key"): orgarch, orgarch-rd,
+orgarch-product, orgarch-ceo, orgarch-qa, orgarch-fw. A host may rename its profiles with
+host_overrides.json "profile_names" ({key: actual name}); MS-7A37 uses orgarch-pm / -hw / -pcb /
+-me / -qa / -sw. Hosts without the entry (the workstation) keep the original names.
+Hermes profile ids are lowercase; names given in upper case (orgarch-PM) are accepted.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+KEYS = ("orgarch", "orgarch-rd", "orgarch-product", "orgarch-ceo", "orgarch-qa", "orgarch-fw")
+
+
+def _load() -> dict[str, str]:
+    try:
+        m = json.loads((ROOT / "host_overrides.json").read_text(encoding="utf-8")).get("profile_names") or {}
+    except Exception:
+        m = {}
+    names = {k: str(m.get(k, k)).strip().lower() for k in KEYS}
+    if len(set(names.values())) != len(names):
+        raise SystemExit(f"host_overrides.json profile_names 有重複的名稱：{names}")
+    return names
+
+
+NAMES = _load()                               # key -> actual profile name on this host
+BY_NAME = {v: k for k, v in NAMES.items()}    # actual profile name -> key
+
+
+def name(key: str) -> str:
+    """Actual profile name of a role key."""
+    return NAMES[key]
+
+
+def resolve(profile: str | None) -> str | None:
+    """Actual profile name for an actual name or an original key (any case); None if unknown."""
+    p = str(profile or "").strip().lower()
+    if p in BY_NAME:
+        return p
+    return NAMES.get(p)
+
+
+def key(profile: str | None) -> str | None:
+    """Role key for an actual name or an original key (any case); None if unknown."""
+    p = resolve(profile)
+    return BY_NAME.get(p) if p else None

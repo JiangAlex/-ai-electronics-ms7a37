@@ -1,1 +1,223 @@
-IyBWYWxpZGF0aW9uUnVsZSBpbnRlcmZhY2UKCuagoemqjOinhOWIme+8iOWjsOaYjuW8j++8jOe6r+aVsOaNru+8jOWPr+W6j+WIl+WMlu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBWYWxpZGF0aW9uUnVsZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbWF4P10oLi9WYWxpZGF0aW9uUnVsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacgOWkp+WAvO+8iOaVsOWtl++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21heExlbmd0aD9dKC4vVmFsaWRhdGlvblJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnIDlpKfplb/luqbvvIjlrZfnrKbkuLLvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZXNzYWdlP10oLi9WYWxpZGF0aW9uUnVsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOagoemqjOWksei0peaXtueahOaPkOekuuaWh+ahiAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pbj9dKC4vVmFsaWRhdGlvblJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnIDlsI/lgLzvvIjmlbDlrZfvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5MZW5ndGg/XSguL1ZhbGlkYXRpb25SdWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA5bCP6ZW/5bqm77yI5a2X56ym5Liy77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGF0dGVybj9dKC4vVmFsaWRhdGlvblJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmraPliJnooajovr7lvI/lrZfnrKbkuLLvvIjljLnphY3lpLHotKXljbPmoKHpqozlpLHotKXvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZXF1aXJlZD9dKC4vVmFsaWRhdGlvblJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5b+F5aGr77yI56m65YC8ID0gbnVsbC91bmRlZmluZWQv56m655m95a2X56ym5Liy77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1heAoKIyBWYWxpZGF0aW9uUnVsZS5tYXggcHJvcGVydHkKCuacgOWkp+WAvO+8iOaVsOWtl++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1heD86IG51bWJlcjsKYGBgCgojIyMgbWF4bGVuZ3RoCgojIFZhbGlkYXRpb25SdWxlLm1heExlbmd0aCBwcm9wZXJ0eQoK5pyA5aSn6ZW/5bqm77yI5a2X56ym5Liy77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4TGVuZ3RoPzogbnVtYmVyOwpgYGAKCiMjIyBtZXNzYWdlCgojIFZhbGlkYXRpb25SdWxlLm1lc3NhZ2UgcHJvcGVydHkKCuagoemqjOWksei0peaXtueahOaPkOekuuaWh+ahiAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1lc3NhZ2U/OiBzdHJpbmc7CmBgYAoKIyMjIG1pbgoKIyBWYWxpZGF0aW9uUnVsZS5taW4gcHJvcGVydHkKCuacgOWwj+WAvO+8iOaVsOWtl++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pbj86IG51bWJlcjsKYGBgCgojIyMgbWlubGVuZ3RoCgojIFZhbGlkYXRpb25SdWxlLm1pbkxlbmd0aCBwcm9wZXJ0eQoK5pyA5bCP6ZW/5bqm77yI5a2X56ym5Liy77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluTGVuZ3RoPzogbnVtYmVyOwpgYGAKCiMjIyBwYXR0ZXJuCgojIFZhbGlkYXRpb25SdWxlLnBhdHRlcm4gcHJvcGVydHkKCuato+WImeihqOi+vuW8j+Wtl+espuS4su+8iOWMuemFjeWksei0peWNs+agoemqjOWksei0pe+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhdHRlcm4/OiBzdHJpbmc7CmBgYAoKIyMjIHJlcXVpcmVkCgojIFZhbGlkYXRpb25SdWxlLnJlcXVpcmVkIHByb3BlcnR5CgrmmK/lkKblv4XloavvvIjnqbrlgLwgPSBudWxsL3VuZGVmaW5lZC/nqbrnmb3lrZfnrKbkuLLvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZXF1aXJlZD86IGJvb2xlYW47CmBgYAo=
+# ValidationRule interface
+
+校验规则（声明式，纯数据，可序列化）
+
+## Signature
+
+```typescript
+interface ValidationRule
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[max?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最大值（数字）
+
+</td></tr>
+<tr><td>
+
+[maxLength?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最大长度（字符串）
+
+</td></tr>
+<tr><td>
+
+[message?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 校验失败时的提示文案
+
+</td></tr>
+<tr><td>
+
+[min?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小值（数字）
+
+</td></tr>
+<tr><td>
+
+[minLength?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小长度（字符串）
+
+</td></tr>
+<tr><td>
+
+[pattern?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 正则表达式字符串（匹配失败即校验失败）
+
+</td></tr>
+<tr><td>
+
+[required?](./ValidationRule.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否必填（空值 = null/undefined/空白字符串）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### max
+
+# ValidationRule.max property
+
+最大值（数字）
+
+## Signature
+
+```typescript
+max?: number;
+```
+
+### maxlength
+
+# ValidationRule.maxLength property
+
+最大长度（字符串）
+
+## Signature
+
+```typescript
+maxLength?: number;
+```
+
+### message
+
+# ValidationRule.message property
+
+校验失败时的提示文案
+
+## Signature
+
+```typescript
+message?: string;
+```
+
+### min
+
+# ValidationRule.min property
+
+最小值（数字）
+
+## Signature
+
+```typescript
+min?: number;
+```
+
+### minlength
+
+# ValidationRule.minLength property
+
+最小长度（字符串）
+
+## Signature
+
+```typescript
+minLength?: number;
+```
+
+### pattern
+
+# ValidationRule.pattern property
+
+正则表达式字符串（匹配失败即校验失败）
+
+## Signature
+
+```typescript
+pattern?: string;
+```
+
+### required
+
+# ValidationRule.required property
+
+是否必填（空值 = null/undefined/空白字符串）
+
+## Signature
+
+```typescript
+required?: boolean;
+```

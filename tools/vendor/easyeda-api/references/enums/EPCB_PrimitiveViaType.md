@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVWaWFUeXBlIGVudW0KClZpYSB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUENCX1ByaW1pdGl2ZVZpYVR5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkJMSU5ECgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+Cgrnm7Lln4vlrZQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNVVFVSRQoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK57yd5ZCI5a2UCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpWSUEKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCumAmuWtlAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_PrimitiveViaType enum
+
+Via type
+
+## Signature
+
+```typescript
+enum EPCB_PrimitiveViaType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+BLIND
+
+</td><td>
+
+`1`
+
+</td><td>
+
+盲埋孔
+
+</td></tr>
+<tr><td>
+
+SUTURE
+
+</td><td>
+
+`2`
+
+</td><td>
+
+缝合孔
+
+</td></tr>
+<tr><td>
+
+VIA
+
+</td><td>
+
+`0`
+
+</td><td>
+
+通孔
+
+</td></tr>
+</tbody></table>

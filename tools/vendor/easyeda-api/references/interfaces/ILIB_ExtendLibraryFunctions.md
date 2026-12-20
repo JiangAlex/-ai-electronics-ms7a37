@@ -1,1 +1,123 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zIGludGVyZmFjZQoKRXh0ZXJuYWwgbGlicmFyeSBmdW5jdGlvbnMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRDbGFzc2lmaWNhdGlvblRyZWVdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFByb21pc2UmbHQ7QXJyYXkmbHQ7eyBuYW1lOiBzdHJpbmc7IHV1aWQ/OiBzdHJpbmc7IGNoaWxkcmVuPzogQXJyYXkmbHQ7eyBuYW1lOiBzdHJpbmc7IHV1aWQ/OiBzdHJpbmcgfSZndDsgXHwgdW5kZWZpbmVkIH0mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgrojrflj5bliIbnsbvmoJEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXREZXRhaWxdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih1dWlkOiBzdHJpbmcpID0mZ3Q7IFByb21pc2UmbHQ7YW55Jmd0OwoKPC90ZD48dGQ+Cgrojrflj5bor6bnu4bkv6Hmga8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRMaXN0XSguL0lMSUJfRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoocHJvcHM6IFtJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHldKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHkubWQpPCEtLSAtLT4mbHQ7YW55Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdF0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQubWQpPCEtLSAtLT4mbHQ7YW55Jmd0OyZndDsKCjwvdGQ+PHRkPgoK6I635Y+W5YiX6KGoCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGdldGNsYXNzaWZpY2F0aW9udHJlZQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLmdldENsYXNzaWZpY2F0aW9uVHJlZSBwcm9wZXJ0eQoK6I635Y+W5YiG57G75qCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2V0Q2xhc3NpZmljYXRpb25UcmVlOiAoKSA9PgoJUHJvbWlzZTwKCQlBcnJheTx7CgkJCW5hbWU6IHN0cmluZzsKCQkJdXVpZD86IHN0cmluZzsKCQkJY2hpbGRyZW4/OiBBcnJheTx7IG5hbWU6IHN0cmluZzsgdXVpZD86IHN0cmluZyB9PiB8IHVuZGVmaW5lZDsKCQl9PgoJPjsKYGBgCgojIyMgZ2V0ZGV0YWlsCgojIElMSUJcX0V4dGVuZExpYnJhcnlGdW5jdGlvbnMuZ2V0RGV0YWlsIHByb3BlcnR5Cgrojrflj5bor6bnu4bkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXREZXRhaWw6ICh1dWlkOiBzdHJpbmcpID0+IFByb21pc2U8YW55PjsKYGBgCgojIyMgZ2V0bGlzdAoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLmdldExpc3QgcHJvcGVydHkKCuiOt+WPluWIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldExpc3Q6IChwcm9wczogSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHk8YW55PikgPT4KCVByb21pc2U8SUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0PGFueT4+OwpgYGAK
+# ILIB\_ExtendLibraryFunctions interface
+
+External library functions
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibraryFunctions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getClassificationTree](./ILIB_ExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; Promise&lt;Array&lt;{ name: string; uuid?: string; children?: Array&lt;{ name: string; uuid?: string }&gt; \| undefined }&gt;&gt;
+
+</td><td>
+
+获取分类树
+
+</td></tr>
+<tr><td>
+
+[getDetail](./ILIB_ExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+(uuid: string) =&gt; Promise&lt;any&gt;
+
+</td><td>
+
+获取详细信息
+
+</td></tr>
+<tr><td>
+
+[getList](./ILIB_ExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+(props: [ILIB\_ExtendLibrarySearchProperty](./ILIB_ExtendLibrarySearchProperty.md)<!-- -->&lt;any&gt;) =&gt; Promise&lt;[ILIB\_ExtendLibrarySearchResult](./ILIB_ExtendLibrarySearchResult.md)<!-- -->&lt;any&gt;&gt;
+
+</td><td>
+
+获取列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### getclassificationtree
+
+# ILIB\_ExtendLibraryFunctions.getClassificationTree property
+
+获取分类树
+
+## Signature
+
+```typescript
+getClassificationTree: () =>
+	Promise<
+		Array<{
+			name: string;
+			uuid?: string;
+			children?: Array<{ name: string; uuid?: string }> | undefined;
+		}>
+	>;
+```
+
+### getdetail
+
+# ILIB\_ExtendLibraryFunctions.getDetail property
+
+获取详细信息
+
+## Signature
+
+```typescript
+getDetail: (uuid: string) => Promise<any>;
+```
+
+### getlist
+
+# ILIB\_ExtendLibraryFunctions.getList property
+
+获取列表
+
+## Signature
+
+```typescript
+getList: (props: ILIB_ExtendLibrarySearchProperty<any>) =>
+	Promise<ILIB_ExtendLibrarySearchResult<any>>;
+```

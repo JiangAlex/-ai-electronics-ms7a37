@@ -1,1 +1,142 @@
-IyBTbGlkZXJQcm9wcyBpbnRlcmZhY2UKCua7keadhue7hOS7tu+8muWfuuS6jua1j+iniOWZqOWOn+eUnyByYW5nZSDovpPlhaUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgU2xpZGVyUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW21heD9dKC4vU2xpZGVyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnIDlpKflgLzvvIjpu5jorqQgMe+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pbj9dKC4vU2xpZGVyUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnIDlsI/lgLzvvIjpu5jorqQgMO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9TbGlkZXJQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoodmFsdWU6IG51bWJlcikgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YC85Y+Y5YyW5pe26Kem5Y+R77yM5Y+C5pWw5Li65pyA5paw5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWU/XSguL1NsaWRlclByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5b2T5YmN5YC877yI5Y+X5o6n77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1heAoKIyBTbGlkZXJQcm9wcy5tYXggcHJvcGVydHkKCuacgOWkp+WAvO+8iOm7mOiupCAx77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4PzogbnVtYmVyOwpgYGAKCiMjIyBtaW4KCiMgU2xpZGVyUHJvcHMubWluIHByb3BlcnR5CgrmnIDlsI/lgLzvvIjpu5jorqQgMO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pbj86IG51bWJlcjsKYGBgCgojIyMgb25jaGFuZ2UKCiMgU2xpZGVyUHJvcHMub25DaGFuZ2UgcHJvcGVydHkKCuWAvOWPmOWMluaXtuinpuWPke+8jOWPguaVsOS4uuacgOaWsOWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBudW1iZXIpID0+IHZvaWQ7CmBgYAoKIyMjIHZhbHVlCgojIFNsaWRlclByb3BzLnZhbHVlIHByb3BlcnR5CgrlvZPliY3lgLzvvIjlj5fmjqfvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZT86IG51bWJlcjsKYGBgCg==
+# SliderProps interface
+
+滑杆组件：基于浏览器原生 range 输入
+
+## Signature
+
+```typescript
+interface SliderProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[max?](./SliderProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最大值（默认 1）
+
+</td></tr>
+<tr><td>
+
+[min?](./SliderProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小值（默认 0）
+
+</td></tr>
+<tr><td>
+
+[onChange?](./SliderProps.md)
+
+</td><td>
+
+</td><td>
+
+(value: number) =&gt; void
+
+</td><td>
+
+_(Optional)_ 值变化时触发，参数为最新值
+
+</td></tr>
+<tr><td>
+
+[value?](./SliderProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 当前值（受控）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### max
+
+# SliderProps.max property
+
+最大值（默认 1）
+
+## Signature
+
+```typescript
+max?: number;
+```
+
+### min
+
+# SliderProps.min property
+
+最小值（默认 0）
+
+## Signature
+
+```typescript
+min?: number;
+```
+
+### onchange
+
+# SliderProps.onChange property
+
+值变化时触发，参数为最新值
+
+## Signature
+
+```typescript
+onChange?: (value: number) => void;
+```
+
+### value
+
+# SliderProps.value property
+
+当前值（受控）
+
+## Signature
+
+```typescript
+value?: number;
+```

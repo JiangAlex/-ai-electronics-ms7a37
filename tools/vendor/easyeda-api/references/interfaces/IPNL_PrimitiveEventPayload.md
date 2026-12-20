@@ -1,1 +1,98 @@
-IyBJUE5MXF9QcmltaXRpdmVFdmVudFBheWxvYWQgaW50ZXJmYWNlCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWbvuWFg+S6i+S7tuaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX1ByaW1pdGl2ZUV2ZW50UGF5bG9hZApgYGAKCiMjIFJlbWFya3MKCuS4gOasoeWbnuiwg+WvueW6lOS4gOasoeaTjeS9nO+8jOaJuemHj+aTjeS9nOWQiOW5tuS4uuS4gOadoeWbnuiwg++8jOS6i+S7tuaVsOaNrumHjOW4puacrOasoea2ieWPiueahOWFqOmDqOWbvuWFg++8jOS4jeS8muaMieWbvuWFg+aLhuaIkOWkmuasoQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcmltaXRpdmVJZHNdKC4vSVBOTF9QcmltaXRpdmVFdmVudFBheWxvYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOacrOasoeaTjeS9nOa2ieWPiueahOWbvuWFgyBJRCDmlbDnu4QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVUeXBlc10oLi9JUE5MX1ByaW1pdGl2ZUV2ZW50UGF5bG9hZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbRVBOTFxfUHJpbWl0aXZlVHlwZV0oLi4vZW51bXMvRVBOTF9QcmltaXRpdmVUeXBlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOWQhOWbvuWFg+WvueW6lOeahOexu+Wei++8jOS4jiBgcHJpbWl0aXZlSWRzYCDlkIzkuIvmoIfkuIDkuIDlr7nlupQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWRzCgojIElQTkxcX1ByaW1pdGl2ZUV2ZW50UGF5bG9hZC5wcmltaXRpdmVJZHMgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5pys5qyh5pON5L2c5raJ5Y+K55qE5Zu+5YWDIElEIOaVsOe7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgcHJpbWl0aXZldHlwZXMKCiMgSVBOTFxfUHJpbWl0aXZlRXZlbnRQYXlsb2FkLnByaW1pdGl2ZVR5cGVzIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWQhOWbvuWFg+WvueW6lOeahOexu+Wei++8jOS4jiBgcHJpbWl0aXZlSWRzYCDlkIzkuIvmoIfkuIDkuIDlr7nlupQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVUeXBlczogQXJyYXk8RVBOTF9QcmltaXRpdmVUeXBlPjsKYGBgCg==
+# IPNL\_PrimitiveEventPayload interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图元事件数据
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveEventPayload
+```
+
+## Remarks
+
+一次回调对应一次操作，批量操作合并为一条回调，事件数据里带本次涉及的全部图元，不会按图元拆成多次
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveIds](./IPNL_PrimitiveEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+**_(ALPHA)_** 本次操作涉及的图元 ID 数组
+
+</td></tr>
+<tr><td>
+
+[primitiveTypes](./IPNL_PrimitiveEventPayload.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[EPNL\_PrimitiveType](../enums/EPNL_PrimitiveType.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_** 各图元对应的类型，与 `primitiveIds` 同下标一一对应
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveids
+
+# IPNL\_PrimitiveEventPayload.primitiveIds property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+本次操作涉及的图元 ID 数组
+
+## Signature
+
+```typescript
+primitiveIds: Array<string>;
+```
+
+### primitivetypes
+
+# IPNL\_PrimitiveEventPayload.primitiveTypes property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+各图元对应的类型，与 `primitiveIds` 同下标一一对应
+
+## Signature
+
+```typescript
+primitiveTypes: Array<EPNL_PrimitiveType>;
+```

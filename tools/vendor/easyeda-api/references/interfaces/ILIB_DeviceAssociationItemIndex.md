@@ -1,1 +1,92 @@
-IyBJTElCXF9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleCBpbnRlcmZhY2UKCuWZqOS7tuWFs+iBlOWFg+e0oOe0ouW8lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4CmBgYAoKIyMgUmVtYXJrcwoK5pen54mI5Y2V57uR5a6a5a2X5q6177yIYHN5bWJvbGAgLyBgZm9vdHByaW50YCAvIGBtb2RlbDNEYDwhLS0gLS0+77yJ55qE5Y+W5YC857uT5p6E77ya5YWD57SgIFVVSUQg5LiO5omA5bGe5bqTIFVVSUQKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbGlicmFyeVV1aWRdKC4vSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YWD57Sg5omA5bGe5bqTIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXgubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWFg+e0oCBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4LmxpYnJhcnlVdWlkIHByb3BlcnR5CgrlhYPntKDmiYDlsZ7lupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIHV1aWQKCiMgSUxJQlxfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXgudXVpZCBwcm9wZXJ0eQoK5YWD57SgIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_DeviceAssociationItemIndex interface
+
+器件关联元素索引
+
+## Signature
+
+```typescript
+interface ILIB_DeviceAssociationItemIndex
+```
+
+## Remarks
+
+旧版单绑定字段（`symbol` / `footprint` / `model3D`<!-- -->）的取值结构：元素 UUID 与所属库 UUID
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+元素所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+元素 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ILIB\_DeviceAssociationItemIndex.libraryUuid property
+
+元素所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# ILIB\_DeviceAssociationItemIndex.uuid property
+
+元素 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

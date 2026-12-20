@@ -1,1 +1,335 @@
-IyBJUE5MXF9Eb2N1bWVudEluZm8gaW50ZXJmYWNlCgrpnaLmnb/mlofmoaPlpLTlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9Eb2N1bWVudEluZm8KYGBgCgojIyBSZW1hcmtzCgrov5nkuIDlnZfmnb/nmoTkuqflk4Hlj4LmlbDvvJrlkI3np7DkuI7moIfpopjjgIHlsLrlr7jjgIHmnZDotKjkuI7ljprluqbjgIHooajpnaLlt6XoibrjgIHpga7nm5bpopzoibLjgIHmiZPljbDlk6rkuIDpnaLjgIIg6L+Z5Lqb5YC855u05o6l5Yaz5a6a55Sf5Lqn5Ye65p2l6ZW/5LuA5LmI5qC377yM5pS55LmL5YmN5YWI56Gu6K6k5piv5LiN5piv5Zyo5pS55oiQ5ZOB5Y+C5pWw44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NvdmVyQ29sb3JdKC4vSVBOTF9Eb2N1bWVudEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0NvdmVyQ29sb3JdKC4uL2VudW1zL0VQTkxfQ292ZXJDb2xvci5tZCkKCjwvdGQ+PHRkPgoK6YGu55uW6aKc6ImyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3JhZnRdKC4vSVBOTF9Eb2N1bWVudEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuihqOmdouW3peiJuu+8iOmaj+adkOi0qOWPluWAvOS4jeWQjO+8mmFjcnlsaWMg5Li6IGBUcmFuc3BhcmVudGAgLyBgQmxhY2sgVHJhbnNsdWNlbnRgPCEtLSAtLT7vvIxQVkMg5Li6IGBHbG9zc3kgVHJhbnNwYXJlbnRgIC8gYEZyb3N0ZWQgVHJhbnNsdWNlbnRgPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXNjXSguL0lQTkxfRG9jdW1lbnRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmj4/ov7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkb2NUeXBlXSguL0lQTkxfRG9jdW1lbnRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmlofmoaPnsbvlnovvvIjpnaLmnb8gLyDpnaLmnb/lupPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoZWlnaHRdKC4vSVBOTF9Eb2N1bWVudEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCumrmOW6pu+8iOW4puWNleS9jeWtl+espuS4su+8jOWmgiAnNTc5bW0n77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF0ZXJpYWxdKC4vSVBOTF9Eb2N1bWVudEluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX01hdGVyaWFsXSguLi9lbnVtcy9FUE5MX01hdGVyaWFsLm1kKQoKPC90ZD48dGQ+CgrmnZDotKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lQTkxfRG9jdW1lbnRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrpnaLmnb/lkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmludF0oLi9JUE5MX0RvY3VtZW50SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBOTFxfUHJpbnRTaWRlXSguLi9lbnVtcy9FUE5MX1ByaW50U2lkZS5tZCkKCjwvdGQ+PHRkPgoK5omT5Y2w6Z2iCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGhpY2tuZXNzXSguL0lQTkxfRG9jdW1lbnRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrljprluqbvvIjluKbljZXkvY3lrZfnrKbkuLLvvIzpmo/mnZDotKjlj5blgLzkuI3lkIzvvJphY3J5bGljIOS4uiBgMC44bW1gPCEtLSAtLT5cfmAzLjBtbWA8IS0tIC0tPu+8jFBWQyDkuLogYDAuMTc1bW1gPCEtLSAtLT5cfmAwLjRtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lQTkxfRG9jdW1lbnRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmoIfpopgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aF0oLi9JUE5MX0RvY3VtZW50SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5a695bqm77yI5bim5Y2V5L2N5a2X56ym5Liy77yM5aaCICczOTNtbSfvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY292ZXJjb2xvcgoKIyBJUE5MXF9Eb2N1bWVudEluZm8uY292ZXJDb2xvciBwcm9wZXJ0eQoK6YGu55uW6aKc6ImyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY292ZXJDb2xvcjogRVBOTF9Db3ZlckNvbG9yOwpgYGAKCiMjIyBjcmFmdAoKIyBJUE5MXF9Eb2N1bWVudEluZm8uY3JhZnQgcHJvcGVydHkKCuihqOmdouW3peiJuu+8iOmaj+adkOi0qOWPluWAvOS4jeWQjO+8mmFjcnlsaWMg5Li6IGBUcmFuc3BhcmVudGAgLyBgQmxhY2sgVHJhbnNsdWNlbnRgPCEtLSAtLT7vvIxQVkMg5Li6IGBHbG9zc3kgVHJhbnNwYXJlbnRgIC8gYEZyb3N0ZWQgVHJhbnNsdWNlbnRgPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjcmFmdDogc3RyaW5nOwpgYGAKCiMjIyBkZXNjCgojIElQTkxcX0RvY3VtZW50SW5mby5kZXNjIHByb3BlcnR5Cgrmj4/ov7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjOiBzdHJpbmc7CmBgYAoKIyMjIGRvY3R5cGUKCiMgSVBOTFxfRG9jdW1lbnRJbmZvLmRvY1R5cGUgcHJvcGVydHkKCuaWh+aho+exu+Wei++8iOmdouadvyAvIOmdouadv+W6k++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRvY1R5cGU6IG51bWJlcjsKYGBgCgojIyMgaGVpZ2h0CgojIElQTkxcX0RvY3VtZW50SW5mby5oZWlnaHQgcHJvcGVydHkKCumrmOW6pu+8iOW4puWNleS9jeWtl+espuS4su+8jOWmgiAnNTc5bW0n77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBzdHJpbmc7CmBgYAoKIyMjIG1hdGVyaWFsCgojIElQTkxcX0RvY3VtZW50SW5mby5tYXRlcmlhbCBwcm9wZXJ0eQoK5p2Q6LSoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF0ZXJpYWw6IEVQTkxfTWF0ZXJpYWw7CmBgYAoKIyMjIG5hbWUKCiMgSVBOTFxfRG9jdW1lbnRJbmZvLm5hbWUgcHJvcGVydHkKCumdouadv+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgcHJpbnQKCiMgSVBOTFxfRG9jdW1lbnRJbmZvLnByaW50IHByb3BlcnR5CgrmiZPljbDpnaIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmludDogRVBOTF9QcmludFNpZGU7CmBgYAoKIyMjIHRoaWNrbmVzcwoKIyBJUE5MXF9Eb2N1bWVudEluZm8udGhpY2tuZXNzIHByb3BlcnR5CgrljprluqbvvIjluKbljZXkvY3lrZfnrKbkuLLvvIzpmo/mnZDotKjlj5blgLzkuI3lkIzvvJphY3J5bGljIOS4uiBgMC44bW1gPCEtLSAtLT5cfmAzLjBtbWA8IS0tIC0tPu+8jFBWQyDkuLogYDAuMTc1bW1gPCEtLSAtLT5cfmAwLjRtbWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRoaWNrbmVzczogc3RyaW5nOwpgYGAKCiMjIyB0aXRsZQoKIyBJUE5MXF9Eb2N1bWVudEluZm8udGl0bGUgcHJvcGVydHkKCuagh+mimAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlOiBzdHJpbmc7CmBgYAoKIyMjIHdpZHRoCgojIElQTkxcX0RvY3VtZW50SW5mby53aWR0aCBwcm9wZXJ0eQoK5a695bqm77yI5bim5Y2V5L2N5a2X56ym5Liy77yM5aaCICczOTNtbSfvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogc3RyaW5nOwpgYGAK
+# IPNL\_DocumentInfo interface
+
+面板文档头属性
+
+## Signature
+
+```typescript
+interface IPNL_DocumentInfo
+```
+
+## Remarks
+
+这一块板的产品参数：名称与标题、尺寸、材质与厚度、表面工艺、遮盖颜色、打印哪一面。 这些值直接决定生产出来长什么样，改之前先确认是不是在改成品参数。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[coverColor](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_CoverColor](../enums/EPNL_CoverColor.md)
+
+</td><td>
+
+遮盖颜色
+
+</td></tr>
+<tr><td>
+
+[craft](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+表面工艺（随材质取值不同：acrylic 为 `Transparent` / `Black Translucent`<!-- -->，PVC 为 `Glossy Transparent` / `Frosted Translucent`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[desc](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+描述
+
+</td></tr>
+<tr><td>
+
+[docType](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+文档类型（面板 / 面板库）
+
+</td></tr>
+<tr><td>
+
+[height](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+高度（带单位字符串，如 '579mm'）
+
+</td></tr>
+<tr><td>
+
+[material](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_Material](../enums/EPNL_Material.md)
+
+</td><td>
+
+材质
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+面板名称
+
+</td></tr>
+<tr><td>
+
+[print](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_PrintSide](../enums/EPNL_PrintSide.md)
+
+</td><td>
+
+打印面
+
+</td></tr>
+<tr><td>
+
+[thickness](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+厚度（带单位字符串，随材质取值不同：acrylic 为 `0.8mm`<!-- -->\~`3.0mm`<!-- -->，PVC 为 `0.175mm`<!-- -->\~`0.4mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[title](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+标题
+
+</td></tr>
+<tr><td>
+
+[width](./IPNL_DocumentInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+宽度（带单位字符串，如 '393mm'）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### covercolor
+
+# IPNL\_DocumentInfo.coverColor property
+
+遮盖颜色
+
+## Signature
+
+```typescript
+coverColor: EPNL_CoverColor;
+```
+
+### craft
+
+# IPNL\_DocumentInfo.craft property
+
+表面工艺（随材质取值不同：acrylic 为 `Transparent` / `Black Translucent`<!-- -->，PVC 为 `Glossy Transparent` / `Frosted Translucent`<!-- -->）
+
+## Signature
+
+```typescript
+craft: string;
+```
+
+### desc
+
+# IPNL\_DocumentInfo.desc property
+
+描述
+
+## Signature
+
+```typescript
+desc: string;
+```
+
+### doctype
+
+# IPNL\_DocumentInfo.docType property
+
+文档类型（面板 / 面板库）
+
+## Signature
+
+```typescript
+docType: number;
+```
+
+### height
+
+# IPNL\_DocumentInfo.height property
+
+高度（带单位字符串，如 '579mm'）
+
+## Signature
+
+```typescript
+height: string;
+```
+
+### material
+
+# IPNL\_DocumentInfo.material property
+
+材质
+
+## Signature
+
+```typescript
+material: EPNL_Material;
+```
+
+### name
+
+# IPNL\_DocumentInfo.name property
+
+面板名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### print
+
+# IPNL\_DocumentInfo.print property
+
+打印面
+
+## Signature
+
+```typescript
+print: EPNL_PrintSide;
+```
+
+### thickness
+
+# IPNL\_DocumentInfo.thickness property
+
+厚度（带单位字符串，随材质取值不同：acrylic 为 `0.8mm`<!-- -->\~`3.0mm`<!-- -->，PVC 为 `0.175mm`<!-- -->\~`0.4mm`<!-- -->）
+
+## Signature
+
+```typescript
+thickness: string;
+```
+
+### title
+
+# IPNL\_DocumentInfo.title property
+
+标题
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### width
+
+# IPNL\_DocumentInfo.width property
+
+宽度（带单位字符串，如 '393mm'）
+
+## Signature
+
+```typescript
+width: string;
+```

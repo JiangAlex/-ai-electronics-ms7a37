@@ -1,1 +1,34 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJwYXJ0aXRpb25JZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJwYWROZXQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnvZHnu5zlkI0iLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgInBhZExlbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuW8leiEmumVv+W6pu+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAicHJvcGFnYXRpb25EZWxheSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS8oOaSreW7tui/n++8jDMuMysg5paw5aKe77yaKirljZXkvY0gcHPvvIjnmq7np5LvvIkqKuOAglxuXG7ooajnpLror6XnhIrnm5jvvIjnvZHnu5zoioLngrnvvInlr7nmiYDlsZ7nvZHnu5zmgLvlu7bov5/nmoTotKHnjK7vvIzkuI4gYHBhZExlbmAg5LiA6LW35Y+C5LiO562J6ZW/L+aXtuW6j+WIhuaekOOAglxu6buY6K6kIDAg6KGo56S65LiN6aKd5aSW6LSh54yu5bu26L+f44CCIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJhdHRyc01hcCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuiHquWumuS5ieWxnuaApyIsCiAgICAgICJ0eXBlIjogIm9iamVjdCIKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJwYWROZXQiLAogICAgInBhZExlbiIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLnhIrnm5jlrp7kvovnvZHnu5zmmKDlsIRcblxuKirkuI3mmK/nlLvluIPkuIrnmoTlm77lhYMqKu+8jOiAjOaYr+S4gOW8oOOAjCoq5Zmo5Lu25a6e5L6L55qE54SK55uYIOKGlCDnvZHnu5wqKuOAjeeahOaYoOWwhOihqO+8jOS4gOihjOS4gOadoVxu77yIYHR5cGU6XCJQQURfTkVUXCJg77yJ77ya55SoIGBjb21wb25lbnRJZGDvvIjlhYPku7booYwgaWTvvIkrIGBwYWROdW1g77yI54SK55uY57yW5Y+377yJK1xuYHBhZElkYO+8iOeEiuebmOWcqOWwgeijheWGheeahOWxgOmDqCBpZO+8ieWumuS9jeWIsOWFt+S9k+eEiuebmO+8jOWGjee7meWHuuWug+WxnuS6juWTquS4que9kee7nO+8iGBwYWROZXRg77yJ44CCXG5cbuW8leiEmumVv+W6piBgcGFkTGVuYCDkuI7kvKDmkq3lu7bov58gYHByb3BhZ2F0aW9uRGVsYXlgIOS5n+iusOWcqOi/memHjO+8jOS+m+etiemVvyAvIOaXtuW6j+WIhuaekOeUqOOAglxuXG7jgJDogZTliqjlop7liKDCt+W/hemhu+aIkOe7hOaTjeS9nOOAkeWug+S4jiBgQ09NUE9ORU5UYOOAgWBBVFRSYCDlkIzlsZ7kuIDkuKrnlJ/lkb3lkajmnJ/vvJpcbioq5paw5aKeIENPTVBPTkVOVCDml7bopoHkuIDlubblhpnlh7rlroPnmoQgUEFEX05FVO+8jOWIoOmZpCBDT01QT05FTlQg5pe26KaB5LiA5bm25Yig6ZmkKipcbu+8iOivpuingSBgVE1QY2JDb21wb25lbnRgIOeahOivtOaYju+8ieOAglxuXG7jgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq6ZSu5byPIGlkKiog4oCU4oCUIOebmOS4iuaYr+aVsOe7hOS4slxuYFtcIlBBRF9ORVRcIiwg5YWD5Lu2IGlkLCDnhIrnm5jnvJblj7csIOWwgeijheWGheWxgOmDqCBpZF1g77yM5Zub5q615ZCE5pyJ5ZCr5LmJ77yI6KeBIGBUS2V5ZWRFbGVtZW50SWRg77yJ77yaXG4qKuesrCAxIOautSoqIGBcIlBBRF9ORVRcImAg5piv5Zu65a6a5YmN57yA77ybKirnrKwgMn40IOautSoq5YiG5Yir5pivIGBjb21wb25lbnRJZGAgLyBgcGFkTnVtYCAvIGBwYWRJZGBcbu+8iGBwYWRJZGAg5Y+v5Li656m65Liy77yJ44CCXG7imqDvuI8gKirov5nkuInmrrXlj6rlrZjlnKjkuo4gaWQg6YeM77yM6L296I236YeM5LiN5Lya5YaN5YaZ5LiA6YGNKiog4oCU4oCUIOWGmeebmOaXtuWFiOaKiuWug+S7rOe8lui/myBpZOOAgeWGjeS7jui9veiNt+mHjOWIoOaOie+8jFxu6K+755uY5pe255Sx6Kej56CB56uv5LuOIGlkIOWbnuWhq+OAgioq5Yir5oyJ44CMMTYg5L2NIGhleOOAjeWOu+iupOWug+eahCBpZO+8jOWug+aYr+S4qiBKU09OIOaVsOe7hOS4sioq44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "partitionId": {
+      "description": "所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid）",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "padNet": {
+      "description": "网络名",
+      "type": "string"
+    },
+    "padLen": {
+      "description": "引脚长度（mil）",
+      "type": "number"
+    },
+    "propagationDelay": {
+      "description": "传播延迟，3.3+ 新增：**单位 ps（皮秒）**。\n\n表示该焊盘（网络节点）对所属网络总延迟的贡献，与 `padLen` 一起参与等长/时序分析。\n默认 0 表示不额外贡献延迟。",
+      "type": "number"
+    },
+    "attrsMap": {
+      "description": "自定义属性",
+      "type": "object"
+    }
+  },
+  "required": [
+    "padNet",
+    "padLen"
+  ],
+  "description": "焊盘实例网络映射\n\n**不是画布上的图元**，而是一张「**器件实例的焊盘 ↔ 网络**」的映射表，一行一条\n（`type:\"PAD_NET\"`）：用 `componentId`（元件行 id）+ `padNum`（焊盘编号）+\n`padId`（焊盘在封装内的局部 id）定位到具体焊盘，再给出它属于哪个网络（`padNet`）。\n\n引脚长度 `padLen` 与传播延迟 `propagationDelay` 也记在这里，供等长 / 时序分析用。\n\n【联动增删·必须成组操作】它与 `COMPONENT`、`ATTR` 同属一个生命周期：\n**新增 COMPONENT 时要一并写出它的 PAD_NET，删除 COMPONENT 时要一并删除**\n（详见 `TMPcbComponent` 的说明）。\n\n【外层数据id构造】id 是**键式 id** —— 盘上是数组串\n`[\"PAD_NET\", 元件 id, 焊盘编号, 封装内局部 id]`，四段各有含义（见 `TKeyedElementId`）：\n**第 1 段** `\"PAD_NET\"` 是固定前缀；**第 2~4 段**分别是 `componentId` / `padNum` / `padId`\n（`padId` 可为空串）。\n⚠️ **这三段只存在于 id 里，载荷里不会再写一遍** —— 写盘时先把它们编进 id、再从载荷里删掉，\n读盘时由解码端从 id 回填。**别按「16 位 hex」去认它的 id，它是个 JSON 数组串**。"
+}

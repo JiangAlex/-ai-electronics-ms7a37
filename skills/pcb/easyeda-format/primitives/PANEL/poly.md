@@ -1,1 +1,92 @@
-IyBUUGFuZWxQb2x5Cgo+IOi/lOWbniBbUEFORUwg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUEFORUwubWQpCgojIyDlrprkuYkKCumdouadv+Wkmui+ueW9ogoK6Z2i5p2/5peP77yIUEFORUwgLyBQQU5FTF9MSULvvInph4znmoQqKumdoueKtuWbvuW9oioq77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6IlBPTFkiYO+8ieOAggrpnaLmnb/kuIrmjInlsYLpk7rlvIDnmoTlm77lvaLvvIjmnb/moYbjgIHmjJblrZQgLyDmjJbnqbrjgIHnga/lhYnjgIHpvJPljIXnrYnvvInpg73nlLHlroPooajovr7vvIwK5b2S5bGe5ZOq5LiA5bGC55SxIGBsYXllcmAg5Yaz5a6a77yI5bGC55qE5Y+W5YC86KeBIGBUUGFuZWxCYXNlYO+8ieOAggoK5aSW5b2i5pivKirlpI3mnYLlpJrovrnlvaIqKiBgcGxveXNg77yaKirpppbnjq/kuLrlpJbova7lu5PjgIHlkI7nu63lkITnjq/kuLrlhoXmtJ4qKu+8jOaVheS4gOS4quWbvuWFg+WwseiDveeUu+WHuuW4puWtlOeahOW9oueKtu+8mwrmj4/ovrnkuI7loavlhYXlj6/liIbliKvnlKggYGRpc3BsYXlTdHJva2VgIC8gYGRpc3BsYXlGaWxsYCDlvIDlhbPvvIzloavlhYXpmaTnuq/oibLlpJbov5jmlK/mjIEqKuWbvueJh+WGheW1jCoq5LiOKirlpJbpg6jlvJXnlKgqKuOAggoK4pqg77iPIOacrOexu+Weiyoq5rKh5pyJIGB4YCAvIGB5YCoq77yM5L2N572u44CB5peL6L2s44CB57yp5pS+5YWo5ZyoIGBtYXRyaXhgIOmHjO+8m2Byb3RhdGlvbmAg5Y+q5piv5o6n5Yi254K56KeS5bqm44CCCgrooYzlpJblo7PnmoQgYGlkYCDmmK8gW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQpIOeahCoq6Z2i5p2/5b2i5oCBKirvvJpgZWAg5YmN57yAICsgMTYg5L2N5bCP5YaZ5Y2B5YWt6L+b5Yi244CB5YWxIDE3IOWtl+espuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGdyb3VwSWQgfCBbVEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3QtZWxlbWVudC1pZC5tZCkgfCDinJMgfCAtIHwg5YiG57uE57yW5Y+377yaKirml6Dnu4TlkIjml7blhpkgYCIwImAqKu+8iOS7hSAyLjAg6L2sIDMuMCDovazmjaLohb/kuqfnlJ/nmoTmlbDmja7lj6/og73mmK8qKuepuuS4sioq77yJ44CCIDMuMCDmoLzlvI/kuIvmmK/miYDlsZ7nu4TlkIjnmoQgaWTvvIzml6Dnu4TlkIjml7bmgZLkuLogYCIwImDvvJsgMi4wIOS9jee9ruWMluagvOW8j+S4i+aYr+aVsOWtl+W6j+WPt++8iOmdniAwIOS4uue7hOagh+W/l++8jOebuOWQjOe7hOagh+W/l+eahOS4uuS4gOe7hO+8ie+8jCDnlLHmraTovazmjaLogIzmnaXnmoTmlbDmja7mmK8gYGU85pWw5a2X5bqP5Y+3PmAg5b2i5byP44CCIHwKfCBsYXllciB8IG51bWJlciBcfCBbRVBhbmVsTGF5ZXJdKC4uL1JFRkVSRU5DRS9lLXBhbmVsLWxheWVyLm1kKSB8IOKckyB8IG1pbjogLTEgfCDlsYLvvJoqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRVBhbmVsTGF5ZXJdKC4uL1JFRkVSRU5DRS9lLXBhbmVsLWxheWVyLm1kKSoq77yIYDFgIOaJk+WNsOWxguOAgWAzYCDmnb/moYblsYLjgIFgOTlgIOmAguW6lOaJgOaciSDigKbvvInjgIIg6L6F5Yqp57q/5oGS6JC944CM6L6F5Yqp57uY5Yi25bGC44CN77ybYDk5YCDmmK8qKuiZmuaehOWxgioq77yM5bGe5LqO5a6D55qE5LiA5b6L5a+85Ye644CCIHwKfCBsb2NrZWQgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6ZSB5a6a77ya6ZSB5a6a5ZCOKirkuI3og73mi5bmi73jgIHkuI3og73liKDpmaTjgIHkuI3og73nlKjpvKDmoIfplK7nm5josIPmlbTlpKflsI/jgIHkuI3og73osIPmlbTlvaLnirYqKu+8jCDlkb3kuK3ljbPlvLnplIHlkYrorabjgILimqDvuI8gKirlt7Lnn6XkvovlpJYqKu+8mmBDdHJsYCArIOaLluaLvemUmueCueaUueW9oumCo+adoei3r+W+hOayoeaciemUgeajgOafpSDvvIjpnIDlhYjli77pgInjgIzplIHlrprlm77lhYPkuZ/lj6/pgInjgI3nmoTov4fmu6TpobnmiY3og73op6blj5HvvInjgIIgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCBkZWZhdWx0OiBudWxsIHwg5Y+g5pS+5qyh5bqP77ya6LaK5aSn6LaK6Z2g5LiK44CC5qOA5rWL5Yiw6YeN5aSN5YC85pe25Lya5oyJ5Zu+5YWD6aG65bqP5pW05L2T6YeN57yW5Y+377yIaW5kZXgrMe+8ie+8jCDml6Dph43lpI3ml7bljp/moLfkv53nlZnjgIIgKirnvLrnnIHooajnpLrmmK8gYG51bGxgKirvvIjkuI3lhpkgMO+8ie+8jOivu+WPluerr+aKiiBgbnVsbGAg5b2TIDAg5aSE55CG44CCIOKaoO+4jyBgbnVsbGAg5LiO44CM5LiL6ZmQIDDjgI3kupLmlqXvvIzmlYXmnKzlrZfmrrUqKuS4jeiuvuS4i+mZkCoq77yM5Y+q5L+d55WZ57y655yB5qCH562+44CCIHwKfCB2YWxpZCB8IGBib29sZWFuYCB8IOKckyB8IC0gfCDmmK/lkKbnlJ/mlYggfAp8IHZpc2libGUgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm5Y+v6KeBIHwKfCBjb3ZlciB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCAtIHwg5piv5ZCm5Yqg55uW6YGu55uW5bGC77yaMC8xIOeahOW4g+WwlOW8gOWFs++8iOWxnuaAp+mdouadv+eahCBDb3Zlcu+8ie+8jOS4jumAj+aYjuW6puaXoOWFs+OAgiDpgI/mmI7luqbop4EgdHJhbnNTY29wZS90cmFuc1ByaW50L3RyYW5zV2hpdGXvvIzpga7nm5bpopzoibLop4EgW1RQYW5lbENhbnZhc10oLi9jYW52YXMubWQpIOeahCBgY292ZXJDb2xvcmAgfAp8IG5hbWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDlkI3np7AgfAp8IHJvdGF0aW9uIHwgYG51bWJlcmAgfCDinJMgfCBtaW46IDAsIG1heDogMzYwIHwg5o6n5Yi254K55peL6L2s6KeS5bqm77yI6KeS5bqm5Yi277yMKirpgIbml7bpkojkuLrmraMqKu+8iSB8Cnwgc3Ryb2tlV2lkdGggfCBgbnVtYmVyYCB8IOKckyB8IG1pbjogMCB8IOe6v+WuvSDljZXkvY3vvJoqKjAuMDEgaW5jaCoqIHwKfCBzdHJva2VTdHlsZSB8IFtFU3Ryb2tlU3R5bGVdKC4uL1JFRkVSRU5DRS9lLXN0cm9rZS1zdHlsZS5tZCkgXHwgbnVsbCB8IOKckyB8IGRlZmF1bHQ6IG51bGwgfCDlj5blgLzojIPlm7TvvJpTT0xJRO+8iOWunue6v++8ieOAgVNIT1JUX0RBU0jvvIjnn63liJLnur/vvInjgIFET1TvvIjngrnnur/vvInjgIFET1RfREFTSO+8iOeCueWIkue6v++8iSB8Cnwgc3Ryb2tlQ29sb3IgfCBgc3RyaW5nYCB8IOKckyB8IHBhdHRlcm46IF4oI1swLTlBLUZhLWZdezZ9KVx8KHJnYlwoXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSlcfChjbXlrXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfSxcZHsxLDN9XCkpXHwkIHwg5o+P6L656aKc6ImyIHwKfCBmaWxsQ29sb3IgfCBgc3RyaW5nYCB8IOKckyB8IHBhdHRlcm46IF4kXHxeKCNbMC05QS1GYS1mXXs2fSlcfChyZ2JcKFxkezEsM30sXGR7MSwzfSxcZHsxLDN9XCkpXHwoY215a1woXGR7MSwzfSxcZHsxLDN9LFxkezEsM30sXGR7MSwzfVwpKSRcfF4oZGF0YTopXHwoYmxvYjopIHwg5aGr5YWFIDEu5peg5aGr5YWF5qih5byP77yaIiIgMi7popzoibLmqKHlvI/vvJojRkYwMEZGIDMu5Zu+54mH5YaF5bWM5qih5byP77yaZGF0YSxiYXNlNjQseHh4eGFhYTEzNDIzNCA0LuWbvueJh+WklumDqOW8leeUqOaooeW8j++8mmJsb2I6aGFzaGlkIHwKfCBvcGFjaXR5IHwgYG51bWJlcmAgfCDinJMgfCBtaW46IDAsIG1heDogMSB8IOS4jemAj+aYjuW6pu+8mjAgLSAxIHwKfCBhdXRvQ2xvc2UgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm6Ieq5Yqo6Zet5ZCI6aaW5bC+56uv54K5IHwKfCBwbG95cyB8IFtUUGFuZWxDb21wbGV4UG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGFuZWwtY29tcGxleC1wb2x5Z29uLm1kKSB8IOKckyB8IC0gfCDlpI3mnYLlpJrovrnlvaLot6/lvoTvvJrlpJblsYLmlbDnu4TnmoTmr4/kuKrlhYPntKDmmK/kuIDmnaHlrZDot6/lvoTvvIjljZXmnaHljbMgW1RQYW5lbFNpbmdsZVBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBhbmVsLXNpbmdsZS1wb2x5Z29uLm1kKe+8jCDmlbTku73ljbMgW1RQYW5lbENvbXBsZXhQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wYW5lbC1jb21wbGV4LXBvbHlnb24ubWQp77yJ77yMKirpppbnjq/kuLrlpJbova7lu5PjgIHlkI7nu63lkITnjq/kuLrlhoXmtJ4qKuOAgiB8CnwgZGlzcGxheUZpbGwgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5piv5ZCm5pi+56S65aGr5YWF77yaKirlv4XloasqKu+8jOWGmeebmOaBkuWGmeWHuu+8iOWGmeWFpeeahOaYryoq5Zu+5YWD6Ieq5bex55qE5YC8KirvvIznlKjmiLflj6/lnKjlsZ7mgKfpnaLmnb/liIfmjaLvvIwg5bm26Z2e5YaZ55uY56uv5Y+W5bi46YeP6LWL5YC877yJIHwKfCBkaXNwbGF5U3Ryb2tlIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpuaYvuekuuaPj+i+ue+8mioq5b+F5aGrKirvvIzlhpnnm5jmgZLlhpnlh7rvvIjlkIwgZGlzcGxheUZpbGzvvJrlgLzpmo/lm77lhYPjgIHnlKjmiLflj6/liIfmjaLvvIkgfAp8IG1hdHJpeCB8IGBudW1iZXJbXSBcfCBudWxsYCB8IOKckyB8IC0gfCDlj5jmjaLnn6npmLXvvJo2IOWFg+S7v+WwhCBgW2EsIGIsIGMsIGQsIGUsIGZdYO+8jCoqWSDovbTplZzlg4/nqbrpl7QqKuS4i+eahOefqemYtSDvvIjlhpnnm5jml7bmjIkgWSDplZzlg4/lgZrlhbHova3vvJpgTUlSUk9SX1kgwrcgbWF0cml4IMK3IE1JUlJPUl9ZYO+8ie+8myBgWzEsIDAsIDAsIDAsIDEsIDBdYCDkuLrljZXkvY3pmLXjgIIg4pqg77iPICoqUE9MWSDmsqHmnIkgYHhgIC8gYHlgIOWtl+aute+8jOWbvuWFg+S9jee9ruWPquiDveeUseacrOefqemYteaJv+i9vSoq77ya5L2N572u5Y2z55+p6Zi155qEICoq5bmz56e75YiG6YeP77yI56ysIDUgLyA2IOWFg++8iSoq77yb5YaZ57qv5bmz56e755SoIGBbMSwgMCwgeCwgMCwgMSwgeV1g77yI5rOo5oSP5YaZ5Ye65ZCO5Lya57uP5LiK6L+wIFkg6ZWc5YOP5YWx6L2t77yJ44CCIOaXi+i9rCAvIOe8qeaUvuWQjOagt+mDveWcqOefqemYtemHjO+8m2Byb3RhdGlvbmAg5pivKirmjqfliLbngrnop5LluqYqKu+8jOS4jeaYr+WbvuWFg+S9jee9ruOAgiB8CnwgdHJhbnNTY29wZSB8IFtFUGFuZWxUcmFuc1Njb3BlXSguLi9SRUZFUkVOQ0UvZS1wYW5lbC10cmFucy1zY29wZS5tZCkgfCAgfCAtIHwg5Y+W5YC86IyD5Zu077yaUFJJTlTvvIjmiZPljbDvvInjgIFDT1ZFUu+8iOmBrueblu+8ieOAgVBSSU5UJkNPVkVS77yI5omT5Y2wICsg6YGu55uW77yJIHwKfCB0cmFuc1ByaW50IHwgYG51bWJlciBcfCBudWxsYCB8ICB8IC0gfCDoh6rlrprkuYnmiZPljbDlsYLkuI3pgI/mmI7luqbvvIjlj6/pgInvvInvvJrooqvmjqfliLbojIPlm7TpgInkuK3vvIzpu5jorqQgMC4z77yM5pyq6YCJ5Lit77yM6buY6K6kIDDvvIzojIPlm7QgMH4xIHwKfCB0cmFuc1doaXRlIHwgYG51bWJlciBcfCBudWxsYCB8ICB8IC0gfCDoh6rlrprkuYnpga7nm5blsYLkuI3pgI/mmI7luqbvvIjlj6/pgInvvInvvJrooqvmjqfliLbojIPlm7TpgInkuK3vvIzpu5jorqQgMC4z77yM5pyq6YCJ5Lit77yM6buY6K6kIDDvvIzojIPlm7QgMH4xIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBhbmVsLXBvbHkuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBncm91cElkYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxheWVyYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxvY2tlZGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB6SW5kZXhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdmFsaWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdmlzaWJsZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBjb3ZlcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuYW1lYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJvdGF0aW9uYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0cm9rZVdpZHRoYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0cm9rZVN0eWxlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0cm9rZUNvbG9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGZpbGxDb2xvcmA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvcGFjaXR5YDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGF1dG9DbG9zZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBwbG95c2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBkaXNwbGF5RmlsbGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBkaXNwbGF5U3Ryb2tlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG1hdHJpeGA6IOW/hemcgOWtl+autSB8CnwgbWluaW11bSB8IEVSUk9SIHwgYGxheWVyYDog5pyA5bCP5YC8OiAtMSB8CnwgbWluaW11bSB8IEVSUk9SIHwgYHJvdGF0aW9uYDog5pyA5bCP5YC8OiAwIHwKfCBtYXhpbXVtIHwgRVJST1IgfCBgcm90YXRpb25gOiDmnIDlpKflgLw6IDM2MCB8CnwgbWluaW11bSB8IEVSUk9SIHwgYHN0cm9rZVdpZHRoYDog5pyA5bCP5YC8OiAwIHwKfCBlbnVtIHwgRVJST1IgfCBgc3Ryb2tlU3R5bGVgOiDlhYHorrjlgLw6IFNPTElELCBTSE9SVF9EQVNILCBET1QsIERPVF9EQVNILCBudWxsIHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgc3Ryb2tlQ29sb3JgOiDljLnphY3mqKHlvI86IF4oI1swLTlBLUZhLWZdezZ9KVx8KHJnYlwoXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSlcfChjbXlrXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfSxcZHsxLDN9XCkpXHwkIHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgZmlsbENvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XigjWzAtOUEtRmEtZl17Nn0pXHwocmdiXChcZHsxLDN9LFxkezEsM30sXGR7MSwzfVwpKVx8KGNteWtcKFxkezEsM30sXGR7MSwzfSxcZHsxLDN9LFxkezEsM31cKSkkXHxeKGRhdGE6KVx8KGJsb2I6KSB8CnwgbWluaW11bSB8IEVSUk9SIHwgYG9wYWNpdHlgOiDmnIDlsI/lgLw6IDAgfAp8IG1heGltdW0gfCBFUlJPUiB8IGBvcGFjaXR5YDog5pyA5aSn5YC8OiAxIHwKfCBlbnVtIHwgRVJST1IgfCBgdHJhbnNTY29wZWA6IOWFgeiuuOWAvDogUFJJTlQsIENPVkVSLCBQUklOVCZDT1ZFUiB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQU5FTC90LXBhbmVsLXBvbHkubWQpCgo=
+# TPanelPoly
+
+> 返回 [PANEL 图元索引](../../documents/PANEL.md)
+
+## 定义
+
+面板多边形
+
+面板族（PANEL / PANEL_LIB）里的**面状图形**，一行一条（`type:"POLY"`）。
+面板上按层铺开的图形（板框、挖孔 / 挖空、灯光、鼓包等）都由它表达，
+归属哪一层由 `layer` 决定（层的取值见 `TPanelBase`）。
+
+外形是**复杂多边形** `ploys`：**首环为外轮廓、后续各环为内洞**，故一个图元就能画出带孔的形状；
+描边与填充可分别用 `displayStroke` / `displayFill` 开关，填充除纯色外还支持**图片内嵌**与**外部引用**。
+
+⚠️ 本类型**没有 `x` / `y`**，位置、旋转、缩放全在 `matrix` 里；`rotation` 只是控制点角度。
+
+行外壳的 `id` 是 [TElementId](../REFERENCE/t-element-id.md) 的**面板形态**：`e` 前缀 + 16 位小写十六进制、共 17 字符。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：**无组合时写 `"0"`**（仅 2.0 转 3.0 转换腿产生的数据可能是**空串**）。 3.0 格式下是所属组合的 id，无组合时恒为 `"0"`； 2.0 位置化格式下是数字序号（非 0 为组标志，相同组标志的为一组）， 由此转换而来的数据是 `e<数字序号>` 形式。 |
+| layer | number \| [EPanelLayer](../REFERENCE/e-panel-layer.md) | ✓ | min: -1 | 层：**第几号是哪一层见 [EPanelLayer](../REFERENCE/e-panel-layer.md)**（`1` 打印层、`3` 板框层、`99` 适应所有 …）。 辅助线恒落「辅助绘制层」；`99` 是**虚构层**，属于它的一律导出。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**， 命中即弹锁告警。⚠️ **已知例外**：`Ctrl` + 拖拽锚点改形那条路径没有锁检查 （需先勾选「锁定图元也可选」的过滤项才能触发）。 |
+| zIndex | `number \| null` | ✓ | default: null | 叠放次序：越大越靠上。检测到重复值时会按图元顺序整体重编号（index+1）， 无重复时原样保留。 **缺省表示是 `null`**（不写 0），读取端把 `null` 当 0 处理。 ⚠️ `null` 与「下限 0」互斥，故本字段**不设下限**，只保留缺省标签。 |
+| valid | `boolean` | ✓ | - | 是否生效 |
+| visible | `boolean` | ✓ | - | 是否可见 |
+| cover | `number \| null` | ✓ | - | 是否加盖遮盖层：0/1 的布尔开关（属性面板的 Cover），与透明度无关。 透明度见 transScope/transPrint/transWhite，遮盖颜色见 [TPanelCanvas](./canvas.md) 的 `coverColor` |
+| name | `string` | ✓ | - | 名称 |
+| rotation | `number` | ✓ | min: 0, max: 360 | 控制点旋转角度（角度制，**逆时针为正**） |
+| strokeWidth | `number` | ✓ | min: 0 | 线宽 单位：**0.01 inch** |
+| strokeStyle | [EStrokeStyle](../REFERENCE/e-stroke-style.md) \| null | ✓ | default: null | 取值范围：SOLID（实线）、SHORT_DASH（短划线）、DOT（点线）、DOT_DASH（点划线） |
+| strokeColor | `string` | ✓ | pattern: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ | 描边颜色 |
+| fillColor | `string` | ✓ | pattern: ^$\|^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))$\|^(data:)\|(blob:) | 填充 1.无填充模式："" 2.颜色模式：#FF00FF 3.图片内嵌模式：data,base64,xxxxaaa134234 4.图片外部引用模式：blob:hashid |
+| opacity | `number` | ✓ | min: 0, max: 1 | 不透明度：0 - 1 |
+| autoClose | `boolean` | ✓ | - | 是否自动闭合首尾端点 |
+| ploys | [TPanelComplexPolygon](../REFERENCE/t-panel-complex-polygon.md) | ✓ | - | 复杂多边形路径：外层数组的每个元素是一条子路径（单条即 [TPanelSinglePolygon](../REFERENCE/t-panel-single-polygon.md)， 整份即 [TPanelComplexPolygon](../REFERENCE/t-panel-complex-polygon.md)），**首环为外轮廓、后续各环为内洞**。 |
+| displayFill | `boolean` | ✓ | - | 是否显示填充：**必填**，写盘恒写出（写入的是**图元自己的值**，用户可在属性面板切换， 并非写盘端取常量赋值） |
+| displayStroke | `boolean` | ✓ | - | 是否显示描边：**必填**，写盘恒写出（同 displayFill：值随图元、用户可切换） |
+| matrix | `number[] \| null` | ✓ | - | 变换矩阵：6 元仿射 `[a, b, c, d, e, f]`，**Y 轴镜像空间**下的矩阵 （写盘时按 Y 镜像做共轭：`MIRROR_Y · matrix · MIRROR_Y`）； `[1, 0, 0, 0, 1, 0]` 为单位阵。 ⚠️ **POLY 没有 `x` / `y` 字段，图元位置只能由本矩阵承载**：位置即矩阵的 **平移分量（第 5 / 6 元）**；写纯平移用 `[1, 0, x, 0, 1, y]`（注意写出后会经上述 Y 镜像共轭）。 旋转 / 缩放同样都在矩阵里；`rotation` 是**控制点角度**，不是图元位置。 |
+| transScope | [EPanelTransScope](../REFERENCE/e-panel-trans-scope.md) |  | - | 取值范围：PRINT（打印）、COVER（遮盖）、PRINT&COVER（打印 + 遮盖） |
+| transPrint | `number \| null` |  | - | 自定义打印层不透明度（可选）：被控制范围选中，默认 0.3，未选中，默认 0，范围 0~1 |
+| transWhite | `number \| null` |  | - | 自定义遮盖层不透明度（可选）：被控制范围选中，默认 0.3，未选中，默认 0，范围 0~1 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-panel-poly.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `layer`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+| required | ERROR | `valid`: 必需字段 |
+| required | ERROR | `visible`: 必需字段 |
+| required | ERROR | `cover`: 必需字段 |
+| required | ERROR | `name`: 必需字段 |
+| required | ERROR | `rotation`: 必需字段 |
+| required | ERROR | `strokeWidth`: 必需字段 |
+| required | ERROR | `strokeStyle`: 必需字段 |
+| required | ERROR | `strokeColor`: 必需字段 |
+| required | ERROR | `fillColor`: 必需字段 |
+| required | ERROR | `opacity`: 必需字段 |
+| required | ERROR | `autoClose`: 必需字段 |
+| required | ERROR | `ploys`: 必需字段 |
+| required | ERROR | `displayFill`: 必需字段 |
+| required | ERROR | `displayStroke`: 必需字段 |
+| required | ERROR | `matrix`: 必需字段 |
+| minimum | ERROR | `layer`: 最小值: -1 |
+| minimum | ERROR | `rotation`: 最小值: 0 |
+| maximum | ERROR | `rotation`: 最大值: 360 |
+| minimum | ERROR | `strokeWidth`: 最小值: 0 |
+| enum | ERROR | `strokeStyle`: 允许值: SOLID, SHORT_DASH, DOT, DOT_DASH, null |
+| pattern | ERROR | `strokeColor`: 匹配模式: ^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))\|$ |
+| pattern | ERROR | `fillColor`: 匹配模式: ^$\|^(#[0-9A-Fa-f]{6})\|(rgb\(\d{1,3},\d{1,3},\d{1,3}\))\|(cmyk\(\d{1,3},\d{1,3},\d{1,3},\d{1,3}\))$\|^(data:)\|(blob:) |
+| minimum | ERROR | `opacity`: 最小值: 0 |
+| maximum | ERROR | `opacity`: 最大值: 1 |
+| enum | ERROR | `transScope`: 允许值: PRINT, COVER, PRINT&COVER |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PANEL/t-panel-poly.md)
+

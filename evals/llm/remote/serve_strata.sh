@@ -1,1 +1,16 @@
-IyEvYmluL2Jhc2gKIyBTdHJhdGEgKFF3ZW40LTM1Qi1BM0IgVUQtSVE0X1hTKSDigJQgdGhpbiB3cmFwcGVyIGFyb3VuZCB0aGUgc3lzdGVtZCB1c2VyIHNlcnZpY2UgYHN0cmF0YWAKIyAoMjAyNi0xMi0wOTogYXV0by1zdGFydCBhdCBib290OyBzZWUgfi8uY29uZmlnL3N5c3RlbWQvdXNlci9zdHJhdGEuc2VydmljZSkuCiMgICBzZXJ2ZV9zdHJhdGEuc2ggICAgICAgICAgICBzdGFydCAvIHJlc3RhcnQgKHN0b3BzIGxsYW1hLXNlcnZlciBmaXJzdDogYm90aCBuZWVkIHRoZSBHUFUpCiMgICBzZXJ2ZV9zdHJhdGEuc2ggc3RvcAojICAgc2VydmVfc3RyYXRhLnNoIHN0YXR1cwpzZXQgLWV1byBwaXBlZmFpbApjYXNlICIkezE6LXN0YXJ0fSIgaW4KICBzdG9wKSAgIHN5c3RlbWN0bCAtLXVzZXIgc3RvcCBzdHJhdGE7IGVjaG8gInN0cmF0YSBzdG9wcGVkIiA7OwogIHN0YXR1cykgc3lzdGVtY3RsIC0tdXNlciAtLW5vLXBhZ2VyIHN0YXR1cyBzdHJhdGEgfCBoZWFkIC0xMiA7OwogIHN0YXJ0fHJlc3RhcnQpCiAgICBwa2lsbCAteCBsbGFtYS1zZXJ2ZXIgMj4vZGV2L251bGwgfHwgdHJ1ZQogICAgc3lzdGVtY3RsIC0tdXNlciByZXN0YXJ0IHN0cmF0YQogICAgZWNobyAic3RyYXRhIChyZSlzdGFydGVkIOKAlCBsb2dzOiBqb3VybmFsY3RsIC0tdXNlciAtdSBzdHJhdGEgLWYiIDs7CiAgKikgZWNobyAidXNhZ2U6ICQwIFtzdGFydHxzdG9wfHN0YXR1c10iID4mMjsgZXhpdCAxIDs7CmVzYWMK
+#!/bin/bash
+# Strata (Qwen4-35B-A3B UD-IQ4_XS) — thin wrapper around the systemd user service `strata`
+# (2026-12-09: auto-start at boot; see ~/.config/systemd/user/strata.service).
+#   serve_strata.sh            start / restart (stops llama-server first: both need the GPU)
+#   serve_strata.sh stop
+#   serve_strata.sh status
+set -euo pipefail
+case "${1:-start}" in
+  stop)   systemctl --user stop strata; echo "strata stopped" ;;
+  status) systemctl --user --no-pager status strata | head -12 ;;
+  start|restart)
+    pkill -x llama-server 2>/dev/null || true
+    systemctl --user restart strata
+    echo "strata (re)started — logs: journalctl --user -u strata -f" ;;
+  *) echo "usage: $0 [start|stop|status]" >&2; exit 1 ;;
+esac

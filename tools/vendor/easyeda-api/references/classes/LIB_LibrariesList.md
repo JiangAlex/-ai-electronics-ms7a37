@@ -1,1 +1,398 @@
-IyBMSUJcX0xpYnJhcmllc0xpc3QgY2xhc3MKCkNvbXByZWhlbnNpdmUgbGlicmFyeSAvIGxpYnJhcnkgbGlzdCBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIExJQl9MaWJyYXJpZXNMaXN0CmBgYAoKIyMgUmVtYXJrcwoKQWxsIEFQSXMgaGVyZSBhcmUgYmFzZWQgb24gdGhlIGN1cnJlbnQgd29ya3NwYWNlIGVudmlyb25tZW50IG9mIHRoZSBlZGl0b3IuIFRvIHN3aXRjaCB0byBhbm90aGVyIHdvcmtzcGFjZSwgdXNlIHRoZSBbRE1UXF9Xb3Jrc3BhY2UudG9nZ2xlVG9Xb3Jrc3BhY2UoKV0oLi9ETVRfV29ya3NwYWNlLm1kKSBBUEkKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRBbGxMaWJyYXJpZXNMaXN0KCldKC4vTElCX0xpYnJhcmllc0xpc3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBsaXN0IG9mIGFsbCBsaWJyYXJpZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRGYXZvcml0ZUxpYnJhcnlVdWlkKCldKC4vTElCX0xpYnJhcmllc0xpc3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBVVUlEIG9mIHRoZSBmYXZvcml0ZSBsaWJyYXJ5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0TGlicmFyaWVzUmVhZHlTdGF0ZSgpXSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5blupPliJfooajnmoTlsLHnu6rnirbmgIEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRQZXJzb25hbExpYnJhcnlVdWlkKCldKC4vTElCX0xpYnJhcmllc0xpc3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBVVUlEIG9mIHRoZSBwZXJzb25hbCBsaWJyYXJ5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0UHJvamVjdExpYnJhcnlVdWlkKCldKC4vTElCX0xpYnJhcmllc0xpc3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBVVUlEIG9mIHRoZSBwcm9qZWN0IGxpYnJhcnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTeXN0ZW1MaWJyYXJ5VXVpZCgpXSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgVVVJRCBvZiB0aGUgc3lzdGVtIGxpYnJhcnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZWdpc3RlckV4dGVuZExpYnJhcnkodGl0bGUsIGxpYnJhcnlGdW5jdGlvbnMsIHByb3BzKV0oLi9MSUJfTGlicmFyaWVzTGlzdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogUmVnaXN0ZXIgYW4gZXh0ZXJuYWwgbGlicmFyeQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZ2V0YWxsbGlicmFyaWVzbGlzdAoKIyBMSUJcX0xpYnJhcmllc0xpc3QuZ2V0QWxsTGlicmFyaWVzTGlzdCgpIG1ldGhvZAoKR2V0IHRoZSBsaXN0IG9mIGFsbCBsaWJyYXJpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxMaWJyYXJpZXNMaXN0KCk6IFByb21pc2U8QXJyYXk8SUxJQl9MaWJyYXJ5SW5mbz4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lMSUJcX0xpYnJhcnlJbmZvXSguLi9pbnRlcmZhY2VzL0lMSUJfTGlicmFyeUluZm8ubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKTGlicmFyeSBpbmZvcm1hdGlvbiBsaXN0CgojIyBSZW1hcmtzCgpUaGlzIGRvZXMgbm90IGdldCB0aGUgaW5mb3JtYXRpb24gb2YgdGhlIHN5c3RlbSBsaWJyYXJ5LCBwZXJzb25hbCBsaWJyYXJ5LCBwcm9qZWN0IGxpYnJhcnksIG9yIGZhdm9yaXRlIGxpYnJhcnkuIFRvIGdldCB0aGVpciBpbmZvcm1hdGlvbiwgdXNlIHRoZSBbZ2V0U3lzdGVtTGlicmFyeVV1aWRdKC4vTElCX0xpYnJhcmllc0xpc3QubWQpPCEtLSAtLT4sIFtnZXRQZXJzb25hbExpYnJhcnlVdWlkXSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKTwhLS0gLS0+LCBbZ2V0UHJvamVjdExpYnJhcnlVdWlkXSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKTwhLS0gLS0+LCBhbmQgW2dldEZhdm9yaXRlTGlicmFyeVV1aWRdKC4vTElCX0xpYnJhcmllc0xpc3QubWQpIEFQSXMKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5omA5pyJ5bqT55qE5YiX6KGoCmNvbnN0IGxpYnJhcmllcyA9IGF3YWl0IGVkYS5saWJfTGlicmFyaWVzTGlzdC5nZXRBbGxMaWJyYXJpZXNMaXN0KCk7CgovLyAyLiDovpPlh7rlupPmlbDph4/lj4rmr4/kuKrlupPnmoTlkI3np7DjgIFVVUlECmNvbnNvbGUubG9nKCdjb3VudDonLCBsaWJyYXJpZXMubGVuZ3RoKTsKbGlicmFyaWVzLmZvckVhY2goKGxpYiwgaSkgPT4gewoJY29uc29sZS5sb2coYFske2l9XSBuYW1lOmAsIGxpYi5uYW1lLCAndXVpZDonLCBsaWIudXVpZCk7Cn0pOwpgYGAKCiMjIyBnZXRmYXZvcml0ZWxpYnJhcnl1dWlkCgojIExJQlxfTGlicmFyaWVzTGlzdC5nZXRGYXZvcml0ZUxpYnJhcnlVdWlkKCkgbWV0aG9kCgpHZXQgdGhlIFVVSUQgb2YgdGhlIGZhdm9yaXRlIGxpYnJhcnkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRGYXZvcml0ZUxpYnJhcnlVdWlkKCk6IFByb21pc2U8c3RyaW5nIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3N0cmluZyBcfCB1bmRlZmluZWQmZ3Q7CgpVVUlEIG9mIHRoZSBmYXZvcml0ZSBsaWJyYXJ5CgojIyBSZW1hcmtzCgpJdCB3aWxsIGdldCB0aGUgVVVJRCBvZiB0aGUgZmF2b3JpdGUgbGlicmFyeSB1bmRlciB0aGUgY3VycmVudCBlZGl0b3Igd29ya3NwYWNlCgojIyMgZ2V0bGlicmFyaWVzcmVhZHlzdGF0ZQoKIyBMSUJcX0xpYnJhcmllc0xpc3QuZ2V0TGlicmFyaWVzUmVhZHlTdGF0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W5bqT5YiX6KGo55qE5bCx57uq54q25oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0TGlicmFyaWVzUmVhZHlTdGF0ZSgpOiBQcm9taXNlPEVMSUJfTGlicmFyaWVzUmVhZHlTdGF0ZT47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbRUxJQlxfTGlicmFyaWVzUmVhZHlTdGF0ZV0oLi4vZW51bXMvRUxJQl9MaWJyYXJpZXNSZWFkeVN0YXRlLm1kKTwhLS0gLS0+Jmd0OwoK5bqT5YiX6KGo55qE5bCx57uq54q25oCB77yb5pyq55+l5byC5bi45LiA5b6L6L+U5ZueIGBOT1RfUkVBRFlgCgojIyBSZW1hcmtzCgrlrqLmiLfnq6/lhrflkK/liqjlkI7nuqYgMiDnp5LlhoXmnKzlnLDlupPliJfooajku43lnKjlvILmraXmnoTlu7rvvIzov5nmnJ/pl7TnmoTmo4DntKLnsbvmjqXlj6PkvJrmipsgYERPQ1VNRU5UX05PVF9SRUFEWWA8IS0tIC0tPu+8myDpnIDopoHov57nu63miafooYzlpJrmrKHmo4DntKLml7bvvIzlj6/lhYjosIPnlKjmnKzmjqXlj6Pnoa7orqTlt7LlsLHnu6rvvIzpgb/lhY3mr4/ova7pg73pnaDlvILluLjlhZzlupUKClwqXCrmjqLpkojliKTmja5cKlwq77yaYGdldFN5c3RlbUxpYnJhcnlVdWlkYCDnmoTov5Tlm57nsbvlnovmmK8gYFByb21pc2U8c3RyaW5nIHwgdW5kZWZpbmVkPmA8IS0tIC0tPu+8jOW6k+S/oeaBr+ivu+S4jeWIsOaXtuaYr1wqXCrov5Tlm57nqbrlgLxcKlwq6ICM5LiN5piv5oqb6ZSZIO+8iOWPguingSBbZ2V0QWxsTGlicmFyaWVzTGlzdF0oLi9MSUJfTGlicmFyaWVzTGlzdC5tZCkg55qE5pei5pyJ6K+05piO77ya5YWo56a757q/IC8g5Y2K56a757q/5qih5byP5LiL6I635Y+W57O757uf5bqT44CBIOW3peeoi+W6kyBVVUlEIOeahOaOpeWPo+S5n+aLv+S4jeWIsOS/oeaBr++8ieOAguWboOatpOW/hemhu+WQjOaXtuWIpOOAjOaYr+WQpuaKm+mUmeOAjeS4juOAjOi/lOWbnuaYr+WQpumdnuepuuOAje+8jCDlj6rnnIvmipvplJnkvJrlnKjlhrflkK/liqjnqpflj6PlhoXmgZLov5Tlm54gYFJFQURZYDwhLS0gLS0+77yM5LiO6K+l5o6l5Y+j44CM5a6B5Y+v5aSa562J5LiA6L2u5Lmf5LiN57uZ5YGH6Ziz5oCn44CN55qE6K6+6K6h5oSP5Zu+55u45Y+N44CCCgrlt7Lnn6XlsYDpmZDvvJrlhajnprvnur/njq/looPmnKzlsLHmsqHmnInns7vnu5/lupPvvIzmraTml7bmnKzmjqXlj6PkuZ/kvJrov5Tlm54gYE5PVF9SRUFEWWA8IS0tIC0tPuOAgui/meaYr+WIu+aEj+eahOS/neWuiOmAieaLqSDigJTigJQg6K+l546v5aKD5LiLIGBsaWJfKi5zZWFyY2hgIOacrOi6q+S5n+S4jeWPr+eUqO+8jOi/lOWbniBgTk9UX1JFQURZYCDmr5TosI7miqUgYFJFQURZYCDmm7TotLTov5Hkuovlrp7jgIIKCuacrOaOpeWPo+iHqui6q+aBkuaIkOWKn+i/lOWbnu+8jOS4jeS8muWboOS4uuW6k+WIl+ihqOacquWwsee7quiAjOaKm+mUmQoKIyMjIGdldHBlcnNvbmFsbGlicmFyeXV1aWQKCiMgTElCXF9MaWJyYXJpZXNMaXN0LmdldFBlcnNvbmFsTGlicmFyeVV1aWQoKSBtZXRob2QKCkdldCB0aGUgVVVJRCBvZiB0aGUgcGVyc29uYWwgbGlicmFyeQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFBlcnNvbmFsTGlicmFyeVV1aWQoKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsKClVVSUQgb2YgdGhlIHBlcnNvbmFsIGxpYnJhcnkKCiMjIFJlbWFya3MKCkl0IHdpbGwgZ2V0IHRoZSBVVUlEIG9mIHRoZSBwZXJzb25hbCBsaWJyYXJ5IHVuZGVyIHRoZSBjdXJyZW50IGVkaXRvciB3b3Jrc3BhY2UuIEluIHRoZSBwcml2YXRlIGRlcGxveW1lbnQgZW52aXJvbm1lbnQsIHRoZSBwZXJzb25hbCBsaWJyYXJ5IGRvZXMgbm90IGV4aXN0LCBhbmQgdGhpcyBBUEkgd2lsbCBhbHdheXMgcmV0dXJuIGB1bmRlZmluZWRgCgojIyMgZ2V0cHJvamVjdGxpYnJhcnl1dWlkCgojIExJQlxfTGlicmFyaWVzTGlzdC5nZXRQcm9qZWN0TGlicmFyeVV1aWQoKSBtZXRob2QKCkdldCB0aGUgVVVJRCBvZiB0aGUgcHJvamVjdCBsaWJyYXJ5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0UHJvamVjdExpYnJhcnlVdWlkKCk6IFByb21pc2U8c3RyaW5nIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3N0cmluZyBcfCB1bmRlZmluZWQmZ3Q7CgpVVUlEIG9mIHRoZSBwcm9qZWN0IGxpYnJhcnkKCiMjIFJlbWFya3MKCkNhbGxpbmcgaXQgd2l0aG91dCBhbiBvcGVuIHByb2plY3Qgd2lsbCByZXR1cm4gYHVuZGVmaW5lZGAKCiMjIyBnZXRzeXN0ZW1saWJyYXJ5dXVpZAoKIyBMSUJcX0xpYnJhcmllc0xpc3QuZ2V0U3lzdGVtTGlicmFyeVV1aWQoKSBtZXRob2QKCkdldCB0aGUgVVVJRCBvZiB0aGUgc3lzdGVtIGxpYnJhcnkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTeXN0ZW1MaWJyYXJ5VXVpZCgpOiBQcm9taXNlPHN0cmluZyB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtzdHJpbmcgXHwgdW5kZWZpbmVkJmd0OwoKVVVJRCBvZiB0aGUgc3lzdGVtIGxpYnJhcnkKCiMjIyByZWdpc3RlcmV4dGVuZGxpYnJhcnkKCiMgTElCXF9MaWJyYXJpZXNMaXN0LnJlZ2lzdGVyRXh0ZW5kTGlicmFyeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKUmVnaXN0ZXIgYW4gZXh0ZXJuYWwgbGlicmFyeQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHJlZ2lzdGVyRXh0ZW5kTGlicmFyeSgKCXRpdGxlOiBzdHJpbmcsCglsaWJyYXJ5RnVuY3Rpb25zOiBJTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucywKCXByb3BzPzogSUxJQl9SZWdpc3RlckV4dGVuZExpYnJhcnlQcm9wcywKKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp0aXRsZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGl0bGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlGdW5jdGlvbnMKCjwvdGQ+PHRkPgoKW0lMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9uc10oLi4vaW50ZXJmYWNlcy9JTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoK5bqT5pa55rOV77yIW0lMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9uc10oLi4vaW50ZXJmYWNlcy9JTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCk8IS0tIC0tPu+8ie+8muaMiei1hOa6kOexu+Wei+aPkOS+m+WZqOS7tuOAgeespuWPt+OAgeWwgeijheOAgeWkjeeUqOaooeWdl+S4jiAzRCDmqKHlnovnmoTlpJbpg6jlupPlrp7njrAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BzCgo8L3RkPjx0ZD4KCltJTElCXF9SZWdpc3RlckV4dGVuZExpYnJhcnlQcm9wc10oLi4vaW50ZXJmYWNlcy9JTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeVByb3BzLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6ZmE5Yqg6YWN572u77yM5aaCIFtzYXZlQXNdKC4uL2ludGVyZmFjZXMvSUxJQl9SZWdpc3RlckV4dGVuZExpYnJhcnlQcm9wcy5tZCkg5Y+v5YiG5Yir5o6n5Yi25Zmo5Lu244CB56ym5Y+344CB5bCB6KOF562J6LWE5rqQ5piv5ZCm5YWB6K645Y+m5a2Y5Li677yI57y655yB5Z2H5YWB6K6477yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7c3RyaW5nIFx8IHVuZGVmaW5lZCZndDsKCkxpYnJhcnkgVVVJRAoKIyMgUmVtYXJrcwoKTm90ZTogVGhpcyBBUEkgaXMgb25seSB2YWxpZCBmb3IgZXh0ZW5zaW9ucy4gQ2FsbGluZyBpdCBpbiBhIHN0YW5kYWxvbmUgc2NyaXB0IGVudmlyb25tZW50IHdpbGwgYWx3YXlzIGB0aHJvdyBFcnJvcmAKCiMjIEV4YW1wbGUKCuazqOWGjOWklumDqOW6k+W5tuaMgui9veespuWPt+exu+Wei+i1hOa6kO+8mgoKYGBgamF2YXNjcmlwdAovLyAxLiDlrp7njrDlpJbpg6jlupPnmoTnrKblj7fmlbDmja7lm57osIPvvIjnnJ/lrp7lnLrmma/kuK3lnKjmraTlr7nmjqXoh6rlt7HnmoTmlbDmja7mupDvvIkKY29uc3Qgc3ltYm9sRnVuY3Rpb25zID0gewoJLy8g5YiG57G75qCR77ya5bqT6Z2i5p2/5bem5L6n55qE5YiG57G755uu5b2VCglnZXRDbGFzc2lmaWNhdGlvblRyZWU6IGFzeW5jICgpID0+IFsKCQl7IG5hbWU6ICfnlLXpmLsnLCB1dWlkOiAncmVzaXN0b3InIH0sCgkJeyBuYW1lOiAn55S15a65JywgdXVpZDogJ2NhcGFjaXRvcicgfQoJXSwKCS8vIOWIl+ihqOaQnOe0ou+8muWTjeW6lOeUqOaIt+eahOWFs+mUruWtl+aQnOe0ouS4juWIhumhte+8jOi/lOWbnuWIhumhtee7k+aehAoJZ2V0TGlzdDogYXN5bmMgKHByb3BzKSA9PiB7CgkJY29uc3QgYWxsID0gW3sgdXVpZDogJ2RlbW9fMDQwMicsIHRpdGxlOiAn56S65L6L56ym5Y+3IDA0MDInIH1dOwoJCXJldHVybiB7CgkJCWNvdW50OiBhbGwubGVuZ3RoLAoJCQlsaXN0czogYWxsLAoJCQlwYWdlOiBwcm9wcy5wYWdlIHx8IDEsCgkJCXBhZ2VTaXplOiBwcm9wcy5wYWdlU2l6ZSB8fCAxMCwKCQkJdG90YWxQYWdlOiAxCgkJfTsKCX0sCgkvLyDor6bmg4XvvJrnlKjmiLfpgInkuK3mnaHnm67lkI7ojrflj5blrozmlbTkv6Hmga8KCWdldERldGFpbDogYXN5bmMgKHV1aWQpID0+IHsKCQlyZXR1cm4geyB1dWlkLCB0aXRsZTogJ+ekuuS+i+espuWPtyAwNDAyJyB9OwoJfQp9OwoKLy8gMi4g5Lul5oyH5a6a5qCH6aKY5rOo5YaM5aSW6YOo5bqT77yM5oyC6L2956ym5Y+357G75Z6L6LWE5rqQCmNvbnN0IGxpYlV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QucmVnaXN0ZXJFeHRlbmRMaWJyYXJ5KCflmInnq4vliJvnpLrkvotf5aSW6YOo5bqTJywgewoJc3ltYm9sOiBzeW1ib2xGdW5jdGlvbnMKfSk7CgovLyAzLiDovpPlh7rms6jlhoznu5PmnpzvvIzlupPpnaLmnb/kuK3ljbPlj6/nnIvliLDjgIzlmInnq4vliJvnpLrkvotf5aSW6YOo5bqT44CNCmNvbnNvbGUubG9nKCdsaWJVdWlkOicsIGxpYlV1aWQpOwpgYGAK5rOo5YaM5aSW6YOo5bqT5bm25YiG5Yir5o6n5Yi25ZCE6LWE5rqQ57G75Z6L5piv5ZCm5YWB6K645Y+m5a2Y5Li677yI5Zmo5Lu25YWB6K6444CB56ym5Y+35LiO5bCB6KOF56aB5q2i77yM57y655yB55qEIGNiYi9tb2RlbDNkIOinhuS4uuWFgeiuuO+8ie+8mgoKYGBgamF2YXNjcmlwdApjb25zdCBsaWJVdWlkID0gYXdhaXQgZWRhLmxpYl9MaWJyYXJpZXNMaXN0LnJlZ2lzdGVyRXh0ZW5kTGlicmFyeSgKCSflmInnq4vliJvnpLrkvotf5aSW6YOo5bqTX+WPpuWtmOS4uuaOp+WIticsCgl7IGRldmljZTogZGV2aWNlRnVuY3Rpb25zLCBzeW1ib2w6IHN5bWJvbEZ1bmN0aW9ucywgZm9vdHByaW50OiBmb290cHJpbnRGdW5jdGlvbnMgfSwKCXsKCQlzYXZlQXM6IHsKCQkJZGV2aWNlOiB0cnVlLAoJCQlzeW1ib2w6IGZhbHNlLAoJCQlmb290cHJpbnQ6IGZhbHNlLAoJCX0sCgl9Cik7CmNvbnNvbGUubG9nKCdsaWJVdWlkOicsIGxpYlV1aWQpOwpgYGAK
+# LIB\_LibrariesList class
+
+Comprehensive library / library list class
+
+## Signature
+
+```typescript
+class LIB_LibrariesList
+```
+
+## Remarks
+
+All APIs here are based on the current workspace environment of the editor. To switch to another workspace, use the [DMT\_Workspace.toggleToWorkspace()](./DMT_Workspace.md) API
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getAllLibrariesList()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+Get the list of all libraries
+
+</td></tr>
+<tr><td>
+
+[getFavoriteLibraryUuid()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+Get the UUID of the favorite library
+
+</td></tr>
+<tr><td>
+
+[getLibrariesReadyState()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取库列表的就绪状态
+
+</td></tr>
+<tr><td>
+
+[getPersonalLibraryUuid()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+Get the UUID of the personal library
+
+</td></tr>
+<tr><td>
+
+[getProjectLibraryUuid()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+Get the UUID of the project library
+
+</td></tr>
+<tr><td>
+
+[getSystemLibraryUuid()](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+Get the UUID of the system library
+
+</td></tr>
+<tr><td>
+
+[registerExtendLibrary(title, libraryFunctions, props)](./LIB_LibrariesList.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Register an external library
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getalllibrarieslist
+
+# LIB\_LibrariesList.getAllLibrariesList() method
+
+Get the list of all libraries
+
+## Signature
+
+```typescript
+function getAllLibrariesList(): Promise<Array<ILIB_LibraryInfo>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[ILIB\_LibraryInfo](../interfaces/ILIB_LibraryInfo.md)<!-- -->&gt;&gt;
+
+Library information list
+
+## Remarks
+
+This does not get the information of the system library, personal library, project library, or favorite library. To get their information, use the [getSystemLibraryUuid](./LIB_LibrariesList.md)<!-- -->, [getPersonalLibraryUuid](./LIB_LibrariesList.md)<!-- -->, [getProjectLibraryUuid](./LIB_LibrariesList.md)<!-- -->, and [getFavoriteLibraryUuid](./LIB_LibrariesList.md) APIs
+
+## Example
+
+```javascript
+// 1. 获取所有库的列表
+const libraries = await eda.lib_LibrariesList.getAllLibrariesList();
+
+// 2. 输出库数量及每个库的名称、UUID
+console.log('count:', libraries.length);
+libraries.forEach((lib, i) => {
+	console.log(`[${i}] name:`, lib.name, 'uuid:', lib.uuid);
+});
+```
+
+### getfavoritelibraryuuid
+
+# LIB\_LibrariesList.getFavoriteLibraryUuid() method
+
+Get the UUID of the favorite library
+
+## Signature
+
+```typescript
+function getFavoriteLibraryUuid(): Promise<string | undefined>;
+```
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+UUID of the favorite library
+
+## Remarks
+
+It will get the UUID of the favorite library under the current editor workspace
+
+### getlibrariesreadystate
+
+# LIB\_LibrariesList.getLibrariesReadyState() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取库列表的就绪状态
+
+## Signature
+
+```typescript
+function getLibrariesReadyState(): Promise<ELIB_LibrariesReadyState>;
+```
+
+## Returns
+
+Promise&lt;[ELIB\_LibrariesReadyState](../enums/ELIB_LibrariesReadyState.md)<!-- -->&gt;
+
+库列表的就绪状态；未知异常一律返回 `NOT_READY`
+
+## Remarks
+
+客户端冷启动后约 2 秒内本地库列表仍在异步构建，这期间的检索类接口会抛 `DOCUMENT_NOT_READY`<!-- -->； 需要连续执行多次检索时，可先调用本接口确认已就绪，避免每轮都靠异常兜底
+
+\*\*探针判据\*\*：`getSystemLibraryUuid` 的返回类型是 `Promise<string | undefined>`<!-- -->，库信息读不到时是\*\*返回空值\*\*而不是抛错 （参见 [getAllLibrariesList](./LIB_LibrariesList.md) 的既有说明：全离线 / 半离线模式下获取系统库、 工程库 UUID 的接口也拿不到信息）。因此必须同时判「是否抛错」与「返回是否非空」， 只看抛错会在冷启动窗口内恒返回 `READY`<!-- -->，与该接口「宁可多等一轮也不给假阳性」的设计意图相反。
+
+已知局限：全离线环境本就没有系统库，此时本接口也会返回 `NOT_READY`<!-- -->。这是刻意的保守选择 —— 该环境下 `lib_*.search` 本身也不可用，返回 `NOT_READY` 比谎报 `READY` 更贴近事实。
+
+本接口自身恒成功返回，不会因为库列表未就绪而抛错
+
+### getpersonallibraryuuid
+
+# LIB\_LibrariesList.getPersonalLibraryUuid() method
+
+Get the UUID of the personal library
+
+## Signature
+
+```typescript
+function getPersonalLibraryUuid(): Promise<string | undefined>;
+```
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+UUID of the personal library
+
+## Remarks
+
+It will get the UUID of the personal library under the current editor workspace. In the private deployment environment, the personal library does not exist, and this API will always return `undefined`
+
+### getprojectlibraryuuid
+
+# LIB\_LibrariesList.getProjectLibraryUuid() method
+
+Get the UUID of the project library
+
+## Signature
+
+```typescript
+function getProjectLibraryUuid(): Promise<string | undefined>;
+```
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+UUID of the project library
+
+## Remarks
+
+Calling it without an open project will return `undefined`
+
+### getsystemlibraryuuid
+
+# LIB\_LibrariesList.getSystemLibraryUuid() method
+
+Get the UUID of the system library
+
+## Signature
+
+```typescript
+function getSystemLibraryUuid(): Promise<string | undefined>;
+```
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+UUID of the system library
+
+### registerextendlibrary
+
+# LIB\_LibrariesList.registerExtendLibrary() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Register an external library
+
+## Signature
+
+```typescript
+function registerExtendLibrary(
+	title: string,
+	libraryFunctions: ILIB_RegisterExtendLibraryFunctions,
+	props?: ILIB_RegisterExtendLibraryProps,
+): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+title
+
+</td><td>
+
+string
+
+</td><td>
+
+Title
+
+</td></tr>
+<tr><td>
+
+libraryFunctions
+
+</td><td>
+
+[ILIB\_RegisterExtendLibraryFunctions](../interfaces/ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+库方法（[ILIB\_RegisterExtendLibraryFunctions](../interfaces/ILIB_RegisterExtendLibraryFunctions.md)<!-- -->）：按资源类型提供器件、符号、封装、复用模块与 3D 模型的外部库实现
+
+</td></tr>
+<tr><td>
+
+props
+
+</td><td>
+
+[ILIB\_RegisterExtendLibraryProps](../interfaces/ILIB_RegisterExtendLibraryProps.md)
+
+</td><td>
+
+_(Optional)_ 附加配置，如 [saveAs](../interfaces/ILIB_RegisterExtendLibraryProps.md) 可分别控制器件、符号、封装等资源是否允许另存为（缺省均允许）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+Library UUID
+
+## Remarks
+
+Note: This API is only valid for extensions. Calling it in a standalone script environment will always `throw Error`
+
+## Example
+
+注册外部库并挂载符号类型资源：
+
+```javascript
+// 1. 实现外部库的符号数据回调（真实场景中在此对接自己的数据源）
+const symbolFunctions = {
+	// 分类树：库面板左侧的分类目录
+	getClassificationTree: async () => [
+		{ name: '电阻', uuid: 'resistor' },
+		{ name: '电容', uuid: 'capacitor' }
+	],
+	// 列表搜索：响应用户的关键字搜索与分页，返回分页结构
+	getList: async (props) => {
+		const all = [{ uuid: 'demo_0402', title: '示例符号 0402' }];
+		return {
+			count: all.length,
+			lists: all,
+			page: props.page || 1,
+			pageSize: props.pageSize || 10,
+			totalPage: 1
+		};
+	},
+	// 详情：用户选中条目后获取完整信息
+	getDetail: async (uuid) => {
+		return { uuid, title: '示例符号 0402' };
+	}
+};
+
+// 2. 以指定标题注册外部库，挂载符号类型资源
+const libUuid = await eda.lib_LibrariesList.registerExtendLibrary('嘉立创示例_外部库', {
+	symbol: symbolFunctions
+});
+
+// 3. 输出注册结果，库面板中即可看到「嘉立创示例_外部库」
+console.log('libUuid:', libUuid);
+```
+注册外部库并分别控制各资源类型是否允许另存为（器件允许、符号与封装禁止，缺省的 cbb/model3d 视为允许）：
+
+```javascript
+const libUuid = await eda.lib_LibrariesList.registerExtendLibrary(
+	'嘉立创示例_外部库_另存为控制',
+	{ device: deviceFunctions, symbol: symbolFunctions, footprint: footprintFunctions },
+	{
+		saveAs: {
+			device: true,
+			symbol: false,
+			footprint: false,
+		},
+	}
+);
+console.log('libUuid:', libUuid);
+```

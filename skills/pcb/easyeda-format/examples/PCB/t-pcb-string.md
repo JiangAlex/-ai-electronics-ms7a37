@@ -1,1 +1,15 @@
-IyBUUGNiU3RyaW5nIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJTVFJJTkciLCJ0aWNrZXQiOjEzOCwiaWQiOiJlOTcyMTFkOTExM2I5ZjVjIn18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsImxheWVySWQiOjEsIngiOi0zNTM1LCJ5IjotNDkxNSwidGV4dCI6InciLCJmb250RmFtaWx5IjoiZGVmYXVsdCIsImZvbnRTaXplIjoxMjAsInN0cm9rZVdpZHRoIjo4LCJib2xkIjpmYWxzZSwiaXRhbGljIjpmYWxzZSwib3JpZ2luIjoiTEVGVF9CT1RUT00iLCJhbmdsZSI6MCwicmV2ZXJzZSI6ZmFsc2UsImV4cGFuc2lvbiI6MCwibWlycm9yIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiekluZGV4IjotMX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3N0cmluZy5tZCkKCg==
+# TPcbString 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"STRING","ticket":138,"id":"e97211d9113b9f5c"}||{"partitionId":"","groupId":"0","layerId":1,"x":-3535,"y":-4915,"text":"w","fontFamily":"default","fontSize":120,"strokeWidth":8,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/string.md)
+

@@ -1,1 +1,228 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRBeGlhbFBhcmFtcyBpbnRlcmZhY2UKCui9tOWQkeW8lee6v+WwgeijheeahOWQkeWvvOWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zIGV4dGVuZHMgSUxJQl9Gb290cHJpbnRXaXphcmRDb21tb25QYXJhbXMKYGBgCioqRXh0ZW5kczoqKiBbSUxJQlxfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zXSguL0lMSUJfRm9vdHByaW50V2l6YXJkQ29tbW9uUGFyYW1zLm1kKQoKIyMgUmVtYXJrcwoK5omA5pyJ5bC65a+455qE5Y2V5L2N5Li65q+r57GzCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvZHlMZW5ndGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkQXhpYWxQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKzkvZPplb/luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib2R5V2lkdGg/XSguL0lMSUJfRm9vdHByaW50V2l6YXJkQXhpYWxQYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RMSUJcX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbl0oLi4vdHlwZXMvVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKzkvZPlrr3luqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjb21wb25lbnRUeXBlP10oLi9JTElCX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9Gb290cHJpbnRXaXphcmRDb21wb25lbnRUeXBlXSguLi9lbnVtcy9FTElCX0Zvb3RwcmludFdpemFyZENvbXBvbmVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlmajku7bnsbvlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYWRTaGFwZT9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRBeGlhbFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRUxJQlxfRm9vdHByaW50V2l6YXJkUGFkU2hhcGVdKC4uL2VudW1zL0VMSUJfRm9vdHByaW50V2l6YXJkUGFkU2hhcGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnhIrnm5jlvaLnirYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5EaWFtZXRlcj9dKC4vSUxJQl9Gb290cHJpbnRXaXphcmRBeGlhbFBhcmFtcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVExJQlxfRm9vdHByaW50V2l6YXJkRGltZW5zaW9uXSguLi90eXBlcy9UTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmuebtOW+hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BpblBpdGNoP10oLi9JTElCX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6Ze06LedCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JTElCX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9Gb290cHJpbnRXaXphcmRUeXBlLkFYSUFMXSguLi9lbnVtcy9FTElCX0Zvb3RwcmludFdpemFyZFR5cGUubWQpCgo8L3RkPjx0ZD4KCuWwgeijheWQkeWvvOexu+WeiwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib2R5bGVuZ3RoCgojIElMSUJcX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLmJvZHlMZW5ndGggcHJvcGVydHkKCuacrOS9k+mVv+W6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvZHlMZW5ndGg/OiBUTElCX0Zvb3RwcmludFdpemFyZERpbWVuc2lvbjsKYGBgCgojIyMgYm9keXdpZHRoCgojIElMSUJcX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLmJvZHlXaWR0aCBwcm9wZXJ0eQoK5pys5L2T5a695bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9keVdpZHRoPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIGNvbXBvbmVudHR5cGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQXhpYWxQYXJhbXMuY29tcG9uZW50VHlwZSBwcm9wZXJ0eQoK5Zmo5Lu257G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29tcG9uZW50VHlwZT86IEVMSUJfRm9vdHByaW50V2l6YXJkQ29tcG9uZW50VHlwZTsKYGBgCgojIyMgcGFkc2hhcGUKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQXhpYWxQYXJhbXMucGFkU2hhcGUgcHJvcGVydHkKCueEiuebmOW9oueKtgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZFNoYXBlPzogRUxJQl9Gb290cHJpbnRXaXphcmRQYWRTaGFwZTsKYGBgCgojIyMgcGluZGlhbWV0ZXIKCiMgSUxJQlxfRm9vdHByaW50V2l6YXJkQXhpYWxQYXJhbXMucGluRGlhbWV0ZXIgcHJvcGVydHkKCuW8leiEmuebtOW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbkRpYW1ldGVyPzogVExJQl9Gb290cHJpbnRXaXphcmREaW1lbnNpb247CmBgYAoKIyMjIHBpbnBpdGNoCgojIElMSUJcX0Zvb3RwcmludFdpemFyZEF4aWFsUGFyYW1zLnBpblBpdGNoIHByb3BlcnR5CgrlvJXohJrpl7Tot50KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5QaXRjaD86IG51bWJlcjsKYGBgCgojIyMgdHlwZQoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRBeGlhbFBhcmFtcy50eXBlIHByb3BlcnR5CgrlsIHoo4XlkJHlr7znsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFTElCX0Zvb3RwcmludFdpemFyZFR5cGUuQVhJQUw7CmBgYAo=
+# ILIB\_FootprintWizardAxialParams interface
+
+轴向引线封装的向导参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardAxialParams extends ILIB_FootprintWizardCommonParams
+```
+**Extends:** [ILIB\_FootprintWizardCommonParams](./ILIB_FootprintWizardCommonParams.md)
+
+## Remarks
+
+所有尺寸的单位为毫米
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyLength?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体长度
+
+</td></tr>
+<tr><td>
+
+[bodyWidth?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 本体宽度
+
+</td></tr>
+<tr><td>
+
+[componentType?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardComponentType](../enums/ELIB_FootprintWizardComponentType.md)
+
+</td><td>
+
+_(Optional)_ 器件类型
+
+</td></tr>
+<tr><td>
+
+[padShape?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardPadShape](../enums/ELIB_FootprintWizardPadShape.md)
+
+</td><td>
+
+_(Optional)_ 焊盘形状
+
+</td></tr>
+<tr><td>
+
+[pinDiameter?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[TLIB\_FootprintWizardDimension](../types/TLIB_FootprintWizardDimension.md)
+
+</td><td>
+
+_(Optional)_ 引脚直径
+
+</td></tr>
+<tr><td>
+
+[pinPitch?](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚间距
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_FootprintWizardAxialParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_FootprintWizardType.AXIAL](../enums/ELIB_FootprintWizardType.md)
+
+</td><td>
+
+封装向导类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodylength
+
+# ILIB\_FootprintWizardAxialParams.bodyLength property
+
+本体长度
+
+## Signature
+
+```typescript
+bodyLength?: TLIB_FootprintWizardDimension;
+```
+
+### bodywidth
+
+# ILIB\_FootprintWizardAxialParams.bodyWidth property
+
+本体宽度
+
+## Signature
+
+```typescript
+bodyWidth?: TLIB_FootprintWizardDimension;
+```
+
+### componenttype
+
+# ILIB\_FootprintWizardAxialParams.componentType property
+
+器件类型
+
+## Signature
+
+```typescript
+componentType?: ELIB_FootprintWizardComponentType;
+```
+
+### padshape
+
+# ILIB\_FootprintWizardAxialParams.padShape property
+
+焊盘形状
+
+## Signature
+
+```typescript
+padShape?: ELIB_FootprintWizardPadShape;
+```
+
+### pindiameter
+
+# ILIB\_FootprintWizardAxialParams.pinDiameter property
+
+引脚直径
+
+## Signature
+
+```typescript
+pinDiameter?: TLIB_FootprintWizardDimension;
+```
+
+### pinpitch
+
+# ILIB\_FootprintWizardAxialParams.pinPitch property
+
+引脚间距
+
+## Signature
+
+```typescript
+pinPitch?: number;
+```
+
+### type
+
+# ILIB\_FootprintWizardAxialParams.type property
+
+封装向导类型
+
+## Signature
+
+```typescript
+type: ELIB_FootprintWizardType.AXIAL;
+```

@@ -1,1 +1,119 @@
-IyBJTElCXF9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMgaW50ZXJmYWNlCgrnrKblj7flkJHlr7zlj4LmlbDkuK3kuI7lvJXohJrmjpLluIPml6DlhbPnmoTpg6jliIYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMKYGBgCgojIyBSZW1hcmtzCgrlvJXohJrpl7Tot53kuI7lvJXohJrplb/luqbnmoTljZXkvY3kuLrljp/nkIblm77mlbDmja7ljZXkvY3vvIwxIOS4quaVsOaNruWNleS9jei3qOW6puetieaViCBgMC4wMWluY2hgPCEtLSAtLT7vvIhgMTBtaWxgPCEtLSAtLT7vvIkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbb3JpZ2luVHlwZT9dKC4vSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VMSUJcX1N5bWJvbFdpemFyZE9yaWdpbl0oLi4vZW51bXMvRUxJQl9TeW1ib2xXaXphcmRPcmlnaW4ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljp/ngrnkvY3nva7vvIznvLrnnIHkuLogYEVMSUJfU3ltYm9sV2l6YXJkT3JpZ2luLkNFTlRFUmAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5EaXN0YW5jZT9dKC4vSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrpl7Tot53vvIznvLrnnIHkuLogYDEwYDwhLS0gLS0+77yIMC4xaW5jaO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbkxlbmd0aD9dKC4vSUxJQl9TeW1ib2xXaXphcmRDb21tb25QYXJhbXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrplb/luqbvvIznvLrnnIHkuLogYDIwYDwhLS0gLS0+77yIMC4yaW5jaO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBvcmlnaW50eXBlCgojIElMSUJcX1N5bWJvbFdpemFyZENvbW1vblBhcmFtcy5vcmlnaW5UeXBlIHByb3BlcnR5Cgrljp/ngrnkvY3nva7vvIznvLrnnIHkuLogYEVMSUJfU3ltYm9sV2l6YXJkT3JpZ2luLkNFTlRFUmAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvcmlnaW5UeXBlPzogRUxJQl9TeW1ib2xXaXphcmRPcmlnaW47CmBgYAoKIyMjIHBpbmRpc3RhbmNlCgojIElMSUJcX1N5bWJvbFdpemFyZENvbW1vblBhcmFtcy5waW5EaXN0YW5jZSBwcm9wZXJ0eQoK5byV6ISa6Ze06Led77yM57y655yB5Li6IGAxMGA8IS0tIC0tPu+8iDAuMWluY2jvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5EaXN0YW5jZT86IG51bWJlcjsKYGBgCgojIyMgcGlubGVuZ3RoCgojIElMSUJcX1N5bWJvbFdpemFyZENvbW1vblBhcmFtcy5waW5MZW5ndGggcHJvcGVydHkKCuW8leiEmumVv+W6pu+8jOe8uuecgeS4uiBgMjBgPCEtLSAtLT7vvIgwLjJpbmNo77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTGVuZ3RoPzogbnVtYmVyOwpgYGAK
+# ILIB\_SymbolWizardCommonParams interface
+
+符号向导参数中与引脚排布无关的部分
+
+## Signature
+
+```typescript
+interface ILIB_SymbolWizardCommonParams
+```
+
+## Remarks
+
+引脚间距与引脚长度的单位为原理图数据单位，1 个数据单位跨度等效 `0.01inch`<!-- -->（`10mil`<!-- -->）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[originType?](./ILIB_SymbolWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolWizardOrigin](../enums/ELIB_SymbolWizardOrigin.md)
+
+</td><td>
+
+_(Optional)_ 原点位置，缺省为 `ELIB_SymbolWizardOrigin.CENTER`
+
+</td></tr>
+<tr><td>
+
+[pinDistance?](./ILIB_SymbolWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚间距，缺省为 `10`<!-- -->（0.1inch）
+
+</td></tr>
+<tr><td>
+
+[pinLength?](./ILIB_SymbolWizardCommonParams.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚长度，缺省为 `20`<!-- -->（0.2inch）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### origintype
+
+# ILIB\_SymbolWizardCommonParams.originType property
+
+原点位置，缺省为 `ELIB_SymbolWizardOrigin.CENTER`
+
+## Signature
+
+```typescript
+originType?: ELIB_SymbolWizardOrigin;
+```
+
+### pindistance
+
+# ILIB\_SymbolWizardCommonParams.pinDistance property
+
+引脚间距，缺省为 `10`<!-- -->（0.1inch）
+
+## Signature
+
+```typescript
+pinDistance?: number;
+```
+
+### pinlength
+
+# ILIB\_SymbolWizardCommonParams.pinLength property
+
+引脚长度，缺省为 `20`<!-- -->（0.2inch）
+
+## Signature
+
+```typescript
+pinLength?: number;
+```

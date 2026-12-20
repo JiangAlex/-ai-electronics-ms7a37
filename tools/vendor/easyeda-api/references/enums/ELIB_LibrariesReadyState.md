@@ -1,1 +1,56 @@
-IyBFTElCXF9MaWJyYXJpZXNSZWFkeVN0YXRlIGVudW0KCuW6k+WIl+ihqOWwsee7queKtuaAgQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRUxJQl9MaWJyYXJpZXNSZWFkeVN0YXRlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpOT1RcX1JFQURZCgo8L3RkPjx0ZD4KCmAnbm90UmVhZHknYAoKPC90ZD48dGQ+CgrlsJrmnKrliJ3lp4vljJblrozmiJDvvIzmo4DntKLnsbvmjqXlj6PkvJrmipsgYERPQ1VNRU5UX05PVF9SRUFEWWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClJFQURZCgo8L3RkPjx0ZD4KCmAncmVhZHknYAoKPC90ZD48dGQ+Cgrlt7LlsLHnu6rvvIzlj6/ku6XmraPluLjmo4DntKIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK5a6i5oi356uv5Ya35ZCv5Yqo5ZCO57qmIDIg56eS5YaF5pys5Zyw5bqT5YiX6KGo5LuN5Zyo5byC5q2l5p6E5bu677yM6L+Z5pyf6Ze05qOA57Si57G75o6l5Y+j5peg5rOV57uZ5Ye65pyJ5pWI57uT5p6c77ybIOivu+WGmembhuaIkOW6k+WJjeWPr+WFiOaNruatpOehruiupO+8jOmBv+WFjeaKiuOAjOW6k+i/mOayoeWHhuWkh+WlveOAjeivr+WIpOaIkOOAjOW6k+mHjOayoeaciei/meS4quWZqOS7tuOAjQ==
+# ELIB\_LibrariesReadyState enum
+
+库列表就绪状态
+
+## Signature
+
+```typescript
+enum ELIB_LibrariesReadyState
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+NOT\_READY
+
+</td><td>
+
+`'notReady'`
+
+</td><td>
+
+尚未初始化完成，检索类接口会抛 `DOCUMENT_NOT_READY`
+
+</td></tr>
+<tr><td>
+
+READY
+
+</td><td>
+
+`'ready'`
+
+</td><td>
+
+已就绪，可以正常检索
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+客户端冷启动后约 2 秒内本地库列表仍在异步构建，这期间检索类接口无法给出有效结果； 读写集成库前可先据此确认，避免把「库还没准备好」误判成「库里没有这个器件」

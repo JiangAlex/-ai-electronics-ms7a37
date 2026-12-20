@@ -1,1 +1,115 @@
-IyBJUENCXF9FcXVhbExlbmd0aE5ldEdyb3VwSXRlbSBpbnRlcmZhY2UKCkVxdWFsLWxlbmd0aCBuZXQgZ3JvdXAgcHJvcGVydGllcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX0VxdWFsTGVuZ3RoTmV0R3JvdXBJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2xvcl0oLi9JUENCX0VxdWFsTGVuZ3RoTmV0R3JvdXBJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnsgcjogbnVtYmVyOyBnOiBudW1iZXI7IGI6IG51bWJlcjsgYWxwaGE6IG51bWJlciB9IFx8IG51bGwKCjwvdGQ+PHRkPgoKRXF1YWwtbGVuZ3RoIG5ldCBncm91cCBjb2xvcgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVBDQl9FcXVhbExlbmd0aE5ldEdyb3VwSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRXF1YWwtbGVuZ3RoIG5ldCBncm91cCBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0c10oLi9JUENCX0VxdWFsTGVuZ3RoTmV0R3JvdXBJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKTmV0IG5hbWUgYXJyYXkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29sb3IKCiMgSVBDQlxfRXF1YWxMZW5ndGhOZXRHcm91cEl0ZW0uY29sb3IgcHJvcGVydHkKCkVxdWFsLWxlbmd0aCBuZXQgZ3JvdXAgY29sb3IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcjogeyByOiBudW1iZXI7IGc6IG51bWJlcjsgYjogbnVtYmVyOyBhbHBoYTogbnVtYmVyIH0gfCBudWxsOwpgYGAKCiMjIyBuYW1lCgojIElQQ0JcX0VxdWFsTGVuZ3RoTmV0R3JvdXBJdGVtLm5hbWUgcHJvcGVydHkKCkVxdWFsLWxlbmd0aCBuZXQgZ3JvdXAgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgbmV0cwoKIyBJUENCXF9FcXVhbExlbmd0aE5ldEdyb3VwSXRlbS5uZXRzIHByb3BlcnR5CgpOZXQgbmFtZSBhcnJheQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldHM6IEFycmF5PHN0cmluZz47CmBgYAo=
+# IPCB\_EqualLengthNetGroupItem interface
+
+Equal-length net group properties
+
+## Signature
+
+```typescript
+interface IPCB_EqualLengthNetGroupItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color](./IPCB_EqualLengthNetGroupItem.md)
+
+</td><td>
+
+</td><td>
+
+{ r: number; g: number; b: number; alpha: number } \| null
+
+</td><td>
+
+Equal-length net group color
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_EqualLengthNetGroupItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Equal-length net group name
+
+</td></tr>
+<tr><td>
+
+[nets](./IPCB_EqualLengthNetGroupItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Net name array
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_EqualLengthNetGroupItem.color property
+
+Equal-length net group color
+
+## Signature
+
+```typescript
+color: { r: number; g: number; b: number; alpha: number } | null;
+```
+
+### name
+
+# IPCB\_EqualLengthNetGroupItem.name property
+
+Equal-length net group name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### nets
+
+# IPCB\_EqualLengthNetGroupItem.nets property
+
+Net name array
+
+## Signature
+
+```typescript
+nets: Array<string>;
+```

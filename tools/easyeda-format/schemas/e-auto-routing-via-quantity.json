@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJMRVNTIiwKICAgICJNSUQiLAogICAgIk1PUkUiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJMRVNTIjogIui+g+WwkSIsCiAgICAiTUlEIjogIuS4reetiSIsCiAgICAiTU9SRSI6ICLovoPlpJoiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi6Ieq5Yqo5biD57q/IC0g6L+H5a2U5pWw6YePIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "LESS",
+    "MID",
+    "MORE"
+  ],
+  "enumDescriptions": {
+    "LESS": "较少",
+    "MID": "中等",
+    "MORE": "较多"
+  },
+  "description": "自动布线 - 过孔数量"
+}

@@ -1,1 +1,358 @@
-IyBNb2RhbFByb3BzIGludGVyZmFjZQoK5qih5oCB5by556qX77ya5Y+v5ouW5ou944CB5Y+v6LCD5pW05aSn5bCP55qE6aG25bGC5by556qXCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIE1vZGFsUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoaWxkcmVuP10oLi9Nb2RhbFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gUG9wdXAgY29udGVudCBjaGlsZCBub2RlcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlaWdodF0oLi9Nb2RhbFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlciBcfCAnYXV0bycKCjwvdGQ+PHRkPgoKSGVpZ2h0ICggcGl4ZWxzLCByZXF1aXJlZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoaWRlP10oLi9Nb2RhbFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdG8gaGlkZSB0aGUgcG9wdXAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsZWZ0XSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClBvc2l0aW9uIGZyb20gdGhlIGxlZnQgKHBpeGVscywgcmVxdWlyZWQpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWF4RHJhZ1g/XSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBNYXhpbXVtIGhvcml6b250YWwgZHJhZyBkaXN0YW5jZSAocGl4ZWxzKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21heERyYWdZP10oLi9Nb2RhbFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTWF4aW11bSB2ZXJ0aWNhbCBkcmFnIGRpc3RhbmNlICggcGl4ZWxzKQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uTW92ZWQ/XSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHRvcDogbnVtYmVyLCBsZWZ0OiBudW1iZXIpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8ueeql+enu+WKqOaXtuinpuWPke+8jOWPguaVsOS4uuaWsOS9jee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW292ZXJsYXk/XSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciB0byBzaG93IHRoZSBtYXNrIGxheWVyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVzaXplWD9dKC4vTW9kYWxQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIGhvcml6b250YWwgcmVzaXppbmcgaXMgYWxsb3dlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jlc2l6ZVk/XSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciB2ZXJ0aWNhbCByZXNpemluZyBpcyBhbGxvd2VkCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG9wXSguL01vZGFsUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClBvc2l0aW9uIGZyb20gdGhlIHRvcCAocGl4ZWxzLCByZXF1aXJlZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aF0oLi9Nb2RhbFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpXaWR0aCAoIHBpeGVscywgcmVxdWlyZWQpCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNoaWxkcmVuCgojIE1vZGFsUHJvcHMuY2hpbGRyZW4gcHJvcGVydHkKClBvcHVwIGNvbnRlbnQgY2hpbGQgbm9kZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGlsZHJlbj86IGFueTsKYGBgCgojIyMgaGVpZ2h0CgojIE1vZGFsUHJvcHMuaGVpZ2h0IHByb3BlcnR5CgpIZWlnaHQgKCBwaXhlbHMsIHJlcXVpcmVkKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodDogbnVtYmVyIHwgJ2F1dG8nOwpgYGAKCiMjIyBoaWRlCgojIE1vZGFsUHJvcHMuaGlkZSBwcm9wZXJ0eQoKV2hldGhlciB0byBoaWRlIHRoZSBwb3B1cAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhpZGU/OiBib29sZWFuOwpgYGAKCiMjIyBsZWZ0CgojIE1vZGFsUHJvcHMubGVmdCBwcm9wZXJ0eQoKUG9zaXRpb24gZnJvbSB0aGUgbGVmdCAocGl4ZWxzLCByZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsZWZ0OiBudW1iZXI7CmBgYAoKIyMjIG1heGRyYWd4CgojIE1vZGFsUHJvcHMubWF4RHJhZ1ggcHJvcGVydHkKCk1heGltdW0gaG9yaXpvbnRhbCBkcmFnIGRpc3RhbmNlIChwaXhlbHMpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4RHJhZ1g/OiBudW1iZXI7CmBgYAoKIyMjIG1heGRyYWd5CgojIE1vZGFsUHJvcHMubWF4RHJhZ1kgcHJvcGVydHkKCk1heGltdW0gdmVydGljYWwgZHJhZyBkaXN0YW5jZSAoIHBpeGVscykKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhEcmFnWT86IG51bWJlcjsKYGBgCgojIyMgb25tb3ZlZAoKIyBNb2RhbFByb3BzLm9uTW92ZWQgcHJvcGVydHkKCuW8ueeql+enu+WKqOaXtuinpuWPke+8jOWPguaVsOS4uuaWsOS9jee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uTW92ZWQ/OiAodG9wOiBudW1iZXIsIGxlZnQ6IG51bWJlcikgPT4gdm9pZDsKYGBgCgojIyMgb3ZlcmxheQoKIyBNb2RhbFByb3BzLm92ZXJsYXkgcHJvcGVydHkKCldoZXRoZXIgdG8gc2hvdyB0aGUgbWFzayBsYXllcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm92ZXJsYXk/OiBib29sZWFuOwpgYGAKCiMjIyByZXNpemV4CgojIE1vZGFsUHJvcHMucmVzaXplWCBwcm9wZXJ0eQoKV2hldGhlciBob3Jpem9udGFsIHJlc2l6aW5nIGlzIGFsbG93ZWQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZXNpemVYPzogYm9vbGVhbjsKYGBgCgojIyMgcmVzaXpleQoKIyBNb2RhbFByb3BzLnJlc2l6ZVkgcHJvcGVydHkKCldoZXRoZXIgdmVydGljYWwgcmVzaXppbmcgaXMgYWxsb3dlZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlc2l6ZVk/OiBib29sZWFuOwpgYGAKCiMjIyB0b3AKCiMgTW9kYWxQcm9wcy50b3AgcHJvcGVydHkKClBvc2l0aW9uIGZyb20gdGhlIHRvcCAocGl4ZWxzLCByZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0b3A6IG51bWJlcjsKYGBgCgojIyMgd2lkdGgKCiMgTW9kYWxQcm9wcy53aWR0aCBwcm9wZXJ0eQoKV2lkdGggKCBwaXhlbHMsIHJlcXVpcmVkKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoOiBudW1iZXI7CmBgYAo=
+# ModalProps interface
+
+模态弹窗：可拖拽、可调整大小的顶层弹窗
+
+## Signature
+
+```typescript
+interface ModalProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Popup content child nodes
+
+</td></tr>
+<tr><td>
+
+[height](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| 'auto'
+
+</td><td>
+
+Height ( pixels, required)
+
+</td></tr>
+<tr><td>
+
+[hide?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to hide the popup
+
+</td></tr>
+<tr><td>
+
+[left](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Position from the left (pixels, required)
+
+</td></tr>
+<tr><td>
+
+[maxDragX?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Maximum horizontal drag distance (pixels)
+
+</td></tr>
+<tr><td>
+
+[maxDragY?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Maximum vertical drag distance ( pixels)
+
+</td></tr>
+<tr><td>
+
+[onMoved?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+(top: number, left: number) =&gt; void
+
+</td><td>
+
+_(Optional)_ 弹窗移动时触发，参数为新位置
+
+</td></tr>
+<tr><td>
+
+[overlay?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to show the mask layer
+
+</td></tr>
+<tr><td>
+
+[resizeX?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether horizontal resizing is allowed
+
+</td></tr>
+<tr><td>
+
+[resizeY?](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether vertical resizing is allowed
+
+</td></tr>
+<tr><td>
+
+[top](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Position from the top (pixels, required)
+
+</td></tr>
+<tr><td>
+
+[width](./ModalProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Width ( pixels, required)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# ModalProps.children property
+
+Popup content child nodes
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### height
+
+# ModalProps.height property
+
+Height ( pixels, required)
+
+## Signature
+
+```typescript
+height: number | 'auto';
+```
+
+### hide
+
+# ModalProps.hide property
+
+Whether to hide the popup
+
+## Signature
+
+```typescript
+hide?: boolean;
+```
+
+### left
+
+# ModalProps.left property
+
+Position from the left (pixels, required)
+
+## Signature
+
+```typescript
+left: number;
+```
+
+### maxdragx
+
+# ModalProps.maxDragX property
+
+Maximum horizontal drag distance (pixels)
+
+## Signature
+
+```typescript
+maxDragX?: number;
+```
+
+### maxdragy
+
+# ModalProps.maxDragY property
+
+Maximum vertical drag distance ( pixels)
+
+## Signature
+
+```typescript
+maxDragY?: number;
+```
+
+### onmoved
+
+# ModalProps.onMoved property
+
+弹窗移动时触发，参数为新位置
+
+## Signature
+
+```typescript
+onMoved?: (top: number, left: number) => void;
+```
+
+### overlay
+
+# ModalProps.overlay property
+
+Whether to show the mask layer
+
+## Signature
+
+```typescript
+overlay?: boolean;
+```
+
+### resizex
+
+# ModalProps.resizeX property
+
+Whether horizontal resizing is allowed
+
+## Signature
+
+```typescript
+resizeX?: boolean;
+```
+
+### resizey
+
+# ModalProps.resizeY property
+
+Whether vertical resizing is allowed
+
+## Signature
+
+```typescript
+resizeY?: boolean;
+```
+
+### top
+
+# ModalProps.top property
+
+Position from the top (pixels, required)
+
+## Signature
+
+```typescript
+top: number;
+```
+
+### width
+
+# ModalProps.width property
+
+Width ( pixels, required)
+
+## Signature
+
+```typescript
+width: number;
+```

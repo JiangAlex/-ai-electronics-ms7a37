@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VQY2JSZW1vdmVPcHRpb25zIGludGVyZmFjZQoK5Yig6ZmkIFBDQiDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VQY2JSZW1vdmVPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwY2JOYW1lXSguL0lETVRfU291cmNlUGNiUmVtb3ZlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCHIFBDQiDlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0SWRdKC4vSURNVF9Tb3VyY2VQY2JSZW1vdmVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwY2JuYW1lCgojIElETVRcX1NvdXJjZVBjYlJlbW92ZU9wdGlvbnMucGNiTmFtZSBwcm9wZXJ0eQoK55uu5qCHIFBDQiDlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VQY2JSZW1vdmVPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourcePcbRemoveOptions interface
+
+删除 PCB 选项
+
+## Signature
+
+```typescript
+interface IDMT_SourcePcbRemoveOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pcbName](./IDMT_SourcePcbRemoveOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标 PCB 名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourcePcbRemoveOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pcbname
+
+# IDMT\_SourcePcbRemoveOptions.pcbName property
+
+目标 PCB 名称
+
+## Signature
+
+```typescript
+pcbName: string;
+```
+
+### projectid
+
+# IDMT\_SourcePcbRemoveOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

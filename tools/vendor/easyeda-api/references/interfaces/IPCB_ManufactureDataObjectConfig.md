@@ -1,1 +1,61 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFPYmplY3RDb25maWcgaW50ZXJmYWNlCgrlr7zlh7rlr7nosaHphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYW51ZmFjdHVyZURhdGFPYmplY3RDb25maWcKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW29iamVjdE5hbWVdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFPYmplY3RDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWvvOWHuuWvueixoeWQjeensAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBvYmplY3RuYW1lCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YU9iamVjdENvbmZpZy5vYmplY3ROYW1lIHByb3BlcnR5Cgrlr7zlh7rlr7nosaHlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvYmplY3ROYW1lOiBzdHJpbmc7CmBgYAo=
+# IPCB\_ManufactureDataObjectConfig interface
+
+导出对象配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataObjectConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[objectName](./IPCB_ManufactureDataObjectConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+导出对象名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### objectname
+
+# IPCB\_ManufactureDataObjectConfig.objectName property
+
+导出对象名称
+
+## Signature
+
+```typescript
+objectName: string;
+```

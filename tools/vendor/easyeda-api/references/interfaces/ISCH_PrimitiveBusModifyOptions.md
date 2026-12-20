@@ -1,1 +1,169 @@
-IyBJU0NIXF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5oC757q/5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQnVzTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYnVzTmFtZT9dKC4vSVNDSF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oC757q/5ZCN56ew77yM6ZyA5Li65ZCI5rOV55qE5oC757q/5YiH54mH5qC85byP77yM5aaCIGBEQVRBWzAuLjddYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbG9yP10oLi9JU0NIX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaAu+e6v+minOiJsu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lP10oLi9JU0NIX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7bnVtYmVyJmd0OyBcfCBBcnJheSZsdDtBcnJheSZsdDtudW1iZXImZ3Q7Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5aSa5q6157q/5Z2Q5qCH57uE77yI55S75biD5Y2V5L2NIDEwbWls77yJ77yM5q+P5q6155Sx6L+e57ut55qE5LiA57uEIGBbeDEsIHkxLCB4MiwgeTIsIHgzLCB5M11gIOaPj+i/sO+8jOWQhOauteS5i+mXtOW/hemhu+ebuOi/ngoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVUeXBlP10oLi9JU0NIX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTQ0hcX1ByaW1pdGl2ZUxpbmVUeXBlXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZUxpbmVUeXBlLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lnovvvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVdpZHRoP10oLi9JU0NIX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+Wuve+8jOiMg+WbtCBgMS0xMGA8IS0tIC0tPu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYnVzbmFtZQoKIyBJU0NIXF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zLmJ1c05hbWUgcHJvcGVydHkKCuaAu+e6v+WQjeensO+8jOmcgOS4uuWQiOazleeahOaAu+e6v+WIh+eJh+agvOW8j++8jOWmgiBgREFUQVswLi43XWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApidXNOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBjb2xvcgoKIyBJU0NIXF9QcmltaXRpdmVCdXNNb2RpZnlPcHRpb25zLmNvbG9yIHByb3BlcnR5CgrmgLvnur/popzoibLvvIxgbnVsbGAg6KGo56S66buY6K6kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sb3I/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBsaW5lCgojIElTQ0hcX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubGluZSBwcm9wZXJ0eQoK5aSa5q6157q/5Z2Q5qCH57uE77yI55S75biD5Y2V5L2NIDEwbWls77yJ77yM5q+P5q6155Sx6L+e57ut55qE5LiA57uEIGBbeDEsIHkxLCB4MiwgeTIsIHgzLCB5M11gIOaPj+i/sO+8jOWQhOauteS5i+mXtOW/hemhu+ebuOi/ngoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmU/OiBBcnJheTxudW1iZXI+IHwgQXJyYXk8QXJyYXk8bnVtYmVyPj47CmBgYAoKIyMjIGxpbmV0eXBlCgojIElTQ0hcX1ByaW1pdGl2ZUJ1c01vZGlmeU9wdGlvbnMubGluZVR5cGUgcHJvcGVydHkKCue6v+Wei++8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lVHlwZT86IEVTQ0hfUHJpbWl0aXZlTGluZVR5cGUgfCBudWxsOwpgYGAKCiMjIyBsaW5ld2lkdGgKCiMgSVNDSFxfUHJpbWl0aXZlQnVzTW9kaWZ5T3B0aW9ucy5saW5lV2lkdGggcHJvcGVydHkKCue6v+Wuve+8jOiMg+WbtCBgMS0xMGA8IS0tIC0tPu+8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lV2lkdGg/OiBudW1iZXIgfCBudWxsOwpgYGAK
+# ISCH\_PrimitiveBusModifyOptions interface
+
+总线图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveBusModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[busName?](./ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 总线名称，需为合法的总线切片格式，如 `DATA[0..7]`
+
+</td></tr>
+<tr><td>
+
+[color?](./ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 总线颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[line?](./ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt; \| Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+_(Optional)_ 多段线坐标组（画布单位 10mil），每段由连续的一组 `[x1, y1, x2, y2, x3, y3]` 描述，各段之间必须相连
+
+</td></tr>
+<tr><td>
+
+[lineType?](./ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveLineType](../enums/ESCH_PrimitiveLineType.md) \| null
+
+</td><td>
+
+_(Optional)_ 线型，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./ISCH_PrimitiveBusModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### busname
+
+# ISCH\_PrimitiveBusModifyOptions.busName property
+
+总线名称，需为合法的总线切片格式，如 `DATA[0..7]`
+
+## Signature
+
+```typescript
+busName?: string;
+```
+
+### color
+
+# ISCH\_PrimitiveBusModifyOptions.color property
+
+总线颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+color?: string | null;
+```
+
+### line
+
+# ISCH\_PrimitiveBusModifyOptions.line property
+
+多段线坐标组（画布单位 10mil），每段由连续的一组 `[x1, y1, x2, y2, x3, y3]` 描述，各段之间必须相连
+
+## Signature
+
+```typescript
+line?: Array<number> | Array<Array<number>>;
+```
+
+### linetype
+
+# ISCH\_PrimitiveBusModifyOptions.lineType property
+
+线型，`null` 表示默认
+
+## Signature
+
+```typescript
+lineType?: ESCH_PrimitiveLineType | null;
+```
+
+### linewidth
+
+# ISCH\_PrimitiveBusModifyOptions.lineWidth property
+
+线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+## Signature
+
+```typescript
+lineWidth?: number | null;
+```

@@ -1,1 +1,18 @@
-Ly8gZXhwb3J0X3BuZy5qcyDigJQgS2lybyB0b29sICgyMDI2LTEyLTE2KS4gSGlnaC1yZXNvbHV0aW9uIFBORyBvZiBldmVyeSBzY2hlbWF0aWMgcGFnZS4KLy8gYXJncyA9IHsgcGFnZT86IHBhZ2VVdWlkIHRvIGFjdGl2YXRlIGZpcnN0LCB3aWR0aDogODAw4oCTNDA5NiB9Ci8vIFJldHVybnMgeyBiNjQsIG5hbWUsIHNpemUsIHR5cGUgfTogZ2V0UG5nRmlsZSByZXR1cm5zIGEgemlwIHdpdGggb25lIFBORyBwZXIgcGFnZS4KY29uc3QgQSA9IF9fQ0xJX18uYXJnczsKY29uc3QgVyA9IE1hdGgubWF4KDgwMCwgTWF0aC5taW4oNDA5NiwgTnVtYmVyKEEud2lkdGgpIHx8IDM2MDApKTsKaWYgKEEucGFnZSkgewogIGZvciAobGV0IGkgPSAwOyBpIDwgNDA7IGkrKykgewogICAgdHJ5IHsgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChBLnBhZ2UpOyBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKTsgYnJlYWs7IH0KICAgIGNhdGNoIChlKSB7IGlmIChpID09PSAzOSkgdGhyb3cgbmV3IEVycm9yKGBwYWdlICR7QS5wYWdlfSBkaWQgbm90IGJlY29tZSBhY3RpdmU6ICR7ZX1gKTsgfQogICAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDUwMCkpOwogIH0KfQpjb25zdCBmID0gYXdhaXQgZWRhLnNjaF9NYW51ZmFjdHVyZURhdGEuZ2V0UG5nRmlsZSgic2NoZW1hdGljIiwgeyB3aWR0aDogVyB9KTsKaWYgKCFmKSB0aHJvdyBuZXcgRXJyb3IoImdldFBuZ0ZpbGUgcmV0dXJuZWQgbm90aGluZyIpOwpjb25zdCB1OCA9IG5ldyBVaW50OEFycmF5KGF3YWl0IGYuYXJyYXlCdWZmZXIoKSk7CmxldCBzID0gIiI7CmZvciAobGV0IGkgPSAwOyBpIDwgdTgubGVuZ3RoOyBpICs9IDB4ODAwMCkgcyArPSBTdHJpbmcuZnJvbUNoYXJDb2RlLmFwcGx5KG51bGwsIHU4LnN1YmFycmF5KGksIGkgKyAweDgwMDApKTsKcmV0dXJuIHsgYjY0OiBidG9hKHMpLCBuYW1lOiBmLm5hbWUgfHwgIiIsIHNpemU6IHU4Lmxlbmd0aCwgdHlwZTogZi50eXBlIHx8ICIiIH07Cg==
+// export_png.js — Kiro tool (2026-12-16). High-resolution PNG of every schematic page.
+// args = { page?: pageUuid to activate first, width: 800–4096 }
+// Returns { b64, name, size, type }: getPngFile returns a zip with one PNG per page.
+const A = __CLI__.args;
+const W = Math.max(800, Math.min(4096, Number(A.width) || 3600));
+if (A.page) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(A.page); await eda.sch_PrimitiveComponent.getAll(); break; }
+    catch (e) { if (i === 39) throw new Error(`page ${A.page} did not become active: ${e}`); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+const f = await eda.sch_ManufactureData.getPngFile("schematic", { width: W });
+if (!f) throw new Error("getPngFile returned nothing");
+const u8 = new Uint8Array(await f.arrayBuffer());
+let s = "";
+for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+return { b64: btoa(s), name: f.name || "", size: u8.length, type: f.type || "" };

@@ -1,1 +1,138 @@
-LS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQotLSAwMDJfc2VlZF9yZWZlcmVuY2Uuc3FsCi0tIFJlZmVyZW5jZSBzZWVkOiByZWFsIHBhcnRzIGFscmVhZHkgZGVjaWRlZCBmb3IgZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIKLS0gcGx1cyBvbmUgcmV1c2FibGUgbW9kdWxlIChFU1AzMi1TMyBjb3JlIHBvd2VyIGJsb2NrKS4KLS0gSWRlbXBvdGVudCAoSU5TRVJUIE9SIElHTk9SRSAvIHVwc2VydCBieSBuYXR1cmFsIGtleSkuCi0tIDIwMjYtMTItMTkgLyBQTSAob3JnYXJjaC1wbSkKLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKLS0gLS0tLS0tLS0tLSBtYW51ZmFjdHVyZXJzIC0tLS0tLS0tLS0KSU5TRVJUIE9SIElHTk9SRSBJTlRPIG1hbnVmYWN0dXJlcnMobmFtZSwgdXJsKSBWQUxVRVMKICgnRXNwcmVzc2lmJywnaHR0cHM6Ly93d3cuZXNwcmVzc2lmLmNvbScpLAogKCdBbmFsb2cgRGV2aWNlcyAvIE1heGltJywnaHR0cHM6Ly93d3cuYW5hbG9nLmNvbScpLAogKCdUZXhhcyBJbnN0cnVtZW50cycsJ2h0dHBzOi8vd3d3LnRpLmNvbScpLAogKCdTYW1zdW5nIEVsZWN0cm8tTWVjaGFuaWNzJywnaHR0cHM6Ly93d3cuc2Ftc3VuZ3NlbS5jb20nKSwKICgnWWFnZW8nLCdodHRwczovL3d3dy55YWdlby5jb20nKSwKICgnTENTQycsJ2h0dHBzOi8vd3d3Lmxjc2MuY29tJyk7CgotLSAtLS0tLS0tLS0tIGNvbXBvbmVudHMgLS0tLS0tLS0tLQpJTlNFUlQgT1IgSUdOT1JFIElOVE8gY29tcG9uZW50cwogKGNvbXBvbmVudF9rZXksIG1hbnVmYWN0dXJlcl9pZCwgbXBuLCBkZXNjcmlwdGlvbiwgY29tcG9uZW50X3R5cGUsIHBhY2thZ2UsIHZhbHVlLCB2b2x0YWdlX3JhdGluZywgbGlmZWN5Y2xlX3N0YXR1cykKU0VMRUNUICdFU1BSRVNTSUYtRVNQMzItUzMtV1JPT00tMS1OMTZSOCcsIGlkLAogJ0VTUDMyLVMzLVdST09NLTEtTjE2UjgnLAogJ1dpLUZpICsgQkxFIDUgbW9kdWxlLCBFU1AzMi1TMywgMTZNQiBmbGFzaCAvIDhNQiBPY3RhbCBQU1JBTScsCiAnbW9kdWxlJywnU01ELTc2UCcsJy0nLCczLjMnLCdhY3RpdmUnCkZST00gbWFudWZhY3R1cmVycyBXSEVSRSBuYW1lPSdFc3ByZXNzaWYnOwoKSU5TRVJUIE9SIElHTk9SRSBJTlRPIGNvbXBvbmVudHMKIChjb21wb25lbnRfa2V5LCBtYW51ZmFjdHVyZXJfaWQsIG1wbiwgZGVzY3JpcHRpb24sIGNvbXBvbmVudF90eXBlLCBwYWNrYWdlLCB2YWx1ZSwgdm9sdGFnZV9yYXRpbmcpClNFTEVDVCAnTUFYSU0tTUFYMTcwNDgnLCBpZCwKICdNQVgxNzA0OCcsCiAnMVMgTGktaW9uIGJhdHRlcnkgZnVlbCBnYXVnZSwgSTJDJywKICdpYycsJ1RRRk4tMTInLCctJywnMy42JwpGUk9NIG1hbnVmYWN0dXJlcnMgV0hFUkUgbmFtZT0nQW5hbG9nIERldmljZXMgLyBNYXhpbSc7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gY29tcG9uZW50cwogKGNvbXBvbmVudF9rZXksIG1hbnVmYWN0dXJlcl9pZCwgbXBuLCBkZXNjcmlwdGlvbiwgY29tcG9uZW50X3R5cGUsIHBhY2thZ2UsIHZhbHVlLCB2b2x0YWdlX3JhdGluZykKU0VMRUNUICdUSS1UUFM2MzAyMCcsIGlkLAogJ1RQUzYzMDIwJywKICdCdWNrLWJvb3N0IGNvbnZlcnRlciwgMS44LTUuNVYgaW4sIDMuM1YvMkEgb3V0LCBmaXhlZCcsCiAnaWMnLCdWU09OLTEwJywnLScsJzUuNScKRlJPTSBtYW51ZmFjdHVyZXJzIFdIRVJFIG5hbWU9J1RleGFzIEluc3RydW1lbnRzJzsKCklOU0VSVCBPUiBJR05PUkUgSU5UTyBjb21wb25lbnRzCiAoY29tcG9uZW50X2tleSwgbWFudWZhY3R1cmVyX2lkLCBtcG4sIGRlc2NyaXB0aW9uLCBjb21wb25lbnRfdHlwZSwgcGFja2FnZSwgdmFsdWUsIHZvbHRhZ2VfcmF0aW5nKQpTRUxFQ1QgJ1NBTVNVTkctQ0wyMUEyMjZNQVFOTk5FJywgaWQsCiAnQ0wyMUEyMjZNQVFOTk5FJywKICdNTENDIDIydUYgMjVWIFg1UiAwNjAzJywKICdjYXBhY2l0b3InLCcwNjAzJywnMjJ1RicsJzI1VicKRlJPTSBtYW51ZmFjdHVyZXJzIFdIRVJFIG5hbWU9J1NhbXN1bmcgRWxlY3Ryby1NZWNoYW5pY3MnOwoKSU5TRVJUIE9SIElHTk9SRSBJTlRPIGNvbXBvbmVudHMKIChjb21wb25lbnRfa2V5LCBtYW51ZmFjdHVyZXJfaWQsIG1wbiwgZGVzY3JpcHRpb24sIGNvbXBvbmVudF90eXBlLCBwYWNrYWdlLCB2YWx1ZSwgdm9sdGFnZV9yYXRpbmcpClNFTEVDVCAnU0FNU1VORy1DTDEwQTEwNk1ROE5OTkMnLCBpZCwKICdDTDEwQTEwNk1ROE5OTkMnLAogJ01MQ0MgMTB1RiAxNlYgWDVSIDA2MDMnLAogJ2NhcGFjaXRvcicsJzA2MDMnLCcxMHVGJywnMTZWJwpGUk9NIG1hbnVmYWN0dXJlcnMgV0hFUkUgbmFtZT0nU2Ftc3VuZyBFbGVjdHJvLU1lY2hhbmljcyc7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gY29tcG9uZW50cwogKGNvbXBvbmVudF9rZXksIG1hbnVmYWN0dXJlcl9pZCwgbXBuLCBkZXNjcmlwdGlvbiwgY29tcG9uZW50X3R5cGUsIHBhY2thZ2UsIHZhbHVlLCB2b2x0YWdlX3JhdGluZykKU0VMRUNUICdTQU1TVU5HLUNMMTBCMTA0S0I4Tk5OQycsIGlkLAogJ0NMMTBCMTA0S0I4Tk5OQycsCiAnTUxDQyAxMDBuRiA1MFYgWDdSIDA2MDMnLAogJ2NhcGFjaXRvcicsJzA2MDMnLCcxMDBuRicsJzUwVicKRlJPTSBtYW51ZmFjdHVyZXJzIFdIRVJFIG5hbWU9J1NhbXN1bmcgRWxlY3Ryby1NZWNoYW5pY3MnOwoKLS0gLS0tLS0tLS0tLSBwcm9qZWN0cyAtLS0tLS0tLS0tCklOU0VSVCBPUiBJR05PUkUgSU5UTyBwcm9qZWN0cyhwcm9qZWN0X2tleSwgbmFtZSwgcm9vdF9wYXRoKQpWQUxVRVMgKCdlc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcicsJ0VTUDMyLVMzIEJhcmNvZGUgU2Nhbm5lcicsJ3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyJyk7CgotLSAtLS0tLS0tLS0tIGRvY3VtZW50cyAoZ2xvYmFsIGRhdGFzaGVldCBsaWJyYXJ5KSAtLS0tLS0tLS0tCklOU0VSVCBPUiBJR05PUkUgSU5UTyBkb2N1bWVudHMKIChkb2Nfa2V5LCBraW5kLCBmaWxlX2V4dCwgZmlsZV9wYXRoLCBmaWxlX25hbWUsIG1mciwgcGFydF9udW1iZXIsIHZlcnNpb25fbGFiZWwsIG5vdGVzKQpWQUxVRVMKICgnZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX24xNnI4X3YxLjQnLCdkYXRhc2hlZXQnLCdwZGYnLAogICdzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX24xNnI4X3YxLjQucGRmJywKICAnZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX24xNnI4X3YxLjQucGRmJywKICAnRXNwcmVzc2lmJywnRVNQMzItUzMtV1JPT00tMS1OMTZSOCcsJ3YxLjQnLAogICdNb2R1bGUgZGF0YXNoZWV0OyAxNk1CIGZsYXNoIC8gOE1CIE9jdGFsIFBTUkFNIHZhcmlhbnQnKSwKICgnZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4X3NsdnMnLCdkYXRhc2hlZXQnLCdwZGYnLAogICdzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4X3NsdnMucGRmJywKICAnZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4X3NsdnMucGRmJywKICAnQW5hbG9nIERldmljZXMgLyBNYXhpbScsJ01BWDE3MDQ4JywnU0xWUzg3MycsCiAgJ0JhdHRlcnkgZnVlbCBnYXVnZTsgdHJ1ZSBwaW5vdXQgVkREL0NURy9DRUxML0dORC9BTFJUL1FTVFJUL1NDTC9TREEgKyBFUCcpLAogKCdkYXRhc2hlZXRfdGlfdHBzNjMwMjBfc2x2czkxNmknLCdkYXRhc2hlZXQnLCdwZGYnLAogICdzaGFyZWQvcmVmZXJlbmNlL2RhdGFzaGVldHMvZGF0YXNoZWV0X3RpX3RwczYzMDIwX3NsdnM5MTZpLnBkZicsCiAgJ2RhdGFzaGVldF90aV90cHM2MzAyMF9zbHZzOTE2aS5wZGYnLAogICdUZXhhcyBJbnN0cnVtZW50cycsJ1RQUzYzMDIwJywnU0xWUzkxNkknLAogICdCdWNrLWJvb3N0OyBvdXRwdXQgY2FwIHNpemluZyBwZXIgU0xWUzkxNkkgOC4yLjIuMycpLAogKCdkYXRhc2hlZXRfc2Ftc3VuZ19jbDIxYTIyNm1hcW5ubmVfcjAxJywnZGF0YXNoZWV0JywncGRmJywKICAnc2hhcmVkL3JlZmVyZW5jZS9kYXRhc2hlZXRzL2RhdGFzaGVldF9zYW1zdW5nX2NsMjFhMjI2bWFxbm5uZV9yMDEucGRmJywKICAnZGF0YXNoZWV0X3NhbXN1bmdfY2wyMWEyMjZtYXFubm5lX3IwMS5wZGYnLAogICdTYW1zdW5nIEVsZWN0cm8tTWVjaGFuaWNzJywnQ0wyMUEyMjZNQVFOTk5FJywnUjAxJywKICAnMjJ1RiAyNVYgWDVSIDA2MDMgTUxDQzsgREMtYmlhcyBkZXJhdGluZyBwZXIgUHJvZHVjdCBNYW51YWwgMi03LjEnKTsKCi0tIC0tLS0tLS0tLS0gZGF0YXNoZWV0IDwtPiBjb21wb25lbnQgbGlua3MgLS0tLS0tLS0tLQpJTlNFUlQgT1IgSUdOT1JFIElOVE8gZGF0YXNoZWV0cyhkb2N1bWVudF9pZCwgY29tcG9uZW50X2lkLCBkb2NfdmVyc2lvbl9sYWJlbCkKU0VMRUNUIGQuaWQsIGMuaWQsIGQudmVyc2lvbl9sYWJlbApGUk9NIGRvY3VtZW50cyBkLCBjb21wb25lbnRzIGMKV0hFUkUgZC5wYXJ0X251bWJlciA9IGMubXBuCiAgQU5EIGQubWZyID0gKFNFTEVDVCBuYW1lIEZST00gbWFudWZhY3R1cmVycyBXSEVSRSBpZCA9IGMubWFudWZhY3R1cmVyX2lkKTsKCi0tIC0tLS0tLS0tLS0gcmV1c2FibGUgbW9kdWxlOiBFU1AzMi1TMyBjb3JlIHBvd2VyIGJsb2NrIC0tLS0tLS0tLS0KSU5TRVJUIE9SIElHTk9SRSBJTlRPIG1vZHVsZXMobW9kdWxlX2tleSwgbmFtZSwgcmV2aXNpb24sIGRlc2NyaXB0aW9uLCBzdGF0dXMsIG93bmVyX3JvbGUsIHNvdXJjZV9wYXRoKQpWQUxVRVMgKCdwb3dlci5lc3AzMnMzX2NvcmUnLCdFU1AzMi1TMyBDb3JlIFBvd2VyIEJsb2NrJywndjAuMScsCiAnV1JPT00tMSBzdXBwbHkgcmFpbHM6IDNWMyBidWNrLWJvb3N0ICsgYnVsay9kZWNvdXBsaW5nIHBlciAwNjAzIHBvbGljeScsCiAnZHJhZnQnLCdlbGVjdHJvbmljcycsTlVMTCk7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gbW9kdWxlX3BvcnRzKG1vZHVsZV9pZCwgcG9ydF9uYW1lLCBkaXJlY3Rpb24sIG5ldF90eXBlLCBkZXNjcmlwdGlvbikKU0VMRUNUIG0uaWQsJ1ZJTicsJ2luJywncHdyJywnTWFpbiBpbnB1dCAoQkFUIG9yIFVTQiA1ViknCkZST00gbW9kdWxlcyBtIFdIRVJFIG0ubW9kdWxlX2tleT0ncG93ZXIuZXNwMzJzM19jb3JlJzsKCklOU0VSVCBPUiBJR05PUkUgSU5UTyBtb2R1bGVfcG9ydHMobW9kdWxlX2lkLCBwb3J0X25hbWUsIGRpcmVjdGlvbiwgbmV0X3R5cGUsIGRlc2NyaXB0aW9uKQpTRUxFQ1QgbS5pZCwnU1lTXzNWMycsJ291dCcsJ3B3cicsJ1N5c3RlbSAzLjNWIHJhaWwgdG8gbW9kdWxlJwpGUk9NIG1vZHVsZXMgbSBXSEVSRSBtLm1vZHVsZV9rZXk9J3Bvd2VyLmVzcDMyczNfY29yZSc7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gbW9kdWxlX3BvcnRzKG1vZHVsZV9pZCwgcG9ydF9uYW1lLCBkaXJlY3Rpb24sIG5ldF90eXBlLCBkZXNjcmlwdGlvbikKU0VMRUNUIG0uaWQsJ0dORCcsJ2JpZGlyJywnZ25kJywnR3JvdW5kJwpGUk9NIG1vZHVsZXMgbSBXSEVSRSBtLm1vZHVsZV9rZXk9J3Bvd2VyLmVzcDMyczNfY29yZSc7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gbW9kdWxlX2NvbXBvbmVudHMobW9kdWxlX2lkLCBjb21wb25lbnRfaWQsIHJlZmRlcywgcXVhbnRpdHksIHJvbGUsIHZhbHVlKQpTRUxFQ1QgbS5pZCwgYy5pZCwgJ0MxJywgMSwgJ2J1bGsnLCAnMjJ1RicKRlJPTSBtb2R1bGVzIG0sIGNvbXBvbmVudHMgYwpXSEVSRSBtLm1vZHVsZV9rZXk9J3Bvd2VyLmVzcDMyczNfY29yZScKICBBTkQgYy5jb21wb25lbnRfa2V5PSdTQU1TVU5HLUNMMjFBMjI2TUFRTk5ORSc7CgpJTlNFUlQgT1IgSUdOT1JFIElOVE8gbW9kdWxlX2NvbXBvbmVudHMobW9kdWxlX2lkLCBjb21wb25lbnRfaWQsIHJlZmRlcywgcXVhbnRpdHksIHJvbGUsIHZhbHVlKQpTRUxFQ1QgbS5pZCwgYy5pZCwgJ0MyJywgMSwgJ2RlY291cGxpbmcnLCAnMTAwbkYnCkZST00gbW9kdWxlcyBtLCBjb21wb25lbnRzIGMKV0hFUkUgbS5tb2R1bGVfa2V5PSdwb3dlci5lc3AzMnMzX2NvcmUnCiAgQU5EIGMuY29tcG9uZW50X2tleT0nU0FNU1VORy1DTDEwQjEwNEtCOE5OTkMnOwoKLS0gLS0tLS0tLS0tLSBwcm9qZWN0IGluc3RhbnRpYXRlcyB0aGUgbW9kdWxlIC0tLS0tLS0tLS0KSU5TRVJUIE9SIElHTk9SRSBJTlRPIHByb2plY3RfbW9kdWxlcyhwcm9qZWN0X2lkLCBtb2R1bGVfaWQsIGluc3RhbmNlX25hbWUsIG1vZHVsZV9yZXZpc2lvbikKU0VMRUNUIHAuaWQsIG0uaWQsICdVMScsICd2MC4xJwpGUk9NIHByb2plY3RzIHAsIG1vZHVsZXMgbQpXSEVSRSBwLnByb2plY3Rfa2V5PSdlc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcicKICBBTkQgbS5tb2R1bGVfa2V5PSdwb3dlci5lc3AzMnMzX2NvcmUnOwo=
+-- =============================================================
+-- 002_seed_reference.sql
+-- Reference seed: real parts already decided for esp32s3-barcode-scanner
+-- plus one reusable module (ESP32-S3 core power block).
+-- Idempotent (INSERT OR IGNORE / upsert by natural key).
+-- 2026-12-19 / PM (orgarch-pm)
+-- =============================================================
+
+-- ---------- manufacturers ----------
+INSERT OR IGNORE INTO manufacturers(name, url) VALUES
+ ('Espressif','https://www.espressif.com'),
+ ('Analog Devices / Maxim','https://www.analog.com'),
+ ('Texas Instruments','https://www.ti.com'),
+ ('Samsung Electro-Mechanics','https://www.samsungsem.com'),
+ ('Yageo','https://www.yageo.com'),
+ ('LCSC','https://www.lcsc.com');
+
+-- ---------- components ----------
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating, lifecycle_status)
+SELECT 'ESPRESSIF-ESP32-S3-WROOM-1-N16R8', id,
+ 'ESP32-S3-WROOM-1-N16R8',
+ 'Wi-Fi + BLE 5 module, ESP32-S3, 16MB flash / 8MB Octal PSRAM',
+ 'module','SMD-76P','-','3.3','active'
+FROM manufacturers WHERE name='Espressif';
+
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating)
+SELECT 'MAXIM-MAX17048', id,
+ 'MAX17048',
+ '1S Li-ion battery fuel gauge, I2C',
+ 'ic','TQFN-12','-','3.6'
+FROM manufacturers WHERE name='Analog Devices / Maxim';
+
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating)
+SELECT 'TI-TPS63020', id,
+ 'TPS63020',
+ 'Buck-boost converter, 1.8-5.5V in, 3.3V/2A out, fixed',
+ 'ic','VSON-10','-','5.5'
+FROM manufacturers WHERE name='Texas Instruments';
+
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating)
+SELECT 'SAMSUNG-CL21A226MAQNNNE', id,
+ 'CL21A226MAQNNNE',
+ 'MLCC 22uF 25V X5R 0603',
+ 'capacitor','0603','22uF','25V'
+FROM manufacturers WHERE name='Samsung Electro-Mechanics';
+
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating)
+SELECT 'SAMSUNG-CL10A106MQ8NNNC', id,
+ 'CL10A106MQ8NNNC',
+ 'MLCC 10uF 16V X5R 0603',
+ 'capacitor','0603','10uF','16V'
+FROM manufacturers WHERE name='Samsung Electro-Mechanics';
+
+INSERT OR IGNORE INTO components
+ (component_key, manufacturer_id, mpn, description, component_type, package, value, voltage_rating)
+SELECT 'SAMSUNG-CL10B104KB8NNNC', id,
+ 'CL10B104KB8NNNC',
+ 'MLCC 100nF 50V X7R 0603',
+ 'capacitor','0603','100nF','50V'
+FROM manufacturers WHERE name='Samsung Electro-Mechanics';
+
+-- ---------- projects ----------
+INSERT OR IGNORE INTO projects(project_key, name, root_path)
+VALUES ('esp32s3-barcode-scanner','ESP32-S3 Barcode Scanner','projects/esp32s3-barcode-scanner');
+
+-- ---------- documents (global datasheet library) ----------
+INSERT OR IGNORE INTO documents
+ (doc_key, kind, file_ext, file_path, file_name, mfr, part_number, version_label, notes)
+VALUES
+ ('datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4','datasheet','pdf',
+  'shared/reference/datasheets/datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf',
+  'datasheet_espressif_esp32-s3-wroom-1_n16r8_v1.4.pdf',
+  'Espressif','ESP32-S3-WROOM-1-N16R8','v1.4',
+  'Module datasheet; 16MB flash / 8MB Octal PSRAM variant'),
+ ('datasheet_analog-devices_max17048_slvs','datasheet','pdf',
+  'shared/reference/datasheets/datasheet_analog-devices_max17048_slvs.pdf',
+  'datasheet_analog-devices_max17048_slvs.pdf',
+  'Analog Devices / Maxim','MAX17048','SLVS873',
+  'Battery fuel gauge; true pinout VDD/CTG/CELL/GND/ALRT/QSTRT/SCL/SDA + EP'),
+ ('datasheet_ti_tps63020_slvs916i','datasheet','pdf',
+  'shared/reference/datasheets/datasheet_ti_tps63020_slvs916i.pdf',
+  'datasheet_ti_tps63020_slvs916i.pdf',
+  'Texas Instruments','TPS63020','SLVS916I',
+  'Buck-boost; output cap sizing per SLVS916I 8.2.2.3'),
+ ('datasheet_samsung_cl21a226maqnnne_r01','datasheet','pdf',
+  'shared/reference/datasheets/datasheet_samsung_cl21a226maqnnne_r01.pdf',
+  'datasheet_samsung_cl21a226maqnnne_r01.pdf',
+  'Samsung Electro-Mechanics','CL21A226MAQNNNE','R01',
+  '22uF 25V X5R 0603 MLCC; DC-bias derating per Product Manual 2-7.1');
+
+-- ---------- datasheet <-> component links ----------
+INSERT OR IGNORE INTO datasheets(document_id, component_id, doc_version_label)
+SELECT d.id, c.id, d.version_label
+FROM documents d, components c
+WHERE d.part_number = c.mpn
+  AND d.mfr = (SELECT name FROM manufacturers WHERE id = c.manufacturer_id);
+
+-- ---------- reusable module: ESP32-S3 core power block ----------
+INSERT OR IGNORE INTO modules(module_key, name, revision, description, status, owner_role, source_path)
+VALUES ('power.esp32s3_core','ESP32-S3 Core Power Block','v0.1',
+ 'WROOM-1 supply rails: 3V3 buck-boost + bulk/decoupling per 0603 policy',
+ 'draft','electronics',NULL);
+
+INSERT OR IGNORE INTO module_ports(module_id, port_name, direction, net_type, description)
+SELECT m.id,'VIN','in','pwr','Main input (BAT or USB 5V)'
+FROM modules m WHERE m.module_key='power.esp32s3_core';
+
+INSERT OR IGNORE INTO module_ports(module_id, port_name, direction, net_type, description)
+SELECT m.id,'SYS_3V3','out','pwr','System 3.3V rail to module'
+FROM modules m WHERE m.module_key='power.esp32s3_core';
+
+INSERT OR IGNORE INTO module_ports(module_id, port_name, direction, net_type, description)
+SELECT m.id,'GND','bidir','gnd','Ground'
+FROM modules m WHERE m.module_key='power.esp32s3_core';
+
+INSERT OR IGNORE INTO module_components(module_id, component_id, refdes, quantity, role, value)
+SELECT m.id, c.id, 'C1', 1, 'bulk', '22uF'
+FROM modules m, components c
+WHERE m.module_key='power.esp32s3_core'
+  AND c.component_key='SAMSUNG-CL21A226MAQNNNE';
+
+INSERT OR IGNORE INTO module_components(module_id, component_id, refdes, quantity, role, value)
+SELECT m.id, c.id, 'C2', 1, 'decoupling', '100nF'
+FROM modules m, components c
+WHERE m.module_key='power.esp32s3_core'
+  AND c.component_key='SAMSUNG-CL10B104KB8NNNC';
+
+-- ---------- project instantiates the module ----------
+INSERT OR IGNORE INTO project_modules(project_id, module_id, instance_name, module_revision)
+SELECT p.id, m.id, 'U1', 'v0.1'
+FROM projects p, modules m
+WHERE p.project_key='esp32s3-barcode-scanner'
+  AND m.module_key='power.esp32s3_core';

@@ -1,1 +1,354 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEcmF3IG9uZSBzY2hlbWF0aWMgYmxvY2sgaW4gRWFzeUVEQSBhcyBhIHJlYWRhYmxlIHNjaGVtYXRpYyAoS2lybyAyMDI2LTEyLTExKS4KClRoZSBhZ2VudCBkZWNpZGVzIFdIRVJFIGV2ZXJ5IHBhcnQgZ29lcyBhbmQgV0hBVCBldmVyeSBwaW4gY29ubmVjdHMgdG8sIGFuZCB3cml0ZXMgdGhhdCBpbnRvIGEKbGF5b3V0IHNwZWMgKEpTT04pLiBUaGlzIHNjcmlwdCBkb2VzIHRoZSByZXN0IG9uIHRoZSBhZ2VudCdzIG9wZW4gRWFzeUVEQSBzZXNzaW9uOgogIDEuIHBsYWNlIHRoZSBwYXJ0cyAodG9vbHMvZWFzeWVkYS9wbGFjZS5qcykgYW5kIHJlYWQgdGhlIHJlYWwgcGluIHBvc2l0aW9uczsKICAyLiByb3V0ZSB0aGUgd2lyZXMgb24gYSBncmlkIChzY2hfcm91dGUucHk6IG5vIGFjY2lkZW50YWwgam9pbnMsIGNyb3NzaW5ncyBhbGxvd2VkKTsKICAzLiBkcmF3IHdpcmVzLCBwb3dlciAvIGdyb3VuZCBzeW1ib2xzLCBuZXQgbGFiZWxzLCBuby1jb25uZWN0IG1hcmtzICh0b29scy9lYXN5ZWRhL3dpcmUuanMpCiAgICAgYW5kIGNoZWNrIHRoYXQgZXZlcnkgbmV0IGxhbmRlZCBvbiBleGFjdGx5IGl0cyBvd24gcGluczsKICA0LiByZW5kZXIgYSBQTkcgb2YgdGhlIGJsb2NrIG5leHQgdG8gdGhlIHNwZWMsIGZvciB2aXN1YWwgcmV2aWV3LgoKICBweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3NjaF9kcmF3LnB5IC0tc2Vzc2lvbiA8c2Vzc2lvbklkPiAtLW5ldGxpc3QgPGRlc2lnbl9uZXRsaXN0Lmpzb24+IDxzcGVjLmpzb24+CiAgICAgIChwcm9qZWN0cy8qOiAtLW5ldGxpc3Qgb3IgYSAibmV0bGlzdCIgZmllbGQgaW4gdGhlIHNwZWMgaXMgcmVxdWlyZWQ7IGV2ZXJ5IHBpbiBvZiB0aGUgc3BlYydzIHBhcnRzCiAgICAgICBtdXN0IG1hdGNoIGl0LCBvdGhlcndpc2Ugbm90aGluZyBpcyBkcmF3biBhbmQgdGhlIG1pc21hdGNoZXMgYXJlIGxpc3RlZCkKICBweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3NjaF9kcmF3LnB5IC0tc2Vzc2lvbiA8c2Vzc2lvbklkPiAtLXBhZ2UgPHBhZ2VVdWlkPiAtLXBpbnMgQzI2NjcwMjQgQzExMTQ3IC4uLgogICAgICDihpIgZm9yIGVhY2ggTENTQyBjb2RlOiBwaW4gbnVtYmVycywgbmFtZXMgYW5kIG9mZnNldHMgZnJvbSB0aGUgcGFydCdzIHgsIHkgYXQgcm90IDAgLyA5MCAvIDE4MCAvIDI3MAogICAgICAgIGFuZCB3aGljaCB3YXkgZWFjaCBwaW4gbGVhdmVzIHRoZSBib2R5IChwbGFjZWQgZmFyIGF3YXkgb24gdGhlIHBhZ2UsIHRoZW4gZGVsZXRlZCBhZ2FpbikuCiAgICAgICAgVXNlIGl0IEJFRk9SRSB3cml0aW5nIGEgc3BlYywgaW5zdGVhZCBvZiBwbGFjaW5nIHRlc3QgcGFydHMgeW91cnNlbGYuCgpzcGVjLmpzb24gKG11c3QgYmUgdW5kZXIgcHJvamVjdHMvPHA+LzAyX3NjaGVtYXRpYy9kcmFmdHMvIG9yIHRyYWluaW5nLyk6CiAgeyAicGFnZSI6ICI8cGFnZVV1aWQ+IiwKICAgICJwYXJ0cyI6ICBbIHsicmVmIjogIlU0IiwgImNvZGUiOiAiQzQyNzYwMiIsICJ4IjogNjAwLCAieSI6IDMxMDAsICJyb3QiOiAwfSwgLi4uIF0sCiAgICAibmV0cyI6ICAgeyAiVTQtMSI6ICJWQ0MiLCAiQzgtMiI6ICJWQ0MiLCAiVTQtMiI6ICJHTkQiLCAuLi4gfSwgICBldmVyeSBjb25uZWN0ZWQgcGluCiAgICAibmMiOiAgICAgWyAiVTQtNCIgXSwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBpbnMgbGVmdCBvcGVuCiAgICAicG93ZXIiOiAgWyAiVkNDIiwgIjNWMyIgXSwgImdyb3VuZCI6IFsgIkdORCIgXSwKICAgICJleHRlcm5hbCI6IFsgIlNQSUNMSyIsIC4uLiBdIH0gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbmV0cyB0aGF0IGxlYXZlIHRoaXMgYmxvY2sKV3JpdGVzIDxzcGVjPi5yZXN1bHQuanNvbiBhbmQgPHNwZWM+LnBuZzsgcHJpbnRzIGEgSlNPTiBzdW1tYXJ5LiBFeGl0IDAgPSBkcmF3biBhbmQgY2hlY2tlZC4KR3VhcmQgcmFpbHM6IHRoZSBKYXZhU2NyaXB0IHNlbnQgdG8gRWFzeUVEQSBpcyBmaXhlZCAodG9vbHMvZWFzeWVkYS8qLmpzKTsgb25seSB0aGUgc3BlYyBkYXRhIGlzCnBhc3NlZC4gTm8gZXhwb3J0LCBubyBmaWxlIGFjY2Vzcywgbm8gbmV0d29yayBmcm9tIGluc2lkZSBFYXN5RURBLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBvcwppbXBvcnQgYmFzZTY0CmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQganNvbgppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkhFUkUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50ClJPT1QgPSBIRVJFLnBhcmVudHNbMV0KSlMgPSBST09UIC8gInRvb2xzIiAvICJlYXN5ZWRhIgpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKEhFUkUpKQpmcm9tIHNjaF9yb3V0ZSBpbXBvcnQgcm91dGUgICMgbm9xYTogRTQwMgppbXBvcnQgZWRhX2F3YWtlICAjIG5vcWE6IEU0MDIgICgyMDI2LTEyLTE1OiBzY3JlZW4gbG9jayBzdG9wcyBFYXN5RURBKQoKVElNRU9VVCA9IDIwMApSRUZfUkUgPSByZS5jb21waWxlKHIiXltBLVphLXpdW0EtWmEtejAtOV9dezAsMTV9JCIpCkNPREVfUkUgPSByZS5jb21waWxlKHIiXkNcZHsxLDl9JCIpClBJTl9SRSA9IHJlLmNvbXBpbGUociJeW0EtWmEtel1bQS1aYS16MC05X117MCwxNX0tW0EtWmEtejAtOS9fXXsxLDEyfSQiKQpORVRfUkUgPSByZS5jb21waWxlKHIiXltBLVphLXowLTlfK1wtLi8jXXsxLDQwfSQiKQpTSURfUkUgPSByZS5jb21waWxlKHIiXlswLTlhLWYtXXs4LDY0fSQiKQoKCmRlZiBvdXQob2JqLCBjb2RlPTApOgogICAgcHJpbnQoanNvbi5kdW1wcyhvYmosIGVuc3VyZV9hc2NpaT1GYWxzZSkpCiAgICBzeXMuZXhpdChjb2RlKQoKCmRlZiBmYWlsKG1zZywgKipleHRyYSk6CiAgICBvdXQoeyJvayI6IEZhbHNlLCAiZXJyb3IiOiBtc2csICoqZXh0cmF9LCAxKQoKCiMgVGhlIEVhc3lFREEgQ0xJIGZpbmRzIHRoZSBydW5uaW5nIGVkaXRvciB0aHJvdWdoIGEgc29ja2V0IGluICRUTVBESVIuIEFnZW50IHByb2ZpbGVzIHNldCB0aGVpciBvd24KIyBUTVBESVIgKGNhY2hlL3NjcmF0Y2gpLCBzbyB3aXRob3V0IHRoaXMgdGhlIENMSSBtaXNzZWQgdGhlIG93bmVyJ3MgRWFzeUVEQSAoc29ja2V0IGluIC90bXApIGFuZAojIHN0YXJ0ZWQgYSBzZWNvbmQgb25lIG9uIHRoZSBzYW1lIHVzZXJEYXRhICgyMDI2LTEyLTE0KS4gQWx3YXlzIHRhbGsgdG8gdGhlIC90bXAgaW5zdGFuY2UuCkVEQV9FTlYgPSB7Kipvcy5lbnZpcm9uLCAiVE1QRElSIjogIi90bXAifQoKCmRlZiBjbGkoYXJncyk6CiAgICBiID0gc2h1dGlsLndoaWNoKCJlYXN5ZWRhLXBybyIpCiAgICBpZiBub3QgYjoKICAgICAgICBmYWlsKCLmib7kuI3liLAgZWFzeWVkYS1wcm8iKQogICAgd2l0aCB0ZW1wZmlsZS5OYW1lZFRlbXBvcmFyeUZpbGUoIncrIiwgc3VmZml4PSIub3V0IiwgZGVsZXRlPUZhbHNlKSBhcyBmaDoKICAgICAgICBwYXRoID0gZmgubmFtZQogICAgdHJ5OgogICAgICAgIHdpdGggb3BlbihwYXRoLCAidyIpIGFzIGZoOiAgICMgYSBmaWxlLCBub3QgYSBwaXBlOiBhIHNlcnZlciBzdGFydGVkIGJ5IHRoZSBDTEkgaW5oZXJpdHMgc3Rkb3V0CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFtiLCAqYXJnc10sIHN0ZG91dD1maCwgc3RkZXJyPXN1YnByb2Nlc3MuREVWTlVMTCwgdGltZW91dD1USU1FT1VULAogICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydF9uZXdfc2Vzc2lvbj1UcnVlLCBzdGRpbj1zdWJwcm9jZXNzLkRFVk5VTEwsIGVudj1FREFfRU5WKQogICAgICAgIHRleHQgPSBQYXRoKHBhdGgpLnJlYWRfdGV4dChlcnJvcnM9InJlcGxhY2UiKQogICAgZXhjZXB0IHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQ6CiAgICAgICAgZmFpbChmIkVhc3lFREEg6YC+5pmC77yae2FyZ3NbMF19IikKICAgIGZpbmFsbHk6CiAgICAgICAgUGF0aChwYXRoKS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQogICAgZm9yIGxpbmUgaW4gcmV2ZXJzZWQodGV4dC5zcGxpdGxpbmVzKCkpOgogICAgICAgIGlmIGxpbmUuc3RyaXAoKS5zdGFydHN3aXRoKCJ7Iik6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHJldHVybiBqc29uLmxvYWRzKGxpbmUpCiAgICAgICAgICAgIGV4Y2VwdCBqc29uLkpTT05EZWNvZGVFcnJvcjoKICAgICAgICAgICAgICAgIHBhc3MKICAgIGZhaWwoZiJFYXN5RURBIOaykuacieWbnuWCsyBKU09O77yae2FyZ3NbMF19IikKCgpQSU5HX0pTID0gInJldHVybiB7cGluZzogMX07IgoKCmRlZiBwcmVmbGlnaHQoc2lkKToKICAgICIiIjIwMjYtMTItMTUgKFJlZG1pbmUgIzE1NSk6IGZhaWwgaW4gc2Vjb25kcywgbm90IGFmdGVyIGEgMTgwIHMgdGltZW91dCwgd2hlbiBFYXN5RURBIGNhbm5vdCB3b3JrLiIiIgogICAgZXJyID0gZWRhX2F3YWtlLmhvbGQoKQogICAgaWYgZXJyOgogICAgICAgIGZhaWwoZXJyKQogICAgd2l0aCB0ZW1wZmlsZS5OYW1lZFRlbXBvcmFyeUZpbGUoInciLCBzdWZmaXg9Ii5qcyIsIGRlbGV0ZT1GYWxzZSkgYXMgZmg6CiAgICAgICAgZmgud3JpdGUoUElOR19KUykKICAgICAgICBwaW5nID0gZmgubmFtZQogICAgdHJ5OgogICAgICAgIGIgPSBzaHV0aWwud2hpY2goImVhc3llZGEtcHJvIikKICAgICAgICB3aXRoIHRlbXBmaWxlLk5hbWVkVGVtcG9yYXJ5RmlsZSgidysiLCBzdWZmaXg9Ii5vdXQiLCBkZWxldGU9RmFsc2UpIGFzIGZvOgogICAgICAgICAgICBvdXQgPSBmby5uYW1lCiAgICAgICAgdHJ5OgogICAgICAgICAgICB3aXRoIG9wZW4ob3V0LCAidyIpIGFzIGZvOgogICAgICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oW2IsICJpbnZva2UiLCAiLS1zZXNzaW9uIiwgc2lkLCAiLS10aW1lb3V0IiwgIjE1MDAwIiwgIi0tY29kZS1maWxlIiwgcGluZywgIi0tYXJncyIsICJ7fSJdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3Rkb3V0PWZvLCBzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMLCB0aW1lb3V0PTQwLCBzdGFydF9uZXdfc2Vzc2lvbj1UcnVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RkaW49c3VicHJvY2Vzcy5ERVZOVUxMLCBlbnY9RURBX0VOVikKICAgICAgICAgICAgdGV4dCA9IFBhdGgob3V0KS5yZWFkX3RleHQoZXJyb3JzPSJyZXBsYWNlIikKICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICAgICAgdGV4dCA9ICIiCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgUGF0aChvdXQpLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICBmaW5hbGx5OgogICAgICAgIFBhdGgocGluZykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgIGogPSBOb25lCiAgICBmb3IgbGluZSBpbiByZXZlcnNlZCh0ZXh0LnNwbGl0bGluZXMoKSk6CiAgICAgICAgaWYgbGluZS5zdGFydHN3aXRoKCJ7Iik6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGogPSBqc29uLmxvYWRzKGxpbmUpCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICBpZiBub3QgaiBvciBub3Qgai5nZXQoIm9rIik6CiAgICAgICAgY29kZSA9ICgoaiBvciB7fSkuZ2V0KCJlcnJvciIpIG9yIHt9KS5nZXQoImNvZGUiLCAi5rKS5pyJ5Zue5oeJIikKICAgICAgICBmYWlsKGYiRWFzeUVEQSDlnKggMTUg56eS5YWn5rKS5pyJ5Zue5oeJ77yIe2NvZGV977yJ77yM5YWI5YGc5LiL5Zue5aCx6ICB6ZeG77ya5Y+v6IO96J6i5bmV5bey6Y6W5a6a44CB6KaW56qX6KKr5pyA5bCP5YyW5oiWIHNlc3Npb24g5bey5aSx5pWI77ybIgogICAgICAgICAgICAgIuS4jeimgemHjeippuOAgeS4jeimgemHjemWiyBFYXN5RURB44CCIiwgZGV0YWlsPShqIG9yIHt9KS5nZXQoImVycm9yIikpCgoKZGVmIGludm9rZShzaWQsIGpzLCBhcmdzKToKICAgIGEgPSBqc29uLmR1bXBzKGFyZ3MsIGVuc3VyZV9hc2NpaT1GYWxzZSkKICAgIGlmIGxlbihhKSA+IDEyMF8wMDA6CiAgICAgICAgZmFpbCgi6YCZ5YCL5Y2A5aGK5aSq5aSn77yM6KuL5ouG5oiQ6LyD5bCP55qE5Y2A5aGK77yIYXJncyDotoXpgY4gMTIwIEtC77yJIikKICAgIHIgPSBjbGkoWyJpbnZva2UiLCAiLS1zZXNzaW9uIiwgc2lkLCAiLS10aW1lb3V0Iiwgc3RyKChUSU1FT1VUIC0gMjApICogMTAwMCksICItLWNvZGUtZmlsZSIsIHN0cihKUyAvIGpzKSwgIi0tYXJncyIsIGFdKQogICAgaWYgbm90IHIuZ2V0KCJvayIpOgogICAgICAgIGZhaWwoZiJ7anN9IOWkseaVlyIsIGRldGFpbD1yLmdldCgiZXJyb3IiKSkKICAgIHJldHVybiByWyJ2YWx1ZSJdCgoKZGVmIGluX2FsbG93ZWQocDogUGF0aCkgLT4gYm9vbDoKICAgIGFsbG93ZWQgPSBbUk9PVCAvICJ0cmFpbmluZyJdICsgW2QgLyAiMDJfc2NoZW1hdGljIiAvICJkcmFmdHMiIGZvciBkIGluIChST09UIC8gInByb2plY3RzIikuZ2xvYigiKiIpIGlmIGQuaXNfZGlyKCldCiAgICByZXR1cm4gYW55KHN0cihwKS5zdGFydHN3aXRoKHN0cihhLnJlc29sdmUoKSkgKyAiLyIpIGZvciBhIGluIGFsbG93ZWQpCgoKZGVmIGxvYWRfbmV0bGlzdChwYXRoOiBQYXRoKToKICAgICIiIkRlc2lnbiBuZXRsaXN0OiB7InBpbnMiOiB7IlU0LTEiOiAiVkNDIiwgLi4ufSwgIm5jIjogWy4uLl19IG9yIHsibmV0cyI6IHsiVkNDIjogWyJVNC0xIiwgLi4uXX0sICJuYyI6IFsuLi5dfS4iIiIKICAgIHAgPSBwYXRoLnJlc29sdmUoKQogICAgaWYgbm90IGluX2FsbG93ZWQocCk6CiAgICAgICAgZmFpbCgi6Kit6KiI57ay6KGo5b+F6aCI5pS+5ZyoIHByb2plY3RzLzzlsIjmoYg+LzAyX3NjaGVtYXRpYy9kcmFmdHMv77yI5oiWIHRyYWluaW5nL++8ieW6leS4iyIpCiAgICB0cnk6CiAgICAgICAgZCA9IGpzb24ubG9hZHMocC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgZmFpbChmIuioreioiOe2suihqOS4jeaYr+WQiOazleeahCBKU09O77yae2V9IikKICAgIHBpbnMgPSBkaWN0KGQuZ2V0KCJwaW5zIikgb3Ige30pCiAgICBmb3IgbmV0LCBtZW1iZXJzIGluIChkLmdldCgibmV0cyIpIG9yIHt9KS5pdGVtcygpOgogICAgICAgIGZvciBrIGluIG1lbWJlcnM6CiAgICAgICAgICAgIGlmIGsgaW4gcGlucyBhbmQgcGluc1trXSAhPSBuZXQ6CiAgICAgICAgICAgICAgICBmYWlsKGYi6Kit6KiI57ay6KGo6Ieq55u455+b55u+77yae2t9IOWQjOaZguWcqCB7cGluc1trXX0g6IiHIHtuZXR9IikKICAgICAgICAgICAgcGluc1trXSA9IG5ldAogICAgaWYgbm90IHBpbnM6CiAgICAgICAgZmFpbCgi6Kit6KiI57ay6KGo5piv56m655qE77yI6KaB5pyJIHBpbnMg5oiWIG5ldHPvvIkiKQogICAgZm9yIGssIHYgaW4gcGlucy5pdGVtcygpOgogICAgICAgIGlmIG5vdCBQSU5fUkUubWF0Y2goaykgb3Igbm90IGlzaW5zdGFuY2Uodiwgc3RyKSBvciBub3QgTkVUX1JFLm1hdGNoKHYpOgogICAgICAgICAgICBmYWlsKGYi6Kit6KiI57ay6KGo55qE6aCF55uu5LiN5ZCI5rOV77yae2shcn06IHt2IXJ9IikKICAgIHJldHVybiBwLCBwaW5zLCBzZXQoZC5nZXQoIm5jIikgb3IgW10pCgoKZGVmIGNvbXBhcmVfdG9fbmV0bGlzdChzcGVjLCBkZXNpZ25fcGlucywgZGVzaWduX25jKToKICAgICIiIkV2ZXJ5IHBpbiBvZiBldmVyeSBwYXJ0IGluIHRoaXMgc3BlYyBtdXN0IG1hdGNoIHRoZSBkZXNpZ24gbmV0bGlzdCwgYmVmb3JlIGFueXRoaW5nIGlzIGRyYXduLiIiIgogICAgcmVmcyA9IHtxWyJyZWYiXSBmb3IgcSBpbiBzcGVjWyJwYXJ0cyJdfQogICAgd2FudCA9IHtrOiB2IGZvciBrLCB2IGluIGRlc2lnbl9waW5zLml0ZW1zKCkgaWYgay5yc3BsaXQoIi0iLCAxKVswXSBpbiByZWZzfQogICAgd2FudF9uYyA9IHtrIGZvciBrIGluIGRlc2lnbl9uYyBpZiBrLnJzcGxpdCgiLSIsIDEpWzBdIGluIHJlZnN9CiAgICBnb3QsIGdvdF9uYyA9IHNwZWNbIm5ldHMiXSwgc2V0KHNwZWMuZ2V0KCJuYyIsIFtdKSkKICAgIGJhZCA9IFtdCiAgICBmb3IgaywgdiBpbiBzb3J0ZWQoZ290Lml0ZW1zKCkpOgogICAgICAgIGlmIGsgaW4gd2FudCBhbmQgd2FudFtrXSAhPSB2OiBiYWQuYXBwZW5kKGYie2t977yac3BlYyDlr6sge3Z977yM6Kit6KiI57ay6KGo5pivIHt3YW50W2tdfSIpCiAgICAgICAgZWxpZiBrIG5vdCBpbiB3YW50IGFuZCBrIGluIHdhbnRfbmM6IGJhZC5hcHBlbmQoZiJ7a33vvJpzcGVjIOaOpeWIsCB7dn3vvIzoqK3oqIjntrLooajmmK/kuI3mjqXvvIhuY++8iSIpCiAgICAgICAgZWxpZiBrIG5vdCBpbiB3YW50OiBiYWQuYXBwZW5kKGYie2t977ya6Kit6KiI57ay6KGo5rKS5pyJ6YCZ5pSv6IWzIikKICAgIGZvciBrLCB2IGluIHNvcnRlZCh3YW50Lml0ZW1zKCkpOgogICAgICAgIGlmIGsgbm90IGluIGdvdDogYmFkLmFwcGVuZChmIntrfe+8muioreioiOe2suihqOaOpSB7dn3vvIxzcGVjIOa8j+S6hiIgKyAoIu+8iHNwZWMg5pS+5oiQIG5j77yJIiBpZiBrIGluIGdvdF9uYyBlbHNlICIiKSkKICAgIGZvciBrIGluIHNvcnRlZCh3YW50X25jIC0gZ290X25jKToKICAgICAgICBpZiBrIG5vdCBpbiBnb3Q6IGJhZC5hcHBlbmQoZiJ7a33vvJroqK3oqIjntrLooajmmK8gbmPvvIxzcGVjIOaykuacieaUvumAsiBuYyIpCiAgICAjIHR3by1waW4gcGFydHMgd2hvc2UgbmV0cyBhcmUgc3dhcHBlZDogdGhlIHVzdWFsIGNhdXNlIGlzIGZpeGluZyB0aGUgZGlyZWN0aW9uIGJ5IHN3YXBwaW5nCiAgICBoaW50cyA9IFtdCiAgICBmb3IgcSBpbiBzcGVjWyJwYXJ0cyJdOgogICAgICAgIHIgPSBxWyJyZWYiXQogICAgICAgIGEsIGIgPSBmIntyfS0xIiwgZiJ7cn0tMiIKICAgICAgICBpZiBhIGluIHdhbnQgYW5kIGIgaW4gd2FudCBhbmQgZ290LmdldChhKSA9PSB3YW50W2JdIGFuZCBnb3QuZ2V0KGIpID09IHdhbnRbYV0gYW5kIHdhbnRbYV0gIT0gd2FudFtiXToKICAgICAgICAgICAgaGludHMuYXBwZW5kKGYie3J9IOeahCAx44CBMiDohbPntrLot6/lsI3oqr/kuobvvJropoHmlLnmlrnlkJHoq4vmlLkgcm9077yI55SoIC0tcGlucyDmn6XlkITop5Lluqblk6rmlK/ohbPmnJ3kuIrvvInvvIzkuI3opoHlsI3oqr/ntrLot68iKQogICAgcmV0dXJuIGJhZCwgaGludHMKCgpkZWYgY2hlY2tfc3BlYyhzcGVjX3BhdGg6IFBhdGgpOgogICAgcCA9IHNwZWNfcGF0aC5yZXNvbHZlKCkKICAgIGFsbG93ZWQgPSBbUk9PVCAvICJ0cmFpbmluZyJdICsgW2QgLyAiMDJfc2NoZW1hdGljIiAvICJkcmFmdHMiIGZvciBkIGluIChST09UIC8gInByb2plY3RzIikuZ2xvYigiKiIpIGlmIGQuaXNfZGlyKCldCiAgICBpZiBub3QgYW55KHN0cihwKS5zdGFydHN3aXRoKHN0cihhLnJlc29sdmUoKSkgKyAiLyIpIGZvciBhIGluIGFsbG93ZWQpOgogICAgICAgIGZhaWwoInNwZWMg5b+F6aCI5pS+5ZyoIHByb2plY3RzLzzlsIjmoYg+LzAyX3NjaGVtYXRpYy9kcmFmdHMv77yI5oiWIHRyYWluaW5nL++8ieW6leS4iyIpCiAgICB0cnk6CiAgICAgICAgcyA9IGpzb24ubG9hZHMocC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgZmFpbChmInNwZWMg5LiN5piv5ZCI5rOV55qEIEpTT07vvJp7ZX0iKQogICAgaWYgbm90IGlzaW5zdGFuY2Uocy5nZXQoInBhZ2UiKSwgc3RyKSBvciBub3QgcmUubWF0Y2gociJeWzAtOWEtZl17OCw0MH0kIiwgc1sicGFnZSJdKToKICAgICAgICBmYWlsKCJzcGVjLnBhZ2Ug6KaB5piv5Y6f55CG5ZyW6aCB55qEIHBhZ2VVdWlkIikKICAgIHBhcnRzID0gcy5nZXQoInBhcnRzIikKICAgIGlmIG5vdCBpc2luc3RhbmNlKHBhcnRzLCBsaXN0KSBvciBub3QgMSA8PSBsZW4ocGFydHMpIDw9IDYwOgogICAgICAgIGZhaWwoInNwZWMucGFydHMg6KaB5pyJIDHigJM2MCDlgIvlhYPku7bvvIjlpKfljYDloYroq4vmi4bplovvvIkiKQogICAgcmVmcyA9IHNldCgpCiAgICBmb3IgcSBpbiBwYXJ0czoKICAgICAgICBpZiBub3QgUkVGX1JFLm1hdGNoKHN0cihxLmdldCgicmVmIiwgIiIpKSkgb3IgcVsicmVmIl0gaW4gcmVmczogZmFpbChmIuS9jeiZn+S4jeWQiOazleaIlumHjeikh++8mntxLmdldCgncmVmJyl9IikKICAgICAgICBpZiBub3QgQ09ERV9SRS5tYXRjaChzdHIocS5nZXQoImNvZGUiLCAiIikpKTogZmFpbChmIntxWydyZWYnXX0g55qE5paZ6Jmf6KaB5pivIExDU0MgQyDnt6jomZ/vvJp7cS5nZXQoJ2NvZGUnKX0iKQogICAgICAgIGZvciBrIGluICgieCIsICJ5Iik6CiAgICAgICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHEuZ2V0KGspLCAoaW50LCBmbG9hdCkpIG9yIHFba10gJSA1OiBmYWlsKGYie3FbJ3JlZiddfS57a30g6KaB5pivIDUg55qE5YCN5pW455qE5pW45a2X77yI5LiN6KaB55So5a2X5Liy77yJIikKICAgICAgICBpZiBxLmdldCgicm90IiwgMCkgbm90IGluICgwLCA5MCwgMTgwLCAyNzApOiBmYWlsKGYie3FbJ3JlZiddfS5yb3Qg5Y+q6IO95pivIDAgLyA5MCAvIDE4MCAvIDI3MCIpCiAgICAgICAgcS5zZXRkZWZhdWx0KCJyb3QiLCAwKQogICAgICAgIHJlZnMuYWRkKHFbInJlZiJdKQogICAgbmV0cyA9IHMuZ2V0KCJuZXRzIikgb3Ige30KICAgIGlmIG5vdCBpc2luc3RhbmNlKG5ldHMsIGRpY3QpIG9yIG5vdCBuZXRzOiBmYWlsKCJzcGVjLm5ldHMg5LiN6IO95piv56m655qEIikKICAgIGZvciBrLCB2IGluIG5ldHMuaXRlbXMoKToKICAgICAgICBpZiBub3QgUElOX1JFLm1hdGNoKGspIG9yIGsucnNwbGl0KCItIiwgMSlbMF0gbm90IGluIHJlZnM6IGZhaWwoZiJuZXRzIOeahOmNteimgeaYr+acrOWNgOWhiueahOOAjOS9jeiZny3ohbPomZ/jgI3vvJp7a30iKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHYsIHN0cikgb3Igbm90IE5FVF9SRS5tYXRjaCh2KTogZmFpbChmIntrfSDnmoTntrLot6/lkI3nqLHkuI3lkIjms5XvvJp7diFyfSIpCiAgICBmb3IgayBpbiBzLmdldCgibmMiLCBbXSk6CiAgICAgICAgaWYgay5yc3BsaXQoIi0iLCAxKVswXSBub3QgaW4gcmVmcyBvciBrIGluIG5ldHM6IGZhaWwoZiJuYyDnmoQge2t9IOS4jeaYr+acrOWNgOWhiueahOepuuiFsyIpCiAgICBmb3Iga2V5IGluICgicG93ZXIiLCAiZ3JvdW5kIiwgImV4dGVybmFsIik6CiAgICAgICAgcy5zZXRkZWZhdWx0KGtleSwgW10pCiAgICAgICAgaWYgbm90IGFsbChpc2luc3RhbmNlKHYsIHN0cikgYW5kIE5FVF9SRS5tYXRjaCh2KSBmb3IgdiBpbiBzW2tleV0pOiBmYWlsKGYic3BlYy57a2V5fSDopoHmmK/ntrLot6/lkI3nqLHmuIXllq4iKQogICAgcmV0dXJuIHAsIHMKCgpkZWYgcGluc19tb2RlKHNpZCwgcGFnZSwgY29kZXMpOgogICAgIiIiUGluIGdlb21ldHJ5IG9mIHBhcnRzLCBtZWFzdXJlZCBieSBwbGFjaW5nIHRoZW0gZmFyIGZyb20gdGhlIGRyYXdpbmcgYW5kIGRlbGV0aW5nIHRoZW0uIiIiCiAgICBmcm9tIHNjaF9yb3V0ZSBpbXBvcnQgcGluX2RpcnMKICAgIGlmIG5vdCByZS5tYXRjaChyIl5bMC05YS1mXXs4LDQwfSQiLCBwYWdlIG9yICIiKToKICAgICAgICBmYWlsKCItLXBpbnMg6ZyA6KaBIC0tcGFnZSA8cGFnZVV1aWQ+IikKICAgIGNvZGVzID0gbGlzdChkaWN0LmZyb21rZXlzKGNvZGVzKSkKICAgIGlmIG5vdCBjb2RlcyBvciBsZW4oY29kZXMpID4gOCBvciBub3QgYWxsKENPREVfUkUubWF0Y2goYykgZm9yIGMgaW4gY29kZXMpOgogICAgICAgIGZhaWwoIi0tcGlucyDlvozpnaLntaYgMeKAkzgg5YCLIExDU0MgQyDnt6jomZ/vvIgyMDI2LTEyLTE1IOi1t+S4gOasoeacgOWkmiA4IOWAi++8iSIpCiAgICBYMCwgWTAgPSA1MDAwMCwgNTAwMDAgICAgICAgICAgICAjIGZhciBvdXRzaWRlIGFueSBkcmF3aW5nCiAgICBwYXJ0cyA9IFtdCiAgICBmb3IgaSwgYyBpbiBlbnVtZXJhdGUoY29kZXMpOgogICAgICAgIGZvciBqLCByb3QgaW4gZW51bWVyYXRlKCgwLCA5MCwgMTgwLCAyNzApKToKICAgICAgICAgICAgcGFydHMuYXBwZW5kKHsicmVmIjogZiJaWlB7aX1Se3JvdH0iLCAiY29kZSI6IGMsICJ4IjogWDAgKyBqICogNjAwLCAieSI6IFkwIC0gaSAqIDYwMCwgInJvdCI6IHJvdH0pCiAgICB0cnk6ICAjIHRoZSBwbGFjZW1lbnQgaXRzZWxmIGlzIGluc2lkZSB0aGUgdHJ5OiBhIHBhcnQgbWlzc2luZyBmcm9tIHRoZSBsaWJyYXJ5IHVzZWQgdG8gbGVhdmUgWlpQKiBwcm9iZSBwYXJ0cyBvbiB0aGUgcGFnZSAoMjAyNi0xMi0xNSkKICAgICAgICBwbGFjZWQgPSBpbnZva2Uoc2lkLCAicGxhY2UuanMiLCB7InBhZ2UiOiBwYWdlLCAicGFydHMiOiBwYXJ0c30pCiAgICAgICAgcmVzdWx0ID0ge30KICAgICAgICBmb3IgaSwgYyBpbiBlbnVtZXJhdGUoY29kZXMpOgogICAgICAgICAgICBwZXIgPSB7fQogICAgICAgICAgICBmb3Igaiwgcm90IGluIGVudW1lcmF0ZSgoMCwgOTAsIDE4MCwgMjcwKSk6CiAgICAgICAgICAgICAgICByZWYgPSBmIlpaUHtpfVJ7cm90fSIKICAgICAgICAgICAgICAgIGF4LCBheSA9IFgwICsgaiAqIDYwMCwgWTAgLSBpICogNjAwCiAgICAgICAgICAgICAgICBwdHMgPSB7cVsibnVtIl06IChxWyJ4Il0sIHFbInkiXSkgZm9yIHEgaW4gcGxhY2VkWyJwaW5zIl1bcmVmXX0KICAgICAgICAgICAgICAgIGRpcnMgPSBwaW5fZGlycyhwdHMsIGF4LCBheSkKICAgICAgICAgICAgICAgIGRpcnMudXBkYXRlKHtxWyJudW0iXTogcVsic2lkZSJdIGZvciBxIGluIHBsYWNlZFsicGlucyJdW3JlZl0gaWYgcS5nZXQoInNpZGUiKX0pCiAgICAgICAgICAgICAgICBuYW1lcyA9IHtxWyJudW0iXTogcVsibmFtZSJdIGZvciBxIGluIHBsYWNlZFsicGlucyJdW3JlZl19CiAgICAgICAgICAgICAgICBwZXJbc3RyKHJvdCldID0gW3sicGluIjogbiwgIm5hbWUiOiBuYW1lc1tuXSwgImR4Ijogcm91bmQoeCAtIGF4KSwgImR5Ijogcm91bmQoeSAtIGF5KSwgImxlYXZlcyI6IGRpcnNbbl19CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBuLCAoeCwgeSkgaW4gcHRzLml0ZW1zKCldCiAgICAgICAgICAgIHJlc3VsdFtjXSA9IHBlcgogICAgZmluYWxseToKICAgICAgICBpbnZva2Uoc2lkLCAiY2xlYXJfcmVnaW9uLmpzIiwgeyJwYWdlIjogcGFnZSwgIngxIjogWDAgLSA0MDAsICJ5MSI6IFkwIC0gbGVuKGNvZGVzKSAqIDYwMCwgIngyIjogWDAgKyA0ICogNjAwLCAieTIiOiBZMCArIDQwMH0pCiAgICBvdXQoeyJvayI6IFRydWUsICJub3RlIjogImR4IC8gZHkgPSBwaW4gb2Zmc2V0IGZyb20gdGhlIHBhcnQncyB4LCB5IChTQ0ggdW5pdHMsIHkgdXApOyBsZWF2ZXMgPSBzaWRlIHRoZSBwaW4gZXhpdHM7ICIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAidHdvLXBpbiBwYXJ0czogcGljayB0aGUgcm90IHdob3NlIHBvd2VyIC8gc2lnbmFsIHBpbiBsZWF2ZXMgJ3VwJyBhbmQgZ3JvdW5kIHBpbiAnZG93biciLAogICAgICAgICAicGFydHMiOiByZXN1bHR9KQoKCmRlZiBtYWluKCk6CiAgICBhcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1zZXNzaW9uIiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1wYWdlIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1waW5zIiwgbmFyZ3M9IisiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW5ldGxpc3QiLCBoZWxwPSJkZXNpZ24gbmV0bGlzdCBKU09OIChyZXF1aXJlZCBmb3IgcHJvamVjdHMvKikiKQogICAgYXAuYWRkX2FyZ3VtZW50KCJzcGVjIiwgbmFyZ3M9Ij8iKQogICAgYSA9IGFwLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IFNJRF9SRS5tYXRjaChhLnNlc3Npb24pOgogICAgICAgIGZhaWwoIi0tc2Vzc2lvbiDopoHmmK8gRWFzeUVEQSBvcGVuIOWbnuWCs+eahCBzZXNzaW9uSWQiKQogICAgcHJlZmxpZ2h0KGEuc2Vzc2lvbikKICAgIGlmIGEucGluczoKICAgICAgICBwaW5zX21vZGUoYS5zZXNzaW9uLCBhLnBhZ2UsIGEucGlucykKICAgIGlmIG5vdCBhLnNwZWM6CiAgICAgICAgZmFpbCgi6KaB57WmIHNwZWMg5qqU77yM5oiW55SoIC0tcGFnZSA8cGFnZVV1aWQ+IC0tcGlucyA8Q+e3qOiZny4uLj4g5p+l6IWz5L2NIikKICAgIHNwZWNfcGF0aCwgc3BlYyA9IGNoZWNrX3NwZWMoUGF0aChhLnNwZWMpKQogICAgIyAyMDI2LTEyLTEyOiB0aGUgc3BlYyBtdXN0IGFncmVlIHdpdGggdGhlIGRlc2lnbiBuZXRsaXN0IGJlZm9yZSBhbnl0aGluZyBpcyBkcmF3bgogICAgIyAoMTItMTE6IHJkIHN3YXBwZWQgQzMxIC8gQzMyIG5ldHMgdG8gZ2V0ICJwb3dlciB1cCIgYW5kIHNjaF9kcmF3IG9ubHkgY2hlY2tlZCB0aGUgc3BlYyBpdHNlbGYpCiAgICBuZXRsaXN0X2luZm8gPSBOb25lCiAgICBpZiBhLm5ldGxpc3Q6CiAgICAgICAgbmwgPSBQYXRoKGEubmV0bGlzdCkucmVzb2x2ZSgpICAgICAgICAgICAgICAgICAgICAgICAjIGNvbW1hbmQgbGluZTogcmVsYXRpdmUgdG8gdGhlIHdvcmtpbmcgZGlyCiAgICBlbGlmIHNwZWMuZ2V0KCJuZXRsaXN0Iik6CiAgICAgICAgcSA9IFBhdGgoc3BlY1sibmV0bGlzdCJdKTsgbmwgPSBxIGlmIHEuaXNfYWJzb2x1dGUoKSBlbHNlIHNwZWNfcGF0aC5wYXJlbnQgLyBxICAgIyBpbiB0aGUgc3BlYzogcmVsYXRpdmUgdG8gaXQKICAgIGVsc2U6CiAgICAgICAgbmwgPSBOb25lCiAgICBpZiBubDoKICAgICAgICBubF9wYXRoLCBkX3BpbnMsIGRfbmMgPSBsb2FkX25ldGxpc3QobmwpCiAgICAgICAgYmFkLCBoaW50cyA9IGNvbXBhcmVfdG9fbmV0bGlzdChzcGVjLCBkX3BpbnMsIGRfbmMpCiAgICAgICAgaWYgYmFkOgogICAgICAgICAgICBmYWlsKCJzcGVjIOWSjOioreioiOe2suihqOS4jeS4gOiHtO+8jOaykuacieeVq+S7u+S9leadseilv++8muWFiOaUuSBzcGVj77yI5oiW56K66KqN6Kit6KiI57ay6KGo77yJIiwgbWlzbWF0Y2hlcz1iYWQsIGhpbnRzPWhpbnRzLAogICAgICAgICAgICAgICAgIG5ldGxpc3Q9c3RyKG5sX3BhdGgpKQogICAgICAgIG5ldGxpc3RfaW5mbyA9IHN0cihubF9wYXRoKQogICAgZWxpZiBzdHIoc3BlY19wYXRoKS5zdGFydHN3aXRoKHN0cigoUk9PVCAvICJwcm9qZWN0cyIpLnJlc29sdmUoKSkgKyAiLyIpOgogICAgICAgIGZhaWwoInByb2plY3RzLyDlupXkuIvnmoQgc3BlYyDlv4XpoIjlsI3nhafoqK3oqIjntrLooajvvJrliqAgLS1uZXRsaXN0IDzoqK3oqIjntrLooaguanNvbj7vvIzmiJblnKggc3BlYyDlr6sgXCJuZXRsaXN0XCI6IFwiPOi3r+W+kT5cIiIpCiAgICBwbGFjZWQgPSBpbnZva2UoYS5zZXNzaW9uLCAicGxhY2UuanMiLCB7InBhZ2UiOiBzcGVjWyJwYWdlIl0sICJwYXJ0cyI6IHNwZWNbInBhcnRzIl19KQogICAgcGlucyA9IHBsYWNlZFsicGlucyJdCiAgICBtaXNzaW5nID0gW2sgZm9yIGsgaW4gbGlzdChzcGVjWyJuZXRzIl0pICsgc3BlY1sibmMiXQogICAgICAgICAgICAgICBpZiBub3QgYW55KHFbIm51bSJdID09IGsucnNwbGl0KCItIiwgMSlbMV0gZm9yIHEgaW4gcGlucy5nZXQoay5yc3BsaXQoIi0iLCAxKVswXSwgW10pKV0KICAgIGlmIG1pc3Npbmc6CiAgICAgICAgZmFpbCgi6YCZ5Lqb6IWz6Jmf5ZyoIEVhc3lFREEg55qE56ym6Jmf5LiK5om+5LiN5Yiw77yI5YWD5Lu25bey5pS+5LiK77yM6KuL55SoIGNsZWFyX3JlZ2lvbiDmuIXmjonpgJnlgIvljYDloYrlho3kv67mraMgc3BlY++8iSIsCiAgICAgICAgICAgICBtaXNzaW5nPW1pc3NpbmcsIHBpbnM9e3I6IFtmIntxWydudW0nXX06e3FbJ25hbWUnXX0iIGZvciBxIGluIHZdIGZvciByLCB2IGluIHBpbnMuaXRlbXMoKX0pCiAgICB1bmxpc3RlZCA9IFtmIntyfS17cVsnbnVtJ119IiBmb3IgciwgdiBpbiBwaW5zLml0ZW1zKCkgZm9yIHEgaW4gdgogICAgICAgICAgICAgICAgaWYgZiJ7cn0te3FbJ251bSddfSIgbm90IGluIHNwZWNbIm5ldHMiXSBhbmQgZiJ7cn0te3FbJ251bSddfSIgbm90IGluIHNwZWNbIm5jIl1dCiAgICB0cnk6CiAgICAgICAgcGxhbiA9IHJvdXRlKHNwZWMsIHBpbnMsIHtrOiB0dXBsZSh2KSBmb3IgaywgdiBpbiBwbGFjZWRbImFuY2hvcnMiXS5pdGVtcygpfSkKICAgIGV4Y2VwdCBSdW50aW1lRXJyb3IgYXMgZToKICAgICAgICBmYWlsKGYi57me57ea5aSx5pWX77yae2V977yI5YWD5Lu25bey5pS+5LiK77yM6KuLIGNsZWFyX3JlZ2lvbiDlvozmiorlhYPku7bmi4nplovlho3oqabvvIkiKQogICAgcmVzID0gaW52b2tlKGEuc2Vzc2lvbiwgIndpcmUuanMiLCB7InBhZ2UiOiBzcGVjWyJwYWdlIl0sICJyZWZzIjogc29ydGVkKHBpbnMpLCAid2lyZXMiOiBwbGFuWyJ3aXJlcyJdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImZsYWdzIjogcGxhblsiZmxhZ3MiXSwgImxhYmVscyI6IHBsYW5bImxhYmVscyJdLCAibmMiOiBwbGFuWyJuYyJdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImdyb3VwcyI6IHBsYW5bImdyb3VwcyJdfSkKICAgIHgwLCB4MSwgeTAsIHkxID0gcGxhblsiYm94Il0KICAgIHJlZ2lvbiA9IFt4MCArIDkwLCB5MCArIDkwLCB4MSAtIDkwLCB5MSAtIDkwXQogICAgcG5nID0gc3BlY19wYXRoLndpdGhfc3VmZml4KCIucG5nIikKICAgIHRyeToKICAgICAgICBzbmFwID0gaW52b2tlKGEuc2Vzc2lvbiwgInNuYXAuanMiLCB7InBhZ2UiOiBzcGVjWyJwYWdlIl0sICJyZWdpb24iOiByZWdpb259KQogICAgICAgIHBuZy53cml0ZV9ieXRlcyhiYXNlNjQuYjY0ZGVjb2RlKHNuYXBbImI2NCJdKSkKICAgIGV4Y2VwdCBTeXN0ZW1FeGl0OgogICAgICAgIHBuZyA9IE5vbmUKICAgIHN1bW1hcnkgPSB7Im9rIjogbm90IHJlc1sicHJvYmxlbXMiXSwgIm5ldGxpc3QiOiBuZXRsaXN0X2luZm8sICJwZXJzaXN0IjogcmVzLmdldCgicGVyc2lzdCIpLCAiY29uc2lzdGVudCI6IHJlcy5nZXQoImNvbnNpc3RlbnQiKSwgInBhcnRzIjogc29ydGVkKHBpbnMpLCAibmV0cyI6IGxlbihwbGFuWyJncm91cHMiXSksCiAgICAgICAgICAgICAgICJ3aXJlcyI6IGxlbihwbGFuWyJ3aXJlcyJdKSwgInBvd2VyX3N5bWJvbHMiOiBzdW0oZlsia2luZCJdID09ICJQb3dlciIgZm9yIGYgaW4gcGxhblsiZmxhZ3MiXSksCiAgICAgICAgICAgICAgICJncm91bmRfc3ltYm9scyI6IHN1bShmWyJraW5kIl0gPT0gIkdyb3VuZCIgZm9yIGYgaW4gcGxhblsiZmxhZ3MiXSksICJsYWJlbHMiOiBsZW4ocGxhblsibGFiZWxzIl0pLAogICAgICAgICAgICAgICAibGFiZWxfZmFsbGJhY2siOiBwbGFuWyJmYWxsYmFjayJdLCAicHJvYmxlbXMiOiByZXNbInByb2JsZW1zIl0sCiAgICAgICAgICAgICAgICJwaW5zX25vdF9pbl9zcGVjIjogdW5saXN0ZWQsICJyZWdpb24iOiByZWdpb24sICJwbmciOiBzdHIocG5nKSBpZiBwbmcgZWxzZSBOb25lLAogICAgICAgICAgICAgICAjIDIwMjYtMTItMTUgKFJlZG1pbmUgIzE1NSk6IGZvciB0aGUgYWdlbnQncyBzZWxmLWNoZWNrIC0gd2hhdCB3YXMgcGxhY2VkLCBhbmQgd2hlcmUgZXZlcnkKICAgICAgICAgICAgICAgIyBwb2xhcmlzZWQgcGluIChBL0ssICsvLSwgQi9DL0UsIEcvRC9TKSBpcyBjb25uZWN0ZWQKICAgICAgICAgICAgICAgImJvbSI6IHBsYWNlZC5nZXQoImJvbSIsIFtdKSwKICAgICAgICAgICAgICAgInBvbGFyaXR5IjogW3sicmVmIjogciwgInBpbnMiOiB7cVsibmFtZSJdOiBzcGVjWyJuZXRzIl0uZ2V0KGYie3J9LXtxWydudW0nXX0iLCAiTkMiKSBmb3IgcSBpbiB2fX0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciByLCB2IGluIHNvcnRlZChwaW5zLml0ZW1zKCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBhbnkocmUuZnVsbG1hdGNoKHIiKEF8S3xcK3wtfEJ8Q3xFfEd8RHxTfFZDQ3xWRER8R05EfFZTUykiLCBzdHIocVsibmFtZSJdKS5zdHJpcCgpLCByZS5JKSBmb3IgcSBpbiB2KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kIGxlbih2KSA8PSA0XX0KICAgIHNwZWNfcGF0aC53aXRoX3N1ZmZpeCgiLnJlc3VsdC5qc29uIikud3JpdGVfdGV4dChqc29uLmR1bXBzKHN1bW1hcnkgfCB7Im5ldGxpc3QiOiByZXNbIm5ldGxpc3QiXX0sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpLCBlbmNvZGluZz0idXRmLTgiKQogICAgbG9nID0gUk9PVCAvICJsb2dzIiAvICJzY2hfZHJhdy5sb2ciCiAgICB3aXRoIGxvZy5vcGVuKCJhIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgZmgud3JpdGUoanNvbi5kdW1wcyh7InRpbWUiOiBkdC5kYXRldGltZS5ub3coKS5pc29mb3JtYXQodGltZXNwZWM9InNlY29uZHMiKSwgInNwZWMiOiBzdHIoc3BlY19wYXRoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAib2siOiBzdW1tYXJ5WyJvayJdLCAicGFydHMiOiBsZW4ocGlucyksICJmYWxsYmFjayI6IFtmWyJuZXQiXSBmb3IgZiBpbiBwbGFuWyJmYWxsYmFjayJdXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAicHJvYmxlbXMiOiByZXNbInByb2JsZW1zIl1bOjVdfSwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICJcbiIpCiAgICBvdXQoc3VtbWFyeSwgMCBpZiBzdW1tYXJ5WyJvayJdIGVsc2UgMikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Draw one schematic block in EasyEDA as a readable schematic (Kiro 2026-12-11).
+
+The agent decides WHERE every part goes and WHAT every pin connects to, and writes that into a
+layout spec (JSON). This script does the rest on the agent's open EasyEDA session:
+  1. place the parts (tools/easyeda/place.js) and read the real pin positions;
+  2. route the wires on a grid (sch_route.py: no accidental joins, crossings allowed);
+  3. draw wires, power / ground symbols, net labels, no-connect marks (tools/easyeda/wire.js)
+     and check that every net landed on exactly its own pins;
+  4. render a PNG of the block next to the spec, for visual review.
+
+  python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session <sessionId> --netlist <design_netlist.json> <spec.json>
+      (projects/*: --netlist or a "netlist" field in the spec is required; every pin of the spec's parts
+       must match it, otherwise nothing is drawn and the mismatches are listed)
+  python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session <sessionId> --page <pageUuid> --pins C2667024 C11147 ...
+      → for each LCSC code: pin numbers, names and offsets from the part's x, y at rot 0 / 90 / 180 / 270
+        and which way each pin leaves the body (placed far away on the page, then deleted again).
+        Use it BEFORE writing a spec, instead of placing test parts yourself.
+
+spec.json (must be under projects/<p>/02_schematic/drafts/ or training/):
+  { "page": "<pageUuid>",
+    "parts":  [ {"ref": "U4", "code": "C427602", "x": 600, "y": 3100, "rot": 0}, ... ],
+    "nets":   { "U4-1": "VCC", "C8-2": "VCC", "U4-2": "GND", ... },   every connected pin
+    "nc":     [ "U4-4" ],                                            pins left open
+    "power":  [ "VCC", "3V3" ], "ground": [ "GND" ],
+    "external": [ "SPICLK", ... ] }                                  nets that leave this block
+Writes <spec>.result.json and <spec>.png; prints a JSON summary. Exit 0 = drawn and checked.
+Guard rails: the JavaScript sent to EasyEDA is fixed (tools/easyeda/*.js); only the spec data is
+passed. No export, no file access, no network from inside EasyEDA.
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import base64
+import datetime as dt
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+JS = ROOT / "tools" / "easyeda"
+sys.path.insert(0, str(HERE))
+from sch_route import route  # noqa: E402
+import eda_awake  # noqa: E402  (2026-12-15: screen lock stops EasyEDA)
+
+TIMEOUT = 200
+REF_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]{0,15}$")
+CODE_RE = re.compile(r"^C\d{1,9}$")
+PIN_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]{0,15}-[A-Za-z0-9/_]{1,12}$")
+NET_RE = re.compile(r"^[A-Za-z0-9_+\-./#]{1,40}$")
+SID_RE = re.compile(r"^[0-9a-f-]{8,64}$")
+
+
+def out(obj, code=0):
+    print(json.dumps(obj, ensure_ascii=False))
+    sys.exit(code)
+
+
+def fail(msg, **extra):
+    out({"ok": False, "error": msg, **extra}, 1)
+
+
+# The EasyEDA CLI finds the running editor through a socket in $TMPDIR. Agent profiles set their own
+# TMPDIR (cache/scratch), so without this the CLI missed the owner's EasyEDA (socket in /tmp) and
+# started a second one on the same userData (2026-12-14). Always talk to the /tmp instance.
+EDA_ENV = {**os.environ, "TMPDIR": "/tmp"}
+
+
+def cli(args):
+    b = shutil.which("easyeda-pro")
+    if not b:
+        fail("找不到 easyeda-pro")
+    with tempfile.NamedTemporaryFile("w+", suffix=".out", delete=False) as fh:
+        path = fh.name
+    try:
+        with open(path, "w") as fh:   # a file, not a pipe: a server started by the CLI inherits stdout
+            subprocess.run([b, *args], stdout=fh, stderr=subprocess.DEVNULL, timeout=TIMEOUT,
+                           start_new_session=True, stdin=subprocess.DEVNULL, env=EDA_ENV)
+        text = Path(path).read_text(errors="replace")
+    except subprocess.TimeoutExpired:
+        fail(f"EasyEDA 逾時：{args[0]}")
+    finally:
+        Path(path).unlink(missing_ok=True)
+    for line in reversed(text.splitlines()):
+        if line.strip().startswith("{"):
+            try:
+                return json.loads(line)
+            except json.JSONDecodeError:
+                pass
+    fail(f"EasyEDA 沒有回傳 JSON：{args[0]}")
+
+
+PING_JS = "return {ping: 1};"
+
+
+def preflight(sid):
+    """2026-12-15 (Redmine #155): fail in seconds, not after a 180 s timeout, when EasyEDA cannot work."""
+    err = eda_awake.hold()
+    if err:
+        fail(err)
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as fh:
+        fh.write(PING_JS)
+        ping = fh.name
+    try:
+        b = shutil.which("easyeda-pro")
+        with tempfile.NamedTemporaryFile("w+", suffix=".out", delete=False) as fo:
+            out = fo.name
+        try:
+            with open(out, "w") as fo:
+                subprocess.run([b, "invoke", "--session", sid, "--timeout", "15000", "--code-file", ping, "--args", "{}"],
+                               stdout=fo, stderr=subprocess.DEVNULL, timeout=40, start_new_session=True,
+                               stdin=subprocess.DEVNULL, env=EDA_ENV)
+            text = Path(out).read_text(errors="replace")
+        except subprocess.TimeoutExpired:
+            text = ""
+        finally:
+            Path(out).unlink(missing_ok=True)
+    finally:
+        Path(ping).unlink(missing_ok=True)
+    j = None
+    for line in reversed(text.splitlines()):
+        if line.startswith("{"):
+            try:
+                j = json.loads(line)
+                break
+            except ValueError:
+                continue
+    if not j or not j.get("ok"):
+        code = ((j or {}).get("error") or {}).get("code", "沒有回應")
+        fail(f"EasyEDA 在 15 秒內沒有回應（{code}），先停下回報老闆：可能螢幕已鎖定、視窗被最小化或 session 已失效；"
+             "不要重試、不要重開 EasyEDA。", detail=(j or {}).get("error"))
+
+
+def invoke(sid, js, args):
+    a = json.dumps(args, ensure_ascii=False)
+    if len(a) > 120_000:
+        fail("這個區塊太大，請拆成較小的區塊（args 超過 120 KB）")
+    r = cli(["invoke", "--session", sid, "--timeout", str((TIMEOUT - 20) * 1000), "--code-file", str(JS / js), "--args", a])
+    if not r.get("ok"):
+        fail(f"{js} 失敗", detail=r.get("error"))
+    return r["value"]
+
+
+def in_allowed(p: Path) -> bool:
+    allowed = [ROOT / "training"] + [d / "02_schematic" / "drafts" for d in (ROOT / "projects").glob("*") if d.is_dir()]
+    return any(str(p).startswith(str(a.resolve()) + "/") for a in allowed)
+
+
+def load_netlist(path: Path):
+    """Design netlist: {"pins": {"U4-1": "VCC", ...}, "nc": [...]} or {"nets": {"VCC": ["U4-1", ...]}, "nc": [...]}."""
+    p = path.resolve()
+    if not in_allowed(p):
+        fail("設計網表必須放在 projects/<專案>/02_schematic/drafts/（或 training/）底下")
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except Exception as e:
+        fail(f"設計網表不是合法的 JSON：{e}")
+    pins = dict(d.get("pins") or {})
+    for net, members in (d.get("nets") or {}).items():
+        for k in members:
+            if k in pins and pins[k] != net:
+                fail(f"設計網表自相矛盾：{k} 同時在 {pins[k]} 與 {net}")
+            pins[k] = net
+    if not pins:
+        fail("設計網表是空的（要有 pins 或 nets）")
+    for k, v in pins.items():
+        if not PIN_RE.match(k) or not isinstance(v, str) or not NET_RE.match(v):
+            fail(f"設計網表的項目不合法：{k!r}: {v!r}")
+    return p, pins, set(d.get("nc") or [])
+
+
+def compare_to_netlist(spec, design_pins, design_nc):
+    """Every pin of every part in this spec must match the design netlist, before anything is drawn."""
+    refs = {q["ref"] for q in spec["parts"]}
+    want = {k: v for k, v in design_pins.items() if k.rsplit("-", 1)[0] in refs}
+    want_nc = {k for k in design_nc if k.rsplit("-", 1)[0] in refs}
+    got, got_nc = spec["nets"], set(spec.get("nc", []))
+    bad = []
+    for k, v in sorted(got.items()):
+        if k in want and want[k] != v: bad.append(f"{k}：spec 寫 {v}，設計網表是 {want[k]}")
+        elif k not in want and k in want_nc: bad.append(f"{k}：spec 接到 {v}，設計網表是不接（nc）")
+        elif k not in want: bad.append(f"{k}：設計網表沒有這支腳")
+    for k, v in sorted(want.items()):
+        if k not in got: bad.append(f"{k}：設計網表接 {v}，spec 漏了" + ("（spec 放成 nc）" if k in got_nc else ""))
+    for k in sorted(want_nc - got_nc):
+        if k not in got: bad.append(f"{k}：設計網表是 nc，spec 沒有放進 nc")
+    # two-pin parts whose nets are swapped: the usual cause is fixing the direction by swapping
+    hints = []
+    for q in spec["parts"]:
+        r = q["ref"]
+        a, b = f"{r}-1", f"{r}-2"
+        if a in want and b in want and got.get(a) == want[b] and got.get(b) == want[a] and want[a] != want[b]:
+            hints.append(f"{r} 的 1、2 腳網路對調了：要改方向請改 rot（用 --pins 查各角度哪支腳朝上），不要對調網路")
+    return bad, hints
+
+
+def check_spec(spec_path: Path):
+    p = spec_path.resolve()
+    allowed = [ROOT / "training"] + [d / "02_schematic" / "drafts" for d in (ROOT / "projects").glob("*") if d.is_dir()]
+    if not any(str(p).startswith(str(a.resolve()) + "/") for a in allowed):
+        fail("spec 必須放在 projects/<專案>/02_schematic/drafts/（或 training/）底下")
+    try:
+        s = json.loads(p.read_text(encoding="utf-8"))
+    except Exception as e:
+        fail(f"spec 不是合法的 JSON：{e}")
+    if not isinstance(s.get("page"), str) or not re.match(r"^[0-9a-f]{8,40}$", s["page"]):
+        fail("spec.page 要是原理圖頁的 pageUuid")
+    parts = s.get("parts")
+    if not isinstance(parts, list) or not 1 <= len(parts) <= 60:
+        fail("spec.parts 要有 1–60 個元件（大區塊請拆開）")
+    refs = set()
+    for q in parts:
+        if not REF_RE.match(str(q.get("ref", ""))) or q["ref"] in refs: fail(f"位號不合法或重複：{q.get('ref')}")
+        if not CODE_RE.match(str(q.get("code", ""))): fail(f"{q['ref']} 的料號要是 LCSC C 編號：{q.get('code')}")
+        for k in ("x", "y"):
+            if not isinstance(q.get(k), (int, float)) or q[k] % 5: fail(f"{q['ref']}.{k} 要是 5 的倍數的數字（不要用字串）")
+        if q.get("rot", 0) not in (0, 90, 180, 270): fail(f"{q['ref']}.rot 只能是 0 / 90 / 180 / 270")
+        q.setdefault("rot", 0)
+        refs.add(q["ref"])
+    nets = s.get("nets") or {}
+    if not isinstance(nets, dict) or not nets: fail("spec.nets 不能是空的")
+    for k, v in nets.items():
+        if not PIN_RE.match(k) or k.rsplit("-", 1)[0] not in refs: fail(f"nets 的鍵要是本區塊的「位號-腳號」：{k}")
+        if not isinstance(v, str) or not NET_RE.match(v): fail(f"{k} 的網路名稱不合法：{v!r}")
+    for k in s.get("nc", []):
+        if k.rsplit("-", 1)[0] not in refs or k in nets: fail(f"nc 的 {k} 不是本區塊的空腳")
+    for key in ("power", "ground", "external"):
+        s.setdefault(key, [])
+        if not all(isinstance(v, str) and NET_RE.match(v) for v in s[key]): fail(f"spec.{key} 要是網路名稱清單")
+    return p, s
+
+
+def pins_mode(sid, page, codes):
+    """Pin geometry of parts, measured by placing them far from the drawing and deleting them."""
+    from sch_route import pin_dirs
+    if not re.match(r"^[0-9a-f]{8,40}$", page or ""):
+        fail("--pins 需要 --page <pageUuid>")
+    codes = list(dict.fromkeys(codes))
+    if not codes or len(codes) > 8 or not all(CODE_RE.match(c) for c in codes):
+        fail("--pins 後面給 1–8 個 LCSC C 編號（2026-12-15 起一次最多 8 個）")
+    X0, Y0 = 50000, 50000            # far outside any drawing
+    parts = []
+    for i, c in enumerate(codes):
+        for j, rot in enumerate((0, 90, 180, 270)):
+            parts.append({"ref": f"ZZP{i}R{rot}", "code": c, "x": X0 + j * 600, "y": Y0 - i * 600, "rot": rot})
+    try:  # the placement itself is inside the try: a part missing from the library used to leave ZZP* probe parts on the page (2026-12-15)
+        placed = invoke(sid, "place.js", {"page": page, "parts": parts})
+        result = {}
+        for i, c in enumerate(codes):
+            per = {}
+            for j, rot in enumerate((0, 90, 180, 270)):
+                ref = f"ZZP{i}R{rot}"
+                ax, ay = X0 + j * 600, Y0 - i * 600
+                pts = {q["num"]: (q["x"], q["y"]) for q in placed["pins"][ref]}
+                dirs = pin_dirs(pts, ax, ay)
+                dirs.update({q["num"]: q["side"] for q in placed["pins"][ref] if q.get("side")})
+                names = {q["num"]: q["name"] for q in placed["pins"][ref]}
+                per[str(rot)] = [{"pin": n, "name": names[n], "dx": round(x - ax), "dy": round(y - ay), "leaves": dirs[n]}
+                                 for n, (x, y) in pts.items()]
+            result[c] = per
+    finally:
+        invoke(sid, "clear_region.js", {"page": page, "x1": X0 - 400, "y1": Y0 - len(codes) * 600, "x2": X0 + 4 * 600, "y2": Y0 + 400})
+    out({"ok": True, "note": "dx / dy = pin offset from the part's x, y (SCH units, y up); leaves = side the pin exits; "
+                             "two-pin parts: pick the rot whose power / signal pin leaves 'up' and ground pin 'down'",
+         "parts": result})
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--session", required=True)
+    ap.add_argument("--page")
+    ap.add_argument("--pins", nargs="+")
+    ap.add_argument("--netlist", help="design netlist JSON (required for projects/*)")
+    ap.add_argument("spec", nargs="?")
+    a = ap.parse_args()
+    if not SID_RE.match(a.session):
+        fail("--session 要是 EasyEDA open 回傳的 sessionId")
+    preflight(a.session)
+    if a.pins:
+        pins_mode(a.session, a.page, a.pins)
+    if not a.spec:
+        fail("要給 spec 檔，或用 --page <pageUuid> --pins <C編號...> 查腳位")
+    spec_path, spec = check_spec(Path(a.spec))
+    # 2026-12-12: the spec must agree with the design netlist before anything is drawn
+    # (12-11: rd swapped C31 / C32 nets to get "power up" and sch_draw only checked the spec itself)
+    netlist_info = None
+    if a.netlist:
+        nl = Path(a.netlist).resolve()                       # command line: relative to the working dir
+    elif spec.get("netlist"):
+        q = Path(spec["netlist"]); nl = q if q.is_absolute() else spec_path.parent / q   # in the spec: relative to it
+    else:
+        nl = None
+    if nl:
+        nl_path, d_pins, d_nc = load_netlist(nl)
+        bad, hints = compare_to_netlist(spec, d_pins, d_nc)
+        if bad:
+            fail("spec 和設計網表不一致，沒有畫任何東西：先改 spec（或確認設計網表）", mismatches=bad, hints=hints,
+                 netlist=str(nl_path))
+        netlist_info = str(nl_path)
+    elif str(spec_path).startswith(str((ROOT / "projects").resolve()) + "/"):
+        fail("projects/ 底下的 spec 必須對照設計網表：加 --netlist <設計網表.json>，或在 spec 寫 \"netlist\": \"<路徑>\"")
+    placed = invoke(a.session, "place.js", {"page": spec["page"], "parts": spec["parts"]})
+    pins = placed["pins"]
+    missing = [k for k in list(spec["nets"]) + spec["nc"]
+               if not any(q["num"] == k.rsplit("-", 1)[1] for q in pins.get(k.rsplit("-", 1)[0], []))]
+    if missing:
+        fail("這些腳號在 EasyEDA 的符號上找不到（元件已放上，請用 clear_region 清掉這個區塊再修正 spec）",
+             missing=missing, pins={r: [f"{q['num']}:{q['name']}" for q in v] for r, v in pins.items()})
+    unlisted = [f"{r}-{q['num']}" for r, v in pins.items() for q in v
+                if f"{r}-{q['num']}" not in spec["nets"] and f"{r}-{q['num']}" not in spec["nc"]]
+    try:
+        plan = route(spec, pins, {k: tuple(v) for k, v in placed["anchors"].items()})
+    except RuntimeError as e:
+        fail(f"繞線失敗：{e}（元件已放上，請 clear_region 後把元件拉開再試）")
+    res = invoke(a.session, "wire.js", {"page": spec["page"], "refs": sorted(pins), "wires": plan["wires"],
+                                        "flags": plan["flags"], "labels": plan["labels"], "nc": plan["nc"],
+                                        "groups": plan["groups"]})
+    x0, x1, y0, y1 = plan["box"]
+    region = [x0 + 90, y0 + 90, x1 - 90, y1 - 90]
+    png = spec_path.with_suffix(".png")
+    try:
+        snap = invoke(a.session, "snap.js", {"page": spec["page"], "region": region})
+        png.write_bytes(base64.b64decode(snap["b64"]))
+    except SystemExit:
+        png = None
+    summary = {"ok": not res["problems"], "netlist": netlist_info, "persist": res.get("persist"), "consistent": res.get("consistent"), "parts": sorted(pins), "nets": len(plan["groups"]),
+               "wires": len(plan["wires"]), "power_symbols": sum(f["kind"] == "Power" for f in plan["flags"]),
+               "ground_symbols": sum(f["kind"] == "Ground" for f in plan["flags"]), "labels": len(plan["labels"]),
+               "label_fallback": plan["fallback"], "problems": res["problems"],
+               "pins_not_in_spec": unlisted, "region": region, "png": str(png) if png else None,
+               # 2026-12-15 (Redmine #155): for the agent's self-check - what was placed, and where every
+               # polarised pin (A/K, +/-, B/C/E, G/D/S) is connected
+               "bom": placed.get("bom", []),
+               "polarity": [{"ref": r, "pins": {q["name"]: spec["nets"].get(f"{r}-{q['num']}", "NC") for q in v}}
+                            for r, v in sorted(pins.items())
+                            if any(re.fullmatch(r"(A|K|\+|-|B|C|E|G|D|S|VCC|VDD|GND|VSS)", str(q["name"]).strip(), re.I) for q in v)
+                            and len(v) <= 4]}
+    spec_path.with_suffix(".result.json").write_text(json.dumps(summary | {"netlist": res["netlist"]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    log = ROOT / "logs" / "sch_draw.log"
+    with log.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"time": dt.datetime.now().isoformat(timespec="seconds"), "spec": str(spec_path),
+                             "ok": summary["ok"], "parts": len(pins), "fallback": [f["net"] for f in plan["fallback"]],
+                             "problems": res["problems"][:5]}, ensure_ascii=False) + "\n")
+    out(summary, 0 if summary["ok"] else 2)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,121 @@
-IyDlmInnq4vliJtFREHkuJPkuJrniYjmlofku7blpLnljJblt6XnqIvmoLzlvI8gYC5lcHJqM2AgLyBFYXN5RURBIFBybyBGb2xkZXItQmFzZWQgUHJvamVjdCBGb3JtYXQgYC5lcHJqM2AKCioqW0VuZ2xpc2hdKCNlbikqKiB8ICoqW+S4reaWh10oI3poKSoqIAoKLS0tCgo8YSBpZD0iZW4iPjwvYT4KCiMjIEVuZ2xpc2gKCiMjIyBXaGF0IGlzIGAuZXByajNgPwoKYC5lcHJqM2AgaXMgdGhlIGZvbGRlci1iYXNlZCBwcm9qZWN0IGZvcm1hdCBmb3IgKipFYXN5RURBIFBybyoqICjlmInnq4vliJtFREHkuJPkuJrniYgpLiBXaGVyZSB0aGUgbGVnYWN5IGBlcHJqYC9gLmVwcmoyYCBmb3JtYXQgcGFja3MgYW4gZW50aXJlIHByb2plY3QgaW50byBhIHNpbmdsZSBTUUxpdGUgZGF0YWJhc2UgZmlsZSwgYC5lcHJqM2Agc3BsaXRzIGl0IGludG8gYSBkaXJlY3Rvcnkgb2YgSlNPTiBhbmQgcGxhaW4tdGV4dCBmaWxlcyDigJQgR2l0LWZyaWVuZGx5LCBlYXN5IGZvciBzY3JpcHRzIGFuZCBBSSB0b29scyB0byByZWFkIGFuZCBlZGl0LCBhbmQgdHJhbnNwYXJlbnQgYnkgc3RydWN0dXJlLgoKIyMjIFByb2plY3QgRm9sZGVyIExheW91dAoKYGBgCk15UHJvamVjdC8gICAgICAgICAgICAgICAgICAgICAgICAgICMgUHJvamVjdCByb290IChwcm9qZWN0IG5hbWUgPSBmb2xkZXIgbmFtZSAmIC5lcHJqMyBmaWxlIG5hbWUpCuKUnOKUgOKUgCBNeVByb2plY3QuZXByajMgICAgICAgICAgICAgICAgICMgUHJvamVjdCBpbmRleCBhbmQgbWV0YWRhdGE6IHRoZSBvbmx5IGZpbGUgY3JlYXRlZCB1cCBmcm9udArilJzilIDilIAgc2NoLyAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIFNjaGVtYXRpY3MsIG9uZSBmb2xkZXIgcGVyIHNjaGVtYXRpYwrilIIgICDilJTilIDilIAgPHNjaGVtYXRpYyB0aXRsZT4vCuKUgiAgICAgICDilJzilIDilIAgPHNoZWV0IHRpdGxlPi5lc2NoMiAgICAgIyBTY2hlbWF0aWMgc2hlZXQgc291cmNlCuKUgiAgICAgICDilJzilIDilIAgPHNjaGVtYXRpYyB0aXRsZT4uZWNmZyAgIyBEZXNpZ24gcnVsZXMgJiBjb25maWd1cmF0aW9uIGZvciB0aGlzIHNjaGVtYXRpYwrilIIgICAgICAg4pSU4pSA4pSAIDxzY2hlbWF0aWMgdGl0bGU+LmV2YXIgICMgQXNzZW1ibHkgdmFyaWFudCBkYXRhCuKUnOKUgOKUgCBwY2IvCuKUgiAgIOKUlOKUgOKUgCA8cGNiIHRpdGxlPi5lcGNiMiAgICAgICAgICAgIyBQQ0Igc291cmNlCuKUlOKUgOKUgCBwYW5lbC8KICAgIOKUlOKUgOKUgCA8cGFuZWwgdGl0bGU+LmVwYW4yICAgICAgICAgIyBQYW5lbCBzb3VyY2UKYGBgCgpTaGVldCwgUENCLCBhbmQgcGFuZWwgbmFtZXMgYXJlIHRha2VuIGZyb20gdGhlaXIgZmlsZSBuYW1lcy4KCiMjIyBEYXRhIFJlY29yZHMKCkVhY2ggc291cmNlIGZpbGUgKGAuZXNjaDJgLCBgLmVwY2IyYCwgYC5lcGFuMmApIGlzIHNpbXBseSBhIHNlcXVlbmNlIG9mIEpTT04gcmVjb3JkcyDigJQgb25lIG9iamVjdCBwZXIgbGluZSwgd2l0aCBpdHMgcm9sZSBkZXRlcm1pbmVkIGJ5IHRoZSBgInR5cGUiYCBmaWVsZC4gVGhlcmUgYXJlIG5vIHNwZWNpYWwgZGVsaW1pdGVyIGxpbmVzLiBDb21tb24gdHlwZXM6IGBET0NIRUFEYCAoZG9jdW1lbnQgaGVhZGVyLCBzdGFydHMgYSBkb2N1bWVudCksIGBNRVRBYCAoZG9jdW1lbnQgbWV0YWRhdGEpLCBgQ09NUE9ORU5UYCwgYEFUVFJgLCBgV0lSRWAsIGBORVRMQUJFTGAsIGBQT1JUYCwgYFRFWFRgLCBhbmQgYE9CSmAgKGdlbmVyaWMgZ3JhcGhpY2FsIG9iamVjdCkuCgpgYGAKeyJ0eXBlIjoiRE9DSEVBRCIsInRpY2tldCI6NTM0fXx8eyJkb2NUeXBlIjoiU0NIX1BBR0UiLC4uLn18CnsidHlwZSI6Ik1FVEEiLCJ0aWNrZXQiOjUzNiwiaWQiOiJNRVRBIn18fHsidGl0bGUiOiJDRU1fR29sZEZpbmdlciIsLi4ufXwKeyJ0eXBlIjoiQ09NUE9ORU5UIiwidGlja2V0IjoyLCJpZCI6ImUxIn18fHsibG9ja2VkIjpmYWxzZSwuLi59fAp7InR5cGUiOiJBVFRSIiwidGlja2V0IjoxMDAsImlkIjoiYXR0ci0xIn18fHsia2V5IjoiRm9vdHByaW50IiwuLi59fAp7InR5cGUiOiJXSVJFIiwidGlja2V0IjoxODU4LCJpZCI6ImUzNzE1In18fHsiZ3JvdXBJZCI6IiIsLi4ufXwKYGBgCgojIyMgTm90ZXMKCi0gVGhlcmUgaXMgbm8gc2VwYXJhdGUgcHJvamVjdCBsaWJyYXJ5OiBkZXZpY2VzLCBzeW1ib2xzLCBhbmQgZm9vdHByaW50cyBsaXZlIGFzIGluZGl2aWR1YWwgZmlsZXMgaW5zaWRlIHRoZSBwcm9qZWN0LgotIE9uIGltcG9ydCwgbG9vc2UgbGlicmFyeSBkYXRhIG5vdCByZWZlcmVuY2VkIGJ5IHBsYWNlZCBjb21wb25lbnRzIGlzIGlnbm9yZWQuCi0gSW1hZ2VzIChCTE9CKSBhbmQgZm9udHMgYXJlIG5vdCBzdGFuZGFsb25lIGZpbGVzIOKAlCB0aGV5IHRyYXZlbCB3aXRoIHRoZSBkb2N1bWVudCB0aGF0IHJlZmVyZW5jZXMgdGhlbS4gVGh1bWJuYWlscyBhbmQgcHJvamVjdCBwcmV2aWV3IHRyZWVzIGFyZSBub3Qgc3RvcmVkLgoKIyMjIFJlZmVyZW5jZXMKClJ1biB0aGUgYGRvYyBmb3JtYXRgIHN1YmNvbW1hbmQgb2YgdGhlIGluc3RhbGxlZCBjbGllbnQgZXhlY3V0YWJsZSDigJQgaXQgc2hpcHMgd2l0aCB0aGUgc2FtZSBidWlsZCBhbmQgaXMga2VwdCBpbiBzeW5jIHdpdGggdGhlIGFjdHVhbCBpbXBsZW1lbnRhdGlvbjoKCkV4ZWN1dGFibGUJYGVhc3llZGEtcHJvYCAoaW50ZXJuYXRpb25hbCkgb3IgYGxjZWRhLXByb2AgKG1haW5sYW5kIENoaW5hKTsgdGhlIHNhbWUgYmluYXJ5IHN0YXJ0cyB0aGUgR1VJIGFuZCBzZXJ2ZXMgdGhlIENMSQoKYGBgCmVhc3llZGEtcHJvIGRvYyBmb3JtYXQKYGBgCgpJZiB0aGUgaW5zdGFsbGF0aW9uIHVzZXMgYSBkaWZmZXJlbnQgZXhlY3V0YWJsZSBuYW1lLCB1c2UgdGhhdCBuYW1lIHdpdGggdGhlIHNhbWUgc3ViY29tbWFuZC4gT25saW5lIGRvY3VtZW50cyBhcmUgbm90IG1haW50YWluZWQgaW4gcmVhbCB0aW1lIGFuZCBtYXkgbGFnIGJlaGluZCB0aGUgZm9ybWF0IOKAlCBkbyBub3QgdHJlYXQgdGhlbSBhcyBhIHJlZmVyZW5jZS4KCgoKPGEgaWQ9InpoIj48L2E+CgojIyDkuK3mlocKCiMjIyBgLmVwcmozYCDmmK/ku4DkuYgKCmAuZXByajNgIOaYryAqKuWYieeri+WIm0VEQeS4k+S4mueJiCAvIEVhc3lFREEgUHJvKiog55qE5paH5Lu25aS55YyW5bel56iL5a2Y5YKo5qC85byP44CC5pen54mIIGBlcHJqYC9gLmVwcmoyYCDmiormlbTkuKrlt6XnqIvloZ7ov5vkuIDkuKogU1FMaXRlIOaVsOaNruW6k+aWh+S7tu+8jGAuZXByajNgIOWImeaKiuW3peeoi+aLhuaIkOS4gOS4queUsSBKU09OIOS4jue6r+aWh+acrOaWh+S7tue7hOaIkOeahOebruW9le+8jOWboOatpOWvuSBHaXQg54mI5pys5o6n5Yi244CB6ISa5pys5LiOIEFJIOW3peWFt+mDveWPi+Wlve+8jOe7k+aehOS4gOebruS6hueEtuOAggoKIyMjIOW3peeoi+ebruW9lee7k+aehAoKYGBgCk15UHJvamVjdC8gICAgICAgICAgICAgICAgICAgICAgICAgICMg5bel56iL5qC555uu5b2V77yI5bel56iL5ZCN5Y+W6Ieq5paH5Lu25aS55ZCN5LiOIC5lcHJqMyDmlofku7blkI3vvIkK4pSc4pSA4pSAIE15UHJvamVjdC5lcHJqMyAgICAgICAgICAgICAgICAgIyDlt6XnqIvntKLlvJXkuI7lhYPmlbDmja7vvJrliJvlu7rlt6XnqIvml7bllK/kuIDnlJ/miJDnmoTmlofku7YK4pSc4pSA4pSAIHNjaC8gICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDljp/nkIblm77vvIzmr4/lvKDljp/nkIblm77ni6znq4vmiJDmlofku7blpLkK4pSCICAg4pSU4pSA4pSAIDzljp/nkIblm77lkI3np7A+LwrilIIgICAgICAg4pSc4pSA4pSAIDzlm77pobXmoIfpopg+LmVzY2gyICAgICAgICAjIOWOn+eQhuWbvuWbvumhtea6kOeggQrilIIgICAgICAg4pSc4pSA4pSAIDzljp/nkIblm77lkI3np7A+LmVjZmcgICAgICAgIyDor6Xljp/nkIblm77nmoTorr7orqHop4TliJnkuI7phY3nva4K4pSCICAgICAgIOKUlOKUgOKUgCA85Y6f55CG5Zu+5ZCN56ewPi5ldmFyICAgICAgICMg6KOF6YWN5Y+Y6YeP5pWw5o2uCuKUnOKUgOKUgCBwY2IvCuKUgiAgIOKUlOKUgOKUgCA8UENCIOWQjeensD4uZXBjYjIgICAgICAgICAgICAjIFBDQiDmupDnoIEK4pSU4pSA4pSAIHBhbmVsLwogICAg4pSU4pSA4pSAIDzpnaLmnb/lkI3np7A+LmVwYW4yICAgICAgICAgICAgIyDpnaLmnb/vvIjmi7zmnb/vvInmupDnoIEKYGBgCgrljp/nkIblm77lm77pobXjgIFQQ0LjgIHpnaLmnb/nmoTlkI3np7DlnYfku6Xmlofku7blkI3kuLrlh4bjgIIKCiMjIyDmlbDmja7orrDlvZUKCua6kOeggeaWh+S7tu+8iGAuZXNjaDJg44CBYC5lcGNiMmDjgIFgLmVwYW4yYO+8ieWwseaYr+S4gOS4siBKU09OIOiusOW9le+8jOavj+ihjOS4gOadoeWvueixoe+8jOWvueixoeexu+Wei+eUsSBgInR5cGUiYCDlrZfmrrXlhrPlrprvvIzmlofku7bkuK3msqHmnInnibnmrornmoTliIbpmpTnrKbooYzjgILluLjop4HnsbvlnovvvJpgRE9DSEVBRGDvvIjmlofmoaPlpLTvvIzmoIfor4bmlofmoaPlvIDlp4vvvInjgIFgTUVUQWDvvIjmlofmoaPlhYPmlbDmja7vvInjgIFgQ09NUE9ORU5UYO+8iOWFg+S7tu+8ieOAgWBBVFRSYO+8iOWxnuaAp++8ieOAgWBXSVJFYO+8iOWvvOe6v++8ieOAgWBORVRMQUJFTGDvvIjnvZHnu5zmoIfnrb7vvInjgIFgUE9SVGDvvIjnq6/lj6PvvInjgIFgVEVYVGDvvIjmlofmnKzvvInjgIFgT0JKYO+8iOmAmueUqOWbvuW9ouWvueixoe+8ieOAggoKYGBgCnsidHlwZSI6IkRPQ0hFQUQiLCJ0aWNrZXQiOjUzNH18fHsiZG9jVHlwZSI6IlNDSF9QQUdFIiwuLi59fAp7InR5cGUiOiJNRVRBIiwidGlja2V0Ijo1MzYsImlkIjoiTUVUQSJ9fHx7InRpdGxlIjoiQ0VNX0dvbGRGaW5nZXIiLC4uLn18CnsidHlwZSI6IkNPTVBPTkVOVCIsInRpY2tldCI6MiwiaWQiOiJlMSJ9fHx7ImxvY2tlZCI6ZmFsc2UsLi4ufXwKeyJ0eXBlIjoiQVRUUiIsInRpY2tldCI6MTAwLCJpZCI6ImF0dHItMSJ9fHx7ImtleSI6IkZvb3RwcmludCIsLi4ufXwKeyJ0eXBlIjoiV0lSRSIsInRpY2tldCI6MTg1OCwiaWQiOiJlMzcxNSJ9fHx7Imdyb3VwSWQiOiIiLC4uLn18CmBgYAoKIyMjIOazqOaEj+S6i+mhuQoKLSDmsqHmnInni6znq4vnmoTlt6XnqIvlupPvvJrlmajku7bjgIHnrKblj7fjgIHlsIHoo4Xpg73ku6Xni6znq4vmlofku7blvaLlvI/lrZjmlL7lnKjlt6XnqIvlhoXjgIIKLSDlr7zlhaXlt6XnqIvml7bvvIzmnKrlhbPogZTliLDlt7LmlL7nva7lhYPku7bnmoTmuLjnprvlupPmlbDmja7kvJrooqvlv73nlaXjgIIKLSDnnJ/lvanlm77vvIhCTE9C77yJ5LiO5a2X5L2T5LiN5Y2V54us5a2Y5paH5Lu277yM6ZqP5byV55So5a6D5Lus55qE5paH5qGj5LiA6LW35L+d5a2Y77yb5paH5qGj57yp55Wl5Zu+5LiO5bel56iL6aKE6KeI57uT5p6E5qCR5LiN5a2Y5YKo44CCCgojIyMg5Y+C6ICD6LWE5paZCgrov5DooYzlt7Llronoo4XlrqLmiLfnq6/lj6/miafooYzmlofku7bnmoQgYGRvYyBmb3JtYXRgIOWtkOWRveS7pOKAlOKAlOWug+S4juWuouaIt+err+WQjOeJiOacrOWPkeW4g+OAgemaj+WunumZheWunueOsOWQjOatpeabtOaWsO+8mgoK5Y+v5omn6KGM5paH5Lu2OiDlm73pmYXniYjkuLogZWFzeWVkYS1wcm/vvIzlm73lhoXniYjkuLogbGNlZGEtcHJv77yb5ZCM5LiA5Y+v5omn6KGM5paH5Lu25pei55So5LqO5ZCv5Yqo5Zu+5b2i55WM6Z2i77yM5Lmf55So5LqO5omn6KGM5ZG95Luk6KGM5pON5L2cCgpgYGAKbGNlZGEtcHJvIGRvYyBmb3JtYXQKYGBgCgrlhbbku5blj5HooYzniYjmjInlhbblrp7oo4XnqIvluo/lkI3lkIznkIbosIPnlKjjgILlnKjnur/mlofmoaPkuI3lrp7ml7bnu7TmiqTvvIzlj6/og73okL3lkI7kuo7lrp7pmYXmoLzlvI/vvIzor7fli7/kvZzkuLrkvp3mja7jgIIKCi0tLQo=
+# 嘉立创EDA专业版文件夹化工程格式 `.eprj3` / EasyEDA Pro Folder-Based Project Format `.eprj3`
+
+**[English](#en)** | **[中文](#zh)** 
+
+---
+
+<a id="en"></a>
+
+## English
+
+### What is `.eprj3`?
+
+`.eprj3` is the folder-based project format for **EasyEDA Pro** (嘉立创EDA专业版). Where the legacy `eprj`/`.eprj2` format packs an entire project into a single SQLite database file, `.eprj3` splits it into a directory of JSON and plain-text files — Git-friendly, easy for scripts and AI tools to read and edit, and transparent by structure.
+
+### Project Folder Layout
+
+```
+MyProject/                          # Project root (project name = folder name & .eprj3 file name)
+├── MyProject.eprj3                 # Project index and metadata: the only file created up front
+├── sch/                            # Schematics, one folder per schematic
+│   └── <schematic title>/
+│       ├── <sheet title>.esch2     # Schematic sheet source
+│       ├── <schematic title>.ecfg  # Design rules & configuration for this schematic
+│       └── <schematic title>.evar  # Assembly variant data
+├── pcb/
+│   └── <pcb title>.epcb2           # PCB source
+└── panel/
+    └── <panel title>.epan2         # Panel source
+```
+
+Sheet, PCB, and panel names are taken from their file names.
+
+### Data Records
+
+Each source file (`.esch2`, `.epcb2`, `.epan2`) is simply a sequence of JSON records — one object per line, with its role determined by the `"type"` field. There are no special delimiter lines. Common types: `DOCHEAD` (document header, starts a document), `META` (document metadata), `COMPONENT`, `ATTR`, `WIRE`, `NETLABEL`, `PORT`, `TEXT`, and `OBJ` (generic graphical object).
+
+```
+{"type":"DOCHEAD","ticket":534}||{"docType":"SCH_PAGE",...}|
+{"type":"META","ticket":536,"id":"META"}||{"title":"CEM_GoldFinger",...}|
+{"type":"COMPONENT","ticket":2,"id":"e1"}||{"locked":false,...}|
+{"type":"ATTR","ticket":100,"id":"attr-1"}||{"key":"Footprint",...}|
+{"type":"WIRE","ticket":1858,"id":"e3715"}||{"groupId":"",...}|
+```
+
+### Notes
+
+- There is no separate project library: devices, symbols, and footprints live as individual files inside the project.
+- On import, loose library data not referenced by placed components is ignored.
+- Images (BLOB) and fonts are not standalone files — they travel with the document that references them. Thumbnails and project preview trees are not stored.
+
+### References
+
+Run the `doc format` subcommand of the installed client executable — it ships with the same build and is kept in sync with the actual implementation:
+
+Executable	`easyeda-pro` (international) or `lceda-pro` (mainland China); the same binary starts the GUI and serves the CLI
+
+```
+easyeda-pro doc format
+```
+
+If the installation uses a different executable name, use that name with the same subcommand. Online documents are not maintained in real time and may lag behind the format — do not treat them as a reference.
+
+
+
+<a id="zh"></a>
+
+## 中文
+
+### `.eprj3` 是什么
+
+`.eprj3` 是 **嘉立创EDA专业版 / EasyEDA Pro** 的文件夹化工程存储格式。旧版 `eprj`/`.eprj2` 把整个工程塞进一个 SQLite 数据库文件，`.eprj3` 则把工程拆成一个由 JSON 与纯文本文件组成的目录，因此对 Git 版本控制、脚本与 AI 工具都友好，结构一目了然。
+
+### 工程目录结构
+
+```
+MyProject/                          # 工程根目录（工程名取自文件夹名与 .eprj3 文件名）
+├── MyProject.eprj3                 # 工程索引与元数据：创建工程时唯一生成的文件
+├── sch/                            # 原理图，每张原理图独立成文件夹
+│   └── <原理图名称>/
+│       ├── <图页标题>.esch2        # 原理图图页源码
+│       ├── <原理图名称>.ecfg       # 该原理图的设计规则与配置
+│       └── <原理图名称>.evar       # 装配变量数据
+├── pcb/
+│   └── <PCB 名称>.epcb2            # PCB 源码
+└── panel/
+    └── <面板名称>.epan2            # 面板（拼板）源码
+```
+
+原理图图页、PCB、面板的名称均以文件名为准。
+
+### 数据记录
+
+源码文件（`.esch2`、`.epcb2`、`.epan2`）就是一串 JSON 记录，每行一条对象，对象类型由 `"type"` 字段决定，文件中没有特殊的分隔符行。常见类型：`DOCHEAD`（文档头，标识文档开始）、`META`（文档元数据）、`COMPONENT`（元件）、`ATTR`（属性）、`WIRE`（导线）、`NETLABEL`（网络标签）、`PORT`（端口）、`TEXT`（文本）、`OBJ`（通用图形对象）。
+
+```
+{"type":"DOCHEAD","ticket":534}||{"docType":"SCH_PAGE",...}|
+{"type":"META","ticket":536,"id":"META"}||{"title":"CEM_GoldFinger",...}|
+{"type":"COMPONENT","ticket":2,"id":"e1"}||{"locked":false,...}|
+{"type":"ATTR","ticket":100,"id":"attr-1"}||{"key":"Footprint",...}|
+{"type":"WIRE","ticket":1858,"id":"e3715"}||{"groupId":"",...}|
+```
+
+### 注意事项
+
+- 没有独立的工程库：器件、符号、封装都以独立文件形式存放在工程内。
+- 导入工程时，未关联到已放置元件的游离库数据会被忽略。
+- 真彩图（BLOB）与字体不单独存文件，随引用它们的文档一起保存；文档缩略图与工程预览结构树不存储。
+
+### 参考资料
+
+运行已安装客户端可执行文件的 `doc format` 子命令——它与客户端同版本发布、随实际实现同步更新：
+
+可执行文件: 国际版为 easyeda-pro，国内版为 lceda-pro；同一可执行文件既用于启动图形界面，也用于执行命令行操作
+
+```
+lceda-pro doc format
+```
+
+其他发行版按其实装程序名同理调用。在线文档不实时维护，可能落后于实际格式，请勿作为依据。
+
+---

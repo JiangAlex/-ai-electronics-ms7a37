@@ -1,1 +1,115 @@
-IyBJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW0gaW50ZXJmYWNlCgpUb3AtbGV2ZWwgcHJpbWFyeSBtZW51IGl0ZW0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2lkXSguL0lTWVNfSGVhZGVyTWVudVRvcE1lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZW51IGl0ZW0gSUQsIGNhbm5vdCBiZSByZXBlYXRlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21lbnVJdGVtcz9dKC4vSVNZU19IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlYWRlck1lbnVTdWIxTWVudUl0ZW1dKC4vSVNZU19IZWFkZXJNZW51U3ViMU1lbnVJdGVtLm1kKSBcfCBudWxsJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gU3ViLW1lbnUgaXRlbQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lTWVNfSGVhZGVyTWVudVRvcE1lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZW51IGl0ZW0gdGl0bGUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaWQKCiMgSVNZU1xfSGVhZGVyTWVudVRvcE1lbnVJdGVtLmlkIHByb3BlcnR5CgpNZW51IGl0ZW0gSUQsIGNhbm5vdCBiZSByZXBlYXRlZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlkOiBzdHJpbmc7CmBgYAoKIyMjIG1lbnVpdGVtcwoKIyBJU1lTXF9IZWFkZXJNZW51VG9wTWVudUl0ZW0ubWVudUl0ZW1zIHByb3BlcnR5CgpTdWItbWVudSBpdGVtCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWVudUl0ZW1zPzogQXJyYXk8SVNZU19IZWFkZXJNZW51U3ViMU1lbnVJdGVtIHwgbnVsbD47CmBgYAoKIyMjIHRpdGxlCgojIElTWVNcX0hlYWRlck1lbnVUb3BNZW51SXRlbS50aXRsZSBwcm9wZXJ0eQoKTWVudSBpdGVtIHRpdGxlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU6IHN0cmluZzsKYGBgCg==
+# ISYS\_HeaderMenuTopMenuItem interface
+
+Top-level primary menu item
+
+## Signature
+
+```typescript
+interface ISYS_HeaderMenuTopMenuItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[id](./ISYS_HeaderMenuTopMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Menu item ID, cannot be repeated
+
+</td></tr>
+<tr><td>
+
+[menuItems?](./ISYS_HeaderMenuTopMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HeaderMenuSub1MenuItem](./ISYS_HeaderMenuSub1MenuItem.md) \| null&gt;
+
+</td><td>
+
+_(Optional)_ Sub-menu item
+
+</td></tr>
+<tr><td>
+
+[title](./ISYS_HeaderMenuTopMenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Menu item title
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### id
+
+# ISYS\_HeaderMenuTopMenuItem.id property
+
+Menu item ID, cannot be repeated
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### menuitems
+
+# ISYS\_HeaderMenuTopMenuItem.menuItems property
+
+Sub-menu item
+
+## Signature
+
+```typescript
+menuItems?: Array<ISYS_HeaderMenuSub1MenuItem | null>;
+```
+
+### title
+
+# ISYS\_HeaderMenuTopMenuItem.title property
+
+Menu item title
+
+## Signature
+
+```typescript
+title: string;
+```

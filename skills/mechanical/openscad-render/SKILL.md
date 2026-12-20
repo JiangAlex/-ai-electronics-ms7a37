@@ -1,1 +1,53 @@
-LS0tCm5hbWU6IG9wZW5zY2FkLXJlbmRlcgpkZXNjcmlwdGlvbjogIm1lY2hhbmljYWwtYWdlbnQg5bCI55So77ya5oqKIDA0X21lY2hhbmljYWwvZHJhZnRzLyDoo6HnmoQgT3BlblNDQUQg6I2J56i/6Ly45Ye65oiQIFNUTO+8jOS4puWPluW+l+WwuuWvuOWkluahhu+8iGJib3jvvInoiIcgU0hBMjU244CC5a+r5aSW5q6844CB5Zu65a6a5p+x44CB6ZaL5a2U55qE5Y+D5pW45YyW6I2J56i/77yM6ZyA6KaB56K66KqN6IO95ZCm5oiQ5b2i5oiW6YeP5ris5aSW5b2i5bC65a+45pmC5L2/55So44CCIgp2ZXJzaW9uOiAwLjEuMApwbGF0Zm9ybXM6IFtsaW51eF0KbWV0YWRhdGE6CiAgaGVybWVzOgogICAgdGFnczogW01lY2hhbmljYWwsIE9wZW5TQ0FELCBTVEwsIEVuY2xvc3VyZV0KLS0tCgojIG9wZW5zY2FkLXJlbmRlcu+8mk9wZW5TQ0FEIOiNieeov+i8uOWHuiBTVEwKCuWFiOmBteWuiCBgYWktZWxlY3Ryb25pY3Mtd29ya2Zsb3dg77yIRzDigJNHNuOAgeWtmOaqlOe0gOW+i+OAgeemgeatouS6i+mghe+8ieOAguacrCBza2lsbCDlj6rlop7liqDjgIzmiorojYnnqL/ovLjlh7rmiJAgU1RM44CN6YCZ5LiA5YCL6IO95Yqb44CCCgojIyDmjIfku6TvvIjllK/kuIDlhYHoqLHnmoTnlKjms5XvvIkKCmBgYAovaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL3NjYWRfcmVuZGVyLnB5IC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3Byb2plY3RzLzzlsIjmoYg+LzA0X21lY2hhbmljYWwvZHJhZnRzLzzmqpTlkI0+X3Y854mI5pysPl88WVlZWU1NREQ+LnNjYWQKYGBgCgotIOeUqCBgdGVybWluYWxgIOWft+ihjO+8jCoq5Y+q5Z+36KGM6YCZ5LiA5YCL5oyH5LukKirvvIzkuI3opoHliqDnrqHnt5rjgIHph43lsI7lkJHmiJblhbbku5bmjIfku6TjgIIKLSDlj4Pmlbjlv4XpoIjmmK/ntZXlsI3ot6/lvpHjgIIKLSDkuI3opoHnm7TmjqXlkbzlj6sgYG9wZW5zY2FkYO+8jOS5n+S4jeimgeeUqCBgZXhlY3V0ZV9jb2RlYO+8jOS5n+S4jeimgeiHquW3seWvq+eoi+W8j+WIhuaekCBTVEzvvIjohbPmnKzlt7Llm57lgrMgYmJveCDoiIfpq5TnqY3vvInjgIIKCiMjIOatpempnwoKMS4g55SoIGB3cml0ZV9maWxlYCDlnKggYDA0X21lY2hhbmljYWwvZHJhZnRzL2Ag5a+rIGAuc2NhZGDjgIIKICAgLSDmiYDmnInlsLrlr7jpm4bkuK3lnKjmqpTmoYjplovpoK3nmoTlj4PmlbjljYDvvIzmr4/lgIvlj4PmlbjliqDoqLvop6PmqJnmmI7jgIzlt7Lnn6UgLyDkvLDnrpcgLyDlvoXph4/muKzjgI3oiIfkvobmupDjgIIKICAgLSBgaW5jbHVkZWAgLyBgdXNlYCAvIGBpbXBvcnRgIOWPquiDveW8leeUqOWQjOS4gOWAiyBgZHJhZnRzL2Ag5YWn55qE5qqU5qGI44CCCjIuIOWft+ihjOS4iumdoueahOaMh+S7pOOAggozLiDoroDlm57lgrPnmoQgSlNPTu+8mgogICAtIGBvazogdHJ1ZWDvvJroqJjkuIsgYG91dHB1dGDjgIFgYmJveC5zaXplX21tYOOAgWBiYm94LnZvbHVtZV9tbTNg44CBYHNoYTI1NmDvvIzlr6vpgLLojYnnqL/oqqrmmI7mqpTjgIIKICAgLSBgb2s6IGZhbHNlYO+8mueFpyBgZXJyb3JgIOS/ruato+OAguiqnuazlemMr+iqpOeciyBgc3RkZXJyX3RhaWxg44CCCjQuIOimgeaUueioreioiOaZgu+8jCoq5Y+m5a2Y5paw54mI5pysKirvvIh2MC4xIOKGkiB2MC4y77yJ5YaN6Ly45Ye677yb6IWz5pys5LiN5pyD6KaG6JOL5bey5a2Y5Zyo55qEIFNUTOOAggo1LiAqKumpl+itieeJueW+teacieWBmuWHuuS+hioq77yaYmJveCDnm7jlkIzkuI3ku6PooajplovlrZTjgIHlm7rlrprmn7HlrZjlnKjjgILlnKggYC5zY2FkYCDoqLvop6Poo6HlhYjmiYvnrpfpoJDmnJ/pq5TnqY3vvIwKICAg5YaN5ZKMIGBiYm94LnZvbHVtZV9tbTNgIOavlOWwjeOAguW3rui3neaYjumhr+aZguaqouafpSBDU0cg6aCG5bqP77yI5L6L5aaC5YWIIHVuaW9uIOWbuuWumuafseWGjSBzdWJ0cmFjdAogICDlhafohZTvvIzmn7HlrZDmnIPooqvmlbTlgIvmiaPmjonvvInjgIIKCiMjIOmZkOWItu+8iOiFs+acrOacg+W8t+WItu+8iQoKfCDpmZDliLYgfCDoqqrmmI4gfAp8LS0tfC0tLXwKfCDkvY3nva4gfCDlj6romZXnkIYgYHByb2plY3RzLzzlsIjmoYg+LzA0X21lY2hhbmljYWwvZHJhZnRzLyouc2NhZGAgfAp8IOW8leeUqCB8IOS4jeiDveeUqOe1leWwjei3r+W+keOAgWB+YCDmiJYgYC4uYCB8Cnwg6KaG6JOLIHwgU1RMIOW3suWtmOWcqOWwseaLkue1lSB8Cnwg5aSn5bCPIC8g5pmC6ZaTIHwgYC5zY2FkYCDiiaQgMjU2IEtC77ybT3BlblNDQUQg5pyA5aSaIDEyMCDnp5IgfAp8IOe0gOmMhCB8IOavj+asoeWft+ihjOWvq+WFpSBgcHJvamVjdHMvPOWwiOahiD4vbG9ncy9vcGVuc2NhZC5sb2dgIHwKCiMjIOWbnuWgseaZguimgeWvq+a4healmgoKLSDpgJnmmK8qKuiNieeovyBTVEwqKu+8jOS4jeaYr+ato+W8j+ijvemAoOeJiOacrO+8iEc0IOacquaJueWHhuWJjeS4jeW+l+eVtuato+W8j+eJiO+8ieOAggotIGBiYm94YCDlj6rmmK/lpJbmoYblsLrlr7jvvIwqKuS4jeaYr+W5sua2ieaqouafpSoq77ybUENCIOiIh+WkluauvOW5sua2ieOAgeWFrOW3ruimgeWPpuWkluaqouafpeOAggotIOWTquS6m+WwuuWvuOaYr+S8sOeul+aIluW+hemHj+a4rOOAggo=
+---
+name: openscad-render
+description: "mechanical-agent 專用：把 04_mechanical/drafts/ 裡的 OpenSCAD 草稿輸出成 STL，並取得尺寸外框（bbox）與 SHA256。寫外殼、固定柱、開孔的參數化草稿，需要確認能否成形或量測外形尺寸時使用。"
+version: 0.1.0
+platforms: [linux]
+metadata:
+  hermes:
+    tags: [Mechanical, OpenSCAD, STL, Enclosure]
+---
+
+# openscad-render：OpenSCAD 草稿輸出 STL
+
+先遵守 `ai-electronics-workflow`（G0–G6、存檔紀律、禁止事項）。本 skill 只增加「把草稿輸出成 STL」這一個能力。
+
+## 指令（唯一允許的用法）
+
+```
+/home/alex_chiang/ai-electronics/tools/scripts/scad_render.py /home/alex_chiang/ai-electronics/projects/<專案>/04_mechanical/drafts/<檔名>_v<版本>_<YYYYMMDD>.scad
+```
+
+- 用 `terminal` 執行，**只執行這一個指令**，不要加管線、重導向或其他指令。
+- 參數必須是絕對路徑。
+- 不要直接呼叫 `openscad`，也不要用 `execute_code`，也不要自己寫程式分析 STL（腳本已回傳 bbox 與體積）。
+
+## 步驟
+
+1. 用 `write_file` 在 `04_mechanical/drafts/` 寫 `.scad`。
+   - 所有尺寸集中在檔案開頭的參數區，每個參數加註解標明「已知 / 估算 / 待量測」與來源。
+   - `include` / `use` / `import` 只能引用同一個 `drafts/` 內的檔案。
+2. 執行上面的指令。
+3. 讀回傳的 JSON：
+   - `ok: true`：記下 `output`、`bbox.size_mm`、`bbox.volume_mm3`、`sha256`，寫進草稿說明檔。
+   - `ok: false`：照 `error` 修正。語法錯誤看 `stderr_tail`。
+4. 要改設計時，**另存新版本**（v0.1 → v0.2）再輸出；腳本不會覆蓋已存在的 STL。
+5. **驗證特徵有做出來**：bbox 相同不代表開孔、固定柱存在。在 `.scad` 註解裡先手算預期體積，
+   再和 `bbox.volume_mm3` 比對。差距明顯時檢查 CSG 順序（例如先 union 固定柱再 subtract
+   內腔，柱子會被整個扣掉）。
+
+## 限制（腳本會強制）
+
+| 限制 | 說明 |
+|---|---|
+| 位置 | 只處理 `projects/<專案>/04_mechanical/drafts/*.scad` |
+| 引用 | 不能用絕對路徑、`~` 或 `..` |
+| 覆蓋 | STL 已存在就拒絕 |
+| 大小 / 時間 | `.scad` ≤ 256 KB；OpenSCAD 最多 120 秒 |
+| 紀錄 | 每次執行寫入 `projects/<專案>/logs/openscad.log` |
+
+## 回報時要寫清楚
+
+- 這是**草稿 STL**，不是正式製造版本（G4 未批准前不得當正式版）。
+- `bbox` 只是外框尺寸，**不是干涉檢查**；PCB 與外殼干涉、公差要另外檢查。
+- 哪些尺寸是估算或待量測。

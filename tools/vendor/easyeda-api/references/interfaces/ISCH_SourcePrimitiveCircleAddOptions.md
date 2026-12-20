@@ -1,1 +1,120 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDaXJjbGVBZGRPcHRpb25zIGludGVyZmFjZQoK5ZyG5b2i5Yib5bu66YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ2lyY2xlQWRkT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFJlbWFya3MKCuaPj+i+ueS4juWhq+WFheagt+W8j+S4jeWHuueOsOWcqOWPguaVsOS4re+8jOeUseWGhemDqOaMieeOsOacieinhOWImeWGs+WumgoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltyYWRpdXNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDaXJjbGVBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrljYrlvoQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ2lyY2xlQWRkT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5ZyG5b+DIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNpcmNsZUFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWchuW/gyBZIOWdkOaghwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByYWRpdXMKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ2lyY2xlQWRkT3B0aW9ucy5yYWRpdXMgcHJvcGVydHkKCuWNiuW+hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1czogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNpcmNsZUFkZE9wdGlvbnMueCBwcm9wZXJ0eQoK5ZyG5b+DIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNpcmNsZUFkZE9wdGlvbnMueSBwcm9wZXJ0eQoK5ZyG5b+DIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# ISCH\_SourcePrimitiveCircleAddOptions interface
+
+圆形创建选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveCircleAddOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+描边与填充样式不出现在参数中，由内部按现有规则决定
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[radius](./ISCH_SourcePrimitiveCircleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+半径
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveCircleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+圆心 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveCircleAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+圆心 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### radius
+
+# ISCH\_SourcePrimitiveCircleAddOptions.radius property
+
+半径
+
+## Signature
+
+```typescript
+radius: number;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveCircleAddOptions.x property
+
+圆心 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveCircleAddOptions.y property
+
+圆心 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

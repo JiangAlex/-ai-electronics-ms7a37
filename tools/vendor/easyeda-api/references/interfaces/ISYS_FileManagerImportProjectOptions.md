@@ -1,1 +1,227 @@
-IyBJU1lTXF9GaWxlTWFuYWdlckltcG9ydFByb2plY3RPcHRpb25zIGludGVyZmFjZQoK5a+85YWl5bel56iL5a+85YWl5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuWPguiAgyBFREEg5YmN56uvIFwqXCrlr7zlhaVcKlwqIOeql+WPo+WGheeahOmFjee9rumhuQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthc3NvY2lhdGUzRE1vZGVsP10oLi9JU1lTX0ZpbGVNYW5hZ2VySW1wb3J0UHJvamVjdE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5YWz6IGUIDNEIOaooeWeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Fzc29jaWF0ZUZvb3RwcmludD9dKC4vSVNZU19GaWxlTWFuYWdlckltcG9ydFByb2plY3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWFs+iBlOWwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2JvYXJkT3V0bGluZVNvdXJjZT9dKC4vSVNZU19GaWxlTWFuYWdlckltcG9ydFByb2plY3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU1lTXF9JbXBvcnRQcm9qZWN0Qm9hcmRPdXRsaW5lU291cmNlXSguLi9lbnVtcy9FU1lTX0ltcG9ydFByb2plY3RCb2FyZE91dGxpbmVTb3VyY2UubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnb/ovrnmoYbmnaXmupDvvIzku4UgYGZpbGVUeXBlYCDkuLogYEFsdGl1bSBEZXNpZ25lcmAg5oiWIGBQcm90ZWxgIOaXtueUn+aViO+8jOWQpuWImeWwhuiiq+W/veeVpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ltcG9ydEZvb3RwcmludE5vdGVzTGF5ZXI/XSguL0lTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblr7zlhaXlsIHoo4Xms6jph4rlsYIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbXBvcnRPcHRpb24/XSguL0lTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNZU1xfSW1wb3J0UHJvamVjdEltcG9ydE9wdGlvbl0oLi4vZW51bXMvRVNZU19JbXBvcnRQcm9qZWN0SW1wb3J0T3B0aW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a+85YWl6YCJ6aG5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NoZW1hdGljT2JqZWN0U3R5bGU/XSguL0lTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNZU1xfSW1wb3J0UHJvamVjdFNjaGVtYXRpY09iamVjdFN0eWxlXSguLi9lbnVtcy9FU1lTX0ltcG9ydFByb2plY3RTY2hlbWF0aWNPYmplY3RTdHlsZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWOn+eQhuWbvuWbvuWFg+agt+W8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZpYVNvbGRlck1hc2tFeHBhbnNpb24/XSguL0lTWVNfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNZU1xfSW1wb3J0UHJvamVjdFZpYVNvbGRlck1hc2tFeHBhbnNpb25dKC4uL2VudW1zL0VTWVNfSW1wb3J0UHJvamVjdFZpYVNvbGRlck1hc2tFeHBhbnNpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDov4flrZTpmLvnhIrmianlsZXvvIzku4UgYGZpbGVUeXBlYCDkuLogYEFsdGl1bSBEZXNpZ25lcmAg5oiWIGBQcm90ZWxgIOaXtueUn+aViO+8jOWQpuWImeWwhuiiq+W/veeVpQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhc3NvY2lhdGUzZG1vZGVsCgojIElTWVNcX0ZpbGVNYW5hZ2VySW1wb3J0UHJvamVjdE9wdGlvbnMuYXNzb2NpYXRlM0RNb2RlbCBwcm9wZXJ0eQoK5piv5ZCm5YWz6IGUIDNEIOaooeWeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFzc29jaWF0ZTNETW9kZWw/OiBib29sZWFuOwpgYGAKCiMjIyBhc3NvY2lhdGVmb290cHJpbnQKCiMgSVNZU1xfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5hc3NvY2lhdGVGb290cHJpbnQgcHJvcGVydHkKCuaYr+WQpuWFs+iBlOWwgeijhQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFzc29jaWF0ZUZvb3RwcmludD86IGJvb2xlYW47CmBgYAoKIyMjIGJvYXJkb3V0bGluZXNvdXJjZQoKIyBJU1lTXF9GaWxlTWFuYWdlckltcG9ydFByb2plY3RPcHRpb25zLmJvYXJkT3V0bGluZVNvdXJjZSBwcm9wZXJ0eQoK5p2/6L655qGG5p2l5rqQ77yM5LuFIGBmaWxlVHlwZWAg5Li6IGBBbHRpdW0gRGVzaWduZXJgIOaIliBgUHJvdGVsYCDml7bnlJ/mlYjvvIzlkKbliJnlsIbooqvlv73nlaUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2FyZE91dGxpbmVTb3VyY2U/OiBFU1lTX0ltcG9ydFByb2plY3RCb2FyZE91dGxpbmVTb3VyY2U7CmBgYAoKIyMjIGltcG9ydGZvb3RwcmludG5vdGVzbGF5ZXIKCiMgSVNZU1xfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy5pbXBvcnRGb290cHJpbnROb3Rlc0xheWVyIHByb3BlcnR5CgrmmK/lkKblr7zlhaXlsIHoo4Xms6jph4rlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbXBvcnRGb290cHJpbnROb3Rlc0xheWVyPzogYm9vbGVhbjsKYGBgCgojIyMgaW1wb3J0b3B0aW9uCgojIElTWVNcX0ZpbGVNYW5hZ2VySW1wb3J0UHJvamVjdE9wdGlvbnMuaW1wb3J0T3B0aW9uIHByb3BlcnR5Cgrlr7zlhaXpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbXBvcnRPcHRpb24/OiBFU1lTX0ltcG9ydFByb2plY3RJbXBvcnRPcHRpb247CmBgYAoKIyMjIHNjaGVtYXRpY29iamVjdHN0eWxlCgojIElTWVNcX0ZpbGVNYW5hZ2VySW1wb3J0UHJvamVjdE9wdGlvbnMuc2NoZW1hdGljT2JqZWN0U3R5bGUgcHJvcGVydHkKCuWOn+eQhuWbvuWbvuWFg+agt+W8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY09iamVjdFN0eWxlPzogRVNZU19JbXBvcnRQcm9qZWN0U2NoZW1hdGljT2JqZWN0U3R5bGU7CmBgYAoKIyMjIHZpYXNvbGRlcm1hc2tleHBhbnNpb24KCiMgSVNZU1xfRmlsZU1hbmFnZXJJbXBvcnRQcm9qZWN0T3B0aW9ucy52aWFTb2xkZXJNYXNrRXhwYW5zaW9uIHByb3BlcnR5Cgrov4flrZTpmLvnhIrmianlsZXvvIzku4UgYGZpbGVUeXBlYCDkuLogYEFsdGl1bSBEZXNpZ25lcmAg5oiWIGBQcm90ZWxgIOaXtueUn+aViO+8jOWQpuWImeWwhuiiq+W/veeVpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpYVNvbGRlck1hc2tFeHBhbnNpb24/OiBFU1lTX0ltcG9ydFByb2plY3RWaWFTb2xkZXJNYXNrRXhwYW5zaW9uOwpgYGAK
+# ISYS\_FileManagerImportProjectOptions interface
+
+导入工程导入参数
+
+## Signature
+
+```typescript
+interface ISYS_FileManagerImportProjectOptions
+```
+
+## Remarks
+
+参考 EDA 前端 \*\*导入\*\* 窗口内的配置项
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[associate3DModel?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否关联 3D 模型
+
+</td></tr>
+<tr><td>
+
+[associateFootprint?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否关联封装
+
+</td></tr>
+<tr><td>
+
+[boardOutlineSource?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_ImportProjectBoardOutlineSource](../enums/ESYS_ImportProjectBoardOutlineSource.md)
+
+</td><td>
+
+_(Optional)_ 板边框来源，仅 `fileType` 为 `Altium Designer` 或 `Protel` 时生效，否则将被忽略
+
+</td></tr>
+<tr><td>
+
+[importFootprintNotesLayer?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否导入封装注释层
+
+</td></tr>
+<tr><td>
+
+[importOption?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_ImportProjectImportOption](../enums/ESYS_ImportProjectImportOption.md)
+
+</td><td>
+
+_(Optional)_ 导入选项
+
+</td></tr>
+<tr><td>
+
+[schematicObjectStyle?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_ImportProjectSchematicObjectStyle](../enums/ESYS_ImportProjectSchematicObjectStyle.md)
+
+</td><td>
+
+_(Optional)_ 原理图图元样式
+
+</td></tr>
+<tr><td>
+
+[viaSolderMaskExpansion?](./ISYS_FileManagerImportProjectOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_ImportProjectViaSolderMaskExpansion](../enums/ESYS_ImportProjectViaSolderMaskExpansion.md)
+
+</td><td>
+
+_(Optional)_ 过孔阻焊扩展，仅 `fileType` 为 `Altium Designer` 或 `Protel` 时生效，否则将被忽略
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### associate3dmodel
+
+# ISYS\_FileManagerImportProjectOptions.associate3DModel property
+
+是否关联 3D 模型
+
+## Signature
+
+```typescript
+associate3DModel?: boolean;
+```
+
+### associatefootprint
+
+# ISYS\_FileManagerImportProjectOptions.associateFootprint property
+
+是否关联封装
+
+## Signature
+
+```typescript
+associateFootprint?: boolean;
+```
+
+### boardoutlinesource
+
+# ISYS\_FileManagerImportProjectOptions.boardOutlineSource property
+
+板边框来源，仅 `fileType` 为 `Altium Designer` 或 `Protel` 时生效，否则将被忽略
+
+## Signature
+
+```typescript
+boardOutlineSource?: ESYS_ImportProjectBoardOutlineSource;
+```
+
+### importfootprintnoteslayer
+
+# ISYS\_FileManagerImportProjectOptions.importFootprintNotesLayer property
+
+是否导入封装注释层
+
+## Signature
+
+```typescript
+importFootprintNotesLayer?: boolean;
+```
+
+### importoption
+
+# ISYS\_FileManagerImportProjectOptions.importOption property
+
+导入选项
+
+## Signature
+
+```typescript
+importOption?: ESYS_ImportProjectImportOption;
+```
+
+### schematicobjectstyle
+
+# ISYS\_FileManagerImportProjectOptions.schematicObjectStyle property
+
+原理图图元样式
+
+## Signature
+
+```typescript
+schematicObjectStyle?: ESYS_ImportProjectSchematicObjectStyle;
+```
+
+### viasoldermaskexpansion
+
+# ISYS\_FileManagerImportProjectOptions.viaSolderMaskExpansion property
+
+过孔阻焊扩展，仅 `fileType` 为 `Altium Designer` 或 `Protel` 时生效，否则将被忽略
+
+## Signature
+
+```typescript
+viaSolderMaskExpansion?: ESYS_ImportProjectViaSolderMaskExpansion;
+```

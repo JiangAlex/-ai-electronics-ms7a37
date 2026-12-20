@@ -1,1 +1,5 @@
-IyDmnKzlnLDmqKHlnovlr6vmqpTmuKzoqaYKCuWwjeaHiemXnOWNoe+8mkc177yI6I2J56i/77yJCgrni4DmhYvvvJpBSSDojYnnqL/vvIzlvoXogIHpl4bnorroqo0=
+# 本地模型寫檔測試
+
+對應關卡：G5（草稿）
+
+狀態：AI 草稿，待老闆確認

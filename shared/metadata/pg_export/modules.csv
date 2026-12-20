@@ -1,1 +1,2 @@
-aWQsbW9kdWxlX2tleSxuYW1lLHJldmlzaW9uLGRlc2NyaXB0aW9uLHN0YXR1cyxvd25lcl9yb2xlLHNvdXJjZV9wYXRoLGNyZWF0ZWRfYXQsdXBkYXRlZF9hdAoxLHBvd2VyLmVzcDMyczNfY29yZSwiRVNQMzItUzMgQ29yZSBQb3dlciBCbG9jayIsdjAuMSwiV1JPT00tMSBzdXBwbHkgcmFpbHM6IDNWMyBidWNrLWJvb3N0ICsgYnVsay9kZWNvdXBsaW5nIHBlciAwNjAzIHBvbGljeSIsZHJhZnQsZWxlY3Ryb25pY3MsLCIyMDI2LTEyLTE5IDE0OjI3OjU3IiwiMjAyNi0xMi0xOSAxNDoyNzo1NyIK
+id,module_key,name,revision,description,status,owner_role,source_path,created_at,updated_at
+1,power.esp32s3_core,"ESP32-S3 Core Power Block",v0.1,"WROOM-1 supply rails: 3V3 buck-boost + bulk/decoupling per 0603 policy",draft,electronics,,"2026-12-19 14:27:57","2026-12-19 14:27:57"

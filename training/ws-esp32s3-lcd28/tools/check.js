@@ -1,1 +1,22 @@
-Ly8gY2hlY2suanMg4oCUIEtpcm8gdGVhY2hpbmcgdG9vbC4gV2hvbGUtcGFnZSBuZXRsaXN0IChkZXNpZ25hdG9yLXBpbiAtPiBuZXQpICsgRVJDIGxpc3QgYW5kIHBhc3MgZmxhZy4KLy8gYXJncyA9IHsgcGFnZSB9Ci8vIG9wZW4gdGhlIHBhZ2UgYW5kIHdhaXQgdW50aWwgdGhlIGNhbnZhcyBBUEkgYW5zd2VycyAoYSBmcmVzaCBzZXNzaW9uIG5lZWRzIGEgZmV3IHNlY29uZHMpCmFzeW5jIGZ1bmN0aW9uIG9wZW5QYWdlKHV1aWQpIHsKICBmb3IgKGxldCBpID0gMDsgaSA8IDQwOyBpKyspIHsKICAgIHRyeSB7IGF3YWl0IGVkYS5kbXRfRWRpdG9yQ29udHJvbC5vcGVuRG9jdW1lbnQodXVpZCk7IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmdldEFsbCgpOyByZXR1cm47IH0KICAgIGNhdGNoIChlKSB7IGlmIChpID09PSAzOSkgdGhyb3cgbmV3IEVycm9yKGBwYWdlICR7dXVpZH0gZGlkIG5vdCBiZWNvbWUgYWN0aXZlOiAke2V9YCk7IH0KICAgIGF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCA1MDApKTsKICB9Cn0KYXdhaXQgb3BlblBhZ2UoX19DTElfXy5hcmdzLnBhZ2UpOwpjb25zdCBuID0gSlNPTi5wYXJzZShhd2FpdCBlZGEuc2NoX05ldGxpc3QuZ2V0TmV0bGlzdCgpKTsKY29uc3QgcGluTmV0cyA9IHt9Owpmb3IgKGNvbnN0IGMgb2YgT2JqZWN0LnZhbHVlcyhuLmNvbXBvbmVudHMgfHwge30pKSB7CiAgY29uc3QgZCA9IGMucHJvcHMgJiYgYy5wcm9wcy5EZXNpZ25hdG9yOyBpZiAoIWQpIGNvbnRpbnVlOwogIGZvciAoY29uc3QgW3Bpbiwgdl0gb2YgT2JqZWN0LmVudHJpZXMoYy5waW5JbmZvTWFwIHx8IHt9KSkgcGluTmV0c1tgJHtkfS0ke3Bpbn1gXSA9IHYubmV0Owp9CmNvbnN0IGVyY0xpc3QgPSBhd2FpdCBlZGEuc2NoX0RyYy5jaGVjayhmYWxzZSwgZmFsc2UsIHRydWUpOwpjb25zdCBlcmNQYXNzID0gYXdhaXQgZWRhLnNjaF9EcmMuY2hlY2soZmFsc2UsIGZhbHNlLCBmYWxzZSk7CmNvbnN0IHNob3J0ZWQgPSAoZXJjTGlzdCB8fCBbXSkuZmlsdGVyKGUgPT4gZS5ydWxlID09PSAiR0xPQkFMTkVUU0hPUlRFRCIpOwpyZXR1cm4geyBwaW5OZXRzLCBlcmNQYXNzLCBlcmNDb3VudDogKGVyY0xpc3QgfHwgW10pLmxlbmd0aCwgc2hvcnRlZDogc2hvcnRlZC5sZW5ndGgsCiAgICAgICAgIGVyYzogKGVyY0xpc3QgfHwgW10pLm1hcChlID0+ICh7IHR5cGU6IGUudHlwZSwgcnVsZTogZS5ydWxlLCBuZXQ6IGUubmV0LCBpdGVtczogKGUucHJpbWl0aXZlcyB8fCBbXSkubWFwKHAgPT4gcC5kZXNpZ25hdG9yID8gYCR7cC5kZXNpZ25hdG9yfS4ke3AubmFtZX1gIDogcC5uYW1lKSB9KSkgfTsK
+// check.js — Kiro teaching tool. Whole-page netlist (designator-pin -> net) + ERC list and pass flag.
+// args = { page }
+// open the page and wait until the canvas API answers (a fresh session needs a few seconds)
+async function openPage(uuid) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(uuid); await eda.sch_PrimitiveComponent.getAll(); return; }
+    catch (e) { if (i === 39) throw new Error(`page ${uuid} did not become active: ${e}`); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+await openPage(__CLI__.args.page);
+const n = JSON.parse(await eda.sch_Netlist.getNetlist());
+const pinNets = {};
+for (const c of Object.values(n.components || {})) {
+  const d = c.props && c.props.Designator; if (!d) continue;
+  for (const [pin, v] of Object.entries(c.pinInfoMap || {})) pinNets[`${d}-${pin}`] = v.net;
+}
+const ercList = await eda.sch_Drc.check(false, false, true);
+const ercPass = await eda.sch_Drc.check(false, false, false);
+const shorted = (ercList || []).filter(e => e.rule === "GLOBALNETSHORTED");
+return { pinNets, ercPass, ercCount: (ercList || []).length, shorted: shorted.length,
+         erc: (ercList || []).map(e => ({ type: e.type, rule: e.rule, net: e.net, items: (e.primitives || []).map(p => p.designator ? `${p.designator}.${p.name}` : p.name) })) };

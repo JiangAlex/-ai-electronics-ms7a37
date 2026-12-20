@@ -1,1 +1,15 @@
-IyBUUGNiVmlhIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJWSUEiLCJ0aWNrZXQiOjEzNCwiaWQiOiJjMzQ0NzNmMWVmNjNmNTMyIn18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMSIsIm5ldE5hbWUiOiIxMjMiLCJydWxlTmFtZSI6IiIsImNlbnRlclgiOjQ1MCwiY2VudGVyWSI6ODU1LCJob2xlRGlhbWV0ZXIiOjEyLjAwNzgsInZpYURpYW1ldGVyIjoyNC4wMTU4LCJ2aWFUeXBlIjoiTk9STUFMIiwidG9wU29sZGVyRXhwYW5zaW9uIjpudWxsLCJib3R0b21Tb2xkZXJFeHBhbnNpb24iOm51bGwsInpJbmRleCI6LTEsImxvY2tlZCI6ZmFsc2UsInVudXNlZElubmVyTGF5ZXJzIjpbXSwicHJvcGFnYXRpb25EZWxheSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3ZpYS5tZCkKCg==
+# TPcbVia 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"VIA","ticket":134,"id":"c34473f1ef63f532"}||{"partitionId":"","groupId":"1","netName":"123","ruleName":"","centerX":450,"centerY":855,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"zIndex":-1,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/via.md)
+

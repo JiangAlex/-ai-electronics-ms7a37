@@ -1,1 +1,7 @@
-IyDoqK3oqIjmsbrnrZbntIDpjIQKCuWwiOahiO+8mnt7UFJPSkVDVF9OQU1FfX0KCnwg57eo6JmfIHwg5pel5pyfIHwg5rG6562WIHwg55CG55SxIC8g5pu/5Luj5pa55qGIIHwg5o+Q5Ye66ICFIHwg6ICB6ZeG56K66KqNIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IEQtMDAxIHwgfCB8IHwgfCDlvoXnorroqo0gfAo=
+# 設計決策紀錄
+
+專案：{{PROJECT_NAME}}
+
+| 編號 | 日期 | 決策 | 理由 / 替代方案 | 提出者 | 老闆確認 |
+|---|---|---|---|---|---|
+| D-001 | | | | | 待確認 |

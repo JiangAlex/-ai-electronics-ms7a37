@@ -1,1 +1,223 @@
-IyBDaGVja0JveFByb3BzIGludGVyZmFjZQoK5aSN6YCJ5qGG57uE5Lu277ya5Y+v5Yu+6YCJ55qE54q25oCB5o6n5Lu2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIENoZWNrQm94UHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoZWNrZWQ/XSguL0NoZWNrQm94UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBTZWxlY3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXNhYmxlZD9dKC4vQ2hlY2tCb3hQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIERpc2FibGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbmRldGVybWluYXRlP10oLi9DaGVja0JveFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNiumAieeKtuaAge+8iOWFqOmAiS/ljYrpgInkuInmgIHvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lP10oLi9DaGVja0JveFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hlY2tib3ggbmFtZSAodGhlIGZvcm0gYG5hbWVgIGF0dHJpYnV0ZSkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vQ2hlY2tCb3hQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooY2hlY2tlZDogYm9vbGVhbikgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YCJ5Lit54q25oCB5Y+Y5YyW5pe26Kem5Y+R77yM5Y+C5pWw5Li65pyA5paw6YCJ5Lit5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25seUNoYW5nZUJ5Qm94P10oLi9DaGVja0JveFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdGhlIHN0YXRlIGNhbiBvbmx5IGJlIGNoYW5nZWQgYnkgY2xpY2tpbmcgdGhlIGNoZWNrYm94IGl0c2VsZgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHQ/XSguL0NoZWNrQm94UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBUZXh0IGRpc3BsYXllZCBuZXh0IHRvIHRoZSBjaGVja2JveAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjaGVja2VkCgojIENoZWNrQm94UHJvcHMuY2hlY2tlZCBwcm9wZXJ0eQoKV2hldGhlciBTZWxlY3QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGVja2VkPzogYm9vbGVhbjsKYGBgCgojIyMgZGlzYWJsZWQKCiMgQ2hlY2tCb3hQcm9wcy5kaXNhYmxlZCBwcm9wZXJ0eQoKV2hldGhlciBEaXNhYmxlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWQ/OiBib29sZWFuOwpgYGAKCiMjIyBpbmRldGVybWluYXRlCgojIENoZWNrQm94UHJvcHMuaW5kZXRlcm1pbmF0ZSBwcm9wZXJ0eQoK5Y2K6YCJ54q25oCB77yI5YWo6YCJL+WNiumAieS4ieaAge+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmluZGV0ZXJtaW5hdGU/OiBib29sZWFuOwpgYGAKCiMjIyBuYW1lCgojIENoZWNrQm94UHJvcHMubmFtZSBwcm9wZXJ0eQoKQ2hlY2tib3ggbmFtZSAodGhlIGZvcm0gYG5hbWVgIGF0dHJpYnV0ZSkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBvbmNoYW5nZQoKIyBDaGVja0JveFByb3BzLm9uQ2hhbmdlIHByb3BlcnR5CgrpgInkuK3nirbmgIHlj5jljJbml7bop6blj5HvvIzlj4LmlbDkuLrmnIDmlrDpgInkuK3lgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNoYW5nZT86IChjaGVja2VkOiBib29sZWFuKSA9PiB2b2lkOwpgYGAKCiMjIyBvbmx5Y2hhbmdlYnlib3gKCiMgQ2hlY2tCb3hQcm9wcy5vbmx5Q2hhbmdlQnlCb3ggcHJvcGVydHkKCldoZXRoZXIgdGhlIHN0YXRlIGNhbiBvbmx5IGJlIGNoYW5nZWQgYnkgY2xpY2tpbmcgdGhlIGNoZWNrYm94IGl0c2VsZgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9ubHlDaGFuZ2VCeUJveD86IGJvb2xlYW47CmBgYAoKIyMjIHRleHQKCiMgQ2hlY2tCb3hQcm9wcy50ZXh0IHByb3BlcnR5CgpUZXh0IGRpc3BsYXllZCBuZXh0IHRvIHRoZSBjaGVja2JveAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRleHQ/OiBzdHJpbmc7CmBgYAo=
+# CheckBoxProps interface
+
+复选框组件：可勾选的状态控件
+
+## Signature
+
+```typescript
+interface CheckBoxProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checked?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Select
+
+</td></tr>
+<tr><td>
+
+[disabled?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Disable
+
+</td></tr>
+<tr><td>
+
+[indeterminate?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 半选状态（全选/半选三态）
+
+</td></tr>
+<tr><td>
+
+[name?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Checkbox name (the form `name` attribute)
+
+</td></tr>
+<tr><td>
+
+[onChange?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+(checked: boolean) =&gt; void
+
+</td><td>
+
+_(Optional)_ 选中状态变化时触发，参数为最新选中值
+
+</td></tr>
+<tr><td>
+
+[onlyChangeByBox?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether the state can only be changed by clicking the checkbox itself
+
+</td></tr>
+<tr><td>
+
+[text?](./CheckBoxProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text displayed next to the checkbox
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checked
+
+# CheckBoxProps.checked property
+
+Whether Select
+
+## Signature
+
+```typescript
+checked?: boolean;
+```
+
+### disabled
+
+# CheckBoxProps.disabled property
+
+Whether Disable
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### indeterminate
+
+# CheckBoxProps.indeterminate property
+
+半选状态（全选/半选三态）
+
+## Signature
+
+```typescript
+indeterminate?: boolean;
+```
+
+### name
+
+# CheckBoxProps.name property
+
+Checkbox name (the form `name` attribute)
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### onchange
+
+# CheckBoxProps.onChange property
+
+选中状态变化时触发，参数为最新选中值
+
+## Signature
+
+```typescript
+onChange?: (checked: boolean) => void;
+```
+
+### onlychangebybox
+
+# CheckBoxProps.onlyChangeByBox property
+
+Whether the state can only be changed by clicking the checkbox itself
+
+## Signature
+
+```typescript
+onlyChangeByBox?: boolean;
+```
+
+### text
+
+# CheckBoxProps.text property
+
+Text displayed next to the checkbox
+
+## Signature
+
+```typescript
+text?: string;
+```

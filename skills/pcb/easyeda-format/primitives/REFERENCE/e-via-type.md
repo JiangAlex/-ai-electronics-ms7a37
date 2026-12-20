@@ -1,1 +1,28 @@
-IyBFVmlhVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCui/h+WtlOexu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgTk9STUFMYCB8IHN0cmluZyB8IOmAmuWtlCjmma7pgJrov4flrZQpIHwKfCBgQkxJTkRgIHwgc3RyaW5nIHwg55uy5Z+L5a2UIHwKfCBgU1VUVVJFYCB8IHN0cmluZyB8IOe8neWQiOWtlCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS12aWEtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtdmlhLXR5cGUubWQpCgo=
+# EViaType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+过孔类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NORMAL` | string | 通孔(普通过孔) |
+| `BLIND` | string | 盲埋孔 |
+| `SUTURE` | string | 缝合孔 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-via-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-via-type.md)
+

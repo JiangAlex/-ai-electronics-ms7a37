@@ -1,1 +1,44 @@
-IyBUUnVsZVdpcmUKCj4g6L+U5ZueIFtQQ0Ig5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQoKIyMg5a6a5LmJCgrorr7orqHop4TliJkKCuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirplK7lvI8gaWQqKiDigJTigJQg55uY5LiK5piv5pWw57uE5LiyIGBbIlJVTEUiLCDop4TliJnnsbvlnossIOinhOWImeWQjV1gCu+8iOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKe+8ie+8jOeUseacrOexu+Wei+eahApgcnVsZVR5cGVgIOS4jiBgcnVsZU5hbWVgICoq5Lik5Liq5a2X5q61KirmjInov5nkuKrpobrluo/mi7zmiJDjgIIK4pqg77iPICoq5YaZ55uY5pe26L+Z5Lik5Liq5a2X5q615Lya5LuO6L296I236YeM5Yig5o6JKirvvIjlj6rlrZjlnKjkuo4gaWTvvInvvIzor7vnm5jml7blho3ku44gaWQg6L+Y5Y6f5Zue5p2l4oCU4oCUCuaJgOS7pSoq6L296I236YeM55yL5LiN5Yiw5a6D5Lus77yM5LiN6KaB5Lul5Li65piv5ryP5YaZKirjgIIKCuacrOexu+Wei+S4jiBbVFJ1bGVTZWxlY3RvcldpcmVdKC4vcnVsZV9zZWxlY3Rvci5tZCkg6YWN5aWX77ya6KeE5YiZ5YaF5a655Zyo5pys57G75Z6L55qEIGBydWxlQ29udGV4dGDvvIzogIzor6Xop4TliJnkvZznlKjlnKjlk6rkupvlr7nosaHkuIoK55SxIFtUUnVsZVNlbGVjdG9yV2lyZV0oLi9ydWxlX3NlbGVjdG9yLm1kKSDnmoQgYHJ1bGVTZWxlY3RgIOWGs+Wumu+8jGBUUnVsZVNlbGVjdG9yLnJ1bGVLZXlWYWx1ZWAg5YaN5oyJ6KeE5YiZ57G75Z6L5oyH5ZCR5pys57G75Z6L55qEIGBydWxlTmFtZWDjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBydWxlU3RhdGUgfCBbRVJ1bGVTdGF0dXNdKC4uL1JFRkVSRU5DRS9lLXJ1bGUtc3RhdHVzLm1kKSB8IOKckyB8IC0gfCDlj5blgLzojIPlm7TvvJpOT1JNQUzvvIjmma7pgJrop4TliJnvvInjgIFERUZBVUxU77yI6buY6K6k6KeE5YiZ77yJIHwKfCBydWxlQ29udGV4dCB8IFRSdWxlQ29udGV4dFtbRVJ1bGVUeXBlXSguLi9SRUZFUkVOQ0UvZS1ydWxlLXR5cGUubWQpXSB8IOKckyB8IC0gfCDop4TliJnlhoXlrrnvvJpFREEg6Ieq5bex5Yaz5a6aIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXJ1bGUtd2lyZS5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHJ1bGVTdGF0ZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBydWxlQ29udGV4dGA6IOW/hemcgOWtl+autSB8CnwgZW51bSB8IEVSUk9SIHwgYHJ1bGVTdGF0ZWA6IOWFgeiuuOWAvDogTk9STUFMLCBERUZBVUxUIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BDQi90LXJ1bGUtd2lyZS5tZCkKCg==
+# TRuleWire
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+设计规则
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `["RULE", 规则类型, 规则名]`
+（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)），由本类型的
+`ruleType` 与 `ruleName` **两个字段**按这个顺序拼成。
+⚠️ **写盘时这两个字段会从载荷里删掉**（只存在于 id），读盘时再从 id 还原回来——
+所以**载荷里看不到它们，不要以为是漏写**。
+
+本类型与 [TRuleSelectorWire](./rule_selector.md) 配套：规则内容在本类型的 `ruleContext`，而该规则作用在哪些对象上
+由 [TRuleSelectorWire](./rule_selector.md) 的 `ruleSelect` 决定，`TRuleSelector.ruleKeyValue` 再按规则类型指向本类型的 `ruleName`。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| ruleState | [ERuleStatus](../REFERENCE/e-rule-status.md) | ✓ | - | 取值范围：NORMAL（普通规则）、DEFAULT（默认规则） |
+| ruleContext | TRuleContext[[ERuleType](../REFERENCE/e-rule-type.md)] | ✓ | - | 规则内容：EDA 自己决定 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-rule-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `ruleState`: 必需字段 |
+| required | ERROR | `ruleContext`: 必需字段 |
+| enum | ERROR | `ruleState`: 允许值: NORMAL, DEFAULT |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-rule-wire.md)
+

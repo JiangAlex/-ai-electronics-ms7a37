@@ -1,1 +1,89 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBcmNBZGRPcHRpb25zIGludGVyZmFjZQoK5ZyG5byn5Yib5bu66YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQXJjQWRkT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3VydmVdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBcmNBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrlvKfluqblvK/mm7LnqIvluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb2ludHNdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBcmNBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O0FycmF5Jmx0O251bWJlciZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCuWchuW8p+i1t+atoueCueWdkOagh+e7hAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjdXJ2ZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBcmNBZGRPcHRpb25zLmN1cnZlIHByb3BlcnR5CgrlvKfluqblvK/mm7LnqIvluqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjdXJ2ZTogbnVtYmVyOwpgYGAKCiMjIyBwb2ludHMKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQXJjQWRkT3B0aW9ucy5wb2ludHMgcHJvcGVydHkKCuWchuW8p+i1t+atoueCueWdkOagh+e7hAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBvaW50czogQXJyYXk8QXJyYXk8bnVtYmVyPj47CmBgYAo=
+# ISCH\_SourcePrimitiveArcAddOptions interface
+
+圆弧创建选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveArcAddOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[curve](./ISCH_SourcePrimitiveArcAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+弧度弯曲程度
+
+</td></tr>
+<tr><td>
+
+[points](./ISCH_SourcePrimitiveArcAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+圆弧起止点坐标组
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### curve
+
+# ISCH\_SourcePrimitiveArcAddOptions.curve property
+
+弧度弯曲程度
+
+## Signature
+
+```typescript
+curve: number;
+```
+
+### points
+
+# ISCH\_SourcePrimitiveArcAddOptions.points property
+
+圆弧起止点坐标组
+
+## Signature
+
+```typescript
+points: Array<Array<number>>;
+```

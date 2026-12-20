@@ -1,1 +1,12 @@
-IyBsb2dzLyDmqpTmoYjliIbpoZ7vvIgyMDI2LTEyLTE1IOiAgemXhuaMh+ekuu+8jFJlZG1pbmUgIzE1N++8iQoKfCDkvY3nva4gfCDmlL7ku4DpurwgfCDoqrDlr6sgfAp8LS0tfC0tLXwtLS18CnwgYGxvZ3Mvd29ya2xvZy5tZGDjgIFgbG9ncy9uZXh0X3dvcmsubWRgIHwg5bel5L2c57SA6YyE44CB5b6F6L6m77yI5Y+q5paw5aKe77yM5LiN5pS56IiK57SA6YyE77yJIHwg5Lu75L2VIEFnZW50IHwKfCBgbG9ncy9kaXNwYXRjaC9gIHwg5Lqk5qOS56i/44CB5YiG5rS+6KiK5oGv77yIYGRpc3BhdGNoXzzkuLvpoYw+XzzniYg+Xzzml6XmnJ8+Lm1kYO+8iSB8IFBNIHwKfCBgbG9ncy93b3JrbG9nL2AgfCDlkITovKrnmoToqbPntLDlt6XkvZzntIDpjITvvIhgd29ya2xvZ1885Li76aGMPl885pel5pyfPi5tZGDvvIkgfCDlkIQgQWdlbnQgfAp8IGBsb2dzL3ZlcmlmeS9gIHwg6amX566X44CB5qC45bCN44CB5p+l6K2J55So55qE57SA6YyE6IiH57WQ5p6cIHwgUE3vvI/lkIQgQWdlbnQgfAp8IGBsb2dzL2Jhay9gIHwgR0FURVMubWTjgIFERUNJU0lPTlMubWQg5L+u5pS55YmN55qE5YKZ5Lu9IHwgUE0gfAp8IGBsb2dzL2dhdGVfYXBwcm92YWxzLmpzb25sYOOAgWBwYXJ0X2xvb2t1cC5sb2dg44CBYGZyZWVjYWQubG9nYOOAgWBvcGVuc2NhZC5sb2dgIHwg5bel5YW36Ieq5YuV5a+r5YWl77yM5LiN6KaB5pCs5YuVIHwg5bel5YW3IHwKCuimj+WJh++8muS4jeimgeaKiuaWsOaqlOebtOaOpeS4n+WcqCBgbG9ncy9gIOagueebrumMhO+8jOS+neS4iuihqOaUvumAsuWtkOizh+aWmeWkvu+8m+eUqOWujOS4lOaykuacieiiqyBHQVRFUy5tZO+8j0RFQ0lTSU9OUy5tZCDlvJXnlKjnmoTmmqvlrZjmqpTopoHliKrpmaTjgIIK
+# logs/ 檔案分類（2026-12-15 老闆指示，Redmine #157）
+
+| 位置 | 放什麼 | 誰寫 |
+|---|---|---|
+| `logs/worklog.md`、`logs/next_work.md` | 工作紀錄、待辦（只新增，不改舊紀錄） | 任何 Agent |
+| `logs/dispatch/` | 交棒稿、分派訊息（`dispatch_<主題>_<版>_<日期>.md`） | PM |
+| `logs/worklog/` | 各輪的詳細工作紀錄（`worklog_<主題>_<日期>.md`） | 各 Agent |
+| `logs/verify/` | 驗算、核對、查證用的紀錄與結果 | PM／各 Agent |
+| `logs/bak/` | GATES.md、DECISIONS.md 修改前的備份 | PM |
+| `logs/gate_approvals.jsonl`、`part_lookup.log`、`freecad.log`、`openscad.log` | 工具自動寫入，不要搬動 | 工具 |
+
+規則：不要把新檔直接丟在 `logs/` 根目錄，依上表放進子資料夾；用完且沒有被 GATES.md／DECISIONS.md 引用的暫存檔要刪除。

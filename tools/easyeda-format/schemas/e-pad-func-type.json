@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJOT1JNQUwiLAogICAgIlRFU1QiLAogICAgIk1BUktFUiIKICBdLAogICJlbnVtRGVzY3JpcHRpb25zIjogewogICAgIk5PUk1BTCI6ICLmma7pgJrnhIrnm5giLAogICAgIlRFU1QiOiAi5rWL6K+V54K5IiwKICAgICJNQVJLRVIiOiAi5qCH6K+G54K5IgogIH0sCiAgImRlc2NyaXB0aW9uIjogIueEiuebmOWKn+iDveexu+WeiyIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "NORMAL",
+    "TEST",
+    "MARKER"
+  ],
+  "enumDescriptions": {
+    "NORMAL": "普通焊盘",
+    "TEST": "测试点",
+    "MARKER": "标识点"
+  },
+  "description": "焊盘功能类型"
+}

@@ -1,1 +1,119 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNPcHRpb25zIGludGVyZmFjZQoK5Yib5bu65Y6f55CG5Zu+6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlU2NoZW1hdGljQWRkU2NoZW1hdGljT3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuS4jeaMh+WumiBgc2NoZW1hdGljTmFtZWAg5pe255Sx5YaF6YOo5oyJ546w5pyJ6KeE5YiZ5ZG95ZCNCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvYXJkTmFtZT9dKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y6f55CG5Zu+5omA5bGe5p2/5a2Q5ZCN56ew77yM55yB55Wl5YiZ5b2S5YWl6buY6K6k5p2/5a2QCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlU2NoZW1hdGljQWRkU2NoZW1hdGljT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2hlbWF0aWNOYW1lP10oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY0FkZFNjaGVtYXRpY09wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljp/nkIblm77lkI3np7DvvIznnIHnlaXliJnnlLHlhoXpg6jmjInnjrDmnInop4TliJnlkb3lkI0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9hcmRuYW1lCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY0FkZFNjaGVtYXRpY09wdGlvbnMuYm9hcmROYW1lIHByb3BlcnR5Cgrljp/nkIblm77miYDlsZ7mnb/lrZDlkI3np7DvvIznnIHnlaXliJnlvZLlhaXpu5jorqTmnb/lrZAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2FyZE5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCgojIyMgc2NoZW1hdGljbmFtZQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNPcHRpb25zLnNjaGVtYXRpY05hbWUgcHJvcGVydHkKCuWOn+eQhuWbvuWQjeensO+8jOecgeeVpeWImeeUseWGhemDqOaMieeOsOacieinhOWImeWRveWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY05hbWU/OiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceSchematicAddSchematicOptions interface
+
+创建原理图选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicAddSchematicOptions
+```
+
+## Remarks
+
+不指定 `schematicName` 时由内部按现有规则命名
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName?](./IDMT_SourceSchematicAddSchematicOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 原理图所属板子名称，省略则归入默认板子
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceSchematicAddSchematicOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[schematicName?](./IDMT_SourceSchematicAddSchematicOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 原理图名称，省略则由内部按现有规则命名
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceSchematicAddSchematicOptions.boardName property
+
+原理图所属板子名称，省略则归入默认板子
+
+## Signature
+
+```typescript
+boardName?: string;
+```
+
+### projectid
+
+# IDMT\_SourceSchematicAddSchematicOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicAddSchematicOptions.schematicName property
+
+原理图名称，省略则由内部按现有规则命名
+
+## Signature
+
+```typescript
+schematicName?: string;
+```

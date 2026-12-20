@@ -1,1 +1,94 @@
-IyBJU0NIXF9FeHBvcnRQbmdSZXNvbHV0aW9uIGludGVyZmFjZQoK5Y6f55CG5Zu+5a+85Ye65Zu+54mH5YiG6L6o546HCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfRXhwb3J0UG5nUmVzb2x1dGlvbgpgYGAKCiMjIFJlbWFya3MKCuS7hSBQTkcg5a+85Ye65pSv5oyB5YiG6L6o546H5Y+C5pWw77yM55So5LqO5oyJ6ZW/5a695YiG6L6o546H5a+85Ye66auY5riF5Zu+54mH77yaCgotIOaUr+aMgeWPquS8oOWFpSBgd2lkdGhgIOaIliBgaGVpZ2h0YCDkuK3nmoTku7vmhI/kuIDkuKrvvIzlj6bkuIDkvqflsIbmjInljp/lp4vmr5Tkvovoh6rliqjmi4nkvLjovpPlh7rvvIjkv53mjIHplb/lrr3mr5TkvovvvInvvJsgLSBgd2lkdGhgIOS4jiBgaGVpZ2h0YCDlnYfkuI3kvKDml7bvvIzmjInlvZPliY3kuIDlgI3liIbovqjnjofovpPlh7rvvJsgLSDljZXovrnmnIDlpKfmlK/mjIEgXCpcKjQwOTZcKlwq44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodD9dKC4vSVNDSF9FeHBvcnRQbmdSZXNvbHV0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L6T5Ye65Zu+54mH6auY5bqm77yI5YOP57Sg77yJ77yM5pyA5aSnIDQwOTYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aD9dKC4vSVNDSF9FeHBvcnRQbmdSZXNvbHV0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6L6T5Ye65Zu+54mH5a695bqm77yI5YOP57Sg77yJ77yM5pyA5aSnIDQwOTYKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaGVpZ2h0CgojIElTQ0hcX0V4cG9ydFBuZ1Jlc29sdXRpb24uaGVpZ2h0IHByb3BlcnR5CgrovpPlh7rlm77niYfpq5jluqbvvIjlg4/ntKDvvInvvIzmnIDlpKcgNDA5NgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgd2lkdGgKCiMgSVNDSFxfRXhwb3J0UG5nUmVzb2x1dGlvbi53aWR0aCBwcm9wZXJ0eQoK6L6T5Ye65Zu+54mH5a695bqm77yI5YOP57Sg77yJ77yM5pyA5aSnIDQwOTYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aD86IG51bWJlcjsKYGBgCg==
+# ISCH\_ExportPngResolution interface
+
+原理图导出图片分辨率
+
+## Signature
+
+```typescript
+interface ISCH_ExportPngResolution
+```
+
+## Remarks
+
+仅 PNG 导出支持分辨率参数，用于按长宽分辨率导出高清图片：
+
+- 支持只传入 `width` 或 `height` 中的任意一个，另一侧将按原始比例自动拉伸输出（保持长宽比例）； - `width` 与 `height` 均不传时，按当前一倍分辨率输出； - 单边最大支持 \*\*4096\*\*。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height?](./ISCH_ExportPngResolution.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 输出图片高度（像素），最大 4096
+
+</td></tr>
+<tr><td>
+
+[width?](./ISCH_ExportPngResolution.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 输出图片宽度（像素），最大 4096
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# ISCH\_ExportPngResolution.height property
+
+输出图片高度（像素），最大 4096
+
+## Signature
+
+```typescript
+height?: number;
+```
+
+### width
+
+# ISCH\_ExportPngResolution.width property
+
+输出图片宽度（像素），最大 4096
+
+## Signature
+
+```typescript
+width?: number;
+```

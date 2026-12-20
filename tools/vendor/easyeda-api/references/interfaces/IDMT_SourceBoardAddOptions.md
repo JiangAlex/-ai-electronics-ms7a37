@@ -1,1 +1,92 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZEFkZE9wdGlvbnMgaW50ZXJmYWNlCgrliJvlu7rmnb/lrZDpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VCb2FyZEFkZE9wdGlvbnMKYGBgCgojIyBSZW1hcmtzCgrliJvlu7rmnb/lrZDml7blhoXpg6joh6rliqjliJvlu7rkuI7kuYvlhbPogZTnmoTljp/nkIblm77kuI4gUENCIOaWh+aho++8jOaXoOmcgOWPpuihjOWIm+W7ugoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2FyZE5hbWU/XSguL0lETVRfU291cmNlQm9hcmRBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5p2/5a2Q5ZCN56ew77yM55yB55Wl5YiZ55Sx5YaF6YOo5oyJ546w5pyJ6KeE5YiZ5ZG95ZCNCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlQm9hcmRBZGRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib2FyZG5hbWUKCiMgSURNVFxfU291cmNlQm9hcmRBZGRPcHRpb25zLmJvYXJkTmFtZSBwcm9wZXJ0eQoK5p2/5a2Q5ZCN56ew77yM55yB55Wl5YiZ55Sx5YaF6YOo5oyJ546w5pyJ6KeE5YiZ5ZG95ZCNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9hcmROYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwcm9qZWN0aWQKCiMgSURNVFxfU291cmNlQm9hcmRBZGRPcHRpb25zLnByb2plY3RJZCBwcm9wZXJ0eQoK5bel56iLIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9qZWN0SWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceBoardAddOptions interface
+
+创建板子选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardAddOptions
+```
+
+## Remarks
+
+创建板子时内部自动创建与之关联的原理图与 PCB 文档，无需另行创建
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName?](./IDMT_SourceBoardAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 板子名称，省略则由内部按现有规则命名
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceBoardAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceBoardAddOptions.boardName property
+
+板子名称，省略则由内部按现有规则命名
+
+## Signature
+
+```typescript
+boardName?: string;
+```
+
+### projectid
+
+# IDMT\_SourceBoardAddOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

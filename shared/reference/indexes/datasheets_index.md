@@ -1,1 +1,149 @@
-IyDlhbHnlKjlhYPku7bmlofku7bntKLlvJXvvIhEYXRhc2hlZXRzIEluZGV477yJCgrlsIjmoYjvvJplc3AzMnMzLWJhcmNvZGUtc2Nhbm5lcu+8iOS9huacrOe0ouW8leeCuuWFqOWfn+WFseeUqOizh+a6kO+8jOS+nSBELTAwNO+8iQoK57at6K236ICF77yaUE3vvIhvcmdhcmNoLXBt77yJCuacgOW+jOabtOaWsO+8mjIwMjYtMTItMjAK5YWx55So5bqr5L2N572u77yaYHNoYXJlZC9yZWZlcmVuY2UvZGF0YXNoZWV0cy9gCue0ouW8leimj+WJh++8mkQtMDAz77yI5qqU5ZCN5qC85byP44CB5b+F5aGr5qyE5L2N77yJCgrmnKzntKLlvJXnmoTmr4/kuIDliJcgU0hBLTI1NiDnmobnlLEgYHNoYTI1NnN1bWAg5a+m6Zqb6KiI566X77yM5pCs5YWl5YmN5b6M6IiH5L6G5rqQ5qqU6YCQ5LiA5q+U5bCN55u456ym44CCCgrmrITkvY3oqqrmmI7vvJoKCi0g5paZ6Jmf77ya5bCN5oeJ55qE5YWD5Lu277yP5qih57WE6K2Y5Yil56K877yITVBOIOaIluaWh+S7tuiHqui6q+aWmeiZn++8iQotIOaqlOWQje+8muWFseeUqOW6q+WFp+eahOWvpumam+aqlOWQje+8iOWQq+WJr+aqlOWQje+8iQotIOmhnuWei++8mmBkYXRhc2hlZXRgIC8gYGhhcmR3YXJlX2d1aWRlbGluZWAgLyBgaW50ZWdyYXRpb25fbWFudWFsYCAvIGBtZWNoYW5pY2FsX2RyYXdpbmdgCi0g5L6b5oeJ5ZWG77ya6KO96YCg5ZWG5oiW5paH5Lu255m86KGM5pa5Ci0g54mI5pys77yP5LiL6LyJ5pel5pyf77ya5paH5Lu254mI5pys5oiW5pys5qmf5pCs5YWl5pel5pyfCi0g5L6G5rqQ57ay5Z2A77ya5Y6f5aeL5LiL6LyJ57ay5Z2A77yb5LiN5Y+v6L+95rqv6ICF5piO56K65qiZ6Ki7Ci0gU0hBLTI1Nu+8muaqlOahiOWujOaVtOmbnOa5iuWAvAotIOeUqOmAlO+8muatpOaWh+S7tuaUr+aSkOWTqumhhuWFg+S7tu+8j+WTquainembu+i3rwoKLS0tCgojIyAxLiBFc3ByZXNzaWYgRVNQMzItUzMg57O757WxCgp8IOaWmeiZnyB8IOaqlOWQjSB8IOmhnuWeiyB8IOS+m+aHieWVhiB8IOeJiOacrO+8j+S4i+i8ieaXpeacnyB8IOS+hua6kOe2suWdgCB8IFNIQS0yNTYgfCDnlKjpgJQgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBFU1AzMi1TMyB8IGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtc2VyaWVzX3YyLjIucGRmIHwgZGF0YXNoZWV0IHwgRXNwcmVzc2lmIHwgdjIuMiAvIDIwMjYtMTItMjAgfCBodHRwczovL3d3dy5lc3ByZXNzaWYuY29tL3NpdGVzL2RlZmF1bHQvZmlsZXMvZG9jdW1lbnRhdGlvbi9lc3AzMi1zM19kYXRhc2hlZXRfZW4ucGRmIHwgMmQ1YTdjYjdmZDU1OWQ4ZDk3MmJkODhkYjMyNjY5YzAxOTZkMjNmMjJkN2FmYWFmYjBmNjNkMDk5YjU4OWEzZiB8IFUxIEVTUDMyLVMzLVdST09NLTEg5qih57WE5pys6auU6KaP5qC877yIRmxhc2gvUFNSQU0vR1BJTyDpmZDliLbvvIkgfAp8IEVTUDMyLVMzLVdST09NLTEgLyBXUk9PTS0xVSB8IGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtd3Jvb20tMV93cm9vbS0xdS5wZGYgfCBkYXRhc2hlZXQgfCBFc3ByZXNzaWYgfCAyMDI2LTEyLTIwIHwgaHR0cHM6Ly93d3cuZXNwcmVzc2lmLmNvbS9zaXRlcy9kZWZhdWx0L2ZpbGVzL2RvY3VtZW50YXRpb24vZXNwMzItczMtd3Jvb20tMV93cm9vbS0xdV9kYXRhc2hlZXRfZW4ucGRmIHwgMjdkNzE5NzFkYTA3YzI4MGM2MDY4ZDA4Yzc0NzIwZDFhMjViOGYyMGNmODQ5NGRjMTc2NWJkZDI4ZDQwZDQzNSB8IFUxIOaooee1hOWwgeijneWwuuWvuOOAgeiFs+S9jeWwjeaHieiIh+Wkqee6v+imj+agvCB8CnwgRVNQMzItUzMgfCBoYXJkd2FyZV9ndWlkZWxpbmVfZXNwcmVzc2lmX2VzcDMyLXMzX2h3X2d1aWRlbGluZXMucGRmIHwgaGFyZHdhcmVfZ3VpZGVsaW5lIHwgRXNwcmVzc2lmIHwgMjAyNi0xMi0yMCB8IGh0dHBzOi8vd3d3LmVzcHJlc3NpZi5jb20vc2l0ZXMvZGVmYXVsdC9maWxlcy9kb2N1bWVudGF0aW9uL2VzcDMyLXMzX2hhcmR3YXJlX2d1aWRlbGluZXNfZW4ucGRmIHwgZjJkMjRhNTg3MzMzMDdiYWIwZjRiNzUxZWUxYmZlZDZjOTM2ZDJmYjk0OTFmOWNiOWFkZjZmNmMyZDU3YTI2ZCB8IOehrOmrlOioreioiOimj+evhO+8mnN0cmFwcGluZyDohbPkvY3jgIFrZWVwLW91dOOAgembu+a6kOiIh+Wkqee3muaTuuaUviB8CgrmloflrZfniYjvvJrnhKHlsI3mh4nkub7mt6jmloflrZflsaTvvIjkvobmupDlg4UgUERG77yJ44CCCgojIyAyLiDpm7vmupDovYnmj5sKCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFRQUzYzMDIwIHwgZGF0YXNoZWV0X3RpX3RwczYzMDIwLnBkZiB8IGRhdGFzaGVldCB8IFRleGFzIEluc3RydW1lbnRzIHwgU0xWUzkxNkkgLyAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCBkMTE3NzczYmI3MzcwZmQ3OTM3N2JjNzBjZTk4N2VlYzM0NjllYTU5Nzk1NDdhMDlkZjUyZmNhNWY5NWIyZTY5IHwgVTIg5Y2H6ZmN5aOT6Zu75rqQ77yawqc4LjIuMi4z44CMdGhyZWUgdGltZXMgMjIgwrVG44CN6Ly45Ye66Zu75a6544CBVGFibGUgMS80IOmbu+Wuuembu+mYu+e1hOWQiOOAgURDLWJpYXMgZGVyYXRpbmcg6Ki76KiYIHwKfCBUUFM2MzAyMCB8IGRhdGFzaGVldF90aV90cHM2MzAyMC50eHQgfCBkYXRhc2hlZXQgfCBUZXhhcyBJbnN0cnVtZW50cyB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCA5ZjQ5MWJiNmU3ZWRhMmFkOGZiZjc1MjVlZmMzNGEwMmE5YjM1NzIwZjdiN2FlYTg2MGExNzFjNWNiZTJkMTliIHwg5ZCM5LiK77yI5paH5a2X5bGk77yM5L6bIGdyZXAg5qqi57Si55So77yJIHwKfCBFVEE2MDk4IHwgZGF0YXNoZWV0X2V0YV9ldGE2MDk4LnBkZiB8IGRhdGFzaGVldCB8IEVUQSAoRXZlcmVzdCBTZW1pY29uZHVjdG9yKSB8IDIwMjYtMTItMjAgfCDmnKrov73muq/vvIhSRCDmipPlj5bvvIzljp/lp4sgVVJMIOacquiomOmMhO+8iSB8IDI3YzM1MmVlZWZkMzAyYmI3YjI2MjRhZjJlOTVlMzdlMjE4NzAxZjZlZjYyODJmYzEzMDgxZTIxNTgzZGI5MjggfCBVMyDpm7vmupDnrqHnkIbvvI/lhYXpm7sgSUPvvJpJU0VUIOmbu+mYu+ioreWumuOAgeWFheaUvumbu+i3r+W+kSB8CnwgRVRBNjA5OCB8IGRhdGFzaGVldF9ldGFfZXRhNjA5OC50eHQgfCBkYXRhc2hlZXQgfCBFVEEgKEV2ZXJlc3QgU2VtaWNvbmR1Y3RvcikgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgNTEzMjc1ODZlMTU1NmNjNWFjN2YzNjdlNDY4MDQzMDE0ODZkMzYwNDZjZjNiOWZlOWY4MzJhZjZkMGE1MGFlNiB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CgojIyAzLiDpm7vmsaDoiIfpm7vlo5Pnm6PmuKwKCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IE1BWDE3MDQ4IHwgZGF0YXNoZWV0X2FuYWxvZy1kZXZpY2VzX21heDE3MDQ4LnBkZiB8IGRhdGFzaGVldCB8IEFuYWxvZyBEZXZpY2VzIC8gTWF4aW0gfCAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCA3MGRjOGVlZjBlMDEyMjc2ZGNkYzU4YjZkY2U2NGFmMDgyNTgzMDRiY2Y4NjVjZWFjZTY0ZTg1NmI4MDI5MzMwIHwg6Zu75rGg6Zu76YeP6KiI77ya55yf6IWz5L2N77yIVkREL0NURy9DRUxML0dORC9BTFJUL1FTVFJUL1NDTC9TREHvvItFUOKGkkdORO+8ieOAgembu+Wjk+mHj+a4rCB8CnwgTUFYMTcwNDggfCBkYXRhc2hlZXRfYW5hbG9nLWRldmljZXNfbWF4MTcwNDgudHh0IHwgZGF0YXNoZWV0IHwgQW5hbG9nIERldmljZXMgLyBNYXhpbSB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCBkYTExMmExYzhhODliNzQzOWYwMDQ4NjUxNWVmZmE1MzAyNzczMzRkZTlkMTZmMTRmZDk3MzM2MWNiMjc2ZWQxIHwg5ZCM5LiK77yI5paH5a2X5bGk77yJIHwKCiMjIDQuIOiiq+WLleWFg+S7tgoKfCDmlpnomZ8gfCDmqpTlkI0gfCDpoZ7lnosgfCDkvpvmh4nllYYgfCDniYjmnKzvvI/kuIvovInml6XmnJ8gfCDkvobmupDntrLlnYAgfCBTSEEtMjU2IHwg55So6YCUIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgQzAyRTIxIHwgZGF0YXNoZWV0X211cmF0YV9jMDJlMjFfbWxjYy1nZW5lcmFsLnBkZiB8IGRhdGFzaGVldCB8IE11cmF0YSB8IDIwMjYtMTItMjAgfCDmnKrov73muq/vvIhSRCDmipPlj5bvvIzljp/lp4sgVVJMIOacquiomOmMhO+8iSB8IDlhOGE4OWNkNzMwYmExYjFiNjc4YjUxYmFkNWFiMjgwODNmNDVlZDZhOGQxZWU2MWZjZjcxODA4MzRmZWViYjUgfCAwNjAzIE1MQ0Mg6YCa55So6KaP5qC877ya5a655YC85Luj56K844CB6Zu75aOT5Luj56K844CBREMtYmlhcyDmm7Lnt5rvvIjnlKjmlrwgMjIgwrVGIDA2MDMg6YG45paZ77yJIHwKfCBDMDJFMjEgfCBkYXRhc2hlZXRfbXVyYXRhX2MwMmUyMV9tbGNjLWdlbmVyYWwudHh0IHwgZGF0YXNoZWV0IHwgTXVyYXRhIHwg5ZCM5LiKIC8gMjAyNi0xMi0yMCB8IOWQjOS4iiB8IDkxNjc2NDNlMzU4OWMzOTlhZWFkOWU0ZTRhYzA0NDE3ZDQzODRiNTE4NmExYjI1MTkwZDM0MGNmYmJlZTRkZDkgfCDlkIzkuIrvvIjmloflrZflsaTvvIkgfAp8IENMMTBBMjI2TVA4TlJOQyB8IGRhdGFzaGVldF9zYW1zdW5nX2NsMTBhMjI2bXA4bnJuYy5wZGYgfCBkYXRhc2hlZXQgfCBTYW1zdW5nIEVsZWN0cm8tTWVjaGFuaWNzIHwgMjAyNi0xMi0yMCB8IOacqui/vea6r++8iFJEIOaKk+WPlu+8jOWOn+WniyBVUkwg5pyq6KiY6YyE77yJIHwgODQwNDk1ZDRlZWJmYWNlZGE3OGEyNjdiNjE1YjIwODI4NDBlOGZjZDZkYzY3ZGYyOTc4OTlhMjYzNDQ0MGZkZSB8IDA2MDMgMjIgwrVGIDEwIFYgWDVSIOWPg+iAg+aWmeiZn+imj+agvO+8iOaWh+aOqOWwjiBNUE7vvIzpnZ4gcGFydF9sb29rdXAg5a+m5p+l77yJIHwKfCBDTDEwQTIyNk1QOE5STkMgfCBkYXRhc2hlZXRfc2Ftc3VuZ19jbDEwYTIyNm1wOG5ybmMudHh0IHwgZGF0YXNoZWV0IHwgU2Ftc3VuZyBFbGVjdHJvLU1lY2hhbmljcyB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCBmNTM3NGE2N2RlYjNhMDM4Yjk3YTk2OTIwMTRiOTM4NDVlYTcyZGUzMWY2ZTNkNjk1MmY4YjE1YmIzNjA3M2FmIHwg5ZCM5LiK77yI5paH5a2X5bGk77yJIHwKfCBNTENDIFByb2R1Y3QgTWFudWFsIHwgZGF0YXNoZWV0X3NhbXN1bmdfbWxjY19wcm9kdWN0X21hbnVhbF8yMDE0LnBkZiB8IGRhdGFzaGVldCB8IFNhbXN1bmcgRWxlY3Ryby1NZWNoYW5pY3MgfCAyMDE0IC8gMjAyNi0xMi0yMCB8IOacqui/vea6r++8iFJEIOaKk+WPlu+8jOWOn+WniyBVUkwg5pyq6KiY6YyE77yJIHwgOTZiYWViZTRiZDBjZTM2M2U4N2JlMjhiNWIwMDNmNTExZjE1MDJlMDg0YTZmYzRmMDIzMzNkZWQ1NmM4MDhmNiB8IDA2MDPvvI8wODA1IE1MQ0Mg5paZ6Jmf5bCN54Wn6KGo6IiHIMKnMi03LjEgREMtYmlhcyDmm7Lnt5rvvIjnlKjmlrwgRC0wMDIg5LmLIDA2MDMg6Zu75rqQ6Zu75a656amX566X77yJIHwKfCBNTENDIFByb2R1Y3QgTWFudWFsIHwgZGF0YXNoZWV0X3NhbXN1bmdfbWxjY19wcm9kdWN0X21hbnVhbF8yMDE0LnR4dCB8IGRhdGFzaGVldCB8IFNhbXN1bmcgRWxlY3Ryby1NZWNoYW5pY3MgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgNjY2YTNlZjEzNTBlYmVkOWQ4MTQzMDc1YTcxZWRhNzkyYTcyODc3MTdlZmE0NzhmNTdiZWVhODdmODU2NTg0NSB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CgojIyA1LiDku4vpnaLoiIfkv53orbcKCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFRQRDJFMlUwNiB8IGRhdGFzaGVldF90aV90cGQyZTJ1MDZfcmV2LWMucGRmIHwgZGF0YXNoZWV0IHwgVGV4YXMgSW5zdHJ1bWVudHMgfCBSZXYuIEMgLyAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCBhMTMzYjg2ZWEzZDNjM2QzNDY2NzMzOWI5MmQzYjVlOThkNTQxZDEwZTk3NzVkNjNlN2NkZmExNTM3OTRmNGVkIHwgVVNCLUMg56uv5Y+jIEVTRCDkv53orbfvvJrohbPkvY3phY3nva7oiIfmjqXms5UgfAp8IFRQRDJFMlUwNiB8IGRhdGFzaGVldF90aV90cGQyZTJ1MDZfcmV2LWMudHh0IHwgZGF0YXNoZWV0IHwgVGV4YXMgSW5zdHJ1bWVudHMgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgYzdmNDRkY2YxMmQwYWI2MDUxNWU1ZjVkNmEyNjMzNTgwODI0MmVkNzU5ZGIyZmNjZWRkNzRlZTBlODRmMzY0ZSB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CnwgU043NExWQzJUNDUgfCBkYXRhc2hlZXRfdHhfc243NGx2YzJ0NDUucGRmIHwgZGF0YXNoZWV0IHwgVGV4YXMgSW5zdHJ1bWVudHMgfCAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCBlOGY3NWU4MjBiMDk3NjYzM2I1YTc0MGM0ZWE4ZTQ1NjViYWI3YjQyOTg2YTA1ZjI4MTJiMGU1YTA2NDRhY2Q2IHwg6ZuZ5ZCR5L2N5rqW6L2J5o+b5Zmo77yISTJD77yPVUFSVO+8ie+8muaWueWQkeaOp+WItuiFs+S9jeiIh+S+m+aHiembu+WjkyB8CnwgU043NExWQzJUNDUgfCBkYXRhc2hlZXRfdHhfc243NGx2YzJ0NDUudHh0IHwgZGF0YXNoZWV0IHwgVGV4YXMgSW5zdHJ1bWVudHMgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgYjI0ZTUxNGNiNjZiNWVkNDQwNjFkZDI0ODg2M2RlZjRkM2Q3OTEwYmQzMmNhZDAzNTJlNGQzZTc3MjA1ODFlNyB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CgojIyA2LiDpm7vmhJ8KCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFhGTDQwMjAgfCBkYXRhc2hlZXRfY29pbGNyYWZ0X3hmbDQwMjAucGRmIHwgZGF0YXNoZWV0IHwgQ29pbGNyYWZ0IHwgMjAyNi0xMi0yMCB8IOacqui/vea6r++8iFJEIOaKk+WPlu+8jOWOn+WniyBVUkwg5pyq6KiY6YyE77yJIHwgNmRjYTkxNWFjMWRhYTQ3MjEwZjc3MDhhNzU0MDIyMWZmZWY0ZjM0YTg4YTg2MjFjOTRiZDUwY2RmNDg2NDdlNiB8IEwzIDEuNSDCtUgg5Yqf546H6Zu75oSf77ya6aGN5a6a6Zu75rWB44CBRENS44CB5bCB6KOd5bC65a+477yINMOXNMOXMiBtbe+8iSB8CnwgWEZMNDAyMCB8IGRhdGFzaGVldF9jb2lsY3JhZnRfeGZsNDAyMC50eHQgfCBkYXRhc2hlZXQgfCBDb2lsY3JhZnQgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgZTZhMjZmM2RlODAyNzg2NjZjZGQzMTUwZGM0ZDM0OWM0MzNjNTgzZTQxODZmMWI5ZGZmNTI5MWFmMjJlYWU3MiB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CgojIyA3LiDop7jmjqcKCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IEdUOTExIHwgZGF0YXNoZWV0X2dvb2RpeF9ndDkxMS5wZGYgfCBkYXRhc2hlZXQgfCBHb29kaXggfCAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCAyMjdkMjQwZWI0MzQ0YTY0MzIzN2ZmY2JmZjBkYTA4ZDQ3NjVkZDc1ZjZkMzM1MzgyYzI4M2E3N2ZjMjZjOGFiIHwg6Zu75a655byP6Ke45o6nIElD77yaSTJDIOS9jeWdgOOAgUlOVCDohbPkvY3jgIHph43nva7mmYLluo8gfAp8IEdUOTExIHwgZGF0YXNoZWV0X2dvb2RpeF9ndDkxMS50eHQgfCBkYXRhc2hlZXQgfCBHb29kaXggfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgMWFhMTk2MzlkYjQ0Mjk1Yzc4YzU3MzYxNGI3ZmM2OTk3Y2YyNzExNGI5ODEyZDYzYjA1ZDU4YjVkMGEyMGQzZiB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CgojIyA4LiDpgKPmjqXlmagKCnwg5paZ6JmfIHwg5qqU5ZCNIHwg6aGe5Z6LIHwg5L6b5oeJ5ZWGIHwg54mI5pys77yP5LiL6LyJ5pel5pyfIHwg5L6G5rqQ57ay5Z2AIHwgU0hBLTI1NiB8IOeUqOmAlCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFRGLTExMCB8IGRhdGFzaGVldF9sY2tlbGVjX2xjay10Zi0xMTBoeHh4eDA5LXdsZy5wZGYgfCBkYXRhc2hlZXQgfCBMQ0tFTEVDIHwgMjAyNi0xMi0yMCB8IOacqui/vea6r++8iFJEIOaKk+WPlu+8jOWOn+WniyBVUkwg5pyq6KiY6YyE77yJIHwgZjQ3NjAxODg3MmZhZWJiYmIwNDI2MzgwOGUxYjYxODcwMjJlZWYwM2IwYTg1MjNjNmUwMGVmMTVjYTA2ZmM2NyB8IEpfU0QgbWljcm9TRCDluqfvvJrohbPkvY3lrprnvqnjgIFDRCDohbPmnInnhKHjgIHmnb/pq5jvvIgyLjMgbW0g54mI5pys77yJIHwKfCBURi0xMTAgfCBkYXRhc2hlZXRfbGNrZWxlY19sY2stdGYtMTEwaHh4eHgwOS13bGcudHh0IHwgZGF0YXNoZWV0IHwgTENLRUxFQyB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCBmYzJiYWVjNWUzZDQyOTQ0YTVlNTc5M2RlMGI5ODhiY2Q4N2VkY2FhMDIwZDQ3ZmE3ZjIzMTk3NGU1MmQ0YzkzIHwg5ZCM5LiK77yI5paH5a2X5bGk77yJIHwKCiMjIDkuIOaooee1hOiIh+apn+aniwoKfCDmlpnomZ8gfCDmqpTlkI0gfCDpoZ7lnosgfCDkvpvmh4nllYYgfCDniYjmnKzvvI/kuIvovInml6XmnJ8gfCDkvobmupDntrLlnYAgfCBTSEEtMjU2IHwg55So6YCUIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgUUwzMzAxTCB8IGludGVncmF0aW9uX21hbnVhbF9xdWVjdGVsX3FsMzMwMWxfcjEucGRmIHwgaW50ZWdyYXRpb25fbWFudWFsIHwgUXVlY3RlbCB8IFIxIC8gMjAyNi0xMi0yMCB8IOacqui/vea6r++8iFJEIOaKk+WPlu+8jOWOn+WniyBVUkwg5pyq6KiY6YyE77yJIHwgOWEzYTFlNjUwMGVlNTNmYzU2MTNkM2FmMjQ1ZDE2ZjcyYzBlNGMxMDkxNDEwNzhkODRjYWEyZGJhMDljYjRiZSB8IDRHIOaooee1hOaVtOWQiOaJi+WGiu+8muWkqee3muOAgVNJTeOAgembu+a6kOaZguW6j+OAgeWwhOmgu+S9iOWxgCB8CnwgUUwzMzAxTCB8IGludGVncmF0aW9uX21hbnVhbF9xdWVjdGVsX3FsMzMwMWxfcjEudHh0IHwgaW50ZWdyYXRpb25fbWFudWFsIHwgUXVlY3RlbCB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCBmYjNkYmYzOWVlZTY0ZDMwZTMxMzc5MzcxMTBlZGM0MGQ2MjcyYmNmMDg1OGI4YTE3NmY4ODYyZWQzMGNmNjEwIHwg5ZCM5LiK77yI5paH5a2X5bGk77yJIHwKfCBFU1AzMi1TMy1Ub3VjaC1MQ0QtMi44IHwgZGF0YXNoZWV0X3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44LnBkZiB8IGRhdGFzaGVldCB8IFdhdmVzaGFyZSB8IDIwMjYtMTItMjAgfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAyNjA3MTIwOTAxMDIvaHR0cHM6Ly9maWxlcy53YXZlc2hhcmUuY29tL3dpa2kvRVNQMzItUzMtVG91Y2gtTENELTIuOC9FU1AzMi1TMy1Ub3VjaC1MQ0QtMi44LnBkZiB8IGZmOWI4NDJiODI1NGU0MDQ1YzI4MjRmNDQ5ZTBjMjU5Zjc2YzNiODY1OGQzZWMzNTlmMjg4ZTQ1OGE4MzNjODggfCDlj4PogIPmnb/ljp/nkIblnJboiIcgTENEIOS7i+mdou+8iFozX1BhbmVsIOWNgOauteWPg+eFp++8iSB8CnwgRVNQMzItUzMtVG91Y2gtTENELTIuOCB8IGRhdGFzaGVldF93YXZlc2hhcmVfZXNwMzItczMtdG91Y2gtbGNkLTIuOC50eHQgfCBkYXRhc2hlZXQgfCBXYXZlc2hhcmUgfCDlkIzkuIogLyAyMDI2LTEyLTIwIHwg5ZCM5LiKIHwgZDBmZDRjOTI3Y2NhNTEwNzI2YTAxYWM1OTNkZmM3YmFmOWVmMmJlM2NmOTkzMTZhMWJkZTZjYzc4YjYwMjU1ZiB8IOWQjOS4iu+8iOaWh+Wtl+WxpO+8iSB8CnwgRVNQMzItUzMtVG91Y2gtTENELTIuOCB8IG1lY2hhbmljYWxfZHJhd2luZ193YXZlc2hhcmVfZXNwMzItczMtdG91Y2gtbGNkLTIuOF9zdHJ1Y3R1cmUucGRmIHwgbWVjaGFuaWNhbF9kcmF3aW5nIHwgV2F2ZXNoYXJlIHwgMjAyNi0xMi0yMCB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDI2MDcxMjA5MDEwMi9odHRwczovL2ZpbGVzLndhdmVzaGFyZS5jb20vd2lraS9FU1AzMi1TMy1Ub3VjaC1MQ0QtMi44L0VTUDMyLVMzLVRvdWNoLUxDRC0yLjglMjAyRC5wZGYgfCAxNTE5NTUzMGFjZWQyMjE4NDZmYjNhMWUyZWFlZmYzNTQyYzg5OWQxYmY1ZDhmYWQwODNlNWFlZWNlZGM0YzYyIHwg5Y+D6ICD5p2/IDJEIOWkluW9ouWclu+8iOapn+ani+aTuuaUvuWPg+eFp++8iSB8CnwgTDUgRlBDIHwgbWVjaGFuaWNhbF9kcmF3aW5nX2w1X2ZwY18yMHBpbl8wLjVtbS5wZGYgfCBtZWNoYW5pY2FsX2RyYXdpbmcgfCDvvIjkvobmupDmnKrmqJnnpLrvvIkgfCAyMDI2LTEyLTIwIHwg5pyq6L+95rqv77yIUkQg5oqT5Y+W77yM5Y6f5aeLIFVSTCDmnKroqJjpjITvvIkgfCBhYTNjN2I0ZGRlM2E1NjI3NDY0MzA3ZTZiYTRjNjcwNGY2Yjc1N2M4ZTExMDE0MzE5ZTMzOWVjNWFmZGZkODkxIHwgTDUgMjAtcGluIDAuNSBtbSBGUEMg6YCj5o6l5Zmo5bC65a+45ZyW77yISl9RTO+8j0pfU0Qg5L2N572u77yJIHwKfCBMNSBGUEMgfCBtZWNoYW5pY2FsX2RyYXdpbmdfbDVfZnBjXzIwcGluXzAuNW1tLnR4dCB8IG1lY2hhbmljYWxfZHJhd2luZyB8IO+8iOS+hua6kOacquaomeekuu+8iSB8IOWQjOS4iiAvIDIwMjYtMTItMjAgfCDlkIzkuIogfCAzZDNlMjhhZWYzOGRjMTkxN2MzYTI1YWJiZjRlMTZiYzQ0YTFmODViZjcxZGUwYjEyMzc4MDM3YTBmMzc4OTY3IHwg5ZCM5LiK77yI5paH5a2X5bGk77yJIHwKCi0tLQoKIyMg57Si5byV57Wx6KiICgpgYGB0ZXh0ClBERiAg5paH5Lu277yaMTgg5Lu9CuaWh+Wtl+eJiCAgIO+8mjE1IOS7vQrlkIjoqIggICAgIO+8mjMzIOWAi+aqlOahiApgYGAKCuaWh+Wtl+eJiOiIhyBQREYg5bCN5oeJ6Zec5L+C77yaCgotIOacieWwjeaHieaWh+Wtl+WxpO+8mjE0IOe1hO+8iG1heDE3MDQ444CBY29pbGNyYWZ0X3hmbDQwMjDjgIFldGE2MDk444CBZ29vZGl4X2d0OTEx44CBbGNrZWxlY+OAgQogIG11cmF0YV9jMDJlMjHjgIFzYW1zdW5nX2NsMTBhMjI2bXA4bnJuY+OAgXNhbXN1bmdfbWxjY19wcm9kdWN0X21hbnVhbF8yMDE044CBCiAgdGlfdHBkMmUydTA2X3Jldi1j44CBdGlfdHBzNjMwMjDjgIF0eF9zbjc0bHZjMnQ0NeOAgXdhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi4444CBCiAgaW50ZWdyYXRpb25fbWFudWFsX3F1ZWN0ZWxfcWwzMzAxbF9yMeOAgW1lY2hhbmljYWxfZHJhd2luZ19sNV9mcGPvvIkKLSDmnIkgUERGIOS9hueEoeacieaViOaWh+Wtl+WxpO+8mjQg5Lu9CiAgLSBkYXRhc2hlZXRfZXNwcmVzc2lmX2VzcDMyLXMzLXNlcmllc192Mi4yLnBkZgogIC0gZGF0YXNoZWV0X2VzcHJlc3NpZl9lc3AzMi1zMy13cm9vbS0xX3dyb29tLTF1LnBkZgogIC0gaGFyZHdhcmVfZ3VpZGVsaW5lX2VzcHJlc3NpZl9lc3AzMi1zM19od19ndWlkZWxpbmVzLnBkZgogIC0gbWVjaGFuaWNhbF9kcmF3aW5nX3dhdmVzaGFyZV9lc3AzMi1zMy10b3VjaC1sY2QtMi44X3N0cnVjdHVyZS5wZGYKICAgIO+8iOWFtiAudHh0IOWDhSAxIGJ5dGUgZm9ybSBmZWVk77yM54Sh5paH5a2X5YWn5a6577yM5bey5pa85aCx5ZGK5YiX54K644CM54Sh5pWI5paH5a2X54mI44CN77yJCgojIyDlt7Lnn6XmrpjmqpTvvIjkuI3mkKzkuI3liKrvvIzlg4XoqJjpjITvvIkKCuS7peS4i+S+hua6kOaqlOS9jeaWvOasiuWogSByZXBv77yM5Yik5a6a54K65LiL6LyJ5q6Y5qqU77yM5pyq5pCs5YWl5YWx55So5bqr77yb5qyK5aiBIHJlcG8g5pyq57aT6ICB6ZeG6KOB56S65LiN5Y+v5Yiq6Zmk77yaCgp8IOS+hua6kOi3r+W+kSB8IOWkp+WwjyB8IOWIpOWumuWOn+WboCB8CnwtLS18LS0tfC0tLXwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvd3VydGhfNjkzMDcxMDEwODExLnBkZiB8IDQzMyBCIHwgSFRNTOOAjEFjY2VzcyBEZW5pZWTjgI0gfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9jbDEwYTIyNm1xLnBkZiB8IDEzLDg5MyBCIHwgSFRNTOOAjEFjY2VzcyB0byB0aGlzIHBhZ2UgaGFzIGJlZW4gZGVuaWVk44CNIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZGdfcGRmX3RyeS5wZGYgfCA0LDgwOCBCIHwgV2F5YmFjayBNYWNoaW5lIEhUTUwgfAp8IDAxX3Jlc2VhcmNoL2RyYWZ0cy9kZ190cnkucGRmIHwgMTUsNDI5IEIgfCBFc3ByZXNzaWYg57ay56uZIEhUTUzvvIhoYXNoIGY4NzE4NGJj4oCm77yJIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZGdfdHJ5My5wZGYgfCAxNSw0MjkgQiB8IOWQjOS4iu+8jOiIhyBkZ190cnkucGRmIOWQjCBoYXNoIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZXNwMzItczMtd3Jvb20tMV9kYXRhc2hlZXQucGRmIHwgMTUsNDI5IEIgfCDlkIzkuIrvvIzlkIwgaGFzaCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL19od19sYXRlc3QucGRmIHwgMTUsNDI5IEIgfCDlkIzkuIrvvIzlkIwgaGFzaCB8CnwgMDFfcmVzZWFyY2gvZHJhZnRzL2RnX3diLnBkZiB8IDQsNTExIEIgfCBnemlwIOWjk+e4rueahCBIVE1MIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvZXNwMzJzM19od19kZy5wZGYgfCAxNSw1MTAgQiB8IEhUTUzvvIjmnInmlYjniYjmnKzlt7LmnIkgaGFyZHdhcmVfZ3VpZGVsaW5l4oCmcGRm77yJIHwKfCAwMV9yZXNlYXJjaC9kcmFmdHMvaHdfZGcucGRmIHwgNDAwIEIgfCBTMyA0MDQgTm9TdWNoS2V5IHwKCuacieaViOWwjeaHieeJiOacrOW3suaOoeeUqO+8mgoKLSBFU1AzMi1TMyBkYXRhc2hlZXQg4oaSIGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtc2VyaWVzX3YyLjIucGRmCi0gRVNQMzItUzMtV1JPT00tMSBkYXRhc2hlZXQg4oaSIGRhdGFzaGVldF9lc3ByZXNzaWZfZXNwMzItczMtd3Jvb20tMV93cm9vbS0xdS5wZGYKLSBFU1AzMi1TMyBIVyBndWlkZWxpbmUg4oaSIGhhcmR3YXJlX2d1aWRlbGluZV9lc3ByZXNzaWZfZXNwMzItczNfaHdfZ3VpZGVsaW5lcy5wZGYKLSAwNjAzIDIyIMK1RiAxMCBWIFg1UiDihpIgZGF0YXNoZWV0X3NhbXN1bmdfY2wxMGEyMjZtcDhucm5jLnBkZgo=
+# 共用元件文件索引（Datasheets Index）
+
+專案：esp32s3-barcode-scanner（但本索引為全域共用資源，依 D-004）
+
+維護者：PM（orgarch-pm）
+最後更新：2026-12-20
+共用庫位置：`shared/reference/datasheets/`
+索引規則：D-003（檔名格式、必填欄位）
+
+本索引的每一列 SHA-256 皆由 `sha256sum` 實際計算，搬入前後與來源檔逐一比對相符。
+
+欄位說明：
+
+- 料號：對應的元件／模組識別碼（MPN 或文件自身料號）
+- 檔名：共用庫內的實際檔名（含副檔名）
+- 類型：`datasheet` / `hardware_guideline` / `integration_manual` / `mechanical_drawing`
+- 供應商：製造商或文件發行方
+- 版本／下載日期：文件版本或本機搬入日期
+- 來源網址：原始下載網址；不可追溯者明確標註
+- SHA-256：檔案完整雜湊值
+- 用途：此文件支撐哪顆元件／哪條電路
+
+---
+
+## 1. Espressif ESP32-S3 系統
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| ESP32-S3 | datasheet_espressif_esp32-s3-series_v2.2.pdf | datasheet | Espressif | v2.2 / 2026-12-20 | https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf | 2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f | U1 ESP32-S3-WROOM-1 模組本體規格（Flash/PSRAM/GPIO 限制） |
+| ESP32-S3-WROOM-1 / WROOM-1U | datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf | datasheet | Espressif | 2026-12-20 | https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf | 27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435 | U1 模組封裝尺寸、腳位對應與天线規格 |
+| ESP32-S3 | hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf | hardware_guideline | Espressif | 2026-12-20 | https://www.espressif.com/sites/default/files/documentation/esp32-s3_hardware_guidelines_en.pdf | f2d24a58733307bab0f4b751ee1bfed6c936d2fb9491f9cb9adf6f6c2d57a26d | 硬體設計規範：strapping 腳位、keep-out、電源與天線擺放 |
+
+文字版：無對應乾淨文字層（來源僅 PDF）。
+
+## 2. 電源轉換
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| TPS63020 | datasheet_ti_tps63020.pdf | datasheet | Texas Instruments | SLVS916I / 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | d117773bb7370fd79377bc70ce987eec3469ea5979547a09df52fca5f95b2e69 | U2 升降壓電源：§8.2.2.3「three times 22 µF」輸出電容、Table 1/4 電容電阻組合、DC-bias derating 註記 |
+| TPS63020 | datasheet_ti_tps63020.txt | datasheet | Texas Instruments | 同上 / 2026-12-20 | 同上 | 9f491bb6e7eda2ad8fbf7525efc34a02a9b35720f7b7aea860a171c5cbe2d19b | 同上（文字層，供 grep 檢索用） |
+| ETA6098 | datasheet_eta_eta6098.pdf | datasheet | ETA (Everest Semiconductor) | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 27c352eeefd302bb7b2624af2e95e37e218701f6ef6282fc13081e21583db928 | U3 電源管理／充電 IC：ISET 電阻設定、充放電路徑 |
+| ETA6098 | datasheet_eta_eta6098.txt | datasheet | ETA (Everest Semiconductor) | 同上 / 2026-12-20 | 同上 | 51327586e1556cc5ac7f367e46804301486d36046cf3b9fe9f832af6d0a50ae6 | 同上（文字層） |
+
+## 3. 電池與電壓監測
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| MAX17048 | datasheet_analog-devices_max17048.pdf | datasheet | Analog Devices / Maxim | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 70dc8eef0e012276dcdc58b6dce64af08258304bcf865ceace64e856b8029330 | 電池電量計：真腳位（VDD/CTG/CELL/GND/ALRT/QSTRT/SCL/SDA＋EP→GND）、電壓量測 |
+| MAX17048 | datasheet_analog-devices_max17048.txt | datasheet | Analog Devices / Maxim | 同上 / 2026-12-20 | 同上 | da112a1c8a89b7439f00486515effa530277334de9d16f14fd973361cb276ed1 | 同上（文字層） |
+
+## 4. 被動元件
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| C02E21 | datasheet_murata_c02e21_mlcc-general.pdf | datasheet | Murata | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 9a8a89cd730ba1b1b678b51bad5ab28083f45ed6a8d1ee61fcf7180834feebb5 | 0603 MLCC 通用規格：容值代碼、電壓代碼、DC-bias 曲線（用於 22 µF 0603 選料） |
+| C02E21 | datasheet_murata_c02e21_mlcc-general.txt | datasheet | Murata | 同上 / 2026-12-20 | 同上 | 9167643e3589c399aead9e4e4ac04417d4384b5186a1b25190d340cfbbee4dd9 | 同上（文字層） |
+| CL10A226MP8NRNC | datasheet_samsung_cl10a226mp8nrnc.pdf | datasheet | Samsung Electro-Mechanics | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 840495d4eebfaceda78a267b615b2082840e8fcd6dc67df297899a2634440fde | 0603 22 µF 10 V X5R 參考料號規格（文推導 MPN，非 part_lookup 實查） |
+| CL10A226MP8NRNC | datasheet_samsung_cl10a226mp8nrnc.txt | datasheet | Samsung Electro-Mechanics | 同上 / 2026-12-20 | 同上 | f5374a67deb3a038b97a9692014b93845ea72de31f6e3d6952f8b15bb36073af | 同上（文字層） |
+| MLCC Product Manual | datasheet_samsung_mlcc_product_manual_2014.pdf | datasheet | Samsung Electro-Mechanics | 2014 / 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 96baebe4bd0ce363e87be28b5b003f511f1502e084a6fc4f02333ded56c808f6 | 0603／0805 MLCC 料號對照表與 §2-7.1 DC-bias 曲線（用於 D-002 之 0603 電源電容驗算） |
+| MLCC Product Manual | datasheet_samsung_mlcc_product_manual_2014.txt | datasheet | Samsung Electro-Mechanics | 同上 / 2026-12-20 | 同上 | 666a3ef1350ebed9d8143075a71eda792a7287717efa478f57beea87f8565845 | 同上（文字層） |
+
+## 5. 介面與保護
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| TPD2E2U06 | datasheet_ti_tpd2e2u06_rev-c.pdf | datasheet | Texas Instruments | Rev. C / 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | a133b86ea3d3c3d34667339b92d3b5e98d541d10e9775d63e7cdfa153794f4ed | USB-C 端口 ESD 保護：腳位配置與接法 |
+| TPD2E2U06 | datasheet_ti_tpd2e2u06_rev-c.txt | datasheet | Texas Instruments | 同上 / 2026-12-20 | 同上 | c7f44dcf12d0ab60515e5f5d6a26335808242ed759db2fccedd74ee0e84f364e | 同上（文字層） |
+| SN74LVC2T45 | datasheet_tx_sn74lvc2t45.pdf | datasheet | Texas Instruments | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | e8f75e820b0976633b5a740c4ea8e4565bab7b42986a05f2812b0e5a0644acd6 | 雙向位準轉換器（I2C／UART）：方向控制腳位與供應電壓 |
+| SN74LVC2T45 | datasheet_tx_sn74lvc2t45.txt | datasheet | Texas Instruments | 同上 / 2026-12-20 | 同上 | b24e514cb66b5ed44061dd248863def4d3d7910bd32cad0352e4d3e7720581e7 | 同上（文字層） |
+
+## 6. 電感
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| XFL4020 | datasheet_coilcraft_xfl4020.pdf | datasheet | Coilcraft | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6 | L3 1.5 µH 功率電感：額定電流、DCR、封裝尺寸（4×4×2 mm） |
+| XFL4020 | datasheet_coilcraft_xfl4020.txt | datasheet | Coilcraft | 同上 / 2026-12-20 | 同上 | e6a26f3de80278666cdd3150dc4d349c433c583e4186f1b9dff5291af22eae72 | 同上（文字層） |
+
+## 7. 觸控
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| GT911 | datasheet_goodix_gt911.pdf | datasheet | Goodix | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 227d240eb4344a643237ffcbff0da08d4765dd75f6d335382c283a77fc26c8ab | 電容式觸控 IC：I2C 位址、INT 腳位、重置時序 |
+| GT911 | datasheet_goodix_gt911.txt | datasheet | Goodix | 同上 / 2026-12-20 | 同上 | 1aa19639db44295c78c573614b7fc6997cf27114b9812d63b05d58b5d0a20d3f | 同上（文字層） |
+
+## 8. 連接器
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| TF-110 | datasheet_lckelec_lck-tf-110hxxxx09-wlg.pdf | datasheet | LCKELEC | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | f476018872faebbbb04263808e1b6187022eef03b0a8523c6e00ef15ca06fc67 | J_SD microSD 座：腳位定義、CD 腳有無、板高（2.3 mm 版本） |
+| TF-110 | datasheet_lckelec_lck-tf-110hxxxx09-wlg.txt | datasheet | LCKELEC | 同上 / 2026-12-20 | 同上 | fc2baec5e3d42944a5e5793de0b988bcd87edcaa020d47fa7f231974e52d4c93 | 同上（文字層） |
+
+## 9. 模組與機構
+
+| 料號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途 |
+|---|---|---|---|---|---|---|---|
+| QL3301L | integration_manual_quectel_ql3301l_r1.pdf | integration_manual | Quectel | R1 / 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | 9a3a1e6500ee53fc5613d3af245d16f72c0e4c109141078d84caa2dba09cb4be | 4G 模組整合手冊：天線、SIM、電源時序、射頻佈局 |
+| QL3301L | integration_manual_quectel_ql3301l_r1.txt | integration_manual | Quectel | 同上 / 2026-12-20 | 同上 | fb3dbf39eee64d30e3137937110edc40d6272bcf0858b8a176f8862ed30cf610 | 同上（文字層） |
+| ESP32-S3-Touch-LCD-2.8 | datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf | datasheet | Waveshare | 2026-12-20 | https://web.archive.org/web/20260712090102/https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8/ESP32-S3-Touch-LCD-2.8.pdf | ff9b842b8254e4045c2824f449e0c259f76c3b8658d3ec359f288e458a833c88 | 參考板原理圖與 LCD 介面（Z3_Panel 區段參照） |
+| ESP32-S3-Touch-LCD-2.8 | datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt | datasheet | Waveshare | 同上 / 2026-12-20 | 同上 | d0fd4c927cca510726a01ac593dfc7baf9ef2be3cf99316a1bde6cc78b60255f | 同上（文字層） |
+| ESP32-S3-Touch-LCD-2.8 | mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.pdf | mechanical_drawing | Waveshare | 2026-12-20 | https://web.archive.org/web/20260712090102/https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8/ESP32-S3-Touch-LCD-2.8%202D.pdf | 15195530aced221846fb3a1e2eaeff3542c899d1bf5d8fad083e5aeecedc4c62 | 參考板 2D 外形圖（機構擺放參照） |
+| L5 FPC | mechanical_drawing_l5_fpc_20pin_0.5mm.pdf | mechanical_drawing | （來源未標示） | 2026-12-20 | 未追溯（RD 抓取，原始 URL 未記錄） | aa3c7b4dde3a5627464307e6ba4c6704f6b757c8e11014319e339ec5afdfd891 | L5 20-pin 0.5 mm FPC 連接器尺寸圖（J_QL／J_SD 位置） |
+| L5 FPC | mechanical_drawing_l5_fpc_20pin_0.5mm.txt | mechanical_drawing | （來源未標示） | 同上 / 2026-12-20 | 同上 | 3d3e28aef38dc1917c3a25abbf4e16bc44a1f85bf71de0b12378037a0f378967 | 同上（文字層） |
+
+---
+
+## 索引統計
+
+```text
+PDF  文件：18 份
+文字版   ：15 份
+合計     ：33 個檔案
+```
+
+文字版與 PDF 對應關係：
+
+- 有對應文字層：14 組（max17048、coilcraft_xfl4020、eta6098、goodix_gt911、lckelec、
+  murata_c02e21、samsung_cl10a226mp8nrnc、samsung_mlcc_product_manual_2014、
+  ti_tpd2e2u06_rev-c、ti_tps63020、tx_sn74lvc2t45、waveshare_esp32-s3-touch-lcd-2.8、
+  integration_manual_quectel_ql3301l_r1、mechanical_drawing_l5_fpc）
+- 有 PDF 但無有效文字層：4 份
+  - datasheet_espressif_esp32-s3-series_v2.2.pdf
+  - datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf
+  - hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf
+  - mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.pdf
+    （其 .txt 僅 1 byte form feed，無文字內容，已於報告列為「無效文字版」）
+
+## 已知殘檔（不搬不刪，僅記錄）
+
+以下來源檔位於權威 repo，判定為下載殘檔，未搬入共用庫；權威 repo 未經老闆裁示不可刪除：
+
+| 來源路徑 | 大小 | 判定原因 |
+|---|---|---|
+| 01_research/drafts/wurth_693071010811.pdf | 433 B | HTML「Access Denied」 |
+| 01_research/drafts/cl10a226mq.pdf | 13,893 B | HTML「Access to this page has been denied」 |
+| 01_research/drafts/dg_pdf_try.pdf | 4,808 B | Wayback Machine HTML |
+| 01_research/drafts/dg_try.pdf | 15,429 B | Espressif 網站 HTML（hash f87184bc…） |
+| 01_research/drafts/dg_try3.pdf | 15,429 B | 同上，與 dg_try.pdf 同 hash |
+| 01_research/drafts/esp32-s3-wroom-1_datasheet.pdf | 15,429 B | 同上，同 hash |
+| 01_research/drafts/_hw_latest.pdf | 15,429 B | 同上，同 hash |
+| 01_research/drafts/dg_wb.pdf | 4,511 B | gzip 壓縮的 HTML |
+| 01_research/drafts/esp32s3_hw_dg.pdf | 15,510 B | HTML（有效版本已有 hardware_guideline…pdf） |
+| 01_research/drafts/hw_dg.pdf | 400 B | S3 404 NoSuchKey |
+
+有效對應版本已採用：
+
+- ESP32-S3 datasheet → datasheet_espressif_esp32-s3-series_v2.2.pdf
+- ESP32-S3-WROOM-1 datasheet → datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf
+- ESP32-S3 HW guideline → hardware_guideline_espressif_esp32-s3_hw_guidelines.pdf
+- 0603 22 µF 10 V X5R → datasheet_samsung_cl10a226mp8nrnc.pdf

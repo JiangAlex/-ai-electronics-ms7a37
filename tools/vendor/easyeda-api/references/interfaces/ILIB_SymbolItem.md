@@ -1,1 +1,306 @@
-IyBJTElCXF9TeW1ib2xJdGVtIGludGVyZmFjZQoKU3ltYm9sIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfU3ltYm9sSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiVXVpZD9dKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVVVJRCBvZiB0aGUgcmV1c2UgYmxvY2sgaXQgYmVsb25ncyB0by4gT25seSB0aGUgcmV1c2UgYmxvY2sgc3ltYm9sIGhhcyB0aGlzIHByb3BlcnR5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2xhc3NpZmljYXRpb24/XSguL0lMSUJfU3ltYm9sSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENsYXNzaWZpY2F0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lMSUJfU3ltYm9sSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERlc2NyaXB0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGlicmFyeVR5cGVdKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFTElCXF9MaWJyYXJ5VHlwZS5TWU1CT0xdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCkxpYnJhcnkgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfU3ltYm9sSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JTElCX1N5bWJvbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClN5bWJvbCBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3RoZXJQcm9wZXJ0eT9dKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIGJvb2xlYW4gXHwgbnVtYmVyIFx8IHN0cmluZyBcfCB1bmRlZmluZWQmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbblroPlsZ7mgKcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdWJQYXJ0TmFtZXNdKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKU3ViLXBhcnQgbmFtZSBhcnJheQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9TeW1ib2xUeXBlXSguLi9lbnVtcy9FTElCX1N5bWJvbFR5cGUubWQpCgo8L3RkPjx0ZD4KClN5bWJvbCB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JTElCX1N5bWJvbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClN5bWJvbCBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNiYnV1aWQKCiMgSUxJQlxfU3ltYm9sSXRlbS5jYmJVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSByZXVzZSBibG9jayBpdCBiZWxvbmdzIHRvLiBPbmx5IHRoZSByZXVzZSBibG9jayBzeW1ib2wgaGFzIHRoaXMgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjYmJVdWlkPzogc3RyaW5nOwpgYGAKCiMjIyBjbGFzc2lmaWNhdGlvbgoKIyBJTElCXF9TeW1ib2xJdGVtLmNsYXNzaWZpY2F0aW9uIHByb3BlcnR5CgpDbGFzc2lmaWNhdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzaWZpY2F0aW9uPzogSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4IHwgQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgZGVzY3JpcHRpb24KCiMgSUxJQlxfU3ltYm9sSXRlbS5kZXNjcmlwdGlvbiBwcm9wZXJ0eQoKRGVzY3JpcHRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjcmlwdGlvbj86IHN0cmluZzsKYGBgCgojIyMgbGlicmFyeXR5cGUKCiMgSUxJQlxfU3ltYm9sSXRlbS5saWJyYXJ5VHlwZSBwcm9wZXJ0eQoKTGlicmFyeSB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVhZG9ubHkgbGlicmFyeVR5cGU6IEVMSUJfTGlicmFyeVR5cGUuU1lNQk9MOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJTElCXF9TeW1ib2xJdGVtLmxpYnJhcnlVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBsaWJyYXJ5IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaWJyYXJ5VXVpZDogc3RyaW5nOwpgYGAKCiMjIyBuYW1lCgojIElMSUJcX1N5bWJvbEl0ZW0ubmFtZSBwcm9wZXJ0eQoKU3ltYm9sIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIG90aGVycHJvcGVydHkKCiMgSUxJQlxfU3ltYm9sSXRlbS5vdGhlclByb3BlcnR5IHByb3BlcnR5CgrlhbblroPlsZ7mgKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvdGhlclByb3BlcnR5PzogUmVjb3JkPHN0cmluZywgYm9vbGVhbiB8IG51bWJlciB8IHN0cmluZyB8IHVuZGVmaW5lZD47CmBgYAoKIyMjIHN1YnBhcnRuYW1lcwoKIyBJTElCXF9TeW1ib2xJdGVtLnN1YlBhcnROYW1lcyBwcm9wZXJ0eQoKU3ViLXBhcnQgbmFtZSBhcnJheQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1YlBhcnROYW1lczogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgdHlwZQoKIyBJTElCXF9TeW1ib2xJdGVtLnR5cGUgcHJvcGVydHkKClN5bWJvbCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogRUxJQl9TeW1ib2xUeXBlOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX1N5bWJvbEl0ZW0udXVpZCBwcm9wZXJ0eQoKU3ltYm9sIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_SymbolItem interface
+
+Symbol property
+
+## Signature
+
+```typescript
+interface ILIB_SymbolItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid?](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ UUID of the reuse block it belongs to. Only the reuse block symbol has this property
+
+</td></tr>
+<tr><td>
+
+[classification?](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[libraryType](./ILIB_SymbolItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[ELIB\_LibraryType.SYMBOL](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Symbol name
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, boolean \| number \| string \| undefined&gt;
+
+</td><td>
+
+_(Optional)_ 其它属性
+
+</td></tr>
+<tr><td>
+
+[subPartNames](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Sub-part name array
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SymbolType](../enums/ELIB_SymbolType.md)
+
+</td><td>
+
+Symbol type
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_SymbolItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Symbol UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ILIB\_SymbolItem.cbbUuid property
+
+UUID of the reuse block it belongs to. Only the reuse block symbol has this property
+
+## Signature
+
+```typescript
+cbbUuid?: string;
+```
+
+### classification
+
+# ILIB\_SymbolItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_SymbolItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### librarytype
+
+# ILIB\_SymbolItem.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+readonly libraryType: ELIB_LibraryType.SYMBOL;
+```
+
+### libraryuuid
+
+# ILIB\_SymbolItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_SymbolItem.name property
+
+Symbol name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### otherproperty
+
+# ILIB\_SymbolItem.otherProperty property
+
+其它属性
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, boolean | number | string | undefined>;
+```
+
+### subpartnames
+
+# ILIB\_SymbolItem.subPartNames property
+
+Sub-part name array
+
+## Signature
+
+```typescript
+subPartNames: Array<string>;
+```
+
+### type
+
+# ILIB\_SymbolItem.type property
+
+Symbol type
+
+## Signature
+
+```typescript
+type: ELIB_SymbolType;
+```
+
+### uuid
+
+# ILIB\_SymbolItem.uuid property
+
+Symbol UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

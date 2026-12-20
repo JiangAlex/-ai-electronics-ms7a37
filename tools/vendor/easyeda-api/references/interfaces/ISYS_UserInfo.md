@@ -1,1 +1,169 @@
-IyBJU1lTXF9Vc2VySW5mbyBpbnRlcmZhY2UKCueUqOaIt+S/oeaBrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX1VzZXJJbmZvCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthdmF0YXI/XSguL0lTWVNfVXNlckluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlpLTlg48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjdXN0b21lckNvZGU/XSguL0lTWVNfVXNlckluZm8ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrqLmiLfnvJblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuaWNrbmFtZT9dKC4vSVNZU19Vc2VySW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYteensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VzZXJuYW1lP10oLi9JU1lTX1VzZXJJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g55So5oi35ZCNCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZD9dKC4vSVNZU19Vc2VySW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeUqOaItyBVVUlE77yI6LSm5Y+35ZSv5LiA5qCH6K+G77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGF2YXRhcgoKIyBJU1lTXF9Vc2VySW5mby5hdmF0YXIgcHJvcGVydHkKCuWktOWDjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmF2YXRhcj86IHN0cmluZzsKYGBgCgojIyMgY3VzdG9tZXJjb2RlCgojIElTWVNcX1VzZXJJbmZvLmN1c3RvbWVyQ29kZSBwcm9wZXJ0eQoK5a6i5oi357yW5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3VzdG9tZXJDb2RlPzogc3RyaW5nOwpgYGAKCiMjIyBuaWNrbmFtZQoKIyBJU1lTXF9Vc2VySW5mby5uaWNrbmFtZSBwcm9wZXJ0eQoK5pi156ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmlja25hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHVzZXJuYW1lCgojIElTWVNcX1VzZXJJbmZvLnVzZXJuYW1lIHByb3BlcnR5CgrnlKjmiLflkI0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1c2VybmFtZT86IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJU1lTXF9Vc2VySW5mby51dWlkIHByb3BlcnR5CgrnlKjmiLcgVVVJRO+8iOi0puWPt+WUr+S4gOagh+ivhu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ/OiBzdHJpbmc7CmBgYAo=
+# ISYS\_UserInfo interface
+
+用户信息
+
+## Signature
+
+```typescript
+interface ISYS_UserInfo
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[avatar?](./ISYS_UserInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 头像
+
+</td></tr>
+<tr><td>
+
+[customerCode?](./ISYS_UserInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 客户编号
+
+</td></tr>
+<tr><td>
+
+[nickname?](./ISYS_UserInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 昵称
+
+</td></tr>
+<tr><td>
+
+[username?](./ISYS_UserInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 用户名
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ISYS_UserInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 用户 UUID（账号唯一标识）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### avatar
+
+# ISYS\_UserInfo.avatar property
+
+头像
+
+## Signature
+
+```typescript
+avatar?: string;
+```
+
+### customercode
+
+# ISYS\_UserInfo.customerCode property
+
+客户编号
+
+## Signature
+
+```typescript
+customerCode?: string;
+```
+
+### nickname
+
+# ISYS\_UserInfo.nickname property
+
+昵称
+
+## Signature
+
+```typescript
+nickname?: string;
+```
+
+### username
+
+# ISYS\_UserInfo.username property
+
+用户名
+
+## Signature
+
+```typescript
+username?: string;
+```
+
+### uuid
+
+# ISYS\_UserInfo.uuid property
+
+用户 UUID（账号唯一标识）
+
+## Signature
+
+```typescript
+uuid?: string;
+```

@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlUmVzdWx0IGludGVyZmFjZQoK5Zu+6aG15bGe5oCn5L+u5pS557uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlU2NoZW1hdGljVXBkYXRlUGFnZVJlc3VsdApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGFnZU5hbWVdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNVcGRhdGVQYWdlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrkv67mlLnlkI7nmoTlm77pobXlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2hlbWF0aWNOYW1lXSguL0lETVRfU291cmNlU2NoZW1hdGljVXBkYXRlUGFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5L+u5pS55ZCO55qE5Y6f55CG5Zu+5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHBhZ2VuYW1lCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY1VwZGF0ZVBhZ2VSZXN1bHQucGFnZU5hbWUgcHJvcGVydHkKCuS/ruaUueWQjueahOWbvumhteWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZ2VOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHNjaGVtYXRpY25hbWUKCiMgSURNVFxfU291cmNlU2NoZW1hdGljVXBkYXRlUGFnZVJlc3VsdC5zY2hlbWF0aWNOYW1lIHByb3BlcnR5Cgrkv67mlLnlkI7nmoTljp/nkIblm77lkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceSchematicUpdatePageResult interface
+
+图页属性修改结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicUpdatePageResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pageName](./IDMT_SourceSchematicUpdatePageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+修改后的图页名称
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicUpdatePageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+修改后的原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pagename
+
+# IDMT\_SourceSchematicUpdatePageResult.pageName property
+
+修改后的图页名称
+
+## Signature
+
+```typescript
+pageName: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicUpdatePageResult.schematicName property
+
+修改后的原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

@@ -1,1 +1,128 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJlZGFfYXdha2U6IGtlZXAgdGhlIEQ1MDBNQSBkZXNrdG9wIGZyb20gbG9ja2luZyB3aGlsZSBhZ2VudHMgdXNlIEVhc3lFREEgKEtpcm8gMjAyNi0xMi0xNSwgUmVkbWluZSAjMTU1KS4KCldoeTogdGhlIFhGQ0Ugc2NyZWVuIGxvY2tlciAobGlnaHQtbG9ja2VyLCA2MDAgcyBpZGxlKSBoYW5kcyB0aGUgZGlzcGxheSB0byB0aGUgbGlnaHRkbSBncmVldGVyLgpXaGlsZSBsb2NrZWQsIHRoZSBFYXN5RURBIGVkaXRvciB3aW5kb3cgaXMgbm90IHZpc2libGUsIHNvIEVsZWN0cm9uIHN0b3BzIHByb2Nlc3NpbmcgY2FudmFzIHdvcms6CmV2ZXJ5IENMSSAvIE1DUCBpbnZva2Ugd2FpdHMgdW50aWwgaXQgdGltZXMgb3V0ICgxMi0xNSAxODoxMi0yMjozMiwgRWFzeUVEQSB3cm90ZSBubyBsb2cgbGluZSBhdCBhbGwpLgoKV2hhdCBpdCBkb2VzIChvd25lciBjaG9pY2UgMiArIDMpOgogIGhvbGQoKSAgICAgICAgY2FsbGVkIGJ5IHNjaF9kcmF3LnB5IC8gcGFydF9sb29rdXAucHkgYmVmb3JlIHRoZXkgdGFsayB0byBFYXN5RURBLiBJdAogICAgICAgICAgICAgICAgMS4gZmFpbHMgZmFzdCB3aGVuIHRoZSBzY3JlZW4gaXMgYWxyZWFkeSBsb2NrZWQgKG93bmVyIG11c3QgdW5sb2NrKSwgYW5kCiAgICAgICAgICAgICAgICAyLiBzdGFydHMgb3IgZXh0ZW5kcyBhIHNtYWxsIGJhY2tncm91bmQga2VlcGVyIHRoYXQgcmVzZXRzIHRoZSBYIGlkbGUgdGltZXIKICAgICAgICAgICAgICAgICAgIChgeHNldCBzIHJlc2V0YCkgZXZlcnkgNjAgcyBmb3IgSE9MRF9NSU4gbWludXRlcyBhZnRlciB0aGUgbGFzdCBFYXN5RURBIHVzZS4KICAgICAgICAgICAgICAgICAgIE5vcm1hbCBsb2NraW5nIHdvcmtzIGFnYWluIGJ5IGl0c2VsZiBvbmNlIGFnZW50cyBzdG9wIHVzaW5nIEVhc3lFREEuCiAgbG9ja2VkKCkgICAgICBUcnVlIHdoZW4gdGhlIGxpZ2h0ZG0gZ3JlZXRlciAobG9jayBzY3JlZW4pIGlzIHVwIG9uIHRoaXMgaG9zdC4KICBrZWVwICAgICAgICAgIHRoZSBrZWVwZXIgbG9vcCAoc3RhcnRlZCBieSBob2xkKCkgdGhyb3VnaCBzeXN0ZW1kLXJ1bjsgbmV2ZXIgcnVuIGJ5IGFnZW50cykuCgpOb3RoaW5nIGNoYW5nZXMgdGhlIG93bmVyJ3MgbG9jayBzZXR0aW5ncy4gT24gaG9zdHMgd2l0aG91dCBhIGxvY2FsIFggZGlzcGxheSAvIGxvY2tlcgooTVMtN0EzNyB1c2VzIFh2ZmIgOjk5IGFuZCBoYXMgbm8gbG9jaykgaG9sZCgpIGRvZXMgbm90aGluZy4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBvcwppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpIT0xEX01JTiA9IGludChvcy5lbnZpcm9uLmdldCgiRURBX0FXQUtFX01JTiIsICIzMCIpKQpTVEFURSA9IFBhdGguaG9tZSgpIC8gIi5jYWNoZSIgLyAiZWRhLWF3YWtlIgpVTlRJTCA9IFNUQVRFIC8gInVudGlsIgpQSURGID0gU1RBVEUgLyAia2VlcGVyLnBpZCIKRElTUExBWSA9ICI6MCIKWEFVVEggPSBzdHIoUGF0aC5ob21lKCkgLyAiLlhhdXRob3JpdHkiKQoKCmRlZiBfZW52KCkgLT4gZGljdDoKICAgIHJldHVybiB7Kipvcy5lbnZpcm9uLCAiRElTUExBWSI6IERJU1BMQVksICJYQVVUSE9SSVRZIjogWEFVVEh9CgoKZGVmIF9hcHBsaWVzKCkgLT4gYm9vbDoKICAgICIiIk9ubHkgb24gYSBob3N0IHdob3NlIHJlYWwgZGVza3RvcCAoOjApIHJ1bnMgbGlnaHQtbG9ja2VyICh0aGUgd29ya3N0YXRpb24pLiIiIgogICAgdHJ5OgogICAgICAgIHIgPSBzdWJwcm9jZXNzLnJ1bihbInBncmVwIiwgIi11Iiwgc3RyKG9zLmdldHVpZCgpKSwgIi14IiwgImxpZ2h0LWxvY2tlciJdLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTUpCiAgICAgICAgcmV0dXJuIHIucmV0dXJuY29kZSA9PSAwIGFuZCBzaHV0aWwud2hpY2goInhzZXQiKSBpcyBub3QgTm9uZQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gRmFsc2UKCgpkZWYgbG9ja2VkKCkgLT4gYm9vbDoKICAgICIiIlRoZSBsb2NrIHNjcmVlbiBpcyB0aGUgbGlnaHRkbSBncmVldGVyIHNlc3Npb24gKGNsYXNzICdncmVldGVyJykgYmVpbmcgYWN0aXZlLiIiIgogICAgdHJ5OgogICAgICAgIG91dCA9IHN1YnByb2Nlc3MucnVuKFsibG9naW5jdGwiLCAibGlzdC1zZXNzaW9ucyIsICItLW5vLWxlZ2VuZCJdLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD01KS5zdGRvdXQKICAgICAgICBmb3IgbGluZSBpbiBvdXQuc3BsaXRsaW5lcygpOgogICAgICAgICAgICBwYXJ0cyA9IGxpbmUuc3BsaXQoKQogICAgICAgICAgICBpZiBub3QgcGFydHM6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpbmZvID0gc3VicHJvY2Vzcy5ydW4oWyJsb2dpbmN0bCIsICJzaG93LXNlc3Npb24iLCBwYXJ0c1swXSwgIi1wIiwgIk5hbWUiLCAiLXAiLCAiQ2xhc3MiLCAiLXAiLCAiU3RhdGUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICItLXZhbHVlIl0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgdGltZW91dD01KS5zdGRvdXQuc3BsaXQoKQogICAgICAgICAgICBpZiBsZW4oaW5mbykgPj0gMyBhbmQgaW5mb1swXSA9PSAibGlnaHRkbSIgYW5kIGluZm9bMV0gPT0gImdyZWV0ZXIiIGFuZCBpbmZvWzJdIGluICgiYWN0aXZlIiwgIm9ubGluZSIpOgogICAgICAgICAgICAgICAgcmV0dXJuIFRydWUKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZXR1cm4gRmFsc2UKCgpkZWYgX2tlZXBlcl9hbGl2ZSgpIC0+IGJvb2w6CiAgICB0cnk6CiAgICAgICAgcGlkID0gaW50KFBJREYucmVhZF90ZXh0KCkuc3RyaXAoKSkKICAgICAgICByZXR1cm4gUGF0aChmIi9wcm9jL3twaWR9IikuZXhpc3RzKCkgYW5kICJlZGFfYXdha2UiIGluIFBhdGgoZiIvcHJvYy97cGlkfS9jbWRsaW5lIikucmVhZF90ZXh0KGVycm9ycz0icmVwbGFjZSIpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBGYWxzZQoKCmRlZiBob2xkKCkgLT4gc3RyIHwgTm9uZToKICAgICIiIlJldHVybiBhbiBlcnJvciB0ZXh0IHdoZW4gRWFzeUVEQSBjYW5ub3Qgd29yayAoc2NyZWVuIGxvY2tlZCk7IE5vbmUgd2hlbiBPSy4iIiIKICAgIGlmIG5vdCBfYXBwbGllcygpOgogICAgICAgIHJldHVybiBOb25lCiAgICBpZiBsb2NrZWQoKToKICAgICAgICByZXR1cm4gKCJENTAwTUEg55qE6J6i5bmV5bey6Y6W5a6a77ya6Y6W5a6a5pmCIEVhc3lFREEg5LiN6JmV55CG5Lu75L2V5oyH5Luk77yI5Y+q5pyD562J5Yiw6YC+5pmC77yJ44CCIgogICAgICAgICAgICAgICAgIuiri+iAgemXhuino+mOluieouW5leW+jOWGjeWft+ihjO+8m+S4jeimgemHjemWiyBFYXN5RURB44CCIikKICAgIFNUQVRFLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIFVOVElMLndyaXRlX3RleHQoc3RyKHRpbWUudGltZSgpICsgSE9MRF9NSU4gKiA2MCkpCiAgICBzdWJwcm9jZXNzLnJ1bihbInhzZXQiLCAicyIsICJyZXNldCJdLCBlbnY9X2VudigpLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTUpCiAgICBpZiBub3QgX2tlZXBlcl9hbGl2ZSgpOgogICAgICAgIGNtZCA9IFtzeXMuZXhlY3V0YWJsZSwgc3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKSksICJrZWVwIl0KICAgICAgICBpZiBzaHV0aWwud2hpY2goInN5c3RlbWQtcnVuIik6CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsic3lzdGVtZC1ydW4iLCAiLS11c2VyIiwgIi0tY29sbGVjdCIsICItLXF1aWV0IiwgZiItLXVuaXQ9ZWRhLWF3YWtlLXtpbnQodGltZS50aW1lKCkpfSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmIi0tc2V0ZW52PURJU1BMQVk9e0RJU1BMQVl9IiwgZiItLXNldGVudj1YQVVUSE9SSVRZPXtYQVVUSH0iXSArIGNtZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGltZW91dD0xNSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBzdWJwcm9jZXNzLlBvcGVuKGNtZCwgZW52PV9lbnYoKSwgc3RkaW49c3VicHJvY2Vzcy5ERVZOVUxMLCBzdGRvdXQ9c3VicHJvY2Vzcy5ERVZOVUxMLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0ZGVycj1zdWJwcm9jZXNzLkRFVk5VTEwsIHN0YXJ0X25ld19zZXNzaW9uPVRydWUpCiAgICByZXR1cm4gTm9uZQoKCmRlZiBrZWVwKCkgLT4gaW50OgogICAgU1RBVEUubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgUElERi53cml0ZV90ZXh0KHN0cihvcy5nZXRwaWQoKSkpCiAgICB0cnk6CiAgICAgICAgd2hpbGUgVHJ1ZToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgdW50aWwgPSBmbG9hdChVTlRJTC5yZWFkX3RleHQoKS5zdHJpcCgpKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgdW50aWwgPSAwCiAgICAgICAgICAgIGlmIHRpbWUudGltZSgpID4gdW50aWw6CiAgICAgICAgICAgICAgICByZXR1cm4gMAogICAgICAgICAgICBpZiBub3QgbG9ja2VkKCk6CiAgICAgICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbInhzZXQiLCAicyIsICJyZXNldCJdLCBlbnY9X2VudigpLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTUpCiAgICAgICAgICAgIHRpbWUuc2xlZXAoNjApCiAgICBmaW5hbGx5OgogICAgICAgIFBJREYudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgaWYgbGVuKHN5cy5hcmd2KSA+IDEgYW5kIHN5cy5hcmd2WzFdID09ICJrZWVwIjoKICAgICAgICBzeXMuZXhpdChrZWVwKCkpCiAgICBpZiBsZW4oc3lzLmFyZ3YpID4gMSBhbmQgc3lzLmFyZ3ZbMV0gPT0gInN0YXR1cyI6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBsZWZ0ID0gbWF4KDAsIGZsb2F0KFVOVElMLnJlYWRfdGV4dCgpKSAtIHRpbWUudGltZSgpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGxlZnQgPSAwCiAgICAgICAgcHJpbnQoZiJhcHBsaWVzPXtfYXBwbGllcygpfSBsb2NrZWQ9e2xvY2tlZCgpfSBrZWVwZXI9e19rZWVwZXJfYWxpdmUoKX0gaG9sZF9sZWZ0PXtpbnQobGVmdCAvLyA2MCl9IG1pbiIpCiAgICAgICAgc3lzLmV4aXQoMCkKICAgIGVyciA9IGhvbGQoKQogICAgcHJpbnQoZXJyIG9yICJvayIpCiAgICBzeXMuZXhpdCgxIGlmIGVyciBlbHNlIDApCg==
+#!/usr/bin/env python3
+"""eda_awake: keep the D500MA desktop from locking while agents use EasyEDA (Kiro 2026-12-15, Redmine #155).
+
+Why: the XFCE screen locker (light-locker, 600 s idle) hands the display to the lightdm greeter.
+While locked, the EasyEDA editor window is not visible, so Electron stops processing canvas work:
+every CLI / MCP invoke waits until it times out (12-15 18:12-22:32, EasyEDA wrote no log line at all).
+
+What it does (owner choice 2 + 3):
+  hold()        called by sch_draw.py / part_lookup.py before they talk to EasyEDA. It
+                1. fails fast when the screen is already locked (owner must unlock), and
+                2. starts or extends a small background keeper that resets the X idle timer
+                   (`xset s reset`) every 60 s for HOLD_MIN minutes after the last EasyEDA use.
+                   Normal locking works again by itself once agents stop using EasyEDA.
+  locked()      True when the lightdm greeter (lock screen) is up on this host.
+  keep          the keeper loop (started by hold() through systemd-run; never run by agents).
+
+Nothing changes the owner's lock settings. On hosts without a local X display / locker
+(MS-7A37 uses Xvfb :99 and has no lock) hold() does nothing.
+"""
+from __future__ import annotations
+
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+HOLD_MIN = int(os.environ.get("EDA_AWAKE_MIN", "30"))
+STATE = Path.home() / ".cache" / "eda-awake"
+UNTIL = STATE / "until"
+PIDF = STATE / "keeper.pid"
+DISPLAY = ":0"
+XAUTH = str(Path.home() / ".Xauthority")
+
+
+def _env() -> dict:
+    return {**os.environ, "DISPLAY": DISPLAY, "XAUTHORITY": XAUTH}
+
+
+def _applies() -> bool:
+    """Only on a host whose real desktop (:0) runs light-locker (the workstation)."""
+    try:
+        r = subprocess.run(["pgrep", "-u", str(os.getuid()), "-x", "light-locker"], capture_output=True, timeout=5)
+        return r.returncode == 0 and shutil.which("xset") is not None
+    except Exception:
+        return False
+
+
+def locked() -> bool:
+    """The lock screen is the lightdm greeter session (class 'greeter') being active."""
+    try:
+        out = subprocess.run(["loginctl", "list-sessions", "--no-legend"], capture_output=True, text=True,
+                             timeout=5).stdout
+        for line in out.splitlines():
+            parts = line.split()
+            if not parts:
+                continue
+            info = subprocess.run(["loginctl", "show-session", parts[0], "-p", "Name", "-p", "Class", "-p", "State",
+                                   "--value"], capture_output=True, text=True, timeout=5).stdout.split()
+            if len(info) >= 3 and info[0] == "lightdm" and info[1] == "greeter" and info[2] in ("active", "online"):
+                return True
+    except Exception:
+        return False
+    return False
+
+
+def _keeper_alive() -> bool:
+    try:
+        pid = int(PIDF.read_text().strip())
+        return Path(f"/proc/{pid}").exists() and "eda_awake" in Path(f"/proc/{pid}/cmdline").read_text(errors="replace")
+    except Exception:
+        return False
+
+
+def hold() -> str | None:
+    """Return an error text when EasyEDA cannot work (screen locked); None when OK."""
+    if not _applies():
+        return None
+    if locked():
+        return ("D500MA 的螢幕已鎖定：鎖定時 EasyEDA 不處理任何指令（只會等到逾時）。"
+                "請老闆解鎖螢幕後再執行；不要重開 EasyEDA。")
+    STATE.mkdir(parents=True, exist_ok=True)
+    UNTIL.write_text(str(time.time() + HOLD_MIN * 60))
+    subprocess.run(["xset", "s", "reset"], env=_env(), capture_output=True, timeout=5)
+    if not _keeper_alive():
+        cmd = [sys.executable, str(Path(__file__).resolve()), "keep"]
+        if shutil.which("systemd-run"):
+            subprocess.run(["systemd-run", "--user", "--collect", "--quiet", f"--unit=eda-awake-{int(time.time())}",
+                            f"--setenv=DISPLAY={DISPLAY}", f"--setenv=XAUTHORITY={XAUTH}"] + cmd,
+                           capture_output=True, timeout=15)
+        else:
+            subprocess.Popen(cmd, env=_env(), stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+                             stderr=subprocess.DEVNULL, start_new_session=True)
+    return None
+
+
+def keep() -> int:
+    STATE.mkdir(parents=True, exist_ok=True)
+    PIDF.write_text(str(os.getpid()))
+    try:
+        while True:
+            try:
+                until = float(UNTIL.read_text().strip())
+            except Exception:
+                until = 0
+            if time.time() > until:
+                return 0
+            if not locked():
+                subprocess.run(["xset", "s", "reset"], env=_env(), capture_output=True, timeout=5)
+            time.sleep(60)
+    finally:
+        PIDF.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "keep":
+        sys.exit(keep())
+    if len(sys.argv) > 1 and sys.argv[1] == "status":
+        try:
+            left = max(0, float(UNTIL.read_text()) - time.time())
+        except Exception:
+            left = 0
+        print(f"applies={_applies()} locked={locked()} keeper={_keeper_alive()} hold_left={int(left // 60)} min")
+        sys.exit(0)
+    err = hold()
+    print(err or "ok")
+    sys.exit(1 if err else 0)

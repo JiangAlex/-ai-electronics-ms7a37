@@ -1,1 +1,115 @@
-IyBJU0NIXF9Tb3VyY2VQaW5Ob0Nvbm5lY3RSZXN1bHQgaW50ZXJmYWNlCgrlvJXohJogTm8tQ29ubmVjdCDlsZ7mgKfnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQaW5Ob0Nvbm5lY3RSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW25vQ29ubmVjdF0oLi9JU0NIX1NvdXJjZVBpbk5vQ29ubmVjdFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuW9k+WJjSBOby1Db25uZWN0IOeKtuaAgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BpbklkXSguL0lTQ0hfU291cmNlUGluTm9Db25uZWN0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvJXohJogSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JU0NIX1NvdXJjZVBpbk5vQ29ubmVjdFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zmo5Lu25Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5vY29ubmVjdAoKIyBJU0NIXF9Tb3VyY2VQaW5Ob0Nvbm5lY3RSZXN1bHQubm9Db25uZWN0IHByb3BlcnR5CgrlvZPliY0gTm8tQ29ubmVjdCDnirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApub0Nvbm5lY3Q6IGJvb2xlYW47CmBgYAoKIyMjIHBpbmlkCgojIElTQ0hcX1NvdXJjZVBpbk5vQ29ubmVjdFJlc3VsdC5waW5JZCBwcm9wZXJ0eQoK5byV6ISaIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluSWQ6IHN0cmluZzsKYGBgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVNDSFxfU291cmNlUGluTm9Db25uZWN0UmVzdWx0LnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlmajku7blm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePinNoConnectResult interface
+
+引脚 No-Connect 属性结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePinNoConnectResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[noConnect](./ISCH_SourcePinNoConnectResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+当前 No-Connect 状态
+
+</td></tr>
+<tr><td>
+
+[pinId](./ISCH_SourcePinNoConnectResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourcePinNoConnectResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### noconnect
+
+# ISCH\_SourcePinNoConnectResult.noConnect property
+
+当前 No-Connect 状态
+
+## Signature
+
+```typescript
+noConnect: boolean;
+```
+
+### pinid
+
+# ISCH\_SourcePinNoConnectResult.pinId property
+
+引脚 ID
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+### primitiveid
+
+# ISCH\_SourcePinNoConnectResult.primitiveId property
+
+器件图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

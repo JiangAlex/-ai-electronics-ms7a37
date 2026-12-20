@@ -1,1 +1,222 @@
-IyBTQ0hcX05ldGxpc3QgY2xhc3MKClNjaGVtYXRpYyAmYW1wOyBzeW1ib2wgLyBuZXRsaXN0IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU0NIX05ldGxpc3QKYGBgCgojIyBSZW1hcmtzCgpHZXQsIHVwZGF0ZSB0aGUgbmV0bGlzdAoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dldE5ldGxpc3QodHlwZSldKC4vU0NIX05ldGxpc3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBuZXRsaXN0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0TmV0bGlzdCh0eXBlLCBuZXRsaXN0LCBuZXRUeXBlKV0oLi9TQ0hfTmV0bGlzdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogVXBkYXRlIHRoZSBuZXRsaXN0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRuZXRsaXN0CgojIFNDSFxfTmV0bGlzdC5nZXROZXRsaXN0KCkgbWV0aG9kCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IFBsZWFzZSB1c2UgW1NDSFxfTWFudWZhY3R1cmVEYXRhLmdldE5ldGxpc3RGaWxlKCldKC4vU0NIX01hbnVmYWN0dXJlRGF0YS5tZCkgaW5zdGVhZAoKR2V0IHRoZSBuZXRsaXN0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0TmV0bGlzdCh0eXBlPzogRVNZU19OZXRsaXN0VHlwZSk6IFByb21pc2U8c3RyaW5nPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdHlwZQoKPC90ZD48dGQ+CgpbRVNZU1xfTmV0bGlzdFR5cGVdKC4uL2VudW1zL0VTWVNfTmV0bGlzdFR5cGUubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOZXRsaXN0IGZvcm1hdAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3N0cmluZyZndDsKCk5ldGxpc3QgZGF0YQoKIyMgUmVtYXJrcwoK5pys5o6l5Y+j6L+U5Zue572R6KGo5paH5pys77yb5aaC6ZyA572R6KGo5paH5Lu277yM6K+35L2/55SoIFtTQ0hcX01hbnVmYWN0dXJlRGF0YS5nZXROZXRsaXN0RmlsZSgpXSguL1NDSF9NYW51ZmFjdHVyZURhdGEubWQpCgrpu5jorqTmoLzlvI/vvIhgSkxDRURBYDwhLS0gLS0+77yJ6L+U5ZueIEpTT07vvIzov57mjqXlhbPns7vlnKggYGNvbXBvbmVudHNbXS5waW5zYCDph4zvvIzmsqHmnInpobblsYIgYG5ldHNgIOWtl+aute+8m+mcgOimgeaMiee9kee7nOWIhue7hOeahOaWh+acrOe9keihqOivt+aYvuW8j+S8oCBgUHJvdGVsMmA8IS0tIC0tPu+8jOS4pOiAheWtl+autembhuWQiOS4jeWQjO+8jOS4jeiDveS6kuebuOW9k+S9nOWQjOS4gOS7veaVsOaNruino+aekAoKYHR5cGVgIOW/hemhu+aYryBbRVNZU1xfTmV0bGlzdFR5cGVdKC4uL2VudW1zL0VTWVNfTmV0bGlzdFR5cGUubWQpIOeahFwqXCrmnprkuL7lgLxcKlwq77yIYCdBbGxlZ3JvJ2AgLyBgJ1BBRFMnYCAvIGAnUHJvdGVsMidgIC8gYCdKTENFREEnYCAvIGAnRWFzeUVEQSdgIC8gYCdESVNBJ2AgLyBgJ0RTTkVUJ2A8IS0tIC0tPu+8ie+8jCDkvKDmnprkuL7miJDlkZjlkI3vvIjlpoIgYCdKTENFREFfUFJPJ2A8IS0tIC0tPu+8ieaIluS4jeWtmOWcqOeahOagvOW8j+S8muaKm+WHuiBgU1lTX0FwaUVycm9yYDwhLS0gLS0+77yIYGNvZGUgPT09IEVTWVNfQXBpRXJyb3JDb2RlLklOVkFMSURfUEFSQU1gPCEtLSAtLT7vvInvvIzkuI3kvJrpnZnpu5jov5Tlm57nqbrlrZfnrKbkuLIKCiMjIyBzZXRuZXRsaXN0CgojIFNDSFxfTmV0bGlzdC5zZXROZXRsaXN0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpVcGRhdGUgdGhlIG5ldGxpc3QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXROZXRsaXN0KAoJdHlwZTogRVNZU19OZXRsaXN0VHlwZSB8IHVuZGVmaW5lZCwKCW5ldGxpc3Q6IHN0cmluZywKCW5ldFR5cGU/OiBFU0NIX05ldGxpc3RJbXBvcnROZXRUeXBlLAopOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp0eXBlCgo8L3RkPjx0ZD4KCltFU1lTXF9OZXRsaXN0VHlwZV0oLi4vZW51bXMvRVNZU19OZXRsaXN0VHlwZS5tZCkgXHwgdW5kZWZpbmVkCgo8L3RkPjx0ZD4KCk5ldGxpc3QgZm9ybWF0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuZXRsaXN0Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpOZXRsaXN0IGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCm5ldFR5cGUKCjwvdGQ+PHRkPgoKW0VTQ0hcX05ldGxpc3RJbXBvcnROZXRUeXBlXSguLi9lbnVtcy9FU0NIX05ldGxpc3RJbXBvcnROZXRUeXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a+85YWl5ZCO55qE572R57uc5aSE55CG5pa55byP77yM57y655yB5Li6IFtFU0NIXF9OZXRsaXN0SW1wb3J0TmV0VHlwZS5OT05FXSguLi9lbnVtcy9FU0NIX05ldGxpc3RJbXBvcnROZXRUeXBlLm1kKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3ZvaWQmZ3Q7CgojIyBSZW1hcmtzCgpgdHlwZWAg5b+F6aG75pivIFtFU1lTXF9OZXRsaXN0VHlwZV0oLi4vZW51bXMvRVNZU19OZXRsaXN0VHlwZS5tZCkg55qEXCpcKuaemuS4vuWAvFwqXCrvvIxgbmV0bGlzdGAg5b+F6aG75piv6Z2e56m65a2X56ym5Liy77yb5Lu75LiA5Y+C5pWw5LiN5ZCI5rOV5pe25oqb5Ye6IGBTWVNfQXBpRXJyb3JgPCEtLSAtLT7vvIhgY29kZSA9PT0gRVNZU19BcGlFcnJvckNvZGUuSU5WQUxJRF9QQVJBTWA8IS0tIC0tPu+8ie+8jOS4jeS8muaKiuepuuWGheWuueWGmeWbnuW3peeoiwoKYG5ldFR5cGVgIOeUqOS6jumAieaLqeeUn+aIkOWvvOe6v+WSjOe9kee7nOagh+etvuOAgeS7hea4suafk+mjnue6v+aIluS4jeWkhOeQhue9kee7nO+8jOS4ieenjeaWueW8j+S6kuaWpeOAggoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAp0cnkgewoJLy8gMS4g5Y+W5Ye65b2T5YmN572R6KGo5a2X56ym5Liy77yIJ1Byb3RlbDInIOWvueW6lCBFU1lTX05ldGxpc3RUeXBlLkFMVElVTV9ERVNJR05FUu+8iQoJY29uc3QgbmV0bGlzdCA9IGF3YWl0IGVkYS5zY2hfTmV0bGlzdC5nZXROZXRsaXN0KCdQcm90ZWwyJyk7Cgljb25zb2xlLmxvZygn5YaZ5Zue5YmN572R6KGo6ZW/5bqm77yaJywgbmV0bGlzdC5sZW5ndGgpOwoKCS8vIDIuIOWGmeWbnuW9k+WJjee9keihqO+8jOS7pemjnue6v+aMh+ekuue9kee7nOi/nuaOpeWFs+ezuwoJYXdhaXQgZWRhLnNjaF9OZXRsaXN0LnNldE5ldGxpc3QoJ1Byb3RlbDInLCBuZXRsaXN0LCBFU0NIX05ldGxpc3RJbXBvcnROZXRUeXBlLlJBVExJTkUpOwoKCS8vIDMuIOmHjeaWsOivu+WPlu+8jOehruiupOe9keihqOWGheWuueacquiiq+egtOWdjwoJY29uc3QgYWZ0ZXIgPSBhd2FpdCBlZGEuc2NoX05ldGxpc3QuZ2V0TmV0bGlzdCgnUHJvdGVsMicpOwoJY29uc29sZS5sb2coJ+WGmeWbnuWQjue9keihqOmVv+W6pu+8micsIGFmdGVyLmxlbmd0aCk7Cgljb25zb2xlLmxvZygn5YaZ5Zue5YmN5ZCO5LiA6Ie077yaJywgYWZ0ZXIgPT09IG5ldGxpc3QpOwp9CmNhdGNoIChlKSB7CgkvLyDljp/nkIblm77mlbDmja7kuI3mu6HotrPnvZHooajmoKHpqozvvIjlpoLlvJXohJrnvJblj7fph43lpI3vvInml7bkvJrmipvplJkKCWNvbnNvbGUubG9nKCflvZPliY3ljp/nkIblm77mlbDmja7kuI3mu6HotrPnvZHooajmoKHpqozvvIzlhpnlm57mnKrlrozmiJAnKTsKfQpgYGAK
+# SCH\_Netlist class
+
+Schematic &amp; symbol / netlist class
+
+## Signature
+
+```typescript
+class SCH_Netlist
+```
+
+## Remarks
+
+Get, update the netlist
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getNetlist(type)](./SCH_Netlist.md)
+
+</td><td>
+
+</td><td>
+
+Get the netlist
+
+</td></tr>
+<tr><td>
+
+[setNetlist(type, netlist, netType)](./SCH_Netlist.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Update the netlist
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getnetlist
+
+# SCH\_Netlist.getNetlist() method
+
+> Warning: This API is now obsolete.
+>
+> Please use [SCH\_ManufactureData.getNetlistFile()](./SCH_ManufactureData.md) instead
+
+Get the netlist
+
+## Signature
+
+```typescript
+function getNetlist(type?: ESYS_NetlistType): Promise<string>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+type
+
+</td><td>
+
+[ESYS\_NetlistType](../enums/ESYS_NetlistType.md)
+
+</td><td>
+
+_(Optional)_ Netlist format
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string&gt;
+
+Netlist data
+
+## Remarks
+
+本接口返回网表文本；如需网表文件，请使用 [SCH\_ManufactureData.getNetlistFile()](./SCH_ManufactureData.md)
+
+默认格式（`JLCEDA`<!-- -->）返回 JSON，连接关系在 `components[].pins` 里，没有顶层 `nets` 字段；需要按网络分组的文本网表请显式传 `Protel2`<!-- -->，两者字段集合不同，不能互相当作同一份数据解析
+
+`type` 必须是 [ESYS\_NetlistType](../enums/ESYS_NetlistType.md) 的\*\*枚举值\*\*（`'Allegro'` / `'PADS'` / `'Protel2'` / `'JLCEDA'` / `'EasyEDA'` / `'DISA'` / `'DSNET'`<!-- -->）， 传枚举成员名（如 `'JLCEDA_PRO'`<!-- -->）或不存在的格式会抛出 `SYS_ApiError`<!-- -->（`code === ESYS_ApiErrorCode.INVALID_PARAM`<!-- -->），不会静默返回空字符串
+
+### setnetlist
+
+# SCH\_Netlist.setNetlist() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Update the netlist
+
+## Signature
+
+```typescript
+function setNetlist(
+	type: ESYS_NetlistType | undefined,
+	netlist: string,
+	netType?: ESCH_NetlistImportNetType,
+): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+type
+
+</td><td>
+
+[ESYS\_NetlistType](../enums/ESYS_NetlistType.md) \| undefined
+
+</td><td>
+
+Netlist format
+
+</td></tr>
+<tr><td>
+
+netlist
+
+</td><td>
+
+string
+
+</td><td>
+
+Netlist data
+
+</td></tr>
+<tr><td>
+
+netType
+
+</td><td>
+
+[ESCH\_NetlistImportNetType](../enums/ESCH_NetlistImportNetType.md)
+
+</td><td>
+
+_(Optional)_ 导入后的网络处理方式，缺省为 [ESCH\_NetlistImportNetType.NONE](../enums/ESCH_NetlistImportNetType.md)
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+`type` 必须是 [ESYS\_NetlistType](../enums/ESYS_NetlistType.md) 的\*\*枚举值\*\*，`netlist` 必须是非空字符串；任一参数不合法时抛出 `SYS_ApiError`<!-- -->（`code === ESYS_ApiErrorCode.INVALID_PARAM`<!-- -->），不会把空内容写回工程
+
+`netType` 用于选择生成导线和网络标签、仅渲染飞线或不处理网络，三种方式互斥。
+
+## Example
+
+```javascript
+try {
+	// 1. 取出当前网表字符串（'Protel2' 对应 ESYS_NetlistType.ALTIUM_DESIGNER）
+	const netlist = await eda.sch_Netlist.getNetlist('Protel2');
+	console.log('写回前网表长度：', netlist.length);
+
+	// 2. 写回当前网表，以飞线指示网络连接关系
+	await eda.sch_Netlist.setNetlist('Protel2', netlist, ESCH_NetlistImportNetType.RATLINE);
+
+	// 3. 重新读取，确认网表内容未被破坏
+	const after = await eda.sch_Netlist.getNetlist('Protel2');
+	console.log('写回后网表长度：', after.length);
+	console.log('写回前后一致：', after === netlist);
+}
+catch (e) {
+	// 原理图数据不满足网表校验（如引脚编号重复）时会抛错
+	console.log('当前原理图数据不满足网表校验，写回未完成');
+}
+```

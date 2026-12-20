@@ -1,1 +1,15 @@
-IyBUVW5pdmVyc2FsIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJVTklWRVJTQUwiLCJ0aWNrZXQiOjEsImlkIjoiVU5JVkVSU0FMIn18fHsiYWxsb3dMaWJSZW5hbWUiOnRydWUsImRlZmF1bHROZXROYW1lIjp0cnVlLCJ3aXJlTXVsdGlwbGVOZXQiOnRydWUsIm5ldEZsYWdDcm9zc0xheWVyQ29ubmVjdGlvbiI6dHJ1ZSwibmV0TGFiZWxDcm9zc1BhZ2VDb25uZWN0aW9uIjp0cnVlLCJidXNHZW5lcmF0ZU5ldENsYXNzIjp0cnVlLCJyZWxldmFuY2VEaXNwbGF5Um93IjoiU0lOR0xFIiwicmVsZXZhbmNlQmVsb25nU2NoUGFnZSI6Ik5BTUUiLCJyZWxldmFuY2VMb2NhdGlvbiI6IlpPTkUiLCJtdWx0aXBhcnRDcm9zc0xheWVyIjpmYWxzZX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBDT05GSUcg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvQ09ORklHLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvQ09ORklHL3VuaXZlcnNhbC5tZCkKCg==
+# TUniversal 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"UNIVERSAL","ticket":1,"id":"UNIVERSAL"}||{"allowLibRename":true,"defaultNetName":true,"wireMultipleNet":true,"netFlagCrossLayerConnection":true,"netLabelCrossPageConnection":true,"busGenerateNetClass":true,"relevanceDisplayRow":"SINGLE","relevanceBelongSchPage":"NAME","relevanceLocation":"ZONE","multipartCrossLayer":false}
+```
+
+## 返回文档
+
+- [返回 CONFIG 汇总](../../documents/CONFIG.md)
+- [查看图元定义](../../primitives/CONFIG/universal.md)
+

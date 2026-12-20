@@ -1,1 +1,88 @@
-IyBJU0NIXF9Cb21GaWx0ZXJSdWxlIGludGVyZmFjZQoKQk9NIOetm+mAieinhOWImQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX0JvbUZpbHRlclJ1bGUKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2luY2x1ZGVWYWx1ZV0oLi9JU0NIX0JvbUZpbHRlclJ1bGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbiBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoK5Yy56YWN55qE5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvcGVydHldKC4vSVNDSF9Cb21GaWx0ZXJSdWxlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrop4TliJnlkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaW5jbHVkZXZhbHVlCgojIElTQ0hcX0JvbUZpbHRlclJ1bGUuaW5jbHVkZVZhbHVlIHByb3BlcnR5CgrljLnphY3nmoTlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbmNsdWRlVmFsdWU6IGJvb2xlYW4gfCBzdHJpbmc7CmBgYAoKIyMjIHByb3BlcnR5CgojIElTQ0hcX0JvbUZpbHRlclJ1bGUucHJvcGVydHkgcHJvcGVydHkKCuinhOWImeWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb3BlcnR5OiBzdHJpbmc7CmBgYAo=
+# ISCH\_BomFilterRule interface
+
+BOM 筛选规则
+
+## Signature
+
+```typescript
+interface ISCH_BomFilterRule
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[includeValue](./ISCH_BomFilterRule.md)
+
+</td><td>
+
+</td><td>
+
+boolean \| string
+
+</td><td>
+
+匹配的值
+
+</td></tr>
+<tr><td>
+
+[property](./ISCH_BomFilterRule.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### includevalue
+
+# ISCH\_BomFilterRule.includeValue property
+
+匹配的值
+
+## Signature
+
+```typescript
+includeValue: boolean | string;
+```
+
+### property
+
+# ISCH\_BomFilterRule.property property
+
+规则名称
+
+## Signature
+
+```typescript
+property: string;
+```

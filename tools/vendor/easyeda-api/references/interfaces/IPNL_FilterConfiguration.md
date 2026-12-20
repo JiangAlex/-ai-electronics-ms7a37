@@ -1,1 +1,92 @@
-IyBJUE5MXF9GaWx0ZXJDb25maWd1cmF0aW9uIGludGVyZmFjZQoK6L+H5ruk5pa55qGICgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfRmlsdGVyQ29uZmlndXJhdGlvbgpgYGAKCiMjIFJlbWFya3MKCuS4gOWll+WujOaVtOeahOmAieaLqei/h+a7pOWZqOiuvue9ru+8jOW4puWQjeWtl++8jOiDveaVtOWll+WIh+aNouOAgiDpnaLmnb/oh6rluKbkuKTkuKrmlrnmoYjvvJrluLjop4TmlrnmoYjorqnplIHlrprnmoTlm77lhYPml6Dms5XooqvpgInkuK3vvIzlj6bkuIDkuKrmlrnmoYjmiormnKrnlJ/mlYjnmoTlm77lhYPnm7TmjqXpmpDol4/jgIIg5YiH5o2i5pa55qGI5ZCO77yM5Y6f5pys6YCJ5Lit44CB5L2G5paw5pa55qGI6YeM5bey5LiN5ruh6Laz5p2h5Lu255qE5Zu+5YWD5Lya6KKr5Y+W5raI6YCJ5Lit44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2dyb3Vwc10oLi9JUE5MX0ZpbHRlckNvbmZpZ3VyYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lQTkxcX0ZpbHRlckdyb3VwXSguL0lQTkxfRmlsdGVyR3JvdXAubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuaWueahiOWMheWQq+eahOWIhue7hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVBOTF9GaWx0ZXJDb25maWd1cmF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrmlrnmoYjlkI3np7DvvIjlupTnlKjml7bmjInlkI3np7DljLnphY3vvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ3JvdXBzCgojIElQTkxcX0ZpbHRlckNvbmZpZ3VyYXRpb24uZ3JvdXBzIHByb3BlcnR5CgrmlrnmoYjljIXlkKvnmoTliIbnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApncm91cHM6IEFycmF5PElQTkxfRmlsdGVyR3JvdXA+OwpgYGAKCiMjIyBuYW1lCgojIElQTkxcX0ZpbHRlckNvbmZpZ3VyYXRpb24ubmFtZSBwcm9wZXJ0eQoK5pa55qGI5ZCN56ew77yI5bqU55So5pe25oyJ5ZCN56ew5Yy56YWN77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAK
+# IPNL\_FilterConfiguration interface
+
+过滤方案
+
+## Signature
+
+```typescript
+interface IPNL_FilterConfiguration
+```
+
+## Remarks
+
+一套完整的选择过滤器设置，带名字，能整套切换。 面板自带两个方案：常规方案让锁定的图元无法被选中，另一个方案把未生效的图元直接隐藏。 切换方案后，原本选中、但新方案里已不满足条件的图元会被取消选中。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[groups](./IPNL_FilterConfiguration.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IPNL\_FilterGroup](./IPNL_FilterGroup.md)<!-- -->&gt;
+
+</td><td>
+
+方案包含的分组
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_FilterConfiguration.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+方案名称（应用时按名称匹配）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### groups
+
+# IPNL\_FilterConfiguration.groups property
+
+方案包含的分组
+
+## Signature
+
+```typescript
+groups: Array<IPNL_FilterGroup>;
+```
+
+### name
+
+# IPNL\_FilterConfiguration.name property
+
+方案名称（应用时按名称匹配）
+
+## Signature
+
+```typescript
+name: string;
+```

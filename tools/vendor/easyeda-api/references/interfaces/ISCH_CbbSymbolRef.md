@@ -1,1 +1,119 @@
-IyBJU0NIXF9DYmJTeW1ib2xSZWYgaW50ZXJmYWNlCgrlhbPogZTlupPlpI3nlKjmqKHlnZfnrKblj7fmoIfor4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9DYmJTeW1ib2xSZWYKYGBgCgojIyBSZW1hcmtzCgpgbGlicmFyeVV1aWRgIOaYryBDQkIg5bel56iL5omA5Zyo5bqT55qEIFVVSUTvvIxgY2JiVXVpZGAg5pivIENCQiDlt6XnqIvnmoQgVVVJRO+8jGB1dWlkYCDmmK8gQ0JCIOW3peeoi+WGheespuWPt+eahCBVVUlECgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NiYlV1aWRdKC4vSVNDSF9DYmJTeW1ib2xSZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkNCQiDlt6XnqIvnmoQgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lTQ0hfQ2JiU3ltYm9sUmVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpDQkIg5bel56iL5omA5Zyo5bqT55qEIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkP10oLi9JU0NIX0NiYlN5bWJvbFJlZi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENCQiDlt6XnqIvlhoXnrKblj7fnmoQgVVVJRO+8jOecgeeVpeaXtuS9v+eUqOaooeWdl+m7mOiupOespuWPtwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjYmJ1dWlkCgojIElTQ0hcX0NiYlN5bWJvbFJlZi5jYmJVdWlkIHByb3BlcnR5CgpDQkIg5bel56iL55qEIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjYmJVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX0NiYlN5bWJvbFJlZi5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+aJgOWcqOW6k+eahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJU0NIXF9DYmJTeW1ib2xSZWYudXVpZCBwcm9wZXJ0eQoKQ0JCIOW3peeoi+WGheespuWPt+eahCBVVUlE77yM55yB55Wl5pe25L2/55So5qih5Z2X6buY6K6k56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZD86IHN0cmluZzsKYGBgCg==
+# ISCH\_CbbSymbolRef interface
+
+关联库复用模块符号标识
+
+## Signature
+
+```typescript
+interface ISCH_CbbSymbolRef
+```
+
+## Remarks
+
+`libraryUuid` 是 CBB 工程所在库的 UUID，`cbbUuid` 是 CBB 工程的 UUID，`uuid` 是 CBB 工程内符号的 UUID
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbUuid](./ISCH_CbbSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程的 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ISCH_CbbSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+CBB 工程所在库的 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ISCH_CbbSymbolRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ CBB 工程内符号的 UUID，省略时使用模块默认符号
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbuuid
+
+# ISCH\_CbbSymbolRef.cbbUuid property
+
+CBB 工程的 UUID
+
+## Signature
+
+```typescript
+cbbUuid: string;
+```
+
+### libraryuuid
+
+# ISCH\_CbbSymbolRef.libraryUuid property
+
+CBB 工程所在库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### uuid
+
+# ISCH\_CbbSymbolRef.uuid property
+
+CBB 工程内符号的 UUID，省略时使用模块默认符号
+
+## Signature
+
+```typescript
+uuid?: string;
+```

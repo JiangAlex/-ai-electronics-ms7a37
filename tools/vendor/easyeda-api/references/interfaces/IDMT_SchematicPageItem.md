@@ -1,1 +1,198 @@
-IyBJRE1UXF9TY2hlbWF0aWNQYWdlSXRlbSBpbnRlcmZhY2UKClNjaGVtYXRpYyBzaGVldCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NjaGVtYXRpY1BhZ2VJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltpdGVtVHlwZV0oLi9JRE1UX1NjaGVtYXRpY1BhZ2VJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFRE1UXF9JdGVtVHlwZS5TQ0hFTUFUSUNcX1BBR0VdKC4uL2VudW1zL0VETVRfSXRlbVR5cGUubWQpCgo8L3RkPjx0ZD4KClByb2plY3QgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSURNVF9TY2hlbWF0aWNQYWdlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2NoZW1hdGljIHNoZWV0IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYXJlbnRTY2hlbWF0aWNVdWlkXSguL0lETVRfU2NoZW1hdGljUGFnZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClVVSUQgb2YgdGhlIHNjaGVtYXRpYyBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvd1RpdGxlQmxvY2tdKC4vSURNVF9TY2hlbWF0aWNQYWdlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCldoZXRoZXIgdG8gc2hvdyB0aGUgdGl0bGUgYmxvY2sKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZUJsb2NrRGF0YV0oLi9JRE1UX1NjaGVtYXRpY1BhZ2VJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIHsgc2hvd1RpdGxlOiBib29sZWFuOyBzaG93VmFsdWU6IGJvb2xlYW47IHZhbHVlOiBhbnkgfSZndDsKCjwvdGQ+PHRkPgoKVGl0bGUgYmxvY2sgZGF0YQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSURNVF9TY2hlbWF0aWNQYWdlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2NoZW1hdGljIHNoZWV0IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaXRlbXR5cGUKCiMgSURNVFxfU2NoZW1hdGljUGFnZUl0ZW0uaXRlbVR5cGUgcHJvcGVydHkKClByb2plY3QgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5IGl0ZW1UeXBlOiBFRE1UX0l0ZW1UeXBlLlNDSEVNQVRJQ19QQUdFOwpgYGAKCiMjIyBuYW1lCgojIElETVRcX1NjaGVtYXRpY1BhZ2VJdGVtLm5hbWUgcHJvcGVydHkKClNjaGVtYXRpYyBzaGVldCBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwYXJlbnRzY2hlbWF0aWN1dWlkCgojIElETVRcX1NjaGVtYXRpY1BhZ2VJdGVtLnBhcmVudFNjaGVtYXRpY1V1aWQgcHJvcGVydHkKClVVSUQgb2YgdGhlIHNjaGVtYXRpYyBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFyZW50U2NoZW1hdGljVXVpZDogc3RyaW5nOwpgYGAKCiMjIyBzaG93dGl0bGVibG9jawoKIyBJRE1UXF9TY2hlbWF0aWNQYWdlSXRlbS5zaG93VGl0bGVCbG9jayBwcm9wZXJ0eQoKV2hldGhlciB0byBzaG93IHRoZSB0aXRsZSBibG9jawoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNob3dUaXRsZUJsb2NrOiBib29sZWFuOwpgYGAKCiMjIyB0aXRsZWJsb2NrZGF0YQoKIyBJRE1UXF9TY2hlbWF0aWNQYWdlSXRlbS50aXRsZUJsb2NrRGF0YSBwcm9wZXJ0eQoKVGl0bGUgYmxvY2sgZGF0YQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlQmxvY2tEYXRhOiBSZWNvcmQ8c3RyaW5nLCB7IHNob3dUaXRsZTogYm9vbGVhbjsgc2hvd1ZhbHVlOiBib29sZWFuOyB2YWx1ZTogYW55IH0+OwpgYGAKCiMjIyB1dWlkCgojIElETVRcX1NjaGVtYXRpY1BhZ2VJdGVtLnV1aWQgcHJvcGVydHkKClNjaGVtYXRpYyBzaGVldCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IDMT\_SchematicPageItem interface
+
+Schematic sheet property
+
+## Signature
+
+```typescript
+interface IDMT_SchematicPageItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[itemType](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.SCHEMATIC\_PAGE](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic sheet name
+
+</td></tr>
+<tr><td>
+
+[parentSchematicUuid](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the schematic it belongs to
+
+</td></tr>
+<tr><td>
+
+[showTitleBlock](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether to show the title block
+
+</td></tr>
+<tr><td>
+
+[titleBlockData](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, { showTitle: boolean; showValue: boolean; value: any }&gt;
+
+</td><td>
+
+Title block data
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_SchematicPageItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic sheet UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### itemtype
+
+# IDMT\_SchematicPageItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.SCHEMATIC_PAGE;
+```
+
+### name
+
+# IDMT\_SchematicPageItem.name property
+
+Schematic sheet name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### parentschematicuuid
+
+# IDMT\_SchematicPageItem.parentSchematicUuid property
+
+UUID of the schematic it belongs to
+
+## Signature
+
+```typescript
+parentSchematicUuid: string;
+```
+
+### showtitleblock
+
+# IDMT\_SchematicPageItem.showTitleBlock property
+
+Whether to show the title block
+
+## Signature
+
+```typescript
+showTitleBlock: boolean;
+```
+
+### titleblockdata
+
+# IDMT\_SchematicPageItem.titleBlockData property
+
+Title block data
+
+## Signature
+
+```typescript
+titleBlockData: Record<string, { showTitle: boolean; showValue: boolean; value: any }>;
+```
+
+### uuid
+
+# IDMT\_SchematicPageItem.uuid property
+
+Schematic sheet UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

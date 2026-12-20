@@ -1,1 +1,265 @@
-IyBJUENCXF9BdXRvUm91dGluZ1Byb3BzIGludGVyZmFjZQoKQXV0byByb3V0aW5nIHByb3BzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfQXV0b1JvdXRpbmdQcm9wcwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29ybmVyU3R5bGU/XSguL0lQQ0JfQXV0b1JvdXRpbmdQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBDQlxfQXV0b1JvdXRpbmdDb3JuZXJTdHlsZV0oLi4vZW51bXMvRVBDQl9BdXRvUm91dGluZ0Nvcm5lclN0eWxlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5biD57q/5ouQ6KeS6aOO5qC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZW5naW5lQ29uZmlnP10oLi9JUENCX0F1dG9Sb3V0aW5nUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX0F1dG9Sb3V0ZUVuZ2luZUNvbmZpZ10oLi9JUENCX0F1dG9Sb3V0ZUVuZ2luZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaegemAn+aooeW8j+W4g+e6v+mFjee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V4aXN0aW5nUHJpbWl0aXZlTW9kZT9dKC4vSVBDQl9BdXRvUm91dGluZ1Byb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUENCXF9BdXRvUm91dGluZ0V4aXN0aW5nUHJpbWl0aXZlTW9kZV0oLi4vZW51bXMvRVBDQl9BdXRvUm91dGluZ0V4aXN0aW5nUHJpbWl0aXZlTW9kZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3suacieWvvOe6vy/ov4flrZTnmoTlpITnkIbmlrnlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpZ25vcmVOZXRzP10oLi9JUENCX0F1dG9Sb3V0aW5nUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5b+955Wl572R57ucCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJzP10oLi9JUENCX0F1dG9Sb3V0aW5nUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W1RQQ0JcX0xheWVyc09mQ29wcGVyXSguLi90eXBlcy9UUENCX0xheWVyc09mQ29wcGVyLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5biD57q/5Zu+5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3B0aW1pemF0aW9uP10oLi9JUENCX0F1dG9Sb3V0aW5nUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX0F1dG9Sb3V0aW5nT3B0aW1pemF0aW9uXSguLi9lbnVtcy9FUENCX0F1dG9Sb3V0aW5nT3B0aW1pemF0aW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pWI5p6c5LyY5YWI57qnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbUm91dGluZ05ldHM/XSguL0lQQ0JfQXV0b1JvdXRpbmdQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc2VsZWN0ZWQnIFx8ICdzZWxlY3RlZENvbXBvbmVudHMnIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW4g+e6v+e9kee7nAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb3JuZXJzdHlsZQoKIyBJUENCXF9BdXRvUm91dGluZ1Byb3BzLmNvcm5lclN0eWxlIHByb3BlcnR5CgrluIPnur/mi5Dop5Lpo47moLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb3JuZXJTdHlsZT86IEVQQ0JfQXV0b1JvdXRpbmdDb3JuZXJTdHlsZTsKYGBgCgojIyBSZW1hcmtzCgrmjIflrproh6rliqjluIPnur/kvb/nlKjnmoTmi5Dop5Lpo47moLzvvIzpu5jorqTkuLogNDUg5bqmCgojIyMgZW5naW5lY29uZmlnCgojIElQQ0JcX0F1dG9Sb3V0aW5nUHJvcHMuZW5naW5lQ29uZmlnIHByb3BlcnR5CgrmnoHpgJ/mqKHlvI/luIPnur/phY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmdpbmVDb25maWc/OiBJUENCX0F1dG9Sb3V0ZUVuZ2luZUNvbmZpZzsKYGBgCgojIyBSZW1hcmtzCgrku4XlnKggYG9wdGltaXphdGlvbmAg5Li6IFtFUENCXF9BdXRvUm91dGluZ09wdGltaXphdGlvbi5VTFRSQVxfRkFTVF0oLi4vZW51bXMvRVBDQl9BdXRvUm91dGluZ09wdGltaXphdGlvbi5tZCkg5pe255Sf5pWI77yM5YW25a6D5LyY5YyW55uu5qCH5b+955Wl5pys5a2X5q61CgrmnKzlrZfmrrXlj6rmj4/ov7Dop4TliJnkuI7nrZbnlaXvvIzkuI3mj4/ov7Dlh6DkvZXkuI7nvZHnu5zov57mjqXjgILlj6DlsYLjgIHnhIrnm5jlnZDmoIfjgIHnvZHnu5zooajkuI7lt7LmnInpk5zpg73nlLHmjqXlj6PlnKjosIPnlKjml7bku47lvZPliY0gUENCIOWunuaXtuivu+WPlu+8jCDlm6DmraTkuI3pnIDopoHmiorlh6DkvZXmlbDmja7lhpnlhaXmnKzlrZfmrrUKClwqXCrmupDmlbDmja7ku47lk6rph4zlj5ZcKlwq77ya5pys5a2X5q6155qE5q+P5Liq5YC86YO95bqU5p2l6Ieq5b2T5YmNIFBDQiDnmoTnnJ/lrp7mnb/lhrXvvIzmjInkuIvooajor7vlj5bjgILooajkuK3jgIzlj5blgLzkvY3nva7jgI3mmK/ov5Tlm57lr7nosaHlhoXnmoTlrZfmrrXot6/lvoTvvJsg5rOo5oSPIGBUcmFja2Ag5LmL57G755qE5a2X5q615a2Y55qE5pivXCpcKuinhOWImeWQjeensOWtl+espuS4suiAjOmdnuaVsOWAvFwqXCrvvIzpnIDmjInkuIvkuIDoioLor7TmmI7kuozmrKHmn6Xor6IKClx8IOacrOWtl+autSBcfCDmupDmjqXlj6MgXHwg5Y+W5YC85L2N572uIFx8IFx8IFwtXC1cLSBcfCBcLVwtXC0gXHwgXC1cLVwtIFx8IFx8IGBsYXllcnNbXS5pZGAgXHwgW1BDQlxfTGF5ZXIuZ2V0QWxsTGF5ZXJzKCldKC4uL2NsYXNzZXMvUENCX0xheWVyLm1kKSBcfCDov4fmu6QgYHR5cGUgPT09ICdTSUdOQUwnYCDlkI7lj5YgYGlkYDwhLS0gLS0+77yb57uT5p6c5ZCr5YGc55So5YaF5bGC77yIYGxheWVyU3RhdHVzICE9PSAxYDwhLS0gLS0+77yJ77yM5LiN5Y+v5YWo5Y+WIFx8IFx8IGBsYXllcnNbXS51c2VgIFx8IFtQQ0JcX0xheWVyLmdldEFsbExheWVycygpXSguLi9jbGFzc2VzL1BDQl9MYXllci5tZCkgXHwgYHR5cGUgPT09ICdQTEFORSdgIOaXtuWhqyBgJ3BsYW5lJ2A8IS0tIC0tPu+8m+imgei1sOe6v+eahOS/oeWPt+WxguWhqyBgJ3NpZ25hbCdgPCEtLSAtLT7vvIznpoHluIPlsYLloasgYCdub25lJ2AgXHwgXHwgYGNsYXNzZXNbXS5uZXRzYCBcfCBbUENCXF9EcmMuZ2V0QWxsTmV0Q2xhc3NlcygpXSguLi9jbGFzc2VzL1BDQl9EcmMubWQpIFx8IOe9kee7nOexu+eahCBgbmV0c2A8IS0tIC0tPu+8m+mcgOimgeacquWIhuexu+e9kee7nOaXtueUqCBbUENCXF9OZXQuZ2V0QWxsTmV0TmFtZSgpXSguLi9jbGFzc2VzL1BDQl9OZXQubWQpIFx8IFx8IGBjbGFzc2VzW10ud2lkdGhgIC8gYG5lY2tgIFx8IFtQQ0JcX0RyYy5nZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb24oKV0oLi4vY2xhc3Nlcy9QQ0JfRHJjLm1kKSBcfCBgY29uZmlnLlBoeXNpY3MuVHJhY2tb6KeE5YiZ5ZCNXS5mb3JtLmRhdGFb5bGCSURdLmRlZmF1bHRWYWx1ZWAgLyBgLm1pblZhbHVlYCBcfCBcfCBgcGFpckNsYXNzZXNbXS5wYWlyc2AgXHwgW1BDQlxfRHJjLmdldEFsbERpZmZlcmVudGlhbFBhaXJzKCldKC4uL2NsYXNzZXMvUENCX0RyYy5tZCkgXHwgYG5hbWVgIOaIliBgcG9zaXRpdmVOZXRgIFx8IFx8IGBwYWlyQ2xhc3Nlc1tdLndpZHRoYCAvIGBnYXBgIFx8IFtQQ0JcX0RyYy5nZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb24oKV0oLi4vY2xhc3Nlcy9QQ0JfRHJjLm1kKSBcfCBgY29uZmlnLlBoeXNpY3NbJ0RpZmZlcmVudGlhbCBQYWlyJ11b6KeE5YiZ5ZCNXS5mb3JtLnN0cm9rZVdpZHRoVGFibGVzLmRhdGFb5bGCSURdWzFdYCAvIGAuZGlmZlBhaXJTcGFjaW5nVGFibGVzLmRhdGFb5bGCSURdWzFdYCBcfCBcfCBgcnVsZXMuY2xlYXJhbmNlYCAvIGBwYWRDbGVhcmFuY2VgIFx8IFtQQ0JcX0RyYy5nZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb24oKV0oLi4vY2xhc3Nlcy9QQ0JfRHJjLm1kKSBcfCBgY29uZmlnLlNwYWNpbmdbJ1NhZmUgU3BhY2luZyddYCDnmoTpl7Tot53nn6npmLXvvIzlj5YgYFRyYWNrYCDkuI4gYFRyYWNrYCAvIGBTTUQgUGFkYCAvIGBUSCBQYWRgIOeahOS6pOWPieagvCBcfCBcfCBgcnVsZXMuZWRnZWAgXHwgW1BDQlxfRHJjLmdldEN1cnJlbnRSdWxlQ29uZmlndXJhdGlvbigpXSguLi9jbGFzc2VzL1BDQl9EcmMubWQpIFx8IOWQjOS4gOmXtOi3neefqemYteS4rSBgQm9hcmQgT3V0bGluZWAg5LiOIGBUcmFja2Ag55qE5Lqk5Y+J5qC8IFx8IFx8IGBydWxlcy52aWFgIFx8IFtQQ0JcX0RyYy5nZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb24oKV0oLi4vY2xhc3Nlcy9QQ0JfRHJjLm1kKSBcfCBgY29uZmlnLlBoeXNpY3NbJ1ZpYSBTaXplJ10uZm9ybWAg55qEIGB2aWFPdXRlcmRpYW1ldGVyRGVmYXVsdGAgLyBgdmlhSW5uZXJkaWFtZXRlckRlZmF1bHRgPCEtLSAtLT7vvIzlrZfmrrXlkI3ljbPooajmmI7mmK9cKlwq55u05b6EXCpcKiBcfCBcfCBgcnVsZXMuaG9sZVRvSG9sZWAgXHwgW1BDQlxfRHJjLmdldEN1cnJlbnRSdWxlQ29uZmlndXJhdGlvbigpXSguLi9jbGFzc2VzL1BDQl9EcmMubWQpIFx8IGBjb25maWcuU3BhY2luZ1snT3RoZXIgU3BhY2luZyddLmZvcm0uaG9sZTJIb2xlYCBcfCBcfCBgcG91cnNgIFx8IGBwY2JfUHJpbWl0aXZlUG91ci5nZXRBbGwoKWAgXHwg5bey5pyJ6ZO66ZOc55qEIGBsYXllcmAgLyBgbmV0YDwhLS0gLS0+77yb5Lmf5Y+v5pS555SoIGBsYXllcnNbXS51c2UgPSAncGxhbmUnYCDkuqTnlLHlvJXmk47nlJ/miJAgXHwKClwqXCrop4TliJnlkI3kuozmrKHmn6Xor6JcKlwq77yaW1BDQlxfRHJjLmdldE5ldFJ1bGVzKCldKC4uL2NsYXNzZXMvUENCX0RyYy5tZCkg6L+U5Zue55qEIGBUcmFja2AgLyBgVmlhIFNpemVgIC8gYERpZmZlcmVudGlhbCBQYWlyYCDnrYnlrZfmrrXlgLzmmK9cKlwq6KeE5YiZ6YWN572u5Lit55qE6KeE5YiZ5ZCNXCpcKiDvvIjlrZfnrKbkuLLvvInvvIxgJ2RlZmF1bHQnYCDooajnpLrotbDpu5jorqTop4TliJnjgIFgbnVsbGAg6KGo56S65pyq6K6+572u77yM5Lik6ICF6YO95LiN5piv57q/5a695pWw5YC844CC6KaB5ou/5Yiw5a6e6ZmF5pWw5YC877yM5b+F6aG755So6K+l6KeE5YiZ5ZCN5YiwIFtQQ0JcX0RyYy5nZXRDdXJyZW50UnVsZUNvbmZpZ3VyYXRpb24oKV0oLi4vY2xhc3Nlcy9QQ0JfRHJjLm1kKSDnmoQgYGNvbmZpZ2Ag5Lit5oyJ5ZCN5p+l6KGo44CC572R57uc57G75p2h55uu55qE6KeE5YiZ5a2X5q615LiO5a6D55qEIGBzdWJgIOaIkOWRmOWQhOiHquWtmOS4gOS7ve+8jOWPr+iDveS4jeWQjO+8jCDku6XnsbvmnaHnm67kuLrlh4YKCumVv+W6puexu+Wtl+auteS4gOW+i+S4uiBcKlwqbWlsXCpcKu+8m+e9keagvOiuoeaVsOOAgeaQnOe0oumihOeul+OAgeS7o+S7t+S4juaXtumXtOexu+Wtl+auteS4uuaXoOmHj+e6suWAvO+8jOS4jeWPr+aMiemVv+W6puaNoueulwoK5pWw57uE5a2X5q615Li65pW05L2T5pu/5o2i6ICM6Z2e5oyJ5ZCN56ew5ZCI5bm277yM5pS55YaZIGBjbGFzc2VzYCAvIGBwYWlyQ2xhc3Nlc2Ag5pe25b+F6aG75L+d55WZ5LuN6ZyA55qE5p2h55uuCgpBREQgc2luY2UgRURBIHY0LjEuMTA2CgojIyMgZXhpc3RpbmdwcmltaXRpdmVtb2RlCgojIElQQ0JcX0F1dG9Sb3V0aW5nUHJvcHMuZXhpc3RpbmdQcmltaXRpdmVNb2RlIHByb3BlcnR5Cgrlt7LmnInlr7znur8v6L+H5a2U55qE5aSE55CG5pa55byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZXhpc3RpbmdQcmltaXRpdmVNb2RlPzogRVBDQl9BdXRvUm91dGluZ0V4aXN0aW5nUHJpbWl0aXZlTW9kZTsKYGBgCgojIyBSZW1hcmtzCgrmjIflrprlr7nnlLvluIPkuIrlt7LmnInlr7znur/lkozov4flrZTnmoTlpITnkIbmlrnlvI/vvIzpu5jorqTkuLrkv53nlZkKCiMjIyBpZ25vcmVuZXRzCgojIElQQ0JcX0F1dG9Sb3V0aW5nUHJvcHMuaWdub3JlTmV0cyBwcm9wZXJ0eQoK5b+955Wl572R57ucCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWdub3JlTmV0cz86IEFycmF5PHN0cmluZz47CmBgYAoKIyMgUmVtYXJrcwoK5oyH5a6a6ZyA6KaB5b+955Wl77yI5LiN5Y+C5LiO6Ieq5Yqo5biD57q/77yJ55qE572R57uc5ZCN56ew5pWw57uE77yb5aaC5LiN5Lyg5YWl77yM5YiZ5LiN5b+955Wl5Lu75L2V572R57ucCgojIyMgbGF5ZXJzCgojIElQQ0JcX0F1dG9Sb3V0aW5nUHJvcHMubGF5ZXJzIHByb3BlcnR5CgrluIPnur/lm77lsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcnM/OiBBcnJheTxUUENCX0xheWVyc09mQ29wcGVyPjsKYGBgCgojIyBSZW1hcmtzCgrmjIflrprlhYHorrjlj4LkuI7oh6rliqjluIPnur/nmoTlm77lsYIgSUQg5pWw57uE77yb5aaC5LiN5Lyg5YWl77yM5YiZ5L2/55So5b2T5YmNIFBDQiDnmoTmiYDmnInlj6/nlKjkv6Hlj7flsYIKCiMjIyBvcHRpbWl6YXRpb24KCiMgSVBDQlxfQXV0b1JvdXRpbmdQcm9wcy5vcHRpbWl6YXRpb24gcHJvcGVydHkKCuaViOaenOS8mOWFiOe6pwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9wdGltaXphdGlvbj86IEVQQ0JfQXV0b1JvdXRpbmdPcHRpbWl6YXRpb247CmBgYAoKIyMgUmVtYXJrcwoK5oyH5a6a6Ieq5Yqo5biD57q/55qE5LyY5YyW55uu5qCH77yM6buY6K6k5Li65biD6YCa546HCgojIyMgcm91dGluZ25ldHMKCiMgSVBDQlxfQXV0b1JvdXRpbmdQcm9wcy5Sb3V0aW5nTmV0cyBwcm9wZXJ0eQoK5biD57q/572R57ucCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKUm91dGluZ05ldHM/OiAnc2VsZWN0ZWQnIHwgJ3NlbGVjdGVkQ29tcG9uZW50cycgfCBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIFJlbWFya3MKCuaMh+WumumcgOimgeWPguS4juiHquWKqOW4g+e6v+eahOe9kee7nOWQjeensOaVsOe7hO+8m+WmguS4jeS8oOWFpeaIluS8oOWFpeepuuaVsOe7hO+8jOWImeWvueaJgOacieacquW4g+e6v+eahOe9kee7nOi/m+ihjOiHquWKqOW4g+e6vwo=
+# IPCB\_AutoRoutingProps interface
+
+Auto routing props
+
+## Signature
+
+```typescript
+interface IPCB_AutoRoutingProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cornerStyle?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_AutoRoutingCornerStyle](../enums/EPCB_AutoRoutingCornerStyle.md)
+
+</td><td>
+
+_(Optional)_ 布线拐角风格
+
+</td></tr>
+<tr><td>
+
+[engineConfig?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_AutoRouteEngineConfig](./IPCB_AutoRouteEngineConfig.md)
+
+</td><td>
+
+_(Optional)_ 极速模式布线配置
+
+</td></tr>
+<tr><td>
+
+[existingPrimitiveMode?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_AutoRoutingExistingPrimitiveMode](../enums/EPCB_AutoRoutingExistingPrimitiveMode.md)
+
+</td><td>
+
+_(Optional)_ 已有导线/过孔的处理方式
+
+</td></tr>
+<tr><td>
+
+[ignoreNets?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 忽略网络
+
+</td></tr>
+<tr><td>
+
+[layers?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[TPCB\_LayersOfCopper](../types/TPCB_LayersOfCopper.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 布线图层
+
+</td></tr>
+<tr><td>
+
+[optimization?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_AutoRoutingOptimization](../enums/EPCB_AutoRoutingOptimization.md)
+
+</td><td>
+
+_(Optional)_ 效果优先级
+
+</td></tr>
+<tr><td>
+
+[RoutingNets?](./IPCB_AutoRoutingProps.md)
+
+</td><td>
+
+</td><td>
+
+'selected' \| 'selectedComponents' \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 布线网络
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cornerstyle
+
+# IPCB\_AutoRoutingProps.cornerStyle property
+
+布线拐角风格
+
+## Signature
+
+```typescript
+cornerStyle?: EPCB_AutoRoutingCornerStyle;
+```
+
+## Remarks
+
+指定自动布线使用的拐角风格，默认为 45 度
+
+### engineconfig
+
+# IPCB\_AutoRoutingProps.engineConfig property
+
+极速模式布线配置
+
+## Signature
+
+```typescript
+engineConfig?: IPCB_AutoRouteEngineConfig;
+```
+
+## Remarks
+
+仅在 `optimization` 为 [EPCB\_AutoRoutingOptimization.ULTRA\_FAST](../enums/EPCB_AutoRoutingOptimization.md) 时生效，其它优化目标忽略本字段
+
+本字段只描述规则与策略，不描述几何与网络连接。叠层、焊盘坐标、网络表与已有铜都由接口在调用时从当前 PCB 实时读取， 因此不需要把几何数据写入本字段
+
+\*\*源数据从哪里取\*\*：本字段的每个值都应来自当前 PCB 的真实板况，按下表读取。表中「取值位置」是返回对象内的字段路径； 注意 `Track` 之类的字段存的是\*\*规则名称字符串而非数值\*\*，需按下一节说明二次查询
+
+\| 本字段 \| 源接口 \| 取值位置 \| \| \-\-\- \| \-\-\- \| \-\-\- \| \| `layers[].id` \| [PCB\_Layer.getAllLayers()](../classes/PCB_Layer.md) \| 过滤 `type === 'SIGNAL'` 后取 `id`<!-- -->；结果含停用内层（`layerStatus !== 1`<!-- -->），不可全取 \| \| `layers[].use` \| [PCB\_Layer.getAllLayers()](../classes/PCB_Layer.md) \| `type === 'PLANE'` 时填 `'plane'`<!-- -->；要走线的信号层填 `'signal'`<!-- -->，禁布层填 `'none'` \| \| `classes[].nets` \| [PCB\_Drc.getAllNetClasses()](../classes/PCB_Drc.md) \| 网络类的 `nets`<!-- -->；需要未分类网络时用 [PCB\_Net.getAllNetName()](../classes/PCB_Net.md) \| \| `classes[].width` / `neck` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| `config.Physics.Track[规则名].form.data[层ID].defaultValue` / `.minValue` \| \| `pairClasses[].pairs` \| [PCB\_Drc.getAllDifferentialPairs()](../classes/PCB_Drc.md) \| `name` 或 `positiveNet` \| \| `pairClasses[].width` / `gap` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| `config.Physics['Differential Pair'][规则名].form.strokeWidthTables.data[层ID][1]` / `.diffPairSpacingTables.data[层ID][1]` \| \| `rules.clearance` / `padClearance` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| `config.Spacing['Safe Spacing']` 的间距矩阵，取 `Track` 与 `Track` / `SMD Pad` / `TH Pad` 的交叉格 \| \| `rules.edge` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| 同一间距矩阵中 `Board Outline` 与 `Track` 的交叉格 \| \| `rules.via` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| `config.Physics['Via Size'].form` 的 `viaOuterdiameterDefault` / `viaInnerdiameterDefault`<!-- -->，字段名即表明是\*\*直径\*\* \| \| `rules.holeToHole` \| [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) \| `config.Spacing['Other Spacing'].form.hole2Hole` \| \| `pours` \| `pcb_PrimitivePour.getAll()` \| 已有铺铜的 `layer` / `net`<!-- -->；也可改用 `layers[].use = 'plane'` 交由引擎生成 \|
+
+\*\*规则名二次查询\*\*：[PCB\_Drc.getNetRules()](../classes/PCB_Drc.md) 返回的 `Track` / `Via Size` / `Differential Pair` 等字段值是\*\*规则配置中的规则名\*\* （字符串），`'default'` 表示走默认规则、`null` 表示未设置，两者都不是线宽数值。要拿到实际数值，必须用该规则名到 [PCB\_Drc.getCurrentRuleConfiguration()](../classes/PCB_Drc.md) 的 `config` 中按名查表。网络类条目的规则字段与它的 `sub` 成员各自存一份，可能不同， 以类条目为准
+
+长度类字段一律为 \*\*mil\*\*；网格计数、搜索预算、代价与时间类字段为无量纲值，不可按长度换算
+
+数组字段为整体替换而非按名称合并，改写 `classes` / `pairClasses` 时必须保留仍需的条目
+
+ADD since EDA v4.1.106
+
+### existingprimitivemode
+
+# IPCB\_AutoRoutingProps.existingPrimitiveMode property
+
+已有导线/过孔的处理方式
+
+## Signature
+
+```typescript
+existingPrimitiveMode?: EPCB_AutoRoutingExistingPrimitiveMode;
+```
+
+## Remarks
+
+指定对画布上已有导线和过孔的处理方式，默认为保留
+
+### ignorenets
+
+# IPCB\_AutoRoutingProps.ignoreNets property
+
+忽略网络
+
+## Signature
+
+```typescript
+ignoreNets?: Array<string>;
+```
+
+## Remarks
+
+指定需要忽略（不参与自动布线）的网络名称数组；如不传入，则不忽略任何网络
+
+### layers
+
+# IPCB\_AutoRoutingProps.layers property
+
+布线图层
+
+## Signature
+
+```typescript
+layers?: Array<TPCB_LayersOfCopper>;
+```
+
+## Remarks
+
+指定允许参与自动布线的图层 ID 数组；如不传入，则使用当前 PCB 的所有可用信号层
+
+### optimization
+
+# IPCB\_AutoRoutingProps.optimization property
+
+效果优先级
+
+## Signature
+
+```typescript
+optimization?: EPCB_AutoRoutingOptimization;
+```
+
+## Remarks
+
+指定自动布线的优化目标，默认为布通率
+
+### routingnets
+
+# IPCB\_AutoRoutingProps.RoutingNets property
+
+布线网络
+
+## Signature
+
+```typescript
+RoutingNets?: 'selected' | 'selectedComponents' | Array<string>;
+```
+
+## Remarks
+
+指定需要参与自动布线的网络名称数组；如不传入或传入空数组，则对所有未布线的网络进行自动布线

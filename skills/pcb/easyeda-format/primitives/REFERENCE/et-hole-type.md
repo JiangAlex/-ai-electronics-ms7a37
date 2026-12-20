@@ -1,1 +1,29 @@
-IyBFVEhvbGVUeXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5a2U57G75Z6LCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBST1VORGAgfCBzdHJpbmcgfCDlnIblvaLlrZQgfAp8IGBSRUNUYCB8IHN0cmluZyB8IOaWueWtlCB8CnwgYFNMT1RgIHwgc3RyaW5nIHwg5oyW5qe9IHwKfCBgUk9VTkRfUkVDVGAgfCBzdHJpbmcgfCDlnIbop5Lnn6nlvaIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2V0LWhvbGUtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2V0LWhvbGUtdHlwZS5tZCkKCg==
+# ETHoleType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+孔类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `ROUND` | string | 圆形孔 |
+| `RECT` | string | 方孔 |
+| `SLOT` | string | 挖槽 |
+| `ROUND_RECT` | string | 圆角矩形 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/et-hole-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/et-hole-type.md)
+

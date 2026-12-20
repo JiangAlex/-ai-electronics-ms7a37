@@ -1,1 +1,47 @@
-IyBURGlmZmVyZW50aWFsUGFpcldpcmUKCj4g6L+U5ZueIFtTSU1VTEFUSU9OX1NDSCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9TSU1VTEFUSU9OX1NDSC5tZCkKCiMjIOWumuS5iQoK5beu5YiG5a+5Cgrms6jvvJrjgIzlt67liIblr7nnu4TjgI3lpI3nlKjmnKznsbvlnovvvIwqKuebmOS4iui9veiNt+WPquWQqyBgcG9zaXRpdmVOZXRgIC8gYG5lZ2F0aXZlTmV0YCoqCu+8iOW3ruWIhuWvuee7hOiusOW9lei/meS4pOS4quWtl+auteeahuS4uuepuuS4su+8ieOAggoK5Lik5Liq5bGC5qyh5YiG5riF5qWa77yM5LiN6KaB5re35Li65LiA6LCI77yaCi0gKirjgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkeebmOS4iiBpZCoqID0gYFsiRElGRkVSRU5USUFMX1BBSVIiLCDlkI3np7BdYO+8jOS4pOauteWQhOacieWQq+S5ie+8mgogICoq56ysIDEg5q61KiogYCJESUZGRVJFTlRJQUxfUEFJUiJgIOaYr+WbuuWumuWJjee8gO+8myoq56ysIDIg5q61KirmmK8qKuW3ruWIhuWvueeahOWQjeWtlyoq77yMCiAg5Y2z55So5oi35Zyo5bel56iL6YeM57uZ6L+Z5a+5572R57uc6LW355qE5ZCN5a2X77yI5bGe5oCn6Z2i5p2/5LiK5pi+56S644CB5Y+v5Lul5pS555qE6YKj5Liq5paH5pys77yMKirkuI3mmK/ku7vkvZUgaWQqKu+8ieOAggogIOi/meaYryoq6ZSu5byPIGlkKirvvIjnm5jkuIrmmK/mlbDnu4TkuLLjgIHpnaDplK7ljLrliIblkIzkuIDnsbvlnovkuIvnmoTlpJrmnaHorrDlvZXvvIzop4EgW1RLZXllZEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnvvInvvJsKICDmnInniLbnuqfvvIjlsZ7kuo7mn5DkuKrlt67liIblr7nnu4TvvInml7bvvIxpZCAqKuWGjei/veWKoOesrCAzIOautSA9IOmCo+S4quW3ruWIhuWvuee7hOeahOWQjeWtlyoq77yaCiAgYFsiRElGRkVSRU5USUFMX1BBSVIiLCDlkI3np7AsIOe7hOWQjV1g44CCCi0gKirnm5jkuIrovb3ojbcqKiA9IGB7IHBvc2l0aXZlTmV0LCBuZWdhdGl2ZU5ldCB9YO+8jCoq5YaZ55uY56uv5LiN5ZCrIGBuYW1lYO+8jOS5n+S4jeWQqyBgcGFyZW50TmFtZWAqKgogIO+8iGBwYXJlbnROYW1lYCDlkIzmoLflj6rov5sgaWTvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBuZWdhdGl2ZU5ldCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOi0n+e6p+e9kee7nO+8mue9kee7nOWQjeensO+8iOS4jeaYr+WbvuWFgyBpZO+8ieOAgioq44CM5beu5YiG5a+557uE44CN6K6w5b2V6YeM5Li656m65LiyKiogfAp8IHBvc2l0aXZlTmV0IHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5q2j57qn572R57uc77ya572R57uc5ZCN56ew77yI5LiN5piv5Zu+5YWDIGlk77yJ44CCKirjgIzlt67liIblr7nnu4TjgI3orrDlvZXph4zkuLrnqbrkuLIqKiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1kaWZmZXJlbnRpYWwtcGFpci13aXJlLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbmVnYXRpdmVOZXRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcG9zaXRpdmVOZXRgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU0lNVUxBVElPTl9TQ0gvdC1kaWZmZXJlbnRpYWwtcGFpci13aXJlLm1kKQoK
+# TDifferentialPairWire
+
+> 返回 [SIMULATION_SCH 图元索引](../../documents/SIMULATION_SCH.md)
+
+## 定义
+
+差分对
+
+注：「差分对组」复用本类型，**盘上载荷只含 `positiveNet` / `negativeNet`**
+（差分对组记录这两个字段皆为空串）。
+
+两个层次分清楚，不要混为一谈：
+- **【外层数据id构造】盘上 id** = `["DIFFERENTIAL_PAIR", 名称]`，两段各有含义：
+  **第 1 段** `"DIFFERENTIAL_PAIR"` 是固定前缀；**第 2 段**是**差分对的名字**，
+  即用户在工程里给这对网络起的名字（属性面板上显示、可以改的那个文本，**不是任何 id**）。
+  这是**键式 id**（盘上是数组串、靠键区分同一类型下的多条记录，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）；
+  有父级（属于某个差分对组）时，id **再追加第 3 段 = 那个差分对组的名字**：
+  `["DIFFERENTIAL_PAIR", 名称, 组名]`。
+- **盘上载荷** = `{ positiveNet, negativeNet }`，**写盘端不含 `name`，也不含 `parentName`**
+  （`parentName` 同样只进 id）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| negativeNet | `string` | ✓ | - | 负级网络：网络名称（不是图元 id）。**「差分对组」记录里为空串** |
+| positiveNet | `string` | ✓ | - | 正级网络：网络名称（不是图元 id）。**「差分对组」记录里为空串** |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-differential-pair-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `negativeNet`: 必需字段 |
+| required | ERROR | `positiveNet`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION_SCH/t-differential-pair-wire.md)
+

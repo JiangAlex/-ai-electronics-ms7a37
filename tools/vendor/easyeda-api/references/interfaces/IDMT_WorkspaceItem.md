@@ -1,1 +1,117 @@
-IyBJRE1UXF9Xb3Jrc3BhY2VJdGVtIGludGVyZmFjZQoKV29ya3NwYWNlIHByb3BlcnRpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Xb3Jrc3BhY2VJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltpdGVtVHlwZV0oLi9JRE1UX1dvcmtzcGFjZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCmByZWFkb25seWAKCjwvdGQ+PHRkPgoKW0VETVRcX0l0ZW1UeXBlLldPUktTUEFDRV0oLi4vZW51bXMvRURNVF9JdGVtVHlwZS5tZCkKCjwvdGQ+PHRkPgoKUHJvamVjdCB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JRE1UX1dvcmtzcGFjZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCldvcmtzcGFjZSBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JRE1UX1dvcmtzcGFjZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCldvcmtzcGFjZSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGl0ZW10eXBlCgojIElETVRcX1dvcmtzcGFjZUl0ZW0uaXRlbVR5cGUgcHJvcGVydHkKClByb2plY3QgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5IGl0ZW1UeXBlOiBFRE1UX0l0ZW1UeXBlLldPUktTUEFDRTsKYGBgCgojIyMgbmFtZQoKIyBJRE1UXF9Xb3Jrc3BhY2VJdGVtLm5hbWUgcHJvcGVydHkKCldvcmtzcGFjZSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElETVRcX1dvcmtzcGFjZUl0ZW0udXVpZCBwcm9wZXJ0eQoKV29ya3NwYWNlIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# IDMT\_WorkspaceItem interface
+
+Workspace properties
+
+## Signature
+
+```typescript
+interface IDMT_WorkspaceItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[itemType](./IDMT_WorkspaceItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.WORKSPACE](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_WorkspaceItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Workspace name
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_WorkspaceItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Workspace UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### itemtype
+
+# IDMT\_WorkspaceItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.WORKSPACE;
+```
+
+### name
+
+# IDMT\_WorkspaceItem.name property
+
+Workspace name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# IDMT\_WorkspaceItem.uuid property
+
+Workspace UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

@@ -1,1 +1,152 @@
-IyBJUE5MXF9MYXllckl0ZW0gaW50ZXJmYWNlCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCumdouadv+WbvuWxguS/oeaBrwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0xheWVySXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaWRdKC4vSVBOTF9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlm77lsYIgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsb2NrZWRdKC4vSVBOTF9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVBOTF9MYXllckl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5Zu+5bGC5ZCN56ew77yI5LiO57yW6L6R5Zmo5Zu+5bGC6Z2i5p2/5LiA6Ie077yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlzaWJsZV0oLi9JUE5MX0xheWVySXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5piv5ZCm5Y+v6KeBCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGlkCgojIElQTkxcX0xheWVySXRlbS5pZCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrlm77lsYIgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppZDogRVBOTF9MYXllcklkOwpgYGAKCiMjIyBsb2NrZWQKCiMgSVBOTFxfTGF5ZXJJdGVtLmxvY2tlZCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmmK/lkKbplIHlrpoKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsb2NrZWQ6IGJvb2xlYW47CmBgYAoKIyMjIG5hbWUKCiMgSVBOTFxfTGF5ZXJJdGVtLm5hbWUgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Zu+5bGC5ZCN56ew77yI5LiO57yW6L6R5Zmo5Zu+5bGC6Z2i5p2/5LiA6Ie077yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB2aXNpYmxlCgojIElQTkxcX0xheWVySXRlbS52aXNpYmxlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuaYr+WQpuWPr+ingQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2libGU6IGJvb2xlYW47CmBgYAo=
+# IPNL\_LayerItem interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板图层信息
+
+## Signature
+
+```typescript
+interface IPNL_LayerItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[id](./IPNL_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+**_(ALPHA)_** 图层 ID
+
+</td></tr>
+<tr><td>
+
+[locked](./IPNL_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否锁定
+
+</td></tr>
+<tr><td>
+
+[name](./IPNL_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+**_(ALPHA)_** 图层名称（与编辑器图层面板一致）
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_LayerItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+**_(ALPHA)_** 是否可见
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### id
+
+# IPNL\_LayerItem.id property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层 ID
+
+## Signature
+
+```typescript
+id: EPNL_LayerId;
+```
+
+### locked
+
+# IPNL\_LayerItem.locked property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否锁定
+
+## Signature
+
+```typescript
+locked: boolean;
+```
+
+### name
+
+# IPNL\_LayerItem.name property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+图层名称（与编辑器图层面板一致）
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### visible
+
+# IPNL\_LayerItem.visible property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+是否可见
+
+## Signature
+
+```typescript
+visible: boolean;
+```

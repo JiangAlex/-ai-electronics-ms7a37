@@ -1,1 +1,142 @@
-IyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJDb2xvciBpbnRlcmZhY2UKCuaMh+ekuuagh+iusOminOiJsgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX0luZGljYXRvck1hcmtlckNvbG9yCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbHBoYV0oLi9JRE1UX0luZGljYXRvck1hcmtlckNvbG9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrpgI/mmI7luqbliIbph48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltiXSguL0lETVRfSW5kaWNhdG9yTWFya2VyQ29sb3IubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuiTneiJsuWIhumHjwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ddKC4vSURNVF9JbmRpY2F0b3JNYXJrZXJDb2xvci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK57u/6Imy5YiG6YePCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcl0oLi9JRE1UX0luZGljYXRvck1hcmtlckNvbG9yLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrnuqLoibLliIbph48KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWxwaGEKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyQ29sb3IuYWxwaGEgcHJvcGVydHkKCumAj+aYjuW6puWIhumHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFscGhhOiBudW1iZXI7CmBgYAoKIyMjIGIKCiMgSURNVFxfSW5kaWNhdG9yTWFya2VyQ29sb3IuYiBwcm9wZXJ0eQoK6JOd6Imy5YiG6YePCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYjogbnVtYmVyOwpgYGAKCiMjIyBnCgojIElETVRcX0luZGljYXRvck1hcmtlckNvbG9yLmcgcHJvcGVydHkKCue7v+iJsuWIhumHjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmc6IG51bWJlcjsKYGBgCgojIyMgcgoKIyBJRE1UXF9JbmRpY2F0b3JNYXJrZXJDb2xvci5yIHByb3BlcnR5CgrnuqLoibLliIbph48KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyOiBudW1iZXI7CmBgYAo=
+# IDMT\_IndicatorMarkerColor interface
+
+指示标记颜色
+
+## Signature
+
+```typescript
+interface IDMT_IndicatorMarkerColor
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[alpha](./IDMT_IndicatorMarkerColor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+透明度分量
+
+</td></tr>
+<tr><td>
+
+[b](./IDMT_IndicatorMarkerColor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+蓝色分量
+
+</td></tr>
+<tr><td>
+
+[g](./IDMT_IndicatorMarkerColor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+绿色分量
+
+</td></tr>
+<tr><td>
+
+[r](./IDMT_IndicatorMarkerColor.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+红色分量
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### alpha
+
+# IDMT\_IndicatorMarkerColor.alpha property
+
+透明度分量
+
+## Signature
+
+```typescript
+alpha: number;
+```
+
+### b
+
+# IDMT\_IndicatorMarkerColor.b property
+
+蓝色分量
+
+## Signature
+
+```typescript
+b: number;
+```
+
+### g
+
+# IDMT\_IndicatorMarkerColor.g property
+
+绿色分量
+
+## Signature
+
+```typescript
+g: number;
+```
+
+### r
+
+# IDMT\_IndicatorMarkerColor.r property
+
+红色分量
+
+## Signature
+
+```typescript
+r: number;
+```

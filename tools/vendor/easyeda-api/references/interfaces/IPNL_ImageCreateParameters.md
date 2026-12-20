@@ -1,1 +1,178 @@
-IyBJUE5MXF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMgaW50ZXJmYWNlCgrlm77niYflm77lhYPliJvlu7rlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBOTF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMgZXh0ZW5kcyBJUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMKYGBgCioqRXh0ZW5kczoqKiBbSVBOTFxfUHJpbWl0aXZlQ29tbW9uUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZUNvbW1vblBhcmFtZXRlcnMubWQpCgojIyBSZW1hcmtzCgrlnZDmoIfkuLpcKlwq56yb5Y2h5bCU5Z2Q5qCH57O777yIWSDovbTlkJHkuIrkuLrmraPvvIlcKlwq77yMYHhgIC8gYHlgIC8gYHdpZHRoYCAvIGBoZWlnaHRgIC8gYHJvdGF0aW9uYCDnu5/kuIDkuLpcKlwq5pyq5peL6L2s5bqV5bqn6K+t5LmJXCpcKu+8mmB4YCAvIGB5YCDkuLrmnKrml4vovazlupXluqflt6bkuIrop5LlnZDmoIfjgIFgd2lkdGhgIC8gYGhlaWdodGAg5Li65pyq5peL6L2s5bqV5bqn5bC65a+444CBYHJvdGF0aW9uYCDnu5XlupXluqfkuK3lv4PpgIbml7bpkojml4vovazigJTigJTor7vlhpnlkIzlkJHvvIzml4vovazlkI7lj6/op4HljIXlm7Tnm5Llj6/nlLHlm5vlrZfmrrUgKyBgcm90YXRpb25gIOaOqOW+l++8m+WbvueJh+aXoOaPj+i+uSAvIOWhq+WFheWxnuaAp++8jOWFrOWFseWPguaVsOS7hee7p+aJvyBgbGF5ZXJgIC8gYHJvdGF0aW9uYCAvIGBwcmltaXRpdmVMb2NrYAoK5Z2Q5qCH5ZKM6ZW/5bqm55qE5Y2V5L2N6YO95piv5YOP57Sg77yIcHjvvIkKCmBzb3VyY2VgIOS4uuWbvueJh+adpea6kO+8iGBGaWxlYCAvIGBCbG9iYCDlr7nosaHmiJYgZGF0YSBVUkwg5a2X56ym5Liy77yM5pSv5oyBIHBuZyAvIGdpZiAvIGpwZWcgLyB3ZWJw77yJ77yM5b+F5aGr77ybU0RLIOWunueOsOWxguWwhiBgRmlsZWAgLyBgQmxvYmAg6K+75Y+W5Li6IGRhdGEgVVJMIOWQjue7jyBSUEMg5YaZ5YWl55S75biD77yM5LiN5Lya5Y6f5qC35Lyg5a+56LGhCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodF0oLi9JUE5MX0ltYWdlQ3JlYXRlUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pyq5peL6L2s5bqV5bqn6auY5bqm77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3VyY2VdKC4vSVBOTF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmlsZSBcfCBCbG9iIFx8IHN0cmluZwoKPC90ZD48dGQ+Cgrlm77niYfmnaXmupDvvJpgRmlsZWAgLyBgQmxvYmAg5a+56LGh77yI5a6e546w5bGC6K+75Y+W5Li6IGRhdGEgVVJMIOWQjuS8oOi+k++8ieaIliBkYXRhIFVSTCDlrZfnrKbkuLLvvIhwbmcgLyBnaWYgLyBqcGVnIC8gd2VicO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoXSguL0lQTkxfSW1hZ2VDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmnKrml4vovazlupXluqflrr3luqbvvIhweO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSVBOTF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacquaXi+i9rOW6leW6p+W3puS4iuinkiBYIOWdkOaghwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVBOTF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuacquaXi+i9rOW6leW6p+W3puS4iuinkiBZIOWdkOagh++8iOesm+WNoeWwlOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWlnaHQKCiMgSVBOTFxfSW1hZ2VDcmVhdGVQYXJhbWV0ZXJzLmhlaWdodCBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn6auY5bqm77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWlnaHQ6IG51bWJlcjsKYGBgCgojIyMgc291cmNlCgojIElQTkxcX0ltYWdlQ3JlYXRlUGFyYW1ldGVycy5zb3VyY2UgcHJvcGVydHkKCuWbvueJh+adpea6kO+8mmBGaWxlYCAvIGBCbG9iYCDlr7nosaHvvIjlrp7njrDlsYLor7vlj5bkuLogZGF0YSBVUkwg5ZCO5Lyg6L6T77yJ5oiWIGRhdGEgVVJMIOWtl+espuS4su+8iHBuZyAvIGdpZiAvIGpwZWcgLyB3ZWJw77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc291cmNlOiBGaWxlIHwgQmxvYiB8IHN0cmluZzsKYGBgCgojIyMgd2lkdGgKCiMgSVBOTFxfSW1hZ2VDcmVhdGVQYXJhbWV0ZXJzLndpZHRoIHByb3BlcnR5CgrmnKrml4vovazlupXluqflrr3luqbvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoOiBudW1iZXI7CmBgYAoKIyMjIHgKCiMgSVBOTFxfSW1hZ2VDcmVhdGVQYXJhbWV0ZXJzLnggcHJvcGVydHkKCuacquaXi+i9rOW6leW6p+W3puS4iuinkiBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUE5MXF9JbWFnZUNyZWF0ZVBhcmFtZXRlcnMueSBwcm9wZXJ0eQoK5pyq5peL6L2s5bqV5bqn5bem5LiK6KeSIFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# IPNL\_ImageCreateParameters interface
+
+图片图元创建参数
+
+## Signature
+
+```typescript
+interface IPNL_ImageCreateParameters extends IPNL_PrimitiveCommonParameters
+```
+**Extends:** [IPNL\_PrimitiveCommonParameters](./IPNL_PrimitiveCommonParameters.md)
+
+## Remarks
+
+坐标为\*\*笛卡尔坐标系（Y 轴向上为正）\*\*，`x` / `y` / `width` / `height` / `rotation` 统一为\*\*未旋转底座语义\*\*：`x` / `y` 为未旋转底座左上角坐标、`width` / `height` 为未旋转底座尺寸、`rotation` 绕底座中心逆时针旋转——读写同向，旋转后可见包围盒可由四字段 + `rotation` 推得；图片无描边 / 填充属性，公共参数仅继承 `layer` / `rotation` / `primitiveLock`
+
+坐标和长度的单位都是像素（px）
+
+`source` 为图片来源（`File` / `Blob` 对象或 data URL 字符串，支持 png / gif / jpeg / webp），必填；SDK 实现层将 `File` / `Blob` 读取为 data URL 后经 RPC 写入画布，不会原样传对象
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./IPNL_ImageCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座高度（px）
+
+</td></tr>
+<tr><td>
+
+[source](./IPNL_ImageCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+File \| Blob \| string
+
+</td><td>
+
+图片来源：`File` / `Blob` 对象（实现层读取为 data URL 后传输）或 data URL 字符串（png / gif / jpeg / webp）
+
+</td></tr>
+<tr><td>
+
+[width](./IPNL_ImageCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座宽度（px）
+
+</td></tr>
+<tr><td>
+
+[x](./IPNL_ImageCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座左上角 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./IPNL_ImageCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# IPNL\_ImageCreateParameters.height property
+
+未旋转底座高度（px）
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### source
+
+# IPNL\_ImageCreateParameters.source property
+
+图片来源：`File` / `Blob` 对象（实现层读取为 data URL 后传输）或 data URL 字符串（png / gif / jpeg / webp）
+
+## Signature
+
+```typescript
+source: File | Blob | string;
+```
+
+### width
+
+# IPNL\_ImageCreateParameters.width property
+
+未旋转底座宽度（px）
+
+## Signature
+
+```typescript
+width: number;
+```
+
+### x
+
+# IPNL\_ImageCreateParameters.x property
+
+未旋转底座左上角 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPNL\_ImageCreateParameters.y property
+
+未旋转底座左上角 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+y: number;
+```

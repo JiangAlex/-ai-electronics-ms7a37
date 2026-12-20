@@ -1,1 +1,231 @@
-IyBJUENCXF9BdXRvUm91dGVQYWlyQ2xhc3MgaW50ZXJmYWNlCgrmnoHpgJ/lvJXmk47lt67liIblr7nnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9BdXRvUm91dGVQYWlyQ2xhc3MKYGBgCgojIyBSZW1hcmtzCgrmjInlt67liIblkI3miJYgUCDnvZHnu5zlkI3pppbljLnphY3vvIzlkb3kuK3ljbPlgZwKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2FwP10oLi9JUENCX0F1dG9Sb3V0ZVBhaXJDbGFzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3ruWIhui+uee8mOi3nQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2d1YXJkP10oLi9JUENCX0F1dG9Sb3V0ZVBhaXJDbGFzcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWvueWkluS/neaKpOW4puWuveW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVycz9dKC4vSVBDQl9BdXRvUm91dGVQYWlyQ2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7bnVtYmVyJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWB6K645Y+C5LiO5biD57q/55qE5bGCIElEIOaVsOe7hAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWU/XSguL0lQQ0JfQXV0b1JvdXRlUGFpckNsYXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57G75ZCN5qCH562+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFpcnM/XSguL0lQQ0JfQXV0b1JvdXRlUGFpckNsYXNzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3ruWIhuWQjSAvIFAg572R57uc5ZCN5qih5byP5pWw57uECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlhQ29zdD9dKC4vSVBDQl9BdXRvUm91dGVQYWlyQ2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjaLlsYLku6Pku7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aD9dKC4vSVBDQl9BdXRvUm91dGVQYWlyQ2xhc3MubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljZXmoLnnur/lrr0KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ2FwCgojIElQQ0JcX0F1dG9Sb3V0ZVBhaXJDbGFzcy5nYXAgcHJvcGVydHkKCuW3ruWIhui+uee8mOi3nQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdhcD86IG51bWJlcjsKYGBgCgojIyMgZ3VhcmQKCiMgSVBDQlxfQXV0b1JvdXRlUGFpckNsYXNzLmd1YXJkIHByb3BlcnR5Cgrlr7nlpJbkv53miqTluKblrr3luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApndWFyZD86IG51bWJlcjsKYGBgCgojIyMgbGF5ZXJzCgojIElQQ0JcX0F1dG9Sb3V0ZVBhaXJDbGFzcy5sYXllcnMgcHJvcGVydHkKCuWFgeiuuOWPguS4juW4g+e6v+eahOWxgiBJRCDmlbDnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcnM/OiBBcnJheTxudW1iZXI+OwpgYGAKCiMjIFJlbWFya3MKCuWPquaOpeWPl+aVsOWtl+aVsOe7hO+8m+S8oOWvueixoeS8muiuqeW4g+e6v+WcqOWMuemFjeWIsOivpeW3ruWIhuWvueaXtuebtOaOpeaKm+mUme+8jOS4jeS8mumdmem7mOW/veeVpQoKIyMjIG5hbWUKCiMgSVBDQlxfQXV0b1JvdXRlUGFpckNsYXNzLm5hbWUgcHJvcGVydHkKCuexu+WQjeagh+etvgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHBhaXJzCgojIElQQ0JcX0F1dG9Sb3V0ZVBhaXJDbGFzcy5wYWlycyBwcm9wZXJ0eQoK5beu5YiG5ZCNIC8gUCDnvZHnu5zlkI3mqKHlvI/mlbDnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWlycz86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIHZpYWNvc3QKCiMgSVBDQlxfQXV0b1JvdXRlUGFpckNsYXNzLnZpYUNvc3QgcHJvcGVydHkKCuaNouWxguS7o+S7twoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpYUNvc3Q/OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElQQ0JcX0F1dG9Sb3V0ZVBhaXJDbGFzcy53aWR0aCBwcm9wZXJ0eQoK5Y2V5qC557q/5a69CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg/OiBudW1iZXI7CmBgYAo=
+# IPCB\_AutoRoutePairClass interface
+
+极速引擎差分对类
+
+## Signature
+
+```typescript
+interface IPCB_AutoRoutePairClass
+```
+
+## Remarks
+
+按差分名或 P 网络名首匹配，命中即停
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[gap?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 差分边缘距
+
+</td></tr>
+<tr><td>
+
+[guard?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 对外保护带宽度
+
+</td></tr>
+<tr><td>
+
+[layers?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 允许参与布线的层 ID 数组
+
+</td></tr>
+<tr><td>
+
+[name?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 类名标签
+
+</td></tr>
+<tr><td>
+
+[pairs?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 差分名 / P 网络名模式数组
+
+</td></tr>
+<tr><td>
+
+[viaCost?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 换层代价
+
+</td></tr>
+<tr><td>
+
+[width?](./IPCB_AutoRoutePairClass.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 单根线宽
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### gap
+
+# IPCB\_AutoRoutePairClass.gap property
+
+差分边缘距
+
+## Signature
+
+```typescript
+gap?: number;
+```
+
+### guard
+
+# IPCB\_AutoRoutePairClass.guard property
+
+对外保护带宽度
+
+## Signature
+
+```typescript
+guard?: number;
+```
+
+### layers
+
+# IPCB\_AutoRoutePairClass.layers property
+
+允许参与布线的层 ID 数组
+
+## Signature
+
+```typescript
+layers?: Array<number>;
+```
+
+## Remarks
+
+只接受数字数组；传对象会让布线在匹配到该差分对时直接抛错，不会静默忽略
+
+### name
+
+# IPCB\_AutoRoutePairClass.name property
+
+类名标签
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### pairs
+
+# IPCB\_AutoRoutePairClass.pairs property
+
+差分名 / P 网络名模式数组
+
+## Signature
+
+```typescript
+pairs?: Array<string>;
+```
+
+### viacost
+
+# IPCB\_AutoRoutePairClass.viaCost property
+
+换层代价
+
+## Signature
+
+```typescript
+viaCost?: number;
+```
+
+### width
+
+# IPCB\_AutoRoutePairClass.width property
+
+单根线宽
+
+## Signature
+
+```typescript
+width?: number;
+```

@@ -1,1 +1,115 @@
-IyBJTElCXF9Gb290cHJpbnRXaXphcmRUaGVybWFsUGFkIGludGVyZmFjZQoK5pWj54Ot54SK55uY5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRm9vdHByaW50V2l6YXJkVGhlcm1hbFBhZApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGFzVGhlcm1hbFZpYXNdKC4vSUxJQl9Gb290cHJpbnRXaXphcmRUaGVybWFsUGFkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm55Sf5oiQ5pWj54Ot6L+H5a2UCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGhlcm1hbFBhZEhlaWdodF0oLi9JTElCX0Zvb3RwcmludFdpemFyZFRoZXJtYWxQYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaVo+eDreeEiuebmOmrmOW6pu+8jOWNleS9jeS4uuavq+exswoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RoZXJtYWxQYWRXaWR0aF0oLi9JTElCX0Zvb3RwcmludFdpemFyZFRoZXJtYWxQYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuaVo+eDreeEiuebmOWuveW6pu+8jOWNleS9jeS4uuavq+exswoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoYXN0aGVybWFsdmlhcwoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUaGVybWFsUGFkLmhhc1RoZXJtYWxWaWFzIHByb3BlcnR5CgrmmK/lkKbnlJ/miJDmlaPng63ov4flrZQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoYXNUaGVybWFsVmlhczogYm9vbGVhbjsKYGBgCgojIyMgdGhlcm1hbHBhZGhlaWdodAoKIyBJTElCXF9Gb290cHJpbnRXaXphcmRUaGVybWFsUGFkLnRoZXJtYWxQYWRIZWlnaHQgcHJvcGVydHkKCuaVo+eDreeEiuebmOmrmOW6pu+8jOWNleS9jeS4uuavq+exswoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRoZXJtYWxQYWRIZWlnaHQ6IG51bWJlcjsKYGBgCgojIyMgdGhlcm1hbHBhZHdpZHRoCgojIElMSUJcX0Zvb3RwcmludFdpemFyZFRoZXJtYWxQYWQudGhlcm1hbFBhZFdpZHRoIHByb3BlcnR5CgrmlaPng63nhIrnm5jlrr3luqbvvIzljZXkvY3kuLrmr6vnsbMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aGVybWFsUGFkV2lkdGg6IG51bWJlcjsKYGBgCg==
+# ILIB\_FootprintWizardThermalPad interface
+
+散热焊盘参数
+
+## Signature
+
+```typescript
+interface ILIB_FootprintWizardThermalPad
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[hasThermalVias](./ILIB_FootprintWizardThermalPad.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否生成散热过孔
+
+</td></tr>
+<tr><td>
+
+[thermalPadHeight](./ILIB_FootprintWizardThermalPad.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+散热焊盘高度，单位为毫米
+
+</td></tr>
+<tr><td>
+
+[thermalPadWidth](./ILIB_FootprintWizardThermalPad.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+散热焊盘宽度，单位为毫米
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### hasthermalvias
+
+# ILIB\_FootprintWizardThermalPad.hasThermalVias property
+
+是否生成散热过孔
+
+## Signature
+
+```typescript
+hasThermalVias: boolean;
+```
+
+### thermalpadheight
+
+# ILIB\_FootprintWizardThermalPad.thermalPadHeight property
+
+散热焊盘高度，单位为毫米
+
+## Signature
+
+```typescript
+thermalPadHeight: number;
+```
+
+### thermalpadwidth
+
+# ILIB\_FootprintWizardThermalPad.thermalPadWidth property
+
+散热焊盘宽度，单位为毫米
+
+## Signature
+
+```typescript
+thermalPadWidth: number;
+```

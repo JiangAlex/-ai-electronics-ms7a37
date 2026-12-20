@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJOT1JNQUwiLAogICAgIkJMSU5EIiwKICAgICJTVVRVUkUiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJOT1JNQUwiOiAi6YCa5a2UKOaZrumAmui/h+WtlCkiLAogICAgIkJMSU5EIjogIuebsuWfi+WtlCIsCiAgICAiU1VUVVJFIjogIue8neWQiOWtlCIKICB9LAogICJkZXNjcmlwdGlvbiI6ICLov4flrZTnsbvlnosiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "NORMAL",
+    "BLIND",
+    "SUTURE"
+  ],
+  "enumDescriptions": {
+    "NORMAL": "通孔(普通过孔)",
+    "BLIND": "盲埋孔",
+    "SUTURE": "缝合孔"
+  },
+  "description": "过孔类型"
+}

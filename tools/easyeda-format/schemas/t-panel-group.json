@@ -1,1 +1,29 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJwYXJlbnRJZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIueItue7hOWQiOeahOihjOagh+ivhu+8mioqPSDmn5DmnaEgYHR5cGU6XCJHUk9VUFwiYCDorrDlvZXnmoTlpJblo7MgYGlkYCoq44CCXG5cbuaAjuS5iOeUqO+8muaKiiBgdHlwZTpcIkdST1VQXCJgIOeahOihjOaNnuWHuuadpe+8jGBpZGAg562J5LqO5pys5a2X5q6155qE6YKj5p2h5bCx5piv54i257uE5ZCI44CCXG5gXCIwXCJgIOaIlioq56m65LiyKirpg73ooajnpLoqKuaXoOeItue6pyoq77yI5pys57uE5ZCI5piv6aG25bGC77yJ44CCXG5cbuKaoO+4jyDmnKzlrZfmrrXlnKjpnaLmnb/ln5/mmK8qKua0u+eahOWxgue6p+Wtl+autSoq77yI57uE5ZCI5Y+v5bWM5aWX77yM5Yig6Zmk57uE5ZCI5Lya57qn6IGU5pW05qO15a2Q5qCR77yJ44CCXG5gVFNjaEdyb3VwLnBhcmVudElkYCDmmK/lkIzlkI3kvYYqKuivreS5ieS4jeWQjOeahOmihOeVmeS9jSoq77yIU0NIIOS+pyAzLjAg5peg5a6e546w77yMXG7lhpnnm5jmgZLkuLrnqbrkuLLvvInvvIwqKuS4pOWfn+S4jeimgeS6kuebuOWll+eUqCoq44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ0aXRsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIue7hOWQiOWQje+8jOaXoOWQjeensOaXtuS4uuepuuS4siIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAidmlzaWJsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuWPr+ingSIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgImxvY2tlZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpumUgeWumiIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAicGFyZW50SWQiLAogICAgInRpdGxlIiwKICAgICJ2aXNpYmxlIiwKICAgICJsb2NrZWQiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi6Z2i5p2/5YiG57uE5o6n5Yi2XG5cbuOAkOiBlOWKqOWinuWIoMK35b+F6aG75oiQ57uE5pON5L2c44CR6Z2i5p2/5LiOIFBDQi/ljp/nkIblm74qKuebuOWPjSoq77yaKirliKDpmaTnu4TlkIjkvJrov57lkIznu4TlhoXmiJDlkZjlm77lhYNcbuWSjOWtkOe7hOWQiOS4gOi1t+WIoOmZpCoq77yI5Y+q5pyJ44CM5Y+W5raI57uE5ZCI44CN5omN5L+d55WZ5oiQ5ZGY77yJ44CCXG7lj6blpJbvvIzliKDpmaTooqvlsLrlr7jmoIfms6jlhbPogZTnmoTlm77lhYPml7bvvIzlhbPogZTnmoQgRElNRU5TSU9OIOS8muiiq+S4gOW5tuWIoOmZpOKAlOKAlFxu5L2GKirlj6rmnIkgTEVOR1RILVxcKiDkuIDnsbvlsLrlr7jkvJrooqvnuqfogZQqKu+8iGBMRU5HVEgtQ09OU1RSQUlOVGAgLyBgTEVOR1RILU1FQVNVUkVNRU5UYO+8mlxu5a6D5Lus5oqK5Lik56uv5Zu+5YWD5YiG5Yir5a2Y6L+bIGBzdGFydC5pZGAgLyBgZW5kLmlkYO+8jOWboOatpOaJq+aPj+W+l+WIsO+8ieOAglxu4pqg77iPIGBSQURJVVMtTUVBU1VSRU1FTlRgIOeahOWFs+iBlOiQveWcqOiHquW3seeahCBgZWxsaXBzZUlkYCDkuIrvvIhgcmVsYXRpb25JZHNgIOWPquWQq+ivpeakreWchiBpZO+8ie+8jFxuKirkuI3lnKjor6Xmiavmj4/ojIPlm7TlhoUqKuKAlOKAlOWIoOaOieakreWchuS8mioq55WZ5LiL5oKs56m655qE5Y2K5b6E5qCH5rOoKirvvIzor7vlj5bnq6/pobvoh6rooYzlrrnlv43jgIJcblxu57uE5YaF5oiQ5ZGY5Zu+5YWD5LiO5a2Q57uE5ZCI5oyH5ZCR55qE5bCx5piv5pys57uE5ZCI55qE6YKj5LiqIGBURWxlbWVudElkYO+8jOWug+aYryBgZWAgKyAxNiDkvY3lsI/lhpnljYHlha3ov5vliLbjgIFcbuWFsSAxNyDlrZfnrKbnmoTpnaLmnb/lvaLmgIHjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "parentId": {
+      "description": "父组合的行标识：**= 某条 `type:\"GROUP\"` 记录的外壳 `id`**。\n\n怎么用：把 `type:\"GROUP\"` 的行捞出来，`id` 等于本字段的那条就是父组合。\n`\"0\"` 或**空串**都表示**无父级**（本组合是顶层）。\n\n⚠️ 本字段在面板域是**活的层级字段**（组合可嵌套，删除组合会级联整棵子树）。\n`TSchGroup.parentId` 是同名但**语义不同的预留位**（SCH 侧 3.0 无实现，\n写盘恒为空串），**两域不要互相套用**。",
+      "type": "string"
+    },
+    "title": {
+      "description": "组合名，无名称时为空串",
+      "type": "string"
+    },
+    "visible": {
+      "description": "是否可见",
+      "type": "boolean"
+    },
+    "locked": {
+      "description": "是否锁定",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "parentId",
+    "title",
+    "visible",
+    "locked"
+  ],
+  "description": "面板分组控制\n\n【联动增删·必须成组操作】面板与 PCB/原理图**相反**：**删除组合会连同组内成员图元\n和子组合一起删除**（只有「取消组合」才保留成员）。\n另外，删除被尺寸标注关联的图元时，关联的 DIMENSION 会被一并删除——\n但**只有 LENGTH-\\* 一类尺寸会被级联**（`LENGTH-CONSTRAINT` / `LENGTH-MEASUREMENT`：\n它们把两端图元分别存进 `start.id` / `end.id`，因此扫描得到）。\n⚠️ `RADIUS-MEASUREMENT` 的关联落在自己的 `ellipseId` 上（`relationIds` 只含该椭圆 id），\n**不在该扫描范围内**——删掉椭圆会**留下悬空的半径标注**，读取端须自行容忍。\n\n组内成员图元与子组合指向的就是本组合的那个 `TElementId`，它是 `e` + 16 位小写十六进制、\n共 17 字符的面板形态。"
+}

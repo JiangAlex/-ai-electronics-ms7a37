@@ -1,1 +1,259 @@
-IiIiRGVjaWRlIHRoZSByZWFsIHN0YXRlIG9mIGEgcXVldWUgZnJvbSBpdHMgQUNUVUFMIG91dHB1dHMsIG5vdCB0aGUgc3RhbGUgc3RhdGUgZmlsZS4KClR3byBwcm9ibGVtcyB0aGUgb3duZXIgcG9pbnRlZCBvdXQgb24gMjAyNi0xMi0yMDoKCjEuIGBtczdhMzctZHMtbWlncmF0ZS0yYCBzaG93ZWQgdXAgYXMgc3RpbGwgcGVuZGluZyAoIuetieiAgemXhuiZleeQhiIpIGluIHRoZQogICDkvYfliJcgc2VjdGlvbiBldmVuIHRob3VnaCBpdHMgd29yayB3YXMgYWN0dWFsbHkgZmluaXNoZWQ6CiAgICAgLSBzaGFyZWQvcmVmZXJlbmNlL2luZGV4ZXMvZGF0YXNoZWV0c19pbmRleC5tZCAgIGV4aXN0cywgMTMxODEgYnl0ZXMKICAgICAtIC4uLi9sb2dzL3ZlcmlmeS9xYS9kc19taWdyYXRpb25fcmVwb3J0Lm1kICAgICAgZXhpc3RzLCAxNDEzNSBieXRlcwogICBUaGUgc3RhdGUgZmlsZSBzdGlsbCBzYWlkIGB3YWl0aW5nX293bmVyYCBiZWNhdXNlIHRoZSBiYXRvbiB3YXMgd2FpdGluZwogICBmb3IgYW4gYXBwcm92YWwgdGhhdCBoYWQgdGltZWQgb3V0OyB0aGUgYWdlbnQgaGFkIGFscmVhZHkgd3JpdHRlbiB0aGUKICAgZGVsaXZlcmFibGVzIGJlZm9yZSB0aGF0LgoKMi4gYG1zN2EzNy1wYXJ0cy12ZXJpZnktMWAgc2hvd2VkIGFzIGEgcnVubmluZy9mYWlsZWQgaXRlbSB3aXRoIG5vCiAgIGV4cGxhbmF0aW9uIG9mIHdoYXQgaXQgaXMgZm9yLiBJdHMgcHJvY2VzcyBpcyBsb25nIGRlYWQgKHRoZSBwaWQgaXMKICAgZ29uZSkgYW5kIGl0IHByb2R1Y2VkIG5vdGhpbmcsIHNvIHRoZSBob25lc3Qgc3RhdGUgaXMgImZhaWxlZCwgYW5kIGhlcmUKICAgaXMgd2hhdCBpdCB3YXMgc3VwcG9zZWQgdG8gZG8iLgoKU286IGEgYmF0b24gaXMgb25seSAicmVhbGx5IGRvbmUiIHdoZW4gZXZlcnkgZmlsZSBpbiBgcHJvZHVjZXNgIGV4aXN0cyBBTkQKY2FycmllcyByZWFsIGNvbnRlbnQgLSBqdWRnZWQgYnkgcmVsYXlfcXVldWUncyBvd24gYG91dHB1dF9pc19yZWFsKClgLgpBIHF1ZXVlIHdob3NlIHN0YXRlIHNheXMgYHJ1bm5pbmdgIGJ1dCB3aG9zZSBwcm9jZXNzIGlzIGRlYWQgaXMgcmVwb3J0ZWQKYXMgYGZhaWxlZGAsIG5vdCBhcyBgcnVubmluZ2AuCgpUaGUgc3RhbGUgc3RhdGUgZmlsZSBpcyBuZXZlciByZXdyaXR0ZW4gaGVyZSAocmVsYXlfcXVldWUgb3ducyBpdCk7IHRoaXMKb25seSBmaXhlcyB3aGF0IHRoZSBXZWIgR1VJIGFuZCB0aGUgQ0xJIHJlcG9ydC4KIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKQ09SRSA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0L3F1ZXVlX2NvcmUucHkiKQpjb3JlID0gQ09SRS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBoZWxwZXIKSEVMUEVSID0gJycnCgpkZWYgX3Byb2R1Y2VzX29mKHJlcTogZGljdCkgLT4gbGlzdFtzdHJdOgogICAgIiIiRXZlcnkgZmlsZSB0aGlzIHJlcXVlc3QgaXMgc3VwcG9zZWQgdG8gcHJvZHVjZS4iIiIKICAgIG91dCA9IFtdCiAgICBmb3IgYiBpbiAocmVxLmdldCgiYmF0b25zIikgb3IgW10pOgogICAgICAgIG91dC5leHRlbmQoYi5nZXQoInByb2R1Y2VzIikgb3IgW10pCiAgICBmb3IgcyBpbiAocmVxLmdldCgic3RhZ2VzIikgb3IgW10pOgogICAgICAgIG91dC5leHRlbmQocy5nZXQoInByb2R1Y2VzIikgb3IgW10pCiAgICByZXR1cm4gW3N0cihwKSBmb3IgcCBpbiBvdXRdCgoKZGVmIHJlYWxfcHJvZ3Jlc3MocmVxOiBkaWN0KSAtPiBkaWN0OgogICAgIiIiV2hhdCB0aGUgcmVxdWVzdCBhY3R1YWxseSBhY2hpZXZlZCwganVkZ2VkIGZyb20gdGhlIGZpbGVzIG9uIGRpc2suCgogICAgUmV0dXJuczoKICAgICAgZG9uZSAgICAgIGJvb2wgICAtIGV2ZXJ5IGRlY2xhcmVkIHByb2R1Y2UgZXhpc3RzIHdpdGggcmVhbCBjb250ZW50CiAgICAgIGhhdmUgICAgICBpbnQgICAgLSBob3cgbWFueSBwcm9kdWNlcyBhcmUgcmVhbGx5IHRoZXJlCiAgICAgIHRvdGFsICAgICBpbnQgICAgLSBob3cgbWFueSBwcm9kdWNlcyB3ZXJlIGRlY2xhcmVkCiAgICAgIG1pc3NpbmcgICBsaXN0ICAgLSB0aGUgcHJvZHVjZXMgdGhhdCBhcmUgbm90IHRoZXJlIChvciBhcmUgcGxhY2Vob2xkZXJzKQogICAgICBibG9ja2VkICAgc3RyICAgIC0gd2h5IGl0IHN0b3BwZWQsIGVtcHR5IHdoZW4gaXQgaXMgc3RpbGwgd29ya2luZwogICAgIiIiCiAgICByZXEgPSByZXEgb3Ige30KICAgIHByb2R1Y2VzID0gX3Byb2R1Y2VzX29mKHJlcSkKICAgIHRvdGFsID0gbGVuKHByb2R1Y2VzKQogICAgaWYgbm90IHRvdGFsOgogICAgICAgIHJldHVybiB7ImRvbmUiOiBGYWxzZSwgImhhdmUiOiAwLCAidG90YWwiOiAwLCAibWlzc2luZyI6IFtdLCAiYmxvY2tlZCI6ICIifQoKICAgIHRyeToKICAgICAgICBycSwgXyA9IGxvYWRfcmVsYXkoKQogICAgICAgIGlzX3JlYWwgPSBycS5vdXRwdXRfaXNfcmVhbAogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBkZWYgaXNfcmVhbChwKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcmV0dXJuIGxlbihQYXRoKHApLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiLCBlcnJvcnM9InJlcGxhY2UiKS5zdHJpcCgpKSA+IDE2LCAiIgogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgcmV0dXJuIEZhbHNlLCAiIgoKICAgIGhhdmUgPSAwCiAgICBtaXNzaW5nID0gW10KICAgIGZvciBwIGluIHByb2R1Y2VzOgogICAgICAgIGdvb2QsIHdoeSA9IGlzX3JlYWwocCkKICAgICAgICBpZiBnb29kOgogICAgICAgICAgICBoYXZlICs9IDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBtaXNzaW5nLmFwcGVuZChmIntQYXRoKHApLm5hbWV977yIe3doeSBvciAn5LiN5a2Y5ZyoJ33vvIkiKQogICAgcmV0dXJuIHsiZG9uZSI6IGhhdmUgPT0gdG90YWwsICJoYXZlIjogaGF2ZSwgInRvdGFsIjogdG90YWwsCiAgICAgICAgICAgICJtaXNzaW5nIjogbWlzc2luZywgImJsb2NrZWQiOiAiIn0KCgpkZWYgX3JlcXVlc3RfZmlsZShyaWQ6IHN0cik6CiAgICBwID0gU1RBVEVfRElSIC8gInJlcXVlc3RzIiAvIGYie3JpZH0uanNvbiIKICAgIHRyeToKICAgICAgICByZXR1cm4ganNvbi5sb2FkcyhwLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIHt9CgonJycKCmFuY2hvciA9ICJcbiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHJ1biBhIHF1ZXVlXG4iCmFzc2VydCBjb3JlLmNvdW50KGFuY2hvcikgPT0gMSwgZiJhbmNob3IgY291bnQ9e2NvcmUuY291bnQoYW5jaG9yKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoYW5jaG9yLCBIRUxQRVIgKyBhbmNob3IpCnByaW50KCJvazogaGVscGVyIGluc2VydGVkIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBkZXNjcmliZV9yZXF1ZXN0cwpPTEQgPSAnJycgICAgc3RhdGUgPSAiIgogICAgZG9uZSA9IEZhbHNlCiAgICBzZiA9IFNUQVRFX0RJUiAvIGYie3JpZH0uc3RhdGUuanNvbiIKICAgIGlmIHNmLmV4aXN0cygpOgogICAgICAgIHRyeToKICAgICAgICAgICAgc3QgPSBqc29uLmxvYWRzKHNmLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICAgICAgc3RhdHVzID0gc3RyKHN0LmdldCgic3RhdHVzIikgb3IgIiIpCiAgICAgICAgICAgIGlmIHN0LmdldCgiZHJ5X3J1biIpOgogICAgICAgICAgICAgICAgIyBhIGRyeS1ydW4gb25seSBleGVyY2lzZXMgdGhlIGZsb3c7IGl0IG5ldmVyIGRpZCB0aGUgd29yawogICAgICAgICAgICAgICAgc3RhdGUgPSBmImRyeS1ydW4g5a6M5oiQ77yI5pyq55yf5q2j5Z+36KGM77yMc3RhdHVzPXtzdGF0dXN977yJIgogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgc3RhdGUgPSBzdGF0dXMKICAgICAgICAgICAgICAgIGRvbmUgPSBzdGF0dXMgPT0gImRvbmUiCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgc3RhdGUgPSAiIgonJycKCk5FVyA9ICcnJyAgICBzdGF0ZSA9ICIiCiAgICBkb25lID0gRmFsc2UKICAgIHNmID0gU1RBVEVfRElSIC8gZiJ7cmlkfS5zdGF0ZS5qc29uIgogICAgaWYgc2YuZXhpc3RzKCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBzdCA9IGpzb24ubG9hZHMoc2YucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgICAgICBzdGF0dXMgPSBzdHIoc3QuZ2V0KCJzdGF0dXMiKSBvciAiIikKICAgICAgICAgICAgaWYgc3QuZ2V0KCJkcnlfcnVuIik6CiAgICAgICAgICAgICAgICAjIGEgZHJ5LXJ1biBvbmx5IGV4ZXJjaXNlcyB0aGUgZmxvdzsgaXQgbmV2ZXIgZGlkIHRoZSB3b3JrCiAgICAgICAgICAgICAgICBzdGF0ZSA9IGYiZHJ5LXJ1biDlrozmiJDvvIjmnKrnnJ/mraPln7fooYzvvIxzdGF0dXM9e3N0YXR1c33vvIkiCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzdGF0ZSA9IHN0YXR1cwogICAgICAgICAgICAgICAgZG9uZSA9IHN0YXR1cyA9PSAiZG9uZSIKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBzdGF0ZSA9ICIiCgogICAgIyBUaGUgc3RhdGUgZmlsZSBjYW4gYmUgc3RhbGU6IHRoZSBhZ2VudCBtYXkgaGF2ZSB3cml0dGVuIHRoZQogICAgIyBkZWxpdmVyYWJsZXMgYW5kIHRoZW4gZGllZCB3YWl0aW5nIGZvciBhbiBhcHByb3ZhbCB0aGF0IG5ldmVyIGNhbWUuCiAgICAjIEFzayB0aGUgZmlsZXMgb24gZGlzayB3aGF0IHJlYWxseSBoYXBwZW5lZC4KICAgIHByb2cgPSByZWFsX3Byb2dyZXNzKHJlcSkKICAgIGlmIHByb2dbInRvdGFsIl06CiAgICAgICAgaWYgcHJvZ1siZG9uZSJdIGFuZCBub3QgZG9uZToKICAgICAgICAgICAgZG9uZSA9IFRydWUKICAgICAgICAgICAgc3RhdGUgPSAi5a+m6Zqb55Si5Ye65bey5Yiw5L2N77yIc3RhdGUg5qqU6YGO5pyf77yJIgogICAgICAgIGVsaWYgbm90IHByb2dbImRvbmUiXSBhbmQgc3RhdGUgaW4gKCJydW5uaW5nIiwgIndhaXRpbmdfYXBwcm92YWwiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ3YWl0aW5nX293bmVyIiwgIndhaXRpbmdfYW5zd2VyIik6CiAgICAgICAgICAgICMgdGhlIHByb2Nlc3MgaXMgZ29uZSBidXQgdGhlIHdvcmsgaXMgbm90IGZpbmlzaGVkIC0+IGl0IGZhaWxlZAogICAgICAgICAgICBpZiBzdF9waWRfZGVhZChzZik6CiAgICAgICAgICAgICAgICBzdGF0ZSA9IGYi5aSx5pWX77ya56iL5bqP5bey5YGc5q2i77yM55Si5Ye657y6IHtwcm9nWyd0b3RhbCddIC0gcHJvZ1snaGF2ZSddfSDlgIsiCicnJwoKYXNzZXJ0IGNvcmUuY291bnQoT0xEKSA9PSAxLCBmInN0YXRlIGJsb2NrIGNvdW50PXtjb3JlLmNvdW50KE9MRCl9Igpjb3JlID0gY29yZS5yZXBsYWNlKE9MRCwgTkVXKQpwcmludCgib2s6IGRlc2NyaWJlX3JlcXVlc3RzIHJlYWwgcHJvZ3Jlc3MiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHJldHVybiBmaWVsZHMKT0xEX1JFVCA9ICcnJyAgICAgICAgIm5lZWRzIjogbmVlZHMsCiAgICAgICAgInN0YXRlIjogc3RhdGUsCiAgICAgICAgImRvbmUiOiBkb25lLAogICAgfScnJwpORVdfUkVUID0gJycnICAgICAgICAibmVlZHMiOiBuZWVkcywKICAgICAgICAic3RhdGUiOiBzdGF0ZSwKICAgICAgICAiZG9uZSI6IGRvbmUsCiAgICAgICAgImhhdmUiOiBwcm9nWyJoYXZlIl0sCiAgICAgICAgInRvdGFsIjogcHJvZ1sidG90YWwiXSwKICAgICAgICAibWlzc2luZyI6IHByb2dbIm1pc3NpbmciXSwKICAgIH0nJycKYXNzZXJ0IGNvcmUuY291bnQoT0xEX1JFVCkgPT0gMSwgZiJyZXR1cm4gY291bnQ9e2NvcmUuY291bnQoT0xEX1JFVCl9Igpjb3JlID0gY29yZS5yZXBsYWNlKE9MRF9SRVQsIE5FV19SRVQpCnByaW50KCJvazogcmV0dXJuIGZpZWxkcyIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gdGhlIHBpZCBjaGVjawpQSURfSEVMUEVSID0gJycnCgpkZWYgc3RfcGlkX2RlYWQoc2YpIC0+IGJvb2w6CiAgICAiIiJUcnVlIHdoZW4gdGhlIHN0YXRlIGZpbGUncyBwcm9jZXNzIGlzIGRlZmluaXRlbHkgZ29uZS4KCiAgICBBIHN0YXRlIGZpbGUgdGhhdCBzdGlsbCBzYXlzICJydW5uaW5nIiBidXQgd2hvc2UgcGlkIG5vIGxvbmdlciBleGlzdHMKICAgIGlzIGEgZGVhZCBydW4sIG5vdCBhIGxpdmUgb25lLgogICAgIiIiCiAgICB0cnk6CiAgICAgICAgcSA9IGpzb24ubG9hZHMoUGF0aChzZikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gRmFsc2UKICAgIHBpZCA9IHEuZ2V0KCJwaWQiKQogICAgaWYgbm90IHBpZDoKICAgICAgICByZXR1cm4gVHJ1ZQogICAgcmV0dXJuIG5vdCBQYXRoKGYiL3Byb2Mve3BpZH0iKS5leGlzdHMoKQoKJycnCmFzc2VydCBjb3JlLmNvdW50KGFuY2hvcikgPT0gMQpjb3JlID0gY29yZS5yZXBsYWNlKGFuY2hvciwgUElEX0hFTFBFUiArIGFuY2hvcikKcHJpbnQoIm9rOiBwaWQgaGVscGVyIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBxdWV1ZV9pbnB1dHMKT0xEX1FJID0gJycnICAgICAgICBvdXQuYXBwZW5kKHsKICAgICAgICAgICAgInF1ZXVlIjogcmVkYWN0KHEuZ2V0KCJuYW1lIiwgIiIpKSwKICAgICAgICAgICAgInN0YXR1cyI6IHN0YXR1cywKICAgICAgICAgICAgInF1ZXVlX2ZpbGUiOiBxZiwKICAgICAgICAgICAgInJ1bm5hYmxlIjogYm9vbChxZikgYW5kIFBhdGgocWYpLmV4aXN0cygpIGFuZCBRVUVVRV9SRS5tYXRjaChxLmdldCgibmFtZSIsICIiKSkgaXMgbm90IE5vbmUsCiAgICAgICAgICAgICJiYXRvbnMiOiBiYXRvbnMsCiAgICAgICAgICAgICJ1cGRhdGVkIjogcS5nZXQoInVwZGF0ZWQiKSwKICAgICAgICAgICAgImhvc3QiOiBxLmdldCgiaG9zdCIsICIiKSwKICAgICAgICB9KScnJwoKTkVXX1FJID0gJycnICAgICAgICAjIFdoYXQgZGlkIHRoaXMgcXVldWUgcmVhbGx5IGFjaGlldmU/IFRoZSBzdGF0ZSBmaWxlIGxpZXMgd2hlbiB0aGUKICAgICAgICAjIGFnZW50IGRpZWQgbWlkLWZsaWdodC4KICAgICAgICByZXEgPSB7fQogICAgICAgIHRyeToKICAgICAgICAgICAgcmVxID0ganNvbi5sb2FkcyhQYXRoKHFmKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcwogICAgICAgIHByb2cgPSByZWFsX3Byb2dyZXNzKHJlcSkKICAgICAgICByZWFsX3N0YXR1cyA9IHN0YXR1cwogICAgICAgIG5vdGUgPSAiIgogICAgICAgIGlmIHByb2dbInRvdGFsIl06CiAgICAgICAgICAgIGlmIHByb2dbImRvbmUiXToKICAgICAgICAgICAgICAgIHJlYWxfc3RhdHVzID0gImRvbmUiCiAgICAgICAgICAgIGVsaWYgc3RhdHVzID09ICJydW5uaW5nIiBhbmQgc3RfcGlkX2RlYWQoc2YpOgogICAgICAgICAgICAgICAgcmVhbF9zdGF0dXMgPSAiZmFpbGVkIgogICAgICAgICAgICAgICAgbm90ZSA9IGYi56iL5bqP5bey5YGc5q2i77yM55Si5Ye657y6IHtwcm9nWyd0b3RhbCddIC0gcHJvZ1snaGF2ZSddfSDlgIvvvJoiICsgIuOAgSIuam9pbihwcm9nWyJtaXNzaW5nIl1bOjNdKQogICAgICAgIG91dC5hcHBlbmQoewogICAgICAgICAgICAicXVldWUiOiByZWRhY3QocS5nZXQoIm5hbWUiLCAiIikpLAogICAgICAgICAgICAic3RhdHVzIjogcmVhbF9zdGF0dXMsCiAgICAgICAgICAgICJxdWV1ZV9maWxlIjogcWYsCiAgICAgICAgICAgICJydW5uYWJsZSI6IGJvb2wocWYpIGFuZCBQYXRoKHFmKS5leGlzdHMoKSBhbmQgUVVFVUVfUkUubWF0Y2gocS5nZXQoIm5hbWUiLCAiIikpIGlzIG5vdCBOb25lLAogICAgICAgICAgICAiYmF0b25zIjogYmF0b25zLAogICAgICAgICAgICAidXBkYXRlZCI6IHEuZ2V0KCJ1cGRhdGVkIiksCiAgICAgICAgICAgICJob3N0IjogcS5nZXQoImhvc3QiLCAiIiksCiAgICAgICAgICAgICJoYXZlIjogcHJvZ1siaGF2ZSJdLAogICAgICAgICAgICAidG90YWwiOiBwcm9nWyJ0b3RhbCJdLAogICAgICAgICAgICAibWlzc2luZyI6IHByb2dbIm1pc3NpbmciXSwKICAgICAgICAgICAgIm5vdGUiOiBub3RlLAogICAgICAgICAgICAic3VtbWFyeSI6IF9maXJzdF9saW5lKHJlcS5nZXQoInN1bW1hcnkiKSBvciAiIikgb3IgX3JlcXVlc3Rfc3VtbWFyeShyZXEpLAogICAgICAgIH0pJycnCgphc3NlcnQgY29yZS5jb3VudChPTERfUUkpID09IDEsIGYicXVldWVfaW5wdXRzIGNvdW50PXtjb3JlLmNvdW50KE9MRF9RSSl9Igpjb3JlID0gY29yZS5yZXBsYWNlKE9MRF9RSSwgTkVXX1FJKQpwcmludCgib2s6IHF1ZXVlX2lucHV0cyByZWFsIHN0YXR1cyIpCgojIHN1bW1hcnkgaGVscGVyIChyZXVzZSB0aGUgc2FtZSBsb2dpYyBhcyBkZXNjcmliZV9yZXF1ZXN0cykKU1VNX0hFTFBFUiA9ICcnJwoKZGVmIF9yZXF1ZXN0X3N1bW1hcnkocmVxOiBkaWN0KSAtPiBzdHI6CiAgICAiIiJPbmUgbGluZSBkZXNjcmliaW5nIHdoYXQgYSByZXF1ZXN0IGlzIGZvci4iIiIKICAgIHMgPSBfZmlyc3RfbGluZSgocmVxIG9yIHt9KS5nZXQoInN1bW1hcnkiKSBvciAiIikKICAgIGlmIHM6CiAgICAgICAgcmV0dXJuIHMKICAgIGZvciBiIGluICgocmVxIG9yIHt9KS5nZXQoImJhdG9ucyIpIG9yIFtdKToKICAgICAgICBzID0gX2ZpcnN0X2xpbmUoc3RyKGIuZ2V0KCJwcm9tcHQiKSBvciAiIikpCiAgICAgICAgaWYgczoKICAgICAgICAgICAgcmV0dXJuIHMKICAgIHN0YWdlcyA9IChyZXEgb3Ige30pLmdldCgic3RhZ2VzIikKICAgIGlmIHN0YWdlczoKICAgICAgICBnYXRlcyA9ICLihpIiLmpvaW4oc3RyKHMuZ2V0KCJnYXRlIikpIGZvciBzIGluIHN0YWdlcykKICAgICAgICByZXR1cm4gZiLpl5zljaHlvI/kvYfliJfvvJp7Z2F0ZXN9IgogICAgcmV0dXJuICIiCgonJycKY29yZSA9IGNvcmUucmVwbGFjZShIRUxQRVIgKyBhbmNob3IsIEhFTFBFUiArIFNVTV9IRUxQRVIgKyBhbmNob3IpCnByaW50KCJvazogc3VtbWFyeSBoZWxwZXIiKQoKY29tcGlsZShjb3JlLCBzdHIoQ09SRSksICJleGVjIikKcHJpbnQoIlNZTlRBWCBPSyIpCkNPUkUud3JpdGVfdGV4dChjb3JlLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgiY29yZSB3cml0dGVuIiwgbGVuKGNvcmUpKQo=
+"""Decide the real state of a queue from its ACTUAL outputs, not the stale state file.
+
+Two problems the owner pointed out on 2026-12-20:
+
+1. `ms7a37-ds-migrate-2` showed up as still pending ("等老闆處理") in the
+   佇列 section even though its work was actually finished:
+     - shared/reference/indexes/datasheets_index.md   exists, 13181 bytes
+     - .../logs/verify/qa/ds_migration_report.md      exists, 14135 bytes
+   The state file still said `waiting_owner` because the baton was waiting
+   for an approval that had timed out; the agent had already written the
+   deliverables before that.
+
+2. `ms7a37-parts-verify-1` showed as a running/failed item with no
+   explanation of what it is for. Its process is long dead (the pid is
+   gone) and it produced nothing, so the honest state is "failed, and here
+   is what it was supposed to do".
+
+So: a baton is only "really done" when every file in `produces` exists AND
+carries real content - judged by relay_queue's own `output_is_real()`.
+A queue whose state says `running` but whose process is dead is reported
+as `failed`, not as `running`.
+
+The stale state file is never rewritten here (relay_queue owns it); this
+only fixes what the Web GUI and the CLI report.
+"""
+from pathlib import Path
+
+CORE = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/queue_core.py")
+core = CORE.read_text(encoding="utf-8")
+
+# ---------------------------------------------------------------- helper
+HELPER = '''
+
+def _produces_of(req: dict) -> list[str]:
+    """Every file this request is supposed to produce."""
+    out = []
+    for b in (req.get("batons") or []):
+        out.extend(b.get("produces") or [])
+    for s in (req.get("stages") or []):
+        out.extend(s.get("produces") or [])
+    return [str(p) for p in out]
+
+
+def real_progress(req: dict) -> dict:
+    """What the request actually achieved, judged from the files on disk.
+
+    Returns:
+      done      bool   - every declared produce exists with real content
+      have      int    - how many produces are really there
+      total     int    - how many produces were declared
+      missing   list   - the produces that are not there (or are placeholders)
+      blocked   str    - why it stopped, empty when it is still working
+    """
+    req = req or {}
+    produces = _produces_of(req)
+    total = len(produces)
+    if not total:
+        return {"done": False, "have": 0, "total": 0, "missing": [], "blocked": ""}
+
+    try:
+        rq, _ = load_relay()
+        is_real = rq.output_is_real
+    except Exception:
+        def is_real(p):
+            try:
+                return len(Path(p).read_text(encoding="utf-8", errors="replace").strip()) > 16, ""
+            except Exception:
+                return False, ""
+
+    have = 0
+    missing = []
+    for p in produces:
+        good, why = is_real(p)
+        if good:
+            have += 1
+        else:
+            missing.append(f"{Path(p).name}（{why or '不存在'}）")
+    return {"done": have == total, "have": have, "total": total,
+            "missing": missing, "blocked": ""}
+
+
+def _request_file(rid: str):
+    p = STATE_DIR / "requests" / f"{rid}.json"
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+'''
+
+anchor = "\n# ------------------------------------------------------------------ run a queue\n"
+assert core.count(anchor) == 1, f"anchor count={core.count(anchor)}"
+core = core.replace(anchor, HELPER + anchor)
+print("ok: helper inserted")
+
+# ---------------------------------------------------------------- describe_requests
+OLD = '''    state = ""
+    done = False
+    sf = STATE_DIR / f"{rid}.state.json"
+    if sf.exists():
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+            status = str(st.get("status") or "")
+            if st.get("dry_run"):
+                # a dry-run only exercises the flow; it never did the work
+                state = f"dry-run 完成（未真正執行，status={status}）"
+            else:
+                state = status
+                done = status == "done"
+        except Exception:
+            state = ""
+'''
+
+NEW = '''    state = ""
+    done = False
+    sf = STATE_DIR / f"{rid}.state.json"
+    if sf.exists():
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+            status = str(st.get("status") or "")
+            if st.get("dry_run"):
+                # a dry-run only exercises the flow; it never did the work
+                state = f"dry-run 完成（未真正執行，status={status}）"
+            else:
+                state = status
+                done = status == "done"
+        except Exception:
+            state = ""
+
+    # The state file can be stale: the agent may have written the
+    # deliverables and then died waiting for an approval that never came.
+    # Ask the files on disk what really happened.
+    prog = real_progress(req)
+    if prog["total"]:
+        if prog["done"] and not done:
+            done = True
+            state = "實際產出已到位（state 檔過期）"
+        elif not prog["done"] and state in ("running", "waiting_approval",
+                                            "waiting_owner", "waiting_answer"):
+            # the process is gone but the work is not finished -> it failed
+            if st_pid_dead(sf):
+                state = f"失敗：程序已停止，產出缺 {prog['total'] - prog['have']} 個"
+'''
+
+assert core.count(OLD) == 1, f"state block count={core.count(OLD)}"
+core = core.replace(OLD, NEW)
+print("ok: describe_requests real progress")
+
+# ---------------------------------------------------------------- return fields
+OLD_RET = '''        "needs": needs,
+        "state": state,
+        "done": done,
+    }'''
+NEW_RET = '''        "needs": needs,
+        "state": state,
+        "done": done,
+        "have": prog["have"],
+        "total": prog["total"],
+        "missing": prog["missing"],
+    }'''
+assert core.count(OLD_RET) == 1, f"return count={core.count(OLD_RET)}"
+core = core.replace(OLD_RET, NEW_RET)
+print("ok: return fields")
+
+# ---------------------------------------------------------------- the pid check
+PID_HELPER = '''
+
+def st_pid_dead(sf) -> bool:
+    """True when the state file's process is definitely gone.
+
+    A state file that still says "running" but whose pid no longer exists
+    is a dead run, not a live one.
+    """
+    try:
+        q = json.loads(Path(sf).read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    pid = q.get("pid")
+    if not pid:
+        return True
+    return not Path(f"/proc/{pid}").exists()
+
+'''
+assert core.count(anchor) == 1
+core = core.replace(anchor, PID_HELPER + anchor)
+print("ok: pid helper")
+
+# ---------------------------------------------------------------- queue_inputs
+OLD_QI = '''        out.append({
+            "queue": redact(q.get("name", "")),
+            "status": status,
+            "queue_file": qf,
+            "runnable": bool(qf) and Path(qf).exists() and QUEUE_RE.match(q.get("name", "")) is not None,
+            "batons": batons,
+            "updated": q.get("updated"),
+            "host": q.get("host", ""),
+        })'''
+
+NEW_QI = '''        # What did this queue really achieve? The state file lies when the
+        # agent died mid-flight.
+        req = {}
+        try:
+            req = json.loads(Path(qf).read_text(encoding="utf-8"))
+        except Exception:
+            pass
+        prog = real_progress(req)
+        real_status = status
+        note = ""
+        if prog["total"]:
+            if prog["done"]:
+                real_status = "done"
+            elif status == "running" and st_pid_dead(sf):
+                real_status = "failed"
+                note = f"程序已停止，產出缺 {prog['total'] - prog['have']} 個：" + "、".join(prog["missing"][:3])
+        out.append({
+            "queue": redact(q.get("name", "")),
+            "status": real_status,
+            "queue_file": qf,
+            "runnable": bool(qf) and Path(qf).exists() and QUEUE_RE.match(q.get("name", "")) is not None,
+            "batons": batons,
+            "updated": q.get("updated"),
+            "host": q.get("host", ""),
+            "have": prog["have"],
+            "total": prog["total"],
+            "missing": prog["missing"],
+            "note": note,
+            "summary": _first_line(req.get("summary") or "") or _request_summary(req),
+        })'''
+
+assert core.count(OLD_QI) == 1, f"queue_inputs count={core.count(OLD_QI)}"
+core = core.replace(OLD_QI, NEW_QI)
+print("ok: queue_inputs real status")
+
+# summary helper (reuse the same logic as describe_requests)
+SUM_HELPER = '''
+
+def _request_summary(req: dict) -> str:
+    """One line describing what a request is for."""
+    s = _first_line((req or {}).get("summary") or "")
+    if s:
+        return s
+    for b in ((req or {}).get("batons") or []):
+        s = _first_line(str(b.get("prompt") or ""))
+        if s:
+            return s
+    stages = (req or {}).get("stages")
+    if stages:
+        gates = "→".join(str(s.get("gate")) for s in stages)
+        return f"關卡式佇列：{gates}"
+    return ""
+
+'''
+core = core.replace(HELPER + anchor, HELPER + SUM_HELPER + anchor)
+print("ok: summary helper")
+
+compile(core, str(CORE), "exec")
+print("SYNTAX OK")
+CORE.write_text(core, encoding="utf-8")
+print("core written", len(core))

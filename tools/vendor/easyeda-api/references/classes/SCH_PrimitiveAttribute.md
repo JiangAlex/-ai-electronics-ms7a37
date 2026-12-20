@@ -1,1 +1,563 @@
-IyBTQ0hcX1ByaW1pdGl2ZUF0dHJpYnV0ZSBjbGFzcwoKU2NoZW1hdGljICZhbXA7IHN5bWJvbCAvIHByb3BlcnR5IHByaW1pdGl2ZSBjbGFzcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFNDSF9QcmltaXRpdmVBdHRyaWJ1dGUgaW1wbGVtZW50cyBJU0NIX1ByaW1pdGl2ZUFQSQpgYGAKKipJbXBsZW1lbnRzOioqIFtJU0NIXF9QcmltaXRpdmVBUEldKC4uL2ludGVyZmFjZXMvSVNDSF9QcmltaXRpdmVBUEkubWQpCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlTmV0TGFiZWwoeCwgeSwgbmV0KV0oLi9TQ0hfUHJpbWl0aXZlQXR0cmlidXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBDcmVhdGUgYSBuZXQgbGFiZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXQocHJpbWl0aXZlSWRzKV0oLi9TQ0hfUHJpbWl0aXZlQXR0cmlidXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgUHJvcGVydHkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXQocHJpbWl0aXZlSWRzKV0oLi9TQ0hfUHJpbWl0aXZlQXR0cmlidXRlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgUHJvcGVydHkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGwocGFyZW50UHJpbWl0aXZlSWQpXSguL1NDSF9QcmltaXRpdmVBdHRyaWJ1dGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIEdldCBhbGwgUHJvcGVydHkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxQcmltaXRpdmVJZChwYXJlbnRQcmltaXRpdmVJZCldKC4vU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IGFsbCBQcm9wZXJ0eSBwcmltaXRpdmUgSURzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kaWZ5KHByaW1pdGl2ZUlkLCBwcm9wZXJ0eSldKC4vU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogTW9kaWZ5IFByb3BlcnR5Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGVuZXRsYWJlbAoKIyBTQ0hcX1ByaW1pdGl2ZUF0dHJpYnV0ZS5jcmVhdGVOZXRMYWJlbCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ3JlYXRlIGEgbmV0IGxhYmVsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlTmV0TGFiZWwoCgl4OiBudW1iZXIsCgl5OiBudW1iZXIsCgluZXQ6IHN0cmluZywKKTogUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCngKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClggY29vcmRpbmF0ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKeQoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKWSBjb29yZGluYXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpuZXQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk5ldCBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUF0dHJpYnV0ZV0oLi9JU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKTmV0IGxhYmVsIGF0dHJpYnV0ZSBwcmltaXRpdmUKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjQKCiMjIyBnZXQKCiMgU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgUHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQocHJpbWl0aXZlSWRzOiBzdHJpbmcpOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlQXR0cmlidXRlIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcm9wZXJ0eSBwcmltaXRpdmUgSUQsIHdoaWNoIGNhbiBiZSBhIHN0cmluZyBvciBhbiBhcnJheSBvZiBzdHJpbmdzLiBJZiBpdCBpcyBhbiBhcnJheSwgYW4gYXJyYXkgaXMgYWxzbyByZXR1cm5lZAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGVdKC4vSVNDSF9QcmltaXRpdmVBdHRyaWJ1dGUubWQpIFx8IHVuZGVmaW5lZCZndDsKCkF0dHJpYnV0ZSBwcmltaXRpdmUgb2JqZWN0LCBgdW5kZWZpbmVkYCBpbmRpY2F0ZXMgdGhhdCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmlL7nva7kuIDkuKrmtYvor5Xlmajku7bvvIjlsZ7mgKflm77lhYPpmo/lmajku7bnlJ/miJDvvIzml6Dms5XljZXni6zliJvlu7rvvIkKY29uc3QgZGV2aWNlcyA9IGF3YWl0IGVkYS5saWJfRGV2aWNlLnNlYXJjaCgnJyk7CmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IGNvbXAgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2aWNlc1swXSwgeCwgeSk7CmNvbnN0IGNvbXBJZCA9IGNvbXAuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKCi8vIDIuIOWPluWHuuWZqOS7tueahOWxnuaAp+WbvuWFgyBJRApjb25zdCBhdHRySWRzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsUHJpbWl0aXZlSWQoY29tcElkKTsKCi8vIDMuIOS8oOWNleS4qiBJRCDlrZfnrKbkuLLvvIzov5Tlm57ljZXkuKrlsZ7mgKflr7nosaEKY29uc3Qgc2luZ2xlID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0KGF0dHJJZHNbMF0pOwoKLy8gNC4g5LygIElEIOaVsOe7hO+8jOi/lOWbnuWxnuaAp+WvueixoeaVsOe7hO+8iOS7u+S4gCBJRCDmnKrljLnphY3kuI3lvbHlk43lhbblroPlm77lhYPnmoTov5Tlm57vvIkKY29uc3QgYXJyID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0KFthdHRySWRzWzBdLCBhdHRySWRzWzFdXSk7CgovLyA1LiDmuIXnkIbmtYvor5Xlmajku7bvvIjlsZ7mgKflm77lhYPpmo/lmajku7bkuIDotbfliKDpmaTvvIkKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZGVsZXRlKFtjb21wSWRdKTsKCmNvbnNvbGUubG9nKCdzaW5nbGUga2V5OicsIHNpbmdsZS5nZXRTdGF0ZV9LZXkoKSk7CmNvbnNvbGUubG9nKCdhcnJheSBsZW5ndGg6JywgYXJyLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdzZWNvbmQga2V5OicsIGFyclsxXS5nZXRTdGF0ZV9LZXkoKSk7CmBgYAoKIyMjIGdldF8xCgojIFNDSFxfUHJpbWl0aXZlQXR0cmlidXRlLmdldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IFByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KHByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPik6IFByb21pc2U8QXJyYXk8SVNDSF9QcmltaXRpdmVBdHRyaWJ1dGU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKUHJvcGVydHkgcHJpbWl0aXZlIElELCB3aGljaCBjYW4gYmUgYSBzdHJpbmcgb3IgYW4gYXJyYXkgb2Ygc3RyaW5ncy4gSWYgaXQgaXMgYW4gYXJyYXksIGFuIGFycmF5IGlzIGFsc28gcmV0dXJuZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlQXR0cmlidXRlXSguL0lTQ0hfUHJpbWl0aXZlQXR0cmlidXRlLm1kKTwhLS0gLS0+Jmd0OyZndDsKClByb3BlcnR5IHByaW1pdGl2ZSBvYmplY3Q7IGFuIGVtcHR5IGFycmF5IGluZGljYXRlcyB0aGF0IHRoZSByZXRyaWV2YWwgZmFpbGVkCgojIyBSZW1hcmtzCgpJZiBtdWx0aXBsZSBwcmltaXRpdmUgSURzIGFyZSBwYXNzZWQgaW4sIGEgcHJpbWl0aXZlIElEIHRoYXQgaXMgbm90IG1hdGNoZWQgd2lsbCBub3QgYWZmZWN0IHRoZSByZXR1cm4gb2Ygb3RoZXIgcHJpbWl0aXZlczsgdGhhdCBpcywgZmV3ZXIgcHJpbWl0aXZlIG9iamVjdHMgdGhhbiB0aGUgbnVtYmVyIG9mIHByaW1pdGl2ZSBJRHMgcGFzc2VkIGluIG1heSBiZSByZXR1cm5lZC4KCiMjIyBnZXRhbGwKCiMgU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgYWxsIFByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0QWxsKHBhcmVudFByaW1pdGl2ZUlkPzogc3RyaW5nKTogUHJvbWlzZTxBcnJheTxJU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZT4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwYXJlbnRQcmltaXRpdmVJZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBhcmVudCBwcmltaXRpdmUgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlQXR0cmlidXRlXSguL0lTQ0hfUHJpbWl0aXZlQXR0cmlidXRlLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkFycmF5IG9mIFByb3BlcnR5IHByaW1pdGl2ZSBvYmplY3RzCgojIyBSZW1hcmtzCgpJZiBubyBwYXJlbnQgcHJpbWl0aXZlIElEIGlzIHBhc3NlZCwgYWxsIGF0dHJpYnV0ZSBwcmltaXRpdmVzIGluIHRoZSBzaGVldCB3aWxsIGJlIG9idGFpbmVkCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaUvue9ruS4gOS4qua1i+ivleWZqOS7tu+8iOWxnuaAp+WbvuWFg+maj+WZqOS7tueUn+aIkO+8jOaXoOazleWNleeLrOWIm+W7uu+8iQpjb25zdCBkZXZpY2VzID0gYXdhaXQgZWRhLmxpYl9EZXZpY2Uuc2VhcmNoKCcnKTsKY29uc3QgeCA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA4MDAwKTsKY29uc3QgeSA9IDIwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA4MDAwKTsKY29uc3QgY29tcCA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmNyZWF0ZShkZXZpY2VzWzBdLCB4LCB5KTsKY29uc3QgY29tcElkID0gY29tcC5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMi4g5Lyg54i25Zu+5YWDIElE77yM5ou/5Yiw6K+l5Zmo5Lu255qE5YWo6YOo5bGe5oCnCmNvbnN0IGNvbXBBdHRycyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQXR0cmlidXRlLmdldEFsbChjb21wSWQpOwpjb25zdCBrZXlzID0gY29tcEF0dHJzLm1hcChhID0+IGEuZ2V0U3RhdGVfS2V5KCkpOwoKLy8gMy4g5LiN5Lyg5Y+C5pWw77yM5ou/5Yiw5b2T5YmN5Zu+6aG15LiK55qE5omA5pyJ5bGe5oCn5Zu+5YWDCmNvbnN0IGFsbEF0dHJzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsKCk7CgovLyA0LiDmuIXnkIbmtYvor5Xlmajku7bvvIjlsZ7mgKflm77lhYPpmo/lmajku7bkuIDotbfliKDpmaTvvIkKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZGVsZXRlKFtjb21wSWRdKTsKCmNvbnNvbGUubG9nKCdjb21wb25lbnQgYXR0ciBjb3VudDonLCBjb21wQXR0cnMubGVuZ3RoKTsKY29uc29sZS5sb2coJ2tleXM6Jywga2V5cy5qb2luKCcsICcpKTsKY29uc29sZS5sb2coJ3BhZ2UgdG90YWwgYXR0cnM6JywgYWxsQXR0cnMubGVuZ3RoKTsKYGBgCgojIyMgZ2V0YWxscHJpbWl0aXZlaWQKCiMgU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0QWxsUHJpbWl0aXZlSWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBhbGwgUHJvcGVydHkgcHJpbWl0aXZlIElEcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKHBhcmVudFByaW1pdGl2ZUlkPzogc3RyaW5nKTogUHJvbWlzZTxBcnJheTxzdHJpbmc+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcGFyZW50UHJpbWl0aXZlSWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYXJlbnQgcHJpbWl0aXZlIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7c3RyaW5nJmd0OyZndDsKCkFycmF5IG9mIFByb3BlcnR5IHByaW1pdGl2ZSBJRHMKCiMjIFJlbWFya3MKCklmIG5vIHBhcmVudCBwcmltaXRpdmUgSUQgaXMgcGFzc2VkLCBhbGwgYXR0cmlidXRlIHByaW1pdGl2ZXMgaW4gdGhlIHNoZWV0IHdpbGwgYmUgb2J0YWluZWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pS+572u5LiA5Liq5rWL6K+V5Zmo5Lu277yI5bGe5oCn5Zu+5YWD6ZqP5Zmo5Lu255Sf5oiQ77yM5peg5rOV5Y2V54us5Yib5bu677yJCmNvbnN0IGRldmljZXMgPSBhd2FpdCBlZGEubGliX0RldmljZS5zZWFyY2goJycpOwpjb25zdCB4ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCB5ID0gMjAwMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDgwMDApOwpjb25zdCBjb21wID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldmljZXNbMF0sIHgsIHkpOwpjb25zdCBjb21wSWQgPSBjb21wLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CgovLyAyLiDkvKDniLblm77lhYMgSUTvvIzlj6rmi7/or6Xlmajku7bnmoTlsZ7mgKflm77lhYMgSUQKY29uc3QgY29tcEF0dHJJZHMgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUF0dHJpYnV0ZS5nZXRBbGxQcmltaXRpdmVJZChjb21wSWQpOwoKLy8gMy4g5LiN5Lyg5Y+C5pWw77yM5ou/5b2T5YmN5Zu+6aG15YWo6YOo5bGe5oCn5Zu+5YWDIElE77yI5ZCr5Zmo5Lu25bGe5oCn5LiO54us56uL572R57uc5qCH562+562J77yJCmNvbnN0IGFsbElkcyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQXR0cmlidXRlLmdldEFsbFByaW1pdGl2ZUlkKCk7CgovLyA0LiDmuIXnkIbmtYvor5Xlmajku7bvvIjlsZ7mgKflm77lhYPpmo/lmajku7bkuIDotbfliKDpmaTvvIkKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZGVsZXRlKFtjb21wSWRdKTsKCmNvbnNvbGUubG9nKCdjb21wb25lbnQgYXR0ciBpZHM6JywgY29tcEF0dHJJZHMubGVuZ3RoKTsKY29uc29sZS5sb2coJ3BhZ2UgdG90YWwgYXR0ciBpZHM6JywgYWxsSWRzLmxlbmd0aCk7CmNvbnNvbGUubG9nKCdjb21wb25lbnQgaWRzIGFsbCBpbiBwYWdlIGxpc3Q6JywgY29tcEF0dHJJZHMuZXZlcnkoaWQgPT4gYWxsSWRzLmluY2x1ZGVzKGlkKSkpOwpgYGAKCiMjIyBtb2RpZnkKCiMgU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGUubW9kaWZ5KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpNb2RpZnkgUHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBtb2RpZnkoCglwcmltaXRpdmVJZDogc3RyaW5nIHwgSVNDSF9QcmltaXRpdmVBdHRyaWJ1dGUsCglwcm9wZXJ0eTogSVNDSF9QcmltaXRpdmVBdHRyaWJ1dGVNb2RpZnlPcHRpb25zLAopOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlQXR0cmlidXRlIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWQKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJU0NIXF9QcmltaXRpdmVBdHRyaWJ1dGVdKC4vSVNDSF9QcmltaXRpdmVBdHRyaWJ1dGUubWQpCgo8L3RkPjx0ZD4KClByaW1pdGl2ZSBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKcHJvcGVydHkKCjwvdGQ+PHRkPgoKW0lTQ0hcX1ByaW1pdGl2ZUF0dHJpYnV0ZU1vZGlmeU9wdGlvbnNdKC4uL2ludGVyZmFjZXMvSVNDSF9QcmltaXRpdmVBdHRyaWJ1dGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+CgpNb2RpZnkgUGFyYW1ldGVyCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUF0dHJpYnV0ZV0oLi9JU0NIX1ByaW1pdGl2ZUF0dHJpYnV0ZS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKQXR0cmlidXRlIHByaW1pdGl2ZSBvYmplY3QKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pS+572u5LiA5Liq5rWL6K+V5Zmo5Lu25bm25a6a5L2NIERlc2lnbmF0b3LvvIjnvJblj7fvvInlsZ7mgKcKY29uc3QgZGV2aWNlcyA9IGF3YWl0IGVkYS5saWJfRGV2aWNlLnNlYXJjaCgnJyk7CmNvbnN0IHggPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IHkgPSAyMDAwICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogODAwMCk7CmNvbnN0IGNvbXAgPSBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2aWNlc1swXSwgeCwgeSk7CmNvbnN0IGNvbXBJZCA9IGNvbXAuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKY29uc3QgYXR0cklkcyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQXR0cmlidXRlLmdldEFsbFByaW1pdGl2ZUlkKGNvbXBJZCk7CmNvbnN0IGF0dHJzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUuZ2V0KGF0dHJJZHMpOwpjb25zdCBkZXNpZ25hdG9yID0gYXR0cnMuZmluZChhID0+IGEuZ2V0U3RhdGVfS2V5KCkgPT09ICdEZXNpZ25hdG9yJyk7CgovLyAyLiDor7vlj5bkv67mlLnliY3nmoTkvY3lj7cKY29uc3QgYmVmb3JlID0gZGVzaWduYXRvci5nZXRTdGF0ZV9WYWx1ZSgpOwoKLy8gMy4g5om56YeP5L+u5pS577ya5L2N5Y+35pS55Li6IEM5MDDvvIzlkIzml7bliqDnspfmmL7npLoKYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVBdHRyaWJ1dGUubW9kaWZ5KGRlc2lnbmF0b3IuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSwgeyB2YWx1ZTogJ0M5MDAnLCBib2xkOiB0cnVlIH0pOwoKLy8gNC4gbW9kaWZ5IOi/lOWbnuWQjumcgOimgemHjeaWsCBnZXQoKSDmiY3og73or7vliLDnlLvluIPkuIrnmoTmnIDmlrDlgLwKY29uc3QgcmVmcmVzaGVkID0gKGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQXR0cmlidXRlLmdldChhdHRySWRzKSkuZmluZChhID0+IGEuZ2V0U3RhdGVfS2V5KCkgPT09ICdEZXNpZ25hdG9yJyk7CgovLyA1LiDkv67mlLnnsbvkv53nlZnnjrDlnLrvvIzkvpvop4Llr5/kv67mlLnnu5PmnpwKY29uc29sZS5sb2coJ3ByaW1pdGl2ZUlkOicsIGRlc2lnbmF0b3IuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSk7CmNvbnNvbGUubG9nKCd2YWx1ZTonLCBiZWZvcmUsICfihpInLCByZWZyZXNoZWQuZ2V0U3RhdGVfVmFsdWUoKSk7CmNvbnNvbGUubG9nKCdib2xkOicsIHJlZnJlc2hlZC5nZXRTdGF0ZV9Cb2xkKCkpOwpgYGAK
+# SCH\_PrimitiveAttribute class
+
+Schematic &amp; symbol / property primitive class
+
+## Signature
+
+```typescript
+class SCH_PrimitiveAttribute implements ISCH_PrimitiveAPI
+```
+**Implements:** [ISCH\_PrimitiveAPI](../interfaces/ISCH_PrimitiveAPI.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[createNetLabel(x, y, net)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create a net label
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Property
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Property
+
+</td></tr>
+<tr><td>
+
+[getAll(parentPrimitiveId)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Property
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId(parentPrimitiveId)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all Property primitive IDs
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./SCH_PrimitiveAttribute.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify Property
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### createnetlabel
+
+# SCH\_PrimitiveAttribute.createNetLabel() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create a net label
+
+## Signature
+
+```typescript
+function createNetLabel(
+	x: number,
+	y: number,
+	net: string,
+): Promise<ISCH_PrimitiveAttribute | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+X coordinate
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+Y coordinate
+
+</td></tr>
+<tr><td>
+
+net
+
+</td><td>
+
+string
+
+</td><td>
+
+Net name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md) \| undefined&gt;
+
+Net label attribute primitive
+
+## Remarks
+
+ADD since EDA v4
+
+### get
+
+# SCH\_PrimitiveAttribute.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Property
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<ISCH_PrimitiveAttribute | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+Property primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md) \| undefined&gt;
+
+Attribute primitive object, `undefined` indicates that the retrieval failed
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件（属性图元随器件生成，无法单独创建）
+const devices = await eda.lib_Device.search('');
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const comp = await eda.sch_PrimitiveComponent.create(devices[0], x, y);
+const compId = comp.getState_PrimitiveId();
+
+// 2. 取出器件的属性图元 ID
+const attrIds = await eda.sch_PrimitiveAttribute.getAllPrimitiveId(compId);
+
+// 3. 传单个 ID 字符串，返回单个属性对象
+const single = await eda.sch_PrimitiveAttribute.get(attrIds[0]);
+
+// 4. 传 ID 数组，返回属性对象数组（任一 ID 未匹配不影响其它图元的返回）
+const arr = await eda.sch_PrimitiveAttribute.get([attrIds[0], attrIds[1]]);
+
+// 5. 清理测试器件（属性图元随器件一起删除）
+await eda.sch_PrimitiveComponent.delete([compId]);
+
+console.log('single key:', single.getState_Key());
+console.log('array length:', arr.length);
+console.log('second key:', arr[1].getState_Key());
+```
+
+### get_1
+
+# SCH\_PrimitiveAttribute.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Property
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<ISCH_PrimitiveAttribute>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+Property primitive ID, which can be a string or an array of strings. If it is an array, an array is also returned
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md)<!-- -->&gt;&gt;
+
+Property primitive object; an empty array indicates that the retrieval failed
+
+## Remarks
+
+If multiple primitive IDs are passed in, a primitive ID that is not matched will not affect the return of other primitives; that is, fewer primitive objects than the number of primitive IDs passed in may be returned.
+
+### getall
+
+# SCH\_PrimitiveAttribute.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Property
+
+## Signature
+
+```typescript
+function getAll(parentPrimitiveId?: string): Promise<Array<ISCH_PrimitiveAttribute>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+parentPrimitiveId
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Parent primitive ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md)<!-- -->&gt;&gt;
+
+Array of Property primitive objects
+
+## Remarks
+
+If no parent primitive ID is passed, all attribute primitives in the sheet will be obtained
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件（属性图元随器件生成，无法单独创建）
+const devices = await eda.lib_Device.search('');
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const comp = await eda.sch_PrimitiveComponent.create(devices[0], x, y);
+const compId = comp.getState_PrimitiveId();
+
+// 2. 传父图元 ID，拿到该器件的全部属性
+const compAttrs = await eda.sch_PrimitiveAttribute.getAll(compId);
+const keys = compAttrs.map(a => a.getState_Key());
+
+// 3. 不传参数，拿到当前图页上的所有属性图元
+const allAttrs = await eda.sch_PrimitiveAttribute.getAll();
+
+// 4. 清理测试器件（属性图元随器件一起删除）
+await eda.sch_PrimitiveComponent.delete([compId]);
+
+console.log('component attr count:', compAttrs.length);
+console.log('keys:', keys.join(', '));
+console.log('page total attrs:', allAttrs.length);
+```
+
+### getallprimitiveid
+
+# SCH\_PrimitiveAttribute.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all Property primitive IDs
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(parentPrimitiveId?: string): Promise<Array<string>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+parentPrimitiveId
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Parent primitive ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+Array of Property primitive IDs
+
+## Remarks
+
+If no parent primitive ID is passed, all attribute primitives in the sheet will be obtained
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件（属性图元随器件生成，无法单独创建）
+const devices = await eda.lib_Device.search('');
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const comp = await eda.sch_PrimitiveComponent.create(devices[0], x, y);
+const compId = comp.getState_PrimitiveId();
+
+// 2. 传父图元 ID，只拿该器件的属性图元 ID
+const compAttrIds = await eda.sch_PrimitiveAttribute.getAllPrimitiveId(compId);
+
+// 3. 不传参数，拿当前图页全部属性图元 ID（含器件属性与独立网络标签等）
+const allIds = await eda.sch_PrimitiveAttribute.getAllPrimitiveId();
+
+// 4. 清理测试器件（属性图元随器件一起删除）
+await eda.sch_PrimitiveComponent.delete([compId]);
+
+console.log('component attr ids:', compAttrIds.length);
+console.log('page total attr ids:', allIds.length);
+console.log('component ids all in page list:', compAttrIds.every(id => allIds.includes(id)));
+```
+
+### modify
+
+# SCH\_PrimitiveAttribute.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify Property
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | ISCH_PrimitiveAttribute,
+	property: ISCH_PrimitiveAttributeModifyOptions,
+): Promise<ISCH_PrimitiveAttribute | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md)
+
+</td><td>
+
+Primitive ID
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[ISCH\_PrimitiveAttributeModifyOptions](../interfaces/ISCH_PrimitiveAttributeModifyOptions.md)
+
+</td><td>
+
+Modify Parameter
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveAttribute](./ISCH_PrimitiveAttribute.md) \| undefined&gt;
+
+Attribute primitive object
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件并定位 Designator（编号）属性
+const devices = await eda.lib_Device.search('');
+const x = 2000 + Math.floor(Math.random() * 8000);
+const y = 2000 + Math.floor(Math.random() * 8000);
+const comp = await eda.sch_PrimitiveComponent.create(devices[0], x, y);
+const compId = comp.getState_PrimitiveId();
+const attrIds = await eda.sch_PrimitiveAttribute.getAllPrimitiveId(compId);
+const attrs = await eda.sch_PrimitiveAttribute.get(attrIds);
+const designator = attrs.find(a => a.getState_Key() === 'Designator');
+
+// 2. 读取修改前的位号
+const before = designator.getState_Value();
+
+// 3. 批量修改：位号改为 C900，同时加粗显示
+await eda.sch_PrimitiveAttribute.modify(designator.getState_PrimitiveId(), { value: 'C900', bold: true });
+
+// 4. modify 返回后需要重新 get() 才能读到画布上的最新值
+const refreshed = (await eda.sch_PrimitiveAttribute.get(attrIds)).find(a => a.getState_Key() === 'Designator');
+
+// 5. 修改类保留现场，供观察修改结果
+console.log('primitiveId:', designator.getState_PrimitiveId());
+console.log('value:', before, '→', refreshed.getState_Value());
+console.log('bold:', refreshed.getState_Bold());
+```

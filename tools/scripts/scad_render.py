@@ -1,1 +1,156 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZW5kZXIgYW4gT3BlblNDQUQgZHJhZnQgdG8gU1RMIGZvciB0aGUgbWVjaGFuaWNhbC1jYWQgYWdlbnQgKHBoYXNlIDIsIGl0ZW0gMSkuCgpHdWFyZCByYWlscyAoc3BlYyDCpzEyOiBsZWFzdCBwcml2aWxlZ2UsIHByb2plY3QtZGlyIG9ubHksIG5vIG92ZXJ3cml0ZSk6CiAgKiBJbnB1dCBtdXN0IGJlIGEgLnNjYWQgZmlsZSBpbnNpZGUKICAgIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy88cHJvamVjdD4vMDRfbWVjaGFuaWNhbC9kcmFmdHMvCiAgKiBpbmNsdWRlL3VzZS9pbXBvcnQgbWF5IG9ubHkgcmVmZXJlbmNlIGZpbGVzIGluIHRoYXQgc2FtZSBkcmFmdHMvIGRpcgogICAgKG5vIGFic29sdXRlIHBhdGhzLCBubyAiLi4iKS4KICAqIE91dHB1dCBTVEwgZ29lcyBuZXh0IHRvIHRoZSBpbnB1dCB3aXRoIHRoZSBzYW1lIGJhc2UgbmFtZTsgYW4gZXhpc3RpbmcKICAgIFNUTCBpcyBuZXZlciBvdmVyd3JpdHRlbiAoc2F2ZSBhIG5ldyB2ZXJzaW9uIG9mIHRoZSAuc2NhZCBpbnN0ZWFkKS4KICAqIE9wZW5TQ0FEIHJ1bnMgd2l0aCBhIHRpbWUgbGltaXQ7IGlucHV0IHNpemUgaXMgY2FwcGVkLgogICogRXZlcnkgcnVuIGlzIGFwcGVuZGVkIHRvIHByb2plY3RzLzxwcm9qZWN0Pi9sb2dzL29wZW5zY2FkLmxvZy4KClVzYWdlOgogIHNjYWRfcmVuZGVyLnB5IDxwYXRoL3RvL2ZpbGUuc2NhZD4KClByaW50cyBvbmUgSlNPTiBvYmplY3QuIEV4aXQgY29kZSAwIG9ubHkgd2hlbiB0aGUgU1RMIHdhcyB3cml0dGVuLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN0cnVjdAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0aW1lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUFJPSkVDVFNfUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdIC8gInByb2plY3RzIiAgIyB0b29scy9zY3JpcHRzLyAtPiByZXBvIHJvb3QKRFJBRlRTX1BBUlQgPSAoIjA0X21lY2hhbmljYWwiLCAiZHJhZnRzIikKTUFYX1NDQURfQllURVMgPSAyNTYgKiAxMDI0ClRJTUVPVVRfU0VDID0gMTIwClJFRl9SRSA9IHJlLmNvbXBpbGUociIiIlxiKD86aW5jbHVkZXx1c2UpXHMqPChbXj5dKyk+fFxiaW1wb3J0XHMqXChccyooPzpmaWxlXHMqPVxzKik/WyInXShbXiInXSspWyInXSIiIikKCgpkZWYgZmFpbChtc2c6IHN0ciwgKipleHRyYSkgLT4gTm9uZToKICAgIHByaW50KGpzb24uZHVtcHMoeyJvayI6IEZhbHNlLCAiZXJyb3IiOiBtc2csICoqZXh0cmF9LCBlbnN1cmVfYXNjaWk9RmFsc2UpKQogICAgc3lzLmV4aXQoMSkKCgpkZWYgY2hlY2tfaW5wdXQoYXJnOiBzdHIpIC0+IHR1cGxlW1BhdGgsIFBhdGhdOgogICAgcCA9IFBhdGgoYXJnKQogICAgaWYgbm90IHAuaXNfYWJzb2x1dGUoKToKICAgICAgICBmYWlsKCLoq4vkvb/nlKjntZXlsI3ot6/lvpEiLCBpbnB1dD1hcmcpCiAgICBwID0gcC5yZXNvbHZlKCkKICAgIGlmIHAuc3VmZml4ICE9ICIuc2NhZCI6CiAgICAgICAgZmFpbCgi5Y+q5o6l5Y+XIC5zY2FkIOaqlCIsIGlucHV0PXN0cihwKSkKICAgIGlmIG5vdCBwLmlzX2ZpbGUoKToKICAgICAgICBmYWlsKCLmqpTmoYjkuI3lrZjlnKgiLCBpbnB1dD1zdHIocCkpCiAgICB0cnk6CiAgICAgICAgcmVsID0gcC5yZWxhdGl2ZV90byhQUk9KRUNUU19ST09UKQogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgZmFpbCgi5qqU5qGI5LiN5ZyoIHByb2plY3RzLyDlupXkuIsiLCBpbnB1dD1zdHIocCkpCiAgICBwYXJ0cyA9IHJlbC5wYXJ0cwogICAgIyA8cHJvamVjdD4vMDRfbWVjaGFuaWNhbC9kcmFmdHMvPGZpbGU+LnNjYWQgIChubyBkZWVwZXIgbmVzdGluZykKICAgIGlmIGxlbihwYXJ0cykgIT0gNCBvciBwYXJ0c1sxOjNdICE9IERSQUZUU19QQVJUIG9yIHBhcnRzWzBdLnN0YXJ0c3dpdGgoIi4iKToKICAgICAgICBmYWlsKCLlj6rog73omZXnkIYgcHJvamVjdHMvPOWwiOahiD4vMDRfbWVjaGFuaWNhbC9kcmFmdHMvIOWFp+eahOaqlOahiCIsIGlucHV0PXN0cihwKSkKICAgIGlmIHAuc3RhdCgpLnN0X3NpemUgPiBNQVhfU0NBRF9CWVRFUzoKICAgICAgICBmYWlsKGYiLnNjYWQg6LaF6YGOIHtNQVhfU0NBRF9CWVRFU30gYnl0ZXMiLCBpbnB1dD1zdHIocCkpCiAgICByZXR1cm4gcCwgUFJPSkVDVFNfUk9PVCAvIHBhcnRzWzBdCgoKZGVmIGNoZWNrX3JlZnMoc2NhZDogUGF0aCkgLT4gbGlzdFtzdHJdOgogICAgcmVmcyA9IFtdCiAgICBmb3IgbSBpbiBSRUZfUkUuZmluZGl0ZXIoc2NhZC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIikpOgogICAgICAgIHJlZiA9IG0uZ3JvdXAoMSkgb3IgbS5ncm91cCgyKQogICAgICAgIHJlZnMuYXBwZW5kKHJlZikKICAgICAgICBpZiByZWYuc3RhcnRzd2l0aCgoIi8iLCAifiIpKSBvciAiLi4iIGluIFBhdGgocmVmKS5wYXJ0czoKICAgICAgICAgICAgZmFpbCgiaW5jbHVkZS91c2UvaW1wb3J0IOWPquiDveW8leeUqOWQjOS4gOWAiyBkcmFmdHMvIOWFp+eahOaqlOahiCIsIHJlZmVyZW5jZT1yZWYpCiAgICAgICAgdGFyZ2V0ID0gKHNjYWQucGFyZW50IC8gcmVmKS5yZXNvbHZlKCkKICAgICAgICBpZiB0YXJnZXQucGFyZW50ICE9IHNjYWQucGFyZW50OgogICAgICAgICAgICBmYWlsKCJpbmNsdWRlL3VzZS9pbXBvcnQg5Y+q6IO95byV55So5ZCM5LiA5YCLIGRyYWZ0cy8g5YWn55qE5qqU5qGIIiwgcmVmZXJlbmNlPXJlZikKICAgIHJldHVybiByZWZzCgoKZGVmIHN0bF9iYm94KHBhdGg6IFBhdGgpIC0+IGRpY3QgfCBOb25lOgogICAgZGF0YSA9IHBhdGgucmVhZF9ieXRlcygpCiAgICBwdHMgPSBbXQogICAgaWYgZGF0YVs6NV0gPT0gYiJzb2xpZCIgYW5kIGIiZmFjZXQiIGluIGRhdGFbOjQwMF06CiAgICAgICAgZm9yIG0gaW4gcmUuZmluZGl0ZXIocmIidmVydGV4XHMrKFxTKylccysoXFMrKVxzKyhcUyspIiwgZGF0YSk6CiAgICAgICAgICAgIHB0cy5hcHBlbmQodHVwbGUoZmxvYXQoeCkgZm9yIHggaW4gbS5ncm91cHMoKSkpCiAgICBlbGlmIGxlbihkYXRhKSA+PSA4NDoKICAgICAgICBuID0gc3RydWN0LnVucGFja19mcm9tKCI8SSIsIGRhdGEsIDgwKVswXQogICAgICAgIGZvciBpIGluIHJhbmdlKG4pOgogICAgICAgICAgICBvZmYgPSA4NCArIGkgKiA1MCArIDEyCiAgICAgICAgICAgIGZvciB2IGluIHJhbmdlKDMpOgogICAgICAgICAgICAgICAgcHRzLmFwcGVuZChzdHJ1Y3QudW5wYWNrX2Zyb20oIjwzZiIsIGRhdGEsIG9mZiArIHYgKiAxMikpCiAgICBpZiBub3QgcHRzOgogICAgICAgIHJldHVybiBOb25lCiAgICBsbyA9IFttaW4ocFtpXSBmb3IgcCBpbiBwdHMpIGZvciBpIGluIHJhbmdlKDMpXQogICAgaGkgPSBbbWF4KHBbaV0gZm9yIHAgaW4gcHRzKSBmb3IgaSBpbiByYW5nZSgzKV0KICAgIHZvbCA9IDAuMAogICAgZm9yIGkgaW4gcmFuZ2UoMCwgbGVuKHB0cykgLSAyLCAzKToKICAgICAgICAoYXgsIGF5LCBheiksIChieCwgYnksIGJ6KSwgKGN4LCBjeSwgY3opID0gcHRzW2ldLCBwdHNbaSArIDFdLCBwdHNbaSArIDJdCiAgICAgICAgdm9sICs9IChheCAqIChieSAqIGN6IC0gYnogKiBjeSkgLSBheSAqIChieCAqIGN6IC0gYnogKiBjeCkgKyBheiAqIChieCAqIGN5IC0gYnkgKiBjeCkpIC8gNi4wCiAgICByZXR1cm4geyJtaW4iOiBbcm91bmQoeCwgMykgZm9yIHggaW4gbG9dLCAibWF4IjogW3JvdW5kKHgsIDMpIGZvciB4IGluIGhpXSwKICAgICAgICAgICAgInNpemVfbW0iOiBbcm91bmQoaGlbaV0gLSBsb1tpXSwgMykgZm9yIGkgaW4gcmFuZ2UoMyldLCAidHJpYW5nbGVzIjogbGVuKHB0cykgLy8gMywKICAgICAgICAgICAgInZvbHVtZV9tbTMiOiByb3VuZChhYnModm9sKSwgMil9CgoKZGVmIGxvZ19ydW4ocHJvamVjdDogUGF0aCwgcmVjb3JkOiBkaWN0KSAtPiBOb25lOgogICAgbG9ncyA9IHByb2plY3QgLyAibG9ncyIKICAgIGxvZ3MubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKICAgIHdpdGggb3Blbihsb2dzIC8gIm9wZW5zY2FkLmxvZyIsICJhIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgZmgud3JpdGUoanNvbi5kdW1wcyhyZWNvcmQsIGVuc3VyZV9hc2NpaT1GYWxzZSkgKyAiXG4iKQoKCmRlZiBtYWluKCkgLT4gTm9uZToKICAgIGlmIGxlbihzeXMuYXJndikgIT0gMjoKICAgICAgICBmYWlsKCLnlKjms5XvvJpzY2FkX3JlbmRlci5weSA857WV5bCN6Lev5b6RLnNjYWQ+IikKICAgIG9wZW5zY2FkID0gc2h1dGlsLndoaWNoKCJvcGVuc2NhZCIpCiAgICBpZiBub3Qgb3BlbnNjYWQ6CiAgICAgICAgZmFpbCgi5om+5LiN5YiwIG9wZW5zY2FkIikKCiAgICBzY2FkLCBwcm9qZWN0ID0gY2hlY2tfaW5wdXQoc3lzLmFyZ3ZbMV0pCiAgICByZWZzID0gY2hlY2tfcmVmcyhzY2FkKQogICAgb3V0ID0gc2NhZC53aXRoX3N1ZmZpeCgiLnN0bCIpCiAgICBpZiBvdXQuZXhpc3RzKCk6CiAgICAgICAgZmFpbCgiU1RMIOW3suWtmOWcqO+8jOS4jeimhuiTi++8m+iri+WPpuWtmOaWsOeJiOacrOeahCAuc2NhZO+8iOS+i+WmgiB2MC4y77yJ5YaN6Ly45Ye6Iiwgb3V0cHV0PXN0cihvdXQpKQoKICAgIHN0YXJ0ID0gdGltZS50aW1lKCkKICAgIHRyeToKICAgICAgICBwcm9jID0gc3VicHJvY2Vzcy5ydW4oCiAgICAgICAgICAgIFtvcGVuc2NhZCwgIi1vIiwgc3RyKG91dCksIHN0cihzY2FkKV0sCiAgICAgICAgICAgIGN3ZD1zY2FkLnBhcmVudCwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCB0aW1lb3V0PVRJTUVPVVRfU0VDLAogICAgICAgICkKICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgIG91dC51bmxpbmsobWlzc2luZ19vaz1UcnVlKQogICAgICAgIGZhaWwoZiJPcGVuU0NBRCDotoXpgY4ge1RJTUVPVVRfU0VDfSDnp5IiLCBpbnB1dD1zdHIoc2NhZCkpCiAgICBlbGFwc2VkID0gcm91bmQodGltZS50aW1lKCkgLSBzdGFydCwgMikKICAgIHN0ZGVycl90YWlsID0gW2wgZm9yIGwgaW4gcHJvYy5zdGRlcnIuc3BsaXRsaW5lcygpIGlmIGwuc3RyaXAoKV1bLTE1Ol0KICAgIHdhcm5pbmdzID0gW2wgZm9yIGwgaW4gcHJvYy5zdGRlcnIuc3BsaXRsaW5lcygpIGlmICJXQVJOSU5HIiBpbiBsIG9yICJFUlJPUiIgaW4gbF0KCiAgICByZWNvcmQgPSB7CiAgICAgICAgInRpbWUiOiB0aW1lLnN0cmZ0aW1lKCIlWS0lbS0lZCAlSDolTTolUyIpLCAiaW5wdXQiOiBzdHIoc2NhZCksICJyZWZlcmVuY2VzIjogcmVmcywKICAgICAgICAicmV0dXJuY29kZSI6IHByb2MucmV0dXJuY29kZSwgInNlY29uZHMiOiBlbGFwc2VkLCAid2FybmluZ3MiOiB3YXJuaW5ncywKICAgIH0KICAgIGlmIHByb2MucmV0dXJuY29kZSAhPSAwIG9yIG5vdCBvdXQuZXhpc3RzKCkgb3Igb3V0LnN0YXQoKS5zdF9zaXplID09IDA6CiAgICAgICAgb3V0LnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICAgICAgcmVjb3JkWyJvayJdID0gRmFsc2UKICAgICAgICBsb2dfcnVuKHByb2plY3QsIHJlY29yZCkKICAgICAgICBmYWlsKCJPcGVuU0NBRCDovLjlh7rlpLHmlZciLCByZXR1cm5jb2RlPXByb2MucmV0dXJuY29kZSwgc3RkZXJyX3RhaWw9c3RkZXJyX3RhaWwpCgogICAgcmVjb3JkLnVwZGF0ZSh7CiAgICAgICAgIm9rIjogVHJ1ZSwgIm91dHB1dCI6IHN0cihvdXQpLCAiYnl0ZXMiOiBvdXQuc3RhdCgpLnN0X3NpemUsCiAgICAgICAgInNoYTI1NiI6IGhhc2hsaWIuc2hhMjU2KG91dC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpLCAiYmJveCI6IHN0bF9iYm94KG91dCksCiAgICB9KQogICAgbG9nX3J1bihwcm9qZWN0LCByZWNvcmQpCiAgICByZWNvcmRbIm5vdGUiXSA9ICLojYnnqL/ovLjlh7rvvIzpnZ7mraPlvI/oo73pgKDniYjmnKzvvJvlsLrlr7jmnKrntpMgRnJlZUNBRCDlubLmtonmqqLmn6UiCiAgICBwcmludChqc29uLmR1bXBzKHJlY29yZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Render an OpenSCAD draft to STL for the mechanical-cad agent (phase 2, item 1).
+
+Guard rails (spec §12: least privilege, project-dir only, no overwrite):
+  * Input must be a .scad file inside
+    /home/alex_chiang/ai-electronics-ms7a37/projects/<project>/04_mechanical/drafts/
+  * include/use/import may only reference files in that same drafts/ dir
+    (no absolute paths, no "..").
+  * Output STL goes next to the input with the same base name; an existing
+    STL is never overwritten (save a new version of the .scad instead).
+  * OpenSCAD runs with a time limit; input size is capped.
+  * Every run is appended to projects/<project>/logs/openscad.log.
+
+Usage:
+  scad_render.py <path/to/file.scad>
+
+Prints one JSON object. Exit code 0 only when the STL was written.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+PROJECTS_ROOT = Path(__file__).resolve().parents[2] / "projects"  # tools/scripts/ -> repo root
+DRAFTS_PART = ("04_mechanical", "drafts")
+MAX_SCAD_BYTES = 256 * 1024
+TIMEOUT_SEC = 120
+REF_RE = re.compile(r"""\b(?:include|use)\s*<([^>]+)>|\bimport\s*\(\s*(?:file\s*=\s*)?["']([^"']+)["']""")
+
+
+def fail(msg: str, **extra) -> None:
+    print(json.dumps({"ok": False, "error": msg, **extra}, ensure_ascii=False))
+    sys.exit(1)
+
+
+def check_input(arg: str) -> tuple[Path, Path]:
+    p = Path(arg)
+    if not p.is_absolute():
+        fail("請使用絕對路徑", input=arg)
+    p = p.resolve()
+    if p.suffix != ".scad":
+        fail("只接受 .scad 檔", input=str(p))
+    if not p.is_file():
+        fail("檔案不存在", input=str(p))
+    try:
+        rel = p.relative_to(PROJECTS_ROOT)
+    except ValueError:
+        fail("檔案不在 projects/ 底下", input=str(p))
+    parts = rel.parts
+    # <project>/04_mechanical/drafts/<file>.scad  (no deeper nesting)
+    if len(parts) != 4 or parts[1:3] != DRAFTS_PART or parts[0].startswith("."):
+        fail("只能處理 projects/<專案>/04_mechanical/drafts/ 內的檔案", input=str(p))
+    if p.stat().st_size > MAX_SCAD_BYTES:
+        fail(f".scad 超過 {MAX_SCAD_BYTES} bytes", input=str(p))
+    return p, PROJECTS_ROOT / parts[0]
+
+
+def check_refs(scad: Path) -> list[str]:
+    refs = []
+    for m in REF_RE.finditer(scad.read_text(encoding="utf-8", errors="replace")):
+        ref = m.group(1) or m.group(2)
+        refs.append(ref)
+        if ref.startswith(("/", "~")) or ".." in Path(ref).parts:
+            fail("include/use/import 只能引用同一個 drafts/ 內的檔案", reference=ref)
+        target = (scad.parent / ref).resolve()
+        if target.parent != scad.parent:
+            fail("include/use/import 只能引用同一個 drafts/ 內的檔案", reference=ref)
+    return refs
+
+
+def stl_bbox(path: Path) -> dict | None:
+    data = path.read_bytes()
+    pts = []
+    if data[:5] == b"solid" and b"facet" in data[:400]:
+        for m in re.finditer(rb"vertex\s+(\S+)\s+(\S+)\s+(\S+)", data):
+            pts.append(tuple(float(x) for x in m.groups()))
+    elif len(data) >= 84:
+        n = struct.unpack_from("<I", data, 80)[0]
+        for i in range(n):
+            off = 84 + i * 50 + 12
+            for v in range(3):
+                pts.append(struct.unpack_from("<3f", data, off + v * 12))
+    if not pts:
+        return None
+    lo = [min(p[i] for p in pts) for i in range(3)]
+    hi = [max(p[i] for p in pts) for i in range(3)]
+    vol = 0.0
+    for i in range(0, len(pts) - 2, 3):
+        (ax, ay, az), (bx, by, bz), (cx, cy, cz) = pts[i], pts[i + 1], pts[i + 2]
+        vol += (ax * (by * cz - bz * cy) - ay * (bx * cz - bz * cx) + az * (bx * cy - by * cx)) / 6.0
+    return {"min": [round(x, 3) for x in lo], "max": [round(x, 3) for x in hi],
+            "size_mm": [round(hi[i] - lo[i], 3) for i in range(3)], "triangles": len(pts) // 3,
+            "volume_mm3": round(abs(vol), 2)}
+
+
+def log_run(project: Path, record: dict) -> None:
+    logs = project / "logs"
+    logs.mkdir(exist_ok=True)
+    with open(logs / "openscad.log", "a", encoding="utf-8") as fh:
+        fh.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+
+def main() -> None:
+    if len(sys.argv) != 2:
+        fail("用法：scad_render.py <絕對路徑.scad>")
+    openscad = shutil.which("openscad")
+    if not openscad:
+        fail("找不到 openscad")
+
+    scad, project = check_input(sys.argv[1])
+    refs = check_refs(scad)
+    out = scad.with_suffix(".stl")
+    if out.exists():
+        fail("STL 已存在，不覆蓋；請另存新版本的 .scad（例如 v0.2）再輸出", output=str(out))
+
+    start = time.time()
+    try:
+        proc = subprocess.run(
+            [openscad, "-o", str(out), str(scad)],
+            cwd=scad.parent, capture_output=True, text=True, timeout=TIMEOUT_SEC,
+        )
+    except subprocess.TimeoutExpired:
+        out.unlink(missing_ok=True)
+        fail(f"OpenSCAD 超過 {TIMEOUT_SEC} 秒", input=str(scad))
+    elapsed = round(time.time() - start, 2)
+    stderr_tail = [l for l in proc.stderr.splitlines() if l.strip()][-15:]
+    warnings = [l for l in proc.stderr.splitlines() if "WARNING" in l or "ERROR" in l]
+
+    record = {
+        "time": time.strftime("%Y-%m-%d %H:%M:%S"), "input": str(scad), "references": refs,
+        "returncode": proc.returncode, "seconds": elapsed, "warnings": warnings,
+    }
+    if proc.returncode != 0 or not out.exists() or out.stat().st_size == 0:
+        out.unlink(missing_ok=True)
+        record["ok"] = False
+        log_run(project, record)
+        fail("OpenSCAD 輸出失敗", returncode=proc.returncode, stderr_tail=stderr_tail)
+
+    record.update({
+        "ok": True, "output": str(out), "bytes": out.stat().st_size,
+        "sha256": hashlib.sha256(out.read_bytes()).hexdigest(), "bbox": stl_bbox(out),
+    })
+    log_run(project, record)
+    record["note"] = "草稿輸出，非正式製造版本；尺寸未經 FreeCAD 干涉檢查"
+    print(json.dumps(record, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

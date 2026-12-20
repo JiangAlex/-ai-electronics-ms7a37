@@ -1,1 +1,146 @@
-Ly8gYmxvY2tfYnVpbGQuanMg4oCUIEtpcm8gdGVhY2hpbmcgdG9vbCAodGVzdGVkIDIwMjYtMTItMTAsIEVhc3lFREEgUHJvIDQuMS4xMTcpLgovLyBQbGFjZSBvbmUgY2lyY3VpdCBibG9jayBhbmQgY29ubmVjdCBldmVyeSBwaW4gd2l0aCBPTkUgc3RyYWlnaHQgc3R1Yi4KLy8KLy8gYXJncyA9IHsKLy8gICBwYWdlOiAgICI8c2NoZW1hdGljIHBhZ2UgdXVpZD4iLAovLyAgIHBhcnRzOiAgW3sgcmVmOiAiVTQiLCBjb2RlOiAiQzQyNzYwMiIsIHg6IDYwMCwgeTogNDAwLCByb3Q6IDAgfSwgLi4uXSwgICAvLyBTQ0ggdW5pdHMgKDEwIG1pbCksIHkgcG9pbnRzIFVQCi8vICAgbmV0czogICB7ICJVNC0xIjogIlZDQyIsICJVNC0yIjogIkdORCIsIC4uLiB9LCAgICAgLy8gZXZlcnkgY29ubmVjdGVkIHBpbiwgIjxkZXNpZ25hdG9yPi08cGluIG51bWJlcj4iCi8vICAgcG93ZXI6ICBbIlZDQyIsICIzVjMiXSwgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBuZXRzIGRyYXduIHdpdGggYSBQb3dlciBmbGFnCi8vICAgZ3JvdW5kOiBbIkdORCJdLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gbmV0cyBkcmF3biB3aXRoIGEgR3JvdW5kIGZsYWcKLy8gICBuYzogICAgIFsiVTQtNCJdLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBwaW5zIG1hcmtlZCBOby1Db25uZWN0Ci8vICAgc3R1YjogICAyMCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gb3B0aW9uYWwgc3R1YiBsZW5ndGgKLy8gfQovLyBFdmVyeSBvdGhlciBuZXQgZ2V0cyBhIG5ldCBsYWJlbCBhdCB0aGUgc3R1YiBlbmQuIFNhbWUgbmFtZSA9IHNhbWUgbmV0IGFjcm9zcyB0aGUgcGFnZS4KLy8gUmV0dXJucyB0aGUgcGlucyBpdCBwbGFjZWQgYW5kIHRoZSByZXN1bHRpbmcgbmV0bGlzdCBvZiB0aGVzZSBwYXJ0cy4gVGhyb3dzIG9uIGFueSBmYWlsdXJlLgpjb25zdCBBID0gX19DTElfXy5hcmdzOwovLyBtb2RlbHMgb2Z0ZW4gc2VuZCBudW1iZXJzIGFzIHN0cmluZ3MgKCI0MjAiKTogY29lcmNlLCBhbmQgcmVqZWN0IGFueXRoaW5nIHRoYXQgaXMgbm90IGEgbnVtYmVyCmNvbnN0IG51bSA9ICh2LCB3aGF0KSA9PiB7IGNvbnN0IG4gPSBOdW1iZXIodik7IGlmICh2ID09PSAiIiB8fCB2ID09PSBudWxsIHx8IHYgPT09IHVuZGVmaW5lZCB8fCAhTnVtYmVyLmlzRmluaXRlKG4pKSB0aHJvdyBuZXcgRXJyb3IoYCR7d2hhdH0gaXMgbm90IGEgbnVtYmVyOiAke0pTT04uc3RyaW5naWZ5KHYpfWApOyByZXR1cm4gbjsgfTsKZm9yIChjb25zdCBwIG9mIEEucGFydHMgfHwgW10pIHsgcC54ID0gbnVtKHAueCwgYCR7cC5yZWZ9LnhgKTsgcC55ID0gbnVtKHAueSwgYCR7cC5yZWZ9LnlgKTsgcC5yb3QgPSBwLnJvdCA9PT0gdW5kZWZpbmVkID8gMCA6IG51bShwLnJvdCwgYCR7cC5yZWZ9LnJvdGApOyBwLmNvZGUgPSBTdHJpbmcocC5jb2RlKS50cmltKCk7IH0KY29uc3QgTCA9IEEuc3R1YiA9PT0gdW5kZWZpbmVkID8gMjAgOiBudW0oQS5zdHViLCAic3R1YiIpOwpjb25zdCBQT1dFUiA9IG5ldyBTZXQoQS5wb3dlciB8fCBbXSksIEdST1VORCA9IG5ldyBTZXQoQS5ncm91bmQgfHwgW10pOwovLyBvcGVuIHRoZSBwYWdlIGFuZCB3YWl0IHVudGlsIHRoZSBjYW52YXMgQVBJIGFuc3dlcnMgKGEgZnJlc2ggc2Vzc2lvbiBuZWVkcyBhIGZldyBzZWNvbmRzKQphc3luYyBmdW5jdGlvbiBvcGVuUGFnZSh1dWlkKSB7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCA0MDsgaSsrKSB7CiAgICB0cnkgeyBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wub3BlbkRvY3VtZW50KHV1aWQpOyBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGwoKTsgcmV0dXJuOyB9CiAgICBjYXRjaCAoZSkgeyBpZiAoaSA9PT0gMzkpIHRocm93IG5ldyBFcnJvcihgcGFnZSAke3V1aWR9IGRpZCBub3QgYmVjb21lIGFjdGl2ZTogJHtlfWApOyB9CiAgICBhd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgNTAwKSk7CiAgfQp9CmF3YWl0IG9wZW5QYWdlKEEucGFnZSk7CgovLyAxLiBwbGFjZSBwYXJ0cywgc2V0IGRlc2lnbmF0b3JzLCByZWFkIHBpbnMKY29uc3QgcGxhY2VkID0gW107CmNvbnN0IGV4aXN0aW5nID0gbmV3IFNldCgoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCkpLm1hcChjID0+IGMuZ2V0U3RhdGVfRGVzaWduYXRvciAmJiBjLmdldFN0YXRlX0Rlc2lnbmF0b3IoKSkuZmlsdGVyKEJvb2xlYW4pKTsKZm9yIChjb25zdCBwIG9mIEEucGFydHMpIHsKICBpZiAoZXhpc3RpbmcuaGFzKHAucmVmKSkgdGhyb3cgbmV3IEVycm9yKGAke3AucmVmfSBpcyBhbHJlYWR5IG9uIHRoZSBwYWdlICh1c2UgY2xlYXJfcmVnaW9uLmpzIGZpcnN0KWApOwogIGNvbnN0IGRldiA9IGF3YWl0IGVkYS5saWJfRGV2aWNlLmdldEJ5TGNzY0lkcyhwLmNvZGUpOwogIGlmICghZGV2KSB0aHJvdyBuZXcgRXJyb3IoYCR7cC5yZWZ9OiAke3AuY29kZX0gbm90IGZvdW5kIGluIHRoZSBsaWJyYXJ5YCk7CiAgY29uc3QgYyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmNyZWF0ZShkZXYsIHAueCwgcC55LCB1bmRlZmluZWQsIHAucm90IHx8IDAsIGZhbHNlLCB0cnVlLCB0cnVlKTsKICBpZiAoIWMpIHRocm93IG5ldyBFcnJvcihgJHtwLnJlZn06IGNyZWF0ZSBmYWlsZWRgKTsKICBjb25zdCBpZCA9IGMuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKICBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5tb2RpZnkoaWQsIHsgZGVzaWduYXRvcjogcC5yZWYgfSk7CiAgY29uc3QgcGlucyA9IChhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXRBbGxQaW5zQnlQcmltaXRpdmVJZChpZCkpLm1hcChxID0+ICh7CiAgICBudW06IHEuZ2V0U3RhdGVfUGluTnVtYmVyKCksIG5hbWU6IHEuZ2V0U3RhdGVfUGluTmFtZSgpLCB4OiBxLmdldFN0YXRlX1goKSwgeTogcS5nZXRTdGF0ZV9ZKCksIHBpbklkOiBxLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCkgfSkpOwogIHBsYWNlZC5wdXNoKHsgcmVmOiBwLnJlZiwgY29kZTogcC5jb2RlLCBpZCwgcGlucywgYXg6IHAueCwgYXk6IHAueSB9KTsKfQoKLy8gMWIuIDIwMjYtMTItMTE6IEVhc3lFREEgYXV0by1uYW1lcyBhIG5ldyBwYXJ0IHdpdGggdGhlIGxvd2VzdCBmcmVlIG51bWJlciAoZS5nLiBSMTMpIGFuZCB0aGUKLy8gcmVuYW1lIGFib3ZlIGRpZCBub3QgYWx3YXlzIHN0aWNrIChkcnkgcnVuOiBSNDkgc3RheWVkICJSMTMiKS4gVmVyaWZ5IGFuZCByZS1hcHBseS4KYXN5bmMgZnVuY3Rpb24gZml4RGVzaWduYXRvcnMoKSB7CiAgY29uc3QgYmFkID0gW107CiAgZm9yIChjb25zdCBwIG9mIHBsYWNlZCkgewogICAgY29uc3QgYyA9IGF3YWl0IGVkYS5zY2hfUHJpbWl0aXZlQ29tcG9uZW50LmdldChwLmlkKTsKICAgIGNvbnN0IGQgPSBjICYmIGMuZ2V0U3RhdGVfRGVzaWduYXRvciAmJiBjLmdldFN0YXRlX0Rlc2lnbmF0b3IoKTsKICAgIGlmIChkICE9PSBwLnJlZikgeyBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5tb2RpZnkocC5pZCwgeyBkZXNpZ25hdG9yOiBwLnJlZiB9KTsgYmFkLnB1c2goYCR7cC5yZWZ9KHdhcyAke2R9KWApOyB9CiAgfQogIHJldHVybiBiYWQ7Cn0KZm9yIChsZXQgaSA9IDA7IGkgPCA0OyBpKyspIHsKICBhd2FpdCBuZXcgUHJvbWlzZShyZXMgPT4gc2V0VGltZW91dChyZXMsIDUwMCkpOwogIGNvbnN0IGJhZCA9IGF3YWl0IGZpeERlc2lnbmF0b3JzKCk7CiAgaWYgKCFiYWQubGVuZ3RoKSBicmVhazsKICBpZiAoaSA9PT0gMykgdGhyb3cgbmV3IEVycm9yKGBkZXNpZ25hdG9yIGRpZCBub3Qgc3RpY2s6ICR7YmFkLmpvaW4oIiwgIil9YCk7Cn0KCi8vIDIuIGV2ZXJ5IHBpbiBsaXN0ZWQgaW4gbmV0czogb25lIHN0cmFpZ2h0IHN0dWIgYXdheSBmcm9tIHRoZSBwYXJ0IGJvZHksIHRoZW4gZmxhZyBvciBsYWJlbApjb25zdCBST1QgPSB7IFBvd2VyOiB7IHVwOiAwLCBsZWZ0OiA5MCwgZG93bjogMTgwLCByaWdodDogMjcwIH0sIEdyb3VuZDogeyBkb3duOiAwLCByaWdodDogOTAsIHVwOiAxODAsIGxlZnQ6IDI3MCB9IH07CmNvbnN0IGtub3duID0gbmV3IFNldCgpOwpmb3IgKGNvbnN0IHAgb2YgcGxhY2VkKSB7CiAgY29uc3QgeHMgPSBwLnBpbnMubWFwKHEgPT4gcS54KSwgeXMgPSBwLnBpbnMubWFwKHEgPT4gcS55KTsKICBjb25zdCBjeCA9IChNYXRoLm1pbiguLi54cykgKyBNYXRoLm1heCguLi54cykpIC8gMiwgY3kgPSAoTWF0aC5taW4oLi4ueXMpICsgTWF0aC5tYXgoLi4ueXMpKSAvIDI7CiAgY29uc3QgbWluWCA9IE1hdGgubWluKC4uLnhzKSwgbWF4WCA9IE1hdGgubWF4KC4uLnhzKSwgbWluWSA9IE1hdGgubWluKC4uLnlzKSwgbWF4WSA9IE1hdGgubWF4KC4uLnlzKTsKICBmb3IgKGNvbnN0IHEgb2YgcC5waW5zKSB7CiAgICBjb25zdCBrZXkgPSBgJHtwLnJlZn0tJHtxLm51bX1gOyBrbm93bi5hZGQoa2V5KTsKICAgIGNvbnN0IG5ldCA9IEEubmV0c1trZXldOwogICAgaWYgKCFuZXQpIGNvbnRpbnVlOwogICAgY29uc3QgZHggPSBxLnggLSBjeCwgZHkgPSBxLnkgLSBjeTsKICAgIC8vIDIwMjYtMTItMTE6IGRlY2lkZSB0aGUgc2lkZSBmcm9tIHRoZSBwaW4ncyBjb2x1bW4gLyByb3csIG5vdCBmcm9tIHxkeHwgdnMgfGR5fC4gT24gdGFsbAogICAgLy8gSUNzIGFuZCBjb25uZWN0b3JzIChFU1AzMi1TMyBRRk4sIFVTQi1DKSB0aGUgdG9wIC8gYm90dG9tIHBpbnMgb2YgdGhlIGxlZnQgYW5kIHJpZ2h0CiAgICAvLyBjb2x1bW5zIHdlcmUgc2VudCB1cCAvIGRvd24gYW5kIHRoZWlyIHN0dWJzIG92ZXJsYXBwZWQgKHNob3J0cyBmb3VuZCBpbiB0aGUgZHJ5IHJ1bikuCiAgICBsZXQgZGlyOwogICAgY29uc3QgbmVhciA9IChhLCBiKSA9PiBNYXRoLmFicyhhIC0gYikgPCAwLjU7CiAgICBpZiAobWF4WCAtIG1pblggPCAwLjUgJiYgcC5waW5zLmxlbmd0aCA+IDIpIGRpciA9IHEueCA8IHAuYXggPyAibGVmdCIgOiAicmlnaHQiOyAgLy8gb25lLWNvbHVtbiBjb25uZWN0b3I6IGF3YXkgZnJvbSB0aGUgYm9keQogICAgZWxzZSBpZiAobWF4WCAtIG1pblggPiAwLjUgJiYgbmVhcihxLngsIG1pblgpKSBkaXIgPSAibGVmdCI7CiAgICBlbHNlIGlmIChtYXhYIC0gbWluWCA+IDAuNSAmJiBuZWFyKHEueCwgbWF4WCkpIGRpciA9ICJyaWdodCI7CiAgICBlbHNlIGlmIChtYXhZIC0gbWluWSA+IDAuNSAmJiBuZWFyKHEueSwgbWF4WSkpIGRpciA9ICJ1cCI7CiAgICBlbHNlIGlmIChtYXhZIC0gbWluWSA+IDAuNSAmJiBuZWFyKHEueSwgbWluWSkpIGRpciA9ICJkb3duIjsKICAgIGVsc2UgZGlyID0gTWF0aC5hYnMoZHgpID49IE1hdGguYWJzKGR5KSA/IChkeCA8IDAgPyAibGVmdCIgOiAicmlnaHQiKSA6IChkeSA+IDAgPyAidXAiIDogImRvd24iKTsKICAgIGNvbnN0IHYgPSB7IGxlZnQ6IFstTCwgMF0sIHJpZ2h0OiBbTCwgMF0sIHVwOiBbMCwgTF0sIGRvd246IFswLCAtTF0gfVtkaXJdOwogICAgY29uc3QgZXggPSBxLnggKyB2WzBdLCBleSA9IHEueSArIHZbMV07CiAgICAvLyBmbGFncyBvbmx5IG9uIHBpbnMgcG9pbnRpbmcgdXAvZG93bjsgc2lkZSBwaW5zICgxMDAgbWlsIHBpdGNoKSBnZXQgYSBsYWJlbCBldmVuIGZvciBwb3dlciBuZXRzLAogICAgLy8gYmVjYXVzZSBzaWRld2F5cyBmbGFncyBvdmVybGFwIGVhY2ggb3RoZXIuIFNhbWUgbmFtZSA9IHNhbWUgbmV0IGVpdGhlciB3YXkuCiAgICBjb25zdCB2ZXJ0aWNhbCA9IGRpciA9PT0gInVwIiB8fCBkaXIgPT09ICJkb3duIjsKICAgIGNvbnN0IGtpbmQgPSAhdmVydGljYWwgPyBudWxsIDogUE9XRVIuaGFzKG5ldCkgPyAiUG93ZXIiIDogR1JPVU5ELmhhcyhuZXQpID8gIkdyb3VuZCIgOiBudWxsOwogICAgLy8gZmxhZyBzdHVicyBjYXJyeSB0aGUgbmV0IG5hbWU7IGxhYmVsIHN0dWJzIGRvIG5vdCAodGhlIGxhYmVsIG5hbWVzIHRoZW0sIGVsc2UgRVJDIE9ORU5FVE5BTUUpCiAgICBpZiAoIShhd2FpdCAoa2luZCA/IGVkYS5zY2hfUHJpbWl0aXZlV2lyZS5jcmVhdGUoW3EueCwgcS55LCBleCwgZXldLCBuZXQpIDogZWRhLnNjaF9QcmltaXRpdmVXaXJlLmNyZWF0ZShbcS54LCBxLnksIGV4LCBleV0pKSkpCiAgICAgIHRocm93IG5ldyBFcnJvcihgd2lyZSAke2tleX0gZmFpbGVkYCk7CiAgICBpZiAoa2luZCkgewogICAgICBjb25zdCBmID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlTmV0RmxhZyhraW5kLCBuZXQsIGV4LCBleSwgUk9UW2tpbmRdW2Rpcl0sIGZhbHNlKTsKICAgICAgY29uc3QgZmlkID0gZi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwogICAgICBsZXQgZnAgPSAoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQoZmlkKSlbMF07CiAgICAgIGNvbnN0IG94ID0gZXggLSBmcC5nZXRTdGF0ZV9YKCksIG95ID0gZXkgLSBmcC5nZXRTdGF0ZV9ZKCk7CiAgICAgIGlmIChNYXRoLmFicyhveCkgPiAwLjAxIHx8IE1hdGguYWJzKG95KSA+IDAuMDEpIHsKICAgICAgICBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUNvbXBvbmVudC5tb2RpZnkoZmlkLCB7IHg6IGYuZ2V0U3RhdGVfWCgpICsgb3gsIHk6IGYuZ2V0U3RhdGVfWSgpICsgb3kgfSk7CiAgICAgICAgZnAgPSAoYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQoZmlkKSlbMF07CiAgICAgIH0KICAgICAgaWYgKE1hdGguaHlwb3QoZXggLSBmcC5nZXRTdGF0ZV9YKCksIGV5IC0gZnAuZ2V0U3RhdGVfWSgpKSA+IDAuMDEpIHRocm93IG5ldyBFcnJvcihgZmxhZyBvZiAke2tleX0gbm90IG9uIGl0cyBzdHViYCk7CiAgICB9IGVsc2UgewogICAgICBhd2FpdCBlZGEuc2NoX1ByaW1pdGl2ZUF0dHJpYnV0ZS5jcmVhdGVOZXRMYWJlbChleCwgZXksIG5ldCk7ICAgLy8gYmV0YSBBUEk6IG1heSByZXR1cm4gdW5kZWZpbmVkIGV2ZW4gd2hlbiBpdCB3b3JrZWQ7IHN0ZXAgNCB2ZXJpZmllcwogICAgfQogIH0KfQpjb25zdCB1bmtub3duID0gT2JqZWN0LmtleXMoQS5uZXRzKS5maWx0ZXIoayA9PiBrbm93bi5oYXMoaykgPT09IGZhbHNlICYmIEEucGFydHMuc29tZShwID0+IGsuc3RhcnRzV2l0aChwLnJlZiArICItIikpKTsKaWYgKHVua25vd24ubGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoYHBpbnMgbm90IGZvdW5kIG9uIHRoZSBwbGFjZWQgc3ltYm9sczogJHt1bmtub3duLmpvaW4oIiwgIil9YCk7CgovLyAzLiBOby1Db25uZWN0IHBpbnMKaWYgKChBLm5jIHx8IFtdKS5sZW5ndGgpIHsKICBjb25zdCBwcm9qID0gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOwogIGNvbnN0IHNjaCA9IChhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5nZXRBbGxTY2hlbWF0aWNzSW5mbygpKS5maW5kKHMgPT4gKHMucGFnZSB8fCBbXSkuc29tZShwZyA9PiBwZy51dWlkID09PSBBLnBhZ2UpKTsKICBjb25zdCBwYWdlTmFtZSA9IHNjaC5wYWdlLmZpbmQocGcgPT4gcGcudXVpZCA9PT0gQS5wYWdlKS5uYW1lOwogIGZvciAoY29uc3QgayBvZiBBLm5jKSB7CiAgICBjb25zdCBwID0gcGxhY2VkLmZpbmQocHAgPT4gay5zdGFydHNXaXRoKHBwLnJlZiArICItIikpOyBpZiAoIXApIHRocm93IG5ldyBFcnJvcihgbmMgJHtrfTogcGFydCBub3QgaW4gdGhpcyBibG9ja2ApOwogICAgY29uc3QgcSA9IHAucGlucy5maW5kKHFxID0+IGAke3AucmVmfS0ke3FxLm51bX1gID09PSBrKTsgaWYgKCFxKSB0aHJvdyBuZXcgRXJyb3IoYG5jICR7a306IG5vIHN1Y2ggcGluYCk7CiAgICBjb25zdCByID0gYXdhaXQgZWRhLnNjaF9Tb3VyY2VQaW4uc2V0Tm9Db25uZWN0KHsgcHJvamVjdElkOiBwcm9qLnV1aWQsIHNjaGVtYXRpY05hbWU6IHNjaC5uYW1lLCBwYWdlTmFtZSwgcHJpbWl0aXZlSWQ6IHAuaWQsIHBpbklkOiBxLnBpbklkLCBub0Nvbm5lY3Q6IHRydWUgfSk7CiAgICBpZiAoIXIgfHwgci5vayA9PT0gZmFsc2UpIHRocm93IG5ldyBFcnJvcihgbmMgJHtrfTogJHtKU09OLnN0cmluZ2lmeShyICYmIHIuZXJyb3IpfWApOwogIH0KfQoKLy8gNC4gcmVhZCBiYWNrIHRoZSBuZXRsaXN0IG9mIHRoZXNlIHBhcnRzIChuZXRsaXN0IHJlZnJlc2hlcyBhc3luY2hyb25vdXNseTsgYSByZWFkIHJpZ2h0IGFmdGVyCi8vIGRyYXdpbmcgY2FuIHNob3cgc3RhbGUgbmV0IG5hbWVzLCBzbyByZXRyeSBiZWZvcmUgcmVwb3J0aW5nIGEgbWlzbWF0Y2gpCmNvbnN0IHJlZnMgPSBuZXcgU2V0KEEucGFydHMubWFwKHAgPT4gcC5yZWYpKTsKbGV0IHJlc3VsdCA9IHt9LCB3cm9uZyA9IFtdOwpmb3IgKGxldCBpID0gMDsgaSA8IDU7IGkrKykgewogIGF3YWl0IG5ldyBQcm9taXNlKHJlcyA9PiBzZXRUaW1lb3V0KHJlcywgaSA9PT0gMCA/IDE1MDAgOiAyMDAwKSk7CiAgaWYgKChhd2FpdCBmaXhEZXNpZ25hdG9ycygpKS5sZW5ndGgpIGNvbnRpbnVlOwogIGNvbnN0IG4gPSBKU09OLnBhcnNlKGF3YWl0IGVkYS5zY2hfTmV0bGlzdC5nZXROZXRsaXN0KCkpOwogIHJlc3VsdCA9IHt9OwogIGZvciAoY29uc3QgYyBvZiBPYmplY3QudmFsdWVzKG4uY29tcG9uZW50cyB8fCB7fSkpIHsKICAgIGNvbnN0IGQgPSBjLnByb3BzICYmIGMucHJvcHMuRGVzaWduYXRvcjsKICAgIGlmIChyZWZzLmhhcyhkKSkgZm9yIChjb25zdCBbcGluLCB2XSBvZiBPYmplY3QuZW50cmllcyhjLnBpbkluZm9NYXAgfHwge30pKSByZXN1bHRbYCR7ZH0tJHtwaW59YF0gPSB2Lm5ldDsKICB9CiAgd3JvbmcgPSBPYmplY3QuZW50cmllcyhBLm5ldHMpLmZpbHRlcigoW2ssIG5ldF0pID0+IHJlc3VsdFtrXSAhPT0gbmV0KS5tYXAoKFtrLCBuZXRdKSA9PiBgJHtrfTogd2FudCAke25ldH0sIGdvdCAke3Jlc3VsdFtrXX1gKTsKICBpZiAoIXdyb25nLmxlbmd0aCkgYnJlYWs7Cn0KYXdhaXQgZWRhLnNjaF9Eb2N1bWVudC5zYXZlKCk7CnJldHVybiB7IHBsYWNlZDogcGxhY2VkLm1hcChwID0+ICh7IHJlZjogcC5yZWYsIGNvZGU6IHAuY29kZSwgcGluczogcC5waW5zLm1hcChxID0+IGAke3EubnVtfToke3EubmFtZX1AJHtNYXRoLnJvdW5kKHEueCl9LCR7TWF0aC5yb3VuZChxLnkpfWApIH0pKSwKICAgICAgICAgbmV0bGlzdDogcmVzdWx0LCBtaXNtYXRjaGVzOiB3cm9uZyB9Owo=
+// block_build.js — Kiro teaching tool (tested 2026-12-10, EasyEDA Pro 4.1.117).
+// Place one circuit block and connect every pin with ONE straight stub.
+//
+// args = {
+//   page:   "<schematic page uuid>",
+//   parts:  [{ ref: "U4", code: "C427602", x: 600, y: 400, rot: 0 }, ...],   // SCH units (10 mil), y points UP
+//   nets:   { "U4-1": "VCC", "U4-2": "GND", ... },     // every connected pin, "<designator>-<pin number>"
+//   power:  ["VCC", "3V3"],                           // nets drawn with a Power flag
+//   ground: ["GND"],                                   // nets drawn with a Ground flag
+//   nc:     ["U4-4"],                                  // pins marked No-Connect
+//   stub:   20                                         // optional stub length
+// }
+// Every other net gets a net label at the stub end. Same name = same net across the page.
+// Returns the pins it placed and the resulting netlist of these parts. Throws on any failure.
+const A = __CLI__.args;
+// models often send numbers as strings ("420"): coerce, and reject anything that is not a number
+const num = (v, what) => { const n = Number(v); if (v === "" || v === null || v === undefined || !Number.isFinite(n)) throw new Error(`${what} is not a number: ${JSON.stringify(v)}`); return n; };
+for (const p of A.parts || []) { p.x = num(p.x, `${p.ref}.x`); p.y = num(p.y, `${p.ref}.y`); p.rot = p.rot === undefined ? 0 : num(p.rot, `${p.ref}.rot`); p.code = String(p.code).trim(); }
+const L = A.stub === undefined ? 20 : num(A.stub, "stub");
+const POWER = new Set(A.power || []), GROUND = new Set(A.ground || []);
+// open the page and wait until the canvas API answers (a fresh session needs a few seconds)
+async function openPage(uuid) {
+  for (let i = 0; i < 40; i++) {
+    try { await eda.dmt_EditorControl.openDocument(uuid); await eda.sch_PrimitiveComponent.getAll(); return; }
+    catch (e) { if (i === 39) throw new Error(`page ${uuid} did not become active: ${e}`); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+await openPage(A.page);
+
+// 1. place parts, set designators, read pins
+const placed = [];
+const existing = new Set((await eda.sch_PrimitiveComponent.getAll()).map(c => c.getState_Designator && c.getState_Designator()).filter(Boolean));
+for (const p of A.parts) {
+  if (existing.has(p.ref)) throw new Error(`${p.ref} is already on the page (use clear_region.js first)`);
+  const dev = await eda.lib_Device.getByLcscIds(p.code);
+  if (!dev) throw new Error(`${p.ref}: ${p.code} not found in the library`);
+  const c = await eda.sch_PrimitiveComponent.create(dev, p.x, p.y, undefined, p.rot || 0, false, true, true);
+  if (!c) throw new Error(`${p.ref}: create failed`);
+  const id = c.getState_PrimitiveId();
+  await eda.sch_PrimitiveComponent.modify(id, { designator: p.ref });
+  const pins = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(id)).map(q => ({
+    num: q.getState_PinNumber(), name: q.getState_PinName(), x: q.getState_X(), y: q.getState_Y(), pinId: q.getState_PrimitiveId() }));
+  placed.push({ ref: p.ref, code: p.code, id, pins, ax: p.x, ay: p.y });
+}
+
+// 1b. 2026-12-11: EasyEDA auto-names a new part with the lowest free number (e.g. R13) and the
+// rename above did not always stick (dry run: R49 stayed "R13"). Verify and re-apply.
+async function fixDesignators() {
+  const bad = [];
+  for (const p of placed) {
+    const c = await eda.sch_PrimitiveComponent.get(p.id);
+    const d = c && c.getState_Designator && c.getState_Designator();
+    if (d !== p.ref) { await eda.sch_PrimitiveComponent.modify(p.id, { designator: p.ref }); bad.push(`${p.ref}(was ${d})`); }
+  }
+  return bad;
+}
+for (let i = 0; i < 4; i++) {
+  await new Promise(res => setTimeout(res, 500));
+  const bad = await fixDesignators();
+  if (!bad.length) break;
+  if (i === 3) throw new Error(`designator did not stick: ${bad.join(", ")}`);
+}
+
+// 2. every pin listed in nets: one straight stub away from the part body, then flag or label
+const ROT = { Power: { up: 0, left: 90, down: 180, right: 270 }, Ground: { down: 0, right: 90, up: 180, left: 270 } };
+const known = new Set();
+for (const p of placed) {
+  const xs = p.pins.map(q => q.x), ys = p.pins.map(q => q.y);
+  const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+  for (const q of p.pins) {
+    const key = `${p.ref}-${q.num}`; known.add(key);
+    const net = A.nets[key];
+    if (!net) continue;
+    const dx = q.x - cx, dy = q.y - cy;
+    // 2026-12-11: decide the side from the pin's column / row, not from |dx| vs |dy|. On tall
+    // ICs and connectors (ESP32-S3 QFN, USB-C) the top / bottom pins of the left and right
+    // columns were sent up / down and their stubs overlapped (shorts found in the dry run).
+    let dir;
+    const near = (a, b) => Math.abs(a - b) < 0.5;
+    if (maxX - minX < 0.5 && p.pins.length > 2) dir = q.x < p.ax ? "left" : "right";  // one-column connector: away from the body
+    else if (maxX - minX > 0.5 && near(q.x, minX)) dir = "left";
+    else if (maxX - minX > 0.5 && near(q.x, maxX)) dir = "right";
+    else if (maxY - minY > 0.5 && near(q.y, maxY)) dir = "up";
+    else if (maxY - minY > 0.5 && near(q.y, minY)) dir = "down";
+    else dir = Math.abs(dx) >= Math.abs(dy) ? (dx < 0 ? "left" : "right") : (dy > 0 ? "up" : "down");
+    const v = { left: [-L, 0], right: [L, 0], up: [0, L], down: [0, -L] }[dir];
+    const ex = q.x + v[0], ey = q.y + v[1];
+    // flags only on pins pointing up/down; side pins (100 mil pitch) get a label even for power nets,
+    // because sideways flags overlap each other. Same name = same net either way.
+    const vertical = dir === "up" || dir === "down";
+    const kind = !vertical ? null : POWER.has(net) ? "Power" : GROUND.has(net) ? "Ground" : null;
+    // flag stubs carry the net name; label stubs do not (the label names them, else ERC ONENETNAME)
+    if (!(await (kind ? eda.sch_PrimitiveWire.create([q.x, q.y, ex, ey], net) : eda.sch_PrimitiveWire.create([q.x, q.y, ex, ey]))))
+      throw new Error(`wire ${key} failed`);
+    if (kind) {
+      const f = await eda.sch_PrimitiveComponent.createNetFlag(kind, net, ex, ey, ROT[kind][dir], false);
+      const fid = f.getState_PrimitiveId();
+      let fp = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(fid))[0];
+      const ox = ex - fp.getState_X(), oy = ey - fp.getState_Y();
+      if (Math.abs(ox) > 0.01 || Math.abs(oy) > 0.01) {
+        await eda.sch_PrimitiveComponent.modify(fid, { x: f.getState_X() + ox, y: f.getState_Y() + oy });
+        fp = (await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(fid))[0];
+      }
+      if (Math.hypot(ex - fp.getState_X(), ey - fp.getState_Y()) > 0.01) throw new Error(`flag of ${key} not on its stub`);
+    } else {
+      await eda.sch_PrimitiveAttribute.createNetLabel(ex, ey, net);   // beta API: may return undefined even when it worked; step 4 verifies
+    }
+  }
+}
+const unknown = Object.keys(A.nets).filter(k => known.has(k) === false && A.parts.some(p => k.startsWith(p.ref + "-")));
+if (unknown.length) throw new Error(`pins not found on the placed symbols: ${unknown.join(", ")}`);
+
+// 3. No-Connect pins
+if ((A.nc || []).length) {
+  const proj = await eda.dmt_Project.getCurrentProjectInfo();
+  const sch = (await eda.dmt_Schematic.getAllSchematicsInfo()).find(s => (s.page || []).some(pg => pg.uuid === A.page));
+  const pageName = sch.page.find(pg => pg.uuid === A.page).name;
+  for (const k of A.nc) {
+    const p = placed.find(pp => k.startsWith(pp.ref + "-")); if (!p) throw new Error(`nc ${k}: part not in this block`);
+    const q = p.pins.find(qq => `${p.ref}-${qq.num}` === k); if (!q) throw new Error(`nc ${k}: no such pin`);
+    const r = await eda.sch_SourcePin.setNoConnect({ projectId: proj.uuid, schematicName: sch.name, pageName, primitiveId: p.id, pinId: q.pinId, noConnect: true });
+    if (!r || r.ok === false) throw new Error(`nc ${k}: ${JSON.stringify(r && r.error)}`);
+  }
+}
+
+// 4. read back the netlist of these parts (netlist refreshes asynchronously; a read right after
+// drawing can show stale net names, so retry before reporting a mismatch)
+const refs = new Set(A.parts.map(p => p.ref));
+let result = {}, wrong = [];
+for (let i = 0; i < 5; i++) {
+  await new Promise(res => setTimeout(res, i === 0 ? 1500 : 2000));
+  if ((await fixDesignators()).length) continue;
+  const n = JSON.parse(await eda.sch_Netlist.getNetlist());
+  result = {};
+  for (const c of Object.values(n.components || {})) {
+    const d = c.props && c.props.Designator;
+    if (refs.has(d)) for (const [pin, v] of Object.entries(c.pinInfoMap || {})) result[`${d}-${pin}`] = v.net;
+  }
+  wrong = Object.entries(A.nets).filter(([k, net]) => result[k] !== net).map(([k, net]) => `${k}: want ${net}, got ${result[k]}`);
+  if (!wrong.length) break;
+}
+await eda.sch_Document.save();
+return { placed: placed.map(p => ({ ref: p.ref, code: p.code, pins: p.pins.map(q => `${q.num}:${q.name}@${Math.round(q.x)},${Math.round(q.y)}`) })),
+         netlist: result, mismatches: wrong };

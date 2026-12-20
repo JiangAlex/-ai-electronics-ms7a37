@@ -1,1 +1,37 @@
-IyBUTGF5ZXJGaWxsCgo+IOi/lOWbniBbUENCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKCiMjIOWumuS5iQoK5bGC5aGr5YWFCgrjgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq5pWw57uE5LiyKiogYFsiTEFZRVJfRklMTCIsIOWxguWPt11g77yM5bGC5Y+35LiOIFtUTGF5ZXJXaXJlXSguL2xheWVyLm1kKSDnmoQgYGxheWVySWRgIOaYr+WQjOS4gOWll+Wxgue8luWPt+OAggrimqDvuI8gKirlsYLlj7flj6rlrZjlnKjkuo4gaWQg6YeMKiog4oCU4oCUIOi9veiNtyBgZmlsbGAg6YeM55qE5q+P5LiA6aG56YO96KKrIGBTdHJpY3RPbWl0YCDmjonkuoYKYGxheWVySWRgIOS4jiBgZmlsbFN0eWxlYO+8iOWGmeebmOaXtueUseaJgOWxnuWxgue7n+S4gOWGs+Wumu+8ie+8m+avj+S4gOmhueeahOWtl+auteihqOWQjCBbVFBjYkZpbGxdKC4vZmlsbC5tZCnjgIIK77yI5pWw57uE5Liy5pivKirplK7lvI8gaWQqKu+8jOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKeOAgu+8iQoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGZpbGwgfCBTdHJpY3RPbWl0PFtUUGNiRmlsbF0oLi9maWxsLm1kKSAmIHsgaWQ6IHN0cmluZyB9LCAnbGF5ZXJJZCcgXHwgJ2ZpbGxTdHlsZSc+W10gfCDinJMgfCAtIHwg5pys5bGC55qE5YaF55S15bGC5aGr5YWF5YiX6KGo77ya5q+P5LiA6aG55piv5LiA5Z2X5aGr5YWF5aSa6L655b2i77yI5a2X5q616KGo5ZCMIFtUUGNiRmlsbF0oLi9maWxsLm1kKe+8jOWPpuWkmuS4gOS4qiBgaWRg77yJ44CCIOKaoO+4jyAqKuebmOS4iuavj+S4gOmhueS7jeeEtuW4piBgbGF5ZXJJZGAg5LiOIGBmaWxsU3R5bGVgKirvvJrlhpnnm5jnmoQga2V5IOihqOmHjOWwseaciei/meS4pOS4qumUriDvvIjnvJbnoIEga2V5cyDlkKsgYGxheWVySWRgIOS4jiBgZmlsbFN0eWxlYO+8ie+8jOWAvOWPluiHquivpeWhq+WFheiHqui6q+eahOaJgOWxnuWxguS4juWFtuexu+WeiyDvvIjlhoXnlLXlsYLloavlhYXmgZLkuLogYCJQTEFORSJg77yJ44CCIOexu+Wei+S4iueahCBgU3RyaWN0T21pdGAg5Y+q5pivKirovpPlhaXkvqfnmoTlhpnms5UqKu+8iOWWguaVsOaNruaXtui/meS4pOmhueeUseaJgOWxnuWxgue7n+S4gOWGs+WumuOAgeS4jeW/hemAkOmhueWhq++8ie+8jCAqKuS4jeimgeaNruatpOiupOS4uuebmOS4iuayoeacieWug+S7rCoq44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LWxheWVyLWZpbGwuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBmaWxsYDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BDQi90LWxheWVyLWZpbGwubWQpCgo=
+# TLayerFill
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+层填充
+
+【外层数据id构造】id 是**数组串** `["LAYER_FILL", 层号]`，层号与 [TLayerWire](./layer.md) 的 `layerId` 是同一套层编号。
+⚠️ **层号只存在于 id 里** —— 载荷 `fill` 里的每一项都被 `StrictOmit` 掉了
+`layerId` 与 `fillStyle`（写盘时由所属层统一决定）；每一项的字段表同 [TPcbFill](./fill.md)。
+（数组串是**键式 id**，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)。）
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| fill | StrictOmit<[TPcbFill](./fill.md) & { id: string }, 'layerId' \| 'fillStyle'>[] | ✓ | - | 本层的内电层填充列表：每一项是一块填充多边形（字段表同 [TPcbFill](./fill.md)，另多一个 `id`）。 ⚠️ **盘上每一项仍然带 `layerId` 与 `fillStyle`**：写盘的 key 表里就有这两个键 （编码 keys 含 `layerId` 与 `fillStyle`），值取自该填充自身的所属层与其类型 （内电层填充恒为 `"PLANE"`）。 类型上的 `StrictOmit` 只是**输入侧的写法**（喂数据时这两项由所属层统一决定、不必逐项填）， **不要据此认为盘上没有它们**。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-layer-fill.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `fill`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-layer-fill.md)
+

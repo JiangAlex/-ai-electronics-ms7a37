@@ -1,1 +1,115 @@
-IyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0UGluIGludGVyZmFjZQoK572R6KGo572R57uc5Lit55qE6L+e5o6l5byV6ISaCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlTmV0bGlzdE5ldFBpbgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGVzaWduYXRvcl0oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXRQaW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuS9jeWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbk51bWJlcl0oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXRQaW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW8leiEmuWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfU291cmNlTmV0bGlzdE5ldFBpbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zmo5Lu25Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRlc2lnbmF0b3IKCiMgSVNDSFxfU291cmNlTmV0bGlzdE5ldFBpbi5kZXNpZ25hdG9yIHByb3BlcnR5CgrkvY3lj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yOiBzdHJpbmc7CmBgYAoKIyMjIHBpbm51bWJlcgoKIyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0UGluLnBpbk51bWJlciBwcm9wZXJ0eQoK5byV6ISa5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTnVtYmVyOiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX1NvdXJjZU5ldGxpc3ROZXRQaW4ucHJpbWl0aXZlSWQgcHJvcGVydHkKCuWZqOS7tuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAo=
+# ISCH\_SourceNetlistNetPin interface
+
+网表网络中的连接引脚
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetlistNetPin
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator](./ISCH_SourceNetlistNetPin.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+位号
+
+</td></tr>
+<tr><td>
+
+[pinNumber](./ISCH_SourceNetlistNetPin.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚号
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourceNetlistNetPin.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourceNetlistNetPin.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator: string;
+```
+
+### pinnumber
+
+# ISCH\_SourceNetlistNetPin.pinNumber property
+
+引脚号
+
+## Signature
+
+```typescript
+pinNumber: string;
+```
+
+### primitiveid
+
+# ISCH\_SourceNetlistNetPin.primitiveId property
+
+器件图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

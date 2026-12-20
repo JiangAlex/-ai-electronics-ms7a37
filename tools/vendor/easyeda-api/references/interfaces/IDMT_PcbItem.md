@@ -1,1 +1,171 @@
-IyBJRE1UXF9QY2JJdGVtIGludGVyZmFjZQoKUENCIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfUGNiSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaXRlbVR5cGVdKC4vSURNVF9QY2JJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFRE1UXF9JdGVtVHlwZS5QQ0JdKC4uL2VudW1zL0VETVRfSXRlbVR5cGUubWQpIFx8IFtFRE1UXF9JdGVtVHlwZS5DQkJcX1BDQl0oLi4vZW51bXMvRURNVF9JdGVtVHlwZS5tZCkKCjwvdGQ+PHRkPgoKUHJvamVjdCB0eXBlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JRE1UX1BjYkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClBDQiBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50Qm9hcmROYW1lP10oLi9JRE1UX1BjYkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOYW1lIG9mIHRoZSBib2FyZCBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50UHJvamVjdFV1aWRdKC4vSURNVF9QY2JJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpVVUlEIG9mIHRoZSBwcm9qZWN0IGl0IGJlbG9uZ3MgdG8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lETVRfUGNiSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKUENCIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaXRlbXR5cGUKCiMgSURNVFxfUGNiSXRlbS5pdGVtVHlwZSBwcm9wZXJ0eQoKUHJvamVjdCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVhZG9ubHkgaXRlbVR5cGU6IEVETVRfSXRlbVR5cGUuUENCIHwgRURNVF9JdGVtVHlwZS5DQkJfUENCOwpgYGAKCiMjIyBuYW1lCgojIElETVRcX1BjYkl0ZW0ubmFtZSBwcm9wZXJ0eQoKUENCIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHBhcmVudGJvYXJkbmFtZQoKIyBJRE1UXF9QY2JJdGVtLnBhcmVudEJvYXJkTmFtZSBwcm9wZXJ0eQoKTmFtZSBvZiB0aGUgYm9hcmQgaXQgYmVsb25ncyB0bwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhcmVudEJvYXJkTmFtZT86IHN0cmluZzsKYGBgCgojIyMgcGFyZW50cHJvamVjdHV1aWQKCiMgSURNVFxfUGNiSXRlbS5wYXJlbnRQcm9qZWN0VXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgcHJvamVjdCBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFyZW50UHJvamVjdFV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJRE1UXF9QY2JJdGVtLnV1aWQgcHJvcGVydHkKClBDQiBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IDMT\_PcbItem interface
+
+PCB property
+
+## Signature
+
+```typescript
+interface IDMT_PcbItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[itemType](./IDMT_PcbItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.PCB](../enums/EDMT_ItemType.md) \| [EDMT\_ItemType.CBB\_PCB](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_PcbItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+PCB name
+
+</td></tr>
+<tr><td>
+
+[parentBoardName?](./IDMT_PcbItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Name of the board it belongs to
+
+</td></tr>
+<tr><td>
+
+[parentProjectUuid](./IDMT_PcbItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the project it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_PcbItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+PCB UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### itemtype
+
+# IDMT\_PcbItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.PCB | EDMT_ItemType.CBB_PCB;
+```
+
+### name
+
+# IDMT\_PcbItem.name property
+
+PCB name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### parentboardname
+
+# IDMT\_PcbItem.parentBoardName property
+
+Name of the board it belongs to
+
+## Signature
+
+```typescript
+parentBoardName?: string;
+```
+
+### parentprojectuuid
+
+# IDMT\_PcbItem.parentProjectUuid property
+
+UUID of the project it belongs to
+
+## Signature
+
+```typescript
+parentProjectUuid: string;
+```
+
+### uuid
+
+# IDMT\_PcbItem.uuid property
+
+PCB UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

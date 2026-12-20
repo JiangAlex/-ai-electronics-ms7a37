@@ -1,1 +1,321 @@
-IyBJU1lTXF9IZWxwTWV0aG9kRGV0YWlsIGludGVyZmFjZQoKSGVscCDmn6Xor6Lov5Tlm57nmoTmlrnms5Xor6bmg4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19IZWxwTWV0aG9kRGV0YWlsCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkZXByZWNhdGVkP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlrnms5Xlup/lvIPor7TmmI4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltleGFtcGxlP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkvb/nlKjnpLrkvosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0FzeW5jP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pa55rOV5piv5ZCm5byC5q2l77yI6L+U5ZueIFByb21pc2XvvIzosIPnlKjml7bpnIAgYGF3YWl0YDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbbm90UmVjb21tZW5kZWRGb3I/XSguL0lTWVNfSGVscE1ldGhvZERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNZU1xfSGVscEF1ZGllbmNlRW50cnldKC4vSVNZU19IZWxwQXVkaWVuY2VFbnRyeS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4jeaOqOiNkOeahOWPl+S8lyAvIOWcuuaZr++8iOadpeiHqiBgQG5vdFJlY29tbWVuZGVkRm9yYDwhLS0gLS0+77yM5Y+v5aSa5Liq77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyYW1zP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7eyBuYW1lOiBzdHJpbmc7IHR5cGU/OiBzdHJpbmc7IGRlc2NyaXB0aW9uPzogc3RyaW5nOyByZXF1aXJlZD86IGJvb2xlYW47IGRlcHJlY2F0ZWQ/OiBzdHJpbmc7IGVudW1WYWx1ZXM/OiBSZWNvcmQmbHQ7c3RyaW5nLCBhbnkmZ3Q7OyB3cml0ZUFzPzogc3RyaW5nOyBpbmxpbmVUeXBlPzogYW55OyB0eXBlRmllbGRzPzogQXJyYXkmbHQ7c3RyaW5nJmd0OzsgfSZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFpeWPguWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlY29tbWVuZGVkRm9yP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lTWVNcX0hlbHBBdWRpZW5jZUVudHJ5XSguL0lTWVNfSGVscEF1ZGllbmNlRW50cnkubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjqjojZDnmoTlj5fkvJcgLyDlnLrmma/vvIjmnaXoh6ogYEByZWNvbW1lbmRlZEZvcmA8IS0tIC0tPu+8jOWPr+WkmuS4qu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlbWFya3M/XSguL0lTWVNfSGVscE1ldGhvZERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaWueazleivtOaYjgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JldHVybnM/XSguL0lTWVNfSGVscE1ldGhvZERldGFpbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgp7IHR5cGU/OiBzdHJpbmc7IGRlc2NyaXB0aW9uPzogc3RyaW5nOyBlbnVtVmFsdWVzPzogUmVjb3JkJmx0O3N0cmluZywgYW55Jmd0Ozsgd3JpdGVBcz86IHN0cmluZzsgaW5saW5lVHlwZT86IGFueTsgdHlwZUZpZWxkcz86IEFycmF5Jmx0O3N0cmluZyZndDs7IH0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi/lOWbnuWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlP10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlrnms5XmoIfpopgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2aXNpYmlsaXR5P10oLi9JU1lTX0hlbHBNZXRob2REZXRhaWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlrnms5Xlj6/op4HmgKfvvIhgcHVibGljYCAvIGBiZXRhYCAvIGBhbHBoYWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZGVwcmVjYXRlZAoKIyBJU1lTXF9IZWxwTWV0aG9kRGV0YWlsLmRlcHJlY2F0ZWQgcHJvcGVydHkKCuaWueazleW6n+W8g+ivtOaYjgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRlcHJlY2F0ZWQ/OiBzdHJpbmc7CmBgYAoKIyMjIGV4YW1wbGUKCiMgSVNZU1xfSGVscE1ldGhvZERldGFpbC5leGFtcGxlIHByb3BlcnR5Cgrkvb/nlKjnpLrkvosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApleGFtcGxlPzogc3RyaW5nOwpgYGAKCiMjIyBpc2FzeW5jCgojIElTWVNcX0hlbHBNZXRob2REZXRhaWwuaXNBc3luYyBwcm9wZXJ0eQoK5pa55rOV5piv5ZCm5byC5q2l77yI6L+U5ZueIFByb21pc2XvvIzosIPnlKjml7bpnIAgYGF3YWl0YDwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaXNBc3luYz86IGJvb2xlYW47CmBgYAoKIyMjIG5vdHJlY29tbWVuZGVkZm9yCgojIElTWVNcX0hlbHBNZXRob2REZXRhaWwubm90UmVjb21tZW5kZWRGb3IgcHJvcGVydHkKCuS4jeaOqOiNkOeahOWPl+S8lyAvIOWcuuaZr++8iOadpeiHqiBgQG5vdFJlY29tbWVuZGVkRm9yYDwhLS0gLS0+77yM5Y+v5aSa5Liq77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbm90UmVjb21tZW5kZWRGb3I/OiBBcnJheTxJU1lTX0hlbHBBdWRpZW5jZUVudHJ5PjsKYGBgCgojIyMgcGFyYW1zCgojIElTWVNcX0hlbHBNZXRob2REZXRhaWwucGFyYW1zIHByb3BlcnR5CgrlhaXlj4LliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYXJhbXM/OiBBcnJheTx7CgkJbmFtZTogc3RyaW5nOwoJCXR5cGU/OiBzdHJpbmc7CgkJZGVzY3JpcHRpb24/OiBzdHJpbmc7CgkJcmVxdWlyZWQ/OiBib29sZWFuOwoJCWRlcHJlY2F0ZWQ/OiBzdHJpbmc7CgkJZW51bVZhbHVlcz86IFJlY29yZDxzdHJpbmcsIGFueT47CgkJd3JpdGVBcz86IHN0cmluZzsKCQlpbmxpbmVUeXBlPzogYW55OwoJCXR5cGVGaWVsZHM/OiBBcnJheTxzdHJpbmc+OwoJfT47CmBgYAoKIyMjIHJlY29tbWVuZGVkZm9yCgojIElTWVNcX0hlbHBNZXRob2REZXRhaWwucmVjb21tZW5kZWRGb3IgcHJvcGVydHkKCuaOqOiNkOeahOWPl+S8lyAvIOWcuuaZr++8iOadpeiHqiBgQHJlY29tbWVuZGVkRm9yYDwhLS0gLS0+77yM5Y+v5aSa5Liq77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVjb21tZW5kZWRGb3I/OiBBcnJheTxJU1lTX0hlbHBBdWRpZW5jZUVudHJ5PjsKYGBgCgojIyMgcmVtYXJrcwoKIyBJU1lTXF9IZWxwTWV0aG9kRGV0YWlsLnJlbWFya3MgcHJvcGVydHkKCuaWueazleivtOaYjgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbWFya3M/OiBzdHJpbmc7CmBgYAoKIyMjIHJldHVybnMKCiMgSVNZU1xfSGVscE1ldGhvZERldGFpbC5yZXR1cm5zIHByb3BlcnR5Cgrov5Tlm57lgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZXR1cm5zPzogewoJCXR5cGU/OiBzdHJpbmc7CgkJZGVzY3JpcHRpb24/OiBzdHJpbmc7CgkJZW51bVZhbHVlcz86IFJlY29yZDxzdHJpbmcsIGFueT47CgkJd3JpdGVBcz86IHN0cmluZzsKCQlpbmxpbmVUeXBlPzogYW55OwoJCXR5cGVGaWVsZHM/OiBBcnJheTxzdHJpbmc+OwoJfTsKYGBgCgojIyMgdGl0bGUKCiMgSVNZU1xfSGVscE1ldGhvZERldGFpbC50aXRsZSBwcm9wZXJ0eQoK5pa55rOV5qCH6aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGl0bGU/OiBzdHJpbmc7CmBgYAoKIyMjIHZpc2liaWxpdHkKCiMgSVNZU1xfSGVscE1ldGhvZERldGFpbC52aXNpYmlsaXR5IHByb3BlcnR5Cgrmlrnms5Xlj6/op4HmgKfvvIhgcHVibGljYCAvIGBiZXRhYCAvIGBhbHBoYWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2liaWxpdHk/OiBzdHJpbmc7CmBgYAo=
+# ISYS\_HelpMethodDetail interface
+
+Help 查询返回的方法详情
+
+## Signature
+
+```typescript
+interface ISYS_HelpMethodDetail
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[deprecated?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 方法废弃说明
+
+</td></tr>
+<tr><td>
+
+[example?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 使用示例
+
+</td></tr>
+<tr><td>
+
+[isAsync?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 方法是否异步（返回 Promise，调用时需 `await`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[notRecommendedFor?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HelpAudienceEntry](./ISYS_HelpAudienceEntry.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 不推荐的受众 / 场景（来自 `@notRecommendedFor`<!-- -->，可多个）
+
+</td></tr>
+<tr><td>
+
+[params?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;{ name: string; type?: string; description?: string; required?: boolean; deprecated?: string; enumValues?: Record&lt;string, any&gt;; writeAs?: string; inlineType?: any; typeFields?: Array&lt;string&gt;; }&gt;
+
+</td><td>
+
+_(Optional)_ 入参列表
+
+</td></tr>
+<tr><td>
+
+[recommendedFor?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISYS\_HelpAudienceEntry](./ISYS_HelpAudienceEntry.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 推荐的受众 / 场景（来自 `@recommendedFor`<!-- -->，可多个）
+
+</td></tr>
+<tr><td>
+
+[remarks?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 方法说明
+
+</td></tr>
+<tr><td>
+
+[returns?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+{ type?: string; description?: string; enumValues?: Record&lt;string, any&gt;; writeAs?: string; inlineType?: any; typeFields?: Array&lt;string&gt;; }
+
+</td><td>
+
+_(Optional)_ 返回值
+
+</td></tr>
+<tr><td>
+
+[title?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 方法标题
+
+</td></tr>
+<tr><td>
+
+[visibility?](./ISYS_HelpMethodDetail.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 方法可见性（`public` / `beta` / `alpha`<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### deprecated
+
+# ISYS\_HelpMethodDetail.deprecated property
+
+方法废弃说明
+
+## Signature
+
+```typescript
+deprecated?: string;
+```
+
+### example
+
+# ISYS\_HelpMethodDetail.example property
+
+使用示例
+
+## Signature
+
+```typescript
+example?: string;
+```
+
+### isasync
+
+# ISYS\_HelpMethodDetail.isAsync property
+
+方法是否异步（返回 Promise，调用时需 `await`<!-- -->）
+
+## Signature
+
+```typescript
+isAsync?: boolean;
+```
+
+### notrecommendedfor
+
+# ISYS\_HelpMethodDetail.notRecommendedFor property
+
+不推荐的受众 / 场景（来自 `@notRecommendedFor`<!-- -->，可多个）
+
+## Signature
+
+```typescript
+notRecommendedFor?: Array<ISYS_HelpAudienceEntry>;
+```
+
+### params
+
+# ISYS\_HelpMethodDetail.params property
+
+入参列表
+
+## Signature
+
+```typescript
+params?: Array<{
+		name: string;
+		type?: string;
+		description?: string;
+		required?: boolean;
+		deprecated?: string;
+		enumValues?: Record<string, any>;
+		writeAs?: string;
+		inlineType?: any;
+		typeFields?: Array<string>;
+	}>;
+```
+
+### recommendedfor
+
+# ISYS\_HelpMethodDetail.recommendedFor property
+
+推荐的受众 / 场景（来自 `@recommendedFor`<!-- -->，可多个）
+
+## Signature
+
+```typescript
+recommendedFor?: Array<ISYS_HelpAudienceEntry>;
+```
+
+### remarks
+
+# ISYS\_HelpMethodDetail.remarks property
+
+方法说明
+
+## Signature
+
+```typescript
+remarks?: string;
+```
+
+### returns
+
+# ISYS\_HelpMethodDetail.returns property
+
+返回值
+
+## Signature
+
+```typescript
+returns?: {
+		type?: string;
+		description?: string;
+		enumValues?: Record<string, any>;
+		writeAs?: string;
+		inlineType?: any;
+		typeFields?: Array<string>;
+	};
+```
+
+### title
+
+# ISYS\_HelpMethodDetail.title property
+
+方法标题
+
+## Signature
+
+```typescript
+title?: string;
+```
+
+### visibility
+
+# ISYS\_HelpMethodDetail.visibility property
+
+方法可见性（`public` / `beta` / `alpha`<!-- -->）
+
+## Signature
+
+```typescript
+visibility?: string;
+```

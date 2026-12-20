@@ -1,1 +1,25 @@
-IyBTa2lsbCDmuIXllq4KCnNraWxsIOWIhuWFqeWxpO+8mmBzaGFyZWQvYCDntabmiYDmnIkgQWdlbnTvvIzop5LoibLnm67pjITlj6rntablsI3mh4nnmoQgQWdlbnTjgILnlLEgYHRvb2xzL3NjcmlwdHMvZ2VuX2FnZW50cy5weWAg5a+r5YWl5ZCEIHByb2ZpbGUg55qEIGBza2lsbHMuZXh0ZXJuYWxfZGlyc2DjgIIKCnwgU2tpbGwgfCDnm67pjIQgfCDniYjmnKwgfCDntaboqrAgfCDnlKjpgJQgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBgYWktZWxlY3Ryb25pY3Mtd29ya2Zsb3dgIHwgYHNraWxscy9zaGFyZWQvYCB8IDAuMS4wIHwgNSDlgIvmraPlvI8gcHJvZmlsZeOAgWFpZS1sb2NhbG1vZGVsLXRlc3QgfCBHMOKAk0c244CB55uu6YyE5oWj5L6L44CB5a2Y5qqU57SA5b6L44CB56aB5q2i5LqL6aCFIHwKfCBgb3BlbnNjYWQtcmVuZGVyYCB8IGBza2lsbHMvbWVjaGFuaWNhbC9gIHwgMC4xLjAgfCDlj6rmnIkgb3JnYXJjaC1jZW/vvIhtZWNoYW5pY2FsLWNhZO+8iSB8IOeUqCBgdG9vbHMvc2NyaXB0cy9zY2FkX3JlbmRlci5weWAg5oqKIGRyYWZ0cy8g55qEIC5zY2FkIOi8uOWHuuaIkOiNieeovyBTVEwgfAp8IGBmcmVlY2FkLWNoZWNrYCB8IGBza2lsbHMvbWVjaGFuaWNhbC9gIHwgMC4xLjAgfCDlj6rmnIkgb3JnYXJjaC1jZW/vvIhtZWNoYW5pY2FsLWNhZO+8iSB8IOeUqCBgdG9vbHMvc2NyaXB0cy9mcmVlY2FkX2NoZWNrLnB5YCDmn6XlsLrlr7jjgIHlubLmtonjgIFTVEwg4oaSIFNURVAgfAp8IGBtZmctY2hlY2tgIHwgYHNraWxscy9tYW51ZmFjdHVyaW5nL2AgfCAwLjEuMCB8IOWPquaciSBvcmdhcmNoLXFh77yIbWFudWZhY3R1cmluZy1xYe+8iSB8IOeUqCBgdG9vbHMvc2NyaXB0cy9tZmdfY2hlY2sucHlgIOaqouafpeijvemAoOWMhem9iuWFqOW6puOAgUJPTS9DUEwg5LiA6Ie05oCn44CBU0hBMjU2IHwKfCBgcGFydC1sb29rdXBgIHwgYHNraWxscy9wYXJ0cy9gIHwgMC4xLjAgfCBvcmdhcmNoLXJk77yIZWxlY3Ryb25pY3MtZGVzaWdu77yJ44CBb3JnYXJjaC1xYe+8iG1hbnVmYWN0dXJpbmctcWHvvIkgfCDnlKggYHRvb2xzL3NjcmlwdHMvcGFydF9sb29rdXAucHlgIOW+niBFYXN5RURBIOWumOaWueWFg+S7tuW6q+afpSBMQ1NDIOaWmeiZn++8iOS4jeWQq+W6q+WtmOWDueagvO+8iSB8CgrkvobmupDvvJrlhajpg6joh6rlu7rvvIznhKHnrKzkuInmlrkgc2tpbGzjgIIKCiMjIEhlcm1lcyDlhaflu7ogc2tpbGwKCi0gb3JnYXJjaCDkv53nlZkgSGVybWVzIOmaqOmZhOeahCBidW5kbGVkIHNraWxsc+OAggotIG9yZ2FyY2gtcmQgLyBwcm9kdWN0IC8gY2VvIC8gcWEg5pyJIGAubm8tYnVuZGxlZC1za2lsbHNg77yM5LiN6LyJ5YWl6Zqo6ZmEIHNraWxs44CCCi0gMjAyNi0xMS0zMCDlsIHlrZjnmoToiIogc2tpbGwg5ZyoIGB+Ly5oZXJtZXMvYmFja3Vwcy9vcmdhcmNoLW1pZ3JhdGlvbi0yMDI2MTEzMF8yMzM2MDkvYXJjaGl2ZWQvPHByb2ZpbGU+L3NraWxscy9g44CCCgojIyDmlrDlop4gc2tpbGwg55qE6KaP5YmHCgotIOesrOS4ieaWuSBza2lsbCDpnIDogIHpl4bmoLjlh4bvvIzoqJjpjITkvobmupDoiIfniYjmnKzlvozmiY3mlL7pgLIgYHNraWxscy9g44CCCi0g6KeS6Imy5bCI5bGsIHNraWxsIOaUviBgc2tpbGxzLzzop5LoibI+L2DvvIzlnKggYGdlbl9hZ2VudHMucHlgIOipsuinkuiJsuWKoCBgc2tpbGxfZGlyc2DvvIzlho3ln7fooYwgYGFwcGx5YOOAggotIOS/ruaUuSBgU0tJTEwubWRgIOW+jOS4jemcgOmHjeWVnyBnYXRld2F577yb5pawIHNlc3Npb24g5pyD6Ieq5YuV6K6A5Yiw44CC5pS5IGBza2lsbF9kaXJzYCDopoHph43mlrAgYGFwcGx5YCDkuKbph43llZ/oqbIgZ2F0ZXdheeOAggo=
+# Skill 清單
+
+skill 分兩層：`shared/` 給所有 Agent，角色目錄只給對應的 Agent。由 `tools/scripts/gen_agents.py` 寫入各 profile 的 `skills.external_dirs`。
+
+| Skill | 目錄 | 版本 | 給誰 | 用途 |
+|---|---|---|---|---|
+| `ai-electronics-workflow` | `skills/shared/` | 0.1.0 | 5 個正式 profile、aie-localmodel-test | G0–G6、目錄慣例、存檔紀律、禁止事項 |
+| `openscad-render` | `skills/mechanical/` | 0.1.0 | 只有 orgarch-ceo（mechanical-cad） | 用 `tools/scripts/scad_render.py` 把 drafts/ 的 .scad 輸出成草稿 STL |
+| `freecad-check` | `skills/mechanical/` | 0.1.0 | 只有 orgarch-ceo（mechanical-cad） | 用 `tools/scripts/freecad_check.py` 查尺寸、干涉、STL → STEP |
+| `mfg-check` | `skills/manufacturing/` | 0.1.0 | 只有 orgarch-qa（manufacturing-qa） | 用 `tools/scripts/mfg_check.py` 檢查製造包齊全度、BOM/CPL 一致性、SHA256 |
+| `part-lookup` | `skills/parts/` | 0.1.0 | orgarch-rd（electronics-design）、orgarch-qa（manufacturing-qa） | 用 `tools/scripts/part_lookup.py` 從 EasyEDA 官方元件庫查 LCSC 料號（不含庫存價格） |
+
+來源：全部自建，無第三方 skill。
+
+## Hermes 內建 skill
+
+- orgarch 保留 Hermes 隨附的 bundled skills。
+- orgarch-rd / product / ceo / qa 有 `.no-bundled-skills`，不載入隨附 skill。
+- 2026-11-30 封存的舊 skill 在 `~/.hermes/backups/orgarch-migration-20261130_233609/archived/<profile>/skills/`。
+
+## 新增 skill 的規則
+
+- 第三方 skill 需老闆核准，記錄來源與版本後才放進 `skills/`。
+- 角色專屬 skill 放 `skills/<角色>/`，在 `gen_agents.py` 該角色加 `skill_dirs`，再執行 `apply`。
+- 修改 `SKILL.md` 後不需重啟 gateway；新 session 會自動讀到。改 `skill_dirs` 要重新 `apply` 並重啟該 gateway。

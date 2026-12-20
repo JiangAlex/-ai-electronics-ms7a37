@@ -1,1 +1,88 @@
-IyBJY29uUHJvcHMgaW50ZXJmYWNlCgrlm77moIfphY3nva7vvJrpgJrov4cgVVJMIOaIliBDU1MgY2xhc3Mg5oyH5a6a5Zu+5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIEljb25Qcm9wcwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaWNvbkNsYXNzP10oLi9JY29uUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBJY29uIENTUyBjbGFzcyBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaWNvblVybD9dKC4vSWNvblByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gSWNvbiBpbWFnZSBVUkwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaWNvbmNsYXNzCgojIEljb25Qcm9wcy5pY29uQ2xhc3MgcHJvcGVydHkKCkljb24gQ1NTIGNsYXNzIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppY29uQ2xhc3M/OiBzdHJpbmc7CmBgYAoKIyMjIGljb251cmwKCiMgSWNvblByb3BzLmljb25VcmwgcHJvcGVydHkKCkljb24gaW1hZ2UgVVJMCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWNvblVybD86IHN0cmluZzsKYGBgCg==
+# IconProps interface
+
+图标配置：通过 URL 或 CSS class 指定图标
+
+## Signature
+
+```typescript
+interface IconProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[iconClass?](./IconProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Icon CSS class name
+
+</td></tr>
+<tr><td>
+
+[iconUrl?](./IconProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Icon image URL
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### iconclass
+
+# IconProps.iconClass property
+
+Icon CSS class name
+
+## Signature
+
+```typescript
+iconClass?: string;
+```
+
+### iconurl
+
+# IconProps.iconUrl property
+
+Icon image URL
+
+## Signature
+
+```typescript
+iconUrl?: string;
+```

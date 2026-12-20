@@ -1,1 +1,28 @@
-IyBFUGFuZWxpemVWZXJzaW9uCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5ou85p2/55qE54mI5pys5a2X5q61CgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGAxLjBgIHwgc3RyaW5nIHwg5ou85p2/54mI5pysIDEuMCB8CnwgYDEuMWAgfCBzdHJpbmcgfCDmi7zmnb/niYjmnKwgMS4xIHwKfCBgMS4xYCB8IHN0cmluZyB8IOaLvOadv+eJiOacrCAxLjHvvIjlvZPliY3pu5jorqTlgLzvvIzkuI4gcHJvMiDlkIzlgLzvvIzkuKTkuKrmiJDlkZjmmK/mnInmhI/kv53nlZnnmoTliKvlkI3vvIkgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcGFuZWxpemUtdmVyc2lvbi5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGFuZWxpemUtdmVyc2lvbi5tZCkKCg==
+# EPanelizeVersion
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+拼板的版本字段
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `1.0` | string | 拼板版本 1.0 |
+| `1.1` | string | 拼板版本 1.1 |
+| `1.1` | string | 拼板版本 1.1（当前默认值，与 pro2 同值，两个成员是有意保留的别名） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-panelize-version.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-panelize-version.md)
+

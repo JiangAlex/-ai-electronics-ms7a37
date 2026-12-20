@@ -1,1 +1,143 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zIGludGVyZmFjZQoK5LuO5bqT5paH5Lu25pS+572u5Zmo5Lu26YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOe8uuecgeS4uiBgMGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3VyY2VdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkZpbGUKCjwvdGQ+PHRkPgoKZWxpYnogLyBlbGliejIg5bqT5paH5Lu2Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZEZyb21MaWJyYXJ5RmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWZqOS7tumUmueCuSBYIOWdkOagh++8iOS4jeaYr+WkluW9ouS4reW/g++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ldKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlmajku7bplJrngrkgWSDlnZDmoIfvvIjkuI3mmK/lpJblvaLkuK3lv4PvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcm90YXRpb24KCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yM57y655yB5Li6IGAwYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBzb3VyY2UKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5zb3VyY2UgcHJvcGVydHkKCmVsaWJ6IC8gZWxpYnoyIOW6k+aWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNvdXJjZTogRmlsZTsKYGBgCgojIyMgeAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLnggcHJvcGVydHkKCuWZqOS7tumUmueCuSBYIOWdkOagh++8iOS4jeaYr+WkluW9ouS4reW/g++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLnkgcHJvcGVydHkKCuWZqOS7tumUmueCuSBZIOWdkOagh++8iOS4jeaYr+WkluW9ouS4reW/g++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk6IG51bWJlcjsKYGBgCg==
+# ISCH\_SourcePrimitiveComponentAddFromLibraryFileOptions interface
+
+从库文件放置器件选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentAddFromLibraryFileOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，缺省为 `0`
+
+</td></tr>
+<tr><td>
+
+[source](./ISCH_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+elibz / elibz2 库文件
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+器件锚点 X 坐标（不是外形中心）
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+器件锚点 Y 坐标（不是外形中心）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### rotation
+
+# ISCH\_SourcePrimitiveComponentAddFromLibraryFileOptions.rotation property
+
+旋转角度，缺省为 `0`
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### source
+
+# ISCH\_SourcePrimitiveComponentAddFromLibraryFileOptions.source property
+
+elibz / elibz2 库文件
+
+## Signature
+
+```typescript
+source: File;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentAddFromLibraryFileOptions.x property
+
+器件锚点 X 坐标（不是外形中心）
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentAddFromLibraryFileOptions.y property
+
+器件锚点 Y 坐标（不是外形中心）
+
+## Signature
+
+```typescript
+y: number;
+```

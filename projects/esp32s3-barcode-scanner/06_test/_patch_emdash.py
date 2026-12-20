@@ -1,1 +1,38 @@
-IiIiUmVtb3ZlIHRoZSBlbS1kYXNoZXMgZnJvbSB0aGUgcGFnZSBjb3B5LgoKVGhlIGdlbWluaS1mcm9udGVuZC1kZXNpZ24gY2hlY2tsaXN0IHNheXMgdGhlIGdlbmVyYXRlZCBjb3B5IG11c3QgY29udGFpbgp6ZXJvIGVtLWRhc2hlcyBvciBzcGFjZWQgZW4tZGFzaGVzLiBUaGVzZSB3ZXJlIGluIHRoZSBub3RpY2Ugc3RyaW5ncyB0aGF0CnRoZSBzZXJ2ZXIgYnVpbGRzIGFuZCBpbiB0aGUgQWdlbnQgZGV0YWlsIHJvd3MuCgpUaGUgZXhpc3Rpbmcgd29yZGluZyBpcyBrZXB0LCBvbmx5IHRoZSBwdW5jdHVhdGlvbiBjaGFuZ2VzOiBhbiBlbS1kYXNoCmJlY29tZXMgYSBjb21tYSAob3IgYSBjb2xvbiB3aGVyZSBpdCBpbnRyb2R1Y2VkIGEgY29tbWFuZCkuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClAgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC93ZWJfZ3VpX21zN2EzNy5weSIpCnNyYyA9IFAucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgpSRVBMID0gWwogICAgKCIiImYi6Z+M6auU54eS6YyE55Sz6KuL77yIe3JlZGFjdCh4LmdldCgnZW52JywgJycpKX3vvInnrYnkvaDmibnlh4Yg4oCUIOWcqCB7eC5nZXQoJ2hvc3QnLCAnJyl9IFwiIiIiLAogICAgICIiImYi6Z+M6auU54eS6YyE55Sz6KuL77yIe3JlZGFjdCh4LmdldCgnZW52JywgJycpKX3vvInnrYnkvaDmibnlh4bvvIzoq4vlnKgge3guZ2V0KCdob3N0JywgJycpfSBcIiIiIiksCiAgICAoIiIiZiJ7bGVuKHguZ2V0KCdxdWVzdGlvbnMnLCBbXSkpfSDpoYznrYnkvaDlm57nrZQg4oCUIOWcqCB7eC5nZXQoJ2hvc3QnLCAnJyl9IOWft+ihjCByZWxheV9xdWV1ZS5weSBhbnN3ZXLvvIzmiJbnp4HoqIogUE0gL3EgYW5zd2VyIiwiIiIsCiAgICAgIiIiZiJ7bGVuKHguZ2V0KCdxdWVzdGlvbnMnLCBbXSkpfSDpoYznrYnkvaDlm57nrZTvvIzoq4vlnKgge3guZ2V0KCdob3N0JywgJycpfSDln7fooYwgcmVsYXlfcXVldWUucHkgYW5zd2Vy77yM5oiW56eB6KiKIFBNIC9xIGFuc3dlciIsIiIiKSwKICAgICgiIiJmIuS9h+WIlyB7cVsnbmFtZSddfe+8mnt3aHl9IOKAlCDlnKgge3FbJ2hvc3QnXX0g5Z+36KGMIHJlbGF5X3F1ZXVlLnB5IGdhdGVcIiIiIiwKICAgICAiIiJmIuS9h+WIlyB7cVsnbmFtZSddfe+8mnt3aHl977yM6KuL5ZyoIHtxWydob3N0J119IOWft+ihjCByZWxheV9xdWV1ZS5weSBnYXRlXCIiIiIpLAogICAgKCIiImNvbnN0IGNhbGxzPXMudG9vbF9jYWxscyE9bnVsbD9g57Sv6KiIICR7cy50b29sX2NhbGxzfSR7eC5tYXhfdHVybnM/YOOAgOavj+i8quS4iumZkCAke3gubWF4X3R1cm5zfWA6IiJ9YDoi4oCUIjsiIiIsCiAgICAgIiIiY29uc3QgY2FsbHM9cy50b29sX2NhbGxzIT1udWxsP2DntK/oqIggJHtzLnRvb2xfY2FsbHN9JHt4Lm1heF90dXJucz9g44CA5q+P6Lyq5LiK6ZmQICR7eC5tYXhfdHVybnN9YDoiIn1gOiLnhKEiOyIiIiksCiAgICAoIiIiY29uc3QgbGFzdD1zLmxhc3RfdG9vbD9gJHtlc2Mocy5sYXN0X3Rvb2wpfSA8c3BhbiBjbGFzcz0ic21hbGwiPiR7dG0ocy5sYXN0X3Rvb2xfYXQpfTwvc3Bhbj5gOiLigJQiOyIiIiwKICAgICAiIiJjb25zdCBsYXN0PXMubGFzdF90b29sP2Ake2VzYyhzLmxhc3RfdG9vbCl9IDxzcGFuIGNsYXNzPSJzbWFsbCI+JHt0bShzLmxhc3RfdG9vbF9hdCl9PC9zcGFuPmA6IueEoSI7IiIiKSwKICAgICgiIiI8ZHQ+55uu5YmN5Lu75YuZPC9kdD48ZGQ+JHtlc2ModGFzayl8fCLigJQifSR7cy5zb3VyY2V8fHMuYWN0aXZpdHk/YCA8c3BhbiBjbGFzcz0ic21hbGwiPiR7ZXNjKHMuc291cmNlfHwiIil9ICR7ZXNjKHMuYWN0aXZpdHl8fCIiKX08L3NwYW4+YDoiIn08L2RkPiIiIiwKICAgICAiIiI8ZHQ+55uu5YmN5Lu75YuZPC9kdD48ZGQ+JHtlc2ModGFzayl8fCLnhKEifSR7cy5zb3VyY2V8fHMuYWN0aXZpdHk/YCA8c3BhbiBjbGFzcz0ic21hbGwiPiR7ZXNjKHMuc291cmNlfHwiIil9ICR7ZXNjKHMuYWN0aXZpdHl8fCIiKX08L3NwYW4+YDoiIn08L2RkPiIiIiksCl0KZm9yIG9sZCwgbmV3IGluIFJFUEw6CiAgICBuID0gc3JjLmNvdW50KG9sZCkKICAgIGFzc2VydCBuID09IDEsIGYiYW5jaG9yIGNvdW50PXtufSBmb3Ige29sZFs6NDRdfSIKICAgIHNyYyA9IHNyYy5yZXBsYWNlKG9sZCwgbmV3KQogICAgcHJpbnQoZiJvazoge29sZFs6NTJdfSIpCgpjb21waWxlKHNyYywgc3RyKFApLCAiZXhlYyIpCnByaW50KCJTWU5UQVggT0siKQpQLndyaXRlX3RleHQoc3JjLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgid3JpdHRlbiIsIGxlbihzcmMpKQo=
+"""Remove the em-dashes from the page copy.
+
+The gemini-frontend-design checklist says the generated copy must contain
+zero em-dashes or spaced en-dashes. These were in the notice strings that
+the server builds and in the Agent detail rows.
+
+The existing wording is kept, only the punctuation changes: an em-dash
+becomes a comma (or a colon where it introduced a command).
+"""
+from pathlib import Path
+
+P = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+src = P.read_text(encoding="utf-8")
+
+REPL = [
+    ("""f"韌體燒錄申請（{redact(x.get('env', ''))}）等你批准 — 在 {x.get('host', '')} \"""",
+     """f"韌體燒錄申請（{redact(x.get('env', ''))}）等你批准，請在 {x.get('host', '')} \""""),
+    ("""f"{len(x.get('questions', []))} 題等你回答 — 在 {x.get('host', '')} 執行 relay_queue.py answer，或私訊 PM /q answer",""",
+     """f"{len(x.get('questions', []))} 題等你回答，請在 {x.get('host', '')} 執行 relay_queue.py answer，或私訊 PM /q answer","""),
+    ("""f"佇列 {q['name']}：{why} — 在 {q['host']} 執行 relay_queue.py gate\"""",
+     """f"佇列 {q['name']}：{why}，請在 {q['host']} 執行 relay_queue.py gate\""""),
+    ("""const calls=s.tool_calls!=null?`累計 ${s.tool_calls}${x.max_turns?`　每輪上限 ${x.max_turns}`:""}`:"—";""",
+     """const calls=s.tool_calls!=null?`累計 ${s.tool_calls}${x.max_turns?`　每輪上限 ${x.max_turns}`:""}`:"無";"""),
+    ("""const last=s.last_tool?`${esc(s.last_tool)} <span class="small">${tm(s.last_tool_at)}</span>`:"—";""",
+     """const last=s.last_tool?`${esc(s.last_tool)} <span class="small">${tm(s.last_tool_at)}</span>`:"無";"""),
+    ("""<dt>目前任務</dt><dd>${esc(task)||"—"}${s.source||s.activity?` <span class="small">${esc(s.source||"")} ${esc(s.activity||"")}</span>`:""}</dd>""",
+     """<dt>目前任務</dt><dd>${esc(task)||"無"}${s.source||s.activity?` <span class="small">${esc(s.source||"")} ${esc(s.activity||"")}</span>`:""}</dd>"""),
+]
+for old, new in REPL:
+    n = src.count(old)
+    assert n == 1, f"anchor count={n} for {old[:44]}"
+    src = src.replace(old, new)
+    print(f"ok: {old[:52]}")
+
+compile(src, str(P), "exec")
+print("SYNTAX OK")
+P.write_text(src, encoding="utf-8")
+print("written", len(src))

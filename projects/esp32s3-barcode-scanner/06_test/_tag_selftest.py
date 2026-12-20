@@ -1,1 +1,34 @@
-IiIiUmVidWlsZCB0aGUgc3VtbWFyaWVzIG9mIHRoZSB0aHJlZSBndWFyZCBzZWxmLXRlc3QgcmVxdWVzdHMuCgpUaGUgZmlyc3QgcnVuIG9mIHRoZSB0YWdnaW5nIHNjcmlwdCB0cnVuY2F0ZWQgdGhlbSAodGhlIHNwbGl0IG9uICLvvJoiIGxlZnQKbm90aGluZyBiZWhpbmQpLiBSZWJ1aWxkIGZyb20gdGhlIGJhdG9uIHByb21wdCwgd2hpY2ggaXMgdGhlIHNvdXJjZSBvZgp0cnV0aCwgYW5kIG1hcmsgdGhlbSBhcyBzZWxmLXRlc3RzLgoiIiIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpRRElSID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L2xvZ3MvcXVldWUvcmVxdWVzdHMiKQpQUkVGSVggPSAi6Ziy6K236Ieq5oiR5ris6Kmm77yI5LiN5piv5b6F5YGa55qE5bel5L2c77yJ77yaIgoKZm9yIHJpZCBpbiAoIm1zN2EzNy1ndWFyZHRlc3QtMSIsICJtczdhMzctZ3VhcmR0ZXN0LTIiLCAibXM3YTM3LWd1YXJkdGVzdC0zIik6CiAgICBwID0gUURJUiAvIGYie3JpZH0uanNvbiIKICAgIHJhdyA9IGpzb24ubG9hZHMocC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICBib2R5ID0gIiIKICAgIGZvciBiIGluIHJhdy5nZXQoImJhdG9ucyIsIFtdKSBvciBbXToKICAgICAgICBwciA9IChiLmdldCgicHJvbXB0Iikgb3IgIiIpLnN0cmlwKCkKICAgICAgICBpZiBwcjoKICAgICAgICAgICAgYm9keSA9IHByCiAgICAgICAgICAgIGJyZWFrCiAgICBpZiBub3QgYm9keToKICAgICAgICAjIHN0YWdlLXN0eWxlIHJlcXVlc3Q6IHVzZSB0aGUgc3RhZ2UgcHJvbXB0CiAgICAgICAgZm9yIHMgaW4gcmF3LmdldCgic3RhZ2VzIiwgW10pIG9yIFtdOgogICAgICAgICAgICBwciA9IChzLmdldCgid29ya19wcm9tcHQiKSBvciBzLmdldCgiYXNzaWduX3Byb21wdCIpIG9yICIiKS5zdHJpcCgpCiAgICAgICAgICAgIGlmIHByOgogICAgICAgICAgICAgICAgYm9keSA9IHByCiAgICAgICAgICAgICAgICBicmVhawogICAgaWYgbm90IGJvZHk6CiAgICAgICAgYm9keSA9IHJhdy5nZXQoInN1bW1hcnkiKSBvciByaWQKICAgIHJhd1sic3VtbWFyeSJdID0gUFJFRklYICsgYm9keQogICAgcmF3WyJzZWxmdGVzdCJdID0gVHJ1ZQogICAgcC53cml0ZV90ZXh0KGpzb24uZHVtcHMocmF3LCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBwcmludChyaWQsICItPiIsIHJhd1sic3VtbWFyeSJdWzoxMDBdKQo=
+"""Rebuild the summaries of the three guard self-test requests.
+
+The first run of the tagging script truncated them (the split on "：" left
+nothing behind). Rebuild from the baton prompt, which is the source of
+truth, and mark them as self-tests.
+"""
+import json
+from pathlib import Path
+
+QDIR = Path("/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests")
+PREFIX = "防護自我測試（不是待做的工作）："
+
+for rid in ("ms7a37-guardtest-1", "ms7a37-guardtest-2", "ms7a37-guardtest-3"):
+    p = QDIR / f"{rid}.json"
+    raw = json.loads(p.read_text(encoding="utf-8"))
+    body = ""
+    for b in raw.get("batons", []) or []:
+        pr = (b.get("prompt") or "").strip()
+        if pr:
+            body = pr
+            break
+    if not body:
+        # stage-style request: use the stage prompt
+        for s in raw.get("stages", []) or []:
+            pr = (s.get("work_prompt") or s.get("assign_prompt") or "").strip()
+            if pr:
+                body = pr
+                break
+    if not body:
+        body = raw.get("summary") or rid
+    raw["summary"] = PREFIX + body
+    raw["selftest"] = True
+    p.write_text(json.dumps(raw, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(rid, "->", raw["summary"][:100])

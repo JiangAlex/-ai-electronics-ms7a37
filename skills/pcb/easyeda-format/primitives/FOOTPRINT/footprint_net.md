@@ -1,1 +1,47 @@
-IyBURm9vdHByaW50TmV0V2lyZQoKPiDov5Tlm54gW0ZPT1RQUklOVCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCgojIyDlrprkuYkKCuWwgeijheWbvuWFg+e9kee7nOaYoOWwhO+8jGNvbXBvbmVudCArIHByaW1pdGl2ZSDkvZzkuLrllK/kuIAga2V5CgoqKuS4jeaYr+eUu+W4g+S4iueahOWbvuWFgyoq77yM6ICM5piv5LiA5byg44CMKirlhYPku7blrp7kvovnmoTlsIHoo4XlhoXlm77lhYMg4oaUIOe9kee7nCoq44CN55qE5pig5bCE6KGo77yMCuS4gOihjOS4gOadoe+8iGB0eXBlOiJGT09UUFJJTlRfTkVUImDvvInjgIIKCumUruaYryBgY29tcG9uZW50SWRg77yI5YWD5Lu26KGMIGlk77yJKyBgcHJpbWl0aXZlSWRg77yI5Zu+5YWD5Zyo5bCB6KOF5YaF55qEKirlsYDpg6gqKiBpZO+8ieKAlOKAlArkuKTogIXmi7zotbfmnaXmiY3mmK/or6Xlm77lhYPnmoTlrozmlbQgaWTvvIjmi7zmjqXnuqblrprkuI4gW1RQYWROZXRXaXJlXSguL3BhZF9uZXQubWQpIOeahCBgcGFkSWRgIOebuOWQjO+8ieOAggoK5LiOIFtUUGFkTmV0V2lyZV0oLi9wYWRfbmV0Lm1kKSDlkIzkuLrnvZHnu5zmmKDlsITooajjgIHlj6rmmK/lr7nosaHkuI3lkIzvvJpQQURfTkVUIOS7pSoq54SK55uYKirkuLrlr7nosaHvvIwK5pys57G75Z6L5LulKirlsIHoo4XlhoXlm77lhYMqKuS4uuWvueixoeOAggoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKumUruW8jyBpZCoqIOKAlOKAlCDnm5jkuIrmmK/mlbDnu4TkuLIKYFsiRk9PVFBSSU5UX05FVCIsIOWFg+S7tiBpZCwg5bCB6KOF5YaF5bGA6YOoIGlkXWDvvIzkuInmrrXlkITmnInlkKvkuYnvvIjop4EgW1RLZXllZEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnvvInvvJoKKirnrKwgMSDmrrUqKiBgIkZPT1RQUklOVF9ORVQiYCDmmK/lm7rlrprliY3nvIDvvJsqKuesrCAy44CBMyDmrrUqKuWIhuWIq+aYryBgY29tcG9uZW50SWRgIOS4jiBgcHJpbWl0aXZlSWRg44CCCuKaoO+4jyAqKui/meS4pOauteWPquWtmOWcqOS6jiBpZCDph4zvvIzovb3ojbfph4zkuI3kvJrlho3lhpnkuIDpgY0qKiDigJTigJQg5YaZ55uY5pe25YWI5oqK5a6D5Lus57yW6L+bIGlk44CB5YaN5LuO6L296I236YeM5Yig5o6J77yMCuivu+ebmOaXtueUseino+eggeerr+S7jiBpZCDlm57loavjgIIqKuWIq+aMieOAjDE2IOS9jSBoZXjjgI3ljrvorqTlroPnmoQgaWTvvIzlroPmmK/kuKogSlNPTiDmlbDnu4TkuLIqKuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG5ldCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOe9kee7nOWQjeensCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1mb290cHJpbnQtbmV0LXdpcmUuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuZXRgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3QtZm9vdHByaW50LW5ldC13aXJlLm1kKQoK
+# TFootprintNetWire
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+封装图元网络映射，component + primitive 作为唯一 key
+
+**不是画布上的图元**，而是一张「**元件实例的封装内图元 ↔ 网络**」的映射表，
+一行一条（`type:"FOOTPRINT_NET"`）。
+
+键是 `componentId`（元件行 id）+ `primitiveId`（图元在封装内的**局部** id）——
+两者拼起来才是该图元的完整 id（拼接约定与 [TPadNetWire](./pad_net.md) 的 `padId` 相同）。
+
+与 [TPadNetWire](./pad_net.md) 同为网络映射表、只是对象不同：PAD_NET 以**焊盘**为对象，
+本类型以**封装内图元**为对象。
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串
+`["FOOTPRINT_NET", 元件 id, 封装内局部 id]`，三段各有含义（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：
+**第 1 段** `"FOOTPRINT_NET"` 是固定前缀；**第 2、3 段**分别是 `componentId` 与 `primitiveId`。
+⚠️ **这两段只存在于 id 里，载荷里不会再写一遍** —— 写盘时先把它们编进 id、再从载荷里删掉，
+读盘时由解码端从 id 回填。**别按「16 位 hex」去认它的 id，它是个 JSON 数组串**。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| net | `string` | ✓ | - | 网络名称 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-footprint-net-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `net`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-footprint-net-wire.md)
+

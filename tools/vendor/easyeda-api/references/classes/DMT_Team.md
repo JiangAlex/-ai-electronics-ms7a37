@@ -1,1 +1,176 @@
-IyBETVRcX1RlYW0gY2xhc3MKCkRvY3VtZW50IHRyZWUgLyBUZWFtIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgRE1UX1RlYW0KYGBgCgojIyBSZW1hcmtzCgrmnKznsbvmjqXlj6Pku4XlnKggXCpcKuWcqOe6v+aooeW8j1wqXCog5LiL5Y+v55So77yM5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/546v5aKD5LiL6LCD55So5bCG5aSx6LSlCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0QWxsSW52b2x2ZWRUZWFtSW5mbygpXSguL0RNVF9UZWFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgZGV0YWlsZWQgcHJvcGVydGllcyBvZiBhbGwgaW52b2x2ZWQgdGVhbXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxUZWFtc0luZm8oKV0oLi9ETVRfVGVhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIGRldGFpbGVkIHByb3BlcnRpZXMgb2YgYWxsIGRpcmVjdCB0ZWFtcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEN1cnJlbnRUZWFtSW5mbygpXSguL0RNVF9UZWFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgZGV0YWlsZWQgcHJvcGVydGllcyBvZiB0aGUgY3VycmVudCB0ZWFtCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRhbGxpbnZvbHZlZHRlYW1pbmZvCgojIERNVFxfVGVhbS5nZXRBbGxJbnZvbHZlZFRlYW1JbmZvKCkgbWV0aG9kCgpHZXQgdGhlIGRldGFpbGVkIHByb3BlcnRpZXMgb2YgYWxsIGludm9sdmVkIHRlYW1zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0QWxsSW52b2x2ZWRUZWFtSW5mbygpOiBQcm9taXNlPEFycmF5PElETVRfVGVhbUl0ZW0+PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJRE1UXF9UZWFtSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1RlYW1JdGVtLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkRldGFpbGVkIHByb3BlcnRpZXMgb2YgYWxsIGludm9sdmVkIHRlYW1zCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWwneivleiOt+WPluaJgOacieWPguS4jueahOWboumYn++8iOW9k+WJjeeJiOacrOS8muinpuWPkeWGhemDqOe8uumZt++8iQpsZXQgdGVhbXM7CnRyeSB7Cgl0ZWFtcyA9IGF3YWl0IGVkYS5kbXRfVGVhbS5nZXRBbGxJbnZvbHZlZFRlYW1JbmZvKCk7Cn0KY2F0Y2ggKGUpIHsKCWNvbnNvbGUubG9nKCfor7TmmI7vvJrlvZPliY3niYjmnKzop6blj5HlhoXpg6jnvLrpmbfvvIzmlLnnlKggZ2V0QWxsVGVhbXNJbmZvIOabv+S7o++8micsIGUubWVzc2FnZSk7CgoJLy8gMi4g5pu/5Luj5pa55qGI77ya6I635Y+W5omA5pyJ55u05o6l5Zui6ZifCgl0ZWFtcyA9IGF3YWl0IGVkYS5kbXRfVGVhbS5nZXRBbGxUZWFtc0luZm8oKTsKfQoKLy8gMy4g6L6T5Ye65Zui6Zif5pWw6YeP5LiO5q+P5Liq5Zui6Zif55qE5bGe5oCnCmNvbnNvbGUubG9nKCflm6LpmJ/mlbDph4/vvJonLCB0ZWFtcy5sZW5ndGgpOwp0ZWFtcy5mb3JFYWNoKCh0ZWFtLCBpKSA9PiB7Cgljb25zb2xlLmxvZyhg5Zui6ZifJHtpICsgMX3vvJpgLCB0ZWFtLm5hbWUsICd1dWlkOicsIHRlYW0udXVpZCk7Cn0pOwpgYGAKCiMjIyBnZXRhbGx0ZWFtc2luZm8KCiMgRE1UXF9UZWFtLmdldEFsbFRlYW1zSW5mbygpIG1ldGhvZAoKR2V0IHRoZSBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIGFsbCBkaXJlY3QgdGVhbXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRBbGxUZWFtc0luZm8oKTogUHJvbWlzZTxBcnJheTxJRE1UX1RlYW1JdGVtPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSURNVFxfVGVhbUl0ZW1dKC4uL2ludGVyZmFjZXMvSURNVF9UZWFtSXRlbS5tZCk8IS0tIC0tPiZndDsmZ3Q7CgpEZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIGFsbCB0ZWFtcwoKIyMgUmVtYXJrcwoKQSBwZXJzb25hbCBzcGFjZSBpcyBlc3NlbnRpYWxseSBhIHRlYW0gbmFtZWQgXCpcKlBlcnNvbmFsXCpcKgoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bmiYDmnInnm7TmjqXlm6LpmJ8KY29uc3QgdGVhbXMgPSBhd2FpdCBlZGEuZG10X1RlYW0uZ2V0QWxsVGVhbXNJbmZvKCk7CgovLyAyLiDovpPlh7rlm6LpmJ/mlbDph4/kuI7mr4/kuKrlm6LpmJ/nmoTlsZ7mgKfvvIhuYW1lL3V1aWQvaWRlbnRpdHkvaXRlbVR5cGXvvIkKY29uc29sZS5sb2coJ+WboumYn+aVsOmHj++8micsIHRlYW1zLmxlbmd0aCk7CnRlYW1zLmZvckVhY2goKHRlYW0sIGkpID0+IHsKCWNvbnNvbGUubG9nKGDlm6LpmJ8ke2kgKyAxfe+8mmAsIHRlYW0ubmFtZSwgJ3V1aWQ6JywgdGVhbS51dWlkLCAn6Lqr5Lu9IElE77yaJywgdGVhbS5pZGVudGl0eSk7Cn0pOwpgYGAKCiMjIyBnZXRjdXJyZW50dGVhbWluZm8KCiMgRE1UXF9UZWFtLmdldEN1cnJlbnRUZWFtSW5mbygpIG1ldGhvZAoKR2V0IHRoZSBkZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIHRoZSBjdXJyZW50IHRlYW0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRDdXJyZW50VGVhbUluZm8oKTogUHJvbWlzZTxJRE1UX1RlYW1JdGVtIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJRE1UXF9UZWFtSXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1RlYW1JdGVtLm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgpEZXRhaWxlZCBwcm9wZXJ0aWVzIG9mIHRoZSB0ZWFtLiBJZiBpdCBpcyBgdW5kZWZpbmVkYDwhLS0gLS0+LCB0aGUgcmV0cmlldmFsIGZhaWxlZAoKIyMgUmVtYXJrcwoKSXQgd2lsbCBnZXQgdGhlIGRldGFpbGVkIHByb3BlcnRpZXMgb2YgdGhlIHRlYW0gdGhhdCB0aGUgcHJvamVjdCBiZWxvbmdzIHRvLCBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnRseSBvcGVuIHNjaGVtYXRpYywgUENCLCBvciBwYW5lbCB0aGF0IGhhcyB0aGUgbGFzdCBpbnB1dCBmb2N1cwoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5blvZPliY3lm6LpmJ/lsZ7mgKcKY29uc3QgdGVhbSA9IGF3YWl0IGVkYS5kbXRfVGVhbS5nZXRDdXJyZW50VGVhbUluZm8oKTsKCi8vIDIuIOi+k+WHuuW9k+WJjeWboumYn+WxnuaAp++8iHV1aWQg5bi455So5L2c5ZCO57utIERNVF9Gb2xkZXIvUHJvamVjdCBBUEkg55qEIHRlYW1VdWlkIOWPguaVsO+8iQpjb25zb2xlLmxvZygn5b2T5YmN5Zui6Zif5ZCN56ew77yaJywgdGVhbT8ubmFtZSk7CmNvbnNvbGUubG9nKCflvZPliY3lm6LpmJ8gdXVpZO+8micsIHRlYW0/LnV1aWQpOwpjb25zb2xlLmxvZygn5b2T5YmN5Zui6Zif6Lqr5Lu9IElE77yaJywgdGVhbT8uaWRlbnRpdHkpOwpgYGAK
+# DMT\_Team class
+
+Document tree / Team class
+
+## Signature
+
+```typescript
+class DMT_Team
+```
+
+## Remarks
+
+本类接口仅在 \*\*在线模式\*\* 下可用，客户端半离线 / 全离线环境下调用将失败
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getAllInvolvedTeamInfo()](./DMT_Team.md)
+
+</td><td>
+
+</td><td>
+
+Get the detailed properties of all involved teams
+
+</td></tr>
+<tr><td>
+
+[getAllTeamsInfo()](./DMT_Team.md)
+
+</td><td>
+
+</td><td>
+
+Get the detailed properties of all direct teams
+
+</td></tr>
+<tr><td>
+
+[getCurrentTeamInfo()](./DMT_Team.md)
+
+</td><td>
+
+</td><td>
+
+Get the detailed properties of the current team
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getallinvolvedteaminfo
+
+# DMT\_Team.getAllInvolvedTeamInfo() method
+
+Get the detailed properties of all involved teams
+
+## Signature
+
+```typescript
+function getAllInvolvedTeamInfo(): Promise<Array<IDMT_TeamItem>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IDMT\_TeamItem](../interfaces/IDMT_TeamItem.md)<!-- -->&gt;&gt;
+
+Detailed properties of all involved teams
+
+## Example
+
+```javascript
+// 1. 尝试获取所有参与的团队（当前版本会触发内部缺陷）
+let teams;
+try {
+	teams = await eda.dmt_Team.getAllInvolvedTeamInfo();
+}
+catch (e) {
+	console.log('说明：当前版本触发内部缺陷，改用 getAllTeamsInfo 替代：', e.message);
+
+	// 2. 替代方案：获取所有直接团队
+	teams = await eda.dmt_Team.getAllTeamsInfo();
+}
+
+// 3. 输出团队数量与每个团队的属性
+console.log('团队数量：', teams.length);
+teams.forEach((team, i) => {
+	console.log(`团队${i + 1}：`, team.name, 'uuid:', team.uuid);
+});
+```
+
+### getallteamsinfo
+
+# DMT\_Team.getAllTeamsInfo() method
+
+Get the detailed properties of all direct teams
+
+## Signature
+
+```typescript
+function getAllTeamsInfo(): Promise<Array<IDMT_TeamItem>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IDMT\_TeamItem](../interfaces/IDMT_TeamItem.md)<!-- -->&gt;&gt;
+
+Detailed properties of all teams
+
+## Remarks
+
+A personal space is essentially a team named \*\*Personal\*\*
+
+## Example
+
+```javascript
+// 1. 获取所有直接团队
+const teams = await eda.dmt_Team.getAllTeamsInfo();
+
+// 2. 输出团队数量与每个团队的属性（name/uuid/identity/itemType）
+console.log('团队数量：', teams.length);
+teams.forEach((team, i) => {
+	console.log(`团队${i + 1}：`, team.name, 'uuid:', team.uuid, '身份 ID：', team.identity);
+});
+```
+
+### getcurrentteaminfo
+
+# DMT\_Team.getCurrentTeamInfo() method
+
+Get the detailed properties of the current team
+
+## Signature
+
+```typescript
+function getCurrentTeamInfo(): Promise<IDMT_TeamItem | undefined>;
+```
+
+## Returns
+
+Promise&lt;[IDMT\_TeamItem](../interfaces/IDMT_TeamItem.md) \| undefined&gt;
+
+Detailed properties of the team. If it is `undefined`<!-- -->, the retrieval failed
+
+## Remarks
+
+It will get the detailed properties of the team that the project belongs to, associated with the currently open schematic, PCB, or panel that has the last input focus
+
+## Example
+
+```javascript
+// 1. 获取当前团队属性
+const team = await eda.dmt_Team.getCurrentTeamInfo();
+
+// 2. 输出当前团队属性（uuid 常用作后续 DMT_Folder/Project API 的 teamUuid 参数）
+console.log('当前团队名称：', team?.name);
+console.log('当前团队 uuid：', team?.uuid);
+console.log('当前团队身份 ID：', team?.identity);
+```

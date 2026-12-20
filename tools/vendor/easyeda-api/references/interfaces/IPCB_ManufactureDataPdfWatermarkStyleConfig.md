@@ -1,1 +1,223 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZyBpbnRlcmZhY2UKClBERiDmsLTljbDmoLflvI/phY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29sb3JdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6aKc6Imy77yIUkdCIEhFWCDmoLzlvI/vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZW5zZW5lc3NdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonU2luZ2xlJyBcfCAnU3BhcnNlJyBcfCAnU3RkJyBcfCAnRGVuc2UnCgo8L3RkPjx0ZD4KCueWj+Wvhueoi+W6pu+8jOWPluWAvCBgJ1NpbmdsZSdgPCEtLSAtLT7jgIFgJ1NwYXJzZSdgPCEtLSAtLT7jgIFgJ1N0ZCdgPCEtLSAtLT7jgIFgJ0RlbnNlJ2AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb250XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrU3R5bGVDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWtl+S9k+WQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZvbnRTaXplXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrU3R5bGVDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya0ZvbnRTaXplXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFNpemUubWQpCgo8L3RkPjx0ZD4KCuWtl+WPt++8iGBJUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya0ZvbnRTaXplYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2xvcGVdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgowIFx8IDQ1IFx8IDkwCgo8L3RkPjx0ZD4KCuWAvuaWnOinkuW6pu+8jOWPluWAvCBgMGA8IS0tIC0tPuOAgWA0NWA8IS0tIC0tPuOAgWA5MGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHlsZV0oLi9JUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya1N0eWxlQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGVdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGUubWQpCgo8L3RkPjx0ZD4KCuWtl+S9k+agt+W8j++8iGBJUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya0ZvbnRTdHlsZWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RyYW5zcGFyZW5jeV0oLi9JUENCX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya1N0eWxlQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidPcGFxdWUnIFx8ICc3NSUnIFx8ICc1MCUnIFx8ICcyNSUnCgo8L3RkPjx0ZD4KCumAj+aYjuW6pu+8jOWPluWAvCBgJ09wYXF1ZSdgPCEtLSAtLT7jgIFgJzc1JSdgPCEtLSAtLT7jgIFgJzUwJSdgPCEtLSAtLT7jgIFgJzI1JSdgCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbG9yCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya1N0eWxlQ29uZmlnLmNvbG9yIHByb3BlcnR5CgrpopzoibLvvIhSR0IgSEVYIOagvOW8j++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbG9yOiBzdHJpbmc7CmBgYAoKIyMjIGRlbnNlbmVzcwoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5kZW5zZW5lc3MgcHJvcGVydHkKCueWj+Wvhueoi+W6pu+8jOWPluWAvCBgJ1NpbmdsZSdgPCEtLSAtLT7jgIFgJ1NwYXJzZSdgPCEtLSAtLT7jgIFgJ1N0ZCdgPCEtLSAtLT7jgIFgJ0RlbnNlJ2AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZW5zZW5lc3M6ICdTaW5nbGUnIHwgJ1NwYXJzZScgfCAnU3RkJyB8ICdEZW5zZSc7CmBgYAoKIyMjIGZvbnQKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrU3R5bGVDb25maWcuZm9udCBwcm9wZXJ0eQoK5a2X5L2T5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9udDogc3RyaW5nOwpgYGAKCiMjIyBmb250c2l6ZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy5mb250U2l6ZSBwcm9wZXJ0eQoK5a2X5Y+377yIYElQQ0JfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrRm9udFNpemVgPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb250U2l6ZTogSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U2l6ZTsKYGBgCgojIyMgc2xvcGUKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhUGRmV2F0ZXJtYXJrU3R5bGVDb25maWcuc2xvcGUgcHJvcGVydHkKCuWAvuaWnOinkuW6pu+8jOWPluWAvCBgMGA8IS0tIC0tPuOAgWA0NWA8IS0tIC0tPuOAgWA5MGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzbG9wZTogMCB8IDQ1IHwgOTA7CmBgYAoKIyMjIHN0eWxlCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YVBkZldhdGVybWFya1N0eWxlQ29uZmlnLnN0eWxlIHByb3BlcnR5CgrlrZfkvZPmoLflvI/vvIhgSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGVgPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdHlsZTogSVBDQl9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtGb250U3R5bGU7CmBgYAoKIyMjIHRyYW5zcGFyZW5jeQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFQZGZXYXRlcm1hcmtTdHlsZUNvbmZpZy50cmFuc3BhcmVuY3kgcHJvcGVydHkKCumAj+aYjuW6pu+8jOWPluWAvCBgJ09wYXF1ZSdgPCEtLSAtLT7jgIFgJzc1JSdgPCEtLSAtLT7jgIFgJzUwJSdgPCEtLSAtLT7jgIFgJzI1JSdgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhbnNwYXJlbmN5OiAnT3BhcXVlJyB8ICc3NSUnIHwgJzUwJScgfCAnMjUlJzsKYGBgCg==
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig interface
+
+PDF 水印样式配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataPdfWatermarkStyleConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+颜色（RGB HEX 格式）
+
+</td></tr>
+<tr><td>
+
+[denseness](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+'Single' \| 'Sparse' \| 'Std' \| 'Dense'
+
+</td><td>
+
+疏密程度，取值 `'Single'`<!-- -->、`'Sparse'`<!-- -->、`'Std'`<!-- -->、`'Dense'`
+
+</td></tr>
+<tr><td>
+
+[font](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+字体名称
+
+</td></tr>
+<tr><td>
+
+[fontSize](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_ManufactureDataPdfWatermarkFontSize](./IPCB_ManufactureDataPdfWatermarkFontSize.md)
+
+</td><td>
+
+字号（`IPCB_ManufactureDataPdfWatermarkFontSize`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[slope](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+0 \| 45 \| 90
+
+</td><td>
+
+倾斜角度，取值 `0`<!-- -->、`45`<!-- -->、`90`
+
+</td></tr>
+<tr><td>
+
+[style](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_ManufactureDataPdfWatermarkFontStyle](./IPCB_ManufactureDataPdfWatermarkFontStyle.md)
+
+</td><td>
+
+字体样式（`IPCB_ManufactureDataPdfWatermarkFontStyle`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[transparency](./IPCB_ManufactureDataPdfWatermarkStyleConfig.md)
+
+</td><td>
+
+</td><td>
+
+'Opaque' \| '75%' \| '50%' \| '25%'
+
+</td><td>
+
+透明度，取值 `'Opaque'`<!-- -->、`'75%'`<!-- -->、`'50%'`<!-- -->、`'25%'`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.color property
+
+颜色（RGB HEX 格式）
+
+## Signature
+
+```typescript
+color: string;
+```
+
+### denseness
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.denseness property
+
+疏密程度，取值 `'Single'`<!-- -->、`'Sparse'`<!-- -->、`'Std'`<!-- -->、`'Dense'`
+
+## Signature
+
+```typescript
+denseness: 'Single' | 'Sparse' | 'Std' | 'Dense';
+```
+
+### font
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.font property
+
+字体名称
+
+## Signature
+
+```typescript
+font: string;
+```
+
+### fontsize
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.fontSize property
+
+字号（`IPCB_ManufactureDataPdfWatermarkFontSize`<!-- -->）
+
+## Signature
+
+```typescript
+fontSize: IPCB_ManufactureDataPdfWatermarkFontSize;
+```
+
+### slope
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.slope property
+
+倾斜角度，取值 `0`<!-- -->、`45`<!-- -->、`90`
+
+## Signature
+
+```typescript
+slope: 0 | 45 | 90;
+```
+
+### style
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.style property
+
+字体样式（`IPCB_ManufactureDataPdfWatermarkFontStyle`<!-- -->）
+
+## Signature
+
+```typescript
+style: IPCB_ManufactureDataPdfWatermarkFontStyle;
+```
+
+### transparency
+
+# IPCB\_ManufactureDataPdfWatermarkStyleConfig.transparency property
+
+透明度，取值 `'Opaque'`<!-- -->、`'75%'`<!-- -->、`'50%'`<!-- -->、`'25%'`
+
+## Signature
+
+```typescript
+transparency: 'Opaque' | '75%' | '50%' | '25%';
+```

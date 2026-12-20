@@ -1,1 +1,71 @@
-IyBUTUZvbnQKCj4g6L+U5ZueIFtGT05UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPTlQubWQpCgojIyDlrprkuYkKCuWtl+S9k+e8k+WtmAoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCAqKuW/hemhuyoq5piv5LiA5LiqICoqOCDmp70gSlNPTiDmlbDnu4QqKu+8jOe8uuS4gOS4jeWPr++8mgpgW3RleHQsIGZvbnRGYW1pbHksIGZvbnRTaXplLCB0aGlja25lc3MsIGJvbGQ/MTowLCBpdGFsaWM/MTowLCByZXZlcnNlPzE6MCwgZXhwYW5zaW9uXWAK77yI6KeBIGBnZXRGb250SWRg77yJ77yb5YW25LitKirnrKwgNCDmp70gYHRoaWNrbmVzc2Ag55Sf5oiQ5pe25YaZIDEwKirjgIIKaWQg5b2i5aaCIGBbIkNOMSIsIuS7v+WuiyIsNTkuMDU1MTIsMTAsMCwwLDAsMF1g77yIOCDmp73kuIDmrKHmjpLlvIDvvInjgIIK4pqg77iPIOivpeanvSoq6K+75Y+W56uv5LiN5b6X5L6d6LWW5oGS5Li6IDEwKirvvJrljoblj7IgLyDlvILmnoTmlbDmja7ph4zlrZjlnKjlhbblroPlgLwK77yI55yf5py65ZCM5LiA5Lu9IEZPTlQg5paH5qGj6YeM5bCx5pyJIGA4YO+8jOWmgiBgWyIrIiwiZGVmYXVsdCIsMy45MzcsOCwwLDAsMCwwXWDvvInjgIIKCuOAkOiQveebmOW9ouaAgeOAkeWGmeebmOerryoq5Y+q5YaZIGB3aWR0aGAgLyBgaGVpZ2h0YCAvIGBwYXRoYCDkuInkuKrlrZfmrrUqKu+8mwrlhbbkvZkgOCDkuKrmmK8qKuWtl+S9k+mUrueahOanveS9jSoq77yM6Kej5p6Q5pe2KirnlLEgaWQg5Y+N6Kej5aGr5YWFKioK77yIYHBhcnNlRm9udElkKGlkKWAgKyBgT2JqZWN0LmFzc2lnbihpdGVtT2JqLCBkYXRhKWDvvInjgIIKCuOAkOmVv+W6puWNleS9jeS4jee7n+S4gO+8jOaMieWtl+auteeci+OAkeacrOexu+Wei+eahOWtl+auteWPo+W+hCoq5LqS5LiN55u45ZCMKirvvJoKLSBgd2lkdGhgIC8gYGhlaWdodGAg4oCU4oCUICoqbWlsKirvvIjlhpnnm5jml7blhoXpg6jlgLwgw5cxMO+8ie+8mwotIGBmb250U2l6ZWAg4oCU4oCUICoq5YaF6YOo5Y2V5L2NIC8gMC4wMSBpbmNoIOWPo+W+hCoq77yIMSDljZXkvY0gPSAxMCBtaWwgPSAwLjI1NCBtbe+8ieOAggogICoq5LiO5paH5a2X5YWD57Sg55qE5YWz57O7KirvvJpgPSDor6XmloflrZflhYPntKDmoLzlvI8gYGZvbnRTaXplYO+8iFNUUklORy9BVFRSL0RJTUVOU0lPTu+8jG1pbO+8ieeahCAxLzEwYOOAggogIOWGmeebmOerr+aKiuWGhemDqOa4suafk+WAvO+8iHB477yJ5Y6f5qC36YCP5Lyg5Yiw5qe9IDPvvIzogIzmloflrZflhYPntKDlnKjlhpnnm5jml7bmiorlhoXpg6jlgLwgw5cxMCDov5vmoLzlvI/vvIwKICDmiYDku6Xmp70gMyDmlbDlgLwgPSDmloflrZflhYPntKDmoLzlvI8gZm9udFNpemUgw7cgMTDvvIjkuKTkvqflkIToh6roh6rmtL3vvIzor7vlm57kuZ/mmK/ov5nkuKrlgLzvvIzliKvph43lpI3mjaLnrpfvvInjgIIKLSBgcGF0aGAg4oCU4oCUICoq5Y6f5qC35pCs6L+QKirvvIzkuI3lgZrmjaLnrpfjgIIKCuOAkOihjOaVsOaNruWkluWjs+OAkeavj+adoeaVsOaNruaYr+S4gOihjO+8jOW9ouWmgiBgeyJ0eXBlIjouLi4sICJpZCI6Li4uLCAidGlja2V0IjouLi59fHx7Li4ufWDvvJoK5YmN5Y2K5q615piv6YCa55So5aSW5aOz77yIYHR5cGVgIOWPluaVsOaNrua1gemHjOeahOexu+Wei+WPluWAvO+8jGB0aWNrZXRgIOaYr+mAu+i+keaXtumSn++8ie+8jOWQjuWNiuauteaJjeaYr+acrOexu+Wei+aPj+i/sOeahOWGheWuue+8mwrlpJblo7Pov5jlj6/og73luKYgYGNsaWVudGAgLyBgZmlyc3RUaWNrZXRgIC8gYHBlbmRgIC8gYG51bWAg562J5Y+v6YCJ6ZSu77yIKirnnJ/mnLogRk9OVCDooYzlsLHluKYgYGNsaWVudGAqKu+8ie+8jAror7vlj5bnq68qKumAj+S8oOWNs+WPryoq44CCKirooYznu4jmraLnrKbmmK8gYHxgIOWKoOaNouihjO+8iExG77yM5LiN5pivIENSTEbvvIkqKu+8mmB8fGAg5piv5aSW5aOzL+i9veiNt+WIhueVjO+8jArooYzlsL7nmoQgYHxgK+aNouihjOaJjeaYr+iusOW9lee7k+adn+OAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHRleHQgfCBgc3RyaW5nYCB8ICB8IC0gfCDooqvnvJPlrZjnmoTmloflrZflhoXlrrnvvIgqKuWtl+S9k+mUruesrCAxIOanvSoq77yM5YWxIDgg5qe977yJ77ya5YaZ55uY5pe26L+bIGlk77yM55uY5LiK6L296I235LiN5ZCr5pys5a2X5q6177yMIOino+aekOaXtueUsSBpZCDlj43op6PloavlhYUgfAp8IGZvbnRGYW1pbHkgfCBgc3RyaW5nYCB8ICB8IC0gfCDlrZfkvZPlkI3np7DvvIgqKuWtl+S9k+mUruesrCAyIOanvSoq77yM5YWxIDgg5qe977yJ77yM5aaCIGAi5Lu/5a6LImDjgIFgImRlZmF1bHQiYCB8CnwgZm9udFNpemUgfCBgbnVtYmVyYCB8ICB8IC0gfCDlrZflj7fvvIgqKuWtl+S9k+mUruesrCAzIOanvSoq77yM5YWxIDgg5qe977ybKirlhoXpg6jljZXkvY0gLyAwLjAxIGluY2gg5Y+j5b6EKirvvIzkuI4gd2lkdGgvaGVpZ2h0IOS4jeWQjO+8iSB8CnwgdGhpY2tuZXNzIHwgYG51bWJlcmAgfCAgfCAtIHwg56yU55S757KX57uG77yIKirlrZfkvZPplK7nrKwgNCDmp70qKu+8jOWFsSA4IOanve+8ie+8mueUn+aIkOaXtuivpeanveWGmSAxMO+8myDimqDvuI8gKiror7vlj5bnq6/kuI3lvpfkvp3otZbor6Xmp73mgZLkuLogMTAqKuKAlOKAlOWOhuWPsiAvIOW8guaehOaVsOaNrumHjOWtmOWcqOWFtuWug+WAvO+8iOecn+acuuingei/hyBgOGDvvIkgfAp8IGJvbGQgfCBgYm9vbGVhbmAgfCAgfCAtIHwg5piv5ZCm5Yqg57KX77yIKirlrZfkvZPplK7nrKwgNSDmp70qKu+8jOWFsSA4IOanve+8m+WGmeebmOaMiSBgYm9sZD8xOjBgIOWPluWAvO+8iSB8CnwgaXRhbGljIHwgYGJvb2xlYW5gIHwgIHwgLSB8IOaYr+WQpuaWnOS9k++8iCoq5a2X5L2T6ZSu56ysIDYg5qe9KirvvIzlhbEgOCDmp73vvJvlhpnnm5jmjIkgYGl0YWxpYz8xOjBgIOWPluWAvO+8iSB8CnwgcmV2ZXJzZSB8IGBib29sZWFuYCB8ICB8IC0gfCDmmK/lkKblj43nm7jmianlsZXvvIgqKuWtl+S9k+mUruesrCA3IOanvSoq77yM5YWxIDgg5qe977yb5YaZ55uY5oyJIGByZXZlcnNlPzE6MGAg5Y+W5YC877yJIHwKfCBleHBhbnNpb24gfCBgbnVtYmVyYCB8ICB8IC0gfCDlj43nm7jmianlsZXlsLrlr7jvvIgqKuWtl+S9k+mUruesrCA4IOanvSoq77yM5YWxIDgg5qe977yJ77ya5pSv5oyB6LSf5pWw44CCIOKaoO+4jyAqKuWPo+W+hOS4juWQjOexu+Wei+eahCBgd2lkdGhgIC8gYGhlaWdodGAg5LiN5ZCMKirvvJrov5nkuIDmp73mmK8qKuWGhemDqOWNleS9jSoqIO+8iDEg5Y2V5L2NID0gMTAgbWlsID0gMC4wMSBpbmNo77yJ77yM5YaZ6K+75Lik6IW/6YO9KirkuI3lgZogw5cxMCAvIMO3MTAqKu+8jCDkuI7nrKwgMyDmp70gYGZvbnRTaXplYCDlkIzlj6PlvoQg4oCU4oCUICoq5Yir5oyJIG1pbCDor7vlroMqKuOAgiB8Cnwgd2lkdGggfCBgbnVtYmVyYCB8IOKckyB8IG1pbjogMCB8IOWtl+W9ouWMheWbtOebkuWuve+8iCoq5Y2V5L2N5Li6IG1pbCoq4oCU4oCU5YaZ55uY5pe25YaF6YOo5YC8IMOXMTDvvIzkuI4gYHBhdGhgIOeahOWPo+W+hOS4jeWQjO+8iSB8CnwgaGVpZ2h0IHwgYG51bWJlcmAgfCDinJMgfCBtaW46IDAgfCDlrZflvaLljIXlm7Tnm5Lpq5jvvIgqKuWNleS9jeS4uiBtaWwqKu+8jOWQjCB3aWR0aO+8iSB8CnwgcGF0aCB8IFtUUGNiQ29tcGxleFBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBjYi1jb21wbGV4LXBvbHlnb24ubWQpIHwg4pyTIHwgLSB8IOWtl+W9oui9ruW7k++8iCoq5aSN5p2C5aSa6L655b2iKiogW1RQY2JDb21wbGV4UG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLWNvbXBsZXgtcG9seWdvbi5tZCnvvIzljbPoi6XlubIqKuWNleWkmui+ueW9oioqIFtUUGNiU2luZ2xlUG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLXNpbmdsZS1wb2x5Z29uLm1kKSDnu4TmiJDnmoTmlbDnu4TvvInvvJrlpJblsYLmlbDnu4TmmK8qKuaVtOauteaWh+acrCoq55qE5YWo6YOo6L2u5buT546v77yMICoq5LiN5oyJ5a2X5YiH5YiGKirigJTigJTkuIDkuKrluKblhoXmtJ7nmoTlrZfnrKbmnKzouqvlsLHkvJrljaDlpJrkuKrlhYPntKDvvJvpppbnjq/kuLrlpJbova7lu5PjgIHlkI7nu63lkITnjq/kuLrlhoXmtJ7jgIIg6K+l5a2X5q615pivKirlrZfkvZPnvJPlrZgqKu+8muino+aekOerr+WPr+aNruatpOebtOaOpei/mOWOn+aWh+Wtl+i9ruW7k++8jOaXoOmcgOWKoOi9veWtl+S9k+aWh+S7tuOAgiAjIyDnvJPlrZjnmoTmmK/ku4DkuYjnirbmgIHkuIvnmoTlrZflvaIgKirkuLrkuobot6jorr7lpIfkuIDoh7QqKu+8jOi/memHjOWtmOeahOaYr+Wtl+W9oioq6Ieq6Lqr5Z2Q5qCH57O75LiL55qE5Y6f5aeL6L2u5buTKirvvJogKirkuI3lkKvlubPnp7sgLyDml4vovawgLyDplZzlg48gLyDnvKnmlL7vvIzkuZ/kuI3lkKvlr7npvZDlgY/np7sqKiDvvIjlr7npvZDpnaDlrZflj7fljp/ngrnlnKjlhYPntKDnn6npmLXph4zmlr3liqDvvIzkvY3nva4gLyDml4vovawgLyDplZzlg4/lj6blrZjkuo7mloflrZflhYPntKDoh6rouqvvvInvvIwg5Zug5q2kKirkuI3pmo/lubPnp7sgLyDml4vovawgLyDplZzlg4/vvIjlkKvpobblsYLnp7vliLDkuIvlsYLvvInliLfmlrAqKuOAgiDov5nkuIDngrnnlLHmnKznsbvlnovnmoQgKippZCDnu5PmnoQqKuS/neivge+8muWtl+S9k+mUrueahCA4IOanvemHjOayoeacieS7u+S9leWPmOaNouWIhumHj++8iOingeS4iuaWuSBpZCDmnoTpgKDvvInjgIIg4pqg77iPICoq5L2G5a2X5Y+35rKh5pyJ6KKr5b2S5LiA5YyWKirvvJpgZm9udFNpemVgIOWwseaYryBpZCDnmoTnrKwgMyDmp73vvIwg6Lev5b6E5piv6K+l5a2X5Y+35LiL55qEKirlrp7pmYXlsLrlr7gqKu+8iOWGhemDqOWNleS9je+8ie+8jOWQjOS4gOauteaWh+Wtl+S4jeWQjOWtl+WPt+WQhOacieS4gOS7vee8k+WtmOOAgiDvvIgyLjAg6Z2i5p2/55qEIGBGT05UX0NBQ0hFYCDorrDlvZUqKuayoeacieWtl+WPt+anvSoq77yM5omA5Lul6YKj6L655omN6ZyA6KaB44CM5Zu65a6a5Zyo5a2X5Y+3IDHjgI3vvJsg5pys57G75Z6L5LiN6KaB54Wn6YKj5p2h5Y+j5b6E55CG6Kej44CC77yJIOKaoO+4jyAqKmB3aWR0aGAgLyBgaGVpZ2h0YCDkuI3mmK/nlLHot6/lvoTnrpflh7rmnaXnmoQqKu+8muWug+S7rOaYr+maj+i9veiNt+S4gOi1t+WGmeebmOeahOWtl+W9ouWMheWbtOebku+8iG1pbO+8ieOAgiDlm6DmraQqKuS4jeimgeWBh+iuvui3r+W+hOWdkOagh+iQveWcqCBgWzAsIHdpZHRoXSDDlyBbMCwgaGVpZ2h0XWAg5YaFKirjgIIg5Y+q5pyJ6L296I2357y65a696auY5pe277yM5omN5Lya55SoKirmipjnur/nnJ/lrp4gYmJveCoqIOWFnOW6leS/ruihpe+8iOS4jeaYr+aMiSAwLi53aWR0aCDlhazlvI/lj5bvvInjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3RtLWZvbnQuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB3aWR0aGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBoZWlnaHRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgcGF0aGA6IOW/hemcgOWtl+autSB8CnwgbWluaW11bSB8IEVSUk9SIHwgYHdpZHRoYDog5pyA5bCP5YC8OiAwIHwKfCBtaW5pbXVtIHwgRVJST1IgfCBgaGVpZ2h0YDog5pyA5bCP5YC8OiAwIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL0ZPTlQvdG0tZm9udC5tZCkKCg==
+# TMFont
+
+> 返回 [FONT 图元索引](../../documents/FONT.md)
+
+## 定义
+
+字体缓存
+
+【外层数据id构造】id **必须**是一个 **8 槽 JSON 数组**，缺一不可：
+`[text, fontFamily, fontSize, thickness, bold?1:0, italic?1:0, reverse?1:0, expansion]`
+（见 `getFontId`）；其中**第 4 槽 `thickness` 生成时写 10**。
+id 形如 `["CN1","仿宋",59.05512,10,0,0,0,0]`（8 槽一次排开）。
+⚠️ 该槽**读取端不得依赖恒为 10**：历史 / 异构数据里存在其它值
+（真机同一份 FONT 文档里就有 `8`，如 `["+","default",3.937,8,0,0,0,0]`）。
+
+【落盘形态】写盘端**只写 `width` / `height` / `path` 三个字段**；
+其余 8 个是**字体键的槽位**，解析时**由 id 反解填充**
+（`parseFontId(id)` + `Object.assign(itemObj, data)`）。
+
+【长度单位不统一，按字段看】本类型的字段口径**互不相同**：
+- `width` / `height` —— **mil**（写盘时内部值 ×10）；
+- `fontSize` —— **内部单位 / 0.01 inch 口径**（1 单位 = 10 mil = 0.254 mm）。
+  **与文字元素的关系**：`= 该文字元素格式 `fontSize`（STRING/ATTR/DIMENSION，mil）的 1/10`。
+  写盘端把内部渲染值（px）原样透传到槽 3，而文字元素在写盘时把内部值 ×10 进格式，
+  所以槽 3 数值 = 文字元素格式 fontSize ÷ 10（两侧各自自洽，读回也是这个值，别重复换算）。
+- `path` —— **原样搬运**，不做换算。
+
+【行数据外壳】每条数据是一行，形如 `{"type":..., "id":..., "ticket":...}||{...}`：
+前半段是通用外壳（`type` 取数据流里的类型取值，`ticket` 是逻辑时钟），后半段才是本类型描述的内容；
+外壳还可能带 `client` / `firstTicket` / `pend` / `num` 等可选键（**真机 FONT 行就带 `client`**），
+读取端**透传即可**。**行终止符是 `|` 加换行（LF，不是 CRLF）**：`||` 是外壳/载荷分界，
+行尾的 `|`+换行才是记录结束。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| text | `string` |  | - | 被缓存的文字内容（**字体键第 1 槽**，共 8 槽）：写盘时进 id，盘上载荷不含本字段， 解析时由 id 反解填充 |
+| fontFamily | `string` |  | - | 字体名称（**字体键第 2 槽**，共 8 槽），如 `"仿宋"`、`"default"` |
+| fontSize | `number` |  | - | 字号（**字体键第 3 槽**，共 8 槽；**内部单位 / 0.01 inch 口径**，与 width/height 不同） |
+| thickness | `number` |  | - | 笔画粗细（**字体键第 4 槽**，共 8 槽）：生成时该槽写 10； ⚠️ **读取端不得依赖该槽恒为 10**——历史 / 异构数据里存在其它值（真机见过 `8`） |
+| bold | `boolean` |  | - | 是否加粗（**字体键第 5 槽**，共 8 槽；写盘按 `bold?1:0` 取值） |
+| italic | `boolean` |  | - | 是否斜体（**字体键第 6 槽**，共 8 槽；写盘按 `italic?1:0` 取值） |
+| reverse | `boolean` |  | - | 是否反相扩展（**字体键第 7 槽**，共 8 槽；写盘按 `reverse?1:0` 取值） |
+| expansion | `number` |  | - | 反相扩展尺寸（**字体键第 8 槽**，共 8 槽）：支持负数。 ⚠️ **口径与同类型的 `width` / `height` 不同**：这一槽是**内部单位** （1 单位 = 10 mil = 0.01 inch），写读两腿都**不做 ×10 / ÷10**， 与第 3 槽 `fontSize` 同口径 —— **别按 mil 读它**。 |
+| width | `number` | ✓ | min: 0 | 字形包围盒宽（**单位为 mil**——写盘时内部值 ×10，与 `path` 的口径不同） |
+| height | `number` | ✓ | min: 0 | 字形包围盒高（**单位为 mil**，同 width） |
+| path | [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md) | ✓ | - | 字形轮廓（**复杂多边形** [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md)，即若干**单多边形** [TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md) 组成的数组）：外层数组是**整段文本**的全部轮廓环， **不按字切分**——一个带内洞的字符本身就会占多个元素；首环为外轮廓、后续各环为内洞。 该字段是**字体缓存**：解析端可据此直接还原文字轮廓，无需加载字体文件。 ## 缓存的是什么状态下的字形 **为了跨设备一致**，这里存的是字形**自身坐标系下的原始轮廓**： **不含平移 / 旋转 / 镜像 / 缩放，也不含对齐偏移** （对齐靠字号原点在元素矩阵里施加，位置 / 旋转 / 镜像另存于文字元素自身）， 因此**不随平移 / 旋转 / 镜像（含顶层移到下层）刷新**。 这一点由本类型的 **id 结构**保证：字体键的 8 槽里没有任何变换分量（见上方 id 构造）。 ⚠️ **但字号没有被归一化**：`fontSize` 就是 id 的第 3 槽， 路径是该字号下的**实际尺寸**（内部单位），同一段文字不同字号各有一份缓存。 （2.0 面板的 `FONT_CACHE` 记录**没有字号槽**，所以那边才需要「固定在字号 1」； 本类型不要照那条口径理解。） ⚠️ **`width` / `height` 不是由路径算出来的**：它们是随载荷一起写盘的字形包围盒（mil）。 因此**不要假设路径坐标落在 `[0, width] × [0, height]` 内**。 只有载荷缺宽高时，才会用**折线真实 bbox** 兜底修补（不是按 0..width 公式取）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-font.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `width`: 必需字段 |
+| required | ERROR | `height`: 必需字段 |
+| required | ERROR | `path`: 必需字段 |
+| minimum | ERROR | `width`: 最小值: 0 |
+| minimum | ERROR | `height`: 最小值: 0 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FONT/tm-font.md)
+

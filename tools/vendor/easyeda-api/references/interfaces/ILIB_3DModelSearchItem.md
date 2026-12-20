@@ -1,1 +1,277 @@
-IyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbSBpbnRlcmZhY2UKClNlYXJjaGVkIDNEIG1vZGVsIHByb3BlcnRpZXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl8zRE1vZGVsU2VhcmNoSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYXNjcmlwdGlvbl0oLi9JTElCXzNETW9kZWxTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpPd25lcnNoaXAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjbGFzc2lmaWNhdGlvbj9dKC4vSUxJQl8zRE1vZGVsU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENsYXNzaWZpY2F0aW9uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lMSUJfM0RNb2RlbFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xhc3RNb2RpZmllZEJ5XSguL0lMSUJfM0RNb2RlbFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxhc3QgbW9kaWZpZXIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JTElCXzNETW9kZWxTZWFyY2hJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpVVUlEIG9mIHRoZSBsaWJyYXJ5IGl0IGJlbG9uZ3MgdG8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lMSUJfM0RNb2RlbFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjNEIG1vZGVsIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvcmRpbmFsXSguL0lMSUJfM0RNb2RlbFNlYXJjaEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClNvcnRpbmcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVUaW1lc3RhbXBdKC4vSUxJQl8zRE1vZGVsU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKVXBkYXRlIHRpbWVzdGFtcAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl8zRE1vZGVsU2VhcmNoSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0QgbW9kZWwgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhc2NyaXB0aW9uCgojIElMSUJcXzNETW9kZWxTZWFyY2hJdGVtLmFzY3JpcHRpb24gcHJvcGVydHkKCk93bmVyc2hpcAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFzY3JpcHRpb246IHN0cmluZzsKYGBgCgojIyMgY2xhc3NpZmljYXRpb24KCiMgSUxJQlxfM0RNb2RlbFNlYXJjaEl0ZW0uY2xhc3NpZmljYXRpb24gcHJvcGVydHkKCkNsYXNzaWZpY2F0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3NpZmljYXRpb24/OiBJTElCX0NsYXNzaWZpY2F0aW9uSW5kZXggfCBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBkZXNjcmlwdGlvbgoKIyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbS5kZXNjcmlwdGlvbiBwcm9wZXJ0eQoKRGVzY3JpcHRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjcmlwdGlvbj86IHN0cmluZzsKYGBgCgojIyMgbGFzdG1vZGlmaWVkYnkKCiMgSUxJQlxfM0RNb2RlbFNlYXJjaEl0ZW0ubGFzdE1vZGlmaWVkQnkgcHJvcGVydHkKCkxhc3QgbW9kaWZpZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXN0TW9kaWZpZWRCeTogc3RyaW5nOwpgYGAKCiMjIyBsaWJyYXJ5dXVpZAoKIyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbS5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbS5uYW1lIHByb3BlcnR5CgozRCBtb2RlbCBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyBvcmRpbmFsCgojIElMSUJcXzNETW9kZWxTZWFyY2hJdGVtLm9yZGluYWwgcHJvcGVydHkKClNvcnRpbmcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvcmRpbmFsOiBudW1iZXI7CmBgYAoKIyMjIHVwZGF0ZXRpbWVzdGFtcAoKIyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbS51cGRhdGVUaW1lc3RhbXAgcHJvcGVydHkKClVwZGF0ZSB0aW1lc3RhbXAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1cGRhdGVUaW1lc3RhbXA6IG51bWJlcjsKYGBgCgojIyMgdXVpZAoKIyBJTElCXF8zRE1vZGVsU2VhcmNoSXRlbS51dWlkIHByb3BlcnR5CgozRCBtb2RlbCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_3DModelSearchItem interface
+
+Searched 3D model properties
+
+## Signature
+
+```typescript
+interface ILIB_3DModelSearchItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[ascription](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Ownership
+
+</td></tr>
+<tr><td>
+
+[classification?](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ClassificationIndex](./ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[lastModifiedBy](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Last modifier
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model name
+
+</td></tr>
+<tr><td>
+
+[ordinal](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Sorting
+
+</td></tr>
+<tr><td>
+
+[updateTimestamp](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Update timestamp
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_3DModelSearchItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### ascription
+
+# ILIB\_3DModelSearchItem.ascription property
+
+Ownership
+
+## Signature
+
+```typescript
+ascription: string;
+```
+
+### classification
+
+# ILIB\_3DModelSearchItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: ILIB_ClassificationIndex | Array<string>;
+```
+
+### description
+
+# ILIB\_3DModelSearchItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### lastmodifiedby
+
+# ILIB\_3DModelSearchItem.lastModifiedBy property
+
+Last modifier
+
+## Signature
+
+```typescript
+lastModifiedBy: string;
+```
+
+### libraryuuid
+
+# ILIB\_3DModelSearchItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ILIB\_3DModelSearchItem.name property
+
+3D model name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### ordinal
+
+# ILIB\_3DModelSearchItem.ordinal property
+
+Sorting
+
+## Signature
+
+```typescript
+ordinal: number;
+```
+
+### updatetimestamp
+
+# ILIB\_3DModelSearchItem.updateTimestamp property
+
+Update timestamp
+
+## Signature
+
+```typescript
+updateTimestamp: number;
+```
+
+### uuid
+
+# ILIB\_3DModelSearchItem.uuid property
+
+3D model UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

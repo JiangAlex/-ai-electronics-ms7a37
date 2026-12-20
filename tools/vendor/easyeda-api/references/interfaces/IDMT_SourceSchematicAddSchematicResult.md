@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNSZXN1bHQgaW50ZXJmYWNlCgrliJvlu7rljp/nkIblm77nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3NjaGVtYXRpY05hbWVdKC4vSURNVF9Tb3VyY2VTY2hlbWF0aWNBZGRTY2hlbWF0aWNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWOn+eQhuWbvuWQjeensAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBzY2hlbWF0aWNuYW1lCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY0FkZFNjaGVtYXRpY1Jlc3VsdC5zY2hlbWF0aWNOYW1lIHByb3BlcnR5Cgrljp/nkIblm77lkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceSchematicAddSchematicResult interface
+
+创建原理图结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicAddSchematicResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[schematicName](./IDMT_SourceSchematicAddSchematicResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### schematicname
+
+# IDMT\_SourceSchematicAddSchematicResult.schematicName property
+
+原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

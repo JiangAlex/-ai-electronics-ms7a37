@@ -1,1 +1,93 @@
-IyBJU0NIXF9Eb2N1bWVudEdldEVsZW1lbnRzSW5SZWdpb25PcHRpb25zIGludGVyZmFjZQoK5Yy65Z+f5p+l6K+i6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfRG9jdW1lbnRHZXRFbGVtZW50c0luUmVnaW9uT3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFJlbWFya3MKCuS4juWMuuWfn+acieS6pOmbhuWNs+eul+WRveS4re+8jOS4jeimgeaxguWFg+e0oOaVtOS9k+iQveWFpe+8m2B0eXBlc2Ag55yB55Wl5pe26L+U5Zue5YWo6YOoIDkg57G75Y+v5p+l6K+i5YWD57SgIO+8iGBDb21wb25lbnRgIC8gYFdpcmVgIC8gYFRleHRgIC8gYFJlY3RhbmdsZWAgLyBgQ2lyY2xlYCAvIGBBcmNgIC8gYFBvbHlnb25gIC8gYE5ldExhYmVsYCAvIGBOZXRGbGFnYDwhLS0gLS0+77yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3JlZ2lvbl0oLi9JU0NIX0RvY3VtZW50R2V0RWxlbWVudHNJblJlZ2lvbk9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lTQ0hcX1NvdXJjZVJlZ2lvbl0oLi9JU0NIX1NvdXJjZVJlZ2lvbi5tZCkKCjwvdGQ+PHRkPgoK5p+l6K+i5Yy65Z+fCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZXM/XSguL0lTQ0hfRG9jdW1lbnRHZXRFbGVtZW50c0luUmVnaW9uT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbRVNDSFxfU291cmNlRWxlbWVudFR5cGVdKC4uL2VudW1zL0VTQ0hfU291cmNlRWxlbWVudFR5cGUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpnIDopoHmn6Xor6LnmoTlhYPntKDnsbvlnovpm4blkIjvvIznnIHnlaXml7bov5Tlm57lhajpg6ggOSDnsbvlj6/mn6Xor6LlhYPntKAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcmVnaW9uCgojIElTQ0hcX0RvY3VtZW50R2V0RWxlbWVudHNJblJlZ2lvbk9wdGlvbnMucmVnaW9uIHByb3BlcnR5Cgrmn6Xor6LljLrln58KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWdpb246IElTQ0hfU291cmNlUmVnaW9uOwpgYGAKCiMjIyB0eXBlcwoKIyBJU0NIXF9Eb2N1bWVudEdldEVsZW1lbnRzSW5SZWdpb25PcHRpb25zLnR5cGVzIHByb3BlcnR5CgrpnIDopoHmn6Xor6LnmoTlhYPntKDnsbvlnovpm4blkIjvvIznnIHnlaXml7bov5Tlm57lhajpg6ggOSDnsbvlj6/mn6Xor6LlhYPntKAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlcz86IEFycmF5PEVTQ0hfU291cmNlRWxlbWVudFR5cGU+OwpgYGAK
+# ISCH\_DocumentGetElementsInRegionOptions interface
+
+区域查询选项
+
+## Signature
+
+```typescript
+interface ISCH_DocumentGetElementsInRegionOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+与区域有交集即算命中，不要求元素整体落入；`types` 省略时返回全部 9 类可查询元素 （`Component` / `Wire` / `Text` / `Rectangle` / `Circle` / `Arc` / `Polygon` / `NetLabel` / `NetFlag`<!-- -->）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[region](./ISCH_DocumentGetElementsInRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_SourceRegion](./ISCH_SourceRegion.md)
+
+</td><td>
+
+查询区域
+
+</td></tr>
+<tr><td>
+
+[types?](./ISCH_DocumentGetElementsInRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ESCH\_SourceElementType](../enums/ESCH_SourceElementType.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 需要查询的元素类型集合，省略时返回全部 9 类可查询元素
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### region
+
+# ISCH\_DocumentGetElementsInRegionOptions.region property
+
+查询区域
+
+## Signature
+
+```typescript
+region: ISCH_SourceRegion;
+```
+
+### types
+
+# ISCH\_DocumentGetElementsInRegionOptions.types property
+
+需要查询的元素类型集合，省略时返回全部 9 类可查询元素
+
+## Signature
+
+```typescript
+types?: Array<ESCH_SourceElementType>;
+```

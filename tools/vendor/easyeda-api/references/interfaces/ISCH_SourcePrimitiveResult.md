@@ -1,1 +1,65 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQgaW50ZXJmYWNlCgrmupDmlbDmja7lm77lhYPmoIfor4bnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQKYGBgCgojIyBSZW1hcmtzCgrku4Xov5Tlm57lm77lhYMgSUQg55qE5pyA5bCP57uT5p6c77yM5L6b5Yig6Zmk562J5peg6ZyA5Zue6K+757uG6IqC55qE5o6l5Y+j5aSN55SoCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlUmVzdWx0LnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePrimitiveResult interface
+
+源数据图元标识结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveResult
+```
+
+## Remarks
+
+仅返回图元 ID 的最小结果，供删除等无需回读细节的接口复用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId](./ISCH_SourcePrimitiveResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveResult.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

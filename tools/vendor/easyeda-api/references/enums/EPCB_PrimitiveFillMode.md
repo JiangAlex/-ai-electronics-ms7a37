@@ -1,1 +1,69 @@
-IyBFUENCXF9QcmltaXRpdmVGaWxsTW9kZSBlbnVtCgpGaWxsIHByaW1pdGl2ZSBmaWxsIG1vZGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUHJpbWl0aXZlRmlsbE1vZGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCklOTkVSXF9FTEVDVFJJQ0FMXF9MQVlFUgoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK5YaF55S15bGC5aGr5YWFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpNRVNICgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+CgrnvZHmoLzloavlhYUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNPTElECgo8L3RkPjx0ZD4KCmAwYAoKPC90ZD48dGQ+Cgrlrp7lv4PloavlhYUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoKR3JpZCBmaWxsIGFuZCBpbm5lciBsYXllciBmaWxsIGFyZSByZXNlcnZlZCBjb25maWd1cmF0aW9ucw==
+# EPCB\_PrimitiveFillMode enum
+
+Fill primitive fill mode
+
+## Signature
+
+```typescript
+enum EPCB_PrimitiveFillMode
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+INNER\_ELECTRICAL\_LAYER
+
+</td><td>
+
+`2`
+
+</td><td>
+
+内电层填充
+
+</td></tr>
+<tr><td>
+
+MESH
+
+</td><td>
+
+`1`
+
+</td><td>
+
+网格填充
+
+</td></tr>
+<tr><td>
+
+SOLID
+
+</td><td>
+
+`0`
+
+</td><td>
+
+实心填充
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+Grid fill and inner layer fill are reserved configurations

@@ -1,1 +1,176 @@
-IyBJU1lTXF9Kb2JTdGF0dXMgaW50ZXJmYWNlCgrkvZzkuJrnirbmgIHor6bmg4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19Kb2JTdGF0dXMKYGBgCgojIyBSZW1hcmtzCgrlkKvov5vluqbjgIHnu5PmnoTljJbplJnor6/kuI7kuK3pl7Tnu5PmnpzmmK/lkKblt7Lmj5DkuqTnmoTkv6Hmga/vvIzml6DpnIDpnaDotoXml7bnjJzmtYvnirbmgIEKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZXJyb3I/XSguL0lTWVNfSm9iU3RhdHVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IGNvZGU6IHN0cmluZzsgbWVzc2FnZTogc3RyaW5nOyBcfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uT5p6E5YyW6ZSZ6K+v5L+h5oGv77yI5L2c5Lia5aSx6LSl5pe25pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbam9iSWRdKC4vSVNZU19Kb2JTdGF0dXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuS9nOS4miBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BhcnRpYWw/XSguL0lTWVNfSm9iU3RhdHVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4remXtOe7k+aenOaYr+WQpuW3suaPkOS6pO+8iOWmguiHquWKqOW4g+e6v+i2heaXtiAvIOWksei0peWQjuS4remXtOWHoOS9leaYr+WQpuW3suiQveebmO+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb2dyZXNzXSguL0lTWVNfSm9iU3RhdHVzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrov5vluqbvvIhgMGAgLSBgMTAwYDwhLS0gLS0+77yM5pW05pWw55m+5YiG5q+U77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhdGVdKC4vSVNZU19Kb2JTdGF0dXMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTWVNcX0pvYlN0YXRlXSguLi9lbnVtcy9FU1lTX0pvYlN0YXRlLm1kKQoKPC90ZD48dGQ+CgrkvZzkuJrnirbmgIEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZXJyb3IKCiMgSVNZU1xfSm9iU3RhdHVzLmVycm9yIHByb3BlcnR5Cgrnu5PmnoTljJbplJnor6/kv6Hmga/vvIjkvZzkuJrlpLHotKXml7bmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplcnJvcj86IHsKCQljb2RlOiBzdHJpbmc7CgkJbWVzc2FnZTogc3RyaW5nOwoJfTsKYGBgCgojIyMgam9iaWQKCiMgSVNZU1xfSm9iU3RhdHVzLmpvYklkIHByb3BlcnR5CgrkvZzkuJogSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApqb2JJZDogc3RyaW5nOwpgYGAKCiMjIyBwYXJ0aWFsCgojIElTWVNcX0pvYlN0YXR1cy5wYXJ0aWFsIHByb3BlcnR5CgrkuK3pl7Tnu5PmnpzmmK/lkKblt7Lmj5DkuqTvvIjlpoLoh6rliqjluIPnur/otoXml7YgLyDlpLHotKXlkI7kuK3pl7Tlh6DkvZXmmK/lkKblt7LokL3nm5jvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYXJ0aWFsPzogYm9vbGVhbjsKYGBgCgojIyMgcHJvZ3Jlc3MKCiMgSVNZU1xfSm9iU3RhdHVzLnByb2dyZXNzIHByb3BlcnR5Cgrov5vluqbvvIhgMGAgLSBgMTAwYDwhLS0gLS0+77yM5pW05pWw55m+5YiG5q+U77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvZ3Jlc3M6IG51bWJlcjsKYGBgCgojIyMgc3RhdGUKCiMgSVNZU1xfSm9iU3RhdHVzLnN0YXRlIHByb3BlcnR5CgrkvZzkuJrnirbmgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGF0ZTogRVNZU19Kb2JTdGF0ZTsKYGBgCg==
+# ISYS\_JobStatus interface
+
+作业状态详情
+
+## Signature
+
+```typescript
+interface ISYS_JobStatus
+```
+
+## Remarks
+
+含进度、结构化错误与中间结果是否已提交的信息，无需靠超时猜测状态
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[error?](./ISYS_JobStatus.md)
+
+</td><td>
+
+</td><td>
+
+\{ code: string; message: string; \}
+
+</td><td>
+
+_(Optional)_ 结构化错误信息（作业失败时携带）
+
+</td></tr>
+<tr><td>
+
+[jobId](./ISYS_JobStatus.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+作业 ID
+
+</td></tr>
+<tr><td>
+
+[partial?](./ISYS_JobStatus.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 中间结果是否已提交（如自动布线超时 / 失败后中间几何是否已落盘）
+
+</td></tr>
+<tr><td>
+
+[progress](./ISYS_JobStatus.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+进度（`0` - `100`<!-- -->，整数百分比）
+
+</td></tr>
+<tr><td>
+
+[state](./ISYS_JobStatus.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_JobState](../enums/ESYS_JobState.md)
+
+</td><td>
+
+作业状态
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### error
+
+# ISYS\_JobStatus.error property
+
+结构化错误信息（作业失败时携带）
+
+## Signature
+
+```typescript
+error?: {
+		code: string;
+		message: string;
+	};
+```
+
+### jobid
+
+# ISYS\_JobStatus.jobId property
+
+作业 ID
+
+## Signature
+
+```typescript
+jobId: string;
+```
+
+### partial
+
+# ISYS\_JobStatus.partial property
+
+中间结果是否已提交（如自动布线超时 / 失败后中间几何是否已落盘）
+
+## Signature
+
+```typescript
+partial?: boolean;
+```
+
+### progress
+
+# ISYS\_JobStatus.progress property
+
+进度（`0` - `100`<!-- -->，整数百分比）
+
+## Signature
+
+```typescript
+progress: number;
+```
+
+### state
+
+# ISYS\_JobStatus.state property
+
+作业状态
+
+## Signature
+
+```typescript
+state: ESYS_JobState;
+```

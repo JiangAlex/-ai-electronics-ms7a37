@@ -1,1 +1,52 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJuZXRUeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi572R57uc57G75Z6L77yabnVsbCDkuLrml6DnsbvlnosiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJzcGVjaWFsQ29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnibnmrorpopzoibLvvJpudWxsIOS4uuaXoOeJueauiuminOiJsiIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJudWxsIgogICAgICBdLAogICAgICAicGF0dGVybiI6ICJeJHxeI1swLTlBLUZhLWZdezZ9JCIKICAgIH0sCiAgICAicmV0TGluZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaYr+WQpuaYvuekuumjnue6vyIsCiAgICAgICJ0eXBlIjogImJvb2xlYW4iCiAgICB9LAogICAgImRpZmZlcmVudGlhbE5hbWUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlt67liIblr7nlkI3np7DvvJpudWxsIOS4uumdnuW3ruWIhuWvuSIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImlzUG9zaXRpdmVOZXQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKblt67liIblr7nmraPmnoEiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJlcXVhbExlbmd0aEdyb3VwTmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuetiemVv+e7hOWQjeensO+8mm51bGwg5Li66Z2e562J6ZW/57uEIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgInN0cmluZyIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJuZXRUeXBlIiwKICAgICJzcGVjaWFsQ29sb3IiLAogICAgInJldExpbmUiLAogICAgImRpZmZlcmVudGlhbE5hbWUiLAogICAgImlzUG9zaXRpdmVOZXQiLAogICAgImVxdWFsTGVuZ3RoR3JvdXBOYW1lIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIumFjee9rue9kee7nOS/oeaBr1xuXG7kuIDooYzkuIDmnaHvvIhgdHlwZTpcIk5FVFwiYO+8ie+8jOaYryoq5oyJ572R57uc5ZCNKirnu5nnvZHnu5zmjILpmYTliqDorr7nva7nmoTlnLDmlrnvvJrnvZHnu5znsbvlnovjgIHnibnmrorpopzoibLjgIFcbuaYr+WQpuaYvuekuumjnue6v+OAgeW3ruWIhuWvueOAgeetiemVv+e7hOOAglxuXG7imqDvuI8g5a6D5Y+q5om/6L29KirnvZHnu5znuqfnmoTpmYTliqDorr7nva4qKu+8jCoq5LiN5o+P6L+w572R57uc55qE6L+e5o6l5YWz57O7Kiog4oCU4oCUIOafkOadoee9kee7nOi/nuS6huWTquS6m+WbvuWFg++8jFxu6KaB55yL5ZCE5Zu+5YWD6Ieq5bex55qE572R57uc5ZCN77yM5oiWIGBUUGFkTmV0V2lyZWDjgILkuJTlkITorr7nva4qKuWkp+WkmuWPr+e8uuecgSoq77yaYG5ldFR5cGVgIC8gYHNwZWNpYWxDb2xvcmAgL1xuYGRpZmZlcmVudGlhbE5hbWVgIC8gYGVxdWFsTGVuZ3RoR3JvdXBOYW1lYCDkuLogYG51bGxgIOmDveihqOekuuOAjOayoeiuvuOAje+8jOWIq+W9k+aIkOOAjOayoeacieOAjeOAglxuXG7jgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq5pWw57uE5LiyKiogYFtcIk5FVFwiLCDnvZHnu5zlkI1dYO+8jOS4pOauteWQhOacieWQq+S5ie+8mlxuKirnrKwgMSDmrrUqKiBgXCJORVRcImAg5piv5Zu65a6a5YmN57yA77ybKirnrKwgMiDmrrUqKuaYryoq572R57uc55qE5ZCN5a2XKirvvIjlpoIgYFwiR05EXCJg44CBYFwiVkNDXCJg77yJ77yMXG7ljbPlt6XnqIvph4zpgqPmnaHnvZHnu5zoh6rlt7HnmoTlkI3np7DmlofmnKzvvIwqKuS4jeaYr+S7u+S9leWbvuWFg+eahCBpZCoq44CCXG7mlbDnu4TkuLLmmK8qKumUruW8jyBpZCoq77yI6KeBIGBUS2V5ZWRFbGVtZW50SWRg77yJ44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "netType": {
+      "description": "网络类型：null 为无类型",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "specialColor": {
+      "description": "特殊颜色：null 为无特殊颜色",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$"
+    },
+    "retLine": {
+      "description": "是否显示飞线",
+      "type": "boolean"
+    },
+    "differentialName": {
+      "description": "差分对名称：null 为非差分对",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "isPositiveNet": {
+      "description": "是否差分对正极",
+      "type": "boolean"
+    },
+    "equalLengthGroupName": {
+      "description": "等长组名称：null 为非等长组",
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "netType",
+    "specialColor",
+    "retLine",
+    "differentialName",
+    "isPositiveNet",
+    "equalLengthGroupName"
+  ],
+  "description": "配置网络信息\n\n一行一条（`type:\"NET\"`），是**按网络名**给网络挂附加设置的地方：网络类型、特殊颜色、\n是否显示飞线、差分对、等长组。\n\n⚠️ 它只承载**网络级的附加设置**，**不描述网络的连接关系** —— 某条网络连了哪些图元，\n要看各图元自己的网络名，或 `TPadNetWire`。且各设置**大多可缺省**：`netType` / `specialColor` /\n`differentialName` / `equalLengthGroupName` 为 `null` 都表示「没设」，别当成「没有」。\n\n【外层数据id构造】id 是**数组串** `[\"NET\", 网络名]`，两段各有含义：\n**第 1 段** `\"NET\"` 是固定前缀；**第 2 段**是**网络的名字**（如 `\"GND\"`、`\"VCC\"`），\n即工程里那条网络自己的名称文本，**不是任何图元的 id**。\n数组串是**键式 id**（见 `TKeyedElementId`）。"
+}

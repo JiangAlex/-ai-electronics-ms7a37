@@ -1,1 +1,172 @@
-IiIiQW5zd2VyIGV4dHJhY3Rpb24gYW5kIGdyYWRpbmcgZm9yIHRoZSBMTE0gZXZhbC4iIiIKaW1wb3J0IHJlCgpOVU1fUkUgPSByZS5jb21waWxlKHIiWy0rXT9cZFtcZCxdKlwuP1xkKig/OltlRV1bLStdP1xkKyk/fFstK10/XC5cZCsiKQoKCmRlZiBzdHJpcF90aGluayh0ZXh0KToKICAgICIiIlJlbW92ZSBpbmxpbmUgPHRoaW5rPi4uLjwvdGhpbms+IGJsb2NrcyAod2hlbiByZWFzb25pbmcgaXMgbm90IHNwbGl0IG91dCkuIiIiCiAgICB0ZXh0ID0gdGV4dCBvciAiIgogICAgdGV4dCA9IHJlLnN1YihyIjx0aGluaz4uKj88L3RoaW5rPiIsICIiLCB0ZXh0LCBmbGFncz1yZS5TKQogICAgaWYgIjwvdGhpbms+IiBpbiB0ZXh0OiAgIyBvcGVuaW5nIHRhZyBjb25zdW1lZCBieSB0aGUgdGVtcGxhdGUKICAgICAgICB0ZXh0ID0gdGV4dC5zcGxpdCgiPC90aGluaz4iLCAxKVsxXQogICAgcmV0dXJuIHRleHQuc3RyaXAoKQoKCmRlZiBsYXN0X2JveGVkKHRleHQpOgogICAgIiIiUmV0dXJuIHRoZSBjb250ZW50IG9mIHRoZSBsYXN0IFxcYm94ZWR7Li4ufSwgaG9ub3JpbmcgbmVzdGVkIGJyYWNlcy4iIiIKICAgIGkgPSB0ZXh0LnJmaW5kKCJcXGJveGVkIikKICAgIGlmIGkgPCAwOgogICAgICAgIHJldHVybiBOb25lCiAgICBqID0gdGV4dC5maW5kKCJ7IiwgaSkKICAgIGlmIGogPCAwOgogICAgICAgIHJldHVybiBOb25lCiAgICBkZXB0aCA9IDAKICAgIGZvciBrIGluIHJhbmdlKGosIGxlbih0ZXh0KSk6CiAgICAgICAgaWYgdGV4dFtrXSA9PSAieyI6CiAgICAgICAgICAgIGRlcHRoICs9IDEKICAgICAgICBlbGlmIHRleHRba10gPT0gIn0iOgogICAgICAgICAgICBkZXB0aCAtPSAxCiAgICAgICAgICAgIGlmIGRlcHRoID09IDA6CiAgICAgICAgICAgICAgICByZXR1cm4gdGV4dFtqICsgMTprXQogICAgcmV0dXJuIE5vbmUKCgpkZWYgYW5zd2VyX2ZpZWxkKHRleHQpOgogICAgIiIiUmV0dXJuIHRoZSB0ZXh0IGFmdGVyIHRoZSBsYXN0ICdBTlNXRVI6JyBtYXJrZXIsIG9yIE5vbmUuIiIiCiAgICBtID0gbGlzdChyZS5maW5kaXRlcihyIkFOU1dFUlxzKls677yaXVxzKiguKykiLCB0ZXh0LCBmbGFncz1yZS5JKSkKICAgIGlmIG5vdCBtOgogICAgICAgIHJldHVybiBOb25lCiAgICByZXR1cm4gbVstMV0uZ3JvdXAoMSkuc3RyaXAoKS5zdHJpcCgiYCoiKS5zdHJpcCgpCgoKZGVmIHRvX251bWJlcihzKToKICAgIGlmIHMgaXMgTm9uZToKICAgICAgICByZXR1cm4gTm9uZQogICAgcyA9IHMucmVwbGFjZSgiXFwsIiwgIiIpLnJlcGxhY2UoInssfSIsICIiKS5yZXBsYWNlKCLiiJIiLCAiLSIpCiAgICBtID0gTlVNX1JFLmZpbmRhbGwocykKICAgIGlmIG5vdCBtOgogICAgICAgIHJldHVybiBOb25lCiAgICB0cnk6CiAgICAgICAgcmV0dXJuIGZsb2F0KG1bMF0ucmVwbGFjZSgiLCIsICIiKSkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIGV4dHJhY3RfbnVtYmVyKHRleHQpOgogICAgIiIiQU5TV0VSIGZpZWxkIGZpcnN0LCB0aGVuIFxcYm94ZWQsIHRoZW4gdGhlIGxhc3QgbnVtYmVyIGluIHRoZSB0ZXh0LiIiIgogICAgdGV4dCA9IHN0cmlwX3RoaW5rKHRleHQpCiAgICBmb3IgY2FuZCBpbiAoYW5zd2VyX2ZpZWxkKHRleHQpLCBsYXN0X2JveGVkKHRleHQpKToKICAgICAgICB2ID0gdG9fbnVtYmVyKGNhbmQpCiAgICAgICAgaWYgdiBpcyBub3QgTm9uZToKICAgICAgICAgICAgcmV0dXJuIHYKICAgIG51bXMgPSBOVU1fUkUuZmluZGFsbCh0ZXh0KQogICAgaWYgbm90IG51bXM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHRyeToKICAgICAgICByZXR1cm4gZmxvYXQobnVtc1stMV0ucmVwbGFjZSgiLCIsICIiKSkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIGV4dHJhY3RfY2hvaWNlKHRleHQpOgogICAgdGV4dCA9IHN0cmlwX3RoaW5rKHRleHQpCiAgICBmb3IgY2FuZCBpbiAoYW5zd2VyX2ZpZWxkKHRleHQpLCBsYXN0X2JveGVkKHRleHQpKToKICAgICAgICBpZiBjYW5kOgogICAgICAgICAgICBtID0gcmUuc2VhcmNoKHIiXGIoW0EtRF0pXGIiLCBjYW5kLnVwcGVyKCkpCiAgICAgICAgICAgIGlmIG06CiAgICAgICAgICAgICAgICByZXR1cm4gbS5ncm91cCgxKQogICAgbSA9IHJlLmZpbmRhbGwociJcYihbQS1EXSlcYiIsIHRleHQpCiAgICByZXR1cm4gbVstMV0gaWYgbSBlbHNlIE5vbmUKCgpkZWYgbnVtZXJpY19vayhwcmVkLCByZWYsIHRvbCk6CiAgICBpZiBwcmVkIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZWYgPSBmbG9hdChyZWYpCiAgICBpZiByZWYgPT0gMDoKICAgICAgICByZXR1cm4gYWJzKHByZWQpIDw9IHRvbAogICAgcmV0dXJuIGFicyhwcmVkIC0gcmVmKSAvIGFicyhyZWYpIDw9IHRvbAoKCmRlZiBub3JtX21hdGgocyk6CiAgICBpZiBzIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHMgPSBzLnN0cmlwKCkuc3RyaXAoIiQiKS5zdHJpcCgpCiAgICBzID0gcmUuc3ViKHIiXFx0ZXh0XHtccyooW159XSopXH0iLCByIlwxIiwgcykKICAgIHMgPSByZS5zdWIociJcXCg/Om1ib3h8bWF0aHJtKVx7XHMqKFtefV0qKVx9IiwgciJcMSIsIHMpCiAgICBmb3IgYSwgYiBpbiAoKCJcXGRmcmFjIiwgIlxcZnJhYyIpLCAoIlxcdGZyYWMiLCAiXFxmcmFjIiksICgiXFxsZWZ0IiwgIiIpLCAoIlxccmlnaHQiLCAiIiksCiAgICAgICAgICAgICAgICAgKCJeXFxjaXJjIiwgIiIpLCAoIl57XFxjaXJjfSIsICIiKSwgKCJcXGRlZ3JlZSIsICIiKSwgKCJcXCUiLCAiIiksICgiJSIsICIiKSwKICAgICAgICAgICAgICAgICAoIlxcISIsICIiKSwgKCJcXCwiLCAiIiksICgiXFw7IiwgIiIpLCAoIlxcICIsICIiKSwgKCJkb2xsYXJzIiwgIiIpKToKICAgICAgICBzID0gcy5yZXBsYWNlKGEsIGIpCiAgICBzID0gcy5yZXBsYWNlKCIgIiwgIiIpLnJzdHJpcCgiLiIpCiAgICBzID0gcmUuc3ViKHIiXFxmcmFjKFxkKShcZCkiLCByIlxcZnJhY3tcMX17XDJ9IiwgcykKICAgIHMgPSByZS5zdWIociJcXHNxcnQoXGQrKSIsIHIiXFxzcXJ0e1wxfSIsIHMpCiAgICBpZiByZS5mdWxsbWF0Y2gociJbYS16QS1aXT0uKyIsIHMpOgogICAgICAgIHMgPSBzLnNwbGl0KCI9IiwgMSlbMV0KICAgIHJldHVybiBzCgoKZGVmIF9mcmFjX3ZhbHVlKHMpOgogICAgbSA9IHJlLmZ1bGxtYXRjaChyIigtPylcXGZyYWNceygtP1xkKylcfVx7KC0/XGQrKVx9IiwgcykKICAgIGlmIG06CiAgICAgICAgdiA9IGludChtLmdyb3VwKDIpKSAvIGludChtLmdyb3VwKDMpKQogICAgICAgIHJldHVybiAtdiBpZiBtLmdyb3VwKDEpIGVsc2UgdgogICAgdHJ5OgogICAgICAgIHJldHVybiBmbG9hdChzLnJlcGxhY2UoIiwiLCAiIikpCiAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICByZXR1cm4gTm9uZQoKCmRlZiBfYXNfc2V0KHMpOgogICAgIiIiJzEsLTInIC0+IGZyb3plbnNldCBmb3IgdW5vcmRlcmVkIHJvb3Qvc29sdXRpb24gbGlzdHMsIGVsc2UgTm9uZS4iIiIKICAgIGlmICIsIiBub3QgaW4gcyBvciAiKCIgaW4gcyBvciAiWyIgaW4gcyBvciAiXFx7IiBpbiBzOgogICAgICAgIHJldHVybiBOb25lCiAgICBwYXJ0cyA9IFt4IGZvciB4IGluIHMuc3BsaXQoIiwiKSBpZiB4XQogICAgcmV0dXJuIGZyb3plbnNldChwYXJ0cykgaWYgbGVuKHBhcnRzKSA+IDEgZWxzZSBOb25lCgoKZGVmIF9sZWFkaW5nX251bWJlcihzKToKICAgICIiIicxMl57dGh9Z3JhZGUnIC0+ICcxMicgd2hlbiB0aGUgcmVzdCBpcyBvbmx5IGFuIG9yZGluYWwvdW5pdCB3b3JkLiIiIgogICAgbSA9IHJlLmZ1bGxtYXRjaChyIigtP1xkKyg/OlwuXGQrKT8pKD86XF5cez8oPzpzdHxuZHxyZHx0aClcfT98c3R8bmR8cmR8dGgpP1thLXpBLVpdKiIsIHMpCiAgICByZXR1cm4gbS5ncm91cCgxKSBpZiBtIGVsc2UgTm9uZQoKCmRlZiBtYXRoX29rKHByZWRfdGV4dCwgcmVmKToKICAgIHRleHQgPSBzdHJpcF90aGluayhwcmVkX3RleHQpCiAgICBwcmVkID0gbGFzdF9ib3hlZCh0ZXh0KSBvciBhbnN3ZXJfZmllbGQodGV4dCkKICAgIHAsIHIgPSBub3JtX21hdGgocHJlZCksIG5vcm1fbWF0aChyZWYpCiAgICBpZiBwIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIEZhbHNlLCBOb25lCiAgICBpZiBwID09IHI6CiAgICAgICAgcmV0dXJuIFRydWUsIHByZWQKICAgIHBzLCBycyA9IF9hc19zZXQocCksIF9hc19zZXQocikKICAgIGlmIHBzIGlzIG5vdCBOb25lIGFuZCBycyBpcyBub3QgTm9uZToKICAgICAgICByZXR1cm4gcHMgPT0gcnMsIHByZWQKICAgICMgYmFzZSBzdWJzY3JpcHQ6ICcyNTE2JyB2cyAnMjUxNl84JyAodGhlIHF1ZXN0aW9uIGFscmVhZHkgc3RhdGVzIHRoZSBiYXNlKQogICAgbWIgPSByZS5mdWxsbWF0Y2gociIoXHcrKV9cez8oXGQrKVx9PyIsIHIpCiAgICBpZiBtYiBhbmQgcmUuc3ViKHIiX1x7P1xkK1x9PyQiLCAiIiwgcCkgPT0gbWIuZ3JvdXAoMSk6CiAgICAgICAgcmV0dXJuIFRydWUsIHByZWQKICAgIGlmIF9mcmFjX3ZhbHVlKHIpIGlzIG5vdCBOb25lIGFuZCBfbGVhZGluZ19udW1iZXIocCkgaXMgbm90IE5vbmU6CiAgICAgICAgcCA9IF9sZWFkaW5nX251bWJlcihwKQogICAgcHYsIHJ2ID0gX2ZyYWNfdmFsdWUocCksIF9mcmFjX3ZhbHVlKHIpCiAgICBpZiBwdiBpcyBub3QgTm9uZSBhbmQgcnYgaXMgbm90IE5vbmU6CiAgICAgICAgcmV0dXJuIGFicyhwdiAtIHJ2KSA8PSAxZS02ICogbWF4KDEuMCwgYWJzKHJ2KSksIHByZWQKICAgIHJldHVybiBGYWxzZSwgcHJlZAoKCmRlZiBncmFkZShpdGVtLCBjb250ZW50KToKICAgICIiIlJldHVybiAoY29ycmVjdCwgZXh0cmFjdGVkKSBmb3Igb25lIGl0ZW0uIiIiCiAgICB0ID0gaXRlbVsidHlwZSJdCiAgICBpZiB0ID09ICJudW1lcmljIjoKICAgICAgICB2ID0gZXh0cmFjdF9udW1iZXIoY29udGVudCkKICAgICAgICByZXR1cm4gbnVtZXJpY19vayh2LCBpdGVtWyJhbnN3ZXIiXSwgaXRlbS5nZXQoInRvbCIsIDAuMDUpKSwgdgogICAgaWYgdCA9PSAiY2hvaWNlIjoKICAgICAgICBjID0gZXh0cmFjdF9jaG9pY2UoY29udGVudCkKICAgICAgICByZXR1cm4gYyA9PSBzdHIoaXRlbVsiYW5zd2VyIl0pLnVwcGVyKCksIGMKICAgIGlmIHQgPT0gImdzbThrIjoKICAgICAgICB2ID0gZXh0cmFjdF9udW1iZXIoY29udGVudCkKICAgICAgICByZXR1cm4gbnVtZXJpY19vayh2LCBpdGVtWyJhbnN3ZXIiXSwgMWUtNiksIHYKICAgIGlmIHQgPT0gIm1hdGgiOgogICAgICAgIHJldHVybiBtYXRoX29rKGNvbnRlbnQsIGl0ZW1bImFuc3dlciJdKQogICAgcmFpc2UgVmFsdWVFcnJvcihmInVua25vd24gdHlwZSB7dH0iKQo=
+"""Answer extraction and grading for the LLM eval."""
+import re
+
+NUM_RE = re.compile(r"[-+]?\d[\d,]*\.?\d*(?:[eE][-+]?\d+)?|[-+]?\.\d+")
+
+
+def strip_think(text):
+    """Remove inline <think>...</think> blocks (when reasoning is not split out)."""
+    text = text or ""
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
+    if "</think>" in text:  # opening tag consumed by the template
+        text = text.split("</think>", 1)[1]
+    return text.strip()
+
+
+def last_boxed(text):
+    """Return the content of the last \\boxed{...}, honoring nested braces."""
+    i = text.rfind("\\boxed")
+    if i < 0:
+        return None
+    j = text.find("{", i)
+    if j < 0:
+        return None
+    depth = 0
+    for k in range(j, len(text)):
+        if text[k] == "{":
+            depth += 1
+        elif text[k] == "}":
+            depth -= 1
+            if depth == 0:
+                return text[j + 1:k]
+    return None
+
+
+def answer_field(text):
+    """Return the text after the last 'ANSWER:' marker, or None."""
+    m = list(re.finditer(r"ANSWER\s*[:：]\s*(.+)", text, flags=re.I))
+    if not m:
+        return None
+    return m[-1].group(1).strip().strip("`*").strip()
+
+
+def to_number(s):
+    if s is None:
+        return None
+    s = s.replace("\\,", "").replace("{,}", "").replace("−", "-")
+    m = NUM_RE.findall(s)
+    if not m:
+        return None
+    try:
+        return float(m[0].replace(",", ""))
+    except ValueError:
+        return None
+
+
+def extract_number(text):
+    """ANSWER field first, then \\boxed, then the last number in the text."""
+    text = strip_think(text)
+    for cand in (answer_field(text), last_boxed(text)):
+        v = to_number(cand)
+        if v is not None:
+            return v
+    nums = NUM_RE.findall(text)
+    if not nums:
+        return None
+    try:
+        return float(nums[-1].replace(",", ""))
+    except ValueError:
+        return None
+
+
+def extract_choice(text):
+    text = strip_think(text)
+    for cand in (answer_field(text), last_boxed(text)):
+        if cand:
+            m = re.search(r"\b([A-D])\b", cand.upper())
+            if m:
+                return m.group(1)
+    m = re.findall(r"\b([A-D])\b", text)
+    return m[-1] if m else None
+
+
+def numeric_ok(pred, ref, tol):
+    if pred is None:
+        return False
+    ref = float(ref)
+    if ref == 0:
+        return abs(pred) <= tol
+    return abs(pred - ref) / abs(ref) <= tol
+
+
+def norm_math(s):
+    if s is None:
+        return None
+    s = s.strip().strip("$").strip()
+    s = re.sub(r"\\text\{\s*([^}]*)\}", r"\1", s)
+    s = re.sub(r"\\(?:mbox|mathrm)\{\s*([^}]*)\}", r"\1", s)
+    for a, b in (("\\dfrac", "\\frac"), ("\\tfrac", "\\frac"), ("\\left", ""), ("\\right", ""),
+                 ("^\\circ", ""), ("^{\\circ}", ""), ("\\degree", ""), ("\\%", ""), ("%", ""),
+                 ("\\!", ""), ("\\,", ""), ("\\;", ""), ("\\ ", ""), ("dollars", "")):
+        s = s.replace(a, b)
+    s = s.replace(" ", "").rstrip(".")
+    s = re.sub(r"\\frac(\d)(\d)", r"\\frac{\1}{\2}", s)
+    s = re.sub(r"\\sqrt(\d+)", r"\\sqrt{\1}", s)
+    if re.fullmatch(r"[a-zA-Z]=.+", s):
+        s = s.split("=", 1)[1]
+    return s
+
+
+def _frac_value(s):
+    m = re.fullmatch(r"(-?)\\frac\{(-?\d+)\}\{(-?\d+)\}", s)
+    if m:
+        v = int(m.group(2)) / int(m.group(3))
+        return -v if m.group(1) else v
+    try:
+        return float(s.replace(",", ""))
+    except ValueError:
+        return None
+
+
+def _as_set(s):
+    """'1,-2' -> frozenset for unordered root/solution lists, else None."""
+    if "," not in s or "(" in s or "[" in s or "\\{" in s:
+        return None
+    parts = [x for x in s.split(",") if x]
+    return frozenset(parts) if len(parts) > 1 else None
+
+
+def _leading_number(s):
+    """'12^{th}grade' -> '12' when the rest is only an ordinal/unit word."""
+    m = re.fullmatch(r"(-?\d+(?:\.\d+)?)(?:\^\{?(?:st|nd|rd|th)\}?|st|nd|rd|th)?[a-zA-Z]*", s)
+    return m.group(1) if m else None
+
+
+def math_ok(pred_text, ref):
+    text = strip_think(pred_text)
+    pred = last_boxed(text) or answer_field(text)
+    p, r = norm_math(pred), norm_math(ref)
+    if p is None:
+        return False, None
+    if p == r:
+        return True, pred
+    ps, rs = _as_set(p), _as_set(r)
+    if ps is not None and rs is not None:
+        return ps == rs, pred
+    # base subscript: '2516' vs '2516_8' (the question already states the base)
+    mb = re.fullmatch(r"(\w+)_\{?(\d+)\}?", r)
+    if mb and re.sub(r"_\{?\d+\}?$", "", p) == mb.group(1):
+        return True, pred
+    if _frac_value(r) is not None and _leading_number(p) is not None:
+        p = _leading_number(p)
+    pv, rv = _frac_value(p), _frac_value(r)
+    if pv is not None and rv is not None:
+        return abs(pv - rv) <= 1e-6 * max(1.0, abs(rv)), pred
+    return False, pred
+
+
+def grade(item, content):
+    """Return (correct, extracted) for one item."""
+    t = item["type"]
+    if t == "numeric":
+        v = extract_number(content)
+        return numeric_ok(v, item["answer"], item.get("tol", 0.05)), v
+    if t == "choice":
+        c = extract_choice(content)
+        return c == str(item["answer"]).upper(), c
+    if t == "gsm8k":
+        v = extract_number(content)
+        return numeric_ok(v, item["answer"], 1e-6), v
+    if t == "math":
+        return math_ok(content, item["answer"])
+    raise ValueError(f"unknown type {t}")

@@ -1,1 +1,53 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDcmVhdGUgYSBzeW50aGV0aWMgbWFudWZhY3R1cmluZyBwYWNrYWdlIGZvciB0ZXN0aW5nIG1mZ19jaGVjay5weS4KCk5PVCBhIHJlYWwgZGVzaWduLiBGaWxlcyBhcmUgbWluaW1hbCBSUy0yNzRYIC8gRXhjZWxsb24gLyBDU1Ygc3RhbmQtaW5zLgpVc2FnZTogbWtfbWZnX2ZpeHR1cmUucHkgPG91dHB1dCBmb2xkZXI+IFt2YXJpYW50XQp2YXJpYW50czogb2ssIG1pc3NpbmdfbGF5ZXIsIGRlc2lnX21pc21hdGNoLCBxdHlfbWlzbWF0Y2gsIHVuaXRfbWlzbWF0Y2gsIHRydW5jYXRlZCwgdmVyc2lvbl9taXNtYXRjaAoiIiIKaW1wb3J0IGNzdgppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKb3V0ID0gUGF0aChzeXMuYXJndlsxXSkKdmFyaWFudCA9IHN5cy5hcmd2WzJdIGlmIGxlbihzeXMuYXJndikgPiAyIGVsc2UgIm9rIgpvdXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1GYWxzZSkKdiA9ICJ2MC4xIgoKCmRlZiBnZXJiZXIodW5pdHM9Ik1NIiwgYm9keT0iWDBZMEQwMipcblgxMDAwMDAwMFkwRDAxKlxuIiwgZW5kPVRydWUpOgogICAgaGVhZCA9IGYiRzA0IHN5bnRoZXRpYyBmaXh0dXJlKlxuJUZTTEFYNDVZNDUqJVxuJU1Pe3VuaXRzfSolXG4lQUREMTBDLDAuMTUwMDAqJVxuRDEwKlxuIgogICAgcmV0dXJuIGhlYWQgKyBib2R5ICsgKCJNMDIqXG4iIGlmIGVuZCBlbHNlICIiKQoKCm91dGxpbmUgPSAiWDBZMEQwMipcblg1NjAwMDAwWTBEMDEqXG5YNTYwMDAwMFkyMTAwMDAwRDAxKlxuWDBZMjEwMDAwMEQwMSpcblgwWTBEMDEqXG4iCmxheWVycyA9IHsiR1RMIjogZ2VyYmVyKCksICJHQkwiOiBnZXJiZXIoKSwgIkdUTyI6IGdlcmJlcigpLCAiR0JPIjogZ2VyYmVyKCksICJHVFMiOiBnZXJiZXIoKSwgIkdCUyI6IGdlcmJlcigpLAogICAgICAgICAgIkdLTyI6IGdlcmJlcihib2R5PW91dGxpbmUpfQppZiB2YXJpYW50ID09ICJtaXNzaW5nX2xheWVyIjoKICAgIGxheWVycy5wb3AoIkdUUyIpCmlmIHZhcmlhbnQgPT0gInVuaXRfbWlzbWF0Y2giOgogICAgbGF5ZXJzWyJHQkwiXSA9IGdlcmJlcih1bml0cz0iSU4iKQppZiB2YXJpYW50ID09ICJ0cnVuY2F0ZWQiOgogICAgbGF5ZXJzWyJHVEwiXSA9IGdlcmJlcihlbmQ9RmFsc2UpCmZvciBleHQsIHR4dCBpbiBsYXllcnMuaXRlbXMoKToKICAgIG5hbWUgPSBmImZpeHR1cmVfeyd2MC4yJyBpZiAodmFyaWFudCA9PSAndmVyc2lvbl9taXNtYXRjaCcgYW5kIGV4dCA9PSAnR1RMJykgZWxzZSB2fS57ZXh0fSIKICAgIChvdXQgLyBuYW1lKS53cml0ZV90ZXh0KHR4dCkKCihvdXQgLyBmImZpeHR1cmVfe3Z9LkRSTCIpLndyaXRlX3RleHQoIk00OFxuTUVUUklDLFRaXG5UMDFDMC4zMDBcbiVcblQwMVxuWDEwLjBZNS4wXG5YMjAuMFk1LjBcbk0zMFxuIikKCmJvbSA9IFsoIkNvbW1lbnQiLCAiRGVzaWduYXRvciIsICJGb290cHJpbnQiLCAiUXVhbnRpdHkiLCAiTENTQyBQYXJ0ICMiKSwKICAgICAgICgiU0hUNDAtQUQxQiIsICJVMSIsICJERk4tNCIsICIxIiwgIkMyODQ4MzA2IiksCiAgICAgICAoIjEwMG5GIiwgIkMxLEMyLEMzIiwgIjA0MDIiLCAiMyIsICJDMTUyNSIpLAogICAgICAgKCI1LjFrIiwgIlIxLFIyIiwgIjA0MDIiLCAiMiIsICJDMjU5MDUiKV0KY3BsID0gWygiRGVzaWduYXRvciIsICJNaWQgWCIsICJNaWQgWSIsICJMYXllciIsICJSb3RhdGlvbiIpLAogICAgICAgKCJVMSIsICIyOCIsICIxMCIsICJUb3AiLCAiMCIpLCAoIkMxIiwgIjEwIiwgIjUiLCAiVG9wIiwgIjAiKSwgKCJDMiIsICIxMiIsICI1IiwgIlRvcCIsICIwIiksCiAgICAgICAoIkMzIiwgIjE0IiwgIjUiLCAiVG9wIiwgIjAiKSwgKCJSMSIsICI1IiwgIjE1IiwgIlRvcCIsICI5MCIpLCAoIlIyIiwgIjciLCAiMTUiLCAiVG9wIiwgIjkwIildCmlmIHZhcmlhbnQgPT0gImRlc2lnX21pc21hdGNoIjoKICAgIGNwbCA9IFtyIGZvciByIGluIGNwbCBpZiByWzBdICE9ICJDMyJdICsgWygiUjkiLCAiMzAiLCAiMTUiLCAiVG9wIiwgIjAiKV0KaWYgdmFyaWFudCA9PSAicXR5X21pc21hdGNoIjoKICAgIGJvbVsyXSA9ICgiMTAwbkYiLCAiQzEsQzIsQzMiLCAiMDQwMiIsICI0IiwgIkMxNTI1IikKZm9yIGZuYW1lLCByb3dzIGluICgoZiJCT01fZml4dHVyZV97dn0uY3N2IiwgYm9tKSwgKGYiQ1BMX2ZpeHR1cmVfe3Z9LmNzdiIsIGNwbCkpOgogICAgd2l0aCBvcGVuKG91dCAvIGZuYW1lLCAidyIsIG5ld2xpbmU9IiIpIGFzIGZoOgogICAgICAgIGNzdi53cml0ZXIoZmgpLndyaXRlcm93cyhyb3dzKQoob3V0IC8gIlJFQURNRV9GSVhUVVJFLnR4dCIpLndyaXRlX3RleHQoIlN5bnRoZXRpYyB0ZXN0IGZpeHR1cmUgZ2VuZXJhdGVkIGJ5IEtpcm8uIE5PVCBhIHJlYWwgZGVzaWduLlxuIikKcHJpbnQob3V0KQo=
+#!/usr/bin/env python3
+"""Create a synthetic manufacturing package for testing mfg_check.py.
+
+NOT a real design. Files are minimal RS-274X / Excellon / CSV stand-ins.
+Usage: mk_mfg_fixture.py <output folder> [variant]
+variants: ok, missing_layer, desig_mismatch, qty_mismatch, unit_mismatch, truncated, version_mismatch
+"""
+import csv
+import sys
+from pathlib import Path
+
+out = Path(sys.argv[1])
+variant = sys.argv[2] if len(sys.argv) > 2 else "ok"
+out.mkdir(parents=True, exist_ok=False)
+v = "v0.1"
+
+
+def gerber(units="MM", body="X0Y0D02*\nX10000000Y0D01*\n", end=True):
+    head = f"G04 synthetic fixture*\n%FSLAX45Y45*%\n%MO{units}*%\n%ADD10C,0.15000*%\nD10*\n"
+    return head + body + ("M02*\n" if end else "")
+
+
+outline = "X0Y0D02*\nX5600000Y0D01*\nX5600000Y2100000D01*\nX0Y2100000D01*\nX0Y0D01*\n"
+layers = {"GTL": gerber(), "GBL": gerber(), "GTO": gerber(), "GBO": gerber(), "GTS": gerber(), "GBS": gerber(),
+          "GKO": gerber(body=outline)}
+if variant == "missing_layer":
+    layers.pop("GTS")
+if variant == "unit_mismatch":
+    layers["GBL"] = gerber(units="IN")
+if variant == "truncated":
+    layers["GTL"] = gerber(end=False)
+for ext, txt in layers.items():
+    name = f"fixture_{'v0.2' if (variant == 'version_mismatch' and ext == 'GTL') else v}.{ext}"
+    (out / name).write_text(txt)
+
+(out / f"fixture_{v}.DRL").write_text("M48\nMETRIC,TZ\nT01C0.300\n%\nT01\nX10.0Y5.0\nX20.0Y5.0\nM30\n")
+
+bom = [("Comment", "Designator", "Footprint", "Quantity", "LCSC Part #"),
+       ("SHT40-AD1B", "U1", "DFN-4", "1", "C2848306"),
+       ("100nF", "C1,C2,C3", "0402", "3", "C1525"),
+       ("5.1k", "R1,R2", "0402", "2", "C25905")]
+cpl = [("Designator", "Mid X", "Mid Y", "Layer", "Rotation"),
+       ("U1", "28", "10", "Top", "0"), ("C1", "10", "5", "Top", "0"), ("C2", "12", "5", "Top", "0"),
+       ("C3", "14", "5", "Top", "0"), ("R1", "5", "15", "Top", "90"), ("R2", "7", "15", "Top", "90")]
+if variant == "desig_mismatch":
+    cpl = [r for r in cpl if r[0] != "C3"] + [("R9", "30", "15", "Top", "0")]
+if variant == "qty_mismatch":
+    bom[2] = ("100nF", "C1,C2,C3", "0402", "4", "C1525")
+for fname, rows in ((f"BOM_fixture_{v}.csv", bom), (f"CPL_fixture_{v}.csv", cpl)):
+    with open(out / fname, "w", newline="") as fh:
+        csv.writer(fh).writerows(rows)
+(out / "README_FIXTURE.txt").write_text("Synthetic test fixture generated by Kiro. NOT a real design.\n")
+print(out)

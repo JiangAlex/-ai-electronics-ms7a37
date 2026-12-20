@@ -1,1 +1,98 @@
-IyBUTkdTZXR0aW5nCgo+IOi/lOWbniBbU0lNVUxBVElPTiDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9TSU1VTEFUSU9OLm1kKQoKIyMg5a6a5LmJCgrku7/nnJ/lm77pobUgLSDku7/nnJ/orr7nva4KCioq5Lu/55yf5Zu+6aG15LiT5pyJ55qE5Lu/55yf6K6+572uKirvvIzkuIDkuKrku7/nnJ/pobXlj6rmnInkuIDooYzvvIhgdHlwZToiTkdfU0VUVElORyJg77yJ77ya5oqKIEFDIC8gREMgLyBUUiDkuInnsbvln7rnoYAK5YiG5p6Q55qE5Y+C5pWw44CB6JKZ54m55Y2h5rSb77yIYG1jU2V0dGluZ2DvvInkuI7mnIDlnY/mg4XlhrXvvIhgd2NTZXR0aW5nYO+8ieS4pOexu+e7n+iuoeWIhuaekOiuvue9ruOAgeW9k+WJjemAieS4reeahOWIhuaekArnsbvlnovvvIhgY3VycmVudFNldHRpbmdg77yJ5Lul5Y+K5ZCE5YiG5p6Q5ZCv5Yqo5oyJ6ZKu55qE56aB55So54q25oCB5pS25Zyo5LiA5aSE44CCCgrovb3ojbflkKsgNyDkuKrlrZfmrrXvvJpgYWNTZXR0aW5nYCAvIGBkY1NldHRpbmdgIC8gYHRyU2V0dGluZ2AgLyBgbWNTZXR0aW5nYCAvIGB3Y1NldHRpbmdgIC8KYGN1cnJlbnRTZXR0aW5nYCAvIGBzdGFydERpc2FibGVg44CCCuKaoO+4jyDlj4LmlbDlj5blgLzmmK8qKuW4puWNleS9jeeahOWtl+espuS4sioq77yI5aaCIGA1MDBg44CBYDVHYOOAgWAyNW1g77yJ6ICM5LiN5piv5pWw5a2X77ybYGRjU2V0dGluZy5zb3VyY2VTdGF0dXNgCueahOaegeaAp+S5n+WuueaYk+iusOWPje+8iOingeWtl+auteivtOaYju+8ieOAggrlpJblo7PnmoQgYGlkYCAqKuWbuuWumuS4uuexu+Wei+WQjSBgTkdfU0VUVElOR2AqKu+8iOWQjCBDQU5WQVPvvInvvIzkuI3mmK/pmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277ybCui/meexu+WbuuWumuWNleS+iyBpZCDnmoTlvaLmgIHkuI7liKTliKvop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKeOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGFjU2V0dGluZyB8IGB7IGFjQW5hbHlzaXNUeXBlOiBUQWNBbmFseXNpc1R5cGU7IGZyZU11bHQ6IHN0cmluZzsgc3RhcnRGcmVxdWVuY3k6IHN0cmluZzsgc3RvcEZyZXF1ZW5jeTogc3RyaW5nOyBjb21wYXRNb2RlPzogVENvbXBhdE1vZGUgfWAgfCDinJMgfCAtIHwg5Lqk5rWB5YiG5p6Q77yIQUPvvInorr7nva4gfAp8IGRjU2V0dGluZyB8IHsgZGNTb3VyY2VEYXRhMTogW1REQ1NvdXJjZURhdGFdKC4uL1JFRkVSRU5DRS90ZGMtc291cmNlLWRhdGEubWQpOyBkY1NvdXJjZURhdGEyOiBbVERDU291cmNlRGF0YV0oLi4vUkVGRVJFTkNFL3RkYy1zb3VyY2UtZGF0YS5tZCk7IHNvdXJjZVN0YXR1czogYm9vbGVhbjsgY29tcGF0TW9kZT86IFRDb21wYXRNb2RlIH0gfCDinJMgfCAtIHwg55u05rWB5omr5o+P77yIREPvvInorr7nva4gfAp8IHRyU2V0dGluZyB8IGB7IHRpbWVTdGVwOiBzdHJpbmc7IHN0b3BUaW1lOiBzdHJpbmc7IHN0YXJ0VGltZTogc3RyaW5nOyBtYXhUaW1lU3RlcDogc3RyaW5nOyBjYWxjRGNCaWFzUG9pbnQ6IGJvb2xlYW47IGNvbXBhdE1vZGU/OiBUQ29tcGF0TW9kZSB9YCB8IOKckyB8IC0gfCDnnqzmgIHliIbmnpDvvIhUUu+8ieiuvue9riB8CnwgbWNTZXR0aW5nIHwgYFRNQ1NldHRpbmdgIHwg4pyTIHwgLSB8IOiSmeeJueWNoea0m+WIhuaekOiuvue9riB8Cnwgd2NTZXR0aW5nIHwgYFRXQ1NldHRpbmdgIHwg4pyTIHwgLSB8IOacgOWdj+aDheWGteWIhuaekOiuvue9riB8CnwgY3VycmVudFNldHRpbmcgfCBgVEN1cnJlbnRTZXR0aW5nYCB8IOKckyB8IC0gfCDlvZPliY3pgInkuK3nmoTku7/nnJ/nsbvlnovvvIjlj5blgLzop4EgVEN1cnJlbnRTZXR0aW5n77yaQUMgLyBEQyAvIFRSIC8gTU9OVEUgQ0FSTE8gLyBXT1JTVCBDQVNF77yJIHwKfCBzdGFydERpc2FibGUgfCBgeyBba2V5OiBzdHJpbmddOiBib29sZWFuIH1gIHwg4pyTIHwgLSB8IOWQhOS7v+ecn+exu+Wei+WQr+WKqOaMiemSrueahOemgeeUqOeKtuaAge+8mumUruS4uuS7v+ecn+exu+Wei++8iOWmgiBgRENgIC8gYEFDYCAvIGB0cmDvvInvvIzlgLzkuLogdHJ1ZSDooajnpLror6XnsbvlnovnpoHmraLlkK/liqggfAoKIyMg5a+56LGh5a2X5q615oiQ5ZGYCgrku6XkuIvlrZfmrrXnmoTnsbvlnovmmK/lhoXogZTlr7nosaHvvIzmiJDlkZjlrprkuYnlpoLkuIvvvJoKCiMjIyBgYWNTZXR0aW5nYAoK5Lqk5rWB5YiG5p6Q77yIQUPvvInorr7nva4KCnwg5oiQ5ZGYIHwg57G75Z6LIHwg5b+F6ZyAIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBhY0FuYWx5c2lzVHlwZSB8IGBUQWNBbmFseXNpc1R5cGVgIHwg4pyTIHwg5omr5o+P57G75Z6L77yaREVDIOWNgeWAjemikeeoiyAvIE9DVCDlgI3popHnqIsgLyBMSU4g57q/5oCnIHwKfCBmcmVNdWx0IHwgYHN0cmluZ2AgfCDinJMgfCDmr4/moaPph4fmoLfngrnmlbDvvIgqKuaXoOmHj+e6sioq77yM55u05o6l5L2c5Li6IGAuYWNgIOeahOesrCAyIOS4quWPguaVsO+8ie+8jOWmgiBgMTBgIOKAlOKAlOmFjeWQiCBERUMg5Y2z5q+P5Y2B5YCN6aKR56iLIDEwIOeCuSB8Cnwgc3RhcnRGcmVxdWVuY3kgfCBgc3RyaW5nYCB8IOKckyB8IOi1t+Wni+mikeeOh++8muW4puWNleS9jeeahOaVsOWAvO+8jOWmgiBgNTAwYOOAgWAxa2AgfAp8IHN0b3BGcmVxdWVuY3kgfCBgc3RyaW5nYCB8IOKckyB8IOe7iOatoumikeeOh++8muW4puWNleS9jeeahOaVsOWAvO+8jOWmgiBgNUdgIHwKfCBjb21wYXRNb2RlIHwgYFRDb21wYXRNb2RlYCB8ICB8IOWFvOWuueaooeW8jyB8CgojIyMgYGRjU2V0dGluZ2AKCuebtOa1geaJq+aPj++8iERD77yJ6K6+572uCgp8IOaIkOWRmCB8IOexu+WeiyB8IOW/hemcgCB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgZGNTb3VyY2VEYXRhMSB8IGBURENTb3VyY2VEYXRhYCB8IOKckyB8IOesrOS4gOS4quaJq+aPj+a6kO+8mioqYHNvdXJjZVN0YXR1c2Ag5Li6IGB0cnVlYCDml7blj6rmiavlroMqKu+8m+S4uiBgZmFsc2VgIOaXtuWug+WPguS4juWPjOa6kOW1jOWll+aJq+aPjyB8CnwgZGNTb3VyY2VEYXRhMiB8IGBURENTb3VyY2VEYXRhYCB8IOKckyB8IOesrOS6jOS4quaJq+aPj+a6kO+8muWPquWcqCBgc291cmNlU3RhdHVzYCDkuLogYGZhbHNlYO+8iOWPjOa6kOW1jOWll++8ieaXtuWPguS4juaJq+aPjyB8Cnwgc291cmNlU3RhdHVzIHwgYGJvb2xlYW5gIHwg4pyTIHwg4pqg77iPICoq5p6B5oCn5a655piT6K6w5Y+NKirvvJpgdHJ1ZWAg4oeSICoq5Y+q5omrIGBkY1NvdXJjZURhdGExYCoq77yI5ZG95Luk6YeM5Y+q5Ye6546wIGBkMS5zb3VyY2VOYW1lYCAvIGBzdGFydFZhbHVlYCAvIGBzdG9wVmFsdWVgIC8gYGluY3JlbWVudGDvvInvvJtgZmFsc2VgIOKHkiAqKuS4pOa6kOWBmuW1jOWll+aJq+aPjyoqIO+8iOWRveS7pOWQqyA4IOS4quWPguaVsO+8jGBkY1NvdXJjZURhdGExYCDkuI4gYGRjU291cmNlRGF0YTJgIOaLvOaOpe+8ieOAgiDkvp3mja7vvJrku7/nnJ/nvZHooajnlJ/miJDml7YgYERDYCDliIbmlK/nmoTooYzkuLrjgIIgfAp8IGNvbXBhdE1vZGUgfCBgVENvbXBhdE1vZGVgIHwgIHwg5YW85a655qih5byPIHwKCiMjIyBgdHJTZXR0aW5nYAoK556s5oCB5YiG5p6Q77yIVFLvvInorr7nva4KCnwg5oiQ5ZGYIHwg57G75Z6LIHwg5b+F6ZyAIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCB0aW1lU3RlcCB8IGBzdHJpbmdgIHwg4pyTIHwg5Lu/55yf5q2l6ZW/77ya5bim5Y2V5L2N55qE5pWw5YC877yM5aaCIGA1dWAgfAp8IHN0b3BUaW1lIHwgYHN0cmluZ2AgfCDinJMgfCDnu4jmraLml7bpl7TvvJrluKbljZXkvY3nmoTmlbDlgLzvvIzlpoIgYDI1bWAgfAp8IHN0YXJ0VGltZSB8IGBzdHJpbmdgIHwg4pyTIHwg6LW35aeL5pe26Ze077ya5bim5Y2V5L2N55qE5pWw5YC877yM6YCa5bi45Li6IGAwYCB8CnwgbWF4VGltZVN0ZXAgfCBgc3RyaW5nYCB8IOKckyB8IOacgOWkp+atpemVv++8muW4puWNleS9jeeahOaVsOWAvO+8m+S4uuepuuihqOekuuS4jemZkOWItiB8CnwgY2FsY0RjQmlhc1BvaW50IHwgYGJvb2xlYW5gIHwg4pyTIHwgIHwKfCBjb21wYXRNb2RlIHwgYFRDb21wYXRNb2RlYCB8ICB8IOWFvOWuueaooeW8jyB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG5nLXNldHRpbmcuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBhY1NldHRpbmdgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGNTZXR0aW5nYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRyU2V0dGluZ2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBtY1NldHRpbmdgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgd2NTZXR0aW5nYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGN1cnJlbnRTZXR0aW5nYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0YXJ0RGlzYWJsZWA6IOW/hemcgOWtl+autSB8CnwgZW51bSB8IEVSUk9SIHwgYGN1cnJlbnRTZXR0aW5nYDog5YWB6K645YC8OiBBQywgREMsIFRSLCBNT05URSBDQVJMTywgV09SU1QgQ0FTRSB8CgojIyMg5YaF5bWM57uT5p6ECgrmraTlm77lhYPljIXlkKvku6XkuIvlhoXltYznu5PmnoTvvJoKCi0g5YaF5bWM57G75Z6LOiBbVERDU291cmNlRGF0YV0oLi4vLi4vcHJpbWl0aXZlcy9SRUZFUkVOQ0UvdGRjLXNvdXJjZS1kYXRhLm1kKQoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvU0lNVUxBVElPTi90bmctc2V0dGluZy5tZCkKCg==
+# TNGSetting
+
+> 返回 [SIMULATION 图元索引](../../documents/SIMULATION.md)
+
+## 定义
+
+仿真图页 - 仿真设置
+
+**仿真图页专有的仿真设置**，一个仿真页只有一行（`type:"NG_SETTING"`）：把 AC / DC / TR 三类基础
+分析的参数、蒙特卡洛（`mcSetting`）与最坏情况（`wcSetting`）两类统计分析设置、当前选中的分析
+类型（`currentSetting`）以及各分析启动按钮的禁用状态收在一处。
+
+载荷含 7 个字段：`acSetting` / `dcSetting` / `trSetting` / `mcSetting` / `wcSetting` /
+`currentSetting` / `startDisable`。
+⚠️ 参数取值是**带单位的字符串**（如 `500`、`5G`、`25m`）而不是数字；`dcSetting.sourceStatus`
+的极性也容易记反（见字段说明）。
+外壳的 `id` **固定为类型名 `NG_SETTING`**（同 CANVAS），不是随机 16 位十六进制；
+这类固定单例 id 的形态与判别见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| acSetting | `{ acAnalysisType: TAcAnalysisType; freMult: string; startFrequency: string; stopFrequency: string; compatMode?: TCompatMode }` | ✓ | - | 交流分析（AC）设置 |
+| dcSetting | { dcSourceData1: [TDCSourceData](../REFERENCE/tdc-source-data.md); dcSourceData2: [TDCSourceData](../REFERENCE/tdc-source-data.md); sourceStatus: boolean; compatMode?: TCompatMode } | ✓ | - | 直流扫描（DC）设置 |
+| trSetting | `{ timeStep: string; stopTime: string; startTime: string; maxTimeStep: string; calcDcBiasPoint: boolean; compatMode?: TCompatMode }` | ✓ | - | 瞬态分析（TR）设置 |
+| mcSetting | `TMCSetting` | ✓ | - | 蒙特卡洛分析设置 |
+| wcSetting | `TWCSetting` | ✓ | - | 最坏情况分析设置 |
+| currentSetting | `TCurrentSetting` | ✓ | - | 当前选中的仿真类型（取值见 TCurrentSetting：AC / DC / TR / MONTE CARLO / WORST CASE） |
+| startDisable | `{ [key: string]: boolean }` | ✓ | - | 各仿真类型启动按钮的禁用状态：键为仿真类型（如 `DC` / `AC` / `tr`），值为 true 表示该类型禁止启动 |
+
+## 对象字段成员
+
+以下字段的类型是内联对象，成员定义如下：
+
+### `acSetting`
+
+交流分析（AC）设置
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| acAnalysisType | `TAcAnalysisType` | ✓ | 扫描类型：DEC 十倍频程 / OCT 倍频程 / LIN 线性 |
+| freMult | `string` | ✓ | 每档采样点数（**无量纲**，直接作为 `.ac` 的第 2 个参数），如 `10` ——配合 DEC 即每十倍频程 10 点 |
+| startFrequency | `string` | ✓ | 起始频率：带单位的数值，如 `500`、`1k` |
+| stopFrequency | `string` | ✓ | 终止频率：带单位的数值，如 `5G` |
+| compatMode | `TCompatMode` |  | 兼容模式 |
+
+### `dcSetting`
+
+直流扫描（DC）设置
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| dcSourceData1 | `TDCSourceData` | ✓ | 第一个扫描源：**`sourceStatus` 为 `true` 时只扫它**；为 `false` 时它参与双源嵌套扫描 |
+| dcSourceData2 | `TDCSourceData` | ✓ | 第二个扫描源：只在 `sourceStatus` 为 `false`（双源嵌套）时参与扫描 |
+| sourceStatus | `boolean` | ✓ | ⚠️ **极性容易记反**：`true` ⇒ **只扫 `dcSourceData1`**（命令里只出现 `d1.sourceName` / `startValue` / `stopValue` / `increment`）；`false` ⇒ **两源做嵌套扫描** （命令含 8 个参数，`dcSourceData1` 与 `dcSourceData2` 拼接）。 依据：仿真网表生成时 `DC` 分支的行为。 |
+| compatMode | `TCompatMode` |  | 兼容模式 |
+
+### `trSetting`
+
+瞬态分析（TR）设置
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| timeStep | `string` | ✓ | 仿真步长：带单位的数值，如 `5u` |
+| stopTime | `string` | ✓ | 终止时间：带单位的数值，如 `25m` |
+| startTime | `string` | ✓ | 起始时间：带单位的数值，通常为 `0` |
+| maxTimeStep | `string` | ✓ | 最大步长：带单位的数值；为空表示不限制 |
+| calcDcBiasPoint | `boolean` | ✓ |  |
+| compatMode | `TCompatMode` |  | 兼容模式 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tng-setting.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `acSetting`: 必需字段 |
+| required | ERROR | `dcSetting`: 必需字段 |
+| required | ERROR | `trSetting`: 必需字段 |
+| required | ERROR | `mcSetting`: 必需字段 |
+| required | ERROR | `wcSetting`: 必需字段 |
+| required | ERROR | `currentSetting`: 必需字段 |
+| required | ERROR | `startDisable`: 必需字段 |
+| enum | ERROR | `currentSetting`: 允许值: AC, DC, TR, MONTE CARLO, WORST CASE |
+
+### 内嵌结构
+
+此图元包含以下内嵌结构：
+
+- 内嵌类型: [TDCSourceData](../../primitives/REFERENCE/tdc-source-data.md)
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION/tng-setting.md)
+

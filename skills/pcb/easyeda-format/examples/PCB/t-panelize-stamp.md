@@ -1,1 +1,15 @@
-IyBUUGFuZWxpemVTdGFtcCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUEFORUxJWkVfU1RBTVAiLCJ0aWNrZXQiOjI3LCJpZCI6ImFhZTQ0ZjA2ZjkxY2QyZjcifXx8eyJvbiI6dHJ1ZSwic3RhbXBIb2xlR3JvdXBRdWFudGl0eSI6Miwic3RhbXBIb2xlRGlhbWV0ZXIiOjIwLCJzdGFtcEhvbGVRdWFudGl0eVBlckdyb3VwIjozLCJzdGFtcEhvbGVTcGFjaW5nIjo1MCwiY2VudGVyX3BlcmNlbnQiOlswLjMzMzMsMC42NjY3XX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3BhbmVsaXplX3N0YW1wLm1kKQoK
+# TPanelizeStamp 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PANELIZE_STAMP","ticket":27,"id":"aae44f06f91cd2f7"}||{"on":true,"stampHoleGroupQuantity":2,"stampHoleDiameter":20,"stampHoleQuantityPerGroup":3,"stampHoleSpacing":50,"center_percent":[0.3333,0.6667]}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/panelize_stamp.md)
+

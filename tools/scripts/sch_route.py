@@ -1,1 +1,386 @@
-IiIiR3JpZCByb3V0ZXIgZm9yIHRvb2xzL3NjcmlwdHMvc2NoX2RyYXcucHkgKEtpcm8gMjAyNi0xMi0xMTsgbW92ZWQgZnJvbSB0aGUgV2F2ZXNoYXJlIGNvdXJzZSkuCgpSdWxlcywgc28gdGhhdCBub3RoaW5nIGpvaW5zIGJ5IGFjY2lkZW50IGluIEVhc3lFREE6CiAgKiB3aXJlcyBydW4gaG9yaXpvbnRhbGx5IC8gdmVydGljYWxseSBvbiBhIDUtdW5pdCBncmlkIChTQ0ggdW5pdCA9IDEwIG1pbCk7CiAgKiBhIHdpcmUgbmV2ZXIgZW50ZXJzIGEgcGFydCBib2R5LCBuZXZlciB0b3VjaGVzIGFub3RoZXIgbmV0J3MgcGluIG9yIGl0cyBzdHViLCBuZXZlciBiZW5kcyBvcgogICAgZW5kcyBvbiBhbm90aGVyIG5ldCdzIHdpcmU7IGl0IG1heSBjcm9zcyBhbm90aGVyIG5ldCdzIHN0cmFpZ2h0IHdpcmUgYXQgYSByaWdodCBhbmdsZQogICAgKEVhc3lFREEgZG9lcyBub3Qgam9pbiBwbGFpbiBjcm9zc2luZ3MpOwogICogZXZlcnkgcGluIGxlYXZlcyBpdHMgYm9keSBzdHJhaWdodCBvdXQgZm9yIG9uZSBzdHViICgyMCkgYmVmb3JlIHR1cm5pbmc7CiAgKiBlYWNoIGdyb3VuZCBwaW4gZ2V0cyBpdHMgb3duIGdyb3VuZCBzeW1ib2w7IGVhY2ggb3RoZXIgcG93ZXIgbmV0IGdldHMgb25lIHBvd2VyIHN5bWJvbCBwZXIKICAgIGdyb3VwIG9mIG5lYXJieSBwaW5zICgyMDI2LTEyLTE0OiBwaW5zIGZ1cnRoZXIgYXBhcnQgdGhhbiBQT1dFUl9HUk9VUCBnZXQgdGhlaXIgb3duIHN5bWJvbCwKICAgIHNhbWUgbmFtZSA9IHNhbWUgbmV0LCBpbnN0ZWFkIG9mIG9uZSBsb25nIHdpcmUgYWNyb3NzIHRoZSBibG9jayk7CiAgICBuZXRzIHRoYXQgYWxzbyBleGlzdCBvdXRzaWRlIHRoZSBibG9jayBnZXQgb25lIG5ldCBsYWJlbDsgb25lLXBpbiBuZXRzIGdldCBzdHViICsgbGFiZWw7CiAgKiBhIG5ldCB3aXRoIG5vIGNsZWFuIHBhdGggZmFsbHMgYmFjayB0byBzdHViICsgbGFiZWwgb24gZXZlcnkgcGluIChyZXBvcnRlZCwgc3RpbGwgY29ubmVjdGVkKS4KIiIiCmltcG9ydCBoZWFwcQppbXBvcnQgbWF0aAppbXBvcnQgb3MKCkcgPSA1ClNUVUIgPSAyMAojIDIwMjYtMTItMTQgKFJlZG1pbmUgIzE1NSwgRzIgWjEgcmFuID4xNTAgcyAvIDQwMCBNQiBvbiBvbmUgbmV0KTogc2VhcmNoZXMgYXJlIEEqIHdpdGggYQojIG5vZGUgYnVkZ2V0OyBvdmVyIGJ1ZGdldCB0aGUgbmV0IGZhbGxzIGJhY2sgdG8gc3R1YiArIGxhYmVsIGluc3RlYWQgb2Ygc2VhcmNoaW5nIGZvcmV2ZXIuClNFQVJDSF9NQVhfUE9QUyA9IGludChvcy5lbnZpcm9uLmdldCgiU0NIX1JPVVRFX01BWF9QT1BTIiwgIjE1MDAwMCIpKQpQT1dFUl9HUk9VUCA9IGludChvcy5lbnZpcm9uLmdldCgiU0NIX1JPVVRFX1BPV0VSX0dST1VQIiwgIjMwMCIpKSAgIyBTQ0ggdW5pdHMKCgpjbGFzcyBTZWFyY2hCdWRnZXQoUnVudGltZUVycm9yKToKICAgICIiIkEgc2luZ2xlIHNlYXJjaCB1c2VkIHVwIFNFQVJDSF9NQVhfUE9QUzsgdGhlIGNhbGxlciBmYWxscyBiYWNrIHRvIGxhYmVscy4iIiIKCgpkZWYgcGluX2RpcnMocHRzLCBheCwgYXkpOgogICAgIiIiV2hpY2ggd2F5IGVhY2ggcGluIGxlYXZlcyB0aGUgYm9keSAoc2FtZSBydWxlIGFzIHRoZSBjb3Vyc2UgYmxvY2tfYnVpbGQuanMpLiIiIgogICAgeHMsIHlzID0gW3BbMF0gZm9yIHAgaW4gcHRzLnZhbHVlcygpXSwgW3BbMV0gZm9yIHAgaW4gcHRzLnZhbHVlcygpXQogICAgbW54LCBteHgsIG1ueSwgbXh5ID0gbWluKHhzKSwgbWF4KHhzKSwgbWluKHlzKSwgbWF4KHlzKQogICAgY3gsIGN5ID0gKG1ueCArIG14eCkgLyAyLCAobW55ICsgbXh5KSAvIDIKICAgIG91dCA9IHt9CiAgICBmb3IgbiwgKHgsIHkpIGluIHB0cy5pdGVtcygpOgogICAgICAgIGlmIG14eCAtIG1ueCA8IDAuNSBhbmQgbGVuKHB0cykgPiAyOiBkID0gImxlZnQiIGlmIHggPCBheCBlbHNlICJyaWdodCIKICAgICAgICBlbGlmIG14eCAtIG1ueCA+IDAuNSBhbmQgYWJzKHggLSBtbngpIDwgMC41OiBkID0gImxlZnQiCiAgICAgICAgZWxpZiBteHggLSBtbnggPiAwLjUgYW5kIGFicyh4IC0gbXh4KSA8IDAuNTogZCA9ICJyaWdodCIKICAgICAgICBlbGlmIG14eSAtIG1ueSA+IDAuNSBhbmQgYWJzKHkgLSBteHkpIDwgMC41OiBkID0gInVwIgogICAgICAgIGVsaWYgbXh5IC0gbW55ID4gMC41IGFuZCBhYnMoeSAtIG1ueSkgPCAwLjU6IGQgPSAiZG93biIKICAgICAgICBlbHNlOgogICAgICAgICAgICBkeCwgZHkgPSB4IC0gY3gsIHkgLSBjeQogICAgICAgICAgICBkID0gKCJsZWZ0IiBpZiBkeCA8IDAgZWxzZSAicmlnaHQiKSBpZiBhYnMoZHgpID49IGFicyhkeSkgZWxzZSAoInVwIiBpZiBkeSA+IDAgZWxzZSAiZG93biIpCiAgICAgICAgb3V0W25dID0gZAogICAgcmV0dXJuIG91dAoKCkRJUlYgPSB7ImxlZnQiOiAoLTEsIDApLCAicmlnaHQiOiAoMSwgMCksICJ1cCI6ICgwLCAxKSwgImRvd24iOiAoMCwgLTEpfQoKCmNsYXNzIFJvdXRlcjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBzcGVjLCBwaW5zLCBhbmNob3JzKToKICAgICAgICBzZWxmLnNwZWMgPSBzcGVjCiAgICAgICAgc2VsZi5waW5zID0ge30gICAgICAjICJSMS0xIiAtPiAoeCwgeSwgZGlyKQogICAgICAgIHNlbGYuYm9keSA9IHNldCgpICAgIyBibG9ja2VkIGNlbGxzIChwYXJ0IGJvZGllcywgc3ltYm9sIGdyYXBoaWNzKQogICAgICAgIHNlbGYub3duZXIgPSB7fSAgICAgIyBibG9ja2VkIGNlbGwgLT4gd2hhdCBibG9ja3MgaXQgKGZvciBlcnJvciBtZXNzYWdlcykKICAgICAgICBzZWxmLnBpbl9uZXQgPSB7fSAgICMgY2VsbCAtPiBuZXQgb2YgdGhlIHBpbiB0aGVyZSAoIiIgZm9yIG5jKQogICAgICAgIHNlbGYud2lyZSA9IHt9ICAgICAgIyBjZWxsIC0+IHsibmV0IiwgImRpcnMiOiBzZXQsICJub2RlIjogYm9vbH0KICAgICAgICBzZWxmLnBhdGhzLCBzZWxmLmZsYWdzLCBzZWxmLmxhYmVscyA9IFtdLCBbXSwgW10KICAgICAgICBmb3IgcCBpbiBzcGVjWyJwYXJ0cyJdOgogICAgICAgICAgICBwdHMgPSB7cVsibnVtIl06IChyb3VuZChxWyJ4Il0gLyBHKSAqIEcsIHJvdW5kKHFbInkiXSAvIEcpICogRykgZm9yIHEgaW4gcGluc1twWyJyZWYiXV19CiAgICAgICAgICAgIGF4LCBheSA9IGFuY2hvcnNbcFsicmVmIl1dCiAgICAgICAgICAgIGdlbyA9IFtxIGZvciBxIGluIHBpbnNbcFsicmVmIl1dIGlmIHEuZ2V0KCJzaWRlIikgYW5kIHEuZ2V0KCJiYm94IildCiAgICAgICAgICAgIGlmIGxlbihnZW8pID09IGxlbihwaW5zW3BbInJlZiJdXSkgYW5kIGdlbzoKICAgICAgICAgICAgICAgICMgMjAyNi0xMi0xMjogb2ZmaWNpYWwgZ2VvbWV0cnkgZnJvbSBTQ0hfU291cmNlUGluLmdldEdlb21ldHJ5IChzaWRlICsgYm9keSBib3gpCiAgICAgICAgICAgICAgICBkaXJzID0ge3FbIm51bSJdOiBxWyJzaWRlIl0gZm9yIHEgaW4gZ2VvfQogICAgICAgICAgICAgICAgY2VsbHMgPSBzZXQoKQogICAgICAgICAgICAgICAgZm9yIGJ4MCwgYnkwLCBieDEsIGJ5MSBpbiB7dHVwbGUocVsiYmJveCJdKSBmb3IgcSBpbiBnZW99OiAgICMgb25lIGJveCBwZXIgdW5pdAogICAgICAgICAgICAgICAgICAgIGNlbGxzIHw9IHsoY3ggKiBHLCBjeSAqIEcpIGZvciBjeCBpbiByYW5nZShtYXRoLmZsb29yKGJ4MCAvIEcpLCBtYXRoLmNlaWwoYngxIC8gRykgKyAxKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgY3kgaW4gcmFuZ2UobWF0aC5mbG9vcihieTAgLyBHKSwgbWF0aC5jZWlsKGJ5MSAvIEcpICsgMSl9CiAgICAgICAgICAgICAgICAjIDIwMjYtMTItMTI6IHNvbWUgc3ltYm9scyAoZS5nLiBKOSBDMjk0MTIzMyBtb3VudGluZyBwYWRzKSBwdXQgYSBwaW4gZW5kIGluc2lkZQogICAgICAgICAgICAgICAgIyB0aGVpciBvd24gYm9keSBib3g7IGtlZXAgdGhhdCBwaW4ncyBvdXR3YXJkIHN0dWIgZnJlZSBvZiBpdHMgb3duIGJvZHkKICAgICAgICAgICAgICAgIGZvciBxIGluIGdlbzoKICAgICAgICAgICAgICAgICAgICBpZiBub3Qgc3BlY1sibmV0cyJdLmdldChmIntwWydyZWYnXX0te3FbJ251bSddfSIpOiBjb250aW51ZSAgICMgbmM6IGtlZXAgYm9keQogICAgICAgICAgICAgICAgICAgIHgsIHkgPSBwdHNbcVsibnVtIl1dCiAgICAgICAgICAgICAgICAgICAgZHgsIGR5ID0gRElSVltxWyJzaWRlIl1dCiAgICAgICAgICAgICAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMSwgU1RVQiAvLyBHICsgMik6CiAgICAgICAgICAgICAgICAgICAgICAgIGNlbGxzLmRpc2NhcmQoKHggKyBkeCAqIEcgKiBpLCB5ICsgZHkgKiBHICogaSkpCiAgICAgICAgICAgICAgICBmb3IgcSBpbiBnZW86ICAgIyB0aGUgZHJhd24gcGluIGxpbmUgYmV0d2VlbiB0aGUgYm9keSBlZGdlIGFuZCB0aGUgcGluIGVuZAogICAgICAgICAgICAgICAgICAgIHgsIHkgPSBwdHNbcVsibnVtIl1dCiAgICAgICAgICAgICAgICAgICAgZHgsIGR5ID0gRElSVltxWyJzaWRlIl1dCiAgICAgICAgICAgICAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMSwgbWF4KDEsIGludChyb3VuZCgocS5nZXQoImxlbmd0aCIpIG9yIDEwKSAvIEcpKSkgKyAxKToKICAgICAgICAgICAgICAgICAgICAgICAgY2VsbHMuYWRkKCh4IC0gZHggKiBHICogaSwgeSAtIGR5ICogRyAqIGkpKQogICAgICAgICAgICAgICAgZm9yIGMgaW4gY2VsbHM6CiAgICAgICAgICAgICAgICAgICAgc2VsZi5ib2R5LmFkZChjKQogICAgICAgICAgICAgICAgICAgIHNlbGYub3duZXIuc2V0ZGVmYXVsdChjLCBmIntwWydyZWYnXX0g55qE5pys6auUIikKICAgICAgICAgICAgICAgIGZvciBuLCAoeCwgeSkgaW4gcHRzLml0ZW1zKCk6CiAgICAgICAgICAgICAgICAgICAga2V5ID0gZiJ7cFsncmVmJ119LXtufSIKICAgICAgICAgICAgICAgICAgICBzZWxmLnBpbnNba2V5XSA9ICh4LCB5LCBkaXJzW25dKQogICAgICAgICAgICAgICAgICAgIHNlbGYuYm9keS5kaXNjYXJkKCh4LCB5KSkKICAgICAgICAgICAgICAgICAgICBzZWxmLnBpbl9uZXRbKHgsIHkpXSA9IHNwZWNbIm5ldHMiXS5nZXQoa2V5LCAiIikKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGRpcnMgPSBwaW5fZGlycyhwdHMsIGF4LCBheSkKICAgICAgICAgICAgeHMsIHlzID0gW3ZbMF0gZm9yIHYgaW4gcHRzLnZhbHVlcygpXSwgW3ZbMV0gZm9yIHYgaW4gcHRzLnZhbHVlcygpXQogICAgICAgICAgICB4MCwgeDEsIHkwLCB5MSA9IG1pbih4cyksIG1heCh4cyksIG1pbih5cyksIG1heCh5cykKICAgICAgICAgICAgc2lkZXMgPSBzZXQoZGlycy52YWx1ZXMoKSkKICAgICAgICAgICAgaWYgeDEgLSB4MCA8IDAuNTogeDAsIHgxID0geDAgLSAxMCwgeDEgKyAxMAogICAgICAgICAgICBpZiB5MSAtIHkwIDwgMC41OiB5MCwgeTEgPSB5MCAtIDEwLCB5MSArIDEwCiAgICAgICAgICAgIGlmIHNpZGVzIDw9IHsibGVmdCIsICJyaWdodCJ9OiB5MCwgeTEgPSB5MCAtIDEwLCB5MSArIDEwCiAgICAgICAgICAgIGlmIHNpZGVzIDw9IHsidXAiLCAiZG93biJ9OiB4MCwgeDEgPSB4MCAtIDEwLCB4MSArIDEwCiAgICAgICAgICAgIGlmIGxlbihwdHMpID4gMiBhbmQgeDEgLSB4MCA8IDI1OiAgICMgb25lLWNvbHVtbiBjb25uZWN0b3I6IGJvZHkgb24gdGhlIGFuY2hvciBzaWRlCiAgICAgICAgICAgICAgICB4MCwgeDEgPSBtaW4oeDAsIGF4KSwgbWF4KHgxLCBheCArIDEwKQogICAgICAgICAgICBmb3IgY3ggaW4gcmFuZ2UoaW50KHgwIC8vIEcpLCBpbnQoeDEgLy8gRykgKyAxKToKICAgICAgICAgICAgICAgIGZvciBjeSBpbiByYW5nZShpbnQoeTAgLy8gRyksIGludCh5MSAvLyBHKSArIDEpOgogICAgICAgICAgICAgICAgICAgIHNlbGYuYm9keS5hZGQoKGN4ICogRywgY3kgKiBHKSkKICAgICAgICAgICAgICAgICAgICBzZWxmLm93bmVyLnNldGRlZmF1bHQoKGN4ICogRywgY3kgKiBHKSwgZiJ7cFsncmVmJ119IOeahOacrOmrlCIpCiAgICAgICAgICAgIGZvciBuLCAoeCwgeSkgaW4gcHRzLml0ZW1zKCk6CiAgICAgICAgICAgICAgICBrZXkgPSBmIntwWydyZWYnXX0te259IgogICAgICAgICAgICAgICAgc2VsZi5waW5zW2tleV0gPSAoeCwgeSwgZGlyc1tuXSkKICAgICAgICAgICAgICAgIHNlbGYuYm9keS5kaXNjYXJkKCh4LCB5KSkKICAgICAgICAgICAgICAgIHNlbGYucGluX25ldFsoeCwgeSldID0gc3BlY1sibmV0cyJdLmdldChrZXksICIiKQogICAgICAgICMgcmVzZXJ2ZSBldmVyeSBjb25uZWN0ZWQgcGluJ3Mgc3R1YiBmb3IgaXRzIG93biBuZXQgKG5vYm9keSBlbHNlIG1heSByb3V0ZSB0aGVyZSkKICAgICAgICBzZWxmLnJlc2VydmVkID0ge30KICAgICAgICBmb3Iga2V5LCAoeCwgeSwgZCkgaW4gc2VsZi5waW5zLml0ZW1zKCk6CiAgICAgICAgICAgIG5ldCA9IHNwZWNbIm5ldHMiXS5nZXQoa2V5KQogICAgICAgICAgICBpZiBub3QgbmV0OiBjb250aW51ZQogICAgICAgICAgICBkeCwgZHkgPSBESVJWW2RdCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKDEsIFNUVUIgLy8gRyArIDIpOgogICAgICAgICAgICAgICAgc2VsZi5yZXNlcnZlZFsoeCArIGR4ICogRyAqIGksIHkgKyBkeSAqIEcgKiBpKV0gPSBuZXQKICAgICAgICBhbGx4ID0gW3ZbMF0gZm9yIHYgaW4gc2VsZi5waW5zLnZhbHVlcygpXTsgYWxseSA9IFt2WzFdIGZvciB2IGluIHNlbGYucGlucy52YWx1ZXMoKV0KICAgICAgICBzZWxmLmJveCA9IChtaW4oYWxseCkgLSAxNTAsIG1heChhbGx4KSArIDE1MCwgbWluKGFsbHkpIC0gMTUwLCBtYXgoYWxseSkgKyAxNTApCgogICAgIyAtLS0tIG9jY3VwYW5jeSBoZWxwZXJzCiAgICBkZWYgZnJlZV9mb3Ioc2VsZiwgYywgbmV0KToKICAgICAgICBpZiBub3QgKHNlbGYuYm94WzBdIDw9IGNbMF0gPD0gc2VsZi5ib3hbMV0gYW5kIHNlbGYuYm94WzJdIDw9IGNbMV0gPD0gc2VsZi5ib3hbM10pOiByZXR1cm4gRmFsc2UKICAgICAgICBpZiBjIGluIHNlbGYuYm9keTogcmV0dXJuIEZhbHNlCiAgICAgICAgcG4gPSBzZWxmLnBpbl9uZXQuZ2V0KGMpCiAgICAgICAgaWYgcG4gaXMgbm90IE5vbmUgYW5kIHBuICE9IG5ldDogcmV0dXJuIEZhbHNlCiAgICAgICAgcnYgPSBzZWxmLnJlc2VydmVkLmdldChjKQogICAgICAgIGlmIHJ2IGlzIG5vdCBOb25lIGFuZCBydiAhPSBuZXQ6IHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCgogICAgZGVmIG1hcmsoc2VsZiwgcHRzLCBuZXQpOgogICAgICAgIGZvciAoYXgsIGF5KSwgKGJ4LCBieSkgaW4gemlwKHB0cywgcHRzWzE6XSk6CiAgICAgICAgICAgIG8gPSAiaCIgaWYgYXkgPT0gYnkgZWxzZSAidiIKICAgICAgICAgICAgbiA9IG1heChhYnMoYnggLSBheCksIGFicyhieSAtIGF5KSkgLy8gRwogICAgICAgICAgICBzeCwgc3kgPSAoYnggPiBheCkgLSAoYnggPCBheCksIChieSA+IGF5KSAtIChieSA8IGF5KQogICAgICAgICAgICBmb3IgaSBpbiByYW5nZShuICsgMSk6CiAgICAgICAgICAgICAgICBjID0gKGF4ICsgc3ggKiBHICogaSwgYXkgKyBzeSAqIEcgKiBpKQogICAgICAgICAgICAgICAgdyA9IHNlbGYud2lyZS5zZXRkZWZhdWx0KGMsIHsibmV0IjogbmV0LCAiZGlycyI6IHNldCgpLCAibm9kZSI6IEZhbHNlfSkKICAgICAgICAgICAgICAgIHdbImRpcnMiXS5hZGQobykKICAgICAgICAgICAgICAgIGlmIGkgaW4gKDAsIG4pOiB3WyJub2RlIl0gPSBUcnVlCiAgICAgICAgc2VsZi5wYXRocy5hcHBlbmQoeyJuZXQiOiBuZXQsICJwdHMiOiBbbGlzdChwKSBmb3IgcCBpbiBwdHNdfSkKCiAgICBkZWYgYmxvY2tfZ3JhcGhpYyhzZWxmLCBjLCBkLCBkZXB0aCwgaGFsZiwgd2hhdD0i56ym6JmfIik6CiAgICAgICAgIiIiQ2VsbHMgdW5kZXIgYSBmbGFnIC8gbGFiZWwgc3ltYm9sOiBub2JvZHkgZWxzZSBtYXkgcm91dGUgdGhlcmUuIiIiCiAgICAgICAgZHgsIGR5ID0gRElSVltkXQogICAgICAgIGZvciBrIGluIHJhbmdlKDEsIGRlcHRoICsgMSk6CiAgICAgICAgICAgIGZvciBzIGluIHJhbmdlKC1oYWxmLCBoYWxmICsgMSk6CiAgICAgICAgICAgICAgICB4ID0gY1swXSArIGR4ICogRyAqIGsgKyAoZHkgIT0gMCkgKiBzICogRwogICAgICAgICAgICAgICAgeSA9IGNbMV0gKyBkeSAqIEcgKiBrICsgKGR4ICE9IDApICogcyAqIEcKICAgICAgICAgICAgICAgIHNlbGYuYm9keS5hZGQoKHgsIHkpKQogICAgICAgICAgICAgICAgc2VsZi5vd25lci5zZXRkZWZhdWx0KCh4LCB5KSwgd2hhdCkKCiAgICAjIC0tLS0gc2VhcmNoCiAgICBkZWYgc2VhcmNoKHNlbGYsIG5ldCwgc3RhcnRzLCBnb2FsLCBtaW5fbGVuPTIsIHRhcmdldD1Ob25lKToKICAgICAgICAiIiJBKiBvdmVyIChjZWxsLCBkaXIpLiBzdGFydHM6IFsoY2VsbCwgZGlyLCBwYXRoKV0gd2hlcmUgcGF0aCBlbmRzIGF0IGNlbGwuCiAgICAgICAgZ29hbChjZWxsLCBkaXIpIC0+IGJvb2wuIEEgZ29hbCBvbmx5IGNvdW50cyBvbmNlIHRoZSBwYXRoIGhhcyBhdCBsZWFzdCBtaW5fbGVuIGNlbGxzLgogICAgICAgIHRhcmdldDogb3B0aW9uYWwgc2V0IG9mIGdvYWwgY2VsbHM7IGl0cyBib3VuZGluZyBib3ggZ2l2ZXMgYW4gYWRtaXNzaWJsZSBlc3RpbWF0ZS4KICAgICAgICBQYXJlbnRzIGFyZSBzdG9yZWQgcGVyIHN0YXRlIChubyBwYXRoIGNvcGllcyk7IG92ZXIgU0VBUkNIX01BWF9QT1BTIC0+IFNlYXJjaEJ1ZGdldC4iIiIKICAgICAgICBpZiB0YXJnZXQ6CiAgICAgICAgICAgIHhzID0gW2NbMF0gZm9yIGMgaW4gdGFyZ2V0XTsgeXMgPSBbY1sxXSBmb3IgYyBpbiB0YXJnZXRdCiAgICAgICAgICAgIGJ4MCwgYngxLCBieTAsIGJ5MSA9IG1pbih4cyksIG1heCh4cyksIG1pbih5cyksIG1heCh5cykKCiAgICAgICAgICAgIGRlZiBoKGMpOgogICAgICAgICAgICAgICAgZHggPSBieDAgLSBjWzBdIGlmIGNbMF0gPCBieDAgZWxzZSAoY1swXSAtIGJ4MSBpZiBjWzBdID4gYngxIGVsc2UgMCkKICAgICAgICAgICAgICAgIGR5ID0gYnkwIC0gY1sxXSBpZiBjWzFdIDwgYnkwIGVsc2UgKGNbMV0gLSBieTEgaWYgY1sxXSA+IGJ5MSBlbHNlIDApCiAgICAgICAgICAgICAgICByZXR1cm4gKGR4ICsgZHkpIC8vIEcKICAgICAgICBlbHNlOgogICAgICAgICAgICBkZWYgaChjKToKICAgICAgICAgICAgICAgIHJldHVybiAwCiAgICAgICAgcHEsIHNlZW4sIHBhcmVudCwgZGVwdGgwLCBrID0gW10sIHt9LCB7fSwge30sIDAKICAgICAgICBmb3Igc2ksIChjLCBkLCBwYXRoKSBpbiBlbnVtZXJhdGUoc3RhcnRzKToKICAgICAgICAgICAgaGVhcHEuaGVhcHB1c2gocHEsIChoKGMpLCAwLCBrLCBjLCBkLCBOb25lLCBzaSwgbGVuKHBhdGgpKSk7IGsgKz0gMQogICAgICAgIHBvcHMgPSAwCiAgICAgICAgd2hpbGUgcHE6CiAgICAgICAgICAgIF8sIGNvc3QsIF8sIGMsIGQsIHBhciwgc2ksIGRlcHRoID0gaGVhcHEuaGVhcHBvcChwcSkKICAgICAgICAgICAga2V5ID0gKGMsIGQpCiAgICAgICAgICAgIGlmIGtleSBpbiBzZWVuIGFuZCBzZWVuW2tleV0gPD0gY29zdDogY29udGludWUKICAgICAgICAgICAgc2VlbltrZXldID0gY29zdAogICAgICAgICAgICBwYXJlbnRba2V5XSA9IHBhcgogICAgICAgICAgICBkZXB0aDBba2V5XSA9IHNpCiAgICAgICAgICAgIHBvcHMgKz0gMQogICAgICAgICAgICBpZiBwb3BzID4gU0VBUkNIX01BWF9QT1BTOgogICAgICAgICAgICAgICAgcmFpc2UgU2VhcmNoQnVkZ2V0KGYie25ldH0g55qE57me57ea5pCc5bCL6LaF6YGO5LiK6ZmQ77yIe1NFQVJDSF9NQVhfUE9QU30g5q2l77yJIikKICAgICAgICAgICAgdyA9IHNlbGYud2lyZS5nZXQoYykKICAgICAgICAgICAgY3Jvc3NpbmcgPSB3IGlzIG5vdCBOb25lIGFuZCB3WyJuZXQiXSAhPSBuZXQKICAgICAgICAgICAgaWYgbm90IGNyb3NzaW5nIGFuZCBkZXB0aCA+PSBtaW5fbGVuIGFuZCBnb2FsKGMsIGQpOgogICAgICAgICAgICAgICAgY2VsbHMsIGtrID0gW10sIGtleQogICAgICAgICAgICAgICAgd2hpbGUga2sgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICAgICAgY2VsbHMuYXBwZW5kKGtrWzBdKTsga2sgPSBwYXJlbnRba2tdCiAgICAgICAgICAgICAgICBjZWxscy5yZXZlcnNlKCkKICAgICAgICAgICAgICAgIHJldHVybiBsaXN0KHN0YXJ0c1tzaV1bMl1bOi0xXSkgKyBjZWxscwogICAgICAgICAgICBmb3IgbmQsIChkeCwgZHkpIGluIERJUlYuaXRlbXMoKToKICAgICAgICAgICAgICAgIGlmIGQgYW5kIChESVJWW2RdWzBdID09IC1keCBhbmQgRElSVltkXVsxXSA9PSAtZHkpOiBjb250aW51ZQogICAgICAgICAgICAgICAgaWYgY3Jvc3NpbmcgYW5kIG5kICE9IGQ6IGNvbnRpbnVlICAgICAgICAgICMgbm8gdHVybmluZyBvbiBhbm90aGVyIG5ldCdzIHdpcmUKICAgICAgICAgICAgICAgIG4gPSAoY1swXSArIGR4ICogRywgY1sxXSArIGR5ICogRykKICAgICAgICAgICAgICAgIGlmIG5vdCBzZWxmLmZyZWVfZm9yKG4sIG5ldCk6IGNvbnRpbnVlCiAgICAgICAgICAgICAgICB3biA9IHNlbGYud2lyZS5nZXQobikKICAgICAgICAgICAgICAgIHN0ZXAgPSAxCiAgICAgICAgICAgICAgICBpZiB3biBpcyBub3QgTm9uZSBhbmQgd25bIm5ldCJdICE9IG5ldDoKICAgICAgICAgICAgICAgICAgICBvID0gImgiIGlmIGR5ID09IDAgZWxzZSAidiIKICAgICAgICAgICAgICAgICAgICBpZiB3blsibm9kZSJdIG9yIG8gaW4gd25bImRpcnMiXSBvciBsZW4od25bImRpcnMiXSkgIT0gMTogY29udGludWUKICAgICAgICAgICAgICAgICAgICBzdGVwID0gNAogICAgICAgICAgICAgICAgaWYgc2VsZi5waW5fbmV0LmdldChuKSA9PSBuZXQgYW5kIG5vdCBnb2FsKG4sIG5kKTogY29udGludWUKICAgICAgICAgICAgICAgIGJlbmQgPSA2IGlmIGQgYW5kIG5kICE9IGQgZWxzZSAwCiAgICAgICAgICAgICAgICBnMiA9IGNvc3QgKyBzdGVwICsgYmVuZAogICAgICAgICAgICAgICAgaWYgc2Vlbi5nZXQoKG4sIG5kKSwgMWUxOCkgPD0gZzI6IGNvbnRpbnVlCiAgICAgICAgICAgICAgICBoZWFwcS5oZWFwcHVzaChwcSwgKGcyICsgaChuKSwgZzIsIGssIG4sIG5kLCBrZXksIHNpLCBkZXB0aCArIDEpKTsgayArPSAxCiAgICAgICAgcmV0dXJuIE5vbmUKCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgc2ltcGxpZnkocGF0aCk6CiAgICAgICAgb3V0ID0gW3BhdGhbMF1dCiAgICAgICAgZm9yIGEsIGIsIGMgaW4gemlwKHBhdGgsIHBhdGhbMTpdLCBwYXRoWzI6XSk6CiAgICAgICAgICAgIGlmIChiWzBdIC0gYVswXSwgYlsxXSAtIGFbMV0pIGFuZCAoKGJbMF0gLSBhWzBdKSAqIChjWzFdIC0gYlsxXSkgIT0gKGJbMV0gLSBhWzFdKSAqIChjWzBdIC0gYlswXSkpOgogICAgICAgICAgICAgICAgb3V0LmFwcGVuZChiKQogICAgICAgIG91dC5hcHBlbmQocGF0aFstMV0pCiAgICAgICAgcmV0dXJuIG91dAoKICAgIGRlZiBzdHViKHNlbGYsIGtleSk6CiAgICAgICAgeCwgeSwgZCA9IHNlbGYucGluc1trZXldCiAgICAgICAgZHgsIGR5ID0gRElSVltkXQogICAgICAgIHJldHVybiBbKHgsIHkpXSArIFsoeCArIGR4ICogRyAqIGksIHkgKyBkeSAqIEcgKiBpKSBmb3IgaSBpbiByYW5nZSgxLCBTVFVCIC8vIEcgKyAxKV0sIGQKCiAgICBkZWYgc3R1Yl9mcmVlKHNlbGYsIGNlbGxzLCBuZXQpOgogICAgICAgIHJldHVybiBhbGwoc2VsZi5mcmVlX2ZvcihjLCBuZXQpIGFuZCAoYyBub3QgaW4gc2VsZi53aXJlIG9yIHNlbGYud2lyZVtjXVsibmV0Il0gPT0gbmV0KSBmb3IgYyBpbiBjZWxsc1sxOl0pCgogICAgZGVmIGJsb2NrZXIoc2VsZiwgY2VsbHMsIG5ldCk6CiAgICAgICAgZm9yIGMgaW4gY2VsbHNbMTpdOgogICAgICAgICAgICBpZiBjIGluIHNlbGYuYm9keTogcmV0dXJuIHNlbGYub3duZXIuZ2V0KGMsICLlhYPku7bmnKzpq5QiKQogICAgICAgICAgICBpZiBzZWxmLnBpbl9uZXQuZ2V0KGMsIG5ldCkgIT0gbmV0OiByZXR1cm4gZiLntrLot68ge3NlbGYucGluX25ldFtjXSBvciAn77yITkMg6IWz77yJJ30g55qE5byV6IWzIgogICAgICAgICAgICBpZiBzZWxmLnJlc2VydmVkLmdldChjLCBuZXQpICE9IG5ldDogcmV0dXJuIGYi57ay6LevIHtzZWxmLnJlc2VydmVkW2NdfSDnmoTlvJXohbPlh7rnt5rljYAiCiAgICAgICAgICAgIHcgPSBzZWxmLndpcmUuZ2V0KGMpCiAgICAgICAgICAgIGlmIHcgYW5kIHdbIm5ldCJdICE9IG5ldDogcmV0dXJuIGYi57ay6LevIHt3WyduZXQnXX0g55qE57eaIgogICAgICAgICAgICBpZiBub3QgKHNlbGYuYm94WzBdIDw9IGNbMF0gPD0gc2VsZi5ib3hbMV0gYW5kIHNlbGYuYm94WzJdIDw9IGNbMV0gPD0gc2VsZi5ib3hbM10pOiByZXR1cm4gIuWNgOWhiuevhOWcjeWkliIKICAgICAgICByZXR1cm4gIj8iCgogICAgIyAtLS0tIG9uZSBuZXQKICAgIGRlZiByb3V0ZV9uZXQoc2VsZiwgbmV0LCBrZXlzLCBraW5kKToKICAgICAgICB0cmVlID0gc2V0KCkKICAgICAgICBpZiBraW5kID09ICJncm91bmQiOgogICAgICAgICAgICBmb3Iga2V5IGluIGtleXM6CiAgICAgICAgICAgICAgICBjZWxscywgZCA9IHNlbGYuc3R1YihrZXkpCiAgICAgICAgICAgICAgICBpZiBub3Qgc2VsZi5zdHViX2ZyZWUoY2VsbHMsIG5ldCk6IHJhaXNlIFJ1bnRpbWVFcnJvcihmIntrZXl9IOeahOW8leiFs+WJjeaWueiiq+OAjHtzZWxmLmJsb2NrZXIoY2VsbHMsIG5ldCl944CN5pOL5L2PIikKICAgICAgICAgICAgICAgIGVuZCA9IGNlbGxzWy0xXQogICAgICAgICAgICAgICAgaWYgZCA9PSAiZG93biIgYW5kIHNlbGYuZmxhZ19yb29tKGVuZCwgImRvd24iLCBuZXQpOgogICAgICAgICAgICAgICAgICAgIHNlbGYubWFyayhbY2VsbHNbMF0sIGVuZF0sIG5ldCk7IHNlbGYuYWRkX2ZsYWcoZW5kLCAiZG93biIsIG5ldCwgIkdyb3VuZCIpOyBjb250aW51ZQogICAgICAgICAgICAgICAgcGF0aCA9IHNlbGYuc2VhcmNoKG5ldCwgWyhlbmQsIGQsIGNlbGxzKV0sIGxhbWJkYSBjLCBkZDogZGQgPT0gImRvd24iIGFuZCBzZWxmLmZsYWdfcm9vbShjLCAiZG93biIsIG5ldCkpCiAgICAgICAgICAgICAgICBpZiBub3QgcGF0aDogcmFpc2UgUnVudGltZUVycm9yKGYibm8gZ3JvdW5kIHBhdGggZm9yIHtrZXl9IikKICAgICAgICAgICAgICAgIHB0cyA9IHNlbGYuc2ltcGxpZnkocGF0aCk7IHNlbGYubWFyayhwdHMsIG5ldCk7IHNlbGYuYWRkX2ZsYWcocHRzWy0xXSwgImRvd24iLCBuZXQsICJHcm91bmQiKQogICAgICAgICAgICByZXR1cm4KICAgICAgICBpZiBraW5kID09ICJsYWJlbCIgYW5kIGxlbihrZXlzKSA9PSAxOgogICAgICAgICAgICAjIG9uZS1waW4gbmV0OiBsYWJlbCByaWdodCBvbiB0aGUgc3R1YiBlbmQgKGNhbm5vdCBiZSBhIGp1bmN0aW9uIHRoZXJlKQogICAgICAgICAgICBjZWxscywgZCA9IHNlbGYuc3R1YihrZXlzWzBdKQogICAgICAgICAgICBpZiBub3Qgc2VsZi5zdHViX2ZyZWUoY2VsbHMsIG5ldCk6IHJhaXNlIFJ1bnRpbWVFcnJvcihmIntrZXlzWzBdfSDnmoTlvJXohbPliY3mlrnooqvjgIx7c2VsZi5ibG9ja2VyKGNlbGxzLCBuZXQpfeOAjeaTi+S9jyIpCiAgICAgICAgICAgIHNlbGYubWFyayhbY2VsbHNbMF0sIGNlbGxzWy0xXV0sIG5ldCk7IHNlbGYuYWRkX2xhYmVsKGNlbGxzWy0xXSwgbmV0KQogICAgICAgICAgICByZXR1cm4KICAgICAgICAjIDIwMjYtMTItMTQ6IHBvd2VyIG5ldHMgYXJlIGRyYXduIGFzIG9uZSB0cmVlIHBlciBncm91cCBvZiBuZWFyYnkgcGlucywgZWFjaCB3aXRoIGl0cwogICAgICAgICMgb3duIHBvd2VyIHN5bWJvbCAoc2FtZSBuYW1lID0gc2FtZSBuZXQpLCBpbnN0ZWFkIG9mIG9uZSBsb25nIHdpcmUgYWNyb3NzIHRoZSBibG9jawogICAgICAgIGdyb3VwcyA9IHNlbGYucG93ZXJfZ3JvdXBzKGtleXMpIGlmIGtpbmQgPT0gInBvd2VyIiBlbHNlIFtrZXlzXQogICAgICAgIGZvciBna2V5cyBpbiBncm91cHM6CiAgICAgICAgICAgIHNlbGYucm91dGVfdHJlZShuZXQsIGdrZXlzLCBraW5kKQoKICAgIGRlZiBwb3dlcl9ncm91cHMoc2VsZiwga2V5cyk6CiAgICAgICAgIiIiU2luZ2xlLWxpbmthZ2UgZ3JvdXBzIG9mIHBpbnMgY2xvc2VyIHRoYW4gUE9XRVJfR1JPVVAgKE1hbmhhdHRhbikuIiIiCiAgICAgICAgcG9zID0ge2s6IHNlbGYucGluc1trXVs6Ml0gZm9yIGsgaW4ga2V5c30KICAgICAgICBsZWZ0LCBncm91cHMgPSBsaXN0KGtleXMpLCBbXQogICAgICAgIHdoaWxlIGxlZnQ6CiAgICAgICAgICAgIGdycCA9IFtsZWZ0LnBvcCgwKV0KICAgICAgICAgICAgY2hhbmdlZCA9IFRydWUKICAgICAgICAgICAgd2hpbGUgY2hhbmdlZDoKICAgICAgICAgICAgICAgIGNoYW5nZWQgPSBGYWxzZQogICAgICAgICAgICAgICAgZm9yIGsgaW4gbGlzdChsZWZ0KToKICAgICAgICAgICAgICAgICAgICBpZiBhbnkoYWJzKHBvc1trXVswXSAtIHBvc1tnXVswXSkgKyBhYnMocG9zW2tdWzFdIC0gcG9zW2ddWzFdKSA8PSBQT1dFUl9HUk9VUCBmb3IgZyBpbiBncnApOgogICAgICAgICAgICAgICAgICAgICAgICBncnAuYXBwZW5kKGspOyBsZWZ0LnJlbW92ZShrKTsgY2hhbmdlZCA9IFRydWUKICAgICAgICAgICAgZ3JvdXBzLmFwcGVuZChncnApCiAgICAgICAgcmV0dXJuIGdyb3VwcwoKICAgIGRlZiByb3V0ZV90cmVlKHNlbGYsIG5ldCwga2V5cywga2luZCk6CiAgICAgICAgdHJlZSA9IHNldCgpCiAgICAgICAgZmlyc3QgPSBUcnVlCiAgICAgICAgZm9yIGtleSBpbiBrZXlzOgogICAgICAgICAgICBjZWxscywgZCA9IHNlbGYuc3R1YihrZXkpCiAgICAgICAgICAgIGlmIG5vdCBzZWxmLnN0dWJfZnJlZShjZWxscywgbmV0KTogcmFpc2UgUnVudGltZUVycm9yKGYie2tleX0g55qE5byV6IWz5YmN5pa56KKr44CMe3NlbGYuYmxvY2tlcihjZWxscywgbmV0KX3jgI3mk4vkvY8iKQogICAgICAgICAgICBpZiBmaXJzdDoKICAgICAgICAgICAgICAgIHNlbGYubWFyayhbY2VsbHNbMF0sIGNlbGxzWy0xXV0sIG5ldCk7IHRyZWUudXBkYXRlKGNlbGxzWzE6XSk7IGZpcnN0ID0gRmFsc2U7IGNvbnRpbnVlCiAgICAgICAgICAgIHBhdGggPSBzZWxmLnNlYXJjaChuZXQsIFsoY2VsbHNbLTFdLCBkLCBjZWxscyldLCBsYW1iZGEgYywgZGQ6IGMgaW4gdHJlZSwgdGFyZ2V0PXRyZWUpCiAgICAgICAgICAgIGlmIG5vdCBwYXRoOiByYWlzZSBSdW50aW1lRXJyb3IoZiJubyBwYXRoIGZvciB7a2V5fSBvbiB7bmV0fSIpCiAgICAgICAgICAgIHB0cyA9IHNlbGYuc2ltcGxpZnkocGF0aCk7IHNlbGYubWFyayhwdHMsIG5ldCk7IHRyZWUudXBkYXRlKHBhdGgpCiAgICAgICAgIyAyMDI2LTEyLTExOiBmbGFncyBhbmQgbGFiZWxzIGhhbmcgb2ZmIGEgcGxhaW4gd2lyZSBjZWxsIChub3QgYSBqdW5jdGlvbiBkb3QsIGJlbmQgb3IgcGluKQogICAgICAgICMgdGhyb3VnaCBhIGxlYWQgb2YgYXQgbGVhc3QgMjAsIHNvIHRoZWlyIHRleHQgZG9lcyBub3Qgc2l0IG9uIGEganVuY3Rpb24KICAgICAgICBkZWYgcGxhaW4oYyk6CiAgICAgICAgICAgIHcgPSBzZWxmLndpcmUuZ2V0KGMpCiAgICAgICAgICAgIHJldHVybiBjIG5vdCBpbiBzZWxmLnBpbl9uZXQgYW5kIG5vdCAodyBhbmQgd1sibm9kZSJdKQogICAgICAgIGxlYWQgPSBTVFVCIC8vIEcgKyAxCiAgICAgICAgaWYga2luZCA9PSAicG93ZXIiOgogICAgICAgICAgICBzdGFydHMgPSBbKGMsIE5vbmUsIFtjXSkgZm9yIGMgaW4gdHJlZSBpZiBwbGFpbihjKV0gb3IgWyhjLCBOb25lLCBbY10pIGZvciBjIGluIHRyZWUgaWYgYyBub3QgaW4gc2VsZi5waW5fbmV0XQogICAgICAgICAgICBwYXRoID0gc2VsZi5zZWFyY2gobmV0LCBzdGFydHMsIGxhbWJkYSBjLCBkZDogZGQgPT0gInVwIiBhbmQgc2VsZi5mbGFnX3Jvb20oYywgInVwIiwgbmV0KSwgbWluX2xlbj1sZWFkKQogICAgICAgICAgICBpZiBub3QgcGF0aDoKICAgICAgICAgICAgICAgIHBhdGggPSBzZWxmLnNlYXJjaChuZXQsIHN0YXJ0cywgbGFtYmRhIGMsIGRkOiBkZCA9PSAidXAiIGFuZCBzZWxmLmZsYWdfcm9vbShjLCAidXAiLCBuZXQpKQogICAgICAgICAgICBpZiBub3QgcGF0aDogcmFpc2UgUnVudGltZUVycm9yKGYibm8gcm9vbSBmb3IgdGhlIHtuZXR9IGZsYWciKQogICAgICAgICAgICBwdHMgPSBzZWxmLnNpbXBsaWZ5KHBhdGgpOyBzZWxmLm1hcmsocHRzLCBuZXQpOyBzZWxmLmFkZF9mbGFnKHB0c1stMV0sICJ1cCIsIG5ldCwgIlBvd2VyIikKICAgICAgICBlbGlmIGtpbmQgPT0gImxhYmVsIjoKICAgICAgICAgICAgc3RhcnRzID0gWyhjLCBOb25lLCBbY10pIGZvciBjIGluIHRyZWUgaWYgcGxhaW4oYyldIG9yIFsoYywgTm9uZSwgW2NdKSBmb3IgYyBpbiB0cmVlIGlmIGMgbm90IGluIHNlbGYucGluX25ldF0KICAgICAgICAgICAgZ29hbCA9IGxhbWJkYSBjLCBkZCwgX249bmV0OiBkZCBpbiAoImxlZnQiLCAicmlnaHQiKSBhbmQgc2VsZi5sYWJlbF9yb29tKGMsIGRkLCBfbikKICAgICAgICAgICAgcGF0aCA9IHNlbGYuc2VhcmNoKG5ldCwgc3RhcnRzLCBnb2FsLCBtaW5fbGVuPWxlYWQpIG9yIHNlbGYuc2VhcmNoKG5ldCwgc3RhcnRzLCBnb2FsKQogICAgICAgICAgICBpZiBub3QgcGF0aDogcmFpc2UgUnVudGltZUVycm9yKGYibm8gcm9vbSBmb3IgdGhlIHtuZXR9IGxhYmVsIikKICAgICAgICAgICAgcHRzID0gc2VsZi5zaW1wbGlmeShwYXRoKTsgc2VsZi5tYXJrKHB0cywgbmV0KTsgc2VsZi5hZGRfbGFiZWwocHRzWy0xXSwgbmV0KQoKICAgIGRlZiBzdHViX29ubHkoc2VsZiwgbmV0LCBrZXlzLCBraW5kKToKICAgICAgICAiIiJGYWxsYmFjayB3aGVuIHRoZSByb3V0ZXIgZmluZHMgbm8gY2xlYW4gcGF0aDogYSBzdHViIG9uIGV2ZXJ5IHBpbiwgZW5kaW5nIGluIGEgbGFiZWwKICAgICAgICAob3IgYSBwb3dlciAvIGdyb3VuZCBzeW1ib2wpLiBTYW1lIG5hbWUgPSBzYW1lIG5ldCwgc28gaXQgaXMgc3RpbGwgY29ubmVjdGVkLiIiIgogICAgICAgIGZvciBrZXkgaW4ga2V5czoKICAgICAgICAgICAgY2VsbHMsIGQgPSBzZWxmLnN0dWIoa2V5KQogICAgICAgICAgICBpZiBub3Qgc2VsZi5zdHViX2ZyZWUoY2VsbHMsIG5ldCk6IHJhaXNlIFJ1bnRpbWVFcnJvcihmIntrZXl9IOeahOW8leiFs+WJjeaWueiiq+OAjHtzZWxmLmJsb2NrZXIoY2VsbHMsIG5ldCl944CN5pOL5L2P77yM6YCj5qiZ57Gk6YO95pS+5LiN5LiL77ya5oqK5a6D5ouJ6ZaL77yI5byV6IWz5YmN5pa56KaB55WZIOKJpSAyNSDnmoTnqbrplpPvvIkiKQogICAgICAgICAgICBzZWxmLm1hcmsoW2NlbGxzWzBdLCBjZWxsc1stMV1dLCBuZXQpCiAgICAgICAgICAgIGlmIGtpbmQgPT0gImdyb3VuZCI6IHNlbGYuYWRkX2ZsYWcoY2VsbHNbLTFdLCBkLCBuZXQsICJHcm91bmQiKQogICAgICAgICAgICBlbGlmIGtpbmQgPT0gInBvd2VyIjogc2VsZi5hZGRfZmxhZyhjZWxsc1stMV0sIGQsIG5ldCwgIlBvd2VyIikKICAgICAgICAgICAgZWxzZTogc2VsZi5hZGRfbGFiZWwoY2VsbHNbLTFdLCBuZXQpCgogICAgZGVmIHRha2VuKHNlbGYsIGMsIG5ldCk6CiAgICAgICAgIiIiVHJ1ZSBpZiBjIGlzIHVzZWQgYnkgYW55dGhpbmcgdGhhdCBpcyBub3QgdGhpcyBuZXQgKGJvZHksIHN5bWJvbCwgcGluLCBzdHViLCB3aXJlKS4iIiIKICAgICAgICBpZiBjIGluIHNlbGYuYm9keTogcmV0dXJuIFRydWUKICAgICAgICBpZiBzZWxmLnBpbl9uZXQuZ2V0KGMsIG5ldCkgIT0gbmV0OiByZXR1cm4gVHJ1ZQogICAgICAgIGlmIHNlbGYucmVzZXJ2ZWQuZ2V0KGMsIG5ldCkgIT0gbmV0OiByZXR1cm4gVHJ1ZQogICAgICAgIHcgPSBzZWxmLndpcmUuZ2V0KGMpCiAgICAgICAgcmV0dXJuIGJvb2wodyBhbmQgd1sibmV0Il0gIT0gbmV0KQoKICAgIGRlZiBmbGFnX3Jvb20oc2VsZiwgYywgZCwgbmV0KToKICAgICAgICBkeCwgZHkgPSBESVJWW2RdCiAgICAgICAgaWYgc2VsZi50YWtlbihjLCBuZXQpOiByZXR1cm4gRmFsc2UKICAgICAgICBmb3IgayBpbiByYW5nZSgxLCA1KToKICAgICAgICAgICAgZm9yIHMgaW4gKC0yLCAtMSwgMCwgMSwgMik6CiAgICAgICAgICAgICAgICB4LCB5ID0gY1swXSArIGR4ICogRyAqIGsgKyAoZHkgIT0gMCkgKiBzICogRywgY1sxXSArIGR5ICogRyAqIGsgKyAoZHggIT0gMCkgKiBzICogRwogICAgICAgICAgICAgICAgaWYgKHgsIHkpIGluIHNlbGYuYm9keSBvciAoeCwgeSkgaW4gc2VsZi53aXJlIG9yICh4LCB5KSBpbiBzZWxmLnBpbl9uZXQgb3IgKHgsIHkpIGluIHNlbGYucmVzZXJ2ZWQ6IHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCgogICAgZGVmIGxhYmVsX3Jvb20oc2VsZiwgYywgZCwgbmV0KToKICAgICAgICAiIiJUaGUgbGFiZWwncyB0ZXh0IGFyZWEgKHNhbWUgZm9vdHByaW50IGFkZF9sYWJlbCBibG9ja3MpIG11c3QgYmUgZnJlZSBvZiBvdGhlciBuZXRzLiIiIgogICAgICAgIGlmIHNlbGYudGFrZW4oYywgbmV0KTogcmV0dXJuIEZhbHNlCiAgICAgICAgZm9yIGsgaW4gcmFuZ2UoMSwgbWF4KDIsIGxlbihuZXQpKSArIDEpOgogICAgICAgICAgICBmb3IgcyBpbiAoLTEsIDAsIDEpOgogICAgICAgICAgICAgICAgaWYgc2VsZi50YWtlbigoY1swXSArIEcgKiBrLCBjWzFdICsgcyAqIEcpLCBuZXQpOiByZXR1cm4gRmFsc2UKICAgICAgICByZXR1cm4gVHJ1ZQoKICAgIGRlZiBhZGRfZmxhZyhzZWxmLCBjLCBkLCBuZXQsIGtpbmQpOgogICAgICAgIHNlbGYuZmxhZ3MuYXBwZW5kKHsia2luZCI6IGtpbmQsICJuZXQiOiBuZXQsICJ4IjogY1swXSwgInkiOiBjWzFdLCAiZGlyIjogZH0pCiAgICAgICAgc2VsZi5ibG9ja19ncmFwaGljKGMsIGQsIDQsIDIsIGYie25ldH0g55qEeyflnLAnIGlmIGtpbmQgPT0gJ0dyb3VuZCcgZWxzZSAn6Zu75rqQJ33nrKbomZ8iKQoKICAgIGRlZiBhZGRfbGFiZWwoc2VsZiwgYywgbmV0KToKICAgICAgICBzZWxmLmxhYmVscy5hcHBlbmQoeyJuZXQiOiBuZXQsICJ4IjogY1swXSwgInkiOiBjWzFdfSkKICAgICAgICBzZWxmLmJsb2NrX2dyYXBoaWMoYywgInJpZ2h0IiwgbWF4KDIsIGxlbihuZXQpKSwgMSwgZiJ7bmV0fSDnmoTntrLot6/mqJnnsaQiKQoKICAgIGRlZiBydW4oc2VsZik6CiAgICAgICAgcyA9IHNlbGYuc3BlYwogICAgICAgIGJ5X25ldCA9IHt9CiAgICAgICAgZm9yIGssIG4gaW4gc1sibmV0cyJdLml0ZW1zKCk6CiAgICAgICAgICAgIGJ5X25ldC5zZXRkZWZhdWx0KG4sIFtdKS5hcHBlbmQoaykKICAgICAgICBvcmRlciA9IHNvcnRlZChieV9uZXQsIGtleT1sYW1iZGEgbjogKG4gaW4gc1siZ3JvdW5kIl0sIC1sZW4oYnlfbmV0W25dKSkpCiAgICAgICAgc2VsZi5mYWxsYmFjayA9IFtdCiAgICAgICAgZm9yIG5ldCBpbiBvcmRlcjoKICAgICAgICAgICAga2V5cyA9IGJ5X25ldFtuZXRdCiAgICAgICAgICAgIGlmIG5ldCBpbiBzWyJncm91bmQiXToga2luZCA9ICJncm91bmQiCiAgICAgICAgICAgIGVsaWYgbmV0IGluIHNbInBvd2VyIl06IGtpbmQgPSAicG93ZXIiCiAgICAgICAgICAgIGVsaWYgbmV0IGluIHMuZ2V0KCJleHRlcm5hbCIsIFtdKSBvciBsZW4oa2V5cykgPT0gMToga2luZCA9ICJsYWJlbCIKICAgICAgICAgICAgZWxzZToga2luZCA9ICJ3aXJlIgogICAgICAgICAgICBzbmFwID0gKGxlbihzZWxmLnBhdGhzKSwgbGVuKHNlbGYuZmxhZ3MpLCBsZW4oc2VsZi5sYWJlbHMpLCBkaWN0KHNlbGYud2lyZSksIHNldChzZWxmLmJvZHkpKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBzZWxmLnJvdXRlX25ldChuZXQsIGtleXMsIGtpbmQpCiAgICAgICAgICAgIGV4Y2VwdCBSdW50aW1lRXJyb3IgYXMgZToKICAgICAgICAgICAgICAgIHNlbGYucGF0aHMsIHNlbGYuZmxhZ3MsIHNlbGYubGFiZWxzID0gc2VsZi5wYXRoc1s6c25hcFswXV0sIHNlbGYuZmxhZ3NbOnNuYXBbMV1dLCBzZWxmLmxhYmVsc1s6c25hcFsyXV0KICAgICAgICAgICAgICAgIHNlbGYud2lyZSwgc2VsZi5ib2R5ID0gc25hcFszXSwgc25hcFs0XQogICAgICAgICAgICAgICAgc2VsZi5zdHViX29ubHkobmV0LCBrZXlzLCBraW5kKQogICAgICAgICAgICAgICAgc2VsZi5mYWxsYmFjay5hcHBlbmQoeyJuZXQiOiBuZXQsICJ3aHkiOiBzdHIoZSl9KQogICAgICAgIHJldHVybiB7IndpcmVzIjogW3sibmV0IjogcFsibmV0Il0sICJwdHMiOiBwWyJwdHMiXX0gZm9yIHAgaW4gc2VsZi5wYXRoc10sCiAgICAgICAgICAgICAgICAiZmxhZ3MiOiBzZWxmLmZsYWdzLCAibGFiZWxzIjogc2VsZi5sYWJlbHMsICJuYyI6IHMuZ2V0KCJuYyIsIFtdKSwKICAgICAgICAgICAgICAgICJncm91cHMiOiBieV9uZXQsICJmYWxsYmFjayI6IHNlbGYuZmFsbGJhY2ssICJib3giOiBzZWxmLmJveH0KCgpkZWYgcm91dGUoc3BlYywgcGlucywgYW5jaG9ycyk6CiAgICByZXR1cm4gUm91dGVyKHNwZWMsIHBpbnMsIGFuY2hvcnMpLnJ1bigpCgoK
+"""Grid router for tools/scripts/sch_draw.py (Kiro 2026-12-11; moved from the Waveshare course).
+
+Rules, so that nothing joins by accident in EasyEDA:
+  * wires run horizontally / vertically on a 5-unit grid (SCH unit = 10 mil);
+  * a wire never enters a part body, never touches another net's pin or its stub, never bends or
+    ends on another net's wire; it may cross another net's straight wire at a right angle
+    (EasyEDA does not join plain crossings);
+  * every pin leaves its body straight out for one stub (20) before turning;
+  * each ground pin gets its own ground symbol; each other power net gets one power symbol per
+    group of nearby pins (2026-12-14: pins further apart than POWER_GROUP get their own symbol,
+    same name = same net, instead of one long wire across the block);
+    nets that also exist outside the block get one net label; one-pin nets get stub + label;
+  * a net with no clean path falls back to stub + label on every pin (reported, still connected).
+"""
+import heapq
+import math
+import os
+
+G = 5
+STUB = 20
+# 2026-12-14 (Redmine #155, G2 Z1 ran >150 s / 400 MB on one net): searches are A* with a
+# node budget; over budget the net falls back to stub + label instead of searching forever.
+SEARCH_MAX_POPS = int(os.environ.get("SCH_ROUTE_MAX_POPS", "150000"))
+POWER_GROUP = int(os.environ.get("SCH_ROUTE_POWER_GROUP", "300"))  # SCH units
+
+
+class SearchBudget(RuntimeError):
+    """A single search used up SEARCH_MAX_POPS; the caller falls back to labels."""
+
+
+def pin_dirs(pts, ax, ay):
+    """Which way each pin leaves the body (same rule as the course block_build.js)."""
+    xs, ys = [p[0] for p in pts.values()], [p[1] for p in pts.values()]
+    mnx, mxx, mny, mxy = min(xs), max(xs), min(ys), max(ys)
+    cx, cy = (mnx + mxx) / 2, (mny + mxy) / 2
+    out = {}
+    for n, (x, y) in pts.items():
+        if mxx - mnx < 0.5 and len(pts) > 2: d = "left" if x < ax else "right"
+        elif mxx - mnx > 0.5 and abs(x - mnx) < 0.5: d = "left"
+        elif mxx - mnx > 0.5 and abs(x - mxx) < 0.5: d = "right"
+        elif mxy - mny > 0.5 and abs(y - mxy) < 0.5: d = "up"
+        elif mxy - mny > 0.5 and abs(y - mny) < 0.5: d = "down"
+        else:
+            dx, dy = x - cx, y - cy
+            d = ("left" if dx < 0 else "right") if abs(dx) >= abs(dy) else ("up" if dy > 0 else "down")
+        out[n] = d
+    return out
+
+
+DIRV = {"left": (-1, 0), "right": (1, 0), "up": (0, 1), "down": (0, -1)}
+
+
+class Router:
+    def __init__(self, spec, pins, anchors):
+        self.spec = spec
+        self.pins = {}      # "R1-1" -> (x, y, dir)
+        self.body = set()   # blocked cells (part bodies, symbol graphics)
+        self.owner = {}     # blocked cell -> what blocks it (for error messages)
+        self.pin_net = {}   # cell -> net of the pin there ("" for nc)
+        self.wire = {}      # cell -> {"net", "dirs": set, "node": bool}
+        self.paths, self.flags, self.labels = [], [], []
+        for p in spec["parts"]:
+            pts = {q["num"]: (round(q["x"] / G) * G, round(q["y"] / G) * G) for q in pins[p["ref"]]}
+            ax, ay = anchors[p["ref"]]
+            geo = [q for q in pins[p["ref"]] if q.get("side") and q.get("bbox")]
+            if len(geo) == len(pins[p["ref"]]) and geo:
+                # 2026-12-12: official geometry from SCH_SourcePin.getGeometry (side + body box)
+                dirs = {q["num"]: q["side"] for q in geo}
+                cells = set()
+                for bx0, by0, bx1, by1 in {tuple(q["bbox"]) for q in geo}:   # one box per unit
+                    cells |= {(cx * G, cy * G) for cx in range(math.floor(bx0 / G), math.ceil(bx1 / G) + 1)
+                              for cy in range(math.floor(by0 / G), math.ceil(by1 / G) + 1)}
+                # 2026-12-12: some symbols (e.g. J9 C2941233 mounting pads) put a pin end inside
+                # their own body box; keep that pin's outward stub free of its own body
+                for q in geo:
+                    if not spec["nets"].get(f"{p['ref']}-{q['num']}"): continue   # nc: keep body
+                    x, y = pts[q["num"]]
+                    dx, dy = DIRV[q["side"]]
+                    for i in range(1, STUB // G + 2):
+                        cells.discard((x + dx * G * i, y + dy * G * i))
+                for q in geo:   # the drawn pin line between the body edge and the pin end
+                    x, y = pts[q["num"]]
+                    dx, dy = DIRV[q["side"]]
+                    for i in range(1, max(1, int(round((q.get("length") or 10) / G))) + 1):
+                        cells.add((x - dx * G * i, y - dy * G * i))
+                for c in cells:
+                    self.body.add(c)
+                    self.owner.setdefault(c, f"{p['ref']} 的本體")
+                for n, (x, y) in pts.items():
+                    key = f"{p['ref']}-{n}"
+                    self.pins[key] = (x, y, dirs[n])
+                    self.body.discard((x, y))
+                    self.pin_net[(x, y)] = spec["nets"].get(key, "")
+                continue
+            dirs = pin_dirs(pts, ax, ay)
+            xs, ys = [v[0] for v in pts.values()], [v[1] for v in pts.values()]
+            x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+            sides = set(dirs.values())
+            if x1 - x0 < 0.5: x0, x1 = x0 - 10, x1 + 10
+            if y1 - y0 < 0.5: y0, y1 = y0 - 10, y1 + 10
+            if sides <= {"left", "right"}: y0, y1 = y0 - 10, y1 + 10
+            if sides <= {"up", "down"}: x0, x1 = x0 - 10, x1 + 10
+            if len(pts) > 2 and x1 - x0 < 25:   # one-column connector: body on the anchor side
+                x0, x1 = min(x0, ax), max(x1, ax + 10)
+            for cx in range(int(x0 // G), int(x1 // G) + 1):
+                for cy in range(int(y0 // G), int(y1 // G) + 1):
+                    self.body.add((cx * G, cy * G))
+                    self.owner.setdefault((cx * G, cy * G), f"{p['ref']} 的本體")
+            for n, (x, y) in pts.items():
+                key = f"{p['ref']}-{n}"
+                self.pins[key] = (x, y, dirs[n])
+                self.body.discard((x, y))
+                self.pin_net[(x, y)] = spec["nets"].get(key, "")
+        # reserve every connected pin's stub for its own net (nobody else may route there)
+        self.reserved = {}
+        for key, (x, y, d) in self.pins.items():
+            net = spec["nets"].get(key)
+            if not net: continue
+            dx, dy = DIRV[d]
+            for i in range(1, STUB // G + 2):
+                self.reserved[(x + dx * G * i, y + dy * G * i)] = net
+        allx = [v[0] for v in self.pins.values()]; ally = [v[1] for v in self.pins.values()]
+        self.box = (min(allx) - 150, max(allx) + 150, min(ally) - 150, max(ally) + 150)
+
+    # ---- occupancy helpers
+    def free_for(self, c, net):
+        if not (self.box[0] <= c[0] <= self.box[1] and self.box[2] <= c[1] <= self.box[3]): return False
+        if c in self.body: return False
+        pn = self.pin_net.get(c)
+        if pn is not None and pn != net: return False
+        rv = self.reserved.get(c)
+        if rv is not None and rv != net: return False
+        return True
+
+    def mark(self, pts, net):
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            o = "h" if ay == by else "v"
+            n = max(abs(bx - ax), abs(by - ay)) // G
+            sx, sy = (bx > ax) - (bx < ax), (by > ay) - (by < ay)
+            for i in range(n + 1):
+                c = (ax + sx * G * i, ay + sy * G * i)
+                w = self.wire.setdefault(c, {"net": net, "dirs": set(), "node": False})
+                w["dirs"].add(o)
+                if i in (0, n): w["node"] = True
+        self.paths.append({"net": net, "pts": [list(p) for p in pts]})
+
+    def block_graphic(self, c, d, depth, half, what="符號"):
+        """Cells under a flag / label symbol: nobody else may route there."""
+        dx, dy = DIRV[d]
+        for k in range(1, depth + 1):
+            for s in range(-half, half + 1):
+                x = c[0] + dx * G * k + (dy != 0) * s * G
+                y = c[1] + dy * G * k + (dx != 0) * s * G
+                self.body.add((x, y))
+                self.owner.setdefault((x, y), what)
+
+    # ---- search
+    def search(self, net, starts, goal, min_len=2, target=None):
+        """A* over (cell, dir). starts: [(cell, dir, path)] where path ends at cell.
+        goal(cell, dir) -> bool. A goal only counts once the path has at least min_len cells.
+        target: optional set of goal cells; its bounding box gives an admissible estimate.
+        Parents are stored per state (no path copies); over SEARCH_MAX_POPS -> SearchBudget."""
+        if target:
+            xs = [c[0] for c in target]; ys = [c[1] for c in target]
+            bx0, bx1, by0, by1 = min(xs), max(xs), min(ys), max(ys)
+
+            def h(c):
+                dx = bx0 - c[0] if c[0] < bx0 else (c[0] - bx1 if c[0] > bx1 else 0)
+                dy = by0 - c[1] if c[1] < by0 else (c[1] - by1 if c[1] > by1 else 0)
+                return (dx + dy) // G
+        else:
+            def h(c):
+                return 0
+        pq, seen, parent, depth0, k = [], {}, {}, {}, 0
+        for si, (c, d, path) in enumerate(starts):
+            heapq.heappush(pq, (h(c), 0, k, c, d, None, si, len(path))); k += 1
+        pops = 0
+        while pq:
+            _, cost, _, c, d, par, si, depth = heapq.heappop(pq)
+            key = (c, d)
+            if key in seen and seen[key] <= cost: continue
+            seen[key] = cost
+            parent[key] = par
+            depth0[key] = si
+            pops += 1
+            if pops > SEARCH_MAX_POPS:
+                raise SearchBudget(f"{net} 的繞線搜尋超過上限（{SEARCH_MAX_POPS} 步）")
+            w = self.wire.get(c)
+            crossing = w is not None and w["net"] != net
+            if not crossing and depth >= min_len and goal(c, d):
+                cells, kk = [], key
+                while kk is not None:
+                    cells.append(kk[0]); kk = parent[kk]
+                cells.reverse()
+                return list(starts[si][2][:-1]) + cells
+            for nd, (dx, dy) in DIRV.items():
+                if d and (DIRV[d][0] == -dx and DIRV[d][1] == -dy): continue
+                if crossing and nd != d: continue          # no turning on another net's wire
+                n = (c[0] + dx * G, c[1] + dy * G)
+                if not self.free_for(n, net): continue
+                wn = self.wire.get(n)
+                step = 1
+                if wn is not None and wn["net"] != net:
+                    o = "h" if dy == 0 else "v"
+                    if wn["node"] or o in wn["dirs"] or len(wn["dirs"]) != 1: continue
+                    step = 4
+                if self.pin_net.get(n) == net and not goal(n, nd): continue
+                bend = 6 if d and nd != d else 0
+                g2 = cost + step + bend
+                if seen.get((n, nd), 1e18) <= g2: continue
+                heapq.heappush(pq, (g2 + h(n), g2, k, n, nd, key, si, depth + 1)); k += 1
+        return None
+
+    @staticmethod
+    def simplify(path):
+        out = [path[0]]
+        for a, b, c in zip(path, path[1:], path[2:]):
+            if (b[0] - a[0], b[1] - a[1]) and ((b[0] - a[0]) * (c[1] - b[1]) != (b[1] - a[1]) * (c[0] - b[0])):
+                out.append(b)
+        out.append(path[-1])
+        return out
+
+    def stub(self, key):
+        x, y, d = self.pins[key]
+        dx, dy = DIRV[d]
+        return [(x, y)] + [(x + dx * G * i, y + dy * G * i) for i in range(1, STUB // G + 1)], d
+
+    def stub_free(self, cells, net):
+        return all(self.free_for(c, net) and (c not in self.wire or self.wire[c]["net"] == net) for c in cells[1:])
+
+    def blocker(self, cells, net):
+        for c in cells[1:]:
+            if c in self.body: return self.owner.get(c, "元件本體")
+            if self.pin_net.get(c, net) != net: return f"網路 {self.pin_net[c] or '（NC 腳）'} 的引腳"
+            if self.reserved.get(c, net) != net: return f"網路 {self.reserved[c]} 的引腳出線區"
+            w = self.wire.get(c)
+            if w and w["net"] != net: return f"網路 {w['net']} 的線"
+            if not (self.box[0] <= c[0] <= self.box[1] and self.box[2] <= c[1] <= self.box[3]): return "區塊範圍外"
+        return "?"
+
+    # ---- one net
+    def route_net(self, net, keys, kind):
+        tree = set()
+        if kind == "ground":
+            for key in keys:
+                cells, d = self.stub(key)
+                if not self.stub_free(cells, net): raise RuntimeError(f"{key} 的引腳前方被「{self.blocker(cells, net)}」擋住")
+                end = cells[-1]
+                if d == "down" and self.flag_room(end, "down", net):
+                    self.mark([cells[0], end], net); self.add_flag(end, "down", net, "Ground"); continue
+                path = self.search(net, [(end, d, cells)], lambda c, dd: dd == "down" and self.flag_room(c, "down", net))
+                if not path: raise RuntimeError(f"no ground path for {key}")
+                pts = self.simplify(path); self.mark(pts, net); self.add_flag(pts[-1], "down", net, "Ground")
+            return
+        if kind == "label" and len(keys) == 1:
+            # one-pin net: label right on the stub end (cannot be a junction there)
+            cells, d = self.stub(keys[0])
+            if not self.stub_free(cells, net): raise RuntimeError(f"{keys[0]} 的引腳前方被「{self.blocker(cells, net)}」擋住")
+            self.mark([cells[0], cells[-1]], net); self.add_label(cells[-1], net)
+            return
+        # 2026-12-14: power nets are drawn as one tree per group of nearby pins, each with its
+        # own power symbol (same name = same net), instead of one long wire across the block
+        groups = self.power_groups(keys) if kind == "power" else [keys]
+        for gkeys in groups:
+            self.route_tree(net, gkeys, kind)
+
+    def power_groups(self, keys):
+        """Single-linkage groups of pins closer than POWER_GROUP (Manhattan)."""
+        pos = {k: self.pins[k][:2] for k in keys}
+        left, groups = list(keys), []
+        while left:
+            grp = [left.pop(0)]
+            changed = True
+            while changed:
+                changed = False
+                for k in list(left):
+                    if any(abs(pos[k][0] - pos[g][0]) + abs(pos[k][1] - pos[g][1]) <= POWER_GROUP for g in grp):
+                        grp.append(k); left.remove(k); changed = True
+            groups.append(grp)
+        return groups
+
+    def route_tree(self, net, keys, kind):
+        tree = set()
+        first = True
+        for key in keys:
+            cells, d = self.stub(key)
+            if not self.stub_free(cells, net): raise RuntimeError(f"{key} 的引腳前方被「{self.blocker(cells, net)}」擋住")
+            if first:
+                self.mark([cells[0], cells[-1]], net); tree.update(cells[1:]); first = False; continue
+            path = self.search(net, [(cells[-1], d, cells)], lambda c, dd: c in tree, target=tree)
+            if not path: raise RuntimeError(f"no path for {key} on {net}")
+            pts = self.simplify(path); self.mark(pts, net); tree.update(path)
+        # 2026-12-11: flags and labels hang off a plain wire cell (not a junction dot, bend or pin)
+        # through a lead of at least 20, so their text does not sit on a junction
+        def plain(c):
+            w = self.wire.get(c)
+            return c not in self.pin_net and not (w and w["node"])
+        lead = STUB // G + 1
+        if kind == "power":
+            starts = [(c, None, [c]) for c in tree if plain(c)] or [(c, None, [c]) for c in tree if c not in self.pin_net]
+            path = self.search(net, starts, lambda c, dd: dd == "up" and self.flag_room(c, "up", net), min_len=lead)
+            if not path:
+                path = self.search(net, starts, lambda c, dd: dd == "up" and self.flag_room(c, "up", net))
+            if not path: raise RuntimeError(f"no room for the {net} flag")
+            pts = self.simplify(path); self.mark(pts, net); self.add_flag(pts[-1], "up", net, "Power")
+        elif kind == "label":
+            starts = [(c, None, [c]) for c in tree if plain(c)] or [(c, None, [c]) for c in tree if c not in self.pin_net]
+            goal = lambda c, dd, _n=net: dd in ("left", "right") and self.label_room(c, dd, _n)
+            path = self.search(net, starts, goal, min_len=lead) or self.search(net, starts, goal)
+            if not path: raise RuntimeError(f"no room for the {net} label")
+            pts = self.simplify(path); self.mark(pts, net); self.add_label(pts[-1], net)
+
+    def stub_only(self, net, keys, kind):
+        """Fallback when the router finds no clean path: a stub on every pin, ending in a label
+        (or a power / ground symbol). Same name = same net, so it is still connected."""
+        for key in keys:
+            cells, d = self.stub(key)
+            if not self.stub_free(cells, net): raise RuntimeError(f"{key} 的引腳前方被「{self.blocker(cells, net)}」擋住，連標籤都放不下：把它拉開（引腳前方要留 ≥ 25 的空間）")
+            self.mark([cells[0], cells[-1]], net)
+            if kind == "ground": self.add_flag(cells[-1], d, net, "Ground")
+            elif kind == "power": self.add_flag(cells[-1], d, net, "Power")
+            else: self.add_label(cells[-1], net)
+
+    def taken(self, c, net):
+        """True if c is used by anything that is not this net (body, symbol, pin, stub, wire)."""
+        if c in self.body: return True
+        if self.pin_net.get(c, net) != net: return True
+        if self.reserved.get(c, net) != net: return True
+        w = self.wire.get(c)
+        return bool(w and w["net"] != net)
+
+    def flag_room(self, c, d, net):
+        dx, dy = DIRV[d]
+        if self.taken(c, net): return False
+        for k in range(1, 5):
+            for s in (-2, -1, 0, 1, 2):
+                x, y = c[0] + dx * G * k + (dy != 0) * s * G, c[1] + dy * G * k + (dx != 0) * s * G
+                if (x, y) in self.body or (x, y) in self.wire or (x, y) in self.pin_net or (x, y) in self.reserved: return False
+        return True
+
+    def label_room(self, c, d, net):
+        """The label's text area (same footprint add_label blocks) must be free of other nets."""
+        if self.taken(c, net): return False
+        for k in range(1, max(2, len(net)) + 1):
+            for s in (-1, 0, 1):
+                if self.taken((c[0] + G * k, c[1] + s * G), net): return False
+        return True
+
+    def add_flag(self, c, d, net, kind):
+        self.flags.append({"kind": kind, "net": net, "x": c[0], "y": c[1], "dir": d})
+        self.block_graphic(c, d, 4, 2, f"{net} 的{'地' if kind == 'Ground' else '電源'}符號")
+
+    def add_label(self, c, net):
+        self.labels.append({"net": net, "x": c[0], "y": c[1]})
+        self.block_graphic(c, "right", max(2, len(net)), 1, f"{net} 的網路標籤")
+
+    def run(self):
+        s = self.spec
+        by_net = {}
+        for k, n in s["nets"].items():
+            by_net.setdefault(n, []).append(k)
+        order = sorted(by_net, key=lambda n: (n in s["ground"], -len(by_net[n])))
+        self.fallback = []
+        for net in order:
+            keys = by_net[net]
+            if net in s["ground"]: kind = "ground"
+            elif net in s["power"]: kind = "power"
+            elif net in s.get("external", []) or len(keys) == 1: kind = "label"
+            else: kind = "wire"
+            snap = (len(self.paths), len(self.flags), len(self.labels), dict(self.wire), set(self.body))
+            try:
+                self.route_net(net, keys, kind)
+            except RuntimeError as e:
+                self.paths, self.flags, self.labels = self.paths[:snap[0]], self.flags[:snap[1]], self.labels[:snap[2]]
+                self.wire, self.body = snap[3], snap[4]
+                self.stub_only(net, keys, kind)
+                self.fallback.append({"net": net, "why": str(e)})
+        return {"wires": [{"net": p["net"], "pts": p["pts"]} for p in self.paths],
+                "flags": self.flags, "labels": self.labels, "nc": s.get("nc", []),
+                "groups": by_net, "fallback": self.fallback, "box": self.box}
+
+
+def route(spec, pins, anchors):
+    return Router(spec, pins, anchors).run()
+
+

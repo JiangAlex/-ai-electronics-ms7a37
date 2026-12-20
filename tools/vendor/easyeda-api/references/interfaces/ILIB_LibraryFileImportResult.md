@@ -1,1 +1,281 @@
-IyBJTElCXF9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdCBpbnRlcmZhY2UKCuW6k+aWh+S7tuWvvOWFpee7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0CmBgYAoKIyMgUmVtYXJrcwoK5ZCE5pWw57uE5LuF5YyF5ZCr5pys5qyh5a+85YWl5paw5aKe55qE5p2h55uu77yb5bey5a2Y5Zyo5LiU6KKr6KaG55uW5pu05paw55qE5p2h55uu5LiN5YyF5ZCr5Zyo5YaFCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NiYnNdKC4vSUxJQl9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfTGlicmFyeUluZm9dKC4vSUxJQl9MaWJyYXJ5SW5mby5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK5paw5aKe55qE5aSN55So5qih5Z2XCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGV2aWNlc10oLi9JTElCX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9MaWJyYXJ5SW5mb10oLi9JTElCX0xpYnJhcnlJbmZvLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrmlrDlop7nmoTlmajku7YKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb290cHJpbnRzXSguL0lMSUJfTGlicmFyeUZpbGVJbXBvcnRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0xpYnJhcnlJbmZvXSguL0lMSUJfTGlicmFyeUluZm8ubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuaWsOWinueahOWwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlOYW1lXSguL0lMSUJfTGlicmFyeUZpbGVJbXBvcnRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuebruagh+W6k+WQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfTGlicmFyeUZpbGVJbXBvcnRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuebruagh+W6kyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZV0oLi9JTElCX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU1lTXF9MaWJyYXJ5RmlsZUltcG9ydE1vZGVdKC4uL2VudW1zL0VTWVNfTGlicmFyeUZpbGVJbXBvcnRNb2RlLm1kKQoKPC90ZD48dGQ+Cgrlr7zlhaXmlrnlvI/vvJrmnKzmrKHlr7zlhaXmmK/lkKbmnInmnaHnm67ooqvnm67moIflupPlkIzlkI3mnaHnm67opobnm5bmm7TmlrDvvIjmnaHnm67nuqfvvIzop4EgW0VTWVNcX0xpYnJhcnlGaWxlSW1wb3J0TW9kZV0oLi4vZW51bXMvRVNZU19MaWJyYXJ5RmlsZUltcG9ydE1vZGUubWQpPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlbHMzRF0oLi9JTElCX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9MaWJyYXJ5SW5mb10oLi9JTElCX0xpYnJhcnlJbmZvLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrmlrDlop7nmoQgM0Qg5qih5Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFuZWxMaWJyYXJpZXNdKC4vSUxJQl9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfTGlicmFyeUluZm9dKC4vSUxJQl9MaWJyYXJ5SW5mby5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK5paw5aKe55qE6Z2i5p2/5bqTCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3ltYm9sc10oLi9JTElCX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9MaWJyYXJ5SW5mb10oLi9JTElCX0xpYnJhcnlJbmZvLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgrmlrDlop7nmoTnrKblj7cKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2JicwoKIyBJTElCXF9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5jYmJzIHByb3BlcnR5CgrmlrDlop7nmoTlpI3nlKjmqKHlnZcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjYmJzOiBBcnJheTxJTElCX0xpYnJhcnlJbmZvPjsKYGBgCgojIyMgZGV2aWNlcwoKIyBJTElCXF9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5kZXZpY2VzIHByb3BlcnR5CgrmlrDlop7nmoTlmajku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXZpY2VzOiBBcnJheTxJTElCX0xpYnJhcnlJbmZvPjsKYGBgCgojIyMgZm9vdHByaW50cwoKIyBJTElCXF9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5mb290cHJpbnRzIHByb3BlcnR5CgrmlrDlop7nmoTlsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnRzOiBBcnJheTxJTElCX0xpYnJhcnlJbmZvPjsKYGBgCgojIyMgbGlicmFyeW5hbWUKCiMgSUxJQlxfTGlicmFyeUZpbGVJbXBvcnRSZXN1bHQubGlicmFyeU5hbWUgcHJvcGVydHkKCuebruagh+W6k+WQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIGxpYnJhcnl1dWlkCgojIElMSUJcX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0LmxpYnJhcnlVdWlkIHByb3BlcnR5Cgrnm67moIflupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG1vZGUKCiMgSUxJQlxfTGlicmFyeUZpbGVJbXBvcnRSZXN1bHQubW9kZSBwcm9wZXJ0eQoK5a+85YWl5pa55byP77ya5pys5qyh5a+85YWl5piv5ZCm5pyJ5p2h55uu6KKr55uu5qCH5bqT5ZCM5ZCN5p2h55uu6KaG55uW5pu05paw77yI5p2h55uu57qn77yM6KeBIFtFU1lTXF9MaWJyYXJ5RmlsZUltcG9ydE1vZGVdKC4uL2VudW1zL0VTWVNfTGlicmFyeUZpbGVJbXBvcnRNb2RlLm1kKTwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZTogRVNZU19MaWJyYXJ5RmlsZUltcG9ydE1vZGU7CmBgYAoKIyMjIG1vZGVsczNkCgojIElMSUJcX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0Lm1vZGVsczNEIHByb3BlcnR5CgrmlrDlop7nmoQgM0Qg5qih5Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxzM0Q6IEFycmF5PElMSUJfTGlicmFyeUluZm8+OwpgYGAKCiMjIyBwYW5lbGxpYnJhcmllcwoKIyBJTElCXF9MaWJyYXJ5RmlsZUltcG9ydFJlc3VsdC5wYW5lbExpYnJhcmllcyBwcm9wZXJ0eQoK5paw5aKe55qE6Z2i5p2/5bqTCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFuZWxMaWJyYXJpZXM6IEFycmF5PElMSUJfTGlicmFyeUluZm8+OwpgYGAKCiMjIyBzeW1ib2xzCgojIElMSUJcX0xpYnJhcnlGaWxlSW1wb3J0UmVzdWx0LnN5bWJvbHMgcHJvcGVydHkKCuaWsOWinueahOespuWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN5bWJvbHM6IEFycmF5PElMSUJfTGlicmFyeUluZm8+OwpgYGAK
+# ILIB\_LibraryFileImportResult interface
+
+库文件导入结果
+
+## Signature
+
+```typescript
+interface ILIB_LibraryFileImportResult
+```
+
+## Remarks
+
+各数组仅包含本次导入新增的条目；已存在且被覆盖更新的条目不包含在内
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbs](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的复用模块
+
+</td></tr>
+<tr><td>
+
+[devices](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的器件
+
+</td></tr>
+<tr><td>
+
+[footprints](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的封装
+
+</td></tr>
+<tr><td>
+
+[libraryName](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标库名称
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标库 UUID
+
+</td></tr>
+<tr><td>
+
+[mode](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_LibraryFileImportMode](../enums/ESYS_LibraryFileImportMode.md)
+
+</td><td>
+
+导入方式：本次导入是否有条目被目标库同名条目覆盖更新（条目级，见 [ESYS\_LibraryFileImportMode](../enums/ESYS_LibraryFileImportMode.md)<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[models3D](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的 3D 模型
+
+</td></tr>
+<tr><td>
+
+[panelLibraries](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的面板库
+
+</td></tr>
+<tr><td>
+
+[symbols](./ILIB_LibraryFileImportResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_LibraryInfo](./ILIB_LibraryInfo.md)<!-- -->&gt;
+
+</td><td>
+
+新增的符号
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbs
+
+# ILIB\_LibraryFileImportResult.cbbs property
+
+新增的复用模块
+
+## Signature
+
+```typescript
+cbbs: Array<ILIB_LibraryInfo>;
+```
+
+### devices
+
+# ILIB\_LibraryFileImportResult.devices property
+
+新增的器件
+
+## Signature
+
+```typescript
+devices: Array<ILIB_LibraryInfo>;
+```
+
+### footprints
+
+# ILIB\_LibraryFileImportResult.footprints property
+
+新增的封装
+
+## Signature
+
+```typescript
+footprints: Array<ILIB_LibraryInfo>;
+```
+
+### libraryname
+
+# ILIB\_LibraryFileImportResult.libraryName property
+
+目标库名称
+
+## Signature
+
+```typescript
+libraryName: string;
+```
+
+### libraryuuid
+
+# ILIB\_LibraryFileImportResult.libraryUuid property
+
+目标库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### mode
+
+# ILIB\_LibraryFileImportResult.mode property
+
+导入方式：本次导入是否有条目被目标库同名条目覆盖更新（条目级，见 [ESYS\_LibraryFileImportMode](../enums/ESYS_LibraryFileImportMode.md)<!-- -->）
+
+## Signature
+
+```typescript
+mode: ESYS_LibraryFileImportMode;
+```
+
+### models3d
+
+# ILIB\_LibraryFileImportResult.models3D property
+
+新增的 3D 模型
+
+## Signature
+
+```typescript
+models3D: Array<ILIB_LibraryInfo>;
+```
+
+### panellibraries
+
+# ILIB\_LibraryFileImportResult.panelLibraries property
+
+新增的面板库
+
+## Signature
+
+```typescript
+panelLibraries: Array<ILIB_LibraryInfo>;
+```
+
+### symbols
+
+# ILIB\_LibraryFileImportResult.symbols property
+
+新增的符号
+
+## Signature
+
+```typescript
+symbols: Array<ILIB_LibraryInfo>;
+```

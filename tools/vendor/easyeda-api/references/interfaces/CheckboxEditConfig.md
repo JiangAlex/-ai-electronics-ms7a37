@@ -1,1 +1,159 @@
-IyBDaGVja2JveEVkaXRDb25maWcgaW50ZXJmYWNlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIENoZWNrYm94RWRpdENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hlY2tlZFZhbHVlP10oLi9DaGVja2JveEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDli77pgInml7bnmoTlgLzvvIzpu5jorqQgdHJ1ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rpc2FibGVkP10oLi9DaGVja2JveEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vQ2hlY2tib3hFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihjaGVja2VkOiBib29sZWFuKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vQ2hlY2tib3hFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidjaGVja2JveCcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VuY2hlY2tlZFZhbHVlP10oLi9DaGVja2JveEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmnKrli77pgInml7bnmoTlgLzvvIzpu5jorqQgZmFsc2UKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hlY2tlZHZhbHVlCgojIENoZWNrYm94RWRpdENvbmZpZy5jaGVja2VkVmFsdWUgcHJvcGVydHkKCuWLvumAieaXtueahOWAvO+8jOm7mOiupCB0cnVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hlY2tlZFZhbHVlPzogYW55OwpgYGAKCiMjIyBkaXNhYmxlZAoKIyBDaGVja2JveEVkaXRDb25maWcuZGlzYWJsZWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZD86IGJvb2xlYW47CmBgYAoKIyMjIG9uY2hhbmdlCgojIENoZWNrYm94RWRpdENvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKGNoZWNrZWQ6IGJvb2xlYW4pID0+IHZvaWQ7CmBgYAoKIyMjIHR5cGUKCiMgQ2hlY2tib3hFZGl0Q29uZmlnLnR5cGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiAnY2hlY2tib3gnOwpgYGAKCiMjIyB1bmNoZWNrZWR2YWx1ZQoKIyBDaGVja2JveEVkaXRDb25maWcudW5jaGVja2VkVmFsdWUgcHJvcGVydHkKCuacquWLvumAieaXtueahOWAvO+8jOm7mOiupCBmYWxzZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVuY2hlY2tlZFZhbHVlPzogYW55OwpgYGAK
+# CheckboxEditConfig interface
+
+## Signature
+
+```typescript
+interface CheckboxEditConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checkedValue?](./CheckboxEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ 勾选时的值，默认 true
+
+</td></tr>
+<tr><td>
+
+[disabled?](./CheckboxEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onChange?](./CheckboxEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(checked: boolean) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[type](./CheckboxEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'checkbox'
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[uncheckedValue?](./CheckboxEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ 未勾选时的值，默认 false
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### checkedvalue
+
+# CheckboxEditConfig.checkedValue property
+
+勾选时的值，默认 true
+
+## Signature
+
+```typescript
+checkedValue?: any;
+```
+
+### disabled
+
+# CheckboxEditConfig.disabled property
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### onchange
+
+# CheckboxEditConfig.onChange property
+
+## Signature
+
+```typescript
+onChange?: (checked: boolean) => void;
+```
+
+### type
+
+# CheckboxEditConfig.type property
+
+## Signature
+
+```typescript
+type: 'checkbox';
+```
+
+### uncheckedvalue
+
+# CheckboxEditConfig.uncheckedValue property
+
+未勾选时的值，默认 false
+
+## Signature
+
+```typescript
+uncheckedValue?: any;
+```

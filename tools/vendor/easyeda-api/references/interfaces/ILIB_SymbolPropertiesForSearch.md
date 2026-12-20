@@ -1,1 +1,61 @@
-IyBJTElCXF9TeW1ib2xQcm9wZXJ0aWVzRm9yU2VhcmNoIGludGVyZmFjZQoKU3ltYm9sIHBhcmFtZXRlcnMgdGhhdCBjYW4gYmUgdXNlZCBmb3IgcHJlY2lzZSBzZWFyY2gKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9TeW1ib2xQcm9wZXJ0aWVzRm9yU2VhcmNoCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuYW1lP10oLi9JTElCX1N5bWJvbFByb3BlcnRpZXNGb3JTZWFyY2gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBTeW1ib2wgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuYW1lCgojIElMSUJcX1N5bWJvbFByb3BlcnRpZXNGb3JTZWFyY2gubmFtZSBwcm9wZXJ0eQoKU3ltYm9sIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lPzogc3RyaW5nOwpgYGAK
+# ILIB\_SymbolPropertiesForSearch interface
+
+Symbol parameters that can be used for precise search
+
+## Signature
+
+```typescript
+interface ILIB_SymbolPropertiesForSearch
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name?](./ILIB_SymbolPropertiesForSearch.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Symbol name
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ILIB\_SymbolPropertiesForSearch.name property
+
+Symbol name
+
+## Signature
+
+```typescript
+name?: string;
+```

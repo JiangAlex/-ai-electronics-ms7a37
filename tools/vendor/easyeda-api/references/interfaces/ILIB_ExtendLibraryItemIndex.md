@@ -1,1 +1,98 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbUluZGV4IGludGVyZmFjZQoKRXh0ZXJuYWwgbGlicmFyeSBpdGVtIGluZGV4CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleApgYGAKCiMjIFJlbWFya3MKClN1cHBvcnRzIGV4dGVybmFsIGxpYnJhcmllcyB1c2luZyBhIG5hbWUgb3IgVVVJRCBhcyB0aGUgdW5pcXVlIElEIGluZGV4IG9mIHRoZSBpdGVtCgpVbmRlciBub3JtYWwgY2lyY3Vtc3RhbmNlcywgZWFjaCBsaWJyYXJ5IGlzIGV4cGVjdGVkIHRvIGhhdmUgYSBVVUlELCBidXQgc29tZSBzeXN0ZW1zIG1heSBub3QgaGF2ZSBhIFVVSUQgZmllbGQgKG9yIGEgZmllbGQgdGhhdCBjYW4gc2VydmUgYSBzaW1pbGFyIHB1cnBvc2UpIGF0IGRldmVsb3BtZW50IHRpbWUKCldoZW4gb25seSB0aGUgYG5hbWVgIGZpZWxkIGlzIHBhc3NlZCBoZXJlLCBgbmFtZWAgd2lsbCBiZSB1c2VkIGFzIHRoZSB1bmlxdWUgSUQsIGFuZCBkdXBsaWNhdGUgbmFtZXMgYXJlIG5vdCBhbGxvd2VkCgpJZiBib3RoIHRoZSBgdXVpZGAgYW5kIGBuYW1lYCBmaWVsZHMgYXJlIHBhc3NlZCwgb25seSBgdXVpZGAgY2Fubm90IGJlIGR1cGxpY2F0ZWQKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmFtZV0oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtSW5kZXgubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxpYnJhcnkgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWQ/XSguL0lMSUJfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIExpYnJhcnkgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuYW1lCgojIElMSUJcX0V4dGVuZExpYnJhcnlJdGVtSW5kZXgubmFtZSBwcm9wZXJ0eQoKTGlicmFyeSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0V4dGVuZExpYnJhcnlJdGVtSW5kZXgudXVpZCBwcm9wZXJ0eQoKTGlicmFyeSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZD86IHN0cmluZzsKYGBgCg==
+# ILIB\_ExtendLibraryItemIndex interface
+
+External library item index
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibraryItemIndex
+```
+
+## Remarks
+
+Supports external libraries using a name or UUID as the unique ID index of the item
+
+Under normal circumstances, each library is expected to have a UUID, but some systems may not have a UUID field (or a field that can serve a similar purpose) at development time
+
+When only the `name` field is passed here, `name` will be used as the unique ID, and duplicate names are not allowed
+
+If both the `uuid` and `name` fields are passed, only `uuid` cannot be duplicated
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name](./ILIB_ExtendLibraryItemIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Library name
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ILIB_ExtendLibraryItemIndex.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Library UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ILIB\_ExtendLibraryItemIndex.name property
+
+Library name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_ExtendLibraryItemIndex.uuid property
+
+Library UUID
+
+## Signature
+
+```typescript
+uuid?: string;
+```

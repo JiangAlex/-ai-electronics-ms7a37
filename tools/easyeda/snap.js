@@ -1,1 +1,23 @@
-Ly8gc25hcC5qcyDigJQgcmVuZGVyIGEgc2NoZW1hdGljIHBhZ2UgYXJlYSB0byBQTkcgKGJhc2U2NCkuIGFyZ3Mge3BhZ2UsIHJlZ2lvbjogW3gxLCB5MSwgeDIsIHkyXX0uCi8vIDIwMjYtMTItMTE6IGEgc25hcHNob3QgdGFrZW4gcmlnaHQgYWZ0ZXIgZHJhd2luZyBjYW4gY29tZSBiYWNrIGFzIGFuIGVtcHR5IGdyaWQgKHRoZSBjYW52YXMKLy8gaGFzIG5vdCByZXBhaW50ZWQgeWV0KS4gV2FpdCwgdGFrZSB1cCB0byAzIHNuYXBzaG90cyBhbmQga2VlcCB0aGUgbGFyZ2VzdCBvbmNlIHR3byBhZ3JlZS4KY29uc3QgeyBwYWdlLCByZWdpb24gfSA9IF9fQ0xJX18uYXJnczsKY29uc3QgdGFiID0gYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChwYWdlKTsKY29uc3Qgc2xlZXAgPSBtcyA9PiBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgbXMpKTsKYXdhaXQgc2xlZXAoMjAwMCk7Ci8vIHJlZ2lvbiA9IFt4MSwgeTEsIHgyLCB5Ml07IHRoZSBBUEkgdGFrZXMgKGxlZnQsIHJpZ2h0LCB0b3AsIGJvdHRvbSkKaWYgKHJlZ2lvbikgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLnpvb21Ub1JlZ2lvbihyZWdpb25bMF0sIHJlZ2lvblsyXSwgcmVnaW9uWzNdLCByZWdpb25bMV0sIHRhYik7CmVsc2UgYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLnpvb21Ub0FsbFByaW1pdGl2ZXMoKTsKbGV0IGJlc3QgPSBudWxsLCBwcmV2ID0gLTE7CmZvciAobGV0IGkgPSAwOyBpIDwgMzsgaSsrKSB7CiAgYXdhaXQgc2xlZXAoaSA9PT0gMCA/IDI1MDAgOiAyMDAwKTsKICBjb25zdCBpbWcgPSBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wuZ2V0Q3VycmVudFJlbmRlcmVkQXJlYUltYWdlKHRhYik7CiAgaWYgKCFpbWcpIGNvbnRpbnVlOwogIGlmICghYmVzdCB8fCBpbWcuc2l6ZSA+IGJlc3Quc2l6ZSkgYmVzdCA9IGltZzsKICBpZiAoTWF0aC5hYnMoaW1nLnNpemUgLSBwcmV2KSA8IDIwMCkgYnJlYWs7ICAgLy8gdHdvIHNuYXBzaG90cyBhZ3JlZTogdGhlIGNhbnZhcyBpcyBzZXR0bGVkCiAgcHJldiA9IGltZy5zaXplOwp9CmlmICghYmVzdCkgdGhyb3cgbmV3IEVycm9yKCJubyBpbWFnZSIpOwpjb25zdCBidWYgPSBuZXcgVWludDhBcnJheShhd2FpdCBiZXN0LmFycmF5QnVmZmVyKCkpOwpsZXQgcyA9ICIiOyBmb3IgKGxldCBpID0gMDsgaSA8IGJ1Zi5sZW5ndGg7IGkgKz0gODE5MikgcyArPSBTdHJpbmcuZnJvbUNoYXJDb2RlLmFwcGx5KG51bGwsIGJ1Zi5zdWJhcnJheShpLCBpICsgODE5MikpOwpyZXR1cm4geyB0eXBlOiBiZXN0LnR5cGUsIHNpemU6IGJlc3Quc2l6ZSwgYjY0OiBidG9hKHMpIH07Cg==
+// snap.js — render a schematic page area to PNG (base64). args {page, region: [x1, y1, x2, y2]}.
+// 2026-12-11: a snapshot taken right after drawing can come back as an empty grid (the canvas
+// has not repainted yet). Wait, take up to 3 snapshots and keep the largest once two agree.
+const { page, region } = __CLI__.args;
+const tab = await eda.dmt_EditorControl.openDocument(page);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+await sleep(2000);
+// region = [x1, y1, x2, y2]; the API takes (left, right, top, bottom)
+if (region) await eda.dmt_EditorControl.zoomToRegion(region[0], region[2], region[3], region[1], tab);
+else await eda.dmt_EditorControl.zoomToAllPrimitives();
+let best = null, prev = -1;
+for (let i = 0; i < 3; i++) {
+  await sleep(i === 0 ? 2500 : 2000);
+  const img = await eda.dmt_EditorControl.getCurrentRenderedAreaImage(tab);
+  if (!img) continue;
+  if (!best || img.size > best.size) best = img;
+  if (Math.abs(img.size - prev) < 200) break;   // two snapshots agree: the canvas is settled
+  prev = img.size;
+}
+if (!best) throw new Error("no image");
+const buf = new Uint8Array(await best.arrayBuffer());
+let s = ""; for (let i = 0; i < buf.length; i += 8192) s += String.fromCharCode.apply(null, buf.subarray(i, i + 8192));
+return { type: best.type, size: best.size, b64: btoa(s) };

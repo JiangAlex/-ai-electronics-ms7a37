@@ -1,1 +1,103 @@
-IyBJUmF3TmV0IGludGVyZmFjZQoK5Y6f5aeL5pWw5o2uIC0gbmV0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElSYXdOZXQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2lnbmF0b3JQaW5OYW1lXSguL0lSYXdOZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25sTmV0XSguL0lSYXdOZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aXJlc10oLi9JUmF3TmV0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJUmF3V2lyZV0oLi9JUmF3V2lyZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXNpZ25hdG9ycGlubmFtZQoKIyBJUmF3TmV0LmRlc2lnbmF0b3JQaW5OYW1lIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzaWduYXRvclBpbk5hbWU6IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIG5sbmV0CgojIElSYXdOZXQubmxOZXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApubE5ldDogc3RyaW5nOwpgYGAKCiMjIyB3aXJlcwoKIyBJUmF3TmV0LndpcmVzIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lyZXM6IEFycmF5PElSYXdXaXJlPjsKYGBgCg==
+# IRawNet interface
+
+原始数据 - net
+
+## Signature
+
+```typescript
+interface IRawNet
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designatorPinName](./IRawNet.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[nlNet](./IRawNet.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[wires](./IRawNet.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IRawWire](./IRawWire.md)<!-- -->&gt;
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designatorpinname
+
+# IRawNet.designatorPinName property
+
+## Signature
+
+```typescript
+designatorPinName: string | null;
+```
+
+### nlnet
+
+# IRawNet.nlNet property
+
+## Signature
+
+```typescript
+nlNet: string;
+```
+
+### wires
+
+# IRawNet.wires property
+
+## Signature
+
+```typescript
+wires: Array<IRawWire>;
+```

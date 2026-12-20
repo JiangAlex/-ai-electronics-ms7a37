@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VQaW5HZXRHZW9tZXRyeU9wdGlvbnMgaW50ZXJmYWNlCgrlvJXohJrlh6DkvZXmn6Xor6LpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQaW5HZXRHZW9tZXRyeU9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfU291cmNlUGluR2V0R2VvbWV0cnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlmajku7blm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWQKCiMgSVNDSFxfU291cmNlUGluR2V0R2VvbWV0cnlPcHRpb25zLnByaW1pdGl2ZUlkIHByb3BlcnR5Cgrlmajku7blm77lhYMgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePinGetGeometryOptions interface
+
+引脚几何查询选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePinGetGeometryOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId](./ISCH_SourcePinGetGeometryOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# ISCH\_SourcePinGetGeometryOptions.primitiveId property
+
+器件图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

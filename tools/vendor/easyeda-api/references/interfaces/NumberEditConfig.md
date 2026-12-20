@@ -1,1 +1,234 @@
-IyBOdW1iZXJFZGl0Q29uZmlnIGludGVyZmFjZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBOdW1iZXJFZGl0Q29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttYXg/XSguL051bWJlckVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pbj9dKC4vTnVtYmVyRWRpdENvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25DaGFuZ2U/XSguL051bWJlckVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHZhbHVlOiBudW1iZXIpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25Db25maXJtP10oLi9OdW1iZXJFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih2YWx1ZTogbnVtYmVyKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BsYWNlaG9sZGVyP10oLi9OdW1iZXJFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmVjaXNpb24/XSguL051bWJlckVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsI/mlbDnsr7luqbkvY3mlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGVwP10oLi9OdW1iZXJFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5q2l6ZW/77yM6buY6K6kIDEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL051bWJlckVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ251bWJlcicKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBtYXgKCiMgTnVtYmVyRWRpdENvbmZpZy5tYXggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXg/OiBudW1iZXI7CmBgYAoKIyMjIG1pbgoKIyBOdW1iZXJFZGl0Q29uZmlnLm1pbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pbj86IG51bWJlcjsKYGBgCgojIyMgb25jaGFuZ2UKCiMgTnVtYmVyRWRpdENvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBudW1iZXIpID0+IHZvaWQ7CmBgYAoKIyMjIG9uY29uZmlybQoKIyBOdW1iZXJFZGl0Q29uZmlnLm9uQ29uZmlybSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ29uZmlybT86ICh2YWx1ZTogbnVtYmVyKSA9PiB2b2lkOwpgYGAKCiMjIyBwbGFjZWhvbGRlcgoKIyBOdW1iZXJFZGl0Q29uZmlnLnBsYWNlaG9sZGVyIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGxhY2Vob2xkZXI/OiBzdHJpbmc7CmBgYAoKIyMjIHByZWNpc2lvbgoKIyBOdW1iZXJFZGl0Q29uZmlnLnByZWNpc2lvbiBwcm9wZXJ0eQoK5bCP5pWw57K+5bqm5L2N5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJlY2lzaW9uPzogbnVtYmVyOwpgYGAKCiMjIyBzdGVwCgojIE51bWJlckVkaXRDb25maWcuc3RlcCBwcm9wZXJ0eQoK5q2l6ZW/77yM6buY6K6kIDEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGVwPzogbnVtYmVyOwpgYGAKCiMjIyB0eXBlCgojIE51bWJlckVkaXRDb25maWcudHlwZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6ICdudW1iZXInOwpgYGAK
+# NumberEditConfig interface
+
+## Signature
+
+```typescript
+interface NumberEditConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[max?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[min?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onChange?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: number) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onConfirm?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: number) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[precision?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 小数精度位数
+
+</td></tr>
+<tr><td>
+
+[step?](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 步长，默认 1
+
+</td></tr>
+<tr><td>
+
+[type](./NumberEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'number'
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### max
+
+# NumberEditConfig.max property
+
+## Signature
+
+```typescript
+max?: number;
+```
+
+### min
+
+# NumberEditConfig.min property
+
+## Signature
+
+```typescript
+min?: number;
+```
+
+### onchange
+
+# NumberEditConfig.onChange property
+
+## Signature
+
+```typescript
+onChange?: (value: number) => void;
+```
+
+### onconfirm
+
+# NumberEditConfig.onConfirm property
+
+## Signature
+
+```typescript
+onConfirm?: (value: number) => void;
+```
+
+### placeholder
+
+# NumberEditConfig.placeholder property
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### precision
+
+# NumberEditConfig.precision property
+
+小数精度位数
+
+## Signature
+
+```typescript
+precision?: number;
+```
+
+### step
+
+# NumberEditConfig.step property
+
+步长，默认 1
+
+## Signature
+
+```typescript
+step?: number;
+```
+
+### type
+
+# NumberEditConfig.type property
+
+## Signature
+
+```typescript
+type: 'number';
+```

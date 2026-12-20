@@ -1,1 +1,61 @@
-IyBJU1BDQlxfU291cmNlUHJpbWl0aXZlUmVzdWx0IGludGVyZmFjZQoKUENCIOWbvuWFg+e7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1BDQl9Tb3VyY2VQcmltaXRpdmVSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTUENCX1NvdXJjZVByaW1pdGl2ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHByaW1pdGl2ZWlkCgojIElTUENCXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQucHJpbWl0aXZlSWQgcHJvcGVydHkKCuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAo=
+# ISPCB\_SourcePrimitiveResult interface
+
+PCB 图元结果
+
+## Signature
+
+```typescript
+interface ISPCB_SourcePrimitiveResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId](./ISPCB_SourcePrimitiveResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# ISPCB\_SourcePrimitiveResult.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```

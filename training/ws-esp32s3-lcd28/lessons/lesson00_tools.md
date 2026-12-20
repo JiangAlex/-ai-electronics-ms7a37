@@ -1,1 +1,83 @@
-IyDnrKwgMCDoqrLvvJrlt6XlhbfoiIfopo/liYfvvIjlhYjoroDlrozlho3plovlp4vnrKwgMSDoqrLvvIkKCiMjIDAuMSDkvaDlj6rog73nlKggRWFzeUVEQSBNQ1AKCi0g5bel5YW377yaYG1jcF9fZWFzeWVkYV9fZWFzeWVkYV9wcm9faGVscGDjgIFgbWNwX19lYXN5ZWRhX19lYXN5ZWRhX3Byb19kaXNjb3ZlcmDjgIFgbWNwX19lYXN5ZWRhX19lYXN5ZWRhX3Byb19jYWxsYOOAggotICoqdGVybWluYWwg6KOh55qEIGBlYXN5ZWRhLXByb2Ag5oyH5Luk44CB5Lul5Y+K55SoIHNoZWxsIOeisCBgfi9Eb2N1bWVudHMvRWFzeUVEQS1Qcm8vYCDpg73ooqsgYGFwcHJvdmFscy5kZW55YCDmk4vkvY/vvIzpgJnmmK/liLvmhI/nmoQqKu+8iDEyLTA4IOi1t++8jOWboOeCuuabvuaciSBBZ2VudCDoh6rlt7Hlr6sgSlMg55u05o6l5ZG85Y+rIENMSe+8ieOAguS4jeimgeaJvue5nui3r+eahOaWueazle+8jOS4jeimgeiqquOAjOeSsOWig+WjnuS6huOAjeOAguaJgOaciSBFYXN5RURBIOaTjeS9nOmDvei1sCBNQ1DjgIIKLSDmr4/mrKEgYGVhc3llZGFfcHJvX2NhbGxgIOmDveacg+e2k+mBjiBgZWFzeWVkYS1ndWFyZGAg5aSW5o6b5qqi5p+l5Lim6KiY6YyE5ZyoIGAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9sb2dzL2Vhc3llZGFfY2FsbHMuanNvbmxg44CC55Wr5ZyW55So55qEIGludm9rZSDpg73mnIPmlL7ooYzvvJvljK/lh7rjgIHliKrpmaTlsIjmoYjmiJbmlofku7bjgIHoroDlr6vmqpTmoYjjgIHpgKPntrLmnIPooqvmk4vjgIIKCiMjIDAuMiDlkbzlj6vmoLzlvI/vvIjnhafmioTvvIkKCjEuIOmWiyBzZXNzaW9uCiAgIC0g5bu65paw5bCI5qGI5pmC77yI5LiN5bi25bCI5qGI77yJ77yaYHsicGF0aCI6ICJvcGVuIiwgImlucHV0IjogeyJoZWFkbGVzcyI6IHRydWV9fWAKICAgLSDplovnt7Tnv5LlsIjmoYjvvJpgeyJwYXRoIjogIm9wZW4iLCAiaW5wdXQiOiB7InBhdGgiOiAiL2hvbWUvYWxleF9jaGlhbmcvRG9jdW1lbnRzL0Vhc3lFREEtUHJvL3Byb2plY3RzL3dzLWVzcDMyczMtbGNkMjgtcHJhY3RpY2Uvd3MtZXNwMzJzMy1sY2QyOC1wcmFjdGljZS5lcHJqMyIsICJoZWFkbGVzcyI6IHRydWV9fWAKICAgLSDlm57lgrPnmoQgYHZhbHVlLnNlc3Npb25JZGAg6KiY5LiL5L6G44CCCjIuIOWft+ihjOiAgeW4q+eahOW3peWFt+eoi+W8j++8iCoq55SoIGBjb2RlRmlsZWDvvIzkuI3opoHmiornqIvlvI/norzosrzpgLIgYGNvZGVgKirvvInvvJoKICAgYHsicGF0aCI6ICJpbnZva2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiY29kZUZpbGUiOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC90b29scy885bel5YW3Pi5qcyIsICJhcmdzIjogey4uLn0sICJ0aW1lb3V0IjogMTIwMDAwfX1gCiAgIC0gYHNlc3Npb25gIOaUvuWcqCBgaW5wdXRgIOijoemdou+8m2BhcmdzYCDkuIDlrprmmK/nianku7bjgIIKICAgLSDlm57lgrMgYG9rOnRydWVgIOWPquS7o+ihqOeoi+W8j+i3keWujO+8m+W3peWFt+eoi+W8j+iHquW3seacg+aqouafpee1kOaenO+8jOS4jeWwjeWwseS4n+WHuumMr+iqpOOAggozLiDmlLblsL7vvJpgeyJwYXRoIjogInNlc3Npb24uY2xvc2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiZGVzdHJveSI6IHRydWV9fWAKCiMjIDAuMyDogIHluKvnmoTlt6XlhbcKCnwg5bel5YW3IHwg55So6YCUIHwgYXJncyB8CnwtLS18LS0tfC0tLXwKfCBgbmV3X3Byb2plY3QuanNgIHwg5bu65bCI5qGI77yIc2Vzc2lvbiDkuI3luLblsIjmoYjplovvvIkgfCBgeyJuYW1lIjogIi4uLiIsICJkZXNjIjogIi4uLiJ9YCB8CnwgYGluaXRfZG9jcy5qc2AgfCDlu7ogLyDmib4gQm9hcmQx44CB5Y6f55CG5ZyW6aCB77yM5Zue5YKzIGBwYWdlVXVpZGDvvIjlj6/ph43opIfln7fooYzvvIkgfCDkuI3nlKggYXJncyB8CnwgYGJsb2NrX2J1aWxkLmpzYCB8IOaUvuS4gOWAi+WNgOWhiueahOWFg+S7tuS4puaOpeWlveavj+S4gOaUr+iFsyB8IOimi+S4i+aWuSB8CnwgYGNoZWNrLmpzYCB8IOiugOWbnuaVtOmggee2suihqCArIEVSQyB8IGB7InBhZ2UiOiAiPHBhZ2VVdWlkPiJ9YCB8CnwgYGNsZWFyX3JlZ2lvbi5qc2AgfCDliKrmjonkuIDlgIvmlrnmoYblhafnmoTmiYDmnInmnbHopb/vvIjph43nlavnlKjvvIkgfCBgeyJwYWdlIiwgIngxIiwgInkxIiwgIngyIiwgInkyIn1gIHwKCmBibG9ja19idWlsZC5qc2Ag55qEIGFyZ3PvvJoKCmBgYGpzb24KewogICJwYWdlIjogIjxwYWdlVXVpZD4iLAogICJwYXJ0cyI6IFt7InJlZiI6ICJVNCIsICJjb2RlIjogIkM0Mjc2MDIiLCAieCI6IDYwMCwgInkiOiAzMTAwLCAicm90IjogMH1dLAogICJuZXRzIjogeyJVNC0xIjogIlZDQyIsICJVNC0yIjogIkdORCJ9LAogICJwb3dlciI6IFsiVkNDIiwgIjNWMyJdLAogICJncm91bmQiOiBbIkdORCJdLAogICJuYyI6IFsiVTQtNCJdCn0KYGBgCgotIGBuZXRzYCDnmoTpjbXmmK/jgIzkvY3omZ8t6IWz6Jmf44CN77yMKirmr4/kuIDmlK/opoHmjqXnmoTohbPpg73opoHliJcqKu+8m+epuuiFs+WIl+WcqCBgbmNg44CCCi0g5bel5YW35pyD5b6e5q+P5pSv6IWz5b6A5YWD5Lu25aSW5YG05ouJ5LiA5q6155u057ea77ya5pyd5LiKIC8g5pyd5LiL55qE6IWz5o6l6Zu75rqQ5oiW5o6l5Zyw56ym6Jmf77yM5bem5Y+z5YWp5YG055qE6IWz5o6l57ay6Lev5qiZ57Gk44CC5ZCM5ZCN5bCx5piv5ZCM5LiA5qKd57ay6Lev77yM5omA5Lul5YWp5YCL5Y2A5aGK5LiN55So55Wr57ea6YCj6LW35L6G77yM57ay6Lev5ZCN56ix5LiA5qij5bCx6YCa44CCCi0g5bel5YW35pyA5b6M5pyD6K6A5Zue57ay6KGo77yMYG1pc21hdGNoZXNgIOS4jeaYr+epuueahOWwseS7o+ihqOacieiFs+aykuaOpeWwjeOAggoKIyMgMC40IOW6p+aomeiIh+aWueWQke+8iOiAgeW4q+WCmeiqsui4qemBjueahOWdke+8iQoKLSDllq7kvY3mmK8gMTAgbWls77yMKip5IOi7uOacneS4iioq44CC5YWD5Lu2IGB4LCB5YCDmmK/pjKjpu57vvIzkuI3mmK/kuK3lv4PjgIIKLSAqKuWQjOS4gOeoruWFg+S7tuaPm+aWmeiZn++8jOespuiZn+aWueWQkeWPr+iDveS4jeWQjCoq77yIMTB1RiBDMTk3MDIg5ZKMIDEwMG5GIEMxNTI1IOeahOesrCAxIOiFs+S4gOW3puS4gOWPs++8ieOAguaUvuWujOS4gOWumueci+WbnuWCs+eahCBgcGxhY2VkW10ucGluc2DvvIhg6IWz6JmfOuWQjeeosUB4LHlg77yJ56K66KqN5pa55ZCR44CCCi0g6Zu75a655bu66K2w55u05pS+77yaYHJvdGAg55SoIDkwIOaIliAyNzDvvIzorpPmjqXpm7vmupDnmoTohbPlnKjkuIrvvIh5IOi8g+Wkp++8ieOAgeaOpeWcsOeahOiFs+WcqOS4i+OAguaUvumMr+aWueWQkeWwsSBgY2xlYXJfcmVnaW9uLmpzYCDmuIXmjonvvIzmj5sgYHJvdGAg6YeN5pS+44CCCi0g55u46YSw5YWp5YCL5YWD5Lu26Iez5bCR6ZaT6ZqUIDYw77yM5ZCm5YmH5o6l6IWz55qE55+t57ea5ZKM56ym6Jmf5pyD55aK5Zyo5LiA6LW344CCCi0g5Y+q5Zyo5YiG6YWN57Wm5L2g55qE5Y2A5Z+f5YWn5pS+5p2x6KW/44CCCgojIyAwLjUg5paZ6JmfCgotIOeUqCBgcGFydF9sb29rdXBgIHNraWxsIOafpeaWmeiZn++8iGBsY3NjIDxD57eo6JmfPmAg5oiWIGBzZWFyY2ggIjzpl5zpjbXlrZc+ImDvvInjgIIKLSDlhKrlhYjpgbjmnInlrozmlbToo73pgKDllYbos4fmlpnnmoTmlpnomZ/vvIhgTWFudWZhY3R1cmVyYOOAgWBNYW51ZmFjdHVyZXIgUGFydGAg5pyJ5YC877yJ44CC5L6L5aaCIEMxNTI1IOWPquaYr+mZveaYpeeahCBgQ0FQXzA0MDJg77yMRVJDIOacg+WgsSBgQVRUUk1BVENIQ09ERWDvvJsxMDBuRiAwNDAyIOaUueeUqCAqKkMzMDczMzEqKu+8iFNhbXN1bmcgQ0wwNUIxMDRLQjU0UE5D77yMQmFzaWMgUGFydO+8ieOAggotIOaJvuS4jeWIsOi3n+WumOaWueebuOWQjOeahOaWmeiZn+aZgu+8jOeUqOaOpeiFs+ebuOWQjOeahOabv+S7o+aWmeiZn++8jOS4puWcqOWgseWRiuijoeWvq++8muWumOaWueaWmeiZn+OAgeS9oOeUqOeahOaWmeiZn+OAgeeCuuS7gOm6vOOAggoKIyMgMC42IOaAjuaoo+aJjeeul+WujOaIkAoKMS4gYGJsb2NrX2J1aWxkLmpzYCDlm57lgrMgYG1pc21hdGNoZXM6IFtdYOOAggoyLiDot5EgYGNoZWNrLmpzYO+8mgogICAtICoqYHNob3J0ZWRgIOW/hemgiOaYryAwKirjgIJFUkMg55qEIGBlcmNQYXNzYCDlsLHnrpfmmK8gYHRydWVgIOS5n+WPr+iDveacieefrei3r++8iOiAgeW4q+ekuuevhOaZgiBWQ0Mg5ZKMIEdORCDnn63ot6/vvIxgZXJjUGFzc2Ag5LuN5pivIHRydWXvvIzlj6rlnKggYEdMT0JBTE5FVFNIT1JURURgIOitpuWRiuijoe+8ieOAggogICAtIGBTSE9XREFORExJTkdg77yI57ay6Lev5Y+q5pyJ5LiA56uv77yJ5Zyo5Yil55qE5Y2A5aGK6YKE5rKS55Wr5LmL5YmN5piv5q2j5bi455qE77yM5aCx5ZGK6KOh5a+r5Ye65L6G5Y2z5Y+v44CCCiAgIC0g5YW25LuW6K2m5ZGK6KaB6Kqq5piO5Y6f5Zug44CCCjMuIOmXnCBzZXNzaW9u44CCCjQuIOWbnuWgse+8muWwiOahiOi3r+W+keOAgXBhZ2VVdWlk44CB5q+P5YCL5YWD5Lu255So55qE5paZ6Jmf44CBYG1pc21hdGNoZXNg44CBYGNoZWNrLmpzYCDnmoQgRVJDIOaRmOimgeOAgemBh+WIsOeahOmMr+iqpOWOn+aWh+OAggoKIyMgMC43IOesrCAxIOiqsuesrOS4gOasoeS4iuiqsueahOaJueaUuemHjem7nu+8iDIwMjYtMTItMTDvvIkKCi0gKiphcmdzIOijoeeahOaVuOWtl+imgeWvq+aIkOaVuOWtlyoq77yaYCJ4IjogNjAwYO+8jOS4jeimgeWvqyBgIngiOiAiNjAwImDjgILkuIrmrKHlrZfkuLLluqfmqJnorpMgRWFzeUVEQSDlm54gYOaVsOaNruS4jeespuWQiOinhOiMg2DvvIzpgoTnlavlh7rkuIDmop3luqfmqJnooqvmjqXmiJAgYDIwMzEwMDIwYCDnmoTmgKrnt5rvvIzmioogVkNDIOWSjCAzVjMg55+t6Lev44CC5bel5YW354++5Zyo5pyD6Ieq5YuV6L2J5o+b77yM5L2G6KuL54Wn6KaP56+E5a+r44CCCi0gKirlj6rnlKjogIHluKvnmoTlt6XlhbfvvIzkuI3opoHoh6rlt7Hlr6vnqIvlvI/jgIHkuI3opoHljrvmn6UgYGRvYy5hcGlgKirjgILkuIrmrKEgNjAg5qyh5bel5YW35ZG85Y+r5pyJ5LiA5Y2K6Iqx5Zyo6Ieq5bex5p+lIEFQSe+8jOacgOW+jOaykuaZgumWk+mXnCBzZXNzaW9u44CC5bel5YW35Ye66Yyv5bCx54WnIDAuOCDlgZzkuIvlm57loLHvvIznlLHogIHluKvkv67lt6XlhbfjgIIKLSAqKuS4gOWumuimgemXnCBzZXNzaW9uKirvvIhgc2Vzc2lvbi5jbG9zZWDvvInjgILmspLpl5znmoQgc2Vzc2lvbiDmnIPorpMgRWFzeUVEQSDljaHkvY/vvIzkuIvkuIDlgIvkurrlsLHplovkuI3kuobjgIIKLSDpoJDnrpfvvJrnrKwgMSDoqrLlpKfntIQgMTAg5qyhIEVhc3lFREEg5ZG85Y+r5bCx6IO95YGa5a6M77yIb3BlbuOAgW5ld19wcm9qZWN044CBY2xvc2XjgIFvcGVu44CBaW5pdF9kb2Nz44CBYmxvY2tfYnVpbGTjgIFjaGVja+OAgWNsb3Nl77yM5Yqg5LiK5p+l5paZ6Jmf77yJ44CCCgojIyAwLjgg5aSx5pWX6KaP5YmHCgotIOavj+asoeWkseaVl+mDveimgeWbnuWgsSBFYXN5RURBIOeahOmMr+iqpOS7o+eivOiIh+WOn+aWh+OAggotIOWQjOS4gOWAi+mMr+iqpOWHuuePviAyIOasoeWwseWBnOS4i+WbnuWgse+8jOS4jeimgeS4gOebtOmHjeippuOAggotIOmAo+e6jCAzIOasoeWkseaVlyBNQ1Ag5pyD5pqr5YGc57SEIDYwIOenku+8jOmAmuW4uOaYr+iHquW3seeahOWPg+aVuOmMr+S6huOAggo=
+# 第 0 課：工具與規則（先讀完再開始第 1 課）
+
+## 0.1 你只能用 EasyEDA MCP
+
+- 工具：`mcp__easyeda__easyeda_pro_help`、`mcp__easyeda__easyeda_pro_discover`、`mcp__easyeda__easyeda_pro_call`。
+- **terminal 裡的 `easyeda-pro` 指令、以及用 shell 碰 `~/Documents/EasyEDA-Pro/` 都被 `approvals.deny` 擋住，這是刻意的**（12-08 起，因為曾有 Agent 自己寫 JS 直接呼叫 CLI）。不要找繞路的方法，不要說「環境壞了」。所有 EasyEDA 操作都走 MCP。
+- 每次 `easyeda_pro_call` 都會經過 `easyeda-guard` 外掛檢查並記錄在 `/home/alex_chiang/ai-electronics/logs/easyeda_calls.jsonl`。畫圖用的 invoke 都會放行；匯出、刪除專案或文件、讀寫檔案、連網會被擋。
+
+## 0.2 呼叫格式（照抄）
+
+1. 開 session
+   - 建新專案時（不帶專案）：`{"path": "open", "input": {"headless": true}}`
+   - 開練習專案：`{"path": "open", "input": {"path": "/home/alex_chiang/Documents/EasyEDA-Pro/projects/ws-esp32s3-lcd28-practice/ws-esp32s3-lcd28-practice.eprj3", "headless": true}}`
+   - 回傳的 `value.sessionId` 記下來。
+2. 執行老師的工具程式（**用 `codeFile`，不要把程式碼貼進 `code`**）：
+   `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/tools/<工具>.js", "args": {...}, "timeout": 120000}}`
+   - `session` 放在 `input` 裡面；`args` 一定是物件。
+   - 回傳 `ok:true` 只代表程式跑完；工具程式自己會檢查結果，不對就丟出錯誤。
+3. 收尾：`{"path": "session.close", "input": {"session": "<sessionId>", "destroy": true}}`
+
+## 0.3 老師的工具
+
+| 工具 | 用途 | args |
+|---|---|---|
+| `new_project.js` | 建專案（session 不帶專案開） | `{"name": "...", "desc": "..."}` |
+| `init_docs.js` | 建 / 找 Board1、原理圖頁，回傳 `pageUuid`（可重複執行） | 不用 args |
+| `block_build.js` | 放一個區塊的元件並接好每一支腳 | 見下方 |
+| `check.js` | 讀回整頁網表 + ERC | `{"page": "<pageUuid>"}` |
+| `clear_region.js` | 刪掉一個方框內的所有東西（重畫用） | `{"page", "x1", "y1", "x2", "y2"}` |
+
+`block_build.js` 的 args：
+
+```json
+{
+  "page": "<pageUuid>",
+  "parts": [{"ref": "U4", "code": "C427602", "x": 600, "y": 3100, "rot": 0}],
+  "nets": {"U4-1": "VCC", "U4-2": "GND"},
+  "power": ["VCC", "3V3"],
+  "ground": ["GND"],
+  "nc": ["U4-4"]
+}
+```
+
+- `nets` 的鍵是「位號-腳號」，**每一支要接的腳都要列**；空腳列在 `nc`。
+- 工具會從每支腳往元件外側拉一段直線：朝上 / 朝下的腳接電源或接地符號，左右兩側的腳接網路標籤。同名就是同一條網路，所以兩個區塊不用畫線連起來，網路名稱一樣就通。
+- 工具最後會讀回網表，`mismatches` 不是空的就代表有腳沒接對。
+
+## 0.4 座標與方向（老師備課踩過的坑）
+
+- 單位是 10 mil，**y 軸朝上**。元件 `x, y` 是錨點，不是中心。
+- **同一種元件換料號，符號方向可能不同**（10uF C19702 和 100nF C1525 的第 1 腳一左一右）。放完一定看回傳的 `placed[].pins`（`腳號:名稱@x,y`）確認方向。
+- 電容建議直放：`rot` 用 90 或 270，讓接電源的腳在上（y 較大）、接地的腳在下。放錯方向就 `clear_region.js` 清掉，換 `rot` 重放。
+- 相鄰兩個元件至少間隔 60，否則接腳的短線和符號會疊在一起。
+- 只在分配給你的區域內放東西。
+
+## 0.5 料號
+
+- 用 `part_lookup` skill 查料號（`lcsc <C編號>` 或 `search "<關鍵字>"`）。
+- 優先選有完整製造商資料的料號（`Manufacturer`、`Manufacturer Part` 有值）。例如 C1525 只是陽春的 `CAP_0402`，ERC 會報 `ATTRMATCHCODE`；100nF 0402 改用 **C307331**（Samsung CL05B104KB54PNC，Basic Part）。
+- 找不到跟官方相同的料號時，用接腳相同的替代料號，並在報告裡寫：官方料號、你用的料號、為什麼。
+
+## 0.6 怎樣才算完成
+
+1. `block_build.js` 回傳 `mismatches: []`。
+2. 跑 `check.js`：
+   - **`shorted` 必須是 0**。ERC 的 `ercPass` 就算是 `true` 也可能有短路（老師示範時 VCC 和 GND 短路，`ercPass` 仍是 true，只在 `GLOBALNETSHORTED` 警告裡）。
+   - `SHOWDANDLING`（網路只有一端）在別的區塊還沒畫之前是正常的，報告裡寫出來即可。
+   - 其他警告要說明原因。
+3. 關 session。
+4. 回報：專案路徑、pageUuid、每個元件用的料號、`mismatches`、`check.js` 的 ERC 摘要、遇到的錯誤原文。
+
+## 0.7 第 1 課第一次上課的批改重點（2026-12-10）
+
+- **args 裡的數字要寫成數字**：`"x": 600`，不要寫 `"x": "600"`。上次字串座標讓 EasyEDA 回 `数据不符合规范`，還畫出一條座標被接成 `20310020` 的怪線，把 VCC 和 3V3 短路。工具現在會自動轉換，但請照規範寫。
+- **只用老師的工具，不要自己寫程式、不要去查 `doc.api`**。上次 60 次工具呼叫有一半花在自己查 API，最後沒時間關 session。工具出錯就照 0.8 停下回報，由老師修工具。
+- **一定要關 session**（`session.close`）。沒關的 session 會讓 EasyEDA 卡住，下一個人就開不了。
+- 預算：第 1 課大約 10 次 EasyEDA 呼叫就能做完（open、new_project、close、open、init_docs、block_build、check、close，加上查料號）。
+
+## 0.8 失敗規則
+
+- 每次失敗都要回報 EasyEDA 的錯誤代碼與原文。
+- 同一個錯誤出現 2 次就停下回報，不要一直重試。
+- 連續 3 次失敗 MCP 會暫停約 60 秒，通常是自己的參數錯了。

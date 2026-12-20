@@ -1,1 +1,92 @@
-IyBJU1lTXF9IZWxwQXVkaWVuY2VFbnRyeSBpbnRlcmZhY2UKCuWPl+S8l+aOqOiNkOadoeebru+8iOWvueW6lCBgQHJlY29tbWVuZGVkRm9yYCAvIGBAbm90UmVjb21tZW5kZWRGb3JgIOagh+etvu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX0hlbHBBdWRpZW5jZUVudHJ5CmBgYAoKIyMgUmVtYXJrcwoK5aaCIGBAcmVjb21tZW5kZWRGb3IgY2xpIC0g6ZyAIGZvcmNlPXRydWVgIOino+aekOS4uiBgeyByb2xlOiAnY2xpJywgbm90ZTogJ+mcgCBmb3JjZT10cnVlJyB9YAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltub3RlP10oLi9JU1lTX0hlbHBBdWRpZW5jZUVudHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5o6o6I2QIC8g5LiN5o6o6I2Q55qE6KGl5YWF6K+05piOCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm9sZV0oLi9JU1lTX0hlbHBBdWRpZW5jZUVudHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlj5fkvJcgLyDlnLrmma/moIfor4bvvIjlpoIgYGNsaWA8IS0tIC0tPuOAgWBodW1hbmA8IS0tIC0tPuOAgWBwbHVnaW5gPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbm90ZQoKIyBJU1lTXF9IZWxwQXVkaWVuY2VFbnRyeS5ub3RlIHByb3BlcnR5CgrmjqjojZAgLyDkuI3mjqjojZDnmoTooaXlhYXor7TmmI4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApub3RlPzogc3RyaW5nOwpgYGAKCiMjIyByb2xlCgojIElTWVNcX0hlbHBBdWRpZW5jZUVudHJ5LnJvbGUgcHJvcGVydHkKCuWPl+S8lyAvIOWcuuaZr+agh+ivhu+8iOWmgiBgY2xpYDwhLS0gLS0+44CBYGh1bWFuYDwhLS0gLS0+44CBYHBsdWdpbmA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvbGU6IHN0cmluZzsKYGBgCg==
+# ISYS\_HelpAudienceEntry interface
+
+受众推荐条目（对应 `@recommendedFor` / `@notRecommendedFor` 标签）
+
+## Signature
+
+```typescript
+interface ISYS_HelpAudienceEntry
+```
+
+## Remarks
+
+如 `@recommendedFor cli - 需 force=true` 解析为 `{ role: 'cli', note: '需 force=true' }`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[note?](./ISYS_HelpAudienceEntry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 推荐 / 不推荐的补充说明
+
+</td></tr>
+<tr><td>
+
+[role](./ISYS_HelpAudienceEntry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+受众 / 场景标识（如 `cli`<!-- -->、`human`<!-- -->、`plugin`<!-- -->）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### note
+
+# ISYS\_HelpAudienceEntry.note property
+
+推荐 / 不推荐的补充说明
+
+## Signature
+
+```typescript
+note?: string;
+```
+
+### role
+
+# ISYS\_HelpAudienceEntry.role property
+
+受众 / 场景标识（如 `cli`<!-- -->、`human`<!-- -->、`plugin`<!-- -->）
+
+## Signature
+
+```typescript
+role: string;
+```

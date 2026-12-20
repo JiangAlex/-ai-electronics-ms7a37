@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZEdldEFsbE9wdGlvbnMgaW50ZXJmYWNlCgrmnb/lrZDliJfooajmn6Xor6LpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VCb2FyZEdldEFsbE9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3Byb2plY3RJZF0oLi9JRE1UX1NvdXJjZUJvYXJkR2V0QWxsT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZUJvYXJkR2V0QWxsT3B0aW9ucy5wcm9qZWN0SWQgcHJvcGVydHkKCuW3peeoiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvamVjdElkOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourceBoardGetAllOptions interface
+
+板子列表查询选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardGetAllOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[projectId](./IDMT_SourceBoardGetAllOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### projectid
+
+# IDMT\_SourceBoardGetAllOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

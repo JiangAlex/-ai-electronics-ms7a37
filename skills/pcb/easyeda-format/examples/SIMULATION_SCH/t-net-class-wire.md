@@ -1,1 +1,15 @@
-IyBUTmV0Q2xhc3NXaXJlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJORVRfQ0xBU1MiLCJ0aWNrZXQiOjM4NywiaWQiOiJbXCJORVRfQ0xBU1NcIixcIkFBU1wiXSJ9fHx7Im5ldHMiOltdfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT05fU0NIIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT05fU0NILm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvU0lNVUxBVElPTl9TQ0gvbmV0X2NsYXNzLm1kKQoK
+# TNetClassWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"NET_CLASS","ticket":387,"id":"[\"NET_CLASS\",\"AAS\"]"}||{"nets":[]}
+```
+
+## 返回文档
+
+- [返回 SIMULATION_SCH 汇总](../../documents/SIMULATION_SCH.md)
+- [查看图元定义](../../primitives/SIMULATION_SCH/net_class.md)
+

@@ -1,1 +1,61 @@
-IyDooqvli5XlhYPku7blsIHoo53opo/moLwgdjEuMO+8iGVzcDMyczMtYmFyY29kZS1zY2FubmVy77yJCgrml6XmnJ/vvJoyMDI2LTEyLTE5CuWwjeaHiemXnOWNoe+8mkcx77yI5YWD5Lu26YG45Z6L77yJ77yPRzLvvIjljp/nkIblnJbvvInpgannlKgK5rG6562W5L6d5pOa77yaKipELTAwMioq77yI6ICB6ZeG5pys5Lq6562U6KaGIDIwMjYtMTItMTnvvI/lt7Lnorroqo3vvIkK54uA5oWL77yaKirlt7Lnorroqo0qKu+8jOmdnuiNieeovwoKLS0tCgojIyAxLiDopo/moLwKCnwg6aGe5YilIHwg5bCB6KOdIHwg6Kqq5piOIHwKfC0tLXwtLS18LS0tfAp8IOmbu+mYu++8iOWIhuWjk+OAgeS4iuaLieOAgeS4sumYu+OAgUlTRVTjgIHpmZDmtYHvvIkgfCAqKjA2MDMqKiB8IOmAmueUqCDCsTEgJSB8Cnwg5Y676ICm6Zu75a6577yIMTAwIG5G77yJIHwgKiowNjAzKiogfCB8Cnwg5LiA6Iis6Zu75a6577yIMSDCtUYg5Lul5LiL77yM6Z2e6Zu75rqQ55So6YCU77yJIHwgKiowNjAzKiogfCB8CnwgKirpm7vmupDpm7vlrrkqKu+8iDEwIMK1Ru+8jzIyIMK1Ru+8iSB8ICoqMDYwMyoqIHwg5ZCrIFNZU18zVjMg6Ly45Ye644CBQkFU44CBQ0hHX1BNSUTjgIHpnaLmnb8gM1YzX1BBTkVMIOS+m+mbuyB8CnwgMDQwMu+8jzAyMDHvvI8wODA177yPMTIwNiB8ICoq6aCQ6Kit5LiN5L2/55SoKiogfCDkvovlpJbpoIjlhYjnq4vmsbrnrZbliJcgfAoK5YW25LuW5bCB6KOd6aGe5Z6L77yI6Zu75oSf44CB5pm25oyv44CB5L+d6K235YWD5Lu244CB6YCj5o6l5Zmo44CBSUPjgIFMRUTvvInkuI3lnKjmnKzopo/moLznr4TlnI3jgIIKCi0tLQoKIyMgMi4g6IiHIFBNIOW7uuitsOS5i+ihneeqge+8iOS+neiAgemXhuijgeekuuWft+ihjO+8jOS4jeS7o+ijge+8iQoKUE0g5Y6f5bu66K2w54K644CM5LiA6Iis6KKr5YuVIDA2MDPjgIEqKumbu+a6kOmbu+Wuuee2reaMgSAwODA1KirjgI3vvIznkIbnlLHvvJoKCi0g5pei5pyJIDIyIMK1RiDpm7vmupDpm7vlrrnmlpnomZ8gYEM0NTc4M2DvvIhTYW1zdW5nICoqQ0wyMUEyMjZNQVFOTk5FKirvvIwqKjA4MDUqKu+8iSoq5LiN5Y+v5rK/55SoKirvvIwwNjAzIOmcgOWPpuimk+aWmeiZn+OAggotICoqREMgYmlhcyDoobDmuJsqKu+8mjA2MDMg5LmL562J5pWI5a656YeP6LeM5bmF5aSn5pa8IDA4MDXvvIhTYW1zdW5nIE1MQ0MgUHJvZHVjdCBNYW51YWwgwqcyLTcuMSDlgY/lo5Pmm7Lnt5rvvInjgILljp8gRzIgdjAuMTEg5YiG5p6Q77yaMy4zIFYg5YGP5aOT5LiLIDA4MDXvvI8yNSBWIOS/neWuiOWPliA1MCAl77yIVGllciBD77yJ77yM5YGP5aOT5b6M562J5pWIIOKJiCA0OC4yIMK1RuOAgjA2MDMg6ZyA6YeN566X5Lim56K66KqN5LuN5ru/6LazIFRJIFNMVlM5MTZJIMKnOC4yLjIuM+OAjHRocmVlIHRpbWVzIDIyIMK1RuOAjeOAggotICoq6Yu857ay6ZaL56qXKirvvJowNjAzIOeEiuiGj+WwjeS9jeWuueW3rui8g+WatO+8iOiIiuWVj+mhjCBYLTc2IOeCuiAwNDAyIOmWi+eql+aYk+Wgte+8jDA2MDMg6LyD5L2z5L2G5LuN6aCI6KO96YCg56uv6KaG5qC477yJ44CCCi0gKirmnb/pnaLpnaLnqY0qKu+8mjA0MDLihpIwNjAzIOe0hCAzMOKAkzQwIOmhhiDDlzAuMyBtbcKyIOKJiCAxMiBtbcKy77ybTDEg5bi277yI5p2/6Z2i5LiK5pa55reo56m6IDIuMjAgbW3vvIxELTIzMiDlh43ntZDvvInpoIjph43mjpLvvIzpg6jliIblhYPku7bmlLnlsaTmiJbmlLnlgLzjgIIKCuS7peS4iueWkeaFruS4jeaLv+S+humHjeaWsOipouWVj+iAgemXhu+8jOaUueeUsSBSRCDlm57loavorYnmk5rjgIFQTSDnjajnq4vopIfnrpfvvJvoi6XmnIDntYLlh7rnj77jgIznhKEgMDYwMyDnrYnmlYjmlpnjgI3miJbjgIzkuI3mu7/otrMgdGhyZWUgdGltZXMgMjIgwrVG44CN5LmL56Gs5oCn57WQ6KuW77yM5YaN5Y2H6KOB44CCCgotLS0KCiMjIDMuIOS6pOajkuS6iCBSRCDkuYvlm57loavmuIXllq7vvIjoqbPoposgYGxvZ3MvZGlzcGF0Y2gvYO+8iQoKMS4g6YCQ6aGG5YiX5Ye65pei5pyJ6KKr5YuV5YWD5Lu25riF5Zau77yI5L2N6Jmf77yP5YC877yP5Y6f5bCB6KOd77yP5pei5pyJ5paZ6Jmf77yJ77yM5qiZ5Ye65Y+X5pys6KaP5qC85b2x6Z+/6ICF44CCCjIuIOmAkOmhhue1puWHuiAwNjAzIOaWmeiZn++8iHBhcnRfbG9va3VwIFRpZXIgQe+8jOWQqyBDIOe3qOiZn+OAgeS+m+aHieWVhuOAgeaYr+WQpiBCYXNpYyBQYXJ077yJ44CCCjMuIOmbu+a6kOmbu+WuueWPpumZhCBEQyBiaWFzIOWBj+Wjk+W+jOetieaViOWuuemHj+ioiOeul+ihqO+8jOW8leeUqOWOn+W7oOabsue3mumggeeivOOAggo0LiDliJflh7rlm6DlsIHoo53ororlpKfogIzpnIDnlbDli5XnmoTkvYjlsYDvvIhMMSDluLbph43mjpLjgIHmlLnlsaTjgIHmlLnlgLzvvInjgIIKNS4g5piO56K65YiX5Ye6KirnhKEgMDYwMyDnrYnmlYjmlpkqKuiAhe+8iOipsumhnuWbnuWgsSBQTSDljYfoo4HvvIzkuI3lvpfoh6rooYzmlLnnlKjpnZ4gMDYwM++8ieOAggoKLS0tCgojIyA0LiDlvJXnlKjkuYvml6LmnInmsbrnrZYKCi0gRC0wMDLvvJrmnKzmrKHlsIHoo53msbrnrZbmnKzouqvvvIjogIHpl4bmnKzkurrnrZTopobvvI/lt7Lnorroqo3vvInjgIIKLSBELTIzMu+8mkwxIOWFg+S7tumrmOS4iumZkCAyLjIwIG1t77yI5p2/6Z2i5LiK5pa55reo56m677yJ4oaSIDA2MDMg6auYIDAuOOKAkzAuOSBtbSDlj6/ooYzjgIIKLSBELTA5MO+8mlNEIOWNoeimhuiTi+WNgOWDheWPr+e9riAwNjAz77yPMDQwMiDkvY7nn67ku7Yg4oaSIDA2MDMg56ym5ZCI44CCCi0gRC0wNjjvvJpJwrJDIOS4iuaLiSAyw5cwNjAzIOmcgCAyLjEgbW0g4oaSIOW3suS7pSAwNjAzIOioiOeul+OAggotIEQtMjUx77yPRC0yNTPvvJrml6LmnInpm7vmupDpm7vlrrnoiIcgUjMg5LmL5paZ6Jmf6IiH5bCB6KOd5bCH5Y+X5pys6KaP5qC85b2x6Z+/77yM6aCI5LiA5L215pu05paw77yIYEM0NTc4M2AgMDgwNSDihpIgMDYwMyDmlrDmlpnomZ/vvJtgQzEzNzk3NmAgMDQwMiDihpIgMDYwMyDmlrDmlpnomZ/vvInjgIIKCi0tLQoKIyMgNS4g6Zec6IGv5paH5Lu2CgotIGAwMF9yZXF1aXJlbWVudHMvZGF0YXNoZWV0X2luZGV4X3RlbXBsYXRlLm1kYO+8mmRhdGFzaGVldCDntKLlvJXooajmoLzlvI/vvIhELTAwM++8ieOAggotIGAwMF9yZXF1aXJlbWVudHMvY29tcG9uZW50X3BhY2thZ2Vfc3RhbmRhcmRfdjEuMF8yMDI2MTIxOS5tZGDvvJrmnKzopo/moLzjgIIKLSBTa2lsbCBgZWxlY3Ryb25pY3MtY29tcG9uZW50LWFuZC1kb2Mtc3RhbmRhcmRzYO+8muWFqOWfn+aomea6lu+8iOmalOmbouWNgOiIh+asiuWogSByZXBvIOmAmueUqO+8ieOAggo=
+# 被動元件封裝規格 v1.0（esp32s3-barcode-scanner）
+
+日期：2026-12-19
+對應關卡：G1（元件選型）／G2（原理圖）適用
+決策依據：**D-002**（老闆本人答覆 2026-12-19／已確認）
+狀態：**已確認**，非草稿
+
+---
+
+## 1. 規格
+
+| 類別 | 封裝 | 說明 |
+|---|---|---|
+| 電阻（分壓、上拉、串阻、ISET、限流） | **0603** | 通用 ±1 % |
+| 去耦電容（100 nF） | **0603** | |
+| 一般電容（1 µF 以下，非電源用途） | **0603** | |
+| **電源電容**（10 µF／22 µF） | **0603** | 含 SYS_3V3 輸出、BAT、CHG_PMID、面板 3V3_PANEL 供電 |
+| 0402／0201／0805／1206 | **預設不使用** | 例外須先立決策列 |
+
+其他封裝類型（電感、晶振、保護元件、連接器、IC、LED）不在本規格範圍。
+
+---
+
+## 2. 與 PM 建議之衝突（依老闆裁示執行，不代裁）
+
+PM 原建議為「一般被動 0603、**電源電容維持 0805**」，理由：
+
+- 既有 22 µF 電源電容料號 `C45783`（Samsung **CL21A226MAQNNNE**，**0805**）**不可沿用**，0603 需另覓料號。
+- **DC bias 衰減**：0603 之等效容量跌幅大於 0805（Samsung MLCC Product Manual §2-7.1 偏壓曲線）。原 G2 v0.11 分析：3.3 V 偏壓下 0805／25 V 保守取 50 %（Tier C），偏壓後等效 ≈ 48.2 µF。0603 需重算並確認仍滿足 TI SLVS916I §8.2.2.3「three times 22 µF」。
+- **鋼網開窗**：0603 焊膏對位容差較嚴（舊問題 X-76 為 0402 開窗易堵，0603 較佳但仍須製造端覆核）。
+- **板面面積**：0402→0603 約 30–40 顆 ×0.3 mm² ≈ 12 mm²；L1 帶（板面上方淨空 2.20 mm，D-232 凍結）須重排，部分元件改層或改值。
+
+以上疑慮不拿來重新詢問老闆，改由 RD 回填證據、PM 獨立複算；若最終出現「無 0603 等效料」或「不滿足 three times 22 µF」之硬性結論，再升裁。
+
+---
+
+## 3. 交棒予 RD 之回填清單（詳見 `logs/dispatch/`）
+
+1. 逐顆列出既有被動元件清單（位號／值／原封裝／既有料號），標出受本規格影響者。
+2. 逐顆給出 0603 料號（part_lookup Tier A，含 C 編號、供應商、是否 Basic Part）。
+3. 電源電容另附 DC bias 偏壓後等效容量計算表，引用原廠曲線頁碼。
+4. 列出因封裝變大而需異動的佈局（L1 帶重排、改層、改值）。
+5. 明確列出**無 0603 等效料**者（該類回報 PM 升裁，不得自行改用非 0603）。
+
+---
+
+## 4. 引用之既有決策
+
+- D-002：本次封裝決策本身（老闆本人答覆／已確認）。
+- D-232：L1 元件高上限 2.20 mm（板面上方淨空）→ 0603 高 0.8–0.9 mm 可行。
+- D-090：SD 卡覆蓋區僅可置 0603／0402 低矮件 → 0603 符合。
+- D-068：I²C 上拉 2×0603 需 2.1 mm → 已以 0603 計算。
+- D-251／D-253：既有電源電容與 R3 之料號與封裝將受本規格影響，須一併更新（`C45783` 0805 → 0603 新料號；`C137976` 0402 → 0603 新料號）。
+
+---
+
+## 5. 關聯文件
+
+- `00_requirements/datasheet_index_template.md`：datasheet 索引表格式（D-003）。
+- `00_requirements/component_package_standard_v1.0_20261219.md`：本規格。
+- Skill `electronics-component-and-doc-standards`：全域標準（隔離區與權威 repo 通用）。

@@ -1,1 +1,289 @@
-IyBJUE5MXF9BcmNNb2RpZnlQYXJhbWV0ZXJzIGludGVyZmFjZQoK5ZyG5byn5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfQXJjTW9kaWZ5UGFyYW1ldGVycyBleHRlbmRzIElQTkxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzCmBgYAoqKkV4dGVuZHM6KiogW0lQTkxcX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVyc10oLi9JUE5MX1ByaW1pdGl2ZVN0eWxlUGFyYW1ldGVycy5tZCkKCiMjIFJlbWFya3MKCumDqOWIhuabtOaWsOivreS5ie+8muS7heimhuebluS8oOWFpeeahOWtl+aute+8m3JvdGF0aW9uIOe7leWMheWbtOebkuS4reW/g+mAhuaXtumSiOaXi+i9rO+8iOS4jiBgYW5nbGVgIOWPoOWKoO+8iQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbmdsZT9dKC4vSVBOTF9BcmNNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClthcmNUeXBlP10oLi9JUE5MX0FyY01vZGlmeVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0FyY1R5cGVdKC4uL2VudW1zL0VQTkxfQXJjVHlwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZW5kWD9dKC4vSVBOTF9BcmNNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRZP10oLi9JUE5MX0FyY01vZGlmeVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xhcmdlP10oLi9JUE5MX0FyY01vZGlmeVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0FyY0xhcmdlXSguLi9lbnVtcy9FUE5MX0FyY0xhcmdlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNYP10oLi9JUE5MX0FyY01vZGlmeVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JhZGl1c1k/XSguL0lQTkxfQXJjTW9kaWZ5UGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRYP10oLi9JUE5MX0FyY01vZGlmeVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0WT9dKC4vSVBOTF9BcmNNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzd2VlcD9dKC4vSVBOTF9BcmNNb2RpZnlQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9BcmNTd2VlcF0oLi4vZW51bXMvRVBOTF9BcmNTd2VlcC5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFuZ2xlCgojIElQTkxcX0FyY01vZGlmeVBhcmFtZXRlcnMuYW5nbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbmdsZT86IG51bWJlcjsKYGBgCgojIyMgYXJjdHlwZQoKIyBJUE5MXF9BcmNNb2RpZnlQYXJhbWV0ZXJzLmFyY1R5cGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphcmNUeXBlPzogRVBOTF9BcmNUeXBlOwpgYGAKCiMjIyBlbmR4CgojIElQTkxcX0FyY01vZGlmeVBhcmFtZXRlcnMuZW5kWCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFg/OiBudW1iZXI7CmBgYAoKIyMjIGVuZHkKCiMgSVBOTFxfQXJjTW9kaWZ5UGFyYW1ldGVycy5lbmRZIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kWT86IG51bWJlcjsKYGBgCgojIyMgbGFyZ2UKCiMgSVBOTFxfQXJjTW9kaWZ5UGFyYW1ldGVycy5sYXJnZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxhcmdlPzogRVBOTF9BcmNMYXJnZTsKYGBgCgojIyMgcmFkaXVzeAoKIyBJUE5MXF9BcmNNb2RpZnlQYXJhbWV0ZXJzLnJhZGl1c1ggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyYWRpdXNYPzogbnVtYmVyOwpgYGAKCiMjIyByYWRpdXN5CgojIElQTkxcX0FyY01vZGlmeVBhcmFtZXRlcnMucmFkaXVzWSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1c1k/OiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eAoKIyBJUE5MXF9BcmNNb2RpZnlQYXJhbWV0ZXJzLnN0YXJ0WCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WD86IG51bWJlcjsKYGBgCgojIyMgc3RhcnR5CgojIElQTkxcX0FyY01vZGlmeVBhcmFtZXRlcnMuc3RhcnRZIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRZPzogbnVtYmVyOwpgYGAKCiMjIyBzd2VlcAoKIyBJUE5MXF9BcmNNb2RpZnlQYXJhbWV0ZXJzLnN3ZWVwIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3dlZXA/OiBFUE5MX0FyY1N3ZWVwOwpgYGAK
+# IPNL\_ArcModifyParameters interface
+
+圆弧图元修改参数
+
+## Signature
+
+```typescript
+interface IPNL_ArcModifyParameters extends IPNL_PrimitiveStyleParameters
+```
+**Extends:** [IPNL\_PrimitiveStyleParameters](./IPNL_PrimitiveStyleParameters.md)
+
+## Remarks
+
+部分更新语义：仅覆盖传入的字段；rotation 绕包围盒中心逆时针旋转（与 `angle` 叠加）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[angle?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[arcType?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcType](../enums/EPNL_ArcType.md)
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[endX?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[endY?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[large?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcLarge](../enums/EPNL_ArcLarge.md)
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[radiusX?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[radiusY?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[startX?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[startY?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[sweep?](./IPNL_ArcModifyParameters.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcSweep](../enums/EPNL_ArcSweep.md)
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### angle
+
+# IPNL\_ArcModifyParameters.angle property
+
+## Signature
+
+```typescript
+angle?: number;
+```
+
+### arctype
+
+# IPNL\_ArcModifyParameters.arcType property
+
+## Signature
+
+```typescript
+arcType?: EPNL_ArcType;
+```
+
+### endx
+
+# IPNL\_ArcModifyParameters.endX property
+
+## Signature
+
+```typescript
+endX?: number;
+```
+
+### endy
+
+# IPNL\_ArcModifyParameters.endY property
+
+## Signature
+
+```typescript
+endY?: number;
+```
+
+### large
+
+# IPNL\_ArcModifyParameters.large property
+
+## Signature
+
+```typescript
+large?: EPNL_ArcLarge;
+```
+
+### radiusx
+
+# IPNL\_ArcModifyParameters.radiusX property
+
+## Signature
+
+```typescript
+radiusX?: number;
+```
+
+### radiusy
+
+# IPNL\_ArcModifyParameters.radiusY property
+
+## Signature
+
+```typescript
+radiusY?: number;
+```
+
+### startx
+
+# IPNL\_ArcModifyParameters.startX property
+
+## Signature
+
+```typescript
+startX?: number;
+```
+
+### starty
+
+# IPNL\_ArcModifyParameters.startY property
+
+## Signature
+
+```typescript
+startY?: number;
+```
+
+### sweep
+
+# IPNL\_ArcModifyParameters.sweep property
+
+## Signature
+
+```typescript
+sweep?: EPNL_ArcSweep;
+```

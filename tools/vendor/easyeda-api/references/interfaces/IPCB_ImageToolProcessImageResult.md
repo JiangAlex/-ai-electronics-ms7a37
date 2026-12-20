@@ -1,1 +1,196 @@
-IyBJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQgaW50ZXJmYWNlCgrlm77niYflpITnkIbnu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FjdHVhbEZvcm1hdF0oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Y6f5Zu+5a6e6ZmF5qC85byP77yI5pyN5Yqh56uvIG1hZ2ljIGJ5dGVzIOaOoua1i+eUqOaIt+aJgOmAieWOn+Wni+aWh+S7tu+8jOWmgiBganBnYCAvIGBwbmdgIC8gYGdpZmA8IS0tIC0tPu+8m+ivhuWIq+Wksei0peS4uuepuuS4su+8ieOAgm1pbWUg5LiO5paH5Lu25ZCN5ZCO57yA5LiN5Y+v5L+h77yM6ZyA5oyJ5a6e6ZmF5qC85byP5Yik5pat55qE6LCD55So77yI5aaC55yf5b2p5Y+v5Yu+6YCJ5Yik5a6a77yJ5Lul5pys5a2X5q615Li65YeGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGF0YVVSTF0oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6aKE6KeI5Zu+IGRhdGFVUkzvvIhkZWNvZGUg5aSx6LSl5Li656m65a2X56ym5Liy77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmlsZV0oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpGaWxlCgo8L3RkPjx0ZD4KCuWOi+e8qeWQjueahOaWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlaWdodF0oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y6f5aeL6Ieq54S26auY5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbXNnXSguL0lQQ0JfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmj5DnpLrmtojmga/vvIjmnI3liqHnq6/lt7LlhoXpg6ggdG9hc3TvvJvmianlsZXkvqfml6DpnIDph43lpI3lvLnlh7rvvIzku4Xoh6rnu5jmj5DnpLrml7bmtojotLnvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aF0oLi9JUENCX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y6f5aeL6Ieq54S25a695bqmCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFjdHVhbGZvcm1hdAoKIyBJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQuYWN0dWFsRm9ybWF0IHByb3BlcnR5Cgrljp/lm77lrp7pmYXmoLzlvI/vvIjmnI3liqHnq68gbWFnaWMgYnl0ZXMg5o6i5rWL55So5oi35omA6YCJ5Y6f5aeL5paH5Lu277yM5aaCIGBqcGdgIC8gYHBuZ2AgLyBgZ2lmYDwhLS0gLS0+77yb6K+G5Yir5aSx6LSl5Li656m65Liy77yJ44CCbWltZSDkuI7mlofku7blkI3lkI7nvIDkuI3lj6/kv6HvvIzpnIDmjInlrp7pmYXmoLzlvI/liKTmlq3nmoTosIPnlKjvvIjlpoLnnJ/lvanlj6/li77pgInliKTlrprvvInku6XmnKzlrZfmrrXkuLrlh4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphY3R1YWxGb3JtYXQ6IHN0cmluZzsKYGBgCgojIyMgZGF0YXVybAoKIyBJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQuZGF0YVVSTCBwcm9wZXJ0eQoK6aKE6KeI5Zu+IGRhdGFVUkzvvIhkZWNvZGUg5aSx6LSl5Li656m65a2X56ym5Liy77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGF0YVVSTDogc3RyaW5nOwpgYGAKCiMjIyBmaWxlCgojIElQQ0JcX0ltYWdlVG9vbFByb2Nlc3NJbWFnZVJlc3VsdC5maWxlIHByb3BlcnR5CgrljovnvKnlkI7nmoTmlofku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxlOiBGaWxlOwpgYGAKCiMjIyBoZWlnaHQKCiMgSVBDQlxfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlUmVzdWx0LmhlaWdodCBwcm9wZXJ0eQoK5Y6f5aeL6Ieq54S26auY5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIG1zZwoKIyBJUENCXF9JbWFnZVRvb2xQcm9jZXNzSW1hZ2VSZXN1bHQubXNnIHByb3BlcnR5Cgrmj5DnpLrmtojmga/vvIjmnI3liqHnq6/lt7LlhoXpg6ggdG9hc3TvvJvmianlsZXkvqfml6DpnIDph43lpI3lvLnlh7rvvIzku4Xoh6rnu5jmj5DnpLrml7bmtojotLnvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptc2c6IHN0cmluZzsKYGBgCgojIyMgd2lkdGgKCiMgSVBDQlxfSW1hZ2VUb29sUHJvY2Vzc0ltYWdlUmVzdWx0LndpZHRoIHByb3BlcnR5Cgrljp/lp4voh6rnhLblrr3luqYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAK
+# IPCB\_ImageToolProcessImageResult interface
+
+图片处理结果
+
+## Signature
+
+```typescript
+interface IPCB_ImageToolProcessImageResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[actualFormat](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+原图实际格式（服务端 magic bytes 探测用户所选原始文件，如 `jpg` / `png` / `gif`<!-- -->；识别失败为空串）。mime 与文件名后缀不可信，需按实际格式判断的调用（如真彩可勾选判定）以本字段为准
+
+</td></tr>
+<tr><td>
+
+[dataURL](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+预览图 dataURL（decode 失败为空字符串）
+
+</td></tr>
+<tr><td>
+
+[file](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+压缩后的文件
+
+</td></tr>
+<tr><td>
+
+[height](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+原始自然高度
+
+</td></tr>
+<tr><td>
+
+[msg](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+提示消息（服务端已内部 toast；扩展侧无需重复弹出，仅自绘提示时消费）
+
+</td></tr>
+<tr><td>
+
+[width](./IPCB_ImageToolProcessImageResult.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+原始自然宽度
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### actualformat
+
+# IPCB\_ImageToolProcessImageResult.actualFormat property
+
+原图实际格式（服务端 magic bytes 探测用户所选原始文件，如 `jpg` / `png` / `gif`<!-- -->；识别失败为空串）。mime 与文件名后缀不可信，需按实际格式判断的调用（如真彩可勾选判定）以本字段为准
+
+## Signature
+
+```typescript
+actualFormat: string;
+```
+
+### dataurl
+
+# IPCB\_ImageToolProcessImageResult.dataURL property
+
+预览图 dataURL（decode 失败为空字符串）
+
+## Signature
+
+```typescript
+dataURL: string;
+```
+
+### file
+
+# IPCB\_ImageToolProcessImageResult.file property
+
+压缩后的文件
+
+## Signature
+
+```typescript
+file: File;
+```
+
+### height
+
+# IPCB\_ImageToolProcessImageResult.height property
+
+原始自然高度
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### msg
+
+# IPCB\_ImageToolProcessImageResult.msg property
+
+提示消息（服务端已内部 toast；扩展侧无需重复弹出，仅自绘提示时消费）
+
+## Signature
+
+```typescript
+msg: string;
+```
+
+### width
+
+# IPCB\_ImageToolProcessImageResult.width property
+
+原始自然宽度
+
+## Signature
+
+```typescript
+width: number;
+```

@@ -1,1 +1,31 @@
-IyBUTG9jYWxFbGVtZW50SWQKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrlsYDpg6jlm77lhYMgaWQg4oCU4oCUICoq5aSN5ZCIIGlkIOWOu+aOieeItuWJjee8gOWQjueahOmCo+S4gOautSoqCgrimqDvuI8gKirmnKznsbvlnovkuI3mmK/moLzlvI/lm77lhYMqKu+8iOacrOebruW9lemDveaYr+i/meexuyBpZCDor7TmmI7vvInvvIzlroMqKuS4jeWNoOS7u+S9leS4gOihjOaVsOaNrioq44CCCgrlsIHoo4XlhoXnmoTlrZDlm77lhYPvvIjnhIrnm5jjgIHlsIHoo4Xlm77lhYPvvInlnKjnm5jkuIrooqvmi4bmiJDkuKTmrrXlhpnvvJoKKirniLblhYPku7YgaWQgKyDlrZDlm77lhYPlsYDpg6ggaWQqKiDigJTigJQg5aSW5aOzIGBpZGAg5bGeIFtUQ29tcG9zaXRlRWxlbWVudElkXSguL3QtY29tcG9zaXRlLWVsZW1lbnQtaWQubWQp77yMCuacrOexu+Wei+WPquaYr+Wug+eahOWQjuWNiuauteOAguWtmOWxgOmDqCBpZCDnmoTlrZfmrrUqKuS4jeiDveWNleeLrOeUqOadpeWumuS9jSoq77yMCuW/hemhu+WFiOWSjOWug+WQjOS4gOadoeiusOW9lemHjOeahOeItuWFg+S7tiBpZCAqKuaLvOWbnuWOuyoq5omN5piv5a6M5pW0IGlk44CCCgrkvovvvJpgUEFEX05FVC5wYWRJZGAgLyBgRk9PVFBSSU5UX05FVC5wcmltaXRpdmVJZGAg5a2Y55qE5piv5bGA6YOo5q6177yMCuWujOaVtCBpZCA9IOWQjOiusOW9lemHjOeahCBgY29tcG9uZW50SWRgICsg5pys5q614oCU4oCU5YaZ55uY56uv5bCx5piv6L+Z5LmI5LuO5a2Q5Zu+5YWD6Ieq6Lqr55qEIGlkCumHjOaKiueItuWJjee8gOWJpeaOieW+l+WIsOeahOOAggoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtbG9jYWwtZWxlbWVudC1pZC5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL3QtbG9jYWwtZWxlbWVudC1pZC5tZCkKCg==
+# TLocalElementId
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+局部图元 id —— **复合 id 去掉父前缀后的那一段**
+
+⚠️ **本类型不是格式图元**（本目录都是这类 id 说明），它**不占任何一行数据**。
+
+封装内的子图元（焊盘、封装图元）在盘上被拆成两段写：
+**父元件 id + 子图元局部 id** —— 外壳 `id` 属 [TCompositeElementId](./t-composite-element-id.md)，
+本类型只是它的后半段。存局部 id 的字段**不能单独用来定位**，
+必须先和它同一条记录里的父元件 id **拼回去**才是完整 id。
+
+例：`PAD_NET.padId` / `FOOTPRINT_NET.primitiveId` 存的是局部段，
+完整 id = 同记录里的 `componentId` + 本段——写盘端就是这么从子图元自身的 id
+里把父前缀剥掉得到的。
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-local-element-id.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/t-local-element-id.md)
+

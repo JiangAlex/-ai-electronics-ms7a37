@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkUmVzdWx0IGludGVyZmFjZQoK5a+857q/5Yib5bu657uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlV2lyZUFkZFJlc3VsdCBleHRlbmRzIElTQ0hfU291cmNlUHJpbWl0aXZlUmVzdWx0CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZVByaW1pdGl2ZVJlc3VsdF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdC5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmV0XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlV2lyZUFkZFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK572R57uc5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5ldAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkUmVzdWx0Lm5ldCBwcm9wZXJ0eQoK572R57uc5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0OiBzdHJpbmc7CmBgYAo=
+# ISCH\_SourcePrimitiveWireAddResult interface
+
+导线创建结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveWireAddResult extends ISCH_SourcePrimitiveResult
+```
+**Extends:** [ISCH\_SourcePrimitiveResult](./ISCH_SourcePrimitiveResult.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net](./ISCH_SourcePrimitiveWireAddResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# ISCH\_SourcePrimitiveWireAddResult.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net: string;
+```

@@ -1,1 +1,173 @@
-IyBJRE1UXF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0gaW50ZXJmYWNlCgpFZGl0b3Igc3BsaXQgc2NyZWVuIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfRWRpdG9yU3BsaXRTY3JlZW5JdGVtCmBgYAoKIyMgUmVtYXJrcwoKW3RhYnNdKC4vSURNVF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0ubWQpIGFuZCBbY2hpbGRyZW5dKC4vSURNVF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0ubWQpIGRvIG5vdCBleGlzdCBhdCB0aGUgc2FtZSB0aW1lLiBXaGVuIFt0YWJzXSguL0lETVRfRWRpdG9yU3BsaXRTY3JlZW5JdGVtLm1kKSBleGlzdHMsIGl0IG1lYW5zIHRoZXJlIGlzIG5vIHNwbGl0IHNjcmVlbiwgYW5kIFtjaGlsZHJlbl0oLi9JRE1UX0VkaXRvclNwbGl0U2NyZWVuSXRlbS5tZCkgd2lsbCBiZSBgdW5kZWZpbmVkYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGlsZHJlbj9dKC4vSURNVF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lETVRcX0VkaXRvclNwbGl0U2NyZWVuSXRlbV0oLi9JRE1UX0VkaXRvclNwbGl0U2NyZWVuSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENoaWxkIHNwbGl0IHNjcmVlbnMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXJlY3Rpb24/XSguL0lETVRfRWRpdG9yU3BsaXRTY3JlZW5JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFRE1UXF9FZGl0b3JTcGxpdFNjcmVlbkRpcmVjdGlvbl0oLi4vZW51bXMvRURNVF9FZGl0b3JTcGxpdFNjcmVlbkRpcmVjdGlvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNwbGl0IHNjcmVlbiBkaXJlY3Rpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmYXRoZXJJZD9dKC4vSURNVF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYXJlbnQgc3BsaXQgc2NyZWVuIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaWRdKC4vSURNVF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNwbGl0IHNjcmVlbiBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RhYnM/XSguL0lETVRfRWRpdG9yU3BsaXRTY3JlZW5JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJRE1UXF9FZGl0b3JUYWJJdGVtXSguL0lETVRfRWRpdG9yVGFiSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFNwbGl0IHNjcmVlbiBpbiB0YWIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW4KCiMgSURNVFxfRWRpdG9yU3BsaXRTY3JlZW5JdGVtLmNoaWxkcmVuIHByb3BlcnR5CgpDaGlsZCBzcGxpdCBzY3JlZW5zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hpbGRyZW4/OiBBcnJheTxJRE1UX0VkaXRvclNwbGl0U2NyZWVuSXRlbT47CmBgYAoKIyMjIGRpcmVjdGlvbgoKIyBJRE1UXF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0uZGlyZWN0aW9uIHByb3BlcnR5CgpTcGxpdCBzY3JlZW4gZGlyZWN0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlyZWN0aW9uPzogRURNVF9FZGl0b3JTcGxpdFNjcmVlbkRpcmVjdGlvbjsKYGBgCgojIyMgZmF0aGVyaWQKCiMgSURNVFxfRWRpdG9yU3BsaXRTY3JlZW5JdGVtLmZhdGhlcklkIHByb3BlcnR5CgpQYXJlbnQgc3BsaXQgc2NyZWVuIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmF0aGVySWQ/OiBzdHJpbmc7CmBgYAoKIyMjIGlkCgojIElETVRcX0VkaXRvclNwbGl0U2NyZWVuSXRlbS5pZCBwcm9wZXJ0eQoKU3BsaXQgc2NyZWVuIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ6IHN0cmluZzsKYGBgCgojIyMgdGFicwoKIyBJRE1UXF9FZGl0b3JTcGxpdFNjcmVlbkl0ZW0udGFicyBwcm9wZXJ0eQoKU3BsaXQgc2NyZWVuIGluIHRhYgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRhYnM/OiBBcnJheTxJRE1UX0VkaXRvclRhYkl0ZW0+OwpgYGAK
+# IDMT\_EditorSplitScreenItem interface
+
+Editor split screen property
+
+## Signature
+
+```typescript
+interface IDMT_EditorSplitScreenItem
+```
+
+## Remarks
+
+[tabs](./IDMT_EditorSplitScreenItem.md) and [children](./IDMT_EditorSplitScreenItem.md) do not exist at the same time. When [tabs](./IDMT_EditorSplitScreenItem.md) exists, it means there is no split screen, and [children](./IDMT_EditorSplitScreenItem.md) will be `undefined`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./IDMT_EditorSplitScreenItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_EditorSplitScreenItem](./IDMT_EditorSplitScreenItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Child split screens
+
+</td></tr>
+<tr><td>
+
+[direction?](./IDMT_EditorSplitScreenItem.md)
+
+</td><td>
+
+</td><td>
+
+[EDMT\_EditorSplitScreenDirection](../enums/EDMT_EditorSplitScreenDirection.md)
+
+</td><td>
+
+_(Optional)_ Split screen direction
+
+</td></tr>
+<tr><td>
+
+[fatherId?](./IDMT_EditorSplitScreenItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Parent split screen ID
+
+</td></tr>
+<tr><td>
+
+[id](./IDMT_EditorSplitScreenItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Split screen ID
+
+</td></tr>
+<tr><td>
+
+[tabs?](./IDMT_EditorSplitScreenItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_EditorTabItem](./IDMT_EditorTabItem.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ Split screen in tab
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# IDMT\_EditorSplitScreenItem.children property
+
+Child split screens
+
+## Signature
+
+```typescript
+children?: Array<IDMT_EditorSplitScreenItem>;
+```
+
+### direction
+
+# IDMT\_EditorSplitScreenItem.direction property
+
+Split screen direction
+
+## Signature
+
+```typescript
+direction?: EDMT_EditorSplitScreenDirection;
+```
+
+### fatherid
+
+# IDMT\_EditorSplitScreenItem.fatherId property
+
+Parent split screen ID
+
+## Signature
+
+```typescript
+fatherId?: string;
+```
+
+### id
+
+# IDMT\_EditorSplitScreenItem.id property
+
+Split screen ID
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### tabs
+
+# IDMT\_EditorSplitScreenItem.tabs property
+
+Split screen in tab
+
+## Signature
+
+```typescript
+tabs?: Array<IDMT_EditorTabItem>;
+```

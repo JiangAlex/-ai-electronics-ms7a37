@@ -1,1 +1,92 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNHcmlkIGludGVyZmFjZQoK5Zu+6aG15qC85qCF5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlU2NoZW1hdGljR3JpZApgYGAKCiMjIFJlbWFya3MKCuWNleS9jeS4jua6kOaVsOaNruWxguS4gOiHtO+8iOWOn+eQhuWbvuS4uiAxMCBtaWzvvIkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbeF0oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY0dyaWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClgg5pa55ZCR5qC85qCF6Ze06LedCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY0dyaWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClkg5pa55ZCR5qC85qCF6Ze06LedCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHgKCiMgSURNVFxfU291cmNlU2NoZW1hdGljR3JpZC54IHByb3BlcnR5CgpYIOaWueWQkeagvOaghemXtOi3nQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNHcmlkLnkgcHJvcGVydHkKClkg5pa55ZCR5qC85qCF6Ze06LedCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# IDMT\_SourceSchematicGrid interface
+
+图页格栅属性
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicGrid
+```
+
+## Remarks
+
+单位与源数据层一致（原理图为 10 mil）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[x](./IDMT_SourceSchematicGrid.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+X 方向格栅间距
+
+</td></tr>
+<tr><td>
+
+[y](./IDMT_SourceSchematicGrid.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Y 方向格栅间距
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### x
+
+# IDMT\_SourceSchematicGrid.x property
+
+X 方向格栅间距
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IDMT\_SourceSchematicGrid.y property
+
+Y 方向格栅间距
+
+## Signature
+
+```typescript
+y: number;
+```

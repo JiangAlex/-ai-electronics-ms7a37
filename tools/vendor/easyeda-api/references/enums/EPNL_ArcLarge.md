@@ -1,1 +1,52 @@
-IyBFUE5MXF9BcmNMYXJnZSBlbnVtCgrkvJjlvKcgLyDliqPlvKcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfQXJjTGFyZ2UKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkxBUkdFCgo8L3RkPjx0ZD4KCmAxYAoKPC90ZD48dGQ+CgrkvJjlvKfvvIjlpKfkuo4gMTgwIOW6pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU01BTEwKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCuWKo+W8p++8iOWwj+S6jiAxODAg5bqm77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPNL\_ArcLarge enum
+
+优弧 / 劣弧
+
+## Signature
+
+```typescript
+enum EPNL_ArcLarge
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+LARGE
+
+</td><td>
+
+`1`
+
+</td><td>
+
+优弧（大于 180 度）
+
+</td></tr>
+<tr><td>
+
+SMALL
+
+</td><td>
+
+`0`
+
+</td><td>
+
+劣弧（小于 180 度）
+
+</td></tr>
+</tbody></table>

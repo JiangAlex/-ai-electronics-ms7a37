@@ -1,1 +1,41 @@
-IyBURVFMZW5OZXRHcnBXaXJlCgo+IOi/lOWbniBbU0NIIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1NDSC5tZCkKCiMjIOWumuS5iQoK562J6ZW/572R57uc57uE77yIKirnur/moLzlvI8qKu+8iQoK44CQ5aSW5bGC5pWw5o2uaWTmnoTpgKDjgJFpZCDmmK8qKumUruW8jyBpZCoqIOKAlOKAlCDnm5jkuIrmmK/mlbDnu4TkuLIgYFsiRVFMX05FVF9HUlAiLCDlkI3np7BdYO+8jArkuKTmrrXlkITmnInlkKvkuYnvvIjkuI4gW1ROZXRDbGFzc1dpcmVdKC4vbmV0X2NsYXNzLm1kKSDlkIznkIbvvIzop4EgW1RLZXllZEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnvvInvvJoKCi0gKirnrKwgMSDmrrUqKiBgIkVRTF9ORVRfR1JQImAg4oCU4oCUIOWbuuWumuWJjee8gO+8jOagh+WHuui/meaYr+WTquS4gOenjeiusOW9le+8mwotICoq56ysIDIg5q61Kiog4oCU4oCUICoq562J6ZW/572R57uc57uE55qE5ZCN5a2XKirvvIzljbPnlKjmiLflnKjlt6XnqIvph4znu5nov5nkuIDnu4TnvZHnu5zotbfnmoTlkI3lrZcKICDvvIjlsZ7mgKfpnaLmnb/kuIrmmL7npLrjgIHlj6/ku6XmlLnnmoTpgqPkuKrmlofmnKzvvIwqKuS4jeaYr+S7u+S9lSBpZCoq77yJ44CCCiAg5a6DKirkuI3lnKjmnKznsbvlnovph4wqKu+8muWGmeebmOaXtuiiq+e8lueggei/myBpZOOAgeivu+ebmOaXtuWGjeS7jiBpZCDov5jljp/miJDop6PnoIHlkI7lvaLmgIHnmoQgYG5hbWVg44CCCiAg5omA5LulKirovb3ojbfph4znnIvkuI3liLDlkI3lrZfvvIzkuI3opoHku6XkuLrmmK/mvI/lhpkqKuOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IG5ldHMgfCBgc3RyaW5nW11gIHwg4pyTIHwgLSB8IOe9kee7nOe7hO+8mue9kee7nOWQjeensOaVsOe7hO+8iOWAvOS4uue9kee7nOWQje+8jOS4jeaYr+WbvuWFgyBpZO+8iSB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdGVxLWxlbi1uZXQtZ3JwLXdpcmUuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuZXRzYDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1NDSC90ZXEtbGVuLW5ldC1ncnAtd2lyZS5tZCkKCg==
+# TEQLenNetGrpWire
+
+> 返回 [SCH 图元索引](../../documents/SCH.md)
+
+## 定义
+
+等长网络组（**线格式**）
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `["EQL_NET_GRP", 名称]`，
+两段各有含义（与 [TNetClassWire](./net_class.md) 同理，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：
+
+- **第 1 段** `"EQL_NET_GRP"` —— 固定前缀，标出这是哪一种记录；
+- **第 2 段** —— **等长网络组的名字**，即用户在工程里给这一组网络起的名字
+  （属性面板上显示、可以改的那个文本，**不是任何 id**）。
+  它**不在本类型里**：写盘时被编码进 id、读盘时再从 id 还原成解码后形态的 `name`。
+  所以**载荷里看不到名字，不要以为是漏写**。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| nets | `string[]` | ✓ | - | 网络组：网络名称数组（值为网络名，不是图元 id） |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/teq-len-net-grp-wire.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `nets`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SCH/teq-len-net-grp-wire.md)
+

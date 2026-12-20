@@ -1,1 +1,225 @@
-IyBJRE1UXF9TY2hlbWF0aWNJdGVtIGludGVyZmFjZQoKU2NoZW1hdGljIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU2NoZW1hdGljSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiU3ltYm9sP10oLi9JRE1UX1NjaGVtYXRpY0l0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX1N5bWJvbEl0ZW1dKC4vSUxJQl9TeW1ib2xJdGVtLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVGhlIG1vZHVsZSBzeW1ib2wgYXNzb2NpYXRlZCB3aXRoIHRoZSByZXVzZSBibG9jayBzY2hlbWF0aWMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpdGVtVHlwZV0oLi9JRE1UX1NjaGVtYXRpY0l0ZW0ubWQpCgo8L3RkPjx0ZD4KCmByZWFkb25seWAKCjwvdGQ+PHRkPgoKW0VETVRcX0l0ZW1UeXBlLlNDSEVNQVRJQ10oLi4vZW51bXMvRURNVF9JdGVtVHlwZS5tZCkgXHwgW0VETVRcX0l0ZW1UeXBlLkNCQlxfU0NIRU1BVElDXSguLi9lbnVtcy9FRE1UX0l0ZW1UeXBlLm1kKQoKPC90ZD48dGQ+CgpQcm9qZWN0IHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lETVRfU2NoZW1hdGljSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2NoZW1hdGljIG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYWdlXSguL0lETVRfU2NoZW1hdGljSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSURNVFxfU2NoZW1hdGljUGFnZUl0ZW1dKC4vSURNVF9TY2hlbWF0aWNQYWdlSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKU3Vib3JkaW5hdGUgc2NoZW1hdGljIHNoZWV0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50Qm9hcmROYW1lP10oLi9JRE1UX1NjaGVtYXRpY0l0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOYW1lIG9mIHRoZSBib2FyZCBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50UHJvamVjdFV1aWRdKC4vSURNVF9TY2hlbWF0aWNJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpVVUlEIG9mIHRoZSBwcm9qZWN0IGl0IGJlbG9uZ3MgdG8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lETVRfU2NoZW1hdGljSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2NoZW1hdGljIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2Jic3ltYm9sCgojIElETVRcX1NjaGVtYXRpY0l0ZW0uY2JiU3ltYm9sIHByb3BlcnR5CgpUaGUgbW9kdWxlIHN5bWJvbCBhc3NvY2lhdGVkIHdpdGggdGhlIHJldXNlIGJsb2NrIHNjaGVtYXRpYwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNiYlN5bWJvbD86IElMSUJfU3ltYm9sSXRlbTsKYGBgCgojIyMgaXRlbXR5cGUKCiMgSURNVFxfU2NoZW1hdGljSXRlbS5pdGVtVHlwZSBwcm9wZXJ0eQoKUHJvamVjdCB0eXBlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVhZG9ubHkgaXRlbVR5cGU6IEVETVRfSXRlbVR5cGUuU0NIRU1BVElDIHwgRURNVF9JdGVtVHlwZS5DQkJfU0NIRU1BVElDOwpgYGAKCiMjIyBuYW1lCgojIElETVRcX1NjaGVtYXRpY0l0ZW0ubmFtZSBwcm9wZXJ0eQoKU2NoZW1hdGljIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHBhZ2UKCiMgSURNVFxfU2NoZW1hdGljSXRlbS5wYWdlIHByb3BlcnR5CgpTdWJvcmRpbmF0ZSBzY2hlbWF0aWMgc2hlZXQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWdlOiBBcnJheTxJRE1UX1NjaGVtYXRpY1BhZ2VJdGVtPjsKYGBgCgojIyMgcGFyZW50Ym9hcmRuYW1lCgojIElETVRcX1NjaGVtYXRpY0l0ZW0ucGFyZW50Qm9hcmROYW1lIHByb3BlcnR5CgpOYW1lIG9mIHRoZSBib2FyZCBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFyZW50Qm9hcmROYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwYXJlbnRwcm9qZWN0dXVpZAoKIyBJRE1UXF9TY2hlbWF0aWNJdGVtLnBhcmVudFByb2plY3RVdWlkIHByb3BlcnR5CgpVVUlEIG9mIHRoZSBwcm9qZWN0IGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYXJlbnRQcm9qZWN0VXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElETVRcX1NjaGVtYXRpY0l0ZW0udXVpZCBwcm9wZXJ0eQoKU2NoZW1hdGljIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SchematicItem interface
+
+Schematic property
+
+## Signature
+
+```typescript
+interface IDMT_SchematicItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbbSymbol?](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_SymbolItem](./ILIB_SymbolItem.md)
+
+</td><td>
+
+_(Optional)_ The module symbol associated with the reuse block schematic
+
+</td></tr>
+<tr><td>
+
+[itemType](./IDMT_SchematicItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.SCHEMATIC](../enums/EDMT_ItemType.md) \| [EDMT\_ItemType.CBB\_SCHEMATIC](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic name
+
+</td></tr>
+<tr><td>
+
+[page](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_SchematicPageItem](./IDMT_SchematicPageItem.md)<!-- -->&gt;
+
+</td><td>
+
+Subordinate schematic sheet
+
+</td></tr>
+<tr><td>
+
+[parentBoardName?](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Name of the board it belongs to
+
+</td></tr>
+<tr><td>
+
+[parentProjectUuid](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the project it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_SchematicItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cbbsymbol
+
+# IDMT\_SchematicItem.cbbSymbol property
+
+The module symbol associated with the reuse block schematic
+
+## Signature
+
+```typescript
+cbbSymbol?: ILIB_SymbolItem;
+```
+
+### itemtype
+
+# IDMT\_SchematicItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.SCHEMATIC | EDMT_ItemType.CBB_SCHEMATIC;
+```
+
+### name
+
+# IDMT\_SchematicItem.name property
+
+Schematic name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### page
+
+# IDMT\_SchematicItem.page property
+
+Subordinate schematic sheet
+
+## Signature
+
+```typescript
+page: Array<IDMT_SchematicPageItem>;
+```
+
+### parentboardname
+
+# IDMT\_SchematicItem.parentBoardName property
+
+Name of the board it belongs to
+
+## Signature
+
+```typescript
+parentBoardName?: string;
+```
+
+### parentprojectuuid
+
+# IDMT\_SchematicItem.parentProjectUuid property
+
+UUID of the project it belongs to
+
+## Signature
+
+```typescript
+parentProjectUuid: string;
+```
+
+### uuid
+
+# IDMT\_SchematicItem.uuid property
+
+Schematic UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

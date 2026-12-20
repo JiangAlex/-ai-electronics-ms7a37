@@ -1,1 +1,115 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHkgaW50ZXJmYWNlCgpFeHRlcm5hbCBsaWJyYXJ5IHNlYXJjaCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0V4dGVuZExpYnJhcnlTZWFyY2hQcm9wZXJ0eTxUPgpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGFnZT9dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYWdlIGNvdW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFnZVNpemU/XSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTnVtYmVyIG9mIGVudHJpZXMgcGVyIHBhZ2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltxdWVyeV0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hQcm9wZXJ0eS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpUICZhbXA7IHsgd2Q/OiBzdHJpbmc7IGxpc3RCeVRpdGxlcz86IEFycmF5Jmx0O3N0cmluZyZndDs7IGNsYXNzaWZpY2F0aW9uPzogW0lMSUJcX0V4dGVuZExpYnJhcnlDbGFzc2lmaWNhdGlvbkluZGV4XSguL0lMSUJfRXh0ZW5kTGlicmFyeUNsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsgfQoKPC90ZD48dGQ+CgpRdWVyeSBwYXJhbWV0ZXIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcGFnZQoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHkucGFnZSBwcm9wZXJ0eQoKUGFnZSBjb3VudAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZ2U/OiBudW1iZXI7CmBgYAoKIyMjIHBhZ2VzaXplCgojIElMSUJcX0V4dGVuZExpYnJhcnlTZWFyY2hQcm9wZXJ0eS5wYWdlU2l6ZSBwcm9wZXJ0eQoKTnVtYmVyIG9mIGVudHJpZXMgcGVyIHBhZ2UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYWdlU2l6ZT86IG51bWJlcjsKYGBgCgojIyMgcXVlcnkKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5LnF1ZXJ5IHByb3BlcnR5CgpRdWVyeSBwYXJhbWV0ZXIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApxdWVyeTogVCAmIHsgd2Q/OiBzdHJpbmc7IGxpc3RCeVRpdGxlcz86IEFycmF5PHN0cmluZz47IGNsYXNzaWZpY2F0aW9uPzogSUxJQl9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleCB8IEFycmF5PHN0cmluZz4gfTsKYGBgCg==
+# ILIB\_ExtendLibrarySearchProperty interface
+
+External library search property
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibrarySearchProperty<T>
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[page?](./ILIB_ExtendLibrarySearchProperty.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Page count
+
+</td></tr>
+<tr><td>
+
+[pageSize?](./ILIB_ExtendLibrarySearchProperty.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of entries per page
+
+</td></tr>
+<tr><td>
+
+[query](./ILIB_ExtendLibrarySearchProperty.md)
+
+</td><td>
+
+</td><td>
+
+T &amp; { wd?: string; listByTitles?: Array&lt;string&gt;; classification?: [ILIB\_ExtendLibraryClassificationIndex](./ILIB_ExtendLibraryClassificationIndex.md) \| Array&lt;string&gt; }
+
+</td><td>
+
+Query parameter
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### page
+
+# ILIB\_ExtendLibrarySearchProperty.page property
+
+Page count
+
+## Signature
+
+```typescript
+page?: number;
+```
+
+### pagesize
+
+# ILIB\_ExtendLibrarySearchProperty.pageSize property
+
+Number of entries per page
+
+## Signature
+
+```typescript
+pageSize?: number;
+```
+
+### query
+
+# ILIB\_ExtendLibrarySearchProperty.query property
+
+Query parameter
+
+## Signature
+
+```typescript
+query: T & { wd?: string; listByTitles?: Array<string>; classification?: ILIB_ExtendLibraryClassificationIndex | Array<string> };
+```

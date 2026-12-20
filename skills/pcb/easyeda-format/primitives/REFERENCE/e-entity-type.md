@@ -1,1 +1,27 @@
-IyBFRW50aXR5VHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWunuS9k+WMuuWfn+exu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgU0xPVGAgfCBzdHJpbmcgfCDmjJbmp70gfAp8IGBFTlRJVFlgIHwgc3RyaW5nIHwg5a6e5L2TIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWVudGl0eS10eXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1lbnRpdHktdHlwZS5tZCkKCg==
+# EEntityType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+实体区域类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SLOT` | string | 挖槽 |
+| `ENTITY` | string | 实体 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-entity-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-entity-type.md)
+

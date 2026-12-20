@@ -1,1 +1,119 @@
-IyBJRE1UXF9Tb3VyY2VTY2hlbWF0aWNBZGRQYWdlT3B0aW9ucyBpbnRlcmZhY2UKCuWIm+W7uuWOn+eQhuWbvuWbvumhtemAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZVNjaGVtYXRpY0FkZFBhZ2VPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5LiN5oyH5a6aIGBwYWdlTmFtZWAg5pe255Sx5YaF6YOo5oyJ546w5pyJ6KeE5YiZ5ZG95ZCNCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3BhZ2VOYW1lP10oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY0FkZFBhZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Zu+6aG15ZCN56ew77yM55yB55Wl5YiZ55Sx5YaF6YOo5oyJ546w5pyJ6KeE5YiZ5ZG95ZCNCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlU2NoZW1hdGljQWRkUGFnZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW3peeoiyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NoZW1hdGljTmFtZV0oLi9JRE1UX1NvdXJjZVNjaGVtYXRpY0FkZFBhZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrnm67moIfljp/nkIblm77lkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcGFnZW5hbWUKCiMgSURNVFxfU291cmNlU2NoZW1hdGljQWRkUGFnZU9wdGlvbnMucGFnZU5hbWUgcHJvcGVydHkKCuWbvumhteWQjeensO+8jOecgeeVpeWImeeUseWGhemDqOaMieeOsOacieinhOWImeWRveWQjQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZ2VOYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBwcm9qZWN0aWQKCiMgSURNVFxfU291cmNlU2NoZW1hdGljQWRkUGFnZU9wdGlvbnMucHJvamVjdElkIHByb3BlcnR5Cgrlt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RJZDogc3RyaW5nOwpgYGAKCiMjIyBzY2hlbWF0aWNuYW1lCgojIElETVRcX1NvdXJjZVNjaGVtYXRpY0FkZFBhZ2VPcHRpb25zLnNjaGVtYXRpY05hbWUgcHJvcGVydHkKCuebruagh+WOn+eQhuWbvuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY05hbWU6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceSchematicAddPageOptions interface
+
+创建原理图图页选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceSchematicAddPageOptions
+```
+
+## Remarks
+
+不指定 `pageName` 时由内部按现有规则命名
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pageName?](./IDMT_SourceSchematicAddPageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 图页名称，省略则由内部按现有规则命名
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceSchematicAddPageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceSchematicAddPageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pagename
+
+# IDMT\_SourceSchematicAddPageOptions.pageName property
+
+图页名称，省略则由内部按现有规则命名
+
+## Signature
+
+```typescript
+pageName?: string;
+```
+
+### projectid
+
+# IDMT\_SourceSchematicAddPageOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### schematicname
+
+# IDMT\_SourceSchematicAddPageOptions.schematicName property
+
+目标原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

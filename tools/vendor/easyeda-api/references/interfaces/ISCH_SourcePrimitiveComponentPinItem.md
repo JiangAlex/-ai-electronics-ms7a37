@@ -1,1 +1,177 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtIGludGVyZmFjZQoK5Zmo5Lu25byV6ISa5bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbQpgYGAKCiMjIFJlbWFya3MKCltwaW5JZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFBpbkl0ZW0ubWQpIOW9ouWmgiBgPOWZqOS7tuWbvuWFgyBJRD4tPOaooeadv+W8leiEmiBJRD5gIO+8iOWkmiBQYXJ0IOWZqOS7tueahOaooeadv+W8leiEmiBJRCDkuK3ov5jluKbmnIkgcGFydElkIOaute+8ie+8jOWPr+ebtOaOpeS9nOS4uiBbU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlLnJlbW92ZVBpbldpcmVzKCldKC4uL2NsYXNzZXMvU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmUubWQpIOeahOWFpeWPgiBgcGluSWRgIOS9v+eUqAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwaW5JZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFBpbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW8leiEmiBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbk5hbWVdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvJXohJrlkI0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5OdW1iZXJdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlvJXohJrlj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5byV6ISaIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFBpbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuW8leiEmiBZIOWdkOaghwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwaW5pZAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtLnBpbklkIHByb3BlcnR5CgrlvJXohJogSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5JZDogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuW9ouWmgiBgPOWZqOS7tuWbvuWFgyBJRD4tPOaooeadv+W8leiEmiBJRD5gPCEtLSAtLT7vvIzlsZ7kuo7or6Xlmajku7bvvJvlj6/nm7TmjqXnlKjkuo4gW1NDSFxfU291cmNlUHJpbWl0aXZlV2lyZS5yZW1vdmVQaW5XaXJlcygpXSguLi9jbGFzc2VzL1NDSF9Tb3VyY2VQcmltaXRpdmVXaXJlLm1kKQoKIyMjIHBpbm5hbWUKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbS5waW5OYW1lIHByb3BlcnR5CgrlvJXohJrlkI0KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5OYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHBpbm51bWJlcgoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRQaW5JdGVtLnBpbk51bWJlciBwcm9wZXJ0eQoK5byV6ISa5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTnVtYmVyOiBzdHJpbmc7CmBgYAoKIyMjIHgKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbS54IHByb3BlcnR5CgrlvJXohJogWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp4OiBudW1iZXI7CmBgYAoKIyMjIHkKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UGluSXRlbS55IHByb3BlcnR5CgrlvJXohJogWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp5OiBudW1iZXI7CmBgYAo=
+# ISCH\_SourcePrimitiveComponentPinItem interface
+
+器件引脚属性
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentPinItem
+```
+
+## Remarks
+
+[pinId](./ISCH_SourcePrimitiveComponentPinItem.md) 形如 `<器件图元 ID>-<模板引脚 ID>` （多 Part 器件的模板引脚 ID 中还带有 partId 段），可直接作为 [SCH\_SourcePrimitiveWire.removePinWires()](../classes/SCH_SourcePrimitiveWire.md) 的入参 `pinId` 使用
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pinId](./ISCH_SourcePrimitiveComponentPinItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID
+
+</td></tr>
+<tr><td>
+
+[pinName](./ISCH_SourcePrimitiveComponentPinItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚名
+
+</td></tr>
+<tr><td>
+
+[pinNumber](./ISCH_SourcePrimitiveComponentPinItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚号
+
+</td></tr>
+<tr><td>
+
+[x](./ISCH_SourcePrimitiveComponentPinItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引脚 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y](./ISCH_SourcePrimitiveComponentPinItem.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+引脚 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pinid
+
+# ISCH\_SourcePrimitiveComponentPinItem.pinId property
+
+引脚 ID
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+## Remarks
+
+形如 `<器件图元 ID>-<模板引脚 ID>`<!-- -->，属于该器件；可直接用于 [SCH\_SourcePrimitiveWire.removePinWires()](../classes/SCH_SourcePrimitiveWire.md)
+
+### pinname
+
+# ISCH\_SourcePrimitiveComponentPinItem.pinName property
+
+引脚名
+
+## Signature
+
+```typescript
+pinName: string;
+```
+
+### pinnumber
+
+# ISCH\_SourcePrimitiveComponentPinItem.pinNumber property
+
+引脚号
+
+## Signature
+
+```typescript
+pinNumber: string;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveComponentPinItem.x property
+
+引脚 X 坐标
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveComponentPinItem.y property
+
+引脚 Y 坐标
+
+## Signature
+
+```typescript
+y: number;
+```

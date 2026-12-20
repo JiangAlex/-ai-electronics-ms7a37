@@ -1,1 +1,15 @@
-IyBUUGNiQ3JlYXNlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJDUkVBU0UiLCJ0aWNrZXQiOjEzNCwiaWQiOiI3OTUwOTU1YzY5ODUxNzI5In18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsImxheWVySWQiOjUzLCJzdGFydFgiOi0xMDQ5MCwic3RhcnRZIjotMzEyNSwiZW5kWCI6LTk4NDUsImVuZFkiOi01ODYwLCJhbmdsZSI6OTAsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6LTF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gRk9PVFBSSU5UIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL0ZPT1RQUklOVC9jcmVhc2UubWQpCgo=
+# TPcbCrease 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"CREASE","ticket":134,"id":"7950955c69851729"}||{"partitionId":"","groupId":"0","layerId":53,"startX":-10490,"startY":-3125,"endX":-9845,"endY":-5860,"angle":90,"locked":false,"zIndex":-1}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/crease.md)
+

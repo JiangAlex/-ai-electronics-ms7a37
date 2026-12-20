@@ -1,1 +1,88 @@
-IyBJUENCXF9Qb2ludCBpbnRlcmZhY2UKCuWdkOagh+eCuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1BvaW50CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClt4XSguL0lQQ0JfUG9pbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWdkOaghyBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeV0oLi9JUENCX1BvaW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrlnZDmoIcgWQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB4CgojIElQQ0JcX1BvaW50LnggcHJvcGVydHkKCuWdkOaghyBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeDogbnVtYmVyOwpgYGAKCiMjIyB5CgojIElQQ0JcX1BvaW50LnkgcHJvcGVydHkKCuWdkOaghyBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeTogbnVtYmVyOwpgYGAK
+# IPCB\_Point interface
+
+坐标点
+
+## Signature
+
+```typescript
+interface IPCB_Point
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[x](./IPCB_Point.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 X
+
+</td></tr>
+<tr><td>
+
+[y](./IPCB_Point.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### x
+
+# IPCB\_Point.x property
+
+坐标 X
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# IPCB\_Point.y property
+
+坐标 Y
+
+## Signature
+
+```typescript
+y: number;
+```

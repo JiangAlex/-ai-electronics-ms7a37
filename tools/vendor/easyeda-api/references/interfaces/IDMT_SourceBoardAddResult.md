@@ -1,1 +1,115 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZEFkZFJlc3VsdCBpbnRlcmZhY2UKCuWIm+W7uuadv+WtkOe7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZUJvYXJkQWRkUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib2FyZE5hbWVdKC4vSURNVF9Tb3VyY2VCb2FyZEFkZFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5p2/5a2Q5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGNiTmFtZV0oLi9JRE1UX1NvdXJjZUJvYXJkQWRkUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhbPogZTnmoQgUENCIOWQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjaGVtYXRpY05hbWVdKC4vSURNVF9Tb3VyY2VCb2FyZEFkZFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5YWz6IGU55qE5Y6f55CG5Zu+5ZCN56ewCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvYXJkbmFtZQoKIyBJRE1UXF9Tb3VyY2VCb2FyZEFkZFJlc3VsdC5ib2FyZE5hbWUgcHJvcGVydHkKCuadv+WtkOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBwY2JuYW1lCgojIElETVRcX1NvdXJjZUJvYXJkQWRkUmVzdWx0LnBjYk5hbWUgcHJvcGVydHkKCuWFs+iBlOeahCBQQ0Ig5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGNiTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBzY2hlbWF0aWNuYW1lCgojIElETVRcX1NvdXJjZUJvYXJkQWRkUmVzdWx0LnNjaGVtYXRpY05hbWUgcHJvcGVydHkKCuWFs+iBlOeahOWOn+eQhuWbvuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjaGVtYXRpY05hbWU6IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceBoardAddResult interface
+
+创建板子结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardAddResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName](./IDMT_SourceBoardAddResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+板子名称
+
+</td></tr>
+<tr><td>
+
+[pcbName](./IDMT_SourceBoardAddResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联的 PCB 名称
+
+</td></tr>
+<tr><td>
+
+[schematicName](./IDMT_SourceBoardAddResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联的原理图名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceBoardAddResult.boardName property
+
+板子名称
+
+## Signature
+
+```typescript
+boardName: string;
+```
+
+### pcbname
+
+# IDMT\_SourceBoardAddResult.pcbName property
+
+关联的 PCB 名称
+
+## Signature
+
+```typescript
+pcbName: string;
+```
+
+### schematicname
+
+# IDMT\_SourceBoardAddResult.schematicName property
+
+关联的原理图名称
+
+## Signature
+
+```typescript
+schematicName: string;
+```

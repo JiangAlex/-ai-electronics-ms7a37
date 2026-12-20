@@ -1,1 +1,115 @@
-IyBJUENCXF9SYXlUcmFjZXJTY2VuZUVsZW1lbnQgaW50ZXJmYWNlCgrlhYnov73lnLrmma/lhYPntKAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9SYXlUcmFjZXJTY2VuZUVsZW1lbnQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2lkXSguL0lQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhYPntKAgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuYW1lXSguL0lQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhYPntKDlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0cmFuc2Zvcm1dKC4vSVBDQl9SYXlUcmFjZXJTY2VuZUVsZW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lQQ0JcX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybV0oLi9JUENCX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybS5tZCkKCjwvdGQ+PHRkPgoK5Y+Y5o2i5Y+C5pWwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGlkCgojIElQQ0JcX1JheVRyYWNlclNjZW5lRWxlbWVudC5pZCBwcm9wZXJ0eQoK5YWD57SgIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ6IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJUENCXF9SYXlUcmFjZXJTY2VuZUVsZW1lbnQubmFtZSBwcm9wZXJ0eQoK5YWD57Sg5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB0cmFuc2Zvcm0KCiMgSVBDQlxfUmF5VHJhY2VyU2NlbmVFbGVtZW50LnRyYW5zZm9ybSBwcm9wZXJ0eQoK5Y+Y5o2i5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHJhbnNmb3JtOiBJUENCX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybTsKYGBgCg==
+# IPCB\_RayTracerSceneElement interface
+
+光追场景元素
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerSceneElement
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[id](./IPCB_RayTracerSceneElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+元素 ID
+
+</td></tr>
+<tr><td>
+
+[name](./IPCB_RayTracerSceneElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+元素名称
+
+</td></tr>
+<tr><td>
+
+[transform](./IPCB_RayTracerSceneElement.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_RayTracerSceneElementTransform](./IPCB_RayTracerSceneElementTransform.md)
+
+</td><td>
+
+变换参数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### id
+
+# IPCB\_RayTracerSceneElement.id property
+
+元素 ID
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### name
+
+# IPCB\_RayTracerSceneElement.name property
+
+元素名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### transform
+
+# IPCB\_RayTracerSceneElement.transform property
+
+变换参数
+
+## Signature
+
+```typescript
+transform: IPCB_RayTracerSceneElementTransform;
+```

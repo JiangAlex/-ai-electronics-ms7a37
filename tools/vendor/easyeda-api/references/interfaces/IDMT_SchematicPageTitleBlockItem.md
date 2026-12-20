@@ -1,1 +1,119 @@
-IyBJRE1UXF9TY2hlbWF0aWNQYWdlVGl0bGVCbG9ja0l0ZW0gaW50ZXJmYWNlCgrljp/nkIblm77lm77pobXmmI7nu4bpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9TY2hlbWF0aWNQYWdlVGl0bGVCbG9ja0l0ZW0KYGBgCgojIyBSZW1hcmtzCgpgc2hvd1RpdGxlYCDkuI4gYHNob3dWYWx1ZWAg5b+F5aGr77yM57y65aSx5oiW6Z2e5biD5bCU5YC85bCG5oqb5Ye66ZSZ6K+vCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3Nob3dUaXRsZV0oLi9JRE1UX1NjaGVtYXRpY1BhZ2VUaXRsZUJsb2NrSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpuaYvuekuuaYjue7humhueagh+mimAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3dWYWx1ZV0oLi9JRE1UX1NjaGVtYXRpY1BhZ2VUaXRsZUJsb2NrSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpuaYvuekuuaYjue7humhueeahOWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZhbHVlP10oLi9JRE1UX1NjaGVtYXRpY1BhZ2VUaXRsZUJsb2NrSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgphbnkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYjue7humhueeahOWAvAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBzaG93dGl0bGUKCiMgSURNVFxfU2NoZW1hdGljUGFnZVRpdGxlQmxvY2tJdGVtLnNob3dUaXRsZSBwcm9wZXJ0eQoK5piv5ZCm5pi+56S65piO57uG6aG55qCH6aKYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd1RpdGxlOiBib29sZWFuOwpgYGAKCiMjIyBzaG93dmFsdWUKCiMgSURNVFxfU2NoZW1hdGljUGFnZVRpdGxlQmxvY2tJdGVtLnNob3dWYWx1ZSBwcm9wZXJ0eQoK5piv5ZCm5pi+56S65piO57uG6aG555qE5YC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvd1ZhbHVlOiBib29sZWFuOwpgYGAKCiMjIyB2YWx1ZQoKIyBJRE1UXF9TY2hlbWF0aWNQYWdlVGl0bGVCbG9ja0l0ZW0udmFsdWUgcHJvcGVydHkKCuaYjue7humhueeahOWAvAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogYW55OwpgYGAK
+# IDMT\_SchematicPageTitleBlockItem interface
+
+原理图图页明细项
+
+## Signature
+
+```typescript
+interface IDMT_SchematicPageTitleBlockItem
+```
+
+## Remarks
+
+`showTitle` 与 `showValue` 必填，缺失或非布尔值将抛出错误
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[showTitle](./IDMT_SchematicPageTitleBlockItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否显示明细项标题
+
+</td></tr>
+<tr><td>
+
+[showValue](./IDMT_SchematicPageTitleBlockItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否显示明细项的值
+
+</td></tr>
+<tr><td>
+
+[value?](./IDMT_SchematicPageTitleBlockItem.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ 明细项的值
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### showtitle
+
+# IDMT\_SchematicPageTitleBlockItem.showTitle property
+
+是否显示明细项标题
+
+## Signature
+
+```typescript
+showTitle: boolean;
+```
+
+### showvalue
+
+# IDMT\_SchematicPageTitleBlockItem.showValue property
+
+是否显示明细项的值
+
+## Signature
+
+```typescript
+showValue: boolean;
+```
+
+### value
+
+# IDMT\_SchematicPageTitleBlockItem.value property
+
+明细项的值
+
+## Signature
+
+```typescript
+value?: any;
+```

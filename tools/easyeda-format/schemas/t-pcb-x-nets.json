@@ -1,1 +1,55 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ4TmV0c0dyb3VwIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5omA5bGeIHhOZXQg57uE55qE57uE5ZCN77ya5b+F6aG75oyH5ZCR5LiA5Liq5bey5a2Y5Zyo55qEIFhfTkVUX0dST1VQXG5cbuOAkOiBlOWKqOWinuWIoMK35b+F6aG75oiQ57uE5pON5L2c44CRWF9ORVQg5LiN6IO96ISx56a757uE5a2Y5Zyo4oCU4oCUXG4qKuaWsOWiniBYX05FVCDml7blv4Xpobvnoa7kv53lhbbmiYDlsZ7nmoQgWF9ORVRfR1JPVVAg5bey5YaZ5Ye677ybXG7liKDpmaQgWF9ORVRfR1JPVVAg5pe25b+F6aG75oqK57uE5YaF5omA5pyJIFhfTkVUIOS4gOW5tuWIoOmZpCoq77yI6KeBIFhfTkVUX0dST1VQIOeahOivtOaYju+8ieOAgiIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAibmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogInhOZXTlkI3np7AiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgIm5ldExlbmd0aFBoeXNpYyI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIue9kee7nOmVv+W6puinhOWImSAgLS0tIOWvueW6lOWFt+S9k3hOZXTop4TliJnnmoQiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgIm5ldExlbmd0aFRvbGVyYW5jZVBoeXNpY3MiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnvZHnu5zplb/luqblhazlt67op4TliJkgIC0tLSDlr7nlupTlhbfkvZN4TmV06KeE5YiZ55qEIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ0YXJnZXROZXQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLnm67moIfnvZHnu5wiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImxlbmd0aCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogInhOZXQg6Lev5b6E6ZW/5bqm44CCXG5cbuKaoO+4jyAqKuWPo+W+hOS4juWQjOaWh+S7tuWFtuWug+mVv+W6puWtl+auteS4jeWQjCoq77ya5YaZ6K+75Lik6IW/6YO9Kirljp/moLfmkKzov5DjgIHkuI3lgZogw5cxMCAvIMO3MTAqKu+8jFxu5omA5Lul55uY5LiK6L+Z5Liq5YC85pivKirlhoXpg6jljZXkvY0qKu+8iDEg5Y2V5L2NID0gMTAgbWlsID0gMC4wMSBpbmNoID0gMC4yNTQgbW3vvInvvIxcbua2iOi0ueerr+WxleekuuaXtuaJjSBgKiAxMGAg5b2TIG1pbCDnlKgg4oCU4oCUICoq5Yir5oyJ5pys5paH5Lu26buY6K6k55qEIG1pbCDlj6PlvoTor7vlroMqKuOAglxu5L6L77ya55uY5LiKIGAxMDAwYCA9IDEwMDAwIG1pbCA9IDEwIGluY2jjgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgInhOZXQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICJ4TmV055qE6L+e6YCa6Lev5b6EIiwKICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInN0YXJ0IjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIui1t+eCuSIKICAgICAgICB9LAogICAgICAgICJlbmQiOiB7CiAgICAgICAgICAiZGVzY3JpcHRpb24iOiAi57uI54K5IgogICAgICAgIH0sCiAgICAgICAgIm5vZGVzIjogewogICAgICAgICAgImRlc2NyaXB0aW9uIjogIuaJgOacieiBlOmAmuiKgueCuemhuuW6jzznhIrnm5jjgIHov4flrZTjgIHlmajku7Y+IgogICAgICAgIH0KICAgICAgfQogICAgfQogIH0sCiAgInJlcXVpcmVkIjogWwogICAgInhOZXRzR3JvdXAiLAogICAgIm5hbWUiLAogICAgIm5ldExlbmd0aFBoeXNpYyIsCiAgICAibmV0TGVuZ3RoVG9sZXJhbmNlUGh5c2ljcyIsCiAgICAidGFyZ2V0TmV0IiwKICAgICJsZW5ndGgiLAogICAgInhOZXQiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi57uE5YaF55qEIHhOZXRcblxueE5ldO+8iOaXp+WQjSB4U2lnbmFsc++8ieaYr+S4uioq6YC76L6R562J6ZW/KirmnI3liqHnmoTmpoLlv7XvvJrmiorooqvkuLLmjqXlhYPku7bvvIjnlLXpmLsgLyDnlLXlrrnnrYnvvIlcbuWIhuWJsuW8gOeahOiLpeW5suautee9kee7nOW9k+aIkCoq5LiA5p2h6YC76L6R6YCa6LevKirmnaXnnIvlvoXvvIzku47ogIzog73lr7nlroPmlbTkvZPlgZrplb/luqbnuqbmnZ/jgIJcblxu5pys57G75Z6L5o+P6L+wKirkuIDmnaEqKiB4TmV077yM5LiA6KGM5LiA5p2h77yIYHR5cGU6XCJYX05FVFwiYO+8ie+8muWug+eahOi/numAmui3r+W+hO+8iGB4TmV0YO+8jFxu5ZCr6LW354K544CB57uI54K55LiO6YCU57uP55qE5YWo6YOo6IqC54K577yJ44CB6ZW/5bqm6KeE5YiZIGBuZXRMZW5ndGhQaHlzaWNgIC9cbuWFrOW3ruinhOWImSBgbmV0TGVuZ3RoVG9sZXJhbmNlUGh5c2ljc2DvvIzku6Xlj4rnm67moIfnvZHnu5wgYHRhcmdldE5ldGDjgIJcblxu4pqg77iPIOWugyoq5LiN6IO96ISx56a757uE5a2Y5ZyoKirvvJpgeE5ldHNHcm91cGAg5b+F6aG75oyH5ZCR5LiA5Liq5bey5a2Y5Zyo55qEIHhOZXQg57uEXG7vvIjop4EgYFRQY2JYTmV0c0dyb3VwYO+8ie+8jOWinuWIoOimgeaIkOe7hOaTjeS9nOOAglxuXG5pZCDnlLHnvJbovpHlmajnlJ/miJDvvIjpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277yJ77yM5b2i5oCB6KeBIGBURWxlbWVudElkYO+8m1xu5pys57G75Z6L55qEIGB4TmV0c0dyb3VwYCDmiYDlvJXnlKjnmoQgYFhfTkVUX0dST1VQYCDliJnmmK8qKumUruW8jyBpZCoqXG7vvIjnm5jkuIrmmK/mlbDnu4TkuLIgYFtcIlhfTkVUX0dST1VQXCIsIOe7hOWQjV1g77yM6KeBIGBUS2V5ZWRFbGVtZW50SWRg77yJ44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "xNetsGroup": {
+      "description": "所属 xNet 组的组名：必须指向一个已存在的 X_NET_GROUP\n\n【联动增删·必须成组操作】X_NET 不能脱离组存在——\n**新增 X_NET 时必须确保其所属的 X_NET_GROUP 已写出；\n删除 X_NET_GROUP 时必须把组内所有 X_NET 一并删除**（见 X_NET_GROUP 的说明）。",
+      "type": "string"
+    },
+    "name": {
+      "description": "xNet名称",
+      "type": "string"
+    },
+    "netLengthPhysic": {
+      "description": "网络长度规则  --- 对应具体xNet规则的",
+      "type": "string"
+    },
+    "netLengthTolerancePhysics": {
+      "description": "网络长度公差规则  --- 对应具体xNet规则的",
+      "type": "string"
+    },
+    "targetNet": {
+      "description": "目标网络",
+      "type": "string"
+    },
+    "length": {
+      "description": "xNet 路径长度。\n\n⚠️ **口径与同文件其它长度字段不同**：写读两腿都**原样搬运、不做 ×10 / ÷10**，\n所以盘上这个值是**内部单位**（1 单位 = 10 mil = 0.01 inch = 0.254 mm），\n消费端展示时才 `* 10` 当 mil 用 —— **别按本文件默认的 mil 口径读它**。\n例：盘上 `1000` = 10000 mil = 10 inch。",
+      "type": "number"
+    },
+    "xNet": {
+      "description": "xNet的连通路径",
+      "type": "object",
+      "properties": {
+        "start": {
+          "description": "起点"
+        },
+        "end": {
+          "description": "终点"
+        },
+        "nodes": {
+          "description": "所有联通节点顺序<焊盘、过孔、器件>"
+        }
+      }
+    }
+  },
+  "required": [
+    "xNetsGroup",
+    "name",
+    "netLengthPhysic",
+    "netLengthTolerancePhysics",
+    "targetNet",
+    "length",
+    "xNet"
+  ],
+  "description": "组内的 xNet\n\nxNet（旧名 xSignals）是为**逻辑等长**服务的概念：把被串接元件（电阻 / 电容等）\n分割开的若干段网络当成**一条逻辑通路**来看待，从而能对它整体做长度约束。\n\n本类型描述**一条** xNet，一行一条（`type:\"X_NET\"`）：它的连通路径（`xNet`，\n含起点、终点与途经的全部节点）、长度规则 `netLengthPhysic` /\n公差规则 `netLengthTolerancePhysics`，以及目标网络 `targetNet`。\n\n⚠️ 它**不能脱离组存在**：`xNetsGroup` 必须指向一个已存在的 xNet 组\n（见 `TPcbXNetsGroup`），增删要成组操作。\n\nid 由编辑器生成（随机 16 位十六进制），形态见 `TElementId`；\n本类型的 `xNetsGroup` 所引用的 `X_NET_GROUP` 则是**键式 id**\n（盘上是数组串 `[\"X_NET_GROUP\", 组名]`，见 `TKeyedElementId`）。"
+}

@@ -1,1 +1,142 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFPZGJPdGhlckRhdGEgaW50ZXJmYWNlCgpPREIrKyDlr7zlh7rlhbblroPpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYW51ZmFjdHVyZURhdGFPZGJPdGhlckRhdGEKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RyaWxsVGFibGU/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhT2RiT3RoZXJEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpueUn+aIkOmSu+WtlOihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZseWluZ1Byb2JlVGVzdEZpbGU/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhT2RiT3RoZXJEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpueUn+aIkOmjnumSiOa1i+ivleaWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21ldGFsbGl6ZWREcmlsbGVkSG9sZXM/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhT2RiT3RoZXJEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpueUn+aIkOmHkeWxnuWMlumSu+WtlO+8iFBUSO+8ieaWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25vbk1ldGFsbGl6ZWREcmlsbGVkSG9sZXM/XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhT2RiT3RoZXJEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpueUn+aIkOmdnumHkeWxnuWMlumSu+WtlO+8iE5QVEjvvInmlofku7YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZHJpbGx0YWJsZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFPZGJPdGhlckRhdGEuZHJpbGxUYWJsZSBwcm9wZXJ0eQoK5piv5ZCm55Sf5oiQ6ZK75a2U6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJpbGxUYWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIGZseWluZ3Byb2JldGVzdGZpbGUKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhT2RiT3RoZXJEYXRhLmZseWluZ1Byb2JlVGVzdEZpbGUgcHJvcGVydHkKCuaYr+WQpueUn+aIkOmjnumSiOa1i+ivleaWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZseWluZ1Byb2JlVGVzdEZpbGU/OiBib29sZWFuOwpgYGAKCiMjIyBtZXRhbGxpemVkZHJpbGxlZGhvbGVzCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YU9kYk90aGVyRGF0YS5tZXRhbGxpemVkRHJpbGxlZEhvbGVzIHByb3BlcnR5CgrmmK/lkKbnlJ/miJDph5HlsZ7ljJbpkrvlrZTvvIhQVEjvvInmlofku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZXRhbGxpemVkRHJpbGxlZEhvbGVzPzogYm9vbGVhbjsKYGBgCgojIyMgbm9ubWV0YWxsaXplZGRyaWxsZWRob2xlcwoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFPZGJPdGhlckRhdGEubm9uTWV0YWxsaXplZERyaWxsZWRIb2xlcyBwcm9wZXJ0eQoK5piv5ZCm55Sf5oiQ6Z2e6YeR5bGe5YyW6ZK75a2U77yITlBUSO+8ieaWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5vbk1ldGFsbGl6ZWREcmlsbGVkSG9sZXM/OiBib29sZWFuOwpgYGAK
+# IPCB\_ManufactureDataOdbOtherData interface
+
+ODB++ 导出其它选项
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataOdbOtherData
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[drillTable?](./IPCB_ManufactureDataOdbOtherData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否生成钻孔表
+
+</td></tr>
+<tr><td>
+
+[flyingProbeTestFile?](./IPCB_ManufactureDataOdbOtherData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否生成飞针测试文件
+
+</td></tr>
+<tr><td>
+
+[metallizedDrilledHoles?](./IPCB_ManufactureDataOdbOtherData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否生成金属化钻孔（PTH）文件
+
+</td></tr>
+<tr><td>
+
+[nonMetallizedDrilledHoles?](./IPCB_ManufactureDataOdbOtherData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否生成非金属化钻孔（NPTH）文件
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### drilltable
+
+# IPCB\_ManufactureDataOdbOtherData.drillTable property
+
+是否生成钻孔表
+
+## Signature
+
+```typescript
+drillTable?: boolean;
+```
+
+### flyingprobetestfile
+
+# IPCB\_ManufactureDataOdbOtherData.flyingProbeTestFile property
+
+是否生成飞针测试文件
+
+## Signature
+
+```typescript
+flyingProbeTestFile?: boolean;
+```
+
+### metallizeddrilledholes
+
+# IPCB\_ManufactureDataOdbOtherData.metallizedDrilledHoles property
+
+是否生成金属化钻孔（PTH）文件
+
+## Signature
+
+```typescript
+metallizedDrilledHoles?: boolean;
+```
+
+### nonmetallizeddrilledholes
+
+# IPCB\_ManufactureDataOdbOtherData.nonMetallizedDrilledHoles property
+
+是否生成非金属化钻孔（NPTH）文件
+
+## Signature
+
+```typescript
+nonMetallizedDrilledHoles?: boolean;
+```

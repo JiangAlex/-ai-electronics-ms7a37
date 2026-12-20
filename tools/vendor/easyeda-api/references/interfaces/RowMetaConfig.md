@@ -1,1 +1,142 @@
-IyBSb3dNZXRhQ29uZmlnIGludGVyZmFjZQoK6KGM5YWD5pWw5o2u6YWN572u77yM54us56uL5LqO5Lia5Yqh5pWw5o2u77yI5oyC5ZyoIHJvdy5yb3dNZXRhIOS4iu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBSb3dNZXRhQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltiZ0NvbG9yP10oLi9Sb3dNZXRhQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6KGM6IOM5pmv6ImyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzYWJsZWRDaGVja2JveD9dKC4vUm93TWV0YUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDor6XooYzli77pgInmoYbnpoHnlKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXNhYmxlZFJvdz9dKC4vUm93TWV0YUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDor6XooYznpoHnlKjvvIjkuI3lj6/ngrnlh7vpgInkuK3vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltub0NoZWNrYm94P10oLi9Sb3dNZXRhQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOivpeihjOS4jeaYvuekuuWLvumAieahhgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBiZ2NvbG9yCgojIFJvd01ldGFDb25maWcuYmdDb2xvciBwcm9wZXJ0eQoK6KGM6IOM5pmv6ImyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYmdDb2xvcj86IHN0cmluZzsKYGBgCgojIyMgZGlzYWJsZWRjaGVja2JveAoKIyBSb3dNZXRhQ29uZmlnLmRpc2FibGVkQ2hlY2tib3ggcHJvcGVydHkKCuivpeihjOWLvumAieahhuemgeeUqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpc2FibGVkQ2hlY2tib3g/OiBib29sZWFuOwpgYGAKCiMjIyBkaXNhYmxlZHJvdwoKIyBSb3dNZXRhQ29uZmlnLmRpc2FibGVkUm93IHByb3BlcnR5Cgror6XooYznpoHnlKjvvIjkuI3lj6/ngrnlh7vpgInkuK3vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXNhYmxlZFJvdz86IGJvb2xlYW47CmBgYAoKIyMjIG5vY2hlY2tib3gKCiMgUm93TWV0YUNvbmZpZy5ub0NoZWNrYm94IHByb3BlcnR5Cgror6XooYzkuI3mmL7npLrli77pgInmoYYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApub0NoZWNrYm94PzogYm9vbGVhbjsKYGBgCg==
+# RowMetaConfig interface
+
+行元数据配置，独立于业务数据（挂在 row.rowMeta 上）
+
+## Signature
+
+```typescript
+interface RowMetaConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bgColor?](./RowMetaConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 行背景色
+
+</td></tr>
+<tr><td>
+
+[disabledCheckbox?](./RowMetaConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 该行勾选框禁用
+
+</td></tr>
+<tr><td>
+
+[disabledRow?](./RowMetaConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 该行禁用（不可点击选中）
+
+</td></tr>
+<tr><td>
+
+[noCheckbox?](./RowMetaConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 该行不显示勾选框
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bgcolor
+
+# RowMetaConfig.bgColor property
+
+行背景色
+
+## Signature
+
+```typescript
+bgColor?: string;
+```
+
+### disabledcheckbox
+
+# RowMetaConfig.disabledCheckbox property
+
+该行勾选框禁用
+
+## Signature
+
+```typescript
+disabledCheckbox?: boolean;
+```
+
+### disabledrow
+
+# RowMetaConfig.disabledRow property
+
+该行禁用（不可点击选中）
+
+## Signature
+
+```typescript
+disabledRow?: boolean;
+```
+
+### nocheckbox
+
+# RowMetaConfig.noCheckbox property
+
+该行不显示勾选框
+
+## Signature
+
+```typescript
+noCheckbox?: boolean;
+```

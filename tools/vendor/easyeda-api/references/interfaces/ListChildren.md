@@ -1,1 +1,223 @@
-IyBMaXN0Q2hpbGRyZW4gaW50ZXJmYWNlCgrliJfooajpobnvvJrmlK/mjIHlpJrnuqfltYzlpZfliIbnu4QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgTGlzdENoaWxkcmVuCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGlsZHJlbj9dKC4vTGlzdENoaWxkcmVuLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltMaXN0Q2hpbGRyZW5dKC4vTGlzdENoaWxkcmVuLm1kKTwhLS0gLS0+XFtcXQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hpbGQgbGlzdCBpdGVtcywgdXNlZCBmb3IgbXVsdGktbGV2ZWwgbmVzdGluZwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NsZWFyQnRuP10oLi9MaXN0Q2hpbGRyZW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBTaG93IGNsZWFyIGJ1dHRvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ljb25zP10oLi9MaXN0Q2hpbGRyZW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0ljb25Qcm9wc10oLi9JY29uUHJvcHMubWQpPCEtLSAtLT5cW1xdCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaXN0IG9mIGxpc3QgaXRlbSBpY29ucwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lkP10oLi9MaXN0Q2hpbGRyZW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBVbmlxdWUgSUQgb2YgdGhlIGxpc3QgaXRlbQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlbGVjdGVkP10oLi9MaXN0Q2hpbGRyZW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciBTZWxlY3QKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aXRsZV0oLi9MaXN0Q2hpbGRyZW4ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCkxpc3QgaXRlbSB0aXRsZSAocmVxdWlyZWQpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsdWU/XSguL0xpc3RDaGlsZHJlbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEFzc29jaWF0ZWQgdmFsdWUgb2YgdGhlIGxpc3QgaXRlbQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjaGlsZHJlbgoKIyBMaXN0Q2hpbGRyZW4uY2hpbGRyZW4gcHJvcGVydHkKCkNoaWxkIGxpc3QgaXRlbXMsIHVzZWQgZm9yIG11bHRpLWxldmVsIG5lc3RpbmcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjaGlsZHJlbj86IExpc3RDaGlsZHJlbltdOwpgYGAKCiMjIyBjbGVhcmJ0bgoKIyBMaXN0Q2hpbGRyZW4uY2xlYXJCdG4gcHJvcGVydHkKCldoZXRoZXIgU2hvdyBjbGVhciBidXR0b24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGVhckJ0bj86IGJvb2xlYW47CmBgYAoKIyMjIGljb25zCgojIExpc3RDaGlsZHJlbi5pY29ucyBwcm9wZXJ0eQoKTGlzdCBvZiBsaXN0IGl0ZW0gaWNvbnMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppY29ucz86IEljb25Qcm9wc1tdOwpgYGAKCiMjIyBpZAoKIyBMaXN0Q2hpbGRyZW4uaWQgcHJvcGVydHkKClVuaXF1ZSBJRCBvZiB0aGUgbGlzdCBpdGVtCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ/OiBzdHJpbmc7CmBgYAoKIyMjIHNlbGVjdGVkCgojIExpc3RDaGlsZHJlbi5zZWxlY3RlZCBwcm9wZXJ0eQoKV2hldGhlciBTZWxlY3QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWxlY3RlZD86IGJvb2xlYW47CmBgYAoKIyMjIHRpdGxlCgojIExpc3RDaGlsZHJlbi50aXRsZSBwcm9wZXJ0eQoKTGlzdCBpdGVtIHRpdGxlIChyZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAKCiMjIyB2YWx1ZQoKIyBMaXN0Q2hpbGRyZW4udmFsdWUgcHJvcGVydHkKCkFzc29jaWF0ZWQgdmFsdWUgb2YgdGhlIGxpc3QgaXRlbQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZhbHVlPzogc3RyaW5nOwpgYGAK
+# ListChildren interface
+
+列表项：支持多级嵌套分组
+
+## Signature
+
+```typescript
+interface ListChildren
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+[ListChildren](./ListChildren.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ Child list items, used for multi-level nesting
+
+</td></tr>
+<tr><td>
+
+[clearBtn?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Show clear button
+
+</td></tr>
+<tr><td>
+
+[icons?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+[IconProps](./IconProps.md)<!-- -->\[\]
+
+</td><td>
+
+_(Optional)_ List of list item icons
+
+</td></tr>
+<tr><td>
+
+[id?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Unique ID of the list item
+
+</td></tr>
+<tr><td>
+
+[selected?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether Select
+
+</td></tr>
+<tr><td>
+
+[title](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+List item title (required)
+
+</td></tr>
+<tr><td>
+
+[value?](./ListChildren.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Associated value of the list item
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# ListChildren.children property
+
+Child list items, used for multi-level nesting
+
+## Signature
+
+```typescript
+children?: ListChildren[];
+```
+
+### clearbtn
+
+# ListChildren.clearBtn property
+
+Whether Show clear button
+
+## Signature
+
+```typescript
+clearBtn?: boolean;
+```
+
+### icons
+
+# ListChildren.icons property
+
+List of list item icons
+
+## Signature
+
+```typescript
+icons?: IconProps[];
+```
+
+### id
+
+# ListChildren.id property
+
+Unique ID of the list item
+
+## Signature
+
+```typescript
+id?: string;
+```
+
+### selected
+
+# ListChildren.selected property
+
+Whether Select
+
+## Signature
+
+```typescript
+selected?: boolean;
+```
+
+### title
+
+# ListChildren.title property
+
+List item title (required)
+
+## Signature
+
+```typescript
+title: string;
+```
+
+### value
+
+# ListChildren.value property
+
+Associated value of the list item
+
+## Signature
+
+```typescript
+value?: string;
+```

@@ -1,1 +1,48 @@
-IyBUTVNpbXVsYXRpb24KCj4g6L+U5ZueIFtTSU1VTEFUSU9OIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT04ubWQpCgojIyDlrprkuYkKCuS7v+ecn+mhtSBNRVRBIOexu+WeiwoK5Lu/55yf6aG15paH5qGj77yIYFNJTVVMQVRJT05g77yJ55qEIE1FVEEg6KGM77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6Ik1FVEEiYO+8ie+8muaWh+aho+WQjeOAgeadpea6kOOAgeaOkuW6j++8jArlpJbliqAgYGRvY1R5cGVg77yITkdTUElDRSAvIFNJTVVMSURFIOeahOS7v+ecn+WZqOexu+Wei++8ieS4jiBgc2ltU2NoZW1hdGljYO+8iCoq5omA5bGe5Lu/55yf5Y6f55CG5Zu+KirvvInjgIIK5a6D5o+P6L+w55qE5piv5oyC5Zyo6YKj5Lu95Lu/55yf5Y6f55CG5Zu+5LiL55qE5LiA5Liq5YW35L2T5YiG5p6Q5Zu+6aG144CCCgrimqDvuI8g5pys57G75Z6L55qEIGB6SW5kZXhgIOaYryoq5Y6f5qC36YCP5LygKirvvIzkuI3lg4/lhbblroPmlofmoaPpgqPmoLfmioogMCAvIOe8uuecgeaUueWGmeaIkCBgbnVsbGDjgIIKCuS7v+ecn+mhteaWh+aho+eahCBNRVRBIOihjCBpZCDmmK8qKuWbuuWumuWNleS+i+WQjSoqIGBNRVRBYO+8iOWxnioq5Zu65a6a5Y2V5L6LIGlkKirvvIzop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8ieOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGRvY1R5cGUgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDmlofmoaPnsbvlnovvvIjlj5blgLzmnaXoh6ogYGxjLWVkaXRvci1jb21tb25gIOeahCBgRE9DVFlQRWDvvIkg5Lu/55yf6aG15Y+v55So5a2Q6ZuG77yaIC0gYDhgIE5HU1BJQ0Ug5Lu/55yfIE5HU1BJQ0Ug5Zu+6aG1IC0gYDlgIFNJTVVMSURFIOS7v+ecnyBTSU1VTElERSDlm77pobUg4pqg77iPIOS7v+ecn+mhteS4juespuWPt++8iGBUTVN5bWJvbC5kb2NUeXBlYO+8iSoq5ZCE6Ieq5Y+v55So55qE5a2Q6ZuG5LiN5ZCMKirvvIzkuI3opoHkupLnm7jlpZfnlKjjgIIgfAp8IHNpbVNjaGVtYXRpYyB8IFtURG9jVXVpZF0oLi4vUkVGRVJFTkNFL3QtZG9jLXV1aWQubWQpIHwg4pyTIHwgLSB8IOaJgOWxnuS7v+ecn+WOn+eQhuWbviB8CnwgdGl0bGUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDmlofmoaPlkI3np7AgfAp8IHNvdXJjZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOadpea6kO+8mmA85p2l5rqQ5p2h55uuIHV1aWQ+XHw85p2l5rqQ5bel56iLIHV1aWQ+YCDkuKTmrrXlvI/vvIjlt6XnqIvlupPni6zmnInvvIkg56ysIDIg5q615pivKirmnaXmupDlt6XnqIvnmoQgdXVpZCoq77yI5LiN5piv5bqT5YaF6Lev5b6E77yJ77yMKirlt6XnqIvlhoXoh6rlu7rmnaHnm67kuLrnqbrkuLIqKuOAgiDor7vlj5bnq6/mi7/lroPljrvlk6rmn6XvvJrmjIkgYFx8YCDliIflvIDmiJAgYFvmnaHnm64gdXVpZCwg5bqT5qCH6K+GXWDvvIzlho3nlKjnrKwgMiDmrrXlvZMgKipgcGF0aGDvvIjlupPmoIfor4bvvIkqKiDljrvpgqPkuKrlupPph4zmjInnrKwgMSDmrrXlj5bmnaHnm67jgIIgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCDinJMgfCAtIHwg5o6S5bqP5aSn5bCP77yaKirlj6/ku6XmmK8gYG51bGxgKirvvIhgbnVsbGAg6KGo56S644CM5pyq6K6+572u44CN77yM5piv5q2j5bi45Y+W5YC86ICM6Z2e57y65a2X5q6177yJIOKaoO+4jyAqKuWGmeS+p+W3ruW8gioq77ya5Y6f55CG5Zu+IC8g5Lu/55yf5Y6f55CG5Zu+IC8gUENCIC8g6Z2i5p2/5YaZ55uY5pe25a+5IDAg5oiW57y655yB5LiA5b6L5YaZIGBudWxsYCDvvIhgekluZGV4OiBkYXRhLnpJbmRleCBcfFx8IG51bGxg77yJ77yb5Y+q5pyJ5Y6f55CG5Zu+6aG15LiO5Lu/55yf6aG15piv5Y6f5qC36YCP5Lyg44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90bS1zaW11bGF0aW9uLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZG9jVHlwZWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzaW1TY2hlbWF0aWNgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGl0bGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc291cmNlYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHpJbmRleGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9TSU1VTEFUSU9OL3RtLXNpbXVsYXRpb24ubWQpCgo=
+# TMSimulation
+
+> 返回 [SIMULATION 图元索引](../../documents/SIMULATION.md)
+
+## 定义
+
+仿真页 META 类型
+
+仿真页文档（`SIMULATION`）的 META 行，一行一条（`type:"META"`）：文档名、来源、排序，
+外加 `docType`（NGSPICE / SIMULIDE 的仿真器类型）与 `simSchematic`（**所属仿真原理图**）。
+它描述的是挂在那份仿真原理图下的一个具体分析图页。
+
+⚠️ 本类型的 `zIndex` 是**原样透传**，不像其它文档那样把 0 / 缺省改写成 `null`。
+
+仿真页文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| docType | `number` | ✓ | - | 文档类型（取值来自 `lc-editor-common` 的 `DOCTYPE`） 仿真页可用子集： - `8` NGSPICE 仿真 NGSPICE 图页 - `9` SIMULIDE 仿真 SIMULIDE 图页 ⚠️ 仿真页与符号（`TMSymbol.docType`）**各自可用的子集不同**，不要互相套用。 |
+| simSchematic | [TDocUuid](../REFERENCE/t-doc-uuid.md) | ✓ | - | 所属仿真原理图 |
+| title | `string` | ✓ | - | 文档名称 |
+| source | `string` | ✓ | - | 来源：`<来源条目 uuid>\|<来源工程 uuid>` 两段式（工程库独有） 第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。 读取端拿它去哪查：按 `\|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）** 去那个库里按第 1 段取条目。 |
+| zIndex | `number \| null` | ✓ | - | 排序大小：**可以是 `null`**（`null` 表示「未设置」，是正常取值而非缺字段） ⚠️ **写侧差异**：原理图 / 仿真原理图 / PCB / 面板写盘时对 0 或缺省一律写 `null` （`zIndex: data.zIndex \|\| null`）；只有原理图页与仿真页是原样透传。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-simulation.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `docType`: 必需字段 |
+| required | ERROR | `simSchematic`: 必需字段 |
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `source`: 必需字段 |
+| required | ERROR | `zIndex`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SIMULATION/tm-simulation.md)
+

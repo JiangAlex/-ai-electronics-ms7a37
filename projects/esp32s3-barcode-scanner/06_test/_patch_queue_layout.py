@@ -1,1 +1,175 @@
-IiIiVHdvIGZpeGVzIHRoZSBvd25lciByZXBvcnRlZCBvbiAyMDI2LTEyLTIwLgoKMS4gVGhlIHF1ZXVlIHNlY3Rpb24gYmVjYW1lIGZhciB0b28gbG9uZy4KCiAgIFJvb3QgY2F1c2UgKGEgQ1NTIGdyaWQgcGxhY2VtZW50IGJ1Zywgbm90IGEgY29udGVudCBwcm9ibGVtKToKICAgYC5nYXRlYCBpcyBgZ3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjQ4cHggMWZyIGF1dG9gIGFuZCB0aGUgaW5saW5lIGFwcHJvdmFsCiAgIGJsb2NrIHdhcyBhcHBlbmRlZCBhcyB0aGUgRk9VUlRIIGNoaWxkIG9mIHRoYXQgZ3JpZC4gR3JpZCBhdXRvLXBsYWNlbWVudAogICBwdXQgaXQgaW4gcm93IDIsIGNvbHVtbiAxIC0gdGhlIDQ4cHggY29sdW1uIG1lYW50IGZvciB0aGUgYmF0b24gbnVtYmVyLgogICBUaGUgd2hvbGUgcGVuZGluZy1hcHByb3ZhbCBjb21tYW5kIHdhcyB0aGVyZWZvcmUgc3F1ZWV6ZWQgaW50byA0OHB4IGFuZAogICBvdmVyZmxvd2VkIHNpZGV3YXlzLCB3aGljaCBpcyB3aGF0IG1hZGUgdGhlIHBhZ2UgcmVhZCBhcyAidG9vIGxvbmciIGFuZAogICBob3Jpem9udGFsIGluc3RlYWQgb2YgdmVydGljYWwuCgogICBGaXg6IGAuYXBwcm92YWwtaW5saW5lYCBzcGFucyB0aGUgZnVsbCBncmlkIHdpZHRoIChgZ3JpZC1jb2x1bW46MS8tMWApLAogICBhbmQgdGhlIGFwcHJvdmFsIGJsb2NrIGdldHMgYSBwcm9wZXIgdmVydGljYWwgc3RhY2s6IHRoZSBjb21tYW5kIHNpdHMgaW4KICAgYSBzY3JvbGxhYmxlLCB3cmFwcGluZyBjb2RlIGJveCB3aXRoIGEgY2FwcGVkIGhlaWdodCwgdGhlIGRlc2NyaXB0aW9uCiAgIGJlbG93IGl0LCBhbmQgdGhlIGFjdGlvbiBidXR0b25zIG9uIHRoZWlyIG93biByb3cuCgoyLiAi5ZWf5YuV5L2H5YiXIiBsaXN0ZWQgcmVxdWVzdHMgdGhhdCBoYWQgYWxyZWFkeSBmaW5pc2hlZC4KCiAgIGBkZXNjcmliZV9yZXF1ZXN0cygpYCBhbHJlYWR5IHJldHVybnMgdGhlIHF1ZXVlIHN0YXRlLCBidXQgdGhlIFdlYiBHVUkKICAgcmVuZGVyZWQgYSAi5ZWf5YuVIiBidXR0b24gZm9yIGV2ZXJ5IHJlcXVlc3QsIGluY2x1ZGluZyBvbmUgd2hvc2Ugc3RhdGUgaXMKICAgYGRvbmVgLiBSZS1ydW5uaW5nIGEgZmluaXNoZWQgcmVxdWVzdCBkb2VzIG5vdGhpbmcgdXNlZnVsOiByZWxheV9xdWV1ZQogICBza2lwcyB0aGUgYmF0b25zIHRoYXQgYXJlIGFscmVhZHkgZG9uZS4KCiAgIEZpeDogYGRlc2NyaWJlX3JlcXVlc3RzKClgIG5vdyBhbHNvIHJlcG9ydHMgYGRvbmVgLCBhbmQgdGhlIFdlYiBHVUkKICAgc3BsaXRzIHRoZSBsaXN0IGludG8gIuWPr+WVn+WLlSIgYW5kICLlt7LlrozmiJAiICh0aGUgZmluaXNoZWQgb25lcyBzaG93IG5vCiAgIGJ1dHRvbiBhdCBhbGwpLiBUaGUgQ0xJIGxpc3Rpbmcgc2F5cyB0aGUgc2FtZSB0aGluZy4KCiAgIEEgZHJ5LXJ1biBzdGF0ZSBpcyBOT1QgdHJlYXRlZCBhcyBkb25lOiBpdCBuZXZlciBkaWQgdGhlIHdvcmssIHNvIGl0CiAgIHN0YXlzIHJ1bm5hYmxlLgoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpXRUIgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC93ZWJfZ3VpX21zN2EzNy5weSIpCkNPUkUgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC9xdWV1ZV9jb3JlLnB5IikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHF1ZXVlX2NvcmUucHkKY29yZSA9IENPUkUucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgpPTERfU1RBVEUgPSAiIiIgICAgc3RhdGUgPSAiIgogICAgc2YgPSBTVEFURV9ESVIgLyBmIntyaWR9LnN0YXRlLmpzb24iCiAgICBpZiBzZi5leGlzdHMoKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHN0ID0ganNvbi5sb2FkcyhzZi5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgICAgIHN0YXR1cyA9IHN0cihzdC5nZXQoInN0YXR1cyIpIG9yICIiKQogICAgICAgICAgICBpZiBzdC5nZXQoImRyeV9ydW4iKToKICAgICAgICAgICAgICAgICMgYSBkcnktcnVuIG9ubHkgZXhlcmNpc2VzIHRoZSBmbG93OyBpdCBuZXZlciBkaWQgdGhlIHdvcmsKICAgICAgICAgICAgICAgIHN0YXRlID0gZiJkcnktcnVuIOWujOaIkO+8iOacquecn+ato+Wft+ihjO+8jHN0YXR1cz17c3RhdHVzfe+8iSIKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHN0YXRlID0gc3RhdHVzCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgc3RhdGUgPSAiIgoiIiIKCk5FV19TVEFURSA9ICIiIiAgICBzdGF0ZSA9ICIiCiAgICBkb25lID0gRmFsc2UKICAgIHNmID0gU1RBVEVfRElSIC8gZiJ7cmlkfS5zdGF0ZS5qc29uIgogICAgaWYgc2YuZXhpc3RzKCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBzdCA9IGpzb24ubG9hZHMoc2YucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgICAgICBzdGF0dXMgPSBzdHIoc3QuZ2V0KCJzdGF0dXMiKSBvciAiIikKICAgICAgICAgICAgaWYgc3QuZ2V0KCJkcnlfcnVuIik6CiAgICAgICAgICAgICAgICAjIGEgZHJ5LXJ1biBvbmx5IGV4ZXJjaXNlcyB0aGUgZmxvdzsgaXQgbmV2ZXIgZGlkIHRoZSB3b3JrCiAgICAgICAgICAgICAgICBzdGF0ZSA9IGYiZHJ5LXJ1biDlrozmiJDvvIjmnKrnnJ/mraPln7fooYzvvIxzdGF0dXM9e3N0YXR1c33vvIkiCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzdGF0ZSA9IHN0YXR1cwogICAgICAgICAgICAgICAgZG9uZSA9IHN0YXR1cyA9PSAiZG9uZSIKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBzdGF0ZSA9ICIiCiIiIgoKYXNzZXJ0IGNvcmUuY291bnQoT0xEX1NUQVRFKSA9PSAxLCBmInN0YXRlIGFuY2hvciBjb3VudD17Y29yZS5jb3VudChPTERfU1RBVEUpfSIKY29yZSA9IGNvcmUucmVwbGFjZShPTERfU1RBVEUsIE5FV19TVEFURSkKcHJpbnQoIm9rOiBjb3JlIHN0YXRlICsgZG9uZSBmbGFnIikKCk9MRF9SRVQgPSAiIiIgICAgICAgICJuZWVkcyI6IG5lZWRzLAogICAgICAgICJzdGF0ZSI6IHN0YXRlLAogICAgfSIiIgpORVdfUkVUID0gIiIiICAgICAgICAibmVlZHMiOiBuZWVkcywKICAgICAgICAic3RhdGUiOiBzdGF0ZSwKICAgICAgICAiZG9uZSI6IGRvbmUsCiAgICB9IiIiCmFzc2VydCBjb3JlLmNvdW50KE9MRF9SRVQpID09IDEsIGYicmV0dXJuIGFuY2hvciBjb3VudD17Y29yZS5jb3VudChPTERfUkVUKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xEX1JFVCwgTkVXX1JFVCkKcHJpbnQoIm9rOiBjb3JlIHJldHVybiBmaWVsZCIpCgpPTERfVFhUID0gIiIiICAgICAgICBpZiBkWyJzdGF0ZSJdOgogICAgICAgICAgICBkZXRhaWwuYXBwZW5kKGYi55uu5YmN54uA5oWL77yae2RbJ3N0YXRlJ119IikiIiIKTkVXX1RYVCA9ICIiIiAgICAgICAgaWYgZFsic3RhdGUiXToKICAgICAgICAgICAgZGV0YWlsLmFwcGVuZChmIuebruWJjeeLgOaFi++8mntkWydzdGF0ZSddfSIpCiAgICAgICAgaWYgZC5nZXQoImRvbmUiKToKICAgICAgICAgICAgZGV0YWlsLmFwcGVuZCgi5bey5a6M5oiQ77yM5LiN5b+F5YaN5ZWf5YuVIikiIiIKYXNzZXJ0IGNvcmUuY291bnQoT0xEX1RYVCkgPT0gMSwgZiJ0ZXh0IGFuY2hvciBjb3VudD17Y29yZS5jb3VudChPTERfVFhUKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xEX1RYVCwgTkVXX1RYVCkKcHJpbnQoIm9rOiBjb3JlIGNsaSB0ZXh0IikKCmNvbXBpbGUoY29yZSwgc3RyKENPUkUpLCAiZXhlYyIpCkNPUkUud3JpdGVfdGV4dChjb3JlLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgiY29yZSB3cml0dGVuIiwgbGVuKGNvcmUpKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gd2ViX2d1aV9tczdhMzcucHkKd2ViID0gV0VCLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQoKT0xEX0NTUyA9ICIiIi5lbXB0eXtwYWRkaW5nOjEwcHggMTJweDtjb2xvcjp2YXIoLS1tdXRlZCl9Ci8qIC0tLS0gaW5kdXN0cmlhbCBwYW5lbCArIExFRCBpbmRpY2F0b3JzIC0tLS0gKi8iIiIKCk5FV19DU1MgPSAiIiIuZW1wdHl7cGFkZGluZzoxMHB4IDEycHg7Y29sb3I6dmFyKC0tbXV0ZWQpfQovKiAtLS0tIHBlbmRpbmcgYXBwcm92YWxzOiBhIHZlcnRpY2FsIHN0YWNrLCBuZXZlciBhIHdpZGUgaG9yaXpvbnRhbCBiYW5kIC0tLS0gKi8KLmFwcHJvdmFsLWlubGluZXtncmlkLWNvbHVtbjoxLy0xO21hcmdpbi10b3A6OHB4O2JvcmRlci1sZWZ0OjNweCBzb2xpZCB2YXIoLS13YXJuKTsKcGFkZGluZzo4cHggMTBweDtiYWNrZ3JvdW5kOnZhcigtLXdhcm4tYmcpO2JvcmRlci1yYWRpdXM6MCA2cHggNnB4IDB9Ci5hcHByb3ZhbC1pdGVtKy5hcHByb3ZhbC1pdGVte21hcmdpbi10b3A6MTBweDtwYWRkaW5nLXRvcDoxMHB4O2JvcmRlci10b3A6MXB4IHNvbGlkIHJnYmEoMCwwLDAsLjEpfQouYXBwcm92YWwtaXRlbSBkZXRhaWxze21hcmdpbjowfQouYXBwcm92YWwtaXRlbSBzdW1tYXJ5e2N1cnNvcjpwb2ludGVyO2ZvbnQtd2VpZ2h0OjYwMDtjb2xvcjp2YXIoLS13YXJuKX0KLyogdGhlIGNvbW1hbmQgaXMgdGhlIHRhbGwgcGFydDogd3JhcCBpdCwgY2FwIHRoZSBoZWlnaHQsIGxldCBpdCBzY3JvbGwgKi8KLmFwcHJvdmFsLWl0ZW0gcHJle21hcmdpbjo2cHggMCAwO3BhZGRpbmc6OHB4IDEwcHg7Ym9yZGVyLXJhZGl1czo2cHg7CmJhY2tncm91bmQ6dmFyKC0tc3VyZmFjZSk7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTsKZm9udC1mYW1pbHk6dWktbW9ub3NwYWNlLCJTRiBNb25vIixNZW5sbyxDb25zb2xhcyxtb25vc3BhY2U7CmZvbnQtc2l6ZTp2YXIoLS10LXhzKTtsaW5lLWhlaWdodDoxLjU1O3doaXRlLXNwYWNlOnByZS13cmFwO3dvcmQtYnJlYWs6YnJlYWstd29yZDsKb3ZlcmZsb3ctd3JhcDphbnl3aGVyZTttYXgtaGVpZ2h0OjE4MHB4O292ZXJmbG93OmF1dG99Ci5hcHByb3ZhbC1pdGVtIC5zbWFsbHttYXJnaW4tdG9wOjZweH0KLmFwcHJvdmFsLWl0ZW0gLmFjdHtkaXNwbGF5OmZsZXg7Z2FwOjhweDthbGlnbi1pdGVtczpjZW50ZXI7ZmxleC13cmFwOndyYXA7bWFyZ2luLXRvcDo4cHh9Ci5hcHByb3ZhbC1pdGVtIC5hY3QgYnV0dG9ue21hcmdpbi1yaWdodDowfQovKiAtLS0tIGluZHVzdHJpYWwgcGFuZWwgKyBMRUQgaW5kaWNhdG9ycyAtLS0tICovIiIiCgphc3NlcnQgd2ViLmNvdW50KE9MRF9DU1MpID09IDEsIGYiY3NzIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9DU1MpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0NTUywgTkVXX0NTUykKcHJpbnQoIm9rOiB3ZWIgY3NzIikKCiMgYm90aCBhcHByb3ZhbCBidWlsZGVycyB3cmFwIHRoZWlyIGJ1dHRvbnMgaW4gdGhlIHNhbWUgZGl2OyByZXBsYWNlX2FsbApPTERfRElWID0gJzxkaXYgc3R5bGU9Im1hcmdpbi10b3A6OHB4Ij48YnV0dG9uIGNsYXNzPSJidG4tb2siIGRhdGEtZmlsZT0nCk5FV19ESVYgPSAnPGRpdiBjbGFzcz0iYWN0Ij48YnV0dG9uIGNsYXNzPSJidG4tb2siIGRhdGEtZmlsZT0nCm4gPSB3ZWIuY291bnQoT0xEX0RJVikKYXNzZXJ0IG4gPT0gMiwgZiJhcHByb3ZhbCBidXR0b24gZGl2IGNvdW50PXtufSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0RJViwgTkVXX0RJVikKcHJpbnQoZiJvazogd2ViIGFwcHJvdmFsIGJ1dHRvbnMgeHtufSIpCgpPTERfUkVRID0gIiIiZnVuY3Rpb24gcmVxdWVzdHMoKXsKICBjb25zdCBlbD1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVxdWVzdHMiKTsKICBpZighUkVRUy5sZW5ndGgpe2VsLmlubmVySFRNTD0nPGRpdiBjbGFzcz0ibGlzdCI+PGRpdiBjbGFzcz0iZW1wdHkiPuaykuacieWPr+WVn+WLleeahCByZXF1ZXN0PC9kaXY+PC9kaXY+JztyZXR1cm59CiAgZWwuaW5uZXJIVE1MPWA8ZGl2IGNsYXNzPSJsaXN0Ij48ZGl2IGNsYXNzPSJpdGVtIj48Yj5QTSDlr6vlpb3nmoQgcmVxdWVzdDwvYj7jgIA8c3BhbiBjbGFzcz0ic21hbGwiPuWVn+WLle+8neiuk+ipsiBwcm9maWxlIOecn+eahOmWi+W3pTwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ic21hbGwiIGlkPSJydW4tbXNnIj4ke2VzYyhSVU5NU0cpfTwvc3Bhbj48L2Rpdj5gKwogIFJFUVMubWFwKHI9PmA8ZGl2IGNsYXNzPSJpdGVtIj48Yj4ke2VzYyhyLmlkKX08L2I+CiAgIDxkaXYgY2xhc3M9InNtYWxsIj4ke2VzYyhyLnN1bW1hcnl8fCIiKX08L2Rpdj4KICAgPGRpdiBjbGFzcz0ic21hbGwiPuajkuasoe+8miR7ZXNjKChyLmJhdG9uc3x8W10pLm1hcChiPT5iWzBdKyIoIitiWzFdKyIpIikuam9pbigi44CBIikpfSR7ci5zdGF0ZT8i44CA772c44CA55uu5YmN54uA5oWL77yaIitlc2Moci5zdGF0ZSk6IiJ9PC9kaXY+CiAgIDxidXR0b24gY2xhc3M9ImJ0bi1vayIgb25jbGljaz0ic3RhcnRRdWV1ZSgnJHtlc2Moci5pZCl9Jyx0aGlzKSI+5ZWf5YuVPC9idXR0b24+PC9kaXY+YCkuam9pbigiIikrJzwvZGl2Pic7Cn0iIiIKCk5FV19SRVEgPSAiIiJmdW5jdGlvbiByZXF1ZXN0cygpewogIGNvbnN0IGVsPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJyZXF1ZXN0cyIpOwogIGlmKCFSRVFTLmxlbmd0aCl7ZWwuaW5uZXJIVE1MPSc8ZGl2IGNsYXNzPSJsaXN0Ij48ZGl2IGNsYXNzPSJlbXB0eSI+5rKS5pyJ5Y+v5ZWf5YuV55qEIHJlcXVlc3Q8L2Rpdj48L2Rpdj4nO3JldHVybn0KICBjb25zdCB0b2RvPVJFUVMuZmlsdGVyKHI9PiFyLmRvbmUpOyAgICAgICAvLyBub3QgZmluaXNoZWQgeWV0IC0+IGNhbiBiZSBzdGFydGVkCiAgY29uc3QgZG9uZT1SRVFTLmZpbHRlcihyPT5yLmRvbmUpOyAgICAgICAgLy8gYWxyZWFkeSBmaW5pc2hlZCAtPiBubyBidXR0b24KICBjb25zdCByb3c9KHIsY2FuKT0+YDxkaXYgY2xhc3M9Iml0ZW0iPjxiPiR7ZXNjKHIuaWQpfTwvYj4KICAgPGRpdiBjbGFzcz0ic21hbGwiPiR7ZXNjKHIuc3VtbWFyeXx8IiIpfTwvZGl2PgogICA8ZGl2IGNsYXNzPSJzbWFsbCI+5qOS5qyh77yaJHtlc2MoKHIuYmF0b25zfHxbXSkubWFwKGI9PmJbMF0rIigiK2JbMV0rIikiKS5qb2luKCLjgIEiKSl9JHtyLnN0YXRlPyLjgIDvvZzjgIDnm67liY3ni4DmhYvvvJoiK2VzYyhyLnN0YXRlKToiIn08L2Rpdj4KICAgJHtjYW4/YDxidXR0b24gY2xhc3M9ImJ0bi1vayIgb25jbGljaz0ic3RhcnRRdWV1ZSgnJHtlc2Moci5pZCl9Jyx0aGlzKSI+5ZWf5YuVPC9idXR0b24+YDpgPHNwYW4gY2xhc3M9InNtYWxsIj7lt7LlrozmiJDvvIzkuI3nlKjlho3llZ/li5U8L3NwYW4+YH08L2Rpdj5gOwogIGxldCBodG1sPWA8ZGl2IGNsYXNzPSJsaXN0Ij48ZGl2IGNsYXNzPSJpdGVtIj48Yj7lj6/llZ/li5XnmoQgcmVxdWVzdDwvYj7jgIA8c3BhbiBjbGFzcz0ic21hbGwiPuWVn+WLle+8neiuk+ipsiBwcm9maWxlIOecn+eahOmWi+W3pTwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ic21hbGwiIGlkPSJydW4tbXNnIj4ke2VzYyhSVU5NU0cpfTwvc3Bhbj48L2Rpdj5gOwogIGh0bWwrPXRvZG8ubGVuZ3RoP3RvZG8ubWFwKHI9PnJvdyhyLHRydWUpKS5qb2luKCIiKTonPGRpdiBjbGFzcz0iaXRlbSBlbXB0eSI+5rKS5pyJ5b6F5ZWf5YuV55qEIHJlcXVlc3Q8L2Rpdj4nOwogIGh0bWwrPSc8L2Rpdj4nOwogIGlmKGRvbmUubGVuZ3RoKXsKICAgaHRtbCs9YDxkaXYgY2xhc3M9Imxpc3QiIHN0eWxlPSJtYXJnaW4tdG9wOjEycHgiPjxkaXYgY2xhc3M9Iml0ZW0iPjxiPuW3suWujOaIkOeahCByZXF1ZXN0PC9iPuOAgDxzcGFuIGNsYXNzPSJzbWFsbCI+5LiN6ZyA6KaB5YaN5ZWf5YuVPC9zcGFuPjwvZGl2PmAKICAgICtkb25lLm1hcChyPT5yb3cocixmYWxzZSkpLmpvaW4oIiIpKyc8L2Rpdj4nOwogIH0KICBlbC5pbm5lckhUTUw9aHRtbDsKfSIiIgoKYXNzZXJ0IHdlYi5jb3VudChPTERfUkVRKSA9PSAxLCBmInJlcXVlc3RzIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9SRVEpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX1JFUSwgTkVXX1JFUSkKcHJpbnQoIm9rOiB3ZWIgcmVxdWVzdHMgc3BsaXQiKQoKY29tcGlsZSh3ZWIsIHN0cihXRUIpLCAiZXhlYyIpCnByaW50KCJTWU5UQVggT0siKQpXRUIud3JpdGVfdGV4dCh3ZWIsIGVuY29kaW5nPSJ1dGYtOCIpCnByaW50KCJ3ZWIgd3JpdHRlbiIsIGxlbih3ZWIpKQo=
+"""Two fixes the owner reported on 2026-12-20.
+
+1. The queue section became far too long.
+
+   Root cause (a CSS grid placement bug, not a content problem):
+   `.gate` is `grid-template-columns:48px 1fr auto` and the inline approval
+   block was appended as the FOURTH child of that grid. Grid auto-placement
+   put it in row 2, column 1 - the 48px column meant for the baton number.
+   The whole pending-approval command was therefore squeezed into 48px and
+   overflowed sideways, which is what made the page read as "too long" and
+   horizontal instead of vertical.
+
+   Fix: `.approval-inline` spans the full grid width (`grid-column:1/-1`),
+   and the approval block gets a proper vertical stack: the command sits in
+   a scrollable, wrapping code box with a capped height, the description
+   below it, and the action buttons on their own row.
+
+2. "啟動佇列" listed requests that had already finished.
+
+   `describe_requests()` already returns the queue state, but the Web GUI
+   rendered a "啟動" button for every request, including one whose state is
+   `done`. Re-running a finished request does nothing useful: relay_queue
+   skips the batons that are already done.
+
+   Fix: `describe_requests()` now also reports `done`, and the Web GUI
+   splits the list into "可啟動" and "已完成" (the finished ones show no
+   button at all). The CLI listing says the same thing.
+
+   A dry-run state is NOT treated as done: it never did the work, so it
+   stays runnable.
+"""
+from pathlib import Path
+
+WEB = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+CORE = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/queue_core.py")
+
+# ------------------------------------------------------------------ queue_core.py
+core = CORE.read_text(encoding="utf-8")
+
+OLD_STATE = """    state = ""
+    sf = STATE_DIR / f"{rid}.state.json"
+    if sf.exists():
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+            status = str(st.get("status") or "")
+            if st.get("dry_run"):
+                # a dry-run only exercises the flow; it never did the work
+                state = f"dry-run 完成（未真正執行，status={status}）"
+            else:
+                state = status
+        except Exception:
+            state = ""
+"""
+
+NEW_STATE = """    state = ""
+    done = False
+    sf = STATE_DIR / f"{rid}.state.json"
+    if sf.exists():
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+            status = str(st.get("status") or "")
+            if st.get("dry_run"):
+                # a dry-run only exercises the flow; it never did the work
+                state = f"dry-run 完成（未真正執行，status={status}）"
+            else:
+                state = status
+                done = status == "done"
+        except Exception:
+            state = ""
+"""
+
+assert core.count(OLD_STATE) == 1, f"state anchor count={core.count(OLD_STATE)}"
+core = core.replace(OLD_STATE, NEW_STATE)
+print("ok: core state + done flag")
+
+OLD_RET = """        "needs": needs,
+        "state": state,
+    }"""
+NEW_RET = """        "needs": needs,
+        "state": state,
+        "done": done,
+    }"""
+assert core.count(OLD_RET) == 1, f"return anchor count={core.count(OLD_RET)}"
+core = core.replace(OLD_RET, NEW_RET)
+print("ok: core return field")
+
+OLD_TXT = """        if d["state"]:
+            detail.append(f"目前狀態：{d['state']}")"""
+NEW_TXT = """        if d["state"]:
+            detail.append(f"目前狀態：{d['state']}")
+        if d.get("done"):
+            detail.append("已完成，不必再啟動")"""
+assert core.count(OLD_TXT) == 1, f"text anchor count={core.count(OLD_TXT)}"
+core = core.replace(OLD_TXT, NEW_TXT)
+print("ok: core cli text")
+
+compile(core, str(CORE), "exec")
+CORE.write_text(core, encoding="utf-8")
+print("core written", len(core))
+
+# ------------------------------------------------------------------ web_gui_ms7a37.py
+web = WEB.read_text(encoding="utf-8")
+
+OLD_CSS = """.empty{padding:10px 12px;color:var(--muted)}
+/* ---- industrial panel + LED indicators ---- */"""
+
+NEW_CSS = """.empty{padding:10px 12px;color:var(--muted)}
+/* ---- pending approvals: a vertical stack, never a wide horizontal band ---- */
+.approval-inline{grid-column:1/-1;margin-top:8px;border-left:3px solid var(--warn);
+padding:8px 10px;background:var(--warn-bg);border-radius:0 6px 6px 0}
+.approval-item+.approval-item{margin-top:10px;padding-top:10px;border-top:1px solid rgba(0,0,0,.1)}
+.approval-item details{margin:0}
+.approval-item summary{cursor:pointer;font-weight:600;color:var(--warn)}
+/* the command is the tall part: wrap it, cap the height, let it scroll */
+.approval-item pre{margin:6px 0 0;padding:8px 10px;border-radius:6px;
+background:var(--surface);border:1px solid var(--line);
+font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+font-size:var(--t-xs);line-height:1.55;white-space:pre-wrap;word-break:break-word;
+overflow-wrap:anywhere;max-height:180px;overflow:auto}
+.approval-item .small{margin-top:6px}
+.approval-item .act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.approval-item .act button{margin-right:0}
+/* ---- industrial panel + LED indicators ---- */"""
+
+assert web.count(OLD_CSS) == 1, f"css anchor count={web.count(OLD_CSS)}"
+web = web.replace(OLD_CSS, NEW_CSS)
+print("ok: web css")
+
+# both approval builders wrap their buttons in the same div; replace_all
+OLD_DIV = '<div style="margin-top:8px"><button class="btn-ok" data-file='
+NEW_DIV = '<div class="act"><button class="btn-ok" data-file='
+n = web.count(OLD_DIV)
+assert n == 2, f"approval button div count={n}"
+web = web.replace(OLD_DIV, NEW_DIV)
+print(f"ok: web approval buttons x{n}")
+
+OLD_REQ = """function requests(){
+  const el=document.getElementById("requests");
+  if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有可啟動的 request</div></div>';return}
+  el.innerHTML=`<div class="list"><div class="item"><b>PM 寫好的 request</b>　<span class="small">啟動＝讓該 profile 真的開工</span>
+  <span class="small" id="run-msg">${esc(RUNMSG)}</span></div>`+
+  REQS.map(r=>`<div class="item"><b>${esc(r.id)}</b>
+   <div class="small">${esc(r.summary||"")}</div>
+   <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　目前狀態："+esc(r.state):""}</div>
+   <button class="btn-ok" onclick="startQueue('${esc(r.id)}',this)">啟動</button></div>`).join("")+'</div>';
+}"""
+
+NEW_REQ = """function requests(){
+  const el=document.getElementById("requests");
+  if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有可啟動的 request</div></div>';return}
+  const todo=REQS.filter(r=>!r.done);       // not finished yet -> can be started
+  const done=REQS.filter(r=>r.done);        // already finished -> no button
+  const row=(r,can)=>`<div class="item"><b>${esc(r.id)}</b>
+   <div class="small">${esc(r.summary||"")}</div>
+   <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　目前狀態："+esc(r.state):""}</div>
+   ${can?`<button class="btn-ok" onclick="startQueue('${esc(r.id)}',this)">啟動</button>`:`<span class="small">已完成，不用再啟動</span>`}</div>`;
+  let html=`<div class="list"><div class="item"><b>可啟動的 request</b>　<span class="small">啟動＝讓該 profile 真的開工</span>
+  <span class="small" id="run-msg">${esc(RUNMSG)}</span></div>`;
+  html+=todo.length?todo.map(r=>row(r,true)).join(""):'<div class="item empty">沒有待啟動的 request</div>';
+  html+='</div>';
+  if(done.length){
+   html+=`<div class="list" style="margin-top:12px"><div class="item"><b>已完成的 request</b>　<span class="small">不需要再啟動</span></div>`
+    +done.map(r=>row(r,false)).join("")+'</div>';
+  }
+  el.innerHTML=html;
+}"""
+
+assert web.count(OLD_REQ) == 1, f"requests anchor count={web.count(OLD_REQ)}"
+web = web.replace(OLD_REQ, NEW_REQ)
+print("ok: web requests split")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK")
+WEB.write_text(web, encoding="utf-8")
+print("web written", len(web))

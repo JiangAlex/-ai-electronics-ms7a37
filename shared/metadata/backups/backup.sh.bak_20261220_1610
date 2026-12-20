@@ -1,1 +1,25 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEFyY2hpdmUgfi9haS1lbGVjdHJvbmljcyAoZXhjbHVkaW5nIGJhY2t1cHMvIGFuZCBsb2dzLykgaW50byBiYWNrdXBzLywga2VlcCBuZXdlc3QgMTQuCiMgVXNhZ2U6IGJhY2t1cC5zaApzZXQgLWV1byBwaXBlZmFpbAoKUk9PVD0iJChjZCAiJChkaXJuYW1lICIke0JBU0hfU09VUkNFWzBdfSIpLy4uLy4uIiAmJiBwd2QpIgpCQUNLVVBfRElSPSIkUk9PVC9iYWNrdXBzIgpLRUVQPTE0ClRTPSIkKGRhdGUgKyVZJW0lZF8lSCVNJVMpIgpPVVQ9IiRCQUNLVVBfRElSL2FpLWVsZWN0cm9uaWNzLSRUUy50YXIuZ3oiCgpta2RpciAtcCAiJEJBQ0tVUF9ESVIiCnRhciAtY3pmICIkT1VUIiAtQyAiJChkaXJuYW1lICIkUk9PVCIpIiBcCiAgLS1leGNsdWRlPSIkKGJhc2VuYW1lICIkUk9PVCIpL2JhY2t1cHMiIFwKICAtLWV4Y2x1ZGU9IiQoYmFzZW5hbWUgIiRST09UIikvbG9ncyIgXAogICIkKGJhc2VuYW1lICIkUk9PVCIpIgpjaG1vZCA2MDAgIiRPVVQiCnNoYTI1NnN1bSAiJE9VVCIgPiAiJE9VVC5zaGEyNTYiCgojIFJldGVudGlvbjoga2VlcCB0aGUgbmV3ZXN0ICRLRUVQIGFyY2hpdmVzLgpscyAtMXQgIiRCQUNLVVBfRElSIi9haS1lbGVjdHJvbmljcy0qLnRhci5neiAyPi9kZXYvbnVsbCB8IHRhaWwgLW4gKyQoKEtFRVAgKyAxKSkgfCB3aGlsZSByZWFkIC1yIG9sZDsgZG8KICBybSAtZiAtLSAiJG9sZCIgIiRvbGQuc2hhMjU2Igpkb25lCgplY2hvICJCYWNrdXAgd3JpdHRlbjogJE9VVCIK
+#!/usr/bin/env bash
+# Archive ~/ai-electronics (excluding backups/ and logs/) into backups/, keep newest 14.
+# Usage: backup.sh
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+BACKUP_DIR="$ROOT/backups"
+KEEP=14
+TS="$(date +%Y%m%d_%H%M%S)"
+OUT="$BACKUP_DIR/ai-electronics-$TS.tar.gz"
+
+mkdir -p "$BACKUP_DIR"
+tar -czf "$OUT" -C "$(dirname "$ROOT")" \
+  --exclude="$(basename "$ROOT")/backups" \
+  --exclude="$(basename "$ROOT")/logs" \
+  "$(basename "$ROOT")"
+chmod 600 "$OUT"
+sha256sum "$OUT" > "$OUT.sha256"
+
+# Retention: keep the newest $KEEP archives.
+ls -1t "$BACKUP_DIR"/ai-electronics-*.tar.gz 2>/dev/null | tail -n +$((KEEP + 1)) | while read -r old; do
+  rm -f -- "$old" "$old.sha256"
+done
+
+echo "Backup written: $OUT"

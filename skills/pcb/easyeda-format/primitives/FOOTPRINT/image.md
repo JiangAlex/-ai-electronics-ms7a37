@@ -1,1 +1,63 @@
-IyBUUGNiSW1hZ2UKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgrlm77niYcKCuS4jiBgUkVHSU9OYCDmnoHkuLrnsbvkvLzvvIzkvYblroMqKuayoeaciemAkOmhtueCueaVsOaNrioq4oCU4oCU5Zu+5YWD5pys6Lqr5Y+q5pyJ44CM6LW35aeL54K5ICsg5a696auYICsg5peL6L2s6KeS5bqmICsK5piv5ZCm6ZWc5YOP44CN77yM5omA5Lul5o6n5Yi254K577yIMy4wIOaciSA4IOS4qu+8mjQg6KeSICsgNCDovrnkuK3ngrnvvInlgZrnmoTku43mmK8qKuaVtOWbvueahOe8qeaUviAvIOe/u+i9rCAvIOaXi+i9rCoq77yMCuS4jeiDveiHqueUseaUueW9ouaAgeOAguWcqCBEUkMg6KeG6KeS5LiL5a6D5oyJKirml6DnvZHnu5znmoTnn6nlvaLljLrln58qKuWPguS4jueisOaSnu+8iGBQY2Jib3hTaGFwZWAg55qEIG5ldCDmgZLkuLrnqbrkuLLvvInjgIIKCuKaoO+4jyAyLjAg5paH5qGj5YaZ44CMKirmsqHmnInmjqfliLbngrkqKuOAjeS4juOAjOeUsei1t+Wni+eCuSAvICoq57uT5p2f54K5KiogLyDml4vovazop5LluqYgLyDmmK/lkKbplZzlg4/lrprkuYnjgI3vvIwK6L+Z5Lik5Y+l5ZyoIDMuMCDpg73lt7Lov4fml7bvvJrmnKznsbvlnovmmK8gYHN0YXJ0WGAgLyBgc3RhcnRZYCArIGB3aWR0aGAgLyBgaGVpZ2h0YO+8jCoq5rKh5pyJ57uT5p2f54K5KirjgIIKCmlkIOeUsee8lui+keWZqOeUn+aIkO+8iOmaj+acuiAxNiDkvY3ljYHlha3ov5vliLbvvInvvIzlvaLmgIHop4EgW1RFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWVsZW1lbnQtaWQubWQp44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgZ3JvdXBJZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSB8IOKckyB8IC0gfCDliIbnu4TnvJblj7fvvJrnm7jlkIzlgLznmoTlm77lhYPlsZ7kuo7lkIzkuIDnu4TvvJsqKuacquWIhue7hOaXtueahOWPluWAvOingeS4iyoq44CCIOKaoO+4jyAqKuacquWIhue7hOWGmeeahOaYr+aVsOWtlyBgMGAqKu+8iOS4jeaYr+Wtl+espuS4siBgIjAiYO+8ieKAlOKAlOecn+WunuaVsOaNrumHjCBgImdyb3VwSWQiOjBgIOWHuueOsCA1IOWNg+S9measoe+8jOiAjCBgImdyb3VwSWQiOiIwImAgKirkuIDmrKHpg73msqHmnIkqKu+8m0ZPT1RQUklOVCDmlofmoaPkuIvor6XlrZfmrrUqKuaBkuS4uiAwKirjgIIg5oiQ57uE5pe25omN5piv5a2X56ym5Liy77yI57uE5ZCIIGlk77yJ77yb5pyq5YiG57uE55qE5Yik5a6a5piv44CMYGdyb3VwSWRgIOS4uuepuuaIliBGT09UUFJJTlQg5paH5qGj44CN77yM5q2k5pe25YaZKirmlbDlrZcgMCoq44CCIOKaoO+4jyDkuIrmlrnnmoTnsbvlnosgYHN0cmluZ2Ag5q+U5a6e6ZmF5b2i5oCB56qE77yI6KOF5LiN5LiL5pWw5a2XIDDvvInigJTigJQqKuaUvuWuveexu+Wei+S8muazouWPiiBwcm8tKiDku5PnmoQg5raI6LS55pa577yM6ZyA6Leo5LuT5Y2P6LCD5ZCO5YaN5pS5KirvvIzmlYXmraTlpITmmoLku6Xor7TmmI7kuLrlh4bjgILmnKzmlofku7blkIQgYEBleGFtcGxlYCDph4znmoQgYCJncm91cElkIjoiMCJgIOS5n+aYr+WQjOS4gOmXrumimO+8jOWQjOeQhuaMieKAnOivtOaYjuS4uuWHhuKAneWkhOeQhuOAgiB8CnwgbG9ja2VkIHwgYGJvb2xlYW5gIHwg4pyTIHwgLSB8IOaYr+WQpumUgeWumu+8mumUgeWumuWQjioq5LiN6IO95ouW5ou944CB5LiN6IO95Yig6Zmk44CB5LiN6IO955So6byg5qCH6ZSu55uY6LCD5pW05aSn5bCP44CB5LiN6IO96LCD5pW05b2i54q2KirjgIIg5a6e6ZmF5piv5LulKirplIHlvLnnqpcqKu+8iGBBY3Rpb25Gb3JMb2NrZWRPYmplY3RzRGlhbG9nYO+8ieaLpuaIqu+8jOeUqOaIt+WPr+WcqOW8ueeql+mHjOmAiSDjgIzop6PplIHlubbnu6fnu63jgI3vvIzmiYDku6XkuI3mmK/noaznpoHmraLjgIIgfAp8IGxheWVySWQgfCBudW1iZXIgXHwgW0VMYXllckNvZGVdKC4uL1JFRkVSRU5DRS9lLWxheWVyLWNvZGUubWQpIHwg4pyTIHwgLSB8IOWxgue8luWPt+OAgiAqKuesrOWHoOWPt+aYr+WTquS4gOWxguingSBbRUxheWVyQ29kZV0oLi4vUkVGRVJFTkNFL2UtbGF5ZXItY29kZS5tZCkqKiDigJTigJQg6YKj5piv5bGC57yW5Y+355qE5p6a5Li+77yIYDFgID0g6aG25bGC44CBYDQ3YCA9IOWtlOWxgiDigKbvvInvvIwg6YeM6Z2i6YCQ5p2h5YaZ5LqG5q+P5Liq57yW5Y+35a+55bqU55qEKirlsYLnsbvlnovlrZfnrKbkuLLlkI0qKuOAgiDimqDvuI8g57G75Z6L5YaZ5oiQICoqYG51bWJlciBcfCBFTGF5ZXJDb2RlYCoqIOiAjOS4jeaYr+WNleeUqOaemuS4vu+8muWunumZheaVsOaNrumHjOWxguWPt+acrOadpeWwseaYr+aZrumAmuaVsOWtl++8jCDmtojotLnmlrnlpKfph4/mjIkgYG51bWJlcmAg5Lyg5YC877yM5pS257Sn5oiQ5p6a5Li+5Lya6K6p6YKj5Lqb5p6E6YCg54K557yW6K+R5LiN6L+H44CCIHwKfCBwYXJ0aXRpb25JZCB8IFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKSBcfCBudWxsIHwgIHwgLSB8IOaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkgfAp8IHpJbmRleCB8IGBudW1iZXIgXHwgbnVsbGAgfCAgfCAtIHwg5ZCM5bGC5Y+g5pS+5qyh5bqP77ybKipJTUFHRSDnmoTnvJbnoIHnq6/msqHmnIkgWkluZGV4IOWIhuaUryoq77yM5YaZ55uY5LiN5Lqn5Ye65pys6ZSu77yM5pWF5qCH5Li65Y+v6YCJ44CCIHwKfCBzdGFydFggfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDlt6bkuIogWO+8iG1pbO+8iSB8Cnwgc3RhcnRZIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5bem5LiKIFnvvIhtaWzvvIkgfAp8IHdpZHRoIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5a6977yIbWls77yJIHwKfCBoZWlnaHQgfCBgbnVtYmVyYCB8IOKckyB8IC0gfCDpq5jvvIhtaWzvvIkgfAp8IGFuZ2xlIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg5peL6L2s6KeS5bqm77yI6KeS5bqm5Yi277yMKirpgIbml7bpkojkuLrmraMqKu+8ie+8jOe7lSDotbflp4sg54K5IHwKfCBtaXJyb3IgfCBgYm9vbGVhbmAgfCDinJMgfCAtIHwg5Y6f5aeL5Zu+54mH5piv5ZCm5rC05bmz6ZWc5YOP77yM6ZWc5YOP5Lul5Y6f5aeL5Zu+54mHIEJCb3gg5Lit54K56L+b6KGM5rC05bmz6ZWc5YOPIHwKfCBwYXRoIHwgW1RQY2JDb21wbGV4UG9seWdvbl0oLi4vUkVGRVJFTkNFL3QtcGNiLWNvbXBsZXgtcG9seWdvbi5tZCkgfCDinJMgfCAtIHwg5Zu+54mH6L2u5buT77yIKirlpI3mnYLlpJrovrnlvaIqKu+8jOWNsyBbVFBjYkNvbXBsZXhQb2x5Z29uXSguLi9SRUZFUkVOQ0UvdC1wY2ItY29tcGxleC1wb2x5Z29uLm1kKe+8ie+8muWkluWxguaVsOe7hOeahOavj+S4quWFg+e0oOaYr+S4gOadoeWtkOi3r+W+hO+8jCDmr4/kuKrlhYPntKDmnKzouqvlj4jmmK/kuIDkuKrljZXlpJrovrnlvaLvvIhbVFBjYlNpbmdsZVBvbHlnb25dKC4uL1JFRkVSRU5DRS90LXBjYi1zaW5nbGUtcG9seWdvbi5tZCnvvInjgIIg6K+75rOV5Li6ICoq44CQ5bm25YiX44CRKirvvIzkuJQqKuaJgOacieWtkOi3r+W+hOmDveS8muiiq+ino+aekCoq4oCU4oCUKirmnKznsbvlnovkuI4gQk9BUkQgLyBQT1VSIOetieS4jeWQjCoq77yaIOino+eggeerr+aKiuaVtOS4qiBgcGF0aGAg5pWw57uE5Lqk57uZ5aSa6L655b2i6Kej5p6Q44CBKirkuI3miafooYwqKiBgcGF0aCA9IHBhdGhbMF1g77yMIOaJgOS7peOAjOmmluS4quWtkOi3r+W+hOaYr+Wklui9ruW7k+OAgeWFtuWQjuavj+S4quWtkOi3r+W+hOmDveaYr+WGhea0nuOAjeS4juOAjOWQjue7reWGhea0nuW9k+WJjeS4jeS8muiiq+S9v+eUqOOAjSDov5nkuKTlj6UqKuWvueacrOexu+Wei+mDveS4jeaIkOeriyoq44CCIOazqOaEj++8mui/memHjOWtmOWCqOeahOaYryoq5Y6f5aeL5pWw5o2uKirvvIzmlbTkuKrnlJ/lkb3lkajmnJ/kuI3pnIDopoHosIPmlbTjgIIgfAp8IHNwZWNpYWxDb2xvciB8IGBzdHJpbmdgIHwgIHwgcGF0dGVybjogXiRcfF4jWzAtOUEtRmEtZl17Nn0kIHwg54m55q6K6aKc6Imy77yI5Lid5Y2w6Imy77yJ44CCIOKaoO+4jyAqKuS4jeaYr+WPr+S7pemaj+S+v+Whq+eahOiHqueUseWtl+autSoq77yM5pyJ5YmN572u5p2h5Lu277yaKirlj6rmnInlnKjpobblsYIv5bqV5bGC5Lid5Y2w5bGC44CB5LiU5qih5Z6LIOW4puacieS4neWNsOiJsuOAgeS4lCBgZ2V0UGFyZW50KCkgPT0gbnVsbGAg5pe25omN5YaZKirvvIzlkKbliJnmgZLkuLogYG51bGxg44CCIOWQjOasvumXqOemgei/mOaciSBbVFBjYlN0cmluZ10oLi9zdHJpbmcubWQpIC8gW1RQY2JBdHRyXSguL2F0dHIubWQpIC8gW1RQY2JEaW1lbnNpb25dKC4vZGltZW5zaW9uLm1kKe+8myDogIwgW1RQY2JQb2x5XSguL3BvbHkubWQpIC8gW1RQY2JGaWxsXSguL2ZpbGwubWQpIOeahCBgc3BlY2lhbENvbG9yYCAqKuayoeaciSoq6L+Z5p2h6ZmQ5Yi277yI55u05o6l5Y+W5Lid5Y2w6Imy77yJ44CCIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXBjYi1pbWFnZS5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGdyb3VwSWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbG9ja2VkYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGxheWVySWRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgc3RhcnRYYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHN0YXJ0WWA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGB3aWR0aGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBoZWlnaHRgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgYW5nbGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgbWlycm9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBhdGhgOiDlv4XpnIDlrZfmrrUgfAp8IHBhdHRlcm4gfCBFUlJPUiB8IGBzcGVjaWFsQ29sb3JgOiDljLnphY3mqKHlvI86IF4kXHxeI1swLTlBLUZhLWZdezZ9JCB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9GT09UUFJJTlQvdC1wY2ItaW1hZ2UubWQpCgo=
+# TPcbImage
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+图片
+
+与 `REGION` 极为类似，但它**没有逐顶点数据**——图元本身只有「起始点 + 宽高 + 旋转角度 +
+是否镜像」，所以控制点（3.0 有 8 个：4 角 + 4 边中点）做的仍是**整图的缩放 / 翻转 / 旋转**，
+不能自由改形态。在 DRC 视角下它按**无网络的矩形区域**参与碰撞（`PcbboxShape` 的 net 恒为空串）。
+
+⚠️ 2.0 文档写「**没有控制点**」与「由起始点 / **结束点** / 旋转角度 / 是否镜像定义」，
+这两句在 3.0 都已过时：本类型是 `startX` / `startY` + `width` / `height`，**没有结束点**。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| groupId | [TElementId](../REFERENCE/t-element-id.md) | ✓ | - | 分组编号：相同值的图元属于同一组；**未分组时的取值见下**。 ⚠️ **未分组写的是数字 `0`**（不是字符串 `"0"`）——真实数据里 `"groupId":0` 出现 5 千余次，而 `"groupId":"0"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。 成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。 ⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的 消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的 `"groupId":"0"` 也是同一问题，同理按“说明为准”处理。 |
+| locked | `boolean` | ✓ | - | 是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。 实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选 「解锁并继续」，所以不是硬禁止。 |
+| layerId | number \| [ELayerCode](../REFERENCE/e-layer-code.md) | ✓ | - | 层编号。 **第几号是哪一层见 [ELayerCode](../REFERENCE/e-layer-code.md)** —— 那是层编号的枚举（`1` = 顶层、`47` = 孔层 …）， 里面逐条写了每个编号对应的**层类型字符串名**。 ⚠️ 类型写成 **`number \| ELayerCode`** 而不是单用枚举：实际数据里层号本来就是普通数字， 消费方大量按 `number` 传值，收紧成枚举会让那些构造点编译不过。 |
+| partitionId | [TElementId](../REFERENCE/t-element-id.md) \| null |  | - | 所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid） |
+| zIndex | `number \| null` |  | - | 同层叠放次序；**IMAGE 的编码端没有 ZIndex 分支**，写盘不产出本键，故标为可选。 |
+| startX | `number` | ✓ | - | 左上 X（mil） |
+| startY | `number` | ✓ | - | 左上 Y（mil） |
+| width | `number` | ✓ | - | 宽（mil） |
+| height | `number` | ✓ | - | 高（mil） |
+| angle | `number` | ✓ | - | 旋转角度（角度制，**逆时针为正**），绕 起始 点 |
+| mirror | `boolean` | ✓ | - | 原始图片是否水平镜像，镜像以原始图片 BBox 中点进行水平镜像 |
+| path | [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md) | ✓ | - | 图片轮廓（**复杂多边形**，即 [TPcbComplexPolygon](../REFERENCE/t-pcb-complex-polygon.md)）：外层数组的每个元素是一条子路径， 每个元素本身又是一个单多边形（[TPcbSinglePolygon](../REFERENCE/t-pcb-single-polygon.md)）。 读法为 **【并列】**，且**所有子路径都会被解析**——**本类型与 BOARD / POUR 等不同**： 解码端把整个 `path` 数组交给多边形解析、**不执行** `path = path[0]`， 所以「首个子路径是外轮廓、其后每个子路径都是内洞」与「后续内洞当前不会被使用」 这两句**对本类型都不成立**。 注意：这里存储的是**原始数据**，整个生命周期不需要调整。 |
+| specialColor | `string` |  | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 特殊颜色（丝印色）。 ⚠️ **不是可以随便填的自由字段**，有前置条件：**只有在顶层/底层丝印层、且模型 带有丝印色、且 `getParent() == null` 时才写**，否则恒为 `null`。 同款门禁还有 [TPcbString](./string.md) / [TPcbAttr](./attr.md) / [TPcbDimension](./dimension.md)； 而 [TPcbPoly](./poly.md) / [TPcbFill](./fill.md) 的 `specialColor` **没有**这条限制（直接取丝印色）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-image.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `groupId`: 必需字段 |
+| required | ERROR | `locked`: 必需字段 |
+| required | ERROR | `layerId`: 必需字段 |
+| required | ERROR | `startX`: 必需字段 |
+| required | ERROR | `startY`: 必需字段 |
+| required | ERROR | `width`: 必需字段 |
+| required | ERROR | `height`: 必需字段 |
+| required | ERROR | `angle`: 必需字段 |
+| required | ERROR | `mirror`: 必需字段 |
+| required | ERROR | `path`: 必需字段 |
+| pattern | ERROR | `specialColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-pcb-image.md)
+

@@ -1,1 +1,124 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJjYWxjOiBzYWZlIGFyaXRobWV0aWMgZm9yIHRoZSBhZ2VudHMgKDIwMjYtMTItMTcsIG93bmVyOyBSZWRtaW5lICMxNjApLgoKYHB5dGhvbjMgLWNgIGFsd2F5cyBhc2tzIGZvciBhcHByb3ZhbCAoSGVybWVzOiBzY3JpcHQgZXhlY3V0aW9uIHZpYSAtYyksIGFuZCBub2JvZHkgY2FuIGFwcHJvdmUgd2hpbGUKdGhlIHF1ZXVlIHdhaXRzIGZvciBzdWItYWdlbnRzLiBUaGlzIHRvb2wgbGl2ZXMgaW4gdG9vbHMvc2NyaXB0cy8gKGFsbG93ZWQgd2l0aG91dCBhcHByb3ZhbCkgYW5kCmV2YWx1YXRlcyBhcml0aG1ldGljIE9OTFk6IG51bWJlcnMsICsgLSAqIC8gLy8gJSAqKiwgcGFyZW50aGVzZXMsIGEgZmV3IG1hdGggZnVuY3Rpb25zIGFuZCBjb25zdGFudHMsCmFuZCBzaW1wbGUgdmFyaWFibGVzIChOQU1FPWV4cHJlc3Npb24pLiBObyBhdHRyaWJ1dGUgYWNjZXNzLCBpbXBvcnRzLCBzdHJpbmdzLCBmaWxlcyBvciBvdGhlciBjb2RlLgoKVXNhZ2U6CiAgY2FsYy5weSAiMy4zLzEuMiIKICBjYWxjLnB5ICJSMT0xMGUzIiAiUjI9NC43ZTMiICIzLjMqUjIvKFIxK1IyKSIgICAgICAjIHNldmVyYWwgZXhwcmVzc2lvbnMsIGV2YWx1YXRlZCBpbiBvcmRlcgogIGNhbGMucHkgIlZvdXQ9MC44KigxKzEwMGUzLzIyZTMpOyBWb3V0IiAgICAgICAgICAgICAjICc7JyBhbHNvIHNlcGFyYXRlcyBleHByZXNzaW9ucwpQcmludHMgb25lIGxpbmUgcGVyIGV4cHJlc3Npb24gKCJleHByZXNzaW9uID0gdmFsdWUiKTsgZXhpdCBjb2RlIDIgb24gYW55IGVycm9yLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFzdAppbXBvcnQgbWF0aAppbXBvcnQgb3BlcmF0b3IKaW1wb3J0IHN5cwoKTUFYX0VYUFIgPSA1MDAgICAgICAgICAgIyBjaGFyYWN0ZXJzIHBlciBleHByZXNzaW9uCk1BWF9QT1cgPSAxMF8wMDAgICAgICAgICMgfGV4cG9uZW50fCBsaW1pdCBmb3IgKioKTUFYX0FCUyA9IDFlMzAwICAgICAgICAgIyByZXN1bHRzIGJleW9uZCB0aGlzIGFyZSByZWZ1c2VkCgpCSU5PUFMgPSB7YXN0LkFkZDogb3BlcmF0b3IuYWRkLCBhc3QuU3ViOiBvcGVyYXRvci5zdWIsIGFzdC5NdWx0OiBvcGVyYXRvci5tdWwsIGFzdC5EaXY6IG9wZXJhdG9yLnRydWVkaXYsCiAgICAgICAgICBhc3QuRmxvb3JEaXY6IG9wZXJhdG9yLmZsb29yZGl2LCBhc3QuTW9kOiBvcGVyYXRvci5tb2QsIGFzdC5Qb3c6IG9wZXJhdG9yLnBvd30KVU5BUlkgPSB7YXN0LlVBZGQ6IG9wZXJhdG9yLnBvcywgYXN0LlVTdWI6IG9wZXJhdG9yLm5lZ30KRlVOQ1MgPSB7bjogZ2V0YXR0cihtYXRoLCBuKSBmb3IgbiBpbiAoInNxcnQiLCAibG9nIiwgImxvZzEwIiwgImxvZzIiLCAiZXhwIiwgInNpbiIsICJjb3MiLCAidGFuIiwgImFzaW4iLCAiYWNvcyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJhdGFuIiwgImF0YW4yIiwgInNpbmgiLCAiY29zaCIsICJ0YW5oIiwgImh5cG90IiwgInJhZGlhbnMiLCAiZGVncmVlcyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJmbG9vciIsICJjZWlsIil9CkZVTkNTLnVwZGF0ZSh7ImFicyI6IGFicywgInJvdW5kIjogcm91bmQsICJtaW4iOiBtaW4sICJtYXgiOiBtYXh9KQpDT05TVFMgPSB7InBpIjogbWF0aC5waSwgImUiOiBtYXRoLmUsICJ0YXUiOiBtYXRoLnRhdX0KTkFNRV9PSyA9IGxhbWJkYSBuOiBuLmlzaWRlbnRpZmllcigpIGFuZCBsZW4obikgPD0gMzIgYW5kIG4gbm90IGluIEZVTkNTIGFuZCBuIG5vdCBpbiBDT05TVFMgYW5kIG5vdCBuLnN0YXJ0c3dpdGgoIl8iKQoKCmNsYXNzIENhbGNFcnJvcihWYWx1ZUVycm9yKToKICAgIHBhc3MKCgpkZWYgX251bSh2KToKICAgIGlmIGlzaW5zdGFuY2UodiwgYm9vbCkgb3Igbm90IGlzaW5zdGFuY2UodiwgKGludCwgZmxvYXQpKToKICAgICAgICByYWlzZSBDYWxjRXJyb3IoIue1kOaenOS4jeaYr+aVuOWtlyIpCiAgICBpZiBpc2luc3RhbmNlKHYsIGZsb2F0KSBhbmQgKG1hdGguaXNuYW4odikgb3IgbWF0aC5pc2luZih2KSkgb3IgYWJzKHYpID4gTUFYX0FCUzoKICAgICAgICByYWlzZSBDYWxjRXJyb3IoIue1kOaenOi2heWHuuevhOWcjSIpCiAgICByZXR1cm4gdgoKCmRlZiBfZXZhbChub2RlLCBlbnYpOgogICAgaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuRXhwcmVzc2lvbik6CiAgICAgICAgcmV0dXJuIF9ldmFsKG5vZGUuYm9keSwgZW52KQogICAgaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuQ29uc3RhbnQpIGFuZCBpc2luc3RhbmNlKG5vZGUudmFsdWUsIChpbnQsIGZsb2F0KSkgYW5kIG5vdCBpc2luc3RhbmNlKG5vZGUudmFsdWUsIGJvb2wpOgogICAgICAgIHJldHVybiBub2RlLnZhbHVlCiAgICBpZiBpc2luc3RhbmNlKG5vZGUsIGFzdC5CaW5PcCkgYW5kIHR5cGUobm9kZS5vcCkgaW4gQklOT1BTOgogICAgICAgIGEsIGIgPSBfZXZhbChub2RlLmxlZnQsIGVudiksIF9ldmFsKG5vZGUucmlnaHQsIGVudikKICAgICAgICBpZiBpc2luc3RhbmNlKG5vZGUub3AsIGFzdC5Qb3cpIGFuZCBhYnMoYikgPiBNQVhfUE9XOgogICAgICAgICAgICByYWlzZSBDYWxjRXJyb3IoIuasoeaWueWkquWkpyIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gX251bShCSU5PUFNbdHlwZShub2RlLm9wKV0oYSwgYikpCiAgICAgICAgZXhjZXB0IFplcm9EaXZpc2lvbkVycm9yOgogICAgICAgICAgICByYWlzZSBDYWxjRXJyb3IoIumZpOS7pSAwIikKICAgIGlmIGlzaW5zdGFuY2Uobm9kZSwgYXN0LlVuYXJ5T3ApIGFuZCB0eXBlKG5vZGUub3ApIGluIFVOQVJZOgogICAgICAgIHJldHVybiBfbnVtKFVOQVJZW3R5cGUobm9kZS5vcCldKF9ldmFsKG5vZGUub3BlcmFuZCwgZW52KSkpCiAgICBpZiBpc2luc3RhbmNlKG5vZGUsIGFzdC5OYW1lKToKICAgICAgICBpZiBub2RlLmlkIGluIENPTlNUUzoKICAgICAgICAgICAgcmV0dXJuIENPTlNUU1tub2RlLmlkXQogICAgICAgIGlmIG5vZGUuaWQgaW4gZW52OgogICAgICAgICAgICByZXR1cm4gZW52W25vZGUuaWRdCiAgICAgICAgcmFpc2UgQ2FsY0Vycm9yKGYi5LiN6KqN5b6X55qE5ZCN56ix77yae25vZGUuaWR9IikKICAgIGlmIChpc2luc3RhbmNlKG5vZGUsIGFzdC5DYWxsKSBhbmQgaXNpbnN0YW5jZShub2RlLmZ1bmMsIGFzdC5OYW1lKSBhbmQgbm9kZS5mdW5jLmlkIGluIEZVTkNTCiAgICAgICAgICAgIGFuZCBub3Qgbm9kZS5rZXl3b3JkcyBhbmQgbGVuKG5vZGUuYXJncykgPD0gOCk6CiAgICAgICAgYXJncyA9IFtfZXZhbChhLCBlbnYpIGZvciBhIGluIG5vZGUuYXJnc10KICAgICAgICB0cnk6CiAgICAgICAgICAgIHJldHVybiBfbnVtKEZVTkNTW25vZGUuZnVuYy5pZF0oKmFyZ3MpKQogICAgICAgIGV4Y2VwdCAoVmFsdWVFcnJvciwgVHlwZUVycm9yLCBPdmVyZmxvd0Vycm9yKSBhcyBlOgogICAgICAgICAgICByYWlzZSBDYWxjRXJyb3IoZiJ7bm9kZS5mdW5jLmlkfSgpIOeEoeazleioiOeul++8mntlfSIpCiAgICByYWlzZSBDYWxjRXJyb3IoZiLkuI3mlK/mj7TnmoTlr6vms5XvvJp7dHlwZShub2RlKS5fX25hbWVfX33vvIjlj6rog73nrpfmlbjlrbjlvI/vvIkiKQoKCmRlZiBldmFsdWF0ZShleHByOiBzdHIsIGVudjogZGljdCkgLT4gdHVwbGVbc3RyLCBmbG9hdF06CiAgICBleHByID0gZXhwci5zdHJpcCgpCiAgICBpZiBub3QgZXhwciBvciBsZW4oZXhwcikgPiBNQVhfRVhQUjoKICAgICAgICByYWlzZSBDYWxjRXJyb3IoZiLlvI/lrZDmmK/nqbrnmoTmiJbotoXpgY4ge01BWF9FWFBSfSDlrZflhYMiKQogICAgbmFtZSA9IE5vbmUKICAgIGlmICI9IiBpbiBleHByIGFuZCBub3QgYW55KG9wIGluIGV4cHIgZm9yIG9wIGluICgiPT0iLCAiPD0iLCAiPj0iLCAiIT0iKSk6CiAgICAgICAgbmFtZSwgZXhwciA9ICh4LnN0cmlwKCkgZm9yIHggaW4gZXhwci5zcGxpdCgiPSIsIDEpKQogICAgICAgIGlmIG5vdCBOQU1FX09LKG5hbWUpOgogICAgICAgICAgICByYWlzZSBDYWxjRXJyb3IoZiLorormlbjlkI3nqLHkuI3lkIjms5XvvJp7bmFtZX0iKQogICAgdHJ5OgogICAgICAgIHRyZWUgPSBhc3QucGFyc2UoZXhwciwgbW9kZT0iZXZhbCIpCiAgICBleGNlcHQgU3ludGF4RXJyb3I6CiAgICAgICAgcmFpc2UgQ2FsY0Vycm9yKGYi5byP5a2Q5a+r5rOV6Yyv6Kqk77yae2V4cHJ9IikKICAgIHZhbHVlID0gX2V2YWwodHJlZSwgZW52KQogICAgaWYgbmFtZToKICAgICAgICBlbnZbbmFtZV0gPSB2YWx1ZQogICAgcmV0dXJuIChmIntuYW1lfSA9IHtleHByfSIgaWYgbmFtZSBlbHNlIGV4cHIpLCB2YWx1ZQoKCmRlZiBmbXQodikgLT4gc3RyOgogICAgaWYgaXNpbnN0YW5jZSh2LCBpbnQpOgogICAgICAgIHJldHVybiBzdHIodikKICAgIHJldHVybiBmInt2Oi4xMGd9IgoKCmRlZiBtYWluKGFyZ3Y6IGxpc3Rbc3RyXSkgLT4gaW50OgogICAgaWYgbm90IGFyZ3Ygb3IgYXJndlswXSBpbiAoIi1oIiwgIi0taGVscCIpOgogICAgICAgIHByaW50KF9fZG9jX18uc3RyaXAoKSkKICAgICAgICByZXR1cm4gMCBpZiBhcmd2IGVsc2UgMgogICAgZW52OiBkaWN0ID0ge30KICAgIGZvciBhcmcgaW4gYXJndjoKICAgICAgICBmb3IgcGFydCBpbiBhcmcuc3BsaXQoIjsiKToKICAgICAgICAgICAgaWYgbm90IHBhcnQuc3RyaXAoKToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGxhYmVsLCB2YWx1ZSA9IGV2YWx1YXRlKHBhcnQsIGVudikKICAgICAgICAgICAgZXhjZXB0IENhbGNFcnJvciBhcyBlOgogICAgICAgICAgICAgICAgcHJpbnQoZiLpjK/oqqTvvJp7ZX0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgICAgICAgICByZXR1cm4gMgogICAgICAgICAgICBwcmludChmIntsYWJlbH0gPSB7Zm10KHZhbHVlKX0iKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbihzeXMuYXJndlsxOl0pKQo=
+#!/usr/bin/env python3
+"""calc: safe arithmetic for the agents (2026-12-17, owner; Redmine #160).
+
+`python3 -c` always asks for approval (Hermes: script execution via -c), and nobody can approve while
+the queue waits for sub-agents. This tool lives in tools/scripts/ (allowed without approval) and
+evaluates arithmetic ONLY: numbers, + - * / // % **, parentheses, a few math functions and constants,
+and simple variables (NAME=expression). No attribute access, imports, strings, files or other code.
+
+Usage:
+  calc.py "3.3/1.2"
+  calc.py "R1=10e3" "R2=4.7e3" "3.3*R2/(R1+R2)"      # several expressions, evaluated in order
+  calc.py "Vout=0.8*(1+100e3/22e3); Vout"             # ';' also separates expressions
+Prints one line per expression ("expression = value"); exit code 2 on any error.
+"""
+from __future__ import annotations
+
+import ast
+import math
+import operator
+import sys
+
+MAX_EXPR = 500          # characters per expression
+MAX_POW = 10_000        # |exponent| limit for **
+MAX_ABS = 1e300         # results beyond this are refused
+
+BINOPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
+          ast.FloorDiv: operator.floordiv, ast.Mod: operator.mod, ast.Pow: operator.pow}
+UNARY = {ast.UAdd: operator.pos, ast.USub: operator.neg}
+FUNCS = {n: getattr(math, n) for n in ("sqrt", "log", "log10", "log2", "exp", "sin", "cos", "tan", "asin", "acos",
+                                       "atan", "atan2", "sinh", "cosh", "tanh", "hypot", "radians", "degrees",
+                                       "floor", "ceil")}
+FUNCS.update({"abs": abs, "round": round, "min": min, "max": max})
+CONSTS = {"pi": math.pi, "e": math.e, "tau": math.tau}
+NAME_OK = lambda n: n.isidentifier() and len(n) <= 32 and n not in FUNCS and n not in CONSTS and not n.startswith("_")
+
+
+class CalcError(ValueError):
+    pass
+
+
+def _num(v):
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        raise CalcError("結果不是數字")
+    if isinstance(v, float) and (math.isnan(v) or math.isinf(v)) or abs(v) > MAX_ABS:
+        raise CalcError("結果超出範圍")
+    return v
+
+
+def _eval(node, env):
+    if isinstance(node, ast.Expression):
+        return _eval(node.body, env)
+    if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
+        return node.value
+    if isinstance(node, ast.BinOp) and type(node.op) in BINOPS:
+        a, b = _eval(node.left, env), _eval(node.right, env)
+        if isinstance(node.op, ast.Pow) and abs(b) > MAX_POW:
+            raise CalcError("次方太大")
+        try:
+            return _num(BINOPS[type(node.op)](a, b))
+        except ZeroDivisionError:
+            raise CalcError("除以 0")
+    if isinstance(node, ast.UnaryOp) and type(node.op) in UNARY:
+        return _num(UNARY[type(node.op)](_eval(node.operand, env)))
+    if isinstance(node, ast.Name):
+        if node.id in CONSTS:
+            return CONSTS[node.id]
+        if node.id in env:
+            return env[node.id]
+        raise CalcError(f"不認得的名稱：{node.id}")
+    if (isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id in FUNCS
+            and not node.keywords and len(node.args) <= 8):
+        args = [_eval(a, env) for a in node.args]
+        try:
+            return _num(FUNCS[node.func.id](*args))
+        except (ValueError, TypeError, OverflowError) as e:
+            raise CalcError(f"{node.func.id}() 無法計算：{e}")
+    raise CalcError(f"不支援的寫法：{type(node).__name__}（只能算數學式）")
+
+
+def evaluate(expr: str, env: dict) -> tuple[str, float]:
+    expr = expr.strip()
+    if not expr or len(expr) > MAX_EXPR:
+        raise CalcError(f"式子是空的或超過 {MAX_EXPR} 字元")
+    name = None
+    if "=" in expr and not any(op in expr for op in ("==", "<=", ">=", "!=")):
+        name, expr = (x.strip() for x in expr.split("=", 1))
+        if not NAME_OK(name):
+            raise CalcError(f"變數名稱不合法：{name}")
+    try:
+        tree = ast.parse(expr, mode="eval")
+    except SyntaxError:
+        raise CalcError(f"式子寫法錯誤：{expr}")
+    value = _eval(tree, env)
+    if name:
+        env[name] = value
+    return (f"{name} = {expr}" if name else expr), value
+
+
+def fmt(v) -> str:
+    if isinstance(v, int):
+        return str(v)
+    return f"{v:.10g}"
+
+
+def main(argv: list[str]) -> int:
+    if not argv or argv[0] in ("-h", "--help"):
+        print(__doc__.strip())
+        return 0 if argv else 2
+    env: dict = {}
+    for arg in argv:
+        for part in arg.split(";"):
+            if not part.strip():
+                continue
+            try:
+                label, value = evaluate(part, env)
+            except CalcError as e:
+                print(f"錯誤：{e}", file=sys.stderr)
+                return 2
+            print(f"{label} = {fmt(value)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

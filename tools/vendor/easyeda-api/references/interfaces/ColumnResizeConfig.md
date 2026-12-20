@@ -1,1 +1,142 @@
-IyBDb2x1bW5SZXNpemVDb25maWcgaW50ZXJmYWNlCgrliJflrr3mi5bmi73phY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgQ29sdW1uUmVzaXplQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttaW5XaWR0aD9dKC4vQ29sdW1uUmVzaXplQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5pyA5bCP5YiX5a6977yIcHjvvInvvIzpu5jorqQgMjUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vQ29sdW1uUmVzaXplQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCihpbmZvOiB7IGNvbEtleTogc3RyaW5nOyB3aWR0aDogbnVtYmVyIH0pID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWIl+WuveWPmOabtOmAmuefpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BlcnNpc3Q/XSguL0NvbHVtblJlc2l6ZUNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmjIHkuYXljJbliJflrr3liLAgbG9jYWxTdG9yYWdl77yM6buY6K6kIHRydWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdG9yYWdlS2V5P10oLi9Db2x1bW5SZXNpemVDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmjIHkuYXljJblrZjlgqgga2V5Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG1pbndpZHRoCgojIENvbHVtblJlc2l6ZUNvbmZpZy5taW5XaWR0aCBwcm9wZXJ0eQoK5pyA5bCP5YiX5a6977yIcHjvvInvvIzpu5jorqQgMjUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptaW5XaWR0aD86IG51bWJlcjsKYGBgCgojIyMgb25jaGFuZ2UKCiMgQ29sdW1uUmVzaXplQ29uZmlnLm9uQ2hhbmdlIHByb3BlcnR5CgrliJflrr3lj5jmm7TpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkNoYW5nZT86IChpbmZvOiB7IGNvbEtleTogc3RyaW5nOyB3aWR0aDogbnVtYmVyIH0pID0+IHZvaWQ7CmBgYAoKIyMjIHBlcnNpc3QKCiMgQ29sdW1uUmVzaXplQ29uZmlnLnBlcnNpc3QgcHJvcGVydHkKCuaYr+WQpuaMgeS5heWMluWIl+WuveWIsCBsb2NhbFN0b3JhZ2XvvIzpu5jorqQgdHJ1ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBlcnNpc3Q/OiBib29sZWFuOwpgYGAKCiMjIyBzdG9yYWdla2V5CgojIENvbHVtblJlc2l6ZUNvbmZpZy5zdG9yYWdlS2V5IHByb3BlcnR5CgrmjIHkuYXljJblrZjlgqgga2V5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RvcmFnZUtleT86IHN0cmluZzsKYGBgCg==
+# ColumnResizeConfig interface
+
+列宽拖拽配置
+
+## Signature
+
+```typescript
+interface ColumnResizeConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[minWidth?](./ColumnResizeConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 最小列宽（px），默认 25
+
+</td></tr>
+<tr><td>
+
+[onChange?](./ColumnResizeConfig.md)
+
+</td><td>
+
+</td><td>
+
+(info: { colKey: string; width: number }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 列宽变更通知
+
+</td></tr>
+<tr><td>
+
+[persist?](./ColumnResizeConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否持久化列宽到 localStorage，默认 true
+
+</td></tr>
+<tr><td>
+
+[storageKey?](./ColumnResizeConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 持久化存储 key
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### minwidth
+
+# ColumnResizeConfig.minWidth property
+
+最小列宽（px），默认 25
+
+## Signature
+
+```typescript
+minWidth?: number;
+```
+
+### onchange
+
+# ColumnResizeConfig.onChange property
+
+列宽变更通知
+
+## Signature
+
+```typescript
+onChange?: (info: { colKey: string; width: number }) => void;
+```
+
+### persist
+
+# ColumnResizeConfig.persist property
+
+是否持久化列宽到 localStorage，默认 true
+
+## Signature
+
+```typescript
+persist?: boolean;
+```
+
+### storagekey
+
+# ColumnResizeConfig.storageKey property
+
+持久化存储 key
+
+## Signature
+
+```typescript
+storageKey?: string;
+```

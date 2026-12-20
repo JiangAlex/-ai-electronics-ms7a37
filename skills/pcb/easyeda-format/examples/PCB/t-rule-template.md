@@ -1,1 +1,15 @@
-IyBUUnVsZVRlbXBsYXRlIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJSVUxFX1RFTVBMQVRFIiwidGlja2V0IjoxLCJpZCI6IlJVTEVfVEVNUExBVEUifXx8eyJuYW1lIjoiSkxDUENCIENhcGFiaWxpdHkoSGlnaCBGcmVxdWVuY3kgQm9hcmQpIn0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3J1bGVfdGVtcGxhdGUubWQpCgo=
+# TRuleTemplate 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"RULE_TEMPLATE","ticket":1,"id":"RULE_TEMPLATE"}||{"name":"JLCPCB Capability(High Frequency Board)"}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/rule_template.md)
+

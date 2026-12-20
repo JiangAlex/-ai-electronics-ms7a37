@@ -1,1 +1,15 @@
-IyBUUGNiQXR0ciDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiQVRUUiIsInRpY2tldCI6MTkwOTY5LCJpZCI6IjhiMDNkMjg5YTdjMDQyYWNiZmNlMTUifXx8eyJwYXJ0aXRpb25JZCI6IiIsImdyb3VwSWQiOiIwIiwicGFyZW50SWQiOiI4YjAzZDI4OWE3YzA0MmFjIiwibGF5ZXJJZCI6MywieCI6ODg0Ni4zNjYxLCJ5IjoxOTU5Mi4wODYyLCJrZXkiOiJEZXNpZ25hdG9yIiwidmFsdWUiOiJDNCIsImtleVZpc2libGUiOmZhbHNlLCJ2YWx1ZVZpc2libGUiOnRydWUsImZvbnRGYW1pbHkiOiJkZWZhdWx0IiwiZm9udFNpemUiOjQ1LCJzdHJva2VXaWR0aCI6NiwiYm9sZCI6ZmFsc2UsIml0YWxpYyI6ZmFsc2UsIm9yaWdpbiI6IkxFRlRfQk9UVE9NIiwiYW5nbGUiOjkwLCJyZXZlcnNlIjpmYWxzZSwiZXhwYW5zaW9uIjowLCJtaXJyb3IiOmZhbHNlLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOjE1fQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvYXR0ci5tZCkKCg==
+# TPcbAttr 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"ATTR","ticket":190969,"id":"8b03d289a7c042acbfce15"}||{"partitionId":"","groupId":"0","parentId":"8b03d289a7c042ac","layerId":3,"x":8846.3661,"y":19592.0862,"key":"Designator","value":"C4","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/attr.md)
+

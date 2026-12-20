@@ -1,1 +1,40 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJ0aXRsZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWQjeensCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAic291cmNlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD58POadpea6kOW3peeoiyB1dWlkPmAg5Lik5q615byP77yI5bel56iL5bqT54us5pyJ77yJXG5cbuesrCAxIOauteaYr+ivpeadoeebruWcqOadpea6kOW3peeoi+mHjOeahCB1dWlk77yM56ysIDIg5q615pivKirmnaXmupDlt6XnqIvnmoQgdXVpZCoqXG7vvIjnnJ/mnLrlvaLlpoIgYFwiMmViN2I4OWQ4OTExMzVlY3xiYWM2ZTM3Nzk4Mjg0MjM5YmVkYWU2NTNhODg3NDAxNlwiYO+8ieOAglxuKirlt6XnqIvlhoXoh6rlu7rmnaHnm67kuLrnqbrkuLIqKuOAglxuXG7or7vlj5bnq6/mi7/lroPljrvlk6rmn6XvvJrmjIkgYHxgIOWIh+W8gOaIkCBgW+adoeebriB1dWlkLCDlupPmoIfor4ZdYO+8jOWGjeeUqOesrCAyIOauteW9kyAqKmBwYXRoYO+8iOW6k+agh+ivhu+8iSoqXG7ljrvpgqPkuKrlupPph4zmjInnrKwgMSDmrrXlj5bmnaHnm64g4oCU4oCUIOesrCAyIOautSoq5LiN5piv5paH5Lu26Lev5b6EKirjgIIiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgInRhZ3MiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLoh6rlrprkuYnliIbnsbsiLAogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJzdHJpbmciCiAgICAgIH0KICAgIH0sCiAgICAiaW1hZ2VzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Zu+54mH6ZO+5o6lIiwKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICB9CiAgICB9LAogICAgImF0dHJpYnV0ZXMiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlsZ7mgKciLAogICAgICAidHlwZSI6ICJvYmplY3QiCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAidGl0bGUiLAogICAgInNvdXJjZSIsCiAgICAidGFncyIsCiAgICAiaW1hZ2VzIiwKICAgICJhdHRyaWJ1dGVzIgogIF0sCiAgImRlc2NyaXB0aW9uIjogIuWZqOS7tiBNRVRBIOexu+Wei1xuXG7lmajku7bmlofmoaPvvIhgREVWSUNFYO+8ieeahCBNRVRBIOihjO+8jOS4gOihjOS4gOadoe+8iGB0eXBlOlwiTUVUQVwiYO+8ie+8muWZqOS7tuW6k+adoeebrueahOWFg+aVsOaNruKAlOKAlFxu5ZCN56ew44CB5YiG57G75qCH562+44CB5Zu+54mH77yM5Lul5Y+K5LiA5bygKiroh6rnlLHplK7lgLzlsZ7mgKfooagqKiBgYXR0cmlidXRlc2DvvIhWYWx1ZSAvIE1hbnVmYWN0dXJlciDkuYvnsbvnmoTorr7orqHlsZ7mgKfpg73lnKjov5nph4zvvInjgIJcbuWcqOWQhOexu+aWh+aho+eahCBNRVRBIOmHjO+8jOWPquacieWZqOS7tuW4pui/meW8oOiHqueUseWxnuaAp+ihqOOAglxuXG7lmajku7bmlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIGBUU2luZ2xldG9uRWxlbWVudElkYO+8ieOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "title": {
+      "description": "名称",
+      "type": "string"
+    },
+    "source": {
+      "description": "来源：`<来源条目 uuid>|<来源工程 uuid>` 两段式（工程库独有）\n\n第 1 段是该条目在来源工程里的 uuid，第 2 段是**来源工程的 uuid**\n（真机形如 `\"2eb7b89d891135ec|bac6e37798284239bedae653a8874016\"`）。\n**工程内自建条目为空串**。\n\n读取端拿它去哪查：按 `|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）**\n去那个库里按第 1 段取条目 —— 第 2 段**不是文件路径**。",
+      "type": "string"
+    },
+    "tags": {
+      "description": "自定义分类",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "images": {
+      "description": "图片链接",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attributes": {
+      "description": "属性",
+      "type": "object"
+    }
+  },
+  "required": [
+    "title",
+    "source",
+    "tags",
+    "images",
+    "attributes"
+  ],
+  "description": "器件 META 类型\n\n器件文档（`DEVICE`）的 META 行，一行一条（`type:\"META\"`）：器件库条目的元数据——\n名称、分类标签、图片，以及一张**自由键值属性表** `attributes`（Value / Manufacturer 之类的设计属性都在这里）。\n在各类文档的 META 里，只有器件带这张自由属性表。\n\n器件文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 `TSingletonElementId`）。"
+}

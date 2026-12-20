@@ -1,1 +1,58 @@
-CnNlc3Npb25faWQ6IDIwMjYxMjExXzE1MDM0MV85MjY3NTMK56ysIDEyIOiqsuWujOaIkO+8jOWbnuWgseWmguS4i+OAggoK44CQ56ysIDEyIOiqsiAxMi4zIOWujOaIkOWgseWRiuOAkQoK5bCI5qGI6Lev5b6R77yaL2hvbWUvYWxleF9jaGlhbmcvRG9jdW1lbnRzL0Vhc3lFREEtUHJvL3Byb2plY3RzL3dzLWVzcDMyczMtbGNkMjgtcHJhY3RpY2Uvd3MtZXNwMzJzMy1sY2QyOC1wcmFjdGljZS5lcHJqMwrljp/nkIblnJbpoIEgVVVJRO+8mjYzZjQ3OTE0MmQ1OTdjZGTvvIhpbml0X2RvY3Mg5Zue5aCxIHBhZ2VOYW1lIFAx44CBc2NoZW1hdGljVXVpZCBiOTc0OTgyZTM1ODZhYzhh44CBcGNiVXVpZCA2YjRlYjk0NTU1MDYxNGFm77ybY3JlYXRlZD1mYWxzZe+8jOS7o+ihqOayv+eUqOaXouaciemgge+8iQpTZXNzaW9u77yaNzA2NmVmNzYtNzFmOC00NDdiLThjOWEtZTNjMmE3MDM3NmM277yI5beyIHNlc3Npb24uY2xvc2UgKyBkZXN0cm9577yMc2Vzc2lvbi5saXN0IOmhr+ekuiBzdGF0dXM9Y2xvc2Vk77yJCgrln7fooYzmraXpqZ/oiIfntZDmnpwKMS4gb3Blbu+8iGhlYWRsZXNz77yJ4oaSIG9rCjIuIGluaXRfZG9jcy5qcyDihpIgcGFnZVV1aWQg56K66KqNID0gNjNmNDc5MTQyZDU5N2NkZAozLiBsZXNzb24xMl9wYXJ0MS5qcyDihpIgbWlzbWF0Y2hlczogW10KNC4gbGVzc29uMTJfcGFydDIuanMg4oaSIG1pc21hdGNoZXM6IFtdCjUuIGxlc3NvbjEyX3BhcnQzLmpzIOKGkiBtaXNtYXRjaGVzOiBbXQo2LiBjaGVjay5qcyDihpIgZXJjUGFzcz10cnVl44CBc2hvcnRlZD0w44CBZXJjQ291bnQ9NAo3LiBzZXNzaW9uLmNsb3Nl77yIZGVzdHJveT10cnVl77yJ4oaSIHN0YXR1cyBjbG9zZWQKCuWFg+S7tuiIh+aWmeiZn++8iOacrOiqsiAyMiDlgIvvvIzlhajpg6jkvp0gMTIuMiDooajmoLzjgIFhcmdzIOacquS/ruaUue+8iQotIFU1IEVTUDMyLVMzUjggQzI5MTMxOTQgKDUyMCwtNDgwKSByb3QgMAotIFkyIDQwTUh6IEM0NzA4OTQwMSAoOTAwLC0zNTApIHJvdCAwCi0gSjMgVS5GTCBJUEVYIEM0MzQ4MDggKDEyMzAsLTM5MCkgcm90IDAKLSBKNCDpmbbnk7flpKnnt5ogQzI4Mzg4NDIgKDE0MzAsLTM2MCkgcm90IDAKLSBMMiAyNG5IIEMyNzk4MjAgKDE2MjAsLTM0MCkgcm90IDAKLSBMMyAybkjvvIjmm7/ku6PlrpjmlrkgMm5I77yM5o6l6IWz55u45ZCM77yJQzU3OTg4MDIgKDE4NDAsLTM2MCkgcm90IDI3MAotIEMxNCBOQ+KGkjEwMG5GIEMzMDczMzEgKDE5NDAsLTM2MCkgcm90IDI3MAotIEMxNSBOQ+KGkjEwMG5GIEMzMDczMzEgKDIwNDAsLTM2MCkgcm90IDI3MAotIEMxNyAxMHBGIEMzMjk0OSAoMjE0MCwtMzYwKSByb3QgMjcwCi0gQzIwIDEwcEYgQzMyOTQ5ICgyMjQwLC0zNjApIHJvdCAyNzAKLSBDMjEgMTAwbkYgQzMwNzMzMSAoMjM0MCwtMzYwKSByb3QgOTAKLSBDMjIgMTAwbkYgQzMwNzMzMSAoMjQ0MCwtMzYwKSByb3QgOTAKLSBDMjMgMTBuRiBDMTUxOTUgKDI1NDAsLTM2MCkgcm90IDkwCi0gQzI0IDF1RiBDNTI5MjMgKDI2NDAsLTM2MCkgcm90IDkwCi0gQzI1IDEwMG5GIEMzMDczMzEgKDI3NDAsLTM2MCkgcm90IDkwCi0gQzI2IDF1RiBDNTI5MjMgKDI4NDAsLTM2MCkgcm90IDkwCi0gQzI3IDEwdUYgQzE5NzAyICgyOTQwLC0zNjApIHJvdCA5MAotIFIxMyAwUiAzLXBhZO+8iDPohbPlpKnnt5rliIfmj5vmm7/ku6PvvIlDNTA0NyAoMzEzMCwtMzYwKSByb3QgMAotIFIxNCAwUiBDMTcxNjggKDM0MzAsLTM0MCkgcm90IDAKLSBSMTUgNDk5UiBDNDEyNSAoMzcyMCwtMzQwKSByb3QgMAotIFIxNiAyMlIgQzI1MDkyICg0MDEwLC0zNDApIHJvdCAwCi0gUjE3IDIyUiBDMjUwOTIgKDQyNjAsLTM0MCkgcm90IDAKCkVSQyDmkZjopoHvvIhjaGVjay5qc++8iQotIGVyY1Bhc3M6IHRydWXvvIxlcmNDb3VudDogNO+8jHNob3J0ZWQ6IDAKLSBTSE9XREFORExJTkcgw5cy77yIJDFONDAz44CBJDFONDg377yJ77ya57ay6Lev5Y+q5pyJ5LiA56uv77yM5bGs5YW25LuW5Y2A5aGK5bCa5pyq55Wr5a6M77yM5q2j5bi454++6LGhCi0gTkVUT0JKRUNUT05HUklEIMOXMu+8iEdHTkQgw5cy77yJ77yaR0dORCDntrLot6/nianku7bmnKrokL3lnKjmoLzpu57kuIrvvIzlsazlhYjliY3oqrLnqIvvvIhVNyDpn7PoqIrljYDjgIFVOCBjb2RlYyDljYDvvInml6LmnInlhaflrrnvvIzkuI3lnKjmnKzoqrLljYDloYrvvIzmnKrkv67mlLkKLSDnhKEgR0xPQkFMTkVUU0hPUlRFROOAgeeEoSBBVFRSTUFUQ0hDT0RFIOetieWFtuS7luitpuWRigoK6YGH5Yiw55qE6Yyv6Kqk5Y6f5paHCi0g5LiA5qyhIHRvb2xfY2FsbCDlsaTnmoTlj4PmlbjpgbrmvI/vvIjmiJHoh6rlt7HmvI/kuoYgcGF0aO+8ie+8jOmdniBFYXN5RURBIOmMr+iqpO+8muijnOS4iiBwYXRoPWludm9rZSDlvozmraPluLgKLSBzZXNzaW9uLmNsb3NlIOesrOS4gOasoeWbniBJTlZBTElEX0FSR1M6ICJzZXNzaW9uIGlzIHJlcXVpcmVkIu+8iHNlc3Npb24g6ZyA5pS+5ZyoIGlucHV0IOWxpOiAjOmdnuagueWxpO+8ie+8jOijnOS4iiBpbnB1dC5zZXNzaW9uIOW+jOaIkOWKnwoK5pyq6amX6K2JL+W+heeiuuiqjQotIOaIkeacquiHquihjOmpl+itiSBDMTUg5a6Y5pa554K6IE5D44CBQzE0L0MxNSDmlL4gMTAwbkYg55qE5Y+W5o2o77yI5rK/55So6ICB5bir6KGo5qC86IiH56iL5byP5o6l57ea77yJCi0gR0dORCDlhannrYYgTkVUT0JKRUNUT05HUklEIOaYr+WQpuimgeS/ru+8jOiri+iAgeW4q+aMh+ekugoK5pyq5YuV5YmN6Z2i6Kqy56iL5Y2A5aGK44CB5pyqIGdpdCBjb21taXTjgIHmnKrkvb/nlKggdGVybWluYWwg56KwIEVhc3lFREHjgIHmnKrmlLkgYXJnc+OAggo=
+
+session_id: 20261211_150341_926753
+第 12 課完成，回報如下。
+
+【第 12 課 12.3 完成報告】
+
+專案路徑：/home/alex_chiang/Documents/EasyEDA-Pro/projects/ws-esp32s3-lcd28-practice/ws-esp32s3-lcd28-practice.eprj3
+原理圖頁 UUID：63f479142d597cdd（init_docs 回報 pageName P1、schematicUuid b974982e3586ac8a、pcbUuid 6b4eb945550614af；created=false，代表沿用既有頁）
+Session：7066ef76-71f8-447b-8c9a-e3c2a70376c6（已 session.close + destroy，session.list 顯示 status=closed）
+
+執行步驟與結果
+1. open（headless）→ ok
+2. init_docs.js → pageUuid 確認 = 63f479142d597cdd
+3. lesson12_part1.js → mismatches: []
+4. lesson12_part2.js → mismatches: []
+5. lesson12_part3.js → mismatches: []
+6. check.js → ercPass=true、shorted=0、ercCount=4
+7. session.close（destroy=true）→ status closed
+
+元件與料號（本課 22 個，全部依 12.2 表格、args 未修改）
+- U5 ESP32-S3R8 C2913194 (520,-480) rot 0
+- Y2 40MHz C47089401 (900,-350) rot 0
+- J3 U.FL IPEX C434808 (1230,-390) rot 0
+- J4 陶瓷天線 C2838842 (1430,-360) rot 0
+- L2 24nH C279820 (1620,-340) rot 0
+- L3 2nH（替代官方 2nH，接腳相同）C5798802 (1840,-360) rot 270
+- C14 NC→100nF C307331 (1940,-360) rot 270
+- C15 NC→100nF C307331 (2040,-360) rot 270
+- C17 10pF C32949 (2140,-360) rot 270
+- C20 10pF C32949 (2240,-360) rot 270
+- C21 100nF C307331 (2340,-360) rot 90
+- C22 100nF C307331 (2440,-360) rot 90
+- C23 10nF C15195 (2540,-360) rot 90
+- C24 1uF C52923 (2640,-360) rot 90
+- C25 100nF C307331 (2740,-360) rot 90
+- C26 1uF C52923 (2840,-360) rot 90
+- C27 10uF C19702 (2940,-360) rot 90
+- R13 0R 3-pad（3腳天線切換替代）C5047 (3130,-360) rot 0
+- R14 0R C17168 (3430,-340) rot 0
+- R15 499R C4125 (3720,-340) rot 0
+- R16 22R C25092 (4010,-340) rot 0
+- R17 22R C25092 (4260,-340) rot 0
+
+ERC 摘要（check.js）
+- ercPass: true，ercCount: 4，shorted: 0
+- SHOWDANDLING ×2（$1N403、$1N487）：網路只有一端，屬其他區塊尚未畫完，正常現象
+- NETOBJECTONGRID ×2（GGND ×2）：GGND 網路物件未落在格點上，屬先前課程（U7 音訊區、U8 codec 區）既有內容，不在本課區塊，未修改
+- 無 GLOBALNETSHORTED、無 ATTRMATCHCODE 等其他警告
+
+遇到的錯誤原文
+- 一次 tool_call 層的參數遺漏（我自己漏了 path），非 EasyEDA 錯誤：補上 path=invoke 後正常
+- session.close 第一次回 INVALID_ARGS: "session is required"（session 需放在 input 層而非根層），補上 input.session 後成功
+
+未驗證/待確認
+- 我未自行驗證 C15 官方為 NC、C14/C15 放 100nF 的取捨（沿用老師表格與程式接線）
+- GGND 兩筆 NETOBJECTONGRID 是否要修，請老師指示
+
+未動前面課程區塊、未 git commit、未使用 terminal 碰 EasyEDA、未改 args。

@@ -1,1 +1,38 @@
-IyBFcnJvciBIYW5kbGluZwoKIyMgRGlzYWJsZSBFeHRlbnNpb25zIGFuZCBTY3JpcHRpbmcgU3lzdGVtcyBHbG9iYWxseQoKV2hlbiB5b3UgZW5jb3VudGVyIGFuIGV4Y2VwdGlvbiBjYXVzZWQgYnkgYW4gZXh0ZW5zaW9uIHRoYXQgcHJldmVudHMgeW91IGZyb20gcmVtb3ZpbmcgdGhlIGV4dGVuc2lvbiB0aHJvdWdoIHRoZSBub3JtYWwgcm91dGUgKHN1Y2ggYXMgY29ycnVwdGVkIG9yIG1hc2tlZCBkYXRhIGluIHRoZSB0b3AgbWVudSBiYXIsIG9yIGFuIHVuaW5zdGFsbCByZXR1cm5pbmcgYW4gZXJyb3IpLCB5b3UgY2FuIGdsb2JhbGx5IGRpc2FibGUgdGhlIGV4dGVuc2lvbiBhbmQgdGhlIHNjcmlwdGluZyBzeXN0ZW0gYnkgYWRkaW5nIHRoZSBgc2FmZXR5TW9kZT10cnVlYCBwYXJhbWV0ZXIgd2l0aGluIHRoZSBVUkwgb2YgdGhlIEVhc3lFREEgUHJvZmVzc2lvbmFsIGVkaXRvcjoKCmBgYGRpZmYKLSBodHRwczovL3Byby5lYXN5ZWRhLmNvbS9lZGl0b3IKKyBodHRwczovL3Byby5lYXN5ZWRhLmNvbS9lZGl0b3I/c2FmZXR5TW9kZT10cnVlCmBgYAoKOjo6IHRpcAoKSWYgeW91IHdpc2ggdG8gZW50ZXIgZGVidWcgbW9kZSBhdCB0aGUgc2FtZSB0aW1lLCB5b3UgY2FuIGFkZCB0aGUgYGNsbD1kZWJ1Z2AgcGFyYW1ldGVyIGFnYWluOgoKYGBgZGlmZgotIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tL2VkaXRvcj9zYWZldHlNb2RlPXRydWUKKyBodHRwczovL3Byby5lYXN5ZWRhLmNvbS9lZGl0b3I/c2FmZXR5TW9kZT10cnVlJmNsbD1kZWJ1ZwpgYGAKCjo6OgoKIyMgUmVtb3ZlIEFsbCBFeHRlbnNpb25zIEdsb2JhbGx5Cgo6OjogZGFuZ2VyCgoqKkRBTkdFUk9VUyEqKiBBbGwgeW91ciBpbnN0YWxsZWQgZXh0ZW5zaW9ucyBhbmQgc3RhbmRhbG9uZSBzY3JpcHRzIHdpbGwgYmUgcmVtb3ZlZCBhbmQgY2Fubm90IGJlIHJlY292ZXJlZC4gVGhpcyBtZXRob2Qgc2hvdWxkIG9ubHkgYmUgdXNlZCBpZiBhIHNlcmlvdXMgZXJyb3IgaXMgY29uZmlybWVkIHRvIGJlIGNhdXNlZCBieSBhbiBleHRlbnNpb24gYW5kIGNhbm5vdCBiZSByZXNvbHZlZCBieSBjb252ZW50aW9uYWwgbWVhbnMuCgo6OjoKCjo6OiBkZXRhaWxzIFRoYW5vcyBtb2RlIHN3aXRjaAoKYGBgZGlmZgotIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tL2VkaXRvcgorIGh0dHBzOi8vcHJvLmVhc3llZGEuY29tL2VkaXRvcj9EQU5HRVJPVVNfT1BFUkFUSU9OX0RlbGV0ZUV4dGVuc2lvblN0b3JhZ2U9dHJ1ZQpgYGAKCjo6Ogo=
+# Error Handling
+
+## Disable Extensions and Scripting Systems Globally
+
+When you encounter an exception caused by an extension that prevents you from removing the extension through the normal route (such as corrupted or masked data in the top menu bar, or an uninstall returning an error), you can globally disable the extension and the scripting system by adding the `safetyMode=true` parameter within the URL of the EasyEDA Professional editor:
+
+```diff
+- https://pro.easyeda.com/editor
++ https://pro.easyeda.com/editor?safetyMode=true
+```
+
+::: tip
+
+If you wish to enter debug mode at the same time, you can add the `cll=debug` parameter again:
+
+```diff
+- https://pro.easyeda.com/editor?safetyMode=true
++ https://pro.easyeda.com/editor?safetyMode=true&cll=debug
+```
+
+:::
+
+## Remove All Extensions Globally
+
+::: danger
+
+**DANGEROUS!** All your installed extensions and standalone scripts will be removed and cannot be recovered. This method should only be used if a serious error is confirmed to be caused by an extension and cannot be resolved by conventional means.
+
+:::
+
+::: details Thanos mode switch
+
+```diff
+- https://pro.easyeda.com/editor
++ https://pro.easyeda.com/editor?DANGEROUS_OPERATION_DeleteExtensionStorage=true
+```
+
+:::

@@ -1,1 +1,119 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRMaWJyYXJ5SXRlbUluZm8gaW50ZXJmYWNlCgrlmajku7blhbPogZTnmoTlupPpobnkv6Hmga8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9QcmltaXRpdmVDb21wb25lbnRMaWJyYXJ5SXRlbUluZm8KYGBgCgojIyBSZW1hcmtzCgrnlKjkuo7mj4/ov7Dlmajku7blhbPogZTnmoTlupPlmajku7bjgIHlupPlsIHoo4XkuI7lupMgM0Qg5qih5Z6LCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW1JbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlhbPogZTlupPnmoQgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWU/XSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW1JbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudExpYnJhcnlJdGVtSW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bqT6aG555qEIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGlicmFyeXV1aWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW1JbmZvLmxpYnJhcnlVdWlkIHByb3BlcnR5CgrlhbPogZTlupPnmoQgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG5hbWUKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW1JbmZvLm5hbWUgcHJvcGVydHkKCuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHV1aWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50TGlicmFyeUl0ZW1JbmZvLnV1aWQgcHJvcGVydHkKCuW6k+mhueeahCBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IPCB\_PrimitiveComponentLibraryItemInfo interface
+
+器件关联的库项信息
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveComponentLibraryItemInfo
+```
+
+## Remarks
+
+用于描述器件关联的库器件、库封装与库 3D 模型
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./IPCB_PrimitiveComponentLibraryItemInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+关联库的 UUID
+
+</td></tr>
+<tr><td>
+
+[name?](./IPCB_PrimitiveComponentLibraryItemInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 名称
+
+</td></tr>
+<tr><td>
+
+[uuid](./IPCB_PrimitiveComponentLibraryItemInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+库项的 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# IPCB\_PrimitiveComponentLibraryItemInfo.libraryUuid property
+
+关联库的 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# IPCB\_PrimitiveComponentLibraryItemInfo.name property
+
+名称
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+### uuid
+
+# IPCB\_PrimitiveComponentLibraryItemInfo.uuid property
+
+库项的 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

@@ -1,1 +1,266 @@
-IyBTQ0hcX0RyYyBjbGFzcwoKU2NoZW1hdGljICZhbXA7IHN5bWJvbCAvIGRlc2lnbiBydWxlIGNoZWNrIChEUkMpIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU0NIX0RyYwpgYGAKCiMjIFJlbWFya3MKCkNoZWNrIGFuZCBzZXQgRFJDIHJ1bGVzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hlY2soc3RyaWN0LCB1c2VySW50ZXJmYWNlLCBpbmNsdWRlVmVyYm9zZUVycm9yKV0oLi9TQ0hfRHJjLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBDaGVjayBEUkMKCiBjbGkgLSDor7vnlLvluIPnrpflh7rnmoQgRFJDIOe7k+aenO+8m+WImuWGmeWujCBTb3VyY2UgQVBJIOaXtuWFiOiwg+eUqCBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjaGVjayhzdHJpY3QsIHVzZXJJbnRlcmZhY2UsIGluY2x1ZGVWZXJib3NlRXJyb3IpXSguL1NDSF9EcmMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENoZWNrIERSQwoKIGNsaSAtIOivu+eUu+W4g+eul+WHuueahCBEUkMg57uT5p6c77yb5Yia5YaZ5a6MIFNvdXJjZSBBUEkg5pe25YWI6LCD55SoIFt3YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRdKC4vU0NIX0RvY3VtZW50Lm1kKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgY2hlY2sKCiMgU0NIXF9EcmMuY2hlY2soKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNoZWNrIERSQwoKIGNsaSAtIOivu+eUu+W4g+eul+WHuueahCBEUkMg57uT5p6c77yb5Yia5YaZ5a6MIFNvdXJjZSBBUEkg5pe25YWI6LCD55SoIFt3YWl0Rm9yQWxsRG9jc0NvbnNpc3RlbnRdKC4vU0NIX0RvY3VtZW50Lm1kKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNoZWNrKAoJc3RyaWN0OiBib29sZWFuLAoJdXNlckludGVyZmFjZTogYm9vbGVhbiwKCWluY2x1ZGVWZXJib3NlRXJyb3I6IGZhbHNlLAopOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpzdHJpY3QKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpXaGV0aGVyIHN0cmljdCBjaGVja2luZyBpcyBlbmFibGVkLiBUaGUgY3VycmVudCBzY2hlbWF0aWMgaXMgdW5pZm9ybWx5IGluIHN0cmljdCBjaGVja2luZyBtb2RlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp1c2VySW50ZXJmYWNlCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKV2hldGhlciB0byBzaG93IHRoZSBVSSAob3BlbiB0aGUgYm90dG9tIERSQyB3aW5kb3cpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgppbmNsdWRlVmVyYm9zZUVycm9yCgo8L3RkPjx0ZD4KCmZhbHNlCgo8L3RkPjx0ZD4KCldoZXRoZXIgdG8gaW5jbHVkZSBkZXRhaWxlZCBlcnJvciBpbmZvcm1hdGlvbiBpbiB0aGUgcmV0dXJuIHZhbHVlLiBJZiBpdCBpcyBgdHJ1ZWA8IS0tIC0tPiwgdGhlIHJldHVybiB2YWx1ZSB3aWxsIGFsd2F5cyBiZSBhbiBhcnJheQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBEUkMgY2hlY2sgcGFzc2VkCgojIyBSZW1hcmtzCgpcKlwq5L6d6LWW55S75biD6K6h566XXCpcKu+8muacrOaOpeWPo+WPlueahOaYr+eUu+W4g+mHjeW7uuWQjueahOe7k+aenOOAgue0p+majyBTb3VyY2UgQVBJIOWGmeWFpeS5i+WQjuiwg+eUqO+8jOmcgOWFiOeUqCBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkg562J55S75biD6JC956izCgpgaW5jbHVkZVZlcmJvc2VFcnJvcj10cnVlYCDml7bov5Tlm54gXCpcKuWIhue7hOagkVwqXCrvvIzpobblsYLmlbDnu4Tplb/luqbmmK/plJnor68gXCpcKuexu+WIq+aVsFwqXCog6ICM6Z2e6ZSZ6K+v5oC75pWw77ybIGBpbmNsdWRlVmVyYm9zZUVycm9yPWZhbHNlYCDnm7TmjqXov5Tlm57pl6jnpoHluIPlsJTlgLzvvIjpnZ7kuqTkupLmiafooYzmlrnlvI/vvJpgY2hlY2soc3RyaWN0LCBmYWxzZSwgZmFsc2UpYDwhLS0gLS0+77yJCgpcKlwq5biD5bCU5qih5byP5LiLIHdhcm5pbmcg5Lmf6K6h5Li65LiN6YCa6L+HXCpcKu+8mmBzdHJpY3Q9dHJ1ZWAg5pe277yMYHdhcm5pbmdgIOe6p+WIq+eahOi/neinhOmhueS4jiBgZXJyb3JgIOS4gOagt+S8muS9v+i/lOWbnuWAvOS4uiBgZmFsc2VgPCEtLSAtLT7vvIwg5Zug5q2k44CM5Y+q5pyJIHdhcm5pbmcg5Y206L+U5ZueIGBmYWxzZWA8IS0tIC0tPuOAjeaYr+espuWQiOmihOacn+eahOihjOS4uu+8jOS4jeaYr+e8uumZt++8m+mcgOimgeWMuuWIhiBlcnJvciAvIHdhcm5pbmcg5pe25Y+v5pS555SoIGBpbmNsdWRlVmVyYm9zZUVycm9yPXRydWVgIOaLv+WIsCBbSVNDSFxfRHJjRXJyb3JdKC4uL2ludGVyZmFjZXMvSVNDSF9EcmNFcnJvci5tZCkg5YiX6KGo77yM6Ieq6KGM5oyJICDov4fmu6TvvIhgJ2ZhdGFsRXJyb3InYCAvIGAnZXJyb3InYCAvIGAnd2FybidgPCEtLSAtLT7vvIkKCuWFuOWei+WcuuaZr++8muWOn+eQhuWbvuS4reWtmOWcqOWIu+aEj+S/neeVmeeahOacqui/nuaOpeW8leiEmu+8iGBDSEVDS0ZMT0FUUElOYDwhLS0gLS0+77yJ5pe277yM5Y2z5L6/6Zu2IGVycm9y77yM5biD5bCU6Zeo56aB5LuN5Li6IGBmYWxzZWA8IS0tIC0tPu+8myDov5nnsbvlt6XnqIvoi6Xlj6rlhbPlv4MgZXJyb3LvvIzlupTku6Xor6bnu4bmqKHlvI/nmoTov4fmu6Tnu5PmnpzkuLrlh4bvvIzkuI3opoHnm7TmjqXkvp3otZbluIPlsJTov5Tlm57lgLwKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yib5bu65rWL6K+V5Y6f55CG5Zu+5bm25omT5byA77yIRFJDIOS9nOeUqOS6juW9k+WJjea/gOa0u+eahOWOn+eQhuWbvu+8iQpjb25zdCBzY2hlbWF0aWNVdWlkID0gYXdhaXQgZWRhLmRtdF9TY2hlbWF0aWMuY3JlYXRlU2NoZW1hdGljKCk7CmF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxNTAwKSk7CmNvbnN0IHNjaEluZm8gPSBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5nZXRTY2hlbWF0aWNJbmZvKHNjaGVtYXRpY1V1aWQpOwphd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wub3BlbkRvY3VtZW50KHNjaEluZm8ucGFnZVswXS51dWlkKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDEwMDApKTsKCi8vIDIuIOivpue7huaooeW8j++8mui/lOWbnuWFqOmDqOi/neinhOmhue+8jOaXoOi/neinhOWImeS4uuepuuaVsOe7hApjb25zdCB2aW9sYXRpb25zID0gYXdhaXQgZWRhLnNjaF9EcmMuY2hlY2sodHJ1ZSwgZmFsc2UsIHRydWUpOwpjb25zb2xlLmxvZygndmlvbGF0aW9uQ291bnQ6JywgdmlvbGF0aW9ucy5sZW5ndGgpOwp2aW9sYXRpb25zLmZvckVhY2goKHYsIGkpID0+IHsKCWNvbnNvbGUubG9nKGBbJHtpfV1gLCB0eXBlb2YgdiA9PT0gJ3N0cmluZycgPyB2IDogSlNPTi5zdHJpbmdpZnkodikpOwp9KTsKCi8vIDMuIOW4g+WwlOaooeW8j++8muWPqui/lOWbnuaYr+WQpuWFqOmDqOmAmui/hwpjb25zdCBwYXNzZWQgPSBhd2FpdCBlZGEuc2NoX0RyYy5jaGVjayh0cnVlLCBmYWxzZSwgZmFsc2UpOwpjb25zb2xlLmxvZygnYWxsUGFzc2VkOicsIHBhc3NlZCk7CgovLyA0LiDmuIXnkIbmtYvor5Xljp/nkIblm74KYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKYXdhaXQgZWRhLmRtdF9TY2hlbWF0aWMuZGVsZXRlU2NoZW1hdGljKHNjaGVtYXRpY1V1aWQpOwpgYGAKCiMjIyBjaGVja18xCgojIFNDSFxfRHJjLmNoZWNrKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpDaGVjayBEUkMKCiBjbGkgLSDor7vnlLvluIPnrpflh7rnmoQgRFJDIOe7k+aenO+8m+WImuWGmeWujCBTb3VyY2UgQVBJIOaXtuWFiOiwg+eUqCBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjaGVjaygKCXN0cmljdDogYm9vbGVhbiwKCXVzZXJJbnRlcmZhY2U6IGJvb2xlYW4sCglpbmNsdWRlVmVyYm9zZUVycm9yOiB0cnVlLAopOiBQcm9taXNlPEFycmF5PElTQ0hfRHJjRXJyb3I+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc3RyaWN0Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKV2hldGhlciBzdHJpY3QgY2hlY2tpbmcgaXMgZW5hYmxlZC4gVGhlIGN1cnJlbnQgc2NoZW1hdGljIGlzIHVuaWZvcm1seSBpbiBzdHJpY3QgY2hlY2tpbmcgbW9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKdXNlckludGVyZmFjZQoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCldoZXRoZXIgdG8gc2hvdyB0aGUgVUkgKG9wZW4gdGhlIGJvdHRvbSBEUkMgd2luZG93KQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaW5jbHVkZVZlcmJvc2VFcnJvcgoKPC90ZD48dGQ+Cgp0cnVlCgo8L3RkPjx0ZD4KCldoZXRoZXIgdG8gaW5jbHVkZSBkZXRhaWxlZCBlcnJvciBpbmZvcm1hdGlvbiBpbiB0aGUgcmV0dXJuIHZhbHVlLiBJZiBpdCBpcyBgdHJ1ZWA8IS0tIC0tPiwgdGhlIHJldHVybiB2YWx1ZSB3aWxsIGFsd2F5cyBiZSBhbiBhcnJheS4gQUREIHNpbmNlIEVEQSB2NC4yCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lTQ0hcX0RyY0Vycm9yXSguLi9pbnRlcmZhY2VzL0lTQ0hfRHJjRXJyb3IubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKRGV0YWlsZWQgcmVzdWx0cyBvZiB0aGUgRFJDIGNoZWNrCgojIyBSZW1hcmtzCgpcKlwq5L6d6LWW55S75biD6K6h566XXCpcKu+8muacrOaOpeWPo+WPlueahOaYr+eUu+W4g+mHjeW7uuWQjueahOe7k+aenOOAgue0p+majyBTb3VyY2UgQVBJIOWGmeWFpeS5i+WQjuiwg+eUqO+8jOmcgOWFiOeUqCBbd2FpdEZvckFsbERvY3NDb25zaXN0ZW50XSguL1NDSF9Eb2N1bWVudC5tZCkg562J55S75biD6JC956izCgpgc3RyaWN0PXRydWVgIOaXtiBgd2FybmluZ2Ag5ZCM5qC36K6h5YWl5LiN6YCa6L+H77yM5Zug5q2k5pys6YeN6L296L+U5Zue55qE5YiX6KGo5Y+v6IO95YWo6YOo5pivIGB0eXBlOiAnd2FybidgIOeahOmhue+8myDosIPnlKjmlrnpnIDoh6rooYzmjIkgIOi/h+a7pOWQjuWIpOWumgo=
+# SCH\_Drc class
+
+Schematic &amp; symbol / design rule check (DRC) class
+
+## Signature
+
+```typescript
+class SCH_Drc
+```
+
+## Remarks
+
+Check and set DRC rules
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[check(strict, userInterface, includeVerboseError)](./SCH_Drc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Check DRC
+
+ cli - 读画布算出的 DRC 结果；刚写完 Source API 时先调用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+</td></tr>
+<tr><td>
+
+[check(strict, userInterface, includeVerboseError)](./SCH_Drc.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Check DRC
+
+ cli - 读画布算出的 DRC 结果；刚写完 Source API 时先调用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### check
+
+# SCH\_Drc.check() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Check DRC
+
+ cli - 读画布算出的 DRC 结果；刚写完 Source API 时先调用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+## Signature
+
+```typescript
+function check(
+	strict: boolean,
+	userInterface: boolean,
+	includeVerboseError: false,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+strict
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether strict checking is enabled. The current schematic is uniformly in strict checking mode
+
+</td></tr>
+<tr><td>
+
+userInterface
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether to show the UI (open the bottom DRC window)
+
+</td></tr>
+<tr><td>
+
+includeVerboseError
+
+</td><td>
+
+false
+
+</td><td>
+
+Whether to include detailed error information in the return value. If it is `true`<!-- -->, the return value will always be an array
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the DRC check passed
+
+## Remarks
+
+\*\*依赖画布计算\*\*：本接口取的是画布重建后的结果。紧随 Source API 写入之后调用，需先用 [waitForAllDocsConsistent](./SCH_Document.md) 等画布落稳
+
+`includeVerboseError=true` 时返回 \*\*分组树\*\*，顶层数组长度是错误 \*\*类别数\*\* 而非错误总数； `includeVerboseError=false` 直接返回门禁布尔值（非交互执行方式：`check(strict, false, false)`<!-- -->）
+
+\*\*布尔模式下 warning 也计为不通过\*\*：`strict=true` 时，`warning` 级别的违规项与 `error` 一样会使返回值为 `false`<!-- -->， 因此「只有 warning 却返回 `false`<!-- -->」是符合预期的行为，不是缺陷；需要区分 error / warning 时可改用 `includeVerboseError=true` 拿到 [ISCH\_DrcError](../interfaces/ISCH_DrcError.md) 列表，自行按  过滤（`'fatalError'` / `'error'` / `'warn'`<!-- -->）
+
+典型场景：原理图中存在刻意保留的未连接引脚（`CHECKFLOATPIN`<!-- -->）时，即便零 error，布尔门禁仍为 `false`<!-- -->； 这类工程若只关心 error，应以详细模式的过滤结果为准，不要直接依赖布尔返回值
+
+## Example
+
+```javascript
+// 1. 创建测试原理图并打开（DRC 作用于当前激活的原理图）
+const schematicUuid = await eda.dmt_Schematic.createSchematic();
+await new Promise(r => setTimeout(r, 1500));
+const schInfo = await eda.dmt_Schematic.getSchematicInfo(schematicUuid);
+await eda.dmt_EditorControl.openDocument(schInfo.page[0].uuid);
+await new Promise(r => setTimeout(r, 1000));
+
+// 2. 详细模式：返回全部违规项，无违规则为空数组
+const violations = await eda.sch_Drc.check(true, false, true);
+console.log('violationCount:', violations.length);
+violations.forEach((v, i) => {
+	console.log(`[${i}]`, typeof v === 'string' ? v : JSON.stringify(v));
+});
+
+// 3. 布尔模式：只返回是否全部通过
+const passed = await eda.sch_Drc.check(true, false, false);
+console.log('allPassed:', passed);
+
+// 4. 清理测试原理图
+await new Promise(r => setTimeout(r, 1500));
+await eda.dmt_Schematic.deleteSchematic(schematicUuid);
+```
+
+### check_1
+
+# SCH\_Drc.check() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Check DRC
+
+ cli - 读画布算出的 DRC 结果；刚写完 Source API 时先调用 [waitForAllDocsConsistent](./SCH_Document.md)
+
+## Signature
+
+```typescript
+function check(
+	strict: boolean,
+	userInterface: boolean,
+	includeVerboseError: true,
+): Promise<Array<ISCH_DrcError>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+strict
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether strict checking is enabled. The current schematic is uniformly in strict checking mode
+
+</td></tr>
+<tr><td>
+
+userInterface
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether to show the UI (open the bottom DRC window)
+
+</td></tr>
+<tr><td>
+
+includeVerboseError
+
+</td><td>
+
+true
+
+</td><td>
+
+Whether to include detailed error information in the return value. If it is `true`<!-- -->, the return value will always be an array. ADD since EDA v4.2
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_DrcError](../interfaces/ISCH_DrcError.md)<!-- -->&gt;&gt;
+
+Detailed results of the DRC check
+
+## Remarks
+
+\*\*依赖画布计算\*\*：本接口取的是画布重建后的结果。紧随 Source API 写入之后调用，需先用 [waitForAllDocsConsistent](./SCH_Document.md) 等画布落稳
+
+`strict=true` 时 `warning` 同样计入不通过，因此本重载返回的列表可能全部是 `type: 'warn'` 的项； 调用方需自行按  过滤后判定

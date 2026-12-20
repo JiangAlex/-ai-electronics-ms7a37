@@ -1,1 +1,182 @@
-IyBJbnB1dEVkaXRDb25maWcgaW50ZXJmYWNlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElucHV0RWRpdENvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaW5wdXRUeXBlP10oLi9JbnB1dEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ3RleHQnIFx8ICdudW1iZXInCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljp/nlJ8gaW5wdXQg57G75Z6L77yM6buY6K6kICd0ZXh0JwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21heExlbmd0aD9dKC4vSW5wdXRFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbkNoYW5nZT9dKC4vSW5wdXRFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih2YWx1ZTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ29uZmlybT9dKC4vSW5wdXRFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCih2YWx1ZTogc3RyaW5nKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BsYWNlaG9sZGVyP10oLi9JbnB1dEVkaXRDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSW5wdXRFZGl0Q29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidpbnB1dCcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBpbnB1dHR5cGUKCiMgSW5wdXRFZGl0Q29uZmlnLmlucHV0VHlwZSBwcm9wZXJ0eQoK5Y6f55SfIGlucHV0IOexu+Wei++8jOm7mOiupCAndGV4dCcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnB1dFR5cGU/OiAndGV4dCcgfCAnbnVtYmVyJzsKYGBgCgojIyMgbWF4bGVuZ3RoCgojIElucHV0RWRpdENvbmZpZy5tYXhMZW5ndGggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhMZW5ndGg/OiBudW1iZXI7CmBgYAoKIyMjIG9uY2hhbmdlCgojIElucHV0RWRpdENvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uQ2hhbmdlPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIG9uY29uZmlybQoKIyBJbnB1dEVkaXRDb25maWcub25Db25maXJtIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25Db25maXJtPzogKHZhbHVlOiBzdHJpbmcpID0+IHZvaWQ7CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIElucHV0RWRpdENvbmZpZy5wbGFjZWhvbGRlciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBsYWNlaG9sZGVyPzogc3RyaW5nOwpgYGAKCiMjIyB0eXBlCgojIElucHV0RWRpdENvbmZpZy50eXBlIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogJ2lucHV0JzsKYGBgCg==
+# InputEditConfig interface
+
+## Signature
+
+```typescript
+interface InputEditConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[inputType?](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'text' \| 'number'
+
+</td><td>
+
+_(Optional)_ 原生 input 类型，默认 'text'
+
+</td></tr>
+<tr><td>
+
+[maxLength?](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onChange?](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[onConfirm?](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+(value: string) =&gt; void
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[type](./InputEditConfig.md)
+
+</td><td>
+
+</td><td>
+
+'input'
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### inputtype
+
+# InputEditConfig.inputType property
+
+原生 input 类型，默认 'text'
+
+## Signature
+
+```typescript
+inputType?: 'text' | 'number';
+```
+
+### maxlength
+
+# InputEditConfig.maxLength property
+
+## Signature
+
+```typescript
+maxLength?: number;
+```
+
+### onchange
+
+# InputEditConfig.onChange property
+
+## Signature
+
+```typescript
+onChange?: (value: string) => void;
+```
+
+### onconfirm
+
+# InputEditConfig.onConfirm property
+
+## Signature
+
+```typescript
+onConfirm?: (value: string) => void;
+```
+
+### placeholder
+
+# InputEditConfig.placeholder property
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### type
+
+# InputEditConfig.type property
+
+## Signature
+
+```typescript
+type: 'input';
+```

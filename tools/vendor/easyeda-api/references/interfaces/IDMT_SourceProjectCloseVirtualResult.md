@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VQcm9qZWN0Q2xvc2VWaXJ0dWFsUmVzdWx0IGludGVyZmFjZQoK5YWz6Zet6Jma5ouf5omT5byA5bel56iL55qE57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlUHJvamVjdENsb3NlVmlydHVhbFJlc3VsdApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlUHJvamVjdENsb3NlVmlydHVhbFJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZVByb2plY3RDbG9zZVZpcnR1YWxSZXN1bHQucHJvamVjdElkIHByb3BlcnR5Cgrlt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RJZDogc3RyaW5nOwpgYGAK
+# IDMT\_SourceProjectCloseVirtualResult interface
+
+关闭虚拟打开工程的结果
+
+## Signature
+
+```typescript
+interface IDMT_SourceProjectCloseVirtualResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[projectId](./IDMT_SourceProjectCloseVirtualResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### projectid
+
+# IDMT\_SourceProjectCloseVirtualResult.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

@@ -1,1 +1,72 @@
-IyDlm57lvqnmlrnlvI/vvIhyb2xsYmFja++8iQoK5L6d5b2x6Z+/56+E5ZyN55Sx5bCP5Yiw5aSn44CC5Z+36KGM5YmN5YWI56K66KqN55uu5YmN54uA5oWL77yM5Lim5YWI6LeRIGB0b29scy9zY3JpcHRzL2JhY2t1cC5zaGDjgIIKCiMjIDEuIOW3peS9nOermeizh+aWmeiIh+ebrumMhOe1kOaniwoKLSDlm57liLDmn5DmrKEgY29tbWl077yaYGNkIH4vYWktZWxlY3Ryb25pY3MgJiYgZ2l0IGxvZyAtLW9uZWxpbmVg77yM5YaNIGBnaXQgcmV2ZXJ0IDxjb21taXQ+YO+8iOS/neeVmeatt+WPsu+8ieOAggotIOebrumMhOaUueWQje+8iDIwMjYtMTItMDEgY29tbWl0IGBiYjAzNDZiYO+8ie+8mmBnaXQgcmV2ZXJ0IGJiMDM0NmJg77yM5LmL5b6M5Z+36KGM56ysIDIg56+A6YeN5paw5aWX55SoIHByb2ZpbGXjgIIKLSDos4fmlpnlgpnku73vvJpgYmFja3Vwcy9haS1lbGVjdHJvbmljcy085pmC6ZaTPi50YXIuZ3pg77yI5ZCrIGAuc2hhMjU2YO+8ie+8jOino+Wjk+WNs+WPr+OAggoKIyMgMi4gNSDlgIsgSGVybWVzIHByb2ZpbGUg55qE6KeS6Imy6Kit5a6aCgotIOmHjeaWsOeUoueUn+S4puWll+eUqO+8mgogIGBgYAogIGNkIH4vYWktZWxlY3Ryb25pY3MKICB+Ly5oZXJtZXMvaGVybWVzLWFnZW50L3ZlbnYvYmluL3B5dGhvbiB0b29scy9zY3JpcHRzL2dlbl9hZ2VudHMucHkgc291bHMKICB+Ly5oZXJtZXMvaGVybWVzLWFnZW50L3ZlbnYvYmluL3B5dGhvbiB0b29scy9zY3JpcHRzL2dlbl9hZ2VudHMucHkgYXBwbHkgb3JnYXJjaCAtLWdyb3VwCiAgZm9yIHAgaW4gb3JnYXJjaC1yZCBvcmdhcmNoLXByb2R1Y3Qgb3JnYXJjaC1jZW8gb3JnYXJjaC1xYTsgZG8gfi8uaGVybWVzL2hlcm1lcy1hZ2VudC92ZW52L2Jpbi9weXRob24gdG9vbHMvc2NyaXB0cy9nZW5fYWdlbnRzLnB5IGFwcGx5ICRwOyBkb25lCiAgZm9yIHAgaW4gb3JnYXJjaCBvcmdhcmNoLXJkIG9yZ2FyY2gtcHJvZHVjdCBvcmdhcmNoLWNlbyBvcmdhcmNoLXFhOyBkbyBzeXN0ZW1jdGwgLS11c2VyIHJlc3RhcnQgaGVybWVzLWdhdGV3YXktJHA7IGRvbmUKICBgYGAKLSDllq7kuIAgY29uZmln77ya5q+P5qyhIGBhcHBseWAg5pyD55WZ5LiLIGB+Ly5oZXJtZXMvcHJvZmlsZXMvPHA+L2NvbmZpZy55YW1sLmJhay485pmC6ZaTPmDvvIzopIfoo73lm57ljrvlvozph43llZ/oqbIgZ2F0ZXdheeOAggotIGAuZW52YO+8mmB+Ly5oZXJtZXMvcHJvZmlsZXMvPHA+Ly5lbnYuYmFrLjzmmYLplpM+YOOAggoKIyMgMy4g5Zue5Yiw5pS56YCg5YmN55qEIG9yZ2FyY2jvvIjntYTnuZTmnrbmp4vpoafllY/vvIkKCmBgYAp+Ly5oZXJtZXMvYmFja3Vwcy9vcmdhcmNoLW1pZ3JhdGlvbi0yMDI2MTEzMF8yMzM2MDkvcmVzdG9yZS5zaCAtLWRyeS1ydW4gICAjIOWFiOeciwp+Ly5oZXJtZXMvYmFja3Vwcy9vcmdhcmNoLW1pZ3JhdGlvbi0yMDI2MTEzMF8yMzM2MDkvcmVzdG9yZS5zaApgYGAK5pyD5YGcIDUg5YCLIGdhdGV3YXnjgIHmiornm67liY0gcHJvZmlsZSDmlLnlkI3ngrogYCoucHJlLXJlc3RvcmUtPOaZgumWkz5g44CB6YKE5Y6fIHByb2ZpbGUg6IiHIHN0YXRlLmRiIOW/q+eFp+OAgXVuaXQg5qqU77yM5YaN6YeN5ZWf44CCCgojIyA0LiByZWxheSDovYnmiYvkuIrpmZAgZHJvcC1pbgoKYGBgCnJtIH4vLmNvbmZpZy9zeXN0ZW1kL3VzZXIvaGVybWVzLWdhdGV3YXktb3JnYXJjaCouc2VydmljZS5kL3JlbGF5LWRlcHRoLmNvbmYKc3lzdGVtY3RsIC0tdXNlciBkYWVtb24tcmVsb2FkCmZvciBwIGluIG9yZ2FyY2ggb3JnYXJjaC1yZCBvcmdhcmNoLXByb2R1Y3Qgb3JnYXJjaC1jZW8gb3JnYXJjaC1xYTsgZG8gc3lzdGVtY3RsIC0tdXNlciByZXN0YXJ0IGhlcm1lcy1nYXRld2F5LSRwOyBkb25lCmBgYArms6jmhI/vvJrnp7vpmaTlvozkuIrpmZDlm57liLAgNO+8jOe+pOe1hOacgOW+jOS6pOWbniBQTSDpgqPkuIDmraXmnIPooqvmk4vjgIIKCiMjIDUuIOa4rOippiBwcm9maWxlCgpgYGAKfi8uaGVybWVzL2hlcm1lcy1hZ2VudC92ZW52L2Jpbi9oZXJtZXMgcHJvZmlsZSBkZWxldGUgYWllLWxvY2FsbW9kZWwtdGVzdApgYGAKCiMjIDYuIENBRCDou5/pq5TvvIjpnIAgc3Vkb++8iQoKfCDou5/pq5QgfCDnp7vpmaQgfAp8LS0tfC0tLXwKfCBFYXN5RURBIFBybyB8IGBjZCB+L0Rvd25sb2Fkcy9lYXN5ZWRhLXBybyAmJiBzdWRvIGJhc2ggdW5pbnN0YWxsLnNoYO+8iOS9v+eUqOiAheizh+aWmeWcqCBgfi8uY29uZmlnL0Vhc3lFREEtUHJvYOOAgWB+L0RvY3VtZW50cy9FYXN5RURBLVByb2DvvIzpnIDopoHmmYLlj6blpJbliKrvvIkgfAp8IEZyZWVDQUQgfCBgc3VkbyBzbmFwIHJlbW92ZSBmcmVlY2FkYCB8CnwgT3BlblNDQUQgLyBCbGVuZGVyIHwgYHN1ZG8gYXB0IHJlbW92ZSBvcGVuc2NhZCBibGVuZGVyICYmIHN1ZG8gYXB0IGF1dG9yZW1vdmVgIHwKCiMjIDcuIOacrOapnyBPbGxhbWEKCuebruWJjSoq5pyq5Yiq6ZmkKirvvIjkvb/nlKjogIXmsbrlrprmmqvnt6nvvInjgILoi6XkuYvlvozliKrpmaTlj4jopoHph43oo53vvJrkvp3lrpjmlrkgYGh0dHBzOi8vb2xsYW1hLmNvbS9kb3dubG9hZC9saW51eGAg5a6J6KOd77yb5qih5Z6L5Y+v5b6eIDEwMC4xMTQuMTg4LjIyIOWwjeaHieeahOWQjeeosemHjeaWsCBgb2xsYW1hIHB1bGxg44CC6Iul5Y+q5oOz5YGc5q2i5bCN5aSW6ZaL5pS+77yM5pS5IGBvdmVycmlkZS5jb25mYCDngrogYE9MTEFNQV9IT1NUPTEyNy4wLjAuMToxMTQzNGAg5b6MIGBzdWRvIHN5c3RlbWN0bCBkYWVtb24tcmVsb2FkICYmIHN1ZG8gc3lzdGVtY3RsIHJlc3RhcnQgb2xsYW1hYOOAggoKIyMgOC4g6KaP5qC85pu45paH5a2XCgpgfi9Eb2N1bWVudHMvSGVybWVzX0FXU19EZXBsb3ltZW50X1JlcXVpcmVtZW50cy5tZC5iYWsuMjAyNjExMzBfMjMzMzU1YOOAggoKIyMgMjAyNi0xMi0wN++8mjUg5YCL5q2j5byPIHByb2ZpbGUg5b6e5pys5ZywIFF3ZW40IOWbnuW+qSBNaW5pTWF4CgpgYGBiYXNoCmZvciBwIGluIG9yZ2FyY2ggb3JnYXJjaC1yZCBvcmdhcmNoLXByb2R1Y3Qgb3JnYXJjaC1jZW8gb3JnYXJjaC1xYTsgZG8KICBjcCB+Ly5oZXJtZXMvcHJvZmlsZXMvJHAvY29uZmlnLnlhbWwuYmFrLW1pbmltYXgtMjAyNjEyMDcgfi8uaGVybWVzL3Byb2ZpbGVzLyRwL2NvbmZpZy55YW1sCiAgc3lzdGVtY3RsIC0tdXNlciByZXN0YXJ0IGhlcm1lcy1nYXRld2F5LSRwCmRvbmUKIyDpgaDnq6/mnI3li5nkuI3nlKjmmYLvvJpzc2ggYWxleF9jaGlhbmdAMTAwLjcwLjE2Mi4zNiAnfi9sbG0vc2VydmUuc2ggc3RvcCcKYGBgCmAuZW52YCDlpJrlh7rnmoQgYExPQ0FMX0xMTV9BUElfS0VZYCDkuI3lvbHpn78gTWluaU1heO+8jOWPr+S/neeVmeOAggo=
+# 回復方式（rollback）
+
+依影響範圍由小到大。執行前先確認目前狀態，並先跑 `tools/scripts/backup.sh`。
+
+## 1. 工作站資料與目錄結構
+
+- 回到某次 commit：`cd ~/ai-electronics && git log --oneline`，再 `git revert <commit>`（保留歷史）。
+- 目錄改名（2026-12-01 commit `bb0346b`）：`git revert bb0346b`，之後執行第 2 節重新套用 profile。
+- 資料備份：`backups/ai-electronics-<時間>.tar.gz`（含 `.sha256`），解壓即可。
+
+## 2. 5 個 Hermes profile 的角色設定
+
+- 重新產生並套用：
+  ```
+  cd ~/ai-electronics
+  ~/.hermes/hermes-agent/venv/bin/python tools/scripts/gen_agents.py souls
+  ~/.hermes/hermes-agent/venv/bin/python tools/scripts/gen_agents.py apply orgarch --group
+  for p in orgarch-rd orgarch-product orgarch-ceo orgarch-qa; do ~/.hermes/hermes-agent/venv/bin/python tools/scripts/gen_agents.py apply $p; done
+  for p in orgarch orgarch-rd orgarch-product orgarch-ceo orgarch-qa; do systemctl --user restart hermes-gateway-$p; done
+  ```
+- 單一 config：每次 `apply` 會留下 `~/.hermes/profiles/<p>/config.yaml.bak.<時間>`，複製回去後重啟該 gateway。
+- `.env`：`~/.hermes/profiles/<p>/.env.bak.<時間>`。
+
+## 3. 回到改造前的 orgarch（組織架構顧問）
+
+```
+~/.hermes/backups/orgarch-migration-20261130_233609/restore.sh --dry-run   # 先看
+~/.hermes/backups/orgarch-migration-20261130_233609/restore.sh
+```
+會停 5 個 gateway、把目前 profile 改名為 `*.pre-restore-<時間>`、還原 profile 與 state.db 快照、unit 檔，再重啟。
+
+## 4. relay 轉手上限 drop-in
+
+```
+rm ~/.config/systemd/user/hermes-gateway-orgarch*.service.d/relay-depth.conf
+systemctl --user daemon-reload
+for p in orgarch orgarch-rd orgarch-product orgarch-ceo orgarch-qa; do systemctl --user restart hermes-gateway-$p; done
+```
+注意：移除後上限回到 4，群組最後交回 PM 那一步會被擋。
+
+## 5. 測試 profile
+
+```
+~/.hermes/hermes-agent/venv/bin/hermes profile delete aie-localmodel-test
+```
+
+## 6. CAD 軟體（需 sudo）
+
+| 軟體 | 移除 |
+|---|---|
+| EasyEDA Pro | `cd ~/Downloads/easyeda-pro && sudo bash uninstall.sh`（使用者資料在 `~/.config/EasyEDA-Pro`、`~/Documents/EasyEDA-Pro`，需要時另外刪） |
+| FreeCAD | `sudo snap remove freecad` |
+| OpenSCAD / Blender | `sudo apt remove openscad blender && sudo apt autoremove` |
+
+## 7. 本機 Ollama
+
+目前**未刪除**（使用者決定暫緩）。若之後刪除又要重裝：依官方 `https://ollama.com/download/linux` 安裝；模型可從 100.114.188.22 對應的名稱重新 `ollama pull`。若只想停止對外開放，改 `override.conf` 為 `OLLAMA_HOST=127.0.0.1:11434` 後 `sudo systemctl daemon-reload && sudo systemctl restart ollama`。
+
+## 8. 規格書文字
+
+`~/Documents/Hermes_AWS_Deployment_Requirements.md.bak.20261130_233355`。
+
+## 2026-12-07：5 個正式 profile 從本地 Qwen4 回復 MiniMax
+
+```bash
+for p in orgarch orgarch-rd orgarch-product orgarch-ceo orgarch-qa; do
+  cp ~/.hermes/profiles/$p/config.yaml.bak-minimax-20261207 ~/.hermes/profiles/$p/config.yaml
+  systemctl --user restart hermes-gateway-$p
+done
+# 遠端服務不用時：ssh alex_chiang@100.70.162.36 '~/llm/serve.sh stop'
+```
+`.env` 多出的 `LOCAL_LLM_API_KEY` 不影響 MiniMax，可保留。

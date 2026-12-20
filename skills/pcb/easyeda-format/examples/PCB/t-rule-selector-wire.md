@@ -1,1 +1,15 @@
-IyBUUnVsZVNlbGVjdG9yV2lyZSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUlVMRV9TRUxFQ1RPUiIsImlkIjoiW1wiUlVMRV9TRUxFQ1RPUlwiLFtcIk5FVFwiLFwiR05EXCJdXSIsInRpY2tldCI6MX18fHsicnVsZU9yZGVyIjo0LCJydWxlS2V5VmFsdWUiOnsiU0FGRSI6IkdlbmVyYWwiLCJPVEhFUiI6IkdlbmVyYWwifSwiY29wcGVyVmFsdWUiOnt9LCJpbm5lclBsYW5lVmFsdWUiOnt9fQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFBDQiDmsYfmgLtdKC4uLy4uL2RvY3VtZW50cy9QQ0IubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQ0IvcnVsZV9zZWxlY3Rvci5tZCkKCg==
+# TRuleSelectorWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"RULE_SELECTOR","id":"[\"RULE_SELECTOR\",[\"NET\",\"GND\"]]","ticket":1}||{"ruleOrder":4,"ruleKeyValue":{"SAFE":"General","OTHER":"General"},"copperValue":{},"innerPlaneValue":{}}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/rule_selector.md)
+

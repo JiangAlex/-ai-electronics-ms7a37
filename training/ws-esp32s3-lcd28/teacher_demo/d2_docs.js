@@ -1,1 +1,27 @@
-Ly8gU3RlcCAxYjogaW5zaWRlIHRoZSBvcGVuZWQgZXByajMgcHJvamVjdCwgY3JlYXRlIHNjaGVtYXRpYyArIFBDQiwgYmluZCB0aGVtIHRvIGEgYm9hcmQuCmNvbnN0IHN0ZXAgPSBbXTsKY29uc3QgY3VyID0gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOwpzdGVwLnB1c2goeyBwcm9qZWN0OiBjdXIgJiYgeyB1dWlkOiBjdXIudXVpZCwgbmFtZTogY3VyLmZyaWVuZGx5TmFtZSB8fCBjdXIubmFtZSB9IH0pOwphd2FpdCBlZGEuZG10X1Byb2plY3Qud2FpdEZvclJlYWR5KHVuZGVmaW5lZCwgMzAwMDApOwoKbGV0IHNjaFV1aWQsIHBjYlV1aWQsIGJvYXJkOwp0cnkgeyBzY2hVdWlkID0gYXdhaXQgZWRhLmRtdF9TY2hlbWF0aWMuY3JlYXRlU2NoZW1hdGljKCJCb2FyZDEiKTsgc3RlcC5wdXNoKHsgc2NoVXVpZCB9KTsgfQpjYXRjaCAoZSkgeyBzdGVwLnB1c2goeyBjcmVhdGVTY2hlbWF0aWM6IFN0cmluZyhlKSB9KTsgfQp0cnkgeyBwY2JVdWlkID0gYXdhaXQgZWRhLmRtdF9QY2IuY3JlYXRlUGNiKCJCb2FyZDEiKTsgc3RlcC5wdXNoKHsgcGNiVXVpZCB9KTsgfQpjYXRjaCAoZSkgeyBzdGVwLnB1c2goeyBjcmVhdGVQY2I6IFN0cmluZyhlKSB9KTsgfQphd2FpdCBlZGEuZG10X1Byb2plY3Qud2FpdEZvclJlYWR5KHVuZGVmaW5lZCwgMzAwMDApOwoKbGV0IHNjaEluZm8sIHBjYkluZm87CnRyeSB7IHNjaEluZm8gPSBhd2FpdCBlZGEuZG10X1NjaGVtYXRpYy5nZXRTY2hlbWF0aWNJbmZvKHNjaFV1aWQpOyB9IGNhdGNoIChlKSB7IHN0ZXAucHVzaCh7IGdldFNjaGVtYXRpY0luZm86IFN0cmluZyhlKSB9KTsgfQp0cnkgeyBwY2JJbmZvID0gYXdhaXQgZWRhLmRtdF9QY2IuZ2V0UGNiSW5mbyhwY2JVdWlkKTsgfSBjYXRjaCAoZSkgeyBzdGVwLnB1c2goeyBnZXRQY2JJbmZvOiBTdHJpbmcoZSkgfSk7IH0Kc3RlcC5wdXNoKHsgc2NoUGFyZW50OiBzY2hJbmZvICYmIHNjaEluZm8ucGFyZW50Qm9hcmROYW1lLCBwY2JQYXJlbnQ6IHBjYkluZm8gJiYgcGNiSW5mby5wYXJlbnRCb2FyZE5hbWUgfSk7CgppZiAoc2NoVXVpZCAmJiBwY2JVdWlkICYmICEoc2NoSW5mbyAmJiBzY2hJbmZvLnBhcmVudEJvYXJkTmFtZSAmJiBwY2JJbmZvICYmIHBjYkluZm8ucGFyZW50Qm9hcmROYW1lKSkgewogIHRyeSB7IGJvYXJkID0gYXdhaXQgZWRhLmRtdF9Cb2FyZC5jcmVhdGVCb2FyZChzY2hVdWlkLCBwY2JVdWlkKTsgc3RlcC5wdXNoKHsgYm9hcmQgfSk7IH0KICBjYXRjaCAoZSkgeyBzdGVwLnB1c2goeyBjcmVhdGVCb2FyZDogU3RyaW5nKGUpIH0pOyB9CiAgYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LndhaXRGb3JSZWFkeSh1bmRlZmluZWQsIDMwMDAwKTsKfQpjb25zdCBib2FyZHMgPSBhd2FpdCBlZGEuZG10X0JvYXJkLmdldEFsbEJvYXJkc0luZm8oKTsKY29uc3Qgc2NocyA9IGF3YWl0IGVkYS5kbXRfU2NoZW1hdGljLmdldEFsbFNjaGVtYXRpY3NJbmZvKCk7CnJldHVybiB7IHN0ZXAsIGJvYXJkcywgc2NoZW1hdGljczogc2NocyAmJiBzY2hzLm1hcChzID0+ICh7IHV1aWQ6IHMudXVpZCwgbmFtZTogcy5uYW1lLCBwYXJlbnQ6IHMucGFyZW50Qm9hcmROYW1lLAogIHBhZ2VzOiAocy5wYWdlIHx8IFtdKS5tYXAocCA9PiAoeyB1dWlkOiBwLnV1aWQsIG5hbWU6IHAubmFtZSB9KSkgfSkpIH07Cg==
+// Step 1b: inside the opened eprj3 project, create schematic + PCB, bind them to a board.
+const step = [];
+const cur = await eda.dmt_Project.getCurrentProjectInfo();
+step.push({ project: cur && { uuid: cur.uuid, name: cur.friendlyName || cur.name } });
+await eda.dmt_Project.waitForReady(undefined, 30000);
+
+let schUuid, pcbUuid, board;
+try { schUuid = await eda.dmt_Schematic.createSchematic("Board1"); step.push({ schUuid }); }
+catch (e) { step.push({ createSchematic: String(e) }); }
+try { pcbUuid = await eda.dmt_Pcb.createPcb("Board1"); step.push({ pcbUuid }); }
+catch (e) { step.push({ createPcb: String(e) }); }
+await eda.dmt_Project.waitForReady(undefined, 30000);
+
+let schInfo, pcbInfo;
+try { schInfo = await eda.dmt_Schematic.getSchematicInfo(schUuid); } catch (e) { step.push({ getSchematicInfo: String(e) }); }
+try { pcbInfo = await eda.dmt_Pcb.getPcbInfo(pcbUuid); } catch (e) { step.push({ getPcbInfo: String(e) }); }
+step.push({ schParent: schInfo && schInfo.parentBoardName, pcbParent: pcbInfo && pcbInfo.parentBoardName });
+
+if (schUuid && pcbUuid && !(schInfo && schInfo.parentBoardName && pcbInfo && pcbInfo.parentBoardName)) {
+  try { board = await eda.dmt_Board.createBoard(schUuid, pcbUuid); step.push({ board }); }
+  catch (e) { step.push({ createBoard: String(e) }); }
+  await eda.dmt_Project.waitForReady(undefined, 30000);
+}
+const boards = await eda.dmt_Board.getAllBoardsInfo();
+const schs = await eda.dmt_Schematic.getAllSchematicsInfo();
+return { step, boards, schematics: schs && schs.map(s => ({ uuid: s.uuid, name: s.name, parent: s.parentBoardName,
+  pages: (s.page || []).map(p => ({ uuid: p.uuid, name: p.name })) })) };

@@ -1,1 +1,72 @@
-IyBFUGNiRGF0YVR5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgpQQ0Ig5pWw5o2u57G75Z6L5p6a5Li+CgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBNRVRBYCB8IHN0cmluZyB8IOWfuuacrOS/oeaBryB8CnwgYENBTlZBU2AgfCBzdHJpbmcgfCDnlLvluIPphY3nva4gfAp8IGBEM19BVFRSSUJVVEVgIHwgc3RyaW5nIHwgM0Qg6Z2i5p2/5bGe5oCnIHwKfCBgTEFZRVJgIHwgc3RyaW5nIHwg5bGCIHwKfCBgTEFZRVJfM0RgIHwgc3RyaW5nIHwgM0Qg5bGCIHwKfCBgTEFZRVJfUEhZU2AgfCBzdHJpbmcgfCDlsYLniannkIbnibnmgKcgfAp8IGBBQ1RJVkVfTEFZRVJgIHwgc3RyaW5nIHwg5r+A5rS75bGCIHwKfCBgUEFSVElUSU9OYCB8IHN0cmluZyB8IOWIhuWMuiB8CnwgYE5FVGAgfCBzdHJpbmcgfCDnvZHnu5wgfAp8IGBQUklNSVRJVkVgIHwgc3RyaW5nIHwg5Zu+5YWD6YWN572uIHwKfCBgR1JPVVBgIHwgc3RyaW5nIHwg5YiG57uE5o6n5Yi2IHwKfCBgU0lMS19PUFRTYCB8IHN0cmluZyB8IOS4neWNsOmFjee9riB8CnwgYFBSRUZFUkVOQ0VgIHwgc3RyaW5nIHwg5YGP5aW9IHwKfCBgVklBYCB8IHN0cmluZyB8IOi/h+WtlCB8CnwgYFBBRGAgfCBzdHJpbmcgfCDnhIrnm5ggfAp8IGBMSU5FYCB8IHN0cmluZyB8IOebtOe6vyB8CnwgYEFSQ2AgfCBzdHJpbmcgfCDlnIblvKfnur8gfAp8IGBPQkpgIHwgc3RyaW5nIHwg5LqM6L+b5Yi25YaF5bWM5a+56LGhIHwKfCBgRVFMRU5fR1JQYCB8IHN0cmluZyB8IOetiemVv+e7hCB8CnwgYFBPTFlgIHwgc3RyaW5nIHwg5oqY57q/IHwKfCBgRklMTGAgfCBzdHJpbmcgfCDloavlhYUgfAp8IGBMQVlFUl9GSUxMYCB8IHN0cmluZyB8IOWxguWhq+WFhSB8CnwgYFJFR0lPTmAgfCBzdHJpbmcgfCDljLrln58gfAp8IGBQT1VSYCB8IHN0cmluZyB8IOimhumTnOi+ueahhiB8CnwgYFBPVVJFRGAgfCBzdHJpbmcgfCDopobpk5znu5PmnpwgfAp8IGBJTUFHRWAgfCBzdHJpbmcgfCDlm77niYcgfAp8IGBURUFSRFJPUGAgfCBzdHJpbmcgfCDms6rmu7QgfAp8IGBGUENfRklMTGAgfCBzdHJpbmcgfCDmn5TmgKflt6XoibrooaXlvLrmnb8gfAp8IGBTSEVMTGAgfCBzdHJpbmcgfCDlpJblo7MgfAp8IGBDUkVBU0VgIHwgc3RyaW5nIHwg5L6n6Z2i5Z+65YeG57q/77yI5oqY55eV77yJIHwKfCBgU0hFTExDVVRgIHwgc3RyaW5nIHwg5aSW5aOz5oyW5qe95Yy65Z+f77yIKirlt7Llup/lvIMqKu+8muW9k+WJjeeJiOacrOWGmeebmOW3suWBnOeUqO+8jOiiqyBTSEVMTF9FTlRJVFkg5Y+W5Luj77yM5LuF5L+d55WZ6Kej5p6Q5YW85a6577yJIHwKfCBgU0hFTExfRU5USVRZYCB8IHN0cmluZyB8IOWkluWjs+WunuS9k+WMuuWfnyB8CnwgYEJPU1NgIHwgc3RyaW5nIHwg6J665Lid5p+xIHwKfCBgU1RSSU5HYCB8IHN0cmluZyB8IOaWh+WtlyB8CnwgYEFUVFJgIHwgc3RyaW5nIHwg5bGe5oCnIHwKfCBgRElNRU5TSU9OYCB8IHN0cmluZyB8IOWwuuWvuOW3peWFt+mbhiB8CnwgYENPTVBPTkVOVGAgfCBzdHJpbmcgfCDlhYPku7YgfAp8IGBQQURfTkVUYCB8IHN0cmluZyB8IOeEiuebmOe9kee7nOaYoOWwhCB8CnwgYEZPT1RQUklOVF9ORVRgIHwgc3RyaW5nIHwg5bCB6KOF5YaF5Zu+5YWD572R57uc5pig5bCEIHwKfCBgUlVMRV9URU1QTEFURWAgfCBzdHJpbmcgfCDorr7orqHop4TliJnmqKHmnb8gfAp8IGBSVUxFYCB8IHN0cmluZyB8IOiuvuiuoeinhOWImSB8CnwgYFJVTEVfU0VMRUNUT1JgIHwgc3RyaW5nIHwg6K6+6K6h6KeE5YiZ6YCJ5oup5ZmoIHwKfCBgUEFORUxJWkVgIHwgc3RyaW5nIHwg5ou85p2/IHwKfCBgQk9BUkRgIHwgc3RyaW5nIHwg5p2/5a2Q77yM5LiA5LiqIFBDQiDlj6rmnInkuIDkuKror6Xnsbvlnovlm77lhYMgIzM5MzU5IOOAkGxheW91dOOAkeaUr+aMgeadv+ahhuWGheWkluS4jeWQjOminOiJsiB8CnwgYFhfTkVUX0dST1VQYCB8IHN0cmluZyB8IHhOZXQg57uEICMxMzUxNDEg44CQ5ouT5pav6L6+44CR44CQ6Ie06L+c55S15a2Q44CR5pSv5oyB5L+h5Y+36YC76L6R562J6ZW/eFNpZ25hbHPvvIjlt7Lmm7TlkI3kuLogeE5ldO+8iSB8CnwgYFhfTkVUYCB8IHN0cmluZyB8IFhfTkVUICMxMzUxNDEg44CQ5ouT5pav6L6+44CR44CQ6Ie06L+c55S15a2Q44CR5pSv5oyB5L+h5Y+36YC76L6R562J6ZW/eFNpZ25hbHPvvIjlt7Lmm7TlkI3kuLogeE5ldO+8iSB8CnwgYEVMRV9QTEFDRUhPTERFUmAgfCBzdHJpbmcgfCDljaDkvY3nrKbvvJoqKjMuMCDkvqfmsqHmnInmraPlvI/lhpnlhaXngrnjgIHkuZ/msqHmnInor7vlj5bor63kuYkqKu+8jOe6r+eyueWNoOS9jeKAlOKAlCDlroPlj6rlnKggKioyLjAg4oaSIDMuMCDovazmjaIqKuaXtuiiq+WGmeWHuuadpeWHkeaVsO+8iOi9rOaNouiFv+WGmSBgeyBkYXRhVHlwZSwgbWF4IH1g77yMaWQg5b2i5aaCIGBwbGFjZWhvbGRlcjFg77yJ77yM6K+75Y+W56uv5LiA5b6LKirmmL7lvI/ot7Pov4cqKu+8iOWvueW6lOWIhuaUr+aYr+epuueahCBgYnJlYWs7YO+8ieOAgiDmoLzlvI/mlofmoaPnlJ/miJDlmajkuZ/kvJrot7Pov4flroPjgIIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcGNiLWRhdGEtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2UtcGNiLWRhdGEtdHlwZS5tZCkKCg==
+# EPcbDataType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+PCB 数据类型枚举
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `META` | string | 基本信息 |
+| `CANVAS` | string | 画布配置 |
+| `D3_ATTRIBUTE` | string | 3D 面板属性 |
+| `LAYER` | string | 层 |
+| `LAYER_3D` | string | 3D 层 |
+| `LAYER_PHYS` | string | 层物理特性 |
+| `ACTIVE_LAYER` | string | 激活层 |
+| `PARTITION` | string | 分区 |
+| `NET` | string | 网络 |
+| `PRIMITIVE` | string | 图元配置 |
+| `GROUP` | string | 分组控制 |
+| `SILK_OPTS` | string | 丝印配置 |
+| `PREFERENCE` | string | 偏好 |
+| `VIA` | string | 过孔 |
+| `PAD` | string | 焊盘 |
+| `LINE` | string | 直线 |
+| `ARC` | string | 圆弧线 |
+| `OBJ` | string | 二进制内嵌对象 |
+| `EQLEN_GRP` | string | 等长组 |
+| `POLY` | string | 折线 |
+| `FILL` | string | 填充 |
+| `LAYER_FILL` | string | 层填充 |
+| `REGION` | string | 区域 |
+| `POUR` | string | 覆铜边框 |
+| `POURED` | string | 覆铜结果 |
+| `IMAGE` | string | 图片 |
+| `TEARDROP` | string | 泪滴 |
+| `FPC_FILL` | string | 柔性工艺补强板 |
+| `SHELL` | string | 外壳 |
+| `CREASE` | string | 侧面基准线（折痕） |
+| `SHELLCUT` | string | 外壳挖槽区域（**已废弃**：当前版本写盘已停用，被 SHELL_ENTITY 取代，仅保留解析兼容） |
+| `SHELL_ENTITY` | string | 外壳实体区域 |
+| `BOSS` | string | 螺丝柱 |
+| `STRING` | string | 文字 |
+| `ATTR` | string | 属性 |
+| `DIMENSION` | string | 尺寸工具集 |
+| `COMPONENT` | string | 元件 |
+| `PAD_NET` | string | 焊盘网络映射 |
+| `FOOTPRINT_NET` | string | 封装内图元网络映射 |
+| `RULE_TEMPLATE` | string | 设计规则模板 |
+| `RULE` | string | 设计规则 |
+| `RULE_SELECTOR` | string | 设计规则选择器 |
+| `PANELIZE` | string | 拼板 |
+| `BOARD` | string | 板子，一个 PCB 只有一个该类型图元 #39359 【layout】支持板框内外不同颜色 |
+| `X_NET_GROUP` | string | xNet 组 #135141 【拓斯达】【致远电子】支持信号逻辑等长xSignals（已更名为 xNet） |
+| `X_NET` | string | X_NET #135141 【拓斯达】【致远电子】支持信号逻辑等长xSignals（已更名为 xNet） |
+| `ELE_PLACEHOLDER` | string | 占位符：**3.0 侧没有正式写入点、也没有读取语义**，纯粹占位—— 它只在 **2.0 → 3.0 转换**时被写出来凑数（转换腿写 `{ dataType, max }`，id 形如 `placeholder1`），读取端一律**显式跳过**（对应分支是空的 `break;`）。 格式文档生成器也会跳过它。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-pcb-data-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-pcb-data-type.md)
+

@@ -1,1 +1,331 @@
-IyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5byV6ISa5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpbbm9Db25uZWN0ZWQ/XSguL0lTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblrZjlnKjpnZ7ov57mjqXmoIfor4YKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvdGhlclByb3BlcnR5P10oLi9JU0NIX1ByaW1pdGl2ZVBpbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUmVjb3JkJmx0O3N0cmluZywgc3RyaW5nIFx8IG51bWJlciBcfCBib29sZWFuJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YW25a6D5Y+C5pWw77yM6ZSu5Li65bGe5oCn5ZCN44CB5YC85Li65bGe5oCn5YC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluQ29sb3I/XSguL0lTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bpbkxlbmd0aD9dKC4vSVNDSF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa6ZW/5bqm77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluTmFtZT9dKC4vSVNDSF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGluTnVtYmVyP10oLi9JU0NIX1ByaW1pdGl2ZVBpbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlvJXohJrnvJblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5TaGFwZT9dKC4vSVNDSF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVQaW5TaGFwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVQaW5TaGFwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW8leiEmuW9oueKtgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BpblR5cGU/XSguL0lTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfUHJpbWl0aXZlUGluVHlwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVQaW5UeXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5byV6ISa57G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOWPr+mAiSBgMGAgYDkwYCBgMTgwYCBgMjcwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3g/XSguL0lTQ0hfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWdkOaghyBY77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeT9dKC4vSVNDSF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Z2Q5qCHIFnvvIjnlLvluIPljZXkvY0gMTBtaWzvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbm9jb25uZWN0ZWQKCiMgSVNDSFxfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5ub0Nvbm5lY3RlZCBwcm9wZXJ0eQoK5piv5ZCm5a2Y5Zyo6Z2e6L+e5o6l5qCH6K+GCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbm9Db25uZWN0ZWQ/OiBib29sZWFuOwpgYGAKCiMjIyBvdGhlcnByb3BlcnR5CgojIElTQ0hcX1ByaW1pdGl2ZVBpbk1vZGlmeU9wdGlvbnMub3RoZXJQcm9wZXJ0eSBwcm9wZXJ0eQoK5YW25a6D5Y+C5pWw77yM6ZSu5Li65bGe5oCn5ZCN44CB5YC85Li65bGe5oCn5YC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3RoZXJQcm9wZXJ0eT86IFJlY29yZDxzdHJpbmcsIHN0cmluZyB8IG51bWJlciB8IGJvb2xlYW4+OwpgYGAKCiMjIyBwaW5jb2xvcgoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnBpbkNvbG9yIHByb3BlcnR5CgrlvJXohJrpopzoibLvvIxgbnVsbGAg6KGo56S66buY6K6kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluQ29sb3I/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBwaW5sZW5ndGgKCiMgSVNDSFxfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5waW5MZW5ndGggcHJvcGVydHkKCuW8leiEmumVv+W6pu+8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbkxlbmd0aD86IG51bWJlcjsKYGBgCgojIyMgcGlubmFtZQoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnBpbk5hbWUgcHJvcGVydHkKCuW8leiEmuWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbk5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIHBpbm51bWJlcgoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnBpbk51bWJlciBwcm9wZXJ0eQoK5byV6ISa57yW5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluTnVtYmVyPzogc3RyaW5nOwpgYGAKCiMjIyBwaW5zaGFwZQoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnBpblNoYXBlIHByb3BlcnR5CgrlvJXohJrlvaLnirYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5TaGFwZT86IEVTQ0hfUHJpbWl0aXZlUGluU2hhcGU7CmBgYAoKIyMjIHBpbnR5cGUKCiMgSVNDSFxfUHJpbWl0aXZlUGluTW9kaWZ5T3B0aW9ucy5waW5UeXBlIHByb3BlcnR5CgrlvJXohJrnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwaW5UeXBlPzogRVNDSF9QcmltaXRpdmVQaW5UeXBlOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnJvdGF0aW9uIHByb3BlcnR5Cgrml4vovazop5LluqbvvIzlj6/pgIkgYDBgIGA5MGAgYDE4MGAgYDI3MGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgeAoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnggcHJvcGVydHkKCuWdkOaghyBY77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9QcmltaXRpdmVQaW5Nb2RpZnlPcHRpb25zLnkgcHJvcGVydHkKCuWdkOaghyBZ77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# ISCH\_PrimitivePinModifyOptions interface
+
+引脚图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitivePinModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[noConnected?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否存在非连接标识
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string \| number \| boolean&gt;
+
+</td><td>
+
+_(Optional)_ 其它参数，键为属性名、值为属性值
+
+</td></tr>
+<tr><td>
+
+[pinColor?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 引脚颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[pinLength?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 引脚长度（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[pinName?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 引脚名称
+
+</td></tr>
+<tr><td>
+
+[pinNumber?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 引脚编号
+
+</td></tr>
+<tr><td>
+
+[pinShape?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitivePinShape](../enums/ESCH_PrimitivePinShape.md)
+
+</td><td>
+
+_(Optional)_ 引脚形状
+
+</td></tr>
+<tr><td>
+
+[pinType?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitivePinType](../enums/ESCH_PrimitivePinType.md)
+
+</td><td>
+
+_(Optional)_ 引脚类型
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，可选 `0` `90` `180` `270`
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 X（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_PrimitivePinModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 Y（画布单位 10mil）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### noconnected
+
+# ISCH\_PrimitivePinModifyOptions.noConnected property
+
+是否存在非连接标识
+
+## Signature
+
+```typescript
+noConnected?: boolean;
+```
+
+### otherproperty
+
+# ISCH\_PrimitivePinModifyOptions.otherProperty property
+
+其它参数，键为属性名、值为属性值
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, string | number | boolean>;
+```
+
+### pincolor
+
+# ISCH\_PrimitivePinModifyOptions.pinColor property
+
+引脚颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+pinColor?: string | null;
+```
+
+### pinlength
+
+# ISCH\_PrimitivePinModifyOptions.pinLength property
+
+引脚长度（画布单位 10mil）
+
+## Signature
+
+```typescript
+pinLength?: number;
+```
+
+### pinname
+
+# ISCH\_PrimitivePinModifyOptions.pinName property
+
+引脚名称
+
+## Signature
+
+```typescript
+pinName?: string;
+```
+
+### pinnumber
+
+# ISCH\_PrimitivePinModifyOptions.pinNumber property
+
+引脚编号
+
+## Signature
+
+```typescript
+pinNumber?: string;
+```
+
+### pinshape
+
+# ISCH\_PrimitivePinModifyOptions.pinShape property
+
+引脚形状
+
+## Signature
+
+```typescript
+pinShape?: ESCH_PrimitivePinShape;
+```
+
+### pintype
+
+# ISCH\_PrimitivePinModifyOptions.pinType property
+
+引脚类型
+
+## Signature
+
+```typescript
+pinType?: ESCH_PrimitivePinType;
+```
+
+### rotation
+
+# ISCH\_PrimitivePinModifyOptions.rotation property
+
+旋转角度，可选 `0` `90` `180` `270`
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### x
+
+# ISCH\_PrimitivePinModifyOptions.x property
+
+坐标 X（画布单位 10mil）
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_PrimitivePinModifyOptions.y property
+
+坐标 Y（画布单位 10mil）
+
+## Signature
+
+```typescript
+y?: number;
+```

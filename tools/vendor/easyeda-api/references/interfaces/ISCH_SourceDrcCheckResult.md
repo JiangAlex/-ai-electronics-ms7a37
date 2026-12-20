@@ -1,1 +1,92 @@
-IyBJU0NIXF9Tb3VyY2VEcmNDaGVja1Jlc3VsdCBpbnRlcmZhY2UKCuS4muWKoeWxgiBEUkMg5qOA5p+l57uT5p6cCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlRHJjQ2hlY2tSZXN1bHQKYGBgCgojIyBSZW1hcmtzCgpgcGFzc2VkYCDnrYnku7fkuo4gYHZpb2xhdGlvbnNgIOS4reaXoCBgc2V2ZXJpdHlgIOS4uiBgZXJyb3JgIOeahOmhuQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwYXNzZWRdKC4vSVNDSF9Tb3VyY2VEcmNDaGVja1Jlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpumAmui/h+ajgOafpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Zpb2xhdGlvbnNdKC4vSVNDSF9Tb3VyY2VEcmNDaGVja1Jlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSVNDSFxfU291cmNlRHJjVmlvbGF0aW9uXSguL0lTQ0hfU291cmNlRHJjVmlvbGF0aW9uLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+Cgrov53op4TpobnliJfooagKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcGFzc2VkCgojIElTQ0hcX1NvdXJjZURyY0NoZWNrUmVzdWx0LnBhc3NlZCBwcm9wZXJ0eQoK5piv5ZCm6YCa6L+H5qOA5p+lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFzc2VkOiBib29sZWFuOwpgYGAKCiMjIyB2aW9sYXRpb25zCgojIElTQ0hcX1NvdXJjZURyY0NoZWNrUmVzdWx0LnZpb2xhdGlvbnMgcHJvcGVydHkKCui/neinhOmhueWIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpb2xhdGlvbnM6IEFycmF5PElTQ0hfU291cmNlRHJjVmlvbGF0aW9uPjsKYGBgCg==
+# ISCH\_SourceDrcCheckResult interface
+
+业务层 DRC 检查结果
+
+## Signature
+
+```typescript
+interface ISCH_SourceDrcCheckResult
+```
+
+## Remarks
+
+`passed` 等价于 `violations` 中无 `severity` 为 `error` 的项
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[passed](./ISCH_SourceDrcCheckResult.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否通过检查
+
+</td></tr>
+<tr><td>
+
+[violations](./ISCH_SourceDrcCheckResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourceDrcViolation](./ISCH_SourceDrcViolation.md)<!-- -->&gt;
+
+</td><td>
+
+违规项列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### passed
+
+# ISCH\_SourceDrcCheckResult.passed property
+
+是否通过检查
+
+## Signature
+
+```typescript
+passed: boolean;
+```
+
+### violations
+
+# ISCH\_SourceDrcCheckResult.violations property
+
+违规项列表
+
+## Signature
+
+```typescript
+violations: Array<ISCH_SourceDrcViolation>;
+```

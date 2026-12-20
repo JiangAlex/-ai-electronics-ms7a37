@@ -1,1 +1,146 @@
-IyBJU0NIXF9Tb3VyY2VSZWdpb24gaW50ZXJmYWNlCgrmupDmlbDmja7ljLrln58KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VSZWdpb24KYGBgCgojIyBSZW1hcmtzCgrovbTlr7npvZDnn6nlvaLvvIzljZXkvY3kuI7mupDmlbDmja7lsYLkuIDoh7TvvIjljp/nkIblm77kuLogMTAgbWls77yJ77ybYG1pblggPj0gbWF4WGAg5oiWIGBtaW5ZID49IG1heFlgIOaXtuinhuS4uuepuuWMuuWfnwoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClttYXhYXSguL0lTQ0hfU291cmNlUmVnaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrljLrln5/mnIDlpKcgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXhZXSguL0lTQ0hfU291cmNlUmVnaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrljLrln5/mnIDlpKcgWSDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5YXSguL0lTQ0hfU291cmNlUmVnaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrljLrln5/mnIDlsI8gWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaW5ZXSguL0lTQ0hfU291cmNlUmVnaW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrljLrln5/mnIDlsI8gWSDlnZDmoIcKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbWF4eAoKIyBJU0NIXF9Tb3VyY2VSZWdpb24ubWF4WCBwcm9wZXJ0eQoK5Yy65Z+f5pyA5aSnIFgg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWF4WDogbnVtYmVyOwpgYGAKCiMjIyBtYXh5CgojIElTQ0hcX1NvdXJjZVJlZ2lvbi5tYXhZIHByb3BlcnR5CgrljLrln5/mnIDlpKcgWSDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXhZOiBudW1iZXI7CmBgYAoKIyMjIG1pbngKCiMgSVNDSFxfU291cmNlUmVnaW9uLm1pblggcHJvcGVydHkKCuWMuuWfn+acgOWwjyBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pblg6IG51bWJlcjsKYGBgCgojIyMgbWlueQoKIyBJU0NIXF9Tb3VyY2VSZWdpb24ubWluWSBwcm9wZXJ0eQoK5Yy65Z+f5pyA5bCPIFkg5Z2Q5qCHCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWluWTogbnVtYmVyOwpgYGAK
+# ISCH\_SourceRegion interface
+
+源数据区域
+
+## Signature
+
+```typescript
+interface ISCH_SourceRegion
+```
+
+## Remarks
+
+轴对齐矩形，单位与源数据层一致（原理图为 10 mil）；`minX >= maxX` 或 `minY >= maxY` 时视为空区域
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[maxX](./ISCH_SourceRegion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+区域最大 X 坐标
+
+</td></tr>
+<tr><td>
+
+[maxY](./ISCH_SourceRegion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+区域最大 Y 坐标
+
+</td></tr>
+<tr><td>
+
+[minX](./ISCH_SourceRegion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+区域最小 X 坐标
+
+</td></tr>
+<tr><td>
+
+[minY](./ISCH_SourceRegion.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+区域最小 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### maxx
+
+# ISCH\_SourceRegion.maxX property
+
+区域最大 X 坐标
+
+## Signature
+
+```typescript
+maxX: number;
+```
+
+### maxy
+
+# ISCH\_SourceRegion.maxY property
+
+区域最大 Y 坐标
+
+## Signature
+
+```typescript
+maxY: number;
+```
+
+### minx
+
+# ISCH\_SourceRegion.minX property
+
+区域最小 X 坐标
+
+## Signature
+
+```typescript
+minX: number;
+```
+
+### miny
+
+# ISCH\_SourceRegion.minY property
+
+区域最小 Y 坐标
+
+## Signature
+
+```typescript
+minY: number;
+```

@@ -1,1 +1,88 @@
-IyBJUENCXF9QYW5lbGl6ZUNyZWF0ZVJlc3VsdCBpbnRlcmZhY2UKCuaLvOadv+WIm+W7uue7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX1BhbmVsaXplQ3JlYXRlUmVzdWx0CmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcmltaXRpdmVJZHNdKC4vSVBDQl9QYW5lbGl6ZUNyZWF0ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCuaLvOadv+WbvuWFgyBJRCDliJfooajvvJrmnKzmrKHmi7zmnb/nlJ/miJDnmoTlhajpg6jnnJ/lrp7lm77lhYMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZW5kZXJQcmltaXRpdmVJZF0oLi9JUENCX1BhbmVsaXplQ3JlYXRlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrmi7zmnb/muLLmn5Plm77lhYMgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcHJpbWl0aXZlaWRzCgojIElQQ0JcX1BhbmVsaXplQ3JlYXRlUmVzdWx0LnByaW1pdGl2ZUlkcyBwcm9wZXJ0eQoK5ou85p2/5Zu+5YWDIElEIOWIl+ihqO+8muacrOasoeaLvOadv+eUn+aIkOeahOWFqOmDqOecn+WunuWbvuWFgwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgcmVuZGVycHJpbWl0aXZlaWQKCiMgSVBDQlxfUGFuZWxpemVDcmVhdGVSZXN1bHQucmVuZGVyUHJpbWl0aXZlSWQgcHJvcGVydHkKCuaLvOadv+a4suafk+WbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbmRlclByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAo=
+# IPCB\_PanelizeCreateResult interface
+
+拼板创建结果
+
+## Signature
+
+```typescript
+interface IPCB_PanelizeCreateResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveIds](./IPCB_PanelizeCreateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+拼板图元 ID 列表：本次拼板生成的全部真实图元
+
+</td></tr>
+<tr><td>
+
+[renderPrimitiveId](./IPCB_PanelizeCreateResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+拼板渲染图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveids
+
+# IPCB\_PanelizeCreateResult.primitiveIds property
+
+拼板图元 ID 列表：本次拼板生成的全部真实图元
+
+## Signature
+
+```typescript
+primitiveIds: Array<string>;
+```
+
+### renderprimitiveid
+
+# IPCB\_PanelizeCreateResult.renderPrimitiveId property
+
+拼板渲染图元 ID
+
+## Signature
+
+```typescript
+renderPrimitiveId: string;
+```

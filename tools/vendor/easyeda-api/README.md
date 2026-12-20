@@ -1,1 +1,147 @@
-W0VuZ2xpc2hdKCMpIHwgW+eugOS9k+S4reaWh10oLi9SRUFETUUuemgtSGFucy5tZCkKCiMgRWFzeUVEQSBBUEkgU2tpbGwKCkFuIEVhc3lFREEgUHJvIEFQSSBza2lsbCBwYWNrYWdlIGZvciBBSSBjb2RpbmcgdG9vbHMgc3VjaCBhcyBDbGF1ZGUgQ29kZSwgT3BlbkNvZGUsIFF3ZW5Db2RlLCBhbmQgYW55IG90aGVyIHRvb2wgdGhhdCBzdXBwb3J0cyB0aGUgW0FnZW50IFNraWxsc10oaHR0cHM6Ly9hZ2VudHNraWxscy5pby8pIHN0YW5kYXJkLgoKVGhpcyBza2lsbCBzdXBwb3J0cyBib3RoIG9ubGluZSBkZWJ1Z2dpbmcgb2YgRWFzeUVEQSBQcm8gdGhyb3VnaCBBSSBhbmQgZXh0ZW5zaW9uIGRldmVsb3BtZW50IGZvciBFYXN5RURBIFByby4KV2hlbiBkZXZlbG9waW5nIEVhc3lFREEgZXh0ZW5zaW9ucywgQUkgY2FuIHVzZSB0aGUgZXh0ZW5zaW9uLWRldmVsb3BtZW50IGRvY3VtZW50YXRpb24sIEFQSSByZWZlcmVuY2VzLCB0eXBlIGluZm9ybWF0aW9uLCB1c2FnZSBleGFtcGxlcywgYW5kIGJyaWRnZSBkZWJ1Z2dpbmcgY2FwYWJpbGl0aWVzIHByb3ZpZGVkIGJ5IHRoaXMgc2tpbGwgdG8gaGVscCB3aXRoIEFQSSBsb29rdXAsIGNvZGUgZ2VuZXJhdGlvbiwgYW5kIGludGVncmF0aW9uIGRlYnVnZ2luZy4KSWYgeW91IHdhbnQgdG8gYW5hbHl6ZSBvciBtb2RpZnkgRWFzeUVEQSBkb2N1bWVudCBzb3VyY2UgZmlsZXMgZGlyZWN0bHkgaW5zdGVhZCBvZiBvcGVyYXRpbmcgdGhyb3VnaCB0aGUgQVBJLCB0aGUgc291cmNlIGZpbGUgZm9ybWF0IHNwZWNpZmljYXRpb25zIGxpdmUgaW4gYSBzZXBhcmF0ZSByZXBvc2l0b3J5OiBodHRwczovL2dpdGh1Yi5jb20vZWFzeWVkYS9lYXN5ZWRhLWZvcm1hdC1za2lsbCAodGhpcyBwYWNrYWdlIG9ubHkgc2hpcHMgYSBwb2ludGVyIGF0IGBmb3JtYXQvUkVBRE1FLm1kYCkuCgotIPCfk5ogKipTdHJ1Y3R1cmVkIEFQSSBkb2N1bWVudGF0aW9uKiog4oCUIEF1dG9tYXRpY2FsbHkgYnVpbGRzIGhpZXJhcmNoaWNhbCBpbmRleGVzIGZyb20gcmVmZXJlbmNlIGRvY3MgZm9yIGZhc3QgQUkgbG9va3VwCi0g8J+MkCAqKk9ubGluZSBBUEkgZG9jcyoqIOKAlCBCcm93c2UgdGhlIGZ1bGwgQVBJIHJlZmVyZW5jZSBpbiB0aGUgYnJvd3NlcjogaHR0cHM6Ly9lYXN5ZWRhLmdpdGh1Yi5pby9lYXN5ZWRhLWFwaS1za2lsbC8KLSDwn6e+ICoqRG9jdW1lbnQgc291cmNlIGZvcm1hdCBwb2ludGVyKiog4oCUIFBvaW50cyB0byB0aGUgc2VwYXJhdGUgZm9ybWF0IHNwZWNpZmljYXRpb25zIHJlcG9zaXRvcnk7IHRoZSBmb3JtYXQgZG9jdW1lbnRzIHRoZW1zZWx2ZXMgYXJlIG5vIGxvbmdlciBidW5kbGVkCi0g8J+UjCAqKldlYlNvY2tldCBCcmlkZ2UqKiDigJQgQSBOb2RlLmpzIHNlcnZlciB0aGF0IGJyaWRnZXMgQUkgdG9vbHMgYW5kIHRoZSBFYXN5RURBIGNsaWVudAotIPCfpJYgKipTS0lMTC5tZCoqIOKAlCBBIGNvbXBsZXRlIHNraWxsIGluc3RydWN0aW9uIGZpbGUKCiMjIEluc3RhbGwgKHJlY29tbWVuZGVkKQoKRXZlcnkgdmVyc2lvbiBpcyBwdWJsaXNoZWQgYXMgYSByZWFkeS10by11c2UgcGFja2FnZSBvbiBHaXRIdWIgUmVsZWFzZXMg4oCUICoqZG93bmxvYWQgaXQgaW5zdGVhZCBvZiBjbG9uaW5nIHRoaXMgcmVwb3NpdG9yeSoqLiBUaGUgYXJjaGl2ZSBhbHJlYWR5IGNvbnRhaW5zIHRoZSBidWlsdCBBUEkgZG9jdW1lbnRhdGlvbiBhbmQgdGhlIGJyaWRnZSBzZXJ2ZXIsIHNvIHRoZXJlIGlzIG5vdGhpbmcgdG8gYnVpbGQuCgoxLiBEb3dubG9hZCB0aGUgbGF0ZXN0IHBhY2thZ2UgKHRoaXMgbGluayBhbHdheXMgcG9pbnRzIHRvIHRoZSBuZXdlc3QgcmVsZWFzZSk6CiAgIGh0dHBzOi8vZ2l0aHViLmNvbS9lYXN5ZWRhL2Vhc3llZGEtYXBpLXNraWxsL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9lYXN5ZWRhLWFwaS1za2lsbC56aXAKMi4gVW56aXAgaXQgYW5kIHB1dCB0aGUgYGVhc3llZGEtYXBpL2AgZm9sZGVyIGludG8geW91ciBBSSBjb2RpbmcgdG9vbCdzIHNraWxscyBkaXJlY3Rvcnkg4oCUIGZvciBDbGF1ZGUgQ29kZSB0aGF0IGlzIGB+Ly5jbGF1ZGUvc2tpbGxzL2Vhc3llZGEtYXBpL2AuCjMuIEluc3RhbGwgdGhlIHJ1bnRpbWUgZGVwZW5kZW5jeSAodGhlIGFyY2hpdmUgc2hpcHMgd2l0aG91dCBgbm9kZV9tb2R1bGVzYCk6CgogICBgYGBiYXNoCiAgIGNkIDx5b3VyIHNraWxscyBkaXI+L2Vhc3llZGEtYXBpCiAgIG5wbSBpbnN0YWxsCiAgIGBgYAoKNC4gSW5zdGFsbCB0aGUgYHJ1bi1hcGktZ2F0ZXdheS5lZXh0YCBleHRlbnNpb24gaW4gRWFzeUVEQSBhcyBkZXNjcmliZWQgaW4gc3RlcCA0IGJlbG93LgoKQWZ0ZXIgdGhhdCB0aGUgQUkgdG9vbCBmb2xsb3dzIGBTS0lMTC5tZGAgb24gaXRzIG93bjogaXQgaW5zdGFsbHMgZGVwZW5kZW5jaWVzIHdoZW4gbmVlZGVkIGFuZCBzdGFydHMgdGhlIGJyaWRnZSBzZXJ2ZXIgaW4gdGhlIGJhY2tncm91bmQuIFRvIHN0YXJ0IHRoZSBzZXJ2ZXIgeW91cnNlbGYsIHJ1biBgbnBtIHJ1biBzZXJ2ZXJgIGluc2lkZSBgZWFzeWVkYS1hcGkvYC4gVGhlIEhUVFAgQVBJIGlzIGRlc2NyaWJlZCBpbiBzdGVwIDUgYmVsb3cuCgojIyBRdWljayBTdGFydCAoYnVpbGQgZnJvbSBzb3VyY2UpCgpPbmx5IG5lZWRlZCB3aGVuIHlvdSB3YW50IHRvIG1vZGlmeSB0aGUgc2tpbGwgaXRzZWxmIOKAlCBpZiB5b3UgaW5zdGFsbGVkIHRoZSByZWxlYXNlIHBhY2thZ2UgYWJvdmUsIHNraXAgdGhpcyBzZWN0aW9uLgoKIyMjIDEuIEluc3RhbGwgZGVwZW5kZW5jaWVzCgpgYGBiYXNoCm5wbSBpbnN0YWxsCmBgYAoKIyMjIDIuIEJ1aWxkIEFQSSBkb2N1bWVudGF0aW9uCgpgYGBiYXNoCm5wbSBydW4gYnVpbGQ6ZG9jcwpgYGAKClRoaXMgcmVhZHMgdGhlIHJhdyBBUEkgZG9jdW1lbnRhdGlvbiBmcm9tIHRoZSBgcmVmZXJlbmNlL2AgZGlyZWN0b3J5IGFuZCBnZW5lcmF0ZXMgc3RydWN0dXJlZCBkb2NzIGludG8gdGhlIGBkb2NzL2AgZGlyZWN0b3J5LgoKIyMjIDMuIFN0YXJ0IHRoZSBXZWJTb2NrZXQgQnJpZGdlIHNlcnZlcgoKYGBgYmFzaApucG0gcnVuIHNlcnZlcgpgYGAKClRoZSBzZXJ2ZXIgYXV0b21hdGljYWxseSBjaG9vc2VzIGFuIGF2YWlsYWJsZSBwb3J0IGluIHRoZSBgNDk2MjAtNDk2MjlgIHJhbmdlIGFuZCB3YWl0cyBmb3IgdGhlIEVhc3lFREEgY2xpZW50IHRvIGNvbm5lY3QuCgojIyMgNC4gQ29ubmVjdCBmcm9tIEVhc3lFREEKCkluc3RhbGwgdGhlIGBydW4tYXBpLWdhdGV3YXkuZWV4dGAgZXh0ZW5zaW9uIGluIEVhc3lFREEuIERvd25sb2FkOgoKLSBodHRwczovL2psY2V4dC5jb20vaXRlbS9vc2h3aHViLW9mZmljaWFsL3J1bi1hcGktZ2F0ZXdheQoKQWZ0ZXIgdGhlIGV4dGVuc2lvbiBpcyBsb2FkZWQsIGl0IGNvbm5lY3RzIHRvIHRoZSBCcmlkZ2Ugc2VydmVyIGF1dG9tYXRpY2FsbHkgYnkgc2Nhbm5pbmcgdGhlIHBvcnQgcmFuZ2UgYW5kIHZlcmlmeWluZyB0aGUgaGFuZHNoYWtlLgoKIyMjIDUuIFVzZSBmcm9tIGFuIEFJIGNvZGluZyB0b29sCgpBSSBjb2RpbmcgdG9vbHMgc3VjaCBhcyBDbGF1ZGUgQ29kZSwgT3BlbkNvZGUsIGFuZCBRd2VuQ29kZSBhdXRvbWF0aWNhbGx5IHJlYWQgYFNLSUxMLm1kYCBmb3IgaW5zdHJ1Y3Rpb25zLCB0aGVuIHVzZSB0aGUgSFRUUCBBUEkgdG8gc2VuZCBjb2RlIHRvIEVhc3lFREE6CgpgYGBiYXNoCiMgQ2hlY2sgRWFzeUVEQSBjb25uZWN0aW9uIHN0YXR1cyAoYXNzdW1pbmcgdGhlIHNlcnZpY2UgaXMgb24gcG9ydCA0OTYyMCkKY3VybCBodHRwOi8vbG9jYWxob3N0OjQ5NjIwL2hlYWx0aAoKIyBFeGVjdXRlIEVhc3lFREEgY29kZQpjdXJsIC1YIFBPU1QgaHR0cDovL2xvY2FsaG9zdDo0OTYyMC9leGVjdXRlIFwKICAtSCAiQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uIiBcCiAgLWQgJ3siY29kZSI6ICJyZXR1cm4gYXdhaXQgZWRhLmRtdF9Qcm9qZWN0LmdldEN1cnJlbnRQcm9qZWN0SW5mbygpOyJ9JwpgYGAKCiMjIE9uZS1Db21tYW5kIFBhY2thZ2luZwoKYGBgYmFzaApucG0gcnVuIHBhY2sKYGBgCgpUaGlzIHBlcmZvcm1zIHRoZSBmb2xsb3dpbmcgc3RlcHM6CjEuIEJ1aWxkIEFQSSBkb2N1bWVudGF0aW9uIChgZG9jcy9gKQoyLiBQYWNrYWdlIGBTS0lMTC5tZGAsIGRvY3VtZW50YXRpb24sIGFuZCB0aGUgc2VydmVyIGludG8gYGRpc3QvZWFzeWVkYS1hcGkvYAozLiBHZW5lcmF0ZSBgZGlzdC9lYXN5ZWRhLWFwaS1za2lsbC56aXBgIGZvciB1cGxvYWQKCklmIHRoZSBkb2N1bWVudGF0aW9uIGhhcyBhbHJlYWR5IGJlZW4gYnVpbHQsIHlvdSBjYW4gc2tpcCB0aGF0IHN0ZXA6CgpgYGBiYXNoCm5wbSBydW4gcGFjazpmYXN0CmBgYAoKIyMjIFB1Ymxpc2ggdG8gQ2xhd0h1YgoKYGBgYmFzaApucHggY2xhd2h1YkBsYXRlc3QgcHVibGlzaCBkaXN0L2Vhc3llZGEtYXBpLwpgYGAKCk9yIHVwbG9hZCB0aGUgemlwIGZpbGUgYXQgaHR0cHM6Ly9jbGF3aHViLmFpL3VwbG9hZAoKIyMgQXJjaGl0ZWN0dXJlCgpgYGAK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQICAgSFRUUC9XUyAgICAg4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQICAgV2ViU29ja2V0ICAg4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiAgIEFJIEFnZW50ICAg4pSCIOKXhOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKWuiDilIIgQnJpZGdlIFNlcnZlciAg4pSCIOKXhOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKWuiDilIIgIEVhc3lFREEg4pSCCuKUgiAoU2tpbGwgVG9vbCkg4pSCICBQb3J0IFJhbmdlICAg4pSCICAgKE5vZGUuanMpICAgIOKUgiAgUG9ydCBSYW5nZSAgIOKUgiAoQ2xpZW50KSDilIIK4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYICA0OTYyMC00OTYyOSAg4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYICA0OTYyMC00OTYyOSAg4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCmBgYAoKIyMgQ29tbXVuaWNhdGlvbiBQcm90b2NvbAoKfCBNZXNzYWdlIFR5cGUgfCBEaXJlY3Rpb24gfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBleGVjdXRlYCB8IEFJIOKGkiBFREEgfCBFeGVjdXRlIEphdmFTY3JpcHQgY29kZSB8CnwgYHJlc3VsdGAgfCBFREEg4oaSIEFJIHwgUmV0dXJuIGV4ZWN1dGlvbiByZXN1bHQgfAp8IGBlcnJvcmAgfCBFREEg4oaSIEFJIHwgUmV0dXJuIGV4ZWN1dGlvbiBlcnJvciB8CnwgYGhhbmRzaGFrZWAgfCBTZXJ2ZXIg4oaSIENsaWVudCB8IENvbm5lY3Rpb24gdmVyaWZpY2F0aW9uIChpbmNsdWRlcyBgc2VydmljZTogImVhc3llZGEtYnJpZGdlImApIHwKfCBgcGluZy9wb25nYCB8IEJpZGlyZWN0aW9uYWwgfCBIZWFydGJlYXQgfAoKIyMgRGlyZWN0b3J5IFN0cnVjdHVyZQoKYGBgdGV4dAplYXN5ZWRhLWFwaS1za2lsbC8KICBTS0lMTC5tZCAgICAgICAgICAgICAgIyBBZ2VudFNraWxscyBzdGFuZGFyZCBza2lsbCBkZWZpbml0aW9uCiAgQUdFTlRTLm1kICAgICAgICAgICAgICMgQWdlbnQgcHJvbXB0IGd1aWRlCiAgcGFja2FnZS5qc29uICAgICAgICAgICMgUHJvamVjdCBjb25maWd1cmF0aW9uCiAgcmVmZXJlbmNlLyAgICAgICAgICAgICMgUmF3IEFQSSByZWZlcmVuY2UgZG9jcywgRW5nbGlzaCAoZ2l0aWdub3JlZCkKICBkb2NzLyAgICAgICAgICAgICAgICAgIyBCdWlsdCBzdHJ1Y3R1cmVkIGRvY3MsIEVuZ2xpc2ggKGdpdGlnbm9yZWQpCiAgZm9ybWF0LyAgICAgICAgICAgICAgICMgUG9pbnRlciB0byB0aGUgZXh0ZXJuYWwgc291cmNlIGZvcm1hdCBzcGVjcyAoUkVBRE1FLm1kIG9ubHkpCiAgZ3VpZGUvICAgICAgICAgICAgICAgICMgQVBJIGRldmVsb3BtZW50IGd1aWRlcwogIHVzZXItZ3VpZGUvICAgICAgICAgICAjIFVzZXIgZ3VpZGVzCiAgc2VydmVyL2luZGV4Lm1qcyAgICAgICMgV2ViU29ja2V0IEJyaWRnZSBzZXJ2ZXIKICBzY3JpcHRzLwogICAgYnVpbGQtZG9jcy5tanMgICAgICAjIERvY3VtZW50YXRpb24gYnVpbGQgc2NyaXB0CiAgICBwYWNrLm1qcyAgICAgICAgICAgICMgUGFja2FnaW5nIHNjcmlwdAogICAgZ2l0aHViLXJlbGVhc2UubWpzICAjIEdpdEh1YiBSZWxlYXNlIHNjcmlwdAogIGRpc3QvICAgICAgICAgICAgICAgICAjIFBhY2thZ2luZyBvdXRwdXQgKGdpdGlnbm9yZWQpCiAgICBlYXN5ZWRhLWFwaS8gICAgICAgICMgUHVibGlzaGFibGUgc2tpbGwgZGlyZWN0b3J5CiAgICBlYXN5ZWRhLWFwaS1za2lsbC56aXAgICMgWmlwIGFyY2hpdmUgKEdpdEh1YiBSZWxlYXNlIGFzc2V0KQpgYGA=
+[English](#) | [简体中文](./README.zh-Hans.md)
+
+# EasyEDA API Skill
+
+An EasyEDA Pro API skill package for AI coding tools such as Claude Code, OpenCode, QwenCode, and any other tool that supports the [Agent Skills](https://agentskills.io/) standard.
+
+This skill supports both online debugging of EasyEDA Pro through AI and extension development for EasyEDA Pro.
+When developing EasyEDA extensions, AI can use the extension-development documentation, API references, type information, usage examples, and bridge debugging capabilities provided by this skill to help with API lookup, code generation, and integration debugging.
+If you want to analyze or modify EasyEDA document source files directly instead of operating through the API, the source file format specifications live in a separate repository: https://github.com/easyeda/easyeda-format-skill (this package only ships a pointer at `format/README.md`).
+
+- 📚 **Structured API documentation** — Automatically builds hierarchical indexes from reference docs for fast AI lookup
+- 🌐 **Online API docs** — Browse the full API reference in the browser: https://easyeda.github.io/easyeda-api-skill/
+- 🧾 **Document source format pointer** — Points to the separate format specifications repository; the format documents themselves are no longer bundled
+- 🔌 **WebSocket Bridge** — A Node.js server that bridges AI tools and the EasyEDA client
+- 🤖 **SKILL.md** — A complete skill instruction file
+
+## Install (recommended)
+
+Every version is published as a ready-to-use package on GitHub Releases — **download it instead of cloning this repository**. The archive already contains the built API documentation and the bridge server, so there is nothing to build.
+
+1. Download the latest package (this link always points to the newest release):
+   https://github.com/easyeda/easyeda-api-skill/releases/latest/download/easyeda-api-skill.zip
+2. Unzip it and put the `easyeda-api/` folder into your AI coding tool's skills directory — for Claude Code that is `~/.claude/skills/easyeda-api/`.
+3. Install the runtime dependency (the archive ships without `node_modules`):
+
+   ```bash
+   cd <your skills dir>/easyeda-api
+   npm install
+   ```
+
+4. Install the `run-api-gateway.eext` extension in EasyEDA as described in step 4 below.
+
+After that the AI tool follows `SKILL.md` on its own: it installs dependencies when needed and starts the bridge server in the background. To start the server yourself, run `npm run server` inside `easyeda-api/`. The HTTP API is described in step 5 below.
+
+## Quick Start (build from source)
+
+Only needed when you want to modify the skill itself — if you installed the release package above, skip this section.
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Build API documentation
+
+```bash
+npm run build:docs
+```
+
+This reads the raw API documentation from the `reference/` directory and generates structured docs into the `docs/` directory.
+
+### 3. Start the WebSocket Bridge server
+
+```bash
+npm run server
+```
+
+The server automatically chooses an available port in the `49620-49629` range and waits for the EasyEDA client to connect.
+
+### 4. Connect from EasyEDA
+
+Install the `run-api-gateway.eext` extension in EasyEDA. Download:
+
+- https://jlcext.com/item/oshwhub-official/run-api-gateway
+
+After the extension is loaded, it connects to the Bridge server automatically by scanning the port range and verifying the handshake.
+
+### 5. Use from an AI coding tool
+
+AI coding tools such as Claude Code, OpenCode, and QwenCode automatically read `SKILL.md` for instructions, then use the HTTP API to send code to EasyEDA:
+
+```bash
+# Check EasyEDA connection status (assuming the service is on port 49620)
+curl http://localhost:49620/health
+
+# Execute EasyEDA code
+curl -X POST http://localhost:49620/execute \
+  -H "Content-Type: application/json" \
+  -d '{"code": "return await eda.dmt_Project.getCurrentProjectInfo();"}'
+```
+
+## One-Command Packaging
+
+```bash
+npm run pack
+```
+
+This performs the following steps:
+1. Build API documentation (`docs/`)
+2. Package `SKILL.md`, documentation, and the server into `dist/easyeda-api/`
+3. Generate `dist/easyeda-api-skill.zip` for upload
+
+If the documentation has already been built, you can skip that step:
+
+```bash
+npm run pack:fast
+```
+
+### Publish to ClawHub
+
+```bash
+npx clawhub@latest publish dist/easyeda-api/
+```
+
+Or upload the zip file at https://clawhub.ai/upload
+
+## Architecture
+
+```
+┌──────────────┐   HTTP/WS     ┌────────────────┐   WebSocket   ┌──────────┐
+│   AI Agent   │ ◄───────────► │ Bridge Server  │ ◄───────────► │  EasyEDA │
+│ (Skill Tool) │  Port Range   │   (Node.js)    │  Port Range   │ (Client) │
+└──────────────┘  49620-49629  └────────────────┘  49620-49629  └──────────┘
+```
+
+## Communication Protocol
+
+| Message Type | Direction | Description |
+|--------------|-----------|-------------|
+| `execute` | AI → EDA | Execute JavaScript code |
+| `result` | EDA → AI | Return execution result |
+| `error` | EDA → AI | Return execution error |
+| `handshake` | Server → Client | Connection verification (includes `service: "easyeda-bridge"`) |
+| `ping/pong` | Bidirectional | Heartbeat |
+
+## Directory Structure
+
+```text
+easyeda-api-skill/
+  SKILL.md              # AgentSkills standard skill definition
+  AGENTS.md             # Agent prompt guide
+  package.json          # Project configuration
+  reference/            # Raw API reference docs, English (gitignored)
+  docs/                 # Built structured docs, English (gitignored)
+  format/               # Pointer to the external source format specs (README.md only)
+  guide/                # API development guides
+  user-guide/           # User guides
+  server/index.mjs      # WebSocket Bridge server
+  scripts/
+    build-docs.mjs      # Documentation build script
+    pack.mjs            # Packaging script
+    github-release.mjs  # GitHub Release script
+  dist/                 # Packaging output (gitignored)
+    easyeda-api/        # Publishable skill directory
+    easyeda-api-skill.zip  # Zip archive (GitHub Release asset)
+```

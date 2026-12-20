@@ -1,1 +1,179 @@
-IyBQQ0JcXzNEUHJldmlldyBjbGFzcwoKUENCIDNEIOmihOiniOeuoeeQhuexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl8zRFByZXZpZXcKYGBgCgojIyBSZW1hcmtzCgrmj5DkvpvlhYnmoIXljJbkuI7lhYnnur/ov73ouKrmqKHlvI/lhbHnlKjnmoTlvJXmk47kv6Hmga/lkoznm7jmnLrmjqfliLbmjqXlj6MKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRDYW1lcmEoKV0oLi9QQ0JfM0RQcmV2aWV3Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDor7vlj5YgM0Qg6aKE6KeI55u45py65ae/5oCBCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0RW5naW5lSW5mbygpXSguL1BDQl8zRFByZXZpZXcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOivu+WPliAzRCDpooTop4jlnLrmma/lvJXmk47kv6Hmga8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRDYW1lcmEoY29uZmlnKV0oLi9QQ0JfM0RQcmV2aWV3Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDorr7nva4gM0Qg6aKE6KeI55u45py65ae/5oCBCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRjYW1lcmEKCiMgUENCXF8zRFByZXZpZXcuZ2V0Q2FtZXJhKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgror7vlj5YgM0Qg6aKE6KeI55u45py65ae/5oCBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0Q2FtZXJhKCk6IFByb21pc2U8SVBDQl8zRFByZXZpZXdDYW1lcmFQb3NlIHwgbnVsbD47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfM0RQcmV2aWV3Q2FtZXJhUG9zZV0oLi4vaW50ZXJmYWNlcy9JUENCXzNEUHJldmlld0NhbWVyYVBvc2UubWQpIFx8IG51bGwmZ3Q7Cgrnm7jmnLrlp7/mgIHvvJvml6Dms5Xor7vlj5bml7bov5Tlm54gYG51bGxgCgojIyBSZW1hcmtzCgrml6AgM0Qg6aKE6KeI6KeG5Zu+IC8g5peg5aS0546v5aKD5Y+v6IO96L+U5ZueIGBudWxsYCBBREQgc2luY2UgRURBIHY0LjEuMTE4CgojIyMgZ2V0ZW5naW5laW5mbwoKIyBQQ0JcXzNEUHJldmlldy5nZXRFbmdpbmVJbmZvKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgror7vlj5YgM0Qg6aKE6KeI5Zy65pmv5byV5pOO5L+h5oGvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0RW5naW5lSW5mbygpOiBQcm9taXNlPElQQ0JfM0RQcmV2aWV3RW5naW5lSW5mbz47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfM0RQcmV2aWV3RW5naW5lSW5mb10oLi4vaW50ZXJmYWNlcy9JUENCXzNEUHJldmlld0VuZ2luZUluZm8ubWQpPCEtLSAtLT4mZ3Q7CgrlvJXmk47nsbvlnovvvIh3ZWJncHUgLyBjcHXvvInjgIHlvZPliY3muLLmn5PluKfnjofjgIHlnLrmma/lm77lhYPmgLvmlbAKCiMjIFJlbWFya3MKCmBmcHNgIOS4uuacgOi/kSAxIOenkuWGheeahOa4suafk+W4p+aVsAoK5peg5rOV6I635Y+W5pyJ5pWI5byV5pOO5L+h5oGv5pe277yM5oqb5Ye6IFtTWVNcX0FwaUVycm9yXSguL1NZU19BcGlFcnJvci5tZCk8IS0tIC0tPu+8jOmUmeivr+eggeS4uiBgVU5TVVBQT1JURURgIEFERCBzaW5jZSBFREEgdjQuMS4xMTgKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKY29uc3QgaW5mbyA9IGF3YWl0IGVkYS5wY2JfM0RQcmV2aWV3LmdldEVuZ2luZUluZm8oKTsKY29uc29sZS5sb2coJ2VuZ2luZTonLCBpbmZvLmVuZ2luZSk7IC8vICd3ZWJncHUnIHwgJ2NwdScKaWYgKGluZm8uZW5naW5lICE9PSAnd2ViZ3B1JykgewoJY29uc29sZS5sb2coJ+W9k+WJjeeOr+Wig+S4jeaUr+aMgeW8gOWQr+WFiei/vScpOwp9CmBgYAoKIyMjIHNldGNhbWVyYQoKIyBQQ0JcXzNEUHJldmlldy5zZXRDYW1lcmEoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiuvue9riAzRCDpooTop4jnm7jmnLrlp7/mgIEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRDYW1lcmEoY29uZmlnOiBJUENCXzNEUHJldmlld0NhbWVyYVBvc2UpOiBQcm9taXNlPHZvaWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpjb25maWcKCjwvdGQ+PHRkPgoKW0lQQ0JcXzNEUHJldmlld0NhbWVyYVBvc2VdKC4uL2ludGVyZmFjZXMvSVBDQl8zRFByZXZpZXdDYW1lcmFQb3NlLm1kKQoKPC90ZD48dGQ+Cgrnm7jmnLrlp7/mgIEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDt2b2lkJmd0OwoKIyMgUmVtYXJrcwoK5oyJ5a2X5q616YOo5YiG5pu05paw77yM5Y+q5Lyg6ZyA6KaB5L+u5pS555qE5a2X5q61IEFERCBzaW5jZSBFREEgdjQuMS4xMTgK
+# PCB\_3DPreview class
+
+PCB 3D 预览管理类
+
+## Signature
+
+```typescript
+class PCB_3DPreview
+```
+
+## Remarks
+
+提供光栅化与光线追踪模式共用的引擎信息和相机控制接口
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getCamera()](./PCB_3DPreview.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 读取 3D 预览相机姿态
+
+</td></tr>
+<tr><td>
+
+[getEngineInfo()](./PCB_3DPreview.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 读取 3D 预览场景引擎信息
+
+</td></tr>
+<tr><td>
+
+[setCamera(config)](./PCB_3DPreview.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 设置 3D 预览相机姿态
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getcamera
+
+# PCB\_3DPreview.getCamera() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+读取 3D 预览相机姿态
+
+## Signature
+
+```typescript
+function getCamera(): Promise<IPCB_3DPreviewCameraPose | null>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_3DPreviewCameraPose](../interfaces/IPCB_3DPreviewCameraPose.md) \| null&gt;
+
+相机姿态；无法读取时返回 `null`
+
+## Remarks
+
+无 3D 预览视图 / 无头环境可能返回 `null` ADD since EDA v4.1.118
+
+### getengineinfo
+
+# PCB\_3DPreview.getEngineInfo() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+读取 3D 预览场景引擎信息
+
+## Signature
+
+```typescript
+function getEngineInfo(): Promise<IPCB_3DPreviewEngineInfo>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_3DPreviewEngineInfo](../interfaces/IPCB_3DPreviewEngineInfo.md)<!-- -->&gt;
+
+引擎类型（webgpu / cpu）、当前渲染帧率、场景图元总数
+
+## Remarks
+
+`fps` 为最近 1 秒内的渲染帧数
+
+无法获取有效引擎信息时，抛出 [SYS\_ApiError](./SYS_ApiError.md)<!-- -->，错误码为 `UNSUPPORTED` ADD since EDA v4.1.118
+
+## Example
+
+```javascript
+const info = await eda.pcb_3DPreview.getEngineInfo();
+console.log('engine:', info.engine); // 'webgpu' | 'cpu'
+if (info.engine !== 'webgpu') {
+	console.log('当前环境不支持开启光追');
+}
+```
+
+### setcamera
+
+# PCB\_3DPreview.setCamera() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+设置 3D 预览相机姿态
+
+## Signature
+
+```typescript
+function setCamera(config: IPCB_3DPreviewCameraPose): Promise<void>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+config
+
+</td><td>
+
+[IPCB\_3DPreviewCameraPose](../interfaces/IPCB_3DPreviewCameraPose.md)
+
+</td><td>
+
+相机姿态
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;void&gt;
+
+## Remarks
+
+按字段部分更新，只传需要修改的字段 ADD since EDA v4.1.118

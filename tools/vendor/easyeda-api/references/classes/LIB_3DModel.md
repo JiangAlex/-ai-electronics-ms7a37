@@ -1,1 +1,786 @@
-IyBMSUJcXzNETW9kZWwgY2xhc3MKCkNvbXByZWhlbnNpdmUgbGlicmFyeSAvIDNEIG1vZGVsIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgTElCXzNETW9kZWwKYGBgCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29weShtb2RlbFV1aWQsIGxpYnJhcnlVdWlkLCB0YXJnZXRMaWJyYXJ5VXVpZCwgdGFyZ2V0Q2xhc3NpZmljYXRpb24sIG5ld01vZGVsTmFtZSldKC4vTElCXzNETW9kZWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIENvcHkgM0QgbW9kZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjcmVhdGUobGlicmFyeVV1aWQsIG1vZGVsRmlsZSwgY2xhc3NpZmljYXRpb24sIHVuaXQpXSguL0xJQl8zRE1vZGVsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBDcmVhdGUgM0QgbW9kZWwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZWxldGUobW9kZWxVdWlkLCBsaWJyYXJ5VXVpZCldKC4vTElCXzNETW9kZWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIERlbGV0ZSAzRCBtb2RlbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldChtb2RlbFV1aWQsIGxpYnJhcnlVdWlkKV0oLi9MSUJfM0RNb2RlbC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IGFsbCBwcm9wZXJ0aWVzIG9mIHRoZSAzRCBtb2RlbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGlmeShtb2RlbFV1aWQsIGxpYnJhcnlVdWlkLCBtb2RlbE5hbWUsIGNsYXNzaWZpY2F0aW9uLCBkZXNjcmlwdGlvbildKC4vTElCXzNETW9kZWwubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIE1vZGlmeSAzRCBtb2RlbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlYXJjaChrZXksIGxpYnJhcnlVdWlkLCBjbGFzc2lmaWNhdGlvbiwgaXRlbXNPZlBhZ2UsIHBhZ2UpXSguL0xJQl8zRE1vZGVsLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBTZWFyY2ggM0QgbW9kZWwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNvcHkKCiMgTElCXF8zRE1vZGVsLmNvcHkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkNvcHkgM0QgbW9kZWwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBjb3B5KAoJbW9kZWxVdWlkOiBzdHJpbmcsCglsaWJyYXJ5VXVpZDogc3RyaW5nLAoJdGFyZ2V0TGlicmFyeVV1aWQ6IHN0cmluZywKCXRhcmdldENsYXNzaWZpY2F0aW9uPzogSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4IHwgQXJyYXk8c3RyaW5nPiwKCW5ld01vZGVsTmFtZT86IHN0cmluZywKKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgptb2RlbFV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjNEIG1vZGVsIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmxpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpMaWJyYXJ5IFVVSUQsIHlvdSBjYW4gdXNlIFtMSUJcX0xpYnJhcmllc0xpc3RdKC4vTElCX0xpYnJhcmllc0xpc3QubWQpIEFQSXMgaW4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnRhcmdldExpYnJhcnlVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpUYXJnZXQgbGlicmFyeSBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0YXJnZXRDbGFzc2lmaWNhdGlvbgoKPC90ZD48dGQ+CgpbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi4vaW50ZXJmYWNlcy9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENsYXNzaWZpY2F0aW9uIGluIHRoZSB0YXJnZXQgbGlicmFyeQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbmV3TW9kZWxOYW1lCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTmV3IDNEIG1vZGVsIG5hbWUuIElmIGEgM0QgbW9kZWwgd2l0aCB0aGUgc2FtZSBuYW1lIGV4aXN0cyBpbiB0aGUgdGFyZ2V0IGxpYnJhcnksIHRoZSBjb3B5IHdpbGwgZmFpbAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O3N0cmluZyBcfCB1bmRlZmluZWQmZ3Q7CgpVVUlEIG9mIHRoZSBuZXcgM0QgbW9kZWwgaW4gdGhlIHRhcmdldCBsaWJyYXJ5CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOiOt+WPluS4quS6uuW6kyBVVUlE77yI5aSN5Yi255uu5qCH5bqT77yJCmNvbnN0IGxpYnJhcnlVdWlkID0gYXdhaXQgZWRhLmxpYl9MaWJyYXJpZXNMaXN0LmdldFBlcnNvbmFsTGlicmFyeVV1aWQoKTsKCi8vIDIuIOS7juezu+e7n+W6k+aJvuS4gOS4qiAzRCDmqKHlnovkvZzkuLrlpI3liLbmnaXmupAKY29uc3QgcmVzdWx0cyA9IGF3YWl0IGVkYS5saWJfM0RNb2RlbC5zZWFyY2goJzA0MDInLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgMSk7CmNvbnN0IHNvdXJjZSA9IHJlc3VsdHNbMF07CgovLyAzLiDlpI3liLbliLDkuKrkurrlupPvvIzmjIflrprmlrDlkI3np7Dpgb/lhY3lkIzlkI3lhrLnqoEKY29uc3QgbmV3TmFtZSA9IGBDb3B5T2ZfJHtzb3VyY2UubmFtZX1fJHtEYXRlLm5vdygpfWA7CmNvbnN0IGNvcGllZFV1aWQgPSBhd2FpdCBlZGEubGliXzNETW9kZWwuY29weSgKCXNvdXJjZS51dWlkLAoJc291cmNlLmxpYnJhcnlVdWlkLAoJbGlicmFyeVV1aWQsCgl1bmRlZmluZWQsCgluZXdOYW1lCik7CgovLyDliJvlu7rnsbvkv53nlZnnjrDlnLoKCmNvbnNvbGUubG9nKCdzb3VyY2U6Jywgc291cmNlLm5hbWUsIHNvdXJjZS51dWlkKTsKY29uc29sZS5sb2coJ2NvcGllZFV1aWQ6JywgY29waWVkVXVpZCk7CmNvbnNvbGUubG9nKCduZXdOYW1lOicsIG5ld05hbWUpOwpgYGAKCiMjIyBjcmVhdGUKCiMgTElCXF8zRE1vZGVsLmNyZWF0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKQ3JlYXRlIDNEIG1vZGVsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlKAoJbGlicmFyeVV1aWQ6IHN0cmluZywKCW1vZGVsRmlsZTogQmxvYiwKCWNsYXNzaWZpY2F0aW9uPzogSUxJQl9DbGFzc2lmaWNhdGlvbkluZGV4IHwgQXJyYXk8c3RyaW5nPiwKCXVuaXQ/OgoJCXwgRVNZU19Vbml0Lk1JTExJTUVURVIKCQl8IEVTWVNfVW5pdC5DRU5USU1FVEVSCgkJfCBFU1lTX1VuaXQuTUVURVIKCQl8IEVTWVNfVW5pdC5NSUwKCQl8IEVTWVNfVW5pdC5JTkNILAopOiBQcm9taXNlPEFycmF5PHN0cmluZz4gfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsaWJyYXJ5VXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTGlicmFyeSBVVUlELCB5b3UgY2FuIHVzZSBbTElCXF9MaWJyYXJpZXNMaXN0XSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKSBBUElzIGluCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgptb2RlbEZpbGUKCjwvdGQ+PHRkPgoKQmxvYgoKPC90ZD48dGQ+CgozRCBtb2RlbCBmaWxlIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNsYXNzaWZpY2F0aW9uCgo8L3RkPjx0ZD4KCltJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguLi9pbnRlcmZhY2VzL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2xhc3NpZmljYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnVuaXQKCjwvdGQ+PHRkPgoKW0VTWVNcX1VuaXQuTUlMTElNRVRFUl0oLi4vZW51bXMvRVNZU19Vbml0Lm1kKSBcfCBbRVNZU1xfVW5pdC5DRU5USU1FVEVSXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0Lk1FVEVSXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0Lk1JTF0oLi4vZW51bXMvRVNZU19Vbml0Lm1kKSBcfCBbRVNZU1xfVW5pdC5JTkNIXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBVbml0Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7c3RyaW5nJmd0OyBcfCB1bmRlZmluZWQmZ3Q7CgpVVUlEcyBvZiBhbGwgY3JlYXRlZCAzRCBtb2RlbHMKCiMjIFJlbWFya3MKClRoZSBwYXNzZWQtaW4gYG1vZGVsRmlsZWAgY2FuIGJlIGFuIGFyY2hpdmUgb2YgbXVsdGlwbGUgbW9kZWwgZmlsZXMuIEVEQSB3aWxsIGF1dG9tYXRpY2FsbHkgZXh0cmFjdCB0aGUgbXVsdGlwbGUgbW9kZWxzCgrlnKjlrqLmiLfnq6/nprvnur/mqKHlvI/kuIvvvIwzRCDmqKHlnovlupPmmK/mnKzlnLDnmoTkuIDkuKrnm67lvZXvvIzmnKzmjqXlj6PkvJrlsIbmlbDmja7nu4Tnu4flkI7lr7zlhaXliLDmjIflrprnmoTlupPnm67lvZXkuK0KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6I635Y+W5Liq5Lq65bqTIFVVSUQKY29uc3QgbGlicmFyeVV1aWQgPSBhd2FpdCBlZGEubGliX0xpYnJhcmllc0xpc3QuZ2V0UGVyc29uYWxMaWJyYXJ5VXVpZCgpOwoKLy8gMi4g5p6E6YCg5LiA5Liq5Y2V6Z2i54mH55qEIEFTQ0lJIFNUTCDmqKHlnovmlofku7YKY29uc3Qgc3RsID0gWwoJJ3NvbGlkIGV4YW1wbGUnLAoJJ2ZhY2V0IG5vcm1hbCAwIDAgMScsCgknb3V0ZXIgbG9vcCcsCgkndmVydGV4IDAgMCAwJywKCSd2ZXJ0ZXggMTAgMCAwJywKCSd2ZXJ0ZXggMCAxMCAwJywKCSdlbmRsb29wJywKCSdlbmRmYWNldCcsCgknZW5kc29saWQgZXhhbXBsZScsCl0uam9pbignXG4nKTsKY29uc3QgYmxvYiA9IG5ldyBCbG9iKFtzdGxdLCB7IHR5cGU6ICdtb2RlbC9zdGwnIH0pOwoKLy8gMy4g5a+85YWl5Yiw5Liq5Lq65bqT77yM5qih5Z6L5Y2V5L2N5Li65q+r57GzCmNvbnN0IG1vZGVsVXVpZHMgPSBhd2FpdCBlZGEubGliXzNETW9kZWwuY3JlYXRlKGxpYnJhcnlVdWlkLCBibG9iLCBbXSwgJ21tJyk7CgovLyDliJvlu7rnsbvkv53nlZnnjrDlnLoKCmNvbnNvbGUubG9nKCdsaWJyYXJ5VXVpZDonLCBsaWJyYXJ5VXVpZCk7CmNvbnNvbGUubG9nKCdjcmVhdGVkOicsIG1vZGVsVXVpZHMgPyBtb2RlbFV1aWRzLmxlbmd0aCA6IDApOwpgYGAKCiMjIyBkZWxldGUKCiMgTElCXF8zRE1vZGVsLmRlbGV0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKRGVsZXRlIDNEIG1vZGVsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKG1vZGVsVXVpZDogc3RyaW5nLCBsaWJyYXJ5VXVpZDogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbW9kZWxVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgozRCBtb2RlbCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpsaWJyYXJ5VXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTGlicmFyeSBVVUlELCB5b3UgY2FuIHVzZSBbTElCXF9MaWJyYXJpZXNMaXN0XSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKSBBUElzIGluCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiBcfCB1bmRlZmluZWQmZ3Q7CgpXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bkuKrkurrlupMgVVVJRApjb25zdCBsaWJyYXJ5VXVpZCA9IGF3YWl0IGVkYS5saWJfTGlicmFyaWVzTGlzdC5nZXRQZXJzb25hbExpYnJhcnlVdWlkKCk7CgovLyAyLiDlpI3liLbkuIDkuKrns7vnu5/lupPmqKHlnovliLDkuKrkurrlupPkvZzkuLrliKDpmaTlr7nosaEKY29uc3QgcmVzdWx0cyA9IGF3YWl0IGVkYS5saWJfM0RNb2RlbC5zZWFyY2goJzA0MDInLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgMSk7CmNvbnN0IHNvdXJjZSA9IHJlc3VsdHNbMF07CmNvbnN0IGNvcGllZFV1aWQgPSBhd2FpdCBlZGEubGliXzNETW9kZWwuY29weSgKCXNvdXJjZS51dWlkLAoJc291cmNlLmxpYnJhcnlVdWlkLAoJbGlicmFyeVV1aWQsCgl1bmRlZmluZWQsCglgVG9EZWxldGVfJHtEYXRlLm5vdygpfWAKKTsKCi8vIDMuIOWIoOmZpOWkjeWItuWTgQpjb25zdCBkZWxldGVkID0gYXdhaXQgZWRhLmxpYl8zRE1vZGVsLmRlbGV0ZShjb3BpZWRVdWlkLCBsaWJyYXJ5VXVpZCk7Cgpjb25zb2xlLmxvZygnY29waWVkVXVpZDonLCBjb3BpZWRVdWlkKTsKY29uc29sZS5sb2coJ2RlbGV0ZWQ6JywgZGVsZXRlZCk7CmBgYAoKIyMjIGdldAoKIyBMSUJcXzNETW9kZWwuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpHZXQgYWxsIHByb3BlcnRpZXMgb2YgdGhlIDNEIG1vZGVsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KG1vZGVsVXVpZDogc3RyaW5nLCBsaWJyYXJ5VXVpZD86IHN0cmluZyk6IFByb21pc2U8SUxJQl8zRE1vZGVsSXRlbSB8IHVuZGVmaW5lZD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm1vZGVsVXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKM0QgbW9kZWwgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGlicmFyeVV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaWJyYXJ5IFVVSUQsIGRlZmF1bHQgaXMgc3lzdGVtIGxpYnJhcnksIHlvdSBjYW4gdXNlIFtMSUJcX0xpYnJhcmllc0xpc3RdKC4vTElCX0xpYnJhcmllc0xpc3QubWQpIEFQSXMgaW4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSUxJQlxfM0RNb2RlbEl0ZW1dKC4uL2ludGVyZmFjZXMvSUxJQl8zRE1vZGVsSXRlbS5tZCkgXHwgdW5kZWZpbmVkJmd0OwoKM0QgbW9kZWwgcHJvcGVydHkKCiMjIyBtb2RpZnkKCiMgTElCXF8zRE1vZGVsLm1vZGlmeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKTW9kaWZ5IDNEIG1vZGVsCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5KAoJbW9kZWxVdWlkOiBzdHJpbmcsCglsaWJyYXJ5VXVpZDogc3RyaW5nLAoJbW9kZWxOYW1lPzogc3RyaW5nLAoJY2xhc3NpZmljYXRpb24/OiBJTElCX0NsYXNzaWZpY2F0aW9uSW5kZXggfCBBcnJheTxzdHJpbmc+IHwgbnVsbCwKCWRlc2NyaXB0aW9uPzogc3RyaW5nIHwgbnVsbCwKKTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKbW9kZWxVdWlkCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgozRCBtb2RlbCBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpsaWJyYXJ5VXVpZAoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTGlicmFyeSBVVUlELCB5b3UgY2FuIHVzZSBbTElCXF9MaWJyYXJpZXNMaXN0XSguL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKSBBUElzIGluCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgptb2RlbE5hbWUKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyAzRCBtb2RlbCBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpjbGFzc2lmaWNhdGlvbgoKPC90ZD48dGQ+CgpbSUxJQlxfQ2xhc3NpZmljYXRpb25JbmRleF0oLi4vaW50ZXJmYWNlcy9JTElCX0NsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2xhc3NpZmljYXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmRlc2NyaXB0aW9uCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgpXaGV0aGVyIHRoZSBvcGVyYXRpb24gaXMgc3VjY2Vzc2Z1bAoKIyMgUmVtYXJrcwoKSWYgeW91IHdhbnQgdG8gY2xlYXIgY2VydGFpbiBwcm9wZXJ0aWVzLCBzZXQgdGhlaXIgdmFsdWVzIHRvIGBudWxsYAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDojrflj5bkuKrkurrlupMgVVVJRApjb25zdCBsaWJyYXJ5VXVpZCA9IGF3YWl0IGVkYS5saWJfTGlicmFyaWVzTGlzdC5nZXRQZXJzb25hbExpYnJhcnlVdWlkKCk7CgovLyAyLiDlpI3liLbkuIDkuKrns7vnu5/lupPmqKHlnovliLDkuKrkurrlupPkvZzkuLrkv67mlLnlr7nosaEKY29uc3QgcmVzdWx0cyA9IGF3YWl0IGVkYS5saWJfM0RNb2RlbC5zZWFyY2goJzA0MDInLCB1bmRlZmluZWQsIHVuZGVmaW5lZCwgMSk7CmNvbnN0IHNvdXJjZSA9IHJlc3VsdHNbMF07CmNvbnN0IGNvcGllZFV1aWQgPSBhd2FpdCBlZGEubGliXzNETW9kZWwuY29weSgKCXNvdXJjZS51dWlkLAoJc291cmNlLmxpYnJhcnlVdWlkLAoJbGlicmFyeVV1aWQsCgl1bmRlZmluZWQsCglgVG9Nb2RpZnlfJHtEYXRlLm5vdygpfWAKKTsKCi8vIDMuIOS/ruaUueWQjeensOWSjOaPj+i/sO+8iGNsYXNzaWZpY2F0aW9uIOS/neaMgeS4jeWPmOS8oCBbXe+8iQpjb25zdCBtb2RpZmllZE5hbWUgPSBgUmVuYW1lZF8ke0RhdGUubm93KCl9YDsKY29uc3QgbW9kaWZpZWQgPSBhd2FpdCBlZGEubGliXzNETW9kZWwubW9kaWZ5KAoJY29waWVkVXVpZCwKCWxpYnJhcnlVdWlkLAoJbW9kaWZpZWROYW1lLAoJW10sCgknM0QgbW9kZWwgZXhhbXBsZScKKTsKCi8vIOS/ruaUueexu+S/neeVmeeOsOWcugoKY29uc29sZS5sb2coJ2NvcGllZFV1aWQ6JywgY29waWVkVXVpZCk7CmNvbnNvbGUubG9nKCdtb2RpZmllZDonLCBtb2RpZmllZCk7CmNvbnNvbGUubG9nKCduZXdOYW1lOicsIG1vZGlmaWVkTmFtZSk7CmBgYAoKIyMjIHNlYXJjaAoKIyBMSUJcXzNETW9kZWwuc2VhcmNoKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpTZWFyY2ggM0QgbW9kZWwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZWFyY2goCglrZXk6IHN0cmluZywKCWxpYnJhcnlVdWlkPzogc3RyaW5nLAoJY2xhc3NpZmljYXRpb24/OiBJTElCX0NsYXNzaWZpY2F0aW9uSW5kZXggfCBBcnJheTxzdHJpbmc+LAoJaXRlbXNPZlBhZ2U/OiBudW1iZXIsCglwYWdlPzogbnVtYmVyLAopOiBQcm9taXNlPEFycmF5PElMSUJfM0RNb2RlbFNlYXJjaEl0ZW0+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKa2V5Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpTZWFyY2gga2V5d29yZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKbGlicmFyeVV1aWQKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaWJyYXJ5IFVVSUQsIGRlZmF1bHQgaXMgc3lzdGVtIGxpYnJhcnksIHlvdSBjYW4gdXNlIFtMSUJcX0xpYnJhcmllc0xpc3RdKC4vTElCX0xpYnJhcmllc0xpc3QubWQpIEFQSXMgaW4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmNsYXNzaWZpY2F0aW9uCgo8L3RkPjx0ZD4KCltJTElCXF9DbGFzc2lmaWNhdGlvbkluZGV4XSguLi9pbnRlcmZhY2VzL0lMSUJfQ2xhc3NpZmljYXRpb25JbmRleC5tZCkgXHwgQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2xhc3NpZmljYXRpb24sIGRlZmF1bHRzIHRvIGFsbAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaXRlbXNPZlBhZ2UKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBOdW1iZXIgb2Ygc2VhcmNoIHJlc3VsdHMgcGVyIHBhZ2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnBhZ2UKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYWdlIGNvdW50Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lMSUJcXzNETW9kZWxTZWFyY2hJdGVtXSguLi9pbnRlcmZhY2VzL0lMSUJfM0RNb2RlbFNlYXJjaEl0ZW0ubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKTGlzdCBvZiBzZWFyY2hlZCAzRCBtb2RlbCBwcm9wZXJ0aWVzCgojIyBSZW1hcmtzCgrlrqLmiLfnq6/lhrflkK/liqjlkI7nuqYgMiDnp5LlhoXlupPliJfooajku43lnKjliJ3lp4vljJbvvIzmraTml7bmnKzmjqXlj6PmipsgYERPQ1VNRU5UX05PVF9SRUFEWWA8IS0tIC0tPu+8m+ivt+eojeWQjumHjeivlQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmjInlhbPplK7lrZfmkJzntKLns7vnu5/lupPkuK3nmoQgM0Qg5qih5Z6L77yM5q+P6aG1IDUg5p2hCmNvbnN0IHJlc3VsdHMgPSBhd2FpdCBlZGEubGliXzNETW9kZWwuc2VhcmNoKCcwNDAyJywgdW5kZWZpbmVkLCB1bmRlZmluZWQsIDUpOwoKLy8gMi4g6L6T5Ye65pCc57Si57uT5p6cCmNvbnNvbGUubG9nKCdjb3VudDonLCByZXN1bHRzLmxlbmd0aCk7CnJlc3VsdHMuZm9yRWFjaCgoaXRlbSwgaSkgPT4gewoJY29uc29sZS5sb2coYFske2l9XSBuYW1lOmAsIGl0ZW0ubmFtZSwgJ3V1aWQ6JywgaXRlbS51dWlkLCAnbGlicmFyeVV1aWQ6JywgaXRlbS5saWJyYXJ5VXVpZCk7Cn0pOwpgYGAK
+# LIB\_3DModel class
+
+Comprehensive library / 3D model class
+
+## Signature
+
+```typescript
+class LIB_3DModel
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[copy(modelUuid, libraryUuid, targetLibraryUuid, targetClassification, newModelName)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Copy 3D model
+
+</td></tr>
+<tr><td>
+
+[create(libraryUuid, modelFile, classification, unit)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Create 3D model
+
+</td></tr>
+<tr><td>
+
+[delete(modelUuid, libraryUuid)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Delete 3D model
+
+</td></tr>
+<tr><td>
+
+[get(modelUuid, libraryUuid)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get all properties of the 3D model
+
+</td></tr>
+<tr><td>
+
+[modify(modelUuid, libraryUuid, modelName, classification, description)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Modify 3D model
+
+</td></tr>
+<tr><td>
+
+[search(key, libraryUuid, classification, itemsOfPage, page)](./LIB_3DModel.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Search 3D model
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### copy
+
+# LIB\_3DModel.copy() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Copy 3D model
+
+## Signature
+
+```typescript
+function copy(
+	modelUuid: string,
+	libraryUuid: string,
+	targetLibraryUuid: string,
+	targetClassification?: ILIB_ClassificationIndex | Array<string>,
+	newModelName?: string,
+): Promise<string | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+modelUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+<tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+<tr><td>
+
+targetLibraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Target library UUID
+
+</td></tr>
+<tr><td>
+
+targetClassification
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification in the target library
+
+</td></tr>
+<tr><td>
+
+newModelName
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ New 3D model name. If a 3D model with the same name exists in the target library, the copy will fail
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;string \| undefined&gt;
+
+UUID of the new 3D model in the target library
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID（复制目标库）
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 从系统库找一个 3D 模型作为复制来源
+const results = await eda.lib_3DModel.search('0402', undefined, undefined, 1);
+const source = results[0];
+
+// 3. 复制到个人库，指定新名称避免同名冲突
+const newName = `CopyOf_${source.name}_${Date.now()}`;
+const copiedUuid = await eda.lib_3DModel.copy(
+	source.uuid,
+	source.libraryUuid,
+	libraryUuid,
+	undefined,
+	newName
+);
+
+// 创建类保留现场
+
+console.log('source:', source.name, source.uuid);
+console.log('copiedUuid:', copiedUuid);
+console.log('newName:', newName);
+```
+
+### create
+
+# LIB\_3DModel.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Create 3D model
+
+## Signature
+
+```typescript
+function create(
+	libraryUuid: string,
+	modelFile: Blob,
+	classification?: ILIB_ClassificationIndex | Array<string>,
+	unit?:
+		| ESYS_Unit.MILLIMETER
+		| ESYS_Unit.CENTIMETER
+		| ESYS_Unit.METER
+		| ESYS_Unit.MIL
+		| ESYS_Unit.INCH,
+): Promise<Array<string> | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+<tr><td>
+
+modelFile
+
+</td><td>
+
+Blob
+
+</td><td>
+
+3D model file data
+
+</td></tr>
+<tr><td>
+
+classification
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+unit
+
+</td><td>
+
+[ESYS\_Unit.MILLIMETER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.CENTIMETER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.METER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MIL](../enums/ESYS_Unit.md) \| [ESYS\_Unit.INCH](../enums/ESYS_Unit.md)
+
+</td><td>
+
+_(Optional)_ Unit
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;string&gt; \| undefined&gt;
+
+UUIDs of all created 3D models
+
+## Remarks
+
+The passed-in `modelFile` can be an archive of multiple model files. EDA will automatically extract the multiple models
+
+在客户端离线模式下，3D 模型库是本地的一个目录，本接口会将数据组织后导入到指定的库目录中
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 构造一个单面片的 ASCII STL 模型文件
+const stl = [
+	'solid example',
+	'facet normal 0 0 1',
+	'outer loop',
+	'vertex 0 0 0',
+	'vertex 10 0 0',
+	'vertex 0 10 0',
+	'endloop',
+	'endfacet',
+	'endsolid example',
+].join('\n');
+const blob = new Blob([stl], { type: 'model/stl' });
+
+// 3. 导入到个人库，模型单位为毫米
+const modelUuids = await eda.lib_3DModel.create(libraryUuid, blob, [], 'mm');
+
+// 创建类保留现场
+
+console.log('libraryUuid:', libraryUuid);
+console.log('created:', modelUuids ? modelUuids.length : 0);
+```
+
+### delete
+
+# LIB\_3DModel.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Delete 3D model
+
+## Signature
+
+```typescript
+function delete(modelUuid: string, libraryUuid: string): Promise<boolean | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+modelUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+<tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean \| undefined&gt;
+
+Whether the operation is successful
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 复制一个系统库模型到个人库作为删除对象
+const results = await eda.lib_3DModel.search('0402', undefined, undefined, 1);
+const source = results[0];
+const copiedUuid = await eda.lib_3DModel.copy(
+	source.uuid,
+	source.libraryUuid,
+	libraryUuid,
+	undefined,
+	`ToDelete_${Date.now()}`
+);
+
+// 3. 删除复制品
+const deleted = await eda.lib_3DModel.delete(copiedUuid, libraryUuid);
+
+console.log('copiedUuid:', copiedUuid);
+console.log('deleted:', deleted);
+```
+
+### get
+
+# LIB\_3DModel.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get all properties of the 3D model
+
+## Signature
+
+```typescript
+function get(modelUuid: string, libraryUuid?: string): Promise<ILIB_3DModelItem | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+modelUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+<tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Library UUID, default is system library, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ILIB\_3DModelItem](../interfaces/ILIB_3DModelItem.md) \| undefined&gt;
+
+3D model property
+
+### modify
+
+# LIB\_3DModel.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Modify 3D model
+
+## Signature
+
+```typescript
+function modify(
+	modelUuid: string,
+	libraryUuid: string,
+	modelName?: string,
+	classification?: ILIB_ClassificationIndex | Array<string> | null,
+	description?: string | null,
+): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+modelUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+3D model UUID
+
+</td></tr>
+<tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+Library UUID, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+<tr><td>
+
+modelName
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 3D model name
+
+</td></tr>
+<tr><td>
+
+classification
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| Array&lt;string&gt; \| null
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+description
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+If you want to clear certain properties, set their values to `null`
+
+## Example
+
+```javascript
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 复制一个系统库模型到个人库作为修改对象
+const results = await eda.lib_3DModel.search('0402', undefined, undefined, 1);
+const source = results[0];
+const copiedUuid = await eda.lib_3DModel.copy(
+	source.uuid,
+	source.libraryUuid,
+	libraryUuid,
+	undefined,
+	`ToModify_${Date.now()}`
+);
+
+// 3. 修改名称和描述（classification 保持不变传 []）
+const modifiedName = `Renamed_${Date.now()}`;
+const modified = await eda.lib_3DModel.modify(
+	copiedUuid,
+	libraryUuid,
+	modifiedName,
+	[],
+	'3D model example'
+);
+
+// 修改类保留现场
+
+console.log('copiedUuid:', copiedUuid);
+console.log('modified:', modified);
+console.log('newName:', modifiedName);
+```
+
+### search
+
+# LIB\_3DModel.search() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Search 3D model
+
+## Signature
+
+```typescript
+function search(
+	key: string,
+	libraryUuid?: string,
+	classification?: ILIB_ClassificationIndex | Array<string>,
+	itemsOfPage?: number,
+	page?: number,
+): Promise<Array<ILIB_3DModelSearchItem>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+key
+
+</td><td>
+
+string
+
+</td><td>
+
+Search keyword
+
+</td></tr>
+<tr><td>
+
+libraryUuid
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Library UUID, default is system library, you can use [LIB\_LibrariesList](./LIB_LibrariesList.md) APIs in
+
+</td></tr>
+<tr><td>
+
+classification
+
+</td><td>
+
+[ILIB\_ClassificationIndex](../interfaces/ILIB_ClassificationIndex.md) \| Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification, defaults to all
+
+</td></tr>
+<tr><td>
+
+itemsOfPage
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Number of search results per page
+
+</td></tr>
+<tr><td>
+
+page
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Page count
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ILIB\_3DModelSearchItem](../interfaces/ILIB_3DModelSearchItem.md)<!-- -->&gt;&gt;
+
+List of searched 3D model properties
+
+## Remarks
+
+客户端冷启动后约 2 秒内库列表仍在初始化，此时本接口抛 `DOCUMENT_NOT_READY`<!-- -->；请稍后重试
+
+## Example
+
+```javascript
+// 1. 按关键字搜索系统库中的 3D 模型，每页 5 条
+const results = await eda.lib_3DModel.search('0402', undefined, undefined, 5);
+
+// 2. 输出搜索结果
+console.log('count:', results.length);
+results.forEach((item, i) => {
+	console.log(`[${i}] name:`, item.name, 'uuid:', item.uuid, 'libraryUuid:', item.libraryUuid);
+});
+```

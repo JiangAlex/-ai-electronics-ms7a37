@@ -1,1 +1,15 @@
-IyBUUGNiUG91ciDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUE9VUiIsInRpY2tldCI6MTQwOSwiaWQiOiIzMWVlNDdlOWZjMzVkNmYwIn18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsIm5ldE5hbWUiOiJHTkQiLCJsYXllcklkIjoxLCJ3aWR0aCI6MC4yLCJuYW1lIjoiUE9VUjEiLCJvcmRlciI6MCwicGF0aCI6W1siUiIsLTExMCwzNSw0MTE1LDMxMzUsMCwwXV0sInBvdXJUeXBlIjp7InBvdXJUeXBlIjoiU09MSUQiLCJmaW5lbmVzcyI6OH0sImtlZXBJc2xhbmQiOmZhbHNlLCJsb2NrZWQiOnRydWUsInpJbmRleCI6MzIxMX0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBQQ0Ig5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUENCL3BvdXIubWQpCgo=
+# TPcbPour 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"POUR","ticket":1409,"id":"31ee47e9fc35d6f0"}||{"partitionId":"","groupId":"0","netName":"GND","layerId":1,"width":0.2,"name":"POUR1","order":0,"path":[["R",-110,35,4115,3135,0,0]],"pourType":{"pourType":"SOLID","fineness":8},"keepIsland":false,"locked":true,"zIndex":3211}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/pour.md)
+

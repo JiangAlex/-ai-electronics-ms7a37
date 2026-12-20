@@ -1,1 +1,16 @@
-IyBUUENCXF9MYXllcnNPZkNvcHBlciB0eXBlCgpMYXllcnMgb2YgY29wcGVyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBUUENCX0xheWVyc09mQ29wcGVyID0gVFBDQl9MYXllcnNPZklubmVyIHwgRVBDQl9MYXllcklkLlRPUCB8IEVQQ0JfTGF5ZXJJZC5CT1RUT007CmBgYAojIyBSZWZlcmVuY2VzCgpbVFBDQlxfTGF5ZXJzT2ZJbm5lcl0oLi9UUENCX0xheWVyc09mSW5uZXIubWQpPCEtLSAtLT4sIFtFUENCXF9MYXllcklkLlRPUF0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKTwhLS0gLS0+LCBbRVBDQlxfTGF5ZXJJZC5CT1RUT01dKC4uL2VudW1zL0VQQ0JfTGF5ZXJJZC5tZCkKCiMjIFJlbWFya3MKClRoaXMgaXMgZm9yIHRoZSBjb252ZW5pZW5jZSBvZiBzaW5nbGUtbGF5ZXIgY29wcGVyIGRlc2lnbiBhbmQgZG9lcyBub3QgaW5jbHVkZSBbRVBDQlxfTGF5ZXJJZC5NVUxUSV0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKQ==
+# TPCB\_LayersOfCopper type
+
+Layers of copper
+
+## Signature
+
+```typescript
+type TPCB_LayersOfCopper = TPCB_LayersOfInner | EPCB_LayerId.TOP | EPCB_LayerId.BOTTOM;
+```
+## References
+
+[TPCB\_LayersOfInner](./TPCB_LayersOfInner.md)<!-- -->, [EPCB\_LayerId.TOP](../enums/EPCB_LayerId.md)<!-- -->, [EPCB\_LayerId.BOTTOM](../enums/EPCB_LayerId.md)
+
+## Remarks
+
+This is for the convenience of single-layer copper design and does not include [EPCB\_LayerId.MULTI](../enums/EPCB_LayerId.md)

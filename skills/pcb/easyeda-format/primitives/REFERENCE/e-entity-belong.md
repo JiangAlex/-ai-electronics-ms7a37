@@ -1,1 +1,28 @@
-IyBFRW50aXR5QmVsb25nCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5a6e5L2T5b2S5bGeCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBBVVRPYCB8IHN0cmluZyB8IOiHquWKqCB8CnwgYFVQUEVSX1NIRUxMU2AgfCBzdHJpbmcgfCDkuIrlo7MgfAp8IGBMT1dFUl9TSEVMTFNgIHwgc3RyaW5nIHwg5LiL5aOzIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy9lLWVudGl0eS1iZWxvbmcuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLWVudGl0eS1iZWxvbmcubWQpCgo=
+# EEntityBelong
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+实体归属
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `AUTO` | string | 自动 |
+| `UPPER_SHELLS` | string | 上壳 |
+| `LOWER_SHELLS` | string | 下壳 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-entity-belong.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-entity-belong.md)
+

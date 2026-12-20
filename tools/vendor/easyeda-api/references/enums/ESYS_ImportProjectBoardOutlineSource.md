@@ -1,1 +1,56 @@
-IyBFU1lTXF9JbXBvcnRQcm9qZWN0Qm9hcmRPdXRsaW5lU291cmNlIGVudW0KCkltcG9ydCBwcm9qZWN0IGJvYXJkIG91dGxpbmUgc291cmNlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU1lTX0ltcG9ydFByb2plY3RCb2FyZE91dGxpbmVTb3VyY2UKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkZST01cX0tFRVBPVVRcX0xBWUVSCgo8L3RkPjx0ZD4KCmAna2VlcG91dCdgCgo8L3RkPjx0ZD4KCuS7jiBLZWVwb3V0IOWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRlJPTVxfTUVDSEFOSUNBTFxfTEFZRVJcXzEKCjwvdGQ+PHRkPgoKYCdtZWNoYW5pY2FsJ2AKCjwvdGQ+PHRkPgoK5LuO5py65qKw5bGCIDEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoKVGhpcyBwcm9wZXJ0eSBjYW4gb25seSBiZSBzcGVjaWZpZWQgd2hlbiBgZmlsZVR5cGVgIGlzIGBBbHRpdW0gRGVzaWduZXJgIG9yIGBQcm90ZWxgPCEtLSAtLT47IG90aGVyd2lzZSBpdCB3aWxsIGJlIGlnbm9yZWQ=
+# ESYS\_ImportProjectBoardOutlineSource enum
+
+Import project board outline source
+
+## Signature
+
+```typescript
+enum ESYS_ImportProjectBoardOutlineSource
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+FROM\_KEEPOUT\_LAYER
+
+</td><td>
+
+`'keepout'`
+
+</td><td>
+
+从 Keepout 层
+
+</td></tr>
+<tr><td>
+
+FROM\_MECHANICAL\_LAYER\_1
+
+</td><td>
+
+`'mechanical'`
+
+</td><td>
+
+从机械层 1
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+This property can only be specified when `fileType` is `Altium Designer` or `Protel`<!-- -->; otherwise it will be ignored

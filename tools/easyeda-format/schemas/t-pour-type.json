@@ -1,1 +1,17 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJTT0xJRCIsCiAgICAiR1JJRF9MSU5FIiwKICAgICJIT1JJWk9OVEFMX0xJTkUiLAogICAgIlZFUlRJQ0FMX0xJTkUiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJTT0xJRCI6ICLlrp7lv4PloavlhYUiLAogICAgIkdSSURfTElORSI6ICLnvZHmoLznur/loavlhYUiLAogICAgIkhPUklaT05UQUxfTElORSI6ICLmsLTlubPnur/loavlhYUiLAogICAgIlZFUlRJQ0FMX0xJTkUiOiAi5Z6C55u057q/5aGr5YWFIgogIH0sCiAgImRlc2NyaXB0aW9uIjogIuimhumTnOexu+WeiyIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "SOLID",
+    "GRID_LINE",
+    "HORIZONTAL_LINE",
+    "VERTICAL_LINE"
+  ],
+  "enumDescriptions": {
+    "SOLID": "实心填充",
+    "GRID_LINE": "网格线填充",
+    "HORIZONTAL_LINE": "水平线填充",
+    "VERTICAL_LINE": "垂直线填充"
+  },
+  "description": "覆铜类型"
+}

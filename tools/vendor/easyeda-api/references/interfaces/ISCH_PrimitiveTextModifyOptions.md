@@ -1,1 +1,331 @@
-IyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucyBpbnRlcmZhY2UKCuaWh+acrOWbvuWFg+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGlnbk1vZGU/XSguL0lTQ0hfUHJpbWl0aXZlVGV4dE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTQ0hcX1ByaW1pdGl2ZVRleHRBbGlnbk1vZGVdKC4uL2VudW1zL0VTQ0hfUHJpbWl0aXZlVGV4dEFsaWduTW9kZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWvuem9kOaooeW8j++8jGAxYDwhLS0gLS0+LWA5YCDlr7nlupTkuZ3lrqvmoLzmlrnkvY0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib2xkP10oLi9JU0NIX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWKoOeylwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbnRlbnQ/XSguL0lTQ0hfUHJpbWl0aXZlVGV4dE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlofmnKzlhoXlrrkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmb250TmFtZT9dKC4vSVNDSF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2X5L2T5ZCN56ew77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZvbnRTaXplP10oLi9JU0NIX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlciBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrZfkvZPlpKflsI/vvIzljZXkvY3kuI7nlLvluIPljZXkvY3nm7jlkIzvvIgwLjAxaW5jaO+8jDEwMCA9IDFpbmNo77yJ77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2l0YWxpYz9dKC4vSVNDSF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmlpzkvZMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNDSF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOWPr+mAiSBgMGAgYDkwYCBgMTgwYCBgMjcwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHRDb2xvcj9dKC4vSVNDSF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5paH5pys6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VuZGVyTGluZT9dKC4vSVNDSF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbliqDkuIvliJLnur8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4P10oLi9JU0NIX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Z2Q5qCHIFjvvIjnlLvluIPljZXkvY0gMTBtaWzvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JU0NIX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Z2Q5qCHIFnvvIjnlLvluIPljZXkvY0gMTBtaWzvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWxpZ25tb2RlCgojIElTQ0hcX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLmFsaWduTW9kZSBwcm9wZXJ0eQoK5a+56b2Q5qih5byP77yMYDFgPCEtLSAtLT4tYDlgIOWvueW6lOS5neWuq+agvOaWueS9jQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFsaWduTW9kZT86IEVTQ0hfUHJpbWl0aXZlVGV4dEFsaWduTW9kZTsKYGBgCgojIyMgYm9sZAoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5ib2xkIHByb3BlcnR5CgrmmK/lkKbliqDnspcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib2xkPzogYm9vbGVhbjsKYGBgCgojIyMgY29udGVudAoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5jb250ZW50IHByb3BlcnR5CgrmlofmnKzlhoXlrrkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb250ZW50Pzogc3RyaW5nOwpgYGAKCiMjIyBmb250bmFtZQoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5mb250TmFtZSBwcm9wZXJ0eQoK5a2X5L2T5ZCN56ew77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvbnROYW1lPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgZm9udHNpemUKCiMgSVNDSFxfUHJpbWl0aXZlVGV4dE1vZGlmeU9wdGlvbnMuZm9udFNpemUgcHJvcGVydHkKCuWtl+S9k+Wkp+Wwj++8jOWNleS9jeS4jueUu+W4g+WNleS9jeebuOWQjO+8iDAuMDFpbmNo77yMMTAwID0gMWluY2jvvInvvIxgbnVsbGAg6KGo56S66buY6K6kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZm9udFNpemU/OiBudW1iZXIgfCBudWxsOwpgYGAKCiMjIyBpdGFsaWMKCiMgSVNDSFxfUHJpbWl0aXZlVGV4dE1vZGlmeU9wdGlvbnMuaXRhbGljIHByb3BlcnR5CgrmmK/lkKbmlpzkvZMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppdGFsaWM/OiBib29sZWFuOwpgYGAKCiMjIyByb3RhdGlvbgoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yM5Y+v6YCJIGAwYCBgOTBgIGAxODBgIGAyNzBgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIHRleHRjb2xvcgoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy50ZXh0Q29sb3IgcHJvcGVydHkKCuaWh+acrOminOiJsu+8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0Q29sb3I/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyB1bmRlcmxpbmUKCiMgSVNDSFxfUHJpbWl0aXZlVGV4dE1vZGlmeU9wdGlvbnMudW5kZXJMaW5lIHByb3BlcnR5CgrmmK/lkKbliqDkuIvliJLnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1bmRlckxpbmU/OiBib29sZWFuOwpgYGAKCiMjIyB4CgojIElTQ0hcX1ByaW1pdGl2ZVRleHRNb2RpZnlPcHRpb25zLnggcHJvcGVydHkKCuWdkOaghyBY77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9QcmltaXRpdmVUZXh0TW9kaWZ5T3B0aW9ucy55IHByb3BlcnR5CgrlnZDmoIcgWe+8iOeUu+W4g+WNleS9jSAxMG1pbO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# ISCH\_PrimitiveTextModifyOptions interface
+
+文本图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveTextModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[alignMode?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveTextAlignMode](../enums/ESCH_PrimitiveTextAlignMode.md)
+
+</td><td>
+
+_(Optional)_ 对齐模式，`1`<!-- -->-`9` 对应九宫格方位
+
+</td></tr>
+<tr><td>
+
+[bold?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否加粗
+
+</td></tr>
+<tr><td>
+
+[content?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 文本内容
+
+</td></tr>
+<tr><td>
+
+[fontName?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 字体名称，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[fontSize?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 字体大小，单位与画布单位相同（0.01inch，100 = 1inch），`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[italic?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否斜体
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，可选 `0` `90` `180` `270`
+
+</td></tr>
+<tr><td>
+
+[textColor?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 文本颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[underLine?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否加下划线
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 X（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_PrimitiveTextModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 Y（画布单位 10mil）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### alignmode
+
+# ISCH\_PrimitiveTextModifyOptions.alignMode property
+
+对齐模式，`1`<!-- -->-`9` 对应九宫格方位
+
+## Signature
+
+```typescript
+alignMode?: ESCH_PrimitiveTextAlignMode;
+```
+
+### bold
+
+# ISCH\_PrimitiveTextModifyOptions.bold property
+
+是否加粗
+
+## Signature
+
+```typescript
+bold?: boolean;
+```
+
+### content
+
+# ISCH\_PrimitiveTextModifyOptions.content property
+
+文本内容
+
+## Signature
+
+```typescript
+content?: string;
+```
+
+### fontname
+
+# ISCH\_PrimitiveTextModifyOptions.fontName property
+
+字体名称，`null` 表示默认
+
+## Signature
+
+```typescript
+fontName?: string | null;
+```
+
+### fontsize
+
+# ISCH\_PrimitiveTextModifyOptions.fontSize property
+
+字体大小，单位与画布单位相同（0.01inch，100 = 1inch），`null` 表示默认
+
+## Signature
+
+```typescript
+fontSize?: number | null;
+```
+
+### italic
+
+# ISCH\_PrimitiveTextModifyOptions.italic property
+
+是否斜体
+
+## Signature
+
+```typescript
+italic?: boolean;
+```
+
+### rotation
+
+# ISCH\_PrimitiveTextModifyOptions.rotation property
+
+旋转角度，可选 `0` `90` `180` `270`
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### textcolor
+
+# ISCH\_PrimitiveTextModifyOptions.textColor property
+
+文本颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+textColor?: string | null;
+```
+
+### underline
+
+# ISCH\_PrimitiveTextModifyOptions.underLine property
+
+是否加下划线
+
+## Signature
+
+```typescript
+underLine?: boolean;
+```
+
+### x
+
+# ISCH\_PrimitiveTextModifyOptions.x property
+
+坐标 X（画布单位 10mil）
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_PrimitiveTextModifyOptions.y property
+
+坐标 Y（画布单位 10mil）
+
+## Signature
+
+```typescript
+y?: number;
+```

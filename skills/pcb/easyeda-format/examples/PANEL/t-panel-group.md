@@ -1,1 +1,15 @@
-IyBUUGFuZWxHcm91cCDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiR1JPVVAiLCJ0aWNrZXQiOjksImlkIjoiZTUzMmVmNDIwMmZlMjIxMzEifXx8eyJwYXJlbnRJZCI6IjAiLCJ0aXRsZSI6IiIsInZpc2libGUiOnRydWUsImxvY2tlZCI6ZmFsc2V9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUEFORUwg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUEFORUwubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9QQU5FTC9ncm91cC5tZCkKCg==
+# TPanelGroup 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"GROUP","ticket":9,"id":"e532ef4202fe22131"}||{"parentId":"0","title":"","visible":true,"locked":false}
+```
+
+## 返回文档
+
+- [返回 PANEL 汇总](../../documents/PANEL.md)
+- [查看图元定义](../../primitives/PANEL/group.md)
+

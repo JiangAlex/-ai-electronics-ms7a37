@@ -1,1 +1,12 @@
-Ly8gUmVhZCBiYWNrIG5ldGxpc3QgKGRlc2lnbmF0b3ItcGluIC0+IG5ldCkgYW5kIHJ1biBFUkMgKHZlcmJvc2UgbGlzdCArIHBhc3MgZmxhZykuCmNvbnN0IG4gPSBKU09OLnBhcnNlKGF3YWl0IGVkYS5zY2hfTmV0bGlzdC5nZXROZXRsaXN0KCkpOwpjb25zdCBwaW5OZXRzID0ge307CmZvciAoY29uc3QgYyBvZiBPYmplY3QudmFsdWVzKG4uY29tcG9uZW50cyB8fCB7fSkpIHsKICBjb25zdCBkZXMgPSBjLnByb3BzICYmIGMucHJvcHMuRGVzaWduYXRvcjsKICBpZiAoIWRlcykgY29udGludWU7CiAgZm9yIChjb25zdCBbcGluLCB2XSBvZiBPYmplY3QuZW50cmllcyhjLnBpbkluZm9NYXAgfHwge30pKSBwaW5OZXRzW2Ake2Rlc30tJHtwaW59YF0gPSB2Lm5ldDsKfQpsZXQgZXJjTGlzdCA9IG51bGwsIGVyY1Bhc3MgPSBudWxsOwp0cnkgeyBlcmNMaXN0ID0gYXdhaXQgZWRhLnNjaF9EcmMuY2hlY2soZmFsc2UsIGZhbHNlLCB0cnVlKTsgfSBjYXRjaCAoZSkgeyBlcmNMaXN0ID0gIkVSUiAiICsgZTsgfQp0cnkgeyBlcmNQYXNzID0gYXdhaXQgZWRhLnNjaF9EcmMuY2hlY2soZmFsc2UsIGZhbHNlLCBmYWxzZSk7IH0gY2F0Y2ggKGUpIHsgZXJjUGFzcyA9ICJFUlIgIiArIGU7IH0KcmV0dXJuIHsgcGluTmV0cywgZXJjUGFzcywgZXJjTGlzdCB9Owo=
+// Read back netlist (designator-pin -> net) and run ERC (verbose list + pass flag).
+const n = JSON.parse(await eda.sch_Netlist.getNetlist());
+const pinNets = {};
+for (const c of Object.values(n.components || {})) {
+  const des = c.props && c.props.Designator;
+  if (!des) continue;
+  for (const [pin, v] of Object.entries(c.pinInfoMap || {})) pinNets[`${des}-${pin}`] = v.net;
+}
+let ercList = null, ercPass = null;
+try { ercList = await eda.sch_Drc.check(false, false, true); } catch (e) { ercList = "ERR " + e; }
+try { ercPass = await eda.sch_Drc.check(false, false, false); } catch (e) { ercPass = "ERR " + e; }
+return { pinNets, ercPass, ercList };

@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VOZXRsaXN0R2V0TmV0bGlzdEluUmVnaW9uT3B0aW9ucyBpbnRlcmZhY2UKCuWMuuWfn+e9keihqOafpeivoumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZU5ldGxpc3RHZXROZXRsaXN0SW5SZWdpb25PcHRpb25zIGV4dGVuZHMgSVNDSF9Tb3VyY2VJZGVudGl0eQpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VJZGVudGl0eV0oLi9JU0NIX1NvdXJjZUlkZW50aXR5Lm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltyZWdpb25dKC4vSVNDSF9Tb3VyY2VOZXRsaXN0R2V0TmV0bGlzdEluUmVnaW9uT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVNDSFxfU291cmNlUmVnaW9uXSguL0lTQ0hfU291cmNlUmVnaW9uLm1kKQoKPC90ZD48dGQ+Cgrmn6Xor6LljLrln58KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcmVnaW9uCgojIElTQ0hcX1NvdXJjZU5ldGxpc3RHZXROZXRsaXN0SW5SZWdpb25PcHRpb25zLnJlZ2lvbiBwcm9wZXJ0eQoK5p+l6K+i5Yy65Z+fCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVnaW9uOiBJU0NIX1NvdXJjZVJlZ2lvbjsKYGBgCg==
+# ISCH\_SourceNetlistGetNetlistInRegionOptions interface
+
+区域网表查询选项
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetlistGetNetlistInRegionOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[region](./ISCH_SourceNetlistGetNetlistInRegionOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_SourceRegion](./ISCH_SourceRegion.md)
+
+</td><td>
+
+查询区域
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### region
+
+# ISCH\_SourceNetlistGetNetlistInRegionOptions.region property
+
+查询区域
+
+## Signature
+
+```typescript
+region: ISCH_SourceRegion;
+```

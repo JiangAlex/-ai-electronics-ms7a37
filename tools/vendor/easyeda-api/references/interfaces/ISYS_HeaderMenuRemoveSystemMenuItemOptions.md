@@ -1,1 +1,88 @@
-IyBJU1lTXF9IZWFkZXJNZW51UmVtb3ZlU3lzdGVtTWVudUl0ZW1PcHRpb25zIGludGVyZmFjZQoK56e76Zmk57O757uf6aG26YOo6I+c5Y2V6aG55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfSGVhZGVyTWVudVJlbW92ZVN5c3RlbU1lbnVJdGVtT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcmVtb3ZlVGhlQWZ0ZXJEaXZpZGVyP10oLi9JU1lTX0hlYWRlck1lbnVSZW1vdmVTeXN0ZW1NZW51SXRlbU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm56e76Zmk5ZCO6Z2i55qE5YiG6ZqU57q/Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmVtb3ZlVGhlQmVmb3JlRGl2aWRlcj9dKC4vSVNZU19IZWFkZXJNZW51UmVtb3ZlU3lzdGVtTWVudUl0ZW1PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuenu+mZpOWJjemdoueahOWIhumalOe6vwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyByZW1vdmV0aGVhZnRlcmRpdmlkZXIKCiMgSVNZU1xfSGVhZGVyTWVudVJlbW92ZVN5c3RlbU1lbnVJdGVtT3B0aW9ucy5yZW1vdmVUaGVBZnRlckRpdmlkZXIgcHJvcGVydHkKCuaYr+WQpuenu+mZpOWQjumdoueahOWIhumalOe6vwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlbW92ZVRoZUFmdGVyRGl2aWRlcj86IGJvb2xlYW47CmBgYAoKIyMjIHJlbW92ZXRoZWJlZm9yZWRpdmlkZXIKCiMgSVNZU1xfSGVhZGVyTWVudVJlbW92ZVN5c3RlbU1lbnVJdGVtT3B0aW9ucy5yZW1vdmVUaGVCZWZvcmVEaXZpZGVyIHByb3BlcnR5CgrmmK/lkKbnp7vpmaTliY3pnaLnmoTliIbpmpTnur8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZW1vdmVUaGVCZWZvcmVEaXZpZGVyPzogYm9vbGVhbjsKYGBgCg==
+# ISYS\_HeaderMenuRemoveSystemMenuItemOptions interface
+
+移除系统顶部菜单项参数
+
+## Signature
+
+```typescript
+interface ISYS_HeaderMenuRemoveSystemMenuItemOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[removeTheAfterDivider?](./ISYS_HeaderMenuRemoveSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否移除后面的分隔线
+
+</td></tr>
+<tr><td>
+
+[removeTheBeforeDivider?](./ISYS_HeaderMenuRemoveSystemMenuItemOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否移除前面的分隔线
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### removetheafterdivider
+
+# ISYS\_HeaderMenuRemoveSystemMenuItemOptions.removeTheAfterDivider property
+
+是否移除后面的分隔线
+
+## Signature
+
+```typescript
+removeTheAfterDivider?: boolean;
+```
+
+### removethebeforedivider
+
+# ISYS\_HeaderMenuRemoveSystemMenuItemOptions.removeTheBeforeDivider property
+
+是否移除前面的分隔线
+
+## Signature
+
+```typescript
+removeTheBeforeDivider?: boolean;
+```

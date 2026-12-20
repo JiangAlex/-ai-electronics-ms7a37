@@ -1,1 +1,435 @@
-IyBJUE5MXF9BcmNEYXRhIGludGVyZmFjZQoK5ZyG5byn5Zu+5YWD5pWw5o2uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfQXJjRGF0YQpgYGAKCiMjIFJlbWFya3MKCuacrOWcsOWjsOaYjuiAjOmdnuWklumDqCBpbXBvcnTvvJouZC50cyDogZrlkIjkuqfnianml6Dms5Xop6PmnpDlpJbpg6jmqKHlnZfnsbvlnovvvIhidW5kbGVEdHMg6K+t5LmJ6ZSZ6K+v77yJCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FuZ2xlXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2FyY1R5cGVdKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9BcmNUeXBlXSguLi9lbnVtcy9FUE5MX0FyY1R5cGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRYXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2VuZFldKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmlsbENvbG9yP10oLi9JUE5MX0FyY0RhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xhcmdlXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBOTFxfQXJjTGFyZ2VdKC4uL2VudW1zL0VQTkxfQXJjTGFyZ2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcl0oLi9JUE5MX0FyY0RhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JUE5MX0FyY0RhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNYXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JhZGl1c1ldKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb25dKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRYXSguL0lQTkxfQXJjRGF0YS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YXJ0WV0oLi9JUE5MX0FyY0RhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJva2VDb2xvcj9dKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdHJva2VXaWR0aD9dKC4vSVBOTF9BcmNEYXRhLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzd2VlcF0oLi9JUE5MX0FyY0RhdGEubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0FyY1N3ZWVwXSguLi9lbnVtcy9FUE5MX0FyY1N3ZWVwLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFuZ2xlCgojIElQTkxcX0FyY0RhdGEuYW5nbGUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbmdsZTogbnVtYmVyOwpgYGAKCiMjIyBhcmN0eXBlCgojIElQTkxcX0FyY0RhdGEuYXJjVHlwZSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFyY1R5cGU6IEVQTkxfQXJjVHlwZTsKYGBgCgojIyMgZW5keAoKIyBJUE5MXF9BcmNEYXRhLmVuZFggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRYOiBudW1iZXI7CmBgYAoKIyMjIGVuZHkKCiMgSVBOTFxfQXJjRGF0YS5lbmRZIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW5kWTogbnVtYmVyOwpgYGAKCiMjIyBmaWxsY29sb3IKCiMgSVBOTFxfQXJjRGF0YS5maWxsQ29sb3IgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmaWxsQ29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGxhcmdlCgojIElQTkxcX0FyY0RhdGEubGFyZ2UgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXJnZTogRVBOTF9BcmNMYXJnZTsKYGBgCgojIyMgbGF5ZXIKCiMgSVBOTFxfQXJjRGF0YS5sYXllciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVyOiBudW1iZXI7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElQTkxcX0FyY0RhdGEucHJpbWl0aXZlSWQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcmltaXRpdmVJZDogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQTkxcX0FyY0RhdGEucHJpbWl0aXZlTG9jayBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUxvY2s6IGJvb2xlYW47CmBgYAoKIyMjIHJhZGl1c3gKCiMgSVBOTFxfQXJjRGF0YS5yYWRpdXNYIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmFkaXVzWDogbnVtYmVyOwpgYGAKCiMjIyByYWRpdXN5CgojIElQTkxcX0FyY0RhdGEucmFkaXVzWSBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1c1k6IG51bWJlcjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVBOTFxfQXJjRGF0YS5yb3RhdGlvbiBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiBudW1iZXI7CmBgYAoKIyMjIHN0YXJ0eAoKIyBJUE5MXF9BcmNEYXRhLnN0YXJ0WCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WDogbnVtYmVyOwpgYGAKCiMjIyBzdGFydHkKCiMgSVBOTFxfQXJjRGF0YS5zdGFydFkgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGFydFk6IG51bWJlcjsKYGBgCgojIyMgc3Ryb2tlY29sb3IKCiMgSVBOTFxfQXJjRGF0YS5zdHJva2VDb2xvciBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0cm9rZUNvbG9yPzogc3RyaW5nOwpgYGAKCiMjIyBzdHJva2V3aWR0aAoKIyBJUE5MXF9BcmNEYXRhLnN0cm9rZVdpZHRoIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3Ryb2tlV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIHN3ZWVwCgojIElQTkxcX0FyY0RhdGEuc3dlZXAgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzd2VlcDogRVBOTF9BcmNTd2VlcDsKYGBgCg==
+# IPNL\_ArcData interface
+
+圆弧图元数据
+
+## Signature
+
+```typescript
+interface IPNL_ArcData
+```
+
+## Remarks
+
+本地声明而非外部 import：.d.ts 聚合产物无法解析外部模块类型（bundleDts 语义错误）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[angle](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[arcType](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcType](../enums/EPNL_ArcType.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[endX](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[endY](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[large](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcLarge](../enums/EPNL_ArcLarge.md)
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[layer](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[primitiveLock](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[radiusX](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[radiusY](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[startX](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[startY](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[strokeColor?](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[strokeWidth?](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[sweep](./IPNL_ArcData.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_ArcSweep](../enums/EPNL_ArcSweep.md)
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### angle
+
+# IPNL\_ArcData.angle property
+
+## Signature
+
+```typescript
+angle: number;
+```
+
+### arctype
+
+# IPNL\_ArcData.arcType property
+
+## Signature
+
+```typescript
+arcType: EPNL_ArcType;
+```
+
+### endx
+
+# IPNL\_ArcData.endX property
+
+## Signature
+
+```typescript
+endX: number;
+```
+
+### endy
+
+# IPNL\_ArcData.endY property
+
+## Signature
+
+```typescript
+endY: number;
+```
+
+### fillcolor
+
+# IPNL\_ArcData.fillColor property
+
+## Signature
+
+```typescript
+fillColor?: string;
+```
+
+### large
+
+# IPNL\_ArcData.large property
+
+## Signature
+
+```typescript
+large: EPNL_ArcLarge;
+```
+
+### layer
+
+# IPNL\_ArcData.layer property
+
+## Signature
+
+```typescript
+layer: number;
+```
+
+### primitiveid
+
+# IPNL\_ArcData.primitiveId property
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### primitivelock
+
+# IPNL\_ArcData.primitiveLock property
+
+## Signature
+
+```typescript
+primitiveLock: boolean;
+```
+
+### radiusx
+
+# IPNL\_ArcData.radiusX property
+
+## Signature
+
+```typescript
+radiusX: number;
+```
+
+### radiusy
+
+# IPNL\_ArcData.radiusY property
+
+## Signature
+
+```typescript
+radiusY: number;
+```
+
+### rotation
+
+# IPNL\_ArcData.rotation property
+
+## Signature
+
+```typescript
+rotation: number;
+```
+
+### startx
+
+# IPNL\_ArcData.startX property
+
+## Signature
+
+```typescript
+startX: number;
+```
+
+### starty
+
+# IPNL\_ArcData.startY property
+
+## Signature
+
+```typescript
+startY: number;
+```
+
+### strokecolor
+
+# IPNL\_ArcData.strokeColor property
+
+## Signature
+
+```typescript
+strokeColor?: string;
+```
+
+### strokewidth
+
+# IPNL\_ArcData.strokeWidth property
+
+## Signature
+
+```typescript
+strokeWidth?: number;
+```
+
+### sweep
+
+# IPNL\_ArcData.sweep property
+
+## Signature
+
+```typescript
+sweep: EPNL_ArcSweep;
+```

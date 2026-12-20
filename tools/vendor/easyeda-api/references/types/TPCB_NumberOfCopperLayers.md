@@ -1,1 +1,10 @@
-IyBUUENCXF9OdW1iZXJPZkNvcHBlckxheWVycyB0eXBlCgrpk5znrpTlsYLmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlIFRQQ0JfTnVtYmVyT2ZDb3BwZXJMYXllcnMKCT0gMiB8IDQgfCA2IHwgOCB8IDEwIHwgMTIgfCAxNCB8IDE2IHwgMTggfCAyMCB8IDIyIHwgMjQgfCAyNiB8IDI4IHwgMzAgfCAzMjsKYGBg
+# TPCB\_NumberOfCopperLayers type
+
+铜箔层数
+
+## Signature
+
+```typescript
+type TPCB_NumberOfCopperLayers
+	= 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32;
+```

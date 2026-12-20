@@ -1,1 +1,15 @@
-IyBUUGNiUGFkIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJQQUQiLCJ0aWNrZXQiOjEzMiwiaWQiOiI1MWU1NjNlNzAwNzAyZjJjIn18fHsicGFydGl0aW9uSWQiOiIiLCJncm91cElkIjoiMCIsIm5ldE5hbWUiOiJHTkQiLCJsYXllcklkIjoxLCJudW0iOiIxIiwiY2VudGVyWCI6NTAwLCJjZW50ZXJZIjo1MDAsInBhZEFuZ2xlIjowLCJob2xlIjp7ImhvbGVUeXBlIjoiUk9VTkQiLCJ3aWR0aCI6MCwiaGVpZ2h0IjowfSwiZGVmYXVsdFBhZCI6eyJwYWRUeXBlIjoiRUxMSVBTRSIsIndpZHRoIjo4MCwiaGVpZ2h0Ijo4MH0sInNwZWNpYWxQYWQiOltdLCJwYWRPZmZzZXRYIjowLCJwYWRPZmZzZXRZIjowLCJyZWxhdGl2ZUFuZ2xlIjowLCJwbGF0ZWQiOnRydWUsInBhZFR5cGUiOiJOT1JNQUwiLCJ0b3BTb2xkZXJFeHBhbnNpb24iOm51bGwsImJvdHRvbVNvbGRlckV4cGFuc2lvbiI6bnVsbCwidG9wUGFzdGVFeHBhbnNpb24iOm51bGwsImJvdHRvbVBhc3RlRXhwYW5zaW9uIjpudWxsLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOi0xLCJjb25uZWN0TW9kZSI6bnVsbCwic3Bva2VTcGFjZSI6bnVsbCwic3Bva2VXaWR0aCI6bnVsbCwic3Bva2VBbmdsZSI6bnVsbCwidW51c2VkSW5uZXJMYXllcnMiOltdLCJwYWRMZW4iOjAsImF0dHJzTWFwIjp7fSwicHJvcGFnYXRpb25EZWxheSI6MH0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBGT09UUFJJTlQg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvRk9PVFBSSU5UL3BhZC5tZCkKCg==
+# TPcbPad 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PAD","ticket":132,"id":"51e563e700702f2c"}||{"partitionId":"","groupId":"0","netName":"GND","layerId":1,"num":"1","centerX":500,"centerY":500,"padAngle":0,"hole":{"holeType":"ROUND","width":0,"height":0},"defaultPad":{"padType":"ELLIPSE","width":80,"height":80},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":-1,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"unusedInnerLayers":[],"padLen":0,"attrsMap":{},"propagationDelay":0}
+```
+
+## 返回文档
+
+- [返回 FOOTPRINT 汇总](../../documents/FOOTPRINT.md)
+- [查看图元定义](../../primitives/FOOTPRINT/pad.md)
+

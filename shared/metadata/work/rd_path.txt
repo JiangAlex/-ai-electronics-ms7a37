@@ -1,1 +1,1 @@
-L2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDFfcmVzZWFyY2gvZHJhZnRzCg==
+/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/01_research/drafts

@@ -1,1 +1,175 @@
-IyBJUENCXF9Qb2x5Z29uIGNsYXNzCgpTaW5nbGUgcG9seWdvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIElQQ0JfUG9seWdvbgpgYGAKCiMjIFJlbWFya3MKCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNjcmV0aXplKG9wdGlvbnMpXSguL0lQQ0JfUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogRGlzY3JldGl6ZSBhIHNpbmdsZSBwb2x5Z29uIGludG8gcG9pbnQgZGF0YQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldENlbnRlcigpXSguL0lQQ0JfUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogR2V0IFNpbmdsZSBwb2x5Z29uIGNlbnRlciBwb2ludAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFNvdXJjZSgpXSguL0lQQ0JfUG9seWdvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgU2luZ2xlIHBvbHlnb24gZGF0YQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgZGlzY3JldGl6ZQoKIyBJUENCXF9Qb2x5Z29uLmRpc2NyZXRpemUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkRpc2NyZXRpemUgYSBzaW5nbGUgcG9seWdvbiBpbnRvIHBvaW50IGRhdGEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkaXNjcmV0aXplKG9wdGlvbnM/OiBJUENCX0Rpc2NyZXRpemVPcHRpb25zKTogUHJvbWlzZTxBcnJheTxJUENCX0Rpc2NyZXRpemVkUG9pbnQ+IHwgbnVsbD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lQQ0JcX0Rpc2NyZXRpemVPcHRpb25zXSguLi9pbnRlcmZhY2VzL0lQQ0JfRGlzY3JldGl6ZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEaXNjcmV0aXphdGlvbiBvcHRpb25zCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lQQ0JcX0Rpc2NyZXRpemVkUG9pbnRdKC4uL2ludGVyZmFjZXMvSVBDQl9EaXNjcmV0aXplZFBvaW50Lm1kKTwhLS0gLS0+Jmd0OyBcfCBudWxsJmd0OwoKRGlzY3JldGl6ZWQgcG9pbnQgZGF0YQoKIyMgUmVtYXJrcwoKRGlzY3JldGl6ZSB0aGUgYm91bmRhcnkgb2YgYSBzaW5nbGUgcG9seWdvbiBpbnRvIGEgc2VyaWVzIG9mIHBvaW50cwoKIyMjIGdldGNlbnRlcgoKIyBJUENCXF9Qb2x5Z29uLmdldENlbnRlcigpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKR2V0IFNpbmdsZSBwb2x5Z29uIGNlbnRlciBwb2ludAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldENlbnRlcigpOiBQcm9taXNlPElTWVNfTWF0aFBvaW50PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU1lTXF9NYXRoUG9pbnRdKC4uL2ludGVyZmFjZXMvSVNZU19NYXRoUG9pbnQubWQpPCEtLSAtLT4mZ3Q7CgpTaW5nbGUgcG9seWdvbiBjZW50ZXIgcG9pbnQKCiMjIyBnZXRzb3VyY2UKCiMgSVBDQlxfUG9seWdvbi5nZXRTb3VyY2UoKSBtZXRob2QKCkdldCBTaW5nbGUgcG9seWdvbiBkYXRhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U291cmNlKCk6IFRQQ0JfUG9seWdvblNvdXJjZUFycmF5OwpgYGAKCiMjIFJldHVybnMKCltUUENCXF9Qb2x5Z29uU291cmNlQXJyYXldKC4uL3R5cGVzL1RQQ0JfUG9seWdvblNvdXJjZUFycmF5Lm1kKQoKU2luZ2xlIHBvbHlnb24gZGF0YQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDnlKjnn6nlvaLmqKHlvI/vvIhSIHggeSB3aWR0aCBoZWlnaHQgcm90IHJvdW5k77yJ5Yib5bu65LiA5Z2X5Y2V5aSa6L655b2iCmNvbnN0IHJlY3RQb2x5Z29uID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsnUicsIDEwMDAsIDEwMDAsIDUwMCwgMzAwLCAwLCAwXSk7CgovLyAyLiDlho3nlKjlnIblvaLmqKHlvI/vvIhDSVJDTEUgeCB5IHJhZGl1c++8ieWIm+W7uuS4gOWdl++8jOWxleekuuS4jeWQjOaooeW8j+eahOa6kOaVsOaNruW9ouaAgQpjb25zdCBjaXJjbGVQb2x5Z29uID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKFsnQ0lSQ0xFJywgMjAwMCwgMTE1MCwgMTAwXSk7CgovLyAzLiDor7vlj5bmupDmlbDnu4TvvJrnn6nlvaLmmK8gIlIiIOaJk+WktOeahOWPguaVsOW6j+WIl++8jOWchuW9ouaYryAiQ0lSQ0xFIiDmiZPlpLQKY29uc29sZS5sb2coJ3JlY3RTb3VyY2U6JywgSlNPTi5zdHJpbmdpZnkocmVjdFBvbHlnb24uZ2V0U291cmNlKCkpKTsKY29uc29sZS5sb2coJ2NpcmNsZVNvdXJjZTonLCBKU09OLnN0cmluZ2lmeShjaXJjbGVQb2x5Z29uLmdldFNvdXJjZSgpKSk7CgovLyA0LiDmupDmlbDnu4Tlj6/ku6Xnm7TmjqXlloLlm54gY3JlYXRlUG9seWdvbiDlpI3liLblh7rkuIDlnZfnrYnku7fnmoTlpJrovrnlvaLvvIjmlbDmja7lm57njq/vvIkKY29uc3QgY29waWVkID0gZWRhLnBjYl9NYXRoUG9seWdvbi5jcmVhdGVQb2x5Z29uKHJlY3RQb2x5Z29uLmdldFNvdXJjZSgpKTsKY29uc29sZS5sb2coJ3JvdW5kVHJpcE1hdGNoOicsIEpTT04uc3RyaW5naWZ5KGNvcGllZC5nZXRTb3VyY2UoKSkgPT09IEpTT04uc3RyaW5naWZ5KHJlY3RQb2x5Z29uLmdldFNvdXJjZSgpKSk7CmBgYAo=
+# IPCB\_Polygon class
+
+Single polygon
+
+## Signature
+
+```typescript
+class IPCB_Polygon
+```
+
+## Remarks
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[discretize(options)](./IPCB_Polygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Discretize a single polygon into point data
+
+</td></tr>
+<tr><td>
+
+[getCenter()](./IPCB_Polygon.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get Single polygon center point
+
+</td></tr>
+<tr><td>
+
+[getSource()](./IPCB_Polygon.md)
+
+</td><td>
+
+</td><td>
+
+Get Single polygon data
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### discretize
+
+# IPCB\_Polygon.discretize() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Discretize a single polygon into point data
+
+## Signature
+
+```typescript
+function discretize(options?: IPCB_DiscretizeOptions): Promise<Array<IPCB_DiscretizedPoint> | null>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_DiscretizeOptions](../interfaces/IPCB_DiscretizeOptions.md)
+
+</td><td>
+
+_(Optional)_ Discretization options
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_DiscretizedPoint](../interfaces/IPCB_DiscretizedPoint.md)<!-- -->&gt; \| null&gt;
+
+Discretized point data
+
+## Remarks
+
+Discretize the boundary of a single polygon into a series of points
+
+### getcenter
+
+# IPCB\_Polygon.getCenter() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get Single polygon center point
+
+## Signature
+
+```typescript
+function getCenter(): Promise<ISYS_MathPoint>;
+```
+
+## Returns
+
+Promise&lt;[ISYS\_MathPoint](../interfaces/ISYS_MathPoint.md)<!-- -->&gt;
+
+Single polygon center point
+
+### getsource
+
+# IPCB\_Polygon.getSource() method
+
+Get Single polygon data
+
+## Signature
+
+```typescript
+function getSource(): TPCB_PolygonSourceArray;
+```
+
+## Returns
+
+[TPCB\_PolygonSourceArray](../types/TPCB_PolygonSourceArray.md)
+
+Single polygon data
+
+## Example
+
+```javascript
+// 1. 用矩形模式（R x y width height rot round）创建一块单多边形
+const rectPolygon = eda.pcb_MathPolygon.createPolygon(['R', 1000, 1000, 500, 300, 0, 0]);
+
+// 2. 再用圆形模式（CIRCLE x y radius）创建一块，展示不同模式的源数据形态
+const circlePolygon = eda.pcb_MathPolygon.createPolygon(['CIRCLE', 2000, 1150, 100]);
+
+// 3. 读取源数组：矩形是 "R" 打头的参数序列，圆形是 "CIRCLE" 打头
+console.log('rectSource:', JSON.stringify(rectPolygon.getSource()));
+console.log('circleSource:', JSON.stringify(circlePolygon.getSource()));
+
+// 4. 源数组可以直接喂回 createPolygon 复制出一块等价的多边形（数据回环）
+const copied = eda.pcb_MathPolygon.createPolygon(rectPolygon.getSource());
+console.log('roundTripMatch:', JSON.stringify(copied.getSource()) === JSON.stringify(rectPolygon.getSource()));
+```

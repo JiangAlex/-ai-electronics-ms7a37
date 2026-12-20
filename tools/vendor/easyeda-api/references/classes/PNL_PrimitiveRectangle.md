@@ -1,1 +1,535 @@
-IyBQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZSBjbGFzcwoK6Z2i5p2/IC8g55+p5b2i5Zu+5YWD57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZSBpbXBsZW1lbnRzIElQTkxfUHJpbWl0aXZlQVBJCmBgYAoqKkltcGxlbWVudHM6KiogW0lQTkxcX1ByaW1pdGl2ZUFQSV0oLi4vaW50ZXJmYWNlcy9JUE5MX1ByaW1pdGl2ZUFQSS5tZCkKCiMjIFJlbWFya3MKCuefqeW9ouWbvuWFg+eahOWinuWIoOaUueafpe+8jOWQq+WchuinkuiDveWKm++8m+WdkOagh+S4uuesm+WNoeWwlOWdkOagh+ezu++8iFkg6L205ZCR5LiK5Li65q2j77yJCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3JlYXRlKHBhcmFtcyldKC4vUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5Yib5bu655+p5b2i5Zu+5YWDCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVsZXRlKHByaW1pdGl2ZUlkcyldKC4vUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5Yig6Zmk55+p5b2i5Zu+5YWDCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0KHByaW1pdGl2ZUlkcyldKC4vUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W55+p5b2i5Zu+5YWD77yI6YeN6L2977ya5Y2V5LiqIElE77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0KHByaW1pdGl2ZUlkcyldKC4vUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W55+p5b2i5Zu+5YWD77yI6YeN6L2977yaSUQg5pWw57uE77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsKGxheWVyLCBwcmltaXRpdmVMb2NrKV0oLi9QTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5blhajpg6jnn6nlvaLlm77lhYMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRBbGxQcmltaXRpdmVJZCgpXSguL1BOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluWFqOmDqOefqeW9ouWbvuWFg+eahCBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGlmeShwcmltaXRpdmVJZCwgcHJvcGVydHkpXSguL1BOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOS/ruaUueefqeW9ouWbvuWFg+WxnuaApwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgY3JlYXRlCgojIFBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmNyZWF0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Yib5bu655+p5b2i5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gY3JlYXRlKAoJcGFyYW1zOiBJUE5MX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnMsCik6IFByb21pc2U8SVBOTF9QcmltaXRpdmVSZWN0YW5nbGUgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwYXJhbXMKCjwvdGQ+PHRkPgoKW0lQTkxcX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnNdKC4uL2ludGVyZmFjZXMvSVBOTF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgrnn6nlvaLliJvlu7rlj4LmlbDvvIzop4EgW0lQTkxcX1JlY3RhbmdsZUNyZWF0ZVBhcmFtZXRlcnNdKC4uL2ludGVyZmFjZXMvSVBOTF9SZWN0YW5nbGVDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpIFx8IHVuZGVmaW5lZCZndDsKCuWIm+W7uueahOefqeW9ouWbvuWFg+Wvueixoe+8jOWIm+W7uuWksei0peaKm+WHuuS4reaWh+mUmeivrwoKIyMgUmVtYXJrcwoK5Z2Q5qCH5Li656yb5Y2h5bCU5Z2Q5qCH57O777yIWSDovbTlkJHkuIrkuLrmraPvvInvvIxgeGAgLyBgeWAg5Li655+p5b2i5Y+C6ICD54K55L2N572u77yM5Y+C6ICD54K557y655yB5Li65bem5LiL6KeS77yMYHJvdGF0aW9uYCDkuLogYDBgIOaXtuWNs+WMheWbtOebkuW3puS4i+inkgoKYHJvdGF0aW9uYCDkuLrnu5Xlj4LogIPngrnpgIbml7bpkojml4vovaznmoTop5LluqbvvIjluqbvvInvvIzml4vovazml7blj4LogIPngrnkv53mjIHkuI3liqgKCuS+i++8mmB7IHg6IDAsIHk6IDE1MCwgd2lkdGg6IDE4MCwgaGVpZ2h0OiA5MCB9YCDooajnpLrlt6bkuIvop5LlnKjljp/ngrnkuIrmlrkgMTUw44CB5bem5LiK6KeS5Zyo5Y6f54K55LiK5pa5IDI0MCBBREQgc2luY2UgRURBIHY0LjEuMTA1CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIm+W7uuebtOinkuefqeW9ou+8iOW3puS4i+inkuWcqOWOn+eCueS4iuaWuSAxMDDvvIkKY29uc3QgcmVjdCA9IGF3YWl0IGVkYS5wbmxfUHJpbWl0aXZlUmVjdGFuZ2xlLmNyZWF0ZSh7IHg6IDEwMCwgeTogMTAwLCB3aWR0aDogMjAwLCBoZWlnaHQ6IDEyMCB9KTsKCi8vIDIuIOWIm+W7uuWchuinkuefqeW9oiArIOiHquWumuS5ieagt+W8jwpjb25zdCByb3VuZGVkID0gYXdhaXQgZWRhLnBubF9QcmltaXRpdmVSZWN0YW5nbGUuY3JlYXRlKHsKCXg6IDQwMCwKCXk6IDEwMCwKCXdpZHRoOiAxNjAsCgloZWlnaHQ6IDE2MCwKCXJ4OiAyMCwKCXJ5OiAyMCwKCXN0cm9rZUNvbG9yOiAnI0ZGNjYwMCcsCglmaWxsQ29sb3I6ICcjRkZFRTAwJywKCXN0cm9rZVdpZHRoOiAzLAp9KTsKYGBgCgojIyMgZGVsZXRlCgojIFBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmRlbGV0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Yig6Zmk55+p5b2i5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKHByaW1pdGl2ZUlkczogc3RyaW5nIHwgSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUgfCBBcnJheTxzdHJpbmc+IHwgQXJyYXk8SVBOTF9QcmltaXRpdmVSZWN0YW5nbGU+KTogUHJvbWlzZTxib29sZWFuPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBbSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKSBcfCBBcnJheSZsdDtzdHJpbmcmZ3Q7IFx8IEFycmF5Jmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuWbvuWFgyBJROOAgeWbvuWFg+WvueixoeaIluWug+S7rOeahOaVsOe7hAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O2Jvb2xlYW4mZ3Q7CgrliKDpmaTmmK/lkKbmiJDlip/vvIzku7vkuIDlm77lhYPkuI3lrZjlnKjmiJbmiafooYzlpLHotKXov5Tlm54gYGZhbHNlYAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NC4xLjEwNQoKIyMjIGdldAoKIyBQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5nZXQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluefqeW9ouWbvuWFg++8iOmHjei9ve+8muWNleS4qiBJRO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldChwcmltaXRpdmVJZHM6IHN0cmluZyk6IFByb21pc2U8SVBOTF9QcmltaXRpdmVSZWN0YW5nbGUgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpIFx8IHVuZGVmaW5lZCZndDsKCuWbvuWFg+Wvueixoe+8jOS4jeWtmOWcqOaIluaJp+ihjOWksei0pei/lOWbniBgdW5kZWZpbmVkYAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NC4xLjEwNQoKIyMjIGdldF8xCgojIFBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W55+p5b2i5Zu+5YWD77yI6YeN6L2977yaSUQg5pWw57uE77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KHByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPik6IFByb21pc2U8QXJyYXk8SVBOTF9QcmltaXRpdmVSZWN0YW5nbGU+PjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWRzCgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoK5Zu+5YWDIElEIOaVsOe7hAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5Zu+5YWD5a+56LGh5pWw57uE77yM5Lu75LiA5Zu+5YWD5LiN5a2Y5Zyo5oiW5omn6KGM5aSx6LSl6L+U5Zue56m65pWw57uECgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY0LjEuMTA1CgojIyMgZ2V0YWxsCgojIFBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlLmdldEFsbCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W5YWo6YOo55+p5b2i5Zu+5YWDCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0QWxsKAoJbGF5ZXI/OiBFUE5MX0xheWVySWQsCglwcmltaXRpdmVMb2NrPzogYm9vbGVhbiwKKTogUHJvbWlzZTxBcnJheTxJUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZT4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpsYXllcgoKPC90ZD48dGQ+CgpbRVBOTFxfTGF5ZXJJZF0oLi4vZW51bXMvRVBOTF9MYXllcklkLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5oyJ5Zu+5bGC6L+H5ruk77yM5LiN5Lyg5LiN6L+H5rukCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpwcmltaXRpdmVMb2NrCgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaMiemUgeWumueKtuaAgei/h+a7pO+8jOS4jeS8oOS4jei/h+a7pAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoK5Zu+5YWD5a+56LGh5pWw57uE77yM5peg5Zu+5YWD5oiW5omn6KGM5aSx6LSl6L+U5Zue56m65pWw57uECgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY0LjEuMTA1CgojIyMgZ2V0YWxscHJpbWl0aXZlaWQKCiMgUE5MXF9QcmltaXRpdmVSZWN0YW5nbGUuZ2V0QWxsUHJpbWl0aXZlSWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluWFqOmDqOefqeW9ouWbvuWFg+eahCBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKCk6IFByb21pc2U8QXJyYXk8c3RyaW5nPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoK5YWo6YOo55+p5b2i5Zu+5YWDIElEIOaVsOe7hO+8jOaXoOWbvuWFg+aIluaJp+ihjOWksei0pei/lOWbnuepuuaVsOe7hAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NC4xLjEwNQoKIyMjIG1vZGlmeQoKIyBQTkxcX1ByaW1pdGl2ZVJlY3RhbmdsZS5tb2RpZnkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuS/ruaUueefqeW9ouWbvuWFg+WxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIG1vZGlmeSgKCXByaW1pdGl2ZUlkOiBzdHJpbmcgfCBJUE5MX1ByaW1pdGl2ZVJlY3RhbmdsZSwKCXByb3BlcnR5OiB7CgkJeD86IG51bWJlcjsKCQl5PzogbnVtYmVyOwoJCXdpZHRoPzogbnVtYmVyOwoJCWhlaWdodD86IG51bWJlcjsKCQlyeD86IG51bWJlcjsKCQlyeT86IG51bWJlcjsKCQlsYXllcj86IEVQTkxfTGF5ZXJJZDsKCQlzdHJva2VDb2xvcj86IHN0cmluZzsKCQlmaWxsQ29sb3I/OiBzdHJpbmc7CgkJc3Ryb2tlV2lkdGg/OiBudW1iZXI7CgkJcm90YXRpb24/OiBudW1iZXI7CgkJcHJpbWl0aXZlTG9jaz86IGJvb2xlYW47Cgl9LAopOiBQcm9taXNlPElQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlIHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcHJpbWl0aXZlSWQKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IFtJUE5MXF9QcmltaXRpdmVSZWN0YW5nbGVdKC4vSVBOTF9QcmltaXRpdmVSZWN0YW5nbGUubWQpCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRCDmiJblm77lhYPlr7nosaEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BlcnR5Cgo8L3RkPjx0ZD4KCnsgeD86IG51bWJlcjsgeT86IG51bWJlcjsgd2lkdGg/OiBudW1iZXI7IGhlaWdodD86IG51bWJlcjsgcng/OiBudW1iZXI7IHJ5PzogbnVtYmVyOyBsYXllcj86IFtFUE5MXF9MYXllcklkXSguLi9lbnVtcy9FUE5MX0xheWVySWQubWQpPCEtLSAtLT47IHN0cm9rZUNvbG9yPzogc3RyaW5nOyBmaWxsQ29sb3I/OiBzdHJpbmc7IHN0cm9rZVdpZHRoPzogbnVtYmVyOyByb3RhdGlvbj86IG51bWJlcjsgcHJpbWl0aXZlTG9jaz86IGJvb2xlYW4gfQoKPC90ZD48dGQ+CgrlvoXmm7TmlrDnmoTlsZ7mgKfvvIjkvKDpnIDopoHkv67mlLnnmoTlrZfmrrXljbPlj6/vvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBOTFxfUHJpbWl0aXZlUmVjdGFuZ2xlXSguL0lQTkxfUHJpbWl0aXZlUmVjdGFuZ2xlLm1kKSBcfCB1bmRlZmluZWQmZ3Q7Cgrkv67mlLnlkI7nmoTlm77lhYPlr7nosaHvvIzlm77lhYPkuI3lrZjlnKjmiJbmiafooYzlpLHotKXov5Tlm54gYHVuZGVmaW5lZGAKCiMjIFJlbWFya3MKCumDqOWIhuabtOaWsOivreS5ie+8muS7heimhuebluS8oOWFpeeahOWtl+aute+8jOacquS8oOWFpeWtl+auteS/neaMgeWOn+WAvO+8jOWPr+WQjOaXtuS/ruaUueWkmuS4quWtl+autQoK5L+u5pS5IGB4YCAvIGB5YCDkuLrnp7vliqjlj4LogIPngrnvvJvkv67mlLkgYHdpZHRoYCAvIGBoZWlnaHRgIOS4uuayv+efqeW9ouiHqui6q+i9tOe8qeaUvu+8jOWPguiAg+eCueS/neaMgeS4jeWKqO+8m+S/ruaUuSBgcm90YXRpb25gIOS4uue7leWPguiAg+eCuemAhuaXtumSiOaXi+i9rO+8iOW6pu+8iQoK5Y+C6ICD54K55Y+W57yW6L6R5Zmo5bGe5oCn6Z2i5p2/5b2T5YmN5YWo5bGA6K6+572u77yI5Lmd5a6r5qC877yM57y655yB5bem5LiL6KeS77yJIEFERCBzaW5jZSBFREEgdjQuMS4xMDUK
+# PNL\_PrimitiveRectangle class
+
+面板 / 矩形图元类
+
+## Signature
+
+```typescript
+class PNL_PrimitiveRectangle implements IPNL_PrimitiveAPI
+```
+**Implements:** [IPNL\_PrimitiveAPI](../interfaces/IPNL_PrimitiveAPI.md)
+
+## Remarks
+
+矩形图元的增删改查，含圆角能力；坐标为笛卡尔坐标系（Y 轴向上为正）
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(params)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 创建矩形图元
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 删除矩形图元
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取矩形图元（重载：单个 ID）
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取矩形图元（重载：ID 数组）
+
+</td></tr>
+<tr><td>
+
+[getAll(layer, primitiveLock)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取全部矩形图元
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId()](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取全部矩形图元的 ID
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./PNL_PrimitiveRectangle.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改矩形图元属性
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# PNL\_PrimitiveRectangle.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+创建矩形图元
+
+## Signature
+
+```typescript
+function create(
+	params: IPNL_RectangleCreateParameters,
+): Promise<IPNL_PrimitiveRectangle | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+params
+
+</td><td>
+
+[IPNL\_RectangleCreateParameters](../interfaces/IPNL_RectangleCreateParameters.md)
+
+</td><td>
+
+矩形创建参数，见 [IPNL\_RectangleCreateParameters](../interfaces/IPNL_RectangleCreateParameters.md)
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md) \| undefined&gt;
+
+创建的矩形图元对象，创建失败抛出中文错误
+
+## Remarks
+
+坐标为笛卡尔坐标系（Y 轴向上为正），`x` / `y` 为矩形参考点位置，参考点缺省为左下角，`rotation` 为 `0` 时即包围盒左下角
+
+`rotation` 为绕参考点逆时针旋转的角度（度），旋转时参考点保持不动
+
+例：`{ x: 0, y: 150, width: 180, height: 90 }` 表示左下角在原点上方 150、左上角在原点上方 240 ADD since EDA v4.1.105
+
+## Example
+
+```javascript
+// 1. 创建直角矩形（左下角在原点上方 100）
+const rect = await eda.pnl_PrimitiveRectangle.create({ x: 100, y: 100, width: 200, height: 120 });
+
+// 2. 创建圆角矩形 + 自定义样式
+const rounded = await eda.pnl_PrimitiveRectangle.create({
+	x: 400,
+	y: 100,
+	width: 160,
+	height: 160,
+	rx: 20,
+	ry: 20,
+	strokeColor: '#FF6600',
+	fillColor: '#FFEE00',
+	strokeWidth: 3,
+});
+```
+
+### delete
+
+# PNL\_PrimitiveRectangle.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+删除矩形图元
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | IPNL_PrimitiveRectangle | Array<string> | Array<IPNL_PrimitiveRectangle>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md) \| Array&lt;string&gt; \| Array&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)<!-- -->&gt;
+
+</td><td>
+
+图元 ID、图元对象或它们的数组
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+删除是否成功，任一图元不存在或执行失败返回 `false`
+
+## Remarks
+
+ADD since EDA v4.1.105
+
+### get
+
+# PNL\_PrimitiveRectangle.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取矩形图元（重载：单个 ID）
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<IPNL_PrimitiveRectangle | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md) \| undefined&gt;
+
+图元对象，不存在或执行失败返回 `undefined`
+
+## Remarks
+
+ADD since EDA v4.1.105
+
+### get_1
+
+# PNL\_PrimitiveRectangle.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取矩形图元（重载：ID 数组）
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<IPNL_PrimitiveRectangle>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+图元 ID 数组
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)<!-- -->&gt;&gt;
+
+图元对象数组，任一图元不存在或执行失败返回空数组
+
+## Remarks
+
+ADD since EDA v4.1.105
+
+### getall
+
+# PNL\_PrimitiveRectangle.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取全部矩形图元
+
+## Signature
+
+```typescript
+function getAll(
+	layer?: EPNL_LayerId,
+	primitiveLock?: boolean,
+): Promise<Array<IPNL_PrimitiveRectangle>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+layer
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+_(Optional)_ 按图层过滤，不传不过滤
+
+</td></tr>
+<tr><td>
+
+primitiveLock
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 按锁定状态过滤，不传不过滤
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)<!-- -->&gt;&gt;
+
+图元对象数组，无图元或执行失败返回空数组
+
+## Remarks
+
+ADD since EDA v4.1.105
+
+### getallprimitiveid
+
+# PNL\_PrimitiveRectangle.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取全部矩形图元的 ID
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(): Promise<Array<string>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+全部矩形图元 ID 数组，无图元或执行失败返回空数组
+
+## Remarks
+
+ADD since EDA v4.1.105
+
+### modify
+
+# PNL\_PrimitiveRectangle.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改矩形图元属性
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | IPNL_PrimitiveRectangle,
+	property: {
+		x?: number;
+		y?: number;
+		width?: number;
+		height?: number;
+		rx?: number;
+		ry?: number;
+		layer?: EPNL_LayerId;
+		strokeColor?: string;
+		fillColor?: string;
+		strokeWidth?: number;
+		rotation?: number;
+		primitiveLock?: boolean;
+	},
+): Promise<IPNL_PrimitiveRectangle | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md)
+
+</td><td>
+
+图元 ID 或图元对象
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+{ x?: number; y?: number; width?: number; height?: number; rx?: number; ry?: number; layer?: [EPNL\_LayerId](../enums/EPNL_LayerId.md)<!-- -->; strokeColor?: string; fillColor?: string; strokeWidth?: number; rotation?: number; primitiveLock?: boolean }
+
+</td><td>
+
+待更新的属性（传需要修改的字段即可）
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPNL\_PrimitiveRectangle](./IPNL_PrimitiveRectangle.md) \| undefined&gt;
+
+修改后的图元对象，图元不存在或执行失败返回 `undefined`
+
+## Remarks
+
+部分更新语义：仅覆盖传入的字段，未传入字段保持原值，可同时修改多个字段
+
+修改 `x` / `y` 为移动参考点；修改 `width` / `height` 为沿矩形自身轴缩放，参考点保持不动；修改 `rotation` 为绕参考点逆时针旋转（度）
+
+参考点取编辑器属性面板当前全局设置（九宫格，缺省左下角） ADD since EDA v4.1.105

@@ -1,1 +1,45 @@
-IyBUU2NoQ2FudmFzCgo+IOi/lOWbniBbU0NIX1BBR0Ug5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvU0NIX1BBR0UubWQpCgojIyDlrprkuYkKCueUu+W4g+mFjee9ruS/oeaBrwoKKirnlLvluIPphY3nva4qKu+8jOS4gOS4quaWh+aho+WPquacieS4gOihjO+8iGB0eXBlOiJDQU5WQVMiYO+8ie+8muebruWJjeWPquiusOW9lSoq55S75biD5Y6f54K5KiogYG9yaWdpblhgIC8gYG9yaWdpbllg44CCCgrljp/ngrnmmK8qKue9keagvOS4juagh+WwuueahOebuOS9jeWfuuWHhioq77yM5Lmf5pivKirlsZ7mgKfpnaLmnb/mmL7npLrlnZDmoIfnmoTpm7bngrkqKu+8iOaYvuekuuWAvCA9IOWbvuWFg+WdkOaghyDiiJIg5Y6f54K577yJ44CCCuKaoO+4jyAqKuWug+S4jeaYr+OAjOWbvuWFg+WdkOagh+eahOW5s+enu+mHj+OAjSoq77ya5Zu+5YWD5a2Y55qE5pivKirnu53lr7nlnZDmoIcqKu+8jOaUueWOn+eCuSoq5LiN5LyaKirmkKzliqjlm77lhYPvvIwK6K+755uY5pe25Lmf5LiN6KaB5ou/5a6D5Y675bmz56e75Zu+5YWD44CC55yf5py65qC35pys6YeM5Lik5Liq5a2X5q615oGS5Li6IGAwYOOAggoK5aSW5aOz55qEIGBpZGAgKirlm7rlrprkuLrnsbvlnovlkI0gYENBTlZBU2AqKu+8iOWQjCBOR19TRVRUSU5H77yJ77yMKirkuI3mmK8qKumaj+acuiAxNiDkvY3ljYHlha3ov5vliLbigJTigJQK6L+Z57G75Zu65a6a5Y2V5L6LIGlkIOeahOW9ouaAgeS4juWIpOWIq+ingSBbVFNpbmdsZXRvbkVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qtc2luZ2xldG9uLWVsZW1lbnQtaWQubWQp44CCCgojIyDlrZfmrrUKCnwg5a2X5q61IHwg57G75Z6LIHwg5b+F6ZyAIHwg57qm5p2fIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwgb3JpZ2luWCB8IGBudW1iZXJgIHwg4pyTIHwgLSB8IOeUu+W4g+WOn+eCuSBY77yaKirnu53lr7nlnZDmoIfph4znmoTkuIDkuKrln7rlh4bplJrngrkqKuKAlOKAlCoq572R5qC85LiO5qCH5bC655qE55u45L2N5Z+65YeGKirvvIwg5Lmf5pivKirlsZ7mgKfpnaLmnb/mmL7npLrlnZDmoIfnmoTpm7bngrkqKu+8iOaYvuekuuWAvCA9IOWbvuWFg+WdkOaghyDiiJIg5Y6f54K577yJ44CCIOWNleS9jSAqKjAuMDEgaW5jaCoq77yI5LiO5Zu+5YWD5Z2Q5qCH5ZCM5Y+j5b6E77yM6K+75YaZ6YO9KirkuI0gw5cxMCoq77yJ44CCIOKaoO+4jyAqKuWug+S4jeaYr+OAjOWbvuWFg+WdkOagh+eahOW5s+enu+mHj+OAjSoq77ya5Zu+5YWD5a2Y55qE5pivKirnu53lr7nlnZDmoIcqKu+8jCDmlLnljp/ngrkqKuS4jeS8mioq5pCs5Yqo5Zu+5YWD44CCKiror7vnm5jml7bkuI3opoHmi7/lroPljrvlubPnp7vlm77lhYPjgIIqKiDnnJ/mnLrmoLfmnKzph4zmgZLkuLogYDBg44CCIHwKfCBvcmlnaW5ZIHwgYG51bWJlcmAgfCDinJMgfCAtIHwg55S75biD5Y6f54K5IFnvvJrlkKvkuYnjgIHljZXkvY3kuI4gYG9yaWdpblhgIOebuOWQjOOAgiDimqDvuI8gKirmnKzln5/lhoXpg6ggWSDovbTlkJHkuIvvvIzmiYDku6Ugb3JpZ2luWSDlop7lpKcgPSDlkJHkuIsqKu+8myDlj4jlm6DkuLrljp/nkIblm77ml4/lj4LkuI4gZXByajMg5pys5Zyw5qC85byP55qEIFkg57+76L2s77yMKirlhpnmnKzlnLDmlofku7bml7YgYG9yaWdpbllgIOS8muiiq+WPluWPjSDlubbluKbkuIogYHlBeGlzRGlyZWN0aW9uOiJ1cCJgKirvvIhgb3JpZ2luWGAg5LiN5Yqo77yJ77yM6K+755uY5pe25bey5Yml56a76L+Y5Y6f44CCIOecn+acuuagt+acrOmHjOaBkuS4uiBgMGDjgIIgfAp8IHlBeGlzRGlyZWN0aW9uIHwgW1RZQXhpc0RpcmVjdGlvbl0oLi4vUkVGRVJFTkNFL3R5LWF4aXMtZGlyZWN0aW9uLm1kKSB8ICB8IC0gfCBZIOi9tOaWueWQkeagh+iusO+8mioq5LuFIGVwcmozIOacrOWcsOaWh+S7tuagvOW8j+S8muW4pioq77yM6K+755uY5pe26KKr5Yml56a744CCIOWPluWAvO+8mmB1cGAgPSAqKuesm+WNoeWwlOWdkOagh+ezu++8iFkg5ZCR5LiK77yJKirvvIzmnKzooYzlnZDmoIflt7LmjInlroPlhpnlh7rvvIjmnKzlnLDmlofku7blm7rlrprnlKjlroPvvInvvIxgZG93bmAgPSAqKuWxj+W5leWdkOagh+ezu++8iFkg5ZCR5LiL77yJKirvvIjnvJbovpHlmajlhoXpg6jkuI7kupHnq6/nmoTluLjmgIHvvIkg4oCU4oCUKirlrZfmrrXnvLrlpLHnrYnku7fkuo7lroMqKu+8jOS4pOiAheaYr+WQjOS4gOS7tuS6i++8m+S4pOWll+WdkOagh+ezu+S4i+WQjOS4gOS4quW9oueKtueahCB5ICoq5LqS5Li655u45Y+N5pWwKirjgILlrozmlbTor63kuYnop4EgW1RZQXhpc0RpcmVjdGlvbl0oLi4vUkVGRVJFTkNFL3R5LWF4aXMtZGlyZWN0aW9uLm1kKeOAgiDmnKznsbvlnovvvIhgQ0FOVkFTYO+8iee/u+i9rOeahOWtl+auteaYryAqKmBvcmlnaW5ZYCoq77yIYG9yaWdpblhgIOS4jeWKqO+8ieOAgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1zY2gtY2FudmFzLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgb3JpZ2luWGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBvcmlnaW5ZYDog5b+F6ZyA5a2X5q61IHwKfCBlbnVtIHwgRVJST1IgfCBgeUF4aXNEaXJlY3Rpb25gOiDlhYHorrjlgLw6IHVwLCBkb3duIHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1NDSF9QQUdFL3Qtc2NoLWNhbnZhcy5tZCkKCg==
+# TSchCanvas
+
+> 返回 [SCH_PAGE 图元索引](../../documents/SCH_PAGE.md)
+
+## 定义
+
+画布配置信息
+
+**画布配置**，一个文档只有一行（`type:"CANVAS"`）：目前只记录**画布原点** `originX` / `originY`。
+
+原点是**网格与标尺的相位基准**，也是**属性面板显示坐标的零点**（显示值 = 图元坐标 − 原点）。
+⚠️ **它不是「图元坐标的平移量」**：图元存的是**绝对坐标**，改原点**不会**搬动图元，
+读盘时也不要拿它去平移图元。真机样本里两个字段恒为 `0`。
+
+外壳的 `id` **固定为类型名 `CANVAS`**（同 NG_SETTING），**不是**随机 16 位十六进制——
+这类固定单例 id 的形态与判别见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| originX | `number` | ✓ | - | 画布原点 X：**绝对坐标里的一个基准锚点**——**网格与标尺的相位基准**， 也是**属性面板显示坐标的零点**（显示值 = 图元坐标 − 原点）。 单位 **0.01 inch**（与图元坐标同口径，读写都**不 ×10**）。 ⚠️ **它不是「图元坐标的平移量」**：图元存的是**绝对坐标**， 改原点**不会**搬动图元。**读盘时不要拿它去平移图元。** 真机样本里恒为 `0`。 |
+| originY | `number` | ✓ | - | 画布原点 Y：含义、单位与 `originX` 相同。 ⚠️ **本域内部 Y 轴向下，所以 originY 增大 = 向下**； 又因为原理图族参与 eprj3 本地格式的 Y 翻转，**写本地文件时 `originY` 会被取反 并带上 `yAxisDirection:"up"`**（`originX` 不动），读盘时已剥离还原。 真机样本里恒为 `0`。 |
+| yAxisDirection | [TYAxisDirection](../REFERENCE/ty-axis-direction.md) |  | - | Y 轴方向标记：**仅 eprj3 本地文件格式会带**，读盘时被剥离。 取值：`up` = **笛卡尔坐标系（Y 向上）**，本行坐标已按它写出（本地文件固定用它），`down` = **屏幕坐标系（Y 向下）**（编辑器内部与云端的常态） ——**字段缺失等价于它**，两者是同一件事；两套坐标系下同一个形状的 y **互为相反数**。完整语义见 [TYAxisDirection](../REFERENCE/ty-axis-direction.md)。 本类型（`CANVAS`）翻转的字段是 **`originY`**（`originX` 不动）。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-sch-canvas.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `originX`: 必需字段 |
+| required | ERROR | `originY`: 必需字段 |
+| enum | ERROR | `yAxisDirection`: 允许值: up, down |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/SCH_PAGE/t-sch-canvas.md)
+

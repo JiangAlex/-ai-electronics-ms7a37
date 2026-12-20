@@ -1,1 +1,171 @@
-IyBJRE1UXF9CcmllZlByb2plY3RJdGVtIGludGVyZmFjZQoKQnJpZWYgcHJvamVjdCBwcm9wZXJ0aWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfQnJpZWZQcm9qZWN0SXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZm9sZGVyVXVpZD9dKC4vSURNVF9CcmllZlByb2plY3RJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gVVVJRCBvZiB0aGUgZm9sZGVyIGl0IGJlbG9uZ3MgdG8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmcmllbmRseU5hbWVdKC4vSURNVF9CcmllZlByb2plY3RJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpQcm9qZWN0IGZyaWVuZGx5IG5hbWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpdGVtVHlwZV0oLi9JRE1UX0JyaWVmUHJvamVjdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCmByZWFkb25seWAKCjwvdGQ+PHRkPgoKW0VETVRcX0l0ZW1UeXBlLlBST0pFQ1RdKC4uL2VudW1zL0VETVRfSXRlbVR5cGUubWQpIFx8IFtFRE1UXF9JdGVtVHlwZS5DQkJcX1BST0pFQ1RdKC4uL2VudW1zL0VETVRfSXRlbVR5cGUubWQpCgo8L3RkPjx0ZD4KClByb2plY3QgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RlYW1VdWlkXSguL0lETVRfQnJpZWZQcm9qZWN0SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVVJRCBvZiB0aGUgdGVhbSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXVpZF0oLi9JRE1UX0JyaWVmUHJvamVjdEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClByb2plY3QgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmb2xkZXJ1dWlkCgojIElETVRcX0JyaWVmUHJvamVjdEl0ZW0uZm9sZGVyVXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgZm9sZGVyIGl0IGJlbG9uZ3MgdG8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb2xkZXJVdWlkPzogc3RyaW5nOwpgYGAKCiMjIyBmcmllbmRseW5hbWUKCiMgSURNVFxfQnJpZWZQcm9qZWN0SXRlbS5mcmllbmRseU5hbWUgcHJvcGVydHkKClByb2plY3QgZnJpZW5kbHkgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZyaWVuZGx5TmFtZTogc3RyaW5nOwpgYGAKCiMjIyBpdGVtdHlwZQoKIyBJRE1UXF9CcmllZlByb2plY3RJdGVtLml0ZW1UeXBlIHByb3BlcnR5CgpQcm9qZWN0IHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWFkb25seSBpdGVtVHlwZTogRURNVF9JdGVtVHlwZS5QUk9KRUNUIHwgRURNVF9JdGVtVHlwZS5DQkJfUFJPSkVDVDsKYGBgCgojIyMgdGVhbXV1aWQKCiMgSURNVFxfQnJpZWZQcm9qZWN0SXRlbS50ZWFtVXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgdGVhbSBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGVhbVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgdXVpZAoKIyBJRE1UXF9CcmllZlByb2plY3RJdGVtLnV1aWQgcHJvcGVydHkKClByb2plY3QgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# IDMT\_BriefProjectItem interface
+
+Brief project properties
+
+## Signature
+
+```typescript
+interface IDMT_BriefProjectItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[folderUuid?](./IDMT_BriefProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ UUID of the folder it belongs to
+
+</td></tr>
+<tr><td>
+
+[friendlyName](./IDMT_BriefProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Project friendly name
+
+</td></tr>
+<tr><td>
+
+[itemType](./IDMT_BriefProjectItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.PROJECT](../enums/EDMT_ItemType.md) \| [EDMT\_ItemType.CBB\_PROJECT](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+Project type
+
+</td></tr>
+<tr><td>
+
+[teamUuid](./IDMT_BriefProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the team it belongs to
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_BriefProjectItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Project UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### folderuuid
+
+# IDMT\_BriefProjectItem.folderUuid property
+
+UUID of the folder it belongs to
+
+## Signature
+
+```typescript
+folderUuid?: string;
+```
+
+### friendlyname
+
+# IDMT\_BriefProjectItem.friendlyName property
+
+Project friendly name
+
+## Signature
+
+```typescript
+friendlyName: string;
+```
+
+### itemtype
+
+# IDMT\_BriefProjectItem.itemType property
+
+Project type
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.PROJECT | EDMT_ItemType.CBB_PROJECT;
+```
+
+### teamuuid
+
+# IDMT\_BriefProjectItem.teamUuid property
+
+UUID of the team it belongs to
+
+## Signature
+
+```typescript
+teamUuid: string;
+```
+
+### uuid
+
+# IDMT\_BriefProjectItem.uuid property
+
+Project UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

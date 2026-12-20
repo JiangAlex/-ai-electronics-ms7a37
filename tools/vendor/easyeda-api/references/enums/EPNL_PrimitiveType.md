@@ -1,1 +1,158 @@
-IyBFUE5MXF9QcmltaXRpdmVUeXBlIGVudW0KCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6Z2i5p2/5Zu+5YWD57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFUE5MX1ByaW1pdGl2ZVR5cGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFSQwoKPC90ZD48dGQ+CgpgJ0FyYydgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5ZyG5bynCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpBVVhJTElBUllcX0xJTkUKCjwvdGQ+PHRkPgoKYCdBdXhpbGlhcnlMaW5lJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDovoXliqnnur8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkFVWElMSUFSWVxfUE9JTlQKCjwvdGQ+PHRkPgoKYCdBdXhpbGlhcnlQb2ludCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog6L6F5Yqp54K5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpDT01CSU5BVElPTgoKPC90ZD48dGQ+CgpgJ0NvbWJpbmF0aW9uJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDnu4TlkIgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkRJTUVOU0lPTgoKPC90ZD48dGQ+CgpgJ0RpbWVuc2lvbidgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5bC65a+45qCH5rOoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpFTExJUFNFCgo8L3RkPjx0ZD4KCmAnRWxsaXBzZSdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5qSt5ZyGCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpJTUFHRQoKPC90ZD48dGQ+CgpgJ0ltYWdlJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlm77lg48KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClBBVEgKCjwvdGQ+PHRkPgoKYCdQYXRoJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlpI3lkIjot6/lvoTvvIjlr7nlupQgYENtZEtleS5ncm91cGA8IS0tIC0tPu+8jOaKmOe6v+OAgeWkmui+ueW9ouOAgeW4puabsue6v+eahOWkjeWQiOi3r+W+hOmDveaYr+Wug++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKUkVDVAoKPC90ZD48dGQ+CgpgJ1JlY3QnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOefqeW9ogoKPC90ZD48L3RyPgo8dHI+PHRkPgoKVEVYVAoKPC90ZD48dGQ+CgpgJ1RleHQnYAoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqIOaWh+acrAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPNL\_PrimitiveType enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板图元类型
+
+## Signature
+
+```typescript
+enum EPNL_PrimitiveType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ARC
+
+</td><td>
+
+`'Arc'`
+
+</td><td>
+
+**_(ALPHA)_** 圆弧
+
+</td></tr>
+<tr><td>
+
+AUXILIARY\_LINE
+
+</td><td>
+
+`'AuxiliaryLine'`
+
+</td><td>
+
+**_(ALPHA)_** 辅助线
+
+</td></tr>
+<tr><td>
+
+AUXILIARY\_POINT
+
+</td><td>
+
+`'AuxiliaryPoint'`
+
+</td><td>
+
+**_(ALPHA)_** 辅助点
+
+</td></tr>
+<tr><td>
+
+COMBINATION
+
+</td><td>
+
+`'Combination'`
+
+</td><td>
+
+**_(ALPHA)_** 组合
+
+</td></tr>
+<tr><td>
+
+DIMENSION
+
+</td><td>
+
+`'Dimension'`
+
+</td><td>
+
+**_(ALPHA)_** 尺寸标注
+
+</td></tr>
+<tr><td>
+
+ELLIPSE
+
+</td><td>
+
+`'Ellipse'`
+
+</td><td>
+
+**_(ALPHA)_** 椭圆
+
+</td></tr>
+<tr><td>
+
+IMAGE
+
+</td><td>
+
+`'Image'`
+
+</td><td>
+
+**_(ALPHA)_** 图像
+
+</td></tr>
+<tr><td>
+
+PATH
+
+</td><td>
+
+`'Path'`
+
+</td><td>
+
+**_(ALPHA)_** 复合路径（对应 `CmdKey.group`<!-- -->，折线、多边形、带曲线的复合路径都是它）
+
+</td></tr>
+<tr><td>
+
+RECT
+
+</td><td>
+
+`'Rect'`
+
+</td><td>
+
+**_(ALPHA)_** 矩形
+
+</td></tr>
+<tr><td>
+
+TEXT
+
+</td><td>
+
+`'Text'`
+
+</td><td>
+
+**_(ALPHA)_** 文本
+
+</td></tr>
+</tbody></table>

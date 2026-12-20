@@ -1,1 +1,12 @@
-IyBUUENCXF9MYXllcnNPZlJlZ2lvbiB0eXBlCgpMYXllcnMgb2YgdGhlIHJlZ2lvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9MYXllcnNPZlJlZ2lvbiA9IFRQQ0JfTGF5ZXJzT2ZDb3BwZXIgfCBFUENCX0xheWVySWQuTVVMVEk7CmBgYAojIyBSZWZlcmVuY2VzCgpbVFBDQlxfTGF5ZXJzT2ZDb3BwZXJdKC4vVFBDQl9MYXllcnNPZkNvcHBlci5tZCk8IS0tIC0tPiwgW0VQQ0JcX0xheWVySWQuTVVMVEldKC4uL2VudW1zL0VQQ0JfTGF5ZXJJZC5tZCk=
+# TPCB\_LayersOfRegion type
+
+Layers of the region
+
+## Signature
+
+```typescript
+type TPCB_LayersOfRegion = TPCB_LayersOfCopper | EPCB_LayerId.MULTI;
+```
+## References
+
+[TPCB\_LayersOfCopper](./TPCB_LayersOfCopper.md)<!-- -->, [EPCB\_LayerId.MULTI](../enums/EPCB_LayerId.md)

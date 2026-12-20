@@ -1,1 +1,143 @@
-IyBHcmlkUHJvcHMgaW50ZXJmYWNlCgrluIPlsYDlrrnlmajvvJrlm7rlrprliJfmlbDnmoTnvZHmoLzluIPlsYDlrrnlmagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgR3JpZFByb3BzIGV4dGVuZHMgU3R5bGVQcm9wcwpgYGAKKipFeHRlbmRzOioqIFtTdHlsZVByb3BzXSguL1N0eWxlUHJvcHMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NoaWxkcmVuP10oLi9HcmlkUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDaGlsZCBub2RlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sR2FwP10oLi9HcmlkUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDb2x1bW4gZ2FwIChwaXhlbHMpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sdW1uc10oLi9HcmlkUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyIFx8IChudW1iZXIgXHwgc3RyaW5nKVxbXF0KCjwvdGQ+PHRkPgoK5YiX5pWw77yI5b+F5aGr77yJ44CCIC0gbnVtYmVy77ya562J5a69IG4g5YiX77yIcmVwZWF0KG4sIDFmcinvvIkgLSBudW1iZXJcW1xd77ya5pWw57uE6ZW/5bqmID0g5YiX5pWw77yM5YWD57SgID0g5ZCE5YiX5a695bqm77yI5YOP57Sg77yJIC0gc3RyaW5nXFtcXe+8muaVsOe7hOmVv+W6piA9IOWIl+aVsO+8jOWFg+e0oCA9IOWQhOWIl+WuveW6pu+8iENTUyDlgLzvvIzlpoIgJzFmcicgLyAnYXV0byfvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3dHYXA/XSguL0dyaWRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFJvdyBnYXAgKHBpeGVscykKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2hpbGRyZW4KCiMgR3JpZFByb3BzLmNoaWxkcmVuIHByb3BlcnR5CgpDaGlsZCBub2RlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hpbGRyZW4/OiBhbnk7CmBgYAoKIyMjIGNvbGdhcAoKIyBHcmlkUHJvcHMuY29sR2FwIHByb3BlcnR5CgpDb2x1bW4gZ2FwIChwaXhlbHMpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sR2FwPzogbnVtYmVyOwpgYGAKCiMjIyBjb2x1bW5zCgojIEdyaWRQcm9wcy5jb2x1bW5zIHByb3BlcnR5CgrliJfmlbDvvIjlv4XloavvvInjgIIgLSBudW1iZXLvvJrnrYnlrr0gbiDliJfvvIhyZXBlYXQobiwgMWZyKe+8iSAtIG51bWJlclxbXF3vvJrmlbDnu4Tplb/luqYgPSDliJfmlbDvvIzlhYPntKAgPSDlkITliJflrr3luqbvvIjlg4/ntKDvvIkgLSBzdHJpbmdcW1xd77ya5pWw57uE6ZW/5bqmID0g5YiX5pWw77yM5YWD57SgID0g5ZCE5YiX5a695bqm77yIQ1NTIOWAvO+8jOWmgiAnMWZyJyAvICdhdXRvJ++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbHVtbnM6IG51bWJlciB8IChudW1iZXIgfCBzdHJpbmcpW107CmBgYAoKIyMjIHJvd2dhcAoKIyBHcmlkUHJvcHMucm93R2FwIHByb3BlcnR5CgpSb3cgZ2FwIChwaXhlbHMpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm93R2FwPzogbnVtYmVyOwpgYGAK
+# GridProps interface
+
+布局容器：固定列数的网格布局容器
+
+## Signature
+
+```typescript
+interface GridProps extends StyleProps
+```
+**Extends:** [StyleProps](./StyleProps.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[children?](./GridProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Child node
+
+</td></tr>
+<tr><td>
+
+[colGap?](./GridProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Column gap (pixels)
+
+</td></tr>
+<tr><td>
+
+[columns](./GridProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| (number \| string)\[\]
+
+</td><td>
+
+列数（必填）。 - number：等宽 n 列（repeat(n, 1fr)） - number\[\]：数组长度 = 列数，元素 = 各列宽度（像素） - string\[\]：数组长度 = 列数，元素 = 各列宽度（CSS 值，如 '1fr' / 'auto'）
+
+</td></tr>
+<tr><td>
+
+[rowGap?](./GridProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Row gap (pixels)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### children
+
+# GridProps.children property
+
+Child node
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### colgap
+
+# GridProps.colGap property
+
+Column gap (pixels)
+
+## Signature
+
+```typescript
+colGap?: number;
+```
+
+### columns
+
+# GridProps.columns property
+
+列数（必填）。 - number：等宽 n 列（repeat(n, 1fr)） - number\[\]：数组长度 = 列数，元素 = 各列宽度（像素） - string\[\]：数组长度 = 列数，元素 = 各列宽度（CSS 值，如 '1fr' / 'auto'）
+
+## Signature
+
+```typescript
+columns: number | (number | string)[];
+```
+
+### rowgap
+
+# GridProps.rowGap property
+
+Row gap (pixels)
+
+## Signature
+
+```typescript
+rowGap?: number;
+```

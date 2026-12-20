@@ -1,1 +1,13 @@
-IyBJU1lTXF9FeHRlbnNpb25SZWdpc3RlcmVkRXh0ZXJuYWxBcGlzIGludGVyZmFjZQoK5omp5bGV5rOo5YWl55qE5LiK5bGC5o6l5Y+j5rOo5YaM6KGo77yI5oyJ5omp5bGV5YiG57uE77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfRXh0ZW5zaW9uUmVnaXN0ZXJlZEV4dGVybmFsQXBpcwpgYGAKCiMjIFJlbWFya3MKCumUrue7k+aehO+8mmV4dGVuc2lvblV1aWQgLTwhLS0gLS0+Jmd0OyBuYW1lc3BhY2UgLTwhLS0gLS0+Jmd0OyBhcGlOYW1lIC08IS0tIC0tPiZndDsg5rOo5YaM5p2h55uuIOS+v+S6juaMieaJqeWxleWNuOi9veaXtuaVtOe7hOa4heeQhg==
+# ISYS\_ExtensionRegisteredExternalApis interface
+
+扩展注入的上层接口注册表（按扩展分组）
+
+## Signature
+
+```typescript
+interface ISYS_ExtensionRegisteredExternalApis
+```
+
+## Remarks
+
+键结构：extensionUuid -<!-- -->&gt; namespace -<!-- -->&gt; apiName -<!-- -->&gt; 注册条目 便于按扩展卸载时整组清理

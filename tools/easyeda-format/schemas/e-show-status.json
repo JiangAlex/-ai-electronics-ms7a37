@@ -1,1 +1,13 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJBTEwiLAogICAgIkxBWUVSRUQiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJBTEwiOiAi5YWo6YOoIiwKICAgICJMQVlFUkVEIjogIuWIhuWxgiIKICB9LAogICJkZXNjcmlwdGlvbiI6ICLlronlhajpl7Tot50gLSDmmL7npLrnirbmgIEiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "ALL",
+    "LAYERED"
+  ],
+  "enumDescriptions": {
+    "ALL": "全部",
+    "LAYERED": "分层"
+  },
+  "description": "安全间距 - 显示状态"
+}

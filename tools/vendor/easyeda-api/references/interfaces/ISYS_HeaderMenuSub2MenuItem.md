@@ -1,1 +1,178 @@
-IyBJU1lTXF9IZWFkZXJNZW51U3ViMk1lbnVJdGVtIGludGVyZmFjZQoKVG9wLWxldmVsIHRlcnRpYXJ5IG1lbnUgaXRlbQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX0hlYWRlck1lbnVTdWIyTWVudUl0ZW0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ljb24/XSguL0lTWVNfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1lbnUgaXRlbSBpY29uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaWRdKC4vSVNZU19IZWFkZXJNZW51U3ViMk1lbnVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpNZW51IGl0ZW0gSUQsIGNhbm5vdCBiZSByZXBlYXRlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlZ2lzdGVyRm4/XSguL0lTWVNfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFJlZ2lzdHJhdGlvbiBtZXRob2QgbmFtZSAodGhlIG1ldGhvZCBuZWVkcyB0byBiZSBleHBvcnRlZCBpbiB0aGUgZXh0ZW5zaW9uIGVudHJ5IGZpbGUpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hvcnRjdXRLZXk/XSguL0lTWVNfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFNZU1xfU2hvcnRjdXRLZXlzXSguLi90eXBlcy9UU1lTX1Nob3J0Y3V0S2V5cy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxgOmDqOW/q+aNt+mUrgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RpdGxlXSguL0lTWVNfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKTWVudSBpdGVtIHRpdGxlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGljb24KCiMgSVNZU1xfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5pY29uIHByb3BlcnR5CgpNZW51IGl0ZW0gaWNvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cmljb24/OiBzdHJpbmc7CmBgYAoKIyMjIGlkCgojIElTWVNcX0hlYWRlck1lbnVTdWIyTWVudUl0ZW0uaWQgcHJvcGVydHkKCk1lbnUgaXRlbSBJRCwgY2Fubm90IGJlIHJlcGVhdGVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaWQ6IHN0cmluZzsKYGBgCgojIyMgc2hvcnRjdXRrZXkKCiMgSVNZU1xfSGVhZGVyTWVudVN1YjJNZW51SXRlbS5zaG9ydGN1dEtleSBwcm9wZXJ0eQoK5bGA6YOo5b+r5o236ZSuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc2hvcnRjdXRLZXk/OiBUU1lTX1Nob3J0Y3V0S2V5czsKYGBgCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1LjAKCiMjIyB0aXRsZQoKIyBJU1lTXF9IZWFkZXJNZW51U3ViMk1lbnVJdGVtLnRpdGxlIHByb3BlcnR5CgpNZW51IGl0ZW0gdGl0bGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0aXRsZTogc3RyaW5nOwpgYGAKCgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgcmVnaXN0ZXJmbgoKIyBJU1lTXF9IZWFkZXJNZW51U3ViMk1lbnVJdGVtLnJlZ2lzdGVyRm4gcHJvcGVydHkKClJlZ2lzdHJhdGlvbiBtZXRob2QgbmFtZSAodGhlIG1ldGhvZCBuZWVkcyB0byBiZSBleHBvcnRlZCBpbiB0aGUgZXh0ZW5zaW9uIGVudHJ5IGZpbGUpCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVnaXN0ZXJGbj86IHN0cmluZzsKYGBgCg==
+# ISYS\_HeaderMenuSub2MenuItem interface
+
+Top-level tertiary menu item
+
+## Signature
+
+```typescript
+interface ISYS_HeaderMenuSub2MenuItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[icon?](./ISYS_HeaderMenuSub2MenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Menu item icon
+
+</td></tr>
+<tr><td>
+
+[id](./ISYS_HeaderMenuSub2MenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Menu item ID, cannot be repeated
+
+</td></tr>
+<tr><td>
+
+[registerFn?](./ISYS_HeaderMenuSub2MenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Registration method name (the method needs to be exported in the extension entry file)
+
+</td></tr>
+<tr><td>
+
+[shortcutKey?](./ISYS_HeaderMenuSub2MenuItem.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md)
+
+</td><td>
+
+_(Optional)_ 局部快捷键
+
+</td></tr>
+<tr><td>
+
+[title](./ISYS_HeaderMenuSub2MenuItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Menu item title
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### icon
+
+# ISYS\_HeaderMenuSub2MenuItem.icon property
+
+Menu item icon
+
+## Signature
+
+```typescript
+icon?: string;
+```
+
+### id
+
+# ISYS\_HeaderMenuSub2MenuItem.id property
+
+Menu item ID, cannot be repeated
+
+## Signature
+
+```typescript
+id: string;
+```
+
+### shortcutkey
+
+# ISYS\_HeaderMenuSub2MenuItem.shortcutKey property
+
+局部快捷键
+
+## Signature
+
+```typescript
+shortcutKey?: TSYS_ShortcutKeys;
+```
+
+## Remarks
+
+ADD since EDA v5.0
+
+### title
+
+# ISYS\_HeaderMenuSub2MenuItem.title property
+
+Menu item title
+
+## Signature
+
+```typescript
+title: string;
+```
+
+
+---
+
+## Method Details
+
+### registerfn
+
+# ISYS\_HeaderMenuSub2MenuItem.registerFn property
+
+Registration method name (the method needs to be exported in the extension entry file)
+
+## Signature
+
+```typescript
+registerFn?: string;
+```

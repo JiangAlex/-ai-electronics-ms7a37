@@ -1,1 +1,23 @@
-IyBUU1lTXF9SaWdodENsaWNrTWVudUl0ZW1JY29uIHR5cGUKCuWPs+mUruiPnOWNlemhueWbvuaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFNZU19SaWdodENsaWNrTWVudUl0ZW1JY29uCgk9IHwgewoJCXR5cGU6ICdidWlsdGluJzsKCQluYW1lOiBzdHJpbmc7Cgl9Cgl8IHsKCQl0eXBlOiAnZGF0YVVybCc7CgkJZGF0YVVybDogc3RyaW5nOwoJfTsKYGBgCgojIyBSZW1hcmtzCgrmlK/mjIHkuKTnp43lm77moIfmnaXmupDvvJogLSBgYnVpbHRpbmA8IS0tIC0tPu+8mkVEQSDlhoXnva7lm77moIfvvIxgbmFtZWAg5aGr5Zu+5qCH5ZCN56ewIC0gYGRhdGFVcmxgPCEtLSAtLT7vvJrosIPnlKjmlrnoh6rooYzkvKDlhaXnmoTlm77moIfmlbDmja7vvIzlvaLlpoIgYGRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCx4eHhgIOaIliBgZGF0YTppbWFnZS9zdmcreG1sO3V0ZjgseHh4YAoK5Lik6ICF5Y+q6IO96YCJ5oup5YW25LiA77yM5ZCM5pe25Lyg5YWl5pe25LulIGBidWlsdGluYCDkuLrlh4Y=
+# TSYS\_RightClickMenuItemIcon type
+
+右键菜单项图标
+
+## Signature
+
+```typescript
+type TSYS_RightClickMenuItemIcon
+	= | {
+		type: 'builtin';
+		name: string;
+	}
+	| {
+		type: 'dataUrl';
+		dataUrl: string;
+	};
+```
+
+## Remarks
+
+支持两种图标来源： - `builtin`<!-- -->：EDA 内置图标，`name` 填图标名称 - `dataUrl`<!-- -->：调用方自行传入的图标数据，形如 `data:image/png;base64,xxx` 或 `data:image/svg+xml;utf8,xxx`
+
+两者只能选择其一，同时传入时以 `builtin` 为准

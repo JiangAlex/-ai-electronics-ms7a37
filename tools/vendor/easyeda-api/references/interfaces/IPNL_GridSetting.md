@@ -1,1 +1,142 @@
-IyBJUE5MXF9HcmlkU2V0dGluZyBpbnRlcmZhY2UKCuagheagvOiuvue9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0dyaWRTZXR0aW5nCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltzaXplXSguL0lQTkxfR3JpZFNldHRpbmcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuagheagvOmXtOi3ne+8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc25hcF0oLi9JUE5MX0dyaWRTZXR0aW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK57uY5Yi25pe25piv5ZCm5ZC46ZmE5Yiw5qCF5qC8Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JUE5MX0dyaWRTZXR0aW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFUE5MXF9HcmlkVHlwZV0oLi4vZW51bXMvRVBOTF9HcmlkVHlwZS5tZCkKCjwvdGQ+PHRkPgoK5qCF5qC857G75Z6LCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmlzaWJsZV0oLi9JUE5MX0dyaWRTZXR0aW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5qCF5qC85piv5ZCm5pi+56S6Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHNpemUKCiMgSVBOTFxfR3JpZFNldHRpbmcuc2l6ZSBwcm9wZXJ0eQoK5qCF5qC86Ze06Led77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaXplOiBudW1iZXI7CmBgYAoKIyMjIHNuYXAKCiMgSVBOTFxfR3JpZFNldHRpbmcuc25hcCBwcm9wZXJ0eQoK57uY5Yi25pe25piv5ZCm5ZC46ZmE5Yiw5qCF5qC8CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc25hcDogYm9vbGVhbjsKYGBgCgojIyMgdHlwZQoKIyBJUE5MXF9HcmlkU2V0dGluZy50eXBlIHByb3BlcnR5CgrmoIXmoLznsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFUE5MX0dyaWRUeXBlOwpgYGAKCiMjIyB2aXNpYmxlCgojIElQTkxcX0dyaWRTZXR0aW5nLnZpc2libGUgcHJvcGVydHkKCuagheagvOaYr+WQpuaYvuekugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZpc2libGU6IGJvb2xlYW47CmBgYAo=
+# IPNL\_GridSetting interface
+
+栅格设置
+
+## Signature
+
+```typescript
+interface IPNL_GridSetting
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[size](./IPNL_GridSetting.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+栅格间距（px）
+
+</td></tr>
+<tr><td>
+
+[snap](./IPNL_GridSetting.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+绘制时是否吸附到栅格
+
+</td></tr>
+<tr><td>
+
+[type](./IPNL_GridSetting.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_GridType](../enums/EPNL_GridType.md)
+
+</td><td>
+
+栅格类型
+
+</td></tr>
+<tr><td>
+
+[visible](./IPNL_GridSetting.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+栅格是否显示
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### size
+
+# IPNL\_GridSetting.size property
+
+栅格间距（px）
+
+## Signature
+
+```typescript
+size: number;
+```
+
+### snap
+
+# IPNL\_GridSetting.snap property
+
+绘制时是否吸附到栅格
+
+## Signature
+
+```typescript
+snap: boolean;
+```
+
+### type
+
+# IPNL\_GridSetting.type property
+
+栅格类型
+
+## Signature
+
+```typescript
+type: EPNL_GridType;
+```
+
+### visible
+
+# IPNL\_GridSetting.visible property
+
+栅格是否显示
+
+## Signature
+
+```typescript
+visible: boolean;
+```

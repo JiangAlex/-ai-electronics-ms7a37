@@ -1,1 +1,17 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJuZXRzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi572R57uc57uE77ya572R57uc5ZCN56ew5pWw57uE77yI5YC85Li6572R57uc5ZCN77yM5LiN5piv5Zu+5YWDIGlk77yJIiwKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgICB9CiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAibmV0cyIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLnrYnplb/nvZHnu5znu4TvvIgqKue6v+agvOW8jyoq77yJXG5cbuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirplK7lvI8gaWQqKiDigJTigJQg55uY5LiK5piv5pWw57uE5LiyIGBbXCJFUUxfTkVUX0dSUFwiLCDlkI3np7BdYO+8jFxu5Lik5q615ZCE5pyJ5ZCr5LmJ77yI5LiOIGBUTmV0Q2xhc3NXaXJlYCDlkIznkIbvvIzop4EgYFRLZXllZEVsZW1lbnRJZGDvvInvvJpcblxuLSAqKuesrCAxIOautSoqIGBcIkVRTF9ORVRfR1JQXCJgIOKAlOKAlCDlm7rlrprliY3nvIDvvIzmoIflh7rov5nmmK/lk6rkuIDnp43orrDlvZXvvJtcbi0gKirnrKwgMiDmrrUqKiDigJTigJQgKirnrYnplb/nvZHnu5znu4TnmoTlkI3lrZcqKu+8jOWNs+eUqOaIt+WcqOW3peeoi+mHjOe7mei/meS4gOe7hOe9kee7nOi1t+eahOWQjeWtl1xuICDvvIjlsZ7mgKfpnaLmnb/kuIrmmL7npLrjgIHlj6/ku6XmlLnnmoTpgqPkuKrmlofmnKzvvIwqKuS4jeaYr+S7u+S9lSBpZCoq77yJ44CCXG4gIOWugyoq5LiN5Zyo5pys57G75Z6L6YeMKirvvJrlhpnnm5jml7booqvnvJbnoIHov5sgaWTjgIHor7vnm5jml7blho3ku44gaWQg6L+Y5Y6f5oiQ6Kej56CB5ZCO5b2i5oCB55qEIGBuYW1lYOOAglxuICDmiYDku6UqKui9veiNt+mHjOeci+S4jeWIsOWQjeWtl++8jOS4jeimgeS7peS4uuaYr+a8j+WGmSoq44CCIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "nets": {
+      "description": "网络组：网络名称数组（值为网络名，不是图元 id）",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "nets"
+  ],
+  "description": "等长网络组（**线格式**）\n\n【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `[\"EQL_NET_GRP\", 名称]`，\n两段各有含义（与 `TNetClassWire` 同理，见 `TKeyedElementId`）：\n\n- **第 1 段** `\"EQL_NET_GRP\"` —— 固定前缀，标出这是哪一种记录；\n- **第 2 段** —— **等长网络组的名字**，即用户在工程里给这一组网络起的名字\n  （属性面板上显示、可以改的那个文本，**不是任何 id**）。\n  它**不在本类型里**：写盘时被编码进 id、读盘时再从 id 还原成解码后形态的 `name`。\n  所以**载荷里看不到名字，不要以为是漏写**。"
+}

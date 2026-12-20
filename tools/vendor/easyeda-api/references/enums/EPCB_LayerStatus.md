@@ -1,1 +1,65 @@
-IyBFUENCXF9MYXllclN0YXR1cyBlbnVtCgpMYXllciBzdGF0dXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfTGF5ZXJTdGF0dXMKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkhJRERFTgoKPC90ZD48dGQ+CgpgMmAKCjwvdGQ+PHRkPgoK5L2/55So5L2G5LiN5bGV56S6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpOT1RcX1VTRUQKCjwvdGQ+PHRkPgoKYDBgCgo8L3RkPjx0ZD4KCuS4jeS9v+eUqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU0hPVwoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK5L2/55So5bm25bGV56S6Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_LayerStatus enum
+
+Layer status
+
+## Signature
+
+```typescript
+enum EPCB_LayerStatus
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+HIDDEN
+
+</td><td>
+
+`2`
+
+</td><td>
+
+使用但不展示
+
+</td></tr>
+<tr><td>
+
+NOT\_USED
+
+</td><td>
+
+`0`
+
+</td><td>
+
+不使用
+
+</td></tr>
+<tr><td>
+
+SHOW
+
+</td><td>
+
+`1`
+
+</td><td>
+
+使用并展示
+
+</td></tr>
+</tbody></table>

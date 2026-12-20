@@ -1,1 +1,45 @@
-IyBUU2lsa09wdHMKCj4g6L+U5ZueIFtGT09UUFJJTlQg5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvRk9PVFBSSU5ULm1kKQoKIyMg5a6a5LmJCgrkuJ3ljbDphY3nva4KCuS4gOihjOS4gOadoe+8iGB0eXBlOiJTSUxLX09QVFMiYO+8ie+8jCoq5oyJ5bGCKirnu5nlh7rov5nlsYLkuJ3ljbDnmoTphY3oibLvvJpgZGVmYXVsdENvbG9yYCDkuJ3ljbDoibLkuI4KYGJhc2VDb2xvcmAg5bqV6Imy44CCCgrlroPnmoTnlKjpgJTmmK8qKuW9qeiJsuS4neWNsOW3peiJuioqIOKAlOKAlCDlupXoibLkuI7kuJ3ljbDoibLphY3lkIjvvIzlhrPlrpror6XlsYLkuJ3ljbDlnKjmiJDlk4HkuIrlkYjnjrDnmoTkuKToibLmlYjmnpzvvJsK5Y2V6Imy5Lid5Y2w55So5LiN5Yiw5a6D44CCCgrjgJDlpJblsYLmlbDmja5pZOaehOmAoOOAkWlkIOaYryoq5pWw57uE5LiyKiogYFsiU0lMS19PUFRTIiwg5bGC5Y+3XWDvvIzlsYLlj7fkuI4gW1RMYXllcldpcmVdKC4vbGF5ZXIubWQpIOeahCBgbGF5ZXJJZGAg5piv5ZCM5LiA5aWX5bGC57yW5Y+344CCCu+8iOaVsOe7hOS4suaYryoq6ZSu5byPIGlkKirvvIzop4EgW1RLZXllZEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnjgILvvIkKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBkZWZhdWx0Q29sb3IgfCBgc3RyaW5nYCB8IOKckyB8IHBhdHRlcm46IF4kXHxeI1swLTlBLUZhLWZdezZ9JCB8IOm7mOiupOminOiJsiB8CnwgYmFzZUNvbG9yIHwgYHN0cmluZ2AgfCDinJMgfCBwYXR0ZXJuOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfCDlupXoibIgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3Qtc2lsay1vcHRzLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGVmYXVsdENvbG9yYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYGJhc2VDb2xvcmA6IOW/hemcgOWtl+autSB8CnwgcGF0dGVybiB8IEVSUk9SIHwgYGRlZmF1bHRDb2xvcmA6IOWMuemFjeaooeW8jzogXiRcfF4jWzAtOUEtRmEtZl17Nn0kIHwKfCBwYXR0ZXJuIHwgRVJST1IgfCBgYmFzZUNvbG9yYDog5Yy56YWN5qih5byPOiBeJFx8XiNbMC05QS1GYS1mXXs2fSQgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3Qtc2lsay1vcHRzLm1kKQoK
+# TSilkOpts
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+丝印配置
+
+一行一条（`type:"SILK_OPTS"`），**按层**给出这层丝印的配色：`defaultColor` 丝印色与
+`baseColor` 底色。
+
+它的用途是**彩色丝印工艺** —— 底色与丝印色配合，决定该层丝印在成品上呈现的两色效果；
+单色丝印用不到它。
+
+【外层数据id构造】id 是**数组串** `["SILK_OPTS", 层号]`，层号与 [TLayerWire](./layer.md) 的 `layerId` 是同一套层编号。
+（数组串是**键式 id**，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)。）
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| defaultColor | `string` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 默认颜色 |
+| baseColor | `string` | ✓ | pattern: ^$\|^#[0-9A-Fa-f]{6}$ | 底色 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-silk-opts.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `defaultColor`: 必需字段 |
+| required | ERROR | `baseColor`: 必需字段 |
+| pattern | ERROR | `defaultColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+| pattern | ERROR | `baseColor`: 匹配模式: ^$\|^#[0-9A-Fa-f]{6}$ |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-silk-opts.md)
+

@@ -1,1 +1,151 @@
-IyBJUE5MXF9FbGxpcHNlQ3JlYXRlUGFyYW1ldGVycyBpbnRlcmZhY2UKCuakreWchuWbvuWFg+WIm+W7uuWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0VsbGlwc2VDcmVhdGVQYXJhbWV0ZXJzIGV4dGVuZHMgSVBOTF9QcmltaXRpdmVTdHlsZVBhcmFtZXRlcnMKYGBgCioqRXh0ZW5kczoqKiBbSVBOTFxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzXSguL0lQTkxfUHJpbWl0aXZlU3R5bGVQYXJhbWV0ZXJzLm1kKQoKIyMgUmVtYXJrcwoK5Z2Q5qCH5Li656yb5Y2h5bCU5Z2Q5qCH57O777yIWSDovbTlkJHkuIrkuLrmraPvvInvvIzljZXkvY3kuI7nlLvluIPkuIDoh7TvvIhweO+8iQoKYGNlbnRlclhgIC8gYGNlbnRlcllgIOS4uuakreWchuW/g+WdkOagh++8jGByYWRpdXNYYCAvIGByYWRpdXNZYCDkuLrplb/nn63ljYrlvoTvvIzkuI7lj4LogIPngrnml6DlhbPvvJvkuKTogIXnm7jnrYnljbPkuLrmraPlnIYKCmByb3RhdGlvbmAg57uV5qSt5ZyG5b+D6YCG5pe26ZKI5peL6L2s77yI5bqm77yJ77yM5peL6L2s5pe25qSt5ZyG5b+D5L+d5oyB5LiN5YqoCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NlbnRlclhdKC4vSVBOTF9FbGxpcHNlQ3JlYXRlUGFyYW1ldGVycy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5qSt5ZyG5b+DIFgg5Z2Q5qCHCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2VudGVyWV0oLi9JUE5MX0VsbGlwc2VDcmVhdGVQYXJhbWV0ZXJzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmpK3lnIblv4MgWSDlnZDmoIfvvIjnrJvljaHlsJTlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNYXSguL0lQTkxfRWxsaXBzZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClgg6L205Y2K5b6E77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXNZXSguL0lQTkxfRWxsaXBzZUNyZWF0ZVBhcmFtZXRlcnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClkg6L205Y2K5b6E77yIcHjvvInvvIzkuI4gcmFkaXVzWCDnm7jnrYnljbPkuLrmraPlnIYKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2VudGVyeAoKIyBJUE5MXF9FbGxpcHNlQ3JlYXRlUGFyYW1ldGVycy5jZW50ZXJYIHByb3BlcnR5CgrmpK3lnIblv4MgWCDlnZDmoIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjZW50ZXJYOiBudW1iZXI7CmBgYAoKIyMjIGNlbnRlcnkKCiMgSVBOTFxfRWxsaXBzZUNyZWF0ZVBhcmFtZXRlcnMuY2VudGVyWSBwcm9wZXJ0eQoK5qSt5ZyG5b+DIFkg5Z2Q5qCH77yI56yb5Y2h5bCU5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2VudGVyWTogbnVtYmVyOwpgYGAKCiMjIyByYWRpdXN4CgojIElQTkxcX0VsbGlwc2VDcmVhdGVQYXJhbWV0ZXJzLnJhZGl1c1ggcHJvcGVydHkKClgg6L205Y2K5b6E77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyYWRpdXNYOiBudW1iZXI7CmBgYAoKIyMjIHJhZGl1c3kKCiMgSVBOTFxfRWxsaXBzZUNyZWF0ZVBhcmFtZXRlcnMucmFkaXVzWSBwcm9wZXJ0eQoKWSDovbTljYrlvoTvvIhweO+8ie+8jOS4jiByYWRpdXNYIOebuOetieWNs+S4uuato+WchgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJhZGl1c1k6IG51bWJlcjsKYGBgCg==
+# IPNL\_EllipseCreateParameters interface
+
+椭圆图元创建参数
+
+## Signature
+
+```typescript
+interface IPNL_EllipseCreateParameters extends IPNL_PrimitiveStyleParameters
+```
+**Extends:** [IPNL\_PrimitiveStyleParameters](./IPNL_PrimitiveStyleParameters.md)
+
+## Remarks
+
+坐标为笛卡尔坐标系（Y 轴向上为正），单位与画布一致（px）
+
+`centerX` / `centerY` 为椭圆心坐标，`radiusX` / `radiusY` 为长短半径，与参考点无关；两者相等即为正圆
+
+`rotation` 绕椭圆心逆时针旋转（度），旋转时椭圆心保持不动
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[centerX](./IPNL_EllipseCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+椭圆心 X 坐标
+
+</td></tr>
+<tr><td>
+
+[centerY](./IPNL_EllipseCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+椭圆心 Y 坐标（笛卡尔向上为正）
+
+</td></tr>
+<tr><td>
+
+[radiusX](./IPNL_EllipseCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+X 轴半径（px）
+
+</td></tr>
+<tr><td>
+
+[radiusY](./IPNL_EllipseCreateParameters.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+Y 轴半径（px），与 radiusX 相等即为正圆
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### centerx
+
+# IPNL\_EllipseCreateParameters.centerX property
+
+椭圆心 X 坐标
+
+## Signature
+
+```typescript
+centerX: number;
+```
+
+### centery
+
+# IPNL\_EllipseCreateParameters.centerY property
+
+椭圆心 Y 坐标（笛卡尔向上为正）
+
+## Signature
+
+```typescript
+centerY: number;
+```
+
+### radiusx
+
+# IPNL\_EllipseCreateParameters.radiusX property
+
+X 轴半径（px）
+
+## Signature
+
+```typescript
+radiusX: number;
+```
+
+### radiusy
+
+# IPNL\_EllipseCreateParameters.radiusY property
+
+Y 轴半径（px），与 radiusX 相等即为正圆
+
+## Signature
+
+```typescript
+radiusY: number;
+```

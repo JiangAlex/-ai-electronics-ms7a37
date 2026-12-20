@@ -1,1 +1,88 @@
-IyBJU1lTXF9WaWV3cG9ydFNpemUgaW50ZXJmYWNlCgrop4blj6PlpKflsI8KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19WaWV3cG9ydFNpemUKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2hlaWdodF0oLi9JU1lTX1ZpZXdwb3J0U2l6ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK6KeG5Y+j6auY5bqm77yI5Y2V5L2N77ya5YOP57Sg77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGhdKC4vSVNZU19WaWV3cG9ydFNpemUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuinhuWPo+WuveW6pu+8iOWNleS9je+8muWDj+e0oO+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWlnaHQKCiMgSVNZU1xfVmlld3BvcnRTaXplLmhlaWdodCBwcm9wZXJ0eQoK6KeG5Y+j6auY5bqm77yI5Y2V5L2N77ya5YOP57Sg77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGVpZ2h0OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElTWVNcX1ZpZXdwb3J0U2l6ZS53aWR0aCBwcm9wZXJ0eQoK6KeG5Y+j5a695bqm77yI5Y2V5L2N77ya5YOP57Sg77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lkdGg6IG51bWJlcjsKYGBgCg==
+# ISYS\_ViewportSize interface
+
+视口大小
+
+## Signature
+
+```typescript
+interface ISYS_ViewportSize
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./ISYS_ViewportSize.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+视口高度（单位：像素）
+
+</td></tr>
+<tr><td>
+
+[width](./ISYS_ViewportSize.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+视口宽度（单位：像素）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# ISYS\_ViewportSize.height property
+
+视口高度（单位：像素）
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### width
+
+# ISYS\_ViewportSize.width property
+
+视口宽度（单位：像素）
+
+## Signature
+
+```typescript
+width: number;
+```

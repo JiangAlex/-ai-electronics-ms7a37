@@ -1,1 +1,256 @@
-IyBJUE5MXF9QcmltaXRpdmUgaW50ZXJmYWNlCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClBhbmVsIOWbvuWFgwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX1ByaW1pdGl2ZQpgYGAKCiMjIFJlbWFya3MKCmBnZXRTdGF0ZV9QcmltaXRpdmVJZGAg6L+U5Zue56iz5a6a5qCH6K+G77yI5a+55bqU5pWw5o2u5qih5Z6LIGBnSWRgPCEtLSAtLT7vvInvvIzpnZ7nvJbovpHlmajlsZXnpLrnvJblj7cgYGlkYDwhLS0gLS0+44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZV0oLi9JUE5MX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVBOTFxfUHJpbWl0aXZlXSguL0lQTkxfUHJpbWl0aXZlLm1kKSBcfCBQcm9taXNlJmx0O1tJUE5MXF9QcmltaXRpdmVdKC4vSVBOTF9QcmltaXRpdmUubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKioKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkb25lXSguL0lQTkxfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFtJUE5MXF9QcmltaXRpdmVdKC4vSVBOTF9QcmltaXRpdmUubWQpIFx8IFByb21pc2UmbHQ7W0lQTkxcX1ByaW1pdGl2ZV0oLi9JUE5MX1ByaW1pdGl2ZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9QcmltaXRpdmVJZF0oLi9JUE5MX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBzdHJpbmcKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9QcmltaXRpdmVUeXBlXSguL0lQTkxfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFtFUE5MXF9QcmltaXRpdmVUeXBlXSguLi9lbnVtcy9FUE5MX1ByaW1pdGl2ZVR5cGUubWQpCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKioKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0FzeW5jXSguL0lQTkxfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IGJvb2xlYW4KCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jlc2V0XSguL0lQTkxfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IFtJUE5MXF9QcmltaXRpdmVdKC4vSVBOTF9QcmltaXRpdmUubWQpIFx8IFByb21pc2UmbHQ7W0lQTkxcX1ByaW1pdGl2ZV0oLi9JUE5MX1ByaW1pdGl2ZS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvQXN5bmNdKC4vSVBOTF9QcmltaXRpdmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgW0lQTkxcX1ByaW1pdGl2ZV0oLi9JUE5MX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvU3luY10oLi9JUE5MX1ByaW1pdGl2ZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBbSVBOTFxfUHJpbWl0aXZlXSguL0lQTkxfUHJpbWl0aXZlLm1kKQoKPC90ZD48dGQ+CgoqKl8oQUxQSEEpXyoqCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNyZWF0ZQoKIyBJUE5MXF9QcmltaXRpdmUuY3JlYXRlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjcmVhdGU6ICgpID0+IElQTkxfUHJpbWl0aXZlIHwgUHJvbWlzZTxJUE5MX1ByaW1pdGl2ZT47CmBgYAoKIyMjIGRvbmUKCiMgSVBOTFxfUHJpbWl0aXZlLmRvbmUgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRvbmU6ICgpID0+IElQTkxfUHJpbWl0aXZlIHwgUHJvbWlzZTxJUE5MX1ByaW1pdGl2ZT47CmBgYAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZWlkCgojIElQTkxcX1ByaW1pdGl2ZS5nZXRTdGF0ZVxfUHJpbWl0aXZlSWQgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdldFN0YXRlX1ByaW1pdGl2ZUlkOiAoKSA9PiBzdHJpbmc7CmBgYAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZXR5cGUKCiMgSVBOTFxfUHJpbWl0aXZlLmdldFN0YXRlXF9QcmltaXRpdmVUeXBlIHByb3BlcnR5Cgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXRTdGF0ZV9QcmltaXRpdmVUeXBlOiAoKSA9PiBFUE5MX1ByaW1pdGl2ZVR5cGU7CmBgYAoKIyMjIGlzYXN5bmMKCiMgSVBOTFxfUHJpbWl0aXZlLmlzQXN5bmMgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzQXN5bmM6ICgpID0+IGJvb2xlYW47CmBgYAoKIyMjIHJlc2V0CgojIElQTkxcX1ByaW1pdGl2ZS5yZXNldCBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmVzZXQ6ICgpID0+IElQTkxfUHJpbWl0aXZlIHwgUHJvbWlzZTxJUE5MX1ByaW1pdGl2ZT47CmBgYAoKIyMjIHRvYXN5bmMKCiMgSVBOTFxfUHJpbWl0aXZlLnRvQXN5bmMgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRvQXN5bmM6ICgpID0+IElQTkxfUHJpbWl0aXZlOwpgYGAKCiMjIyB0b3N5bmMKCiMgSVBOTFxfUHJpbWl0aXZlLnRvU3luYyBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9TeW5jOiAoKSA9PiBJUE5MX1ByaW1pdGl2ZTsKYGBgCg==
+# IPNL\_Primitive interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Panel 图元
+
+## Signature
+
+```typescript
+interface IPNL_Primitive
+```
+
+## Remarks
+
+`getState_PrimitiveId` 返回稳定标识（对应数据模型 `gId`<!-- -->），非编辑器展示编号 `id`<!-- -->。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPNL\_Primitive](./IPNL_Primitive.md) \| Promise&lt;[IPNL\_Primitive](./IPNL_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[done](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPNL\_Primitive](./IPNL_Primitive.md) \| Promise&lt;[IPNL\_Primitive](./IPNL_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; string
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [EPNL\_PrimitiveType](../enums/EPNL_PrimitiveType.md)
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[isAsync](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; boolean
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[reset](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPNL\_Primitive](./IPNL_Primitive.md) \| Promise&lt;[IPNL\_Primitive](./IPNL_Primitive.md)<!-- -->&gt;
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[toAsync](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPNL\_Primitive](./IPNL_Primitive.md)
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+<tr><td>
+
+[toSync](./IPNL_Primitive.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; [IPNL\_Primitive](./IPNL_Primitive.md)
+
+</td><td>
+
+**_(ALPHA)_**
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### create
+
+# IPNL\_Primitive.create property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+create: () => IPNL_Primitive | Promise<IPNL_Primitive>;
+```
+
+### done
+
+# IPNL\_Primitive.done property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+done: () => IPNL_Primitive | Promise<IPNL_Primitive>;
+```
+
+### getstate_primitiveid
+
+# IPNL\_Primitive.getState\_PrimitiveId property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+getState_PrimitiveId: () => string;
+```
+
+### getstate_primitivetype
+
+# IPNL\_Primitive.getState\_PrimitiveType property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+getState_PrimitiveType: () => EPNL_PrimitiveType;
+```
+
+### isasync
+
+# IPNL\_Primitive.isAsync property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+isAsync: () => boolean;
+```
+
+### reset
+
+# IPNL\_Primitive.reset property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+reset: () => IPNL_Primitive | Promise<IPNL_Primitive>;
+```
+
+### toasync
+
+# IPNL\_Primitive.toAsync property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+toAsync: () => IPNL_Primitive;
+```
+
+### tosync
+
+# IPNL\_Primitive.toSync property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+## Signature
+
+```typescript
+toSync: () => IPNL_Primitive;
+```

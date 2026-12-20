@@ -1,1 +1,35 @@
-IiIiSW5zcGVjdCB3aGF0IHRoZSBndWFyZCB0ZXN0IGFjdHVhbGx5IHByb2R1Y2VkLiIiIgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzciKQpzdCA9IFJPT1QgLyAibG9ncy9xdWV1ZS9tczdhMzctZ3VhcmR0ZXN0LTEuc3RhdGUuanNvbiIKcHJpbnQoIj09PSBzdGF0ZSA9PT0iKQppZiBzdC5leGlzdHMoKToKICAgIGQgPSBqc29uLmxvYWRzKHN0LnJlYWRfdGV4dCgpKQogICAgcHJpbnQoInN0YXR1czoiLCBkLmdldCgic3RhdHVzIikpCiAgICBwcmludCgiZHJ5X3J1bjoiLCBkLmdldCgiZHJ5X3J1biIpKQogICAgZm9yIGIgaW4gZC5nZXQoImJhdG9ucyIsIFtdKToKICAgICAgICBwcmludChmIiAgYmF0b24ge2IuZ2V0KCdpZCcpOjI0fSBzdGF0dXM9e2IuZ2V0KCdzdGF0dXMnKToxNn0gcmM9e2IuZ2V0KCdyYycpfSBub3RlPXtiLmdldCgnbm90ZScpIXJ9IikKICAgICAgICBwcmludChmIiAgICAgICAgcHJvZHVjZWQ9e2IuZ2V0KCdwcm9kdWNlZCcpfSIpCiAgICBwcmludCgicmV2aWV3czoiKQogICAgZm9yIHIgaW4gZC5nZXQoInJldmlld3MiLCBbXSk6CiAgICAgICAgcHJpbnQoIiAgICIsIHtrOiByLmdldChrKSBmb3IgayBpbiAoIm4iLCAiYnkiLCAicmVzdWx0IiwgInJlcG9ydCIpfSkKICAgICAgICBmb3IgeCBpbiAoci5nZXQoInJlYXNvbnMiKSBvciBbXSlbOjNdOgogICAgICAgICAgICBwcmludCgiICAgICAgcmVhc29uOiIsIHN0cih4KVs6MTIwXSkKZWxzZToKICAgIHByaW50KCJubyBzdGF0ZSBmaWxlIikKCnByaW50KCJcbj09PSBwcm9kdWNlZCBmaWxlIGNvbnRlbnQgPT09IikKZiA9IFJPT1QgLyAicHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvbG9ncy92ZXJpZnkvZ3VhcmR0ZXN0L2Zha2VfcHJvZHVjZWQudHh0IgppZiBmLmV4aXN0cygpOgogICAgcHJpbnQoZiIgIHNpemU9e2Yuc3RhdCgpLnN0X3NpemV9IikKICAgIHByaW50KCIgIGJvZHk6IiwgcmVwcihmLnJlYWRfdGV4dCgpWzoyMDBdKSkKZWxzZToKICAgIHByaW50KCIgIG1pc3NpbmciKQoKcHJpbnQoIlxuPT09IFFBIHJlcG9ydCA9PT0iKQpmb3IgciBpbiAoUk9PVCAvICJsb2dzL3F1ZXVlIikuZ2xvYigibXM3YTM3LWd1YXJkdGVzdC0xX18qcWEqLmpzb24iKToKICAgIGJvZHkgPSByLnJlYWRfdGV4dCgpCiAgICBwcmludChmIiAge3IubmFtZX0gc2l6ZT17bGVuKGJvZHkpfSIpCiAgICBwcmludCgiICAgIiwgYm9keVs6NDAwXS5yZXBsYWNlKCJcbiIsICIgIikpCg==
+"""Inspect what the guard test actually produced."""
+import json
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+st = ROOT / "logs/queue/ms7a37-guardtest-1.state.json"
+print("=== state ===")
+if st.exists():
+    d = json.loads(st.read_text())
+    print("status:", d.get("status"))
+    print("dry_run:", d.get("dry_run"))
+    for b in d.get("batons", []):
+        print(f"  baton {b.get('id'):24} status={b.get('status'):16} rc={b.get('rc')} note={b.get('note')!r}")
+        print(f"        produced={b.get('produced')}")
+    print("reviews:")
+    for r in d.get("reviews", []):
+        print("   ", {k: r.get(k) for k in ("n", "by", "result", "report")})
+        for x in (r.get("reasons") or [])[:3]:
+            print("      reason:", str(x)[:120])
+else:
+    print("no state file")
+
+print("\n=== produced file content ===")
+f = ROOT / "projects/esp32s3-barcode-scanner/logs/verify/guardtest/fake_produced.txt"
+if f.exists():
+    print(f"  size={f.stat().st_size}")
+    print("  body:", repr(f.read_text()[:200]))
+else:
+    print("  missing")
+
+print("\n=== QA report ===")
+for r in (ROOT / "logs/queue").glob("ms7a37-guardtest-1__*qa*.json"):
+    body = r.read_text()
+    print(f"  {r.name} size={len(body)}")
+    print("   ", body[:400].replace("\n", " "))

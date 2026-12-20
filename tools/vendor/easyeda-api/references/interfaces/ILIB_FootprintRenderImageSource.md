@@ -1,1 +1,92 @@
-IyBJTElCXF9Gb290cHJpbnRSZW5kZXJJbWFnZVNvdXJjZSBpbnRlcmZhY2UKCuWwgeijhea4suafk+Wbvuadpea6kAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0Zvb3RwcmludFJlbmRlckltYWdlU291cmNlCmBgYAoKIyMgUmVtYXJrcwoK55So5LqO5oyH5a6a6KaB5a+85Ye65riy5p+T5Zu+55qE5bCB6KOFCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Zvb3RwcmludFV1aWRdKC4vSUxJQl9Gb290cHJpbnRSZW5kZXJJbWFnZVNvdXJjZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bCB6KOFIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JTElCX0Zvb3RwcmludFJlbmRlckltYWdlU291cmNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrlsIHoo4XmiYDlsZ7lupMgVVVJRO+8jOWPr+S7peS9v+eUqCBbTElCXF9MaWJyYXJpZXNMaXN0XSguLi9jbGFzc2VzL0xJQl9MaWJyYXJpZXNMaXN0Lm1kKSDlhoXnmoTmjqXlj6Pojrflj5YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZm9vdHByaW50dXVpZAoKIyBJTElCXF9Gb290cHJpbnRSZW5kZXJJbWFnZVNvdXJjZS5mb290cHJpbnRVdWlkIHByb3BlcnR5CgrlsIHoo4UgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludFV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSUxJQlxfRm9vdHByaW50UmVuZGVySW1hZ2VTb3VyY2UubGlicmFyeVV1aWQgcHJvcGVydHkKCuWwgeijheaJgOWxnuW6kyBVVUlE77yM5Y+v5Lul5L2/55SoIFtMSUJcX0xpYnJhcmllc0xpc3RdKC4uL2NsYXNzZXMvTElCX0xpYnJhcmllc0xpc3QubWQpIOWGheeahOaOpeWPo+iOt+WPlgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_FootprintRenderImageSource interface
+
+封装渲染图来源
+
+## Signature
+
+```typescript
+interface ILIB_FootprintRenderImageSource
+```
+
+## Remarks
+
+用于指定要导出渲染图的封装
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprintUuid](./ILIB_FootprintRenderImageSource.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装 UUID
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_FootprintRenderImageSource.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+封装所属库 UUID，可以使用 [LIB\_LibrariesList](../classes/LIB_LibrariesList.md) 内的接口获取
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprintuuid
+
+# ILIB\_FootprintRenderImageSource.footprintUuid property
+
+封装 UUID
+
+## Signature
+
+```typescript
+footprintUuid: string;
+```
+
+### libraryuuid
+
+# ILIB\_FootprintRenderImageSource.libraryUuid property
+
+封装所属库 UUID，可以使用 [LIB\_LibrariesList](../classes/LIB_LibrariesList.md) 内的接口获取
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```

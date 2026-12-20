@@ -1,1 +1,304 @@
-IyBJUENCXF9TdGFja3VwTGF5ZXIgaW50ZXJmYWNlCgrniannkIblj6DlsYLljZXlsYLmlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9TdGFja3VwTGF5ZXIKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2lzS2VlcElzbGFuZF0oLi9JUENCX1N0YWNrdXBMYXllci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpuS/neeVmeWtpOWymwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2tpbmRdKC4vSVBDQl9TdGFja3VwTGF5ZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ2NvcHBlcicgXHwgJ2RpZWxlY3RyaWMnIFx8ICdvdGhlcicKCjwvdGQ+PHRkPgoK5bGC57G75YirCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJJZF0oLi9JUENCX1N0YWNrdXBMYXllci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Zu+5bGCIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGF5ZXJOYW1lXSguL0lQQ0JfU3RhY2t1cExheWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlm77lsYLlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllclR5cGVdKC4vSVBDQl9TdGFja3VwTGF5ZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWxguexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xvc3NUYW5nZW50XSguL0lQQ0JfU3RhY2t1cExheWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrku4votKjmjZ/ogJfop5LmraPliIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYXRlcmlhbF0oLi9JUENCX1N0YWNrdXBMYXllci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5p2Q5paZCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGVybWl0dGl2aXR5XSguL0lQQ0JfU3RhY2t1cExheWVyLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrku4vnlLXluLjmlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0aGlja25lc3NdKC4vSVBDQl9TdGFja3VwTGF5ZXIubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWOmuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3pJbmRleF0oLi9JUENCX1N0YWNrdXBMYXllci5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Y+g5bGC6aG65bqP77yI5LuO6aG25bGC5Yiw5bqV5bGC6YCS5aKe77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGlza2VlcGlzbGFuZAoKIyBJUENCXF9TdGFja3VwTGF5ZXIuaXNLZWVwSXNsYW5kIHByb3BlcnR5CgrmmK/lkKbkv53nlZnlraTlspsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppc0tlZXBJc2xhbmQ6IGJvb2xlYW47CmBgYAoKIyMjIGtpbmQKCiMgSVBDQlxfU3RhY2t1cExheWVyLmtpbmQgcHJvcGVydHkKCuWxguexu+WIqwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmtpbmQ6ICdjb3BwZXInIHwgJ2RpZWxlY3RyaWMnIHwgJ290aGVyJzsKYGBgCgojIyMgbGF5ZXJpZAoKIyBJUENCXF9TdGFja3VwTGF5ZXIubGF5ZXJJZCBwcm9wZXJ0eQoK5Zu+5bGCIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXJJZDogbnVtYmVyOwpgYGAKCiMjIyBsYXllcm5hbWUKCiMgSVBDQlxfU3RhY2t1cExheWVyLmxheWVyTmFtZSBwcm9wZXJ0eQoK5Zu+5bGC5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXJOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIGxheWVydHlwZQoKIyBJUENCXF9TdGFja3VwTGF5ZXIubGF5ZXJUeXBlIHByb3BlcnR5Cgrlm77lsYLnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllclR5cGU6IHN0cmluZzsKYGBgCgojIyMgbG9zc3RhbmdlbnQKCiMgSVBDQlxfU3RhY2t1cExheWVyLmxvc3NUYW5nZW50IHByb3BlcnR5Cgrku4votKjmjZ/ogJfop5LmraPliIcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsb3NzVGFuZ2VudDogbnVtYmVyOwpgYGAKCiMjIyBtYXRlcmlhbAoKIyBJUENCXF9TdGFja3VwTGF5ZXIubWF0ZXJpYWwgcHJvcGVydHkKCuadkOaWmQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1hdGVyaWFsOiBzdHJpbmc7CmBgYAoKIyMjIHBlcm1pdHRpdml0eQoKIyBJUENCXF9TdGFja3VwTGF5ZXIucGVybWl0dGl2aXR5IHByb3BlcnR5Cgrku4vnlLXluLjmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwZXJtaXR0aXZpdHk6IG51bWJlcjsKYGBgCgojIyMgdGhpY2tuZXNzCgojIElQQ0JcX1N0YWNrdXBMYXllci50aGlja25lc3MgcHJvcGVydHkKCuWOmuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRoaWNrbmVzczogbnVtYmVyOwpgYGAKCiMjIyB6aW5kZXgKCiMgSVBDQlxfU3RhY2t1cExheWVyLnpJbmRleCBwcm9wZXJ0eQoK5Y+g5bGC6aG65bqP77yI5LuO6aG25bGC5Yiw5bqV5bGC6YCS5aKe77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKekluZGV4OiBudW1iZXI7CmBgYAo=
+# IPCB\_StackupLayer interface
+
+物理叠层单层数据
+
+## Signature
+
+```typescript
+interface IPCB_StackupLayer
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[isKeepIsland](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否保留孤岛
+
+</td></tr>
+<tr><td>
+
+[kind](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+'copper' \| 'dielectric' \| 'other'
+
+</td><td>
+
+层类别
+
+</td></tr>
+<tr><td>
+
+[layerId](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+图层 ID
+
+</td></tr>
+<tr><td>
+
+[layerName](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图层名称
+
+</td></tr>
+<tr><td>
+
+[layerType](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图层类型
+
+</td></tr>
+<tr><td>
+
+[lossTangent](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+介质损耗角正切
+
+</td></tr>
+<tr><td>
+
+[material](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+材料
+
+</td></tr>
+<tr><td>
+
+[permittivity](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+介电常数
+
+</td></tr>
+<tr><td>
+
+[thickness](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+厚度
+
+</td></tr>
+<tr><td>
+
+[zIndex](./IPCB_StackupLayer.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+叠层顺序（从顶层到底层递增）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### iskeepisland
+
+# IPCB\_StackupLayer.isKeepIsland property
+
+是否保留孤岛
+
+## Signature
+
+```typescript
+isKeepIsland: boolean;
+```
+
+### kind
+
+# IPCB\_StackupLayer.kind property
+
+层类别
+
+## Signature
+
+```typescript
+kind: 'copper' | 'dielectric' | 'other';
+```
+
+### layerid
+
+# IPCB\_StackupLayer.layerId property
+
+图层 ID
+
+## Signature
+
+```typescript
+layerId: number;
+```
+
+### layername
+
+# IPCB\_StackupLayer.layerName property
+
+图层名称
+
+## Signature
+
+```typescript
+layerName: string;
+```
+
+### layertype
+
+# IPCB\_StackupLayer.layerType property
+
+图层类型
+
+## Signature
+
+```typescript
+layerType: string;
+```
+
+### losstangent
+
+# IPCB\_StackupLayer.lossTangent property
+
+介质损耗角正切
+
+## Signature
+
+```typescript
+lossTangent: number;
+```
+
+### material
+
+# IPCB\_StackupLayer.material property
+
+材料
+
+## Signature
+
+```typescript
+material: string;
+```
+
+### permittivity
+
+# IPCB\_StackupLayer.permittivity property
+
+介电常数
+
+## Signature
+
+```typescript
+permittivity: number;
+```
+
+### thickness
+
+# IPCB\_StackupLayer.thickness property
+
+厚度
+
+## Signature
+
+```typescript
+thickness: number;
+```
+
+### zindex
+
+# IPCB\_StackupLayer.zIndex property
+
+叠层顺序（从顶层到底层递增）
+
+## Signature
+
+```typescript
+zIndex: number;
+```

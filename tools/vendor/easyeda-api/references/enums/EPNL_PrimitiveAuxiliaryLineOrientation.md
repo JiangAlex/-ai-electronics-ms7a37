@@ -1,1 +1,58 @@
-IyBFUE5MXF9QcmltaXRpdmVBdXhpbGlhcnlMaW5lT3JpZW50YXRpb24gZW51bQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrovoXliqnnur/mlrnlkJEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfUHJpbWl0aXZlQXV4aWxpYXJ5TGluZU9yaWVudGF0aW9uCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpIT1JJWk9OVEFMCgo8L3RkPjx0ZD4KCmAnaG9yaXpvbnRhbCdgCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5rC05bmz6L6F5Yqp57q/Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpWRVJUSUNBTAoKPC90ZD48dGQ+CgpgJ3ZlcnRpY2FsJ2AKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiDlnoLnm7TovoXliqnnur8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK6L6F5Yqp57q/5Y+q5pyJ5rC05bmz5LiO5Z6C55u05Lik56eN5pa55ZCR77yM5LiN5a2Y5Zyo5Lu75oSP6KeS5bqm77ya5Lia5Yqh5L6n55SxIGByb3RhdGlvbmAg5Y+N5o6o5pa55ZCR77yMYDAgLyAxODAgLyAzNjBgIOS4uuawtOW5s+OAgWA5MCAvIDI3MGAg5Li65Z6C55u077yM5YW25a6D6KeS5bqm5LiN5bGe5LqO5Lu75L2V6L6F5Yqp57q/77yI5LiN5Y+C5LiO5Z2Q5qCH5bGV56S65LiO5ZC46ZmE77yJ44CC5p6a5Li+5YC85LiO5Lia5YqhIGBBdXhpbGlhcnlMaW5lVHlwZWAg55qE5a2X56ym5Liy5Y+W5YC85LiA6Ie0
+# EPNL\_PrimitiveAuxiliaryLineOrientation enum
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+辅助线方向
+
+## Signature
+
+```typescript
+enum EPNL_PrimitiveAuxiliaryLineOrientation
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+HORIZONTAL
+
+</td><td>
+
+`'horizontal'`
+
+</td><td>
+
+**_(ALPHA)_** 水平辅助线
+
+</td></tr>
+<tr><td>
+
+VERTICAL
+
+</td><td>
+
+`'vertical'`
+
+</td><td>
+
+**_(ALPHA)_** 垂直辅助线
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+辅助线只有水平与垂直两种方向，不存在任意角度：业务侧由 `rotation` 反推方向，`0 / 180 / 360` 为水平、`90 / 270` 为垂直，其它角度不属于任何辅助线（不参与坐标展示与吸附）。枚举值与业务 `AuxiliaryLineType` 的字符串取值一致

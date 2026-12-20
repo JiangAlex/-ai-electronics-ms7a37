@@ -1,1 +1,44 @@
-IyBMb2NhbC1vbmx5IGRhdGEKYmFja3Vwcy8qCiFiYWNrdXBzLy5naXRrZWVwCmxvZ3MvKgohbG9ncy8uZ2l0a2VlcAoKIyBMYXJnZSBDQUQgLyBtZXNoIC8gbWFudWZhY3R1cmluZyBiaW5hcmllcyAodXNlIEdpdCBMRlMgb3Igb2JqZWN0IHN0b3JhZ2UgbGF0ZXIpCiouc3RlcAoqLnN0cAoqLlNURVAKKi5zdGwKKi5TVEwKKi4zbWYKKi5GQ1N0ZAoqLkZDU3RkMQoqLmJsZW5kCiouemlwCiouZ2JyCiouZHJsCgojIFNlY3JldHMKLmVudgoqLmtleQoqLnBlbQoKIyBFZGl0b3IgLyBPUwoqLnN3cAouRFNfU3RvcmUKX19weWNhY2hlX18vCmhvc3Rfb3ZlcnJpZGVzLmpzb24KdG9vbHMvZWFzeWVkYS1mb3JtYXQvbm9kZV9tb2R1bGVzLwojIGZpcm13YXJlIHJlcG8gY29waWVkIGludG8gdGhlIHByb2plY3QgKG93biBnaXQgcmVwbywgUmVkbWluZSAjMTU3KQpwcm9qZWN0cy8qLzA1X2Zpcm13YXJlL3JlcG8vCgojIEFkZGl0aW9uYWwgc2VjcmV0IHBhdHRlcm5zIChhZGRlZCAyMDI2LTEyLTIwIGJlZm9yZSB0aGUgZmlyc3QgcHVzaCkKLmVudi4qCiEuZW52LmV4YW1wbGUKKi5wMTIKKi5wZngKKi5jcnQKKi5rZXlzdG9yZQoqY3JlZGVudGlhbCouanNvbgoqc2VjcmV0Ki5qc29uCip0b2tlbiouanNvbgo=
+# Local-only data
+backups/*
+!backups/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Large CAD / mesh / manufacturing binaries (use Git LFS or object storage later)
+*.step
+*.stp
+*.STEP
+*.stl
+*.STL
+*.3mf
+*.FCStd
+*.FCStd1
+*.blend
+*.zip
+*.gbr
+*.drl
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Editor / OS
+*.swp
+.DS_Store
+__pycache__/
+host_overrides.json
+tools/easyeda-format/node_modules/
+# firmware repo copied into the project (own git repo, Redmine #157)
+projects/*/05_firmware/repo/
+
+# Additional secret patterns (added 2026-12-20 before the first push)
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.crt
+*.keystore
+*credential*.json
+*secret*.json
+*token*.json

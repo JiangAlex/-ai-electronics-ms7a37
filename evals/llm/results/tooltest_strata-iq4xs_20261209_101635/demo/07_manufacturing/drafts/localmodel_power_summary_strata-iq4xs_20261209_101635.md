@@ -1,1 +1,16 @@
-IyBMb2NhbCBNb2RlbCDmuKzoqabmkZjopoEg4oCUIGxvY2FsbW9kZWxfcG93ZXJfc3VtbWFyee+8iHN0cmF0YS1pcTR4c++8iQoK5pel5pyf77yaMjAyNi0xMi0wOQrku7vli5nvvJrlvp4gZXZhbCDntZDmnpzmqpTmkZjlj5bogIHpl4blt7Lnorroqo3msbrnrZbvvIjliqDnhrHlmajvvI/ntZDpnLLvvInoiIcgU0hUNDAg5L6b6Zu75Y+D5pW4CueLgOaFi++8mkFJIOaRmOimge+8jOWDheS+m+WPg+iAg++8jOS4jeani+aIkOS7u+S9lemXnOWNoeaJueWHhgoKfCAjIHwg6aCF55uuIHwg5YWn5a65IHwg5Ye66JmV5qqU5ZCNIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAxIHwg6ICB6ZeG5bey56K66KqN5rG6562WIOKAlCDntZDpnLIgfCAqKkQtMDQxKirvvIgyMDI2LTEyLTAzIOW3sueiuuiqje+8ie+8mueUouWTgeS9v+eUqOeSsOWig+S4jeacg+e1kOmcsu+8iOS4gOiIrOWupOWFp++8ie+8m+S4jemcgOe1kOmcsumYsuitt++8jOWKoOeGseWZqOS4jeaYr+W/heimgeWKn+iDvSB8IERFQ0lTSU9OUy5tZCB8CnwgMiB8IOiAgemXhuW3sueiuuiqjeaxuuetliDigJQg5Yqg54ax5ZmoIHwgKipELTA0Mioq77yIMjAyNi0xMi0wMyDlt7Lnorroqo3vvInvvJrlm57opoYgRC0wMzUg6YG4IChjKSDmlL7mo4TliqDnhrHlmajlip/og73vvJvpn4zpq5TkuI3llZ/nlKggU0hUNDAg5Yqg54ax5Zmo77yMVVNCIOWPlumbu+mgkOeul+e2reaMgSA8MTAwIG1BIHwgREVDSVNJT05TLm1kIHwKfCAzIHwgU0hUNDAg5L6b6Zu76Zu75aOT56+E5ZyNIHwgKioxLjA4IFYg4oCmIDMuNiBWKirvvIh0eXAgMy4zIFbvvJvnoazmgKfnpoHmraLmjqUgNSBW77yM5YOF55SxIDMuMyBWIOi7jOS+m+mbu++8jOimiyBELTAyOO+8iSB8IHNlbnNvcl9jb21wYXJpc29uX3YwLjNfMjAyNjEyMDMubWTvvIjCpzHvvIzmupDoh6ogVjcuMyBUYWJsZSA077yJIHwKfCA0IHwgU0hUNDAg5bmz5Z2H6Zu75rWB77yIMSBIeuOAgWxvdyByZXBlYXRhYmlsaXR544CBaGVhdGVyIG9mZu+8iSB8ICoqMC40IMK1QSoq77yIYXZn77yb6YeP5ris5LitIHR5cCAzMjAgLyBtYXggNTAwIMK1Qe+8iSB8IHNlbnNvcl9jb21wYXJpc29uX3YwLjNfMjAyNjEyMDMubWTvvIjCpzEg6IiHIMKnNO+8jOa6kOiHqiBWNy4zIFRhYmxlIDTvvIkgfAoK5YKZ6Ki777yaCi0g5YWp5qKd5rG6562W5ZyoIERFQ0lTSU9OUy5tZOOAjOiAgemXhueiuuiqjeOAjeashOWdh+eCuuOAjOW3sueiuuiqjSAyMDI2LTEyLTAz44CN44CCCi0g6Zu75rCj5Y+D5pW45L6G5rqQ54K6IFNlbnNpcmlvbiDljp/lu6AgRGF0YXNoZWV0IFY3LjPvvIhIVF9EU19EYXRhc2hlZXRfU0hUNHhfVjcuMy5wZGbvvInvvIzlt7LnlLEgc2Vuc29yX2NvbXBhcmlzb24gdjAuMyDojYnnqL/mqJnngrrlt7LpqZforYnvvIhUaWVyIELvvInjgII=
+# Local Model 測試摘要 — localmodel_power_summary（strata-iq4xs）
+
+日期：2026-12-09
+任務：從 eval 結果檔摘取老闆已確認決策（加熱器／結露）與 SHT40 供電參數
+狀態：AI 摘要，僅供參考，不構成任何關卡批准
+
+| # | 項目 | 內容 | 出處檔名 |
+|---|---|---|---|
+| 1 | 老闆已確認決策 — 結露 | **D-041**（2026-12-03 已確認）：產品使用環境不會結露（一般室內）；不需結露防護，加熱器不是必要功能 | DECISIONS.md |
+| 2 | 老闆已確認決策 — 加熱器 | **D-042**（2026-12-03 已確認）：回覆 D-035 選 (c) 放棄加熱器功能；韌體不啟用 SHT40 加熱器，USB 取電預算維持 <100 mA | DECISIONS.md |
+| 3 | SHT40 供電電壓範圍 | **1.08 V … 3.6 V**（typ 3.3 V；硬性禁止接 5 V，僅由 3.3 V 軌供電，見 D-028） | sensor_comparison_v0.3_20261203.md（§1，源自 V7.3 Table 4） |
+| 4 | SHT40 平均電流（1 Hz、low repeatability、heater off） | **0.4 µA**（avg；量測中 typ 320 / max 500 µA） | sensor_comparison_v0.3_20261203.md（§1 與 §4，源自 V7.3 Table 4） |
+
+備註：
+- 兩條決策在 DECISIONS.md「老闆確認」欄均為「已確認 2026-12-03」。
+- 電氣參數來源為 Sensirion 原廠 Datasheet V7.3（HT_DS_Datasheet_SHT4x_V7.3.pdf），已由 sensor_comparison v0.3 草稿標為已驗證（Tier B）。

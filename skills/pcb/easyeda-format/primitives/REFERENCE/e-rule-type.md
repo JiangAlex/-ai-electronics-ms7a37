@@ -1,1 +1,56 @@
-IyBFUnVsZVR5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrorr7orqHop4TliJnnsbvlnosKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFNBRkVgIHwgc3RyaW5nIHwg6Ze06LedIC0g5a6J5YWo6Ze06LedIHwKfCBgT1RIRVJgIHwgc3RyaW5nIHwg6Ze06LedIC0g5YW25LuW6Ze06LedIHwKfCBgQ1JFRVBBR0VgIHwgc3RyaW5nIHwg6Ze06LedIC0g54is55S16Ze06LedIHwKfCBgVFJBQ0tgIHwgc3RyaW5nIHwg54mp55CGIC0g5a+857q/IHwKfCBgQkxJTkRgIHwgc3RyaW5nIHwg54mp55CGIC0g55uy5Z+L5a2UIHwKfCBgUkFESVVTYCB8IHN0cmluZyB8IOeJqeeQhiAtIOWtlOW+hCB8CnwgYERJRkZFUl9FTlRBSUxgIHwgc3RyaW5nIHwg54mp55CGIC0g5beu5YiG5a+5IHwKfCBgTkVUX0xFTkdUSGAgfCBzdHJpbmcgfCDniannkIYgLSDnvZHnu5zplb/luqbojIPlm7QgfAp8IGBORVRfTEVOR1RIX1RPTEVSQU5DRWAgfCBzdHJpbmcgfCDniannkIYgLSDnvZHnu5zplb/luqblhazlt64gfAp8IGBIRUlHSFRgIHwgc3RyaW5nIHwg54mp55CGIC0g6auY5bqmIHwKfCBgUExBTkVgIHwgc3RyaW5nIHwg5bmz6Z2iIC0g5YaF55S15bGCIHwKfCBgQ09QUEVSYCB8IHN0cmluZyB8IOW5s+mdoiAtIOmTuumTnCB8CnwgYFBBU1RFYCB8IHN0cmluZyB8IOaJqeWxlSAtIOWKqeeEiiB8CnwgYFNPTERFUmAgfCBzdHJpbmcgfCDmianlsZUgLSDpmLvnhIogfAp8IGBBVVRPX1JPVVRFUmAgfCBzdHJpbmcgfCDluIPnur8gLSDoh6rliqjluIPnur8gfAp8IGBERk1fQUNVVEVfQU5HTEVgIHwgc3RyaW5nIHwg5Yi26YCgLee6v+i3r+WIhuaekCAtIOmUkOinkuaLkOe6vyB8CnwgYERGTV9IT0xFX0ZBTExTX09OX1BBRGAgfCBzdHJpbmcgfCDliLbpgKAt57q/6Lev5YiG5p6QIC0g5a2U6JC95Zyo54SK55uY5LiKIHwKfCBgREZNX0JBUkVfVFJBQ0tfRU5EU2AgfCBzdHJpbmcgfCDliLbpgKAt57q/6Lev5YiG5p6QIC0g6KO457q/5aS0IHwKfCBgREZNX1BBRF9SSU5HX0RFRkVDVGAgfCBzdHJpbmcgfCDliLbpgKAt57q/6Lev5YiG5p6QIC0g54SK55uY5a2U546vIHwKfCBgREZNX1RSQUNLX05FQ0tET1dOYCB8IHN0cmluZyB8IOWItumAoC3nur/ot6/liIbmnpAgLSDlr7znur/poojpg6jmlLbnvKkgfAp8IGBERk1fU0hPUlRfQ0lSQ1VJVF9ERVRFQ1RgIHwgc3RyaW5nIHwg5Yi26YCgLee6v+i3r+WIhuaekCAtIOefrei3r+aPkOekuiB8CnwgYERGTV9NSU5fQ09QUEVSX1dJRFRIYCB8IHN0cmluZyB8IOWItumAoC3nur/ot6/liIbmnpAgLSDmnIDlsI/pk5znrpTlrr3luqYgfAp8IGBERk1fRElTQ09OTkVDVEVEX1ZJQVNgIHwgc3RyaW5nIHwg5Yi26YCgLemSu+WtlOWIhuaekCAtIOaXoOi/nuaOpei/h+WtlCB8CnwgYERGTV9NSU5fSE9MRV9TSVpFYCB8IHN0cmluZyB8IOWItumAoC3pkrvlrZTliIbmnpAgLSDlrZTlsLrlr7ggfAp8IGBERk1fTlBUSF8yX0NPUFBFUmAgfCBzdHJpbmcgfCDliLbpgKAt6ZK75a2U5YiG5p6QIC0gTlBUSOWtlOWIsOmTnOeulCB8CnwgYERGTV9TT0xERVJfTUFTS19CUklER0VgIHwgc3RyaW5nIHwg5Yi26YCgLemYu+eEiuWIhuaekCAtIOmYu+eEiuahpSB8CnwgYERGTV9TTUFTS19PUEVOSU5HX0NPUFBFUmAgfCBzdHJpbmcgfCDliLbpgKAt6Zi754SK5YiG5p6QIC0g5byA56qX6Zyy57q/IHwKfCBgREZNX1BBRF9ORUdBVElWRV9PUEVOSU5HYCB8IHN0cmluZyB8IOWItumAoC3pmLvnhIrliIbmnpAgLSDnhIrnm5jotJ/lvIDnqpcgfAp8IGBERk1fU0lMS1NDUkVFTl8yX0hPTEVgIHwgc3RyaW5nIHwg5Yi26YCgLeS4neWNsOWIhuaekCAtIOS4neWNsOi3neWtlCB8CnwgYERGTV9TSUxLU0NSRUVOXzJfUEFEYCB8IHN0cmluZyB8IOWItumAoC3kuJ3ljbDliIbmnpAgLSDkuJ3ljbDot53nhIrnm5ggfAp8IGBERk1fU0lMS1NDUkVFTl9MSU5FX1dJRFRIYCB8IHN0cmluZyB8IOWItumAoC3kuJ3ljbDliIbmnpAgLSDkuJ3ljbDnur/mnaHlrr3luqYgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcnVsZS10eXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1ydWxlLXR5cGUubWQpCgo=
+# ERuleType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+设计规则类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `SAFE` | string | 间距 - 安全间距 |
+| `OTHER` | string | 间距 - 其他间距 |
+| `CREEPAGE` | string | 间距 - 爬电间距 |
+| `TRACK` | string | 物理 - 导线 |
+| `BLIND` | string | 物理 - 盲埋孔 |
+| `RADIUS` | string | 物理 - 孔径 |
+| `DIFFER_ENTAIL` | string | 物理 - 差分对 |
+| `NET_LENGTH` | string | 物理 - 网络长度范围 |
+| `NET_LENGTH_TOLERANCE` | string | 物理 - 网络长度公差 |
+| `HEIGHT` | string | 物理 - 高度 |
+| `PLANE` | string | 平面 - 内电层 |
+| `COPPER` | string | 平面 - 铺铜 |
+| `PASTE` | string | 扩展 - 助焊 |
+| `SOLDER` | string | 扩展 - 阻焊 |
+| `AUTO_ROUTER` | string | 布线 - 自动布线 |
+| `DFM_ACUTE_ANGLE` | string | 制造-线路分析 - 锐角拐线 |
+| `DFM_HOLE_FALLS_ON_PAD` | string | 制造-线路分析 - 孔落在焊盘上 |
+| `DFM_BARE_TRACK_ENDS` | string | 制造-线路分析 - 裸线头 |
+| `DFM_PAD_RING_DEFECT` | string | 制造-线路分析 - 焊盘孔环 |
+| `DFM_TRACK_NECKDOWN` | string | 制造-线路分析 - 导线颈部收缩 |
+| `DFM_SHORT_CIRCUIT_DETECT` | string | 制造-线路分析 - 短路提示 |
+| `DFM_MIN_COPPER_WIDTH` | string | 制造-线路分析 - 最小铜箔宽度 |
+| `DFM_DISCONNECTED_VIAS` | string | 制造-钻孔分析 - 无连接过孔 |
+| `DFM_MIN_HOLE_SIZE` | string | 制造-钻孔分析 - 孔尺寸 |
+| `DFM_NPTH_2_COPPER` | string | 制造-钻孔分析 - NPTH孔到铜箔 |
+| `DFM_SOLDER_MASK_BRIDGE` | string | 制造-阻焊分析 - 阻焊桥 |
+| `DFM_SMASK_OPENING_COPPER` | string | 制造-阻焊分析 - 开窗露线 |
+| `DFM_PAD_NEGATIVE_OPENING` | string | 制造-阻焊分析 - 焊盘负开窗 |
+| `DFM_SILKSCREEN_2_HOLE` | string | 制造-丝印分析 - 丝印距孔 |
+| `DFM_SILKSCREEN_2_PAD` | string | 制造-丝印分析 - 丝印距焊盘 |
+| `DFM_SILKSCREEN_LINE_WIDTH` | string | 制造-丝印分析 - 丝印线条宽度 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-rule-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-rule-type.md)
+

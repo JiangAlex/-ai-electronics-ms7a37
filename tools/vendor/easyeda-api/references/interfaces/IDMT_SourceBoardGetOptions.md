@@ -1,1 +1,88 @@
-IyBJRE1UXF9Tb3VyY2VCb2FyZEdldE9wdGlvbnMgaW50ZXJmYWNlCgrmnb/lrZDmn6Xor6LpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSURNVF9Tb3VyY2VCb2FyZEdldE9wdGlvbnMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvYXJkTmFtZV0oLi9JRE1UX1NvdXJjZUJvYXJkR2V0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5p2/5a2Q5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdElkXSguL0lETVRfU291cmNlQm9hcmRHZXRPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt6XnqIsgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBib2FyZG5hbWUKCiMgSURNVFxfU291cmNlQm9hcmRHZXRPcHRpb25zLmJvYXJkTmFtZSBwcm9wZXJ0eQoK5p2/5a2Q5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9hcmROYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJRE1UXF9Tb3VyY2VCb2FyZEdldE9wdGlvbnMucHJvamVjdElkIHByb3BlcnR5Cgrlt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RJZDogc3RyaW5nOwpgYGAK
+# IDMT\_SourceBoardGetOptions interface
+
+板子查询选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceBoardGetOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName](./IDMT_SourceBoardGetOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+板子名称
+
+</td></tr>
+<tr><td>
+
+[projectId](./IDMT_SourceBoardGetOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# IDMT\_SourceBoardGetOptions.boardName property
+
+板子名称
+
+## Signature
+
+```typescript
+boardName: string;
+```
+
+### projectid
+
+# IDMT\_SourceBoardGetOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```

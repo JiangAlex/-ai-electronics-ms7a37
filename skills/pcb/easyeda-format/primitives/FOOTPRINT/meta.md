@@ -1,1 +1,43 @@
-IyBUTUZvb3RwcmludAoKPiDov5Tlm54gW0ZPT1RQUklOVCDlm77lhYPntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9GT09UUFJJTlQubWQpCgojIyDlrprkuYkKCuWwgeijhSBNRVRBIOexu+WeiwoK5bCB6KOF5paH5qGj77yIYEZPT1RQUklOVGDvvInnmoQgTUVUQSDooYzvvIzkuIDooYzkuIDmnaHvvIhgdHlwZToiTUVUQSJg77yJ77ya5bCB6KOF5bqT5p2h55uu55qE5YWD5pWw5o2uCu+8iOWQjeensOOAgeW6k+aPj+i/sOOAgeWIhuexu+agh+etvuOAgeadpea6kO+8ieOAguS4juespuWPt+S4jeWQjO+8jOWwgeijhSoq5LiN5bimIGBkb2NUeXBlYCoq44CCCgrlsIHoo4XmlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIFtUU2luZ2xldG9uRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1zaW5nbGV0b24tZWxlbWVudC1pZC5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCB0aXRsZSB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOWQjeensCB8CnwgZGVzY3JpcHRpb24gfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDlupPmj4/ov7AgfAp8IHRhZ3MgfCBgc3RyaW5nW11gIHwg4pyTIHwgLSB8IOiHquWumuS5ieWIhuexuyB8Cnwgc291cmNlIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5p2l5rqQ77yaYDzmnaXmupDmnaHnm64gdXVpZD5cfDzmnaXmupDlt6XnqIsgdXVpZD5gIOS4pOauteW8j++8iOW3peeoi+W6k+eLrOacie+8iSDnrKwgMiDmrrXmmK8qKuadpea6kOW3peeoi+eahCB1dWlkKirvvIjkuI3mmK/lupPlhoXot6/lvoTvvInvvIwqKuW3peeoi+WGheiHquW7uuadoeebruS4uuepuuS4sioq44CCIOivu+WPluerr+aLv+Wug+WOu+WTquafpe+8muaMiSBgXHxgIOWIh+W8gOaIkCBgW+adoeebriB1dWlkLCDlupPmoIfor4ZdYO+8jOWGjeeUqOesrCAyIOauteW9kyAqKmBwYXRoYO+8iOW6k+agh+ivhu+8iSoqIOWOu+mCo+S4quW6k+mHjOaMieesrCAxIOauteWPluadoeebruOAgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdG0tZm9vdHByaW50Lmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGl0bGVgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgZGVzY3JpcHRpb25gOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgdGFnc2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBzb3VyY2VgOiDlv4XpnIDlrZfmrrUgfAoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvRk9PVFBSSU5UL3RtLWZvb3RwcmludC5tZCkKCg==
+# TMFootprint
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+封装 META 类型
+
+封装文档（`FOOTPRINT`）的 META 行，一行一条（`type:"META"`）：封装库条目的元数据
+（名称、库描述、分类标签、来源）。与符号不同，封装**不带 `docType`**。
+
+封装文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| title | `string` | ✓ | - | 名称 |
+| description | `string` | ✓ | - | 库描述 |
+| tags | `string[]` | ✓ | - | 自定义分类 |
+| source | `string` | ✓ | - | 来源：`<来源条目 uuid>\|<来源工程 uuid>` 两段式（工程库独有） 第 2 段是**来源工程的 uuid**（不是库内路径），**工程内自建条目为空串**。 读取端拿它去哪查：按 `\|` 切开成 `[条目 uuid, 库标识]`，再用第 2 段当 **`path`（库标识）** 去那个库里按第 1 段取条目。 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/tm-footprint.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `title`: 必需字段 |
+| required | ERROR | `description`: 必需字段 |
+| required | ERROR | `tags`: 必需字段 |
+| required | ERROR | `source`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/tm-footprint.md)
+

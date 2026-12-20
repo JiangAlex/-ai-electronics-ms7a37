@@ -1,1 +1,72 @@
-IyBUUGNiWE5ldHMKCj4g6L+U5ZueIFtQQ0Ig5Zu+5YWD57Si5byVXSguLi8uLi9kb2N1bWVudHMvUENCLm1kKQoKIyMg5a6a5LmJCgrnu4TlhoXnmoQgeE5ldAoKeE5ldO+8iOaXp+WQjSB4U2lnbmFsc++8ieaYr+S4uioq6YC76L6R562J6ZW/KirmnI3liqHnmoTmpoLlv7XvvJrmiorooqvkuLLmjqXlhYPku7bvvIjnlLXpmLsgLyDnlLXlrrnnrYnvvIkK5YiG5Ymy5byA55qE6Iul5bmy5q61572R57uc5b2T5oiQKirkuIDmnaHpgLvovpHpgJrot68qKuadpeeci+W+he+8jOS7juiAjOiDveWvueWug+aVtOS9k+WBmumVv+W6pue6puadn+OAggoK5pys57G75Z6L5o+P6L+wKirkuIDmnaEqKiB4TmV077yM5LiA6KGM5LiA5p2h77yIYHR5cGU6IlhfTkVUImDvvInvvJrlroPnmoTov57pgJrot6/lvoTvvIhgeE5ldGDvvIwK5ZCr6LW354K544CB57uI54K55LiO6YCU57uP55qE5YWo6YOo6IqC54K577yJ44CB6ZW/5bqm6KeE5YiZIGBuZXRMZW5ndGhQaHlzaWNgIC8K5YWs5beu6KeE5YiZIGBuZXRMZW5ndGhUb2xlcmFuY2VQaHlzaWNzYO+8jOS7peWPiuebruagh+e9kee7nCBgdGFyZ2V0TmV0YOOAggoK4pqg77iPIOWugyoq5LiN6IO96ISx56a757uE5a2Y5ZyoKirvvJpgeE5ldHNHcm91cGAg5b+F6aG75oyH5ZCR5LiA5Liq5bey5a2Y5Zyo55qEIHhOZXQg57uECu+8iOingSBbVFBjYlhOZXRzR3JvdXBdKC4veF9uZXRfZ3JvdXAubWQp77yJ77yM5aKe5Yig6KaB5oiQ57uE5pON5L2c44CCCgppZCDnlLHnvJbovpHlmajnlJ/miJDvvIjpmo/mnLogMTYg5L2N5Y2B5YWt6L+b5Yi277yJ77yM5b2i5oCB6KeBIFtURWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1lbGVtZW50LWlkLm1kKe+8mwrmnKznsbvlnovnmoQgYHhOZXRzR3JvdXBgIOaJgOW8leeUqOeahCBgWF9ORVRfR1JPVVBgIOWImeaYryoq6ZSu5byPIGlkKioK77yI55uY5LiK5piv5pWw57uE5LiyIGBbIlhfTkVUX0dST1VQIiwg57uE5ZCNXWDvvIzop4EgW1RLZXllZEVsZW1lbnRJZF0oLi4vUkVGRVJFTkNFL3Qta2V5ZWQtZWxlbWVudC1pZC5tZCnvvInjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCB4TmV0c0dyb3VwIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5omA5bGeIHhOZXQg57uE55qE57uE5ZCN77ya5b+F6aG75oyH5ZCR5LiA5Liq5bey5a2Y5Zyo55qEIFhfTkVUX0dST1VQIOOAkOiBlOWKqOWinuWIoMK35b+F6aG75oiQ57uE5pON5L2c44CRWF9ORVQg5LiN6IO96ISx56a757uE5a2Y5Zyo4oCU4oCUICoq5paw5aKeIFhfTkVUIOaXtuW/hemhu+ehruS/neWFtuaJgOWxnueahCBYX05FVF9HUk9VUCDlt7Llhpnlh7rvvJsg5Yig6ZmkIFhfTkVUX0dST1VQIOaXtuW/hemhu+aKiue7hOWGheaJgOaciSBYX05FVCDkuIDlubbliKDpmaQqKu+8iOingSBYX05FVF9HUk9VUCDnmoTor7TmmI7vvInjgIIgfAp8IG5hbWUgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCB4TmV05ZCN56ewIHwKfCBuZXRMZW5ndGhQaHlzaWMgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDnvZHnu5zplb/luqbop4TliJkgLS0tIOWvueW6lOWFt+S9k3hOZXTop4TliJnnmoQgfAp8IG5ldExlbmd0aFRvbGVyYW5jZVBoeXNpY3MgfCBgc3RyaW5nYCB8IOKckyB8IC0gfCDnvZHnu5zplb/luqblhazlt67op4TliJkgLS0tIOWvueW6lOWFt+S9k3hOZXTop4TliJnnmoQgfAp8IHRhcmdldE5ldCB8IGBzdHJpbmdgIHwg4pyTIHwgLSB8IOebruagh+e9kee7nCB8CnwgbGVuZ3RoIHwgYG51bWJlcmAgfCDinJMgfCAtIHwgeE5ldCDot6/lvoTplb/luqbjgIIg4pqg77iPICoq5Y+j5b6E5LiO5ZCM5paH5Lu25YW25a6D6ZW/5bqm5a2X5q615LiN5ZCMKirvvJrlhpnor7vkuKTohb/pg70qKuWOn+agt+aQrOi/kOOAgeS4jeWBmiDDlzEwIC8gw7cxMCoq77yMIOaJgOS7peebmOS4iui/meS4quWAvOaYryoq5YaF6YOo5Y2V5L2NKirvvIgxIOWNleS9jSA9IDEwIG1pbCA9IDAuMDEgaW5jaCA9IDAuMjU0IG1t77yJ77yMIOa2iOi0ueerr+WxleekuuaXtuaJjSBgKiAxMGAg5b2TIG1pbCDnlKgg4oCU4oCUICoq5Yir5oyJ5pys5paH5Lu26buY6K6k55qEIG1pbCDlj6PlvoTor7vlroMqKuOAgiDkvovvvJrnm5jkuIogYDEwMDBgID0gMTAwMDAgbWlsID0gMTAgaW5jaOOAgiB8CnwgeE5ldCB8IGB7IHN0YXJ0OiBUUGNiWE5ldE5vZGU7IGVuZDogVFBjYlhOZXROb2RlOyBub2RlczogVFBjYlhOZXROb2RlW10gfWAgfCDinJMgfCAtIHwgeE5ldOeahOi/numAmui3r+W+hCB8CgojIyDlr7nosaHlrZfmrrXmiJDlkZgKCuS7peS4i+Wtl+auteeahOexu+Wei+aYr+WGheiBlOWvueixoe+8jOaIkOWRmOWumuS5ieWmguS4i++8mgoKIyMjIGB4TmV0YAoKeE5ldOeahOi/numAmui3r+W+hAoKfCDmiJDlkZggfCDnsbvlnosgfCDlv4XpnIAgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHN0YXJ0IHwgYFRQY2JYTmV0Tm9kZWAgfCDinJMgfCDotbfngrkgfAp8IGVuZCB8IGBUUGNiWE5ldE5vZGVgIHwg4pyTIHwg57uI54K5IHwKfCBub2RlcyB8IGBUUGNiWE5ldE5vZGVbXWAgfCDinJMgfCDmiYDmnInogZTpgJroioLngrnpobrluo8854SK55uY44CB6L+H5a2U44CB5Zmo5Lu2PiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvdC1wY2IteC1uZXRzLmpzb24pCgojIyDmoKHpqozop4TliJkKCnwg6KeE5YiZIHwg57qn5YirIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgeE5ldHNHcm91cGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuYW1lYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYG5ldExlbmd0aFBoeXNpY2A6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuZXRMZW5ndGhUb2xlcmFuY2VQaHlzaWNzYDog5b+F6ZyA5a2X5q61IHwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHRhcmdldE5ldGA6IOW/hemcgOWtl+autSB8CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBsZW5ndGhgOiDlv4XpnIDlrZfmrrUgfAp8IHJlcXVpcmVkIHwgRVJST1IgfCBgeE5ldGA6IOW/hemcgOWtl+autSB8CgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9QQ0IvdC1wY2IteC1uZXRzLm1kKQoK
+# TPcbXNets
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+组内的 xNet
+
+xNet（旧名 xSignals）是为**逻辑等长**服务的概念：把被串接元件（电阻 / 电容等）
+分割开的若干段网络当成**一条逻辑通路**来看待，从而能对它整体做长度约束。
+
+本类型描述**一条** xNet，一行一条（`type:"X_NET"`）：它的连通路径（`xNet`，
+含起点、终点与途经的全部节点）、长度规则 `netLengthPhysic` /
+公差规则 `netLengthTolerancePhysics`，以及目标网络 `targetNet`。
+
+⚠️ 它**不能脱离组存在**：`xNetsGroup` 必须指向一个已存在的 xNet 组
+（见 [TPcbXNetsGroup](./x_net_group.md)），增删要成组操作。
+
+id 由编辑器生成（随机 16 位十六进制），形态见 [TElementId](../REFERENCE/t-element-id.md)；
+本类型的 `xNetsGroup` 所引用的 `X_NET_GROUP` 则是**键式 id**
+（盘上是数组串 `["X_NET_GROUP", 组名]`，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| xNetsGroup | `string` | ✓ | - | 所属 xNet 组的组名：必须指向一个已存在的 X_NET_GROUP 【联动增删·必须成组操作】X_NET 不能脱离组存在—— **新增 X_NET 时必须确保其所属的 X_NET_GROUP 已写出； 删除 X_NET_GROUP 时必须把组内所有 X_NET 一并删除**（见 X_NET_GROUP 的说明）。 |
+| name | `string` | ✓ | - | xNet名称 |
+| netLengthPhysic | `string` | ✓ | - | 网络长度规则 --- 对应具体xNet规则的 |
+| netLengthTolerancePhysics | `string` | ✓ | - | 网络长度公差规则 --- 对应具体xNet规则的 |
+| targetNet | `string` | ✓ | - | 目标网络 |
+| length | `number` | ✓ | - | xNet 路径长度。 ⚠️ **口径与同文件其它长度字段不同**：写读两腿都**原样搬运、不做 ×10 / ÷10**， 所以盘上这个值是**内部单位**（1 单位 = 10 mil = 0.01 inch = 0.254 mm）， 消费端展示时才 `* 10` 当 mil 用 —— **别按本文件默认的 mil 口径读它**。 例：盘上 `1000` = 10000 mil = 10 inch。 |
+| xNet | `{ start: TPcbXNetNode; end: TPcbXNetNode; nodes: TPcbXNetNode[] }` | ✓ | - | xNet的连通路径 |
+
+## 对象字段成员
+
+以下字段的类型是内联对象，成员定义如下：
+
+### `xNet`
+
+xNet的连通路径
+
+| 成员 | 类型 | 必需 | 说明 |
+|------|------|------|------|
+| start | `TPcbXNetNode` | ✓ | 起点 |
+| end | `TPcbXNetNode` | ✓ | 终点 |
+| nodes | `TPcbXNetNode[]` | ✓ | 所有联通节点顺序<焊盘、过孔、器件> |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-x-nets.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `xNetsGroup`: 必需字段 |
+| required | ERROR | `name`: 必需字段 |
+| required | ERROR | `netLengthPhysic`: 必需字段 |
+| required | ERROR | `netLengthTolerancePhysics`: 必需字段 |
+| required | ERROR | `targetNet`: 必需字段 |
+| required | ERROR | `length`: 必需字段 |
+| required | ERROR | `xNet`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-pcb-x-nets.md)
+

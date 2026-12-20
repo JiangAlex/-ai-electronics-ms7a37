@@ -1,1 +1,41 @@
-ewogIm9rIjogdHJ1ZSwKICJwZXJzaXN0IjogIm9rIiwKICJwYXJ0cyI6IFsKICAiQzEwIiwKICAiQzExIiwKICAiQzgiLAogICJDOSIsCiAgIlU0IgogXSwKICJuZXRzIjogMywKICJ3aXJlcyI6IDE0LAogInBvd2VyX3N5bWJvbHMiOiAyLAogImdyb3VuZF9zeW1ib2xzIjogNSwKICJsYWJlbHMiOiAwLAogImxhYmVsX2ZhbGxiYWNrIjogW10sCiAicHJvYmxlbXMiOiBbXSwKICJwaW5zX25vdF9pbl9zcGVjIjogW10sCiAicmVnaW9uIjogWwogIDM4MCwKICAyOTYwLAogIDgyMCwKICAzMTcwCiBdLAogInBuZyI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90cmFpbmluZy93cy1lc3AzMnMzLWxjZDI4L3RlYWNoZXJfZGVtby93aXJlX3RyaWFsL2xkb19nZW9fdGVzdC5wbmciLAogIm5ldGxpc3QiOiB7CiAgIlU0LTEiOiAiVkNDIiwKICAiVTQtMiI6ICJHTkQiLAogICJVNC0zIjogIlZDQyIsCiAgIlU0LTQiOiAiIiwKICAiVTQtNSI6ICIzVjMiLAogICJDOC0xIjogIkdORCIsCiAgIkM4LTIiOiAiVkNDIiwKICAiQzExLTEiOiAiR05EIiwKICAiQzExLTIiOiAiVkNDIiwKICAiQzktMSI6ICJHTkQiLAogICJDOS0yIjogIjNWMyIsCiAgIkMxMC0xIjogIkdORCIsCiAgIkMxMC0yIjogIjNWMyIKIH0KfQ==
+{
+ "ok": true,
+ "persist": "ok",
+ "parts": [
+  "C10",
+  "C11",
+  "C8",
+  "C9",
+  "U4"
+ ],
+ "nets": 3,
+ "wires": 14,
+ "power_symbols": 2,
+ "ground_symbols": 5,
+ "labels": 0,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  380,
+  2960,
+  820,
+  3170
+ ],
+ "png": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/teacher_demo/wire_trial/ldo_geo_test.png",
+ "netlist": {
+  "U4-1": "VCC",
+  "U4-2": "GND",
+  "U4-3": "VCC",
+  "U4-4": "",
+  "U4-5": "3V3",
+  "C8-1": "GND",
+  "C8-2": "VCC",
+  "C11-1": "GND",
+  "C11-2": "VCC",
+  "C9-1": "GND",
+  "C9-2": "3V3",
+  "C10-1": "GND",
+  "C10-2": "3V3"
+ }
+}

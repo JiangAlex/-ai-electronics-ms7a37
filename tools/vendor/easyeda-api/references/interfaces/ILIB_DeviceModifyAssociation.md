@@ -1,1 +1,266 @@
-IyBJTElCXF9EZXZpY2VNb2RpZnlBc3NvY2lhdGlvbiBpbnRlcmZhY2UKCuWZqOS7tuS/ruaUueWFs+iBlOWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX0RldmljZU1vZGlmeUFzc29jaWF0aW9uCmBgYAoKIyMgUmVtYXJrcwoK5aaC5biM5pyb5riF6Zmk5p+Q6aG55YWz6IGU77yM5YiZ5bCG5YW255qE5YC86K6+572u5Li6IGBudWxsYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltmb290cHJpbnQ/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4XSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXgubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suacieWwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Zvb3RwcmludHM/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbV0oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCk8IS0tIC0tPiZndDsgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YeN6K6+57uR5a6a55qE5YWo6YOo5bCB6KOFCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZm9vdHByaW50VXVpZD9dKC4vSUxJQl9EZXZpY2VNb2RpZnlBc3NvY2lhdGlvbi5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YWz6IGU55qE5bey5pyJ5bCB6KOFIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbWFnZURhdGE/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKRmlsZSBcfCBCbG9iIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWZqOS7tuWbvuWDj+aVsOaNrgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGVsM0Q/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4XSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXgubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWFs+iBlOeahOW3suaciSAzRCDmqKHlnosKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2w/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4XSguL0lMSUJfRGV2aWNlQXNzb2NpYXRpb25JdGVtSW5kZXgubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbPogZTnmoTlt7LmnInnrKblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2xzP10oLi9JTElCX0RldmljZU1vZGlmeUFzc29jaWF0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJTElCXF9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW1dKC4vSUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0ubWQpPCEtLSAtLT4mZ3Q7IFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmHjeiuvue7keWumueahOWFqOmDqOespuWPtwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbFV1aWQ/XSguL0lMSUJfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlhbPogZTnmoTlt7LmnInnrKblj7cgVVVJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBmb290cHJpbnQKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24uZm9vdHByaW50IHByb3BlcnR5CgrlhbPogZTnmoTlt7LmnInlsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnQ/OiBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4IHwgbnVsbDsKYGBgCgojIyMgZm9vdHByaW50cwoKIyBJTElCXF9EZXZpY2VNb2RpZnlBc3NvY2lhdGlvbi5mb290cHJpbnRzIHByb3BlcnR5Cgrph43orr7nu5HlrprnmoTlhajpg6jlsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnRzPzogQXJyYXk8SUxJQl9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0+IHwgbnVsbDsKYGBgCgojIyBSZW1hcmtzCgrnu5nlh7rml7ZcKlwq5pW06KGo5pu/5o2iXCpcKuWOn+acieWwgeijhee7keWumu+8m+S8oCBgbnVsbGAg5oiW56m65pWw57uE6KGo56S65riF6Zmk5YWo6YOo5bCB6KOF57uR5a6aCgpBREQgc2luY2UgRURBIHY1CgojIyMgZm9vdHByaW50dXVpZAoKIyBJTElCXF9EZXZpY2VNb2RpZnlBc3NvY2lhdGlvbi5mb290cHJpbnRVdWlkIHByb3BlcnR5CgrlhbPogZTnmoTlt7LmnInlsIHoo4UgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludFV1aWQ/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBpbWFnZWRhdGEKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24uaW1hZ2VEYXRhIHByb3BlcnR5Cgrlmajku7blm77lg4/mlbDmja4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbWFnZURhdGE/OiBGaWxlIHwgQmxvYiB8IG51bGw7CmBgYAoKIyMjIG1vZGVsM2QKCiMgSUxJQlxfRGV2aWNlTW9kaWZ5QXNzb2NpYXRpb24ubW9kZWwzRCBwcm9wZXJ0eQoK5YWz6IGU55qE5bey5pyJIDNEIOaooeWeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGVsM0Q/OiBJTElCX0RldmljZUFzc29jaWF0aW9uSXRlbUluZGV4IHwgbnVsbDsKYGBgCgojIyMgc3ltYm9sCgojIElMSUJcX0RldmljZU1vZGlmeUFzc29jaWF0aW9uLnN5bWJvbCBwcm9wZXJ0eQoK5YWz6IGU55qE5bey5pyJ56ym5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sPzogSUxJQl9EZXZpY2VBc3NvY2lhdGlvbkl0ZW1JbmRleDsKYGBgCgojIyMgc3ltYm9scwoKIyBJTElCXF9EZXZpY2VNb2RpZnlBc3NvY2lhdGlvbi5zeW1ib2xzIHByb3BlcnR5Cgrph43orr7nu5HlrprnmoTlhajpg6jnrKblj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2xzPzogQXJyYXk8SUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0+IHwgbnVsbDsKYGBgCgojIyBSZW1hcmtzCgrnu5nlh7rml7ZcKlwq5pW06KGo5pu/5o2iXCpcKuWOn+acieespuWPt+e7keWumu+8iOS4jeaYr+WinumHj+i/veWKoO+8ie+8jOaVsOe7hOmhuuW6j+WNs+WxleekuumhuuW6j++8myBgaXNQcmltYXJ5YCDkuLogYHRydWVgIOeahOmhueaIkOS4uuS4u+espuWPt+OAguS8oOepuuaVsOe7hOihqOekuua4hemZpOWFqOmDqOespuWPt+e7keWumuOAgiDnuq/mlofmnKzpobnvvIjlj6rnu5kgYG5hbWVgPCEtLSAtLT7vvInlsIbmjInkvJjlhYjlupPot6/lvoTljLnphY0KCkFERCBzaW5jZSBFREEgdjUKCiMjIyBzeW1ib2x1dWlkCgojIElMSUJcX0RldmljZU1vZGlmeUFzc29jaWF0aW9uLnN5bWJvbFV1aWQgcHJvcGVydHkKCuWFs+iBlOeahOW3suacieespuWPtyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3ltYm9sVXVpZD86IHN0cmluZzsKYGBgCg==
+# ILIB\_DeviceModifyAssociation interface
+
+器件修改关联参数
+
+## Signature
+
+```typescript
+interface ILIB_DeviceModifyAssociation
+```
+
+## Remarks
+
+如希望清除某项关联，则将其的值设置为 `null`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[footprint?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md) \| null
+
+</td><td>
+
+_(Optional)_ 关联的已有封装
+
+</td></tr>
+<tr><td>
+
+[footprints?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceFootprintAssociationItem](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->&gt; \| null
+
+</td><td>
+
+_(Optional)_ 重设绑定的全部封装
+
+</td></tr>
+<tr><td>
+
+[footprintUuid?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 关联的已有封装 UUID
+
+</td></tr>
+<tr><td>
+
+[imageData?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+File \| Blob \| null
+
+</td><td>
+
+_(Optional)_ 器件图像数据
+
+</td></tr>
+<tr><td>
+
+[model3D?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md) \| null
+
+</td><td>
+
+_(Optional)_ 关联的已有 3D 模型
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_DeviceAssociationItemIndex](./ILIB_DeviceAssociationItemIndex.md)
+
+</td><td>
+
+_(Optional)_ 关联的已有符号
+
+</td></tr>
+<tr><td>
+
+[symbols?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_DeviceSymbolAssociationItem](./ILIB_DeviceSymbolAssociationItem.md)<!-- -->&gt; \| null
+
+</td><td>
+
+_(Optional)_ 重设绑定的全部符号
+
+</td></tr>
+<tr><td>
+
+[symbolUuid?](./ILIB_DeviceModifyAssociation.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 关联的已有符号 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### footprint
+
+# ILIB\_DeviceModifyAssociation.footprint property
+
+关联的已有封装
+
+## Signature
+
+```typescript
+footprint?: ILIB_DeviceAssociationItemIndex | null;
+```
+
+### footprints
+
+# ILIB\_DeviceModifyAssociation.footprints property
+
+重设绑定的全部封装
+
+## Signature
+
+```typescript
+footprints?: Array<ILIB_DeviceFootprintAssociationItem> | null;
+```
+
+## Remarks
+
+给出时\*\*整表替换\*\*原有封装绑定；传 `null` 或空数组表示清除全部封装绑定
+
+ADD since EDA v5
+
+### footprintuuid
+
+# ILIB\_DeviceModifyAssociation.footprintUuid property
+
+关联的已有封装 UUID
+
+## Signature
+
+```typescript
+footprintUuid?: string | null;
+```
+
+### imagedata
+
+# ILIB\_DeviceModifyAssociation.imageData property
+
+器件图像数据
+
+## Signature
+
+```typescript
+imageData?: File | Blob | null;
+```
+
+### model3d
+
+# ILIB\_DeviceModifyAssociation.model3D property
+
+关联的已有 3D 模型
+
+## Signature
+
+```typescript
+model3D?: ILIB_DeviceAssociationItemIndex | null;
+```
+
+### symbol
+
+# ILIB\_DeviceModifyAssociation.symbol property
+
+关联的已有符号
+
+## Signature
+
+```typescript
+symbol?: ILIB_DeviceAssociationItemIndex;
+```
+
+### symbols
+
+# ILIB\_DeviceModifyAssociation.symbols property
+
+重设绑定的全部符号
+
+## Signature
+
+```typescript
+symbols?: Array<ILIB_DeviceSymbolAssociationItem> | null;
+```
+
+## Remarks
+
+给出时\*\*整表替换\*\*原有符号绑定（不是增量追加），数组顺序即展示顺序； `isPrimary` 为 `true` 的项成为主符号。传空数组表示清除全部符号绑定。 纯文本项（只给 `name`<!-- -->）将按优先库路径匹配
+
+ADD since EDA v5
+
+### symboluuid
+
+# ILIB\_DeviceModifyAssociation.symbolUuid property
+
+关联的已有符号 UUID
+
+## Signature
+
+```typescript
+symbolUuid?: string;
+```

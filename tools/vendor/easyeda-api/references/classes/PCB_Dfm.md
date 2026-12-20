@@ -1,1 +1,175 @@
-IyBQQ0JcX0RmbSBjbGFzcwoKUENCICZhbXA7IOWwgeijhSAvIOWPr+WItumAoOaAp+iuvuiuoe+8iERGTe+8ieexuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBDQl9EZm0KYGBgCgojIyBSZW1hcmtzCgpERk0g5LuF5ZyoXCpcKuengeacieWMluaehOW7ulwqXCrlj6/nlKjvvIzlhbblroPmnoTlu7rkuIvml6Dms5XmiafooYwgREZNIOajgOafpQoK5Y+v5YWI6LCD55SoIFtQQ0JcX0RmbS5nZXREZm1BdmFpbGFiaWxpdHkoKV0oLi9QQ0JfRGZtLm1kKSDmjqLmtYvlvZPliY3njq/looPmmK/lkKbmlK/mjIEgREZN77yM5YaN5Yaz5a6a5piv5ZCm6LCD55So5YW25L2Z5o6l5Y+jCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2hlY2tEZm0ob3B0aW9ucyldKC4vUENCX0RmbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5omn6KGMIERGTSDmo4Dmn6UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXREZm1BdmFpbGFiaWxpdHkoKV0oLi9QQ0JfRGZtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDliKTmlq3lvZPliY3njq/looPmmK/lkKblj6/miafooYwgREZNIOajgOafpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldERmbVJ1bGVzKCldKC4vUENCX0RmbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6K+75Y+WIERGTSDop4TliJnpm4YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGNoZWNrZGZtCgojIFBDQlxfRGZtLmNoZWNrRGZtKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrmiafooYwgREZNIOajgOafpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNoZWNrRGZtKG9wdGlvbnM/OiBJUENCX0RmbUNoZWNrT3B0aW9ucyk6IFByb21pc2U8SVBDQl9EZm1DaGVja1Jlc3VsdD47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9wdGlvbnMKCjwvdGQ+PHRkPgoKW0lQQ0JcX0RmbUNoZWNrT3B0aW9uc10oLi4vaW50ZXJmYWNlcy9JUENCX0RmbUNoZWNrT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIERGTSDmo4Dmn6Xlj4LmlbAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtbSVBDQlxfRGZtQ2hlY2tSZXN1bHRdKC4uL2ludGVyZmFjZXMvSVBDQl9EZm1DaGVja1Jlc3VsdC5tZCk8IS0tIC0tPiZndDsKCkRGTSDmo4Dmn6Xnu5PmnpwKCiMjIFJlbWFya3MKCuS7heengeacieWMluaehOW7uuWPr+eUqAoK57uT5p6c5Y+v6IO95LiN5a6M5pW077ya5pyq6YWN572u5qOA5p+l6KeE5YiZ5oiW5a2Y5Zyo5qOA5p+l5aSx6LSl6aG55pe277yM5bCG5LulIGBJTkNPTVBMRVRFX1JFU1VMVGAg6ZSZ6K+v5oqb5Ye677yM5LiN5b6X6KeG5Li65qOA5p+l6YCa6L+HIEFERCBzaW5jZSBFREEgdjQuMS45MwoKIyMjIGdldGRmbWF2YWlsYWJpbGl0eQoKIyBQQ0JcX0RmbS5nZXREZm1BdmFpbGFiaWxpdHkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWIpOaWreW9k+WJjeeOr+Wig+aYr+WQpuWPr+aJp+ihjCBERk0g5qOA5p+lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0RGZtQXZhaWxhYmlsaXR5KCk6IFByb21pc2U8SVBDQl9EZm1BdmFpbGFiaWxpdHk+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQQ0JcX0RmbUF2YWlsYWJpbGl0eV0oLi4vaW50ZXJmYWNlcy9JUENCX0RmbUF2YWlsYWJpbGl0eS5tZCk8IS0tIC0tPiZndDsKCkRGTSDlj6/nlKjmgKcKCiMjIFJlbWFya3MKCuaJgOacieaehOW7uuWdh+WPr+iwg+eUqO+8jOeUqOS6juWcqOiwg+eUqOWFtuWugyBERk0g5o6l5Y+j5YmN5o6i5rWL5Y+v55So5oCnCgrlvZPliY3njq/looPkuI3mlK/mjIEgREZNIOaXtu+8jOi/lOWbnue7k+aenOeahCBgYXZhaWxhYmxlYCDkuLogYGZhbHNlYDwhLS0gLS0+77yM5bm26YCa6L+HIGByZWFzb25gIOivtOaYjuWOn+WboO+8jOS4jeaKm+mUmSBBREQgc2luY2UgRURBIHY0LjEuOTMKCiMjIyBnZXRkZm1ydWxlcwoKIyBQQ0JcX0RmbS5nZXREZm1SdWxlcygpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6K+75Y+WIERGTSDop4TliJnpm4YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXREZm1SdWxlcygpOiBQcm9taXNlPEFycmF5PElQQ0JfRGZtUnVsZT4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lQQ0JcX0RmbVJ1bGVdKC4uL2ludGVyZmFjZXMvSVBDQl9EZm1SdWxlLm1kKTwhLS0gLS0+Jmd0OyZndDsKCkRGTSDop4TliJnliJfooagKCiMjIFJlbWFya3MKCuS7heengeacieWMluaehOW7uuWPr+eUqCBBREQgc2luY2UgRURBIHY0LjEuOTMK
+# PCB\_Dfm class
+
+PCB &amp; 封装 / 可制造性设计（DFM）类
+
+## Signature
+
+```typescript
+class PCB_Dfm
+```
+
+## Remarks
+
+DFM 仅在\*\*私有化构建\*\*可用，其它构建下无法执行 DFM 检查
+
+可先调用 [PCB\_Dfm.getDfmAvailability()](./PCB_Dfm.md) 探测当前环境是否支持 DFM，再决定是否调用其余接口
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[checkDfm(options)](./PCB_Dfm.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 执行 DFM 检查
+
+</td></tr>
+<tr><td>
+
+[getDfmAvailability()](./PCB_Dfm.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 判断当前环境是否可执行 DFM 检查
+
+</td></tr>
+<tr><td>
+
+[getDfmRules()](./PCB_Dfm.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 读取 DFM 规则集
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### checkdfm
+
+# PCB\_Dfm.checkDfm() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+执行 DFM 检查
+
+## Signature
+
+```typescript
+function checkDfm(options?: IPCB_DfmCheckOptions): Promise<IPCB_DfmCheckResult>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+options
+
+</td><td>
+
+[IPCB\_DfmCheckOptions](../interfaces/IPCB_DfmCheckOptions.md)
+
+</td><td>
+
+_(Optional)_ DFM 检查参数
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[IPCB\_DfmCheckResult](../interfaces/IPCB_DfmCheckResult.md)<!-- -->&gt;
+
+DFM 检查结果
+
+## Remarks
+
+仅私有化构建可用
+
+结果可能不完整：未配置检查规则或存在检查失败项时，将以 `INCOMPLETE_RESULT` 错误抛出，不得视为检查通过 ADD since EDA v4.1.93
+
+### getdfmavailability
+
+# PCB\_Dfm.getDfmAvailability() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+判断当前环境是否可执行 DFM 检查
+
+## Signature
+
+```typescript
+function getDfmAvailability(): Promise<IPCB_DfmAvailability>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_DfmAvailability](../interfaces/IPCB_DfmAvailability.md)<!-- -->&gt;
+
+DFM 可用性
+
+## Remarks
+
+所有构建均可调用，用于在调用其它 DFM 接口前探测可用性
+
+当前环境不支持 DFM 时，返回结果的 `available` 为 `false`<!-- -->，并通过 `reason` 说明原因，不抛错 ADD since EDA v4.1.93
+
+### getdfmrules
+
+# PCB\_Dfm.getDfmRules() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+读取 DFM 规则集
+
+## Signature
+
+```typescript
+function getDfmRules(): Promise<Array<IPCB_DfmRule>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_DfmRule](../interfaces/IPCB_DfmRule.md)<!-- -->&gt;&gt;
+
+DFM 规则列表
+
+## Remarks
+
+仅私有化构建可用 ADD since EDA v4.1.93

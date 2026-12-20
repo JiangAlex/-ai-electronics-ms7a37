@@ -1,1 +1,61 @@
-IyBJTElCXF9Gb290cHJpbnRQcm9wZXJ0aWVzRm9yU2VhcmNoIGludGVyZmFjZQoKRm9vdHByaW50IHBhcmFtZXRlcnMgdGhhdCBjYW4gYmUgdXNlZCBmb3IgcHJlY2lzZSBzZWFyY2gKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9Gb290cHJpbnRQcm9wZXJ0aWVzRm9yU2VhcmNoCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltuYW1lP10oLi9JTElCX0Zvb3RwcmludFByb3BlcnRpZXNGb3JTZWFyY2gubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBGb290cHJpbnQgbmFtZQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuYW1lCgojIElMSUJcX0Zvb3RwcmludFByb3BlcnRpZXNGb3JTZWFyY2gubmFtZSBwcm9wZXJ0eQoKRm9vdHByaW50IG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lPzogc3RyaW5nOwpgYGAK
+# ILIB\_FootprintPropertiesForSearch interface
+
+Footprint parameters that can be used for precise search
+
+## Signature
+
+```typescript
+interface ILIB_FootprintPropertiesForSearch
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name?](./ILIB_FootprintPropertiesForSearch.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Footprint name
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ILIB\_FootprintPropertiesForSearch.name property
+
+Footprint name
+
+## Signature
+
+```typescript
+name?: string;
+```

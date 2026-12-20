@@ -1,1 +1,21 @@
-IyBJRE1UXF9Xb3Jrc3BhY2VUcmVlUHJvamVjdEl0ZW0gdHlwZQoK5bel5L2c5Yy65qCR5Lit55qE5bel56iL6IqC54K55bGe5oCnCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBJRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbSA9IE9taXQ8CglJRE1UX1Byb2plY3RJdGVtLAoJJ2RhdGEnIHwgJ2Rlc2NyaXB0aW9uJyB8ICdjb2xsYWJvcmF0aW9uTW9kZScKPjsKYGBgCiMjIFJlZmVyZW5jZXMKCltJRE1UXF9Qcm9qZWN0SXRlbV0oLi4vaW50ZXJmYWNlcy9JRE1UX1Byb2plY3RJdGVtLm1kKQoKIyMgUmVtYXJrcwoK5bel56iL5paH5qGj55qE5pWw5o2u6YeP5aSq5aSn77yM5LiN6ZqP5qCR6L+U5Zue77ya5pys57G75Z6L5LiN5ZCrIGBkYXRhYCDlrZfmrrXvvIjkuI3mmK/nqbrmlbDnu4TvvInvvIzpnIDopoHml7bmjInlt6XnqIsgVVVJRCDpgJrov4flhbblroPmjqXlj6Pojrflj5YKCmBkZXNjcmlwdGlvbmAg5LiOIGBjb2xsYWJvcmF0aW9uTW9kZWAg5b2T5YmN5LiN5Zyo5bel56iL5YiX6KGo5o6l5Y+j6L+U5Zue77yM5Zug5q2k5Lmf5LiN6ZqP5qCR6L+U5Zue
+# IDMT\_WorkspaceTreeProjectItem type
+
+工作区树中的工程节点属性
+
+## Signature
+
+```typescript
+type IDMT_WorkspaceTreeProjectItem = Omit<
+	IDMT_ProjectItem,
+	'data' | 'description' | 'collaborationMode'
+>;
+```
+## References
+
+[IDMT\_ProjectItem](../interfaces/IDMT_ProjectItem.md)
+
+## Remarks
+
+工程文档的数据量太大，不随树返回：本类型不含 `data` 字段（不是空数组），需要时按工程 UUID 通过其它接口获取
+
+`description` 与 `collaborationMode` 当前不在工程列表接口返回，因此也不随树返回

@@ -1,1 +1,92 @@
-IyBJU0NIXF9Tb3VyY2VOZXRDb25uZWN0aW9uc1Jlc3VsdCBpbnRlcmZhY2UKCue9kee7nOi/nuaOpeWFs+ezuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZU5ldENvbm5lY3Rpb25zUmVzdWx0CmBgYAoKIyMgUmVtYXJrcwoK5YWD57Sg5pyq5o6l5YWl5Lu75L2V572R57uc5pe26L+U5ZueIGBuZXRgIOS4uiBgbnVsbGAg5LiO56m6IGBjb25uZWN0aW9uc2A8IS0tIC0tPu+8jOS4jeaYr+mUmeivrwoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb25uZWN0aW9uc10oLi9JU0NIX1NvdXJjZU5ldENvbm5lY3Rpb25zUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU0NIXF9Tb3VyY2VOZXRDb25uZWN0aW9uXSguL0lTQ0hfU291cmNlTmV0Q29ubmVjdGlvbi5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK6L+e5o6l54K55YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0XSguL0lTQ0hfU291cmNlTmV0Q29ubmVjdGlvbnNSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoK572R57uc5ZCN56ew77yM5pyq5o6l5YWl572R57uc5pe25Li6IGBudWxsYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjb25uZWN0aW9ucwoKIyBJU0NIXF9Tb3VyY2VOZXRDb25uZWN0aW9uc1Jlc3VsdC5jb25uZWN0aW9ucyBwcm9wZXJ0eQoK6L+e5o6l54K55YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29ubmVjdGlvbnM6IEFycmF5PElTQ0hfU291cmNlTmV0Q29ubmVjdGlvbj47CmBgYAoKIyMjIG5ldAoKIyBJU0NIXF9Tb3VyY2VOZXRDb25uZWN0aW9uc1Jlc3VsdC5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensO+8jOacquaOpeWFpee9kee7nOaXtuS4uiBgbnVsbGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ6IHN0cmluZyB8IG51bGw7CmBgYAo=
+# ISCH\_SourceNetConnectionsResult interface
+
+网络连接关系
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetConnectionsResult
+```
+
+## Remarks
+
+元素未接入任何网络时返回 `net` 为 `null` 与空 `connections`<!-- -->，不是错误
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[connections](./ISCH_SourceNetConnectionsResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_SourceNetConnection](./ISCH_SourceNetConnection.md)<!-- -->&gt;
+
+</td><td>
+
+连接点列表
+
+</td></tr>
+<tr><td>
+
+[net](./ISCH_SourceNetConnectionsResult.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+网络名称，未接入网络时为 `null`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### connections
+
+# ISCH\_SourceNetConnectionsResult.connections property
+
+连接点列表
+
+## Signature
+
+```typescript
+connections: Array<ISCH_SourceNetConnection>;
+```
+
+### net
+
+# ISCH\_SourceNetConnectionsResult.net property
+
+网络名称，未接入网络时为 `null`
+
+## Signature
+
+```typescript
+net: string | null;
+```

@@ -1,1 +1,62 @@
-IyBJU1lTXF9TaG9ydGN1dEtleURhdGFXaXRoVXNlckRlZmluZWRTaG9ydGN1dEtleSBpbnRlcmZhY2UKCuWMheWQqyB1c2VyRGVmaW5lZFNob3J0Y3V0S2V5IOeahOW/q+aNt+mUruaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX1Nob3J0Y3V0S2V5RGF0YVdpdGhVc2VyRGVmaW5lZFNob3J0Y3V0S2V5IGV4dGVuZHMgSVNZU19TaG9ydGN1dEtleURhdGEKYGBgCioqRXh0ZW5kczoqKiBbSVNZU1xfU2hvcnRjdXRLZXlEYXRhXSguL0lTWVNfU2hvcnRjdXRLZXlEYXRhLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClt1c2VyRGVmaW5lZFNob3J0Y3V0S2V5P10oLi9JU1lTX1Nob3J0Y3V0S2V5RGF0YVdpdGhVc2VyRGVmaW5lZFNob3J0Y3V0S2V5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUU1lTXF9TaG9ydGN1dEtleXNdKC4uL3R5cGVzL1RTWVNfU2hvcnRjdXRLZXlzLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnlKjmiLflrprkuYnlv6vmjbfplK4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgdXNlcmRlZmluZWRzaG9ydGN1dGtleQoKIyBJU1lTXF9TaG9ydGN1dEtleURhdGFXaXRoVXNlckRlZmluZWRTaG9ydGN1dEtleS51c2VyRGVmaW5lZFNob3J0Y3V0S2V5IHByb3BlcnR5CgrnlKjmiLflrprkuYnlv6vmjbfplK4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1c2VyRGVmaW5lZFNob3J0Y3V0S2V5PzogVFNZU19TaG9ydGN1dEtleXMgfCBudWxsOwpgYGAK
+# ISYS\_ShortcutKeyDataWithUserDefinedShortcutKey interface
+
+包含 userDefinedShortcutKey 的快捷键数据
+
+## Signature
+
+```typescript
+interface ISYS_ShortcutKeyDataWithUserDefinedShortcutKey extends ISYS_ShortcutKeyData
+```
+**Extends:** [ISYS\_ShortcutKeyData](./ISYS_ShortcutKeyData.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[userDefinedShortcutKey?](./ISYS_ShortcutKeyDataWithUserDefinedShortcutKey.md)
+
+</td><td>
+
+</td><td>
+
+[TSYS\_ShortcutKeys](../types/TSYS_ShortcutKeys.md) \| null
+
+</td><td>
+
+_(Optional)_ 用户定义快捷键
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### userdefinedshortcutkey
+
+# ISYS\_ShortcutKeyDataWithUserDefinedShortcutKey.userDefinedShortcutKey property
+
+用户定义快捷键
+
+## Signature
+
+```typescript
+userDefinedShortcutKey?: TSYS_ShortcutKeys | null;
+```

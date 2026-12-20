@@ -1,1 +1,21 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJDT01QT05FTlQiLAogICAgIlZJQSIsCiAgICAiVFJBQ0siLAogICAgIkZJTEwiLAogICAgIkNPUFBFUiIsCiAgICAiUExBTkUiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJDT01QT05FTlQiOiAi56aB5q2i5YWD5Lu2IiwKICAgICJWSUEiOiAi56aB5q2i6L+H5a2UIiwKICAgICJUUkFDSyI6ICLnpoHmraLluIPnur8iLAogICAgIkZJTEwiOiAi56aB5q2i5pS+572u5aGr5YWF5Yy65Z+fIiwKICAgICJDT1BQRVIiOiAi56aB5q2i6KaG6ZOcIiwKICAgICJQTEFORSI6ICLnpoHmraLlhoXnlLXlsYIiCiAgfSwKICAiZGVzY3JpcHRpb24iOiAi5Yy65Z+f56aB5q2i57G75Z6LIgp9
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "COMPONENT",
+    "VIA",
+    "TRACK",
+    "FILL",
+    "COPPER",
+    "PLANE"
+  ],
+  "enumDescriptions": {
+    "COMPONENT": "禁止元件",
+    "VIA": "禁止过孔",
+    "TRACK": "禁止布线",
+    "FILL": "禁止放置填充区域",
+    "COPPER": "禁止覆铜",
+    "PLANE": "禁止内电层"
+  },
+  "description": "区域禁止类型"
+}

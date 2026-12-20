@@ -1,1 +1,212 @@
-IyBJTElCXF9TeW1ib2xHZW9tZXRyeSBpbnRlcmZhY2UKCuespuWPt+WHoOS9lQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX1N5bWJvbEdlb21ldHJ5CmBgYAoKIyMgUmVtYXJrcwoK5L6b5aSW6YOo5biD5bGA5Zmo5Zyo5YaZ5YWl5Y6f55CG5Zu+5YmN5a6M5oiQ5a6a5L2N44CB6YG/6K6p5LiO5Y6L57q/5qOA5p+l77yM6YG/5YWN44CM5YWI55S75YaN5oiq5Zu+5qOA5p+l44CN55qE5b6A6L+UCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvZHlCQm94XSguL0lMSUJfU3ltYm9sR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lTQ0hcX0RvY3VtZW50QkJveF0oLi9JU0NIX0RvY3VtZW50QkJveC5tZCkKCjwvdGQ+PHRkPgoK5pys5L2T5YyF5Zu055uSCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZnVsbEJCb3hdKC4vSUxJQl9TeW1ib2xHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVNDSFxfRG9jdW1lbnRCQm94XSguL0lTQ0hfRG9jdW1lbnRCQm94Lm1kKQoKPC90ZD48dGQ+CgrmlbTkvZPljIXlm7Tnm5IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5zXSguL0lMSUJfU3ltYm9sR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0lMSUJcX1N5bWJvbFBpbkdlb21ldHJ5XSguL0lMSUJfU3ltYm9sUGluR2VvbWV0cnkubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuW8leiEmuWHoOS9leWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N1YlBhcnROYW1lP10oLi9JTElCX1N5bWJvbEdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2Q6YOo5Lu25ZCN56ew77yI5aSa5a2Q6YOo5Lu256ym5Y+35Li65a+55bqU6YOo5Lu277yM5Y2V5a2Q6YOo5Lu256ym5Y+355yB55Wl77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGV4dEFuY2hvcnNdKC4vSUxJQl9TeW1ib2xHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSUxJQlxfU3ltYm9sVGV4dEFuY2hvcl0oLi9JTElCX1N5bWJvbFRleHRBbmNob3IubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCuaWh+acrOmUmueCueWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl9TeW1ib2xHZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK56ym5Y+3IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9keWJib3gKCiMgSUxJQlxfU3ltYm9sR2VvbWV0cnkuYm9keUJCb3ggcHJvcGVydHkKCuacrOS9k+WMheWbtOebkgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvZHlCQm94OiBJU0NIX0RvY3VtZW50QkJveDsKYGBgCgojIyBSZW1hcmtzCgrku4Xopobnm5bnrKblj7flm77lvaLvvIzkuI3lkKvlvJXohJrkvLjlh7rpg6jliIbvvIznlKjkuo7liKTmlq3lr7znur/mmK/lkKbnqb/ov4fnrKblj7fmnKzkvZMKCiMjIyBmdWxsYmJveAoKIyBJTElCXF9TeW1ib2xHZW9tZXRyeS5mdWxsQkJveCBwcm9wZXJ0eQoK5pW05L2T5YyF5Zu055uSCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVsbEJCb3g6IElTQ0hfRG9jdW1lbnRCQm94OwpgYGAKCiMjIFJlbWFya3MKCuimhuebluWbvuW9ouS4juWFqOmDqOW8leiEmu+8jOeUqOS6juW4g+WxgOWNoOS9jeS4juespuWPt+S5i+mXtOeahOmBv+iuqeiuoeeulwoKIyMjIHBpbnMKCiMgSUxJQlxfU3ltYm9sR2VvbWV0cnkucGlucyBwcm9wZXJ0eQoK5byV6ISa5Yeg5L2V5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGluczogQXJyYXk8SUxJQl9TeW1ib2xQaW5HZW9tZXRyeT47CmBgYAoKIyMjIHN1YnBhcnRuYW1lCgojIElMSUJcX1N5bWJvbEdlb21ldHJ5LnN1YlBhcnROYW1lIHByb3BlcnR5CgrlrZDpg6jku7blkI3np7DvvIjlpJrlrZDpg6jku7bnrKblj7fkuLrlr7nlupTpg6jku7bvvIzljZXlrZDpg6jku7bnrKblj7fnnIHnlaXvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdWJQYXJ0TmFtZT86IHN0cmluZzsKYGBgCgojIyMgdGV4dGFuY2hvcnMKCiMgSUxJQlxfU3ltYm9sR2VvbWV0cnkudGV4dEFuY2hvcnMgcHJvcGVydHkKCuaWh+acrOmUmueCueWIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRleHRBbmNob3JzOiBBcnJheTxJTElCX1N5bWJvbFRleHRBbmNob3I+OwpgYGAKCiMjIFJlbWFya3MKCueUqOS6juWcqOW4g+WxgOmYtuauteWIpOaWreS9jeWPtyAvIOWAvOaWh+acrOaYr+WQpuWOi+S9j+WvvOe6v++8m+acquWumuS5ieaWh+acrOagt+W8j+eahOespuWPt+WPr+iDveS4uuepuuaVsOe7hAoKIyMjIHV1aWQKCiMgSUxJQlxfU3ltYm9sR2VvbWV0cnkudXVpZCBwcm9wZXJ0eQoK56ym5Y+3IFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1dWlkOiBzdHJpbmc7CmBgYAo=
+# ILIB\_SymbolGeometry interface
+
+符号几何
+
+## Signature
+
+```typescript
+interface ILIB_SymbolGeometry
+```
+
+## Remarks
+
+供外部布局器在写入原理图前完成定位、避让与压线检查，避免「先画再截图检查」的往返
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bodyBBox](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_DocumentBBox](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+本体包围盒
+
+</td></tr>
+<tr><td>
+
+[fullBBox](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_DocumentBBox](./ISCH_DocumentBBox.md)
+
+</td><td>
+
+整体包围盒
+
+</td></tr>
+<tr><td>
+
+[pins](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_SymbolPinGeometry](./ILIB_SymbolPinGeometry.md)<!-- -->&gt;
+
+</td><td>
+
+引脚几何列表
+
+</td></tr>
+<tr><td>
+
+[subPartName?](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 子部件名称（多子部件符号为对应部件，单子部件符号省略）
+
+</td></tr>
+<tr><td>
+
+[textAnchors](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ILIB\_SymbolTextAnchor](./ILIB_SymbolTextAnchor.md)<!-- -->&gt;
+
+</td><td>
+
+文本锚点列表
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_SymbolGeometry.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+符号 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bodybbox
+
+# ILIB\_SymbolGeometry.bodyBBox property
+
+本体包围盒
+
+## Signature
+
+```typescript
+bodyBBox: ISCH_DocumentBBox;
+```
+
+## Remarks
+
+仅覆盖符号图形，不含引脚伸出部分，用于判断导线是否穿过符号本体
+
+### fullbbox
+
+# ILIB\_SymbolGeometry.fullBBox property
+
+整体包围盒
+
+## Signature
+
+```typescript
+fullBBox: ISCH_DocumentBBox;
+```
+
+## Remarks
+
+覆盖图形与全部引脚，用于布局占位与符号之间的避让计算
+
+### pins
+
+# ILIB\_SymbolGeometry.pins property
+
+引脚几何列表
+
+## Signature
+
+```typescript
+pins: Array<ILIB_SymbolPinGeometry>;
+```
+
+### subpartname
+
+# ILIB\_SymbolGeometry.subPartName property
+
+子部件名称（多子部件符号为对应部件，单子部件符号省略）
+
+## Signature
+
+```typescript
+subPartName?: string;
+```
+
+### textanchors
+
+# ILIB\_SymbolGeometry.textAnchors property
+
+文本锚点列表
+
+## Signature
+
+```typescript
+textAnchors: Array<ILIB_SymbolTextAnchor>;
+```
+
+## Remarks
+
+用于在布局阶段判断位号 / 值文本是否压住导线；未定义文本样式的符号可能为空数组
+
+### uuid
+
+# ILIB\_SymbolGeometry.uuid property
+
+符号 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

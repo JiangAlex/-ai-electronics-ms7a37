@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFHZXJiZXJMYXllckNvbmZpZyBpbnRlcmZhY2UKCkdlcmJlciDlr7zlh7rlsYLphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9NYW51ZmFjdHVyZURhdGFHZXJiZXJMYXllckNvbmZpZwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaXNNaXJyb3JdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFHZXJiZXJMYXllckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpumVnOWDj+WvvOWHugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVySWRdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFHZXJiZXJMYXllckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVBDQlxfTGF5ZXJJZF0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKQoKPC90ZD48dGQ+Cgrlr7zlh7rlsYLnmoTlsYIgSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaXNtaXJyb3IKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhR2VyYmVyTGF5ZXJDb25maWcuaXNNaXJyb3IgcHJvcGVydHkKCuaYr+WQpumVnOWDj+WvvOWHugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmlzTWlycm9yOiBib29sZWFuOwpgYGAKCiMjIyBsYXllcmlkCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YUdlcmJlckxheWVyQ29uZmlnLmxheWVySWQgcHJvcGVydHkKCuWvvOWHuuWxgueahOWxgiBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxheWVySWQ6IEVQQ0JfTGF5ZXJJZDsKYGBgCg==
+# IPCB\_ManufactureDataGerberLayerConfig interface
+
+Gerber 导出层配置
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataGerberLayerConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[isMirror](./IPCB_ManufactureDataGerberLayerConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否镜像导出
+
+</td></tr>
+<tr><td>
+
+[layerId](./IPCB_ManufactureDataGerberLayerConfig.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_LayerId](../enums/EPCB_LayerId.md)
+
+</td><td>
+
+导出层的层 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### ismirror
+
+# IPCB\_ManufactureDataGerberLayerConfig.isMirror property
+
+是否镜像导出
+
+## Signature
+
+```typescript
+isMirror: boolean;
+```
+
+### layerid
+
+# IPCB\_ManufactureDataGerberLayerConfig.layerId property
+
+导出层的层 ID
+
+## Signature
+
+```typescript
+layerId: EPCB_LayerId;
+```

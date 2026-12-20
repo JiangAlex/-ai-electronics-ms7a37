@@ -1,1 +1,52 @@
-IyBFTElCXF9TaW11bGF0aW9uTW9kZWxUeXBlIGVudW0KClNpbXVsYXRpb24gbW9kZWwgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRUxJQl9TaW11bGF0aW9uTW9kZWxUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpOR1NQSUNFCgo8L3RkPjx0ZD4KCmAnTmdzcGljZSdgCgo8L3RkPjx0ZD4KCk5nc3BpY2UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClNJTVVMSURFCgo8L3RkPjx0ZD4KCmAnU2ltdWxJREUnYAoKPC90ZD48dGQ+CgpTaW11bElERQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# ELIB\_SimulationModelType enum
+
+Simulation model type
+
+## Signature
+
+```typescript
+enum ELIB_SimulationModelType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+NGSPICE
+
+</td><td>
+
+`'Ngspice'`
+
+</td><td>
+
+Ngspice
+
+</td></tr>
+<tr><td>
+
+SIMULIDE
+
+</td><td>
+
+`'SimulIDE'`
+
+</td><td>
+
+SimulIDE
+
+</td></tr>
+</tbody></table>

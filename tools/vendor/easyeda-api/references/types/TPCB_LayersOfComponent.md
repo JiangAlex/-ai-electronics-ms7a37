@@ -1,1 +1,12 @@
-IyBUUENCXF9MYXllcnNPZkNvbXBvbmVudCB0eXBlCgpMYXllcnMgb2YgdGhlIGRldmljZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgVFBDQl9MYXllcnNPZkNvbXBvbmVudCA9IEVQQ0JfTGF5ZXJJZC5UT1AgfCBFUENCX0xheWVySWQuQk9UVE9NOwpgYGAKIyMgUmVmZXJlbmNlcwoKW0VQQ0JcX0xheWVySWQuVE9QXSguLi9lbnVtcy9FUENCX0xheWVySWQubWQpPCEtLSAtLT4sIFtFUENCXF9MYXllcklkLkJPVFRPTV0oLi4vZW51bXMvRVBDQl9MYXllcklkLm1kKQ==
+# TPCB\_LayersOfComponent type
+
+Layers of the device
+
+## Signature
+
+```typescript
+type TPCB_LayersOfComponent = EPCB_LayerId.TOP | EPCB_LayerId.BOTTOM;
+```
+## References
+
+[EPCB\_LayerId.TOP](../enums/EPCB_LayerId.md)<!-- -->, [EPCB\_LayerId.BOTTOM](../enums/EPCB_LayerId.md)

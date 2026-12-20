@@ -1,1 +1,143 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5RGV2aWNlRnVuY3Rpb25zIGludGVyZmFjZQoKRXh0ZXJuYWwgbGlicmFyeSBkZXZpY2UgZnVuY3Rpb25zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9ucyBleHRlbmRzIElMSUJfRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucwpgYGAKKipFeHRlbmRzOioqIFtJTElCXF9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zXSguL0lMSUJfRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0TGlzdF0oLi9JTElCX0V4dGVuZExpYnJhcnlEZXZpY2VGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHByb3BzOiBbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5XSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5Lm1kKTwhLS0gLS0+Jmx0O3sgYXR0cmlidXRlcz86IFJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyZndDs7IHN5bWJvbFR5cGU/OiBbRUxJQlxfU3ltYm9sVHlwZV0oLi4vZW51bXMvRUxJQl9TeW1ib2xUeXBlLm1kKSB9Jmd0OykgPSZndDsgUHJvbWlzZSZsdDtbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdF0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQubWQpPCEtLSAtLT4mbHQ7W0lMSUJcX0V4dGVuZExpYnJhcnlJdGVtSW5kZXhdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbUluZGV4Lm1kKSAmYW1wOyB7IGNsYXNzaWZpY2F0aW9uPzogW0lMSUJcX0V4dGVuZExpYnJhcnlDbGFzc2lmaWNhdGlvbkluZGV4XSguL0lMSUJfRXh0ZW5kTGlicmFyeUNsYXNzaWZpY2F0aW9uSW5kZXgubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDs7IHN5bWJvbD86IFtJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbV0oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtLm1kKSAmYW1wOyB7IHN5bWJvbFR5cGU6IFtFTElCXF9TeW1ib2xUeXBlXSguLi9lbnVtcy9FTElCX1N5bWJvbFR5cGUubWQpIH07IGZvb3RwcmludD86IFtJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbV0oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtLm1kKTwhLS0gLS0+OyBzeW1ib2xzPzogQXJyYXkmbHQ7W0lMSUJcX0V4dGVuZExpYnJhcnlJdGVtXSguL0lMSUJfRXh0ZW5kTGlicmFyeUl0ZW0ubWQpICZhbXA7IHsgc3ltYm9sVHlwZTogW0VMSUJcX1N5bWJvbFR5cGVdKC4uL2VudW1zL0VMSUJfU3ltYm9sVHlwZS5tZCkgfSZndDs7IGZvb3RwcmludHM/OiBBcnJheSZsdDtbSUxJQlxfRXh0ZW5kTGlicmFyeUl0ZW1dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbS5tZCk8IS0tIC0tPiZndDs7IG1vZGVsM2Q/OiBbSUxJQlxfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleF0oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtSW5kZXgubWQpICZhbXA7IHsgYWRqdXN0bWVudD86IHsgc2l6ZT86IHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHo6IG51bWJlciB9OyByb3RhdGlvbj86IHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHo6IG51bWJlciB9OyBvZmZzZXQ/OiB7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgfSB9IH07IGltYWdlcz86IEFycmF5Jmx0O1tJTElCXF9FeHRlbmRMaWJyYXJ5SXRlbV0oLi9JTElCX0V4dGVuZExpYnJhcnlJdGVtLm1kKTwhLS0gLS0+Jmd0OzsgdmFsdWU/OiBzdHJpbmc7IHN1cHBsaWVyUGFydD86IHN0cmluZzsgbWFudWZhY3R1cmVyPzogc3RyaW5nOyBkZXNjcmlwdGlvbj86IHN0cmluZzsgdXBkYXRlVGltZT86IG51bWJlcjsgY3JlYXRlVGltZT86IG51bWJlcjsgYXR0cmlidXRlcz86IFJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyZndDs7IH0mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3VwcG9ydGVkUHJldmlld1R5cGVzXSguL0lMSUJfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O1tFTElCXF9QcmV2aWV3VHlwZV0oLi4vZW51bXMvRUxJQl9QcmV2aWV3VHlwZS5tZCk8IS0tIC0tPiZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCuiOt+WPluaUr+aMgeeahOmihOiniOexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN1cHBvcnRlZFN5bWJvbFR5cGVzXSguL0lMSUJfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O1tFTElCXF9TeW1ib2xUeXBlXSguLi9lbnVtcy9FTElCX1N5bWJvbFR5cGUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgrojrflj5bmlK/mjIHnmoTnrKblj7fnsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ2V0bGlzdAoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5RGV2aWNlRnVuY3Rpb25zLmdldExpc3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXRMaXN0OiAoCglwcm9wczogSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUHJvcGVydHk8ewoJCWF0dHJpYnV0ZXM/OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+OwoJCXN5bWJvbFR5cGU/OiBFTElCX1N5bWJvbFR5cGU7Cgl9PiwKKSA9PgoJUHJvbWlzZTwKCQlJTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHQ8CgkJCUlMSUJfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleCAmIHsKCQkJCWNsYXNzaWZpY2F0aW9uPzogSUxJQl9FeHRlbmRMaWJyYXJ5Q2xhc3NpZmljYXRpb25JbmRleCB8IEFycmF5PHN0cmluZz47CgkJCQlzeW1ib2w/OiBJTElCX0V4dGVuZExpYnJhcnlJdGVtICYgeyBzeW1ib2xUeXBlOiBFTElCX1N5bWJvbFR5cGUgfTsKCQkJCWZvb3RwcmludD86IElMSUJfRXh0ZW5kTGlicmFyeUl0ZW07CgkJCQlzeW1ib2xzPzogQXJyYXk8SUxJQl9FeHRlbmRMaWJyYXJ5SXRlbSAmIHsgc3ltYm9sVHlwZTogRUxJQl9TeW1ib2xUeXBlIH0+OwoJCQkJZm9vdHByaW50cz86IEFycmF5PElMSUJfRXh0ZW5kTGlicmFyeUl0ZW0+OwoJCQkJbW9kZWwzZD86IElMSUJfRXh0ZW5kTGlicmFyeUl0ZW1JbmRleCAmIHsKCQkJCQlhZGp1c3RtZW50PzogewoJCQkJCQlzaXplPzogeyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIH07CgkJCQkJCXJvdGF0aW9uPzogeyB4OiBudW1iZXI7IHk6IG51bWJlcjsgejogbnVtYmVyIH07CgkJCQkJCW9mZnNldD86IHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHo6IG51bWJlciB9OwoJCQkJCX07CgkJCQl9OwoJCQkJaW1hZ2VzPzogQXJyYXk8SUxJQl9FeHRlbmRMaWJyYXJ5SXRlbT47CgkJCQl2YWx1ZT86IHN0cmluZzsKCQkJCXN1cHBsaWVyUGFydD86IHN0cmluZzsKCQkJCW1hbnVmYWN0dXJlcj86IHN0cmluZzsKCQkJCWRlc2NyaXB0aW9uPzogc3RyaW5nOwoJCQkJdXBkYXRlVGltZT86IG51bWJlcjsKCQkJCWNyZWF0ZVRpbWU/OiBudW1iZXI7CgkJCQlhdHRyaWJ1dGVzPzogUmVjb3JkPHN0cmluZywgc3RyaW5nPjsKCQkJfQoJCT4KCT47CmBgYAoKIyMjIGdldHN1cHBvcnRlZHByZXZpZXd0eXBlcwoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5RGV2aWNlRnVuY3Rpb25zLmdldFN1cHBvcnRlZFByZXZpZXdUeXBlcyBwcm9wZXJ0eQoK6I635Y+W5pSv5oyB55qE6aKE6KeI57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2V0U3VwcG9ydGVkUHJldmlld1R5cGVzOiAoKSA9PiBQcm9taXNlPEFycmF5PEVMSUJfUHJldmlld1R5cGU+PjsKYGBgCgojIyMgZ2V0c3VwcG9ydGVkc3ltYm9sdHlwZXMKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9ucy5nZXRTdXBwb3J0ZWRTeW1ib2xUeXBlcyBwcm9wZXJ0eQoK6I635Y+W5pSv5oyB55qE56ym5Y+357G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2V0U3VwcG9ydGVkU3ltYm9sVHlwZXM6ICgpID0+IFByb21pc2U8QXJyYXk8RUxJQl9TeW1ib2xUeXBlPj47CmBgYAo=
+# ILIB\_ExtendLibraryDeviceFunctions interface
+
+External library device functions
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibraryDeviceFunctions extends ILIB_ExtendLibraryFunctions
+```
+**Extends:** [ILIB\_ExtendLibraryFunctions](./ILIB_ExtendLibraryFunctions.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getList](./ILIB_ExtendLibraryDeviceFunctions.md)
+
+</td><td>
+
+</td><td>
+
+(props: [ILIB\_ExtendLibrarySearchProperty](./ILIB_ExtendLibrarySearchProperty.md)<!-- -->&lt;{ attributes?: Record&lt;string, string&gt;; symbolType?: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md) }&gt;) =&gt; Promise&lt;[ILIB\_ExtendLibrarySearchResult](./ILIB_ExtendLibrarySearchResult.md)<!-- -->&lt;[ILIB\_ExtendLibraryItemIndex](./ILIB_ExtendLibraryItemIndex.md) &amp; { classification?: [ILIB\_ExtendLibraryClassificationIndex](./ILIB_ExtendLibraryClassificationIndex.md) \| Array&lt;string&gt;; symbol?: [ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md) &amp; { symbolType: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md) }; footprint?: [ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md)<!-- -->; symbols?: Array&lt;[ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md) &amp; { symbolType: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md) }&gt;; footprints?: Array&lt;[ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md)<!-- -->&gt;; model3d?: [ILIB\_ExtendLibraryItemIndex](./ILIB_ExtendLibraryItemIndex.md) &amp; { adjustment?: { size?: { x: number; y: number; z: number }; rotation?: { x: number; y: number; z: number }; offset?: { x: number; y: number; z: number } } }; images?: Array&lt;[ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md)<!-- -->&gt;; value?: string; supplierPart?: string; manufacturer?: string; description?: string; updateTime?: number; createTime?: number; attributes?: Record&lt;string, string&gt;; }&gt;&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getSupportedPreviewTypes](./ILIB_ExtendLibraryDeviceFunctions.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; Promise&lt;Array&lt;[ELIB\_PreviewType](../enums/ELIB_PreviewType.md)<!-- -->&gt;&gt;
+
+</td><td>
+
+获取支持的预览类型
+
+</td></tr>
+<tr><td>
+
+[getSupportedSymbolTypes](./ILIB_ExtendLibraryDeviceFunctions.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; Promise&lt;Array&lt;[ELIB\_SymbolType](../enums/ELIB_SymbolType.md)<!-- -->&gt;&gt;
+
+</td><td>
+
+获取支持的符号类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### getlist
+
+# ILIB\_ExtendLibraryDeviceFunctions.getList property
+
+## Signature
+
+```typescript
+getList: (
+	props: ILIB_ExtendLibrarySearchProperty<{
+		attributes?: Record<string, string>;
+		symbolType?: ELIB_SymbolType;
+	}>,
+) =>
+	Promise<
+		ILIB_ExtendLibrarySearchResult<
+			ILIB_ExtendLibraryItemIndex & {
+				classification?: ILIB_ExtendLibraryClassificationIndex | Array<string>;
+				symbol?: ILIB_ExtendLibraryItem & { symbolType: ELIB_SymbolType };
+				footprint?: ILIB_ExtendLibraryItem;
+				symbols?: Array<ILIB_ExtendLibraryItem & { symbolType: ELIB_SymbolType }>;
+				footprints?: Array<ILIB_ExtendLibraryItem>;
+				model3d?: ILIB_ExtendLibraryItemIndex & {
+					adjustment?: {
+						size?: { x: number; y: number; z: number };
+						rotation?: { x: number; y: number; z: number };
+						offset?: { x: number; y: number; z: number };
+					};
+				};
+				images?: Array<ILIB_ExtendLibraryItem>;
+				value?: string;
+				supplierPart?: string;
+				manufacturer?: string;
+				description?: string;
+				updateTime?: number;
+				createTime?: number;
+				attributes?: Record<string, string>;
+			}
+		>
+	>;
+```
+
+### getsupportedpreviewtypes
+
+# ILIB\_ExtendLibraryDeviceFunctions.getSupportedPreviewTypes property
+
+获取支持的预览类型
+
+## Signature
+
+```typescript
+getSupportedPreviewTypes: () => Promise<Array<ELIB_PreviewType>>;
+```
+
+### getsupportedsymboltypes
+
+# ILIB\_ExtendLibraryDeviceFunctions.getSupportedSymbolTypes property
+
+获取支持的符号类型
+
+## Signature
+
+```typescript
+getSupportedSymbolTypes: () => Promise<Array<ELIB_SymbolType>>;
+```

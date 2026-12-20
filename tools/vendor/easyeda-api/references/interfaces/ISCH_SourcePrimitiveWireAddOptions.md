@@ -1,1 +1,107 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkT3B0aW9ucyBpbnRlcmZhY2UKCuWvvOe6v+WIm+W7uumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZVByaW1pdGl2ZVdpcmVBZGRPcHRpb25zIGV4dGVuZHMgSVNDSF9Tb3VyY2VJZGVudGl0eQpgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VJZGVudGl0eV0oLi9JU0NIX1NvdXJjZUlkZW50aXR5Lm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaW5lXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlV2lyZUFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7bnVtYmVyJmd0OyBcfCBBcnJheSZsdDtBcnJheSZsdDtudW1iZXImZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgrmipjnur/ngrnluo/liJcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltuZXQ/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlV2lyZUFkZE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbGluZQoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkT3B0aW9ucy5saW5lIHByb3BlcnR5Cgrmipjnur/ngrnluo/liJcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsaW5lOiBBcnJheTxudW1iZXI+IHwgQXJyYXk8QXJyYXk8bnVtYmVyPj47CmBgYAoKIyMgUmVtYXJrcwoK55u46YK75Lik54K55b+F6aG75rC05bmz5oiW5Z6C55u044CC5LiJ56eN5YaZ5rOV5Z2H5o6l5Y+X77yM5ZCM5LiA5qyh6LCD55So5YaF5LiN5b6X5re355So77yaCgotIOeCueWvuSBgW1t4LCB5XSwgW3gsIHldLCAuLi5dYDwhLS0gLS0+77yI5pW05p2h5oqY57q/77yM6Leo5YaF5bGC5oiQ5q6177yJ77ybIC0g5Z2Q5qCH5LiyIGBbW3gxLCB5MSwgeDIsIHkyLCAuLi5dLCAuLi5dYDwhLS0gLS0+77yI5q+P57uE5LiA5q6154us56uL5oqY57q/77yJ77ybIC0g5pyA5aSW5bGC5omB5bmzIGBbeDEsIHkxLCB4MiwgeTIsIC4uLl1gPCEtLSAtLT7vvIjop4bkvZzkuIDmrrXmipjnur/vvIznrYnku7cgYFtbeDEsIHkxLCAuLi5dXWA8IS0tIC0tPu+8m1wqXCrov4fmuKHliKvlkI1cKlwq77yM6aaW5qyh5L2/55So5YaF6YOo5omT5Y2w5LiA5qyh5ZGK6K2m77yM5ZCO57ut54mI5pys5Y+v6IO956e76Zmk77yM5paw5Luj56CB6K+355So5YmN5Lik56eN77yJCgpcKlwq56uv54K55aSE55CGXCpcKu+8muW8leiEmuaIlui/nuaOpeeCueW/hemhu+S9nOS4uuaKmOe6v+err+eCuQoK6Iul6L+e5o6l54K56JC95Zyo5q615Lit6YOo77yM5bqU5YWI5Zyo6K+l54K55ouG5q61CgpcKlwq5Lqk5Y+J5LiO6L+e6YCaXCpcKu+8muS6pOWPieWkhOm7mOiupOS4jei/numAmu+8jOS7peWFgeiuuOWvvOe6v+S6pOWPieiAjOS4jeebuOi/ngoKIyMjIG5ldAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVXaXJlQWRkT3B0aW9ucy5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldD86IHN0cmluZzsKYGBgCgojIyBSZW1hcmtzCgrnnIHnlaXliJnnlLHlhoXpg6jmjInlh6DkvZXov57pgJrmgKfoh6rliqjliKTlrprnvZHnu5zvvIznu5nlh7rliJnkvZzkuLrlgJnpgInnvZHnu5zlkI0KCuWkmue9kee7nOaooeW8j+S4i+S4juebuOi/nue9kee7nOeahOaXouacieWQjeW5tuWtmO+8jOWNlee9kee7nOaooeW8j+S4i+S4juaXouacieWQjeS4jeWQjOaXtui/lOWbniBbTkVUXF9DT05GTElDVF0oLi4vZW51bXMvRVNDSF9Tb3VyY2VFcnJvckNvZGUubWQpCg==
+# ISCH\_SourcePrimitiveWireAddOptions interface
+
+导线创建选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveWireAddOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[line](./ISCH_SourcePrimitiveWireAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt; \| Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+折线点序列
+
+</td></tr>
+<tr><td>
+
+[net?](./ISCH_SourcePrimitiveWireAddOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### line
+
+# ISCH\_SourcePrimitiveWireAddOptions.line property
+
+折线点序列
+
+## Signature
+
+```typescript
+line: Array<number> | Array<Array<number>>;
+```
+
+## Remarks
+
+相邻两点必须水平或垂直。三种写法均接受，同一次调用内不得混用：
+
+- 点对 `[[x, y], [x, y], ...]`<!-- -->（整条折线，跨内层成段）； - 坐标串 `[[x1, y1, x2, y2, ...], ...]`<!-- -->（每组一段独立折线）； - 最外层扁平 `[x1, y1, x2, y2, ...]`<!-- -->（视作一段折线，等价 `[[x1, y1, ...]]`<!-- -->；\*\*过渡别名\*\*，首次使用内部打印一次告警，后续版本可能移除，新代码请用前两种）
+
+\*\*端点处理\*\*：引脚或连接点必须作为折线端点
+
+若连接点落在段中部，应先在该点拆段
+
+\*\*交叉与连通\*\*：交叉处默认不连通，以允许导线交叉而不相连
+
+### net
+
+# ISCH\_SourcePrimitiveWireAddOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+## Remarks
+
+省略则由内部按几何连通性自动判定网络，给出则作为候选网络名
+
+多网络模式下与相连网络的既有名并存，单网络模式下与既有名不同时返回 [NET\_CONFLICT](../enums/ESCH_SourceErrorCode.md)

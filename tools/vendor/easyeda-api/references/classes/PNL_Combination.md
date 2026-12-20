@@ -1,1 +1,13 @@
-IyBQTkxcX0NvbWJpbmF0aW9uIGNsYXNzCgrpnaLmnb8gLyDnu4TlkIjnsbsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzcyBQTkxfQ29tYmluYXRpb24KYGBgCgojIyBSZW1hcmtzCgrnu4TlkIjvvIhjb21iaW5hdGlvbu+8ieaYr+WvueixoeagkeWuueWZqO+8jOeUqOS6juaKiuWkmuS4quWbvuWFgyAvIOWtkOe7hOWQiOe7hOe7h+WcqOS4gOi1t++8jOS4juWkjeWQiOi3r+W+hOS4jeWQjO+8m+e7hOWQiOaTjeS9nOS4jeebtOaOpeS/ruaUueWbvuWFg+WHoOS9lQ==
+# PNL\_Combination class
+
+面板 / 组合类
+
+## Signature
+
+```typescript
+class PNL_Combination
+```
+
+## Remarks
+
+组合（combination）是对象树容器，用于把多个图元 / 子组合组织在一起，与复合路径不同；组合操作不直接修改图元几何

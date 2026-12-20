@@ -1,1 +1,88 @@
-IyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0RmxhZyBpbnRlcmZhY2UKCue9keihqOe9kee7nOS4reeahOe9kee7nOespuWPtwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZU5ldGxpc3ROZXRGbGFnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JU0NIX1NvdXJjZU5ldGxpc3ROZXRGbGFnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrnvZHnu5znrKblj7flm77lhYMgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lTQ0hfU291cmNlTmV0bGlzdE5ldEZsYWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCue9kee7nOespuWPt+exu+WeiwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwcmltaXRpdmVpZAoKIyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0RmxhZy5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK572R57uc56ym5Y+35Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCgojIyMgdHlwZQoKIyBJU0NIXF9Tb3VyY2VOZXRsaXN0TmV0RmxhZy50eXBlIHByb3BlcnR5CgrnvZHnu5znrKblj7fnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBzdHJpbmc7CmBgYAo=
+# ISCH\_SourceNetlistNetFlag interface
+
+网表网络中的网络符号
+
+## Signature
+
+```typescript
+interface ISCH_SourceNetlistNetFlag
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveId](./ISCH_SourceNetlistNetFlag.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络符号图元 ID
+
+</td></tr>
+<tr><td>
+
+[type](./ISCH_SourceNetlistNetFlag.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络符号类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitiveid
+
+# ISCH\_SourceNetlistNetFlag.primitiveId property
+
+网络符号图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### type
+
+# ISCH\_SourceNetlistNetFlag.type property
+
+网络符号类型
+
+## Signature
+
+```typescript
+type: string;
+```

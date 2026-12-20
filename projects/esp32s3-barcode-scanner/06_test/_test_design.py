@@ -1,1 +1,85 @@
-IiIiQ2hlY2sgdGhlIHBhZ2UgYWdhaW5zdCB0aGUgZ2VtaW5pLWZyb250ZW5kLWRlc2lnbiBwcmUtZGVsaXZlcnkgY2hlY2tsaXN0LgoKVGhlIHNraWxsOiBodHRwczovL2dpdGh1Yi5jb20vZ29vZ2xlLWdlbWluaS9kZW1vbGFiL3RyZWUvbWFpbi9za2lsbHMvZ2VtaW5pLWZyb250ZW5kLWRlc2lnbgpGZXRjaGVkIGNvcHk6IHNoYXJlZC9tZXRhZGF0YS93b3JrL2dlbWluaV9mcm9udGVuZF9kZXNpZ25fU0tJTEwubWQKClRoaXMgY2hlY2tzIHRoZSB0aGluZ3MgdGhhdCBjYW4gYmUgY2hlY2tlZCBtZWNoYW5pY2FsbHkgaW4gdGhlIHNvdXJjZSBhbmQKaW4gdGhlIHNlcnZlZCBDU1MuIFRoZSB2aXN1YWwgcGFzcyB3YXMgZG9uZSBpbiB0aGUgYnJvd3Nlci4KIiIiCmltcG9ydCByZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpQID0gUGF0aCgiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Byb2plY3RzL2VzcDMyczMtYmFyY29kZS1zY2FubmVyLzA2X3Rlc3Qvd2ViX2d1aV9tczdhMzcucHkiKQpzcmMgPSBQLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQoKY3NzID0gc3JjLnNwbGl0KCdDU1MgPSAiIiInLCAxKVsxXS5zcGxpdCgnIiIiJywgMSlbMF0KanMgPSBzcmMuc3BsaXQoJ0pTID0gciIiIicsIDEpWzFdLnNwbGl0KCciIiInLCAxKVswXQoKZmFpbHMgPSBbXQoKCmRlZiBjaGVjayhuYW1lLCBjb25kLCBkZXRhaWw9IiIpOgogICAgcHJpbnQoKCIgIFBBU1MgICIgaWYgY29uZCBlbHNlICIgIEZBSUwgICIpICsgbmFtZSArICgoIiAgIiArIGRldGFpbCkgaWYgbm90IGNvbmQgZWxzZSAiIikpCiAgICBpZiBub3QgY29uZDoKICAgICAgICBmYWlscy5hcHBlbmQobmFtZSkKCgpwcmludCgiPT09IG9wZW5pbmcgZm9ybWF0IGZpdCA9PT0iKQpjaGVjaygibm8gZnVsbC1zY3JlZW4gbWFya2V0aW5nIGhlcm8gKGRhc2hib2FyZCBvcGVucyBpbnRvIGxpdmUgY29udGVudCkiLAogICAgICAiMTAwdmgiIG5vdCBpbiBjc3MgYW5kICIxMDBkdmgiIG5vdCBpbiBjc3MgYW5kICJoZXJvIiBub3QgaW4gY3NzLmxvd2VyKCkpCmNoZWNrKCJubyBoZXJvIGJhbm5lciBlbGVtZW50IiwgImNsYXNzPVwiaGVybyIgbm90IGluIHNyYykKCnByaW50KCJcbj09PSB0eXBvZ3JhcGh5IGRpc2NpcGxpbmUgPT09IikKZmFtcyA9IHNldChyZS5maW5kYWxsKHIiZm9udC1mYW1pbHk6KFteO31dKykiLCBjc3MpKQpjaGVjaygiYXQgbW9zdCAyIGZvbnQgZmFtaWxpZXMiLCBsZW4oZmFtcykgPD0gMiwgZiJ7bGVuKGZhbXMpfToge2ZhbXN9IikKc2l6ZXMgPSBzb3J0ZWQoc2V0KHJlLmZpbmRhbGwociItLXQtKD86bGd8bWR8c218eHMpOihbXGQuXSspcHgiLCBjc3MpKSwKICAgICAgICAgICAgICAga2V5PWxhbWJkYSBzOiBmbG9hdChzLnJzdHJpcCgicHgiKSkpCmNoZWNrKCJib2R5IGZvbnQgc2l6ZXMgYXJlIDMgc3RlcHMgKyAxIGNvbXBhY3Qgc3RlcCBmb3IgYSBkZW5zZSBkYXNoYm9hcmQiLAogICAgICBsZW4oc2l6ZXMpIDw9IDQsIHN0cihzaXplcykpCmNoZWNrKCJ0YWJ1bGFyLW51bXMgdXNlZCBpbnN0ZWFkIG9mIGEgdGhpcmQgbW9ub3NwYWNlIGZvciBudW1iZXJzIiwKICAgICAgImZvbnQtdmFyaWFudC1udW1lcmljOnRhYnVsYXItbnVtcyIgaW4gY3NzKQpjaGVjaygibm8gbGl0ZXJhbCBweCBmb250IHNpemVzIGxlZnQgb3V0c2lkZSB0aGUgc2NhbGUiLAogICAgICBub3QgcmUuc2VhcmNoKHIiZm9udC1zaXplOlxkKyg/OlwuXGQrKT9weCIsIGNzcyksCiAgICAgIHN0cihyZS5maW5kYWxsKHIiZm9udC1zaXplOlxkKyg/OlwuXGQrKT9weCIsIGNzcykpKQpjaGVjaygic2VudGVuY2UgY2FzZSBmb3IgVUkgbGFiZWxzIChubyB0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2UpIiwKICAgICAgInRleHQtdHJhbnNmb3JtOnVwcGVyY2FzZSIgbm90IGluIGNzcykKY2hlY2soIm5vIHRleHQgYmVsb3cgMTNweCIsIGFsbChmbG9hdChzLnJzdHJpcCgicHgiKSkgPj0gMTMgZm9yIHMgaW4gc2l6ZXMpLCBzdHIoc2l6ZXMpKQpjaGVjaygiZGlzcGxheSB0cmFja2luZyB0aWdodGVuZWQgKG5lZ2F0aXZlIGxldHRlci1zcGFjaW5nIG9uIHRoZSBicmFuZCkiLAogICAgICAibGV0dGVyLXNwYWNpbmc6LS4wM2VtIiBpbiBjc3MpCgpwcmludCgiXG49PT0gemVybyBkZWNvcmF0aXZlIFVJIGNsdXR0ZXIgPT09IikKY2hlY2soIm5vIGV5ZWJyb3cgLyBraWNrZXIgY2xhc3NlcyIsIG5vdCByZS5zZWFyY2gociJjbGFzcz1cIlteXCJdKlxiKGV5ZWJyb3d8a2lja2VyKVxiIiwgc3JjKSkKY2hlY2soIm5vIEFMTCBDQVBTIG1pY3JvLWxhYmVscyIsICJ0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2UiIG5vdCBpbiBjc3MpCmNoZWNrKCJubyBudW1iZXJlZCBoZWFkaW5nIHByZWZpeGVzIGluIHRoZSBtYXJrdXAiLAogICAgICBub3QgcmUuc2VhcmNoKHInY2xhc3M9IlteIl0qXGIoc3RlcC1udW18b3JkaW5hbClcYicsIHNyYykpCmNoZWNrKCJ0aGUgbnVtIGNsYXNzIGlzIG9ubHkgdGFibGUgY29sdW1uIGFsaWdubWVudCwgbm90IGEgZGVjb3JhdGl2ZSBvcmRpbmFsIiwKICAgICAgYWxsKCJ0ZXh0LWFsaWduOnJpZ2h0IiBpbiBsbiBvciAidGggY2xhc3M9XCJudW1cIiIgaW4gbG4gb3IgInRkIGNsYXNzPVwibnVtXCIiIGluIGxuCiAgICAgICAgICBmb3IgbG4gaW4gc3JjLnNwbGl0bGluZXMoKSBpZiAnY2xhc3M9Im51bSInIGluIGxuKSwKICAgICAgImEgbnVtIGNsYXNzIGlzIHVzZWQgb3V0c2lkZSB0YWJsZSBhbGlnbm1lbnQiKQpjaGVjaygibm8gZmFrZSBMSVZFIC8gU0NST0xMIGN1ZXMiLCBub3QgcmUuc2VhcmNoKHIiXGIoTElWRXxTQ1JPTEwpXGIiLCBqcykpCmNoZWNrKCJjb3VudGVyIGNoaXBzIGFyZSBwbGFpbiB0ZXh0LCBub3QgY2Fwc3VsZXMiLAogICAgICAiYm9yZGVyLXJhZGl1czoxMXB4IiBub3QgaW4gY3NzIGFuZCAiLmxjZSAuY2hpcHsiIGluIGNzcykKCnByaW50KCJcbj09PSBjb3B5ICYgdHJhbnNpdGlvbiBoeWdpZW5lID09PSIpCmNoZWNrKCJubyB0cmFuc2l0aW9uOmFsbCIsICJ0cmFuc2l0aW9uOmFsbCIgbm90IGluIGNzcyBhbmQgInRyYW5zaXRpb24tYWxsIiBub3QgaW4gY3NzKQpjaGVjaygidHJhbnNpdGlvbnMgbmFtZSBleHBsaWNpdCBwcm9wZXJ0aWVzIiwKICAgICAgYWxsKCJ0cmFuc2l0aW9uOiIgaW4gbG4gYW5kICJ0cmFuc2l0aW9uOmFsbCIgbm90IGluIGxuCiAgICAgICAgICBmb3IgbG4gaW4gY3NzLnNwbGl0bGluZXMoKSBpZiAidHJhbnNpdGlvbjoiIGluIGxuKSkKZHVycyA9IFtpbnQoeCkgZm9yIHggaW4gcmUuZmluZGFsbChyInRyYW5zaXRpb246W147XSo/KFxkezN9KW1zIiwgY3NzKV0KY2hlY2soInRyYW5zaXRpb24gZHVyYXRpb25zIGFyZSBpbiB0aGUgMTQwLTI0MG1zIGJhbmQiLAogICAgICBhbGwoMTQwIDw9IGQgPD0gMjQwIGZvciBkIGluIGR1cnMpLCBzdHIoZHVycykpCmNoZWNrKCJzbW9vdGggZWFzZS1vdXQsIG5ldmVyIGVhc2UtaW4iLAogICAgICAiZWFzZS1pbiIgbm90IGluIGNzcy5yZXBsYWNlKCJlYXNlLWluLW91dCIsICIiKSkKY2hlY2soInByZWZlcnMtcmVkdWNlZC1tb3Rpb24gaG9ub3JlZCIsICJwcmVmZXJzLXJlZHVjZWQtbW90aW9uOnJlZHVjZSIgaW4gY3NzKQpjaGVjaygibm8gZW0tZGFzaCAvIHNwYWNlZCBlbi1kYXNoIGluIHRoZSBjb3B5IiwKICAgICAgIuKAlCIgbm90IGluIGpzIGFuZCAiIOKAkyAiIG5vdCBpbiBqcywgImZvdW5kIGFuIGVtLWRhc2ggaW4gdGhlIEpTIGNvcHkiKQoKcHJpbnQoIlxuPT09IGNvbnRyYXN0ID09PSIpCm0gPSByZS5zZWFyY2gociItLW11dGVkOigjWzAtOWEtZkEtRl17Nn0pIiwgY3NzKQpjaGVjaygibXV0ZWQgdGV4dCB0b2tlbiBkZWZpbmVkIiwgbSBpcyBub3QgTm9uZSkKY2hlY2soIm11dGVkIHRleHQgaXMgZGFyayBlbm91Z2ggb24gdGhlIGxpZ2h0IHN1cmZhY2UgKCM0YTU3NjMgb24gI2ZmZmZmZiDiiYggOC41OjEpIiwKICAgICAgbSBhbmQgbS5ncm91cCgxKS5sb3dlcigpIGluICgiIzRhNTc2MyIsICIjNGY1ZDY5IiksIG0uZ3JvdXAoMSkgaWYgbSBlbHNlICIiKQoKcHJpbnQoIlxuIiArICgiQUxMIENIRUNLUyBQQVNTRUQiIGlmIG5vdCBmYWlscyBlbHNlIGYie2xlbihmYWlscyl9IEZBSUxFRDoge2ZhaWxzfSIpKQpyYWlzZSBTeXN0ZW1FeGl0KDEgaWYgZmFpbHMgZWxzZSAwKQo=
+"""Check the page against the gemini-frontend-design pre-delivery checklist.
+
+The skill: https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design
+Fetched copy: shared/metadata/work/gemini_frontend_design_SKILL.md
+
+This checks the things that can be checked mechanically in the source and
+in the served CSS. The visual pass was done in the browser.
+"""
+import re
+import urllib.request
+from pathlib import Path
+
+P = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+src = P.read_text(encoding="utf-8")
+
+css = src.split('CSS = """', 1)[1].split('"""', 1)[0]
+js = src.split('JS = r"""', 1)[1].split('"""', 1)[0]
+
+fails = []
+
+
+def check(name, cond, detail=""):
+    print(("  PASS  " if cond else "  FAIL  ") + name + (("  " + detail) if not cond else ""))
+    if not cond:
+        fails.append(name)
+
+
+print("=== opening format fit ===")
+check("no full-screen marketing hero (dashboard opens into live content)",
+      "100vh" not in css and "100dvh" not in css and "hero" not in css.lower())
+check("no hero banner element", "class=\"hero" not in src)
+
+print("\n=== typography discipline ===")
+fams = set(re.findall(r"font-family:([^;}]+)", css))
+check("at most 2 font families", len(fams) <= 2, f"{len(fams)}: {fams}")
+sizes = sorted(set(re.findall(r"--t-(?:lg|md|sm|xs):([\d.]+)px", css)),
+               key=lambda s: float(s.rstrip("px")))
+check("body font sizes are 3 steps + 1 compact step for a dense dashboard",
+      len(sizes) <= 4, str(sizes))
+check("tabular-nums used instead of a third monospace for numbers",
+      "font-variant-numeric:tabular-nums" in css)
+check("no literal px font sizes left outside the scale",
+      not re.search(r"font-size:\d+(?:\.\d+)?px", css),
+      str(re.findall(r"font-size:\d+(?:\.\d+)?px", css)))
+check("sentence case for UI labels (no text-transform:uppercase)",
+      "text-transform:uppercase" not in css)
+check("no text below 13px", all(float(s.rstrip("px")) >= 13 for s in sizes), str(sizes))
+check("display tracking tightened (negative letter-spacing on the brand)",
+      "letter-spacing:-.03em" in css)
+
+print("\n=== zero decorative UI clutter ===")
+check("no eyebrow / kicker classes", not re.search(r"class=\"[^\"]*\b(eyebrow|kicker)\b", src))
+check("no ALL CAPS micro-labels", "text-transform:uppercase" not in css)
+check("no numbered heading prefixes in the markup",
+      not re.search(r'class="[^"]*\b(step-num|ordinal)\b', src))
+check("the num class is only table column alignment, not a decorative ordinal",
+      all("text-align:right" in ln or "th class=\"num\"" in ln or "td class=\"num\"" in ln
+          for ln in src.splitlines() if 'class="num"' in ln),
+      "a num class is used outside table alignment")
+check("no fake LIVE / SCROLL cues", not re.search(r"\b(LIVE|SCROLL)\b", js))
+check("counter chips are plain text, not capsules",
+      "border-radius:11px" not in css and ".lce .chip{" in css)
+
+print("\n=== copy & transition hygiene ===")
+check("no transition:all", "transition:all" not in css and "transition-all" not in css)
+check("transitions name explicit properties",
+      all("transition:" in ln and "transition:all" not in ln
+          for ln in css.splitlines() if "transition:" in ln))
+durs = [int(x) for x in re.findall(r"transition:[^;]*?(\d{3})ms", css)]
+check("transition durations are in the 140-240ms band",
+      all(140 <= d <= 240 for d in durs), str(durs))
+check("smooth ease-out, never ease-in",
+      "ease-in" not in css.replace("ease-in-out", ""))
+check("prefers-reduced-motion honored", "prefers-reduced-motion:reduce" in css)
+check("no em-dash / spaced en-dash in the copy",
+      "—" not in js and " – " not in js, "found an em-dash in the JS copy")
+
+print("\n=== contrast ===")
+m = re.search(r"--muted:(#[0-9a-fA-F]{6})", css)
+check("muted text token defined", m is not None)
+check("muted text is dark enough on the light surface (#4a5763 on #ffffff ≈ 8.5:1)",
+      m and m.group(1).lower() in ("#4a5763", "#4f5d69"), m.group(1) if m else "")
+
+print("\n" + ("ALL CHECKS PASSED" if not fails else f"{len(fails)} FAILED: {fails}"))
+raise SystemExit(1 if fails else 0)

@@ -1,1 +1,30 @@
-IyBFRnBjTWF0ZXJpYWwKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrmn5TmgKflt6XoibrooaXlvLrmnb/mnZDotKgKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYFBvbHlpbWlkZWAgfCBzdHJpbmcgfCBQSSB8CnwgYEZSNGAgfCBzdHJpbmcgfCBGUjQgfAp8IGBTdGFpbmxlc3MgU3RlZWxgIHwgc3RyaW5nIHwg6ZKi54mHIHwKfCBgM00gVGFwZWAgfCBzdHJpbmcgfCAzTeWPjOmdouiDtiB8CnwgYEVNSSBTaGllbGRpbmcgRmlsbWAgfCBzdHJpbmcgfCDnlLXno4HlsY/olL3ohpwgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtZnBjLW1hdGVyaWFsLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1mcGMtbWF0ZXJpYWwubWQpCgo=
+# EFpcMaterial
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+柔性工艺补强板材质
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `Polyimide` | string | PI |
+| `FR4` | string | FR4 |
+| `Stainless Steel` | string | 钢片 |
+| `3M Tape` | string | 3M双面胶 |
+| `EMI Shielding Film` | string | 电磁屏蔽膜 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-fpc-material.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-fpc-material.md)
+

@@ -1,1 +1,46 @@
-IyDnrKwgOSDoqrLvvJrpm7vmsaDplovpl5wKCuWFiOikh+e/kiBgbGVzc29uMDBfdG9vbHMubWRg77yIMC4yIOWRvOWPq+agvOW8j+OAgTAuNiDlrozmiJDmqJnmupbjgIEwLjgg5aSx5pWX6KaP5YmH77yJ44CC56ysIDEg6Kqy5Yiw56ysIDgg6Kqy5bey6YCa6YGO77yM6YKj5Lqb5Y2A5aGK5LiN6KaB5YuV44CCCgojIyA5LjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8Cgrpm7vmsaDmjqXpoK0gSjEg6IiH6Zu75rqQ6ZaL6Zec77yaS2V5MSDplbfmjInplovmqZ/vvIxRMeOAgVEy77yIQU8zNDAx77yJ5o6n5Yi26Zu75rGg5oiWIFVTQiDkvpvpm7vliLAgVkND77yMRDIg6K6TIElPNiDoroDmjInpjbXni4DmhYvvvIxUMu+8iDgwNTDvvInnlLEgQkFUX0NPTlRST0wg57aTIFI5IOmOluS9j+mbu+a6kO+8m1I144CBUjExIOWIhuWjk+mHj+mbu+axoOmbu+Wjk++8iEJBVF9BREPvvInvvIxDNeOAgUM2IOa/vuazouOAggoK5Y+D6ICD5ZyW77yaYHJlZmVyZW5jZS93c19ncmlkLnBuZ2DvvIjlrpjmlrnljp/nkIblnJbvvInjgIIKCiMjIDkuMiDlhYPku7bvvIjogIHluKvlt7Lmn6XmlpnomZ/jgIHlt7LlnKjogIHluKvlsIjmoYjlr6bmuKzmjqXohbPoiIfmlrnlkJHvvIkKCuacrOiqsiAxNiDlgIvlhYPku7bvvIzljYDln58geCAzMDDigJM2MzAw44CBeSA4MDDigJMxMDAw44CCCgp8IOS9jeiZnyB8IOWAvCB8IOaWmeiZnyB8IOS9jee9riB8IHJvdCB8IOWCmeiouyB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBKMSB8IFBIMS4yNSAyUO+8iOmbu+axoO+8iSB8IEMyNjg4NzY5IHwgKDM5MCwgOTAwKSB8IDAgfCAgfAp8IFExIHwgQU8zNDAxIHwgQzE1MTI3IHwgKDY2MCwgOTEwKSB8IDAgfCAgfAp8IFEyIHwgQU8zNDAxIHwgQzE1MTI3IHwgKDk1MCwgOTEwKSB8IDAgfCAgfAp8IFQyIHwgODA1MCB8IEMyMTQ2IHwgKDEyNDAsIDkxMCkgfCAwIHwgIHwKfCBLZXkxIHwg5oyJ6Y21IHwgQzcyMDQ3NyB8ICgxNDQwLCA5MDApIHwgMjcwIHwgIHwKfCBEMiB8IEI1ODE5V1MgfCBDMTkxMDIzIHwgKDE2NTAsIDkzMCkgfCAwIHwgIHwKfCBENCB8IEI1ODE5V1MgfCBDMTkxMDIzIHwgKDE5MzAsIDkzMCkgfCAwIHwgIHwKfCBSMSB8IDEwSyB8IEMyNTc0NCB8ICgyMTMwLCA5MTApIHwgMjcwIHwgIHwKfCBSMiB8IDEwMEsgfCBDMjU3NDEgfCAoMjIzMCwgOTEwKSB8IDI3MCB8ICB8CnwgUjUgfCAyMDBLIHwgQzI1NzY0IHwgKDIzMzAsIDkxMCkgfCA5MCB8ICB8CnwgUjkgfCAxSyB8IEMxMTcwMiB8ICgyNTcwLCA5MzApIHwgMCB8ICB8CnwgUjExIHwgMTAwSyB8IEMyNTc0MSB8ICgyNzgwLCA5MTApIHwgOTAgfCAgfAp8IFIxMiB8IDEwSyB8IEMyNTc0NCB8ICgyODgwLCA5MTApIHwgOTAgfCAgfAp8IFIyOSB8IDEwMEsgfCBDMjU3NDEgfCAoMjk4MCwgOTEwKSB8IDI3MCB8ICB8CnwgQzUgfCAxMDBuRiB8IEMzMDczMzEgfCAoMzA4MCwgOTEwKSB8IDI3MCB8ICB8CnwgQzYgfCAxMDBuRiB8IEMzMDczMzEgfCAoMzE4MCwgOTEwKSB8IDkwIHwgIHwKCuaOpee3mu+8iOavj+aUr+iFs+aOpeWTquainee2sui3r+OAgeWTquS6m+iFs+epuuaOpe+8ieW3sue2k+Wvq+WcqOiAgeW4q+eahOeoi+W8j+ijoe+8jOS+neWumOaWueWOn+eQhuWclueUoueUn++8jOiAgeW4q+W3suWcqOiAgeW4q+WwiOahiOmAkOiFs+mpl+itiemBjuOAgumDqOWIhuWFg+S7tueahCBFYXN5RURBIOiFs+iZn+i3n+WumOaWueS4jeWQjO+8iOS+i+WmgiBVU0ItQyDnmoQgQTFCMTLjgIHmjqXpoK3lm7rlrprohbPjgIHkuozmpbXpq5QgMS8yIOiFs+ebuOWPje+8ie+8jOiAgeW4q+aJueaUueaZguacg+aPm+eul++8jOS9oOS4jeeUqOiZleeQhuOAggoKIyMgOS4zIOS9oOimgeWBmueahOS6iwoKMS4gKirplovlsIjmoYgqKu+8iDAuMuOAjOmWi+e3tOe/kuWwiOahiOOAje+8ie+8jOiomOS4iyBzZXNzaW9uSWTjgIIKMi4gKipgaW5pdF9kb2NzLmpzYCoq77yM56K66KqNIGBwYWdlVXVpZGAg5pivIGA2M2Y0NzkxNDJkNTk3Y2RkYOOAggozLiAqKuS+neW6j+Wft+ihjOmAmSAyIOWAi+eoi+W8jyoq77yI5q+P5YCL6YO96KaB5Zue5YKzIGBtaXNtYXRjaGVzOiBbXWAg5omN5YGa5LiL5LiA5YCL77yb5LiN6KaB5pS5IGFyZ3PjgIHkuI3opoHoh6rlt7HliqDlhYPku7bvvInvvJoKICAgMS4gYHsicGF0aCI6ICJpbnZva2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiY29kZUZpbGUiOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC9sZXNzb25zL2NvZGUvbGVzc29uMDlfcGFydDEuanMiLCAiYXJncyI6IHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn0sICJ0aW1lb3V0IjogMTcwMDAwfX1gCiAgIDIuIGB7InBhdGgiOiAiaW52b2tlIiwgImlucHV0IjogeyJzZXNzaW9uIjogIjxzZXNzaW9uSWQ+IiwgImNvZGVGaWxlIjogIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3RyYWluaW5nL3dzLWVzcDMyczMtbGNkMjgvbGVzc29ucy9jb2RlL2xlc3NvbjA5X3BhcnQyLmpzIiwgImFyZ3MiOiB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9LCAidGltZW91dCI6IDE3MDAwMH19YAo0LiAqKuaqouafpSoq77yaYGNoZWNrLmpzYO+8iGB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9YO+8ie+8jOeiuuiqjSBgc2hvcnRlZGAgPSAw44CC57ay6Lev5Y+q5pyJ5LiA56uv55qEIGBTSE9XREFORExJTkdgIOWcqOWIpeeahOWNgOWhiueVq+WlveS5i+WJjeaYr+ato+W4uOeahO+8m+WFtuS7luitpuWRiuimgeWvq+WHuuS+huOAggo1LiAqKumXnCBzZXNzaW9uKirvvIznhafnrKwgMCDoqrIgMC42IOWbnuWgse+8iOaWmeiZn+Whq+S4iuihqOWNs+WPr++8ieOAggoK5Ye654++6Yyv6Kqk77ya54WnIDAuOO+8jOWQjOS4gOWAi+mMr+iqpCAyIOasoeWwseWBnO+8jOWbnuWgsemMr+iqpOS7o+eivOiIh+WOn+aWh+OAgueoi+W8j+WbniBgZGVzaWduYXRvciBkaWQgbm90IHN0aWNrYCDmiJYgYGlzIGFscmVhZHkgb24gdGhlIHBhZ2VgIOaZguS5n+WBnOS4i+WbnuWgse+8jOS4jeimgeiHquW3sSBjbGVhcl9yZWdpb27jgIIK
+# 第 9 課：電池開關
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課到第 8 課已通過，那些區塊不要動。
+
+## 9.1 這塊電路在做什麼
+
+電池接頭 J1 與電源開關：Key1 長按開機，Q1、Q2（AO3401）控制電池或 USB 供電到 VCC，D2 讓 IO6 讀按鍵狀態，T2（8050）由 BAT_CONTROL 經 R9 鎖住電源；R5、R11 分壓量電池電壓（BAT_ADC），C5、C6 濾波。
+
+參考圖：`reference/ws_grid.png`（官方原理圖）。
+
+## 9.2 元件（老師已查料號、已在老師專案實測接腳與方向）
+
+本課 16 個元件，區域 x 300–6300、y 800–1000。
+
+| 位號 | 值 | 料號 | 位置 | rot | 備註 |
+|---|---|---|---|---|---|
+| J1 | PH1.25 2P（電池） | C2688769 | (390, 900) | 0 |  |
+| Q1 | AO3401 | C15127 | (660, 910) | 0 |  |
+| Q2 | AO3401 | C15127 | (950, 910) | 0 |  |
+| T2 | 8050 | C2146 | (1240, 910) | 0 |  |
+| Key1 | 按鍵 | C720477 | (1440, 900) | 270 |  |
+| D2 | B5819WS | C191023 | (1650, 930) | 0 |  |
+| D4 | B5819WS | C191023 | (1930, 930) | 0 |  |
+| R1 | 10K | C25744 | (2130, 910) | 270 |  |
+| R2 | 100K | C25741 | (2230, 910) | 270 |  |
+| R5 | 200K | C25764 | (2330, 910) | 90 |  |
+| R9 | 1K | C11702 | (2570, 930) | 0 |  |
+| R11 | 100K | C25741 | (2780, 910) | 90 |  |
+| R12 | 10K | C25744 | (2880, 910) | 90 |  |
+| R29 | 100K | C25741 | (2980, 910) | 270 |  |
+| C5 | 100nF | C307331 | (3080, 910) | 270 |  |
+| C6 | 100nF | C307331 | (3180, 910) | 90 |  |
+
+接線（每支腳接哪條網路、哪些腳空接）已經寫在老師的程式裡，依官方原理圖產生，老師已在老師專案逐腳驗證過。部分元件的 EasyEDA 腳號跟官方不同（例如 USB-C 的 A1B12、接頭固定腳、二極體 1/2 腳相反），老師批改時會換算，你不用處理。
+
+## 9.3 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **依序執行這 2 個程式**（每個都要回傳 `mismatches: []` 才做下一個；不要改 args、不要自己加元件）：
+   1. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson09_part1.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   2. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson09_part2.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+4. **檢查**：`check.js`（`{"page": "63f479142d597cdd"}`），確認 `shorted` = 0。網路只有一端的 `SHOWDANDLING` 在別的區塊畫好之前是正常的；其他警告要寫出來。
+5. **關 session**，照第 0 課 0.6 回報（料號填上表即可）。
+
+出現錯誤：照 0.8，同一個錯誤 2 次就停，回報錯誤代碼與原文。程式回 `designator did not stick` 或 `is already on the page` 時也停下回報，不要自己 clear_region。

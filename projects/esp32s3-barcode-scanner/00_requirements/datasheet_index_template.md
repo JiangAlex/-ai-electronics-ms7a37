@@ -1,1 +1,26 @@
-IyBkYXRhc2hlZXRzX2luZGV4Lm1kIOevhOacrAoK55So5rOV77ya5pS+5Zyo6IiHIGRhdGFzaGVldCDmqpTmoYjlkIzkuIDnm67pjITvvIjlsIjmoYgg4oaSIGAwMV9yZXNlYXJjaC9kcmFmdHMvYO+8m+i3qOWwiOahiCDihpIgYGRvY3MvcmVmZXJlbmNlL2DvvInjgIIK5q+P5paw5aKe5oiW5pu05paw5LiA5Lu95paH5Lu25bCx5Zyo6KGo5pyr6L+95Yqg77yP5pu05paw5LiA5YiX44CCKirkuI3lvpfopobok4vml6LmnInliJcqKu+8iOabtOaWsOeJiOacrO+8neaWsOWinuS4gOWIl++8jOS4puWcqOiIiuWIl+iou+iomOOAjOW3suiiqyA85paw5qqU5ZCNPiDlj5bku6PjgI3vvInjgIIKCi0tLQoKIyBEYXRhc2hlZXQg6IiH5Y+D6ICD5paH5Lu257Si5byVCgrlsIjmoYjvvJo85bCI5qGI5ZCNPuOAgOOAgOe2reitt+iAhe+8mjzop5LoibI+44CA44CA5pyA5b6M5pu05paw77yaWVlZWS1NTS1ERAoKfCDmlpnomZ/vvI/lnovomZ8gfCDmqpTlkI0gfCDpoZ7lnosgfCDkvpvmh4nllYYgfCDniYjmnKzvvI/kuIvovInml6XmnJ8gfCDkvobmupDntrLlnYAgfCBTSEEtMjU2IHwg55So6YCU77yI5ZOq6aGG5YWD5Lu277yP5ZOq5qKd6Zu76Lev77yJIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18CnwgQ0wyMUEyMjZNQVFOTk5FIHwgZGF0YXNoZWV0X3NhbXN1bmdfY2wyMWEyMjZtYXFubm5lX3IwMS5wZGYgfCBkYXRhc2hlZXQgfCBTYW1zdW5nIHwgcjAxIC8gMjAyNjA4MjAgfCBodHRwczovL+KApiB8IGA5ZjJj4oCmYCB8IEMyMO+8j0MyMe+8j0MyMu+8j0MyMyDpm7vmupDpm7vlrrkgMjIgwrVGIDA2MDMgfAp8IFRQUzYzMDIwIHwgZGF0YXNoZWV0X3RpX3RwczYzMDIwX3NsdnM5MTZpXzIwMjMwOC5wZGYgfCBkYXRhc2hlZXQgfCBUSSB8IFNMVlM5MTZJIC8gMjAyMzA4IHwgaHR0cHM6Ly/igKYgfCBgYTcxYuKApmAgfCBVMyDpm7vmupAgSUPvvIjCsTAuNSBB77yJIHwKCi0tLQoKIyMg6KaP5YmHCgoxLiDmr4/liJfjgIznlKjpgJTjgI3mrITkuI3lj6/nlZnnqbrigJTigJTpgJnmmK/lvoznuozmn6XorYnjgIzmn5DmlpnomZ/nmoQgZGF0YXNoZWV0IOWcqOWTquOAjeeahOWFpeWPo+OAggoyLiBTSEEtMjU2IOW/heWhq+OAgueUqOS+hui+qOitmOWQjOaqlOeVsOWQjeiIh+eJiOacrOa3t+a3huOAggozLiDmlrDlop7mqpTmoYjlv4XpoIjlkIzmmYLnrKblkIjmqpTlkI3opo/nr4TvvJpgPOmhnuWeiz5fPOS+m+aHieWVhj5fPOaWmeiZn+aIluWei+iZnz5fPOeJiOacrOaIluaXpeacnz4uPGV4dD5g44CCCjQuIOWQjOWQjeWFg+S7tueahOS4jeWQjOeJiOacrCDihpIg5ZCE6Ieq5LiA5YiX77yM5LiN6KaB6KaG6JOL44CCCjUuIOe0ouW8leihqOiIh+Wvpumam+aqlOahiOS4jeS4gOiHtOaZgu+8jOWcqOWbnuWgseS4rem7nuWQje+8jOS4jeW+l+iHquihjOaMkeS4gOWAi+eJiOacrOeVtuacgOaWsOeJiOOAggo2LiDlkIzlkI0gUERGIOiIh+WFtiBPQ1Ig5paH5a2X5qqU5L2/55SoKirlrozlhajnm7jlkIwqKueahCBiYXNlIG5hbWXvvIjlg4Xlia/mqpTlkI3kuI3lkIzvvInjgIIK
+# datasheets_index.md 範本
+
+用法：放在與 datasheet 檔案同一目錄（專案 → `01_research/drafts/`；跨專案 → `docs/reference/`）。
+每新增或更新一份文件就在表末追加／更新一列。**不得覆蓋既有列**（更新版本＝新增一列，並在舊列註記「已被 <新檔名> 取代」）。
+
+---
+
+# Datasheet 與參考文件索引
+
+專案：<專案名>　　維護者：<角色>　　最後更新：YYYY-MM-DD
+
+| 料號／型號 | 檔名 | 類型 | 供應商 | 版本／下載日期 | 來源網址 | SHA-256 | 用途（哪顆元件／哪條電路） |
+|---|---|---|---|---|---|---|---|
+| CL21A226MAQNNNE | datasheet_samsung_cl21a226maqnnne_r01.pdf | datasheet | Samsung | r01 / 20260820 | https://… | `9f2c…` | C20／C21／C22／C23 電源電容 22 µF 0603 |
+| TPS63020 | datasheet_ti_tps63020_slvs916i_202308.pdf | datasheet | TI | SLVS916I / 202308 | https://… | `a71b…` | U3 電源 IC（±0.5 A） |
+
+---
+
+## 規則
+
+1. 每列「用途」欄不可留空——這是後續查證「某料號的 datasheet 在哪」的入口。
+2. SHA-256 必填。用來辨識同檔異名與版本混淆。
+3. 新增檔案必須同時符合檔名規範：`<類型>_<供應商>_<料號或型號>_<版本或日期>.<ext>`。
+4. 同名元件的不同版本 → 各自一列，不要覆蓋。
+5. 索引表與實際檔案不一致時，在回報中點名，不得自行挑一個版本當最新版。
+6. 同名 PDF 與其 OCR 文字檔使用**完全相同**的 base name（僅副檔名不同）。

@@ -1,1 +1,15 @@
-IyBURGlmZmVyZW50aWFsUGFpcldpcmUg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCiMjIyDnpLrkvosgMQoKYGBgCnsidHlwZSI6IkRJRkZFUkVOVElBTF9QQUlSIiwidGlja2V0Ijo0MDUsImlkIjoiW1wiRElGRkVSRU5USUFMX1BBSVJcIixcIkRQMVwiXSJ9fHx7InBvc2l0aXZlTmV0IjoiJDFOMSIsIm5lZ2F0aXZlTmV0IjoiJDFOMiJ9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gU0lNVUxBVElPTl9TQ0gg5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTl9TQ0gubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OX1NDSC9kaWZmZXJlbnRpYWxfcGFpci5tZCkKCg==
+# TDifferentialPairWire 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"DIFFERENTIAL_PAIR","ticket":405,"id":"[\"DIFFERENTIAL_PAIR\",\"DP1\"]"}||{"positiveNet":"$1N1","negativeNet":"$1N2"}
+```
+
+## 返回文档
+
+- [返回 SIMULATION_SCH 汇总](../../documents/SIMULATION_SCH.md)
+- [查看图元定义](../../primitives/SIMULATION_SCH/differential_pair.md)
+

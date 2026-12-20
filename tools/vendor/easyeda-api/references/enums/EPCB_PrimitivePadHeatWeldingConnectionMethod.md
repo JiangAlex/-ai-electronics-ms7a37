@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVQYWRIZWF0V2VsZGluZ0Nvbm5lY3Rpb25NZXRob2QgZW51bQoKUGFkIGhlYXQgd2VsZGluZyBjb25uZWN0aW9uIG1ldGhvZAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRVBDQl9QcmltaXRpdmVQYWRIZWF0V2VsZGluZ0Nvbm5lY3Rpb25NZXRob2QKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkRJUkVDVFxfQ09OTkVDVEVECgo8L3RkPjx0ZD4KCmAnRGlyZWN0LWNvbm5lY3RlZCdgCgo8L3RkPjx0ZD4KCuebtOi/ngoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRElWRVJHRU5UCgo8L3RkPjx0ZD4KCmAnRGl2ZXJnZW50J2AKCjwvdGQ+PHRkPgoK5Y+R5pWjCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpOT05cX0NPTk5FQ1RFRAoKPC90ZD48dGQ+CgpgJ05vbi1jb25uZWN0ZWQnYAoKPC90ZD48dGQ+Cgrml6Dov57mjqUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# EPCB\_PrimitivePadHeatWeldingConnectionMethod enum
+
+Pad heat welding connection method
+
+## Signature
+
+```typescript
+enum EPCB_PrimitivePadHeatWeldingConnectionMethod
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+DIRECT\_CONNECTED
+
+</td><td>
+
+`'Direct-connected'`
+
+</td><td>
+
+直连
+
+</td></tr>
+<tr><td>
+
+DIVERGENT
+
+</td><td>
+
+`'Divergent'`
+
+</td><td>
+
+发散
+
+</td></tr>
+<tr><td>
+
+NON\_CONNECTED
+
+</td><td>
+
+`'Non-connected'`
+
+</td><td>
+
+无连接
+
+</td></tr>
+</tbody></table>

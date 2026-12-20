@@ -1,1 +1,306 @@
-IyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtIGludGVyZmFjZQoKU2ltdWxhdGlvbiBtb2RlbCBwcm9wZXJ0aWVzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfU2ltdWxhdGlvbk1vZGVsSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2xhc3NpZmljYXRpb24/XSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBDbGFzc2lmaWNhdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rlc2NyaXB0aW9uP10oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBEZXNjcmlwdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlUeXBlXSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKYHJlYWRvbmx5YAoKPC90ZD48dGQ+CgpbRUxJQlxfTGlicmFyeVR5cGUuU0lNVUxBVElPTlxfTU9ERUxcX05HU1BJQ0VdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpIFx8IFtFTElCXF9MaWJyYXJ5VHlwZS5TSU1VTEFUSU9OXF9NT0RFTFxfU0lNVUxJREVdKC4uL2VudW1zL0VMSUJfTGlicmFyeVR5cGUubWQpCgo8L3RkPjx0ZD4KCkxpYnJhcnkgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkXSguL0lMSUJfU2ltdWxhdGlvbk1vZGVsSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWxDYXRlZ29yeV0oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNpbXVsYXRpb24gbW9kZWwgY2F0ZWdvcnkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlbERhdGFdKC4vSUxJQl9TaW11bGF0aW9uTW9kZWxJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpTaW11bGF0aW9uIG1vZGVsIGRhdGEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttb2RlbFBpbl0oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNpbXVsYXRpb24gbW9kZWwgcGluCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZV0oLi9JTElCX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClNpbXVsYXRpb24gbW9kZWwgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSUxJQl9TaW11bGF0aW9uTW9kZWxJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9TaW11bGF0aW9uTW9kZWxUeXBlXSguLi9lbnVtcy9FTElCX1NpbXVsYXRpb25Nb2RlbFR5cGUubWQpCgo8L3RkPjx0ZD4KClNpbXVsYXRpb24gbW9kZWwgdHlwZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3V1aWRdKC4vSUxJQl9TaW11bGF0aW9uTW9kZWxJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpTaW11bGF0aW9uIG1vZGVsIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY2xhc3NpZmljYXRpb24KCiMgSUxJQlxfU2ltdWxhdGlvbk1vZGVsSXRlbS5jbGFzc2lmaWNhdGlvbiBwcm9wZXJ0eQoKQ2xhc3NpZmljYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjbGFzc2lmaWNhdGlvbj86IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbEl0ZW0uZGVzY3JpcHRpb24gcHJvcGVydHkKCkRlc2NyaXB0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzY3JpcHRpb24/OiBzdHJpbmc7CmBgYAoKIyMjIGxpYnJhcnl0eXBlCgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubGlicmFyeVR5cGUgcHJvcGVydHkKCkxpYnJhcnkgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5IGxpYnJhcnlUeXBlOiBFTElCX0xpYnJhcnlUeXBlLlNJTVVMQVRJT05fTU9ERUxfTkdTUElDRSB8IEVMSUJfTGlicmFyeVR5cGUuU0lNVUxBVElPTl9NT0RFTF9TSU1VTElERTsKYGBgCgojIyMgbGlicmFyeXV1aWQKCiMgSUxJQlxfU2ltdWxhdGlvbk1vZGVsSXRlbS5saWJyYXJ5VXVpZCBwcm9wZXJ0eQoKVVVJRCBvZiB0aGUgbGlicmFyeSBpdCBiZWxvbmdzIHRvCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGlicmFyeVV1aWQ6IHN0cmluZzsKYGBgCgojIyMgbW9kZWxjYXRlZ29yeQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtLm1vZGVsQ2F0ZWdvcnkgcHJvcGVydHkKClNpbXVsYXRpb24gbW9kZWwgY2F0ZWdvcnkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptb2RlbENhdGVnb3J5OiBzdHJpbmc7CmBgYAoKIyMjIG1vZGVsZGF0YQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtLm1vZGVsRGF0YSBwcm9wZXJ0eQoKU2ltdWxhdGlvbiBtb2RlbCBkYXRhCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxEYXRhOiBzdHJpbmc7CmBgYAoKIyMjIG1vZGVscGluCgojIElMSUJcX1NpbXVsYXRpb25Nb2RlbEl0ZW0ubW9kZWxQaW4gcHJvcGVydHkKClNpbXVsYXRpb24gbW9kZWwgcGluCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWxQaW46IHN0cmluZzsKYGBgCgojIyMgbmFtZQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtLm5hbWUgcHJvcGVydHkKClNpbXVsYXRpb24gbW9kZWwgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5hbWU6IHN0cmluZzsKYGBgCgojIyMgdHlwZQoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtLnR5cGUgcHJvcGVydHkKClNpbXVsYXRpb24gbW9kZWwgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6IEVMSUJfU2ltdWxhdGlvbk1vZGVsVHlwZTsKYGBgCgojIyMgdXVpZAoKIyBJTElCXF9TaW11bGF0aW9uTW9kZWxJdGVtLnV1aWQgcHJvcGVydHkKClNpbXVsYXRpb24gbW9kZWwgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnV1aWQ6IHN0cmluZzsKYGBgCg==
+# ILIB\_SimulationModelItem interface
+
+Simulation model properties
+
+## Signature
+
+```typescript
+interface ILIB_SimulationModelItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[classification?](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ Classification
+
+</td></tr>
+<tr><td>
+
+[description?](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Description
+
+</td></tr>
+<tr><td>
+
+[libraryType](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[ELIB\_LibraryType.SIMULATION\_MODEL\_NGSPICE](../enums/ELIB_LibraryType.md) \| [ELIB\_LibraryType.SIMULATION\_MODEL\_SIMULIDE](../enums/ELIB_LibraryType.md)
+
+</td><td>
+
+Library type
+
+</td></tr>
+<tr><td>
+
+[libraryUuid](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+UUID of the library it belongs to
+
+</td></tr>
+<tr><td>
+
+[modelCategory](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Simulation model category
+
+</td></tr>
+<tr><td>
+
+[modelData](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Simulation model data
+
+</td></tr>
+<tr><td>
+
+[modelPin](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Simulation model pin
+
+</td></tr>
+<tr><td>
+
+[name](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Simulation model name
+
+</td></tr>
+<tr><td>
+
+[type](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_SimulationModelType](../enums/ELIB_SimulationModelType.md)
+
+</td><td>
+
+Simulation model type
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_SimulationModelItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Simulation model UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### classification
+
+# ILIB\_SimulationModelItem.classification property
+
+Classification
+
+## Signature
+
+```typescript
+classification?: Array<string>;
+```
+
+### description
+
+# ILIB\_SimulationModelItem.description property
+
+Description
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### librarytype
+
+# ILIB\_SimulationModelItem.libraryType property
+
+Library type
+
+## Signature
+
+```typescript
+readonly libraryType: ELIB_LibraryType.SIMULATION_MODEL_NGSPICE | ELIB_LibraryType.SIMULATION_MODEL_SIMULIDE;
+```
+
+### libraryuuid
+
+# ILIB\_SimulationModelItem.libraryUuid property
+
+UUID of the library it belongs to
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### modelcategory
+
+# ILIB\_SimulationModelItem.modelCategory property
+
+Simulation model category
+
+## Signature
+
+```typescript
+modelCategory: string;
+```
+
+### modeldata
+
+# ILIB\_SimulationModelItem.modelData property
+
+Simulation model data
+
+## Signature
+
+```typescript
+modelData: string;
+```
+
+### modelpin
+
+# ILIB\_SimulationModelItem.modelPin property
+
+Simulation model pin
+
+## Signature
+
+```typescript
+modelPin: string;
+```
+
+### name
+
+# ILIB\_SimulationModelItem.name property
+
+Simulation model name
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### type
+
+# ILIB\_SimulationModelItem.type property
+
+Simulation model type
+
+## Signature
+
+```typescript
+type: ELIB_SimulationModelType;
+```
+
+### uuid
+
+# ILIB\_SimulationModelItem.uuid property
+
+Simulation model UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

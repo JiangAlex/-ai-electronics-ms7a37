@@ -1,1 +1,61 @@
-IyBJRE1UXF9Tb3VyY2VQY2JVcGRhdGVSZXN1bHQgaW50ZXJmYWNlCgrkv67mlLkgUENCIOe7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX1NvdXJjZVBjYlVwZGF0ZVJlc3VsdApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbcGNiTmFtZV0oLi9JRE1UX1NvdXJjZVBjYlVwZGF0ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5L+u5pS55ZCO55qEIFBDQiDlkI3np7AKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgcGNibmFtZQoKIyBJRE1UXF9Tb3VyY2VQY2JVcGRhdGVSZXN1bHQucGNiTmFtZSBwcm9wZXJ0eQoK5L+u5pS55ZCO55qEIFBDQiDlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JOYW1lOiBzdHJpbmc7CmBgYAo=
+# IDMT\_SourcePcbUpdateResult interface
+
+修改 PCB 结果
+
+## Signature
+
+```typescript
+interface IDMT_SourcePcbUpdateResult
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[pcbName](./IDMT_SourcePcbUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+修改后的 PCB 名称
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### pcbname
+
+# IDMT\_SourcePcbUpdateResult.pcbName property
+
+修改后的 PCB 名称
+
+## Signature
+
+```typescript
+pcbName: string;
+```

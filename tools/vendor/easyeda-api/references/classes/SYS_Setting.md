@@ -1,1 +1,134 @@
-IyBTWVNcX1NldHRpbmcgY2xhc3MKClN5c3RlbSAvIHNldHRpbmdzIGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX1NldHRpbmcKYGBgCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0SkxDQ29sb3JTaWxrRW5hYmxlZCgpXSguL1NZU19TZXR0aW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5bmmK/lkKblkK/nlKjlmInnq4vliJvlvanoibLkuJ3ljbDlt6XoiboKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyZXN0b3JlRGVmYXVsdCgpXSguL1NZU19TZXR0aW5nLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBSZXN0b3JlIGFsbCBkZWZhdWx0IHNldHRpbmdzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRqbGNjb2xvcnNpbGtlbmFibGVkCgojIFNZU1xfU2V0dGluZy5nZXRKTENDb2xvclNpbGtFbmFibGVkKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgo+IFdhcm5pbmc6IFRoaXMgQVBJIGlzIG5vdyBvYnNvbGV0ZS4KPgo+IOS4tOaXtuaOpeWPo++8iOaPkuWFpeWbvueJhyBQQ0Ig6L+B56e75omT6YCa5rWB56iL55So77yJ77ya562J57uf5LiA6K6+572u5o6l5Y+j6JC95Zyw5ZCO5Yig6Zmk5pu/5o2i77yM6K+35bC95b+r6L+B56e777yM5Yu/5Zyo5paw5Yqf6IO95Lit57un57ut5L6d6LWWCgrojrflj5bmmK/lkKblkK/nlKjlmInnq4vliJvlvanoibLkuJ3ljbDlt6XoiboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRKTENDb2xvclNpbGtFbmFibGVkKCk6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5piv5ZCm5ZCv55So77yb6K+75Y+W5aSx6LSl6L+U5ZueIGBmYWxzZWAKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8g5Yaz5a6aIFVJIOaYr+WQpuaYvuekuuOAjOaUvue9ruWOn+Wbvu+8iOecn+W9qe+8ieOAjeWLvumAiemhuQpjb25zdCBlbmFibGVkID0gYXdhaXQgZWRhLnN5c19TZXR0aW5nLmdldEpMQ0NvbG9yU2lsa0VuYWJsZWQoKTsKaWYgKGVuYWJsZWQpIHsKCWNvbnNvbGUubG9nKCflvanoibLkuJ3ljbDlt6Xoibrlt7LlkK/nlKgnKTsKfQpgYGAKCiMjIyByZXN0b3JlZGVmYXVsdAoKIyBTWVNcX1NldHRpbmcucmVzdG9yZURlZmF1bHQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClJlc3RvcmUgYWxsIGRlZmF1bHQgc2V0dGluZ3MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXN0b3JlRGVmYXVsdCgpOiBQcm9taXNlPGJvb2xlYW4+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7Ym9vbGVhbiZndDsKCldoZXRoZXIgdGhlIG9wZXJhdGlvbiBpcyBzdWNjZXNzZnVsCgojIyBSZW1hcmtzCgpSZXN0b3JlcyBhbGwgRURBIHNldHRpbmdzIHRvIHRoZWlyIGRlZmF1bHQgc3RhdGUuIFRoaXMgb3BlcmF0aW9uIHdpbGwgbG9zZSBhbGwgc2V0dGluZ3MuIFBsZWFzZSBwYXkgc3BlY2lhbCBhdHRlbnRpb24gd2hlbiBjYWxsaW5nIGl0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWFiOWItumAoOS4gOS4quWPr+inguWvn+eahOiHquWumuS5ieiuvue9ru+8muWQkeWtl+S9k+eZveWQjeWNleWKoOWFpea8lOekuuWtl+S9kwphd2FpdCBlZGEuc3lzX0ZvbnRNYW5hZ2VyLmFkZEZvbnQoJ+WYieeri+WIm+ekuuS+i1/mgaLlpI3pu5jorqTmvJTnpLrlrZfkvZMnKTsKY29uc3QgYmVmb3JlID0gYXdhaXQgZWRhLnN5c19Gb250TWFuYWdlci5nZXRGb250c0xpc3QoKTsKY29uc29sZS5sb2coJ+aBouWkjeWJjea8lOekuuWtl+S9k+WcqOWIl+ihqOS4re+8micsIGJlZm9yZS5pbmNsdWRlcygn5ZiJ56uL5Yib56S65L6LX+aBouWkjem7mOiupOa8lOekuuWtl+S9kycpKTsKCi8vIDIuIOWFqOWxgOaBouWkjem7mOiupOiuvue9ru+8iOW8guatpeaTjeS9nO+8jOi/lOWbnuaYr+WQpuaIkOWKn++8m+aJgOacieiHquWumuS5ieiuvue9ruWwhuiiq+a4hemZpO+8iQpjb25zdCBvayA9IGF3YWl0IGVkYS5zeXNfU2V0dGluZy5yZXN0b3JlRGVmYXVsdCgpOwpjb25zb2xlLmxvZygn5oGi5aSN6buY6K6k6K6+572u6L+U5Zue77yaJywgb2spOwoKLy8gMy4g5aSN5p+l5ryU56S65a2X5L2T5piv5ZCm5bey6ZqP6K6+572u5LiA6LW36KKr5riF6ZmkCmNvbnN0IGFmdGVyID0gYXdhaXQgZWRhLnN5c19Gb250TWFuYWdlci5nZXRGb250c0xpc3QoKTsKY29uc29sZS5sb2coJ+aBouWkjeWQjua8lOekuuWtl+S9k+WcqOWIl+ihqOS4re+8micsIGFmdGVyLmluY2x1ZGVzKCflmInnq4vliJvnpLrkvotf5oGi5aSN6buY6K6k5ryU56S65a2X5L2TJykpOwoKLy8gNC4g5YWc5bqV5riF55CG77ya6Iul5a2X5L2T55m95ZCN5Y2V5LiN5Y+X5pys5o6l5Y+j5b2x5ZON77yM5omL5Yqo56e76Zmk5ryU56S65a2X5L2T77yM5L+d6K+B5YeA6Zu25Y+Y5pu0CmF3YWl0IGVkYS5zeXNfRm9udE1hbmFnZXIuZGVsZXRlRm9udCgn5ZiJ56uL5Yib56S65L6LX+aBouWkjem7mOiupOa8lOekuuWtl+S9kycpOwpgYGAK
+# SYS\_Setting class
+
+System / settings class
+
+## Signature
+
+```typescript
+class SYS_Setting
+```
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getJLCColorSilkEnabled()](./SYS_Setting.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取是否启用嘉立创彩色丝印工艺
+
+</td></tr>
+<tr><td>
+
+[restoreDefault()](./SYS_Setting.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Restore all default settings
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### getjlccolorsilkenabled
+
+# SYS\_Setting.getJLCColorSilkEnabled() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+> Warning: This API is now obsolete.
+>
+> 临时接口（插入图片 PCB 迁移打通流程用）：等统一设置接口落地后删除替换，请尽快迁移，勿在新功能中继续依赖
+
+获取是否启用嘉立创彩色丝印工艺
+
+## Signature
+
+```typescript
+function getJLCColorSilkEnabled(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+是否启用；读取失败返回 `false`
+
+## Remarks
+
+ADD since EDA v5
+
+## Example
+
+```javascript
+// 决定 UI 是否显示「放置原图（真彩）」勾选项
+const enabled = await eda.sys_Setting.getJLCColorSilkEnabled();
+if (enabled) {
+	console.log('彩色丝印工艺已启用');
+}
+```
+
+### restoredefault
+
+# SYS\_Setting.restoreDefault() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Restore all default settings
+
+## Signature
+
+```typescript
+function restoreDefault(): Promise<boolean>;
+```
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+Whether the operation is successful
+
+## Remarks
+
+Restores all EDA settings to their default state. This operation will lose all settings. Please pay special attention when calling it
+
+## Example
+
+```javascript
+// 1. 先制造一个可观察的自定义设置：向字体白名单加入演示字体
+await eda.sys_FontManager.addFont('嘉立创示例_恢复默认演示字体');
+const before = await eda.sys_FontManager.getFontsList();
+console.log('恢复前演示字体在列表中：', before.includes('嘉立创示例_恢复默认演示字体'));
+
+// 2. 全局恢复默认设置（异步操作，返回是否成功；所有自定义设置将被清除）
+const ok = await eda.sys_Setting.restoreDefault();
+console.log('恢复默认设置返回：', ok);
+
+// 3. 复查演示字体是否已随设置一起被清除
+const after = await eda.sys_FontManager.getFontsList();
+console.log('恢复后演示字体在列表中：', after.includes('嘉立创示例_恢复默认演示字体'));
+
+// 4. 兜底清理：若字体白名单不受本接口影响，手动移除演示字体，保证净零变更
+await eda.sys_FontManager.deleteFont('嘉立创示例_恢复默认演示字体');
+```

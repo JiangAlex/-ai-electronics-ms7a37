@@ -1,1 +1,14 @@
-IyBQTkxcX1ByaW1pdGl2ZVRleHQgY2xhc3MKCumdouadvyAvIOaWh+acrOWbvuWFg+exuwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzIFBOTF9QcmltaXRpdmVUZXh0IGltcGxlbWVudHMgSVBOTF9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVBOTFxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lQTkxfUHJpbWl0aXZlQVBJLm1kKQoKIyMgUmVtYXJrcwoK5paH5pys5Zu+5YWD55qE5aKe5Yig5pS55p+l77yb5Z2Q5qCH5Li655S75biD5Z2Q5qCH77yIcHjjgIFZIOi9tOWQkeS4iuS4uuato++8iQ==
+# PNL\_PrimitiveText class
+
+面板 / 文本图元类
+
+## Signature
+
+```typescript
+class PNL_PrimitiveText implements IPNL_PrimitiveAPI
+```
+**Implements:** [IPNL\_PrimitiveAPI](../interfaces/IPNL_PrimitiveAPI.md)
+
+## Remarks
+
+文本图元的增删改查；坐标为画布坐标（px、Y 轴向上为正）

@@ -1,1 +1,94 @@
-IiIiQWRkIGFuIExDRSBtYXN0ZXIgbGFtcCBhYm92ZSB0aGUgcGVyLXJvbGUgcm93cy4KCk93bmVyIHJlcXVlc3QgKDIwMjYtMTItMjApOgogICAg6Zui57eaIGdhdGV3YXkgaW5hY3RpdmUuIOeUqCBMQ0Ug5LiN5bCx5Y+v5Lul6KGo56S6LAogICAg5pyA5LiK5Y+v5LulIExDRSDooajnpLogQWdlbnQgc3RhdHVzLCDntIXntqAsIOWGjeS4i+S4gOaqlOaYr+WQhOinkuiJsgoKRGVzaWduOgogICogdGhlIHBhbmVsIGdldHMgYSBtYXN0ZXIgcm93IGF0IHRoZSB2ZXJ5IHRvcDogb25lIGJpZyBMQ0UgbGFtcCB0aGF0IHNob3dzCiAgICB0aGUgb3ZlcmFsbCBhZ2VudCBzdGF0dXMgKHJlZCAvIGFtYmVyIC8gZ3JlZW4gLyBncmV5KSwgd2l0aCBhIHNob3J0CiAgICBzdW1tYXJ5IG9mIGhvdyBtYW55IHJvbGVzIGFyZSBpbiBlYWNoIHN0YXRlCiAgKiBiZWxvdyBpdCB0aGUgaW5kaXZpZHVhbCByb2xlcyBrZWVwIHRoZWlyIG93biBzbWFsbCBMRURzLCB1bmNoYW5nZWQKICAqIHRoZSBtYXN0ZXIgbGFtcCBpcyB0aGUgInN5c3RlbSIgbGV2ZWw7IHRoZSByb3dzIGFyZSB0aGUgImNoYW5uZWwiIGxldmVsCgpPdmVyYWxsIHJ1bGUgKHdvcnN0IHN0YXRlIHdpbnMpOgogICAgYW55IHJvbGUgYmFkL3N0dWNrL29mZmxpbmUgIC0+IHJlZCAgICAoc29tZXRoaW5nIGlzIHdyb25nKQogICAgZWxzZSBhbnkgcm9sZSB3YWl0aW5nICAgICAgICAtPiBhbWJlciAgKHNvbWV0aGluZyBuZWVkcyB0aGUgb3duZXIpCiAgICBlbHNlIGFueSByb2xlIHJ1bm5pbmcgICAgICAgIC0+IGdyZWVuICAod29yayBpbiBwcm9ncmVzcykKICAgIGVsc2UgICAgICAgICAgICAgICAgICAgICAgICAgIC0+IGdyZXkgICAoYWxsIGlkbGUpCgoib2ZmbGluZSIgaXMgcmVkIG9uIHB1cnBvc2U6IGEgZ2F0ZXdheSB0aGF0IGlzIG5vdCBhbnN3ZXJpbmcgaXMgYSBmYXVsdCBvZgp0aGUgd29ya3N0YXRpb24sIG5vdCBhIG5vcm1hbCBpZGxlIHN0YXRlLiBJdCB1c2VkIHRvIGJlIGdyZXksIHdoaWNoIGhpZCB0aGUKcHJvYmxlbSAtIHRoYXQgaXMgd2hhdCB0aGUgb3duZXIgcG9pbnRlZCBvdXQuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClAgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC93ZWJfZ3VpX21zN2EzNy5weSIpCnNyYyA9IFAucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gMS4gQ1NTIGZvciB0aGUgbWFzdGVyIGxhbXAKT0xEX0NTUyA9ICIiIi8qIHRoZSBMRUQgaXRzZWxmOiBhIGxlbnMgd2l0aCBhIGxpdCBjb3JlIGFuZCBhIGdsb3cgKi8iIiIKTkVXX0NTUyA9ICIiIi8qIC0tLS0gTENFIG1hc3RlciBsYW1wOiB0aGUgb3ZlcmFsbCBhZ2VudCBzdGF0dXMgLS0tLSAqLwovKiBvbmUgYmlnIGxlbnMgd2l0aCBhIGdsb3csIHBsdXMgYSBsYWJlbCBwbGF0ZSBiZXNpZGUgaXQgKi8KLmxjZXttYXJnaW46MCAwIDEwcHg7cGFkZGluZzoxMnB4IDE0cHg7Ym9yZGVyLXJhZGl1czo4cHg7CmJhY2tncm91bmQ6bGluZWFyLWdyYWRpZW50KDE4MGRlZyx2YXIoLS1wYW5lbC1kYXJrKSAwJSwjMWIyNDJkIDEwMCUpOwpib3JkZXI6MXB4IHNvbGlkICMwZDE0MWE7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6MTZweDsKYm94LXNoYWRvdzowIDJweCA2cHggcmdiYSg4LDE0LDIwLC4zNSksMCAxcHggMCByZ2JhKDI1NSwyNTUsMjU1LC4wNykgaW5zZXR9Ci5sY2UgLmxhbXB7cG9zaXRpb246cmVsYXRpdmU7d2lkdGg6MzhweDtoZWlnaHQ6MzhweDtib3JkZXItcmFkaXVzOjUwJTtmbGV4OjAgMCBhdXRvOwpiYWNrZ3JvdW5kOnJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgMzQlIDI4JSwjZmZmIDAlLHZhcigtLWxlZC1vZmYpIDQ1JSwjNGM1NjYxIDEwMCUpOwpib3gtc2hhZG93OjAgMCAwIDNweCByZ2JhKDAsMCwwLC40NSkgaW5zZXQsMCAwIDAgMXB4IHJnYmEoMjU1LDI1NSwyNTUsLjEyKSBpbnNldCwwIDJweCA0cHggcmdiYSgwLDAsMCwuNSl9Ci5sY2UgLmxhbXAub257YmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtb24pIDM2JSwjMGY3YTNkIDEwMCUpOwpib3gtc2hhZG93OjAgMCAwIDNweCByZ2JhKDAsMCwwLC40NSkgaW5zZXQsMCAwIDAgMXB4IHJnYmEoMjU1LDI1NSwyNTUsLjEyKSBpbnNldCwwIDAgMTZweCA1cHggY29sb3ItbWl4KGluIHNyZ2IsdmFyKC0tbGVkLW9uKSA2MCUsdHJhbnNwYXJlbnQpfQoubGNlIC5sYW1wLndhcm57YmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtd2FybikgMzYlLCNhODc5MWEgMTAwJSk7CmJveC1zaGFkb3c6MCAwIDAgM3B4IHJnYmEoMCwwLDAsLjQ1KSBpbnNldCwwIDAgMCAxcHggcmdiYSgyNTUsMjU1LDI1NSwuMTIpIGluc2V0LDAgMCAxNnB4IDVweCBjb2xvci1taXgoaW4gc3JnYix2YXIoLS1sZWQtd2FybikgNTUlLHRyYW5zcGFyZW50KX0KLmxjZSAubGFtcC5iYWR7YmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IDM0JSAyOCUsI2ZmZiAwJSx2YXIoLS1sZWQtYmFkKSAzNiUsI2EzMjQyNCAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAzcHggcmdiYSgwLDAsMCwuNDUpIGluc2V0LDAgMCAwIDFweCByZ2JhKDI1NSwyNTUsMjU1LC4xMikgaW5zZXQsMCAwIDE4cHggNnB4IGNvbG9yLW1peChpbiBzcmdiLHZhcigtLWxlZC1iYWQpIDY1JSx0cmFuc3BhcmVudCl9Ci5sY2UgLmxhbXAuaWRsZXtiYWNrZ3JvdW5kOnJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgMzQlIDI4JSwjZmZmIDAlLHZhcigtLWxlZC1pZGxlKSAzOCUsIzM4NDI0ZCAxMDAlKTsKYm94LXNoYWRvdzowIDAgMCAzcHggcmdiYSgwLDAsMCwuNDUpIGluc2V0LDAgMCAwIDFweCByZ2JhKDI1NSwyNTUsMjU1LC4xMikgaW5zZXQsMCAwIDhweCAycHggY29sb3ItbWl4KGluIHNyZ2IsdmFyKC0tbGVkLWlkbGUpIDQwJSx0cmFuc3BhcmVudCl9Ci5sY2UgLmxjZS10eHR7ZGlzcGxheTpmbGV4O2ZsZXgtZGlyZWN0aW9uOmNvbHVtbjtnYXA6M3B4O21pbi13aWR0aDowfQoubGNlIC5sY2Utc3RhdGV7Y29sb3I6I2VlZjRmOTtmb250LXdlaWdodDo3MDA7Zm9udC1zaXplOjE1cHg7bGV0dGVyLXNwYWNpbmc6LjA0ZW19Ci5sY2UgLmxjZS1ub3Rle2NvbG9yOiM5ZmIwYmY7Zm9udC1zaXplOjEycHh9Ci5sY2UgLmxjZS1jb3VudHN7bWFyZ2luLWxlZnQ6YXV0bztkaXNwbGF5OmZsZXg7Z2FwOjZweDtmbGV4LXdyYXA6d3JhcDtqdXN0aWZ5LWNvbnRlbnQ6ZmxleC1lbmR9Ci5sY2UgLmNoaXB7ZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjVweDtwYWRkaW5nOjNweCA5cHg7Ym9yZGVyLXJhZGl1czoxMXB4OwpiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsLjA3KTtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjU1LDI1NSwyNTUsLjEyKTtjb2xvcjojY2ZkYWU0O2ZvbnQtc2l6ZToxMnB4fQovKiB0aGUgTEVEIGl0c2VsZjogYSBsZW5zIHdpdGggYSBsaXQgY29yZSBhbmQgYSBnbG93ICovIiIiCgphc3NlcnQgc3JjLmNvdW50KE9MRF9DU1MpID09IDEsIGYiY3NzIGFuY2hvciBjb3VudD17c3JjLmNvdW50KE9MRF9DU1MpfSIKc3JjID0gc3JjLnJlcGxhY2UoT0xEX0NTUywgTkVXX0NTUykKcHJpbnQoIm9rOiBsY2UgY3NzIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAyLiBKUzogb3ZlcmFsbCBzdGF0ZSArIG1hc3RlciByb3cKT0xEX0pTID0gIiIiZnVuY3Rpb24gYWdlbnRzKGEpewogZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1hLm1hcCgoeCxpKT0+eyIiIgoKTkVXX0pTID0gIiIiLy8gb3ZlcmFsbCB3b3Jrc3RhdGlvbiBzdGF0ZSwgd29yc3QgY2FzZSB3aW5zCmZ1bmN0aW9uIG92ZXJhbGxTdGF0ZShhKXsKIGlmKCFhfHwhYS5sZW5ndGgpcmV0dXJue2NsczoiaWRsZSIsbGFiZWw6IuaykuaciSBBZ2VudCIsbm90ZToi5om+5LiN5Yiw5Lu75L2VIHByb2ZpbGUifTsKIGNvbnN0IGJhZD1hLmZpbHRlcih4PT54LnN0YXRlPT09InN0dWNrIiksb2ZmPWEuZmlsdGVyKHg9Pnguc3RhdGU9PT0ib2ZmbGluZSIpLAogICAgICAgd2FpdD1hLmZpbHRlcih4PT5bIndhaXRpbmciLCJhbnN3ZXIiLCJvd25lciJdLmluY2x1ZGVzKHguc3RhdGUpKSwKICAgICAgIHJ1bj1hLmZpbHRlcih4PT54LnN0YXRlPT09InJ1bm5pbmciKSxpZGxlPWEuZmlsdGVyKHg9Pnguc3RhdGU9PT0iaWRsZSIpOwogaWYoYmFkLmxlbmd0aClyZXR1cm57Y2xzOiJiYWQiLGxhYmVsOiLmnInnlbDluLgiLG5vdGU6YCR7YmFkLmxlbmd0aH0g5YCL6KeS6Imy55aR5Ly85Y2h5L2PYH07CiBpZihvZmYubGVuZ3RoKXJldHVybntjbHM6ImJhZCIsbGFiZWw6Iumboue3miIsbm90ZTpgJHtvZmYubGVuZ3RofSDlgIvop5LoibIgZ2F0ZXdheSDmnKrlm57mh4nvvIhpbmFjdGl2Ze+8iWB9OwogaWYod2FpdC5sZW5ndGgpcmV0dXJue2Nsczoid2FybiIsbGFiZWw6IuetieW+heiZleeQhiIsbm90ZTpgJHt3YWl0Lmxlbmd0aH0g5YCL6KeS6Imy562J5L2g5om55YeG5oiW5Zue6KaGYH07CiBpZihydW4ubGVuZ3RoKXJldHVybntjbHM6Im9uIixsYWJlbDoi5Z+36KGM5LitIixub3RlOmAke3J1bi5sZW5ndGh9IOWAi+inkuiJsuato+WcqOW3peS9nGB9OwogcmV0dXJue2NsczoiaWRsZSIsbGFiZWw6IuWFqOmDqOmWkue9riIsbm90ZTpgJHtpZGxlLmxlbmd0aH0g5YCL6KeS6Imy5b6F5ZG9YH07Cn0KZnVuY3Rpb24gYWdlbnRzKGEpewogY29uc3Qgbz1vdmVyYWxsU3RhdGUoYSk7CiBjb25zdCBjb3VudHM9e307CiBmb3IoY29uc3QgeCBvZiBhKXtjb25zdCBjPUxFRENMQVNTW3guc3RhdGVdfHwiaWRsZSI7Y291bnRzW2NdPShjb3VudHNbY118fDApKzE7fQogY29uc3QgY2hpcHM9T2JqZWN0LmVudHJpZXMoY291bnRzKS5tYXAoKFtjLG5dKT0+YDxzcGFuIGNsYXNzPSJjaGlwIj48c3BhbiBjbGFzcz0ibGVkICR7Y30iPjwvc3Bhbj4ke2VzYyhMQUJFTFtjPT09Im9uIj8icnVubmluZyI6Yz09PSJ3YXJuIj8id2FpdGluZyI6Yz09PSJiYWQiPyJzdHVjayI6ImlkbGUiXXx8Yyl9ICR7bn08L3NwYW4+YCkuam9pbigiIik7CiBjb25zdCBtYXN0ZXI9YDxkaXYgY2xhc3M9ImxjZSI+PHNwYW4gY2xhc3M9ImxhbXAgJHtvLmNsc30iPjwvc3Bhbj4KICA8c3BhbiBjbGFzcz0ibGNlLXR4dCI+PHNwYW4gY2xhc3M9ImxjZS1zdGF0ZSI+QWdlbnQgc3RhdHVz77yaJHtlc2Moby5sYWJlbCl9PC9zcGFuPgogIDxzcGFuIGNsYXNzPSJsY2Utbm90ZSI+JHtlc2Moby5ub3RlKX08L3NwYW4+PC9zcGFuPgogIDxzcGFuIGNsYXNzPSJsY2UtY291bnRzIj4ke2NoaXBzfTwvc3Bhbj48L2Rpdj5gOwogZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFnZW50cyIpLmlubmVySFRNTD1tYXN0ZXIrYS5tYXAoKHgsaSk9PnsiIiIKCmFzc2VydCBzcmMuY291bnQoT0xEX0pTKSA9PSAxLCBmImpzIGFuY2hvciBjb3VudD17c3JjLmNvdW50KE9MRF9KUyl9IgpzcmMgPSBzcmMucmVwbGFjZShPTERfSlMsIE5FV19KUykKcHJpbnQoIm9rOiBsY2UganMiKQoKY29tcGlsZShzcmMsIHN0cihQKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIikKUC53cml0ZV90ZXh0KHNyYywgZW5jb2Rpbmc9InV0Zi04IikKcHJpbnQoIndyaXR0ZW4iLCBsZW4oc3JjKSkK
+"""Add an LCE master lamp above the per-role rows.
+
+Owner request (2026-12-20):
+    離線 gateway inactive. 用 LCE 不就可以表示,
+    最上可以 LCE 表示 Agent status, 紅綠, 再下一檔是各角色
+
+Design:
+  * the panel gets a master row at the very top: one big LCE lamp that shows
+    the overall agent status (red / amber / green / grey), with a short
+    summary of how many roles are in each state
+  * below it the individual roles keep their own small LEDs, unchanged
+  * the master lamp is the "system" level; the rows are the "channel" level
+
+Overall rule (worst state wins):
+    any role bad/stuck/offline  -> red    (something is wrong)
+    else any role waiting        -> amber  (something needs the owner)
+    else any role running        -> green  (work in progress)
+    else                          -> grey   (all idle)
+
+"offline" is red on purpose: a gateway that is not answering is a fault of
+the workstation, not a normal idle state. It used to be grey, which hid the
+problem - that is what the owner pointed out.
+"""
+from pathlib import Path
+
+P = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py")
+src = P.read_text(encoding="utf-8")
+
+# ---------------------------------------------------------------- 1. CSS for the master lamp
+OLD_CSS = """/* the LED itself: a lens with a lit core and a glow */"""
+NEW_CSS = """/* ---- LCE master lamp: the overall agent status ---- */
+/* one big lens with a glow, plus a label plate beside it */
+.lce{margin:0 0 10px;padding:12px 14px;border-radius:8px;
+background:linear-gradient(180deg,var(--panel-dark) 0%,#1b242d 100%);
+border:1px solid #0d141a;display:flex;align-items:center;gap:16px;
+box-shadow:0 2px 6px rgba(8,14,20,.35),0 1px 0 rgba(255,255,255,.07) inset}
+.lce .lamp{position:relative;width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-off) 45%,#4c5661 100%);
+box-shadow:0 0 0 3px rgba(0,0,0,.45) inset,0 0 0 1px rgba(255,255,255,.12) inset,0 2px 4px rgba(0,0,0,.5)}
+.lce .lamp.on{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-on) 36%,#0f7a3d 100%);
+box-shadow:0 0 0 3px rgba(0,0,0,.45) inset,0 0 0 1px rgba(255,255,255,.12) inset,0 0 16px 5px color-mix(in srgb,var(--led-on) 60%,transparent)}
+.lce .lamp.warn{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-warn) 36%,#a8791a 100%);
+box-shadow:0 0 0 3px rgba(0,0,0,.45) inset,0 0 0 1px rgba(255,255,255,.12) inset,0 0 16px 5px color-mix(in srgb,var(--led-warn) 55%,transparent)}
+.lce .lamp.bad{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-bad) 36%,#a32424 100%);
+box-shadow:0 0 0 3px rgba(0,0,0,.45) inset,0 0 0 1px rgba(255,255,255,.12) inset,0 0 18px 6px color-mix(in srgb,var(--led-bad) 65%,transparent)}
+.lce .lamp.idle{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-idle) 38%,#38424d 100%);
+box-shadow:0 0 0 3px rgba(0,0,0,.45) inset,0 0 0 1px rgba(255,255,255,.12) inset,0 0 8px 2px color-mix(in srgb,var(--led-idle) 40%,transparent)}
+.lce .lce-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.lce .lce-state{color:#eef4f9;font-weight:700;font-size:15px;letter-spacing:.04em}
+.lce .lce-note{color:#9fb0bf;font-size:12px}
+.lce .lce-counts{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.lce .chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:11px;
+background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#cfdae4;font-size:12px}
+/* the LED itself: a lens with a lit core and a glow */"""
+
+assert src.count(OLD_CSS) == 1, f"css anchor count={src.count(OLD_CSS)}"
+src = src.replace(OLD_CSS, NEW_CSS)
+print("ok: lce css")
+
+# ---------------------------------------------------------------- 2. JS: overall state + master row
+OLD_JS = """function agents(a){
+ document.getElementById("agents").innerHTML=a.map((x,i)=>{"""
+
+NEW_JS = """// overall workstation state, worst case wins
+function overallState(a){
+ if(!a||!a.length)return{cls:"idle",label:"沒有 Agent",note:"找不到任何 profile"};
+ const bad=a.filter(x=>x.state==="stuck"),off=a.filter(x=>x.state==="offline"),
+       wait=a.filter(x=>["waiting","answer","owner"].includes(x.state)),
+       run=a.filter(x=>x.state==="running"),idle=a.filter(x=>x.state==="idle");
+ if(bad.length)return{cls:"bad",label:"有異常",note:`${bad.length} 個角色疑似卡住`};
+ if(off.length)return{cls:"bad",label:"離線",note:`${off.length} 個角色 gateway 未回應（inactive）`};
+ if(wait.length)return{cls:"warn",label:"等待處理",note:`${wait.length} 個角色等你批准或回覆`};
+ if(run.length)return{cls:"on",label:"執行中",note:`${run.length} 個角色正在工作`};
+ return{cls:"idle",label:"全部閒置",note:`${idle.length} 個角色待命`};
+}
+function agents(a){
+ const o=overallState(a);
+ const counts={};
+ for(const x of a){const c=LEDCLASS[x.state]||"idle";counts[c]=(counts[c]||0)+1;}
+ const chips=Object.entries(counts).map(([c,n])=>`<span class="chip"><span class="led ${c}"></span>${esc(LABEL[c==="on"?"running":c==="warn"?"waiting":c==="bad"?"stuck":"idle"]||c)} ${n}</span>`).join("");
+ const master=`<div class="lce"><span class="lamp ${o.cls}"></span>
+  <span class="lce-txt"><span class="lce-state">Agent status：${esc(o.label)}</span>
+  <span class="lce-note">${esc(o.note)}</span></span>
+  <span class="lce-counts">${chips}</span></div>`;
+ document.getElementById("agents").innerHTML=master+a.map((x,i)=>{"""
+
+assert src.count(OLD_JS) == 1, f"js anchor count={src.count(OLD_JS)}"
+src = src.replace(OLD_JS, NEW_JS)
+print("ok: lce js")
+
+compile(src, str(P), "exec")
+print("SYNTAX OK")
+P.write_text(src, encoding="utf-8")
+print("written", len(src))

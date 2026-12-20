@@ -1,1 +1,56 @@
-IyBKTENQQ0Ig5omT5qij5rOo5oSP5LqL6aCF77yI6I2J56i/IHYwLjHvvIkKCuWwiOahiO+8mmVzcDMyczMtYmFyY29kZS1zY2FubmVyCuaqlOahiO+8mmAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9qbGNwY2Jfc2FtcGxlX25vdGVzX3YwLjFfMjAyNjEyMDcubWRgCuaXpeacn++8mjIwMjYtMTItMDcK5L2c6ICF77yabWFudWZhY3R1cmluZy1hZ2VudO+8iEFJIOiNieeov++8iQrlsI3mh4npl5zljaHvvJoqKkcz77yIUENCIExheW91dCAvIERSQyAvIFJGLVBvd2VyIOWvqeafpe+8ieS5i+a6luWCmSoqIOKAlCDliY3nva7pl5zljaEgKipHMCDlsJrmnKrmibnlh4YqKu+8iOimiyBHQVRFUy5tZO+8ie+8jEcxL0cyL0czIOS6puacquaJueWHhuOAguacrOiNieeov+WDheeCuuimj+WKg+iIh+aqouafpea4heWWru+8jOS4jeani+aIkOS7u+S9leijveeoi+ewveaguOOAggoKPiDmnKzovKrpmZDliLbvvJrlg4XojYnnqL/jgILmnKrnmbvlhaUgSkxDUENC44CB5pyq5LuY5qy+44CB5pyq5LiL5Zau44CB5pyq5bCN5aSW5o+Q5Lqk5Lu75L2V6LOH5paZ77yb5pyq6Ly45Ye65q2j5byPIEdlcmJlci9CT00vQ1BML1NUTO+8m+acquWvq+WFpSBgMDhfcmVsZWFzZS9g44CCCgotLS0KCiMjIDAuIOW+heWbnuetlOWVj+mhjOa4heWWru+8iOafpeitieS4re+8jOmAkOmgheabtOaWsO+8iQoKLSBbIF0g5omT5qij6YG46aCF77ya5p2/5Y6aIC8g6YqF5Y6aIC8g5bGk5pW4IC8g6KGo6Z2i6JmV55CGIC8g5pyA5bCP57ea5a+s57ea6LedIC8g5pyA5bCP5a2U5b6RIC8g6Zi754SKIC8g5p2/5p2QIFRHCi0gWyBdIOWFg+S7tuWPr+WPluW+l+aAp+miqOmaqu+8iExDU0MvSkxDUENCIFBhcnRzIOacieaWmSB2cyDpnIDpgJrot6/llYYgdnMg6Ieq5YKZ77yJCi0gWyBdIERGTSAvIERGQSDmqqLmn6XmuIXllq4KLSBbIF0gQk9NIC8gQ1BMIOWwjeaHieimj+WJhwotIFsgXSDoo53phY3lvaLlvI/lu7rorbAKLSBbIF0g6aaW5qyh5omT5qij5rWB56iL6IiH5qqU5qGI5riF5ZauCgotLS0KCiMjIDEuIEpMQ1BDQiDmiZPmqKPpgbjpoIXlu7rorbAKCu+8iOW+heafpeitie+8iQoKIyMgMi4g5YWD5Lu25Y+v5Y+W5b6X5oCn6aKo6ZqqCgrvvIjlvoXmn6XorYnvvIkKCiMjIDMuIERGTSAvIERGQSDmqqLmn6XmuIXllq4KCu+8iOW+heafpeitie+8iQoKIyMgNC4gQk9NIC8gQ1BMIOWwjeaHieimj+WJhwoK77yI5b6F5p+l6K2J77yJCgojIyA1LiDoo53phY3lvaLlvI/lu7rorbAKCu+8iOW+heafpeitie+8iQoKIyMgNi4g6aaW5qyh5omT5qij5rWB56iL6IiH5qqU5qGI5riF5ZauCgrvvIjlvoXmn6XorYnvvIkKCi0tLQoKIyMg5b6F56K66KqN5LqL6aCF77yI5Lqk6ICB6ZeG5rG65a6a77yJCgrvvIjlvoXoo5zvvIkKCiMjIOS+hua6kOa4heWWrgoK77yI5b6F6KOc77yJCg==
+# JLCPCB 打樣注意事項（草稿 v0.1）
+
+專案：esp32s3-barcode-scanner
+檔案：`/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/07_manufacturing/drafts/jlcpcb_sample_notes_v0.1_20261207.md`
+日期：2026-12-07
+作者：manufacturing-agent（AI 草稿）
+對應關卡：**G3（PCB Layout / DRC / RF-Power 審查）之準備** — 前置關卡 **G0 尚未批准**（見 GATES.md），G1/G2/G3 亦未批准。本草稿僅為規劃與檢查清單，不構成任何製程簽核。
+
+> 本輪限制：僅草稿。未登入 JLCPCB、未付款、未下單、未對外提交任何資料；未輸出正式 Gerber/BOM/CPL/STL；未寫入 `08_release/`。
+
+---
+
+## 0. 待回答問題清單（查證中，逐項更新）
+
+- [ ] 打樣選項：板厚 / 銅厚 / 層數 / 表面處理 / 最小線寬線距 / 最小孔徑 / 阻焊 / 板材 TG
+- [ ] 元件可取得性風險（LCSC/JLCPCB Parts 有料 vs 需通路商 vs 自備）
+- [ ] DFM / DFA 檢查清單
+- [ ] BOM / CPL 對應規則
+- [ ] 裝配形式建議
+- [ ] 首次打樣流程與檔案清單
+
+---
+
+## 1. JLCPCB 打樣選項建議
+
+（待查證）
+
+## 2. 元件可取得性風險
+
+（待查證）
+
+## 3. DFM / DFA 檢查清單
+
+（待查證）
+
+## 4. BOM / CPL 對應規則
+
+（待查證）
+
+## 5. 裝配形式建議
+
+（待查證）
+
+## 6. 首次打樣流程與檔案清單
+
+（待查證）
+
+---
+
+## 待確認事項（交老闆決定）
+
+（待補）
+
+## 來源清單
+
+（待補）

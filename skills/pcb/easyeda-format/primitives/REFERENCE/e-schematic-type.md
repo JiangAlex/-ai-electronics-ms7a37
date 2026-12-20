@@ -1,1 +1,28 @@
-IyBFU2NoZW1hdGljVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWOn+eQhuWbvuaVsOaNruexu+Wei+aemuS4vgoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgRElGRkVSRU5USUFMX1BBSVJgIHwgc3RyaW5nIHwg5beu5YiG5a+5IHwKfCBgTkVUX0NMQVNTYCB8IHN0cmluZyB8IOe9kee7nOexuyB8CnwgYEVRTF9ORVRfR1JQYCB8IHN0cmluZyB8IOetiemVv+e9kee7nOe7hCB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1zY2hlbWF0aWMtdHlwZS5qc29uKQoKIyMg5YWz6IGU5Zu+5YWDCgpf5peg5YWz6IGU5Zu+5YWDXwoKIyMg56S65L6LCgrihpIgW+afpeeci+ekuuS+i10oLi4vLi4vZXhhbXBsZXMvUkVGRVJFTkNFL2Utc2NoZW1hdGljLXR5cGUubWQpCgo=
+# ESchematicType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+原理图数据类型枚举
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `DIFFERENTIAL_PAIR` | string | 差分对 |
+| `NET_CLASS` | string | 网络类 |
+| `EQL_NET_GRP` | string | 等长网络组 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-schematic-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-schematic-type.md)
+

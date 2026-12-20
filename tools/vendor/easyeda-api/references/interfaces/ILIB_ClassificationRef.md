@@ -1,1 +1,96 @@
-IyBJTElCXF9DbGFzc2lmaWNhdGlvblJlZiBpbnRlcmZhY2UKCj4gV2FybmluZzogVGhpcyBBUEkgaXMgbm93IG9ic29sZXRlLgo+Cj4gc2luY2UgRURBIHYzLjI7IGRyb3BwZWQgRURBIHYzLjMKCuWIhuexu+W8leeUqO+8iOWQjeensOS4jiBVVUlE77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfQ2xhc3NpZmljYXRpb25SZWYKYGBgCgojIyBSZW1hcmtzCgrkvZzkuLogW2NoaWxkcmVuXSguL0lMSUJfQ2xhc3NpZmljYXRpb25UcmVlTm9kZS5tZCkg55qE5YWD57Sg57G75Z6L77yM5LuF5ZCr5ZCN56ew5LiOIFVVSUTvvIzkuI3lho3ltYzlpZflrZDliIbnsbsKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmFtZV0oLi9JTElCX0NsYXNzaWZpY2F0aW9uUmVmLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrliIbnsbvlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lMSUJfQ2xhc3NpZmljYXRpb25SZWYubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWIhuexuyBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5hbWUKCiMgSUxJQlxfQ2xhc3NpZmljYXRpb25SZWYubmFtZSBwcm9wZXJ0eQoK5YiG57G75ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElMSUJcX0NsYXNzaWZpY2F0aW9uUmVmLnV1aWQgcHJvcGVydHkKCuWIhuexuyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# ILIB\_ClassificationRef interface
+
+> Warning: This API is now obsolete.
+>
+> since EDA v3.2; dropped EDA v3.3
+
+分类引用（名称与 UUID）
+
+## Signature
+
+```typescript
+interface ILIB_ClassificationRef
+```
+
+## Remarks
+
+作为 [children](./ILIB_ClassificationTreeNode.md) 的元素类型，仅含名称与 UUID，不再嵌套子分类
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[name](./ILIB_ClassificationRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分类名称
+
+</td></tr>
+<tr><td>
+
+[uuid](./ILIB_ClassificationRef.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+分类 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### name
+
+# ILIB\_ClassificationRef.name property
+
+分类名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### uuid
+
+# ILIB\_ClassificationRef.uuid property
+
+分类 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

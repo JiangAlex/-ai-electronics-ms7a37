@@ -1,1 +1,47 @@
-IyBUUGNiUG91cmVkCgo+IOi/lOWbniBbRk9PVFBSSU5UIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL0ZPT1RQUklOVC5tZCkKCiMjIOWumuS5iQoK6KaG6ZOc57uT5p6cCgoqKuS4uuS7gOS5iOimgeaKiuimhumTnOe7k+aenOWNleeLrOiQveebmCoq77ya5a+55LiA5Z2X6L6D5aSn55qEIFBDQu+8jOavj+asoeaJk+W8gOmDvemHjeeul+imhumTnOaYr+S4jeeOsOWunueahO+8jArmiYDku6XmiororqHnrpfnu5PmnpznvJPlrZjmiJDni6znq4vmlofmoaPjgIIKCue7k+aenOmHjOavj+S4gOautei3r+W+hOWIhioq5aGr5YWFKirkuI4qKuaPj+i+uSoq5Lik57G755So6YCU77yaCi0gKirloavlhYUqKu+8muS4gOiIrOWvueW6lOWunuW/g+Whq+WFheeahOWhq+WFhemDqOWIhu+8mwotICoq5o+P6L65KirvvJrkuIDoiKzlr7nlupTng63nhIrnm5jjgIHnvZHmoLzopobpk5zvvIzku6Xlj4rlrp7lv4PloavlhYXjgIzliLbpgKDkvJjljJbjgI3mqKHlvI/kuIvnmoTmj4/ovrnnrYnjgIIKCuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirplK7lvI8gaWQqKiDigJTigJQg55uY5LiK5piv5pWw57uE5LiyIGBbIlBPVVJFRCIsIOimhumTnOi+ueahhiBpZF1g77yMCuS4pOauteWQhOacieWQq+S5ie+8iOingSBbVEtleWVkRWxlbWVudElkXSguLi9SRUZFUkVOQ0UvdC1rZXllZC1lbGVtZW50LWlkLm1kKe+8ie+8mgoqKuesrCAxIOautSoqIGAiUE9VUkVEImAg5piv5Zu65a6a5YmN57yA77ybKirnrKwgMiDmrrUqKuaYryoq5a6D5omA5bGe6YKj5p2h6KaG6ZOc6L655qGG77yIYFBPVVJgIOihjO+8ieeahOWbvuWFgyBpZCoqCu+8iFtUUGNiUG91cl0oLi9wb3VyLm1kKSDnmoTlpJblo7MgYGlkYO+8jOaZrumAmuW9ouaAgeeahOmaj+acuiBoZXjvvInjgILmiYDku6Xmr4/mnaHopobpk5znu5Pmnpzpg70qKuaMguWcqOWug+eahOeItiBQT1VSIOWQjeS4iyoq44CCCgrjgJDogZTliqjlop7liKDCt+W/hemhu+aIkOe7hOaTjeS9nOOAkVBPVVJFRCDmmK8gUE9VUu+8iFtUUGNiUG91cl0oLi9wb3VyLm1kKe+8ieeahCoq6K6h566X57uT5p6cKirvvIzpnaDkuIrpnaLpgqPkuKogaWQg5oyC5Zyo5YW254i2IFBPVVIg5LiL77yaCi0gKirmnIkgUE9VUiDmiY3lhpkgUE9VUkVEKirvvJsqKuWIoOmZpCBQT1VSIOaXtuW/hemhu+S4gOW5tuWIoOmZpOWug+eahCBQT1VSRUQqKu+8jOWQpuWImeaui+eVmeaCrOepuuiusOW9leOAggoKIyMg5a2X5q61Cgp8IOWtl+autSB8IOexu+WeiyB8IOW/hemcgCB8IOe6puadnyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHBvdXJGaWxsIHwgYFRQb3VyRmlsbFtdYCB8IOKckyB8IC0gfCAgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL3QtcGNiLXBvdXJlZC5qc29uKQoKIyMg5qCh6aqM6KeE5YiZCgp8IOinhOWImSB8IOe6p+WIqyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCByZXF1aXJlZCB8IEVSUk9SIHwgYHBvdXJGaWxsYDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL0ZPT1RQUklOVC90LXBjYi1wb3VyZWQubWQpCgo=
+# TPcbPoured
+
+> 返回 [FOOTPRINT 图元索引](../../documents/FOOTPRINT.md)
+
+## 定义
+
+覆铜结果
+
+**为什么要把覆铜结果单独落盘**：对一块较大的 PCB，每次打开都重算覆铜是不现实的，
+所以把计算结果缓存成独立文档。
+
+结果里每一段路径分**填充**与**描边**两类用途：
+- **填充**：一般对应实心填充的填充部分；
+- **描边**：一般对应热焊盘、网格覆铜，以及实心填充「制造优化」模式下的描边等。
+
+【外层数据id构造】id 是**键式 id** —— 盘上是数组串 `["POURED", 覆铜边框 id]`，
+两段各有含义（见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）：
+**第 1 段** `"POURED"` 是固定前缀；**第 2 段**是**它所属那条覆铜边框（`POUR` 行）的图元 id**
+（[TPcbPour](./pour.md) 的外壳 `id`，普通形态的随机 hex）。所以每条覆铜结果都**挂在它的父 POUR 名下**。
+
+【联动增删·必须成组操作】POURED 是 POUR（[TPcbPour](./pour.md)）的**计算结果**，靠上面那个 id 挂在其父 POUR 下：
+- **有 POUR 才写 POURED**；**删除 POUR 时必须一并删除它的 POURED**，否则残留悬空记录。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| pourFill | `TPourFill[]` | ✓ | - |  |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-pcb-poured.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `pourFill`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/FOOTPRINT/t-pcb-poured.md)
+

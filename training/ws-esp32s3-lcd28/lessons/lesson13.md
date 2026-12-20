@@ -1,1 +1,31 @@
-IyDnrKwgMTMg6Kqy77ya5bCN5aSW5o6l6aCtCgrlhYjopIfnv5IgYGxlc3NvbjAwX3Rvb2xzLm1kYO+8iDAuMiDlkbzlj6vmoLzlvI/jgIEwLjYg5a6M5oiQ5qiZ5rqW44CBMC44IOWkseaVl+imj+WJh++8ieOAguesrCAxIOiqsuWIsOesrCAxMiDoqrLlt7LpgJrpgY7vvIzpgqPkupvljYDloYrkuI3opoHli5XjgIIKCiMjIDEzLjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8CgrlsI3lpJbmjqXpoK3vvJpKNiBTSDEuMCA0UCBVQVJU77yIVFhE44CBUlhE77yJ77yMSjggU0gxLjAgMTJQIOaTtOWFhe+8iFVTQuOAgUkyQ+OAgVVBUlTjgIFHUElPMTUgLyAxOO+8ieOAggoK5Y+D6ICD5ZyW77yaYHJlZmVyZW5jZS93c19ncmlkLnBuZ2DvvIjlrpjmlrnljp/nkIblnJbvvInjgIIKCiMjIDEzLjIg5YWD5Lu277yI6ICB5bir5bey5p+l5paZ6Jmf44CB5bey5Zyo6ICB5bir5bCI5qGI5a+m5ris5o6l6IWz6IiH5pa55ZCR77yJCgrmnKzoqrIgMiDlgIvlhYPku7bvvIzljYDln58geCAzMDDigJM2MzAw44CBeSAtMTE0MuKAky04NTLjgIIKCnwg5L2N6JmfIHwg5YC8IHwg5paZ6JmfIHwg5L2N572uIHwgcm90IHwg5YKZ6Ki7IHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IEo2IHwgU0gxLjAgNFDvvIhVQVJU77yJIHwgQzE2MDM5MCB8ICgzOTAsIC05NDApIHwgMCB8IOWQjCBKNSB8CnwgSjggfCBTSDEuMCAxMlAgfCBDMTYwNDExIHwgKDU4MCwgLTEwMDApIHwgMCB8ICB8CgrmjqXnt5rvvIjmr4/mlK/ohbPmjqXlk6rmop3ntrLot6/jgIHlk6rkupvohbPnqbrmjqXvvInlt7LntpPlr6vlnKjogIHluKvnmoTnqIvlvI/oo6HvvIzkvp3lrpjmlrnljp/nkIblnJbnlKLnlJ/vvIzogIHluKvlt7LlnKjogIHluKvlsIjmoYjpgJDohbPpqZforYnpgY7jgILpg6jliIblhYPku7bnmoQgRWFzeUVEQSDohbPomZ/ot5/lrpjmlrnkuI3lkIzvvIjkvovlpoIgVVNCLUMg55qEIEExQjEy44CB5o6l6aCt5Zu65a6a6IWz44CB5LqM5qW16auUIDEvMiDohbPnm7jlj43vvInvvIzogIHluKvmibnmlLnmmYLmnIPmj5vnrpfvvIzkvaDkuI3nlKjomZXnkIbjgIIKCiMjIDEzLjMg5L2g6KaB5YGa55qE5LqLCgoxLiAqKumWi+WwiOahiCoq77yIMC4y44CM6ZaL57e057+S5bCI5qGI44CN77yJ77yM6KiY5LiLIHNlc3Npb25JZOOAggoyLiAqKmBpbml0X2RvY3MuanNgKirvvIznorroqo0gYHBhZ2VVdWlkYCDmmK8gYDYzZjQ3OTE0MmQ1OTdjZGRg44CCCjMuICoq5L6d5bqP5Z+36KGM6YCZIDEg5YCL56iL5byPKirvvIjmr4/lgIvpg73opoHlm57lgrMgYG1pc21hdGNoZXM6IFtdYCDmiY3lgZrkuIvkuIDlgIvvvJvkuI3opoHmlLkgYXJnc+OAgeS4jeimgeiHquW3seWKoOWFg+S7tu+8ie+8mgogICAxLiBgeyJwYXRoIjogImludm9rZSIsICJpbnB1dCI6IHsic2Vzc2lvbiI6ICI8c2Vzc2lvbklkPiIsICJjb2RlRmlsZSI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90cmFpbmluZy93cy1lc3AzMnMzLWxjZDI4L2xlc3NvbnMvY29kZS9sZXNzb24xM19wYXJ0MS5qcyIsICJhcmdzIjogeyJwYWdlIjogIjYzZjQ3OTE0MmQ1OTdjZGQifSwgInRpbWVvdXQiOiAxNzAwMDB9fWAKNC4gKirmqqLmn6UqKu+8mmBjaGVjay5qc2DvvIhgeyJwYWdlIjogIjYzZjQ3OTE0MmQ1OTdjZGQifWDvvInvvIznorroqo0gYHNob3J0ZWRgID0gMOOAgue2sui3r+WPquacieS4gOerr+eahCBgU0hPV0RBTkRMSU5HYCDlnKjliKXnmoTljYDloYrnlavlpb3kuYvliY3mmK/mraPluLjnmoTvvJvlhbbku5borablkYropoHlr6vlh7rkvobjgIIKNS4gKirpl5wgc2Vzc2lvbioq77yM54Wn56ysIDAg6KqyIDAuNiDlm57loLHvvIjmlpnomZ/loavkuIrooajljbPlj6/vvInjgIIKCuWHuuePvumMr+iqpO+8mueFpyAwLjjvvIzlkIzkuIDlgIvpjK/oqqQgMiDmrKHlsLHlgZzvvIzlm57loLHpjK/oqqTku6PnorzoiIfljp/mlofjgILnqIvlvI/lm54gYGRlc2lnbmF0b3IgZGlkIG5vdCBzdGlja2Ag5oiWIGBpcyBhbHJlYWR5IG9uIHRoZSBwYWdlYCDmmYLkuZ/lgZzkuIvlm57loLHvvIzkuI3opoHoh6rlt7EgY2xlYXJfcmVnaW9u44CCCg==
+# 第 13 課：對外接頭
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課到第 12 課已通過，那些區塊不要動。
+
+## 13.1 這塊電路在做什麼
+
+對外接頭：J6 SH1.0 4P UART（TXD、RXD），J8 SH1.0 12P 擴充（USB、I2C、UART、GPIO15 / 18）。
+
+參考圖：`reference/ws_grid.png`（官方原理圖）。
+
+## 13.2 元件（老師已查料號、已在老師專案實測接腳與方向）
+
+本課 2 個元件，區域 x 300–6300、y -1142–-852。
+
+| 位號 | 值 | 料號 | 位置 | rot | 備註 |
+|---|---|---|---|---|---|
+| J6 | SH1.0 4P（UART） | C160390 | (390, -940) | 0 | 同 J5 |
+| J8 | SH1.0 12P | C160411 | (580, -1000) | 0 |  |
+
+接線（每支腳接哪條網路、哪些腳空接）已經寫在老師的程式裡，依官方原理圖產生，老師已在老師專案逐腳驗證過。部分元件的 EasyEDA 腳號跟官方不同（例如 USB-C 的 A1B12、接頭固定腳、二極體 1/2 腳相反），老師批改時會換算，你不用處理。
+
+## 13.3 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **依序執行這 1 個程式**（每個都要回傳 `mismatches: []` 才做下一個；不要改 args、不要自己加元件）：
+   1. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson13_part1.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+4. **檢查**：`check.js`（`{"page": "63f479142d597cdd"}`），確認 `shorted` = 0。網路只有一端的 `SHOWDANDLING` 在別的區塊畫好之前是正常的；其他警告要寫出來。
+5. **關 session**，照第 0 課 0.6 回報（料號填上表即可）。
+
+出現錯誤：照 0.8，同一個錯誤 2 次就停，回報錯誤代碼與原文。程式回 `designator did not stick` 或 `is already on the page` 時也停下回報，不要自己 clear_region。

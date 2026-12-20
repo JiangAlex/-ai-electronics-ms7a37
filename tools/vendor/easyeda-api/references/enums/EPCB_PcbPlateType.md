@@ -1,1 +1,52 @@
-IyBFUENCXF9QY2JQbGF0ZVR5cGUgZW51bQoKUENCIHBsYXRlIHR5cGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUGNiUGxhdGVUeXBlCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpGUEMKCjwvdGQ+PHRkPgoKYDJgCgo8L3RkPjx0ZD4KCkZQQyDova/mnb8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCk5PUk1BTAoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK5pmu6YCa5p2/5p2QCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPCB\_PcbPlateType enum
+
+PCB plate type
+
+## Signature
+
+```typescript
+enum EPCB_PcbPlateType
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+FPC
+
+</td><td>
+
+`2`
+
+</td><td>
+
+FPC 软板
+
+</td></tr>
+<tr><td>
+
+NORMAL
+
+</td><td>
+
+`1`
+
+</td><td>
+
+普通板材
+
+</td></tr>
+</tbody></table>

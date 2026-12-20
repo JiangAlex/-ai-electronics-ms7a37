@@ -1,1 +1,115 @@
-IyBJU1lTXF9Db21wYXJpc29uUmVzcG9uc2UgaW50ZXJmYWNlCgrlr7nmr5Tlk43lupTov5Tlm57nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNZU19Db21wYXJpc29uUmVzcG9uc2UKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RhdGE/XSguL0lTWVNfQ29tcGFyaXNvblJlc3BvbnNlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a+55q+U57uT5p6c77yIYHN1Y2Nlc3MgPSB0cnVlYCDml7blrZjlnKjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlcnJvcj9dKC4vSVNZU19Db21wYXJpc29uUmVzcG9uc2UubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKeyBjb2RlOiBbVFNZU1xfQ29tcGFyaXNvbkVycm9yQ29kZV0oLi4vdHlwZXMvVFNZU19Db21wYXJpc29uRXJyb3JDb2RlLm1kKTwhLS0gLS0+OyBtZXNzYWdlOiBzdHJpbmcgfQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6ZSZ6K+v77yIYHN1Y2Nlc3MgPSBmYWxzZWAg5pe25a2Y5Zyo77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3VjY2Vzc10oLi9JU1lTX0NvbXBhcmlzb25SZXNwb25zZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpuaIkOWKnwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkYXRhCgojIElTWVNcX0NvbXBhcmlzb25SZXNwb25zZS5kYXRhIHByb3BlcnR5Cgrlr7nmr5Tnu5PmnpzvvIhgc3VjY2VzcyA9IHRydWVgIOaXtuWtmOWcqO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRhdGE/OiBhbnk7CmBgYAoKIyMjIGVycm9yCgojIElTWVNcX0NvbXBhcmlzb25SZXNwb25zZS5lcnJvciBwcm9wZXJ0eQoK6ZSZ6K+v77yIYHN1Y2Nlc3MgPSBmYWxzZWAg5pe25a2Y5Zyo77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZXJyb3I/OiB7IGNvZGU6IFRTWVNfQ29tcGFyaXNvbkVycm9yQ29kZTsgbWVzc2FnZTogc3RyaW5nIH07CmBgYAoKIyMjIHN1Y2Nlc3MKCiMgSVNZU1xfQ29tcGFyaXNvblJlc3BvbnNlLnN1Y2Nlc3MgcHJvcGVydHkKCuaYr+WQpuaIkOWKnwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1Y2Nlc3M6IGJvb2xlYW47CmBgYAo=
+# ISYS\_ComparisonResponse interface
+
+对比响应返回结果
+
+## Signature
+
+```typescript
+interface ISYS_ComparisonResponse
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[data?](./ISYS_ComparisonResponse.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ 对比结果（`success = true` 时存在）
+
+</td></tr>
+<tr><td>
+
+[error?](./ISYS_ComparisonResponse.md)
+
+</td><td>
+
+</td><td>
+
+{ code: [TSYS\_ComparisonErrorCode](../types/TSYS_ComparisonErrorCode.md)<!-- -->; message: string }
+
+</td><td>
+
+_(Optional)_ 错误（`success = false` 时存在）
+
+</td></tr>
+<tr><td>
+
+[success](./ISYS_ComparisonResponse.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否成功
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### data
+
+# ISYS\_ComparisonResponse.data property
+
+对比结果（`success = true` 时存在）
+
+## Signature
+
+```typescript
+data?: any;
+```
+
+### error
+
+# ISYS\_ComparisonResponse.error property
+
+错误（`success = false` 时存在）
+
+## Signature
+
+```typescript
+error?: { code: TSYS_ComparisonErrorCode; message: string };
+```
+
+### success
+
+# ISYS\_ComparisonResponse.success property
+
+是否成功
+
+## Signature
+
+```typescript
+success: boolean;
+```

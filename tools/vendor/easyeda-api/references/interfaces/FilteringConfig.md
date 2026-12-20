@@ -1,1 +1,250 @@
-IyBGaWx0ZXJpbmdDb25maWcgaW50ZXJmYWNlCgrnrZvpgInphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgRmlsdGVyaW5nQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjYXNlU2Vuc2l0aXZlP10oLi9GaWx0ZXJpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Yy65YiG5aSn5bCP5YaZ77yM6buY6K6kIGZhbHNlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVib3VuY2U/XSguL0ZpbHRlcmluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi+k+WFpemYsuaKluavq+enkuaVsO+8jOm7mOiupCAzMDAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZWZhdWx0RmlsdGVycz9dKC4vRmlsdGVyaW5nQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmdnuWPl+aOp++8muWIneWni+etm+mAieWAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbHRlcnM/XSguL0ZpbHRlcmluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpSZWNvcmQmbHQ7c3RyaW5nLCBzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlj5fmjqfvvJrlpJbpg6jnu7TmiqTnmoTnrZvpgInlgLzvvIhrZXkg5Li6IGNvbEtlee+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uQ2hhbmdlP10oLi9GaWx0ZXJpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKGZpbHRlcnM6IFJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyZndDspID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOetm+mAieWPmOabtOmAmuefpQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW29uRmlsdGVyQ2FuY2VsP10oLi9GaWx0ZXJpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g562b6YCJ5Y+W5raI6YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGxhY2Vob2xkZXI/XSguL0ZpbHRlcmluZ0NvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOetm+mAiei+k+WFpeahhuWNoOS9jeespu+8jOm7mOiupCAn562b6YCJLi4uJwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bvc2l0aW9uP10oLi9GaWx0ZXJpbmdDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ2lubGluZScgXHwgJ3BvcG92ZXInCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnrZvpgInkvY3nva7vvJpwb3BvdmVyIOW8ueeqlyAvIGlubGluZSDooajlpLTlhoXogZTooYzvvIzpu5jorqQgJ3BvcG92ZXInCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNhc2VzZW5zaXRpdmUKCiMgRmlsdGVyaW5nQ29uZmlnLmNhc2VTZW5zaXRpdmUgcHJvcGVydHkKCuaYr+WQpuWMuuWIhuWkp+Wwj+WGme+8jOm7mOiupCBmYWxzZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNhc2VTZW5zaXRpdmU/OiBib29sZWFuOwpgYGAKCiMjIyBkZWJvdW5jZQoKIyBGaWx0ZXJpbmdDb25maWcuZGVib3VuY2UgcHJvcGVydHkKCui+k+WFpemYsuaKluavq+enkuaVsO+8jOm7mOiupCAzMDAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZWJvdW5jZT86IG51bWJlcjsKYGBgCgojIyMgZGVmYXVsdGZpbHRlcnMKCiMgRmlsdGVyaW5nQ29uZmlnLmRlZmF1bHRGaWx0ZXJzIHByb3BlcnR5CgrpnZ7lj5fmjqfvvJrliJ3lp4vnrZvpgInlgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZWZhdWx0RmlsdGVycz86IFJlY29yZDxzdHJpbmcsIHN0cmluZz47CmBgYAoKIyMjIGZpbHRlcnMKCiMgRmlsdGVyaW5nQ29uZmlnLmZpbHRlcnMgcHJvcGVydHkKCuWPl+aOp++8muWklumDqOe7tOaKpOeahOetm+mAieWAvO+8iGtleSDkuLogY29sS2V577yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsdGVycz86IFJlY29yZDxzdHJpbmcsIHN0cmluZz47CmBgYAoKIyMjIG9uY2hhbmdlCgojIEZpbHRlcmluZ0NvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoK562b6YCJ5Y+Y5pu06YCa55+lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DaGFuZ2U/OiAoZmlsdGVyczogUmVjb3JkPHN0cmluZywgc3RyaW5nPikgPT4gdm9pZDsKYGBgCgojIyMgb25maWx0ZXJjYW5jZWwKCiMgRmlsdGVyaW5nQ29uZmlnLm9uRmlsdGVyQ2FuY2VsIHByb3BlcnR5CgrnrZvpgInlj5bmtojpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvbkZpbHRlckNhbmNlbD86ICgpID0+IHZvaWQ7CmBgYAoKIyMjIHBsYWNlaG9sZGVyCgojIEZpbHRlcmluZ0NvbmZpZy5wbGFjZWhvbGRlciBwcm9wZXJ0eQoK562b6YCJ6L6T5YWl5qGG5Y2g5L2N56ym77yM6buY6K6kICfnrZvpgIkuLi4nCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGxhY2Vob2xkZXI/OiBzdHJpbmc7CmBgYAoKIyMjIHBvc2l0aW9uCgojIEZpbHRlcmluZ0NvbmZpZy5wb3NpdGlvbiBwcm9wZXJ0eQoK562b6YCJ5L2N572u77yacG9wb3ZlciDlvLnnqpcgLyBpbmxpbmUg6KGo5aS05YaF6IGU6KGM77yM6buY6K6kICdwb3BvdmVyJwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBvc2l0aW9uPzogJ2lubGluZScgfCAncG9wb3Zlcic7CmBgYAo=
+# FilteringConfig interface
+
+筛选配置
+
+## Signature
+
+```typescript
+interface FilteringConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[caseSensitive?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否区分大小写，默认 false
+
+</td></tr>
+<tr><td>
+
+[debounce?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 输入防抖毫秒数，默认 300
+
+</td></tr>
+<tr><td>
+
+[defaultFilters?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string&gt;
+
+</td><td>
+
+_(Optional)_ 非受控：初始筛选值
+
+</td></tr>
+<tr><td>
+
+[filters?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string&gt;
+
+</td><td>
+
+_(Optional)_ 受控：外部维护的筛选值（key 为 colKey）
+
+</td></tr>
+<tr><td>
+
+[onChange?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+(filters: Record&lt;string, string&gt;) =&gt; void
+
+</td><td>
+
+_(Optional)_ 筛选变更通知
+
+</td></tr>
+<tr><td>
+
+[onFilterCancel?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 筛选取消通知
+
+</td></tr>
+<tr><td>
+
+[placeholder?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 筛选输入框占位符，默认 '筛选...'
+
+</td></tr>
+<tr><td>
+
+[position?](./FilteringConfig.md)
+
+</td><td>
+
+</td><td>
+
+'inline' \| 'popover'
+
+</td><td>
+
+_(Optional)_ 筛选位置：popover 弹窗 / inline 表头内联行，默认 'popover'
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### casesensitive
+
+# FilteringConfig.caseSensitive property
+
+是否区分大小写，默认 false
+
+## Signature
+
+```typescript
+caseSensitive?: boolean;
+```
+
+### debounce
+
+# FilteringConfig.debounce property
+
+输入防抖毫秒数，默认 300
+
+## Signature
+
+```typescript
+debounce?: number;
+```
+
+### defaultfilters
+
+# FilteringConfig.defaultFilters property
+
+非受控：初始筛选值
+
+## Signature
+
+```typescript
+defaultFilters?: Record<string, string>;
+```
+
+### filters
+
+# FilteringConfig.filters property
+
+受控：外部维护的筛选值（key 为 colKey）
+
+## Signature
+
+```typescript
+filters?: Record<string, string>;
+```
+
+### onchange
+
+# FilteringConfig.onChange property
+
+筛选变更通知
+
+## Signature
+
+```typescript
+onChange?: (filters: Record<string, string>) => void;
+```
+
+### onfiltercancel
+
+# FilteringConfig.onFilterCancel property
+
+筛选取消通知
+
+## Signature
+
+```typescript
+onFilterCancel?: () => void;
+```
+
+### placeholder
+
+# FilteringConfig.placeholder property
+
+筛选输入框占位符，默认 '筛选...'
+
+## Signature
+
+```typescript
+placeholder?: string;
+```
+
+### position
+
+# FilteringConfig.position property
+
+筛选位置：popover 弹窗 / inline 表头内联行，默认 'popover'
+
+## Signature
+
+```typescript
+position?: 'inline' | 'popover';
+```

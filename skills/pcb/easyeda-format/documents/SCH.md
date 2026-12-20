@@ -1,1 +1,25 @@
-IyBTQ0gKCj4g6L+U5ZueIFtTS0lMTC5tZF0oLi4vU0tJTEwubWQpIOWFpeWPo+aWh+ahowoKIyMg6aKG5Z+f5qaC6L+wCgpTQ0gg5piv5ZiJ56uL5YibIEVEQSDmoLzlvI/kuK3nmoTljp/nkIblm77mlofmoaPnsbvlnovvvIzkuI4gUENCIOmhteWFs+iBlOOAglNDSCDmlofmoaPljIXlkKvljp/nkIblm77nmoTlhYPmlbDmja7vvIjlkI3np7DjgIHmnaXmupDjgIHmiYDlsZ7mnb/lrZDjgIHmjpLluo/vvInvvIzlhbborr7orqHop4TliJnnu5PmnoTkuI4gUENCIOmhteebuOWQjOOAglNDSCDmlofmoaPmlK/mjIHlt67liIblr7nlrprkuYnjgIHnvZHnu5znsbvphY3nva7nrYnlip/og73vvIznlKjkuo7nrqHnkIbpq5jpgJ/lt67liIbkv6Hlj7flkoznvZHnu5zliIbnsbvop4TliJnjgIIKIyMg5Zu+5YWD57Si5byVCgp8IOexu+WeiyB8IOeugOi/sCB8IOWbvuWFgyB8IOWumuS5iSB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgW1RNU2NoZW1hdGljXSguLi9wcmltaXRpdmVzL1NDSC9tZXRhLm1kKSB8IOWOn+eQhuWbviBNRVRBIOexu+WeiyB8IE1FVEEgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSC9tZXRhLm1kKSB8CnwgW1RSdWxlVGVtcGxhdGVdKC4uL3ByaW1pdGl2ZXMvU0NIL3J1bGVfdGVtcGxhdGUubWQpIHwg6K6+6K6h6KeE5YiZ5qih5p2/IHwgUlVMRV9URU1QTEFURSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIL3J1bGVfdGVtcGxhdGUubWQpIHwKfCBbVFJ1bGVXaXJlXSguLi9wcmltaXRpdmVzL1NDSC9ydWxlLm1kKSB8IOiuvuiuoeinhOWImSB8IFJVTEUgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSC9ydWxlLm1kKSB8CnwgW1RSdWxlU2VsZWN0b3JXaXJlXSguLi9wcmltaXRpdmVzL1NDSC9ydWxlX3NlbGVjdG9yLm1kKSB8IOinhOWImemAieaLqeWZqCB8IFJVTEVfU0VMRUNUT1IgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSC9ydWxlX3NlbGVjdG9yLm1kKSB8CnwgW1REaWZmZXJlbnRpYWxQYWlyV2lyZV0oLi4vcHJpbWl0aXZlcy9TQ0gvZGlmZmVyZW50aWFsX3BhaXIubWQpIHwg5beu5YiG5a+5IHwgRElGRkVSRU5USUFMX1BBSVIgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSC9kaWZmZXJlbnRpYWxfcGFpci5tZCkgfAp8IFtUTmV0Q2xhc3NXaXJlXSguLi9wcmltaXRpdmVzL1NDSC9uZXRfY2xhc3MubWQpIHwg572R57uc57G777yIKirnur/moLzlvI8qKu+8iSB8IE5FVF9DTEFTUyB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvU0NIL25ldF9jbGFzcy5tZCkgfAp8IFtURVFMZW5OZXRHcnBXaXJlXSguLi9wcmltaXRpdmVzL1NDSC9lcWxfbmV0X2dycC5tZCkgfCDnrYnplb/nvZHnu5znu4TvvIgqKue6v+agvOW8jyoq77yJIHwgRVFMX05FVF9HUlAgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1NDSC9lcWxfbmV0X2dycC5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# SCH
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+SCH 是嘉立创 EDA 格式中的原理图文档类型，与 PCB 页关联。SCH 文档包含原理图的元数据（名称、来源、所属板子、排序），其设计规则结构与 PCB 页相同。SCH 文档支持差分对定义、网络类配置等功能，用于管理高速差分信号和网络分类规则。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMSchematic](../primitives/SCH/meta.md) | 原理图 META 类型 | META | [详细](../primitives/SCH/meta.md) |
+| [TRuleTemplate](../primitives/SCH/rule_template.md) | 设计规则模板 | RULE_TEMPLATE | [详细](../primitives/SCH/rule_template.md) |
+| [TRuleWire](../primitives/SCH/rule.md) | 设计规则 | RULE | [详细](../primitives/SCH/rule.md) |
+| [TRuleSelectorWire](../primitives/SCH/rule_selector.md) | 规则选择器 | RULE_SELECTOR | [详细](../primitives/SCH/rule_selector.md) |
+| [TDifferentialPairWire](../primitives/SCH/differential_pair.md) | 差分对 | DIFFERENTIAL_PAIR | [详细](../primitives/SCH/differential_pair.md) |
+| [TNetClassWire](../primitives/SCH/net_class.md) | 网络类（**线格式**） | NET_CLASS | [详细](../primitives/SCH/net_class.md) |
+| [TEQLenNetGrpWire](../primitives/SCH/eql_net_grp.md) | 等长网络组（**线格式**） | EQL_NET_GRP | [详细](../primitives/SCH/eql_net_grp.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

@@ -1,1 +1,439 @@
-IyBTdHlsZVByb3BzIGludGVyZmFjZQoK6YCa55So5qC35byP5bGe5oCn77ya5Y+v6KKr5biD5bGA5a655Zmo562J57uE5Lu257un5om/55qE5qC35byP6ZuG5ZCICgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFN0eWxlUHJvcHMKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JhY2tncm91bmRDb2xvcj9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJhY2tncm91bmQgY29sb3IuIEFjY2VwdHMgYW55IENTUyBjb2xvciB2YWx1ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2JhY2tncm91bmRJbWFnZT9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENTUyBiYWNrZ3JvdW5kLWltYWdl77yI5aaCIHVybChkYXRhOi4uLinmo4vnm5jmoLzog4zmma/vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib3JkZXJDb2xvcj9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJvcmRlciBjb2xvci4gT25seSB0YWtlcyBlZmZlY3Qgd2hlbiBib3JkZXJXaWR0aCAmZ3Q7IDAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib3JkZXJTdHlsZT9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc29saWQnIFx8ICdkYXNoZWQnIFx8ICdkb3R0ZWQnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDovrnmoYbnur/lnovvvIzpu5jorqQgc29saWTvvIhib3JkZXJXaWR0aDwhLS0gLS0+Jmd0OzwhLS0gLS0+MCDml7bnlJ/mlYjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib3JkZXJXaWR0aD9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEJvcmRlciB3aWR0aCAocGl4ZWxzKS4gVGFrZXMgZWZmZWN0IHdoZW4gJmd0OyAwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sb3I/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBUZXh0IGNvbG9yLiBBY2NlcHRzIGFueSBDU1MgY29sb3IgdmFsdWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjdXJzb3I/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ3BvaW50ZXInIFx8ICdkZWZhdWx0JyBcfCAnbm9uZScgXHwgJ21vdmUnIFx8ICd0ZXh0JwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ3Vyc29yIHN0eWxlIHdoZW4gdGhlIG1vdXNlIGhvdmVycwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rpc3BsYXk/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBPdmVycmlkZSB0aGUgZGlzcGxheSBzdHlsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hlaWdodD9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIgXHwgJzEwMCUnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBIZWlnaHQgKCBwaXhlbHMpIG9yICcxMDAlJwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hpZGU/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciB0byBoaWRlIChkaXNwbGF5OiBub25lKSwgdGFraW5nIHByZWNlZGVuY2Ugb3ZlciBpbnZpc2libGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbnZpc2libGU/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gV2hldGhlciB0byBvbmx5IGhpZGUgdmlzdWFsbHkgKHZpc2liaWxpdHk6IGhpZGRlbiksIHN0aWxsIG9jY3VweWluZyBzcGFjZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21hcmdpbj9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXJcW1xdCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBNYXJnaW4gKENTUyBzaG9ydGhhbmQpLCBlLmcuIFxbdG9wLCByaWdodCwgYm90dG9tLCBsZWZ0XF0gb3IgXFt2ZXJ0aWNhbCwgaG9yaXpvbnRhbFxdIG9yIFxbYWxsXF0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYWRkaW5nP10oLi9TdHlsZVByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlclxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBhZGRpbmcgKENTUyBzaG9ydGhhbmQpLCBlLmcuIFxbdG9wLCByaWdodCwgYm90dG9tLCBsZWZ0XF0gb3IgXFt2ZXJ0aWNhbCwgaG9yaXpvbnRhbFxdIG9yIFxbYWxsXF0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGU/XSguL1N0eWxlUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBSb3RhdGlvbiBhbmdsZSAoZGVncmVlcykKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt3aWR0aD9dKC4vU3R5bGVQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIgXHwgJzEwMCUnCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaWR0aCAoIHBpeGVscykgb3IgJzEwMCUnCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJhY2tncm91bmRjb2xvcgoKIyBTdHlsZVByb3BzLmJhY2tncm91bmRDb2xvciBwcm9wZXJ0eQoKQmFja2dyb3VuZCBjb2xvci4gQWNjZXB0cyBhbnkgQ1NTIGNvbG9yIHZhbHVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYmFja2dyb3VuZENvbG9yPzogc3RyaW5nOwpgYGAKCiMjIyBiYWNrZ3JvdW5kaW1hZ2UKCiMgU3R5bGVQcm9wcy5iYWNrZ3JvdW5kSW1hZ2UgcHJvcGVydHkKCkNTUyBiYWNrZ3JvdW5kLWltYWdl77yI5aaCIHVybChkYXRhOi4uLinmo4vnm5jmoLzog4zmma/vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApiYWNrZ3JvdW5kSW1hZ2U/OiBzdHJpbmc7CmBgYAoKIyMjIGJvcmRlcmNvbG9yCgojIFN0eWxlUHJvcHMuYm9yZGVyQ29sb3IgcHJvcGVydHkKCkJvcmRlciBjb2xvci4gT25seSB0YWtlcyBlZmZlY3Qgd2hlbiBib3JkZXJXaWR0aCAmZ3Q7IDAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib3JkZXJDb2xvcj86IHN0cmluZzsKYGBgCgojIyMgYm9yZGVyc3R5bGUKCiMgU3R5bGVQcm9wcy5ib3JkZXJTdHlsZSBwcm9wZXJ0eQoK6L655qGG57q/5Z6L77yM6buY6K6kIHNvbGlk77yIYm9yZGVyV2lkdGg8IS0tIC0tPiZndDs8IS0tIC0tPjAg5pe255Sf5pWI77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9yZGVyU3R5bGU/OiAnc29saWQnIHwgJ2Rhc2hlZCcgfCAnZG90dGVkJzsKYGBgCgojIyMgYm9yZGVyd2lkdGgKCiMgU3R5bGVQcm9wcy5ib3JkZXJXaWR0aCBwcm9wZXJ0eQoKQm9yZGVyIHdpZHRoIChwaXhlbHMpLiBUYWtlcyBlZmZlY3Qgd2hlbiAmZ3Q7IDAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApib3JkZXJXaWR0aD86IG51bWJlcjsKYGBgCgojIyMgY29sb3IKCiMgU3R5bGVQcm9wcy5jb2xvciBwcm9wZXJ0eQoKVGV4dCBjb2xvci4gQWNjZXB0cyBhbnkgQ1NTIGNvbG9yIHZhbHVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sb3I/OiBzdHJpbmc7CmBgYAoKIyMjIGN1cnNvcgoKIyBTdHlsZVByb3BzLmN1cnNvciBwcm9wZXJ0eQoKQ3Vyc29yIHN0eWxlIHdoZW4gdGhlIG1vdXNlIGhvdmVycwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmN1cnNvcj86ICdwb2ludGVyJyB8ICdkZWZhdWx0JyB8ICdub25lJyB8ICdtb3ZlJyB8ICd0ZXh0JzsKYGBgCgojIyMgZGlzcGxheQoKIyBTdHlsZVByb3BzLmRpc3BsYXkgcHJvcGVydHkKCk92ZXJyaWRlIHRoZSBkaXNwbGF5IHN0eWxlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzcGxheT86IHN0cmluZzsKYGBgCgojIyMgaGVpZ2h0CgojIFN0eWxlUHJvcHMuaGVpZ2h0IHByb3BlcnR5CgpIZWlnaHQgKCBwaXhlbHMpIG9yICcxMDAlJwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodD86IG51bWJlciB8ICcxMDAlJzsKYGBgCgojIyMgaGlkZQoKIyBTdHlsZVByb3BzLmhpZGUgcHJvcGVydHkKCldoZXRoZXIgdG8gaGlkZSAoZGlzcGxheTogbm9uZSksIHRha2luZyBwcmVjZWRlbmNlIG92ZXIgaW52aXNpYmxlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaGlkZT86IGJvb2xlYW47CmBgYAoKIyMjIGludmlzaWJsZQoKIyBTdHlsZVByb3BzLmludmlzaWJsZSBwcm9wZXJ0eQoKV2hldGhlciB0byBvbmx5IGhpZGUgdmlzdWFsbHkgKHZpc2liaWxpdHk6IGhpZGRlbiksIHN0aWxsIG9jY3VweWluZyBzcGFjZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludmlzaWJsZT86IGJvb2xlYW47CmBgYAoKIyMjIG1hcmdpbgoKIyBTdHlsZVByb3BzLm1hcmdpbiBwcm9wZXJ0eQoKTWFyZ2luIChDU1Mgc2hvcnRoYW5kKSwgZS5nLiBcW3RvcCwgcmlnaHQsIGJvdHRvbSwgbGVmdFxdIG9yIFxbdmVydGljYWwsIGhvcml6b250YWxcXSBvciBcW2FsbFxdCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWFyZ2luPzogbnVtYmVyW107CmBgYAoKIyMjIHBhZGRpbmcKCiMgU3R5bGVQcm9wcy5wYWRkaW5nIHByb3BlcnR5CgpQYWRkaW5nIChDU1Mgc2hvcnRoYW5kKSwgZS5nLiBcW3RvcCwgcmlnaHQsIGJvdHRvbSwgbGVmdFxdIG9yIFxbdmVydGljYWwsIGhvcml6b250YWxcXSBvciBcW2FsbFxdCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFkZGluZz86IG51bWJlcltdOwpgYGAKCiMjIyByb3RhdGUKCiMgU3R5bGVQcm9wcy5yb3RhdGUgcHJvcGVydHkKClJvdGF0aW9uIGFuZ2xlIChkZWdyZWVzKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0ZT86IG51bWJlcjsKYGBgCgojIyMgd2lkdGgKCiMgU3R5bGVQcm9wcy53aWR0aCBwcm9wZXJ0eQoKV2lkdGggKCBwaXhlbHMpIG9yICcxMDAlJwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoPzogbnVtYmVyIHwgJzEwMCUnOwpgYGAK
+# StyleProps interface
+
+通用样式属性：可被布局容器等组件继承的样式集合
+
+## Signature
+
+```typescript
+interface StyleProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[backgroundColor?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Background color. Accepts any CSS color value
+
+</td></tr>
+<tr><td>
+
+[backgroundImage?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ CSS background-image（如 url(data:...)棋盘格背景）
+
+</td></tr>
+<tr><td>
+
+[borderColor?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Border color. Only takes effect when borderWidth &gt; 0
+
+</td></tr>
+<tr><td>
+
+[borderStyle?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+'solid' \| 'dashed' \| 'dotted'
+
+</td><td>
+
+_(Optional)_ 边框线型，默认 solid（borderWidth<!-- -->&gt;<!-- -->0 时生效）
+
+</td></tr>
+<tr><td>
+
+[borderWidth?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Border width (pixels). Takes effect when &gt; 0
+
+</td></tr>
+<tr><td>
+
+[color?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Text color. Accepts any CSS color value
+
+</td></tr>
+<tr><td>
+
+[cursor?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+'pointer' \| 'default' \| 'none' \| 'move' \| 'text'
+
+</td><td>
+
+_(Optional)_ Cursor style when the mouse hovers
+
+</td></tr>
+<tr><td>
+
+[display?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Override the display style
+
+</td></tr>
+<tr><td>
+
+[height?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| '100%'
+
+</td><td>
+
+_(Optional)_ Height ( pixels) or '100%'
+
+</td></tr>
+<tr><td>
+
+[hide?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to hide (display: none), taking precedence over invisible
+
+</td></tr>
+<tr><td>
+
+[invisible?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to only hide visually (visibility: hidden), still occupying space
+
+</td></tr>
+<tr><td>
+
+[margin?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number\[\]
+
+</td><td>
+
+_(Optional)_ Margin (CSS shorthand), e.g. \[top, right, bottom, left\] or \[vertical, horizontal\] or \[all\]
+
+</td></tr>
+<tr><td>
+
+[padding?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number\[\]
+
+</td><td>
+
+_(Optional)_ Padding (CSS shorthand), e.g. \[top, right, bottom, left\] or \[vertical, horizontal\] or \[all\]
+
+</td></tr>
+<tr><td>
+
+[rotate?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Rotation angle (degrees)
+
+</td></tr>
+<tr><td>
+
+[width?](./StyleProps.md)
+
+</td><td>
+
+</td><td>
+
+number \| '100%'
+
+</td><td>
+
+_(Optional)_ Width ( pixels) or '100%'
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### backgroundcolor
+
+# StyleProps.backgroundColor property
+
+Background color. Accepts any CSS color value
+
+## Signature
+
+```typescript
+backgroundColor?: string;
+```
+
+### backgroundimage
+
+# StyleProps.backgroundImage property
+
+CSS background-image（如 url(data:...)棋盘格背景）
+
+## Signature
+
+```typescript
+backgroundImage?: string;
+```
+
+### bordercolor
+
+# StyleProps.borderColor property
+
+Border color. Only takes effect when borderWidth &gt; 0
+
+## Signature
+
+```typescript
+borderColor?: string;
+```
+
+### borderstyle
+
+# StyleProps.borderStyle property
+
+边框线型，默认 solid（borderWidth<!-- -->&gt;<!-- -->0 时生效）
+
+## Signature
+
+```typescript
+borderStyle?: 'solid' | 'dashed' | 'dotted';
+```
+
+### borderwidth
+
+# StyleProps.borderWidth property
+
+Border width (pixels). Takes effect when &gt; 0
+
+## Signature
+
+```typescript
+borderWidth?: number;
+```
+
+### color
+
+# StyleProps.color property
+
+Text color. Accepts any CSS color value
+
+## Signature
+
+```typescript
+color?: string;
+```
+
+### cursor
+
+# StyleProps.cursor property
+
+Cursor style when the mouse hovers
+
+## Signature
+
+```typescript
+cursor?: 'pointer' | 'default' | 'none' | 'move' | 'text';
+```
+
+### display
+
+# StyleProps.display property
+
+Override the display style
+
+## Signature
+
+```typescript
+display?: string;
+```
+
+### height
+
+# StyleProps.height property
+
+Height ( pixels) or '100%'
+
+## Signature
+
+```typescript
+height?: number | '100%';
+```
+
+### hide
+
+# StyleProps.hide property
+
+Whether to hide (display: none), taking precedence over invisible
+
+## Signature
+
+```typescript
+hide?: boolean;
+```
+
+### invisible
+
+# StyleProps.invisible property
+
+Whether to only hide visually (visibility: hidden), still occupying space
+
+## Signature
+
+```typescript
+invisible?: boolean;
+```
+
+### margin
+
+# StyleProps.margin property
+
+Margin (CSS shorthand), e.g. \[top, right, bottom, left\] or \[vertical, horizontal\] or \[all\]
+
+## Signature
+
+```typescript
+margin?: number[];
+```
+
+### padding
+
+# StyleProps.padding property
+
+Padding (CSS shorthand), e.g. \[top, right, bottom, left\] or \[vertical, horizontal\] or \[all\]
+
+## Signature
+
+```typescript
+padding?: number[];
+```
+
+### rotate
+
+# StyleProps.rotate property
+
+Rotation angle (degrees)
+
+## Signature
+
+```typescript
+rotate?: number;
+```
+
+### width
+
+# StyleProps.width property
+
+Width ( pixels) or '100%'
+
+## Signature
+
+```typescript
+width?: number | '100%';
+```

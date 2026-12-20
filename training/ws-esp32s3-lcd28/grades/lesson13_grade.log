@@ -1,1 +1,20 @@
-ewogImxlc3NvbiI6IDEzLAogImF0dGVtcHRzIjogMSwKICJzZXNzaW9uIjogIjIwMjYxMjExXzE1MDYzNl80MzA2NTkiLAogInNlY29uZHMiOiA3MywKICJlYXN5ZWRhX2NhbGxzIjogNSwKICJmYWlsZWRfY2FsbHMiOiAwLAogImNsb3NlZCI6IHRydWUsCiAib3JwaGFuc19raWxsZWQiOiAwLAogInBpbnNfY2hlY2tlZCI6IDQ3NCwKICJyZWZzIjogMTM4LAogImVycm9ycyI6IFtdLAogInBhc3NlZCI6IHRydWUsCiAic2hvcnRlZCI6IDAsCiAiZXJjX3Bhc3MiOiB0cnVlLAogImVyY19ydWxlcyI6IFsKICAiTkVUT0JKRUNUT05HUklEIgogXSwKICJmaXJzdF9lcnJvcnMiOiBbXQp9
+{
+ "lesson": 13,
+ "attempts": 1,
+ "session": "20261211_150636_430659",
+ "seconds": 73,
+ "easyeda_calls": 5,
+ "failed_calls": 0,
+ "closed": true,
+ "orphans_killed": 0,
+ "pins_checked": 474,
+ "refs": 138,
+ "errors": [],
+ "passed": true,
+ "shorted": 0,
+ "erc_pass": true,
+ "erc_rules": [
+  "NETOBJECTONGRID"
+ ],
+ "first_errors": []
+}

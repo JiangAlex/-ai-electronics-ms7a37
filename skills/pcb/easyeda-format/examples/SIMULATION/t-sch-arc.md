@@ -1,1 +1,15 @@
-IyBUU2NoQXJjIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJBUkMiLCJ0aWNrZXQiOjIwLCJpZCI6IjUzZGI5YTE5ZTE4ZjZmZWIifXx8eyJwYXJ0SWQiOiJUU0IwMDhBMjUzMEEuMSIsImdyb3VwSWQiOiIiLCJsb2NrZWQiOmZhbHNlLCJ6SW5kZXgiOjEzLCJzdGFydFgiOjE1LCJzdGFydFkiOi0xLCJyZWZlclgiOjksInJlZmVyWSI6LTAuOTk1MDAwMDAwMDAwMDAxLCJlbmRYIjoxNSwiZW5kWSI6LTAuOTksInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwiZmlsbENvbG9yIjpudWxsLCJzdHJva2VXaWR0aCI6bnVsbCwiZmlsbFN0eWxlIjpudWxsfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vYXJjLm1kKQoK
+# TSchArc 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"ARC","ticket":20,"id":"53db9a19e18f6feb"}||{"partId":"TSB008A2530A.1","groupId":"","locked":false,"zIndex":13,"startX":15,"startY":-1,"referX":9,"referY":-0.995000000000001,"endX":15,"endY":-0.99,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/arc.md)
+

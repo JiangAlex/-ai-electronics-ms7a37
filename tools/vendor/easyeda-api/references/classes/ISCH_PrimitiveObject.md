@@ -1,1 +1,960 @@
-IyBJU0NIXF9QcmltaXRpdmVPYmplY3QgY2xhc3MKCkJpbmFyeSBlbWJlZGRlZCBvYmplY3QgcHJpbWl0aXZlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgSVNDSF9QcmltaXRpdmVPYmplY3QgaW1wbGVtZW50cyBJU0NIX1ByaW1pdGl2ZQpgYGAKKipJbXBsZW1lbnRzOioqIFtJU0NIXF9QcmltaXRpdmVdKC4uL2ludGVyZmFjZXMvSVNDSF9QcmltaXRpdmUubWQpCgojIyBSZW1hcmtzCgojIyBNZXRob2RzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZXRob2QKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZG9uZSgpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBBcHBseSB0aGUgY2hhbmdlcyB0byB0aGUgcHJpbWl0aXZlcyB0byB0aGUgY2FudmFzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX0NvbnRlbnQoKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBvYmplY3QgY29udGVudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9GaWxlTmFtZSgpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IGZpbGUgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9IZWlnaHQoKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBoZWlnaHQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfTWlycm9yKCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogd2hldGhlciBpdCBpcyBtaXJyb3JlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9QcmltaXRpdmVJZCgpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IHByaW1pdGl2ZSBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9QcmltaXRpdmVUeXBlKCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogcHJpbWl0aXZlIHR5cGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfUm90YXRpb24oKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiByb3RhdGlvbiBhbmdsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN0YXRlXF9TdGFydFgoKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBYIGNvb3JkaW5hdGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRTdGF0ZVxfU3RhcnRZKCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogWSBjb29yZGluYXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1dpZHRoKCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogd2lkdGgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0FzeW5jKCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKUXVlcnkgd2hldGhlciB0aGUgcHJpbWl0aXZlIGlzIGFuIGFzeW5jIHByaW1pdGl2ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jlc2V0KCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFJlc2V0IHRoZSBhc3luYyBwcmltaXRpdmUgdG8gdGhlIGN1cnJlbnQgY2FudmFzIHN0YXRlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX0NvbnRlbnQoY29udGVudCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNldCB0aGUgcHJvcGVydHkgc3RhdGU6IG9iamVjdCBjb250ZW50Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX0ZpbGVOYW1lKGZpbGVOYW1lKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogZmlsZSBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2V0U3RhdGVcX0hlaWdodChoZWlnaHQpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBoZWlnaHQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfTWlycm9yKG1pcnJvcildKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNldCB0aGUgcHJvcGVydHkgc3RhdGU6IHdoZXRoZXIgaXQgaXMgbWlycm9yZWQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfUm90YXRpb24ocm90YXRpb24pXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiByb3RhdGlvbiBhbmdsZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9TdGFydFgoc3RhcnRYKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogc3RhcnQgcG9pbnQgY29vcmRpbmF0ZXMgWAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9TdGFydFkoc3RhcnRZKV0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogc3RhcnQgcG9pbnQgY29vcmRpbmF0ZXMgWQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NldFN0YXRlXF9XaWR0aCh3aWR0aCldKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIFNldCB0aGUgcHJvcGVydHkgc3RhdGU6IHdpZHRoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdG9Bc3luYygpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNvbnZlcnQgUHJpbWl0aXZlIHRvIEFzeW5jIHByaW1pdGl2ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RvU3luYygpXSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkNvbnZlcnQgUHJpbWl0aXZlIHRvIFN5bmMgcHJpbWl0aXZlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBkb25lCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5kb25lKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpBcHBseSB0aGUgY2hhbmdlcyB0byB0aGUgcHJpbWl0aXZlcyB0byB0aGUgY2FudmFzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZG9uZSgpOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlT2JqZWN0PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpPCEtLSAtLT4mZ3Q7CgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBnZXRzdGF0ZV9jb250ZW50CgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5nZXRTdGF0ZVxfQ29udGVudCgpIG1ldGhvZAoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogb2JqZWN0IGNvbnRlbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9Db250ZW50KCk6IEZpbGUgfCBzdHJpbmc7CmBgYAoKIyMgUmV0dXJucwoKRmlsZSBcfCBzdHJpbmcKCk9iamVjdCBjb250ZW50CgojIyMgZ2V0c3RhdGVfZmlsZW5hbWUKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LmdldFN0YXRlXF9GaWxlTmFtZSgpIG1ldGhvZAoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogZmlsZSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfRmlsZU5hbWUoKTogc3RyaW5nOwpgYGAKCiMjIFJldHVybnMKCnN0cmluZwoKRmlsZSBuYW1lCgojIyMgZ2V0c3RhdGVfaGVpZ2h0CgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5nZXRTdGF0ZVxfSGVpZ2h0KCkgbWV0aG9kCgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBoZWlnaHQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRTdGF0ZV9IZWlnaHQoKTogbnVtYmVyOwpgYGAKCiMjIFJldHVybnMKCm51bWJlcgoKSGVpZ2h0CgojIyMgZ2V0c3RhdGVfbWlycm9yCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5nZXRTdGF0ZVxfTWlycm9yKCkgbWV0aG9kCgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiB3aGV0aGVyIGl0IGlzIG1pcnJvcmVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfTWlycm9yKCk6IGJvb2xlYW47CmBgYAoKIyMgUmV0dXJucwoKYm9vbGVhbgoKV2hldGhlciBpdCBpcyBtaXJyb3JlZAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZWlkCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5nZXRTdGF0ZVxfUHJpbWl0aXZlSWQoKSBtZXRob2QKCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IHByaW1pdGl2ZSBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1ByaW1pdGl2ZUlkKCk6IHN0cmluZzsKYGBgCgojIyBSZXR1cm5zCgpzdHJpbmcKClByaW1pdGl2ZSBJRAoKIyMjIGdldHN0YXRlX3ByaW1pdGl2ZXR5cGUKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LmdldFN0YXRlXF9QcmltaXRpdmVUeXBlKCkgbWV0aG9kCgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBwcmltaXRpdmUgdHlwZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1ByaW1pdGl2ZVR5cGUoKTogRVNDSF9QcmltaXRpdmVUeXBlOwpgYGAKCiMjIFJldHVybnMKCltFU0NIXF9QcmltaXRpdmVUeXBlXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZVR5cGUubWQpCgpQcmltaXRpdmUgdHlwZQoKIyMjIGdldHN0YXRlX3JvdGF0aW9uCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5nZXRTdGF0ZVxfUm90YXRpb24oKSBtZXRob2QKCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IHJvdGF0aW9uIGFuZ2xlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0U3RhdGVfUm90YXRpb24oKTogbnVtYmVyOwpgYGAKCiMjIFJldHVybnMKCm51bWJlcgoKUm90YXRpb24gYW5nbGUKCiMjIyBnZXRzdGF0ZV9zdGFydHgKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LmdldFN0YXRlXF9TdGFydFgoKSBtZXRob2QKCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IFggY29vcmRpbmF0ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1N0YXJ0WCgpOiBudW1iZXI7CmBgYAoKIyMgUmV0dXJucwoKbnVtYmVyCgpYIGNvb3JkaW5hdGUKCiMjIyBnZXRzdGF0ZV9zdGFydHkKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LmdldFN0YXRlXF9TdGFydFkoKSBtZXRob2QKCkdldCB0aGUgcHJvcGVydHkgc3RhdGU6IFkgY29vcmRpbmF0ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1N0YXJ0WSgpOiBudW1iZXI7CmBgYAoKIyMgUmV0dXJucwoKbnVtYmVyCgpZIGNvb3JkaW5hdGUKCiMjIyBnZXRzdGF0ZV93aWR0aAoKIyBJU0NIXF9QcmltaXRpdmVPYmplY3QuZ2V0U3RhdGVcX1dpZHRoKCkgbWV0aG9kCgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiB3aWR0aAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1dpZHRoKCk6IG51bWJlcjsKYGBgCgojIyBSZXR1cm5zCgpudW1iZXIKCldpZHRoCgojIyMgaXNhc3luYwoKIyBJU0NIXF9QcmltaXRpdmVPYmplY3QuaXNBc3luYygpIG1ldGhvZAoKUXVlcnkgd2hldGhlciB0aGUgcHJpbWl0aXZlIGlzIGFuIGFzeW5jIHByaW1pdGl2ZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzQXN5bmMoKTogYm9vbGVhbjsKYGBgCgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIElzIGFzeW5jIHByaW1pdGl2ZQoKIyMjIHJlc2V0CgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5yZXNldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKUmVzZXQgdGhlIGFzeW5jIHByaW1pdGl2ZSB0byB0aGUgY3VycmVudCBjYW52YXMgc3RhdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZXNldCgpOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlT2JqZWN0PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpPCEtLSAtLT4mZ3Q7CgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV9jb250ZW50CgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5zZXRTdGF0ZVxfQ29udGVudCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogb2JqZWN0IGNvbnRlbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9Db250ZW50KGNvbnRlbnQ6IEZpbGUgfCBzdHJpbmcpOiBJU0NIX1ByaW1pdGl2ZU9iamVjdDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKY29udGVudAoKPC90ZD48dGQ+CgpGaWxlIFx8IHN0cmluZwoKPC90ZD48dGQ+CgpPYmplY3QgY29udGVudAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVNDSFxfUHJpbWl0aXZlT2JqZWN0XSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKQmluYXJ5IGVtYmVkZGVkIG9iamVjdCBwcmltaXRpdmUgb2JqZWN0CgojIyMgc2V0c3RhdGVfZmlsZW5hbWUKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LnNldFN0YXRlXF9GaWxlTmFtZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoKU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogZmlsZSBuYW1lCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfRmlsZU5hbWUoZmlsZU5hbWU6IHN0cmluZyk6IElTQ0hfUHJpbWl0aXZlT2JqZWN0OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpmaWxlTmFtZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKRmlsZSBuYW1lCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV9oZWlnaHQKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LnNldFN0YXRlXF9IZWlnaHQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNldCB0aGUgcHJvcGVydHkgc3RhdGU6IGhlaWdodAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX0hlaWdodChoZWlnaHQ6IG51bWJlcik6IElTQ0hfUHJpbWl0aXZlT2JqZWN0OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpoZWlnaHQKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCkhlaWdodAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpbSVNDSFxfUHJpbWl0aXZlT2JqZWN0XSguL0lTQ0hfUHJpbWl0aXZlT2JqZWN0Lm1kKQoKQmluYXJ5IGVtYmVkZGVkIG9iamVjdCBwcmltaXRpdmUgb2JqZWN0CgojIyMgc2V0c3RhdGVfbWlycm9yCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC5zZXRTdGF0ZVxfTWlycm9yKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiB3aGV0aGVyIGl0IGlzIG1pcnJvcmVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gc2V0U3RhdGVfTWlycm9yKG1pcnJvcjogYm9vbGVhbik6IElTQ0hfUHJpbWl0aXZlT2JqZWN0OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgptaXJyb3IKCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpXaGV0aGVyIGl0IGlzIG1pcnJvcmVkCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV9yb3RhdGlvbgoKIyBJU0NIXF9QcmltaXRpdmVPYmplY3Quc2V0U3RhdGVcX1JvdGF0aW9uKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiByb3RhdGlvbiBhbmdsZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX1JvdGF0aW9uKHJvdGF0aW9uOiBudW1iZXIpOiBJU0NIX1ByaW1pdGl2ZU9iamVjdDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKcm90YXRpb24KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KClJvdGF0aW9uIGFuZ2xlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV9zdGFydHgKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LnNldFN0YXRlXF9TdGFydFgoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNldCB0aGUgcHJvcGVydHkgc3RhdGU6IHN0YXJ0IHBvaW50IGNvb3JkaW5hdGVzIFgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9TdGFydFgoc3RhcnRYOiBudW1iZXIpOiBJU0NIX1ByaW1pdGl2ZU9iamVjdDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc3RhcnRYCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpTdGFydCBwb2ludCBjb29yZGluYXRlcyBYCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV9zdGFydHkKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LnNldFN0YXRlXF9TdGFydFkoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KClNldCB0aGUgcHJvcGVydHkgc3RhdGU6IHN0YXJ0IHBvaW50IGNvb3JkaW5hdGVzIFkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9TdGFydFkoc3RhcnRZOiBudW1iZXIpOiBJU0NIX1ByaW1pdGl2ZU9iamVjdDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKc3RhcnRZCgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpTdGFydCBwb2ludCBjb29yZGluYXRlcyBZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyBzZXRzdGF0ZV93aWR0aAoKIyBJU0NIXF9QcmltaXRpdmVPYmplY3Quc2V0U3RhdGVcX1dpZHRoKCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgpTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiB3aWR0aAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIHNldFN0YXRlX1dpZHRoKHdpZHRoOiBudW1iZXIpOiBJU0NIX1ByaW1pdGl2ZU9iamVjdDsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKd2lkdGgKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCldpZHRoCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyB0b2FzeW5jCgojIElTQ0hcX1ByaW1pdGl2ZU9iamVjdC50b0FzeW5jKCkgbWV0aG9kCgpDb252ZXJ0IFByaW1pdGl2ZSB0byBBc3luYyBwcmltaXRpdmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0b0FzeW5jKCk6IElTQ0hfUHJpbWl0aXZlT2JqZWN0OwpgYGAKCiMjIFJldHVybnMKCltJU0NIXF9QcmltaXRpdmVPYmplY3RdKC4vSVNDSF9QcmltaXRpdmVPYmplY3QubWQpCgpCaW5hcnkgZW1iZWRkZWQgb2JqZWN0IHByaW1pdGl2ZSBvYmplY3QKCiMjIyB0b3N5bmMKCiMgSVNDSFxfUHJpbWl0aXZlT2JqZWN0LnRvU3luYygpIG1ldGhvZAoKQ29udmVydCBQcmltaXRpdmUgdG8gU3luYyBwcmltaXRpdmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiB0b1N5bmMoKTogSVNDSF9QcmltaXRpdmVPYmplY3Q7CmBgYAoKIyMgUmV0dXJucwoKW0lTQ0hcX1ByaW1pdGl2ZU9iamVjdF0oLi9JU0NIX1ByaW1pdGl2ZU9iamVjdC5tZCkKCkJpbmFyeSBlbWJlZGRlZCBvYmplY3QgcHJpbWl0aXZlIG9iamVjdAo=
+# ISCH\_PrimitiveObject class
+
+Binary embedded object primitive
+
+## Signature
+
+```typescript
+class ISCH_PrimitiveObject implements ISCH_Primitive
+```
+**Implements:** [ISCH\_Primitive](../interfaces/ISCH_Primitive.md)
+
+## Remarks
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[done()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Apply the changes to the primitives to the canvas
+
+</td></tr>
+<tr><td>
+
+[getState\_Content()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: object content
+
+</td></tr>
+<tr><td>
+
+[getState\_FileName()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: file name
+
+</td></tr>
+<tr><td>
+
+[getState\_Height()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: height
+
+</td></tr>
+<tr><td>
+
+[getState\_Mirror()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: whether it is mirrored
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveId()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: primitive ID
+
+</td></tr>
+<tr><td>
+
+[getState\_PrimitiveType()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: primitive type
+
+</td></tr>
+<tr><td>
+
+[getState\_Rotation()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: rotation angle
+
+</td></tr>
+<tr><td>
+
+[getState\_StartX()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: X coordinate
+
+</td></tr>
+<tr><td>
+
+[getState\_StartY()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: Y coordinate
+
+</td></tr>
+<tr><td>
+
+[getState\_Width()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: width
+
+</td></tr>
+<tr><td>
+
+[isAsync()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Query whether the primitive is an async primitive
+
+</td></tr>
+<tr><td>
+
+[reset()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Reset the async primitive to the current canvas state
+
+</td></tr>
+<tr><td>
+
+[setState\_Content(content)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: object content
+
+</td></tr>
+<tr><td>
+
+[setState\_FileName(fileName)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: file name
+
+</td></tr>
+<tr><td>
+
+[setState\_Height(height)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: height
+
+</td></tr>
+<tr><td>
+
+[setState\_Mirror(mirror)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: whether it is mirrored
+
+</td></tr>
+<tr><td>
+
+[setState\_Rotation(rotation)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: rotation angle
+
+</td></tr>
+<tr><td>
+
+[setState\_StartX(startX)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: start point coordinates X
+
+</td></tr>
+<tr><td>
+
+[setState\_StartY(startY)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: start point coordinates Y
+
+</td></tr>
+<tr><td>
+
+[setState\_Width(width)](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Set the property state: width
+
+</td></tr>
+<tr><td>
+
+[toAsync()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Convert Primitive to Async primitive
+
+</td></tr>
+<tr><td>
+
+[toSync()](./ISCH_PrimitiveObject.md)
+
+</td><td>
+
+</td><td>
+
+Convert Primitive to Sync primitive
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### done
+
+# ISCH\_PrimitiveObject.done() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Apply the changes to the primitives to the canvas
+
+## Signature
+
+```typescript
+function done(): Promise<ISCH_PrimitiveObject>;
+```
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)<!-- -->&gt;
+
+Binary embedded object primitive object
+
+### getstate_content
+
+# ISCH\_PrimitiveObject.getState\_Content() method
+
+Get the property state: object content
+
+## Signature
+
+```typescript
+function getState_Content(): File | string;
+```
+
+## Returns
+
+File \| string
+
+Object content
+
+### getstate_filename
+
+# ISCH\_PrimitiveObject.getState\_FileName() method
+
+Get the property state: file name
+
+## Signature
+
+```typescript
+function getState_FileName(): string;
+```
+
+## Returns
+
+string
+
+File name
+
+### getstate_height
+
+# ISCH\_PrimitiveObject.getState\_Height() method
+
+Get the property state: height
+
+## Signature
+
+```typescript
+function getState_Height(): number;
+```
+
+## Returns
+
+number
+
+Height
+
+### getstate_mirror
+
+# ISCH\_PrimitiveObject.getState\_Mirror() method
+
+Get the property state: whether it is mirrored
+
+## Signature
+
+```typescript
+function getState_Mirror(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is mirrored
+
+### getstate_primitiveid
+
+# ISCH\_PrimitiveObject.getState\_PrimitiveId() method
+
+Get the property state: primitive ID
+
+## Signature
+
+```typescript
+function getState_PrimitiveId(): string;
+```
+
+## Returns
+
+string
+
+Primitive ID
+
+### getstate_primitivetype
+
+# ISCH\_PrimitiveObject.getState\_PrimitiveType() method
+
+Get the property state: primitive type
+
+## Signature
+
+```typescript
+function getState_PrimitiveType(): ESCH_PrimitiveType;
+```
+
+## Returns
+
+[ESCH\_PrimitiveType](../enums/ESCH_PrimitiveType.md)
+
+Primitive type
+
+### getstate_rotation
+
+# ISCH\_PrimitiveObject.getState\_Rotation() method
+
+Get the property state: rotation angle
+
+## Signature
+
+```typescript
+function getState_Rotation(): number;
+```
+
+## Returns
+
+number
+
+Rotation angle
+
+### getstate_startx
+
+# ISCH\_PrimitiveObject.getState\_StartX() method
+
+Get the property state: X coordinate
+
+## Signature
+
+```typescript
+function getState_StartX(): number;
+```
+
+## Returns
+
+number
+
+X coordinate
+
+### getstate_starty
+
+# ISCH\_PrimitiveObject.getState\_StartY() method
+
+Get the property state: Y coordinate
+
+## Signature
+
+```typescript
+function getState_StartY(): number;
+```
+
+## Returns
+
+number
+
+Y coordinate
+
+### getstate_width
+
+# ISCH\_PrimitiveObject.getState\_Width() method
+
+Get the property state: width
+
+## Signature
+
+```typescript
+function getState_Width(): number;
+```
+
+## Returns
+
+number
+
+Width
+
+### isasync
+
+# ISCH\_PrimitiveObject.isAsync() method
+
+Query whether the primitive is an async primitive
+
+## Signature
+
+```typescript
+function isAsync(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether Is async primitive
+
+### reset
+
+# ISCH\_PrimitiveObject.reset() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Reset the async primitive to the current canvas state
+
+## Signature
+
+```typescript
+function reset(): Promise<ISCH_PrimitiveObject>;
+```
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)<!-- -->&gt;
+
+Binary embedded object primitive object
+
+### setstate_content
+
+# ISCH\_PrimitiveObject.setState\_Content() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: object content
+
+## Signature
+
+```typescript
+function setState_Content(content: File | string): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+content
+
+</td><td>
+
+File \| string
+
+</td><td>
+
+Object content
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_filename
+
+# ISCH\_PrimitiveObject.setState\_FileName() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: file name
+
+## Signature
+
+```typescript
+function setState_FileName(fileName: string): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+fileName
+
+</td><td>
+
+string
+
+</td><td>
+
+File name
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_height
+
+# ISCH\_PrimitiveObject.setState\_Height() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: height
+
+## Signature
+
+```typescript
+function setState_Height(height: number): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+height
+
+</td><td>
+
+number
+
+</td><td>
+
+Height
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_mirror
+
+# ISCH\_PrimitiveObject.setState\_Mirror() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: whether it is mirrored
+
+## Signature
+
+```typescript
+function setState_Mirror(mirror: boolean): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+mirror
+
+</td><td>
+
+boolean
+
+</td><td>
+
+Whether it is mirrored
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_rotation
+
+# ISCH\_PrimitiveObject.setState\_Rotation() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: rotation angle
+
+## Signature
+
+```typescript
+function setState_Rotation(rotation: number): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+rotation
+
+</td><td>
+
+number
+
+</td><td>
+
+Rotation angle
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_startx
+
+# ISCH\_PrimitiveObject.setState\_StartX() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: start point coordinates X
+
+## Signature
+
+```typescript
+function setState_StartX(startX: number): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+startX
+
+</td><td>
+
+number
+
+</td><td>
+
+Start point coordinates X
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_starty
+
+# ISCH\_PrimitiveObject.setState\_StartY() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: start point coordinates Y
+
+## Signature
+
+```typescript
+function setState_StartY(startY: number): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+startY
+
+</td><td>
+
+number
+
+</td><td>
+
+Start point coordinates Y
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### setstate_width
+
+# ISCH\_PrimitiveObject.setState\_Width() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Set the property state: width
+
+## Signature
+
+```typescript
+function setState_Width(width: number): ISCH_PrimitiveObject;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+width
+
+</td><td>
+
+number
+
+</td><td>
+
+Width
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### toasync
+
+# ISCH\_PrimitiveObject.toAsync() method
+
+Convert Primitive to Async primitive
+
+## Signature
+
+```typescript
+function toAsync(): ISCH_PrimitiveObject;
+```
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object
+
+### tosync
+
+# ISCH\_PrimitiveObject.toSync() method
+
+Convert Primitive to Sync primitive
+
+## Signature
+
+```typescript
+function toSync(): ISCH_PrimitiveObject;
+```
+
+## Returns
+
+[ISCH\_PrimitiveObject](./ISCH_PrimitiveObject.md)
+
+Binary embedded object primitive object

@@ -1,1 +1,236 @@
-IyBNUy03QTM3IOS9h+WIl+Wft+ihjOeSsOWigyDkvb/nlKjoqqrmmI7vvIh2MC4x77yJCgrml6XmnJ/vvJoyMDI2LTEyLTE5CumBqeeUqOS4u+apn++8mkFTVVMtRDUwME1B77yIdXNlciBgYWxleF9jaGlhbmdg77yJCuW3peS9nOWNgO+8mmAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzdgCgrmnKzmlofku7blm57nrZTjgIzlu7rlpb3kuYvlvozmgI7purzln7fooYzjgI3jgILlhanmop3ot6/vvJoqKuiAgemXhuWcqOe1guerr+apn+ebtOaOpei3kSoq77yI54++5Zyo5Y+v55So77yJ77yM6IiHICoqVGVsZWdyYW0gYC9xYCoq77yIcGx1Z2luIOW3suijneWlve+8jOS9hiBQTSDnmoQgVGVsZWdyYW0gdG9rZW4g55uu5YmN5piv56m655qE77yM6YKE5LiN6IO96LWw77yJ44CCCgotLS0KCiMjIDAuIOS4gOWPpeipseeJiAoKUE0g5a+r5L2H5YiX6KuL5rGC5qqUIOKGkiDogIHpl4blnKjntYLnq6/mqZ/ot5HkuIDooYwgYHJlbGF5X3F1ZXVlLnB5IHJ1biA85qqUPmAg4oaSIOS9h+WIl+iHquW3sea0vuajkuOAgVFBIOmpl+aUtuOAgeWvqyBzdGF0ZeOAggoKYGBgYmFzaApweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IFwKICBydW4gL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L2xvZ3MvcXVldWUvcmVxdWVzdHMvPOS9h+WIl+WQjT4uanNvbgpgYGAKCi0tLQoKIyMgMS4g55uu5YmN55Kw5aKD54uA5oWL77yI5a+m5risIDIwMjYtMTItMTnvvIkKCnwg6aCF55uuIHwg54uA5oWLIHwg6K2J5pOaIHwKfC0tLXwtLS18LS0tfAp8IOWFreWAiyBnYXRld2F5IHwgYGFjdGl2ZSBydW5uaW5nYCB8IGBtczdhMzctZ3dAbXM3YTM3LXtwbSxyZCxwcm9kdWN0LGNlbyxxYSxmd30uc2VydmljZWAgfAp8IOWFreWAiyBBUEkgfCBMSVNURU4gfCBgMTI3LjAuMC4xOjg2NjBg772eYDg2NjVgIHwKfCBvcmdhcmNoIOmAmumBkyB8IOacquWPl+W9semfvyB8IGAxMjcuMC4wLjE6ODY1MGDvvZ5gODY1NGAg5LuNIExJU1RFTiB8Cnwg5L2H5YiXIHN0YXRlIHwg6ZqU6ZuiIHwgYC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9sb2dzL3F1ZXVlL2AgfAp8IOS9h+WIl+ioreWumiB8IOmalOmboiB8IGB+Ly5jb25maWcvbXM3YTM3LXF1ZXVlL2DjgIFgfi8uY2FjaGUvbXM3YTM3LXF1ZXVlL2AgfAp8IFFBIOiHquWLlempl+aUtiB8IOmWi+WVnyB8IGBob3N0X292ZXJyaWRlcy5qc29uYCDnmoQgYHFhX2NoZWNrOiB0cnVlYCB8CnwgUE0gYC9xYCBwbHVnaW4gfCDlt7Loo53jgIHlt7LllZ/nlKggfCBgcXVldWUtY29udHJvbGDjgIFgZ2F0ZS1hcHByb3ZhbGDvvIhgcGx1Z2lucyBsaXN0YCDpoa/npLogZW5hYmxlZO+8iSB8CnwgUE0gVGVsZWdyYW0g6Lqr5YiGIHwgKirnqbrnmoQqKiB8IGBtczdhMzctcG0vLmVudmAg55qEIGBURUxFR1JBTV9CT1RfVE9LRU5gIOmVt+W6piAw77ybY29uZmlnLnlhbWwg54ShIHRlbGVncmFtIHBsYXRmb3JtIGJsb2NrIHwKCuKGkiDmiYDku6UgKipUZWxlZ3JhbSBgL3FgIOePvuWcqOmChOS4jeiDveeUqCoq77yI6KaLIMKnNu+8ie+8jOe1guerr+apn+i3r+e3mu+8iMKnMu+9nsKnNe+8ieW3suWujOaVtOWPr+eUqOOAggoKLS0tCgojIyAyLiDml6XluLjmtYHnqIvvvJrkuInmraUKCiMjIyDmraXpqZ8gMe+8mlBNIOWvq+S9h+WIl+iri+axguaqlAoK5qqU5qGI5pS+IGBsb2dzL3F1ZXVlL3JlcXVlc3RzLzzlkI3nqLE+Lmpzb25g77yM5ZCN56ix5Y+q6IO955So6Iux5pW444CBYC1g44CBYF9g44CCCgrmnIDlsI/lj6/nlKjnr4TkvovvvIhiYXRvbnMg5qih5byP77yJ77yaCgpgYGBqc29uCnsKICAibmFtZSI6ICJteS1xdWV1ZS0xIiwKICAibm90aWZ5IjogbnVsbCwKICAiYmF0b25zIjogWwogICAgewogICAgICAiaWQiOiAicmQtc3RlcDEiLAogICAgICAicHJvZmlsZSI6ICJtczdhMzctcmQiLAogICAgICAidGltZW91dCI6IDE4MDAsCiAgICAgICJwcm9tcHQiOiAi6KuL5YGa56ys5LiA5q2l55qE5bel5L2c4oCm4oCm77yI5a6M5pW05oyH5Luk5a+r6YCZ6KOh77yJIiwKICAgICAgIm5lZWRzIjogICAgWyJwcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wMl9zY2hlbWF0aWMvZHJhZnRzL2Rlc2lnbl9uZXRsaXN0X2cyX3YwLjEyXzIwMjYxMjE2Lmpzb24iXSwKICAgICAgInByb2R1Y2VzIjogWyJwcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wMl9zY2hlbWF0aWMvZHJhZnRzL2Rlc2lnbl9uZXRsaXN0X2cyX3YwLjEzXzIwMjYxMjE5Lmpzb24iXQogICAgfSwKICAgIHsKICAgICAgImlkIjogInFhLXN0ZXAxIiwKICAgICAgInByb2ZpbGUiOiAibXM3YTM3LXFhIiwKICAgICAgInRpbWVvdXQiOiA5MDAsCiAgICAgICJwcm9tcHQiOiAi6KuL6amX5pS2IHJkLXN0ZXAxIOeahOeUouWHuuKApuKApiIsCiAgICAgICJwcm9kdWNlcyI6IFsicHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvcmV2aWV3cy9xYV9yZF9zdGVwMV92MC4xXzIwMjYxMjE5Lm1kIl0KICAgIH0KICBdCn0KYGBgCgrmrITkvY3oqqrmmI7vvJoKCnwg5qyE5L2NIHwg5b+F5aGrIHwg6Kqq5piOIHwKfC0tLXwtLS18LS0tfAp8IGBuYW1lYCB8IOaYryB8IOS9h+WIl+WQje+8jOWQjOaZgueVtiBzdGF0ZSDmqpTlkI0gfAp8IGBub3RpZnlgIHwg5ZCmIHwg5aGrIGBudWxsYCDmiJbnnIHnlaXvvJ3kuI3lpJbpgIHpgJrnn6XvvJvlj6rog73loasgYG51bGxg77yPYG5vbmVg77yPYH4vLmNvbmZpZy9tczdhMzctcXVldWUvbm90aWZ5Lmpzb25gIOeahCBgdGFyZ2V0YCB8CnwgYGJhdG9uc1tdLmlkYCB8IOaYryB8IOajkuasoSBpZO+8jOWQjOS4gOS9h+WIl+WFp+S4jeWPr+mHjeikhyB8CnwgYGJhdG9uc1tdLnByb2ZpbGVgIHwg5pivIHwgYG1zN2EzNy1wbWAgLyBgbXM3YTM3LXJkYCAvIGBtczdhMzctcHJvZHVjdGAgLyBgbXM3YTM3LWNlb2AgLyBgbXM3YTM3LXFhYCAvIGBtczdhMzctZndg77yI5Y6f6KeS6Imy5ZCNIGBvcmdhcmNoYO+8j2BvcmdhcmNoLXJkYOKApiDkuZ/lj6/vvIzmnIPoh6rli5Xop6PmnpDvvIkgfAp8IGBiYXRvbnNbXS5wcm9tcHRgIC8gYHByb21wdF9maWxlYCB8IOS6jOaTh+S4gCB8IOaMh+S7pOacrOmrlO+8m2Bwcm9tcHRfZmlsZWAg5oyH5qqU5qGI77yM5b+F6aCI5a2Y5ZyoIHwKfCBgYmF0b25zW10ubmVlZHNgIHwg5ZCmIHwg5YmN572u5qqU5qGI77yM57y65Lu75LiA5YCL6Kmy5qOS55u05o6l5YikIGZhaWxlZCDkuI3llZ/li5UgfAp8IGBiYXRvbnNbXS5wcm9kdWNlc2AgfCDlu7rorbDlv4XloasgfCDoqbLmo5Llv4XpoIjnlKLlh7rnmoTmqpTmoYjvvIjntZXlsI3ot6/lvpHmiJbnm7jlsI0gYGFpLWVsZWN0cm9uaWNzLW1zN2EzN2Ag55qE6Lev5b6R77yJ44CCKirmspLmnInnlKLlh7rlsLHnrpflpLHmlZcqKiB8CnwgYGJhdG9uc1tdLnRpbWVvdXRgIHwg5ZCmIHwg6Kmy5qOSIHRpbWVvdXQg56eS5pW477yM6aCQ6Kit5L6d6KeS6Imy6ICM5a6aIHwKfCBgYmF0b25zW10uZWFzeWVkYWAgfCDlkKYgfCDoqbLmo5LpnIDopoEgRWFzeUVEQSDluo/liJfljJbpjpbvvIjpgb/lhY3ot6jpgJrpgZPooZ3nqoHvvIkgfAoKYHN0YWdlc2Ag5qih5byP77yI6Zec5Y2h5Yi277yaYEcwYOKGkmBHNmAg6Ieq5YuV5o6o6YCy77yM5ZCrIFBNIOWvqeaguOWMheiIh+iAgemXhuaJueWHhum7nu+8ieeUqOWPpuS4gOe1hOashOS9je+8mmBwcm9qZWN0YOOAgWBzdGFnZXNbXWDvvIjmr4/lgIvlkKsgYGdhdGVg44CBYG93bmVyX3Byb2ZpbGVg4oCm77yJ44CC6KaB6ZaL6Zec5Y2h5Yi25L2H5YiX5pmC5Y+m5aSW6LefIFBNIOiqqu+8jOagvOW8j+aIkeWPpuWklue1puOAggoKIyMjIOatpempnyAy77ya6ICB6ZeG5ZWf5YuVCgpgYGBiYXNoCnB5dGhvbjMgL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Rvb2xzL3NjcmlwdHMvcmVsYXlfcXVldWUucHkgXAogIHJ1biAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvbG9ncy9xdWV1ZS9yZXF1ZXN0cy9teS1xdWV1ZS0xLmpzb24KYGBgCgrlhbbku5bluLjnlKjml5fmqJnvvJoKCnwg5peX5qiZIHwg5pWI5p6cIHwKfC0tLXwtLS18Cnwg77yI54Sh77yJIHwg5q2j5bi46LeR44CC5bey5a6M5oiQ55qE5qOS5pyD6Lez6YGO77yI5Y+v57qM6LeR77yJIHwKfCBgLS1yZXN0YXJ0YCB8IOW/veeVpeWFiOWJjSBzdGF0Ze+8jOaJgOacieajkumHjei3kSB8CnwgYC0tZHJ5LXJ1bmAgfCDnlKjlgYcgYWdlbnQg6LeR77yMKirkuI3pgIHku7vkvZXnnJ/lr6boq4vmsYIqKu+8jOWPqumpl+S9h+WIl+a1geeoiyB8Cgrmg7PlhYjnnIvmtYHnqIvlho3nnJ/ot5Eg4oaSIOW7uuitsOesrOS4gOasoemDveWFiCBgLS1kcnktcnVuYCDkuIDmrKHjgIIKCiMjIyDmraXpqZ8gM++8mueci+eLgOaFiwoKYGBgYmFzaApweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IHN0YXR1cwpgYGAKCui8uOWHuuagvOW8j++8mgoKYGBgCm15LXF1ZXVlLTEgIGRvbmUgIDEyLTE5IDA5OjMwCiAgMS4gcmQtc3RlcDEgICAgICAgICAgICAgbXM3YTM3LXJkICAgICAgICBkb25lCiAgMi4gcWEtc3RlcDEgICAgICAgICAgICAgbXM3YTM3LXFhICAgICAgICBkb25lCmBgYAoKc3RhdGUg5qqU77yaYGxvZ3MvcXVldWUvPOS9h+WIl+WQjT4uc3RhdGUuanNvbmDvvIjlkKvmr4/mo5Igc3RhdHVz77yPcWEg57WQ5p6c77yPbm90Ze+8iQpRQSDloLHlkYrvvJpgbG9ncy9xdWV1ZS9xYS885L2H5YiX5ZCNPl9fPOajkuasoT5fcWE8bj4uanNvbmAK5q+P5qOS5bCN6Kmx6Ly45Ye677yaYGxvZ3MvcXVldWUvPOS9h+WIl+WQjT4vTk5fPOajkuasoT4ub3V0cHV0LnR4dGAKCi0tLQoKIyMgMy4g5L2H5YiX6LeR5Yiw5LiA5Y2K6ZyA6KaB6ICB6ZeG5LuL5YWl55qE5YWp56iu5oOF5rOBCgojIyMg5oOF5rOBIEHvvJrmn5Dmo5LmnInmjIfku6TpnIDopoHmibnlh4bvvIh3cml0ZV9hcHByb3ZhbCDpgKDmiJDvvIkKCuS9h+WIl+acg+WBnOS4i+S+hu+8jHN0YXRlIOiuiiBgd2FpdGluZ19vd25lcmDvvIzkuKblr6vlh7rlvoXmibnlh4bmuIXllq7jgIIKCuiAgemXhueci++8mgoKYGBgYmFzaApweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IGFwcHJvdmUKYGBgCgrvvIjmnIPliJflh7rmr4/nrYbvvJrkvYfliJfvvI/mo5LmrKHvvI9wcm9maWxl77yP5oyH5Luk5YWn5a6577yP5bey562J5aSa5LmF77yJCgrmibnlh4bvvJoKCmBgYGJhc2gKcHl0aG9uMyAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvdG9vbHMvc2NyaXB0cy9yZWxheV9xdWV1ZS5weSBhcHByb3ZlIG9uY2UKYGBgCgrpgbjpoIXvvJpgb25jZWDvvIjpgJnkuIDmrKHvvInvvI9gc2Vzc2lvbmDvvIjpgJnlgIvku7vli5nvvInvvI9gYWx3YXlzYO+8iOawuOS5he+8jOWKoOmAsuWFgeiosea4heWWru+8ie+8j2BkZW55YO+8iOaLkue1le+8ieOAggrlpJrnrYblvoXmibnlh4bmmYLopoHlhYjmjJHlk6rkuIDnrYbvvIjpgbjllq7vvInmiJbnlKggYGFwcHJvdmUgb25jZSAyYCDmjIflrprnrKwgMiDnrYbjgIIKCuaJueWHhuWujOWGjei3keS4gOasoSBgcnVuYO+8iOWQjOS4gOWAi+S9h+WIl+aqlO+8ieWNs+WPr+e6jOi3keOAggoKIyMjIOaDheazgSBC77yaUE0g5pyJ5ZWP6aGM6KaB6ICB6ZeG5Zue562UCgpzdGF0ZSDoroogYHdhaXRpbmdfYW5zd2VyYO+8jOWVj+mhjOWvq+WcqCBgbG9ncy9xdWV1ZS9xdWVzdGlvbnMvYOOAggoKYGBgYmFzaApweXRob24zIC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy90b29scy9zY3JpcHRzL3JlbGF5X3F1ZXVlLnB5IGFuc3dlcgpgYGAKCuS6kuWLleW8j+mAkOmhjOS9nOetlO+8iOKGkeKGkyDpgbjjgIFFbnRlciDnorrlrprjgIHmlbjlrZfpjbXnm7TmjqXpgbjjgIFgcWAg5Y+W5raI77yJ44CC5Y+v55SoIGBza2lwYCDot7PpgY7vvJ3ntq3mjIHjgIzlvoXnorroqo3jgI3jgIIK562U5a6M5pyD6Ieq5YuV57qM6LeR5L2H5YiX44CC5LiN5oOz56uL5Yi757qM6LeR77ya5YqgIGAtLW5vLXJlc3VtZWDjgIIKCi0tLQoKIyMgNC4g6Zec5Y2h5om55YeG77yIRzYg5Y+q5pyJ6ICB6ZeG6IO95om577yJCgpgcmVsYXlfcXVldWUucHlgIOacieS4gOWAiyBgZ2F0ZWAg5a2Q5ZG95Luk77yM55u05o6l5YyFIGBnYXRlX2FwcHJvdmUucHlg77yaCgpgYGBiYXNoCiMg5om55YeGIEc277yI6Iqx6Yyi5LiL5Zau77yM5Y+q5pyJ6ICB6ZeG6IO95YGa77yJCnB5dGhvbjMgL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Rvb2xzL3NjcmlwdHMvcmVsYXlfcXVldWUucHkgZ2F0ZSBcCiAgLS1wcm9qZWN0IGVzcDMyczMtYmFyY29kZS1zY2FubmVyIC0tZ2F0ZSBHNiAtLWFjdGlvbiBhcHByb3ZlCgojIOaSpOmKtwouLi4gLS1hY3Rpb24gcmV2b2tlCmBgYAoK5rOo5oSP77yaYGdhdGVgIOW/hemgiOWcqOS6kuWLleW8j+e1guerr+apn+Wft+ihjO+8iGBnYXRlX2FwcHJvdmUucHlgIOmcgOimgSB0dHnvvInjgIJQTSDoh6rlt7Hlj6rog73mibkgRzDvvZ5HNe+8jOi1sCBgZ2F0ZV9hcHByb3ZlLnB5IHBtLWFwcHJvdmVg77ybRzYg5LiA5a6a55Sx6ICB6ZeG5Zyo57WC56uv5qmf5oiW576k57WE5LiL5oyH5Luk44CCCgotLS0KCiMjIDUuIOmfjOmrlOeHkumMhAoKYGhvc3Rfb3ZlcnJpZGVzLmpzb25gIOeahCBgZndfZmxhc2hfYXBwcm92YWw6IHRydWVgIO+8nSDnh5LpjITmtYHnqIvkv53nlZnjgIHmr4/mrKHlr6bnh5Lpg73opoHogIHpl4bmibnlh4bjgIIKCueHkumMhOeUs+iri+acg+WHuuePvuWcqOW+heaJueWHhua4heWWruijoe+8iGBraW5kOiAiZmxhc2giYO+8jOmBuOmgheWPquaciSBgb25jZWDvvI9gZGVueWDvvInjgILogIHpl4bmibkgYG9uY2VgIOaJjeacg+ecn+eahOeHkuOAggrpn4zpq5Tnm67liY3lj6rnt6jora/pgY7vvIhgbGNkMmAgZW52IOaIkOWKn++8jFJBTSA1NC43Je+8j0ZsYXNoIDY5LjIl77yMYGZpcm13YXJlLmJpbmAg5bey55Si5Ye677yJ77yMKirlsJrmnKrnh5LpjIQqKuOAggoKLS0tCgojIyA2LiBUZWxlZ3JhbSBgL3Fg77yIcGx1Z2luIOW3suijne+8jOS9huePvuWcqOi1sOS4jemAmu+8iQoKUE0gcHJvZmlsZSDnmoQgYHF1ZXVlLWNvbnRyb2xgIOiIhyBgZ2F0ZS1hcHByb3ZhbGAg5YWp5YCLIHBsdWdpbiDpg73lt7Llronoo53kuKbllZ/nlKjvvIzlip/og73mmK/vvJoKCmBgYAovcSBzdGF0dXMgICAgICAgICAgICAgICAgICAgICDkvYfliJfjgIHlvoXmibnlh4bjgIHlvoXlm57nrZQKL3EgcnVuIDxpZD4gWy0tZHJ5LXJ1bl0gICAgICAg5ZWf5YuVIGxvZ3MvcXVldWUvcmVxdWVzdHMvPGlkPi5qc29uCi9xIGFwcHJvdmUgICAgICAgICAgICAgICAgICAgIOWIl+WHuuW+heaJueWHhgovcSBhcHByb3ZlIDxvbmNlfHNlc3Npb258YWx3YXlzfGRlbnk+IFvnt6jomZ9dCi9xIGFuc3dlciAgICAgICAgICAgICAgICAgICAgIOeciyBQTSDnmoTpoYznm67lkoznm67liY3nrZTmoYgKL3EgYW5zd2VyIDzpoYzomZ8+IDzpgbjpoIXnt6jomZ98YXxi4oCmfHNraXB85paH5a2XPgovcSBhbnN3ZXIgZG9uZSAgICAgICAgICAgICAgICDpgIHlh7rvvIjmspLnrZTnmoTnlbbot7PpgY7vvInvvIzkvYfliJfmjqXokZfot5EKL3EgYW5zd2VyIHJlc2V0ICAgICAgICAgICAgICAg5riF5o6J5bey6Ly45YWl55qE562U5qGICmBgYAoK6ZmQ5Yi26IiH54++5rOB77yaCgoxLiBwbHVnaW4g5Y+q6KqNICoq6ICB6ZeG5pys5Lq6Kiog55qEIFRlbGVncmFtIGlk77yIYDEwOTI5NDQ1OTNg77yJ5Zyo56eB6IGK5Lit5LiL5oyH5Luk77yM5YW25LuW5LiA5b6L5b+955Wl44CCCjIuICoqYG1zN2EzNy1wbWAg55uu5YmN5rKS5pyJIFRlbGVncmFtIOi6q+WIhioqIOKAlOKAlCBgLmVudmAg55qEIGBURUxFR1JBTV9CT1RfVE9LRU5g77yPYFRFTEVHUkFNX0FMTE9XRURfVVNFUlNg77yPYFRFTEVHUkFNX0hPTUVfQ0hBTk5FTGAg5YWo5piv56m65a2X5Liy77yMYGNvbmZpZy55YW1sYCDkuZ/mspLmnIkgdGVsZWdyYW0gcGxhdGZvcm0gYmxvY2vvvIxnYXRld2F5IOaYr+e0lCBBUEkg5qih5byP6LeR55qE44CCCjMuIOmAmeaYr+WIu+aEj+eahO+8mumBv+WFjeiIhyBvcmdhcmNoIOWFseeUqOWQjOS4gOWAiyBib3Qg55qEIGxvbmctcG9sbCDouqvliIbogIzkupLnm7jmkLboqIrmga/jgIIKCuaJgOS7peimgemWi+mAmiBgL3Fg77yM6ICB6ZeG6KaB5rG65a6a77yaCi0g57WmIG1zN2EzNyDkuIDntYQqKuaWsOeahCoqIFRlbGVncmFtIGJvdCB0b2tlbu+8iOS4jeiIhyBvcmdhcmNoIOWFseeUqO+8ie+8jOaIkeS+huWhqyBgLmVudmAg5LimIHJlbG9hZCBnYXRld2F577yb5oiWCi0g57at5oyB57SUIEFQSe+8j+e1guerr+apn+aooeW8j++8jGAvcWAg5YWI5pOx6JGX44CCCgrlnKjogIHpl4bmsbrlrprliY3vvIzoq4votbDntYLnq6/mqZ/ot6/nt5rvvIjCpzLvvZ7CpzXvvInvvIzlip/og73lrozlhajnrYnlg7njgIIKCi0tLQoKIyMgNy4g5bi455So5qqi5p+l5oyH5LukCgpgYGBiYXNoCiMg5L2H5YiX54uA5oWLCnB5dGhvbjMgL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MtbXM3YTM3L3Rvb2xzL3NjcmlwdHMvcmVsYXlfcXVldWUucHkgc3RhdHVzCgojIOWujOaVtOeSsOWig+aqouafpe+8iHVuaXTvvI9saXN0ZW5lcu+8j+WFreWAiyBBUEnvvI/oiIcgb3JnYXJjaCDpmpTpm6LvvJvkuI3ovLjlh7rmhpHorYnvvIkKYmFzaCAvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0L2NoZWNrX21zN2EzN19nYXRld2F5cy5zaAoKIyDnq6/liLDnq6/nhZnpnKfmuKzoqabvvIjmnIPmuIXmjonkuKbph43ot5Egc21va2Ug5L2H5YiX77yJCmJhc2ggL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdC9ydW5fbXM3YTM3X3Ntb2tlLnNoCmBgYAoKLS0tCgojIyA4LiDpmYTluLbms6jmhI8KCi0gYHJlbGF5X3F1ZXVlLnB5YCDlnKggYWdlbnTvvIhQTe+8j+WQhOinkuiJsu+8ieerr+iiqyBkZW55IOimj+WJh+aTi+S4i++8iGAqcmVsYXlfcXVldWUqYOOAgWAqPnRvb2xzL3NjcmlwdHMvKmDvvInvvIzmiYDku6UqKuWVn+WLleOAgeaJueWHhuOAgeWbnuetlOmDveaYr+iAgemXhueahOWLleS9nCoq44CCUE0g5Y+q6LKg6LKs5a+r6KuL5rGC5qqU44CC6YCZ5piv5Yi75oSP55qE5a6J5YWo6YKK55WM77yM5LiN5piv5pWF6Zqc44CCCi0g6Z+M6auU54eS6YyE44CBYDA4X3JlbGVhc2UvYOOAgeato+W8jyBHZXJiZXLvvI9CT03vvI9DUEwg6Ly45Ye644CBSkxDUENCIOeZu+WFpeS7mOasvu+8jOWFqOmDqOe2reaMgeemgeatouOAggotIOmfjOmrlCBidWlsZCDlnKjpmpTpm6Igd29ya3NwYWNl77yaYC9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNV9maXJtd2FyZS9yZXBvYOOAggo=
+# MS-7A37 佇列執行環境 使用說明（v0.1）
+
+日期：2026-12-19
+適用主機：ASUS-D500MA（user `alex_chiang`）
+工作區：`/home/alex_chiang/ai-electronics-ms7a37`
+
+本文件回答「建好之後怎麼執行」。兩條路：**老闆在終端機直接跑**（現在可用），與 **Telegram `/q`**（plugin 已裝好，但 PM 的 Telegram token 目前是空的，還不能走）。
+
+---
+
+## 0. 一句話版
+
+PM 寫佇列請求檔 → 老闆在終端機跑一行 `relay_queue.py run <檔>` → 佇列自己派棒、QA 驗收、寫 state。
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py \
+  run /home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/<佇列名>.json
+```
+
+---
+
+## 1. 目前環境狀態（實測 2026-12-19）
+
+| 項目 | 狀態 | 證據 |
+|---|---|---|
+| 六個 gateway | `active running` | `ms7a37-gw@ms7a37-{pm,rd,product,ceo,qa,fw}.service` |
+| 六個 API | LISTEN | `127.0.0.1:8660`～`8665` |
+| orgarch 通道 | 未受影響 | `127.0.0.1:8650`～`8654` 仍 LISTEN |
+| 佇列 state | 隔離 | `/home/alex_chiang/ai-electronics-ms7a37/logs/queue/` |
+| 佇列設定 | 隔離 | `~/.config/ms7a37-queue/`、`~/.cache/ms7a37-queue/` |
+| QA 自動驗收 | 開啟 | `host_overrides.json` 的 `qa_check: true` |
+| PM `/q` plugin | 已裝、已啟用 | `queue-control`、`gate-approval`（`plugins list` 顯示 enabled） |
+| PM Telegram 身分 | **空的** | `ms7a37-pm/.env` 的 `TELEGRAM_BOT_TOKEN` 長度 0；config.yaml 無 telegram platform block |
+
+→ 所以 **Telegram `/q` 現在還不能用**（見 §6），終端機路線（§2～§5）已完整可用。
+
+---
+
+## 2. 日常流程：三步
+
+### 步驟 1：PM 寫佇列請求檔
+
+檔案放 `logs/queue/requests/<名稱>.json`，名稱只能用英數、`-`、`_`。
+
+最小可用範例（batons 模式）：
+
+```json
+{
+  "name": "my-queue-1",
+  "notify": null,
+  "batons": [
+    {
+      "id": "rd-step1",
+      "profile": "ms7a37-rd",
+      "timeout": 1800,
+      "prompt": "請做第一步的工作……（完整指令寫這裡）",
+      "needs":    ["projects/esp32s3-barcode-scanner/02_schematic/drafts/design_netlist_g2_v0.12_20261216.json"],
+      "produces": ["projects/esp32s3-barcode-scanner/02_schematic/drafts/design_netlist_g2_v0.13_20261219.json"]
+    },
+    {
+      "id": "qa-step1",
+      "profile": "ms7a37-qa",
+      "timeout": 900,
+      "prompt": "請驗收 rd-step1 的產出……",
+      "produces": ["projects/esp32s3-barcode-scanner/reviews/qa_rd_step1_v0.1_20261219.md"]
+    }
+  ]
+}
+```
+
+欄位說明：
+
+| 欄位 | 必填 | 說明 |
+|---|---|---|
+| `name` | 是 | 佇列名，同時當 state 檔名 |
+| `notify` | 否 | 填 `null` 或省略＝不外送通知；只能填 `null`／`none`／`~/.config/ms7a37-queue/notify.json` 的 `target` |
+| `batons[].id` | 是 | 棒次 id，同一佇列內不可重複 |
+| `batons[].profile` | 是 | `ms7a37-pm` / `ms7a37-rd` / `ms7a37-product` / `ms7a37-ceo` / `ms7a37-qa` / `ms7a37-fw`（原角色名 `orgarch`／`orgarch-rd`… 也可，會自動解析） |
+| `batons[].prompt` / `prompt_file` | 二擇一 | 指令本體；`prompt_file` 指檔案，必須存在 |
+| `batons[].needs` | 否 | 前置檔案，缺任一個該棒直接判 failed 不啟動 |
+| `batons[].produces` | 建議必填 | 該棒必須產出的檔案（絕對路徑或相對 `ai-electronics-ms7a37` 的路徑）。**沒有產出就算失敗** |
+| `batons[].timeout` | 否 | 該棒 timeout 秒數，預設依角色而定 |
+| `batons[].easyeda` | 否 | 該棒需要 EasyEDA 序列化鎖（避免跨通道衝突） |
+
+`stages` 模式（關卡制：`G0`→`G6` 自動推進，含 PM 審核包與老闆批准點）用另一組欄位：`project`、`stages[]`（每個含 `gate`、`owner_profile`…）。要開關卡制佇列時另外跟 PM 說，格式我另外給。
+
+### 步驟 2：老闆啟動
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py \
+  run /home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/my-queue-1.json
+```
+
+其他常用旗標：
+
+| 旗標 | 效果 |
+|---|---|
+| （無） | 正常跑。已完成的棒會跳過（可續跑） |
+| `--restart` | 忽略先前 state，所有棒重跑 |
+| `--dry-run` | 用假 agent 跑，**不送任何真實請求**，只驗佇列流程 |
+
+想先看流程再真跑 → 建議第一次都先 `--dry-run` 一次。
+
+### 步驟 3：看狀態
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py status
+```
+
+輸出格式：
+
+```
+my-queue-1  done  12-19 09:30
+  1. rd-step1             ms7a37-rd        done
+  2. qa-step1             ms7a37-qa        done
+```
+
+state 檔：`logs/queue/<佇列名>.state.json`（含每棒 status／qa 結果／note）
+QA 報告：`logs/queue/qa/<佇列名>__<棒次>_qa<n>.json`
+每棒對話輸出：`logs/queue/<佇列名>/NN_<棒次>.output.txt`
+
+---
+
+## 3. 佇列跑到一半需要老闆介入的兩種情況
+
+### 情況 A：某棒有指令需要批准（write_approval 造成）
+
+佇列會停下來，state 變 `waiting_owner`，並寫出待批准清單。
+
+老闆看：
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py approve
+```
+
+（會列出每筆：佇列／棒次／profile／指令內容／已等多久）
+
+批准：
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py approve once
+```
+
+選項：`once`（這一次）／`session`（這個任務）／`always`（永久，加進允許清單）／`deny`（拒絕）。
+多筆待批准時要先挑哪一筆（選單）或用 `approve once 2` 指定第 2 筆。
+
+批准完再跑一次 `run`（同一個佇列檔）即可續跑。
+
+### 情況 B：PM 有問題要老闆回答
+
+state 變 `waiting_answer`，問題寫在 `logs/queue/questions/`。
+
+```bash
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py answer
+```
+
+互動式逐題作答（↑↓ 選、Enter 確定、數字鍵直接選、`q` 取消）。可用 `skip` 跳過＝維持「待確認」。
+答完會自動續跑佇列。不想立刻續跑：加 `--no-resume`。
+
+---
+
+## 4. 關卡批准（G6 只有老闆能批）
+
+`relay_queue.py` 有一個 `gate` 子命令，直接包 `gate_approve.py`：
+
+```bash
+# 批准 G6（花錢下單，只有老闆能做）
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py gate \
+  --project esp32s3-barcode-scanner --gate G6 --action approve
+
+# 撤銷
+... --action revoke
+```
+
+注意：`gate` 必須在互動式終端機執行（`gate_approve.py` 需要 tty）。PM 自己只能批 G0～G5，走 `gate_approve.py pm-approve`；G6 一定由老闆在終端機或群組下指令。
+
+---
+
+## 5. 韌體燒錄
+
+`host_overrides.json` 的 `fw_flash_approval: true` ＝ 燒錄流程保留、每次實燒都要老闆批准。
+
+燒錄申請會出現在待批准清單裡（`kind: "flash"`，選項只有 `once`／`deny`）。老闆批 `once` 才會真的燒。
+韌體目前只編譯過（`lcd2` env 成功，RAM 54.7%／Flash 69.2%，`firmware.bin` 已產出），**尚未燒錄**。
+
+---
+
+## 6. Telegram `/q`（plugin 已裝，但現在走不通）
+
+PM profile 的 `queue-control` 與 `gate-approval` 兩個 plugin 都已安裝並啟用，功能是：
+
+```
+/q status                     佇列、待批准、待回答
+/q run <id> [--dry-run]       啟動 logs/queue/requests/<id>.json
+/q approve                    列出待批准
+/q approve <once|session|always|deny> [編號]
+/q answer                     看 PM 的題目和目前答案
+/q answer <題號> <選項編號|a|b…|skip|文字>
+/q answer done                送出（沒答的當跳過），佇列接著跑
+/q answer reset               清掉已輸入的答案
+```
+
+限制與現況：
+
+1. plugin 只認 **老闆本人** 的 Telegram id（`1092944593`）在私聊中下指令，其他一律忽略。
+2. **`ms7a37-pm` 目前沒有 Telegram 身分** —— `.env` 的 `TELEGRAM_BOT_TOKEN`／`TELEGRAM_ALLOWED_USERS`／`TELEGRAM_HOME_CHANNEL` 全是空字串，`config.yaml` 也沒有 telegram platform block，gateway 是純 API 模式跑的。
+3. 這是刻意的：避免與 orgarch 共用同一個 bot 的 long-poll 身分而互相搶訊息。
+
+所以要開通 `/q`，老闆要決定：
+- 給 ms7a37 一組**新的** Telegram bot token（不與 orgarch 共用），我來填 `.env` 並 reload gateway；或
+- 維持純 API／終端機模式，`/q` 先擱著。
+
+在老闆決定前，請走終端機路線（§2～§5），功能完全等價。
+
+---
+
+## 7. 常用檢查指令
+
+```bash
+# 佇列狀態
+python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py status
+
+# 完整環境檢查（unit／listener／六個 API／與 orgarch 隔離；不輸出憑證）
+bash /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/06_test/check_ms7a37_gateways.sh
+
+# 端到端煙霧測試（會清掉並重跑 smoke 佇列）
+bash /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/06_test/run_ms7a37_smoke.sh
+```
+
+---
+
+## 8. 附帶注意
+
+- `relay_queue.py` 在 agent（PM／各角色）端被 deny 規則擋下（`*relay_queue*`、`*>tools/scripts/*`），所以**啟動、批准、回答都是老闆的動作**。PM 只負責寫請求檔。這是刻意的安全邊界，不是故障。
+- 韌體燒錄、`08_release/`、正式 Gerber／BOM／CPL 輸出、JLCPCB 登入付款，全部維持禁止。
+- 韌體 build 在隔離 workspace：`/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo`。

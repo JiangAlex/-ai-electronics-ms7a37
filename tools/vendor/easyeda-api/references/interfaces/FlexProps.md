@@ -1,1 +1,224 @@
-IyBGbGV4UHJvcHMgaW50ZXJmYWNlCgrluIPlsYDlrrnlmajvvJrngbXmtLvnmoQgRmxleCDluIPlsYDlrrnlmagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgRmxleFByb3BzIGV4dGVuZHMgU3R5bGVQcm9wcwpgYGAKKipFeHRlbmRzOioqIFtTdHlsZVByb3BzXSguL1N0eWxlUHJvcHMubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2FsaWduWD9dKC4vRmxleFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidzdGFydCcgXHwgJ2NlbnRlcicgXHwgJ2VuZCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1haW4gYXhpcyBhbGlnbm1lbnQgKGhvcml6b250YWwpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYWxpZ25ZP10oLi9GbGV4UHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ3N0YXJ0JyBcfCAnY2VudGVyJyBcfCAnZW5kJyBcfCAnc3RyZXRjaCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIENyb3NzIGF4aXMgYWxpZ25tZW50ICh2ZXJ0aWNhbCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjaGlsZHJlbj9dKC4vRmxleFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmFueQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQ2hpbGQgbm9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NsYXNzZXM/XSguL0ZsZXhQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmdcW1xdCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBMaXN0IG9mIGFkZGl0aW9uYWwgc3R5bGUgY2xhc3MgbmFtZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkaXJlY3Rpb24/XSguL0ZsZXhQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonY29sdW1uJyBcfCAnY29sdW1uLXJldmVyc2UnIFx8ICdyb3cnIFx8ICdyb3ctcmV2ZXJzZScKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1haW4gYXhpcyBkaXJlY3Rpb246IHJvdyAoaG9yaXpvbnRhbCkgLyBjb2x1bW4gKHZlcnRpY2FsLCBpbmNsdWRpbmcgcmV2ZXJzZSkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnYXA/XSguL0ZsZXhQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIEdhcCBiZXR3ZWVuIGNoaWxkIGVsZW1lbnRzIChwaXhlbHMpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25DbGljaz9dKC4vRmxleFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCigpID0mZ3Q7IHZvaWQKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOeCueWHu+WuueWZqOaXtuinpuWPkQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBhbGlnbngKCiMgRmxleFByb3BzLmFsaWduWCBwcm9wZXJ0eQoKTWFpbiBheGlzIGFsaWdubWVudCAoaG9yaXpvbnRhbCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbGlnblg/OiAnc3RhcnQnIHwgJ2NlbnRlcicgfCAnZW5kJzsKYGBgCgojIyMgYWxpZ255CgojIEZsZXhQcm9wcy5hbGlnblkgcHJvcGVydHkKCkNyb3NzIGF4aXMgYWxpZ25tZW50ICh2ZXJ0aWNhbCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphbGlnblk/OiAnc3RhcnQnIHwgJ2NlbnRlcicgfCAnZW5kJyB8ICdzdHJldGNoJzsKYGBgCgojIyMgY2hpbGRyZW4KCiMgRmxleFByb3BzLmNoaWxkcmVuIHByb3BlcnR5CgpDaGlsZCBub2RlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2hpbGRyZW4/OiBhbnk7CmBgYAoKIyMjIGNsYXNzZXMKCiMgRmxleFByb3BzLmNsYXNzZXMgcHJvcGVydHkKCkxpc3Qgb2YgYWRkaXRpb25hbCBzdHlsZSBjbGFzcyBuYW1lcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNsYXNzZXM/OiBzdHJpbmdbXTsKYGBgCgojIyMgZGlyZWN0aW9uCgojIEZsZXhQcm9wcy5kaXJlY3Rpb24gcHJvcGVydHkKCk1haW4gYXhpcyBkaXJlY3Rpb246IHJvdyAoaG9yaXpvbnRhbCkgLyBjb2x1bW4gKHZlcnRpY2FsLCBpbmNsdWRpbmcgcmV2ZXJzZSkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkaXJlY3Rpb24/OiAnY29sdW1uJyB8ICdjb2x1bW4tcmV2ZXJzZScgfCAncm93JyB8ICdyb3ctcmV2ZXJzZSc7CmBgYAoKIyMjIGdhcAoKIyBGbGV4UHJvcHMuZ2FwIHByb3BlcnR5CgpHYXAgYmV0d2VlbiBjaGlsZCBlbGVtZW50cyAocGl4ZWxzKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmdhcD86IG51bWJlcjsKYGBgCgojIyMgb25jbGljawoKIyBGbGV4UHJvcHMub25DbGljayBwcm9wZXJ0eQoK54K55Ye75a655Zmo5pe26Kem5Y+RCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DbGljaz86ICgpID0+IHZvaWQ7CmBgYAo=
+# FlexProps interface
+
+布局容器：灵活的 Flex 布局容器
+
+## Signature
+
+```typescript
+interface FlexProps extends StyleProps
+```
+**Extends:** [StyleProps](./StyleProps.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[alignX?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+'start' \| 'center' \| 'end'
+
+</td><td>
+
+_(Optional)_ Main axis alignment (horizontal)
+
+</td></tr>
+<tr><td>
+
+[alignY?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+'start' \| 'center' \| 'end' \| 'stretch'
+
+</td><td>
+
+_(Optional)_ Cross axis alignment (vertical)
+
+</td></tr>
+<tr><td>
+
+[children?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Child node
+
+</td></tr>
+<tr><td>
+
+[classes?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+_(Optional)_ List of additional style class names
+
+</td></tr>
+<tr><td>
+
+[direction?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+'column' \| 'column-reverse' \| 'row' \| 'row-reverse'
+
+</td><td>
+
+_(Optional)_ Main axis direction: row (horizontal) / column (vertical, including reverse)
+
+</td></tr>
+<tr><td>
+
+[gap?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Gap between child elements (pixels)
+
+</td></tr>
+<tr><td>
+
+[onClick?](./FlexProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击容器时触发
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### alignx
+
+# FlexProps.alignX property
+
+Main axis alignment (horizontal)
+
+## Signature
+
+```typescript
+alignX?: 'start' | 'center' | 'end';
+```
+
+### aligny
+
+# FlexProps.alignY property
+
+Cross axis alignment (vertical)
+
+## Signature
+
+```typescript
+alignY?: 'start' | 'center' | 'end' | 'stretch';
+```
+
+### children
+
+# FlexProps.children property
+
+Child node
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### classes
+
+# FlexProps.classes property
+
+List of additional style class names
+
+## Signature
+
+```typescript
+classes?: string[];
+```
+
+### direction
+
+# FlexProps.direction property
+
+Main axis direction: row (horizontal) / column (vertical, including reverse)
+
+## Signature
+
+```typescript
+direction?: 'column' | 'column-reverse' | 'row' | 'row-reverse';
+```
+
+### gap
+
+# FlexProps.gap property
+
+Gap between child elements (pixels)
+
+## Signature
+
+```typescript
+gap?: number;
+```
+
+### onclick
+
+# FlexProps.onClick property
+
+点击容器时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```

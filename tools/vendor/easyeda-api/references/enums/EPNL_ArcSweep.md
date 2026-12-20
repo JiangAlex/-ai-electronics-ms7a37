@@ -1,1 +1,52 @@
-IyBFUE5MXF9BcmNTd2VlcCBlbnVtCgrlnIblvKfmlrnlkJEKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfQXJjU3dlZXAKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkNDVwoKPC90ZD48dGQ+CgpgMGAKCjwvdGQ+PHRkPgoK6YCG5pe26ZKICgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpDVwoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK6aG65pe26ZKICgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# EPNL\_ArcSweep enum
+
+圆弧方向
+
+## Signature
+
+```typescript
+enum EPNL_ArcSweep
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+CCW
+
+</td><td>
+
+`0`
+
+</td><td>
+
+逆时针
+
+</td></tr>
+<tr><td>
+
+CW
+
+</td><td>
+
+`1`
+
+</td><td>
+
+顺时针
+
+</td></tr>
+</tbody></table>

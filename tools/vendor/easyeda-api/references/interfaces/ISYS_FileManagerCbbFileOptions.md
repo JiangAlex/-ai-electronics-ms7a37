@@ -1,1 +1,169 @@
-IyBJU1lTXF9GaWxlTWFuYWdlckNiYkZpbGVPcHRpb25zIGludGVyZmFjZQoK5aSN55So5qih5Z2X5paH5Lu25Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZmlsZU5hbWU/XSguL0lTWVNfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWkjeeUqOaooeWdl+WQjQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGVUeXBlP10oLi9JU1lTX0ZpbGVNYW5hZ2VyQ2JiRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKJ2Vwcm8nIFx8ICdlcHJvMicKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaWh+S7tuagvOW8jwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bhc3N3b3JkP10oLi9JU1lTX0ZpbGVNYW5hZ2VyQ2JiRmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliqDlr4blr4bnoIEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0ZW1wbGF0ZVBjYlV1aWQ/XSguL0lTWVNfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaooeadvyBQQ0IgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RlbXBsYXRlU2NoZW1hdGljVXVpZD9dKC4vSVNZU19GaWxlTWFuYWdlckNiYkZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5qih5p2/5Y6f55CG5Zu+IFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmlsZW5hbWUKCiMgSVNZU1xfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucy5maWxlTmFtZSBwcm9wZXJ0eQoK5aSN55So5qih5Z2X5ZCNCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsZU5hbWU/OiBzdHJpbmc7CmBgYAoKIyMjIGZpbGV0eXBlCgojIElTWVNcX0ZpbGVNYW5hZ2VyQ2JiRmlsZU9wdGlvbnMuZmlsZVR5cGUgcHJvcGVydHkKCuaWh+S7tuagvOW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGVUeXBlPzogJ2Vwcm8nIHwgJ2Vwcm8yJzsKYGBgCgojIyMgcGFzc3dvcmQKCiMgSVNZU1xfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucy5wYXNzd29yZCBwcm9wZXJ0eQoK5Yqg5a+G5a+G56CBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFzc3dvcmQ/OiBzdHJpbmc7CmBgYAoKIyMjIHRlbXBsYXRlcGNidXVpZAoKIyBJU1lTXF9GaWxlTWFuYWdlckNiYkZpbGVPcHRpb25zLnRlbXBsYXRlUGNiVXVpZCBwcm9wZXJ0eQoK5qih5p2/IFBDQiBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGVtcGxhdGVQY2JVdWlkPzogc3RyaW5nOwpgYGAKCiMjIyB0ZW1wbGF0ZXNjaGVtYXRpY3V1aWQKCiMgSVNZU1xfRmlsZU1hbmFnZXJDYmJGaWxlT3B0aW9ucy50ZW1wbGF0ZVNjaGVtYXRpY1V1aWQgcHJvcGVydHkKCuaooeadv+WOn+eQhuWbviBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGVtcGxhdGVTY2hlbWF0aWNVdWlkPzogc3RyaW5nOwpgYGAK
+# ISYS\_FileManagerCbbFileOptions interface
+
+复用模块文件参数
+
+## Signature
+
+```typescript
+interface ISYS_FileManagerCbbFileOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[fileName?](./ISYS_FileManagerCbbFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 复用模块名
+
+</td></tr>
+<tr><td>
+
+[fileType?](./ISYS_FileManagerCbbFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+'epro' \| 'epro2'
+
+</td><td>
+
+_(Optional)_ 文件格式
+
+</td></tr>
+<tr><td>
+
+[password?](./ISYS_FileManagerCbbFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 加密密码
+
+</td></tr>
+<tr><td>
+
+[templatePcbUuid?](./ISYS_FileManagerCbbFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 模板 PCB UUID
+
+</td></tr>
+<tr><td>
+
+[templateSchematicUuid?](./ISYS_FileManagerCbbFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 模板原理图 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### filename
+
+# ISYS\_FileManagerCbbFileOptions.fileName property
+
+复用模块名
+
+## Signature
+
+```typescript
+fileName?: string;
+```
+
+### filetype
+
+# ISYS\_FileManagerCbbFileOptions.fileType property
+
+文件格式
+
+## Signature
+
+```typescript
+fileType?: 'epro' | 'epro2';
+```
+
+### password
+
+# ISYS\_FileManagerCbbFileOptions.password property
+
+加密密码
+
+## Signature
+
+```typescript
+password?: string;
+```
+
+### templatepcbuuid
+
+# ISYS\_FileManagerCbbFileOptions.templatePcbUuid property
+
+模板 PCB UUID
+
+## Signature
+
+```typescript
+templatePcbUuid?: string;
+```
+
+### templateschematicuuid
+
+# ISYS\_FileManagerCbbFileOptions.templateSchematicUuid property
+
+模板原理图 UUID
+
+## Signature
+
+```typescript
+templateSchematicUuid?: string;
+```

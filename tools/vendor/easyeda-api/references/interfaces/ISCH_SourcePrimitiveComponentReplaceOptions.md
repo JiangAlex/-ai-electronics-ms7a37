@@ -1,1 +1,89 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRSZXBsYWNlT3B0aW9ucyBpbnRlcmZhY2UKCuWZqOS7tuabv+aNoumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFJlcGxhY2VPcHRpb25zIGV4dGVuZHMgSVNDSF9Tb3VyY2VQcmltaXRpdmVJZE9wdGlvbnMKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zXSguL0lTQ0hfU291cmNlUHJpbWl0aXZlSWRPcHRpb25zLm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsaWJyYXJ5VXVpZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFJlcGxhY2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrnm67moIflmajku7bmiYDlsZ7lupMgVVVJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRSZXBsYWNlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCH5Zmo5Lu25ZCN56ew77yM5Zyo5bqT5YaF5ZSv5LiACgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxpYnJhcnl1dWlkCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudFJlcGxhY2VPcHRpb25zLmxpYnJhcnlVdWlkIHByb3BlcnR5Cgrnm67moIflmajku7bmiYDlsZ7lupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIG5hbWUKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50UmVwbGFjZU9wdGlvbnMubmFtZSBwcm9wZXJ0eQoK55uu5qCH5Zmo5Lu25ZCN56ew77yM5Zyo5bqT5YaF5ZSv5LiACgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZTogc3RyaW5nOwpgYGAK
+# ISCH\_SourcePrimitiveComponentReplaceOptions interface
+
+器件替换选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentReplaceOptions extends ISCH_SourcePrimitiveIdOptions
+```
+**Extends:** [ISCH\_SourcePrimitiveIdOptions](./ISCH_SourcePrimitiveIdOptions.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[libraryUuid](./ISCH_SourcePrimitiveComponentReplaceOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标器件所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[name](./ISCH_SourcePrimitiveComponentReplaceOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标器件名称，在库内唯一
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### libraryuuid
+
+# ISCH\_SourcePrimitiveComponentReplaceOptions.libraryUuid property
+
+目标器件所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid: string;
+```
+
+### name
+
+# ISCH\_SourcePrimitiveComponentReplaceOptions.name property
+
+目标器件名称，在库内唯一
+
+## Signature
+
+```typescript
+name: string;
+```

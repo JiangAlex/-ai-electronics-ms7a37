@@ -1,1 +1,51 @@
-IyBUUnVsZVRlbXBsYXRlCgo+IOi/lOWbniBbUENCIOWbvuWFg+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKCiMjIOWumuS5iQoK6K6+6K6h6KeE5YiZ5qih5p2/CgoqKmlkIOS4uuWbuuWumuWNleS+i+WQjSBgUlVMRV9URU1QTEFURWAqKu+8iOWxnioq5Zu65a6a5Y2V5L6LIGlkKirvvIzop4EgW1RTaW5nbGV0b25FbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LXNpbmdsZXRvbi1lbGVtZW50LWlkLm1kKe+8mwrkuI4gYFJVTEVgIC8gYFJVTEVfU0VMRUNUT1JgIOeahOaVsOe7hOS4siBpZCDkuI3lkIzvvIzpgqPkuKTogIXmmK8qKumUruW8jyBpZCoq77yM6KeBIFtUS2V5ZWRFbGVtZW50SWRdKC4uL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQp77yJ77ybCuaooeadv+WQjeWcqOi9veiNt+mHjO+8iGBuYW1lYO+8ieOAggoKIyMg5a6D5LiO5YW25LuW6K6+6K6h6KeE5YiZ5piv5LuA5LmI5YWz57O7CgrjgIzop4TliJnmqKHmnb/jgI3lnKjpgLvovpHkuIoqKuacieS4ieenjeWPr+iDveeahOeQhuino+aWueW8jyoq77yM5a6e546w5pa55b+F6aG75oup5LiA77yMKirmnKzmoLzlvI/ph4fnlKjnmoTmmK/nrKwgMyDnp40qKu+8mgoxLiDmqKHmnb/mmK/lhbbku5borr7orqHop4TliJnnmoQqKuWfuueJiCoq77yM5YW25LuW6KeE5YiZ5piv5a+55qih5p2/55qE6KaG55uW77ybCjIuIOaooeadv+S4juWFtuS7luiuvuiuoeinhOWImSoq5LqS5palKirigJTigJTmnInmqKHmnb/ml7blhbbku5bop4TliJnlj6rmmK/mmoLlrZjjgIHkuI3kuqfnlJ/ku7vkvZXmlYjmnpzvvJsKMy4gKirmqKHmnb/lj6rmmK/kuIDkuKrjgIzmnaXmupDkuo7lk6rkuKrmqKHmnb/jgI3nmoTmoIfor4bvvIzkuI3lvbHlk43lhbbku5blrp7pmYXop4TliJnnmoTmlYjlipsqKu+8iOW9k+WJjemAieWei++8ieOAggoK5Y2z77ya6K+75YiwIGBSVUxFX1RFTVBMQVRFYCDml7bvvIwqKuS4jeimgeaNruatpOaOqOa8lOWunumZheinhOWImeWGheWuueaIluimhuebluWFs+ezuyoq4oCU4oCUCuWug+WPquaYr+S4gOadoeWRveWQjeiusOW9le+8jOWunumZheaViOWKm+S4gOW+i+eciyBgUlVMRWAgLyBgUlVMRV9TRUxFQ1RPUmAg5ZCE6Ieq55qE5pWw5o2u44CCCgrimqDvuI8gKirmnInkuIDmnaHkvovlpJYqKu+8muaooeadv+WQjeS8muiiq+eUqOS9nCoq5YW85a655pen5paH5Lu255qE5LiA5qyh5oCn6L+B56e75byA5YWzKirigJTigJQKYFNhZmVTcGFjaW5nRGVjb2RlYCDlnKjor7vliLDjgIw4IOihjOOAjeeJiOeahOWuieWFqOmXtOi3neihqOOAgeS4lOaooeadv+WQjeWRveS4reWGhee9rueahApKTENQQ0Ig57O757uf5qih5p2/6ZuG5ZCI5pe277yM5Lya5oqK6KGo5Lit5Lik5Liq6Ze06Led5YC85by65Yi25pS55YaZ5oiQIGAxMS44MTFg44CCCuaJgOS7peOAjOWujOWFqOS4jeW9seWTjeinhOWImeWGheWuueOAjeW5tuS4jeS4peagvOaIkOeri++8m+ivpeS+i+Wklioq5Y+q5a+55pen54mI6Ze06Led6KGo55Sf5pWIKirjgIIKCiMjIOWtl+autQoKfCDlrZfmrrUgfCDnsbvlnosgfCDlv4XpnIAgfCDnuqbmnZ8gfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBuYW1lIHwgYHN0cmluZ2AgfCDinJMgfCAtIHwg5qih5p2/5ZCN56ewIHwKCiMjIEpTT04gU2NoZW1hCgrihpIgW+afpeeciyBKU09OIFNjaGVtYV0oLi4vLi4vc2NoZW1hcy90LXJ1bGUtdGVtcGxhdGUuanNvbikKCiMjIOagoemqjOinhOWImQoKfCDop4TliJkgfCDnuqfliKsgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgcmVxdWlyZWQgfCBFUlJPUiB8IGBuYW1lYDog5b+F6ZyA5a2X5q61IHwKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1BDQi90LXJ1bGUtdGVtcGxhdGUubWQpCgo=
+# TRuleTemplate
+
+> 返回 [PCB 图元索引](../../documents/PCB.md)
+
+## 定义
+
+设计规则模板
+
+**id 为固定单例名 `RULE_TEMPLATE`**（属**固定单例 id**，见 [TSingletonElementId](../REFERENCE/t-singleton-element-id.md)；
+与 `RULE` / `RULE_SELECTOR` 的数组串 id 不同，那两者是**键式 id**，见 [TKeyedElementId](../REFERENCE/t-keyed-element-id.md)）；
+模板名在载荷里（`name`）。
+
+## 它与其他设计规则是什么关系
+
+「规则模板」在逻辑上**有三种可能的理解方式**，实现方必须择一，**本格式采用的是第 3 种**：
+1. 模板是其他设计规则的**基版**，其他规则是对模板的覆盖；
+2. 模板与其他设计规则**互斥**——有模板时其他规则只是暂存、不产生任何效果；
+3. **模板只是一个「来源于哪个模板」的标识，不影响其他实际规则的效力**（当前选型）。
+
+即：读到 `RULE_TEMPLATE` 时，**不要据此推演实际规则内容或覆盖关系**——
+它只是一条命名记录，实际效力一律看 `RULE` / `RULE_SELECTOR` 各自的数据。
+
+⚠️ **有一条例外**：模板名会被用作**兼容旧文件的一次性迁移开关**——
+`SafeSpacingDecode` 在读到「8 行」版的安全间距表、且模板名命中内置的
+JLCPCB 系统模板集合时，会把表中两个间距值强制改写成 `11.811`。
+所以「完全不影响规则内容」并不严格成立；该例外**只对旧版间距表生效**。
+
+## 字段
+
+| 字段 | 类型 | 必需 | 约束 | 说明 |
+|------|------|------|------|------|
+| name | `string` | ✓ | - | 模板名称 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/t-rule-template.json)
+
+## 校验规则
+
+| 规则 | 级别 | 说明 |
+|------|------|------|
+| required | ERROR | `name`: 必需字段 |
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/PCB/t-rule-template.md)
+

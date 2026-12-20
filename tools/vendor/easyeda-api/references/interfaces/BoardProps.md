@@ -1,1 +1,169 @@
-IyBCb2FyZFByb3BzIGludGVyZmFjZQoK5YiG57uE6Z2i5p2/77ya5bim5qCH6aKY55qE5Y+v5oqY5Y+gL+WIhue7hOWuueWZqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBCb2FyZFByb3BzCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltiZ0NvbG9yP10oLi9Cb2FyZFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gQmFja2dyb3VuZCBjb2xvci4gQWNjZXB0cyBhbnkgQ1NTIGNvbG9yIHZhbHVlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2hpbGRyZW4/XSguL0JvYXJkUHJvcHMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYW55Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBQYW5lbCBjb250ZW50IGNoaWxkIG5vZGVzCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25DbGljaz9dKC4vQm9hcmRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyB2b2lkCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnlh7vpnaLmnb/ml7bop6blj5EKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYWRkaW5nP10oLi9Cb2FyZFByb3BzLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlclxbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFBhZGRpbmcgKENTUyBzaG9ydGhhbmQgYXJyYXkpCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGl0bGVdKC4vQm9hcmRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKVGl0bGUgdGV4dCAoIHJlcXVpcmVkKQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBiZ2NvbG9yCgojIEJvYXJkUHJvcHMuYmdDb2xvciBwcm9wZXJ0eQoKQmFja2dyb3VuZCBjb2xvci4gQWNjZXB0cyBhbnkgQ1NTIGNvbG9yIHZhbHVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYmdDb2xvcj86IHN0cmluZzsKYGBgCgojIyMgY2hpbGRyZW4KCiMgQm9hcmRQcm9wcy5jaGlsZHJlbiBwcm9wZXJ0eQoKUGFuZWwgY29udGVudCBjaGlsZCBub2RlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuPzogYW55OwpgYGAKCiMjIyBvbmNsaWNrCgojIEJvYXJkUHJvcHMub25DbGljayBwcm9wZXJ0eQoK54K55Ye76Z2i5p2/5pe26Kem5Y+RCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DbGljaz86ICgpID0+IHZvaWQ7CmBgYAoKIyMjIHBhZGRpbmcKCiMgQm9hcmRQcm9wcy5wYWRkaW5nIHByb3BlcnR5CgpQYWRkaW5nIChDU1Mgc2hvcnRoYW5kIGFycmF5KQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZGRpbmc/OiBudW1iZXJbXTsKYGBgCgojIyMgdGl0bGUKCiMgQm9hcmRQcm9wcy50aXRsZSBwcm9wZXJ0eQoKVGl0bGUgdGV4dCAoIHJlcXVpcmVkKQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnRpdGxlOiBzdHJpbmc7CmBgYAo=
+# BoardProps interface
+
+分组面板：带标题的可折叠/分组容器
+
+## Signature
+
+```typescript
+interface BoardProps
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[bgColor?](./BoardProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ Background color. Accepts any CSS color value
+
+</td></tr>
+<tr><td>
+
+[children?](./BoardProps.md)
+
+</td><td>
+
+</td><td>
+
+any
+
+</td><td>
+
+_(Optional)_ Panel content child nodes
+
+</td></tr>
+<tr><td>
+
+[onClick?](./BoardProps.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 点击面板时触发
+
+</td></tr>
+<tr><td>
+
+[padding?](./BoardProps.md)
+
+</td><td>
+
+</td><td>
+
+number\[\]
+
+</td><td>
+
+_(Optional)_ Padding (CSS shorthand array)
+
+</td></tr>
+<tr><td>
+
+[title](./BoardProps.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Title text ( required)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### bgcolor
+
+# BoardProps.bgColor property
+
+Background color. Accepts any CSS color value
+
+## Signature
+
+```typescript
+bgColor?: string;
+```
+
+### children
+
+# BoardProps.children property
+
+Panel content child nodes
+
+## Signature
+
+```typescript
+children?: any;
+```
+
+### onclick
+
+# BoardProps.onClick property
+
+点击面板时触发
+
+## Signature
+
+```typescript
+onClick?: () => void;
+```
+
+### padding
+
+# BoardProps.padding property
+
+Padding (CSS shorthand array)
+
+## Signature
+
+```typescript
+padding?: number[];
+```
+
+### title
+
+# BoardProps.title property
+
+Title text ( required)
+
+## Signature
+
+```typescript
+title: string;
+```

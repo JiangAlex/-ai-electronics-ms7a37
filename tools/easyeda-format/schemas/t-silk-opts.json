@@ -1,1 +1,21 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJkZWZhdWx0Q29sb3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpu5jorqTpopzoibIiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAicGF0dGVybiI6ICJeJHxeI1swLTlBLUZhLWZdezZ9JCIKICAgIH0sCiAgICAiYmFzZUNvbG9yIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5bqV6ImyIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgInBhdHRlcm4iOiAiXiR8XiNbMC05QS1GYS1mXXs2fSQiCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAiZGVmYXVsdENvbG9yIiwKICAgICJiYXNlQ29sb3IiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi5Lid5Y2w6YWN572uXG5cbuS4gOihjOS4gOadoe+8iGB0eXBlOlwiU0lMS19PUFRTXCJg77yJ77yMKirmjInlsYIqKue7meWHuui/meWxguS4neWNsOeahOmFjeiJsu+8mmBkZWZhdWx0Q29sb3JgIOS4neWNsOiJsuS4jlxuYGJhc2VDb2xvcmAg5bqV6Imy44CCXG5cbuWug+eahOeUqOmAlOaYryoq5b2p6Imy5Lid5Y2w5bel6Im6Kiog4oCU4oCUIOW6leiJsuS4juS4neWNsOiJsumFjeWQiO+8jOWGs+WumuivpeWxguS4neWNsOWcqOaIkOWTgeS4iuWRiOeOsOeahOS4pOiJsuaViOaenO+8m1xu5Y2V6Imy5Lid5Y2w55So5LiN5Yiw5a6D44CCXG5cbuOAkOWkluWxguaVsOaNrmlk5p6E6YCg44CRaWQg5pivKirmlbDnu4TkuLIqKiBgW1wiU0lMS19PUFRTXCIsIOWxguWPt11g77yM5bGC5Y+35LiOIGBUTGF5ZXJXaXJlYCDnmoQgYGxheWVySWRgIOaYr+WQjOS4gOWll+Wxgue8luWPt+OAglxu77yI5pWw57uE5Liy5pivKirplK7lvI8gaWQqKu+8jOingSBgVEtleWVkRWxlbWVudElkYOOAgu+8iSIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "defaultColor": {
+      "description": "默认颜色",
+      "type": "string",
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$"
+    },
+    "baseColor": {
+      "description": "底色",
+      "type": "string",
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$"
+    }
+  },
+  "required": [
+    "defaultColor",
+    "baseColor"
+  ],
+  "description": "丝印配置\n\n一行一条（`type:\"SILK_OPTS\"`），**按层**给出这层丝印的配色：`defaultColor` 丝印色与\n`baseColor` 底色。\n\n它的用途是**彩色丝印工艺** —— 底色与丝印色配合，决定该层丝印在成品上呈现的两色效果；\n单色丝印用不到它。\n\n【外层数据id构造】id 是**数组串** `[\"SILK_OPTS\", 层号]`，层号与 `TLayerWire` 的 `layerId` 是同一套层编号。\n（数组串是**键式 id**，见 `TKeyedElementId`。）"
+}

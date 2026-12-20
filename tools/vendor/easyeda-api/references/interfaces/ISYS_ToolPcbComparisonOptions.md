@@ -1,1 +1,115 @@
-IyBJU1lTXF9Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnMgaW50ZXJmYWNlCgpQQ0Ig5a+55q+U5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfVG9vbFBjYkNvbXBhcmlzb25PcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb21wYXJpc29uU2l6ZT9dKC4vSVNZU19Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlr7nmr5TlsLrlr7jvvIjku6UgdmFsVW5pdCDkuLrljZXkvY3vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXZpYXRpb24/XSguL0lTWVNfVG9vbFBjYkNvbXBhcmlzb25PcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6K+v5beu5YC877yI5LulIHZhbFVuaXQg5Li65Y2V5L2N77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdmFsVW5pdD9dKC4vSVNZU19Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VTWVNcX1VuaXQuTUlMXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpIFx8IFtFU1lTXF9Vbml0Lk1JTExJTUVURVJdKC4uL2VudW1zL0VTWVNfVW5pdC5tZCkgXHwgW0VTWVNcX1VuaXQuSU5DSF0oLi4vZW51bXMvRVNZU19Vbml0Lm1kKSBcfCBbRVNZU1xfVW5pdC5DRU5USU1FVEVSXSguLi9lbnVtcy9FU1lTX1VuaXQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlgLzljZXkvY3lkI3vvIzpu5jorqTkuLogYG1pbGAKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29tcGFyaXNvbnNpemUKCiMgSVNZU1xfVG9vbFBjYkNvbXBhcmlzb25PcHRpb25zLmNvbXBhcmlzb25TaXplIHByb3BlcnR5Cgrlr7nmr5TlsLrlr7jvvIjku6UgdmFsVW5pdCDkuLrljZXkvY3vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb21wYXJpc29uU2l6ZT86IG51bWJlcjsKYGBgCgojIyMgZGV2aWF0aW9uCgojIElTWVNcX1Rvb2xQY2JDb21wYXJpc29uT3B0aW9ucy5kZXZpYXRpb24gcHJvcGVydHkKCuivr+W3ruWAvO+8iOS7pSB2YWxVbml0IOS4uuWNleS9je+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRldmlhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgdmFsdW5pdAoKIyBJU1lTXF9Ub29sUGNiQ29tcGFyaXNvbk9wdGlvbnMudmFsVW5pdCBwcm9wZXJ0eQoK5YC85Y2V5L2N5ZCN77yM6buY6K6k5Li6IGBtaWxgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdmFsVW5pdD86IEVTWVNfVW5pdC5NSUwgfCBFU1lTX1VuaXQuTUlMTElNRVRFUiB8IEVTWVNfVW5pdC5JTkNIIHwgRVNZU19Vbml0LkNFTlRJTUVURVI7CmBgYAo=
+# ISYS\_ToolPcbComparisonOptions interface
+
+PCB 对比参数
+
+## Signature
+
+```typescript
+interface ISYS_ToolPcbComparisonOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[comparisonSize?](./ISYS_ToolPcbComparisonOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 对比尺寸（以 valUnit 为单位）
+
+</td></tr>
+<tr><td>
+
+[deviation?](./ISYS_ToolPcbComparisonOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 误差值（以 valUnit 为单位）
+
+</td></tr>
+<tr><td>
+
+[valUnit?](./ISYS_ToolPcbComparisonOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESYS\_Unit.MIL](../enums/ESYS_Unit.md) \| [ESYS\_Unit.MILLIMETER](../enums/ESYS_Unit.md) \| [ESYS\_Unit.INCH](../enums/ESYS_Unit.md) \| [ESYS\_Unit.CENTIMETER](../enums/ESYS_Unit.md)
+
+</td><td>
+
+_(Optional)_ 值单位名，默认为 `mil`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### comparisonsize
+
+# ISYS\_ToolPcbComparisonOptions.comparisonSize property
+
+对比尺寸（以 valUnit 为单位）
+
+## Signature
+
+```typescript
+comparisonSize?: number;
+```
+
+### deviation
+
+# ISYS\_ToolPcbComparisonOptions.deviation property
+
+误差值（以 valUnit 为单位）
+
+## Signature
+
+```typescript
+deviation?: number;
+```
+
+### valunit
+
+# ISYS\_ToolPcbComparisonOptions.valUnit property
+
+值单位名，默认为 `mil`
+
+## Signature
+
+```typescript
+valUnit?: ESYS_Unit.MIL | ESYS_Unit.MILLIMETER | ESYS_Unit.INCH | ESYS_Unit.CENTIMETER;
+```

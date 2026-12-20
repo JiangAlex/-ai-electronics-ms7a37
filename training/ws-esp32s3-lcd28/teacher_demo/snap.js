@@ -1,1 +1,13 @@
-Ly8gVGVhY2hlciBvbmx5OiByZW5kZXIgdGhlIGN1cnJlbnQgcGFnZSBhcmVhIHRvIFBORyAoYmFzZTY0KSBmb3IgdmlzdWFsIHJldmlldy4KY29uc3QgeyBwYWdlLCByZWdpb24gfSA9IF9fQ0xJX18uYXJnczsKY29uc3QgdGFiID0gYXdhaXQgZWRhLmRtdF9FZGl0b3JDb250cm9sLm9wZW5Eb2N1bWVudChwYWdlKTsKYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDE1MDApKTsKLy8gcmVnaW9uID0gW3gxLCB5MSwgeDIsIHkyXTsgdGhlIEFQSSB0YWtlcyAobGVmdCwgcmlnaHQsIHRvcCwgYm90dG9tKQppZiAocmVnaW9uKSBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wuem9vbVRvUmVnaW9uKHJlZ2lvblswXSwgcmVnaW9uWzJdLCByZWdpb25bM10sIHJlZ2lvblsxXSwgdGFiKTsKZWxzZSBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wuem9vbVRvQWxsUHJpbWl0aXZlcygpOwphd2FpdCBuZXcgUHJvbWlzZShyID0+IHNldFRpbWVvdXQociwgMTUwMCkpOwpjb25zdCBpbWcgPSBhd2FpdCBlZGEuZG10X0VkaXRvckNvbnRyb2wuZ2V0Q3VycmVudFJlbmRlcmVkQXJlYUltYWdlKHRhYik7CmlmICghaW1nKSB0aHJvdyBuZXcgRXJyb3IoIm5vIGltYWdlIik7CmNvbnN0IGJ1ZiA9IG5ldyBVaW50OEFycmF5KGF3YWl0IGltZy5hcnJheUJ1ZmZlcigpKTsKbGV0IHMgPSAiIjsgZm9yIChsZXQgaSA9IDA7IGkgPCBidWYubGVuZ3RoOyBpICs9IDgxOTIpIHMgKz0gU3RyaW5nLmZyb21DaGFyQ29kZS5hcHBseShudWxsLCBidWYuc3ViYXJyYXkoaSwgaSArIDgxOTIpKTsKcmV0dXJuIHsgdHlwZTogaW1nLnR5cGUsIHNpemU6IGltZy5zaXplLCBiNjQ6IGJ0b2EocykgfTsK
+// Teacher only: render the current page area to PNG (base64) for visual review.
+const { page, region } = __CLI__.args;
+const tab = await eda.dmt_EditorControl.openDocument(page);
+await new Promise(r => setTimeout(r, 1500));
+// region = [x1, y1, x2, y2]; the API takes (left, right, top, bottom)
+if (region) await eda.dmt_EditorControl.zoomToRegion(region[0], region[2], region[3], region[1], tab);
+else await eda.dmt_EditorControl.zoomToAllPrimitives();
+await new Promise(r => setTimeout(r, 1500));
+const img = await eda.dmt_EditorControl.getCurrentRenderedAreaImage(tab);
+if (!img) throw new Error("no image");
+const buf = new Uint8Array(await img.arrayBuffer());
+let s = ""; for (let i = 0; i < buf.length; i += 8192) s += String.fromCharCode.apply(null, buf.subarray(i, i + 8192));
+return { type: img.type, size: img.size, b64: btoa(s) };

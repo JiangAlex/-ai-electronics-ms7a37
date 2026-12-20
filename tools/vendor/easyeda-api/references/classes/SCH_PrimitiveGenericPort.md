@@ -1,1 +1,654 @@
-IyBTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0IGNsYXNzCgrljp/nkIblm74gJmFtcDsg56ym5Y+3IC8g572R57uc56uv5Y+j5Zu+5YWD57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0IGltcGxlbWVudHMgSVNDSF9QcmltaXRpdmVBUEkKYGBgCioqSW1wbGVtZW50czoqKiBbSVNDSFxfUHJpbWl0aXZlQVBJXSguLi9pbnRlcmZhY2VzL0lTQ0hfUHJpbWl0aXZlQVBJLm1kKQoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2NyZWF0ZSh4LCB5LCB2YWx1ZSwgcm90YXRpb24sIHdpZHRoLCBoZWlnaHQsIGlvVHlwZSwgaGFybmVzc1R5cGUsIHN0cm9rZVdpZHRoLCBzdHJva2VTdHlsZSwgc3Ryb2tlQ29sb3IsIGZpbGxDb2xvciwgZm9udENvbG9yLCBmb250RmFtaWx5LCBmb250U2l6ZSwgdGV4dEFsaWduKV0oLi9TQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOWIm+W7uue9kee7nOerr+WPowoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2RlbGV0ZShwcmltaXRpdmVJZHMpXSguL1NDSF9QcmltaXRpdmVHZW5lcmljUG9ydC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5Yig6Zmk572R57uc56uv5Y+jCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0KHByaW1pdGl2ZUlkcyldKC4vU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiDojrflj5bnvZHnu5znq6/lj6MKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXQocHJpbWl0aXZlSWRzKV0oLi9TQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPlue9kee7nOerr+WPowoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEFsbCgpXSguL1NDSF9QcmltaXRpdmVHZW5lcmljUG9ydC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog6I635Y+W5omA5pyJ572R57uc56uv5Y+jCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0QWxsUHJpbWl0aXZlSWQoKV0oLi9TQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKipfKEJFVEEpXyoqIOiOt+WPluaJgOaciee9kee7nOerr+WPo+eahOWbvuWFgyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21vZGlmeShwcmltaXRpdmVJZCwgcHJvcGVydHkpXSguL1NDSF9QcmltaXRpdmVHZW5lcmljUG9ydC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiog5L+u5pS5572R57uc56uv5Y+jCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBjcmVhdGUKCiMgU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydC5jcmVhdGUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuWIm+W7uue9kee7nOerr+WPowoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGNyZWF0ZSgKCXg6IG51bWJlciwKCXk6IG51bWJlciwKCXZhbHVlOiBzdHJpbmcsCglyb3RhdGlvbj86IG51bWJlciwKCXdpZHRoPzogbnVtYmVyIHwgbnVsbCwKCWhlaWdodD86IG51bWJlciB8IG51bGwsCglpb1R5cGU/OiBFU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0SW9UeXBlIHwgbnVsbCwKCWhhcm5lc3NUeXBlPzogc3RyaW5nIHwgbnVsbCwKCXN0cm9rZVdpZHRoPzogbnVtYmVyIHwgbnVsbCwKCXN0cm9rZVN0eWxlPzogRVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydFN0cm9rZVN0eWxlIHwgbnVsbCwKCXN0cm9rZUNvbG9yPzogc3RyaW5nIHwgbnVsbCwKCWZpbGxDb2xvcj86IHN0cmluZyB8IG51bGwsCglmb250Q29sb3I/OiBzdHJpbmcgfCBudWxsLAoJZm9udEZhbWlseT86IHN0cmluZyB8IG51bGwsCglmb250U2l6ZT86IG51bWJlciB8IG51bGwsCgl0ZXh0QWxpZ24/OiBFU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0VGV4dEFsaWduIHwgbnVsbCwKKTogUHJvbWlzZTxJU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0IHwgdW5kZWZpbmVkPjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKeAoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Z2Q5qCHIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnkKCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWdkOaghyBZCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp2YWx1ZQoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK572R57uc5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpyb3RhdGlvbgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOWPr+mAiSBgMGAgYDkwYCBgMTgwYCBgMjcwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKd2lkdGgKCjwvdGQ+PHRkPgoKbnVtYmVyIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOerr+WPo+WuveW6pu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmhlaWdodAoKPC90ZD48dGQ+CgpudW1iZXIgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g56uv5Y+j6auY5bqm77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaW9UeXBlCgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydElvVHlwZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydElvVHlwZS5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g56uv5Y+j5pa55ZCR77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKaGFybmVzc1R5cGUKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+adn+exu+Wei++8jOS4uueUqOaIt+iHquWumuS5ieWtl+espuS4su+8jGBudWxsYCDmiJbnqbrlrZfnrKbkuLLooajnpLrml6Dnur/mnZ8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnN0cm9rZVdpZHRoCgo8L3RkPjx0ZD4KCm51bWJlciBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lrr3vvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzdHJva2VTdHlsZQoKPC90ZD48dGQ+CgpbRVNDSFxfUHJpbWl0aXZlR2VuZXJpY1BvcnRTdHJva2VTdHlsZV0oLi4vZW51bXMvRVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydFN0cm9rZVN0eWxlLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnur/lnovvvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpzdHJva2VDb2xvcgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57q/6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKZmlsbENvbG9yCgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXpopzoibLvvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpmb250Q29sb3IKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtl+S9k+minOiJsu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmZvbnRGYW1pbHkKCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtl+S9k+WQjeensO+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCmZvbnRTaXplCgo8L3RkPjx0ZD4KCm51bWJlciBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrZfkvZPlpKflsI/vvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgp0ZXh0QWxpZ24KCjwvdGQ+PHRkPgoKW0VTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0VGV4dEFsaWduXSguLi9lbnVtcy9FU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0VGV4dEFsaWduLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlofmnKzlr7npvZDmlrnlvI/vvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0XSguL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpIFx8IHVuZGVmaW5lZCZndDsKCue9kee7nOerr+WPo+WbvuWFg+WvueixoSAgY2xpIC0g55S75biD5Zu+5YWD5Yib5bu66ZyA5YmN56uv5bey5omT5byA5a+55bqU5Zu+6aG177ybU291cmNlIEFQSSDmmoLmnKrmj5Dkvpvlr7nlupQgYWRkIOaOpeWPowoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIGRlbGV0ZQoKIyBTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0LmRlbGV0ZSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5Yig6Zmk572R57uc56uv5Y+jCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZGVsZXRlKHByaW1pdGl2ZUlkczogc3RyaW5nIHwgSVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydCB8IEFycmF5PHN0cmluZz4gfCBBcnJheTxJU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0Pik6IFByb21pc2U8Ym9vbGVhbj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCnByaW1pdGl2ZUlkcwoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgW0lTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0XSguL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpIFx8IEFycmF5Jmx0O3N0cmluZyZndDsgXHwgQXJyYXkmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0XSguL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpPCEtLSAtLT4mZ3Q7Cgo8L3RkPjx0ZD4KCue9kee7nOerr+WPo+eahOWbvuWFgyBJRCDmiJbnvZHnu5znq6/lj6Plm77lhYPlr7nosaEKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtib29sZWFuJmd0OwoK5Yig6Zmk5pON5L2c5piv5ZCm5oiQ5YqfCgojIyBSZW1hcmtzCgpBREQgc2luY2UgRURBIHY1CgojIyMgZ2V0CgojIFNDSFxfUHJpbWl0aXZlR2VuZXJpY1BvcnQuZ2V0KCkgbWV0aG9kCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGEgYmV0YSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrojrflj5bnvZHnu5znq6/lj6MKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXQocHJpbWl0aXZlSWRzOiBzdHJpbmcpOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCue9kee7nOerr+WPo+eahOWbvuWFgyBJRO+8jOWPr+S7peS4uuWtl+espuS4suaIluWtl+espuS4suaVsOe7hO+8jOWmguiLpeS4uuaVsOe7hO+8jOWImei/lOWbnueahOS5n+aYr+aVsOe7hAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O1tJU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydF0oLi9JU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0Lm1kKSBcfCB1bmRlZmluZWQmZ3Q7CgrnvZHnu5znq6/lj6Plm77lhYPlr7nosaHvvIxgdW5kZWZpbmVkYCDooajnpLrojrflj5blpLHotKUKCiMjIFJlbWFya3MKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBnZXRfMQoKIyBTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0LmdldCgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK6I635Y+W572R57uc56uv5Y+jCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0KHByaW1pdGl2ZUlkczogQXJyYXk8c3RyaW5nPik6IFByb21pc2U8QXJyYXk8SVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydD4+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZHMKCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgrnvZHnu5znq6/lj6PnmoTlm77lhYMgSUTvvIzlj6/ku6XkuLrlrZfnrKbkuLLmiJblrZfnrKbkuLLmlbDnu4TvvIzlpoLoi6XkuLrmlbDnu4TvvIzliJnov5Tlm57nmoTkuZ/mmK/mlbDnu4QKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVNDSFxfUHJpbWl0aXZlR2VuZXJpY1BvcnRdKC4vSVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydC5tZCk8IS0tIC0tPiZndDsmZ3Q7CgrnvZHnu5znq6/lj6Plm77lhYPlr7nosaHvvIznqbrmlbDnu4TooajnpLrojrflj5blpLHotKUKCiMjIFJlbWFya3MKCuWmguiLpeS8oOWFpeWkmuS4quWbvuWFgyBJRO+8jOS7u+aEj+WbvuWFgyBJRCDmnKrljLnphY3liLDkuI3lvbHlk43lhbblroPlm77lhYPnmoTov5Tlm57vvIzljbPlj6/og73ov5Tlm57lsJHkuo7kvKDlhaXnmoTlm77lhYMgSUQg5pWw6YeP55qE5Zu+5YWD5a+56LGhIEFERCBzaW5jZSBFREEgdjUKCiMjIyBnZXRhbGwKCiMgU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydC5nZXRBbGwoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluaJgOaciee9kee7nOerr+WPowoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbCgpOiBQcm9taXNlPEFycmF5PElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQ+PjsKYGBgCgojIyBSZXR1cm5zCgpQcm9taXNlJmx0O0FycmF5Jmx0O1tJU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydF0oLi9JU0NIX1ByaW1pdGl2ZUdlbmVyaWNQb3J0Lm1kKTwhLS0gLS0+Jmd0OyZndDsKCue9kee7nOerr+WPo+WbvuWFg+WvueixoeaVsOe7hAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIGdldGFsbHByaW1pdGl2ZWlkCgojIFNDSFxfUHJpbWl0aXZlR2VuZXJpY1BvcnQuZ2V0QWxsUHJpbWl0aXZlSWQoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCuiOt+WPluaJgOaciee9kee7nOerr+WPo+eahOWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEFsbFByaW1pdGl2ZUlkKCk6IFByb21pc2U8QXJyYXk8c3RyaW5nPj47CmBgYAoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtzdHJpbmcmZ3Q7Jmd0OwoK572R57uc56uv5Y+j55qE5Zu+5YWDIElEIOaVsOe7hAoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIG1vZGlmeQoKIyBTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0Lm1vZGlmeSgpIG1ldGhvZAoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhIGJldGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK5L+u5pS5572R57uc56uv5Y+jCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gbW9kaWZ5KAoJcHJpbWl0aXZlSWQ6IHN0cmluZyB8IElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQsCglwcm9wZXJ0eTogSVNDSF9QcmltaXRpdmVHZW5lcmljUG9ydFByb3BzLAopOiBQcm9taXNlPElTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQgfCB1bmRlZmluZWQ+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpwcmltaXRpdmVJZAoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgW0lTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0XSguL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpCgo8L3RkPjx0ZD4KCue9kee7nOerr+WPo+eahOWbvuWFgyBJRCDmiJbnvZHnu5znq6/lj6Plm77lhYPlr7nosaEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCnByb3BlcnR5Cgo8L3RkPjx0ZD4KCltJU0NIXF9QcmltaXRpdmVHZW5lcmljUG9ydFByb3BzXSguLi9pbnRlcmZhY2VzL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnRQcm9wcy5tZCkKCjwvdGQ+PHRkPgoK5L+u5pS55Y+C5pWwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lTQ0hcX1ByaW1pdGl2ZUdlbmVyaWNQb3J0XSguL0lTQ0hfUHJpbWl0aXZlR2VuZXJpY1BvcnQubWQpIFx8IHVuZGVmaW5lZCZndDsKCue9kee7nOerr+WPo+WbvuWFg+WvueixoQoKIyMgUmVtYXJrcwoKQUREIHNpbmNlIEVEQSB2NQo=
+# SCH\_PrimitiveGenericPort class
+
+原理图 &amp; 符号 / 网络端口图元类
+
+## Signature
+
+```typescript
+class SCH_PrimitiveGenericPort implements ISCH_PrimitiveAPI
+```
+**Implements:** [ISCH\_PrimitiveAPI](../interfaces/ISCH_PrimitiveAPI.md)
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[create(x, y, value, rotation, width, height, ioType, harnessType, strokeWidth, strokeStyle, strokeColor, fillColor, fontColor, fontFamily, fontSize, textAlign)](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 创建网络端口
+
+</td></tr>
+<tr><td>
+
+[delete(primitiveIds)](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 删除网络端口
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取网络端口
+
+</td></tr>
+<tr><td>
+
+[get(primitiveIds)](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取网络端口
+
+</td></tr>
+<tr><td>
+
+[getAll()](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取所有网络端口
+
+</td></tr>
+<tr><td>
+
+[getAllPrimitiveId()](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 获取所有网络端口的图元 ID
+
+</td></tr>
+<tr><td>
+
+[modify(primitiveId, property)](./SCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** 修改网络端口
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### create
+
+# SCH\_PrimitiveGenericPort.create() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+创建网络端口
+
+## Signature
+
+```typescript
+function create(
+	x: number,
+	y: number,
+	value: string,
+	rotation?: number,
+	width?: number | null,
+	height?: number | null,
+	ioType?: ESCH_PrimitiveGenericPortIoType | null,
+	harnessType?: string | null,
+	strokeWidth?: number | null,
+	strokeStyle?: ESCH_PrimitiveGenericPortStrokeStyle | null,
+	strokeColor?: string | null,
+	fillColor?: string | null,
+	fontColor?: string | null,
+	fontFamily?: string | null,
+	fontSize?: number | null,
+	textAlign?: ESCH_PrimitiveGenericPortTextAlign | null,
+): Promise<ISCH_PrimitiveGenericPort | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+x
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 X
+
+</td></tr>
+<tr><td>
+
+y
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 Y
+
+</td></tr>
+<tr><td>
+
+value
+
+</td><td>
+
+string
+
+</td><td>
+
+网络名称
+
+</td></tr>
+<tr><td>
+
+rotation
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，可选 `0` `90` `180` `270`
+
+</td></tr>
+<tr><td>
+
+width
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 端口宽度，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+height
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 端口高度，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+ioType
+
+</td><td>
+
+[ESCH\_PrimitiveGenericPortIoType](../enums/ESCH_PrimitiveGenericPortIoType.md) \| null
+
+</td><td>
+
+_(Optional)_ 端口方向，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+harnessType
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 线束类型，为用户自定义字符串，`null` 或空字符串表示无线束
+
+</td></tr>
+<tr><td>
+
+strokeWidth
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 线宽，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+strokeStyle
+
+</td><td>
+
+[ESCH\_PrimitiveGenericPortStrokeStyle](../enums/ESCH_PrimitiveGenericPortStrokeStyle.md) \| null
+
+</td><td>
+
+_(Optional)_ 线型，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+strokeColor
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 线颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+fillColor
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 填充颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+fontColor
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 字体颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+fontFamily
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 字体名称，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+fontSize
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 字体大小，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+textAlign
+
+</td><td>
+
+[ESCH\_PrimitiveGenericPortTextAlign](../enums/ESCH_PrimitiveGenericPortTextAlign.md) \| null
+
+</td><td>
+
+_(Optional)_ 文本对齐方式，`null` 表示默认
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md) \| undefined&gt;
+
+网络端口图元对象  cli - 画布图元创建需前端已打开对应图页；Source API 暂未提供对应 add 接口
+
+## Remarks
+
+ADD since EDA v5
+
+### delete
+
+# SCH\_PrimitiveGenericPort.delete() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+删除网络端口
+
+## Signature
+
+```typescript
+function delete(primitiveIds: string | ISCH_PrimitiveGenericPort | Array<string> | Array<ISCH_PrimitiveGenericPort>): Promise<boolean>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string \| [ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md) \| Array&lt;string&gt; \| Array&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md)<!-- -->&gt;
+
+</td><td>
+
+网络端口的图元 ID 或网络端口图元对象
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;boolean&gt;
+
+删除操作是否成功
+
+## Remarks
+
+ADD since EDA v5
+
+### get
+
+# SCH\_PrimitiveGenericPort.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取网络端口
+
+## Signature
+
+```typescript
+function get(primitiveIds: string): Promise<ISCH_PrimitiveGenericPort | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+string
+
+</td><td>
+
+网络端口的图元 ID，可以为字符串或字符串数组，如若为数组，则返回的也是数组
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md) \| undefined&gt;
+
+网络端口图元对象，`undefined` 表示获取失败
+
+## Remarks
+
+ADD since EDA v5
+
+### get_1
+
+# SCH\_PrimitiveGenericPort.get() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取网络端口
+
+## Signature
+
+```typescript
+function get(primitiveIds: Array<string>): Promise<Array<ISCH_PrimitiveGenericPort>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveIds
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+网络端口的图元 ID，可以为字符串或字符串数组，如若为数组，则返回的也是数组
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md)<!-- -->&gt;&gt;
+
+网络端口图元对象，空数组表示获取失败
+
+## Remarks
+
+如若传入多个图元 ID，任意图元 ID 未匹配到不影响其它图元的返回，即可能返回少于传入的图元 ID 数量的图元对象 ADD since EDA v5
+
+### getall
+
+# SCH\_PrimitiveGenericPort.getAll() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取所有网络端口
+
+## Signature
+
+```typescript
+function getAll(): Promise<Array<ISCH_PrimitiveGenericPort>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md)<!-- -->&gt;&gt;
+
+网络端口图元对象数组
+
+## Remarks
+
+ADD since EDA v5
+
+### getallprimitiveid
+
+# SCH\_PrimitiveGenericPort.getAllPrimitiveId() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+获取所有网络端口的图元 ID
+
+## Signature
+
+```typescript
+function getAllPrimitiveId(): Promise<Array<string>>;
+```
+
+## Returns
+
+Promise&lt;Array&lt;string&gt;&gt;
+
+网络端口的图元 ID 数组
+
+## Remarks
+
+ADD since EDA v5
+
+### modify
+
+# SCH\_PrimitiveGenericPort.modify() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+修改网络端口
+
+## Signature
+
+```typescript
+function modify(
+	primitiveId: string | ISCH_PrimitiveGenericPort,
+	property: ISCH_PrimitiveGenericPortProps,
+): Promise<ISCH_PrimitiveGenericPort | undefined>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+primitiveId
+
+</td><td>
+
+string \| [ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md)
+
+</td><td>
+
+网络端口的图元 ID 或网络端口图元对象
+
+</td></tr>
+<tr><td>
+
+property
+
+</td><td>
+
+[ISCH\_PrimitiveGenericPortProps](../interfaces/ISCH_PrimitiveGenericPortProps.md)
+
+</td><td>
+
+修改参数
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;[ISCH\_PrimitiveGenericPort](./ISCH_PrimitiveGenericPort.md) \| undefined&gt;
+
+网络端口图元对象
+
+## Remarks
+
+ADD since EDA v5

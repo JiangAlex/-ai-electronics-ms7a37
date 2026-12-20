@@ -1,1 +1,128 @@
-IyBJU0NIXF9Tb3VyY2VQaW5Ob0Nvbm5lY3RPcHRpb25zIGludGVyZmFjZQoK6K6+572u5byV6ISaIE5vLUNvbm5lY3Qg5bGe5oCn6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfU291cmNlUGluTm9Db25uZWN0T3B0aW9ucyBleHRlbmRzIElTQ0hfU291cmNlSWRlbnRpdHkKYGBgCioqRXh0ZW5kczoqKiBbSVNDSFxfU291cmNlSWRlbnRpdHldKC4vSVNDSF9Tb3VyY2VJZGVudGl0eS5tZCkKCiMjIFJlbWFya3MKCk5vLUNvbm5lY3Qg5piv5byV6ISa6Ieq6Lqr55qE5bGe5oCn77yM5LiN5piv54us56uL5Zu+5YWDCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW25vQ29ubmVjdD9dKC4vSVNDSF9Tb3VyY2VQaW5Ob0Nvbm5lY3RPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuiuvue9riBOby1Db25uZWN0IOWxnuaAp++8m+e8uuecgeS4uiBgdHJ1ZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwaW5JZF0oLi9JU0NIX1NvdXJjZVBpbk5vQ29ubmVjdE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuW8leiEmiBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lTQ0hfU291cmNlUGluTm9Db25uZWN0T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Zmo5Lu25Zu+5YWDIElECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG5vY29ubmVjdAoKIyBJU0NIXF9Tb3VyY2VQaW5Ob0Nvbm5lY3RPcHRpb25zLm5vQ29ubmVjdCBwcm9wZXJ0eQoK5piv5ZCm6K6+572uIE5vLUNvbm5lY3Qg5bGe5oCn77yb57y655yB5Li6IGB0cnVlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5vQ29ubmVjdD86IGJvb2xlYW47CmBgYAoKIyMjIHBpbmlkCgojIElTQ0hcX1NvdXJjZVBpbk5vQ29ubmVjdE9wdGlvbnMucGluSWQgcHJvcGVydHkKCuW8leiEmiBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBpbklkOiBzdHJpbmc7CmBgYAoKIyMgUmVtYXJrcwoK5qC85byP5Li6IGA85Zmo5Lu25Zu+5YWDIElEPi085qih57uE5YaF5byV6ISaIElEPmA8IS0tIC0tPu+8jOebtOaOpeS9v+eUqCBbU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnQuZ2V0KCldKC4uL2NsYXNzZXMvU0NIX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudC5tZCkg6L+U5Zue55qEIGBwaW5zW10ucGluSWRgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVNDSFxfU291cmNlUGluTm9Db25uZWN0T3B0aW9ucy5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK5Zmo5Lu25Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCgojIyBSZW1hcmtzCgrlv4XpobvkuI4gYHBpbklkYCDnmoTlmajku7blm77lhYMgSUQg5YmN57yA5LiA6Ie0Cg==
+# ISCH\_SourcePinNoConnectOptions interface
+
+设置引脚 No-Connect 属性选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePinNoConnectOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Remarks
+
+No-Connect 是引脚自身的属性，不是独立图元
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[noConnect?](./ISCH_SourcePinNoConnectOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否设置 No-Connect 属性；缺省为 `true`
+
+</td></tr>
+<tr><td>
+
+[pinId](./ISCH_SourcePinNoConnectOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+引脚 ID
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourcePinNoConnectOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+器件图元 ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### noconnect
+
+# ISCH\_SourcePinNoConnectOptions.noConnect property
+
+是否设置 No-Connect 属性；缺省为 `true`
+
+## Signature
+
+```typescript
+noConnect?: boolean;
+```
+
+### pinid
+
+# ISCH\_SourcePinNoConnectOptions.pinId property
+
+引脚 ID
+
+## Signature
+
+```typescript
+pinId: string;
+```
+
+## Remarks
+
+格式为 `<器件图元 ID>-<模组内引脚 ID>`<!-- -->，直接使用 [SCH\_SourcePrimitiveComponent.get()](../classes/SCH_SourcePrimitiveComponent.md) 返回的 `pins[].pinId`
+
+### primitiveid
+
+# ISCH\_SourcePinNoConnectOptions.primitiveId property
+
+器件图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+## Remarks
+
+必须与 `pinId` 的器件图元 ID 前缀一致

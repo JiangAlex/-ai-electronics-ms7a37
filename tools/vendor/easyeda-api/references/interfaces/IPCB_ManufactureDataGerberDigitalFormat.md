@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFHZXJiZXJEaWdpdGFsRm9ybWF0IGludGVyZmFjZQoKR2VyYmVyIOaVsOWtl+agvOW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUENCX01hbnVmYWN0dXJlRGF0YUdlcmJlckRpZ2l0YWxGb3JtYXQKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RlY2ltYWxOdW1iZXJdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFHZXJiZXJEaWdpdGFsRm9ybWF0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrlsI/mlbDkvY3mlbAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpbnRlZ2VyTnVtYmVyXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhR2VyYmVyRGlnaXRhbEZvcm1hdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pW05pWw5L2N5pWwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRlY2ltYWxudW1iZXIKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhR2VyYmVyRGlnaXRhbEZvcm1hdC5kZWNpbWFsTnVtYmVyIHByb3BlcnR5CgrlsI/mlbDkvY3mlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZWNpbWFsTnVtYmVyOiBudW1iZXI7CmBgYAoKIyMjIGludGVnZXJudW1iZXIKCiMgSVBDQlxfTWFudWZhY3R1cmVEYXRhR2VyYmVyRGlnaXRhbEZvcm1hdC5pbnRlZ2VyTnVtYmVyIHByb3BlcnR5CgrmlbTmlbDkvY3mlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlZ2VyTnVtYmVyOiBudW1iZXI7CmBgYAo=
+# IPCB\_ManufactureDataGerberDigitalFormat interface
+
+Gerber 数字格式
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataGerberDigitalFormat
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[decimalNumber](./IPCB_ManufactureDataGerberDigitalFormat.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+小数位数
+
+</td></tr>
+<tr><td>
+
+[integerNumber](./IPCB_ManufactureDataGerberDigitalFormat.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+整数位数
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### decimalnumber
+
+# IPCB\_ManufactureDataGerberDigitalFormat.decimalNumber property
+
+小数位数
+
+## Signature
+
+```typescript
+decimalNumber: number;
+```
+
+### integernumber
+
+# IPCB\_ManufactureDataGerberDigitalFormat.integerNumber property
+
+整数位数
+
+## Signature
+
+```typescript
+integerNumber: number;
+```

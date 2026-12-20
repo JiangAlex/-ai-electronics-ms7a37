@@ -1,1 +1,109 @@
-IyBCb3JkZXJDb25maWcgaW50ZXJmYWNlCgrovrnmoYbphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgQm9yZGVyQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltoZWFkZXI/XSguL0JvcmRlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2hvcml6b250YWw/XSguL0JvcmRlckNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ZlcnRpY2FsP10oLi9Cb3JkZXJDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaGVhZGVyCgojIEJvcmRlckNvbmZpZy5oZWFkZXIgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWFkZXI/OiBib29sZWFuOwpgYGAKCiMjIyBob3Jpem9udGFsCgojIEJvcmRlckNvbmZpZy5ob3Jpem9udGFsIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaG9yaXpvbnRhbD86IGJvb2xlYW47CmBgYAoKIyMjIHZlcnRpY2FsCgojIEJvcmRlckNvbmZpZy52ZXJ0aWNhbCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnZlcnRpY2FsPzogYm9vbGVhbjsKYGBgCg==
+# BorderConfig interface
+
+边框配置
+
+## Signature
+
+```typescript
+interface BorderConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[header?](./BorderConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[horizontal?](./BorderConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+<tr><td>
+
+[vertical?](./BorderConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### header
+
+# BorderConfig.header property
+
+## Signature
+
+```typescript
+header?: boolean;
+```
+
+### horizontal
+
+# BorderConfig.horizontal property
+
+## Signature
+
+```typescript
+horizontal?: boolean;
+```
+
+### vertical
+
+# BorderConfig.vertical property
+
+## Signature
+
+```typescript
+vertical?: boolean;
+```

@@ -1,1 +1,42 @@
-ewogIm9rIjogdHJ1ZSwKICJuZXRsaXN0IjogewogICJVNC0xIjogIlZDQyIsCiAgIlU0LTIiOiAiR05EIiwKICAiVTQtMyI6ICJWQ0MiLAogICJVNC00IjogIiIsCiAgIlU0LTUiOiAiM1YzIiwKICAiQzExLTEiOiAiR05EIiwKICAiQzExLTIiOiAiVkNDIiwKICAiQzgtMSI6ICJHTkQiLAogICJDOC0yIjogIlZDQyIsCiAgIkMxMC0xIjogIkdORCIsCiAgIkMxMC0yIjogIjNWMyIsCiAgIkM5LTEiOiAiR05EIiwKICAiQzktMiI6ICIzVjMiCiB9LAogInBlcnNpc3QiOiAib2siLAogImNvbnNpc3RlbnQiOiAib2siLAogInBhcnRzIjogWwogICJDMTAiLAogICJDMTEiLAogICJDOCIsCiAgIkM5IiwKICAiVTQiCiBdLAogIm5ldHMiOiAzLAogIndpcmVzIjogMTQsCiAicG93ZXJfc3ltYm9scyI6IDIsCiAiZ3JvdW5kX3N5bWJvbHMiOiA1LAogImxhYmVscyI6IDAsCiAibGFiZWxfZmFsbGJhY2siOiBbXSwKICJwcm9ibGVtcyI6IFtdLAogInBpbnNfbm90X2luX3NwZWMiOiBbXSwKICJyZWdpb24iOiBbCiAgMjAsCiAgNDAsCiAgNjgwLAogIDMyMAogXSwKICJwbmciOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC90ZWFjaGVyX2RlbW8vd2lyZV90cmlhbC9hX25ldGxpc3RfdGVzdC5wbmciCn0=
+{
+ "ok": true,
+ "netlist": {
+  "U4-1": "VCC",
+  "U4-2": "GND",
+  "U4-3": "VCC",
+  "U4-4": "",
+  "U4-5": "3V3",
+  "C11-1": "GND",
+  "C11-2": "VCC",
+  "C8-1": "GND",
+  "C8-2": "VCC",
+  "C10-1": "GND",
+  "C10-2": "3V3",
+  "C9-1": "GND",
+  "C9-2": "3V3"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C10",
+  "C11",
+  "C8",
+  "C9",
+  "U4"
+ ],
+ "nets": 3,
+ "wires": 14,
+ "power_symbols": 2,
+ "ground_symbols": 5,
+ "labels": 0,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  20,
+  40,
+  680,
+  320
+ ],
+ "png": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/teacher_demo/wire_trial/a_netlist_test.png"
+}

@@ -1,1 +1,56 @@
-IyBFU1lTXF9JbXBvcnRQcm9qZWN0VmlhU29sZGVyTWFza0V4cGFuc2lvbiBlbnVtCgpJbXBvcnQgcHJvamVjdCB2aWEgc29sZGVyIG1hc2sgZXh0ZW5zaW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU1lTX0ltcG9ydFByb2plY3RWaWFTb2xkZXJNYXNrRXhwYW5zaW9uCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpBTExcX0NPVkVSXF9PSUwKCjwvdGQ+PHRkPgoKYCdjb3ZlcidgCgo8L3RkPjx0ZD4KCuWFqOmDqOebluayuQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKRk9MTE9XXF9PUklHSU5BTFxfU0VUVElORwoKPC90ZD48dGQ+CgpgJ2N1c3RvbSdgCgo8L3RkPjx0ZD4KCui3n+maj+a6kOiuvue9rgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZW1hcmtzCgpUaGlzIHByb3BlcnR5IGNhbiBvbmx5IGJlIHNwZWNpZmllZCB3aGVuIGBmaWxlVHlwZWAgaXMgYEFsdGl1bSBEZXNpZ25lcmAgb3IgYFByb3RlbGA8IS0tIC0tPjsgb3RoZXJ3aXNlIGl0IHdpbGwgYmUgaWdub3JlZA==
+# ESYS\_ImportProjectViaSolderMaskExpansion enum
+
+Import project via solder mask extension
+
+## Signature
+
+```typescript
+enum ESYS_ImportProjectViaSolderMaskExpansion
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ALL\_COVER\_OIL
+
+</td><td>
+
+`'cover'`
+
+</td><td>
+
+全部盖油
+
+</td></tr>
+<tr><td>
+
+FOLLOW\_ORIGINAL\_SETTING
+
+</td><td>
+
+`'custom'`
+
+</td><td>
+
+跟随源设置
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+This property can only be specified when `fileType` is `Altium Designer` or `Protel`<!-- -->; otherwise it will be ignored

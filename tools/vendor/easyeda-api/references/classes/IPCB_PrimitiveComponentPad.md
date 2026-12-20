@@ -1,1 +1,410 @@
-IyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRQYWQgY2xhc3MKCkRldmljZSBwYWQgcHJpbWl0aXZlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgSVBDQl9QcmltaXRpdmVDb21wb25lbnRQYWQgZXh0ZW5kcyBJUENCX1ByaW1pdGl2ZVBhZApgYGAKKipFeHRlbmRzOioqIFtJUENCXF9QcmltaXRpdmVQYWRdKC4vSVBDQl9QcmltaXRpdmVQYWQubWQpCgojIyBSZW1hcmtzCgpBIGRldmljZSBwYWQgcHJpbWl0aXZlIGlzIGEgc3BlY2lhbCBwcmltaXRpdmUuIEl0IHJlZmVycyB0byB0aGUgcGFkIGFzc29jaWF0ZWQgd2l0aCBhIGZvb3RwcmludCBvbiB0aGUgUENCIGNhbnZhcwoKWW91IGNhbiBvbmx5IG9idGFpbiBhIGRldmljZSBwYWQgcHJpbWl0aXZlIHRocm91Z2ggW3RoZSBnZXRBbGxQaW5zQnlQcmltaXRpdmVJZCBtZXRob2Qgb2YgdGhlIGRldmljZSBjbGFzc10oLi9QQ0JfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKSBvciBbdGhlIGdldEFsbFBhZHMgbWV0aG9kIG9mIHRoZSBkZXZpY2UgcHJpbWl0aXZlXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50Lm1kKQoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltwcmltaXRpdmVUeXBlXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50UGFkLm1kKQoKPC90ZD48dGQ+CgpgcHJvdGVjdGVkYAoKYHJlYWRvbmx5YAoKPC90ZD48dGQ+CgpbRVBDQlxfUHJpbWl0aXZlVHlwZS5DT01QT05FTlRcX1BBRF0oLi4vZW51bXMvRVBDQl9QcmltaXRpdmVUeXBlLm1kKQoKPC90ZD48dGQ+Cgrlm77lhYPnsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgTWV0aG9kcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWV0aG9kCgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2RvbmUoKV0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgoqKl8oQkVUQSlfKiogQXBwbHkgdGhlIGNoYW5nZXMgdG8gdGhlIHByaW1pdGl2ZXMgdG8gdGhlIGNhbnZhcwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldENvbm5lY3RlZFByaW1pdGl2ZXMob25seUNlbnRyZUNvbm5lY3Rpb24pXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50UGFkLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCioqXyhCRVRBKV8qKiBHZXQgY29ubmVjdGVkIHByaW1pdGl2ZXMKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRDb25uZWN0ZWRQcmltaXRpdmVzKG9ubHlDZW50cmVDb25uZWN0aW9uKV0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2V0U3RhdGVcX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCldKC4vSVBDQl9QcmltaXRpdmVDb21wb25lbnRQYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogcGFyZW50IGRldmljZSBwcmltaXRpdmUgSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzZXRTdGF0ZVxfUGFyZW50Q29tcG9uZW50UHJpbWl0aXZlSWQoKV0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpTZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBwYXJlbnQgZGV2aWNlIHByaW1pdGl2ZSBJRAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBwcmltaXRpdmV0eXBlCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5wcmltaXRpdmVUeXBlIHByb3BlcnR5Cgrlm77lhYPnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiByZWFkb25seSBwcmltaXRpdmVUeXBlOiBFUENCX1ByaW1pdGl2ZVR5cGUuQ09NUE9ORU5UX1BBRDsKYGBgCgoKLS0tCgojIyBNZXRob2QgRGV0YWlscwoKIyMjIGRvbmUKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50UGFkLmRvbmUoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkFwcGx5IHRoZSBjaGFuZ2VzIHRvIHRoZSBwcmltaXRpdmVzIHRvIHRoZSBjYW52YXMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBkb25lKCk6IFByb21pc2U8SVBDQl9QcmltaXRpdmVDb21wb25lbnRQYWQ+OwpgYGAKCiMjIFJldHVybnMKClByb21pc2UmbHQ7W0lQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudFBhZF0oLi9JUENCX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5tZCk8IS0tIC0tPiZndDsKCkRldmljZSBwYWQgcHJpbWl0aXZlIG9iamVjdAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDmlL7nva7kuIDkuKrmtYvor5Xlmajku7blubblj5bnrKzkuIDkuKrnhIrnm5jvvIjpmo/mnLrlnZDmoIfvvIzpgb/lhY3kuI7ljoblj7Lkv53nlZnlm77lhYPph43lkIjvvIkKY29uc3QgeCA9IDUwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA1MDAwMCk7CmNvbnN0IGRldmljZXMgPSBhd2FpdCBlZGEubGliX0RldmljZS5zZWFyY2goJ0MwNDAyJyk7CmNvbnN0IGNvbXAgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2aWNlc1swXSwgMSwgeCwgNTAwMCk7CmNvbnN0IHBpbiA9IChhd2FpdCBjb21wLmdldEFsbFBpbnMoKSlbMF07CgovLyAyLiDor7vlj5bkv67mlLnliY3nmoTkvY3nva4KY29uc3QgYmVmb3JlID0gcGluLmdldFN0YXRlX1goKTsKCi8vIDMuIOW8guatpeaooeW8j+S/ruaUueeEiuebmCBYIOWdkOagh+WQjuS4gOasoeaPkOS6pApjb25zdCBhc3luY1BpbiA9IHBpbi50b0FzeW5jKCk7CmFzeW5jUGluLnNldFN0YXRlX1goYmVmb3JlICsgMTAwKTsKYXdhaXQgYXN5bmNQaW4uZG9uZSgpOwoKLy8gNC4g6YeN5paw6I635Y+W5Zmo5Lu254SK55uY77yM6aqM6K+B5L+u5pS55bey5Zyo55S75biD55Sf5pWICmNvbnN0IHJlZnJlc2hlZCA9IChhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5nZXQoW2NvbXAuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKV0pKVswXTsKY29uc3QgYWZ0ZXIgPSAoYXdhaXQgcmVmcmVzaGVkLmdldEFsbFBpbnMoKSlbMF0uZ2V0U3RhdGVfWCgpOwoKY29uc29sZS5sb2coJ2JlZm9yZTonLCBiZWZvcmUsICfihpIgYWZ0ZXI6JywgYWZ0ZXIpOwpjb25zb2xlLmxvZygnbW92ZWQ6JywgYWZ0ZXIgPT09IGJlZm9yZSArIDEwMCk7CmBgYAoKIyMjIGdldGNvbm5lY3RlZHByaW1pdGl2ZXMKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50UGFkLmdldENvbm5lY3RlZFByaW1pdGl2ZXMoKSBtZXRob2QKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYSBiZXRhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCkdldCBjb25uZWN0ZWQgcHJpbWl0aXZlcwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldENvbm5lY3RlZFByaW1pdGl2ZXMoCglvbmx5Q2VudHJlQ29ubmVjdGlvbjogdHJ1ZSwKKTogUHJvbWlzZTxBcnJheTxJUENCX1ByaW1pdGl2ZUxpbmUgfCBJUENCX1ByaW1pdGl2ZUFyYyB8IElQQ0JfUHJpbWl0aXZlVmlhPj47CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9ubHlDZW50cmVDb25uZWN0aW9uCgo8L3RkPjx0ZD4KCnRydWUKCjwvdGQ+PHRkPgoKV2hldGhlciB0byBvbmx5IHVzZSBjZW50ZXIgY29ubmVjdGlvbi4gSWYgaXQgaXMgYHRydWVgPCEtLSAtLT4sIG9ubHkgY2VudGVyLWNvbm5lY3RlZCBwcmltaXRpdmVzIChsaW5lcywgYXJjIGxpbmVzLCB2aWFzKSBhcmUgb2J0YWluZWQ7IGlmIGl0IGlzIGBmYWxzZWA8IS0tIC0tPiwgYWxsIGNvbnRhY3RpbmcgcHJpbWl0aXZlcyBhcmUgb2J0YWluZWQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKUHJvbWlzZSZsdDtBcnJheSZsdDtbSVBDQlxfUHJpbWl0aXZlTGluZV0oLi9JUENCX1ByaW1pdGl2ZUxpbmUubWQpIFx8IFtJUENCXF9QcmltaXRpdmVBcmNdKC4vSVBDQl9QcmltaXRpdmVBcmMubWQpIFx8IFtJUENCXF9QcmltaXRpdmVWaWFdKC4vSVBDQl9QcmltaXRpdmVWaWEubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKIyMgUmVtYXJrcwoKVGhpcyBBUEkgY2FuIGdldCB0aGUgcHJpbWl0aXZlcyB0aGF0IGFyZSBpbiBkaXJlY3QgY29udGFjdCB3aXRoIHRoZSBwYWQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5pS+572u5rWL6K+V5Zmo5Lu277yM5Y+W56ys5LiA5Liq54SK55uY55qE5Lit5b+D5Z2Q5qCHCmNvbnN0IGRldmljZXMgPSBhd2FpdCBlZGEubGliX0RldmljZS5zZWFyY2goJ0MwNDAyJyk7CmNvbnN0IGNvbXAgPSBhd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUNvbXBvbmVudC5jcmVhdGUoZGV2aWNlc1swXSwgMSwgNTAwMCwgNTAwMCk7CmNvbnN0IGNvbXBJZCA9IGNvbXAuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKTsKY29uc3QgcGluID0gKGF3YWl0IGNvbXAuZ2V0QWxsUGlucygpKVswXTsKY29uc3QgcGFkWCA9IHBpbi5nZXRTdGF0ZV9YKCk7CmNvbnN0IHBhZFkgPSBwaW4uZ2V0U3RhdGVfWSgpOwoKLy8gMi4g5LuO54SK55uY5Lit5b+D5ouJ5LiA5q616LWw57q/77yI6LW354K55q2j5aW96JC95Zyo5Lit5b+DIOKGkiDlsZ7kuo7kuK3lv4Pov57mjqXvvIkKY29uc3QgbGluZSA9IGF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlTGluZS5jcmVhdGUoJycsIDEsIHBhZFgsIHBhZFksIHBhZFggKyA2MDAsIHBhZFksIDEwKTsKY29uc3QgbGluZUlkID0gbGluZS5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpOwoKLy8gMy4g5Y+q5p+l5Lit5b+D6L+e5o6l55qE5Zu+5YWDCmNvbnN0IGNlbnRyZUNvbm5lY3RlZCA9IGF3YWl0IHBpbi5nZXRDb25uZWN0ZWRQcmltaXRpdmVzKHRydWUpOwoKLy8gNC4g5p+l5omA5pyJ5o6l6Kem55qE5Zu+5YWDCmNvbnN0IGFsbENvbm5lY3RlZCA9IGF3YWl0IHBpbi5nZXRDb25uZWN0ZWRQcmltaXRpdmVzKGZhbHNlKTsKCi8vIDUuIOa4heeQhua1i+ivleWbvuWFgwphd2FpdCBlZGEucGNiX1ByaW1pdGl2ZUxpbmUuZGVsZXRlKFtsaW5lSWRdKTsKYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuZGVsZXRlKFtjb21wSWRdKTsKCmNvbnNvbGUubG9nKCdjZW50cmVDb25uZWN0ZWRDb3VudDonLCBjZW50cmVDb25uZWN0ZWQubGVuZ3RoKTsKY29uc29sZS5sb2coJ2NlbnRyZUNvbnRhaW5zTGluZTonLCBjZW50cmVDb25uZWN0ZWQuc29tZShwID0+IHAuZ2V0U3RhdGVfUHJpbWl0aXZlSWQoKSA9PT0gbGluZUlkKSk7CmNvbnNvbGUubG9nKCdhbGxDb25uZWN0ZWRDb3VudDonLCBhbGxDb25uZWN0ZWQubGVuZ3RoKTsKYGBgCgojIyMgZ2V0Y29ubmVjdGVkcHJpbWl0aXZlc18xCgojIElQQ0JcX1ByaW1pdGl2ZUNvbXBvbmVudFBhZC5nZXRDb25uZWN0ZWRQcmltaXRpdmVzKCkgbWV0aG9kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gZ2V0Q29ubmVjdGVkUHJpbWl0aXZlcygKCW9ubHlDZW50cmVDb25uZWN0aW9uOiBmYWxzZSwKKTogUHJvbWlzZTwKCUFycmF5PAoJCXwgSVBDQl9QcmltaXRpdmVMaW5lCgkJfCBJUENCX1ByaW1pdGl2ZUFyYwoJCXwgSVBDQl9QcmltaXRpdmVWaWEKCQl8IElQQ0JfUHJpbWl0aXZlUG9seWxpbmUKCQl8IElQQ0JfUHJpbWl0aXZlRmlsbAoJPgo+OwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgpvbmx5Q2VudHJlQ29ubmVjdGlvbgoKPC90ZD48dGQ+CgpmYWxzZQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKClByb21pc2UmbHQ7QXJyYXkmbHQ7W0lQQ0JcX1ByaW1pdGl2ZUxpbmVdKC4vSVBDQl9QcmltaXRpdmVMaW5lLm1kKSBcfCBbSVBDQlxfUHJpbWl0aXZlQXJjXSguL0lQQ0JfUHJpbWl0aXZlQXJjLm1kKSBcfCBbSVBDQlxfUHJpbWl0aXZlVmlhXSguL0lQQ0JfUHJpbWl0aXZlVmlhLm1kKSBcfCBbSVBDQlxfUHJpbWl0aXZlUG9seWxpbmVdKC4vSVBDQl9QcmltaXRpdmVQb2x5bGluZS5tZCkgXHwgW0lQQ0JcX1ByaW1pdGl2ZUZpbGxdKC4vSVBDQl9QcmltaXRpdmVGaWxsLm1kKTwhLS0gLS0+Jmd0OyZndDsKCiMjIyBnZXRzdGF0ZV9wYXJlbnRjb21wb25lbnRwcmltaXRpdmVpZAoKIyBJUENCXF9QcmltaXRpdmVDb21wb25lbnRQYWQuZ2V0U3RhdGVcX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCkgbWV0aG9kCgpHZXQgdGhlIHByb3BlcnR5IHN0YXRlOiBwYXJlbnQgZGV2aWNlIHByaW1pdGl2ZSBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldFN0YXRlX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCk6IHN0cmluZzsKYGBgCgojIyBSZXR1cm5zCgpzdHJpbmcKClBhcmVudCBkZXZpY2UgcHJpbWl0aXZlIElECgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaUvue9ruS4gOS4qua1i+ivleWZqOS7tgpjb25zdCBkZXZpY2VzID0gYXdhaXQgZWRhLmxpYl9EZXZpY2Uuc2VhcmNoKCdDMDQwMicpOwpjb25zdCBjb21wID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldmljZXNbMF0sIDEsIDUwMDAsIDUwMDApOwpjb25zdCBjb21wSWQgPSBjb21wLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CgovLyAyLiDojrflj5blmajku7bnmoTnhIrnm5jlm77lhYPlr7nosaHvvIzor7vlj5bmr4/kuKrnhIrnm5jnmoTniLblmajku7YgSUQKY29uc3QgcGlucyA9IGF3YWl0IGNvbXAuZ2V0QWxsUGlucygpOwpjb25zdCBwYXJlbnRJZHMgPSBwaW5zLm1hcChwaW4gPT4gcGluLmdldFN0YXRlX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCkpOwoKLy8gMy4g5riF55CG5rWL6K+V5Zmo5Lu2CmF3YWl0IGVkYS5wY2JfUHJpbWl0aXZlQ29tcG9uZW50LmRlbGV0ZShbY29tcElkXSk7Cgpjb25zb2xlLmxvZygncGluQ291bnQ6JywgcGlucy5sZW5ndGgpOwpjb25zb2xlLmxvZygnYWxsQmVsb25nVG9Db21wb25lbnQ6JywgcGFyZW50SWRzLmV2ZXJ5KGlkID0+IGlkID09PSBjb21wSWQpKTsKY29uc29sZS5sb2coJ2ZpcnN0UGluUGFyZW50SWQ6JywgcGFyZW50SWRzWzBdKTsKYGBgCgojIyMgc2V0c3RhdGVfcGFyZW50Y29tcG9uZW50cHJpbWl0aXZlaWQKCiMgSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50UGFkLnNldFN0YXRlXF9QYXJlbnRDb21wb25lbnRQcmltaXRpdmVJZCgpIG1ldGhvZAoKU2V0IHRoZSBwcm9wZXJ0eSBzdGF0ZTogcGFyZW50IGRldmljZSBwcmltaXRpdmUgSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBzZXRTdGF0ZV9QYXJlbnRDb21wb25lbnRQcmltaXRpdmVJZCgpOiBJUENCX1ByaW1pdGl2ZUNvbXBvbmVudFBhZDsKYGBgCgojIyBSZXR1cm5zCgpbSVBDQlxfUHJpbWl0aXZlQ29tcG9uZW50UGFkXSguL0lQQ0JfUHJpbWl0aXZlQ29tcG9uZW50UGFkLm1kKQoKRGV2aWNlIHBhZCBwcmltaXRpdmUgb2JqZWN0CgojIyBSZW1hcmtzCgpUaGUgcHJvcGVydGllcyBvZiB0aGlzIGRldmljZSBwYWQgcHJpbWl0aXZlIGRvIG5vdCBzdXBwb3J0IG1vZGlmaWNhdGlvbi4gQ2FsbGluZyB0aGlzIEFQSSB3aWxsIGhhdmUgbm8gZWZmZWN0CgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOaUvue9ruS4gOS4qua1i+ivleWZqOS7tuW5tuiOt+WPlueEiuebmOWbvuWFg+WvueixoQpjb25zdCBkZXZpY2VzID0gYXdhaXQgZWRhLmxpYl9EZXZpY2Uuc2VhcmNoKCdDMDQwMicpOwpjb25zdCBjb21wID0gYXdhaXQgZWRhLnBjYl9QcmltaXRpdmVDb21wb25lbnQuY3JlYXRlKGRldmljZXNbMF0sIDEsIDUwMDAsIDUwMDApOwpjb25zdCBjb21wSWQgPSBjb21wLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7CmNvbnN0IHBpbiA9IChhd2FpdCBjb21wLmdldEFsbFBpbnMoKSlbMF07CgovLyAyLiDosIPnlKjliY3or7vlj5bniLblmajku7YgSUQKY29uc3QgYmVmb3JlID0gcGluLmdldFN0YXRlX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCk7CgovLyAzLiDosIPnlKjkv67mlLnmjqXlj6PvvIjml6Dlj4LmlbDvvIzlrp7pmYXkuI3kuqfnlJ/ku7vkvZXmlYjmnpzvvIkKcGluLnNldFN0YXRlX1BhcmVudENvbXBvbmVudFByaW1pdGl2ZUlkKCk7CgovLyA0LiDosIPnlKjlkI7lho3or7vkuIDmrKHvvIznoa7orqTlvZLlsZ7lhbPns7vmnKrlj5gKY29uc3QgYWZ0ZXIgPSBwaW4uZ2V0U3RhdGVfUGFyZW50Q29tcG9uZW50UHJpbWl0aXZlSWQoKTsKCmNvbnNvbGUubG9nKCdwYXJlbnRVbmNoYW5nZWQ6JywgYmVmb3JlID09PSBhZnRlcik7CmNvbnNvbGUubG9nKCdzdGlsbEJlbG9uZ1RvQ29tcG9uZW50OicsIGFmdGVyID09PSBjb21wSWQpOwpgYGAK
+# IPCB\_PrimitiveComponentPad class
+
+Device pad primitive
+
+## Signature
+
+```typescript
+class IPCB_PrimitiveComponentPad extends IPCB_PrimitivePad
+```
+**Extends:** [IPCB\_PrimitivePad](./IPCB_PrimitivePad.md)
+
+## Remarks
+
+A device pad primitive is a special primitive. It refers to the pad associated with a footprint on the PCB canvas
+
+You can only obtain a device pad primitive through [the getAllPinsByPrimitiveId method of the device class](./PCB_PrimitiveComponent.md) or [the getAllPads method of the device primitive](./IPCB_PrimitiveComponent.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[primitiveType](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+`protected`
+
+`readonly`
+
+</td><td>
+
+[EPCB\_PrimitiveType.COMPONENT\_PAD](../enums/EPCB_PrimitiveType.md)
+
+</td><td>
+
+图元类型
+
+</td></tr>
+</tbody></table>
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[done()](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Apply the changes to the primitives to the canvas
+
+</td></tr>
+<tr><td>
+
+[getConnectedPrimitives(onlyCentreConnection)](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+</td><td>
+
+**_(BETA)_** Get connected primitives
+
+</td></tr>
+<tr><td>
+
+[getConnectedPrimitives(onlyCentreConnection)](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getState\_ParentComponentPrimitiveId()](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+</td><td>
+
+Get the property state: parent device primitive ID
+
+</td></tr>
+<tr><td>
+
+[setState\_ParentComponentPrimitiveId()](./IPCB_PrimitiveComponentPad.md)
+
+</td><td>
+
+</td><td>
+
+Set the property state: parent device primitive ID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### primitivetype
+
+# IPCB\_PrimitiveComponentPad.primitiveType property
+
+图元类型
+
+## Signature
+
+```typescript
+function readonly primitiveType: EPCB_PrimitiveType.COMPONENT_PAD;
+```
+
+
+---
+
+## Method Details
+
+### done
+
+# IPCB\_PrimitiveComponentPad.done() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Apply the changes to the primitives to the canvas
+
+## Signature
+
+```typescript
+function done(): Promise<IPCB_PrimitiveComponentPad>;
+```
+
+## Returns
+
+Promise&lt;[IPCB\_PrimitiveComponentPad](./IPCB_PrimitiveComponentPad.md)<!-- -->&gt;
+
+Device pad primitive object
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件并取第一个焊盘（随机坐标，避免与历史保留图元重合）
+const x = 5000 + Math.floor(Math.random() * 50000);
+const devices = await eda.lib_Device.search('C0402');
+const comp = await eda.pcb_PrimitiveComponent.create(devices[0], 1, x, 5000);
+const pin = (await comp.getAllPins())[0];
+
+// 2. 读取修改前的位置
+const before = pin.getState_X();
+
+// 3. 异步模式修改焊盘 X 坐标后一次提交
+const asyncPin = pin.toAsync();
+asyncPin.setState_X(before + 100);
+await asyncPin.done();
+
+// 4. 重新获取器件焊盘，验证修改已在画布生效
+const refreshed = (await eda.pcb_PrimitiveComponent.get([comp.getState_PrimitiveId()]))[0];
+const after = (await refreshed.getAllPins())[0].getState_X();
+
+console.log('before:', before, '→ after:', after);
+console.log('moved:', after === before + 100);
+```
+
+### getconnectedprimitives
+
+# IPCB\_PrimitiveComponentPad.getConnectedPrimitives() method
+
+> This API is provided as a beta preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+Get connected primitives
+
+## Signature
+
+```typescript
+function getConnectedPrimitives(
+	onlyCentreConnection: true,
+): Promise<Array<IPCB_PrimitiveLine | IPCB_PrimitiveArc | IPCB_PrimitiveVia>>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+onlyCentreConnection
+
+</td><td>
+
+true
+
+</td><td>
+
+Whether to only use center connection. If it is `true`<!-- -->, only center-connected primitives (lines, arc lines, vias) are obtained; if it is `false`<!-- -->, all contacting primitives are obtained
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveLine](./IPCB_PrimitiveLine.md) \| [IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| [IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md)<!-- -->&gt;&gt;
+
+## Remarks
+
+This API can get the primitives that are in direct contact with the pad
+
+## Example
+
+```javascript
+// 1. 放置测试器件，取第一个焊盘的中心坐标
+const devices = await eda.lib_Device.search('C0402');
+const comp = await eda.pcb_PrimitiveComponent.create(devices[0], 1, 5000, 5000);
+const compId = comp.getState_PrimitiveId();
+const pin = (await comp.getAllPins())[0];
+const padX = pin.getState_X();
+const padY = pin.getState_Y();
+
+// 2. 从焊盘中心拉一段走线（起点正好落在中心 → 属于中心连接）
+const line = await eda.pcb_PrimitiveLine.create('', 1, padX, padY, padX + 600, padY, 10);
+const lineId = line.getState_PrimitiveId();
+
+// 3. 只查中心连接的图元
+const centreConnected = await pin.getConnectedPrimitives(true);
+
+// 4. 查所有接触的图元
+const allConnected = await pin.getConnectedPrimitives(false);
+
+// 5. 清理测试图元
+await eda.pcb_PrimitiveLine.delete([lineId]);
+await eda.pcb_PrimitiveComponent.delete([compId]);
+
+console.log('centreConnectedCount:', centreConnected.length);
+console.log('centreContainsLine:', centreConnected.some(p => p.getState_PrimitiveId() === lineId));
+console.log('allConnectedCount:', allConnected.length);
+```
+
+### getconnectedprimitives_1
+
+# IPCB\_PrimitiveComponentPad.getConnectedPrimitives() method
+
+## Signature
+
+```typescript
+function getConnectedPrimitives(
+	onlyCentreConnection: false,
+): Promise<
+	Array<
+		| IPCB_PrimitiveLine
+		| IPCB_PrimitiveArc
+		| IPCB_PrimitiveVia
+		| IPCB_PrimitivePolyline
+		| IPCB_PrimitiveFill
+	>
+>;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+onlyCentreConnection
+
+</td><td>
+
+false
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+Promise&lt;Array&lt;[IPCB\_PrimitiveLine](./IPCB_PrimitiveLine.md) \| [IPCB\_PrimitiveArc](./IPCB_PrimitiveArc.md) \| [IPCB\_PrimitiveVia](./IPCB_PrimitiveVia.md) \| [IPCB\_PrimitivePolyline](./IPCB_PrimitivePolyline.md) \| [IPCB\_PrimitiveFill](./IPCB_PrimitiveFill.md)<!-- -->&gt;&gt;
+
+### getstate_parentcomponentprimitiveid
+
+# IPCB\_PrimitiveComponentPad.getState\_ParentComponentPrimitiveId() method
+
+Get the property state: parent device primitive ID
+
+## Signature
+
+```typescript
+function getState_ParentComponentPrimitiveId(): string;
+```
+
+## Returns
+
+string
+
+Parent device primitive ID
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件
+const devices = await eda.lib_Device.search('C0402');
+const comp = await eda.pcb_PrimitiveComponent.create(devices[0], 1, 5000, 5000);
+const compId = comp.getState_PrimitiveId();
+
+// 2. 获取器件的焊盘图元对象，读取每个焊盘的父器件 ID
+const pins = await comp.getAllPins();
+const parentIds = pins.map(pin => pin.getState_ParentComponentPrimitiveId());
+
+// 3. 清理测试器件
+await eda.pcb_PrimitiveComponent.delete([compId]);
+
+console.log('pinCount:', pins.length);
+console.log('allBelongToComponent:', parentIds.every(id => id === compId));
+console.log('firstPinParentId:', parentIds[0]);
+```
+
+### setstate_parentcomponentprimitiveid
+
+# IPCB\_PrimitiveComponentPad.setState\_ParentComponentPrimitiveId() method
+
+Set the property state: parent device primitive ID
+
+## Signature
+
+```typescript
+function setState_ParentComponentPrimitiveId(): IPCB_PrimitiveComponentPad;
+```
+
+## Returns
+
+[IPCB\_PrimitiveComponentPad](./IPCB_PrimitiveComponentPad.md)
+
+Device pad primitive object
+
+## Remarks
+
+The properties of this device pad primitive do not support modification. Calling this API will have no effect
+
+## Example
+
+```javascript
+// 1. 放置一个测试器件并获取焊盘图元对象
+const devices = await eda.lib_Device.search('C0402');
+const comp = await eda.pcb_PrimitiveComponent.create(devices[0], 1, 5000, 5000);
+const compId = comp.getState_PrimitiveId();
+const pin = (await comp.getAllPins())[0];
+
+// 2. 调用前读取父器件 ID
+const before = pin.getState_ParentComponentPrimitiveId();
+
+// 3. 调用修改接口（无参数，实际不产生任何效果）
+pin.setState_ParentComponentPrimitiveId();
+
+// 4. 调用后再读一次，确认归属关系未变
+const after = pin.getState_ParentComponentPrimitiveId();
+
+console.log('parentUnchanged:', before === after);
+console.log('stillBelongToComponent:', after === compId);
+```

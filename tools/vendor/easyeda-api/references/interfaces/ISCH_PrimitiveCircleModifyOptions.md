@@ -1,1 +1,250 @@
-IyBJU0NIXF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5ZyG5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2VudGVyWD9dKC4vSVNDSF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZyG5b+DIFgg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2VudGVyWT9dKC4vSVNDSF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZyG5b+DIFkg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY29sb3I/XSguL0lTQ0hfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGxDb2xvcj9dKC4vSVNDSF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXpopzoibLvvIxgbm9uZWAg6KGo56S65peg5aGr5YWF77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGxTdHlsZT9dKC4vSVNDSF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFU0NIXF9QcmltaXRpdmVGaWxsU3R5bGVdKC4uL2VudW1zL0VTQ0hfUHJpbWl0aXZlRmlsbFN0eWxlLm1kKSBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDloavlhYXmoLflvI/vvIxgbnVsbGAg6KGo56S66buY6K6kCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbGluZVR5cGU/XSguL0lTQ0hfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfUHJpbWl0aXZlTGluZVR5cGVdKC4uL2VudW1zL0VTQ0hfUHJpbWl0aXZlTGluZVR5cGUubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+Wei++8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lV2lkdGg/XSguL0lTQ0hfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57q/5a6977yM6IyD5Zu0IGAxLTEwYDwhLS0gLS0+77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JhZGl1cz9dKC4vSVNDSF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y2K5b6E77yI55S75biD5Y2V5L2NIDEwbWls77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNlbnRlcngKCiMgSVNDSFxfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5jZW50ZXJYIHByb3BlcnR5CgrlnIblv4MgWCDlnZDmoIfvvIjnlLvluIPljZXkvY0gMTBtaWzvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjZW50ZXJYPzogbnVtYmVyOwpgYGAKCiMjIyBjZW50ZXJ5CgojIElTQ0hcX1ByaW1pdGl2ZUNpcmNsZU1vZGlmeU9wdGlvbnMuY2VudGVyWSBwcm9wZXJ0eQoK5ZyG5b+DIFkg5Z2Q5qCH77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2VudGVyWT86IG51bWJlcjsKYGBgCgojIyMgY29sb3IKCiMgSVNDSFxfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5jb2xvciBwcm9wZXJ0eQoK6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbG9yPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgZmlsbGNvbG9yCgojIElTQ0hcX1ByaW1pdGl2ZUNpcmNsZU1vZGlmeU9wdGlvbnMuZmlsbENvbG9yIHByb3BlcnR5CgrloavlhYXpopzoibLvvIxgbm9uZWAg6KGo56S65peg5aGr5YWF77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGxDb2xvcj86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIGZpbGxzdHlsZQoKIyBJU0NIXF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLmZpbGxTdHlsZSBwcm9wZXJ0eQoK5aGr5YWF5qC35byP77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZpbGxTdHlsZT86IEVTQ0hfUHJpbWl0aXZlRmlsbFN0eWxlIHwgbnVsbDsKYGBgCgojIyMgbGluZXR5cGUKCiMgSVNDSFxfUHJpbWl0aXZlQ2lyY2xlTW9kaWZ5T3B0aW9ucy5saW5lVHlwZSBwcm9wZXJ0eQoK57q/5Z6L77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmVUeXBlPzogRVNDSF9QcmltaXRpdmVMaW5lVHlwZSB8IG51bGw7CmBgYAoKIyMjIGxpbmV3aWR0aAoKIyBJU0NIXF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLmxpbmVXaWR0aCBwcm9wZXJ0eQoK57q/5a6977yM6IyD5Zu0IGAxLTEwYDwhLS0gLS0+77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmVXaWR0aD86IG51bWJlciB8IG51bGw7CmBgYAoKIyMjIHJhZGl1cwoKIyBJU0NIXF9QcmltaXRpdmVDaXJjbGVNb2RpZnlPcHRpb25zLnJhZGl1cyBwcm9wZXJ0eQoK5Y2K5b6E77yI55S75biD5Y2V5L2NIDEwbWls77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmFkaXVzPzogbnVtYmVyOwpgYGAK
+# ISCH\_PrimitiveCircleModifyOptions interface
+
+圆图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveCircleModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[centerX?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆心 X 坐标（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[centerY?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆心 Y 坐标（画布单位 10mil）
+
+</td></tr>
+<tr><td>
+
+[color?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 填充颜色，`none` 表示无填充，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[fillStyle?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveFillStyle](../enums/ESCH_PrimitiveFillStyle.md) \| null
+
+</td><td>
+
+_(Optional)_ 填充样式，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineType?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveLineType](../enums/ESCH_PrimitiveLineType.md) \| null
+
+</td><td>
+
+_(Optional)_ 线型，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[radius?](./ISCH_PrimitiveCircleModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 半径（画布单位 10mil）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### centerx
+
+# ISCH\_PrimitiveCircleModifyOptions.centerX property
+
+圆心 X 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+centerX?: number;
+```
+
+### centery
+
+# ISCH\_PrimitiveCircleModifyOptions.centerY property
+
+圆心 Y 坐标（画布单位 10mil）
+
+## Signature
+
+```typescript
+centerY?: number;
+```
+
+### color
+
+# ISCH\_PrimitiveCircleModifyOptions.color property
+
+颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+color?: string | null;
+```
+
+### fillcolor
+
+# ISCH\_PrimitiveCircleModifyOptions.fillColor property
+
+填充颜色，`none` 表示无填充，`null` 表示默认
+
+## Signature
+
+```typescript
+fillColor?: string | null;
+```
+
+### fillstyle
+
+# ISCH\_PrimitiveCircleModifyOptions.fillStyle property
+
+填充样式，`null` 表示默认
+
+## Signature
+
+```typescript
+fillStyle?: ESCH_PrimitiveFillStyle | null;
+```
+
+### linetype
+
+# ISCH\_PrimitiveCircleModifyOptions.lineType property
+
+线型，`null` 表示默认
+
+## Signature
+
+```typescript
+lineType?: ESCH_PrimitiveLineType | null;
+```
+
+### linewidth
+
+# ISCH\_PrimitiveCircleModifyOptions.lineWidth property
+
+线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+## Signature
+
+```typescript
+lineWidth?: number | null;
+```
+
+### radius
+
+# ISCH\_PrimitiveCircleModifyOptions.radius property
+
+半径（画布单位 10mil）
+
+## Signature
+
+```typescript
+radius?: number;
+```

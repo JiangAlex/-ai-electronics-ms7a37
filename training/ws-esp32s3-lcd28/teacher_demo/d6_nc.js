@@ -1,1 +1,21 @@
-Ly8gTWFyayBOQyBwaW5zIHdpdGggdGhlIHBpbidzIG93biBOby1Db25uZWN0IHByb3BlcnR5IChzY2hfU291cmNlUGluLnNldE5vQ29ubmVjdCwgRURBID49IDQuMS4xMTYpLgpjb25zdCB7IG5jIH0gPSBfX0NMSV9fLmFyZ3M7ICAgICAgICAgICAgICAgIC8vIFsiVTQtNCIsIC4uLl0KY29uc3QgcHJvaiA9IGF3YWl0IGVkYS5kbXRfUHJvamVjdC5nZXRDdXJyZW50UHJvamVjdEluZm8oKTsKY29uc3Qgc2NoID0gKGF3YWl0IGVkYS5kbXRfU2NoZW1hdGljLmdldEFsbFNjaGVtYXRpY3NJbmZvKCkpWzBdOwpjb25zdCBwYWdlTmFtZSA9IHNjaC5wYWdlWzBdLm5hbWU7CmNvbnN0IGNvbXBzID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsKCk7CmNvbnN0IGJ5UmVmID0ge307CmZvciAoY29uc3QgYyBvZiBjb21wcykgeyBjb25zdCBkID0gYy5nZXRTdGF0ZV9EZXNpZ25hdG9yICYmIGMuZ2V0U3RhdGVfRGVzaWduYXRvcigpOyBpZiAoZCkgYnlSZWZbZF0gPSBjLmdldFN0YXRlX1ByaW1pdGl2ZUlkKCk7IH0KY29uc3Qgb3V0ID0gW107CmZvciAoY29uc3QgayBvZiBuYykgewogIGNvbnN0IFtyZWYsIG51bV0gPSBrLnNwbGl0KCItIik7CiAgY29uc3QgcGlkID0gYnlSZWZbcmVmXTsgaWYgKCFwaWQpIHRocm93IG5ldyBFcnJvcihgbm8gcGFydCAke3JlZn1gKTsKICBjb25zdCBwaW5zID0gYXdhaXQgZWRhLnNjaF9QcmltaXRpdmVDb21wb25lbnQuZ2V0QWxsUGluc0J5UHJpbWl0aXZlSWQocGlkKTsKICBjb25zdCBwaW4gPSBwaW5zLmZpbmQocCA9PiBwLmdldFN0YXRlX1Bpbk51bWJlcigpID09PSBudW0pOyBpZiAoIXBpbikgdGhyb3cgbmV3IEVycm9yKGBubyBwaW4gJHtrfWApOwogIGNvbnN0IHIgPSBhd2FpdCBlZGEuc2NoX1NvdXJjZVBpbi5zZXROb0Nvbm5lY3QoeyBwcm9qZWN0SWQ6IHByb2oudXVpZCwgc2NoZW1hdGljTmFtZTogc2NoLm5hbWUsIHBhZ2VOYW1lLAogICAgcHJpbWl0aXZlSWQ6IHBpZCwgcGluSWQ6IHBpbi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLCBub0Nvbm5lY3Q6IHRydWUgfSk7CiAgaWYgKCFyIHx8IHIub2sgPT09IGZhbHNlKSB0aHJvdyBuZXcgRXJyb3IoYCR7a306ICR7SlNPTi5zdHJpbmdpZnkociAmJiByLmVycm9yKX1gKTsKICBvdXQucHVzaCh7IHBpbjogaywgcGluSWQ6IHBpbi5nZXRTdGF0ZV9QcmltaXRpdmVJZCgpLCByZXN1bHQ6IHIudmFsdWUgfSk7Cn0KYXdhaXQgbmV3IFByb21pc2UocmVzID0+IHNldFRpbWVvdXQocmVzLCAxNTAwKSk7ICAgLy8gbmV0bGlzdCAvIEVSQyByZWZyZXNoIGFzeW5jaHJvbm91c2x5CnJldHVybiBvdXQ7Cg==
+// Mark NC pins with the pin's own No-Connect property (sch_SourcePin.setNoConnect, EDA >= 4.1.116).
+const { nc } = __CLI__.args;                // ["U4-4", ...]
+const proj = await eda.dmt_Project.getCurrentProjectInfo();
+const sch = (await eda.dmt_Schematic.getAllSchematicsInfo())[0];
+const pageName = sch.page[0].name;
+const comps = await eda.sch_PrimitiveComponent.getAll();
+const byRef = {};
+for (const c of comps) { const d = c.getState_Designator && c.getState_Designator(); if (d) byRef[d] = c.getState_PrimitiveId(); }
+const out = [];
+for (const k of nc) {
+  const [ref, num] = k.split("-");
+  const pid = byRef[ref]; if (!pid) throw new Error(`no part ${ref}`);
+  const pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(pid);
+  const pin = pins.find(p => p.getState_PinNumber() === num); if (!pin) throw new Error(`no pin ${k}`);
+  const r = await eda.sch_SourcePin.setNoConnect({ projectId: proj.uuid, schematicName: sch.name, pageName,
+    primitiveId: pid, pinId: pin.getState_PrimitiveId(), noConnect: true });
+  if (!r || r.ok === false) throw new Error(`${k}: ${JSON.stringify(r && r.error)}`);
+  out.push({ pin: k, pinId: pin.getState_PrimitiveId(), result: r.value });
+}
+await new Promise(res => setTimeout(res, 1500));   // netlist / ERC refresh asynchronously
+return out;

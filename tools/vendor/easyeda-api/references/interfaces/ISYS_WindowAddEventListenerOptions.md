@@ -1,1 +1,146 @@
-IyBJU1lTXF9XaW5kb3dBZGRFdmVudExpc3RlbmVyT3B0aW9ucyBpbnRlcmZhY2UKCueql+WPo+S6i+S7tuebkeWQrOWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1lTX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zCmBgYAoKIyMgUmVtYXJrcwoK5pys5Y+C5pWw5bCG55u05o6l5Lyg6YCS57uZIERPTSDnmoQgYGFkZEV2ZW50TGlzdGVuZXJgPCEtLSAtLT7vvIzor63kuYnkuI4gW2FkZEV2ZW50TGlzdGVuZXIg55qEIG9wdGlvbnMg5Y+C5pWwXShodHRwczovL2RldmVsb3Blci5tb3ppbGxhLm9yZy9kb2NzL1dlYi9BUEkvRXZlbnRUYXJnZXQvYWRkRXZlbnRMaXN0ZW5lciNvcHRpb25zKSDkuIDoh7QKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2FwdHVyZT9dKC4vSVNZU19XaW5kb3dBZGRFdmVudExpc3RlbmVyT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblnKjmjZXojrfpmLbmrrXop6blj5Hnm5HlkKwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbmNlP10oLi9JU1lTX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuS7heinpuWPkeS4gOasoe+8jOinpuWPkeWQjuiHquWKqOenu+mZpOebkeWQrAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Bhc3NpdmU/XSguL0lTWVNfV2luZG93QWRkRXZlbnRMaXN0ZW5lck9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5Li66KKr5Yqo55uR5ZCs77yI55uR5ZCs5Zue6LCD5YaF5LiN6LCD55SoIGBwcmV2ZW50RGVmYXVsdCgpYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2lnbmFsP10oLi9JU1lTX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFib3J0U2lnbmFsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnlKjkuo7kuK3mraLnm5HlkKznmoQgYEFib3J0U2lnbmFsYAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBjYXB0dXJlCgojIElTWVNcX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLmNhcHR1cmUgcHJvcGVydHkKCuaYr+WQpuWcqOaNleiOt+mYtuauteinpuWPkeebkeWQrAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNhcHR1cmU/OiBib29sZWFuOwpgYGAKCiMjIyBvbmNlCgojIElTWVNcX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLm9uY2UgcHJvcGVydHkKCuaYr+WQpuS7heinpuWPkeS4gOasoe+8jOinpuWPkeWQjuiHquWKqOenu+mZpOebkeWQrAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9uY2U/OiBib29sZWFuOwpgYGAKCiMjIyBwYXNzaXZlCgojIElTWVNcX1dpbmRvd0FkZEV2ZW50TGlzdGVuZXJPcHRpb25zLnBhc3NpdmUgcHJvcGVydHkKCuaYr+WQpuS4uuiiq+WKqOebkeWQrO+8iOebkeWQrOWbnuiwg+WGheS4jeiwg+eUqCBgcHJldmVudERlZmF1bHQoKWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhc3NpdmU/OiBib29sZWFuOwpgYGAKCiMjIyBzaWduYWwKCiMgSVNZU1xfV2luZG93QWRkRXZlbnRMaXN0ZW5lck9wdGlvbnMuc2lnbmFsIHByb3BlcnR5CgrnlKjkuo7kuK3mraLnm5HlkKznmoQgYEFib3J0U2lnbmFsYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNpZ25hbD86IEFib3J0U2lnbmFsOwpgYGAK
+# ISYS\_WindowAddEventListenerOptions interface
+
+窗口事件监听参数
+
+## Signature
+
+```typescript
+interface ISYS_WindowAddEventListenerOptions
+```
+
+## Remarks
+
+本参数将直接传递给 DOM 的 `addEventListener`<!-- -->，语义与 [addEventListener 的 options 参数](https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener#options) 一致
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[capture?](./ISYS_WindowAddEventListenerOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否在捕获阶段触发监听
+
+</td></tr>
+<tr><td>
+
+[once?](./ISYS_WindowAddEventListenerOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否仅触发一次，触发后自动移除监听
+
+</td></tr>
+<tr><td>
+
+[passive?](./ISYS_WindowAddEventListenerOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否为被动监听（监听回调内不调用 `preventDefault()`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[signal?](./ISYS_WindowAddEventListenerOptions.md)
+
+</td><td>
+
+</td><td>
+
+AbortSignal
+
+</td><td>
+
+_(Optional)_ 用于中止监听的 `AbortSignal`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### capture
+
+# ISYS\_WindowAddEventListenerOptions.capture property
+
+是否在捕获阶段触发监听
+
+## Signature
+
+```typescript
+capture?: boolean;
+```
+
+### once
+
+# ISYS\_WindowAddEventListenerOptions.once property
+
+是否仅触发一次，触发后自动移除监听
+
+## Signature
+
+```typescript
+once?: boolean;
+```
+
+### passive
+
+# ISYS\_WindowAddEventListenerOptions.passive property
+
+是否为被动监听（监听回调内不调用 `preventDefault()`<!-- -->）
+
+## Signature
+
+```typescript
+passive?: boolean;
+```
+
+### signal
+
+# ISYS\_WindowAddEventListenerOptions.signal property
+
+用于中止监听的 `AbortSignal`
+
+## Signature
+
+```typescript
+signal?: AbortSignal;
+```

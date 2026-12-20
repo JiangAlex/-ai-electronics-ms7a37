@@ -1,1 +1,634 @@
-IyBTWVNcX0Vudmlyb25tZW50IGNsYXNzCgpTeXN0ZW0gLyBydW50aW1lIGVudmlyb25tZW50IGNsYXNzCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU1lTX0Vudmlyb25tZW50CmBgYAoKIyMgUmVtYXJrcwoKR2V0IHRoZSBydW50aW1lIGVudmlyb25tZW50IHBhcmFtZXRlcnMgb2YgRWFzeUVEQSBQcm8KCiMjIE1ldGhvZHMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1ldGhvZAoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltnZXRFZGl0b3JDb21wbGllZERhdGUoKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKR2V0IHRoZSBlZGl0b3IgY29tcGlsZWQgZGF0ZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldEVkaXRvckN1cnJlbnRWZXJzaW9uKG9ubHlTZW1hbnRpYyldKC4vU1lTX0Vudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkdldCB0aGUgY3VycmVudCB2ZXJzaW9uIG9mIHRoZSBlZGl0b3IKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltnZXRVc2VySW5mbygpXSguL1NZU19FbnZpcm9ubWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpHZXQgdXNlciBpbmZvcm1hdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzQ2xpZW50KCldKC4vU1lTX0Vudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCldoZXRoZXIgaXQgaXMgaW4gdGhlIGNsaWVudCBlbnZpcm9ubWVudAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzRWFzeUVEQVByb0VkaXRpb24oKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKV2hldGhlciBpdCBpcyB0aGUgRWFzeUVEQSBQcm8gZWRpdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzRWRpdG9yQ3VycmVudFZlcnNpb25HcmVhdGVyVGhhbk9yRXF1YWwodmVyc2lvbildKC4vU1lTX0Vudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIpOaWreS8oOWFpeeJiOacrOaYr+WQpumrmOS6juaIluetieS6jue8lui+keWZqOW9k+WJjeeJiOacrAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzRWRpdG9yQ3VycmVudFZlcnNpb25MZXNzVGhhbk9yRXF1YWwodmVyc2lvbildKC4vU1lTX0Vudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCuWIpOaWreS8oOWFpeeJiOacrOaYr+WQpuS9juS6juaIluetieS6jue8lui+keWZqOW9k+WJjeeJiOacrAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzSGFsZk9mZmxpbmVNb2RlKCldKC4vU1lTX0Vudmlyb25tZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCldoZXRoZXIgaXQgaXMgaGFsZi1vZmZsaW5lIG1vZGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc0pMQ0VEQVByb0VkaXRpb24oKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKV2hldGhlciBpdCBpcyB0aGUgRWFzeUVEQSBQcm8gZWRpdGlvbgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzT2ZmbGluZU1vZGUoKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKV2hldGhlciBpdCBpcyBmdWxseS1vZmZsaW5lIG1vZGUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc09ubGluZU1vZGUoKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKV2hldGhlciBpdCBpcyBvbmxpbmUgbW9kZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2lzUHJvUHJpdmF0ZUVkaXRpb24oKV0oLi9TWVNfRW52aXJvbm1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKV2hldGhlciBpdCBpcyB0aGUgcHJpdmF0ZSBkZXBsb3ltZW50IGVkaXRpb24KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpc1dlYigpXSguL1NZU19FbnZpcm9ubWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpXaGV0aGVyIGl0IGlzIGluIHRoZSBicm93c2VyIGVudmlyb25tZW50Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgTWV0aG9kIERldGFpbHMKCiMjIyBnZXRlZGl0b3Jjb21wbGllZGRhdGUKCiMgU1lTXF9FbnZpcm9ubWVudC5nZXRFZGl0b3JDb21wbGllZERhdGUoKSBtZXRob2QKCkdldCB0aGUgZWRpdG9yIGNvbXBpbGVkIGRhdGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRFZGl0b3JDb21wbGllZERhdGUoKTogc3RyaW5nOwpgYGAKCiMjIFJldHVybnMKCnN0cmluZwoKRWRpdG9yIGNvbXBpbGVkIGRhdGUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6K+75Y+W57yW6L6R5Zmo57yW6K+R5pel5pyf77yI5ZCM5q2l6L+U5Zue5a2X56ym5Liy77yJCmNvbnN0IGNvbXBsaWVkRGF0ZSA9IGVkYS5zeXNfRW52aXJvbm1lbnQuZ2V0RWRpdG9yQ29tcGxpZWREYXRlKCk7CgovLyAyLiDovpPlh7rnvJbor5Hml6XmnJ/vvIjlpoIgMjAyNC0wNi0wMe+8jOWFt+S9k+S7peW9k+WJjeeOr+Wig+S4uuWHhu+8iQpjb25zb2xlLmxvZygn57yW6L6R5Zmo57yW6K+R5pel5pyf77yaJywgY29tcGxpZWREYXRlKTsKYGBgCgojIyMgZ2V0ZWRpdG9yY3VycmVudHZlcnNpb24KCiMgU1lTXF9FbnZpcm9ubWVudC5nZXRFZGl0b3JDdXJyZW50VmVyc2lvbigpIG1ldGhvZAoKR2V0IHRoZSBjdXJyZW50IHZlcnNpb24gb2YgdGhlIGVkaXRvcgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGdldEVkaXRvckN1cnJlbnRWZXJzaW9uKG9ubHlTZW1hbnRpYz86IGJvb2xlYW4pOiBzdHJpbmc7CmBgYAoKIyMgUGFyYW1ldGVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUGFyYW1ldGVyCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCm9ubHlTZW1hbnRpYwoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBXaGV0aGVyIHRvIG9ubHkgcmV0dXJuIHRoZSBzZW1hbnRpYyB2ZXJzaW9uIG51bWJlci4gQUREIHNpbmNlIEVEQSB2My4yLjE3NiwgQUREIHNpbmNlIEVEQSB2NC4xLjEzCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCnN0cmluZwoKQ3VycmVudCB2ZXJzaW9uIG9mIHRoZSBlZGl0b3IKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g6K+75Y+W57yW6L6R5Zmo54mI5pys5Y+377yI5ZCM5q2l6L+U5Zue5a2X56ym5Liy77yJCmNvbnN0IHZlcnNpb24gPSBlZGEuc3lzX0Vudmlyb25tZW50LmdldEVkaXRvckN1cnJlbnRWZXJzaW9uKCk7CgovLyAyLiDovpPlh7rniYjmnKzlj7fvvIjlpoIgMi4yLjM277yM5YW35L2T5Lul5b2T5YmN546v5aKD5Li65YeG77yJCmNvbnNvbGUubG9nKCfnvJbovpHlmajlvZPliY3niYjmnKzvvJonLCB2ZXJzaW9uKTsKYGBgCgojIyMgZ2V0dXNlcmluZm8KCiMgU1lTXF9FbnZpcm9ubWVudC5nZXRVc2VySW5mbygpIG1ldGhvZAoKR2V0IHVzZXIgaW5mb3JtYXRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBnZXRVc2VySW5mbygpOiBJU1lTX1VzZXJJbmZvOwpgYGAKCiMjIFJldHVybnMKCltJU1lTXF9Vc2VySW5mb10oLi4vaW50ZXJmYWNlcy9JU1lTX1VzZXJJbmZvLm1kKQoKVXNlciBpbmZvcm1hdGlvbgoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDor7vlj5blvZPliY3nlKjmiLfkv6Hmga/vvIjlkIzmraXov5Tlm57lr7nosaHvvIkKY29uc3QgdXNlckluZm8gPSBlZGEuc3lzX0Vudmlyb25tZW50LmdldFVzZXJJbmZvKCk7CgovLyAyLiDovpPlh7rnlKjmiLfkv6Hmga/vvIh1dWlkIOaYr+i0puWPt+eahOWUr+S4gOagh+ivhu+8jOWPr+S9nOS4uuS4muWKoeaVsOaNrueahOWFs+iBlOmUru+8iQpjb25zb2xlLmxvZygn55So5oi35ZCN77yaJywgdXNlckluZm8/LnVzZXJuYW1lKTsKY29uc29sZS5sb2coJ+aYteensO+8micsIHVzZXJJbmZvPy5uaWNrbmFtZSk7CmNvbnNvbGUubG9nKCfnlKjmiLcgdXVpZO+8micsIHVzZXJJbmZvPy51dWlkKTsKY29uc29sZS5sb2coJ+WuouaIt+e8luWPt++8micsIHVzZXJJbmZvPy5jdXN0b21lckNvZGUpOwpgYGAKCiMjIyBpc2NsaWVudAoKIyBTWVNcX0Vudmlyb25tZW50LmlzQ2xpZW50KCkgbWV0aG9kCgpXaGV0aGVyIGl0IGlzIGluIHRoZSBjbGllbnQgZW52aXJvbm1lbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpc0NsaWVudCgpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgaW4gdGhlIGNsaWVudCBlbnZpcm9ubWVudAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliKTmlq3lvZPliY3mmK/lkKbkuLrlrqLmiLfnq6/njq/looPvvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNDbGllbnQgPSBlZGEuc3lzX0Vudmlyb25tZW50LmlzQ2xpZW50KCk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpzvvIjmoYzpnaLlrqLmiLfnq6/kuLogdHJ1Ze+8jOe9kemhteeJiOS4uiBmYWxzZe+8iQpjb25zb2xlLmxvZygn5piv5ZCm5a6i5oi356uv546v5aKD77yaJywgaXNDbGllbnQpOwpgYGAKCiMjIyBpc2Vhc3llZGFwcm9lZGl0aW9uCgojIFNZU1xfRW52aXJvbm1lbnQuaXNFYXN5RURBUHJvRWRpdGlvbigpIG1ldGhvZAoKV2hldGhlciBpdCBpcyB0aGUgRWFzeUVEQSBQcm8gZWRpdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzRWFzeUVEQVByb0VkaXRpb24oKTogYm9vbGVhbjsKYGBgCgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIGl0IGlzIHRoZSBFYXN5RURBIFBybyBlZGl0aW9uCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIpOaWreaYr+WQpuS4uiBFYXN5RURBIFBybyDlm73pmYXniYjvvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNFYXN5RURBUHJvID0gZWRhLnN5c19FbnZpcm9ubWVudC5pc0Vhc3lFREFQcm9FZGl0aW9uKCk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpzvvIjlm73pmYXniYjkuLogdHJ1Ze+8jOWYieeri+WImyBFREEg5LiT5Lia54mI5Li6IGZhbHNl77yJCmNvbnNvbGUubG9nKCfmmK/lkKYgRWFzeUVEQSBQcm8g5Zu96ZmF54mI77yaJywgaXNFYXN5RURBUHJvKTsKYGBgCgojIyMgaXNlZGl0b3JjdXJyZW50dmVyc2lvbmdyZWF0ZXJ0aGFub3JlcXVhbAoKIyBTWVNcX0Vudmlyb25tZW50LmlzRWRpdG9yQ3VycmVudFZlcnNpb25HcmVhdGVyVGhhbk9yRXF1YWwoKSBtZXRob2QKCuWIpOaWreS8oOWFpeeJiOacrOaYr+WQpumrmOS6juaIluetieS6jue8lui+keWZqOW9k+WJjeeJiOacrAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzRWRpdG9yQ3VycmVudFZlcnNpb25HcmVhdGVyVGhhbk9yRXF1YWwodmVyc2lvbjogc3RyaW5nKTogYm9vbGVhbjsKYGBgCgojIyBQYXJhbWV0ZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQYXJhbWV0ZXIKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKdmVyc2lvbgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5Lyg5YWl55qE54mI5pysCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCiMjIFJldHVybnMKCmJvb2xlYW4KCuS8oOWFpeeJiOacrOaYr+WQpumrmOS6juaIluetieS6jue8lui+keWZqOW9k+WJjeeJiOacrAoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliKTmlq3kvKDlhaXniYjmnKzmmK/lkKbpq5jkuo7miJbnrYnkuo7lvZPliY3nvJbovpHlmajniYjmnKzvvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNHZSA9IGVkYS5zeXNfRW52aXJvbm1lbnQuaXNFZGl0b3JDdXJyZW50VmVyc2lvbkdyZWF0ZXJUaGFuT3JFcXVhbCgnNC4xLjEzJyk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpwKY29uc29sZS5sb2coJ+S8oOWFpeeJiOacrOaYr+WQpumrmOS6juaIluetieS6juW9k+WJjeeJiOacrO+8micsIGlzR2UpOwpgYGAKCiMjIyBpc2VkaXRvcmN1cnJlbnR2ZXJzaW9ubGVzc3RoYW5vcmVxdWFsCgojIFNZU1xfRW52aXJvbm1lbnQuaXNFZGl0b3JDdXJyZW50VmVyc2lvbkxlc3NUaGFuT3JFcXVhbCgpIG1ldGhvZAoK5Yik5pat5Lyg5YWl54mI5pys5piv5ZCm5L2O5LqO5oiW562J5LqO57yW6L6R5Zmo5b2T5YmN54mI5pysCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaXNFZGl0b3JDdXJyZW50VmVyc2lvbkxlc3NUaGFuT3JFcXVhbCh2ZXJzaW9uOiBzdHJpbmcpOiBib29sZWFuOwpgYGAKCiMjIFBhcmFtZXRlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClBhcmFtZXRlcgoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+Cgp2ZXJzaW9uCgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrkvKDlhaXnmoTniYjmnKwKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmV0dXJucwoKYm9vbGVhbgoK5Lyg5YWl54mI5pys5piv5ZCm5L2O5LqO5oiW562J5LqO57yW6L6R5Zmo5b2T5YmN54mI5pysCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIpOaWreS8oOWFpeeJiOacrOaYr+WQpuS9juS6juaIluetieS6juW9k+WJjee8lui+keWZqOeJiOacrO+8iOWQjOatpei/lOWbnuW4g+WwlOWAvO+8iQpjb25zdCBpc0xlID0gZWRhLnN5c19FbnZpcm9ubWVudC5pc0VkaXRvckN1cnJlbnRWZXJzaW9uTGVzc1RoYW5PckVxdWFsKCc0LjEuMTMnKTsKCi8vIDIuIOi+k+WHuuWIpOaWree7k+aenApjb25zb2xlLmxvZygn5Lyg5YWl54mI5pys5piv5ZCm5L2O5LqO5oiW562J5LqO5b2T5YmN54mI5pys77yaJywgaXNMZSk7CmBgYAoKIyMjIGlzaGFsZm9mZmxpbmVtb2RlCgojIFNZU1xfRW52aXJvbm1lbnQuaXNIYWxmT2ZmbGluZU1vZGUoKSBtZXRob2QKCldoZXRoZXIgaXQgaXMgaGFsZi1vZmZsaW5lIG1vZGUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpc0hhbGZPZmZsaW5lTW9kZSgpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgaGFsZi1vZmZsaW5lIG1vZGUKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yik5pat5piv5ZCm5Li65Y2K56a757q/5qih5byP77yI5ZCM5q2l6L+U5Zue5biD5bCU5YC877yJCmNvbnN0IGlzSGFsZk9mZmxpbmUgPSBlZGEuc3lzX0Vudmlyb25tZW50LmlzSGFsZk9mZmxpbmVNb2RlKCk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpzvvIjljYrnprvnur/mqKHlvI/kuLogdHJ1Ze+8iQpjb25zb2xlLmxvZygn5piv5ZCm5Y2K56a757q/5qih5byP77yaJywgaXNIYWxmT2ZmbGluZSk7CmBgYAoKIyMjIGlzamxjZWRhcHJvZWRpdGlvbgoKIyBTWVNcX0Vudmlyb25tZW50LmlzSkxDRURBUHJvRWRpdGlvbigpIG1ldGhvZAoKV2hldGhlciBpdCBpcyB0aGUgRWFzeUVEQSBQcm8gZWRpdGlvbgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzSkxDRURBUHJvRWRpdGlvbigpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgdGhlIEVhc3lFREEgUHJvIGVkaXRpb24KCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yik5pat5piv5ZCm5Li65ZiJ56uL5YibIEVEQSDkuJPkuJrniYjvvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNKTENFREFQcm8gPSBlZGEuc3lzX0Vudmlyb25tZW50LmlzSkxDRURBUHJvRWRpdGlvbigpOwoKLy8gMi4g6L6T5Ye65Yik5pat57uT5p6c77yI5ZiJ56uL5YibIEVEQSDkuJPkuJrniYjkuLogdHJ1Ze+8iQpjb25zb2xlLmxvZygn5piv5ZCm5ZiJ56uL5YibIEVEQSDkuJPkuJrniYjvvJonLCBpc0pMQ0VEQVBybyk7CmBgYAoKIyMjIGlzb2ZmbGluZW1vZGUKCiMgU1lTXF9FbnZpcm9ubWVudC5pc09mZmxpbmVNb2RlKCkgbWV0aG9kCgpXaGV0aGVyIGl0IGlzIGZ1bGx5LW9mZmxpbmUgbW9kZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZ1bmN0aW9uIGlzT2ZmbGluZU1vZGUoKTogYm9vbGVhbjsKYGBgCgojIyBSZXR1cm5zCgpib29sZWFuCgpXaGV0aGVyIGl0IGlzIGZ1bGx5LW9mZmxpbmUgbW9kZQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliKTmlq3mmK/lkKbkuLrlhajnprvnur/mqKHlvI/vvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNPZmZsaW5lID0gZWRhLnN5c19FbnZpcm9ubWVudC5pc09mZmxpbmVNb2RlKCk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpzvvIjlhajnprvnur/mqKHlvI/kuLogdHJ1Ze+8iQpjb25zb2xlLmxvZygn5piv5ZCm5YWo56a757q/5qih5byP77yaJywgaXNPZmZsaW5lKTsKYGBgCgojIyMgaXNvbmxpbmVtb2RlCgojIFNZU1xfRW52aXJvbm1lbnQuaXNPbmxpbmVNb2RlKCkgbWV0aG9kCgpXaGV0aGVyIGl0IGlzIG9ubGluZSBtb2RlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaXNPbmxpbmVNb2RlKCk6IGJvb2xlYW47CmBgYAoKIyMgUmV0dXJucwoKYm9vbGVhbgoKV2hldGhlciBpdCBpcyBvbmxpbmUgbW9kZQoKIyMgRXhhbXBsZQoKYGBgamF2YXNjcmlwdAovLyAxLiDliKTmlq3mmK/lkKbkuLrlnKjnur/mqKHlvI/vvIjlkIzmraXov5Tlm57luIPlsJTlgLzvvIkKY29uc3QgaXNPbmxpbmUgPSBlZGEuc3lzX0Vudmlyb25tZW50LmlzT25saW5lTW9kZSgpOwoKLy8gMi4g6L6T5Ye65Yik5pat57uT5p6c77yI5Zyo57q/5qih5byP5Li6IHRydWXvvIkKY29uc29sZS5sb2coJ+aYr+WQpuWcqOe6v+aooeW8j++8micsIGlzT25saW5lKTsKYGBgCgojIyMgaXNwcm9wcml2YXRlZWRpdGlvbgoKIyBTWVNcX0Vudmlyb25tZW50LmlzUHJvUHJpdmF0ZUVkaXRpb24oKSBtZXRob2QKCldoZXRoZXIgaXQgaXMgdGhlIHByaXZhdGUgZGVwbG95bWVudCBlZGl0aW9uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZnVuY3Rpb24gaXNQcm9Qcml2YXRlRWRpdGlvbigpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgdGhlIHByaXZhdGUgZGVwbG95bWVudCBlZGl0aW9uCgojIyBFeGFtcGxlCgpgYGBqYXZhc2NyaXB0Ci8vIDEuIOWIpOaWreaYr+WQpuS4uuengeacieWMlumDqOe9sueJiOacrO+8iOWQjOatpei/lOWbnuW4g+WwlOWAvO+8iQpjb25zdCBpc1ByaXZhdGVFZGl0aW9uID0gZWRhLnN5c19FbnZpcm9ubWVudC5pc1Byb1ByaXZhdGVFZGl0aW9uKCk7CgovLyAyLiDovpPlh7rliKTmlq3nu5PmnpzvvIjnp4HmnInljJbpg6jnvbLniYjkuLogdHJ1Ze+8iQpjb25zb2xlLmxvZygn5piv5ZCm56eB5pyJ5YyW6YOo572y54mI5pys77yaJywgaXNQcml2YXRlRWRpdGlvbik7CmBgYAoKIyMjIGlzd2ViCgojIFNZU1xfRW52aXJvbm1lbnQuaXNXZWIoKSBtZXRob2QKCldoZXRoZXIgaXQgaXMgaW4gdGhlIGJyb3dzZXIgZW52aXJvbm1lbnQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmdW5jdGlvbiBpc1dlYigpOiBib29sZWFuOwpgYGAKCiMjIFJldHVybnMKCmJvb2xlYW4KCldoZXRoZXIgaXQgaXMgaW4gdGhlIGJyb3dzZXIgZW52aXJvbm1lbnQKCiMjIEV4YW1wbGUKCmBgYGphdmFzY3JpcHQKLy8gMS4g5Yik5pat5b2T5YmN5piv5ZCm5Li65rWP6KeI5Zmo546v5aKD77yI5ZCM5q2l6L+U5Zue5biD5bCU5YC877yJCmNvbnN0IGlzV2ViID0gZWRhLnN5c19FbnZpcm9ubWVudC5pc1dlYigpOwoKLy8gMi4g6L6T5Ye65Yik5pat57uT5p6c77yI572R6aG154mI5Li6IHRydWXvvIzmoYzpnaLlrqLmiLfnq6/kuLogZmFsc2XvvIkKY29uc29sZS5sb2coJ+aYr+WQpua1j+iniOWZqOeOr+Wig++8micsIGlzV2ViKTsKYGBgCg==
+# SYS\_Environment class
+
+System / runtime environment class
+
+## Signature
+
+```typescript
+class SYS_Environment
+```
+
+## Remarks
+
+Get the runtime environment parameters of EasyEDA Pro
+
+## Methods
+
+<table><thead><tr><th>
+
+Method
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getEditorCompliedDate()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Get the editor compiled date
+
+</td></tr>
+<tr><td>
+
+[getEditorCurrentVersion(onlySemantic)](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Get the current version of the editor
+
+</td></tr>
+<tr><td>
+
+[getUserInfo()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Get user information
+
+</td></tr>
+<tr><td>
+
+[isClient()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is in the client environment
+
+</td></tr>
+<tr><td>
+
+[isEasyEDAProEdition()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is the EasyEDA Pro edition
+
+</td></tr>
+<tr><td>
+
+[isEditorCurrentVersionGreaterThanOrEqual(version)](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+判断传入版本是否高于或等于编辑器当前版本
+
+</td></tr>
+<tr><td>
+
+[isEditorCurrentVersionLessThanOrEqual(version)](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+判断传入版本是否低于或等于编辑器当前版本
+
+</td></tr>
+<tr><td>
+
+[isHalfOfflineMode()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is half-offline mode
+
+</td></tr>
+<tr><td>
+
+[isJLCEDAProEdition()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is the EasyEDA Pro edition
+
+</td></tr>
+<tr><td>
+
+[isOfflineMode()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is fully-offline mode
+
+</td></tr>
+<tr><td>
+
+[isOnlineMode()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is online mode
+
+</td></tr>
+<tr><td>
+
+[isProPrivateEdition()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is the private deployment edition
+
+</td></tr>
+<tr><td>
+
+[isWeb()](./SYS_Environment.md)
+
+</td><td>
+
+</td><td>
+
+Whether it is in the browser environment
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### geteditorcomplieddate
+
+# SYS\_Environment.getEditorCompliedDate() method
+
+Get the editor compiled date
+
+## Signature
+
+```typescript
+function getEditorCompliedDate(): string;
+```
+
+## Returns
+
+string
+
+Editor compiled date
+
+## Example
+
+```javascript
+// 1. 读取编辑器编译日期（同步返回字符串）
+const compliedDate = eda.sys_Environment.getEditorCompliedDate();
+
+// 2. 输出编译日期（如 2024-06-01，具体以当前环境为准）
+console.log('编辑器编译日期：', compliedDate);
+```
+
+### geteditorcurrentversion
+
+# SYS\_Environment.getEditorCurrentVersion() method
+
+Get the current version of the editor
+
+## Signature
+
+```typescript
+function getEditorCurrentVersion(onlySemantic?: boolean): string;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+onlySemantic
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether to only return the semantic version number. ADD since EDA v3.2.176, ADD since EDA v4.1.13
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+string
+
+Current version of the editor
+
+## Example
+
+```javascript
+// 1. 读取编辑器版本号（同步返回字符串）
+const version = eda.sys_Environment.getEditorCurrentVersion();
+
+// 2. 输出版本号（如 2.2.36，具体以当前环境为准）
+console.log('编辑器当前版本：', version);
+```
+
+### getuserinfo
+
+# SYS\_Environment.getUserInfo() method
+
+Get user information
+
+## Signature
+
+```typescript
+function getUserInfo(): ISYS_UserInfo;
+```
+
+## Returns
+
+[ISYS\_UserInfo](../interfaces/ISYS_UserInfo.md)
+
+User information
+
+## Example
+
+```javascript
+// 1. 读取当前用户信息（同步返回对象）
+const userInfo = eda.sys_Environment.getUserInfo();
+
+// 2. 输出用户信息（uuid 是账号的唯一标识，可作为业务数据的关联键）
+console.log('用户名：', userInfo?.username);
+console.log('昵称：', userInfo?.nickname);
+console.log('用户 uuid：', userInfo?.uuid);
+console.log('客户编号：', userInfo?.customerCode);
+```
+
+### isclient
+
+# SYS\_Environment.isClient() method
+
+Whether it is in the client environment
+
+## Signature
+
+```typescript
+function isClient(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is in the client environment
+
+## Example
+
+```javascript
+// 1. 判断当前是否为客户端环境（同步返回布尔值）
+const isClient = eda.sys_Environment.isClient();
+
+// 2. 输出判断结果（桌面客户端为 true，网页版为 false）
+console.log('是否客户端环境：', isClient);
+```
+
+### iseasyedaproedition
+
+# SYS\_Environment.isEasyEDAProEdition() method
+
+Whether it is the EasyEDA Pro edition
+
+## Signature
+
+```typescript
+function isEasyEDAProEdition(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is the EasyEDA Pro edition
+
+## Example
+
+```javascript
+// 1. 判断是否为 EasyEDA Pro 国际版（同步返回布尔值）
+const isEasyEDAPro = eda.sys_Environment.isEasyEDAProEdition();
+
+// 2. 输出判断结果（国际版为 true，嘉立创 EDA 专业版为 false）
+console.log('是否 EasyEDA Pro 国际版：', isEasyEDAPro);
+```
+
+### iseditorcurrentversiongreaterthanorequal
+
+# SYS\_Environment.isEditorCurrentVersionGreaterThanOrEqual() method
+
+判断传入版本是否高于或等于编辑器当前版本
+
+## Signature
+
+```typescript
+function isEditorCurrentVersionGreaterThanOrEqual(version: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+version
+
+</td><td>
+
+string
+
+</td><td>
+
+传入的版本
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+传入版本是否高于或等于编辑器当前版本
+
+## Example
+
+```javascript
+// 1. 判断传入版本是否高于或等于当前编辑器版本（同步返回布尔值）
+const isGe = eda.sys_Environment.isEditorCurrentVersionGreaterThanOrEqual('4.1.13');
+
+// 2. 输出判断结果
+console.log('传入版本是否高于或等于当前版本：', isGe);
+```
+
+### iseditorcurrentversionlessthanorequal
+
+# SYS\_Environment.isEditorCurrentVersionLessThanOrEqual() method
+
+判断传入版本是否低于或等于编辑器当前版本
+
+## Signature
+
+```typescript
+function isEditorCurrentVersionLessThanOrEqual(version: string): boolean;
+```
+
+## Parameters
+
+<table><thead><tr><th>
+
+Parameter
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+version
+
+</td><td>
+
+string
+
+</td><td>
+
+传入的版本
+
+</td></tr>
+</tbody></table>
+
+## Returns
+
+boolean
+
+传入版本是否低于或等于编辑器当前版本
+
+## Example
+
+```javascript
+// 1. 判断传入版本是否低于或等于当前编辑器版本（同步返回布尔值）
+const isLe = eda.sys_Environment.isEditorCurrentVersionLessThanOrEqual('4.1.13');
+
+// 2. 输出判断结果
+console.log('传入版本是否低于或等于当前版本：', isLe);
+```
+
+### ishalfofflinemode
+
+# SYS\_Environment.isHalfOfflineMode() method
+
+Whether it is half-offline mode
+
+## Signature
+
+```typescript
+function isHalfOfflineMode(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is half-offline mode
+
+## Example
+
+```javascript
+// 1. 判断是否为半离线模式（同步返回布尔值）
+const isHalfOffline = eda.sys_Environment.isHalfOfflineMode();
+
+// 2. 输出判断结果（半离线模式为 true）
+console.log('是否半离线模式：', isHalfOffline);
+```
+
+### isjlcedaproedition
+
+# SYS\_Environment.isJLCEDAProEdition() method
+
+Whether it is the EasyEDA Pro edition
+
+## Signature
+
+```typescript
+function isJLCEDAProEdition(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is the EasyEDA Pro edition
+
+## Example
+
+```javascript
+// 1. 判断是否为嘉立创 EDA 专业版（同步返回布尔值）
+const isJLCEDAPro = eda.sys_Environment.isJLCEDAProEdition();
+
+// 2. 输出判断结果（嘉立创 EDA 专业版为 true）
+console.log('是否嘉立创 EDA 专业版：', isJLCEDAPro);
+```
+
+### isofflinemode
+
+# SYS\_Environment.isOfflineMode() method
+
+Whether it is fully-offline mode
+
+## Signature
+
+```typescript
+function isOfflineMode(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is fully-offline mode
+
+## Example
+
+```javascript
+// 1. 判断是否为全离线模式（同步返回布尔值）
+const isOffline = eda.sys_Environment.isOfflineMode();
+
+// 2. 输出判断结果（全离线模式为 true）
+console.log('是否全离线模式：', isOffline);
+```
+
+### isonlinemode
+
+# SYS\_Environment.isOnlineMode() method
+
+Whether it is online mode
+
+## Signature
+
+```typescript
+function isOnlineMode(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is online mode
+
+## Example
+
+```javascript
+// 1. 判断是否为在线模式（同步返回布尔值）
+const isOnline = eda.sys_Environment.isOnlineMode();
+
+// 2. 输出判断结果（在线模式为 true）
+console.log('是否在线模式：', isOnline);
+```
+
+### isproprivateedition
+
+# SYS\_Environment.isProPrivateEdition() method
+
+Whether it is the private deployment edition
+
+## Signature
+
+```typescript
+function isProPrivateEdition(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is the private deployment edition
+
+## Example
+
+```javascript
+// 1. 判断是否为私有化部署版本（同步返回布尔值）
+const isPrivateEdition = eda.sys_Environment.isProPrivateEdition();
+
+// 2. 输出判断结果（私有化部署版为 true）
+console.log('是否私有化部署版本：', isPrivateEdition);
+```
+
+### isweb
+
+# SYS\_Environment.isWeb() method
+
+Whether it is in the browser environment
+
+## Signature
+
+```typescript
+function isWeb(): boolean;
+```
+
+## Returns
+
+boolean
+
+Whether it is in the browser environment
+
+## Example
+
+```javascript
+// 1. 判断当前是否为浏览器环境（同步返回布尔值）
+const isWeb = eda.sys_Environment.isWeb();
+
+// 2. 输出判断结果（网页版为 true，桌面客户端为 false）
+console.log('是否浏览器环境：', isWeb);
+```

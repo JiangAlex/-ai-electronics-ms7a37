@@ -1,1 +1,9 @@
-IyBGaWx0ZXJNYXRjaE1vZGUgdHlwZQoK562b6YCJ5Yy56YWN5qih5byPCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZSBGaWx0ZXJNYXRjaE1vZGUgPSAnY29udGFpbnMnIHwgJ3N0YXJ0c1dpdGgnIHwgJ2VuZHNXaXRoJyB8ICdleGFjdCcgfCAncmVnZXgnOwpgYGA=
+# FilterMatchMode type
+
+筛选匹配模式
+
+## Signature
+
+```typescript
+type FilterMatchMode = 'contains' | 'startsWith' | 'endsWith' | 'exact' | 'regex';
+```

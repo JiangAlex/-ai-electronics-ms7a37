@@ -1,1 +1,176 @@
-IyBJTElCXF9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0gaW50ZXJmYWNlCgrlmajku7blhbPogZTlsIHoo4XpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0KYGBgCgojIyBSZW1hcmtzCgrkuIDkuKrlmajku7blj6/nu5HlrprlpJrkuKrlsIHoo4XvvIzlhbbkuK1cKlwq5Li75bCB6KOFXCpcKueUqOS6jui9rCBQQ0Ig5pe255qE6buY6K6k5bCB6KOF77yM5YW25L2Z5Li6XCpcKuWkh+mAieWwgeijhVwqXCrvvIwg5Y+v5ZyoIFBDQiDnlLvluIPlhoXliIfmjaLjgIIKClwqXCrkuKTnp43nu5HlrprlvaLmgIFcKlwq5LiOIFtJTElCXF9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW1dKC4vSUxJQl9EZXZpY2VTeW1ib2xBc3NvY2lhdGlvbkl0ZW0ubWQpIOS4gOiHtO+8mgoKLSBcKlwq5bqT5YaF57uR5a6aXCpcKu+8muWQjOaXtue7meWHuiBbdXVpZF0oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCkg5LiOIFtsaWJyYXJ5VXVpZF0oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCk8IS0tIC0tPu+8myAtIFwqXCrnuq/mlofmnKznu5HlrppcKlwq77ya5Y+q57uZ5Ye6IFtuYW1lXSguL0lMSUJfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtLm1kKTwhLS0gLS0+77yMIOWQjeensOWwhuWcqOmcgOimgeaXtuaMieS8mOWFiOW6k+i3r+W+hOWMuemFjeW6k+WGheWQjOWQjeWwgeijheOAggoK5Y6f55CG5Zu+5YaF5Zmo5Lu255qE57qv5paH5pys5bCB6KOF5ZyoXCpcKui9rCBQQ0JcKlwqIOaXtuaMieS8mOWFiOW6k+i3r+W+hOiHquWKqOWMuemFjeOAggoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltpc1ByaW1hcnk/XSguL0lMSUJfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuS4uuS4u+WwgeijhQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpYnJhcnlVdWlkP10oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWwgeijheaJgOWxnuW6kyBVVUlECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSUxJQl9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsIHoo4XlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkP10oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWwgeijhSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGlzcHJpbWFyeQoKIyBJTElCXF9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0uaXNQcmltYXJ5IHByb3BlcnR5CgrmmK/lkKbkuLrkuLvlsIHoo4UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppc1ByaW1hcnk/OiBib29sZWFuOwpgYGAKCiMjIFJlbWFya3MKCuS4gOS4quWZqOS7tuiHs+WkmuS4gOS4quS4u+Wwgeijhe+8m+WkmumhueWQjOaXtuS4uiBgdHJ1ZWAg5pe25Lul5pWw57uE6aaW5Liq5Li65YeGCgpBREQgc2luY2UgRURBIHY1CgojIyMgbGlicmFyeXV1aWQKCiMgSUxJQlxfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtLmxpYnJhcnlVdWlkIHByb3BlcnR5CgrlsIHoo4XmiYDlsZ7lupMgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpYnJhcnlVdWlkPzogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuS4jiBgdXVpZGAg5oiQ5a+55Ye6546wCgpBREQgc2luY2UgRURBIHY1CgojIyMgbmFtZQoKIyBJTElCXF9EZXZpY2VGb290cHJpbnRBc3NvY2lhdGlvbkl0ZW0ubmFtZSBwcm9wZXJ0eQoK5bCB6KOF5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZzsKYGBgCgojIyBSZW1hcmtzCgrlupPlhoXnu5Hlrprml7blj6/nnIHnlaXvvIjnlLEgYHV1aWRgIOehruWumu+8ie+8m+e6r+aWh+acrOe7keWumuaXtuW/heWhq++8jOeUqOS6juaMieS8mOWFiOW6k+i3r+W+hOWMuemFjeWQjOWQjeWwgeijhQoKQUREIHNpbmNlIEVEQSB2NQoKIyMjIHV1aWQKCiMgSUxJQlxfRGV2aWNlRm9vdHByaW50QXNzb2NpYXRpb25JdGVtLnV1aWQgcHJvcGVydHkKCuWwgeijhSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZD86IHN0cmluZzsKYGBgCgojIyBSZW1hcmtzCgrnnIHnlaXooajnpLror6XpobnkuLpcKlwq57qv5paH5pys57uR5a6aXCpcKu+8jOatpOaXtuW/hemhu+e7meWHuiBbbmFtZV0oLi9JTElCX0RldmljZUZvb3RwcmludEFzc29jaWF0aW9uSXRlbS5tZCkKCkFERCBzaW5jZSBFREEgdjUK
+# ILIB\_DeviceFootprintAssociationItem interface
+
+器件关联封装项
+
+## Signature
+
+```typescript
+interface ILIB_DeviceFootprintAssociationItem
+```
+
+## Remarks
+
+一个器件可绑定多个封装，其中\*\*主封装\*\*用于转 PCB 时的默认封装，其余为\*\*备选封装\*\*， 可在 PCB 画布内切换。
+
+\*\*两种绑定形态\*\*与 [ILIB\_DeviceSymbolAssociationItem](./ILIB_DeviceSymbolAssociationItem.md) 一致：
+
+- \*\*库内绑定\*\*：同时给出 [uuid](./ILIB_DeviceFootprintAssociationItem.md) 与 [libraryUuid](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->； - \*\*纯文本绑定\*\*：只给出 [name](./ILIB_DeviceFootprintAssociationItem.md)<!-- -->， 名称将在需要时按优先库路径匹配库内同名封装。
+
+原理图内器件的纯文本封装在\*\*转 PCB\*\* 时按优先库路径自动匹配。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[isPrimary?](./ILIB_DeviceFootprintAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否为主封装
+
+</td></tr>
+<tr><td>
+
+[libraryUuid?](./ILIB_DeviceFootprintAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装所属库 UUID
+
+</td></tr>
+<tr><td>
+
+[name?](./ILIB_DeviceFootprintAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装名称
+
+</td></tr>
+<tr><td>
+
+[uuid?](./ILIB_DeviceFootprintAssociationItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 封装 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### isprimary
+
+# ILIB\_DeviceFootprintAssociationItem.isPrimary property
+
+是否为主封装
+
+## Signature
+
+```typescript
+isPrimary?: boolean;
+```
+
+## Remarks
+
+一个器件至多一个主封装；多项同时为 `true` 时以数组首个为准
+
+ADD since EDA v5
+
+### libraryuuid
+
+# ILIB\_DeviceFootprintAssociationItem.libraryUuid property
+
+封装所属库 UUID
+
+## Signature
+
+```typescript
+libraryUuid?: string;
+```
+
+## Remarks
+
+与 `uuid` 成对出现
+
+ADD since EDA v5
+
+### name
+
+# ILIB\_DeviceFootprintAssociationItem.name property
+
+封装名称
+
+## Signature
+
+```typescript
+name?: string;
+```
+
+## Remarks
+
+库内绑定时可省略（由 `uuid` 确定）；纯文本绑定时必填，用于按优先库路径匹配同名封装
+
+ADD since EDA v5
+
+### uuid
+
+# ILIB\_DeviceFootprintAssociationItem.uuid property
+
+封装 UUID
+
+## Signature
+
+```typescript
+uuid?: string;
+```
+
+## Remarks
+
+省略表示该项为\*\*纯文本绑定\*\*，此时必须给出 [name](./ILIB_DeviceFootprintAssociationItem.md)
+
+ADD since EDA v5

@@ -1,1 +1,254 @@
-IyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucyBpbnRlcmZhY2UKCuS7juW6k+aWh+S7tuaUvue9ruWZqOS7tumAiemhuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU1BDQl9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClticmFuY2hVdWlkP10oLi9JU1BDQl9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YiG5pSvIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVNQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbVFBDQlxfTGF5ZXJzT2ZDb21wb25lbnRdKC4uL3R5cGVzL1RQQ0JfTGF5ZXJzT2ZDb21wb25lbnQubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlsYLvvIznvLrnnIHmjInnvJbovpHlmajpu5jorqTvvIjpobblsYLvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwY2JOYW1lXSguL0lTUENCX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZEZyb21MaWJyYXJ5RmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KClBDQiDlkI3np7DvvIzlnKjlt6XnqIvlhoXllK/kuIAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0SWRdKC4vSVNQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3RhdGlvbj9dKC4vSVNQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8jOWNleS9jeS4uuW6pu+8jOe8uuecgeS4uiBgMGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzb3VyY2VdKC4vSVNQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpGaWxlCgo8L3RkPjx0ZD4KCmVsaWJ6IC8gZWxpYnoyIOW6k+aWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3hdKC4vSVNQQ0JfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Z2Q5qCHIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5XSguL0lTUENCX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZEZyb21MaWJyYXJ5RmlsZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuWdkOaghyBZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJyYW5jaHV1aWQKCiMgSVNQQ0JcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZEZyb21MaWJyYXJ5RmlsZU9wdGlvbnMuYnJhbmNoVXVpZCBwcm9wZXJ0eQoK5YiG5pSvIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApicmFuY2hVdWlkPzogc3RyaW5nOwpgYGAKCiMjIFJlbWFya3MKCuaYvuW8j+e7meWHuuaXtuS8mOWFiO+8m+ecgeeVpeaXtuWbnumAgOW9k+WJjea/gOa0u+W3peeoi+eahOW9k+WJjeWIhuaUr+OAgiB2MiAvIOaXoOWIhuaUr+W3peeoi+ivt+aYvuW8j+S8oCBgJydgPCEtLSAtLT7vvIjnvLrnnIHkuI7jgIzml6DliIbmlK/jgI3lnKjpgJrpgZPlkI3kuIrkuI3lj6/ljLrliIbvvIkKCiMjIyBsYXllcgoKIyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5sYXllciBwcm9wZXJ0eQoK5bGC77yM57y655yB5oyJ57yW6L6R5Zmo6buY6K6k77yI6aG25bGC77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBUUENCX0xheWVyc09mQ29tcG9uZW50OwpgYGAKCiMjIyBwY2JuYW1lCgojIElTUENCXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLnBjYk5hbWUgcHJvcGVydHkKClBDQiDlkI3np7DvvIzlnKjlt6XnqIvlhoXllK/kuIAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwY2JOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHByb2plY3RpZAoKIyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5wcm9qZWN0SWQgcHJvcGVydHkKCuW3peeoiyBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJvamVjdElkOiBzdHJpbmc7CmBgYAoKIyMjIHJvdGF0aW9uCgojIElTUENCXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRGcm9tTGlicmFyeUZpbGVPcHRpb25zLnJvdGF0aW9uIHByb3BlcnR5Cgrml4vovazop5LluqbvvIzljZXkvY3kuLrluqbvvIznvLrnnIHkuLogYDBgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIHNvdXJjZQoKIyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy5zb3VyY2UgcHJvcGVydHkKCmVsaWJ6IC8gZWxpYnoyIOW6k+aWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNvdXJjZTogRmlsZTsKYGBgCgojIyMgeAoKIyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy54IHByb3BlcnR5CgrlnZDmoIcgWAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng6IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU1BDQlxfU291cmNlUHJpbWl0aXZlQ29tcG9uZW50QWRkRnJvbUxpYnJhcnlGaWxlT3B0aW9ucy55IHByb3BlcnR5CgrlnZDmoIcgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk6IG51bWJlcjsKYGBgCg==
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions interface
+
+从库文件放置器件选项
+
+## Signature
+
+```typescript
+interface ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[branchUuid?](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 分支 UUID
+
+</td></tr>
+<tr><td>
+
+[layer?](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfComponent](../types/TPCB_LayersOfComponent.md)
+
+</td><td>
+
+_(Optional)_ 层，缺省按编辑器默认（顶层）
+
+</td></tr>
+<tr><td>
+
+[pcbName](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+PCB 名称，在工程内唯一
+
+</td></tr>
+<tr><td>
+
+[projectId](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+工程 UUID
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度，单位为度，缺省为 `0`
+
+</td></tr>
+<tr><td>
+
+[source](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+File
+
+</td><td>
+
+elibz / elibz2 库文件
+
+</td></tr>
+<tr><td>
+
+[x](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 X
+
+</td></tr>
+<tr><td>
+
+[y](./ISPCB_SourcePrimitiveComponentAddFromLibraryFileOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+坐标 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### branchuuid
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.branchUuid property
+
+分支 UUID
+
+## Signature
+
+```typescript
+branchUuid?: string;
+```
+
+## Remarks
+
+显式给出时优先；省略时回退当前激活工程的当前分支。 v2 / 无分支工程请显式传 `''`<!-- -->（缺省与「无分支」在通道名上不可区分）
+
+### layer
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.layer property
+
+层，缺省按编辑器默认（顶层）
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfComponent;
+```
+
+### pcbname
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.pcbName property
+
+PCB 名称，在工程内唯一
+
+## Signature
+
+```typescript
+pcbName: string;
+```
+
+### projectid
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.projectId property
+
+工程 UUID
+
+## Signature
+
+```typescript
+projectId: string;
+```
+
+### rotation
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.rotation property
+
+旋转角度，单位为度，缺省为 `0`
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### source
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.source property
+
+elibz / elibz2 库文件
+
+## Signature
+
+```typescript
+source: File;
+```
+
+### x
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.x property
+
+坐标 X
+
+## Signature
+
+```typescript
+x: number;
+```
+
+### y
+
+# ISPCB\_SourcePrimitiveComponentAddFromLibraryFileOptions.y property
+
+坐标 Y
+
+## Signature
+
+```typescript
+y: number;
+```

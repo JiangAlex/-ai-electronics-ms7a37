@@ -1,1 +1,11 @@
-IyBFU3BlY2lmaWNhdGlvbiDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoK5pqC5peg56S65L6L44CCCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBSRUZFUkVOQ0Ug5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQotIFvmn6XnnIvlm77lhYPlrprkuYldKC4uLy4uL3ByaW1pdGl2ZXMvUkVGRVJFTkNFL2Utc3BlY2lmaWNhdGlvbi5tZCkKCg==
+# ESpecification 案例
+
+## 使用示例
+
+暂无示例。
+
+## 返回文档
+
+- [返回 REFERENCE 汇总](../../documents/REFERENCE.md)
+- [查看图元定义](../../primitives/REFERENCE/e-specification.md)
+

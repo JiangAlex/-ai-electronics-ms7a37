@@ -1,1 +1,142 @@
-IyBJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zIGludGVyZmFjZQoK55+i6YeP5Zu+54mH5pS+572u5YWl5Y+CCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfSW1hZ2VUb29sU3RhcnRQbGFjZVZlY3RvckltYWdlT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGVpZ2h0XSguL0lQQ0JfSW1hZ2VUb29sU3RhcnRQbGFjZVZlY3RvckltYWdlT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5pS+572u6auY5bqm77yI55So5oi36YWN572u77yM6Z2e6Ieq5Yqo77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGF0aF0oLi9JUENCX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuadpeiHqiBgZWRhLnBjYl9NYXRoUG9seWdvbi50cmFjZUltYWdlYCDov5Tlm57nmoQgU1ZHIEQg5a2X56ym5LiyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5pdD9dKC4vSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCidtbScgXHwgJ21pbCcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNleS9je+8jOm7mOiupCBgbW1gCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lkdGhdKC4vSVBDQl9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmlL7nva7lrr3luqbvvIjnlKjmiLfphY3nva7vvIzpnZ7oh6rliqjvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgaGVpZ2h0CgojIElQQ0JcX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnMuaGVpZ2h0IHByb3BlcnR5CgrmlL7nva7pq5jluqbvvIjnlKjmiLfphY3nva7vvIzpnZ7oh6rliqjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWlnaHQ6IG51bWJlcjsKYGBgCgojIyMgcGF0aAoKIyBJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zLnBhdGggcHJvcGVydHkKCuadpeiHqiBgZWRhLnBjYl9NYXRoUG9seWdvbi50cmFjZUltYWdlYCDov5Tlm57nmoQgU1ZHIEQg5a2X56ym5LiyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGF0aDogc3RyaW5nOwpgYGAKCiMjIyB1bml0CgojIElQQ0JcX0ltYWdlVG9vbFN0YXJ0UGxhY2VWZWN0b3JJbWFnZU9wdGlvbnMudW5pdCBwcm9wZXJ0eQoK5Y2V5L2N77yM6buY6K6kIGBtbWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1bml0PzogJ21tJyB8ICdtaWwnOwpgYGAKCiMjIyB3aWR0aAoKIyBJUENCXF9JbWFnZVRvb2xTdGFydFBsYWNlVmVjdG9ySW1hZ2VPcHRpb25zLndpZHRoIHByb3BlcnR5CgrmlL7nva7lrr3luqbvvIjnlKjmiLfphY3nva7vvIzpnZ7oh6rliqjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp3aWR0aDogbnVtYmVyOwpgYGAK
+# IPCB\_ImageToolStartPlaceVectorImageOptions interface
+
+矢量图片放置入参
+
+## Signature
+
+```typescript
+interface IPCB_ImageToolStartPlaceVectorImageOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[height](./IPCB_ImageToolStartPlaceVectorImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置高度（用户配置，非自动）
+
+</td></tr>
+<tr><td>
+
+[path](./IPCB_ImageToolStartPlaceVectorImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+来自 `eda.pcb_MathPolygon.traceImage` 返回的 SVG D 字符串
+
+</td></tr>
+<tr><td>
+
+[unit?](./IPCB_ImageToolStartPlaceVectorImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+'mm' \| 'mil'
+
+</td><td>
+
+_(Optional)_ 单位，默认 `mm`
+
+</td></tr>
+<tr><td>
+
+[width](./IPCB_ImageToolStartPlaceVectorImageOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+放置宽度（用户配置，非自动）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### height
+
+# IPCB\_ImageToolStartPlaceVectorImageOptions.height property
+
+放置高度（用户配置，非自动）
+
+## Signature
+
+```typescript
+height: number;
+```
+
+### path
+
+# IPCB\_ImageToolStartPlaceVectorImageOptions.path property
+
+来自 `eda.pcb_MathPolygon.traceImage` 返回的 SVG D 字符串
+
+## Signature
+
+```typescript
+path: string;
+```
+
+### unit
+
+# IPCB\_ImageToolStartPlaceVectorImageOptions.unit property
+
+单位，默认 `mm`
+
+## Signature
+
+```typescript
+unit?: 'mm' | 'mil';
+```
+
+### width
+
+# IPCB\_ImageToolStartPlaceVectorImageOptions.width property
+
+放置宽度（用户配置，非自动）
+
+## Signature
+
+```typescript
+width: number;
+```

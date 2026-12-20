@@ -1,1 +1,12 @@
-IyBSaWNoVGFibGVSb3cgdHlwZQoK6KGM5pWw5o2u77ya5Lia5Yqh5pWw5o2uICsg6KGM5YWD5pWw5o2u77yIcm93TWV0Ye+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGUgUmljaFRhYmxlUm93PFQgPSBhbnk+ID0gVCAmIFBhcnRpYWw8Um93TWV0YUNvbmZpZz47CmBgYAojIyBSZWZlcmVuY2VzCgpbUm93TWV0YUNvbmZpZ10oLi4vaW50ZXJmYWNlcy9Sb3dNZXRhQ29uZmlnLm1kKQ==
+# RichTableRow type
+
+行数据：业务数据 + 行元数据（rowMeta）
+
+## Signature
+
+```typescript
+type RichTableRow<T = any> = T & Partial<RowMetaConfig>;
+```
+## References
+
+[RowMetaConfig](../interfaces/RowMetaConfig.md)

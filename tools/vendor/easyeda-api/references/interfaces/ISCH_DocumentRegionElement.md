@@ -1,1 +1,370 @@
-IyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQgaW50ZXJmYWNlCgrljLrln5/mn6Xor6Lnu5PmnpzmnaHnm64KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQKYGBgCgojIyBSZW1hcmtzCgrlj6rov5Tlm57nspfnspLluqbkuJrliqHlsZ7mgKfvvIzkuI3lkKvlrZfkvZPjgIHpopzoibLjgIHnur/lnovvvJvlm77lvaLlhYPntKDov5Tlm54gW2dlb21ldHJ5XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5tZCk8IS0tIC0tPu+8jOaWh+acrOWFg+e0oOi/lOWbniBgdGV4dGA8IS0tIC0tPuOAgiBgTmV0TGFiZWxgIOeahCBbcHJpbWl0aXZlSWRdKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubWQpIOWPr+ebtOaOpeeUqOS6jiBgc2NoX1NvdXJjZVByaW1pdGl2ZUF0dHJpYnV0ZS51cGRhdGVOZXRMYWJlbGAgLyBgcmVtb3ZlTmV0TGFiZWxgPCEtLSAtLT7vvJsgYE5ldEZsYWdgIOeahCBbcHJpbWl0aXZlSWRdKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubWQpIOWPr+ebtOaOpeeUqOS6jiBgc2NoX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudC5yZW1vdmVOZXRGbGFnYDwhLS0gLS0+44CCCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2lnbmF0b3I/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N5Y+377yI5LuF5Zmo5Lu25YWD57Sg5pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZ2VvbWV0cnk/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJU0NIXF9Eb2N1bWVudFJlZ2lvbkdlb21ldHJ5XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWbvuW9ouWHoOS9le+8iOS7heefqeW9ouOAgeWchuW9ouOAgeWchuW8p+OAgeWkmui+ueW9ouWFg+e0oOaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmU/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O0FycmF5Jmx0O251bWJlciZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmipjnur/ngrnluo/liJfvvIjku4Xlr7znur/lhYPntKDmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3I/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpumVnOWDj++8iOWZqOS7tuOAgee9kee7nOespuWPt+aQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldD9dKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHnu5zlkI3np7DvvIjlr7znur/jgIHnvZHnu5zmoIfnrb7jgIHnvZHnu5znrKblj7fmkLrluKbvvIkKCi0g5a+857q/77ya5bel56iLIEFTVCDnmoTnu4Tnuqfop4TojIPlkI3vvIhBU1Qg5pyq5bCx57uq5pe26YCA5Zue5a+857q/57uE5L+d5a2Y55qE572R57uc5ZCN77yJ77yM5Y+v6IO95YyF5ZCr6Leo6aG15YmN57yAIC8gSS9OIOaYvuekuuaUueWGme+8myAtIOe9kee7nOagh+etvu+8muivpeagh+etvuiHqui6q+eahOa6kOeggeWOn+WAvO+8iOS/neeVmSBgfi4uLn5gIOS4iuWIkue6v+agh+iusO+8ie+8jOS4juaJgOWxnuWvvOe6v+eahOe7hOe6p+WQjeWPr+iDveS4jeWQjO+8myAtIOe9kee7nOespuWPt++8mmBOYW1lYCDkvJjlhYjvvIznqbrml7blm57pgIAgYEdsb2JhbCBOZXQgTmFtZWA8IS0tIC0tPuOAggoK6ZyA6KaB5a+857q/55qE57uE57qn6KeE6IyD5ZCN5pe277yM55So5oyC5Zyo5a+857q/5LiK55qEIE5ldExhYmVsIOeahCBgcGFyZW50SWRgIOWFs+iBlOWvueW6lOeahCBgV2lyZWAg5p2h55uu44CCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50SWQ/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54i25Zu+5YWDIElE77yI5LuF5oyC5Zyo5a+857q/IC8g5oC757q/5LiK55qE572R57uc5qCH562+5pC65bim77yM5YC85Li65omA5bGe5a+857q/57uEIElE77yb5oKs5rWu5qCH562+55yB55Wl6K+l5a2X5q6177yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlSWRdKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuWbvuWFgyBJRAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uP10oLi9JU0NIX0RvY3VtZW50UmVnaW9uRWxlbWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8iOWZqOS7tuOAgee9kee7nOespuWPt+OAgee9kee7nOagh+etvuaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHQ/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5paH5pys5YaF5a6577yI5paH5pys44CB572R57uc5qCH562+5pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdHlwZV0oLi9JU0NIX0RvY3VtZW50UmVnaW9uRWxlbWVudC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfU291cmNlRWxlbWVudFR5cGVdKC4uL2VudW1zL0VTQ0hfU291cmNlRWxlbWVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCuWFg+e0oOexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3g/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6ZSa54K5IFgg5Z2Q5qCH77yI5Zmo5Lu244CB572R57uc56ym5Y+344CB572R57uc5qCH562+5pC65bim77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeT9dKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDplJrngrkgWSDlnZDmoIfvvIjlmajku7bjgIHnvZHnu5znrKblj7fjgIHnvZHnu5zmoIfnrb7mkLrluKbvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZGVzaWduYXRvcgoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQuZGVzaWduYXRvciBwcm9wZXJ0eQoK5L2N5Y+377yI5LuF5Zmo5Lu25YWD57Sg5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVzaWduYXRvcj86IHN0cmluZzsKYGBgCgojIyMgZ2VvbWV0cnkKCiMgSVNDSFxfRG9jdW1lbnRSZWdpb25FbGVtZW50Lmdlb21ldHJ5IHByb3BlcnR5Cgrlm77lvaLlh6DkvZXvvIjku4Xnn6nlvaLjgIHlnIblvaLjgIHlnIblvKfjgIHlpJrovrnlvaLlhYPntKDmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZW9tZXRyeT86IElTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeTsKYGBgCgojIyMgbGluZQoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQubGluZSBwcm9wZXJ0eQoK5oqY57q/54K55bqP5YiX77yI5LuF5a+857q/5YWD57Sg5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZT86IEFycmF5PEFycmF5PG51bWJlcj4+OwpgYGAKCiMjIyBtaXJyb3IKCiMgSVNDSFxfRG9jdW1lbnRSZWdpb25FbGVtZW50Lm1pcnJvciBwcm9wZXJ0eQoK5piv5ZCm6ZWc5YOP77yI5Zmo5Lu244CB572R57uc56ym5Y+35pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWlycm9yPzogYm9vbGVhbjsKYGBgCgojIyMgbmV0CgojIElTQ0hcX0RvY3VtZW50UmVnaW9uRWxlbWVudC5uZXQgcHJvcGVydHkKCue9kee7nOWQjeensO+8iOWvvOe6v+OAgee9kee7nOagh+etvuOAgee9kee7nOespuWPt+aQuuW4pu+8iQoKLSDlr7znur/vvJrlt6XnqIsgQVNUIOeahOe7hOe6p+inhOiMg+WQje+8iEFTVCDmnKrlsLHnu6rml7bpgIDlm57lr7znur/nu4Tkv53lrZjnmoTnvZHnu5zlkI3vvInvvIzlj6/og73ljIXlkKvot6jpobXliY3nvIAgLyBJL04g5pi+56S65pS55YaZ77ybIC0g572R57uc5qCH562+77ya6K+l5qCH562+6Ieq6Lqr55qE5rqQ56CB5Y6f5YC877yI5L+d55WZIGB+Li4ufmAg5LiK5YiS57q/5qCH6K6w77yJ77yM5LiO5omA5bGe5a+857q/55qE57uE57qn5ZCN5Y+v6IO95LiN5ZCM77ybIC0g572R57uc56ym5Y+377yaYE5hbWVgIOS8mOWFiO+8jOepuuaXtuWbnumAgCBgR2xvYmFsIE5ldCBOYW1lYDwhLS0gLS0+44CCCgrpnIDopoHlr7znur/nmoTnu4Tnuqfop4TojIPlkI3ml7bvvIznlKjmjILlnKjlr7znur/kuIrnmoQgTmV0TGFiZWwg55qEIGBwYXJlbnRJZGAg5YWz6IGU5a+55bqU55qEIGBXaXJlYCDmnaHnm67jgIIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXQ/OiBzdHJpbmc7CmBgYAoKIyMjIHBhcmVudGlkCgojIElTQ0hcX0RvY3VtZW50UmVnaW9uRWxlbWVudC5wYXJlbnRJZCBwcm9wZXJ0eQoK54i25Zu+5YWDIElE77yI5LuF5oyC5Zyo5a+857q/IC8g5oC757q/5LiK55qE572R57uc5qCH562+5pC65bim77yM5YC85Li65omA5bGe5a+857q/57uEIElE77yb5oKs5rWu5qCH562+55yB55Wl6K+l5a2X5q6177yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFyZW50SWQ/OiBzdHJpbmc7CmBgYAoKIyMjIHByaW1pdGl2ZWlkCgojIElTQ0hcX0RvY3VtZW50UmVnaW9uRWxlbWVudC5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK5Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCgojIyMgcm90YXRpb24KCiMgSVNDSFxfRG9jdW1lbnRSZWdpb25FbGVtZW50LnJvdGF0aW9uIHByb3BlcnR5Cgrml4vovazop5LluqbvvIjlmajku7bjgIHnvZHnu5znrKblj7fjgIHnvZHnu5zmoIfnrb7mkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgdGV4dAoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQudGV4dCBwcm9wZXJ0eQoK5paH5pys5YaF5a6577yI5paH5pys44CB572R57uc5qCH562+5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdGV4dD86IHN0cmluZzsKYGBgCgojIyMgdHlwZQoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQudHlwZSBwcm9wZXJ0eQoK5YWD57Sg57G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogRVNDSF9Tb3VyY2VFbGVtZW50VHlwZTsKYGBgCgojIyMgeAoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQueCBwcm9wZXJ0eQoK6ZSa54K5IFgg5Z2Q5qCH77yI5Zmo5Lu244CB572R57uc56ym5Y+344CB572R57uc5qCH562+5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkVsZW1lbnQueSBwcm9wZXJ0eQoK6ZSa54K5IFkg5Z2Q5qCH77yI5Zmo5Lu244CB572R57uc56ym5Y+344CB572R57uc5qCH562+5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# ISCH\_DocumentRegionElement interface
+
+区域查询结果条目
+
+## Signature
+
+```typescript
+interface ISCH_DocumentRegionElement
+```
+
+## Remarks
+
+只返回粗粒度业务属性，不含字体、颜色、线型；图形元素返回 [geometry](./ISCH_DocumentRegionGeometry.md)<!-- -->，文本元素返回 `text`<!-- -->。 `NetLabel` 的 [primitiveId](./ISCH_DocumentRegionElement.md) 可直接用于 `sch_SourcePrimitiveAttribute.updateNetLabel` / `removeNetLabel`<!-- -->； `NetFlag` 的 [primitiveId](./ISCH_DocumentRegionElement.md) 可直接用于 `sch_SourcePrimitiveComponent.removeNetFlag`<!-- -->。
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 位号（仅器件元素携带）
+
+</td></tr>
+<tr><td>
+
+[geometry?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_DocumentRegionGeometry](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+_(Optional)_ 图形几何（仅矩形、圆形、圆弧、多边形元素携带）
+
+</td></tr>
+<tr><td>
+
+[line?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+_(Optional)_ 折线点序列（仅导线元素携带）
+
+</td></tr>
+<tr><td>
+
+[mirror?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像（器件、网络符号携带）
+
+</td></tr>
+<tr><td>
+
+[net?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称（导线、网络标签、网络符号携带）
+
+- 导线：工程 AST 的组级规范名（AST 未就绪时退回导线组保存的网络名），可能包含跨页前缀 / I/N 显示改写； - 网络标签：该标签自身的源码原值（保留 `~...~` 上划线标记），与所属导线的组级名可能不同； - 网络符号：`Name` 优先，空时回退 `Global Net Name`<!-- -->。
+
+需要导线的组级规范名时，用挂在导线上的 NetLabel 的 `parentId` 关联对应的 `Wire` 条目。
+
+</td></tr>
+<tr><td>
+
+[parentId?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 父图元 ID（仅挂在导线 / 总线上的网络标签携带，值为所属导线组 ID；悬浮标签省略该字段）
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+图元 ID
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（器件、网络符号、网络标签携带）
+
+</td></tr>
+<tr><td>
+
+[text?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 文本内容（文本、网络标签携带）
+
+</td></tr>
+<tr><td>
+
+[type](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_SourceElementType](../enums/ESCH_SourceElementType.md)
+
+</td><td>
+
+元素类型
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 锚点 X 坐标（器件、网络符号、网络标签携带）
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_DocumentRegionElement.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 锚点 Y 坐标（器件、网络符号、网络标签携带）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_DocumentRegionElement.designator property
+
+位号（仅器件元素携带）
+
+## Signature
+
+```typescript
+designator?: string;
+```
+
+### geometry
+
+# ISCH\_DocumentRegionElement.geometry property
+
+图形几何（仅矩形、圆形、圆弧、多边形元素携带）
+
+## Signature
+
+```typescript
+geometry?: ISCH_DocumentRegionGeometry;
+```
+
+### line
+
+# ISCH\_DocumentRegionElement.line property
+
+折线点序列（仅导线元素携带）
+
+## Signature
+
+```typescript
+line?: Array<Array<number>>;
+```
+
+### mirror
+
+# ISCH\_DocumentRegionElement.mirror property
+
+是否镜像（器件、网络符号携带）
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### net
+
+# ISCH\_DocumentRegionElement.net property
+
+网络名称（导线、网络标签、网络符号携带）
+
+- 导线：工程 AST 的组级规范名（AST 未就绪时退回导线组保存的网络名），可能包含跨页前缀 / I/N 显示改写； - 网络标签：该标签自身的源码原值（保留 `~...~` 上划线标记），与所属导线的组级名可能不同； - 网络符号：`Name` 优先，空时回退 `Global Net Name`<!-- -->。
+
+需要导线的组级规范名时，用挂在导线上的 NetLabel 的 `parentId` 关联对应的 `Wire` 条目。
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### parentid
+
+# ISCH\_DocumentRegionElement.parentId property
+
+父图元 ID（仅挂在导线 / 总线上的网络标签携带，值为所属导线组 ID；悬浮标签省略该字段）
+
+## Signature
+
+```typescript
+parentId?: string;
+```
+
+### primitiveid
+
+# ISCH\_DocumentRegionElement.primitiveId property
+
+图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### rotation
+
+# ISCH\_DocumentRegionElement.rotation property
+
+旋转角度（器件、网络符号、网络标签携带）
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### text
+
+# ISCH\_DocumentRegionElement.text property
+
+文本内容（文本、网络标签携带）
+
+## Signature
+
+```typescript
+text?: string;
+```
+
+### type
+
+# ISCH\_DocumentRegionElement.type property
+
+元素类型
+
+## Signature
+
+```typescript
+type: ESCH_SourceElementType;
+```
+
+### x
+
+# ISCH\_DocumentRegionElement.x property
+
+锚点 X 坐标（器件、网络符号、网络标签携带）
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_DocumentRegionElement.y property
+
+锚点 Y 坐标（器件、网络符号、网络标签携带）
+
+## Signature
+
+```typescript
+y?: number;
+```

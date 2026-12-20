@@ -1,1 +1,11 @@
-IyBUS2V5ZWRFbGVtZW50SWQg5qGI5L6LCgojIyDkvb/nlKjnpLrkvosKCuaaguaXoOekuuS+i+OAggoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUkVGRVJFTkNFIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1JFRkVSRU5DRS90LWtleWVkLWVsZW1lbnQtaWQubWQpCgo=
+# TKeyedElementId 案例
+
+## 使用示例
+
+暂无示例。
+
+## 返回文档
+
+- [返回 REFERENCE 汇总](../../documents/REFERENCE.md)
+- [查看图元定义](../../primitives/REFERENCE/t-keyed-element-id.md)
+

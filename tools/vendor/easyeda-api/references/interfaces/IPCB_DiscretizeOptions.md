@@ -1,1 +1,65 @@
-IyBJUENCXF9EaXNjcmV0aXplT3B0aW9ucyBpbnRlcmZhY2UKCkRpc2NyZXRpemF0aW9uIG9wdGlvbnMKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9EaXNjcmV0aXplT3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbdG9sZXJhbmNlP10oLi9JUENCX0Rpc2NyZXRpemVPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bym6auY5a655beu77yM5Y2z5bynL+absue6v+iiq+W8pu+8iOebuOmCu+emu+aVo+eCuei/nue6v++8iei/keS8vOaXtuWFgeiuuOeahOacgOWkp+WBj+W3rgoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyB0b2xlcmFuY2UKCiMgSVBDQlxfRGlzY3JldGl6ZU9wdGlvbnMudG9sZXJhbmNlIHByb3BlcnR5CgrlvKbpq5jlrrnlt67vvIzljbPlvKcv5puy57q/6KKr5bym77yI55u46YK756a75pWj54K56L+e57q/77yJ6L+R5Ly85pe25YWB6K6455qE5pyA5aSn5YGP5beuCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdG9sZXJhbmNlPzogbnVtYmVyOwpgYGAKCiMjIFJlbWFya3MKCuWuueW3rui2iuWwj++8jOemu+aVo+eCuei2iuWvhumbhu+8jOWvueabsue6v+i/keS8vOi2iueyvuehru+8m+WNleS9jeS4juWkmui+ueW9ouWdkOagh+S4gOiHtAo=
+# IPCB\_DiscretizeOptions interface
+
+Discretization options
+
+## Signature
+
+```typescript
+interface IPCB_DiscretizeOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[tolerance?](./IPCB_DiscretizeOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 弦高容差，即弧/曲线被弦（相邻离散点连线）近似时允许的最大偏差
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### tolerance
+
+# IPCB\_DiscretizeOptions.tolerance property
+
+弦高容差，即弧/曲线被弦（相邻离散点连线）近似时允许的最大偏差
+
+## Signature
+
+```typescript
+tolerance?: number;
+```
+
+## Remarks
+
+容差越小，离散点越密集，对曲线近似越精确；单位与多边形坐标一致

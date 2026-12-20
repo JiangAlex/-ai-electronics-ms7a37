@@ -1,1 +1,15 @@
-IyBUUGNiUG9seSDmoYjkvosKCiMjIOS9v+eUqOekuuS+iwoKIyMjIOekuuS+iyAxCgpgYGAKeyJ0eXBlIjoiUE9MWSIsInRpY2tldCI6MTYsImlkIjoiMTZiN2M0YTFlOWQyYjZmOCJ9fHx7InBhcnRpdGlvbklkIjoiIiwiZ3JvdXBJZCI6IjAiLCJuZXROYW1lIjoiIiwibGF5ZXJJZCI6MSwid2lkdGgiOjEwLCJwYXRoIjpbIlIiLDEwMCwyMDAsMzAwLDMwMCwwLDBdLCJwb2x5VHlwZSI6Ik5PUk1BTCIsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MTF9CmBgYAoKIyMg6L+U5Zue5paH5qGjCgotIFvov5Tlm54gUENCIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1BDQi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1BDQi9wb2x5Lm1kKQoK
+# TPcbPoly 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"POLY","ticket":16,"id":"16b7c4a1e9d2b6f8"}||{"partitionId":"","groupId":"0","netName":"","layerId":1,"width":10,"path":["R",100,200,300,300,0,0],"polyType":"NORMAL","locked":false,"zIndex":11}
+```
+
+## 返回文档
+
+- [返回 PCB 汇总](../../documents/PCB.md)
+- [查看图元定义](../../primitives/PCB/poly.md)
+

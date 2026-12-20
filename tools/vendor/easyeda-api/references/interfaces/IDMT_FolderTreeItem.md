@@ -1,1 +1,256 @@
-IyBJRE1UXF9Gb2xkZXJUcmVlSXRlbSBpbnRlcmZhY2UKCuaWh+S7tuWkueagkeiKgueCueWxnuaApwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJRE1UX0ZvbGRlclRyZWVJdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjaGlsZHJlbkZvbGRlcnNdKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSURNVFxfRm9sZGVyVHJlZUl0ZW1dKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK5a2Q5paH5Lu25aS55YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVzY3JpcHRpb24/XSguL0lETVRfRm9sZGVyVHJlZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmlofku7blpLnmj4/ov7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltpdGVtVHlwZV0oLi9JRE1UX0ZvbGRlclRyZWVJdGVtLm1kKQoKPC90ZD48dGQ+CgpgcmVhZG9ubHlgCgo8L3RkPjx0ZD4KCltFRE1UXF9JdGVtVHlwZS5GT0xERVJdKC4uL2VudW1zL0VETVRfSXRlbVR5cGUubWQpCgo8L3RkPjx0ZD4KCumhueebruexu+WeiwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25hbWVdKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5paH5Lu25aS55ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFyZW50Rm9sZGVyVXVpZF0oLi9JRE1UX0ZvbGRlclRyZWVJdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgrniLbmlofku7blpLkgVVVJRO+8jOetieS6jiBbdGVhbVV1aWRdKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCkg5pe26KGo56S65Zui6Zif5LiL55qE5LiA57qn5paH5Lu25aS5Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdHNdKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtbSURNVFxfV29ya3NwYWNlVHJlZVByb2plY3RJdGVtXSguLi90eXBlcy9JRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbS5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoK55u05o6l5oyC5Zyo5b2T5YmN5paH5Lu25aS55LiL55qE5bel56iL5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdGVhbVV1aWRdKC4vSURNVF9Gb2xkZXJUcmVlSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK5omA5bGe5Zui6ZifIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1dWlkXSguL0lETVRfRm9sZGVyVHJlZUl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuaWh+S7tuWkuSBVVUlECgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNoaWxkcmVuZm9sZGVycwoKIyBJRE1UXF9Gb2xkZXJUcmVlSXRlbS5jaGlsZHJlbkZvbGRlcnMgcHJvcGVydHkKCuWtkOaWh+S7tuWkueWIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoaWxkcmVuRm9sZGVyczogQXJyYXk8SURNVF9Gb2xkZXJUcmVlSXRlbT47CmBgYAoKIyMjIGRlc2NyaXB0aW9uCgojIElETVRcX0ZvbGRlclRyZWVJdGVtLmRlc2NyaXB0aW9uIHByb3BlcnR5Cgrmlofku7blpLnmj4/ov7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNjcmlwdGlvbj86IHN0cmluZzsKYGBgCgojIyMgaXRlbXR5cGUKCiMgSURNVFxfRm9sZGVyVHJlZUl0ZW0uaXRlbVR5cGUgcHJvcGVydHkKCumhueebruexu+WeiwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJlYWRvbmx5IGl0ZW1UeXBlOiBFRE1UX0l0ZW1UeXBlLkZPTERFUjsKYGBgCgojIyMgbmFtZQoKIyBJRE1UXF9Gb2xkZXJUcmVlSXRlbS5uYW1lIHByb3BlcnR5Cgrmlofku7blpLnlkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHBhcmVudGZvbGRlcnV1aWQKCiMgSURNVFxfRm9sZGVyVHJlZUl0ZW0ucGFyZW50Rm9sZGVyVXVpZCBwcm9wZXJ0eQoK54i25paH5Lu25aS5IFVVSUTvvIznrYnkuo4gW3RlYW1VdWlkXSguL0lETVRfRm9sZGVyVHJlZUl0ZW0ubWQpIOaXtuihqOekuuWboumYn+S4i+eahOS4gOe6p+aWh+S7tuWkuQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhcmVudEZvbGRlclV1aWQ6IHN0cmluZzsKYGBgCgojIyMgcHJvamVjdHMKCiMgSURNVFxfRm9sZGVyVHJlZUl0ZW0ucHJvamVjdHMgcHJvcGVydHkKCuebtOaOpeaMguWcqOW9k+WJjeaWh+S7tuWkueS4i+eahOW3peeoi+WIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RzOiBBcnJheTxJRE1UX1dvcmtzcGFjZVRyZWVQcm9qZWN0SXRlbT47CmBgYAoKIyMgUmVtYXJrcwoK5LiN5ZCrIGBkYXRhYCAvIGBkZXNjcmlwdGlvbmAgLyBgY29sbGFib3JhdGlvbk1vZGVgPCEtLSAtLT7vvIzor6bop4EgW2dldFdvcmtzcGFjZVRyZWVdKC4uL2NsYXNzZXMvRE1UX1dvcmtzcGFjZS5tZCkKCiMjIyB0ZWFtdXVpZAoKIyBJRE1UXF9Gb2xkZXJUcmVlSXRlbS50ZWFtVXVpZCBwcm9wZXJ0eQoK5omA5bGe5Zui6ZifIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZWFtVXVpZDogc3RyaW5nOwpgYGAKCiMjIyB1dWlkCgojIElETVRcX0ZvbGRlclRyZWVJdGVtLnV1aWQgcHJvcGVydHkKCuaWh+S7tuWkuSBVVUlECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXVpZDogc3RyaW5nOwpgYGAK
+# IDMT\_FolderTreeItem interface
+
+文件夹树节点属性
+
+## Signature
+
+```typescript
+interface IDMT_FolderTreeItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[childrenFolders](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_FolderTreeItem](./IDMT_FolderTreeItem.md)<!-- -->&gt;
+
+</td><td>
+
+子文件夹列表
+
+</td></tr>
+<tr><td>
+
+[description?](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 文件夹描述
+
+</td></tr>
+<tr><td>
+
+[itemType](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+`readonly`
+
+</td><td>
+
+[EDMT\_ItemType.FOLDER](../enums/EDMT_ItemType.md)
+
+</td><td>
+
+项目类型
+
+</td></tr>
+<tr><td>
+
+[name](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文件夹名称
+
+</td></tr>
+<tr><td>
+
+[parentFolderUuid](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+父文件夹 UUID，等于 [teamUuid](./IDMT_FolderTreeItem.md) 时表示团队下的一级文件夹
+
+</td></tr>
+<tr><td>
+
+[projects](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[IDMT\_WorkspaceTreeProjectItem](../types/IDMT_WorkspaceTreeProjectItem.md)<!-- -->&gt;
+
+</td><td>
+
+直接挂在当前文件夹下的工程列表
+
+</td></tr>
+<tr><td>
+
+[teamUuid](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+所属团队 UUID
+
+</td></tr>
+<tr><td>
+
+[uuid](./IDMT_FolderTreeItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+文件夹 UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### childrenfolders
+
+# IDMT\_FolderTreeItem.childrenFolders property
+
+子文件夹列表
+
+## Signature
+
+```typescript
+childrenFolders: Array<IDMT_FolderTreeItem>;
+```
+
+### description
+
+# IDMT\_FolderTreeItem.description property
+
+文件夹描述
+
+## Signature
+
+```typescript
+description?: string;
+```
+
+### itemtype
+
+# IDMT\_FolderTreeItem.itemType property
+
+项目类型
+
+## Signature
+
+```typescript
+readonly itemType: EDMT_ItemType.FOLDER;
+```
+
+### name
+
+# IDMT\_FolderTreeItem.name property
+
+文件夹名称
+
+## Signature
+
+```typescript
+name: string;
+```
+
+### parentfolderuuid
+
+# IDMT\_FolderTreeItem.parentFolderUuid property
+
+父文件夹 UUID，等于 [teamUuid](./IDMT_FolderTreeItem.md) 时表示团队下的一级文件夹
+
+## Signature
+
+```typescript
+parentFolderUuid: string;
+```
+
+### projects
+
+# IDMT\_FolderTreeItem.projects property
+
+直接挂在当前文件夹下的工程列表
+
+## Signature
+
+```typescript
+projects: Array<IDMT_WorkspaceTreeProjectItem>;
+```
+
+## Remarks
+
+不含 `data` / `description` / `collaborationMode`<!-- -->，详见 [getWorkspaceTree](../classes/DMT_Workspace.md)
+
+### teamuuid
+
+# IDMT\_FolderTreeItem.teamUuid property
+
+所属团队 UUID
+
+## Signature
+
+```typescript
+teamUuid: string;
+```
+
+### uuid
+
+# IDMT\_FolderTreeItem.uuid property
+
+文件夹 UUID
+
+## Signature
+
+```typescript
+uuid: string;
+```

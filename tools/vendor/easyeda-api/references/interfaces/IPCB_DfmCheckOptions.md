@@ -1,1 +1,61 @@
-IyBJUENCXF9EZm1DaGVja09wdGlvbnMgaW50ZXJmYWNlCgpERk0g5qOA5p+l5YWl5Y+CCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfRGZtQ2hlY2tPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltydWxlcz9dKC4vSVBDQl9EZm1DaGVja09wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Y+C5LiO5qOA5p+l55qE6KeE5YiZ5ZCN56ew5pWw57uE77yM5LiN5Lyg5YWl5YiZ5qOA5p+l5YWo6YOo5Y+v55So6KeE5YiZCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHJ1bGVzCgojIElQQ0JcX0RmbUNoZWNrT3B0aW9ucy5ydWxlcyBwcm9wZXJ0eQoK5Y+C5LiO5qOA5p+l55qE6KeE5YiZ5ZCN56ew5pWw57uE77yM5LiN5Lyg5YWl5YiZ5qOA5p+l5YWo6YOo5Y+v55So6KeE5YiZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcnVsZXM/OiBBcnJheTxzdHJpbmc+OwpgYGAK
+# IPCB\_DfmCheckOptions interface
+
+DFM 检查入参
+
+## Signature
+
+```typescript
+interface IPCB_DfmCheckOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[rules?](./IPCB_DfmCheckOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+_(Optional)_ 参与检查的规则名称数组，不传入则检查全部可用规则
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### rules
+
+# IPCB\_DfmCheckOptions.rules property
+
+参与检查的规则名称数组，不传入则检查全部可用规则
+
+## Signature
+
+```typescript
+rules?: Array<string>;
+```

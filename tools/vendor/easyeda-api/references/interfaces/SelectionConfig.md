@@ -1,1 +1,358 @@
-IyBTZWxlY3Rpb25Db25maWcgaW50ZXJmYWNlCgrpgInmi6nphY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgU2VsZWN0aW9uQ29uZmlnCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KClthbGlnbj9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltBbGlnbl0oLi4vdHlwZXMvQWxpZ24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDli77pgInmoYbliJflr7npvZDvvIzpu5jorqQgJ2xlZnQnCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2hlY2tib3hDb2x1bW5XaWR0aD9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Yu+6YCJ5qGG5YiX5a695bqm77yM6buY6K6kIDMwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3RybFNlbGVjdD9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuaUr+aMgSBDdHJsIOWkmumAie+8jOm7mOiupCB0cnVlCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGVmYXVsdFNlbGVjdGVkS2V5cz9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZ1xbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmdnuWPl+aOp++8muWIneWni+mAieS4reihjCBrZXkg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZGlzYWJsZWRDaGVja2JveEtleXM/XSguL1NlbGVjdGlvbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmdcW1xdCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnpoHnlKjli77pgInmoYbnmoTooYwga2V5IOWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rpc2FibGVkU2VsZWN0S2V5cz9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZ1xbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOS4jeWPr+mAieeahOihjCBrZXkg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb25DaGFuZ2U/XSguL1NlbGVjdGlvbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooaW5mbzogeyBzZWxlY3RlZEtleXM6IHN0cmluZ1xbXF07IHNlbGVjdGVkUm93czogW1JpY2hUYWJsZVJvd10oLi4vdHlwZXMvUmljaFRhYmxlUm93Lm1kKTwhLS0gLS0+XFtcXTsgZGV0YWlsOiB7IGFjdGlvbjogJ3NlbGVjdCcgXHwgJ3Vuc2VsZWN0JyBcfCAnc2VsZWN0QWxsJyBcfCAnY2xlYXInOyByb3c/OiBbUmljaFRhYmxlUm93XSguLi90eXBlcy9SaWNoVGFibGVSb3cubWQpPCEtLSAtLT47IHRyaWdnZXJGcm9tQ2hlY2s/OiBib29sZWFuIH0gfSkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YCJ5oup5Y+Y5pu06YCa55+l77yI5Y+X5o6n5qih5byP5b+F5Lyg77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcmFuZ2VTZWxlY3Q/XSguL1NlbGVjdGlvbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKblkK/nlKggQ3RybC9TaGlmdCDojIPlm7TpgInmi6nvvIzpu5jorqQgZmFsc2XvvIh0eXBlPW11bHRpcGxlIOaXtuWPr+W8gOWQr++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NlbGVjdGVkS2V5cz9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZ1xbXF0KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPl+aOp++8muWklumDqOe7tOaKpOeahOmAieS4reihjCBrZXkg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2VsZWN0T25Sb3dDbGljaz9dKC4vU2VsZWN0aW9uQ29uZmlnLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNleWHu+ihjOaXtuaYr+WQpuinpuWPkemAieS4re+8iHR5cGU9c2luZ2xlIOaXtum7mOiupCB0cnVl77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2hpZnRTZWxlY3Q/XSguL1NlbGVjdGlvbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmlK/mjIEgU2hpZnQg6IyD5Zu06YCJ77yM6buY6K6kIHRydWUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL1NlbGVjdGlvbkNvbmZpZy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgonc2luZ2xlJyBcfCAnbXVsdGlwbGUnIFx8ICdjaGVja2JveCcKCjwvdGQ+PHRkPgoK6YCJ5oup5qih5byP77yaIC0gc2luZ2xl77ya5Y2V5Ye75Y2V6YCJ5LiA6KGMIC0gbXVsdGlwbGXvvJrljZXlh7sgKyBDdHJsL1NoaWZ0IOWkmumAiSAtIGNoZWNrYm9477ya5Yu+6YCJ5qGG5YiX77yI5Yu+6YCJ5LuF6YCa6L+HIGNoZWNrYm9477yM6KGM54K55Ye75LiN5pS55Y+Y5Yu+6YCJ77yJCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGFsaWduCgojIFNlbGVjdGlvbkNvbmZpZy5hbGlnbiBwcm9wZXJ0eQoK5Yu+6YCJ5qGG5YiX5a+56b2Q77yM6buY6K6kICdsZWZ0JwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmFsaWduPzogQWxpZ247CmBgYAoKIyMjIGNoZWNrYm94Y29sdW1ud2lkdGgKCiMgU2VsZWN0aW9uQ29uZmlnLmNoZWNrYm94Q29sdW1uV2lkdGggcHJvcGVydHkKCuWLvumAieahhuWIl+WuveW6pu+8jOm7mOiupCAzMAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNoZWNrYm94Q29sdW1uV2lkdGg/OiBudW1iZXI7CmBgYAoKIyMjIGN0cmxzZWxlY3QKCiMgU2VsZWN0aW9uQ29uZmlnLmN0cmxTZWxlY3QgcHJvcGVydHkKCuaYr+WQpuaUr+aMgSBDdHJsIOWkmumAie+8jOm7mOiupCB0cnVlCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3RybFNlbGVjdD86IGJvb2xlYW47CmBgYAoKIyMjIGRlZmF1bHRzZWxlY3RlZGtleXMKCiMgU2VsZWN0aW9uQ29uZmlnLmRlZmF1bHRTZWxlY3RlZEtleXMgcHJvcGVydHkKCumdnuWPl+aOp++8muWIneWni+mAieS4reihjCBrZXkg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGVmYXVsdFNlbGVjdGVkS2V5cz86IHN0cmluZ1tdOwpgYGAKCiMjIyBkaXNhYmxlZGNoZWNrYm94a2V5cwoKIyBTZWxlY3Rpb25Db25maWcuZGlzYWJsZWRDaGVja2JveEtleXMgcHJvcGVydHkKCuemgeeUqOWLvumAieahhueahOihjCBrZXkg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWRDaGVja2JveEtleXM/OiBzdHJpbmdbXTsKYGBgCgojIyMgZGlzYWJsZWRzZWxlY3RrZXlzCgojIFNlbGVjdGlvbkNvbmZpZy5kaXNhYmxlZFNlbGVjdEtleXMgcHJvcGVydHkKCuS4jeWPr+mAieeahOihjCBrZXkg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWRTZWxlY3RLZXlzPzogc3RyaW5nW107CmBgYAoKIyMjIG9uY2hhbmdlCgojIFNlbGVjdGlvbkNvbmZpZy5vbkNoYW5nZSBwcm9wZXJ0eQoK6YCJ5oup5Y+Y5pu06YCa55+l77yI5Y+X5o6n5qih5byP5b+F5Lyg77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25DaGFuZ2U/OiAoaW5mbzogeyBzZWxlY3RlZEtleXM6IHN0cmluZ1tdOyBzZWxlY3RlZFJvd3M6IFJpY2hUYWJsZVJvd1tdOyBkZXRhaWw6IHsgYWN0aW9uOiAnc2VsZWN0JyB8ICd1bnNlbGVjdCcgfCAnc2VsZWN0QWxsJyB8ICdjbGVhcic7IHJvdz86IFJpY2hUYWJsZVJvdzsgdHJpZ2dlckZyb21DaGVjaz86IGJvb2xlYW4gfSB9KSA9PiB2b2lkOwpgYGAKCiMjIyByYW5nZXNlbGVjdAoKIyBTZWxlY3Rpb25Db25maWcucmFuZ2VTZWxlY3QgcHJvcGVydHkKCuaYr+WQpuWQr+eUqCBDdHJsL1NoaWZ0IOiMg+WbtOmAieaLqe+8jOm7mOiupCBmYWxzZe+8iHR5cGU9bXVsdGlwbGUg5pe25Y+v5byA5ZCv77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcmFuZ2VTZWxlY3Q/OiBib29sZWFuOwpgYGAKCiMjIyBzZWxlY3RlZGtleXMKCiMgU2VsZWN0aW9uQ29uZmlnLnNlbGVjdGVkS2V5cyBwcm9wZXJ0eQoK5Y+X5o6n77ya5aSW6YOo57u05oqk55qE6YCJ5Lit6KGMIGtleSDliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWxlY3RlZEtleXM/OiBzdHJpbmdbXTsKYGBgCgojIyMgc2VsZWN0b25yb3djbGljawoKIyBTZWxlY3Rpb25Db25maWcuc2VsZWN0T25Sb3dDbGljayBwcm9wZXJ0eQoK5Y2V5Ye76KGM5pe25piv5ZCm6Kem5Y+R6YCJ5Lit77yIdHlwZT1zaW5nbGUg5pe26buY6K6kIHRydWXvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzZWxlY3RPblJvd0NsaWNrPzogYm9vbGVhbjsKYGBgCgojIyMgc2hpZnRzZWxlY3QKCiMgU2VsZWN0aW9uQ29uZmlnLnNoaWZ0U2VsZWN0IHByb3BlcnR5CgrmmK/lkKbmlK/mjIEgU2hpZnQg6IyD5Zu06YCJ77yM6buY6K6kIHRydWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaGlmdFNlbGVjdD86IGJvb2xlYW47CmBgYAoKIyMjIHR5cGUKCiMgU2VsZWN0aW9uQ29uZmlnLnR5cGUgcHJvcGVydHkKCumAieaLqeaooeW8j++8miAtIHNpbmdsZe+8muWNleWHu+WNlemAieS4gOihjCAtIG11bHRpcGxl77ya5Y2V5Ye7ICsgQ3RybC9TaGlmdCDlpJrpgIkgLSBjaGVja2JveO+8muWLvumAieahhuWIl++8iOWLvumAieS7hemAmui/hyBjaGVja2JveO+8jOihjOeCueWHu+S4jeaUueWPmOWLvumAie+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnR5cGU6ICdzaW5nbGUnIHwgJ211bHRpcGxlJyB8ICdjaGVja2JveCc7CmBgYAo=
+# SelectionConfig interface
+
+选择配置
+
+## Signature
+
+```typescript
+interface SelectionConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[align?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+[Align](../types/Align.md)
+
+</td><td>
+
+_(Optional)_ 勾选框列对齐，默认 'left'
+
+</td></tr>
+<tr><td>
+
+[checkboxColumnWidth?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 勾选框列宽度，默认 30
+
+</td></tr>
+<tr><td>
+
+[ctrlSelect?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否支持 Ctrl 多选，默认 true
+
+</td></tr>
+<tr><td>
+
+[defaultSelectedKeys?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+_(Optional)_ 非受控：初始选中行 key 列表
+
+</td></tr>
+<tr><td>
+
+[disabledCheckboxKeys?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+_(Optional)_ 禁用勾选框的行 key 列表
+
+</td></tr>
+<tr><td>
+
+[disabledSelectKeys?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+_(Optional)_ 不可选的行 key 列表
+
+</td></tr>
+<tr><td>
+
+[onChange?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+(info: { selectedKeys: string\[\]; selectedRows: [RichTableRow](../types/RichTableRow.md)<!-- -->\[\]; detail: { action: 'select' \| 'unselect' \| 'selectAll' \| 'clear'; row?: [RichTableRow](../types/RichTableRow.md)<!-- -->; triggerFromCheck?: boolean } }) =&gt; void
+
+</td><td>
+
+_(Optional)_ 选择变更通知（受控模式必传）
+
+</td></tr>
+<tr><td>
+
+[rangeSelect?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否启用 Ctrl/Shift 范围选择，默认 false（type=multiple 时可开启）
+
+</td></tr>
+<tr><td>
+
+[selectedKeys?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+_(Optional)_ 受控：外部维护的选中行 key 列表
+
+</td></tr>
+<tr><td>
+
+[selectOnRowClick?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 单击行时是否触发选中（type=single 时默认 true）
+
+</td></tr>
+<tr><td>
+
+[shiftSelect?](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否支持 Shift 范围选，默认 true
+
+</td></tr>
+<tr><td>
+
+[type](./SelectionConfig.md)
+
+</td><td>
+
+</td><td>
+
+'single' \| 'multiple' \| 'checkbox'
+
+</td><td>
+
+选择模式： - single：单击单选一行 - multiple：单击 + Ctrl/Shift 多选 - checkbox：勾选框列（勾选仅通过 checkbox，行点击不改变勾选）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### align
+
+# SelectionConfig.align property
+
+勾选框列对齐，默认 'left'
+
+## Signature
+
+```typescript
+align?: Align;
+```
+
+### checkboxcolumnwidth
+
+# SelectionConfig.checkboxColumnWidth property
+
+勾选框列宽度，默认 30
+
+## Signature
+
+```typescript
+checkboxColumnWidth?: number;
+```
+
+### ctrlselect
+
+# SelectionConfig.ctrlSelect property
+
+是否支持 Ctrl 多选，默认 true
+
+## Signature
+
+```typescript
+ctrlSelect?: boolean;
+```
+
+### defaultselectedkeys
+
+# SelectionConfig.defaultSelectedKeys property
+
+非受控：初始选中行 key 列表
+
+## Signature
+
+```typescript
+defaultSelectedKeys?: string[];
+```
+
+### disabledcheckboxkeys
+
+# SelectionConfig.disabledCheckboxKeys property
+
+禁用勾选框的行 key 列表
+
+## Signature
+
+```typescript
+disabledCheckboxKeys?: string[];
+```
+
+### disabledselectkeys
+
+# SelectionConfig.disabledSelectKeys property
+
+不可选的行 key 列表
+
+## Signature
+
+```typescript
+disabledSelectKeys?: string[];
+```
+
+### onchange
+
+# SelectionConfig.onChange property
+
+选择变更通知（受控模式必传）
+
+## Signature
+
+```typescript
+onChange?: (info: { selectedKeys: string[]; selectedRows: RichTableRow[]; detail: { action: 'select' | 'unselect' | 'selectAll' | 'clear'; row?: RichTableRow; triggerFromCheck?: boolean } }) => void;
+```
+
+### rangeselect
+
+# SelectionConfig.rangeSelect property
+
+是否启用 Ctrl/Shift 范围选择，默认 false（type=multiple 时可开启）
+
+## Signature
+
+```typescript
+rangeSelect?: boolean;
+```
+
+### selectedkeys
+
+# SelectionConfig.selectedKeys property
+
+受控：外部维护的选中行 key 列表
+
+## Signature
+
+```typescript
+selectedKeys?: string[];
+```
+
+### selectonrowclick
+
+# SelectionConfig.selectOnRowClick property
+
+单击行时是否触发选中（type=single 时默认 true）
+
+## Signature
+
+```typescript
+selectOnRowClick?: boolean;
+```
+
+### shiftselect
+
+# SelectionConfig.shiftSelect property
+
+是否支持 Shift 范围选，默认 true
+
+## Signature
+
+```typescript
+shiftSelect?: boolean;
+```
+
+### type
+
+# SelectionConfig.type property
+
+选择模式： - single：单击单选一行 - multiple：单击 + Ctrl/Shift 多选 - checkbox：勾选框列（勾选仅通过 checkbox，行点击不改变勾选）
+
+## Signature
+
+```typescript
+type: 'single' | 'multiple' | 'checkbox';
+```

@@ -1,1 +1,17 @@
-IyBTQ0hcX1NvdXJjZURyYyBjbGFzcwoK5Y6f55CG5Zu+ICZhbXA7IOespuWPtyAvIOa6kOaVsOaNriBEUkMg57G7CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2xhc3MgU0NIX1NvdXJjZURyYwpgYGAKCiMjIFJlbWFya3MKCuaPkOS+m+a6kOaVsOaNruWxgueahOS4muWKoeinhOWImeajgOafpe+8jOWIpOWumumYiOWAvOWxnuWGhemDqOmAu+i+ke+8jOS4jei/m+WPguaVsOOAgeS4jei/lOWbnuW3ruWAvAoKXCpcKuW9k+WJjeS4uuWNoOS9jeWunueOsFwqXCrvvJrmiYDmnInmlrnms5XlnYfov5Tlm54gW05PVFxfSU1QTEVNRU5URURdKC4uL2VudW1zL0VTQ0hfU291cmNlRXJyb3JDb2RlLm1kKTwhLS0gLS0+77ybIOaWueazlSBKU0RvYyDkuK3liJflh7rnmoTkuJrliqHplJnor6/noIHmmK/mnKrmnaXlrp7njrDnm67moIfvvIzlvZPliY3kuI3kvJrov5Tlm54KCuacrOexu+aOpeWPo+aYr+W8uuWItuW8guatpeiQveebmOeahO+8muiwg+eUqOi/lOWbnuW5tuS4jeihqOekuuaVsOaNruW3suiQveebmOeUn+aViO+8jCDntKfmjqXnnYDosIPnlKjlhbblroPmjqXlj6PvvIjlsKTlhbbmmK/or7vlj5bnsbvvvInlj6/og73mi7/liLDlsJrmnKrmm7TmlrDnmoTmlbDmja4=
+# SCH\_SourceDrc class
+
+原理图 &amp; 符号 / 源数据 DRC 类
+
+## Signature
+
+```typescript
+class SCH_SourceDrc
+```
+
+## Remarks
+
+提供源数据层的业务规则检查，判定阈值属内部逻辑，不进参数、不返回差值
+
+\*\*当前为占位实现\*\*：所有方法均返回 [NOT\_IMPLEMENTED](../enums/ESCH_SourceErrorCode.md)<!-- -->； 方法 JSDoc 中列出的业务错误码是未来实现目标，当前不会返回
+
+本类接口是强制异步落盘的：调用返回并不表示数据已落盘生效， 紧接着调用其它接口（尤其是读取类）可能拿到尚未更新的数据

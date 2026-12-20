@@ -1,1 +1,254 @@
-IyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkdlb21ldHJ5IGludGVyZmFjZQoK5Yy65Z+f5p+l6K+i5Zu+5b2i5Yeg5L2VCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeQpgYGAKCiMjIFJlbWFya3MKCuS7heWbvuW9ouWFg+e0oOaQuuW4pu+8jOWQhOWbvuWFg+WPquWhq+WFtuWvueW6lOWtl+aute+8muefqeW9ouWhqyBgeGAgLyBgeWAgLyBgd2lkdGhgIC8gYGhlaWdodGA8IS0tIC0tPu+8jOWchuW9ouWhqyBgY3hgIC8gYGN5YCAvIGByYWRpdXNgPCEtLSAtLT7vvIzlnIblvKfkuI7lpJrovrnlvaLloasgYHBvaW50c2AKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY3g/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWchuW/gyBYIOWdkOagh++8iOS7heWchuW9ouaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2N5P10oLi9JU0NIX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlnIblv4MgWSDlnZDmoIfvvIjku4XlnIblvaLmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltoZWlnaHQ/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOefqeW9oumrmOW6pu+8iOS7heefqeW9ouaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3BvaW50cz9dKC4vSVNDSF9Eb2N1bWVudFJlZ2lvbkdlb21ldHJ5Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O0FycmF5Jmx0O251bWJlciZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDngrnluo/liJfvvIjku4XlnIblvKfkuI7lpJrovrnlvaLmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyYWRpdXM/XSguL0lTQ0hfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWNiuW+hO+8iOS7heWchuW9ouaQuuW4pu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3dpZHRoP10oLi9JU0NIX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnn6nlvaLlrr3luqbvvIjku4Xnn6nlvaLmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt4P10oLi9JU0NIX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnn6nlvaIgWCDlnZDmoIfvvIjku4Xnn6nlvaLmkLrluKbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JU0NIX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnn6nlvaIgWSDlnZDmoIfvvIjku4Xnn6nlvaLmkLrluKbvvIkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY3gKCiMgSVNDSFxfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5jeCBwcm9wZXJ0eQoK5ZyG5b+DIFgg5Z2Q5qCH77yI5LuF5ZyG5b2i5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3g/OiBudW1iZXI7CmBgYAoKIyMjIGN5CgojIElTQ0hcX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkuY3kgcHJvcGVydHkKCuWchuW/gyBZIOWdkOagh++8iOS7heWchuW9ouaQuuW4pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmN5PzogbnVtYmVyOwpgYGAKCiMjIyBoZWlnaHQKCiMgSVNDSFxfRG9jdW1lbnRSZWdpb25HZW9tZXRyeS5oZWlnaHQgcHJvcGVydHkKCuefqeW9oumrmOW6pu+8iOS7heefqeW9ouaQuuW4pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgcG9pbnRzCgojIElTQ0hcX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkucG9pbnRzIHByb3BlcnR5Cgrngrnluo/liJfvvIjku4XlnIblvKfkuI7lpJrovrnlvaLmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwb2ludHM/OiBBcnJheTxBcnJheTxudW1iZXI+PjsKYGBgCgojIyMgcmFkaXVzCgojIElTQ0hcX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkucmFkaXVzIHByb3BlcnR5CgrljYrlvoTvvIjku4XlnIblvaLmkLrluKbvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyYWRpdXM/OiBudW1iZXI7CmBgYAoKIyMjIHdpZHRoCgojIElTQ0hcX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkud2lkdGggcHJvcGVydHkKCuefqeW9ouWuveW6pu+8iOS7heefqeW9ouaQuuW4pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CndpZHRoPzogbnVtYmVyOwpgYGAKCiMjIyB4CgojIElTQ0hcX0RvY3VtZW50UmVnaW9uR2VvbWV0cnkueCBwcm9wZXJ0eQoK55+p5b2iIFgg5Z2Q5qCH77yI5LuF55+p5b2i5pC65bim77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9Eb2N1bWVudFJlZ2lvbkdlb21ldHJ5LnkgcHJvcGVydHkKCuefqeW9oiBZIOWdkOagh++8iOS7heefqeW9ouaQuuW4pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# ISCH\_DocumentRegionGeometry interface
+
+区域查询图形几何
+
+## Signature
+
+```typescript
+interface ISCH_DocumentRegionGeometry
+```
+
+## Remarks
+
+仅图形元素携带，各图元只填其对应字段：矩形填 `x` / `y` / `width` / `height`<!-- -->，圆形填 `cx` / `cy` / `radius`<!-- -->，圆弧与多边形填 `points`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cx?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆心 X 坐标（仅圆形携带）
+
+</td></tr>
+<tr><td>
+
+[cy?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 圆心 Y 坐标（仅圆形携带）
+
+</td></tr>
+<tr><td>
+
+[height?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形高度（仅矩形携带）
+
+</td></tr>
+<tr><td>
+
+[points?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+_(Optional)_ 点序列（仅圆弧与多边形携带）
+
+</td></tr>
+<tr><td>
+
+[radius?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 半径（仅圆形携带）
+
+</td></tr>
+<tr><td>
+
+[width?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形宽度（仅矩形携带）
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形 X 坐标（仅矩形携带）
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_DocumentRegionGeometry.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 矩形 Y 坐标（仅矩形携带）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cx
+
+# ISCH\_DocumentRegionGeometry.cx property
+
+圆心 X 坐标（仅圆形携带）
+
+## Signature
+
+```typescript
+cx?: number;
+```
+
+### cy
+
+# ISCH\_DocumentRegionGeometry.cy property
+
+圆心 Y 坐标（仅圆形携带）
+
+## Signature
+
+```typescript
+cy?: number;
+```
+
+### height
+
+# ISCH\_DocumentRegionGeometry.height property
+
+矩形高度（仅矩形携带）
+
+## Signature
+
+```typescript
+height?: number;
+```
+
+### points
+
+# ISCH\_DocumentRegionGeometry.points property
+
+点序列（仅圆弧与多边形携带）
+
+## Signature
+
+```typescript
+points?: Array<Array<number>>;
+```
+
+### radius
+
+# ISCH\_DocumentRegionGeometry.radius property
+
+半径（仅圆形携带）
+
+## Signature
+
+```typescript
+radius?: number;
+```
+
+### width
+
+# ISCH\_DocumentRegionGeometry.width property
+
+矩形宽度（仅矩形携带）
+
+## Signature
+
+```typescript
+width?: number;
+```
+
+### x
+
+# ISCH\_DocumentRegionGeometry.x property
+
+矩形 X 坐标（仅矩形携带）
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_DocumentRegionGeometry.y property
+
+矩形 Y 坐标（仅矩形携带）
+
+## Signature
+
+```typescript
+y?: number;
+```

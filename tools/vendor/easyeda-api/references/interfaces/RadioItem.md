@@ -1,1 +1,115 @@
-IyBSYWRpb0l0ZW0gaW50ZXJmYWNlCgrljZXpgInnu4TkuK3nmoTljZXkuKrpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgUmFkaW9JdGVtCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkaXNhYmxlZD9dKC4vUmFkaW9JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFdoZXRoZXIgdGhlIG9wdGlvbiBpcyBkaXNhYmxlZAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3RleHRdKC4vUmFkaW9JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpPcHRpb24gZGlzcGxheSB0ZXh0IChyZXF1aXJlZCkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt2YWx1ZV0oLi9SYWRpb0l0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCk9wdGlvbiB2YWx1ZSAocmVxdWlyZWQpCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGRpc2FibGVkCgojIFJhZGlvSXRlbS5kaXNhYmxlZCBwcm9wZXJ0eQoKV2hldGhlciB0aGUgb3B0aW9uIGlzIGRpc2FibGVkCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZGlzYWJsZWQ/OiBib29sZWFuOwpgYGAKCiMjIyB0ZXh0CgojIFJhZGlvSXRlbS50ZXh0IHByb3BlcnR5CgpPcHRpb24gZGlzcGxheSB0ZXh0IChyZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0ZXh0OiBzdHJpbmc7CmBgYAoKIyMjIHZhbHVlCgojIFJhZGlvSXRlbS52YWx1ZSBwcm9wZXJ0eQoKT3B0aW9uIHZhbHVlIChyZXF1aXJlZCkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp2YWx1ZTogc3RyaW5nOwpgYGAK
+# RadioItem interface
+
+单选组中的单个选项
+
+## Signature
+
+```typescript
+interface RadioItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[disabled?](./RadioItem.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Whether the option is disabled
+
+</td></tr>
+<tr><td>
+
+[text](./RadioItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Option display text (required)
+
+</td></tr>
+<tr><td>
+
+[value](./RadioItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Option value (required)
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### disabled
+
+# RadioItem.disabled property
+
+Whether the option is disabled
+
+## Signature
+
+```typescript
+disabled?: boolean;
+```
+
+### text
+
+# RadioItem.text property
+
+Option display text (required)
+
+## Signature
+
+```typescript
+text: string;
+```
+
+### value
+
+# RadioItem.value property
+
+Option value (required)
+
+## Signature
+
+```typescript
+value: string;
+```

@@ -1,1 +1,170 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVVcGRhdGVOZXRMYWJlbE9wdGlvbnMgaW50ZXJmYWNlCgrnvZHnu5zmoIfnrb7kv67mlLnpgInpobkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVVcGRhdGVOZXRMYWJlbE9wdGlvbnMgZXh0ZW5kcyBJU0NIX1NvdXJjZUlkZW50aXR5CmBgYAoqKkV4dGVuZHM6KiogW0lTQ0hcX1NvdXJjZUlkZW50aXR5XSguL0lTQ0hfU291cmNlSWRlbnRpdHkubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW25ldD9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVVcGRhdGVOZXRMYWJlbE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnvZHnu5zlkI3np7AKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVJZF0oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUF0dHJpYnV0ZVVwZGF0ZU5ldExhYmVsT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK572R57uc5qCH562+5Zu+5YWDIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lTQ0hfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlVXBkYXRlTmV0TGFiZWxPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5peL6L2s6KeS5bqmCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeD9dKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVVcGRhdGVOZXRMYWJlbE9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmoIfnrb7plJrngrkgWCDlnZDmoIcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JU0NIX1NvdXJjZVByaW1pdGl2ZUF0dHJpYnV0ZVVwZGF0ZU5ldExhYmVsT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOagh+etvumUmueCuSBZIOWdkOaghwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBuZXQKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlVXBkYXRlTmV0TGFiZWxPcHRpb25zLm5ldCBwcm9wZXJ0eQoK572R57uc5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0Pzogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVpZAoKIyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVBdHRyaWJ1dGVVcGRhdGVOZXRMYWJlbE9wdGlvbnMucHJpbWl0aXZlSWQgcHJvcGVydHkKCue9kee7nOagh+etvuWbvuWFgyBJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZUlkOiBzdHJpbmc7CmBgYAoKIyMjIHJvdGF0aW9uCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUF0dHJpYnV0ZVVwZGF0ZU5ldExhYmVsT3B0aW9ucy5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqmCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcm90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIHgKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlVXBkYXRlTmV0TGFiZWxPcHRpb25zLnggcHJvcGVydHkKCuagh+etvumUmueCuSBYIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cng/OiBudW1iZXI7CmBgYAoKIyMjIHkKCiMgSVNDSFxfU291cmNlUHJpbWl0aXZlQXR0cmlidXRlVXBkYXRlTmV0TGFiZWxPcHRpb25zLnkgcHJvcGVydHkKCuagh+etvumUmueCuSBZIOWdkOaghwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cnk/OiBudW1iZXI7CmBgYAo=
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions interface
+
+网络标签修改选项
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions extends ISCH_SourceIdentity
+```
+**Extends:** [ISCH\_SourceIdentity](./ISCH_SourceIdentity.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net?](./ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+网络标签图元 ID
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 标签锚点 X 坐标
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_SourcePrimitiveAttributeUpdateNetLabelOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 标签锚点 Y 坐标
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### primitiveid
+
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions.primitiveId property
+
+网络标签图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### rotation
+
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### x
+
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions.x property
+
+标签锚点 X 坐标
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_SourcePrimitiveAttributeUpdateNetLabelOptions.y property
+
+标签锚点 Y 坐标
+
+## Signature
+
+```typescript
+y?: number;
+```

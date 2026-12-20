@@ -1,1 +1,466 @@
-IyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK54SK55uY5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaGVhdFdlbGRpbmc/XSguL0lQQ0JfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmddKC4vSVBDQl9QcmltaXRpdmVQYWRIZWF0V2VsZGluZy5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54Ot54SK5LyY5YyW5Y+C5pWwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbaG9sZT9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9QcmltaXRpdmVQYWRIb2xlXSguLi90eXBlcy9UUENCX1ByaW1pdGl2ZVBhZEhvbGUubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtlO+8jGBudWxsYCDooajnpLrml6DlrZQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltob2xlT2Zmc2V0WD9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2U5YGP56e7IFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltob2xlT2Zmc2V0WT9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2U5YGP56e7IFkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltob2xlUm90YXRpb24/XSguL0lQQ0JfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWtlOebuOWvueS6jueEiuebmOeahOaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xheWVyP10oLi9JUENCX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RQQ0JcX0xheWVyc09mUGFkXSguLi90eXBlcy9UUENCX0xheWVyc09mUGFkLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bGCCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWV0YWxsaXphdGlvbj9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpumHkeWxnuWMluWtlOWjgQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldD9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g572R57uc5ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFkP10oLi9JUENCX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW1RQQ0JcX1ByaW1pdGl2ZVBhZFNoYXBlXSguLi90eXBlcy9UUENCX1ByaW1pdGl2ZVBhZFNoYXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54SK55uY5aSW5b2iCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcGFkTnVtYmVyP10oLi9JUENCX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDnhIrnm5jnvJblj7cKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVMb2NrP10oLi9JUENCX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZSB5a6aCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lQQ0JfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NvbGRlck1hc2tBbmRQYXN0ZU1hc2tFeHBhbnNpb24/XSguL0lQQ0JfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUHJpbWl0aXZlU29sZGVyTWFza0FuZFBhc3RlTWFza0V4cGFuc2lvbl0oLi9JUENCX1ByaW1pdGl2ZVNvbGRlck1hc2tBbmRQYXN0ZU1hc2tFeHBhbnNpb24ubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmYu+eEii/liqnnhIrmianlsZXvvIxgbnVsbGAg6KGo56S66YG15b6q6KeE5YiZCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3BlY2lhbFBhZD9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9QcmltaXRpdmVTcGVjaWFsUGFkU2hhcGVdKC4uL3R5cGVzL1RQQ0JfUHJpbWl0aXZlU3BlY2lhbFBhZFNoYXBlLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g54m55q6K54SK55uY5aSW5b2i77yM5b2T5YmN5pqC5pyq5a6e546w77yM6K+35Yu/5L2/55SoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeD9dKC4vSVBDQl9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N572uIFgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt5P10oLi9JUENCX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDkvY3nva4gWQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBoZWF0d2VsZGluZwoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLmhlYXRXZWxkaW5nIHByb3BlcnR5Cgrng63nhIrkvJjljJblj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApoZWF0V2VsZGluZz86IElQQ0JfUHJpbWl0aXZlUGFkSGVhdFdlbGRpbmcgfCBudWxsOwpgYGAKCiMjIyBob2xlCgojIElQQ0JcX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMuaG9sZSBwcm9wZXJ0eQoK5a2U77yMYG51bGxgIOihqOekuuaXoOWtlAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGU/OiBUUENCX1ByaW1pdGl2ZVBhZEhvbGUgfCBudWxsOwpgYGAKCiMjIyBob2xlb2Zmc2V0eAoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLmhvbGVPZmZzZXRYIHByb3BlcnR5CgrlrZTlgY/np7sgWAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGVPZmZzZXRYPzogbnVtYmVyOwpgYGAKCiMjIyBob2xlb2Zmc2V0eQoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLmhvbGVPZmZzZXRZIHByb3BlcnR5CgrlrZTlgY/np7sgWQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGVPZmZzZXRZPzogbnVtYmVyOwpgYGAKCiMjIyBob2xlcm90YXRpb24KCiMgSVBDQlxfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5ob2xlUm90YXRpb24gcHJvcGVydHkKCuWtlOebuOWvueS6jueEiuebmOeahOaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmhvbGVSb3RhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgbGF5ZXIKCiMgSVBDQlxfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5sYXllciBwcm9wZXJ0eQoK5bGCCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGF5ZXI/OiBUUENCX0xheWVyc09mUGFkOwpgYGAKCiMjIyBtZXRhbGxpemF0aW9uCgojIElQQ0JcX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMubWV0YWxsaXphdGlvbiBwcm9wZXJ0eQoK5piv5ZCm6YeR5bGe5YyW5a2U5aOBCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWV0YWxsaXphdGlvbj86IGJvb2xlYW47CmBgYAoKIyMjIG5ldAoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLm5ldCBwcm9wZXJ0eQoK572R57uc5ZCN56ewCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0Pzogc3RyaW5nOwpgYGAKCiMjIyBwYWQKCiMgSVBDQlxfUHJpbWl0aXZlUGFkTW9kaWZ5T3B0aW9ucy5wYWQgcHJvcGVydHkKCueEiuebmOWkluW9ogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBhZD86IFRQQ0JfUHJpbWl0aXZlUGFkU2hhcGU7CmBgYAoKIyMjIHBhZG51bWJlcgoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLnBhZE51bWJlciBwcm9wZXJ0eQoK54SK55uY57yW5Y+3CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcGFkTnVtYmVyPzogc3RyaW5nOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQQ0JcX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMucHJpbWl0aXZlTG9jayBwcm9wZXJ0eQoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlTG9jaz86IGJvb2xlYW47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElQQ0JcX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBzb2xkZXJtYXNrYW5kcGFzdGVtYXNrZXhwYW5zaW9uCgojIElQQ0JcX1ByaW1pdGl2ZVBhZE1vZGlmeU9wdGlvbnMuc29sZGVyTWFza0FuZFBhc3RlTWFza0V4cGFuc2lvbiBwcm9wZXJ0eQoK6Zi754SKL+WKqeeEiuaJqeWxle+8jGBudWxsYCDooajnpLrpgbXlvqrop4TliJkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uPzogSVBDQl9QcmltaXRpdmVTb2xkZXJNYXNrQW5kUGFzdGVNYXNrRXhwYW5zaW9uIHwgbnVsbDsKYGBgCgojIyMgc3BlY2lhbHBhZAoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLnNwZWNpYWxQYWQgcHJvcGVydHkKCueJueauiueEiuebmOWkluW9ou+8jOW9k+WJjeaaguacquWunueOsO+8jOivt+WLv+S9v+eUqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNwZWNpYWxQYWQ/OiBUUENCX1ByaW1pdGl2ZVNwZWNpYWxQYWRTaGFwZTsKYGBgCgojIyMgeAoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLnggcHJvcGVydHkKCuS9jee9riBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJUENCXF9QcmltaXRpdmVQYWRNb2RpZnlPcHRpb25zLnkgcHJvcGVydHkKCuS9jee9riBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# IPCB\_PrimitivePadModifyOptions interface
+
+焊盘图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitivePadModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[heatWelding?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_PrimitivePadHeatWelding](./IPCB_PrimitivePadHeatWelding.md) \| null
+
+</td><td>
+
+_(Optional)_ 热焊优化参数
+
+</td></tr>
+<tr><td>
+
+[hole?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_PrimitivePadHole](../types/TPCB_PrimitivePadHole.md) \| null
+
+</td><td>
+
+_(Optional)_ 孔，`null` 表示无孔
+
+</td></tr>
+<tr><td>
+
+[holeOffsetX?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 孔偏移 X
+
+</td></tr>
+<tr><td>
+
+[holeOffsetY?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 孔偏移 Y
+
+</td></tr>
+<tr><td>
+
+[holeRotation?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 孔相对于焊盘的旋转角度
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfPad](../types/TPCB_LayersOfPad.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[metallization?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否金属化孔壁
+
+</td></tr>
+<tr><td>
+
+[net?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 网络名称
+
+</td></tr>
+<tr><td>
+
+[pad?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_PrimitivePadShape](../types/TPCB_PrimitivePadShape.md)
+
+</td><td>
+
+_(Optional)_ 焊盘外形
+
+</td></tr>
+<tr><td>
+
+[padNumber?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 焊盘编号
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[solderMaskAndPasteMaskExpansion?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_PrimitiveSolderMaskAndPasteMaskExpansion](./IPCB_PrimitiveSolderMaskAndPasteMaskExpansion.md) \| null
+
+</td><td>
+
+_(Optional)_ 阻焊/助焊扩展，`null` 表示遵循规则
+
+</td></tr>
+<tr><td>
+
+[specialPad?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_PrimitiveSpecialPadShape](../types/TPCB_PrimitiveSpecialPadShape.md)
+
+</td><td>
+
+_(Optional)_ 特殊焊盘外形，当前暂未实现，请勿使用
+
+</td></tr>
+<tr><td>
+
+[x?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 位置 X
+
+</td></tr>
+<tr><td>
+
+[y?](./IPCB_PrimitivePadModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 位置 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### heatwelding
+
+# IPCB\_PrimitivePadModifyOptions.heatWelding property
+
+热焊优化参数
+
+## Signature
+
+```typescript
+heatWelding?: IPCB_PrimitivePadHeatWelding | null;
+```
+
+### hole
+
+# IPCB\_PrimitivePadModifyOptions.hole property
+
+孔，`null` 表示无孔
+
+## Signature
+
+```typescript
+hole?: TPCB_PrimitivePadHole | null;
+```
+
+### holeoffsetx
+
+# IPCB\_PrimitivePadModifyOptions.holeOffsetX property
+
+孔偏移 X
+
+## Signature
+
+```typescript
+holeOffsetX?: number;
+```
+
+### holeoffsety
+
+# IPCB\_PrimitivePadModifyOptions.holeOffsetY property
+
+孔偏移 Y
+
+## Signature
+
+```typescript
+holeOffsetY?: number;
+```
+
+### holerotation
+
+# IPCB\_PrimitivePadModifyOptions.holeRotation property
+
+孔相对于焊盘的旋转角度
+
+## Signature
+
+```typescript
+holeRotation?: number;
+```
+
+### layer
+
+# IPCB\_PrimitivePadModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfPad;
+```
+
+### metallization
+
+# IPCB\_PrimitivePadModifyOptions.metallization property
+
+是否金属化孔壁
+
+## Signature
+
+```typescript
+metallization?: boolean;
+```
+
+### net
+
+# IPCB\_PrimitivePadModifyOptions.net property
+
+网络名称
+
+## Signature
+
+```typescript
+net?: string;
+```
+
+### pad
+
+# IPCB\_PrimitivePadModifyOptions.pad property
+
+焊盘外形
+
+## Signature
+
+```typescript
+pad?: TPCB_PrimitivePadShape;
+```
+
+### padnumber
+
+# IPCB\_PrimitivePadModifyOptions.padNumber property
+
+焊盘编号
+
+## Signature
+
+```typescript
+padNumber?: string;
+```
+
+### primitivelock
+
+# IPCB\_PrimitivePadModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### rotation
+
+# IPCB\_PrimitivePadModifyOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### soldermaskandpastemaskexpansion
+
+# IPCB\_PrimitivePadModifyOptions.solderMaskAndPasteMaskExpansion property
+
+阻焊/助焊扩展，`null` 表示遵循规则
+
+## Signature
+
+```typescript
+solderMaskAndPasteMaskExpansion?: IPCB_PrimitiveSolderMaskAndPasteMaskExpansion | null;
+```
+
+### specialpad
+
+# IPCB\_PrimitivePadModifyOptions.specialPad property
+
+特殊焊盘外形，当前暂未实现，请勿使用
+
+## Signature
+
+```typescript
+specialPad?: TPCB_PrimitiveSpecialPadShape;
+```
+
+### x
+
+# IPCB\_PrimitivePadModifyOptions.x property
+
+位置 X
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# IPCB\_PrimitivePadModifyOptions.y property
+
+位置 Y
+
+## Signature
+
+```typescript
+y?: number;
+```

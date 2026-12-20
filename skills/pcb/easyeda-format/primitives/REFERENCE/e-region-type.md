@@ -1,1 +1,27 @@
-IyBFUmVnaW9uVHlwZQoKPiDov5Tlm54gW1JFRkVSRU5DRSDnsbvlnovntKLlvJVdKC4uLy4uL2RvY3VtZW50cy9SRUZFUkVOQ0UubWQpCgojIyDlrprkuYkKCuWMuuWfn+exu+WeiwoKIyMg5Y+W5YC8Cgp8IOWPluWAvCB8IOexu+WeiyB8IOivtOaYjiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBgUFJPSElCSVRgIHwgc3RyaW5nIHwg56aB5q2i5Yy65Z+fIHwKfCBgQ09OU1RSQUlOVGAgfCBzdHJpbmcgfCDnuqbmnZ/ljLrln58gfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2UtcmVnaW9uLXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXJlZ2lvbi10eXBlLm1kKQoK
+# ERegionType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+区域类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `PROHIBIT` | string | 禁止区域 |
+| `CONSTRAINT` | string | 约束区域 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-region-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-region-type.md)
+

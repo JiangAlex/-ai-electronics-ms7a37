@@ -1,1 +1,74 @@
-IyDmiYvmjIHlpJbmrrzmqZ/mp4vmpoLlv7XojYnnqL8gdjAuMQoK5bCI5qGI77yaZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIK6KeS6Imy77yabWVjaGFuaWNhbC1hZ2VudO+8iOapn+ani+ioreioiO+8iQrml6XmnJ/vvJoyMDI2MTIwNwrlsI3mh4npl5zljaHvvJoqKkc077yI5qmf5q6844CBUENCIOW5sua2ieOAgeWFrOW3ru+8ieiNieeov+WJjee9rioq44CCRzDigJNHMyDlsJrmnKrmibnlh4bvvIjoposgR0FURVMubWTvvInvvIzmnKzmlofku7blg4XngrogRzQg5YmN55qE5qaC5b+16I2J56i/44CCCgrni4DmhYvvvJoqKuiNieeovyAvIOacqua4suafkyAvIOacquWBmuW5sua2iempl+itiSAvIOacqumHj+a4rCoqCuacrOaWh+S7tuaJgOacieWwuuWvuOmZpOaomeOAjOW3suefpe+8iOS+hua6kO+8ieOAjeiAheWklu+8jOS4gOW+i+eCuuOAjOS8sOeul+OAjeaIluOAjOW+hemHj+a4rOOAjeOAggoK5YmN572u6Kqq5piO77yaCi0g5YmN572u6Zec5Y2hIEcw77yI6ZyA5rGC6IiH6KaP5qC877yJ5bCa5pyq5om55YeGIOKGkiDlg4XlgZrmpoLlv7XojYnnqL/oiIfopo/lioPjgIIKLSDmnKrln7fooYwgT3BlblNDQUQvRnJlZUNBRCDmuLLmn5PvvIzmnKrlgZrlubLmtonpqZforYnvvIzmnKrnmbzluIMgU1RML1NURVDjgIIKLSDmnKzmqpTkuI3opobok4vku7vkvZXml6LmnInmqpTmoYjvvIzkuI3lr6vlhaUgMDhfcmVsZWFzZS/jgIIKCi0tLQoKIyMgMC4g56Gs6auU5LqL5a+m5Z+657ea77yI5byV55So5L6G5rqQ77yJCgp8IOmgheebriB8IOS6i+WvpiB8IOS+hua6kCB8CnwtLS18LS0tfC0tLXwKfCBsY2QyIOmdouadvyB8IEVTUDMyLVMzLVRvdWNoLUxDRC0y77yaMiIgMjQweDMyMCBJUFMgU1Q3Nzg5VDPvvIxCT09UIGJ1dHRvbiBHUElPMCB8IOmfjOmrlOWwiOahiCBSRUFETUUvZG9jc++8iOihjOiZn+W+heijnO+8iSB8CnwgbGNkMjgg6Z2i5p2/IHwgRVNQMzItUzMtTENELTIuOO+8mjIuOCIgMjQweDMyMCBTVDc3ODnvvIzpm7vmupDpjpblrZggR1BJTzcgKyBQV1Ig6Y21IHwg6Z+M6auU5bCI5qGIIFJFQURNRS9kb2Nz77yI6KGM6Jmf5b6F6KOc77yJIHwKfCDmjoPmj4/mqKHntYQgfCBRTDMzMDFM77yMMTJQSU4gRlBDIDAuNW1t77yMVFJJRz1HUElPMTggfCDpn4zpq5TlsIjmoYggZG9jcyB8Cnwg5o6D5o+P6Ke455m8IHwg5oyJ5L2PIEJPT1QgMSDnp5Lop7jnmbzvvIzllq7mrKHoroDnorzmnIDplbcgNXMgfCDpn4zpq5TlsIjmoYggZG9jcyB8CgrvvIjnoJTnqbbpgLLooYzkuK3vvIzoo5zkuIrnorrliIfooYzomZ/lh7romZXvvIkKCi0tLQoKIyMgMS4g5omL5LiK5aSW5q685b2i5byP5YCZ6YG4CgrvvIjlvoXoo5zvvJrnm7Tmnb/mop3ni4AgLyBwaXN0b2wgZ3JpcCAvIOaWnOinkiBMIOWei++8jOWQhOmZhOWkluW9ouaPj+i/sOOAgeaPoeaMgeWnv+WLouOAgeWWruaJi+aTjeS9nOWPr+ihjOaAp+OAgeiIh+aOg+aPj+eql+S9jee9rumXnOS/gu+8iQoKLS0tCgojIyAyLiDmjoPmj4/nqpfvvIhTY2FuIFdpbmRvd++8ieioreioiAoK77yI5b6F6KOc77ya6ZaL5a2U5L2N572u44CB5bC65a+444CB6ZaL5a2U6KeS5bqm44CB6IiH5o+h5oyB5ae/5oWL6Zec5L+C44CB6IiH55u45qmf6KaW6KeS5Y+W5o2o77yJCgotLS0KCiMjIDMuIOaMiemNteioreioiAoK77yI5b6F6KOc77yaQk9PVCDlsI7oiKrpjbXjgIHmmK/lkKbpnIDopoHpm7vmupDpjbXjgIFHUElPNyBQV1Ig6Y215bCN5oeJ77yJCgotLS0KCiMjIDQuIOWFg+S7tumrmOW6puiIh+W5sua2iea4heWWrgoK77yI5b6F6KOc77ya6Z2i5p2/44CB55u45qmf5qih57WE44CB5o6D5o+P5qih57WEIEZQQyDmipjnlorjgIHpm7vmsaDjgIFTRCDljaHmp73jgIFVU0ItQ+OAgeWFp+iFlOW5sua2ie+8iQoKLS0tCgojIyA1LiDlm7rlrprmlrnlvI8KCu+8iOW+heijnO+8muieuue1suafsSAvIOWNoeaJoyAvIOmbmemdouiGoO+8m+ieuue1suimj+agvOWBh+iore+8iQoKLS0tCgojIyA2LiBPcGVuU0NBRCDojYnnqL8KCu+8iOW+heijnO+8muaqlOahiCBlbmNsb3N1cmVfY29uY2VwdF92MC4xXzIwMjYxMjA3LnNjYWTvvIzlj4PmlbjljJbvvIkKCi0tLQoKIyMgNy4g5bC65a+45L6G5rqQ6KGoCgrvvIjlvoXoo5zvvIkKCi0tLQoKIyMgOC4g5b6F56K66KqN5LqL6aCF77yI5Lqk6ICB6ZeG77yJCu+8iOW+heijnO+8iQo=
+# 手持外殼機構概念草稿 v0.1
+
+專案：esp32s3-barcode-scanner
+角色：mechanical-agent（機構設計）
+日期：20261207
+對應關卡：**G4（機殼、PCB 干涉、公差）草稿前置**。G0–G3 尚未批准（見 GATES.md），本文件僅為 G4 前的概念草稿。
+
+狀態：**草稿 / 未渲染 / 未做干涉驗證 / 未量測**
+本文件所有尺寸除標「已知（來源）」者外，一律為「估算」或「待量測」。
+
+前置說明：
+- 前置關卡 G0（需求與規格）尚未批准 → 僅做概念草稿與規劃。
+- 未執行 OpenSCAD/FreeCAD 渲染，未做干涉驗證，未發布 STL/STEP。
+- 本檔不覆蓋任何既有檔案，不寫入 08_release/。
+
+---
+
+## 0. 硬體事實基線（引用來源）
+
+| 項目 | 事實 | 來源 |
+|---|---|---|
+| lcd2 面板 | ESP32-S3-Touch-LCD-2：2" 240x320 IPS ST7789T3，BOOT button GPIO0 | 韌體專案 README/docs（行號待補） |
+| lcd28 面板 | ESP32-S3-LCD-2.8：2.8" 240x320 ST7789，電源鎖存 GPIO7 + PWR 鍵 | 韌體專案 README/docs（行號待補） |
+| 掃描模組 | QL3301L，12PIN FPC 0.5mm，TRIG=GPIO18 | 韌體專案 docs |
+| 掃描觸發 | 按住 BOOT 1 秒觸發，單次讀碼最長 5s | 韌體專案 docs |
+
+（研究進行中，補上確切行號出處）
+
+---
+
+## 1. 手上外殼形式候選
+
+（待補：直板條狀 / pistol grip / 斜角 L 型，各附外形描述、握持姿勢、單手操作可行性、與掃描窗位置關係）
+
+---
+
+## 2. 掃描窗（Scan Window）設計
+
+（待補：開孔位置、尺寸、開孔角度、與握持姿態關係、與相機視角取捨）
+
+---
+
+## 3. 按鍵設計
+
+（待補：BOOT 導航鍵、是否需要電源鍵、GPIO7 PWR 鍵對應）
+
+---
+
+## 4. 元件高度與干涉清單
+
+（待補：面板、相機模組、掃描模組 FPC 折疊、電池、SD 卡槽、USB-C、內腔干涉）
+
+---
+
+## 5. 固定方式
+
+（待補：螺絲柱 / 卡扣 / 雙面膠；螺絲規格假設）
+
+---
+
+## 6. OpenSCAD 草稿
+
+（待補：檔案 enclosure_concept_v0.1_20261207.scad，參數化）
+
+---
+
+## 7. 尺寸來源表
+
+（待補）
+
+---
+
+## 8. 待確認事項（交老闆）
+（待補）

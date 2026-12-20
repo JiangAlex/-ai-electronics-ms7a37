@@ -1,1 +1,142 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFHZXJiZXJPdGhlck9wdGlvbnMgaW50ZXJmYWNlCgpHZXJiZXIg5a+85Ye65YW25a6D6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTWFudWZhY3R1cmVEYXRhR2VyYmVyT3RoZXJPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltkcmlsbFRhYmxlXSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhR2VyYmVyT3RoZXJPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoK5piv5ZCm55Sf5oiQ6ZK75a2U6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmx5aW5nUHJvYmVUZXN0aW5nRmlsZV0oLi9JUENCX01hbnVmYWN0dXJlRGF0YUdlcmJlck90aGVyT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpueUn+aIkOmjnumSiOa1i+ivleaWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21ldGFsbGljRHJpbGxpbmdJbmZvcm1hdGlvbl0oLi9JUENCX01hbnVmYWN0dXJlRGF0YUdlcmJlck90aGVyT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpueUn+aIkOmHkeWxnuWMlumSu+WtlO+8iFBUSO+8ieaWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25vbk1ldGFsbGljRHJpbGxpbmdJbmZvcm1hdGlvbl0oLi9JUENCX01hbnVmYWN0dXJlRGF0YUdlcmJlck90aGVyT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCuaYr+WQpueUn+aIkOmdnumHkeWxnuWMlumSu+WtlO+8iE5QVEjvvInmlofku7YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZHJpbGx0YWJsZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFHZXJiZXJPdGhlck9wdGlvbnMuZHJpbGxUYWJsZSBwcm9wZXJ0eQoK5piv5ZCm55Sf5oiQ6ZK75a2U6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZHJpbGxUYWJsZTogYm9vbGVhbjsKYGBgCgojIyMgZmx5aW5ncHJvYmV0ZXN0aW5nZmlsZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFHZXJiZXJPdGhlck9wdGlvbnMuZmx5aW5nUHJvYmVUZXN0aW5nRmlsZSBwcm9wZXJ0eQoK5piv5ZCm55Sf5oiQ6aOe6ZKI5rWL6K+V5paH5Lu2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmx5aW5nUHJvYmVUZXN0aW5nRmlsZTogYm9vbGVhbjsKYGBgCgojIyMgbWV0YWxsaWNkcmlsbGluZ2luZm9ybWF0aW9uCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YUdlcmJlck90aGVyT3B0aW9ucy5tZXRhbGxpY0RyaWxsaW5nSW5mb3JtYXRpb24gcHJvcGVydHkKCuaYr+WQpueUn+aIkOmHkeWxnuWMlumSu+WtlO+8iFBUSO+8ieaWh+S7tgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1ldGFsbGljRHJpbGxpbmdJbmZvcm1hdGlvbjogYm9vbGVhbjsKYGBgCgojIyMgbm9ubWV0YWxsaWNkcmlsbGluZ2luZm9ybWF0aW9uCgojIElQQ0JcX01hbnVmYWN0dXJlRGF0YUdlcmJlck90aGVyT3B0aW9ucy5ub25NZXRhbGxpY0RyaWxsaW5nSW5mb3JtYXRpb24gcHJvcGVydHkKCuaYr+WQpueUn+aIkOmdnumHkeWxnuWMlumSu+WtlO+8iE5QVEjvvInmlofku7YKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApub25NZXRhbGxpY0RyaWxsaW5nSW5mb3JtYXRpb246IGJvb2xlYW47CmBgYAo=
+# IPCB\_ManufactureDataGerberOtherOptions interface
+
+Gerber 导出其它选项
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataGerberOtherOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[drillTable](./IPCB_ManufactureDataGerberOtherOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否生成钻孔表
+
+</td></tr>
+<tr><td>
+
+[flyingProbeTestingFile](./IPCB_ManufactureDataGerberOtherOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否生成飞针测试文件
+
+</td></tr>
+<tr><td>
+
+[metallicDrillingInformation](./IPCB_ManufactureDataGerberOtherOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否生成金属化钻孔（PTH）文件
+
+</td></tr>
+<tr><td>
+
+[nonMetallicDrillingInformation](./IPCB_ManufactureDataGerberOtherOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+是否生成非金属化钻孔（NPTH）文件
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### drilltable
+
+# IPCB\_ManufactureDataGerberOtherOptions.drillTable property
+
+是否生成钻孔表
+
+## Signature
+
+```typescript
+drillTable: boolean;
+```
+
+### flyingprobetestingfile
+
+# IPCB\_ManufactureDataGerberOtherOptions.flyingProbeTestingFile property
+
+是否生成飞针测试文件
+
+## Signature
+
+```typescript
+flyingProbeTestingFile: boolean;
+```
+
+### metallicdrillinginformation
+
+# IPCB\_ManufactureDataGerberOtherOptions.metallicDrillingInformation property
+
+是否生成金属化钻孔（PTH）文件
+
+## Signature
+
+```typescript
+metallicDrillingInformation: boolean;
+```
+
+### nonmetallicdrillinginformation
+
+# IPCB\_ManufactureDataGerberOtherOptions.nonMetallicDrillingInformation property
+
+是否生成非金属化钻孔（NPTH）文件
+
+## Signature
+
+```typescript
+nonMetallicDrillingInformation: boolean;
+```

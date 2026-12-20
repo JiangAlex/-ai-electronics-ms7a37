@@ -1,1 +1,142 @@
-IyBJU0NIXF9Qcm9qZWN0TmV0SW5mbyBpbnRlcmZhY2UKClByb2plY3QgbmV0IHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJvamVjdE5ldEluZm8KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2JvYXJkTmFtZV0oLi9JU0NIX1Byb2plY3ROZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpCb2FyZCBuYW1lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmV0c10oLi9JU0NIX1Byb2plY3ROZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O1tJU0NIXF9OZXRJbmZvXSguL0lTQ0hfTmV0SW5mby5tZCk8IS0tIC0tPiZndDsKCjwvdGQ+PHRkPgoKTmV0Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc2NoZW1hdGljTmFtZV0oLi9JU0NIX1Byb2plY3ROZXRJbmZvLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpTY2hlbWF0aWMgbmFtZQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3NjaGVtYXRpY1V1aWRdKC4vSVNDSF9Qcm9qZWN0TmV0SW5mby5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKU2NoZW1hdGljIFVVSUQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYm9hcmRuYW1lCgojIElTQ0hcX1Byb2plY3ROZXRJbmZvLmJvYXJkTmFtZSBwcm9wZXJ0eQoKQm9hcmQgbmFtZQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvYXJkTmFtZTogc3RyaW5nOwpgYGAKCiMjIyBuZXRzCgojIElTQ0hcX1Byb2plY3ROZXRJbmZvLm5ldHMgcHJvcGVydHkKCk5ldAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldHM6IEFycmF5PElTQ0hfTmV0SW5mbz47CmBgYAoKIyMjIHNjaGVtYXRpY25hbWUKCiMgSVNDSFxfUHJvamVjdE5ldEluZm8uc2NoZW1hdGljTmFtZSBwcm9wZXJ0eQoKU2NoZW1hdGljIG5hbWUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNOYW1lOiBzdHJpbmc7CmBgYAoKIyMjIHNjaGVtYXRpY3V1aWQKCiMgSVNDSFxfUHJvamVjdE5ldEluZm8uc2NoZW1hdGljVXVpZCBwcm9wZXJ0eQoKU2NoZW1hdGljIFVVSUQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2hlbWF0aWNVdWlkOiBzdHJpbmc7CmBgYAo=
+# ISCH\_ProjectNetInfo interface
+
+Project net property
+
+## Signature
+
+```typescript
+interface ISCH_ProjectNetInfo
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[boardName](./ISCH_ProjectNetInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Board name
+
+</td></tr>
+<tr><td>
+
+[nets](./ISCH_ProjectNetInfo.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[ISCH\_NetInfo](./ISCH_NetInfo.md)<!-- -->&gt;
+
+</td><td>
+
+Net
+
+</td></tr>
+<tr><td>
+
+[schematicName](./ISCH_ProjectNetInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic name
+
+</td></tr>
+<tr><td>
+
+[schematicUuid](./ISCH_ProjectNetInfo.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+Schematic UUID
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### boardname
+
+# ISCH\_ProjectNetInfo.boardName property
+
+Board name
+
+## Signature
+
+```typescript
+boardName: string;
+```
+
+### nets
+
+# ISCH\_ProjectNetInfo.nets property
+
+Net
+
+## Signature
+
+```typescript
+nets: Array<ISCH_NetInfo>;
+```
+
+### schematicname
+
+# ISCH\_ProjectNetInfo.schematicName property
+
+Schematic name
+
+## Signature
+
+```typescript
+schematicName: string;
+```
+
+### schematicuuid
+
+# ISCH\_ProjectNetInfo.schematicUuid property
+
+Schematic UUID
+
+## Signature
+
+```typescript
+schematicUuid: string;
+```

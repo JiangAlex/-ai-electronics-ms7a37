@@ -1,1 +1,142 @@
-IyBJU1lTXF9Ub29sTmV0bGlzdENvbXBhcmlzb25JdGVtIGludGVyZmFjZQoK572R6KGo5a+55q+U5beu5byC6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTWVNfVG9vbE5ldGxpc3RDb21wYXJpc29uSXRlbQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbbmV0bGlzdDFOYW1lXSguL0lTWVNfVG9vbE5ldGxpc3RDb21wYXJpc29uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCuivpeWvueixoeWcqOe9keihqCAxIOS4reeahOWQjeensOWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldGxpc3QyTmFtZV0oLi9JU1lTX1Rvb2xOZXRsaXN0Q29tcGFyaXNvbkl0ZW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+Cgror6Xlr7nosaHlnKjnvZHooaggMiDkuK3nmoTlkI3np7DliJfooagKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvYmplY3RdKC4vSVNZU19Ub29sTmV0bGlzdENvbXBhcmlzb25JdGVtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrlt67lvILlr7nosaEKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt0eXBlXSguL0lTWVNfVG9vbE5ldGxpc3RDb21wYXJpc29uSXRlbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgonTmV0JyBcfCAnQ29tcG9uZW50JwoKPC90ZD48dGQ+Cgrlt67lvILnsbvlnovvvJpgTmV0YCDnvZHnu5wgLyBgQ29tcG9uZW50YCDlmajku7YKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbmV0bGlzdDFuYW1lCgojIElTWVNcX1Rvb2xOZXRsaXN0Q29tcGFyaXNvbkl0ZW0ubmV0bGlzdDFOYW1lIHByb3BlcnR5Cgror6Xlr7nosaHlnKjnvZHooaggMSDkuK3nmoTlkI3np7DliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXRsaXN0MU5hbWU6IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIG5ldGxpc3QybmFtZQoKIyBJU1lTXF9Ub29sTmV0bGlzdENvbXBhcmlzb25JdGVtLm5ldGxpc3QyTmFtZSBwcm9wZXJ0eQoK6K+l5a+56LGh5Zyo572R6KGoIDIg5Lit55qE5ZCN56ew5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmV0bGlzdDJOYW1lOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBvYmplY3QKCiMgSVNZU1xfVG9vbE5ldGxpc3RDb21wYXJpc29uSXRlbS5vYmplY3QgcHJvcGVydHkKCuW3ruW8guWvueixoQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm9iamVjdDogc3RyaW5nOwpgYGAKCiMjIyB0eXBlCgojIElTWVNcX1Rvb2xOZXRsaXN0Q29tcGFyaXNvbkl0ZW0udHlwZSBwcm9wZXJ0eQoK5beu5byC57G75Z6L77yaYE5ldGAg572R57ucIC8gYENvbXBvbmVudGAg5Zmo5Lu2CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdHlwZTogJ05ldCcgfCAnQ29tcG9uZW50JzsKYGBgCg==
+# ISYS\_ToolNetlistComparisonItem interface
+
+网表对比差异项
+
+## Signature
+
+```typescript
+interface ISYS_ToolNetlistComparisonItem
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[netlist1Name](./ISYS_ToolNetlistComparisonItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+该对象在网表 1 中的名称列表
+
+</td></tr>
+<tr><td>
+
+[netlist2Name](./ISYS_ToolNetlistComparisonItem.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+该对象在网表 2 中的名称列表
+
+</td></tr>
+<tr><td>
+
+[object](./ISYS_ToolNetlistComparisonItem.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+差异对象
+
+</td></tr>
+<tr><td>
+
+[type](./ISYS_ToolNetlistComparisonItem.md)
+
+</td><td>
+
+</td><td>
+
+'Net' \| 'Component'
+
+</td><td>
+
+差异类型：`Net` 网络 / `Component` 器件
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### netlist1name
+
+# ISYS\_ToolNetlistComparisonItem.netlist1Name property
+
+该对象在网表 1 中的名称列表
+
+## Signature
+
+```typescript
+netlist1Name: Array<string>;
+```
+
+### netlist2name
+
+# ISYS\_ToolNetlistComparisonItem.netlist2Name property
+
+该对象在网表 2 中的名称列表
+
+## Signature
+
+```typescript
+netlist2Name: Array<string>;
+```
+
+### object
+
+# ISYS\_ToolNetlistComparisonItem.object property
+
+差异对象
+
+## Signature
+
+```typescript
+object: string;
+```
+
+### type
+
+# ISYS\_ToolNetlistComparisonItem.type property
+
+差异类型：`Net` 网络 / `Component` 器件
+
+## Signature
+
+```typescript
+type: 'Net' | 'Component';
+```

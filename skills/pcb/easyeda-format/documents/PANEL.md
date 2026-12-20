@@ -1,1 +1,25 @@
-IyBQQU5FTAoKPiDov5Tlm54gW1NLSUxMLm1kXSguLi9TS0lMTC5tZCkg5YWl5Y+j5paH5qGjCgojIyDpoobln5/mpoLov7AKCumdouadv+mhteaYr+WYieeri+WImyBFREEg5qC85byP5Lit55So5LqO6Z2i5p2/6K6+6K6h55qE5paH5qGj57G75Z6L44CC6Z2i5p2/6aG15ZKM6Z2i5p2/5bqT5YWx55So5LiA5aWX5Zu+5YWD77yM5pSv5oyB5LiJ56eN6aKc6Imy5qih5byP77yaSEVY77yI5aaCICNGRUZFQULvvInjgIFSR0LvvIjlpoIgcmdiKDI1NSwwLDAp77yJ44CBQ01ZS++8iOWmgiBjbXlrKDE1LDEwMCwyMCwwKe+8ieOAgumdouadv+mhteWMheWQq+adkOi0qOOAgeWOmuW6puOAgeaJk+WNsOaWueW8j+OAgeihqOmdouW3peiJuuetiemFjee9ruS/oeaBr++8jOS7peWPiuWkmui+ueW9ouOAgeWwuuWvuOW3peWFt+OAgei+heWKqee6v+etieiuvuiuoeWbvuWFg+OAggojIyDlm77lhYPntKLlvJUKCnwg57G75Z6LIHwg566A6L+wIHwg5Zu+5YWDIHwg5a6a5LmJIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBbVE1QYW5lbF0oLi4vcHJpbWl0aXZlcy9QQU5FTC9tZXRhLm1kKSB8IOmdouadvyBNRVRBIOexu+WeiyB8IE1FVEEgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVML21ldGEubWQpIHwKfCBbVFBhbmVsUG9seV0oLi4vcHJpbWl0aXZlcy9QQU5FTC9wb2x5Lm1kKSB8IOmdouadv+Wkmui+ueW9oiB8IFBPTFkgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVML3BvbHkubWQpIHwKfCBbVFBhbmVsU3RyaW5nXSguLi9wcmltaXRpdmVzL1BBTkVML3N0cmluZy5tZCkgfCDpnaLmnb/mloflrZcgfCBTVFJJTkcgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVML3N0cmluZy5tZCkgfAp8IFtUUGFuZWxEaW1lbnNpb25dKC4uL3ByaW1pdGl2ZXMvUEFORUwvZGltZW5zaW9uLm1kKSB8IOmdouadv+WwuuWvuOW3peWFt+mbhiB8IERJTUVOU0lPTiB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvUEFORUwvZGltZW5zaW9uLm1kKSB8CnwgW1RBdXhMaW5lXSguLi9wcmltaXRpdmVzL1BBTkVML2F1eGxpbmUubWQpIHwg6L6F5Yqp57q/IHwgQVVYTElORSB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvUEFORUwvYXV4bGluZS5tZCkgfAp8IFtUUGFuZWxHcm91cF0oLi4vcHJpbWl0aXZlcy9QQU5FTC9ncm91cC5tZCkgfCDpnaLmnb/liIbnu4TmjqfliLYgfCBHUk9VUCB8IFvor6bnu4ZdKC4uL3ByaW1pdGl2ZXMvUEFORUwvZ3JvdXAubWQpIHwKfCBbVFBhbmVsQ2FudmFzXSguLi9wcmltaXRpdmVzL1BBTkVML2NhbnZhcy5tZCkgfCDnvJbovpHlmajpmYTliqDkv6Hmga8gfCBDQU5WQVMgfCBb6K+m57uGXSguLi9wcmltaXRpdmVzL1BBTkVML2NhbnZhcy5tZCkgfAoKIyMgUmVsYXRlZCBSZXNvdXJjZXMKCi0gW+i/lOWbniBTS0lMTC5tZF0oLi4vU0tJTEwubWQpCi0gW+aJgOaciSBwcmltaXRpdmVzXSguLi9wcmltaXRpdmVzLykKLSBb5omA5pyJIGV4YW1wbGVzXSguLi9leGFtcGxlcy8pCgo=
+# PANEL
+
+> 返回 [SKILL.md](../SKILL.md) 入口文档
+
+## 领域概述
+
+面板页是嘉立创 EDA 格式中用于面板设计的文档类型。面板页和面板库共用一套图元，支持三种颜色模式：HEX（如 #FEFEAB）、RGB（如 rgb(255,0,0)）、CMYK（如 cmyk(15,100,20,0)）。面板页包含材质、厚度、打印方式、表面工艺等配置信息，以及多边形、尺寸工具、辅助线等设计图元。
+## 图元索引
+
+| 类型 | 简述 | 图元 | 定义 |
+|------|------|------|------|
+| [TMPanel](../primitives/PANEL/meta.md) | 面板 META 类型 | META | [详细](../primitives/PANEL/meta.md) |
+| [TPanelPoly](../primitives/PANEL/poly.md) | 面板多边形 | POLY | [详细](../primitives/PANEL/poly.md) |
+| [TPanelString](../primitives/PANEL/string.md) | 面板文字 | STRING | [详细](../primitives/PANEL/string.md) |
+| [TPanelDimension](../primitives/PANEL/dimension.md) | 面板尺寸工具集 | DIMENSION | [详细](../primitives/PANEL/dimension.md) |
+| [TAuxLine](../primitives/PANEL/auxline.md) | 辅助线 | AUXLINE | [详细](../primitives/PANEL/auxline.md) |
+| [TPanelGroup](../primitives/PANEL/group.md) | 面板分组控制 | GROUP | [详细](../primitives/PANEL/group.md) |
+| [TPanelCanvas](../primitives/PANEL/canvas.md) | 编辑器附加信息 | CANVAS | [详细](../primitives/PANEL/canvas.md) |
+
+## Related Resources
+
+- [返回 SKILL.md](../SKILL.md)
+- [所有 primitives](../primitives/)
+- [所有 examples](../examples/)
+

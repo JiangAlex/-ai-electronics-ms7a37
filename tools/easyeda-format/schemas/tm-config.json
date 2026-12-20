@@ -1,1 +1,15 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJkZWZhdWx0U2hlZXQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpu5jorqTljp/nkIblm77pobUgSUTvvJoqKuepuuS4suWQiOazlSoq77yI55yf5py65a2Y5ZyoIGB7XCJkZWZhdWx0U2hlZXRcIjpcIlwifWDvvIzooajnpLrmnKrorr7nva7pu5jorqTlm77pobXvvIkiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAicGF0dGVybiI6ICJeJHxeWzAtOWEtZl17MTZ9JCIKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJkZWZhdWx0U2hlZXQiCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi5bel56iL6YWN572uIE1FVEEg57G75Z6LXG5cbuW3peeoi+mFjee9ruaWh+aho++8iGBDT05GSUdg77yJ55qEIE1FVEEg6KGM77yM5LiA6KGM5LiA5p2h77yIYHR5cGU6XCJNRVRBXCJg77yJ77ya5Y+q5om/6L29Kirpu5jorqTljp/nkIblm77pobUqKueahOaMh+WQkVxu77yIYGRlZmF1bHRTaGVldGDvvIznqbrkuLLooajnpLrmnKrorr7nva7vvInjgILlroPkuI7lkIzkuIDku73mlofmoaPph4znmoQgYFRVbml2ZXJzYWxgIOS4gOi1t+aehOaIkOW3peeoi+iuvue9ruOAglxuXG7lt6XnqIvphY3nva7mlofmoaPnmoQgTUVUQSDooYwgaWQg5pivKirlm7rlrprljZXkvovlkI0qKiBgTUVUQWDvvIjlsZ4qKuWbuuWumuWNleS+iyBpZCoq77yM6KeBIGBUU2luZ2xldG9uRWxlbWVudElkYO+8ieOAgiIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "defaultSheet": {
+      "description": "默认原理图页 ID：**空串合法**（真机存在 `{\"defaultSheet\":\"\"}`，表示未设置默认图页）",
+      "type": "string",
+      "pattern": "^$|^[0-9a-f]{16}$"
+    }
+  },
+  "required": [
+    "defaultSheet"
+  ],
+  "description": "工程配置 META 类型\n\n工程配置文档（`CONFIG`）的 META 行，一行一条（`type:\"META\"`）：只承载**默认原理图页**的指向\n（`defaultSheet`，空串表示未设置）。它与同一份文档里的 `TUniversal` 一起构成工程设置。\n\n工程配置文档的 META 行 id 是**固定单例名** `META`（属**固定单例 id**，见 `TSingletonElementId`）。"
+}

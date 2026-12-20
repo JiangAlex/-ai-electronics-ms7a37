@@ -1,1 +1,161 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGcmVlQ0FEIGJhdGNoIGNoZWNrcyBmb3IgdGhlIG1lY2hhbmljYWwtY2FkIGFnZW50IChwaGFzZSAyLCBpdGVtIDIpLgoKQWN0aW9uczoKICBpbmZvIDxmaWxlPiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2l6ZSwgdm9sdW1lLCB2YWxpZGl0eSBvZiBhIFNURVAvU1RMCiAgaW50ZXJmZXJlbmNlIDxlbmNsb3N1cmU+IDxwYXJ0PiBbeCx5LHpdICAgICAgIGludGVyZmVyZW5jZSB2b2x1bWUgKyBtaW4gY2xlYXJhbmNlOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25hbCBvZmZzZXQgKG1tKSBhcHBsaWVkIHRvIDxwYXJ0PgogIHRvLXN0ZXAgPGZpbGUuc3RsPiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb252ZXJ0IGFuIE9wZW5TQ0FEIFNUTCB0byBTVEVQIChkcmFmdCkKCkd1YXJkIHJhaWxzOgogICogSW5wdXRzOiBTVEVQL1NUTCBpbnNpZGUgcHJvamVjdHMvPHByb2plY3Q+LzA0X21lY2hhbmljYWwvZHJhZnRzLyBvcgogICAgcHJvamVjdHMvPHByb2plY3Q+LzAzX3BjYi9kcmFmdHMvIChQQ0IgU1RFUCBpcyByZWFkIG9ubHkpLiBTYW1lIHByb2plY3QuCiAgKiBPdXRwdXRzOiBvbmx5IHByb2plY3RzLzxwcm9qZWN0Pi8wNF9tZWNoYW5pY2FsL2RyYWZ0cy87IG5ldmVyIG92ZXJ3cml0dGVuLgogICogVGhlIGludGVyZmVyZW5jZSByZXN1bHQgaXMgd3JpdHRlbiB0aGVyZSBhcyBKU09OIG5leHQgdG8gdGhlIGVuY2xvc3VyZS4KICAqIEZyZWVDQUQgcnVucyB3aXRoIGEgdGltZSBsaW1pdDsgZXZlcnkgcnVuIGlzIGFwcGVuZGVkIHRvCiAgICBwcm9qZWN0cy88cHJvamVjdD4vbG9ncy9mcmVlY2FkLmxvZy4KClByaW50cyBvbmUgSlNPTiBvYmplY3QuIEV4aXQgY29kZSAwIG9ubHkgb24gc3VjY2Vzcy4KIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApQUk9KRUNUU19ST09UID0gSEVSRS5wYXJlbnRzWzFdIC8gInByb2plY3RzIgpKT0JfU0NSSVBUID0gSEVSRSAvICJfZnJlZWNhZF9qb2IucHkiClJFQURfRElSUyA9IHsoIjA0X21lY2hhbmljYWwiLCAiZHJhZnRzIiksICgiMDNfcGNiIiwgImRyYWZ0cyIpfQpXUklURV9ESVIgPSAoIjA0X21lY2hhbmljYWwiLCAiZHJhZnRzIikKRVhUUyA9IHsiLnN0ZXAiLCAiLnN0cCIsICIuc3RsIn0KTUFYX0lOUFVUX0JZVEVTID0gNTAgKiAxMDI0ICogMTAyNApUSU1FT1VUX1NFQyA9IDMwMAoKCmRlZiBmYWlsKG1zZzogc3RyLCAqKmV4dHJhKSAtPiBOb25lOgogICAgcHJpbnQoanNvbi5kdW1wcyh7Im9rIjogRmFsc2UsICJlcnJvciI6IG1zZywgKipleHRyYX0sIGVuc3VyZV9hc2NpaT1GYWxzZSkpCiAgICBzeXMuZXhpdCgxKQoKCmRlZiBjaGVja19pbnB1dChhcmc6IHN0ciwgZXh0cz1FWFRTKSAtPiB0dXBsZVtQYXRoLCBQYXRoXToKICAgIHAgPSBQYXRoKGFyZykKICAgIGlmIG5vdCBwLmlzX2Fic29sdXRlKCk6CiAgICAgICAgZmFpbCgi6KuL5L2/55So57WV5bCN6Lev5b6RIiwgaW5wdXQ9YXJnKQogICAgcCA9IHAucmVzb2x2ZSgpCiAgICBpZiBwLnN1ZmZpeC5sb3dlcigpIG5vdCBpbiBleHRzOgogICAgICAgIGZhaWwoIuS4jeaUr+aPtOeahOaqlOahiOagvOW8jyIsIGlucHV0PXN0cihwKSwgYWxsb3dlZD1zb3J0ZWQoZXh0cykpCiAgICBpZiBub3QgcC5pc19maWxlKCk6CiAgICAgICAgZmFpbCgi5qqU5qGI5LiN5a2Y5ZyoIiwgaW5wdXQ9c3RyKHApKQogICAgdHJ5OgogICAgICAgIHBhcnRzID0gcC5yZWxhdGl2ZV90byhQUk9KRUNUU19ST09UKS5wYXJ0cwogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgZmFpbCgi5qqU5qGI5LiN5ZyoIHByb2plY3RzLyDlupXkuIsiLCBpbnB1dD1zdHIocCkpCiAgICBpZiBsZW4ocGFydHMpICE9IDQgb3IgdHVwbGUocGFydHNbMTozXSkgbm90IGluIFJFQURfRElSUyBvciBwYXJ0c1swXS5zdGFydHN3aXRoKCIuIik6CiAgICAgICAgZmFpbCgi5Y+q6IO96K6A5Y+WIHByb2plY3RzLzzlsIjmoYg+LzA0X21lY2hhbmljYWwvZHJhZnRzLyDmiJYgMDNfcGNiL2RyYWZ0cy8g5YWn55qE5qqU5qGIIiwgaW5wdXQ9c3RyKHApKQogICAgaWYgcC5zdGF0KCkuc3Rfc2l6ZSA+IE1BWF9JTlBVVF9CWVRFUzoKICAgICAgICBmYWlsKCLmqpTmoYjpgY7lpKciLCBpbnB1dD1zdHIocCkpCiAgICByZXR1cm4gcCwgUFJPSkVDVFNfUk9PVCAvIHBhcnRzWzBdCgoKZGVmIHNoYTI1NihwOiBQYXRoKSAtPiBzdHI6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYocC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCgoKZGVmIHJ1bl9qb2IocHJvamVjdDogUGF0aCwgam9iOiBkaWN0KSAtPiBkaWN0OgogICAgZmMgPSBzaHV0aWwud2hpY2goImZyZWVjYWQuY21kIikgb3Igc2h1dGlsLndoaWNoKCJmcmVlY2FkY21kIikKICAgIGlmIG5vdCBmYzoKICAgICAgICBmYWlsKCLmib7kuI3liLAgZnJlZWNhZC5jbWQiKQogICAgbG9ncyA9IHByb2plY3QgLyAibG9ncyIKICAgIGxvZ3MubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKICAgIHN0YW1wID0gdGltZS5zdHJmdGltZSgiJVklbSVkXyVIJU0lUyIpICsgZiJfe29zLmdldHBpZCgpfSIKICAgIGpvYl9maWxlID0gbG9ncyAvIGYiLmZyZWVjYWRfam9iX3tzdGFtcH0uanNvbiIKICAgIHJlc19maWxlID0gbG9ncyAvIGYiLmZyZWVjYWRfcmVzdWx0X3tzdGFtcH0uanNvbiIKICAgIGpvYlsicmVzdWx0Il0gPSBzdHIocmVzX2ZpbGUpCiAgICBqb2JfZmlsZS53cml0ZV90ZXh0KGpzb24uZHVtcHMoam9iLCBlbnN1cmVfYXNjaWk9RmFsc2UpLCBlbmNvZGluZz0idXRmLTgiKQogICAgc3RhcnQgPSB0aW1lLnRpbWUoKQogICAgdHJ5OgogICAgICAgIHByb2MgPSBzdWJwcm9jZXNzLnJ1bihbZmMsIHN0cihKT0JfU0NSSVBUKV0sIGVudj17Kipvcy5lbnZpcm9uLCAiQUlFX0ZDX0pPQiI6IHN0cihqb2JfZmlsZSl9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIHRpbWVvdXQ9VElNRU9VVF9TRUMpCiAgICAgICAgcmMgPSBwcm9jLnJldHVybmNvZGUKICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgIHJjID0gInRpbWVvdXQiCiAgICBlbGFwc2VkID0gcm91bmQodGltZS50aW1lKCkgLSBzdGFydCwgMikKICAgIHJlc3VsdCA9IGpzb24ubG9hZHMocmVzX2ZpbGUucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKSBpZiByZXNfZmlsZS5leGlzdHMoKSBlbHNlIHsKICAgICAgICAib2siOiBGYWxzZSwgImVycm9yIjogZiJGcmVlQ0FEIOaykuacieeUoueUn+e1kOaenO+8iHJjPXtyY33vvIkifQogICAgam9iX2ZpbGUudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgIHJlc19maWxlLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICByZXN1bHRbInNlY29uZHMiXSA9IGVsYXBzZWQKICAgIHJlY29yZCA9IHsidGltZSI6IHRpbWUuc3RyZnRpbWUoIiVZLSVtLSVkICVIOiVNOiVTIiksICoqe2s6IHYgZm9yIGssIHYgaW4gam9iLml0ZW1zKCkgaWYgayAhPSAicmVzdWx0In0sCiAgICAgICAgICAgICAgIm9rIjogcmVzdWx0LmdldCgib2siKSwgInNlY29uZHMiOiBlbGFwc2VkLCAiZXJyb3IiOiByZXN1bHQuZ2V0KCJlcnJvciIpfQogICAgd2l0aCBvcGVuKGxvZ3MgLyAiZnJlZWNhZC5sb2ciLCAiYSIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGZoOgogICAgICAgIGZoLndyaXRlKGpzb24uZHVtcHMocmVjb3JkLCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIikKICAgIHJldHVybiByZXN1bHQKCgpkZWYgcGFyc2Vfb2Zmc2V0KHM6IHN0cikgLT4gbGlzdFtmbG9hdF06CiAgICB0cnk6CiAgICAgICAgdmFscyA9IFtmbG9hdCh4KSBmb3IgeCBpbiBzLnNwbGl0KCIsIildCiAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICBmYWlsKCJvZmZzZXQg5qC85byP6KaB5pivIHgseSx677yIbW3vvIkiLCBvZmZzZXQ9cykKICAgIGlmIGxlbih2YWxzKSAhPSAzOgogICAgICAgIGZhaWwoIm9mZnNldCDmoLzlvI/opoHmmK8geCx5LHrvvIhtbe+8iSIsIG9mZnNldD1zKQogICAgcmV0dXJuIHZhbHMKCgpkZWYgbWFpbigpIC0+IE5vbmU6CiAgICBhID0gc3lzLmFyZ3ZbMTpdCiAgICBpZiBub3QgYSBvciBhWzBdIG5vdCBpbiB7ImluZm8iLCAiaW50ZXJmZXJlbmNlIiwgInRvLXN0ZXAifToKICAgICAgICBmYWlsKCLnlKjms5XvvJpmcmVlY2FkX2NoZWNrLnB5IGluZm8gPOaqlD4gfCBpbnRlcmZlcmVuY2UgPOWkluauvD4gPOmbtuS7tj4gW3gseSx6XSB8IHRvLXN0ZXAgPOaqlC5zdGw+IikKCiAgICBpZiBhWzBdID09ICJpbmZvIiBhbmQgbGVuKGEpID09IDI6CiAgICAgICAgc3JjLCBwcm9qZWN0ID0gY2hlY2tfaW5wdXQoYVsxXSkKICAgICAgICByZXN1bHQgPSBydW5fam9iKHByb2plY3QsIHsiYWN0aW9uIjogImluZm8iLCAiaW5wdXQiOiBzdHIoc3JjKX0pCgogICAgZWxpZiBhWzBdID09ICJpbnRlcmZlcmVuY2UiIGFuZCBsZW4oYSkgaW4gKDMsIDQpOgogICAgICAgIGVuYywgcDEgPSBjaGVja19pbnB1dChhWzFdKQogICAgICAgIHBhcnQsIHAyID0gY2hlY2tfaW5wdXQoYVsyXSkKICAgICAgICBpZiBwMSAhPSBwMjoKICAgICAgICAgICAgZmFpbCgi5aSW5q686IiH6Zu25Lu25b+F6aCI5Zyo5ZCM5LiA5YCL5bCI5qGIIikKICAgICAgICBpZiB0dXBsZShlbmMucmVsYXRpdmVfdG8oUFJPSkVDVFNfUk9PVCkucGFydHNbMTozXSkgIT0gV1JJVEVfRElSOgogICAgICAgICAgICBmYWlsKCLlpJbmrrzlv4XpoIjlnKggMDRfbWVjaGFuaWNhbC9kcmFmdHMvIikKICAgICAgICBvZmZzZXQgPSBwYXJzZV9vZmZzZXQoYVszXSkgaWYgbGVuKGEpID09IDQgZWxzZSBbMC4wLCAwLjAsIDAuMF0KICAgICAgICB0YWcgPSAiIiBpZiBvZmZzZXQgPT0gWzAuMCwgMC4wLCAwLjBdIGVsc2UgIl9vZmYiICsgIl8iLmpvaW4oZiJ7djpnfSIgZm9yIHYgaW4gb2Zmc2V0KQogICAgICAgIG91dCA9IGVuYy53aXRoX25hbWUoZiJ7ZW5jLnN0ZW19X197cGFydC5zdGVtfXt0YWd9X2ludGVyZmVyZW5jZS5qc29uIikKICAgICAgICBpZiBvdXQuZXhpc3RzKCk6CiAgICAgICAgICAgIGZhaWwoIuaqouafpee1kOaenOW3suWtmOWcqO+8jOS4jeimhuiTi++8m+iri+WPpuWtmOaWsOeJiOacrOeahOWkluauvOaIlumbtuS7tuWGjeaqouafpSIsIG91dHB1dD1zdHIob3V0KSkKICAgICAgICByZXN1bHQgPSBydW5fam9iKHAxLCB7ImFjdGlvbiI6ICJpbnRlcmZlcmVuY2UiLCAiZW5jbG9zdXJlIjogc3RyKGVuYyksICJwYXJ0Ijogc3RyKHBhcnQpLCAib2Zmc2V0Ijogb2Zmc2V0fSkKICAgICAgICByZXN1bHRbImlucHV0c19zaGEyNTYiXSA9IHsiZW5jbG9zdXJlIjogc2hhMjU2KGVuYyksICJwYXJ0Ijogc2hhMjU2KHBhcnQpfQogICAgICAgIHJlc3VsdFsibm90ZSJdID0gIuiNieeov+aqouafpe+8mm1lc2gg6L2J5o+b5pyJ6Kqk5beu77yb5pyq5ZCr5YWs5beu5aCG55aK77yb5LiN5Luj6KGoIEc0IOmAmumBjiIKICAgICAgICBpZiByZXN1bHQuZ2V0KCJvayIpOgogICAgICAgICAgICBvdXQud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlc3VsdCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MiksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgICAgIHJlc3VsdFsicmVwb3J0Il0gPSBzdHIob3V0KQoKICAgIGVsaWYgYVswXSA9PSAidG8tc3RlcCIgYW5kIGxlbihhKSA9PSAyOgogICAgICAgIHNyYywgcHJvamVjdCA9IGNoZWNrX2lucHV0KGFbMV0sIHsiLnN0bCJ9KQogICAgICAgIGlmIHR1cGxlKHNyYy5yZWxhdGl2ZV90byhQUk9KRUNUU19ST09UKS5wYXJ0c1sxOjNdKSAhPSBXUklURV9ESVI6CiAgICAgICAgICAgIGZhaWwoIuWPquiDvei9ieaPmyAwNF9tZWNoYW5pY2FsL2RyYWZ0cy8g5YWn55qEIFNUTCIpCiAgICAgICAgb3V0ID0gc3JjLndpdGhfc3VmZml4KCIuc3RlcCIpCiAgICAgICAgaWYgb3V0LmV4aXN0cygpOgogICAgICAgICAgICBmYWlsKCJTVEVQIOW3suWtmOWcqO+8jOS4jeimhuiTiyIsIG91dHB1dD1zdHIob3V0KSkKICAgICAgICByZXN1bHQgPSBydW5fam9iKHByb2plY3QsIHsiYWN0aW9uIjogInRvLXN0ZXAiLCAiaW5wdXQiOiBzdHIoc3JjKSwgIm91dHB1dCI6IHN0cihvdXQpfSkKICAgICAgICBpZiByZXN1bHQuZ2V0KCJvayIpIGFuZCBvdXQuZXhpc3RzKCk6CiAgICAgICAgICAgIHJlc3VsdC51cGRhdGUoeyJvdXRwdXQiOiBzdHIob3V0KSwgImJ5dGVzIjogb3V0LnN0YXQoKS5zdF9zaXplLCAic2hhMjU2Ijogc2hhMjU2KG91dCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICJub3RlIjogIueUsSBtZXNoIOi9ieaPm+eahOiNieeovyBTVEVQ77yI6Z2i54K65LiJ6KeS5b2i77yJ77yM5LiN5piv5q2j5byP5qmf5qeL54mI5pysIn0pCiAgICAgICAgZWxzZToKICAgICAgICAgICAgb3V0LnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICAgICAgICAgIHJlc3VsdFsib2siXSA9IEZhbHNlCiAgICBlbHNlOgogICAgICAgIGZhaWwoIuWPg+aVuOaVuOmHj+S4jeWwjSIpCgogICAgcHJpbnQoanNvbi5kdW1wcyhyZXN1bHQsIGVuc3VyZV9hc2NpaT1GYWxzZSkpCiAgICBzeXMuZXhpdCgwIGlmIHJlc3VsdC5nZXQoIm9rIikgZWxzZSAxKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""FreeCAD batch checks for the mechanical-cad agent (phase 2, item 2).
+
+Actions:
+  info <file>                                   size, volume, validity of a STEP/STL
+  interference <enclosure> <part> [x,y,z]       interference volume + min clearance;
+                                                optional offset (mm) applied to <part>
+  to-step <file.stl>                            convert an OpenSCAD STL to STEP (draft)
+
+Guard rails:
+  * Inputs: STEP/STL inside projects/<project>/04_mechanical/drafts/ or
+    projects/<project>/03_pcb/drafts/ (PCB STEP is read only). Same project.
+  * Outputs: only projects/<project>/04_mechanical/drafts/; never overwritten.
+  * The interference result is written there as JSON next to the enclosure.
+  * FreeCAD runs with a time limit; every run is appended to
+    projects/<project>/logs/freecad.log.
+
+Prints one JSON object. Exit code 0 only on success.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PROJECTS_ROOT = HERE.parents[1] / "projects"
+JOB_SCRIPT = HERE / "_freecad_job.py"
+READ_DIRS = {("04_mechanical", "drafts"), ("03_pcb", "drafts")}
+WRITE_DIR = ("04_mechanical", "drafts")
+EXTS = {".step", ".stp", ".stl"}
+MAX_INPUT_BYTES = 50 * 1024 * 1024
+TIMEOUT_SEC = 300
+
+
+def fail(msg: str, **extra) -> None:
+    print(json.dumps({"ok": False, "error": msg, **extra}, ensure_ascii=False))
+    sys.exit(1)
+
+
+def check_input(arg: str, exts=EXTS) -> tuple[Path, Path]:
+    p = Path(arg)
+    if not p.is_absolute():
+        fail("請使用絕對路徑", input=arg)
+    p = p.resolve()
+    if p.suffix.lower() not in exts:
+        fail("不支援的檔案格式", input=str(p), allowed=sorted(exts))
+    if not p.is_file():
+        fail("檔案不存在", input=str(p))
+    try:
+        parts = p.relative_to(PROJECTS_ROOT).parts
+    except ValueError:
+        fail("檔案不在 projects/ 底下", input=str(p))
+    if len(parts) != 4 or tuple(parts[1:3]) not in READ_DIRS or parts[0].startswith("."):
+        fail("只能讀取 projects/<專案>/04_mechanical/drafts/ 或 03_pcb/drafts/ 內的檔案", input=str(p))
+    if p.stat().st_size > MAX_INPUT_BYTES:
+        fail("檔案過大", input=str(p))
+    return p, PROJECTS_ROOT / parts[0]
+
+
+def sha256(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def run_job(project: Path, job: dict) -> dict:
+    fc = shutil.which("freecad.cmd") or shutil.which("freecadcmd")
+    if not fc:
+        fail("找不到 freecad.cmd")
+    logs = project / "logs"
+    logs.mkdir(exist_ok=True)
+    stamp = time.strftime("%Y%m%d_%H%M%S") + f"_{os.getpid()}"
+    job_file = logs / f".freecad_job_{stamp}.json"
+    res_file = logs / f".freecad_result_{stamp}.json"
+    job["result"] = str(res_file)
+    job_file.write_text(json.dumps(job, ensure_ascii=False), encoding="utf-8")
+    start = time.time()
+    try:
+        proc = subprocess.run([fc, str(JOB_SCRIPT)], env={**os.environ, "AIE_FC_JOB": str(job_file)},
+                              capture_output=True, text=True, timeout=TIMEOUT_SEC)
+        rc = proc.returncode
+    except subprocess.TimeoutExpired:
+        rc = "timeout"
+    elapsed = round(time.time() - start, 2)
+    result = json.loads(res_file.read_text(encoding="utf-8")) if res_file.exists() else {
+        "ok": False, "error": f"FreeCAD 沒有產生結果（rc={rc}）"}
+    job_file.unlink(missing_ok=True)
+    res_file.unlink(missing_ok=True)
+    result["seconds"] = elapsed
+    record = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), **{k: v for k, v in job.items() if k != "result"},
+              "ok": result.get("ok"), "seconds": elapsed, "error": result.get("error")}
+    with open(logs / "freecad.log", "a", encoding="utf-8") as fh:
+        fh.write(json.dumps(record, ensure_ascii=False) + "\n")
+    return result
+
+
+def parse_offset(s: str) -> list[float]:
+    try:
+        vals = [float(x) for x in s.split(",")]
+    except ValueError:
+        fail("offset 格式要是 x,y,z（mm）", offset=s)
+    if len(vals) != 3:
+        fail("offset 格式要是 x,y,z（mm）", offset=s)
+    return vals
+
+
+def main() -> None:
+    a = sys.argv[1:]
+    if not a or a[0] not in {"info", "interference", "to-step"}:
+        fail("用法：freecad_check.py info <檔> | interference <外殼> <零件> [x,y,z] | to-step <檔.stl>")
+
+    if a[0] == "info" and len(a) == 2:
+        src, project = check_input(a[1])
+        result = run_job(project, {"action": "info", "input": str(src)})
+
+    elif a[0] == "interference" and len(a) in (3, 4):
+        enc, p1 = check_input(a[1])
+        part, p2 = check_input(a[2])
+        if p1 != p2:
+            fail("外殼與零件必須在同一個專案")
+        if tuple(enc.relative_to(PROJECTS_ROOT).parts[1:3]) != WRITE_DIR:
+            fail("外殼必須在 04_mechanical/drafts/")
+        offset = parse_offset(a[3]) if len(a) == 4 else [0.0, 0.0, 0.0]
+        tag = "" if offset == [0.0, 0.0, 0.0] else "_off" + "_".join(f"{v:g}" for v in offset)
+        out = enc.with_name(f"{enc.stem}__{part.stem}{tag}_interference.json")
+        if out.exists():
+            fail("檢查結果已存在，不覆蓋；請另存新版本的外殼或零件再檢查", output=str(out))
+        result = run_job(p1, {"action": "interference", "enclosure": str(enc), "part": str(part), "offset": offset})
+        result["inputs_sha256"] = {"enclosure": sha256(enc), "part": sha256(part)}
+        result["note"] = "草稿檢查：mesh 轉換有誤差；未含公差堆疊；不代表 G4 通過"
+        if result.get("ok"):
+            out.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+            result["report"] = str(out)
+
+    elif a[0] == "to-step" and len(a) == 2:
+        src, project = check_input(a[1], {".stl"})
+        if tuple(src.relative_to(PROJECTS_ROOT).parts[1:3]) != WRITE_DIR:
+            fail("只能轉換 04_mechanical/drafts/ 內的 STL")
+        out = src.with_suffix(".step")
+        if out.exists():
+            fail("STEP 已存在，不覆蓋", output=str(out))
+        result = run_job(project, {"action": "to-step", "input": str(src), "output": str(out)})
+        if result.get("ok") and out.exists():
+            result.update({"output": str(out), "bytes": out.stat().st_size, "sha256": sha256(out),
+                           "note": "由 mesh 轉換的草稿 STEP（面為三角形），不是正式機構版本"})
+        else:
+            out.unlink(missing_ok=True)
+            result["ok"] = False
+    else:
+        fail("參數數量不對")
+
+    print(json.dumps(result, ensure_ascii=False))
+    sys.exit(0 if result.get("ok") else 1)
+
+
+if __name__ == "__main__":
+    main()

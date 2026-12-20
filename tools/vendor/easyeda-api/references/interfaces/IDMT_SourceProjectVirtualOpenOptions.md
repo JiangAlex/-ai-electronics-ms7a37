@@ -1,1 +1,92 @@
-IyBJRE1UXF9Tb3VyY2VQcm9qZWN0VmlydHVhbE9wZW5PcHRpb25zIGludGVyZmFjZQoK6Jma5ouf5omT5byA5bel56iL6YCJ6aG5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElETVRfU291cmNlUHJvamVjdFZpcnR1YWxPcGVuT3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuiZmuaLn+aJk+W8gOe7lei/h+WJjeerr+eVjOmdouebuOWFs+aooeWdl+S4juagoemqjO+8jOebtOaOpei9veWFpeW3peeoi+aVsOaNruW5tui/lOWbnuWFtuaWh+aho+agke+8jOS4jeWIh+aNouW9k+WJjeW3peeoi++8myDomZrmi5/miZPlvIDnmoTlt6XnqIvkuI7liY3nq6/miZPlvIDnmoTlt6XnqIvlhbHkuqvlkIzkuIDku73lt6XnqIvmlbDmja7vvIzlr7nlhbbmiYDlgZrnmoTkv67mlLnmnIDnu4jlkIzmoLfokL3nm5gKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY1BhdGg/XSguL0lETVRfU291cmNlUHJvamVjdFZpcnR1YWxPcGVuT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOacrOWcsOW3peeoi+i3r+W+hO+8jOS4jiBgcHJvamVjdElkYCDkuozpgInkuIDvvJvlrqLmiLfnq6/ljYrnprvnur8gLyDlhajnprvnur/mqKHlvI/kuIvkvb/nlKgKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcm9qZWN0SWQ/XSguL0lETVRfU291cmNlUHJvamVjdFZpcnR1YWxPcGVuT3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3peeoiyBVVUlE77yM5LiOIGBjUGF0aGAg5LqM6YCJ5LiA77yb5Zyo57q/5qih5byP5LiL5L2/55So77yM5a6i5oi356uv5Y2K56a757q/IC8g5YWo56a757q/5qih5byP5LiL5pegIFVVSUQg5Y+v55yB55WlCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNwYXRoCgojIElETVRcX1NvdXJjZVByb2plY3RWaXJ0dWFsT3Blbk9wdGlvbnMuY1BhdGggcHJvcGVydHkKCuacrOWcsOW3peeoi+i3r+W+hO+8jOS4jiBgcHJvamVjdElkYCDkuozpgInkuIDvvJvlrqLmiLfnq6/ljYrnprvnur8gLyDlhajnprvnur/mqKHlvI/kuIvkvb/nlKgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjUGF0aD86IHN0cmluZzsKYGBgCgojIyMgcHJvamVjdGlkCgojIElETVRcX1NvdXJjZVByb2plY3RWaXJ0dWFsT3Blbk9wdGlvbnMucHJvamVjdElkIHByb3BlcnR5Cgrlt6XnqIsgVVVJRO+8jOS4jiBgY1BhdGhgIOS6jOmAieS4gO+8m+WcqOe6v+aooeW8j+S4i+S9v+eUqO+8jOWuouaIt+err+WNiuemu+e6vyAvIOWFqOemu+e6v+aooeW8j+S4i+aXoCBVVUlEIOWPr+ecgeeVpQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RJZD86IHN0cmluZzsKYGBgCg==
+# IDMT\_SourceProjectVirtualOpenOptions interface
+
+虚拟打开工程选项
+
+## Signature
+
+```typescript
+interface IDMT_SourceProjectVirtualOpenOptions
+```
+
+## Remarks
+
+虚拟打开绕过前端界面相关模块与校验，直接载入工程数据并返回其文档树，不切换当前工程； 虚拟打开的工程与前端打开的工程共享同一份工程数据，对其所做的修改最终同样落盘
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cPath?](./IDMT_SourceProjectVirtualOpenOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 本地工程路径，与 `projectId` 二选一；客户端半离线 / 全离线模式下使用
+
+</td></tr>
+<tr><td>
+
+[projectId?](./IDMT_SourceProjectVirtualOpenOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 工程 UUID，与 `cPath` 二选一；在线模式下使用，客户端半离线 / 全离线模式下无 UUID 可省略
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### cpath
+
+# IDMT\_SourceProjectVirtualOpenOptions.cPath property
+
+本地工程路径，与 `projectId` 二选一；客户端半离线 / 全离线模式下使用
+
+## Signature
+
+```typescript
+cPath?: string;
+```
+
+### projectid
+
+# IDMT\_SourceProjectVirtualOpenOptions.projectId property
+
+工程 UUID，与 `cPath` 二选一；在线模式下使用，客户端半离线 / 全离线模式下无 UUID 可省略
+
+## Signature
+
+```typescript
+projectId?: string;
+```

@@ -1,1 +1,149 @@
-IyBJUmF3V2lyZSBpbnRlcmZhY2UKCuWOn+Wni+aVsOaNriAtIHdpcmUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVJhd1dpcmUKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW25ldF0oLi9JUmF3V2lyZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW25ldE5hbWVdKC4vSVJhd1dpcmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nXFtcXQoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmxOZXRdKC4vSVJhd1dpcmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwYXRoXSguL0lSYXdXaXJlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbd2lyZVBhdGhdKC4vSVJhd1dpcmUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgbmV0CgojIElSYXdXaXJlLm5ldCBwcm9wZXJ0eQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm5ldDogc3RyaW5nOwpgYGAKCiMjIyBuZXRuYW1lCgojIElSYXdXaXJlLm5ldE5hbWUgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApuZXROYW1lOiBzdHJpbmdbXTsKYGBgCgojIyMgbmxuZXQKCiMgSVJhd1dpcmUubmxOZXQgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApubE5ldDogc3RyaW5nOwpgYGAKCiMjIyBwYXRoCgojIElSYXdXaXJlLnBhdGggcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwYXRoOiBzdHJpbmc7CmBgYAoKIyMjIHdpcmVwYXRoCgojIElSYXdXaXJlLndpcmVQYXRoIHByb3BlcnR5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKd2lyZVBhdGg6IHN0cmluZzsKYGBgCg==
+# IRawWire interface
+
+原始数据 - wire
+
+## Signature
+
+```typescript
+interface IRawWire
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[net](./IRawWire.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[netName](./IRawWire.md)
+
+</td><td>
+
+</td><td>
+
+string\[\]
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[nlNet](./IRawWire.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[path](./IRawWire.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[wirePath](./IRawWire.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### net
+
+# IRawWire.net property
+
+## Signature
+
+```typescript
+net: string;
+```
+
+### netname
+
+# IRawWire.netName property
+
+## Signature
+
+```typescript
+netName: string[];
+```
+
+### nlnet
+
+# IRawWire.nlNet property
+
+## Signature
+
+```typescript
+nlNet: string;
+```
+
+### path
+
+# IRawWire.path property
+
+## Signature
+
+```typescript
+path: string;
+```
+
+### wirepath
+
+# IRawWire.wirePath property
+
+## Signature
+
+```typescript
+wirePath: string;
+```

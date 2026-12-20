@@ -1,1 +1,53 @@
-IyDnrKwgMTIg6Kqy77yaRVNQMzItUzNSOCDkuLvmmbbniYcKCuWFiOikh+e/kiBgbGVzc29uMDBfdG9vbHMubWRg77yIMC4yIOWRvOWPq+agvOW8j+OAgTAuNiDlrozmiJDmqJnmupbjgIEwLjgg5aSx5pWX6KaP5YmH77yJ44CC56ysIDEg6Kqy5Yiw56ysIDExIOiqsuW3sumAmumBju+8jOmCo+S6m+WNgOWhiuS4jeimgeWLleOAggoKIyMgMTIuMSDpgJnloYrpm7vot6/lnKjlgZrku4DpurwKCuS4u+aZtueJhyBVNSBFU1AzMi1TM1I477yaWTIgNDBNSHog5pm25oyv77yIQzE344CBQzIw44CBTDLvvInjgIHlpKnnt5rljLnphY3vvIhKMyBJUEVY44CBSjQg6Zm255O35aSp57ea44CBUjEzIOWIh+aPm+OAgVIxNOOAgUMxNOOAgUMxNe+8ieOAgVZERDNWMyDntpMgTDMg5r++5rOi44CBQzIx4oCTQzI3IOWOu+iApuOAgVIxNiAvIFIxNyDmmK8gVVNCIETiiJIgLyBEKyDkuLLmjqXpm7vpmLvjgIFSMTUg5pivIFRYRCDkuLLmjqXpm7vpmLvjgIIKCuWPg+iAg+Wclu+8mmByZWZlcmVuY2Uvd3NfZ3JpZC5wbmdg77yI5a6Y5pa55Y6f55CG5ZyW77yJ44CCCgojIyAxMi4yIOWFg+S7tu+8iOiAgeW4q+W3suafpeaWmeiZn+OAgeW3suWcqOiAgeW4q+WwiOahiOWvpua4rOaOpeiFs+iIh+aWueWQke+8iQoK5pys6KqyIDIyIOWAi+WFg+S7tu+8jOWNgOWfnyB4IDMwMOKAkzYzMDDjgIF5IC03MDLigJMtMjcy44CCCgp8IOS9jeiZnyB8IOWAvCB8IOaWmeiZnyB8IOS9jee9riB8IHJvdCB8IOWCmeiouyB8CnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwKfCBVNSB8IEVTUDMyLVMzUjggfCBDMjkxMzE5NCB8ICg1MjAsIC00ODApIHwgMCB8ICB8CnwgWTIgfCA0ME1IeiB8IEM0NzA4OTQwMSB8ICg5MDAsIC0zNTApIHwgMCB8ICB8CnwgSjMgfCBVLkZMIElQRVggfCBDNDM0ODA4IHwgKDEyMzAsIC0zOTApIHwgMCB8ICB8CnwgSjQgfCBDQS1DMDMg6Zm255O35aSp57eaIHwgQzI4Mzg4NDIgfCAoMTQzMCwgLTM2MCkgfCAwIHwgIHwKfCBMMiB8IDI0bkggfCBDMjc5ODIwIHwgKDE2MjAsIC0zNDApIHwgMCB8ICB8CnwgTDMgfCAybkggfCBDNTc5ODgwMiB8ICgxODQwLCAtMzYwKSB8IDI3MCB8IOWumOaWuSAybkjvvIznlKggMS42bkggQzU3OTg4MDLvvIjmjqXohbPnm7jlkIzvvIkgfAp8IEMxNCB8IE5DIHwgQzMwNzMzMSB8ICgxOTQwLCAtMzYwKSB8IDI3MCB8IOWumOaWuSBOQ++8jOaUviAxMDBuRiDlj6rngrrnlavmjqXnt5ogfAp8IEMxNSB8IE5DIHwgQzMwNzMzMSB8ICgyMDQwLCAtMzYwKSB8IDI3MCB8IOWumOaWuSBOQ++8jOWQjCBDMTQgfAp8IEMxNyB8IDEwcEYgfCBDMzI5NDkgfCAoMjE0MCwgLTM2MCkgfCAyNzAgfCAgfAp8IEMyMCB8IDEwcEYgfCBDMzI5NDkgfCAoMjI0MCwgLTM2MCkgfCAyNzAgfCAgfAp8IEMyMSB8IDEwMG5GIHwgQzMwNzMzMSB8ICgyMzQwLCAtMzYwKSB8IDkwIHwgIHwKfCBDMjIgfCAxMDBuRiB8IEMzMDczMzEgfCAoMjQ0MCwgLTM2MCkgfCA5MCB8ICB8CnwgQzIzIHwgMTBuRiB8IEMxNTE5NSB8ICgyNTQwLCAtMzYwKSB8IDkwIHwgIHwKfCBDMjQgfCAxdUYgfCBDNTI5MjMgfCAoMjY0MCwgLTM2MCkgfCA5MCB8ICB8CnwgQzI1IHwgMTAwbkYgfCBDMzA3MzMxIHwgKDI3NDAsIC0zNjApIHwgOTAgfCAgfAp8IEMyNiB8IDF1RiB8IEM1MjkyMyB8ICgyODQwLCAtMzYwKSB8IDkwIHwgIHwKfCBDMjcgfCAxMHVGIHwgQzE5NzAyIHwgKDI5NDAsIC0zNjApIHwgOTAgfCAgfAp8IFIxMyB8IDBSIDMtcGFkIHwgQzUwNDcgfCAoMzEzMCwgLTM2MCkgfCAwIHwg5a6Y5pa55pivIDMg6IWz5aSp57ea5YiH5o+bIDBS77yI54SK5o6l6YG46Zm255O35aSp57ea5oiWIElQRVjvvInvvIznt7Tnv5LnlKggMyDohbPlhYPku7YgQzUwNDcg5Luj5pu/77yM5o6l6IWzIDEvMi8zIOebuOWQjCB8CnwgUjE0IHwgMFIgfCBDMTcxNjggfCAoMzQzMCwgLTM0MCkgfCAwIHwgIHwKfCBSMTUgfCA0OTlSIHwgQzQxMjUgfCAoMzcyMCwgLTM0MCkgfCAwIHwgIHwKfCBSMTYgfCAyMlIgfCBDMjUwOTIgfCAoNDAxMCwgLTM0MCkgfCAwIHwgIHwKfCBSMTcgfCAyMlIgfCBDMjUwOTIgfCAoNDI2MCwgLTM0MCkgfCAwIHwgIHwKCuaOpee3mu+8iOavj+aUr+iFs+aOpeWTquainee2sui3r+OAgeWTquS6m+iFs+epuuaOpe+8ieW3sue2k+Wvq+WcqOiAgeW4q+eahOeoi+W8j+ijoe+8jOS+neWumOaWueWOn+eQhuWclueUoueUn++8jOiAgeW4q+W3suWcqOiAgeW4q+WwiOahiOmAkOiFs+mpl+itiemBjuOAgumDqOWIhuWFg+S7tueahCBFYXN5RURBIOiFs+iZn+i3n+WumOaWueS4jeWQjO+8iOS+i+WmgiBVU0ItQyDnmoQgQTFCMTLjgIHmjqXpoK3lm7rlrprohbPjgIHkuozmpbXpq5QgMS8yIOiFs+ebuOWPje+8ie+8jOiAgeW4q+aJueaUueaZguacg+aPm+eul++8jOS9oOS4jeeUqOiZleeQhuOAggoKIyMgMTIuMyDkvaDopoHlgZrnmoTkuosKCjEuICoq6ZaL5bCI5qGIKirvvIgwLjLjgIzplovnt7Tnv5LlsIjmoYjjgI3vvInvvIzoqJjkuIsgc2Vzc2lvbklk44CCCjIuICoqYGluaXRfZG9jcy5qc2AqKu+8jOeiuuiqjSBgcGFnZVV1aWRgIOaYryBgNjNmNDc5MTQyZDU5N2NkZGDjgIIKMy4gKirkvp3luo/ln7fooYzpgJkgMyDlgIvnqIvlvI8qKu+8iOavj+WAi+mDveimgeWbnuWCsyBgbWlzbWF0Y2hlczogW11gIOaJjeWBmuS4i+S4gOWAi++8m+S4jeimgeaUuSBhcmdz44CB5LiN6KaB6Ieq5bex5Yqg5YWD5Lu277yJ77yaCiAgIDEuIGB7InBhdGgiOiAiaW52b2tlIiwgImlucHV0IjogeyJzZXNzaW9uIjogIjxzZXNzaW9uSWQ+IiwgImNvZGVGaWxlIjogIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3RyYWluaW5nL3dzLWVzcDMyczMtbGNkMjgvbGVzc29ucy9jb2RlL2xlc3NvbjEyX3BhcnQxLmpzIiwgImFyZ3MiOiB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9LCAidGltZW91dCI6IDE3MDAwMH19YAogICAyLiBgeyJwYXRoIjogImludm9rZSIsICJpbnB1dCI6IHsic2Vzc2lvbiI6ICI8c2Vzc2lvbklkPiIsICJjb2RlRmlsZSI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90cmFpbmluZy93cy1lc3AzMnMzLWxjZDI4L2xlc3NvbnMvY29kZS9sZXNzb24xMl9wYXJ0Mi5qcyIsICJhcmdzIjogeyJwYWdlIjogIjYzZjQ3OTE0MmQ1OTdjZGQifSwgInRpbWVvdXQiOiAxNzAwMDB9fWAKICAgMy4gYHsicGF0aCI6ICJpbnZva2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiY29kZUZpbGUiOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC9sZXNzb25zL2NvZGUvbGVzc29uMTJfcGFydDMuanMiLCAiYXJncyI6IHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn0sICJ0aW1lb3V0IjogMTcwMDAwfX1gCjQuICoq5qqi5p+lKirvvJpgY2hlY2suanNg77yIYHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn1g77yJ77yM56K66KqNIGBzaG9ydGVkYCA9IDDjgILntrLot6/lj6rmnInkuIDnq6/nmoQgYFNIT1dEQU5ETElOR2Ag5Zyo5Yil55qE5Y2A5aGK55Wr5aW95LmL5YmN5piv5q2j5bi455qE77yb5YW25LuW6K2m5ZGK6KaB5a+r5Ye65L6G44CCCjUuICoq6ZecIHNlc3Npb24qKu+8jOeFp+esrCAwIOiqsiAwLjYg5Zue5aCx77yI5paZ6Jmf5aGr5LiK6KGo5Y2z5Y+v77yJ44CCCgrlh7rnj77pjK/oqqTvvJrnhacgMC4477yM5ZCM5LiA5YCL6Yyv6KqkIDIg5qyh5bCx5YGc77yM5Zue5aCx6Yyv6Kqk5Luj56K86IiH5Y6f5paH44CC56iL5byP5ZueIGBkZXNpZ25hdG9yIGRpZCBub3Qgc3RpY2tgIOaIliBgaXMgYWxyZWFkeSBvbiB0aGUgcGFnZWAg5pmC5Lmf5YGc5LiL5Zue5aCx77yM5LiN6KaB6Ieq5bexIGNsZWFyX3JlZ2lvbuOAggo=
+# 第 12 課：ESP32-S3R8 主晶片
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課到第 11 課已通過，那些區塊不要動。
+
+## 12.1 這塊電路在做什麼
+
+主晶片 U5 ESP32-S3R8：Y2 40MHz 晶振（C17、C20、L2）、天線匹配（J3 IPEX、J4 陶瓷天線、R13 切換、R14、C14、C15）、VDD3V3 經 L3 濾波、C21–C27 去耦、R16 / R17 是 USB D− / D+ 串接電阻、R15 是 TXD 串接電阻。
+
+參考圖：`reference/ws_grid.png`（官方原理圖）。
+
+## 12.2 元件（老師已查料號、已在老師專案實測接腳與方向）
+
+本課 22 個元件，區域 x 300–6300、y -702–-272。
+
+| 位號 | 值 | 料號 | 位置 | rot | 備註 |
+|---|---|---|---|---|---|
+| U5 | ESP32-S3R8 | C2913194 | (520, -480) | 0 |  |
+| Y2 | 40MHz | C47089401 | (900, -350) | 0 |  |
+| J3 | U.FL IPEX | C434808 | (1230, -390) | 0 |  |
+| J4 | CA-C03 陶瓷天線 | C2838842 | (1430, -360) | 0 |  |
+| L2 | 24nH | C279820 | (1620, -340) | 0 |  |
+| L3 | 2nH | C5798802 | (1840, -360) | 270 | 官方 2nH，用 1.6nH C5798802（接腳相同） |
+| C14 | NC | C307331 | (1940, -360) | 270 | 官方 NC，放 100nF 只為畫接線 |
+| C15 | NC | C307331 | (2040, -360) | 270 | 官方 NC，同 C14 |
+| C17 | 10pF | C32949 | (2140, -360) | 270 |  |
+| C20 | 10pF | C32949 | (2240, -360) | 270 |  |
+| C21 | 100nF | C307331 | (2340, -360) | 90 |  |
+| C22 | 100nF | C307331 | (2440, -360) | 90 |  |
+| C23 | 10nF | C15195 | (2540, -360) | 90 |  |
+| C24 | 1uF | C52923 | (2640, -360) | 90 |  |
+| C25 | 100nF | C307331 | (2740, -360) | 90 |  |
+| C26 | 1uF | C52923 | (2840, -360) | 90 |  |
+| C27 | 10uF | C19702 | (2940, -360) | 90 |  |
+| R13 | 0R 3-pad | C5047 | (3130, -360) | 0 | 官方是 3 腳天線切換 0R（焊接選陶瓷天線或 IPEX），練習用 3 腳元件 C5047 代替，接腳 1/2/3 相同 |
+| R14 | 0R | C17168 | (3430, -340) | 0 |  |
+| R15 | 499R | C4125 | (3720, -340) | 0 |  |
+| R16 | 22R | C25092 | (4010, -340) | 0 |  |
+| R17 | 22R | C25092 | (4260, -340) | 0 |  |
+
+接線（每支腳接哪條網路、哪些腳空接）已經寫在老師的程式裡，依官方原理圖產生，老師已在老師專案逐腳驗證過。部分元件的 EasyEDA 腳號跟官方不同（例如 USB-C 的 A1B12、接頭固定腳、二極體 1/2 腳相反），老師批改時會換算，你不用處理。
+
+## 12.3 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **依序執行這 3 個程式**（每個都要回傳 `mismatches: []` 才做下一個；不要改 args、不要自己加元件）：
+   1. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson12_part1.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   2. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson12_part2.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   3. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson12_part3.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+4. **檢查**：`check.js`（`{"page": "63f479142d597cdd"}`），確認 `shorted` = 0。網路只有一端的 `SHOWDANDLING` 在別的區塊畫好之前是正常的；其他警告要寫出來。
+5. **關 session**，照第 0 課 0.6 回報（料號填上表即可）。
+
+出現錯誤：照 0.8，同一個錯誤 2 次就停，回報錯誤代碼與原文。程式回 `designator did not stick` 或 `is already on the page` 時也停下回報，不要自己 clear_region。

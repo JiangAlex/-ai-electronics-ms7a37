@@ -1,1 +1,1045 @@
-IyBJUENCXF9QYW5lbGl6ZVBhcmFtIGludGVyZmFjZQoK5ou85p2/5Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUGFuZWxpemVQYXJhbQpgYGAKCiMjIFJlbWFya3MKCuaJgOacieWtl+auteWdh+WPr+mAie+8jOacquS8oOWFpeeahOWtl+auteS9v+eUqOm7mOiupOWAvO+8m+mVv+W6puexu+Wtl+auteeahOWNleS9jeS4uiBgbWlsYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltib3JkZXJBdExlZnRSaWdodD9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpua3u+WKoOW3puWPs+W3peiJuui+ue+8jOm7mOiupOS4uiBgZmFsc2VgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYm9yZGVyQXRUb3BCb3R0b20/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbmt7vliqDkuIrkuIvlt6XoibrovrnvvIzpu5jorqTkuLogYHRydWVgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbYm9yZGVySGVpZ2h0P10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlt6Xoibrovrnpq5jluqbvvIzpu5jorqTkuLogYDIzNi4yMm1pbGA8IS0tIC0tPu+8iGA2bW1gPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltib3JkZXJSYWRpdXM/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOW3peiJuui+ueWchuinkuWNiuW+hO+8jOm7mOiupOS4uiBgMzkuMzdtaWxgPCEtLSAtLT7vvIhgMW1tYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY2VudGVyUGVyY2VudENvbD9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O251bWJlciZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWeguebtOWIhuadv+e6v+S4iuWQhOmCruelqOWtlOe7hOeahOS9jee9ru+8muWNoOWNleS4quadv+WtkOmrmOW6pueahOeZvuWIhuavlO+8jOiHquS4iuWQkeS4i+aOkuWIl++8m+acquS8oOWFpeaXtuiHquWKqOWdh+WIhgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NlbnRlclBlcmNlbnRSb3c/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtudW1iZXImZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmsLTlubPliIbmnb/nur/kuIrlkITpgq7npajlrZTnu4TnmoTkvY3nva7vvJrljaDljZXkuKrmnb/lrZDlrr3luqbnmoTnmb7liIbmr5TvvIzoh6rlt6blkJHlj7PmjpLliJfvvJvmnKrkvKDlhaXml7boh6rliqjlnYfliIYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjb2x1bW4/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWIl+aVsO+8mueUu+W4g+aoquWQke+8iFgg5pa55ZCR77yJ55qE5p2/5a2Q5pWw6YeP77yM6buY6K6k5Li6IGAxYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2NvbHVtblNwYWNpbmc/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWIl+mXtOi3ne+8mlgg5pa55ZCR55u46YK75p2/5a2Q55qE6Ze06Led77yM6buY6K6k5Li6IGAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Nvbm5lY3RUeXBlP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX1BhbmVsaXplQ29ubmVjdFR5cGVdKC4uL2VudW1zL0VQQ0JfUGFuZWxpemVDb25uZWN0VHlwZS5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaLvOadv+i/nuaOpeexu+Wei++8mlYg5Ymy44CB6YKu56Wo5a2U5oiWIFYg5YmyICsg6YKu56Wo5a2U77yM6buY6K6k5Li6IFYg5YmyCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3JlYXRlTWFyaz9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWIm+W7uiBNYXJrIOeCue+8jOm7mOiupOS4uiBgdHJ1ZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltjcmVhdGVQb3NpdGlvbkhvbGU/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmmK/lkKbliJvlu7rlrprkvY3lrZTvvIzpu5jorqTkuLogYHRydWVgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbY3VzdG9tSGVpZ2h0P10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoh6rlrprkuYnmi7zmnb/pq5jluqbvvIzku4UgYHVzZUN1c3RvbVNpemVgIOS4uiBgdHJ1ZWAg5pe255Sf5pWI77yM6buY6K6k5Li6IGAzOTMuN21pbGA8IS0tIC0tPu+8iGAxMDBtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2N1c3RvbVdpZHRoP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDoh6rlrprkuYnmi7zmnb/lrr3luqbvvIzku4UgYHVzZUN1c3RvbVNpemVgIOS4uiBgdHJ1ZWAg5pe255Sf5pWI77yM6buY6K6k5Li6IGAzOTMuN21pbGA8IS0tIC0tPu+8iGAxMDBtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V2ZW5Db2xSb3RhdGlvbj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YG25pWw5YiX55qE5peL6L2s6KeS5bqm77yM6buY6K6k5Li6IGAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2V2ZW5Sb3dSb3RhdGlvbj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YG25pWw6KGM55qE5peL6L2s6KeS5bqm77yM6buY6K6k5Li6IGAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZsaXBPcmlnaW4/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDljp/lp4vmi7zmnb/mmK/lkKbml4vovawgMTgwIOW6puWQjuaLvOadv++8jOm7mOiupOS4uiBgZmFsc2VgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbZmxpcFg/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+Cgpib29sZWFuCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBYIOaWueWQkeWAkuaJo++8muadv+WtkOWcqCBYIOaWueWQkeaXi+i9rCAxODAg5bqm5ZCO5ou85p2/77yM6buY6K6k5Li6IGBmYWxzZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltmbGlwWT9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIFkg5pa55ZCR5YCS5omj77ya5p2/5a2Q5ZyoIFkg5pa55ZCR5peL6L2sIDE4MCDluqblkI7mi7zmnb/vvIzpu5jorqTkuLogYGZhbHNlYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21hcmtEaWFtZXRlcj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8gTWFyayDngrnnm7TlvoTvvIzpu5jorqTkuLogYDM5LjM3bWlsYDwhLS0gLS0+77yIYDFtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21hcmtFeHBhbnNpb24/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIE1hcmsg54K555qE6Zi754SK5omp5bGV77yM6buY6K6k5Li6IGAxOS42OW1pbGA8IS0tIC0tPu+8iGAwLjVtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21hcmtQb3NpdGlvbj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O0FycmF5Jmx0O251bWJlciZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyBNYXJrIOeCueS9jee9ru+8muWbm+S4qiBNYXJrIOeCueeahOS4reW/g+WIsOaLvOadv+acgOWkluS+p+i+ueahhueahOi3neemu++8jOacquS8oOWFpeaXtuS9v+eUqOm7mOiupOS9jee9rgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21pcnJvckJvYXJkP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6Zi06Ziz5p2/77ya5ou85p2/5pe255Sf5oiQ6Zi06Ziz5p2/77yM6buY6K6k5Li6IGBmYWxzZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3JFdmVuQ29sP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YG25pWw5YiX5piv5ZCm57+76Z2i77yM6buY6K6k5Li6IGBmYWxzZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttaXJyb3JFdmVuUm93P10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YG25pWw6KGM5piv5ZCm57+76Z2i77yM6buY6K6k5Li6IGBmYWxzZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvbmx5T3V0bGluZT9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWPquaLvOi+ueahhu+8muS7heaLvOadv+ahhue6v+adoe+8jOS4jeWkjeWItuadv+ahhuWGheeahOWZqOS7tuetieWbvuWFg++8jOm7mOiupOS4uiBgdHJ1ZWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb3NpdGlvbkhvbGVEaWFtZXRlcj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a6a5L2N5a2U55u05b6E77yM6buY6K6k5Li6IGA3OC43NG1pbGA8IS0tIC0tPu+8iGAybW1gPCEtLSAtLT7vvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwb3NpdGlvbkhvbGVQb3NpdGlvbj9dKC4vSVBDQl9QYW5lbGl6ZVBhcmFtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O0FycmF5Jmx0O251bWJlciZndDsmZ3Q7Cgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlrprkvY3lrZTkvY3nva7vvJrlm5vkuKrlrprkvY3lrZTnmoTkuK3lv4PliLDmi7zmnb/mnIDlpJbkvqfovrnmoYbnmoTot53nprvvvIzmnKrkvKDlhaXml7bkvb/nlKjpu5jorqTkvY3nva4KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltyb3c/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOihjOaVsO+8mueUu+W4g+e6teWQke+8iFkg5pa55ZCR77yJ55qE5p2/5a2Q5pWw6YeP77yM6buY6K6k5Li6IGAxYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Jvd1NwYWNpbmc/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOihjOmXtOi3ne+8mlkg5pa55ZCR55u46YK75p2/5a2Q55qE6Ze06Led77yM6buY6K6k5Li6IGAwYAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Nob3dWQ3V0SW5kaWNhdG9yP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm5pi+56S6IFYg5Ymy5qCH6K+G57q/77yM6buY6K6k5Li6IGB0cnVlYDwhLS0gLS0+77yb5ou85p2/6L+e5o6l57G75Z6L5Li66YKu56Wo5a2U5pe25LiN55Sf5pWICgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhbXBIb2xlRGlhbWV0ZXI/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOmCruelqOWtlOebtOW+hO+8jOm7mOiupOS4uiBgMjEuNjVtaWxgPCEtLSAtLT7vvIhgMC41NW1tYDwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhbXBIb2xlRGlyZWN0aW9uP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQQ0JcX1BhbmVsaXplRGlyZWN0aW9uXSguLi9lbnVtcy9FUENCX1BhbmVsaXplRGlyZWN0aW9uLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6YKu56Wo5a2U5pa55ZCR77ya5LuF5ou85p2/6L+e5o6l57G75Z6L5Li6IFYg5YmyICsg6YKu56Wo5a2U5pe255Sf5pWI77yM6buY6K6k5Li65rC05bmz5pa55ZCRCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhbXBIb2xlUGVyR3JvdXA/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOavj+e7hOmCruelqOWtlOeahOaVsOmHj++8jOm7mOiupOS4uiBgOGAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFtcEhvbGVTcGFjaW5nP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpgq7npajlrZTpl7Tot53vvJrlkIzkuIDnu4TlhoXnm7jpgrvpgq7npajlrZTnmoTkuK3lv4Pot53vvIzpu5jorqTkuLogYDMzLjQ2bWlsYDwhLS0gLS0+77yIYDAuODVtbWA8IS0tIC0tPu+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N0YW1wUGVyQ29sdW1uP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmr4/mnaHlnoLnm7TliIbmnb/nur/kuIrnmoTpgq7npajlrZTnu4TmlbDvvIzpu5jorqTkuLogYDFgCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhbXBQZXJSb3c/XSguL0lQQ0JfUGFuZWxpemVQYXJhbS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOavj+adoeawtOW5s+WIhuadv+e6v+S4iueahOmCruelqOWtlOe7hOaVsO+8jOm7mOiupOS4uiBgMWAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1c2VDdXN0b21TaXplP10oLi9JUENCX1BhbmVsaXplUGFyYW0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6Ieq5a6a5LmJ5ou85p2/5bC65a+477yM6buY6K6k5Li6IGBmYWxzZWA8IS0tIC0tPu+8m+S4uiBgdHJ1ZWAg5pe25L2/55SoIGBjdXN0b21XaWR0aGAg5LiOIGBjdXN0b21IZWlnaHRgCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGJvcmRlcmF0bGVmdHJpZ2h0CgojIElQQ0JcX1BhbmVsaXplUGFyYW0uYm9yZGVyQXRMZWZ0UmlnaHQgcHJvcGVydHkKCuaYr+WQpua3u+WKoOW3puWPs+W3peiJuui+ue+8jOm7mOiupOS4uiBgZmFsc2VgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9yZGVyQXRMZWZ0UmlnaHQ/OiBib29sZWFuOwpgYGAKCiMjIyBib3JkZXJhdHRvcGJvdHRvbQoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLmJvcmRlckF0VG9wQm90dG9tIHByb3BlcnR5CgrmmK/lkKbmt7vliqDkuIrkuIvlt6XoibrovrnvvIzpu5jorqTkuLogYHRydWVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKYm9yZGVyQXRUb3BCb3R0b20/OiBib29sZWFuOwpgYGAKCiMjIyBib3JkZXJoZWlnaHQKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5ib3JkZXJIZWlnaHQgcHJvcGVydHkKCuW3peiJuui+uemrmOW6pu+8jOm7mOiupOS4uiBgMjM2LjIybWlsYDwhLS0gLS0+77yIYDZtbWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvcmRlckhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgYm9yZGVycmFkaXVzCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uYm9yZGVyUmFkaXVzIHByb3BlcnR5Cgrlt6XoibrovrnlnIbop5LljYrlvoTvvIzpu5jorqTkuLogYDM5LjM3bWlsYDwhLS0gLS0+77yIYDFtbWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmJvcmRlclJhZGl1cz86IG51bWJlcjsKYGBgCgojIyMgY2VudGVycGVyY2VudGNvbAoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLmNlbnRlclBlcmNlbnRDb2wgcHJvcGVydHkKCuWeguebtOWIhuadv+e6v+S4iuWQhOmCruelqOWtlOe7hOeahOS9jee9ru+8muWNoOWNleS4quadv+WtkOmrmOW6pueahOeZvuWIhuavlO+8jOiHquS4iuWQkeS4i+aOkuWIl++8m+acquS8oOWFpeaXtuiHquWKqOWdh+WIhgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNlbnRlclBlcmNlbnRDb2w/OiBBcnJheTxudW1iZXI+OwpgYGAKCiMjIyBjZW50ZXJwZXJjZW50cm93CgojIElQQ0JcX1BhbmVsaXplUGFyYW0uY2VudGVyUGVyY2VudFJvdyBwcm9wZXJ0eQoK5rC05bmz5YiG5p2/57q/5LiK5ZCE6YKu56Wo5a2U57uE55qE5L2N572u77ya5Y2g5Y2V5Liq5p2/5a2Q5a695bqm55qE55m+5YiG5q+U77yM6Ieq5bem5ZCR5Y+z5o6S5YiX77yb5pyq5Lyg5YWl5pe26Ieq5Yqo5Z2H5YiGCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY2VudGVyUGVyY2VudFJvdz86IEFycmF5PG51bWJlcj47CmBgYAoKIyMjIGNvbHVtbgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLmNvbHVtbiBwcm9wZXJ0eQoK5YiX5pWw77ya55S75biD5qiq5ZCR77yIWCDmlrnlkJHvvInnmoTmnb/lrZDmlbDph4/vvIzpu5jorqTkuLogYDFgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sdW1uPzogbnVtYmVyOwpgYGAKCiMjIyBjb2x1bW5zcGFjaW5nCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uY29sdW1uU3BhY2luZyBwcm9wZXJ0eQoK5YiX6Ze06Led77yaWCDmlrnlkJHnm7jpgrvmnb/lrZDnmoTpl7Tot53vvIzpu5jorqTkuLogYDBgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY29sdW1uU3BhY2luZz86IG51bWJlcjsKYGBgCgojIyMgY29ubmVjdHR5cGUKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5jb25uZWN0VHlwZSBwcm9wZXJ0eQoK5ou85p2/6L+e5o6l57G75Z6L77yaViDlibLjgIHpgq7npajlrZTmiJYgViDlibIgKyDpgq7npajlrZTvvIzpu5jorqTkuLogViDlibIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb25uZWN0VHlwZT86IEVQQ0JfUGFuZWxpemVDb25uZWN0VHlwZTsKYGBgCgojIyMgY3JlYXRlbWFyawoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLmNyZWF0ZU1hcmsgcHJvcGVydHkKCuaYr+WQpuWIm+W7uiBNYXJrIOeCue+8jOm7mOiupOS4uiBgdHJ1ZWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjcmVhdGVNYXJrPzogYm9vbGVhbjsKYGBgCgojIyMgY3JlYXRlcG9zaXRpb25ob2xlCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uY3JlYXRlUG9zaXRpb25Ib2xlIHByb3BlcnR5CgrmmK/lkKbliJvlu7rlrprkvY3lrZTvvIzpu5jorqTkuLogYHRydWVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKY3JlYXRlUG9zaXRpb25Ib2xlPzogYm9vbGVhbjsKYGBgCgojIyMgY3VzdG9taGVpZ2h0CgojIElQQ0JcX1BhbmVsaXplUGFyYW0uY3VzdG9tSGVpZ2h0IHByb3BlcnR5Cgroh6rlrprkuYnmi7zmnb/pq5jluqbvvIzku4UgYHVzZUN1c3RvbVNpemVgIOS4uiBgdHJ1ZWAg5pe255Sf5pWI77yM6buY6K6k5Li6IGAzOTMuN21pbGA8IS0tIC0tPu+8iGAxMDBtbWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmN1c3RvbUhlaWdodD86IG51bWJlcjsKYGBgCgojIyMgY3VzdG9td2lkdGgKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5jdXN0b21XaWR0aCBwcm9wZXJ0eQoK6Ieq5a6a5LmJ5ou85p2/5a695bqm77yM5LuFIGB1c2VDdXN0b21TaXplYCDkuLogYHRydWVgIOaXtueUn+aViO+8jOm7mOiupOS4uiBgMzkzLjdtaWxgPCEtLSAtLT7vvIhgMTAwbW1gPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjdXN0b21XaWR0aD86IG51bWJlcjsKYGBgCgojIyMgZXZlbmNvbHJvdGF0aW9uCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uZXZlbkNvbFJvdGF0aW9uIHByb3BlcnR5CgrlgbbmlbDliJfnmoTml4vovazop5LluqbvvIzpu5jorqTkuLogYDBgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZXZlbkNvbFJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBldmVucm93cm90YXRpb24KCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5ldmVuUm93Um90YXRpb24gcHJvcGVydHkKCuWBtuaVsOihjOeahOaXi+i9rOinkuW6pu+8jOm7mOiupOS4uiBgMGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApldmVuUm93Um90YXRpb24/OiBudW1iZXI7CmBgYAoKIyMjIGZsaXBvcmlnaW4KCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5mbGlwT3JpZ2luIHByb3BlcnR5Cgrljp/lp4vmi7zmnb/mmK/lkKbml4vovawgMTgwIOW6puWQjuaLvOadv++8jOm7mOiupOS4uiBgZmFsc2VgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmxpcE9yaWdpbj86IGJvb2xlYW47CmBgYAoKIyMjIGZsaXB4CgojIElQQ0JcX1BhbmVsaXplUGFyYW0uZmxpcFggcHJvcGVydHkKClgg5pa55ZCR5YCS5omj77ya5p2/5a2Q5ZyoIFgg5pa55ZCR5peL6L2sIDE4MCDluqblkI7mi7zmnb/vvIzpu5jorqTkuLogYGZhbHNlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZsaXBYPzogYm9vbGVhbjsKYGBgCgojIyMgZmxpcHkKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5mbGlwWSBwcm9wZXJ0eQoKWSDmlrnlkJHlgJLmiaPvvJrmnb/lrZDlnKggWSDmlrnlkJHml4vovawgMTgwIOW6puWQjuaLvOadv++8jOm7mOiupOS4uiBgZmFsc2VgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmxpcFk/OiBib29sZWFuOwpgYGAKCiMjIyBtYXJrZGlhbWV0ZXIKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5tYXJrRGlhbWV0ZXIgcHJvcGVydHkKCk1hcmsg54K555u05b6E77yM6buY6K6k5Li6IGAzOS4zN21pbGA8IS0tIC0tPu+8iGAxbW1gPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXJrRGlhbWV0ZXI/OiBudW1iZXI7CmBgYAoKIyMjIG1hcmtleHBhbnNpb24KCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5tYXJrRXhwYW5zaW9uIHByb3BlcnR5CgpNYXJrIOeCueeahOmYu+eEiuaJqeWxle+8jOm7mOiupOS4uiBgMTkuNjltaWxgPCEtLSAtLT7vvIhgMC41bW1gPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYXJrRXhwYW5zaW9uPzogbnVtYmVyOwpgYGAKCiMjIyBtYXJrcG9zaXRpb24KCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5tYXJrUG9zaXRpb24gcHJvcGVydHkKCk1hcmsg54K55L2N572u77ya5Zub5LiqIE1hcmsg54K555qE5Lit5b+D5Yiw5ou85p2/5pyA5aSW5L6n6L655qGG55qE6Led56a777yM5pyq5Lyg5YWl5pe25L2/55So6buY6K6k5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWFya1Bvc2l0aW9uPzogQXJyYXk8QXJyYXk8bnVtYmVyPj47CmBgYAoKIyMgUmVtYXJrcwoK5pWw57uE5q+P6aG55Li6IGBbeCwgeV1gPCEtLSAtLT7vvIzpobrluo/kuLrlt6bkuIrjgIHlj7PkuIrjgIHlt6bkuIvjgIHlj7PkuIsKCiMjIyBtaXJyb3Jib2FyZAoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLm1pcnJvckJvYXJkIHByb3BlcnR5CgrpmLTpmLPmnb/vvJrmi7zmnb/ml7bnlJ/miJDpmLTpmLPmnb/vvIzpu5jorqTkuLogYGZhbHNlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvckJvYXJkPzogYm9vbGVhbjsKYGBgCgojIyMgbWlycm9yZXZlbmNvbAoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLm1pcnJvckV2ZW5Db2wgcHJvcGVydHkKCuWBtuaVsOWIl+aYr+WQpue/u+mdou+8jOm7mOiupOS4uiBgZmFsc2VgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWlycm9yRXZlbkNvbD86IGJvb2xlYW47CmBgYAoKIyMjIG1pcnJvcmV2ZW5yb3cKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5taXJyb3JFdmVuUm93IHByb3BlcnR5CgrlgbbmlbDooYzmmK/lkKbnv7vpnaLvvIzpu5jorqTkuLogYGZhbHNlYAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvckV2ZW5Sb3c/OiBib29sZWFuOwpgYGAKCiMjIyBvbmx5b3V0bGluZQoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLm9ubHlPdXRsaW5lIHByb3BlcnR5Cgrlj6rmi7zovrnmoYbvvJrku4Xmi7zmnb/moYbnur/mnaHvvIzkuI3lpI3liLbmnb/moYblhoXnmoTlmajku7bnrYnlm77lhYPvvIzpu5jorqTkuLogYHRydWVgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb25seU91dGxpbmU/OiBib29sZWFuOwpgYGAKCiMjIyBwb3NpdGlvbmhvbGVkaWFtZXRlcgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnBvc2l0aW9uSG9sZURpYW1ldGVyIHByb3BlcnR5CgrlrprkvY3lrZTnm7TlvoTvvIzpu5jorqTkuLogYDc4Ljc0bWlsYDwhLS0gLS0+77yIYDJtbWA8IS0tIC0tPu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnBvc2l0aW9uSG9sZURpYW1ldGVyPzogbnVtYmVyOwpgYGAKCiMjIyBwb3NpdGlvbmhvbGVwb3NpdGlvbgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnBvc2l0aW9uSG9sZVBvc2l0aW9uIHByb3BlcnR5CgrlrprkvY3lrZTkvY3nva7vvJrlm5vkuKrlrprkvY3lrZTnmoTkuK3lv4PliLDmi7zmnb/mnIDlpJbkvqfovrnmoYbnmoTot53nprvvvIzmnKrkvKDlhaXml7bkvb/nlKjpu5jorqTkvY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwb3NpdGlvbkhvbGVQb3NpdGlvbj86IEFycmF5PEFycmF5PG51bWJlcj4+OwpgYGAKCiMjIFJlbWFya3MKCuaVsOe7hOavj+mhueS4uiBgW3gsIHldYDwhLS0gLS0+77yM6aG65bqP5Li65bem5LiK44CB5Y+z5LiK44CB5bem5LiL44CB5Y+z5LiLCgojIyMgcm93CgojIElQQ0JcX1BhbmVsaXplUGFyYW0ucm93IHByb3BlcnR5CgrooYzmlbDvvJrnlLvluIPnurXlkJHvvIhZIOaWueWQke+8ieeahOadv+WtkOaVsOmHj++8jOm7mOiupOS4uiBgMWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3c/OiBudW1iZXI7CmBgYAoKIyMjIHJvd3NwYWNpbmcKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5yb3dTcGFjaW5nIHByb3BlcnR5CgrooYzpl7Tot53vvJpZIOaWueWQkeebuOmCu+adv+WtkOeahOmXtOi3ne+8jOm7mOiupOS4uiBgMGAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3dTcGFjaW5nPzogbnVtYmVyOwpgYGAKCiMjIyBzaG93dmN1dGluZGljYXRvcgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnNob3dWQ3V0SW5kaWNhdG9yIHByb3BlcnR5CgrmmK/lkKbmmL7npLogViDlibLmoIfor4bnur/vvIzpu5jorqTkuLogYHRydWVgPCEtLSAtLT7vvJvmi7zmnb/ov57mjqXnsbvlnovkuLrpgq7npajlrZTml7bkuI3nlJ/mlYgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzaG93VkN1dEluZGljYXRvcj86IGJvb2xlYW47CmBgYAoKIyMjIHN0YW1waG9sZWRpYW1ldGVyCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uc3RhbXBIb2xlRGlhbWV0ZXIgcHJvcGVydHkKCumCruelqOWtlOebtOW+hO+8jOm7mOiupOS4uiBgMjEuNjVtaWxgPCEtLSAtLT7vvIhgMC41NW1tYDwhLS0gLS0+77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhbXBIb2xlRGlhbWV0ZXI/OiBudW1iZXI7CmBgYAoKIyMjIHN0YW1waG9sZWRpcmVjdGlvbgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnN0YW1wSG9sZURpcmVjdGlvbiBwcm9wZXJ0eQoK6YKu56Wo5a2U5pa55ZCR77ya5LuF5ou85p2/6L+e5o6l57G75Z6L5Li6IFYg5YmyICsg6YKu56Wo5a2U5pe255Sf5pWI77yM6buY6K6k5Li65rC05bmz5pa55ZCRCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhbXBIb2xlRGlyZWN0aW9uPzogRVBDQl9QYW5lbGl6ZURpcmVjdGlvbjsKYGBgCgojIyMgc3RhbXBob2xlcGVyZ3JvdXAKCiMgSVBDQlxfUGFuZWxpemVQYXJhbS5zdGFtcEhvbGVQZXJHcm91cCBwcm9wZXJ0eQoK5q+P57uE6YKu56Wo5a2U55qE5pWw6YeP77yM6buY6K6k5Li6IGA4YAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YW1wSG9sZVBlckdyb3VwPzogbnVtYmVyOwpgYGAKCiMjIyBzdGFtcGhvbGVzcGFjaW5nCgojIElQQ0JcX1BhbmVsaXplUGFyYW0uc3RhbXBIb2xlU3BhY2luZyBwcm9wZXJ0eQoK6YKu56Wo5a2U6Ze06Led77ya5ZCM5LiA57uE5YaF55u46YK76YKu56Wo5a2U55qE5Lit5b+D6Led77yM6buY6K6k5Li6IGAzMy40Nm1pbGA8IS0tIC0tPu+8iGAwLjg1bW1gPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGFtcEhvbGVTcGFjaW5nPzogbnVtYmVyOwpgYGAKCiMjIyBzdGFtcHBlcmNvbHVtbgoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnN0YW1wUGVyQ29sdW1uIHByb3BlcnR5Cgrmr4/mnaHlnoLnm7TliIbmnb/nur/kuIrnmoTpgq7npajlrZTnu4TmlbDvvIzpu5jorqTkuLogYDFgCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhbXBQZXJDb2x1bW4/OiBudW1iZXI7CmBgYAoKIyMjIHN0YW1wcGVycm93CgojIElQQ0JcX1BhbmVsaXplUGFyYW0uc3RhbXBQZXJSb3cgcHJvcGVydHkKCuavj+adoeawtOW5s+WIhuadv+e6v+S4iueahOmCruelqOWtlOe7hOaVsO+8jOm7mOiupOS4uiBgMWAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdGFtcFBlclJvdz86IG51bWJlcjsKYGBgCgojIyMgdXNlY3VzdG9tc2l6ZQoKIyBJUENCXF9QYW5lbGl6ZVBhcmFtLnVzZUN1c3RvbVNpemUgcHJvcGVydHkKCuaYr+WQpuiHquWumuS5ieaLvOadv+WwuuWvuO+8jOm7mOiupOS4uiBgZmFsc2VgPCEtLSAtLT7vvJvkuLogYHRydWVgIOaXtuS9v+eUqCBgY3VzdG9tV2lkdGhgIOS4jiBgY3VzdG9tSGVpZ2h0YAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVzZUN1c3RvbVNpemU/OiBib29sZWFuOwpgYGAK
+# IPCB\_PanelizeParam interface
+
+拼板参数
+
+## Signature
+
+```typescript
+interface IPCB_PanelizeParam
+```
+
+## Remarks
+
+所有字段均可选，未传入的字段使用默认值；长度类字段的单位为 `mil`
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[borderAtLeftRight?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否添加左右工艺边，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[borderAtTopBottom?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否添加上下工艺边，默认为 `true`
+
+</td></tr>
+<tr><td>
+
+[borderHeight?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 工艺边高度，默认为 `236.22mil`<!-- -->（`6mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[borderRadius?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 工艺边圆角半径，默认为 `39.37mil`<!-- -->（`1mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[centerPercentCol?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 垂直分板线上各邮票孔组的位置：占单个板子高度的百分比，自上向下排列；未传入时自动均分
+
+</td></tr>
+<tr><td>
+
+[centerPercentRow?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 水平分板线上各邮票孔组的位置：占单个板子宽度的百分比，自左向右排列；未传入时自动均分
+
+</td></tr>
+<tr><td>
+
+[column?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 列数：画布横向（X 方向）的板子数量，默认为 `1`
+
+</td></tr>
+<tr><td>
+
+[columnSpacing?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 列间距：X 方向相邻板子的间距，默认为 `0`
+
+</td></tr>
+<tr><td>
+
+[connectType?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PanelizeConnectType](../enums/EPCB_PanelizeConnectType.md)
+
+</td><td>
+
+_(Optional)_ 拼板连接类型：V 割、邮票孔或 V 割 + 邮票孔，默认为 V 割
+
+</td></tr>
+<tr><td>
+
+[createMark?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否创建 Mark 点，默认为 `true`
+
+</td></tr>
+<tr><td>
+
+[createPositionHole?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否创建定位孔，默认为 `true`
+
+</td></tr>
+<tr><td>
+
+[customHeight?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 自定义拼板高度，仅 `useCustomSize` 为 `true` 时生效，默认为 `393.7mil`<!-- -->（`100mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[customWidth?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 自定义拼板宽度，仅 `useCustomSize` 为 `true` 时生效，默认为 `393.7mil`<!-- -->（`100mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[evenColRotation?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 偶数列的旋转角度，默认为 `0`
+
+</td></tr>
+<tr><td>
+
+[evenRowRotation?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 偶数行的旋转角度，默认为 `0`
+
+</td></tr>
+<tr><td>
+
+[flipOrigin?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 原始拼板是否旋转 180 度后拼板，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[flipX?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ X 方向倒扣：板子在 X 方向旋转 180 度后拼板，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[flipY?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ Y 方向倒扣：板子在 Y 方向旋转 180 度后拼板，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[markDiameter?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Mark 点直径，默认为 `39.37mil`<!-- -->（`1mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[markExpansion?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ Mark 点的阻焊扩展，默认为 `19.69mil`<!-- -->（`0.5mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[markPosition?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+_(Optional)_ Mark 点位置：四个 Mark 点的中心到拼板最外侧边框的距离，未传入时使用默认位置
+
+</td></tr>
+<tr><td>
+
+[mirrorBoard?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 阴阳板：拼板时生成阴阳板，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[mirrorEvenCol?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 偶数列是否翻面，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[mirrorEvenRow?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 偶数行是否翻面，默认为 `false`
+
+</td></tr>
+<tr><td>
+
+[onlyOutline?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 只拼边框：仅拼板框线条，不复制板框内的器件等图元，默认为 `true`
+
+</td></tr>
+<tr><td>
+
+[positionHoleDiameter?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 定位孔直径，默认为 `78.74mil`<!-- -->（`2mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[positionHolePosition?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;Array&lt;number&gt;&gt;
+
+</td><td>
+
+_(Optional)_ 定位孔位置：四个定位孔的中心到拼板最外侧边框的距离，未传入时使用默认位置
+
+</td></tr>
+<tr><td>
+
+[row?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 行数：画布纵向（Y 方向）的板子数量，默认为 `1`
+
+</td></tr>
+<tr><td>
+
+[rowSpacing?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 行间距：Y 方向相邻板子的间距，默认为 `0`
+
+</td></tr>
+<tr><td>
+
+[showVCutIndicator?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否显示 V 割标识线，默认为 `true`<!-- -->；拼板连接类型为邮票孔时不生效
+
+</td></tr>
+<tr><td>
+
+[stampHoleDiameter?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 邮票孔直径，默认为 `21.65mil`<!-- -->（`0.55mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[stampHoleDirection?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+[EPCB\_PanelizeDirection](../enums/EPCB_PanelizeDirection.md)
+
+</td><td>
+
+_(Optional)_ 邮票孔方向：仅拼板连接类型为 V 割 + 邮票孔时生效，默认为水平方向
+
+</td></tr>
+<tr><td>
+
+[stampHolePerGroup?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 每组邮票孔的数量，默认为 `8`
+
+</td></tr>
+<tr><td>
+
+[stampHoleSpacing?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 邮票孔间距：同一组内相邻邮票孔的中心距，默认为 `33.46mil`<!-- -->（`0.85mm`<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[stampPerColumn?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 每条垂直分板线上的邮票孔组数，默认为 `1`
+
+</td></tr>
+<tr><td>
+
+[stampPerRow?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 每条水平分板线上的邮票孔组数，默认为 `1`
+
+</td></tr>
+<tr><td>
+
+[useCustomSize?](./IPCB_PanelizeParam.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否自定义拼板尺寸，默认为 `false`<!-- -->；为 `true` 时使用 `customWidth` 与 `customHeight`
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### borderatleftright
+
+# IPCB\_PanelizeParam.borderAtLeftRight property
+
+是否添加左右工艺边，默认为 `false`
+
+## Signature
+
+```typescript
+borderAtLeftRight?: boolean;
+```
+
+### borderattopbottom
+
+# IPCB\_PanelizeParam.borderAtTopBottom property
+
+是否添加上下工艺边，默认为 `true`
+
+## Signature
+
+```typescript
+borderAtTopBottom?: boolean;
+```
+
+### borderheight
+
+# IPCB\_PanelizeParam.borderHeight property
+
+工艺边高度，默认为 `236.22mil`<!-- -->（`6mm`<!-- -->）
+
+## Signature
+
+```typescript
+borderHeight?: number;
+```
+
+### borderradius
+
+# IPCB\_PanelizeParam.borderRadius property
+
+工艺边圆角半径，默认为 `39.37mil`<!-- -->（`1mm`<!-- -->）
+
+## Signature
+
+```typescript
+borderRadius?: number;
+```
+
+### centerpercentcol
+
+# IPCB\_PanelizeParam.centerPercentCol property
+
+垂直分板线上各邮票孔组的位置：占单个板子高度的百分比，自上向下排列；未传入时自动均分
+
+## Signature
+
+```typescript
+centerPercentCol?: Array<number>;
+```
+
+### centerpercentrow
+
+# IPCB\_PanelizeParam.centerPercentRow property
+
+水平分板线上各邮票孔组的位置：占单个板子宽度的百分比，自左向右排列；未传入时自动均分
+
+## Signature
+
+```typescript
+centerPercentRow?: Array<number>;
+```
+
+### column
+
+# IPCB\_PanelizeParam.column property
+
+列数：画布横向（X 方向）的板子数量，默认为 `1`
+
+## Signature
+
+```typescript
+column?: number;
+```
+
+### columnspacing
+
+# IPCB\_PanelizeParam.columnSpacing property
+
+列间距：X 方向相邻板子的间距，默认为 `0`
+
+## Signature
+
+```typescript
+columnSpacing?: number;
+```
+
+### connecttype
+
+# IPCB\_PanelizeParam.connectType property
+
+拼板连接类型：V 割、邮票孔或 V 割 + 邮票孔，默认为 V 割
+
+## Signature
+
+```typescript
+connectType?: EPCB_PanelizeConnectType;
+```
+
+### createmark
+
+# IPCB\_PanelizeParam.createMark property
+
+是否创建 Mark 点，默认为 `true`
+
+## Signature
+
+```typescript
+createMark?: boolean;
+```
+
+### createpositionhole
+
+# IPCB\_PanelizeParam.createPositionHole property
+
+是否创建定位孔，默认为 `true`
+
+## Signature
+
+```typescript
+createPositionHole?: boolean;
+```
+
+### customheight
+
+# IPCB\_PanelizeParam.customHeight property
+
+自定义拼板高度，仅 `useCustomSize` 为 `true` 时生效，默认为 `393.7mil`<!-- -->（`100mm`<!-- -->）
+
+## Signature
+
+```typescript
+customHeight?: number;
+```
+
+### customwidth
+
+# IPCB\_PanelizeParam.customWidth property
+
+自定义拼板宽度，仅 `useCustomSize` 为 `true` 时生效，默认为 `393.7mil`<!-- -->（`100mm`<!-- -->）
+
+## Signature
+
+```typescript
+customWidth?: number;
+```
+
+### evencolrotation
+
+# IPCB\_PanelizeParam.evenColRotation property
+
+偶数列的旋转角度，默认为 `0`
+
+## Signature
+
+```typescript
+evenColRotation?: number;
+```
+
+### evenrowrotation
+
+# IPCB\_PanelizeParam.evenRowRotation property
+
+偶数行的旋转角度，默认为 `0`
+
+## Signature
+
+```typescript
+evenRowRotation?: number;
+```
+
+### fliporigin
+
+# IPCB\_PanelizeParam.flipOrigin property
+
+原始拼板是否旋转 180 度后拼板，默认为 `false`
+
+## Signature
+
+```typescript
+flipOrigin?: boolean;
+```
+
+### flipx
+
+# IPCB\_PanelizeParam.flipX property
+
+X 方向倒扣：板子在 X 方向旋转 180 度后拼板，默认为 `false`
+
+## Signature
+
+```typescript
+flipX?: boolean;
+```
+
+### flipy
+
+# IPCB\_PanelizeParam.flipY property
+
+Y 方向倒扣：板子在 Y 方向旋转 180 度后拼板，默认为 `false`
+
+## Signature
+
+```typescript
+flipY?: boolean;
+```
+
+### markdiameter
+
+# IPCB\_PanelizeParam.markDiameter property
+
+Mark 点直径，默认为 `39.37mil`<!-- -->（`1mm`<!-- -->）
+
+## Signature
+
+```typescript
+markDiameter?: number;
+```
+
+### markexpansion
+
+# IPCB\_PanelizeParam.markExpansion property
+
+Mark 点的阻焊扩展，默认为 `19.69mil`<!-- -->（`0.5mm`<!-- -->）
+
+## Signature
+
+```typescript
+markExpansion?: number;
+```
+
+### markposition
+
+# IPCB\_PanelizeParam.markPosition property
+
+Mark 点位置：四个 Mark 点的中心到拼板最外侧边框的距离，未传入时使用默认位置
+
+## Signature
+
+```typescript
+markPosition?: Array<Array<number>>;
+```
+
+## Remarks
+
+数组每项为 `[x, y]`<!-- -->，顺序为左上、右上、左下、右下
+
+### mirrorboard
+
+# IPCB\_PanelizeParam.mirrorBoard property
+
+阴阳板：拼板时生成阴阳板，默认为 `false`
+
+## Signature
+
+```typescript
+mirrorBoard?: boolean;
+```
+
+### mirrorevencol
+
+# IPCB\_PanelizeParam.mirrorEvenCol property
+
+偶数列是否翻面，默认为 `false`
+
+## Signature
+
+```typescript
+mirrorEvenCol?: boolean;
+```
+
+### mirrorevenrow
+
+# IPCB\_PanelizeParam.mirrorEvenRow property
+
+偶数行是否翻面，默认为 `false`
+
+## Signature
+
+```typescript
+mirrorEvenRow?: boolean;
+```
+
+### onlyoutline
+
+# IPCB\_PanelizeParam.onlyOutline property
+
+只拼边框：仅拼板框线条，不复制板框内的器件等图元，默认为 `true`
+
+## Signature
+
+```typescript
+onlyOutline?: boolean;
+```
+
+### positionholediameter
+
+# IPCB\_PanelizeParam.positionHoleDiameter property
+
+定位孔直径，默认为 `78.74mil`<!-- -->（`2mm`<!-- -->）
+
+## Signature
+
+```typescript
+positionHoleDiameter?: number;
+```
+
+### positionholeposition
+
+# IPCB\_PanelizeParam.positionHolePosition property
+
+定位孔位置：四个定位孔的中心到拼板最外侧边框的距离，未传入时使用默认位置
+
+## Signature
+
+```typescript
+positionHolePosition?: Array<Array<number>>;
+```
+
+## Remarks
+
+数组每项为 `[x, y]`<!-- -->，顺序为左上、右上、左下、右下
+
+### row
+
+# IPCB\_PanelizeParam.row property
+
+行数：画布纵向（Y 方向）的板子数量，默认为 `1`
+
+## Signature
+
+```typescript
+row?: number;
+```
+
+### rowspacing
+
+# IPCB\_PanelizeParam.rowSpacing property
+
+行间距：Y 方向相邻板子的间距，默认为 `0`
+
+## Signature
+
+```typescript
+rowSpacing?: number;
+```
+
+### showvcutindicator
+
+# IPCB\_PanelizeParam.showVCutIndicator property
+
+是否显示 V 割标识线，默认为 `true`<!-- -->；拼板连接类型为邮票孔时不生效
+
+## Signature
+
+```typescript
+showVCutIndicator?: boolean;
+```
+
+### stampholediameter
+
+# IPCB\_PanelizeParam.stampHoleDiameter property
+
+邮票孔直径，默认为 `21.65mil`<!-- -->（`0.55mm`<!-- -->）
+
+## Signature
+
+```typescript
+stampHoleDiameter?: number;
+```
+
+### stampholedirection
+
+# IPCB\_PanelizeParam.stampHoleDirection property
+
+邮票孔方向：仅拼板连接类型为 V 割 + 邮票孔时生效，默认为水平方向
+
+## Signature
+
+```typescript
+stampHoleDirection?: EPCB_PanelizeDirection;
+```
+
+### stampholepergroup
+
+# IPCB\_PanelizeParam.stampHolePerGroup property
+
+每组邮票孔的数量，默认为 `8`
+
+## Signature
+
+```typescript
+stampHolePerGroup?: number;
+```
+
+### stampholespacing
+
+# IPCB\_PanelizeParam.stampHoleSpacing property
+
+邮票孔间距：同一组内相邻邮票孔的中心距，默认为 `33.46mil`<!-- -->（`0.85mm`<!-- -->）
+
+## Signature
+
+```typescript
+stampHoleSpacing?: number;
+```
+
+### stamppercolumn
+
+# IPCB\_PanelizeParam.stampPerColumn property
+
+每条垂直分板线上的邮票孔组数，默认为 `1`
+
+## Signature
+
+```typescript
+stampPerColumn?: number;
+```
+
+### stampperrow
+
+# IPCB\_PanelizeParam.stampPerRow property
+
+每条水平分板线上的邮票孔组数，默认为 `1`
+
+## Signature
+
+```typescript
+stampPerRow?: number;
+```
+
+### usecustomsize
+
+# IPCB\_PanelizeParam.useCustomSize property
+
+是否自定义拼板尺寸，默认为 `false`<!-- -->；为 `true` 时使用 `customWidth` 与 `customHeight`
+
+## Signature
+
+```typescript
+useCustomSize?: boolean;
+```

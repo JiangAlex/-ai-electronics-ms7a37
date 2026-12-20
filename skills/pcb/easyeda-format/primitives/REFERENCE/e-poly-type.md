@@ -1,1 +1,27 @@
-IyBFUG9seVR5cGUKCj4g6L+U5ZueIFtSRUZFUkVOQ0Ug57G75Z6L57Si5byVXSguLi8uLi9kb2N1bWVudHMvUkVGRVJFTkNFLm1kKQoKIyMg5a6a5LmJCgrmipjnur/nsbvlnosKCiMjIOWPluWAvAoKfCDlj5blgLwgfCDnsbvlnosgfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYE5PUk1BTGAgfCBzdHJpbmcgfCDmma7pgJogfAp8IGBCT0FSRF9PVVRMSU5FYCB8IHN0cmluZyB8IOadv+ahhiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wb2x5LXR5cGUuanNvbikKCiMjIOWFs+iBlOWbvuWFgwoKX+aXoOWFs+iBlOWbvuWFg18KCiMjIOekuuS+iwoK4oaSIFvmn6XnnIvnpLrkvotdKC4uLy4uL2V4YW1wbGVzL1JFRkVSRU5DRS9lLXBvbHktdHlwZS5tZCkKCg==
+# EPolyType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+折线类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `NORMAL` | string | 普通 |
+| `BOARD_OUTLINE` | string | 板框 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-poly-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-poly-type.md)
+

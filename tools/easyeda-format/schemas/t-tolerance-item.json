@@ -1,1 +1,82 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJpZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuihjOWUr+S4gCBpZCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAicGFyYW1ldGVyVHlwZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWPguaVsOexu+Wei++8muWZqOS7tuWPguaVsHzmqKHlnovlj4LmlbAiLAogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAiZW51bSI6IFsKICAgICAgICAiZGV2aWNlIiwKICAgICAgICAibW9kZWwiCiAgICAgIF0KICAgIH0sCiAgICAidGFyZ2V0SWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlmajku7blrp7kvosgaWQiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImRlc2lnbmF0b3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLkvY3lj7ciLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImRldmljZUtpbmQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlmajku7Yv5qih5Z6L57G75Z6L5Ymv5qCH6aKYIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJwYXJhbWV0ZXIiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlj4LmlbDlkI0iLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImZpZWxkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAic3BpY2Ug5L6n5a2X5q615qCH6K+G77yM5qih5Z6L5Y+C5pWw6KGMPeWPguaVsOmUriIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiY3VycmVudFZhbHVlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5b2T5YmN5YC8IiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ1bml0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5Y2V5L2NIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJ0b2xlcmFuY2VUeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5a655beu57G75YirIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgInBlcmNlbnQiLAogICAgICAgICJhYnNvbHV0ZSIKICAgICAgXQogICAgfSwKICAgICJ0b2xlcmFuY2VWYWx1ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWuueW3ruWAvCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAiZGlzdHJpYnV0aW9uIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5YiG5biD77yM5LuF6JKZ54m55Y2h5rSbIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgImdhdXNzaWFuIiwKICAgICAgICAidW5pZm9ybSIKICAgICAgXQogICAgfSwKICAgICJkZXNjcmlwdGlvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWPguaVsOaPj+i/sCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0KICB9LAogICJyZXF1aXJlZCI6IFsKICAgICJpZCIsCiAgICAicGFyYW1ldGVyVHlwZSIsCiAgICAidGFyZ2V0SWQiLAogICAgImRlc2lnbmF0b3IiLAogICAgImRldmljZUtpbmQiLAogICAgInBhcmFtZXRlciIsCiAgICAiY3VycmVudFZhbHVlIiwKICAgICJ0b2xlcmFuY2VUeXBlIiwKICAgICJ0b2xlcmFuY2VWYWx1ZSIKICBdLAogICJkZXNjcmlwdGlvbiI6ICLlrrnlt67liJfooajmnaHnm67vvIhNQy9XQyDlhbHnlKjnu5PmnoTvvIkiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "行唯一 id",
+      "type": "string"
+    },
+    "parameterType": {
+      "description": "参数类型：器件参数|模型参数",
+      "type": "string",
+      "enum": [
+        "device",
+        "model"
+      ]
+    },
+    "targetId": {
+      "description": "器件实例 id",
+      "type": "string"
+    },
+    "designator": {
+      "description": "位号",
+      "type": "string"
+    },
+    "deviceKind": {
+      "description": "器件/模型类型副标题",
+      "type": "string"
+    },
+    "parameter": {
+      "description": "参数名",
+      "type": "string"
+    },
+    "field": {
+      "description": "spice 侧字段标识，模型参数行=参数键",
+      "type": "string"
+    },
+    "currentValue": {
+      "description": "当前值",
+      "type": "string"
+    },
+    "unit": {
+      "description": "单位",
+      "type": "string"
+    },
+    "toleranceType": {
+      "description": "容差类别",
+      "type": "string",
+      "enum": [
+        "percent",
+        "absolute"
+      ]
+    },
+    "toleranceValue": {
+      "description": "容差值",
+      "type": "string"
+    },
+    "distribution": {
+      "description": "分布，仅蒙特卡洛",
+      "type": "string",
+      "enum": [
+        "gaussian",
+        "uniform"
+      ]
+    },
+    "description": {
+      "description": "参数描述",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "parameterType",
+    "targetId",
+    "designator",
+    "deviceKind",
+    "parameter",
+    "currentValue",
+    "toleranceType",
+    "toleranceValue"
+  ],
+  "description": "容差列表条目（MC/WC 共用结构）"
+}

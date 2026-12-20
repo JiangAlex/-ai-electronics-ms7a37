@@ -1,1 +1,28 @@
-IyBFSEFsaWduCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5rC05bmz5a+56b2Q5qih5byPCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBMRUZUYCB8IHN0cmluZyB8IOW3piB8CnwgYENFTlRFUmAgfCBzdHJpbmcgfCDkuK0gfAp8IGBSSUdIVGAgfCBzdHJpbmcgfCDlj7MgfAoKIyMgSlNPTiBTY2hlbWEKCuKGkiBb5p+l55yLIEpTT04gU2NoZW1hXSguLi8uLi9zY2hlbWFzL2VoLWFsaWduLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZWgtYWxpZ24ubWQpCgo=
+# EHAlign
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+水平对齐模式
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `LEFT` | string | 左 |
+| `CENTER` | string | 中 |
+| `RIGHT` | string | 右 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/eh-align.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/eh-align.md)
+

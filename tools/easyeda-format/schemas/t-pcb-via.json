@@ -1,1 +1,105 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAicHJvcGVydGllcyI6IHsKICAgICJncm91cElkIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi5YiG57uE57yW5Y+377ya55u45ZCM5YC855qE5Zu+5YWD5bGe5LqO5ZCM5LiA57uE77ybKirmnKrliIbnu4Tml7bnmoTlj5blgLzop4HkuIsqKuOAglxuXG7imqDvuI8gKirmnKrliIbnu4TlhpnnmoTmmK/mlbDlrZcgYDBgKirvvIjkuI3mmK/lrZfnrKbkuLIgYFwiMFwiYO+8ieKAlOKAlOecn+WunuaVsOaNrumHjCBgXCJncm91cElkXCI6MGAg5Ye6546wXG41IOWNg+S9measoe+8jOiAjCBgXCJncm91cElkXCI6XCIwXCJgICoq5LiA5qyh6YO95rKh5pyJKirvvJtGT09UUFJJTlQg5paH5qGj5LiL6K+l5a2X5q61KirmgZLkuLogMCoq44CCXG7miJDnu4Tml7bmiY3mmK/lrZfnrKbkuLLvvIjnu4TlkIggaWTvvInvvJvmnKrliIbnu4TnmoTliKTlrprmmK/jgIxgZ3JvdXBJZGAg5Li656m65oiWIEZPT1RQUklOVCDmlofmoaPjgI3vvIzmraTml7blhpkqKuaVsOWtlyAwKirjgIJcblxu4pqg77iPIOS4iuaWueeahOexu+WeiyBgc3RyaW5nYCDmr5Tlrp7pmYXlvaLmgIHnqoTvvIjoo4XkuI3kuIvmlbDlrZcgMO+8ieKAlOKAlCoq5pS+5a6957G75Z6L5Lya5rOi5Y+KIHByby0qIOS7k+eahFxu5raI6LS55pa577yM6ZyA6Leo5LuT5Y2P6LCD5ZCO5YaN5pS5KirvvIzmlYXmraTlpITmmoLku6Xor7TmmI7kuLrlh4bjgILmnKzmlofku7blkIQgYEBleGFtcGxlYCDph4znmoRcbmBcImdyb3VwSWRcIjpcIjBcImAg5Lmf5piv5ZCM5LiA6Zeu6aKY77yM5ZCM55CG5oyJ4oCc6K+05piO5Li65YeG4oCd5aSE55CG44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIgogICAgfSwKICAgICJsb2NrZWQiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLmmK/lkKbplIHlrprvvJrplIHlrprlkI4qKuS4jeiDveaLluaLveOAgeS4jeiDveWIoOmZpOOAgeS4jeiDveeUqOm8oOagh+mUruebmOiwg+aVtOWkp+Wwj+OAgeS4jeiDveiwg+aVtOW9oueKtioq44CCXG7lrp7pmYXmmK/ku6UqKumUgeW8ueeqlyoq77yIYEFjdGlvbkZvckxvY2tlZE9iamVjdHNEaWFsb2dg77yJ5oum5oiq77yM55So5oi35Y+v5Zyo5by556qX6YeM6YCJXG7jgIzop6PplIHlubbnu6fnu63jgI3vvIzmiYDku6XkuI3mmK/noaznpoHmraLjgIIiLAogICAgICAidHlwZSI6ICJib29sZWFuIgogICAgfSwKICAgICJwYXJ0aXRpb25JZCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuaJgOWxnuWIhuWMuue8luWPt++8jOS4um51bGzooajnpLrml6DliIbljLrvvJoqKuWAvOaYryBgUEFSVElUSU9OYCDooYznmoTlpJblo7MgYGlkYCoq77yI5Zu+5YWDIGlk77yM5LiN5pivIHV1aWTvvIkiLAogICAgICAidHlwZSI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAibnVsbCIKICAgICAgXQogICAgfSwKICAgICJ6SW5kZXgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlkIzlsYLlj6DmlL7mrKHluo/vvJsqKlZJQSDnmoTnvJbnoIHnq6/msqHmnIkgWkluZGV4IOWIhuaUryoq77yIYEZvcm1hdENvbmZpZ2Ag5pyJ5qe95L2N44CBXG5gVmlhRW5jb2RlLmdldERhdGFgIOayoeaciSBjYXNl77yJ77yM5YaZ55uY5LiN5Lqn5Ye65pys6ZSu77yM5pWF5qCH5Li65Y+v6YCJ44CCIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgIm51bWJlciIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAibmV0TmFtZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIk5FVO+8jOe9kee7nOWQjeensCIsCiAgICAgICJ0eXBlIjogInN0cmluZyIKICAgIH0sCiAgICAicnVsZU5hbWUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLov4flrZTlsYLnsbvlnovvvJrorr7orqHop4TliJnlkI3np7DvvIzlrprkuYnov4flrZTnmoTlvIDlp4vlsYLnu5PmnZ/lsYIiLAogICAgICAidHlwZSI6ICJzdHJpbmciCiAgICB9LAogICAgImNlbnRlclgiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlnZDmoIcgWO+8iG1pbO+8iSIsCiAgICAgICJ0eXBlIjogIm51bWJlciIKICAgIH0sCiAgICAiY2VudGVyWSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuWdkOaghyBZ77yIbWls77yJIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJob2xlRGlhbWV0ZXIiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLlrZTnm7TlvoTvvIhtaWzvvIkiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9LAogICAgInZpYURpYW1ldGVyIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi54SK55uY55u05b6E77yIbWls77yJIiwKICAgICAgInR5cGUiOiAibnVtYmVyIgogICAgfSwKICAgICJ2aWFUeXBlIjogewogICAgICAiZGVzY3JpcHRpb24iOiAi6L+H5a2U57G75Z6L44CCIiwKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgImVudW0iOiBbCiAgICAgICAgIk5PUk1BTCIsCiAgICAgICAgIkJMSU5EIiwKICAgICAgICAiU1VUVVJFIgogICAgICBdLAogICAgICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICAgICAiTk9STUFMIjogIumAmuWtlCjmma7pgJrov4flrZQpIiwKICAgICAgICAiQkxJTkQiOiAi55uy5Z+L5a2UIiwKICAgICAgICAiU1VUVVJFIjogIue8neWQiOWtlCIKICAgICAgfQogICAgfSwKICAgICJ0b3BTb2xkZXJFeHBhbnNpb24iOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpobblsYLpmLvnhIrmianlsZXvvJpudWxsIOS4uumBteW+quinhOWImSIsCiAgICAgICJ0eXBlIjogWwogICAgICAgICJudW1iZXIiLAogICAgICAgICJudWxsIgogICAgICBdCiAgICB9LAogICAgImJvdHRvbVNvbGRlckV4cGFuc2lvbiI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuW6leWxgumYu+eEiuaJqeWxle+8mm51bGwg5Li66YG15b6q6KeE5YiZIiwKICAgICAgInR5cGUiOiBbCiAgICAgICAgIm51bWJlciIsCiAgICAgICAgIm51bGwiCiAgICAgIF0KICAgIH0sCiAgICAidW51c2VkSW5uZXJMYXllcnMiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICLpmpDol4/nhIrnm5jlsYLvvIjlj6/pgInvvInvvJrooqvpmpDol4/nhIrnm5jnmoTlsYLmlbDnu4QiLAogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJudW1iZXIiCiAgICAgIH0KICAgIH0sCiAgICAicHJvcGFnYXRpb25EZWxheSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIuS8oOaSreW7tui/n++8jDMuMysg5paw5aKe77yaKirljZXkvY0gcHPvvIjnmq7np5LvvIkqKuOAglxuXG7ooajnpLrkv6Hlj7fnu4/ov4fmnKzov4flrZTmiYDlvJXlhaXnmoTlu7bov5/vvIzlj4LkuI7nvZHnu5zmgLvlu7bov58v562J6ZW/5YiG5p6Q77yI5LiO6LWw57q/55qE5Lyg5pKt5bu26L+f55u45Yqg77yJ44CCXG7pu5jorqQgMCDooajnpLrkuI3pop3lpJbotKHnjK7lu7bov5/jgIIiLAogICAgICAidHlwZSI6ICJudW1iZXIiCiAgICB9CiAgfSwKICAicmVxdWlyZWQiOiBbCiAgICAiZ3JvdXBJZCIsCiAgICAibG9ja2VkIiwKICAgICJuZXROYW1lIiwKICAgICJydWxlTmFtZSIsCiAgICAiY2VudGVyWCIsCiAgICAiY2VudGVyWSIsCiAgICAiaG9sZURpYW1ldGVyIiwKICAgICJ2aWFEaWFtZXRlciIsCiAgICAidmlhVHlwZSIsCiAgICAidG9wU29sZGVyRXhwYW5zaW9uIiwKICAgICJib3R0b21Tb2xkZXJFeHBhbnNpb24iCiAgXSwKICAiZGVzY3JpcHRpb24iOiAi6L+H5a2UXG5cblBDQiAvIOWwgeijheWfn+mHjOeahCoq6L+H5a2UKirvvIzkuIDooYzkuIDmnaHvvIhgdHlwZTpcIlZJQVwiYO+8ie+8muaJk+mAmuWxguS4juWxgu+8jOaKiuS4jeWQjOWxgueahOmTnOi/nui1t+adpeOAglxuXG7lkIzkuLrov4flrZTvvIzmjIkqKui1t+atouWxgioq5YiG5Li6KirpgJrlrZQgLyDnm7LlrZQgLyDln4vlrZQqKuS4ieexu++8iOi1t+atouWxgueUsSBgcnVsZU5hbWVgXG7mjIflkJHnmoTorr7orqHop4TliJnlhrPlrprvvInvvJvlj6bmnInkuIDnsbvnlKjkuo7liqDlm7rnmoQqKue8neWQiOWtlCoq44CCXG5cbuKaoO+4jyDlroMqKuS4jeWxnuS6juS7u+S9leWNleS4gOWxgioq77yM5omA5Lul5pys57G75Z6L54m55oSP5Y675o6J5LqGIGBsYXllcklkYCDigJTigJQg5a6D55qE44CM5bGC44CNXG7mmK/kuIrpnaLpgqPmnaHop4TliJnph4znmoTotbflp4vlsYLkuI7nu5PmnZ/lsYLjgIJcblxuaWQg55Sx57yW6L6R5Zmo55Sf5oiQ77yI6ZqP5py6IDE2IOS9jeWNgeWFrei/m+WItu+8ie+8jOW9ouaAgeingSBgVEVsZW1lbnRJZGDjgIIiCn0=
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "groupId": {
+      "description": "分组编号：相同值的图元属于同一组；**未分组时的取值见下**。\n\n⚠️ **未分组写的是数字 `0`**（不是字符串 `\"0\"`）——真实数据里 `\"groupId\":0` 出现\n5 千余次，而 `\"groupId\":\"0\"` **一次都没有**；FOOTPRINT 文档下该字段**恒为 0**。\n成组时才是字符串（组合 id）；未分组的判定是「`groupId` 为空或 FOOTPRINT 文档」，此时写**数字 0**。\n\n⚠️ 上方的类型 `string` 比实际形态窄（装不下数字 0）——**放宽类型会波及 pro-* 仓的\n消费方，需跨仓协调后再改**，故此处暂以说明为准。本文件各 `@example` 里的\n`\"groupId\":\"0\"` 也是同一问题，同理按“说明为准”处理。",
+      "type": "string"
+    },
+    "locked": {
+      "description": "是否锁定：锁定后**不能拖拽、不能删除、不能用鼠标键盘调整大小、不能调整形状**。\n实际是以**锁弹窗**（`ActionForLockedObjectsDialog`）拦截，用户可在弹窗里选\n「解锁并继续」，所以不是硬禁止。",
+      "type": "boolean"
+    },
+    "partitionId": {
+      "description": "所属分区编号，为null表示无分区：**值是 `PARTITION` 行的外壳 `id`**（图元 id，不是 uuid）",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "zIndex": {
+      "description": "同层叠放次序；**VIA 的编码端没有 ZIndex 分支**（`FormatConfig` 有槽位、\n`ViaEncode.getData` 没有 case），写盘不产出本键，故标为可选。",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "netName": {
+      "description": "NET，网络名称",
+      "type": "string"
+    },
+    "ruleName": {
+      "description": "过孔层类型：设计规则名称，定义过孔的开始层结束层",
+      "type": "string"
+    },
+    "centerX": {
+      "description": "坐标 X（mil）",
+      "type": "number"
+    },
+    "centerY": {
+      "description": "坐标 Y（mil）",
+      "type": "number"
+    },
+    "holeDiameter": {
+      "description": "孔直径（mil）",
+      "type": "number"
+    },
+    "viaDiameter": {
+      "description": "焊盘直径（mil）",
+      "type": "number"
+    },
+    "viaType": {
+      "description": "过孔类型。",
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "BLIND",
+        "SUTURE"
+      ],
+      "enumDescriptions": {
+        "NORMAL": "通孔(普通过孔)",
+        "BLIND": "盲埋孔",
+        "SUTURE": "缝合孔"
+      }
+    },
+    "topSolderExpansion": {
+      "description": "顶层阻焊扩展：null 为遵循规则",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "bottomSolderExpansion": {
+      "description": "底层阻焊扩展：null 为遵循规则",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "unusedInnerLayers": {
+      "description": "隐藏焊盘层（可选）：被隐藏焊盘的层数组",
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "propagationDelay": {
+      "description": "传播延迟，3.3+ 新增：**单位 ps（皮秒）**。\n\n表示信号经过本过孔所引入的延迟，参与网络总延迟/等长分析（与走线的传播延迟相加）。\n默认 0 表示不额外贡献延迟。",
+      "type": "number"
+    }
+  },
+  "required": [
+    "groupId",
+    "locked",
+    "netName",
+    "ruleName",
+    "centerX",
+    "centerY",
+    "holeDiameter",
+    "viaDiameter",
+    "viaType",
+    "topSolderExpansion",
+    "bottomSolderExpansion"
+  ],
+  "description": "过孔\n\nPCB / 封装域里的**过孔**，一行一条（`type:\"VIA\"`）：打通层与层，把不同层的铜连起来。\n\n同为过孔，按**起止层**分为**通孔 / 盲孔 / 埋孔**三类（起止层由 `ruleName`\n指向的设计规则决定）；另有一类用于加固的**缝合孔**。\n\n⚠️ 它**不属于任何单一层**，所以本类型特意去掉了 `layerId` —— 它的「层」\n是上面那条规则里的起始层与结束层。\n\nid 由编辑器生成（随机 16 位十六进制），形态见 `TElementId`。"
+}

@@ -1,1 +1,131 @@
-IyAwMCDigJQgUGhhc2UgMCBEaXNjb3Zlcnkg5aCx5ZGK77yI5ZSv6K6A55uk6bue77yJCgrkvp3mk5rvvJpgZG9jcy9LaXJvX0NMSV9IZXJtZXNfVWJ1bnR1MjRfMDRfRGVwbG95bWVudF9SZXF1aXJlbWVudHMubWRgIMKnNQrnm6Tpu57ml6XmnJ/vvJoyMDI2LTEyLTAxCuWft+ihjOiAhe+8mktpcm8gQ0xJ77yIa2lyby1jbGkgMi4zNS4x77yJCuebpOm7nuaWueW8j++8muWPquiugOaMh+S7pO+8jOacquWuieijneOAgeenu+mZpOaIluS/ruaUueS7u+S9leezu+e1seioreWumuOAggoKIyMgMS4g6IiH6KaP5qC85pu455qE5bmz5Y+w5beu55WwCgp8IOmgheebriB8IOimj+agvOabuCDCpzIgfCDlr6bpmpsgfCDlvbHpn78gfAp8LS0tfC0tLXwtLS18LS0tfAp8IOS9nOalreezu+e1sSB8IFVidW50dSAyNC4wNCBMVFMgfCAqKlVidW50dSAyNi4wNC4xIExUU++8iHJlc29sdXRl77yJKiogfCDlpZfku7bniYjmnKzoiIflj6/nlKjmgKfku6UgMjYuMDQg54K65rqW77yI6KaL56ysIDcg56+A77yJ44CC5YW26aSY6KaB5rGC54Wn6KaP5qC85pu45Z+36KGM44CCIHwKfCDkuLvmqZ/lnovmhYsgfCDlr6bpq5TkuLvmqZ8geDg2XzY0IHwg5a+m6auU5Li75qmfIHg4Nl82NCB8IOS4gOiHtCB8CnwgT2xsYW1hIHwg5pys5qmf77yM6KmV5Lyw5b6M5a6J6KOdIHwg5pys5qmf5Y6f5pyJ5LiA5aWX77yI5bCH5Yiq6Zmk77yJ77yb5pS555SoIFRhaWxzY2FsZSDkuIrnmoQgMTAwLjExNC4xODguMjIgfCDCpzEwLjIg5YWB6Kix57aTIFZQTiDlrZjlj5bpgaDnq6/vvIzpnIDoqJjpjITmoLjlh4YgfAoKIyMgMi4g5L2c5qWt57O757Wx6IiH56Gs6auUCgp8IOmgheebriB8IOWvpumam+WAvCB8CnwtLS18LS0tfAp8IE9TIHwgVWJ1bnR1IDI2LjA0LjEgTFRTIHwKfCBLZXJuZWwgfCA3LjAuMC00My1nZW5lcmljIHwKfCDmnrbmp4sgfCB4ODZfNjQgfAp8IENQVSB8IEludGVsIENvcmUgaTUtMTA0MDAgQCAyLjkwR0h677yMMTIg5Z+36KGM57eSIHwKfCBSQU0gfCAzMCBHaULvvIjnm6Tpu57mmYLlj6/nlKjntIQgMjMgR2lC77yJIHwKfCBHUFUgfCBJbnRlbCBVSEQgR3JhcGhpY3MgNjMw77yIQ29tZXRMYWtlLVMgR1Qy77yJ5YWn6aGv77ybKirnhKEgTlZJRElBIC8gQU1E77yM54ShIENVREEgLyBST0NtKiogfAp8IOejgeeinyB8IE5WTWXvvIhTYW5EaXNrIFNONTMwIOezu+WIl++8iTIzM0fvvIzlt7LnlKggMTc4R++8iDgxJe+8ie+8jCoq5YmpIDQ0RyoqIHwKfCDmoYzpnaIgfCBYMTEgKyBYRkNFIHwKfCDntrLot68gfCBUYWlsc2NhbGUg5ZWf55So77yM5pys5qmfIDEwMC44Mi4yMzQuMTE3IHwKCuehrOmrlOmZkOWItu+8muWPquiDvSBDUFUg5o6o6KuW77yb5pys5qmf5LiN6YGp5ZCI6LeRIDdCIOS7peS4iuaooeWei+OAguejgeein+WJqSA0NEfvvIxDQUQg6Luf6auU57SEIDPigJM1IEdCIOWPr+Wuuee0je+8jOWkp+aooeWei+S4jeaUvuacrOapn+OAggoKIyMgMy4g5L2/55So6ICF6IiH5qyK6ZmQCgp8IOmgheebriB8IOWvpumam+WAvCB8CnwtLS18LS0tfAp8IOS9v+eUqOiAhSB8IGFsZXhfY2hpYW5n77yI5LiA6Iis5L2/55So6ICF77yJIHwKfCBzdWRvIHwg6ZyA6KaB5a+G56K877yIYHN1ZG8gLW4gdHJ1ZWAg5aSx5pWX77yJ4oaSIOmcgCBzdWRvIOeahOatpempn+eUseS9v+eUqOiAheiHquihjOWcqOe1guerr+apn+Wft+ihjCB8CnwgU2hlbGwgfCAvYmluL2Jhc2ggfAp8IHN5c3RlbWQgbGluZ2VyIHwgeWVz77yI5pei5pyJ6Kit5a6a77yMSGVybWVzIGdhdGV3YXkgdXNlciBzZXJ2aWNlIOS+neiztOWug++8iSB8CgojIyA0LiDlt7Llronoo53ou5/pq5ToiIfniYjmnKwKCnwg6Luf6auUIHwg54uA5oWLIC8g54mI5pysIHwg6Lev5b6RIC8g5L6G5rqQIHwKfC0tLXwtLS18LS0tfAp8IGtpcm8tY2xpIHwgMi4zNS4xIHwgfi8ubG9jYWwvYmluL2tpcm8tY2xpIHwKfCBIZXJtZXMgQWdlbnQgfCB2MC4yMC4x77yIMjAyNi44LjEz77yJ77yMYGhlcm1lcyBkb2N0b3JgIOWFqOmDqOmAmumBjiB8IH4vLmhlcm1lcy9oZXJtZXMtYWdlbnTvvIh2ZW5277yMUHl0aG9uIDMuMTEuMTXvvIkgfAp8IGdpdCB8IDIuNTMuMCB8IGFwdCB8CnwgcHl0aG9uMyB8IDMuMTQuNCB8IGFwdO+8iOezu+e1sSBQeXRob27vvIzkuI3nm7TmjqUgcGlwIGluc3RhbGzvvIkgfAp8IHBpcHggfCAxLjguMCB8IGFwdCB8Cnwgbm9kZSAvIG5wbSB8IHYyNC4yMS4wIC8gMTEuMTkuMCB8IG52be+8iH4vLm52be+8iSB8CnwgZG9ja2VyIHwgMjkuMS4zIHwgYXB0IHwKfCBzbmFwZCB8IDIuNzggfCBhcHQgfAp8IHNxbGl0ZTMgLyBjdXJsIC8ganEgfCAzLjQ2LjEgLyA4LjE4LjAgLyAxLjguMSB8IGFwdCB8Cnwgb2xsYW1h77yI5pys5qmf77yJIHwg5bey5a6J6KOd77yMc3lzdGVtZCDmnI3li5nvvIxVc2VyPW9sbGFtYSB8IC91c3IvbG9jYWwvYmluL29sbGFtYe+8iCoq5bCH5Yiq6ZmkKirvvIkgfAp8IHV2IC8gdHJlZSAvIGZsYXRwYWsgfCDmnKrlronoo50gfCDigJQgfAp8IEZyZWVDQUQgLyBPcGVuU0NBRCAvIEJsZW5kZXIgLyBFYXN5RURBIFBybyAvIEtpQ2FkIHwg5pyq5a6J6KOdIHwg4oCUIHwKCiMjIDUuIOWuieWFqOeLgOaFiwoKfCDpoIXnm64gfCDni4DmhYsgfAp8LS0tfC0tLXwKfCBVRlcgfCBhY3RpdmXvvIjoqbPntLDopo/liYfpnIAgc3Vkb++8jOacquiugOWPlu+8iSB8CnwgQXBwQXJtb3IgfCBhY3RpdmUgfAp8IEhlcm1lcyDln7fooYzouqvliIYgfCDkuIDoiKzkvb/nlKjogIUgYWxleF9jaGlhbmfvvIzpnZ4gcm9vdCB8CgojIyMg5bCN5aSW55uj6IG955qEIHBvcnTvvIjpnZ4gMTI3LjAuMC4x77yJCgp8IOS9jeWdgCB8IOeoi+W8jyB8IOacrOasoeiZleeQhiB8CnwtLS18LS0tfC0tLXwKfCBgKjoxMTQzNGAgfCDmnKzmqZ8gT2xsYW1h77yIYE9MTEFNQV9IT1NUPTAuMC4wLjA6MTE0MzRg77yM6YGV5Y+NIMKnMC4yLTjjgIHCpzEwLjLvvIkgfCAqKlRhc2sgMyDliKrpmaQqKiB8CnwgMC4wLjAuMDo4MDAwIHwgdXZpY29ybu+8iGNzLXN5c3Rlbe+8iSB8IOS4jeWcqOevhOWcje+8jOWIl+eCuuWuieWFqOW7uuitsCB8CnwgMC4wLjAuMDo4MDkwIHwgcHl0aG9uIHwg5LiN5Zyo56+E5ZyN77yM5YiX54K65a6J5YWo5bu66K2wIHwKfCAwLjAuMC4wOjE5MDAwIHwgcHl0aG9uIHwg5LiN5Zyo56+E5ZyN77yM5YiX54K65a6J5YWo5bu66K2wIHwKfCAwLjAuMC4wOjcwNzAgLyBbOjpdOjcwNzAgfCDvvIjpnZ7mnKzkvb/nlKjogIXnqIvlvI/vvIzmnKrorZjliKXvvIkgfCDkuI3lnKjnr4TlnI3vvIzliJfngrrlronlhajlu7rorbAgfAp8IDAuMC4wLjA6ODA4MCAvIFs6Ol06ODA4MCB8IO+8iOmdnuacrOS9v+eUqOiAheeoi+W8j++8jOacquitmOWIpe+8iSB8IOS4jeWcqOevhOWcje+8jOWIl+eCuuWuieWFqOW7uuitsCB8CnwgKjo1MDAxIHwg77yI6Z2e5pys5L2/55So6ICF56iL5byP77yM5pyq6K2Y5Yil77yJIHwg5LiN5Zyo56+E5ZyN77yM5YiX54K65a6J5YWo5bu66K2wIHwKfCAwLjAuMC4wOjU5MzI2IC8gWzo6XTo1OTMyNiB8IO+8iOacquitmOWIpe+8iSB8IOS4jeWcqOevhOWcje+8jOWIl+eCuuWuieWFqOW7uuitsCB8CnwgMC4wLjAuMDoyMiAvIFs6Ol06MjIgfCBzc2hk77yISGVybWVzIOWuieWFqOeoveaguOaPkOekuuWvhueivOeZu+WFpeeCuumgkOioremWi+WVn++8iSB8IOS4jeWcqOevhOWcje+8jOWIl+eCuuWuieWFqOW7uuitsCB8CnwgMTAwLjgyLjIzNC4xMTc6NDg0MDnjgIFUYWlsc2NhbGUgSVB2NiB8IHRhaWxzY2FsZWQgfCDmraPluLggfAoKSGVybWVzIGdhdGV3YXkg5pys6Lqr5LiN6ZaL5Lu75L2V55uj6IG9IHBvcnTvvIhUZWxlZ3JhbSDnlKggcG9sbGluZ++8ieOAggoKIyMgNi4g5pei5pyJIEhlcm1lcyDoqK3lrproiIflsIjmoYgKCi0gNSDlgIsgcHJvZmlsZe+8mm9yZ2FyY2jvvIhQTe+8ieOAgW9yZ2FyY2gtcmTvvIhlbGVjdHJvbmljc++8ieOAgW9yZ2FyY2gtcHJvZHVjdO+8iHBjYu+8ieOAgW9yZ2FyY2gtY2Vv77yIbWVjaGFuaWNhbO+8ieOAgW9yZ2FyY2gtcWHvvIhtYW51ZmFjdHVyaW5n77yJ77yM5qih5Z6LIE1pbmlNYXgtTTIuN++8iOmbsuerr++8jOS9v+eUqOiAheWFiOWJjeaguOWHhu+8ieOAggotIGdhdGV3YXnvvJpgaGVybWVzLWdhdGV3YXktPHByb2ZpbGU+LnNlcnZpY2Vg77yIc3lzdGVtZCB1c2VyIHNlcnZpY2XvvIzlrpjmlrkgYGhlcm1lcyBnYXRld2F5YCDnlKLnlJ/vvInvvIzlj6bmnIkgZHJvcC1pbiBgcmVsYXktZGVwdGguY29uZmDvvIhgQk9UX1JFTEFZX01BWF9ERVBUSD01YO+8ieOAggotIOWCmeS7ve+8mmB+Ly5oZXJtZXMvYmFja3Vwcy9vcmdhcmNoLW1pZ3JhdGlvbi0yMDI2MTEzMF8yMzM2MDkvYO+8iOWQqyBgcmVzdG9yZS5zaGDvvInjgIIKLSDlsIjmoYjnm67pjITvvJpgfi9haS1lbGVjdHJvbmljcy9g77yIR2l077yJ77yM5pei5pyJ5bCI5qGIIGBkZW1vYOOAgWB1c2ItYy10aC1zZW5zb3Jg44CCCi0g55uu6YyE57WQ5qeL6IiH6KaP5qC85pu4IMKnMTMg5LiN5ZCMIOKGkiBUYXNrIDIg5pS55ZCN44CCCgojIyA3LiBVYnVudHUgMjYuMDQg5aWX5Lu25Y+v6KGM5oCn77yI5a6Y5pa55L6G5rqQ77yMMjAyNi0xMi0wMSDmn6XorYnvvIkKCnwg6Luf6auUIHwgMjYuMDQg5a6J6KOd5pa55byPIHwg54mI5pysIHwg57WQ6KuWIHwKfC0tLXwtLS18LS0tfC0tLXwKfCBFYXN5RURBIFBybyB8IOWumOaWuSBgZWFzeWVkYS1wcm8tbGludXgteDY0LTQuMS4xMTcuemlwYO+8iGVhc3llZGEuY29tL3BhZ2UvZG93bmxvYWTvvInvvIzpnIAga2VybmVsIOKJpSA0LjnjgIE2NCDkvY3lhYPjgIHpoa/npLrljaHjgIFSQU0g4omlIDhHQiB8IDQuMS4xMTcgfCDinIUg5Y+v6KOd44CC5a6Y5pa5IEZBUSDlt7Lnn6XllY/poYzvvJpMaW51eCDniYjmnIDlpKfljJbmmYLlj7PkuIrop5LlgY/np7sgfAp8IEVhc3lFREEgQVBJIHwgYGVhc3llZGEtYXBpLXNraWxsYO+8iE5vZGUgYnJpZGdl77yMbG9jYWxob3N0IDQ5NjIw4oCTNDk2MjnvvInvvIsgRWFzeUVEQSDmk7TlhYUgYHJ1bi1hcGktZ2F0ZXdheWAgfCDigJQgfCDimqDvuI8gTGludXgg55So5oi256uv5piv5ZCm5pSv5o+05pO05YWF6ZyA5a+m5ris77yb5aSx5pWX5omN6KmV5LywIFdpbjExIHwKfCBGcmVlQ0FEIHwgKioyNi4wNCBhcHQg54ShKirvvIjlj6rmnIkgMjIuMDTjgIEyNi4xMOOAgemWi+eZvOeJiO+8ie+8m+WumOaWuSBTbmFwIHN0YWJsZeOAgUdpdEh1YiAxLjEuNCDkuIvovInmqpQgfCAxLjEuNCB8IOKchSDnlKggU25hcO+8iHNuYXBkIOW3suijne+8iSB8CnwgT3BlblNDQUQgfCAyNi4wNCBhcHTvvIh1bml2ZXJzZe+8iSB8IDIwMjEuMDEtMTEgfCDinIUgYXB0IHwKfCBCbGVuZGVyIHwgMjYuMDQgYXB077yIdW5pdmVyc2XvvIkgfCA1LjAuMSB8IOKchSBhcHQgfAp8IEtpQ2Fk77yI6YG46YWN77yJIHwgMjYuMDQgYXB0IC8g5a6Y5pa5IEFwcEltYWdlIHwgOS4wLjggLyAxMC4wLjggfCDinIUg5Y+v6KOd77yM5pys5qyh5LiN6KOdIHwKCiMjIDguIOmBoOerryBPbGxhbWHvvIgxMDAuMTE0LjE4OC4yMu+8jFRhaWxzY2FsZSDnr4Dpu54gYG1sMTBnZW45YO+8iQoK5p+l6Kmi5pa55byP77yaYGN1cmwgaHR0cDovLzEwMC4xMTQuMTg4LjIyOjExNDM0L2FwaS92ZXJzaW9uYOOAgWAvYXBpL3RhZ3Ng44CBYC9hcGkvc2hvd2DvvIjllK/oroDvvInjgIIKCi0gT2xsYW1hIOeJiOacrO+8mjAuMzIuOQotIOebruWJjei8ieWFpeS4reeahOaooeWei++8iGAvYXBpL3BzYO+8ie+8mueEoQoKfCDmqKHlnosgfCDlj4PmlbggfCDph4/ljJYgfCDlpKflsI8gfCDog73lipvvvIgvYXBpL3Nob3fvvIkgfCBDb250ZXh0IHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IHF3ZW4zOjRiLWluc3RydWN0LTMyayB8IDQuMEIgfCBRNF9LX00gfCAyLjUgR0IgfCB0b29scywgdGhpbmtpbmcsIGNvbXBsZXRpb24gfCBudW1fY3R4IDMyNzY477yI5qih5Z6L5LiK6ZmQIDI2MjE0NO+8iSB8CnwgcXdlbjM6NGItaW5zdHJ1Y3QgfCA0LjBCIHwgUTRfS19NIHwgMi41IEdCIHwgdG9vbHMsIHRoaW5raW5nLCBjb21wbGV0aW9uIHwg6aCQ6KitIHwKfCBxd2VuMi41OjdiIHwgNy42QiB8IFE0X0tfTSB8IDQuNjggR0IgfCBjb21wbGV0aW9uLCB0b29scyB8IDMyNzY4IHwKfCBxd2VuMi41OjNiIHwgMy4xQiB8IFE0X0tfTSB8IDEuOTMgR0IgfCDmnKrmn6UgfCDigJQgfAp8IHF3ZW4yLjU6MS41YiB8IDEuNUIgfCBRNF9LX00gfCAwLjk5IEdCIHwg5pyq5p+lIHwg4oCUIHwKfCBnZW1tYTQ6MTJiIHwgMTEuOUIgfCBRNF9LX00gfCA3LjU2IEdCIHwg5pyq5p+lIHwg4oCUIHwKfCBiZ2UtbTM6bGF0ZXN0IHwgNTY2LjdNIHwgRjE2IHwgMS4xNiBHQiB8IGVtYmVkZGluZyB8IOKAlCB8CgrpgaDnq6/kuLvmqZ/noazpq5TvvIhDUFUgLyBSQU0gLyBHUFUgLyBWUkFN77yJ77yaKirlvoXkvb/nlKjogIXmj5DkvpsqKu+8iOacrOapnyBTU0gg6YeR6ZGw54Sh5qyK6ZmQ55m75YWl77yM5pyq5ZiX6Kmm5YW25LuW5pa55byP77yJ44CCCgpQaGFzZSA1IOa4rOippummlumBuO+8mmBxd2VuMzo0Yi1pbnN0cnVjdC0zMmtg77yI5pSv5o+0IHRvb2xz77yM5bey6KitIDMyayBjb250ZXh077yJ44CCCgojIyA5LiDpoqjpmqroiIflvoXmsbrkuovpoIUKCjEuIOimj+agvOabuOW5s+WPsOWvqyAyNC4wNO+8jOWvpumamyAyNi4wNCDihpIg5paH5Lu25bey6Ki75piO77yMRnJlZUNBRCDmlLnnlKggU25hcOOAggoyLiDmnKzmqZ8gT2xsYW1hIOWwjeWklumWi+aUviAxMTQzNCDihpIg5L2/55So6ICF5bey5qC45YeG5Yiq6Zmk77yI5ZCrIDcg5YCL5qih5Z6L77yJ44CCCjMuIHN1ZG8g6ZyA6KaB5a+G56K8IOKGkiDlronoo53oiIfliKrpmaTmraXpqZ/nlLHkvb/nlKjogIXlnKjntYLnq6/mqZ/ln7fooYzjgIIKNC4gRWFzeUVEQSBMaW51eCBBUEkg5pSv5o+05pyq55+lIOKGkiDlr6bmuKzvvIzlpLHmlZflho3oqZXkvLAgV2luMTHjgIIKNS4g6YGg56uvIE9sbGFtYSDlj6rntpMgVGFpbHNjYWxlIOWtmOWPlu+8jOacquWKoOiqjeitie+8m09sbGFtYSBBUEkg5pys6Lqr54Sh6KqN6K2JIOKGkiDoqJjpjITngrrlt7Lnn6XpmZDliLbjgIIKNi4g5YW25LuWIDAuMC4wLjAg55uj6IG95pyN5YuZ5LiN5Zyo5pys5qyh56+E5ZyNIOKGkiDliJflhaXlronlhajlu7rorbDjgIIKNy4g5YWI5YmN5bCN6Kmx57SA6YyE5pu+5Ye654++IFRlbGVncmFtIHRva2VuIOiIhyBNaW5pTWF4IEFQSSBLZXkg5piO5paHIOKGkiDlu7rorbDph43mlrDnlKLnlJ/jgIIK
+# 00 — Phase 0 Discovery 報告（唯讀盤點）
+
+依據：`docs/Kiro_CLI_Hermes_Ubuntu24_04_Deployment_Requirements.md` §5
+盤點日期：2026-12-01
+執行者：Kiro CLI（kiro-cli 2.35.1）
+盤點方式：只讀指令，未安裝、移除或修改任何系統設定。
+
+## 1. 與規格書的平台差異
+
+| 項目 | 規格書 §2 | 實際 | 影響 |
+|---|---|---|---|
+| 作業系統 | Ubuntu 24.04 LTS | **Ubuntu 26.04.1 LTS（resolute）** | 套件版本與可用性以 26.04 為準（見第 7 節）。其餘要求照規格書執行。 |
+| 主機型態 | 實體主機 x86_64 | 實體主機 x86_64 | 一致 |
+| Ollama | 本機，評估後安裝 | 本機原有一套（將刪除）；改用 Tailscale 上的 100.114.188.22 | §10.2 允許經 VPN 存取遠端，需記錄核准 |
+
+## 2. 作業系統與硬體
+
+| 項目 | 實際值 |
+|---|---|
+| OS | Ubuntu 26.04.1 LTS |
+| Kernel | 7.0.0-43-generic |
+| 架構 | x86_64 |
+| CPU | Intel Core i5-10400 @ 2.90GHz，12 執行緒 |
+| RAM | 30 GiB（盤點時可用約 23 GiB） |
+| GPU | Intel UHD Graphics 630（CometLake-S GT2）內顯；**無 NVIDIA / AMD，無 CUDA / ROCm** |
+| 磁碟 | NVMe（SanDisk SN530 系列）233G，已用 178G（81%），**剩 44G** |
+| 桌面 | X11 + XFCE |
+| 網路 | Tailscale 啟用，本機 100.82.234.117 |
+
+硬體限制：只能 CPU 推論；本機不適合跑 7B 以上模型。磁碟剩 44G，CAD 軟體約 3–5 GB 可容納，大模型不放本機。
+
+## 3. 使用者與權限
+
+| 項目 | 實際值 |
+|---|---|
+| 使用者 | alex_chiang（一般使用者） |
+| sudo | 需要密碼（`sudo -n true` 失敗）→ 需 sudo 的步驟由使用者自行在終端機執行 |
+| Shell | /bin/bash |
+| systemd linger | yes（既有設定，Hermes gateway user service 依賴它） |
+
+## 4. 已安裝軟體與版本
+
+| 軟體 | 狀態 / 版本 | 路徑 / 來源 |
+|---|---|---|
+| kiro-cli | 2.35.1 | ~/.local/bin/kiro-cli |
+| Hermes Agent | v0.20.1（2026.8.13），`hermes doctor` 全部通過 | ~/.hermes/hermes-agent（venv，Python 3.11.15） |
+| git | 2.53.0 | apt |
+| python3 | 3.14.4 | apt（系統 Python，不直接 pip install） |
+| pipx | 1.8.0 | apt |
+| node / npm | v24.21.0 / 11.19.0 | nvm（~/.nvm） |
+| docker | 29.1.3 | apt |
+| snapd | 2.78 | apt |
+| sqlite3 / curl / jq | 3.46.1 / 8.18.0 / 1.8.1 | apt |
+| ollama（本機） | 已安裝，systemd 服務，User=ollama | /usr/local/bin/ollama（**將刪除**） |
+| uv / tree / flatpak | 未安裝 | — |
+| FreeCAD / OpenSCAD / Blender / EasyEDA Pro / KiCad | 未安裝 | — |
+
+## 5. 安全狀態
+
+| 項目 | 狀態 |
+|---|---|
+| UFW | active（詳細規則需 sudo，未讀取） |
+| AppArmor | active |
+| Hermes 執行身分 | 一般使用者 alex_chiang，非 root |
+
+### 對外監聽的 port（非 127.0.0.1）
+
+| 位址 | 程式 | 本次處理 |
+|---|---|---|
+| `*:11434` | 本機 Ollama（`OLLAMA_HOST=0.0.0.0:11434`，違反 §0.2-8、§10.2） | **Task 3 刪除** |
+| 0.0.0.0:8000 | uvicorn（cs-system） | 不在範圍，列為安全建議 |
+| 0.0.0.0:8090 | python | 不在範圍，列為安全建議 |
+| 0.0.0.0:19000 | python | 不在範圍，列為安全建議 |
+| 0.0.0.0:7070 / [::]:7070 | （非本使用者程式，未識別） | 不在範圍，列為安全建議 |
+| 0.0.0.0:8080 / [::]:8080 | （非本使用者程式，未識別） | 不在範圍，列為安全建議 |
+| *:5001 | （非本使用者程式，未識別） | 不在範圍，列為安全建議 |
+| 0.0.0.0:59326 / [::]:59326 | （未識別） | 不在範圍，列為安全建議 |
+| 0.0.0.0:22 / [::]:22 | sshd（Hermes 安全稽核提示密碼登入為預設開啟） | 不在範圍，列為安全建議 |
+| 100.82.234.117:48409、Tailscale IPv6 | tailscaled | 正常 |
+
+Hermes gateway 本身不開任何監聽 port（Telegram 用 polling）。
+
+## 6. 既有 Hermes 設定與專案
+
+- 5 個 profile：orgarch（PM）、orgarch-rd（electronics）、orgarch-product（pcb）、orgarch-ceo（mechanical）、orgarch-qa（manufacturing），模型 MiniMax-M2.7（雲端，使用者先前核准）。
+- gateway：`hermes-gateway-<profile>.service`（systemd user service，官方 `hermes gateway` 產生），另有 drop-in `relay-depth.conf`（`BOT_RELAY_MAX_DEPTH=5`）。
+- 備份：`~/.hermes/backups/orgarch-migration-20261130_233609/`（含 `restore.sh`）。
+- 專案目錄：`~/ai-electronics/`（Git），既有專案 `demo`、`usb-c-th-sensor`。
+- 目錄結構與規格書 §13 不同 → Task 2 改名。
+
+## 7. Ubuntu 26.04 套件可行性（官方來源，2026-12-01 查證）
+
+| 軟體 | 26.04 安裝方式 | 版本 | 結論 |
+|---|---|---|---|
+| EasyEDA Pro | 官方 `easyeda-pro-linux-x64-4.1.117.zip`（easyeda.com/page/download），需 kernel ≥ 4.9、64 位元、顯示卡、RAM ≥ 8GB | 4.1.117 | ✅ 可裝。官方 FAQ 已知問題：Linux 版最大化時右上角偏移 |
+| EasyEDA API | `easyeda-api-skill`（Node bridge，localhost 49620–49629）＋ EasyEDA 擴充 `run-api-gateway` | — | ⚠️ Linux 用戶端是否支援擴充需實測；失敗才評估 Win11 |
+| FreeCAD | **26.04 apt 無**（只有 22.04、26.10、開發版）；官方 Snap stable、GitHub 1.1.4 下載檔 | 1.1.4 | ✅ 用 Snap（snapd 已裝） |
+| OpenSCAD | 26.04 apt（universe） | 2021.01-11 | ✅ apt |
+| Blender | 26.04 apt（universe） | 5.0.1 | ✅ apt |
+| KiCad（選配） | 26.04 apt / 官方 AppImage | 9.0.8 / 10.0.8 | ✅ 可裝，本次不裝 |
+
+## 8. 遠端 Ollama（100.114.188.22，Tailscale 節點 `ml10gen9`）
+
+查詢方式：`curl http://100.114.188.22:11434/api/version`、`/api/tags`、`/api/show`（唯讀）。
+
+- Ollama 版本：0.32.9
+- 目前載入中的模型（`/api/ps`）：無
+
+| 模型 | 參數 | 量化 | 大小 | 能力（/api/show） | Context |
+|---|---|---|---|---|---|
+| qwen3:4b-instruct-32k | 4.0B | Q4_K_M | 2.5 GB | tools, thinking, completion | num_ctx 32768（模型上限 262144） |
+| qwen3:4b-instruct | 4.0B | Q4_K_M | 2.5 GB | tools, thinking, completion | 預設 |
+| qwen2.5:7b | 7.6B | Q4_K_M | 4.68 GB | completion, tools | 32768 |
+| qwen2.5:3b | 3.1B | Q4_K_M | 1.93 GB | 未查 | — |
+| qwen2.5:1.5b | 1.5B | Q4_K_M | 0.99 GB | 未查 | — |
+| gemma4:12b | 11.9B | Q4_K_M | 7.56 GB | 未查 | — |
+| bge-m3:latest | 566.7M | F16 | 1.16 GB | embedding | — |
+
+遠端主機硬體（CPU / RAM / GPU / VRAM）：**待使用者提供**（本機 SSH 金鑰無權限登入，未嘗試其他方式）。
+
+Phase 5 測試首選：`qwen3:4b-instruct-32k`（支援 tools，已設 32k context）。
+
+## 9. 風險與待決事項
+
+1. 規格書平台寫 24.04，實際 26.04 → 文件已註明，FreeCAD 改用 Snap。
+2. 本機 Ollama 對外開放 11434 → 使用者已核准刪除（含 7 個模型）。
+3. sudo 需要密碼 → 安裝與刪除步驟由使用者在終端機執行。
+4. EasyEDA Linux API 支援未知 → 實測，失敗再評估 Win11。
+5. 遠端 Ollama 只經 Tailscale 存取，未加認證；Ollama API 本身無認證 → 記錄為已知限制。
+6. 其他 0.0.0.0 監聽服務不在本次範圍 → 列入安全建議。
+7. 先前對話紀錄曾出現 Telegram token 與 MiniMax API Key 明文 → 建議重新產生。

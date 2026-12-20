@@ -1,1 +1,52 @@
-IyBFUE5MXF9QcmltaXRpdmVEaW1lbnNpb25DYXRlZ29yeSBlbnVtCgrlsLrlr7jmoIfms6jnsbvliKsKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQTkxfUHJpbWl0aXZlRGltZW5zaW9uQ2F0ZWdvcnkKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkFOTk9UQVRJT04KCjwvdGQ+PHRkPgoKYCdBbm5vdGF0aW9uJ2AKCjwvdGQ+PHRkPgoK5rOo6YeK57G75qCH5rOoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpDT05TVFJBSU5UCgo8L3RkPjx0ZD4KCmAnQ29uc3RyYWludCdgCgo8L3RkPjx0ZD4KCue6puadn+exu+agh+azqAoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPNL\_PrimitiveDimensionCategory enum
+
+尺寸标注类别
+
+## Signature
+
+```typescript
+enum EPNL_PrimitiveDimensionCategory
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+ANNOTATION
+
+</td><td>
+
+`'Annotation'`
+
+</td><td>
+
+注释类标注
+
+</td></tr>
+<tr><td>
+
+CONSTRAINT
+
+</td><td>
+
+`'Constraint'`
+
+</td><td>
+
+约束类标注
+
+</td></tr>
+</tbody></table>

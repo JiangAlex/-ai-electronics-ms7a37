@@ -1,1 +1,173 @@
-IyBJTElCXF9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMgaW50ZXJmYWNlCgrlpJbpg6jlupPms6jlhoznmoTmlrnms5Xpm4blkIgKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSUxJQl9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMKYGBgCgojIyBSZW1hcmtzCgrmjInotYTmupDnsbvlnovmj5DkvpvlpJbpg6jlupPmlrnms5XvvIzmnKrmj5DkvpvnmoTotYTmupDnsbvlnovkuI3kvJrms6jlhowKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY2JiP10oLi9JTElCX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSUxJQlxfRXh0ZW5kTGlicmFyeUNiYkZ1bmN0aW9uc10oLi9JTElCX0V4dGVuZExpYnJhcnlDYmJGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlpI3nlKjmqKHlnZfmlrnms5UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltkZXZpY2U/XSguL0lMSUJfUmVnaXN0ZXJFeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9FeHRlbmRMaWJyYXJ5RGV2aWNlRnVuY3Rpb25zXSguL0lMSUJfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWZqOS7tuaWueazlQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Zvb3RwcmludD9dKC4vSUxJQl9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0V4dGVuZExpYnJhcnlGb290cHJpbnRGdW5jdGlvbnNdKC4vSUxJQl9FeHRlbmRMaWJyYXJ5Rm9vdHByaW50RnVuY3Rpb25zLm1kKQoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5bCB6KOF5pa55rOVCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZWwzZD9dKC4vSUxJQl9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0lMSUJcX0V4dGVuZExpYnJhcnkzRE1vZGVsRnVuY3Rpb25zXSguL0lMSUJfRXh0ZW5kTGlicmFyeTNETW9kZWxGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyAzRCDmqKHlnovmlrnms5UKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzeW1ib2w/XSguL0lMSUJfUmVnaXN0ZXJFeHRlbmRMaWJyYXJ5RnVuY3Rpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJTElCXF9FeHRlbmRMaWJyYXJ5U3ltYm9sRnVuY3Rpb25zXSguL0lMSUJfRXh0ZW5kTGlicmFyeVN5bWJvbEZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOespuWPt+aWueazlQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIE1ldGhvZCBEZXRhaWxzCgojIyMgY2JiCgojIElMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5jYmIgcHJvcGVydHkKCuWkjeeUqOaooeWdl+aWueazlQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNiYj86IElMSUJfRXh0ZW5kTGlicmFyeUNiYkZ1bmN0aW9uczsKYGBgCgojIyMgZGV2aWNlCgojIElMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5kZXZpY2UgcHJvcGVydHkKCuWZqOS7tuaWueazlQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRldmljZT86IElMSUJfRXh0ZW5kTGlicmFyeURldmljZUZ1bmN0aW9uczsKYGBgCgojIyMgZm9vdHByaW50CgojIElMSUJcX1JlZ2lzdGVyRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5mb290cHJpbnQgcHJvcGVydHkKCuWwgeijheaWueazlQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmZvb3RwcmludD86IElMSUJfRXh0ZW5kTGlicmFyeUZvb3RwcmludEZ1bmN0aW9uczsKYGBgCgojIyMgbW9kZWwzZAoKIyBJTElCXF9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMubW9kZWwzZCBwcm9wZXJ0eQoKM0Qg5qih5Z6L5pa55rOVCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbW9kZWwzZD86IElMSUJfRXh0ZW5kTGlicmFyeTNETW9kZWxGdW5jdGlvbnM7CmBgYAoKIyMjIHN5bWJvbAoKIyBJTElCXF9SZWdpc3RlckV4dGVuZExpYnJhcnlGdW5jdGlvbnMuc3ltYm9sIHByb3BlcnR5CgrnrKblj7fmlrnms5UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2w/OiBJTElCX0V4dGVuZExpYnJhcnlTeW1ib2xGdW5jdGlvbnM7CmBgYAo=
+# ILIB\_RegisterExtendLibraryFunctions interface
+
+外部库注册的方法集合
+
+## Signature
+
+```typescript
+interface ILIB_RegisterExtendLibraryFunctions
+```
+
+## Remarks
+
+按资源类型提供外部库方法，未提供的资源类型不会注册
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[cbb?](./ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ExtendLibraryCbbFunctions](./ILIB_ExtendLibraryCbbFunctions.md)
+
+</td><td>
+
+_(Optional)_ 复用模块方法
+
+</td></tr>
+<tr><td>
+
+[device?](./ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ExtendLibraryDeviceFunctions](./ILIB_ExtendLibraryDeviceFunctions.md)
+
+</td><td>
+
+_(Optional)_ 器件方法
+
+</td></tr>
+<tr><td>
+
+[footprint?](./ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ExtendLibraryFootprintFunctions](./ILIB_ExtendLibraryFootprintFunctions.md)
+
+</td><td>
+
+_(Optional)_ 封装方法
+
+</td></tr>
+<tr><td>
+
+[model3d?](./ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ExtendLibrary3DModelFunctions](./ILIB_ExtendLibrary3DModelFunctions.md)
+
+</td><td>
+
+_(Optional)_ 3D 模型方法
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ILIB_RegisterExtendLibraryFunctions.md)
+
+</td><td>
+
+</td><td>
+
+[ILIB\_ExtendLibrarySymbolFunctions](./ILIB_ExtendLibrarySymbolFunctions.md)
+
+</td><td>
+
+_(Optional)_ 符号方法
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Method Details
+
+### cbb
+
+# ILIB\_RegisterExtendLibraryFunctions.cbb property
+
+复用模块方法
+
+## Signature
+
+```typescript
+cbb?: ILIB_ExtendLibraryCbbFunctions;
+```
+
+### device
+
+# ILIB\_RegisterExtendLibraryFunctions.device property
+
+器件方法
+
+## Signature
+
+```typescript
+device?: ILIB_ExtendLibraryDeviceFunctions;
+```
+
+### footprint
+
+# ILIB\_RegisterExtendLibraryFunctions.footprint property
+
+封装方法
+
+## Signature
+
+```typescript
+footprint?: ILIB_ExtendLibraryFootprintFunctions;
+```
+
+### model3d
+
+# ILIB\_RegisterExtendLibraryFunctions.model3d property
+
+3D 模型方法
+
+## Signature
+
+```typescript
+model3d?: ILIB_ExtendLibrary3DModelFunctions;
+```
+
+### symbol
+
+# ILIB\_RegisterExtendLibraryFunctions.symbol property
+
+符号方法
+
+## Signature
+
+```typescript
+symbol?: ILIB_ExtendLibrarySymbolFunctions;
+```

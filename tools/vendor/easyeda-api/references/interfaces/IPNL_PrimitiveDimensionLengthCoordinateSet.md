@@ -1,1 +1,304 @@
-IyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0IGludGVyZmFjZQoK6ZW/5bqm5qCH5rOo5Z2Q5qCH6ZuGCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldApgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZGlyZWN0aW9uP10oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvbkxlbmd0aENvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX1ByaW1pdGl2ZURpbWVuc2lvbkRpcmVjdGlvbl0oLi4vZW51bXMvRVBOTF9QcmltaXRpdmVEaW1lbnNpb25EaXJlY3Rpb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDmtYvph4/mlrnlkJHvvIzkuI3kvKDnlLHnvJbovpHlmajmjInotbfngrkgLyDnu4jngrnmjqjmlq0KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRYXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK57uI54K5IFgg5Z2Q5qCH77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltlbmRZXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK57uI54K5IFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZWFzdXJlRW5kWD9dKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uI54K55rWL6YeP54K5IFgg5Z2Q5qCH77yIcHjvvInvvIzkuI3kvKDnlLHnvJbovpHlmajmjInpu5jorqTlgY/np7vorqHnrpcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZWFzdXJlRW5kWT9dKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57uI54K55rWL6YeP54K5IFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvInvvIzkuI3kvKDnlLHnvJbovpHlmajmjInpu5jorqTlgY/np7vorqHnrpcKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttZWFzdXJlU3RhcnRYP10oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvbkxlbmd0aENvb3JkaW5hdGVTZXQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDotbfngrnmtYvph4/ngrkgWCDlnZDmoIfvvIhweO+8ie+8jOS4jeS8oOeUsee8lui+keWZqOaMiem7mOiupOWBj+enu+iuoeeulwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW21lYXN1cmVTdGFydFk/XSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOi1t+eCuea1i+mHj+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJ77yM5LiN5Lyg55Sx57yW6L6R5Zmo5oyJ6buY6K6k5YGP56e76K6h566XCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb24/XSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaXi+i9rOinkuW6pu+8iOW6pu+8jOmAhuaXtumSiOS4uuato++8ie+8jOS4jeS8oOS4uiAwCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3RhcnRYXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK6LW354K5IFgg5Z2Q5qCH77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdGFydFldKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrotbfngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkaXJlY3Rpb24KCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5kaXJlY3Rpb24gcHJvcGVydHkKCua1i+mHj+aWueWQke+8jOS4jeS8oOeUsee8lui+keWZqOaMiei1t+eCuSAvIOe7iOeCueaOqOaWrQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmRpcmVjdGlvbj86IEVQTkxfUHJpbWl0aXZlRGltZW5zaW9uRGlyZWN0aW9uOwpgYGAKCiMjIyBlbmR4CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvbkxlbmd0aENvb3JkaW5hdGVTZXQuZW5kWCBwcm9wZXJ0eQoK57uI54K5IFgg5Z2Q5qCH77yIcHjvvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbmRYOiBudW1iZXI7CmBgYAoKIyMjIGVuZHkKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5lbmRZIHByb3BlcnR5Cgrnu4jngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVuZFk6IG51bWJlcjsKYGBgCgojIyMgbWVhc3VyZWVuZHgKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZWFzdXJlRW5kWCBwcm9wZXJ0eQoK57uI54K55rWL6YeP54K5IFgg5Z2Q5qCH77yIcHjvvInvvIzkuI3kvKDnlLHnvJbovpHlmajmjInpu5jorqTlgY/np7vorqHnrpcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZWFzdXJlRW5kWD86IG51bWJlcjsKYGBgCgojIyMgbWVhc3VyZWVuZHkKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5tZWFzdXJlRW5kWSBwcm9wZXJ0eQoK57uI54K55rWL6YeP54K5IFkg5Z2Q5qCH77yIcHjvvIzlkJHkuIrkuLrmraPvvInvvIzkuI3kvKDnlLHnvJbovpHlmajmjInpu5jorqTlgY/np7vorqHnrpcKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptZWFzdXJlRW5kWT86IG51bWJlcjsKYGBgCgojIyMgbWVhc3VyZXN0YXJ0eAoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0Lm1lYXN1cmVTdGFydFggcHJvcGVydHkKCui1t+eCuea1i+mHj+eCuSBYIOWdkOagh++8iHB477yJ77yM5LiN5Lyg55Sx57yW6L6R5Zmo5oyJ6buY6K6k5YGP56e76K6h566XCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWVhc3VyZVN0YXJ0WD86IG51bWJlcjsKYGBgCgojIyMgbWVhc3VyZXN0YXJ0eQoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25MZW5ndGhDb29yZGluYXRlU2V0Lm1lYXN1cmVTdGFydFkgcHJvcGVydHkKCui1t+eCuea1i+mHj+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJ77yM5LiN5Lyg55Sx57yW6L6R5Zmo5oyJ6buY6K6k5YGP56e76K6h566XCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWVhc3VyZVN0YXJ0WT86IG51bWJlcjsKYGBgCgojIyMgcm90YXRpb24KCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5yb3RhdGlvbiBwcm9wZXJ0eQoK5peL6L2s6KeS5bqm77yI5bqm77yM6YCG5pe26ZKI5Li65q2j77yJ77yM5LiN5Lyg5Li6IDAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyb3RhdGlvbj86IG51bWJlcjsKYGBgCgojIyMgc3RhcnR4CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvbkxlbmd0aENvb3JkaW5hdGVTZXQuc3RhcnRYIHByb3BlcnR5CgrotbfngrkgWCDlnZDmoIfvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN0YXJ0WDogbnVtYmVyOwpgYGAKCiMjIyBzdGFydHkKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTGVuZ3RoQ29vcmRpbmF0ZVNldC5zdGFydFkgcHJvcGVydHkKCui1t+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKc3RhcnRZOiBudW1iZXI7CmBgYAo=
+# IPNL\_PrimitiveDimensionLengthCoordinateSet interface
+
+长度标注坐标集
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveDimensionLengthCoordinateSet
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[direction?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_PrimitiveDimensionDirection](../enums/EPNL_PrimitiveDimensionDirection.md)
+
+</td><td>
+
+_(Optional)_ 测量方向，不传由编辑器按起点 / 终点推断
+
+</td></tr>
+<tr><td>
+
+[endX](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+终点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+[endY](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+终点 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+[measureEndX?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终点测量点 X 坐标（px），不传由编辑器按默认偏移计算
+
+</td></tr>
+<tr><td>
+
+[measureEndY?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 终点测量点 Y 坐标（px，向上为正），不传由编辑器按默认偏移计算
+
+</td></tr>
+<tr><td>
+
+[measureStartX?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起点测量点 X 坐标（px），不传由编辑器按默认偏移计算
+
+</td></tr>
+<tr><td>
+
+[measureStartY?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 起点测量点 Y 坐标（px，向上为正），不传由编辑器按默认偏移计算
+
+</td></tr>
+<tr><td>
+
+[rotation?](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度（度，逆时针为正），不传为 0
+
+</td></tr>
+<tr><td>
+
+[startX](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+起点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+[startY](./IPNL_PrimitiveDimensionLengthCoordinateSet.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+起点 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### direction
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.direction property
+
+测量方向，不传由编辑器按起点 / 终点推断
+
+## Signature
+
+```typescript
+direction?: EPNL_PrimitiveDimensionDirection;
+```
+
+### endx
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.endX property
+
+终点 X 坐标（px）
+
+## Signature
+
+```typescript
+endX: number;
+```
+
+### endy
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.endY property
+
+终点 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+endY: number;
+```
+
+### measureendx
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.measureEndX property
+
+终点测量点 X 坐标（px），不传由编辑器按默认偏移计算
+
+## Signature
+
+```typescript
+measureEndX?: number;
+```
+
+### measureendy
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.measureEndY property
+
+终点测量点 Y 坐标（px，向上为正），不传由编辑器按默认偏移计算
+
+## Signature
+
+```typescript
+measureEndY?: number;
+```
+
+### measurestartx
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.measureStartX property
+
+起点测量点 X 坐标（px），不传由编辑器按默认偏移计算
+
+## Signature
+
+```typescript
+measureStartX?: number;
+```
+
+### measurestarty
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.measureStartY property
+
+起点测量点 Y 坐标（px，向上为正），不传由编辑器按默认偏移计算
+
+## Signature
+
+```typescript
+measureStartY?: number;
+```
+
+### rotation
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.rotation property
+
+旋转角度（度，逆时针为正），不传为 0
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### startx
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.startX property
+
+起点 X 坐标（px）
+
+## Signature
+
+```typescript
+startX: number;
+```
+
+### starty
+
+# IPNL\_PrimitiveDimensionLengthCoordinateSet.startY property
+
+起点 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+startY: number;
+```

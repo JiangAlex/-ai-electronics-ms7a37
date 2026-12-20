@@ -1,1 +1,10 @@
-Ly8gUGFyYW1ldHJpYyBlbmNsb3N1cmUgdGVzdCAoc3BlYyDCpzExLjMpLiBBbGwgcGFyYW1ldGVycyBpbiBvbmUgcGxhY2UuCm91dGVyID0gWzYwLCAzNSwgMTJdOyAgIC8vIG1tLCBvdXRlciBzaXplCndhbGwgID0gMS42OyAgICAgICAgICAgIC8vIG1tCnVzYl93ID0gOS4wOyB1c2JfaCA9IDMuNTsKCmRpZmZlcmVuY2UoKSB7CiAgY3ViZShvdXRlcik7CiAgdHJhbnNsYXRlKFt3YWxsLCB3YWxsLCB3YWxsXSkgY3ViZShbb3V0ZXJbMF0tMip3YWxsLCBvdXRlclsxXS0yKndhbGwsIG91dGVyWzJdXSk7CiAgdHJhbnNsYXRlKFstMSwgKG91dGVyWzFdLXVzYl93KS8yLCB3YWxsKzFdKSBjdWJlKFt3YWxsKzIsIHVzYl93LCB1c2JfaF0pOwp9Cg==
+// Parametric enclosure test (spec §11.3). All parameters in one place.
+outer = [60, 35, 12];   // mm, outer size
+wall  = 1.6;            // mm
+usb_w = 9.0; usb_h = 3.5;
+
+difference() {
+  cube(outer);
+  translate([wall, wall, wall]) cube([outer[0]-2*wall, outer[1]-2*wall, outer[2]]);
+  translate([-1, (outer[1]-usb_w)/2, wall+1]) cube([wall+2, usb_w, usb_h]);
+}

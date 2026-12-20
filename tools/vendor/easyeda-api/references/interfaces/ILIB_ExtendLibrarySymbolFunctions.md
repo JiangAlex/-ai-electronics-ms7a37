@@ -1,1 +1,91 @@
-IyBJTElCXF9FeHRlbmRMaWJyYXJ5U3ltYm9sRnVuY3Rpb25zIGludGVyZmFjZQoKRXh0ZXJuYWwgbGlicmFyeSBzeW1ib2wgZnVuY3Rpb25zCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElMSUJfRXh0ZW5kTGlicmFyeVN5bWJvbEZ1bmN0aW9ucyBleHRlbmRzIElMSUJfRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucwpgYGAKKipFeHRlbmRzOioqIFtJTElCXF9FeHRlbmRMaWJyYXJ5RnVuY3Rpb25zXSguL0lMSUJfRXh0ZW5kTGlicmFyeUZ1bmN0aW9ucy5tZCkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbZ2V0TGlzdF0oLi9JTElCX0V4dGVuZExpYnJhcnlTeW1ib2xGdW5jdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKHByb3BzOiBbSUxJQlxfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5XSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5Lm1kKTwhLS0gLS0+Jmx0O3sgc3ltYm9sVHlwZT86IFtFTElCXF9TeW1ib2xUeXBlXSguLi9lbnVtcy9FTElCX1N5bWJvbFR5cGUubWQpIH0mZ3Q7KSA9Jmd0OyBQcm9taXNlJmx0O1tJTElCXF9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0XSguL0lMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFJlc3VsdC5tZCk8IS0tIC0tPiZsdDtbSUxJQlxfRXh0ZW5kTGlicmFyeUl0ZW1dKC4vSUxJQl9FeHRlbmRMaWJyYXJ5SXRlbS5tZCkgJmFtcDsgW0lMSUJcX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHREYXRhTGluZV0oLi9JTElCX0V4dGVuZExpYnJhcnlTZWFyY2hSZXN1bHREYXRhTGluZS5tZCkgJmFtcDsgeyBzeW1ib2xUeXBlOiBbRUxJQlxfU3ltYm9sVHlwZV0oLi4vZW51bXMvRUxJQl9TeW1ib2xUeXBlLm1kKSB9Jmd0OyZndDsKCjwvdGQ+PHRkPgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2dldFN1cHBvcnRlZFN5bWJvbFR5cGVzXSguL0lMSUJfRXh0ZW5kTGlicmFyeVN5bWJvbEZ1bmN0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgooKSA9Jmd0OyBQcm9taXNlJmx0O0FycmF5Jmx0O1tFTElCXF9TeW1ib2xUeXBlXSguLi9lbnVtcy9FTElCX1N5bWJvbFR5cGUubWQpPCEtLSAtLT4mZ3Q7Jmd0OwoKPC90ZD48dGQ+Cgrojrflj5bmlK/mjIHnmoTnrKblj7fnsbvlnosKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZ2V0bGlzdAoKIyBJTElCXF9FeHRlbmRMaWJyYXJ5U3ltYm9sRnVuY3Rpb25zLmdldExpc3QgcHJvcGVydHkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApnZXRMaXN0OiAocHJvcHM6IElMSUJfRXh0ZW5kTGlicmFyeVNlYXJjaFByb3BlcnR5PHsgc3ltYm9sVHlwZT86IEVMSUJfU3ltYm9sVHlwZSB9PikgPT4KCVByb21pc2U8CgkJSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0PAoJCQlJTElCX0V4dGVuZExpYnJhcnlJdGVtCgkJCSYgSUxJQl9FeHRlbmRMaWJyYXJ5U2VhcmNoUmVzdWx0RGF0YUxpbmUgJiB7IHN5bWJvbFR5cGU6IEVMSUJfU3ltYm9sVHlwZSB9CgkJPgoJPjsKYGBgCgojIyMgZ2V0c3VwcG9ydGVkc3ltYm9sdHlwZXMKCiMgSUxJQlxfRXh0ZW5kTGlicmFyeVN5bWJvbEZ1bmN0aW9ucy5nZXRTdXBwb3J0ZWRTeW1ib2xUeXBlcyBwcm9wZXJ0eQoK6I635Y+W5pSv5oyB55qE56ym5Y+357G75Z6LCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZ2V0U3VwcG9ydGVkU3ltYm9sVHlwZXM6ICgpID0+IFByb21pc2U8QXJyYXk8RUxJQl9TeW1ib2xUeXBlPj47CmBgYAo=
+# ILIB\_ExtendLibrarySymbolFunctions interface
+
+External library symbol functions
+
+## Signature
+
+```typescript
+interface ILIB_ExtendLibrarySymbolFunctions extends ILIB_ExtendLibraryFunctions
+```
+**Extends:** [ILIB\_ExtendLibraryFunctions](./ILIB_ExtendLibraryFunctions.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[getList](./ILIB_ExtendLibrarySymbolFunctions.md)
+
+</td><td>
+
+</td><td>
+
+(props: [ILIB\_ExtendLibrarySearchProperty](./ILIB_ExtendLibrarySearchProperty.md)<!-- -->&lt;{ symbolType?: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md) }&gt;) =&gt; Promise&lt;[ILIB\_ExtendLibrarySearchResult](./ILIB_ExtendLibrarySearchResult.md)<!-- -->&lt;[ILIB\_ExtendLibraryItem](./ILIB_ExtendLibraryItem.md) &amp; [ILIB\_ExtendLibrarySearchResultDataLine](./ILIB_ExtendLibrarySearchResultDataLine.md) &amp; { symbolType: [ELIB\_SymbolType](../enums/ELIB_SymbolType.md) }&gt;&gt;
+
+</td><td>
+
+</td></tr>
+<tr><td>
+
+[getSupportedSymbolTypes](./ILIB_ExtendLibrarySymbolFunctions.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; Promise&lt;Array&lt;[ELIB\_SymbolType](../enums/ELIB_SymbolType.md)<!-- -->&gt;&gt;
+
+</td><td>
+
+获取支持的符号类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### getlist
+
+# ILIB\_ExtendLibrarySymbolFunctions.getList property
+
+## Signature
+
+```typescript
+getList: (props: ILIB_ExtendLibrarySearchProperty<{ symbolType?: ELIB_SymbolType }>) =>
+	Promise<
+		ILIB_ExtendLibrarySearchResult<
+			ILIB_ExtendLibraryItem
+			& ILIB_ExtendLibrarySearchResultDataLine & { symbolType: ELIB_SymbolType }
+		>
+	>;
+```
+
+### getsupportedsymboltypes
+
+# ILIB\_ExtendLibrarySymbolFunctions.getSupportedSymbolTypes property
+
+获取支持的符号类型
+
+## Signature
+
+```typescript
+getSupportedSymbolTypes: () => Promise<Array<ELIB_SymbolType>>;
+```

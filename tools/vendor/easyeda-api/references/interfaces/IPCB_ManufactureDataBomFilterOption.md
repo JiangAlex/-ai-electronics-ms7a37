@@ -1,1 +1,88 @@
-IyBJUENCXF9NYW51ZmFjdHVyZURhdGFCb21GaWx0ZXJPcHRpb24gaW50ZXJmYWNlCgpCT00g6L+H5ruk6KeE5YiZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfTWFudWZhY3R1cmVEYXRhQm9tRmlsdGVyT3B0aW9uCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltpbmNsdWRlVmFsdWVdKC4vSVBDQl9NYW51ZmFjdHVyZURhdGFCb21GaWx0ZXJPcHRpb24ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbiBcfCBzdHJpbmcKCjwvdGQ+PHRkPgoK5Yy56YWN55qE5YC877yMYHByb3BlcnR5YCDkuLogYEFkZCBpbnRvIEJPTWA8IS0tIC0tPuOAgWBDb252ZXJ0IHRvIFBDQmAg5pe25Y+WIGAneWVzJ2A8IS0tIC0tPuOAgWAnbm8nYCDmiJbluIPlsJTlgLzvvIhgdHJ1ZWAg562J5Lu35LqOIGAneWVzJ2A8IS0tIC0tPu+8ie+8jOWFtuS9meinhOWImeWPluWtl+espuS4sgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3Byb3BlcnR5XSguL0lQQ0JfTWFudWZhY3R1cmVEYXRhQm9tRmlsdGVyT3B0aW9uLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+Cgrop4TliJnlkI3np7DvvIzlpoIgYEFkZCBpbnRvIEJPTWA8IS0tIC0tPuOAgWBDb252ZXJ0IHRvIFBDQmA8IS0tIC0tPu+8jOWFtuS9meWPluWAvOmhu+S4uiBCT00g6buY6K6k6L+H5ruk6KeE5YiZ5LmL5LiACgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGluY2x1ZGV2YWx1ZQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFCb21GaWx0ZXJPcHRpb24uaW5jbHVkZVZhbHVlIHByb3BlcnR5CgrljLnphY3nmoTlgLzvvIxgcHJvcGVydHlgIOS4uiBgQWRkIGludG8gQk9NYDwhLS0gLS0+44CBYENvbnZlcnQgdG8gUENCYCDml7blj5YgYCd5ZXMnYDwhLS0gLS0+44CBYCdubydgIOaIluW4g+WwlOWAvO+8iGB0cnVlYCDnrYnku7fkuo4gYCd5ZXMnYDwhLS0gLS0+77yJ77yM5YW25L2Z6KeE5YiZ5Y+W5a2X56ym5LiyCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW5jbHVkZVZhbHVlOiBib29sZWFuIHwgc3RyaW5nOwpgYGAKCiMjIyBwcm9wZXJ0eQoKIyBJUENCXF9NYW51ZmFjdHVyZURhdGFCb21GaWx0ZXJPcHRpb24ucHJvcGVydHkgcHJvcGVydHkKCuinhOWImeWQjeensO+8jOWmgiBgQWRkIGludG8gQk9NYDwhLS0gLS0+44CBYENvbnZlcnQgdG8gUENCYDwhLS0gLS0+77yM5YW25L2Z5Y+W5YC86aG75Li6IEJPTSDpu5jorqTov4fmu6Top4TliJnkuYvkuIAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApwcm9wZXJ0eTogc3RyaW5nOwpgYGAK
+# IPCB\_ManufactureDataBomFilterOption interface
+
+BOM 过滤规则
+
+## Signature
+
+```typescript
+interface IPCB_ManufactureDataBomFilterOption
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[includeValue](./IPCB_ManufactureDataBomFilterOption.md)
+
+</td><td>
+
+</td><td>
+
+boolean \| string
+
+</td><td>
+
+匹配的值，`property` 为 `Add into BOM`<!-- -->、`Convert to PCB` 时取 `'yes'`<!-- -->、`'no'` 或布尔值（`true` 等价于 `'yes'`<!-- -->），其余规则取字符串
+
+</td></tr>
+<tr><td>
+
+[property](./IPCB_ManufactureDataBomFilterOption.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+规则名称，如 `Add into BOM`<!-- -->、`Convert to PCB`<!-- -->，其余取值须为 BOM 默认过滤规则之一
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### includevalue
+
+# IPCB\_ManufactureDataBomFilterOption.includeValue property
+
+匹配的值，`property` 为 `Add into BOM`<!-- -->、`Convert to PCB` 时取 `'yes'`<!-- -->、`'no'` 或布尔值（`true` 等价于 `'yes'`<!-- -->），其余规则取字符串
+
+## Signature
+
+```typescript
+includeValue: boolean | string;
+```
+
+### property
+
+# IPCB\_ManufactureDataBomFilterOption.property property
+
+规则名称，如 `Add into BOM`<!-- -->、`Convert to PCB`<!-- -->，其余取值须为 BOM 默认过滤规则之一
+
+## Signature
+
+```typescript
+property: string;
+```

@@ -1,1 +1,115 @@
-IyBWaXJ0dWFsU2Nyb2xsQ29uZmlnIGludGVyZmFjZQoK6Jma5ouf5rua5Yqo6YWN572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIFZpcnR1YWxTY3JvbGxDb25maWcKYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW29uU2Nyb2xsVG9FbmQ/XSguL1ZpcnR1YWxTY3JvbGxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKKCkgPSZndDsgdm9pZAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5rua5Yqo5Yiw5bqV6YOo6YCa55+lCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3ZlcnNjYW4/XSguL1ZpcnR1YWxTY3JvbGxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDpooTmuLLmn5PooYzmlbDvvIjkuIrkuIvlkITvvInvvIzpu5jorqQgMTAKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY3JvbGxFbmRUaHJlc2hvbGQ/XSguL1ZpcnR1YWxTY3JvbGxDb25maWcubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDop6blj5Egb25TY3JvbGxUb0VuZCDnmoTot53lupXpmIjlgLzvvIzpu5jorqQgMjAwCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIG9uc2Nyb2xsdG9lbmQKCiMgVmlydHVhbFNjcm9sbENvbmZpZy5vblNjcm9sbFRvRW5kIHByb3BlcnR5Cgrmu5rliqjliLDlupXpg6jpgJrnn6UKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvblNjcm9sbFRvRW5kPzogKCkgPT4gdm9pZDsKYGBgCgojIyMgb3ZlcnNjYW4KCiMgVmlydHVhbFNjcm9sbENvbmZpZy5vdmVyc2NhbiBwcm9wZXJ0eQoK6aKE5riy5p+T6KGM5pWw77yI5LiK5LiL5ZCE77yJ77yM6buY6K6kIDEwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3ZlcnNjYW4/OiBudW1iZXI7CmBgYAoKIyMjIHNjcm9sbGVuZHRocmVzaG9sZAoKIyBWaXJ0dWFsU2Nyb2xsQ29uZmlnLnNjcm9sbEVuZFRocmVzaG9sZCBwcm9wZXJ0eQoK6Kem5Y+RIG9uU2Nyb2xsVG9FbmQg55qE6Led5bqV6ZiI5YC877yM6buY6K6kIDIwMAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnNjcm9sbEVuZFRocmVzaG9sZD86IG51bWJlcjsKYGBgCg==
+# VirtualScrollConfig interface
+
+虚拟滚动配置
+
+## Signature
+
+```typescript
+interface VirtualScrollConfig
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[onScrollToEnd?](./VirtualScrollConfig.md)
+
+</td><td>
+
+</td><td>
+
+() =&gt; void
+
+</td><td>
+
+_(Optional)_ 滚动到底部通知
+
+</td></tr>
+<tr><td>
+
+[overscan?](./VirtualScrollConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 预渲染行数（上下各），默认 10
+
+</td></tr>
+<tr><td>
+
+[scrollEndThreshold?](./VirtualScrollConfig.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 触发 onScrollToEnd 的距底阈值，默认 200
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### onscrolltoend
+
+# VirtualScrollConfig.onScrollToEnd property
+
+滚动到底部通知
+
+## Signature
+
+```typescript
+onScrollToEnd?: () => void;
+```
+
+### overscan
+
+# VirtualScrollConfig.overscan property
+
+预渲染行数（上下各），默认 10
+
+## Signature
+
+```typescript
+overscan?: number;
+```
+
+### scrollendthreshold
+
+# VirtualScrollConfig.scrollEndThreshold property
+
+触发 onScrollToEnd 的距底阈值，默认 200
+
+## Signature
+
+```typescript
+scrollEndThreshold?: number;
+```

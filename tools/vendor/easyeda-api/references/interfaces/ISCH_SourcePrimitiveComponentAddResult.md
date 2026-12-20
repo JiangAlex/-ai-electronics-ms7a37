@@ -1,1 +1,62 @@
-IyBJU0NIXF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRSZXN1bHQgaW50ZXJmYWNlCgrlmajku7bmlL7nva7nu5PmnpwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRSZXN1bHQgZXh0ZW5kcyBJU0NIX1NvdXJjZVByaW1pdGl2ZVJlc3VsdApgYGAKKipFeHRlbmRzOioqIFtJU0NIXF9Tb3VyY2VQcmltaXRpdmVSZXN1bHRdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVSZXN1bHQubWQpCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2Rlc2lnbmF0b3JdKC4vSVNDSF9Tb3VyY2VQcmltaXRpdmVDb21wb25lbnRBZGRSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nCgo8L3RkPjx0ZD4KCuS9jeWPtwoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBkZXNpZ25hdG9yCgojIElTQ0hcX1NvdXJjZVByaW1pdGl2ZUNvbXBvbmVudEFkZFJlc3VsdC5kZXNpZ25hdG9yIHByb3BlcnR5CgrkvY3lj7cKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yOiBzdHJpbmc7CmBgYAo=
+# ISCH\_SourcePrimitiveComponentAddResult interface
+
+器件放置结果
+
+## Signature
+
+```typescript
+interface ISCH_SourcePrimitiveComponentAddResult extends ISCH_SourcePrimitiveResult
+```
+**Extends:** [ISCH\_SourcePrimitiveResult](./ISCH_SourcePrimitiveResult.md)
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[designator](./ISCH_SourcePrimitiveComponentAddResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+位号
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### designator
+
+# ISCH\_SourcePrimitiveComponentAddResult.designator property
+
+位号
+
+## Signature
+
+```typescript
+designator: string;
+```

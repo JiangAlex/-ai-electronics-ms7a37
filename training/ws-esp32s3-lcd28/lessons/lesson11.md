@@ -1,1 +1,63 @@
-IyDnrKwgMTEg6Kqy77ya6Z+z6KiKCgrlhYjopIfnv5IgYGxlc3NvbjAwX3Rvb2xzLm1kYO+8iDAuMiDlkbzlj6vmoLzlvI/jgIEwLjYg5a6M5oiQ5qiZ5rqW44CBMC44IOWkseaVl+imj+WJh++8ieOAguesrCAxIOiqsuWIsOesrCAxMCDoqrLlt7LpgJrpgY7vvIzpgqPkupvljYDloYrkuI3opoHli5XjgIIKCiMjIDExLjEg6YCZ5aGK6Zu76Lev5Zyo5YGa5LuA6bq8Cgrpn7PoqIrvvJpVOCBQQ001MTAxQe+8iEkyUyBEQUPvvInmioogSU8g55qEIEkyUyDovYnmiJDpoZ7mr5TvvIxVNyBBUEEyMDY477yI5ZaH5Y+t5Yqf5pS+77yJ5o6oIEo5IOWWh+WPreaOpemgre+8mzVWX1BDTSDnlLEgUjgg5b6eIFZDQyDlvJXlhaXvvIxHR05EIOaYr+mfs+ioiuWcsO+8jFI1MyDmmK/pn7Pph4/lj6/ororpm7vpmLvjgIIKCuWPg+iAg+Wclu+8mmByZWZlcmVuY2Uvd3NfZ3JpZC5wbmdg77yI5a6Y5pa55Y6f55CG5ZyW77yJ44CCCgojIyAxMS4yIOWFg+S7tu+8iOiAgeW4q+W3suafpeaWmeiZn+OAgeW3suWcqOiAgeW4q+WwiOahiOWvpua4rOaOpeiFs+iIh+aWueWQke+8iQoK5pys6KqyIDMxIOWAi+WFg+S7tu+8jOWNgOWfnyB4IDMwMOKAkzYzMDDjgIF5IC0xMjLigJMxMjDjgIIKCnwg5L2N6JmfIHwg5YC8IHwg5paZ6JmfIHwg5L2N572uIHwgcm90IHwg5YKZ6Ki7IHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFU4IHwgUENNNTEwMUFQV1IgfCBDMjY2NzAyNCB8ICg0NjAsIDApIHwgMCB8ICB8CnwgVTcgfCBBUEEyMDY4S0FJLVRSRyB8IEMxMTE0NyB8ICg4NTAsIC0yMCkgfCAwIHwgIHwKfCBKOSB8IDEuMjUgNFDvvIjlloflj63vvIkgfCBDMjk0MTIzMyB8ICgxMTkwLCAwKSB8IDAgfCAgfAp8IFIzIHwgMFIgfCBDMTcxNjggfCAoMTM2MCwgMzApIHwgMjcwIHwgIHwKfCBSOCB8IDBSIHwgQzE3MTY4IHwgKDE0NjAsIDMwKSB8IDI3MCB8ICB8CnwgUjM2IHwgMTBLIHwgQzI1NzQ0IHwgKDE1NjAsIDMwKSB8IDI3MCB8ICB8CnwgUjQ2IHwgMUsgfCBDMTE3MDIgfCAoMTY2MCwgMzApIHwgMjcwIHwgIHwKfCBSNDcgfCAxSyB8IEMxMTcwMiB8ICgxNzYwLCAzMCkgfCA5MCB8IOWumOaWuSBOQy8xS++8jOaUviAxSyB8CnwgUjQ4IHwgMTBLIHwgQzI1NzQ0IHwgKDE4NjAsIDMwKSB8IDI3MCB8ICB8CnwgUjQ5IHwgNDcwUiB8IEMyNTExNyB8ICgyMTAwLCA1MCkgfCAwIHwgIHwKfCBSNTAgfCAxSyB8IEMxMTcwMiB8ICgyMzEwLCAzMCkgfCAyNzAgfCDlkIwgUjQ3IHwKfCBSNTEgfCA0NzBSIHwgQzI1MTE3IHwgKDI1NTAsIDUwKSB8IDAgfCAgfAp8IFI1MyB8IDEwSyBwb3QgfCBDNTA0NyB8ICgyODcwLCAzMCkgfCAwIHwg5a6Y5pa5IDEwSyDlj6/ororpm7vpmLvvvIznlKggMzM2MlAgQzUwNDcgfAp8IFI1NCB8IDFLIHwgQzExNzAyIHwgKDMwNzAsIDMwKSB8IDI3MCB8IOWQjCBSNDcgfAp8IFI1NSB8IDJLIHwgQzQxMDkgfCAoMzE3MCwgMzApIHwgMjcwIHwgIHwKfCBDMzEgfCA0N3VGIHwgQzE4ODA5NjggfCAoMzI3MCwgMzApIHwgMjcwIHwgNDd1RiDnlKggMDgwNSBDMTg4MDk2OCB8CnwgQzMyIHwgMTAwbkYgfCBDMzA3MzMxIHwgKDMzNzAsIDMwKSB8IDI3MCB8ICB8CnwgQzMzIHwgMTAwbkYgfCBDMzA3MzMxIHwgKDM2MDAsIDUwKSB8IDAgfCAgfAp8IEMzNCB8IDEwMG5GIHwgQzMwNzMzMSB8ICgzODIwLCAzMCkgfCA5MCB8ICB8CnwgQzM1IHwgMXVGIHwgQzUyOTIzIHwgKDM5MjAsIDMwKSB8IDkwIHwgIHwKfCBDMzYgfCAxMHVGIHwgQzE5NzAyIHwgKDQwMjAsIDMwKSB8IDI3MCB8ICB8CnwgQzM3IHwgMTAwbkYgfCBDMzA3MzMxIHwgKDQxMjAsIDMwKSB8IDI3MCB8ICB8CnwgQzM4IHwgMTAwbkYgfCBDMzA3MzMxIHwgKDQzNjAsIDUwKSB8IDAgfCAgfAp8IEMzOSB8IDIuMnVGIHwgQzEyNTMwIHwgKDQ2ODAsIDUwKSB8IDAgfCAgfAp8IEM0MCB8IDEwMG5GIHwgQzMwNzMzMSB8ICg0OTAwLCAzMCkgfCAyNzAgfCAgfAp8IEM0MSB8IDIuMnVGIHwgQzEyNTMwIHwgKDUwMDAsIDMwKSB8IDkwIHwgIHwKfCBDNDIgfCAyLjJ1RiB8IEMxMjUzMCB8ICg1MTAwLCAzMCkgfCAyNzAgfCAgfAp8IEM0MyB8IDEwMG5GIHwgQzMwNzMzMSB8ICg1MjAwLCAzMCkgfCAyNzAgfCAgfAp8IEM0NCB8IDEwdUYgfCBDMTk3MDIgfCAoNTMwMCwgMzApIHwgMjcwIHwgIHwKfCBDNDUgfCAyLjJuRiB8IEMyMTcxOTI0IHwgKDU0MDAsIDMwKSB8IDkwIHwgIHwKfCBDNDYgfCAyLjJuRiB8IEMyMTcxOTI0IHwgKDU1MDAsIDMwKSB8IDkwIHwgIHwKCuaOpee3mu+8iOavj+aUr+iFs+aOpeWTquainee2sui3r+OAgeWTquS6m+iFs+epuuaOpe+8ieW3sue2k+Wvq+WcqOiAgeW4q+eahOeoi+W8j+ijoe+8jOS+neWumOaWueWOn+eQhuWclueUoueUn++8jOiAgeW4q+W3suWcqOiAgeW4q+WwiOahiOmAkOiFs+mpl+itiemBjuOAgumDqOWIhuWFg+S7tueahCBFYXN5RURBIOiFs+iZn+i3n+WumOaWueS4jeWQjO+8iOS+i+WmgiBVU0ItQyDnmoQgQTFCMTLjgIHmjqXpoK3lm7rlrprohbPjgIHkuozmpbXpq5QgMS8yIOiFs+ebuOWPje+8ie+8jOiAgeW4q+aJueaUueaZguacg+aPm+eul++8jOS9oOS4jeeUqOiZleeQhuOAggoKIyMgMTEuMyDkvaDopoHlgZrnmoTkuosKCjEuICoq6ZaL5bCI5qGIKirvvIgwLjLjgIzplovnt7Tnv5LlsIjmoYjjgI3vvInvvIzoqJjkuIsgc2Vzc2lvbklk44CCCjIuICoqYGluaXRfZG9jcy5qc2AqKu+8jOeiuuiqjSBgcGFnZVV1aWRgIOaYryBgNjNmNDc5MTQyZDU5N2NkZGDjgIIKMy4gKirkvp3luo/ln7fooYzpgJkgNCDlgIvnqIvlvI8qKu+8iOavj+WAi+mDveimgeWbnuWCsyBgbWlzbWF0Y2hlczogW11gIOaJjeWBmuS4i+S4gOWAi++8m+S4jeimgeaUuSBhcmdz44CB5LiN6KaB6Ieq5bex5Yqg5YWD5Lu277yJ77yaCiAgIDEuIGB7InBhdGgiOiAiaW52b2tlIiwgImlucHV0IjogeyJzZXNzaW9uIjogIjxzZXNzaW9uSWQ+IiwgImNvZGVGaWxlIjogIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3RyYWluaW5nL3dzLWVzcDMyczMtbGNkMjgvbGVzc29ucy9jb2RlL2xlc3NvbjExX3BhcnQxLmpzIiwgImFyZ3MiOiB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9LCAidGltZW91dCI6IDE3MDAwMH19YAogICAyLiBgeyJwYXRoIjogImludm9rZSIsICJpbnB1dCI6IHsic2Vzc2lvbiI6ICI8c2Vzc2lvbklkPiIsICJjb2RlRmlsZSI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90cmFpbmluZy93cy1lc3AzMnMzLWxjZDI4L2xlc3NvbnMvY29kZS9sZXNzb24xMV9wYXJ0Mi5qcyIsICJhcmdzIjogeyJwYWdlIjogIjYzZjQ3OTE0MmQ1OTdjZGQifSwgInRpbWVvdXQiOiAxNzAwMDB9fWAKICAgMy4gYHsicGF0aCI6ICJpbnZva2UiLCAiaW5wdXQiOiB7InNlc3Npb24iOiAiPHNlc3Npb25JZD4iLCAiY29kZUZpbGUiOiAiL2hvbWUvYWxleF9jaGlhbmcvYWktZWxlY3Ryb25pY3MvdHJhaW5pbmcvd3MtZXNwMzJzMy1sY2QyOC9sZXNzb25zL2NvZGUvbGVzc29uMTFfcGFydDMuanMiLCAiYXJncyI6IHsicGFnZSI6ICI2M2Y0NzkxNDJkNTk3Y2RkIn0sICJ0aW1lb3V0IjogMTcwMDAwfX1gCiAgIDQuIGB7InBhdGgiOiAiaW52b2tlIiwgImlucHV0IjogeyJzZXNzaW9uIjogIjxzZXNzaW9uSWQ+IiwgImNvZGVGaWxlIjogIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzL3RyYWluaW5nL3dzLWVzcDMyczMtbGNkMjgvbGVzc29ucy9jb2RlL2xlc3NvbjExX3BhcnQ0LmpzIiwgImFyZ3MiOiB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9LCAidGltZW91dCI6IDE3MDAwMH19YAo0LiAqKuaqouafpSoq77yaYGNoZWNrLmpzYO+8iGB7InBhZ2UiOiAiNjNmNDc5MTQyZDU5N2NkZCJ9YO+8ie+8jOeiuuiqjSBgc2hvcnRlZGAgPSAw44CC57ay6Lev5Y+q5pyJ5LiA56uv55qEIGBTSE9XREFORExJTkdgIOWcqOWIpeeahOWNgOWhiueVq+WlveS5i+WJjeaYr+ato+W4uOeahO+8m+WFtuS7luitpuWRiuimgeWvq+WHuuS+huOAggo1LiAqKumXnCBzZXNzaW9uKirvvIznhafnrKwgMCDoqrIgMC42IOWbnuWgse+8iOaWmeiZn+Whq+S4iuihqOWNs+WPr++8ieOAggoK5Ye654++6Yyv6Kqk77ya54WnIDAuOO+8jOWQjOS4gOWAi+mMr+iqpCAyIOasoeWwseWBnO+8jOWbnuWgsemMr+iqpOS7o+eivOiIh+WOn+aWh+OAgueoi+W8j+WbniBgZGVzaWduYXRvciBkaWQgbm90IHN0aWNrYCDmiJYgYGlzIGFscmVhZHkgb24gdGhlIHBhZ2VgIOaZguS5n+WBnOS4i+WbnuWgse+8jOS4jeimgeiHquW3sSBjbGVhcl9yZWdpb27jgIIK
+# 第 11 課：音訊
+
+先複習 `lesson00_tools.md`（0.2 呼叫格式、0.6 完成標準、0.8 失敗規則）。第 1 課到第 10 課已通過，那些區塊不要動。
+
+## 11.1 這塊電路在做什麼
+
+音訊：U8 PCM5101A（I2S DAC）把 IO 的 I2S 轉成類比，U7 APA2068（喇叭功放）推 J9 喇叭接頭；5V_PCM 由 R8 從 VCC 引入，GGND 是音訊地，R53 是音量可變電阻。
+
+參考圖：`reference/ws_grid.png`（官方原理圖）。
+
+## 11.2 元件（老師已查料號、已在老師專案實測接腳與方向）
+
+本課 31 個元件，區域 x 300–6300、y -122–120。
+
+| 位號 | 值 | 料號 | 位置 | rot | 備註 |
+|---|---|---|---|---|---|
+| U8 | PCM5101APWR | C2667024 | (460, 0) | 0 |  |
+| U7 | APA2068KAI-TRG | C11147 | (850, -20) | 0 |  |
+| J9 | 1.25 4P（喇叭） | C2941233 | (1190, 0) | 0 |  |
+| R3 | 0R | C17168 | (1360, 30) | 270 |  |
+| R8 | 0R | C17168 | (1460, 30) | 270 |  |
+| R36 | 10K | C25744 | (1560, 30) | 270 |  |
+| R46 | 1K | C11702 | (1660, 30) | 270 |  |
+| R47 | 1K | C11702 | (1760, 30) | 90 | 官方 NC/1K，放 1K |
+| R48 | 10K | C25744 | (1860, 30) | 270 |  |
+| R49 | 470R | C25117 | (2100, 50) | 0 |  |
+| R50 | 1K | C11702 | (2310, 30) | 270 | 同 R47 |
+| R51 | 470R | C25117 | (2550, 50) | 0 |  |
+| R53 | 10K pot | C5047 | (2870, 30) | 0 | 官方 10K 可變電阻，用 3362P C5047 |
+| R54 | 1K | C11702 | (3070, 30) | 270 | 同 R47 |
+| R55 | 2K | C4109 | (3170, 30) | 270 |  |
+| C31 | 47uF | C1880968 | (3270, 30) | 270 | 47uF 用 0805 C1880968 |
+| C32 | 100nF | C307331 | (3370, 30) | 270 |  |
+| C33 | 100nF | C307331 | (3600, 50) | 0 |  |
+| C34 | 100nF | C307331 | (3820, 30) | 90 |  |
+| C35 | 1uF | C52923 | (3920, 30) | 90 |  |
+| C36 | 10uF | C19702 | (4020, 30) | 270 |  |
+| C37 | 100nF | C307331 | (4120, 30) | 270 |  |
+| C38 | 100nF | C307331 | (4360, 50) | 0 |  |
+| C39 | 2.2uF | C12530 | (4680, 50) | 0 |  |
+| C40 | 100nF | C307331 | (4900, 30) | 270 |  |
+| C41 | 2.2uF | C12530 | (5000, 30) | 90 |  |
+| C42 | 2.2uF | C12530 | (5100, 30) | 270 |  |
+| C43 | 100nF | C307331 | (5200, 30) | 270 |  |
+| C44 | 10uF | C19702 | (5300, 30) | 270 |  |
+| C45 | 2.2nF | C2171924 | (5400, 30) | 90 |  |
+| C46 | 2.2nF | C2171924 | (5500, 30) | 90 |  |
+
+接線（每支腳接哪條網路、哪些腳空接）已經寫在老師的程式裡，依官方原理圖產生，老師已在老師專案逐腳驗證過。部分元件的 EasyEDA 腳號跟官方不同（例如 USB-C 的 A1B12、接頭固定腳、二極體 1/2 腳相反），老師批改時會換算，你不用處理。
+
+## 11.3 你要做的事
+
+1. **開專案**（0.2「開練習專案」），記下 sessionId。
+2. **`init_docs.js`**，確認 `pageUuid` 是 `63f479142d597cdd`。
+3. **依序執行這 4 個程式**（每個都要回傳 `mismatches: []` 才做下一個；不要改 args、不要自己加元件）：
+   1. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson11_part1.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   2. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson11_part2.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   3. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson11_part3.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+   4. `{"path": "invoke", "input": {"session": "<sessionId>", "codeFile": "/home/alex_chiang/ai-electronics/training/ws-esp32s3-lcd28/lessons/code/lesson11_part4.js", "args": {"page": "63f479142d597cdd"}, "timeout": 170000}}`
+4. **檢查**：`check.js`（`{"page": "63f479142d597cdd"}`），確認 `shorted` = 0。網路只有一端的 `SHOWDANDLING` 在別的區塊畫好之前是正常的；其他警告要寫出來。
+5. **關 session**，照第 0 課 0.6 回報（料號填上表即可）。
+
+出現錯誤：照 0.8，同一個錯誤 2 次就停，回報錯誤代碼與原文。程式回 `designator did not stick` 或 `is already on the page` 時也停下回報，不要自己 clear_region。

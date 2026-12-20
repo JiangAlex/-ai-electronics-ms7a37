@@ -1,1 +1,15 @@
-IyBUU2NoUGluIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJQSU4iLCJ0aWNrZXQiOjYwLCJpZCI6IjA3ZjQzNGZmZTVlYzRmODIifXx8eyJwYXJ0SWQiOiIxIiwiZ3JvdXBJZCI6IiIsImxvY2tlZCI6ZmFsc2UsInpJbmRleCI6MjAsImRpc3BsYXkiOnRydWUsIngiOjAsInkiOjUwLCJsZW5ndGgiOjEwMCwicm90YXRpb24iOjI3MCwiY29sb3IiOiIjMDAwMDAwIiwicGluU2hhcGUiOiJOT05FIn0KYGBgCgojIyDov5Tlm57mlofmoaMKCi0gW+i/lOWbniBTSU1VTEFUSU9OIOaxh+aAu10oLi4vLi4vZG9jdW1lbnRzL1NJTVVMQVRJT04ubWQpCi0gW+afpeeci+WbvuWFg+WumuS5iV0oLi4vLi4vcHJpbWl0aXZlcy9TSU1VTEFUSU9OL3Bpbi5tZCkKCg==
+# TSchPin 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"PIN","ticket":60,"id":"07f434ffe5ec4f82"}||{"partId":"1","groupId":"","locked":false,"zIndex":20,"display":true,"x":0,"y":50,"length":100,"rotation":270,"color":"#000000","pinShape":"NONE"}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/pin.md)
+

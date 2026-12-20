@@ -1,1 +1,52 @@
-IyBFTElCXF9Gb290cHJpbnRXaXphcmRGaXJzdFBpblBvc2l0aW9uIGVudW0KCuWwgeijheWQkeWvvOeahOesrOS4gOW8leiEmuS9jee9rgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmVudW0gRUxJQl9Gb290cHJpbnRXaXphcmRGaXJzdFBpblBvc2l0aW9uCmBgYAoKIyMgRW51bWVyYXRpb24gTWVtYmVycwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKTWVtYmVyCgo8L3RoPjx0aD4KClZhbHVlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpMT1dFUlxfTEVGVAoKPC90ZD48dGQ+CgpgMWAKCjwvdGQ+PHRkPgoK5bem5LiL6KeSCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpVUFBFUlxfTEVGVAoKPC90ZD48dGQ+CgpgMGAKCjwvdGQ+PHRkPgoK5bem5LiK6KeSCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4=
+# ELIB\_FootprintWizardFirstPinPosition enum
+
+封装向导的第一引脚位置
+
+## Signature
+
+```typescript
+enum ELIB_FootprintWizardFirstPinPosition
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+LOWER\_LEFT
+
+</td><td>
+
+`1`
+
+</td><td>
+
+左下角
+
+</td></tr>
+<tr><td>
+
+UPPER\_LEFT
+
+</td><td>
+
+`0`
+
+</td><td>
+
+左上角
+
+</td></tr>
+</tbody></table>

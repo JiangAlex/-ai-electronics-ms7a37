@@ -1,1 +1,169 @@
-IyBJU0NIXF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucyBpbnRlcmZhY2UKCuWkmui+ueW9ouWbvuWFg+S/ruaUueWPguaVsAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJU0NIX1ByaW1pdGl2ZVBvbHlnb25Nb2RpZnlPcHRpb25zCmBgYAoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltjb2xvcj9dKC4vSVNDSF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g6aKc6Imy77yMYG51bGxgIOihqOekuum7mOiupAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2ZpbGxDb2xvcj9dKC4vSVNDSF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5aGr5YWF6aKc6Imy77yMYG5vbmVgIOihqOekuuaXoOWhq+WFhe+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lP10oLi9JU0NIX1ByaW1pdGl2ZVBvbHlnb25Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O251bWJlciZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWdkOagh+e7hO+8iOeUu+W4g+WNleS9jSAxMG1pbO+8ie+8jOi/nue7reeahOS4gOe7hCBgW3gxLCB5MSwgeDIsIHkyLCB4MywgeTNdYCDmiYDmj4/ov7DnmoTnur8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lVHlwZT9dKC4vSVNDSF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbRVNDSFxfUHJpbWl0aXZlTGluZVR5cGVdKC4uL2VudW1zL0VTQ0hfUHJpbWl0aXZlTGluZVR5cGUubWQpIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+Wei++8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsaW5lV2lkdGg/XSguL0lTQ0hfUHJpbWl0aXZlUG9seWdvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOe6v+Wuve+8jOiMg+WbtCBgMS0xMGA8IS0tIC0tPu+8jGBudWxsYCDooajnpLrpu5jorqQKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgY29sb3IKCiMgSVNDSFxfUHJpbWl0aXZlUG9seWdvbk1vZGlmeU9wdGlvbnMuY29sb3IgcHJvcGVydHkKCuminOiJsu+8jGBudWxsYCDooajnpLrpu5jorqQKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApjb2xvcj86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIGZpbGxjb2xvcgoKIyBJU0NIXF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucy5maWxsQ29sb3IgcHJvcGVydHkKCuWhq+WFheminOiJsu+8jGBub25lYCDooajnpLrml6DloavlhYXvvIxgbnVsbGAg6KGo56S66buY6K6kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmlsbENvbG9yPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgbGluZQoKIyBJU0NIXF9QcmltaXRpdmVQb2x5Z29uTW9kaWZ5T3B0aW9ucy5saW5lIHByb3BlcnR5CgrlnZDmoIfnu4TvvIjnlLvluIPljZXkvY0gMTBtaWzvvInvvIzov57nu63nmoTkuIDnu4QgYFt4MSwgeTEsIHgyLCB5MiwgeDMsIHkzXWAg5omA5o+P6L+w55qE57q/CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZT86IEFycmF5PG51bWJlcj47CmBgYAoKIyMjIGxpbmV0eXBlCgojIElTQ0hcX1ByaW1pdGl2ZVBvbHlnb25Nb2RpZnlPcHRpb25zLmxpbmVUeXBlIHByb3BlcnR5Cgrnur/lnovvvIxgbnVsbGAg6KGo56S66buY6K6kCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZVR5cGU/OiBFU0NIX1ByaW1pdGl2ZUxpbmVUeXBlIHwgbnVsbDsKYGBgCgojIyMgbGluZXdpZHRoCgojIElTQ0hcX1ByaW1pdGl2ZVBvbHlnb25Nb2RpZnlPcHRpb25zLmxpbmVXaWR0aCBwcm9wZXJ0eQoK57q/5a6977yM6IyD5Zu0IGAxLTEwYDwhLS0gLS0+77yMYG51bGxgIOihqOekuum7mOiupAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmxpbmVXaWR0aD86IG51bWJlciB8IG51bGw7CmBgYAo=
+# ISCH\_PrimitivePolygonModifyOptions interface
+
+多边形图元修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitivePolygonModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[color?](./ISCH_PrimitivePolygonModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 颜色，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[fillColor?](./ISCH_PrimitivePolygonModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 填充颜色，`none` 表示无填充，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[line?](./ISCH_PrimitivePolygonModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;number&gt;
+
+</td><td>
+
+_(Optional)_ 坐标组（画布单位 10mil），连续的一组 `[x1, y1, x2, y2, x3, y3]` 所描述的线
+
+</td></tr>
+<tr><td>
+
+[lineType?](./ISCH_PrimitivePolygonModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ESCH\_PrimitiveLineType](../enums/ESCH_PrimitiveLineType.md) \| null
+
+</td><td>
+
+_(Optional)_ 线型，`null` 表示默认
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./ISCH_PrimitivePolygonModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number \| null
+
+</td><td>
+
+_(Optional)_ 线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### color
+
+# ISCH\_PrimitivePolygonModifyOptions.color property
+
+颜色，`null` 表示默认
+
+## Signature
+
+```typescript
+color?: string | null;
+```
+
+### fillcolor
+
+# ISCH\_PrimitivePolygonModifyOptions.fillColor property
+
+填充颜色，`none` 表示无填充，`null` 表示默认
+
+## Signature
+
+```typescript
+fillColor?: string | null;
+```
+
+### line
+
+# ISCH\_PrimitivePolygonModifyOptions.line property
+
+坐标组（画布单位 10mil），连续的一组 `[x1, y1, x2, y2, x3, y3]` 所描述的线
+
+## Signature
+
+```typescript
+line?: Array<number>;
+```
+
+### linetype
+
+# ISCH\_PrimitivePolygonModifyOptions.lineType property
+
+线型，`null` 表示默认
+
+## Signature
+
+```typescript
+lineType?: ESCH_PrimitiveLineType | null;
+```
+
+### linewidth
+
+# ISCH\_PrimitivePolygonModifyOptions.lineWidth property
+
+线宽，范围 `1-10`<!-- -->，`null` 表示默认
+
+## Signature
+
+```typescript
+lineWidth?: number | null;
+```

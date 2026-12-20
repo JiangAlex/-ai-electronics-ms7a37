@@ -1,1 +1,196 @@
-IyBJUENCXF9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5Yy65Z+f5Zu+5YWD5L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQQ0JfUHJpbWl0aXZlUmVnaW9uTW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbY29tcGxleFBvbHlnb24/XSguL0lQQ0JfUHJpbWl0aXZlUmVnaW9uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpbSVBDQlxfUG9seWdvbl0oLi4vY2xhc3Nlcy9JUENCX1BvbHlnb24ubWQpCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlpI3mnYLlpJrovrnlvaIKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltsYXllcj9dKC4vSVBDQl9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltUUENCXF9MYXllcnNPZlJlZ2lvbl0oLi4vdHlwZXMvVFBDQl9MYXllcnNPZlJlZ2lvbi5tZCkKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWxggoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2xpbmVXaWR0aD9dKC4vSVBDQl9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g57q/5a69Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlTG9jaz9dKC4vSVBDQl9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpumUgeWumgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JlZ2lvbk5hbWU/XSguL0lQQ0JfUHJpbWl0aXZlUmVnaW9uTW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWMuuWfn+WQjeensAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3J1bGVUeXBlP10oLi9JUENCX1ByaW1pdGl2ZVJlZ2lvbk1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7W0VQQ0JcX1ByaW1pdGl2ZVJlZ2lvblJ1bGVUeXBlXSguLi9lbnVtcy9FUENCX1ByaW1pdGl2ZVJlZ2lvblJ1bGVUeXBlLm1kKTwhLS0gLS0+Jmd0OwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Yy65Z+f6KeE5YiZ57G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGNvbXBsZXhwb2x5Z29uCgojIElQQ0JcX1ByaW1pdGl2ZVJlZ2lvbk1vZGlmeU9wdGlvbnMuY29tcGxleFBvbHlnb24gcHJvcGVydHkKCuWkjeadguWkmui+ueW9ogoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmNvbXBsZXhQb2x5Z29uPzogSVBDQl9Qb2x5Z29uOwpgYGAKCiMjIyBsYXllcgoKIyBJUENCXF9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLmxheWVyIHByb3BlcnR5CgrlsYIKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IFRQQ0JfTGF5ZXJzT2ZSZWdpb247CmBgYAoKIyMjIGxpbmV3aWR0aAoKIyBJUENCXF9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLmxpbmVXaWR0aCBwcm9wZXJ0eQoK57q/5a69CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbGluZVdpZHRoPzogbnVtYmVyOwpgYGAKCiMjIyBwcmltaXRpdmVsb2NrCgojIElQQ0JcX1ByaW1pdGl2ZVJlZ2lvbk1vZGlmeU9wdGlvbnMucHJpbWl0aXZlTG9jayBwcm9wZXJ0eQoK5piv5ZCm6ZSB5a6aCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlTG9jaz86IGJvb2xlYW47CmBgYAoKIyMjIHJlZ2lvbm5hbWUKCiMgSVBDQlxfUHJpbWl0aXZlUmVnaW9uTW9kaWZ5T3B0aW9ucy5yZWdpb25OYW1lIHByb3BlcnR5CgrljLrln5/lkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApyZWdpb25OYW1lPzogc3RyaW5nOwpgYGAKCiMjIyBydWxldHlwZQoKIyBJUENCXF9QcmltaXRpdmVSZWdpb25Nb2RpZnlPcHRpb25zLnJ1bGVUeXBlIHByb3BlcnR5CgrljLrln5/op4TliJnnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApydWxlVHlwZT86IEFycmF5PEVQQ0JfUHJpbWl0aXZlUmVnaW9uUnVsZVR5cGU+OwpgYGAK
+# IPCB\_PrimitiveRegionModifyOptions interface
+
+区域图元修改参数
+
+## Signature
+
+```typescript
+interface IPCB_PrimitiveRegionModifyOptions
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[complexPolygon?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[IPCB\_Polygon](../classes/IPCB_Polygon.md)
+
+</td><td>
+
+_(Optional)_ 复杂多边形
+
+</td></tr>
+<tr><td>
+
+[layer?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[TPCB\_LayersOfRegion](../types/TPCB_LayersOfRegion.md)
+
+</td><td>
+
+_(Optional)_ 层
+
+</td></tr>
+<tr><td>
+
+[lineWidth?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 线宽
+
+</td></tr>
+<tr><td>
+
+[primitiveLock?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否锁定
+
+</td></tr>
+<tr><td>
+
+[regionName?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 区域名称
+
+</td></tr>
+<tr><td>
+
+[ruleType?](./IPCB_PrimitiveRegionModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;[EPCB\_PrimitiveRegionRuleType](../enums/EPCB_PrimitiveRegionRuleType.md)<!-- -->&gt;
+
+</td><td>
+
+_(Optional)_ 区域规则类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### complexpolygon
+
+# IPCB\_PrimitiveRegionModifyOptions.complexPolygon property
+
+复杂多边形
+
+## Signature
+
+```typescript
+complexPolygon?: IPCB_Polygon;
+```
+
+### layer
+
+# IPCB\_PrimitiveRegionModifyOptions.layer property
+
+层
+
+## Signature
+
+```typescript
+layer?: TPCB_LayersOfRegion;
+```
+
+### linewidth
+
+# IPCB\_PrimitiveRegionModifyOptions.lineWidth property
+
+线宽
+
+## Signature
+
+```typescript
+lineWidth?: number;
+```
+
+### primitivelock
+
+# IPCB\_PrimitiveRegionModifyOptions.primitiveLock property
+
+是否锁定
+
+## Signature
+
+```typescript
+primitiveLock?: boolean;
+```
+
+### regionname
+
+# IPCB\_PrimitiveRegionModifyOptions.regionName property
+
+区域名称
+
+## Signature
+
+```typescript
+regionName?: string;
+```
+
+### ruletype
+
+# IPCB\_PrimitiveRegionModifyOptions.ruleType property
+
+区域规则类型
+
+## Signature
+
+```typescript
+ruleType?: Array<EPCB_PrimitiveRegionRuleType>;
+```

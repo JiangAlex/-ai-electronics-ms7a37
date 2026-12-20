@@ -1,1 +1,52 @@
-IyBFU1lTXF9XaW5kb3dPcGVuVGFyZ2V0IGVudW0KCk9wZW4gd2luZG93IGNvbnRleHQgdGFyZ2V0CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZW51bSBFU1lTX1dpbmRvd09wZW5UYXJnZXQKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkJMQU5LCgo8L3RkPjx0ZD4KCmAnX2JsYW5rJ2AKCjwvdGQ+PHRkPgoK5paw5qCH562+6aG1Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpTRUxGCgo8L3RkPjx0ZD4KCmAnX3NlbGYnYAoKPC90ZD48dGQ+CgrlvZPliY3pobUKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ESYS\_WindowOpenTarget enum
+
+Open window context target
+
+## Signature
+
+```typescript
+enum ESYS_WindowOpenTarget
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+BLANK
+
+</td><td>
+
+`'_blank'`
+
+</td><td>
+
+新标签页
+
+</td></tr>
+<tr><td>
+
+SELF
+
+</td><td>
+
+`'_self'`
+
+</td><td>
+
+当前页
+
+</td></tr>
+</tbody></table>

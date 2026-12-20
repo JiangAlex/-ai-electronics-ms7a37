@@ -1,1 +1,65 @@
-IyBFUENCXF9QcmltaXRpdmVQb3VyRmlsbE1ldGhvZCBlbnVtCgpDb3BwZXIgZmlsbCBtZXRob2QKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVQQ0JfUHJpbWl0aXZlUG91ckZpbGxNZXRob2QKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkdSSUQKCjwvdGQ+PHRkPgoKYCc5MGdyaWQnYAoKPC90ZD48dGQ+Cgo5MCDluqbnvZHmoLwKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkdSSUQ0NQoKPC90ZD48dGQ+CgpgJzQ1Z3JpZCdgCgo8L3RkPjx0ZD4KCjQ1IOW6pue9keagvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKU09MSUQKCjwvdGQ+PHRkPgoKYCdzb2xpZCdgCgo8L3RkPjx0ZD4KCuWunuW/g+Whq+WFhQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+
+# EPCB\_PrimitivePourFillMethod enum
+
+Copper fill method
+
+## Signature
+
+```typescript
+enum EPCB_PrimitivePourFillMethod
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+GRID
+
+</td><td>
+
+`'90grid'`
+
+</td><td>
+
+90 度网格
+
+</td></tr>
+<tr><td>
+
+GRID45
+
+</td><td>
+
+`'45grid'`
+
+</td><td>
+
+45 度网格
+
+</td></tr>
+<tr><td>
+
+SOLID
+
+</td><td>
+
+`'solid'`
+
+</td><td>
+
+实心填充
+
+</td></tr>
+</tbody></table>

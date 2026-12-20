@@ -1,1 +1,123 @@
-IyBJUENCXF9SYXlUcmFjZXJTY2VuZUVsZW1lbnRUcmFuc2Zvcm0gaW50ZXJmYWNlCgrlhYnov73lnLrmma/lhYPntKDlj5jmjaLlj4LmlbAKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbnRlcmZhY2UgSVBDQl9SYXlUcmFjZXJTY2VuZUVsZW1lbnRUcmFuc2Zvcm0KYGBgCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW3Bvc2l0aW9uXSguL0lQQ0JfUmF5VHJhY2VyU2NlbmVFbGVtZW50VHJhbnNmb3JtLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClx7IHg6IG51bWJlcjsgeTogbnVtYmVyOyB6OiBudW1iZXIgXH0KCjwvdGQ+PHRkPgoK5L2N572uCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbcm90YXRpb25dKC4vSVBDQl9SYXlUcmFjZXJTY2VuZUVsZW1lbnRUcmFuc2Zvcm0ubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKXHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHo6IG51bWJlciBcfQoKPC90ZD48dGQ+Cgrml4vovazvvIjop5LluqbvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzY2FsZV0oLi9JUENCX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK57yp5pS+Cgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIHBvc2l0aW9uCgojIElQQ0JcX1JheVRyYWNlclNjZW5lRWxlbWVudFRyYW5zZm9ybS5wb3NpdGlvbiBwcm9wZXJ0eQoK5L2N572uCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcG9zaXRpb246IHsKCXg6IG51bWJlcjsKCXk6IG51bWJlcjsKCXo6IG51bWJlcjsKfQpgYGAKCiMjIyByb3RhdGlvbgoKIyBJUENCXF9SYXlUcmFjZXJTY2VuZUVsZW1lbnRUcmFuc2Zvcm0ucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rO+8iOinkuW6pu+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uOiB7Cgl4OiBudW1iZXI7Cgl5OiBudW1iZXI7Cgl6OiBudW1iZXI7Cn0KYGBgCgojIyMgc2NhbGUKCiMgSVBDQlxfUmF5VHJhY2VyU2NlbmVFbGVtZW50VHJhbnNmb3JtLnNjYWxlIHByb3BlcnR5CgrnvKnmlL4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzY2FsZTogbnVtYmVyOwpgYGAK
+# IPCB\_RayTracerSceneElementTransform interface
+
+光追场景元素变换参数
+
+## Signature
+
+```typescript
+interface IPCB_RayTracerSceneElementTransform
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[position](./IPCB_RayTracerSceneElementTransform.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number; z: number \}
+
+</td><td>
+
+位置
+
+</td></tr>
+<tr><td>
+
+[rotation](./IPCB_RayTracerSceneElementTransform.md)
+
+</td><td>
+
+</td><td>
+
+\{ x: number; y: number; z: number \}
+
+</td><td>
+
+旋转（角度）
+
+</td></tr>
+<tr><td>
+
+[scale](./IPCB_RayTracerSceneElementTransform.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+缩放
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### position
+
+# IPCB\_RayTracerSceneElementTransform.position property
+
+位置
+
+## Signature
+
+```typescript
+position: {
+	x: number;
+	y: number;
+	z: number;
+}
+```
+
+### rotation
+
+# IPCB\_RayTracerSceneElementTransform.rotation property
+
+旋转（角度）
+
+## Signature
+
+```typescript
+rotation: {
+	x: number;
+	y: number;
+	z: number;
+}
+```
+
+### scale
+
+# IPCB\_RayTracerSceneElementTransform.scale property
+
+缩放
+
+## Signature
+
+```typescript
+scale: number;
+```

@@ -1,1 +1,28 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIENyZWF0ZSBhIG5ldyBlbGVjdHJvbmljcyBwcm9qZWN0IGZyb20gcHJvamVjdHMvUFJPSkVDVF9URU1QTEFURS4KIyBVc2FnZTogbmV3X3Byb2plY3Quc2ggPHByb2plY3QtbmFtZT4Kc2V0IC1ldW8gcGlwZWZhaWwKClJPT1Q9IiQoY2QgIiQoZGlybmFtZSAiJHtCQVNIX1NPVVJDRVswXX0iKS8uLi8uLiIgJiYgcHdkKSIKTkFNRT0iJHsxOi19IgoKaWYgW1sgISAiJE5BTUUiID1+IF5bQS1aYS16MC05XVtBLVphLXowLTlfLV17MCw2M30kIF1dOyB0aGVuCiAgZWNobyAiVXNhZ2U6ICQwIDxwcm9qZWN0LW5hbWU+ICAobGV0dGVycywgZGlnaXRzLCAnLScgb3IgJ18nLCBtYXggNjQgY2hhcnMpIiA+JjIKICBleGl0IDEKZmkKCkRFU1Q9IiRST09UL3Byb2plY3RzLyROQU1FIgppZiBbWyAtZSAiJERFU1QiIF1dOyB0aGVuCiAgZWNobyAiUHJvamVjdCBhbHJlYWR5IGV4aXN0czogJERFU1QiID4mMgogIGV4aXQgMQpmaQoKY3AgLXIgIiRST09UL3Byb2plY3RzL1BST0pFQ1RfVEVNUExBVEUiICIkREVTVCIKVE9EQVk9IiQoZGF0ZSArJVktJW0tJWQpIgpmb3IgZiBpbiAiJERFU1QvR0FURVMubWQiICIkREVTVC9SRUFETUUubWQiICIkREVTVC9ERUNJU0lPTlMubWQiICIkREVTVC8wMF9yZXF1aXJlbWVudHMvSU5URVJGQUNFUy5tZCI7IGRvCiAgc2VkIC1pIC1lICJzL3t7UFJPSkVDVF9OQU1FfX0vJE5BTUUvZyIgLWUgInMve3tDUkVBVEVEX0RBVEV9fS8kVE9EQVkvZyIgIiRmIgpkb25lCgplY2hvICJDcmVhdGVkICRERVNUIgplY2hvICJOZXh0IChvd25lciAvIEtpcm8pOiByZWZyZXNoIGFnZW50IHdyaXRlIHNhbmRib3gsIHRoZW4gcmVzdGFydCBnYXRld2F5czoiCmVjaG8gIiAgfi8uaGVybWVzL2hlcm1lcy1hZ2VudC92ZW52L2Jpbi9weXRob24gJFJPT1QvdG9vbHMvc2NyaXB0cy9nZW5fYWdlbnRzLnB5IHJvb3RzIgo=
+#!/usr/bin/env bash
+# Create a new electronics project from projects/PROJECT_TEMPLATE.
+# Usage: new_project.sh <project-name>
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+NAME="${1:-}"
+
+if [[ ! "$NAME" =~ ^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$ ]]; then
+  echo "Usage: $0 <project-name>  (letters, digits, '-' or '_', max 64 chars)" >&2
+  exit 1
+fi
+
+DEST="$ROOT/projects/$NAME"
+if [[ -e "$DEST" ]]; then
+  echo "Project already exists: $DEST" >&2
+  exit 1
+fi
+
+cp -r "$ROOT/projects/PROJECT_TEMPLATE" "$DEST"
+TODAY="$(date +%Y-%m-%d)"
+for f in "$DEST/GATES.md" "$DEST/README.md" "$DEST/DECISIONS.md" "$DEST/00_requirements/INTERFACES.md"; do
+  sed -i -e "s/{{PROJECT_NAME}}/$NAME/g" -e "s/{{CREATED_DATE}}/$TODAY/g" "$f"
+done
+
+echo "Created $DEST"
+echo "Next (owner / Kiro): refresh agent write sandbox, then restart gateways:"
+echo "  ~/.hermes/hermes-agent/venv/bin/python $ROOT/tools/scripts/gen_agents.py roots"

@@ -1,1 +1,69 @@
-IyBFTElCXF9Gb290cHJpbnRXaXphcmRQYWRTaGFwZSBlbnVtCgrlsIHoo4XlkJHlr7znmoTnhIrnm5jlvaLnirYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVMSUJfRm9vdHByaW50V2l6YXJkUGFkU2hhcGUKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCk9WQUwKCjwvdGQ+PHRkPgoKYCdPVkFMJ2AKCjwvdGQ+PHRkPgoK6ZW/5ZyG5b2iCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpSRUNUQU5HTEUKCjwvdGQ+PHRkPgoKYCdSRUNUJ2AKCjwvdGQ+PHRkPgoK55+p5b2iCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpST1VORAoKPC90ZD48dGQ+CgpgJ0VMTElQU0UnYAoKPC90ZD48dGQ+CgrlnIblvaIKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKIyMgUmVtYXJrcwoK5pSv5oyB55qE5Y+W5YC86ZqP5bCB6KOF5ZCR5a+857G75Z6L6ICM5a6a77yaYEF4aWFsYDwhLS0gLS0+44CBYFJhZGlhbGA8IS0tIC0tPuOAgWBESVBgIOS4jiBgSGVhZGVyLUhgPCEtLSAtLT7jgIFgSGVhZGVyLVZgIOaUr+aMgeWchuW9ouS4juefqeW9ou+8m2BRRk5gPCEtLSAtLT7jgIFgUUZQYDwhLS0gLS0+44CBYFNPRGA8IS0tIC0tPuOAgWBTT0lDX1NPUGAg5pSv5oyB55+p5b2i5LiO6ZW/5ZyG5b2i
+# ELIB\_FootprintWizardPadShape enum
+
+封装向导的焊盘形状
+
+## Signature
+
+```typescript
+enum ELIB_FootprintWizardPadShape
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+OVAL
+
+</td><td>
+
+`'OVAL'`
+
+</td><td>
+
+长圆形
+
+</td></tr>
+<tr><td>
+
+RECTANGLE
+
+</td><td>
+
+`'RECT'`
+
+</td><td>
+
+矩形
+
+</td></tr>
+<tr><td>
+
+ROUND
+
+</td><td>
+
+`'ELLIPSE'`
+
+</td><td>
+
+圆形
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+支持的取值随封装向导类型而定：`Axial`<!-- -->、`Radial`<!-- -->、`DIP` 与 `Header-H`<!-- -->、`Header-V` 支持圆形与矩形；`QFN`<!-- -->、`QFP`<!-- -->、`SOD`<!-- -->、`SOIC_SOP` 支持矩形与长圆形

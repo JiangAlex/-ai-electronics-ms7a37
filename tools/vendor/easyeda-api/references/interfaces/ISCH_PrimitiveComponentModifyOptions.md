@@ -1,1 +1,509 @@
-IyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zIGludGVyZmFjZQoK5Zmo5Lu25L+u5pS55Y+C5pWwCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucwpgYGAKCiMjIFJlbWFya3MKCuacquS8oOWFpe+8iOaIluS8oCBgdW5kZWZpbmVkYDwhLS0gLS0+77yJ55qE5a2X5q615L+d5oyB5Y6f5YC85LiN5Y+Y77ybYHN0cmluZyB8IG51bGxgIOexu+Wei+eahOWtl+auteS8oCBgbnVsbGAg6KGo56S65bCG5a+55bqU5bGe5oCn572u56m677yMIOS8oOepuuWtl+espuS4siBgJydgIOaXtuaMieacquS8oOWFpeWkhOeQhu+8iOS/neaMgeWOn+WAvO+8ieOAgmBzeW1ib2xgIC8gYGZvb3RwcmludGAg5LygIGBudWxsYCDooajnpLrkuI3kv67mlLnor6XpobnvvIjnrKblj7cgLyDlsIHoo4XkuI3lj6/muIXnqbrkuLrnqbrvvIkKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbYWRkSW50b0JvbT9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCmJvb2xlYW4KCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOaYr+WQpuWKoOWFpSBCT00KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClthZGRJbnRvUGNiP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6L2s5YiwIFBDQgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Rlc2lnbmF0b3I/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L2N5Y+377yMYG51bGxgIOihqOekuue9ruepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW2Zvb3RwcmludD9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlGb290cHJpbnRPcHRpb25zXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5Rm9vdHByaW50T3B0aW9ucy5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YiH5o2i5Yiw5ZCM5LiA5Zmo5Lu257uR5a6a55qE5Y+m5LiA5Liq5bCB6KOF77yIW0lTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeUZvb3RwcmludE9wdGlvbnNdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlGb290cHJpbnRPcHRpb25zLm1kKTwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWFudWZhY3R1cmVyP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKc3RyaW5nIFx8IG51bGwKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWItumAoOWVhu+8jGBudWxsYCDooajnpLrnva7nqboKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClttYW51ZmFjdHVyZXJJZD9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDliLbpgKDllYbnvJblj7fvvIxgbnVsbGAg6KGo56S6572u56m6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbWlycm9yP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKYm9vbGVhbgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5piv5ZCm6ZWc5YOPCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbmFtZT9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZyBcfCBudWxsCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDlkI3np7DvvIxgbnVsbGAg6KGo56S6572u56m6Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3RoZXJQcm9wZXJ0eT9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KClJlY29yZCZsdDtzdHJpbmcsIHN0cmluZyBcfCBudW1iZXIgXHwgYm9vbGVhbiZndDsKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOiHquWumuS5ieWxnuaAp+mUruWAvOWvue+8jOS7heimhuebluaYvuW8j+S8oOWFpeeahOmUru+8jOacquS8oOWFpeeahOW3suacieWxnuaAp+S/neaMgeWOn+WAvAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3JvdGF0aW9uP10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCl8oT3B0aW9uYWwpXyDml4vovazop5LluqYKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltzdWJQYXJ0TmFtZT9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCnN0cmluZwoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5a2Q6YOo5Lu25ZCN56ewCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbc3VwcGxpZXI/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L6b5bqU5ZWG77yMYG51bGxgIOihqOekuue9ruepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N1cHBsaWVySWQ/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5L6b5bqU5ZWG57yW5Y+377yMYG51bGxgIOihqOekuue9ruepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3N5bWJvbD9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlTeW1ib2xPcHRpb25zXSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5U3ltYm9sT3B0aW9ucy5tZCkgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5YiH5o2i5Yiw5ZCM5LiA5Zmo5Lu257uR5a6a55qE5Y+m5LiA5Liq56ym5Y+377yIW0lTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeVN5bWJvbE9wdGlvbnNdKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlTeW1ib2xPcHRpb25zLm1kKTwhLS0gLS0+77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdW5pcXVlSWQ/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcgXHwgbnVsbAoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5ZSv5LiAIElE77yMYG51bGxgIOihqOekuue9ruepugoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3g/XSguL0lTQ0hfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoKXyhPcHRpb25hbClfIOWdkOaghyBYCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbeT9dKC4vSVNDSF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgpfKE9wdGlvbmFsKV8g5Z2Q5qCHIFkKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgYWRkaW50b2JvbQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLmFkZEludG9Cb20gcHJvcGVydHkKCuaYr+WQpuWKoOWFpSBCT00KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphZGRJbnRvQm9tPzogYm9vbGVhbjsKYGBgCgojIyMgYWRkaW50b3BjYgoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLmFkZEludG9QY2IgcHJvcGVydHkKCuaYr+WQpui9rOWIsCBQQ0IKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAphZGRJbnRvUGNiPzogYm9vbGVhbjsKYGBgCgojIyMgZGVzaWduYXRvcgoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLmRlc2lnbmF0b3IgcHJvcGVydHkKCuS9jeWPt++8jGBudWxsYCDooajnpLrnva7nqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApkZXNpZ25hdG9yPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgZm9vdHByaW50CgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMuZm9vdHByaW50IHByb3BlcnR5CgrliIfmjaLliLDlkIzkuIDlmajku7bnu5HlrprnmoTlj6bkuIDkuKrlsIHoo4XvvIhbSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5Rm9vdHByaW50T3B0aW9uc10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeUZvb3RwcmludE9wdGlvbnMubWQpPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApmb290cHJpbnQ/OiBJU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeUZvb3RwcmludE9wdGlvbnMgfCBudWxsOwpgYGAKCiMjIFJlbWFya3MKCue7meWHuiBgdXVpZGAgKyBgbGlicmFyeVV1aWRgIOaXtuWIh+aNouWIsOivpeW6k+WGheWwgeijhe+8myDlj6rnu5kgYG5hbWVgPCEtLSAtLT7vvIjnuq/mlofmnKzvvInml7bmjInkvJjlhYjlupPot6/lvoTljLnphY3lkIzlkI3lsIHoo4XjgIIg5LygIGBudWxsYCDooajnpLrkuI3kv67mlLnor6XpobnjgIIKCkFERCBzaW5jZSBFREEgdjUKCiMjIyBtYW51ZmFjdHVyZXIKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5tYW51ZmFjdHVyZXIgcHJvcGVydHkKCuWItumAoOWVhu+8jGBudWxsYCDooajnpLrnva7nqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAptYW51ZmFjdHVyZXI/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBtYW51ZmFjdHVyZXJpZAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLm1hbnVmYWN0dXJlcklkIHByb3BlcnR5CgrliLbpgKDllYbnvJblj7fvvIxgbnVsbGAg6KGo56S6572u56m6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbWFudWZhY3R1cmVySWQ/OiBzdHJpbmcgfCBudWxsOwpgYGAKCiMjIyBtaXJyb3IKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5taXJyb3IgcHJvcGVydHkKCuaYr+WQpumVnOWDjwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1pcnJvcj86IGJvb2xlYW47CmBgYAoKIyMjIG5hbWUKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5uYW1lIHByb3BlcnR5CgrlkI3np7DvvIxgbnVsbGAg6KGo56S6572u56m6CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbmFtZT86IHN0cmluZyB8IG51bGw7CmBgYAoKIyMjIG90aGVycHJvcGVydHkKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5vdGhlclByb3BlcnR5IHByb3BlcnR5Cgroh6rlrprkuYnlsZ7mgKfplK7lgLzlr7nvvIzku4Xopobnm5bmmL7lvI/kvKDlhaXnmoTplK7vvIzmnKrkvKDlhaXnmoTlt7LmnInlsZ7mgKfkv53mjIHljp/lgLwKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApvdGhlclByb3BlcnR5PzogUmVjb3JkPHN0cmluZywgc3RyaW5nIHwgbnVtYmVyIHwgYm9vbGVhbj47CmBgYAoKIyMjIHJvdGF0aW9uCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMucm90YXRpb24gcHJvcGVydHkKCuaXi+i9rOinkuW6pgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnJvdGF0aW9uPzogbnVtYmVyOwpgYGAKCiMjIyBzdWJwYXJ0bmFtZQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnN1YlBhcnROYW1lIHByb3BlcnR5CgrlrZDpg6jku7blkI3np7AKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdWJQYXJ0TmFtZT86IHN0cmluZzsKYGBgCgojIyMgc3VwcGxpZXIKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy5zdXBwbGllciBwcm9wZXJ0eQoK5L6b5bqU5ZWG77yMYG51bGxgIOihqOekuue9ruepugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnN1cHBsaWVyPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgc3VwcGxpZXJpZAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnN1cHBsaWVySWQgcHJvcGVydHkKCuS+m+W6lOWVhue8luWPt++8jGBudWxsYCDooajnpLrnva7nqboKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzdXBwbGllcklkPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgc3ltYm9sCgojIElTQ0hcX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeU9wdGlvbnMuc3ltYm9sIHByb3BlcnR5CgrliIfmjaLliLDlkIzkuIDlmajku7bnu5HlrprnmoTlj6bkuIDkuKrnrKblj7fvvIhbSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5U3ltYm9sT3B0aW9uc10oLi9JU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeVN5bWJvbE9wdGlvbnMubWQpPCEtLSAtLT7vvIkKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApzeW1ib2w/OiBJU0NIX1ByaW1pdGl2ZUNvbXBvbmVudE1vZGlmeVN5bWJvbE9wdGlvbnMgfCBudWxsOwpgYGAKCiMjIFJlbWFya3MKCue7meWHuiBgdXVpZGAgKyBgbGlicmFyeVV1aWRgIOaXtuWIh+aNouWIsOivpeW6k+WGheespuWPt++8myDlj6rnu5kgYG5hbWVgPCEtLSAtLT7vvIjnuq/mlofmnKzvvInml7bmjInkvJjlhYjlupPot6/lvoTljLnphY3lkIzlkI3nrKblj7fjgIIg6K+l6aG55Li6XCpcKuS4u+espuWPt1wqXCrml7bvvIznuq/mlofmnKzkvJrooqvoh6rliqjop6PmnpDkuLrlupPlhoUgVVVJRO+8m+ivpemhueS4ulwqXCrlpIfpgInnrKblj7dcKlwq5pe25L+d55WZ57qv5paH5pys44CCIOS8oCBgbnVsbGAg6KGo56S65LiN5L+u5pS56K+l6aG544CCCgpBREQgc2luY2UgRURBIHY1CgojIyMgdW5pcXVlaWQKCiMgSVNDSFxfUHJpbWl0aXZlQ29tcG9uZW50TW9kaWZ5T3B0aW9ucy51bmlxdWVJZCBwcm9wZXJ0eQoK5ZSv5LiAIElE77yMYG51bGxgIOihqOekuue9ruepugoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVuaXF1ZUlkPzogc3RyaW5nIHwgbnVsbDsKYGBgCgojIyMgeAoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnggcHJvcGVydHkKCuWdkOaghyBYCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeD86IG51bWJlcjsKYGBgCgojIyMgeQoKIyBJU0NIXF9QcmltaXRpdmVDb21wb25lbnRNb2RpZnlPcHRpb25zLnkgcHJvcGVydHkKCuWdkOaghyBZCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKeT86IG51bWJlcjsKYGBgCg==
+# ISCH\_PrimitiveComponentModifyOptions interface
+
+器件修改参数
+
+## Signature
+
+```typescript
+interface ISCH_PrimitiveComponentModifyOptions
+```
+
+## Remarks
+
+未传入（或传 `undefined`<!-- -->）的字段保持原值不变；`string | null` 类型的字段传 `null` 表示将对应属性置空， 传空字符串 `''` 时按未传入处理（保持原值）。`symbol` / `footprint` 传 `null` 表示不修改该项（符号 / 封装不可清空为空）
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[addIntoBom?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否加入 BOM
+
+</td></tr>
+<tr><td>
+
+[addIntoPcb?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否转到 PCB
+
+</td></tr>
+<tr><td>
+
+[designator?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 位号，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[footprint?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_PrimitiveComponentModifyFootprintOptions](./ISCH_PrimitiveComponentModifyFootprintOptions.md) \| null
+
+</td><td>
+
+_(Optional)_ 切换到同一器件绑定的另一个封装（[ISCH\_PrimitiveComponentModifyFootprintOptions](./ISCH_PrimitiveComponentModifyFootprintOptions.md)<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[manufacturer?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[manufacturerId?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 制造商编号，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[mirror?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+boolean
+
+</td><td>
+
+_(Optional)_ 是否镜像
+
+</td></tr>
+<tr><td>
+
+[name?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 名称，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[otherProperty?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+Record&lt;string, string \| number \| boolean&gt;
+
+</td><td>
+
+_(Optional)_ 自定义属性键值对，仅覆盖显式传入的键，未传入的已有属性保持原值
+
+</td></tr>
+<tr><td>
+
+[rotation?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 旋转角度
+
+</td></tr>
+<tr><td>
+
+[subPartName?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+_(Optional)_ 子部件名称
+
+</td></tr>
+<tr><td>
+
+[supplier?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[supplierId?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 供应商编号，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[symbol?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+[ISCH\_PrimitiveComponentModifySymbolOptions](./ISCH_PrimitiveComponentModifySymbolOptions.md) \| null
+
+</td><td>
+
+_(Optional)_ 切换到同一器件绑定的另一个符号（[ISCH\_PrimitiveComponentModifySymbolOptions](./ISCH_PrimitiveComponentModifySymbolOptions.md)<!-- -->）
+
+</td></tr>
+<tr><td>
+
+[uniqueId?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+string \| null
+
+</td><td>
+
+_(Optional)_ 唯一 ID，`null` 表示置空
+
+</td></tr>
+<tr><td>
+
+[x?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 X
+
+</td></tr>
+<tr><td>
+
+[y?](./ISCH_PrimitiveComponentModifyOptions.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+_(Optional)_ 坐标 Y
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### addintobom
+
+# ISCH\_PrimitiveComponentModifyOptions.addIntoBom property
+
+是否加入 BOM
+
+## Signature
+
+```typescript
+addIntoBom?: boolean;
+```
+
+### addintopcb
+
+# ISCH\_PrimitiveComponentModifyOptions.addIntoPcb property
+
+是否转到 PCB
+
+## Signature
+
+```typescript
+addIntoPcb?: boolean;
+```
+
+### designator
+
+# ISCH\_PrimitiveComponentModifyOptions.designator property
+
+位号，`null` 表示置空
+
+## Signature
+
+```typescript
+designator?: string | null;
+```
+
+### footprint
+
+# ISCH\_PrimitiveComponentModifyOptions.footprint property
+
+切换到同一器件绑定的另一个封装（[ISCH\_PrimitiveComponentModifyFootprintOptions](./ISCH_PrimitiveComponentModifyFootprintOptions.md)<!-- -->）
+
+## Signature
+
+```typescript
+footprint?: ISCH_PrimitiveComponentModifyFootprintOptions | null;
+```
+
+## Remarks
+
+给出 `uuid` + `libraryUuid` 时切换到该库内封装； 只给 `name`<!-- -->（纯文本）时按优先库路径匹配同名封装。 传 `null` 表示不修改该项。
+
+ADD since EDA v5
+
+### manufacturer
+
+# ISCH\_PrimitiveComponentModifyOptions.manufacturer property
+
+制造商，`null` 表示置空
+
+## Signature
+
+```typescript
+manufacturer?: string | null;
+```
+
+### manufacturerid
+
+# ISCH\_PrimitiveComponentModifyOptions.manufacturerId property
+
+制造商编号，`null` 表示置空
+
+## Signature
+
+```typescript
+manufacturerId?: string | null;
+```
+
+### mirror
+
+# ISCH\_PrimitiveComponentModifyOptions.mirror property
+
+是否镜像
+
+## Signature
+
+```typescript
+mirror?: boolean;
+```
+
+### name
+
+# ISCH\_PrimitiveComponentModifyOptions.name property
+
+名称，`null` 表示置空
+
+## Signature
+
+```typescript
+name?: string | null;
+```
+
+### otherproperty
+
+# ISCH\_PrimitiveComponentModifyOptions.otherProperty property
+
+自定义属性键值对，仅覆盖显式传入的键，未传入的已有属性保持原值
+
+## Signature
+
+```typescript
+otherProperty?: Record<string, string | number | boolean>;
+```
+
+### rotation
+
+# ISCH\_PrimitiveComponentModifyOptions.rotation property
+
+旋转角度
+
+## Signature
+
+```typescript
+rotation?: number;
+```
+
+### subpartname
+
+# ISCH\_PrimitiveComponentModifyOptions.subPartName property
+
+子部件名称
+
+## Signature
+
+```typescript
+subPartName?: string;
+```
+
+### supplier
+
+# ISCH\_PrimitiveComponentModifyOptions.supplier property
+
+供应商，`null` 表示置空
+
+## Signature
+
+```typescript
+supplier?: string | null;
+```
+
+### supplierid
+
+# ISCH\_PrimitiveComponentModifyOptions.supplierId property
+
+供应商编号，`null` 表示置空
+
+## Signature
+
+```typescript
+supplierId?: string | null;
+```
+
+### symbol
+
+# ISCH\_PrimitiveComponentModifyOptions.symbol property
+
+切换到同一器件绑定的另一个符号（[ISCH\_PrimitiveComponentModifySymbolOptions](./ISCH_PrimitiveComponentModifySymbolOptions.md)<!-- -->）
+
+## Signature
+
+```typescript
+symbol?: ISCH_PrimitiveComponentModifySymbolOptions | null;
+```
+
+## Remarks
+
+给出 `uuid` + `libraryUuid` 时切换到该库内符号； 只给 `name`<!-- -->（纯文本）时按优先库路径匹配同名符号。 该项为\*\*主符号\*\*时，纯文本会被自动解析为库内 UUID；该项为\*\*备选符号\*\*时保留纯文本。 传 `null` 表示不修改该项。
+
+ADD since EDA v5
+
+### uniqueid
+
+# ISCH\_PrimitiveComponentModifyOptions.uniqueId property
+
+唯一 ID，`null` 表示置空
+
+## Signature
+
+```typescript
+uniqueId?: string | null;
+```
+
+### x
+
+# ISCH\_PrimitiveComponentModifyOptions.x property
+
+坐标 X
+
+## Signature
+
+```typescript
+x?: number;
+```
+
+### y
+
+# ISCH\_PrimitiveComponentModifyOptions.y property
+
+坐标 Y
+
+## Signature
+
+```typescript
+y?: number;
+```

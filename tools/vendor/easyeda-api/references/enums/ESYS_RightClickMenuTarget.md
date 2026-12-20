@@ -1,1 +1,164 @@
-IyBFU1lTXF9SaWdodENsaWNrTWVudVRhcmdldCBlbnVtCgrns7vnu58gLyDlj7PplK7oj5zljZXnm67moIfkvY3nva4KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTWVNfUmlnaHRDbGlja01lbnVUYXJnZXQKYGBgCgojIyBFbnVtZXJhdGlvbiBNZW1iZXJzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpNZW1iZXIKCjwvdGg+PHRoPgoKVmFsdWUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCkJPVFRPTVxfUEFORUxcXzNEXF9NT0RFTFxfTElTVFxfSVRFTQoKPC90ZD48dGQ+CgpgJ2JvdHRvbVBhbmVsM0RNb2RlbExpc3RJdGVtJ2AKCjwvdGQ+PHRkPgoK5bqV6YOo6I+c5Y2VIC0gM0Qg5qih5Z6L5YiX6KGo6aG555uu5Y+z5Ye7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpCT1RUT01cX1BBTkVMXF9DQkJcX0xJU1RcX0lURU0KCjwvdGQ+PHRkPgoKYCdib3R0b21QYW5lbENiYkxpc3RJdGVtJ2AKCjwvdGQ+PHRkPgoK5bqV6YOo6I+c5Y2VIC0g5aSN55So5qih5Z2X5YiX6KGo6aG555uu5Y+z5Ye7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpCT1RUT01cX1BBTkVMXF9ERVZJQ0VcX0xJU1RcX0lURU0KCjwvdGQ+PHRkPgoKYCdib3R0b21QYW5lbERldmljZUxpc3RJdGVtJ2AKCjwvdGQ+PHRkPgoK5bqV6YOo6I+c5Y2VIC0g5Zmo5Lu25YiX6KGo6aG555uu5Y+z5Ye7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpCT1RUT01cX1BBTkVMXF9GT09UUFJJTlRcX0xJU1RcX0lURU0KCjwvdGQ+PHRkPgoKYCdib3R0b21QYW5lbEZvb3RwcmludExpc3RJdGVtJ2AKCjwvdGQ+PHRkPgoK5bqV6YOo6I+c5Y2VIC0g5bCB6KOF5YiX6KGo6aG555uu5Y+z5Ye7Cgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpCT1RUT01cX1BBTkVMXF9QQU5FTFxfTElCUkFSWVxfTElTVFxfSVRFTQoKPC90ZD48dGQ+CgpgJ2JvdHRvbVBhbmVsUGFuZWxMaWJyYXJ5TGlzdEl0ZW0nYAoKPC90ZD48dGQ+CgrlupXpg6joj5zljZUgLSDpnaLmnb/lupPliJfooajpobnnm67lj7Plh7sKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCkJPVFRPTVxfUEFORUxcX1NJTVVMQVRJT05cX01PREVMXF9MSVNUXF9JVEVNCgo8L3RkPjx0ZD4KCmAnYm90dG9tUGFuZWxTaW11bGF0aW9uTW9kZWxMaXN0SXRlbSdgCgo8L3RkPjx0ZD4KCuW6lemDqOiPnOWNlSAtIOS7v+ecn+aooeWei+WIl+ihqOmhueebruWPs+WHuwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKQk9UVE9NXF9QQU5FTFxfU1lNQk9MXF9MSVNUXF9JVEVNCgo8L3RkPjx0ZD4KCmAnYm90dG9tUGFuZWxTeW1ib2xMaXN0SXRlbSdgCgo8L3RkPjx0ZD4KCuW6lemDqOiPnOWNlSAtIOespuWPt+WIl+ihqOmhueebruWPs+WHuwoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTEVGVFxfVFJFRVxfQkxBTksKCjwvdGQ+PHRkPgoKYCdsZWZ0VHJlZUJsYW5rJ2AKCjwvdGQ+PHRkPgoK5bem5L6n5bel56iL5qCRIC0g56m655m95Yy65Z+f5Y+z5Ye777yI5pqC5pyq5byA5pS+77ya5oyC5o6l5bu66K6+5Lit77yM5YWt5pa55rOV5a+56K+l5L2N572u6L+U5Zue56m6L2ZhbHNl77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpMRUZUXF9UUkVFXF9GT0xERVIKCjwvdGQ+PHRkPgoKYCdsZWZ0VHJlZUZvbGRlcidgCgo8L3RkPjx0ZD4KCuW3puS+p+W3peeoi+agkSAtIOaWh+S7tuWkueiKgueCueWPs+WHu++8iOaaguacquW8gOaUvu+8muaMguaOpeW7uuiuvuS4re+8jOWFreaWueazleWvueivpeS9jee9rui/lOWbnuepui9mYWxzZe+8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKTEVGVFxfVFJFRVxfUFJPSkVDVAoKPC90ZD48dGQ+CgpgJ2xlZnRUcmVlUHJvamVjdCdgCgo8L3RkPjx0ZD4KCuW3puS+p+W3peeoi+agkSAtIOW3peeoi+iKgueCueWPs+WHu++8iOaaguacquW8gOaUvu+8muaMguaOpeW7uuiuvuS4re+8jOWFreaWueazleWvueivpeS9jee9rui/lOWbnuepui9mYWxzZe+8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgojIyBSZW1hcmtzCgrnlKjkuo7mjIflrpropoHmk43kvZznmoTmmK/lk6rkuIDkuKrlj7PplK7oj5zljZUKCuWQjOS4gOebruagh+S9jee9ruWcqOeVjOmdouS4iuWvueW6lOS4gOexu+iiq+WPs+WHu+eahOWvueixoe+8jOS+i+WmguW6lemDqOiPnOWNleWZqOS7tuWIl+ihqOS4reeahOS4gOadoeWZqOS7tuiusOW9leOAgeW3puS+p+W3peeoi+agkeS4reeahOS4gOS4quW3peeoi+iKgueCuQoK5omp5bGV5Y+q6IO95pON5L2c5pys56+H5p6a5Li+5YiX5Ye655qE5L2N572u77yM5YW25a6D5L2N572u5LiN5a+55aSW5byA5pS+
+# ESYS\_RightClickMenuTarget enum
+
+系统 / 右键菜单目标位置
+
+## Signature
+
+```typescript
+enum ESYS_RightClickMenuTarget
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+BOTTOM\_PANEL\_3D\_MODEL\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanel3DModelListItem'`
+
+</td><td>
+
+底部菜单 - 3D 模型列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_CBB\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelCbbListItem'`
+
+</td><td>
+
+底部菜单 - 复用模块列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_DEVICE\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelDeviceListItem'`
+
+</td><td>
+
+底部菜单 - 器件列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_FOOTPRINT\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelFootprintListItem'`
+
+</td><td>
+
+底部菜单 - 封装列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_PANEL\_LIBRARY\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelPanelLibraryListItem'`
+
+</td><td>
+
+底部菜单 - 面板库列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_SIMULATION\_MODEL\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelSimulationModelListItem'`
+
+</td><td>
+
+底部菜单 - 仿真模型列表项目右击
+
+</td></tr>
+<tr><td>
+
+BOTTOM\_PANEL\_SYMBOL\_LIST\_ITEM
+
+</td><td>
+
+`'bottomPanelSymbolListItem'`
+
+</td><td>
+
+底部菜单 - 符号列表项目右击
+
+</td></tr>
+<tr><td>
+
+LEFT\_TREE\_BLANK
+
+</td><td>
+
+`'leftTreeBlank'`
+
+</td><td>
+
+左侧工程树 - 空白区域右击（暂未开放：挂接建设中，六方法对该位置返回空/false）
+
+</td></tr>
+<tr><td>
+
+LEFT\_TREE\_FOLDER
+
+</td><td>
+
+`'leftTreeFolder'`
+
+</td><td>
+
+左侧工程树 - 文件夹节点右击（暂未开放：挂接建设中，六方法对该位置返回空/false）
+
+</td></tr>
+<tr><td>
+
+LEFT\_TREE\_PROJECT
+
+</td><td>
+
+`'leftTreeProject'`
+
+</td><td>
+
+左侧工程树 - 工程节点右击（暂未开放：挂接建设中，六方法对该位置返回空/false）
+
+</td></tr>
+</tbody></table>
+
+## Remarks
+
+用于指定要操作的是哪一个右键菜单
+
+同一目标位置在界面上对应一类被右击的对象，例如底部菜单器件列表中的一条器件记录、左侧工程树中的一个工程节点
+
+扩展只能操作本篇枚举列出的位置，其它位置不对外开放

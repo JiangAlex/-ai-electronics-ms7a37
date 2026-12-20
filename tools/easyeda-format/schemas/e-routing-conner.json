@@ -1,1 +1,21 @@
-ewogICIkc2NoZW1hIjogImh0dHA6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQtMDcvc2NoZW1hIyIsCiAgInR5cGUiOiAic3RyaW5nIiwKICAiZW51bSI6IFsKICAgICJMNDUiLAogICAgIkw5MCIsCiAgICAiTCIsCiAgICAiUjQ1IiwKICAgICJSOTAiLAogICAgIlIiCiAgXSwKICAiZW51bURlc2NyaXB0aW9ucyI6IHsKICAgICJMNDUiOiAi57q/5p2hIDQ1IOW6piIsCiAgICAiTDkwIjogIue6v+adoSA5MCDluqYiLAogICAgIkwiOiAi57q/5p2h6Ieq55Sx6KeS5bqmIiwKICAgICJSNDUiOiAi5ZyG5bynIDQ1IOW6piIsCiAgICAiUjkwIjogIuWchuW8pyA5MCDluqYiLAogICAgIlIiOiAi5ZyG5byn6Ieq55Sx6KeS5bqmIgogIH0sCiAgImRlc2NyaXB0aW9uIjogIuW4g+e6v+aLkOinkuaooeW8jyIKfQ==
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "string",
+  "enum": [
+    "L45",
+    "L90",
+    "L",
+    "R45",
+    "R90",
+    "R"
+  ],
+  "enumDescriptions": {
+    "L45": "线条 45 度",
+    "L90": "线条 90 度",
+    "L": "线条自由角度",
+    "R45": "圆弧 45 度",
+    "R90": "圆弧 90 度",
+    "R": "圆弧自由角度"
+  },
+  "description": "布线拐角模式"
+}

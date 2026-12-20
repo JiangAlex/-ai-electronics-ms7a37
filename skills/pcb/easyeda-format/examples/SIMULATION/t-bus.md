@@ -1,1 +1,20 @@
-IyBUQnVzIOahiOS+iwoKIyMg5L2/55So56S65L6LCgojIyMg56S65L6LIDEKCmBgYAp7InR5cGUiOiJCVVMiLCJ0aWNrZXQiOjM1LCJpZCI6IjkxN2NmODQwMWYxMTM0ODEifXx8eyJidXNFbnRyeSI6e30sInpJbmRleCI6NiwiZ3JvdXBJZCI6IiIsImxvY2tlZCI6ZmFsc2V9fAp7InR5cGUiOiJMSU5FIiwidGlja2V0IjozNiwiaWQiOiI4OTlmMjU0ZjU3YzI5MGNhIn18fHsiZmlsbENvbG9yIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsInN0YXJ0WCI6NjAwLCJzdGFydFkiOi01NzAsImVuZFgiOjY4MCwiZW5kWSI6LTU3MCwibGluZUdyb3VwIjoiOTE3Y2Y4NDAxZjExMzQ4MSJ9fAp7InR5cGUiOiJMSU5FIiwidGlja2V0IjozNywiaWQiOiIwY2JmNmZhOTFlODA5NzY5In18fHsiZmlsbENvbG9yIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsInN0YXJ0WCI6NjgwLCJzdGFydFkiOi01NzAsImVuZFgiOjY4MCwiZW5kWSI6LTUwMCwibGluZUdyb3VwIjoiOTE3Y2Y4NDAxZjExMzQ4MSJ9fAp7InR5cGUiOiJMSU5FIiwidGlja2V0IjozOCwiaWQiOiIxMzNhMGVmNDY3NzAxZGE0In18fHsiZmlsbENvbG9yIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsInN0YXJ0WCI6NjgwLCJzdGFydFkiOi01MDAsImVuZFgiOjUwNSwiZW5kWSI6LTUwMCwibGluZUdyb3VwIjoiOTE3Y2Y4NDAxZjExMzQ4MSJ9fAp7InR5cGUiOiJMSU5FIiwidGlja2V0IjozOSwiaWQiOiJlN2M3M2Y4MGI5YTQxNzIzIn18fHsiZmlsbENvbG9yIjpudWxsLCJmaWxsU3R5bGUiOm51bGwsInN0cm9rZUNvbG9yIjpudWxsLCJzdHJva2VTdHlsZSI6bnVsbCwic3Ryb2tlV2lkdGgiOm51bGwsInN0YXJ0WCI6NTA1LCJzdGFydFkiOi01MDAsImVuZFgiOjUwNSwiZW5kWSI6LTU2NSwibGluZUdyb3VwIjoiOTE3Y2Y4NDAxZjExMzQ4MSJ9fAp7InR5cGUiOiJBVFRSIiwidGlja2V0Ijo0MCwiaWQiOiJmZDM2Y2YzMTMxMmJiZmNkIn18fHsieCI6NTkyLjUsInkiOi01MDAsInJvdGF0aW9uIjowLCJjb2xvciI6bnVsbCwiZm9udEZhbWlseSI6bnVsbCwiZm9udFNpemUiOm51bGwsImZvbnRXZWlnaHQiOm51bGwsIml0YWxpYyI6bnVsbCwidW5kZXJsaW5lIjpudWxsLCJhbGlnbiI6IkxFRlRfQk9UVE9NIiwidmFsdWUiOiJCVVNbMDo1XSIsImtleVZpc2libGUiOmZhbHNlLCJ2YWx1ZVZpc2libGUiOnRydWUsImtleSI6Ik5FVCIsImZpbGxDb2xvciI6bnVsbCwicGFyZW50SWQiOiI5MTdjZjg0MDFmMTEzNDgxIiwiekluZGV4Ijo0LCJncm91cElkIjoiIiwibG9ja2VkIjpmYWxzZSwic3RyaWtlb3V0IjpudWxsfQpgYGAKCiMjIOi/lOWbnuaWh+ahowoKLSBb6L+U5ZueIFNJTVVMQVRJT04g5rGH5oC7XSguLi8uLi9kb2N1bWVudHMvU0lNVUxBVElPTi5tZCkKLSBb5p+l55yL5Zu+5YWD5a6a5LmJXSguLi8uLi9wcmltaXRpdmVzL1NJTVVMQVRJT04vYnVzLm1kKQoK
+# TBus 案例
+
+## 使用示例
+
+### 示例 1
+
+```
+{"type":"BUS","ticket":35,"id":"917cf8401f113481"}||{"busEntry":{},"zIndex":6,"groupId":"","locked":false}|
+{"type":"LINE","ticket":36,"id":"899f254f57c290ca"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":600,"startY":-570,"endX":680,"endY":-570,"lineGroup":"917cf8401f113481"}|
+{"type":"LINE","ticket":37,"id":"0cbf6fa91e809769"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":680,"startY":-570,"endX":680,"endY":-500,"lineGroup":"917cf8401f113481"}|
+{"type":"LINE","ticket":38,"id":"133a0ef467701da4"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":680,"startY":-500,"endX":505,"endY":-500,"lineGroup":"917cf8401f113481"}|
+{"type":"LINE","ticket":39,"id":"e7c73f80b9a41723"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":505,"startY":-500,"endX":505,"endY":-565,"lineGroup":"917cf8401f113481"}|
+{"type":"ATTR","ticket":40,"id":"fd36cf31312bbfcd"}||{"x":592.5,"y":-500,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_BOTTOM","value":"BUS[0:5]","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"917cf8401f113481","zIndex":4,"groupId":"","locked":false,"strikeout":null}
+```
+
+## 返回文档
+
+- [返回 SIMULATION 汇总](../../documents/SIMULATION.md)
+- [查看图元定义](../../primitives/SIMULATION/bus.md)
+

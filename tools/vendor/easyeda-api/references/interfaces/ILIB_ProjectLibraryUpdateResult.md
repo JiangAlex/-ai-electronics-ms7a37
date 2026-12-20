@@ -1,1 +1,227 @@
-IyBJTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZVJlc3VsdCBpbnRlcmZhY2UKCuW3peeoi+W6k+abtOaWsOe7k+aenAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0CmBgYAoKIyMgUmVtYXJrcwoK5ZCE5pWw57uE5LuF5YyF5ZCr5pys5qyh5a6e6ZmF5pu05paw55qE5a+56LGh77yb5pyq5om+5Yiw5ZCM5ZCN5a+56LGh5oiW5pu05paw5aSx6LSl55qE5a+56LGh5LiN5YyF5ZCr5Zyo5YaFCgojIyBQcm9wZXJ0aWVzCgo8dGFibGU+PHRoZWFkPjx0cj48dGg+CgpQcm9wZXJ0eQoKPC90aD48dGg+CgpNb2RpZmllcnMKCjwvdGg+PHRoPgoKVHlwZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKW2ZhaWxlZF0oLi9JTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoK5pu05paw5aSx6LSl55qE5a+56LGhIFVVSUQg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbbW9kZV0oLi9JTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCltFTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZU1vZGVdKC4uL2VudW1zL0VMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVNb2RlLm1kKQoKPC90ZD48dGQ+CgrmnKzmrKHkvb/nlKjnmoTmm7TmlrDmlrnlvI8KCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltub3RGb3VuZF0oLi9JTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoK5pyq5om+5Yiw5Y+v5pu05paw5p2l5rqQ55qE5a+56LGhIFVVSUQg5YiX6KGo77yI5oyJ5ZCN56ew5Yy56YWN5pe25Y2z44CM5pyq5om+5Yiw5ZCM5ZCN5a+56LGh44CN77yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJvamVjdFV1aWRdKC4vSUxJQl9Qcm9qZWN0TGlicmFyeVVwZGF0ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK55uu5qCH5bel56iLIFVVSUQKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KClt1cGRhdGVkRGV2aWNlc10oLi9JTElCX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0Lm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCkFycmF5Jmx0O3N0cmluZyZndDsKCjwvdGQ+PHRkPgoK5bey5pu05paw55qE5Zmo5Lu2IFVVSUQg5YiX6KGoCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbdXBkYXRlZEZvb3RwcmludHNdKC4vSUxJQl9Qcm9qZWN0TGlicmFyeVVwZGF0ZVJlc3VsdC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCuW3suabtOaWsOeahOWwgeijhSBVVUlEIOWIl+ihqAoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3VwZGF0ZWRTeW1ib2xzXSguL0lMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVSZXN1bHQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKQXJyYXkmbHQ7c3RyaW5nJmd0OwoKPC90ZD48dGQ+Cgrlt7Lmm7TmlrDnmoTnrKblj7cgVVVJRCDliJfooagKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPgoKLS0tCgojIyBQcm9wZXJ0eSBEZXRhaWxzCgojIyMgZmFpbGVkCgojIElMSUJcX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0LmZhaWxlZCBwcm9wZXJ0eQoK5pu05paw5aSx6LSl55qE5a+56LGhIFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKZmFpbGVkOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyBtb2RlCgojIElMSUJcX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0Lm1vZGUgcHJvcGVydHkKCuacrOasoeS9v+eUqOeahOabtOaWsOaWueW8jwoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm1vZGU6IEVMSUJfUHJvamVjdExpYnJhcnlVcGRhdGVNb2RlOwpgYGAKCiMjIyBub3Rmb3VuZAoKIyBJTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZVJlc3VsdC5ub3RGb3VuZCBwcm9wZXJ0eQoK5pyq5om+5Yiw5Y+v5pu05paw5p2l5rqQ55qE5a+56LGhIFVVSUQg5YiX6KGo77yI5oyJ5ZCN56ew5Yy56YWN5pe25Y2z44CM5pyq5om+5Yiw5ZCM5ZCN5a+56LGh44CN77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKbm90Rm91bmQ6IEFycmF5PHN0cmluZz47CmBgYAoKIyMjIHByb2plY3R1dWlkCgojIElMSUJcX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0LnByb2plY3RVdWlkIHByb3BlcnR5Cgrnm67moIflt6XnqIsgVVVJRAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByb2plY3RVdWlkOiBzdHJpbmc7CmBgYAoKIyMjIHVwZGF0ZWRkZXZpY2VzCgojIElMSUJcX1Byb2plY3RMaWJyYXJ5VXBkYXRlUmVzdWx0LnVwZGF0ZWREZXZpY2VzIHByb3BlcnR5Cgrlt7Lmm7TmlrDnmoTlmajku7YgVVVJRCDliJfooagKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp1cGRhdGVkRGV2aWNlczogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgdXBkYXRlZGZvb3RwcmludHMKCiMgSUxJQlxfUHJvamVjdExpYnJhcnlVcGRhdGVSZXN1bHQudXBkYXRlZEZvb3RwcmludHMgcHJvcGVydHkKCuW3suabtOaWsOeahOWwgeijhSBVVUlEIOWIl+ihqAoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnVwZGF0ZWRGb290cHJpbnRzOiBBcnJheTxzdHJpbmc+OwpgYGAKCiMjIyB1cGRhdGVkc3ltYm9scwoKIyBJTElCXF9Qcm9qZWN0TGlicmFyeVVwZGF0ZVJlc3VsdC51cGRhdGVkU3ltYm9scyBwcm9wZXJ0eQoK5bey5pu05paw55qE56ym5Y+3IFVVSUQg5YiX6KGoCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKdXBkYXRlZFN5bWJvbHM6IEFycmF5PHN0cmluZz47CmBgYAo=
+# ILIB\_ProjectLibraryUpdateResult interface
+
+工程库更新结果
+
+## Signature
+
+```typescript
+interface ILIB_ProjectLibraryUpdateResult
+```
+
+## Remarks
+
+各数组仅包含本次实际更新的对象；未找到同名对象或更新失败的对象不包含在内
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[failed](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+更新失败的对象 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[mode](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+[ELIB\_ProjectLibraryUpdateMode](../enums/ELIB_ProjectLibraryUpdateMode.md)
+
+</td><td>
+
+本次使用的更新方式
+
+</td></tr>
+<tr><td>
+
+[notFound](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+未找到可更新来源的对象 UUID 列表（按名称匹配时即「未找到同名对象」）
+
+</td></tr>
+<tr><td>
+
+[projectUuid](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+目标工程 UUID
+
+</td></tr>
+<tr><td>
+
+[updatedDevices](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+已更新的器件 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[updatedFootprints](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+已更新的封装 UUID 列表
+
+</td></tr>
+<tr><td>
+
+[updatedSymbols](./ILIB_ProjectLibraryUpdateResult.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+已更新的符号 UUID 列表
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### failed
+
+# ILIB\_ProjectLibraryUpdateResult.failed property
+
+更新失败的对象 UUID 列表
+
+## Signature
+
+```typescript
+failed: Array<string>;
+```
+
+### mode
+
+# ILIB\_ProjectLibraryUpdateResult.mode property
+
+本次使用的更新方式
+
+## Signature
+
+```typescript
+mode: ELIB_ProjectLibraryUpdateMode;
+```
+
+### notfound
+
+# ILIB\_ProjectLibraryUpdateResult.notFound property
+
+未找到可更新来源的对象 UUID 列表（按名称匹配时即「未找到同名对象」）
+
+## Signature
+
+```typescript
+notFound: Array<string>;
+```
+
+### projectuuid
+
+# ILIB\_ProjectLibraryUpdateResult.projectUuid property
+
+目标工程 UUID
+
+## Signature
+
+```typescript
+projectUuid: string;
+```
+
+### updateddevices
+
+# ILIB\_ProjectLibraryUpdateResult.updatedDevices property
+
+已更新的器件 UUID 列表
+
+## Signature
+
+```typescript
+updatedDevices: Array<string>;
+```
+
+### updatedfootprints
+
+# ILIB\_ProjectLibraryUpdateResult.updatedFootprints property
+
+已更新的封装 UUID 列表
+
+## Signature
+
+```typescript
+updatedFootprints: Array<string>;
+```
+
+### updatedsymbols
+
+# ILIB\_ProjectLibraryUpdateResult.updatedSymbols property
+
+已更新的符号 UUID 列表
+
+## Signature
+
+```typescript
+updatedSymbols: Array<string>;
+```

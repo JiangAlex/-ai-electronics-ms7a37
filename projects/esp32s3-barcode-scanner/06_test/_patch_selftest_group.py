@@ -1,1 +1,68 @@
-IiIiQ2FycnkgdGhlIHNlbGZ0ZXN0IGZsYWcgdGhyb3VnaCB0byB0aGUgQVBJIGFuZCBnaXZlIHRoZSBzZWxmLXRlc3RzIHRoZWlyIG93bgpncm91cCBpbiB0aGUgbGF1bmNoIGxpc3QuCgpUaGUgb3duZXI6ICLllZ/li5XkvYfliJc66YKE5piv5pyJ5Lqb5piv5bey5a6M5oiQ55qE5L2H5YiXIgoKVGhlIHRocmVlIGd1YXJkIHJlcXVlc3RzIGFyZSBzZWxmLXRlc3RzIHdob3NlIHB1cnBvc2UgaXMgYWxyZWFkeSBmdWxmaWxsZWQKYW5kIHZlcmlmaWVkLiBUaGV5IG11c3Qgbm90IHNpdCBpbiB0aGUgc2FtZSBsaXN0IGFzIHRoZSByZWFsIHdvcmsuCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvcHJvamVjdHMvZXNwMzJzMy1iYXJjb2RlLXNjYW5uZXIvMDZfdGVzdCIpCkNPUkUgPSBST09UIC8gInF1ZXVlX2NvcmUucHkiCldFQiA9IFJPT1QgLyAid2ViX2d1aV9tczdhMzcucHkiCgpjb3JlID0gQ09SRS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKd2ViID0gV0VCLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gY29yZQpPTEQgPSAnJycgICAgICAgICJkb25lIjogZG9uZSwKICAgICAgICAia2luZCI6IGtpbmQsJycnCk5FVyA9ICcnJyAgICAgICAgImRvbmUiOiBkb25lLAogICAgICAgICJraW5kIjoga2luZCwKICAgICAgICAic2VsZnRlc3QiOiBib29sKHJlcS5nZXQoInNlbGZ0ZXN0IikpLCcnJwphc3NlcnQgY29yZS5jb3VudChPTEQpID09IDEsIGYiY29yZSBhbmNob3IgY291bnQ9e2NvcmUuY291bnQoT0xEKX0iCmNvcmUgPSBjb3JlLnJlcGxhY2UoT0xELCBORVcpCnByaW50KCJvazogY29yZSBzZWxmdGVzdCBmaWVsZCIpCgpjb21waWxlKGNvcmUsIHN0cihDT1JFKSwgImV4ZWMiKQpwcmludCgiU1lOVEFYIE9LIChjb3JlKSIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB3ZWIKT0xEX0pTID0gIiIiIGNvbnN0IGdyb3Vwcz1bWyJuZXZlciIsIuWwmuacquWft+ihjOmBjiJdLFsic3RhbGUiLCLkuIrmrKHkuK3mlrfvvIzlj6/ku6Xph43ot5EiXSxbImZhaWxlZCIsIuW3suWft+ihjOmBju+8iOWkseaVl++8iSJdLAogICAgICAgICAgICAgICBbInJ1bm5pbmciLCLln7fooYzkuK0iXSxbImRvbmUiLCLlt7LlrozmiJAiXV07IiIiCk5FV19KUyA9ICIiIiAvLyBzZWxmLXRlc3RzIGFyZSByZWdyZXNzaW9uIGV2aWRlbmNlLCBub3QgcGVuZGluZyB3b3JrIC0gdGhleSBnZXQgdGhlaXIgb3duIGdyb3VwCiBjb25zdCBncm91cHM9W1sibmV2ZXIiLCLlsJrmnKrln7fooYzpgY4iXSxbInN0YWxlIiwi5LiK5qyh5Lit5pa377yM5Y+v5Lul6YeN6LeRIl0sWyJmYWlsZWQiLCLlt7Lln7fooYzpgY7vvIjlpLHmlZfvvIkiXSwKICAgICAgICAgICAgICAgWyJydW5uaW5nIiwi5Z+36KGM5LitIl0sWyJkb25lIiwi5bey5a6M5oiQIl1dOwogY29uc3Qgc2VsZnRlc3RzPVJFUVMuZmlsdGVyKHI9PnIuc2VsZnRlc3QpOwogY29uc3Qgd29yaz1SRVFTLmZpbHRlcihyPT4hci5zZWxmdGVzdCk7IiIiCmFzc2VydCB3ZWIuY291bnQoT0xEX0pTKSA9PSAxLCBmIndlYiBncm91cHMgYW5jaG9yIGNvdW50PXt3ZWIuY291bnQoT0xEX0pTKX0iCndlYiA9IHdlYi5yZXBsYWNlKE9MRF9KUywgTkVXX0pTKQpwcmludCgib2s6IHdlYiBncm91cHMgc3BsaXQiKQoKT0xEX1VTRSA9ICIiIiAgY29uc3QgZz1SRVFTLmZpbHRlcihyPT4oci5raW5kfHwibmV2ZXIiKT09PWspOyIiIgpORVdfVVNFID0gIiIiICBjb25zdCBnPXdvcmsuZmlsdGVyKHI9PihyLmtpbmR8fCJuZXZlciIpPT09ayk7IiIiCmFzc2VydCB3ZWIuY291bnQoT0xEX1VTRSkgPT0gMSwgZiJ3ZWIgZmlsdGVyIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9VU0UpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX1VTRSwgTkVXX1VTRSkKcHJpbnQoIm9rOiB3ZWIgZmlsdGVyIHVzZXMgd29yayIpCgpPTERfRU5EID0gIiIiICBlbC5pbm5lckhUTUw9aHRtbDsKfQphc3luYyBmdW5jdGlvbiBsb2FkUmVxdWVzdHMoKXsiIiIKTkVXX0VORCA9ICIiIiBpZihzZWxmdGVzdHMubGVuZ3RoKXsKICBodG1sKz1gPGRpdiBjbGFzcz0ibGlzdCIgc3R5bGU9Im1hcmdpbi10b3A6MTJweCI+PGRpdiBjbGFzcz0iaXRlbSI+PGI+6Ziy6K236Ieq5oiR5ris6KmmPC9iPuOAgDxzcGFuIGNsYXNzPSJzbWFsbCI+5LiN5piv5b6F5YGa55qE5bel5L2c77yM5piv6Ziy6K235qmf5Yi255qE6amX6K2J6K2J5pOa77yb6KaB6YeN6LeR5omN5pyD5pyJ5L2c55SoPC9zcGFuPjwvZGl2PmAKICAgK3NlbGZ0ZXN0cy5tYXAocj0+cm93KHIsdHJ1ZSkpLmpvaW4oIiIpKyc8L2Rpdj4nOwogfQogZWwuaW5uZXJIVE1MPWh0bWw7Cn0KYXN5bmMgZnVuY3Rpb24gbG9hZFJlcXVlc3RzKCl7IiIiCmFzc2VydCB3ZWIuY291bnQoT0xEX0VORCkgPT0gMSwgZiJ3ZWIgZW5kIGFuY2hvciBjb3VudD17d2ViLmNvdW50KE9MRF9FTkQpfSIKd2ViID0gd2ViLnJlcGxhY2UoT0xEX0VORCwgTkVXX0VORCkKcHJpbnQoIm9rOiB3ZWIgc2VsZnRlc3QgZ3JvdXAiKQoKY29tcGlsZSh3ZWIsIHN0cihXRUIpLCAiZXhlYyIpCnByaW50KCJTWU5UQVggT0sgKHdlYikiKQoKQ09SRS53cml0ZV90ZXh0KGNvcmUsIGVuY29kaW5nPSJ1dGYtOCIpCldFQi53cml0ZV90ZXh0KHdlYiwgZW5jb2Rpbmc9InV0Zi04IikKcHJpbnQoImNvcmUgd3JpdHRlbiIsIGxlbihjb3JlKSwgIndlYiB3cml0dGVuIiwgbGVuKHdlYikpCg==
+"""Carry the selftest flag through to the API and give the self-tests their own
+group in the launch list.
+
+The owner: "啟動佇列:還是有些是已完成的佇列"
+
+The three guard requests are self-tests whose purpose is already fulfilled
+and verified. They must not sit in the same list as the real work.
+"""
+from pathlib import Path
+
+ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test")
+CORE = ROOT / "queue_core.py"
+WEB = ROOT / "web_gui_ms7a37.py"
+
+core = CORE.read_text(encoding="utf-8")
+web = WEB.read_text(encoding="utf-8")
+
+# ------------------------------------------------------------------ core
+OLD = '''        "done": done,
+        "kind": kind,'''
+NEW = '''        "done": done,
+        "kind": kind,
+        "selftest": bool(req.get("selftest")),'''
+assert core.count(OLD) == 1, f"core anchor count={core.count(OLD)}"
+core = core.replace(OLD, NEW)
+print("ok: core selftest field")
+
+compile(core, str(CORE), "exec")
+print("SYNTAX OK (core)")
+
+# ------------------------------------------------------------------ web
+OLD_JS = """ const groups=[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],
+               ["running","執行中"],["done","已完成"]];"""
+NEW_JS = """ // self-tests are regression evidence, not pending work - they get their own group
+ const groups=[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],
+               ["running","執行中"],["done","已完成"]];
+ const selftests=REQS.filter(r=>r.selftest);
+ const work=REQS.filter(r=>!r.selftest);"""
+assert web.count(OLD_JS) == 1, f"web groups anchor count={web.count(OLD_JS)}"
+web = web.replace(OLD_JS, NEW_JS)
+print("ok: web groups split")
+
+OLD_USE = """  const g=REQS.filter(r=>(r.kind||"never")===k);"""
+NEW_USE = """  const g=work.filter(r=>(r.kind||"never")===k);"""
+assert web.count(OLD_USE) == 1, f"web filter anchor count={web.count(OLD_USE)}"
+web = web.replace(OLD_USE, NEW_USE)
+print("ok: web filter uses work")
+
+OLD_END = """  el.innerHTML=html;
+}
+async function loadRequests(){"""
+NEW_END = """ if(selftests.length){
+  html+=`<div class="list" style="margin-top:12px"><div class="item"><b>防護自我測試</b>　<span class="small">不是待做的工作，是防護機制的驗證證據；要重跑才會有作用</span></div>`
+   +selftests.map(r=>row(r,true)).join("")+'</div>';
+ }
+ el.innerHTML=html;
+}
+async function loadRequests(){"""
+assert web.count(OLD_END) == 1, f"web end anchor count={web.count(OLD_END)}"
+web = web.replace(OLD_END, NEW_END)
+print("ok: web selftest group")
+
+compile(web, str(WEB), "exec")
+print("SYNTAX OK (web)")
+
+CORE.write_text(core, encoding="utf-8")
+WEB.write_text(web, encoding="utf-8")
+print("core written", len(core), "web written", len(web))

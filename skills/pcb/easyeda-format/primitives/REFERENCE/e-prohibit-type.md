@@ -1,1 +1,31 @@
-IyBFUHJvaGliaXRUeXBlCgo+IOi/lOWbniBbUkVGRVJFTkNFIOexu+Wei+e0ouW8lV0oLi4vLi4vZG9jdW1lbnRzL1JFRkVSRU5DRS5tZCkKCiMjIOWumuS5iQoK5Yy65Z+f56aB5q2i57G75Z6LCgojIyDlj5blgLwKCnwg5Y+W5YC8IHwg57G75Z6LIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IGBDT01QT05FTlRgIHwgc3RyaW5nIHwg56aB5q2i5YWD5Lu2IHwKfCBgVklBYCB8IHN0cmluZyB8IOemgeatoui/h+WtlCB8CnwgYFRSQUNLYCB8IHN0cmluZyB8IOemgeatouW4g+e6vyB8CnwgYEZJTExgIHwgc3RyaW5nIHwg56aB5q2i5pS+572u5aGr5YWF5Yy65Z+fIHwKfCBgQ09QUEVSYCB8IHN0cmluZyB8IOemgeatouimhumTnCB8CnwgYFBMQU5FYCB8IHN0cmluZyB8IOemgeatouWGheeUteWxgiB8CgojIyBKU09OIFNjaGVtYQoK4oaSIFvmn6XnnIsgSlNPTiBTY2hlbWFdKC4uLy4uL3NjaGVtYXMvZS1wcm9oaWJpdC10eXBlLmpzb24pCgojIyDlhbPogZTlm77lhYMKCl/ml6DlhbPogZTlm77lhYNfCgojIyDnpLrkvosKCuKGkiBb5p+l55yL56S65L6LXSguLi8uLi9leGFtcGxlcy9SRUZFUkVOQ0UvZS1wcm9oaWJpdC10eXBlLm1kKQoK
+# EProhibitType
+
+> 返回 [REFERENCE 类型索引](../../documents/REFERENCE.md)
+
+## 定义
+
+区域禁止类型
+
+## 取值
+
+| 取值 | 类型 | 说明 |
+|------|------|------|
+| `COMPONENT` | string | 禁止元件 |
+| `VIA` | string | 禁止过孔 |
+| `TRACK` | string | 禁止布线 |
+| `FILL` | string | 禁止放置填充区域 |
+| `COPPER` | string | 禁止覆铜 |
+| `PLANE` | string | 禁止内电层 |
+
+## JSON Schema
+
+→ [查看 JSON Schema](../../schemas/e-prohibit-type.json)
+
+## 关联图元
+
+_无关联图元_
+
+## 示例
+
+→ [查看示例](../../examples/REFERENCE/e-prohibit-type.md)
+

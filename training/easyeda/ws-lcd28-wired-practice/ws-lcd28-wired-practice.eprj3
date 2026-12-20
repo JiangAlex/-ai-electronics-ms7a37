@@ -1,1 +1,68 @@
-ewogICJuYW1lIjogIndzLWxjZDI4LXdpcmVkLXByYWN0aWNlIiwKICAib3duZXJfdXVpZCI6ICIwODE5ZjA1YzRlZWY0YzcxYWNlOTBkODIyYTk5MGU4NyIsCiAgImNyZWF0b3JfdXVpZCI6ICIwODE5ZjA1YzRlZWY0YzcxYWNlOTBkODIyYTk5MGU4NyIsCiAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0xMSAyMToyOTozNSIsCiAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0xMSAyMToyOTozNSIsCiAgIm1vZGlmaWVyX3V1aWQiOiAiMDgxOWYwNWM0ZWVmNGM3MWFjZTkwZDgyMmE5OTBlODciLAogICJjb250ZW50IjogIlRyYWluaW5nOiBIZXJtZXMgZHJhd3MgYSByZWFkYWJsZSB3aXJlZCBzY2hlbWF0aWMgKG5vdCBhIHByb2R1Y3QgZGVzaWduKSIsCiAgImFyY2hpdmUiOiBmYWxzZSwKICAiY2JiX3Byb2plY3QiOiAwLAogICJ0aHVtYiI6ICIiLAogICJ0aWNrZXQiOiAxLAogICJnX3RpY2tldCI6IDEsCiAgImJvYXJkcyI6IFtdLAogICJibG9ja19zeW1ib2xfYXR0cnNfZ3JvdXBzIjoge30sCiAgImRlZmF1bHRfc2hlZXQiOiAiIiwKICAiYnJhbmNoX3V1aWQiOiAiIiwKICAicGNiX2NvdW50IjogMCwKICAiZm9ybWF0IjogImZvbGRlciIsCiAgInByb2ZpbGUiOiB7CiAgICAiYm9hcmRzIjogewogICAgICAiZjQ2ZjYzOTc2MmFiOWQ3NiI6IHsKICAgICAgICAidXVpZCI6ICJmNDZmNjM5NzYyYWI5ZDc2IiwKICAgICAgICAidGl0bGUiOiAiQm9hcmQxIiwKICAgICAgICAiekluZGV4IjogMQogICAgICB9CiAgICB9LAogICAgInNjaGVtYXRpY3MiOiB7CiAgICAgICI2NTcxNGIxYmQ3NGQ2MTNjIjogewogICAgICAgICJ1dWlkIjogIjY1NzE0YjFiZDc0ZDYxM2MiLAogICAgICAgICJuYW1lIjogIlNjaGVtYXRpYzEiLAogICAgICAgICJib2FyZCI6ICJmNDZmNjM5NzYyYWI5ZDc2IiwKICAgICAgICAic291cmNlIjogIiIsCiAgICAgICAgInZlcnNpb24iOiAiMTc5NzA1NDA1MzgwNyIsCiAgICAgICAgInVwZGF0ZVRpbWUiOiAxNzk3MDU0MDUzODA3CiAgICAgIH0KICAgIH0sCiAgICAic2hlZXRzIjogewogICAgICAiOWNmOWY2ZTA2NDQyY2U0ZCI6IHsKICAgICAgICAidXVpZCI6ICI5Y2Y5ZjZlMDY0NDJjZTRkIiwKICAgICAgICAidGl0bGUiOiAiUDEiLAogICAgICAgICJzY2hlbWF0aWNfdXVpZCI6ICI2NTcxNGIxYmQ3NGQ2MTNjIiwKICAgICAgICAiekluZGV4IjogMSwKICAgICAgICAic291cmNlIjogIiIsCiAgICAgICAgInZlcnNpb24iOiAiMTc5NzA1NDA1MzgwNyIsCiAgICAgICAgInVwZGF0ZVRpbWUiOiAxNzk3MDU0MDUzODA3CiAgICAgIH0KICAgIH0sCiAgICAicGNicyI6IHsKICAgICAgImZjNTQzMzAwMTdkODdlZGQiOiB7CiAgICAgICAgInV1aWQiOiAiZmM1NDMzMDAxN2Q4N2VkZCIsCiAgICAgICAgInRpdGxlIjogIlBDQjEiLAogICAgICAgICJib2FyZCI6ICJmNDZmNjM5NzYyYWI5ZDc2IiwKICAgICAgICAicGFyZW50X3V1aWQiOiAiIiwKICAgICAgICAic291cmNlIjogIiIsCiAgICAgICAgInZlcnNpb24iOiAiMTc5Njk5NTc4Mzk3MCIsCiAgICAgICAgInVwZGF0ZVRpbWUiOiAxNzk2OTk1NzgzOTcwCiAgICAgIH0KICAgIH0sCiAgICAicGFuZWxzIjoge30sCiAgICAiYmxvY2tTeW1ib2xzIjoge30sCiAgICAib3duZXIiOiB7CiAgICAgICJ1dWlkIjogIjA4MTlmMDVjNGVlZjRjNzFhY2U5MGQ4MjJhOTkwZTg3IgogICAgfSwKICAgICJzaW1TY2hlbWF0aWNzIjoge30sCiAgICAic2ltdWxhdGlvbnMiOiB7fQogIH0KfQ==
+{
+  "name": "ws-lcd28-wired-practice",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-11 21:29:35",
+  "updated_at": "2026-12-11 21:29:35",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "Training: Hermes draws a readable wired schematic (not a product design)",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "f46f639762ab9d76": {
+        "uuid": "f46f639762ab9d76",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "65714b1bd74d613c": {
+        "uuid": "65714b1bd74d613c",
+        "name": "Schematic1",
+        "board": "f46f639762ab9d76",
+        "source": "",
+        "version": "1797054053807",
+        "updateTime": 1797054053807
+      }
+    },
+    "sheets": {
+      "9cf9f6e06442ce4d": {
+        "uuid": "9cf9f6e06442ce4d",
+        "title": "P1",
+        "schematic_uuid": "65714b1bd74d613c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797054053807",
+        "updateTime": 1797054053807
+      }
+    },
+    "pcbs": {
+      "fc54330017d87edd": {
+        "uuid": "fc54330017d87edd",
+        "title": "PCB1",
+        "board": "f46f639762ab9d76",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796995783970",
+        "updateTime": 1796995783970
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

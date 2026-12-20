@@ -1,1 +1,47 @@
-LS0tCm5hbWU6IG1mZy1jaGVjawpkZXNjcmlwdGlvbjogIm1hbnVmYWN0dXJpbmctYWdlbnQg5bCI55So77ya5qqi5p+l6KO96YCg5YyF77yIR2VyYmVyIC8gRHJpbGwgLyBCT00gLyBDUEzvvIzos4fmlpnlpL7miJYgemlw77yJ55qE6b2K5YWo5bqm6IiH5LiA6Ie05oCn77yM55Si55SfIFNIQTI1NiDmuIXllq7oiIfmqqLmn6XloLHlkYrjgIJHNSDliY3nva7mqqLmn6XjgIHmoLjlsI3oo73pgKDos4fmlpnmmYLkvb/nlKjjgILlj6roroDvvIzkuI3kv67mlLnoo73pgKDljIXjgIIiCnZlcnNpb246IDAuMS4wCnBsYXRmb3JtczogW2xpbnV4XQptZXRhZGF0YToKICBoZXJtZXM6CiAgICB0YWdzOiBbTWFudWZhY3R1cmluZywgR2VyYmVyLCBCT00sIENQTCwgSkxDUENCXQotLS0KCiMgbWZnLWNoZWNr77ya6KO96YCg5YyF5LiA6Ie05oCn5qqi5p+lCgrlhYjpgbXlroggYGFpLWVsZWN0cm9uaWNzLXdvcmtmbG93YOOAguacrCBza2lsbCDlj6roroDlj5boo73pgKDljIXkuKblr6vmqqLmn6XloLHlkYrvvIwqKuS4jeS/ruaUueOAgeS4jeS4iuWCs+OAgeS4jeS4i+WWrioq44CCCgojIyDmjIfku6TvvIjllK/kuIDlhYHoqLHnmoTnlKjms5XvvIznlKggYHRlcm1pbmFsYCDln7fooYzvvIzkuIDmrKHkuIDlgIvvvIzkuI3liqDnrqHnt5rmiJbph43lsI7lkJHvvIkKCmBgYAovaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy90b29scy9zY3JpcHRzL21mZ19jaGVjay5weSA86KO96YCg5YyF6LOH5paZ5aS+5oiWIC56aXAg55qE57WV5bCN6Lev5b6RPgpgYGAKCi0g6KO96YCg5YyF5b+F6aCI55u05o6l5pS+5ZyoIGBwcm9qZWN0cy885bCI5qGIPi8wN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy9gIOaIliBgMDNfcGNiL2RyYWZ0cy9gIOW6leS4i+OAggotIOS4jeimgeiHquW3seino+WjkyB6aXDjgIHkuI3opoHnlKggYGV4ZWN1dGVfY29kZWDjgIHkuI3opoHoh6rlt7Hlr6vnqIvlvI/liIbmnpDmqpTmoYjjgIIKCiMjIOacg+aqouafpeS7gOm6vAoKfCDpoIXnm64gfCDlhaflrrkgfAp8LS0tfC0tLXwKfCDpvYrlhajluqYgfCDpoIIv5bqV6YqF44CB6aCC57Wy5Y2w44CB6aCCL+W6lemYsueEiuOAgeadv+ahhuOAgemRveWtlOOAgUJPTeOAgUNQTCB8CnwgR2VyYmVyIHwgYCVGU2Ag5qC85byP44CBYCVNT2Ag5Zau5L2N44CBYE0wMipgIOe1kOWwvuOAgeWQhOWxpOWWruS9jeS4gOiHtCB8Cnwg6ZG95a2UIHwg5Zau5L2N44CB5YiA5YW35pW444CB5a2U5pW477yb6IiHIEdlcmJlciDllq7kvY3mr5TovIMgfAp8IOeJiOiZnyB8IOaqlOWQjeeahCBgdlguWWAg5piv5ZCm5LiA6Ie0IHwKfCBCT00g4oaUIENQTCB8IOS9jeiZn+mbmeWQkeavlOWwjeOAgemHjeikh+S9jeiZn+OAgUJPTSDmlbjph4/oiIfkvY3omZ/mlbggfAp8IOadv+ahhiB8IOW+nuadv+ahhuWxpOeul+WkluW9ouWwuuWvuCB8Cnwg5riF5ZauIHwg5q+P5YCL5qqU5qGI55qEIGJ5dGVzIOiIhyBTSEEyNTYgfAoKIyMg57WQ5p6cCgotIOWbnuWCsyBKU09O77yaYHZlcmRpY3Rg77yIUEFTUyAvIFdBUk4gLyBGQUlM77yJ44CBYGlzc3Vlc2DjgIFgd2FybmluZ3Ng44CBYGJvYXJkX291dGxpbmVfZXh0ZW50YOOAgWBib21fY3BsYOOAgeWgseWRiui3r+W+keOAggotIOWgseWRiu+8mmAwN19tYW51ZmFjdHVyaW5nL2RyYWZ0cy886KO96YCg5YyFPl9tZmdjaGVja1885pmC6ZaTPi5tZGAg6IiHIGAuanNvbmDvvIjkuI3opobok4vvvInjgIIKLSDntIDpjITvvJpgcHJvamVjdHMvPOWwiOahiD4vbG9ncy9tZmdfY2hlY2subG9nYOOAggoKIyMg5Zue5aCx5pmC6KaB5a+r5riF5qWaCgotIGBQQVNTYCDlj6rku6PooagqKuaqlOahiOm9iuWFqOOAgeagvOW8j+iIhyBCT00vQ1BMIOS4gOiHtCoq77yMKirkuI3mmK8qKiBEUkPjgIFERk0g5oiW5Y+v6KO96YCg55qE5L+d6K2J44CCCi0g5p2/5qGG5bC65a+46KaB5ZKM5qmf5qeL6I2J56i/77yIMDRfbWVjaGFuaWNhbO+8ieavlOWwje+8jOS4jeS4gOiHtOimgeWIl+eCuuW+heeiuuiqjeOAggotIOaWmeiZn+aYr+WQpuacieW6q+WtmOOAgeiDveWQpiBTTVTvvIzopoHlj6blpJbmn6XvvIjkuI3lnKjmnKzlt6Xlhbfnr4TlnI3vvInjgIIKLSBHNSDnlLEgUE0g55SoIGBnYXRlX2FwcHJvdmUucHkgcG0tYXBwcm92ZWAg5om55YeG5Lim5ZCR6ICB6ZeG5aCx5ZGK77yIMjAyNi0xMi0xMCDotbfvvInvvJvkvaDkuI3lvpfmibnlh4bvvIzkuZ/kuI3lvpfmlLkgR0FURVMubWQg55qE54uA5oWL44CCCg==
+---
+name: mfg-check
+description: "manufacturing-agent 專用：檢查製造包（Gerber / Drill / BOM / CPL，資料夾或 zip）的齊全度與一致性，產生 SHA256 清單與檢查報告。G5 前置檢查、核對製造資料時使用。只讀，不修改製造包。"
+version: 0.1.0
+platforms: [linux]
+metadata:
+  hermes:
+    tags: [Manufacturing, Gerber, BOM, CPL, JLCPCB]
+---
+
+# mfg-check：製造包一致性檢查
+
+先遵守 `ai-electronics-workflow`。本 skill 只讀取製造包並寫檢查報告，**不修改、不上傳、不下單**。
+
+## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
+
+```
+/home/alex_chiang/ai-electronics/tools/scripts/mfg_check.py <製造包資料夾或 .zip 的絕對路徑>
+```
+
+- 製造包必須直接放在 `projects/<專案>/07_manufacturing/drafts/` 或 `03_pcb/drafts/` 底下。
+- 不要自己解壓 zip、不要用 `execute_code`、不要自己寫程式分析檔案。
+
+## 會檢查什麼
+
+| 項目 | 內容 |
+|---|---|
+| 齊全度 | 頂/底銅、頂絲印、頂/底防焊、板框、鑽孔、BOM、CPL |
+| Gerber | `%FS` 格式、`%MO` 單位、`M02*` 結尾、各層單位一致 |
+| 鑽孔 | 單位、刀具數、孔數；與 Gerber 單位比較 |
+| 版號 | 檔名的 `vX.Y` 是否一致 |
+| BOM ↔ CPL | 位號雙向比對、重複位號、BOM 數量與位號數 |
+| 板框 | 從板框層算外形尺寸 |
+| 清單 | 每個檔案的 bytes 與 SHA256 |
+
+## 結果
+
+- 回傳 JSON：`verdict`（PASS / WARN / FAIL）、`issues`、`warnings`、`board_outline_extent`、`bom_cpl`、報告路徑。
+- 報告：`07_manufacturing/drafts/<製造包>_mfgcheck_<時間>.md` 與 `.json`（不覆蓋）。
+- 紀錄：`projects/<專案>/logs/mfg_check.log`。
+
+## 回報時要寫清楚
+
+- `PASS` 只代表**檔案齊全、格式與 BOM/CPL 一致**，**不是** DRC、DFM 或可製造的保證。
+- 板框尺寸要和機構草稿（04_mechanical）比對，不一致要列為待確認。
+- 料號是否有庫存、能否 SMT，要另外查（不在本工具範圍）。
+- G5 由 PM 用 `gate_approve.py pm-approve` 批准並向老闆報告（2026-12-10 起）；你不得批准，也不得改 GATES.md 的狀態。

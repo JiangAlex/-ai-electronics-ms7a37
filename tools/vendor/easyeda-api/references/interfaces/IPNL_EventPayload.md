@@ -1,1 +1,127 @@
-IyBJUE5MXF9FdmVudFBheWxvYWQgaW50ZXJmYWNlCgo+IFRoaXMgQVBJIGlzIHByb3ZpZGVkIGFzIGFuIGFscGhhIHByZXZpZXcgZm9yIGRldmVsb3BlcnMgYW5kIG1heSBjaGFuZ2UgYmFzZWQgb24gZmVlZGJhY2sgdGhhdCB3ZSByZWNlaXZlLiBEbyBub3QgdXNlIHRoaXMgQVBJIGluIGEgcHJvZHVjdGlvbiBlbnZpcm9ubWVudC4KCumdouadv+S6i+S7tuaVsOaNrgoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CmludGVyZmFjZSBJUE5MX0V2ZW50UGF5bG9hZApgYGAKCiMjIFJlbWFya3MKCuWPquaQuuW4puWumuS9jeS6i+S7tuaJgOmcgOeahOacgOWwj+S/oeaBr++8jOWujOaVtOaVsOaNruivt+iwg+eUqOWvueW6lOafpeivouaOpeWPo+iOt+WPlgoKIyMgUHJvcGVydGllcwoKPHRhYmxlPjx0aGVhZD48dHI+PHRoPgoKUHJvcGVydHkKCjwvdGg+PHRoPgoKTW9kaWZpZXJzCgo8L3RoPjx0aD4KClR5cGUKCjwvdGg+PHRoPgoKRGVzY3JpcHRpb24KCjwvdGg+PC90cj48L3RoZWFkPgo8dGJvZHk+PHRyPjx0ZD4KCltsYXllcj9dKC4vSVBOTF9FdmVudFBheWxvYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0xheWVySWRdKC4uL2VudW1zL0VQTkxfTGF5ZXJJZC5tZCkKCjwvdGQ+PHRkPgoKKipfKEFMUEhBKV8qKiBfKE9wdGlvbmFsKV8g55u45YWz5Zu+5bGC77ya5Zu+5bGC54q25oCB5Y+Y5YyW5LqL5Lu25pC65bim6KKr5pS55Y+Y55qE5Zu+5bGC77yM5YW25L2Z5LqL5Lu25LiN5pC65bimCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlSWRzP10oLi9JUE5MX0V2ZW50UGF5bG9hZC5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpBcnJheSZsdDtzdHJpbmcmZ3Q7Cgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiogXyhPcHRpb25hbClfIOebuOWFs+WbvuWFgyBJRO+8mumAieS4reWPmOWMluS6i+S7tuS4uuacrOasoemAieS4rembhuWQiO+8jOe7mOWItue7k+adn+S6i+S7tuS4uuaWsOWinuWbvuWFg++8jOWFtuS9meS6i+S7tuS4jeaQuuW4pgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3R5cGVdKC4vSVBOTF9FdmVudFBheWxvYWQubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKW0VQTkxcX0V2ZW50VHlwZV0oLi4vZW51bXMvRVBOTF9FdmVudFR5cGUubWQpCgo8L3RkPjx0ZD4KCioqXyhBTFBIQSlfKiog5LqL5Lu257G75Z6LCgo8L3RkPjwvdHI+CjwvdGJvZHk+PC90YWJsZT4KCi0tLQoKIyMgUHJvcGVydHkgRGV0YWlscwoKIyMjIGxheWVyCgojIElQTkxcX0V2ZW50UGF5bG9hZC5sYXllciBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrnm7jlhbPlm77lsYLvvJrlm77lsYLnirbmgIHlj5jljJbkuovku7bmkLrluKbooqvmlLnlj5jnmoTlm77lsYLvvIzlhbbkvZnkuovku7bkuI3mkLrluKYKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdApsYXllcj86IEVQTkxfTGF5ZXJJZDsKYGBgCgojIyMgcHJpbWl0aXZlaWRzCgojIElQTkxcX0V2ZW50UGF5bG9hZC5wcmltaXRpdmVJZHMgcHJvcGVydHkKCj4gVGhpcyBBUEkgaXMgcHJvdmlkZWQgYXMgYW4gYWxwaGEgcHJldmlldyBmb3IgZGV2ZWxvcGVycyBhbmQgbWF5IGNoYW5nZSBiYXNlZCBvbiBmZWVkYmFjayB0aGF0IHdlIHJlY2VpdmUuIERvIG5vdCB1c2UgdGhpcyBBUEkgaW4gYSBwcm9kdWN0aW9uIGVudmlyb25tZW50LgoK55u45YWz5Zu+5YWDIElE77ya6YCJ5Lit5Y+Y5YyW5LqL5Lu25Li65pys5qyh6YCJ5Lit6ZuG5ZCI77yM57uY5Yi257uT5p2f5LqL5Lu25Li65paw5aKe5Zu+5YWD77yM5YW25L2Z5LqL5Lu25LiN5pC65bimCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWRzPzogQXJyYXk8c3RyaW5nPjsKYGBgCgojIyMgdHlwZQoKIyBJUE5MXF9FdmVudFBheWxvYWQudHlwZSBwcm9wZXJ0eQoKPiBUaGlzIEFQSSBpcyBwcm92aWRlZCBhcyBhbiBhbHBoYSBwcmV2aWV3IGZvciBkZXZlbG9wZXJzIGFuZCBtYXkgY2hhbmdlIGJhc2VkIG9uIGZlZWRiYWNrIHRoYXQgd2UgcmVjZWl2ZS4gRG8gbm90IHVzZSB0aGlzIEFQSSBpbiBhIHByb2R1Y3Rpb24gZW52aXJvbm1lbnQuCgrkuovku7bnsbvlnosKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAp0eXBlOiBFUE5MX0V2ZW50VHlwZTsKYGBgCg==
+# IPNL\_EventPayload interface
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+面板事件数据
+
+## Signature
+
+```typescript
+interface IPNL_EventPayload
+```
+
+## Remarks
+
+只携带定位事件所需的最小信息，完整数据请调用对应查询接口获取
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[layer?](./IPNL_EventPayload.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_LayerId](../enums/EPNL_LayerId.md)
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 相关图层：图层状态变化事件携带被改变的图层，其余事件不携带
+
+</td></tr>
+<tr><td>
+
+[primitiveIds?](./IPNL_EventPayload.md)
+
+</td><td>
+
+</td><td>
+
+Array&lt;string&gt;
+
+</td><td>
+
+**_(ALPHA)_** _(Optional)_ 相关图元 ID：选中变化事件为本次选中集合，绘制结束事件为新增图元，其余事件不携带
+
+</td></tr>
+<tr><td>
+
+[type](./IPNL_EventPayload.md)
+
+</td><td>
+
+</td><td>
+
+[EPNL\_EventType](../enums/EPNL_EventType.md)
+
+</td><td>
+
+**_(ALPHA)_** 事件类型
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### layer
+
+# IPNL\_EventPayload.layer property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+相关图层：图层状态变化事件携带被改变的图层，其余事件不携带
+
+## Signature
+
+```typescript
+layer?: EPNL_LayerId;
+```
+
+### primitiveids
+
+# IPNL\_EventPayload.primitiveIds property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+相关图元 ID：选中变化事件为本次选中集合，绘制结束事件为新增图元，其余事件不携带
+
+## Signature
+
+```typescript
+primitiveIds?: Array<string>;
+```
+
+### type
+
+# IPNL\_EventPayload.type property
+
+> This API is provided as an alpha preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
+
+事件类型
+
+## Signature
+
+```typescript
+type: EPNL_EventType;
+```

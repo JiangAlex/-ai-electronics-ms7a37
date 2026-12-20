@@ -1,1 +1,65 @@
-IyBFU1lTXF9JbXBvcnRQcm9qZWN0SW1wb3J0T3B0aW9uIGVudW0KCkltcG9ydCBwcm9qZWN0IGltcG9ydCBvcHRpb24KCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAplbnVtIEVTWVNfSW1wb3J0UHJvamVjdEltcG9ydE9wdGlvbgpgYGAKCiMjIEVudW1lcmF0aW9uIE1lbWJlcnMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KCk1lbWJlcgoKPC90aD48dGg+CgpWYWx1ZQoKPC90aD48dGg+CgpEZXNjcmlwdGlvbgoKPC90aD48L3RyPjwvdGhlYWQ+Cjx0Ym9keT48dHI+PHRkPgoKRVhUUkFDVFxfTElCUkFSSUVTCgo8L3RkPjx0ZD4KCmAnRXh0cmFjdExpYnJhcmllcydgCgo8L3RkPjx0ZD4KCuaPkOWPluW6k+aWh+S7tgoKPC90ZD48L3RyPgo8dHI+PHRkPgoKSU1QT1JUXF9ET0NVTUVOVAoKPC90ZD48dGQ+CgpgJ0ltcG9ydERvY3VtZW50J2AKCjwvdGQ+PHRkPgoK5a+85YWl5paH5qGjCgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpJTVBPUlRcX0RPQ1VNRU5UXF9FWFRSQUNUXF9MSUJSQVJJRVMKCjwvdGQ+PHRkPgoKYCdJbXBvcnREb2N1bWVudEV4dHJhY3RMaWJyYXJpZXMnYAoKPC90ZD48dGQ+Cgrlr7zlhaXmlofmoaPlubbmj5Dlj5blupMKCjwvdGQ+PC90cj4KPC90Ym9keT48L3RhYmxlPg==
+# ESYS\_ImportProjectImportOption enum
+
+Import project import option
+
+## Signature
+
+```typescript
+enum ESYS_ImportProjectImportOption
+```
+
+## Enumeration Members
+
+<table><thead><tr><th>
+
+Member
+
+</th><th>
+
+Value
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+EXTRACT\_LIBRARIES
+
+</td><td>
+
+`'ExtractLibraries'`
+
+</td><td>
+
+提取库文件
+
+</td></tr>
+<tr><td>
+
+IMPORT\_DOCUMENT
+
+</td><td>
+
+`'ImportDocument'`
+
+</td><td>
+
+导入文档
+
+</td></tr>
+<tr><td>
+
+IMPORT\_DOCUMENT\_EXTRACT\_LIBRARIES
+
+</td><td>
+
+`'ImportDocumentExtractLibraries'`
+
+</td><td>
+
+导入文档并提取库
+
+</td></tr>
+</tbody></table>

@@ -1,1 +1,75 @@
-IiIiVmVyaWZ5IHRoZSBmYWtlLVFBIGd1YXJkIGlzIHdpcmVkIGludG8gQk9USCB0aGUgc3RhZ2UgbW9kZSBhbmQgdGhlIGJhdG9uIG1vZGUuCgpCb3RoIG1vZGVzIGhhZCB0aGUgaG9sZToKICAqIHN0YWdlIG1vZGU6IHJ1bl9zdGFnZXMoKSBhY2NlcHRlZCBhbnkgUUEgcmVwb3J0IHdpdGggcmVzdWx0ID09ICJwYXNzIgogICogYmF0b24gbW9kZTogcWFfbG9vcCgpIGFjY2VwdGVkIGFueSBRQSByZXBvcnQgd2l0aCByZXN1bHQgPT0gInBhc3MiCgpUaGUgZ3VhcmQgaXMgcWFfcmVwb3J0X2lzX2Zha2UoKSwgd2hpY2ggcmV0dXJucyBUcnVlIGZvciB0aGUgZmFrZSBhZ2VudCdzCnJldmlldyAoZXZlcnkgY2hlY2sgaXRlbSBpcyBuYW1lZCAiZmFrZSIpLiBUaGlzIHRlc3QgYXNzZXJ0cyB0aGF0IGJvdGgKZGVjaXNpb24gcGF0aHMgY2FsbCBpdCBiZWZvcmUgdGhleSBjYW4gbWFyayBhIFFBIHN0ZXAgYXMgcGFzc2VkLgoiIiIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUlEgPSBQYXRoKCIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcvdG9vbHMvc2NyaXB0cy9yZWxheV9xdWV1ZS5weSIpCnNwZWMgPSBpbXBvcnRsaWIudXRpbC5zcGVjX2Zyb21fZmlsZV9sb2NhdGlvbigicmVsYXlfcXVldWUiLCBSUSkKbSA9IGltcG9ydGxpYi51dGlsLm1vZHVsZV9mcm9tX3NwZWMoc3BlYykKc3lzLm1vZHVsZXNbInJlbGF5X3F1ZXVlIl0gPSBtCnNwZWMubG9hZGVyLmV4ZWNfbW9kdWxlKG0pCgpzcmMgPSBSUS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKZmFpbHMgPSBbXQoKCmRlZiBjaGVjayhuYW1lLCBjb25kLCBkZXRhaWw9IiIpOgogICAgcHJpbnQoKCIgIFBBU1MgICIgaWYgY29uZCBlbHNlICIgIEZBSUwgICIpICsgbmFtZSArICgiICAiICsgZGV0YWlsIGlmIG5vdCBjb25kIGVsc2UgIiIpKQogICAgaWYgbm90IGNvbmQ6CiAgICAgICAgZmFpbHMuYXBwZW5kKG5hbWUpCgoKcHJpbnQoIj09PSBxYV9sb29wIChiYXRvbiBtb2RlKSA9PT0iKQojIGN1dCB0aGUgcWFfbG9vcCBmdW5jdGlvbiBvdXQgb2YgdGhlIHNvdXJjZQppID0gc3JjLmluZGV4KCJkZWYgcWFfbG9vcCgiKQpqID0gc3JjLmluZGV4KCJcbmRlZiBydW5fc3RhZ2VzKCIsIGkpCnFhX2xvb3Bfc3JjID0gc3JjW2k6al0KY2hlY2soInFhX2xvb3AgY2FsbHMgcWFfcmVwb3J0X2lzX2Zha2UiLCAicWFfcmVwb3J0X2lzX2Zha2UocmVwb3J0KSIgaW4gcWFfbG9vcF9zcmMpCmNoZWNrKCJxYV9sb29wIHJlamVjdHMgYSBmYWtlIHJlcG9ydCBiZWZvcmUgdGhlIHBhc3MgYnJhbmNoIiwKICAgICAgcWFfbG9vcF9zcmMuaW5kZXgoInFhX3JlcG9ydF9pc19mYWtlKHJlcG9ydCkiKSA8IHFhX2xvb3Bfc3JjLmluZGV4KCdpZiBydlsicmVzdWx0Il0gPT0gInBhc3MiJykpCmNoZWNrKCJxYV9sb29wIG1hcmtzIGEgZmFrZSByZXBvcnQgYXMgaW52YWxpZCIsICdxYT0iaW52YWxpZCInIGluIHFhX2xvb3Bfc3JjKQpjaGVjaygicWFfbG9vcCBzdG9wcyB0aGUgcXVldWUgb24gYSBmYWtlIHJlcG9ydCIsCiAgICAgICLkuI3nrpfpgJrpgY4iIGluIHFhX2xvb3Bfc3JjIGFuZCAi5L2H5YiX5YGc5q2iIiBpbiBxYV9sb29wX3NyYykKCnByaW50KCJcbj09PSBydW5fc3RhZ2VzIChzdGFnZSBtb2RlKSA9PT0iKQppMiA9IHNyYy5pbmRleCgiZGVmIHJ1bl9zdGFnZXMoIikKajIgPSBzcmMuaW5kZXgoIlxuZGVmICIsIGkyICsgMTApCnN0YWdlc19zcmMgPSBzcmNbaTI6ajJdCmNoZWNrKCJydW5fc3RhZ2VzIGNhbGxzIHFhX3JlcG9ydF9pc19mYWtlIiwgInFhX3JlcG9ydF9pc19mYWtlKHJlcG9ydCkiIGluIHN0YWdlc19zcmMpCmNoZWNrKCJydW5fc3RhZ2VzIHJlamVjdHMgYSBmYWtlIHJlcG9ydCBiZWZvcmUgdGhlIHBhc3MgYnJhbmNoIiwKICAgICAgc3RhZ2VzX3NyYy5pbmRleCgicWFfcmVwb3J0X2lzX2Zha2UocmVwb3J0KSIpIDwgc3RhZ2VzX3NyYy5pbmRleCgnaWYgcnZbInJlc3VsdCJdID09ICJwYXNzIicpKQoKcHJpbnQoIlxuPT09IGJvdGggcGF0aHMgPT09IikKY2hlY2soInFhX3JlcG9ydF9pc19mYWtlIGlzIGRlZmluZWQgb25jZSIsIHNyYy5jb3VudCgiZGVmIHFhX3JlcG9ydF9pc19mYWtlKCIpID09IDEpCmNoZWNrKCJvdXRwdXRfaXNfcmVhbCBpcyBkZWZpbmVkIG9uY2UiLCBzcmMuY291bnQoImRlZiBvdXRwdXRfaXNfcmVhbCgiKSA9PSAxKQpjaGVjaygidGhlIHBsYWNlaG9sZGVyIGNoZWNrIHJ1bnMgb24gZXZlcnkgcHJvZHVjZWQgZmlsZSIsCiAgICAgICJnb29kLCB3aHkgPSBvdXRwdXRfaXNfcmVhbChwKSIgaW4gc3JjKQpjaGVjaygidGhlIGRvbmUgZGVjaXNpb24gbmVlZHMgYSByZWFsIG91dHB1dCIsCiAgICAgICJvayA9IHJjID09IDAgYW5kIG5vdCBsYWNraW5nIGFuZCBub3QgZW1wdHkiIGluIHNyYykKCnByaW50KCJcbj09PSBmdW5jdGlvbmFsIGNoZWNrIG9mIHRoZSBmYWtlLVFBIGRldGVjdG9yID09PSIpCnRtcCA9IFBhdGgoIi9ob21lL2FsZXhfY2hpYW5nL2FpLWVsZWN0cm9uaWNzLW1zN2EzNy9wcm9qZWN0cy9lc3AzMnMzLWJhcmNvZGUtc2Nhbm5lci8wNl90ZXN0L19ndWFyZHRtcCIpCnRtcC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCmZxID0gdG1wIC8gImZha2VfcWEuanNvbiIKZnEud3JpdGVfdGV4dCgneyJyZXN1bHQiOiAicGFzcyIsICJjaGVja3MiOiBbeyJpdGVtIjogImZha2UiLCAicmVzdWx0IjogInBhc3MifV19JykKY2hlY2soImRldGVjdHMgdGhlIGZha2UgYWdlbnQncyByZXZpZXciLCBtLnFhX3JlcG9ydF9pc19mYWtlKGZxKSBpcyBUcnVlKQpycSA9IHRtcCAvICJyZWFsX3FhLmpzb24iCnJxLndyaXRlX3RleHQoJ3sicmVzdWx0IjogInBhc3MiLCAiY2hlY2tzIjogW3siaXRlbSI6ICIwNjAzIOaWmeiZn+aYr+WQpiAxOCDnrYYiLCAicmVzdWx0IjogInBhc3MiLCcKICAgICAgICAgICAgICAnICJldmlkZW5jZSI6ICIvaG9tZS9hbGV4X2NoaWFuZy9haS1lbGVjdHJvbmljcy1tczdhMzcveC5tZCDnrKwgMyDooYwifV19JykKY2hlY2soImFjY2VwdHMgYSBnZW51aW5lIHJldmlldyIsIG0ucWFfcmVwb3J0X2lzX2Zha2UocnEpIGlzIEZhbHNlKQpmb3IgZiBpbiB0bXAuaXRlcmRpcigpOgogICAgZi51bmxpbmsoKQp0bXAucm1kaXIoKQoKcHJpbnQoIlxuIiArICgiQUxMIENIRUNLUyBQQVNTRUQiIGlmIG5vdCBmYWlscyBlbHNlIGYie2xlbihmYWlscyl9IEZBSUxFRDoge2ZhaWxzfSIpKQpzeXMuZXhpdCgxIGlmIGZhaWxzIGVsc2UgMCkK
+"""Verify the fake-QA guard is wired into BOTH the stage mode and the baton mode.
+
+Both modes had the hole:
+  * stage mode: run_stages() accepted any QA report with result == "pass"
+  * baton mode: qa_loop() accepted any QA report with result == "pass"
+
+The guard is qa_report_is_fake(), which returns True for the fake agent's
+review (every check item is named "fake"). This test asserts that both
+decision paths call it before they can mark a QA step as passed.
+"""
+import importlib.util
+import re
+import sys
+from pathlib import Path
+
+RQ = Path("/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/relay_queue.py")
+spec = importlib.util.spec_from_file_location("relay_queue", RQ)
+m = importlib.util.module_from_spec(spec)
+sys.modules["relay_queue"] = m
+spec.loader.exec_module(m)
+
+src = RQ.read_text(encoding="utf-8")
+fails = []
+
+
+def check(name, cond, detail=""):
+    print(("  PASS  " if cond else "  FAIL  ") + name + ("  " + detail if not cond else ""))
+    if not cond:
+        fails.append(name)
+
+
+print("=== qa_loop (baton mode) ===")
+# cut the qa_loop function out of the source
+i = src.index("def qa_loop(")
+j = src.index("\ndef run_stages(", i)
+qa_loop_src = src[i:j]
+check("qa_loop calls qa_report_is_fake", "qa_report_is_fake(report)" in qa_loop_src)
+check("qa_loop rejects a fake report before the pass branch",
+      qa_loop_src.index("qa_report_is_fake(report)") < qa_loop_src.index('if rv["result"] == "pass"'))
+check("qa_loop marks a fake report as invalid", 'qa="invalid"' in qa_loop_src)
+check("qa_loop stops the queue on a fake report",
+      "不算通過" in qa_loop_src and "佇列停止" in qa_loop_src)
+
+print("\n=== run_stages (stage mode) ===")
+i2 = src.index("def run_stages(")
+j2 = src.index("\ndef ", i2 + 10)
+stages_src = src[i2:j2]
+check("run_stages calls qa_report_is_fake", "qa_report_is_fake(report)" in stages_src)
+check("run_stages rejects a fake report before the pass branch",
+      stages_src.index("qa_report_is_fake(report)") < stages_src.index('if rv["result"] == "pass"'))
+
+print("\n=== both paths ===")
+check("qa_report_is_fake is defined once", src.count("def qa_report_is_fake(") == 1)
+check("output_is_real is defined once", src.count("def output_is_real(") == 1)
+check("the placeholder check runs on every produced file",
+      "good, why = output_is_real(p)" in src)
+check("the done decision needs a real output",
+      "ok = rc == 0 and not lacking and not empty" in src)
+
+print("\n=== functional check of the fake-QA detector ===")
+tmp = Path("/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/06_test/_guardtmp")
+tmp.mkdir(parents=True, exist_ok=True)
+fq = tmp / "fake_qa.json"
+fq.write_text('{"result": "pass", "checks": [{"item": "fake", "result": "pass"}]}')
+check("detects the fake agent's review", m.qa_report_is_fake(fq) is True)
+rq = tmp / "real_qa.json"
+rq.write_text('{"result": "pass", "checks": [{"item": "0603 料號是否 18 筆", "result": "pass",'
+              ' "evidence": "/home/alex_chiang/ai-electronics-ms7a37/x.md 第 3 行"}]}')
+check("accepts a genuine review", m.qa_report_is_fake(rq) is False)
+for f in tmp.iterdir():
+    f.unlink()
+tmp.rmdir()
+
+print("\n" + ("ALL CHECKS PASSED" if not fails else f"{len(fails)} FAILED: {fails}"))
+sys.exit(1 if fails else 0)

@@ -1,1 +1,110 @@
-IyDlvoXnorroqo3kuovpoIXmuIXllq4gdjAuMiDigJQgRVNQMzItUzMg5qKd56K85o6D5o+P5Zmo6Ieq56CU56Gs6auU77yI5a6a56i/54mI77yJCgrlsI3mh4npl5zljaHvvJpHMArlu7rnq4vml6XmnJ/vvJoyMDI2LTEyLTA3CumXnOiBr+iNieeov++8mmByZXF1aXJlbWVudHNfdjAuMV8yMDI2MTIwNy5tZGAK5Y+W5Luj77yaYHF1ZXN0aW9uc192MC4xXzIwMjYxMjA3Lm1kYO+8iOipsueJiOeUn+aIkOaZguaciemHjeikh+auteiQve+8jOS9nOW7ou+8iQoKPiDlhajpg6jngrogQUkg6I2J56i/44CC6ICB6ZeG5Zue6KaG5b6M5oiR5Y2H54mIIHJlcXVpcmVtZW50cyB2MC4y44CCCj4gKirpmLvmk4sgRzAg55qE6Zec6Y216aGM55uu77yaUTHjgIFRMuOAgVEz44CBUTgqKu+8iOWFtumkmOWPr+S4puihjOiZleeQhu+8ieOAggoKLS0tCgojIyBRMS4g6Ieq56CU56Gs6auU55qE56+E5ZyNCi0gKGEpIOWPquWBmuWPluS7oyBXYXZlc2hhcmUg6ZaL55m85p2/55qE6Ieq56CU5Li75p2/77yI55u45qmf77yP5o6D5o+P6aCt77yP6J6i5bmV5LuN55So54++5oiQ5qih57WE77yJCi0gKGIpIOiHqueglOS4u+advyArIOiHqueglCBQQ0Ig5LiK6Ieq6KGM6Kit6KiI55qE5o6D5o+P5qih57WECi0gKGMpIOiHqueglOaVtOapn++8iOS4u+advyArIOaOg+aPj+aooee1hCArIOapn+ani+WkluauvCArIOmbu+axoOezu+e1se+8iQotIChkKSDlhbbku5bvvIjoq4voqqrmmI7vvIkKCiMjIFEyLiDlsI3mh4nlk6rlgIvnoazpq5TniYjmnKwK5pei5pyJ6Z+M6auU5pyJIGBsY2QyYCA9IEVTUDMyLVMzLVRvdWNoLUxDRC0y77yIMiIg6J6i5bmVICsgT1Y1NjQwIOebuOapn++8ieOAgWBsY2QyOGAgPSBFU1AzMi1TMy1MQ0QtMi4477yIMi44IiDonqLluZXjgIHnhKHnm7jmqZ/vvInjgIIKLSAoYSkgbGNkMu+8iDIiICsg55u45qmf77yJCi0gKGIpIGxjZDI477yIMi44IuOAgeeEoeebuOapn++8iQotIChjKSDlhanogIXpg73opoEKLSAoZCkg5LulIGxjZDIg54K65Li744CBbGNkMjgg54K66K6K6auU6K6K5pu077yIUENCIOS4gOasoeioreioiO+8jOiuiuabtOWxpO+8j+iuiuabtOWFg+S7tu+8iQoKIyMgUTMuIOiHqueglCBQQ0Ig55qE5a6M5pW05bqmCi0gKGEpIOacgOWwj+ezu+e1se+8mkVTUDMyLVMzUjggKyBQU1JBTSArIEZsYXNoICsg5o6D5o+P6aCtIFVBUlTvvI9UUklHICsg6Zu75rqQCi0gKGIpIOacgOWwj+ezu+e1sSArIDI0MMOXMzIwIFRGVCArIE1pY3JvU0QKLSAoYykg5a6M5pW05Y+W5Luj6ZaL55m85p2/77ya5YaNICsgT1Y1NjQwICsgUU1JODY1OCBJTVUgKyBQQ0Y4NTA2MyBSVEMgKyDpm7vmsaDlhYXmlL7pm7vpm7vot68gKyBXaUZp77yPQkxFCi0gKGQpIOWFtuS7lu+8iOiri+iqquaYju+8iQoKIyMgUTQuIFFMMzMwMUwg5L6b6Zu76IiH5rqW5L2NCuaXouaciee0gOmMhOS6kuebuOefm+ebvu+8muWOn+W7oOaJi+WGiiBWQ0MgKzMuM1YgwrE1Je+8jOWwiOahiOiomOmMhOWvqyA1Vu+8m+WPpuacieS4gOethuWvpua4rO+8iG1lbW9yeS5tZCAjMTQx77yJ6KiY5qih57WEIFRYIOWvpua4rOeCuiAzLjNWIOa6luS9jeOAggotIChhKSDlhaggMy4zViDkvpvpm7vvvIjkvp3ljp/lu6DmiYvlhorvvJtQQiDkuIogODAwIG1BIExET++8iQotIChiKSA1ViDkvpvpm7sgKyBSWCDnq6/mupbkvY3ovYnmj5vmiJbliIblo5MKLSAoYykgNVYg5L6b6Zu7ICsg5L6d5a+m5risIFRYIOeCuiAzLjNW77yM5LuN5Yqg5L+d6K236Zu76LevCi0gKGQpIOeUseaIkeaPkOWHuuaWueahiOS+m+aguOWHhgoKIyMgUTUuIFdpRmnvvI9CTEUg55qE5a+m54++5b2i5byPCkVTUDMyLVMzUjgg5pys6Lqr5bey5ZCrIFdpRmkvQkxFIDUuMOOAggotIChhKSDnlKggRVNQMzItUzMg5YWn5bu654Sh57ea77yM5o6h5qih57WE5bCB6KOd77yI54eS6YyE5pa55L6/44CB5pyJ5Y6f5bug5aSp57ea5Y+D6ICD6Kit6KiI77yJCi0gKGIpIOeUqCBFU1AzMi1TMyDlhaflu7rnhKHnt5rvvIzmjqHoo7jmmbYgKyDoh6rooYzlpKnnt5rkvYjlsYAKLSAoYykg5LiN55So5YWn5bu677yM5Y+m5Yqg542o56uLIFdpRmnvvI9CTEUg5qih57WE77yI5oiQ5pys4oaR44CB5Yqf6ICX4oaR77yJCi0gKGQpIOWFtuS7lgoKIyMgUTYuIOmhr+ekuumdouadvwotIChhKSDmsr/nlKggV2F2ZXNoYXJlIOadv+S4iueahCBTVDc3ODlUMyAyIiAyNDDDlzMyMCDmqKHntYTvvIjmj5Lmi5TvvI/mjpLnt5rluqfvvIkKLSAoYikg5rK/55SoIFdhdmVzaGFyZSDmnb/kuIrnmoQgU1Q3Nzg5IDIuOCIgMjQww5czMjAg5qih57WECi0gKGMpIOiHqueglCBQQ0Ig55u05o6l54SKIFNUNzc4OSArIOaOkue3muW6pyArIEZQQyDluqcKLSAoZCkg5YW25LuWCgojIyBRNy4g5YSy5a2YCi0gKGEpIE1pY3JvU0Qg5Y2h5qe977yI5rK/55So77yJCi0gKGIpIOS7pSBlTU1DIOaIliBTUEkgTk9SIOWPluS7oyBNaWNyb1NE77yI6ZyA6Z+M6auU5pS55YuV77yJCi0gKGMpIE1pY3JvU0QgKyBTUEkgTk9SIOS4puWtmO+8iOmfjOmrlOebruWJjeWPquaUr+aPtCBNaWNyb1NE77yM6ZyA6Z+M6auU5pS55YuV77yJCi0gKGQpIOWFtuS7lgoKIyMgUTguIOS+m+mbu+ezu+e1se+8iOmYu+aTi+e0mu+8iQotIChhKSBVU0ItQyDkvpvpm7sgKyDlhaflu7rpi7Dpm7vlhYXmlL7pm7vvvIjmsr/nlKjplovnmbzmnb/lgZrms5XvvIkKLSAoYikgVVNCLUMg5L6b6Zu7ICsg5YWn5bu66Yuw6Zu75YWF5pS+6Zu7ICsg6Zu76YeP6KiIIElD77yI5aaCIE1BWDE3MDQ477yJCi0gKGMpIOWDhSBVU0ItQyDkvpvpm7vvvIzkuI3pnIDpm7vmsaAKLSAoZCkg5YW25LuWCgojIyBROS4g5qmf5qeL5aSW5q68Ci0gKGEpIOacrOmajuauteS4jeeisOapn+ani++8jFBDQiDlhYjoo7jmnb/muKzoqaYKLSAoYikg5ZCM5pmC5YGaIDNEIOWNsOihqO+8j0NOQyDlpJbmrrwKLSAoYykg6ICB6ZeG5o+Q5L6b5pei5pyJ5aSW5q68IENBRAotIChkKSDlhbbku5YKCiMjIFExMC4g5a6J6KOd77yP5L2/55So5pa55byPCi0gKGEpIOaJi+aMgQotIChiKSDmiYvmjIEgKyDohbDmjpvvvI/moYzmnrYKLSAoYykg5Zu65a6a5byP77yI6LuK6LyJ77yP55Si57ea77yJCi0gKGQpIOWFtuS7lgoKIyMgUTExLiDpm7vmsaDlrrnph4/oiIfnuozoiKoKLSAoYSkg55Sx6ICB6ZeG5oyH5a6a6Zu75rGg5Z6L6JmfCi0gKGIpIOeUseaIkeS+nee6jOiIqumcgOaxguaPkOWHuuimj+agvOS+m+aguOWHhgotIChjKSDmsr/nlKjplovnmbzmnb/nj77mnInpm7vmsaAKLSAoZCkg5YW25LuWCgojIyBRMTIuIOaIkOacrOiIh+mHj+eUouimj+aooQotIChhKSDogIHpl4bnm7TmjqXntaYgQk9NIOS4iumZkOiIh+W5tOmHjwotIChiKSDnlLHmiJHmj5DmlrnmoYjjgIHogIHpl4bmoLjlh4YKLSAoYykg5pqr5LiN6Kit5a6a77yI57SU56CU55m85omT5qij77yJCi0gKGQpIOWFtuS7lgoKIyMgUTEzLiDpn4zpq5Tnm7jlrrnmgKfopoHmsYIKLSAoYSkg5pei5pyJ6Z+M6auU5LiN6ZyA5Lu75L2V5pS55YuV5Y2z5Y+v5Zyo5paw56Gs6auU5LiK6LeR77yI56Gs6auU5b+F6aCI5a6M5YWo5bCN6b2KIFdhdmVzaGFyZSDmnb/vvIkKLSAoYikg5YWB6Kix6Z+M6auU5bCP5bmF5pS55YuV77yI5pS5IGBzcmMvY29uZmlnL3Bpbm91dC5oYO+8iQotIChjKSDlhYHoqLHpn4zpq5TovIPlpKfluYXluqbmlLnli5XvvIjph43lr6vpqYXli5XlsaTvvIkKLSAoZCkg5YW25LuWCgojIyBRMTQuIOS+m+aHieWVhgotIChhKSDlhYPku7blhYjkuI3ntoHkvpvmh4nllYbvvIzoqK3oqIjpmo7mrrXlj6rnlKjpgJrnlKjlk4HomZ8KLSAoYikg5oyH5a6aIEpMQ1BDQiDlgZrlsI/mibnph4/miZPmqKMKLSAoYykg5oyH5a6a5YW25LuW77yI6KuL6Kqq5piO77yJCi0gKGQpIOWFtuS7lgoKLS0tCgojIyDlm57opobmoLzlvI8K6ICB6ZeG5Y+v6YCQ6aGM5Zue6KaG77yM5L6L5aaC77yaCmBgYApRMTogYQpRMjogYQpRMzogYgpRODogYgpgYGAK5LiA5qyh5Zue5aSa6aGM5Lqm5Y+v44CC5pyq5Zue6KaG55qE6aGM55uu5oiR5pyD5ZyoIHJlcXVpcmVtZW50cyB2MC4yIOaomeeCuuOAjOacquWumue+qe+8jOaaq+S+nemgkOioreOAje+8jOS4puWcqCBHQVRFUy5tZCDlvoXnorroqo3kuovpoIXliJflh7rjgIIK
+# 待確認事項清單 v0.2 — ESP32-S3 條碼掃描器自研硬體（定稿版）
+
+對應關卡：G0
+建立日期：2026-12-07
+關聯草稿：`requirements_v0.1_20261207.md`
+取代：`questions_v0.1_20261207.md`（該版生成時有重複段落，作廢）
+
+> 全部為 AI 草稿。老闆回覆後我升版 requirements v0.2。
+> **阻擋 G0 的關鍵題目：Q1、Q2、Q3、Q8**（其餘可並行處理）。
+
+---
+
+## Q1. 自研硬體的範圍
+- (a) 只做取代 Waveshare 開發板的自研主板（相機／掃描頭／螢幕仍用現成模組）
+- (b) 自研主板 + 自研 PCB 上自行設計的掃描模組
+- (c) 自研整機（主板 + 掃描模組 + 機構外殼 + 電池系統）
+- (d) 其他（請說明）
+
+## Q2. 對應哪個硬體版本
+既有韌體有 `lcd2` = ESP32-S3-Touch-LCD-2（2" 螢幕 + OV5640 相機）、`lcd28` = ESP32-S3-LCD-2.8（2.8" 螢幕、無相機）。
+- (a) lcd2（2" + 相機）
+- (b) lcd28（2.8"、無相機）
+- (c) 兩者都要
+- (d) 以 lcd2 為主、lcd28 為變體變更（PCB 一次設計，變更層／變更元件）
+
+## Q3. 自研 PCB 的完整度
+- (a) 最小系統：ESP32-S3R8 + PSRAM + Flash + 掃描頭 UART／TRIG + 電源
+- (b) 最小系統 + 240×320 TFT + MicroSD
+- (c) 完整取代開發板：再 + OV5640 + QMI8658 IMU + PCF85063 RTC + 電池充放電電路 + WiFi／BLE
+- (d) 其他（請說明）
+
+## Q4. QL3301L 供電與準位
+既有紀錄互相矛盾：原廠手冊 VCC +3.3V ±5%，專案記錄寫 5V；另有一筆實測（memory.md #141）記模組 TX 實測為 3.3V 準位。
+- (a) 全 3.3V 供電（依原廠手冊；PB 上 800 mA LDO）
+- (b) 5V 供電 + RX 端準位轉換或分壓
+- (c) 5V 供電 + 依實測 TX 為 3.3V，仍加保護電路
+- (d) 由我提出方案供核准
+
+## Q5. WiFi／BLE 的實現形式
+ESP32-S3R8 本身已含 WiFi/BLE 5.0。
+- (a) 用 ESP32-S3 內建無線，採模組封裝（燒錄方便、有原廠天線參考設計）
+- (b) 用 ESP32-S3 內建無線，採裸晶 + 自行天線佈局
+- (c) 不用內建，另加獨立 WiFi／BLE 模組（成本↑、功耗↑）
+- (d) 其他
+
+## Q6. 顯示面板
+- (a) 沿用 Waveshare 板上的 ST7789T3 2" 240×320 模組（插拔／排線座）
+- (b) 沿用 Waveshare 板上的 ST7789 2.8" 240×320 模組
+- (c) 自研 PCB 直接焊 ST7789 + 排線座 + FPC 座
+- (d) 其他
+
+## Q7. 儲存
+- (a) MicroSD 卡槽（沿用）
+- (b) 以 eMMC 或 SPI NOR 取代 MicroSD（需韌體改動）
+- (c) MicroSD + SPI NOR 並存（韌體目前只支援 MicroSD，需韌體改動）
+- (d) 其他
+
+## Q8. 供電系統（阻擋級）
+- (a) USB-C 供電 + 內建鋰電充放電（沿用開發板做法）
+- (b) USB-C 供電 + 內建鋰電充放電 + 電量計 IC（如 MAX17048）
+- (c) 僅 USB-C 供電，不需電池
+- (d) 其他
+
+## Q9. 機構外殼
+- (a) 本階段不碰機構，PCB 先裸板測試
+- (b) 同時做 3D 印表／CNC 外殼
+- (c) 老闆提供既有外殼 CAD
+- (d) 其他
+
+## Q10. 安裝／使用方式
+- (a) 手持
+- (b) 手持 + 腰掛／桌架
+- (c) 固定式（車載／產線）
+- (d) 其他
+
+## Q11. 電池容量與續航
+- (a) 由老闆指定電池型號
+- (b) 由我依續航需求提出規格供核准
+- (c) 沿用開發板現有電池
+- (d) 其他
+
+## Q12. 成本與量產規模
+- (a) 老闆直接給 BOM 上限與年量
+- (b) 由我提方案、老闆核准
+- (c) 暫不設定（純研發打樣）
+- (d) 其他
+
+## Q13. 韌體相容性要求
+- (a) 既有韌體不需任何改動即可在新硬體上跑（硬體必須完全對齊 Waveshare 板）
+- (b) 允許韌體小幅改動（改 `src/config/pinout.h`）
+- (c) 允許韌體較大幅度改動（重寫驅動層）
+- (d) 其他
+
+## Q14. 供應商
+- (a) 元件先不綁供應商，設計階段只用通用品號
+- (b) 指定 JLCPCB 做小批量打樣
+- (c) 指定其他（請說明）
+- (d) 其他
+
+---
+
+## 回覆格式
+老闆可逐題回覆，例如：
+```
+Q1: a
+Q2: a
+Q3: b
+Q8: b
+```
+一次回多題亦可。未回覆的題目我會在 requirements v0.2 標為「未定義，暫依預設」，並在 GATES.md 待確認事項列出。

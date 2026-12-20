@@ -1,1 +1,196 @@
-IyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlIGludGVyZmFjZQoK5pm66IO95bC65a+45qCH5rOo6IqC54K5CgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKaW50ZXJmYWNlIElQTkxfUHJpbWl0aXZlRGltZW5zaW9uTm9kZQpgYGAKCiMjIFByb3BlcnRpZXMKCjx0YWJsZT48dGhlYWQ+PHRyPjx0aD4KClByb3BlcnR5Cgo8L3RoPjx0aD4KCk1vZGlmaWVycwoKPC90aD48dGg+CgpUeXBlCgo8L3RoPjx0aD4KCkRlc2NyaXB0aW9uCgo8L3RoPjwvdHI+PC90aGVhZD4KPHRib2R5Pjx0cj48dGQ+CgpbaW5kZXhdKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrokL3ngrnlnKjmupDlm77lhYPngrnpm4bkuK3nmoTntKLlvJUKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltvdGhlclBvaW50WF0oLi9JUE5MX1ByaW1pdGl2ZURpbWVuc2lvbk5vZGUubWQpCgo8L3RkPjx0ZD4KCjwvdGQ+PHRkPgoKbnVtYmVyCgo8L3RkPjx0ZD4KCuagh+azqOW8lee6v+eCuSBYIOWdkOagh++8iHB477yJCgo8L3RkPjwvdHI+Cjx0cj48dGQ+Cgpbb3RoZXJQb2ludFldKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+CgrmoIfms6jlvJXnur/ngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8dHI+PHRkPgoKW3ByaW1pdGl2ZUlkXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpzdHJpbmcKCjwvdGQ+PHRkPgoK6KKr5qCH5rOo5Zu+5YWDIElECgo8L3RkPjwvdHI+Cjx0cj48dGQ+CgpbcHJpbWl0aXZlUG9pbnRYXSguL0lQTkxfUHJpbWl0aXZlRGltZW5zaW9uTm9kZS5tZCkKCjwvdGQ+PHRkPgoKPC90ZD48dGQ+CgpudW1iZXIKCjwvdGQ+PHRkPgoK5Zu+5YWD5LiK55qE6JC954K5IFgg5Z2Q5qCH77yIcHjvvIkKCjwvdGQ+PC90cj4KPHRyPjx0ZD4KCltwcmltaXRpdmVQb2ludFldKC4vSVBOTF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlLm1kKQoKPC90ZD48dGQ+Cgo8L3RkPjx0ZD4KCm51bWJlcgoKPC90ZD48dGQ+Cgrlm77lhYPkuIrnmoTokL3ngrkgWSDlnZDmoIfvvIhweO+8jOWQkeS4iuS4uuato++8iQoKPC90ZD48L3RyPgo8L3Rib2R5PjwvdGFibGU+CgotLS0KCiMjIFByb3BlcnR5IERldGFpbHMKCiMjIyBpbmRleAoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlLmluZGV4IHByb3BlcnR5CgrokL3ngrnlnKjmupDlm77lhYPngrnpm4bkuK3nmoTntKLlvJUKCiMjIFNpZ25hdHVyZQoKYGBgdHlwZXNjcmlwdAppbmRleDogbnVtYmVyOwpgYGAKCiMjIyBvdGhlcnBvaW50eAoKIyBJUE5MXF9QcmltaXRpdmVEaW1lbnNpb25Ob2RlLm90aGVyUG9pbnRYIHByb3BlcnR5CgrmoIfms6jlvJXnur/ngrkgWCDlnZDmoIfvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0Cm90aGVyUG9pbnRYOiBudW1iZXI7CmBgYAoKIyMjIG90aGVycG9pbnR5CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvbk5vZGUub3RoZXJQb2ludFkgcHJvcGVydHkKCuagh+azqOW8lee6v+eCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKb3RoZXJQb2ludFk6IG51bWJlcjsKYGBgCgojIyMgcHJpbWl0aXZlaWQKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTm9kZS5wcmltaXRpdmVJZCBwcm9wZXJ0eQoK6KKr5qCH5rOo5Zu+5YWDIElECgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlSWQ6IHN0cmluZzsKYGBgCgojIyMgcHJpbWl0aXZlcG9pbnR4CgojIElQTkxcX1ByaW1pdGl2ZURpbWVuc2lvbk5vZGUucHJpbWl0aXZlUG9pbnRYIHByb3BlcnR5Cgrlm77lhYPkuIrnmoTokL3ngrkgWCDlnZDmoIfvvIhweO+8iQoKIyMgU2lnbmF0dXJlCgpgYGB0eXBlc2NyaXB0CnByaW1pdGl2ZVBvaW50WDogbnVtYmVyOwpgYGAKCiMjIyBwcmltaXRpdmVwb2ludHkKCiMgSVBOTFxfUHJpbWl0aXZlRGltZW5zaW9uTm9kZS5wcmltaXRpdmVQb2ludFkgcHJvcGVydHkKCuWbvuWFg+S4iueahOiQveeCuSBZIOWdkOagh++8iHB477yM5ZCR5LiK5Li65q2j77yJCgojIyBTaWduYXR1cmUKCmBgYHR5cGVzY3JpcHQKcHJpbWl0aXZlUG9pbnRZOiBudW1iZXI7CmBgYAo=
+# IPNL\_PrimitiveDimensionNode interface
+
+智能尺寸标注节点
+
+## Signature
+
+```typescript
+interface IPNL_PrimitiveDimensionNode
+```
+
+## Properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Modifiers
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead>
+<tbody><tr><td>
+
+[index](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+落点在源图元点集中的索引
+
+</td></tr>
+<tr><td>
+
+[otherPointX](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+标注引线点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+[otherPointY](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+标注引线点 Y 坐标（px，向上为正）
+
+</td></tr>
+<tr><td>
+
+[primitiveId](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+string
+
+</td><td>
+
+被标注图元 ID
+
+</td></tr>
+<tr><td>
+
+[primitivePointX](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+图元上的落点 X 坐标（px）
+
+</td></tr>
+<tr><td>
+
+[primitivePointY](./IPNL_PrimitiveDimensionNode.md)
+
+</td><td>
+
+</td><td>
+
+number
+
+</td><td>
+
+图元上的落点 Y 坐标（px，向上为正）
+
+</td></tr>
+</tbody></table>
+
+---
+
+## Property Details
+
+### index
+
+# IPNL\_PrimitiveDimensionNode.index property
+
+落点在源图元点集中的索引
+
+## Signature
+
+```typescript
+index: number;
+```
+
+### otherpointx
+
+# IPNL\_PrimitiveDimensionNode.otherPointX property
+
+标注引线点 X 坐标（px）
+
+## Signature
+
+```typescript
+otherPointX: number;
+```
+
+### otherpointy
+
+# IPNL\_PrimitiveDimensionNode.otherPointY property
+
+标注引线点 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+otherPointY: number;
+```
+
+### primitiveid
+
+# IPNL\_PrimitiveDimensionNode.primitiveId property
+
+被标注图元 ID
+
+## Signature
+
+```typescript
+primitiveId: string;
+```
+
+### primitivepointx
+
+# IPNL\_PrimitiveDimensionNode.primitivePointX property
+
+图元上的落点 X 坐标（px）
+
+## Signature
+
+```typescript
+primitivePointX: number;
+```
+
+### primitivepointy
+
+# IPNL\_PrimitiveDimensionNode.primitivePointY property
+
+图元上的落点 Y 坐标（px，向上为正）
+
+## Signature
+
+```typescript
+primitivePointY: number;
+```
