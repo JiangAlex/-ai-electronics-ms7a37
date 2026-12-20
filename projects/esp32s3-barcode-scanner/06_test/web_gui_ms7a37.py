@@ -821,7 +821,7 @@ PAGE = """<!doctype html>
  <span>關卡狀態面板</span><span class="screw"></span><span class="screw"></span></div>
  <div class="panel-bd" id="gates"></div></div></section>
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
-<section><h2>佇列</h2><div id="queues"></div></section>
+<section><h2>佇列狀態</h2><div id="queues"></div><div id="selftests"></div></section>
 <section><h2>啟動佇列</h2><div id="requests"></div></section>
 <section><h2>主機</h2><div id="host"></div></section>
 </main>
@@ -1132,6 +1132,16 @@ const QLED={running:"on",waiting_approval:"warn",waiting_answer:"warn",waiting_o
 // keep whatever the owner has typed so the 10s refresh does not wipe it
 const DRAFT={};
 function draftKey(q,b){return q+"||"+b}
+// The approval choices and their warnings. These used to live only in the
+// Python part of the file, so the front end threw
+// "CHOICE_ZH is not defined" as soon as a real approval appeared and the
+// whole page stopped rendering.
+const CHOICE_ZH={"once":"允許這一次","session":"這個任務都允許","always":"永遠允許","deny":"拒絕"};
+const CHOICE_WARN={
+ "once":"只放行這一條指令，下一條不同型態的指令還是會再問。",
+ "session":"這個任務剩下的指令都會自動放行，包括現在還沒出現的。",
+ "always":"永久寫進這個 profile 的允許清單，以後每個任務都自動放行這型指令。",
+ "deny":"不執行這條指令，棒次會停下等你處理。"};
 // one approval / instruction item, rendered inline under its baton
 function choiceButtons(a){
  // one button per choice, each with its own warning line.
@@ -1157,18 +1167,19 @@ function approvalItem(a){
  const k=draftKey(a.queue,a.baton);
  const inst=a.needs_instruction;
  const nobtn=!a.choices||!a.choices.length;   // e.g. a flash request: no buttons
- // an expired approval cannot be acted on: the run it belonged to is dead
+ // an expired approval cannot be acted on: the run it belonged to is dead.
+ // This check comes first: an expired item used to fall into the
+ // needs_instruction branch and still offered a working "送出指示並重跑"
+ // button, so the same request showed two buttons on one page.
  const dead=a.expired;
- const body=inst
-  ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
-    <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(k)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[k]||"")}</textarea></div>
-    <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(a.queue)}" data-baton="${esc(a.baton)}">送出指示並重跑</button>
-    <span class="small" data-msg="${esc(k)}"></span></div>`
-  : dead
+ const body=dead
   ? `<div class="expired-note">已過期：這個執行的程序已經結束，批准不會有作用</div>
     <details><summary>當時的指令（僅供參考）</summary><pre>${esc(a.command)}</pre></details>
     ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
     <div class="small">要重跑請到下面的「啟動佇列」按「啟動」，那裡是唯一的啟動入口。</div>`
+  : inst
+  ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
+    <div class="small">要重跑請到下面的「啟動佇列」，在這一張卡片上直接給指示。</div>`
   : `<details open><summary>指令（請看清楚再決定）</summary><pre>${esc(a.command)}</pre></details>
     ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
     ${nobtn?"":`<div class="act">${choiceButtons(a)}
@@ -1179,6 +1190,10 @@ let APPROVALS=[];
 async function loadApprovals(){
  try{const r=await fetch("/api/approvals.json",{cache:"no-store"});APPROVALS=await r.json();}
  catch(e){APPROVALS=[];}
+ // The 啟動佇列 panel hides the 啟動 button for a request that is waiting
+ // for an instruction, so it has to be re-rendered once the approvals are
+ // known - otherwise the button shows up next to the instruction button.
+ if(typeof requests==="function") requests();
  return APPROVALS;
 }
 async function approvals(){
@@ -1196,7 +1211,12 @@ async function approvalsUnused(){
   const k=draftKey(a.queue,a.baton);
   const inst=a.needs_instruction;
   const nobtn=!a.choices||!a.choices.length;   // e.g. a flash request: no buttons
-  const body=inst
+  const body=(a.expired)
+   ? `<div class="expired-note">已過期：這個執行的程序已經結束，批准不會有作用</div>
+     <details><summary>當時的指令（僅供參考）</summary><pre>${esc(a.command)}</pre></details>
+     ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
+     <div class="small">要重跑請到下面的「啟動佇列」按「啟動」，那裡是唯一的啟動入口。</div>`
+   : inst
    ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
      <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(k)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[k]||"")}</textarea></div>
      <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(a.queue)}" data-baton="${esc(a.baton)}">送出指示並重跑</button>
@@ -1271,27 +1291,58 @@ async function startQueue(rid,btn){
  if(btn&&!RUNNING.has(rid)){ btn.disabled=false; btn.textContent="啟動"; }
  requests();
 }
-function requests(){
- const el=document.getElementById("requests");
- if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有 request</div></div>';return}
- // Four honest groups. "可啟動" alone used to mix never-run requests with
- // requests that had already run to the end and failed.
- const KIND={
-  never:{t:"尚未執行過",d:"從沒啟動過，可以啟動",can:true},
-  failed:{t:"已執行過（失敗）",d:"已經跑完並結束在失敗；要重跑才有意義",can:true},
-  stale:{t:"上次中斷",d:"程序中途停了，工作沒做完，可以重跑",can:true},
-  running:{t:"執行中",d:"正在跑，不要重複啟動",can:false},
-  done:{t:"已完成",d:"產出都已到位，不需要再啟動",can:false}};
- const groups=[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],
-               ["running","執行中"],["done","已完成"]];
- // self-tests are regression evidence, not pending work - they get their own group
- const selftests=REQS.filter(r=>r.selftest);
- const work=REQS.filter(r=>!r.selftest);
- const row=(r,can)=>`<div class="item"><b>${esc(r.id)}</b>
+// The five honest kinds. "可啟動" alone used to mix never-run requests
+// with requests that had already run to the end and failed.
+const KIND={
+ never:{t:"尚未執行過",d:"從沒啟動過，可以啟動",can:true},
+ failed:{t:"已執行過（失敗）",d:"已經跑完並結束在失敗；要重跑才有意義",can:true},
+ stale:{t:"上次中斷",d:"程序中途停了，工作沒做完，可以重跑",can:true},
+ running:{t:"執行中",d:"正在跑，不要重複啟動",can:false},
+ done:{t:"已完成",d:"產出都已到位，不需要再啟動",can:false}};
+// One request card, shared by the 啟動佇列 panel and the self-test area.
+// The self-tests live in the 佇列狀態 panel (they are regression evidence,
+// not pending work) but the card looks the same in both places.
+function reqRow(r,can,instr){
+ const key=draftKey(r.id,r.id);
+ if(instr){
+  const ikey=draftKey(instr.queue,instr.baton);
+  return `<div class="item"><b>${esc(r.id)}</b>
+  <div class="small">${esc(r.summary||"")}</div>
+  <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　"+esc(r.state):""}</div>
+  ${r.total?`<div class="small">實際產出：${r.have} / ${r.total}${r.missing&&r.missing.length?"　缺："+esc(r.missing.join("、")):""}</div>`:""}
+  <div class="small">${esc(instr.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
+  <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(ikey)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[ikey]||"")}</textarea></div>
+  <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(instr.queue)}" data-baton="${esc(instr.baton)}">送出指示並重跑</button>
+  <span class="small" data-msg="${esc(ikey)}"></span></div></div>`;
+ }
+ return `<div class="item"><b>${esc(r.id)}</b>
   <div class="small">${esc(r.summary||"")}</div>
   <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　"+esc(r.state):""}</div>
   ${r.total?`<div class="small">實際產出：${r.have} / ${r.total}${r.missing&&r.missing.length?"　缺："+esc(r.missing.join("、")):""}</div>`:""}
   ${can?`<button class="btn-ok ${RUNNING.has(r.id)?"btn-running":""}" data-run-queue="${esc(r.id)}"${(RUNBUSY||RUNNING.has(r.id))?" disabled":""}>${RUNNING.has(r.id)?"執行中…":(RUNBUSY?"啟動中…":"啟動")}</button>`:`<span class="small">${esc(KIND[r.kind]?KIND[r.kind].d:"")}</span>`}</div>`;
+}
+function requests(){
+ const el=document.getElementById("requests");
+ if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有 request</div></div>';renderSelftests();return}
+ // The 啟動佇列 panel is the work list: what still has to run.
+ // Finished requests are not shown here - they belong in the 佇列狀態
+ // panel above. Re-running one is possible from the CLI if it is really
+ // needed, but it is not an item that is waiting to be executed.
+ const groups=[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],
+               ["running","執行中"]];
+ // self-tests are regression evidence, not pending work - they are
+ // rendered in the 佇列狀態 panel instead of here
+ const work=REQS.filter(r=>!r.selftest);
+ // A request that is waiting for an instruction on one of its batons
+ // gets its instruction box here, in the 啟動佇列 panel: that is the one
+ // place where work is started, so the instruction and the start button
+ // stay together and the request still has exactly one button.
+ const instrByQueue=new Map();
+ for(const a of APPROVALS){
+  if(!a.needs_instruction||a.expired) continue;
+  if(!instrByQueue.has(a.queue)) instrByQueue.set(a.queue,a);
+ }
+ const row=(r,can)=>reqRow(r,can,instrByQueue.get(r.id));
  let html="";
  if(RUNMSG){
   const hd=RUNOK?"已送出":"啟動失敗";
@@ -1308,13 +1359,24 @@ function requests(){
   html+=g.map(r=>row(r,KIND[k].can)).join("");
   html+='</div>';
  }
- if(selftests.length){
-  html+=`<div class="list" style="margin-top:12px"><div class="item"><b>防護自我測試</b>　<span class="small">不是待做的工作，是防護機制的驗證證據；要重跑才會有作用</span></div>`
-   +selftests.map(r=>row(r,true)).join("")+'</div>';
- }
  el.innerHTML=html;
  // CSP is script-src 'self' - inline event handlers are blocked, so the
  // 啟動 button is wired here instead of with onclick=
+ el.querySelectorAll("button[data-run-queue]").forEach(b=>b.addEventListener("click",()=>{
+  startQueue(b.dataset.runQueue,b);
+ }));
+ renderSelftests();
+}
+// The self-test requests are regression evidence for the guard rails, not
+// pending work, so they live in the 佇列狀態 panel. They still have a
+// 啟動 button: re-running one is how the evidence is refreshed.
+function renderSelftests(){
+ const el=document.getElementById("selftests");
+ if(!el) return;
+ const selftests=REQS.filter(r=>r.selftest);
+ if(!selftests.length){el.innerHTML="";return}
+ el.innerHTML=`<div class="list" style="margin-top:12px"><div class="item"><b>防護自我測試</b>　<span class="small">不是待做的工作，是防護機制的驗證證據；要重跑才會有作用</span></div>`
+  +selftests.map(r=>reqRow(r,true,null)).join("")+'</div>';
  el.querySelectorAll("button[data-run-queue]").forEach(b=>b.addEventListener("click",()=>{
   startQueue(b.dataset.runQueue,b);
  }));
