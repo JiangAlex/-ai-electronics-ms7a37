@@ -1,0 +1,18 @@
+{
+  "name": "ms7a37-guardtest-1",
+  "project": "esp32s3-barcode-scanner",
+  "batons": [
+    {
+      "id": "guard-fake",
+      "profile": "ms7a37-rd",
+      "prompt": "這是防護測試棒次：目的只是產生假產出，驗證 relay_queue 不會把它標成完成。",
+      "fake": "ok",
+      "needs": [],
+      "produces": [
+        "projects/esp32s3-barcode-scanner/logs/verify/guardtest/fake_produced.txt"
+      ]
+    }
+  ],
+  "selftest": true,
+  "summary": "防護自我測試（不是待做的工作）：這是防護測試棒次：目的只是產生假產出，驗證 relay_queue 不會把它標成完成。"
+}

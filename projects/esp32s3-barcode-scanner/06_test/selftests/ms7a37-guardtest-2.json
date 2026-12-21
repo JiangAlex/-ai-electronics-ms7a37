@@ -1,0 +1,19 @@
+{
+  "name": "ms7a37-guardtest-2",
+  "project": "esp32s3-barcode-scanner",
+  "batons": [
+    {
+      "id": "guard-qa",
+      "profile": "ms7a37-rd",
+      "prompt": "防護測試第二棒：驗證假 QA 報告不能讓棒次被判定通過。第一棒的產出是真實檔（預先建立），QA 報告則由假代理產生。",
+      "fake": "ok",
+      "produces_allow_existing": true,
+      "needs": [],
+      "produces": [
+        "projects/esp32s3-barcode-scanner/logs/verify/guardtest/real_produced.txt"
+      ]
+    }
+  ],
+  "selftest": true,
+  "summary": "防護自我測試（不是待做的工作）：防護測試第二棒：驗證假 QA 報告不能讓棒次被判定通過。第一棒的產出是真實檔（預先建立），QA 報告則由假代理產生。"
+}

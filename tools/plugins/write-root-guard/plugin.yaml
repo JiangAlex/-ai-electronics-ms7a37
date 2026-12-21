@@ -1,0 +1,3 @@
+name: write-root-guard
+version: "1.0"
+description: Keep the file-tool write sandbox (HERMES_WRITE_SAFE_ROOT) in step with the projects directory, so a project created from the web page is writable without restarting the gateways. A pre_tool_call hook recomputes the roots from projects/ and refreshes the environment variable in the running process.

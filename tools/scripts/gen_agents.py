@@ -211,7 +211,14 @@ AGENTS = [
 # They never appear in next_bot() / channel prompts / BOT_MAP, so the group is unchanged.
 # 2026-12-15 (owner, Redmine #157): the firmware repo lives inside the project, 05_firmware/repo/
 # (copied from ~/projects/esp32s3-barcode-scanner, which stays as an untouched backup)
+# 2026-12-21: the owner intended the firmware repo to live inside the
+# project (Redmine #157, 2026-12-15), but 05_firmware/repo/ was never
+# populated - it holds only .gitkeep. The workspace that actually holds
+# the work is ~/projects/esp32s3-barcode-scanner (own .git, own
+# platformio.ini, clean tree). Both are granted, so the agent can write
+# into the workspace wherever it really is.
 FW_REPO = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"
+FW_REPO_BACKUP = Path.home() / "projects" / "esp32s3-barcode-scanner"
 EXTRA_AGENTS = [
     {
         "profile": "orgarch-fw",
@@ -383,9 +390,12 @@ def write_roots(profile: str) -> list[str]:
             continue
         for rel in ROLE_WRITE[profile] + COMMON_WRITE:
             roots.append(str(proj / rel))
-    if profile == "orgarch-fw" and FW_REPO.exists():
+    if profile == "orgarch-fw":
         # whole firmware repo except .git / .env / build cache (roots may be files or dirs)
-        roots += [str(x) for x in sorted(FW_REPO.iterdir()) if x.name not in (".git", ".env", ".pio")]
+        for fw_repo in (FW_REPO, FW_REPO_BACKUP):
+            if fw_repo.exists():
+                roots += [str(x) for x in sorted(fw_repo.iterdir())
+                          if x.name not in (".git", ".env", ".pio")]
     if profile == "orgarch-qa" and HOST.get("qa_check"):
         # 2026-12-17 (owner): QA checks every queue task and writes its JSON reports here
         roots.append(str(ROOT / "logs" / "queue" / "qa"))
@@ -886,7 +896,10 @@ def main(argv: list[str]) -> None:
             set_env_var(a["profile"], "HERMES_WRITE_SAFE_ROOT", ":".join(roots))
             print(f"{pn.name(a['profile'])}: {len(roots)} write roots")
         live = " ".join(pn.name(a["profile"]) for a in ALL_AGENTS if (PROFILES_DIR / pn.name(a["profile"])).exists())
-        print(f"restart: for p in {live}; do systemctl --user restart hermes-gateway-$p; done")
+        # 2026-12-21: the systemd unit is a template, "ms7a37-gw@<profile>".
+        # The old "hermes-gateway-<profile>" name does not exist, so the
+        # owner's restart failed with "Unit ... not found".
+        print(f"restart: for p in {live}; do systemctl --user restart ms7a37-gw@$p; done")
     elif len(argv) >= 3 and argv[1] == "apply":
         cmd_apply(argv[2], "--group" in argv[3:], telegram="--no-telegram" not in argv[3:])
     else:

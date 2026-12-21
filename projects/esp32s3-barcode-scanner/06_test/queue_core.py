@@ -59,6 +59,56 @@ QUEUE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
 MAX_INSTRUCTION = 4000
 CLEAN_PATH = f"{Path.home()}/.local/bin:/usr/local/bin:/usr/bin:/bin"
 
+# ---------------------------------------------------------------- gates
+#
+# The gates are defined by the project's GATES.md, not by the PM. When the
+# owner starts a gate from the web GUI we build the queue request from
+# that definition, so the request can never carry a scope the PM invented
+# on the side: the gate text, the owner and the deliverable all come from
+# GATES.md and from the gate table in gate_approve.py.
+GATE_TABLE = {
+    "G0": ("產品要做成什麼樣子（功能、規格、尺寸、電源、環境、成本）→ 批准後才能開始正式電路設計",
+           "ms7a37-pm"),
+    "G1": ("用哪些主要零件、電路怎麼分塊（MCU、電源、介面）→ 批准後才能畫正式原理圖",
+           "ms7a37-rd"),
+    "G2": ("原理圖本身正確（接法與 Datasheet 一致、ERC 已處理）→ 批准後才能畫正式 PCB",
+           "ms7a37-rd"),
+    "G3": ("電路板畫好了（尺寸、層數、DRC、天線與電源）→ 批准後才能輸出正式 Gerber",
+           "ms7a37-product"),
+    "G4": ("外殼與電路板裝得起來（干涉、公差、開孔）→ 批准後才能輸出正式外殼檔",
+           "ms7a37-ceo"),
+    "G5": ("製造檔彼此一致（BOM、CPL、Gerber、STL、DFM）→ 批准後才能整理正式製造包",
+           "ms7a37-qa"),
+    "G6": ("真的要花錢做（報價、數量）→ 批准後由老闆自己上傳 JLCPCB、下單、付款",
+           "ms7a37-pm"),
+}
+# The gates run in order: a gate is built on the approved output of the
+# one before it. G0 has no predecessor.
+GATE_TABLE_ORDER = ["G0", "G1", "G2", "G3", "G4", "G5", "G6"]
+assert list(GATE_TABLE) == GATE_TABLE_ORDER
+# What the owner of a gate has to hand over. The gate needs a review pack
+# for the owner plus the gate's own working product; both live in the
+# project so gate_approve.py can resolve them as project-relative paths.
+# The review pack must be named gate_review_<Gx>_*.md - that is the glob
+# gate_approve.py looks for when it checks the gate.
+GATE_DELIVERABLES = {
+    "G0": [("00_requirements", "product_spec", "產品規格草稿"),
+           ("reviews", "gate_review_G0", "給老闆的審核包")],
+    "G1": [("01_research", "architecture", "電路架構與選型說明"),
+           ("reviews", "gate_review_G1", "給老闆的審核包")],
+    "G2": [("02_schematic", "schematic", "原理圖與 ERC 結果"),
+           ("reviews", "gate_review_G2", "給老闆的審核包")],
+    "G3": [("03_pcb", "pcb", "PCB layout 與 DRC 結果"),
+           ("reviews", "gate_review_G3", "給老闆的審核包")],
+    "G4": [("04_mechanical", "mechanical", "機構與干涉檢查結果"),
+           ("reviews", "gate_review_G4", "給老闆的審核包")],
+    "G5": [("07_manufacturing", "manufacturing", "製造一致性檢查結果"),
+           ("reviews", "gate_review_G5", "給老闆的審核包")],
+    "G6": [("reviews", "gate_review_G6", "給老闆的審核包")],
+}
+GATE_ORDER = ["G0", "G1", "G2", "G3", "G4", "G5", "G6"]
+
+
 _REDACT = [
     (re.compile(r"\b\d{6,12}:[A-Za-z0-9_-]{30,}\b"), "[telegram-token]"),
     (re.compile(r"\b\d{8,12}:[A-Za-z0-9_-]{30,}\b"), "[telegram-token]"),
@@ -117,10 +167,13 @@ def classify_request(rid: str, req: dict) -> str:
     except Exception:
         return "never"
     status = str(st.get("status") or "")
-    if status == "done" or (prog["total"] and prog["done"]):
-        return "done"
+    # A failed run stays failed even when its output files are on disk: the
+    # output exists but the queue never accepted it (e.g. the QA check
+    # failed). Reporting "done" there would hide a real failure.
     if status == "failed":
         return "failed"
+    if status == "done" or (prog["total"] and prog["done"]):
+        return "done"
     if status in ("running", "waiting_approval", "waiting_owner", "waiting_answer"):
         return "stale" if st_pid_dead(sf) else "running"
     return "never"
@@ -512,6 +565,337 @@ def launch(rq, queue_file: str, name: str) -> str:
     return f"▶ 佇列 {name} 已啟動\nlog：{log}"
 
 
+def read_gate_rows(project: str) -> dict:
+    """The G0-G6 rows of a project's GATES.md, as the gate table shows them."""
+    path = ROOT / "projects" / project / "GATES.md"
+    rows = {}
+    if not path.exists():
+        return rows
+    try:
+        text = path.read_text(encoding="utf-8")
+    except Exception:
+        return rows
+    for line in text.splitlines():
+        if not re.match(r"^\|\s*G[0-6]\s*\|", line):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 8:
+            continue
+        rows[cells[0]] = {"name": cells[1], "status": cells[3], "pending": cells[7]}
+    return rows
+
+
+def gate_request_name(project: str, gate: str) -> str:
+    """Stable id for the queue that runs one gate of one project."""
+    return f"gate-{project}-{gate}".lower()
+
+
+def build_gate_request(project: str, gate: str) -> dict:
+    """Build the stages request for one gate straight from GATES.md.
+
+    Nothing here is PM-invented scope: the gate text and the pending
+    items come from GATES.md, the gate meaning comes from the gate table
+    in gate_approve.py, and the owner is the profile that role is mapped
+    to. The request file is written by the owner pressing the button.
+    """
+    if gate not in GATE_TABLE:
+        raise ValueError(f"關卡要是 G0～G6：{gate!r}")
+    rows = read_gate_rows(project)
+    if not rows:
+        raise ValueError(f"{project} 沒有 GATES.md 或 GATES.md 沒有 G0～G6 表格")
+    row = rows.get(gate)
+    if row is None:
+        raise ValueError(f"{project} 的 GATES.md 沒有 {gate} 這列")
+    meaning, owner = GATE_TABLE[gate]
+    if row["status"].strip() == "已批准":
+        raise ValueError(f"{gate} 已經是「已批准」，不用再啟動")
+    # A gate is built on the approved output of the one before it. G1
+    # works from the approved G0 spec, so starting G1 while G0 is still
+    # open would mean doing the work without the thing it depends on.
+    if gate != "G0":
+        prev = GATE_TABLE_ORDER[GATE_TABLE_ORDER.index(gate) - 1]
+        prev_row = rows.get(prev)
+        prev_ok = prev_row is not None and prev_row["status"].strip() == "已批准"
+        if not prev_ok:
+            raise ValueError(f"{gate} 要等 {prev} 批准才能啟動（{prev} 還是「待批准」）")
+    stamp = time.strftime("%Y%m%d")
+    produces = []
+    for folder, stem, label in GATE_DELIVERABLES[gate]:
+        produces.append(f"projects/{project}/{folder}/{stem}_v0.1_{stamp}.md")
+    pending = re.sub(r"\*\*|`", "", row["pending"]).strip()
+    assign = (f"這是 {gate}（{row['name']}）的分派。負責角色是 {owner}。\n\n"
+              f"關卡定義：{meaning}\n"
+              f"GATES.md 對這一列的說明：{row['name']}\n")
+    if pending and pending != "（無）":
+        assign += (f"\nGATES.md 的「待確認事項」欄目前是空的；若你在本關工作過程中遇到"
+                   f"需要老闆裁示的問題，寫進回覆，不要自行代答。\n")
+    work = (f"【這一棒只做 {gate} 的交付物，不要做其他關卡或角色的工作】\n\n"
+            f"這一關要回答的問題：{meaning}\n"
+            f"專案：{project}\n"
+            f"本關計畫：{_plan_hint(project, gate)}\n\n"
+            f"你要產出（完整絕對路徑，缺一就算失敗）：\n"
+            + "".join(f"- {p}\n" for p in produces)
+            + "\n"
+            + "【怎麼寫】\n"
+            "- 交付物要能讓老闆一眼看懂這一關有沒有通過；引用已確認決策時寫決策編號，不要重寫決策內容。\n"
+            "- 沒有把握或沒有驗證的項目一律寫「待確認」或「未驗證」，不要為了好看而編答案。\n"
+            "- 不要改 DECISIONS.md（那是老闆的裁示紀錄）。\n"
+            "- 不要改 GATES.md 的狀態、批准人、批准日期欄。\n"
+            "- 不要執行 gate_approve.py。\n"
+            "- 不要動這一關以外的目錄。\n\n"
+            "【執行寫法限制】\n"
+            "- python3 -c → 需要批准\n"
+            "- pl(){...} 或 for f in ...; do → 需要批准\n"
+            "- > /tmp/x → 被拒\n"
+            "- 命令列含 ; | && → 允許清單一律不適用\n"
+            "- 一次一個 terminal 呼叫只跑一個命令；若某條命令要批准，改用 read_file／search_files／write_file 完成\n")
+    return {
+        "name": gate_request_name(project, gate),
+        "project": project,
+        "stages": [{
+            "gate": gate,
+            "owner_profile": owner,
+            "produces": produces,
+            "assign_prompt": assign,
+            "work_prompt": work,
+        }],
+    }
+
+
+def _plan_hint(project: str, gate: str) -> str:
+    return f"projects/{project}/logs/dispatch/queue_{gate_request_name(project, gate)}_{gate}_plan.md"
+
+
+# --------------------------------------------------------------------------
+# Write sandbox (HERMES_WRITE_SAFE_ROOT)
+#
+# Hermes lets write_file / patch touch only the directories listed in
+# HERMES_WRITE_SAFE_ROOT. That variable is read from the profile's .env,
+# and a .env is loaded once, when the gateway process starts. A project
+# created after that start is therefore invisible to the agents: the first
+# write into it is refused, the agent falls back to a shell heredoc, the
+# deny rules reject that, and the queue ends up waiting for an approval
+# that can never be given.
+#
+# Two things keep that from happening:
+#
+#   * the write-root-guard plugin (tools/plugins/write-root-guard) refreshes
+#     the variable in the running gateway process before every write, so a
+#     project is writable the moment it exists;
+#   * this function rewrites the .env files, so the next gateway restart
+#     does not lose the project again.
+#
+# The roots are the ones tools/scripts/gen_agents.py produces, recomputed
+# from the same rules.
+# --------------------------------------------------------------------------
+
+PROFILES_DIR = Path.home() / ".hermes" / "profiles"
+
+# The role -> host profile name mapping (host_overrides.json profile_names).
+ROLE_NAMES = {
+    "orgarch": "ms7a37-pm",
+    "orgarch-rd": "ms7a37-rd",
+    "orgarch-product": "ms7a37-product",
+    "orgarch-ceo": "ms7a37-ceo",
+    "orgarch-qa": "ms7a37-qa",
+    "orgarch-fw": "ms7a37-fw",
+}
+# Project-relative paths per role; copied from gen_agents.py ROLE_WRITE.
+ROLE_WRITE = {
+    "orgarch": ["00_requirements", "06_test", "reviews"],
+    "orgarch-rd": ["01_research/drafts", "02_schematic/drafts"],
+    "orgarch-product": ["03_pcb/drafts"],
+    "orgarch-ceo": ["04_mechanical/drafts"],
+    "orgarch-qa": ["07_manufacturing/drafts"],
+    "orgarch-fw": ["05_firmware/drafts"],
+}
+COMMON_WRITE = ["logs", "GATES.md", "DECISIONS.md"]
+# Hermes state the agent itself needs (NOT SOUL.md / config.yaml / .env).
+PROFILE_WRITE = ["pending", "cron", "memories", "plans", "skills"]
+# The firmware workspace. 2026-12-21 (owner): the workspace was copied into
+# the project (05_firmware/repo/), and the old path
+# ~/projects/esp32s3-barcode-scanner stays as an untouched backup. Only the
+# copy inside the project is granted - otherwise the same relative path
+# (src/, lib/, docs/ ...) exists twice in the sandbox and the agent could
+# write into the backup by accident.
+FW_REPO_IN_PROJECT = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"
+FW_REPO_BACKUP = Path.home() / "projects" / "esp32s3-barcode-scanner"
+
+
+def host_settings() -> dict:
+    """The host overrides (host_overrides.json), with safe defaults."""
+    try:
+        data = json.loads((ROOT / "host_overrides.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def write_roots(role: str) -> list[str]:
+    """The write sandbox for one role, following gen_agents.py:write_roots()."""
+    roots: list[str] = []
+    projects_dir = ROOT / "projects"
+    try:
+        projects = sorted(projects_dir.iterdir())
+    except OSError:
+        projects = []
+    for proj in projects:
+        if not proj.is_dir() or proj.name == "PROJECT_TEMPLATE" or proj.name.startswith((".", "_")):
+            continue
+        for rel in ROLE_WRITE.get(role, []) + COMMON_WRITE:
+            roots.append(str(proj / rel))
+    if role == "orgarch-fw" and FW_REPO_IN_PROJECT.exists():
+        # whole firmware repo except .git / .env / build cache
+        roots += [str(x) for x in sorted(FW_REPO_IN_PROJECT.iterdir())
+                  if x.name not in (".git", ".env", ".pio")]
+    host = host_settings()
+    if role == "orgarch-qa" and host.get("qa_check"):
+        roots.append(str(ROOT / "logs" / "queue" / "qa"))
+    if role == "orgarch" and host.get("pm_mode") == "queue":
+        roots.append(str(ROOT / "logs" / "queue" / "requests"))
+    roots += [str(PROFILES_DIR / ROLE_NAMES.get(role, role) / d) for d in PROFILE_WRITE]
+    return roots
+
+
+def _set_env_var(profile: str, key: str, value: str) -> bool:
+    """Replace or append KEY=value in the profile .env. Never prints values."""
+    env = PROFILES_DIR / profile / ".env"
+    try:
+        lines = env.read_text(encoding="utf-8").splitlines() if env.exists() else []
+    except OSError:
+        return False
+    out, done = [], False
+    for line in lines:
+        if line.startswith(key + "="):
+            if not done:
+                out.append(f"{key}={value}")
+                done = True
+            continue
+        out.append(line)
+    if not done:
+        out.append("# File-tool write sandbox, managed by ai-electronics/tools/scripts/gen_agents.py")
+        out.append(f"{key}={value}")
+    try:
+        env.write_text("\n".join(out) + "\n", encoding="utf-8")
+        env.chmod(0o600)
+    except OSError:
+        return False
+    return True
+
+
+def refresh_write_roots() -> dict[str, list[str]]:
+    """Rewrite the write sandbox in every profile .env.
+
+    Returns {profile: roots}. The plugin keeps the running gateways in
+    step; this keeps the next restart from losing the new project.
+    """
+    result: dict[str, list[str]] = {}
+    for role, profile in ROLE_NAMES.items():
+        roots = write_roots(role)
+        if not roots:
+            continue
+        if _set_env_var(profile, "HERMES_WRITE_SAFE_ROOT", ":".join(roots)):
+            result[profile] = roots
+    return result
+
+
+def create_project(name: str) -> str:
+    """Owner action: create a new project from the template.
+
+    The project name is the directory name under projects/, and it is the
+    key every gate request, queue id and review pack is built from. It is
+    created here, at the moment the owner asks for it, so that the name
+    on the web page is the name on disk from the start.
+
+    Same rules as tools/scripts/new_project.sh: letters, digits, '-' or
+    '_', max 64 chars, and the name must not exist yet.
+    """
+    name = (name or "").strip()
+    if not re.match(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$", name):
+        return ("❌ 專案名只能用英數、- 或 _，開頭要有字或數字，最長 64 字元")
+    tmpl = ROOT / "projects" / "PROJECT_TEMPLATE"
+    if not tmpl.is_dir():
+        return f"❌ 找不到專案範本：{tmpl}"
+    dest = ROOT / "projects" / name
+    if dest.exists():
+        return f"❌ 專案已經存在：{name}"
+    # Copy the template ourselves instead of calling new_project.sh: the
+    # script is outside this queue core, and the copy is the same thing.
+    try:
+        shutil.copytree(tmpl, dest)
+    except Exception as e:
+        return f"❌ 建立失敗：{e}"
+    today = time.strftime("%Y-%m-%d")
+    for rel in ("GATES.md", "README.md", "DECISIONS.md", "00_requirements/INTERFACES.md"):
+        f = dest / rel
+        if not f.exists():
+            continue
+        try:
+            text = f.read_text(encoding="utf-8")
+            text = text.replace("{{PROJECT_NAME}}", name).replace("{{CREATED_DATE}}", today)
+            f.write_text(text, encoding="utf-8")
+        except Exception:
+            pass
+    # A project without a gate table is not a project the web page can
+    # work with, so make sure the gate file is really there.
+    if not (dest / "GATES.md").exists():
+        return f"❌ 建立失敗：{dest}/GATES.md 不見了"
+    _audit({"at": time.time(), "queue": "", "source": "web_gui_project",
+            "gate": "", "project": name, "result": "ok",
+            "message": f"建立專案 {name}"})
+    # The write sandbox has to know about the new project, otherwise the
+    # agents cannot write into it until the next gateway restart. The
+    # plugin keeps the running gateways in step; this keeps the .env
+    # files in step, so a restart does not lose the project again.
+    try:
+        refreshed = refresh_write_roots()
+    except Exception as e:
+        refreshed = {}
+        _audit({"at": time.time(), "queue": "", "source": "web_gui_project",
+                "gate": "", "project": name, "result": "roots_failed",
+                "message": f"寫入白名單更新失敗：{type(e).__name__}"})
+    note = f"\n寫入白名單已更新：{len(refreshed)} 個 profile" if refreshed else ""
+    return (f"✅ 已建立專案：{name}\n目錄：{dest}\n接著可以在關卡面板按「啟動 G0」。{note}")
+
+
+def start_gate(project: str, gate: str) -> str:
+    """Owner action: start the queue for one gate.
+
+    The request file is written here, from GATES.md, at the moment the
+    owner presses the button - not before. A request that the PM wrote on
+    the side would carry a scope the owner never agreed to.
+    """
+    if not QUEUE_RE.match(project or ""):
+        return "❌ 專案名不合法"
+    if gate not in GATE_TABLE:
+        return "❌ 關卡要是 G0～G6"
+    try:
+        q = build_gate_request(project, gate)
+    except ValueError as e:
+        return f"❌ {e}"
+    REQUESTS_DIR.mkdir(parents=True, exist_ok=True)
+    path = REQUESTS_DIR / f"{q['name']}.json"
+    if path.exists():
+        # The owner pressed twice. This is not an error - the gate is
+        # already started. Say so in a way that does not look like a
+        # failure.
+        sf = STATE_DIR / f"{q['name']}.state.json"
+        running = False
+        if sf.exists():
+            try:
+                st = json.loads(sf.read_text(encoding="utf-8"))
+                running = (st.get("status") == "running" and not st_pid_dead(sf))
+            except Exception:
+                running = False
+        if running:
+            return (f"ℹ️ {gate} 已經在執行中（{path.name}），"
+                    f"請看「佇列狀態」的進度。")
+        return (f"ℹ️ {gate} 已經有 request：{path.name}，"
+                f"請看「佇列狀態」的進度。")
+    path.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    return run_queue(q["name"])
+
+
 def run_queue(rid: str) -> str:
     """Validate a PM-written request and start it. Returns a human message."""
     rq, _out = load_relay()
@@ -659,6 +1043,13 @@ def pending_approvals() -> list[dict]:
             # The state file survives the process. If the process is gone and
             # the work is not done, this approval is dead - do not offer it.
             dead = st_pid_dead(sf)
+            # A baton that stopped waiting for the owner (waiting_owner) or
+            # that failed needs the owner's instruction to move on. When the
+            # queue process is already gone the approval buttons cannot work
+            # any more, but the instruction box still can: it appends the
+            # text to the prompt and re-runs the queue. Without this the
+            # owner sees an empty panel and has no way to reply.
+            needs_text = st in ("failed", "stuck", "waiting_owner")
             out.append({
                 "source": "state", "file": sf.name,
                 "queue": redact(qname), "baton": redact(b.get("id", "")),
@@ -669,7 +1060,10 @@ def pending_approvals() -> list[dict]:
                 "requested": b.get("started"), "host": q.get("host", ""),
                 "age": _dur(time.time() - b.get("started", time.time())),
                 "baton_status": "expired" if dead else st,
-                "needs_instruction": st in ("failed", "stuck"), "expired": dead,
+                "needs_instruction": needs_text, "expired": dead,
+                # A dead run cannot be approved, but it can still be given
+                # an instruction. The front end has to offer the text box.
+                "instruction_only": bool(dead and needs_text),
             })
     out.sort(key=lambda a: a.get("requested") or 0)
     return out
@@ -810,6 +1204,27 @@ def queue_inputs() -> list[dict]:
     return out
 
 
+def _instruction_into_stages(rq: dict, baton: str, text: str) -> bool:
+    """Put the owner's instruction into a stages-mode request.
+
+    A stages queue names its batons "<gate>-<phase>-<n>", for example
+    "G0-work-1". The instruction has to land in the prompt field of the
+    matching stage: assign_prompt for the assign phase, work_prompt for
+    the work phase. Returns True when the instruction was placed.
+    """
+    m = re.match(r"^(G\d+)-(assign|work)-\d+$", (baton or "").strip())
+    if not m:
+        return False
+    gate, phase = m.group(1), m.group(2)
+    field = "assign_prompt" if phase == "assign" else "work_prompt"
+    for s in rq.get("stages") or []:
+        if s.get("gate") != gate:
+            continue
+        s[field] = (s.get(field) or "") + "\n\n【老闆指示（來自 queue-control）】\n" + text
+        return True
+    return False
+
+
 def send_instruction(queue: str, baton: str, text: str) -> tuple[int, str]:
     """Append the owner's instruction to a baton prompt and re-run the queue."""
     import sys
@@ -845,11 +1260,20 @@ def send_instruction(queue: str, baton: str, text: str) -> tuple[int, str]:
             b["prompt"] = (b.get("prompt") or "") + "\n\n【老闆指示（來自 queue-control）】\n" + text
             hit = True
     if not hit:
+        # Stages mode: the request has no "batons" list. The baton id is
+        # "<gate>-<phase>-<n>" (for example "G0-work-1"), so the owner's
+        # instruction has to go into that stage's prompt field. Without
+        # this the owner types an instruction, presses the button, and
+        # gets "404: this queue has no baton <id>".
+        hit = _instruction_into_stages(rq, baton, text)
+    if not hit:
         return 404, f"這個佇列裡沒有棒次 {baton}"
     work.parent.mkdir(parents=True, exist_ok=True)
     work.write_text(json.dumps(rq, ensure_ascii=False, indent=1), encoding="utf-8")
     log = STATE_DIR / f"{queue}.resume.log"
-    cmd = [sys.executable, str(QUEUE_SCRIPT), "run", str(work)]
+    # --restart resets the old state, so the batons that were waiting for
+    # the owner do not stay on the page as ghosts next to the new run.
+    cmd = [sys.executable, str(QUEUE_SCRIPT), "run", str(work), "--restart"]
     try:
         with open(log, "a", encoding="utf-8") as fh:
             subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,

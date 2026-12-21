@@ -1,0 +1,17 @@
+{
+  "name": "ms7a37-guardtest-3",
+  "project": "esp32s3-barcode-scanner",
+  "stages": [
+    {
+      "gate": "G2",
+      "owner_profile": "ms7a37-rd",
+      "produces": [
+        "projects/esp32s3-barcode-scanner/logs/verify/guardtest/stage_produced.txt"
+      ],
+      "assign_prompt": "防護測試關卡：驗證假 QA 報告不能讓關卡通過。",
+      "work_prompt": "防護測試關卡：驗證假 QA 報告不能讓關卡通過。"
+    }
+  ],
+  "selftest": true,
+  "summary": "防護自我測試（不是待做的工作）：防護測試關卡：驗證假 QA 報告不能讓關卡通過。"
+}

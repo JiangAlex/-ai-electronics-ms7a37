@@ -1,0 +1,1 @@
+projects/esp32s3-barcode-scanner/06_test/tests/stage_worktree.py

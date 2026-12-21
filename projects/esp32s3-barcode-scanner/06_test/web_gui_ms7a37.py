@@ -49,6 +49,7 @@ import queue_core as qc  # noqa: E402  shared queue core (CLI /queue-run + Teleg
 
 ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
 PROJECTS = ROOT / "projects"
+ACCESS_LOG = ROOT / "logs" / "web_access.jsonl"
 PROFILES_DIR = Path.home() / ".hermes" / "profiles"
 try:
     HOST = json.loads((ROOT / "host_overrides.json").read_text(encoding="utf-8"))
@@ -392,7 +393,54 @@ def gate_status() -> list[dict]:
             rows.append({"gate": "?", "name": "讀取失敗", "status": redact(str(e)), "by": "", "date": "",
                          "pending": ""})
         res.append({"project": p.name, "rows": rows})
+    # Which gate can the owner start right now, and which already has a
+    # queue. The gate row itself is the entry point: the request is built
+    # from GATES.md when the owner presses it.
+    #
+    # A gate depends on the one before it: G1 works from the approved G0
+    # spec, so G1 must not be startable while G0 is still open. G0 has no
+    # predecessor and is always startable.
+    for pr in res:
+        approved = set()
+        for r in pr["rows"]:
+            if r["status"].strip() == "已批准":
+                approved.add(r["gate"])
+        for r in pr["rows"]:
+            g = r["gate"]
+            rq_name = qc.gate_request_name(pr["project"], g) if g in qc.GATE_TABLE else ""
+            rq_file = (ROOT / "logs" / "queue" / "requests" / f"{rq_name}.json")
+            r["queue"] = rq_name if rq_file.exists() else ""
+            r["running"] = bool(rq_file.exists() and _gate_queue_running(rq_name))
+            if g in qc.GATE_TABLE and g != "G0":
+                idx = qc.GATE_TABLE_ORDER.index(g)
+                prev = qc.GATE_TABLE_ORDER[idx - 1]
+                r["needs"] = prev
+                r["blocked_by"] = "" if prev in approved else prev
+            else:
+                r["needs"] = ""
+                r["blocked_by"] = ""
+            r["startable"] = bool(g in qc.GATE_TABLE
+                                  and r["status"].strip() != "已批准"
+                                  and not rq_file.exists()
+                                  and not r["blocked_by"])
     return res
+
+
+def _gate_queue_running(rq_name: str) -> bool:
+    """True when the queue of a gate is still running."""
+    if not rq_name:
+        return False
+    spath = ROOT / "logs" / "queue" / f"{rq_name}.state.json"
+    if not spath.exists():
+        return False
+    try:
+        st = json.loads(spath.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    if st.get("status") != "running":
+        return False
+    pid = st.get("pid")
+    return bool(pid) and Path(f"/proc/{pid}").exists()
 
 
 # ---------------------------------------------------------------- host
@@ -482,6 +530,16 @@ def queue_status() -> list[dict]:
             continue
         if q.get("dry_run"):
             continue  # self-tests
+        # Self-test requests are regression evidence for the guard rails,
+        # not work the owner runs. Their requests live outside
+        # logs/queue/requests/ now, and they must not show up in the
+        # 佇列狀態 panel either - they are neither pending work nor
+        # something to approve.
+        req = _req_of(q)
+        if req.get("selftest"):
+            continue
+        if "selftests" in str(q.get("queue_file") or ""):
+            continue
         if q.get("status") in ("done", "failed") and time.time() - (q.get("updated") or 0) > 24 * 3600:
             continue  # old finished queues (e.g. 12-13 trials) only hide the real picture
         alive = bool(q.get("pid")) and Path(f"/proc/{q['pid']}").exists()
@@ -498,7 +556,12 @@ def queue_status() -> list[dict]:
         # agent wrote the deliverables and then died waiting for approval.
         prog = qc.real_progress(_req_of(q))
         note = ""
-        if prog["total"]:
+        if q.get("status") == "failed":
+            # A run that failed stays failed even when its output files are on
+            # disk: the queue never accepted the result (e.g. the QA check
+            # failed). Reporting "done" here would hide a real failure.
+            status = "failed"
+        elif prog["total"]:
             if prog["done"]:
                 status = "done"
             elif status in ("running", "waiting_approval", "waiting_owner",
@@ -612,6 +675,43 @@ def run_queue(request_id: str) -> tuple[int, str]:
     msg = qc.run_queue(rid)
     code = 200 if not msg.startswith("❌") else 400
     qc._audit({"at": time.time(), "queue": rid, "source": "web_gui",
+               "result": "ok" if code == 200 else "rejected",
+               "message": redact(msg)[:400]})
+    return code, msg
+
+
+def create_project(name: str) -> tuple[int, str]:
+    """Create a new project from this page.
+
+    The name becomes the directory under projects/ and the key every gate
+    request is built from, so it is set here rather than guessed later.
+    """
+    msg = qc.create_project(name)
+    code = 200 if not msg.startswith("❌") else 400
+    if code == 200:
+        qc._audit({"at": time.time(), "queue": "", "source": "web_gui_project",
+                   "gate": "", "project": (name or "").strip(), "result": "ok",
+                   "message": redact(msg)[:400]})
+    return code, msg
+
+
+def start_gate(project: str, gate: str) -> tuple[int, str]:
+    """Start one gate of one project from this page.
+
+    The request is built from the project's GATES.md at the moment the
+    owner presses the button, so the scope of the work is the gate's own
+    definition and not something the PM wrote on the side.
+    """
+    proj = (project or "").strip()
+    g = (gate or "").strip().upper()
+    if not proj or not qc.QUEUE_RE.match(proj):
+        return 400, "專案名不合法"
+    if g not in qc.GATE_TABLE:
+        return 400, "關卡要是 G0～G6"
+    msg = qc.start_gate(proj, g)
+    code = 200 if not msg.startswith("❌") else 400
+    qc._audit({"at": time.time(), "queue": qc.gate_request_name(proj, g), "source": "web_gui_gate",
+               "gate": g, "project": proj,
                "result": "ok" if code == 200 else "rejected",
                "message": redact(msg)[:400]})
     return code, msg
@@ -821,7 +921,7 @@ PAGE = """<!doctype html>
  <span>關卡狀態面板</span><span class="screw"></span><span class="screw"></span></div>
  <div class="panel-bd" id="gates"></div></div></section>
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
-<section><h2>佇列狀態</h2><div id="queues"></div><div id="selftests"></div></section>
+<section><h2>佇列狀態</h2><div id="queues"></div></section>
 <section><h2>啟動佇列</h2><div id="requests"></div></section>
 <section><h2>主機</h2><div id="host"></div></section>
 </main>
@@ -969,6 +1069,11 @@ box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 6px 1px color-mix(in srgb,var(--le
 .matrix .gcell .gdetail{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);
  font-size:var(--t-xs);color:var(--muted);text-align:left}
 .matrix .gcell[open]{background:var(--panel-2)}
+/* the start button lives inside the summary so the owner sees it without
+   having to open the cell; it must not be swallowed by the summary click */
+.matrix .gcell .gstart{margin-top:2px}
+.matrix .gcell .gstart .btn-gate{padding:3px 10px;font-size:var(--t-xs);line-height:1.4;
+ cursor:pointer;pointer-events:auto}
 /* the gate panel keeps its own meaning: approved = green, waiting = amber,
    rejected = red. It does not follow the agent panel's running colour. */
 .matrix .gcell .mlamp.on{background:radial-gradient(circle at 34% 28%,#fff 0%,#22c55e 36%,#0f7a3d 100%);
@@ -1172,14 +1277,24 @@ function approvalItem(a){
  // needs_instruction branch and still offered a working "送出指示並重跑"
  // button, so the same request showed two buttons on one page.
  const dead=a.expired;
- const body=dead
+ // A dead run cannot be approved, but a baton that is waiting for the
+ // owner (or that failed) can still be given an instruction, and the
+ // instruction box is the only way out. The approval buttons are hidden
+ // for it, so the page does not show two ways to do the same thing.
+ const instrBox=inst
+  ? `<div class="small">${esc(a.description||"這一根棒子需要你的指示，給了指示就會重跑")}</div>
+    ${dead?`<div class="expired-note">這個執行的程序已經結束，批准鈕不再有用；請直接給指示重跑。</div>`:""}
+    <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(k)}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）">${esc(DRAFT[k]||"")}</textarea></div>
+    <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(a.queue)}" data-baton="${esc(a.baton)}">送出指示並重跑</button>
+    <span class="small" data-msg="${esc(k)}"></span></div>`
+  : "";
+ const body=dead&&!inst
   ? `<div class="expired-note">已過期：這個執行的程序已經結束，批准不會有作用</div>
     <details><summary>當時的指令（僅供參考）</summary><pre>${esc(a.command)}</pre></details>
     ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
     <div class="small">要重跑請到下面的「啟動佇列」按「啟動」，那裡是唯一的啟動入口。</div>`
   : inst
-  ? `<div class="small">${esc(a.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
-    <div class="small">要重跑請到下面的「啟動佇列」，在這一張卡片上直接給指示。</div>`
+  ? instrBox
   : `<details open><summary>指令（請看清楚再決定）</summary><pre>${esc(a.command)}</pre></details>
     ${a.description?`<div class="small">${esc(a.description)}</div>`:""}
     ${nobtn?"":`<div class="act">${choiceButtons(a)}
@@ -1323,7 +1438,7 @@ function reqRow(r,can,instr){
 }
 function requests(){
  const el=document.getElementById("requests");
- if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有 request</div></div>';renderSelftests();return}
+ if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有 request</div></div>';return}
  // The 啟動佇列 panel is the work list: what still has to run.
  // Finished requests are not shown here - they belong in the 佇列狀態
  // panel above. Re-running one is possible from the CLI if it is really
@@ -1362,21 +1477,6 @@ function requests(){
  el.innerHTML=html;
  // CSP is script-src 'self' - inline event handlers are blocked, so the
  // 啟動 button is wired here instead of with onclick=
- el.querySelectorAll("button[data-run-queue]").forEach(b=>b.addEventListener("click",()=>{
-  startQueue(b.dataset.runQueue,b);
- }));
- renderSelftests();
-}
-// The self-test requests are regression evidence for the guard rails, not
-// pending work, so they live in the 佇列狀態 panel. They still have a
-// 啟動 button: re-running one is how the evidence is refreshed.
-function renderSelftests(){
- const el=document.getElementById("selftests");
- if(!el) return;
- const selftests=REQS.filter(r=>r.selftest);
- if(!selftests.length){el.innerHTML="";return}
- el.innerHTML=`<div class="list" style="margin-top:12px"><div class="item"><b>防護自我測試</b>　<span class="small">不是待做的工作，是防護機制的驗證證據；要重跑才會有作用</span></div>`
-  +selftests.map(r=>reqRow(r,true,null)).join("")+'</div>';
  el.querySelectorAll("button[data-run-queue]").forEach(b=>b.addEventListener("click",()=>{
   startQueue(b.dataset.runQueue,b);
  }));
@@ -1449,6 +1549,14 @@ function bindApprovals(el){
  });
 }
 let GATE_SEL=null;
+let GATES=[];        // last gate payload, so a failed start can re-render
+let NEWPROJ="";      // what the owner typed into the new-project field
+let GATESIG=null;    // signature of the panel we last drew, to skip redraws
+// The result of the last gate start press. It carries a timestamp so a
+// stale message does not stay on screen forever: the owner must not read
+// an old "already has a request" as a new answer.
+let GATEMSG=null;
+const GATEMSG_TTL_MS=20000;
 // the gate lamp colour follows the same rule as the agent lamps
 function gateLamp(r){
  const s=(r.status||"");
@@ -1459,28 +1567,99 @@ function gateLamp(r){
 }
 function gates(g){
  const el=document.getElementById("gates");
- if(!g||!g.length){el.innerHTML='<div class="list"><div class="empty">沒有專案</div></div>';return}
+ GATES=g;
+ // A gate message that is older than the TTL is dropped, so the owner
+ // never reads an old answer as a new one.
+ if(GATEMSG && Date.now()-GATEMSG.at>GATEMSG_TTL_MS){GATEMSG=null;}
+ // The panel is rebuilt on every poll, so whatever the owner typed into
+ // the new-project field has to be carried over, or every 10 seconds it
+ // would be wiped and the owner could never press the button.
+ const oldInp=el.querySelector("#new-project-name");
+ if(oldInp && document.activeElement!==oldInp) NEWPROJ=oldInp.value;
+ if(!g||!g.length){el.innerHTML='<div class="list"><div class="empty">沒有專案</div></div>';GATESIG=null;return}
  if(GATE_SEL===null||!g.some(p=>p.project===GATE_SEL)) GATE_SEL=g[0].project;
  const cur=g.find(p=>p.project===GATE_SEL)||g[0];
  const opts=g.map(p=>`<option value="${esc(p.project)}"${p.project===GATE_SEL?" selected":""}>${esc(p.project)}</option>`).join("");
  // the same glanceable strip the agent panel uses: one cell per gate
  const cells=cur.rows.map(r=>{
   const k=gateLamp(r);
+  // The gate row is the start button. It is not a request the PM wrote
+  // earlier: pressing it builds the request from GATES.md right here.
+  // The button sits inside the summary so it is visible without having
+  // to open the cell first.
+  const btn=r.startable?`<button class="btn-ok btn-gate" data-start-gate="${esc(r.gate)}" data-gate-project="${esc(cur.project)}">啟動 ${esc(r.gate)}</button>`:
+   (r.running?`<span class="small">執行中…</span>`:
+    (r.queue?`<span class="small">已有佇列</span>`:
+     (r.status.indexOf("已批准")>=0?`<span class="small">已批准</span>`:
+      (r.blocked_by?`<span class="small">需先批准 ${esc(r.blocked_by)}</span>`:""))));
   return `<details class="mcell gcell"><summary>
    <span class="mlamp ${k}"></span>
    <span class="mrole">${esc(r.gate)}</span>
    <span class="mstate ${k}">${esc(r.status||"")}</span>
+   <span class="gstart">${btn}</span>
   </summary>
   <div class="gdetail">
    <div>${esc(r.name||"")}</div>
    ${r.by?`<div class="small">${esc(r.by)} ${esc(r.date||"")}</div>`:""}
    ${r.pending?`<details><summary>待確認事項</summary><pre>${fmt(r.pending)}</pre></details>`:""}
   </div></details>`}).join("");
+ // Rebuilding the panel with innerHTML every 10 seconds replaces the
+ // buttons, so a click that was aimed at "start G0" can land on whatever
+ // took its place. Rebuild only when the panel really changed.
+ const sig=opts+"|"+cells+"|"+(GATEMSG?(GATEMSG.text+"|"+GATEMSG.ok):"");
+ if(sig===GATESIG) return;
+ GATESIG=sig;
  el.innerHTML=`<div class="list" style="margin-bottom:12px">
- <div class="item"><select class="inp" id="gate-project">${opts}</select></div>
+ <div class="item"><select class="inp" id="gate-project">${opts}</select>
+  <input class="inp" id="new-project-name" placeholder="新專案名稱" style="max-width:220px" value="${esc(NEWPROJ||"")}">
+  <button class="btn" id="new-project-go">建立專案</button>
+ </div>
+ ${GATEMSG?`<div class="item">${GATEMSG.ok?"<b>已完成</b>":(GATEMSG.text.startsWith("ℹ️")?"<b>已經在跑</b>":(GATEMSG.text.startsWith("正在")?"<b>處理中</b>":"<b>失敗</b>"))}<div class="small" style="white-space:pre-wrap">${esc(GATEMSG.text)}</div></div>`:""}
  <div class="matrix">${cells}</div></div>`;
  const s=el.querySelector("#gate-project");
  if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g)});
+ const np=el.querySelector("#new-project-go");
+ if(np) np.addEventListener("click",()=>{
+  const inp=el.querySelector("#new-project-name");
+  createProject(inp?inp.value:"",np);
+ });
+ el.querySelectorAll("button[data-start-gate]").forEach(b=>b.addEventListener("click",(ev)=>{
+  ev.preventDefault();ev.stopPropagation();
+  startGate(b.dataset.startGate,b.dataset.gateProject,b);
+ }));
+}
+async function createProject(name,btn){
+ if(RUNBUSY){return}
+ const n=(name||"").trim();
+ if(!n){GATEMSG={text:"請先輸入專案名稱",ok:false,at:Date.now()};gates(GATES);return}
+ RUNBUSY=true;
+ btn.disabled=true; btn.textContent="建立中…";
+ GATEMSG={text:"正在建立專案 "+n+" …",ok:false,at:Date.now()};
+ try{
+  const r=await fetch("/api/project/create",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({name:n})});
+  const j=await r.json();
+  GATEMSG={text:(j.message||""),ok:!!j.ok,at:Date.now()};
+  if(j.ok){GATE_SEL=n;NEWPROJ="";}
+ }catch(e){ GATEMSG={text:"失敗："+e,ok:false,at:Date.now()}; }
+ RUNBUSY=false;
+ btn.disabled=false; btn.textContent="建立專案";
+ load();
+}
+async function startGate(gate,proj,btn){
+ if(RUNBUSY){return}
+ RUNBUSY=true;
+ btn.disabled=true; btn.textContent="啟動中…";
+ GATEMSG={text:"正在啟動 "+gate+" …",ok:false,at:Date.now()};
+ try{
+  const r=await fetch("/api/gate/start",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:proj,gate:gate})});
+  const j=await r.json();
+  GATEMSG={text:(j.message||""),ok:!!j.ok,at:Date.now()};
+ }catch(e){ GATEMSG={text:"失敗："+e,ok:false,at:Date.now()}; }
+ RUNBUSY=false;
+ btn.disabled=false; btn.textContent="啟動 "+gate;
+ if(GATEMSG.ok){setTimeout(load,1200);}else{gates(GATES);}
 }
 function host(h){
  const o=h.easyeda_owners.length?h.easyeda_owners.map(x=>`pid ${x.pid}`).join("、"):"沒有";
@@ -1620,6 +1799,23 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):  # quiet; no query strings in logs
         pass
 
+    def _access(self, method: str, path: str) -> None:
+        """Record who called which endpoint.
+
+        The owner must be able to tell a real press apart from a browser
+        that re-sends a POST on its own. Without this record the gate
+        start log cannot answer "did I press that?".
+        """
+        try:
+            src = self.client_address[0] if self.client_address else "?"
+            port = self.client_address[1] if self.client_address else 0
+            with open(ACCESS_LOG, "a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"at": time.time(), "src": src, "port": port,
+                                     "method": method, "path": path},
+                                    ensure_ascii=False) + "\n")
+        except Exception:
+            pass
+
     def _send(self, code: int, body: bytes, ctype: str):
         self.send_response(code)
         self.send_header("Content-Type", ctype)
@@ -1638,6 +1834,7 @@ class Handler(BaseHTTPRequestHandler):
         if not self._authorized():
             return self._deny()
         u = urllib.parse.urlsplit(self.path)
+        self._access("GET", u.path)
         if u.path == "/":
             return self._send(200, PAGE.encode(), "text/html; charset=utf-8")
         if u.path == "/style.css":
@@ -1662,6 +1859,7 @@ class Handler(BaseHTTPRequestHandler):
         if not self._authorized():
             return self._deny()
         u = urllib.parse.urlsplit(self.path)
+        self._access("POST", u.path)
         if u.path == "/api/approval":
             try:
                 n = int(self.headers.get("Content-Length") or 0)
@@ -1683,6 +1881,29 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
             code, msg = run_queue(str(body.get("request_id", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/project/create":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"❌ 讀不到內容：{e}"},
+                                                  ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            code, msg = create_project(str(body.get("name", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/gate/start":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = start_gate(str(body.get("project", "")), str(body.get("gate", "")))
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
                                               ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
