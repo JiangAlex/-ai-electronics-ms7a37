@@ -11,7 +11,7 @@
 
 | 關卡 | 內容 | 未批准時 | 狀態 | 批准人 | 批准日期 | AI 草稿 / 證據 | 待確認事項 |
 |---|---|---|---|---|---|---|---|
-| G0 | 產品需求與規格 | 不可開始正式電路設計 | 待批准 | | | | |
+| G0 | 產品需求與規格 | 不可開始正式電路設計 | 已批准 | PM（ms7a37-pm） | 2026-12-21 | `00_requirements/product_spec_v0.2_20261221.md`；`reviews/gate_review_G0_v0.2_20261221.md` |  |
 | G1 | 元件選型與電路架構 | 不可建立正式 Schematic | 待批准 | | | | |
 | G2 | Schematic、Datasheet、ERC | 不可進入 PCB Release | 待批准 | | | | |
 | G3 | PCB Layout、DRC、RF / Power 審查 | 不可輸出正式 Gerber | 待批准 | | | | |
