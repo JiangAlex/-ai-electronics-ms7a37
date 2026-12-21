@@ -59,3 +59,8 @@ projects/*/05_firmware/repo/
 *credential*.json
 *secret*.json
 *token*.json
+
+# The scratch symlinks that link the helper scripts in
+# projects/*/06_test/tests/ to the repo root. They are a convenience for
+# running a script from anywhere; they are not part of the repository.
+/pp.py cps.py crs.py cu.py bpp.py atr.py rlc.py sc.py crl.py fwr.py cre.py pgl.py check_pgfw.py _cal_fww.py build_fw.py sw.py check_all_roots_agree.py check_gateways_have_plugin.py check_hook_registered.py check_plugin_in_fresh_process.py check_plugin_not_env.py check_real_env_untouched.py check_remote_state.py check_remote_logs.py reconcile_log_counts.py prepare_push.py show_commit.py stage_worktree.py check_push_safety.py build_push_plan.py check_untracked.py patch_gitignore_logs.py attach_to_remote.py verify_fw_copy.py copy_fw_workspace.py build_fw_in_project.py check_fw_workspace.py check_fw_root_ambiguity.py fw_workspace_report.py refresh_roots.py cleanup_probe_project.py patch_gen_agents_fw_only.py check_patch_gen_agents_fw_only.py
