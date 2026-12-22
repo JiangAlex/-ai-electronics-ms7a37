@@ -12,6 +12,11 @@ projects/*/logs/*
 !projects/*/logs/.gitkeep
 !projects/*/logs/README.md
 !projects/*/logs/**/.gitkeep
+# The gate approval audit trail is deliberately committed by
+# tools/scripts/gate_approve.py - it is the record of who approved what.
+# Without this exception `git add` fails inside pm-approve and the script
+# crashes *after* the core writes have already landed (hit on G0 and G1).
+!projects/*/logs/gate_approvals.jsonl
 projects/*/logs/verify/qa/raw/
 projects/*/logs/verify/qa/raw_rd/
 projects/*/logs/verify/qa/_archive/
