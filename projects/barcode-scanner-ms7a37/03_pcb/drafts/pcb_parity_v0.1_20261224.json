@@ -1,7 +1,7 @@
 {
   "op": "parity",
   "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
-  "timestamp": "2026-12-24T21:1x (session bca739a5-d0cc-44d1-9f58-f062f46ac297)",
+  "timestamp": "2026-12-25T00:51:12+08:00",
   "raw_stdout": {
     "ok": true,
     "parity": "ok",
@@ -18,7 +18,13 @@
     }
   },
   "notes": [
-    "session bca739a5-d0cc-44d1-9f58-f062f46ac297 是 G2 留下的 origin=user session，標題為 /home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft（session.list 實查唯一一個 session，且載入本專案）。",
-    "匯入前先修 Board 關聯：原本 Board1 的 schematic 為 null、importChanges 回 false；以 dmt_Board.createBoard('2cd8cbdaae45bc86','780a73dc2883f659') 建立 Board2 並關聯原理圖與 PCB 後，importChanges(undefined,true) 回 true，PCB 由 0 顆／0 網路變成 45 顆／37 網路。"
+    "合格條件全部達成：parts 45／45、nets 37／37、nets_ok 37；refs_only_in_netlist／refs_only_in_pcb／net_problems／pcb_nets_not_in_netlist 四類差異皆為空陣列（parity: ok）。",
+    "接線基準＝G2 已批准的權威網表 02_schematic/drafts/design_netlist_g2_v0.4_20261224.json（D-029）；本棒未改動原理圖與網表。",
+    "session.list 實查（2026-12-25 00:49）：唯一 session 為 bca739a5-d0cc-44d1-9f58-f062f46ac297（status alive、origin user、headless false、title 指向 /home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft），即載入本專案的 session；未使用 session.abort。",
+    "PCB 文件 uuid＝780a73dc2883f659；dmt_Board.getAllBoardsInfo() 實查：PCB1 的 parentBoardName＝Board2，Board2（uuid 3bb1c8abdc20c48a）已關聯原理圖 Schematic2（uuid 2cd8cbdaae45bc86，8 頁 Z1～Z7＋P1），故 G2 留下的 Board2 關聯修正仍然有效。",
+    "匯入驗證（MCP invoke，2026-12-25 00:50）：pcb_Document.importChanges(undefined, true) 回 result=true、err=null；before＝{parts:45, nets:37}、after＝{parts:45, nets:37}，顯示 PCB 已含 G2 網表之 45 顆元件／37 條網路，匯入無新增或衝突。",
+    "pcb_setup.py status 原文（2026-12-25 00:49）：{\"ok\": true, \"op\": \"status\", \"parts\": 45, \"nets\": 37, \"copper\": [\"Top Layer\", \"Bottom Layer\", \"Inner1\", \"Inner2\"], \"tracks\": 375, \"vias\": 26, \"outline\": 1, \"rules\": \"JLCPCB Capability(Two Layers Board)\", \"dfm\": {\"available\": false, \"reason\": \"NOT_PRIVATE\", \"buildType\": \"unknown\"}}；import 後再查 status 為 tracks 544／vias 48。",
+    "待下一棒（本棒不做）：目前 rule set 仍為 JLCPCB Capability(Two Layers Board)，D-021 要求 4 層並套用 JLCPCB Capability(Multiple Layers Board)；層數已為 4（Top／Bottom／Inner1／Inner2），但製程規則名稱尚未切換，屬第 2 棒（層堆疊）範圍。",
+    "本棒不擺件、不佈線、不寫報告；未輸出任何正式 Gerber／BOM／CPL；未修改 DECISIONS.md 與 GATES.md；未執行 gate_approve.py。"
   ]
 }
