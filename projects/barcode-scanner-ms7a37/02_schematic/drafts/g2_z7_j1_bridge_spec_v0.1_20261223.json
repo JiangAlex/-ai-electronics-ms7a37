@@ -1,0 +1,37 @@
+{
+  "page": "01f318a5db098846",
+  "parts": [
+    {"ref": "J6", "code": "C7497835", "x": 600, "y": 3100, "rot": 0}
+  ],
+  "nets": {
+    "J6-1": "SYS_3V3",
+    "J6-2": "GND",
+    "J6-3": "PANEL_SCLK",
+    "J6-4": "PANEL_MOSI",
+    "J6-5": "PANEL_CS",
+    "J6-6": "PANEL_DC",
+    "J6-7": "PANEL_RST",
+    "J6-8": "BL_PWM",
+    "J6-9": "I2C_SDA",
+    "J6-10": "I2C_SCL",
+    "J6-11": "TOUCH_INT",
+    "J6-12": "TOUCH_RST",
+    "J6-13": "GND",
+    "J6-14": "GND"
+  },
+  "nc": ["J6-15", "J6-16", "J6-17", "J6-18", "J6-19", "J6-20"],
+  "power": ["SYS_3V3"],
+  "ground": ["GND"],
+  "external": [
+    "PANEL_SCLK",
+    "PANEL_MOSI",
+    "PANEL_CS",
+    "PANEL_DC",
+    "PANEL_RST",
+    "BL_PWM",
+    "I2C_SDA",
+    "I2C_SCL",
+    "TOUCH_INT",
+    "TOUCH_RST"
+  ]
+}

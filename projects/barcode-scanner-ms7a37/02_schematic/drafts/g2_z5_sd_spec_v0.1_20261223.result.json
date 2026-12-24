@@ -1,0 +1,73 @@
+{
+ "ok": true,
+ "netlist": {
+  "J3-1": "",
+  "J3-2": "SD_D3",
+  "J3-3": "SD_CMD",
+  "J3-4": "SYS_3V3",
+  "J3-5": "SD_CLK",
+  "J3-6": "GND",
+  "J3-7": "SD_D0",
+  "J3-8": "",
+  "J3-9": "SD_DET",
+  "J3-10": "GND",
+  "R11-1": "SYS_3V3",
+  "R11-2": "SD_D3",
+  "R12-1": "SYS_3V3",
+  "R12-2": "SD_DET"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "J3",
+  "R11",
+  "R12"
+ ],
+ "nets": 7,
+ "wires": 16,
+ "power_symbols": 2,
+ "ground_symbols": 2,
+ "labels": 5,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  570,
+  2920,
+  960,
+  3280
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z5_sd_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "J3",
+   "code": "C2680620",
+   "name": "693071010811",
+   "value": ""
+  },
+  {
+   "ref": "R11",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R12",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 第 19 棒於整個草稿專案實測之同一份結果（重畫 Z1／Z2／Z6 之後），非本頁單獨量測。",
+   "ercTotal": 41,
+   "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+   "erc_error_count": 0,
+   "erc_warn_count": 41,
+   "shorted": 0,
+   "bySheet_for_this_page": 0
+ },
+ "ercPass": true
+}

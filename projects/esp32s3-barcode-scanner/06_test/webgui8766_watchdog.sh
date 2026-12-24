@@ -2,6 +2,7 @@
 # Keep the ms7a37 status web GUI (port 8766) alive.
 #
 # Installed as a user crontab entry. Runs every minute:
+#   * advances the authorised queue chains (2026-12-23, owner);
 #   * starts the GUI if the port is not listening;
 #   * leaves a running instance alone (no restart loop).
 #
@@ -13,10 +14,24 @@
 
 ROOT=/home/alex_chiang/ai-electronics-ms7a37
 LOG="$ROOT/logs/webgui8766.log"
+CHAIN_LOG="$ROOT/logs/chain_advance.log"
 PORT=8766
 GUI="$ROOT/web_gui_ms7a37.py"
 
 mkdir -p "$ROOT/logs"
+
+# 2026-12-23 (owner): "派這個補檔棒，等補檔棒通過、1b 也通過後，就接棒 2".
+# The owner authorised a chain: the next request of an authorised chain
+# starts by itself once the previous one is really done. The web page
+# does this on every refresh, but the owner does not have to keep the
+# page open - the watchdog does it every minute, whether the GUI is up
+# or not.
+#
+# The chain script starts nothing without an authorisation record in the
+# project's logs/chains/*.json, and it only advances a chain whose
+# previous step really passed (runner state "done" + QA verdict "pass").
+/usr/bin/python3 "$ROOT/projects/esp32s3-barcode-scanner/06_test/chain_advance.py" \
+    >> "$CHAIN_LOG" 2>&1
 
 # already listening on the port? then nothing to do.
 if curl -s -o /dev/null -m 3 "http://127.0.0.1:$PORT/" ; then
@@ -30,6 +45,13 @@ fi
 
 echo "$(date '+%Y-%m-%d %H:%M:%S') port $PORT not answering - starting" >> "$LOG"
 cd "$ROOT" || exit 1
+
+# 2026-12-23: cron has no XDG_RUNTIME_DIR / DBUS_SESSION_BUS_ADDRESS, so the
+# GUI could not reach the systemd user bus and "systemd-run --user" failed
+# for every queue start. Export them so the GUI can spawn queue units.
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
+
 nohup /usr/bin/python3 "$GUI" --port "$PORT" --tailscale >> "$LOG" 2>&1 &
 echo "$(date '+%Y-%m-%d %H:%M:%S') started pid $!" >> "$LOG"
 exit 0

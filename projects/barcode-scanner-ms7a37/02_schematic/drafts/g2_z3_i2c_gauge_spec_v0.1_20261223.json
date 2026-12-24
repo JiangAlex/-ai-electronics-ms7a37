@@ -1,0 +1,23 @@
+{
+  "page": "89f74db323637c89",
+  "netlist": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.1_20261223.json",
+  "parts": [
+  {"ref": "U4",  "code": "C2682616", "x": 600,  "y": 3100, "rot": 0},
+  {"ref": "C17", "code": "C1591",    "x": 400,  "y": 3160, "rot": 90},
+  {"ref": "R5",  "code": "C98220",   "x": 1000, "y": 3100, "rot": 90},
+  {"ref": "R6",  "code": "C114662",  "x": 1000, "y": 3200, "rot": 90},
+  {"ref": "R7",  "code": "C114662",  "x": 1150, "y": 3200, "rot": 90}
+  ],
+  "nets": {
+  "U4-1": "GND", "U4-4": "GND", "U4-6": "GND", "U4-9": "GND", "C17-2": "GND",
+  "U4-3": "VBAT_RAW", "C17-1": "VBAT_RAW",
+  "R5-1": "SYS_3V3", "R6-1": "SYS_3V3", "R7-1": "SYS_3V3",
+  "U4-5": "ALRT", "R5-2": "ALRT",
+  "U4-7": "I2C_SCL", "R7-2": "I2C_SCL",
+  "U4-8": "I2C_SDA", "R6-2": "I2C_SDA"
+  },
+  "nc": ["U4-2"],
+  "power": ["SYS_3V3"],
+  "ground": ["GND"],
+  "external": ["ALRT", "I2C_SCL", "I2C_SDA", "VBAT_RAW"]
+  }

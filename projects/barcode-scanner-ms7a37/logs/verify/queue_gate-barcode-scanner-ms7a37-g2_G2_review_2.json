@@ -1,0 +1,60 @@
+{
+  "result": "fail",
+  "gate": "G2",
+  "project": "barcode-scanner-ms7a37",
+  "queue": "gate-barcode-scanner-ms7a37-g2",
+  "baton": "G2-review-3",
+  "reviewed_at": "2026-12-24",
+  "reviewed_by": "ms7a37-pm",
+  "deliverables_reviewed": [
+    "02_schematic/drafts/schematic_v0.1_20261223.md",
+    "02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md"
+  ],
+  "supporting_evidence": [
+    "02_schematic/drafts/design_netlist_g2_v0.1_20261223.json",
+    "02_schematic/drafts/design_netlist_g2_v0.2_20261223.json",
+    "logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g2_G2_qa3_1798089408.json",
+    "reviews/gate_review_G2_v0.2_20261224.md",
+    "logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md",
+    "DECISIONS.md"
+  ],
+  "qa_result": "pass（qa3_1798089408，5 項 checks 全數 pass、27 條 unverified）",
+  "owner_rulings_applied": {
+    "source": "老闆 2026-12-24 答覆（經 relay_queue，8766 網頁），Q2-1～Q2-10 全數答覆、無跳過",
+    "written_to": "DECISIONS.md D-029～D-038（來源欄「老闆 2026-12-24 答覆（經 relay_queue）／已確認」）",
+    "mapping": [
+      "Q2-1 (a) → D-029 權威網表採 v0.2（pins 166／nc 34）",
+      "Q2-2 (b) → D-030 VINA 側 0.1 µF 不補",
+      "Q2-3 (a) → D-031 Cout 補 22 µF 0805（3×22 µF）",
+      "Q2-4 (a) → D-032 PS/SYNC 維持接 GND（power-save）",
+      "Q2-5 (b) → D-033 不補入 J5-3／J5-4 為 nc",
+      "Q2-6 (b) → D-034 J6 依 20 腳（2×10P 2.54 mm）暫定先行",
+      "Q2-7 (a) → D-035 USB D+/D− 加 ESD 保護陣列",
+      "Q2-8 (a) → D-036 CHG_STAT → U1-8（IO15）",
+      "Q2-9 (b) → D-037 CST328 位址確認前視為可能與 0x6C 衝突，預留重裁 D-014",
+      "Q2-10 (a) → D-038 充電 Rs 維持 2.2 kΩ（454.5 mA）"
+    ]
+  },
+  "reasons": [
+    "裁示已落檔：老闆 2026-12-24 之 10 題（Q2-1～Q2-10）全數答覆，PM 已逐題還原含義並寫入 DECISIONS.md 新增 D-029～D-038（來源欄註「老闆 2026-12-24 答覆（經 relay_queue）／已確認」）；同一裁示已有列者未重複立列，D-001～D-028 未被改動。PM 疑慮（VINA 旁路電容缺料之雜音風險、454.5 mA 接近 500 mA 上限、網表與 J5 實體不完全對應、Waveshare 整板文件未取得）均另開待辦交回 RD 或標為裁示已接受，未寫進裁示本身。",
+    "本次驗收結論為 fail（退回 RD 補件），原因：交付物尚未反映四題裁示（D-029／D-031／D-035／D-036），導致權威網表、網表 pins／nc 筆數、BOM、原理圖與 INTERFACES.md 皆與裁示不一致；此非老闆未答，而是負責角色尚未執行補件。",
+    "P-1（Q2-1／D-029 未反映）：交付物 §4.1 第 169 行仍以 `02_schematic/drafts/design_netlist_g2_v0.1_20261223.json`（pins 174／nc 34）為「權威網表檔」，第 173 行仍載 v0.2「仍為 PROPOSED、未經 PM 採用」；§10.4 第 579 行 INTERFACES 需更新列亦仍指 v0.1。實際檔 `design_netlist_g2_v0.2_20261223.json` 第 8 行 meta.status 仍為 `PROPOSED — 未經 PM 採用`。",
+    "P-2（Q2-3／D-031 未反映）：交付物 §7.2 第 423 行仍載「U3 輸出：C12、C13，22 µF ×2，0805，TI 建議 3×22 µF，⚠ 少 1 顆 → §10」；§10.2 U-3 第 549 行仍列為未決。網表與 BOM 無第 3 顆 22 µF 0805。",
+    "P-3（Q2-7／D-035 未反映）：交付物 §10.2 U-15 第 561 行仍載「USB D+/D− 無 ESD 保護元件」；網表與 BOM 未含 ESD 保護陣列。",
+    "P-4（Q2-8／D-036 未反映）：交付物 §5.1 第 206 行仍載「8 IO15｜nc｜一般 GPIO｜一致（保留未用）」；§10.2 U-17 第 563 行仍載「CHG_STAT 未接 ESP32-S3 任何腳（讀回僅 U2-1 與 R15-2）」。",
+    "P-5／P-6（交付物未載裁示結果）：交付物 §10.2 之 U-1／U-2／U-3／U-5／U-7／U-11／U-15／U-17／U-20／U-23 之「需老闆裁示」欄仍全標「是」，未改為「已裁示（2026-12-24，見 D-029～D-038）」；§11 一致性表僅列至 D-028（第 591–619 行），未補列 D-029～D-038；§4.1 之權威網表敘述與 §10.4 之 INTERFACES 需更新列仍指 v0.1。",
+    "P-7（補料後須重跑 ERC）：P-2（+1 顆 22 µF）、P-3（+ESD 陣列）、P-4（IO15 由 nc 改接 CHG_STAT）三項皆改動元件數與 pin-net 筆數，nc 筆數亦變；必須重跑 ERC 並更新 8 份 result.json 與 `g2_readback_all_pins_v0.2_20261223.md`，確認 error 0／shorted 0、三項網表自檢（一腳多網路／單點網路／NC∩已接腳）仍為 0、bySheet 合計仍等於專案級總數。",
+    "技術內容本身仍通過：第 1 次驗收（G2-review-1）已確認交付物層級齊備、網表三項自檢皆為 0、ERC 有實際執行證據（project-level 144／OBJECTOUTSIDESHEET／error 0／shorted 0，未誇大為頁級量測）、無任何推翻已確認裁示之內容（D-028 單電感以讀回實證佐證）；本棒複核未推翻該結論。",
+    "關鍵數值 PM 獨立重算可重現：`174-166`＝8（網表版本差額，與 §4.1 第 173 行一致）；`3.3/2.2`＝1.5 mA（I²C 上拉單支電流，對應 §7.1 第 412 行）；`1000/2.2`＝454.5454545 mA（充電 Rs，對應 §7.1 第 413 行並與 D-038 之 454.5 mA 一致）。",
+    "審核包已升版為 `reviews/gate_review_G2_v0.2_20261224.md`（不覆蓋 v0.1），六節齊備：§1 批准範圍、§2 相對路徑檔案表、§3 24 項檢查清單（第 23／24 項標「不通過」並載證據）、§4 裁示對照表＋補件項 P-1～P-7、§5 已知風險、§6 批准方式。",
+    "GATES.md 已更新但未動狀態欄：G2 列欄 6 現列 8 條專案內相對路徑（新增 v0.2 網表、本次審核包與 review_2.json），欄 7 載明老闆已答覆 10 題（D-029～D-038）並列出尚待 RD 補件之 P-1～P-7（非空，故 gate_approve.py show 仍會擋下批准——這是正確行為）；欄 3 仍為「待批准」、欄 4／5 仍空白，未執行 gate_approve.py。",
+    "未執行 DRC／PCB 佈線／天線 keep-out／機構／續航／跌落／IP／模擬／實測；交付物 §10.3 與 §12 已如實聲明，未出現「已通過 DRC／正式版／已定案」宣稱；未建立 .epcb2／Gerber／BOM／CPL／STL，未登入 JLCPCB、未付款、未下單。"
+  ],
+  "questions": [],
+  "notes": [
+    "老闆 10 題全數答覆，無跳過題目，故本棒無待答 questions；PM 建議不得充作老闆答案，本次亦未代填任何裁示結果。",
+    "本棒僅驗收：未執行 gate_approve.py，未修改 GATES.md 之狀態／批准人／批准日期欄，未寫入 08_release/。",
+    "補件完成並經 QA 複驗通過後，PM 即可執行 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py pm-approve barcode-scanner-ms7a37 G2（由佇列 approve 棒處理）。",
+    "GATES.md 欄 6 之證據路徑皆為專案內相對路徑，未使用絕對路徑或 ../。"
+  ]
+}

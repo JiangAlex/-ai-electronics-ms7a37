@@ -1,0 +1,117 @@
+{
+ "ok": true,
+ "netlist": {
+  "J4-13": "GND",
+  "J4-14": "GND",
+  "J4-15": "GND",
+  "J4-16": "GND",
+  "J4-B8": "",
+  "J4-B7": "USB_DM",
+  "J4-B6": "USB_DP",
+  "J4-B5": "USB_CC2",
+  "J4-B4A9": "USB_VBUS",
+  "J4-B1A12": "GND",
+  "J4-A8": "",
+  "J4-A7": "USB_DM",
+  "J4-A6": "USB_DP",
+  "J4-A5": "USB_CC1",
+  "J4-A4B9": "USB_VBUS",
+  "J4-A1B12": "GND",
+  "U2-1": "CHG_STAT",
+  "U2-2": "GND",
+  "U2-3": "VBAT",
+  "U2-4": "USB_VBUS",
+  "U2-5": "$7N38",
+  "R13-1": "USB_CC1",
+  "R13-2": "GND",
+  "R14-1": "USB_CC2",
+  "R14-2": "GND",
+  "R15-1": "SYS_3V3",
+  "R15-2": "CHG_STAT",
+  "R16-1": "$7N38",
+  "R16-2": "GND",
+  "C22-1": "USB_VBUS",
+  "C22-2": "GND"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C22",
+  "J4",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "U2"
+ ],
+ "nets": 10,
+ "wires": 37,
+ "power_symbols": 3,
+ "ground_symbols": 11,
+ "labels": 6,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  390,
+  2620,
+  1160,
+  3580
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z6_usbc_charge_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "J4",
+   "code": "C7469031",
+   "name": "USB616FC-C2014208",
+   "value": ""
+  },
+  {
+   "ref": "U2",
+   "code": "C14879",
+   "name": "MCP73831T-2ATI/OT",
+   "value": ""
+  },
+  {
+   "ref": "R13",
+   "code": "C105580",
+   "name": "RC0603FR-075K1L",
+   "value": "Resistance:5.1kΩ"
+  },
+  {
+   "ref": "R14",
+   "code": "C105580",
+   "name": "RC0603FR-075K1L",
+   "value": "Resistance:5.1kΩ"
+  },
+  {
+   "ref": "R15",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R16",
+   "code": "C114662",
+   "name": "RC0603FR-072K2L",
+   "value": "Resistance:2.2kΩ"
+  },
+  {
+   "ref": "C22",
+   "code": "C162418",
+   "name": "GRM21BR61E475MA12L",
+   "value": "Capacitance:4.7uF"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 以 MCP easyeda_pro_call (path=invoke) 於整個草稿專案實測之同一份結果，非本頁單獨量測。原始欄位見 g2_z7_j1_bridge_spec_v0.1_20261223.result.json 之 redispatch_verification_20261224.independent_readback 區塊（ercTotal/ercRules/erc_error_count/shorted）與 g2_p1_power_tree_spec_v0.1_20261223.result.json 之 ercPass/ercTotal/erc_rules/erc_error_count/shorted 欄位。",
+  "ercTotal": 144,
+  "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+  "erc_error_count": 0,
+  "shorted": 0,
+  "bySheet_for_this_page": 0
+ },
+ "ercPass": true
+}

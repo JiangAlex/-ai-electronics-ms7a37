@@ -84,6 +84,7 @@ import time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
+import eda_awake  # noqa: E402  2026-12-24: keep the screen unlocked for the whole EasyEDA baton
 
 ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
 STATE_DIR = ROOT / "logs" / "queue"
@@ -412,6 +413,59 @@ class Locks:
 
 
 # ---------------------------------------------------------------- one baton
+# 2026-12-24 (G2 收尾失敗): MiniMax sometimes ends a turn by printing a tool call as plain text
+# (']<]minimax[>[<invoke name="tool_call">...'). Nothing is executed and Hermes takes the text as
+# the final answer, so the baton ends without writing its files. In G2 every baton with this text
+# failed and every baton without it succeeded. Such a baton is run once more (not a QA return).
+MALFORMED_MARKERS = [m for m in os.environ.get("ORGARCH_QUEUE_MALFORMED", "]<]minimax[>[<invoke").split("||") if m]
+MALFORMED_RETRY_NOTE = ("\n\n【重跑說明（佇列自動加上）】上一次執行時，你把工具呼叫寫成了回覆文字"
+                        "（例如 `<invoke name=\"tool_call\">`），工具沒有真的執行，所以這一棒沒有產出。"
+                        "這一次請直接呼叫工具，不要把工具呼叫寫進回覆文字；先把要交的檔案寫出來。")
+
+
+def malformed_output(log: Path) -> bool:
+    """True when the baton's final answer or log contains a tool call printed as text."""
+    for p in (log.with_suffix(".output.txt"), log):
+        try:
+            text = p.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        if any(m in text for m in MALFORMED_MARKERS):
+            return True
+    return False
+
+
+def lacking_outputs(b: dict, start: float) -> list[str]:
+    """`produces` files that do not exist or were not written during this baton."""
+    allow_existing = bool(b.get("produces_allow_existing"))
+    return [p for p in b.get("produces", [])
+            if not (p_abs(p).exists() and (allow_existing or p_abs(p).stat().st_mtime >= start - 1))]
+
+
+def _archive_try(log: Path, n: int) -> str:
+    """Keep the logs of an attempt that is about to be re-run."""
+    for suf in (".log", ".output.txt", ".prompt.txt"):
+        src = log.with_suffix(suf)
+        if src.exists():
+            src.rename(log.with_name(f"{log.stem}.try{n}{suf}"))
+    return str(log.with_name(f"{log.stem}.try{n}.log"))
+
+
+def awake_hold(b: dict, args) -> str | None:
+    """Hold the screen unlocked for the whole EasyEDA baton; error text when it is already locked."""
+    if not b.get("easyeda") or getattr(args, "dry_run", False):
+        return None
+    return eda_awake.hold(int(b.get("timeout", 1800)) + 300)
+
+
+def awake_release(b: dict, args) -> None:
+    if b.get("easyeda") and not getattr(args, "dry_run", False):
+        try:
+            eda_awake.release()
+        except Exception:
+            pass
+
+
 def build_prompt(q: dict, idx: int, prev: dict | None) -> str:
     b = q["batons"][idx]
     body = b.get("prompt") or p_abs(b["prompt_file"]).read_text(encoding="utf-8")
@@ -449,6 +503,13 @@ def run_baton(q: dict, st: State, idx: int, args, locks: Locks) -> bool:
     try:
         log = STATE_DIR / q["name"] / f"{idx + 1:02d}_{b['id']}.log"
         log.parent.mkdir(parents=True, exist_ok=True)
+        locked_err = awake_hold(b, args)
+        if locked_err:
+            # do not start an EasyEDA baton that can only wait for its timeout
+            sb.update(status="failed", ended=now(), rc=None, note=locked_err)
+            st.save()
+            notify(target, f"【佇列 {q['name']}】{b['id']} 沒有開始：{locked_err} 解鎖後重跑佇列。", args.dry_run)
+            return False
         prompt = build_prompt(q, idx, prev)
         api = api_config(b["profile"]) if not args.dry_run else None
         backend = "api" if api else "cli"
@@ -458,12 +519,35 @@ def run_baton(q: dict, st: State, idx: int, args, locks: Locks) -> bool:
         st.save()
         notify(target, f"【佇列 {q['name']}】第 {idx + 1}/{len(q['batons'])} 棒開始：{b['id']}（{b['profile']}）",
                args.dry_run)
-        (log.with_suffix(".prompt.txt")).write_text(prompt, encoding="utf-8")
-        ctx = {"q": q, "b": b, "sb": sb, "st": st, "log": log, "start": start, "target": target, "args": args,
-               "msg_id_at_start": _max_message_id(b["profile"]) if api else 0}
-        rc, notes = exec_api(ctx, api, prompt) if api else exec_cli(ctx, prompt)
-        if api and rc == 0:
-            notes += wait_delegations(ctx, sb.get("run_id"))
+        run_b, run_prompt, retried = b, prompt, ""
+        while True:
+            (log.with_suffix(".prompt.txt")).write_text(run_prompt, encoding="utf-8")
+            ctx = {"q": q, "b": run_b, "sb": sb, "st": st, "log": log, "start": now(), "target": target,
+                   "args": args, "msg_id_at_start": _max_message_id(b["profile"]) if api else 0}
+            rc, notes = exec_api(ctx, api, run_prompt) if api else exec_cli(ctx, run_prompt)
+            if api and rc == 0:
+                notes += wait_delegations(ctx, sb.get("run_id"))
+            if ctx.get("owner_needed"):
+                break
+            if (not retried and rc != 124 and malformed_output(log) and lacking_outputs(b, start)):
+                retried = _archive_try(log, 1)
+                sb["malformed_retry"] = retried
+                st.save()
+                notify(target, f"【佇列 {q['name']}】{b['id']}：模型把工具呼叫寫成文字（沒有執行），自動重跑一次"
+                       f"（不算 QA 退回；第 1 次 log：{retried}）", args.dry_run)
+                again = awake_hold(b, args)
+                if again:
+                    sb.update(status="failed", ended=now(), rc=rc, note=again)
+                    st.save()
+                    notify(target, f"【佇列 {q['name']}】{b['id']} 沒有重跑：{again}", args.dry_run)
+                    return False
+                run_b, run_prompt = {**b, "_retry": 1}, prompt + MALFORMED_RETRY_NOTE
+                continue
+            break
+        if retried:
+            notes.insert(0, f"第 1 次模型把工具呼叫寫成文字，已自動重跑一次（第 1 次 log：{retried}）")
+            if malformed_output(log) and lacking_outputs(b, start):
+                notes.insert(1, "重跑後模型仍把工具呼叫寫成文字（沒有執行）")
         if ctx.get("owner_needed"):
             need = ctx["owner_needed"]
             cmds = need.get("commands") or [need.get("command", "")]
@@ -507,6 +591,7 @@ def run_baton(q: dict, st: State, idx: int, args, locks: Locks) -> bool:
                    args.dry_run)
         return ok
     finally:
+        awake_release(b, args)
         locks.release()
 
 
@@ -795,6 +880,77 @@ def gate_status(q, gate, args) -> str:
     return m.group(1) if m else "?"
 
 
+def _json_get(d, dotted: str):
+    cur = d
+    for key in dotted.split("."):
+        if isinstance(cur, dict) and key in cur:
+            cur = cur[key]
+        else:
+            raise KeyError(dotted)
+    return cur
+
+
+def step_check_problems(step: dict, started: float) -> list[str]:
+    """Content checks of one work step's files (2026-12-24, G3 split).
+
+    Each check: {"file": rel, "fresh": bool, "absent": [text], "json_eq": {path: value},
+    "json_num": [path], "json_empty": [path], "json_nonempty": [path]}.
+    fresh = the file was written after the baton STARTED (strict, no 1 s slack).
+    """
+    probs: list[str] = []
+    for c in step.get("checks", []):
+        f = p_abs(c["file"])
+        name = f.name
+        if not f.exists():
+            probs.append(f"{name} 不存在")
+            continue
+        if c.get("fresh", True) and f.stat().st_mtime <= started:
+            probs.append(f"{name} 的修改時間不晚於本棒開始時間（沒有重寫）")
+        text = f.read_text(encoding="utf-8", errors="replace")
+        for t in c.get("absent", []):
+            if t in text:
+                probs.append(f"{name} 仍含「{t}」")
+        if any(k in c for k in ("json_eq", "json_num", "json_empty", "json_nonempty")):
+            try:
+                d = json.loads(text)
+            except ValueError as e:
+                probs.append(f"{name} 不是合法 JSON：{e}")
+                continue
+            for path, want in (c.get("json_eq") or {}).items():
+                try:
+                    got = _json_get(d, path)
+                except KeyError:
+                    probs.append(f"{name} 缺 {path}")
+                    continue
+                if got != want:
+                    probs.append(f"{name} 的 {path}＝{got!r}，應為 {want!r}")
+            for path in c.get("json_num", []):
+                try:
+                    v = _json_get(d, path)
+                except KeyError:
+                    probs.append(f"{name} 缺實測數值 {path}")
+                    continue
+                if isinstance(v, bool) or not isinstance(v, (int, float)):
+                    probs.append(f"{name} 的 {path} 不是數值（{v!r}）")
+            for path in c.get("json_empty", []):
+                try:
+                    v = _json_get(d, path)
+                except KeyError:
+                    probs.append(f"{name} 缺 {path}")
+                    continue
+                if v:
+                    probs.append(f"{name} 的 {path} 不是空的（{len(v)} 筆）")
+            for path in c.get("json_nonempty", []):
+                try:
+                    v = _json_get(d, path)
+                except KeyError:
+                    probs.append(f"{name} 缺 {path}")
+                    continue
+                if not v:
+                    probs.append(f"{name} 的 {path} 是空的")
+    return probs
+
+
 def _stage_baton(q, st, gate, phase, profile, prompt, produces, extra=None) -> int:
     n = sum(1 for b in st.data["batons"] if b["id"].startswith(f"{gate}-{phase}")) + 1
     bid = f"{gate}-{phase}-{n}"
@@ -829,7 +985,8 @@ QA_RULES = """你是 QA（品質檢驗）。只做客觀檢驗，不修改被檢
  "checks": [{"item": "檢驗項目", "result": "pass" | "fail" | "n/a", "evidence": "看了哪個檔案、哪一行或哪個數值"}],
  "reasons": ["fail 時：負責角色要改的具體事項，一條一件事"],
  "unverified": ["產出中標示未驗證的項目"]}
-- **證據規定（2026-12-17 老闆指示）**：判 pass 的每一項，evidence 一定要寫你這次用 read_file（或工具）實際讀過的檔案**絕對路徑與行號**（檢查的是目錄是否存在時，寫目錄的絕對路徑即可），例如「/home/alex_chiang/ai-electronics-ms7a37/projects/p/logs/verify/x.md 第 2 行」或「…/result.json:15」。沒有讀過的來源（例如憑記憶寫「依 Datasheet」）不能判 pass：改判 n/a 並寫進 unverified；任務明確要求這項必須有來源時判 fail。佇列會檢查這條規定，不符合的報告會被退回重寫。
+- **證據規定（2026-12-17 老闆指示）**：判 pass 的每一項，evidence 一定要寫你這次用 read_file（或工具）實際讀過的檔案**絕對路徑與行號**（檢查的是目錄是否存在時，寫目錄的絕對路徑即可），例如「/home/alex_chiang/ai-electronics-ms7a37/projects/p/logs/verify/x.md 第 2 行」或「…/result.json:15」。沒有讀過的來源（例如憑記憶寫「依 Datasheet」）不能判 pass：改判 n/a 並寫進 unverified；任務明確要求這項必須有來源時判 fail。佇列會檢查這條規定，不符合的報告會被退回重寫。**一項 evidence 引用多個檔案時，每一個檔案都要寫完整絕對路徑（以 /home/alex_chiang/ 開頭）；只寫檔名（例如「design_netlist_g2_v0.1.json 第22行」）會被判不合格。交報告前逐項自查：每個 pass 的 evidence 至少有一個 /home/alex_chiang/… 路徑，並且有行號（例如「…/a.json 第22-25行」或「…/b.md:44」）。**（2026-12-23：g2-z1-1a 因 4b 項只寫檔名，被退回兩次後佇列停止。）
+- **不要用 shell 的 for／while 迴圈或複合指令（例如 `for f in ...; do grep ...; done`）檢查檔案**：這類指令會被安全檢查判為需要人工批准，佇列會停下來等人（2026-12-23 g2-z1-1a 的 QA 因此等了批准）。改成逐檔各用一次 read_file 或單一 `grep -n 關鍵字 /絕對路徑/檔案`（一次一個檔案、不串接）。
 - fail 只用在有具體、可修正的問題；reasons 要寫負責角色看得懂、能照著改的要求。
 - 不得修改任何被檢驗的檔案，也不要用 terminal 寫檔；只寫上面這一個 JSON。"""
 
@@ -1017,9 +1174,37 @@ def run_stages(q, st, args, locks) -> str:
                         + "\n".join(f"- {r}" for r in last.get("reasons", [])))
             prompt = (f"關卡 {gate}：請先讀 PM 的本關計畫 {_plan_path(q, gate)}，依計畫產出。" + redo
                       + "\n\n" + (s.get("work_prompt") or ""))
-            if not ok(_stage_baton(q, st, gate, "work", owner, prompt, [p_abs(p) for p in s.get("produces", [])],
-                                   {"easyeda": s.get("easyeda"), "timeout": s.get("timeout", 1800),
-                                    "fake": (fake.get("work") or ["ok"])[min(pos["attempt"], len(fake.get("work") or ["ok"]) - 1)]})):
+            fake_work = (fake.get("work") or ["ok"])[min(pos["attempt"], len(fake.get("work") or ["ok"]) - 1)]
+            steps = s.get("work_steps") or []
+            if steps:
+                # 2026-12-24 (G3): one 30-minute baton spent its whole budget on placement and never
+                # wrote the report. The work is cut into steps; each step is its own baton, must write
+                # its own files before the next one starts, and is checked on content (not only mtime).
+                # A QA/PM return restarts at step 1.
+                k = int(pos.get("step", 0))
+                while k < len(steps):
+                    sp = steps[k]
+                    prompt = (f"關卡 {gate} 第 {k + 1}/{len(steps)} 棒（{sp.get('label', '')}）："
+                              f"請先讀 PM 的本關計畫 {_plan_path(q, gate)}。" + redo + "\n\n" + (sp.get("prompt") or ""))
+                    idx = _stage_baton(q, st, gate, "work", owner, prompt, [p_abs(p) for p in sp.get("produces", [])],
+                                       {"easyeda": sp.get("easyeda", s.get("easyeda")),
+                                        "timeout": sp.get("timeout", s.get("timeout", 1800)), "fake": fake_work})
+                    if not ok(idx):
+                        return "failed"
+                    probs = [] if args.dry_run else step_check_problems(sp, st.data["batons"][idx].get("started") or 0)
+                    if probs:
+                        st.data["batons"][idx].update(status="failed", note="內容檢查未通過：" + "；".join(probs[:6]))
+                        st.save()
+                        notify(target, f"【佇列 {q['name']}】{st.data['batons'][idx]['id']} 內容檢查未通過，佇列停止："
+                               + "；".join(probs[:3]), args.dry_run)
+                        return "failed"
+                    k += 1
+                    pos["step"] = k
+                    st.save()
+                pos["step"] = 0
+            elif not ok(_stage_baton(q, st, gate, "work", owner, prompt, [p_abs(p) for p in s.get("produces", [])],
+                                     {"easyeda": s.get("easyeda"), "timeout": s.get("timeout", 1800),
+                                      "fake": fake_work})):
                 return "failed"
             pos.update(phase="qa" if QA_ON else "review")
             st.save()
@@ -1071,7 +1256,7 @@ def run_stages(q, st, args, locks) -> str:
                 notify(target, f"【佇列 {q['name']}】{gate} 退回 {MAX_RETURNS} 次仍未通過（最後一次是 QA 退回），停下等老闆："
                        + "；".join(rv.get("reasons", [])[:3]), args.dry_run)
                 return "waiting_owner"
-            pos.update(phase="work")
+            pos.update(phase="work", step=0)
             st.save()
             notify(target, f"【佇列 {q['name']}】{gate} QA 檢驗未通過，第 {pos['attempt']} 次退回：" + "；".join(rv.get("reasons", [])[:3]),
                    args.dry_run)
@@ -1135,7 +1320,7 @@ def run_stages(q, st, args, locks) -> str:
                 notify(target, f"【佇列 {q['name']}】{gate} 退回 {MAX_RETURNS} 次仍未通過，停下等老闆：" + "；".join(rv.get("reasons", [])[:3]),
                        args.dry_run)
                 return "waiting_owner"
-            pos.update(phase="work")
+            pos.update(phase="work", step=0)
             st.save()
             notify(target, f"【佇列 {q['name']}】{gate} 驗收未通過，第 {pos['attempt']} 次退回：" + "；".join(rv.get("reasons", [])[:3]),
                    args.dry_run)
@@ -1600,6 +1785,10 @@ def cmd_fake(baton_json: str) -> int:
             time.sleep(0.5)
     if mode == "approval_timeout":
         print("\n  ⏱ Timeout — denying command", flush=True)
+    if mode == "malformed" or (mode == "malformed_once" and not b.get("_retry")):
+        # 2026-12-24: the way MiniMax prints a tool call as text instead of calling it
+        print(']<]minimax[>[<invoke name="tool_call">]<]minimax[>[<arguments>]<]minimax[>[</invoke>', flush=True)
+        return 0
     if mode == "fail":
         return 3
     if mode == "review":

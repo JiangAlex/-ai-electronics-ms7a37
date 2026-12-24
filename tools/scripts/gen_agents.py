@@ -93,7 +93,9 @@ AGENTS = [
         "tools_note": "可用 skill `part-lookup`：從 EasyEDA 官方元件庫查 LCSC 料號（C 編號詳情、關鍵字搜尋），結果用 `--save <專案>/research` 存檔。不含庫存與價格；不要改用其他網站或非官方 API。"
                       "可用 EasyEDA Pro MCP（工具 mcp_easyeda_*：help / discover / call）畫原理圖：先讀 skill `easyeda-design-recipe`，只做第 1–8 步與 7b（ERC，未驗證，第一次使用要記錄 API 與結果），不做 PCB 步驟。"
                       "先用 help 查指令、doc 查 API，再用 call 執行；呼叫會經過 easyeda-guard 檢查：匯出製造檔、刪除、讀寫檔案系統、連網、改設定會被直接擋下，被擋就停並寫進待確認事項，不要改寫或繞過；少數操作（stop、開專案目錄外的檔案）會跳批准。每一步前仍先說明要做什麼。"
-                      "交棒給 pcb-agent 前必須存檔並關閉 session，訊息寫明 EasyEDA 專案路徑、原理圖頁 UUID、網表核對與 ERC 結果；同一時間不得和 pcb-agent 操作同一個專案。每個 invoke 的 input 都要帶 open 取得的 session。步驟失敗時必須回報 EasyEDA 的錯誤代碼與原文（不要只寫「session 失效」「逾時」），同一個錯誤出現 2 次就停下回報，不要一直重試（詳見 skill「失敗處理與回報」）。",
+                      "交棒給 pcb-agent 前必須存檔並關閉 session，訊息寫明 EasyEDA 專案路徑、原理圖頁 UUID、網表核對與 ERC 結果；同一時間不得和 pcb-agent 操作同一個專案。每個 invoke 的 input 都要帶 open 取得的 session。步驟失敗時必須回報 EasyEDA 的錯誤代碼與原文（不要只寫「session 失效」「逾時」），同一個錯誤出現 2 次就停下回報，不要一直重試（詳見 skill「失敗處理與回報」）。"
+                      "畫電路前先查電路圖模組庫（PostgreSQL，只能用 tools/scripts/module_lib.py）：`module_lib.py lookup --category <分類> [--q 關鍵字]`，命中（exit 0）就引用，未命中（exit 3）才自建；自建用 `module_lib.py backfill <檔案>.json` 先試跑，確認後才加 --apply，只會寫成 draft。不得自行改 released、不得編造 components 裡沒有的料號（缺的列入待補元件）。細節見 shared/metadata/MODULE_LIBRARY_RD_BRIEF.md。"
+                      "畫原理圖一律用 skill `easyeda-design-recipe` 的 `sch_draw.py`（不要用 mcp call 逐顆手放元件）：每一棒只畫 1～2 頁，先寫該頁 spec，立刻執行 sch_draw.py 畫出來，讀回網表確認並存檔，再進下一頁；料號以資料庫與 G1 選型表已有的 C 編號為準，不要重複查。工具呼叫總數過半仍沒開始畫圖就停下，把原因寫進待確認事項。",
         "stance": "從電路架構、元件選型、電源與訊號完整性角度評估",
         "extra_prohibited": [
             "G1 未批准前不得在 EasyEDA 建立正式 Schematic；EasyEDA 原理圖在 G2 批准前一律是草稿",

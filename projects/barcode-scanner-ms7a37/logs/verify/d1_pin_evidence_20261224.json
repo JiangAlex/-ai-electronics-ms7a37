@@ -1,0 +1,107 @@
+{
+  "measured_at": "2026-12-24",
+  "session": "bca739a5-d0cc-44d1-9f58-f062f46ac297",
+  "page": "404619a237ad8c67",
+  "lcsc": "C1855726",
+  "measured": {
+    "ok": true,
+    "note": "dx / dy = pin offset from the part's x, y (SCH units, y up); leaves = side the pin exits; two-pin parts: pick the rot whose power / signal pin leaves 'up' and ground pin 'down'",
+    "parts": {
+      "C1855726": {
+        "0": [
+          {
+            "pin": "1",
+            "name": "IO1",
+            "dx": -35,
+            "dy": 5,
+            "leaves": "left"
+          },
+          {
+            "pin": "2",
+            "name": "IO2",
+            "dx": -35,
+            "dy": -5,
+            "leaves": "left"
+          },
+          {
+            "pin": "3",
+            "name": "GND",
+            "dx": 35,
+            "dy": 0,
+            "leaves": "right"
+          }
+        ],
+        "90": [
+          {
+            "pin": "1",
+            "name": "IO1",
+            "dx": 5,
+            "dy": 35,
+            "leaves": "up"
+          },
+          {
+            "pin": "2",
+            "name": "IO2",
+            "dx": -5,
+            "dy": 35,
+            "leaves": "up"
+          },
+          {
+            "pin": "3",
+            "name": "GND",
+            "dx": 0,
+            "dy": -35,
+            "leaves": "down"
+          }
+        ],
+        "180": [
+          {
+            "pin": "1",
+            "name": "IO1",
+            "dx": 35,
+            "dy": -5,
+            "leaves": "right"
+          },
+          {
+            "pin": "2",
+            "name": "IO2",
+            "dx": 35,
+            "dy": 5,
+            "leaves": "right"
+          },
+          {
+            "pin": "3",
+            "name": "GND",
+            "dx": -35,
+            "dy": 0,
+            "leaves": "left"
+          }
+        ],
+        "270": [
+          {
+            "pin": "1",
+            "name": "IO1",
+            "dx": -5,
+            "dy": -35,
+            "leaves": "down"
+          },
+          {
+            "pin": "2",
+            "name": "IO2",
+            "dx": 5,
+            "dy": -35,
+            "leaves": "down"
+          },
+          {
+            "pin": "3",
+            "name": "GND",
+            "dx": 0,
+            "dy": 35,
+            "leaves": "up"
+          }
+        ]
+      }
+    }
+  },
+  "note": "sch_draw.py --pins places the part far off-canvas at 4 rotations and measures each pin's offset and exit side, then deletes the probe parts. Pin numbers and names are the EasyEDA symbol's own."
+}

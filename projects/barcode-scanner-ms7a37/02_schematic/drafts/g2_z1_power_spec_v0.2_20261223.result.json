@@ -1,0 +1,207 @@
+{
+ "ok": true,
+ "netlist": {
+  "J5-1": "VBAT_RAW",
+  "J5-2": "GND",
+  "J5-3": "",
+  "J5-4": "",
+  "SW1-1": "VBAT_RAW",
+  "SW1-2": "VBAT",
+  "SW1-3": "VBAT_RAW",
+  "SW1-4": "VBAT",
+  "U3-1": "VBAT",
+  "U3-2": "GND",
+  "U3-3": "FB",
+  "U3-4": "SYS_3V3",
+  "U3-5": "SYS_3V3",
+  "U3-6": "$2N88",
+  "U3-7": "$2N88",
+  "U3-8": "$2N89",
+  "U3-9": "$2N89",
+  "U3-10": "VBAT",
+  "U3-11": "VBAT",
+  "U3-12": "VBAT",
+  "U3-13": "GND",
+  "U3-14": "",
+  "U3-15": "GND",
+  "L1-1": "$2N89",
+  "L1-2": "$2N88",
+  "R1-1": "SYS_3V3",
+  "R1-2": "FB",
+  "R2-1": "FB",
+  "R2-2": "GND",
+  "C10-1": "VBAT",
+  "C10-2": "GND",
+  "C11-1": "VBAT",
+  "C11-2": "GND",
+  "C14-1": "VBAT",
+  "C14-2": "GND",
+  "C12-1": "GND",
+  "C12-2": "SYS_3V3",
+  "C13-1": "GND",
+  "C13-2": "SYS_3V3",
+  "C15-1": "SYS_3V3",
+  "C15-2": "GND",
+  "C16-1": "SYS_3V3",
+  "C16-2": "GND",
+  "C18-1": "SYS_3V3",
+  "C18-2": "GND",
+  "C19-1": "SYS_3V3",
+  "C19-2": "GND",
+  "C20-1": "SYS_3V3",
+  "C20-2": "GND",
+  "C21-1": "SYS_3V3",
+  "C21-2": "GND"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "J5",
+  "L1",
+  "R1",
+  "R2",
+  "SW1",
+  "U3"
+ ],
+ "nets": 7,
+ "wires": 53,
+ "power_symbols": 3,
+ "ground_symbols": 16,
+ "labels": 2,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  435,
+  2710,
+  1580,
+  3240
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_spec_v0.2_20261223.png",
+ "bom": [
+  {
+   "ref": "J5",
+   "code": "C2842697",
+   "name": "PH2.0 卧贴连接器 2P",
+   "value": ""
+  },
+  {
+   "ref": "SW1",
+   "code": "C55200589",
+   "name": "HX 3x4x2.5-PA-4N push button switch",
+   "value": "Color:Black"
+  },
+  {
+   "ref": "U3",
+   "code": "C15483",
+   "name": "TPS63020DSJR",
+   "value": ""
+  },
+  {
+   "ref": "L1",
+   "code": "C316358",
+   "name": "SWPA4030S1R5MT",
+   "value": ""
+  },
+  {
+   "ref": "R1",
+   "code": "C105578",
+   "name": "RC0603FR-071ML",
+   "value": "Resistance:1MΩ"
+  },
+  {
+   "ref": "R2",
+   "code": "C123419",
+   "name": "RC0603FR-07180KL",
+   "value": ""
+  },
+  {
+   "ref": "C10",
+   "code": "C77073",
+   "name": "GRM21BR61A106KE19L",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C11",
+   "code": "C77073",
+   "name": "GRM21BR61A106KE19L",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C14",
+   "code": "C54916820",
+   "name": "CC0805X5R10V106MN",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C12",
+   "code": "C19704",
+   "name": "22uF ±20% 10V",
+   "value": ""
+  },
+  {
+   "ref": "C13",
+   "code": "C19704",
+   "name": "22uF ±20% 10V",
+   "value": ""
+  },
+  {
+   "ref": "C15",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C16",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C18",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C19",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C20",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C21",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 以 MCP easyeda_pro_call (path=invoke) 於整個草稿專案實測之同一份結果，非本頁單獨量測。原始欄位見 g2_z7_j1_bridge_spec_v0.1_20261223.result.json 之 redispatch_verification_20261224.independent_readback 區塊（ercTotal/ercRules/erc_error_count/shorted）與 g2_p1_power_tree_spec_v0.1_20261223.result.json 之 ercPass/ercTotal/erc_rules/erc_error_count/shorted 欄位。",
+  "ercTotal": 144,
+  "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+  "erc_error_count": 0,
+  "shorted": 0,
+  "bySheet_for_this_page": 59
+ },
+ "ercPass": true
+}

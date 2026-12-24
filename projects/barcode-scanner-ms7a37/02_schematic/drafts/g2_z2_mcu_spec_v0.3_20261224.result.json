@@ -1,0 +1,132 @@
+{
+ "ok": true,
+ "netlist": {
+  "U1-1": "GND",
+  "U1-2": "SYS_3V3",
+  "U1-3": "EN_MCU",
+  "U1-4": "TOUCH_INT",
+  "U1-5": "BL_PWM",
+  "U1-6": "TOUCH_RST",
+  "U1-7": "ALRT",
+  "U1-8": "CHG_STAT",
+  "U1-9": "SD_D0",
+  "U1-10": "SD_CMD",
+  "U1-11": "SCAN_TRIG_ESP",
+  "U1-12": "",
+  "U1-13": "USB_DM",
+  "U1-14": "USB_DP",
+  "U1-15": "",
+  "U1-16": "",
+  "U1-17": "",
+  "U1-18": "I2C_SCL",
+  "U1-19": "I2C_SDA",
+  "U1-20": "",
+  "U1-21": "",
+  "U1-22": "SD_CLK",
+  "U1-23": "SD_D3",
+  "U1-24": "",
+  "U1-25": "",
+  "U1-26": "PANEL_MOSI",
+  "U1-27": "BOOT",
+  "U1-28": "",
+  "U1-29": "",
+  "U1-30": "",
+  "U1-31": "",
+  "U1-32": "PANEL_RST",
+  "U1-33": "PANEL_SCLK",
+  "U1-34": "PANEL_DC",
+  "U1-35": "PANEL_CS",
+  "U1-36": "SCAN_TX_DIV",
+  "U1-37": "SCAN_TX_ESP",
+  "U1-38": "",
+  "U1-39": "",
+  "U1-40": "GND",
+  "U1-41": "GND",
+  "R3-1": "SYS_3V3",
+  "R3-2": "BOOT",
+  "SW2-1": "BOOT",
+  "SW2-2": "GND",
+  "R4-1": "SYS_3V3",
+  "R4-2": "EN_MCU",
+  "SW3-1": "EN_MCU",
+  "SW3-2": "GND",
+  "C23-1": "SYS_3V3",
+  "C23-2": "GND"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C23",
+  "R3",
+  "R4",
+  "SW2",
+  "SW3",
+  "U1"
+ ],
+ "nets": 25,
+ "wires": 41,
+ "power_symbols": 2,
+ "ground_symbols": 6,
+ "labels": 23,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  2390,
+  2850,
+  2950,
+  3275
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z2_mcu_spec_v0.3_20261224.png",
+ "bom": [
+  {
+   "ref": "U1",
+   "code": "C2913202",
+   "name": "ESP32-S3-WROOM-1-N16R8",
+   "value": "Frequency:2.4GHz"
+  },
+  {
+   "ref": "R3",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "SW2",
+   "code": "C49234125",
+   "name": "HX-3x6x2.5-X SMD tact Switch",
+   "value": "Color:White"
+  },
+  {
+   "ref": "R4",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "SW3",
+   "code": "C49234125",
+   "name": "HX-3x6x2.5-X SMD tact Switch",
+   "value": "Color:White"
+  },
+  {
+   "ref": "C23",
+   "code": "C77073",
+   "name": "GRM21BR61A106KE19L",
+   "value": "Capacitance:10uF"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "2026-12-24 第 19 棒實測（重畫後）。EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為同一份專案級實測（整個草稿專案 8 頁合計），非本頁單獨量測。",
+  "ercTotal": 41,
+  "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+  "erc_error_count": 0,
+  "erc_warn_count": 41,
+  "shorted": 0,
+  "bySheet_for_this_page": 0
+ },
+ "ercPass": true,
+ "readback": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z2_mcu_readback_v0.4_20261224.json"
+ }

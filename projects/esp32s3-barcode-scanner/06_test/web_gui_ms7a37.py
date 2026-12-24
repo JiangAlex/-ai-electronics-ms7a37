@@ -408,9 +408,39 @@ def gate_status() -> list[dict]:
         for r in pr["rows"]:
             g = r["gate"]
             rq_name = qc.gate_request_name(pr["project"], g) if g in qc.GATE_TABLE else ""
-            rq_file = (ROOT / "logs" / "queue" / "requests" / f"{rq_name}.json")
+            rq_file = _rq_file(rq_name)
             r["queue"] = rq_name if rq_file.exists() else ""
             r["running"] = bool(rq_file.exists() and _gate_queue_running(rq_name))
+            # 2026-12-21 (owner): "關卡:G0 已批准 已有佇列? 不是已完成" -
+            # an approved gate must read as approved. The request file
+            # staying on disk after the gate was closed is normal, so it
+            # must not be shown as the gate's state.
+            r["approved"] = r["status"].strip() == "已批准"
+            # 2026-12-21 (owner): "G1 沒有button可以按了?" - a gate whose
+            # request file exists but never finished still needs a button.
+            # The old rule ("no button when a request file exists") hid
+            # the only way to run it.
+            r["finished"] = _gate_queue_finished(rq_name) if rq_file.exists() else False
+            # 2026-12-21 (owner): "gate-barcode-scanner-ms7a37-g1 失敗 ->
+            # web沒有show出失敗的原因?" - the gate cell must say why the
+            # run failed, not only that it is red.
+            # 2026-12-21 (owner): G0 is approved but still showed a
+            # failure, because the QA had sent it back twice on the way.
+            # An approved gate has no open failure left to explain.
+            r["failure"] = ([] if r["approved"]
+                             else (qc.failure_reason(rq_name) if rq_file.exists() else []))
+            # where the full QA report is, so the owner can read it
+            r["failure_report"] = ("" if r["approved"]
+                                    else qc.failure_report_path(rq_name))
+            # 2026-12-21 (owner): a gate request is started from the gate
+            # panel only, so the instruction box has to be there too.
+            r["instr"] = _gate_instruction(rq_name)
+            # 2026-12-21 (owner): "為什麼 PM 不會自動派工?" - the PM
+            # prepares the re-do request by itself, the owner starts it.
+            # So when a gate has a failure and no re-do request yet, one
+            # is written here. Only the file is written - nothing runs.
+            r["redo_ready"] = ("" if r["approved"]
+                               else _redo_request_ready(pr["project"], g, rq_name))
             if g in qc.GATE_TABLE and g != "G0":
                 idx = qc.GATE_TABLE_ORDER.index(g)
                 prev = qc.GATE_TABLE_ORDER[idx - 1]
@@ -420,17 +450,124 @@ def gate_status() -> list[dict]:
                 r["needs"] = ""
                 r["blocked_by"] = ""
             r["startable"] = bool(g in qc.GATE_TABLE
-                                  and r["status"].strip() != "已批准"
-                                  and not rq_file.exists()
+                                  and not r["approved"]
+                                  and not r["running"]
+                                  and not r["finished"]
                                   and not r["blocked_by"])
     return res
+
+
+def _existing_redo_request(project: str, gate: str) -> str:
+    """The re-do request that already exists for this gate, if any.
+
+    2026-12-23 (owner): "ms7a37-ds-migrate-2, redo-...-g1, redo-...-g2
+    是要做什麼，如果沒用請刪除" - the owner deleted the request files and
+    they came straight back, because this function used to CREATE the
+    re-do request every time the page was drawn. Creating a re-do is the
+    owner's explicit action (the "備好重做派工" button, POST
+    /api/gate/redo); drawing the page must only look for one that is
+    already there.
+    """
+    if gate not in qc.GATE_TABLE:
+        return ""
+    prefix = f"redo-{project}-{gate.lower()}-"
+    for f in qc.REQUESTS_DIR.glob(f"{prefix}*.json"):
+        return f.stem
+    return ""
+
+
+def _redo_request_ready(project: str, gate: str, rq_name: str) -> str:
+    """Make sure a re-do request exists for a failed gate.
+
+    2026-12-21 (owner): "為什麼 PM 不會自動派工?" - the PM has to be able
+    to move the work on without waiting for the owner to notice. So a
+    gate that has a failure gets its re-do request written here.
+
+    Writing the request is the PM's job. Starting it is the owner's -
+    that has not changed (2026-12-20). Nothing is run here.
+
+    2026-12-23: the writing part moved to the owner's "備好重做派工"
+    button (POST /api/gate/redo). This function now only reports the
+    re-do that is already there, so that deleting a stale request file
+    really deletes it instead of it reappearing on the next page draw.
+    """
+    if not rq_name or gate not in qc.GATE_TABLE:
+        return ""
+    # a gate with no failure needs no re-do
+    if not qc.failure_reason(rq_name):
+        return ""
+    return _existing_redo_request(project, gate)
+
+
+def _gate_instruction(rq_name: str) -> dict:
+    """The baton of a gate queue that is waiting for the owner's word.
+
+    2026-12-21 (owner): the gate request is started from the gate panel
+    only, so the instruction box has to live there too - otherwise a
+    stuck gate has no way forward.
+    """
+    if not rq_name:
+        return {}
+    for a in qc.pending_approvals():
+        if a.get("queue") != rq_name:
+            continue
+        if not a.get("needs_instruction"):
+            continue
+        return {"baton": a.get("baton", ""),
+                "description": a.get("description", ""),
+                "expired": bool(a.get("expired"))}
+    return {}
+
+
+def _rq_file(rq_name: str) -> Path:
+    """The request file of a queue - live one first, archived one second."""
+    return qc.request_path(rq_name)
+
+
+def _gate_queue_finished(rq_name: str) -> bool:
+    """True when the gate's queue already produced everything it promised.
+
+    2026-12-21 (owner): "G1 沒有button可以按了?" - the gate row must
+    still offer a button while the work is not finished. "Finished" means
+    the real outputs are on disk and the queue was not stopped or failed.
+
+    2026-12-24: the state file of an archived queue is read from
+    logs/queue/archive/<name>/state.json, so an archived queue still
+    reports its real outcome.
+    """
+    if not rq_name:
+        return False
+    spath = qc.state_path(rq_name)
+    if not spath.exists():
+        return False
+    try:
+        st = json.loads(spath.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    status = str(st.get("status") or "")
+    # 2026-12-22 23:55: waiting_owner means the gate did NOT pass - the
+    # runner stopped it after MAX_RETURNS with a QA fail. Treating it as
+    # "finished" hid the 啟動 button, because the deliverables were on
+    # disk (2/2). The owner then had no way to give the owner role
+    # another fix round. A gate is only finished when it passed.
+    if status in ("stopped", "failed", "waiting_owner", "waiting_answer"):
+        return False
+    req_file = _rq_file(rq_name)
+    if not req_file.exists():
+        return False
+    try:
+        req = json.loads(req_file.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    prog = qc.real_progress(req)
+    return bool(prog["total"]) and prog["total"] == prog["have"]
 
 
 def _gate_queue_running(rq_name: str) -> bool:
     """True when the queue of a gate is still running."""
     if not rq_name:
         return False
-    spath = ROOT / "logs" / "queue" / f"{rq_name}.state.json"
+    spath = qc.state_path(rq_name)
     if not spath.exists():
         return False
     try:
@@ -509,21 +646,48 @@ _lock = threading.Lock()
 
 
 def _req_of(state: dict) -> dict:
-    """The request json a state file belongs to."""
+    """The request json a state file belongs to.
+
+    2026-12-24: after a queue was archived, the absolute path in
+    "queue_file" no longer exists - the request moved into
+    logs/queue/archive/<name>/request.json. The state keeps the queue
+    name, so the archived request is found by that name.
+    """
     try:
         rf = state.get("queue_file") or ""
         if rf and Path(rf).exists():
             return json.loads(Path(rf).read_text(encoding="utf-8"))
     except Exception:
         pass
+    name = str(state.get("name") or "")
+    if name:
+        cat = qc.archive_category_of(name)
+        if cat:
+            p = qc.archive_queue_dir(name, cat) / "request.json"
+            if p.exists():
+                try:
+                    return json.loads(p.read_text(encoding="utf-8"))
+                except Exception:
+                    pass
     return {}
 
 
 def queue_status() -> list[dict]:
-    """State files written by relay_queue.py (logs/queue/*.state.json), newest first."""
+    """State files written by relay_queue.py (logs/queue/*.state.json), newest first.
+
+    2026-12-24 (owner): the finished and superseded queues were MOVED out
+    of logs/queue/ into logs/queue/archive/<name>/, so they are read from
+    there as well - the owner still has to see them, marked as archived.
+    """
     out = []
     d = ROOT / "logs" / "queue"
-    for f in sorted(d.glob("*.state.json"), key=lambda x: -x.stat().st_mtime)[:10] if d.exists() else []:
+    live = sorted(d.glob("*.state.json"), key=lambda x: -x.stat().st_mtime)[:10] if d.exists() else []
+    files = list(live)
+    for rid in qc.archived_queue_ids():
+        f = qc.archive_queue_dir(rid, qc.archive_category_of(rid)) / "state.json"
+        if f.exists():
+            files.append(f)
+    for f in files:
         try:
             q = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
@@ -556,11 +720,37 @@ def queue_status() -> list[dict]:
         # agent wrote the deliverables and then died waiting for approval.
         prog = qc.real_progress(_req_of(q))
         note = ""
+        # A queue that is still running is running, even if the files it
+        # declares already exist on disk: the runner may still be doing
+        # the QA pass that decides whether those files are accepted.
+        # 2026-12-21: the web page showed "完成" while the queue was
+        # still in its QA round, because prog["done"] overrode the
+        # running state.
+        still_running = status == "running" and alive
         if q.get("status") == "failed":
             # A run that failed stays failed even when its output files are on
             # disk: the queue never accepted the result (e.g. the QA check
             # failed). Reporting "done" here would hide a real failure.
             status = "failed"
+        elif still_running:
+            status = "running"
+        elif status == "waiting_answer":
+            # 2026-12-21: the queue was waiting for the owner's answers to
+            # 13 G0 questions, but the web page showed "完成" because the
+            # output files existed and prog["done"] overrode the state.
+            # The owner's answer is what unblocks the queue - showing
+            # "完成" here would hide the only thing they have to do.
+            pass
+        elif status == "waiting_owner":
+            # 2026-12-22 23:58: G1's state is "waiting_owner" - the
+            # runner stopped it after MAX_RETURNS with a QA fail - yet
+            # the page showed "完成" because prog["done"] (both
+            # deliverables on disk) overrode the state. The deliverables
+            # exist but were NOT accepted: the QA verdict is a fail.
+            # Showing "完成" there hid the only thing the owner has to
+            # do. A gate is done only when the QA (or the PM review)
+            # accepted it.
+            pass
         elif prog["total"]:
             if prog["done"]:
                 status = "done"
@@ -571,6 +761,11 @@ def queue_status() -> list[dict]:
                         + "、".join(prog["missing"][:3]))
         out.append({"name": redact(q.get("name", "")), "status": status, "updated": q.get("updated"),
                     "summary": qc._request_summary(_req_of(q)),
+                    # 2026-12-23 (owner): the queue panel must say which
+                    # entries are dead weight, so the owner does not read a
+                    # month-old failure as something still to do.
+                    "archived": bool(qc.archive_entries().get(q.get("name", ""), "")),
+                    "archive_reason": redact(qc.archive_entries().get(q.get("name", ""), "")),
                     "have": prog["have"], "total": prog["total"],
                     "missing": prog["missing"], "note": note,
                     "owner_needed": ({"baton": redact(on.get("baton", "")),
@@ -578,11 +773,47 @@ def queue_status() -> list[dict]:
                                      if on and status == "waiting_owner" else None),
                     "host": q.get("host", ""), "mode": q.get("mode", "batons"), "project": q.get("project", ""),
                     "stage": ({"gate": sg.get("gate", ""), "phase": sg.get("phase", ""), "attempt": sg.get("attempt", 0),
-                               "gates": q.get("gates", []), "returns": rets, "last_by": last_by}
+                               "gates": q.get("gates", []), "returns": rets, "last_by": last_by,
+                               # 2026-12-21: the owner could see "退回 1 次" but not
+                               # WHAT was returned. A QA fail that is not shown is
+                               # indistinguishable from a silent failure.
+                               # 2026-12-21 (owner): "只看到 7 項?" - this list was
+                               # cut to 6 entries, so the page and the QA report
+                               # disagreed. Use the same complete list as the gate
+                               # panel: failure_reason() has all of them.
+                               # 2026-12-21: a queue that ended up done (or is
+                               # waiting) has no open failure to explain -
+                               # only a failed or stuck one does.
+                               "last_fail": ({"by": last_by,
+                                             "n": (next((r.get("n") for r in reversed(revs)
+                                                         if r.get("result") == "fail"), None)),
+                                             "reasons": ([redact(str(x))[:2000]
+                                                          for x in qc.failure_reason_from_state(q)]
+                                                         if status in ("failed", "stuck") else []),
+                                             # 2026-12-22 23:25: the newest report
+                                             # on disk, not the newest review in the
+                                             # state. A report that was sent back
+                                             # for a format problem never becomes
+                                             # a review, so the state's "last
+                                             # fail" is the OLD report.
+                                             "report": redact(Path(newest_qa_report(
+                                                 q.get("name", "")) or
+                                                 str(next((r.get("report") or ""
+                                                           for r in reversed(revs)
+                                                           if r.get("result") == "fail"), ""))).name),
+                                             "evidence_problems": qa_evidence_problems(
+                                                 newest_qa_report(q.get("name", "")))}
+                                             if last_by else None)}
                               if q.get("mode") == "stages" else None),
                     "batons": [{"id": redact(b.get("id", "")), "profile": b.get("profile", ""),
-                                "status": ("done" if prog["done"] else b.get("status", "")),
-                                "note": ("" if prog["done"] else redact(b.get("note", ""))),
+                                # The baton's own status is the truth about that
+                                # baton. prog["done"] says the request's files
+                                # exist on disk, which is not the same thing -
+                                # a file can exist while its QA check failed.
+                                "status": (b.get("status", "") if still_running
+                                           else ("done" if prog["done"] else b.get("status", ""))),
+                                "note": ("" if (prog["done"] and not still_running)
+                                         else redact(b.get("note", ""))),
                                 "started": b.get("started"), "ended": b.get("ended"),
                                 "easyeda": b.get("easyeda", False),
                                 "qa": b.get("qa") or "", "qa_of": redact(b.get("qa_of") or ""),
@@ -590,6 +821,56 @@ def queue_status() -> list[dict]:
                                 "approval": ({"command": redact(b["approval"].get("command", ""))}
                                              if b.get("approval") else None)} for b in q.get("batons", [])]})
     return out
+
+
+def newest_qa_report(queue_name: str) -> str:
+    """The newest QA report on disk for one queue, by name.
+
+    2026-12-22 23:25. The state file's reviews list only holds the
+    verdicts the runner ACCEPTED as reviews. A QA report that was sent
+    back for a format problem never becomes a review
+    (relay_queue.py:1040-1044 returns before the review is appended),
+    so "the last fail in the state" is the OLD report, not the newest
+    one. The newest report is the one the owner needs to see.
+    """
+    if not queue_name:
+        return ""
+    cands: list[Path] = []
+    for proj in (ROOT / "projects").glob("*/logs/verify/qa"):
+        for p in proj.glob(f"{queue_name}*.json"):
+            cands.append(p)
+    if not cands:
+        return ""
+    cands.sort(key=lambda p: p.stat().st_mtime)
+    return str(cands[-1])
+
+
+def qa_evidence_problems(report_name: str) -> list[str]:
+    """Format problems in the newest QA report, as the runner would see them.
+
+    2026-12-22 23:20. Three G1 QA reports in a row were sent back by
+    relay_queue because a "pass" check cited "交付物 1 第 14–22 行" -
+    a line reference but no absolute path. The owner only found out
+    from a runner notification. The page now says it right away, and
+    says which check is missing what.
+    """
+    if not report_name:
+        return []
+    p = Path(report_name)
+    if not p.is_absolute():
+        cands = sorted((ROOT / "projects").glob("*/logs/verify/qa"),
+                       key=lambda d: d.stat().st_mtime)
+        p = (cands[-1] / p.name) if cands else p
+    if not p.exists():
+        return []
+    try:
+        rv = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    try:
+        return qc.qa_report_evidence_problems(rv)
+    except Exception:
+        return []
 
 
 def queue_attention(qs) -> list[dict]:
@@ -620,9 +901,19 @@ def queue_attention(qs) -> list[dict]:
         # buttons or the instruction box), so they are not repeated here.
         if q["status"] == "waiting_owner" and q.get("stage"):
             sg = q["stage"]
-            why = ("已到 G6，只有老闆能批准" if sg["gate"] == "G6" else
-                   f"{sg['gate']} 退回 {sg['attempt'] - 1} 次仍未通過" + (f"（最後由 {sg['last_by']} 退回）" if sg.get("last_by") else ""))
-            items.append({"kind": "owner", "text": f"佇列 {q['name']}：{why}，請在 {q['host']} 執行 relay_queue.py gate"})
+            if sg["gate"] == "G6":
+                why = "已到 G6，只有老闆能批准"
+                how = f"請在 {q['host']} 執行 relay_queue.py gate"
+            else:
+                why = (f"{sg['gate']} 退回 {sg['attempt'] - 1} 次仍未通過"
+                       + (f"（最後由 {sg['last_by']} 退回）" if sg.get("last_by") else ""))
+                # 2026-12-22 23:52: the runner stops here with the phase
+                # still at "qa", so the queue cannot fix itself. The page
+                # now reopens the work phase when the owner presses the
+                # button again, so that IS the action - not a terminal
+                # command that would only run the QA baton once more.
+                how = "請在關卡面板再按一次「啟動」：會退回給負責角色再修一輪"
+            items.append({"kind": "owner", "text": f"佇列 {q['name']}：{why}，{how}"})
     return items
 
 
@@ -838,6 +1129,60 @@ def last_reports(agents) -> list[dict]:
     return out
 
 
+def answered_questions(project: str) -> list[dict]:
+    """The questions the owner already answered.
+
+    2026-12-21: the owner asked "回答完會消失嗎？" and confirmed that the
+    answer is YES - a answered question must leave the page. The queue
+    consumes the question file when the answers are saved
+    (relay_queue.py save_answers() unlinks it) and renames the answer
+    file to <queue>__<gate>.used<n>.json after the review, so the
+    questions are simply not there any more.
+
+    This function therefore returns nothing on purpose: it is kept only
+    as the place where the "answered questions stay" behaviour used to
+    live, so that the tests can prove it is gone.
+    """
+    return []
+
+
+def queue_questions(project: str) -> list[dict]:
+    """The questions a queue is waiting for the owner to answer.
+
+    2026-12-21: the "現在要你回答" panel only looked at what the agents
+    said in chat, so a queue that had produced a question file (G0 asked
+    13 questions) showed "沒有" - the owner would never know there was
+    anything to answer.
+
+    The owner then asked "web 要填在那？" - the questions were listed
+    but there was no box to answer them in. So the queue, the gate and
+    the question type travel with the question: the front end needs
+    them to build the answer form.
+
+    A question that has been answered is gone from here: the queue
+    deletes the question file when the answers are saved
+    (relay_queue.py save_answers() unlinks it), so an answered question
+    disappears from the page - which is what the owner wants.
+    """
+    qd = qc.QUESTIONS_DIR
+    out = []
+    for f in sorted(qd.glob("*.json")) if qd.exists() else []:
+        try:
+            x = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if x.get("dry_run") or x.get("project") != project:
+            continue
+        for q in x.get("questions", []):
+            out.append({"id": q.get("id", ""), "text": q.get("text", ""),
+                        "domain": "req", "from": "佇列",
+                        "queue": x.get("queue", ""), "gate": x.get("gate", ""),
+                        "type": q.get("type", "text"),
+                        "options": q.get("options", []) or [],
+                        "suggest": q.get("suggest", "")})
+    return out
+
+
 def progress(agents, gates) -> list[dict]:
     res = []
     handoffs = recent_handoffs()
@@ -872,6 +1217,24 @@ def progress(agents, gates) -> list[dict]:
             steps.append("Z1～Z7 都已畫完：下一步是 PM 驗收、ERC，再由 PM 批准 G2。")
         asks = {"now": [], "sw": [], "later": []}
         gate_dom = GATE_DOMAIN.get(cur["gate"], {"hw"}) if cur else {"hw"}
+        # questions the queue itself is waiting for (G0 asked 13) come first:
+        # they are what actually unblocks the queue.
+        # 2026-12-21: the owner asked "回答完會消失嗎？" and confirmed that
+        # disappearing is what they want - a answered question leaves the
+        # page, so only the questions still waiting for an answer are shown.
+        for q in queue_questions(g["project"]):
+            asks["now"].append(q)
+        # 2026-12-22 (owner): "好" to putting the queue's own questions
+        # next to the agent's chat questions. A QA reason that says the
+        # owner has to decide something is such a question: the owner
+        # would otherwise have to open the failure drop-down and read
+        # every reason to find the ones addressed to them.
+        cur_gate = cur["gate"] if cur else ""
+        if cur_gate:
+            rq_name = qc.gate_request_name(g["project"], cur_gate)
+            for d in qc.owner_decisions(rq_name):
+                d["gate"] = cur_gate
+                asks["now"].append(d)
         for r in reports if is_active else []:
             for a in classify_asks(r["asks"]) if r["asks"] else []:
                 a["from"] = r["role"]
@@ -894,6 +1257,16 @@ def snapshot() -> dict:
         procs = _ps()
         agents = agent_status(procs)
         gates = gate_status()
+        # 2026-12-23 (owner): "等補檔棒通過、1b 也通過後，就接棒 2".
+        # The chain advance runs here so the owner does not have to press
+        # anything: the page refreshes every 10 seconds, and a chain
+        # whose previous step is really done gets its next request
+        # started. Nothing without an owner authorisation record is
+        # ever started.
+        try:
+            qc.auto_advance_chains()
+        except Exception:
+            pass
         data = {"generated_at": time.time(), "agents": agents, "gates": gates,
                 "attention": attention(agents, gates) + queue_attention(qs := queue_status()), "queues": qs,
                 "progress": progress(agents, gates), "host": host_status(procs)}
@@ -912,14 +1285,46 @@ PAGE = """<!doctype html>
 <span class="muted" style="font-size:var(--t-xs)">資料根：/home/alex_chiang/ai-electronics-ms7a37（與權威站 ai-electronics:8765 分開）</span>
 <span id="meta" class="muted">讀取中</span></header>
 <main>
+<section id="answersec" hidden><h2>回答問題</h2><div id="answerbox"></div></section>
+<section id="pmsec"><h2>跟 PM 說話</h2>
+<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
+ <span>直接對 PM 說話</span><span class="screw"></span><span class="screw"></span></div>
+ <div class="panel-bd">
+  <div id="pmchat"></div>
+  <div class="item">
+   <div style="margin-bottom:8px">
+    <button class="btn" data-pm-mode="chat">問 PM（只回話）</button>
+    <button class="btn" data-pm-mode="dispatch">交辦工作（PM 會做事）</button>
+    <span class="small" id="pmmodehint">目前是「問 PM」：PM 只回話，不動手。</span>
+   </div>
+   <textarea class="inp" id="pmtext" rows="2" style="width:100%"
+    placeholder="直接寫給 PM 的話（例：G2 的審核包我看過了，可以往下走）"></textarea>
+   <div style="margin-top:8px"><button class="btn btn-ok" data-pm-send="1">送出給 PM</button>
+    <button class="btn" data-pm-clear="1">清除對話</button></div>
+   <div class="small" id="pmnote"></div>
+  </div>
+ </div></div></section>
 <section><h2>Agent</h2>
 <div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
  <span>Agent 狀態面板</span><span class="screw"></span><span class="screw"></span></div>
- <div class="panel-bd" id="agents"></div></div></section>
+ <div class="panel-bd" id="agents"></div>
+ <!-- 2026-12-22: the channel check lives OUTSIDE #agents on purpose.
+      #agents is re-drawn every 10 s, which replaces the button. A click
+      that lands on the detached old element does nothing, so the owner
+      saw "no response" and pressed again. This container is static HTML:
+      the button is bound once and the result span is only updated. -->
+ <div class="small" style="margin-top:8px">
+  <button class="btn" data-channel-check="1">檢查各 Agent 通道是否可收活</button>
+  <span class="small" id="chcheck"></span>
+ </div></div></section>
 <section><h2>關卡</h2>
 <div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
  <span>關卡狀態面板</span><span class="screw"></span><span class="screw"></span></div>
  <div class="panel-bd" id="gates"></div></div></section>
+<section id="g6sec" hidden><h2>G6 最終下單批准</h2>
+<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
+ <span>G6（花錢下單）</span><span class="screw"></span><span class="screw"></span></div>
+ <div class="panel-bd" id="g6"></div></div></section>
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
 <section><h2>佇列狀態</h2><div id="queues"></div></section>
 <section><h2>啟動佇列</h2><div id="requests"></div></section>
@@ -956,7 +1361,8 @@ th{font-size:var(--t-xs);color:var(--muted);font-weight:600}
 tr:last-child td{border-bottom:none}
 .num{text-align:right;white-space:nowrap}
 .st{display:inline-block;padding:1px 8px;border-radius:4px;font-weight:600;white-space:nowrap}
-.st-running{color:var(--ok);background:var(--ok-bg)}
+.st-running{color:var(--bad);background:var(--bad-bg)}
+.st-done,.st-pass{color:var(--ok);background:var(--ok-bg)}
 .st-waiting,.st-answer,.st-owner{color:var(--warn);background:var(--warn-bg)}
 .st-stuck,.st-offline,.st-problem{color:var(--bad);background:var(--bad-bg)}
 .st-idle,.st-pending{color:var(--muted);background:var(--idle-bg)}
@@ -964,6 +1370,13 @@ tr:last-child td{border-bottom:none}
 .item{padding:8px 12px;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:none}
 details summary{cursor:pointer;color:var(--accent)}
+/* the queue card: one short line, the rest only when it is opened */
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:6px;margin-bottom:12px;overflow:hidden}
+.qcard>summary{border-bottom:none}
+.qcard[open]>summary{border-bottom:1px solid var(--line)}
+.qcard>summary:hover{background:#f2f6f9}
+.qcard>summary .st{vertical-align:middle}
+.qcard .item:last-child{border-bottom:none}
 details pre,pre.view{white-space:pre-wrap;word-break:break-word;font-size:var(--t-xs);margin:6px 0 0}
 a{color:var(--accent)}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -978,6 +1391,25 @@ button:disabled{opacity:.5;cursor:default}
 textarea.inp,select.inp{font:inherit;font-size:var(--t-sm);width:100%;margin-top:6px;padding:6px 8px;
 border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
 .empty{padding:10px 12px;color:var(--muted)}
+/* 2026-12-21 (owner): "web沒有show出失敗的原因?" - the reasons are shown
+   as a list, one line each, so they stay readable on a narrow screen. */
+.fail-list{margin:6px 0 0;padding-left:20px;font-size:var(--t-xs)}
+.fail-list li{margin-bottom:6px;line-height:1.45;word-break:break-word}
+/* 2026-12-22: a QA reason that needs the owner's decision is a long
+   paragraph; the headline stays short and the full text is behind a click */
+.ask-decision{margin:6px 0;font-size:var(--t-sm)}
+.ask-decision summary{cursor:pointer;line-height:1.45}
+.ask-badge{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:3px;
+  background:#c98a00;color:#1a1a1a;font-size:var(--t-xs);font-weight:700;white-space:nowrap}
+.ask-decision-body{margin:6px 0 0 14px;padding:8px 10px;border-left:3px solid var(--warn,#c98a00);
+  background:rgba(201,138,0,.07);font-size:var(--t-xs);line-height:1.55;white-space:pre-wrap;word-break:break-word}
+/* the drop down of failure reasons: one reason at a time, so the panel
+   does not turn into a wall of text on a small screen */
+.failbox{margin:8px 0 0;padding:8px 10px;border-left:3px solid var(--bad);
+ border-radius:0 6px 6px 0;background:var(--bad-bg)}
+.failbox select{margin-top:6px}
+.fail-full{margin-top:6px;line-height:1.5;white-space:pre-wrap;word-break:break-word}
+.fail-all summary{cursor:pointer;font-size:var(--t-xs);color:var(--muted);margin-top:6px}
 /* ---- pending approvals: a vertical stack, never a wide horizontal band ---- */
 .approval-inline{grid-column:1/-1;margin-top:8px;border-left:3px solid var(--warn);
 padding:8px 10px;background:var(--warn-bg);border-radius:0 6px 6px 0}
@@ -1061,7 +1493,21 @@ box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 6px 1px color-mix(in srgb,var(--le
 .matrix .mstate.warn{color:#fbbf24}
 .matrix .mstate.bad{color:#f87171}
 .matrix .mstate.idle{color:#5aa3e8}
-/* the gate cells reuse the agent matrix cells */
+/* a gate whose queue is running: red, like every other "執行中"
+   (2026-12-21). The gate cell does not use .st, so the rule has to
+   be written for .mstate/.mlamp as well. */
+.matrix .mstate.running{color:var(--bad);font-weight:650}
+.matrix .mlamp.running{background:radial-gradient(circle at 34% 28%,#fff 0%,var(--led-bad) 36%,#a32424 100%);
+box-shadow:0 0 0 2px rgba(0,0,0,.4) inset,0 0 14px 4px color-mix(in srgb,var(--led-bad) 60%,transparent)}
+/* the "執行中…" line under the gate name sits outside .matrix */
+.st-running-txt{color:var(--bad);font-weight:650}
+/* the answer form at the top of the page */
+.aq{border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:6px;
+padding:8px 10px;margin-bottom:8px;background:var(--panel)}
+.aq-t{font-size:var(--t-sm);line-height:1.5;margin-bottom:6px}
+.aq .inp{margin-top:0}
+.aq-inp{width:100%;min-height:56px;resize:vertical;line-height:1.5}
+
 .matrix .gcell{align-items:stretch;flex-direction:column}
 .matrix .gcell>summary{display:flex;flex-direction:column;align-items:center;gap:5px;
  list-style:none;cursor:pointer}
@@ -1194,7 +1640,17 @@ function overallState(a){
  if(run.length)return{cls:"on",label:"執行中",note:`${run.length} 個角色正在工作`};
  return{cls:"idle",label:"全部閒置",note:`${idle.length} 個角色待命`};
 }
+// 2026-12-22 (owner): "按下去會問六個 profile 各一句話... 結果直接顯示在按鈕右邊
+//   -> 沒有回應"
+// The panel is re-drawn every 10 s, which replaces the button AND the
+// note span. A result written into the old span went into a detached
+// element - the owner saw nothing. So the state lives in these two
+// globals and the re-draw puts it back.
+let CHKBUSY=false;
+let CHKNOTE="";
+let AGENTSTATE=[];
 function agents(a){
+ AGENTSTATE=a||[];
  const o=overallState(a);
  const counts={};
  for(const x of a){const c=LEDCLASS[x.state]||"idle";counts[c]=(counts[c]||0)+1;}
@@ -1231,12 +1687,44 @@ function agents(a){
     <span class="mstate ${c}">${esc(word)}</span></summary>
    <div class="adetail">${detailOf(x)}</div></details>`}).join("")+`</div>`;
  document.getElementById("agents").innerHTML=master+matrix;
-}
-const QL={queued:"排隊中",waiting:"等待中",running:"執行中",waiting_approval:"等待批准",waiting_answer:"等你回答",waiting_owner:"等老闆處理",stuck:"疑似卡住",done:"完成",failed:"失敗"};
-const QLED={running:"on",waiting_approval:"warn",waiting_answer:"warn",waiting_owner:"warn",stuck:"bad",failed:"bad",queued:"idle",waiting:"idle",done:"on"};
+ // 2026-12-22: the channel check button and its result now live in
+ // static HTML outside #agents (see the HTML above), so a poll no
+ // longer replaces the button the owner is about to click. Only the
+ // result span is updated here.
+ const chkn=document.getElementById("chcheck");
+ if(chkn) chkn.innerHTML=CHKNOTE;
+ const chkb=document.querySelector("[data-channel-check]");
+ if(chkb&&chkb.dataset.bound!=="1"){
+ chkb.dataset.bound="1";
+ chkb.addEventListener("click",()=>channelCheck(chkb));
+ }
+ }
+const QL={queued:"排隊中",waiting:"等待中",running:"執行中",waiting_approval:"等待批准",waiting_answer:"等你回答",waiting_owner:"等老闆處理",stuck:"疑似卡住",done:"完成",failed:"失敗",stopped:"已中止"};
+const QLED={running:"on",waiting_approval:"warn",waiting_answer:"warn",waiting_owner:"warn",stuck:"bad",failed:"bad",stopped:"bad",queued:"idle",waiting:"idle",done:"on"};
 // keep whatever the owner has typed so the 10s refresh does not wipe it
 const DRAFT={};
 function draftKey(q,b){return q+"||"+b}
+// 2026-12-21 (owner): "可以也使用下拉選單?" - the failure reasons are
+// long paragraphs (a QA verdict can be nine of them). A drop down lets
+// the owner pick the one he cares about and read it in full, instead of
+// a wall of text. The choice is kept per queue, because the page
+// redraws every 10 seconds.
+const FAILEDGE={};
+const FAILTEXT={};
+function failureList(qn,reasons){
+ if(!reasons||!reasons.length) return "";
+ const key=qn||"";
+ FAILTEXT[key]=reasons.map(r=>String(r));
+ const cur=FAILEDGE[key]||0;
+ const opts=reasons.map((r,i)=>`<option value="${i}"${i===cur?" selected":""}>第 ${i+1} 項：${esc(String(r).slice(0,70))}${String(r).length>70?"…":""}</option>`).join("");
+ return `<div class="failbox" data-fail="${esc(key)}">
+  <div class="small" style="color:var(--bad);font-weight:600">失敗原因（${reasons.length} 項）</div>
+  <select class="inp" data-fail-sel="${esc(key)}">${opts}</select>
+  <div class="small fail-full" data-fail-body="${esc(key)}">${esc(reasons[cur]||"")}</div>
+  <details class="fail-all" data-fail-all="${esc(key)}"><summary>看全部 ${reasons.length} 項</summary>
+   <ol class="fail-list">${reasons.map(r=>`<li>${esc(r)}</li>`).join("")}</ol></details>
+ </div>`;
+}
 // The approval choices and their warnings. These used to live only in the
 // Python part of the file, so the front end threw
 // "CHOICE_ZH is not defined" as soon as a real approval appeared and the
@@ -1377,8 +1865,8 @@ async function approvalsUnused(){
  }));
 }
 const PL={assign:"PM 分派",work:"產出",qa:"QA 檢驗",review:"PM 驗收",approve:"PM 批准",owner:"等老闆"};
-const QAL={pass:["running","QA 通過"],fail:["stuck","QA 未通過"],checking:["waiting","QA 檢驗中"],error:["stuck","QA 錯誤"]};
-const QK={queued:"idle",waiting:"idle",running:"running",waiting_approval:"waiting",waiting_answer:"waiting",waiting_owner:"waiting",stuck:"stuck",done:"running",failed:"stuck"};
+const QAL={pass:["pass","QA 通過"],fail:["stuck","QA 未通過"],checking:["waiting","QA 檢驗中"],error:["stuck","QA 錯誤"]};
+const QK={queued:"idle",waiting:"idle",running:"running",waiting_approval:"waiting",waiting_answer:"waiting",waiting_owner:"waiting",stuck:"stuck",done:"done",failed:"stuck",stopped:"stuck"};
 let REQS=[];
 let RUNMSG="";   // kept across the 30s re-render so the result is not lost
 let RUNOK=false;
@@ -1414,6 +1902,21 @@ const KIND={
  stale:{t:"上次中斷",d:"程序中途停了，工作沒做完，可以重跑",can:true},
  running:{t:"執行中",d:"正在跑，不要重複啟動",can:false},
  done:{t:"已完成",d:"產出都已到位，不需要再啟動",can:false}};
+// 2026-12-23 (owner): "你的進度與下一步 都沒說明下一步... WEB 沒有明確
+// 表示，USER 會不知道要做什麼" - every card has to say what the work is
+// and what the owner has to do about it now.
+function purposeBlock(r){
+ const steps=r.purpose||[];
+ if(!steps.length) return "";
+ // open by default: the owner has to see what the work is without
+ // having to click anything
+ return `<details open><summary>要做什麼（${steps.length} 步）</summary><ol style="margin:6px 0 0 18px;padding:0">${steps.map(s=>`<li class="small">${esc(s.replace(/^\d+\.\s*/,""))}</li>`).join("")}</ol></details>`;
+}
+function nextBlock(r){
+ const t=r.next_step||"";
+ if(!t) return "";
+ return `<div class="small" style="margin-top:6px"><b>下一步：</b>${esc(t)}</div>`;
+}
 // One request card, shared by the 啟動佇列 panel and the self-test area.
 // The self-tests live in the 佇列狀態 panel (they are regression evidence,
 // not pending work) but the card looks the same in both places.
@@ -1423,6 +1926,8 @@ function reqRow(r,can,instr){
   const ikey=draftKey(instr.queue,instr.baton);
   return `<div class="item"><b>${esc(r.id)}</b>
   <div class="small">${esc(r.summary||"")}</div>
+  ${purposeBlock(r)}
+  ${nextBlock(r)}
   <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　"+esc(r.state):""}</div>
   ${r.total?`<div class="small">實際產出：${r.have} / ${r.total}${r.missing&&r.missing.length?"　缺："+esc(r.missing.join("、")):""}</div>`:""}
   <div class="small">${esc(instr.description||"這一根棒子失敗了，請給它指示後重跑")}</div>
@@ -1431,23 +1936,36 @@ function reqRow(r,can,instr){
   <span class="small" data-msg="${esc(ikey)}"></span></div></div>`;
  }
  return `<div class="item"><b>${esc(r.id)}</b>
-  <div class="small">${esc(r.summary||"")}</div>
-  <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　"+esc(r.state):""}</div>
-  ${r.total?`<div class="small">實際產出：${r.have} / ${r.total}${r.missing&&r.missing.length?"　缺："+esc(r.missing.join("、")):""}</div>`:""}
-  ${can?`<button class="btn-ok ${RUNNING.has(r.id)?"btn-running":""}" data-run-queue="${esc(r.id)}"${(RUNBUSY||RUNNING.has(r.id))?" disabled":""}>${RUNNING.has(r.id)?"執行中…":(RUNBUSY?"啟動中…":"啟動")}</button>`:`<span class="small">${esc(KIND[r.kind]?KIND[r.kind].d:"")}</span>`}</div>`;
+ <div class="small">${esc(r.summary||"")}</div>
+ ${purposeBlock(r)}
+ ${nextBlock(r)}
+ <div class="small">棒次：${esc((r.batons||[]).map(b=>b[0]+"("+b[1]+")").join("、"))}${r.state?"　｜　"+esc(r.state):""}</div>
+ ${r.total?`<div class="small">實際產出：${r.have} / ${r.total}${r.missing&&r.missing.length?"　缺："+esc(r.missing.join("、")):""}</div>`:""}
+ ${(r.skeleton&&r.skeleton.length)?`<div class="small" style="color:var(--warn,#c98a00)"><b>骨架（不算完成）：</b>${esc(r.skeleton.join("、"))}</div>`:""}
+ ${(r.archived_reason)?`<div class="small" style="color:var(--warn,#c98a00)"><b>為什麼封存：</b>${esc(r.archived_reason)}</div>`:""}
+ ${(r.failure&&r.failure.length)?failureList(r.id,r.failure):""}
+ ${can?`<button class="btn-ok ${RUNNING.has(r.id)?"btn-running":""}" data-run-queue="${esc(r.id)}"${(RUNBUSY||RUNNING.has(r.id))?" disabled":""}>${RUNNING.has(r.id)?"執行中…":(RUNBUSY?"啟動中…":"啟動")}</button>`:`<span class="small">${esc(KIND[r.kind]?KIND[r.kind].d:"")}</span>`}</div>`;
 }
 function requests(){
  const el=document.getElementById("requests");
  if(!REQS.length){el.innerHTML='<div class="list"><div class="empty">沒有 request</div></div>';return}
- // The 啟動佇列 panel is the work list: what still has to run.
- // Finished requests are not shown here - they belong in the 佇列狀態
- // panel above. Re-running one is possible from the CLI if it is really
- // needed, but it is not an item that is waiting to be executed.
- const groups=[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],
-               ["running","執行中"]];
+ // 2026-12-23 (owner): 「什麼是用不到的過時的佇列，什麼是需要正確的佇列，
+ // 為什麼都沒刪除，這樣資訊很亂」. The request list is now split into
+ // three clear groups: what still has to run, what is finished, and what
+ // was put away. The archived ones keep their files (audit trail) but
+ // have no start button.
+ const BUCKET={
+  active:{t:"需要啟動的佇列",d:"還沒做、或值得重跑；只有這裡有啟動按鈕"},
+  completed:{t:"已完成（保留紀錄）",d:"已完成並通過檢驗，不需要再啟動；檔案保留作稽核"},
+  archived:{t:"過時／封存（不再啟動）",d:"已被取代或不是待做工作；檔案保留作稽核，但不再出現在可啟動清單"}};
  // self-tests are regression evidence, not pending work - they are
  // rendered in the 佇列狀態 panel instead of here
  const work=REQS.filter(r=>!r.selftest);
+ // 2026-12-21 (owner): "關卡-> 啟動G1 , 啟動佇列->啟動 : 又是2個位置都有
+ // 啟動?" - a gate request must have exactly one start button. The gate
+ // panel owns the gates, so the gate requests are not listed here.
+ const isGate=r=>/^gate-/.test(r.id||"");
+ const workOnly=work.filter(r=>!isGate(r));
  // A request that is waiting for an instruction on one of its batons
  // gets its instruction box here, in the 啟動佇列 panel: that is the one
  // place where work is started, so the instruction and the start button
@@ -1467,11 +1985,27 @@ function requests(){
    <span class="run-hd">${esc(hd)}：${esc(lines[0])}</span>
    ${body?`<span class="run-body">${esc(body)}</span>`:""}</div>`;
  }
- for(const [k,title] of groups){
-  const g=work.filter(r=>(r.kind||"never")===k);
+ // inside the active bucket the old five kinds still tell the owner what
+ // state a request is in (never run / interrupted / failed / running)
+ const groups=[["active","需要啟動的佇列",[["never","尚未執行過"],["stale","上次中斷，可以重跑"],["failed","已執行過（失敗）"],["running","執行中"]]],
+               ["completed","已完成（保留紀錄）",[]],
+               ["archived","過時／封存（不再啟動）",[]]];
+ for(const [bk,title,kinds] of groups){
+  const g=workOnly.filter(r=>(r.bucket||"active")===bk);
   if(!g.length) continue;
-  html+=`<div class="list" style="margin-top:12px"><div class="item"><b>${esc(title)}</b>　<span class="small">${esc(KIND[k].d)}</span></div>`;
-  html+=g.map(r=>row(r,KIND[k].can)).join("");
+  html+=`<div class="list" style="margin-top:12px"><div class="item"><b>${esc(title)}</b>　<span class="small">${esc(BUCKET[bk].d)}</span></div>`;
+  if(bk==="active"){
+   for(const [k,kt] of kinds){
+    const gg=g.filter(r=>(r.kind||"never")===k);
+    if(!gg.length) continue;
+    html+=`<div class="small" style="margin:8px 0 4px">${esc(kt)}</div>`;
+    html+=gg.map(r=>row(r,KIND[k].can)).join("");
+   }
+  }else if(bk==="completed"){
+   html+=g.map(r=>row(r,false)).join("");
+  }else{
+   html+=g.map(r=>row(r,false)).join("");
+  }
   html+='</div>';
  }
  el.innerHTML=html;
@@ -1480,6 +2014,9 @@ function requests(){
  el.querySelectorAll("button[data-run-queue]").forEach(b=>b.addEventListener("click",()=>{
   startQueue(b.dataset.runQueue,b);
  }));
+ // 2026-12-21: the failure reasons here are a drop down too, so the
+ // owner can read one of them without a wall of text.
+ bindDrafts(el);
 }
 async function loadRequests(){
  try{const r=await fetch("/api/requests.json",{cache:"no-store"});REQS=await r.json();}catch(e){REQS=[]}
@@ -1488,6 +2025,11 @@ async function loadRequests(){
  requests();
 }
 let QUEUES=[];
+// 2026-12-21 (owner): the queue list was too long - every queue showed
+// its full detail. He wants one short line per queue and the rest only
+// when he opens it. The open state is kept here, because the page
+// redraws every 10 seconds and would otherwise fold it shut again.
+const QDOPEN=new Set();
 function queues(q){
  QUEUES=q||[];
  const el=document.getElementById("queues");
@@ -1496,24 +2038,40 @@ function queues(q){
  const byBat=new Map();
  for(const a of APPROVALS){const k=(a.queue||"")+"||"+(a.baton||"");if(!byBat.has(k))byBat.set(k,[]);byBat.get(k).push(a);}
  const shown=new Set();
- const cards=QUEUES.map(x=>`<div class="list" style="margin-bottom:12px"><div class="item"><b>${esc(x.queue||x.name||"")}</b>
- <span class="st st-${QK[x.status]||"idle"}">${QL[x.status]||esc(x.status)}</span> <span class="small">${esc(x.host)} 更新於 ${tm(x.updated)}</span>
+ const cards=QUEUES.map(x=>{const qn=x.queue||x.name||"";
+ const head=`<b>${esc(qn)}</b> <span class="st st-${QK[x.status]||"idle"}">${QL[x.status]||esc(x.status)}</span> <span class="small">${esc(x.host)} 更新於 ${tm(x.updated)}</span>
+ ${x.archived?`<span class="small" style="color:var(--warn,#c98a00)">　【封存：不再是待做工作】</span>`:""}
  ${x.summary?`<div class="small">要做的事：${esc(x.summary)}</div>`:""}
  ${x.total?`<div class="small">實際產出：${x.have} / ${x.total}${x.missing&&x.missing.length?"　缺："+esc(x.missing.join("、")):""}</div>`:""}
+ ${(x.skeleton&&x.skeleton.length)?`<div class="small" style="color:var(--warn,#c98a00)"><b>骨架（不算完成）：</b>${esc(x.skeleton.join("、"))}</div>`:""}
+ ${(x.failure&&x.failure.length)?`<div class="small" style="color:var(--bad)">失敗原因（${x.failure.length} 項，點開看全文）：${esc(String(x.failure[0]).slice(0,120))}${x.failure.length>1?" …":""}</div>`:""}`;
+ const detail=`<div class="item">
  ${x.note?`<div class="small">${esc(x.note)}</div>`:""}
- ${x.stage?`<div class="small">專案 ${esc(x.project)}｜關卡 ${(x.stage.gates||[]).map(g=>g===x.stage.gate?`<b>${esc(g)}</b>`:esc(g)).join(" → ")}｜目前：${esc(x.stage.gate)} ${PL[x.stage.phase]||esc(x.stage.phase)}${x.stage.attempt?`｜已退回 ${x.stage.attempt} 次（QA ${x.stage.returns?x.stage.returns.QA:0}、PM ${x.stage.returns?x.stage.returns.PM:0}）`:""}</div>`:""}</div>`+
- x.batons.map((b,i)=>{const k=(x.queue||x.name||"")+"||"+(b.id||"");const ap=byBat.get(k)||[];ap.forEach(a=>shown.add((a.queue||"")+"||"+(a.baton||"")));
+ ${x.stage?`<div class="small">專案 ${esc(x.project)}｜關卡 ${(x.stage.gates||[]).map(g=>g===x.stage.gate?`<b>${esc(g)}</b>`:esc(g)).join(" → ")}｜目前：${esc(x.stage.gate)} ${PL[x.stage.phase]||esc(x.stage.phase)}${x.stage.attempt?`｜已退回 ${x.stage.attempt} 次（QA ${x.stage.returns?x.stage.returns.QA:0}、PM ${x.stage.returns?x.stage.returns.PM:0}）`:""}</div>`:""}
+ ${(x.stage&&x.stage.last_fail)?`<div class="small" style="color:#c2410c"><b>${esc(x.stage.last_fail.by)} 判定 fail${x.stage.last_fail.n?("（第 "+x.stage.last_fail.n+" 次）"):""}</b>${x.stage.last_fail.report?`　報告：${esc(x.stage.last_fail.report)}`:""}</div>${(x.stage.last_fail.evidence_problems&&x.stage.last_fail.evidence_problems.length)?`<div class="small" style="color:var(--warn,#c98a00)"><b>QA 報告格式不合規定（會被退回重寫）：</b>${esc(x.stage.last_fail.evidence_problems.slice(0,3).join("；"))}</div>`:""}${failureList(qn,x.stage.last_fail.reasons||[])}`:""}</div>`+
+ x.batons.map((b,i)=>{const k=qn+"||"+(b.id||"");const ap=byBat.get(k)||[];ap.forEach(a=>shown.add((a.queue||"")+"||"+(a.baton||"")));
  return `<div class="item gate"><b>${i+1}</b><div>${b.qa_of?`<span class="small">QA 檢驗 ${esc(b.qa_of)}：</span>`:""}${esc(b.id)} <span class="small">${esc(b.profile)}${b.easyeda?"・EasyEDA":""}</span>
  ${b.qa&&QAL[b.qa]?` <span class="st st-${QAL[b.qa][0]}">${QAL[b.qa][1]}</span>`:""}${b.qa_report?` <span class="small">${esc(b.qa_report)}</span>`:""}
  ${b.note?`<div class="small">${esc(b.note)}</div>`:""}</div><span class="st st-${QK[b.status]||"idle"}">${QL[b.status]||esc(b.status)}</span>
- ${ap.length?`<div class="approval-inline">${ap.map(approvalItem).join("")}</div>`:""}</div>`}).join("")+'</div>').join("");
+ ${ap.length?`<div class="approval-inline">${ap.map(approvalItem).join("")}</div>`:""}</div>`}).join("");
+ return `<details class="qcard" data-q="${esc(qn)}"${QDOPEN.has(qn)?" open":""}><summary class="item">${head}</summary>${detail}</details>`}).join("");
  // approvals whose queue has no card still have to be visible
  const orphan=APPROVALS.filter(a=>!shown.has((a.queue||"")+"||"+(a.baton||"")));
  const orphanHtml=orphan.length?`<div class="list" style="margin-bottom:12px"><div class="item"><b>其他佇列的待辦</b>
  ${orphan.map(a=>`<div class="item gate"><div><b>${esc(a.queue)}</b>　棒次 <b>${esc(a.baton)}</b> <span class="small">${esc(a.profile)}｜${esc(a.age)}｜${esc(a.baton_status||a.source)}</span></div>${approvalItem(a)}</div>`).join("")}</div></div>`:"";
  if(!QUEUES.length&&!orphan.length){el.innerHTML='<div class="list"><div class="empty">沒有進行中的佇列（近 24 小時內），也沒有待批准的事項。</div></div>';return}
  el.innerHTML=cards+orphanHtml;
+ // remember which cards the owner opened, so the 10 second redraw does
+ // not fold them shut again
+ el.querySelectorAll("details.qcard").forEach(d=>{
+  d.addEventListener("toggle",()=>{
+   const k=d.dataset.q;
+   if(d.open) QDOPEN.add(k); else QDOPEN.delete(k);
+  });
+ });
  bindApprovals(el);
+ // 2026-12-21: the failure reasons of a queue card are a drop down too.
+ bindDrafts(el);
 }
 function bindApprovals(el){
  el.querySelectorAll("button[data-file]").forEach(b=>b.addEventListener("click",async()=>{
@@ -1559,6 +2117,11 @@ let GATEMSG=null;
 const GATEMSG_TTL_MS=20000;
 // the gate lamp colour follows the same rule as the agent lamps
 function gateLamp(r){
+ // A gate whose queue is still running is red, not the yellow of
+ // "待批准". The owner asked for every "執行中" to be red
+ // (2026-12-21), and the gate cell has its own classes, so the
+ // .st-running rule does not reach it.
+ if(r.running) return "running";
  const s=(r.status||"");
  if(s.includes("已批准")) return "on";
  if(s.includes("退回")||s.includes("不通過")||s.includes("拒")) return "bad";
@@ -1588,10 +2151,15 @@ function gates(g){
   // The button sits inside the summary so it is visible without having
   // to open the cell first.
   const btn=r.startable?`<button class="btn-ok btn-gate" data-start-gate="${esc(r.gate)}" data-gate-project="${esc(cur.project)}">啟動 ${esc(r.gate)}</button>`:
-   (r.running?`<span class="small">執行中…</span>`:
-    (r.queue?`<span class="small">已有佇列</span>`:
-     (r.status.indexOf("已批准")>=0?`<span class="small">已批准</span>`:
-      (r.blocked_by?`<span class="small">需先批准 ${esc(r.blocked_by)}</span>`:""))));
+   (r.running?`<span class="small st-running-txt">執行中…</span>`:
+    // 2026-12-21 (owner): "關卡:G0 已批准 已有佇列? 不是已完成" - an
+    // approved gate reads as approved. The request file staying on disk
+    // after the gate closed is normal and must not be shown as its state.
+    // The status column already says 已批准, so no second label here.
+    (r.approved?"":
+     (r.finished?`<span class="small">已完成（產出已到位）</span>`:
+      (r.queue?`<span class="small">已有佇列</span>`:
+       (r.blocked_by?`<span class="small">需先批准 ${esc(r.blocked_by)}</span>`:"")))));
   return `<details class="mcell gcell"><summary>
    <span class="mlamp ${k}"></span>
    <span class="mrole">${esc(r.gate)}</span>
@@ -1602,11 +2170,24 @@ function gates(g){
    <div>${esc(r.name||"")}</div>
    ${r.by?`<div class="small">${esc(r.by)} ${esc(r.date||"")}</div>`:""}
    ${r.pending?`<details><summary>待確認事項</summary><pre>${fmt(r.pending)}</pre></details>`:""}
+   ${(r.failure&&r.failure.length)?failureList(r.queue||r.gate,r.failure):""}
+   ${(r.failure_report)?`<div class="small">完整 QA 報告：${esc(r.failure_report)}</div>`:""}
+   ${(r.failure&&r.failure.length)?`<div style="margin-top:8px">
+    ${r.redo_ready?`<div class="small">已備好重做派工：<b>${esc(r.redo_ready)}</b>（負責角色由前一輪的 gate request 指定）。請在「啟動佇列」按「啟動」。</div>
+     <button class="btn-gate" data-redo-gate="${esc(r.gate)}" data-gate-project="${esc(cur.project)}">重新備一份派工</button>`:
+     `<button class="btn-gate" data-redo-gate="${esc(r.gate)}" data-gate-project="${esc(cur.project)}">備好重做派工</button>
+     <div class="small">PM 會照 QA 的理由寫好一份派工（由專業角色執行）；這份派工不會自己跑，備好後在「啟動佇列」按啟動。</div>`}
+   </div>`:""}
+   ${(r.instr&&r.instr.baton)?`<div style="margin-top:8px">
+    <div class="small">${esc(r.instr.description||"這一根棒子需要你的指示，給了指示就會重跑")}</div>
+    <div style="margin-top:6px"><textarea class="inp" rows="3" data-draft="${esc(draftKey(r.queue||r.gate,r.instr.baton))}" placeholder="要給這一根棒子的指示（例：改用 X 路徑、不要動 Y、補做 Z）"></textarea></div>
+    <div style="margin-top:6px"><button class="btn-ok" data-inst="${esc(r.queue||"")}" data-baton="${esc(r.instr.baton)}">送出指示並重跑</button>
+    <span class="small" data-msg="${esc(draftKey(r.queue||r.gate,r.instr.baton))}"></span></div></div>`:""}
   </div></details>`}).join("");
  // Rebuilding the panel with innerHTML every 10 seconds replaces the
  // buttons, so a click that was aimed at "start G0" can land on whatever
  // took its place. Rebuild only when the panel really changed.
- const sig=opts+"|"+cells+"|"+(GATEMSG?(GATEMSG.text+"|"+GATEMSG.ok):"");
+ const sig=opts+"|"+cells+"|"+JSON.stringify(cur.rows.map(r=>[r.gate,r.failure,r.instr,r.redo_ready]))+"|"+(GATEMSG?(GATEMSG.text+"|"+GATEMSG.ok):"");
  if(sig===GATESIG) return;
  GATESIG=sig;
  el.innerHTML=`<div class="list" style="margin-bottom:12px">
@@ -1617,7 +2198,7 @@ function gates(g){
  ${GATEMSG?`<div class="item">${GATEMSG.ok?"<b>已完成</b>":(GATEMSG.text.startsWith("ℹ️")?"<b>已經在跑</b>":(GATEMSG.text.startsWith("正在")?"<b>處理中</b>":"<b>失敗</b>"))}<div class="small" style="white-space:pre-wrap">${esc(GATEMSG.text)}</div></div>`:""}
  <div class="matrix">${cells}</div></div>`;
  const s=el.querySelector("#gate-project");
- if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g)});
+ if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();});
  const np=el.querySelector("#new-project-go");
  if(np) np.addEventListener("click",()=>{
   const inp=el.querySelector("#new-project-name");
@@ -1627,6 +2208,58 @@ function gates(g){
   ev.preventDefault();ev.stopPropagation();
   startGate(b.dataset.startGate,b.dataset.gateProject,b);
  }));
+ // 2026-12-21 (owner): "為什麼 PM 不會自動派工?" - preparing the re-do
+ // request is a PM job; starting it is the owner's.
+ el.querySelectorAll("button[data-redo-gate]").forEach(b=>b.addEventListener("click",(ev)=>{
+  ev.preventDefault();ev.stopPropagation();
+  proposeRedo(b.dataset.redoGate,b.dataset.gateProject,b);
+ }));
+ // 2026-12-21 (owner): the gate request is started here, so the
+ // instruction box for a stuck baton lives here too.
+ el.querySelectorAll("button[data-inst]").forEach(b=>b.addEventListener("click",async()=>{
+  const qn=b.dataset.inst,bat=b.dataset.baton,key=draftKey(qn,bat);
+  const ta=el.querySelector(`textarea[data-draft="${CSS.escape(key)}"]`);
+  const msg=el.querySelector(`[data-msg="${CSS.escape(key)}"]`);
+  const txt=ta?ta.value.trim():"";
+  if(!txt){if(msg) msg.textContent="請先輸入指示";return}
+  b.disabled=true;
+  try{
+   const r=await fetch("/api/instruction",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({queue:qn,baton:bat,text:txt})});
+   const j=await r.json();
+   if(msg) msg.textContent=j.message||"";
+   if(j.ok){setTimeout(load,800)}else{b.disabled=false}
+  }catch(e){if(msg) msg.textContent="失敗："+e;b.disabled=false}
+ }));
+ bindDrafts(el);
+}
+// The page redraws every 10 seconds, so whatever the owner typed must
+// be remembered and put back. 2026-12-21: the gate panel has an
+// instruction box too, so it needs the same treatment.
+function bindDrafts(root){
+ root.querySelectorAll("textarea[data-draft]").forEach(t=>{
+  t.addEventListener("input",()=>{DRAFT[t.dataset.draft]=t.value});
+  if(DRAFT[t.dataset.draft]) t.value=DRAFT[t.dataset.draft];
+ });
+ // 2026-12-21 (owner): "可以也使用下拉選單?" - picking a reason shows
+ // that one in full, so the panel does not grow into a wall of text.
+ // The same queue can appear in more than one panel (the gate panel and
+ // the queue card), so every one of them has to follow the choice.
+ root.querySelectorAll("select[data-fail-sel]").forEach(s=>{
+  const key=s.dataset.failSel;
+  const show=()=>{
+   FAILEDGE[key]=parseInt(s.value,10)||0;
+   const full=(FAILTEXT[key]||[])[FAILEDGE[key]];
+   if(full===undefined) return;
+   // the same queue can sit in more than one panel (the gate panel and
+   // the queue card), and those panels are separate containers, so the
+   // whole document has to be updated - not just this one.
+   document.querySelectorAll(`[data-fail-body="${CSS.escape(key)}"]`).forEach(b=>{b.textContent=full});
+   document.querySelectorAll(`details.fail-all[data-fail-all="${CSS.escape(key)}"]`).forEach(d=>{d.open=false});
+  };
+  s.addEventListener("change",show);
+  show();
+ });
 }
 async function createProject(name,btn){
  if(RUNBUSY){return}
@@ -1661,6 +2294,276 @@ async function startGate(gate,proj,btn){
  btn.disabled=false; btn.textContent="啟動 "+gate;
  if(GATEMSG.ok){setTimeout(load,1200);}else{gates(GATES);}
 }
+// 2026-12-21 (owner): "為什麼 PM 不會自動派工?" - the PM prepares the
+// re-do request from the QA's own reasons; the owner starts it.
+async function proposeRedo(gate,proj,btn){
+ if(RUNBUSY){return}
+ RUNBUSY=true;
+ btn.disabled=true; btn.textContent="備好中…";
+ try{
+  const r=await fetch("/api/gate/redo",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:proj,gate:gate})});
+  const j=await r.json();
+  GATEMSG={text:(j.message||""),ok:!!j.ok,at:Date.now()};
+ }catch(e){ GATEMSG={text:"失敗："+e,ok:false,at:Date.now()}; }
+ RUNBUSY=false;
+ btn.disabled=false; btn.textContent="備好重做派工";
+ if(GATEMSG.ok){setTimeout(load,1200);}else{gates(GATES);}
+}
+// ------------------------------------------------------------ G6 box
+// 2026-12-21 (owner): "可在 WEB GUI 做完全部 G0~G6". G0-G5 already run
+// from this page. G6 is the gate that spends the owner's money, so the
+// owner decided that approving it here needs a one-time confirmation
+// code the PM hands over.
+//
+// The box only shows when there is something to do: G6 is approved, or
+// its review pack exists, or a code is waiting. Otherwise the section
+// is hidden - an empty box on the page is just noise.
+let G6MSG=null, G6SIG=null, G6CODE="";
+function g6Box(st){
+ const sec=document.getElementById("g6sec");
+ const el=document.getElementById("g6");
+ if(!sec||!el) return;
+ if(!st){sec.hidden=true;el.innerHTML="";G6SIG=null;return}
+ const pack=st.review_pack||{};
+ const show=st.approved||pack.exists||st.code_state==="ready";
+ if(!show){sec.hidden=true;el.innerHTML="";G6SIG=null;return}
+ sec.hidden=false;
+ const codeState=st.code_state||"";
+ const codeNote=codeState==="ready"?"一次性確認碼已備妥（PM 產生）":
+  (codeState==="used"?"確認碼已用過":"尚未產生確認碼");
+ const packBox=pack.exists?
+  `<details><summary>審核包：${esc(pack.name||"")}</summary><pre>${esc(pack.text||"")}</pre></details>`:
+  `<div class="small">⚠ 還沒有審核包（reviews/gate_review_G6_*.md），不能批准。</div>`;
+ const blocker=st.prev_gate_ok?"":`<div class="small">⚠ 前一關 G5 還沒批准，不能先批准 G6。</div>`;
+ const body=st.approved?
+  `<div class="item"><b>G6 已批准</b>　狀態：${esc(st.status||"")}
+   <button class="btn btn-warn" data-g6-revoke="1">撤銷 G6 批准</button></div>`:
+  `<div class="item">
+   <div>狀態：${esc(st.status||"待批准")}　${esc(codeNote)}</div>
+   ${blocker}
+   ${packBox}
+   <div style="margin-top:10px">
+    <input class="inp" id="g6-code" placeholder="輸入一次性確認碼" style="max-width:200px" value="${esc(G6CODE)}">
+    <button class="btn btn-ok" data-g6-approve="1"${st.prev_gate_ok&&pack.exists?"":" disabled"}>批准 G6（花錢下單）</button>
+    <button class="btn" data-g6-code="1">產生一次性確認碼</button>
+   </div>
+  </div>`;
+ const sig=JSON.stringify([st.status,st.approved,codeState,pack.name,G6MSG?G6MSG.text:""]);
+ if(sig===G6SIG) return;
+ G6SIG=sig;
+ el.innerHTML=`<div class="list">${body}
+  ${G6MSG?`<div class="item"><div class="small" style="white-space:pre-wrap">${esc(G6MSG.text)}</div></div>`:""}
+ </div>`;
+ const codeInp=el.querySelector("#g6-code");
+ if(codeInp){
+  codeInp.addEventListener("input",()=>{G6CODE=codeInp.value});
+ }
+ const ap=el.querySelector("[data-g6-approve]");
+ if(ap) ap.addEventListener("click",()=>g6Approve(ap));
+ const mk=el.querySelector("[data-g6-code]");
+ if(mk) mk.addEventListener("click",()=>g6MakeCode(mk));
+ const rv=el.querySelector("[data-g6-revoke]");
+ if(rv) rv.addEventListener("click",()=>g6Revoke(rv));
+}
+async function g6Approve(btn){
+ if(RUNBUSY) return;
+ const code=(document.getElementById("g6-code")||{}).value||"";
+ if(!code.trim()){G6MSG={text:"請先輸入一次性確認碼"};g6Box(G6STATE);return}
+ RUNBUSY=true; btn.disabled=true; btn.textContent="批准中…";
+ try{
+  const r=await fetch("/api/g6/approve",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:GATE_SEL,code:code})});
+  const j=await r.json();
+  G6MSG={text:(j.ok?"✔ ":"✘ ")+(j.message||"")};
+  if(j.ok) G6CODE="";
+ }catch(e){ G6MSG={text:"失敗："+e}; }
+ RUNBUSY=false;
+ g6Box(G6STATE);
+ setTimeout(load,1200);
+}
+async function g6MakeCode(btn){
+ if(RUNBUSY) return;
+ RUNBUSY=true; btn.disabled=true; btn.textContent="產生中…";
+ try{
+  const r=await fetch("/api/g6/code",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:GATE_SEL})});
+  const j=await r.json();
+  G6MSG={text:(j.ok?("一次性確認碼（用一次就失效）："+j.code):("✘ "+(j.message||"")))};
+ }catch(e){ G6MSG={text:"失敗："+e}; }
+ RUNBUSY=false;
+ g6Box(G6STATE);
+ setTimeout(load,1200);
+}
+async function g6Revoke(btn){
+ if(RUNBUSY) return;
+ RUNBUSY=true; btn.disabled=true; btn.textContent="撤銷中…";
+ try{
+  const r=await fetch("/api/g6/revoke",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:GATE_SEL})});
+  const j=await r.json();
+  G6MSG={text:(j.ok?"✔ ":"✘ ")+(j.message||"")};
+ }catch(e){ G6MSG={text:"失敗："+e}; }
+ RUNBUSY=false;
+ g6Box(G6STATE);
+ setTimeout(load,1200);
+}
+// ------------------------------------------------------------ talk to the PM
+// 2026-12-21 (owner): "為何不跟你一樣有一輸入窗？" - the page could ask
+// the owner questions but the owner had no way to answer in his own
+// words. This box is always there: it is a normal chat box, not a
+// form that appears only when there are questions.
+//
+// The text is kept in PMDRAFT so the 10 second refresh never eats what
+// the owner is typing.
+const PMDRAFT={key:""};
+// the chat log for this page view (the PM side keeps the real history
+// in its own session)
+// 2026-12-21 (owner): "跟 PM 說話:有清除機制嗎不然會很長喔" - the log
+// must not grow without bound. Two limits: the page keeps only the
+// last PMKEEP messages, and the PM's own session is reset when the
+// owner clears the box (that session had grown to 58 messages and 33
+// tool calls, which made every answer slower).
+const PMKEEP=20;
+let PMCHAT=[];
+function pmChatBox(){
+ const el=document.getElementById("pmchat");
+ if(!el) return;
+ if(!PMCHAT.length){ el.innerHTML=""; return; }
+ el.innerHTML=PMCHAT.map(m=>`<div class="item"><div class="small"><b>${m.who==="me"?"老闆":"PM"}</b>　${esc(m.at||"")}${m.kind==="queued"?"　（已排入佇列）":""}</div>
+ <div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("");
+}
+function pmChatPush(m){
+ PMCHAT.push(m);
+ while(PMCHAT.length>PMKEEP) PMCHAT.shift();
+ pmChatBox();
+}
+// 2026-12-22 (owner): "為什麼這裡問 PM 不行，要用別的方式" - the chat
+// box could only be used to ask. Two modes now: "chat" (talk only) and
+// "dispatch" (the PM does the job, but may not start a gate - that
+// stays the owner's button).
+let PMMODE="chat";
+function pmMode(m){
+ PMMODE=m;
+ document.querySelectorAll("[data-pm-mode]").forEach(b=>{
+  b.classList.toggle("btn-ok", b.dataset.pmMode===m);
+ });
+ const hint=document.getElementById("pmmodehint");
+ if(hint) hint.textContent = m==="dispatch"
+  ?"目前是「交辦工作」：PM 會真的做事、可以備派工，但不會自己啟動關卡或佇列。"
+  :"目前是「問 PM」：PM 只回話，不動手。";
+ const ta=document.getElementById("pmtext");
+ if(ta) ta.placeholder = m==="dispatch"
+  ?"要 PM 做什麼（例：把 G1 的兩份交付物改到能過 QA，派工給 rd）"
+  :"直接寫給 PM 的話（例：G2 的審核包我看過了，可以往下走）";
+}
+function pmSetup(){
+ const ta=document.getElementById("pmtext");
+ const btn=document.querySelector("[data-pm-send]");
+ const clr=document.querySelector("[data-pm-clear]");
+ const chk=document.querySelector("[data-channel-check]");
+ if(!ta||!btn) return;
+ if(ta.value!==PMDRAFT.key && PMDRAFT.key!=="") ta.value=PMDRAFT.key;
+ // 2026-12-22: the channel check button is static HTML now, so it is
+ // bound once by agents(). It used to be bound here as well, which
+ // meant two listeners on the same button -> one click ran the check
+ // twice.
+ if(chk&&chk.dataset.bound!=="1"){
+  chk.dataset.bound="1";
+ }
+ // 2026-12-22: the mode buttons are static HTML, so they survive the
+ // re-draw - but they still have to be bound once.
+ document.querySelectorAll("[data-pm-mode]").forEach(b=>{
+  if(b.dataset.bound==="1") return;
+  b.dataset.bound="1";
+  b.addEventListener("click",()=>pmMode(b.dataset.pmMode));
+ });
+ pmMode(PMMODE);
+ if(btn.dataset.bound==="1") return;
+ btn.dataset.bound="1";
+ ta.addEventListener("input",()=>{PMDRAFT.key=ta.value;});
+ btn.addEventListener("click",()=>pmSend(btn));
+ if(clr&&clr.dataset.bound!=="1"){
+  clr.dataset.bound="1";
+  clr.addEventListener("click",()=>pmClear(clr));
+ }
+}
+async function channelCheck(btn){
+ // 2026-12-22 (owner): "按下去... -> 沒有回應"
+ // The old code shared RUNBUSY with every other action. A PM reply
+ // takes ~45 s, so pressing this while one was in flight hit
+ // "if(RUNBUSY) return;" and the button did nothing at all, with no
+ // message. The channel check has its own flag now, and it says so.
+ // 2026-12-22 (later): the button itself used to live inside #agents,
+ // which is re-drawn every 10 s. A click on the detached old element
+ // did nothing. The button now lives in static HTML; here we only
+ // update its label and the result span.
+ if(CHKBUSY){ chkShow("檢查進行中，請稍候…"); return; }
+ CHKBUSY=true;
+ chkShow("正在問每個 Agent 一句話，六個約 10～20 秒…");
+ try{
+  const r=await fetch("/api/channels/check",{method:"POST",
+   headers:{"Content-Type":"application/json"},body:JSON.stringify({})});
+  const j=await r.json();
+  const list=(j.channels||[]).map(c=>
+   `${c.ok?"✔":"✘"} ${c.profile}：${c.ok?(c.reply||"有回應").slice(0,40):c.why}`);
+  chkShow(`可收活 ${j.alive||0} / ${j.total||0}<br>`+list.map(t=>esc(t)).join("<br>"));
+ }catch(e){ chkShow("失敗："+esc(String(e))); }
+ CHKBUSY=false;
+ // the label is written by chkShow() while CHKBUSY is still true, so
+ // the button would keep saying "檢查中…". Fix it now that we are done.
+ const b=document.querySelector("[data-channel-check]");
+ if(b) b.textContent="檢查各 Agent 通道是否可收活";
+}
+function chkShow(html){
+ CHKNOTE=html;
+ const n=document.getElementById("chcheck");
+ if(n) n.innerHTML=html;
+ const b=document.querySelector("[data-channel-check]");
+ if(b) b.textContent=CHKBUSY?"檢查中…":"檢查各 Agent 通道是否可收活";
+}
+async function pmClear(btn){
+ if(RUNBUSY) return;
+ RUNBUSY=true; btn.disabled=true; btn.textContent="清除中…";
+ try{
+  const r=await fetch("/api/pm/clear",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:GATE_SEL})});
+  const j=await r.json();
+  PMCHAT=[];
+  pmChatBox();
+  const note=document.getElementById("pmnote");
+  if(note) note.textContent=(j.ok?"✔ 對話已清除。":"✘ "+(j.message||"清除失敗"));
+ }catch(e){ const note=document.getElementById("pmnote"); if(note) note.textContent="失敗："+e; }
+ RUNBUSY=false; btn.disabled=false; btn.textContent="清除對話";
+}
+async function pmSend(btn){
+ if(RUNBUSY) return;
+ const ta=document.getElementById("pmtext");
+ const note=document.getElementById("pmnote");
+ const text=(ta||{}).value||"";
+ if(!text.trim()){ if(note) note.textContent="訊息是空的。"; return; }
+ RUNBUSY=true; btn.disabled=true;
+ btn.textContent=PMMODE==="dispatch"?"PM 做事中…":"PM 回覆中…";
+ if(note) note.textContent=PMMODE==="dispatch"
+  ?"PM 正在做事，可能要幾分鐘…":"PM 正在回答，請稍候…";
+ // show the owner's own words straight away
+ pmChatPush({who:"me",text:text,at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
+ try{
+  const r=await fetch("/api/pm/message",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({project:GATE_SEL,text:text,mode:PMMODE})});
+  const j=await r.json();
+  if(j.ok){
+   pmChatPush({who:"pm",text:j.message||"",kind:j.kind||"chat",
+    at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
+   PMDRAFT.key=""; if(ta) ta.value="";
+   if(note) note.textContent=(j.kind==="queued"?"⚠ 已排入佇列，PM 下一輪會回覆。":"✔ PM 已回覆。");
+  }else{
+   pmChatPush({who:"pm",text:"✘ "+(j.message||"送出失敗"),at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
+   if(note) note.textContent="✘ "+(j.message||"");
+  }
+ }catch(e){ if(note) note.textContent="失敗："+e; }
+ RUNBUSY=false; btn.disabled=false; btn.textContent="送出給 PM";
+}
 function host(h){
  const o=h.easyeda_owners.length?h.easyeda_owners.map(x=>`pid ${x.pid}`).join("、"):"沒有";
  const F=h.features||{};
@@ -1672,6 +2575,91 @@ function host(h){
  ${h.bridge?`<div class="item">easyeda-api bridge：${esc(h.bridge.status)}　EasyEDA 已連線：${h.bridge.eda_connected?"是":"否"}（視窗 ${h.bridge.windows??0}）</div>`:""}
  ${h.heartbeat?`<div class="item">heartbeat：${esc(h.heartbeat)}</div>`:""}
  ${h.other_host?`<div class="item">${esc(h.other_host)}</div>`:""}</div>`;
+}
+// ------------------------------------------------------------ answer form
+// 2026-12-21: the owner asked "web 要填在那？" - the questions were
+// listed on the page but there was nowhere to type the answers. The
+// form lives in its own section at the top of the page, because the
+// owner has to scroll a long way to reach the progress panel.
+const ANSWERDRAFT={};
+function answerBox(P){
+ const el=document.getElementById("answerbox");
+ const sec=document.getElementById("answersec");
+ if(!el||!sec) return;
+ // collect the questions of every queue that is waiting for answers
+ const groups={};
+ (P||[]).forEach(p=>{
+  (p.asks&&p.asks.now||[]).forEach(a=>{
+   if(!a.queue) return;                    // only queue questions
+   const k=a.queue+"||"+a.gate;
+   (groups[k]=groups[k]||{queue:a.queue,gate:a.gate,items:[]}).items.push(a);
+  });
+ });
+ const keys=Object.keys(groups);
+ // 2026-12-21: the owner asked for the original behaviour - when there
+ // is nothing to answer, the whole "回答問題" section is not on the
+ // page at all. It comes back when a question is waiting, and it goes
+ // away again once the last question is answered.
+ if(!keys.length){
+  el.innerHTML="";
+  sec.hidden=true;
+  return;
+ }
+ sec.hidden=false;
+ el.innerHTML=keys.map(k=>{
+  const g=groups[k];
+  const rows=g.items.map(a=>{
+   const dk=g.queue+"||"+g.gate+"||"+a.id;
+   const cur=ANSWERDRAFT[dk]!==undefined?ANSWERDRAFT[dk]:"";
+   // 2026-12-21: the owner asked to go back to the original method -
+   // a dropdown. The question and its plans are printed here: the
+   // plans are the options of the dropdown.
+   const opts=(a.options&&a.options.length)
+    ? `<select class="inp" data-answer="${esc(dk)}">`+
+      `<option value="">（不回答，維持待確認）</option>`+
+      a.options.map(o=>`<option value="${esc(o)}"${cur===o?" selected":""}>${esc(o)}</option>`).join("")+
+      `</select>`
+    : `<textarea class="inp" rows="2" data-answer="${esc(dk)}" placeholder="輸入答案（留空＝維持待確認）">${esc(cur)}</textarea>`;
+   const sug=(a.suggest)?`<div class="small">PM 建議：${esc(a.suggest)}</div>`:"";
+   return `<div class="aq"><div class="aq-t"><b>${esc(a.id)}</b> ${esc(a.text)}</div>${opts}${sug}</div>`;
+  }).join("");
+  // 2026-12-21: the owner confirmed that an answered question must
+  // disappear from the page ("回答完會消失嗎？" → yes). So there is no
+  // list of answered questions here - only the ones still waiting.
+  return `<div class="list" style="margin-bottom:12px"><div class="item">`+
+   `<b>${esc(g.queue)} / ${esc(g.gate)}：${g.items.length} 題等你回答</b>`+
+   `<div class="small">問題與方案都列在下面，直接在選單中挑選即可。</div>`+
+   `<div style="margin-top:6px">${rows}</div>`+
+   `<div style="margin-top:10px"><button class="btn-ok" data-submit-answers="${esc(g.queue)}" data-submit-gate="${esc(g.gate)}">送出答案並繼續跑</button>`+
+   `<span class="small" id="ansmsg-${esc(g.queue)}-${esc(g.gate)}"></span></div>`+
+   `</div></div>`;
+ }).join("");
+ // keep what the owner typed across the 10s refresh
+ el.querySelectorAll("[data-answer]").forEach(f=>{
+  f.addEventListener("input",()=>{ANSWERDRAFT[f.dataset.answer]=f.value;});
+  f.addEventListener("change",()=>{ANSWERDRAFT[f.dataset.answer]=f.value;});
+ });
+ el.querySelectorAll("[data-submit-answers]").forEach(b=>{
+  b.addEventListener("click",()=>submitAnswers(b.dataset.submitAnswers,b.dataset.submitGate,b));
+ });
+}
+async function submitAnswers(queue,gate,btn){
+ const payload={queue:queue,gate:gate,answers:{}};
+ document.querySelectorAll("[data-answer]").forEach(f=>{
+  const dk=f.dataset.answer||"";
+  if(!dk.startsWith(queue+"||"+gate+"||")) return;
+  payload.answers[dk.split("||").pop()]=f.value;
+ });
+ btn.disabled=true;
+ const msg=document.getElementById("ansmsg-"+queue+"-"+gate);
+ try{
+  const r=await fetch("/api/answers",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify(payload)});
+  const j=await r.json();
+  if(msg) msg.textContent=(j.ok?"✔ ":"✘ ")+(j.message||"");
+  if(j.ok){Object.keys(ANSWERDRAFT).forEach(k=>{if(k.startsWith(queue+"||")) delete ANSWERDRAFT[k]});}
+  else btn.disabled=false;
+ }catch(e){ if(msg) msg.textContent="✘ 送出失敗："+e; btn.disabled=false; }
 }
 function progress(P){
  const el=document.getElementById("progress");
@@ -1690,7 +2678,13 @@ function progress(P){
    ${r.asks?`<div>${st("answer")} ${esc(r.asks)}</div>`:""}<pre class="view">${esc(r.text)}</pre></div>`).join("")+`</details></div>`:"";
   const A=p.asks||{now:[],sw:[],later:[]};
   const DL={hw:"電路圖（HW）",sw:"韌體（SW）",pcb:"PCB（G3）",mech:"機構（G4）",other:"其他"};
-  const li=a=>`<div>・${esc(a.text)} <span class="small">${esc(a.from)}</span></div>`;
+  // 2026-12-22 (owner): a QA reason that needs the owner's decision can
+  // be a long paragraph, so it is shown as a short headline with the
+  // full text behind a click. The other asks stay one line each.
+  const li=a=>a.kind==="decision"
+   ? `<details class="ask-decision"><summary><span class="ask-badge">要你裁示</span>第 ${a.item}/${a.total} 項失敗原因 <span class="small">${esc(a.from||"")}</span></summary>
+      <div class="ask-decision-body">${esc(a.text)}</div></details>`
+   : `<div>・${esc(a.text)} <span class="small">${esc(a.from)}</span></div>`;
   const asks=p.active?`<div class="item"><b>現在要你回答（${esc(p.gate_label)}，只列這一關的問題）</b>${A.now.length?A.now.map(li).join(""):'<div class="small">沒有</div>'}</div>
   ${A.sw.length?`<div class="item"><b>需求與韌體（SW）要提供的資料</b>${A.sw.map(li).join("")}</div>`:""}
   ${A.later.length?`<div class="item"><details><summary>之後的關卡才需要回答（${A.later.length} 項，現在先不用管）</summary>${A.later.map(a=>`<div>・${esc(a.text)} <span class="small">${esc(DL[a.domain]||a.domain)}／${esc(a.from)}</span></div>`).join("")}</details></div>`:""}`:"";
@@ -1700,14 +2694,69 @@ function progress(P){
 async function load(){
  try{const r=await fetch("/api/status.json",{cache:"no-store"});const d=await r.json();
   document.getElementById("meta").textContent="更新於 "+tm(d.generated_at)+"，每 10 秒自動更新";
-  await loadApprovals();progress(d.progress);agents(d.agents);queues(d.queues||[]);gates(d.gates);host(d.host);
+  await loadApprovals();progress(d.progress);answerBox(d.progress);agents(d.agents);queues(d.queues||[]);gates(d.gates);host(d.host);
+  pmSetup();
+  await loadG6();
  }catch(e){document.getElementById("meta").textContent="讀取失敗："+e}
+}
+// G6's state comes from its own endpoint, because it needs the review
+// pack text and the confirmation code state - neither of which belongs
+// in the general status payload.
+let G6STATE=null;
+async function loadG6(){
+ try{
+  const proj=GATE_SEL;
+  if(!proj){g6Box(null);return}
+  const r=await fetch("/api/g6/status?project="+encodeURIComponent(proj),{cache:"no-store"});
+  if(!r.ok){g6Box(null);return}
+  const j=await r.json();
+  G6STATE=j.g6||null;
+  g6Box(G6STATE);
+ }catch(e){ g6Box(null); }
 }
 load();loadRequests();setInterval(load,10000);setInterval(loadRequests,30000);
 """
 
 
 AUTH_FILE = Path.home() / ".config" / "orgarch-status" / "auth.json"
+# The shared secret between this service and gate_approve.py's web
+# channel. It proves that a "web-approve" request really came from this
+# service and not from somebody who found the script. It lives next to
+# the login file: outside the repo, mode 0600.
+WEB_SECRET_FILE = Path.home() / ".config" / "orgarch-status" / "web_gate_secret"
+
+
+def load_web_secret() -> str:
+    """The shared secret, from the file first and the environment second.
+
+    The file is what survives a restart: the watchdog starts this
+    service from a crontab, which carries no environment of its own.
+    """
+    val = (os.environ.get("ORGARCH_WEB_GATE_SECRET") or "").strip()
+    if val:
+        return val
+    try:
+        return WEB_SECRET_FILE.read_text(encoding="utf-8").strip()
+    except Exception:
+        return ""
+
+
+def ensure_web_secret() -> str:
+    """Read the secret, or make one if there is none yet."""
+    val = load_web_secret()
+    if val:
+        return val
+    val = secrets.token_hex(24)
+    try:
+        WEB_SECRET_FILE.parent.mkdir(parents=True, exist_ok=True)
+        os.chmod(WEB_SECRET_FILE.parent, 0o700)
+        tmp = WEB_SECRET_FILE.with_suffix(".tmp")
+        tmp.write_text(val, encoding="utf-8")
+        os.chmod(tmp, 0o600)
+        tmp.replace(WEB_SECRET_FILE)
+    except Exception:
+        pass
+    return val
 
 
 def _load_auth() -> dict | None:
@@ -1853,6 +2902,26 @@ class Handler(BaseHTTPRequestHandler):
         if u.path == "/api/requests.json":
             return self._send(200, json.dumps(qc.describe_requests(), ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
+        if u.path == "/api/g6/status":
+            # 2026-12-21 (owner): G6 has to be doable from the web too.
+            # The page needs the review pack, whether a one-time code is
+            # waiting, and whether the gate is already approved - so it
+            # never shows a button that cannot work. This one only reads.
+            q = urllib.parse.parse_qs(u.query)
+            project = (q.get("project", [""])[0] or "").strip()
+            if not project or not qc.QUEUE_RE.match(project):
+                return self._send(400, json.dumps({"ok": False, "message": "專案名不合法"},
+                                                 ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            try:
+                st = qc.g6_web_status(project)
+            except Exception as e:
+                return self._send(500, json.dumps({"ok": False, "message": f"讀取 G6 狀態失敗：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            return self._send(200, json.dumps({"ok": True, "g6": st},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
         return self._send(404, b"not found", "text/plain; charset=utf-8")
 
     def do_POST(self):
@@ -1907,17 +2976,159 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
                                               ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
-        if u.path == "/api/instruction":
+        if u.path == "/api/gate/redo":
+            # 2026-12-21 (owner): "為什麼 PM 不會自動派工?" - the PM
+            # prepares the re-do request, the owner starts it.
             try:
                 n = int(self.headers.get("Content-Length") or 0)
                 body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
             except Exception as e:
                 return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.propose_redo_dispatch(str(body.get("project", "")),
+                                                  str(body.get("gate", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/answers":
+            # 2026-12-21: the owner asked "web 要填在那？" - the answer
+            # form on the page posts here. The answers are saved in the
+            # format relay_queue.py expects and the queue is resumed.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            queue = str(body.get("queue", ""))
+            gate = str(body.get("gate", ""))
+            answers = body.get("answers")
+            if not isinstance(answers, dict):
+                answers = {}
+            code, msg = qc.answer_questions(queue, gate, answers)
+            if code == 200 and body.get("resume", True):
+                rcode, rmsg = qc.resume_after_answers(queue)
+                if rcode != 200:
+                    msg = f"{msg}（但佇列沒有重新啟動：{rmsg}）"
+                else:
+                    msg = f"{msg}；{rmsg}"
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/pm/message":
+            # 2026-12-21 (owner): "為何不跟你一樣有一輸入窗？" - the page
+            # had no way to talk to the PM. The PM gateway's api_server
+            # answers right now, so the reply comes back in this response.
+            # If the api_server is down the message falls back to the
+            # queue and the page says so.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg, kind = qc.pm_message(str(body.get("project", "")),
+                                            str(body.get("text", "")),
+                                            str(body.get("mode", "chat")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg, "kind": kind},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/pm/clear":
+            # 2026-12-21 (owner): "跟 PM 說話:有清除機制嗎不然會很長喔"
+            # Clears the page log AND the PM's own session, which had
+            # grown to 58 messages and 33 tool calls.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.pm_clear_chat(str(body.get("project", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/channels/check":
+            # 2026-12-22 (owner): "先完成" - the rd gateway had a failed
+            # restart and nobody had checked whether the agents can still
+            # take work. Each profile gets one short message and the
+            # answer is thrown away; nothing is written into the project.
+            try:
+                chans = qc.check_all_channels()
+            except Exception as e:
+                return self._send(500, json.dumps({"ok": False, "message": redact(str(e))},
+                                                 ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            return self._send(200, json.dumps(
+                {"ok": True, "channels": chans,
+                 "alive": sum(1 for c in chans if c.get("ok")),
+                 "total": len(chans)}, ensure_ascii=False).encode(),
+                "application/json; charset=utf-8")
+        if u.path == "/api/g6/code":
+            # PM side: make the one-time confirmation code. The code is
+            # shown once and is not written into the audit log.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.g6_make_code(str(body.get("project", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg,
+                                                "code": msg if code == 200 else ""},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/g6/approve":
+            # Owner side: approve G6 with the one-time confirmation code.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.g6_web_approve(str(body.get("project", "")),
+                                          str(body.get("code", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/g6/revoke":
+            # Owner side: take the G6 approval back.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.g6_web_revoke(str(body.get("project", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg},
+                                              ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/instruction":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
             code, msg = send_instruction(str(body.get("queue", "")), str(body.get("baton", "")),
                                          str(body.get("text", "")))
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
-                                              ensure_ascii=False).encode(),
+                                                ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/chain":
+            # Owner side: see where an authorised chain stands.
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            cid = str(body.get("chain", ""))
+            if not cid:
+                return self._send(200, json.dumps({"ok": True, "chains": qc.list_chains()},
+                                                  ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            prog = qc.chain_progress(cid)
+            return self._send(200, json.dumps(prog, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         self._send(405, b"read-only", "text/plain; charset=utf-8")
 
@@ -1933,6 +3144,10 @@ def main():
     a = ap.parse_args()
     if a.set_password:
         return set_password(a.set_password)
+    # The G6 approval channel needs the shared secret. Making it here
+    # means a fresh install works without anyone setting it by hand, and
+    # a restart keeps the same value.
+    ensure_web_secret()
     if a.once:
         print(json.dumps(snapshot(), ensure_ascii=False, indent=1))
         return

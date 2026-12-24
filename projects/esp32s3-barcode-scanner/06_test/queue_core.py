@@ -16,20 +16,53 @@ The PM writes request files but cannot start them.
 """
 from __future__ import annotations
 
+import concurrent.futures
 import importlib.util
 import json
 import os
 import re
 import shutil
 import subprocess
+import sys
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
 STATE_DIR = ROOT / "logs" / "queue"
+QUESTIONS_DIR = STATE_DIR / "questions"
+ANSWERS_DIR = STATE_DIR / "answers"
 PENDING_DIR = STATE_DIR / "pending"
 REQUESTS_DIR = STATE_DIR / "requests"
+# 2026-12-24 (owner): "為什麼都沒刪除，這樣資訊很亂". The queue folder
+# had grown into one flat pile: 20 state files and 16 request files of
+# every age, all in the same directory, so the owner could not tell
+# which ones were still work.
+#
+# The files are NOT deleted - they are the QA and audit trail. They are
+# MOVED into a layout that says what they are:
+#
+#   logs/queue/<name>.state.json      a queue that can still run
+#   logs/queue/requests/<id>.json      a request that can still be started
+#   logs/queue/archive/<name>/...     a finished or superseded queue
+#     ├── state.json      the state as it was when the queue finished
+#     ├── request.json    the request it was started from
+#     ├── qa/*.json       the QA verdicts of that run
+#     ├── runs/*.log      the runner log and the baton logs
+#     └── MANIFEST.json   what was moved and where it came from
+#
+# The archive is a MOVE, not a deletion: every byte stays on disk and
+# stays readable, it just stops sitting in the working directory next to
+# the live queues.
+ARCHIVE_DIRNAME = "archive"
+QA_DIR = STATE_DIR / "qa"
 QUEUE_SCRIPT = ROOT / "tools" / "scripts" / "relay_queue.py"
+# 2026-12-21: the runner is started through this wrapper, which retries a
+# queue that died on an API-layer transient fault (the anthropic SDK's
+# content_block mismatch killed gate-barcode-scanner-ms7a37-g0 twice).
+# It lives in the project because tools/scripts/ is off limits to this role.
+RETRY_RUNNER = ROOT / "projects" / "esp32s3-barcode-scanner" / "06_test" / "queue_runner_with_retry.py"
 API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"
 AUDIT_FILE = STATE_DIR / "approvals_audit.jsonl"
 RESUME_LOG = STATE_DIR / "resume_audit.jsonl"
@@ -94,19 +127,698 @@ assert list(GATE_TABLE) == GATE_TABLE_ORDER
 GATE_DELIVERABLES = {
     "G0": [("00_requirements", "product_spec", "產品規格草稿"),
            ("reviews", "gate_review_G0", "給老闆的審核包")],
-    "G1": [("01_research", "architecture", "電路架構與選型說明"),
-           ("reviews", "gate_review_G1", "給老闆的審核包")],
+    # 2026-12-22: the G1 file names here were never the ones on disk.
+    # The two deliverables that exist (and that the QA verdict is about)
+    # are:
+    #   01_research/drafts/g1_part_selection_v0.1_20261221.md
+    #   02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md
+    # The gate plan (logs/dispatch/queue_..._G1_plan.md §3.1/§3.2) and
+    # GATES.md's evidence column both name those two. Building the
+    # request from "architecture_v0.1_<today>.md" would have told the
+    # agent to write two new files and left the two skeletons in place -
+    # the QA would then have checked the skeletons again.
+    "G1": [("01_research/drafts", "g1_part_selection", "元件選型報告"),
+           ("02_schematic/drafts", "g1_circuit_architecture", "電路架構報告")],
+    # 2026-12-23 09:40: G2's first two runs produced the schematic in
+    # EasyEDA (8 pages, real netlist + ERC calls) but nothing on disk, and
+    # the review pack was never written, so the runner saw "no output".
+    # The read-back file is a deliverable of its own now: it is the only
+    # proof that the drawing was actually read back and checked, and
+    # naming it in produces means the runner refuses to pass a gate
+    # whose netlist was never saved.
+    #
+    # 2026-12-23 09:50: the review pack (reviews/gate_review_G2_*.md)
+    # is NOT in this list, and that is deliberate. relay_queue.py gives
+    # the whole produces list to the WORK baton (line 1020), so putting
+    # the review pack here makes the rd role responsible for writing the
+    # PM's review pack - and the runner then fails the work baton when
+    # it is missing. G1 works because its produces are the two technical
+    # documents only; the PM writes the review pack in the review baton.
     "G2": [("02_schematic", "schematic", "原理圖與 ERC 結果"),
-           ("reviews", "gate_review_G2", "給老闆的審核包")],
-    "G3": [("03_pcb", "pcb", "PCB layout 與 DRC 結果"),
-           ("reviews", "gate_review_G3", "給老闆的審核包")],
-    "G4": [("04_mechanical", "mechanical", "機構與干涉檢查結果"),
-           ("reviews", "gate_review_G4", "給老闆的審核包")],
-    "G5": [("07_manufacturing", "manufacturing", "製造一致性檢查結果"),
-           ("reviews", "gate_review_G5", "給老闆的審核包")],
+           ("02_schematic/drafts", "g2_readback_all_pins", "EasyEDA 讀回網表與 ERC 結果")],
+    # 2026-12-24: G3-work-1 ran 30 min and was cut off with "沒有產出:
+    # 03_pcb/pcb_v0.1_20261224.md". ms7a37-product may only write
+    # 03_pcb/drafts/ (gen_agents.py write_dirs), and its skeleton is at
+    # 03_pcb/drafts/pcb_v0.1_20261224.md. Point at the folder the role can
+    # write instead of widening its write roots or the shell deny list.
+    "G3": [("03_pcb/drafts", "pcb", "PCB layout 與 DRC 結果")],
+    "G4": [("04_mechanical", "mechanical", "機構與干涉檢查結果")],
+    "G5": [("07_manufacturing", "manufacturing", "製造一致性檢查結果")],
+    # G6's owner is the PM, so the review pack is its own work product.
     "G6": [("reviews", "gate_review_G6", "給老闆的審核包")],
 }
 GATE_ORDER = ["G0", "G1", "G2", "G3", "G4", "G5", "G6"]
+
+
+# 2026-12-22: what a gate's work baton must do on top of the generic
+# instructions.
+#
+# G1 was run three times and failed the same way three times:
+#
+#   G1-work-3   12m36s   沒有產出
+#   G1-work-4   17m10s   沒有產出
+#   G1-work-5   24m32s   沒有產出
+#
+# The agent's own output file says why: "本回合工具呼叫已用盡，兩份必交
+# 交付物尚未寫入". The research was done - every part number, I2C
+# address, peak-current number and pin note in that file cites a source
+# file and a line number - but the agent kept researching instead of
+# transcribing, and the baton ended with an empty deliverable.
+#
+# So the baton is told what is already on disk and what to do with it.
+# It does NOT forbid new lookups: if something is genuinely missing it
+# may look it up, but it must write the document FIRST and research only
+# what the document still lacks.
+GATE_WORK_EXTRA = {
+    "G1": (
+        "\n【這一棒是「轉寫」，不是「重新查證」】\n"
+        "前三次執行（12m36s／17m10s／24m32s）都是同一個原因失敗：查證做完了，"
+        "但還沒把內容寫進交付物就超出了工具呼叫上限。\n"
+        "查證成果已經在下面這些地方，不要重做：\n"
+        "- logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt"
+        "（上一次執行的完整查證結果，每個料號都帶來源檔與行號）\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin10.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_full.txt\n"
+        "請照這個順序做：\n"
+        "1. 先讀 07_G1-work-5.output.txt 與本關計畫。\n"
+        "2. **先寫檔**：用 write_file 把兩份交付物整份寫出來（不要小修小補、"
+        "不要用 patch 改骨架），把查證到的內容逐節填進 §1～§12。\n"
+        "3. 寫完再回頭看有沒有哪一節還是空的或標著「骨架，待補」；"
+        "只有那些地方才需要補查。\n"
+        "4. 檔案寫完之前，不要做任何其他查詢。工具呼叫要留給寫檔。\n"
+        "5. 查不到或不確定的，照舊寫「未驗證（查無結果）」並註明已查過哪裡。\n"
+        "6. MAX17048 的封裝已由老闆裁示（D-024：8-Lead TDFN-EP，"
+        "2.0mm × 2.0mm × 0.75mm、腳距 0.5mm），直接採用，不要再列為待裁示事項。\n"
+        "7. TPS63020 的 VSON 封裝另需裁示——把它寫進交付物的「需老闆裁示」段落，"
+        "不要自己去查 SOP 替代品以外的事。\n"
+        # 2026-12-22: the QA baton is built from the same work_prompt
+        # (relay_queue.py:1031), so this is where its instructions have
+        # to go. The QA baton on 2026-12-22 spent all 50 tool calls
+        # verifying before it wrote the report - and then wrote nothing:
+        # "工具呼叫迭代已達上限，無法再執行 write_file". It had already
+        # found three real defects. The rule is the same one the work
+        # baton needed: write the file first.
+        "\n【以下這段是給「QA 檢驗棒」的，不是給負責角色的】\n"
+        "如果你是 QA 檢驗棒：\n"
+        "1. **先把 QA 報告寫出來**，再繼續查。工具呼叫要留給寫檔。\n"
+        "2. 報告格式照 QA_RULES：result（pass/fail）、checks[]（每項含 "
+        "item/result/evidence，evidence 必須寫讀過的檔案絕對路徑與行號）、"
+        "reasons[]（fail 時必填，每項一句）。\n"
+        "3. 寫完第一版報告後，若還有餘裕再補查；查不完就在報告裡標「未驗證」。\n"
+        "4. 交付物有問題就照實判 fail 並列 reasons，不要為了讓關卡通過而放水。\n"
+        "5. 上一輪的檢查結果（如果有）在 logs/queue/gate-barcode-scanner-ms7a37-g1/ 底下的 qa output 檔，可以直接引用，不必重查。\n"
+        # 2026-12-22 23:05: the runner rejected two QA reports for a
+        # FORMAT reason, not a content reason. The rule it checks is
+        # literal: the evidence of every "pass" check must contain an
+        # absolute path starting with /home/alex_chiang/ AND a line
+        # reference (relay_queue.py:836-837, 849-854). Writing
+        # "交付物 1 第 14–22 行" has the line reference but no path, so
+        # it counts as no evidence and the report is sent back. Say so
+        # in the exact shape the runner wants.
+        "6. **evidence 的格式（runner 會逐項檢查，不合就退回重寫）**：每一個判 pass 的項目，"
+        "evidence 必須**同時**包含 (a) 以 /home/alex_chiang/ 開頭的絕對路徑，"
+        "以及 (b) 行號寫法（『第 14–22 行』或『L14–22』或『:15』都可以）。\n"
+        "   只有『交付物 1 第 14–22 行』這種寫法**不算**——因為沒有絕對路徑。"
+        "正確範例："
+        "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/"
+        "01_research/drafts/g1_part_selection_v0.1_20261221.md 第 14–22 行。\n"
+        "   每一個 pass 項目都要這樣寫，漏一個就整份報告被退回。\n"
+    ),
+    "G2": (
+        "\n【這一棒是「畫圖＋讀回」，不是「重新查證」】\n"
+        "G1 已經查完並批准（2026-12-23，證據在 DECISIONS.md 與 GATES.md 的 G1 列）。\n"
+        "G1 的兩份交付物裡已經有每一個主要元件的接法、腳位對應與來源行號，"
+        "datasheet 也在專案裡了，不要重查：\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md\n"
+        "- projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin10.txt\n"
+        "- projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_full.txt\n"
+        "本關計畫已經把要畫的東西寫清楚了（分頁結構、逐頁接法、網表基準、"
+        "逐腳比對、ERC 判讀），照計畫做，不要另立架構。\n"
+        # 2026-12-23 09:45: two runs already drew the schematic in
+        # EasyEDA and then lost it - the pages exist (session
+        # 657f7ca9-e50c-4337-923a-ea0ad51e76e8, pages Z1..Z7 plus P1),
+        # but the netlist/ERC read-back was never written to disk and
+        # the review pack was never written at all, so the runner saw
+        # "no output" and sent the gate back twice. Say what is already
+        # done, and make the order explicit: land the files first.
+        "【已經畫好的部分，不要重畫】\n"
+        "EasyEDA session：657f7ca9-e50c-4337-923a-ea0ad51e76e8\n"
+        "已建立的分頁（名稱／document uuid）：\n"
+        "  Z1_Power    c1677f317d802079\n"
+        "  Z2_MCU      6e23fe6e0cc2f803\n"
+        "  Z3_I2C_Gauge 89f74db323637c89\n"
+        "  Z4_Scan     f2abb3e1fe2df8f9\n"
+        "  Z5_SD       60ac0ad7f39f5316\n"
+        "  Z6_USBC_Charge 404619a237ad8c67\n"
+        "  Z7_J1_Bridge 01f318a5db098846\n"
+        "  P1          09dcdfe0e697660a\n"
+        "先確認這 8 頁的內容是否完整；只有真的缺件才補畫。\n"
+        "請照這個順序做：\n"
+        "1. 先讀本關計畫與 G1 的兩份交付物，確認要畫的接法。\n"
+        "2. **先用 write_file 把三個檔的骨架寫出來**（原理圖文件、"
+        "g2_readback_all_pins_v0.1_<日期>.txt、審核包），再逐節填。"
+        "骨架先在，工具呼叫被用完也留得下東西。\n"
+        "3. 用 EasyEDA 工具讀回（sch_Netlist.getNetlist 與 sch_Drc.check），"
+        "**立刻把回傳結果用 write_file 寫進 g2_readback_all_pins_v0.1_<日期>.txt**。"
+        "讀回結果只留在對話裡＝沒有產出，這正是前兩次失敗的原因。\n"
+        "4. 逐腳比對要引用 G1 已查到的來源行號；真的缺資料才查，"
+        "查不到就寫「未驗證（查無結果）」。\n"
+        "5. **ERC 必須真的執行**；沒有執行過就不要宣稱做過。"
+        "報告格式照 QA_RULES。\n"
+        "6. 工具呼叫要留給寫檔與畫圖，不要花在重複查證上。\n"
+        # 2026-12-23 13:35: G2-work-3 failed for the third time and the
+        # RD gateway log says exactly why:
+        #
+        #   API call #7: tool_call to 'mcp__easyeda__easyeda_pro_call' is
+        #                 missing required argument(s): path. The tool was
+        #                 NOT invoked.
+        #   API call #8: Turn ended: reason=text_response(finish_reason=stop)
+        #
+        # The agent wrote an invoke block without "path", so the MCP tool
+        # refused it, the model printed the JS as plain text, the turn
+        # ended and NOTHING was written to disk - the runner then said
+        # "沒有產出". The skill says it outright ("easyeda_pro_call 一定要
+        # 帶 path ... 漏掉 path 會直接報錯、不會執行"), but the prompt did
+        # not repeat it, so the agent got it wrong three times.
+        #
+        # The second defect: the agent drew the schematic by hand through
+        # the MCP instead of using sch_draw.py. The skill says "畫原理圖
+        # 一律用 easyeda-design-recipe 的 sch_draw.py". sch_draw.py is the
+        # reproducible path (netlist -> spec -> draw -> .result.json) and
+        # it is the only one that leaves evidence on disk.
+        "\n【2026-12-23 三次失敗的直接原因：EasyEDA 呼叫漏了 path 參數】\n"
+        "G2-work-1／work-2／work-3 連續三次失敗，RD gateway 的記錄原文：\n"
+        "  tool_call to 'mcp__easyeda__easyeda_pro_call' is missing required argument(s): path.\n"
+        "  The tool was NOT invoked.\n"
+        "工具沒有被執行 → 你的 JS 會被當成純文字吐出來 → 回合結束 → 沒有任何檔案落到磁碟 → 佇列判「沒有產出」。\n"
+        "正確格式（path 一定要有，程式碼放在 input 裡面，不是頂層欄位）：\n"
+        "  path: \"invoke\"\n"
+        "  input: {\"session\": \"657f7ca9-e50c-4337-923a-ea0ad51e76e8\", \"code\": \"<你的 JS>\", \"args\": {...}}\n"
+        "\n【EasyEDA session 與 8 個原理圖頁】\n"
+        "session：657f7ca9-e50c-4337-923a-ea0ad51e76e8\n"
+        "頁面 pageUuid（Z1_Power 與 Z2_MCU 優先）：\n"
+        "  Z1_Power        c1677f317d802079\n"
+        "  Z2_MCU          6e23fe6e0cc2f803\n"
+        "  Z3_I2C_Gauge    89f74db323637c89\n"
+        "  Z4_Scan         f2abb3e1fe2df8f9\n"
+        "  Z5_SD           60ac0ad7f39f5316\n"
+        "  Z6_USBC_Charge  404619a237ad8c67\n"
+        "  Z7_J1_Bridge    01f318a5db098846\n"
+        "  P1              09dcdfe0e697660a\n"
+        "如果 session 失效（sch_draw.py 報 session 不存在，或 invoke 回 session error）：\n"
+        "  用 MCP open 重新開啟專案拿新的 sessionId，並用 dmt_Board.getAllBoardsInfo() 或 init_docs 重新取得 pageUuid；\n"
+        "  把新的 session 與 pageUuid 先寫進 readback 檔再繼續。計畫 §2 的分頁結構是固定的（8 頁、頁名如上），重新開不要改頁名。\n"
+        "第一次動作建議：先用 invoke（path=\"invoke\"）讀回 **Z1_Power 一頁** 的網表，看這 8 頁目前到底有沒有元件與接線，"
+        "再決定是「補畫」還是「重畫」。不要假設前面幾次的畫圖留下了東西——讀回結果只留在對話裡的，等於沒有。\n"
+        "\n【畫原理圖一律用 sch_draw.py，不要手動 invoke 一段一段畫】\n"
+        "skill easyeda-design-recipe 明寫：畫原理圖一律用 sch_draw.py。這條路徑可重跑，而且會自動寫出 .result.json 當證據。\n"
+        "工具：/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py\n"
+        "步驟（一次一個 terminal 呼叫只跑一個命令）：\n"
+        "1. 先寫設計網表（檔名＝本棒開頭列出的那個 design_netlist_g2_v0.1_*.json，確切路徑看開頭）：\n"
+        "   格式：{\"pins\": {\"U4-1\": \"VCC\", ...}, \"nc\": [\"U4-4\", ...]}\n"
+        "   每支 pin 要麼在 pins、要麼在 nc，沒有第三種；同一支 pin 不能兩邊都有。\n"
+        "2. 逐頁寫 spec：projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_<頁>_spec_v0.1_<與設計網表同日期>.json\n"
+        "   格式：{\"page\": \"<pageUuid>\", \"parts\": [{\"ref\": \"U2\", \"code\": \"C12345\", \"x\": 600, \"y\": 3100, \"rot\": 0}],\n"
+        "           \"nets\": {\"U2-1\": \"VIN\"}, \"nc\": [\"U2-5\"], \"power\": [\"VIN\"], \"ground\": [\"GND\"], \"external\": [\"BAT_SENSE\"]}\n"
+        "   - x、y 必須是 5 的倍數（數字，不是字串）\n"
+        "   - code 必須是 LCSC C 編號（C 後面數字），料號來源用 G1 的 g1_part_selection_v0.1_20261221.md\n"
+        "   - nets 的鍵是「位號-腳號」，位號必須出現在 parts 裡；spec.parts 1–60 個（元件多的頁要拆）\n"
+        "   - 腳號要對 EasyEDA 符號上的實際腳號；不確定時先查腳位（下一段）\n"
+        "3. 查腳位（畫之前先查，尤其兩腳元件的方向）：\n"
+        "   python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --page <pageUuid> --pins C12345 C67890\n"
+        "   回傳的 dx/dy 與 leaves 決定 rot（兩腳元件：電源腳朝上、接地腳朝下的那個角度）。\n"
+        "4. 畫（會比對 spec 與設計網表，不一致就整筆拒絕、不畫）：\n"
+        "   python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --netlist <設計網表路徑> projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_<頁>_spec_v0.1_<日期>.json\n"
+        "   它會放元件、繞線、畫電源/接地符號、存檔、截圖，並寫出同名 .result.json（含 ok/persist/consistent/problems/bom/polarity）。\n"
+        "   結束碼 0 = 畫好且檢查過；2 = 有 problems，看 .result.json 的 problems 欄位。\n"
+        "   注意：一頁一張 spec；畫壞了就修 spec 再畫，不要手動去 EasyEDA 裡拖線。\n"
+        "\n【讀回與 ERC：一次一頁，讀完立刻寫檔】\n"
+        "1. 用 easyeda_pro_call（path=\"invoke\"）讀回**一頁**的網表（sch_Netlist.getNetlist）。不要把 8 頁合成一次 invoke，回傳會太大。\n"
+        "2. 回傳後**立刻**用 write_file 把這一頁的原文寫進 projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.1_20261223.md，寫完才做下一頁。\n"
+        "3. ERC（sch_Drc.check）同樣一頁一次；結果逐條判讀後寫進同一個檔。\n"
+        "4. 讀回結果只留在對話裡 = 沒有產出，這正是前三次失敗的原因。\n"
+        "\n【先寫檔，再畫圖】\n"
+        "1. 先 write_file 寫出：設計網表、每一頁的 spec 骨架、schematic 骨架、readback 骨架。骨架先在，工具用完也留得下東西。\n"
+        "2. 畫完一頁 → 立刻把 .result.json 的重點抄進 readback 檔 → 再畫下一頁。\n"
+        "3. 最後才逐節填 schematic 文件。\n"
+        "4. 8 頁很多、這一棒畫不完是正常的：優先做 Z1_Power 與 Z2_MCU（風險最高），其餘頁把 spec 骨架寫好並在文件裡標「未完成」。\n"
+        "   但兩份交付物（schematic、readback）一定要有實質內容，不能只有骨架。\n"
+        "5. 每一頁畫完要確認：該頁的元件是否真的在 EasyEDA 裡（讀回網表有看到元件與腳位才算畫好）。\n"
+        # 2026-12-24: the QA baton of this gate (G2-qa-3) was cut off at
+        # 15 min while it was still verifying - the same failure the G1
+        # QA baton had. The QA baton is built from the same work_prompt
+        # (relay_queue.py:1031), so this is where its instructions have
+        # to go. The rule is the one that worked for G1: write the report
+        # first, then verify with whatever budget is left.
+        "\n【以下這段是給「QA 檢驗棒」的，不是給負責角色的】\n"
+        "如果你是 QA 檢驗棒：\n"
+        "1. **先把 QA 報告寫出來**，再繼續查。工具呼叫要留給寫檔。\n"
+        "   上一輪的 QA 棒（G2-qa-3）就是因為先查後寫、超過 15 分鐘被中止，"
+        "整個佇列因此停下。\n"
+        "2. 報告格式照 QA_RULES：result（pass/fail）、checks[]（每項含 "
+        "item/result/evidence）、reasons[]（fail 時必填，每項一句）、unverified[]。\n"
+        "3. evidence 每一項判 pass 的都要寫：以 /home/alex_chiang/ 開頭的絕對路徑"
+        "＋行號（『第 14–22 行』『L14–22』『:15』皆可）；只有『交付物 1 第 14–22 行』"
+        "這種寫法不算，runner 會退回重寫。\n"
+        "4. **不要重做前一輪已查過的事**：前一輪的 QA 報告在 "
+        "projects/barcode-scanner-ms7a37/logs/verify/qa/ 下（"
+        "queue_gate-barcode-scanner-ms7a37-g2_G2_qa*.json），"
+        "先讀它，只檢查它沒檢查過的項目。\n"
+        "5. 檢查項不要超過 8 項；每一項都要能用上面的路徑＋行號舉證，"
+        "舉不出證據就寫 n/a 與 unverified，不要為了湊數而重驗。\n"
+        "6. 交付物有問題就照實判 fail 並列 reasons（要寫負責角色照著改得動的具體要求），"
+        "不要為了讓關卡通過而放水。\n"
+        # 2026-12-24 13:08: the work baton of the third round (G2-work-8)
+        # failed the same way the first three did, only faster: it went
+        # back to EasyEDA, the MCP call came back as plain text instead of
+        # being executed (the "path" argument missing again), the turn
+        # ended and NOTHING was written - so the runner saw "no output".
+        #
+        # The remaining QA items are DOCUMENT EDITS. The drawing is done
+        # (8 pages, netlist read back, ERC run) and must not be touched
+        # again. So this round says so explicitly, and it also says what
+        # the runner counts as an output: the two files must be rewritten
+        # inside this baton (relay_queue.py:480-485 checks the mtime).
+        "\n【這一輪是「重畫三頁＋重跑 ERC＋補兩份交付物」】\n"
+        "前一棒（G2-work-10）的原文狀況：老闆 10 題裁示已落檔（DECISIONS.md D-029～D-038），"
+        "交付物 1 已改寫到 v0.3 網表（pins 172／nc 33，含 C24、D1、U1-8→CHG_STAT），"
+        "但當時工作站螢幕被 light-locker 鎖住，EasyEDA 的 MCP 呼叫連續 REQUEST_TIMEOUT，"
+        "所以「三頁重畫＋ERC 重跑」沒有執行，交付物 2（readback）沒有改寫 → "
+        "60 分鐘逾時、runner 判「沒有產出」、整個佇列 failed。\n"
+        "**螢幕鎖定已解除**（PM 已解除 light-locker，eda_awake.py status 顯示 locked=False），"
+        "所以這一輪 EasyEDA 可以正常操作。\n"
+        # 2026-12-24 晚間: 工作站重開機後 EasyEDA 升級到 4.1.123。老闆重開了
+        # 專案，bridge 已恢復。但有兩個新的坑會讓這一棒再次失敗，必須先講清楚:
+        #
+        #   1. session 換了。舊 session 657f7ca9-... 已不存在（SESSION_NOT_FOUND）。
+        #      新 session: bca739a5-d0cc-44d1-9f58-f062f46ac297
+        #      若這個也不通，用 `session list` 重新查，不要沿用舊 id。
+        #   2. 有兩個 EasyEDA 實例同時在跑，bridge 只連到「老闆開了專案的那一個」。
+        #      判斷方式: 視窗標題有 barcode-scanner-ms7a37-g2-draft 的那個才是對的。
+        #      這也是為什麼上一棒「session list 有回應但 invoke 一直 TIMEOUT」。
+        "【EasyEDA 現況（2026-12-24 晚間，老闆已重開機並重開專案）】\n"
+        "1. **EasyEDA 升級到 4.1.123**，舊 session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 "
+        "已失效（SESSION_NOT_FOUND）。**新的 session 是 "
+        "bca739a5-d0cc-44d1-9f58-f062f46ac297**。\n"
+        "   若這個 session 不通，先 `session list` 查現在有哪些，再對著有專案的那個用。\n"
+        "2. **工作站上有兩個 EasyEDA 實例同時在跑**，bridge 只連到老闆開了 "
+        "barcode-scanner-ms7a37-g2-draft 專案的那一個。\n"
+        "   症狀：對某個 session `session list` 有回應，但 `invoke` 一直 REQUEST_TIMEOUT —— "
+        "那是連到「沒開專案」的那個實例。換另一個 session 即可。\n"
+        "3. 專案路徑（不變）：/home/alex_chiang/Documents/EasyEDA-Pro/projects/"
+        "barcode-scanner-ms7a37-g2-draft；8 頁 pageUuid 不變（見下面清單）。\n"
+        "4. PM 已備份整個專案到 backups/（動手前若你自己要再備一次也可以，"
+        "但不要刪掉既有備份）。\n"
+        # 2026-12-24 晚間: 老闆指示「D1 的符號腳號還沒實查，目前記的
+        # 1=USB_DM、2=GND、3=USB_DP 是推得的」。PM 已用 sch_draw.py --pins 實測：
+        #   D1 (C1855726, TPD2E2U06DCKR) 實測腳位 = 1=IO1, 2=IO2, 3=GND
+        # 也就是說 v0.3 網表與 Z6 spec 把 GND 接在 D1-2（其實是 IO2）、
+        # 把 USB_DP 接在 D1-3（其實是 GND 腳）—— 這是硬性短路，必須修。
+        "\n【D1 腳號已實查：v0.3 網表有硬性短路，必須先修網表再畫】\n"
+        "老闆 2026-12-24 指示 D1 腳號要實查。PM 已用 "
+        "`sch_draw.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 "
+        "--page 404619a237ad8c67 --pins C1855726` 量測完成：\n"
+        "  **D1（C1855726，TPD2E2U06DCKR，SC-70-3）實測腳位 = 1=IO1、2=IO2、3=GND**\n"
+        "  （四個旋轉方向都量過，腳號與名稱不隨旋轉改變。原始輸出："
+        "projects/barcode-scanner-ms7a37/logs/verify/d1_pin_evidence_20261224.json，"
+        "分析：projects/barcode-scanner-ms7a37/logs/verify/d1_pin_findings_20261224.md）\n"
+        "而 v0.3 網表與 Z6 spec 現在寫的是 D1-1=USB_DM、**D1-2=GND**、**D1-3=USB_DP** ——\n"
+        "  → 把 GND 接到 IO2 通道、又把 USB_DP 接到真正的 GND 腳，**兩條都是硬性短路**。\n"
+        "  （原推論「兩通道共用一支 GND，所以 GND 在中間的 pin 2」是錯的："
+        "SC-70-3 腳序是 IO1(1)/IO2(2)/GND(3)，GND 在最後一支。）\n"
+        "**這一棒的第一件事**：產出新的權威網表 "
+        "`projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json`，\n"
+        "  把 D1 改成 **D1-1=USB_DM、D1-2=USB_DP、D1-3=GND**（IO1/IO2 誰是 D+ 誰是 D− 自由，"
+        "因為是雙向；GND 必須是 pin 3）。**不要就地改 v0.3**（版本檔不覆蓋），"
+        "v0.3 保留原樣當歷史。\n"
+        "  新網表的 pins 仍是 172 筆、nc 仍是 33 筆（只是 D1 的兩支腳對調、腳數不變）。\n"
+        "然後 Z6 的 spec 也要跟著改：\n"
+        "  `projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z6_usbc_charge_spec_v0.3_20261224.json`\n"
+        "  （nets 裡 D1-1=USB_DM、D1-2=USB_DP、D1-3=GND；D1 位置 x=1350 y=3100 rot=0 不變）。\n"
+        "  spec 的 nets 必須與權威網表一致，sch_draw.py 畫之前會擋下不一致的 spec。\n"
+        # 2026-12-24: sch_check.py 已加 J5-3 / J5-4 白名單（D-033）。
+        "【sch_check.py 已更新：J5-3 / J5-4 不再報差異】\n"
+        "  PM 已把 J5-3、J5-4 加進 sch_check.py 的白名單（依 D-033：這兩支腳刻意不列於網路，"
+        "既不在 pins 也不在 nc）。讀回時它們會出現在 notes、不算差異。"
+        "**你不要為了讓它們不報錯而改圖** —— 依 D-033 維持不列 nc，圖也不動。\n"
+        "  網表讀回與 ERC 一律用 sch_check.py（固定參數、不自由生成 JS）：\n"
+        "    python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_check.py "
+        "--session <session> --page <pageUuid> --out <輸出 json> --netlist <權威網表>\n"
+        "  輸出必須放在 projects/barcode-scanner-ms7a37/02_schematic/drafts/ 底下。\n"
+        # 2026-12-24: readback 交付物的目標數字。老闆已明確指定。
+        "【交付物 2（readback）的目標數字：45 元件 / 172 接腳 / 35 nc】\n"
+        "  補料（C24 2 腳、D1 3 腳）與 U1-8 由 nc 改接 CHG_STAT 之後，\n"
+        "  實體讀回應為：**元件 45 顆、已接網路腳位 172 支、未接（nc）35 支、總腳位 207 支**。\n"
+        "  算式（對照舊值 43 顆 / 166 接 / 36 nc / 202 總）：\n"
+        "    元件 43 + C24 + D1 = 45；總腳位 202 + 2 + 3 = 207；\n"
+        "    已接 166 + 2(C24 兩腳都接) + 3(D1 三腳都接) + 1(U1-8 由 nc 改接 CHG_STAT) = 172；\n"
+        "    nc 36 − 1(U1-8 不再是 nc) = 35。\n"
+        "  **注意 nc 數 35 與權威網表的 nc 33 差 2**：那兩支就是 J5-3 / J5-4 ——\n"
+        "  實體符號上有腳、讀回會算進 nc，但依 D-033 刻意不列進網表。\n"
+        "  這是正確的差異，不是錯誤；readback 裡要寫清楚這個 35 vs 33 的原因。\n"
+        "  網路數、單點網路、一腳多網路也請照實重算並更新（不要沿用舊值）。\n"
+        "  交付物 1（schematic）與交付物 2（readback）兩份的統計數字必須彼此一致。\n"
+        "這一輪的規則：\n"
+        "1. **這一輪要真的重畫、要真的重跑 ERC。**\n"
+        "   待重畫的三頁（spec 已由上一棒備妥）：\n"
+        "   - Z1_Power：projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_spec_v0.3_20261224.json"
+        "（＋C24 22 µF 0805，D-031）\n"
+        "   - Z2_MCU：projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z2_mcu_spec_v0.2_20261224.json"
+        "（U1-8 由 nc 改接 CHG_STAT，D-036）\n"
+        "   - Z6_USBC_Charge：projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z6_usbc_charge_spec_v0.2_20261224.json"
+        "（＋D1 TPD2E2U06DCKR ESD 陣列，D-035）\n"
+        "   用 easyeda-design-recipe 的 sch_draw.py 畫（網表→spec→draw→.result.json 這條路才會留證據）。"
+        "畫完要讀回驗證：該頁元件與腳位真的出現在讀回網表裡才算畫好。\n"
+        "   D1 的腳號必須實查（lib_Device.getByLcscIds 查 C1855726），不可沿用推得的值。\n"
+        "2. **ERC 必須重跑**，並把專案級結果（ercTotal／erc_error_count／shorted／ercPass、"
+        "scope=project-level）寫進三頁的 .result.json；確認 error 0／shorted 0。\n"
+        "3. **兩份交付物都要在這一棒裡被重寫**（runner 用 mtime 判斷有無產出）：\n"
+        "   - projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md\n"
+        "   - projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md\n"
+        "   交付物 2 必須併入三頁重畫後的讀回內容（Z1／Z2／Z6），"
+        "並更新元件總數、腳位總數、nc 筆數與網路統計；"
+        "補料後的實體讀回值要取代文件裡「補料後未驗證」的推算值。\n"
+        "4. **順序**：先重畫 Z1／Z2／Z6 三頁（每頁畫完立刻把讀回寫進交付物 2），"
+        "再重跑 ERC，再更新交付物 1 的統計與 §10.2 的 U-24 狀態，最後更新交付物 2 的總表。\n"
+        "   不要先寫文件再畫圖——上一棒就是這樣在 60 分鐘內耗盡。\n"
+        "5. 工具呼叫要留給畫圖與寫檔，不要花在重新查證上；"
+        "上一棒已查好的內容（D-029～D-038、v0.3 網表、三頁 spec）都在磁碟上。\n"
+        "6. 若 EasyEDA 又回 REQUEST_TIMEOUT，先確認螢幕是否再被鎖（eda_awake.py status），"
+        "不要重試同一個呼叫超過 2 次就放棄；把已完成的交付物先寫進磁碟再回報。\n"
+    ),
+}
+
+# 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
+# runs and was cut off each time while it was still writing. The runner's
+# default stage timeout is 1800 s, so the baton was not the limit - the
+# agent's own tool-call budget was. Still, the stage gets a longer
+# timeout so a slow-but-finishing run is not cut short either.
+GATE_TIMEOUT = {
+    "G1": 3600,
+    # 2026-12-23 02:00: G2 draws the real schematic in EasyEDA, reads it
+    # back pin by pin and runs the ERC. The runner's default is 1800 s,
+    # and G1's history shows the owner role needs more than that: the
+    # three G1 work batons took 12m36s / 17m10s / 24m32s and each was
+    # cut off. G2 is heavier than G1, so it gets the same long timeout.
+    "G2": 3600,
+}
+
+
+# 2026-12-24 (owner): G3-work-1 spent its 30 minutes re-placing parts
+# (eight "Placement plan computed ... applying" rounds) and was cut off
+# before it wrote the report; the report on disk is still the skeleton.
+# G3 is split into steps with clear borders. Each step is one baton,
+# writes its own deliverables before the next step starts, and the
+# runner checks their content (relay_queue.step_check_problems). Only
+# the last step writes the full report. Every file lives in
+# 03_pcb/drafts/, the one folder ms7a37-product can write.
+_PLACEHOLDERS_BANNED = ["骨架，待補", "（待填）", "（骨架"]
+_NETLIST_G3 = "02_schematic/drafts/design_netlist_g2_v0.4_20261224.json"
+_PARITY_EQ = {"raw_stdout.ok": True, "raw_stdout.parity": "ok",
+              "raw_stdout.counts.parts_pcb": 45, "raw_stdout.counts.parts_netlist": 45,
+              "raw_stdout.counts.nets_pcb": 37, "raw_stdout.counts.nets_netlist": 37,
+              "raw_stdout.counts.nets_ok": 37}
+_PARITY_EMPTY = ["raw_stdout.refs_only_in_netlist", "raw_stdout.refs_only_in_pcb",
+                 "raw_stdout.net_problems", "raw_stdout.pcb_nets_not_in_netlist"]
+_JSON_RULE = ("JSON 證據檔的格式：{\"op\": \"…\", \"tool\": \"實際執行的完整命令\", "
+              "\"timestamp\": \"ISO 時間\", \"raw_stdout\": <工具輸出的 JSON 原文，不得改寫>, \"notes\": [\"…\"]}。"
+              "工具輸出用 write_file 原樣貼進 raw_stdout（不得用重導向）。\n")
+_RF_NUM = ["rf.keepout_mm.x1", "rf.keepout_mm.y1", "rf.keepout_mm.x2", "rf.keepout_mm.y2",
+           "rf.objects_in_keepout", "rf.usb_dp_len_mm", "rf.usb_dm_len_mm", "rf.usb_skew_mm"]
+_POWER_NUM = ["power.sys3v3_min_width_mm", "power.vbat_min_width_mm", "power.vbus_min_width_mm",
+              "power.u3_cout_max_dist_mm", "power.u3_cin_max_dist_mm", "power.decap_max_dist_mm",
+              "power.l2_gnd_pour_count"]
+
+GATE_WORK_STEPS = {
+    "G3": [
+        {"key": "import_parity", "label": "PCB 匯入與 parity", "timeout": 1200,
+         "files": [("pcb_parity", "json")],
+         "todo": (
+             "1. session.list 對到載入本專案的 session；PCB 由 G2 原理圖匯入（pcb_Document.importChanges(undefined, true)）。\n"
+             f"2. 執行 pcb_setup.py parity --netlist <專案>/{_NETLIST_G3}，把輸出原文寫進 {{pcb_parity}}。\n"
+             "3. 合格條件（佇列會自動檢查）：parts 45／45、nets 37／37／nets_ok 37，"
+             "refs_only_in_netlist／refs_only_in_pcb／net_problems／pcb_nets_not_in_netlist 皆為空。\n"
+             "4. 這一棒不擺件、不佈線、不寫報告。\n"),
+         "checks": [{"file": "pcb_parity", "json_eq": _PARITY_EQ, "json_empty": _PARITY_EMPTY}]},
+        {"key": "place_stackup", "label": "擺件、板框、keep-out 與層堆疊", "timeout": 2400,
+         "files": [("pcb_outline", "json"), ("pcb_place_check", "json"), ("pcb_s2_place_stackup", "md")],
+         "todo": (
+             "1. 層堆疊依 D-021：pcb_setup.py layers --copper 4；rules --name \"JLCPCB Capability(Multiple Layers Board)\"。\n"
+             "2. 板框＋天線 keep-out 寫進 {pcb_outline}（W／H／holes／keepouts，mm，原點左下、Y 向上），"
+             "再執行 pcb_setup.py outline --spec {pcb_outline}。板框為暫定值（D-027，未經 G4 確認）。\n"
+             "3. 擺件後執行 place_check，原文寫進 {pcb_place_check}。\n"
+             "4. 擺件最多調整 3 輪；3 輪後仍有違規就停下，把殘餘違規逐條寫進 {pcb_s2_place_stackup}，不要再重擺。\n"
+             "5. {pcb_s2_place_stackup} 寫：層堆疊表、板框來源與暫定狀態、分區與每區元件、place_check 結果與 --exempt 理由。\n"
+             "6. 這一棒不佈線、不跑 DRC。\n"),
+         "checks": [{"file": "pcb_outline", "json_nonempty": ["W", "H", "keepouts"]},
+                    {"file": "pcb_place_check", "json_nonempty": ["raw_stdout"]},
+                    {"file": "pcb_s2_place_stackup", "absent": _PLACEHOLDERS_BANNED}]},
+        {"key": "route_drc", "label": "佈線與 DRC", "timeout": 3600,
+         "files": [("pcb_drc", "json"), ("pcb_s3_routing_drc", "md")],
+         "todo": (
+             "1. 佈線（自動佈線＋手動修正）；不得改擺件分區、不得改原理圖接線。\n"
+             "2. 讀 getRatlines() 剩餘飛線數，寫進 {pcb_drc} 的 \"ratlines\": {\"total\": <數值>}。\n"
+             "3. 執行 pcb_setup.py drc，原文寫進 {pcb_drc} 的 raw_stdout（含 summary.total／by_category／clean）。\n"
+             "4. {pcb_s3_routing_drc} 逐條判讀 DRC：規則／涉及物件／處理方式（已修正或接受＋理由）／殘餘數量。\n"
+             "5. 這一棒不寫 RF／Power 結論。\n"),
+         "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
+                     "json_num": ["raw_stdout.summary.total", "ratlines.total"],
+                     "json_nonempty": ["raw_stdout.summary"]},
+                    {"file": "pcb_s3_routing_drc", "absent": _PLACEHOLDERS_BANNED}]},
+        {"key": "rf_power_report", "label": "RF／Power 審查及最終報告", "timeout": 2400,
+         "files": [("pcb_rf_power", "json"), ("pcb_parity_final", "json"), ("pcb", "md")],
+         "todo": (
+             "1. 從 EasyEDA 讀回實測值（invoke 讀 PCB 物件，不得用估計值），寫進 {pcb_rf_power}：\n"
+             "   rf.keepout_mm.{x1,y1,x2,y2}、rf.objects_in_keepout（禁布區內走線／過孔／鋪銅／元件數）、"
+             "rf.usb_dp_len_mm、rf.usb_dm_len_mm、rf.usb_skew_mm；\n"
+             "   power.sys3v3_min_width_mm、power.vbat_min_width_mm、power.vbus_min_width_mm、"
+             "power.u3_cout_max_dist_mm（C12／C13／C24 至 U3）、power.u3_cin_max_dist_mm、"
+             "power.decap_max_dist_mm、power.l2_gnd_pour_count。\n"
+             "   每個值都要是數值，並在同層 \"source\" 寫出讀取方式（invoke 的 API 名稱與時間）。"
+             "量不到的項目不要填假值，佇列會判失敗，把原因寫進回覆。\n"
+             "2. 再執行一次 pcb_setup.py parity（同一份 v0.4 網表），原文寫進 {pcb_parity_final}；必須仍為 45／45、37／37。\n"
+             "3. 最後才整合完整報告 {pcb}：依計畫 §0～§10，"
+             "把 {pcb_s2_place_stackup}、{pcb_s3_routing_drc}、{pcb_drc}、{pcb_rf_power}、兩份 parity 的數據寫進去；"
+             "不得留下「骨架，待補」或「（待填）」。\n"),
+         "checks": [{"file": "pcb_rf_power", "json_num": _RF_NUM + _POWER_NUM},
+                    {"file": "pcb_parity_final", "json_eq": _PARITY_EQ, "json_empty": _PARITY_EMPTY},
+                    {"file": "pcb", "absent": _PLACEHOLDERS_BANNED}]},
+    ],
+}
+
+
+def _step_file(project: str, stem: str, ext: str) -> str:
+    """Project-relative path of a G3 step file in 03_pcb/drafts/: the newest
+    existing version of the stem, else a new v0.1 with today's date."""
+    folder = ROOT / "projects" / project / "03_pcb" / "drafts"
+    cand = []
+    for p in folder.glob(f"{stem}_v*.{ext}"):
+        m = re.search(r"_v(\d+(?:\.\d+)?)_", p.name)
+        if m:
+            cand.append((tuple(int(x) for x in m.group(1).split(".")), p.name))
+    name = max(cand)[1] if cand else f"{stem}_v0.1_{time.strftime('%Y%m%d')}.{ext}"
+    return f"projects/{project}/03_pcb/drafts/{name}"
+
+
+def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
+    """The work steps of a gate, with real file names filled in."""
+    defs = GATE_WORK_STEPS.get(gate) or []
+    files: dict[str, str] = {}
+    for d in defs:
+        for stem, ext in d["files"]:
+            files[stem] = _step_file(project, stem, ext)
+    absolute = {k: str(ROOT / v) for k, v in files.items()}
+    steps = []
+    for i, d in enumerate(defs, 1):
+        mine = [files[stem] for stem, _ in d["files"]]
+        todo = d["todo"]
+        for k, v in absolute.items():
+            todo = todo.replace("{" + k + "}", v)
+        prompt = (f"【第 {i}/{len(defs)} 棒：{d['label']}。只做這一棒的事，做完就結束；下一棒由佇列另外派】\n\n"
+                  f"專案：{project}\n"
+                  "這一棒要產出（完整絕對路徑，缺一就算失敗；全部在 03_pcb/drafts/，"
+                  "直接用 write_file 寫，不要複製或搬到別的目錄）：\n"
+                  + "".join(f"- {ROOT / p}\n" for p in mine)
+                  + "\n先把交付物寫進磁碟，再做額外的調整；時間快到時先存檔再回報。\n\n"
+                  + "【這一棒要做的事】\n" + todo + "\n" + _JSON_RULE + "\n" + common)
+        checks = []
+        for c in d["checks"]:
+            c = dict(c)
+            c["file"] = files[c["file"]]
+            checks.append(c)
+        steps.append({"key": d["key"], "label": d["label"], "produces": mine, "prompt": prompt,
+                      "timeout": d["timeout"], "easyeda": True, "checks": checks})
+    return steps
+
+
+# 2026-12-22 (owner): "先完成" - the two G1 deliverables are still
+# skeletons. A skeleton is a file whose every section says
+# "（骨架，待補）" and nothing else:
+#
+#   ## 1. 架構總覽（骨架，待補）
+#   ## 2. 電源樹（骨架，待補）
+#
+# relay_queue.output_is_real() cannot see this - it only rejects empty
+# files, known placeholders and short bodies, so a 908 byte skeleton
+# passes as real work. relay_queue.py must not be modified, so the
+# skeleton check lives here, in the shared core, and the web layer uses
+# it instead of the runner's verdict.
+#
+# The rule: after dropping headings, table rules, blank lines and the
+# placeholder phrases themselves, a real document still has content
+# left. A skeleton has nothing left.
+_SKELETON_PLACEHOLDERS = (
+    "（骨架，待補）", "(骨架，待補)", "（骨架）", "(骨架)",
+    "（待補）", "(待補)", "（待補，", "待補",
+    "骨架，待補", "待補。", "待補:", "待補：",
+    "（待確認）", "(待確認)", "待確認",
+    "TODO", "TBD", "FIXME", "XXX",
+    "（草稿待補）", "（待撰寫）", "（空白）",
+)
+
+
+def _strip_placeholders(line: str) -> str:
+    """Remove the placeholder phrases from one line."""
+    t = line
+    for ph in _SKELETON_PLACEHOLDERS:
+        t = t.replace(ph, "")
+    # punctuation and whitespace left over by the removal
+    return re.sub(r"[\s\-—–:：,，。.、/｜|()（）\[\]【】]+", "", t)
+
+
+_EVIDENCE_PATH_RX = re.compile(r"/home/alex_chiang/\S+")
+_EVIDENCE_LINE_RX = re.compile(
+    r"第\s*\d+\s*(?:[-–~～至到、,，]\s*\d+\s*)*行|:\d+|\bL\d+\b|\bline\s*\d+", re.I)
+
+
+def qa_report_evidence_problems(rv: dict) -> list[str]:
+    """The evidence rule relay_queue enforces on a QA report.
+
+    2026-12-22 23:15. The runner rejected three G1 QA reports in a row
+    (qa-3, qa-4, qa-5) for a FORMAT reason, not a content reason: the
+    QA wrote "交付物 1 第 14–22 行", which has a line reference but no
+    absolute path. relay_queue.py:836-837 only accepts a path that
+    starts with /home/alex_chiang/, and relay_queue.py:849-854 sends
+    the whole report back if a "pass" check is missing either part.
+
+    This is a copy of that rule so the web page can say what is wrong
+    the moment the report is written, instead of the owner learning it
+    from a runner notification ten minutes later. The runner itself is
+    not modified.
+    """
+    probs: list[str] = []
+    checks = rv.get("checks")
+    if not isinstance(checks, list) or not checks:
+        return ["沒有 checks"]
+    for c in checks:
+        if not isinstance(c, dict) or c.get("result") != "pass":
+            continue
+        ev = str(c.get("evidence", ""))
+        if not _EVIDENCE_PATH_RX.findall(ev):
+            probs.append(f"「{str(c.get('item', '?'))[:40]}」判 pass，"
+                         f"但 evidence 沒有絕對路徑（要寫 /home/alex_chiang/… 開頭的完整路徑）")
+        elif not _EVIDENCE_LINE_RX.search(ev):
+            probs.append(f"「{str(c.get('item', '?'))[:40]}」判 pass，"
+                         f"但 evidence 沒有行號（第 N 行／LN／:N 都可以）")
+    if rv.get("result") == "fail" and not rv.get("reasons"):
+        probs.append("result 是 fail 但沒有 reasons")
+    return probs
+
+
+def is_skeleton_document(body: str, min_filled_ratio: float = 0.5) -> bool:
+    """True when the document is a skeleton - most of its sections are empty.
+
+    2026-12-22: the two G1 deliverables were rejected by the QA because
+    every one of their twelve sections said "（骨架，待補）" and nothing
+    else, yet relay_queue.output_is_real() called them real work. This
+    is a pure function so it can be tested on its own.
+
+    The document is read section by section: a section starts at a "##"
+    heading and ends at the next one. A section counts as filled when it
+    has a line of its own that is not a heading, not a table rule, and
+    not made only of placeholder phrases. The text before the first
+    heading is the document's header (project, author, date) and is not
+    a section - otherwise every skeleton would look filled.
+
+    The rule is a ratio, not "any section filled": the QA sent these
+    documents back with "§1～§12 都要填實", and the first one had
+    three lines of seed material in section 1 while its other eleven
+    sections were empty. A document where less than half of its
+    sections carry content is still a skeleton.
+    """
+    if not body or not body.strip():
+        return True
+
+    lines = [ln.rstrip() for ln in body.splitlines()]
+    starts = [i for i, ln in enumerate(lines) if ln.lstrip().startswith("##")]
+    if not starts:
+        # no sections at all: fall back to "is there any prose"
+        return not _has_prose(lines)
+
+    bounds = starts + [len(lines)]
+    total = 0
+    filled = 0
+    for a, b in zip(bounds, bounds[1:]):
+        total += 1
+        if _section_has_content(lines[a + 1:b]):
+            filled += 1
+    if total == 0:
+        return True
+    return (filled / total) < min_filled_ratio
+
+
+def _has_prose(lines) -> bool:
+    """True when at least one line carries real text."""
+    for raw in lines:
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if re.match(r"^[\|\s:\-]+$", line):
+            continue
+        if line.startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if any(re.search(r"\d", c) for c in cells):
+                return True
+            continue
+        if _strip_placeholders(line):
+            return True
+    return False
+
+
+def _section_has_content(body_lines) -> bool:
+    """True when a section holds something other than placeholders."""
+    for raw in body_lines:
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if re.match(r"^[\|\s:\-]+$", line):
+            continue
+        if line.startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if all(not _strip_placeholders(c) for c in cells):
+                continue
+            if any(re.search(r"\d", c) for c in cells):
+                return True
+            continue
+        if _strip_placeholders(line):
+            return True
+    return False
+
+
+def is_skeleton_file(path) -> bool:
+    """True when the file on disk is only a skeleton."""
+    try:
+        body = Path(path).read_text(encoding="utf-8", errors="replace")
+    except Exception:
+        return False
+    return is_skeleton_document(body)
 
 
 _REDACT = [
@@ -158,7 +870,7 @@ def classify_request(rid: str, req: dict) -> str:
     stale   it was interrupted (the process is gone, the work is not done)
     done    every declared output is really on disk
     """
-    sf = STATE_DIR / f"{rid}.state.json"
+    sf = state_path(rid)
     prog = real_progress(req)
     if not sf.exists():
         return "never"
@@ -172,10 +884,19 @@ def classify_request(rid: str, req: dict) -> str:
     # failed). Reporting "done" there would hide a real failure.
     if status == "failed":
         return "failed"
-    if status == "done" or (prog["total"] and prog["done"]):
-        return "done"
+    # 2026-12-21: a queue the owner had stopped on purpose must not look
+    # like one that was never run.
+    if status == "stopped":
+        return "stopped"
+    # 2026-12-22 22:45: a queue that is still running its QA baton must
+    # not read as "done" just because the deliverables are on disk. The
+    # deliverables were written by the work baton; the QA verdict is what
+    # makes the gate pass, and it had not been produced yet. So the live
+    # states are checked BEFORE the output count.
     if status in ("running", "waiting_approval", "waiting_owner", "waiting_answer"):
         return "stale" if st_pid_dead(sf) else "running"
+    if status == "done" or (prog["total"] and prog["done"]):
+        return "done"
     return "never"
 
 def _request_summary(req: dict) -> str:
@@ -242,6 +963,13 @@ def real_progress(req: dict) -> dict:
     missing = []
     for p in produces:
         good, why = is_real(p)
+        # 2026-12-22: the runner's verdict is not enough. A skeleton
+        # ("每一節都是（骨架，待補）") passed output_is_real() and made
+        # the web page say "2 / 2" for a document that has no content.
+        # relay_queue.py may not be changed, so the skeleton check is
+        # done here, in the shared core.
+        if good and is_skeleton_file(p):
+            good, why = False, "只是骨架（每一節都沒有內容）"
         if good:
             have += 1
             continue
@@ -376,6 +1104,604 @@ def _short(path: str, limit: int = 46) -> str:
     return p if len(p) <= limit else "…" + p[-(limit - 1):]
 
 
+def _reason_is_about_a_fixed_skeleton(reason: str) -> bool:
+    """True when a QA reason complains that a delivery is still a skeleton
+    and that delivery has since been written.
+
+    2026-12-22: G1's QA report of 2026-12-21 said "交付物 1 ... 仍是骨架".
+    The rd agent wrote both files on 2026-12-22, so that reason no longer
+    describes the file. The owner has to see that, otherwise the page
+    asks for work that is already done.
+    """
+    s = str(reason or "")
+    if "仍是骨架" not in s and "骨架，待補" not in s:
+        return False
+    # find the file the reason talks about
+    for m in re.finditer(r"(/[^\s、，；;]+\.md)", s):
+        p = Path(m.group(1))
+        if not p.is_absolute():
+            p = ROOT / m.group(1).lstrip("/")
+        if p.exists() and not is_skeleton_file(p):
+            return True
+    return False
+
+
+def failure_reason_from_state(st: dict) -> list[str]:
+    """The same list, but from a state dict the caller already has.
+
+    The page already loads every state file, so reading it a second time
+    here would be a chance for the two copies to disagree.
+
+    2026-12-21 (owner): "只看到 7 項?" - G0 showed a failure even
+    though it is approved, because the QA had sent it back twice on
+    the way. A gate that was sent back and then passed has no open
+    failure any more, so only the LAST verdict counts: if the newest
+    review passed, there is nothing to show.
+
+    2026-12-22: the same rule for the queue's own status - a run that
+    ended well (done) or is merely waiting for someone has no open
+    failure either. A run that failed or was stopped does.
+    """
+    out: list[str] = []
+    if not isinstance(st, dict) or st.get("dry_run"):
+        return out
+    if str(st.get("status") or "") in ("done", "waiting_answer", "waiting_owner"):
+        return out
+    reviews = (st.get("stage") or {}).get("reviews") or []
+    # the newest verdict decides - an earlier "fail" that was fixed
+    # later is history, not an open failure
+    last_fail = None
+    for rev in reviews:
+        if rev.get("result") == "fail":
+            last_fail = rev
+        elif rev.get("result") in ("pass", "invalid"):
+            last_fail = None
+    if last_fail is not None:
+        for r in last_fail.get("reasons") or []:
+            s = str(r).strip()
+            if s:
+                out.append(s)
+    # 2026-12-22: a QA reason can describe a problem that has since been
+    # fixed. G1's QA report of 2026-12-21 said "交付物 1 ... 仍是骨架"
+    # and "交付物 2 ... 仍是骨架" - the rd agent wrote both files on
+    # 2026-12-22, so those two reasons no longer describe the files.
+    # Showing them as open problems would send the owner to fix
+    # something that is already done. A reason that names a skeleton
+    # delivery is marked as fixed when that delivery is no longer a
+    # skeleton; the rest of the reason (the part about what to write)
+    # stays, because the content still has to be right.
+    if out:
+        still = []
+        for s in out:
+            if _reason_is_about_a_fixed_skeleton(s):
+                still.append(s + "（此項已於 2026-12-22 由 rd 寫出交付物而修正）")
+            else:
+                still.append(s)
+        out = still
+    # the baton that ended up failing
+    #
+    # 2026-12-22: only the LAST run counts. Before, every failed baton
+    # in the whole history was listed, so G1 showed four old failures
+    # ("沒有產出" from work-3/4/5) even though work-6 had written both
+    # deliverables and the only open problem was that the QA baton
+    # wrote no report. The owner reads this list to decide what to do
+    # next; a list of already-fixed problems is noise.
+    #
+    # 2026-12-23: the old code took "the failed batons AFTER the last
+    # successful one" - but in a baton queue the work baton comes FIRST
+    # and the QA batons after it, so when the QA sends the work back and
+    # the return budget runs out it is the WORK baton that ends up
+    # marked failed, at the front of the list. The rule found no failed
+    # baton at all and the owner saw a red light with no reason.
+    #
+    # The rule now has two steps:
+    #   1. the failed batons after the last successful one - these are
+    #      the failures of the current run (2026-12-22 rule, kept);
+    #   2. if that finds nothing but there IS a failed baton, the LAST
+    #      failed baton's note is the reason (the runner writes it
+    #      there). This is the baton-queue case.
+    batons = st.get("batons") or []
+    last_ok = None
+    for i, b in enumerate(batons):
+        if b.get("status") == "done":
+            last_ok = i
+    failed = [b for b in batons[(last_ok + 1) if last_ok is not None else 0:]
+               if b.get("status") == "failed"]
+    if not failed:
+        failed = [b for b in batons if b.get("status") == "failed"]
+    for b in failed:
+        note = str(b.get("note") or "").strip()
+        if note:
+            out.append(f"[{b.get('id')}] {note}")
+    return out
+
+
+def failure_reason(rid: str) -> list[str]:
+    """Why the last run failed, in the owner's words.
+
+    2026-12-21 (owner): "gate-barcode-scanner-ms7a37-g1 失敗 -> web沒有
+    show出失敗的原因?" - a red light without a reason is not
+    actionable. The reasons live in two places in the state file:
+
+      * stage.reviews[].reasons[] - what the QA check found wrong
+      * the failed baton's note   - what was missing at the end
+
+    Both are returned, newest review first, so the page can show the
+    owner what to fix instead of "failed".
+    """
+    sf = state_path(rid)
+    if not sf.exists():
+        return []
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    return failure_reason_from_state(st)
+
+
+def owner_decisions(rid: str) -> list[dict]:
+    """The same list, read from the state file on disk."""
+    try:
+        st = json.loads(state_path(rid).read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    return owner_decisions_from_state(st)
+
+
+def owner_decisions_from_state(st: dict) -> list[dict]:
+    """The failures that need the owner to decide something.
+
+    2026-12-22 (owner): "進度與下一步->現在要你回答...這是什麼功能?"
+    and then "好" to having the queue's own questions joined to it.
+
+    A QA reason is not always a gap the agent can close: some of them
+    say "this needs the owner to choose" (a package exception, a
+    trade-off between two datasheets). Those belong in "現在要你回答",
+    otherwise the owner has to open the failure drop-down and read
+    every reason to find the ones addressed to them.
+
+    The wording the QA itself uses is what is matched here - the QA
+    writes "需老闆裁示" when it means the owner, and "已確認裁示" or
+    "不得自行改寫裁示" when it means an existing decision. A question
+    that asks whether something *needs* a decision ("是否需老闆裁示")
+    is a request for a list, not a decision, so it is left out.
+    """
+    if not st:
+        return []
+    out = []
+    reasons = failure_reason_from_state(st)
+    for i, r in enumerate(reasons, 1):
+        if not _needs_owner_decision(r):
+            continue
+        out.append({"kind": "decision",
+                    "text": r,
+                    "from": "QA 退回理由",
+                    "domain": "req",
+                    "item": i,
+                    "total": len(reasons)})
+    return out
+
+
+# "needs the owner to decide" - but not "does this need a decision"
+# 2026-12-22 (owner): the QA writes many ways to ask - 需老闆裁示、
+# 待老闆裁示、要老闆裁示、請老闆裁示、老闆裁示、老闆決定、老闆拍板.
+# What it must NOT match: 是否需老闆裁示 (that asks for a list).
+_DECISION_RX = re.compile(
+    r"(?<!是否)(?<!有無)(?<!是否要)老闆裁示|老闆決定|老闆拍板"
+    r"|需你裁示|由老闆決定|需老闆決定")
+
+
+def _is_asking_whether(text: str) -> bool:
+    """「是否需老闆裁示」- a request for a list, not a decision."""
+    return bool(re.search(r"是否|有無|要不要", text))
+
+
+def _needs_owner_decision(text: str) -> bool:
+    """Does this failure ask the owner to decide something, right now?
+
+    2026-12-22 (owner): "第 3 項要老闆裁示 -> 不是已給了？"
+    The QA reason was: 「查不到 SOP/SOT 同類料號時必須明寫並列為
+    "需老闆裁示之封裝例外"」. That is a sentence the agent has to write
+    INTO the document, under a condition - not a question for the owner
+    today. Matching the words alone pulled it into the pending list.
+
+    Two things are therefore left out:
+
+      * text inside 「」 - a quoted phrase, i.e. the wording the agent
+        should use, not a request to the owner;
+      * "是否需老闆裁示" - a request for a list, not a decision.
+    """
+    if not text:
+        return False
+    # drop quoted phrases - the agent's wording, not the owner's question
+    stripped = re.sub(r"「[^」]*」", "", text)
+    stripped = stripped.replace('"', "").replace("'", "")
+    if _is_asking_whether(stripped):
+        return False
+    return bool(_DECISION_RX.search(stripped))
+
+
+def failure_report_path(rid: str) -> str:
+    """The QA report of the last failed review, as a project relative path.
+
+    The page links to it so the owner can read the whole verdict, not
+    only the short reasons.
+    """
+    sf = state_path(rid)
+    if not sf.exists():
+        return ""
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    for rev in (st.get("stage") or {}).get("reviews") or []:
+        rep = str(rev.get("report") or "")
+        if rep:
+            try:
+                return str(Path(rep).resolve().relative_to(ROOT))
+            except Exception:
+                return rep
+    return ""
+
+
+def _purpose_steps(req: dict, limit: int = 6) -> list[str]:
+    """The numbered work steps of a request, so the owner can see what it
+    actually does - not just a one line summary.
+
+    2026-12-23 (owner): "你的進度與下一步 都沒說明下一步... WEB 沒有明確
+    表示，USER 會不知道要做什麼". A summary like "先查庫、查不到才自建"
+    does not tell the owner what the agent will actually do to it.
+
+    The prompts the PM writes already list the work as numbered steps
+    ("1. ... 2. ..."), so they are read back out of the request file
+    instead of being written twice.
+    """
+    texts: list[str] = []
+    for b in (req.get("batons") or []):
+        if b.get("prompt"):
+            texts.append(str(b["prompt"]))
+    for s in (req.get("stages") or []):
+        for key in ("work_prompt", "assign_prompt"):
+            if s.get(key):
+                texts.append(str(s[key]))
+    steps: list[str] = []
+    rx = re.compile(r"^\s*(\d+)[.、)]\s*(\S.*)$")
+    for text in texts:
+        lines = text.splitlines()
+        i = 0
+        while i < len(lines):
+            m = rx.match(lines[i])
+            if not m:
+                i += 1
+                continue
+            body = " ".join(m.group(2).split())
+            # a numbered line may continue on the next lines - they belong
+            # to the same step, not to a step of their own
+            j = i + 1
+            while j < len(lines):
+                nxt = lines[j].strip()
+                if not nxt or rx.match(lines[j]):
+                    break
+                if nxt.startswith(("-", "*", "|", "【", "│", "─", "=")):
+                    break
+                # a line that starts the deliverable list ends the step -
+                # from there on the text describes the file, not the work
+                if re.match(r"^[^：:]{1,30}[：:]\s*[^：:]{0,10}\s*[/~]\S+", nxt):
+                    break
+                body = f"{body} {nxt}"
+                j += 1
+            i = j
+            if not body or len(body) < 4:
+                continue
+            # a line that only names a file is not a work step
+            if re.match(r"^[/~]?\S*/\S+\.\w{1,6}$", body):
+                continue
+            # "回報草稿：/path/xxx.md ..." names the deliverable, not the
+            # work - skip the whole step
+            if re.match(r"^[^：:]{1,30}[：:]\s*[^：:]{0,10}\s*[/~]\S+", body):
+                continue
+            if len(body) > 110:
+                body = body[:110].rstrip("，、：: ") + "…"
+            steps.append(f"{m.group(1)}. {body}")
+    # keep the order, drop duplicates
+    seen = set()
+    out = []
+    for s in steps:
+        # the same step may be numbered twice in a prompt that has two
+        # numbered lists - compare the text, not the number
+        key = s.split(". ", 1)[1]
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(s)
+    return out[:limit]
+
+
+def _owner_profiles(req: dict) -> list[str]:
+    """The profiles that will do the work, in order.
+
+    2026-12-23 (owner): the page has to say who does the work, so the
+    owner knows what kind of agent he is starting.
+    """
+    out: list[str] = []
+    for b in (req.get("batons") or []):
+        p = str(b.get("profile") or "")
+        if p and p not in out:
+            out.append(p)
+    for s in (req.get("stages") or []):
+        p = str(s.get("owner_profile") or "")
+        if p and p not in out:
+            out.append(p)
+    return out
+
+
+def _next_step(rid: str, kind: str, prog: dict, req: dict) -> str:
+    """What the owner has to do about this request right now.
+
+    2026-12-23 (owner): the same - the page has to say what comes next,
+    not only what the state is.
+    """
+    note = " ".join(str(req.get("next_note") or "").split())
+    have = prog.get("have", 0)
+    total = prog.get("total", 0)
+    if kind == "done":
+        base = "已完成，這一項不用再動作"
+    elif kind == "running":
+        base = "正在執行，等它跑完就好"
+    elif kind == "failed":
+        base = "上次執行失敗，看下面列出的失敗原因；修正後按「啟動」重跑"
+    elif kind == "stale":
+        miss = total - have
+        base = (f"上次中斷（程序已停止），還缺 {miss} 個產出；"
+                "按「啟動」可以重跑")
+    else:  # never
+        base = "還沒執行過，按「啟動」開始"
+    if note:
+        base = f"{base}。{note}"
+    return base
+
+
+# --------------------------------------------------------------- archive
+# 2026-12-23 (owner): 「什麼是用不到的過時的佇列，什麼是需要正確的佇列，
+# 為什麼都沒刪除，這樣資訊很亂」. The request files and their state files
+# are the audit trail of what was tried, so they are NOT deleted. Instead
+# each request is put in one of three buckets and the page shows the
+# bucket, so the owner sees at once what still has to run, what is
+# finished, and what is dead weight.
+#
+#   active     - still to do, or worth running again
+#   completed  - finished and accepted (runner done, QA pass)
+#   archived   - superseded, failed for good, or not real work at all
+#
+# An archived request keeps its files; it simply gets no start button and
+# says why it was put away.
+#
+# 2026-12-24 (owner): the buckets above only changed how the PAGE shows
+# the queue. The files themselves still sat in one flat directory, so
+# "為什麼都沒刪除" was still true when the owner looked at the folder.
+# The archive directory below is the physical half of the same idea:
+# a finished or superseded queue keeps EVERY file, grouped in its own
+# folder, so the working directory only holds what can still run.
+
+
+def archive_root() -> Path:
+    """Where the archived queues live."""
+    return STATE_DIR / ARCHIVE_DIRNAME
+
+
+def archive_queue_dir(rid: str, category: str = "") -> Path:
+    """The folder of one archived queue.
+
+    2026-12-24: the archive has two shelves, because "archived" is not
+    one thing. A queue that did its work and passed belongs on the
+    "completed" shelf; one that was superseded or never was real work
+    belongs on the "obsolete" shelf. The shelf decides which bucket the
+    owner sees, so a finished gate must not be shown as dead weight.
+    """
+    cat = category or "obsolete"
+    return archive_root() / cat / rid
+
+
+def archive_categories() -> list[str]:
+    return ["completed", "obsolete"]
+
+
+def state_path(rid: str) -> Path:
+    """The state file of a queue - live one first, archived one second.
+
+    The archive keeps the file under its own name (state.json), so a
+    lookup has to try both places. A live state always wins: a queue
+    that can run again owns the live path.
+    """
+    live = STATE_DIR / f"{rid}.state.json"
+    if live.exists():
+        return live
+    for cat in archive_categories():
+        archived = archive_queue_dir(rid, cat) / "state.json"
+        if archived.exists():
+            return archived
+    return live
+
+
+def request_path(rid: str) -> Path:
+    """The request file of a queue - live one first, archived one second."""
+    live = REQUESTS_DIR / f"{rid}.json"
+    if live.exists():
+        return live
+    for cat in archive_categories():
+        archived = archive_queue_dir(rid, cat) / "request.json"
+        if archived.exists():
+            return archived
+    return live
+
+
+def archived_queue_ids() -> list[str]:
+    """The queues that have been moved into the archive."""
+    out = []
+    root = archive_root()
+    if not root.is_dir():
+        return out
+    for cat in archive_categories():
+        d = root / cat
+        if not d.is_dir():
+            continue
+        for p in sorted(d.iterdir()):
+            if p.is_dir() and ((p / "state.json").exists()
+                               or (p / "request.json").exists()):
+                out.append(p.name)
+    return out
+
+
+def archive_category_of(rid: str) -> str:
+    """Which shelf a queue sits on: completed, obsolete or "" (live)."""
+    for cat in archive_categories():
+        if archive_queue_dir(rid, cat).is_dir():
+            return cat
+    return ""
+
+
+def archive_manifest_path() -> Path:
+    """Where the move record is kept."""
+    return archive_root() / "MANIFEST.json"
+
+
+def archive_manifest() -> dict:
+    """rid -> what was moved where, and why.
+
+    The manifest is the audit trail of the archive: nothing is deleted,
+    so every file can still be found at the path it was moved to.
+    """
+    p = archive_manifest_path()
+    if not p.exists():
+        return {}
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out: dict[str, dict] = {}
+    for a in (d.get("archived") or []):
+        if isinstance(a, dict):
+            rid = str(a.get("id") or "").strip()
+            if rid:
+                out[rid] = a
+    return out
+
+
+def archive_queue(rid: str, reason: str, category: str = "obsolete", as_id: str = "") -> dict:
+    """Move one queue's files into the archive folder. Nothing is deleted.
+
+    Every file the queue owns is moved with it - request, state, runner
+    log, run directory, QA verdicts, owner answers - so the evidence
+    trail survives the move. The manifest records the old path, the new
+    path and the reason.
+
+    as_id (2026-12-24, G3 rerun): file the run under another id (e.g.
+    "<rid>__try1") so the gate's own id stays live and startable.
+    """
+    dest = archive_queue_dir(as_id or rid, category)
+    dest.mkdir(parents=True, exist_ok=True)
+    moved: list[dict] = []
+
+    def _mv(src: Path, rel: str) -> None:
+        if not src.exists():
+            return
+        tgt = dest / rel
+        tgt.parent.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(src), str(tgt))
+        moved.append({"from": str(src), "to": str(tgt)})
+
+    _mv(REQUESTS_DIR / f"{rid}.json", "request.json")
+    _mv(STATE_DIR / f"{rid}.state.json", "state.json")
+    _mv(STATE_DIR / f"{rid}.runner.log", "runner.log")
+    _mv(STATE_DIR / f"{rid}.resume.log", "resume.log")
+    _mv(STATE_DIR / rid, "runs")
+    for f in sorted(QA_DIR.glob(f"{rid}__*.json")):
+        _mv(f, f"qa/{f.name}")
+    for f in sorted(ANSWERS_DIR.glob(f"{rid}__*.json")):
+        _mv(f, f"answers/{f.name}")
+    for f in sorted(PENDING_DIR.glob(f"{rid}__*.json")):
+        _mv(f, f"pending/{f.name}")
+
+    rec = {"id": as_id or rid, "category": category, "reason": reason,
+           "moved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "files": moved}
+    if as_id:
+        rec["original_id"] = rid
+    man = archive_manifest()
+    man[as_id or rid] = rec
+    archive_root().mkdir(parents=True, exist_ok=True)
+    archive_manifest_path().write_text(
+        json.dumps({"archived": [man[k] for k in sorted(man)]},
+                   ensure_ascii=False, indent=2), encoding="utf-8")
+    return rec
+
+
+def archive_entries() -> dict:
+    """id -> why it was archived, from every project's archive list."""
+    out: dict[str, str] = {}
+    # 2026-12-24: the physical archive manifest is the primary record -
+    # it is written when a queue is actually moved.
+    for rid, rec in archive_manifest().items():
+        out[rid] = str(rec.get("reason") or "").strip()
+    cands = [ROOT / "logs" / "queue" / "archive.json"]
+    try:
+        cands += sorted((ROOT / "projects").glob("*/logs/queue_archive.json"))
+    except Exception:
+        pass
+    for p in cands:
+        try:
+            d = json.loads(Path(p).read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for a in (d.get("archived") or []):
+            if not isinstance(a, dict):
+                continue
+            rid = str(a.get("id") or "").strip()
+            if rid:
+                out[rid] = str(a.get("reason") or "").strip()
+    return out
+
+
+def request_bucket(rid: str, kind: str, done: bool, archived_reason: str,
+                   req: dict | None = None) -> str:
+    """active | completed | archived - the three honest buckets."""
+    if archived_reason:
+        # 2026-12-24: a queue that was moved to the "completed" shelf
+        # did its work and passed - it belongs with the finished ones,
+        # not with the dead weight. Only the "obsolete" shelf (superseded,
+        # failed for good, never real work) is dead weight.
+        if archive_category_of(rid) == "completed":
+            return "completed"
+        return "archived"
+    if kind == "running":
+        return "active"
+    # 2026-12-23: a gate request whose gate is already approved is
+    # finished work, even when the queue itself ended in "stale" or
+    # "failed" (the gate was approved on other evidence). It must not
+    # sit in the "needs starting" list, or the owner is offered a gate
+    # that is closed.
+    if req is not None and _gate_request_approved(req):
+        return "completed"
+    if kind == "done" or done:
+        return "completed"
+    return "active"
+
+
+def _gate_request_approved(req: dict) -> bool:
+    """True when this request is a gate request whose gate is approved."""
+    name = str((req or {}).get("name") or "")
+    if not name.startswith("gate-"):
+        return False
+    project = str((req or {}).get("project") or "")
+    gates = [str(s.get("gate")) for s in ((req or {}).get("stages") or [])]
+    if not project or not gates:
+        return False
+    try:
+        rows = read_gate_rows(project)
+    except Exception:
+        return False
+    return any((rows.get(g) or {}).get("status", "").strip() == "已批准" for g in gates)
+
+
 def describe_request(req: dict) -> dict:
     """Human-readable summary of one request file.
 
@@ -424,7 +1750,7 @@ def describe_request(req: dict) -> dict:
 
     state = ""
     done = False
-    sf = STATE_DIR / f"{rid}.state.json"
+    sf = state_path(rid)
     if sf.exists():
         try:
             st = json.loads(sf.read_text(encoding="utf-8"))
@@ -443,6 +1769,8 @@ def describe_request(req: dict) -> dict:
     # Ask the files on disk what really happened.
     prog = real_progress(req)
     kind = classify_request(rid, req)
+    arch_reason = archive_entries().get(rid, "")
+    bucket = request_bucket(rid, kind, done, arch_reason, req)
     if kind == "done" and not done:
         done = True
         state = "實際產出已到位（state 檔過期）"
@@ -467,6 +1795,23 @@ def describe_request(req: dict) -> dict:
         "have": prog["have"],
         "total": prog["total"],
         "missing": prog["missing"],
+        # 2026-12-22: the deliverables may be on disk and still be
+        # skeletons. The owner has to see that on the page, not just a
+        # count that says "2 / 2".
+        "skeleton": [Path(p).name for p in produces if is_skeleton_file(p)],
+        # 2026-12-21 (owner): a failed queue must say why, not just be red.
+        "failure": failure_reason(rid) if kind in ("failed", "stale") else [],
+        # 2026-12-23 (owner): "你的進度與下一步 都沒說明下一步... WEB 沒有
+        # 明確表示，USER 會不知道要做什麼" - what the work actually is,
+        # and what the owner has to do about it now.
+        "purpose": _purpose_steps(req),
+        "next_step": _next_step(rid, kind, prog, req),
+        "owner_profile": _owner_profiles(req),
+        # 2026-12-23 (owner): the three buckets. The page groups the
+        # requests by this, so the owner sees at once what still has to
+        # run, what is finished and what is dead weight.
+        "bucket": bucket,
+        "archived_reason": arch_reason,
     }
 
 
@@ -529,11 +1874,65 @@ def describe_requests() -> list[dict]:
         # a request must name itself; without a name it is not a request
         if not (req.get("name") or req.get("id")):
             continue
+        # 2026-12-21 (owner): "啟動佇列: pmmsg-... 是什麼?" - a PM chat
+        # message is not a piece of work. It has no produces and no needs,
+        # and it is not something the owner starts. The live chat answers
+        # the owner directly; this file is only the audit trail, so it must
+        # not sit in the list of runnable queues.
+        if str(req.get("name") or "").startswith("pmmsg-"):
+            continue
+        # 2026-12-23 (owner): "G2 不是在 ai-electronics 都已通過..." - the
+        # owner pressed the wrong button because "啟動佇列" listed a redo
+        # request for a gate that had already been approved. A redo request
+        # is only meaningful while its gate is still open; once the gate is
+        # approved the button is a trap, so it must not be listed.
+        if _redo_for_approved_gate(req):
+            continue
+        try:
+            out.append(describe_request(req))
+        except Exception:
+            continue
+    # 2026-12-24 (owner): the archived queues are moved out of
+    # logs/queue/requests/, but the owner still has to see them - just
+    # in the "封存" bucket instead of the runnable list. They are read
+    # from the archive folder, where every file of theirs is kept.
+    for rid in archived_queue_ids():
+        f = request_path(rid)
+        if not f.exists() or f.parent.parent.name not in archive_categories():
+            continue
+        try:
+            req = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if not isinstance(req, dict):
+            continue
+        if not (req.get("name") or req.get("id")):
+            continue
+        if str(req.get("name") or "").startswith("pmmsg-"):
+            continue
         try:
             out.append(describe_request(req))
         except Exception:
             continue
     return out
+
+
+def _redo_for_approved_gate(req: dict) -> bool:
+    """True when this is a redo request whose gate has already been approved."""
+    name = str(req.get("name") or "")
+    if not name.startswith("redo-"):
+        return False
+    project = str(req.get("project") or "")
+    if not project:
+        return False
+    # redo-<project>-<gate>-<stamp>[-n]
+    rest = name[len("redo-"):]
+    for gate in GATE_TABLE:
+        if rest.startswith(project + "-" + gate.lower()):
+            rows = read_gate_rows(project)
+            row = rows.get(gate)
+            return bool(row and row["status"].strip() == "已批准")
+    return False
 
 def list_requests() -> list[str]:
     return sorted(f.stem for f in REQUESTS_DIR.glob("*.json")
@@ -545,24 +1944,41 @@ def launch(rq, queue_file: str, name: str) -> str:
     rq.STATE_DIR.mkdir(parents=True, exist_ok=True)
     log = rq.STATE_DIR / f"{name}.runner.log"
     py = shutil.which("python3", path=CLEAN_PATH) or "/usr/bin/python3"
-    argv = [py, str(QUEUE_SCRIPT), "run", queue_file]
+    # 2026-12-21: the runner is started through queue_runner_with_retry.py.
+    # A provider-side fault (the anthropic SDK's content_block mismatch
+    # killed gate-barcode-scanner-ms7a37-g0 twice) is a transient API
+    # failure, not a real result - the wrapper retries those and leaves
+    # everything else to fail as it did.
+    runner = RETRY_RUNNER
+    argv = [py, str(runner), queue_file] if runner.exists() else [py, str(QUEUE_SCRIPT), "run", queue_file]
+    env = {k: os.environ[k] for k in ("HOME", "USER", "LOGNAME", "LANG", "XDG_RUNTIME_DIR",
+                                      "DBUS_SESSION_BUS_ADDRESS") if k in os.environ}
+    env["PATH"] = CLEAN_PATH
+    # 2026-12-23: the 8766 watchdog restarts the service without
+    # XDG_RUNTIME_DIR / DBUS_SESSION_BUS_ADDRESS, so "systemd-run --user"
+    # cannot reach the user bus and every owner "start" died with
+    # "Failed to connect to user scope bus". Fall back to a detached
+    # Popen instead of refusing to start the queue at all.
     if shutil.which("systemd-run"):
         unit = f"ms7a37-queue-{name}-{time.strftime('%m%d%H%M%S')}"
         cmd = ["systemd-run", "--user", "--collect", "--quiet", f"--unit={unit}",
                f"--working-directory={ROOT}", "-p", f"StandardOutput=append:{log}",
                "-p", f"StandardError=append:{log}", f"--setenv=PATH={CLEAN_PATH}",
                f"--setenv=LANG={os.environ.get('LANG', 'C.UTF-8')}"] + argv
+        for k in ("XDG_RUNTIME_DIR", "DBUS_SESSION_BUS_ADDRESS"):
+            if k in env:
+                cmd.append(f"--setenv={k}={env[k]}")
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
-        if r.returncode != 0:
-            return f"❌ systemd-run 失敗（rc={r.returncode}）：{(r.stderr or r.stdout).strip()[:300]}"
-        return f"▶ 佇列 {name} 已啟動\nunit：{unit}\nlog：{log}"
-    env = {k: os.environ[k] for k in ("HOME", "USER", "LOGNAME", "LANG", "XDG_RUNTIME_DIR",
-                                      "DBUS_SESSION_BUS_ADDRESS") if k in os.environ}
-    env["PATH"] = CLEAN_PATH
+        if r.returncode == 0:
+            return f"▶ 佇列 {name} 已啟動\nunit：{unit}\nlog：{log}"
+        sysd_err = (r.stderr or r.stdout).strip()[:300]
+    else:
+        sysd_err = "systemd-run 不存在"
     with open(log, "a", encoding="utf-8") as fh:
         subprocess.Popen(argv, stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
                          cwd=str(ROOT), env=env, start_new_session=True)
-    return f"▶ 佇列 {name} 已啟動\nlog：{log}"
+    return (f"▶ 佇列 {name} 已啟動（未使用 systemd-run，改用直接啟動）\nlog：{log}\n"
+            f"⚠ systemd-run 原因：{sysd_err}")
 
 
 def read_gate_rows(project: str) -> dict:
@@ -621,7 +2037,38 @@ def build_gate_request(project: str, gate: str) -> dict:
     stamp = time.strftime("%Y%m%d")
     produces = []
     for folder, stem, label in GATE_DELIVERABLES[gate]:
-        produces.append(f"projects/{project}/{folder}/{stem}_v0.1_{stamp}.md")
+        rel = f"projects/{project}/{folder}/{stem}_v0.1_{stamp}.md"
+        # 2026-12-22: if a draft for this stem already exists, that is the
+        # file the QA verdict is about and the one GATES.md's evidence
+        # column names. Writing a new file with today's date would leave
+        # the old draft in place and QA would check the old one again.
+        existing = sorted((ROOT / "projects").glob(f"{project}/{folder}/{stem}_v0.1_*.md"))
+        if existing:
+            rel = f"projects/{project}/{folder}/{existing[-1].name}"
+        # 2026-12-23 01:55: the drafts/ sub-folder counts too. G2's
+        # deliverable is defined as "02_schematic/schematic_v0.1_<date>.md"
+        # but the rd role writes drafts into "02_schematic/drafts/" - the
+        # same layout G1 uses. The runner checks the produces paths for a
+        # mtime change, so if the request points at the parent folder and
+        # the agent writes into drafts/, the runner sees "no output" and
+        # sends the gate back for no reason.
+        if not existing:
+            in_drafts = sorted((ROOT / "projects").glob(
+                f"{project}/{folder}/drafts/{stem}_v0.1_*.md"))
+            if in_drafts:
+                rel = f"projects/{project}/{folder}/drafts/{in_drafts[-1].name}"
+        # 2026-12-23 (owner): "G2 到底是已批准還是沒有？" - while checking
+        # that answer I found a real defect: the glob above only matched
+        # "_v0.1_", so a corrected "_v0.2_" draft was ignored and the gate
+        # request pointed at the SUPERSEDED file. For G2 that was the
+        # double-inductor read-back (v0.1), while the truth on disk is the
+        # single-inductor one (v0.2). The gate would have been approved
+        # against a drawing that was thrown away.
+        # The newest version of a stem is the one the gate must judge.
+        newest = _newest_versioned_draft(project, folder, stem)
+        if newest:
+            rel = newest
+        produces.append(rel)
     pending = re.sub(r"\*\*|`", "", row["pending"]).strip()
     assign = (f"這是 {gate}（{row['name']}）的分派。負責角色是 {owner}。\n\n"
               f"關卡定義：{meaning}\n"
@@ -629,6 +2076,27 @@ def build_gate_request(project: str, gate: str) -> dict:
     if pending and pending != "（無）":
         assign += (f"\nGATES.md 的「待確認事項」欄目前是空的；若你在本關工作過程中遇到"
                    f"需要老闆裁示的問題，寫進回覆，不要自行代答。\n")
+    common = ("【怎麼寫】\n"
+              "- 交付物要能讓老闆一眼看懂這一關有沒有通過；引用已確認決策時寫決策編號，不要重寫決策內容。\n"
+              "- 沒有把握或沒有驗證的項目一律寫「待確認」或「未驗證」，不要為了好看而編答案。\n"
+              "- 不要改 DECISIONS.md（那是老闆的裁示紀錄）。\n"
+              "- 不要改 GATES.md 的狀態、批准人、批准日期欄。\n"
+              "- 不要執行 gate_approve.py。\n"
+              "- 不要動這一關以外的目錄。\n\n"
+              "【執行寫法限制】\n"
+              "- python3 -c → 需要批准\n"
+              "- pl(){...} 或 for f in ...; do → 需要批准\n"
+              "- > /tmp/x → 被拒\n"
+              "- 命令列含 ; | && → 允許清單一律不適用\n"
+              "- 一次一個 terminal 呼叫只跑一個命令；若某條命令要批准，改用 read_file／search_files／write_file 完成\n")
+    steps = build_work_steps(project, gate, common + _gate_rulings_and_reasons(project, gate)) \
+        if gate in GATE_WORK_STEPS else []
+    if steps:
+        # the gate's produces (what QA and the PM review) = every step's files, final report last
+        seen = []
+        for sp in steps:
+            seen += [p for p in sp["produces"] if p not in seen]
+        produces = seen + [p for p in produces if p not in seen]
     work = (f"【這一棒只做 {gate} 的交付物，不要做其他關卡或角色的工作】\n\n"
             f"這一關要回答的問題：{meaning}\n"
             f"專案：{project}\n"
@@ -636,34 +2104,434 @@ def build_gate_request(project: str, gate: str) -> dict:
             f"你要產出（完整絕對路徑，缺一就算失敗）：\n"
             + "".join(f"- {p}\n" for p in produces)
             + "\n"
-            + "【怎麼寫】\n"
-            "- 交付物要能讓老闆一眼看懂這一關有沒有通過；引用已確認決策時寫決策編號，不要重寫決策內容。\n"
-            "- 沒有把握或沒有驗證的項目一律寫「待確認」或「未驗證」，不要為了好看而編答案。\n"
-            "- 不要改 DECISIONS.md（那是老闆的裁示紀錄）。\n"
-            "- 不要改 GATES.md 的狀態、批准人、批准日期欄。\n"
-            "- 不要執行 gate_approve.py。\n"
-            "- 不要動這一關以外的目錄。\n\n"
-            "【執行寫法限制】\n"
-            "- python3 -c → 需要批准\n"
-            "- pl(){...} 或 for f in ...; do → 需要批准\n"
-            "- > /tmp/x → 被拒\n"
-            "- 命令列含 ; | && → 允許清單一律不適用\n"
-            "- 一次一個 terminal 呼叫只跑一個命令；若某條命令要批准，改用 read_file／search_files／write_file 完成\n")
+            + common)
+    # 2026-12-22: a gate whose work is one huge baton can starve itself.
+    # G1 was run three times (work-3 12m36s, work-4 17m10s, work-5
+    # 24m32s) and every run ended the same way: the agent ran out of
+    # tool calls while still researching, and never wrote the two
+    # deliverables. The research was already done and already on disk
+    # (the agent's own output file and the downloaded datasheets), so
+    # the baton is told to transcribe, not to search.
+    work += GATE_WORK_EXTRA.get(gate, "")
+    # 2026-12-23 00:10: the gate request did NOT carry the owner's
+    # rulings or the QA reasons. The redo (baton mode) request did, but
+    # the regular gate request - the one that actually runs - did not.
+    # The result: the owner role had no idea that D-024 (MAX17048 =
+    # 8-Lead TDFN-EP, an exception to D-017) was already decided, so it
+    # wrote LTC2941 as the first choice and listed the decided part as
+    # "second choice". The QA caught it and sent the gate back. Every
+    # gate request must carry the owner's rulings and the QA reasons.
+    work += _gate_rulings_and_reasons(project, gate)
+    stage = {
+        "gate": gate,
+        "owner_profile": owner,
+        "produces": produces,
+        "assign_prompt": assign,
+        "work_prompt": work,
+    }
+    if gate in GATE_TIMEOUT:
+        stage["timeout"] = GATE_TIMEOUT[gate]
+    if steps:
+        stage["work_steps"] = steps
+        stage["easyeda"] = True
+        stage["assign_prompt"] += (
+            f"\n本關的產出分成 {len(steps)} 棒依序執行（每棒先寫完自己的交付物，下一棒才開始；最後一棒才整合完整報告）：\n"
+            + "".join(f"- 第 {i} 棒 {sp['label']}：" + "、".join(sp["produces"]) + "\n"
+                      for i, sp in enumerate(steps, 1))
+            + "全部交付物都在 03_pcb/drafts/（負責角色可寫的目錄），計畫裡不要要求複製或搬到 03_pcb/ 或其他目錄。"
+              "請在計畫的「要交哪些檔案」與「驗收標準」依這幾棒分段寫。\n")
     return {
         "name": gate_request_name(project, gate),
         "project": project,
-        "stages": [{
-            "gate": gate,
-            "owner_profile": owner,
-            "produces": produces,
-            "assign_prompt": assign,
-            "work_prompt": work,
-        }],
+        "stages": [stage],
     }
+
+
+def _gate_rulings_and_reasons(project: str, gate: str) -> str:
+    """The owner's rulings and the QA reasons, for a gate request.
+
+    2026-12-23 00:10. The gate request (the one that really runs) did
+    not carry either of these. Only the redo request in baton mode did.
+    The owner role therefore never saw that D-024 had already decided
+    the MAX17048 package, wrote LTC2941 as the first choice instead, and
+    the QA sent the gate back for it.
+
+    Two things go in:
+      * the owner's own rulings (owner_rulings) - what the owner decided
+        or stated, to be followed, not re-opened;
+      * the reasons of the newest QA verdict for this gate - what has to
+        be fixed, in the QA's own words.
+
+    Nothing is invented here: both come from files on disk.
+    """
+    out = ""
+    try:
+        rulings = owner_rulings(project)
+    except Exception:
+        rulings = []
+    if rulings:
+        out += "\n【老闆最近的裁示／提供的事實（照這裡做，不要自行推翻）】\n"
+        for r in rulings:
+            out += f"- （{r.get('date', '')}）{r.get('text', '')}\n"
+    rq_name = gate_request_name(project, gate)
+    sf = state_path(rq_name)
+    reasons: list[str] = []
+    report = ""
+    if sf.exists():
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+        except Exception:
+            st = {}
+        revs = (st.get("stage") or {}).get("reviews") or []
+        last = next((r for r in reversed(revs)
+                     if r.get("result") == "fail" and r.get("by") == "QA"), None)
+        if last:
+            reasons = [str(x) for x in (last.get("reasons") or [])]
+            report = str(last.get("report") or "")
+    # The newest report on disk is the one that matters: a report the
+    # runner rejected for a format problem never reaches the reviews.
+    newest = _newest_qa_report_on_disk(rq_name)
+    if newest:
+        report = newest
+    if reasons or report:
+        out += "\n【QA 退回的理由（每一條都要有一個對應的修改）】\n"
+        out += ("\n".join(f"- {r}" for r in reasons)
+                if reasons else "- （沒有記錄到理由，請先讀 QA 報告）") + "\n"
+    if report:
+        out += f"\n完整 QA 報告：{report}\n"
+    return out
+
+
+def _newest_qa_report_on_disk(rq_name: str) -> str:
+    """The newest QA report file for a queue, or "".
+
+    2026-12-23 00:12. The runner drops a report that fails its evidence
+    format check; that report never reaches stage.reviews. So the newest
+    report has to be found on disk, not in the state file.
+    """
+    if not rq_name:
+        return ""
+    cands = sorted((ROOT / "projects").glob(
+        f"*/logs/verify/qa/{rq_name}*.json"),
+        key=lambda p: p.stat().st_mtime)
+    return str(cands[-1]) if cands else ""
 
 
 def _plan_hint(project: str, gate: str) -> str:
     return f"projects/{project}/logs/dispatch/queue_{gate_request_name(project, gate)}_{gate}_plan.md"
+
+
+def _newest_versioned_draft(project: str, folder: str, stem: str) -> str:
+    """The newest version of a deliverable stem, as a project-relative path.
+
+    2026-12-23 (owner): "G2 到底是已批准還是沒有？" - while answering that
+    I found a real defect. The gate request only looked for "_v0.1_" files,
+    so a corrected "_v0.2_" draft (the single-inductor read-back that
+    replaced the double-inductor one) was ignored and the gate request
+    pointed at the SUPERSEDED drawing. A gate approved on that basis
+    would approve a circuit that was thrown away.
+
+    The rule: the newest version of a stem on disk is the one the gate
+    has to judge. The version is read from the file name ("_v0.2_" sorts
+    after "_v0.1_"), not from the mtime, because a v0.1 file may have
+    been touched later.
+    """
+    import re as _re
+    cand: list[tuple[tuple, str]] = []
+    for pat in (f"{project}/{folder}/{stem}_v*.md",
+                f"{project}/{folder}/drafts/{stem}_v*.md"):
+        for p in (ROOT / "projects").glob(pat):
+            m = _re.search(r"_v(\d+(?:\.\d+)?)_", p.name)
+            ver = tuple(int(x) for x in (m.group(1).split(".") if m else ["0"]))
+            rel = f"projects/{p.relative_to(ROOT / 'projects')}"
+            cand.append(((ver, p.name), rel))
+    if not cand:
+        return ""
+    cand.sort()
+    return cand[-1][1]
+
+
+def owner_rulings_path(project: str) -> Path:
+    """Where the owner's own rulings are appended.
+
+    2026-12-22 (owner): "MAX17048 的 TDFN-EP 封裝為 8 腳位超薄雙排
+    無引腳封裝（8-Lead TDFN-EP，尺寸 2.0mm × 2.0mm × 0.75mm，
+    腳距 0.5mm）"
+
+    That is a fact the owner supplied in conversation. It goes into
+    DECISIONS.md as a decision, but the agent that does the work is
+    started by a request file - and a request file written before the
+    ruling would not know about it. So the ruling is also appended here,
+    and every request made afterwards carries it.
+
+    This is a supplement to DECISIONS.md, not a replacement: the
+    decision record stays the authority, this is the hand-over of what
+    the owner said most recently.
+    """
+    return ROOT / "projects" / project / "logs" / "owner_rulings.jsonl"
+
+
+def append_owner_ruling(project: str, text: str, kind: str = "fact") -> dict:
+    """Record what the owner just said, so the next dispatch carries it."""
+    rec = {"at": time.time(), "date": time.strftime("%Y-%m-%d"),
+           "kind": kind, "text": text.strip()}
+    p = owner_rulings_path(project)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    _audit({"at": rec["at"], "source": "append_owner_ruling", "project": project,
+            "kind": kind, "chars": len(rec["text"])})
+    return rec
+
+
+def owner_rulings(project: str, limit: int = 10) -> list[dict]:
+    """The owner's own rulings, newest last."""
+    p = owner_rulings_path(project)
+    if not p.exists():
+        return []
+    out = []
+    for line in p.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            out.append(json.loads(line))
+        except Exception:
+            continue
+    return out[-limit:]
+
+
+def propose_redo_dispatch(project: str, gate: str) -> tuple[int, str]:
+    """Write a re-do request for a failed gate. The PM prepares it; the
+    owner starts it.
+
+    2026-12-21 (owner): "先要 rd 把那兩份文件的 §1～§12 真的填滿->
+    派工由專業 Agent做 -> 為什麼 PM 不會自動派工?"
+
+    The answer was: nothing in the system turned a QA verdict into the
+    next piece of work. The PM could write the request by hand, but
+    that is not a workflow - it only works if the PM is awake and
+    notices. So the failure itself now produces the request:
+
+    - the owner of the work comes from the gate request that failed
+      (the profile that role is mapped to), never from the PM's guess
+    - the files to fix come from that request's produces list
+    - the QA's own reasons are pasted in, so the agent that has to
+      redo the work knows exactly what was rejected
+    - the request is only WRITTEN here. Starting it stays with the
+      owner (2026-12-20: a gate is started by the owner, not by the
+      PM).
+    """
+    if gate not in GATE_TABLE:
+        return 400, f"關卡要是 G0～G6：{gate}"
+    rows = read_gate_rows(project)
+    row = rows.get(gate)
+    if row is None:
+        return 404, f"{project} 的 GATES.md 沒有 {gate} 這列"
+    if row["status"].strip() == "已批准":
+        return 409, f"{gate} 已經是「已批准」，不用重做"
+    rq_name = gate_request_name(project, gate)
+    rq_path = REQUESTS_DIR / f"{rq_name}.json"
+    if not rq_path.exists():
+        return 404, f"找不到 {rq_name} 的 request 檔"
+    try:
+        rq = json.loads(rq_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        return 400, f"讀 request 失敗：{redact(str(e))}"
+    stages = rq.get("stages") or []
+    stage = next((s for s in stages if s.get("gate") == gate), None)
+    if stage is None:
+        return 404, f"{rq_name} 沒有 {gate} 這一段"
+    owner = stage.get("owner_profile") or GATE_TABLE[gate][1]
+    produces = [p for p in (stage.get("produces") or [])]
+    if not produces:
+        return 400, f"{rq_name} 的 {gate} 沒有列出交付物，無法派工"
+    reasons = failure_reason(rq_name)
+    report = failure_report_path(rq_name)
+    stamp = time.strftime("%Y%m%d")
+    rid = f"redo-{project}-{gate.lower()}-{stamp}".lower()
+    # do not overwrite an earlier proposal: the owner may still be
+    # looking at it
+    n = 2
+    while (REQUESTS_DIR / f"{rid}.json").exists():
+        rid = f"redo-{project}-{gate.lower()}-{stamp}-{n}".lower()
+        n += 1
+    plan = _plan_hint(project, gate)
+    # 2026-12-22 (owner): "MAX17048 的 TDFN-EP 封裝為 8 腳位..."
+    # and, before that, the redo request was actually started at 13:23.
+    # The agent spent 14m56s looking up parts and then stopped with
+    # "the tool call limit was reached before I could write the files" -
+    # the two deliverables were still skeletons. Looking up and writing
+    # two long documents is too much for one baton, so the work is split:
+    #
+    #   redo-1  look up / write the lookup file
+    #   redo-2  transcribe the lookup file into the two deliverables
+    #
+    # The runner hands redo-1's output to redo-2 by itself
+    # (relay_queue.py build_prompt: "前一棒的產出，請先讀").
+    lookup_rel = f"projects/{project}/01_research/drafts/g1_lookup_v0.1_{stamp}.md"
+    # 2026-12-22: the earlier runs of this gate already looked things up.
+    # Their results are in the .output.txt files of the gate's own run
+    # directory and of any earlier redo run - the agent should read
+    # them instead of looking everything up again (that is what made the
+    # 13:23 run run out of time before it wrote anything).
+    prev_outputs = []
+    seen_dirs = []
+    for d in [STATE_DIR / rq_name] + sorted(STATE_DIR.glob(f"redo-{project}-{gate.lower()}-*")):
+        if not d.is_dir() or d in seen_dirs:
+            continue
+        seen_dirs.append(d)
+        prev_outputs += sorted(d.glob("*.output.txt"))
+    prev_outputs = [str(p) for p in prev_outputs][-12:]
+    # 2026-12-22: what the owner said most recently has to reach the
+    # agent, even when the request was prepared before the ruling.
+    rulings = owner_rulings(project)
+
+    # ---- baton 1: look up and write the lookup file -------------------
+    lookup_prompt = (
+        f"【第 1/2 棒：查證。這一棒只查資料、把查證結果寫成一份查證檔，"
+        f"不要動那兩份交付物】\n\n"
+        f"專案：{project}\n"
+        f"負責角色：{owner}\n"
+        f"本關計畫：{plan}\n"
+        f"關卡定義：{GATE_TABLE[gate][0]}\n\n"
+        f"你要寫出（完整路徑，缺一就算失敗）：\n- {lookup_rel}\n\n"
+        f"【這份查證檔要放什麼】\n"
+        "- 每一個你要用的料號：料號、LCSC 編號、封裝、關鍵參數，"
+        "以及來源（元件庫查詢結果或原廠頁面＋查詢方式與日期）。\n"
+        "- 電量計 IC 的 7-bit I²C 位址、ALRT 門檻設定方式、與 MAX17048 的差異。\n"
+        "- I²C 位址衝突結論（觸控 vs 電量計，明確寫「相同」或「不同」）、"
+        "上拉阻值建議值與計算依據（匯流排電容、裝置數、上升時間）。\n"
+        "- 被動元件與電源的完整料號；查不到就寫「未驗證（查無結果）」，不要編料號。\n"
+        "- 峰值負載逐項表與合計，以及對 TPS63020 的裕度結論。\n"
+        "- 每個與 D-017（SOP／SOT 手焊友善封裝）衝突的元件，都要寫出衝突點；"
+        "但 MAX17048 例外——老闆已裁示採 8-Lead TDFN-EP（見 D-024），"
+        "不要把它再列成待裁示項目。\n"
+        "- 老闆最近提供的事實（見下方）要寫進去，註明來源是 D-0xx。\n")
+    if prev_outputs:
+        lookup_prompt += ("\n【前一輪（同一份 redo 派工）已經查到的成果，不要重查】\n"
+                          "前一棒在時間用完前沒有把東西寫進交付物，但查證結果留在下面這個檔案裡。"
+                          "先讀它，把裡面的料號與數值直接採用並註明來源，然後只補它沒有的部分：\n"
+                          + "".join(f"- {p}\n" for p in prev_outputs)
+                          + "\n")
+    if report:
+        lookup_prompt += f"\n完整 QA 報告：{report}\n"
+    # The reasons are what has to be answered - they must not depend on
+    # the report file being there.
+    lookup_prompt += "\n【QA 退回的理由（逐條處理，這是 QA 的原文）】\n"
+    lookup_prompt += ("\n".join(f"- {r}" for r in reasons)
+                      if reasons else "- （沒有記錄到理由，請先讀 QA 報告）") + "\n"
+    if rulings:
+        lookup_prompt += "\n【老闆最近的裁示／提供的事實（照這裡做，不要自行推翻）】\n"
+        for r in rulings:
+            lookup_prompt += f"- （{r.get('date', '')}）{r['text']}\n"
+    lookup_prompt += (f"\n【必讀】\n"
+                      f"- 專案決策紀錄：projects/{project}/DECISIONS.md"
+                      "（引用決策時寫決策編號；不要改這個檔）\n"
+                      "- 規格書：projects/barcode-scanner-ms7a37/00_requirements/"
+                      "product_spec_v0.2_20261221.md\n"
+                      "\n【怎麼做】\n"
+                      "- 這一棒只寫那一份查證檔，不要動那兩份 G1 交付物。\n"
+                      "- 先寫檔再查：可以先建立檔案把已知的寫進去，再一項一項補，"
+                      "這樣即使時間用完也留得下東西。\n"
+                      "- 查不到就寫「未驗證（查無結果）」，不要編料號、不要編數值。\n"
+                      "- 不要改 DECISIONS.md；不要改 GATES.md 的狀態、批准人、批准日期欄；"
+                      "不要執行 gate_approve.py。\n")
+
+    # ---- baton 2: transcribe the lookup into the deliverables --------
+    write_prompt = (
+        f"【第 2/2 棒：撰寫交付物。這一棒只把查證檔轉寫成那兩份 G1 交付物，"
+        f"不要再重新查料號】\n\n"
+        f"專案：{project}\n"
+        f"負責角色：{owner}\n"
+        f"本關計畫（PM 寫的，含每一節的必填欄位）：{plan}\n"
+        f"關卡定義：{GATE_TABLE[gate][0]}\n\n"
+        f"你要寫出（完整路徑，缺一就算失敗）：\n"
+        + "".join(f"- {p}\n" for p in produces)
+        + f"\n前一棒（查證）已寫好的查證檔，請先讀，然後把它轉寫成上面兩份交付物：\n"
+          f"- {lookup_rel}\n\n"
+          f"【兩份交付物的章節】\n"
+          f"- 交付物 1（元件選型）：§1 選型範圍與方法、§2 選型總表、§3 電量計 IC、"
+          f"§4 I²C 匯流排、§5 QL3301L、§6 面板模組、§7 電芯、§8 儲存、"
+          f"§9 電源與被動元件、§10 峰值負載重算、§11 未驗證與未解事項、§12 與 DECISIONS.md 之一致性\n"
+          f"- 交付物 2（電路架構）：§1 架構總覽、§2 電源樹、§3 I²C 匯流排、§4 掃碼模組介面、"
+          f"§5 面板介面、§6 SD 介面、§7 ESP32-S3-WROOM-1-N16R8 腳位對應表、§8 介面交叉檢查、"
+          f"§9 電路分塊、§10 與 DECISIONS.md 之一致性、§11 未驗證與未解事項、§12 G2 待辦\n"
+          f"- 欄位格式依計畫 {plan} 的對應行。\n\n")
+    if report:
+        write_prompt += f"\n完整 QA 報告：{report}\n"
+    if rulings:
+        write_prompt += "\n【老闆最近的裁示／提供的事實（照這裡做，不要自行推翻）】\n"
+        for r in rulings:
+            write_prompt += f"- （{r.get('date', '')}）{r['text']}\n"
+    write_prompt += (f"\n【必讀】\n"
+                     f"- 專案決策紀錄：projects/{project}/DECISIONS.md"
+                     "（引用決策時寫決策編號；不要改這個檔）\n"
+                     "\n【QA 退回的理由（每一條都要有一個對應的修改）】\n"
+                     + ("\n".join(f"- {r}" for r in reasons)
+                        if reasons else "- （沒有記錄到理由，請先讀 QA 報告）")
+                     + "\n\n【怎麼寫】\n"
+                     "- 這兩個檔案可能已經存在，但內容是骨架（每一節只有「（骨架，待補）」）；"
+                     "看到這種檔案要整份重寫成有內容的正式草稿，不是小修小補。\n"
+                     "- **先寫骨架再逐節填**：用 write_file 先把整份檔案的骨架（章節標題＋已知的料號表格）"
+                     "一次寫出，再一節一節補內容。這樣即使時間用完，檔案也已經不是空骨架。\n"
+                     "- 每一條 QA 理由都要有一個對應的修改，理由沒提到的地方不要順手大改。\n"
+                     "- 引用已確認決策時寫決策編號，不要重寫決策內容。\n"
+                     "- 沒有把握或沒有查證的項目寫「待確認」或「未驗證（查無結果）」，不要編答案、不要編料號。\n"
+                     "- 不要畫正式 EDA 設計圖（.esch2／.epcb2）；正式原理圖屬 G2。\n"
+                     "- 不要改 DECISIONS.md；不要改 GATES.md 的狀態、批准人、批准日期欄；"
+                     "不要執行 gate_approve.py。\n"
+                     "- 不要動這一關以外的目錄。\n")
+    req = {
+        "name": rid,
+        "project": project,
+        # 2026-12-21: the file may already exist (the QA rejected it as a
+        # skeleton), so the progress counter would say "2 / 2" and make it
+        # look finished. The summary has to say what is really going on.
+        "summary": (f"重做 {gate}（{row['name']}）：把被 QA 退回的 "
+                    f"{len(produces)} 份交付物改到達標。"
+                    f"檔案可能已存在但是骨架，不算完成。"),
+        "batons": [
+            {
+                # 2026-12-22: baton 1 only looks up and writes the lookup
+                # file. Doing the lookups and the two long documents in
+                # one baton is what made the agent stop with nothing
+                # written down.
+                "id": "redo-1",
+                "profile": owner,
+                "prompt": lookup_prompt,
+                "needs": [plan] + [p for p in produces if not _file_has_content(p)],
+                "produces": [lookup_rel],
+            },
+            {
+                "id": "redo-2",
+                "profile": owner,
+                "prompt": write_prompt,
+                "needs": [lookup_rel],
+                "produces": produces,
+            },
+        ],
+    }
+    REQUESTS_DIR.mkdir(parents=True, exist_ok=True)
+    (REQUESTS_DIR / f"{rid}.json").write_text(
+        json.dumps(req, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    _audit({"at": time.time(), "source": "propose_redo_dispatch", "project": project,
+            "gate": gate, "queue": rid, "owner": owner,
+            "reasons": len(reasons), "result": "written"})
+    return 200, (f"已備好重做派工：{rid}\n"
+                 f"負責角色：{owner}\n"
+                 f"要重做的檔案：{len(produces)} 份\n"
+                 f"QA 理由：{len(reasons)} 條\n"
+                 f"這份派工不會自己跑，請在「啟動佇列」按「啟動」。")
+
+
+def _file_has_content(rel: str) -> bool:
+    """True when a deliverable already exists and is more than a skeleton."""
+    p = ROOT / rel
+    try:
+        return p.exists() and p.stat().st_size > 2000
+    except Exception:
+        return False
 
 
 # --------------------------------------------------------------------------
@@ -720,6 +2588,145 @@ PROFILE_WRITE = ["pending", "cron", "memories", "plans", "skills"]
 # write into the backup by accident.
 FW_REPO_IN_PROJECT = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"
 FW_REPO_BACKUP = Path.home() / "projects" / "esp32s3-barcode-scanner"
+
+
+# --------------------------------------------------------------------------
+# Channel health
+# --------------------------------------------------------------------------
+# 2026-12-22 (owner): "先完成" - two things were left over. One of them
+# was that nobody had checked whether the rd gateway still answers.
+# A restart of it had failed with "Another gateway instance is already
+# running (PID 3687296)", so the owner could not be sure the agent that
+# G1 is waiting for would ever pick the work up.
+#
+# The check is deliberately cheap and read-only: open a session on the
+# profile's own api_server, send one short message, throw the answer
+# away and delete the session. Nothing is written into the project.
+# --------------------------------------------------------------------------
+
+
+def profile_env(profile: str) -> dict:
+    """The profile's .env as a dict (values are never shown to a human)."""
+    out = {}
+    p = PROFILES_DIR / profile / ".env"
+    try:
+        for ln in p.read_text(encoding="utf-8").splitlines():
+            if "=" not in ln or ln.strip().startswith("#"):
+                continue
+            k, v = ln.split("=", 1)
+            out[k.strip()] = v.strip()
+    except OSError:
+        pass
+    return out
+
+
+def gateway_pids(profile: str) -> list[int]:
+    """The pids of the profile's gateway process."""
+    try:
+        out = subprocess.run(["ps", "-eo", "pid,cmd"], capture_output=True,
+                             text=True, timeout=20).stdout
+    except Exception:
+        return []
+    pids = []
+    for ln in out.splitlines():
+        if profile in ln and "gateway" in ln and "grep" not in ln:
+            parts = ln.strip().split()
+            if parts and parts[0].isdigit():
+                pids.append(int(parts[0]))
+    return pids
+
+
+def check_channel(profile: str, timeout: int = 240) -> dict:
+    """Is this profile's api_server alive and able to answer?
+
+    Returns a dict with ok, the reply and the reason when it failed.
+    """
+    res = {"profile": profile, "ok": False, "pids": gateway_pids(profile),
+           "api": "", "reply": "", "why": ""}
+    if not res["pids"]:
+        res["why"] = "gateway 程序沒有在跑"
+        return res
+    env = profile_env(profile)
+    host = env.get("API_SERVER_HOST", "127.0.0.1")
+    port = env.get("API_SERVER_PORT", "")
+    if not port:
+        res["why"] = ".env 沒有 API_SERVER_PORT，api_server 沒開"
+        return res
+    base = f"http://{host}:{port}"
+    res["api"] = base
+    key = env.get("API_SERVER_KEY", "")
+    sid = None
+    try:
+        st, body = _api_call(base, "/api/sessions",
+                              {"name": "healthcheck"}, "POST", key, timeout)
+        if st not in (200, 201):
+            res["why"] = f"建立 session 失敗（HTTP {st}）"
+            return res
+        j = json.loads(body)
+        sid = (j.get("session") or {}).get("id") or j.get("id")
+        if not sid:
+            res["why"] = "回應裡沒有 session id"
+            return res
+        st2, body2 = _api_call(base, f"/api/sessions/{sid}/chat",
+                                {"message": "回一句就好：通道測試。"}, "POST",
+                                key, timeout)
+        if st2 != 200:
+            res["why"] = f"對話失敗（HTTP {st2}）"
+            return res
+        j2 = json.loads(body2)
+        res["reply"] = (j2.get("message") or {}).get("content", "")
+        res["model"] = (j2.get("runtime") or {}).get("model", "")
+        res["ok"] = bool(res["reply"])
+        if not res["ok"]:
+            res["why"] = "有回應但內容是空的"
+    except Exception as e:
+        res["why"] = f"{type(e).__name__}: {e}"
+    finally:
+        if sid:
+            try:
+                _api_call(base, f"/api/sessions/{sid}", None, "DELETE", key, 30)
+            except Exception:
+                pass
+    return res
+
+
+def _api_call(base, path, payload=None, method="GET", key="", timeout=60):
+    data = None if payload is None else json.dumps(payload).encode()
+    req = urllib.request.Request(base + path, data=data, method=method,
+                                 headers={"Content-Type": "application/json"})
+    if key:
+        req.add_header("Authorization", "Bearer " + key)
+        req.add_header("X-API-Key", key)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.status, r.read().decode("utf-8", "replace")
+
+
+def check_all_channels() -> list[dict]:
+    """Health of every profile that has a directory on this host.
+
+    2026-12-22 (owner): the button "沒有回應". Two reasons, both
+    fixed here and in the page:
+
+      * each profile takes ~14 s, so asking them one after another
+        took 1 min 25 s - long enough that the owner pressed the
+        button again and nothing seemed to happen. They are asked in
+        parallel now, so the whole thing takes as long as the slowest
+        one.
+      * the result is written into globals, because the page re-draws
+        the panel every 10 s and would throw the result away.
+    """
+    profiles = [p for p in ROLE_NAMES.values()
+                if (PROFILES_DIR / p).exists()]
+    if not profiles:
+        return []
+    out = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=len(profiles)) as ex:
+        for r in ex.map(check_channel, profiles):
+            out.append(r)
+    # keep the role order, not the completion order
+    order = {p: i for i, p in enumerate(ROLE_NAMES.values())}
+    out.sort(key=lambda r: order.get(r["profile"], 99))
+    return out
 
 
 def host_settings() -> dict:
@@ -858,6 +2865,55 @@ def create_project(name: str) -> str:
     return (f"✅ 已建立專案：{name}\n目錄：{dest}\n接著可以在關卡面板按「啟動 G0」。{note}")
 
 
+def reopen_gate_for_another_fix_round(name: str) -> str:
+    """Give the owner role one more fix round after the runner gave up.
+
+    2026-12-22 23:52. The G1 queue got stuck. The runner stops a gate
+    after MAX_RETURNS (relay_queue.py:738, 1069-1073): when the QA
+    verdict is a fail and the attempt counter is over the limit, it
+    returns "waiting_owner" and LEAVES THE PHASE AT "qa". Pressing the
+    button again therefore runs the QA baton once more, gets the same
+    verdict, and stops again - the owner role never gets the reasons
+    and can never fix anything. The owner was told to press again; that
+    could not possibly work.
+
+    This resets the stage to the work phase and the attempt counter to
+    zero, so the next run hands the QA reasons back to the owner role
+    (ms7a37-rd) to fix. relay_queue.py itself is NOT modified - this
+    only rewrites the state file the runner reads at start-up
+    (relay_queue.py:1275 keeps "stage" from the old state).
+
+    It only does this when the queue is really waiting for the owner
+    AND the last review was a QA fail. A queue waiting for an answer,
+    or one that is done or running, is left alone.
+    """
+    sf = state_path(name)
+    if not sf.exists():
+        return ""
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    if st.get("status") != "waiting_owner":
+        return ""
+    stage = st.get("stage") or {}
+    if stage.get("phase") != "qa":
+        return ""
+    revs = stage.get("reviews") or []
+    last_fail = next((r for r in reversed(revs) if r.get("result") == "fail"), None)
+    if not last_fail or last_fail.get("by") != "QA":
+        return ""
+    stage["phase"] = "work"
+    stage["attempt"] = 0
+    st["status"] = "failed"
+    try:
+        sf.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as e:
+        return f"❌ 無法重設 state：{type(e).__name__}"
+    return (f"ℹ️ 已把 {name} 退回「產出」階段（QA 退回次數用盡，負責角色需再修一輪）。"
+            f"本次修改依據：{last_fail.get('report') or 'QA 報告'}")
+
+
 def start_gate(project: str, gate: str) -> str:
     """Owner action: start the queue for one gate.
 
@@ -879,21 +2935,467 @@ def start_gate(project: str, gate: str) -> str:
         # The owner pressed twice. This is not an error - the gate is
         # already started. Say so in a way that does not look like a
         # failure.
-        sf = STATE_DIR / f"{q['name']}.state.json"
+        sf = state_path(q["name"])
         running = False
+        done = False
         if sf.exists():
             try:
                 st = json.loads(sf.read_text(encoding="utf-8"))
                 running = (st.get("status") == "running" and not st_pid_dead(sf))
+                done = st.get("status") == "done"
             except Exception:
                 running = False
         if running:
             return (f"ℹ️ {gate} 已經在執行中（{path.name}），"
                     f"請看「佇列狀態」的進度。")
-        return (f"ℹ️ {gate} 已經有 request：{path.name}，"
-                f"請看「佇列狀態」的進度。")
+        # 2026-12-22 23:52: the runner stopped G1 after MAX_RETURNS and
+        # left the phase at "qa", so pressing the button again would only
+        # run the QA baton once more and stop again - the owner role
+        # would never see the reasons and could never fix them. Reset the
+        # stage to the work phase first, so this press really means
+        # "let the owner role fix it again".
+        reopened = reopen_gate_for_another_fix_round(q["name"])
+        if done:
+            prog = real_progress(q)
+            if prog["total"] and prog["have"] == prog["total"]:
+                return (f"ℹ️ {gate} 的產出已經齊了（{prog['have']}/{prog['total']}），"
+                        f"請看「佇列狀態」。")
+        # 2026-12-21 (owner): "G1 沒有button可以按了?" - the request file
+        # is there but the work never finished (it was stopped, or it
+        # failed). The owner pressing the button means "run it again", so
+        # the existing request is reused and the queue is started again.
+        #
+        # 2026-12-22: but reusing it also reuses its instructions. G1
+        # ran three times with the same "research everything" prompt and
+        # failed three times the same way. The prompt has been fixed
+        # (GATE_WORK_EXTRA), so the request is rebuilt from GATES.md
+        # before it is run again - otherwise the fix would never reach
+        # the agent. The state file is kept: it is what tells the runner
+        # which phase the gate is in.
+        try:
+            path.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+        except Exception as e:
+            return f"❌ 無法更新 request 檔：{type(e).__name__}"
+        out = run_queue(q["name"])
+        return (f"{reopened}\n{out}" if reopened else out)
+    # 2026-12-22 23:10: the stage level flag produces_allow_existing is
+    # NOT used here on purpose. relay_queue._stage_baton() copies only a
+    # whitelist of keys into the baton dict (relay_queue.py:803), so a
+    # stage level flag never reaches the baton. It would also be wrong:
+    # when the work baton is re-run the deliverables must be rewritten
+    # (the runner checks their mtime, relay_queue.py:479-482).
+    # The real reason the queue said "沒有產出: g1_part_selection..."
+    # was the work baton of an EARLIER run; when the owner re-runs a
+    # gate whose work is already done, the runner resumes at the QA
+    # phase and never touches the work baton again.
     path.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
     return run_queue(q["name"])
+
+
+# ---------------------------------------------------------------- G6 on the web
+#
+# 2026-12-21 (owner): "可在 WEB GUI 做完全部 G0~G6". G0-G5 already run
+# from the page - the owner presses the button, the queue runs the stage,
+# the PM reviews and approves it. G6 is the one gate the PM may not
+# approve: it spends the owner's money.
+#
+# The owner decided that approving G6 from the page needs a one-time
+# confirmation code, so a stray click cannot order a PCB batch. The code
+# is made by the PM (or by the page's own "make a code" button, which
+# runs the same PM-only command), shown once, and burned on use.
+#
+# The approval itself goes through tools/scripts/gate_approve.py with
+# via="web" - the same script, the same blockers (review pack, evidence,
+# open items, previous gate), the same audit log. relay_queue.py is not
+# touched.
+
+GATE_SCRIPT = ROOT.parent / "tools" / "scripts" / "gate_approve.py"
+WEB_SECRET_ENV = "ORGARCH_WEB_GATE_SECRET"
+# The 8766 service and the gate script share one secret. It lives outside
+# the repo, next to the page's own login file, because the service is
+# started by a crontab watchdog that carries no environment of its own.
+WEB_SECRET_FILE = Path.home() / ".config" / "orgarch-status" / "web_gate_secret"
+
+
+def web_secret() -> str:
+    """The shared secret, from the environment first and the file second."""
+    val = (os.environ.get(WEB_SECRET_ENV) or "").strip()
+    if val:
+        return val
+    try:
+        return WEB_SECRET_FILE.read_text(encoding="utf-8").strip()
+    except Exception:
+        return ""
+
+
+def _gate_script_env() -> dict:
+    env = dict(os.environ)
+    # The 8766 service and the gate script share a secret, so the script
+    # can tell that the request really came from this service.
+    secret = web_secret()
+    if not secret:
+        raise RuntimeError(f"8766 服務沒有設定 {WEB_SECRET_ENV}，無法批准關卡")
+    env[WEB_SECRET_ENV] = secret
+    return env
+
+
+def _run_gate_script(args: list[str], timeout: int = 120) -> tuple[int, str]:
+    """Run gate_approve.py and return (returncode, combined output)."""
+    cmd = [sys.executable, str(GATE_SCRIPT)] + args
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True,
+                           env=_gate_script_env(), cwd=str(ROOT), timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return 124, "gate_approve.py 執行逾時"
+    except Exception as e:
+        return 1, f"gate_approve.py 執行失敗：{type(e).__name__}: {e}"
+    out = (r.stdout or "") + (r.stderr or "")
+    return r.returncode, out.strip()
+
+
+def gate_review_pack(project: str, gate: str) -> dict:
+    """The latest review pack of one gate, as the page shows it."""
+    proj = ROOT / "projects" / project
+    d = proj / "reviews"
+    if not d.exists():
+        return {"exists": False, "path": "", "text": "", "name": ""}
+    pats = sorted(d.glob(f"gate_review_{gate}_v*.md"), key=lambda p: p.stat().st_mtime)
+    if not pats:
+        return {"exists": False, "path": "", "text": "", "name": ""}
+    p = pats[-1]
+    try:
+        text = p.read_text(encoding="utf-8")
+    except Exception as e:
+        return {"exists": False, "path": str(p), "text": "",
+                "name": p.name, "error": f"{type(e).__name__}"}
+    return {"exists": True, "path": str(p.relative_to(proj)),
+            "text": text, "name": p.name}
+
+
+def pm_message(project: str, text: str, mode: str = "chat") -> tuple[int, str, str]:
+    """The owner writes to the PM from the page.
+
+    2026-12-21 (owner): "為何不跟你一樣有一輸入窗？" - there was nowhere
+    on the page to talk to the PM. And then: "訊息已送達 PM 的佇列...
+    不行馬上?" - a queue message is only read on the PM's next turn.
+
+    So the page asks the PM's api_server directly and waits for the
+    answer. The queue is only the fallback.
+
+    2026-12-22 (owner): "為什麼這裡問 PM 不行，要用別的方式" - the
+    chat box could only be used to ASK. Asking was answered in the
+    box, but anything that had to be done had to be done somewhere
+    else. So there are two modes now:
+
+      chat      - talk only (what it always was)
+      dispatch  - the owner hands the PM a job; the PM may use tools
+                  and may prepare the dispatch, but may not start a
+                  gate or a queue - that stays the owner's button.
+
+    Returns ``(code, message, kind)``. kind is "chat" when the PM
+    really answered, "queued" when it fell back to the queue.
+    """
+    if not QUEUE_RE.match(project or ""):
+        return 400, "專案名不合法", "error"
+    text = (text or "").strip()
+    if not text:
+        return 400, "訊息是空的", "error"
+    if len(text) > 4000:
+        return 400, "訊息太長（上限 4000 字）", "error"
+    # 2026-12-21 (owner): "訊息已送達 PM 的佇列...不行馬上?" - a queue
+    # message is only read on the PM's next turn, which is not "right
+    # now". The PM gateway runs an OpenAI-compatible api_server, so the
+    # page can call it directly and get the answer back in this request.
+    # The queue copy is still written: it is the audit trail, and it is
+    # the fallback when the api_server is not up.
+    reply, err = pm_chat_now(project, text, mode)
+    if reply is None:
+        rid = _write_pm_queue_message(project, text)
+        if rid is None:
+            return 500, err or "PM 目前無法回覆，訊息也沒有排入佇列", "error"
+        _audit({"at": time.time(), "queue": rid, "source": "web_gui_pm_message",
+                "project": project, "result": "queued",
+                "message": f"老闆的訊息已排入佇列（{len(text)} 字）"})
+        return 200, (f"PM 即時回覆暫時無法連線（{err}），訊息已排入佇列（{rid}），"
+                     "PM 下一輪會處理並回覆。"), "queued"
+    _audit({"at": time.time(), "source": "web_gui_pm_message", "project": project,
+            "result": "answered", "chars": len(text)})
+    return 200, reply, "chat"
+
+
+def _write_pm_queue_message(project: str, text: str):
+    """Put the owner's message in the queue. Used as the fallback when
+    the PM api_server cannot be reached, and as the audit trail.
+    """
+    rid = f"pmmsg-{project}-{time.strftime('%m%d%H%M%S')}"
+    req = {
+        "name": rid,
+        "project": project,
+        "batons": [{
+            "id": "pm-msg-1",
+            "profile": "orgarch-pm",
+            "prompt": ("老闆在 8766 網頁上直接對你說話。請回覆他，並把這件事"
+                       "接到目前專案的工作脈絡裡。\n\n"
+                       f"專案：{project}\n"
+                       f"老闆的訊息：\n{text}\n\n"
+                       "請在回覆裡明確回答老闆的問題，並說明你接下來會做什麼。"),
+            "needs": [],
+            "produces": [],
+        }],
+    }
+    try:
+        (REQUESTS_DIR / f"{rid}.json").write_text(
+            json.dumps(req, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception:
+        return None
+    return rid
+
+
+# ------------------------------------------------------------------ live chat
+PM_API_ENV = Path("/home/alex_chiang/.hermes/profiles/ms7a37-pm/.env")
+PM_SESSION_ID = "web8766-pm-chat"
+
+
+def _pm_api_key() -> str:
+    try:
+        for line in PM_API_ENV.read_text(encoding="utf-8").splitlines():
+            if line.startswith("API_SERVER_KEY="):
+                return line.split("=", 1)[1].strip()
+    except Exception:
+        pass
+    return ""
+
+
+def pm_clear_chat(project: str) -> tuple[int, str]:
+    """The owner clears the chat box.
+
+    2026-12-21 (owner): "跟 PM 說話:有清除機制嗎不然會很長喔" - the log
+    has to be clearable. Clearing the page is not enough: the PM's own
+    session had grown to 58 messages and 33 tool calls, which made every
+    answer slower and more expensive. So the session is deleted too; the
+    next message starts a fresh one.
+    """
+    key = _pm_api_key()
+    if not key:
+        return 400, "找不到 PM 的 API_SERVER_KEY"
+    port = "8660"
+    try:
+        for line in PM_API_ENV.read_text(encoding="utf-8").splitlines():
+            if line.startswith("API_SERVER_PORT="):
+                port = line.split("=", 1)[1].strip() or port
+    except Exception:
+        pass
+    req = urllib.request.Request(
+        f"http://127.0.0.1:{port}/api/sessions/{PM_SESSION_ID}", method="DELETE")
+    req.add_header("Authorization", "Bearer " + key)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            r.read()
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            return 400, f"清除 PM 對話失敗：{e.code}"
+    except Exception as e:
+        return 400, f"清除 PM 對話失敗：{type(e).__name__}"
+    _audit({"at": time.time(), "source": "web_gui_pm_clear", "project": project,
+            "result": "cleared"})
+    return 200, "對話已清除。"
+
+
+def pm_chat_now(project: str, text: str, mode: str = "chat"):
+    """Ask the PM right now and wait for the answer.
+
+    Returns ``(reply, None)`` when the PM answered, or ``(None, why)``
+    when the api_server could not be reached.
+
+    The PM gateway is a separate process from this service. The call is
+    over loopback on the port the PM profile's api_server listens on.
+
+    ``mode`` is "chat" (talk only) or "dispatch" (the owner hands over
+    a job; the PM may use tools and may prepare a dispatch file, but
+    may not start a gate or a queue).
+    """
+    key = _pm_api_key()
+    if not key:
+        return None, "找不到 PM 的 API_SERVER_KEY"
+    port = "8660"
+    try:
+        for line in PM_API_ENV.read_text(encoding="utf-8").splitlines():
+            if line.startswith("API_SERVER_PORT="):
+                port = line.split("=", 1)[1].strip() or port
+    except Exception:
+        pass
+    base = f"http://127.0.0.1:{port}"
+
+    def call(method, path, payload=None, timeout=180):
+        data = json.dumps(payload).encode() if payload is not None else None
+        req = urllib.request.Request(base + path, data=data, method=method)
+        req.add_header("Authorization", "Bearer " + key)
+        req.add_header("Content-Type", "application/json")
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8", "replace")
+
+    try:
+        # make sure the session exists (it may have been dropped by a
+        # session reset)
+        try:
+            call("POST", "/api/sessions", {"id": PM_SESSION_ID,
+                                           "title": "8766 PM 對話"}, timeout=20)
+        except urllib.error.HTTPError:
+            pass  # 409 = already there, which is what we want
+        except Exception:
+            pass
+        # 2026-12-21 (owner): "訊息已送達 PM 的佇列...不行馬上?" - the
+        # owner wants an answer NOW. The PM agent is a worker: given a
+        # free-form message it may start doing a whole job (30+ tool
+        # calls) and the answer arrives minutes later. So this turn is
+        # explicitly a chat turn: talk, do not work.
+        #
+        # 2026-12-21 (owner): "為什麼 PM 不會自動派工?" - a chat turn may
+        # not use tools, but the PM must still be able to move the work
+        # forward. So the chat turn may name the dispatch that is ready
+        # and ask the owner to press the button. What it may not do is
+        # start a gate or a queue by itself.
+        #
+        # 2026-12-22 (owner): "為什麼這裡問 PM 不行，要用別的方式" -
+        # the chat box could only ask. So the owner gets two modes:
+        #   chat     - talk, no tools (as before)
+        #   dispatch - the owner hands over a job: the PM may use tools
+        #              and may write the dispatch request file, but it
+        #              may NOT start a gate or a queue. The owner's
+        #              button is still the only thing that starts work.
+        if mode == "dispatch":
+            prompt = (f"老闆在 8766 網頁上把工作交辦給你。專案：{project}\n\n"
+                      f"老闆的交辦內容：\n{text}\n\n"
+                      "這一輪是工作交辦，不是聊天。請遵守：\n"
+                      "1. 你可以並且應該使用工具：讀檔案、查資料、把工作往前做。\n"
+                      "2. 開頭先用一句話回覆老闆，說明你現在要做什麼，然後就去做。\n"
+                      "3. 你可以把派工寫成正式的 request 檔（logs/queue/requests/），"
+                      "指定負責角色、需要的輸入、必須產出的檔案；"
+                      "但**不要自己啟動**任何關卡或佇列——那是老闆的按鈕。\n"
+                      "4. 做完（或派工備妥）後，回覆老闆：做了什麼、產出在哪、"
+                      "還需要老闆按哪顆鈕。\n"
+                      "5. 不要改 DECISIONS.md 的既有列、不要改 GATES.md 的狀態／"
+                      "批准人／批准日期欄、不要執行 gate_approve.py。\n"
+                      "6. 不要畫正式 EDA 設計圖（.esch2／.epcb2）。")
+        else:
+            prompt = (f"老闆在 8766 網頁上直接對你說話。專案：{project}\n\n"
+                      f"老闆的訊息：\n{text}\n\n"
+                      "這一輪是即時對話，不是工作交辦。請遵守：\n"
+                      "1. 只用文字回答，不要呼叫任何工具、不要讀檔案、不要執行命令。\n"
+                      "2. 最多 3 句，先回答老闆問的問題。\n"
+                      "3. 如果老闆的訊息其實是要你做事，先回一句確認收到，"
+                      "並說明你接下來會做什麼；真正做事等你下一輪。\n"
+                      "4. 若老闆要的是派工（把某關的交付物交給專業角色補齊），"
+                      "就說明派工已經備好、請他在關卡面板按對應的鈕；"
+                      "不要自己啟動任何關卡或佇列。")
+        raw = call("POST", f"/api/sessions/{PM_SESSION_ID}/chat",
+                   {"message": prompt},
+                   timeout=900 if mode == "dispatch" else 300)
+        data = json.loads(raw)
+        reply = (data.get("message") or {}).get("content") or ""
+        if not reply.strip():
+            return None, "PM 回覆是空的"
+        return reply.strip(), None
+    except urllib.error.HTTPError as e:
+        return None, f"PM api_server 回應 {e.code}"
+    except Exception as e:
+        return None, f"{type(e).__name__}: {e}"
+
+
+
+def g6_web_status(project: str) -> dict:
+    """What the page needs to draw the G6 box.
+
+    Includes whether a confirmation code is waiting, and whether the gate
+    is already approved - so the page never offers a button that cannot
+    work.
+    """
+    proj = ROOT / "projects" / project
+    rows = read_gate_rows(project)
+    row = rows.get("G6", {})
+    pack = gate_review_pack(project, "G6")
+    code_path = STATE_DIR / "gate_codes" / f"{project}__G6.code.json"
+    code_state = ""
+    code_expires = 0.0
+    if code_path.exists():
+        try:
+            data = json.loads(code_path.read_text(encoding="utf-8"))
+            if data.get("used"):
+                code_state = "used"
+            elif time.time() > float(data.get("expires_at", 0)):
+                code_state = "expired"
+            else:
+                code_state = "ready"
+            code_expires = float(data.get("expires_at", 0))
+        except Exception:
+            code_state = "broken"
+    approved = "已批准" in str(row.get("status", ""))
+    # G6 can only be approved when G5 is done
+    prev_ok = "已批准" in str(rows.get("G5", {}).get("status", ""))
+    return {
+        "gate": "G6",
+        "project": project,
+        "status": row.get("status", ""),
+        "approved": approved,
+        "prev_gate_ok": prev_ok,
+        "review_pack": pack,
+        "code_state": code_state,
+        "code_expires": code_expires,
+        "pending": row.get("pending", ""),
+    }
+
+
+def g6_make_code(project: str) -> tuple[int, str]:
+    """PM side: make the one-time code and hand it to the owner."""
+    if not QUEUE_RE.match(project or ""):
+        return 400, "專案名不合法"
+    rc, out = _run_gate_script(["web-code", project, "G6"])
+    if rc != 0:
+        return 400, out or "產生確認碼失敗"
+    code = out.strip().splitlines()[-1].strip()
+    if not code:
+        return 400, out or "產生確認碼失敗"
+    _audit({"at": time.time(), "queue": f"gate-{project}-G6", "source": "web_gui_g6_code",
+            "gate": "G6", "project": project, "result": "ok",
+            "message": "已產生一次性確認碼（碼本身不寫入稽核紀錄）"})
+    return 200, code
+
+
+def g6_web_approve(project: str, code: str) -> tuple[int, str]:
+    """Owner side: approve G6 from the page with the one-time code."""
+    if not QUEUE_RE.match(project or ""):
+        return 400, "專案名不合法"
+    code = (code or "").strip()
+    if not code:
+        return 400, "請輸入一次性確認碼"
+    secret = web_secret()
+    if not secret:
+        return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
+    rc, out = _run_gate_script(["web-approve", project, "G6",
+                                "--code", code, "--secret", secret])
+    ok = rc == 0
+    _audit({"at": time.time(), "queue": f"gate-{project}-G6",
+            "source": "web_gui_g6_approve", "gate": "G6", "project": project,
+            "result": "ok" if ok else "rejected",
+            "message": redact(out)[:400]})
+    return (200 if ok else 400), out
+
+
+def g6_web_revoke(project: str) -> tuple[int, str]:
+    """Owner side: take the G6 approval back."""
+    if not QUEUE_RE.match(project or ""):
+        return 400, "專案名不合法"
+    # revoke is an owner action; the web channel is the owner's
+    secret = web_secret()
+    if not secret:
+        return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
+    rc, out = _run_gate_script(["web-revoke", project, "G6", "--secret", secret])
+    ok = rc == 0
+    _audit({"at": time.time(), "queue": f"gate-{project}-G6",
+            "source": "web_gui_g6_revoke", "gate": "G6", "project": project,
+            "result": "ok" if ok else "rejected",
+            "message": redact(out)[:400]})
+    return (200 if ok else 400), out
 
 
 def run_queue(rid: str) -> str:
@@ -930,6 +3432,206 @@ def run_queue(rid: str) -> str:
             if q.get("stages") is not None
             else f"{len(q['batons'])} 棒：" + "、".join(f"{b['id']}({b['profile']})" for b in q["batons"]))
     return f"佇列 {q['name']}：{kind}\n" + launch(rq, str(path), q["name"])
+
+
+# ------------------------------------------------------------------ chain
+#
+# 2026-12-23 (owner): "派這個補檔棒，等補檔棒通過、1b 也通過後，就接棒 2".
+# The owner authorised a chain: when several requests have to finish before
+# the next one may start, the next request may be started automatically
+# once the previous ones are really done - but only when the owner said
+# so in writing, and only on the requests that carry an explicit
+# "chain" block.
+#
+# Two rules keep this honest:
+#   1. A queue is "really done" only when the runner's state says done
+#      AND the QA verdict of every work baton is "pass". A baton that
+#      failed its QA is not done, no matter what is on disk.
+#   2. Nothing is started without an owner authorisation record. The
+#      authorisation lives in logs/queue/chains/<chain>.json and must
+#      name the exact request ids in order. A request that is not in
+#      that list is never auto-started.
+#
+# The PM writes the chain file; the runner (relay_queue.py) is untouched.
+
+# Chain files live under the project's own logs/ directory, because that is
+# where the PM is allowed to write (HERMES_WRITE_SAFE_ROOT). The chain file
+# names the project it belongs to.
+CHAIN_DIRNAME = "chains"
+
+
+def chain_dirs() -> list[Path]:
+    out = []
+    base = ROOT / "projects"
+    if base.is_dir():
+        for proj in sorted(base.iterdir()):
+            if proj.is_dir():
+                d = proj / "logs" / CHAIN_DIRNAME
+                if d.is_dir():
+                    out.append(d)
+    return out
+
+
+def chain_path(chain_id: str) -> Path:
+    """Where a chain file is (or would be). The project is derived from the
+    chain id: <project>-<slug>."""
+    for d in chain_dirs():
+        p = d / f"{chain_id}.json"
+        if p.exists():
+            return p
+    # not on disk yet - guess the project from the id prefix
+    base = ROOT / "projects"
+    if base.is_dir():
+        for proj in sorted(base.iterdir(), key=lambda p: -len(p.name)):
+            if proj.is_dir() and chain_id.startswith(proj.name):
+                return proj / "logs" / CHAIN_DIRNAME / f"{chain_id}.json"
+    return STATE_DIR / CHAIN_DIRNAME / f"{chain_id}.json"
+
+
+def read_chain(chain_id: str) -> dict | None:
+    p = chain_path(chain_id)
+    if not p.exists():
+        return None
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    return d if isinstance(d, dict) else None
+
+
+def write_chain(chain_id: str, data: dict) -> str:
+    p = chain_path(chain_id)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    return str(p)
+
+
+def list_chains() -> list[str]:
+    out = []
+    for d in chain_dirs():
+        out.extend(f.stem for f in d.glob("*.json"))
+    return sorted(set(out))
+
+
+def _qa_is_on() -> bool:
+    """True when the runner checks every work baton with QA.
+
+    When QA is switched off globally (ORGARCH_QUEUE_QA_CHECK off) no
+    baton gets a verdict, so a missing verdict is not a failure then.
+    """
+    try:
+        rq, _ = load_relay()
+        return bool(rq.QA_ON)
+    except Exception:
+        return True
+
+
+def _queue_real_done(rid: str) -> tuple[bool, str]:
+    """True when the queue is really finished and accepted.
+
+    A queue is accepted when its state says "done" and every work baton
+    that needed a QA check got a "pass". A failed baton - or a missing
+    QA verdict - is not accepted.
+    """
+    sf = state_path(rid)
+    if not sf.exists():
+        return False, "還沒啟動"
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception:
+        return False, "state 讀不到"
+    status = str(st.get("status") or "")
+    if status != "done":
+        return False, f"狀態是 {status or '未知'}"
+    qa_on = _qa_is_on()
+    for b in st.get("batons", []):
+        if b.get("qa_of"):
+            continue  # a QA baton's own status is not a work result
+        bid = str(b.get("id") or "")
+        bstat = str(b.get("status") or "")
+        if bstat != "done":
+            return False, f"棒次 {bid} 是 {bstat}"
+        qa = str(b.get("qa") or "")
+        if qa:
+            if qa != "pass":
+                return False, f"棒次 {bid} 的 QA 是 {qa}"
+        elif qa_on:
+            # a work baton with no QA verdict at all was never checked
+            return False, f"棒次 {bid} 沒有 QA 判定"
+    return True, "已通過"
+
+
+def chain_progress(chain_id: str) -> dict:
+    """Where a chain stands right now."""
+    d = read_chain(chain_id)
+    if not d:
+        return {"ok": False, "message": f"找不到 chain {chain_id}"}
+    steps = []
+    for rid in d.get("requests", []):
+        ok, why = _queue_real_done(rid)
+        steps.append({"request": rid, "done": ok, "why": why})
+    nxt = next((s["request"] for s in steps if not s["done"]), None)
+    return {"ok": True, "chain": chain_id, "steps": steps, "next": nxt,
+            "authorised_by": d.get("authorised_by", ""),
+            "note": d.get("note", "")}
+
+
+def advance_chain(chain_id: str, dry_run: bool = False) -> str:
+    """Start the next request of a chain, if the owner authorised it.
+
+    Returns a human message. Nothing is started when the chain has no
+    authorisation, when the next request is not in the list, or when the
+    request is already running.
+    """
+    d = read_chain(chain_id)
+    if not d:
+        return f"❌ 找不到 chain {chain_id}"
+    if not d.get("authorised"):
+        return (f"❌ chain {chain_id} 沒有老闆的授權紀錄，不啟動任何東西。"
+                f"（授權要寫在 {chain_path(chain_id)} 的 authorised 欄位）")
+    prog = chain_progress(chain_id)
+    nxt = prog.get("next")
+    if not nxt:
+        done = "、".join(s["request"] for s in prog["steps"])
+        return f"✅ chain {chain_id} 全部完成：{done}"
+    if dry_run:
+        return f"（dry-run）chain {chain_id} 下一步會啟動：{nxt}"
+    msg = run_queue(nxt)
+    if msg.startswith("❌"):
+        return f"❌ chain {chain_id} 啟動 {nxt} 失敗：{msg}"
+    return f"🔗 chain {chain_id} 自動接續 → {nxt}\n{msg}"
+
+
+def auto_advance_chains() -> list[str]:
+    """Advance every authorised chain whose next step is ready.
+
+    Called by the web page's status refresh (every few seconds) and by
+    the watchdog. A chain whose next request is already running is left
+    alone; a chain that cannot advance is reported once, not on every
+    refresh.
+    """
+    out: list[str] = []
+    for cid in list_chains():
+        d = read_chain(cid)
+        if not d or not d.get("authorised"):
+            continue
+        prog = chain_progress(cid)
+        nxt = prog.get("next")
+        if not nxt:
+            continue
+        sf = state_path(nxt)
+        if sf.exists():
+            try:
+                st = json.loads(sf.read_text(encoding="utf-8"))
+            except Exception:
+                st = {}
+            if st.get("status") == "running" and _alive(st.get("pid")):
+                continue  # already running
+            if st.get("status") == "done":
+                continue  # should not happen (progress would say done)
+        msg = advance_chain(cid)
+        out.append(msg)
+    return out
 
 
 # ------------------------------------------------------------------ approvals
@@ -987,7 +3689,7 @@ def pending_approvals() -> list[dict]:
             choices = [c for c in (x.get("choices") or APPROVAL_CHOICES) if c in APPROVAL_CHOICES]
             # Is the run that asked for this approval still alive? If not,
             # the approval cannot be acted on and must not look live.
-            sf = STATE_DIR / f"{x.get('queue', '')}.state.json"
+            sf = state_path(x.get("queue", ""))
             expired = st_pid_dead(sf) if sf.exists() else False
             out.append({
                 "source": "pending", "file": f.name,
@@ -1137,6 +3839,124 @@ def answer_approval(filename: str, choice: str, run_id: str = "", profile: str =
 
 # ------------------------------------------------------------------ queue input / resume
 
+MAX_ANSWER_LEN = 2000
+
+
+def answer_questions(queue: str, gate: str, answers: dict) -> tuple[int, str]:
+    """Save the owner's answers to a queue's questions and re-run it.
+
+    2026-12-21: the owner asked "web 要填在那？" - the questions were
+    shown on the page but there was no box to type the answers in. The
+    only way to answer was `relay_queue.py answer` in a terminal.
+
+    The answer file format is the one relay_queue.py expects
+    (logs/queue/answers/<queue>__<gate>.json with a list of
+    {"id", "answer"} or {"id", "skipped"}), and the question file is
+    removed afterwards - exactly what cmd_answer() does.
+    """
+    queue = (queue or "").strip()
+    gate = (gate or "").strip()
+    if not queue or not gate:
+        return 400, "缺少佇列名稱或關卡"
+    if not QUEUE_RE.match(queue):
+        return 400, "佇列名稱不合法"
+    qf = QUESTIONS_DIR / f"{queue}__{gate}.json"
+    if not qf.exists():
+        return 404, "這個關卡目前沒有等待回答的題目"
+    try:
+        qi = json.loads(qf.read_text(encoding="utf-8"))
+    except Exception as e:
+        return 400, f"讀取題目失敗：{redact(str(e))}"
+    qs = qi.get("questions", [])
+    if not qs:
+        return 404, "這個關卡目前沒有等待回答的題目"
+
+    valid_ids = {q.get("id") for q in qs}
+    out = []
+    for q in qs:
+        qid = q.get("id")
+        val = answers.get(qid)
+        if val is None or str(val).strip() == "":
+            # A question the owner did not answer stays 待確認 - it is
+            # never filled in with a PM guess.
+            out.append({"id": qid, "skipped": True})
+            continue
+        val = str(val).strip()
+        if len(val) > MAX_ANSWER_LEN:
+            return 400, f"{qid} 的答案太長（上限 {MAX_ANSWER_LEN} 字）"
+        out.append({"id": qid, "answer": val})
+
+    unknown = set(answers) - valid_ids
+    if unknown:
+        return 400, "有題目編號不存在：" + "、".join(sorted(unknown))
+
+    ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
+    af = ANSWERS_DIR / f"{queue}__{gate}.json"
+    # The question text and the options travel with the answers.
+    # relay_queue.py's save_answers() only keeps the id and the answer,
+    # but the queue deletes the question file, so the text would be lost
+    # - and the owner wants the question list to stay on the page.
+    qtext = {q.get("id"): {"text": q.get("text", ""),
+                           "options": q.get("options", []) or [],
+                           "type": q.get("type", "text")} for q in qs}
+    af.write_text(json.dumps({
+        "queue": queue, "gate": gate, "answered_at": time.time(),
+        "via": "老闆經 8766 網頁", "answers": out, "questions": qtext,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # The question file is consumed by the answers - relay_queue.py
+    # renames it after the review, so it must be gone now.
+    qf.unlink(missing_ok=True)
+
+    done = sum(1 for a in out if not a.get("skipped"))
+    skipped = len(out) - done
+    _resume_audit({"at": time.time(), "queue": queue, "gate": gate,
+                   "answers_file": str(af), "answered": done, "skipped": skipped,
+                   "result": "answers_saved"})
+    return 200, f"已儲存：回答 {done} 題、跳過 {skipped} 題（{af.name}）"
+
+
+def resume_after_answers(queue: str) -> tuple[int, str]:
+    """Start the queue again after its questions were answered.
+
+    Same as relay_queue.py's resume_queue(): the runner is started in
+    the background and the queue picks up where it stopped.
+    """
+    queue = (queue or "").strip()
+    if not QUEUE_RE.match(queue):
+        return 400, "佇列名稱不合法"
+    sf = STATE_DIR / f"{queue}.state.json"
+    if not sf.exists():
+        return 404, "找不到這個佇列"
+    try:
+        st = json.loads(sf.read_text(encoding="utf-8"))
+    except Exception as e:
+        return 400, f"讀取失敗：{redact(str(e))}"
+    qf = st.get("queue_file") or ""
+    if not qf or not Path(qf).exists():
+        return 400, "這個佇列沒有可重跑的 request 檔"
+    pid = st.get("pid")
+    if st.get("status") == "running" and pid and Path(f"/proc/{pid}").exists():
+        return 400, "這個佇列還在跑，先處理它的等待事項"
+    log = STATE_DIR / f"{queue}.runner.log"
+    py = shutil.which("python3", path=CLEAN_PATH) or "/usr/bin/python3"
+    runner = RETRY_RUNNER
+    argv = ([py, str(runner), qf] if runner.exists()
+            else [py, str(QUEUE_SCRIPT), "run", qf])
+    try:
+        with open(log, "a", encoding="utf-8") as fh:
+            subprocess.Popen(argv, stdout=fh, stderr=subprocess.STDOUT,
+                             stdin=subprocess.DEVNULL, cwd=str(ROOT),
+                             start_new_session=True)
+    except Exception as e:
+        _resume_audit({"at": time.time(), "queue": queue,
+                       "result": f"spawn_failed_{type(e).__name__}"})
+        return 500, f"啟動失敗：{redact(type(e).__name__)}"
+    _resume_audit({"at": time.time(), "queue": queue, "request": qf,
+                   "log": str(log), "result": "resumed_after_answers"})
+    return 200, f"佇列 {queue} 已接著跑（log：{log.name}）"
+
+
 def _resume_audit(row: dict) -> None:
     try:
         RESUME_LOG.parent.mkdir(parents=True, exist_ok=True)
@@ -1198,8 +4018,17 @@ def queue_inputs() -> list[dict]:
             "have": prog["have"],
             "total": prog["total"],
             "missing": prog["missing"],
+            # 2026-12-22: a queue whose deliverables are on disk but
+            # still skeletons is not done. Say so on the card.
+            "skeleton": [Path(p).name for p in _produces_of(req)
+                         if is_skeleton_file(p)],
             "note": note,
             "summary": _request_summary(req),
+            # 2026-12-21 (owner): "web沒有show出失敗的原因?"
+            # 2026-12-21: only a queue that is actually broken has a
+            # failure to explain - a finished one does not.
+            "failure": (failure_reason(q.get("name", ""))
+                        if real_status in ("failed", "stuck", "stopped") else []),
         })
     return out
 

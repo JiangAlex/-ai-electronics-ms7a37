@@ -1,0 +1,24 @@
+{
+  "op": "parity",
+  "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+  "timestamp": "2026-12-24T21:1x (session bca739a5-d0cc-44d1-9f58-f062f46ac297)",
+  "raw_stdout": {
+    "ok": true,
+    "parity": "ok",
+    "refs_only_in_netlist": [],
+    "refs_only_in_pcb": [],
+    "net_problems": [],
+    "pcb_nets_not_in_netlist": [],
+    "counts": {
+      "parts_pcb": 45,
+      "parts_netlist": 45,
+      "nets_netlist": 37,
+      "nets_pcb": 37,
+      "nets_ok": 37
+    }
+  },
+  "notes": [
+    "session bca739a5-d0cc-44d1-9f58-f062f46ac297 是 G2 留下的 origin=user session，標題為 /home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft（session.list 實查唯一一個 session，且載入本專案）。",
+    "匯入前先修 Board 關聯：原本 Board1 的 schematic 為 null、importChanges 回 false；以 dmt_Board.createBoard('2cd8cbdaae45bc86','780a73dc2883f659') 建立 Board2 並關聯原理圖與 PCB 後，importChanges(undefined,true) 回 true，PCB 由 0 顆／0 網路變成 45 顆／37 網路。"
+  ]
+}

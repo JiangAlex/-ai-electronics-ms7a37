@@ -1,0 +1,31 @@
+{
+  "page": "f2abb3e1fe2df8f9",
+  "netlist": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.1_20261223.json",
+  "notes": [
+    "R9／R10 的阻值 10 kΩ 為『預留暫定值』，分壓比未定義：QL3301L 原廠手冊未取得（G2-1），D-003 規定探針完成前不對 TX 閘置電位定案。探針完成後回填真實值。",
+    "R9／R10 採 C98220（Yageo RC0603FR-0710KL，10 kΩ ±1% 0603）為暫用料號，非已定案值。",
+    "J2 料號 C55020531（BXCONN AM-PM2.54-V10-1*12P，單排 12P 2.54 mm 直插）為本棒依 part_lookup 實查選定的候選，最終型式待 QL3301L 模組外形確認後回填。",
+    "SCAN_TX／SCAN_TX_ESP／SCAN_TRIG 對應到 J2 的哪一腳未驗證，網路連接嚴格照設計網表。",
+    "J2-6～J2-12 依設計網表為 nc，已下 no-connect 標記。"
+  ],
+  "parts": [
+  {"ref": "J2",  "code": "C55020531", "x": 600,  "y": 3100, "rot": 0},
+  {"ref": "R9",  "code": "C98220",   "x": 900,  "y": 3220, "rot": 90},
+  {"ref": "R10", "code": "C98220",   "x": 900,  "y": 3140, "rot": 90},
+  {"ref": "R8",  "code": "C22548",   "x": 1200, "y": 3060, "rot": 90}
+  ],
+  "nets": {
+  "J2-1": "SYS_3V3",
+  "J2-2": "GND",
+  "J2-3": "SCAN_TX",
+  "J2-4": "SCAN_TX_ESP",
+  "J2-5": "SCAN_TRIG",
+  "R8-1": "SCAN_TRIG_ESP", "R8-2": "SCAN_TRIG",
+  "R9-1": "SCAN_TX", "R9-2": "SCAN_TX_DIV",
+  "R10-1": "SCAN_TX_DIV", "R10-2": "GND"
+  },
+  "nc": ["J2-6", "J2-7", "J2-8", "J2-9", "J2-10", "J2-11", "J2-12"],
+  "power": ["SYS_3V3"],
+  "ground": ["GND"],
+  "external": ["SCAN_TX", "SCAN_TX_ESP", "SCAN_TRIG", "SCAN_TRIG_ESP", "SCAN_TX_DIV"]
+  }

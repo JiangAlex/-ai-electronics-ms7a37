@@ -19,10 +19,10 @@ metadata:
 
 > ## 本工作站的用法（Kiro 2026-12-12，老闆同意安裝；給 electronics-agent 與 pcb-agent 當**格式參考**）
 >
-> - 來源：EasyEDA 官方 <https://github.com/easyeda/easyeda-format-skill>（MIT），release `v2026-12-04` 簡體中文版，zip SHA256 `7727a134…535e`。文件放在本目錄，**驗證腳本放在 `/home/alex_chiang/ai-electronics/tools/easyeda-format/`**（terminal 不能碰 `skills/` 路徑）。
+> - 來源：EasyEDA 官方 <https://github.com/easyeda/easyeda-format-skill>（MIT），release `v2026-12-04` 簡體中文版，zip SHA256 `7727a134…535e`。文件放在本目錄，**驗證腳本放在 `/home/alex_chiang/ai-electronics-ms7a37/tools/easyeda-format/`**（terminal 不能碰 `skills/` 路徑）。
 > - 驗證指令（node 要用完整路徑；terminal 一律這樣寫，不要加重導向）：
->   - 單一圖元：`/home/alex_chiang/.nvm/versions/node/v24.21.0/bin/node /home/alex_chiang/ai-electronics/tools/easyeda-format/validate.js <type> '<json>'`
->   - 整份原始檔：`/home/alex_chiang/.nvm/versions/node/v24.21.0/bin/node /home/alex_chiang/ai-electronics/tools/easyeda-format/validate-source.js <檔案> --json`
+>   - 單一圖元：`/home/alex_chiang/.nvm/versions/node/v24.21.0/bin/node /home/alex_chiang/ai-electronics-ms7a37/tools/easyeda-format/validate.js <type> '<json>'`
+>   - 整份原始檔：`/home/alex_chiang/.nvm/versions/node/v24.21.0/bin/node /home/alex_chiang/ai-electronics-ms7a37/tools/easyeda-format/validate-source.js <檔案> --json`
 > - 下文說的「輸出到 `format/`」在這裡改為：寫到自己角色的 `projects/<專案>/<02_schematic|03_pcb>/drafts/`，檔名帶版號與日期。
 > - **用途限制（強制）**：
 >   1. 這是**格式參考**：查欄位定義、讀懂 EasyEDA 檔案、檢查檔案格式。**通過驗證只代表格式正確，不代表電路正確**（2026-12-11 PM 用腳本產生的 `P1_v0.10.esch2` 也能通過，但從沒在 EasyEDA 驗證過接線）。

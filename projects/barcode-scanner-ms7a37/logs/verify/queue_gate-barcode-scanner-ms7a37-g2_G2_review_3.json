@@ -1,0 +1,76 @@
+{
+  "result": "pass",
+  "gate": "G2",
+  "project": "barcode-scanner-ms7a37",
+  "queue": "gate-barcode-scanner-ms7a37-g2",
+  "baton": "G2-review-4",
+  "reviewed_at": "2026-12-24",
+  "reviewed_by": "ms7a37-pm",
+  "deliverables_reviewed": [
+    "02_schematic/drafts/schematic_v0.1_20261223.md",
+    "02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md"
+  ],
+  "supporting_evidence": [
+    "02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+    "02_schematic/drafts/design_netlist_g2_v0.2_20261223.json",
+    "logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g2_G2_qa4_1798115322.json",
+    "logs/verify/d1_pin_evidence_20261224.json",
+    "logs/verify/d1_pin_findings_20261224.md",
+    "reviews/gate_review_G2_v0.3_20261224.md",
+    "logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md",
+    "DECISIONS.md"
+  ],
+  "qa_result": "pass（qa4_1798115322，9 項 checks 全數 pass、21 條 unverified）",
+  "owner_rulings_applied": {
+    "source": "老闆 2026-12-24 答覆（經 relay_queue，8766 網頁），Q2-1～Q2-10 全數答覆、無跳過；答案已於第 2 次驗收時寫入 DECISIONS.md D-029～D-038",
+    "written_to": "DECISIONS.md D-029～D-038（老闆確認欄＝「老闆 2026-12-24 答覆（經 relay_queue）／已確認」）",
+    "note": "本次（第三次驗收）老闆無新增裁示題；D-029～D-038 之實體執行情形如下列 reasons 逐條比對。",
+    "mapping": [
+      "Q2-1 (a) → D-029 權威網表採 v0.2 基準（v0.1 之 J3-11～J3-18 作廢）",
+      "Q2-2 (b) → D-030 VINA 側 0.1 µF 不補",
+      "Q2-3 (a) → D-031 Cout 補 22 µF 0805（3×22 µF）",
+      "Q2-4 (a) → D-032 PS/SYNC 維持接 GND（power-save）",
+      "Q2-5 (b) → D-033 不補入 J5-3／J5-4 為 nc",
+      "Q2-6 (b) → D-034 J6 依 20 腳（2×10P 2.54 mm）暫定先行",
+      "Q2-7 (a) → D-035 USB D+/D− 加 ESD 保護陣列",
+      "Q2-8 (a) → D-036 CHG_STAT → U1-8（IO15）",
+      "Q2-9 (b) → D-037 CST328 位址確認前視為可能與 0x6C 衝突，預留重裁 D-014",
+      "Q2-10 (a) → D-038 充電 Rs 維持 2.2 kΩ（454.5 mA）"
+    ]
+  },
+  "previous_review_closed_items": {
+    "source": "logs/verify/queue_gate-barcode-scanner-ms7a37-g2_G2_review_2.json（result=fail，退回 RD 補件 P-1～P-7）",
+    "P-1": "已關閉。權威網表改採 design_netlist_g2_v0.4_20261224.json，meta.status 已改為「已採用」（v0.4 L8），v0.1／v0.2／v0.3 已於交付物 §0 配套檔案表與 §4.1 標為作廢／被取代（schematic_v0.1_20261223.md L27–L30、L179–L185）。",
+    "P-2": "已關閉。C24（C19704、22 µF 0805）入網表 v0.4（L68 C24-1=GND／C24-2=SYS_3V3），Z1 已實際重畫並讀回實測（schematic L440、L483、§8 第 19 項）。",
+    "P-3": "已關閉。D1＝TPD2E2U06DCKR（C1855726）入網表 v0.4（L70），Z6 已重畫並讀回 D1-1=USB_DM／D1-2=USB_DP／D1-3=GND（schematic L412、L481、§6.4 第 8 項）。",
+    "P-4": "已關閉。U1-8＝CHG_STAT 入網表 v0.4（L17），Z2 已重畫並讀回 U1-8＝CHG_STAT、CHG_STAT 網路腳數 2→3（schematic L220、L482；readback L66、L125）。",
+    "P-5": "已關閉。交付物 §4.1（L179–L186）與 §10.4（L602–L607）已改指 v0.4；PM 已於本棒同步更新 00_requirements/INTERFACES.md（網路表列→v0.4、BOM 列 43→45 顆、EasyEDA 專案列 session 更新、韌體差異列 CHG_STAT＝U1-8、新增 ERC 結果列）。",
+    "P-6": "已關閉。交付物 §10.2 之 U-1／U-2／U-3／U-5／U-7／U-11／U-15／U-17／U-20／U-23 之「需老闆裁示」欄已改為「已裁示（2026-12-24，見 D-029～D-038）」（L568、L569、L570、L572、L574、L578、L582、L584、L587、L590）；§11 一致性表已補列至 D-038（L642–L651），衝突檢查 L653。",
+    "P-7": "已關閉。三頁重畫後專案級 ERC 已重跑並更新 8 頁 result.json（ercTotal 41／erc_error_count 0／shorted 0／ercPass true；PM 實讀 g2_z1_power_spec_v0.4_20261224.result.json L207–L216、g2_z2_mcu_spec_v0.3_20261224.result.json L121–L130、g2_z3_i2c_gauge_spec_v0.1_20261223.result.json L80–L89、g2_z4_scan_spec_v0.1_20261223.result.json L74–L83）；三項網表自檢皆 0（schematic §4.2 L194–L196）；三頁讀回 diff_count＝0（readback L140）。"
+  },
+  "reasons": [
+    "第 2 次驗收（review_2）所列補件項 P-1～P-7 已逐項對照交付物實體落檔，全部關閉；本次為第三次驗收，交付物已反映 D-029～D-038 之全部裁示結果，技術內容達可批准水準。",
+    "PM 獨立覆核（不採信 QA 轉述）：逐行讀 `02_schematic/drafts/design_netlist_g2_v0.4_20261224.json` L15–L87，手工重算 pins 筆數＝172（U1 27＋U2 5＋U3 14＋U4 8＋L1 2＋R×32＋C×30＋D1 3＋J2 5＋J3 8＋J4 14＋J5 2＋J6 14＋SW1 4＋SW2 2＋SW3 2）、nc 筆數＝33（U3-14／U4-2／J2×7／J3×2／J4×2／J6×6／U1×14），與交付物 §4.1 L179–L182 之「pins 172／nc 33」及 readback §1.1 L99–L106 之「45 元件／207 腳／172 接／35 nc／37 網路」相符。nc 差額 35−33＝2 恰為 D-033 未宣告之 J5-3／J5-4（readback L113、L124），集合不相交。",
+    "PM 獨立重算關鍵數值（calc.py）：`166+2+3+1`＝172（D-029 基準 v0.2 之 166 ＋ D-031 之 C24 ＋2 ＋ D-035 之 D1 ＋3 ＋ D-036 之 U1-8 ＋1，與交付物 §4.1 L181 之推算一致）；`34-1`＝33（nc 34−U1-8）；`1000/2.2`＝454.5454545 mA（充電 Rs，對應 D-038 與 schematic L309、L359、L508）；`3.3/2.2`＝1.5 mA（I²C 上拉單支電流，對應 §7.1 L429）。",
+    "D1 腳號短路已實際修正並驗證：D1 之 EasyEDA 符號實測（logs/verify/d1_pin_evidence_20261224.json；PM 分析 logs/verify/d1_pin_findings_20261224.md）為 1=IO1／2=IO2／3=GND，舊 v0.3 之 D1-2=GND／D1-3=USB_DP 會造成 USB 資料線接地短路；v0.4 已改為 D1-1=USB_DM／D1-2=USB_DP／D1-3=GND（L70），且 Z6 重畫後讀回實測同值（readback L91），USB_DM／USB_DP 各 4 腳且兩網路皆不含 GND（schematic §6.4 第 8 項 L412）——此為硬性錯誤的實質修除，非文件敘述。",
+    "ERC 為實際執行而非檢查清單：PM 實讀四份 result.json 之 erc 區塊，值一致為 scope=project-level／ercTotal=41／erc_error_count=0／shorted=0／ercPass=true，頁別 bySheet 合計 0＋0＋21＋15＋0＋0＋0＋5＝41（schematic §6.1 L372–L380、§6.2 L387；readback L205–L239）。EasyEDA 無頁級 ERC API，交付物已如實標示 scope=project-level 並以 primitives[].sheet 切分，未誇大為頁級量測。",
+    "三項網表自檢皆為 0 且有實測欄位支撐（schematic §4.2 L194–L196：一腳多網路 0／單點網路 0／NC∩已接腳 0；readback §1.1 L104–L106 另有 single_point_nets=[]、multi_net_pin={}、GLOBALNETSHORTED=0）。",
+    "資料庫與 Datasheet 抽查（PM 回原文比對）：MAX17048 逐腳對照（schematic §5.3 L287–L295）對 01_research/drafts/MAX17048_datasheet.txt L417–L433 之 Pin Description 一致；U3 之 FB 分壓 1 MΩ／180 kΩ 對 TI SLVS916I Table 3（schematic §5.2 L265、§5.7 L344）；U1-8=IO15 對 esp32s3_wroom1_pin10.txt L286–L292（非 strapping，schematic §5.1 L220）。",
+    "與已確認裁示無衝突：交付物 §11 L615–L651 已逐條列 D-001～D-038 並標符合／未適用，§11 L653 明載無衝突；PM 覆核 D-029～D-038 十列（DECISIONS.md L35–L44）與交付物之對應，僅見措辭更新（網表基準由 v0.2 之表述改為「v0.4＝v0.2 ＋三項補料」），裁示實質內容未被推翻。",
+    "審核包已升版為 reviews/gate_review_G2_v0.3_20261224.md（另存新檔、不覆蓋 v0.1／v0.2），六節齊備、檢查清單 24 項全部更新為本棒現況（第 23／24 項由「不通過」改為「通過」並附補件關閉證據），第 4 節保留老闆已答之 Q2-1～Q2-10 對照表、標明「不再是待答題目」。",
+    "GATES.md 已更新但未動狀態欄：欄 6 改列權威網表 v0.4 與本棒 QA／review／審核包／D1 實查證據（皆為專案內相對路徑）；欄 7 之待確認事項已清空——老闆 10 題已全數答覆並寫入 D-029～D-038，P-1～P-7 補件已全部關閉，殘餘項目（41 筆版面 warning、J3 原廠腳位圖、QL3301L 探針、CST328 位址、D1 封裝欄位重查、EasyEDA session 未關閉）均為老闆已接受之取捨或屬 G3／G4／供應商文件／實測，收斂關卡與影響已載於交付物 §10.2 與審核包 §5；欄 3 仍為「待批准」、欄 4／5 仍空白。",
+    "00_requirements/INTERFACES.md 已由 PM 同步更新（本棒）：網路表列→design_netlist_g2_v0.4_20261224.json（pins 172／nc 33，v0.1／v0.2／v0.3 標為作廢／被取代）、BOM 草稿列 43→45 顆、EasyEDA 專案列 session 由舊 657f7ca9… 更新為 bca739a5…、韌體介面差異列補「CHG_STAT＝U1-8（IO15）」、新增「ERC 結果」列（專案級 41／error 0／shorted 0）。",
+    "殘留瑕疵（不阻擋批准，已列待辦）：交付物 §12 第 10 項（L670）仍寫「144 筆 OBJECTOUTSIDESHEET」，該數值為重畫前之歷史值；本棒權威值為 41，交付物 §6.1（L372）、§6.2（L387）、§10.2 U-21（L588）與交付物 2 §3（L205–L239）四處均為 41，僅 §12 一處過期。已要求 RD 於下次版面重排時一併更正，不影響任何接法、統計或結論；PM 不得自行改寫 02_schematic/drafts/ 之 RD 產出，故本棒不代改。",
+    "未執行 DRC／PCB 佈線／天線 keep-out／機構／續航／跌落／IP／模擬／實測／供應商庫存與價格確認，交付物 §10.3（L596）與 §12（L659–L670）已如實聲明，全文未出現「已通過 DRC／正式版／已定案」之宣稱；未建立 .epcb2／Gerber／正式 BOM／CPL／STL，未登入 JLCPCB、未付款、未下單。",
+    "本棒僅驗收：未執行 gate_approve.py；未修改 GATES.md 之狀態／批准人／批准日期欄；未修改 DECISIONS.md；未寫入 08_release/；未動 03_pcb／04_mechanical／05_firmware／07_manufacturing。"
+  ],
+  "questions": [],
+  "notes": [
+    "本次無待答裁示題：老闆 2026-12-24 之 Q2-1～Q2-10 已全數答覆且無跳過，答案已於第 2 次驗收寫入 D-029～D-038；PM 建議未被充作老闆答案，本次亦未代填任何裁示結果。",
+    "審核包第 4 節之殘餘風險（Waveshare 整板接腳表、CST328 I²C 位址、TPS63020 VINA 旁路電容、WiFi TX 峰值、QL3301L 探針、J3 腳位推定、41 筆版面 warning、PCB 層面驗證）皆為「批准後仍成立」之風險，非待老闆答覆之阻擋項，故 questions 為空陣列。",
+    "欄 7 已清空之依據：gate_approve.py 之阻擋項第 4 條為「待確認事項還沒清空」（tools/scripts/gate_approve.py L175–L176）；清空前已逐條確認無任何未答覆之老闆問題殘留，且補件 P-1～P-7 已全數關閉。",
+    "交付物 2 之 §3（ERC 原文）與 §5（10 項未驗證）與交付物 1 之 §10.2 為同一批未驗證事項之兩種表述，數值一致；QA 報告 qa4 之 21 條 unverified 為同一集合之展開。",
+    "補件關閉並經 QA 複驗（qa4＝pass）後，PM 可於佇列的 approve 棒執行 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py pm-approve barcode-scanner-ms7a37 G2；本棒未執行。",
+    "GATES.md 欄 6 之證據路徑皆為專案內相對路徑，未使用絕對路徑或 ../。"
+  ]
+}

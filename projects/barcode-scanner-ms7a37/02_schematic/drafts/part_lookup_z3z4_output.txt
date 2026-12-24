@@ -1,0 +1,170 @@
+# part_lookup 實查輸出（Z3／Z4 用料）2026-12-23
+
+本檔為 EasyEDA Pro 官方元件庫（本機 EasyEDA CLI）的實查原文，供 Z3_I2C_Gauge 與 Z4_Scan 兩頁的料號來源查證。
+查詢工具：`/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py`
+來源聲明：`{"source": "easyeda-system-library", "stock_price": "not included"}` → **不含庫存與價格**；EasyEDA 元件庫不提供這兩項，JLCPCB 官方 Components API 尚未設定。
+
+---
+
+## 1. `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py lcsc C2682616 C98220 C114662 C1591 C22548`
+
+（2026-12-23，耗時 7.1 s，exit 0）
+
+```json
+{"ok": true, "source": "easyeda-system-library", "stock_price": "not included", "seconds": 7.1, "parts": {
+ "C2682616": {
+   "name": "MAX17048G+T10",
+   "model3D": "TDFN-8_L2.0-W2.0-P0.50-BL-EP1.2",
+   "Supplier Part": "C2682616",
+   "Manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+   "Manufacturer Part": "MAX17048G+T10",
+   "Supplier Footprint": "DFN-8-EP(2x2)",
+   "JLCPCB Part Class": "Extended Part",
+   "Datasheet": "https://item.szlcsc.com/datasheet/MAX17048G%252BT10/2777647.html",
+   "LCSC Part Name": "3uA单节/双节电池电量计，带ModelGauge算法",
+   "parameters": {
+     "The Chip Type": "Monitoring IC",
+     "Voltage - Supply": "2.5V~4.5V",
+     "Number of Cells": "1",
+     "Operating Temperature": "-40℃~+85℃",
+     "Supply Current (Iq)": "3uA",
+     "Interface": "I2C"
+   }
+ },
+ "C98220": {
+   "name": "RC0603FR-0710KL",
+   "model3D": "R0603",
+   "Supplier Part": "C98220",
+   "Manufacturer": "YAGEO(国巨)",
+   "Manufacturer Part": "RC0603FR-0710KL",
+   "Supplier Footprint": "0603",
+   "JLCPCB Part Class": "Extended Part",
+   "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html",
+   "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+   "Value": "10kΩ",
+   "parameters": { "Type": "Thick Film Resistor", "Tolerance": "±1%", "Power(Watts)": "100mW", "Temperature Coefficient": "±100ppm/℃" }
+ },
+ "C114662": {
+   "name": "RC0603FR-072K2L",
+   "model3D": "R0603",
+   "Supplier Part": "C114662",
+   "Manufacturer": "YAGEO(国巨)",
+   "Manufacturer Part": "RC0603FR-072K2L",
+   "Supplier Footprint": "0603",
+   "JLCPCB Part Class": "Extended Part",
+   "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-072K2L/115906.html",
+   "LCSC Part Name": "厚膜电阻 2.2kΩ ±1% 100mW",
+   "Value": "2.2kΩ",
+   "parameters": { "Type": "Thick Film Resistor", "Tolerance": "±1%", "Power(Watts)": "100mW" }
+ },
+ "C1591": {
+   "name": "CL10B104KB8NNNC",
+   "model3D": "C0603_L1.6-W0.8-H0.8",
+   "Supplier Part": "C1591",
+   "Manufacturer": "SAMSUNG(三星)",
+   "Manufacturer Part": "CL10B104KB8NNNC",
+   "Supplier Footprint": "0603",
+   "JLCPCB Part Class": "Extended Part",
+   "Datasheet": "https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html",
+   "LCSC Part Name": "100nF ±10% 50V",
+   "Value": "100nF",
+   "parameters": { "Tolerance": "±10%", "Voltage Rating": "50V", "Temperature Coefficient": "X7R" }
+ },
+ "C22548": {
+   "name": "RC0603FR-071KL",
+   "model3D": "R0603",
+   "Supplier Part": "C22548",
+   "Manufacturer": "YAGEO(国巨)",
+   "Manufacturer Part": "RC0603FR-071KL",
+   "Supplier Footprint": "0603",
+   "JLCPCB Part Class": "Extended Part",
+   "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-071KL/23274.html",
+   "LCSC Part Name": "厚膜电阻 1kΩ ±1%",
+   "Value": "1kΩ",
+   "parameters": { "Type": "Thick Film Resistor", "Tolerance": "±1%", "Power(Watts)": "100mW" }
+ }
+}}
+```
+
+結論：五顆料的料號、廠商、MPN、封裝、阻值／容值全部與設計網表與 G1 選型表一致，**沒有偽編號（C99 開頭）**。全部 Tier A（官方庫可查、規格欄位與 G1 要求相符）。
+
+---
+
+## 2. J2（12 腳排針／座）料號搜尋紀錄
+
+`module_lib.py parts --type header` → `[]`，exit 3（PostgreSQL 元件庫無 header 類元件）→ 改用 EasyEDA 官方庫 `part_lookup.py search`。
+
+### 2.1 `search "2.54mm 12P header" 10`（7.7 s，returned 10）
+
+```json
+{"ok": true, "source": "easyeda-system-library", "keyword": "2.54mm 12P header", "returned": 10, "devices": [
+ {"name": "HEADER_MALE-XH_1X6P_2.54MM", "supplier_part": "C9900007627", "package": "HEADER_MALE-XH_1X6P_2.54MM", "pseudo_code": true},
+ {"name": "XH2.5-2P", "supplier_part": "C2941232", "package": "Header2,2.54mm立式", "pseudo_code": false},
+ {"name": "N2534-6V0C-RB-WF", "supplier_part": "C9900070163", "package": "CONN HEADER SMD 34POS 2.54MM", "pseudo_code": true},
+ {"name": "牛角座_2.54_2*12", "supplier_part": "C9900016379", "package": "P=2.54mm,2*12P，直插", "pseudo_code": true},
+ {"name": "1125-2212G0S400C001", "supplier_part": "C9900261764", "package": "插件,P=2.54mm,2x12P", "pseudo_code": true},
+ {"name": "2.54mm2*8Pinheader", "supplier_part": "C9900156076", "package": "TH-16P", "pseudo_code": true},
+ {"name": "PinHeader_2x32_P2.54mm_Vertical", "supplier_part": "C9900019204", "package": "HDR-TH-64", "pseudo_code": true},
+ {"name": "PinHeader_2x05_P2.54mm_Vertical", "supplier_part": "C9900010269", "package": "HDR-TH", "pseudo_code": true},
+ {"name": "间距2.54MM1*12P铜针", "supplier_part": "C9900016095", "package": "SIP-12", "pseudo_code": true},
+ {"name": "PogoPin12P2.54mm", "supplier_part": "C9900297220", "package": "SMD,P=2.54mm", "pseudo_code": true}
+]}
+```
+
+### 2.2 `search "1*12 2.54mm 排针" 10`（8.3 s，returned 10）
+
+```json
+{"ok": true, "keyword": "1*12 2.54mm 排针", "returned": 10, "devices": [
+ {"name": "M-P1826-A", "supplier_part": "C9900023685", "package": "16P单排针/弯脚贴片/2.54MM", "pseudo_code": true},
+ {"name": "2.54-1*6-BLUE", "supplier_part": "C9900192756", "package": "排针插件,P=2.54mm-蓝色", "pseudo_code": true},
+ {"name": "2.54-1*10-BLACK", "supplier_part": "C9900192757", "package": "排针插件,P=2.54mm-黑色", "pseudo_code": true},
+ {"name": "2.54-1*8-BLACK", "supplier_part": "C9900192758", "package": "排针插件,P=2.54mm-黑色", "pseudo_code": true},
+ {"name": "ZTZ_X7_IO_PWM-10pin", "supplier_part": "C9900017187", "package": "2.54mm 三排 排针 3*10P", "pseudo_code": true},
+ {"name": "FPH25461-D30B1004191408B", "supplier_part": "C5200236", "manufacturer_part": "FPH25461-D30B1004191408B", "package": "排针 2.54mm ,双排 ,30位 ,90°插件", "pseudo_code": false},
+ {"name": "1.27mm1*12P 直 排针", "supplier_part": "C28953", "package": "插件", "pseudo_code": false},
+ {"name": "间距2.54MM1*12P铜针", "supplier_part": "C9900016095", "package": "SIP-12", "pseudo_code": true},
+ {"name": "双排针2.54mm2*6排针", "supplier_part": "C66689", "package": "插件", "pseudo_code": false},
+ {"name": "[排针]2.54mm 2×15双排排针弯", "supplier_part": "C9900003855", "package": "HDR-TH-30P", "pseudo_code": true}
+]}
+```
+
+### 2.3 `search "单排 12P 2.54 直插 排针 针座" 10`（7.8 s，returned 1）
+
+```json
+{"ok": true, "keyword": "单排 12P 2.54 直插 排针 针座", "returned": 1, "devices": [
+ {"name": "单排直插排针 1*4P 2.54mm", "supplier_part": "C2887121", "package": "TH-4_2.5X10.5X2.54P", "pseudo_code": false}
+]}
+```
+
+### 2.4 `search "1*12P" 10`（9.4 s，returned 10）
+
+```json
+{"ok": true, "keyword": "1*12P", "returned": 10, "devices": [
+ {"name": "2.54-2*12P母&2.54-1*12P母", "supplier_part": "C9900016211", "package": "插件,P=2.54mm", "pseudo_code": true},
+ {"name": "AM-PM1.27-V14-1*12P", "supplier_part": "C55020569", "manufacturer": "BXCONN(宝讯)", "package": "SMD,P=1.27mm(交错脚)", "pseudo_code": false},
+ {"name": "2.54-1*12P反弯针", "supplier_part": "C247920", "manufacturer": "BOOMELE(博穆精密)", "package": "弯插,P=2.54mm", "pseudo_code": false},
+ {"name": "间距2.54MM1*12P铜针", "supplier_part": "C9900016095", "package": "SIP-12", "pseudo_code": true},
+ {"name": "1.27-1*12P直母", "supplier_part": "C29356", "manufacturer": "BOOMELE(博穆精密)", "package": "插件,P=1.27mm", "pseudo_code": false},
+ {"name": "2.0-1*12P母", "supplier_part": "C66507", "manufacturer": "BOOMELE(博穆精密)", "package": "插件,P=2mm", "pseudo_code": false},
+ {"name": "2.54-1*12P母(两单排母一组)", "supplier_part": "C9900015473", "package": "插件,P=2.54mm", "pseudo_code": true},
+ {"name": "AM-PM2.54-V10-1*12P", "supplier_part": "C55020531", "manufacturer": "BXCONN(宝讯)", "package": "插件,P=2.54mm", "pseudo_code": false},
+ {"name": "AM-PM1.0-V14-1*12P", "supplier_part": "C55020581", "manufacturer": "BXCONN(宝讯)", "package": "SMD,P=1mm(交错脚)", "pseudo_code": false},
+ {"name": "AM-PM1.0-V11-1*12P", "supplier_part": "C55020585", "manufacturer": "BXCONN(宝讯)", "package": "插件,P=1mm", "pseudo_code": false}
+]}
+```
+
+### 2.5 J2 料號結論
+
+- **符合「12 腳、單排、2.54 mm」的合法（非偽編號）料號只有 `C55020531` = BXCONN AM-PM2.54-V10-1*12P（單排 12P、2.54 mm、直插 Through Hole、額定 3 A、Pin Header Mounting Type: Vertical）。**
+- 其他候選不符或不可採：`C247920`（2.54-1*12P **反弯**／Right Angle）、`C29356`（1.27 mm 腳距）、`C66507`（2.0 mm 腳距）、`C55020569`（1.27 mm SMD）、`C55020581`／`C55020585`（1.0 mm 腳距）、`C28953`（1.27 mm）、`C5200236`（2×30 雙排）、`C66689`（2×6 雙排）、`C2887121`（1×4）。
+- **仍有三點未驗證，交老闆／PM 裁示（見 Z4 報告待確認事項）：**
+  1. QL3301L 模組本體的接腳型式未知 → J2 要做直插排針（板對板）還是板對線（線對板）座，**取決於模組外觀，未驗證**。本棒採直插排針 C55020531。
+  2. QL3301L 模組的實際腳位順序（哪一腳是 3V3／GND／TX／TRIG）**未驗證**，網表的 J2-1～J2-5 對應只是本專案的暫定對應。
+  3. 官方庫未列 C55020531 的原廠 datasheet 連結以外的電氣細節（額定 3 A 來自庫內 description），耐壓／接觸電阻未驗證。
+
+---
+
+## 3. 未驗證（查無結果）
+
+- 「2.54 mm 單排 12P **直插排針**（非母座）」在官方庫中只有 `C9900016095`（间距2.54MM1*12P铜针，package SIP-12），但其 **supplier_part 為 C99 開頭 → `pseudo_code: true`，偽編號，不可採購**，故不採用。
+- 沒有任何 12P 直插排針的非偽編號料號帶「直插排針」名稱；`C55020531` 名稱為「母（female）」，是本棒唯一符合規格且可採購的候選 → **J2 最終型式仍列「待選定」，本棒先以 C55020531 畫圖，待 QL3301L 模組外形確認後回填。**

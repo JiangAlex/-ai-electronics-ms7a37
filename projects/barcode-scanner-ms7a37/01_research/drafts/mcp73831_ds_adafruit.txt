@@ -1,0 +1,1385 @@
+                                                                        MCP73831
+           Miniature Single Cell, Fully Integrated Li-Ion,
+            Li-Polymer Charge Management Controller
+Features:                                                      Description:
+• Linear Charge Management Controller:                         The MCP73831 is a highly advanced linear charge
+  - Integrated Pass Transistor                                 management controller for use in space-limited, cost
+  - Integrated Current Sense                                   sensitive applications. The MCP73831 is available in
+                                                               an 8-Lead, 2 mm x 3 mm DFN package or a 5-Lead,
+  - Reverse Discharge Protection
+                                                               SOT23 package. Along with its small physical size, the
+• High Accuracy Preset Voltage Regulation: + 0.75%             low number of external components required makes
+• Four Voltage Regulation Options:                             the MCP73831 ideally suited for portable applications.
+  - 4.20V, 4.35V, 4.40V, 4.50V                                 For applications charging from a USB port, the
+• Programmable Charge Current                                  MCP73831 adheres to all the specifications governing
+                                                               the USB power bus.
+• Selectable Preconditioning
+• Selectable End-of-Charge Control                             The MCP73831 employs a constant-current/constant-
+                                                               voltage charge algorithm with selectable precondition-
+• Charge Status Output
+                                                               ing and charge termination. The constant voltage regu-
+• Automatic Power-Down                                         lation is fixed with four available options: 4.20V, 4.35V,
+• Thermal Regulation                                           4.40V, or 4.50V, to accommodate new, emerging bat-
+• Temperature Range: -40°C to +85°C                            tery charging requirements. The constant current value
+• Packaging:                                                   is set with one external resistor. The MCP73831 limits
+  - 8-Lead, 2 mm x 3 mm DFN                                    the charge current based on die temperature during
+                                                               high power or high ambient conditions. This thermal
+  - 5-Lead, SOT23
+                                                               regulation optimizes the charge cycle time while
+                                                               maintaining device reliability.
+Applications:
+                                                               Several options are available for the preconditioning
+• Lithium-Ion/Lithium-Polymer Battery Chargers                 threshold, preconditioning current value, charge termi-
+• Personal Data Assistants                                     nation value, and automatic recharge threshold. The
+• Cellular Telephones                                          preconditioning value and charge termination value are
+                                                               set as a ratio, or percentage, of the programmed con-
+• Digital Cameras
+                                                               stant current value. Preconditioning can be disabled.
+• MP3 Players                                                  Refer to Section 1.0 “Electrical Characteristics” for
+• Bluetooth Headsets                                           available options and the Product Identification System
+• USB Chargers                                                 for standard options.
+                                                               The MCP73831 is fully specified over the ambient
+Typical Application                                            temperature range of -40°C to +85°C.
+
+          500 mA Li-Ion Battery Charger                        Package Types
+  VIN
+                 4 V         VBAT   3
+                    DD                              + Single
+ 4.7 μF                             4.7 μF            Li-Ion                                       8-Lead DFN
+                                                    - Cell
+                                                                           SOT23-5               (2 mm x 3 mm)
+                                    5
+                            PROG
+                                                                 STAT 1           5 PROG        VDD 1        8 PROG
+        470Ω                                 2 kΩ                  VSS 2                        VDD 2        7 NC
+                 1            VSS 2
+                     STAT                                         VBAT 3          4 VDD        VBAT 3        6 VSS
+                     MCP73831                                                                  VBAT 4        5 STAT
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                        DS21984A-page 1
+MCP73831
+Functional Block Diagram
+
+
+   VDD
+
+                  6 μA
+                         DIRECTION
+                          CONTROL
+                                                                                                                     VBAT
+
+
+
+
+                  6 μA          G=0.001
+
+
+
+
+   PROG       0.5 μA
+
+                                                                                             +   CA
+              REFERENCE                                                                      -
+              GENERATOR
+                                                                         43.6 kΩ
+                  VREF(1.22V)                    361 kΩ                             3.9 kΩ
+                                                                 +
+                                                  89 kΩ          -
+                                                                     PRECONDITION
+                                                                                    182.3 kΩ
+                   111 kΩ
+                                                                 +                  15 kΩ                            STAT
+                                                                 -
+                                                                  TERMINATION
+                                                                 +
+                                                                 -
+                                                   7 kΩ            CHARGE
+
+                                                                                             +   VA
+                                                                                             -
+                                                 190 kΩ
+
+
+
+                   111 kΩ
+                                             +
+                                                     SHDN
+              0.5 μA                         -
+
+                                             +       DIRECTION
+                                                     CONTROL
+                                      VBAT   -
+            477 kΩ
+                                             +       UVLO
+                                             -
+            255 kΩ           100 kΩ
+   VSS
+
+
+
+
+DS21984A-page 2                                                                              © 2005 Microchip Technology Inc.
+                                                                                                                                   MCP73831
+1.0            ELECTRICAL                                                                           † Notice: Stresses above those listed under “Maximum
+                                                                                                    Ratings” may cause permanent damage to the device. This is
+               CHARACTERISTICS                                                                      a stress rating only and functional operation of the device at
+                                                                                                    those or any other conditions above those indicated in the
+Absolute Maximum Ratings†                                                                           operational listings of this specification is not implied.
+                                                                                                    Exposure to maximum rating conditions for extended periods
+VDDN .................................................................................7.0V          may affect device reliability.
+All Inputs and Outputs w.r.t. VSS ............... -0.3 to (VDD+0.3)V
+Maximum Junction Temperature, TJ ............ Internally Limited
+Storage temperature .....................................-65°C to +150°C
+ESD protection on all pins:
+Human Body Model (1.5 kΩ in Series with 100 pF).......≥ 4 kV
+Machine Model (200 pF, No Series Resistance) .............400V
+
+DC CHARACTERISTICS
+ Electrical Specifications: Unless otherwise indicated, all limits apply for VDD= [VREG(typ.) + 0.3V] to 6V, TA = -40°C to +85°C.
+ Typical values are at +25°C, VDD = [VREG (typ.) + 1.0V]
+           Parameters                            Sym.                     Min.               Typ.              Max.        Units            Conditions
+ Supply Input
+ Supply Voltage                                   VDD                     3.75                —                  6           V
+ Supply Current                                    ISS                     —                 510               1500         μA     Charging
+                                                                           —                 53                200          μA     Charge Complete,
+                                                                                                                                   No Battery
+                                                                           —                 25                 50          μA     PROG Floating
+                                                                           —                  1                  5          μA     VDD < (VBAT - 50 mV)
+                                                                           —                 0.1                 2          μA     VDD < VSTOP
+ UVLO Start Threshold                           VSTART                     3.3               3.45               3.6          V     VDD Low-to-High
+ UVLO Stop Threshold                            VSTOP                      3.2               3.38               3.5          V     VDD High-to-Low
+ UVLO Hysteresis                                 VHYS                      —                 70                 —           mV
+ Voltage Regulation (Constant-Voltage Mode)
+ Regulated Output Voltage                        VREG                    4.168               4.20             4.232          V     MCP73831-2
+                                                                         4.317               4.35             4.383          V     MCP73831-3
+                                                                         4.367               4.40             4.433          V     MCP73831-4
+                                                                         4.466               4.50             4.534          V     MCP73831-5
+                                                                                                                                   VDD = [VREG(Typ)+1V]
+                                                                                                                                   IOUT = 10 mA
+                                                                                                                                   TA = -5°C to +55°C
+ Line Regulation                          |(ΔVBAT/VBAT)/                   —                 0.09              0.30        %/V     VDD = [VREG(Typ)+1V] to 6V
+                                              ΔVDD|                                                                                IOUT = 10 mA
+ Load Regulation                           |ΔVBAT/VBAT|                    —                 0.05              0.30          %     IOUT = 10 mA to 50 mA
+                                                                                                                                   VDD = [VREG(Typ)+1V]
+ Supply Ripple Attenuation                      PSRR                       —                 52                 —-          dB     IOUT=10 mA, 10Hz to 1 kHz
+                                                                           —                 47                 —           dB     IOUT=10 mA, 10Hz to 10 kHz
+                                                                           —                 22                 —           dB     IOUT=10 mA, 10Hz to 1 MHz
+ Current Regulation (Fast Charge Constant-Current Mode)
+ Fast Charge Current                              IREG                     90                100               110          mA     PROG = 10 kΩ
+ Regulation                                                               450                505               550          mA     PROG = 2.0 kΩ, Note 1
+                                                                                                                                   TA = -5°C to +55°C
+ Note 1:           Not production tested. Ensured by design.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                                              DS21984A-page 3
+MCP73831
+DC CHARACTERISTICS (CONTINUED)
+Electrical Specifications: Unless otherwise indicated, all limits apply for VDD= [VREG(typ.) + 0.3V] to 6V, TA = -40°C to +85°C.
+Typical values are at +25°C, VDD = [VREG (typ.) + 1.0V]
+       Parameters                Sym.             Min.            Typ.            Max.        Units            Conditions
+Preconditioning Current Regulation (Trickle Charge Constant-Current Mode)
+Precondition Current         IPREG / IREG         7.5              10             12.5          %      PROG = 2.0 kΩ to 10 kΩ
+Ratio                                              15              20              25           %      PROG = 2.0 kΩ to 10 kΩ
+                                                   30              40              50           %      PROG = 2.0 kΩ to 10 kΩ
+                                                   —              100              —            %      No Preconditioning
+                                                                                                       TA = -5°C to +55°C
+Precondition Voltage         VPTH / VREG           64             66.5             69           %      VBAT Low-to-High
+Threshold Ratio                                    69             71.5             74           %      VBAT Low-to-High
+Precondition Hysteresis         VPHYS              —              110              —           mV      VBAT High-to-Low
+Charge Termination
+Charge Termination           ITERM / IREG         3.75              5             6.25          %      PROG = 2.0 kΩ to 10 kΩ
+Current Ratio                                     5.6              7.5             9.4          %      PROG = 2.0 kΩ to 10 kΩ
+                                                  7.5              10             12.5          %      PROG = 2.0 kΩ to 10 kΩ
+                                                   15              20              25           %      PROG = 2.0 kΩ to 10 kΩ
+                                                                                                       TA = -5°C to +55°C
+Automatic Recharge
+Recharge Voltage Thresh-     VRTH / VREG          91.5            94.0            96.5          %      VBAT High-to-Low
+old Ratio                                          94             96.5             99           %      VBAT High-to-Low
+Pass Transistor ON-Resistance
+ON-Resistance                   RDSON              —              350              —           mΩ      VDD = 3.75V, TJ = 105°C
+Battery Discharge Current
+Output Reverse Leakage        IDISCHARGE           —              0.15              2          μA      PROG Floating
+Current                                            —              0.25              2          μA      VDD < (VBAT - 50 mV)
+                                                   —              0.15              2          μA      VDD < VSTOP
+                                                   —              -5.5             -15         μA      Charge Complete
+Status Indicator – STAT
+Sink Current                     ISINK             —               —               25          mA
+Low Output Voltage               VOL               —               0.4              1           V      ISINK = 4 mA
+Source Current                 ISOURCE             —               —               35          mA
+High Output Voltage              VOH               —            VDD-0.4          VDD - 1        V      ISOURCE = 4 mA
+Input Leakage Current             ILK              —              0.03              1          μA      High-Impedance
+PROG Input
+Charge Impedance                RPROG              2               —               20          kΩ
+Range
+Minimum Shutdown                RPROG              70              —               200         kΩ
+Impedance
+Thermal Shutdown
+Die Temperature                  TSD               —              150              —            °C
+Die Temperature                TSDHYS              —               10              —            °C
+Hysteresis
+Note 1:     Not production tested. Ensured by design.
+
+
+
+
+DS21984A-page 4                                                                                     © 2005 Microchip Technology Inc.
+                                                                                                       MCP73831
+AC CHARACTERISTICS
+Electrical Specifications: Unless otherwise indicated, all limits apply for VDD = [VREG (typ.) + 0.3V] to 12V,
+TA = -40°C to +85°C. Typical values are at +25°C, VDD = [VREG (typ.) + 1.0V]
+         Parameters                 Sym.           Min.         Typ.       Max.      Units                Conditions
+UVLO Start Delay                   tSTART           —            —            5          ms    VDD Low-to-High
+Constant-Current Regulation
+Transition Time Out of             tDELAY           —            —            1          ms    VBAT < VPTH to VBAT > VPTH
+Preconditioning
+Current Rise Time Out of            tRISE           —            —            1          ms    IOUT Rising to 90% of IREG
+Preconditioning
+Termination Comparator              tTERM          0.4          1.3          3.2         ms    Average IOUT Falling
+Filter
+Charge Comparator Filter           tCHARGE         0.4          1.3          3.2         ms    Average VBAT
+Status Indicator
+Status Output turn-off              tOFF            —            —           200         μs    ISINK = 1 mA to 0 mA
+Status Output turn-on                tON            —            —           200         μs    ISINK = 0 mA to 1 mA
+
+TEMPERATURE SPECIFICATIONS
+Electrical Specifications: Unless otherwise indicated, all limits apply for VDD = [VREG (typ.) + 0.3V] to 12V.
+Typical values are at +25°C, VDD = [VREG (typ.) + 1.0V]
+             Parameters                     Sym.         Min.          Typ.        Max.       Units           Conditions
+Temperature Ranges
+Specified Temperature Range                  TA           -40          —           +85         °C
+Operating Temperature Range                  TJ           -40          —           +125        °C
+Storage Temperature Range                    TA           -65          —           +150        °C
+Thermal Package Resistances
+5-Lead, SOT23                               θJA           —            230          —         °C/W    4-Layer JC51-7 Standard
+                                                                                                      Board, Natural Convection
+8-Lead, 2 mm x 3 mm, DFN                    θJA           —            76           —         °C/W    4-Layer JC51-7 Standard
+                                                                                                      Board, Natural Convection
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                  DS21984A-page 5
+MCP73831
+2.0                                          TYPICAL PERFORMANCE CURVES
+  Note:                                            The graphs and tables provided following this note are a statistical summary based on a limited number of
+                                                   samples and are provided for informational purposes only. The performance characteristics listed herein
+                                                   are not tested or guaranteed. In some graphs or tables, the data presented may be outside the specified
+                                                   operating range (e.g., outside specified power supply range) and therefore outside the warranted range.
+NOTE: Unless otherwise indicated, VDD = [VREG(typ.) + 1V], IOUT = 10 mA and TA= +25°C, Constant-Voltage mode.
+
+                                                                                                                                                                       550
+                                           4.210                                                                                                                       500
+                                                                                                          MCP73831-2
+
+
+
+          Battery Regulation Voltage
+
+
+                                                                                                                                  Charge Current (mA)
+                                           4.205                                                                                                                       450
+                                                                                                          IOUT = 10 mA                                                 400
+                                           4.200                                                                                                                       350
+                                           4.195                                                                                                                       300
+                                                                                                          IOUT = 100 mA                                                250
+                                           4.190
+                                                                                                                                                                       200
+
+
+
+                     (V)
+                                           4.185                                                                                                                       150
+                                                                                                          IOUT = 450 mA
+                                           4.180                                                                                                                       100
+                                                                                                                                                                        50
+                                           4.175                                                                                                                         0
+                                           4.170                                                                                                                             2    4     6     8      10     12   14     16     18   20
+                                                4.50            4.75         5.00        5.25        5.50       5.75      6.00
+                                                                             Supply Voltage (V)                                                                                   Programming Resistor (kΩ)
+
+FIGURE 2-1:         Battery Regulation Voltage                                                                                   FIGURE 2-4:       Charge Current (IOUT) vs.
+(VBAT) vs. Supply Voltage (VDD).                                                                                                 Programming Resistor (RPROG).
+
+                                                                                                                                                                        104
+
+
+
+
+          Battery Regulation Voltage (V)
+                                           4.210                                                                                                                                                                 RPROG = 10 kΩ
+                                                         MCP73831-2
+                                           4.205                                                                                                                        103
+
+
+
+
+                                                                                                                                                 Charge Current (mA)
+                                           4.200         IOUT = 10 mA                                                                                                   102
+                                           4.195                                                                                                                        101
+                                           4.190                                                                                                                        100
+                                                      IOUT = 100 mA
+                                           4.185
+                                                                                                                                                                         99
+                                           4.180
+                                                                                                                                                                         98
+                                           4.175      IOUT = 450 mA
+                                                                                                                                                                         97
+                                           4.170
+                                                   -40    -30   -20    -10
+                                                                              0     10    20    30   40    50   60   70   80                                             96
+                                                                                                                                                                           4.50       4.75    5.00        5.25   5.50        5.75   6.00
+                                                                      Ambient Temperature (°C)
+                                                                                                                                                                                              Supply Voltage (V)
+
+FIGURE 2-2:         Battery Regulation Voltage                                                                                   FIGURE 2-5:        Charge Current (IOUT) vs.
+(VBAT) vs. Ambient Temperature (TA).                                                                                             Supply Voltage (VDD).
+
+                                           0.40                                                                                                                          516
+                                                                                                                                                                                                                      RPROG = 2 kΩ
+
+
+
+
+  Output Leakage Current (µA)
+                                           0.35                                                                                                                          514
+
+
+
+
+                                                                                                                                                 Charge Current (mA)
+                                                    +85°C
+                                           0.30                                                                                                                          512
+                                                    -40°C                                                                                                                510
+                                           0.25
+                                           0.20                                                                                                                          508
+                                                   +25°C
+                                           0.15                                                                                                                          506
+                                                                                                                                                                         504
+                                           0.10
+                                                                                                                                                                         502
+                                           0.05
+                                                                                                                                                                         500
+                                           0.00
+                                                                                                                                                                            4.50       4.75   5.00        5.25   5.50        5.75   6.00
+                                               3.00         3.20             3.40        3.60        3.80       4.00      4.20
+                                                                Battery Regulation Voltage (V)                                                                                                Supply Voltage (V)
+
+FIGURE 2-3:         Output Leakage Current                                                                                       FIGURE 2-6:        Charge Current (IOUT) vs.
+(IDISCHARGE) vs. Battery Regulation Voltage                                                                                      Supply Voltage (VDD).
+(VBAT).
+
+
+
+
+DS21984A-page 6                                                                                                                                                                                   © 2005 Microchip Technology Inc.
+                                                                                                                                                                                      MCP73831
+TYPICAL PERFORMANCE CURVES (CONTINUED)
+NOTE: Unless otherwise indicated, VDD = [VREG(typ.) + 1V], IOUT = 10 mA and TA= +25°C, Constant-Voltage mode.
+
+                        104                                                                                                                       525
+                                                                             RPROG = 10 kΩ                                                                                                             RPROG = 2 kΩ
+                        103                                                                                                                       450
+
+
+
+
+  Charge Current (mA)                                                                                                 Charge Current (mA)
+                        102                                                                                                                       375
+                        101
+                                                                                                                                                  300
+                        100
+                                                                                                                                                  225
+                         99
+                                                                                                                                                  150
+                         98
+                         97                                                                                                                       75
+
+                         96                                                                                                                        0
+                              -40   -30   -20   -10
+                                                      0    10    20    30     40     50     60     70     80                                            25   35   45   55   65   75   85   95   105   115   125   135   145   155
+                                                Ambient Temperature (°C)                                                                                               Junction Temperature (°C)
+
+FIGURE 2-7:       Charge Current (IOUT) vs.                                                                         FIGURE 2-10:       Charge Current (IOUT) vs.
+Ambient Temperature (TA).                                                                                           Junction Temperature (TJ).
+
+                        516                                                                                                                         0
+                                                                                  RPROG = 2 kΩ                                                           VAC = 100 mVp-p
+                        514                                                                                                                              IOUT = 10 mA
+
+
+
+
+  Charge Current (mA)
+                                                                                                                                                  -10
+                                                                                                                                                         COUT = 4.7 FP, X7R Ceramic
+                        512
+
+
+
+
+                                                                                                                               Attenuation (dB)
+                        510                                                                                                                       -20
+
+                        508                                                                                                                       -30
+                        506
+                                                                                                                                                  -40
+                        504
+                                                                                                                                                  -50
+                        502
+                        500                                                                                                                       -60
+                              -40   -30   -20   -10
+                                                      0    10    20    30     40     50     60     70     80                                         0.01          0.1           1          10              100         1000
+                                                Ambient Temperature (°C)                                                                                                     Frequency (kHz)
+
+FIGURE 2-8:       Charge Current (IOUT) vs.                                                                         FIGURE 2-11:      Power Supply Ripple
+Ambient Temperature (TA).                                                                                           Rejection (PSRR).
+
+                        120                                                                                                                         0
+                                                                                  RPROG = 10 kΩ                                                          VAC = 100 mVp-p
+                        105                                                                                                                              IOUT = 100 mA
+
+
+
+
+  Charge Current (mA)
+                                                                                                                                                  -10    COUT = 4.7 µF, X7R Ceramic
+                        90
+
+
+
+
+                                                                                                                               Attenuation (dB)
+                        75                                                                                                                        -20
+
+                        60                                                                                                                        -30
+                        45
+                                                                                                                                                  -40
+                        30
+                        15                                                                                                                        -50
+
+                         0                                                                                                                        -60
+                              25    35    45    55    65   75   85    95    105    115    125    135    145   155                                    0.01          0.1           1          10              100         1000
+                                                Junction Temperature (°C)                                                                                                    Frequency (kHz)
+
+FIGURE 2-9:        Charge Current (IOUT) vs.                                                                        FIGURE 2-12:      Power Supply Ripple
+Junction Temperature (TJ).                                                                                          Rejection (PSRR).
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                                                                                                      DS21984A-page 7
+MCP73831
+TYPICAL PERFORMANCE CURVES (CONTINUED)
+NOTE: Unless otherwise indicated, VDD = [VREG(typ.) + 1V], IOUT = 10 mA and TA= +25°C, Constant-Voltage mode.
+
+
+                       14                                                                          0.10                                                     1.40                                                                              0.10
+                       12                                                                          0.05                                                     1.20                                                                              0.05
+
+
+
+
+  Source Voltage (V)                                                                                       Output Ripple (V)          Output Current (A)                                                                                                 Output Ripple (V)
+                       10                                                                          0.00                                                     1.00                                                                              0.00
+                        8                                                                          -0.05                                                    0.80                                                                              -0.05
+                        6                                                                          -0.10                                                    0.60                                                                              -0.10
+                        4                                                                          -0.15                                                    0.40                                                                              -0.15
+                        2                 IOUT = 10 mA
+                                                                                                   -0.20                                                    0.20                                                                              -0.20
+                        0                 COUT = 4.7 µF, X7R Ceramic                               -0.25                                                    0.00                                                                              -0.25
+                                                                                                                                                                                COUT = 4.7 µF, X7R Ceramic
+                       -2                                                                          -0.30                                                   -0.20                                                                              -0.30
+                            0   20    40        60    80    100    120    140    160   180   200
+                                                                                                                                                                     0    20    40   60    80     100    120     140     160    180    200
+                                                      Time (µs)                                                                                                                            Time (µs)
+
+
+FIGURE 2-13:                                          Line Transient Response.                                                 FIGURE 2-16:                                                Load Transient Response.
+
+                                                                                                                                                           6.0                                                                                     120
+                       14                                                                          0.10
+                       12                                                                          0.05
+
+
+
+
+                                                                                                                                                                                                                                                              Charge Current (mA)
+                                                                                                                                                           5.0                                                                                     100
+
+
+
+
+  Source Voltage (V)                                                                                       Output Ripple (V)    Battery Voltage (V)
+                       10                                                                          0.00
+                                                                                                                                                           4.0                                                                                     80
+                        8                                                                          -0.05
+                        6                                                                          -0.10                                                   3.0                                                                                     60
+                        4                                                                          -0.15
+                                                                                                                                                           2.0                                                                                     40
+                        2                                                                          -0.20                                                                  MCP73831-2AC/IOT
+                                          IOUT = 100 mA                                                                                                                   VDD = 5.2V
+                        0                                                                          -0.25                                                   1.0                                                                                     20
+                                          COUT = 4.7 µF, X7R Ceramic                                                                                                      RPROG = 10 kΩ
+                       -2                                                                          -0.30                                                   0.0                                                                                     0
+                            0   20    40        60    80    100    120    140    160   180   200                                                                 0       20    40    60    80      100     120         140     160     180
+                                                      Time (µs)
+                                                                                                                                                                                           Time (s)
+
+FIGURE 2-14:                                          Line Transient Response.                                                 FIGURE 2-17:      Complete Charge Cycle
+                                                                                                                               (180 mAh Li-Ion Battery).
+
+                       0.35                                                                        0.04                                                    6.0                                                                                     600
+
+                       0.30                                                                        0.02
+
+
+
+
+                                                                                                                                                                                                                                                              Charge Current (mA)
+                                                                                                                                                           5.0                                                                                     500
+
+
+
+
+  Output Current (A)                                                                                       Output Ripple (V)    Battery Voltage (V)
+                       0.25                                                                        0.00
+                                                                                                                                                           4.0                                                                                     400
+                       0.20                                                                        -0.02
+                       0.15                                                                        -0.04                                                   3.0                                                                                     300
+                       0.10                                                                        -0.06
+                                                                                                                                                           2.0                                                                                     200
+                       0.05                                                                        -0.08                                                             MCP73831-2AC/IOT
+                                                                                                                                                           1.0       VDD = 5.2V                                                                    100
+                       0.00                COUT = 4.7 µF, X7R Ceramic
+                                                                                                   -0.10
+                                                                                                                                                                     RPROG = 2 kΩ
+                       -0.05                                                                       -0.12
+                                0                                                                                                                          0.0                                                                                     0
+                                     20    40    60    80    100    120    140   160   180   200                                                                 0       30     60        90      120     150          180       210         240
+                                                       Time (µs)
+                                                                                                                                                                                               Time (s)
+
+FIGURE 2-15:                                          Load Transient Response.                                                 FIGURE 2-18:       Complete Charge Cycle
+                                                                                                                               (1000 mAh Li-Ion Battery).
+
+
+
+
+DS21984A-page 8                                                                                                                                                                                © 2005 Microchip Technology Inc.
+                                                                                             MCP73831
+3.0        PIN DESCRIPTION
+The descriptions of the pins are listed in Table 3-1.
+TABLE 3-1:              PIN FUNCTION TABLES
+          Pin No.
+                              Symbol                                         Function
+    DFN        SOT23-5
+      1             4          VDD        Battery Management Input Supply
+      2             —          VDD        Battery Management Input Supply
+      3             3          VBAT       Battery Charge Control Output
+      4             —          VBAT       Battery Charge Control Output
+      5             1         STAT        Charge Status Output
+      6             2          VSS        Battery Management 0V Reference
+      7             —          NC         No Connection
+      8             5         PROG        Current Regulation Set and Charge Control Enable
+
+
+3.1        Battery Management Input Supply                        3.4       Battery Management 0V Reference
+           (VDD)                                                            (VSS)
+A supply voltage of [VREG (typ.) + 0.3V] to 6V is                 Connect to negative terminal of battery and input
+recommended. Bypass to VSS with a minimum of                      supply.
+4.7 μF.
+                                                                  3.5       Current Regulation Set (PROG)
+3.2        Battery Charge Control Output
+                                                                  Preconditioning, fast charge, and termination currents
+           (VBAT)                                                 are scaled by placing a resistor from PROG to VSS.
+Connect to positive terminal of battery. Drain terminal           The charge management controller can be disabled by
+of internal P-channel MOSFET pass transistor. Bypass              allowing the PROG input to float.
+to VSS with a minimum of 4.7 μF to ensure loop stability
+when the battery is disconnected.
+
+3.3        Charge Status Output (STAT)
+STAT is a tri-state logic output for connection to an LED
+for charge status indication. Alternatively, a pull-up
+resistor can be applied for interfacing to a host
+microcontroller.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                       DS21984A-page 9
+MCP73831
+4.0     DEVICE OVERVIEW
+The MCP73831 is a highly advanced linear charge          The UVLO circuit places the device in Shutdown mode
+management controller. Figure 4-1 depicts the            if the input supply falls to within 50 mV of the battery
+operational flow algorithm from charge initiation to     voltage. Again, the input supply must rise to a level
+completion and automatic recharge.                       150 mV above the battery voltage before the
+                                                         MCP73831 becomes operational.
+                                                         The UVLO circuit is always active. At any time the
+                 SHUTDOWN MODE                           input supply is below the UVLO threshold or within
+                   VDD < VUVLO
+                                                         50 mV of the voltage at the VBAT pin, the MCP73831 is
+                    VDD < VBAT
+                        or
+                                                         placed in a Shutdown mode.
+                  PROG > 200 kΩ                          During any UVLO condition, the battery reverse
+                    STAT = Hi-Z                          discharge current shall be less than 2 μA.
+                            VBAT < VPTH
+                                                         4.2      Charge Qualification
+                PRECONDITIONING                          For a charge cycle to begin, all UVLO conditions must
+                      MODE                               be met and a battery or output load must be present. A
+               Charge Current = IPREG
+                                                         charge current programming resistor must be
+                   STAT = LOW
+                                                         connected from PROG to VSS. If the PROG pin is
+                                                         open or floating, the MCP73831 is disabled and the
+                            VBAT > VPTH
+                                                         battery reverse discharge current is less than 2 μA. In
+                                        VBAT > VPTH      this manner, the PROG pin acts as a charge enable
+                  FAST CHARGE
+                      MODE                               and can be used as a manual shutdown.
+                Charge Current = IREG   VBAT < VRTH
+                    STAT = LOW                           4.3      Preconditioning
+                                                         If the voltage at the VBAT pin is less than the precondi-
+                            VBAT = VREG
+                                                         tioning threshold, the MCP73831 enters a precondi-
+                                                         tioning or Trickle Charge mode. The preconditioning
+               CONSTANT-VOLTAGE
+                      MODE                               threshold is factory set. Refer to Section 1.0 “Electri-
+               Charge Voltage = VREG                     cal Characteristics” for preconditioning threshold
+                   STAT = LOW                            options and the Product Identification System for
+                                                         standard options.
+                            IBAT < ITERM                 In this mode, the MCP73831 supplies a percentage of
+                                                         the charge current (established with the value of the
+               CHARGE COMPLETE                           resistor connected to the PROG pin) to the battery.
+                     MODE                                The percentage or ratio of the current is factory set.
+                No Charge Current                        Refer to Section 1.0 “Electrical Characteristics” for
+                  STAT = HIGH
+                                                         preconditioning current options and the Product
+                                                         Identification System for standard options.
+FIGURE 4-1:           Flowchart.                         When the voltage at the VBAT pin rises above the
+                                                         preconditioning threshold, the MCP73831 enters the
+4.1     Under Voltage Lockout (UVLO)                     Constant-Current or Fast Charge mode.
+
+An internal under voltage lockout (UVLO) circuit         4.4      Fast Charge Constant-Current
+monitors the input voltage and keeps the charger in
+                                                                  Mode
+Shutdown mode until the input supply rises above the
+UVLO threshold. The UVLO circuitry has a built in        During the Constant-Current mode, the programmed
+hysteresis of 100 mV.                                    charge current is supplied to the battery or load. The
+In the event a battery is present when the input power   charge current is established using a single resistor
+is applied, the input supply must rise 150 mV above      from PROG to VSS. Constant-Current mode is
+the battery voltage before the MCP73831 becomes          maintained until the voltage at the VBAT pin reaches
+operational.                                             the regulation voltage, VREG.
+
+
+
+
+DS21984A-page 10                                                                 © 2005 Microchip Technology Inc.
+                                                                                                                       MCP73831
+4.5      Constant-Voltage Mode                             4.8                          Thermal Regulation
+When the voltage at the VBAT pin reaches the regula-       The MCP73831 limits the charge current based on the
+tion voltage, VREG, constant voltage regulation begins.    die temperature. The thermal regulation optimizes the
+The regulation voltage is factory set to 4.2V, 4.35V,      charge cycle time while maintaining device reliability.
+4.40V, or 4.50V with a tolerance of ±0.75%.                Figure 4-2 depicts the thermal regulation for the
+                                                           MCP73831.
+4.6      Charge Termination
+The charge cycle is terminated when, during Constant-                                  525
+                                                                                                                                            RPROG = 2 kΩ
+Voltage mode, the average charge current diminishes                                    450
+
+
+
+
+                                                                 Charge Current (mA)
+below a percentage of the programmed charge current                                    375
+(established with the value of the resistor connected to                               300
+the PROG pin). A 1 ms filter time on the termination                                   225
+comparator ensures that transient load conditions do
+                                                                                       150
+not result in premature charge cycle termination. The
+percentage or ratio of the current is factory set. Refer                               75
+
+to Section 1.0 “Electrical Characteristics” for                                         0
+                                                                                             25   35   45   55   65   75   85   95   105   115   125   135   145   155
+charge termination current options and the Product
+Identification System for standard options.                                                                 Junction Temperature (°C)
+The charge current is latched off and the MCP73831
+enters a Charge Complete mode.                             FIGURE 4-2:                                           Thermal Regulation.
+
+4.7      Automatic Recharge                                4.9                          Thermal Shutdown
+The MCP73831 continuously monitors the voltage at          The MCP73831 suspends charge if the die tempera-
+the VBAT pin in the Charge Complete mode. If the volt-     ture exceeds 150°C. Charging will resume when the
+age drops below the recharge threshold, another            die temperature has cooled by approximately 10°C.
+charge cycle begins and current is once again
+supplied to the battery or load. The recharge threshold
+is factory set. Refer to Section 1.0 “Electrical Char-
+acteristics” for recharge threshold options and the
+Product Identification System for standard options.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                                           DS21984A-page 11
+MCP73831
+5.0       DETAILED DESCRIPTION                            5.2      Digital Circuitry
+
+5.1       Analog Circuitry                                5.2.1       STATUS INDICATOR (STAT)
+                                                          The charge status output has three different states:
+5.1.1        BATTERY MANAGEMENT INPUT                     High (H), Low (L), and High-Impedance (Hi-Z). The
+             SUPPLY (VDD)                                 charge status output can be used to illuminate 1, 2, or
+                                                          tricolor LEDs. Optionally, the charge status output can
+The VDD input is the input supply to the MCP73831.
+                                                          be used as an interface to a host microcontroller.
+The MCP73831 automatically enters a Power-Down
+                                                          Table 5-1 summarize the state of the status output
+mode if the voltage on the VDD input falls below the
+                                                          during a charge cycle.
+UVLO voltage (VSTOP). This feature prevents draining
+the battery pack when the VDD supply is not present.      TABLE 5-1:         STATUS OUTPUT
+5.1.2        CURRENT REGULATION SET                               Charge Cycle State                 STAT1
+             (PROG)                                       Shutdown                                    Hi-Z
+Fast charge current regulation can be scaled by placing   No Battery Present                          Hi-Z
+a programming resistor (RPROG) from the PROG input        Preconditioning                              L
+to VSS. The program resistor and the charge current
+are calculated using the following equation:              Constant-Current Fast Charge                 L
+                                                          Constant Voltage                             L
+                            1000V
+                   I REG = ----------------               Charge Complete – Standby                    H
+                           RPROG
+
+ Where:                                                   5.2.2       DEVICE DISABLE (PROG)
+  RPROG       =     kOhms                                 The current regulation set input pin (PROG) can be
+      IREG    =     milliampere                           used to terminate a charge at any time during the
+                                                          charge cycle, as well as to initiate a charge cycle or
+                                                          initiate a recharge cycle.
+The preconditioning trickle charge current and the
+charge termination current are ratiometric to the fast    Placing a programming resistor from the PROG input to
+                                                          VSS enables the device. Allowing the PROG input to
+charge current based on the selected device options.
+                                                          float or by applying a logic-high input signal, disables
+5.1.3        BATTERY CHARGE CONTROL                       the device and terminates a charge cycle. When
+             OUTPUT (VBAT)                                disabled, the device’s supply current is reduced to
+                                                          25 μA, typically.
+The battery charge control output is the drain terminal
+of an internal P-channel MOSFET. The MCP73831
+provides constant current and voltage regulation to the
+battery pack by controlling this MOSFET in the linear
+region. The battery charge control output should be
+connected to the positive terminal of the battery pack.
+
+
+
+
+DS21984A-page 12                                                                  © 2005 Microchip Technology Inc.
+                                                                                                                                                                                      MCP73831
+6.0                           APPLICATIONS                                                                                    constant current followed by constant voltage.
+                                                                                                                              Figure 6-1 depicts a typical stand-alone application
+The MCP73831 is designed to operate in conjunction                                                                            circuit, while Figures 6-2 and 6-3 depict the
+with a host microcontroller or in a stand-alone applica-                                                                      accompanying charge profile.
+tion. The MCP73831 provides the preferred charge
+algorithm for Lithium-Ion and Lithium-Polymer cells
+
+
+                                                                                                                     Li-Ion Battery Charger
+
+                                                                                                                        4 V                              VBAT 3
+                                                                                                                           DD                                                                 + Single
+                                                                         CIN                 RLED                                                                              COUT             Li-Ion
+                                                                                                                                                                                              - Cell
+                                                                                                                                                                     5
+                                                                                                                            STAT    PROG
+                                           REGULATED
+                                           WALL CUBE                                         LED                                                                               RPROG
+                                                                                                                        1                                VSS         2
+
+                                                                                                                             MCP73831
+
+FIGURE 6-1:                                          Typical Application Circuit.
+
+
+                            6.0                                                          120                                                             6.0                                                         600
+
+
+
+
+                                                                                               Charge Current (mA)                                                                                                         Charge Current (mA)
+                            5.0                                                          100                                                             5.0                                                         500
+
+
+
+
+      Battery Voltage (V)                                                                                                          Battery Voltage (V)
+                            4.0                                                          80                                                              4.0                                                         400
+
+                            3.0                                                          60                                                              3.0                                                         300
+
+                            2.0                                                          40                                                              2.0                                                         200
+                                      MCP73831-2AC/IOT                                                                                                             MCP73831-2AC/IOT
+                            1.0       VDD = 5.2V                                         20                                                              1.0       VDD = 5.2V                                        100
+                                      RPROG = 10kΩ                                                                                                                 RPROG = 2kΩ
+                            0.0                                                          0                                                               0.0                                                         0
+                                  0   20   40   60    80   100   120   140   160   180
+                                                                                                                                                               0     30   60    90    120   150   180    210   240
+                                                     Time (S)                                                                                                                    Time (S)
+
+
+FIGURE 6-2:        Typical Charge Profile                                                                                     FIGURE 6-3:        Typical Charge Profile in
+(180 mAh Battery).                                                                                                            Thermal Regulation (1000 mAh Battery).
+
+6.1                           Application Circuit Design
+Due to the low efficiency of linear charging, the most                                                                        6.1.1.1                                Current Programming Resistor
+important factors are thermal design and cost, which                                                                                                                 (RPROG)
+are a direct function of the input voltage, output current
+                                                                                                                              The preferred fast charge current for Lithium-Ion cells
+and thermal impedance between the battery charger
+                                                                                                                              is at the 1C rate, with an absolute maximum current at
+and the ambient cooling air. The worst-case situation is
+                                                                                                                              the 2C rate. For example, a 500 mAh battery pack has
+when the device has transitioned from the
+                                                                                                                              a preferred fast charge current of 500 mA. Charging at
+Preconditioning mode to the Constant-Current mode.
+                                                                                                                              this rate provides the shortest charge cycle times
+In this situation, the battery charger has to dissipate the
+                                                                                                                              without degradation to the battery pack performance or
+maximum power. A trade-off must be made between
+                                                                                                                              life.
+the charge current, cost and thermal requirements of
+the charger.
+                                                                                                                              6.1.1.2                                Thermal Considerations
+6.1.1                                 COMPONENT SELECTION                                                                     The worst-case power dissipation in the battery
+                                                                                                                              charger occurs when the input voltage is at the
+Selection of the external components in Figure 6-1 is
+                                                                                                                              maximum and the device has transitioned from the
+crucial to the integrity and reliability of the charging
+                                                                                                                              Preconditioning mode to the Constant-Current mode.
+system. The following discussion is intended as a guide
+                                                                                                                              In this case, the power dissipation is:
+for the component selection process.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                                                                                                        DS21984A-page 13
+MCP73831
+                                                                 Placing a programming resistor from the PROG input to
+   PowerDissipation = ( V           –V            )×I            VSS enables the device. Allowing the PROG input to
+                            DDMAX        PTHMIN         REGMAX
+                                                                 float or by applying a logic-high input signal, disables
+ Where:
+                                                                 the device and terminates a charge cycle. When
+   VDDMAX      =   the maximum input voltage                     disabled, the device’s supply current is reduced to
+   IREGMAX     =   the maximum fast charge current               25 μA, typically.
+   VPTHMIN     =   the minimum transition threshold              6.1.1.6         Charge Status Interface
+                   voltage
+                                                                 A status output provides information on the state of
+                                                                 charge. The output can be used to illuminate external
+Power dissipation with a 5V, ±10% input voltage source           LEDs or interface to a host microcontroller. Refer to
+is:                                                              Table 5-1 for a summary of the state of the status
+   PowerDissipation = ( 5.5V – 2.7V ) × 550mA = 1.54W            output during a charge cycle.
+
+
+This power dissipation with the battery charger in the
+                                                                 6.2       PCB Layout Issues
+SOT23-5 package will cause thermal regulation to be              For optimum voltage regulation, place the battery pack
+entered as depicted in Figure 6-3. Alternatively, the            as close as possible to the device’s VBAT and VSS pins.
+2mm x 3mm DFN package could be utilized to reduce                This is recommended to minimize voltage drops along
+charge cycle times.                                              the high current-carrying PCB traces.
+
+6.1.1.3       External Capacitors                                If the PCB layout is used as a heatsink, adding many
+                                                                 vias in the heatsink pad can help conduct more heat to
+The MCP73831 is stable with or without a battery load.           the backplane of the PCB, thus reducing the maximum
+In order to maintain good AC stability in the Constant-          junction temperature. Figures 6-4 and 6-5 depict a
+Voltage mode, a minimum capacitance of 4.7 μF is                 typical layout with PCB heatsinking.
+recommended to bypass the VBAT pin to VSS. This
+capacitance provides compensation when there is no
+battery load. In addition, the battery and interconnec-                                  RLED LED
+tions appear inductive at high frequencies. These                                                   RPROG
+                                                                           VSS
+elements are in the control feedback loop during
+Constant-Voltage mode. Therefore, the bypass capac-
+itance may be necessary to compensate for the
+                                                                           VBAT     COUT MCP73831 C         VDD
+inductive nature of the battery pack.                                                               IN
+
+Virtually any good quality output filter capacitor can be
+used, independent of the capacitor’s minimum
+Effective Series Resistance (ESR) value. The actual              FIGURE 6-4:            Typical Layout (Top).
+value of the capacitor (and its associated ESR)
+depends on the output load current. A 4.7 μF ceramic,
+tantalum or aluminum electrolytic capacitor at the
+output is usually sufficient to ensure stability for output
+currents up to a 500 mA.                                                   VSS
+
+
+6.1.1.4       Reverse-Blocking Protection
+                                                                           VBAT                             VDD
+The MCP73831 provides protection from a faulted or
+shorted input. Without the protection, a faulted or
+shorted input would discharge the battery pack through
+the body diode of the internal pass transistor.
+                                                                 FIGURE 6-5:            Typical Layout (Bottom).
+6.1.1.5       Charge Inhibit
+The current regulation set input pin (PROG) can be
+used to terminate a charge at any time during the
+charge cycle, as well as to initiate a charge cycle or
+initiate a recharge cycle.
+
+
+
+
+DS21984A-page 14                                                                         © 2005 Microchip Technology Inc.
+                                                                                             MCP73831
+7.0      PACKAGING INFORMATION
+
+7.1      Package Marking Information
+
+                   8-Lead DFN (2 mm x 3 mm)                                          Example:
+
+                                                   Device              Code
+                        XXX                                                               AAE
+                        YWW               MCP73831T-2ACI/MC            AAE                542
+                         NN               MCP73831T-2ATI/MC               AAF              25
+                                          MCP73831T-2DCI/MC            AAG
+                                          MCP73831T-3ACI/MC            AAH
+                                          MCP73831T-4ADI/MC               AAJ
+                                          MCP73831T-5ACI/MC            AAK
+                                            Note: Applies to 8-Lead DFN
+
+
+                 5-Lead SOT-23                                                        Example:
+
+
+                                                    Device                Code
+                                            MCP73831T-2ACI/OT             KDNN
+                     XXNN                                                                 KD25
+                                            MCP73831T-2ATI/OT             KENN
+                                            MCP73831T-2DCI/OT             KFNN
+                                            MCP73831T-3ACI/OT             KGNN
+                                            MCP73831T-4ADI/OT             KHNN
+                                            MCP73831T-5ACI/OT             KJNN
+                                             Note: Applies to 5-Lead SOT-23
+
+
+
+
+                Legend: XX...X      Customer-specific information
+                        Y           Year code (last digit of calendar year)
+                        YY          Year code (last 2 digits of calendar year)
+                        WW          Week code (week of January 1 is week ‘01’)
+                        NNN         Alphanumeric traceability code
+                            e3      Pb-free JEDEC designator for Matte Tin (Sn)
+                           *        This package is Pb-free. The Pb-free JEDEC designator ( e3 )
+                                    can be found on the outer packaging for this package.
+
+                Note:    In the event the full Microchip part number cannot be marked on one line, it will
+                         be carried over to the next line, thus limiting the number of available
+                         characters for customer-specific information.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                       DS21984A-page 15
+MCP73831
+8-Lead Plastic Dual-Flat, No-Lead Package (MC) 2x3x0.9 mm Body (DFN) – Saw Singulated
+
+
+                                       D                                                           b             p
+                                                                                                                         n
+
+                                                                                                                                     L
+
+
+
+                                                                                         K
+
+
+                                                         E                                                                     E2
+
+
+
+
+                                                                               EXPOSED
+                                                                                  METAL
+                                                                                    PAD
+                                                                                (NOTE 2)
+                                                                                                             2       1
+                       PIN 1                                            DETAIL                         D2
+                   ID INDEX                                          ALTERNATE
+                       AREA
+                   (NOTE 1)                                           CONTACT
+                               TOP VIEW                            CONFIGURATION               BOTTOM VIEW
+
+
+
+
+                                                                    A                 EXPOSED
+                                                              A1                        TIE BAR
+                     A3                                                                (NOTE 3)
+
+
+
+
+                                              Units                        INCHES                                MILLIMETERS*
+                               Dimension Limits              MIN            NOM              MAX       MIN               NOM             MAX
+        Number of Pins                            n                                  8                                           8
+        Pitch                                     e                      .020 BSC                                    0.50 BSC
+        Overall Height                            A            .031            .035           .039       0.80                0.90         1.00
+        Standoff                                  A1           .000             .001          .002       0.00                0.02         0.05
+        Contact Thickness                         A3                     .008 REF.                                   0.20 REF.
+        Overall Length                            D                      .079 BSC                                    2.00 BSC
+        Overall Width                             E                      .118 BSC                                    3.00 BSC
+        Exposed Pad Length                        D2           .051                  –        .069     1.30**                    –        1.75
+        Exposed Pad Width                         E2           .059                  –        .075     1.50**                    –        1.90
+        Contact Length §                          L            .012            .016           .020       0.30                0.40         0.50
+        Contact-to-Exposed Pad         §          K            .008                  –             –     0.20                    –             –
+        Contact Width                             b            .008            .010           .012       0.20                0.25         0.30
+       * Controlling Parameter
+       ** Not within JEDEC parameters
+       § Significant Characteristic
+       Notes:
+       1. Pin 1 visual index feature may vary, but must be located within the hatched area.
+       2. Exposed pad may vary according to die attach paddle size.
+       3. Package may have one or more exposed tie bars at ends.
+       BSC: Basic Dimension. Theoretically exact value shown without tolerances.
+             See ASME Y14.5M
+       REF: Reference Dimension, usually without tolerance, for information purposes only.
+             See ASME Y14.5M
+                                                                                                                      Revised 09-12-05
+       JEDEC Equivalent MO-229 VCED-2
+       DWG No. C04-123
+
+
+
+
+DS21984A-page 16                                                                                                 © 2005 Microchip Technology Inc.
+                                                                                                                        MCP73831
+5-Lead Plastic Small Outline Transistor (OT) (SOT-23)
+
+
+
+
+                                     E
+
+                                     E1
+
+
+
+
+                                                              p
+               B
+                                                                         p1      D
+
+
+
+
+                   n                                      1
+
+
+
+                                                                                                                                              α
+
+
+
+
+           c
+
+                                                                                        A                                                A2
+
+
+
+
+                                                              φ
+                                                              L                        A1
+                   β
+
+                                                 Units                        INCHES*                               MILLIMETERS
+                              Dimension Limits            MIN                   NOM             MAX        MIN          NOM             MAX
+       Number of Pins                              n                                        5                                    5
+       Pitch                                       p                                 .038                                 0.95
+       Outside lead pitch (basic)                 p1                                 .075                                 1.90
+       Overall Height                              A              .035               .046        .057        0.90         1.18            1.45
+       Molded Package Thickness                   A2              .035               .043         .051       0.90         1.10            1.30
+       Standoff                                    A1             .000               .003        .006        0.00         0.08            0.15
+       Overall Width                               E              .102               .110        .118        2.60         2.80            3.00
+       Molded Package Width                       E1              .059               .064        .069        1.50         1.63            1.75
+       Overall Length                              D              .110               .116        .122        2.80         2.95            3.10
+       Foot Length                                 L          .014                   .018        .022        0.35         0.45            0.55
+       Foot Angle                                  f                 0                      5         10            0            5            10
+       Lead Thickness                              c          .004                   .006        .008        0.09         0.15            0.20
+       Lead Width                                  B          .014                   .017        .020        0.35         0.43            0.50
+       Mold Draft Angle Top                        a                 0                      5         10            0            5            10
+       Mold Draft Angle Bottom                     b                 0                      5         10            0            5            10
+       * Controlling Parameter
+       Notes:
+       Dimensions D and E1 do not include mold flash or protrusions. Mold flash or protrusions shall not exceed .005" (0.127mm) per side.
+       EIAJ Equivalent: SC-74A
+       Drawing No. C04-091                                                                                      Revised 09-12-05
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                                     DS21984A-page 17
+MCP73831
+NOTES:
+
+
+
+
+DS21984A-page 18   © 2005 Microchip Technology Inc.
+                                          MCP73831
+APPENDIX A:            REVISION HISTORY
+
+Revision A (November 2005)
+• Original Release of this Document.
+
+
+
+
+© 2005 Microchip Technology Inc.            DS21984A-page 19
+MCP73831
+NOTES:
+
+
+
+
+DS21984A-page 20   © 2005 Microchip Technology Inc.
+                                                                                                                 MCP73831
+PRODUCT IDENTIFICATION SYSTEM
+To order or obtain information, e.g., on pricing or delivery, refer to the factory or the listed sales office.
+
+ PART NO.        – X               XX                 X              /XX                 Examples: *
+                                                                                        a)   MCP73831T-2ACI/OT: Tape and Reel,
+                                                                                             4.20V VREG, Options AC, 5LD SOT23 Pkg
+   Device          VREG          Options Temperature Package                            b)   MCP73831T-2ACI/OT: Tape and Reel,
+                                           Range                                             4.20V VREG, Options AC, 5LD SOT23 Pkg
+                                                                                        c)   MCP73831T-2ACI/MC: Tape and Reel,
+                                                                                             4.20V VREG, Options AC, 8LD DFN Package
+  Device:               MCP73831T:         Single-Cell Charge Controller
+                                                                                        d)   MCP73831T-2ACI/MC: Tape and Reel,
+                                           (Tape and Reel)
+                                                                                             4.20V VREG, Options AC, 8LD DFN Package
+
+                                                                                        a)   MCP73831T-2ATI/OT: Tape and Reel,
+  Regulation            Code       VREG                                                      4.20V VREG, Options AT, 5LD SOT23 Pkg
+  Voltage:
+                                                                                        b)   MCP73831T-2ATI/OT: Tape and Reel,
+                        2    =     4.20V                                                     4.20V VREG, Options AT, 5LD SOT23 Pkg
+                        3    =     4.35V                                                c)   MCP73831T-2ATI/MC: Tape and Reel,
+                        4    =     4.40V                                                     4.20V VREG, Options AT, 8LD DFN Package
+                        5    =     4.50V                                                d)   MCP73831T-2ATI/MC: Tape and Reel,
+                                                                                             4.20V VREG, Options AT, 8LD DFN Package
+
+  Options: *            Code       IPREG/IREG     VPTH/VREG    ITERM/IREG   VRTH/VREG   a)   MCP73831T-2DCI/OT: Tape and Reel,
+                            AC         10            66.5          7.5        96.5           4.20V VREG, Options DC, 5LD SOT23 Pkg
+                            AD         10            66.5          7.5         94       b)   MCP73831T-2DCI/OT: Tape and Reel,
+                            AT         10            71.5          20          94            4.20V VREG, Options DC, 5LD SOT23 Pkg
+                            DC         100            x            7.5        96.5      c)   MCP73831T-2DCI/MC: Tape and Reel,
+                                                                                             4.20V VREG, Options DC, 8LD DFN Package
+                        * Consult Factory for Alternative Device Options
+                                                                                        d)   MCP73831T-2DCI/MC: Tape and Reel,
+                                                                                             4.20V VREG, Options DC, 8LD DFN Package
+  Temperature           I        = -40°C to +85°C (Industrial)
+  Range:                                                                                a)   MCP73831T-3ACI/OT: Tape and Reel,
+                                                                                             4.35V VREG, Options AC, 5LD SOT23 Pkg
+                                                                                        b)   MCP73831T-3ACI/OT: Tape and Reel,
+  Package:              MC       = Dual-Flat, No-Lead (2x3 mm body), 8-Lead                  4.35V VREG, Options AC, 5LD SOT23 Pkg
+                        OT       = Small Outline Transistor (SOT23), 5-Lead             c)   MCP73831T-3ACI/MC: Tape and Reel,
+                                                                                             4.35V VREG, Options AC, 8LD DFN Package
+                                                                                        d)   MCP73831T-3ACI/MC: Tape and Reel,
+                                                                                             4.35V VREG, Options AC, 8LD DFN Package
+
+                                                                                        a)   MCP73831T-4ADI/OT: Tape and Reel,
+                                                                                             4.40V VREG, Options AD, 5LD SOT23 Pkg
+                                                                                        b)   MCP73831T-4ADI/OT: Tape and Reel,
+                                                                                             4.40V VREG, Options AD, 5LD SOT23 Pkg
+                                                                                        c)   MCP73831T-4ADI/MC: Tape and Reel,
+                                                                                             4.40V VREG, Options AD, 8LD DFN Package
+                                                                                        d)   MCP73831T-4ADI/MC: Tape and Reel,
+                                                                                             4.40V VREG, Options AD, 8LD DFN Package
+
+                                                                                        a)   MCP73831T-5ACI/OT: Tape and Reel,
+                                                                                             4.50V VREG, Options AC, 5LD SOT23 Pkg
+                                                                                        b)   MCP73831T-5ACI/OT: Tape and Reel,
+                                                                                             4.50V VREG, Options AC, 5LD SOT23 Pkg
+                                                                                        c)   MCP73831T-5ACI/MC: Tape and Reel,
+                                                                                             4.50V VREG, Options AC, 8LD DFN Package
+                                                                                        d)   MCP73831T-5ACI/MC: Tape and Reel,
+                                                                                             4.50V VREG, Options AC, 8LD DFN Package
+
+                                                                                        * Consult Factory for Alternate Device Options
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                           DS21984A-page 21
+MCP73831
+NOTES:
+
+
+
+
+DS21984A-page 22   © 2005 Microchip Technology Inc.
+Note the following details of the code protection feature on Microchip devices:
+•    Microchip products meet the specification contained in their particular Microchip Data Sheet.
+
+•    Microchip believes that its family of products is one of the most secure families of its kind on the market today, when used in the
+     intended manner and under normal conditions.
+
+•    There are dishonest and possibly illegal methods used to breach the code protection feature. All of these methods, to our
+     knowledge, require using the Microchip products in a manner outside the operating specifications contained in Microchip’s Data
+     Sheets. Most likely, the person doing so is engaged in theft of intellectual property.
+
+•    Microchip is willing to work with the customer who is concerned about the integrity of their code.
+
+•    Neither Microchip nor any other semiconductor manufacturer can guarantee the security of their code. Code protection does not
+     mean that we are guaranteeing the product as “unbreakable.”
+
+Code protection is constantly evolving. We at Microchip are committed to continuously improving the code protection features of our
+products. Attempts to break Microchip’s code protection feature may be a violation of the Digital Millennium Copyright Act. If such acts
+allow unauthorized access to your software or other copyrighted work, you may have a right to sue for relief under that Act.
+
+
+
+
+Information contained in this publication regarding device               Trademarks
+applications and the like is provided only for your convenience
+                                                                         The Microchip name and logo, the Microchip logo, Accuron,
+and may be superseded by updates. It is your responsibility to
+                                                                         dsPIC, KEELOQ, microID, MPLAB, PIC, PICmicro,
+ensure that your application meets with your specifications.
+                                                                         PICSTART, PRO MATE, PowerSmart, rfPIC, and
+MICROCHIP MAKES NO REPRESENTATIONS OR WAR-
+                                                                         SmartShunt are registered trademarks of Microchip
+RANTIES OF ANY KIND WHETHER EXPRESS OR IMPLIED,
+                                                                         Technology Incorporated in the U.S.A. and other countries.
+WRITTEN OR ORAL, STATUTORY OR OTHERWISE,
+RELATED TO THE INFORMATION, INCLUDING BUT NOT                            AmpLab, FilterLab, Migratable Memory, MXDEV, MXLAB,
+LIMITED TO ITS CONDITION, QUALITY, PERFORMANCE,                          PICMASTER, SEEVAL, SmartSensor and The Embedded
+MERCHANTABILITY OR FITNESS FOR PURPOSE.                                  Control Solutions Company are registered trademarks of
+Microchip disclaims all liability arising from this information and      Microchip Technology Incorporated in the U.S.A.
+its use. Use of Microchip’s products as critical components in           Analog-for-the-Digital Age, Application Maestro, dsPICDEM,
+life support systems is not authorized except with express               dsPICDEM.net, dsPICworks, ECAN, ECONOMONITOR,
+written approval by Microchip. No licenses are conveyed,                 FanSense, FlexROM, fuzzyLAB, In-Circuit Serial
+implicitly or otherwise, under any Microchip intellectual property       Programming, ICSP, ICEPIC, Linear Active Thermistor,
+rights.                                                                  MPASM, MPLIB, MPLINK, MPSIM, PICkit, PICDEM,
+                                                                         PICDEM.net, PICLAB, PICtail, PowerCal, PowerInfo,
+                                                                         PowerMate, PowerTool, rfLAB, rfPICDEM, Select Mode,
+                                                                         Smart Serial, SmartTel, Total Endurance and WiperLock are
+                                                                         trademarks of Microchip Technology Incorporated in the
+                                                                         U.S.A. and other countries.
+                                                                         SQTP is a service mark of Microchip Technology Incorporated
+                                                                         in the U.S.A.
+                                                                         All other trademarks mentioned herein are property of their
+                                                                         respective companies.
+                                                                         © 2005, Microchip Technology Incorporated, Printed in the
+                                                                         U.S.A., All Rights Reserved.
+                                                                              Printed on recycled paper.
+
+
+
+
+                                                                         Microchip received ISO/TS-16949:2002 quality system certification for
+                                                                         its worldwide headquarters, design and wafer fabrication facilities in
+                                                                         Chandler and Tempe, Arizona and Mountain View, California in
+                                                                         October 2003. The Company’s quality system processes and
+                                                                         procedures are for its PICmicro® 8-bit MCUs, KEELOQ® code hopping
+                                                                         devices, Serial EEPROMs, microperipherals, nonvolatile memory and
+                                                                         analog products. In addition, Microchip’s quality system for the design
+                                                                         and manufacture of development systems is ISO 9001:2000 certified.
+
+
+
+
+© 2005 Microchip Technology Inc.                                                                                         DS21984A-page 23
+                               WORLDWIDE SALES AND SERVICE
+AMERICAS                        ASIA/PACIFIC            ASIA/PACIFIC                EUROPE
+Corporate Office                Australia - Sydney      India - Bangalore           Austria - Wels
+2355 West Chandler Blvd.        Tel: 61-2-9868-6733     Tel: 91-80-2229-0061        Tel: 43-7242-2244-399
+Chandler, AZ 85224-6199         Fax: 61-2-9868-6755     Fax: 91-80-2229-0062        Fax: 43-7242-2244-393
+Tel: 480-792-7200               China - Beijing                                     Denmark - Copenhagen
+                                                        India - New Delhi
+Fax: 480-792-7277               Tel: 86-10-8528-2100                                Tel: 45-4450-2828
+                                                        Tel: 91-11-5160-8631
+Technical Support:              Fax: 86-10-8528-2104                                Fax: 45-4485-2829
+                                                        Fax: 91-11-5160-8632
+http://support.microchip.com
+                                China - Chengdu         India - Pune                France - Paris
+Web Address:
+                                Tel: 86-28-8676-6200    Tel: 91-20-2566-1512        Tel: 33-1-69-53-63-20
+www.microchip.com
+                                Fax: 86-28-8676-6599    Fax: 91-20-2566-1513        Fax: 33-1-69-30-90-79
+Atlanta
+                                China - Fuzhou          Japan - Yokohama            Germany - Munich
+Alpharetta, GA
+                                Tel: 86-591-8750-3506                               Tel: 49-89-627-144-0
+Tel: 770-640-0034                                       Tel: 81-45-471- 6166
+                                Fax: 86-591-8750-3521                               Fax: 49-89-627-144-44
+Fax: 770-640-0307                                       Fax: 81-45-471-6122
+                                China - Hong Kong SAR                               Italy - Milan
+Boston                                                  Korea - Gumi
+                                Tel: 852-2401-1200                                  Tel: 39-0331-742611
+Westborough, MA                                         Tel: 82-54-473-4301
+                                Fax: 852-2401-3431                                  Fax: 39-0331-466781
+Tel: 774-760-0087                                       Fax: 82-54-473-4302
+Fax: 774-760-0088               China - Qingdao                                     Netherlands - Drunen
+                                                        Korea - Seoul
+                                Tel: 86-532-8502-7355   Tel: 82-2-554-7200          Tel: 31-416-690399
+Chicago
+                                Fax: 86-532-8502-7205   Fax: 82-2-558-5932 or       Fax: 31-416-690340
+Itasca, IL
+Tel: 630-285-0071               China - Shanghai        82-2-558-5934               Spain - Madrid
+Fax: 630-285-0075               Tel: 86-21-5407-5533                                Tel: 34-91-708-08-90
+                                                        Malaysia - Penang
+                                Fax: 86-21-5407-5066    Tel: 60-4-646-8870          Fax: 34-91-708-08-91
+Dallas
+Addison, TX                     China - Shenyang        Fax: 60-4-646-5086          UK - Wokingham
+Tel: 972-818-7423               Tel: 86-24-2334-2829                                Tel: 44-118-921-5869
+                                                        Philippines - Manila
+Fax: 972-818-2924               Fax: 86-24-2334-2393                                Fax: 44-118-921-5820
+                                                        Tel: 63-2-634-9065
+Detroit                         China - Shenzhen        Fax: 63-2-634-9069
+Farmington Hills, MI            Tel: 86-755-8203-2660   Singapore
+Tel: 248-538-2250               Fax: 86-755-8203-1760   Tel: 65-6334-8870
+Fax: 248-538-2260                                       Fax: 65-6334-8850
+                                China - Shunde
+Kokomo                          Tel: 86-757-2839-5507   Taiwan - Hsin Chu
+Kokomo, IN                      Fax: 86-757-2839-5571   Tel: 886-3-572-9526
+Tel: 765-864-8360                                       Fax: 886-3-572-6459
+                                China - Wuhan
+Fax: 765-864-8387
+                                Tel: 86-27-5980-5300    Taiwan - Kaohsiung
+Los Angeles                     Fax: 86-27-5980-5118    Tel: 886-7-536-4818
+Mission Viejo, CA                                       Fax: 886-7-536-4803
+                                China - Xian
+Tel: 949-462-9523
+                                Tel: 86-29-8833-7250    Taiwan - Taipei
+Fax: 949-462-9608
+                                Fax: 86-29-8833-7256    Tel: 886-2-2500-6610
+San Jose                                                Fax: 886-2-2508-0102
+Mountain View, CA
+                                                        Thailand - Bangkok
+Tel: 650-215-1444
+                                                        Tel: 66-2-694-1351
+Fax: 650-961-0286
+                                                        Fax: 66-2-694-1350
+Toronto
+Mississauga, Ontario,
+Canada
+Tel: 905-673-0699
+Fax: 905-673-6509
+
+
+
+
+                                                                                                     10/31/05
+
+
+
+
+DS21984A-page 24                                                                © 2005 Microchip Technology Inc.
+

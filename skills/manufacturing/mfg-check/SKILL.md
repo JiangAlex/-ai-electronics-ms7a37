@@ -15,7 +15,7 @@ metadata:
 ## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
 
 ```
-/home/alex_chiang/ai-electronics/tools/scripts/mfg_check.py <製造包資料夾或 .zip 的絕對路徑>
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/mfg_check.py <製造包資料夾或 .zip 的絕對路徑>
 ```
 
 - 製造包必須直接放在 `projects/<專案>/07_manufacturing/drafts/` 或 `03_pcb/drafts/` 底下。

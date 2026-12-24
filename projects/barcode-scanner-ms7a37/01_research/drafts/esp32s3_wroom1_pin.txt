@@ -1,0 +1,459 @@
+3 Pin Definitions
+
+Table 3-1 – cont’d from previous page
+Name
+
+No.
+
+Type a
+
+IO39
+
+32
+
+I/O/T
+
+MTCK, GPIO39, CLK_OUT3, SUBSPICS1
+
+IO40
+
+33
+
+I/O/T
+
+MTDO, GPIO40, CLK_OUT2
+
+IO41
+
+34
+
+I/O/T
+
+MTDI, GPIO41, CLK_OUT1
+
+IO42
+
+35
+
+I/O/T
+
+MTMS, GPIO42
+
+RXD0
+
+36
+
+I/O/T
+
+U0RXD, GPIO44, CLK_OUT2
+
+TXD0
+
+37
+
+I/O/T
+
+U0TXD, GPIO43, CLK_OUT1
+
+IO2
+
+38
+
+I/O/T
+
+RTC_GPIO2, GPIO2, TOUCH2, ADC1_CH1
+
+IO1
+
+39
+
+I/O/T
+
+RTC_GPIO1, GPIO1, TOUCH1, ADC1_CH0
+
+GND
+
+40
+
+P
+
+GND
+
+EPAD
+
+41
+
+P
+
+GND
+
+Function
+
+a P: power supply; I: input; O: output; T: high impedance. Pin functions in bold font are the default
+pin functions. For pin 28 ∼ 30, the default function is decided by eFuse bit.
+b For modules with Octal SPI PSRAM, i.e., modules embedded with ESP32-S3R8 or ESP32-S3R16V,
+pins IO35, IO36, and IO37 are connected to the Octal SPI PSRAM and are not available for other
+uses.
+c For modules embedded with ESP32-S3R16V, as the VDD_SPI voltage of the ESP32-S3R16V chip
+is set to 1.8 V, the working voltage for GPIO47 and GPIO48 is also 1.8 V, which is different from
+other GPIOs.
+
+Espressif Systems
+
+12
+
+ESP32-S3-WROOM-1 & WROOM-1U Datasheet v1.8
+
+Submit Documentation Feedback
+
+4 Boot Configurations
+
+4 Boot Configurations
+Note:
+The content below is excerpted from ESP32-S3 Series Datasheet > Section Boot Configurations. For the strapping
+pin mapping between the chip and modules, please refer to Chapter 8 Module Schematics.
+
+The chip allows for configuring the following boot parameters through strapping pins and eFuse bits at
+power-up or a hardware reset, without microcontroller interaction.
+• Chip boot mode
+– Strapping pin: GPIO0 and GPIO46
+• VDD_SPI voltage
+– Strapping pin: GPIO45
+– eFuse parameter: EFUSE_VDD_SPI_FORCE and EFUSE_VDD_SPI_TIEH
+• ROM message printing
+– Strapping pin: GPIO46
+– eFuse parameter: EFUSE_UART_PRINT_CONTROL and
+EFUSE_DIS_USB_SERIAL_JTAG_ROM_PRINT
+• JTAG signal source
+– Strapping pin: GPIO3
+– eFuse parameter: EFUSE_DIS_PAD_JTAG, EFUSE_DIS_USB_JTAG, and EFUSE_STRAP_JTAG_SEL
+The default values of all the above eFuse parameters are 0, which means that they are not burnt. Given that
+eFuse is one-time programmable, once programmed to 1, it can never be reverted to 0. For how to program
+eFuse parameters, please refer to ESP32-S3 Technical Reference Manual > Chapter eFuse Controller.
+The default values of the strapping pins, namely the logic levels, are determined by pins’ internal weak
+pull-up/pull-down resistors at reset if the pins are not connected to any circuit, or connected to an external
+high-impedance circuit.
+Table 4-1. Default Configuration of Strapping Pins
+Strapping Pin
+
+Default Configuration
+
+Bit Value
+
+GPIO0
+
+Weak pull-up
+
+1
+
+GPIO3
+
+Floating
+
+–
+
+GPIO45
+
+Weak pull-down
+
+0
+
+GPIO46
+
+Weak pull-down
+
+0
+
+To change the bit values, the strapping pins should be connected to external pull-down/pull-up resistances. If
+the ESP32-S3 is used as a device by a host MCU, the strapping pin voltage levels can also be controlled by
+the host MCU.
+All strapping pins have latches. At system reset, the latches sample the bit values of their respective strapping
+pins and store them until the chip is powered down or shut down. The states of latches cannot be changed in
+
+Espressif Systems
+
+13
+
+ESP32-S3-WROOM-1 & WROOM-1U Datasheet v1.8
+
+Submit Documentation Feedback
+
+4 Boot Configurations
+
+any other way. It makes the strapping pin values available during the entire chip operation, and the pins are
+freed up to be used as regular IO pins after reset.
+The timing of signals connected to the strapping pins should adhere to the setup time and hold time
+specifications in Table 4-2 and Figure 4-1.
+Table 4-2. Description of Timing Parameters for the Strapping Pins
+Parameter
+tSU
+
+Description
+
+Min (ms)
+
+Setup time is the time reserved for the power rails to stabilize before the EN pin is pulled high to activate the chip.
+
+0
+
+Hold time is the time reserved for the chip to read the strapping
+tH
+
+pin values after EN is already high and before these pins start op-
+
+3
+
+erating as regular IO pins.
+
+tSU
+
+tH
+
+VIL_nRST
+
+EN
+
+VIH
+
+Strapping pin
+
+Figure 4-1. Visualization of Timing Parameters for the Strapping Pins
+
+4.1
+
+Chip Boot Mode Control
+
+GPIO0 and GPIO46 control the boot mode after the reset is released. See Table 4-3 Chip Boot Mode
+Control.
+Table 4-3. Chip Boot Mode Control
+Boot Mode
+
+GPIO0
+
+GPIO46
+
+SPI Boot
+
+1
+
+Any value
+
+Joint Download Boot 2
+
+0
+
+0
+
+1 Bold marks the default value and configuration.
+2 Joint Download Boot mode supports the following download methods:
+• USB Download Boot:
+– USB-Serial-JTAG Download Boot
+– USB-OTG Download Boot
+• UART Download Boot
+Espressif Systems
+
+14
+
+ESP32-S3-WROOM-1 & WROOM-1U Datasheet v1.8
+
+Submit Documentation Feedback
+
+4 Boot Configurations
+
+In SPI Boot mode, the ROM bootloader loads and executes the program from SPI flash to boot the
+system.
+In Joint Download Boot mode, users can download binary files into flash using UART0 or USB interface. It is
+also possible to download binary files into SRAM and execute it from SRAM.
+In addition to SPI Boot and Joint Download Boot modes, ESP32-S3 also supports SPI Download Boot mode.
+For details, please see ESP32-S3 Technical Reference Manual > Chapter Chip Boot Control.
+
+4.2
+
+VDD_SPI Voltage Control
+
+Depending on the value of EFUSE_VDD_SPI_FORCE, the voltage can be controlled in two ways.
+Table 4-4. VDD_SPI Voltage Control
+VDD_SPI power source 2
+
+Voltage
+
+VDD3P3_RTC via RSP I
+
+3.3 V
+
+Flash Voltage Regulator
+
+1.8 V
+
+Flash Voltage Regulator
+
+1.8 V
+
+VDD3P3_RTC via RSP I
+
+3.3 V
+
+EFUSE_VDD_SPI_FORCE
+
+GPIO45
+0
+
+0
+
+1
+
+1
+
+Ignored
+
+EFUSE_VDD_SPI_TIEH
+Ignored
+0
+1
+
+1 Bold marks the default value and configuration.
+2 See ESP32-S3 Series Datasheet > Section Power Scheme.
+
+4.3
+
+ROM Messages Printing Control
+
+During boot process the messages by the ROM code can be printed to:
+• (Default) UART0 and USB Serial/JTAG controller
+• USB Serial/JTAG controller
+• UART0
+The ROM messages printing to UART or USB Serial/JTAG controller can be respectively disabled by configuring
+registers and eFuse. For detailed information, please refer to ESP32-S3 Technical Reference Manual >
+Chapter Chip Boot Control.
+
+4.4
+
+JTAG Signal Source Control
+
+The strapping pin GPIO3 can be used to control the source of JTAG signals during the early boot process. This
+pin does not have any internal pull resistors and the strapping value must be controlled by the external circuit
+that cannot be in a high impedance state.
+As Table 4-5 shows, GPIO3 is used in combination with EFUSE_DIS_PAD_JTAG, EFUSE_DIS_USB_JTAG, and
+EFUSE_STRAP_JTAG_SEL.
+
+Espressif Systems
+
+15
+
+ESP32-S3-WROOM-1 & WROOM-1U Datasheet v1.8
+
+Submit Documentation Feedback
+
+4 Boot Configurations
+
+Table 4-5. JTAG Signal Source Control
+JTAG Signal Source
+
+EFUSE_DIS_PAD_JTAG EFUSE_DIS_USB_JTAG EFUSE_STRAP_JTAG_SEL GPIO3
+0
+
+0
+
+0
+
+Ignored
+
+0
+
+0
+
+1
+
+1
+
+1
+
+0
+
+Ignored
+
+Ignored
+
+JTAG pins 2
+
+0
+
+0
+
+1
+
+0
+
+0
+
+1
+
+Ignored
+
+Ignored
+
+JTAG is disabled
+
+1
+
+1
+
+Ignored
+
+Ignored
+
+USB Serial/JTAG Controller
+
+1 Bold marks the default value and configuration.
+2 JTAG pins refer to MTDI, MTCK, MTMS, and MTDO.
+
+4.5 Chip Power-up and Reset
+Once the power is supplied to the chip, its power rails need a short time to stabilize. After that, EN – the pin
+used for power-up and reset – is pulled high to activate the chip. For information on EN as well as power-up
+and reset timing, see Figure 4-2 and Table 4-6.
+tST BL
+
+tRST
+
+2.8 V
+VDDA,
+VDD3P3,
+VDD3P3_RTC,
+VDD3P3_CPU
+VIL_nRST
+
+EN
+
+Figure 4-2. Visualization of Timing Parameters for Power-up and Reset
+
+Table 4-6. Description of Timing Parameters for Power-up and Reset
+Parameter
+
+Description
+
+Min (µs)
+
+Time reserved for the power rails of VDDA, VDD3P3,
+tST BL
+
+VDD3P3_RTC, and VDD3P3_CPU to stabilize before the EN
+
+50
+
+pin is pulled high to activate the chip
+tRST
+
+Espressif Systems
+
+Time reserved for EN to stay below VIL_nRST to reset the chip
+(see Table 6-3)
+
+16
+
+50
+
+ESP32-S3-WROOM-1 & WROOM-1U Datasheet v1.8
+
+Submit Documentation Feedback
+
+

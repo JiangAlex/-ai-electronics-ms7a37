@@ -11,6 +11,7 @@ Usage: python3 prepare_push.py [--dry-run]
 """
 from __future__ import annotations
 
+import fnmatch
 import subprocess
 import sys
 from pathlib import Path
@@ -34,14 +35,37 @@ KEEP_IN_LOGS = {
     "parts_verify_20261220_queue_ms7a37-parts-verify-1.md",
 }
 
-# Directories that are never pushed at all.
+# The G0-G2 gate queue (2026-12-24) writes a per-gate evidence trail
+# under logs/: the dispatch plan of the gate, the QA reports, the PM
+# review verdicts and the approval audit trail. These are the readable
+# reports a reviewer needs and GATES.md cites them, so they stay.
+#
+# The rule is: under logs/ keep the skeleton and the reports, drop the
+# machine artefacts (raw dumps, archives, one-off probes). The whitelist
+# used to be a hand-written list of file names; it cannot enumerate a
+# per-gate trail that grows with every gate, so it is expressed as a
+# pattern over the path instead.
+LOG_KEEP_PATTERNS = (
+    "dispatch/*.md",
+    "verify/qa/queue_*_qa*.json",
+    "verify/queue_*_review_*.json",
+    "verify/*.md",
+    "verify/*.json",
+    "verify/cst328_addr_proof/*",
+    "gate_approvals.jsonl",
+)
+
+# Directories that are never pushed at all. The paths are relative to
+# the logs/ directory, i.e. they are matched against the tail of the
+# path below logs/ - not against the full path. (They used to carry a
+# "/logs/" prefix and therefore never matched anything.)
 DROP_DIRS = (
-    "/logs/verify/qa/raw",
-    "/logs/verify/qa/raw_rd",
-    "/logs/verify/qa/_archive",
-    "/logs/verify/guardtest",
-    "/logs/verify/pm_probe",
-    "/logs/queue_smoke",
+    "verify/qa/raw",
+    "verify/qa/raw_rd",
+    "verify/qa/_archive",
+    "verify/guardtest",
+    "verify/pm_probe",
+    "queue_smoke",
 )
 
 # One-off inspection scripts that were left in logs/verify/.
@@ -76,7 +100,20 @@ def keep_log_file(rel: str) -> bool:
     name = parts[-1]
     if name in SCRATCH:
         return False
-    return name in KEEP_IN_LOGS
+    if name in KEEP_IN_LOGS:
+        return True
+    # fnmatch's "*" crosses a "/", so "verify/*.json" would also match
+    # "verify/qa/raw/x.json" and let a dropped directory back in. The
+    # pattern is therefore matched against each path segment on its
+    # own: a "*" never reaches into a subdirectory.
+    segs = tail.split("/")
+    for pat in LOG_KEEP_PATTERNS:
+        pat_segs = pat.split("/")
+        if len(pat_segs) != len(segs):
+            continue
+        if all(fnmatch.fnmatch(s, p) for s, p in zip(segs, pat_segs)):
+            return True
+    return False
 
 
 def main() -> int:

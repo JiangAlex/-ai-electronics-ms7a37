@@ -45,6 +45,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import hmac
 import json
 import os
 import re
@@ -261,21 +262,36 @@ def git_commit(paths: list[Path], message: str, as_bot: bool = False) -> str:
 
 def approve(project: str, gate: str, via: str, evidence: dict | None = None,
             force: bool = False) -> str:
-    """Approve one gate. via = "cli-tty" | "telegram" (owner) | "pm". Returns a human-readable result.
+    """Approve one gate. via = "cli-tty" | "telegram" (owner) | "pm" | "web". Returns a human-readable result.
 
     Refuses while there are blockers (no review package, missing evidence files, open
     items) unless force=True (owner only). The previous gate must always be approved first.
     The PM may approve G0-G5 only, never with force, and gets a report file for the owner.
+
+    "web" is the 8766 web GUI. 2026-12-21 (owner): it exists so that G0-G6 can be
+    done from the web alone. It can only approve G6 - the gate that spends money -
+    and only with a one-time confirmation code the PM handed to the owner. The same
+    blockers apply as for every other channel, and there is no force.
     """
-    if via not in ("cli-tty", "telegram", "pm"):
+    if via not in ("cli-tty", "telegram", "pm", "web"):
         raise GateError(f"未知的批准管道：{via!r}")
     is_pm = via == "pm"
+    if via == "web":
+        # G6 is the owner's money. The web channel never touches G0-G5.
+        if (gate or "").upper() != "G6":
+            raise GateError("網頁只能批准 G6（花錢下單）；G0–G5 走 PM 管道")
+        if force:
+            raise GateError("網頁不能強制批准；有未解決的問題請交給老闆決定")
     if is_pm:
         if (gate or "").upper() not in PM_GATES:
             raise GateError("PM 只能批准 G0–G5；G6（花錢下單）只能由老闆批准")
         if force:
             raise GateError("PM 不能強制批准（--force）；有未解決的問題請交給老闆決定")
     approver = PM_NAME if is_pm else OWNER
+    if via == "web":
+        # The owner pressed the button on the page; GATES.md records that
+        # it came from the web, not from a terminal.
+        approver = f"{OWNER}（經 8766 網頁）"
     info = gate_info(project, gate)
     gate, proj, cells = info["gate"], info["proj"], info["cells"]
     if cells[COL_STATUS] == "已批准":
@@ -307,7 +323,8 @@ def approve(project: str, gate: str, via: str, evidence: dict | None = None,
         "open_items": info["open_items"],
         "gates_sha256_after": sha256(gates_md),
     }
-    entry.update({k: v for k, v in (evidence or {}).items() if k.startswith("telegram_")})
+    entry.update({k: v for k, v in (evidence or {}).items()
+                  if k.startswith("telegram_") or k.startswith("web_")})
     to_commit = [gates_md]
     report = None
     if is_pm:
@@ -324,7 +341,7 @@ def approve(project: str, gate: str, via: str, evidence: dict | None = None,
     who = "PM" if is_pm else "owner"
     commit = git_commit(to_commit, f"{project}: {gate} approved by {who} ({via})", as_bot=is_pm)
     files = "、".join(e["path"] for e in entry["evidence"]) or "（無）"
-    channel = {"cli-tty": "指令列", "telegram": "Telegram", "pm": "PM"}[via]
+    channel = {"cli-tty": "指令列", "telegram": "Telegram", "pm": "PM", "web": "8766 網頁"}[via]
     msg = (f"✅ {project} {gate} 已批准（{approver}，{today}，管道：{channel}）\n"
            f"批准的檔案：{files}\n審核包：{entry['review'] or '（沒有審核包）'}\n"
            + (f"⚠ 強制批准，當時未解決：{'；'.join(info['blockers'])}\n" if entry["forced"] else "")
@@ -363,7 +380,11 @@ def write_pm_report(project: str, proj: Path, gate: str, cells: list[str], entry
 
 def revoke(project: str, gate: str, via: str, evidence: dict | None = None) -> str:
     """Owner only: put <gate> and every later approved gate back to 待批准."""
-    if via not in ("cli-tty", "telegram"):
+    # "web" is the owner's own channel: the 8766 service checks the
+    # shared secret before it gets here, and the page is behind the
+    # owner's own login. Revoking is the owner's action, so the web
+    # channel may do it - the PM may not.
+    if via not in ("cli-tty", "telegram", "web"):
         raise GateError("只有老闆能撤銷批准")
     gate = (gate or "").upper()
     if gate not in GATES:
@@ -386,7 +407,8 @@ def revoke(project: str, gate: str, via: str, evidence: dict | None = None) -> s
     entry = {"time": dt.datetime.now().isoformat(timespec="seconds"), "action": "revoke",
              "project": project, "gate": gate, "gates": [r["gate"] for r in reverted],
              "reverted": reverted, "by": OWNER, "via": via, "gates_sha256_after": sha256(gates_md)}
-    entry.update({k: v for k, v in (evidence or {}).items() if k.startswith("telegram_")})
+    entry.update({k: v for k, v in (evidence or {}).items()
+                  if k.startswith("telegram_") or k.startswith("web_")})
     log = proj / "logs" / "gate_approvals.jsonl"
     log.parent.mkdir(exist_ok=True)
     with log.open("a", encoding="utf-8") as f:
@@ -438,6 +460,65 @@ def require_pm() -> None:
         raise GateError(f"pm-approve 只能由 {PM_NAME} 執行，已拒絕。")
 
 
+# ------------------------------------------------------------------ web channel
+#
+# 2026-12-21 (owner): G0-G6 must be doable from the web GUI alone. G0-G5
+# already are (the queue's own PM baton approves them). G6 is the gate
+# that spends the owner's money, so the owner decided that the web
+# approval of G6 needs a one-time confirmation code the PM hands over.
+#
+# The code lives next to the queue state, stores only its hash, expires
+# after an hour and is burned once it is used.
+#
+# The 8766 service proves it is the caller with a shared secret, so
+# simply finding this script is not enough to approve anything.
+
+WEB_SECRET_ENV = "ORGARCH_WEB_GATE_SECRET"
+WEB_STATE_DIR = ROOT / "logs" / "queue"
+
+
+def _web_secret() -> str:
+    return (os.environ.get(WEB_SECRET_ENV) or "").strip()
+
+
+def web_secret_ok(secret: str) -> bool:
+    want = _web_secret()
+    if not want or not secret:
+        return False
+    return hmac.compare_digest(str(secret).strip(), want)
+
+
+def web_generate_code(project: str, gate: str) -> dict:
+    """PM side: make the one-time code for a G6 web approval."""
+    import gate_web
+    try:
+        return gate_web.generate_code(WEB_STATE_DIR, project, gate)
+    except ValueError as e:
+        raise GateError(str(e))
+
+
+def web_approve(project: str, gate: str, code: str, secret: str) -> str:
+    """8766 side: check the one-time code, then approve G6."""
+    import gate_web
+    # The G6-only rule comes first: a request for G0-G5 must be refused
+    # for the reason that matters, not because a code is missing.
+    if (gate or "").upper() != "G6":
+        raise GateError("網頁只能批准 G6（花錢下單）；G0–G5 走 PM 管道")
+    ok, why = gate_web.check_code(WEB_STATE_DIR, project, gate, code)
+    if not ok:
+        raise GateError(why)
+    try:
+        msg = approve(project, gate, via="web", evidence={
+            "web_channel": "8766", "web_code_used": True,
+            "web_secret_ok": True})
+    except GateError:
+        raise
+    # The code is burned only after the approval actually went through,
+    # so a failed approval can be retried with the same code.
+    gate_web.consume_code(WEB_STATE_DIR, project, gate, "8766 web")
+    return msg
+
+
 def require_tty() -> None:
     try:
         fd = os.open("/dev/tty", os.O_RDWR)
@@ -465,6 +546,18 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("gate")
     s = sub.add_parser("status")
     s.add_argument("project")
+    wc = sub.add_parser("web-code", help="make a one-time confirmation code for a G6 web approval")
+    wc.add_argument("project")
+    wc.add_argument("gate")
+    wa = sub.add_parser("web-approve", help="approve G6 from the 8766 web GUI")
+    wa.add_argument("project")
+    wa.add_argument("gate")
+    wa.add_argument("--code", required=True, help="the one-time confirmation code")
+    wa.add_argument("--secret", required=True, help="shared secret of the 8766 service")
+    wr = sub.add_parser("web-revoke", help="revoke a gate approval from the 8766 web GUI")
+    wr.add_argument("project")
+    wr.add_argument("gate")
+    wr.add_argument("--secret", required=True, help="shared secret of the 8766 service")
     args = ap.parse_args(argv)
     try:
         if args.cmd == "status":
@@ -478,6 +571,30 @@ def main(argv: list[str] | None = None) -> int:
             msg = approve(args.project, args.gate, via="pm")
             print(msg)
             print(notify_group(msg))
+            return 0
+        if args.cmd == "web-code":
+            require_pm()
+            res = web_generate_code(args.project, args.gate)
+            print(res["code"])
+            return 0
+        if args.cmd == "web-approve":
+            # The web channel is not a terminal: the 8766 service calls it.
+            # The shared secret is what proves the caller is that service
+            # and not somebody who found the script.
+            if not web_secret_ok(args.secret):
+                raise GateError("web 通道的共享密鑰不對，這不是 8766 服務發出的請求")
+            res = web_approve(args.project, args.gate, args.code, args.secret)
+            print(res)
+            return 0
+        if args.cmd == "web-revoke":
+            # Revoking is the owner's own action and undoes an approval,
+            # so it needs no confirmation code - but it does need the
+            # 8766 service's secret, the same as the approval does.
+            if not web_secret_ok(args.secret):
+                raise GateError("web 通道的共享密鑰不對，這不是 8766 服務發出的請求")
+            msg = revoke(args.project, args.gate, via="web",
+                         evidence={"web_channel": "8766", "web_secret_ok": True})
+            print(msg)
             return 0
         require_tty()
         if args.cmd == "revoke":

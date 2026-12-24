@@ -1,0 +1,16 @@
+{
+  "module_key": "power.battery_adc_divider",
+  "name": "Battery Voltage Divider (200k/100k)",
+  "category": "power_protection",
+  "description": "Resistive divider from battery positive to ADC sense node, 200k (R5) over 100k (R11), division ratio 3. Source: BOM rows R5/R11 (pg_export/bom_items.psv ids 29,30), role=battery_adc_divider. NOTE: D-013 replaced the D-150 divider+ADC approach with an independent fuel-gauge IC (MAX17048, D-024), so this module may be unused - flagged for PM/owner confirmation.",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "VBAT", "direction": "in", "net_type": "pwr", "description": "Battery positive 3.0-4.2 V"},
+    {"port_name": "ADC_SENSE", "direction": "out", "net_type": "analog", "description": "Divider tap node = VBAT x 100k/(200k+100k) = VBAT/3"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Divider bottom reference"}
+  ],
+  "components": [
+    {"component_key": "YAGEO-RC0603FR-07200KL", "refdes": "R5", "quantity": 1, "role": "divider_top", "value": "200k", "notes": "0603 200k +/-1%, C105574"},
+    {"component_key": "YAGEO-RC0603FR-07100KL", "refdes": "R11", "quantity": 1, "role": "divider_bottom", "value": "100k", "notes": "0603 100k +/-1%, C14675; G1 review note: IO8 legacy divider path released after D-013"}
+  ]
+}

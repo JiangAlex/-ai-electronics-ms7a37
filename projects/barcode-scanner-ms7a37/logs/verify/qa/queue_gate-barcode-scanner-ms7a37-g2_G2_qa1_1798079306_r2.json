@@ -1,0 +1,82 @@
+{
+ "result": "fail",
+ "checks": [
+  {
+   "item": "1a. 任務要求的兩個產出檔都存在且非空",
+   "result": "pass",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md 第 1–56 行（read_file 實讀，共 56 行／1778 bytes；第 1–16 行為抬頭、配套檔案清單與草稿聲明）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 1–92 行（read_file 實讀，共 92 行／5582 bytes；第 34–90 行為各頁讀回網路原文）"
+  },
+  {
+   "item": "1b. 交付物 1（schematic_v0.1_20261223.md）內容符合本關計畫 §3.1 要求：§0～§12 每章節有實質內容（V2）",
+   "result": "fail",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md 第 20、23、26、29、32、35、38、41、44、47、50、53、56 行：§0 文件資訊至 §12 本關不涵蓋內文全部只有「（待填）」三字；對照計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md 第 114–130 行（每節必填欄位表）與第 201 行（V2：§0～§12 每章節存在且有實質內容）"
+  },
+  {
+   "item": "2a. ERC 有實際執行的證據（工具輸出原文收斂進交付物，非口頭宣稱）",
+   "result": "fail",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 8 行宣稱「ERC：sch_Drc.check(false,false,true)（專案級）已實際執行，結果見 §5」、第 22 行稱「144 筆全部是 warn:OBJECTOUTSIDESHEET，分布見 §5」，但該檔全文（read_file 實讀 92 行）只有 §0 與 §1 兩章，無 §5、無任何 ERC 原文；ERC 原文實際分散在 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_p1_power_tree_spec_v0.1_20261223.result.json 第 32–35 行（ercPass true／ercTotal 144／erc_rules 僅 warn:OBJECTOUTSIDESHEET／erc_error_count 0）與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 58–73 行（ercPass true／ercCount 147／shorted 0／OBJECTOUTSIDESHEET ＋ SHOWDANDLING），未收斂進本關任一交付物"
+  },
+  {
+   "item": "2b. sch_draw 畫圖有實際執行的證據（各頁 .result.json）",
+   "result": "pass",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_spec_v0.2_20261223.result.json 第 2 行（ok=true）、第 56–57 行（persist ok／consistent ok）、第 83–84 行（problems 空陣列／pins_not_in_spec 空陣列）；同目錄 g2_z1_power_spec_v0.1／g2_z2_mcu／g2_z3_i2c_gauge／g2_z4_scan／g2_z5_sd／g2_z6_usbc_charge／g2_z7_j1_bridge／g2_p1_power_tree 共 9 個 .result.json 俱在（search_files 列出 9 筆，各檔第 2 行均為 ok=true）"
+  },
+  {
+   "item": "2c. 讀回檔涵蓋全部 8 頁（Z1～Z7、P1）",
+   "result": "fail",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 26 行標題只寫「讀回結果（Z1_Power／Z2_MCU／Z3_I2C_Gauge／Z4_Scan）」，第 92 行寫「（Z5／Z6／Z7／P1 待補，見 §2）」而該檔無 §2；Z5／Z6／Z7／P1 的讀回另存於 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md、g2_readback_all_pins_z6_v0.1_20261223.md、g2_readback_all_pins_z7_v0.1_20261223.md、g2_readback_all_pins_p1_v0.1_20261223.md 四個檔（search_files 列出），未併入本關交付物"
+  },
+  {
+   "item": "3a. 未推翻 DECISIONS.md 老闆確認為已確認之決策（D-028 單電感接法）",
+   "result": "pass",
+   "evidence": "裁示原文 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 34 行（D-028：1.5 µH 電感接在 L1 腳與 L2 腳之間、刪除 L2）；實作 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 50 行（U3-6=$2N50、U3-7=$2N50、U3-8=$2N51、U3-9=$2N51）與第 46 行（L1 1=$2N51、2=$2N50）符合單顆電感跨接 L1(8,9)↔L2(6,7)；另 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_spec_v0.2_20261223.result.json 第 17–28 行同樣只有一顆 L1"
+  },
+  {
+   "item": "3b. 交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+   "result": "fail",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 12–21 行表格之「網路表（Netlist）」「EasyEDA 專案」「BOM 草稿」列目前皆為「（尚未產生）」；但本關兩份被檢驗交付物 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md（全文 56 行）與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md（全文 92 行）search_files 對「INTERFACES」命中 0 筆；同關其他草稿有寫（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_report_v0.2_20261223.md 第 51–53 行）"
+  },
+  {
+   "item": "4a. 抽查 U4（MAX17048）接法與 Datasheet 一致",
+   "result": "pass",
+   "evidence": "讀回 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 77 行（U4 1=GND、2=空、3=VBAT_RAW、4=GND、5=ALRT、6=GND、7=I2C_SCL、8=I2C_SDA、9=GND）對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt 第 417 行（1 CTG: Connect to Ground）、第 419–420 行（2 CELL: MAX17048 Not internally connected）、第 422 行（3 VDD: Voltage sense input, connect to positive battery terminal）、第 424 行（4 GND: Ground）、第 425–427 行（5 ALRT: Open-Drain Active-Low Alert Output）、第 428 行（6 QSTRT: Connect to GND if not used）、第 429 行（7 SCL）、第 430–432 行（8 SDA）、第 433 行（EP: Connect to GND）"
+  },
+  {
+   "item": "4b. 抽查 I²C 上拉組料號與值（2.2 kΩ×2）",
+   "result": "pass",
+   "evidence": "讀回 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 75–76 行（R6［C114662 RC0603FR-072K2L］1=SYS_3V3 2=I2C_SDA；R7 同型 2→I2C_SCL）；料號值對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/part_lookup_lcsc_C2680620_C98220_C14879_C7469031_C114662_20261224_000144.md 第 94–104 行（C114662＝RC0603FR-072K2L／YAGEO／0603／Value 2.2kΩ）；架構對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 第 164 行（上拉 2.2 kΩ×2、0603 ±1 %、置自研板側）"
+  },
+  {
+   "item": "4c. 抽查 ESP32-S3 模組 EN 不懸空（10 kΩ 上拉＋RESET 鍵）",
+   "result": "pass",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 第 61 行（R4［C98220 RC0603FR-0710KL］1=SYS_3V3 2=EN_MCU）、第 63 行（SW3 1=EN_MCU 2=GND）、第 64 行（U1-3=EN_MCU）；料號值對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/part_lookup_lcsc_C2680620_C98220_C14879_C7469031_C114662_20261224_000144.md 第 31–41 行（C98220＝RC0603FR-0710KL／Value 10kΩ／0603）；原廠「EN 不得懸空」對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 第 235 行"
+  },
+  {
+   "item": "5. 產出中標示「未驗證」的項目（列出即可）",
+   "result": "n/a",
+   "evidence": "本次檢驗的兩份交付物 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md 與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md 中 search_files 對「未驗證／待確認」命中 0 筆（前者以「（待填）」代替，見 1b），未驗證清單實際散見同關其他草稿，已逐項列於 unverified 欄"
+  },
+  {
+   "item": "6. GATES.md 狀態／批准人／批准日期未被更動",
+   "result": "pass",
+   "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/GATES.md 第 16 行 G2 列仍為「待批准」且批准人／批准日期／證據／待確認四欄空白；第 14–15 行 G0／G1 維持已批准狀態不變"
+  }
+ ],
+ "reasons": [
+  "交付物 1（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/schematic_v0.1_20261223.md）目前只有骨架：§0～§12 內文全部是「（待填）」（第 20、23、26、29、32、35、38、41、44、47、50、53、56 行），不符合計畫 V2。請逐節填入實質內容，至少補齊：§2 分頁結構（每頁元件／電路塊／該頁 result.json 路徑／該頁 ERC 結果）、§3 逐頁接法、§4 網表統計與「一腳多網路／單點網路／NC∩已接腳」三項自檢（期望 0）、§5 逐腳 datasheet 比對（接法／datasheet 建議／依據檔名＋行號／判定／Tier）、§6 ERC 逐條判讀、§7 電源與接地完整性（含全板 I²C 上拉唯一一組 2.2 kΩ×2 之確認句）、§8 特殊接法、§9 被動元件與 footprint、§10 未驗證清單（G1 §12 之 G2-1～G2-14 逐項處理結果）、§11 與 DECISIONS.md 之一致性、§12 本關不涵蓋。",
+  "交付物 2（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md）第 8 行與第 22 行宣稱 ERC 結果「見 §5」，第 92 行稱「Z5／Z6／Z7／P1 待補，見 §2」，但全文（92 行）只有 §0 與 §1，無 §5、無 §2，屬斷鏈引用。請把 ERC 原文（ercPass／ercTotal／erc_rules／erc_error_count／shorted，並註明是專案級而非頁級）補成實際章節，並把 Z5／Z6／Z7／P1 四頁讀回內容併入本檔（可引用 g2_readback_all_pins_z5／z6／z7／p1 四個既有檔的路徑與行號），或明確改寫第 8、22、92 行的敘述使其與內文一致。",
+  "本關兩份交付物內都沒有「INTERFACES.md 需更新：…」字樣（search_files 對兩檔命中 0 筆），而 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 14–17 行的網路表／EasyEDA 專案／BOM 草稿仍為「（尚未產生）」。請在交付物 1 補一節寫明需更新的列（可沿用 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_report_v0.2_20261223.md 第 51–53 行的格式）。",
+  "OBJECTOUTSIDESHEET warning（144／147 筆，error 0、shorted 0）目前只散見於各頁草稿（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 70–88 行、g2_p1_power_tree_spec_v0.1_20261223.result.json 第 32–38 行），未在交付物 1 §6 做逐條判讀與處理方式（已修正／列為已接受並寫明理由）。請在 §6 收斂判讀。",
+  "權威網表 v0.1 仍含 J3-11～J3-18（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.1_20261223.json 第 66–67 行），EasyEDA 實體元件僅 10 腳（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 100–107 行回報 J3-11／J3-18 為 no-such-pin），修正版 v0.2 僅標示 PROPOSED（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.2_20261223.json 第 8 行）。請在交付物 1 §10 列明此矛盾並標為需 PM／老闆裁示，不要自行改寫權威網表。"
+ ],
+ "unverified": [
+  "J3（microSD 卡座 C2680620／Würth 693071010811）10 腳對應為推定，未取得原廠腳位圖（原廠 datasheet Access Denied）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 112 行",
+  "J3 是否實具卡片偵測腳未確認（替代料 C7498123 庫參數 Additional Card Detection Pins: No 與其符號 SWITCH 腳矛盾）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 113 行",
+  "R11／R12 之 10 kΩ 值為 Tier C 慣例值，無 datasheet 計算依據；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z5_v0.1_20261223.md 第 114 行",
+  "全專案 ERC warning OBJECTOUTSIDESHEET 144／147 筆未消除（版面座標問題，非接線錯誤）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_p1_power_tree_spec_v0.1_20261223.result.json 第 32–38 行",
+  "U3 EN（腳 12）接 VBAT、PS/SYNC（腳 13）接 GND 之極性與條件未對 datasheet 驗證（PM 疑慮，DECISIONS.md D-028）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 34 行",
+  "Waveshare ESP32-S3-Touch-LCD-2.8 整板之對外接腳定義與供電條件未驗證（G1 移交項 G2-4），J1／J6 腳數與訊號方向待確認；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md 第 97 行",
+  "QL3301L 探針三項（TX 閘置電位／3.3 V 下成功率與距離／3.3 V 下掃碼工作電流）待實測探針；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md 第 93 行",
+  "觸控 CST328 之 I²C 位址未驗證（若＝0x6C 須回本專案重裁 D-014）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 第 70 行"
+ ]
+}

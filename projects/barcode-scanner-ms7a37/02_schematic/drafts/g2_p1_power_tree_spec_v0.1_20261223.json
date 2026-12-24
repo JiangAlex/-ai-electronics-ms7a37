@@ -1,0 +1,25 @@
+{
+  "page": "09dcdfe0e697660a",
+  "parts": [],
+  "nets": {},
+  "nc": [],
+  "power": ["USB_VBUS", "VBAT_RAW", "VBAT", "SYS_3V3"],
+  "ground": ["GND"],
+  "external": ["USB_VBUS", "VBAT_RAW", "VBAT", "SYS_3V3", "GND"],
+  "method": "做法二 + 做法四（混合）",
+  "method_reason": "設計網表 design_netlist_g2_v0.1_20261223.json 內 P1 頁沒有任何元件（位號），因此做法一（放假 0 Ω 電阻／測試點）會產生網表外的位號並可能誤入 BOM，違反本棒『不得產生會進 BOM 的元件』的限制。做法三（留白）則無法呈現 G1 §2 的電源樹總覽，對 G2 審查與 G3 佈局沒有幫助。故採做法二（只放 net label 與說明文字）並以做法四（easyeda_pro_call 手動放置）執行：sch_draw.py 的 check_spec() 要求 spec.parts 有 1–60 個元件且 spec.nets 非空，無法用於 0 元件頁，故本頁跳過 sch_draw.py，改以 MCP easyeda_pro_call（path=invoke）放置 net flag、net label 與說明文字。",
+  "bom_effect": "本頁不放任何元件（parts 為空陣列），故不產生任何位號、不進 BOM。",
+  "netlist_effect": "本頁只使用設計網表 v0.1 已存在的 5 個網路名稱：USB_VBUS、VBAT_RAW、VBAT、SYS_3V3、GND。繪製時未新增、未改名、未刪除任何網路，設計網表未被修改。",
+  "content_plan": [
+    "VBAT_RAW 旗標 + 文字：電池 J5（105080 5000 mAh 1S 3.7 V）來源",
+    "SW1 主開關段文字：SW1（C55200589）電池主開關 → VBAT",
+    "VBAT 旗標 + 文字：VBAT 節點（充電 IC U2 之輸出、buck-boost U3 之輸入）",
+    "U3 段文字：TPS63020（C15483 3 A／C544952 2 A）buck-boost，L1 1.5 µH（C316358），FB 分壓 R1 C105578 1 MΩ / R2 C123419 180 kΩ",
+    "SYS_3V3 旗標 + 3 條分支 net label 與文字：U1 主控、J6 Waveshare 整板、J2 掃碼模組 / J3 microSD",
+    "USB_VBUS 旗標 + 文字：USB-C J4（C7469031）5 V → MCP73831 U2（C14879），Rs 2.2 kΩ → 454.5 mA",
+    "GND 地旗標 + 文字：全系統單點共地"
+  ],
+  "notes": "本頁為電源樹『總覽／文件頁』，不是可製造的電路頁。所有元件細節分別畫在 Z1_Power（U3 電源、SW1、R1/R2/L1、去耦電容）、Z6_USBC_Charge（J4 USB-C、U2 充電 IC）與其他頁。元件料號與數值全部引自 G1 選型表 g1_part_selection_v0.1_20261221.md §2／§9.1／§9.2，Tier 標記見該表。本頁文字中出現的料號僅供對照，不重複計入 BOM。",
+  "batch": "g2-z7p1-batch4（重派複核，2026-12-24）",
+  "batch_note": "本棒先比對 spec 與實際頁面（spec.parts 空、nets 空，與設計網表 P1 頁無元件一致；實際頁面亦 0 個實體元件位號），故不重畫，改以獨立 API 讀回與重新匯出 PNG 做驗證。"
+}

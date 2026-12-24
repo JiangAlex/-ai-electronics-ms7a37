@@ -1,0 +1,84 @@
+{
+ "ok": true,
+ "netlist": {
+  "J2-1": "SYS_3V3",
+  "J2-2": "GND",
+  "J2-3": "SCAN_TX",
+  "J2-4": "SCAN_TX_ESP",
+  "J2-5": "SCAN_TRIG",
+  "J2-6": "",
+  "J2-7": "",
+  "J2-8": "",
+  "J2-9": "",
+  "J2-10": "",
+  "J2-11": "",
+  "J2-12": "",
+  "R9-1": "SCAN_TX",
+  "R9-2": "SCAN_TX_DIV",
+  "R10-1": "SCAN_TX_DIV",
+  "R10-2": "GND",
+  "R8-1": "SCAN_TRIG_ESP",
+  "R8-2": "SCAN_TRIG"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "J2",
+  "R10",
+  "R8",
+  "R9"
+ ],
+ "nets": 7,
+ "wires": 15,
+ "power_symbols": 1,
+ "ground_symbols": 2,
+ "labels": 5,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  520,
+  2980,
+  1260,
+  3300
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z4_scan_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "J2",
+   "code": "C55020531",
+   "name": "AM-PM2.54-V10-1*12P",
+   "value": "Current Rating:3A"
+  },
+  {
+   "ref": "R9",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R10",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R8",
+   "code": "C22548",
+   "name": "RC0603FR-071KL",
+   "value": "Resistance:1kΩ"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 第 19 棒於整個草稿專案實測之同一份結果（重畫 Z1／Z2／Z6 之後），非本頁單獨量測。",
+   "ercTotal": 41,
+   "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+   "erc_error_count": 0,
+   "erc_warn_count": 41,
+   "shorted": 0,
+   "bySheet_for_this_page": 15
+ },
+ "ercPass": true
+}

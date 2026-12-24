@@ -1,0 +1,18 @@
+{
+  "module_key": "storage.microsd_socket",
+  "name": "microSD Card Socket (side-insert, 10P)",
+  "category": "storage",
+  "description": "Side-insert microSD socket for 16 GB card (D-007). BOM lists two candidate parts (J_SD, bom_items.psv ids 6 and 7): XUNPU TF-110 (C266613, no card-detection pin, board height 1.32 mm) and LCKELEC LCK-TF-110H2309-WLG (C50380695, has card-detection pin, board height 2.3 mm). Sourcing gap M-4 is still open, so this draft module carries candidate 1 (XUNPU-TF-110); candidate 2 is the documented alternative - final choice needs PM/owner confirmation.",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "SYS_3V3", "direction": "in", "net_type": "pwr", "description": "Card power 3.3 V (dedicated decoupling caps not yet assigned in BOM)"},
+    {"port_name": "SD_CLK", "direction": "in", "net_type": "signal", "description": "SD_MMC clock from MCU"},
+    {"port_name": "SD_CMD", "direction": "bidir", "net_type": "signal", "description": "SD_MMC command line"},
+    {"port_name": "SD_D0", "direction": "bidir", "net_type": "signal", "description": "SD_MMC data 0"},
+    {"port_name": "SD_D3", "direction": "bidir", "net_type": "signal", "description": "SD_MMC data 3 (card detect on candidate 2)"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Common ground"}
+  ],
+  "components": [
+    {"component_key": "XUNPU-TF-110", "refdes": "J_SD", "quantity": 1, "role": "sd_socket", "value": "-", "notes": "SMD-10P side insert, board height 1.32 mm, NO card-detection pin, C266613; alternative = LCKELEC-LCK-TF-110H2309-WLG (C50380695, has CD pin, 2.3 mm) - M-4 open"}
+  ]
+}

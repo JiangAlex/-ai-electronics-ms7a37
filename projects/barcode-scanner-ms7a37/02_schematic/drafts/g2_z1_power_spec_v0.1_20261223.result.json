@@ -1,0 +1,208 @@
+{
+ "superseded": true,
+ "superseded_note": "已作廢：此為 Z1 頁『雙電感（L1:VBAT→IND_L1、L2:IND_L2→SYS_3V3）』之舊實作證據，含元件 L2。依 D-028（單電感接於 U3 之 L1 腳 8/9 與 L2 腳 6/7 之間）已改為 g2_z1_power_spec_v0.2_20261223.json／.result.json。**不得取用本檔作為 Z1 頁證據。**",
+ "ok": true,
+ "netlist": {
+  "J5-1": "VBAT_RAW",
+  "J5-2": "GND",
+  "J5-3": "",
+  "J5-4": "",
+  "SW1-1": "VBAT_RAW",
+  "SW1-2": "VBAT",
+  "SW1-3": "VBAT_RAW",
+  "SW1-4": "VBAT",
+  "U3-1": "VBAT",
+  "U3-2": "GND",
+  "U3-3": "FB",
+  "U3-4": "SYS_3V3",
+  "U3-5": "SYS_3V3",
+  "U3-6": "IND_L2",
+  "U3-7": "IND_L2",
+  "U3-8": "IND_L1",
+  "U3-9": "IND_L1",
+  "U3-10": "VBAT",
+  "U3-11": "VBAT",
+  "U3-12": "VBAT",
+  "U3-13": "GND",
+  "U3-14": "",
+  "U3-15": "GND",
+  "L2-1": "IND_L2",
+  "L2-2": "SYS_3V3",
+  "L1-1": "VBAT",
+  "L1-2": "IND_L1",
+  "R1-1": "SYS_3V3",
+  "R1-2": "FB",
+  "R2-1": "FB",
+  "R2-2": "GND",
+  "C10-1": "VBAT",
+  "C10-2": "GND",
+  "C11-1": "VBAT",
+  "C11-2": "GND",
+  "C14-1": "VBAT",
+  "C14-2": "GND",
+  "C12-1": "GND",
+  "C12-2": "SYS_3V3",
+  "C13-1": "GND",
+  "C13-2": "SYS_3V3",
+  "C15-1": "SYS_3V3",
+  "C15-2": "GND",
+  "C16-1": "SYS_3V3",
+  "C16-2": "GND",
+  "C18-1": "SYS_3V3",
+  "C18-2": "GND",
+  "C19-1": "SYS_3V3",
+  "C19-2": "GND",
+  "C20-1": "SYS_3V3",
+  "C20-2": "GND",
+  "C21-1": "SYS_3V3",
+  "C21-2": "GND"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "J5",
+  "L1",
+  "L2",
+  "R1",
+  "R2",
+  "SW1",
+  "U3"
+ ],
+ "nets": 7,
+ "wires": 57,
+ "power_symbols": 3,
+ "ground_symbols": 16,
+ "labels": 4,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  435,
+  2780,
+  1580,
+  3240
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z1_power_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "J5",
+   "code": "C2842697",
+   "name": "PH2.0 卧贴连接器 2P",
+   "value": ""
+  },
+  {
+   "ref": "SW1",
+   "code": "C55200589",
+   "name": "HX 3x4x2.5-PA-4N push button switch",
+   "value": "Color:Black"
+  },
+  {
+   "ref": "U3",
+   "code": "C15483",
+   "name": "TPS63020DSJR",
+   "value": ""
+  },
+  {
+   "ref": "L2",
+   "code": "C316358",
+   "name": "SWPA4030S1R5MT",
+   "value": ""
+  },
+  {
+   "ref": "L1",
+   "code": "C316358",
+   "name": "SWPA4030S1R5MT",
+   "value": ""
+  },
+  {
+   "ref": "R1",
+   "code": "C105578",
+   "name": "RC0603FR-071ML",
+   "value": "Resistance:1MΩ"
+  },
+  {
+   "ref": "R2",
+   "code": "C123419",
+   "name": "RC0603FR-07180KL",
+   "value": ""
+  },
+  {
+   "ref": "C10",
+   "code": "C77073",
+   "name": "GRM21BR61A106KE19L",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C11",
+   "code": "C77073",
+   "name": "GRM21BR61A106KE19L",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C14",
+   "code": "C54916820",
+   "name": "CC0805X5R10V106MN",
+   "value": "Capacitance:10uF"
+  },
+  {
+   "ref": "C12",
+   "code": "C19704",
+   "name": "22uF ±20% 10V",
+   "value": ""
+  },
+  {
+   "ref": "C13",
+   "code": "C19704",
+   "name": "22uF ±20% 10V",
+   "value": ""
+  },
+  {
+   "ref": "C15",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C16",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C18",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C19",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C20",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "C21",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  }
+ ],
+ "polarity": []
+}

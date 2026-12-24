@@ -1,0 +1,131 @@
+{
+  "result": "fail",
+  "checks": [
+    {
+      "item": "1a. 任務要求的每個產出檔都存在、非空、內容符合任務要求（§0～§12 全填實，無「骨架，待補」佔位）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md 共 396 行／44836 bytes：§1 查詢方式與 Tier 定義（L10–46）、§2 選型總表（L49–71，欄位齊備）、§3 電量計（L75–121）、§4 I²C（L124–164）、§5 QL3301L（L168–195）、§6 面板（L199–213）、§7 電芯（L217–242）、§8 儲存（L246–264）、§9 電源與被動（L268–300）、§10 峰值負載（L304–332）、§11 未驗證與未解（L336–356，17 項）、§12 一致性（L360–392）。/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 共 381 行／41887 bytes：§1 總覽（L11–65）、§2 電源樹（L69–87，11 列）、§3 I²C（L91–109）、§4 掃碼（L113–127）、§5 面板（L131–144）、§6 SD（L148–160）、§7 逐腳表（L164–249）、§8 交叉檢查（L253–275）、§9 分塊（L279–293）、§10 一致性（L297–330）、§11 未驗證（L334–356，19 項）、§12 G2 待辦（L360–377）。兩檔皆無「骨架／待補」佔位段落。"
+    },
+    {
+      "item": "1b. 必查項 1（電量計 IC：料號／封裝／I²C 位址／ALRT 門檻／D-017 衝突處理）",
+      "result": "pass",
+      "evidence": "交付物 1 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md L79–101（LTC2941IMS8E#PBF C107796、8-Lead Plastic MSOP、0x64、ALRT 2.8/2.9/3.0 V；MAX17048G+T10 C2682616、8 TDFN-EP、0x6C、ATHD 1 %–32 %、POR 4 %、VALRT 20 mV/LSB）、L103–113 差異表、L115–121 封裝衝突結論（LTC2941 首選符合 D-017；MAX17048 依 D-024 例外；最終料號待老闆裁示）。來源實讀：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt L110–111（8-Lead Plastic MSOP／LTC2941IMS8E#PBF）、L132–133（VSENSE+ 2.7–5.5 V、ISUPPLY 70 µA typ/100 µA max）、L147–149（ALRT 2.75/2.8/2.85、2.85/2.9/2.95、2.95/3/3.05 V）、L153（VOL 0.4 V@3 mA）、L155（CIN 10 pF）、L159（fSCL 400 kHz）、L430–431（7-bit hard-coded 1100100）、L448–449（AL/CC pulls low）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt L796–802（ATHD 1 %–32 %、POR 0x1C=4 %）、L840–844（VALRT 1 LSb=20 mV）、L1037–1041（0x6C/0x6D、0110110）、L1135（8 TDFN-EP）。D-024 原文：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md L30。"
+    },
+    {
+      "item": "1c. 必查項 2（I²C 位址衝突之明確結論＋上拉阻值與速率建議及計算依據）",
+      "result": "pass",
+      "evidence": "交付物 1 L128–142（位址表與明確結論「不衝突」：觸控 0x15／LTC2941 0x64／MAX17048 0x6C 三者互不相同）、L144–164（上拉 2.2 kΩ×2 置主控側；tr=0.8473·R·C、C_bus≈100 pF→186.4 ns、R 上限 3.54 kΩ、R 下限 967 Ω（VOL 0.4 V@3 mA）、每條 1.5 mA、100 kHz）。計算複核：0.8473×2200×100e-12=186.4 ns；300e-9/(0.8473×100e-12)=3541 Ω，與文件一致。來源實讀：LTC2941_datasheet.txt L153、L155、L159；既有韌體 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/src/config/pinout.h L207（I2C_FREQ 100000）、L215（TOUCH_I2C_ADDR 0x15）。交付物 2 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md L91–109 對應。"
+    },
+    {
+      "item": "1d. 必查項 3（QL3301L：碼制清單／TX 閘置電位／探針三項量測步驟，三項須標未驗證）",
+      "result": "pass",
+      "evidence": "交付物 1 L172（元件庫 0 筆）、L177（碼制清單「未驗證（查無結果）」）、L182（TX 閘置電位「未驗證（待探針）」）、L189–195（探針①②③完整步驟＋記錄欄位＋狀態欄）、L195 明寫不含臆造數值。實測覆核：terminal 執行 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py search \"QL3301\" → returned: 0，devices: []（2026-12-22 查詢之留檔見 /home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt L23）。交付物 2 L124–127 對應。"
+    },
+    {
+      "item": "1e. 必查項 4（面板：單買性／觸控位址／INT 極性／reset 時序／FPC 座／VA 禁銅）",
+      "result": "pass",
+      "evidence": "交付物 1 L199–213 六項逐項有答案，四項標「未驗證（查無結果）」並註明已查過哪裡（L204 單買性、L205 CST328 位址、L206 INT 極性、L207 RESET 時序、L208 FPC 座）、L209 VA 禁銅引規格書 §4.3。來源實讀：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/ws_wiki_lcd28.html L677（Touch: CST328）、L705（73.06 (H) x 50.54 (V) mm）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/ws_esp32s3_touch_lcd_2.8.html L2667–2677（僅 ESP32-S3-LCD-2.8／ESP32-S3-Touch-LCD-2.8 兩版本）、L2689（240×320）、L2690（I2C 觸控 5 點含中斷）。"
+    },
+    {
+      "item": "1f. 必查項 5（電芯精確尺寸／含 PCM 總厚／板框幾何衝突量化）",
+      "result": "pass",
+      "evidence": "交付物 1 L219–228（105080、5000–5010 mAh、10×50×80–82 mm、4.2 V／3.0 V／0.5C≈2.5 A／0–45 °C；含 PCM 精確總厚 L223 標「未驗證（查無結果）」）、L232–242（電芯投影 4000 mm² vs 板框 3443.1 mm²＝1.162 倍、長邊超出 11 mm(80)／13 mm(82)、寬超出 0.1 mm，結論交 G4）。來源實讀：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.2_20261221.md L169（電芯規格）、L172（長邊 80–82 mm > 板框長邊 69.0 mm 之未解項）、L197（板框 49.9 × 69.0 mm，權威站 D-255）。"
+    },
+    {
+      "item": "1g. 必查項 6（16 GB microSD 料號／容量級別／容量驗證方法）",
+      "result": "pass",
+      "evidence": "交付物 1 L246–264：L250 容量 16 GB（D-007）、L251 級別 microSDHC／Class 10（Tier C）、L252 記憶卡料號「未驗證（查無結果）」並註明元件庫不收購卡本體、L253 卡座 Wurth 693071010811＝C2680620（L153 卡座料號行）、L257–264 容量驗證四階段（開機健檢／SHA256 寫入測試／CSD 容量上限檢查／人工交叉比對）。本次實測覆核：terminal /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py search \"microSD 16GB\" → returned 5 筆，無一為 microSD 記憶卡本體（C9900008902、C9900055698 為 pseudo_code: true 之卡座類，KSD1616GBU 為 NPN 三極管、M0611RS-16-GB 為 FPC 連接器、AiP74LVC2G16GB236.TR 為邏輯 IC），支持「查無結果」之判定；元件庫覆核 C2680620 → /home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt L38。容量級別來源對照 D-007：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md L13。"
+    },
+    {
+      "item": "1h. 必查項 7（SYS_3V3 峰值負載重算：逐項表、匯總、對 TPS63020 裕度）",
+      "result": "fail",
+      "evidence": "交付物 1 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md L308–316 逐項表（QL3301L 174 mA、WiFi TX 500 mA、背光 80/150 mA、SD 100 mA、電量計 0.1 mA、I²C 上拉 3.0 mA）、L321–322 匯總 854.1／924.1 mA、L324 明寫「匯總項包含上表 1–6 項」。矛盾：本次 terminal 實跑 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/calc.py → 174+500+80+100+0.1+3.0 = 857.1、174+500+150+100+0.1+3.0 = 927.1、174+500+80+100+0.1 = 854.1、174+500+150+100+0.1 = 924.1 → 文件所寫 854.1／924.1 恰為不含第 6 列（I²C 上拉 3.0 mA）之值，與同段「包含 1–6 項」之敘述自相矛盾。交付物 2 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md L82 列 I²C 上拉 3.0 mA、L87 仍沿用 854.1／924.1，同一矛盾。交付物 1 L326 之電池端 939.5／1016.5 mA 與 854.1／924.1 內部自洽（854.1×3.3/3.0=939.5），故修正方向為明確化第 6 列之歸屬。"
+    },
+    {
+      "item": "1i. 必查項 8（電源與被動元件料號／封裝：TPS63020、電感 1.5 µH、FB 分壓、Cin/Cout、充電 IC 與 Rs ≤500 mA）",
+      "result": "pass",
+      "evidence": "交付物 1 L272–288（§9.1 SYS_3V3 供電鏈）與 L283–288（§9.2 充電鏈）：TPS63020DSJR C15483／DSJT C544952、VSON-14-EP（3×4 mm）；電感 SWPA4030S1R5MT C316358、1.5 µH ±20 %、SMD 4×4 mm；FB R1＝RC0603FR-071ML C105578（1 MΩ ±1 % 0603）／R2＝RC0603FR-07180KL C123419（180 kΩ ±1 % 0603）；Cin 2×GRM21BR61A106KE19L C77073（10 µF/10 V/X5R，0805）；Cout 2×C19704（22 µF ±20 %/10 V，0805）＋ CL10B104KB8NNNC C1591（0.1 µF 0603）；充電 IC MCP73831T-2ATI/OT C14879（SOT23-5）；Rs 2.2 kΩ → 454.5 mA ≤ 500 mA（L287）、L288 電壓檢測分壓「未驗證（查無結果）」。本次元件庫實測覆核：part_lookup.py search \"TPS63020\" → C15483=VSON-14-EP(3x4) Output Current:3A、C544952=VSON-14-EP(3x4) Output Current:2A；search \"SWPA4030S1R5MT\" → C316358、SMD 4x4mm；search \"RC0603FR-071ML\" → C105578、0603、1MΩ ±1 %；search \"C77073\" → C77073、0805、10uF 10V X5R；search \"C19704\" → C19704、SAMSUNG、22uF ±20% 10V、0805；search \"MCP73831T-2ATI/OT\" → C14879、SOT-23-5、Charge Current - Max:550mA。查詢原始結果亦留檔於 /home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt L39–L44。Rs 計算複核：1000/2.2＝454.5 mA，與 MCP73831 公式一致。"
+    },
+    {
+      "item": "1j. 寫法規定：每個料號有來源（查詢方式＋日期）、數值帶單位、Tier A/B/C 分層、查不到寫「未驗證（查無結果）」",
+      "result": "pass",
+      "evidence": "交付物 1 L14–22（查詢方式表：part_lookup.py、原廠 datasheet 檔名＋行號、Waveshare 頁面、既有韌體 pinout.h、calc.py；查詢日期 2026-12-22）、L24–35（選型準則 10 點對應 D-013～D-017）、L37–45（Tier A／B／C／X／Y 定義表）、L49–71（選型總表每列均有「來源」與「Tier」欄，Tier 值 A／B／C／X／Y）、查不到者寫「未驗證（查無結果）」之實例 L67、L68、L131、L252（皆實讀確認）。交付物 2 L69–85 電源樹每列亦有估算方式／Tier 欄。"
+    },
+    {
+      "item": "1k. 寫法規定：架構須含電源樹／I²C／掃碼 UART／面板 SPI+背光／SD／ESP32-S3-WROOM-1-N16R8 逐腳對應與不可用腳與 strapping 腳限制",
+      "result": "pass",
+      "evidence": "交付物 2 L164–249 逐腳表（41 腳，含腳號／GPIO／用途／方向／對應裝置／備註）：L199–201 IO35(pin28)／IO36(29)／IO37(30) 標 nc（Octal PSRAM）、L195–196 IO47(24)／IO48(25) 標 nc（Flash）、L174 EN(pin3) 加 10 kΩ 上拉＋RESET 鍵、L212 EPAD(pin41) 接 GND、L225–228 strapping 腳 IO0／IO3／IO45／IO46 之原廠預設位準與本板安排、L237–249 既有韌體腳位對應。來源實讀：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin10.txt L245–252（EN pin3「Note: Do not leave the EN pin floating.」）、L285–300（IO15 pin8／IO16 pin9）、L302–316（IO17 pin10／IO18 pin11）、L318–340（IO8 pin12／IO19 pin13／IO20 pin14）、L342–354（IO3 pin15／IO46 pin16）、L366–398（IO10 pin18／IO11 pin19／IO12 pin20／IO13 pin21／IO14 pin22／IO21 pin23）、L404–418（IO47 pin24／IO48 pin25）、L420–434（IO45 pin26／IO0 pin27）、L436–458（IO35/36/37 pin28/29/30）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_pin.txt L94–99（註 b／c）、L116–135（strapping 對應）、L136–169（Table 4-1 預設位準與 strapping 說明）。既有韌體對照：/home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/src/config/pinout.h L49–55（LCD SPI/BL）、L64–67（SD_MMC）、L71–73（I²C 11/10、100 kHz）、L85–88（QR 44/43/18、9600）、L92（BAT_ADC_PIN 8）。"
+    },
+    {
+      "item": "1l. 寫法規定：§11 未驗證與未解事項（項目／原因／影響／收斂關卡／是否需老闆裁示）與 §12 與 DECISIONS.md 之一致性逐條",
+      "result": "pass",
+      "evidence": "交付物 1 L338–356（17 項，六欄齊備：#/項目/原因/影響/收斂關卡/是否需老闆裁示）、L364–386（D-002～D-024 逐條標「符合／未適用」並附說明）、L388–392（權威站引用檢查：明列未引用已作廢之 D-028／D-058／D-027 FPC 直焊／D-020・D-029 之 IP65／D-246）。交付物 2 L301–322 同格式、L326–330（X1～X3 本關新提衝突點）、L336–356（19 項五欄）。裁示原文對照：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md L8–L30（D-001 L7 為空白待確認、未被引用為前提）。"
+    },
+    {
+      "item": "2a. 檢查有實際執行的證據（ERC／DRC／sch_draw result.json／mfg_check／freecad_check 等工具輸出）",
+      "result": "n/a",
+      "evidence": "本關計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g1_G1_plan.md L27（「不做 G2：不建立正式 Schematic、不跑 ERC、不做 Datasheet 摘要封裝」）、L30（「不畫任何 EDA 設計檔」）明定本關無此類工具輸出可要求；本專案內 search_files *.esch2 於 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/ → 0 筆（未建立正式設計檔）。交付物 1 L396 與交付物 2 L381 亦明寫未執行 ERC／DRC／實測、不含「已通過」宣稱。"
+    },
+    {
+      "item": "2b. 料號查詢結果有可重現證據（元件庫 part_lookup 實測覆核）",
+      "result": "pass",
+      "evidence": "本次 QA 親跑 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py：search \"LTC2941\" → LTC2941IMS8E#PBF / C107796 / MSOP-8-EP（另有 DFN-6-EP 之 CDCB 版本 C683646 等）；search \"MAX17048\" → MAX17048G+T10 / C2682616 / DFN-8-EP(2x2)；search \"TPS63020\" → C15483（VSON-14-EP(3x4), 3A）、C544952（VSON-14-EP(3x4), 2A）、C2876554、C2071810；search \"SWPA4030S1R5MT\" → C316358 / SMD 4x4mm；search \"RC0603FR-071ML\" → C105578 / 0603 / 1MΩ ±1 %；search \"C77073\" → C77073 / 0805 / 10uF 10V X5R；search \"C19704\" → C19704 / SAMSUNG / 22uF ±20 % 10V / 0805；search \"MCP73831T-2ATI/OT\" → C14879 / SOT-23-5 / Charge Current Max 550mA；search \"ESP32-S3-WROOM-1-N16R8\" → C2913202 / SMD 25.5x18mm / Utilized IC: ESP32-S3R8；search \"693071010811\" → C2680620 / Wurth / SMD / Height Above Board 1.98mm；search \"QL3301\" → returned 0。全部與交付物 1 §2／§9 所列料號與封裝一致。查詢原始輸出亦已留檔：/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt L9、L13、L38–L44（料號＋元件庫查詢式＋日期）。"
+    },
+    {
+      "item": "3a. 沒有推翻 DECISIONS.md「老闆確認」為「已確認」的決策",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md L8–L30（D-002～D-024 確認欄皆「已確認」，D-001 L7 為空白待確認）。逐條比對交付物 1 L364–386 與交付物 2 L301–322：D-013 採獨立電量計 IC（未採權威站 D-150 分壓＋ADC，L377／L313）；D-014 單一 I²C 100 kHz（L378／L314）；D-015 電芯 105080（L379／L315）；D-016 被動 0603、電源電容 0805（L380／L316）；D-017 封裝限制（MAX17048 依 D-024 例外；TPS63020 VSON 列為待裁示例外而非自行假設允許，L381／L317）；D-024 封裝事實照用（L386／L322）。皆未改寫已確認裁示。"
+    },
+    {
+      "item": "3b. 交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "pass",
+      "evidence": "交付物 1 L356「INTERFACES.md 需更新：Pinmux／腳位對應表」、交付物 2 L356「INTERFACES.md 需更新（Pinmux／腳位對應）」。依 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md L8（該檔僅 PM 可改，負責角色於產出檔指名列次）、L14（腳位表 Pinmux 列現為「（尚未產生）」）。"
+    },
+    {
+      "item": "3c. 未動 GATES.md 狀態／批准人／批准日期、未執行 gate_approve.py、未改 DECISIONS.md、未動本關以外目錄",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/GATES.md L15（G1 列仍為「待批准 |（批准人空）|（批准日期空）|（AI 草稿空）|（待確認空）」，狀態值仍僅三種，L22）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/gate_approvals.jsonl L1（僅 G0 之 approve 紀錄，無 G1 條目）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 共 30 行、D-024 為「老闆本人答覆（2026-12-22）／已確認」原樣未改；本專案內 *.esch2 搜尋 0 筆；工作日誌 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g1_work_20261221.md（存在，位於 logs/worklog/，符合計畫 L157）。"
+    },
+    {
+      "item": "4. 抽查關鍵數值與料號對照來源（Datasheet／元件庫／規格書／韌體）",
+      "result": "fail",
+      "evidence": "成立者：LTC2941 位址 0x64（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt L430–431）、封裝 MSOP（L110–111）、ALRT 門檻（L147–149）、VOL 0.4 V@3 mA（L153）、CIN 10 pF（L155）、fSCL 400 kHz（L159）；MAX17048 位址 0x6C（L1037–1041）、ATHD／POR（L796–802）、VALRT 20 mV（L840–844）、8 TDFN-EP（L1135）；ESP32-S3 41 腳與 IO47/48/45/0/35/36/37、EN、EPAD（esp32s3_wroom1_pin10.txt L245–252、L404–458、L285–398）與交付物 2 §7 逐腳表一致；元件庫 10 項料號實測一致（見 2b）。不成立者三處：(a) WiFi TX 峰值 500 mA 之來源標示錯誤——交付物 1 L311 與交付物 2 L80 稱來自「規格書 §7.6 L185 之權威站來源（requirements_draft_v0.5 §3、R-13）」，但實讀 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.2_20261221.md L185 只寫「ESP32-S3 WiFi TX 峰值」（無數值），實讀 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/00_requirements/requirements_draft_v0.5_20261208.md L50 亦只寫「ESP32-S3 WiFi TX 峰值」、L165 R-13 為「含 WiFi 的峰值功耗與 Buck 輸出電流裕度未精算」，兩處皆無 500 mA 這個數值；權威站已有 Tier B 值 340 mA（/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/02_schematic/drafts/g1_touch_power_display_review_v0.1_20261208.md L79，Espressif《ESP32-S3 Series Datasheet v2.2》§5.6.1 Table 5-7）。(b) GPIO45 判定與原廠限制不符——交付物 2 L227 稱「原廠限制：不得作一般 GPIO 兼用」、L259 判 C1 為「真衝突」、L328 列為需老闆裁示之 X1；但實讀 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_full.txt L5380–5381 原廠參考設計註記「For modules with PSRAM, the VDD_SPI voltage is fixed to 3.3 V or 1.8 V via eFuse, so their VDD_SPI voltage will not be affected by the GPIO45 level」，且本板模組內含 ESP32-S3R8（本次 part_lookup 實測 ESP32-S3-WROOM-1-N16R8 → Utilized IC/Part: ESP32-S3R8；有 PSRAM，datasheet 註 b 見 esp32s3_wroom1_pin.txt L94–96）→ 模組層級 GPIO45 電位不影響 VDD_SPI；文件所引 esp32s3_wroom1_pin.txt L119–L135、L136–L169 僅說明 strapping 腳功能與預設位準，未載「不得作一般 GPIO 兼用」。(c) IO47／IO48 之 1.8 V 敘述誤植本板型號——交付物 2 L195–196 與 L219 稱「N16R8 為 1.8 V Flash 電壓版本時此二腳電位為 1.8 V」，但實讀 esp32s3_wroom1_pin.txt L97–99 之註 c 僅適用「For modules embedded with ESP32-S3R16V」，本板為 R8（VDD_SPI 3.3 V），故 IO47／IO48 在本板為 3.3 V 電位。"
+    },
+    {
+      "item": "5. 列出產出中標示「未驗證」的項目",
+      "result": "pass",
+      "evidence": "交付物 1 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md 之「未驗證（查無結果）／未驗證（待探針）」實例行號：L67、L68、L131、L142、L177、L182、L204、L205、L206、L207、L208、L223、L228、L251、L252、L255、L288、L310、L311、L312、L313、L340–L356；交付物 2 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md：L76、L78、L80、L108、L124、L127、L140、L141、L142、L155、L158、L338–L356。完整清單見本報告 unverified 欄。"
+    }
+  ],
+  "reasons": [
+    "峰值負載匯總與表格自相矛盾（交付物 1 第 324 行說「匯總項包含上表 1–6 項」，但第 321–322 行的 854.1 mA／924.1 mA 恰為不含第 6 列 I²C 上拉 3.0 mA 之值；交付物 2 第 82 行列 3.0 mA、第 87 行仍用 854.1／924.1）。請改為含第 6 列之 857.1 mA／927.1 mA 並同步重算裕度（Boost 2 A 裕度 1.1429 A／1.0729 A；ISW 3.5 A min 裕度 2.6429 A／2.5729 A；輸出功率 2.83 W／3.06 W；電池端 @3.0 V 0.942 A／1.010 A），或明確自表格移除第 6 列並修正第 324 行與交付物 2 第 87 行的敘述。",
+    "WiFi TX 峰值 500 mA 之來源標示錯誤：交付物 1 第 311 行與交付物 2 第 80 行稱 500 mA 來自「規格書 §7.6 L185 之權威站來源（requirements_draft_v0.5 §3、R-13）」，但實讀 product_spec_v0.2_20261221.md 第 185 行與 requirements_draft_v0.5_20261208.md 第 50 行皆只寫「WiFi TX 峰值」而無數值，同檔第 165 行 R-13 明列「峰值功耗與 Buck 輸出電流裕度未精算」。請改引權威站已有之 Tier B 值 340 mA（g1_touch_power_display_review_v0.1_20261208.md 第 79 行，Espressif《ESP32-S3 Series Datasheet v2.2》§5.6.1 Table 5-7）並重算匯總，或把 500 mA 明寫為「假設值，查無來源」並保留在 §11 未驗證清單、於 §10 標明其影響。",
+    "GPIO45 之結論與原廠限制不符，會產生錯誤的裁示題：交付物 2 第 227 行稱「原廠限制：不得作一般 GPIO 兼用」、第 259 行 C1 判為「真衝突」、第 328 行列為需老闆裁示之 X1；但 esp32s3_wroom1_full.txt 第 5380–5381 行原廠註記明載有 PSRAM 之模組其 VDD_SPI 由 eFuse 固定、不受 GPIO45 電位影響，而本板 ESP32-S3-WROOM-1-N16R8 內含 ESP32-S3R8（有 PSRAM）。請改寫 §7.3／§8 C1／§10 X1 之結論與依據（仍可保留「復位瞬間取樣、勿加外部上拉」之原廠限制與 Table 4-1 預設 weak pull-down），並說明是否仍需老闆裁示。",
+    "IO47／IO48 之 1.8 V 說法誤植於本板型號：交付物 2 第 195–196 行與第 219 行稱「N16R8 為 1.8 V Flash 電壓版本時此二腳電位為 1.8 V」，但 esp32s3_wroom1_pin.txt 第 97–99 行註 c 僅適用 ESP32-S3R16V 模組，N16R8 為 R8（VDD_SPI 3.3 V），故本板 IO47／IO48 為 3.3 V 電位。請改正該敘述，避免誤導 G2／G3 對腳位損壞風險之判斷。",
+    "microSD 卡座之卡別描述與所引元件庫來源不符：交付物 1 第 66 行寫 Wurth 693071010811（C2680620）為「microSD push-in」，但本次實測 part_lookup search \"693071010811\" 回傳 Card Connection Mode: Push-Pull（交付物 1 第 253 行與交付物 2 第 157 行僅寫「SMD，1.98 mm」，未載卡別）；請統一為元件庫原值 Push-Pull，或改寫為不含卡別之描述。"
+  ],
+  "unverified": [
+    "QL3301L 於 3.3 V 供電下之 TTL-232 TX 閘置電位（交付物 1 §5.3、§11 第 1 項，標「未驗證（待探針）」）",
+    "QL3301L 於 3.3 V 供電下之連續掃碼成功率與掃碼距離（交付物 1 §5.4 ②、§11 第 2 項）",
+    "QL3301L 於 3.3 V 供電下之掃碼工作電流（交付物 1 §5.4 ③、§10 第 1 列、§11 第 3 項；目前用 174 mA Tier C 標稱值）",
+    "QL3301L 支援之條碼制清單（交付物 1 §5.2；元件庫 0 筆，僅取得搜尋結果頁，無原廠手冊出處）",
+    "SYS_3V3 峰值負載之背光實測值（交付物 1 §10 第 3 列，80 mA 情境／150 mA 保守為假設值）",
+    "ESP32-S3 WiFi TX 峰值 500 mA 之來源（交付物 1 §10 第 2 列、§11 第 16 項；本次 QA 實讀所引來源均查無此數值）",
+    "microSD 寫入瞬時電流 100 mA（交付物 1 §10 第 4 列，Tier C 通規值非 datasheet 實測）",
+    "I²C 上拉 2.2 kΩ 之實板確認（交付物 1 §4.3、§11 第 14 項；C_bus≈100 pF 為 Tier C 假設，觸控晶片 CIN 未知）",
+    "CST328（2.8 吋面板觸控晶片）I²C 7-bit 位址（交付物 1 §4.1、§6、§11 第 7 項）",
+    "面板模組可否單獨採購（不含核心板）（交付物 1 §6、§11 第 8 項；待 Waveshare 確認）",
+    "面板 INT 極性、RESET 時序與有效位準、FPC 座型制／腳數／pitch（交付物 1 §6、§11 第 9 項）",
+    "電芯含 PCM 保護板之精確總厚（交付物 1 §7、§11 第 10 項；須廠商 datasheet）",
+    "電芯長邊 80–82 mm 與板框 49.9×69.0 mm 之幾何衝突方案（交付物 1 §7.1、§11 第 11 項；數據已量化，方案交 G4 裁示）",
+    "16 GB microSD 之料號、容量需求統計與實容量驗證結果（交付物 1 §8、§8.1、§11 第 12 項）",
+    "MCP73831 之電壓檢測分壓值（交付物 1 §9.2 末列、§11 第 15 項）",
+    "SD_MMC 時脈速率、卡座 detect 腳是否存在（交付物 2 §6、§11 第 16 項）",
+    "TPS63020 之 VSON-14-EP 封裝對 D-017 之例外（交付物 1 §11 第 6 項、交付物 2 §10 X2；待老闆裁示，替代候選 LTC3440EMS#PBF＝C684779 僅 600 mA 電流不足）",
+    "電量計 IC 最終料號（LTC2941 MSOP 首選 vs MAX17048 TDFN-EP 例外）（交付物 1 §3.3、§11 第 5 項；待老闆擇一）",
+    "天線禁布區（權威站 D-255 暫定）與面板 VA 禁銅區（權威站 D-064）重疊之處理（交付物 2 §9 跨塊注意事項、§11 第 18 項，交 G3／G4）",
+    "掃描鍵腳位與按鍵布局（交付物 2 §7.5、§9 B6、§11 第 12 項，交 G4）",
+    "各 IC 近端去耦值、ALRT 10 kΩ 上拉、RSENSE 50 mΩ、背光限流電阻值、按鍵 debounce 電容（交付物 2 §12 G2-5）",
+    "元件庫 part_lookup 原始 JSON 輸出未於專案內落檔成檔（僅於交付物與 /home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1/07_G1-work-5.output.txt L9、L13、L38–L44 留有查詢摘要）；本次 QA 已實測覆核 11 項料號並全部相符"
+  ]
+}

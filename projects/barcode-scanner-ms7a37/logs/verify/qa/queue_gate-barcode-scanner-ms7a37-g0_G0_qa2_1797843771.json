@@ -1,0 +1,67 @@
+{
+  "result": "fail",
+  "checks": [
+    {
+      "item": "1. 任務要求的每個產出檔都存在、不是空檔，內容符合任務要求（逐條對照任務說明）",
+      "result": "pass",
+      "evidence": "兩個必交檔皆存在且非空：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md（read_file 實讀，全檔 289 行、35429 bytes；第 1 行標題、第 3 行標明對應關卡 G0、第 8 行 §0.1、§1～§11 分別位於第 31／52／70／88／110／137／153／178／198／219／237 行、§12 待確認清單 Qn1～Qn13 位於第 261–277 行、§13 來源清單第 281–289 行）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/reviews/gate_review_G0_v0.1_20261221.md（read_file 實讀，全檔 78 行、17222 bytes；六節齊備 §1 第 7 行、§2 第 13–20 行、§3 第 22–35 行、§4 第 37–55 行、§5 第 57–66 行、§6 第 68–78 行）。審核包六節結構對照 /home/alex_chiang/ai-electronics-ms7a37/templates/gate_review_template.md 第 7／11／17／25／31／35 行六節標題，順序與內容皆相符。11 個規格面向對照計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g0_G0_plan.md 第 17–31 行（面向 1～11）與規格書 §1～§11 章節標題一一對應，無空殼章節。審核包 §4 的 13 題 Qn1～Qn13 與規格書 §12 第 263–277 行 13 列逐題一致（同一編號與同一標題），符合計畫 V8。"
+    },
+    {
+      "item": "2. 任務要求的檢查有實際執行的證據（ERC / DRC 結果、sch_draw 的 result.json、mfg_check、freecad_check 的輸出等）",
+      "result": "n/a",
+      "evidence": "G0 為需求關卡，計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g0_G0_plan.md 第 33–39 行明定本關不畫 EDA／機構設計檔、不做 G2～G5，第 156 行 V12 僅要求「不得有未執行檢查的已通過宣稱」，故無 ERC／DRC／sch_draw／mfg_check 輸出可要求。實查規格書全文對「已通過|通過|驗證通過|ERC|DRC」之搜尋僅命中第 255 行 §11.3（列 G2/G3 不在範圍），無任何未執行檢查之通過宣稱，符合 V12。審核包 §3 第 26–35 行十項檢查清單所舉證據經對照規格書行號均成立（例第 27 行稱「§7.3 改寫為權威站 D-150 之分壓＋ADC…R5 200 kΩ／R11 100 kΩ」，實見規格書第 160 行；第 27 行稱「§9.2 改為『未驗證（權威站已作廢／待重算）』」，實見規格書第 206 行）。"
+    },
+    {
+      "item": "3. 有專案時：沒有推翻 DECISIONS.md「老闆確認」為「已確認」的決策；交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 7 行僅一列空白 D-001、老闆確認欄＝「待確認」，全檔 7 行無任何「已確認」決策，故無可被推翻之對象；規格書第 8 行 §0.1 明載此點並声明不引用本專案決策編號為前提。/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/GATES.md 第 14 行 G0 列狀態＝「待批准」、批准人與批准日期欄皆空（terminal awk -F'|' 實測該列欄數 10，未少欄位致整列被忽略），審核包第 34 行亦自述未動三欄。/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 12–21 行列出八項交接物（腳位表／網表／EasyEDA 專案／BOM 草稿／板框／PCB 3D／機構干涉檢查報告／韌體腳位標頭），產品規格書不在索引項內（該檔為 GATES.md 證據欄所列之關卡交付物，非角色間交接物），故無「INTERFACES.md 需更新：…」對應列可填，該子題判 n/a。"
+    },
+    {
+      "item": "4. 抽查 1–3 個關鍵數值或料號，對照來源（Datasheet、網表、工具輸出）",
+      "result": "fail",
+      "evidence": "通過之抽查：(a) 面板 2.8\" 240×320、外框 73.06×50.54 mm、可視區 57.60×43.20 mm（規格書第 90 行）對照 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 31 行 D-026 原文一致；(b) TPS63020 Vin 1.8–5.5 V／ISW 3.5 A min／R1 1 MΩ、R2 180 kΩ／L 1.5 µH（規格書第 155 行）對照同檔第 62 行 D-056 一致；(c) 板框 49.9×69.0 mm、H1 (4.45,4.50)、H2 (45.45,4.50)、NPTH Ø3.2（規格書第 180 行）對照同檔第 270 行 D-255 一致；(d) 105080／5000–5010 mAh／18.5 Wh／0.5C≈2.5 A／充放電 0～45 °C（規格書第 157 行）對照同檔第 29 行 D-024 一致；(e) WROOM-1 不可用腳位 pin 24(IO47)、25(IO48)、28(IO35)、29(IO36)、30(IO37)＋EN(pin3) 不得懸空＋EPAD(pin41) 接 GND＋IO45/46/3 strapping（規格書第 80 行）對照同檔第 232 行 D-217 一致；(f) 網表 277 pin-net／30 NC／70 網路（規格書第 225 行）對照同檔第 269 行 D-253 一致；(g) QL3301L 供電 3.3 V（規格書第 168 行）對照同檔第 20 行 D-015 一致；(h) UART 9600 8N1／CR 0x0D（規格書第 56 行）對照 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/README.md 第 40 行一致；(i) GPIO44/43/18 腳位與 TRIG 串 1 kΩ（規格書第 58 行）對照同 repo README 第 80–82 行及 src/config/pinout.h 第 85–87 行一致；(j) MQTT 四個 topic（規格書第 120–123 行）對照同 repo README 第 231–234 行一致；(k) 4 層 1.6 mm 1 oz（規格書第 227 行）對照 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/00_requirements/requirements_draft_v0.5_20261208.md 第 97 行一致；(l) 峰值負載 ≤174 mA＋WiFi 併入後可能接近或超過 0.5 A（規格書第 170 行）對照同檔第 50 行（§3 電源樹）一致。不通過之抽查：規格書 §7.7 第 172 行宣稱「續航目標：無目標值、無標定」，且 §12 Qn7（第 271 行）以空白問句向老闆索求續航目標值、PM 建議為「不先設數字」，但權威站 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 180 行 D-165 明載「續航需求定案：8 小時（老闆 2026-12-12 答覆）…Q-1 之子題 O-1 至此關閉」，第 191 行 D-176 進一步定案「8 小時＝典型間歇使用（S3 情境）…板背電池厚度上限放寬到約 8 mm」，第 203 行 D-188 明載「Q60（續航負載模型）已由 D-176 實質回答…至此關閉」；該三條均未被作廢（terminal grep 檢查 DECISIONS.md 全檔無 D-165／D-176／D-188 之作廢字樣），且規格書第 283 行 §13.1 來源清單亦未列 D-165／D-176／D-188。續而 §12 Qn13 第 277 行問「電芯厚度可容許於 49.9×69 mm 板背？」時亦未引用權威站既有之 8 mm 厚度上限（D-176 第 191 行）與電芯條件「電芯（含保護板）標稱厚 ≤8.0 mm、長 ≤48 mm、寬 ≤40 mm、實際容量依 datasheet ≥1 600 mAh」（D-193，第 208 行）。"
+    },
+    {
+      "item": "5. 列出產出中標示「未驗證」的項目",
+      "result": "pass",
+      "evidence": "規格書 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 257 行 §11.4 彙整自身未驗證部分（§2.6 碼制清單、§2.7 電位、§3.1 LCSC 料號、§4.3 面板 FPC 連接方式、§4.5 I²C 上拉阻值、§6.5 容量、§7.2 電池容量級別衝突、§7.3 電量偵測方案、§7.6 峰值負載、§7.7 續航、§8.3 外形、§9.2 IP 面積帳、§10.2 成本），另散見第 64 行（Tier X）、第 66 行（Tier X）、第 72 行（LCSC 料號未驗證）、第 92 行、第 96 行、第 147 行、第 158 行、第 163 行、第 170 行、第 190 行、第 202–206 行、第 223 行、第 233 行。審核包 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/reviews/gate_review_G0_v0.1_20261221.md 第 57–66 行 §5 列出已知風險與未驗證事項（L1～L9 全未解決、尺寸／重量／環境／成本四面向無確認資料、IP54 面積帳無可用值、成本無法估算、續航無實測數據）。清單見本報告 unverified 欄。"
+    }
+  ],
+  "reasons": [
+    "規格書 §7.7（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 172 行）寫「續航目標：無目標值、無標定」，§12 Qn7（第 271 行）亦以空白問句向老闆索求續航目標值、PM 建議為「不先設數字」，但權威站 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 180 行 D-165 已載「續航需求定案：8 小時（老闆 2026-12-12 答覆）」、第 191 行 D-176 已定案「8 小時＝典型間歇使用（S3 情境）、板背電池厚度上限放寬到約 8 mm」、第 203 行 D-188 已載「Q60 續航負載模型至此關閉」，且三條均未被作廢。請改寫 §7.7 為「續航目標＝8 小時（典型間歇使用，S3 情境），來源＝權威站 D-165／D-176；本專案須老闆重新裁示是否沿用」並把該值列為 Qn7 的具體選項（例如 (a) 沿用 8 h 間歇使用定義／(b) 另指定），同時在 §13.1 來源清單補列 D-165、D-176、D-188；審核包 §4 Qn7 與 §5 須同步更新。",
+    "規格書 §12 Qn13（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 277 行）以「電芯厚度可容許於 49.9×69 mm 板背？」為開放問題，未帶入權威站既有之板背電芯約束：/home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 191 行 D-176「板背電池厚度上限放寬到約 8 mm」與第 208 行 D-193「電芯（含保護板）標稱厚 ≤8.0 mm、長 ≤48 mm、寬 ≤40 mm、實際容量依 datasheet ≥1 600 mAh」。請在 Qn13 題幹或選項中補上這兩條既有約束（註明其為權威站裁示、本專案須重新裁示），使老闆是在既有約束上做選擇，而非被當成完全無前提的開放題；§7.2 電池外形段（第 157 行）若引 105080 之 10 mm 厚電芯，須同步註明其與 8 mm 板背上限之衝突（該衝突目前只在第 158 行以容量口徑描述，厚度口徑未寫）。"
+  ],
+  "unverified": [
+    "§2.6 QL3301L 完整支援碼制清單（Tier X，待確認 Qn2）——規格書第 64 行",
+    "§2.7 模組 TX 閘置電位與 3.3 V 下全速掃碼功率（Tier X，待確認 Qn2）——規格書第 66 行",
+    "§3.1 ESP32-S3-WROOM-1-N16R8 之 LCSC 料號 C2913202（原廠頁面未取得）——規格書第 72 行",
+    "§4.2 Waveshare 2.8 吋觸控面板模組可單賣之採購可行性／交期／單價（權威站 D-206，待確認 Qn3）——規格書第 92 行",
+    "§4.3 面板與主 PCB 之 FPC 座型制／腳數／pitch（D-149 已作廢 D-027 之 FPC 直焊語意，實際規格待確認 Qn3）——規格書第 94 行",
+    "§4.4 觸控控制器 I²C 位址、INT 極性與 reset 時序（Tier X）——規格書第 96 行",
+    "§4.5 單一 I²C 上拉阻值具體值（D-150 後兩組獨立上拉需求失效，阻值未選定，待確認 Qn12）——規格書第 100 行",
+    "§4.7 既有韌體觸控硬體不通（L2），本產品須以新硬體重驗觸控（待確認 Qn3）——規格書第 104 行",
+    "§4.8 產品語系需求（待確認 Qn4）——規格書第 106 行",
+    "§5.5 後端契約是否沿用 warehouse/* topic 與 barcode-warehouse-server（待確認 Qn5）——規格書第 129 行",
+    "§6.4 SD 卡目錄結構限制（SD.mkdir 全失敗）與本專案是否沿用扁平檔（待 G1/G4 回填）——規格書第 145 行",
+    "§6.5 SD 卡容量需求（無實測統計，待確認 Qn6；32 GB 為 PM 建議非裁示）——規格書第 147 行",
+    "§7.2 電池容量級別衝突（5000–5010 mAh／2000–3000 mAh／≈1 600 mAh 三者互斥，待確認 Qn13）——規格書第 158 行",
+    "§7.3 電量偵測方案（分壓＋ADC 或電量計；低電告警門檻未定案，待確認 Qn11）——規格書第 160、164 行",
+    "§7.6 SYS_3V3 峰值負載與裕度未重算（Tier C，列 G1 待辦）——規格書第 170 行",
+    "§7.7 續航目標值與續航實測數據（本專案無任何續航數據，待確認 Qn7）——規格書第 172 行",
+    "§8.3 整機外形與總長（權威站 195 mm 未引用為定值，待確認 Qn1）——規格書第 184 行",
+    "§8.6 105080 電池單顆重量約 100–120 g（未驗證，待確認 Qn9）——規格書第 190 行",
+    "§8.7 握持／攜帶情境（待確認 Qn1）——規格書第 192 行",
+    "§8.8 頸槽／M3 熱熔螺母／自攻柱等機構件結論（依附舊外形，機構全面重算留待 G4）——規格書第 194 行",
+    "§9.2 IP54 未封堵面積帳（權威站已作廢／待重算，現況＝未驗證）——規格書第 202–207 行",
+    "§9.3 跌落高度與工作溫度範圍（待確認 Qn8；PM 建議非裁示）——規格書第 209 行",
+    "§9.4 ESD／EMC 等級與要求（無既有要求，待確認 Qn8）——規格書第 211 行",
+    "§9.6 IP／跌落／溫循／EMC 環境測試皆未執行——規格書第 215 行",
+    "§10.2 BOM 金額（無單價來源，無法估算）——規格書第 223 行",
+    "§10.3 BOM 件數量級（G1 未定案、G5 未產 BOM）——規格書第 225 行",
+    "§10.5 CE／FCC／NCC／UL 等法規適用性（未見任何認證要求，待確認 Qn8）——規格書第 229 行",
+    "§10.6 韌體 MIT 授權之法律意見未取得——規格書第 231 行",
+    "§10.7 電池運輸認證 UN38.3（未確認，待確認 Qn8 附帶）——規格書第 233 行",
+    "審核包 §3 第 2 項結果欄自述「不通過（待修正 → 本版已修正，待老闆裁示）」——語意偏弱但已含待確認題承接，非本棒退回主因",
+    "規格書 §13.1 來源清單列有 D-064（TP VA 禁銅區不得開孔）、D-193，但兩者於規格書本文無引用段落（search_files 全檔僅命中第 283 行來源清單）——屬來源清單與本文引用不一致，列為待補，非退回主因"
+  ]
+}

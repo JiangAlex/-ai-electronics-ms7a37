@@ -1,0 +1,127 @@
+{
+ "ok": true,
+ "netlist": {
+  "J6-1": "SYS_3V3",
+  "J6-2": "GND",
+  "J6-3": "PANEL_SCLK",
+  "J6-4": "PANEL_MOSI",
+  "J6-5": "PANEL_CS",
+  "J6-6": "PANEL_DC",
+  "J6-7": "PANEL_RST",
+  "J6-8": "BL_PWM",
+  "J6-9": "I2C_SDA",
+  "J6-10": "I2C_SCL",
+  "J6-11": "TOUCH_INT",
+  "J6-12": "TOUCH_RST",
+  "J6-13": "GND",
+  "J6-14": "GND",
+  "J6-15": "",
+  "J6-16": "",
+  "J6-17": "",
+  "J6-18": "",
+  "J6-19": "",
+  "J6-20": ""
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "J6"
+ ],
+ "nets": 12,
+ "wires": 15,
+ "power_symbols": 1,
+ "ground_symbols": 3,
+ "labels": 10,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  510,
+  2995,
+  690,
+  3205
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z7_j1_bridge_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "J6",
+   "code": "C7497835",
+   "name": "SBH11-PBPC-D10-RA-BK",
+   "value": ""
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 第 19 棒於整個草稿專案實測之同一份結果（重畫 Z1／Z2／Z6 之後），非本頁單獨量測。本檔 redispatch_verification_20261224.independent_readback 區塊載的是前棒（重畫前）之 144，保留為歷史紀錄。",
+   "ercTotal": 41,
+   "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+   "erc_error_count": 0,
+   "erc_warn_count": 41,
+   "shorted": 0,
+   "bySheet_for_this_page": 0
+ },
+ "ercPass": true,
+ "batch": "g2-z7p1-batch4",
+ "redispatch_verification_20261224": {
+  "note": "同一 baton 重派：先比對 spec 與實際頁面，內容一致故不重畫（sch_draw.py 非 idempotent，重畫會產生重複圖元）。以下為重派時之獨立實測複核結果（2026-12-24）。",
+  "sheet_modified_by_this_baton": false,
+  "independent_readback": {
+   "tool": "mcp easyeda_pro_call (path=invoke), codeFile=02_schematic/drafts/readback_pins.js, args page=01f318a5db098846",
+   "api": "eda.sch_Netlist.getNetlist + eda.sch_Drc.check",
+   "page": "01f318a5db098846",
+   "netlistVersion": "2.0.0",
+   "project_component_count": 43,
+   "j6_supplier_part": "C7497835",
+   "j6_part_name": "SBH11-PBPC-D10-RA-BK",
+   "j6_footprint": "TH-2X10P,P=2.54mm",
+   "j6_symbol": "ef707e1c27806872",
+   "j6_device": "08086c6641d9b8e6",
+   "j6_pin_count": 20,
+   "j6_pins_match_netlist": true,
+   "nc_pins": ["J6-15", "J6-16", "J6-17", "J6-18", "J6-19", "J6-20"],
+   "ercTotal": 144,
+   "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+   "erc_error_count": 0,
+   "shorted": 0
+  },
+  "pin_geometry_recheck": {
+   "cmd": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --page 01f318a5db098846 --pins C7497835",
+   "exit_code": 0,
+   "file": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/z7_j6_pins_20261224.json",
+   "result": "C7497835 符號實有 20 腳（1～20），無缺腳、無多腳；rot 0 時奇數腳 1/3/5/…/19 在左（leaves=left）、偶數腳 2/4/…/20 在右（leaves=right）"
+  },
+  "png_reexport": {
+   "cmd": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_export_png.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --project barcode-scanner-ms7a37 --page Z7_J1_Bridge --width 1600",
+   "exit_code": 0,
+   "source": "projects/barcode-scanner-ms7a37/02_schematic/drafts/hd/20261224/Z7_J1_Bridge.png",
+   "copied_to": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z7_j1_bridge_spec_v0.1_20261223.png",
+   "note": "width 3600 會失敗（RESULT_TOO_LARGE），1600 可正常輸出"
+  },
+  "vision_layout_check": {
+   "scope": "layout only (no designator/part/net readout)",
+   "component_drawn": true,
+   "pin_numbers_1_to_20_visible": true,
+   "text_clipped": false,
+   "wires_crossing": false,
+   "issue": "左側 5 組藍色網路標籤（PANEL_SCLK／PANEL_CS／PANEL_RST／I2C_SDA／TOUCH_INT）壓在元件外框與腳位編號上；畫面右半部與四周有大片未利用空白",
+   "action": "listed as pending boss decision (report §8 item 6); coordinates not moved by this baton"
+  },
+  "part_lookup_recheck": {
+   "file": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/part_lookup_z7_output.txt",
+   "cmd_search": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py search \"2x10P 2.54mm header\" 10",
+   "cmd_lcsc": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py lcsc C7497835 C41359944 C7501638 C54582211",
+   "selected": "C7497835",
+   "part_changed": false,
+   "part_change_reason": "design netlist and drawn sheet already consistent; C7497835 (Sullins SBH11-PBPC-D10-RA-BK) has manufacturer + full part number + datasheet link; C41359944 has no manufacturer/datasheet field; C7501638 is right-angle (弯插); C54582211 is a header without a retrievable Sullins datasheet"
+  },
+  "module_lib_lookup": {
+   "cmd": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py lookup --category connector --q 跨板",
+   "output": "[]",
+   "exit_code": 3,
+   "backfill_executed": false,
+   "note": "電路圖模組庫未命中，J6 屬自建模組；本棒未執行 backfill、未動元件庫"
+  },
+  "readback_file": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_readback_all_pins_z7_v0.1_20261223.md"
+ }
+}

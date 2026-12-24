@@ -1,0 +1,27 @@
+{
+  "page": "60ac0ad7f39f5316",
+  "parts": [
+    {"ref": "J3", "code": "C2680620", "x": 600, "y": 3100, "rot": 0},
+    {"ref": "R11", "code": "C98220", "x": 900, "y": 3200, "rot": 90},
+    {"ref": "R12", "code": "C98220", "x": 900, "y": 3000, "rot": 90}
+  ],
+  "nets": {
+    "J3-2": "SD_D3",
+    "J3-3": "SD_CMD",
+    "J3-4": "SYS_3V3",
+    "J3-5": "SD_CLK",
+    "J3-6": "GND",
+    "J3-7": "SD_D0",
+    "J3-9": "SD_DET",
+    "J3-10": "GND",
+    "R11-1": "SYS_3V3",
+    "R11-2": "SD_D3",
+    "R12-1": "SYS_3V3",
+    "R12-2": "SD_DET"
+  },
+  "nc": ["J3-1", "J3-8"],
+  "power": ["SYS_3V3"],
+  "ground": ["GND"],
+  "external": ["SD_D0", "SD_CMD", "SD_CLK", "SD_DET", "SD_D3"],
+  "notes": "J3 = Wurth 693071010811 (C2680620), 10-pin symbol (pins 1-10) confirmed by sch_draw --pins. Pin function mapping is INFERRED (microSD standard order), NOT verified against a manufacturer pinout. J3-1 (DAT2) and J3-8 (DAT1) are nc because the ESP32-S3 SD bus (SPI mode) uses only CLK/CMD/D0/D3. R11/R12 = 10 kohm (C98220, Tier C habitual value, not in G1)."
+}

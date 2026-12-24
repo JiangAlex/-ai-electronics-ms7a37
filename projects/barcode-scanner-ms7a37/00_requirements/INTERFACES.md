@@ -11,11 +11,13 @@
 
 | 交接物 | 目前版本路徑 | 產出者 | 使用者 | 狀態 | 更新日期 |
 |---|---|---|---|---|---|
-| 腳位表（Pinmux） | （尚未產生） | electronics-agent | firmware、pcb-agent | | |
-| 網表（Netlist） | （尚未產生） | electronics-agent | pcb-agent、firmware | | |
-| EasyEDA 專案 | （尚未產生） | electronics-agent | pcb-agent | | |
-| BOM 草稿 | （尚未產生） | electronics-agent | pcb-agent、manufacturing-agent | | |
+| 腳位表（Pinmux） | `02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md`（§7.1 41 腳逐腳表）＋`02_schematic/drafts/schematic_v0.1_20261223.md`（§5.1 datasheet 逐腳對照） | electronics-agent | firmware、pcb-agent | 草稿（G1 已批准、G2 草稿） | 2026-12-24 |
+| 網路表（Netlist） | `02_schematic/drafts/design_netlist_g2_v0.4_20261224.json`（pins 172／nc 33，meta.status＝已採用） | electronics-agent | pcb-agent、firmware | 草稿（G2 驗收通過、待批准）＝D-029 基準 v0.2（166／34）＋ D-031 C24（＋2）＋ D-035 D1（＋3）＋ D-036 U1-8（＋1），D1 腳號經 EasyEDA 符號實測修正（1=IO1／2=IO2／3=GND）；**已作廢／不得取用**：`design_netlist_g2_v0.1_20261223.json`（174／34，含 J3-11～J3-18，依 D-029 作廢）、`design_netlist_g2_v0.2_20261223.json`（D-029 基準，已被取代）、`design_netlist_g2_v0.3_20261224.json`（172／33，D1 腳號錯誤致 USB 資料線接地短路） | 2026-12-24 |
+| EasyEDA 專案 | `/home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft`（8 頁 Z1～Z7＋P1） | electronics-agent | pcb-agent | 草稿（已讀回；session `bca739a5-d0cc-44d1-9f58-f062f46ac297`，Z1／Z2／Z6 三頁已於第 19 棒重畫） | 2026-12-24 |
+| BOM 草稿 | `02_schematic/drafts/schematic_v0.1_20261223.md`（§9.1 被動元件逐顆＋§9.2 footprint；全板 45 顆元件） | electronics-agent | pcb-agent、manufacturing-agent | 草稿；**全板 BOM 尚未另產獨立檔** | 2026-12-24 |
 | 板框（Board outline） | （尚未產生） | mechanical-agent | pcb-agent | | |
 | PCB 3D（STEP） | （尚未產生） | pcb-agent | mechanical-agent | | |
 | 機構干涉檢查報告 | （尚未產生） | mechanical-agent | pcb-agent、PM | | |
 | 韌體腳位標頭（board_pins.h） | （尚未產生） | firmware | electronics-agent（核對） | | |
+| 韌體介面差異登錄（G2-13） | `02_schematic/drafts/schematic_v0.1_20261223.md`（§10.4） | electronics-agent | firmware | 草稿（GPIO8 釋出、ALRT＝U1-7、I²C 上拉組歸屬自研板側、IO45 保留面板 MOSI、**CHG_STAT＝U1-8（IO15）**，D-036） | 2026-12-24 |
+| ERC 結果 | `02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md`（§3） | electronics-agent | pcb-agent、firmware | 草稿（專案級 `ercTotal` 41／`ercPass` true／error 0／shorted 0，規則僅 `warn:OBJECTOUTSIDESHEET`；bySheet Z1 0、Z2 0、Z3 21、Z4 15、Z5 0、Z6 0、Z7 0、P1 5，合計 41） | 2026-12-24 |

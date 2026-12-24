@@ -15,10 +15,10 @@ metadata:
 
 ## 1. 資料目錄
 
-- 根目錄：`/home/alex_chiang/ai-electronics/`
-- 專案：`/home/alex_chiang/ai-electronics/projects/<project-name>/`
-- 建立新專案：`/home/alex_chiang/ai-electronics/tools/scripts/new_project.sh <project-name>`（名稱只用英數、`-`、`_`）
-- 備份：`/home/alex_chiang/ai-electronics/tools/scripts/backup.sh`
+- 根目錄：`/home/alex_chiang/ai-electronics-ms7a37/`
+- 專案：`/home/alex_chiang/ai-electronics-ms7a37/projects/<project-name>/`
+- 建立新專案：`/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/new_project.sh <project-name>`（名稱只用英數、`-`、`_`）
+- 備份：`/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/backup.sh`
 
 專案目錄與負責人：
 
@@ -45,7 +45,7 @@ metadata:
 2. **邊查邊存**：每查到一項資料，就更新草稿檔，不要等全部查完才寫。
 3. **第 20 次前收尾**：工具呼叫累計到第 20 次時，停止查資料，把目前結果存進草稿，未查到的標「未驗證」。
 4. **失敗兩次就放棄**：同一個網址或 API 連續失敗 2 次，標「未驗證（來源無法取得）」，改查下一項。
-5. **一律使用絕對路徑**：`/home/alex_chiang/ai-electronics/...`。執行環境中的 `~` 不是老闆的家目錄。
+5. **一律使用絕對路徑**：`/home/alex_chiang/ai-electronics-ms7a37/...`。執行環境中的 `~` 不是老闆的家目錄。
 6. 回覆時一定附上草稿檔的完整路徑；若草稿沒有存成功，要明說，不可宣稱完成。
 
 ## 3. 開工前必讀決策紀錄（老闆已確認的決策不得推翻）
@@ -70,6 +70,19 @@ metadata:
 - 內容必須含：目標、要先讀的檔（含 INTERFACES.md 指向的版本，一律絕對路徑）、要產出的檔與路徑（在自己的 `drafts/`）、驗收標準（客觀檢查：ERC、sch_draw 自查、檔案存在）、禁止事項。
 - sub-agent 沒有你的對話記憶；任務單沒寫的東西它不知道。
 
+## 3d. 元件庫與電路模組庫只查 PostgreSQL（2026-12-23，D-008）
+
+共用元件庫的正式資料庫是 PostgreSQL（`ms7a37`）。`shared/metadata/component_library.db`（SQLite）是**過期備份**，沒有 010 之後的資料（例如 G1 選型的 MCP73831、SWPA4030 電感、MAX17048G+T10 等），**不要讀它，也不要用 `python3 -c "import sqlite3"` 或自己寫腳本查它**。查到「庫內沒有」可能只是它過期。
+
+查詢只用這兩個唯讀入口（一律用完整絕對路徑，命令裡不要出現 `./`）：
+- 元件與料號：`python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py parts --code C14879 C2682616`（或 `--q 關鍵字`、`--type resistor`）。命中 exit 0，未命中 exit 3。
+- 電路模組：`python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py lookup --category <分類> [--q 關鍵字]`。
+
+規則：
+- 先查庫；`parts` 未命中才用 `part-lookup` 查 EasyEDA 官方元件庫，且 G1 選型表已寫的 C 編號不用再查。
+- `supplier_parts.pseudo = true`，或 `part-lookup` 結果 `pseudo_code: true`（C99 開頭的編號）是偽編號，不可採購，不得寫進 spec 或 BOM。
+- 不要自己用 `docker run ... psql` 或其他方式連資料庫。新增電路模組只能用 `module_lib.py backfill`（預設只試跑不寫入；只會寫成 `draft`），`--apply` 要先把試跑結果給 PM 看過。新增或修改元件（`components`、`supplier_parts`）不在 Agent 權限內，缺的元件列入「待補元件」交給 PM／老闆。
+
 ## 4. 草稿與正式版
 
 - AI 產出一律是草稿，放在各目錄的 `drafts/`，檔名加日期或版號，例如 `power_tree_v0.2_20261130.md`。
@@ -91,8 +104,8 @@ metadata:
 
 規則：
 1. **誰能批准（2026-12-10 起）：**
-   - **G0–G5：PM（orgarch；MS-7A37 為 orgarch-pm）批准，並向老闆報告。** PM 只能用 terminal 執行 `python3 /home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py pm-approve <專案> <Gx>`；腳本會寫給老闆的報告 `reviews/gate_approval_report_<Gx>_<日期>.md` 並通知群組。PM 不能強制批准（沒有 `--force`）。
-   - **G6（花錢下單）與撤銷批准：只有老闆。** 群組 `@TwPaPa02_bot /gate approve|revoke <專案> <Gx>`，或 `hermes chat --profile orgarch`（MS-7A37 為 `orgarch-pm`）輸入 `!/home/alex_chiang/ai-electronics/tools/scripts/gate_approve.py approve|revoke <專案> <Gx>`。撤銷會把該關與之後已批准的關卡改回「待批准」。老闆也仍可批准 G0–G5。
+   - **G0–G5：PM（orgarch；MS-7A37 為 orgarch-pm）批准，並向老闆報告。** PM 只能用 terminal 執行 `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py pm-approve <專案> <Gx>`；腳本會寫給老闆的報告 `reviews/gate_approval_report_<Gx>_<日期>.md` 並通知群組。PM 不能強制批准（沒有 `--force`）。
+   - **G6（花錢下單）與撤銷批准：只有老闆。** 群組 `@TwPaPa02_bot /gate approve|revoke <專案> <Gx>`，或 `hermes chat --profile orgarch`（MS-7A37 為 `orgarch-pm`）輸入 `!/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py approve|revoke <專案> <Gx>`。撤銷會把該關與之後已批准的關卡改回「待批准」。老闆也仍可批准 G0–G5。
    - **其他 Agent（electronics、pcb、mechanical、manufacturing）不得批准任何關卡，不得執行 gate_approve.py。** 任何 AI 都不得手動把關卡標成「已批准」或「退回」、代填批准人或日期。
    批准會寫入 GATES.md、`logs/gate_approvals.jsonl` 並 git commit；查狀態用 `@TwPaPa02_bot /gate status <專案>`。
    被批准的是 GATES.md 該關「AI 草稿 / 證據」欄列出的檔案（記下雜湊值）。沒有審核包、證據檔案找不到、「待確認事項」沒清空、或前一關沒批准時，批准會被擋下。

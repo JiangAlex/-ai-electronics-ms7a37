@@ -1,0 +1,610 @@
+                                                                                                                  AN5606
+
+                                                                                                            Application note
+
+                         LPS27HHW digital pressure sensor: guidelines for system integration
+
+
+
+Introduction
+The purpose of this application note is to introduce guidelines for the system and hardware integration of the LPS27HHW
+water-resistant pressure sensor in the final application.
+This document does not modify the content of the official datasheet. Please refer to the datasheet for parameter specifications.
+
+
+
+
+AN5606 - Rev 2 - November 2021                                                                                          www.st.com
+For further information contact your local STMicroelectronics sales office.
+                                                                                                                                            AN5606
+                                                                                                                                     System integration
+
+
+
+
+1                System integration
+
+                 The integration of the LPS27HHW pressure sensor in application systems such as portable devices (PDs) like
+                 smartphones, wearable devices, weather stations or industrial tools shall be implemented without compromising
+                 sensor performance. System integration can be done by looking at the main mechanical and geometrical
+                 parameters and the factors that influence the sensor performance and thus optimizing those.
+                 The typical sensor integration scenario for pressure sensors is described in Figure 1 (a) "Pressure sensor
+                 standard integration" where the housing of the sensor has to be designed in order to get as much equivalence as
+                 possible between (Px, Tx), the pressure and temperature conditions of the environment under test, and (Ps, Ts)
+                 that represent the conditions around the sensor sensing area, near the air inlets.
+
+                     Figure 1. Pressure sensor system integration (a) standard pressure sensor, (b) LPS27HHW water-
+                                                        resistant pressure sensor
+
+                       Vent aperture                Environment under test (Px,Tx)
+                                                       Sensor Embodiment
+                                                                                                                      Environment under test (Px, Tx)
+                                                                                     Vent aperture
+
+
+                                                     Dead volume                                     LPS27HHW
+                             Sensing area (Ps,Ts)                                                               Hermetic enclosure     Devices
+                                       Pressure                                                                        PCB
+                                        Sensor                 Device
+                                                    PCB
+
+                            (a) Pressure sensor standard integration                           (b) Water-resistant pressure sensor
+
+
+                 The LPS27HHW is featured as a water-resistant device which means that it can be exposed to water pressure,
+                 recover and maintain the same performance over time. In water-resistant application contexts like smartwatches
+                 and fitness devices, it is a common design practice to have the pressure sensor in communication with the
+                 external environment through one hole and to keep it isolated from the other devices placed in the hermetic
+                 enclosure by means of an appropriate cylinder-shaped housing and the use of an O-ring as indicated in Figure 1
+                 (b). More details are given in the following paragraphs.
+                 In order to get a reliable and consistent measurement, all the parameters involved in the mechanical design must
+                 be dimensioned to provide stability from the air or water overpressure, to get the maximum sensor exposure to
+                 the external environment, and to get the fastest response time, in terms of pressure and temperature, compatible
+                 with the required design specifications.
+                 Any change in the environmental condition under monitoring must be reflected as a sensor-consistent
+                 measurement, as well as fast variations in pressure and temperature. Therefore, the integration design must
+                 guarantee that the environmental conditions match the sensing area conditions not only in “steady-state” (static
+                 conditions) but also in dynamic conditions.
+                 Deviations between the conditions under test and the conditions around the sensing area are also influenced
+                 by sources of heat, like other devices close to the sensing area or the self-heating of the sensor. Changes in
+                 temperature are critical due to the fact that not only the temperature is influenced but, changes in temperature will
+                 also determine pressure deviations and, as a consequence, a slower response of the system.
+                 Based on the considerations above, the design optimization consists of determining:
+                 •     the placement of the sensor in the system
+                 •     the sensor embodiment and housing
+                 •     protection of the sensor in the presence of a harsh environment such as dust, water, or chemical solvents
+                       using a sensor chamber
+                 The above elements are further described in the following sections of this document.
+
+
+
+
+AN5606 - Rev 2                                                                                                                                   page 2/19
+                                                                                                                               AN5606
+                                                                                                                 Mechanical design rules
+
+
+
+
+2                Mechanical design rules
+
+                 For the mechanical design, the main constraints and features to be considered are described below, to provide
+                 a set of basic rules such as good design practices for a successful integration of the sensor in the context of the
+                 final application.
+
+
+2.1              Sensor placement
+                 The placement of the sensor has a direct impact on its performance in terms of proximity to the environment,
+                 means of thermal propagation, and mechanical stress.
+
+
+2.1.1            Exposure to the environment
+                 One key design rule is to maximize the exposure of the pressure sensor with the environment to identify where to
+                 measure pressure and temperature; in other words, the sensor has to be optimally placed in order to react to fast
+                 changes in environmental conditions by providing a reliable measurement following the dynamic of environmental
+                 changes.
+                 The integration design of the pressure sensor clearly impacts the overall response time. Typically the design
+                 target is to match pressure sensor performance as given in the datasheet. The following guidelines are
+                 recommended, with reference to Figure 2. Pressure sensor integration and housing for achieving this objective:
+                 1.   Position the sensor to get the best connection with the environment under test, as close as possible to the
+                      vent aperture.
+                 2.   Large dead volume will increase the response time, with a bigger contribution to the pressure response time;
+                      therefore it is recommended to minimize the volume, trying to shape a tailored housing around the sensor
+                      geometry.
+                 3.   Vent aperture should be as large as possible.
+                 4.   The depth of the vent aperture must be minimized.
+                 As a reference for system integration design, the following figure describes an example of the above
+                 recommendations.
+
+                                                  Figure 2. Pressure sensor integration and housing
+
+                                                     Cylinder shaped housing
+                                                          for LPS27HHW
+                                    O-ring
+                                    for sealing      Housing
+                                                     Aperture                  Environment under test (Px, Tx)
+                                                                                                                 Application
+                                                                                                                 Embodiment
+                                                                           Hermetic
+                                                                           enclosure          Devices
+                                                                             PCB
+
+
+
+
+AN5606 - Rev 2                                                                                                                  page 3/19
+                                                                                                                          AN5606
+                                                                                                                   Sensor placement
+
+
+
+
+2.1.2            O-ring for sealing
+                 In wearable and portable applications, it is necessary to add a sealing mechanism such as an O-ring in order to
+                 avoid that direct water or other liquid can reach the PCB or other areas of the customer application as depicted
+                 in Figure 2. For such applications, the LPS27HHW provides the possibility to seal and protect the embodiment
+                 by placing the O-ring at the groove location (mid part of metal lid). Simulation results show that the surface
+                 contact pressure between an O-ring of 1 mm as diameter and two contact sides (lid of LPS27HHW and plastic
+                 embodiment) is 1.25 MPa by applying the geometries in the figure illustrated below. Therefore the sealing can be
+                 guaranteed until fluidic hydrostatic pressure is less than contact pressure (i.e 10 bar (1 MPa) ≤ 1.25 MPa).
+
+                                  Figure 3. Groove for O-ring, simulation with O-ring applied on LPS27HHW
+
+
+
+
+                 The thickness of the O-ring needs to be sized in order to fit the housing and to apply a sealing force for resisting
+                 to 10 bar fluidic pressure according to the device specification. The following commercial O-ring can be used as a
+                 reference, considering the LPS27HHW package dimension.
+                 •     Inner diameter: 1.8 mm
+                 •     O-ring thickness: 0.5 mm
+                 •     Material of O-ring: NBR (rubber) with 70 hardness
+                 The selection of the O-ring depends on the geometries of the customer application, specifically the cylinder-
+                 shaped housing geometries. The information provided above about the O-ring is exclusively given as general
+                 information, it cannot be considered as qualified for any particular customer application.
+
+
+
+
+AN5606 - Rev 2                                                                                                               page 4/19
+                                                                                                                         AN5606
+                                                                                                                  Sensor placement
+
+
+
+
+2.1.3            Heat propagation
+                 The presence of sources of heat near the sensor can deteriorate the performance by modifying pressure and
+                 temperature measurements as well as generating thermal gradients around the sensing area, affecting the correct
+                 measurement in static and dynamic conditions.
+                 From a physical point of view, these local sources act like a thermal capacitor placed in parallel to the thermal
+                 model of the LPS27HHW and they can contribute to the local temperature that is different from the environmental
+                 temperature.
+                 Depending on the location of the heat sources and the propagation of the heat, we can distinguish the
+                 propagation related to different mechanisms as described below.
+
+                 Convection heat
+                 Local thermal sources around the sensor can modify the pressure and temperature measurement by radiating
+                 heat.
+                 Typical sources are as follows:
+                 •    other sensors and devices close to the pressure sensor
+                 •    power management devices
+                 •    processors and microcontrollers
+                 •    LCD displays that, in particular, provide a significant temperature gradient between the environment and the
+                      dead volume inside the system
+                 Therefore the sensor has to be placed at a correct distance from these sources, and to guarantee the
+                 appropriate isolation, it is recommended to adopt inside the embodiment, insulation structures as illustrated in
+                 Figure 4. Insulation implemented for protecting the sensor from heat. A flexible PCB can be used in order to
+                 distance the pressure sensor from the main board and put the LPS27HHW as close as possible to the external
+                 environment.
+
+                                     Figure 4. Insulation implemented for protecting the sensor from heat
+
+                                                                             Environment under test
+                                              Vent aperture
+
+
+
+
+                                                               PCB
+
+
+
+                                                                                   Device
+
+                                                                     PCB
+                                                    Flex PCB
+                                                                              Thermal insulation
+
+
+
+
+AN5606 - Rev 2                                                                                                              page 5/19
+                                                                                                                          AN5606
+                                                                                                                   Sensor placement
+
+
+
+                 Looking at a section of the sensor housing, Figure 5 shows on the left a correct design with insulation from heat.
+                 The heat source is far from the sensor and a thermal protection structure is placed in the middle. On the right,
+                 a wrong design is shown as an example without a structure to insulate the sensor from the radiant heat coming
+                 from the component nearby.
+
+                 Figure 5. Top view of the sensor housing: on the left a correct design with thermal insulation, on the right
+                                                             a wrong design
+
+
+
+
+                 The solution of a cooling channel is not applicable in the case of water-resistant applications. It is important to
+                 underline that the LPS27HHW has an embedded quadratic compensation that allows minimizing the effect of
+                 temperature in the pressure measurement. In this context the recommended design is just to introduce a thermal
+                 insulation layer but without cooling channel.
+
+                 Conduction heat
+                 Thermal conduction mostly occurs through the metal lines on the PCB and PCB itself.
+                 In order to reduce this effect, we recommend adopting thin metal lines around the sensor, at an appropriate
+                 distance from the sensor and potential heat sources, avoiding metal areas near and under the device.
+                 A good design rule is provided in Figure 6. Good example of sensor placement on the PCB to get the appropriate
+                 isolation from heat sources as an example of a good design, illustrating on the left the positioning of the devices
+                 generating heat placed as far as possible from the sensor.
+
+                     Figure 6. Good example of sensor placement on the PCB to get the appropriate isolation from heat
+                                                               sources
+
+
+
+
+                         Figure 7. Bad example of sensor wiring on the PCB and incorrect placement of the sensor
+
+
+
+
+AN5606 - Rev 2                                                                                                               page 6/19
+                                                                                                                         AN5606
+                                                                                                                  Sensor placement
+
+
+
+                 In Figure 7, the left graphic of the example shows the wrong size of metal lines that have been used. The
+                 bigger dimensions provide a higher level of heat conduction. On the right, the incorrect placement of the sensor,
+                 close to a device generating too much heating deteriorates the performance of the sensor. In both cases of
+                 thermal propagation, the infrared-based thermal analysis of the whole system, running under different operating
+                 conditions, is the right approach for identifying the appropriate placement of the sensor.
+
+
+2.1.4            Mechanical stress
+                 The placement of the sensor shall avoid any mechanical force applied to the sensor, either directly due to an
+                 incorrectly designed mechanical system or manufacturing tolerances or indirectly due to user interaction with the
+                 system as in the case of a wearable or portable device.
+                 In other words, the final assembly must be free of hard shearing contact between the LPS27HHW and the
+                 cylinder of the housing.
+
+                                                   Figure 8. Bad configuration for mechanical stress
+
+
+
+
+                                             PCB                                                   PCB
+
+
+
+
+                 Figure 8 above shows incorrect integration cases where the embodiment structure is directly in contact with the
+                 sensor package causing mechanical stress that can deteriorate the performance of the sensor. Thus a minimal
+                 clearance has to be maintained to avoid any force applied to the sensor by considering manufacturing tolerances.
+                 Mechanical stress should be also considered when the sensor is assembled in the final application. When the
+                 sensor is assembled, it is recommended to position the sensor perpendicularly to avoid any mechanical stress
+                 during assembly. The following figure shows a simple example.
+
+                                       Figure 9. Example of sensor assembly inside of final application
+
+
+
+
+                                       Incorrect way to assemble                   Correct way to assemble
+
+
+
+
+AN5606 - Rev 2                                                                                                              page 7/19
+                                                                                                                           AN5606
+                                                                                                                    Sensor placement
+
+
+
+
+2.1.5            Light exposure
+                 Direct exposure of the sensor to light shall be avoided. Sources of direct light (from the sun, a halogen lamp, etc.)
+                 on the sensor might cause a high offset of the pressure value because materials in the device are sensitive to
+                 light. We recommend that the mechanical design of the application avoid direct light, refer to the example on the
+                 left of a correct design in the following figure.
+
+                                        Figure 10. Example of recommended design to avoid direct light
+
+
+
+
+AN5606 - Rev 2                                                                                                                page 8/19
+                                                                                                                         AN5606
+                                                                                                    Sensor embodiment and housing
+
+
+
+
+2.2              Sensor embodiment and housing
+                 The sensor housing in the system shall match as much as possible the recommendations previously highlighted
+                 for the sensor placement.
+                 The following guideline of the housing dimensions according to the LPS27HHW mechanical dimensions supports
+                 10 bar water pressure proofing and minimizes the mechanical damage to the sensor during assembly or after
+                 assembly.
+
+                                         Figure 11. Example of good sensor embodiment and housing
+
+
+
+
+                 However, it is a reference for one example and the housing design can be optimized depending on the
+                 mechanical design of the target application. The sensor's mechanical dimensions and O-ring selection must
+                 be considered accordingly.
+                 Furthermore, in case the sensor on the FPCB module is tightened by screws during assembly in the final
+                 application, it needs to be done carefully to avoid strain and stress on the FPCB. If not, this could cause the
+                 land pad to move off the sensor package which can be caused by strain and stress on the FPCB as shown in
+                 Figure 12 below.
+                 A thicker metal plate behind the FPCB can be helpful to reduce the strain and stress on the FPCB or a
+                 mechanical design of the housing might be needed to avoid tightening the sensor module with screws.
+
+
+
+
+AN5606 - Rev 2                                                                                                              page 9/19
+                                                                                                                              AN5606
+                                                                                                                       Sensor protection
+
+
+
+                                          Figure 12. Example of strain and stress to PCB during assembly
+
+
+
+
+                  (a)   No strain or stress before screwing for assembly     (b) Strain and stress from screwing to impact land
+
+
+
+
+2.3              Sensor protection
+                 An optional filter can be adopted in order to protect the sensor from dust or chemical solvent in the presence of a
+                 harsh environment. The key parameter for this kind of implementation is the appropriate choice of the membrane
+                 according to the customer design requirements and taking into account that the membrane material may cause a
+                 slower response time, in particular in terms of pressure response time.
+
+
+
+
+AN5606 - Rev 2                                                                                                                    page 10/19
+                                                                                                                        AN5606
+                                                                     Reference Design: integration and housing on a portable device
+
+
+
+
+3                Reference Design: integration and housing on a portable device
+
+                 The example below describes how the placement of the sensor is implemented by following the basic rules
+                 described in this document; in other words, by mounting the sensor as far as possible from the main sources of
+                 heat present on the board like the display LDO and microcontroller that represent the more critical heat sources.
+                 Figure 13. Integration of the LPS27HHW in a sensor chamber with vent apertures illustrates the integration of the
+                 sensor in a sensor chamber insulated from heat and with one vent aperture sealed by an O-ring.
+
+                              Figure 13. Integration of the LPS27HHW in a sensor chamber with vent apertures
+
+
+                          Devices generating                                                              Thermal
+                          heat placed out of the                                                          insulation
+                          sensing area
+                                                                                                           Vent apertures
+                                                                                                           with membrane
+
+
+
+
+                                                                   Thin metal lines
+
+
+
+
+AN5606 - Rev 2                                                                                                            page 11/19
+                                                                                                                          AN5606
+                                                                                                                         Handling tip
+
+
+
+
+4                Handling tip
+
+                 Considering the package structure of LPS27HHW, it is strongly recommended to use a plastic wide-tip tweezer
+                 to handle the device during evaluation in the lab or production in the customer's manufacturing facility. A tweezer
+                 with a recommended tip width of 2.3 mm needs to be used to avoid mechanical damage to the inside of the
+                 device during handling and use in production at the customer's site as well.
+                 The recommended tweezer dimension is indicated in the following figure, along with the LPS27HHW package
+                 dimensions.
+
+                    Figure 14. Recommended use of tweezers to avoid mechanical stress to LPS27HHW during handling
+
+
+
+
+                     Recommended tweezer tip dimension                 Tip cannot enter through-hole to touch or damage device
+
+
+
+
+AN5606 - Rev 2                                                                                                              page 12/19
+                                                                                                                  AN5606
+                                                                                    Accuracy over the pressure operating range
+
+
+
+
+5                Accuracy over the pressure operating range
+
+                 The LPS27HHW datasheet specifies the full accuracy operating range from 260 mbar to 1260 mbar. The absolute
+                 accuracy variation in the range from 1200 mbar to 2 bar is indicated in the graph below (Figure 15) as the
+                 average of a relevant number of samples and the output of pressure on LPS27HHW has up to 2048 hPa with a
+                 large pressure accuracy error as indicated in the figure below.
+
+                                   Figure 15. LPS27HHW absolute accuracy up to 2 bar (4 sigma) at 20 °C
+
+
+
+
+AN5606 - Rev 2                                                                                                       page 13/19
+                                                                                                                        AN5606
+                                                                                                    Robustness to corrosive agents
+
+
+
+
+6                Robustness to corrosive agents
+
+                 The LPS27HHW was evaluated against swimming pool and sea water to be similar to the applicative scenario.
+                 Hot chlorine, bromine, and salt water tests were run on the LPS27HHW which showed high stability, with no
+                 impact on accuracy or other performance issues (see Figure 16). Specifically, the testing protocol was 34 cycles
+                 (34 days) where each cycle was composed of an immersion for 6 hours in each water condition and the next 18
+                 hours dried in a climatic chamber @ 60 °C, 60% rH.
+                 Further tests with detergent water (commercial shampoo, hand soap) were performed, demonstrating the
+                 robustness of the LPS27HHW to these kinds of potential corrosive agents as well.
+
+                                          Figure 16. Chlorine, bromine, saltwater and detergent tests
+
+
+
+
+AN5606 - Rev 2                                                                                                            page 14/19
+                                                                                                                         AN5606
+                                                                                    Robustness to high air overpressure stress tests
+
+
+
+
+7                Robustness to high air overpressure stress tests
+
+                 The LPS27HHW was submitted to 40 test cycles where each cycle was 10 minutes at 10 bar air overpressure
+                 and 10 minutes of ambient pressure, and the device demonstrated robustness under these particular conditions.
+                 Devices under test were immersed in water during tests in order to observe potential leakage as bubble
+                 formations (Figure 17). Further tests were run on the water resistance specification (15 bar) and again the device
+                 showed no failures.
+
+                                         Figure 17. LPS27HHW immersed in water for air overpressure
+
+
+
+
+AN5606 - Rev 2                                                                                                             page 15/19
+                                                                                  AN5606
+
+
+
+Revision history
+
+                                     Table 1. Document revision history
+
+                    Date       Version                                  Changes
+
+                 19-Aug-2021     1       Initial release
+                 08-Nov-2021     2       Updated Section 2.1.5 Light exposure
+
+
+
+
+AN5606 - Rev 2                                                                     page 16/19
+                                                                                                                                                       AN5606
+                                                                                                                                                          Contents
+
+
+
+
+Contents
+1        System integration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .2
+2        Mechanical design rules . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+        2.1         Sensor placement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+                    2.1.1         Exposure to the environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+
+                    2.1.2         O-ring for sealing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+
+                    2.1.3         Heat propagation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+                    2.1.4         Mechanical stress . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+
+                    2.1.5         Light exposure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+
+        2.2         Sensor embodiment and housing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+        2.3         Sensor protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+
+3        Reference Design: integration and housing on a portable device . . . . . . . . . . . . . . . . . .11
+4        Handling tip . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .12
+5        Accuracy over the pressure operating range . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .13
+6        Robustness to corrosive agents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .14
+7        Robustness to high air overpressure stress tests . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .15
+Revision history . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .16
+Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .17
+List of figures. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .18
+
+
+
+
+AN5606 - Rev 2                                                                                                                                            page 17/19
+                                                                                                                                                             AN5606
+                                                                                                                                                          List of figures
+
+
+
+
+List of figures
+Figure 1.        Pressure sensor system integration (a) standard pressure sensor, (b) LPS27HHW water-resistant pressure
+                 sensor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Figure 2.        Pressure sensor integration and housing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+Figure 3.        Groove for O-ring, simulation with O-ring applied on LPS27HHW . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Figure 4.        Insulation implemented for protecting the sensor from heat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+Figure 5.        Top view of the sensor housing: on the left a correct design with thermal insulation, on the right a wrong design . 6
+Figure 6.        Good example of sensor placement on the PCB to get the appropriate isolation from heat sources . . . . . . . . . . 6
+Figure 7.        Bad example of sensor wiring on the PCB and incorrect placement of the sensor . . . . . . . . . . . . . . . . . . . . . . 6
+Figure 8.        Bad configuration for mechanical stress . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Figure 9.        Example of sensor assembly inside of final application . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Figure 10.       Example of recommended design to avoid direct light . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Figure 11.       Example of good sensor embodiment and housing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+Figure 12.       Example of strain and stress to PCB during assembly . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+Figure 13.       Integration of the LPS27HHW in a sensor chamber with vent apertures . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Figure 14.       Recommended use of tweezers to avoid mechanical stress to LPS27HHW during handling . . . . . . . . . . . . . . 12
+Figure 15.       LPS27HHW absolute accuracy up to 2 bar (4 sigma) at 20 °C . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+Figure 16.       Chlorine, bromine, saltwater and detergent tests . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+Figure 17.       LPS27HHW immersed in water for air overpressure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+
+
+
+
+AN5606 - Rev 2                                                                                                                                                  page 18/19
+                                                                                                                                                   AN5606
+
+
+
+
+                                                     IMPORTANT NOTICE – PLEASE READ CAREFULLY
+STMicroelectronics NV and its subsidiaries (“ST”) reserve the right to make changes, corrections, enhancements, modifications, and improvements to ST
+products and/or to this document at any time without notice. Purchasers should obtain the latest relevant information on ST products before placing orders. ST
+products are sold pursuant to ST’s terms and conditions of sale in place at the time of order acknowledgement.
+Purchasers are solely responsible for the choice, selection, and use of ST products and ST assumes no liability for application assistance or the design of
+Purchasers’ products.
+No license, express or implied, to any intellectual property right is granted by ST herein.
+Resale of ST products with provisions different from the information set forth herein shall void any warranty granted by ST for such product.
+ST and the ST logo are trademarks of ST. For additional information about ST trademarks, please refer to www.st.com/trademarks. All other product or service
+names are the property of their respective owners.
+Information in this document supersedes and replaces information previously supplied in any prior versions of this document.
+                                                         © 2021 STMicroelectronics – All rights reserved
+
+
+
+
+AN5606 - Rev 2                                                                                                                                       page 19/19
+

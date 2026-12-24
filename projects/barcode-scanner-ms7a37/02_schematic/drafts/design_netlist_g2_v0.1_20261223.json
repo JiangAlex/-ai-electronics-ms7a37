@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "project": "barcode-scanner-ms7a37",
+  "gate": "G2",
+  "version": "v0.2",
+  "date": "2026-12-23",
+  "author": "ms7a37-rd",
+  "basis": "G1 approved 2026-12-23 (g1_circuit_architecture_v0.1_20261221.md §7.1 pin baseline, g1_part_selection_v0.1_20261221.md part numbers)",
+  "note": "Every pin of every part is either in pins (with a net name) or in nc. No third state. v0.2 (2026-12-23): 依老闆裁示 D-028 與修正單 logs/dispatch/g2_z1_fix_inductor_v0.1_20261223.md，U3 (TPS63020) 之電感接法由「雙電感（VBAT→L1→IND_L1、L2→SYS_3V3）」改為單顆電感接在 IC 的 L1 腳（8、9）與 L2 腳（6、7）之間：L1-1=IND_L1、L1-2=IND_L2，刪除 L2（2 腳），VBAT 與 SYS_3V3 不再經過電感。依據：TI SLVS916I tps63020_ds.txt 行 52-60、行 726-732（典型電路 L1 1.5 µH 接於 L1/L2 之間）、行 247-248（腳位表）。pins 176→174 筆，nc 34 筆不變。"
+ },
+ "pins": {
+  "U1-1": "GND", "U1-2": "SYS_3V3", "U1-3": "EN_MCU", "U1-4": "TOUCH_INT",
+  "U1-5": "BL_PWM", "U1-6": "TOUCH_RST", "U1-7": "ALRT", "U1-9": "SD_D0",
+  "U1-10": "SD_CMD", "U1-11": "SCAN_TRIG_ESP", "U1-13": "USB_DM", "U1-14": "USB_DP",
+  "U1-18": "I2C_SCL", "U1-19": "I2C_SDA", "U1-22": "SD_CLK", "U1-23": "SD_D3",
+  "U1-26": "PANEL_MOSI", "U1-27": "BOOT", "U1-32": "PANEL_RST", "U1-33": "PANEL_SCLK",
+  "U1-34": "PANEL_DC", "U1-35": "PANEL_CS", "U1-36": "SCAN_TX_DIV", "U1-37": "SCAN_TX_ESP",
+  "U1-40": "GND", "U1-41": "GND",
+
+  "U2-1": "CHG_STAT", "U2-2": "GND", "U2-3": "VBAT", "U2-4": "USB_VBUS", "U2-5": "CHG_PROG",
+
+  "U3-1": "VBAT", "U3-2": "GND", "U3-3": "FB", "U3-4": "SYS_3V3", "U3-5": "SYS_3V3",
+  "U3-6": "IND_L2", "U3-7": "IND_L2", "U3-8": "IND_L1", "U3-9": "IND_L1",
+  "U3-10": "VBAT", "U3-11": "VBAT", "U3-12": "VBAT", "U3-13": "GND",
+  "U3-15": "GND",
+
+  "U4-1": "GND", "U4-3": "VBAT_RAW", "U4-4": "GND", "U4-5": "ALRT", "U4-6": "GND",
+  "U4-7": "I2C_SCL", "U4-8": "I2C_SDA", "U4-9": "GND",
+
+  "L1-1": "IND_L1", "L1-2": "IND_L2",
+
+  "R1-1": "SYS_3V3", "R1-2": "FB",
+  "R2-1": "FB", "R2-2": "GND",
+  "R3-1": "SYS_3V3", "R3-2": "BOOT",
+  "R4-1": "SYS_3V3", "R4-2": "EN_MCU",
+  "R5-1": "SYS_3V3", "R5-2": "ALRT",
+  "R6-1": "SYS_3V3", "R6-2": "I2C_SDA",
+  "R7-1": "SYS_3V3", "R7-2": "I2C_SCL",
+  "R8-1": "SCAN_TRIG_ESP", "R8-2": "SCAN_TRIG",
+  "R9-1": "SCAN_TX", "R9-2": "SCAN_TX_DIV",
+  "R10-1": "SCAN_TX_DIV", "R10-2": "GND",
+  "R11-1": "SYS_3V3", "R11-2": "SD_D3",
+  "R12-1": "SYS_3V3", "R12-2": "SD_DET",
+  "R13-1": "USB_CC1", "R13-2": "GND",
+  "R14-1": "USB_CC2", "R14-2": "GND",
+  "R15-1": "SYS_3V3", "R15-2": "CHG_STAT",
+  "R16-1": "CHG_PROG", "R16-2": "GND",
+
+  "C10-1": "VBAT", "C10-2": "GND",
+  "C11-1": "VBAT", "C11-2": "GND",
+  "C12-1": "GND", "C12-2": "SYS_3V3",
+  "C13-1": "GND", "C13-2": "SYS_3V3",
+  "C14-1": "VBAT", "C14-2": "GND",
+  "C15-1": "SYS_3V3", "C15-2": "GND",
+  "C16-1": "SYS_3V3", "C16-2": "GND",
+  "C17-1": "VBAT_RAW", "C17-2": "GND",
+  "C18-1": "SYS_3V3", "C18-2": "GND",
+  "C19-1": "SYS_3V3", "C19-2": "GND",
+  "C20-1": "SYS_3V3", "C20-2": "GND",
+  "C21-1": "SYS_3V3", "C21-2": "GND",
+  "C22-1": "USB_VBUS", "C22-2": "GND",
+  "C23-1": "SYS_3V3", "C23-2": "GND",
+
+  "J2-1": "SYS_3V3", "J2-2": "GND", "J2-3": "SCAN_TX", "J2-4": "SCAN_TX_ESP", "J2-5": "SCAN_TRIG",
+  "J3-2": "SD_D3", "J3-3": "SD_CMD", "J3-4": "SYS_3V3", "J3-5": "SD_CLK", "J3-6": "GND",
+  "J3-7": "SD_D0", "J3-9": "SD_DET", "J3-10": "GND", "J3-11": "GND", "J3-12": "GND",
+  "J3-13": "GND", "J3-14": "GND", "J3-15": "GND", "J3-16": "GND", "J3-17": "GND", "J3-18": "GND",
+  "J4-A1B12": "GND", "J4-A4B9": "USB_VBUS", "J4-A5": "USB_CC1", "J4-A6": "USB_DP",
+  "J4-A7": "USB_DM", "J4-B1A12": "GND", "J4-B4A9": "USB_VBUS", "J4-B5": "USB_CC2",
+  "J4-B6": "USB_DP", "J4-B7": "USB_DM", "J4-13": "GND", "J4-14": "GND", "J4-15": "GND", "J4-16": "GND",
+  "J5-1": "VBAT_RAW", "J5-2": "GND",
+  "J6-1": "SYS_3V3", "J6-2": "GND", "J6-3": "PANEL_SCLK", "J6-4": "PANEL_MOSI",
+  "J6-5": "PANEL_CS", "J6-6": "PANEL_DC", "J6-7": "PANEL_RST", "J6-8": "BL_PWM",
+  "J6-9": "I2C_SDA", "J6-10": "I2C_SCL", "J6-11": "TOUCH_INT", "J6-12": "TOUCH_RST",
+  "J6-13": "GND", "J6-14": "GND",
+
+  "SW1-1": "VBAT_RAW", "SW1-2": "VBAT", "SW1-3": "VBAT_RAW", "SW1-4": "VBAT",
+  "SW2-1": "BOOT", "SW2-2": "GND",
+  "SW3-1": "EN_MCU", "SW3-2": "GND"
+ },
+ "nc": [
+  "U3-14",
+  "U4-2",
+  "J2-6", "J2-7", "J2-8", "J2-9", "J2-10", "J2-11", "J2-12",
+  "J3-1", "J3-8",
+  "J4-A8", "J4-B8",
+  "J6-15", "J6-16", "J6-17", "J6-18", "J6-19", "J6-20",
+  "U1-8", "U1-12", "U1-15", "U1-16", "U1-17", "U1-20", "U1-21",
+  "U1-24", "U1-25", "U1-28", "U1-29", "U1-30", "U1-31", "U1-38", "U1-39"
+ ]
+}

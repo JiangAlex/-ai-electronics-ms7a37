@@ -1,0 +1,15 @@
+{
+  "module_key": "other.led_indicator_driver",
+  "name": "LED Indicator Driver (S8050 NPN)",
+  "category": "other",
+  "description": "Single NPN transistor stage for the LED power/status indicator (DLED). Source: BOM row Q3 (pg_export/bom_items.psv id 5), component MDD-S8050 (SOT-23, C139514). BOM note records that DLED implementation is still an open decision (Q-E11) and that the reference designator will be renumbered at G2 (Q-E5), and the LED itself (R series + LED) is not in the BOM, so this module contains the transistor only. Base resistor value and LED series limit resistor value are 未驗證 / TBD (G2 pending).",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "CTRL", "direction": "in", "net_type": "signal", "description": "MCU GPIO driving the NPN base (via base resistor, value 未驗證 / TBD at G2)"},
+    {"port_name": "LED_DRV", "direction": "out", "net_type": "pwr", "description": "LED cathode drive node (LED + series limit resistor 未驗證 / not yet in BOM)"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Emitter reference"}
+  ],
+  "components": [
+    {"component_key": "MDD-S8050", "refdes": "Q3", "quantity": 1, "role": "transistor", "value": "-", "notes": "NPN SOT-23, C139514; DLED implementation still open (Q-E11), refdes to be renumbered at G2 (Q-E5)"}
+  ]
+}

@@ -1,0 +1,746 @@
+{
+ "time": "2026-12-24T20:18:56",
+ "session": "bca739a5-d0cc-44d1-9f58-f062f46ac297",
+ "page": "c1677f317d802079",
+ "tool": "tools/easyeda/check.js via sch_check.py",
+ "netlist": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+ "diffs": [],
+ "notes": [
+  "J5-3：依 D-033 不列於網表（讀回 空），不列為差異",
+  "J5-4：依 D-033 不列於網表（讀回 空），不列為差異",
+  "IND_L2 在圖上沒有網路標籤（EasyEDA 自動命名 $1N112），連線正確：L1-2、U3-6、U3-7",
+  "IND_L1 在圖上沒有網路標籤（EasyEDA 自動命名 $1N113），連線正確：L1-1、U3-8、U3-9",
+  "CHG_PROG 在圖上沒有網路標籤（EasyEDA 自動命名 $6N65），連線正確：R16-1、U2-5"
+ ],
+ "readback": {
+  "consistent": "ok",
+  "pinNets": {
+   "J5-1": "VBAT_RAW",
+   "J5-2": "GND",
+   "J5-3": "",
+   "J5-4": "",
+   "SW1-1": "VBAT_RAW",
+   "SW1-2": "VBAT",
+   "SW1-3": "VBAT_RAW",
+   "SW1-4": "VBAT",
+   "U3-1": "VBAT",
+   "U3-2": "GND",
+   "U3-3": "FB",
+   "U3-4": "SYS_3V3",
+   "U3-5": "SYS_3V3",
+   "U3-6": "$1N112",
+   "U3-7": "$1N112",
+   "U3-8": "$1N113",
+   "U3-9": "$1N113",
+   "U3-10": "VBAT",
+   "U3-11": "VBAT",
+   "U3-12": "VBAT",
+   "U3-13": "GND",
+   "U3-14": "",
+   "U3-15": "GND",
+   "L1-1": "$1N113",
+   "L1-2": "$1N112",
+   "R1-1": "SYS_3V3",
+   "R1-2": "FB",
+   "R2-1": "FB",
+   "R2-2": "GND",
+   "C10-1": "VBAT",
+   "C10-2": "GND",
+   "C11-1": "VBAT",
+   "C11-2": "GND",
+   "C14-1": "VBAT",
+   "C14-2": "GND",
+   "C12-1": "GND",
+   "C12-2": "SYS_3V3",
+   "C13-1": "GND",
+   "C13-2": "SYS_3V3",
+   "C24-1": "GND",
+   "C24-2": "SYS_3V3",
+   "C15-1": "SYS_3V3",
+   "C15-2": "GND",
+   "C16-1": "SYS_3V3",
+   "C16-2": "GND",
+   "C18-1": "SYS_3V3",
+   "C18-2": "GND",
+   "C19-1": "SYS_3V3",
+   "C19-2": "GND",
+   "C20-1": "SYS_3V3",
+   "C20-2": "GND",
+   "C21-1": "SYS_3V3",
+   "C21-2": "GND",
+   "U1-1": "GND",
+   "U1-2": "SYS_3V3",
+   "U1-3": "EN_MCU",
+   "U1-4": "TOUCH_INT",
+   "U1-5": "BL_PWM",
+   "U1-6": "TOUCH_RST",
+   "U1-7": "ALRT",
+   "U1-8": "CHG_STAT",
+   "U1-9": "SD_D0",
+   "U1-10": "SD_CMD",
+   "U1-11": "SCAN_TRIG_ESP",
+   "U1-12": "",
+   "U1-13": "USB_DM",
+   "U1-14": "USB_DP",
+   "U1-15": "",
+   "U1-16": "",
+   "U1-17": "",
+   "U1-18": "I2C_SCL",
+   "U1-19": "I2C_SDA",
+   "U1-20": "",
+   "U1-21": "",
+   "U1-22": "SD_CLK",
+   "U1-23": "SD_D3",
+   "U1-24": "",
+   "U1-25": "",
+   "U1-26": "PANEL_MOSI",
+   "U1-27": "BOOT",
+   "U1-28": "",
+   "U1-29": "",
+   "U1-30": "",
+   "U1-31": "",
+   "U1-32": "PANEL_RST",
+   "U1-33": "PANEL_SCLK",
+   "U1-34": "PANEL_DC",
+   "U1-35": "PANEL_CS",
+   "U1-36": "SCAN_TX_DIV",
+   "U1-37": "SCAN_TX_ESP",
+   "U1-38": "",
+   "U1-39": "",
+   "U1-40": "GND",
+   "U1-41": "GND",
+   "R3-1": "SYS_3V3",
+   "R3-2": "BOOT",
+   "SW2-1": "BOOT",
+   "SW2-2": "GND",
+   "R4-1": "SYS_3V3",
+   "R4-2": "EN_MCU",
+   "SW3-1": "EN_MCU",
+   "SW3-2": "GND",
+   "C23-1": "SYS_3V3",
+   "C23-2": "GND",
+   "U4-1": "GND",
+   "U4-2": "",
+   "U4-3": "VBAT_RAW",
+   "U4-4": "GND",
+   "U4-5": "ALRT",
+   "U4-6": "GND",
+   "U4-7": "I2C_SCL",
+   "U4-8": "I2C_SDA",
+   "U4-9": "GND",
+   "C17-1": "VBAT_RAW",
+   "C17-2": "GND",
+   "R5-1": "SYS_3V3",
+   "R5-2": "ALRT",
+   "R6-1": "SYS_3V3",
+   "R6-2": "I2C_SDA",
+   "R7-1": "SYS_3V3",
+   "R7-2": "I2C_SCL",
+   "J2-1": "SYS_3V3",
+   "J2-2": "GND",
+   "J2-3": "SCAN_TX",
+   "J2-4": "SCAN_TX_ESP",
+   "J2-5": "SCAN_TRIG",
+   "J2-6": "",
+   "J2-7": "",
+   "J2-8": "",
+   "J2-9": "",
+   "J2-10": "",
+   "J2-11": "",
+   "J2-12": "",
+   "R9-1": "SCAN_TX",
+   "R9-2": "SCAN_TX_DIV",
+   "R10-1": "SCAN_TX_DIV",
+   "R10-2": "GND",
+   "R8-1": "SCAN_TRIG_ESP",
+   "R8-2": "SCAN_TRIG",
+   "J3-1": "",
+   "J3-2": "SD_D3",
+   "J3-3": "SD_CMD",
+   "J3-4": "SYS_3V3",
+   "J3-5": "SD_CLK",
+   "J3-6": "GND",
+   "J3-7": "SD_D0",
+   "J3-8": "",
+   "J3-9": "SD_DET",
+   "J3-10": "GND",
+   "R11-1": "SYS_3V3",
+   "R11-2": "SD_D3",
+   "R12-1": "SYS_3V3",
+   "R12-2": "SD_DET",
+   "J4-13": "GND",
+   "J4-14": "GND",
+   "J4-15": "GND",
+   "J4-16": "GND",
+   "J4-B8": "",
+   "J4-B7": "USB_DM",
+   "J4-B6": "USB_DP",
+   "J4-B5": "USB_CC2",
+   "J4-B4A9": "USB_VBUS",
+   "J4-B1A12": "GND",
+   "J4-A8": "",
+   "J4-A7": "USB_DM",
+   "J4-A6": "USB_DP",
+   "J4-A5": "USB_CC1",
+   "J4-A4B9": "USB_VBUS",
+   "J4-A1B12": "GND",
+   "U2-1": "CHG_STAT",
+   "U2-2": "GND",
+   "U2-3": "VBAT",
+   "U2-4": "USB_VBUS",
+   "U2-5": "$6N65",
+   "R13-1": "USB_CC1",
+   "R13-2": "GND",
+   "R14-1": "USB_CC2",
+   "R14-2": "GND",
+   "R15-1": "SYS_3V3",
+   "R15-2": "CHG_STAT",
+   "R16-1": "$6N65",
+   "R16-2": "GND",
+   "C22-1": "USB_VBUS",
+   "C22-2": "GND",
+   "D1-1": "USB_DM",
+   "D1-2": "USB_DP",
+   "D1-3": "GND",
+   "J6-1": "SYS_3V3",
+   "J6-2": "GND",
+   "J6-3": "PANEL_SCLK",
+   "J6-4": "PANEL_MOSI",
+   "J6-5": "PANEL_CS",
+   "J6-6": "PANEL_DC",
+   "J6-7": "PANEL_RST",
+   "J6-8": "BL_PWM",
+   "J6-9": "I2C_SDA",
+   "J6-10": "I2C_SCL",
+   "J6-11": "TOUCH_INT",
+   "J6-12": "TOUCH_RST",
+   "J6-13": "GND",
+   "J6-14": "GND",
+   "J6-15": "",
+   "J6-16": "",
+   "J6-17": "",
+   "J6-18": "",
+   "J6-19": "",
+   "J6-20": ""
+  },
+  "parts": [
+   {
+    "ref": "J5",
+    "code": "C2842697",
+    "mpn": "PH2.0 卧贴连接器 2P"
+   },
+   {
+    "ref": "SW1",
+    "code": "C55200589",
+    "mpn": "HX 3x4x2.5-PA-4N push button switch"
+   },
+   {
+    "ref": "U3",
+    "code": "C15483",
+    "mpn": "TPS63020DSJR"
+   },
+   {
+    "ref": "L1",
+    "code": "C316358",
+    "mpn": "SWPA4030S1R5MT"
+   },
+   {
+    "ref": "R1",
+    "code": "C105578",
+    "mpn": "RC0603FR-071ML"
+   },
+   {
+    "ref": "R2",
+    "code": "C123419",
+    "mpn": "RC0603FR-07180KL"
+   },
+   {
+    "ref": "C10",
+    "code": "C77073",
+    "mpn": "GRM21BR61A106KE19L"
+   },
+   {
+    "ref": "C11",
+    "code": "C77073",
+    "mpn": "GRM21BR61A106KE19L"
+   },
+   {
+    "ref": "C14",
+    "code": "C54916820",
+    "mpn": "CC0805X5R10V106MN"
+   },
+   {
+    "ref": "C12",
+    "code": "C19704",
+    "mpn": "22uF ±20% 10V"
+   },
+   {
+    "ref": "C13",
+    "code": "C19704",
+    "mpn": "22uF ±20% 10V"
+   },
+   {
+    "ref": "C24",
+    "code": "C19704",
+    "mpn": "22uF ±20% 10V"
+   },
+   {
+    "ref": "C15",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "C16",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "C18",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "C19",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "C20",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "C21",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "U1",
+    "code": "C2913202",
+    "mpn": "ESP32-S3-WROOM-1-N16R8"
+   },
+   {
+    "ref": "R3",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "SW2",
+    "code": "C49234125",
+    "mpn": "HX-3x6x2.5-X SMD tact Switch"
+   },
+   {
+    "ref": "R4",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "SW3",
+    "code": "C49234125",
+    "mpn": "HX-3x6x2.5-X SMD tact Switch"
+   },
+   {
+    "ref": "C23",
+    "code": "C77073",
+    "mpn": "GRM21BR61A106KE19L"
+   },
+   {
+    "ref": "U4",
+    "code": "C2682616",
+    "mpn": "MAX17048G+T10"
+   },
+   {
+    "ref": "C17",
+    "code": "C1591",
+    "mpn": "CL10B104KB8NNNC"
+   },
+   {
+    "ref": "R5",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "R6",
+    "code": "C114662",
+    "mpn": "RC0603FR-072K2L"
+   },
+   {
+    "ref": "R7",
+    "code": "C114662",
+    "mpn": "RC0603FR-072K2L"
+   },
+   {
+    "ref": "J2",
+    "code": "C55020531",
+    "mpn": "AM-PM2.54-V10-1*12P"
+   },
+   {
+    "ref": "R9",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "R10",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "R8",
+    "code": "C22548",
+    "mpn": "RC0603FR-071KL"
+   },
+   {
+    "ref": "J3",
+    "code": "C2680620",
+    "mpn": "693071010811"
+   },
+   {
+    "ref": "R11",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "R12",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "J4",
+    "code": "C7469031",
+    "mpn": "USB616FC-C2014208"
+   },
+   {
+    "ref": "U2",
+    "code": "C14879",
+    "mpn": "MCP73831T-2ATI/OT"
+   },
+   {
+    "ref": "R13",
+    "code": "C105580",
+    "mpn": "RC0603FR-075K1L"
+   },
+   {
+    "ref": "R14",
+    "code": "C105580",
+    "mpn": "RC0603FR-075K1L"
+   },
+   {
+    "ref": "R15",
+    "code": "C98220",
+    "mpn": "RC0603FR-0710KL"
+   },
+   {
+    "ref": "R16",
+    "code": "C114662",
+    "mpn": "RC0603FR-072K2L"
+   },
+   {
+    "ref": "C22",
+    "code": "C162418",
+    "mpn": "GRM21BR61E475MA12L"
+   },
+   {
+    "ref": "D1",
+    "code": "C1855726",
+    "mpn": "TPD2E2U06DCKR"
+   },
+   {
+    "ref": "J6",
+    "code": "C7497835",
+    "mpn": "SBH11-PBPC-D10-RA-BK"
+   }
+  ],
+  "ercPass": true,
+  "ercCount": 41,
+  "shorted": 0,
+  "erc": [
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "VBAT_RAW"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "USB_VBUS"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SYS_3V3"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "VBAT"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "C17"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R5"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R6"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R7"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "U4"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SYS_3V3"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N1"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "VBAT_RAW"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "ALRT"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "I2C_SCL"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "I2C_SDA"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N9"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N10"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N11"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N12"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$3N13"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R9"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R10"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "R8"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "J2"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SYS_3V3"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "GND"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SCAN_TX"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SCAN_TRIG"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SCAN_TX_DIV"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$4N5"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SCAN_TX_ESP"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "SCAN_TRIG_ESP"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$4N8"
+    ]
+   },
+   {
+    "type": "warn",
+    "rule": "OBJECTOUTSIDESHEET",
+    "items": [
+     "$4N9"
+    ]
+   }
+  ]
+ }
+}

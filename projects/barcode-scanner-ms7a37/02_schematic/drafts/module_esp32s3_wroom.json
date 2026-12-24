@@ -1,0 +1,16 @@
+{
+  "module_key": "mcu.esp32s3_wroom",
+  "name": "Main MCU Module (ESP32-S3-WROOM-1-N16R8)",
+  "category": "mcu_core",
+  "description": "Main controller module Espressif ESP32-S3-WROOM-1-N16R8 (SMD-76P, 16 MB flash / 8 MB Octal PSRAM, on-board antenna). IO35/36/37 unusable (Octal PSRAM), IO47/48 unusable (Flash). Source: BOM row U1 (bom_items.psv id 1). Under D-026 the Waveshare 2.8 inch touch panel board is used as-is; per G1 section 1.3 option A this module remains the only main controller of the self-developed board.",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "SYS_3V3", "direction": "in", "net_type": "pwr", "description": "3.3 V module supply"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Common ground"},
+    {"port_name": "IO", "direction": "bidir", "net_type": "signal", "description": "General GPIO bank (I2C SDA 11 / SCL 10, SD_MMC 14/17/16/21, scan UART 44/43/TRIG 18, boot GPIO0)"},
+    {"port_name": "EN", "direction": "in", "net_type": "signal", "description": "Enable input, must not be left floating (10k pull-up + RESET switch), pin 3"}
+  ],
+  "components": [
+    {"component_key": "ESPRESSIF-ESP32-S3-WROOM-1-N16R8", "refdes": "U1", "quantity": 1, "role": "mcu_module", "value": "-", "notes": "SMD-76P 25.5x18 mm, Wi-Fi + BLE 5, C2913202; module-based antenna, no external antenna (D-018)"}
+  ]
+}

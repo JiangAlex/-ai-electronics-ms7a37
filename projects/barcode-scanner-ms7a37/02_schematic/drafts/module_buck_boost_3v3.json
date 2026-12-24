@@ -1,0 +1,22 @@
+{
+  "module_key": "power.buck_boost_3v3",
+  "name": "SYS_3V3 Buck-Boost Converter Stage (TPS63020)",
+  "category": "power_buck_boost",
+  "description": "3.3 V system buck-boost stage: TI TPS63020 (VSON-14-EP 3x4, C15483, 3 A) converting Li-ion VBAT 3.0-4.2 V to SYS_3V3. Per D-025 the VSON-14-EP package is an approved exception to D-017. Source: BOM rows U2/L3/C1/C2/C3/C4/C17/R28 (pg_export/bom_items.psv ids 2,4,20,21,22,23,24,25,26,27,28). NOT yet complete: R29 (FB lower resistor, needs 180k) is excluded because the components table only holds the 18k part (see report). Relationship to existing draft power.esp32s3_core: that module is a 2-component stub (C1 22uF 0805 / C2 100nF) whose refdes do not match BOM C1/C2 (BOM C1/C2 = 10uF 0603 buck-boost CIN) and whose C2 100nF is not in the BOM at all - flagged to PM, not duplicated here.",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "VIN", "direction": "in", "net_type": "pwr", "description": "Battery VBAT input, 3.0-4.2 V nominal"},
+    {"port_name": "SYS_3V3", "direction": "out", "net_type": "pwr", "description": "3.3 V system rail output (TPS63020DSJR 3 A / DSJT 2 A); FB sets 3.278 V nominal"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Common ground; IC EPAD connects to GND"}
+  ],
+  "components": [
+    {"component_key": "TI-TPS63020", "refdes": "U2", "quantity": 1, "role": "regulator", "value": "-", "notes": "Buck-boost IC, VSON-14-EP 3x4, C15483, D-025 approved package exception"},
+    {"component_key": "COILCRAFT-XFL4020-152MEC", "refdes": "L3", "quantity": 1, "role": "inductor", "value": "1.5uH", "notes": "Isat 4.1 A, DCR 14.4 mOhm, SMD 4x4 mm, C3033018 (part_lookup 2026-12-23)"},
+    {"component_key": "MURATA-GRM188R60J106ME84D", "refdes": "C1", "quantity": 1, "role": "buck_boost_cin", "value": "10uF", "notes": "0603 10uF 6.3V X5R, C192094; TI SLVS916I Table 4 C1 = 2 x 10uF"},
+    {"component_key": "MURATA-GRM188R60J106ME84D", "refdes": "C2", "quantity": 1, "role": "buck_boost_cin", "value": "10uF", "notes": "0603 10uF 6.3V X5R, C192094; TI SLVS916I Table 4 C1 = 2 x 10uF"},
+    {"component_key": "MURATA-GRM188R61A226ME15L", "refdes": "C3", "quantity": 1, "role": "buck_boost_cout", "value": "22uF", "notes": "0603 22uF 10V X5R, C167429; TI SLVS916I 8.2.2.3 three times 22uF"},
+    {"component_key": "MURATA-GRM188R61A226ME15L", "refdes": "C4", "quantity": 1, "role": "buck_boost_cout", "value": "22uF", "notes": "0603 22uF 10V X5R, C167429; TI SLVS916I 8.2.2.3 three times 22uF"},
+    {"component_key": "MURATA-GRM188R61A226ME15L", "refdes": "C17", "quantity": 1, "role": "buck_boost_cout", "value": "22uF", "notes": "0603 22uF 10V X5R, C167429; TI SLVS916I 8.2.2.3 three times 22uF"},
+    {"component_key": "YAGEO-RC0603FR-071ML", "refdes": "R28", "quantity": 1, "role": "feedback_divider", "value": "1M", "notes": "0603 1M +/-1% 100mW, C105578, FB upper resistor; R29 (FB lower, 180k) not yet present in components - see report"}
+  ]
+}

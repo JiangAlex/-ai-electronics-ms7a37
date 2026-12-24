@@ -1,0 +1,129 @@
+{
+  "result": "fail",
+  "checks": [
+    {
+      "item": "1a. 交付物 1（元件選型報告）存在、非空、且內容符合任務要求逐條對照",
+      "result": "fail",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md 共 24 行、file_size 1103 bytes（檔案存在且非空），但第 8–24 行每一節標題後皆只有「（骨架，待補）」：第 8 行「## 1. 選型範圍與方法（骨架，待補）」、第 9 行「- 查詢方式：待補」、第 10 行「- 查詢日期：2026-12-21」、第 13 行「## 2. 選型總表（骨架，待補）」、第 15–24 行 §3～§12 全部為「（骨架，待補）」。對照計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g1_G1_plan.md 第 110 行要求的選型總表 10 個欄位（功能/料號/製造商/封裝/關鍵規格/供電或匯流排/替代品/來源/Tier/狀態）完全沒有內容。"
+    },
+    {
+      "item": "1b. 交付物 2（電路架構報告）存在、非空、且內容符合任務要求逐條對照",
+      "result": "fail",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 共 19 行、file_size 908 bytes（檔案存在且非空），但第 8–19 行每一節皆為「（骨架，待補）」：第 8 行「## 1. 架構總覽（骨架，待補）」、第 9 行「## 2. 電源樹（骨架，待補）」、第 12 行「## 7. ESP32-S3-WROOM-1-N16R8 腳位對應（骨架，待補）」、第 17 行「## 11. 未驗證與未解事項（骨架，待補）」。計畫第 132 行要求電源樹每條支路一列、第 137 行要求逐腳表格，均無任何內容。"
+    },
+    {
+      "item": "1c. 必查項 1：電量計 IC 具體料號、D-017 手焊封裝衝突處理、I²C 位址與 ALRT 門檻",
+      "result": "fail",
+      "evidence": "交付物 1 第 15 行僅「## 3. 電量計 IC（骨架，待補）」，無料號、無封裝結論、無位址、無 ALRT 門檻。查核時該角色已下載兩份 datasheet 至 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt（可查到第 1135 行「MAX17048G+ ... 8 TDFN-EP*」確認原廠 TDFN 封裝、第 1038–1041 行「The 7-bit slave address is fixed to 0x6C (write)/0x6D (read) ... 0110110」）與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt（可查到第 110–111 行「LTC2941CMS8E#PBF / LTC2941IMS8E#PBF ... 8-Lead Plastic MSOP」、第 431 行「The 7-bit hard-coded I2C address of LTC2941 is 1100100」、第 511–513 行 VBAT Alert 門檻 2.8/2.9/3.0 V 可選），但這些查證結果完全沒有被寫進交付物，等同未交件。"
+    },
+    {
+      "item": "1d. 必查項 2：I²C 位址是否衝突之明確結論 + 上拉阻值與速率建議及依據",
+      "result": "fail",
+      "evidence": "交付物 1 第 16 行「## 4. I²C 匯流排（骨架，待補）」、交付物 2 第 10 行「## 3. I²C 匯流排（骨架，待補）」，皆無位址對照表、無「是否衝突」結論、無上拉阻值計算依據。"
+    },
+    {
+      "item": "1e. 必查項 3：QL3301L 碼制清單、TTL-232 TX 閘置電位、3.3 V 探針三項量測步驟且三項標「未驗證（待探針）」",
+      "result": "fail",
+      "evidence": "交付物 1 第 17 行「## 5. 掃碼模組 QL3301L（骨架，待補）」，無碼制清單、無 TX 閘置電位敘述、無 ①②③ 量測步驟、無「未驗證（待探針）」標記。計畫第 181 行（V8）要求三項在無實測前一律標「未驗證（待探針）」，本項完全缺漏。"
+    },
+    {
+      "item": "1f. 必查項 4：面板模組可單獨採購性、觸控 I²C 位址、INT 極性、reset 時序、FPC 座型制/腳數/pitch",
+      "result": "fail",
+      "evidence": "交付物 1 第 18 行「## 6. 面板模組（骨架，待補）」，五項子題皆無內容。"
+    },
+    {
+      "item": "1g. 必查項 5：電芯精確尺寸與含 PCM 總厚 + 板框幾何衝突量化",
+      "result": "fail",
+      "evidence": "交付物 1 第 19 行「## 7. 電芯（骨架，待補）」，無尺寸、無 PCM 總厚、無 80–82 mm 與 49.9×69.0 mm 板框之衝突數據。"
+    },
+    {
+      "item": "1h. 必查項 6：16 GB microSD 料號、容量級別、容量驗證方法",
+      "result": "fail",
+      "evidence": "交付物 1 第 20 行「## 8. 儲存（骨架，待補）」，無料號、無容量級別、無驗證方法。"
+    },
+    {
+      "item": "1i. 必查項 7：SYS_3V3 峰值負載重算（逐項負載表、匯總、對 TPS63020 裕度）",
+      "result": "fail",
+      "evidence": "交付物 1 第 22 行「## 10. 峰值負載重算（骨架，待補）」、交付物 2 第 9 行「## 2. 電源樹（骨架，待補）」，無逐項負載表、無峰值匯總、無裕度。需求基準 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.2_20261221.md 第 185 行（§7.6）明列此項待 G1 重算。"
+    },
+    {
+      "item": "1j. 必查項 8：主要被動/電源元件料號與封裝、電感 1.5 µH、FB 分壓 1 MΩ/180 kΩ 可採購性",
+      "result": "fail",
+      "evidence": "交付物 1 第 21 行「## 9. 電源與被動元件（骨架，待補）」，無 TPS63020 料號封裝、無電感料號、無 FB 分壓可採購結論。"
+    },
+    {
+      "item": "1k. 寫法規定：每個料號有來源（查詢方式與日期）、數值帶單位、Tier A/B/C 分層",
+      "result": "fail",
+      "evidence": "交付物 1 第 8–24 行與交付物 2 第 8–19 行全文無任何料號、無任何數值、無 Tier 標記；僅第 11 行「- Tier 定義：Tier A／B／C」列出名詞而無定義表。第 9 行「- 查詢方式：待補」自認查詢方式未寫。"
+    },
+    {
+      "item": "1l. 寫法規定：電路架構須含電源樹、I²C 匯流排、掃碼模組 UART、面板 SPI/背光、SD、ESP32-S3-WROOM-1-N16R8 腳位對應與不可用腳（IO35/36/37/47/48）、strapping 腳（IO0/3/45/46）使用限制",
+      "result": "fail",
+      "evidence": "交付物 2 第 9–14 行六個對應章節全為「（骨架，待補）」；全文未出現 IO35、IO36、IO37、IO47、IO48、IO0、IO3、IO45、IO46、EN、EPAD 任何關鍵字。"
+    },
+    {
+      "item": "1m. 寫法規定：與 DECISIONS.md 之一致性章節、§11 未驗證與未解事項逐項（項目/原因/影響/收斂關卡/是否需老闆裁示）",
+      "result": "fail",
+      "evidence": "交付物 1 第 23–24 行「## 11. 未驗證與未解事項（骨架，待補）」、「## 12. 與 DECISIONS.md 之一致性（骨架，待補）」；交付物 2 第 17–18 行同兩章節亦為骨架。"
+    },
+    {
+      "item": "2. 檢查有實際執行的證據（ERC/DRC、sch_draw result.json、mfg_check、freecad_check 等工具輸出）；只有檢查清單或口頭宣稱不能算通過",
+      "result": "fail",
+      "evidence": "查核 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/ 目錄（search_files 實測 8 檔：bing_ql3301.html、ddg_ql3301.html、gh_ws_repos.json、LTC2941_datasheet.pdf/.txt、MAX17048_datasheet.pdf/.txt、g1_part_selection_v0.1_20261221.md）與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/ 目錄（search_files 實測 1 檔：g1_circuit_architecture_v0.1_20261221.md），兩目錄皆無任何工具輸出檔（無 result.json、無 mfg_check 報告、無 freecad_check 報告）；G1 依計畫第 27 行本就不做 ERC/DRC（屬 G2/G3），但元件庫查詢結果亦未被轉寫成帶來源與日期的條目，等同無查證證據被產出。"
+    },
+    {
+      "item": "3a. 沒有推翻 DECISIONS.md「老闆確認＝已確認」的決策（D-002～D-023）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 8–29 行為 D-002～D-023 且確認欄皆為「已確認」；讀取兩份交付物全文（交付物 1 第 1–24 行、交付物 2 第 1–19 行），無任何推翻或相反敘述，也未引用空白之 D-001（DECISIONS.md 第 7 行 D-001 確認欄＝「待確認」）。未推翻＝合規，但同時也未引用任何裁示，故僅就「未推翻」判 pass。"
+    },
+    {
+      "item": "3b. 交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "fail",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 8 行規定「負責角色交付新版時，在回報（logs/dispatch/ 的交棒稿或產出檔）寫明『INTERFACES.md 需更新哪一列』」；但交付物 1 第 1–24 行與交付物 2 第 1–19 行全文均無「INTERFACES.md 需更新」字樣，logs/dispatch/g1_dispatch_20261221.md 第 1–58 行亦無該字樣（search_files 於整個專案搜尋 INTERFACES 只命中 worklog／舊 G0 驗收檔／README／INTERFACES.md 本身，未命中本次兩份交付物）。"
+    },
+    {
+      "item": "3c. 未動 GATES.md 狀態/批准人/批准日期、未執行 gate_approve.py、未改 DECISIONS.md、未動 03_pcb～08_release",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/GATES.md 第 15 行 G1 列仍為「| G1 | 元件選型與電路架構 | 不可建立正式 Schematic | 待批准 | | | | |」＝狀態待批准、批准人與批准日期皆空，未被代填；DECISIONS.md 第 7–29 行列結構與內容完好；search_files 實測 01_research/drafts 與 02_schematic/drafts 兩目錄內無任何 .esch2/.epcb2/.scad/.step 檔（01_research 8 檔、02_schematic 1 檔，見 check 2 之目錄清單）。"
+    },
+    {
+      "item": "4. 抽查關鍵數值或料號，對照來源（Datasheet、網表、工具輸出）",
+      "result": "fail",
+      "evidence": "交付物 1 與交付物 2 除標題行外無任何數值或料號，無可抽查對象。已確認可對照之來源存在於 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt 第 431 行（I²C 7-bit 位址 1100100 = 0x64）與第 110–111 行（8-Lead Plastic MSOP 料號 LTC2941CMS8E#PBF/LTC2941IMS8E#PBF），以及 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/MAX17048_datasheet.txt 第 1135 行（8 TDFN-EP）與第 1038–1041 行（位址 0110110 = 0x6C）——這些正是 D-017 封裝衝突與 D-014 位址衝突兩題的關鍵數值，交付物中一則未出現，無法完成抽查。"
+    },
+    {
+      "item": "5. 列出產出中標示「未驗證」的項目（列出即可，不一定 fail）",
+      "result": "fail",
+      "evidence": "兩份交付物全文無任何「未驗證」字樣。依規則所有查不到或未量測的項目（例如 QL3301L 探針三項、TPS63020 峰值裕度、電芯含 PCM 總厚、觸控 I²C 位址、16 GB 容量驗證）本應逐項標註「未驗證（原因）」並在 §11 列表，實際上一項也未標，無法產出本清單。"
+    }
+  ],
+  "reasons": [
+    "交付物 1 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/g1_part_selection_v0.1_20261221.md 仍是骨架：第 8–24 行每一節都是「（骨架，待補）」。請逐節填實內容（§1 選型範圍與方法、§2 選型總表、§3 電量計 IC、§4 I²C 匯流排、§5 QL3301L、§6 面板模組、§7 電芯、§8 儲存、§9 電源與被動元件、§10 峰值負載重算、§11 未驗證與未解事項、§12 與 DECISIONS.md 之一致性），章節與欄位格式依計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g1_G1_plan.md 第 106–120 行。",
+    "交付物 2 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md 仍是骨架：第 8–19 行每一節都是「（骨架，待補）」。請逐節填實內容（§1 架構總覽、§2 電源樹、§3 I²C 匯流排、§4 掃碼模組介面、§5 面板介面、§6 SD 介面、§7 ESP32-S3-WROOM-1-N16R8 腳位對應表、§8 介面交叉檢查、§9 電路分塊、§10 與 DECISIONS.md 之一致性、§11 未驗證與未解事項、§12 G2 待辦），欄位格式依計畫第 128–142 行。",
+    "必查項 1（電量計 IC）未交：需具體料號、封裝、I²C 7-bit 位址、ALRT 門檻與設定方式、與 MAX17048 差異，並明確解決 D-017（SOP/SOT）與 MAX17048 原廠 TDFN 之衝突；查不到 SOP/SOT 同類料號時必須明寫並列為「需老闆裁示之封裝例外」。你已下載的 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt 第 110–111 行（8-Lead Plastic MSOP）與 MAX17048_datasheet.txt 第 1135 行（8 TDFN-EP）正是此題證據，請轉寫成條目並註明來源檔與行號。",
+    "必查項 2（I²C 位址衝突）未交：須列出觸控控制器與電量計 IC 各自 7-bit 位址並給出「是否相同」的明確結論（不可寫「應該不衝突」），並提出上拉阻值與 100 kHz 速率的建議值及計算依據（匯流排電容、裝置數、上升時間）。LTC2941 位址 1100100 與 MAX17048 位址 0110110 已在你的 datasheet 檔內，請引用。",
+    "必查項 3（QL3301L）未交：須補碼制清單（原廠手冊出處）、TTL-232 TX 閘置電位於 3.3 V 供電之數值，以及 3.3 V 實測探針的完整量測步驟與三項量測項目（①TX 閘置電位 ②3.3 V 下連續掃碼成功率與距離 ③3.3 V 下掃碼工作電流）。這三項在無實測前一律標「未驗證（待探針）」，不得臆造數值（計畫 V8）。",
+    "必查項 4（面板模組）、5（電芯 105080 精確尺寸與含 PCM 總厚，並量化 80–82 mm 長邊 vs 板框 49.9×69.0 mm 之幾何衝突，結論交 G4）、6（16 GB microSD 料號與容量驗證方法）、8（TPS63020／電感 1.5 µH／FB 分壓 1 MΩ/180 kΩ／Cin-Cout 電容／充電 IC 與 Rs ≤500 mA 提案，依 D-016 電源電容 0805、其餘 0603）全部未交內容。",
+    "必查項 7（峰值負載重算）未交：須以 TPS63020 供電，依規格書 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.2_20261221.md 第 185 行 §7.6 列出逐項負載表（QL3301L 掃碼工作電流未量測則用元件庫標稱值並標 Tier／WiFi TX 峰值／TFT 背光／SD／電量計靜態），加總 SYS_3V3 峰值需求、對 TPS63020（Boost 2 A、ISW 3.5 A min）之裕度與結論；未量測者標「未驗證」。",
+    "寫法規定未落實：每個料號須寫來源（元件庫查詢結果或原廠頁面＋查詢方式與日期），每個數值帶單位，Tier A/B/C 分層標記；查不到寫「未驗證（查無結果）」，不得編料號。交付物 1 第 9 行「查詢方式：待補」必須補上（元件庫查詢工具／原廠頁面 URL 與日期）。",
+    "兩份交付物皆無「未驗證與未解事項」清單：請按「項目／原因／影響／收斂關卡（G1 內／G4／G6）／是否需老闆裁示」逐項列出，至少須涵蓋 QL3301L 探針三項、電量計封裝例外、I²C 位址衝突結論、電芯幾何衝突（交 G4）、峰值裕度、面板模組採購性與 FPC 座、16 GB 容量驗證。",
+    "兩份交付物皆無「與 DECISIONS.md 之一致性」章節：請逐條列 D-002～D-023 中與本關相關者標「符合／衝突（列出並說明處置）／未適用」，若發現與已確認裁示衝突須寫出衝突點，不得自行改寫裁示；引用權威站決策須標「權威站 D-0xx」且不得引用已作廢條文內容。",
+    "交付物 2 §7 腳位對應表未寫：須逐腳列出腳號/GPIO/用途/方向/對應裝置/備註，並明確標示 IO35、IO36、IO37（Octal PSRAM）與 IO47、IO48（Flash）為「nc（不可用）」、IO0/IO3/IO45/IO46 為 strapping 腳並寫明原廠限制與本板上下拉安排、EN（pin3）不得懸空、EPAD（pin41）接 GND，並對應既有韌體已用腳位（I²C／LCD SPI／SD／UART／TRIG／按鍵）。",
+    "交付新版交接物時未寫 INTERFACES 更新指示：依 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 8 行，請在交付物或交棒稿寫明「INTERFACES.md 需更新：…」的具體列（例：腳位表 Pinmux、網表 Netlist、BOM 草稿、韌體腳位標頭 board_pins.h 由 rd 交付、其路徑指向本專案新檔）；該檔僅 PM 可改，rd 只須在回報中指名列次。",
+    "查證工作有實際落盤但未轉寫成可勾稽條目：你已取得 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts/LTC2941_datasheet.txt、MAX17048_datasheet.txt、bing_ql3301.html、ddg_ql3301.html、gh_ws_repos.json 等來源。請逐項轉寫為交付物條目（來源＝檔名＋行號或查詢方式＋日期），並在 §1 寫明實際使用的查詢方式；不得只在草稿目錄留下原始檔而交付物仍是骨架。",
+    "工作日誌請落 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g1_work_20261221.md（計畫 §3.4），不要留在 logs/ 根目錄。"
+  ],
+  "unverified": [
+    "交付物 1（g1_part_selection_v0.1_20261221.md）與交付物 2（g1_circuit_architecture_v0.1_20261221.md）全文皆無「未驗證」標記，故本次無法從交付物抽出未驗證清單；以下為依任務要求與已知狀態應列為未驗證、但交付物未列出的項目（皆須在重寫時逐項補上）：",
+    "QL3301L 於 3.3 V 供電下之 TX 閘置電位（未驗證，待探針；D-003）",
+    "QL3301L 於 3.3 V 供電下之連續掃碼成功率與掃碼距離（未驗證，待探針；D-003）",
+    "QL3301L 於 3.3 V 供電下之掃碼工作電流（未驗證，待探針；D-003，且為 §7.6 峰值重算之輸入）",
+    "SYS_3V3 峰值負載與對 TPS63020 之裕度（未驗證，待 §10 重算）",
+    "電量計 IC 之 ALRT 低電門檻實際設定值（未驗證，待選料定案後定值）",
+    "電芯 105080／5000–5010 mAh 之精確尺寸與含 PCM 保護板總厚度（未驗證，待廠商規格確認）",
+    "面板模組可單獨採購性、觸控控制器 I²C 位址、INT 極性、reset 時序、FPC 座型制／腳數／pitch（未驗證，待 Waveshare 原廠頁面確認）",
+    "16 GB microSD 料號之實容量與容量驗證結果（未驗證，待 G6 實測）",
+    "被動元件與電源元件（TPS63020、電感 1.5 µH、FB 分壓 1 MΩ/180 kΩ、Cin/Cout、充電 IC）之實際可採購料號（未驗證，待元件庫查詢）",
+    "QSTRT／ALRT 與 I²C 上拉電阻之實際配置（未驗證，待 §4 定案）"
+  ]
+}

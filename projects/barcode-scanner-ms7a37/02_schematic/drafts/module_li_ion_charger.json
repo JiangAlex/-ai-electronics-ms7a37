@@ -1,0 +1,18 @@
+{
+  "module_key": "power.li_ion_charger",
+  "name": "Li-ion Charger IC Stage (ETA6098D3K, partial, D-017 package conflict open)",
+  "category": "power_charger",
+  "description": "1-cell Li-ion charger stage using ETA6098D3K (TDFN-10-EP 3x3, no power-path, C3033061). THIS DRAFT IS PARTIAL: it covers the charger IC plus its ISET divider only. The charger inductor L1 (2.2uH/1.9A/2520) and the AO3401 P-FET input/output switching pair Q1/Q2 have no components rows in the library yet (BOM rows 8 and 9, is_placeholder=1, sourcing gap M-1), so they are deliberately excluded from this module rather than guessed. PACKAGE CONFLICT (open, see report 2.2 / pending item): ETA6098D3K is TDFN-10-EP 3x3 (components.psv row 3; part_lookup C3033061 Supplier Footprint = TDFN-10-EP(3x3)), which is NOT a hand-solder-friendly SOP/SOT package required by DECISIONS.md D-017; the only declared D-017 exceptions are MAX17048 (D-024) and TPS63020 (D-025), so ETA6098D3K is not covered. SELECTION DIVERGENCE (open): G1 approved selection uses MCP73831T-2ATI/OT (C14879, SOT23-5, D-017 compliant) with Rs 2.2k program resistor, while this module follows BOM row 3 (ETA6098D3K, C3033061). This draft follows the BOM; the divergence needs PM/boss ruling. Charge current is Tier X / 未驗證 (gap M-5): ETA6098 sets ISET via R6=3k / R7=82k, and the actual charge current has not been verified against the ETA6098 datasheet. Source: BOM rows U3/R6/R7 (bom_items.psv ids 3, 31, 32).",
+  "source_path": "projects/barcode-scanner-ms7a37/02_schematic/drafts/g1_circuit_architecture_v0.1_20261221.md",
+  "ports": [
+    {"port_name": "VBUS", "direction": "in", "net_type": "pwr", "description": "5 V from USB-C receptacle. No program resistor Rs in this module (Rs 2.2 kOhm / 454.5 mA belongs to the MCP73831 G1 option and is NOT present in this module nor in the 27 BOM rows); ETA6098 sets charge current via the ISET divider R6=3k / R7=82k — resulting charge current 未驗證 (Tier X, gap M-5), 待 G2 依 ETA6098 datasheet 確認"},
+    {"port_name": "VBAT", "direction": "out", "net_type": "pwr", "description": "Battery positive, charged to 4.2 V; no power-path (charge only, system runs from battery)"},
+    {"port_name": "ISET", "direction": "bidir", "net_type": "analog", "description": "Charge current set node, R6=3k / R7=82k divider per ETA6098 (actual charge current 未驗證, Tier X, gap M-5)"},
+    {"port_name": "GND", "direction": "bidir", "net_type": "gnd", "description": "Common ground"}
+  ],
+  "components": [
+    {"component_key": "ETA-ETA6098D3K", "refdes": "U3", "quantity": 1, "role": "charger", "value": "-", "notes": "USB Li-ion charger TDFN-10-EP 3x3, no power-path, C3033061; BOM note: battery-to-case projection >= 8.0 mm (D-187); charge current Tier X / 未驗證 (M-5). D-017 CONFLICT: TDFN-10-EP is not SOP/SOT hand-solder-friendly and is not covered by the D-024/D-025 exceptions. G1 DIVERGENCE: G1 selected MCP73831T-2ATI/OT (C14879, SOT23-5) instead; this draft follows BOM row 3. ISET formula 未驗證 (datasheet not re-checked)"},
+    {"component_key": "YAGEO-RC0603FR-0782KL", "refdes": "R7", "quantity": 1, "role": "charger_iset", "value": "82k", "notes": "0603 82k +/-1%, C137678, ETA6098 ISET"},
+    {"component_key": "YAGEO-RC0603FR-073KL", "refdes": "R6", "quantity": 1, "role": "charger_iset", "value": "3k", "notes": "0603 3k +/-1%, C126358, ETA6098 ISET"}
+  ]
+}

@@ -79,17 +79,67 @@ def test_review_pack_is_named_the_way_gate_approve_looks_for(gate_request_file):
         assert "/gate_review_G0_" in r, f"審核包檔名要符合 gate_review_<Gx>_*.md：{r}"
 
 
-def test_second_press_is_refused_and_keeps_the_file(gate_request_file):
+def test_second_press_on_a_finished_gate_does_not_overwrite_the_file(gate_request_file, monkeypatch):
+    """A gate whose outputs are all there must not be started again.
+
+    2026-12-21 (owner): "G1 沒有button可以按了?" - the button is hidden
+    when the gate is finished, so this path is only reachable if the
+    owner presses twice in a moment.
+    """
     q = qc.build_gate_request(PROJ, "G0")
     gate_request_file.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
     before = gate_request_file.read_text(encoding="utf-8")
-    msg = qc.start_gate(PROJ, "G0")
-    # A second press is not a failure: the gate is already started. The
-    # message must not look like an error, or the owner reads a working
-    # gate as a broken one.
-    assert not msg.startswith("❌"), msg
-    assert msg.startswith("ℹ️"), msg
-    assert gate_request_file.read_text(encoding="utf-8") == before
+    state = qc.STATE_DIR / f"{q['name']}.state.json"
+    state.write_text(json.dumps({"name": q["name"], "status": "done", "pid": 1}), encoding="utf-8")
+
+    # the real outputs are on disk, so the gate counts as finished
+    made = []
+    for rel in q["stages"][0]["produces"]:
+        p = qc.ROOT / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text("x", encoding="utf-8")
+        made.append(p)
+
+    # the spawn is faked: the test must not start a real queue
+    def fail_if_started(rid):
+        raise AssertionError("the gate must not be started again")
+
+    monkeypatch.setattr(qc, "run_queue", fail_if_started)
+    try:
+        msg = qc.start_gate(PROJ, "G0")
+        assert not msg.startswith("❌"), msg
+        assert "產出已經齊了" in msg, msg
+        assert gate_request_file.read_text(encoding="utf-8") == before
+    finally:
+        state.unlink(missing_ok=True)
+        for p in made:
+            p.unlink(missing_ok=True)
+
+
+def test_pressing_start_again_on_an_unfinished_gate_runs_it(gate_request_file, monkeypatch):
+    """2026-12-21 (owner): "G1 沒有button可以按了?" - the request file was
+    there but the work never finished. Pressing the button means "run it
+    again", so the queue must really start.
+
+    The spawn is faked: the test must not start a real queue.
+    """
+    q = qc.build_gate_request(PROJ, "G0")
+    gate_request_file.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    state = qc.STATE_DIR / f"{q['name']}.state.json"
+    state.write_text(json.dumps({"name": q["name"], "status": "stopped"}), encoding="utf-8")
+    started = {}
+
+    def fake_run(rid):
+        started["rid"] = rid
+        return "▶ 佇列已啟動"
+
+    monkeypatch.setattr(qc, "run_queue", fake_run)
+    try:
+        msg = qc.start_gate(PROJ, "G0")
+        assert started.get("rid") == q["name"], msg
+        assert "已啟動" in msg
+    finally:
+        state.unlink(missing_ok=True)
 
 
 def test_running_gate_says_it_is_running(gate_request_file, monkeypatch):

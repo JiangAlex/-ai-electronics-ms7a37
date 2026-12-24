@@ -1,0 +1,54 @@
+{
+  "result": "pass",
+  "checks": [
+    {
+      "item": "1. 任務要求的每個產出檔都存在、不是空檔，內容符合任務要求（逐條對照任務說明）",
+      "result": "pass",
+      "evidence": "兩個必交檔皆存在且非空（wc 實測：規格書 293 行／39808 bytes、審核包 79 行／20487 bytes）。路徑與計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g0_G0_plan.md 第 113–114 行所列逐字一致：(1) /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md（讀畢第 1–293 行）；(2) /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/reviews/gate_review_G0_v0.1_20261221.md（讀畢第 1–79 行）。11 個面向對照計畫第 19–31 行：規格書 §1 形態用途（第 31–48 行）、§2 掃描功能與碼制（第 52–66 行）、§3 運算平台（第 70–84 行）、§4 顯示與人機（第 88–107 行）、§5 連線與後端（第 111–134 行）、§6 儲存（第 138–150 行）、§7 電源與續航（第 154–178 行）、§8 尺寸重量（第 182–198 行）、§9 環境（第 202–219 行）、§10 成本法規（第 223–237 行）、§11 已知限制（第 241–261 行），每節均有實質表格或數值段落；待確認清單 §12 Qn1～Qn13 在第 269–281 行。審核包六節對照 /home/alex_chiang/ai-electronics-ms7a37/templates/gate_review_template.md 第 7、11、17、25、31、35 行：審核包第 7、13、22、37、57、69 行六節齊備。審核包 §2 檔案清單（第 15–20 行）列規格書與本關計畫之專案內相對路徑；§4 Qn1～Qn13（第 43–55 行）與規格書 §12（第 269–281 行）同號同題。"
+    },
+    {
+      "item": "2. 任務要求的檢查有實際執行的證據（ERC / DRC 結果、sch_draw 的 result.json、mfg_check、freecad_check 的輸出等）；只有「檢查清單」或口頭宣稱、沒有工具輸出的，不能算通過",
+      "result": "n/a",
+      "evidence": "本關為純文件關卡，計畫 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g0_G0_plan.md 第 143–165 行的驗收標準 V1～V16 全為檔案存在性／章節涵蓋／數值來源／禁止事項之勾稽，未要求 ERC／DRC／sch_draw result.json／mfg_check／freecad_check 任何工具輸出；計畫第 35 行亦明列本關不做 G2 ERC 與 G3 DRC。規格書 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 219 行明寫「IP、跌落、溫循、EMC 皆未執行」、第 176 行明寫「未做續航測試，無任何續航數據」、第 293 行明寫「本文件未使用任何 JLCPCB 報價、庫存、IP／跌落／續航／成本之實測結果」；對該檔全文 grep「已通過／已驗證／全部通過／實測結果」僅命中第 176、293 行且皆為否定語句。故本項無工具輸出可查且產出亦無口頭宣稱代替，判 n/a。"
+    },
+    {
+      "item": "3. 有專案時：沒有推翻 DECISIONS.md「老闆確認」為「已確認」的決策；交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "pass",
+      "evidence": "本專案 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 全檔僅第 7 行一列空白 D-001（老闆確認欄＝待確認），無任何「已確認」決策可被推翻；規格書 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 8 行明載此點並聲明不引用本專案決策編號為前提，外部引用一律標「權威站 D-0xx」（如第 14 行定義出處格式）。外部權威站中「老闆確認」欄為「已確認」者實查僅第 266 行 D-250（已確認 2026-12-16，保留 microSD＋可插拔密封卡座）與第 270 行 D-255（已確認），規格書第 140 行（§6.1 保留 microSD 卡座）與第 184 行（§8.1 板框 49.9×69.0 mm、H1(4.45,4.50)／H2(45.45,4.50) NPTH Ø3.2，與 D-255 逐字一致）方向相符，未推翻。GATES.md /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/GATES.md 第 14 行 G0 列狀態＝「待批准」、批准人與批准日期兩欄皆空（未被代填），證據欄填 `00_requirements/product_spec_v0.1_20261221.md`；`reviews/gate_review_G0_v0.1_20261221.md`，兩者皆為專案內相對路徑且與實際檔名逐字一致；「待確認事項」欄非空並列 Qn1～Qn13（未清空）。INTERFACES.md /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 12–21 行所列八項交接物（腳位表／網表／EasyEDA 專案／BOM 草稿／板框／PCB 3D／機構干涉檢查報告／韌體腳位標頭）全為「（尚未產生）」，產品規格書不在該索引項內（其為 GATES.md 證據欄所列之關卡交付物），此子題無對應列可填，判 n/a。"
+    },
+    {
+      "item": "4. 抽查 1–3 個關鍵數值或料號，對照來源（Datasheet、網表、工具輸出）",
+      "result": "pass",
+      "evidence": "抽查三組。(a) 掃描介面 9600 8N1／CR 0x0D／TRIG 低電平／單次讀碼最長 5 s／TRIG 串 1 kΩ／GPIO44 RX、GPIO43 TX、GPIO18 TRIG：規格書 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 56、58、60 行；對照 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/README.md 第 40 行（「9600 8N1，掃碼資料以 CR（0x0D）結尾」）、第 41 行（「TRIG 腳低電平…單次讀碼最長 5 s」）、第 82 行（「PIN12 TRIG｜GPIO18（建議串 1 kΩ）」）、第 108 行（「QL3301L｜RX / TX / TRIG｜44 / 43 / 18」），逐字一致。(b) 面板外框 73.06×50.54 mm／可視區 57.60×43.20 mm：規格書第 90 行；對照 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 31 行 D-026（「LCD 模組外框 73.06 × 50.54 mm、可視區 57.60 × 43.20 mm」），數值一致。(c) 電量偵測分壓 R5 200 kΩ／R11 100 kΩ ±1 % → BAT_ADC → GPIO8：規格書第 162 行；對照同 DECISIONS.md 第 165 行 D-150（「採官方分壓（R5 200 kΩ／R11 100 kΩ ±1 %，官方同值）→ BAT_ADC → GPIO8，無 SoC 百分比、無 ALRT 低電告警」），一致；該行同時明載 D-028／D-096／D-099／D-059 作廢，規格書第 163 行與之一致。額外核對：Flash 16 MB QIO／PSRAM 8 MB Octal OPI／CPU 240 MHz（規格書第 74 行）對照 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/platformio.ini 第 24 行（f_cpu 240000000L）、第 25 行（flash_mode qio）、第 27 行（flash_size 16MB）、第 33 行（memory_type qio_opi）；I²C 100 kHz 與 TFT SPI 40 MHz（規格書第 100、103 行）對照 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/src/config/pinout.h 第 59 行（TFT_SPI_FREQ 40000000）、第 73 行與第 207 行（I2C_FREQ 100000，註「400k was unreliable」）；MQTT topics 與 device_id（規格書第 121–124、126 行）對照 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/README.md 第 231–234 行與 /home/alex_chiang/ai-electronics-ms7a37/projects/esp32s3-barcode-scanner/05_firmware/repo/src/config/config.h 第 16 行（DEVICE_ID \"esp32-001\"）。"
+    },
+    {
+      "item": "5. 列出產出中標示「未驗證」的項目（列出即可，不一定要 fail）",
+      "result": "pass",
+      "evidence": "逐項覆核產出自標「未驗證／待確認」之位置（全部讀自 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/reviews/gate_review_G0_v0.1_20261221.md）：規格書 §2.6 碼制清單 Tier X（第 64 行）、§2.7 TX 閘置電位與 3.3 V 掃碼功率（第 66 行）、§3.1 LCSC C2913202 原廠頁面（第 72 行）、§4.2 面板模組採購可行性（第 92 行）、§4.3 面板 FPC 連接方式（第 94 行）、§4.5 I²C 上拉阻值（第 101 行）、§6.5 SD 容量（第 148 行）、§7.2 電池容量級別與厚度／長寬口徑衝突（第 159–160 行）、§7.3 電量偵測方案與低電門檻（第 164、166 行）、§7.6 峰值負載與 SYS_3V3 裕度（第 172 行）、§7.7 續航實測數據（第 176 行）、§8.3 整機外形（第 188 行）、§8.6 重量（第 194 行）、§9.2 IP54 未封堵面積（第 206–210 行）、§9.3 跌落與工作溫度（第 213 行）、§10.2 成本金額（第 227 行）、§10.3 BOM 件數量級（第 229 行）、§10.5／§10.7 法規與電池運輸認證（第 233、237 行）、§11.1 L9 成本與料號缺口（第 255 行）；規格書 §11.4 自彙整於第 261 行。審核包對應標示：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/reviews/gate_review_G0_v0.1_20261221.md 第 31 行（檢查清單第 6 項列舉未驗證項目）、第 32 行（第 7 項確認未執行檢查無已通過宣稱）、第 63 行（IP54 面積帳無可用值）、第 64 行（成本無法估算）、第 65 行（續航有目標值依據但無實測數據）、第 66 行（電芯外形已被 D-176／D-193 框住）。"
+    }
+  ],
+  "reasons": [],
+  "unverified": [
+    "產出自標未驗證／待確認：§2.6 QL3301L 完整支援碼制清單（Tier X）——/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/product_spec_v0.1_20261221.md 第 64 行、Qn2 第 270 行",
+    "產出自標未驗證：§2.7 QL3301L 於 3.3 V 供電下之 TX 閘置電位與全速掃碼功率未實測——同上第 66 行、Qn2 第 270 行",
+    "產出自標未驗證：§3.1 ESP32-S3-WROOM-1-N16R8 之 LCSC 料號 C2913202 原廠頁面本次未取得（料號本身出自 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 28 行 D-023）——同上第 72 行",
+    "產出自標未驗證：§4.2 Waveshare 2.8 吋觸控面板模組是否可單賣之採購可行性／交期／單價——同上第 92 行、Qn3 第 271 行（依據 DECISIONS.md 第 220 行 D-206）",
+    "產出自標未驗證：§4.3 面板 FPC 連接方式（座型制／腳數／pitch）；原 D-027「FPC 直焊」語意已隨 DECISIONS.md 第 164 行 D-149 作廢——同上第 94 行",
+    "產出自標未驗證：§4.4／§4.5 觸控控制器 I²C 位址、INT 極性、reset 時序與單一匯流排上拉阻值——同上第 97、101 行、Qn12 第 280 行（位址 Tier X 依 DECISIONS.md 第 54 行 D-048）",
+    "產出自標未驗證：§6.5 SD 卡容量需求（32 GB microSDHC 為 PM 建議非裁示）——同上第 148 行、Qn6 第 274 行",
+    "產出自標未驗證：§7.2 電池容量級別（105080／5000–5010 mAh vs D-151 之 2000–3000 mAh vs ≈1 600 mAh 級三者互斥）與厚度／長寬口徑衝突（105080 10×50×80–82 mm 超出 D-176／D-193 之 ≤8.0 mm 標稱厚、≤48×40 mm）——同上第 159–160 行、Qn13 第 281 行",
+    "產出自標未驗證：§7.3 電量偵測方案是否沿用 D-150 分壓＋ADC，及低電告警電壓門檻；分壓比之 ADC 端電壓與解析度待 rd 於 G1 複算——同上第 164–166 行、Qn11 第 279 行",
+    "產出自標未驗證：§7.6 峰值功耗與 SYS_3V3 裕度未重算（僅引用權威站 requirements_draft_v0.5 §3、R-13 之定性提醒）——同上第 172 行",
+    "產出自標未驗證：§7.7 續航實測數據（8 小時／S3 情境為需求目標值，源自 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 180 行 D-165、第 191 行 D-176、第 203 行 D-188；本專案尚無實測）——同上第 174–176 行、Qn7 第 275 行",
+    "產出自標未驗證：§8.3 整機外形與總長（195 mm 屬權威站 G1 階段草稿值，機構全面重算留待 G4）——同上第 188 行、Qn1 第 269 行",
+    "產出自標未驗證：§8.6 整機重量實測值（權威站裁示不設上限，105080 單顆約 100–120 g 為權威站自標未驗證）——同上第 194 行、Qn9 第 277 行",
+    "產出自標未驗證：§9.2 IP54 未封堵面積現況（356.9 mm² 依 DECISIONS.md 第 262 行 D-246 已作廢；含卡座 70 mm²＋卡槽開口 178.0 mm² 之重算依第 266 行 D-250 尚未完成）——同上第 206–210 行",
+    "產出自標未驗證：§9.3 跌落高度／工作溫度範圍（D-029 已隨 D-154 作廢，本專案尚無裁示；PM 建議值非裁示）——同上第 213 行、Qn8 第 276 行",
+    "產出自標未驗證：§9.4 ESD／EMC 等級、§10.5 RF 法規（CE／FCC／NCC／SRRC）、§10.7 電池運輸認證 UN38.3——同上第 215、233、237 行",
+    "產出自標未驗證：§10.2 成本金額（無 BOM、無料號庫存與價格來源，寫為「無法估算」）——同上第 227 行",
+    "產出自標未驗證：§10.3 BOM 件數量級（僅以權威站網表 v0.12 之 277 pin-net／30 NC／70 網路作參考量，非本專案數據）——同上第 229 行；數值出自 DECISIONS.md 第 269 行 D-253",
+    "產出自標未驗證：§11.1 L9 成本與料號缺口、停產料 C570192 待替代——同上第 255 行；依 DECISIONS.md 第 271 行 D-254",
+    "QA 附帶：規格書 §9.2 所述「未封堵面積須封堵至 0 方可宣稱 IP54」屬一般防護等級原則，本 QA 僅能驗證 DECISIONS.md 第 257–259 行（D-241／D-242／D-243）出現「封堵至 0 方可宣稱 IP54」字樣、第 263 行 D-247 之 X-288（IP54 宣稱僅在蓋板安裝且未插拔狀態成立）、第 262 行 D-246（356.9→270.0 mm²）、第 266 行 D-250（卡座 70 mm²＋卡槽開口 178.0 mm² 重算），未逐字確認該敘述之完整來源條號",
+    "QA 附帶：規格書 §7.2 與 Qn13 所引「D-242 局部凹袋方案算得 ≈1 620 mAh」已於 /home/alex_chiang/ai-electronics/projects/esp32s3-barcode-scanner/DECISIONS.md 第 258 行逐字確認（「局部凹袋 99.0 mm²（容量 1 707 → ≈1 620 mAh ≥1 600 ✅）」），此項前次報告列為未確認、本次已補驗"
+  ]
+}

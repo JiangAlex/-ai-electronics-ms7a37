@@ -1,0 +1,150 @@
+{
+  "result": "ask",
+  "gate": "G2",
+  "project": "barcode-scanner-ms7a37",
+  "queue": "gate-barcode-scanner-ms7a37-g2",
+  "baton": "G2-review-1",
+  "reviewed_at": "2026-12-24",
+  "reviewed_by": "ms7a37-pm",
+  "deliverables_reviewed": [
+    "02_schematic/drafts/schematic_v0.1_20261223.md",
+    "02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md"
+  ],
+  "supporting_evidence": [
+    "02_schematic/drafts/design_netlist_g2_v0.1_20261223.json",
+    "02_schematic/drafts/design_netlist_g2_v0.2_20261223.json",
+    "02_schematic/drafts/g2_z1_power_spec_v0.2_20261223.result.json",
+    "02_schematic/drafts/g2_z2_mcu_spec_v0.1_20261223.result.json",
+    "02_schematic/drafts/g2_z3_i2c_gauge_spec_v0.1_20261223.result.json",
+    "02_schematic/drafts/g2_z4_scan_spec_v0.1_20261223.result.json",
+    "02_schematic/drafts/g2_z5_sd_spec_v0.1_20261223.result.json",
+    "02_schematic/drafts/g2_z6_usbc_charge_spec_v0.1_20261223.result.json",
+    "02_schematic/drafts/g2_z7_j1_bridge_spec_v0.1_20261223.result.json",
+    "logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g2_G2_qa3_1798089408.json",
+    "reviews/gate_review_G2_v0.1_20261224.md",
+    "logs/dispatch/queue_gate-barcode-scanner-ms7a37-g2_G2_plan.md"
+  ],
+  "qa_result": "pass（qa3_1798089408，5 項 checks 全數 pass、27 條 unverified）",
+  "reasons": [
+    "交付物層級通過：schematic_v0.1_20261223.md（640 行）§0～§12 全章節齊備且有實質內容；g2_readback_all_pins_v0.2_20261223.md（283 行）含 8 頁 pageUuid、43 顆元件全腳讀回原文、ERC 原文與三項自檢。審核包 reviews/gate_review_G2_v0.1_20261224.md 六節齊備（24 項檢查清單、10 題裁示）。",
+    "網表三項自檢皆為 0（交付物 1 §4.2 L180–L182；交付物 2 §4 L264–L266）：一腳多網路 0（166 已接腳 ↔ 166 唯一 ref-pin 鍵）、單點網路 0（最小網路腳數 2）、NC∩已接腳 0（nc 34 筆＋網表缺漏 J5-3／J5-4 與已接集合不相交）。",
+    "PM 獨立重算核對關鍵數值（calc.py）：174-166=8（v0.1↔v0.2 網表差額，與交付物 §4.1 L173 一致）；3.3/2.2=1.5 mA（I²C 上拉單支電流，對應 §7.1 L412）；1000/2.2=454.5454545 mA（充電 Rs 對應 §7.1 L413）、3000/2.2=1363.6 mA（3.0 kΩ 對照值）。審核包第 22 項所述數值可重現。",
+    "ERC 有實際執行證據且未誇大：g2_z7_j1_bridge_spec_v0.1_20261223.result.json L54–L63 與 g2_p1_power_tree_spec_v0.1_20261223.result.json L32–L47 載 erc.scope=project-level、ercTotal=144、erc_rules=[warn:OBJECTOUTSIDESHEET]、erc_error_count=0、shorted=0、ercPass=true；交付物 §6.1 L353–L365 明載 sch_Drc.check 無頁級 API、頁別筆數係由 primitives[].sheet 切分，並在 8 份 result.json 之 erc.note 標明 scope=project-level，未以未執行宣稱通過。頁別合計 59+44+21+15+0+0+0+5=144，與專案級 144 相符。",
+    "未推翻任何已確認裁示：交付物 §11（L591–L619）逐條比對 D-002～D-028 判定「符合／未適用」，其中 D-028（單電感，L1-1=IND_L1／L1-2=IND_L2、刪除 L2）以讀回實證 U3-6/7=$2N88、U3-8/9=$2N89 佐證；DECISIONS.md 仍為 28 列未被改動；GATES.md G2 列狀態仍為「待批准」、批准人／日期空白，本棒未執行 gate_approve.py。",
+    "GATES.md「AI 草稿／證據」欄已填 5 條專案內相對路徑（皆存在於磁碟），格式正確：欄 6 為 `02_schematic/drafts/schematic_v0.1_20261223.md`；`02_schematic/drafts/g2_readback_all_pins_v0.2_20261223.md`；`02_schematic/drafts/design_netlist_g2_v0.1_20261223.json`；`logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g2_G2_qa3_1798089408.json`；`reviews/gate_review_G2_v0.1_20261224.md`。欄 3／4／5 未動；末欄「待確認事項」非空且未寫成已答覆。",
+    "審核包第 4 節 10 題（Q2-1～Q2-10）與交付物 §10.2「需老闆裁示＝是」之 U-1／U-2／U-3／U-5／U-7／U-11／U-15／U-17／U-20／U-23 逐題一致（已逐列核對 §10.2 L545–L569 之該欄，僅此 10 列為「是」，其餘 13 列為「否」），符合計畫 V19。",
+    "本關尚有 10 題待老闆裁示，GATES.md 欄 7 未清空；依規則 gate_approve.py show 會以「待確認事項還沒清空」擋下批准——這是正確行為。故本關此刻正確的驗收結果是 ask（請老闆逐題作答），不是 pass；老闆沒回覆的題目一律維持「待確認」，不得以 PM 建議充作答案。",
+    "未執行 DRC／PCB 佈線／天線 keep-out／機構／續航／跌落／IP／模擬／實測，交付物 §10.3 L571–L573 與 §12 L623–L636 已如實聲明，未出現「已通過 DRC／正式版／已定案」等宣稱；未建立 .epcb2／Gerber／BOM／CPL／STL，未登入 JLCPCB、未付款、未下單。"
+  ],
+  "questions": [
+    {
+      "id": "Q2-1",
+      "text": "權威設計網表以哪一版為準？（U-1：v0.1 之 pins 174／nc 34 含 J3-11～J3-18 八支 EasyEDA 實體不存在的接地腳；v0.2 之 pins 166／nc 34 已移除，meta.status=PROPOSED 未經採用）",
+      "type": "choice",
+      "options": [
+        "(a) 採用 v0.2（pins 166／nc 34，移除 J3-11～J3-18）為權威網表",
+        "(b) 維持 v0.1（pins 174／nc 34）為權威網表"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-2",
+      "text": "U3（TPS63020）之 VINA↔GND 0.1 µF 旁路電容是否補料？（U-2：TI SLVS916I 要求 0.1 µF ≤0.22 µF，現 6 顆 0.1 µF 全在 SYS_3V3 側；補料會改網表 pins 筆數）",
+      "type": "choice",
+      "options": [
+        "(a) 補一顆 0.1 µF 0603 接 VINA↔GND",
+        "(b) 不補"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-3",
+      "text": "U3 輸出電容由 2×22 µF 補到 datasheet 建議之 3×22 µF？（U-3：tps63020_ds.txt L860–L865；補料會改網表 pins 筆數）",
+      "type": "choice",
+      "options": [
+        "(a) 補一顆 22 µF 0805",
+        "(b) 維持 2 顆"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-4",
+      "text": "U3 腳 13（PS/SYNC）接 GND（power-save）維持或改接 VIN？（U-5：datasheet 未指定此腳接法，屬本設計選擇；取捨為續航 D-008 目標 8 h 與輸出紋波 3.5 % vs 2.5 %）",
+      "type": "choice",
+      "options": [
+        "(a) 維持接 GND（省電，輕載紋波約 3.5 %）",
+        "(b) 改接 VIN（連續模式，紋波約 2.5 %）",
+        "(c) 取得 datasheet Figure 7 明載後再定"
+      ],
+      "suggest": "(c)，取不到則 (a)"
+    },
+    {
+      "id": "Q2-5",
+      "text": "網表是否補入 J5-3／J5-4 為 nc？（U-7：實體 J5 C2842697 為 4 腳連接器，讀回此二腳未接，但網表 pins／nc 皆未宣告；不補則網表↔實體不完全對應，G5 一致性比對會有缺口）",
+      "type": "choice",
+      "options": [
+        "(a) 補入（nc 34→36）",
+        "(b) 維持不列"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-6",
+      "text": "Waveshare ESP32-S3-Touch-LCD-2.8 整板之對外接腳表下一步？（U-11／G2-4：整板供電條件與對外接腳定義未取得原廠文件，J6 腳數與訊號方向未定，方案 A 跨板介面成立性未獲文件支持；若實查證未引出須回本專案重裁）",
+      "type": "choice",
+      "options": [
+        "(a) 老闆提供整板 datasheet／接腳表，PM 據此收斂 J6 腳數與訊號方向",
+        "(b) 授權 PM 依 20 腳（2×10P 2.54 mm）暫定先行，取得後再修正",
+        "(c) 回本專案重裁改採方案 B（整板核心為主控）"
+      ],
+      "suggest": "(b)"
+    },
+    {
+      "id": "Q2-7",
+      "text": "USB D+/D− 是否加 ESD 保護元件？（U-15：本板 USB 兩腳外露且無任何 ESD 保護，樣機插拔階段有燒毀 USB PHY 風險；若加料須回本專案補選料並入網表）",
+      "type": "choice",
+      "options": [
+        "(a) 加（低電容 ESD 保護陣列）",
+        "(b) 不加"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-8",
+      "text": "CHG_STAT 指派到哪一腳？（U-17：讀回 CHG_STAT 網路僅 U2-1 與 R15-2 兩腳，未接 ESP32-S3 任何腳，韌體無從得知充電狀態）",
+      "type": "choice",
+      "options": [
+        "(a) U1-8（IO15，現為 nc）",
+        "(b) U1-12（IO8，現為 nc，已因 D-013 釋出）",
+        "(c) 不接，韌體無從得知充電狀態"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-9",
+      "text": "觸控 CST328 之 I²C 位址如何確認？（U-20：D-014 明定單一 I²C 匯流排、電量計固定 0x6C；觸控若恰為 0x6C／0x64 則單一匯流排不成立，須回本專案重裁 D-014）",
+      "type": "choice",
+      "options": [
+        "(a) 老闆提供 CST328 datasheet 或實測位址，確認非 0x6C",
+        "(b) 位址確認前，視為可能與電量計 0x6C 衝突，預留重裁 D-014"
+      ],
+      "suggest": "(a)"
+    },
+    {
+      "id": "Q2-10",
+      "text": "充電 Rs（R16）採 2.2 kΩ 或 3.0 kΩ？（U-23：DS21984A §5.1.2 允許 2–20 kΩ，2.2 kΩ 合規但 454.5 mA 接近 500 mA 上限；3.0 kΩ 約 333 mA 但充電時間變長）",
+      "type": "choice",
+      "options": [
+        "(a) 維持 2.2 kΩ（454.5 mA）",
+        "(b) 改 3.0 kΩ（333.3 mA）"
+      ],
+      "suggest": "(a)"
+    }
+  ],
+  "notes": [
+    "本棒僅驗收，未執行 gate_approve.py，未修改 GATES.md 之狀態／批准人／批准日期欄，未修改 DECISIONS.md，未寫入 08_release/。",
+    "老闆答覆方式（本機佇列）：/q answer 逐題作答；跳過之題目一律維持「待確認」。",
+    "10 題答覆並寫入 DECISIONS.md、GATES.md 欄 7 清空後，PM 即可執行 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py pm-approve barcode-scanner-ms7a37 G2（由佇列 approve 棒處理）。",
+    "GATES.md 欄 6 之證據路徑皆為專案內相對路徑，未使用絕對路徑或 ../。"
+  ]
+}

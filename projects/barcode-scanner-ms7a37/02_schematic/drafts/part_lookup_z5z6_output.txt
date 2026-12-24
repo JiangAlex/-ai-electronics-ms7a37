@@ -1,0 +1,53 @@
+G2 分棒 3（Z5_SD + Z6_USBC_Charge）料號查證輸出
+查詢指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py lcsc C2680620 C98220 C14879 C7469031 C114662 C105580 C7498123 C162418
+查詢日期：2026-12-24
+來源：EasyEDA Pro 官方系統元件庫（本機 EasyEDA CLI），source = easyeda-system-library
+耗時：8.5 s，exit 0
+註：stock_price = "not included"（本工具不含庫存與價格查詢）
+
+=== 完整原文 ===
+{"ok": true, "source": "easyeda-system-library", "stock_price": "not included", "seconds": 8.5, "parts": {"C2680620": {"name": "693071010811", "model3D": null, "Supplier Part": "C2680620", "Manufacturer": "Wurth(伍尔特)", "Manufacturer Part": "693071010811", "Supplier Footprint": "SMD", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://www.we-online.com/components/products/datasheet/693071010811.pdf", "LCSC Part Name": "拔插式 MicroSD卡(TF卡)", "parameters": {"Card Connection Mode": "Push-Pull", "Card Type": "MicroSD Card (TF Card)", "Height Above Board": "1.98mm", "Operating Temperature": "-25℃~+85℃"}}, "C98220": {"name": "RC0603FR-0710KL", "model3D": "R0603", "Supplier Part": "C98220", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "RC0603FR-0710KL", "Supplier Footprint": "0603", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html", "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW", "Value": "10kΩ", "parameters": {"3D Model Title": "R0603", "Type": "Thick Film Resistor", "Tolerance": "±1%", "Power(Watts)": "100mW", "Voltage-Supply(Max)": "75V", "Temperature Coefficient": "±100ppm/℃", "Operating Temperature": "-55℃~+155℃"}}, "C14879": {"name": "MCP73831T-2ATI/OT", "model3D": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95", "Supplier Part": "C14879", "Manufacturer": "MICROCHIP(美国微芯)", "Manufacturer Part": "MCP73831T-2ATI/OT", "Supplier Footprint": "SOT-23-5", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/MCP73831T-2ATI%252FOT/15551.html", "LCSC Part Name": "单节锂离子/锂聚合物充电管理控制器", "parameters": {"3D Model Title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95", "The Chip Type": "Charging IC", "Voltage - Supply": "3.75V~6V", "Charge Current - Max": "550mA", "Charging Saturation Voltage": "4.2V", "End-Off Voltage": "-", "Type of Battery": "Lithium Battery", "Number of Cells": "1", "Operating Temperature": "-40℃~+85℃", "Battery Temperature Detection": "Not supported", "0V Battery Charge": "-", "Supply Current (Iq)": "100nA", "Balance Current": "-", "Interface": "-", "Features": "Constant voltage charging；Constant current charging；Automatic recharge；Charge termination；Programmable charging current；Reverse current blocking；Under-voltage lockout；Trickle charging"}}, "C7469031": {"name": "USB616FC-C2014208", "model3D": "USB-TYPE-C-SMD_TYPE-C-16P-USB616FC", "Supplier Part": "C7469031", "Manufacturer": "", "Manufacturer Part": "USB616FC-C2014208", "Supplier Footprint": "USB-SMD_16Pin", "JLCPCB Part Class": "Extended Part", "Datasheet": "", "LCSC Part Name": "USB616FC-C2014208", "parameters": {"3D Model Title": "USB-TYPE-C-SMD_TYPE-C-16P-USB616FC"}}, "C114662": {"name": "RC0603FR-072K2L", "model3D": "R0603", "Supplier Part": "C114662", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "RC0603FR-072K2L", "Supplier Footprint": "0603", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-072K2L/115906.html", "LCSC Part Name": "厚膜电阻 2.2kΩ ±1% 100mW", "Value": "2.2kΩ", "parameters": {"3D Model Title": "R0603", "Type": "Thick Film Resistor", "Tolerance": "±1%", "Power(Watts)": "100mW", "Voltage-Supply(Max)": "75V", "Temperature Coefficient": "±100ppm/℃", "Operating Temperature": "-55℃~+155℃"}}, "C105580": {"name": "RC0603FR-075K1L", "model3D": "R0603", "Supplier Part": "C105580", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "RC0603FR-075K1L", "Supplier Footprint": "0603", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/RC0603FR-075K1L/106795.html", "LCSC Part Name": "厚膜电阻 5.1kΩ ±1% 100mW", "Value": "5.1kΩ", "parameters": {"3D Model Title": "R0603", "Type": "Thick Film Resistors", "Tolerance": "±1%", "Power(Watts)": "100mW", "Voltage-Supply(Max)": "75V", "Temperature Coefficient": "±100ppm/℃", "Operating Temperature": "-55℃~+155℃"}}, "C7498123": {"name": "XDTP-1001-098", "model3D": null, "Supplier Part": "C7498123", "Manufacturer": "LX(连欣科技)", "Manufacturer Part": "XDTP-1001-098", "Supplier Footprint": "SMD", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/XDTP-1001-098/8568565.html", "LCSC Part Name": "自弹式 MicroSD卡(TF卡) 卡座", "parameters": {"Card Connection Mode": "Push-Push", "Card Type": "MicroSD Card (TF Card)", "Connector Type": "Connector and Ejector", "Additional Card Detection Pins": "No", "Height Above Board": "1.85mm", "Operating Temperature": "-45℃~+80℃"}}, "C162418": {"name": "GRM21BR61E475MA12L", "model3D": "C0805_L2.0-W1.3-H1.3", "Supplier Part": "C162418", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM21BR61E475MA12L", "Supplier Footprint": "0805", "JLCPCB Part Class": "Extended Part", "Datasheet": "https://item.szlcsc.com/datasheet/GRM21BR61E475MA12L/173799.html", "LCSC Part Name": "4.7uF ±20% 25V", "Value": "4.7uF", "parameters": {"3D Model Title": "C0805_L2.0-W1.3-H1.3", "Tolerance": "±20%", "Voltage Rating": "25V", "Temperature Coefficient": "X5R"}}}}
+
+=== 元件庫（PostgreSQL）交叉查詢 ===
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py parts --code C2680620 C98220 C14879 C7469031 C114662 C105580 C7498123
+結果：命中 5 筆（exit 0）：
+- C7469031 / USB616FC-C2014208 / LCSC / connector / USB-SMD_16Pin / source_tier A / pseudo false
+- C7498123 / XDTP-1001-098 / LX / connector / SMD / mpn_confidence confirmed / source_tier A / pseudo false
+- C14879 / MCP73831T-2ATI/OT / Microchip / ic / SOT-23-5 / mpn_confidence confirmed / source_tier A / pseudo false
+- C2680620 / 693071010811 / Würth / connector / SMD / mpn_confidence confirmed / source_tier A / pseudo false
+- C105580 / RC0603FR-075K1L / Yageo / resistor / 0603 / 5.1k / source_tier A / pseudo false
+未命中（exit 3）：C98220、C114662、C162418
+
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py parts --q RC0603FR-0710KL
+結果：[]（exit 3，未命中）
+
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py lookup --q SD
+結果：[]（exit 3，未命中）
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/module_lib.py lookup --q USB
+結果：[]（exit 3，未命中）
+→ 本棒兩頁無電路模組庫命中，依規則自建（spec 直接以 C 編號放置原廠 Device/Symbol/Footprint）。
+
+=== 補充查詢：C22 候選 ===
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py search "4.7uF 0603 X7R" 8
+結果（8 筆，pseudo_code true 者為 C9900026810，不可採用）：
+- C2180134 CX0603MRX7R8BB223 YAGEO SMD-4P 1.6x0.9mm（22µF/16V X7R）
+- C2167847 CX0603MRX7R0BB472 YAGEO SMD-4P 1.6x0.9mm（4.7µF/50V X7R）
+- C49326650 0603X7R475K6R3NT AIDE 0603（4.7µF ±10% 6.3V X7R）
+- C1952593 CC0603MRX7R5BB475 YAGEO 0603（4.7µF ±20% 6.3V X7R）
+- C6119877 CGA0603X7R475K100JT HRE 0603（4.7µF ±10% 10V X7R）
+- C48543608 TCC0603X7R475K160CT CCTC 0603（4.7µF ±10% 16V X7R）
+- C2976057 V475K0603X7R6R3NET VIIYONG 0603（4.7µF ±10% 6.3V X7R）
+→ 本棒最終採用 C162418（GRM21BR61E475MA12L，4.7µF ±20% 25V X5R 0805），理由見 Z6 報告 §4.3（datasheet §3.1 要求 VDD 旁路最小 4.7 µF；0805 屬 D-016 允許之電源電容封裝）。
+
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py lcsc C162418
+結果：{"name": "GRM21BR61E475MA12L", "Manufacturer": "muRata(村田)", "Supplier Footprint": "0805", "Value": "4.7uF", "Tolerance": "±20%", "Voltage Rating": "25V", "Temperature Coefficient": "X5R", "JLCPCB Part Class": "Extended Part"}
+
+=== 腳位實查（EasyEDA 符號）===
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --page 60ac0ad7f39f5316 --pins C2680620 C98220
+結果：C2680620 符號只有 10 腳（腳號 1～10，腳名為數字），無 SD 標準腳名；C98220 兩腳（pin1 dx −20 / pin2 dx +20，rot 0）。
+
+指令：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session 657f7ca9-e50c-4337-923a-ea0ad51e76e8 --page 404619a237ad8c67 --pins C14879 C7469031 C105580 C98220 C114662 C162418
+結果：
+- C14879（SOT-23-5）：pin1 STAT / pin2 VSS / pin3 VBAT / pin4 VDD / pin5 PROG → 與 Microchip DS21984A 一致。
+- C7469031（USB-C 16 pin）：A1B12 GND / A4B9 VBUS / A5 CC1 / A6 DP1 / A7 DN1 / A8 SBU1 / B1A12 GND / B4A9 VBUS / B5 CC2 / B6 DP2 / B7 DN2 / B8 SBU2 / 13-16 GND → 與 USB Type-C 標準接腳一致。
+- C105580、C98220、C114662、C162418：各 2 腳（pin1 dx −20 / pin2 dx +20，rot 0；rot 90 時 pin1 朝上、pin2 朝下）。

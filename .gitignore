@@ -26,6 +26,46 @@ projects/*/logs/queue_smoke/
 projects/*/logs/verify/*.py
 projects/*/logs/verify/status_dump.json
 
+# The gate evidence that GATES.md cites. These are the readable reports
+# a reviewer needs: the dispatch plan of the gate, the PM review
+# verdicts, the QA reports and the verification findings. The rest of
+# the log tree (raw dumps, archives, one-off probes) stays on this
+# machine.
+# A file under an ignored directory cannot be re-included, so each
+# directory is re-included first and its files after it.
+# Scoped to this one project: the other project's log tree is a raw
+# archive and stays on the machine.
+!projects/barcode-scanner-ms7a37/logs/dispatch/
+!projects/barcode-scanner-ms7a37/logs/dispatch/queue_*_plan.md
+!projects/barcode-scanner-ms7a37/logs/dispatch/*.md
+!projects/barcode-scanner-ms7a37/logs/verify/
+!projects/barcode-scanner-ms7a37/logs/verify/*.md
+!projects/barcode-scanner-ms7a37/logs/verify/*.json
+!projects/barcode-scanner-ms7a37/logs/verify/cst328_addr_proof/
+!projects/barcode-scanner-ms7a37/logs/verify/cst328_addr_proof/*
+!projects/barcode-scanner-ms7a37/logs/verify/qa/
+!projects/barcode-scanner-ms7a37/logs/verify/qa/*.json
+!projects/barcode-scanner-ms7a37/logs/verify/qa/*.md
+# ... but the one-off scripts and scratch lists under verify/ stay out.
+projects/barcode-scanner-ms7a37/logs/verify/*.py
+projects/barcode-scanner-ms7a37/logs/verify/*.sh
+projects/barcode-scanner-ms7a37/logs/verify/*.js
+projects/barcode-scanner-ms7a37/logs/verify/*.desktop
+projects/barcode-scanner-ms7a37/logs/verify/*.xwd
+projects/barcode-scanner-ms7a37/logs/verify/*.txt
+projects/barcode-scanner-ms7a37/logs/verify/tool_patch/
+projects/barcode-scanner-ms7a37/logs/verify/scratch_paths*.txt
+projects/barcode-scanner-ms7a37/logs/verify/patch_gitignore_probe_ext*.py
+projects/barcode-scanner-ms7a37/logs/verify/cst328_addr_proof/*.py
+# ... and so does the backup copy of the old GATES.md.
+projects/barcode-scanner-ms7a37/logs/bak/*.png
+
+# The zoom tiles of a rendered schematic page (_r1c1.png and friends).
+# They are rectangular crops of the same image at a higher zoom; the
+# full page render is the evidence and is already in the tree.
+projects/*/02_schematic/drafts/hd/*/*_r*c*.png
+projects/*/02_schematic/drafts/hd/*/*_r*c*.json
+
 # Large CAD / mesh / manufacturing binaries (use Git LFS or object storage later)
 *.step
 *.stp
@@ -39,6 +79,30 @@ projects/*/logs/verify/status_dump.json
 *.zip
 *.gbr
 *.drl
+
+# The download scratch files: a browser or fetch tool that was pointed at
+# a file URL writes the body to a .bin, and a blocked fetch writes an
+# "Access Denied" page. Neither is a document.
+*.bin
+projects/*/01_research/drafts/*.html
+projects/*/01_research/drafts/s.txt
+projects/*/01_research/drafts/j1.txt
+projects/*/01_research/drafts/j2.txt
+# The failed fetches of a datasheet: the file holds a 404 page, an
+# "access denied" notice or an XML error instead of the PDF. The name
+# says what was wanted, not what was got, so they must not be read as
+# a datasheet.
+projects/*/01_research/drafts/cst328_ds.pdf
+projects/*/01_research/drafts/cst816d_ds.pdf
+projects/*/01_research/drafts/cst816d_datasheet.pdf
+projects/*/01_research/drafts/esp32s3_ds.pdf
+projects/*/01_research/drafts/mcp73831_ds.pdf
+projects/*/01_research/drafts/mcp73831_ds_official.pdf
+projects/*/01_research/drafts/tmp_ds.pdf
+projects/*/01_research/drafts/wurth_693071010811.pdf
+projects/*/01_research/drafts/wurth_693071010811_ds.pdf
+projects/*/01_research/drafts/ddg_ql3301_code.txt
+projects/*/01_research/drafts/usbtypec_spec.txt
 
 # Secrets
 .env
@@ -68,7 +132,69 @@ projects/*/05_firmware/repo/
 # The scratch symlinks that link the helper scripts in
 # projects/*/06_test/tests/ to the repo root. They are a convenience for
 # running a script from anywhere; they are not part of the repository.
-/pp.py cps.py crs.py cu.py bpp.py atr.py rlc.py sc.py crl.py fwr.py cre.py pgl.py check_pgfw.py _cal_fww.py build_fw.py sw.py check_all_roots_agree.py check_gateways_have_plugin.py check_hook_registered.py check_plugin_in_fresh_process.py check_plugin_not_env.py check_real_env_untouched.py check_remote_state.py check_remote_logs.py reconcile_log_counts.py prepare_push.py show_commit.py stage_worktree.py check_push_safety.py build_push_plan.py check_untracked.py patch_gitignore_logs.py attach_to_remote.py verify_fw_copy.py copy_fw_workspace.py build_fw_in_project.py check_fw_workspace.py check_fw_root_ambiguity.py fw_workspace_report.py refresh_roots.py cleanup_probe_project.py patch_gen_agents_fw_only.py check_patch_gen_agents_fw_only.py
+/_cal_fww.py
+/atr.py
+/attach_to_remote.py
+/bpp.py
+/build_fw.py
+/build_fw_in_project.py
+/build_push_plan.py
+/check_all_roots_agree.py
+/check_fw_root_ambiguity.py
+/check_fw_workspace.py
+/check_gateways_have_plugin.py
+/check_hook_registered.py
+/check_patch_gen_agents_fw_only.py
+/check_pgfw.py
+/check_plugin_in_fresh_process.py
+/check_plugin_not_env.py
+/check_push_safety.py
+/check_real_env_untouched.py
+/check_remote_logs.py
+/check_remote_state.py
+/check_untracked.py
+/cleanup_probe_project.py
+/copy_fw_workspace.py
+/cps.py
+/cre.py
+/crl.py
+/crs.py
+/csl.py
+/cu.py
+/eda_cmp_probe.py
+/eda_pages_probe.py
+/eda_uuids_probe.py
+/final_push_check.py
+/fw_workspace_report.py
+/fwr.py
+/list_bad_logfiles.py
+/patch_gitignore_probe_ext.py
+/patch_gitignore_probe_ext2.py
+/patch_gitignore_probe_ext3.py
+/patch_gen_agents_fw_only.py
+/patch_gitignore_logs.py
+/pgl.py
+/pp.py
+/prepare_push.py
+/probe_g3_scope.py
+/probe_g3_try2_root.py
+/probe_g3_write_root.py
+/probe_g3_write_root2.py
+/reconcile_log_counts.py
+/refresh_roots.py
+/rlc.py
+/sc.py
+/show_commit.py
+/stage_worktree.py
+/stop_api_run.py
+/sw.py
+/verify_fw_copy.py
+
+# The one-off probe scripts in 06_test/tests/ and the staged copies of
+# the tools. They are scratch for one investigation, not part of the
+# workstation.
+projects/esp32s3-barcode-scanner/06_test/tests/probe*.py
+projects/esp32s3-barcode-scanner/06_test/_stage/
 
 # The same rule for the evaluation results tree.
 evals/*/logs/*

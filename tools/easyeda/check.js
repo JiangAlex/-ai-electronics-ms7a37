@@ -24,5 +24,8 @@ for (const c of Object.values(n.components || {})) {
 const ercList = await eda.sch_Drc.check(false, false, true);
 const ercPass = await eda.sch_Drc.check(false, false, false);
 const shorted = (ercList || []).filter(e => e.rule === "GLOBALNETSHORTED");
-return { consistent, pinNets, ercPass, ercCount: (ercList || []).length, shorted: shorted.length,
+// 2026-12-24: also return each part's codes (what the G2 readback evidence lists per pin)
+const parts = Object.values(n.components || {}).filter(c => c.props && c.props.Designator)
+  .map(c => ({ ref: c.props.Designator, code: c.props["Supplier Part"] || "", mpn: c.props["Manufacturer Part"] || "" }));
+return { consistent, pinNets, parts, ercPass, ercCount: (ercList || []).length, shorted: shorted.length,
          erc: (ercList || []).map(e => ({ type: e.type, rule: e.rule, net: e.net, items: (e.primitives || []).map(p => p.designator ? `${p.designator}.${p.name}` : p.name) })) };

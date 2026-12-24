@@ -1,0 +1,90 @@
+{
+ "ok": true,
+ "netlist": {
+  "U4-1": "GND",
+  "U4-2": "",
+  "U4-3": "VBAT_RAW",
+  "U4-4": "GND",
+  "U4-5": "ALRT",
+  "U4-6": "GND",
+  "U4-7": "I2C_SCL",
+  "U4-8": "I2C_SDA",
+  "U4-9": "GND",
+  "C17-1": "VBAT_RAW",
+  "C17-2": "GND",
+  "R5-1": "SYS_3V3",
+  "R5-2": "ALRT",
+  "R6-1": "SYS_3V3",
+  "R6-2": "I2C_SDA",
+  "R7-1": "SYS_3V3",
+  "R7-2": "I2C_SCL"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C17",
+  "R5",
+  "R6",
+  "R7",
+  "U4"
+ ],
+ "nets": 6,
+ "wires": 21,
+ "power_symbols": 1,
+ "ground_symbols": 5,
+ "labels": 4,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  340,
+  3020,
+  1210,
+  3280
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z3_i2c_gauge_spec_v0.1_20261223.png",
+ "bom": [
+  {
+   "ref": "U4",
+   "code": "C2682616",
+   "name": "MAX17048G+T10",
+   "value": ""
+  },
+  {
+   "ref": "C17",
+   "code": "C1591",
+   "name": "CL10B104KB8NNNC",
+   "value": "Capacitance:100nF"
+  },
+  {
+   "ref": "R5",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R6",
+   "code": "C114662",
+   "name": "RC0603FR-072K2L",
+   "value": "Resistance:2.2kΩ"
+  },
+  {
+   "ref": "R7",
+   "code": "C114662",
+   "name": "RC0603FR-072K2L",
+   "value": "Resistance:2.2kΩ"
+  }
+ ],
+ "polarity": [],
+ "erc": {
+  "scope": "project-level",
+  "note": "EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為 2026-12-24 第 19 棒於整個草稿專案實測之同一份結果（重畫 Z1／Z2／Z6 之後），非本頁單獨量測。",
+  "ercTotal": 41,
+  "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+  "erc_error_count": 0,
+  "erc_warn_count": 41,
+  "shorted": 0,
+  "bySheet_for_this_page": 21
+ },
+ "ercPass": true
+}

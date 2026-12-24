@@ -15,9 +15,9 @@ metadata:
 ## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
 
 ```
-/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py info <絕對路徑.step|.stl>
-/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py interference <外殼絕對路徑> <零件絕對路徑> [x,y,z]
-/home/alex_chiang/ai-electronics/tools/scripts/freecad_check.py to-step <絕對路徑.stl>
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/freecad_check.py info <絕對路徑.step|.stl>
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/freecad_check.py interference <外殼絕對路徑> <零件絕對路徑> [x,y,z]
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/freecad_check.py to-step <絕對路徑.stl>
 ```
 
 - 不要直接呼叫 `freecad` / `freecad.cmd`，不要用 `execute_code`，不要自己寫程式分析模型。

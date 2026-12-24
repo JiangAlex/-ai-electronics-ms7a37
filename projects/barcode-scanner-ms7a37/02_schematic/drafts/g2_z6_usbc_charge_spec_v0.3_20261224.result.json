@@ -1,0 +1,138 @@
+{
+ "ok": true,
+ "netlist": {
+  "J4-13": "GND",
+  "J4-14": "GND",
+  "J4-15": "GND",
+  "J4-16": "GND",
+  "J4-B8": "",
+  "J4-B7": "USB_DM",
+  "J4-B6": "USB_DP",
+  "J4-B5": "USB_CC2",
+  "J4-B4A9": "USB_VBUS",
+  "J4-B1A12": "GND",
+  "J4-A8": "",
+  "J4-A7": "USB_DM",
+  "J4-A6": "USB_DP",
+  "J4-A5": "USB_CC1",
+  "J4-A4B9": "USB_VBUS",
+  "J4-A1B12": "GND",
+  "U2-1": "CHG_STAT",
+  "U2-2": "GND",
+  "U2-3": "VBAT",
+  "U2-4": "USB_VBUS",
+  "U2-5": "$6N65",
+  "R13-1": "USB_CC1",
+  "R13-2": "GND",
+  "R14-1": "USB_CC2",
+  "R14-2": "GND",
+  "R15-1": "SYS_3V3",
+  "R15-2": "CHG_STAT",
+  "R16-1": "$6N65",
+  "R16-2": "GND",
+  "C22-1": "USB_VBUS",
+  "C22-2": "GND",
+  "D1-1": "USB_DM",
+  "D1-2": "USB_DP",
+  "D1-3": "GND"
+ },
+ "persist": "ok",
+ "consistent": "ok",
+ "parts": [
+  "C22",
+  "D1",
+  "J4",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "U2"
+ ],
+ "nets": 10,
+ "wires": 40,
+ "power_symbols": 3,
+ "ground_symbols": 12,
+ "labels": 6,
+ "label_fallback": [],
+ "problems": [],
+ "pins_not_in_spec": [],
+ "region": [
+  390,
+  2620,
+  1445,
+  3580
+ ],
+ "png": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z6_usbc_charge_spec_v0.3_20261224.png",
+ "bom": [
+  {
+   "ref": "J4",
+   "code": "C7469031",
+   "name": "USB616FC-C2014208",
+   "value": ""
+  },
+  {
+   "ref": "U2",
+   "code": "C14879",
+   "name": "MCP73831T-2ATI/OT",
+   "value": ""
+  },
+  {
+   "ref": "R13",
+   "code": "C105580",
+   "name": "RC0603FR-075K1L",
+   "value": "Resistance:5.1kΩ"
+  },
+  {
+   "ref": "R14",
+   "code": "C105580",
+   "name": "RC0603FR-075K1L",
+   "value": "Resistance:5.1kΩ"
+  },
+  {
+   "ref": "R15",
+   "code": "C98220",
+   "name": "RC0603FR-0710KL",
+   "value": "Resistance:10kΩ"
+  },
+  {
+   "ref": "R16",
+   "code": "C114662",
+   "name": "RC0603FR-072K2L",
+   "value": "Resistance:2.2kΩ"
+  },
+  {
+   "ref": "C22",
+   "code": "C162418",
+   "name": "GRM21BR61E475MA12L",
+   "value": "Capacitance:4.7uF"
+  },
+  {
+   "ref": "D1",
+   "code": "C1855726",
+   "name": "TPD2E2U06DCKR",
+   "value": "Reverse Stand-Off Voltage (Vrwm):5.5V; Voltage - Breakdown:6.5V"
+  }
+ ],
+ "polarity": [
+  {
+   "ref": "D1",
+   "pins": {
+    "IO1": "USB_DM",
+    "IO2": "USB_DP",
+    "GND": "GND"
+   }
+  }
+ ],
+ "erc": {
+  "scope": "project-level",
+  "note": "2026-12-24 第 19 棒實測（重畫後）。EasyEDA sch_Drc.check 僅提供專案級結果，無頁級 API；下列數值為同一份專案級實測（整個草稿專案 8 頁合計），非本頁單獨量測。",
+  "ercTotal": 41,
+  "ercRules": ["warn:OBJECTOUTSIDESHEET"],
+  "erc_error_count": 0,
+  "erc_warn_count": 41,
+  "shorted": 0,
+  "bySheet_for_this_page": 0
+ },
+ "ercPass": true,
+ "readback": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_z6_usbc_charge_readback_v0.4_20261224.json"
+ }

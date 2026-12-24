@@ -1,6 +1,6 @@
 ---
 name: easyeda-design-recipe
-description: "electronics-agent（原理圖）與 pcb-agent（PCB）共用：用 EasyEDA MCP 在 EasyEDA Pro 畫原理圖與 PCB 的已驗證步驟（Kiro 2026-12-03 實測）：開專案、依 LCSC 編號放元件、帶網路名稱接線、網表核對、ERC（未驗證）、匯入 PCB、板框、擺件、自動佈線、DRC、存檔。要在 EasyEDA 建立或修改設計時先讀。"
+description: "electronics-agent（原理圖）與 pcb-agent（PCB）共用：用 EasyEDA MCP 在 EasyEDA Pro 畫原理圖與 PCB 的已驗證步驟（Kiro 2026-12-03 實測）：開專案、依 LCSC 編號放元件、帶網路名稱接線、網表核對、ERC（`sch_check.py`，Kiro 2026-12-24 實測讀回與 ERC 可用）、匯入 PCB、板框、擺件、自動佈線、DRC、存檔。要在 EasyEDA 建立或修改設計時先讀。"
 version: 0.4.4
 platforms: [linux]
 metadata:
@@ -62,7 +62,7 @@ metadata:
 
 1. 用 MCP `open` 開專案取得 `sessionId`，用 `init_docs` 或 `dmt_Board.getAllBoardsInfo()` 取得原理圖頁 `pageUuid`。
 2. **先查腳位再擺**（不要自己放測試元件）：
-   `python3 /home/alex_chiang/ai-electronics/tools/scripts/sch_draw.py --session <sessionId> --page <pageUuid> --pins <C編號> <C編號> ...`（一次最多 8 個；同一批要一次查完，不要反覆試：每次放置再刪除都會在頁面檔留下空紀錄）
+   `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session <sessionId> --page <pageUuid> --pins <C編號> <C編號> ...`（一次最多 8 個；同一批要一次查完，不要反覆試：每次放置再刪除都會在頁面檔留下空紀錄）
    回傳每個料號在 rot 0 / 90 / 180 / 270 時，每支腳的腳號、腳名、相對元件 x, y 的位置（`dx`, `dy`）與出線方向（`leaves`）。用它決定 rot（兩腳元件：接電源 / 訊號的腳 `leaves: up`、接地的腳 `leaves: down`）與元件間距（引腳前方要留 ≥ 25）。
 3. 用 `write_file` 寫 layout spec：`projects/<專案>/02_schematic/drafts/<區塊>_layout_v<版>_<日期>.json`：
    ```json
@@ -74,7 +74,7 @@ metadata:
    ```
    `nets` 要列出**每一支要接的腳**（「位號-腳號」，腳號是 EasyEDA 符號上的號碼）；不接的腳放 `nc`。
 4. terminal 執行（一定用 `python3` 開頭，不要加 `2>&1` 等重導向）：
-   `python3 /home/alex_chiang/ai-electronics/tools/scripts/sch_draw.py --session <sessionId> --netlist <設計網表完整路徑> <spec 完整路徑>`
+   `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_draw.py --session <sessionId> --netlist <設計網表完整路徑> <spec 完整路徑>`
    工具會：放元件 → 讀回真正的腳位 → 繞線（只走水平 / 垂直，不碰別條網路的腳、不在別條網路的線上轉彎或停下；交叉可以，EasyEDA 交叉不會相連）→ 畫線、電源 / 地符號、標籤、NC → 讀回網表逐條核對 → 在 spec 旁存 PNG。
 5. 看回傳 JSON：
    - `mismatches`（錯誤，沒有畫任何東西）：spec 和設計網表不一致，逐條照著改 spec；`hints` 會指出對調網路的兩腳元件 → 改 rot。
@@ -83,11 +83,19 @@ metadata:
    - `pins_not_in_spec`：符號上有、spec 沒寫的腳 → 補進 `nets` 或 `nc`。
    - `missing`（錯誤）：腳號跟 EasyEDA 符號對不上 → 錯誤訊息裡有符號的真實腳號與腳名，照著改。
 6. **一定要看 PNG**（`vision_analyze` 讀 spec 旁的 `.png`）：元件有沒有照功能排、線有沒有擠在一起、有沒有難以辨認的交叉。不好就重畫。
-7. 重畫：MCP `invoke` 執行 `codeFile: /home/alex_chiang/ai-electronics/tools/easyeda/clear_region.js`，args `{"page", "x1", "y1", "x2", "y2"}`（用回傳的 `region`），再改 spec 重跑。**只清自己這個區塊的範圍。**
-8. 全部區塊畫完：MCP `invoke` 執行 `codeFile: /home/alex_chiang/ai-electronics/tools/easyeda/check.js`，args `{"page"}`：`shorted` 必須是 0，ERC 警告逐條說明。
+7. 重畫：MCP `invoke` 執行 `codeFile: /home/alex_chiang/ai-electronics-ms7a37/tools/easyeda/clear_region.js`，args `{"page", "x1", "y1", "x2", "y2"}`（用回傳的 `region`），再改 spec 重跑。**只清自己這個區塊的範圍。**
+8. 全部區塊畫完（或要交讀回證據時）：用固定工具讀回網表並跑 ERC，**不要自己寫 JavaScript 經 MCP 讀回或跑 ERC**（2026-12-24 G2：自寫讀回程式時，模型 4 次把工具呼叫印成文字、沒有執行，整棒沒有產出）：
+   `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/sch_check.py --session <sessionId> --page <pageUuid> --out <projects/<專案>/02_schematic/drafts/xxx_check_v<版>_<日期>.json> --netlist <設計網表完整路徑>`
+   - 結果檔內有讀回原文（`readback.pinNets` 逐腳網路、`readback.parts` 每顆元件的 C 編號與 MPN、`readback.erc` ERC 明細）與設計網表逐腳比對（`diffs`）；交件時引用這個檔案，讀回證據不用再手抄。
+   - `shorted` 必須是 0；`diffs` 必須是空的；ERC 警告逐條說明（別的頁還沒畫時，`SHOWDANDLING` 網路只有一端是正常的）。
+   - 比對的是連線，不只名稱：沒有網路標籤的網路 EasyEDA 會自動命名（例如 `$2N89`），連線正確時列在 `notes`，不算差異；要不要補標籤由你判斷並在報告說明。
+   - exit 0＝沒有短路、沒有差異；2＝讀回成功但有問題；1＝讀不到（照錯誤原文回報，不要重試超過 1 次）。
+   - `easyeda_pro_call` 只用在固定工具沒有涵蓋的操作（例如開專案、存檔、關 session）。
 9. 存檔、關 session（見下節），交付時附每個區塊的 spec、PNG 路徑與 check 結果。
 
 ## 交件前自我檢查（必做，2026-12-16 老闆指示）
+
+**`sch_draw.py` 自動產生的 PNG 只供參考，不能當圖面證據**（2026-12-23 g2-z1-1a：RD 發現它可能是未重畫的舊畫面）；交件的圖面證據一律用 `sch_export_png.py` 匯出的 PNG。
 
 `sch_draw.py` 的 `consistent: ok` 只代表「圖和網表一致」，**不代表網表或料號是對的**（12-15 Z5：R18 放錯成 100 kΩ、D5 齊納接反，工具都顯示通過）。每畫完一區，交件前自己做完下面 4 項，結果寫進回報，不要等老闆或 Kiro 檢查：
 
@@ -125,7 +133,7 @@ python3 tools/scripts/sch_export_png.py --session <sid> --project <專案> [--pa
 `invoke` 沒帶 `session` 會被 EasyEDA 拒絕：`VALIDATION_ERROR: (root): must have required property 'session'`。正確順序：
 
 1. 開專案取得 session：
-   `easyeda_pro_call` → `{"path": "open", "input": {"path": "/home/alex_chiang/ai-electronics/projects/<專案>/02_schematic/easyeda/<name>/<name>.eprj3", "headless": true}}`
+   `easyeda_pro_call` → `{"path": "open", "input": {"path": "/home/alex_chiang/ai-electronics-ms7a37/projects/<專案>/02_schematic/easyeda/<name>/<name>.eprj3", "headless": true}}`
    → 從回傳的 `value` 取出 `sessionId`（記下來，整個步驟都要用）。
 2. 每一步：
    `easyeda_pro_call` → `{"path": "invoke", "input": {"session": "<sessionId>", "code": "<async 函式內容>", "args": {...}}}`
@@ -142,7 +150,7 @@ python3 tools/scripts/sch_export_png.py --session <sid> --project <專案> [--pa
 - **同一個錯誤出現 2 次就停**，在回覆中列出：哪一步、送出的 `path` 與 `input`（程式碼可節錄）、錯誤代碼與原文、你判斷的原因、下一步建議。不要一直重試。
 - 連續失敗 3 次，Hermes 會暫停這個 MCP 約 60 秒（`MCP server 'easyeda' is unreachable after 3 consecutive failures`）。這通常是**自己的參數錯誤**造成，不是伺服器壞掉；先修參數，不要等它恢復後重送同樣的呼叫。
 - `open` 回 `REQUEST_TIMEOUT`（EasyEDA 自己的 60 秒上限）：操作可能其實還在進行。先等 30 秒，用 `doctor` 確認伺服器在線，再用 `session.list` 看該專案是否已經有 session；有就直接用，沒有才重送一次 `open`。第二次仍逾時就停下回報。
-- 每次呼叫的放行 / 擋下與結果（成功或錯誤代碼、訊息）都記在 `/home/alex_chiang/ai-electronics/logs/easyeda_calls.jsonl`，回報時可以引用。
+- 每次呼叫的放行 / 擋下與結果（成功或錯誤代碼、訊息）都記在 `/home/alex_chiang/ai-electronics-ms7a37/logs/easyeda_calls.jsonl`，回報時可以引用。
 
 ## 步驟（每一步都要檢查回傳 `ok`）
 
@@ -155,8 +163,8 @@ python3 tools/scripts/sch_export_png.py --session <sid> --project <專案> [--pa
 | 4 | 放元件 | `lib_Device.getByLcscIds("C…")` 取得器件 → `sch_PrimitiveComponent.create(dev, x, y, undefined, 0, false, true, true)`；用 `getAllPinsByPrimitiveId` 讀引腳的 `getState_PinNumber/PinName/X/Y` |
 | 5 | 位號 | `sch_PrimitiveComponent.modify(id, { designator: "U1" })` |
 | 6 | 接線 | `sch_PrimitiveWire.create([x1, y1, x2, y2], "<網路名>")`：起點用**引腳原始座標**（不要四捨五入），同名網路自動連通 |
-| 7 | 核對網表 | `JSON.parse(await sch_Netlist.getNetlist())` → `components[*].props.Designator` + `pinInfoMap[pin].net`，和設計意圖逐腳比對，不一致就停 |
-| 7b | ERC（**未經 Kiro 驗證**） | 先用 `help` / `call doc.api` 找原理圖 ERC 的 API（可能叫 `sch_Drc.check` 或類似名稱），確認簽名後再呼叫，取得通過與否與明細。第一次使用時把找到的 API、參數、回傳格式與結果寫進專案 `logs/`，並在回覆中回報；找不到或失敗時標「ERC 未執行」，不要捏造結果 |
+| 7 | 核對網表 | `sch_draw.py` 畫完會自己核對；整頁或交件前用 `sch_check.py --netlist`（見上節第 8 點）。工具內部用 `sch_Netlist.getNetlist()`，不要自己寫 |
+| 7b | ERC | **用 `sch_check.py`（見上節第 8 點）**，它呼叫 `sch_Drc.check(false, false, true)`（tools/easyeda/check.js，訓練課程用過）。不要自己找 API、不要自己寫程式；工具失敗時標「ERC 未執行」並附錯誤原文，不要捏造結果 |
 | 8 | 存原理圖 | `sch_Document.save()` |
 | 9 | 匯入 PCB | 開 PCB 文件 → `pcb_Document.importChanges(undefined, true)`（`force=true` 不跳視窗） |
 | 10 | 板框 | `pcb_MathPolygon.createPolygon(["R", 0, 0, W, H, 0, 0])` → `pcb_PrimitivePolyline.create("", 11, poly, 10, false)`。**PCB 單位 mil**（1 mm = 39.37 mil）；多邊形用 SVG 座標（y 向下），元件座標用笛卡兒（y 向上）→ 板內 y 為負值 |
@@ -174,4 +182,4 @@ python3 tools/scripts/sch_export_png.py --session <sid> --project <專案> [--pa
 - 這是草稿；自動佈線未做阻抗、電流、RF 考量，**不代表 G2 / G3 通過**。
 - 不輸出 Gerber / BOM / CPL（G3、G5 未批准）。
 
-參考實作（Kiro 驗證腳本，唯讀）：`/home/alex_chiang/ai-electronics/projects/_eda_tests/`
+參考實作（Kiro 驗證腳本，唯讀）：`/home/alex_chiang/ai-electronics-ms7a37/projects/_eda_tests/`

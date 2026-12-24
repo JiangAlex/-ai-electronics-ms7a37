@@ -1,0 +1,723 @@
+High Performance
+Synchronous Buck EVM
+Using the TPS5210
+
+                User’s Guide
+
+
+
+
+March 1999         Mixed-Signal Products
+                                 SLVU010
+                                             IMPORTANT NOTICE
+
+Texas Instruments and its subsidiaries (TI) reserve the right to make changes to their products or to discontinue
+any product or service without notice, and advise customers to obtain the latest version of relevant information
+to verify, before placing orders, that information being relied on is current and complete. All products are sold
+subject to the terms and conditions of sale supplied at the time of order acknowledgement, including those
+pertaining to warranty, patent infringement, and limitation of liability.
+
+TI warrants performance of its semiconductor products to the specifications applicable at the time of sale in
+accordance with TI’s standard warranty. Testing and other quality control techniques are utilized to the extent
+TI deems necessary to support this warranty. Specific testing of all parameters of each device is not necessarily
+performed, except those mandated by government requirements.
+
+CERTAIN APPLICATIONS USING SEMICONDUCTOR PRODUCTS MAY INVOLVE POTENTIAL RISKS OF
+DEATH, PERSONAL INJURY, OR SEVERE PROPERTY OR ENVIRONMENTAL DAMAGE (“CRITICAL
+APPLICATIONS”). TI SEMICONDUCTOR PRODUCTS ARE NOT DESIGNED, AUTHORIZED, OR
+WARRANTED TO BE SUITABLE FOR USE IN LIFE-SUPPORT DEVICES OR SYSTEMS OR OTHER
+CRITICAL APPLICATIONS. INCLUSION OF TI PRODUCTS IN SUCH APPLICATIONS IS UNDERSTOOD TO
+BE FULLY AT THE CUSTOMER’S RISK.
+
+In order to minimize risks associated with the customer’s applications, adequate design and operating
+safeguards must be provided by the customer to minimize inherent or procedural hazards.
+
+TI assumes no liability for applications assistance or customer product design. TI does not warrant or represent
+that any license, either express or implied, is granted under any patent right, copyright, mask work right, or other
+intellectual property right of TI covering or relating to any combination, machine, or process in which such
+semiconductor products or services might be or are used. TI’s publication of information regarding any third
+party’s products or services does not constitute TI’s approval, warranty or endorsement thereof.
+
+
+
+
+                              Copyright  1999, Texas Instruments Incorporated
+                                                    Related Documentation From Texas Instruments
+
+
+
+
+                                                                                    Preface
+
+
+                                                                Read This First
+
+
+About This Manual
+                    This User’s Guide describes how to connect and evaluate a synchronous buck
+                    regulator using a TI TPS5210 Programmable Synchronous Buck Regulator
+                    Controller.
+
+                    The User’s Guide describes the TPS5210EVM-119 Buck Converter
+                    Evaluation Module (SLVP119) that provides a convenient method for
+                    evaluating the performance of a synchronous buck converter using the
+                    TPS5210 Ripple Regulator Controller designed to meet or exceed the Intel
+                    VRM8.3 DC-DC converter electrical specifications. A complete designed and
+                    tested power supply is presented. Test results can be found in Designing Fast
+                    Response Synchronous Buck Regulators Using the TPS5210 Application
+                    Report, Literature Number SLVA044
+
+How to Use This Manual
+                    This document contains the following chapters:
+
+                    - Chapter 1 Introduction
+                    - Chapter 2 Schematic
+                    - Chapter 3 Physical Layouts
+                    - Chapter 4 Bills of Material
+Related Documentation From Texas Instruments
+                    - Designing Fast Response Synchronous Buck Regulators Using the
+                        TPS5210 Application Report, Literature Number SLVA044.
+
+                    - TPS5210 PROGRAMMABLE SYNCHRONOUS-BUCK REGULATOR
+                        CONTROLLER Data Sheet, Literature Number SLVS171
+
+Related Documentation From Intel
+                    - VRM 8.3 DC-DC Converter Design Guidelines Intel document Order
+                        number: 243870–001, June 1998.
+
+
+
+                                                                        Read This First        iii
+Trademarks
+
+FCC Warning
+                        This equipment is intended for use in a laboratory test environment only. It
+                        generates, uses, and can radiate radio frequency energy and has not been
+                        tested for compliance with the limits of computing devices pursuant to subpart
+                        J of part 15 of FCC rules, which are designed to provide reasonable protection
+                        against radio frequency interference. Operation of this equipment in other
+                        environments may cause interference with radio communications, in which
+                        case the user at his own expense will be required to take whatever measures
+                        may be required to correct this interference.
+
+
+Trademarks
+TI is a trademark of Texas Instruments Incorporated.
+
+
+
+
+iv
+                                                                                                            Running Title—Attribute Reference
+
+
+
+
+                                                                                                                                 Contents
+
+1     Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-1
+      1.1   Background . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-2
+      1.2   Performance Specification Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-3
+      1.3   Voltage Identification Codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-4
+
+2     Schematic . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2-1
+      2.1  Schematic Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2-2
+
+3     Physical Layouts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3-1
+      3.1   Board Layout . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3-2
+      3.2   Input/Output Connections . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3-3
+
+4     Bill of Materials . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4-1
+
+
+
+
+                                                                                                                                      Figures
+2–1         SLVP119 Schematic Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2-3
+3–1         SLVP119 Board Layout . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3-2
+3–2         SLVP119 Input/Output Connections . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3-3
+
+
+
+
+                                                                                                                                         Tables
+1–1         Performance Specification Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-3
+1–2         Voltage Identification Codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1-4
+4–1         SLVP119 Bill of Materials . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4-2
+
+
+
+
+                                                                                                                                  Contents                    v
+vi
+                                                                                              Chapter 1
+
+                                                                                Introduction
+
+This user’s guide describes the TPS5210EVM-119 Synchronous Buck
+Converter Evaluation Module (SLVP119). The SLVP119 provides a
+convenient method for evaluating the performance of a synchronous buck
+converter using the TPS5210 Ripple Regulator Controller. The TPS5210
+meets or exceeds the Intel VRM8.3 dc-dc converter electrical specifications.
+A complete designed and tested power supply is presented. The power supply
+is a programmable step-down dc-dc EVM that can deliver up to 20 A of
+continuous output current at a programmable output voltage from 1.3 V to
+3.5 V determined by a 5 bit DAC code. The PWB board layout provides test
+points for viewing waveforms.
+
+
+
+Topic                                                                                                            Page
+
+ 1.1    Background . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1–2
+ 1.2    Performance Specification Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . 1–3
+ 1.3    Voltage Identification Codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1–4
+
+
+
+
+                                                                                    Introduction                       1-1
+Background
+
+1.1 Background
+                 New high performance microprocessors may require from 40 to 80 watts of
+                 power for the CPU alone. Load current must be supplied with up to 30 A/µs
+                 slew rate while keeping the output voltage within tight regulation and response
+                 time tolerances. Parasitic interconnect impedances between the power supply
+                 and the processor must be kept to a minimum. Fast responding synchronous
+                 buck dc/dc converters controlled by the Texas Instruments TPS5210 hysteret-
+                 ic controller are ideally suited for microprocessor power applications requiring
+                 fast response and precise regulation to rapidly changing loads.
+
+                 Conventional synchronous regulator control techniques include fixed frequen-
+                 cy voltage-mode, fixed frequency current-mode, variable frequency current-
+                 mode, variable on-time, or variable off-time. CPU power supplies that are de-
+                 signed using these types of control methods require additional bulk storage
+                 capacitors on the output to maintain VO within the regulation limits during the
+                 high di/dt load transients because of the limited bandwidth of the controller.
+                 Some controllers add a fast loop around the slower main control loop to im-
+                 prove the response time, but VO must deviate outside a fixed tolerance band
+                 before the fast loop becomes active. The hysteretic control method employed
+                 by the TPS5210 offers superior performance with no requirements for addi-
+                 tional output capacitance or difficult loop compensation design.
+
+                 The TPS5210 controller was optimized for tight VO regulation under static and
+                 dynamic load conditions for improved system efficiency. The TP5520 can op-
+                 erate in systems that derive main power from 12 V or 5 V.
+
+
+
+
+1-2                                                                                Introduction
+                                                                         Performance Specification Summary
+
+1.2 Performance Specification Summary
+                             This section summarizes the performance specifications of the SLVP119
+                             converter. Table 1–1 gives the performance specifications of the converters.
+
+Table 1–1. Performance Specification Summary
+                SPECIFICATION                          TEST CONDITIONS     MIN      TYP     MAX UNITS
+                           Main power (VI)                                  4.5                  13    V
+Input voltage range        5-V input                                        4.5        5      5.5      V
+                           12-V input                                      11.4       12         13    V
+Output voltage range                               See Note 1               1.3        2      3.5      V
+Static voltage tolerance                           See Note 2              1.98        2     2.02      V
+Line regulation                                    See Notes 1 and 3              ±0.05%   ±0.1%
+Load regulation                                    See Notes 4 and 5              ±0.1%    ±0.4%
+                                                                                     ±55              mV pk
+Transient response                                 See Note 6
+                                                                                      50              µsec
+Output current range                               See Note 3                 0                  20    A
+Current limit                                      See Note 3                20                        A
+Output ripple                                      See Notes 3 and 5                  35               mV
+Soft-start risetime                                See Note 4                         10               ms
+Operating frequency                                See Notes 1 and 4                 125              kHz
+Efficiency, 10 A load                              See Notes 2 and 4                90%
+Efficiency, 4 A load                               See Notes 2 and 4                86%
+Notes:   1) IO = 12 A.
+         2) VID inputs set for VREF = 2 V.
+         3) Input voltage can be at any point over entire range.
+         4) Input voltage adjusted to 12 Vdc.
+         5) IO can be at any point over entire range.
+         6) IO pulsed from 0 A to 16 A, di/dt = 30 A/µs.
+
+
+
+
+                                                                                  Introduction             1-3
+Voltage Identification Codes
+
+1.3 Voltage Identification Codes
+                           The output voltage is programmed by driving the 5 VID inputs. The output
+                           voltage for a given VID input is shown in Table 1–2.
+
+Table 1–2. Voltage Identification Codes
+                                                   VID Terminals
+                                                                                             VREF
+                                       (0 = GND, 1 = floating or pull-up to 5 V)
+                               VID4        VID3          VID2          VID1        VID0      (Vdc)
+                                0            1            1             1           1         1.30
+                                0            1            1             1           0         1.35
+                                0            1            1             0           1         1.40
+                                0            1            1             0           0         1.45
+                                0            1            0             1           1         1.50
+                                0            1            0             1           0         1.55
+                                0            1            0             0           1         1.60
+                                0            1            0             0           0         1.65
+                                0            0            1             1           1         1.70
+                                0            0            1             1           0         1.75
+                                0            0            1             0           1         1.80
+                                0            0            1             0           0         1.85
+                                0            0            0             1           1         1.90
+                                0            0            0             1           0         1.95
+                                0            0            0             0           1        2.00
+                                0            0            0             0           0        2.05
+                                1            1            1             1           1       No CPU
+                                1            1            1             1           0         2.10
+                                1            1            1             0           1         2.20
+                                1            1            1             0           0         2.30
+                                1            1            0             1           1         2.40
+                                1            1            0             1           0         2.50
+                                1            1            0             0           1         2.60
+                                1            1            0             0           0         2.70
+                                1            0            1             1           1         2.80
+                                1            0            1             1           0         2.90
+                                1            0            1             0           1         3.00
+                                1            0            1             0           0         3.10
+                                1            0            0             1           1         3.20
+                                1            0            0             1           0         3.30
+                                1            0            0             0           1         3.40
+                                1            0            0             0           0         3.50
+
+
+
+
+1-4                                                                                       Introduction
+                                                                                        Chapter 2
+
+                                                                                  Schematic
+
+This chapter contains the schematic diagram for the SLVP119 EVM.
+
+
+
+Topic                                                                                                     Page
+
+ 2.1    Schematic Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2–2
+
+
+
+
+                                                                                  Schematic                     2-1
+Schematic Diagram
+
+2.1 Schematic Diagram
+
+                    Figure 2–1 shows the SLVP119 EVM schematic diagram.
+
+
+
+
+2-2                                                                       Schematic
+            Figure 2–1. SLVP119 Schematic Diagram
+
+
+
+
+                                                                                                                                           L1
+             Vin
+                                                                                           JP2                                         1.15 µH
+            GND
+                                                               P2                       Q8
+                                                                                      NDS0605                                                                   TP1
+            12 V
+            GND                   TP8                                    C35                                        C36               C3                           C4– C6     470 µ F
+            GND                                       R18                1µF                                       0.1 µ F            22 µ F
+                                                    1 kΩ 1%                                                                                                        C7–C9     1µF
+             5V                                                                                                   R24
+                                                         R17                                                      10 kΩ              TP7                           C10–C12 0.1 µ F
+                                                        1 kΩ          C33                  C32
+                            C1      C2                               0.1 µ F TP12                                                  (Parallel Traces)
+                          47 µ F 0.1 µ F        R19       1%
+                                                2 kΩ                P1                       0.033 µ F
+                                                                          Inhibit                                                                Q1                Q2           Q3
+                                                                          VID4                                                               SI4410
+                                                                          VID3                                                                                 SI4410       SI4410
+                                                    D1                    VID2                                                              Note 1
+                                                    Green                 VID1                                                      TP4
+                                                    PWRGD                 VID0                                         R22 1 M
+                                                                                                                                                R1              R2           R3
+                                                                                                           C31 1 µ F
+                                                    R23                                                                                         10 Ω            10 Ω         10 Ω
+                                                                                1                                                               Note 1                                             TP3
+                                                    10 kΩ      Q7               2 IOUT     PWRGD 28
+                                                                                3 DRCCP       VID0 27
+                                     R16                       2N7002           4 OCP         VID1 26
+                                                                                                   25
+                                                                                5 VHYST       VID2 24
+                                    100 Ω                                                     VID3                               C30
+                                                                                6 VREFB       VID4 23                                                                                                                     L1
+                                                                       U1       7 VSENSE           22                            0.1 µ F                                                                                                                                  J2
+                                                                                8 ANAGND INHIBIT
+                                                                                  SLOWST   OUTLO 21                                                                          Q5                       Q6                                                              1
+                                    C28                                         9 BIAS   LOSENSE 20                                                                                                                                                                            Vo
+                                                                               10 LODRV   HSENSE 19                                            Q4                        SI4410                   SI4410      CL         1 µH                                         2
+                                                                     TPS5210   11 LOHIB   BOOTLO   18                                      SI4410               R7A                      R7B                                                                                   RETURN
+                                             TP12                              12 DRVGND  HIGHDR   17                                                                                                         R7C
+                                  0.01 µ F                                     13 LOWDR      BOOT 16                                TP5                         2Ω                       2Ω
+                                                                               14 DRV      VIN12 V 15                                                                                                         2Ω                                C22–C24
+                                                                                                                                                                                                                         C14–C17                  0.1 µ F
+                                                                                                                                                R4              C13A     R5              C13B       R6                    820 µ F                            R20
+                                                                                                                                                3.3 Ω          1000 pF   3.3 Ω          1000 pF     3.3 Ω                            C18–C21                3.3 Ω
+                                 TP6                                                                                                                                                                           C13C                    10 µ F
+                                                                                                               C29      1µF                                                                                   1000 pF
+                                      R10          R8                                                    TP9                                                                                                                        Power GND
+                                  4.32 kΩ     3.92 kΩ                                                                                                                                                                                                                     J4
+                                       1%         1%                                                                                  R12                                                                                                                             2
+                                                                     R13                                                                                                                                                                                                       + Remote
+                                                                     100 Ω                                                           150 Ω                                  FB Loop                                                                                   1
+                                TP15         TP16                                TP17                                                                                                                                                                                          – Sense
+                                                                                                                                      1%                                                    TP11
+                                                                                                                                                                                                                   TP14                              C34        R21
+                                                                                                                                                        TP10                                                                        TP13
+                                      R11          R9         R14                    R15                                                                                                                                                           0.1 µ F    3.3 Ω
+                                     1 kΩ        1 kΩ                 C25           1 kΩ          C26                   C27
+                                                            20 kΩ                                0.1 µ F               1µF
+                                      1%          1%                1000 pF           1%                                                                                                                    Analog GND
+
+
+
+             Note 1: Q1, R1, R7A, R7C, C13A, and C13C not installed.
+Schematic
+
+
+                                                                                                                                                                                                                                                                                          Schematic Diagram
+2-3
+Schematic Diagram
+
+
+
+
+2-4       Schematic
+                                                                                              Chapter 3
+
+                                                               Physical Layouts
+
+This chapter contains the board layout and I/O connection drawings for the
+SLVP119 EVM.
+
+
+
+Topic                                                                                                            Page
+
+ 3.1    Board Layout . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3–2
+ 3.2    Input/Output Connections . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3–3
+
+
+
+
+                                                                            Physical Layouts                           3-1
+Board Layout
+
+3.1 Board Layout
+
+                    The power supply module consists of one PWB. The board layout includes
+                    many test points so that waveforms may be viewed during operation. Fig-
+                    ure 3–1 shows the front view and back view of the SLVP119 EVM board.
+
+Figure 3–1. SLVP119 Board Layout
+
+
+
+
+                                       Top Assembly
+
+
+
+
+                                Bottom Layer (Top View)
+
+
+
+
+3-2                                                                       Physical Layouts
+                                                                             Input/Output Connections
+
+3.2 Input/Output Connections
+                           Figure 3–2 shows the input/output connections to the SLVP119.
+
+Figure 3–2. SLVP119 Input/Output Connections
+           Power Supply
+
+
+
+          5–V, 15–A Supply            AWG20
+                       –    +                                                                  AWG12
+
+
+
+
+             AWG12
+
+            Power Supply
+                                                                              AWG20
+
+        12–V, 50–mA Supply                       AWG20
+                                                                                –
+                       –    +
+                                                                     Load
+                                                                                +
+
+
+
+       Note: All wire pairs should be twisted.
+
+
+
+
+                                                                        Physical Layouts          3-3
+3-4   Physical Layouts
+                                                                                               Chapter 4
+
+                                                                     Bill of Materials
+
+This chapter contains the bill of materials required for the SLVP119EVM.
+
+
+
+Topic                                                                                                             Page
+
+ 4.1    Bill of Materials . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4–2
+
+
+
+
+                                                                               Bill of Materials                        4-1
+Bill of Materials
+
+4.1 Bill of Materials
+                             Table 4–1 lists materials required for the SLVP119 EVM.
+
+Table 4–1. SLVP119 Bill of Materials
+ REF DES            PART NUMBER                            DESCRIPTION                         MFG
+
+ C1            ECS–H1AD476R              Capacitor, Tantalum, 47 µF, 10 V, 20%             Panasonic
+
+ C2            GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C3            ECS–H1CD226R              Capacitor, Tantalum, 22 µF, 16 V, 20%             Panasonic
+
+ C4            16SA470M                  Capacitor, Os–Con, 470 µF, 16 V, 20%              Sanyo
+
+ C5            16SA470M                  Capacitor, Os–Con, 470 µF, 16 V, 20%              Sanyo
+
+ C6            16SA470M                  Capacitor, Os–Con, 470 µF, 16 V, 20%              Sanyo
+
+ C7            GRM42–6Y5V105Z025A        Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V      muRata
+
+ C8            GRM42–6Y5V105Z025A        Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V      muRata
+
+ C9            GRM42–6Y5V105Z025A        Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V      muRata
+
+ C10           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C11           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C12           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C13A†         GRM42–6X7R102K050A Capacitor, Ceramic, 1000 pF, 50 V, 10%, X7R              muRata
+
+ C13B          GRM42–6X7R102K050A Capacitor, Ceramic, 1000 pF, 50 V, 10%, X7R              muRata
+
+ C13C†         GRM42–6X7R102K050A Capacitor, Ceramic, 1000 pF, 50 V, 10%, X7R              muRata
+
+ C14           4SP820M                   Capacitor, OS–Con, 820 µF, 4 V, 20%               Sanyo
+
+ C15           4SP820M                   Capacitor, OS–Con, 820 µF, 4 V, 20%               Sanyo
+
+ C16           4SP820M                   Capacitor, OS–Con, 820 µF, 4 V, 20%               Sanyo
+
+ C17           4SP820M                   Capacitor, OS–Con, 820 µF, 4 V, 20%               Sanyo
+
+ C18           GRM235Y5V106Z016A         Capacitor, Ceramic, 10 µF, 16 V, Y5V              TDK
+
+ C19           GRM235Y5V106Z016A         Capacitor, Ceramic, 10 µF, 16 V, Y5V              TDK
+
+ C20           GRM235Y5V106Z016A         Capacitor, Ceramic, 10 µF, 16 V, Y5V              TDK
+
+ C21           GRM235Y5V106Z016A         Capacitor, Ceramic, 10 µF, 16 V, Y5V              TDK
+
+ C22           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C23           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C24           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+
+ C25           GRM42–6X7R102K050A Capacitor, Ceramic, 1000 pF, 50 V, 10%, X7R              muRata
+
+ C26           GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R               muRata
+† C13A and C13C not installed.
+
+
+
+
+4-2                                                                                     Bill of Materials
+                                                                                              Bill of Materials
+
+Table 4–1. SLVP119 Bill of Materials (Continued)
+ REF DES              PART NUMBER                          DESCRIPTION                              MFG
+
+ C27            GRM42–6Y5V105Z025A     Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V            muRata
+
+ C28            GRM42–6X7R103K050A Capacitor, Ceramic, 0.01 µF, 50 V, 10%, X7R                 muRata
+
+ C29            GRM42–6Y5V105Z025A     Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V            muRata
+
+ C30            GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R                  muRata
+
+ C31            GRM42–6Y5V105Z025A     Capacitor, Ceramic, 1 µF, 25 V, 80%–20%, Y5V            muRata
+
+ C32            GRM42–6X7R333Z050A Capacitor, Ceramic, 0.033 µF, 50 V, 10%, X7R                muRata
+
+ C33            GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R                  muRata
+
+ C34            GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R                  muRata
+
+ C35            GRM42–6Y5V105Z025A     Capacitor, Ceramic, 1 µF, 25 V, 80%, –20%, Y5V          muRata
+
+ C36            GRM42–6X7R104K050A Capacitor, Ceramic, 0.1 µF, 50 V, 10%, X7R                  muRata
+
+ D1             SML–LX2832GC–TR        Diode. LED, Green, 2.1 V, SM                            Lumex
+
+ J2             MKDS3/2–5.08           Terminal Block, 2-Pin, 32A, 5.08 mm                     Phoenix
+
+ J3             ED1516–ND              Terminal Block, 4-Pin, 6A, 3.5 mm                       OST
+
+ J4             ED1514–ND              Terminal Block, 2-Pin, 6A, 3.5 mm                       OST
+
+ L1                                    Inductor, Filter, 1.15 µH, 11 A                         MicroMetals
+                                       (8T #18 on T44–8/90 Core)
+
+ L2                                    Inductor, Filter, 1 µH, 25 A                            MicroMetals
+                                       (7T #16 on T68–8/90 Core)
+
+ P1             929836–09–36–ND        Header, Straight, 2x6, 0.1′′ (72-Pin cut down)          3M
+
+ P2             A19350–ND              Header, Straight, 1x2, 0.1′′ center                     AMP
+
+ Q1†            Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q2             Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q3             Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q4             Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q5             Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q6             Si4410DY               FET, N–ch, 30–V, 10–A, 13-mΩ                            Siliconix
+
+ Q7             SN7002                 FET, N–ch, 60–V, 115 mA, 1.2-Ω                          Diodes Inc.
+
+ Q8             NDS0605                FET, N–ch, 60–V, 180 mA, 5-Ω                            Fairchild
+
+ R1†            Std                    Resistor, Chip, Zero Ohm, 1/10 W, 5%
+
+ R2             Std                    Resistor, Chip, Zero Ohm, 1/10 W, 5%
+
+ R3             Std                    Resistor, Chip, Zero Ohm, 1/10 W, 5%
+† R1, Q1 not installed.
+
+
+
+
+                                                                                Bill of Materials          4-3
+Bill of Materials
+
+Table 4–1. SLVP119 Bill of Materials (Continued)
+
+
+ REF DES             PART NUMBER                       DESCRIPTION                       MFG
+
+ J1            MKDS3/2–5.08        Terminal Block, 2-Pin, 32A, 5.08 mm               Phoenix
+
+ R4            Std                 Resistor, Chip, 3.3 Ω, 1/10 W, 5%
+
+ R5            Std                 Resistor, Chip, 3.3 Ω, 1/10 W, 5%
+
+ R6            Std                 Resistor, Chip, 3.3 Ω, 1/10 W, 5%
+
+ R7A†          Std                 Resistor, Chip, 2.7 Ω, 1/8 W, 5%
+
+ R7B           Std                 Resistor, Chip, 2.7 Ω, 1/8 W, 5%
+
+ R7C†          Std                 Resistor, Chip, 2.7 Ω, 1/8 W, 5%
+
+ R8            Std                 Resistor, Chip, 3.92 kΩ, 1/10 W, 1%
+
+ R9            Std                 Resistor, Chip, 1 kΩ, 1/10 W, 1%
+
+ R10           Std                 Resistor, Chip, 4.32 kΩ, 1/10 W, 1%
+
+ R11           Std                 Resistor, Chip, 1 kΩ, 1/10 W, 1%
+
+ R12           Std                 Resistor, Chip, 150 Ω, 1/10 W, 1%
+
+ R13           Std                 Resistor, Chip, 100 Ω, 1/10 W, 1%
+
+ R14           Std                 Resistor, Chip, 20 kΩ, 1/10 W, 1%
+
+ R15           Std                 Resistor, Chip, 10 kΩ, 1/10 W, 1%
+
+ R16           Std                 Resistor, Chip, 100 Ω, 1/10 W, 5%
+
+ R17           Std                 Resistor, Chip, 1 kΩ, 1/10 W, 1%
+
+ R18           Std                 Resistor, Chip, 1 kΩ, 1/10 W, 1%
+
+ R19           Std                 Resistor, Chip, 2 kΩ, 1/10 W, 5%
+
+ R20           Std                 Resistor, Chip, 3.3 Ω, 1/10 W, 5%
+
+ R21           Std                 Resistor, Chip, 3.3 Ω, 1/10 W, 5%
+
+ R22           Std                 Resistor, Chip, 1 MΩ, 1/10 W, 5%
+
+ R23           Std                 Resistor, Chip, 10 kΩ, 1/10 W, 5%
+
+ R24           Std                 Resistor, Chip, 10 kΩ, 1/10 W, 5%
+
+ TP1–9,        240–345             Test Point, Red                                   Farnell
+ 12, 14–18
+
+ TP10,11,      240–333             Test Point, Black                                 Farnell
+ 19,20
+
+ TP13          131–4244–00         Adaptor, 3.5-mm probe clip ( or 131–5031–00)      Tektronix
+† R7A, R7C not installed.
+
+
+
+
+4-4                                                                               Bill of Materials
+                                                                                     Bill of Materials
+
+Table 4–1. SLVP119 Bill of Materials (Continued)
+ REF DES      PART NUMBER                           DESCRIPTION                            MFG
+
+U1         TPS5210DW             IC, PWM Ripple Controller, Adjustable Output         TI
+
+Current    9912                  Wire, PVC, Stranded, 12AWG, 600 V, 1055C             Belden
+Jumper
+
+FB Loop    8021                  Wire, Bare, Solid, 22AWG                             Belden
+
+NA         929950–00–ND          Shunt, Jumper, 0.1′′ (for P1)                        3M
+
+NA         SLVP119               PCB, TPS5210 EVM Board
+
+
+
+
+                                                                       Bill of Materials          4-5
+

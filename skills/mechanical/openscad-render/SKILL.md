@@ -15,7 +15,7 @@ metadata:
 ## 指令（唯一允許的用法）
 
 ```
-/home/alex_chiang/ai-electronics/tools/scripts/scad_render.py /home/alex_chiang/ai-electronics/projects/<專案>/04_mechanical/drafts/<檔名>_v<版本>_<YYYYMMDD>.scad
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/scad_render.py /home/alex_chiang/ai-electronics-ms7a37/projects/<專案>/04_mechanical/drafts/<檔名>_v<版本>_<YYYYMMDD>.scad
 ```
 
 - 用 `terminal` 執行，**只執行這一個指令**，不要加管線、重導向或其他指令。

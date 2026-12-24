@@ -15,8 +15,8 @@ metadata:
 ## 指令（唯一允許的用法，用 `terminal` 執行，一次一個，不加管線或重導向）
 
 ```
-/home/alex_chiang/ai-electronics/tools/scripts/part_lookup.py lcsc <C編號> [C編號 ...]     # 最多 20 個
-/home/alex_chiang/ai-electronics/tools/scripts/part_lookup.py search "<關鍵字>" [1-10]
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py lcsc <C編號> [C編號 ...]     # 最多 20 個
+/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/part_lookup.py search "<關鍵字>" [1-10]
 ```
 
 要把結果存成草稿時加 `--save <專案>/research`（electronics，寫到 `01_research/drafts/`）或 `--save <專案>/manufacturing`（manufacturing，寫到 `07_manufacturing/drafts/`）。只能用自己角色的那一個。

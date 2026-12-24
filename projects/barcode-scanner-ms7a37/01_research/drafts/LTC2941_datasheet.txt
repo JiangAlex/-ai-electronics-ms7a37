@@ -1,0 +1,1078 @@
+                                                                                                                               LTC2941
+                                                                                                                  Battery Gas Gauge
+                                                                                                                    with I2C Interface
+Features                                                                  Description
+n Indicates Accumulated Battery Charge and                                 The LTC®2941 measures battery charge state in battery-
+  Discharge                                                                supplied handheld PC and portable product applications.
+n High Accuracy Analog Integration                                         Its operating range is perfectly suited for single-cell Li-Ion
+n High Side Sense                                                          batteries. A precision coulomb counter integrates current
+n 1% Charge Accuracy                                                       through a sense resistor between the battery’s positive
+n ±50mV Sense Voltage Range                                                terminal and the load or charger. The measured charge
+n SMBus/I2C Interface                                                      is stored in internal registers. An SMBus/I2C interface
+n Configurable Alert Output/Charge Complete Input                          accesses and configures the device.
+n 2.7V to 5.5V Operating Range
+n Quiescent Current Less Than 100µA
+                                                                           The LTC2941 features programmable high and low thresh-
+n Small 6-Pin 2mm × 3mm DFN and 8-Lead
+                                                                           olds for accumulated charge. If a threshold is exceeded, the
+                                                                           device communicates an alert using either the SMBus alert
+  MSOP Packages
+                                                                           protocol or by setting a flag in the internal status register.
+                                                                           The LTC2941 requires only a single low value external
+Applications                                                               sense resistor to set the current range.
+n Low Power Handheld Products                                              L, LT, LTC, LTM, Linear Technology and the Linear logo are registered trademarks and
+n Cellular Phones                                                          ThinSOT and Bat-Track are trademarks of Linear Technology Corporation. All other trademarks
+                                                                           are the property of their respective owners.
+n MP3 Player
+n Cameras
+n GPS
+
+
+
+
+Typical Application
+                                                                                                                        Total Charge Error vs
+                                                                                                                     Differential Sense Voltage
+        CHARGER                                       LOAD                                                  2.0
+                                                                                                                  VSENSE+ = 3.6V
+                                                   0.1µF
+                         SENSE+                                                                             1.5
+                     LTC2941          RSENSE
+                  AL/CC               100mΩ                                                                 1.0
+      I2C/SMBus
+
+
+
+
+                                                                                        CHARGE ERROR (%)
+                  SDA    SENSE–
+       TO HOST                                                                                              0.5
+                  SCL
+                       GND        +     1-CELL                                                                0
+                                        Li-Ion
+                                      2941 TA01a
+                                                                                                           –0.5
+
+                                                                                                           –1.0
+
+                                                                                                           –1.5
+
+                                                                                                           –2.0
+                                                                                                               0.1            1                  10          100
+                                                                                                                                   VSENSE (mV)
+                                                                                                                                                      2941 TA01b
+
+
+
+
+                                                                                                                                                                   2941fb
+
+
+
+
+                                                   For more information www.linear.com/LTC2941                                                                     1
+LTC2941
+Absolute Maximum Ratings
+(Notes 1, 2)
+Supply Voltage (SENSE+).............................. –0.3V to 6V                   Operating Ambient Temperature Range
+SCL, SDA, AL/CC.......................................... –0.3V to 6V                 LTC2941C................................................. 0°C to 70°C
+SENSE–................................... –0.3V to (VSENSE+ + 0.3V)                   LTC2941I.............................................. –40°C to 85°C
+                                                                                    Storage Temperature Range. .................... –65°C to 150°
+
+
+
+Pin Configuration
+                                  TOP VIEW
+                                                                                                                      TOP VIEW
+                  SENSE+ 1                        6 SENSE–
+                                                                                                          SENSE+ 1                 8 SENSE –
+                     GND 2             7          5 AL/CC                                                   GND 2                  7 AL/CC
+                                                                                                                          9
+                                                                                                             SCL 3                 6 SDA
+                      SCL 3                       4 SDA                                                       NC 4                 5 NC
+                                                                                                                     MSE PACKAGE
+                                DCB PACKAGE                                                                      8-LEAD PLASTIC MSOP
+                       6-LEAD (2mm × 3mm) PLASTIC DFN
+                                                                                                          EXPOSED PAD (PIN 9), DO NOT CONNECT
+                          TJMAX = 150°C, θJA = 120°C/W
+                      EXPOSED PAD (PIN 7), DO NOT CONNECT
+
+
+
+
+Order Information
+(http://www.linear.com/product/LTC2941#orderinfo)
+Lead Free Finish
+TAPE AND REEL (MINI)          TAPE AND REEL                  PART MARKING*              PACKAGE DESCRIPTION                             TEMPERATURE RANGE
+LTC2941CDCB#TRMPBF            LTC2941CDCB#TRPBF              LFKQ                       6-Lead (2mm × 3mm) Plastic DFN                  0°C to 70°C
+LTC2941IDCB#TRMPBF            LTC2941IDCB#TRPBF              LFKQ                       6-Lead (2mm × 3mm) Plastic DFN                  –40°C to 85°C
+TUBE                          TAPE AND REEL                  PART MARKING*              PACKAGE DESCRIPTION                             TEMPERATURE RANGE
+LTC2941CMS8E#PBF              LTC2941CMS8E#TRPBF             LTGVY                      8-Lead Plastic MSOP                             0°C to 70°C
+LTC2941IMS8E#PBF            LTC2941IMS8E#TRPBF           LTGVY                        8-Lead Plastic MSOP                        –40°C to 85°C
+TRM = 500 pieces. *Temperature grades are identified by a label on the shipping container.
+Consult LTC Marketing for parts specified with wider operating temperature ranges.
+For more information on lead free part marking, go to: http://www.linear.com/leadfree/
+For more information on tape and reel specifications, go to: http://www.linear.com/tapeandreel/. Some packages are available in 500 unit reels through
+designated sales channels with #TRMPBF suffix.
+
+
+
+
+                                                                                                                                                        2941fb
+
+
+
+
+2                                                           For more information www.linear.com/LTC2941
+                                                                                                                            LTC2941
+Electrical Characteristics The l denotes the specifications which apply over the full operating
+temperature range, otherwise specifications are at TA = 25°C. (Note 2)
+SYMBOL         PARAMETER                                CONDITIONS                                         MIN      TYP       MAX      UNITS
+Power Requirements
+VSENSE+        Supply Voltage                                                                               2.7                5.5         V
+ISUPPLY        Supply Current (Note 3)                  Device On                                     l              70       100        µA
+                                                        Shutdown                                      l                        2.5       µA
+                                                        Shutdown, VSENSE+ ≤ 4.2V                                               1         µA
+VUVLO          Undervoltage Lockout Threshold           VSENSE+ Falling, DCB Package                  l     2.5      2.6       2.7         V
+                                                        VSENSE+ Falling, MSE Package                  l    2.45      2.6       2.7         V
+Coulomb Counter
+VSENSE         Sense Voltage Differential Input Range   VSENSE+ – VSENSE–                             l                       ±50        mV
+               Differential Input Resistance, Across                                                                400                  kΩ
+               SENSE+ and SENSE– (Note 7)
+qLSB           Charge LSB (Note 4)                      Prescaler M = 128 (Default),                                0.085               mAh
+                                                        RSENSE = 50mΩ
+TCE            Total Charge Error (Note 5)              10mV ≤ |VSENSE | ≤ 50mV DC                                             ±1         %
+                                                        10mV ≤ |VSENSE | ≤ 50mV, DC VSENSE+ ≤ 4.2V    l                       ±1.5        %
+                                                        1mV ≤ |VSENSE | ≤ 50mV DC (Note 7)            l                       ±3.5        %
+VBAT Alert     VBAT Alert Threshold                     VSENSE+ Falling, B[7:6] = 01                  l    2.75      2.8      2.85         V
+                                                        VSENSE+ Falling, B[7:6] = 10                  l    2.85      2.9      2.95         V
+                                                        VSENSE+ Falling, B[7:6] = 11                  l    2.95      3        3.05         V
+Digital Inputs and Digital Outputs
+VITH           Logic Input Threshold, AL/CC, SCL,                                                     l    0.3 •              0.7 •        V
+               SDA                                                                                        VSENSE+            VSENSE+
+VOL            Low Level Output Voltage, AL/CC, SDA I = 3mA                                           l                        0.4         V
+IIN            Input Leakage, AL/CC, SCL, SDA           VIN = VSENSE+/2                               l                        1         µA
+CIN            Input Capacitance, AL/CC, SCL, SDA       (Note 7)                                      l                        10         pF
+tPCC           Minimum Charge Complete (CC) Pulse                                                                              1          µs
+               Width
+I2C Timing Characteristics
+fSCL(MAX)      Maximum SCL Clock Frequency                                                            l    400      900                  kHz
+tBUF(MIN)      Bus Free Time Between STOP/START                                                       l                        1.3        µs
+tSU,STA(MIN)   Minimum Repeated START Set-Up                                                          l                       600         ns
+               Time
+tHD,STA(MIN)   Minimum Hold Time (Repeated)                                                           l                       600         ns
+               START Condition
+tSU,STO(MIN) Minimum Set-Up Time for STOP                                                             l                       600         ns
+             Condition
+
+
+
+
+                                                                                                                                       2941fb
+
+
+
+
+                                                        For more information www.linear.com/LTC2941                                     3
+LTC2941
+Electrical Characteristics The l denotes the specifications which apply over the full operating
+temperature range, otherwise specifications are at TA = 25°C. (Note 2)
+SYMBOL         PARAMETER                                  CONDITIONS                                                         MIN            TYP              MAX   UNITS
+tSU,DAT(MIN)   Minimum Data Set-Up Time Input                                                                  l                                             100      ns
+tHD,DATI(MIN) Minimum Data Hold Time Input                                                                     l                                              0       µs
+tHD,DATO       Data Hold Time Output                                                                           l             0.3                             0.9      µs
+tOf            Data Output Fall Time                      (Notes 6, 7)                                         l           20 + 0.1                          300      ns
+                                                                                                                             • CB
+Note 1: Stresses beyond those listed under Absolute Maximum Ratings               See Choosing RSENSE and Coulomb Counter Prescaler M section for more
+may cause permanent damage to the device. Exposure to any Absolute                information.
+Maximum Rating condition for extended periods may affect device                   1mAh = 3.6A • s = 3.6C (coulomb), 0.085mAh = 306mC.
+reliability and lifetime.                                                         Note 5: Deviation of qLSB from its nominal value.
+Note 2: All currents into pins are positive, all voltages are referenced to       Note 6: CB = capacitance of one bus line in pF (10pF ≤ CB ≤ 400pF).
+GND unless otherwise specified
+                                                                                  Note 7: Guaranteed by design, not subject to test.
+Note 3: ISUPPLY = ISENSE+ + ISENSE–
+Note 4: The equivalent charge of an LSB in the accumulated charge
+registers (C, D) depends on the value of RSENSE and the setting of the
+internal prescaling factor M. It is calculated by:
+                       50mΩ M
+qLSB = 0.085mAh •           •
+                      RSENSE 128
+
+
+
+
+Timing Diagram
+                                                                                                                   tof
+
+                   SDA
+
+                                             tSU, DAT      tHD, DATO,             tSU, STA                                           tBUF
+                                                           tHD, DATI                         tHD, STA   tSU, STO
+
+                                                                                                                                                  2941 F01
+                    SCL
+
+                   tHD, STA
+
+
+                            START                                         REPEATED START                                   STOP               START
+                          CONDITION                                         CONDITION                                    CONDITION          CONDITION
+
+                                                        Figure 1. Definition of Timing on I2C Bus
+
+
+
+
+                                                                                                                                                                   2941fb
+
+
+
+
+4                                                         For more information www.linear.com/LTC2941
+                                                                                                                                                                                                                                          LTC2941
+Typical Performance Characteristics
+                        Total Charge Error                                                                           Total Charge Error
+                        vs Differential Sense Voltage                                                                vs Supply Voltage                                                                              Total Charge Error vs Temperature
+                    3                                                                                      1.00                                                                                              1.00
+
+                                                                                                           0.75                                                                                              0.75
+                    2
+                                                                                                           0.50                                                                                              0.50
+
+
+
+
+CHARGE ERROR (%)                                                                        CHARGE ERROR (%)                                                                                 CHARGE ERROR (%)
+                    1
+                                                                                                           0.25                                                                                             0.25
+
+                    0                                                                                            0                                                                                             0
+
+                                                                                                       –0.25                                                                                                –0.25
+                   –1
+                                                                                                       –0.50                                                                                                –0.50
+                   –2
+                                                                VSENSE+ = 2.7V                         –0.75                                                   VSENSE = –50mV                               –0.75                          VSENSE = –50mV
+                                                                VSENSE+ = 4.2V                                                                                 VSENSE = –10mV                                                              VSENSE = –10mV
+                   –3                                                                                  –1.00                                                                                                –1.00
+                     0.1                      1                 10             100                                   2.5    3.0   3.5    4.0 4.5    5.0                    5.5    6.0                            –50   –25      0    25     50    75        100
+                                                  VSENSE (mV)                                                                           VSENSE+ (V)                                                                            TEMPERATURE (°C)
+                                                                          2941 G01                                                                                           2941 G02                                                                  2941 G03
+
+
+
+
+                                                                                                                                                                      Shutdown Supply Current
+                                                    Supply Current vs Supply Voltage                                                                                  vs Supply Voltage
+                                              100                                                                                                              2.0
+                                                                                     TA = 25°C
+                                                                                     TA = –40°C
+                                               90                                    TA = 85°C
+                                                                                                                                                               1.5
+                                               80
+
+
+                               ISUPPLY (µA)                                                                                                   ISHUTDOWN (µA)
+                                               70                                                                                                              1.0
+
+
+                                               60
+                                                                                                                                                               0.5
+                                               50                                                                                                                                                                       TA = 25°C
+                                                                                                                                                                                                                        TA = –40°C
+                                                                                                                                                                                                                        TA = 85°C
+                                              40                                                                                                                0
+                                                2.5    3.0      3.5    4.0 4.5    5.0                      5.5        6.0                                            2.5   3.0     3.5    4.0 4.5    5.0                     5.5    6.0
+                                                                      VSENSE+ (V)                                                                                                        VSENSE+ (V)
+                                                                                                             2941 G04                                                                                                          2941 G05
+
+
+
+
+                                                                                                                                                                                                                                                         2941fb
+
+
+
+
+                                                                                                      For more information www.linear.com/LTC2941                                                                                                         5
+LTC2941
+Pin Functions
+SENSE+ (Pin 1): Positive Current Sense Input and Power                  open-drain logic output that pulls to GND when a value
+Supply. Connect to the load/charger side of the sense                   in the threshold registers is exceeded.
+resistor. VSENSE+ operating range is 2.7V to 5.5V.
+                                                                        When configured as a charge complete input, connect
+GND (Pin 2): Device Ground. Connect directly to the nega-               to the charge complete output from the battery charger
+tive battery terminal.                                                  circuit. A high level at CC sets the value of the accumulated
+SCL (Pin 3): Serial Bus Clock Input.                                    charge (registers C, D) to FFFFh.
+
+SDA (Pin 4/Pin 6): Serial Bus Data Input and Output.                    SENSE– (Pin 6/Pin 8): Negative Current Sense Input. Con-
+                                                                        nect SENSE– to the positive battery terminal side of the
+AL/CC (Pin 5/Pin 7): Alert Output or Charge Complete                    sense resistor. The voltage between SENSE– and SENSE+
+Input. Configured either as an SMBus alert output or                    must remain within ±50mV in normal operation.
+charge complete input by control register bits B[2:1].
+                                                                        Exposed Pad (Pin 7/Pin 9): Do not connect.
+At power-up, the pin defaults to alert mode conforming
+to the SMBus alert response protocol. It behaves as an
+
+
+
+
+Block Diagram
+
+                            VSUPPLY
+                   SENSE+
+                                                                                                   CC
+                                                                                     ACCUMULATED
+                                           BIDIRECTIONAL            PRESCALER
+                                                                                        CHARGE
+                                            INTEGRATOR                  M
+                   SENSE–                                                              REGISTER                 AL   AL/CC
+
+                                          REF             CLK
+                   GND                                                                                   I2C/         SCL
+                                                                                                        SMBus
+                                        INTERNAL
+                                                       INTERNAL
+                                       REFERENCE                                                                      SDA
+                                                      OSCILLATOR                         STATUS/
+                                       GENERATOR
+                                                                                        CONTROL
+                                                                                        REGISTER
+
+
+                                                                                                                       2941 F02
+
+
+
+
+                                            Figure 2. Block Diagram of the LTC2941
+
+
+
+
+                                                                                                                                  2941fb
+
+
+
+
+6                                               For more information www.linear.com/LTC2941
+                                                                                                                              LTC2941
+Operation
+Overview                                                                      A programmable prescaler is incremented or decremented
+The LTC2941 is a battery gas gauge device designed for                        every time the integrator changes ramp direction. The
+use with single Li-Ion cells and other battery types with                     prescaler effectively increases integration time by a factor
+a terminal voltage between 2.7V and 5.5V. A precision                         M programmable from 1 to 128. At each under or overflow
+coulomb counter integrates current through a sense                            of the prescaler, the accumulated charge is incremented or
+resistor between the battery’s positive terminal and the                      decremented one count. The value of accumulated charge
+load or charger.                                                              is read via the I2C interface.
+
+                                                                              Power-Up Sequence
+Coulomb Counter
+                                                                              When VSENSE+ rises above a threshold of approximately
+Charge is the time integral of current. The LTC2941 mea-
+sures battery current by monitoring the voltage developed                     2.45V, the LTC2941 generates an internal power-on reset
+across a sense resistor and then integrates this information                  (POR) signal and sets all registers to their default state.
+to infer charge. The differential voltage between SENSE+                      In the default state, the coulomb counter is active. The
+and SENSE– is applied to an auto-zeroed differential analog                   accumulated charge is set to mid-scale (7FFFh), the low
+integrator to convert the measured current to charge.                         threshold registers are set to 0000h and all the high thresh-
+                                                                              old registers are set to FFFFh. The alert mode is enabled
+When the integrator output ramps to REFHI or REFLO                            and the coulomb counter prescaling factor M is set to 128.
+levels, switches S1, S2, S3 and S4 toggle to reverse the
+ramp direction. By observing the condition of the switches
+and the ramp direction, polarity is determined.
+
+
+
+
+                                                                                                                       STATUS
+
+CHARGER          LOAD                                                                                                 CONTROL
+                                 VSUPPLY                              REFHI    +
+                                                                                                CONTROL
+                        SENSE+             S1                                                    LOGIC                                    AL/CC
+                                                          –                    –                                     REGISTERS
+
+                                           S2                                                                PRE-
+                                                                                                            SCALER                 I2C/    SCL
+    RSENSE
+                                           S3             +                                                   M                   SMBus
+                                                                                                                        ACR
+      IBAT
+                        SENSE–                                                 +                                                           SDA
+                                           S4                                                   POLARITY
+                                                                                                DETECTION            THRESHOLDS
+             +          GND                                           REFLO    –
+  BATTERY
+
+
+
+
+                                                                                                                                             2941 F03
+
+
+
+
+                                                Figure 3. Coulomb Counter Section of the LTC2941
+
+
+
+
+                                                                                                                                            2941fb
+
+
+
+
+                                                      For more information www.linear.com/LTC2941                                           7
+LTC2941
+Applications Information
+I2C/SMBus Interface                                                       Status Register (A)
+The LTC2941 communicates with a bus master using a                        Table 2 shows the details of the status register (address
+2-wire interface compatible with I2C and SMBus. The 7-bit                 00h):
+hard-coded I2C address of LTC2941 is 1100100.
+                                                                          Table 2. Status Register A (Read Only)
+The LTC2941 is a slave-only device. Therefore the serial                   BIT NAME                   OPERATION                         DEFAULT
+clock line (SCL) is input only while the data line (SDA) is                A[7] Chip Identification   1: LTC2941                           1
+bidirectional. For more details refer to the I2C Protocol                                             0: LTC2942
+section.                                                                   A[6] Reserved              Not Used.                            0
+                                                                           A[5] Accumulated Charge    Indicates that the value of the      0
+Internal Registers                                                              Overflow/Underflow    accumulated charge hit either
+                                                                                                      top or bottom.
+The LTC2941 integrates current through a sense resistor                    A[4] Reserved              Not used.                            0
+and stores a 16-bit result, accumulated charge, as two                     A[3] Charge Alert High     Indicates that the accumulated       0
+bytes in registers C and D. Two byte high and low limits                                              charge value exceeded the
+                                                                                                      charge threshold high limit.
+programmed in registers E, F, G and H are continuously
+                                                                           A[2] Charge Alert Low      Indicates that the accumulated       0
+compared against the accumulated charge. If either limit is                                           charge value dropped below
+exceeded, a corresponding flag is set in the status register                                          the charge threshold low limit.
+bits A[2] or A[3]. If the alert mode is enabled, the AL/CC                 A[1] VBAT Alert            Indicates that the battery           0
+pin pulls low.                                                                                        voltage (at SENSE–) dropped
+                                                                                                      below selected VBAT threshold.
+The internal eight registers are organized as shown in                     A[0] Undervoltage          Indicates recovery from             X
+Table 1:                                                                        Lockout Alert         undervoltage. If equal to 1,
+                                                                                                      a UVLO has occurred and
+Table 1. Register Map                                                                                 the content of registers is
+                                                                                                      uncertain.
+ ADDRESS     NAME REGISTER DESCRIPTION            R/W    DEFAULT
+    00h        A      Status                       R     See Below        The AL/CC pin can be configured to pull low whenever any
+    01h        B      Control                     R/W       3Ch           status register bit is set (except for bit A[7] and A[0]), us-
+    02h        C      Accumulated Charge MSB      R/W       7Fh           ing control register bits B[2] and B[1]. All status register
+    03h        D      Accumulated Charge LSB      R/W       FFh           bits except A[7] are cleared after being read by the host
+    04h        E      Charge Threshold High MSB   R/W       FFh           if the conditions which set these bits have been removed.
+    05h        F      Charge Threshold High LSB   R/W       FFh           As soon as one of the measured quantities exceeds the
+    06h        G      Charge Threshold Low MSB    R/W       00h           programmed limits, the corresponding bit A[3], A[2] or
+    07h        H      Charge Threshold Low LSB    R/W       00h           A[1] in the status register is set.
+R = Read, W = Write
+
+
+
+
+                                                                                                                                               2941fb
+
+
+
+
+8                                                 For more information www.linear.com/LTC2941
+                                                                                                                       LTC2941
+Applications Information
+Bit A[5] is set if the LTC2941’s accumulated charge over-                   Power Down B[0]
+flows or underflows the combined total in registers C and D.                Programming the last bit B[0] of the control register to 1
+Note that the counting process does not roll over, but simply               sets the analog parts of the LTC2941 in power down and
+stops at FFFFh or 0000h until the direction is reversed.
+                                                                            the current consumption drops typically below 1µA. All
+The LTC2941 includes a battery undervoltage monitor,                        analog circuits are disabled while the values in the registers
+which sets bit A1 if the limit is exceeded. Limits are selected             are retained. Note that any charge flowing while B[0] is 1
+in the control register.                                                    is not measured and the charge information below 1 LSB
+The undervoltage lockout (UVLO) bit A[0] is set if, dur-                    of the accumulated charge register is lost.
+ing operation, the voltage on SENSE+ drops below 2.7V
+                                                                            Alert/Charge Complete Configuration B[2:1]
+without reaching the POR level. The analog parts of the
+coulomb counter are switched off while the digital register                 The AL/CC pin is a dual function pin configured by the
+values are retained. After recovery of the supply voltage                   control register. By setting bits B[2:1] to [10] (default)
+the coulomb counter resumes integrating with the stored                     the AL/CC pin is configured as an alert pin following the
+value in the accumulated charge registers (C, D) but it has                 SMBus protocol. In this alert mode the AL/CC pin is a digital
+missed any charge flowing while VSENSE+ < 2.7V.                             output and is pulled low if one of the measured quantities
+                                                                            exceeds its high or low threshold or if the an overflow/
+The hard coded bit A[7] of the status register enables the
+                                                                            underflow occurs in the accumulated charge registers C
+host to distinguish the LTC2941 from the pin compatible
+                                                                            and D. An alert response procedure started by the master
+LTC2942, allowing the same software to be used with
+                                                                            resets the alert at the AL/CC pin. For further information
+both devices.
+                                                                            see the Alert Response Protocol section.
+Control Register (B)                                                        Setting the control bits B[2:1] to [01] configures the AL/
+The operation of the LTC2941 can be controlled by pro-                      CC pin as a digital input. In this mode, a high input on the
+gramming the control register at address 01h. Table 3                       AL/CC pin communicates to the LTC2941 that the battery
+shows the organization of the 8-bit control register B[7:0]                 is full and the accumulated charge is set to its maximum
+                                                                            value FFFFh. The AL/CC pin would typically be connected
+Table 3. Control Register B                                                 to the “charge complete” output from the battery charger
+  BIT   NAME         OPERATION                              DEFAULT         circuitry.
+B[7:6] VBAT Alert    [11] Threshold Value = 3.0V.              [00]
+                     [10] Threshold Value = 2.9V.                           If neither the alert nor the charge complete functionality
+                     [01] Threshold Value = 2.8V.                           is desired, bits B[2:1] should be set to [00]. The AL/CC
+                     [00] VBAT Alert Off.
+                                                                            pin is then disabled and should be tied to GND. Avoid set-
+B[5:3] Prescaler M Sets coulomb counter prescaling            [111]
+                   factor M between 1 and 128.                              ting B[2:1] to [11] as it enables the alert and the charge
+                   Default is 128.                                          complete modes simultaneously.
+                   M = 2(4 • B[5] + 2 • B[4] + B[3]).
+B[2:1] AL/CC         Configures the AL/CC pin.                 [10]         Choosing RSENSE and Coulomb Counter
+       Configure     [10] Alert Mode.
+                     Alert functionality enabled.                           Prescaler “M” B[5:3]
+                     Pin becomes logic output.
+                                                                            To achieve the specified precision of the coulomb counter
+                     [01] Charge Complete Mode.
+                     Pin becomes logic input and accepts                    the differential voltage between SENSE+ and SENSE– must
+                     “charge complete” signal (e.g., from                   stay within ±50mV. For differential input signals up to
+                     a charger) to set accumulated charge
+                     Register to FFFFh.                                     ±300mV the LTC2941 will remain functional but the preci-
+                     [00] AL/CC pin disabled.                               sion of the coulomb counter is not guaranteed.
+                     [11] Not allowed.
+ B[0]   Shutdown     Shut down analog section to reduce        [0]
+                     ISUPPLY.
+                                                                                                                                     2941fb
+
+
+
+
+                                                    For more information www.linear.com/LTC2941                                      9
+LTC2941
+Applications Information
+The value of the external sense resistor is determined by            exhausted or overflow during charge. Choose in this case
+the maximum input range of VSENSE and the maximum                    a maximum RSENSE of:
+current of the application:
+                                                                                      0.085mAh • 216
+                50mV                                                    RSENSE ≤                     • 50mΩ
+     RSENSE ʺ                                                                              QBAT
+                IMAX
+                                                                     In an example application where the maximum current is
+The choice of the external sense resistor value influences           IMAX = 100mA, calculating RSENSE = 50mV/IMAX would
+the gain of the coulomb counter. A larger sense resistor             lead to a sense resistor of 500mΩ. This gives a qLSB of
+gives a larger differential voltage between SENSE+ and               8.5µAh and the accumulated charge register can represent
+SENSE– for the same current which results in more precise            a maximum battery capacity of QBAT = 8.5µAh • 65535 =
+coulomb counting. Thus the amount of charge represented              557mAh. If the battery is larger, RSENSE must be lowered.
+by the least significant bit (qLSB) of the accumulated charge        For example, RSENSE must be reduced to 150mΩ if a bat-
+(registers C, D) is given by:                                        tery with a capacity of 1800mAh is used.
+                         50mΩ M                                      For case B: In applications using a small battery but having
+     qLSB = 0.085mAh •         •
+                         RSENSE 128                                  a high maximum current, qLSB can get quite large with
+or                                                                   respect to the battery capacity. For example, if the battery
+                         50mΩ                                        capacity is 100mAh and the maximum current is 1A, the
+     qLSB = 0.085mAh •                                               standard equation leads to choose a sense resistor value
+                         RSENSE                                      of 50mΩ, resulting in:
+when the prescaler is set to its default value of M=128.                qLSB = 0.085mAh = 306mC
+Note that 1mAh = 3.6A • s = 3.6C (coulombs).
+                                                                     The battery capacity then corresponds to only 1176 qLSBs
+Choosing RSENSE = 50mV/IMAX is not sufficient in                     and less than 2% of the accumulated charge register is
+applications where:                                                  utilized.
+A. the battery capacity (QBAT) is very large compared to             To preserve digital resolution in this case, the LTC2941
+   the maximum current (IMAX):                                       includes a programmable prescaler. Lowering the prescaler
+		QBAT > IMAX • 5.5 hours                                            factor M allows reducing qLSB to better match the accu-
+                                                                     mulated charge registers C and D to the capacity of the
+B. the battery capacity (QBAT) is very small compared to             battery. The prescaling factor M can be chosen between 1
+   the maximum current (IMAX):                                       and its default value 128. The charge LSB then becomes:
+		QBAT < IMAX • 0.1 hours                                                                     50mΩ M
+                                                                         qLSB = 0.085mAh •          •
+For case A: In low current applications using a large bat-                                    RSENSE 128
+tery, choosing RSENSE according to RSENSE = 50mV/IMAX
+can lead to a qLSB smaller than QBAT/216 and the 16-bit              To use as much of the range of the accumulated charge
+accumulated charge may underflow before the battery is               registers C and D as possible the prescaler factor M should
+
+
+
+
+                                                                                                                            2941fb
+
+
+
+
+10                                           For more information www.linear.com/LTC2941
+                                                                                                                 LTC2941
+Applications Information
+be chosen for a given battery capacity QBAT and a sense                 via bits B[2:1]). Before writing the accumulated charge
+resistor RSENSE as:                                                     registers, the analog section should be shut down by setting
+                                                                        B[0] to 1. In order to avoid a change in the accumulated
+                      QBAT      RSENSE
+   M≥128 •                        •                                     charge registers between reading MSBs C[7:0] and LSBs
+                16
+              2      • 0.085mAh 50mΩ                                    D[7:0], it is recommended to read them sequentially, as
+                                                                        shown in Figure 8.
+M can be set to 1, 2, 4, 8, …128 by programming B[5:3]
+of the control register as M = 2(4 • B[5] + 2 • B[4] + B[3]). The       Threshold Registers (E, F), (G, H)
+default value after power up is M = 128 = 27 (B[5:3] = 111).
+                                                                        For battery charge, the LTC2941 features a high and a
+In the above example of a 100mAh battery and a RSENSE                   low threshold register. At power-up the high threshold
+of 50mΩ, the prescaler should be programmed to M = 4.                   is set to FFFFh while the low threshold is set to 0000h.
+The qLSB then becomes 2.656µAh and the battery capacity                 Both thresholds can be programmed to a desired value via
+corresponds to roughly 37650 qLSBs.                                     I2C. As soon as the accumulated charge exceeds the high
+Note that the internal digital resolution of the coulomb                threshold or falls below the low threshold, the LTC2941
+counter is higher than indicated by qLSB. The digitized                 sets the corresponding flag in the status register and pulls
+charge qINTERNAL is M • 8 smaller than qLSB. qINTERNAL is               the AL/CC pin low if alert mode is enabled.
+typically 299µAs for a 50mΩ sense resistor.
+                                                                        I2C Protocol
+VBAT Alert B[7:6]                                                       The LTC2941 uses an I2C/SMBus compatible 2-wire open-
+The VBAT alert function allows the LTC2941 to monitor                   drain interface supporting multiple devices and masters on
+the voltage at SENSE–. If enabled, a drop of the voltage                a single bus. The connected devices can only pull the bus
+at the SENSE– pin below a preset threshold is detected                  wires LOW and they never drive the bus HIGH. The bus
+and bit A[1] in the status register is set. If the alert mode           wires should be externally connected to a positive sup-
+is enabled by setting B[2] to one, an alert is generated at             ply voltage via a current source or pull-up resistor. When
+the AL/CC pin. The threshold for the VBAT alert function                the bus is idle, both SDA and SCL are HIGH. Data on the
+is selectable according to Table 3.                                     I2C-bus can be transferred at rates of up to 100kbit/s in
+                                                                        standard mode and up to 400kbit/s in fast mode.
+Accumulated Charge Registers (C, D)
+                                                                        Each device on the I2C/SMBus is recognized by a unique
+The coulomb counter of the LTC2941 integrates current                   address stored in that device and can operate as either a
+through the sense resistor. The 16-bit result of this charge            transmitter or receiver, depending on the function of the
+integration is stored in the accumulated charge registers               device. In addition to transmitters and receivers, devices
+C and D. As the LTC2941 does not know the actual battery                can also be classified as masters or slaves when perform-
+status after initial power-up, the accumulated charge is                ing data transfers. A master is the device which initiates a
+set to mid-scale (7FFFh). If the host knows the status of               data transfer on the bus and generates the clock signals to
+the battery , the accumulated charge registers C[7:0] and               permit that transfer. At the same time any device addressed
+D[7:0] can be either programmed to the correct value via                is considered a slave. The LTC2941 always acts as a slave.
+I2C or it can be set after charging to FFFFh (full) by pulling          Figure 4 shows an overview of the data transmission on
+the AL/CC pin high (if charge complete mode is enabled                  the I2C bus.
+
+
+
+
+                                                                                                                               2941fb
+
+
+
+
+                                                For more information www.linear.com/LTC2941                                 11
+LTC2941
+Applications Information
+
+        SDA                a6 - a0                           b7 - b0                              b7 - b0
+
+
+
+        SCL                 1-7       8        9          1-7           8       9           1-7             8    9
+
+                  S                                                                                                      P
+                          ADDRESS     R/W     ACK               DATA           ACK                DATA          ACK
+                START                                                                                                   STOP
+              CONDITION                                                                                               CONDITION
+                                                                                                                          2941 F04
+
+
+
+
+                                            Figure 4. Data Transfer Over I2C or SMBus
+
+
+START and STOP Conditions                                              then the master sends a command byte which indicates
+When the bus is idle, both SCL and SDA must be HIGH. A                 which internal register the master is to write. The LTC2941
+                                                                       acknowledges and then latches the command byte into
+bus master signals the beginning of a transmission with a
+                                                                       its internal register address pointer. The master delivers
+START condition by transitioning SDA from HIGH to LOW
+                                                                       the data byte, the LTC2941 acknowledges once more and
+while SCL is HIGH. When the master has ﬁnished com-
+                                                                       latches the data into the desired register. The transmission
+municating with the slave, it issues a STOP condition by
+                                                                       is ended when the master sends a STOP condition. If the
+transitioning SDA from LOW to HIGH while SCL is HIGH.
+                                                                       master continues by sending a second data byte instead
+The bus is then free for another transmission. When the
+                                                                       of a STOP, the LTC2941 acknowledges again, increments
+bus is in use, it stays busy if a repeated START (Sr) is
+                                                                       its address pointer and latches the second data byte in
+generated instead of a STOP condition. The repeated START
+                                                                       the following register, as shown in Figure 6.
+(Sr) conditions are functionally identical to the START (S).
+                                                                       Read Protocol
+Data Transmission
+                                                                       The master begins a read operation with a START condition
+After a START condition, the I2C bus is considered busy                followed by the seven bit slave address 1100100 and the
+and data transfer begins between a master and a slave. As              R/W bit set to zero, as shown in Figure 7. The LTC2941
+data is transferred over I2C in groups of nine bits (eight             acknowledges and then the master sends a command
+data bits followed by an acknowledge bit), each group                  byte which indicates which internal register the master is
+takes nine SCL cycles. The transmitter releases the SDA                to read. The LTC2941 acknowledges and then latches the
+line during the acknowledge clock pulse and the receiver               command byte into its internal register address pointer.
+issues an acknowledge (ACK) by pulling SDA LOW or                      The master then sends a repeated START condition fol-
+leaves SDA HIGH to indicate a not-acknowledge (NACK)                   lowed by the same seven bit address with the R/W bit
+condition. Change of data state can only happen while                  now set to one. The LTC2941 acknowledges and sends
+SCL is LOW.                                                            the contents of the requested register. The transmission
+                                                                       is ended when the master sends a STOP condition. If
+Write Protocol                                                         the master acknowledges the transmitted data byte, the
+The master begins communication with a START condi-                    LTC2941 increments its address pointer and sends the
+tion followed by the seven bit slave address 1100100                   contents of the following register, as shown in Figure 8.
+and the R/W bit set to zero, as shown in Figure 5. The
+LTC2941 acknowledges this by pulling SDA LOW and
+
+
+
+                                                                                                                                     2941fb
+
+
+
+
+12                                            For more information www.linear.com/LTC2941
+                                                                                                                                                                       LTC2941
+Applications Information
+Alert Response Protocol                                                                    The master initiates the ARA procedure with a START con-
+                                                                                           dition and the special 7-bit ARA bus address (0001100)
+In a system where several slaves share a common interrupt
+                                                                                           followed by the read bit (R) = 1. If the LTC2941 is asserting
+line, the master can use the alert response address (ARA)
+                                                                                           the AL/CC pin in alert mode, it acknowledges and responds
+to determine which device initiated the interrupt (Figure 9).
+                                                                                           by sending its 7-bit bus address (1100100) and a 1. While
+
+
+
+
+                                             S    ADDRESS           W       A   REGISTER         A     DATA       A       P
+                                                   1100100          0       0        01h         0     FCh        0
+                                                                                                                       2941 F05
+
+                                                 FROM MASTER TO SLAVE                  A: ACKNOWLEDGE (LOW)
+                                                                                       A: NOT-ACKNOWLEDGE (HIGH)
+                                                 FROM SLAVE TO MASTER
+                                                                                       R: READ BIT (HIGH)
+                                                                                       W: WRITE BIT (LOW)
+                                                                                       S: START CONDITION
+                                                                                       P: STOP CONDITION
+
+
+                                        Figure 5. Writing FCh to LTC2941 Control Register (B)
+
+
+
+                                        S    ADDRESS          W         A   REGISTER       A      DATA       A        DATA        A      P
+                                             1100100          0         0       02h        0         F0h     0        01h         0
+                                                                                                                                      2941 F06
+
+
+
+
+                           Figure 6. Writing F001h to the LTC2941 Accumulated Charge Registers (C, D)
+
+
+
+                                  S   ADDRESS      W      A       REGISTER       A     S    ADDRESS               R      A        DATA       A      P
+                                      1100100      0      0         00h          0              1100100           1      0        81h        1
+                                                                                                                                                 2941 F07
+
+
+
+
+                                            Figure 7. Reading the LTC2941 Status Register (A)
+
+
+
+                             S    ADDRESS    W     A     REGISTER           A   S     ADDRESS          R      A       DATA        A      DATA       A          P
+                                  1100100    0     0          02h           0          1100100         1      0       80h         0      01h         1
+                                                                                                                                                            2941 F08
+
+
+
+
+                                 Figure 8. Reading the LTC2941 Accumulated Charge Registers (C, D)
+
+
+
+                                        S    ALERT RESPONSE ADDRESS                   R     A        DEVICE ADDRESS               A      P
+                                                         0001100                      1     0           11001001                  1
+                                                                                                                                      2941 F09
+
+
+
+
+                                      Figure 9. LTC2941 Serial Bus SDA Alert Response Protocol
+
+                                                                                                                                                                            2941fb
+
+
+
+
+                                                       For more information www.linear.com/LTC2941                                                                        13
+LTC2941
+Applications Information
+it is sending its address, it monitors the SDA pin to see           PC Board Layout Recommendations
+if another device is sending an address at the same time
+                                                                    Keep all traces as short as possible to minimize noise and
+using standard I2C bus arbitration. If the LTC2941 is send-
+                                                                    inaccuracy. Use a 4-wire Kelvin sense connection for the
+ing a 1 and reads a 0 on the SDA pin on the rising edge of
+                                                                    sense resistor, locating the LTC2941 close to the resis-
+SCL, it assumes another device with a lower address is              tor with short sense traces to SENSE+ and SENSE–. Use
+sending and the LTC2941 immediately aborts its transfer             wider traces from the resistor to the battery, load and/or
+and waits for the next ARA cycle to try again. If transfer          charger (see Figure 10). Put the bypass capacitor close
+is successfully completed, the LTC2941 will stop pulling            to SENSE+ and GND.
+down the AL/CC pin and will not respond to further ARA
+requests until a new alert event occurs.
+
+
+
+                                               TO
+                                     CHARGER/LOAD              RSENSE                TO BATTERY
+
+
+                                                      1                       6
+
+                                                C     2       LTC2941         5
+
+                                                      3                       4
+
+                                                                          2941 F10
+
+
+
+
+                                       Figure 10. Kelvin Connection on Sense Resistor
+
+
+
+
+                                                                                                                         2941fb
+
+
+
+
+14                                          For more information www.linear.com/LTC2941
+                                                                                                                                                 LTC2941
+Package Description
+Please refer to http://www.linear.com/designtools/packaging/ for the most recent package drawings.
+
+                                                                  DCB Package
+                                                        6-Lead Plastic DFN (2mm × 3mm)
+                                                      (Reference LTC DWG # 05-08-1715 Rev A)
+
+
+
+
+                                                                      0.70 ±0.05
+
+
+
+
+                                   1.65 ±0.05
+                      3.55 ±0.05
+                                   (2 SIDES)
+                            2.15 ±0.05
+                                                                          PACKAGE
+                                                                          OUTLINE
+
+
+                                                                     0.25 ± 0.05
+                                                               0.50 BSC
+                                                     1.35 ±0.05
+                                                     (2 SIDES)
+                               RECOMMENDED SOLDER PAD PITCH AND DIMENSIONS
+
+                                                     2.00 ±0.10                             R = 0.115                0.40 ± 0.10
+                                                     (2 SIDES)                                    TYP
+                                                                                     R = 0.05            4      6
+                                                                                         TYP
+
+
+
+
+                                                                        3.00 ±0.10   1.65 ± 0.10
+                                                                        (2 SIDES)     (2 SIDES)
+
+                                  PIN 1 BAR                                                                             PIN 1 NOTCH
+                                 TOP MARK                                                                               R0.20 OR 0.25
+                               (SEE NOTE 6)                                                                             × 45° CHAMFER
+                                                                                                                               (DCB6) DFN 0405
+                                                                                                        3        1
+                                                                                                                       0.25 ± 0.05
+                                         0.200 REF                 0.75 ±0.05                                    0.50 BSC
+                                                                                                        1.35 ±0.10
+                                                                                                        (2 SIDES)
+                                                                           0.00 – 0.05          BOTTOM VIEW—EXPOSED PAD
+
+
+                                           NOTE:
+                                           1. DRAWING TO BE MADE A JEDEC PACKAGE OUTLINE M0-229 VARIATION OF (TBD)
+                                           2. DRAWING NOT TO SCALE
+                                           3. ALL DIMENSIONS ARE IN MILLIMETERS
+                                           4. DIMENSIONS OF EXPOSED PAD ON BOTTOM OF PACKAGE DO NOT INCLUDE
+                                              MOLD FLASH. MOLD FLASH, IF PRESENT, SHALL NOT EXCEED 0.15mm ON ANY SIDE
+                                           5. EXPOSED PAD SHALL BE SOLDER PLATED
+                                           6. SHADED AREA IS ONLY A REFERENCE FOR PIN 1 LOCATION ON THE
+                                              TOP AND BOTTOM OF PACKAGE
+
+
+
+
+                                                                                                                                                      2941fb
+
+
+
+
+                                                       For more information www.linear.com/LTC2941                                                  15
+LTC2941
+Package Description
+Please refer to http://www.linear.com/product/LTC2941#packaging for the most recent package drawings.
+
+
+                                                                     MS8E Package
+                                                         8-Lead Plastic MSOP, Exposed Die Pad
+                                                           (Reference LTC DWG # 05-08-1662 Rev K)
+
+
+                                                                                                 BOTTOM VIEW OF
+                                                                                               EXPOSED PAD OPTION
+                                                                                                                    1.88
+                                                                                                  1                (.074)                                       0.29
+                                  1.88 ±0.102                                                                            1.68                                   REF
+                                  (.074 ±.004)                  0.889 ±0.127
+                                                                (.035 ±.005)                                            (.066)
+
+
+                                                                                                                                                     0.05 REF
+                         5.10                                                                                                         DETAIL “B”
+                                                 1.68 ±0.102 3.20 – 3.45                                                        CORNER TAIL IS PART OF
+                        (.201)
+                                                 (.066 ±.004) (.126 – .136)
+                         MIN                                                                                       DETAIL “B” THE LEADFRAME FEATURE.
+                                                                                                                                 FOR REFERENCE ONLY
+                                                                                                   8
+                                                                                                                              NO MEASUREMENT PURPOSE
+                                                                               3.00 ±0.102
+                                                   0.65                                                                0.52
+                0.42 ±0.038                                                    (.118 ±.004)
+                                                 (.0256)
+              (.0165 ±.0015)                                                     (NOTE 3)          8     7 6 5       (.0205)
+                                                   BSC
+                    TYP                                                                                                REF
+                   RECOMMENDED SOLDER PAD LAYOUT
+
+                                                                                                                     3.00 ±0.102
+                                                                               4.90 ±0.152
+                                         DETAIL “A”                                                                  (.118 ±.004)
+                               0.254                                           (.193 ±.006)
+                                                                                                                       (NOTE 4)
+                               (.010)
+                                                  0° – 6° TYP
+               GAUGE PLANE
+                                                                                                  1      2 3   4
+                                                           0.53 ±0.152
+                                                           (.021 ±.006)                  1.10                          0.86
+                                                                                        (.043)                        (.034)
+                                            DETAIL “A”                                   MAX                           REF
+                0.18
+               (.007)
+                                                                  SEATING
+                                                                    PLANE       0.22 – 0.38                            0.1016 ±0.0508
+                                                                               (.009 – .015)                             (.004 ±.002)
+                                                                                                 0.65
+                                                                                   TYP                                      MSOP (MS8E) 0213 REV K
+                                                                                               (.0256)
+               NOTE:
+                                                                                                 BSC
+               1. DIMENSIONS IN MILLIMETER/(INCH)
+               2. DRAWING NOT TO SCALE
+               3. DIMENSION DOES NOT INCLUDE MOLD FLASH, PROTRUSIONS OR GATE BURRS.
+                  MOLD FLASH, PROTRUSIONS OR GATE BURRS SHALL NOT EXCEED 0.152mm (.006") PER SIDE
+               4. DIMENSION DOES NOT INCLUDE INTERLEAD FLASH OR PROTRUSIONS.
+                  INTERLEAD FLASH OR PROTRUSIONS SHALL NOT EXCEED 0.152mm (.006") PER SIDE
+               5. LEAD COPLANARITY (BOTTOM OF LEADS AFTER FORMING) SHALL BE 0.102mm (.004") MAX
+               6. EXPOSED PAD DIMENSION DOES INCLUDE MOLD FLASH. MOLD FLASH ON E-PAD
+                  SHALL NOT EXCEED 0.254mm (.010") PER SIDE.
+
+
+
+
+                                                                                                                                                                       2941fb
+
+
+
+
+16                                                          For more information www.linear.com/LTC2941
+                                                                                                                                                LTC2941
+Revision History
+REV   DATE    DESCRIPTION                                                                                                                        PAGE NUMBER
+ A    8/10    Revised Exposed Pad description in the Pin Configuration and Pin Functions sections.                                                   2, 5
+ B    02/16   Added MSOP Package option                                                                                                             1–18
+
+
+
+
+                                                                                                                                                            2941fb
+
+                                Information furnished by Linear Technology Corporation is believed to be accurate and reliable.
+                                However, no responsibility is assumed for its use. Linear Technology Corporation makes no representa-
+                                                        For of
+                                                            more
+                                tion that the interconnection        information
+                                                                its circuits        www.linear.com/LTC2941
+                                                                             as described herein will not infringe on existing patent rights.        17
+LTC2941
+Typical Application
+            Single-Cell Lithium-Ion Coulomb Counter with Battery Charger for Charge and Discharge Currents of Up to 500mA
+
+                                                                                 500mA
+                           VIN             4                   3
+                                               VCC       BAT                                                                         LOAD
+                           5V                                       3.3V                                                        0.1µF
+                                     1µF       LTC4057-4.2                                                    1
+                                               (CHARGER)                                               SENSE+
+                                                                            2k    2k     2k
+                                                                                                   LTC2941             RSENSE
+                                           5                   1   VDD                        5
+                                               PROG SHDN                                        AL/CC                  100mΩ
+                                                                                              4               6
+                                       2k         GND              µP                           SDA    SENSE–
+                                                     2
+                                                                                              3
+                                                                                                SCL                +   1-CELL
+                                                                                                     GND               Li-Ion
+                                                                                                       2
+                                                                                                       2941 TA02
+
+
+
+
+Related Parts
+PART NUMBER        DESCRIPTION                                                   COMMENTS
+Battery Gas Gauges
+LTC2941-1          I2C Battery Gas Gauge with Integrated 50mΩ Sense              Pin Compatible with LTC2942-1
+                   Resistor
+LTC2942            I2C Battery Gas Gauge with Voltage and Temperature            14-Bit ∑∆-ADC, Pin Compatible with LTC2941
+                   Measurement
+LTC2942-1          I2C Battery Gas Gauge with Voltage and Temperature            14-Bit ∑∆-ADC, Pin Compatible with LTC2941-1
+                   Measurement; Integrated Sense Resistor
+LTC2943            I2C Battery Gas Gauge with Voltage, Current and               20V Operation; 3mm × 3mm DFN Package
+                   Temperature Measurement
+LTC2943-1          I2C Battery Gas Gauge with Voltage, Current and               20V Operation; 3mm × 3mm DFN Package
+                   Temperature Measurement; Integrated Sense Resistor
+LTC4150            Coulomb Counter/Battery Gas Gauge                             2.7V to 8.5V Operation, 10-Pin MSOP Package
+Battery Chargers
+LTC1734            Lithium-Ion Battery Charger in ThinSOT™                       Simple ThinSOT Charger, No Blocking Diode, No Sense Resistor Needed
+LTC4002            Switch Mode Lithium-Ion Battery Charger                       Standalone, 4.7V ≤ VIN ≤ 24V, 500kHz Frequency
+LTC4052            Monolithic Lithium-Ion Battery Pulse Charger                  No Blocking Diode or External Power FET Required, ≤1.5A Charge Current
+LTC4053            USB Compatible Monolithic Li-Ion Battery Charger              Standalone Charger with Programmable Timer, Up to 1.25A Charge Current
+LTC4057            Lithium-Ion Linear Battery Charger                            Up to 800mA Charge Current, Thermal Regulation, ThinSOT Package
+LTC4058            Standalone 950mA Lithium-Ion Charger in DFN                   C/10 Charge Termination, Battery Kelvin Sensing, ±7% Charge Accuracy
+LTC4059            900mA Linear Lithium-Ion Battery Charger                      2mm × 2mm DFN Package, Thermal Regulation, Charge Current Monitor
+                                                                                 Output
+LTC4061            Standalone Linear Li-Ion Battery Charger with                 4.2V, ±0.35% Float Voltage, Up to 1A Charge Current, 3mm × 3mm DFN
+                   Thermistor Input                                              Package
+LTC4063            Li-Ion Charger with Linear Regulator                          Up to 1A Charge Current, 100mA, 125mV LDO, 3mm × 3mm DFN Package
+LTC4080            500mA Standalone Li-Ion Charger with Integrated
+                   300mA Synchronous Buck
+LTC4088            High Efficiency Battery Charger/USB Power Manager             Maximizes Available Power from USB Port, Bat-Track™, Instant-On
+                                                                                 Operation, 1.5A Max Charge Current, 180mΩ Ideal Diode with <50mΩ
+                                                                                 Option, 3.3V/25mA Always-On LDO, 4mm × 3mm DFN-14 Package
+
+
+
+
+                                                                                                                                                                    2941fb
+
+
+
+
+18 Linear Technology Corporation
+                                                                                                                                            LT 0216 REV B • PRINTED IN USA
+
+            1630 McCarthy Blvd., Milpitas, CA 95035-7417
+                                                For more information www.linear.com/LTC2941
+            (408) 432-1900 ● FAX: (408) 434-0507 ● www.linear.com/LTC4192                                                    LINEAR TECHNOLOGY CORPORATION 2010
+
