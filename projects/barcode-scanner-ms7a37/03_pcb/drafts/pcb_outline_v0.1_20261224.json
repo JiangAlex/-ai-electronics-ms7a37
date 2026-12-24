@@ -17,9 +17,32 @@
     "source": "G1 暫定板框 49.9 x 69.0 mm（D-027 電芯幾何未定案，收斂關卡＝G4）",
     "keepout_source": "權威站 D-255 暫定值 X 16.0–34.0 / Y 48.0–69.0 mm（G1 §11 第 19 項）",
     "holes_note": "尚無定位孔需求（機構未定案）→ holes: []",
+    "applied_to_pcb": {
+      "command": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 outline --spec /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json",
+      "timestamp": "2026-12-25T01:33:00+08:00",
+      "raw_stdout": {
+        "ok": true,
+        "op": "outline",
+        "before": { "outline": 0, "regions": 0, "freePads": 0 },
+        "outlineBBox_mm": [-0.127, -0.127, 50.027, 69.127],
+        "after": { "outline": 1, "regions": 1, "freePads": 0 },
+        "outlineSource": "[\"R\",0,2716.5354,1964.5669,2716.5354,0,0]",
+        "holes": [],
+        "keepouts": [{ "rules": [2, 6, 5, 7] }]
+      },
+      "readback": {
+        "outline_polyline_bbox_mm": [-0.13, -0.13, 50.03, 69.13],
+        "region_bbox_mm": [16.0, 48.0, 34.0, 69.0],
+        "region_layer": 12,
+        "region_rule_types": [2, 6, 5, 7]
+      }
+    },
     "notes": [
-      "原 G3 中間產物（drafts 舊版）之 keepout 為 x15.3–34.3 / y62.0–69.0，與權威站 D-255 暫定值不一致；本版改採權威站 D-255 值並在報告 §2 說明取捨。",
-      "本棒不自行裁示 D-027；板框加長（長邊 ≥82 mm）時本板擺位／佈線須重做。"
+      "本檔即 pcb_setup.py outline op 的輸入 spec（W／H／holes／keepouts，mm，原點左下、Y 向上）。",
+      "原 G3 中間產物（drafts 舊版）之 keepout 為 x15.3–34.3 / y62.0–69.0，與權威站 D-255 暫定值不一致；本版改採權威站 D-255 值（x16.0–34.0 / y48.0–69.0），並已實際套用到 PCB（見 applied_to_pcb.readback.region_bbox_mm）。",
+      "取捨理由：D-255 暫定值是 G1 §11 第 19 項列給 G3／G4 的天線禁布區基準；舊值僅覆蓋板頂 7 mm，無法涵蓋 WROOM-1 天線淨空，採舊值會讓禁布區失去意義。舊值與本值之差異屬暫定基準之修正，非推翻裁示。",
+      "本棒不自行裁示 D-027；板框加長（長邊 ≥82 mm）時本板擺位／佈線須重做。",
+      "holes: [] — 定位孔位置未定（機構未產出板框與螺柱位置），本棒不臆造孔位。"
     ]
   }
 }

@@ -272,6 +272,34 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
   **keepout 9**（C22／J3／J4／R13／R14／R15／R16／U2 ＋ **U1**；U1 是天線模組本體，
   依 D-021 的禁布區定義應排除 U1，其餘 8 顆需移出或列為殘餘違規）。
   `layers --copper 4` 與 `rules --name "JLCPCB Capability(Multiple Layers Board)"` PM 已實測可跑（rc=0）。
+- **第 2 棒已完成的成果（2026-12-25 01:17～01:43，G3-work-5，25 分 20 秒，通過）**：
+  place_check 實測 **parts 45／全部 0 違規**（off_board 0、edge 0、keepout 0、hole 0、overlap 0、no_bbox 0，
+  以 `--exempt J3` 排除 J3 的板緣項）→ **擺件與禁布區已收斂，第 3 棒不必重擺**。
+  交付物：`pcb_s2_place_stackup_v0.1_20261225.md`（24,938 bytes）、
+  `pcb_place_check_v0.1_20261225.json`（4,127 bytes）、`pcb_outline_v0.1_20261224.json`（2,507 bytes）。
+  **第 3 棒只要做佈線與 DRC，不要重擺元件、不要改板框。**
+- **第 3 棒現況（PM 於 2026-12-25 04:40 實測，供第 3 棒接續）**：
+  板子已經**幾乎佈完**，**不要重跑整輪自動佈線**：
+  - `status`：**tracks 606、vias 57、nets 37**
+  - 剩餘飛線（`pcb_Document.getRatlines()` 的 `total`）：**1**（網路 USB_DP）
+  - `drc`：**summary.total = 3**（Clearance Error 1、Connection Error 2），`clean: false`
+  - **殘留 auto-route job：無**（`getCalculatingRatlineStatus()` 為 `active`，但沒有 job 在跑，板子不會再自己變動）
+  - CLI `pcb_setup.py drc` **可正常執行**（rc=0）；棒3 日誌裡說「CLI DRC failed」是當時的暫時性狀況，現在已可跑。
+  - 三個待修錯誤（PM 已取到完整細節）：
+    1. **Clearance Error**／rule `copperThickness1oz`／Safe Spacing：
+       Board Outline 到 SMD Pad `(SD_DET): J3_9`，Top Layer，
+       實際距離 **6.9 mil**、要求 **≥ 11.8 mil**，位置 (0.344, 191.712) mil。
+       → J3 的第 9 腳離板框太近，**把 J3 往內移**（移動 J3 會影響 SD_DET 飛線，移完要確認 USB／SD 網路仍通）。
+    2. + 3. **Connection Error ×2**／rule `Common`：網路 **USB_DP** 的 SMD Pad
+       `(USB_DP): J4_A6`（位置 138.357, 219.095）與 `(USB_DP): J4_B6`（位置 138.357, 223.032）**未連接**。
+       → 這就是那 1 條剩餘飛線。J4 是 USB-C，**A6／B6 是同一個 USB_DP 訊號的兩組接點（USB-C 的 CC 或 D+ 雙腳）**：
+       要嘛把 A6 與 B6 用走線短接（同一 net 內的兩個 pad 應該相連），
+       要嘛確認 D-029 網表裡 USB_DP 是否只接其中一腳、另一腳應標 no-connect。
+       **先讀 `02_schematic/drafts/design_netlist_g2_v0.4_20261224.json` 裡 J4 的 USB_DP 腳位定義再動手**，
+       不要憑猜測短接。
+  - 第 3 棒請**只做剩下這件事**：修掉這 3 個錯誤 + 必要的手動佈線，然後寫出
+    `pcb_drc_v0.1_20261225.json`（`ratlines.total` 與 `raw_stdout`）與 `pcb_s3_routing_drc_v0.1_20261225.md`。
+    **不要再重跑 30 分鐘的自動佈線**（前兩次棒3 各花了 60 分鐘全花在 auto-route 的輪詢上，最後被砍、零產出）。
 - **擺件最多 3 輪**（見 §3.1.1）：第 3 輪後仍有違規就停下、把殘餘逐條寫進
   `pcb_s2_place_stackup_v0.1_20261225.md`，不要重擺第 4 輪。try2 擺了 8 輪。
 - **量不到的項目不要填假值**：RF／Power 的數值必須是從 EasyEDA 讀回來的實測值；

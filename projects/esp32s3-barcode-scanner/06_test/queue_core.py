@@ -600,11 +600,17 @@ GATE_WORK_STEPS = {
         {"key": "route_drc", "label": "佈線與 DRC", "timeout": 3600,
          "files": [("pcb_drc", "json"), ("pcb_s3_routing_drc", "md")],
          "todo": (
-             "1. 佈線（自動佈線＋手動修正）；不得改擺件分區、不得改原理圖接線。\n"
-             "2. 讀 getRatlines() 剩餘飛線數，寫進 {pcb_drc} 的 \"ratlines\": {\"total\": <數值>}。\n"
-             "3. 執行 pcb_setup.py drc，原文寫進 {pcb_drc} 的 raw_stdout（含 summary.total／by_category／clean）。\n"
-             "4. {pcb_s3_routing_drc} 逐條判讀 DRC：規則／涉及物件／處理方式（已修正或接受＋理由）／殘餘數量。\n"
-             "5. 這一棒不寫 RF／Power 結論。\n"),
+             "1. 先讀 getRatlines() 的 total 與 pcb_setup.py status，看板上還剩多少沒佈。"
+             "**如果剩下的很少（<= 5 條飛線），不要重跑整輪自動佈線**——直接手動補那幾條，"
+             "否則 auto-route 會佔掉整個棒次的時間、到最後被砍掉、什麼產出都沒有"
+             "（2026-12-25 try5 的兩次棒3 都是這樣：各花 60 分鐘輪詢 auto-route，零產出）。\n"
+             "2. 佈線（自動佈線＋手動修正）；不得改擺件分區、不得改原理圖接線。\n"
+             "3. 讀 getRatlines() 剩餘飛線數，寫進 {pcb_drc} 的 \"ratlines\": {\"total\": <數值>}。\n"
+             "4. 執行 pcb_setup.py drc，原文寫進 {pcb_drc} 的 raw_stdout（含 summary.total／by_category／clean）。\n"
+             "5. {pcb_s3_routing_drc} 逐條判讀 DRC：規則／涉及物件／處理方式（已修正或接受＋理由）／殘餘數量。\n"
+             "6. 這一棒不寫 RF／Power 結論。\n"
+             "7. 時間分配：佈線最多用掉一半的棒次時間；剩下的一半要拿來寫交付物。"
+             "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
                      "json_num": ["raw_stdout.summary.total", "ratlines.total"],
                      "json_nonempty": ["raw_stdout.summary"]},

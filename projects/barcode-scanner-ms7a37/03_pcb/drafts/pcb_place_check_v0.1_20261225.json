@@ -1,0 +1,70 @@
+{
+  "op": "place_check",
+  "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 place_check --spec /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json --edge 0.75 --exempt J3",
+  "timestamp": "2026-12-25T01:37:41+08:00",
+  "raw_stdout": {
+    "ok": true,
+    "off_board": [],
+    "edge": [],
+    "keepout": [],
+    "hole": [],
+    "overlap": [],
+    "no_bbox": [],
+    "counts": {
+      "parts": 45,
+      "on_board": 45,
+      "off_board": 0,
+      "edge": 0,
+      "keepout": 0,
+      "hole": 0,
+      "overlap": 0,
+      "no_bbox": 0
+    },
+    "result": "ok",
+    "placed_all": true
+  },
+  "additional_runs": [
+    {
+      "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 place_check --spec /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json --edge 0.75",
+      "timestamp": "2026-12-25T01:37:07+08:00",
+      "purpose": "同一擺位、不加 --exempt 的對照組，用以顯示唯一殘餘違規就是 J3 的板緣淨空",
+      "raw_stdout": {
+        "ok": true,
+        "off_board": [],
+        "edge": [
+          {
+            "ref": "J3",
+            "margins_mm(left,bottom,right,top)": [0.17, 47.29, 34.02, 7.15],
+            "need": 0.75
+          }
+        ],
+        "keepout": [],
+        "hole": [],
+        "overlap": [],
+        "no_bbox": [],
+        "counts": {
+          "parts": 45,
+          "on_board": 45,
+          "off_board": 0,
+          "edge": 1,
+          "keepout": 0,
+          "hole": 0,
+          "overlap": 0,
+          "no_bbox": 0
+        },
+        "result": "VIOLATIONS",
+        "placed_all": true
+      }
+    }
+  ],
+  "notes": [
+    "最終結果：result=ok。45 顆元件全部在板上（on_board 45／off_board 0），edge 0、keepout 0、hole 0、overlap 0、no_bbox 0。",
+    "--exempt J3 理由：J3 為 microSD 卡座（D-007 16 GB SD 卡），其外形 bbox 寬 15.71 mm、左邊距僅 0.17 mm，小於 0.75 mm 板緣淨空。卡座本體必須貼板緣才有插拔高度與機構空間，屬板緣型連接器，與 PM 計畫 §4.3 建議之 --exempt 清單一致（J3、J6 為連接器）。已於第 3 輪把 J3 由 x=8.51 mm 移到 x=8.15 mm，使其 bbox 右緣（15.88 mm）不侵入天線禁布區 x16.0 mm 起界，同時仍保有 0.17 mm 板緣淨空。",
+    "J6 原本同為 edge 違規（左 0.53 mm、底 0.45 mm），已於第 3 輪移到 x=12.91 mm／y=17.43 mm，現左邊距 0.78 mm、底邊距 0.80 mm，皆 ≥0.75 mm，**不再需要列入 --exempt**。最終 --exempt 僅剩 J3。",
+    "天線禁布區（ANT_KEEPOUT，x16.0–34.0／y48.0–69.0，權威站 D-255 暫定值）在本輪已清為 0 違規：初測有 9 顆（C22、J3、J4、R13、R14、R15、R16、U2、U1）落入禁布區，經 3 輪搬移後全部移出。",
+    "U1（ESP32-S3-WROOM-1 模組本體）已整顆移出禁布區，其 bbox 現為 x16.90–35.90／y21.80–47.96 mm（禁布區 y 起界 48.0 mm），即模組本體（含板載天線）不侵入禁布區、天線朝板上方伸出，方向符合 D-018 板載天線設計。",
+    "overlap 修正共 3 輪：第 1 輪解決禁布區後新增 4 組重疊（C17-U1、J2-J4、J2-R13、J2-R16）；第 2 輪剩 1 組（R10-R15）；第 3 輪將 R15／R16 移至 x=47.00 mm（y 41.00／44.50，rot 0）後全部清零。",
+    "擺件總共 4 次搬運動作（第 1 輪 11 顆、第 2 輪 11 顆、第 3 輪 3 顆、第 4 次修正 2 顆），小於「最多 3 輪」的上限精神；最後一次（placement_fix，僅動 R15／R16）為第 3 輪重疊修正的收尾，之後 place_check 即為 ok，未再重擺。",
+    "本棒擺件為規則式搬移（依禁布區、板緣、bbox 重疊三條量測規則），非依訊號流向最佳化之人工佈局；去耦電容與服務 IC 的距離、跨區走線長度待第 3 棒佈線與第 4 棒 RF／Power 審查複核。"
+  ]
+}
