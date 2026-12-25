@@ -1115,7 +1115,17 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                 "       寫完後確認它能被 json.loads 解析且 `raw_stdout` 仍是**巢狀 JSON 物件**\n"
                 "       （不要因為「沒東西要改」就把它寫成字串）。\n"
                 "     - `03_pcb/drafts/pcb_v0.1_20261224.md`\n"
-                "     - `projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md`\n")
+                "     - `projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md`\n"
+                "  f. **★清理 3 個舊日期命名的重複殘留檔**（2026-12-26 00:3x PM 查證）：\n"
+                "     你的目錄 `03_pcb/drafts/` 裡有 3 個早期輪次留下的**同內容舊版副本**，\n"
+                "     它們不在本關 produces 清單內，但檔名幾乎一樣，害得 PM 驗收棒在上一輪\n"
+                "     花了整個 30 分鐘去追一個不存在的「rf_power 檔名落差」：\n"
+                "       - `pcb_parity_final_v0.1_20251225.json`（與 `pcb_parity_final_v0.1_20261225.json` 只差 timestamp）\n"
+                "       - `pcb_s2_place_stackup_v0.1_20251225.md`（與 `pcb_s2_place_stackup_v0.1_20261225.md` 內容完全相同）\n"
+                "       - `pcb_place_check_v0.1_20251225.json`（與 `pcb_place_check_v0.1_20261225.json` 內容完全相同）\n"
+                "     請**刪掉這 3 個舊檔**（只留 20261225 那三份）。刪除前先確認內容確實重複\n"
+                "     （本棒可自行比對 sha256），若發現內容不同就**不要刪**，改在回覆中說明。\n"
+                "     這 3 個檔不在 GATES.md 的證據欄裡，刪除不影響任何證據引用。\n")
         if d.get("redo_instruction"):
             todo = todo + (
                 "\n\n**【老闆的退回修改指示檔——本棒必須先讀它，再照它做】**\n"

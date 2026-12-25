@@ -1,0 +1,1 @@
+projects/barcode-scanner-ms7a37/logs/verify/show_outline_zero_diff.py

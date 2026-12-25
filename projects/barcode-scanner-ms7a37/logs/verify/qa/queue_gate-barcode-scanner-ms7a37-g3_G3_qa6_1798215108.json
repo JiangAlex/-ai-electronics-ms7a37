@@ -1,0 +1,92 @@
+{
+  "result": "pass",
+  "checks": [
+    {
+      "item": "1a. 任務要求的 13 個產出檔全部存在且非空檔（03_pcb/drafts/ 8 檔 + logs/worklog/ 4 檔 + 最終報告 1 檔）",
+      "result": "pass",
+      "evidence": "目錄 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/（ls 輸出）：pcb_parity_v0.1_20261224.json 5264 B、pcb_outline_v0.1_20261224.json 14761 B、pcb_place_check_v0.1_20261225.json 14896 B、pcb_drc_v0.1_20261225.json 35394 B、pcb_rf_power_v0.1_20261225.json 29225 B、pcb_parity_final_v0.1_20261225.json 4783 B、pcb_s2_place_stackup_v0.1_20251225.md 32886 B、pcb_s3_routing_drc_v0.1_20261225.md 18094 B、pcb_v0.1_20261224.md 98915 B；工作日誌 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g3_work1_parity_20251225.md 7547 B、g3_work2_place_stackup_20251225.md 29546 B、g3_work3_routing_drc_20251225.md 15029 B、g3_work4_rf_power_report_20251225.md 64396 B（ls 輸出）。另 03_pcb/drafts/ 下另有 4 張 PNG（pcb_view_top／inner1／inner2／all_layers_v0.1_20261225.png，115320／43896／32737／79338 B）供 4d 圖面證據。"
+    },
+    {
+      "item": "1b. 產出內容符合任務說明：最終報告 pcb_v0.1_20261224.md 含尺寸、層數、DRC、天線與電源五題的實測章節，未見骨架字",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 55 行（銅厚列：外層 1.37795 mil／內層 0.59843 mil）、第 193 行（禁布區四規則與 0.00 mm² 覆銅量測）、第 234 行（禁布區內物件 0）、第 373 行（D-021 整體判定部分符合）、第 398 行（D-038 符合含 R16 拓撲）。全專案骨架字統計（search_files output_mode=count，pattern 待填|填實中|骨架|待補|TODO|TBD）於 03_pcb/drafts 與 logs/worklog 命中 0。"
+    },
+    {
+      "item": "1c. 三份工作日誌之位置正確（在 logs/worklog/ 而非 logs 根目錄），且各棒皆記載本棒實測與未做事項",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md 第 10 行（session bca739a5…）、第 58–67 行（calc.py 實算與失敗原文）、第 71–76 行（final parity rc=0）、第 80–89 行（PNG 與 3D 探測原文）、第 113 行（未改 DECISIONS.md／GATES.md／INTERFACES.md，未執行 gate_approve.py）。"
+    },
+    {
+      "item": "2a. DRC 有實際工具輸出（4 層規則組、total=0、clean=true、ratlines=0），非僅檢查清單",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 25–33 行 raw_stdout 為巢狀物件：ok=true、total=0、clean=true；第 20–22 行 ratlines total=0（eda.pcb_Document.getRatlines() 回 items:[]）；第 35–40 行 raw_stdout_drc_detail ok=true、totalCount=0；第 56–68 行 raw_stdout_status 含 rules=\"JLCPCB Capability(Multiple Layers Board)\"、pour_count=2、poured_count=2；第 363–368 行 另一組 raw_stdout.ok=true、summary.total=0、summary.clean=true、source 為 pcb_Drc.check(true,true,true) → [] 與 checkDetailed() 原文。"
+    },
+    {
+      "item": "2b. 層堆疊（4 銅層／3 介質／總厚 1.5862 mm）與銅厚有實測原文",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 72–92 行 raw_stdout_physical_stackup：copperLayersInStackup=[Top Layer, Inner1, Inner2, Bottom Layer]、copperLayerCount=4、dielectricCount=3、totalThickness_mm=1.5862、rule_set=\"JLCPCB Capability(Multiple Layers Board)\"；第 76–79 行 外層 thickness_mil=1.37795、內層 0.59843。"
+    },
+    {
+      "item": "2c. 禁布區內層覆銅有可判偽補測之幾何量測原文（0.00 mm²），非以 DRC 0 或頂點數推論",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 267 行 ko_cells_total=6048、第 271 行 fine_grid_0p1mm cells_total=37980／cells_covered=0／area_mm2=0.0、第 284 行 同值（Inner2）。最終報告 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 212–213 行（Inner1／Inner2 皆 0.00 mm²）與第 219 行明載不以 DRC 0 或頂點數作依據。"
+    },
+    {
+      "item": "2d. parity 有實際重跑輸出且 raw_stdout 為巢狀 JSON 物件（dict，非字串）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_parity_final_v0.1_20261225.json 第 5–19 行 raw_stdout 為物件：ok=true、parity=\"ok\"、counts.parts_pcb=45／parts_netlist=45／nets_netlist=37／nets_pcb=37／nets_ok=37，四類差異陣列皆空；第 20 行 exit_code=0。另 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_parity_v0.1_20261224.json 第 5–24 行同形狀物件（raw_stdout 為 dict，raw_stdout_cli_envelope 為字串輸出封裝另列）。"
+    },
+    {
+      "item": "2e. place_check 有實際工具輸出且結果為 VIOLATIONS（未被宣稱為通過）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_place_check_v0.1_20261225.json 第 19–28 行 counts: parts=45／on_board=45／off_board=0／edge=0／keepout=1、result=\"VIOLATIONS\"；第 56–65 行 對照 run（不加 --exempt）edge=1／keepout=1、result=\"VIOLATIONS\"；第 174–175 行 載明 J3 殘餘違規 2 項。"
+    },
+    {
+      "item": "2f. 圖面證據 PNG 在 03_pcb/drafts/，工作日誌在 logs/worklog/（4d 交付物位置規定）",
+      "result": "pass",
+      "evidence": "ls /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/ 顯示 4 張 PNG（pcb_view_top_v0.1_20261225.png 115320 B、pcb_view_inner1_v0.1_20261225.png 43896 B、pcb_view_inner2_v0.1_20261225.png 32737 B、pcb_view_all_layers_v0.1_20261225.png 79338 B）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 481–492 行 §11.2 圖面證據表列四張 PNG 與涵蓋要求；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md 第 80–87 行確認 PNG 存在並複驗。"
+    },
+    {
+      "item": "3a. 未推翻 DECISIONS.md「老闆確認＝已確認」的決策（D-021／D-038／D-039／D-040／D-041／D-042）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 27 行（D-021 4 層／1.6 mm／1 oz／skew<5 mil／FS<50 mm，已確認）、第 44 行（D-038 R16 2.2 kΩ→454.5 mA，已確認）、第 45 行（D-039 維持 D-021 之 4 層要求，已確認）、第 46 行（D-040 內層重分配，已確認）、第 47 行（D-041 G3 可帶 U-22 批准，已確認）、第 48 行（D-042 接受內層 0.5 oz，已確認）。對照 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 373 行（D-021 仍判「部分符合」未改為符合）、第 376 行（D-041 已裁示，U-22 保留）、第 377 行（D-042 已裁示，U-23 收斂 G4）、第 398 行（D-038 454.5 mA 不變）、第 193 行（D-040 未落實項如實揭露）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_s3_routing_drc_v0.1_20261225.md 第 216、223、233 行（D-040 屬 G4 待辦、未自行改板）。"
+    },
+    {
+      "item": "3b. 交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 457–470 行 §11.1 交棒段落：明列需由 PM 更新之四列（板框 → pcb_outline_v0.1_20261224.json、PCB 3D（STEP）（尚未產生）、EasyEDA 專案、機構干涉檢查報告），並於第 461 行載明本角色未自行修改 INTERFACES.md（只有 PM 可改）。/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 18–20 行現況仍為（尚未產生），待 PM 更新。"
+    },
+    {
+      "item": "4a. 抽查 R16 發熱功率（PM 指定重驗項）：修正後算式與結論是否正確",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_rf_power_v0.1_20261225.json 第 43–45 行 r16_heating_power_w=0.000454545、heating_power_formula=\"P = (VPROG/RPROG)^2 x RPROG = (1.0/2200)*(1.0/2200)*2200 = 0.000454545 W = 0.4545 mW\"、heating_power_verified_by 載 calc.py 實算原文；第 66 行 R16 焊盤網路（pad1=$6N65／pad2=GND）、第 79 行 U2 pad5=$6N65（PROG 腳）。報告 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 319 行載「I(R16)=1.0 V/2200 Ω=0.000454545 A…P=(0.000454545 A)²×2200 Ω=0.000454545 W（0.4545 mW）」，並點名原草稿「0.4545²×2200≈0.454 W」為量級差 1000 倍之誤。QA 覆算：python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/calc.py \"I=1.0/2200\" \"P=(1.0/2200)*(1.0/2200)*2200\" → I=0.0004545454545、P=0.0004545454545（與交付值一致）；IREG=1000*1.0/2.2=454.5454545 mA（D-038 數值未動）。"
+    },
+    {
+      "item": "4b. 抽查元件數／網路數對照權威網表（45／45、37／37、nets_ok 37）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_parity_final_v0.1_20261225.json 第 12–18 行 counts 與 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 15 行（網路表＝design_netlist_g2_v0.4_20261224.json，pins 172／nc 33，meta.status＝已採用）互洽；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_place_check_v0.1_20261225.json 第 19–21 行 parts=45／on_board=45 與之一致。"
+    },
+    {
+      "item": "4c. 抽查 USB 幾何數值與 D-021 門檻之對照（skew 1.263 mm、FS 69.954 mm 未達標，如實揭露）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_rf_power_v0.1_20261225.json 第 14–17 行 usb_dp_len_mm=69.954、usb_dm_len_mm=68.692、usb_skew_mm=1.263；第 111–114 行 fs_total_length_result_mm=69.954、fs_total_length_conclusion「FS 總長 69.954 mm > D-021 之 < 50 mm 目標，未達標」；第 373 行 D-021 整體仍判「部分符合」。"
+    },
+    {
+      "item": "5. 產出中標示「未驗證／待確認」之項目已如實列示（列出即可）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 353 行 U-11、第 359 行 U-17（pcb_setup.py drc CLI 路徑失敗）、第 362 行 U-20、第 363 行 U-21、第 364 行 U-22、第 365 行 U-23；第 254、303 行 耦合段長與 GND 走線總長標「數值待確認」；第 321 行 實際電壓降與溫升「未驗證（未實測），須於 G6 實機量測」。另 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_rf_power_v0.1_20261225.json 第 109–110 行 impedance_verified=false、第 43 行 拓撲依據已取得但表面溫升待 G6 實測。"
+    }
+  ],
+  "reasons": [],
+  "unverified": [
+    "90 Ω USB 差分阻抗未驗證（EasyEDA Pro 無 TDR／阻抗分析功能）—— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_rf_power_v0.1_20261225.json 第 109–110 行",
+    "U-21：J3（microSD 卡座）place_check 殘餘違規 2 項（keepout 1／edge 1），交 G4／G5 收斂，交付物未自行移動 J3 —— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 363 行",
+    "U-22：禁布區 NO_POURS 對內層 poured 覆銅是否逐條生效無法由 API 確認（面積數值 0.00 mm² 已定案，但殘餘未解項保留；老闆 GUI 目視佐證需求由 D-041 保留，G4 收斂）—— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 364 行",
+    "U-17／U-24：pcb_setup.py drc CLI 路徑回不了 JSON（exit_code 1、原文 EasyEDA 沒有回傳 JSON：invoke），DRC 原文改以 MCP invoke 取得 —— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 359 行",
+    "耦合段長（DP 6.295 mm／DM 3.945 mm）與 GND 網路走線總長 334.95 mm：本關未另存量測原文，交付物自標「數值待確認」 —— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 254、303 行",
+    "3D／STEP 圖面與 PCB 3D 立體核對未產出（EasyEDA 3D 預覽於本環境無法擷取，匯出 API 被 guard 阻擋且不可繞過），已載原因並改列待確認，未留空亦未假造檔案 —— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md 第 91–101 行",
+    "R16／USB_VBUS 路徑之實際溫升與電壓降未實測，待 G6 實機回填 —— /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md 第 321 行",
+    "禁布區左界之兩處實測值有 0.003 mm 落差：region 多邊形 mil 解讀得 16.008 mm（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_rf_power_v0.1_20261225.json 第 8 行）vs readback bbox 16.005 mm（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json 第 30 行）；兩檔均已載明，交付物未載明統一基準，U-21 之 3 µm 淨空說明依 16.005 mm 計算",
+    "決策引用口徑落差：DECISIONS.md D-029（第 35 行）字面仍寫「G3 佈線與 G5 BOM／CPL 一致性比對一律以 v0.2 為基準」，交付物實際以 v0.4 為 parity 基準（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_parity_final_v0.1_20261225.json 第 21–22 行）；此與 PM 維護之交接物索引 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 15 行（v0.4 為目前版本、meta.status＝已採用、v0.2 已被取代）一致，未推翻任何實質裁示，惟 D-029 行文是否需更新請老闆／PM 裁示"
+  ]
+}

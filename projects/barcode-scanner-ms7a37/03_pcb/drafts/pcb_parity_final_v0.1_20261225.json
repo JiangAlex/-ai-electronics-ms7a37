@@ -1,7 +1,7 @@
 {
   "op": "pcb_setup_parity_final",
   "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
-  "timestamp": "2026-12-25T20:05:42+08:00",
+  "timestamp": "2026-12-26T00:10:19+08:00",
   "raw_stdout": {
     "ok": true,
     "parity": "ok",
@@ -42,6 +42,7 @@
     "2026-12-25 17:1x 重跑（G3-work-26／第 26/26 棒，QA qa2 第 2 次退回修改）重跑 parity 並確認數值不變；本棒之實質修正集中於 pcb_v0.1_20261224.md 與 pcb_rf_power_v0.1_20261225.json 之敘述如實化（place_check 殘餘違規、禁布區覆銅侵入），本檔僅更新 timestamp 與 raw_stdout。",
     "2026-12-25 18:52 重跑（G3-work-32／第 32/32 棒，QA qa3 第 3 次退回修改）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前兩次實測完全一致；raw_stdout 維持巢狀 JSON 物件。本棒未修改任何原理圖、網表或 PCB 內容。",
     "2026-12-25 19:32 重跑（G3-work-33／第 33/33 棒）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前三次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未修改任何原理圖、網表或 PCB 內容。",
-    "2026-12-25 20:05 重跑（G3-work-41／第 41/41 棒，QA qa4 第 4 次退回修改）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前四次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未修改任何原理圖、網表或 PCB 內容；本棒之實質修正集中於 pcb_v0.1_20261224.md（內層銅厚如實揭露、§7 新增 U-23、D-041 落實）與 pcb_rf_power_v0.1_20261225.json（新增 stackup_copper_thickness 區塊）。"
+    "2026-12-25 20:05 重跑（G3-work-41／第 41/41 棒，QA qa4 第 4 次退回修改）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前四次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未修改任何原理圖、網表或 PCB 內容；本棒之實質修正集中於 pcb_v0.1_20261224.md（內層銅厚如實揭露、§7 新增 U-23、D-041 落實）與 pcb_rf_power_v0.1_20261225.json（新增 stackup_copper_thickness 區塊）。",
+    "2026-12-26 00:10 重跑（G3-work-49／第 49/49 棒，補件 P-1～P-6 收斂確認）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前五次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值、未改動任何原理圖、網表或 PCB 內容；本棒之實質修正僅為敘述補記（pcb_v0.1_20261224.md §18、pcb_rf_power_v0.1_20261225.json 之 D-042／U-23 收斂註記），數值面完全未變動。"
   ]
 }
