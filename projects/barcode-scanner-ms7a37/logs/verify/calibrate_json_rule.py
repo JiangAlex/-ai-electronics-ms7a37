@@ -88,16 +88,19 @@ ck("good file passes the check", not good_miss)
 ck("bad file is rejected by the check", len(bad_miss) == len(qc._PARITY_EQ),
    f"{len(bad_miss)} fields unreadable")
 
-print("\n=== the BAD form really is what step 4 wrote")
+print("\n=== the real step-4 file (rewritten by G3-work-17 at 15:2x)")
 real = (ROOT / "projects" / "barcode-scanner-ms7a37" / "03_pcb" / "drafts"
         / "pcb_parity_final_v0.1_20261225.json")
 if real.exists():
     d = json.loads(real.read_text())
-    ck("real step-4 file has raw_stdout as a string", isinstance(d.get("raw_stdout"), str))
-    ck("the string parses to the expected inner JSON",
-       json.loads(d["raw_stdout"]) == INNER)
-    ck("the real file is rejected by the same check", len(check(d)) > 0,
-       f"{len(check(d))} fields unreadable")
+    rs = d.get("raw_stdout")
+    ck("real step-4 file now has raw_stdout as an OBJECT", isinstance(rs, dict),
+       type(rs).__name__)
+    ck("the real file now passes the same check", not check(d),
+       str(check(d))[:200])
+    ck("the object's inner values are the expected ones",
+       isinstance(rs, dict) and rs.get("ok") is True and rs.get("parity") == "ok",
+       str(rs)[:120])
     step1 = (ROOT / "projects" / "barcode-scanner-ms7a37" / "03_pcb" / "drafts"
              / "pcb_parity_v0.1_20261224.json")
     if step1.exists():
