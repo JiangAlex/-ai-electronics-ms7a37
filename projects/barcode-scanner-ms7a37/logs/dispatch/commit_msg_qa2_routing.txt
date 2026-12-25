@@ -1,0 +1,62 @@
+barcode-scanner-ms7a37: 修 QA 退回理由被送進每一棒（step 2 跑偏零產出）
+
+症狀（2026-12-25 15:2x）：老闆按 G3 啟動後，第 4 棒 work-17 過了
+（raw_stdout 形狀已改對），QA qa2 判定 fail 2 條，接著 work-18（step 1）
+過了，但 work-19（step 2）失敗：模型把工具呼叫寫成文字、零產出。
+
+根因：同一個「理由外洩」問題，發生在上一層。
+  relay_queue.py:1188 把 QA 退回理由前置到「每一個」work step（protected，
+  改不得）；我又把 _gate_rulings_and_reasons() 放進 common，而 common 會
+  進每一棒的 prompt → QA round-2 的 2 條理由（兩條都在講 step 4 的報告檔）
+  也跑進 step 2。step 2 因此離開自己的擺件工作去追報告，工具呼叫寫成文字，
+  什麼都沒產出。
+
+PM 獨立複驗 QA qa2 的 2 條（logs/verify/verdict_qa2.py）：兩條都成立。
+  (1) place_check 敘述與原始輸出不符
+      原始輸出：result=VIOLATIONS、keepout=1（J3 對 ANT_KEEPOUT）、
+      counts.keepout=1；不加 --exempt 的對照組 edge=1
+      （J3 margins=[0.30,47.29,33.90,7.15] mm，左邊距 0.30 mm < 0.75 mm）。
+      J3 實際讀回 x=8.28、bbox=[0.30,47.29,16.00,61.85] mm；region 實測
+      左界 16.005 mm → 實際幾何淨空 3 µm（無重疊），place_check 用 spec
+      標稱值 16.000 mm 比對才判違規。
+      報告第 140／144 行寫 keepout 0／result ok、第 397 行寫
+      「最終 place_check result=ok」、第 146 行寫「已移至 x=8.15 mm、
+      bbox 右緣 15.88 mm、板緣淨空 0.17 mm」——與實測全部不符。
+  (2) 禁布區覆銅侵入未被揭露
+      本專案自己的量測（pcb_drc_v0.1_20261225.json →
+      raw_stdout_copper_pour.antenna_keepout_pour_check）已載明：
+      Inner1(GND) 覆蓋 0 mm²；Inner2(SYS_3V3) 覆蓋 16.06 mm²
+      （257 網格，bbox X 29.88–33.88／Y 48.13–54.88 mm）；該量測自己的
+      結論就是「殘餘疑點，判定為待確認」。但報告第 208 行寫
+      「內層覆銅 poured fill 頂點 0／339」、第 278 行寫「禁布區覆銅侵入 0 頂點」。
+
+修正（projects/esp32s3-barcode-scanner/06_test/queue_core.py）：
+1. 新增 _split_qa_reasons_by_file()：每條 QA 理由依「它要求改的那個檔」
+   歸屬到擁有該檔的棒。理由通常同時提到證據檔（step 2 的
+   pcb_place_check_*.json）與要改的檔（step 4 的 pcb_v0.1_*.md），所以
+   歸屬依「請改寫／請修正／請改／請刪除」之後的目標檔判定，不是依第一個
+   提到的檔——這正是上一版把它送到 step 2 的原因。
+2. common 改帶 _gate_rulings_only()（只有老闆裁示，決策不是工作指示，
+   每棒都可能碰到）；QA 理由改由 _split_qa_reasons_by_file() 逐棒注入。
+3. 每棒 prompt 新增歸屬規則：只負責自己產出清單裡的檔案；理由提到別的
+   檔案就當它不存在，不去改也不為它重跑量測。（runner 改不得，歸屬只能
+   寫在 prompt 裡。）
+4. G3_PM_QA_FIXES 新增第 7 點：把 qa2 兩條的完整修法與精確數值交給第 4 棒
+   （實測值：result=VIOLATIONS、keepout 1、edge 1 不加 --exempt 時、
+   J3 x=8.28／右緣 16.00 mm／region 左界 16.005 mm／淨空 3 µm、
+   Inner2 覆蓋 16.06 mm²／bbox 29.88–33.88 × 48.13–54.88），並明講
+   數字都已在 place_check 與 drc 兩份 JSON 裡，不需重跑量測。
+
+驗證（logs/verify/calibrate_qa2_scoping.py，雙向）：
+  好版：4 棒都有歸屬規則、qa2 修正文字只在 step 4、PM 修正區塊只在
+        step 4、QA 棒仍看得到最新 qa2 報告 → PASS
+  壞版（移除歸屬段落）→ 必被擋
+既有校準不回歸：
+  verify_g3_scoping.py PASS、calibrate_g3_scoping.py PASS、
+  calibrate_json_rule.py PASS（並已更新為驗證「真實 step4 檔現在是
+  物件且通過檢查」——work-17 已把形狀改對）
+  tools/scripts/tests 57 passed / 4 failed（4 項為既有 eda_awake /
+  easyeda_guard 失敗，與本次無關）
+
+8766 GUI 已重啟（PID 439165，15:49:13 啟動，晚於 queue_core.py mtime
+15:47:37），HTTP 200。

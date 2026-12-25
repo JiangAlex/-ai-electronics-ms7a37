@@ -638,6 +638,35 @@ G3_PM_QA_FIXES = (
     "     - 03_pcb/drafts/pcb_v0.1_20261224.md\n"
     "     - projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md\n"
     "   寫完這 4 個檔就結束，不要再重查 EasyEDA、不要重新跑 parity、不要重產 PNG。\n"
+    "7. **2026-12-25 15:2x 第 2 次 QA 退回（qa2）2 條——PM 已獨立複驗，兩條都成立，"
+    "都在本棒要改的那一份報告 pcb_v0.1_20261224.md 裡**：\n"
+    "   (1) **place_check 敘述與原始輸出不符**。原始輸出（pcb_place_check_v0.1_20261225.json）"
+    "實測是 `result=VIOLATIONS`（不是 ok）、`keepout=1`（J3 對 ANT_KEEPOUT）、"
+    "`counts.keepout=1`；不加 --exempt 的對照組是 `edge=1`"
+    "（J3 margins(left,bottom,right,top)=[0.30,47.29,33.90,7.15] mm，左邊距 0.30 mm < 0.75 mm）。"
+    "J3 實際讀回 x=8.28、bbox=[0.30,47.29,16.00,61.85] mm；禁布區 region 實測左界 16.005 mm，"
+    "故實際幾何淨空 3 µm（無重疊），只是 place_check 用 spec 標稱值 16.000 mm 比對才判違規。"
+    "**請改寫 §3.3（第 125–146 行）與 §10.1（第 397–398 行）**：\n"
+    "     - §3.3 的 JSON 原文要如實反映 result=VIOLATIONS、keepout 1、edge 1（不加 --exempt 時）、"
+    "hole 0、overlap 0、no_bbox 0、parts/on_board 45/45；\n"
+    "     - 表格要把 keepout 改成 1、result 改成 **VIOLATIONS**，edge 欄要註明「加了 --exempt J3 時為 0；"
+    "不加 --exempt 時為 1（J3 左邊距 0.30 mm < 0.75 mm）」；\n"
+    "     - **刪掉或改正第 146 行「已移至 x=8.15 mm、bbox 右緣 15.88 mm、板緣淨空 0.17 mm」"
+    "這組與實測不符的數值**（實測是 x=8.28、右緣 16.00 mm、實測 region 左界 16.005 mm、"
+    "實際幾何淨空 3 µm、左邊距 0.30 mm）；\n"
+    "     - 這兩項殘餘違規（keepout 1／edge 1）要列入 §7 未驗證表（例如新增 U-21）"
+    "與 §11 交棒段落，**不得宣稱 keepout 0 或 result=ok**。\n"
+    "   (2) **禁布區覆銅侵入未被揭露**。本專案自己的量測"
+    "（pcb_drc_v0.1_20261225.json → raw_stdout_copper_pour.antenna_keepout_pour_check）"
+    "已載明：Inner1(GND) 覆蓋 0 mm²；**Inner2(SYS_3V3) 在禁布區內有約 16.06 mm² 覆蓋"
+    "（257 個網格，bbox X 29.88–33.88／Y 48.13–54.88 mm）**；"
+    "DRC 引擎在 4 層規則組下回 0 錯誤、未報禁布區覆銅 → 該量測自己的結論就是"
+    "「殘餘疑點，判定為待確認（需 GUI 目視 poured 覆銅確認 NO_POURS 對內層是否生效）」。"
+    "**請修正 §5.1 第 208 行與 §8 第 278 行**：把「內層覆銅 poured fill 頂點 0／339」"
+    "與「禁布區覆銅侵入 0 頂點」改成如實數值（Inner1=0、**Inner2≈16.06 mm²**），"
+    "並把這項殘餘疑點列入 §7 未驗證表與 §11 交棒段落。**\n"
+    "   **本棒只要改報告文字即可：上述數字都已經在 pcb_place_check_v0.1_20261225.json 與 "
+    "pcb_drc_v0.1_20261225.json 裡，不需要重跑任何量測、不需要重查 EasyEDA。**\n"
 )
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
@@ -874,6 +903,9 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
         for stem, ext in d["files"]:
             files[stem] = _step_file(project, stem, ext)
     absolute = {k: str(ROOT / v) for k, v in files.items()}
+    # 2026-12-25 15:5x (PM): the QA reasons are routed per step, by the
+    # file each reason names. `common` carries the owner's rulings only.
+    routed = _split_qa_reasons_by_file(project, gate)
     steps = []
     for i, d in enumerate(defs, 1):
         mine = [files[stem] for stem, _ in d["files"]]
@@ -890,6 +922,14 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
         # report - burning its 20-minute budget with nothing produced.
         if d.get("pm_fixes"):
             todo = todo + "\n" + G3_PM_QA_FIXES
+        # 2026-12-25 15:5x (PM): only the reasons that name THIS step's
+        # files belong to this step. The other steps' reasons must not
+        # reach here - on 2026-12-25 15:2x step 2 chased the step-4
+        # report and produced nothing (G3-work-19 failed).
+        my_reasons = list(routed.get(d["key"], [])) + list(routed.get("_all", []))
+        if my_reasons:
+            todo = todo + ("\n\n【QA 退回給本棒的理由（本棒必須逐條處理）】\n"
+                           + "\n".join(f"- {r}" for r in my_reasons))
         for k, v in absolute.items():
             todo = todo.replace("{" + k + "}", v)
         prompt = (f"【第 {i}/{len(defs)} 棒：{d['label']}。只做這一棒的事，做完就結束；下一棒由佇列另外派】\n\n"
@@ -897,7 +937,24 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                   "這一棒要產出（完整絕對路徑，缺一就算失敗；全部在 03_pcb/drafts/，"
                   "直接用 write_file 寫，不要複製或搬到別的目錄）：\n"
                   + "".join(f"- {ROOT / p}\n" for p in mine)
-                  + "\n做完實測才寫交付物：交付物必須一次就是完整內容，"
+                  + "\n"
+                  # 2026-12-25 15:4x (PM): relay_queue prepends the QA reasons to
+                  # EVERY work step (relay_queue.py:1188) and that text cannot be
+                  # removed from the runner. On 2026-12-25 15:2x the QA round-2
+                  # reasons (both of which are about the STEP 4 report file)
+                  # were pushed into step 2 as well: step 2 left its own
+                  # placement work, chased the report, wrote its tool calls as
+                  # text and produced nothing (G3-work-19 failed).
+                  # The runner is protected, so the scoping has to be stated in
+                  # the prompt: a step only owns the files in its own list, and
+                  # reasons about other steps' files are not its job.
+                  "【本棒只負責上面列出的那些檔案】\n"
+                  "本棒看到 QA 退回理由時，先比對該理由提到的檔案名：**只有出現在上面"
+                  "「這一棒要產出」清單裡的檔案才是本棒的工作**；"
+                  "理由提到別的檔案（那屬於別一棒），本棒不要去改它、也不要為了它去查 EasyEDA"
+                  "或重跑任何量測——那一棒會收到屬於它的指示。\n"
+                  "**若某條理由完全不提本棒的檔案，本棒就當它不存在，只做本棒自己的事。**\n"
+                  + "做完實測才寫交付物：交付物必須一次就是完整內容，"
                     "不要先落盤空殼再回頭填（先前兩次失敗都是這樣：檔案裡留下"
                     "「（待填）」「（填實中）」骨架，內容檢查直接判失敗）。\n"
                     "時間快到時，先把已量到的數值寫進交付物再繼續，不要留半成品。\n"
@@ -2359,7 +2416,17 @@ def build_gate_request(project: str, gate: str) -> dict:
     # `common` is concatenated into every step prompt, so the corrections
     # must NOT live in `common` - they go into the step that owns the file
     # (see GATE_WORK_STEPS["G3"][3]["only"]) and into the QA baton.
-    steps = build_work_steps(project, gate, common + _gate_rulings_and_reasons(project, gate)) \
+    #
+    # 2026-12-25 15:5x (PM): same problem one level up - the QA REASONS
+    # themselves also went into `common` and so into every step. On
+    # 2026-12-25 15:2x the QA round-2 reasons (both about the STEP 4
+    # report) reached step 2: step 2 left its own placement work, chased
+    # the report, wrote its tool calls as text and produced nothing
+    # (G3-work-19 failed). Now `common` carries the owner's RULINGS only
+    # (decisions, every step may run into them) and the reasons are routed
+    # per step by the file each reason names
+    # (_split_qa_reasons_by_file). The QA baton still gets the full list.
+    steps = build_work_steps(project, gate, common + _gate_rulings_only(project, gate)) \
         if gate in GATE_WORK_STEPS else []
     if steps:
         # the gate's produces (what QA and the PM review) = every step's files, final report last
@@ -2426,13 +2493,21 @@ def _gate_rulings_and_reasons(project: str, gate: str) -> str:
     the MAX17048 package, wrote LTC2941 as the first choice instead, and
     the QA sent the gate back for it.
 
-    Two things go in:
-      * the owner's own rulings (owner_rulings) - what the owner decided
-        or stated, to be followed, not re-opened;
-      * the reasons of the newest QA verdict for this gate - what has to
-        be fixed, in the QA's own words.
+    2026-12-25 15:4x (PM): the QA reasons were also sent to EVERY work
+    step, because this block went into `common` and `common` is
+    concatenated into every step prompt. On 2026-12-25 15:2x the QA
+    round-2 reasons (both about the STEP 4 report file) reached step 2:
+    step 2 left its own placement work, chased the report, wrote its
+    tool calls as text and produced nothing (G3-work-19 failed).
 
-    Nothing is invented here: both come from files on disk.
+    The runner is protected, but THIS function is not: the reasons can
+    be routed by file. So:
+      * the owner's rulings stay in every step (they are decisions, not
+        work instructions, and every step may run into them);
+      * the QA reasons are split per reason: a reason that names a file
+        goes only to the step that owns that file, a reason that names
+        no file goes to every step (it is about the gate as a whole).
+    See _split_qa_reasons_by_file().
     """
     out = ""
     try:
@@ -2443,6 +2518,37 @@ def _gate_rulings_and_reasons(project: str, gate: str) -> str:
         out += "\n【老闆最近的裁示／提供的事實（照這裡做，不要自行推翻）】\n"
         for r in rulings:
             out += f"- （{r.get('date', '')}）{r.get('text', '')}\n"
+    reasons, report = _newest_qa_fail(project, gate)
+    if reasons or report:
+        out += "\n【QA 退回的理由（每一條都要有一個對應的修改）】\n"
+        out += ("\n".join(f"- {r}" for r in reasons)
+                if reasons else "- （沒有記錄到理由，請先讀 QA 報告）") + "\n"
+    if report:
+        out += f"\n完整 QA 報告：{report}\n"
+    return out
+
+
+def _gate_rulings_only(project: str, gate: str) -> str:
+    """The owner's rulings WITHOUT the QA reasons (2026-12-25 15:5x).
+
+    The rulings are decisions and every step may run into them, so they
+    stay in every step. The QA reasons are work instructions and are
+    routed per step - see _split_qa_reasons_by_file().
+    """
+    out = ""
+    try:
+        rulings = owner_rulings(project)
+    except Exception:
+        rulings = []
+    if rulings:
+        out += "\n【老闆最近的裁示／提供的事實（照這裡做，不要自行推翻）】\n"
+        for r in rulings:
+            out += f"- （{r.get('date', '')}）{r.get('text', '')}\n"
+    return out
+
+
+def _newest_qa_fail(project: str, gate: str) -> tuple[list[str], str]:
+    """The newest QA fail reasons for a gate, and its report path."""
     rq_name = gate_request_name(project, gate)
     sf = state_path(rq_name)
     reasons: list[str] = []
@@ -2463,12 +2569,66 @@ def _gate_rulings_and_reasons(project: str, gate: str) -> str:
     newest = _newest_qa_report_on_disk(rq_name)
     if newest:
         report = newest
-    if reasons or report:
-        out += "\n【QA 退回的理由（每一條都要有一個對應的修改）】\n"
-        out += ("\n".join(f"- {r}" for r in reasons)
-                if reasons else "- （沒有記錄到理由，請先讀 QA 報告）") + "\n"
-    if report:
-        out += f"\n完整 QA 報告：{report}\n"
+    return reasons, report
+
+
+def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
+    """Route each QA reason to the work step that owns the file it names.
+
+    Returns {step_key: [reasons]} plus the key "_all" for reasons that
+    name no file at all (those concern the gate as a whole and go to
+    every step).
+
+    2026-12-25 15:4x (PM). A reason is matched against every step's
+    `produces` list by file NAME (the reason text carries absolute
+    paths, the produces list carries project-relative paths, so the
+    basename is the common denominator).
+    """
+    reasons, _report = _newest_qa_fail(project, gate)
+    if not reasons:
+        return {}
+    defs = GATE_WORK_STEPS.get(gate) or []
+    # the real file names of each step (the newest existing version of
+    # its stems) - a reason names a file by basename
+    names_per_step: dict[str, set[str]] = {}
+    for d in defs:
+        names = set()
+        for stem, ext in d["files"]:
+            names.add(Path(_step_file(project, stem, ext)).name)
+        if d.get("worklog"):
+            names.add(d["worklog"])
+        names_per_step[d["key"]] = names
+
+    # 2026-12-25 15:6x (PM): a QA reason usually names TWO kinds of file:
+    # the evidence it read (e.g. pcb_place_check_...json, owned by step 2)
+    # and the file it wants CHANGED (e.g. pcb_v0.1_20251224.md, owned by
+    # step 4). The owner of the reason is the step that owns the TARGET
+    # file - the one after 請改寫／請修正／請改／請刪除. Taking the first
+    # file mentioned instead sent the reason to the wrong step (that is
+    # exactly how it reached step 2 and broke it).
+    target_re = re.compile(
+        r"(?:請|應|必須|需要)(?:改寫|修正|改正|改|刪除|刪掉|更新|補)[^。\n]{0,120}?"
+        r"([\w./-]+\.(?:md|json))")
+
+    def owner_of(text: str) -> str | None:
+        m = target_re.search(text)
+        cands = [m.group(1)] if m else []
+        cands += re.findall(r"([\w./-]+\.(?:md|json))", text)
+        for cand in cands:
+            base = Path(cand).name
+            for d in defs:
+                if base in (names_per_step.get(d["key"]) or set()):
+                    return d["key"]
+        return None
+
+    out: dict[str, list[str]] = {"_all": []}
+    for r in reasons:
+        text = str(r)
+        owner = owner_of(text)
+        if owner is None:
+            out["_all"].append(text)
+        else:
+            out.setdefault(owner, []).append(text)
     return out
 
 
