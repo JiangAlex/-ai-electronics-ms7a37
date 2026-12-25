@@ -162,8 +162,21 @@ GATE_DELIVERABLES = {
     # 03_pcb/drafts/pcb_v0.1_20261224.md. Point at the folder the role can
     # write instead of widening its write roots or the shell deny list.
     "G3": [("03_pcb/drafts", "pcb", "PCB layout 與 DRC 結果")],
-    "G4": [("04_mechanical", "mechanical", "機構與干涉檢查結果")],
-    "G5": [("07_manufacturing", "manufacturing", "製造一致性檢查結果")],
+    # 2026-12-26 (PM): G4 had the same defect as G3 had on 2026-12-24.
+    # G4-work-1 ran the full 30 minutes and was cut off ("沒有產出:
+    # 04_mechanical/mechanical_v0.1_20261226.md") because
+    # ms7a37-ceo may only write 04_mechanical/drafts/ (gen_agents.py
+    # write_dirs), while produces named the directory ROOT. The write
+    # was refused by the write-root guard, and the baton burned its
+    # whole budget looking for a writable path instead of writing the
+    # report. Same remedy as G3: point at the folder the role can
+    # write, rather than widening the role's write roots or the shell
+    # deny list.
+    "G4": [("04_mechanical/drafts", "mechanical", "機構與干涉檢查結果")],
+    # 2026-12-26 (PM): same defect, latent -- G5's produces named
+    # 07_manufacturing/ while ms7a37-qa may only write
+    # 07_manufacturing/drafts/. Fixed before G5 is ever started.
+    "G5": [("07_manufacturing/drafts", "manufacturing", "製造一致性檢查結果")],
     # G6's owner is the PM, so the review pack is its own work product.
     "G6": [("reviews", "gate_review_G6", "給老闆的審核包")],
 }
@@ -591,6 +604,79 @@ GATE_WORK_EXTRA = {
         "   裁示落檔：DECISIONS.md D-042、logs/owner_rulings.jsonl（Q-G3-2，answer＝a）。\n"
         "   指示原文：projects/barcode-scanner-ms7a37/logs/dispatch/g3_d042_u23_ruling_20251225.md\n"
     ),
+    # 2026-12-26 (PM): G4-work-1 was cut off at the 30-minute mark
+    # while it was still writing the report ("Now writing the
+    # deliverable re" -> run.cancelled). Two separate causes, both
+    # visible in the baton log:
+    #
+    #   (a) the write was REFUSED. ms7a37-ceo may only write
+    #       04_mechanical/drafts/, and the produces path named the
+    #       directory root, so write_file raised "outside
+    #       HERMES_WRITE_SAFE_ROOT". The baton then spent its whole
+    #       budget hunting for a writable path instead of writing the
+    #       report -- it never wrote a single byte of the deliverable.
+    #   (b) it already had the answer. By the time it was cut off it
+    #       had produced 41 files: five enclosure iterations
+    #       (v0.1..v0.5, each scad/stl/step), four PCB envelope
+    #       iterations, two cell models, twelve interference JSONs --
+    #       and had driven the interference volume from 533 mm3 down
+    #       to 0.0 mm3. The modelling was done; only the report was
+    #       missing.
+    #
+    # So the baton is told: the draft folder IS the deliverable path
+    # (the request now points there), the models already exist, and
+    # the report comes first.
+    "G4": (
+        "\n【這一棒是「把已算好的結果寫成報告」，不是「重新建模」】\n"
+        "G4-work-1（2026-12-26 01:42–02:12）被 30 分鐘上限中止，"
+        "中止時它的最後一句話是「Now writing the deliverable re」。\n"
+        "**模型已經建好了，不要重做**：\n"
+        "- projects/barcode-scanner-ms7a37/04_mechanical/drafts/ 下已有 41 個檔：\n"
+        "  外殼 enclosure_option_a_v0.1～v0.5（各含 .scad／.stl，另 v0.5 有 .step）、\n"
+        "  PCB 包络 pcb_envelope_estimate_v0.1～v0.5、\n"
+        "  電芯 cell_105080_v0.1 與 cell_105080_short_v0.1、\n"
+        "  面板 panel_module_estimate_v0.1、pcb_option_a_envelope_v0.1、pcb_parts_table_v0.1，\n"
+        "  以及 12 個 *_interference.json。\n"
+        "- 干涉結果已收斂：v0.2 版 PCB 包络干涉體積 533.26 mm³、v0.3 版 1917.226 mm³，\n"
+        "  **v0.4／v0.5 版全部為 0.0 mm³**（`interference_volume_mm3: 0.0`、"
+        "`part_outside_enclosure_bbox: false`）。\n"
+        "- 上一輪的工具輸出在 logs/queue/gate-barcode-scanner-ms7a37-g4/02_G4-work-1.log，\n"
+        "  可直接引用裡面的命令與輸出原文。\n"
+        "\n【寫入邊界：本關 produces 已在白名單內，但請照抄一次確認】\n"
+        "本關的交付物路徑是 `04_mechanical/drafts/mechanical_v0.1_<日期>.md`——\n"
+        "**在 `04_mechanical/drafts/` 裡，白名單之內**（2026-12-26 PM 已把 request 的\n"
+        "produces 由 `04_mechanical/` 根目錄改到 `drafts/`，因為 ceo 的白名單只有 drafts/）。\n"
+        "若仍被 write-root-guard 擋下（錯誤原文含 `is outside HERMES_WRITE_SAFE_ROOT`）：\n"
+        "**不要改名、不要搬去別的目錄假裝完成、不要用 shell heredoc 繞過**。\n"
+        "照抄被擋的錯誤原文回報，並寫明「produces 路徑在 ms7a37-ceo 寫入白名單之外，"
+        "需老闆決定：擴大白名單到 04_mechanical/，或改 request 的 produces 路徑」。\n"
+        "**此項由 PM 回報老闆裁示，不得自行變更。**\n"
+        "★ 上一輪就是把 30 分鐘花在找能寫的地方，最後什麼都沒交。\n"
+        "  **被擋就照上面回報，把剩下的時間用來寫報告。**\n"
+        "\n【順序：先寫報告，再補細節】\n"
+        "1. **先用 write_file 整份寫出交付物**（不要用 patch 改骨架、不要小修小補），\n"
+        "   §0～§12 逐節填入；已算好的數值直接從 drafts/ 的 JSON 與 scad 讀進來。\n"
+        "2. 寫完第一版再回頭補：哪一節是空的、哪一項標「未驗證」就標「未驗證」並註明查過哪裡。\n"
+        "3. 檔案寫完之前不要做任何其他查詢。工具呼叫要留給寫檔。\n"
+        "4. 量測值只能來自實際的 scad_render.py／freecad_check.py 輸出；"
+        "沒有 PCB STEP 時零件模型是**估算**，報告必須明標「零件模型為估算」。\n"
+        "5. 不要覆蓋既有草稿；改設計要另存新版本檔名（v0.6、v0.7…）。\n"
+        "\n【本關不做的事（與計畫 §3.4 相同）】\n"
+        "- 不做 D-040 的內層重分配、不改 PCB、不重鋪覆銅、不改禁布區（那是 pcb 角色的工作）。\n"
+        "- 不改 DECISIONS.md；不動 GATES.md 的狀態／批准人／批准日期欄；不執行 gate_approve.py。\n"
+        "- 不寫 08_release/；不產出正式 STL／STEP／Gerber／BOM／CPL。\n"
+        "- D-027（電芯幾何方案）與 UV-5R 按鍵增減是**老闆裁示**的事，"
+        "只寫進「需老闆裁示」段落，不要自行決定。\n"
+        "\n【以下這段是給「QA 檢驗棒」的，不是給負責角色的】\n"
+        "如果你是 QA 檢驗棒：\n"
+        "1. **先把 QA 報告寫出來**，再繼續查（QA 棒 timeout 只有 900 秒）。\n"
+        "2. 報告格式照 QA_RULES：result（pass/fail）、checks[]（每項含 item/result/evidence）、"
+        "reasons[]（fail 時必填）。\n"
+        "3. evidence 必須**同時**含 (a) 以 /home/alex_chiang/ 開頭的絕對路徑，"
+        "與 (b) 行號寫法（「第 14–22 行」「L14–22」「:15」）。"
+        "只有「交付物 1 第 14–22 行」這種寫法**不算**（沒有絕對路徑）。\n"
+        "4. 交付物有問題就照實判 fail 並列 reasons，不要為了讓關卡通過而放水。\n"
+    ),
 }
 
 # 2026-12-25 13:52 (PM): the QA's own "fix" for the Rs dissipation formula
@@ -776,6 +862,16 @@ GATE_TIMEOUT = {
     # three G1 work batons took 12m36s / 17m10s / 24m32s and each was
     # cut off. G2 is heavier than G1, so it gets the same long timeout.
     "G2": 3600,
+    # 2026-12-26 (PM): G4-work-1 ran the full 1800 s and was cut off
+    # while it was still writing the report ("Now writing the
+    # deliverable re" -> run.cancelled). The baton had by then produced
+    # 41 files in 04_mechanical/drafts/ -- five enclosure iterations
+    # (v0.1..v0.5, each with scad/stl/step), four PCB envelope
+    # iterations, two cell models and twelve interference JSONs -- and
+    # had driven the interference volume from 533 mm3 down to 0.0 mm3.
+    # The work was real and nearly finished; only the report was
+    # missing. So the stage needs a longer timeout, like G1 and G2.
+    "G4": 3600,
 }
 
 
