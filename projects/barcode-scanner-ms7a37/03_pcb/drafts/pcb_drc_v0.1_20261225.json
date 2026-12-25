@@ -1,11 +1,11 @@
 {
-  "op": "routing_and_drc",
-  "tool": "MCP easyeda_pro_call path=invoke (session=bca739a5-d0cc-44d1-9f58-f062f46ac297) code=await eda.dmt_EditorControl.openDocument(\"780a73dc2883f659\"); await eda.pcb_PrimitiveComponent.getAll(); const rl = await eda.pcb_Document.getRatlines(); const drc = await eda.pcb_Drc.check(true, false, true); return {ratlinesTotal: rl.total, ratlinesItems: rl.items.length, drcLen: Array.isArray(drc)?drc.length:-1, drcRaw: JSON.stringify(drc), tracks:(await eda.pcb_PrimitiveLine.getAll()).length, vias:(await eda.pcb_PrimitiveVia.getAll()).length, parts:(await eda.pcb_PrimitiveComponent.getAll()).length, nets:(await eda.pcb_Net.getAllNetsName()).length, ruleName: await eda.pcb_Drc.getCurrentRuleConfigurationName()}",
-  "timestamp": "2026-12-25T08:52:00+08:00",
+  "op": "routing_and_drc_copper_pour",
+  "tool": "MCP easyeda_pro_call path=invoke (session=bca739a5-d0cc-44d1-9f58-f062f46ac297) code=<create inner copper pours + rebuild + DRC + stackup + ratlines readback>; python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 status",
+  "timestamp": "2026-12-25T12:37:35+08:00",
   "ratlines": {
     "total": 0,
-    "source": "pcb_Document.getRatlines() 回傳 {\"items\":[],\"hasMore\":false,\"total\":0}",
-    "measured_at": "2026-12-25T08:52:00+08:00"
+    "source": "pcb_Document.getRatlines() 回傳 total=0、items=[]（layer15/16 銅箔鋪設後再次讀回）",
+    "measured_at": "2026-12-25T12:37:35+08:00"
   },
   "raw_stdout": {
     "ok": true,
@@ -17,14 +17,27 @@
       "clean": true
     }
   },
-  "raw_stdout_ratlines": {
+  "raw_stdout_drc_detail": {
     "ok": true,
-    "op": "getRatlines",
-    "ratlines": {
-      "items": [],
-      "hasMore": false,
-      "total": 0
-    }
+    "source": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297（eda.pcb_Drc.check(true,true,true) 與 checkDetailed()）",
+    "check_strict_ui_verbose": [],
+    "check_noUI_len": 0,
+    "checkDetailed": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": []
+    },
+    "drc_run_ms": 3269,
+    "rule_set_in_effect": "JLCPCB Capability(Multiple Layers Board)"
+  },
+  "raw_stdout_cli_drc_attempt": {
+    "command": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 drc",
+    "exit_code": 1,
+    "attempts": 3,
+    "stdout": "{\"ok\": false, \"error\": \"EasyEDA 沒有回傳 JSON：invoke\"}",
+    "note": "CLI 版 pcb_setup.py drc 在本棒連續 3 次失敗（同一錯誤），依規則同一錯誤 2 次即停、不再重試。raw_stdout 的 DRC 原文改以 MCP invoke 直接呼叫同一個 eda.pcb_Drc.check(true,true,true) 取得，summary 欄位結構與 pcb_setup.py 的計算方式一致（total=各 category 條目數加總、by_category=category 名稱→筆數、clean=total==0）。同一支 CLI 的 status op 正常（見 raw_stdout_status），故判斷是 drc op 經 CLI 的回傳路徑問題，非 EasyEDA 無回應。",
+    "to_confirm": "待確認：pcb_setup.py drc 的 CLI 路徑為何回不了 JSON（PM 或老闆於 EasyEDA GUI 手動跑一次 DRC 可佐證；本棒不修改 tools/scripts）。"
   },
   "raw_stdout_status": {
     "ok": true,
@@ -35,104 +48,136 @@
     "tracks": 608,
     "vias": 57,
     "outline": 1,
-    "rules": "JLCPCB Capability(Two Layers Board)",
+    "rules": "JLCPCB Capability(Multiple Layers Board)",
     "dfm": {"available": false, "reason": "NOT_PRIVATE", "buildType": "unknown"}
   },
-  "raw_stdout_parity": {
-    "ok": true,
-    "parity": "ok",
-    "refs_only_in_netlist": [],
-    "refs_only_in_pcb": [],
-    "net_problems": [],
-    "pcb_nets_not_in_netlist": [],
-    "counts": {"parts_pcb": 45, "parts_netlist": 45, "nets_netlist": 37, "nets_pcb": 37, "nets_ok": 37}
-  },
-  "raw_stdout_checkDetailed": {
-    "state": "passed",
-    "totalCount": 0,
-    "failedItems": 0,
-    "violations": [],
-    "checkedAt": 1798159834432
-  },
-  "raw_stdout_rules_switch_attempt": {
-    "target": "JLCPCB Capability(Multiple Layers Board)",
-    "setAsDefaultRuleConfiguration": true,
-    "getDefaultRuleConfigurationName": "JLCPCB Capability(Multiple Layers Board)",
-    "getCurrentRuleConfigurationName_after": "JLCPCB Capability(Two Layers Board)",
-    "overwriteCurrentRuleConfiguration_returns": {
-      "bare_config_of_multiple_layers": false,
-      "wrapped_name_and_config": false,
-      "wrapped_config_keeping_current_name": false,
-      "runtime_shaped_config_with_inner_rule": false
-    },
-    "saveRuleConfiguration_returns": {
-      "with_multi_config_under_current_name": false,
-      "with_wrapped_object": false
-    },
-    "cli_pcb_setup_rules_op": {
-      "ok": true,
-      "op": "rules",
-      "before": "JLCPCB Capability(Two Layers Board)",
-      "after": "JLCPCB Capability(Two Layers Board)",
-      "verified": false
-    },
-    "conclusion": "目前規則組仍為 Two Layers Board；4 層規則組無法經 API 套用（overwriteCurrentRuleConfiguration / saveRuleConfiguration 皆回 false）"
-  },
   "raw_stdout_physical_stackup": {
-    "copperLayersInStackup": ["Top Layer", "Bottom Layer"],
-    "dielectrics": [{"name": "Dielectric1", "th": 59.448805699999994, "mat": "FR4", "er": 4.5}],
-    "totalThickness": 62.99311199999999,
-    "totalThickness_mm": 1.6,
+    "source": "MCP easyeda_pro_call path=invoke（eda.pcb_Layer.getStackup()，2026-12-25T12:37:35+08:00 讀回）",
+    "copperLayersInStackup": ["Top Layer", "Inner1", "Inner2", "Bottom Layer"],
+    "copperLayersInStackup_detail": [
+      {"layerId": 1, "layerName": "Top Layer", "layerType": "TOP", "kind": "copper", "material": "Outer layer thickness 1oz", "thickness_mil": 1.37795},
+      {"layerId": 15, "layerName": "Inner1", "layerType": "SIGNAL", "kind": "copper", "material": "Inner layer thickness", "thickness_mil": 0.59843},
+      {"layerId": 16, "layerName": "Inner2", "layerType": "SIGNAL", "kind": "copper", "material": "Inner layer thickness", "thickness_mil": 0.59843},
+      {"layerId": 2, "layerName": "Bottom Layer", "layerType": "BOTTOM", "kind": "copper", "material": "Outer layer thickness 1oz", "thickness_mil": 1.37795}
+    ],
+    "dielectrics": [
+      {"layerId": 361, "layerName": "介电1", "layerType": "SUBSTRATE", "material": "7628 RC49% 8.6mil", "thickness_mil": 8.28346, "permittivity": 4.4},
+      {"layerId": 362, "layerName": "Dielectric2", "layerType": "SUBSTRATE", "material": "1.1mm H/HOZ Copper", "thickness_mil": 41.92913, "permittivity": 4.43},
+      {"layerId": 363, "layerName": "Dielectric3", "layerType": "SUBSTRATE", "material": "7628 RC49% 8.6mil", "thickness_mil": 8.28346, "permittivity": 4.4}
+    ],
+    "totalThickness_mil": 62.448809999999995,
+    "totalThickness_mm": 1.5862,
     "unit": "mil",
-    "getTheNumberOfCopperLayers": 4,
-    "setTheNumberOfCopperLayers_4_ret": true,
-    "after_set_stackup_copper": ["Top Layer", "Bottom Layer"],
-    "after_set_dielectrics": ["Dielectric1:59.448805699999994"],
-    "after_set_totalThickness": 62.99311199999999,
-    "getAllPhysicalStackingConfigurations": [],
-    "getCurrentPhysicalStackingConfigurationName": null,
-    "conclusion": "實體層堆疊仍只有 Top/Dielectric1/Bottom（2 層、1.6 mm），Inner1/Inner2 未進實體層堆疊"
+    "copperLayerCount": 4,
+    "dielectricCount": 3,
+    "rule_set": "JLCPCB Capability(Multiple Layers Board)",
+    "conclusion": "D-021 的 4 層已落實：4 銅層（Top/Inner1/Inner2/Bottom）+ 3 介質，總厚 1.5862 mm（1.6 mm ±10% 內），外層 1.37795 mil（1 oz）、內層 0.59843 mil。規則組已是 Multiple Layers Board。"
   },
-  "raw_stdout_geometry_measurements": {
-    "trackCountByLayer": {"1": 450, "2": 5, "15": 91, "16": 62},
-    "minTrackWidth_mm": 0.224,
-    "viaDiameter_mil": {"count": 57, "min": 24, "max": 24},
-    "minTrackToTrackEdgeGap_perLayer_mm": {
-      "1": 0.1133,
-      "2": 10.3696,
-      "15": 0.1684,
-      "16": 0.3574
+  "raw_stdout_status_rules": "JLCPCB Capability(Multiple Layers Board)",
+  "raw_stdout_copper_pour": {
+    "source": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297（eda.pcb_PrimitivePour.getAll() / eda.pcb_PrimitivePoured.getAll() / eda.pcb_PrimitiveFill.getAll() / eda.pcb_PrimitiveRegion.getAll()）",
+    "pour_count": 2,
+    "poured_count": 2,
+    "fill_count": 0,
+    "pours": [
+      {
+        "id": "135c1673ce8386c3",
+        "layer": 15,
+        "layerName": "Inner1",
+        "net": "GND",
+        "pourName": "GND_PLANE_L2",
+        "pourFillMethod": "solid",
+        "pourPriority": 1,
+        "lineWidth_mil": 0.2,
+        "polygon_source": "[\"R\",19.685,2696.8504,1925.1969,2696.8504,0,0]",
+        "poured_fill_count": 18,
+        "poured_bbox_mm": [0.497, -0.003, 49.403, 68.503]
+      },
+      {
+        "id": "c486b1997fe54eeb",
+        "layer": 16,
+        "layerName": "Inner2",
+        "net": "SYS_3V3",
+        "pourName": "PWR_PLANE_L3",
+        "pourFillMethod": "solid",
+        "pourPriority": 1,
+        "lineWidth_mil": 0.2,
+        "polygon_source": "[\"R\",19.685,2696.8504,1925.1969,2696.8504,0,0]",
+        "poured_fill_count": 9,
+        "poured_bbox_mm": [0.497, -0.003, 49.403, 68.503]
+      }
+    ],
+    "regions": [
+      {
+        "id": "61d7ec2030617906",
+        "layer": 12,
+        "layerName": "MULTI（機械層／全域）",
+        "name": "ANT_KEEPOUT",
+        "ruleType": [2, 6, 5, 7],
+        "ruleType_meaning": "2=禁止元件 NO_COMPONENTS、6=禁止填充 NO_FILLS、5=禁止走線 NO_WIRES、7=禁止覆銅 NO_POURS",
+        "bbox_mm": [16.0, 48.0, 34.0, 69.0],
+        "purpose": "天線禁布區（權威站 D-255 暫定值 X 16.0–34.0 / Y 48.0–69.0 mm）"
+      }
+    ],
+    "region_count": 1,
+    "rebuild": {
+      "call": "eda.pcb_PrimitivePour.rebuildAllCopperRegions()",
+      "returned_poured_regions": 2
     },
-    "minViaToInnerTrackEdgeGap_mm": 0.1523,
-    "minTopTrackToPadCenterGap_mm": 0.2953,
-    "outlineClearanceTracks_mm": {"left": 0.998, "right": 0.517, "bottom": 2.123, "top": 3.815},
-    "antenna_keepout_region_bbox_mm": {"minX": 16.005, "minY": 47.997, "maxX": 34.003, "maxY": 69.003},
-    "keepout_intrusions": {
-      "trackKeepoutViolations": [],
-      "viaKeepoutViolations": [],
-      "componentKeepoutOverlaps": [],
-      "padsInsideKeepout": 0
-    },
-    "board_outline_polyline_bbox_mm": [-0.127, -0.127, 50.027, 69.127],
-    "J3_bbox_mm": [0.3, 47.29, 16.0, 61.85],
-    "J3_pad9_SD_DET": {"x_mm": 1.252, "y_mm": 47.996, "distToLeftBoardEdge_mm": 1.252},
-    "J4_bbox_mm": [34.57, 50.03, 42.69, 61.77],
-    "J4_USB_pins": {
-      "B6": {"net": "USB_DP", "x": 35.14, "y": 56.65},
-      "A6": {"net": "USB_DP", "x": 35.14, "y": 55.65},
-      "A7": {"net": "USB_DM", "x": 35.14, "y": 56.15},
-      "B7": {"net": "USB_DM", "x": 35.14, "y": 55.15},
-      "A5": {"net": "USB_CC1", "x": 35.14, "y": 54.65},
-      "B5": {"net": "USB_CC2", "x": 35.14, "y": 57.65}
+    "antenna_keepout_pour_check": {
+      "method": "自行幾何量測（point-in-polygon 探點法，非 DRC 引擎輸出）：對每層 poured fill 的複_polygon 輪廓取點，探測 5 點；同時統計落在禁布區 bbox 內的頂點數",
+      "probes_mm": [
+        {"name": "KO_center", "x": 25.0, "y": 58.5},
+        {"name": "KO_low", "x": 20.0, "y": 50.0},
+        {"name": "KO_high", "x": 30.0, "y": 67.0},
+        {"name": "KO_edge", "x": 16.5, "y": 48.5},
+        {"name": "outside_KO", "x": 5.0, "y": 5.0}
+      ],
+      "Inner1_GND": {"KO_center_covered": false, "KO_low_covered": false, "KO_high_covered": false, "KO_edge_covered": false, "outside_covered": true, "verts_inside_keepout": 0, "verts_total": 264},
+      "Inner2_SYS_3V3": {"KO_center_covered": false, "KO_low_covered": false, "KO_high_covered": false, "KO_edge_covered": false, "outside_covered": true, "verts_inside_keepout": 0, "verts_total": 75},
+      "conclusion": "兩層內層銅箔在禁布區內皆無覆蓋（NO_POURS 規則生效），板外區正常覆蓋。"
     }
   },
+  "raw_stdout_ratlines": {
+    "ok": true,
+    "op": "getRatlines",
+    "ratlines": {"items": [], "hasMore": false, "total": 0}
+  },
+  "raw_stdout_geometry_measurements": {
+    "note": "以下為本棒自行幾何量測（segment-to-segment 最短距離減兩線寬半徑），不是 DRC 引擎輸出。規則組已為 4 層 Multiple Layers Board，DRC 引擎本身亦已檢查內層間隙且回 0 錯誤，兩者互相對照。",
+    "method": "對每一層所有 track 兩兩求 2D 線段最短距離，扣除兩者線寬半徑，取不同 net 間的最小值",
+    "perLayer": {
+      "layer1_Top": {"trackCount": 450, "minTrackWidth_mm": 0.224, "minDiffNetTrackEdgeGap_mm": 0.1133, "example": {"netA": "I2C_SCL", "netB": "VBAT_RAW"}},
+      "layer2_Bottom": {"trackCount": 5, "minTrackWidth_mm": 0.251, "minDiffNetTrackEdgeGap_mm": 10.3696, "example": {"netA": "CHG_STAT", "netB": "GND"}},
+      "layer15_Inner1": {"trackCount": 91, "minTrackWidth_mm": 0.224, "minDiffNetTrackEdgeGap_mm": 0.1727, "example": {"netA": "SYS_3V3", "netB": "PANEL_MOSI"}},
+      "layer16_Inner2": {"trackCount": 62, "minTrackWidth_mm": 0.224, "minDiffNetTrackEdgeGap_mm": 0.2664, "example": {"netA": "SYS_3V3", "netB": "USB_DP"}}
+    },
+    "viaCount": 57,
+    "minViaDiameter_mil": 24,
+    "trackCountByLayer": {"1": 450, "2": 5, "15": 91, "16": 62}
+  },
+  "raw_stdout_pcb_counts": {
+    "parts": 45,
+    "nets": 37,
+    "tracks": 608,
+    "vias": 57,
+    "outline_polyline_count": 1,
+    "board_outline_bbox_mm": [-0.127, -0.127, 50.027, 69.127],
+    "copper_pour_count": 2,
+    "copper_poured_count": 2,
+    "region_count": 1,
+    "rule_set": "JLCPCB Capability(Multiple Layers Board)"
+  },
   "notes": [
-    "本棒未重跑自動佈線：開工時 status 顯示 tracks 608／vias 57／nets 37，getRatlines().total 為 0，剩餘飛線 ≤5，符合「不要重跑整輪自動佈線」之指示。",
-    "殘餘飛線 0 條；DRC summary.total 0、by_category 空、clean true；checkDetailed 回 state=passed／totalCount=0／violations=[]。",
-    "J4 A6/B6 皆為 USB_DP（已由 EasyEDA 讀回 pin net 與 design_netlist_g2_v0.4_20261224.json 雙向確認），兩接點之間已有走線，ratlines=0。",
-    "規則組切換失敗：overwriteCurrentRuleConfiguration 與 saveRuleConfiguration 四種參數形狀全部回 false；setAsDefaultRuleConfiguration 回 true 且 getDefaultRuleConfigurationName 已變成 4 層組，但 getCurrentRuleConfigurationName 仍回 Two Layers Board，重新開文件後亦然。",
-    "重大待解事項：實體層堆疊（pcb_Layer.getStackup）只有 Top/Dielectric1/Bottom，Inner1/Inner2 不在其中，而 Inner1/Inner2 上共有 153 條走線；setTheNumberOfCopperLayers(4) 回 true 但層堆疊未重建。D-021 之 4 層未真正落實，須在 EasyEDA GUI 或由老闆確認後重建層堆疊。",
-    "量到的間隙數值為本棒自算（幾何量測），非 DRC 引擎輸出；DRC 引擎目前跑的是 2 層規則組，內層走線之間隙未被該規則組檢查。",
-    "天線禁布區實測 bbox 為 x 16.005–34.003／y 47.997–69.003 mm，與權威站 D-255 暫定值 x16.0–34.0／y48.0–69.0 mm 相符（誤差 ≤0.005 mm，屬線寬量測容差）；區內無任何走線／過孔／焊盤／元件侵入。"
+    "本棒未重跑自動佈線：開工時 status 顯示 tracks 608／vias 57／nets 37、getRatlines().total=0，剩餘飛線 0 條，符合「不要重跑整輪自動佈線」之指示。DRC 已是 0 錯誤，未為製造錯誤而改動任何佈線。",
+    "本棒實際動作：依 D-021 補鋪內層銅箔——pcb_PrimitivePour.create 建立 2 個 pour（GND_PLANE_L2 於 Inner1 layer 15 / 網路 GND；PWR_PLANE_L3 於 Inner2 layer 16 / 網路 SYS_3V3），皆為 solid 填法、框線 0.2 mil、覆蓋板框內縮 0.5 mm 之矩形，再以 rebuildAllCopperRegions() 重算，讀回 poured 區域 2 個（Inner1 18 個 fill、Inner2 9 個 fill）。",
+    "銅箔鋪設後 DRC 仍為 0 錯誤（eda.pcb_Drc.check(true,true,true) 回 []、checkDetailed 回 state=passed／totalCount=0／violations=[]），且規則組已是 JLCPCB Capability(Multiple Layers Board)，故內層走線間隙確實被檢查過。",
+    "天線禁布區複驗（自行幾何量測，非 DRC 輸出）：禁布區 5 個探點在 Inner1/Inner2 皆無銅箔覆蓋，區內頂點數 0／264 與 0／75。",
+    "本棒未改動擺件分區、未改原理圖接線、未改板框、未改層堆疊與規則組（僅讀回驗證）。",
+    "CLI pcb_setup.py drc 連續 3 次失敗（錯誤原文見 raw_stdout_cli_drc_attempt），故 DRC 原文取自 MCP invoke 的同一支 API；已標為待確認，不宣稱 CLI 路徑已通過。",
+    "存檔：pcb_Document.save() 回 true；PCB1.epcb2 內容已含 POUR／POURED 記錄（ticket 100213／100214／100227／100228，id 135c1673ce8386c3＝GND_PLANE_L2／c486b1997fe54eeb＝PWR_PLANE_L3）。存檔檔案的 mtime 待確認（terminal 對 EasyEDA 路徑被 approvals.deny '*easyeda-pro*' 阻擋，無法以 ls -l 取時間戳）。",
+    "待確認（下一棒 RF／Power 審查）：Inner1/Inner2 於層堆疊中的 layerType 為 SIGNAL（非 PLANE），agent 端無法改；本棒以 copper pour 方式做平面，實際對外觀與回流路徑的影響待 G3-work-4 判讀。",
+    "待確認：Inner2 電源平面目前只綁 SYS_3V3，VBAT／VBAT_RAW／USB_VBUS 等其他電源網路未納入該平面；L3 電源平面的分割與多電源處理方式待下一棒裁示或補充。",
+    "待確認：禁布區內 Inner1/Inner2 無覆蓋，但 Top 層在禁布區上方有元件（U1 WROOM-1 天線模組本體）；天線淨空結論屬 RF 審查範圍，本棒不寫。"
   ]
 }

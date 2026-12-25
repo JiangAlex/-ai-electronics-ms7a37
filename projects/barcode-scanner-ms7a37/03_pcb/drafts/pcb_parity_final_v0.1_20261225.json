@@ -1,0 +1,41 @@
+{
+  "op": "pcb_setup_parity_final",
+  "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+  "timestamp": "2026-12-25T12:46:00+08:00",
+  "raw_stdout": {
+    "ok": true,
+    "parity": "ok",
+    "refs_only_in_netlist": [],
+    "refs_only_in_pcb": [],
+    "net_problems": [],
+    "pcb_nets_not_in_netlist": [],
+    "counts": {
+      "parts_pcb": 45,
+      "parts_netlist": 45,
+      "nets_netlist": 37,
+      "nets_pcb": 37,
+      "nets_ok": 37
+    }
+  },
+  "netlist_file": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+  "netlist_version": "v0.4（D-029 權威網表；v0.1／v0.2／v0.3 已作廢）",
+  "session": "bca739a5-d0cc-44d1-9f58-f062f46ac297",
+  "pcb_uuid": "780a73dc2883f659",
+  "exit_code": 0,
+  "checks": {
+    "parts_45_45": true,
+    "nets_37_37": true,
+    "nets_ok_37": true,
+    "refs_only_in_netlist_empty": true,
+    "refs_only_in_pcb_empty": true,
+    "net_problems_empty": true,
+    "pcb_nets_not_in_netlist_empty": true
+  },
+  "notes": [
+    "本棒（G3 第 4/4 棒，RF／Power 審查及最終報告）於鋪設內層銅箔、4 層層堆疊與規則組生效之後重新執行 parity，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空。",
+    "parity 基準為同一份 G2 已批准之權威網表 v0.4（design_netlist_g2_v0.4_20261224.json），本棒未修改任何原理圖或網表。",
+    "與 G3 第 1 棒（pcb_parity_v0.1_20261224.json，Board2 關聯修正後）比對：元件數、網路數、四類差異皆一致，無回歸。",
+    "CLI 端 pcb_setup.py parity 本次 rc=0 正常回應（相較第 3 棒 pcb_setup.py drc op 連續失敗的情形，parity op 路徑正常）。",
+    "本棒未修改 PCB 內容，parity 為唯讀驗證；未執行 gate_approve.py，未動 GATES.md 狀態／批准人／批准日期欄，未改 DECISIONS.md。"
+  ]
+}

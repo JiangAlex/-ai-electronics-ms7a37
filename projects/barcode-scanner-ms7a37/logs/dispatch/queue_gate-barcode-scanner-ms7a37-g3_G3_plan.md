@@ -345,6 +345,69 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
 - **D-021 的 L2 GND 平面與 L3 電源平面仍未鋪設。**
 
 → 這是第 3 棒在本輪的**主要工作**（補鋪銅箔），並把量測寫進交付物。
+
+---
+
+## 2026-12-25 12:31–13:03 這一輪：第 3、4 棒完成，QA 棒超時
+
+老闆按了 G3 啟動（request 12:31:29 重建、runner pid 350756）。PM 實測結果：
+
+### ✅ 工作棒：第 3 棒（work-10）與第 4 棒（work-11）都 done
+
+| 棒 | 時長 | 產出 |
+|---|---|---|
+| G3-work-10（第 3/4 棒 route_drc） | 9.6 分 | `pcb_drc_v0.1_20261225.json`（11589 bytes）、`pcb_s3_routing_drc_v0.1_20261225.md`（14191 bytes） |
+| G3-work-11（第 4/4 棒 rf_power_report） | 7.0 分 | `pcb_rf_power_v0.1_20261225.json`（14681 bytes）、`pcb_parity_final_v0.1_20261225.json`（2165 bytes）、`pcb_v0.1_20261224.md`（37629 bytes） |
+
+**PM 實測驗收**（不是只看 state 的 done）：
+
+- `pcb_drc_v0.1_20261225.json`：
+  - `raw_stdout_physical_stackup`：`copperLayersInStackup` = Top/Inner1/Inner2/Bottom（4 銅層）、
+    `dielectrics` 3 筆、`totalThickness_mm` = 1.5862、`rule_set` = Multiple Layers Board
+  - `raw_stdout_copper_pour`：**`pour_count` = 2、`poured_count` = 2**
+    （`GND_PLANE_L2` 於 Inner1/layer 15/net GND、`PWR_PLANE_L3` 於 Inner2/layer 16/net SYS_3V3；
+    `rebuildAllCopperRegions()` 回 2 個 poured 區域；region_count 1 為天線禁布區）
+  - `raw_stdout_status.rules` = `JLCPCB Capability(Multiple Layers Board)`
+  - `raw_stdout_geometry_measurements`：各層 trackCount／minTrackWidth／最小線對線間距
+  - `raw_stdout.summary` = `{"total":0,"by_category":{},"clean":true}`、`ratlines.total` = 0
+  - **DRC 是「鋪銅之後」重跑的**（notes 明載：銅箔鋪設後 DRC 仍為 0 錯誤；
+    `checkDetailed` state=passed／totalCount=0／violations=[]；`rule_set_in_effect` 為 4 層規則組）
+- 三份 markdown 交付物：骨架字（待填／填實中／骨架／待補／待實測）掃描**命中 0**，
+  篇幅 14191／24938／37629 bytes，章節結構完整。
+- 9 個 `produces` 全部存在且非空（PM 實測檔案大小）。
+- `pcb_parity_final_v0.1_20261225.json` 為鋪銅＋4 層生效後重跑的 final parity。
+
+### ❌ QA 棒（G3-qa-1）超時，什麼都沒寫
+
+- 900 秒用完被中止（rc=124）；`13_G3-qa-1.output.txt` 是 0 bytes；
+  `logs/verify/qa/` 下沒有 `queue_gate-barcode-scanner-ms7a37-g3_G3_qa1_*.json`。
+- **根因**：log 顯示 15 分鐘全是 `read_file`／`search_files`，**一次 `write_file` 都沒有**
+  → 典型的「查證做完了，來不及寫檔」。
+- **為什麼沒有提示它**：QA 棒 prompt 的 task 文字取自 `stage["work_prompt"]`
+  （`relay_queue.py:1215-1216`），而 `work_prompt` 才是 `GATE_WORK_EXTRA` 落腳處。
+  `GATE_WORK_EXTRA` 原本**只有 G1、G2**，G3 沒有 → QA 棒拿不到「先寫報告」指示。
+  G1/G2 都有這段（見 `queue_core.py` GATE_WORK_EXTRA），這是 G3 漏掉的。
+
+### 本輪修法
+
+- `queue_core.py` 的 `GATE_WORK_EXTRA` 新增 **"G3"** 段（QA 棒專用）：
+  1. **先把 QA 報告寫出來**，再繼續查（並引用這次失敗的原文時間）；
+  2. 明確告知 9 個產出已在磁碟上且已過 PM 實測，**不必重新查證整個板子**，
+     並把 DRC=0、pour_count=2、4 層規則組、字元數等實測值直接給它；
+  3. 報告格式照 QA_RULES、evidence 必須有絕對路徑＋行號、fail 要列 reasons；
+  4. 不要用 shell for／while 迴圈檢查檔案；
+  5. 上一輪 work-10／work-11 的 output 檔可直接引用。
+- QA 棒 timeout 900 秒寫死在 protected `tools/scripts/relay_queue.py`（`qa_prompt` → `"timeout": 900`），
+  **PM 改不了**，所以唯一可用的槓桿就是 prompt —— 這也正是 skill
+  `queue-request-convergence` §4.4「唯一能影響 QA 報告格式的合法管道」。
+
+### 下一次按啟動會做什麼（PM 實測確認）
+
+- state = `{status: failed, stage: {phase: qa, step: 0, attempt: 0, reviews: []}}`
+- `reopen_gate_for_another_fix_round()` 只在 `status == "waiting_owner"` 才動作；
+  這裡是 `failed` → **不動作**，phase 維持 `qa`
+  → **下一次按只會重跑 QA 棒**，work 棒不會重來（交付物已在磁碟上，成本只有 15 分鐘）
+- 驗證腳本 `logs/verify/verify_next_press.py` 實測確認上述三點。
 - **第 3 棒 04:43 那次（work-8）已把 DRC 修到乾淨，只差沒寫檔**（PM 於 08:35 實測確認）：
   - 該棒日誌：`ratlines = 0`、`DRC is clean (0 errors)`（多處，如 05:41:38、05:43:39）；
     USB_DP 已布線完成、J3 的間隙錯誤也已解決（用最小化 keep-out 偏移的方式）。

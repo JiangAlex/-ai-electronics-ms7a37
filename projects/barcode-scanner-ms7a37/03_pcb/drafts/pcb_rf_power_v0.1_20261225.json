@@ -1,0 +1,315 @@
+{
+  "op": "rf_power_review_measurement",
+  "tool": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297 (code: pcb_PrimitiveRegion.getAll / pcb_PrimitiveComponent.getAll / pcb_PrimitiveLine.getAll / pcb_PrimitiveVia.getAll / pcb_PrimitivePour.getAll / pcb_PrimitivePoured.getAll；單位換算 1 mil = 0.0254 mm，EasyEDA PCB 原始單位為 mil)",
+  "timestamp": "2026-12-25T12:44:39+08:00",
+  "rf": {
+    "keepout_mm": {
+      "x1": 16.008,
+      "y1": 48.0,
+      "x2": 34.0,
+      "y2": 69.0
+    },
+    "objects_in_keepout": 0,
+    "usb_dp_len_mm": 69.954,
+    "usb_dm_len_mm": 68.692,
+    "usb_skew_mm": 1.263,
+    "source": "MCP easyeda_pro_call path=invoke（session=bca739a5-d0cc-44d1-9f58-f062f46ac297），2026-12-25T12:42:15+08:00～12:45:02+08:00 讀回：eda.pcb_PrimitiveRegion.getAll() 之 complexPolygon.polygon=[\"R\",630.2362,2716.5354,708.3465,826.7717,0,0]（mil，原點左下、Y 向上）換算為 keepout_mm；eda.pcb_PrimitiveLine.getAll()／eda.pcb_PrimitiveVia.getAll()／eda.pcb_PrimitiveComponent.getAll()／eda.pcb_PrimitivePoured.getAll() 逐物件判斷是否落入該矩形；USB_DP／USB_DM 長度為各網路所有 track 線段長度加總（mil→mm）。"
+  },
+  "power": {
+    "sys3v3_min_width_mm": 0.224,
+    "vbat_min_width_mm": 0.224,
+    "vbus_min_width_mm": 0.254,
+    "u3_cout_max_dist_mm": 7.67,
+    "u3_cin_max_dist_mm": 10.16,
+    "decap_max_dist_mm": 16.002,
+    "l2_gnd_pour_count": 1,
+    "source": "MCP easyeda_pro_call path=invoke（session=bca739a5-d0cc-44d1-9f58-f062f46ac297），2026-12-25T12:44:03+08:00～12:44:39+08:00 讀回：線寬為 eda.pcb_PrimitiveLine.getAll() 中該 net 所有 track 之 lineWidth 最小值（mil→mm）；距離為元件中心點之歐氏距離（eda.pcb_PrimitiveComponent.getAll() 之 x/y，mil→mm）：U3-Cout(C12/C13/C24) 取最大者、U3-Cin(C10/C11/C14) 取最大者、decap 為所有 SYS_3V3 去耦電容（C12/C13/C15/C16/C18/C19/C20/C21/C23/C24）至其最近負載 IC（U1/U3/U4）距離的最大值；l2_gnd_pour_count 為 eda.pcb_PrimitivePour.getAll() 中 layer=15 且 net=GND 的 pour 筆數。"
+  },
+  "raw_stdout": {
+    "invoke_rf_power_measurement_1": {
+      "ts": "2026-12-25T04:44:03.102Z",
+      "KO": {
+        "x1": 16.00799949632816,
+        "x2": 34.00000061468,
+        "y1": 47.99999802896,
+        "y2": 68.99999923038
+      },
+      "ko": {
+        "tracks": 0,
+        "comps": 0,
+        "nets": []
+      },
+      "usb": {
+        "dp": 69.954,
+        "dm": 68.692,
+        "skew": 1.263
+      },
+      "pw": {
+        "sys3w": 0.224,
+        "vbatw": 0.224,
+        "vbraw": 0.251,
+        "vbusw": 0.254,
+        "cout": 7.67,
+        "cout_l": [
+          {"ref": "C12", "d_mm": 5.179},
+          {"ref": "C13", "d_mm": 6.898},
+          {"ref": "C24", "d_mm": 7.67}
+        ],
+        "cin": 10.16,
+        "cin_l": [
+          {"ref": "C10", "d_mm": 3.289},
+          {"ref": "C11", "d_mm": 4.687},
+          {"ref": "C14", "d_mm": 10.16}
+        ],
+        "decap": 40.243,
+        "decap_l": [
+          {"ref": "C12", "d_mm": 26.198},
+          {"ref": "C13", "d_mm": 25.875},
+          {"ref": "C15", "d_mm": 22.419},
+          {"ref": "C16", "d_mm": 20.222},
+          {"ref": "C18", "d_mm": 25.744},
+          {"ref": "C19", "d_mm": 24.017},
+          {"ref": "C20", "d_mm": 19.79},
+          {"ref": "C21", "d_mm": 17.483},
+          {"ref": "C23", "d_mm": 16.002},
+          {"ref": "C24", "d_mm": 25.64},
+          {"ref": "J2", "d_mm": 17.055},
+          {"ref": "J3", "d_mm": 29.384},
+          {"ref": "J6", "d_mm": 19.449},
+          {"ref": "R1", "d_mm": 28.062},
+          {"ref": "R3", "d_mm": 14.026},
+          {"ref": "R4", "d_mm": 12.266},
+          {"ref": "R5", "d_mm": 14.492},
+          {"ref": "R6", "d_mm": 11.54},
+          {"ref": "R7", "d_mm": 13.979},
+          {"ref": "R11", "d_mm": 40.243},
+          {"ref": "R12", "d_mm": 38.61},
+          {"ref": "R15", "d_mm": 22.71},
+          {"ref": "U1", "d_mm": 0},
+          {"ref": "U3", "d_mm": 21.932}
+        ],
+        "l2gnd": 1,
+        "l3": 1,
+        "pours": [
+          ["GND_PLANE_L2", "GND", 15],
+          ["PWR_PLANE_L3", "SYS_3V3", 16]
+        ]
+      },
+      "cnt": {"c": 45, "l": 608, "p": 2, "r": 1},
+      "nets": {
+        "FB": 7.51, "SYS_3V3": 211.45, "SCAN_TX_DIV": 14.49, "EN_MCU": 8.44,
+        "SCAN_TRIG": 2.65, "PANEL_RST": 29.95, "BOOT": 32.77, "ALRT": 35.74,
+        "SD_CMD": 33.07, "SD_CLK": 81.89, "USB_DP": 69.95, "USB_VBUS": 25.35,
+        "GND": 334.95, "SCAN_TX": 2.68, "SCAN_TX_ESP": 9.77, "I2C_SCL": 24.88,
+        "SD_DET": 16.36, "TOUCH_RST": 18.66, "$6N65": 8.31, "USB_CC1": 12.98,
+        "USB_DM": 68.69, "CHG_STAT": 54.26, "USB_CC2": 17.48, "PANEL_CS": 41.51,
+        "VBAT": 85.01, "$1N112": 6.35, "SCAN_TRIG_ESP": 35.68, "I2C_SDA": 29.04,
+        "VBAT_RAW": 25.27, "BL_PWM": 24.95, "TOUCH_INT": 21.36, "PANEL_SCLK": 42.27,
+        "PANEL_DC": 40.3, "$1N113": 7.59, "PANEL_MOSI": 32.22, "SD_D3": 63.36, "SD_D0": 38.85
+      }
+    },
+    "invoke_rf_keepout_via_pour_measurement_2": {
+      "ts": "2026-12-25T04:44:29.644Z",
+      "KO": {
+        "x1": 16.00799949632816,
+        "x2": 34.00000061468,
+        "y1": 47.99999802896,
+        "y2": 68.99999923038
+      },
+      "vias_total": 57,
+      "vias_in_ko": 0,
+      "pour_verts_in_ko": 0,
+      "pour_verts_total": 339,
+      "pour_per_layer": [
+        {"layer": 15, "fills": 18, "verts_in_ko": 0, "verts_total": 264},
+        {"layer": 16, "fills": 9, "verts_in_ko": 0, "verts_total": 75}
+      ],
+      "sys3_caps_from_U1": [
+        {"ref": "C12", "d": 26.198},
+        {"ref": "C13", "d": 25.875},
+        {"ref": "C15", "d": 22.419},
+        {"ref": "C16", "d": 20.222},
+        {"ref": "C18", "d": 25.744},
+        {"ref": "C19", "d": 24.017},
+        {"ref": "C20", "d": 19.79},
+        {"ref": "C21", "d": 17.483},
+        {"ref": "C23", "d": 16.002},
+        {"ref": "C24", "d": 25.64}
+      ],
+      "sys3_caps_max": 26.198
+    },
+    "invoke_decap_nearest_consumer_measurement_3": {
+      "ts": "2026-12-25T04:44:39.480Z",
+      "decap_nearest_consumer": [
+        {"ref": "C12", "nearest": "U3", "d_mm": 5.179},
+        {"ref": "C13", "nearest": "U3", "d_mm": 6.898},
+        {"ref": "C15", "nearest": "U3", "d_mm": 5.621},
+        {"ref": "C16", "nearest": "U3", "d_mm": 6.441},
+        {"ref": "C18", "nearest": "U3", "d_mm": 4.257},
+        {"ref": "C19", "nearest": "U3", "d_mm": 4.506},
+        {"ref": "C20", "nearest": "U3", "d_mm": 3.634},
+        {"ref": "C21", "nearest": "U3", "d_mm": 4.45},
+        {"ref": "C23", "nearest": "U1", "d_mm": 16.002},
+        {"ref": "C24", "nearest": "U3", "d_mm": 7.67}
+      ],
+      "decap_max_mm": 16.002,
+      "dp_widths": [0.233, 0.254],
+      "dm_widths": [0.254, 0.233],
+      "sys3_widths": [0.254, 0.224],
+      "dp_seg_count": 19,
+      "dm_seg_count": 18,
+      "sys3_seg_count": 78,
+      "gnd_segments_nearest_U3": [
+        {"d": 0, "w": 0.254, "len": 3.403},
+        {"d": 0.089, "w": 0.224, "len": 0.089},
+        {"d": 0.089, "w": 0.224, "len": 0.089},
+        {"d": 1.352, "w": 0.224, "len": 1.288},
+        {"d": 1.353, "w": 0.224, "len": 1.288}
+      ]
+    },
+    "invoke_usb_dp_dm_pairing_measurement_4": {
+      "ts": "2026-12-25T04:45:02.658Z",
+      "dp_total_mm": 69.954,
+      "dm_total_mm": 68.692,
+      "dp_matched_mm": 6.295,
+      "dm_matched_mm": 3.945,
+      "matched_skew_mm": 2.35,
+      "dp_unmatched": [0.147, 0.93, 15.561, 22.208, 0.594, 6.499, 0.602, 0.343, 0.766, 0.325, 10.803, 4.05, 0.831],
+      "dm_unmatched": [8.251, 0.346, 0.633, 0.066, 2.887, 12.782, 17.871, 0.361, 18.277, 3],
+      "dp_layers": [1, 16],
+      "dm_layers": [1, 16]
+    },
+    "invoke_region_primitive_readback": {
+      "ts": "2026-12-25T04:42:15.446Z",
+      "regionCount": 1,
+      "region0": {
+        "primitiveType": "Region",
+        "layer": 12,
+        "complexPolygon": {"polygon": ["R", 630.2362, 2716.5354, 708.3465, 826.7717, 0, 0]},
+        "ruleType": [2, 6, 5, 7],
+        "lineWidth": 0.2,
+        "primitiveId": "61d7ec2030617906"
+      },
+      "compCount": 45,
+      "lineCount": 608,
+      "viaCount": 57,
+      "pourCount": 2,
+      "pouredCount": 2,
+      "pour0": {
+        "primitiveType": "Pour",
+        "net": "GND",
+        "layer": 15,
+        "pourFillMethod": "solid",
+        "pourName": "GND_PLANE_L2",
+        "pourPriority": 1,
+        "lineWidth": 0.2,
+        "primitiveId": "135c1673ce8386c3"
+      },
+      "via0": {
+        "primitiveType": "Via",
+        "net": "VBAT",
+        "holeDiameter": 12,
+        "diameter": 24,
+        "viaType": 0,
+        "designRuleBlindViaName": "",
+        "primitiveId": "be9dc8606bc27abd"
+      }
+    }
+  },
+  "measurements_detail": {
+    "rf": {
+      "keepout_rule_type": [2, 6, 5, 7],
+      "keepout_rule_meaning": "2=禁止元件、6=禁止填充、5=禁止走線、7=禁止覆銅",
+      "keepout_region_primitive_id": "61d7ec2030617906",
+      "keepout_layer": 12,
+      "keepout_source_polygon_mil": ["R", 630.2362, 2716.5354, 708.3465, 826.7717, 0, 0],
+      "objects_in_keepout_breakdown": {
+        "tracks": 0,
+        "vias": 0,
+        "components": 0,
+        "copper_pour_fill_vertices": 0,
+        "copper_pour_fill_vertices_total": 339,
+        "per_layer_pour": [
+          {"layer": 15, "layer_name": "Inner1", "net": "GND", "fills": 18, "verts_in_keepout": 0, "verts_total": 264},
+          {"layer": 16, "layer_name": "Inner2", "net": "SYS_3V3", "fills": 9, "verts_in_keepout": 0, "verts_total": 75}
+        ]
+      },
+      "usb": {
+        "dp_total_mm": 69.954,
+        "dm_total_mm": 68.692,
+        "skew_mm": 1.263,
+        "dp_segment_count": 19,
+        "dm_segment_count": 18,
+        "dp_layers": [1, 16],
+        "dm_layers": [1, 16],
+        "dp_widths_mm": [0.233, 0.254],
+        "dm_widths_mm": [0.254, 0.233],
+        "coupled_parallel_mm": {"dp": 6.295, "dm": 3.945, "skew": 2.35, "criterion": "DP 與 DM 線段中點距離 < 1.5 mm 者視為耦合段"},
+        "impedance_verified": false,
+        "impedance_note": "EasyEDA Pro 未提供 TDR／阻抗量測，90 Ω 差分阻抗未驗證；本節數值為幾何走線長度與線寬，非阻抗值。",
+        "fs_total_length_target_mm": 50,
+        "fs_total_length_result_mm": 69.954,
+        "fs_total_length_conclusion": "FS 總長 69.954 mm > D-021 之 < 50 mm 目標，未達標"
+      }
+    },
+    "power": {
+      "sys3v3_min_width_mm": 0.224,
+      "sys3v3_widths_mm": [0.254, 0.224],
+      "sys3v3_segment_count": 78,
+      "sys3v3_total_length_mm": 211.45,
+      "vbat_min_width_mm": 0.224,
+      "vbat_raw_min_width_mm": 0.251,
+      "vbus_min_width_mm": 0.254,
+      "u3_cout_detail_mm": [
+        {"ref": "C12", "value": "22uF 0805", "net": "SYS_3V3", "d": 5.179},
+        {"ref": "C13", "value": "22uF 0805", "net": "SYS_3V3", "d": 6.898},
+        {"ref": "C24", "value": "22uF 0805", "net": "SYS_3V3", "d": 7.67}
+      ],
+      "u3_cin_detail_mm": [
+        {"ref": "C10", "net": "VBAT", "d": 3.289},
+        {"ref": "C11", "net": "VBAT", "d": 4.687},
+        {"ref": "C14", "net": "VBAT", "d": 10.16}
+      ],
+      "u3_gnd_segments_nearest": [
+        {"d": 0.0, "width_mm": 0.254, "length_mm": 3.403},
+        {"d": 0.089, "width_mm": 0.224, "length_mm": 0.089},
+        {"d": 0.089, "width_mm": 0.224, "length_mm": 0.089},
+        {"d": 1.352, "width_mm": 0.224, "length_mm": 1.288},
+        {"d": 1.353, "width_mm": 0.224, "length_mm": 1.288}
+      ],
+      "decap_detail_mm": [
+        {"ref": "C12", "nearest_ic": "U3", "d": 5.179},
+        {"ref": "C13", "nearest_ic": "U3", "d": 6.898},
+        {"ref": "C15", "nearest_ic": "U3", "d": 5.621},
+        {"ref": "C16", "nearest_ic": "U3", "d": 6.441},
+        {"ref": "C18", "nearest_ic": "U3", "d": 4.257},
+        {"ref": "C19", "nearest_ic": "U3", "d": 4.506},
+        {"ref": "C20", "nearest_ic": "U3", "d": 3.634},
+        {"ref": "C21", "nearest_ic": "U3", "d": 4.45},
+        {"ref": "C23", "nearest_ic": "U1", "d": 16.002},
+        {"ref": "C24", "nearest_ic": "U3", "d": 7.67}
+      ],
+      "pours": [
+        {"name": "GND_PLANE_L2", "net": "GND", "layer": 15, "layer_name": "Inner1", "fill_method": "solid", "priority": 1},
+        {"name": "PWR_PLANE_L3", "net": "SYS_3V3", "layer": 16, "layer_name": "Inner2", "fill_method": "solid", "priority": 1}
+      ],
+      "l2_gnd_pour_count": 1,
+      "l3_pwr_pour_count": 1,
+      "via_count": 57,
+      "via_diameter_mil": 24,
+      "via_hole_mil": 12,
+      "via_blind_buried_count": 0
+    }
+  },
+  "notes": [
+    "所有數值皆為 MCP invoke 讀回 EasyEDA PCB 物件後自行換算（EasyEDA PCB 原始單位 mil，1 mil = 0.0254 mm），非估算值；原始輸出見 raw_stdout。",
+    "rf.keepout_mm 為天線禁布區 region（primitiveId 61d7ec2030617906，layer 12，ruleType [2,6,5,7]）之 bounding rectangle，原點左下、Y 向上；其值與權威站 D-255 暫定值 X 16.0–34.0／Y 48.0–69.0 mm 相符（x1 讀回 16.008 mm 為單位換算與原點對齊誤差）。",
+    "rf.objects_in_keepout = 0：禁布區矩形內之走線 0 條、過孔 0 顆、元件 0 顆、內層覆銅 poured fill 頂點 0 個（總頂點 339 個全在禁布區外）→ NO_COMPONENTS／NO_WIRES／NO_POURS／NO_FILLS 四項規則皆生效。",
+    "rf.usb_skew_mm = 1.263 mm（DP 總長 69.954 mm、DM 總長 68.692 mm 之差）→ 大於 D-021 之 skew < 5 mil（0.127 mm），未達標；且 FS 總長 69.954 mm > D-021 之 < 50 mm。兩者皆為幾何實測值，90 Ω 差分阻抗本身無法在此驗證（EasyEDA 無 TDR 功能），故不得宣稱已達 90 Ω。",
+    "power 各值：SYS_3V3 最小線寬 0.224 mm、VBAT 最小線寬 0.224 mm、VBAT_RAW 0.251 mm、USB_VBUS 最小線寬 0.254 mm；均為各網路所有 track 之最小 lineWidth。",
+    "power.u3_cout_max_dist_mm = 7.67（C24 最遠，C12 5.179／C13 6.898）；power.u3_cin_max_dist_mm = 10.16（C14 最遠，C10 3.289／C11 4.687）。皆為元件中心點距離，未扣除封裝半尺寸，實際 pad-to-pad 距離更短。",
+    "power.decap_max_dist_mm = 16.002（C23 至 U1；其餘 C12/C13/C15/C16/C18/C19/C20/C21/C24 之最近負載皆為 U3，距離 3.634～7.67 mm）。C23 為唯一偏遠者，U1 之近端去耦仰賴 Inner2 之 SYS_3V3 平面。",
+    "power.l2_gnd_pour_count = 1（Inner1 之 GND_PLANE_L2）；L3 亦僅 1 個 pour（PWR_PLANE_L3，net=SYS_3V3），VBAT／VBAT_RAW／USB_VBUS 未納入該平面，屬待確認 U-1。",
+    "本棒為量測與審查，未修改任何 PCB 內容（未擺件、未佈線、未鋪銅、未改板框與層堆疊）；未執行 gate_approve.py，未動 GATES.md 狀態／批准人／批准日期欄，未改 DECISIONS.md。"
+  ]
+}

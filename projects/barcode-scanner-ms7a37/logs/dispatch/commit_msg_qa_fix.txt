@@ -1,0 +1,57 @@
+barcode-scanner-ms7a37: G3 第 3/4 棒完成（補鋪內層銅箔）＋第 4 棒 RF/Power 報告入版控；修 QA 棒超時死法
+
+老闆 2026-12-25 12:31 按 G3 啟動（request 重建、runner pid 350756）。
+PM 實測驗收結果：
+
+✅ 工作棒：第 3 棒（G3-work-10, 9.6min）與第 4 棒（G3-work-11, 7.0min）都 done
+- G3-work-10 → pcb_drc_v0.1_20261225.json（11589 B）、pcb_s3_routing_drc_v0.1_20261225.md（14191 B）
+- G3-work-11 → pcb_rf_power_v0.1_20261225.json（14681 B）、
+              pcb_parity_final_v0.1_20261225.json（2165 B）、pcb_v0.1_20261224.md（37629 B）
+
+PM 實測（不是只看 state 的 done）：
+- 層堆疊：copperLayersInStackup = Top/Inner1/Inner2/Bottom（4 銅層）、dielectrics 3 筆、
+  totalThickness_mm = 1.5862、rule_set = JLCPCB Capability(Multiple Layers Board)
+- 銅箔鋪設：pour_count = 2、poured_count = 2
+  （GND_PLANE_L2 於 Inner1/layer15/net GND；PWR_PLANE_L3 於 Inner2/layer16/net SYS_3V3；
+    rebuildAllCopperRegions() 回 2 個 poured 區域；region_count 1 為天線禁布區）
+  → D-021 的 L2 GND 平面與 L3 電源平面已鋪設（先前實測為 0）
+- DRC = 0 錯誤，且是「鋪銅之後」重跑的
+  （notes 明載；checkDetailed state=passed/totalCount=0/violations=[]；
+    rule_set_in_effect 為 4 層規則組）→ 內層走線間隙確實被檢查過
+- ratlines.total = 0；各層幾何量測（minTrackWidth／最小線對線間距）在
+  raw_stdout_geometry_measurements
+- 三份 markdown 骨架字（待填／填實中／骨架／待補／待實測）掃描命中 0
+- 9 個 produces 全部存在且非空（PM 實測檔案大小）
+- 憑證掃描（password/secret/token/api_key/bearer/authorization/private key/credential/.env）命中 0
+
+❌ QA 棒（G3-qa-1）超時，什麼都沒寫
+- 900 秒用完被中止（rc=124）；13_G3-qa-1.output.txt 為 0 bytes；
+  logs/verify/qa/ 下沒有 queue_..._G3_qa1_*.json
+- 根因：log 顯示 15 分鐘全是 read_file／search_files，一次 write_file 都沒有
+  → 「查證做完了，來不及寫檔」
+- 為什麼沒提示它：QA 棒 prompt 的 task 文字取自 stage["work_prompt"]
+  （relay_queue.py:1215-1216），work_prompt 才是 GATE_WORK_EXTRA 的落腳處；
+  GATE_WORK_EXTRA 原本只有 G1、G2，G3 漏了 → QA 棒拿不到「先寫報告」指示
+
+本輪修法
+- queue_core.py 的 GATE_WORK_EXTRA 新增 "G3" 段（QA 棒專用）：
+  先寫報告再查、明確告知 9 個產出已在磁碟且已過 PM 實測不必重查、
+  直接給 DRC=0／pour_count=2／4 層規則組／字元數等實測值、
+  QA_RULES 格式與 evidence 須有絕對路徑＋行號、fail 要列 reasons、
+  不要用 shell for／while 迴圈、可引用 work-10／work-11 的 output 檔
+- QA 棒 timeout 900 秒寫死在 protected tools/scripts/relay_queue.py（qa_prompt → "timeout": 900），
+  PM 改不了 → 唯一槓桿是 prompt（skill queue-request-convergence §4.4）
+
+驗證
+- 守門雙向校準 PASS：work_prompt 與最終 QA 棒 prompt 都帶新段落；
+  負向校準確認 G3 專屬字串未洩漏到 G1 的 extra
+- 下一次按啟動會做什麼（verify_next_press.py 實測）：state={failed, phase:qa, step:0}；
+  reopen_gate_for_another_fix_round() 只在 status==waiting_owner 才動作 → 不動作；
+  phase 維持 qa → 只重跑 QA 棒（15 分鐘），work 棒不會重來
+- 測試 57 passed／4 failed（4 個為既有 eda_awake／easyeda_guard 問題，無回歸）
+- G3 計畫新增「2026-12-25 12:31–13:03 這一輪」章節，記錄驗收數據與根因
+
+殘留（不阻擋，供 RF/Power 棒或老闆裁示）
+- Inner1/Inner2 在層堆疊中 layerType 為 SIGNAL（非 PLANE），agent 端無法改；
+  本棒以 copper pour 方式做平面，對外觀與回流路徑的影響待 RF 審閱判讀
+- Inner2 電源平面目前只綁 SYS_3V3；VBAT／VBAT_RAW／USB_VBUS 未納入該平面

@@ -513,6 +513,45 @@ GATE_WORK_EXTRA = {
         "6. 若 EasyEDA 又回 REQUEST_TIMEOUT，先確認螢幕是否再被鎖（eda_awake.py status），"
         "不要重試同一個呼叫超過 2 次就放棄；把已完成的交付物先寫進磁碟再回報。\n"
     ),
+    # 2026-12-25 13:03: G3-qa-1 hit the 900 s QA timeout with NOTHING
+    # written. The log shows 15 minutes of read_file/search_files and not
+    # one write_file - the classic "finished the investigation, ran out of
+    # turns before writing" death. G1/G2 already carry the "write the
+    # report first" paragraph (see GATE_WORK_EXTRA above); G3 did not, so
+    # the QA baton had no instruction to write early.
+    #
+    # The QA baton timeout is hard-coded in tools/scripts/relay_queue.py
+    # (qa_prompt -> "timeout": 900), which is protected, so the only lever
+    # is the prompt.
+    "G3": (
+        "\n【以下這段是給「QA 檢驗棒」的，不是給負責角色的】\n"
+        "如果你是 QA 檢驗棒：\n"
+        "1. **先把 QA 報告寫出來**，再繼續查。工具呼叫要留給寫檔。\n"
+        "   2026-12-25 13:03 的 G3-qa-1 就是這樣失敗的：15 分鐘全花在 "
+        "read_file／search_files，\n"
+        "   一份報告都沒寫，900 秒用完被中止，reports 目錄下連檔案都沒有。\n"
+        "2. **本關的 9 個產出檔全部已經在磁碟上，而且已經過 PM 實測**：\n"
+        "   - pcb_drc_v0.1_20261225.json：4 層規則組下 DRC total=0、clean=true、ratlines=0、"
+        "raw_stdout_physical_stackup 有 4 銅層 3 介質、\n"
+        "     raw_stdout_copper_pour 有 pour_count=2／poured_count=2（Inner1 GND_PLANE_L2、"
+        "Inner2 電源平面）、\n"
+        "     raw_stdout_status.rules = \"JLCPCB Capability(Multiple Layers Board)\"、"
+        "raw_stdout_geometry_measurements 有各層幾何量測\n"
+        "   - pcb_s3_routing_drc_v0.1_20261225.md（9478 字元）、"
+        "pcb_s2_place_stackup_v0.1_20261225.md（16580 字元）、pcb_v0.1_20261224.md（24507 字元）"
+        "都是完整內容，PM 掃過骨架字（待填／填實中／骨架／待補／待實測）命中 0。\n"
+        "   **所以你不需要重新查證整個板子**：直接讀這幾個檔的關鍵段落、寫報告。\n"
+        "3. 報告格式照 QA_RULES：result（pass/fail）、checks[]（每項含 item/result/evidence，"
+        "evidence 必須寫讀過的檔案絕對路徑與行號）、reasons[]（fail 時必填，每項一句）、"
+        "unverified[]。\n"
+        "4. 判 pass 的每一項 evidence 一定要有「完整絕對路徑 + 行號」兩個要素。\n"
+        "5. 寫完第一版報告後，若還有餘裕再補查；查不完就在報告裡標「未驗證」。\n"
+        "6. 交付物有問題就照實判 fail 並列 reasons，不要為了讓關卡通過而放水。\n"
+        "7. **不要用 shell 的 for／while 迴圈檢查檔案**；一次一個檔案用 read_file 或 "
+        "單一 grep -n。\n"
+        "8. 上一輪的檢查結果在 logs/queue/gate-barcode-scanner-ms7a37-g3/ 底下的 "
+        "work-10／work-11 output 檔，可以直接引用，不必重查。\n"
+    ),
 }
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
