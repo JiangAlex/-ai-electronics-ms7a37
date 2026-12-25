@@ -1,0 +1,40 @@
+barcode-scanner-ms7a37: 修 G3 第 4 棒內容檢查失敗（raw_stdout 形狀歧義）
+
+症狀（2026-12-25 15:0x）：老闆按 G3 啟動後，4 棒裡前 3 棒全部 done、
+第 4 棒（G3-work-16）被內容檢查擋下：
+  pcb_parity_final_v0.1_20261225.json 缺 raw_stdout.ok／raw_stdout.parity／
+  raw_stdout.counts.* 共 7 個欄位。
+
+根因：不是內容錯，是「形狀」錯，而且是我寫的規則有歧義。
+  _JSON_RULE 原文：「raw_stdout: <工具輸出的 JSON 原文，不得改寫>」
+  第 1 棒理解成「巢狀 JSON 物件」→ 過
+  第 4 棒把整段 JSON 寫成一個字串 → raw_stdout.ok 這種巢狀路徑讀不到 → 全缺
+  同一份規則，兩種理解，結果取決於代理怎麼讀。
+
+PM 獨立查核（G3-work-16 其餘產出全部合格，非「沒做事」）：
+  - pcb_v0.1_20261224.md 第 426 行起 §11 交棒段落（11.1 含 INTERFACES.md 四列表）
+  - 第 293／294／327／367 行 R16 算式已改為 P=(1.0/2200)²×2200≈0.4545 mW
+  - 4 張 PNG（top／inner1／inner2／all_layers）皆 is_png=True
+  - 4 支工作日誌 g3_work1..4_*_20251225.md 都在 logs/worklog/
+  - pcb_s2_place_stackup_v0.1_20261225.md 第 30／249 行已加註 D-039 已落實
+
+修正（projects/esp32s3-barcode-scanner/06_test/queue_core.py）：
+1. _JSON_RULE 明講形狀：raw_stdout 必須是巢狀 JSON 物件、不是字串，
+   附正確／錯誤對照範例，並說明要「展開成物件」而非塞原始文字。
+2. GATE_WORK_EXTRA["G3"] 第 11 點：QA 棒也要先確認 raw_stdout 是物件再判讀。
+3. G3_PM_QA_FIXES 第 6 點：把「上一輪 1～5 項 PM 已查核全部完成」與
+   「唯一待修項＝raw_stdout 形狀」寫給第 4 棒，並列出佇列逐一檢查 mtime 的
+   4 個產出檔（都要重寫，內容不變亦可），避免它重查 EasyEDA、重跑 parity。
+
+驗證（logs/verify/calibrate_json_rule.py，雙向）：
+  好版（巢狀物件）→ 內容檢查 0 問題必過
+  壞版（字串）→ 7 個欄位讀不到必被擋
+  真實的 step4 檔被判擋、真實的 step1 檔被判過
+  _JSON_RULE 四個關鍵字與 4 個 step prompt ＋ QA prompt 全部帶到
+既有校準不回歸：
+  verify_g3_scoping.py PASS、calibrate_g3_scoping.py PASS
+  tools/scripts/tests 57 passed / 4 failed（4 項為既有 eda_awake /
+  easyeda_guard 失敗，與本次無關）
+
+8766 GUI 已重啟（PID 422596，15:14:12 啟動，晚於 queue_core.py mtime
+15:14:00），HTTP 200。

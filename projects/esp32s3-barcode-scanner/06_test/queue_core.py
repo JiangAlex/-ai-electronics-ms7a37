@@ -565,6 +565,11 @@ GATE_WORK_EXTRA = {
         "工作日誌需放在 logs/worklog/（不是 logs 根目錄）；"
         "若 EasyEDA 截圖在該環境確實取不到，報告應接受「已明寫原因並改列待確認」，"
         "不接受留空或假造檔案。\n"
+        "11. **JSON 證據檔的形狀**：raw_stdout 必須是「巢狀 JSON 物件」，不是字串。"
+        "檢查器讀的是 raw_stdout.ok／raw_stdout.counts.parts_pcb 這種巢狀路徑；"
+        "若負責角色把整段 JSON 寫成一個字串（例如 \"raw_stdout\": \"{\\\"ok\\\": true, …}\"），"
+        "這些欄位會全部讀不到而被判「缺欄」。\n"
+        "   收到任何 JSON 證據檔時，請先確認 raw_stdout 是物件再判讀。\n"
     ),
 }
 
@@ -613,6 +618,26 @@ G3_PM_QA_FIXES = (
     "否則同一批交付物對層堆疊有兩種說法。\n"
     "5. **PM 補充**：存檔 PCB1.epcb2 之 mtime／LAYER_PHYS 已由 PM 實測確認"
     "（mtime 2026-12-25T12:18:24，LAYER_PHYS 含 15／16、Dielectric1/2/3），不要寫成「未驗證」。\n"
+    "6. **2026-12-25 15:0x 第 4 棒重跑的唯一待修項**：上一輪（G3-work-16）上述 1～5 項"
+    "**PM 已獨立查核，全部完成**：\n"
+    "   - §11 交棒段落已在 pcb_v0.1_20261224.md 第 426 行起（含 11.1 INTERFACES.md 四列表）；\n"
+    "   - R16 算式已改為 `P = (1.0/2200)² × 2200 ≈ 0.4545 mW`（第 293／294／327／367 行）；\n"
+    "   - 4 張 PNG（pcb_view_top／inner1／inner2／all_layers_v0.1_20261225.png）已在 03_pcb/drafts/；\n"
+    "   - 4 支工作日誌 g3_work1..4_*_20251225.md 已在 logs/worklog/；\n"
+    "   - pcb_s2_place_stackup_v0.1_20261225.md 第 30／249 行已加註 D-039 已落實。\n"
+    "   **被內容檢查擋下的唯一原因是 pcb_parity_final_v0.1_20261225.json 的 raw_stdout 形狀**：\n"
+    "   上一輪把整段 parity JSON 寫成一個**字串**（\"raw_stdout\": \"{\\\"ok\\\": true, …}\"），"
+    "而檢查器讀的是 raw_stdout.ok／raw_stdout.counts.parts_pcb 這種巢狀路徑 → 7 個欄位全部讀不到。\n"
+    "   **這一輪只要把該檔的 raw_stdout 改成「巢狀 JSON 物件」即可，"
+    "其餘欄位（op／tool／timestamp／notes）維持原值、不必重新跑 parity、不必重查 EasyEDA。**\n"
+    "   改完後請再確認一次該檔能被 json.loads 解析，且 raw_stdout 是 dict 不是 str。\n"
+    "   **注意：佇列對本棒 4 個產出檔逐一檢查修改時間，4 個都要在本棒重新寫出"
+    "（內容不變也沒關係，重寫一次即可更新 mtime）：**\n"
+    "     - 03_pcb/drafts/pcb_rf_power_v0.1_20261225.json\n"
+    "     - 03_pcb/drafts/pcb_parity_final_v0.1_20261225.json\n"
+    "     - 03_pcb/drafts/pcb_v0.1_20261224.md\n"
+    "     - projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md\n"
+    "   寫完這 4 個檔就結束，不要再重查 EasyEDA、不要重新跑 parity、不要重產 PNG。\n"
 )
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
@@ -664,7 +689,17 @@ _PARITY_EMPTY = ["raw_stdout.refs_only_in_netlist", "raw_stdout.refs_only_in_pcb
                  "raw_stdout.net_problems", "raw_stdout.pcb_nets_not_in_netlist"]
 _JSON_RULE = ("JSON 證據檔的格式：{\"op\": \"…\", \"tool\": \"實際執行的完整命令\", "
               "\"timestamp\": \"ISO 時間\", \"raw_stdout\": <工具輸出的 JSON 原文，不得改寫>, \"notes\": [\"…\"]}。"
-              "工具輸出用 write_file 原樣貼進 raw_stdout（不得用重導向）。\n")
+              "工具輸出用 write_file 原樣貼進 raw_stdout（不得用重導向）。\n"
+              # 2026-12-25 15:0x (PM): G3 第 4 棒因此被判失敗。原文「JSON 原文」
+              # 有歧義：第 1 棒理解成「巢狀物件」（過），第 4 棒把整段 JSON 寫成
+              # 一個字串（被擋）。檢查器 json_eq 讀的是 raw_stdout.ok 這種巢狀路徑，
+              # 字串形式一律讀不到 → 內容檢查全數缺欄。兩邊都是同一份規則，
+              # 結果取決於代理怎麼理解，所以規則必須把形狀講死。
+              "**raw_stdout 必須是「巢狀 JSON 物件」，不是字串**：\n"
+              "  正確：{\"raw_stdout\": {\"ok\": true, \"parity\": \"ok\", \"counts\": {\"parts_pcb\": 45, …}}}\n"
+              "  錯誤：{\"raw_stdout\": \"{\\\"ok\\\": true, …}\"}  ← 整段用引號包成字串，檢查器讀不到欄位\n"
+              "  也就是說：把工具輸出的 JSON **展開成物件**放進 raw_stdout，"
+              "不要把它的原始文字（含大括號）當成一個字串塞進去。\n")
 _RF_NUM = ["rf.keepout_mm.x1", "rf.keepout_mm.y1", "rf.keepout_mm.x2", "rf.keepout_mm.y2",
            "rf.objects_in_keepout", "rf.usb_dp_len_mm", "rf.usb_dm_len_mm", "rf.usb_skew_mm"]
 _POWER_NUM = ["power.sys3v3_min_width_mm", "power.vbat_min_width_mm", "power.vbus_min_width_mm",
