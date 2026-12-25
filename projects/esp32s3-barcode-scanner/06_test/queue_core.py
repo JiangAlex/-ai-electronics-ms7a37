@@ -618,11 +618,28 @@ GATE_WORK_STEPS = {
              "   DRC 引擎在 2 層規則組下**不會檢查內層走線間隙**，"
              "所以若規則組未切換成功，必須補做幾何量測（各層最小線對線間距、線寬）"
              "並註明「這是自行幾何量測，非 DRC 引擎輸出」。\n"
+             "   **D-039（老闆 2026-12-25 裁示）：層堆疊不一致要選方案 1——在 EasyEDA GUI 重建 4 層實體層堆疊**"
+             "（介質拆 core／prepreg、補內層銅）、設 4 層規則組、重跑 DRC。"
+             "D-021 的 4 層要求維持不變。"
+             "**本棒是 agent 端，不得自行改物理疊層或規則組（API 受限："
+             "savePhysicalStackingConfiguration／overwriteCurrentPhysicalStackingConfiguration 皆回 false、"
+             "getAllPhysicalStackingConfigurations 回空陣列；overwriteCurrentRuleConfiguration 對系統組回 false）。**"
+             "本棒要做的是：把現況量清楚並寫進交付物，讓老闆在 GUI 操作後有驗收基準。"
+             "若老闆已完成 GUI 操作（本棒可在 status／stackup 讀回 4 層），"
+             "則重跑 DRC 並確認 `rules` 已為 Multiple Layers Board。\n"
+             "   **另外：全板 copper pour 的數量也要量**（`pcb_PrimitiveRegion.getAll()`）。"
+             "PM 於 2026-12-25 實測：全板只有 1 個 region（天線禁布區），**沒有任何 copper pour**——"
+             "D-021 的 L2 GND 平面／L3 電源平面尚未鋪設。交付物要寫出 region 數量與各 region 的用途。\n"
              "8. 時間分配：佈線最多用掉一半的棒次時間；剩下的一半要拿來寫交付物。"
              "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
                      "json_num": ["raw_stdout.summary.total", "ratlines.total"],
-                     "json_nonempty": ["raw_stdout.summary"]},
+                     "json_nonempty": ["raw_stdout.summary",
+                                       "raw_stdout_physical_stackup.copperLayersInStackup",
+                                       "raw_stdout_physical_stackup.dielectrics",
+                                       "raw_stdout_physical_stackup.totalThickness_mm",
+                                       "raw_stdout_status.rules",
+                                       "raw_stdout_geometry_measurements.trackCountByLayer"]},
                     {"file": "pcb_s3_routing_drc", "absent": _PLACEHOLDERS_BANNED}]},
         {"key": "rf_power_report", "label": "RF／Power 審查及最終報告", "timeout": 2400,
          "files": [("pcb_rf_power", "json"), ("pcb_parity_final", "json"), ("pcb", "md")],

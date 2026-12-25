@@ -300,6 +300,18 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
   - 第 3 棒請**只做剩下這件事**：修掉這 3 個錯誤 + 必要的手動佈線，然後寫出
     `pcb_drc_v0.1_20261225.json`（`ratlines.total` 與 `raw_stdout`）與 `pcb_s3_routing_drc_v0.1_20261225.md`。
     **不要再重跑 30 分鐘的自動佈線**（前兩次棒3 各花了 60 分鐘全花在 auto-route 的輪詢上，最後被砍、零產出）。
+- **⚠ D-039 已裁示（老闆 2026-12-25）：選方案 1——在 EasyEDA GUI 重建 4 層實體層堆疊**。
+  - D-021 的 4 層要求**維持不變**；被否決的是方案 2（改 2 層板）與方案 3（以 2 層規則組驗收）。
+  - **agent 端不得自行改物理疊層或規則組**（API 受限，實測見
+    `logs/dispatch/todo_stackup_4layer_inconsistency_20251225.md` 第二節）。GUI 操作由老闆本人執行。
+  - **老闆操作完三步（物理疊層 4 層 → 規則組切 Multiple Layers Board → 存檔）後**，
+    第 3 棒才可重跑 DRC 並驗收。**在此之前 G3 不可通過。**
+  - 老闆操作 GUI 期間，agent 端不要同時對同一個 session 動手（會搶同一個 EasyEDA 文件）。
+- **⚠ 全板無任何 copper pour（PM 於 2026-12-25 09:12 實測）**：
+  - `pcb_PrimitiveRegion.getAll()` 回 **1 個 region**（layer 12，ruleType [2,6,5,7]）＝**天線禁布區**。
+  - **沒有任何銅箔鋪設（copper pour）**——D-021 規劃的 L2 Inner1 GND 平面與 L3 Inner2 電源平面都還沒鋪。
+  - 這是第 3 棒原本工作範圍內的事，但兩次逾時都沒做到。**第 3 棒必須把 region 數量與各 region 用途寫進交付物**，
+    否則鋪銅的工作會再次被漏掉。
 - **第 3 棒 04:43 那次（work-8）已把 DRC 修到乾淨，只差沒寫檔**（PM 於 08:35 實測確認）：
   - 該棒日誌：`ratlines = 0`、`DRC is clean (0 errors)`（多處，如 05:41:38、05:43:39）；
     USB_DP 已布線完成、J3 的間隙錯誤也已解決（用最小化 keep-out 偏移的方式）。

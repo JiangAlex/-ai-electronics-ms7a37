@@ -1,107 +1,134 @@
-# 待老闆裁示：G3 發現「4 層走線但物理只有 2 層」的層堆疊不一致
+# G3 層堆疊不一致：D-039 已裁示（方案 1）
 
 - 日期：2026-12-25
-- 提出：PM（orgarch-pm）
-- 對應專案：`barcode-scanner-ms7a37` G3
-- 嚴重度：**高（阻塞 G3，且第 4 棒 RF／Power 不能在此之前開始）**
+- 裁示：老闆本人（2026-12-25）／已登錄為 **D-039**
+- 本文件狀態：**已裁示（方案 1）**；下方保留原始分析與 PM 對老闆兩問的答覆，供對照。
 
-## 一、結論先講
+---
 
-D-021 要求做 **4 層板**。板上現在的狀態是：
+## 一、老闆兩個問題的答覆（PM 實測）
 
-- **走線是 4 層的**：Top 450 條、Inner1 91 條、Inner2 62 條、Bottom 5 條（合計 608 條）
-- **物理層堆疊只有 2 層**：`getStackup()` 回的序列是
-  `TOP_SILK → TOP_PASTE_MASK → TOP_SOLDER_MASK → TOP → SUBSTRATE(Dielectric1, FR4) → BOTTOM → BOT_SOLDER_MASK → BOT_PASTE_MASK`
-  → 中間**只有一層介質**，沒有 core／prepreg 拆分，**沒有內層銅**
-- `getTheNumberOfCopperLayers()` 回 **4**，Inner1／Inner2 的 `layerStatus=1`，但這只是「層被啟用」，
-  **對應的實體銅層與介質層不存在**
-- `setTheNumberOfCopperLayers(4)` 回 true，但**層堆疊沒有重建**
+### 問題 1：web 沒有 show 出問題？
 
-**後果**：這塊板做不出來就是 4 層板。內層那 153 條走線沒有介質隔離、沒有參考平面，
-製造端會把它做成 2 層板 → 內層走線全部短路。
+**答：有 show 出「有問題」，但 show 出的是「少了一個檔」，不是「層堆疊錯了」。**
 
-## 二、連帶的規則組問題
+web 面板的實際檢查邏輯（`projects/esp32s3-barcode-scanner/06_test/queue_core.py` 的 `real_progress()`）：
 
-DRC 引擎現在跑的是 **「JLCPCB Capability(Two Layers Board)」**（2 層規則組），
-不是 D-021 要求的「JLCPCB Capability(Multiple Layers Board)」。
+1. `relay_queue.output_is_real(p)` — 檔案存在且有內容
+2. `is_skeleton_file(p)` — 額外檢查：每一節都是骨架就判失敗
+3. `_is_expected_short_output(p, req)` — 短輸出例外
 
-- `pcb_setup.py rules --name "JLCPCB Capability(Multiple Layers Board)"` → `verified: false`，切不過去
-- `overwriteCurrentRuleConfiguration` / `saveRuleConfiguration` 四種參數形狀全部回 false
-- `setAsDefaultRuleConfiguration` 回 true，`getDefaultRuleConfigurationName` 確實變成 4 層組，
-  但 `getCurrentRuleConfigurationName` 仍是 Two Layers Board，重開文件也一樣
+**web 只檢查「9 個 declares 的檔案在不在、有沒有內容」。它不讀 EasyEDA 板的任何屬性。**
 
-**所以目前 DRC 回的「total=0、clean=true」是在 2 層規則組下算的**，
-**內層走線之間的間隙從未被 DRC 檢查過**。
+所以 web 顯示的是：
 
-第 3 棒自行做的幾何量測（非 DRC 引擎輸出）：
+- 第 3 棒：`pcb_drc_v0.1_20261225.json` ✅（已落盤 6,272 bytes）
+- 第 3 棒：`pcb_s3_routing_drc_v0.1_20261225.md` ❌（缺）→ web 顯示少一個檔
 
-| 項目 | 值 |
-|---|---|
-| 最小線寬 | 0.224 mm |
-| 過孔 | 57 顆，全部 Ø24 mil |
-| 最小線對線邊距 Top | 0.1133 mm |
-| 最小線對線邊距 Bottom | 10.3696 mm |
-| 最小線對線邊距 **Inner1** | **0.1684 mm** |
-| 最小線對線邊距 **Inner2** | **0.3574 mm** |
+**web 沒有、也不可能顯示「4 層走線但物理只有 2 層」**——因為：
 
-## 三、目前板上其他狀態（都已經收斂）
+- 佇列 request 的 `checks` 只驗 JSON 欄位與佔位字串（`json_eq`／`json_num`／`json_nonempty`／`absent`），**沒有任何一條檢查層數或層堆疊**
+- 層堆疊是**實體 PCB 檔的屬性**，只有讀 `PCB1.epcb2` 或呼叫 EasyEDA API 才看得到
 
-- 殘餘飛線 **0**（`getRatlines().total = 0`）
-- DRC（2 層規則組）**total = 0、clean = true**，`checkDetailed` state=passed
-- 網表 parity **ok**：PCB 與 netlist 都是 45 parts／37 nets，四類差異陣列全空
-- 擺件：**parts 45、off_board 0、edge 0、keepout 0、hole 0、overlap 0、no_bbox 0**
-- 天線禁布區實測 bbox x 16.005–34.003／y 47.997–69.003 mm，與 D-255 暫定值誤差 ≤0.005 mm，
-  區內無走線／過孔／焊盤／元件侵入
-- J4 的 A6／B6 皆為 USB_DP（EasyEDA 讀回與 D-029 網表雙向確認），兩接點之間已有走線
+### 問題 2：不是都照 G2 的電路圖嗎？
 
-**這些都不用重做。** 問題只出在層堆疊與規則組。
+**答：G2 網表完全沒有層堆疊資訊，所以這跟 G2 電路圖無關。**
 
-## 四、請老闆裁示（三選一）
+G2 權威網表 `02_schematic/drafts/design_netlist_g2_v0.4_20261224.json` 的結構只有：
 
-1. **在 EasyEDA GUI 重建 4 層實體層堆疊**（把 Dielectric1 拆成 core／prepreg、補上內層銅），
-   設成 4 層規則組，再重跑一次 DRC。→ **PM 建議選這個。**
-2. **把 D-021 改成 2 層板**：153 條內層走線要全部搬到 Top／Bottom，
-   4 層的 RF／電源分層設計失效，天線禁布區的前提也要重估。
-3. **維持現狀，G3 只以 2 層規則組驗收**，並在交付物與 GATES.md 明寫「D-021 的 4 層未落實」。
+```
+meta / components[] / nets[] / pins[]
+```
 
-### PM 建議選 1 的理由
+實測：**全文搜尋 `layer`／`stack`／`copper`／`board` 四個關鍵字 → 0 命中。**
 
-- D-021 的 4 層分配（L1 元件／天線、L2 GND 平面、L3 電源平面、L4 訊號）
-  與天線禁布區的設計前提**都是 4 層**
-- 選 2 要重做 153 條內層走線，工作量遠大於重建層堆疊
-- 選 3 等於放棄一個已寫進決策紀錄的電源／RF 分層設計，之後 G4 機構與 G5 製造都要跟著改
+原因在流程上：**原理圖網表本來就不描述層數**。層數是 PCB 端的製程決策（D-021），由 G3 建立 PCB 時決定。G2 網表給的是「哪些腳接到哪個 net」，這部分完全正確（第 1 棒 parity 45/45、37/37 通過）。
 
-## 五、選 1 的話，誰來做、怎麼做
+**真正出錯的是 PCB 端**，證據在 `PCB1.epcb2` 本身（PM 於 2026-12-25 讀檔查證）：
 
-PM 只能用 API（`setTheNumberOfCopperLayers` 回 true 但層堆疊沒重建，API 這條路走不通）。
-**需要在 EasyEDA GUI 裡手動重建層堆疊。**
+| 事實 | 證據 | 位置 |
+|---|---|---|
+| 物理層堆疊只有 2 層銅 | `LAYER_PHYS` 只 9 筆，索引為 3,7,5,1,**361**,2,6,8,4 —— **361＝唯一介質 Dielectric1**（FR4 59.449 mil）；**沒有 15／16** | PCB1.epcb2:2451–2459 |
+| 銅層只有 Top/Bottom 有物理厚度 | `LAYER_PHYS` 1＝Top 1.379 mil、2＝Bottom 1.378 mil；361＝介質 59.449 mil | PCB1.epcb2:2454–2456 |
+| Inner1/Inner2 被「開啟」但無物理層 | `LAYER,15` Inner1 `use:true,show:true`；`LAYER,16` Inner2 `use:true,show:true`；但**沒有對應的 LAYER_PHYS** | PCB1.epcb2:2405–2406 |
+| 規則組仍是 2 層 | `{"type":"RULE_TEMPLATE",...,"name":"JLCPCB Capability(Two Layers Board)"}` | PCB1.epcb2:2461 |
+| 總板厚 1.6 mm 符合 D-021 | Top 1.379 + 介質 59.449 + Bottom 1.378 mil ＝ 62.993 mil ＝ 1.600 mm | PCB1.epcb2:2454–2456 |
 
-- 這是 design 檔的改動，依規則由 pcb 角色（`ms7a37-product`）執行，不是 PM 代做
-- 但必須先由老闆決定「誰在 GUI 裡點」——因為 PM 沒有 EasyEDA MCP，
-  `orgarch-product` 走 MCP 也會被 easyeda-guard 擋（見 `e410958` 的待裁示文件）
-- 重建後**必須重跑一次 DRC**（用 4 層規則組），因為現在的 0 錯誤不涵蓋內層間隙
+**根源**：EasyEDA 的「銅層數」與「實體層堆疊」是**兩個獨立的設定**。當初 PCB 是從 G2 專案匯入的（該 .epcb2 檔名即 `barcode-scanner-ms7a37-g2-draft`），匯入時帶進了 Dielectric1 單一介質；後來某個 agent 只把「銅層數」設成 4（`setTheNumberOfCopperLayers`／`layers --copper 4`，會同時開 `use:true`），**卻沒有重建物理疊層**。
 
-## 六、相關檔案
+後果量化（PM 2026-12-25 實測 `pcb_PrimitiveLine.getAll()` 依層統計）：
 
-- 第 3 棒 JSON 證據（已落盤、已驗證無佔位字）：
-  `projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_drc_v0.1_20261225.json`
-- 第 3 棒日誌（含完整幾何量測與規則組切換的四種失敗參數形狀）：
-  `logs/queue/gate-barcode-scanner-ms7a37-g3/10_G3-work-9.log`
-- 04:43 那棒日誌（把 DRC 從 3 個錯誤修到 0 的過程）：
-  `logs/queue/gate-barcode-scanner-ms7a37-g3/09_G3-work-8.log`
-- G3 計畫（已寫入上述現況與裁示選項）：
-  `projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g3_G3_plan.md`
+```
+Top Layer 450、Inner1 91、Inner2 62、Bottom 5（共 608 條）
+```
 
-## 七、目前這輪的失敗狀態（要說明清楚）
+**153 條走線掛在沒有物理銅層的 Inner1／Inner2 上。** 製造端會把它做成 2 層板 → 這 153 條走線全部短路。
 
-08:31 那輪第 3 棒**失敗**，不是因為 DRC 或佈線失敗：
+而且規則組是 2 層的，所以 **DRC 那個「0 錯誤」從來沒檢查過內層走線間隙**。第 3 棒自己補了幾何量測（Inner1 最小線對線 0.1684 mm、Inner2 0.3574 mm），並誠實標註「自算幾何值，非 DRC 引擎輸出」。
 
-- 第 1 次嘗試：模型把工具呼叫寫成文字（沒有實際執行）→ 佇列自動重跑一次
-- 第 2 次嘗試：正常跑完，但**工具呼叫次數用完（150 turns）**，
-  在寫出 `pcb_s3_routing_drc_v0.1_20261225.md` 之前就結束了
-- 已經落盤的 `pcb_drc_v0.1_20261225.json`（6,272 bytes）是**完整且真實**的，
-  含 ratlines／status／parity／checkDetailed／規則組切換嘗試／實體層堆疊／幾何量測七段原始輸出
-- **缺的只有那份 .md 判讀報告**
+**另外一個 PM 實測發現（比層堆疊更基礎）**：全板 `pcb_PrimitiveRegion.getAll()` 只回 **1 個 region**，即天線禁布區——**沒有任何 copper pour**。D-021 的 L2 GND 平面／L3 電源平面根本還沒鋪設（PM 09:12 實測確認）。
 
-→ 下一輪第 3 棒只需要**寫出那份 .md**（內容全部有了，不用再量），
-   外加處理裁示後的層堆疊問題。
+### 問題 3（PM 主動補充）：web 沒有 show 出問題的根本原因
+
+`real_progress()` 只看「檔案在不在、有沒有內容」。這是**刻意設計**（2026-12-22 註解明載：骨架檔曾讓 web 顯示「2 / 2」）。但它造成一個盲區：**產物寫得「像模像樣」就會被算成通過，產物本身有沒有說謊，web 不查**。
+
+第 3 棒的 `pcb_drc_v0.1_20261225.json` 恰好就是這種情況——它**自己誠實揭露了** D-021 未落實（`notes` 欄寫明規則組仍是 2 層、實體層堆疊只有 2 銅層），但那個揭露在 web 上只顯示為「一個有內容的檔」。
+
+**這正是 PM 必須人工驗收、不能只看 web 綠燈的原因。**
+
+---
+
+## 二、裁示（已登錄 D-039）
+
+**老闆 2026-12-25 裁示：選方案 1。**
+
+> 1. 在 EasyEDA GUI 重建 4 層實體層堆疊（介質拆 core/prepreg、補內層銅），設 4 層規則組，重跑 DRC
+
+已登錄 `DECISIONS.md` **D-039**（老闆本人答覆（2026-12-25）／已確認）。D-021 的 4 層要求**維持不變**。
+
+### 為什麼 GUI 必須由人操作（agent 端 API 受限，PM 實測）
+
+| 目標 | API | 實測結果 |
+|---|---|---|
+| 寫物理疊層 | `PCB_Layer.savePhysicalStackingConfiguration` | 四種參數組合皆回 **false** |
+| 寫物理疊層 | `PCB_Layer.overwriteCurrentPhysicalStackingConfiguration` | 四種參數組合皆回 **false** |
+| 讀物理疊層清單 | `PCB_Layer.getAllPhysicalStackingConfigurations()` | 回 **空陣列**（count 0） |
+| 讀目前實體疊層 | `PCB_Layer.getCurrentPhysicalStackingConfiguration` | 回 `None` |
+| 套用 4 層規則組 | `pcb_Drc.overwriteCurrentRuleConfiguration` | 對系統組回 **false**；`saveRuleConfiguration` 回 **false** |
+| 讀規則組清單 | `pcb_Drc.getAllRuleConfigurations` | 回 6 組，Multiple Layers 組存在（index 2） |
+
+（`doc.api --method-name overwriteCurrentRuleConfiguration` 的說明原文：**「只有自訂配置可以覆蓋儲存，系統配置不允許修改和覆蓋」**）
+
+### PM 疑慮（另開待辦交回 G3，不寫入 D-039）
+
+1. **153 條走線的層別歸屬**：Inner1／Inner2 在物理層重建後才真正存在，現有 153 條走線的層別對應 D-021 之 L2 GND／L3 電源分配須重新對照。
+2. **無任何 copper pour**：D-021 的 L2 GND 平面／L3 電源平面尚未鋪設（PM 09:12 實測，全板僅 1 個 region＝天線禁布區）。這是第 3 棒原本要做的「平面鋪設」工作，尚未完成。
+3. **D+/D− 90 Ω 差分**：內層銅層重建後須重新量測 skew 與 FS 總長（<50 mm）。
+
+---
+
+## 三、待老闆在 GUI 操作後告知的事項
+
+老闆在 EasyEDA GUI 完成以下三步後告訴我一聲，我就能派下一棒收斂：
+
+1. 物理疊層 → 設 4 層（介質拆 core／prepreg，補 Inner1／Inner2 銅厚 1 oz，總厚維持 1.6 mm）
+2. 設計規則／製程能力 → 切換到 **JLCPCB Capability(Multiple Layers Board)**
+3. 存檔
+
+**我接著會做的驗證**（不需老闆再操作）：
+
+- `getStackup()` 層序列須出現 Inner1／Inner2 的介質與銅層條目
+- `getAllPhysicalStackingConfigurations()` 須非空
+- `getCurrentRuleConfigurationName()` 須回 Multiple Layers Board
+- 重跑 DRC（含內層走線間隙規則）
+- 全板 copper pour 數量（region 數）須 > 1（天線禁布區 + GND 平面 + 電源平面）
+
+**注意**：老闆操作 GUI 期間，agent 端請不要同時對同一個 session 動手（會搶同一個 EasyEDA 文件）。我會等您通知再動。
+
+---
+
+## 四、歷史記錄（保留供對照）
+
+- 本文件初版：2026-12-25 09:20（PM 提出三方案，尚未裁示）
+- 裁示登錄：2026-12-25，D-039
+- 本版補充：老闆兩問的答覆（web 未 show 之原因、G2 網表無層堆疊資訊之實測）
