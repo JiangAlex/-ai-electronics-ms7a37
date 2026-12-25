@@ -2821,6 +2821,8 @@ def build_gate_request(project: str, gate: str) -> dict:
     if steps:
         stage["work_steps"] = steps
         stage["easyeda"] = True
+        # 2026-12-26: the G3 review pack covers 13 files; review-3 ran out of its 30 minutes.
+        stage["review_timeout"] = 3600
         stage["assign_prompt"] += (
             f"\n本關的產出分成 {len(steps)} 棒依序執行（每棒先寫完自己的交付物，下一棒才開始；最後一棒才整合完整報告）：\n"
             + "".join(f"- 第 {i} 棒 {sp['label']}：" + "、".join(sp["produces"]) + "\n"
@@ -3272,6 +3274,40 @@ def append_owner_ruling(project: str, text: str, kind: str = "fact") -> dict:
     return rec
 
 
+def _ruling_text(rec: dict) -> str:
+    """The text of one ruling record, whichever field carries it.
+
+    2026-12-26 01:1x (PM): the 8th record of barcode-scanner-ms7a37's
+    owner_rulings.jsonl (the Q-G3-2 / D-042 ruling the owner answered)
+    was written in the richer "question" shape -- it has answer_text,
+    topic, basis, effect, scope_limits -- but NO "text" key.
+
+    The consumers do `r.get('text', '')`, so that record reached every
+    agent as an EMPTY bullet: the ruling was silently dropped from the
+    hand-over. It did not bite (the D-042 instruction is also written
+    into the step prompts by hand), but the hand-over path was broken and
+    the test for it failed.
+
+    The jsonl is append-only and must not be rewritten, so the fix is
+    here: build an equivalent one-line text from whichever fields the
+    record does carry. The content is the owner's own words
+    (answer_text), plus the topic so the agent knows what it answers.
+    """
+    txt = rec.get("text")
+    if isinstance(txt, str) and txt.strip():
+        return txt.strip()
+    parts = []
+    topic = rec.get("topic")
+    if isinstance(topic, str) and topic.strip():
+        parts.append(f"【{topic.strip()}】")
+    ans = rec.get("answer_text") or rec.get("answer")
+    if isinstance(ans, str) and ans.strip():
+        parts.append(ans.strip())
+    elif rec.get("decided_option"):
+        parts.append(f"老闆選 ({rec['decided_option']})")
+    return " ".join(parts).strip()
+
+
 def owner_rulings(project: str, limit: int = 10) -> list[dict]:
     """The owner's own rulings, newest last."""
     p = owner_rulings_path(project)
@@ -3283,9 +3319,16 @@ def owner_rulings(project: str, limit: int = 10) -> list[dict]:
         if not line:
             continue
         try:
-            out.append(json.loads(line))
+            rec = json.loads(line)
         except Exception:
             continue
+        # normalise: every record must carry a usable "text", because
+        # that is what the dispatch hands to the agent
+        if not (isinstance(rec.get("text"), str) and rec["text"].strip()):
+            t = _ruling_text(rec)
+            if t:
+                rec["text"] = t
+        out.append(rec)
     return out[-limit:]
 
 

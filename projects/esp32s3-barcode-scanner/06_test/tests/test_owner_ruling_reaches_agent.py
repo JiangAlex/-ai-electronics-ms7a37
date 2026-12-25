@@ -50,10 +50,38 @@ def test_the_ruling_is_the_package_and_the_exception():
 
 
 def test_the_ruling_is_recorded_for_the_next_dispatch():
+    """The D-024 ruling must be readable from the hand-over file.
+
+    2026-12-26 (PM): this used to assert on rulings[-1], which was only
+    true while the file held a single record. There are now eight (the
+    owner has answered more questions since), so the newest one is the
+    Q-G3-2 / D-042 ruling, not D-024. The intent of the test is "the
+    owner's ruling is recorded and carries usable text", so look the
+    record up instead of assuming a position.
+
+    It also covers the 8th record: it was written in the richer
+    "question" shape (answer_text / topic / effect) with no "text" key,
+    so the dispatch used to hand the agent an EMPTY bullet and the ruling
+    was silently dropped. owner_rulings() now derives a text from
+    whichever fields the record carries.
+    """
     rulings = qc.owner_rulings("barcode-scanner-ms7a37")
     assert rulings
-    assert "TDFN-EP" in rulings[-1]["text"]
-    assert rulings[-1]["date"] == "2026-12-22"
+
+    d024 = [r for r in rulings if "TDFN-EP" in r.get("text", "")]
+    assert d024, "D-024 的裁示必須在 hand-over 檔裡，且帶得出文字"
+    assert d024[0]["date"] == "2026-12-22"
+
+    # every record must carry usable text -- an empty one means the
+    # ruling would reach the agent as a blank bullet
+    empty = [i for i, r in enumerate(rulings, 1) if not r.get("text", "").strip()]
+    assert not empty, f"第 {empty} 筆裁示沒有文字，會在派工時變成空白"
+
+    # the D-042 ruling (8th record, question shape) must reach the agent
+    d042 = [r for r in rulings if r.get("question_id") == "Q-G3-2"]
+    assert d042, "Q-G3-2 的裁示必須在 hand-over 檔裡"
+    assert "0.5 oz" in d042[0]["text"], "D-042 的裁示文字必須帶得出內容"
+    assert "G4" in d042[0]["text"], "D-042 的裁示文字必須帶得出收斂關卡"
 
 
 def test_a_dispatch_carries_the_ruling(tmp_path, monkeypatch):

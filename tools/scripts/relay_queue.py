@@ -1287,8 +1287,11 @@ def run_stages(q, st, args, locks) -> str:
                         "GATES.md「AI 草稿 / 證據」欄一律寫專案內相對路徑（不要寫絕對路徑或 ../）。"
                       + ans + "\n\n" + REVIEW_RULES)
             fr = (fake.get("reviews") or [{"result": "pass"}])
+            # 2026-12-26: G3-review-3 was cut off at the default 1800 s after 170 tool calls and wrote no
+            # verdict. A gate whose review pack is large may set its own review timeout.
             if not ok(_stage_baton(q, st, gate, "review", PM, prompt, [rpath],
-                                   {"fake": "review", "fake_review": fr[min(n - 1, len(fr) - 1)]})):
+                                   {"fake": "review", "fake_review": fr[min(n - 1, len(fr) - 1)],
+                                    "timeout": s.get("review_timeout", 3600 if s.get("work_steps") else 1800)})):
                 return "failed"
             rv = _read_review(rpath)
             if rv is None:
