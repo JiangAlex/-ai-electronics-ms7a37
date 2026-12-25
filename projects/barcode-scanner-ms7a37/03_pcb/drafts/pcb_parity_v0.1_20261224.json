@@ -1,7 +1,7 @@
 {
   "op": "parity",
   "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
-  "timestamp": "2026-12-25T13:41:30+08:00",
+  "timestamp": "2026-12-25T18:16:25+08:00",
   "raw_stdout": {
     "ok": true,
     "parity": "ok",
@@ -17,13 +17,37 @@
       "nets_ok": 37
     }
   },
+  "raw_stdout_cli_envelope": {
+    "output": "{\"ok\": true, \"parity\": \"ok\", \"refs_only_in_netlist\": [], \"refs_only_in_pcb\": [], \"net_problems\": [], \"pcb_nets_not_in_netlist\": [], \"counts\": {\"parts_pcb\": 45, \"parts_netlist\": 45, \"nets_netlist\": 37, \"nets_pcb\": 37, \"nets_ok\": 37}}",
+    "exit_code": 0,
+    "error": null
+  },
+  "raw_stdout_status": {
+    "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 status",
+    "output": "{\"ok\": true, \"op\": \"status\", \"parts\": 45, \"nets\": 37, \"copper\": [\"Top Layer\", \"Bottom Layer\", \"Inner1\", \"Inner2\"], \"tracks\": 608, \"vias\": 57, \"outline\": 1, \"rules\": \"JLCPCB Capability(Multiple Layers Board)\", \"dfm\": {\"available\": false, \"reason\": \"NOT_PRIVATE\", \"buildType\": \"unknown\"}}",
+    "exit_code": 0,
+    "error": null
+  },
+  "raw_stdout_session_list": {
+    "tool": "MCP easyeda_pro_call {path:\"session.list\"}",
+    "output": "{\n  \"ok\": true,\n  \"path\": \"session.list\",\n  \"data\": [\n    {\n      \"sessionId\": \"bca739a5-d0cc-44d1-9f58-f062f46ac297\",\n      \"renderId\": 2,\n      \"status\": \"alive\",\n      \"headless\": false,\n      \"origin\": \"user\",\n      \"path\": null,\n      \"title\": \"/home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft | 嘉立创EDA(专业版) - V4.1.123\"\n    }\n  ]\n}",
+    "exit_code": null,
+    "error": null
+  },
+  "raw_stdout_import": {
+    "tool": "MCP easyeda_pro_call {path:\"invoke\", input:{session:\"bca739a5-d0cc-44d1-9f58-f062f46ac297\", code:\"const r = await eda.pcb_Document.importChanges(undefined, true); return 'import=' + String(r);\"}}",
+    "output": "{\n  \"ok\": true,\n  \"path\": \"invoke\",\n  \"data\": \"import=true\"\n}",
+    "exit_code": null,
+    "error": null
+  },
   "notes": [
-    "合格條件全部達成：parts 45／45、nets 37／37、nets_ok 37；refs_only_in_netlist／refs_only_in_pcb／net_problems／pcb_nets_not_in_netlist 四類差異皆為空陣列（parity: ok）。CLI 回傳 exit_code=0、error=null。",
-    "本次為 G3-work-12（第 1/4 棒）重跑，取代 2026-12-25T00:51:12 的舊檔內容；接線基準＝G2 已批准的權威網表 02_schematic/drafts/design_netlist_g2_v0.4_20261224.json（D-029），本棒未改動原理圖與網表。",
-    "session.list 實查（2026-12-25 13:40）：唯一 session 為 bca739a5-d0cc-44d1-9f58-f062f46ac297（status alive、origin user、headless false、title 指向 /home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft），即載入本專案的 session；未使用 session.abort。",
-    "PCB 文件 uuid＝780a73dc2883f659；Board2（uuid 3bb1c8abdc20c48a）已關聯原理圖 Schematic2（uuid 2cd8cbdaae45bc86）之關聯修正仍然有效，本棒未重建 board。",
-    "匯入驗證（沿用前一棒 G3-work-1 之實測，2026-12-25 00:50）：MCP invoke pcb_Document.importChanges(undefined, true) 回 result=true、err=null；before={parts:45, nets:37}、after={parts:45, nets:37}。本次重跑 parity 前未再重複匯入（避免覆寫老闆已完成的 GUI 層堆疊／規則組／鋪銅成果）。",
-    "本次 parity 反映的是 4 層實體層堆疊（老闆 2026-12-25 12:18 GUI 操作，D-039 方案 1）、規則組 Multiple Layers Board、內層雙覆銅鋪設完成後的板面狀態；元件與網路數仍為 45／37，未因層堆疊或鋪銅而變動。",
-    "本棒不擺件、不佈線、不寫報告；未輸出任何正式 Gerber／BOM／CPL；未修改 DECISIONS.md 與 GATES.md；未執行 gate_approve.py。"
+    "本棒＝G3 第 1/4 棒（PCB 匯入與 parity），queue step G3-work-24，2026-12-25 18:16 實測（前一棒 G3-work-18 於 15:29 實測、import 回 false）。合格條件全部達成：parts 45／45、nets 37／37、nets_ok 37；refs_only_in_netlist／refs_only_in_pcb／net_problems／pcb_nets_not_in_netlist 四類差異皆為空陣列，parity＝ok。CLI 回傳 exit_code=0、error=null。",
+    "session.list 實測（2026-12-25 18:1x）：工作站上僅有一個 session bca739a5-d0cc-44d1-9f58-f062f46ac297（status alive、origin user、headless false），title 指向 /home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft，即載入本專案的 session；本棒未使用 session.abort、未開新 EasyEDA 實例。",
+    "匯入步驟實測：MCP invoke 執行 pcb_Document.importChanges(undefined, true) 本次回 import=true（前一棒同一指令回 import=false）。如實揭露：同一指令在兩次實測回不同結果，EasyEDA 未附差異清單，故「本次匯入實際套用了哪些變更」仍屬未驗證；本棒不對其成因下結論。",
+    "匯入後以 CLI 讀 status：parts 45／nets 37／tracks 608／vias 57／copper [Top Layer, Bottom Layer, Inner1, Inner2]／outline 1／rules JLCPCB Capability(Multiple Layers Board) → 與老闆 2026-12-25 GUI 重建 4 層實體層堆疊後的既有狀態一致，本棒未破壞層堆疊、規則組與既有佈線成果。",
+    "接線基準＝G2 已批准的權威網表 02_schematic/drafts/design_netlist_g2_v0.4_20261224.json（D-029；v0.1／v0.2／v0.3 已作廢不得取用）。本棒未改動原理圖、未改動網表、未改動 DECISIONS.md、未動 GATES.md 狀態／批准人／批准日期欄、未執行 gate_approve.py、未輸出 Gerber／BOM／CPL。",
+    "本棒範圍限定於「PCB 匯入與 parity」：不擺件、不佈線、不跑 DRC、不修改 pcb_v0.1_20261224.md、不產 PNG、不動其他關卡交付物。",
+    "QA 第 3 輪退回的兩項（禁布區覆銅 16.06／0.00 mm² 數值矛盾、工作日誌宣稱未落實之 D-039 加註）所引用之檔案（pcb_v0.1_20261224.md、pcb_rf_power_v0.1_20251225.json、pcb_outline_v0.1_20261224.json、pcb_s2_place_stackup_v0.1_20251225.md、logs/worklog/g3_work4_rf_power_report_20251225.md）皆非本棒交付物，屬第 4 棒範圍，本棒未觸碰，亦未為其重跑任何量測。",
+    "待確認：importChanges 兩次回 true/false 差異之成因未取得 API 層證據；可由老闆於 EasyEDA GUI 對 PCB1 做一次「設計更新（Design Update）」核對清單確認。"
   ]
 }

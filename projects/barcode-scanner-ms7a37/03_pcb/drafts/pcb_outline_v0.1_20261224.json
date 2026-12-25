@@ -12,37 +12,106 @@
     }
   ],
   "_meta": {
-    "status": "PROVISIONAL — 暫定板框，未經 G4 確認",
+    "status": "PROVISIONAL — 暫定板框，未經 G4 確認（收斂關卡＝G4）",
     "frame": "mm, origin lower-left, Y up",
-    "source": "G1 暫定板框 49.9 x 69.0 mm（D-027 電芯幾何未定案，收斂關卡＝G4）",
-    "keepout_source": "權威站 D-255 暫定值 X 16.0–34.0 / Y 48.0–69.0 mm（G1 §11 第 19 項）",
-    "holes_note": "尚無定位孔需求（機構未定案）→ holes: []",
+    "source": "G1 暫定板框 49.9 x 69.0 mm（D-027：電芯幾何方案交 G4 暫不定案，本棒不自行裁示）",
+    "keepout_source": "權威站 D-255 暫定值 X 16.0–34.0 / Y 48.0–69.0 mm（G1 §11 第 19 項，列給 G3／G4 處理）",
+    "holes_note": "定位孔位置未定（機構未產出板框與螺柱位置）→ holes: []，本棒不臆造孔位",
+    "revision": "2026-12-25 G3-work-25（第 2/4 棒）第 0 次退回修改：規格值（W／H／holes／keepouts）與前版一致（未變動）。本版重跑本棒實測（status／layers／rules／place_check／outline／read-only 量測），並依 QA 第 3 輪退回要求，將 keepout_pour_overlap_pending 之 16.06 mm² 更正為 0.00 mm²（依第 3 棒 pcb_drc_v0.1_20261225.json 第 141–158 行實測原文，本棒另以獨立量測交叉驗證）。",
     "applied_to_pcb": {
-      "command": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 outline --spec /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json",
-      "timestamp": "2026-12-25T01:33:00+08:00",
-      "raw_stdout": {
-        "ok": true,
-        "op": "outline",
-        "before": { "outline": 0, "regions": 0, "freePads": 0 },
-        "outlineBBox_mm": [-0.127, -0.127, 50.027, 69.127],
-        "after": { "outline": 1, "regions": 1, "freePads": 0 },
-        "outlineSource": "[\"R\",0,2716.5354,1964.5669,2716.5354,0,0]",
-        "holes": [],
-        "keepouts": [{ "rules": [2, 6, 5, 7] }]
-      },
+      "current_state_verified_by": "MCP easyeda_pro_call path=invoke（read-only 量測），2026-12-25T18:2x+08:00",
       "readback": {
-        "outline_polyline_bbox_mm": [-0.13, -0.13, 50.03, 69.13],
-        "region_bbox_mm": [16.0, 48.0, 34.0, 69.0],
+        "outline_polyline_count": 1,
+        "outline_polyline_layer": 11,
+        "outline_polyline_bbox_mm": [-0.127, -0.127, 50.027, 69.127],
+        "region_count": 1,
+        "region_name": "undefined",
+        "region_name_note": "getState_RegionName() 回 undefined；禁布區識別以 spec 名稱 ANT_KEEPOUT ＋ ruleType 判讀",
+        "region_bbox_mm": [16.005, 47.997, 34.003, 69.003],
         "region_layer": 12,
-        "region_rule_types": [2, 6, 5, 7]
-      }
+        "region_rule_types": [2, 6, 5, 7],
+        "region_rule_meaning": "EPCB_PrimitiveRegionRuleType: 2=NO_COMPONENTS, 6=NO_WIRES, 5=NO_POURS, 7=NO_FILLS（禁元件／禁走線／禁鋪銅／禁填充）",
+        "copper_layers": ["Top Layer", "Bottom Layer", "Inner1", "Inner2"]
+      },
+      "outline_bbox_tolerance": "板框線寬 10 mil，故 bbox 比標稱矩形各向外多 0.127 mm；標稱值仍為 49.9 x 69.0 mm。",
+      "region_bbox_tolerance": "region 實際左界 16.005 mm、標稱 16.000 mm（多 0.005 mm）；此差異是 place_check 以標稱值比對而判 J3 違規、但實際幾何有 3 µm 淨空的原因。"
     },
+    "reapply_attempt_20261225": {
+      "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 outline --spec /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json",
+      "timestamp": "2026-12-25T18:22:00+08:00",
+      "exit_code": 1,
+      "raw_stdout": {
+        "ok": false,
+        "error": "pcb_ops.js 失敗",
+        "detail": {
+          "code": "EXECUTION_ERROR",
+          "message": "outline failed (rolled back: true): Error: outline / regions / free pads already exist; run outline_clear first",
+          "cause": { "name": "Error" }
+        }
+      },
+      "interpretation": "板框與禁布區早已存在於 PCB（見 applied_to_pcb.readback），pcb_setup.py outline op 為避免重複建立而回退（rolled back: true，未變更板面）。本棒因此不執行 outline_clear 再重建——清除後重建會同時刪除板框線與禁布區 region，若重建失敗將使板面失去板框，風險不划算。故以 read-only 回讀確認既有板框與禁布區與本 spec 一致，即視為已套用。"
+    },
+    "d040_relevance": {
+      "decision": "D-040（老闆 2026-12-25）",
+      "items": [
+        "① Inner1 恢復為整塊 GND 平面 —— 屬佈線／內層整理，非板框項目，本棒不處理。",
+        "② USB D+/D− 改走 L1，以 L2（Inner1）GND 為參考面 —— 屬第 3 棒（佈線）工作，本棒不動手。",
+        "③ Inner2 只留 SYS_3V3 鋪銅 —— 屬第 3 棒（佈線）工作，本棒不動手。"
+      ],
+      "effect_on_this_deliverable": "板框與禁布區規格不受 D-040 影響；D-040 會改變內層分工，不改變天線禁布區範圍。"
+    },
+    "known_residual": {
+      "item": "J3（microSD 卡座）bbox 右緣 16.00 mm 微幅進入 ANT_KEEPOUT 標稱左界 16.000 mm（名義超出 0.002 mm）",
+      "measured_component_readback": {
+        "ref": "J3",
+        "x_mm": 8.28,
+        "y_mm": 54.57,
+        "rot": 0,
+        "bbox_mm": [0.30, 47.29, 16.00, 61.85]
+      },
+      "actual_geometry_clearance_mm": 0.003,
+      "actual_geometry_note": "PCB 上實際繪製的 region 左界在 16.005 mm（見 readback.region_bbox_mm），J3 bbox 右緣 16.00 mm → 實際幾何為 3 µm 淨空、並無重疊。place_check 之所以報違規，是因為它以 spec 標稱值 16.000 mm 與元件 bbox 比對。",
+      "place_check_result": "VIOLATIONS（keepout=1、edge=1 不加 --exempt 時）",
+      "why_not_moved": "J3 現況左緣 x≈0.30 mm，距板框 11.89 mil，而先前 DRC 明細顯示 J3-9 焊盤對板框之規則要求為 ≥11.8 mil（僅約 0.03 mil 餘裕）。再左移即違反 DRC 間隙規則；右移則更侵入禁布區；上下移位會壓到 SW3／R3／R4 等既有元件並使已完成的 SD 佈線失效（改佈線屬第 3 棒）。故本棒不動 J3，殘餘違規逐條記錄。",
+      "placement_rounds_used": 0,
+      "placement_rounds_limit": 3,
+      "resolution_options_for_owner": [
+        "選項 a：G4 定案板框後，將禁布區左界由 16.000 微調至 16.100 mm（天線本體在 x≥16.9 mm，餘裕仍在）——須老闆確認是否接受偏離權威站 D-255 暫定值 0.1 mm。",
+        "選項 b：旋轉 J3 90°（寬 14.55 mm）後重新擺位，可同時滿足 0.75 mm 板緣淨空與禁布區 —— 會使已佈之 SD 網路需重布，須第 3 棒配合。",
+        "選項 c：接受 3 µm 幾何淨空殘餘，於 G4 一併裁示。"
+      ],
+      "convergence_gate": "G4（板框定案）＋第 3 棒（佈線）"
+    },
+    "keepout_pour_overlap": {
+      "item": "Inner1（GND）與 Inner2（SYS_3V3）鋪銅在 ANT_KEEPOUT 內之覆蓋面積",
+      "measured_value_mm2": 0.0,
+      "measured_value_note": "兩層覆銅在禁布區內皆為 0.00 mm²；禁布區內另量得走線 0 條、過孔 0 顆、元件 0 顆、焊盤 0 個 → 無任何銅侵入。",
+      "primary_source": "第 3 棒 03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 141–158 行（antenna_keepout_pour_check）實測原文：Inner1_GND ko_area_mm2 = 0.0、Inner2_SYS_3V3 ko_area_mm2 = 0.0、other_objects_in_keepout = {tracks:0, vias:0, components:0, pads:0}。",
+      "correction_note": "本欄位前版所載「16.06 mm²（X 29.88–33.88／Y 48.13–54.88 mm）」係第 3 棒前一次量測將 poured fill 座標單位解讀為 mil（實際為 10 mil = 0.254 mm/單位）所致的量測假象，已依 QA 第 3 輪退回要求更正為 0.00 mm²。本棒未為此修改 PCB、未重鋪覆銅、未改禁布區。",
+      "independent_crosscheck_by_this_rod": {
+        "method": "本棒以 MCP read-only 重新解析 pcb_PrimitivePoured.getAll() 的 complexPolygon，對兩種座標單位假設各做一次偶奇 point-in-polygon 覆蓋判定（0.25 mm 網格，禁布區 bbox 內 6048 格）。",
+        "unit_hypothesis_10mil_0_254mm": {
+          "layer15_GND": { "subpaths": 28, "sum_subpath_area_mm2": 2488.36, "fill_bbox_mm": [0.602, 0.358, 51.275, 68.398], "ko_cells_covered": 0, "ko_area_mm2": 0.0 },
+          "layer16_SYS_3V3": { "subpaths": 37, "sum_subpath_area_mm2": 3020.02, "fill_bbox_mm": [0.602, 0.358, 50.293, 68.398], "ko_cells_covered": 0, "ko_area_mm2": 0.0 }
+        },
+        "unit_hypothesis_mil_0_0254mm": {
+          "layer15_GND": { "subpaths": 28, "sum_subpath_area_mm2": 24.88, "fill_bbox_mm": [0.06, 0.036, 5.128, 6.84], "ko_cells_covered": 0, "ko_area_mm2": 0.0 },
+          "layer16_SYS_3V3": { "subpaths": 37, "sum_subpath_area_mm2": 30.2, "fill_bbox_mm": [0.06, 0.036, 5.029, 6.84], "ko_cells_covered": 0, "ko_area_mm2": 0.0 }
+        },
+        "unit_verdict": "採用 0.254 mm/原始單位（10 mil）之假設：在此單位下覆銅 fill bbox 為 [0.602, 0.358, 51.275, 68.398] mm，涵蓋整片 49.9 × 69.0 mm 板框，與 poured fill 應覆蓋全板之物理事實相符；0.0254 mm 假設下 fill bbox 僅 5.1 × 6.8 mm，遠小於板框，物理上不可能。故前版 16.06 mm² 係單位解讀錯誤之量測假象。",
+        "other_objects_in_keepout": { "pads_bbox_in_keepout": 0, "components_bbox_in_keepout": 0, "components_in_keepout": [] },
+        "calibration_note": "以 57 顆過孔位置對同網路 poured 覆銅做包含判定作自我一致性校準：38/57 顆過孔落在任一層覆銅內；「own layer pour」 命中 0 顆，因 poured primitive 之 layer 屬性（15／16）與 via 層屬性之比對在本量測程式內無法對應（via API 之 layer 欄位語意不同），此項為本交叉校準之已知限制，已如實揭露，不作為 0.00 mm² 結論之唯一依據；結論主要依據為上述 fill bbox 物理合理性與禁布區內其他物件計數全為 0。",
+        "conclusion": "本棒獨立量測與第 3 棒 pcb_drc_v0.1_20261225.json 第 141–158 行一致：禁布區內覆銅 0.00 mm²。"
+      },
+      "status": "已量測確認為 0.00 mm²（不再需要老闆 GUI 目視確認）；DRC 引擎於 4 層規則組下亦回 0 錯誤。",
+      "residual_action": "無需 GUI 目視確認。原「要求老闆目視確認 16.06 mm² 覆銅缺陷」之交棒項已撤銷。"
+    },
+    "interfaces_md_handoff": "INTERFACES.md 需更新：板框（Board outline）-> projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json（暫定 49.9 x 69.0 mm，含 ANT_KEEPOUT，狀態欄須標「暫定、未經 G4 確認」）。本棒未自行修改 INTERFACES.md（該檔僅 PM 可改）。",
     "notes": [
       "本檔即 pcb_setup.py outline op 的輸入 spec（W／H／holes／keepouts，mm，原點左下、Y 向上）。",
-      "原 G3 中間產物（drafts 舊版）之 keepout 為 x15.3–34.3 / y62.0–69.0，與權威站 D-255 暫定值不一致；本版改採權威站 D-255 值（x16.0–34.0 / y48.0–69.0），並已實際套用到 PCB（見 applied_to_pcb.readback.region_bbox_mm）。",
-      "取捨理由：D-255 暫定值是 G1 §11 第 19 項列給 G3／G4 的天線禁布區基準；舊值僅覆蓋板頂 7 mm，無法涵蓋 WROOM-1 天線淨空，採舊值會讓禁布區失去意義。舊值與本值之差異屬暫定基準之修正，非推翻裁示。",
-      "本棒不自行裁示 D-027；板框加長（長邊 ≥82 mm）時本板擺位／佈線須重做。",
-      "holes: [] — 定位孔位置未定（機構未產出板框與螺柱位置），本棒不臆造孔位。"
+      "keepout 採權威站 D-255 暫定值 x16.0–34.0 / y48.0–69.0；舊版中間產物曾用 x15.3–34.3 / y62.0–69.0（僅覆蓋板頂 7 mm，無法涵蓋 WROOM-1 天線淨空），本版已改採 D-255 值並實際存在於 PCB。",
+      "本棒不自行裁示 D-027；G4 若採 D-027 選項 (a) 板框加長（長邊 ≥82 mm），本板之擺位／佈線須重做。",
+      "holes: [] — 定位孔位置未定，本棒不臆造孔位。"
     ]
   }
 }

@@ -46,18 +46,34 @@ checks = {
         "redo_g3_step3_keepout_pour_recheck_20251225.md" in new,
     "step 3 has its OWN acceptance criteria":
         "本棒＝第 3 棒補測" in new,
-    "step 4 refuses both hard-coded values":
-        "不准寫死 16.06 也不准寫死 0.00" in new,
-    "step 4 names the PM verification file":
-        "todo_qa3_verify_20251225.md" in new,
+    "step 3's re-measurement is recorded as DONE (19:1x)":
+        "本棒的補測已完成並定案" in new,
+    "step 4 writes the settled 0.00 figure":
+        "本棒照 0.00 mm² 寫" in new,
+    "step 4 must not present 16.06 as a real defect":
+        "16.06 是量測假象" in new,
+    "step 4 names the PM verification files":
+        ("todo_qa3_verify_20251225.md" in new
+         and "todo_pour_scale_correction_20261225.md" in new),
     "the PM override of the QA reason is present":
         "【PM 覆寫" in new,
+    "the override now UPHOLDS the QA demand":
+        "QA 這條理由要求把 16.06 mm² 改為 0.00 mm² 是成立的，照做" in new,
     "QA baton checks the three-way consistency":
         "antenna_keepout_pour_check" in new,
     "QA is told not to pick a number":
         "不得自行選定任一數值" in new,
-    "the stale 'change all to 0.00' demand is overridden":
-        "前提已被獨立查證為不成立" in new,
+    "the stale 'premise disproved' wording is gone":
+        "前提已被獨立查證為不成立" not in new,
+    "QA is told the accepted evidence citation format":
+        "QA 報告的證據寫法" in new,
+    "step 2 is told about the qa4 fixes":
+        "qa4_three_fixes_20261225.md" in new,
+    "step 4 is told about the qa4 fixes":
+        "qa4_three_fixes_20261225.md" in new,
+    "the qa4 instruction file exists on disk":
+        (ROOT / "projects" / "barcode-scanner-ms7a37" / "logs" / "dispatch"
+         / "qa4_three_fixes_20261225.md").exists(),
 }
 bad = []
 for k, v in checks.items():

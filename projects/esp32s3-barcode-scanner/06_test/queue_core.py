@@ -682,25 +682,32 @@ G3_PM_QA_FIXES = (
     "   **但其中『禁布區覆銅 16.06 mm²』這一個數字，以第 3 棒本次補測的結果為準**"
     "（第 3 棒另有一份專門的補測指示："
     "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md）。"
+    "**2026-12-25 19:1x 更新：第 3 棒的補測已完成，數值已定案為 Inner1（GND）0.00 mm²／"
+    "Inner2（SYS_3V3）0.00 mm²**"
+    "（來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check）。"
+    "**所以本棒照 0.00 mm² 寫。**"
     "專案裡原本有兩個互相矛盾的量測結果（0.00 與 16.06），"
-    "PM 查證後把裁決交給第 3 棒做一次可判偽的新量測（附自我一致性判準 1–4）。"
-    "**所以禁布區覆銅那個數字，第 3 棒量到多少你就寫多少**，並照 §7 U-22 的五欄如實寫出"
+    "成因是 poured fill（單位 10 mil）與禁布區 region（單位 1 mil）兩種 primitive 的"
+    "座標尺度被混用；第 3 棒以「同網路過孔是否落在自己的覆銅內」這個與板面內容無關的"
+    "校準基準裁定（0.254 mm/unit 下 13/13 命中、0.0254 mm/unit 下 0/13 命中）。"
+    "**16.06 是量測假象，不得當成真實缺陷寫進交付物。**"
+    "照 §7 U-22 的五欄如實寫出"
     "（項目／原因／影響／收斂關卡／需老闆裁示）。"
-    "**不管數字是 16.06 還是 0.00，都不准把它寫成已解決／可接受／不影響**，"
+    "**不准把禁布區覆銅寫成已解決／可接受／不影響**，"
     "也不准用頂點數或 DRC 0 作為沒有侵入的依據；"
-    "另外『引擎的 NO_POURS 是否真的檢查內層 poured』這點仍要列為待確認。\n"
+    "另外『引擎的 NO_POURS 是否真的檢查內層 poured』這點仍要列為待確認（U-22）。\n"
     "   **本棒不重跑任何量測、不動板子**：禁布區覆銅的數值直接引用第 3 棒本次補測的"
     "`antenna_keepout_pour_check` 結論與其原始座標。\n"
     "9. **2026-12-25 17:0x QA 第 3 輪（qa3）2 條——PM 已獨立複驗，處理方式如下**"
-    "（PM 複驗檔：projects/barcode-scanner-ms7a37/logs/verify/todo_qa3_verify_20251225.md）：\n"
-    "   (1) **qa3 第一條（要求把 16.06 全部改為 0.00）——本輪不採用其修法**。"
-    "PM 查證：QA 的前提「poured fill 座標單位是 10 mil 而非 mil」不成立——"
-    "同一份 pcb_drc 檔內 pour 覆蓋 bbox [0.75,0.50,49.25,68.25] mm 與面積 "
-    "2356.81／2543.69 mm² 只有 mil 才成立；禁布區 region 多邊形 630.2362 mil = 16.008 mm "
-    "也對上 D-255 標稱。且 QA 自稱的「3.937 倍」與「10 mil／mil = 10 倍」不自洽；"
-    "扣孔洞環只能減少面積、不可能把 16.06 變成 0.00。"
-    "**所以那個數字不是 0.00 也不是 16.06 寫死，而是等第 3 棒本次補測的結果**"
-    "（見上方第 8 點）。\n"
+    "（PM 複驗檔：projects/barcode-scanner-ms7a37/logs/verify/todo_qa3_verify_20251225.md；"
+    "PM 自我更正紀錄：projects/barcode-scanner-ms7a37/logs/verify/"
+    "todo_pour_scale_correction_20261225.md）：\n"
+    "   (1) **qa3 第一條（要求把 16.06 全部改為 0.00）——成立，本棒照它做。**\n"
+    "**2026-12-25 19:1x PM 更正**：PM 17:0x 曾覆寫說這條理由的前提不成立"
+    "（主張 poured fill 座標單位是 mil 而非 10 mil），**那個判斷是錯的**。"
+    "第 3 棒補測已裁定 poured fill 的 complexPolygon 單位是 10 mil、禁布區 region 單位是 1 mil，"
+    "QA 第 3 輪對單位的主張是對的，16.06 才是混用兩種尺度造成的量測假象。"
+    "**因此本棒把 16.06 mm² 改為 0.00 mm²，並保留 §7 U-22（NO_POURS 涵蓋範圍待確認）。**\n"
     "   (2) **qa3 第二條（工作日誌宣稱已加註 D-039 但未落實）——成立，本棒要處理**。"
     "PM 複核：`pcb_s2_place_stackup_v0.1_20251225.md` 全文只有 244 行（無第 249 行）、"
     "D-039 僅出現於第 10 行清單、第 30 行仍是「→ 銅層 4 層已落實（D-021）」、"
@@ -805,7 +812,14 @@ GATE_WORK_STEPS = {
              "**本棒範圍限制**：本棒只做「擺件、板框、keep-out 與層堆疊」三個交付物。\n"
              "上方『QA 退回的理由』與 PM 修正段落是給**第 4 棒**的，本棒不要改最終報告 pcb_v0.1_*.md、"
              "不要加 §11、不要算 R16 發熱功率、不要產 PNG。\n"
-             "本棒另要寫工作日誌 logs/worklog/g3_work2_place_stackup_20251225.md。\n"),
+             "本棒另要寫工作日誌 logs/worklog/g3_work2_place_stackup_20251225.md。\n"
+             "**2026-12-25 19:5x（QA 第 4 輪）**：本棒有兩條 QA 退回要處理——"
+             "禁布區殘餘未解項的口徑要與最終報告 U-22 一致（0.00 mm² 已定案但 NO_POURS 待確認，"
+             "不得寫成『已消除／已撤銷／無需 GUI 確認』），"
+             "以及引用 pcb_drc 的行號要從 141-158 改成 152-304。"
+             "**完整指示請用 read_file 讀過**："
+             "projects/barcode-scanner-ms7a37/logs/dispatch/qa4_three_fixes_20261225.md"
+             "（其中 4d 內層銅厚是第 4 棒的事，本棒不要動）。\n"),
          "todo": (
              "1. 層堆疊依 D-021：pcb_setup.py layers --copper 4；rules --name \"JLCPCB Capability(Multiple Layers Board)\"。\n"
              "   兩支都用 terminal 跑 pcb_setup.py，不要用 MCP invoke：easyeda-guard 會擋掉含「JLCPCB」的程式碼"
@@ -891,12 +905,21 @@ GATE_WORK_STEPS = {
              "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"
              "**10. 補測（本棒必做，其他步驟照上）**："
              "專案裡對『禁布區內內層覆銅覆蓋面積』有兩個互相矛盾的量測結果——"
-             "第 3 棒 16:38 重跑版說 0.00 mm²、第 4 棒獨立量測說 Inner2 = 16.06 mm2。"
-             "PM 已查證 16.06 那一版的單位前提（座標單位是 mil 而非 10 mil）有問題，"
-             "但本棒必須做一次**可判偽的新量測**來裁決，不能由 PM 在文件上仲裁。"
-             "**請用 read_file 完整讀過這份補測指示**（路徑見下方『補測指示檔』），"
-             "它列了要記錄的原始座標、必須通過的自我一致性判準 1–4、"
-             "以及交付物該怎麼寫。**量到多少寫多少，不得為讓兩份交付物一致而回填任一數值。**\n"),
+             "第 3 棒 16:38 重跑版說 0.00 mm²、第 4 棒獨立量測說 Inner2 = 16.06 mm2。\n"
+             "**2026-12-25 19:1x 更新：本棒的補測已完成並定案——Inner1（GND）0.00 mm²／"
+             "Inner2（SYS_3V3）0.00 mm²。**"
+             "成因是 poured fill（單位 10 mil）與禁布區 region（單位 1 mil）兩種 primitive 的"
+             "座標尺度被混用；裁定用的是與板面內容無關的校準基準"
+             "（「同網路過孔是否落在自己的覆銅內」：0.254 mm/unit 下 13/13 命中、"
+             "0.0254 mm/unit 下 0/13 命中）。"
+             "PM 17:0x 曾判斷 QA 的單位前提不成立，**該判斷已更正**"
+             "（更正紀錄：projects/barcode-scanner-ms7a37/logs/verify/"
+             "todo_pour_scale_correction_20261225.md）。\n"
+             "**本棒本輪的工作**：確認 {pcb_drc} 的 antenna_keepout_pour_check 仍載明"
+             "該結論與原始座標與判準 1–4（若已載明，勿重做量測）；"
+             "確認 {pcb_s3_routing_drc} 的禁布區那一節與 0.00 一致、"
+             "且**保留 NO_POURS 涵蓋範圍待確認那一段**（不可寫成已無侵入）。\n"
+             "**量到多少寫多少，不得為讓兩份交付物一致而回填任一數值。**\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
                      "json_num": ["raw_stdout.summary.total", "ratlines.total",
                                   "raw_stdout_copper_pour.pour_count",
@@ -927,7 +950,14 @@ GATE_WORK_STEPS = {
              "本棒要改的檔案：pcb_v0.1_20251224.md（加 §11、改 R16 算式與結論）、"
              "pcb_s2_place_stackup_v0.1_20251225.md（加註 D-039 已完成四層實體堆疊）、"
              "以及本棒的工作日誌 logs/worklog/g3_work4_rf_power_report_20251225.md。\n"
-             "**R16 的算式照 PM 修正段落寫，不要照抄 QA 的 reasons 原文**（QA 建議的修法本身也是錯的）。\n"),
+             "**R16 的算式照 PM 修正段落寫，不要照抄 QA 的 reasons 原文**（QA 建議的修法本身也是錯的）。\n"
+             "**2026-12-25 19:5x（QA 第 4 輪 qa4）**：本棒另有一條要處理——"
+             "最終報告的內層銅厚判定未如實揭露（內層 0.59843 mil＝0.5 oz，"
+             "不得判成『符合 1 oz』，D-021 銅厚只能對外層成立），"
+             "§7 未驗證表要新增 U-23（五欄齊全）。"
+             "**完整指示請用 read_file 讀過**："
+             "projects/barcode-scanner-ms7a37/logs/dispatch/qa4_three_fixes_20261225.md"
+             "（其中 4e／4f 是第 2 棒的事，本棒不要去改那三個檔）。\n"),
          "todo": (
              "1. 從 EasyEDA 讀回實測值（invoke 讀 PCB 物件，不得用估計值），寫進 {pcb_rf_power}：\n"
              "   rf.keepout_mm.{x1,y1,x2,y2}、rf.objects_in_keepout（禁布區內走線／過孔／鋪銅／元件數）、"
@@ -1045,16 +1075,42 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                 "\"result\": \"ok\"。\n"
                 "  c. 報告中「禁布區覆銅侵入的數值」至少要出現在 §4、§5.1、§6.4、§7 四處，"
                 "**且該數值必須與第 3 棒本次補測的 antenna_keepout_pour_check 一致**"
-                "（若第 3 棒量得 16.06 就寫 16.06，量得 0.00 就寫 0.00；"
-                "**不准寫死 16.06 也不准寫死 0.00**）。\n"
+                "（**2026-12-25 19:1x 更新：第 3 棒補測已定案為 Inner1（GND）0.00 mm²／"
+                "Inner2（SYS_3V3）0.00 mm²，所以本輪一律寫 0.00 mm²**；"
+                "16.06 是 poured fill 與 region 兩種 primitive 座標尺度混用造成的量測假象，"
+                "不得當成真實缺陷寫進交付物；"
+                "同時 §7 的 U-22 必須保留，不得因為數值是 0.00 就把「已無侵入」寫成結論）。\n"
                 "  d. §5.2 與 §8 D-018 的結論要改成「待確認」，不是「符合」。\n"
                 "  e. §7 要有 U-21 與 U-22 兩列且五欄齊全；§11 要有 J3 殘餘違規的交棒說明。\n"
                 "  f. **不得把禁布區覆銅侵入寫成已解決／可接受／不影響**；"
-                "不得用頂點數或 DRC 0 作為沒有侵入的依據。\n")
+                "不得用頂點數或 DRC 0 作為沒有侵入的依據。\n"
+                "  g. **驗收 JSON 的寫法限制**：本機的 `python3 -c` 會被拒／等待批准，"
+                "4.5 分鐘沒人按就會中止這一棒（2026-12-25 18:5x 實測，G3-work-27 就是這樣死的）。"
+                "要檢查 pcb_rf_power_v0.1_20261225.json 或 pcb_parity_final_v0.1_20261225.json 的"
+                "欄位，**請用 read_file 讀該 JSON 再逐條比對**，不要用 python3 -c、"
+                "不要用 pl(){...}、不要用 for-loop 管線。\n")
         for k, v in absolute.items():
             todo = todo.replace("{" + k + "}", v)
+        # 2026-12-25 19:2x (PM): relay_queue puts the RAW QA reasons from
+        # the state file in FRONT of the step prompt (relay_queue.py:1188:
+        # "...請先讀 PM 的本關計畫..." + redo + "\\n\\n" + sp["prompt"]),
+        # and that text cannot be removed from the runner. The PM's
+        # correction therefore has to be INSIDE sp["prompt"], and it has
+        # to be at the very TOP of it: on 2026-12-25 19:1x the step-4
+        # prompt carried the correction at offset 10715 while the raw
+        # demand "把 16.06 mm² 全部改為 0.00" sat at offset 571, so the
+        # agent read the raw demand first.
+        # The preamble below is the PM's ruling for this step, placed
+        # before everything else in the step's own prompt.
+        preamble = ""
+        if my_reasons:
+            preamble = (
+                "【PM 裁決（先讀這段，再讀下面任何 QA 退回理由）】\n"
+                + _pm_step_preamble(project, gate, d["key"], my_reasons)
+                + "\n\n")
         prompt = (f"【第 {i}/{len(defs)} 棒：{d['label']}。只做這一棒的事，做完就結束；下一棒由佇列另外派】\n\n"
-                  f"專案：{project}\n"
+                  + preamble
+                  + f"專案：{project}\n"
                   "這一棒要產出（完整絕對路徑，缺一就算失敗；全部在 03_pcb/drafts/，"
                   "直接用 write_file 寫，不要複製或搬到別的目錄）：\n"
                   + "".join(f"- {ROOT / p}\n" for p in mine)
@@ -2618,6 +2674,39 @@ def build_gate_request(project: str, gate: str) -> dict:
                 "（i）**qa3 第二條**：工作日誌是否已刪除未落實的 D-039 加註宣稱、"
                 "是否不再引用「pcb_s2_place_stackup 第 30／249 行」；"
                 "若仍寫 D-039 狀態，是否有註明該加註不在 pcb_s2_place_stackup 檔內。\n")
+    # 2026-12-25 19:5x (PM): the QA baton rejected the qa4 reports twice
+    # with "「1a. ...」判 pass，但 evidence 沒有寫讀過的檔案絕對路徑與行號".
+    # The runner's evidence rule (relay_queue.py: EVIDENCE_PATH_RX +
+    # EVIDENCE_LINE_RX) wants a path AND a line marker; the qa4 reports
+    # wrote "…/pcb_parity_v0.1_20261224.json 53 行 5193B", i.e. a line
+    # COUNT ("53 行") and not a line NUMBER ("第 53 行"), so the regex
+    # did not match and the whole report was thrown away twice.
+    # The runner is protected, so the fix goes here: tell the QA agent,
+    # in the task text it already receives, the exact citation format
+    # the runner accepts.
+    work += (
+        "\n\n**【QA 報告的證據寫法（2026-12-25 19:5x PM 補充，照這格式寫才會被接受）】**\n"
+        "上一輪（qa4）你們兩次寫的報告都被佇列退回，錯誤原文是：\n"
+        "「1a. 任務要求的 13 個產出檔全部存在且非空」判 pass，"
+        "但 evidence 沒有寫讀過的檔案絕對路徑與行號。\n"
+        "原因是 evidence 寫成了「…/pcb_parity_v0.1_20261224.json 53 行 5193B」——"
+        "這是**行數**，不是**行號**。佇列的檢查規則（relay_queue.py 的 "
+        "EVIDENCE_PATH_RX 與 EVIDENCE_LINE_RX）要求同時有：\n"
+        "  (1) 一個以 /home/alex_chiang/ 開頭的完整絕對路徑；\n"
+        "  (2) 一個行號標記，格式必須是下列之一：\n"
+        "      「第 53 行」「第 20-25 行」「第 20、89、104 行」"
+        "「…/x.json:15」「…/x.md:44」「L15」「line 15」\n"
+        "**「53 行」「行數 53」「5193B」都不算行號標記。**\n"
+        "正確寫法範例（照抄這個格式）：\n"
+        "  「/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/"
+        "03_pcb/drafts/pcb_v0.1_20261224.md 第 55 行、第 372 行："
+        "內層銅厚寫成『符合 1 oz』」\n"
+        "  「/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/"
+        "03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 268 行：ko_area_mm2 = 0.0」\n"
+        "判「檔案存在且非空」時，除了路徑，**另外補一句有行號的引用**"
+        "（例如該檔第 1 行的標題行、或第 5 行的第一個欄位），"
+        "不要只給行數與位元組。\n"
+        "**其餘檢查規則照原樣，不要為了通過而放寬判準。**\n")
     stage = {
         "gate": gate,
         "owner_profile": owner,
@@ -2739,40 +2828,102 @@ def _pm_override_qa_reason(text: str) -> str:
     """Replace a QA reason whose premise the PM checked to be wrong.
 
     2026-12-25 17:0x (PM). QA round 3 demanded that every "16.06 mm2"
-    be changed to "0.00 mm2" because it believed the fill coordinate
-    unit was 10 mil rather than mil. The PM checked that premise against
-    the project's own records and it cannot be right (the pour bbox and
-    areas in the SAME file only work in mil; the keep-out region polygon
-    measured independently by step 4 lands on the D-255 nominal in mil;
-    and QA's own "3.937x" contradicts "10 mil / mil = 10x"). A reason
-    that tells step 4 to hard-code a number must not reach the step as
-    it stands - the owner has to be able to see the conflict, and the
-    step must measure instead.
+    be changed to "0.00 mm2". The PM then overrode that reason, arguing
+    that the fill coordinate unit was mil rather than 10 mil.
+
+    2026-12-25 19:1x (PM). THE OVERRIDE WAS WRONG and is replaced.
+    The step-3 falsifiable re-measurement settled it with a
+    board-independent criterion (do same-net vias fall inside their own
+    pour?): at 0.254 mm/unit 13/13 same-net vias are inside their own
+    pour, at 0.0254 mm/unit 0/13 are. So the pour's complexPolygon unit
+    IS 10 mil, and QA round 3's demand (change 16.06 -> 0.00) was
+    RIGHT. The two mutually exclusive figures came from mixing the two
+    primitives' scales: pour = 10 mil, region = 1 mil.
+    See logs/verify/todo_pour_scale_correction_20261225.md.
+
+    So the override no longer says "do not follow QA". It says: the
+    figure is now SETTLED at 0.00 mm2 by the step-3 re-measurement, QA
+    round 3's demand is upheld, the residual open item (NO_POURS engine
+    coverage for the inner pours) is what still needs the owner's eyes,
+    and the historical 16.06 figure must not be presented as a live
+    finding.
 
     The PM does not silently drop the reason: the override keeps the
-    original text and states, in front of it, that its premise was
-    checked and found wrong, and points at the brief that supersedes
-    it. The step then has both: the original demand (visible) and the
-    correction (authoritative).
+    original text and states, in front of it, the correction, and points
+    at the brief that supersedes it. The step then has both: the original
+    demand (visible) and the correction (authoritative).
     """
-    if "全部改為 0.00 mm²" not in text and "0.00 mm²" not in text:
-        return text
     if "16.06" not in text:
         return text
     override = (
-        "【PM 覆寫：這條 QA 理由的前提已被獨立查證為不成立，本輪不得照它的修法做】"
-        "PM 查證：QA 主張 poured fill 座標單位是 10 mil 而非 mil——"
-        "但同一份 pcb_drc_v0.1_20261225.json 的 pour 覆蓋 bbox "
-        "[0.75,0.50,49.25,68.25] mm 與面積 2356.81／2543.69 mm² 只有 mil 才成立；"
-        "禁布區 region 多邊形 630.2362 mil = 16.008 mm 也對上 D-255 標稱；"
-        "QA 自稱的「3.937 倍」與「10 mil／mil = 10 倍」不自洽；"
-        "扣孔洞環只能減少面積、不可能把真實覆蓋面積變成 0。\n"
-        "**裁決：那個數字要由第 3 棒做一次可判偽的新量測決定**"
-        "（logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md，"
-        "附自我一致性判準 1–4）。"
-        "**數字以第 3 棒量到的為準，不准寫死 16.06 也不准寫死 0.00。**\n"
+        "【PM 覆寫（2026-12-25 19:1x 更正）：這條 QA 理由的前提已經查清，"
+        "本輪照它做，但數值以第 3 棒的可判偽補測為準】\n"
+        "PM 更正自己 17:0x 的判斷（先前那版覆寫說 QA 的前提不成立，**那是錯的**）："
+        "第 3 棒以「同網路過孔是否落在自己的覆銅內」這個與板面內容無關的校準基準裁定——"
+        "0.254 mm/unit 下 13/13 命中、0.0254 mm/unit 下 0/13 命中，"
+        "故 poured fill 的 complexPolygon 單位是 10 mil、禁布區 region 單位是 1 mil；"
+        "歷史上的 16.06 與 0.00 兩種互斥結論，來源就是把這兩種 primitive 的座標尺度混用。\n"
+        "**裁決：禁布區內 Inner1（GND）與 Inner2（SYS_3V3）的覆銅覆蓋面積皆為 0.00 mm²**"
+        "（來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check，"
+        "附自我一致性判準 1–4 與過孔包含校準）。"
+        "**因此 QA 這條理由要求把 16.06 mm² 改為 0.00 mm² 是成立的，照做。**\n"
+        "**但殘餘未解項不是「已無侵入」**：引擎 NO_POURS 對內層 poured 覆銅是否逐條生效"
+        "無法由 API 確認；0.00 只代表 API 讀回的 poured fill 多邊形裡禁布區無覆銅。"
+        "§7 U-22 必須保留（老闆於 EasyEDA 切 Inner2 層目視佐證規則涵蓋範圍），"
+        "§5.2 與 §8 D-018 的結論維持「待確認」。\n"
         "以下是 QA 的原文（僅供對照，不具權威性）：\n")
     return override + text
+
+
+def _pm_step_preamble(project: str, gate: str, step_key: str,
+                      reasons: list[str]) -> str:
+    """The PM's ruling for one work step, placed at the TOP of its prompt.
+
+    2026-12-25 19:2x (PM). relay_queue prepends the RAW QA reasons to
+    every step prompt and that text cannot be removed from the runner.
+    The PM's correction therefore has to live inside the step's own
+    prompt, and it has to come FIRST, or the agent reads the raw demand
+    before the correction (measured on 2026-12-25 19:1x: the raw demand
+    sat at offset 571, the correction at 10715).
+
+    What the preamble does:
+      * states the settled figure (0.00 mm2) and where it comes from;
+      * says the historical 16.06 figure was a unit-mixing artefact and
+        must not be presented as a live finding;
+      * keeps the residual open item (NO_POURS engine coverage) alive
+        and names it (U-22), so the step does not turn "0.00" into
+        "resolved";
+      * lists, per reason, the file it is about, so the step knows what
+        it owns;
+      * tells the step that the raw QA text that follows may contain a
+        earlier PM ruling that has since been corrected.
+    """
+    out = []
+    joined = "\n".join(reasons)
+    if "16.06" in joined:
+        out.append(
+            "1. **禁布區覆銅數值已定案：Inner1（GND）0.00 mm²、Inner2（SYS_3V3）0.00 mm²。**\n"
+            "   來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check"
+            "（第 3 棒的可判偽補測，附自我一致性判準 1–4 與「同網路過孔是否落在自己的"
+            "覆銅內」這個與板面內容無關的校準基準）。\n"
+            "   **PM 更正說明**：先前出現的 16.06 mm² 與 0.00 mm² 兩種互斥結論，"
+            "來源是把 poured fill（單位 10 mil）與禁布區 region（單位 1 mil）兩種 "
+            "primitive 的座標尺度混用。16.06 是量測假象，不是真實缺陷。\n"
+            "   **仍待確認、不可寫成已解決**：引擎 NO_POURS 對內層 poured 覆銅是否逐條"
+            "生效無法由 API 確認。§7 的 U-22 必須保留且五欄齊全；"
+            "§5.2 與 §8 D-018 的結論維持「待確認」；"
+            "**不得把禁布區覆銅寫成已解決／可接受／不影響**。\n")
+    # per-reason file ownership
+    out.append("2. **每一條 QA 退回理由屬於哪個檔案**（只有屬於本棒的才是本棒的工作）：")
+    for r in reasons:
+        first = r.strip().split("\n")[0]
+        out.append(f"   - {first[:160]}")
+    out.append(
+        "3. **本棒之後的段落裡可能還有 QA 原文**：那份原文是上一次 QA 退回時的說法，"
+        "若它與上面第 1 點的裁決衝突，**以第 1 點為準**（PM 已於 2026-12-25 19:1x "
+        "更正過一次自己的判斷，更正紀錄見 "
+        "projects/barcode-scanner-ms7a37/logs/verify/todo_pour_scale_correction_20261225.md）。")
+    return "\n".join(out) + "\n"
 
 
 def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
@@ -2813,16 +2964,81 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
         r"(?:請|應|必須|需要)(?:改寫|修正|改正|改|刪除|刪掉|更新|補)[^。\n]{0,120}?"
         r"([\w./-]+\.(?:md|json))")
 
-    def owner_of(text: str) -> str | None:
-        m = target_re.search(text)
-        cands = [m.group(1)] if m else []
-        cands += re.findall(r"([\w./-]+\.(?:md|json))", text)
-        for cand in cands:
-            base = Path(cand).name
+    # 2026-12-25 19:6x (PM): the qa4 reasons showed that "the first file
+    # mentioned" is not a usable rule. qa4's reason 1 (禁布區殘餘未解項)
+    # names BOTH step 2's files (pcb_s2_place_stackup, pcb_outline) and
+    # step 4's (pcb_v0.1, pcb_rf_power, g3_work4 worklog) and asks for
+    # both to be changed - routing it to one step left the other half
+    # unfixed. qa4's reason 2 (引用行號漂移) names pcb_drc_v0.1 first
+    # but only as the place the CORRECTED text lives ("被引用區塊實際位於
+    # ... 第 152-304 行"), and the files to fix are three step-2 files
+    # listed later. So the rule is now:
+    #   - a mention introduced by "實際位於" is EVIDENCE, not a target;
+    #   - a mention introduced by "可作為對照 / 已是正確寫法" is a
+    #     reference to already-correct text, not a target;
+    #   - the primary targets are the files named in the 修法 section;
+    #   - if the 修法 section names no target (it only refers back to
+    #     "上述七處"), fall back to the files listed in a defective
+    #     clause (仍寫 / 仍引用 / 不一致 / 矛盾 / 漂移 / 未如實);
+    #   - a reason may legitimately belong to SEVERAL steps.
+    evidence_re = re.compile(
+        r"(?:實際位於|實際在)\s*([\w./-]+\.(?:md|json))")
+    correct_re = re.compile(
+        r"(?:可作為對照|已是正確(?:寫法)?|正確寫法)")
+    defect_re = re.compile(
+        r"仍寫|仍引用|不一致|互相矛盾|矛盾|漂移|未如實|不實|寫錯|誤寫|缺")
+    mention_re = re.compile(r"([\w./-]+\.(?:md|json))")
+
+    def owners_of(text: str) -> list[str]:
+        """Every step that owns a file this reason asks to CHANGE."""
+        ev = set(evidence_re.findall(text))
+        cut = text.rfind("修法")
+        fix_part = text[cut:] if cut != -1 else ""
+        before_part = text[:cut] if cut != -1 else text
+
+        def step_of(rel: str) -> str | None:
+            base = Path(rel).name
             for d in defs:
                 if base in (names_per_step.get(d["key"]) or set()):
                     return d["key"]
-        return None
+            return None
+
+        def collect(part: str) -> set[str]:
+            """The steps owning the files this part asks to CHANGE.
+
+            A mention is skipped when it is only EVIDENCE ("實際位於
+            ...") or only a REFERENCE to already-correct text ("... 已是
+            正確寫法，可作為對照"). Both markers can sit on either side
+            of the file name, so the surrounding window is inspected.
+            """
+            out: set[str] = set()
+            for m in mention_re.finditer(part):
+                rel = m.group(1)
+                if rel in ev:
+                    continue
+                before = part[max(0, m.start() - 40):m.start()]
+                after = part[m.end():m.end() + 60]
+                if correct_re.search(before) or correct_re.search(after):
+                    continue
+                s = step_of(rel)
+                if s:
+                    out.add(s)
+            return out
+
+        primary = collect(fix_part)
+        if primary:
+            return sorted(primary)
+        # the 修法 section only referred back to earlier lists: take the
+        # files named in a defective clause before it
+        for clause in re.split(r"[。；;\n]", before_part):
+            if defect_re.search(clause):
+                got = collect(clause)
+                if got:
+                    return sorted(got)
+        return []
+    def owner_of(text: str) -> str | None:
+        owners = owners_of(text)
+        return owners[0] if owners else None
 
     out: dict[str, list[str]] = {"_all": []}
     for r in reasons:
@@ -2833,10 +3049,12 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
         # reason told step 4 to hard-code 0.00 mm2). The override keeps
         # the original text visible but puts the correction in front.
         text = _pm_override_qa_reason(text)
-        if owner is None:
+        owners = owners_of(text)
+        if not owners:
             out["_all"].append(text)
         else:
-            out.setdefault(owner, []).append(text)
+            for o in owners:
+                out.setdefault(o, []).append(text)
     return out
 
 
