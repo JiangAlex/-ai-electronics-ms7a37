@@ -1,0 +1,50 @@
+barcode-scanner-ms7a37: 補進老闆的理由 A 補充（§3.1/§8 D-007 兩處 0.17 mm）
+
+老闆 2026-12-25 16:3x 補充理由 A：事實表數值全部取自
+pcb_place_check_v0.1_20261225.json；必改處 A1～A8；§7 新增 U-21（place_check）
+與 U-22（禁布區覆銅）；§11 加交棒說明；禁止移動 J3、禁止重跑 place_check；
+驗收條件為報告不得再出現 x=8.15／15.88／0.17 mm／place_check 的 result ok。
+
+PM 獨立複驗（logs/verify/verify_owner_reason_a.py，rc=0）：老闆的事實全部屬實。
+  主 run（--edge 0.75 --exempt J3）：result=VIOLATIONS、keepout=[{ref J3,
+    keepout ANT_KEEPOUT}]、counts.keepout=1、edge=0
+  對照 run（additional_runs[0]，不加 --exempt）：result=VIOLATIONS、
+    edge=[{ref J3, margins_mm(left,bottom,right,top)=[0.3,47.29,33.9,7.15],
+    need 0.75}]、counts.edge=1、counts.keepout=1
+  → --exempt 只豁免 edge，keepout 不豁免（實測）
+  J3 讀回：x=8.28、y=54.57、rot=0、bbox=[0.3,47.29,16.0,61.85]（JSON 為
+    四捨五入值）；高精度值見 logs/worklog/g3_work2_place_stackup_20251225.md
+    第 96 行 bbox=0.302,47.295,16.002,61.845
+  禁布區 region 實測 bbox_mm=[16.005,47.997,34.003,69.003]、ruleType [2,6,5,7]
+  名義超出：16.002 − 16.000 = 0.002 mm（對 spec 標稱左界）
+  實際幾何淨空：16.005 − 16.002 = 0.003 mm = 3 µm → 與老闆所述一致
+  報告待改處確認：0.17 出現在第 114（§3.1 SD 分區 x0.17–15.9）、
+    146（§3.3 --exempt 理由）、353（§8 D-007）；第 192 行的 0.1727 mm 是
+    Inner1 線距量測值，非誤植，不需改
+  §7 現有最後一列確為 U-20，U-21／U-22 待加
+
+修正（projects/esp32s3-barcode-scanner/06_test/queue_core.py）：
+1. G3_PM_QA_FIXES 第 7 點 (1) 補上老闆新指出的兩處：§3.1 第 114 行的
+   SD 分區「x0.17–15.9」改為 x 0.30–16.00；§8 D-007 第 353 行改為
+   「左邊距 0.30 mm（< 0.75 mm，edge 已 exempt）；對禁布區名義超出
+   0.002 mm，見 §7 U-21」。並明寫驗收：報告全文不得再出現 x=8.15／15.88／
+   0.17 mm／place_check 的 "result": "ok"。
+2. QA baton 的驗收清單加 (g) 理由 A 項：錯值清除、§3.3 與 §10.1 為
+   VIOLATIONS／keepout 1、§3.3 有對照組 edge 1、§3.1 與 §8 D-007 已改、
+   §7 有 U-21／U-22 五欄齊全且 U-21 載明 0.002 mm／3 µm／G4／G5、
+   §11 有交棒說明、J3 不得被移動且 place_check 不得被重跑。
+3. owner_rulings.jsonl 追加老闆 16:3x 補充（logs/verify/
+   append_ruling_reason_a.py 寫入後讀回驗證）。
+
+驗證（logs/verify/，全 rc=0）：
+  verify_owner_reason_a.py    老闆的事實表與必改處複驗成立
+  calibrate_redo_instruction.py  雙向：好版必過（含理由 A 的 9 個片段與
+                             QA 的 7 個檢查點）、壞版必被擋
+  verify_g3_scoping / calibrate_g3_scoping / calibrate_json_rule /
+  calibrate_qa2_scoping / verify_owner_8_places / verify_gates_q_g3_1
+                             無回歸
+  tools/scripts/tests 57 passed / 4 failed（既有 eda_awake／easyeda_guard
+  失敗，與本次無關）
+
+8766 GUI 已重啟（PID 454866，16:32:50 啟動，晚於 queue_core.py mtime
+16:26:28），HTTP 200。
