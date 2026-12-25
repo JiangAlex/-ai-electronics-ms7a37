@@ -304,6 +304,7 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
   - D-021 的 4 層要求**維持不變**；被否決的是方案 2（改 2 層板）與方案 3（以 2 層規則組驗收）。
   - **agent 端不得自行改物理疊層或規則組**（API 受限，實測見
     `logs/dispatch/todo_stackup_4layer_inconsistency_20251225.md` 第二節）。GUI 操作由老闆本人執行。
+  - **✅ 老闆已於 2026-12-25 12:0x 完成 GUI 操作，PM 已實測驗收（見下方「老闆 GUI 操作後的驗收結果」）**。
   - **老闆操作完三步（物理疊層 4 層 → 規則組切 Multiple Layers Board → 存檔）後**，
     第 3 棒才可重跑 DRC 並驗收。**在此之前 G3 不可通過。**
   - 老闆操作 GUI 期間，agent 端不要同時對同一個 session 動手（會搶同一個 EasyEDA 文件）。
@@ -312,6 +313,38 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
   - **沒有任何銅箔鋪設（copper pour）**——D-021 規劃的 L2 Inner1 GND 平面與 L3 Inner2 電源平面都還沒鋪。
   - 這是第 3 棒原本工作範圍內的事，但兩次逾時都沒做到。**第 3 棒必須把 region 數量與各 region 用途寫進交付物**，
     否則鋪銅的工作會再次被漏掉。
+
+---
+
+## 老闆 GUI 操作後的驗收結果（PM 實測，2026-12-25 12:0x–12:19）
+
+### ✅ 三個驗收條件全部通過
+
+| 條件 | 結果 | 實據 |
+|---|---|---|
+| 1. 實體層堆疊存在且為 4 層 | **通過** | `getStackup()` 層序列：TOP → SUBSTRATE(3628 RC49% 8.6mil, 8.28346 mil, er 4.4) → **SIGNAL/Inner1 (0.59843 mil)** → SUBSTRATE(1.1mm H/HOZ Copper, 41.92913 mil, er 4.43) → **SIGNAL/Inner2** → SUBSTRATE(3628 RC49%) → BOTTOM。**4 銅層 + 3 介質** |
+| 2. 規則組已切 4 層 | **通過** | `getCurrentRuleConfigurationName()` = **"JLCPCB Capability(Multiple Layers Board)"**（原本是 Two Layers Board） |
+| 3. 已存檔 | **通過** | `PCB1.epcb2` mtime **2026-12-25T12:18:24**（原 05:35:54）。LAYER_PHYS ids 由 `[1,2,3,4,5,6,7,8,361]` → **`[1,2,3,4,5,6,7,8,15,16,361,362,363]`**（多了 Inner1=15、Inner2=16 與 Dielectric2/3）；Dielectric tokens 由 `['Dielectric1']` → `['Dielectric1','Dielectric2','Dielectric3']`；存檔內 `'Multiple Layers Board'` ×1、`'Two Layers Board'` ×0 |
+
+### 其他實測數據
+
+- **DRC（4 層規則組下）**：`{"total": 0, "by_category": {}, "clean": true}` → **0 錯誤**。
+  **這次是真的檢查過內層走線間隙**（2 層規則組時不會）。
+- **銅厚**：Top/Bottom = 1.37795 mil（1 oz）、Inner1/Inner2 = 0.59843 mil。
+- **總厚**：62.44881 mil = **1.5862 mm**（原 2 層為 1.6000 mm；略低 0.0138 mm，在 1.6 mm ±10% 內）。
+- **飛線**：0。**元件**：45。**走線**：608。**過孔**：57。
+- ⚠ **`getAllPhysicalStackingConfigurations()` 仍回 []、`getCurrentPhysicalStackingConfigurationName()` 仍回 None**。
+  這與「層堆疊已建成」並存 → 該 API 與 `getStackup()`／LAYER_PHYS 不是同一個概念，
+  **不能單憑它判斷 4 層未落實**。判定以 `getStackup()` + 存檔 LAYER_PHYS 為準（已交叉確認）。
+
+### ❌ 仍未完成：copper pour 為 0
+
+- `pcb_PrimitivePour.getAll()` → **0**、`pcb_PrimitivePoured.getAll()` → **0**、`pcb_PrimitiveFill.getAll()` → **0**
+- `pcb_PrimitiveRegion.getAll()` → 1（天線禁布區，`RuleType [2,6,5,7]`）
+- `pcb_PrimitivePolyline.getAll()` → 1（layer 11，w=10）
+- **D-021 的 L2 GND 平面與 L3 電源平面仍未鋪設。**
+
+→ 這是第 3 棒在本輪的**主要工作**（補鋪銅箔），並把量測寫進交付物。
 - **第 3 棒 04:43 那次（work-8）已把 DRC 修到乾淨，只差沒寫檔**（PM 於 08:35 實測確認）：
   - 該棒日誌：`ratlines = 0`、`DRC is clean (0 errors)`（多處，如 05:41:38、05:43:39）；
     USB_DP 已布線完成、J3 的間隙錯誤也已解決（用最小化 keep-out 偏移的方式）。

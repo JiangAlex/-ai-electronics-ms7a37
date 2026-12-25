@@ -628,12 +628,34 @@ GATE_WORK_STEPS = {
              "若老闆已完成 GUI 操作（本棒可在 status／stackup 讀回 4 層），"
              "則重跑 DRC 並確認 `rules` 已為 Multiple Layers Board。\n"
              "   **另外：全板 copper pour 的數量也要量**（`pcb_PrimitiveRegion.getAll()`）。"
-             "PM 於 2026-12-25 實測：全板只有 1 個 region（天線禁布區），**沒有任何 copper pour**——"
+             "PM 於 2026-12-25 09:12 實測：全板只有 1 個 region（天線禁布區），**沒有任何 copper pour**——"
              "D-021 的 L2 GND 平面／L3 電源平面尚未鋪設。交付物要寫出 region 數量與各 region 的用途。\n"
+             "9. **老闆已於 2026-12-25 12:18 完成 GUI 操作並存檔，PM 已實測驗收通過**：\n"
+             "   - 層堆疊＝4 銅層 3 介質（TOP / SUBSTRATE / Inner1 / SUBSTRATE / Inner2 / SUBSTRATE / BOTTOM）；\n"
+             "     內層銅厚 0.59843 mil、外層 1.37795 mil（1oz）、總厚 62.44881 mil = 1.5862 mm\n"
+             "   - 規則組＝`JLCPCB Capability(Multiple Layers Board)`（已不再是 Two Layers Board）\n"
+             "   - 存檔 `PCB1.epcb2` mtime 2026-12-25T12:18:24，LAYER_PHYS 已含 15/16 與 Dielectric2/3\n"
+             "   - **DRC 在 4 層規則組下重跑：0 錯誤**（這次有真的檢查內層走線間隙）\n"
+             "   **本棒因此只剩兩件事（不要再重跑自動佈線、不要重做層堆疊）**：\n"
+             "   a. **補鋪銅箔**：D-021 要求 L2=Inner1 GND 平面、L3=Inner2 電源平面，"
+             "目前 `pcb_PrimitivePour.getAll()`=0、`pcb_PrimitivePoured.getAll()`=0、`pcb_PrimitiveFill.getAll()`=0。"
+             "用 `pcb_PrimitivePolyline` 畫出 Inner1／Inner2 的板框外框再 `convertToPour()`（或用 API 直接建 pour），"
+             "綁定 GND／電源 net，鋪完後 `rebuildCopperRegion()`。**鋪完必須量 pour 數量並寫進交付物**。\n"
+             "   b. **寫交付物**：{pcb_drc} 必須重寫成 4 層規則組下的實測值，"
+             "且必須包含 `raw_stdout_physical_stackup`（含 copperLayersInStackup、dielectrics、totalThickness_mm）"
+             "與 `raw_stdout_status.rules`；"
+             "**另外必須有 `raw_stdout_copper_pour` 這個物件，含數值欄位 "
+             "`pour_count`（pcb_PrimitivePour.getAll() 的長度）、`poured_count`"
+             "（pcb_PrimitivePoured.getAll() 的長度），以及每個 pour 的 layer 與 net**"
+             "（欄位名要照抄，不要自己改）。"
+             "{pcb_s3_routing_drc} 要逐條交代層堆疊、規則組、pour 數量與 DRC 判讀。\n"
+             "   **DRC 已經是 0 錯誤，不要為了讓 DRC 有東西而故意製造錯誤或改動佈線。**\n"
              "8. 時間分配：佈線最多用掉一半的棒次時間；剩下的一半要拿來寫交付物。"
              "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
-                     "json_num": ["raw_stdout.summary.total", "ratlines.total"],
+                     "json_num": ["raw_stdout.summary.total", "ratlines.total",
+                                  "raw_stdout_copper_pour.pour_count",
+                                  "raw_stdout_copper_pour.poured_count"],
                      "json_nonempty": ["raw_stdout.summary",
                                        "raw_stdout_physical_stackup.copperLayersInStackup",
                                        "raw_stdout_physical_stackup.dielectrics",
