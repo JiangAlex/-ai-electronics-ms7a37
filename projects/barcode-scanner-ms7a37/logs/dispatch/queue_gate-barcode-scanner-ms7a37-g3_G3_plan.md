@@ -300,6 +300,43 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
   - 第 3 棒請**只做剩下這件事**：修掉這 3 個錯誤 + 必要的手動佈線，然後寫出
     `pcb_drc_v0.1_20261225.json`（`ratlines.total` 與 `raw_stdout`）與 `pcb_s3_routing_drc_v0.1_20261225.md`。
     **不要再重跑 30 分鐘的自動佈線**（前兩次棒3 各花了 60 分鐘全花在 auto-route 的輪詢上，最後被砍、零產出）。
+- **第 3 棒 04:43 那次（work-8）已把 DRC 修到乾淨，只差沒寫檔**（PM 於 08:35 實測確認）：
+  - 該棒日誌：`ratlines = 0`、`DRC is clean (0 errors)`（多處，如 05:41:38、05:43:39）；
+    USB_DP 已布線完成、J3 的間隙錯誤也已解決（用最小化 keep-out 偏移的方式）。
+    **它是被 60 分鐘上限殺掉，不是失敗**——05:43:55 `run.cancelled`，
+    距離寫交付物只差約 15 秒，`pcb_drc_v0.1_20261225.json` 與 `pcb_s3_routing_drc_v0.1_20261225.md` 都沒落盤。
+  - **PM 於 2026-12-25 08:35 實測板子現況**：
+    `status` → **tracks 608、vias 57、nets 37**
+    `drc` → **summary.total = 0、by_category = {}、clean = true**（rc=0）
+  - → **板上佈線與 DRC 都已經完成了。第 3 棒現在只做兩件事**：
+    1. **重跑一次 `pcb_setup.py drc` 與 `pcb_Document.getRatlines()`，把「此刻」的數值寫進交付物**
+       （DRC 0、ratlines 0 都要寫進去，並附完整原文）。
+    2. **寫出 `pcb_drc_v0.1_20261225.json` 與 `pcb_s3_routing_drc_v0.1_20261225.md`**。
+  - **絕對不要重跑 auto-route、不要重擺元件、不要重跑整輪 DRC 分析**：
+    板上已經是 clean 狀態，重跑只會浪費 60 分鐘再一次被砍。
+  - 若要寫 DRC 逐條判讀，請引用 04:43 那次的日誌
+    `logs/queue/gate-barcode-scanner-ms7a37-g3/09_G3-work-8.log`（內含修掉的那幾個錯誤的原始細節），
+    並說明「已修正」；不要假造沒量過的數值。
+  - **時間紀律**：這一棒沒有任何需要跑的長作業，**前 10 分鐘內就該把兩個檔寫出來**。
+- **⚠ DRC=0 是用錯的規則集驗的（D-021 未完全落實，待第 3 棒修）**：
+  - PM 於 2026-12-25 08:36 實測 `pcb_setup.py status`：
+    `copper: ["Top Layer", "Bottom Layer", "Inner1", "Inner2"]`（4 層 OK）、
+    `tracks: 608`、`vias: 57`、**`rules: "JLCPCB Capability(Two Layers Board)"`**。
+  - PM 實測 `pcb_setup.py rules --name "JLCPCB Capability(Multiple Layers Board)"` →
+    `before` 與 `after` **都是 Two Layers Board**、`verified: false`
+    → **規則集切換沒有生效**（04:43 那棒也發現同一件事，日誌 413／431／443 行）。
+  - **意義**：目前的 DRC 0 是在「兩層板」規則集下算的，**不是 D-021 要求的 4 層規則集**。
+    4 層規則集的間隙／線寬限制通常比 2 層嚴，**換成 4 層規則集後 DRC 可能會冒出新的錯誤**。
+  - 第 3 棒必須做的兩件事（順序不可顛倒）：
+    1. **先設成 4 層規則集並讀回確認**（`status` 的 `rules` 欄必須顯示
+       `JLCPCB Capability(Multiple Layers Board)`）。設不成就在交付物裡明寫
+       「規則集仍為 Two Layers Board，D-021 未完全落實」＋原因，**不准假裝已設好**。
+    2. **設成之後重跑一次 DRC**，用那次的數值當交付物數值。
+  - API 參考（`tools/vendor/easyeda-api/references/_quick-reference.md`，PCB_Drc 段）：
+    `getAllRuleConfigurations(includeSystem?)`、`getRuleConfiguration(name)`、
+    `overwriteCurrentRuleConfiguration(cfg)`、`saveRuleConfiguration(cfg, name, allowOverwrite?)`、
+    `setAsDefaultRuleConfiguration(name)`、`getCurrentRuleConfigurationName()`。
+    `pcb_setup.py rules` 走的路徑回 `verified: false`，所以要直接用上面這些 API。
 - **擺件最多 3 輪**（見 §3.1.1）：第 3 輪後仍有違規就停下、把殘餘逐條寫進
   `pcb_s2_place_stackup_v0.1_20261225.md`，不要重擺第 4 輪。try2 擺了 8 輪。
 - **量不到的項目不要填假值**：RF／Power 的數值必須是從 EasyEDA 讀回來的實測值；
