@@ -667,6 +667,13 @@ G3_PM_QA_FIXES = (
     "並把這項殘餘疑點列入 §7 未驗證表與 §11 交棒段落。**\n"
     "   **本棒只要改報告文字即可：上述數字都已經在 pcb_place_check_v0.1_20261225.json 與 "
     "pcb_drc_v0.1_20261225.json 裡，不需要重跑任何量測、不需要重查 EasyEDA。**\n"
+    "8. **2026-12-25 16:0x 老闆的退回修改指示檔（權威版）**：老闆已把上面兩條理由"
+    "擴寫成一份完整的修改指示，存放在 "
+    "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step4_keepout_pour_20261225.md。"
+    "**那份指示比本段落更權威**：它列出 8 處必改（含 §4.3 第 180 行、§4.4 補網格量測、"
+    "§5.2 第 212 行、§7 U-20 第 336 行、§8 D-018 第 346 行、pcb_rf_power JSON 第 140 行）、"
+    "§7 新增 U-21（place_check 殘餘違規）與 U-22（禁布區覆銅侵入 16.06 mm²）的五欄內容、"
+    "禁止事項、G4 待辦與驗收條件。**請以那份指示為準，本段落只作背景補充。**\n"
 )
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
@@ -852,6 +859,15 @@ GATE_WORK_STEPS = {
          "files": [("pcb_rf_power", "json"), ("pcb_parity_final", "json"), ("pcb", "md")],
          "worklog": "g3_work4_rf_power_report_20251225.md",
          "pm_fixes": True,
+         # 2026-12-25 16:0x (PM): the owner wrote a detailed correction
+         # instruction for this step (8 places to fix in the final report,
+         # two new rows U-21/U-22 in §7, what NOT to do, the G4 todo, and
+         # the acceptance criteria). The owner said: report, PCB and the
+         # queue state are all untouched by them. The instruction file is
+         # the authoritative brief for this step - it must be READ and
+         # followed, not paraphrased from here.
+         "redo_instruction": ("projects/barcode-scanner-ms7a37/logs/dispatch/"
+                              "redo_g3_step4_keepout_pour_20261225.md"),
          "only": (
              "**本棒就是負責修正 QA 退回 3 條的那一棒**（QA 3b／4b／4d），"
              "『QA 退回的理由』與下方 PM 修正段落都是給你的。\n"
@@ -930,6 +946,34 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
         if my_reasons:
             todo = todo + ("\n\n【QA 退回給本棒的理由（本棒必須逐條處理）】\n"
                            + "\n".join(f"- {r}" for r in my_reasons))
+        # 2026-12-25 16:0x (PM): the owner's correction instruction file.
+        # It is the authoritative brief for the step that owns it - the
+        # agent must READ the file, not work from a paraphrase here.
+        if d.get("redo_instruction"):
+            todo = todo + (
+                "\n\n**【老闆的退回修改指示檔——本棒必須先讀它，再照它做】**\n"
+                f"完整路徑：{ROOT / d['redo_instruction']}\n"
+                "這份指示是本棒的權威工作說明（含必改處清單、§7 新增列的五欄、"
+                "禁止事項、交給 G4 的待辦、驗收條件）。"
+                "**請用 read_file 完整讀過它**；它列出的行號是 15:23 版報告的行號，"
+                "你要以該版為基準去改。指示與本棒原有段落衝突時，以指示為準。\n")
+            # the owner's acceptance criteria, restated so the step does not
+            # have to remember them, and so QA can check them mechanically
+            todo = todo + (
+                "\n**驗收條件（老闆指定，QA 會逐條檢查）**：\n"
+                "  a. 第 4 棒四個檔（pcb_rf_power_v0.1_20261225.json、"
+                "pcb_parity_final_v0.1_20261225.json、pcb_v0.1_20261224.md、"
+                "logs/worklog/g3_work4_rf_power_report_20251225.md）全部要重寫，"
+                "mtime 晚於本棒開始時間。板子不動，parity 重跑一次即可，"
+                "結果須仍為 45／45、37／37。\n"
+                "  b. 報告全文不得再出現「0／339」「0 頂點」「無覆銅」作為禁布區的結論；"
+                "也不得再出現「x=8.15」「15.88」「0.17 mm」與 place_check 的 "
+                "\"result\": \"ok\"。\n"
+                "  c. 報告中「16.06」至少要出現在 §4、§5.1、§6.4、§7 四處。\n"
+                "  d. §5.2 與 §8 D-018 的結論要改成「待確認」，不是「符合」。\n"
+                "  e. §7 要有 U-21 與 U-22 兩列且五欄齊全；§11 要有 J3 殘餘違規的交棒說明。\n"
+                "  f. **不得把 16.06 mm² 寫成已解決／可接受／不影響**；"
+                "不得用頂點數或 DRC 0 作為沒有侵入的依據。\n")
         for k, v in absolute.items():
             todo = todo.replace("{" + k + "}", v)
         prompt = (f"【第 {i}/{len(defs)} 棒：{d['label']}。只做這一棒的事，做完就結束；下一棒由佇列另外派】\n\n"
@@ -2459,6 +2503,23 @@ def build_gate_request(project: str, gate: str) -> dict:
     # "second choice". The QA caught it and sent the gate back. Every
     # gate request must carry the owner's rulings and the QA reasons.
     work += _gate_rulings_and_reasons(project, gate)
+    # 2026-12-25 16:0x (PM): the QA baton must be able to CHECK the
+    # owner's acceptance criteria (8 places, U-21/U-22, no "0 vertices",
+    # 16.06 in §4/§5.1/§6.4/§7). They live in the owner's instruction
+    # file, so the QA baton gets the path to it too.
+    for _d in (GATE_WORK_STEPS.get(gate) or []):
+        if _d.get("redo_instruction"):
+            work += (
+                "\n\n**【老闆的退回修改指示檔——QA 要用它逐條驗收】**\n"
+                f"完整路徑：{ROOT / _d['redo_instruction']}\n"
+                "這份指示列出了本次退回的必改處、§7 新增列的五欄、禁止事項與驗收條件。"
+                "**請用 read_file 完整讀過它，然後逐條比對第 4 棒的交付物**："
+                "（a）8 處必改是否都改到位；（b）報告全文是否已無「0／339」「0 頂點」"
+                "「無覆銅」作為禁布區結論、是否已無「x=8.15」「15.88」「0.17 mm」"
+                "與 place_check 的 \"result\": \"ok\"；（c）「16.06」是否至少出現在"
+                "§4、§5.1、§6.4、§7；（d）§5.2 與 §8 D-018 的結論是否為「待確認」；"
+                "（e）§7 是否有 U-21 與 U-22 兩列且五欄齊全；"
+                "（f）報告是否把 16.06 mm² 寫成已解決或可接受。\n")
     stage = {
         "gate": gate,
         "owner_profile": owner,

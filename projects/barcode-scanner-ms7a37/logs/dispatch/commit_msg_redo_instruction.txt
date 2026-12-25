@@ -1,0 +1,67 @@
+barcode-scanner-ms7a37: 接老闆的 G3 第 4 棒退回修改指示（8 處、U-21/U-22、Q-G3-1）
+
+老闆 2026-12-25 寫了退回修改指示
+（projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step4_keepout_pour_20261225.md），
+並說明「報告、PCB 和佇列狀態我都沒動」。PM 把它接進 G3 第 4 棒。
+
+PM 獨立複驗（logs/verify/verify_owner_8_places.py，rc=0）：老闆列的 8 處
+全部成立，且引用的數字全部屬實。
+  §4.3 第 180 行：覆銅頂點 0（總 339 個頂點），殘餘 0
+  §4.4：只有線距量測，沒有禁布區覆銅網格量測（要補）
+  §5.1 第 208 行：禁布區內物件 0（…內層覆銅 poured fill 頂點 0／339）
+  §5.2 第 212 行：禁布區四項規則皆生效，區內無走線、無過孔、無元件、無覆銅
+  §6.4 第 278 行：禁布區覆銅侵入 0 頂點
+  §7 U-20 第 336 行：禁布區規則已排除天線區
+  §8 D-018 第 346 行：符合：禁布區四項規則生效、區內 0 物件
+  pcb_rf_power_v0.1_20261225.json 第 140 行：四項規則皆生效
+  報告仍含「x=8.15」「15.88」「0.17 mm」與 place_check 的 "result": "ok"
+  專案量測檔 pcb_drc_v0.1_20261225.json →
+  raw_stdout_copper_pour.antenna_keepout_pour_check 實載：
+    Inner1_GND  ko_cells_covered 0 / ko_area_mm2 0
+    Inner2_SYS_3V3 ko_cells_covered 257 / ko_area_mm2 16.06
+    ko_covered_bbox_mm [29.88, 48.13, 33.88, 54.88]
+    conclusion：殘餘疑點，判定為待確認
+  place_check 實測：main result=VIOLATIONS、keepout=[{ref J3, ANT_KEEPOUT}]、
+  counts.keepout=1、edge=0（--exempt J3）；不加 --exempt 的對照組
+  result=VIOLATIONS、edge=1、keepout=1、
+  edge[0]={ref J3, margins_mm(left,bottom,right,top)=[0.3,47.29,33.9,7.15],
+  need 0.75}
+
+修正（projects/esp32s3-barcode-scanner/06_test/queue_core.py）：
+1. GATE_WORK_STEPS["G3"] 第 4 棒新增 redo_instruction 欄位，指向老闆的
+   指示檔；build_work_steps 把它插進第 4 棒 prompt：給絕對路徑、要
+   read_file 完整讀過、指示與本棒原有段落衝突時以指示為準，並附老闆
+   指定的驗收條件（a～f）。**指示檔是權威，PM 修正段落降為背景補充**
+   （G3_PM_QA_FIXES 新增第 8 點明說這點）。
+2. QA baton 也拿到指示檔路徑，並列出它要逐條比對的 6 項驗收點。
+3. owner_rulings.jsonl 追加一筆老闆裁示（2026-12-25，8 處、U-21/U-22、
+   G4 待辦、禁止事項），讓每一棒都看得到。
+
+GATES.md（先備份到 logs/bak/GATES_before_u22_20261225.md）：
+  G3 列「待確認事項」新增 **Q-G3-1**：G3 能否帶著「Inner2（SYS_3V3）覆銅
+  侵入天線禁布區約 16.06 mm²（X 29.88–33.88／Y 48.13–54.88 mm，網格
+  估算）」這項未解問題批准？收斂關卡 G4，附 PM 建議（可帶此未解項批准）。
+  證據欄加列老闆的指示檔與 G4 交棒稿。狀態／批准人／批准日期未動。
+
+G4 交棒稿（logs/dispatch/todo_d040_layer_reassign_20251225.md）新增 §4.4
+「禁布區覆銅侵入（U-22）」：與 §4.1 內層重分配同批執行；先重鋪 Inner2
+覆銅再以同一網格法重量；量到 0 → 舊 fill 未更新、記錄結案；仍 >0 →
+NO_POURS 對內層未生效，另設禁布區或覆銅挖空再重量再重跑 DRC；交付物
+須載明「重鋪前 16.06 → 重鋪後 X」的對照與處置方式；不得只寫「0 頂點」
+或引用 DRC 0 錯誤。原 §4.4 禁止事項順延為 §4.5。
+
+驗證（logs/verify/，全 rc=0）：
+  verify_owner_8_places.py    8 處與全部數字複驗成立
+  verify_gates_q_g3_1.py      用 gate_approve.py 的真實 parse_rows 驗 GATES.md
+                             （7 列都解析成 8 cells、G3 待確認欄非空=
+                             會擋批准、其餘關卡待確認欄仍空）
+  calibrate_redo_instruction.py  雙向：好版必過（路徑／read_file／以指示
+                             為準／8 處／U-21/U-22／G4 待辦），
+                             壞版（移除 redo_instruction）必被擋
+  calibrate_qa2_scoping.py / calibrate_g3_scoping.py /
+  calibrate_json_rule.py / verify_g3_scoping.py  無回歸
+  tools/scripts/tests 57 passed / 4 failed（4 項為既有 eda_awake /
+  easyeda_guard 失敗，與本次無關）
+
+8766 GUI 已重啟（PID 450625，16:20:10 啟動，晚於 queue_core.py mtime
+16:18:24），HTTP 200。
