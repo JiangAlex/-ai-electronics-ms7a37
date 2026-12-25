@@ -23,8 +23,8 @@
 |---|---|---|
 | 1 | `03_pcb/drafts/pcb_v0.1_20261224.md` | G3 最終整合報告：§1 板況（4 層／1.5862 mm／銅厚）、§4 板框與禁布區、§5 USB／RF／Power 實測、§7 未解項 U-1～U-24、§8 與 DECISIONS 一致性（D-021～D-042）、§11 交棒、§17 D-042 落實重跑紀錄 |
 | 2 | `03_pcb/drafts/pcb_drc_v0.1_20261225.json` | DRC 實測原文（4 層規則組、summary.total=0、clean=true、ratlines=0、實體層堆疊與銅厚、禁布區覆銅可判偽補測 0.00 mm²） |
-| 3 | `03_pcb/drafts/pcb_s3_routing_drc_v0.1_20251225.md` | 佈線與 DRC 逐條判讀、未解項表（U-22～U-24）、G4 交棒 |
-| 4 | `03_pcb/drafts/pcb_rf_power_v0.1_20251225.json` | RF／Power 實測：USB DP 69.954／DM 68.692／skew 1.263 mm、R16 發熱 0.4545 mW、銅厚區塊與 `inner_copper_ruling`（D-042） |
+| 3 | `03_pcb/drafts/pcb_s3_routing_drc_v0.1_20261225.md` | 佈線與 DRC 逐條判讀、未解項表（U-22～U-25）、G4 交棒 |
+| 4 | `03_pcb/drafts/pcb_rf_power_v0.1_20261225.json` | RF／Power 實測：USB DP 69.954／DM 68.692／skew 1.263 mm、R16 發熱 0.4545 mW、銅厚區塊與 `inner_copper_ruling`（D-042） |
 | 5 | `03_pcb/drafts/pcb_parity_final_v0.1_20261225.json` | final parity 實測原文（raw_stdout 為巢狀 JSON 物件：parts 45／45、nets 37／37、nets_ok 37、四類差異皆空、exit_code=0） |
 
 其餘交付物：`03_pcb/drafts/pcb_parity_v0.1_20261224.json`、`pcb_outline_v0.1_20261224.json`、`pcb_place_check_v0.1_20251225.json`、`pcb_s2_place_stackup_v0.1_20251225.md`；工作日誌 `logs/worklog/g3_work1_parity_20251225.md`、`g3_work2_place_stackup_20251225.md`、`g3_work3_routing_drc_20251225.md`、`g3_work4_rf_power_report_20251225.md`。
@@ -36,8 +36,8 @@
 | 1 | 13 份 `produces` 全部存在且非空 | 通過 | `logs/queue/requests/gate-barcode-scanner-ms7a37-g3.json` 第 9–21 行清單，逐一以 search_files／read_file 讀得（QA 第 6 輪 1a 亦逐檔列位元組） |
 | 2 | **補件 P-1 已落實**（最終報告） | 通過 | `pcb_v0.1_20261224.md` 第 55 行（§1.2 銅厚列：內層 0.59843 mil 標「已由 D-042 裁示接受」）、第 365 行（§7 U-23：收斂關卡 G4、需老闆裁示「否（已由 D-042 裁示：接受內層 0.5 oz）」）、第 373 行（§8 D-021：**整體仍判「部分符合」**）、第 377 行（§8 一致性表新增 D-042 列）、第 479 行（§11.1b 交棒第 4 列）、第 581／603 行（本關結論）、第 592–594 行（處置表補記「其後已由 D-042 更新」） |
 | 3 | **補件 P-2 已落實**（RF／Power） | 通過 | `pcb_rf_power_v0.1_20251225.json` 第 144 行 `d021_inner`＝「符合（D-042…）；收斂 G4…」；第 146 行 `inner_copper_ruling` 區塊；第 174–176 行 notes；第 48 行 `raw_stdout` 仍為巢狀 JSON 物件（dict） |
-| 4 | **補件 P-3 已落實**（DRC） | 通過 | `pcb_drc_v0.1_20261225.json` 第 6／9 行 note、第 359 行（U-23 已由 D-042 答覆、需老闆裁示＝否）、第 414 行 `d021_verdict`（銅厚依 D-042 符合、skew／FS 未達標→整體部分符合）；第 76–79 行 `thickness_mil` 0.59843／1.37795 與第 85–89 行層堆疊數值未變動 |
-| 5 | **補件 P-4 已落實**（佈線／DRC 報告） | 通過 | `pcb_s3_routing_drc_v0.1_20251225.md` 第 22／25／27 行銅厚與 D-042 對照、第 69 行 D-021 整體判定＝部分符合、第 73 行（U-23 無待答題目、收斂 G4）、第 218 行未解項表第 9 列、第 254／255 行 U-22／U-23 列、第 266 行 G4 交棒第 4 點 |
+| 4 | **補件 P-3 已落實**（DRC） | 通過 | `pcb_drc_v0.1_20261225.json` 第 6／9 行 note、第 359 行（U-23 已由 D-042 答覆、需老闆裁示＝否）、第 414 行 `d021_verdict`（銅厚依 D-042 符合、skew／FS 未達標→整體部分符合）；第 76–79 行 `thickness_mil` 0.59843／1.37795 與第 404–409 行層堆疊數值未變動 |
+| 5 | **補件 P-4 已落實**（佈線／DRC 報告） | 通過 | `pcb_s3_routing_drc_v0.1_20261225.md` 第 22／25／27 行銅厚與 D-042 對照、第 69 行 D-021 整體判定＝部分符合、第 73 行（U-23 無待答題目、收斂 G4）、第 218 行未解項表第 9 列、第 254／255 行 U-22／U-23 列、第 266 行 G4 交棒第 4 點 |
 | 6 | **補件 P-5 已落實**（第 2 棒產物） | 通過 | `pcb_s2_place_stackup_v0.1_20251225.md` 第 12 行對應決策含 D-042、第 71／73 行內層備註、第 86 行 §1.5 銅厚列、第 265 行 §5 結論、第 274／278／279 行 §6（標題已改「待老闆裁示（0 項…）」）；`pcb_outline_v0.1_20261224.json` 第 83 行 `owner_ruling_required`（U-21 統一為「否（除非 G4 需移動禁布區或 J3）」）、第 114 行 `scope_note`、第 117–121 行 `d042_status` |
 | 7 | **補件 P-6 已落實**（三份工作日誌） | 通過 | `g3_work2_place_stackup_20251225.md` 第 136 行；`g3_work3_routing_drc_20251225.md` 第 159 行；`g3_work4_rf_power_report_20251225.md` 第 136／367 行——各載「D-042 已裁示接受內層 0.5 oz，U-23 收斂關卡由 G5 前移至 G4」 |
 | 8 | U-21 口徑不一致已同一次修掉 | 通過 | `pcb_s2_place_stackup_v0.1_20251225.md` 第 278 行與 `pcb_outline_v0.1_20261224.json` 第 83 行皆為「需老闆裁示＝否（除非 G4 需移動禁布區或 J3）」，與 `pcb_v0.1_20261224.md` §7 U-21 一致；並註明 D-042 不涉 U-21 |
@@ -47,7 +47,7 @@
 | 12 | 無骨架佔位字 | 通過 | 對 `03_pcb/drafts/` 搜尋「待填／填實中／待補／骨架／TODO／TBD／SKELETON／fake output」命中 0 |
 | 13 | 未執行之檢查未被宣稱通過 | 通過 | `pcb_v0.1_20261224.md` §7 明列 U-1（90 Ω 未實測）／U-4（skew）／U-5（FS 總長）／U-9／U-10／U-12／U-13～U-17／U-20／U-21／U-22／U-24；第 13 行載明「草稿，G3 未經老闆批准前不可輸出正式 Gerber」；3D／STEP 無法產出已載原因並改列待確認 |
 | 14 | 與 DECISIONS.md 已確認決策無衝突 | 通過 | D-021（整體仍判部分符合）、D-038（454.5 mA 未更動）、D-039（4 層實體堆疊已落實）、D-040（內層重分配未落實、列 G4）、D-041（可帶 U-22 批准）、D-042（接受內層 0.5 oz）逐條比對 `DECISIONS.md` 第 27／44／45／46／47／48 行，未被推翻 |
-| 15 | 待老闆裁示之題目 | 通過（無題） | Q-G3-1 已由 D-041 答覆、Q-G3-2 已由 D-042 答覆；`pcb_s2_place_stackup_v0.1_20251225.md` 第 244 行明載「本棒交付物不再出現『內層銅厚待老闆裁示』之敘述」；無待答題目 |
+| 15 | 待老闆裁示之題目 | 通過（無題） | Q-G3-1 已由 D-041 答覆、Q-G3-2 已由 D-042 答覆；`pcb_s2_place_stackup_v0.1_20251225.md` 第 274 行 §6 標題已改為「待老闆裁示（0 項；下列兩項原待裁示事項之現況）」、第 27–28 行載明 D-042 落實與 U-21 口徑統一；無待答題目 |
 | 16 | 審核包齊備、GATES.md 欄 6 證據檔全部存在 | 通過 | 本檔即最新審核包（`latest_review` 取 mtime 最新者）；`gate_approve.py show` 列出之 17 條既有證據路徑＋本版新增之 13 份交付物＋QA 第 6 輪報告＋本驗收 JSON，逐條存在 |
 | 17 | PM 行為層級覆核 | 通過 | 本棒只驗收：未執行 `gate_approve.py`（僅執行唯讀之 `show` 檢視阻擋項）、未改 GATES.md 欄 3／4／5、未改 DECISIONS.md、未寫 `08_release/`、未輸出 Gerber／BOM／CPL、未登入 JLCPCB、未以 terminal 觸碰 `03_pcb/`（deny 規則擋下，改用 read_file／search_files） |
 
@@ -89,4 +89,4 @@
 
 ## 7. 驗收結果檔
 
-`logs/verify/queue_gate-barcode-scanner-ms7a37-g3_G3_review_3.json`（result＝pass，reasons 12 條，questions 空陣列）。
+`logs/verify/queue_gate-barcode-scanner-ms7a37-g3_G3_review_3.json`（result＝pass，reasons 14 條，questions 空陣列）。

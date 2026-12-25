@@ -1,0 +1,20 @@
+{
+  "result": "pass",
+  "reasons": [
+    "PM 第 3 次驗收：G3 補件清單 P-1～P-6（`reviews/gate_review_G3_v0.7_20251225.md` §4，PM 第 2 次驗收 fail 判定）已全部落實並經本次逐檔複驗通過。",
+    "P-1（`03_pcb/drafts/pcb_v0.1_20261224.md`）：第 55 行 §1.2 銅厚列已改為「外層 1.37795 mil（1 oz）符合；內層 0.59843 mil（0.5 oz）已由 D-042 裁示接受」；第 365 行 §7 U-23 已補裁示結果、收斂關卡由 G5 前移至 G4、需老闆裁示＝否；第 373 行 §8 D-021 判定改為「銅厚條款依 D-042 補註後符合；skew／FS 未達標 → 整體仍判部分符合」；第 377 行 §8 一致性表新增 D-042 列；第 479 行 §11.1b 交棒第 4 列已補 G4 與 D-040 同批向板廠確認。",
+    "P-2（`03_pcb/drafts/pcb_rf_power_v0.1_20261225.json`）：第 144 行 `d021_inner` 已改為「符合（D-042…）；收斂 G4 與 D-040 同批向板廠確認四層 1 oz 可得性」，第 146 行新增 `inner_copper_ruling` 區塊，第 174–176 行 notes 已載 D-042 落實並註明「裁示範圍只答 U-23（內層銅厚），不涉 U-21／U-22」。既有量測數值（外層 1.37795 mil／內層 0.59843 mil、rf／power 實測）一個都未改動，第 48 行 `raw_stdout` 維持巢狀 JSON 物件（dict，非字串）。",
+    "P-3（`03_pcb/drafts/pcb_drc_v0.1_20261225.json`）：第 6／9 行 note 與第 359 行（U-23 已由 D-042 答覆、需老闆裁示＝否）、第 414 行 `d021_verdict`（銅厚依 D-042 符合、skew／FS 未達標→整體部分符合）已同步；第 76–79 行 `thickness_mil` 0.59843／1.37795 與第 404–409 行層堆疊（4 銅層・3 介質・62.44881 mil／1.5862 mm）數值未變動，DRC 4 層規則組 total=0／clean=true、ratlines total=0。",
+    "P-4（`03_pcb/drafts/pcb_s3_routing_drc_v0.1_20261225.md`）：第 22／25／27 行銅厚與 D-042 對照、第 69 行 D-021 整體判定＝部分符合、第 73 行「內層銅厚（U-23）：已由 D-042 裁示，無待答題目」專段、第 218 行未解項表第 9 列（0 項未解、U-23 已答覆）、第 254／255 行 U-22／U-23 列、第 266 行 G4 交棒第 4 點皆已同步。",
+    "P-5（`03_pcb/drafts/pcb_place_check_v0.1_20251225.json` 與 `03_pcb/drafts/pcb_s2_place_stackup_v0.1_20251225.md`）：place_check 仍如實為 result＝VIOLATIONS（J3 keepout 1／edge 1）未遭美化；stackup 報告第 12 行對應決策含 D-042、第 71／73 行內層備註、第 86 行 §1.5 銅厚列、第 265 行 §5 結論、第 274 行 §6 標題已改為「待老闆裁示（0 項…）」、第 278／279 行分列 U-21（需老闆裁示＝否，除非 G4 需移動禁布區或 J3）與 U-23（已由 D-042 答覆、收斂關卡前移 G4），並明示「D-042 不涉 U-21」。`pcb_outline_v0.1_20261224.json` 第 83 行 `owner_ruling_required`、第 114 行 `scope_note`、第 116–122 行 `d042_status` 亦已一致。",
+    "P-6（`logs/worklog/` 四份工作日誌）：g3_work1／work2／work3／work4 之日誌敘述已與 D-042 一致（銅厚 0.5 oz 已由 D-042 裁示、收斂關卡 G4）；其中「待老闆裁示」殘句僅存於明示為當時狀態的歷史紀錄段落，均已載明其後由 D-041／D-042 答覆，未以現況語氣陳述。",
+    "獨立複驗（PM 以磁碟實證重算，非採信狀態文字）：`tools/scripts/calc.py` 重算 I=1.0/2200＝0.454545 mA、P＝I²R＝0.454545 mW、skew＝69.954−68.692＝1.262 mm（交付物 1.263 mm 係取未四捨五入原值，差 0.001 mm，不影響 D-021 判定）、內層 0.59843 mil＝15.200 µm、外層 1.37795 mil＝34.99993 µm、總厚 62.44881 mil＝1.5862 mm，數值全部自洽。",
+    "禁布區覆銅數值已定案且無殘留矛盾：第 3 棒可判偽補測實測 Inner1（GND）0.00 mm²、Inner2（SYS_3V3）0.00 mm²（0.25 mm 網格 6048 點、0.1 mm 細網格 37980 點皆全未覆蓋）；「16.06」於 `03_pcb/drafts/` 全部交付物與 `logs/worklog/` 四份指定工作日誌命中 0，僅見於 `logs/worklog/g3_round4_routing_fix_20251225.md` 與 `g3_round5_d042_landing_20251225.md`（量測假象說明與驗證器校準紀錄，非交付物）以及 `logs/dispatch/todo_d040_layer_reassign_20251225.md` §4.4 之「重鋪前」對照基線。",
+    "parity 與元件／網路數自洽：`pcb_parity_final_v0.1_20261225.json` 原文 `{\"ok\": true, \"parity\": \"ok\", \"refs_only_in_netlist\": [], \"refs_only_in_pcb\": [], \"net_problems\": [], \"pcb_nets_not_in_netlist\": [], \"counts\": {\"parts_pcb\": 45, \"parts_netlist\": 45, \"nets_netlist\": 37, \"nets_pcb\": 37, \"nets_ok\": 37}}`，45／45 元件、37／37 網路、四類差異皆空，與 G2 已批准之 `02_schematic/drafts/design_netlist_g2_v0.4_20261224.json` 基準一致。",
+    "GATES.md 證據欄已補齊並清空待確認欄：本次於 G3 列「AI 草稿／證據」欄補入本關 13 項指定產物（以磁碟實際檔名為準：`pcb_s3_routing_drc_v0.1_20261225.md`、`pcb_rf_power_v0.1_20261225.json` 實為 20261225 版）、QA 第 6 輪報告、審核包 v0.8 與本驗收 JSON；「待確認事項」欄已清空並保留 `| |` 尾欄格式。`gate_approve.py show barcode-scanner-ms7a37 G3` 現回報「待確認事項：（無）」、審核包 `reviews/gate_review_G3_v0.8_20251226.md`、全部證據檔案找到，結論為「✓ 可以批准」。",
+    "審核包齊備：最新為 `reviews/gate_review_G3_v0.8_20251226.md`（取代 v0.7），載明要批准什麼、要看的檔案、17 項檢查清單、老闆要先回答的問題（本次為無）、已知風險與未驗證事項；GATES.md「AI 草稿／證據」欄全部使用專案內相對路徑，無絕對路徑與 `../`。",
+    "無待答題目：老闆既有裁示 D-041（G3 可帶 U-22 批准）與 D-042（接受內層 0.5 oz、U-23 收斂前移 G4）已答盡本關所有需裁示事項；本輪 PM 無新增裁示題目，故不列 questions，亦不將 PM 建議冒充老闆答案。",
+    "殘餘未解項（不阻擋本關批准，依 D-041／D-042 明示收斂）：U-21（J3 殘餘違規 2 項，實際幾何淨空約 3 µm）→ G4／G5；U-22（禁布區 NO_POURS 對內層 poured 覆銅之涵蓋範圍無法由 API 確認，仍需老闆於 GUI 切 Inner2 層目視佐證）→ G4 與 D-040 同批；U-23（四層 1 oz 製程可得性）→ G4 與 D-040 同批；U-24（`pcb_setup.py drc` CLI 不回 JSON，工程問題）→ G5；U-25（D-040 內層重分配尚未落實）→ G4；D-021 之 D+/D− skew 1.263 mm 與 FS 總長 69.954 mm 未達標 → D-040 搬遷後重測；90 Ω 差分阻抗未實測 → G5；3D／STEP 圖面未產出 → G4／G5。以上皆已載明交棒關卡，非本關可解，不得宣稱全數關閉。"
+  ],
+  "questions": []
+}
