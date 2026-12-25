@@ -1,0 +1,36 @@
+barcode-scanner-ms7a37: D-040 落檔（內層分層重新分配）＋ G3 QA 棒退回 3 條之 PM 獨立驗證
+
+老闆 2026-12-25 裁示（照抄）：
+  1. 在 G4 裁示時處理
+  2. - 把 Inner1 上的訊號線全部移到 Bottom 或 L1，讓 Inner1 恢復成整塊 GND。
+     - USB D+/D− 改走 L1，以 L2 GND 當參考面。
+     - Inner2 只留 SYS_3V3 鋪銅。
+
+已落檔 DECISIONS.md D-040（7 欄齊全，狀態＝老闆本人答覆（2026-12-25）／已確認），
+新增交棒稿 logs/dispatch/todo_d040_layer_reassign_20251225.md，
+PM 實測基線（session bca739a5）與 R-040-P1～P4 疑慮另開待辦交回 G3／G4。
+
+PM 實測基線（d040_out.txt）：
+  L1 Top    450 條／37 網／728.6 mm
+  L2 Bottom   5 條／ 2 網／ 43.3 mm
+  L15 Inner1 91 條／19 網／490.8 mm（僅 3 條 GND → 須搬 88 條）
+  L16 Inner2 62 條／11 網／353.3 mm（僅 12 條 SYS_3V3 → 須搬 50 條）
+  銅箔 2 個 pour（GND_PLANE_L2@Inner1/GND、PWR_PLANE_L3@Inner2/SYS_3V3），poured 2
+  ANT_KEEPOUT bbox X16.0–34.0／Y48.0–69.0 mm；板框 X−0.127–50.027／Y−0.127–69.127 mm
+
+P1（最關鍵）：USB D+/D− 現況主要走 L16，單網總長 USB_DP 69.954 mm／USB_DM 68.693 mm
+  （verify_usb_lengths.py 對 37 段原始座標逐段加總重算），超出 D-021 之 FS <50 mm
+  上限分別 19.95／18.69 mm。端點直線距離僅 21.78／20.22 mm → 超標原因是繞路而非端點距離。
+  待解：D-021 之 FS 總長以「走線實長」或「FS 到達距離」計？（G4 裁示）
+
+G3 QA 棒（13_G3-qa-1）判 fail，PM 獨立複驗 3 條全部成立：
+  3b 交付物含 INTERFACES.md 需更新段落 → 實測 drafts 全目錄命中 0（真）
+  4b Rs 發熱算式 → pcb_v0.1_20251224.md:291 寫 0.4545²×2200 ≈ 0.454 W，
+      實算 454.45455 W；0.454 W 對應的是 2.2 Ω。差 1000 倍（真）
+  4d 03_pcb/drafts 下 PNG 數 0（全專案 40 個 PNG 全在 02_schematic/drafts）；
+      logs/worklog 24 檔但僅 g3_work1_parity_20261225.md，缺第 2／3／4 棒（真）
+佇列已自動退回：state → phase=work, attempt=1，第 15 棒 work-12 帶 3 條理由重派。
+
+實測非本輪問題：QA 棒 timeout 900 秒寫死在 protected relay_queue.py，
+  已於 GATE_WORK_EXTRA 補 G3 段（先寫報告再查）並讓 8766 服務載入新版（PID 368978, 13:23）。
+測試 57 passed／4 failed（4 個為既有 eda_awake／easyeda_guard 問題）。
