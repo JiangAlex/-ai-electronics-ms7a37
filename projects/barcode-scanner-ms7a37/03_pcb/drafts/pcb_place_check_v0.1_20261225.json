@@ -168,7 +168,8 @@
     }
   },
   "notes": [
-    "本棒＝G3-work-25（G3 第 2/4 棒：擺件、板框、keep-out 與層堆疊）第 0 次退回修改。place_check 實測結果為 result=VIOLATIONS（不是 ok）：45 顆元件全部在板上（on_board 45／off_board 0）、edge 0（--exempt J3 時）、hole 0、overlap 0、no_bbox 0，唯一殘餘違規為 keepout 1（J3 對 ANT_KEEPOUT）。",
+    "本棒＝G3-work-39（G3 第 2/4 棒：擺件、板框、keep-out 與層堆疊）第 1 次退回修改（QA 第 4 輪）。本版依 logs/dispatch/qa4_three_fixes_20251225.md 禁止事項第 1 條未重跑 place_check／DRC／parity、未改板子、未回填或反轉任何實測數值；raw_stdout 全部沿用前版（G3-work-25，2026-12-25T18:2x）之實測原文，僅修正交付物敘述與引用行號。",
+    "place_check 實測結果為 result=VIOLATIONS（不是 ok）：45 顆元件全部在板上（on_board 45／off_board 0）、edge 0（--exempt J3 時）、hole 0、overlap 0、no_bbox 0，唯一殘餘違規為 keepout 1（J3 對 ANT_KEEPOUT）。",
     "不加 --exempt 的對照組（additional_runs[0].raw_stdout）：edge 1（J3，margins(left,bottom,right,top)=[0.30, 47.29, 33.90, 7.15] mm，左邊距 0.30 mm < 要求 0.75 mm）、keepout 1、result 仍為 VIOLATIONS。",
     "殘餘違規 1／keepout：ref=J3，keepout=ANT_KEEPOUT。J3（microSD 卡座，D-007 16 GB SD 卡）實測元件讀回 x=8.28 mm、y=54.57 mm、rot=0，bbox = [0.30, 47.29, 16.00, 61.85] mm，右緣 16.00 mm 對禁布區標稱左界 16.000 mm → 名義超出 0.002 mm。PCB 上實際繪製的 region 左界實測為 16.005 mm，故實際幾何淨空為 0.003 mm（3 µm）、並無重疊；place_check 以 spec 標稱值比對故判違規。",
     "殘餘違規 2／edge（不加 --exempt 時才出現）：ref=J3，左邊距 0.30 mm < 0.75 mm 要求。",
@@ -178,7 +179,8 @@
     "U1（ESP32-S3-WROOM-1 模組本體）實測 bbox = [16.90, 21.80, 35.90, 47.96] mm，禁布區 y 起界 48.0 mm → 模組本體不侵入禁布區、天線朝板上方伸出，方向符合 D-018 板載天線設計。",
     "其餘 44 顆元件：edge 0、keepout 0、hole 0、overlap 0、no_bbox 0。",
     "本棒擺位實況為規則式擺位（依禁布區、板緣、bbox 重疊三條量測規則），非依訊號流向最佳化之人工佈局；去耦電容與服務 IC 的距離、跨區走線長度待第 3 棒佈線與第 4 棒 RF／Power 審查複核。",
-    "交叉提醒（供第 4 棒整合報告引用）：禁布區內覆銅為 0.00 mm²，非 16.06 mm²。數值依據＝第 3 棒 pcb_drc_v0.1_20261225.json 第 141–158 行實測原文（Inner1 ko_area_mm2=0.0、Inner2 ko_area_mm2=0.0、其他物件計數全 0），並經本棒獨立 read-only 量測交叉驗證一致（詳見 pcb_outline_v0.1_20261224.json 之 _meta.keepout_pour_overlap）。前版「16.06 mm²」係 poured fill 座標單位被誤讀為 mil（實際為 10 mil = 0.254 mm/單位）所致之量測假象，已更正。",
+    "交叉提醒（供第 4 棒整合報告引用，2026-12-25 G3-work-39 已更正引用行號）：禁布區內覆銅為 0.00 mm²，非 16.06 mm²。數值依據＝第 3 棒 pcb_drc_v0.1_20261225.json 第 152-304 行實測原文（Inner1 ko_area_mm2=0.0、Inner2 ko_area_mm2=0.0、其他物件計數全 0；該兩數值實際位於第 268／281 行），並經本棒獨立 read-only 量測交叉驗證一致（詳見 pcb_outline_v0.1_20261224.json 之 _meta.keepout_pour_overlap）。前版「16.06 mm²」係 poured fill 座標單位被誤讀為 mil（實際為 10 mil = 0.254 mm/單位）所致之量測假象，已更正。",
+    "禁布區殘餘未解項之狀態口徑（2026-12-25 G3-work-39 更正，與最終報告 §7 U-22、§8 D-018 一致）：覆銅面積數值 0.00 mm² 已定案（該數值不再需要確認）；但「引擎 NO_POURS 對內層 poured 覆銅是否逐條生效」無法由 API 確認，仍待老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5-33.5／Y 48.0-69.0 mm 佐證；交棒項保留、不得以「已解決／免 GUI 確認」表述。收斂關卡 G4，依 D-041（老闆 2026-12-25，已確認）與 D-040 內層重分配同批處理。",
     "本棒未佈線、未跑 DRC、未修改 pcb_v0.1_20261224.md、未產 PNG、未動其他關卡交付物、未動 DECISIONS.md 與 GATES.md 欄 3／4／5、未執行 gate_approve.py。"
   ]
 }

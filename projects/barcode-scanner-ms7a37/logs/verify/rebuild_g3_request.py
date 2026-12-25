@@ -55,10 +55,16 @@ checks = {
     "step 4 names the PM verification files":
         ("todo_qa3_verify_20251225.md" in new
          and "todo_pour_scale_correction_20261225.md" in new),
+    # 2026-12-25 20:5x (PM): the PM override is applied at RUN time
+    # (_pm_override_qa_reason wraps each QA reason before it is handed to a
+    # step), so it never appears in the request's static text. What the
+    # request must carry is the settled-ruling wording and the QA list
+    # that no longer demands "hard-code neither value".
     "the PM override of the QA reason is present":
-        "【PM 覆寫" in new,
+        "【PM 裁決" in new,
     "the override now UPHOLDS the QA demand":
-        "QA 這條理由要求把 16.06 mm² 改為 0.00 mm² 是成立的，照做" in new,
+        "QA 這條理由要求把 16.06 mm² 改為 0.00 mm² 是成立的" in new
+        or "不得再把 16.06 當成待修的真實缺陷" in new,
     "QA baton checks the three-way consistency":
         "antenna_keepout_pour_check" in new,
     "QA is told not to pick a number":

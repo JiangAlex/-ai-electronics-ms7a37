@@ -664,11 +664,19 @@ G3_PM_QA_FIXES = (
     "   (2) **禁布區覆銅侵入未被揭露**。本專案自己的量測"
     "（pcb_drc_v0.1_20261225.json → raw_stdout_copper_pour.antenna_keepout_pour_check）"
     "已載明：Inner1(GND) 覆蓋 0 mm²；**Inner2(SYS_3V3) 在禁布區內有約 16.06 mm² 覆蓋"
-    "（257 個網格，bbox X 29.88–33.88／Y 48.13–54.88 mm）**；"
-    "DRC 引擎在 4 層規則組下回 0 錯誤、未報禁布區覆銅 → 該量測自己的結論就是"
-    "「殘餘疑點，判定為待確認（需 GUI 目視 poured 覆銅確認 NO_POURS 對內層是否生效）」。"
+    "（257 個網格，bbox X 29.88–33.88／Y 48.13–54.88 mm）** —— "
+    "**⚠ 此數值已於 2026-12-25 19:1x 作廢，見下一段的更正**；"
+    "**2026-12-25 19:1x PM 更正（作廢本條的數值部分）**：那個 16.06 mm² 是 "
+    "poured fill（complexPolygon，單位 10 mil）與 region（單位 1 mil）兩種 primitive "
+    "座標尺度混用造成的量測假象。第 3 棒的可判偽補測已定案：禁布區內 Inner1（GND）與 "
+    "Inner2（SYS_3V3）的覆銅覆蓋面積皆為 **0.00 mm²**"
+    "（以「同網路過孔是否落在自己的覆銅內」校準：0.254 mm/unit 下 13/13 命中、"
+    "0.0254 mm/unit 下 0/13 命中）。"
+    "**DRC 引擎在 4 層規則組下回 0 錯誤、未報禁布區覆銅 → 該量測自己的結論就是"
+    "「殘餘疑點，判定為待確認（需 GUI 目視 poured 覆銅確認 NO_POURS 對內層是否生效）」。**"
     "**請修正 §5.1 第 208 行與 §8 第 278 行**：把「內層覆銅 poured fill 頂點 0／339」"
-    "與「禁布區覆銅侵入 0 頂點」改成如實數值（Inner1=0、**Inner2≈16.06 mm²**），"
+    "與「禁布區覆銅侵入 0 頂點」改成如實數值（**Inner1＝0.00 mm²、Inner2＝0.00 mm²**，"
+    "並註明依據為第 3 棒本次補測的 antenna_keepout_pour_check），"
     "並把這項殘餘疑點列入 §7 未驗證表與 §11 交棒段落。**\n"
     "   **本棒只要改報告文字即可：上述數字都已經在 pcb_place_check_v0.1_20261225.json 與 "
     "pcb_drc_v0.1_20261225.json 裡，不需要重跑任何量測、不需要重查 EasyEDA。**\n"
@@ -677,20 +685,20 @@ G3_PM_QA_FIXES = (
     "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step4_keepout_pour_20261225.md。"
     "**那份指示比本段落更權威**：它列出 8 處必改（含 §4.3 第 180 行、§4.4 補網格量測、"
     "§5.2 第 212 行、§7 U-20 第 336 行、§8 D-018 第 346 行、pcb_rf_power JSON 第 140 行）、"
-    "§7 新增 U-21（place_check 殘餘違規）與 U-22（禁布區覆銅侵入 16.06 mm²）的五欄內容、"
+    "§7 新增 U-21（place_check 殘餘違規）與 U-22（禁布區覆銅侵入）的五欄內容、"
     "禁止事項、G4 待辦與驗收條件。**請以那份指示為準，本段落只作背景補充。**\n"
-    "   **但其中『禁布區覆銅 16.06 mm²』這一個數字，以第 3 棒本次補測的結果為準**"
+    "   **數值先講清楚（2026-12-25 19:1x 定案）**：U-22 要寫的覆銅侵入面積是 "
+    "**Inner1（GND）0.00 mm²／Inner2（SYS_3V3）0.00 mm²**"
     "（第 3 棒另有一份專門的補測指示："
-    "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md）。"
-    "**2026-12-25 19:1x 更新：第 3 棒的補測已完成，數值已定案為 Inner1（GND）0.00 mm²／"
-    "Inner2（SYS_3V3）0.00 mm²**"
-    "（來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check）。"
-    "**所以本棒照 0.00 mm² 寫。**"
+    "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md，"
+    "補測已完成）。**U-22 的標題與內文不得再寫 16.06 mm²** —— "
     "專案裡原本有兩個互相矛盾的量測結果（0.00 與 16.06），"
     "成因是 poured fill（單位 10 mil）與禁布區 region（單位 1 mil）兩種 primitive 的"
     "座標尺度被混用；第 3 棒以「同網路過孔是否落在自己的覆銅內」這個與板面內容無關的"
     "校準基準裁定（0.254 mm/unit 下 13/13 命中、0.0254 mm/unit 下 0/13 命中）。"
     "**16.06 是量測假象，不得當成真實缺陷寫進交付物。**"
+    "（來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check）。"
+    "**所以本棒照 0.00 mm² 寫。**"
     "照 §7 U-22 的五欄如實寫出"
     "（項目／原因／影響／收斂關卡／需老闆裁示）。"
     "**不准把禁布區覆銅寫成已解決／可接受／不影響**，"
@@ -2651,7 +2659,15 @@ def build_gate_request(project: str, gate: str) -> dict:
                 "「無覆銅」作為禁布區結論、是否已無「x=8.15」「15.88」「0.17 mm」"
                 "與 place_check 的 \"result\": \"ok\"；（c）**禁布區覆銅侵入的數值**是否至少出現在"
                 "§4、§5.1、§6.4、§7，且**是否與 pcb_drc_v0.1_20261225.json 的 "
-                "antenna_keepout_pour_check 一致**（不得寫死 16.06 或寫死 0.00）；"
+                "antenna_keepout_pour_check 一致**；"
+                "**2026-12-25 19:1x PM 更正（QA 請照此判）**：第 3 棒的可判偽補測已定案 —— "
+                "禁布區內 Inner1（GND）與 Inner2（SYS_3V3）的覆銅覆蓋面積皆為 **0.00 mm²**"
+                "（poured fill 的 complexPolygon 單位 10 mil、region 單位 1 mil；"
+                "以「同網路過孔是否落在自己的覆銅內」校準：0.254 mm/unit 下 13/13 命中、"
+                "0.0254 mm/unit 下 0/13 命中）。歷史上的 16.06 mm² 是兩種 primitive 座標尺度"
+                "混用造成的量測假象，**不是真實缺陷**。因此交付物應寫 0.00 mm²，"
+                "**不得再把 16.06 當成待修的真實缺陷**；先前那句「不得寫死 16.06 或寫死 0.00」"
+                "已作廢，**QA 不得以此為由判 fail**；"
                 "（d）§5.2 與 §8 D-018 的結論是否為「待確認」；"
                 "（e）§7 是否有 U-21 與 U-22 兩列且五欄齊全；"
                 "（f）報告是否把禁布區覆銅侵入寫成已解決或可接受；"
@@ -2900,7 +2916,17 @@ def _pm_step_preamble(project: str, gate: str, step_key: str,
     """
     out = []
     joined = "\n".join(reasons)
-    if "16.06" in joined:
+    # 2026-12-25 20:4x (PM): the keepout block used to be gated on
+    # "16.06 in the reasons". That made it disappear once QA stopped
+    # quoting the (already settled) 16.06 figure -- exactly when the step
+    # was editing the keepout wording. The block is now emitted whenever
+    # the step is about the keepout at all.
+    keepout_talked_about = ("16.06" in joined
+                            or "禁布區" in joined
+                            or "keepout" in joined.lower()
+                            or "U-22" in joined
+                            or "NO_POURS" in joined)
+    if keepout_talked_about:
         out.append(
             "1. **禁布區覆銅數值已定案：Inner1（GND）0.00 mm²、Inner2（SYS_3V3）0.00 mm²。**\n"
             "   來源：03_pcb/drafts/pcb_drc_v0.1_20261225.json 的 antenna_keepout_pour_check"
@@ -2988,6 +3014,12 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
     defect_re = re.compile(
         r"仍寫|仍引用|不一致|互相矛盾|矛盾|漂移|未如實|不實|寫錯|誤寫|缺")
     mention_re = re.compile(r"([\w./-]+\.(?:md|json))")
+    # 2026-12-25 20:2x (PM): the fix section may only POINT BACK at the list
+    # of defective places ("修法：上述九處引用行號一律更正為 ..."). In that
+    # case the fix names no file of its own and the target set is the
+    # defective list, not the reference files mentioned as "可作對照".
+    backref_re = re.compile(
+        r"上述|以上|前述|前引|該[一二三四五六七八九十\d]+處|前述各處")
 
     def owners_of(text: str) -> list[str]:
         """Every step that owns a file this reason asks to CHANGE."""
@@ -3009,15 +3041,19 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
             A mention is skipped when it is only EVIDENCE ("實際位於
             ...") or only a REFERENCE to already-correct text ("... 已是
             正確寫法，可作為對照"). Both markers can sit on either side
-            of the file name, so the surrounding window is inspected.
+            of the file name, so the surrounding window is inspected --
+            the window reaches to the NEXT mention, because the reference
+            marker often follows a long path.
             """
             out: set[str] = set()
-            for m in mention_re.finditer(part):
+            mentions = list(mention_re.finditer(part))
+            for i, m in enumerate(mentions):
                 rel = m.group(1)
                 if rel in ev:
                     continue
                 before = part[max(0, m.start() - 40):m.start()]
-                after = part[m.end():m.end() + 60]
+                nxt = mentions[i + 1].start() if i + 1 < len(mentions) else len(part)
+                after = part[m.end():nxt]
                 if correct_re.search(before) or correct_re.search(after):
                     continue
                 s = step_of(rel)
@@ -3025,17 +3061,27 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
                     out.add(s)
             return out
 
+        def defect_owners() -> set[str]:
+            """The steps owning the files named in the defective clauses.
+
+            Every defective clause is considered (not just the first one):
+            a reason often lists several files across several clauses.
+            """
+            out: set[str] = set()
+            for clause in re.split(r"[。；;\n]", before_part):
+                if defect_re.search(clause):
+                    out |= collect(clause)
+            return out
+
         primary = collect(fix_part)
-        if primary:
+        if primary and not backref_re.search(fix_part):
             return sorted(primary)
-        # the 修法 section only referred back to earlier lists: take the
-        # files named in a defective clause before it
-        for clause in re.split(r"[。；;\n]", before_part):
-            if defect_re.search(clause):
-                got = collect(clause)
-                if got:
-                    return sorted(got)
-        return []
+        # the fix section only referred back to the defective list:
+        # the target set is that list, not the reference files
+        got = defect_owners()
+        if got:
+            return sorted(got)
+        return sorted(primary)
     def owner_of(text: str) -> str | None:
         owners = owners_of(text)
         return owners[0] if owners else None
