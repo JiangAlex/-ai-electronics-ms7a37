@@ -59,7 +59,8 @@ ck("Q-G3-1 carries the owner's question",
    "G3 能否帶著" in cells[7])
 ck("Q-G3-1 has the PM recommendation marked", "PM 建議" in cells[7])
 ck("Q-G3-1 evidence points at the instruction file",
-   "redo_g3_step4_keepout_pour_20261225.md" in cells[6])
+   "redo_g3_step4_keepout_pour_20261225.md" in cells[6],
+   f"cells[6]={cells[6][:160]!r}")
 ck("Q-G3-1 evidence points at the G4 todo", "todo_d040_layer_reassign" in cells[6])
 
 print("\n=== the other gates' open items are unchanged (empty)")

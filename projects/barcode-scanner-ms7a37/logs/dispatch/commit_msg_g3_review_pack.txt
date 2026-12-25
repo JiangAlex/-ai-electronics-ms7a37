@@ -1,0 +1,24 @@
+barcode-scanner-ms7a37: G3 審核包 v0.3、證據路徑修正、request 檔重建
+
+內容：
+- 新增 reviews/gate_review_G3_v0.3_20261225.md（審核包：批准什麼、看哪幾個
+  檔、檢查清單、Q-G3-1 與 PM 建議、已知風險、批准動作）
+- GATES.md G3 列：
+  - 證據欄補入 redo_g3_step3_keepout_pour_recheck_20251225.md 與
+    logs/verify/todo_qa3_verify_20251225.md
+  - 修正兩處日期寫法錯誤（20251225 → 20261225）：
+    redo_g3_step4_keepout_pour_20251225.md、cst328_i2c_address_evidence_20251224.md
+    —— 這兩個檔名原本在 GATES.md 就寫錯，會讓 gate_approve 找不到證據檔
+  - Q-G3-1 改寫：問的是「可否帶著未解問題批准」，數值待第 3 棒補測裁決
+- redo_g3_step3_keepout_pour_recheck_20251225.md 補上 PM 覆寫段落
+  （QA 第 3 輪理由①前提不成立，本棒不必迎合）
+- 重建 logs/queue/requests/gate-barcode-scanner-ms7a37-g3.json（runner 啟動時
+  只載入一次 request；舊檔是上次按啟動時寫的，不帶 17:0x 的修正）
+- 新增 logs/verify/check_g3_evidence_files.py（證據檔存在性預檢）、
+  read_g3_state.py、check_g3_readiness.py、rebuild_g3_request.py
+- verify_gates_q_g3_1.py 修正年份並加失敗細節輸出
+
+驗證：
+- verify_gates_q_g3_1.py PASS、check_g3_evidence_files.py PASS（6 個證據檔全存在）
+- 既有 7 組校準無回歸
+- gate_approve.py show 已認出審核包，僅剩 Q-G3-1 待老闆裁示
