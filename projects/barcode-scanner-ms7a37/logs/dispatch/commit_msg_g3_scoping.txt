@@ -1,0 +1,35 @@
+barcode-scanner-ms7a37: 修 G3 棒次分工（退回理由只給負責改檔的那一棒）
+
+根因（2026-12-25 13:29 work-12 被 20 分上限砍掉，零產出）：
+relay_queue 會把 QA 退回理由前置到「每一個」work step；PM 又把修正
+段落放進 common（也會進每一棒）。於是第 1 棒（parity，timeout 1200s）
+離開自己的 parity 檔去改第 4 棒的最終報告，20 分用完什麼都沒產出。
+
+修正（projects/esp32s3-barcode-scanner/06_test/queue_core.py）：
+- GATE_WORK_STEPS 新增 "only" 欄位：每棒明寫範圍限制，1/2/3 棒明確
+  禁止動最終報告、§11、R16 算式與 PNG。
+- 新增 "worklog" 欄位：每棒的工作日誌寫入 produces，讓 runner 的
+  mtime 檢查強制它產出（logs/worklog/g3_work1..4_*.md）。
+- 新增 "pm_fixes" 欄位：PM 的 QA 複驗修正段落只注入 G3 第 4 棒
+  （RF／Power + 最終報告），不再經 common 進所有棒。
+- GATE_WORK_EXTRA["G3"] 補 QA 棒的第 9、10 點：PM 複驗結論、
+  以及「QA 自己的 R16 修法也是錯的」的提醒。
+
+R16 物理結論（PM 複驗，QA 建議的修法本身有誤）：
+R16 是 MCP73831T-2ATI/OT 的 RPROG 程式電阻，接在 PROG 腳與 GND 之間，
+流過的是 PROG 參考電流 1.0 V / 2200 = 0.4545 mA，
+P = (VPROG/RPROG)² × RPROG ≈ 0.45 mW（DS21984A §5.1.2）。
+D-038 的充電電流 454.5 mA 不變，不在修正範圍。
+
+驗證：
+- logs/verify/verify_g3_scoping.py：4 棒範圍限制、worklog、PM 段落
+  只在第 4 棒、QA 棒有複驗摘要 → PASS
+- logs/verify/calibrate_g3_scoping.py：雙向校準，好版必過、
+  壞版（段落外洩到每一棒）必被擋 → PASS
+- logs/verify/verify_gui_fresh6.py：8766 新 PID 388762 啟動時間
+  晚於 queue_core.py mtime、HTTP 200、running import 行為正確 → PASS
+- tools/scripts/tests：57 passed / 4 failed（4 項為既有 eda_awake /
+  easyeda_guard 失敗，與本次無關，無新增回歸）
+
+同工作區另有未提交檔：03_pcb/drafts 下的 4 張 PNG（擺位／佈線圖面證據）
+與 work-12 已落地的 R16 修正，均為負責角色的產物，本次不夾帶。

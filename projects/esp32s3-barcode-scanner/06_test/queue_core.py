@@ -551,8 +551,69 @@ GATE_WORK_EXTRA = {
         "單一 grep -n。\n"
         "8. 上一輪的檢查結果在 logs/queue/gate-barcode-scanner-ms7a37-g3/ 底下的 "
         "work-10／work-11 output 檔，可以直接引用，不必重查。\n"
+        "9. **PM 對上一輪 QA 退回 3 條的獨立複驗結果**（PM 複驗檔："
+        "projects/barcode-scanner-ms7a37/logs/verify/todo_qa3_verify_20251225.md）：\n"
+        "   - 3 條退回**全部成立**。\n"
+        "   - **但 QA 自己給的 R16 修法也是錯的**：QA 建議寫成 `0.4545² × 2.2 = 0.45445 W`，"
+        "那個式子仍然預設「充電電流 454.5 mA 流過 R16」。\n"
+        "   R16 是接在 U2(MCP73831T-2ATI/OT) PROG 腳與 GND 之間的 RPROG 程式電阻，"
+        "流過它的是 PROG 參考電流 1.0 V / 2200 = 0.4545 mA，"
+        "正確功率 `P = (VPROG/RPROG)² × RPROG ≈ 0.45 mW`（依 DS21984A §5.1.2）。\n"
+        "   充電電流 454.5 mA（D-038）是對的，不在修正範圍。\n"
+        "   這一輪請檢查**修正後的**算式與結論是否正確，而不是只看有沒有改。\n"
+        "10. 4d 的 PNG 與工作日誌要求：PNG 需放在 03_pcb/drafts/，"
+        "工作日誌需放在 logs/worklog/（不是 logs 根目錄）；"
+        "若 EasyEDA 截圖在該環境確實取不到，報告應接受「已明寫原因並改列待確認」，"
+        "不接受留空或假造檔案。\n"
     ),
 }
+
+# 2026-12-25 13:52 (PM): the QA's own "fix" for the Rs dissipation formula
+# is also wrong - it keeps the assumption that the CHARGE current (454.5 mA)
+# flows through R16. It does not: R16 is the MCP73831 RPROG resistor, so the
+# current in it is the PROG reference current (1.0 V / 2200 = 0.4545 mA) and
+# P = (VPROG/RPROG)^2 * RPROG = 0.45 mW.
+#
+# Where this text has to live: GATE_WORK_EXTRA only reaches the QA baton
+# (relay_queue builds the QA task from stage["work_prompt"]). The baton that
+# has to EDIT the file reads stage["work_steps"][k]["prompt"], which carries
+# `common + _gate_rulings_and_reasons(...)`. So the correction has to be
+# in a text block that is concatenated into `common`.
+#
+# Verified with logs/verify/verify_channels.py: before this fix the marker
+# was YES in work_prompt and "no" in the step prompts.
+G3_PM_QA_FIXES = (
+    "\n\n【PM 對 2026-12-25 13:29 QA 退回 3 條之獨立複驗與修法（負責角色必讀）】\n"
+    "QA 報告：projects/barcode-scanner-ms7a37/logs/verify/qa/"
+    "queue_gate-barcode-scanner-ms7a37-g3_G3_qa1_1798176572.json\n"
+    "PM 複驗檔：projects/barcode-scanner-ms7a37/logs/verify/todo_qa3_verify_20251225.md\n"
+    "**先讀那份複驗檔再動手，不要只照 QA 的 reasons 原文改。**\n"
+    "1. **INTERFACES.md 需更新段落（QA 3b）**：在 pcb_v0.1_20251224.md 新增一節（§10 之後），"
+    "寫明 \"INTERFACES.md 需更新：板框（Board outline）-> 03_pcb/drafts/pcb_outline_v0.1_20261224.json"
+    "（暫定 49.9×69.0 mm，未經 G4 確認，狀態欄須標暫定）；PCB 3D（STEP）-> （尚未產生）\"，"
+    "並說明本檔未自行修改 INTERFACES.md（該檔僅 PM 可改）。\n"
+    "2. **Rs 發熱算式（QA 4b）——★QA 建議的修法也是錯的，PM 已更正**：\n"
+    "   QA 建議寫成 `0.4545² × 2.2 = 0.45445 W`，**那個式子仍然是錯的**——"
+    "它與原式一樣預設「充電電流 454.5 mA 流過 R16」，但 R16 是接在 U2(MCP73831T-2ATI/OT) "
+    "PROG 腳與 GND 之間的 **RPROG 程式電阻**，流過它的是 PROG 參考電流；"
+    "充電電流是流在 IC 內部（流出 VBAT 腳），不是流經 R16。\n"
+    "   正確算式：`P = (VPROG/RPROG)² × RPROG = (1.0/2200)² × 2200 ≈ 0.45 mW`"
+    "（依 DS21984A §5.1.2 之 IREG = 1000×VPROG/RPROG 推得；TI 表交叉驗證："
+    "RPROG 2 kΩ→500 mA、10 kΩ→100 mA、100 kΩ→10 mA）。\n"
+    "   **D-038 裁示不動**（454.5 mA 這個充電電流值是對的，1000/2.2 = 454.545 mA 實算相符），"
+    "要改的是發熱功率的算式，不是阻值、也不是充電電流。\n"
+    "   要同步修改：第 291 行（算式）、第 292 行（溫升結論）、第 324 行 U-11、第 364 行 D-038 判定。\n"
+    "3. **附帶原始證據（QA 4d）**：補 03_pcb/drafts/ 下的 PCB 擺位／佈線截圖 PNG"
+    "（要能看到 4 層疊層與 2 個內層覆銅）；**若本環境確實取不到 EasyEDA 截圖，"
+    "就明寫取不到的原因並在報告中把該項改列為待確認，不得留空**。"
+    "另外補 logs/worklog/ 下第 2／3／4 棒的工作日誌（3 個檔，放 worklog 不要放 logs 根目錄）。\n"
+    "4. **PM 補充（QA 未指出）**：pcb_s2_place_stackup_v0.1_20251225.md 第 54／70 行仍稱"
+    "「製程規則集與物理疊層未完成待確認」，那是老闆 12:18 GUI 操作前的狀態——"
+    "D-039 之 GUI 操作已完成 4 層實體層堆疊並經 PM 實測驗收。請在該檔加註其後已由 D-039 完成，"
+    "否則同一批交付物對層堆疊有兩種說法。\n"
+    "5. **PM 補充**：存檔 PCB1.epcb2 之 mtime／LAYER_PHYS 已由 PM 實測確認"
+    "（mtime 2026-12-25T12:18:24，LAYER_PHYS 含 15／16、Dielectric1/2/3），不要寫成「未驗證」。\n"
+)
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
 # runs and was cut off each time while it was still writing. The runner's
@@ -614,6 +675,15 @@ GATE_WORK_STEPS = {
     "G3": [
         {"key": "import_parity", "label": "PCB 匯入與 parity", "timeout": 1200,
          "files": [("pcb_parity", "json")],
+         "worklog": "g3_work1_parity_20251225.md",
+         "only": (
+             "**本棒範圍限制（極重要）**：本棒只做「PCB 匯入與 parity」。\n"
+             "上方『QA 退回的理由』段落與 PM 修正段落是給**第 4 棒**（RF／Power 審查及最終報告）的，"
+             "本棒**不要**修改 pcb_v0.1_20251224.md、不要加 §11、不要算 R16 發熱功率、不要產 PNG、"
+             "不要動其他交付物。\n"
+             "本棒唯一要重寫的檔案就是上面的 parity JSON（runner 用 mtime 判斷有無產出）。\n"
+             "本棒另外要寫一份工作日誌 logs/worklog/g3_work1_parity_20251225.md。\n"
+             "做完這兩件事就結束，不要擴大範圍。\n"),
          "todo": (
              "1. session.list 對到載入本專案的 session；PCB 由 G2 原理圖匯入（pcb_Document.importChanges(undefined, true)）。\n"
              f"2. 執行 pcb_setup.py parity --netlist <專案>/{_NETLIST_G3}，把輸出原文寫進 {{pcb_parity}}。\n"
@@ -623,6 +693,12 @@ GATE_WORK_STEPS = {
          "checks": [{"file": "pcb_parity", "json_eq": _PARITY_EQ, "json_empty": _PARITY_EMPTY}]},
         {"key": "place_stackup", "label": "擺件、板框、keep-out 與層堆疊", "timeout": 2400,
          "files": [("pcb_outline", "json"), ("pcb_place_check", "json"), ("pcb_s2_place_stackup", "md")],
+         "worklog": "g3_work2_place_stackup_20251225.md",
+         "only": (
+             "**本棒範圍限制**：本棒只做「擺件、板框、keep-out 與層堆疊」三個交付物。\n"
+             "上方『QA 退回的理由』與 PM 修正段落是給**第 4 棒**的，本棒不要改最終報告 pcb_v0.1_*.md、"
+             "不要加 §11、不要算 R16 發熱功率、不要產 PNG。\n"
+             "本棒另要寫工作日誌 logs/worklog/g3_work2_place_stackup_20251225.md。\n"),
          "todo": (
              "1. 層堆疊依 D-021：pcb_setup.py layers --copper 4；rules --name \"JLCPCB Capability(Multiple Layers Board)\"。\n"
              "   兩支都用 terminal 跑 pcb_setup.py，不要用 MCP invoke：easyeda-guard 會擋掉含「JLCPCB」的程式碼"
@@ -638,6 +714,12 @@ GATE_WORK_STEPS = {
                     {"file": "pcb_s2_place_stackup", "absent": _PLACEHOLDERS_BANNED}]},
         {"key": "route_drc", "label": "佈線與 DRC", "timeout": 3600,
          "files": [("pcb_drc", "json"), ("pcb_s3_routing_drc", "md")],
+         "worklog": "g3_work3_routing_drc_20251225.md",
+         "only": (
+             "**本棒範圍限制**：本棒只做「佈線與 DRC」兩個交付物。\n"
+             "上方『QA 退回的理由』與 PM 修正段落是給**第 4 棒**的，本棒不要改最終報告 pcb_v0.1_*.md、"
+             "不要加 §11、不要算 R16 發熱功率、不要產 PNG。\n"
+             "本棒另要寫工作日誌 logs/worklog/g3_work3_routing_drc_20251225.md。\n"),
          "todo": (
              "1. 先讀 getRatlines() 的 total 與 pcb_setup.py status，看板上還剩多少沒佈。"
              "**如果剩下的很少（<= 5 條飛線），不要重跑整輪自動佈線**——直接手動補那幾條，"
@@ -704,6 +786,15 @@ GATE_WORK_STEPS = {
                     {"file": "pcb_s3_routing_drc", "absent": _PLACEHOLDERS_BANNED}]},
         {"key": "rf_power_report", "label": "RF／Power 審查及最終報告", "timeout": 2400,
          "files": [("pcb_rf_power", "json"), ("pcb_parity_final", "json"), ("pcb", "md")],
+         "worklog": "g3_work4_rf_power_report_20251225.md",
+         "pm_fixes": True,
+         "only": (
+             "**本棒就是負責修正 QA 退回 3 條的那一棒**（QA 3b／4b／4d），"
+             "『QA 退回的理由』與下方 PM 修正段落都是給你的。\n"
+             "本棒要改的檔案：pcb_v0.1_20251224.md（加 §11、改 R16 算式與結論）、"
+             "pcb_s2_place_stackup_v0.1_20251225.md（加註 D-039 已完成四層實體堆疊）、"
+             "以及本棒的工作日誌 logs/worklog/g3_work4_rf_power_report_20251225.md。\n"
+             "**R16 的算式照 PM 修正段落寫，不要照抄 QA 的 reasons 原文**（QA 建議的修法本身也是錯的）。\n"),
          "todo": (
              "1. 從 EasyEDA 讀回實測值（invoke 讀 PCB 物件，不得用估計值），寫進 {pcb_rf_power}：\n"
              "   rf.keepout_mm.{x1,y1,x2,y2}、rf.objects_in_keepout（禁布區內走線／過孔／鋪銅／元件數）、"
@@ -717,7 +808,9 @@ GATE_WORK_STEPS = {
              "3. 最後才整合完整報告 {pcb}：依計畫 §0～§10，"
              "把 {pcb_s2_place_stackup}、{pcb_s3_routing_drc}、{pcb_drc}、{pcb_rf_power}、兩份 parity 的數據寫進去；"
              "不得留下「骨架，待補」「（待填）」「（骨架」「（填實中）」或任何「填實中」佔位字串"
-             "（佇列的內容檢查會逐字比對，命中就判失敗並退回）。\n"),
+             "（佇列的內容檢查會逐字比對，命中就判失敗並退回）。\n"
+             "4. **本棒還要寫工作日誌**：logs/worklog/g3_work4_rf_power_report_20251225.md，"
+             "寫本棒做了什麼、量到什麼、哪些項目待確認。\n"),
          "checks": [{"file": "pcb_rf_power", "json_num": _RF_NUM + _POWER_NUM},
                     {"file": "pcb_parity_final", "json_eq": _PARITY_EQ, "json_empty": _PARITY_EMPTY},
                     {"file": "pcb", "absent": _PLACEHOLDERS_BANNED}]},
@@ -749,7 +842,19 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
     steps = []
     for i, d in enumerate(defs, 1):
         mine = [files[stem] for stem, _ in d["files"]]
+        # 2026-12-25 14:0x (PM): a work step may also own a work-log file.
+        # It goes into `produces` so the runner's mtime check enforces it
+        # (the step fails if the log was not rewritten).
+        if d.get("worklog"):
+            mine = mine + [f"projects/{project}/logs/worklog/{d['worklog']}"]
         todo = d["todo"]
+        # 2026-12-25 14:0x (PM): the PM's verified corrections to the QA's
+        # fail items belong to the ONE step that edits the final report
+        # (G3 step 4). Putting them in `common` sent them to all four
+        # steps, and step 1 (parity) left its own file to go edit the
+        # report - burning its 20-minute budget with nothing produced.
+        if d.get("pm_fixes"):
+            todo = todo + "\n" + G3_PM_QA_FIXES
         for k, v in absolute.items():
             todo = todo.replace("{" + k + "}", v)
         prompt = (f"【第 {i}/{len(defs)} 棒：{d['label']}。只做這一棒的事，做完就結束；下一棒由佇列另外派】\n\n"
@@ -767,7 +872,8 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                     "**量到足以寫交付物的結論之後，就立刻寫檔，不要再繼續調查。**"
                     "已經量到的數值先寫進交付物，剩下的不確定項目在交付物裡寫「待確認」並說明怎麼確認，"
                     "不要為了追一個數字而耗盡回合。\n\n"
-                  + "【這一棒要做的事】\n" + todo + "\n" + _JSON_RULE + "\n" + common)
+                  + "\n【這一棒要做的事】\n" + todo + "\n"
+                  + (d.get("only") or "") + "\n" + _JSON_RULE + "\n" + common)
         checks = []
         for c in d["checks"]:
             c = dict(c)
@@ -2209,6 +2315,15 @@ def build_gate_request(project: str, gate: str) -> dict:
               "- > /tmp/x → 被拒\n"
               "- 命令列含 ; | && → 允許清單一律不適用\n"
               "- 一次一個 terminal 呼叫只跑一個命令；若某條命令要批准，改用 read_file／search_files／write_file 完成\n")
+    # 2026-12-25 13:52 (PM): the PM's verified corrections to the QA's three
+    # fail items must reach the baton that EDITS the files (work step 4, the
+    # RF/Power + final report step) and the QA baton, but NOT the other
+    # three steps: relay_queue prepends the QA reasons to EVERY step, so
+    # step 1 (parity) went off to edit the final report instead of writing
+    # its parity file and burned its 20-minute budget (G3-work-12, 13:55).
+    # `common` is concatenated into every step prompt, so the corrections
+    # must NOT live in `common` - they go into the step that owns the file
+    # (see GATE_WORK_STEPS["G3"][3]["only"]) and into the QA baton.
     steps = build_work_steps(project, gate, common + _gate_rulings_and_reasons(project, gate)) \
         if gate in GATE_WORK_STEPS else []
     if steps:

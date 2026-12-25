@@ -1,0 +1,47 @@
+=== work steps
+  steps: 4
+
+  step 1: PCB 匯入與 parity  timeout=1200
+    produces: ['pcb_parity_v0.1_20261224.json', 'g3_work1_parity_20251225.md']
+  [OK ] step1 has scope limit
+  [OK ] step1 lists a worklog
+  [OK ] step1 worklog in produces
+
+  step 2: 擺件、板框、keep-out 與層堆疊  timeout=2400
+    produces: ['pcb_outline_v0.1_20261224.json', 'pcb_place_check_v0.1_20261225.json', 'pcb_s2_place_stackup_v0.1_20261225.md', 'g3_work2_place_stackup_20251225.md']
+  [OK ] step2 has scope limit
+  [OK ] step2 lists a worklog
+  [OK ] step2 worklog in produces
+
+  step 3: 佈線與 DRC  timeout=3600
+    produces: ['pcb_drc_v0.1_20261225.json', 'pcb_s3_routing_drc_v0.1_20261225.md', 'g3_work3_routing_drc_20251225.md']
+  [OK ] step3 has scope limit
+  [OK ] step3 lists a worklog
+  [OK ] step3 worklog in produces
+
+  step 4: RF／Power 審查及最終報告  timeout=2400
+    produces: ['pcb_rf_power_v0.1_20261225.json', 'pcb_parity_final_v0.1_20261225.json', 'pcb_v0.1_20261224.md', 'g3_work4_rf_power_report_20251225.md']
+  [OK ] step4 has scope limit
+  [OK ] step4 lists a worklog
+  [OK ] step4 worklog in produces
+
+=== PM correction block routing
+  [OK ] step1 does NOT carry PM fixes
+  [OK ] step2 does NOT carry PM fixes
+  [OK ] step3 does NOT carry PM fixes
+  [OK ] step4 carries PM fixes
+  [OK ] step4 carries R16 formula
+  [OK ] step4 says R16 fix is NOT QA's
+
+=== QA baton (work_prompt)
+  [OK ] QA prompt carries PM verification summary
+  [OK ] QA prompt carries correct R16 power
+  [OK ] QA prompt warns QA's own fix is wrong
+
+=== owner ruling (D-040) still reaches the request
+  [OK ] D-040 ruling present
+
+=== totals
+  step timeouts: [1200, 2400, 3600, 2400] total=9600s
+
+RESULT: PASS
