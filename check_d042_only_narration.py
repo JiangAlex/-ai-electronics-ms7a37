@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/check_d042_only_narration.py

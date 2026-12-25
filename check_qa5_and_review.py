@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/check_qa5_and_review.py

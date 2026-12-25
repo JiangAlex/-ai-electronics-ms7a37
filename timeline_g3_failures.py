@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/timeline_g3_failures.py

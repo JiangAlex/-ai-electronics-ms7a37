@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/resume_g3_after_answer.py

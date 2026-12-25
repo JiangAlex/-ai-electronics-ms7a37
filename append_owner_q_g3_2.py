@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/append_owner_q_g3_2.py

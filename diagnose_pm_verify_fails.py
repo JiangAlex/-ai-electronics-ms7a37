@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/diagnose_pm_verify_fails.py
