@@ -135,6 +135,23 @@
       "via_blind_buried_count": 0
     }
   },
+  "stackup_copper_thickness": {
+    "outer_layer_mil": 1.37795,
+    "outer_layer_oz": 1.0,
+    "inner_layer_mil": 0.59843,
+    "inner_layer_oz": 0.5,
+    "d021_outer": "符合（D-021 之 1 oz 僅對外層成立）",
+    "d021_inner": "符合（D-042：老闆 2026-12-25 接受內層 0.5 oz；D-021 補註外層 1 oz／內層 0.5 oz）；收斂 G4 與 D-040 同批向板廠確認四層 1 oz 可得性",
+    "source": "MCP easyeda_pro_call path=invoke（session=bca739a5-d0cc-44d1-9f58-f062f46ac297），pcb_Layer.getStackup() 於 2026-12-25T12:37 讀回（Tier A）：Top Layer 與 Bottom Layer = 1.37795 mil（Outer layer thickness 1oz）、Inner1 與 Inner2 = 0.59843 mil（Inner layer thickness）。本棒（G3-work-48／第 48/48 棒）未重新讀取 EasyEDA，沿用該次實測原文。",
+    "inner_copper_ruling": {
+      "decision": "D-042",
+      "date": "2026-12-25",
+      "text": "老闆裁示接受內層 0.5 oz；D-021 銅厚條款補註「外層 1 oz／內層 0.5 oz」",
+      "converge_at": "G4（與 D-040 內層重分配同批向板廠確認四層 1 oz 可得性）",
+      "source": "DECISIONS.md D-042（第 48 行；老闆本人答覆（2026-12-25）／已確認，老闆經 8766 網頁、經 relay_queue）；原始紀錄 logs/queue/answers/gate-barcode-scanner-ms7a37-g3__G3.json 第 9 行、logs/owner_rulings.jsonl 第 8 筆",
+      "scope_note": "裁示範圍只答 U-23（內層銅厚），不涉 U-21／U-22；本棒未重跑任何量測，銅厚數值（外層 1.37795 mil／內層 0.59843 mil）未變動，僅敘述同步。"
+    }
+  },
   "notes": [
     "所有數值皆為 MCP invoke 讀回 EasyEDA PCB 物件後自行換算（EasyEDA PCB 原始單位 mil，1 mil = 0.0254 mm），非估算值；原始輸出見 raw_stdout。",
     "本棒為量測與審查，未修改任何 PCB 內容（未擺件、未佈線、未鋪銅、未改板框與層堆疊）；僅調整 EasyEDA 檢視狀態（4 銅層可見、正常亮度、全板縮放）以擷取圖面證據，不改動設計資料。",
@@ -151,6 +168,10 @@
     "2026-12-25 17:0x 重跑（G3-work-26／第 26/26 棒，QA qa2 第 2 次退回修改）說明：本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值；唯一實質修正為本檔 notes 與 measurements_detail.rf.objects_in_keepout_breakdown：刪除「禁布區四項規則皆生效」之推論，改為如實揭露內層覆銅在 ANT_KEEPOUT 內之面積量測結果，並註明 rf.objects_in_keepout = 0 之數值不含內層覆銅。",
     "2026-12-25 18:4x 重跑（G3-work-32／第 32/32 棒，QA qa3 第 3 次退回修改）說明：本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值；唯一實質修正為本檔 measurements_detail.rf.objects_in_keepout_breakdown 之 copper_pour_area_in_keepout_mm2：依第 3 棒可判偽補測（03_pcb/drafts/pcb_drc_v0.1_20261225.json，2026-12-25T18:39:30+08:00 讀回，第 152–304 行 antenna_keepout_pour_check）改為 Inner1_GND 0.0／Inner2_SYS_3V3 0.0，並新增 copper_pour_area_source 欄載明出處與自我一致性判準 1–4；刪除以覆銅多邊形頂點數作為無侵入依據之欄位與敘述。殘餘未解項（NO_POURS 對內層 poured 之涵蓋範圍）維持待確認，見 §7 U-22。",
     "2026-12-25 19:3x 重跑（G3-work-33／第 33/33 棒）說明：本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值；依 PM 2026-12-25 19:2x 更正紀錄（logs/verify/todo_pour_scale_correction_20251225.md，更正同日 17:0x 裁決），禁布區內層覆銅數值已定案為 Inner1（GND）0.00 mm²、Inner2（SYS_3V3）0.00 mm²——先前另一版之 Inner2 有侵入之估計值係 poured fill（10 mil = 0.254 mm/unit）與 region／pour border（1 mil = 0.0254 mm/unit）兩種 primitive 座標尺度混用所致的量測假象（該估計值非真實覆蓋缺陷），已作廢。校準依據為與板面內容無關之「同網路過孔是否落在自己的覆銅內」：0.254 mm/unit 下 13/13 落入、0.0254 mm/unit 下 0/13 落入。本檔 copper_pour_area_in_keepout_mm2 之數值（0.0／0.0）與該定案一致，未變動。殘餘未解項（NO_POURS 對內層 poured 之涵蓋範圍無法由 API 確認）維持待確認（§7 U-22），不得寫成已解決／可接受／不影響。",
-    "D-039 落實狀態：本檔不承載 D-039 加註；D-039（老闆 2026-12-25 GUI 完成四層實體堆疊、PM 實測驗收、存檔 mtime 2026-12-25T12:18:24）之加註已由第 2 棒 G3-work-25 寫入 03_pcb/drafts/pcb_s2_place_stackup_v0.1_20251225.md 之 §1.4 與 §5 結論第 1 點；本檔另以 pcb_drc_v0.1_20261225.json 之 raw_stdout_physical_stackup（4 銅層 3 介質、總厚 1.5862 mm、規則組 JLCPCB Capability(Multiple Layers Board)）交叉佐證。"
+    "D-039 落實狀態：本檔不承載 D-039 加註；D-039（老闆 2026-12-25 GUI 完成四層實體堆疊、PM 實測驗收、存檔 mtime 2026-12-25T12:18:24）之加註已由第 2 棒 G3-work-25 寫入 03_pcb/drafts/pcb_s2_place_stackup_v0.1_20251225.md 之 §1.4 與 §5 結論第 1 點；本檔另以 pcb_drc_v0.1_20261225.json 之 raw_stdout_physical_stackup（4 銅層 3 介質、總厚 1.5862 mm、規則組 JLCPCB Capability(Multiple Layers Board)）交叉佐證。",
+    "2026-12-25 20:0x 重跑（G3-work-41／第 41/41 棒，QA qa4 第 4 次退回修改）說明：本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值；唯一實質修正為本檔新增 stackup_copper_thickness 區塊（如實揭露內層銅厚 0.59843 mil＝0.5 oz 與 D-021 之 1 oz 不同；該欄位當時之狀態已於其後由 D-042 更新，見下一條 D-042 落實 note），並新增本條 note。禁布區內層覆銅數值（Inner1／Inner2 皆 0.00 mm²）與其結論「待確認」不變，U-22 仍保留。",
+    "D-041（老闆 2026-12-25 裁示，DECISIONS.md 第 47 行）：G3 得以帶著 U-22（禁布區殘餘未解項）批准，該未解項於 G4 與 D-040 內層重分配同批收斂。老闆於 EasyEDA 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 之佐證需求**仍保留**（U-22 未撤銷）；D-041 之裁示範圍不豁免 QA 第 4 輪 4d／4e／4f 三條交付物敘述修正。",
+    "D-042 落實（老闆 2026-12-25 裁示接受內層 0.5 oz，DECISIONS.md 第 48 行；老闆經 8766 網頁、經 relay_queue；來源 logs/queue/answers/gate-barcode-scanner-ms7a37-g3__G3.json 第 9 行、logs/owner_rulings.jsonl 第 8 筆）：**裁示範圍只答 U-23（內層銅厚）**，故本檔 stackup_copper_thickness.d021_inner 由「待老闆裁示」改為「符合（D-042…）」，並新增 inner_copper_ruling 區塊；U-23 收斂關卡由 G5 前移至 G4（與 D-040 同批向板廠確認四層 1 oz 可得性；不可得即以 0.5 oz 結案）。**數值面完全未變**：外層 1.37795 mil（1 oz）、內層 0.59843 mil（0.5 oz）維持原實測值（`pcb_Layer.getStackup()` 2026-12-25T12:37 讀回），本棒未重新讀取 EasyEDA、未重跑任何量測，僅改敘述。D-042 不涉 U-21／U-22，禁布區覆銅 0.00 mm² 與其「待確認」結論不變，U-22 仍保留。",
+    "2026-12-25 23:3x 重跑（G3-work-48／第 48/48 棒，PM 第 2 次驗收 fail 之補件 P-2）說明：本棒未重新讀取 EasyEDA、未重新量測 RF／Power 數值；唯一實質修正為 stackup_copper_thickness.d021_inner 之敘述同步 D-042、新增 inner_copper_ruling 區塊與本條 note。所有既有數值（rf／power／raw_stdout）一個都未改動，raw_stdout 維持巢狀 JSON 物件（dict，非字串）。"
   ]
 }

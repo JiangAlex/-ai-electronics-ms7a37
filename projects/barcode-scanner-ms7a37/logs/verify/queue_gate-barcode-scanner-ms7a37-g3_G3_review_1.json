@@ -1,0 +1,32 @@
+{
+  "result": "ask",
+  "reasons": [
+    "交付物達標：QA 第 4 輪（qa5，logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g3_G3_qa5_1798202007.json）19 項檢查全數 pass、reasons 空；本棒 13 個 produces 全部存在且非空（03_pcb/drafts/ 下 9 份＋logs/worklog/ 下 4 份）。",
+    "PM 獨立複核 parity（不採信 QA 轉述）：pcb_parity_v0.1_20261224.json 第 5-18 行與 pcb_parity_final_v0.1_20251225.json 第 5-17 行皆為巢狀 JSON 物件，parts 45／45、nets 37／37、nets_ok 37，refs_only_in_netlist／refs_only_in_netlist 之外四類差異陣列（refs_only_in_netlist、refs_only_in_pcb、net_problems、pcb_nets_not_in_netlist）皆為空陣列，parity＝ok。",
+    "PM 獨立複核 DRC：pcb_drc_v0.1_20261225.json 第 19-31 行 summary.total=0、clean=true，ratlines.total=0（第 306-310 行原文 {\"items\":[],\"hasMore\":false,\"total\":0}），pour_count=2（第 66／95 行）、copperLayersInStackup=[Top Layer,Inner1,Inner2,Bottom Layer]（第 73 行）、totalThickness_mm=1.5862（第 86 行）、copperLayerCount=4（第 88 行）、規則組 JLCPCB Capability(Multiple Layers Board)（status 第 27 行）。",
+    "QA 第 4 輪 4d 已修正（PM 實測行號）：pcb_v0.1_20261224.md 第 55 行銅厚列改為「外層 1.37795 mil（1 oz）符合；內層 0.59843 mil（0.5 oz）待確認（老闆裁示，見 §7 U-23）」；第 373 行 D-021 判定改為「部分符合…1 oz 僅外層符合，內層 0.5 oz 待老闆裁示」；第 365 行新增 U-23 五欄齊全（需老闆裁示＝是）；第 478 行 §11.1b 交棒第 4 列；pcb_rf_power_v0.1_20251225.json 第 141／145 行新增 stackup_copper_thickness（outer 1.37795 mil／1 oz、inner 0.59843 mil／0.5 oz）。",
+    "QA 第 4 輪 4e 已修正（PM 跨檔比對五份檔案口徑一致）：pcb_s2_place_stackup_v0.1_20251225.md 第 152／263／275-285 行、pcb_place_check_v0.1_20251225.json 第 183 行、pcb_outline_v0.1_20261224.json 第 106／112 行、pcb_s3_routing_drc_v0.1_20251225.md 第 108／176／215／252 行、pcb_v0.1_20261224.md 第 364 行（U-22）共同口徑為「覆銅面積 0.00 mm² 已定案（該數值不再需要確認）＋NO_POURS 對內層 poured 是否逐條生效仍無法由 API 確認＋仍待老闆 GUI 切 Inner2 層目視 X 16.5-33.5／Y 48.0-69.0 mm 佐證＋交棒項保留、收斂 G4」，未出現「已解決／可接受／不影響」字樣。",
+    "QA 第 4 輪 4f 已修正（PM 雙向字元校準）：對 03_pcb/drafts/ 全目錄以半形 141-158、全形 141–158、「第 141」三種寫法搜尋 → 命中 0；改以 152-304／152–304 搜尋 → 命中 25（pcb_v0.1_20261224.md 第 208／364／476／553／572／597 行、pcb_s3_routing_drc_v0.1_20251225.md 第 110／241 行、pcb_s2_place_stackup_v0.1_20251225.md 第 18／22／136／137 行、pcb_place_check_v0.1_20251225.json 第 182 行、pcb_outline_v0.1_20261224.json 第 20／89／104 行、pcb_drc_v0.1_20261225.json 第 356／359 行、pcb_rf_power_v0.1_20251225.json 第 98／161 行）。",
+    "PM 以 calc.py 實算覆核 R16 功率：P=(1.0/2200)*(1.0/2200)*2200*1000 = 0.4545454545 mW，與 pcb_v0.1_20261224.md 第 319 行「0.4545 mW（I(R16)=1.0V/2200Ω=0.4545 mA，非 454.5 mA 充電電流）」一致；原草稿 0.454 W 已修正。充電電流 1000*1.0/2200 = 0.4545454545 A = 454.5 mA，與 D-038 一致。",
+    "PM 以 calc.py 實算銅厚：內層 0.59843 mil = 15.200 µm（≈0.437 oz 當量，比 0.5 oz 標稱 17.5 µm 略薄）、外層 1.37795 mil = 34.99993 µm（≈1 oz 當量）。交付物以「約 0.5 oz」表述，屬可接受之近似，不另開退回項，但裁示時須一併知悉此數值。",
+    "PM 抽查未執行之檢查未被宣稱為已通過：pcb_v0.1_20261224.md §7 未驗證表第 343-365 行明列 U-1／U-4（90 Ω 阻抗未驗證）／U-5（skew 1.263 mm、FS 69.954 mm 未達 D-021）／U-9／U-10／U-12（WiFi TX 紋波未實測）／U-13～U-16／U-17（CLI drc 不可用）／U-19（已收斂）／U-20／U-21（J3 殘餘違規）／U-22／U-23。",
+    "PM 抽查交付物無骨架／佔位字：對 03_pcb/drafts/ 搜尋「待填／填實中／待補／骨架／TBD／fake output」→ 命中 0；且 pcb_v0.1_20261224.md 第 13 行載明「本文件為草稿，非正式版；G3 未經老闆批准前不可輸出正式 Gerber」，無「可輸出 Gerber」宣稱。",
+    "PM 驗 GATES.md G3 列「AI 草稿／證據」欄：11 條專案內相對路徑逐條 os.path.exists → 全數存在（logs/dispatch/queue_…-g3_G3_plan.md、redo_g3_step4_keepout_pour_20251225.md、redo_g3_step3_keepout_pour_recheck_20251225.md、todo_d040_layer_reassign_20251225.md、logs/verify/todo_qa3_verify_20251225.md、todo_pour_scale_correction_20251225.md、qa4_pm_handling_20251225.md、qa4_three_fixes_20251225.md、reviews/gate_review_G3_v0.4_20251225.md、v0.5、logs/verify/cst328_i2c_address_evidence_20251224.md）。",
+    "PM 行為層級覆核：本關未執行 gate_approve.py、未改 GATES.md 狀態／批准人／批准日期三欄、未改 DECISIONS.md、未寫 08_release/、未輸出 Gerber／BOM／CPL、未登入 JLCPCB。",
+    "本棒判定為 ask 而非 pass 的唯一原因：pcb_v0.1_20261224.md 第 365 行 U-23「內層銅厚 0.59843 mil（0.5 oz）與 D-021 要求的 1 oz 不同」之「需老闆裁示」欄仍為「是」，且 DECISIONS.md 與 logs/owner_rulings.jsonl 查無此題之老闆答覆（D-041 只涵蓋 U-22，未涉 U-23）。依 pm-gate-review-verdict §2，交付物達標但仍需老闆裁示者判 ask；GATES.md G3 列待確認欄亦已填回 Q-G3-2，故此刻 gate_approve.py 會以「待確認事項還沒清空」擋下——這是正確行為，不是故障。",
+    "審核包已就位：reviews/gate_review_G3_v0.6_20261225.md（本次撰寫，取代 v0.5），載明要批准什麼、老闆裁示落實、三條 fail 修正落實、PM 獨立複驗 10 項、檢查清單與已知風險；GATES.md 證據欄已加 v0.6 與本次 QA 報告、驗收 JSON 之指涉。待確認欄在老闆答覆前維持非空。"
+  ],
+  "questions": [
+    {
+      "id": "Q-G3-2",
+      "text": "內層銅厚：G3 實測（pcb_Layer.getStackup()，2026-12-25 12:37 讀回）外層 Top／Bottom = 1.37795 mil（≈34.999 µm ≈ 1 oz 當量），內層 Inner1／Inner2 = 0.59843 mil（≈15.200 µm ≈ 0.437 oz 當量）。D-021 只寫「1 oz」未區分內外層，故本關 D-021 判定為「部分符合」。JLCPCB 四層板標準製程之內層銅厚即為 0.5 oz，要內層 1 oz 須板廠製程指定且可能需加價／改最小線寬規則。請裁示：接受內層 0.5 oz（並於 D-021 補註「外層 1 oz／內層 0.5 oz」），或要求內層 1 oz（G4 與 D-040 內層重分配同批向板廠確認四層 1 oz 可得性；若不可得，須重估 L3 電源平面（僅 SYS_3V3）之載流裕度與 Inner1 全 GND 平面之阻抗）。",
+      "type": "choice",
+      "options": [
+        "(a) 接受內層 0.5 oz（0.59843 mil／≈15.2 µm），於 D-021 補註「外層 1 oz／內層 0.5 oz」，G3 據此批准；U-23 收斂關卡由 G5 前移至 G4 與 D-040 同批向板廠確認製程可得性",
+        "(b) 要求內層 1 oz：G4 與 D-040 內層重分配時同批向板廠確認四層板 1 oz 製程可得性；不可得則重估內層載流與阻抗並可能需改 4 層分層方案",
+        "(c) 暫不裁示，維持「待確認」，G3 不得批准（PM 不代裁）"
+      ],
+      "suggest": "(a)"
+    }
+  ]
+}

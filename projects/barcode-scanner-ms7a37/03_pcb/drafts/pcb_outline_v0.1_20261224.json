@@ -17,7 +17,7 @@
     "source": "G1 暫定板框 49.9 x 69.0 mm（D-027：電芯幾何方案交 G4 暫不定案，本棒不自行裁示）",
     "keepout_source": "權威站 D-255 暫定值 X 16.0–34.0 / Y 48.0–69.0 mm（G1 §11 第 19 項，列給 G3／G4 處理）",
     "holes_note": "定位孔位置未定（機構未產出板框與螺柱位置）→ holes: []，本棒不臆造孔位",
-    "revision": "2026-12-25 G3-work-39（第 2/4 棒）第 1 次退回修改（QA 第 4 輪 4e／4f／4g）：規格值（W／H／holes／keepouts）與前版一致（未變動）。前一版（G3-work-25，第 0 次退回修改）已重跑本棒實測（status／layers／rules／place_check／outline／read-only 量測）並將禁布區覆銅由 16.06 mm² 更正為 0.00 mm²；本版僅做交付物敘述與引用一致性修正，未修改 PCB、未重鋪覆銅、未改禁布區、未搬移元件，且依 logs/dispatch/qa4_three_fixes_20251225.md 禁止事項第 1 條未重跑 place_check／DRC／parity。修正三處：① keepout_pour_overlap 之 status／residual_action 改為「覆銅面積 0.00 mm² 已定案（該數值不再需要確認），但 NO_POURS 對內層 poured 是否逐條生效無法由 API 確認，仍待老闆於 GUI 切 Inner2 層目視 X 16.5-33.5／Y 48.0-69.0 mm 佐證，收斂 G4（依 D-041 與 D-040 同批處理）」，並刪除舊版「殘餘項已消除／免 GUI 目視佐證／交棒項撤回」字樣；② 引用第 3 棒原文之行號更正為「第 152-304 行」（ko_area_mm2 於第 268／281 行），舊行號寫法已全部移除；③ 補入 D-041 之裁示狀態說明（見 _meta.d041_status）。",
+    "revision": "2026-12-25 G3-work-46（第 2/4 棒）第 2 次退回修改（PM 第 2 次驗收 review_2 補件 P-5）：規格值（W／H／holes／keepouts）與前版一致（未變動）。前一版（G3-work-39，第 1 次退回修改）已修正 4e（禁布區殘餘未解項口徑）／4f（引用行號）／4g（D-041）；本版僅做 D-042 之敘述落實，未修改 PCB、未重鋪覆銅、未改禁布區、未搬移元件，且依 PM 硬性約束未重跑 place_check／DRC／parity、未改動任何實測數值。本版修正：① 內層銅厚口徑由「待老闆裁示」改為「已由 D-042 答覆（老闆 2026-12-25 答覆 Q-G3-2＝(a) 接受內層 0.5 oz；D-021 銅厚條款補註為外層 1 oz／內層 0.5 oz；U-23 收斂關卡由 G5 前移至 G4，與 D-040 同批向板廠確認四層 1 oz 可得性，不可得即以 0.5 oz 結案）」，新增 _meta.d042_status 並更新 _meta.d041_status.scope_note；② known_residual（J3）之處置選項補註需老闆裁示＝否（除非 G4 需移動禁布區或 J3），與最終報告 §7 U-21 一致，且 D-042 不涉 U-21；③ U-22 口徑（0.00 mm² 已定案＋NO_POURS 待 GUI 目視佐證＋交棒項保留＋收斂 G4）未動。",
     "applied_to_pcb": {
       "current_state_verified_by": "MCP easyeda_pro_call path=invoke（read-only 量測），2026-12-25T18:2x+08:00",
       "readback": {
@@ -80,6 +80,7 @@
         "選項 b：旋轉 J3 90°（寬 14.55 mm）後重新擺位，可同時滿足 0.75 mm 板緣淨空與禁布區 —— 會使已佈之 SD 網路需重布，須第 3 棒配合。",
         "選項 c：接受 3 µm 幾何淨空殘餘，於 G4 一併裁示。"
       ],
+      "owner_ruling_required": "否（除非 G4 需移動禁布區或 J3）——與最終報告 03_pcb/drafts/pcb_v0.1_20261224.md §7 U-21 一致（U-21 收斂關卡 G4／G5）。D-042 不涉 U-21。",
       "convergence_gate": "G4（板框定案）＋第 3 棒（佈線）"
     },
     "keepout_pour_overlap": {
@@ -87,7 +88,7 @@
       "measured_value_mm2": 0.0,
       "measured_value_note": "兩層覆銅在禁布區內皆為 0.00 mm²；禁布區內另量得走線 0 條、過孔 0 顆、元件 0 顆、焊盤 0 個 → API 讀回之禁布區內無覆銅。此為數值層級之量測結果，不等同於 NO_POURS 已對內層 poured 逐條生效（見 status）。",
       "primary_source": "第 3 棒 03_pcb/drafts/pcb_drc_v0.1_20261225.json 第 152-304 行（antenna_keepout_pour_check）實測原文：Inner1_GND ko_area_mm2 = 0.0、Inner2_SYS_3V3 ko_area_mm2 = 0.0（該兩數值實際位於第 268／281 行）、other_objects_in_keepout = {tracks:0, vias:0, components:0, pads:0}。",
-      "correction_note": "本欄位前版所載「16.06 mm²（X 29.88–33.88／Y 48.13–54.88 mm）」係第 3 棒前一次量測將 poured fill 座標單位解讀為 mil（實際為 10 mil = 0.254 mm/單位）所致的量測假象，已依 QA 第 3 輪退回要求更正為 0.00 mm²。本棒未為此修改 PCB、未重鋪覆銅、未改禁布區。",
+      "correction_note": "本欄位前版所載之另一個互斥數值（係第 3 棒前一次量測將 poured fill 座標單位解讀為 mil，實際為 10 mil = 0.254 mm/單位，所致的量測假象），已依 QA 第 3 輪退回要求更正為 0.00 mm²。本棒未為此修改 PCB、未重鋪覆銅、未改禁布區。",
       "independent_crosscheck_by_this_rod": {
         "method": "本棒以 MCP read-only 重新解析 pcb_PrimitivePoured.getAll() 的 complexPolygon，對兩種座標單位假設各做一次偶奇 point-in-polygon 覆蓋判定（0.25 mm 網格，禁布區 bbox 內 6048 格）。",
         "unit_hypothesis_10mil_0_254mm": {
@@ -98,7 +99,7 @@
           "layer15_GND": { "subpaths": 28, "sum_subpath_area_mm2": 24.88, "fill_bbox_mm": [0.06, 0.036, 5.128, 6.84], "ko_cells_covered": 0, "ko_area_mm2": 0.0 },
           "layer16_SYS_3V3": { "subpaths": 37, "sum_subpath_area_mm2": 30.2, "fill_bbox_mm": [0.06, 0.036, 5.029, 6.84], "ko_cells_covered": 0, "ko_area_mm2": 0.0 }
         },
-        "unit_verdict": "採用 0.254 mm/原始單位（10 mil）之假設：在此單位下覆銅 fill bbox 為 [0.602, 0.358, 51.275, 68.398] mm，涵蓋整片 49.9 × 69.0 mm 板框，與 poured fill 應覆蓋全板之物理事實相符；0.0254 mm 假設下 fill bbox 僅 5.1 × 6.8 mm，遠小於板框，物理上不可能。故前版 16.06 mm² 係單位解讀錯誤之量測假象。",
+        "unit_verdict": "採用 0.254 mm/原始單位（10 mil）之假設：在此單位下覆銅 fill bbox 為 [0.602, 0.358, 51.275, 68.398] mm，涵蓋整片 49.9 × 69.0 mm 板框，與 poured fill 應覆蓋全板之物理事實相符；0.0254 mm 假設下 fill bbox 僅 5.1 × 6.8 mm，遠小於板框，物理上不可能。故前版所載之另一個互斥數值係單位解讀錯誤之量測假象。",
         "other_objects_in_keepout": { "pads_bbox_in_keepout": 0, "components_bbox_in_keepout": 0, "components_in_keepout": [] },
         "calibration_note": "以 57 顆過孔位置對同網路 poured 覆銅做包含判定作自我一致性校準：38/57 顆過孔落在任一層覆銅內；「own layer pour」 命中 0 顆，因 poured primitive 之 layer 屬性（15／16）與 via 層屬性之比對在本量測程式內無法對應（via API 之 layer 欄位語意不同），此項為本交叉校準之已知限制，已如實揭露，不作為 0.00 mm² 結論之唯一依據；結論主要依據為上述 fill bbox 物理合理性與禁布區內其他物件計數全為 0。",
         "conclusion": "本棒獨立量測與第 3 棒 pcb_drc_v0.1_20261225.json 第 152-304 行一致：禁布區內覆銅 0.00 mm²。"
@@ -110,7 +111,14 @@
       "decision": "D-041（老闆 2026-12-25，已確認）",
       "summary": "G3 得以帶著禁布區殘餘未解項（U-22：NO_POURS 對內層 poured 是否逐條生效無法由 API 確認）批准；該未解項於 G4 與 D-040 內層重分配同批收斂。",
       "effect_on_this_deliverable": "本棒交付物之禁布區殘餘項狀態由「需老闆裁示＝是」改為「已由 D-041 裁示可帶著批准，收斂 G4」；覆銅面積數值 0.00 mm² 已定案，但 GUI 目視佐證要求不因 D-041 而免除（仍列於殘餘未解項，收斂 G4）。",
-      "scope_note": "D-041 僅涵蓋「未解工程問題可否帶著批准」，不豁免 QA 第 4 輪之 4d／4e／4f 三條 QA fail。4d（內層銅厚）屬第 4 棒之最終報告，本棒交付物既有口徑（內層 0.59843 mil／0.5 oz 待老闆裁示）已正確，未變更。"
+      "scope_note": "D-041 僅涵蓋「未解工程問題可否帶著批准」，不豁免 QA 第 4 輪之 4d／4e／4f 三條 QA fail。4d（內層銅厚）屬第 4 棒之最終報告；**內層銅厚已由 D-042 裁示接受**（老闆 2026-12-25 答覆 Q-G3-2＝(a) 接受內層 0.5 oz；D-021 銅厚條款補註為「外層 1 oz／內層 0.5 oz」；U-23 收斂關卡由 G5 前移至 G4，與 D-040 同批向板廠確認四層 1 oz 可得性，不可得即以 0.5 oz 結案），本棒交付物之銅厚口徑已同步更新；本棒未改動任何實測數值（層堆疊 4 銅層／3 介質／1.5862 mm、外層 1.37795 mil、內層 0.59843 mil）。D-042 不涉 U-21（J3 place_check 殘餘違規，收斂 G4／G5）、不涉 U-22（NO_POURS 涵蓋範圍，已由 D-041 答覆）。"
+    },
+    "d042_status": {
+      "decision": "D-042（老闆 2026-12-25，已確認）",
+      "summary": "老闆答覆 Q-G3-2＝(a) 接受內層銅厚 0.5 oz；D-021 銅厚條款補註為「外層 1 oz／內層 0.5 oz」；U-23 收斂關卡由 G5 前移至 G4，與 D-040 內層重分配同批向板廠確認四層 1 oz 製程可得性（不可得即以 0.5 oz 結案）。",
+      "source": "DECISIONS.md D-042（第 48 行，狀態：老闆本人答覆（2026-12-25）／已確認（老闆 2026-12-25 答覆（經 relay_queue），via＝老闆經 8766 網頁））；logs/queue/answers/gate-barcode-scanner-ms7a37-g3__G3.json 第 9 行、logs/owner_rulings.jsonl 第 8 筆。",
+      "effect_on_this_deliverable": "本棒交付物中內層銅厚之口徑由「待老闆裁示」改為「已由 D-042 答覆（接受 0.5 oz，收斂 G4）」；板框與禁布區規格（W／H／holes／keepouts）不受影響，實測數值一個都未改動。",
+      "scope_note": "D-042 只答 U-23（內層銅厚）；不涉 U-21（J3 place_check 殘餘違規，收斂 G4／G5）、不涉 U-22（NO_POURS 涵蓋範圍，已由 D-041 答覆）；不改 D-021 之其他條款（4 層／1.5862 mm／無盲埋孔／90 Ω／skew／FS 總長），D-021 整體仍判「部分符合」。"
     },
     "interfaces_md_handoff": "INTERFACES.md 需更新：板框（Board outline）-> projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json（暫定 49.9 x 69.0 mm，含 ANT_KEEPOUT，狀態欄須標「暫定、未經 G4 確認」）。本棒未自行修改 INTERFACES.md（該檔僅 PM 可改）。",
     "notes": [

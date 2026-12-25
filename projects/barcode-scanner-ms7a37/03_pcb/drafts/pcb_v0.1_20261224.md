@@ -15,7 +15,7 @@
 | EasyEDA 專案路徑 | `/home/alex_chiang/Documents/EasyEDA-Pro/projects/barcode-scanner-ms7a37-g2-draft` |
 | PCB 文件 UUID | `780a73dc2883f659`（Board2；父原理圖 Schematic2 uuid `2cd8cbdaae45bc86`） |
 | session id | `bca739a5-d0cc-44d1-9f58-f062f46ac297`（origin=user；全程沿用，未 `session.abort`、未另開實例） |
-| 操作時刻表 | 第 1 棒（匯入＋parity）2026-12-25 01:0x；第 2 棒（擺件／板框／keep-out／層堆疊）01:05–01:43；老闆 GUI 重建 4 層實體層堆疊並存檔 12:18；第 3 棒（佈線＋DRC＋內層鋪銅）12:2x–12:37；第 4 棒（RF／Power 實測＋final parity）14:52–15:04（QA 退回第 1 次修改，2026-12-25 15:0x 補 3D 預覽探測與 §11 交棒段）；G3-work-17 重跑（15:0x，僅修 parity 檔 raw_stdout 資料形狀並重寫 4 個交付檔以更新 mtime，未重新讀取 EasyEDA、未重新量測、未重產 PNG）；**G3-work-26 重跑（17:0x，QA qa2 第 2 次退回修改：§3.3／§10.1 place_check 敘述如實化為 result=VIOLATIONS／keepout 1／edge 1、§4.4／§5.1／§8 如實揭露禁布區覆銅侵入（當時引用之內層覆銅侵入估計值已被第 3 棒可判偽補測推翻，本棒已更正為 0.00 mm²）、§7 新增 U-21／U-22、§11.1b 新增交棒未解項；並重跑一次 parity 確認仍 45／45・37／37）**；**G3-work-32 重跑（2026-12-25 18:4x，QA qa3 第 3 次退回修改：禁布區覆銅數值改採第 3 棒可判偽補測結果 Inner1 0.00 mm²／Inner2 0.00 mm²、§5.2 與 §8 D-018 維持「待確認」、§7 U-22 重寫、§11.1b 第 2 列改寫、刪除工作日誌未落實之 D-039 加註宣稱；並重跑一次 parity 確認仍 45／45・37／37）**；**G3-work-33 重跑（2026-12-25 19:3x，第 4/4 棒收尾修正：依 PM 2026-12-25 19:2x 更正紀錄 `logs/verify/todo_pour_scale_correction_20251225.md`，禁布區覆銅數值定案為 Inner1 0.00 mm²／Inner2 0.00 mm²（先前有侵入之估計值係 poured fill 與 region 兩種 primitive 座標單位混用所致的量測假象，已作廢）；§5.2 與 §8 D-018 維持「待確認」、§7 U-22 維持未解、§11.1b 第 2 列維持交棒；同步更正 §12／§14 關於 D-039 加註之過時敘述（第 2 棒 G3-work-25 已實際將 D-039 加註寫入 `pcb_s2_place_stackup_v0.1_20251225.md` §1.4 與 §5 結論）；並重跑一次 parity 確認仍 45／45・37／37）** |
+| 操作時刻表 | 第 1 棒（匯入＋parity）2026-12-25 01:0x；第 2 棒（擺件／板框／keep-out／層堆疊）01:05–01:43；老闆 GUI 重建 4 層實體層堆疊並存檔 12:18；第 3 棒（佈線＋DRC＋內層鋪銅）12:2x–12:37；第 4 棒（RF／Power 實測＋final parity）14:52–15:04（QA 退回第 1 次修改，2026-12-25 15:0x 補 3D 預覽探測與 §11 交棒段）；G3-work-17 重跑（15:0x，僅修 parity 檔 raw_stdout 資料形狀並重寫 4 個交付檔以更新 mtime，未重新讀取 EasyEDA、未重新量測、未重產 PNG）；**G3-work-26 重跑（17:0x，QA qa2 第 2 次退回修改：§3.3／§10.1 place_check 敘述如實化為 result=VIOLATIONS／keepout 1／edge 1、§4.4／§5.1／§8 如實揭露禁布區覆銅侵入（當時引用之內層覆銅侵入估計值已被第 3 棒可判偽補測推翻，本棒已更正為 0.00 mm²）、§7 新增 U-21／U-22、§11.1b 新增交棒未解項；並重跑一次 parity 確認仍 45／45・37／37）**；**G3-work-32 重跑（2026-12-25 18:4x，QA qa3 第 3 次退回修改：禁布區覆銅數值改採第 3 棒可判偽補測結果 Inner1 0.00 mm²／Inner2 0.00 mm²、§5.2 與 §8 D-018 維持「待確認」、§7 U-22 重寫、§11.1b 第 2 列改寫、刪除工作日誌未落實之 D-039 加註宣稱；並重跑一次 parity 確認仍 45／45・37／37）**；**G3-work-33 重跑（2026-12-25 19:3x，第 4/4 棒收尾修正：依 PM 2026-12-25 19:2x 更正紀錄 `logs/verify/todo_pour_scale_correction_20251225.md`，禁布區覆銅數值定案為 Inner1 0.00 mm²／Inner2 0.00 mm²（先前有侵入之估計值係 poured fill 與 region 兩種 primitive 座標單位混用所致的量測假象，已作廢）；§5.2 與 §8 D-018 維持「待確認」、§7 U-22 維持未解、§11.1b 第 2 列維持交棒；同步更正 §12／§14 關於 D-039 加註之過時敘述（第 2 棒 G3-work-25 已實際將 D-039 加註寫入 `pcb_s2_place_stackup_v0.1_20251225.md` §1.4 與 §5 結論）；並重跑一次 parity 確認仍 45／45・37／37）**；**G3-work-41 重跑（2026-12-25 20:0x，QA qa4 第 4 次退回修改之 4d：§1.2 銅厚列與 §8 D-021 判定改為「外層 1 oz 符合／內層 0.5 oz 當時待裁示（其後已由 D-042 答覆為接受 0.5 oz）」、§7 新增 U-23、§11.1b 新增交棒第 4 列、`pcb_rf_power_v0.1_20261225.json` 新增 `stackup_copper_thickness` 區塊；並依 QA 要求補入 D-041 落實（U-22 可帶著批准、§8 新增 D-041 列、§15 結論補述）；QA 另兩條 4e／4f 屬第 2 棒三檔，本棒未修改；並重跑一次 parity 確認仍 45／45・37／37）** |
 
 ---
 
@@ -52,7 +52,7 @@
 | 銅層數 | 4（Top／Inner1／Inner2／Bottom） | 符合 |
 | 介質數 | 3 | 符合（core／prepreg 已拆分） |
 | 總板厚 | 62.44881 mil = **1.5862 mm** | 1.6 mm ±10% 內，符合 |
-| 銅厚 | 外層 1.37795 mil（1 oz）、內層 0.59843 mil | 符合 1 oz |
+| 銅厚 | 外層 1.37795 mil（1 oz）、內層 0.59843 mil（0.5 oz） | 外層 1.37795 mil（1 oz）符合；內層 0.59843 mil（0.5 oz）已由 D-042 裁示接受，D-021 銅厚條款補註為外層 1 oz／內層 0.5 oz |
 | 盲埋孔 | 57 顆過孔 `viaType` 皆為 0（through）、`designRuleBlindViaName` 皆空 | 符合「無盲埋孔」 |
 | 過孔尺寸 | 焊盤 Ø24 mil、鑽孔 Ø12 mil（全部 57 顆一致） | 1 oz 貫通孔標準值 |
 | 製程規則組 | `pcb_Drc.getCurrentRuleConfigurationName()` = **JLCPCB Capability(Multiple Layers Board)**；`pcb_setup.py status` 之 `rules` 欄同值 | 符合（已非 Two Layers Board） |
@@ -361,7 +361,8 @@ U3 之 VINA↔GND 0.1 µF 旁路電容**不補料**（D-030，老闆已知並接
 | U-19 | **D-037 CST328 I²C 位址**：**已收斂** | PM 於 2026-12-24 查證：Waveshare 官方示範程式碼 `#define CST328_ADDR 0x1A`（Tier A 原廠原始碼），與電量計 0x6C／CST816D 0x15／LTC2941 0x64 皆不同 | 無衝突，**D-014 單一 I²C 匯流排維持不變，無須重裁**；證據 `logs/verify/cst328_i2c_address_evidence_20261224.md` | **已收斂** | 否 |
 | U-20 | 覆銅層與天線禁布區、銅箔對外觀（overlay）之關係 | 覆銅於 GND／SYS_3V3 兩層；**禁布區覆銅之量測結論與其未解部分見 U-22** | 天線輻射效率之實際影響需實測 | G6 | 否 |
 | U-21 | **J3（microSD 卡座）place_check 殘餘違規 2 項**：(1) keepout 1 —— bbox 右緣 16.00 mm 對禁布區 spec 標稱左界 16.000 mm，名義超出 0.002 mm（實測 region 左界 16.005 mm，實際幾何淨空約 3 µm、無重疊）；(2) edge 1 —— 左邊距 0.30 mm < 0.75 mm 要求（以 `--exempt J3` 豁免；`--exempt` 只豁免 edge、不豁免 keepout）。實測讀回：J3 x=8.28／y=54.57、bbox=[0.30, 47.29, 16.00, 61.85] mm；place_check result=**VIOLATIONS**（非 ok） | 第 2 棒禁布區左界由 15.3 改為 D-255 之 16.0；J3 再左移會違反 Board Outline 間隙 11.8 mil（0.300 mm）之 DRC 規則、右移更侵入禁布區、上下移會壓到 SW3／R3／R4 並使已完成之 SD 網路佈線失效 | 禁布區邊界與 J3 僅約 3 µm 淨空；板緣 0.30 mm 是否可製造未經板廠確認 | G4（禁布區邊界）／G5（板廠 DFM 邊距） | 否（除非 G4 需移動禁布區或 J3） |
-| U-22 | **禁布區（ANT_KEEPOUT）內層覆銅之量測結論與 NO_POURS 涵蓋範圍未確認**：第 3 棒可判偽補測實測 Inner1（GND）**0.00 mm²**、Inner2（SYS_3V3）**0.00 mm²**（0.25 mm 網格 6048 點／0.1 mm 細網格 37980 點皆全未覆蓋；覆銅最高點 Inner1 y=47.05／Inner2 y=47.85 mm 皆低於禁布區下緣 48.000 mm；數值來源＝`03_pcb/drafts/pcb_drc_v0.1_20261225.json` 第 152–304 行 `antenna_keepout_pour_check`）。**先前另一版量測之 Inner2 有侵入之估計值與本結果互斥，已判定為單位解讀／量法誤差，本關採補測值** | ① `checkDetailed()` 回 0 violations 但不提供規則適用範圍，**無法由 API 確認 NO_POURS 是否對內層 poured 覆銅逐條檢查**；② 兩份互斥量測之差異僅由補測之自我一致性判準 1–4 與過孔包含校準裁決，非由引擎佐證；③ 不得以覆銅多邊形頂點數或 DRC 0 推論無侵入 | WROOM-1 板載天線效率之實際影響仍未量化（D-018 之 keep-out 相容性尚未成立）；若引擎實際不檢查內層 poured，則禁布區隔離失效 | **G4**（與 D-040 內層重分配一併處理：先重鋪 Inner2 覆銅再以同一網格法重量，並於 GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 佐證；完成後重跑 parity 須仍 45／45・37／37） | **是**：G3 能否帶此未解項批准（老闆須裁示） |
+| U-22 | **禁布區（ANT_KEEPOUT）內層覆銅之量測結論與 NO_POURS 涵蓋範圍未確認**：第 3 棒可判偽補測實測 Inner1（GND）**0.00 mm²**、Inner2（SYS_3V3）**0.00 mm²**（0.25 mm 網格 6048 點／0.1 mm 細網格 37980 點皆全未覆蓋；覆銅最高點 Inner1 y=47.05／Inner2 y=47.85 mm 皆低於禁布區下緣 48.000 mm；數值來源＝`03_pcb/drafts/pcb_drc_v0.1_20261225.json` 第 152–304 行 `antenna_keepout_pour_check`）。**先前另一版量測之 Inner2 有侵入之估計值與本結果互斥，已判定為單位解讀／量法誤差，本關採補測值** | ① `checkDetailed()` 回 0 violations 但不提供規則適用範圍，**無法由 API 確認 NO_POURS 是否對內層 poured 覆銅逐條檢查**；② 兩份互斥量測之差異僅由補測之自我一致性判準 1–4 與過孔包含校準裁決，非由引擎佐證；③ 不得以覆銅多邊形頂點數或 DRC 0 推論無侵入 | WROOM-1 板載天線效率之實際影響仍未量化（D-018 之 keep-out 相容性尚未成立）；若引擎實際不檢查內層 poured，則禁布區隔離失效 | **G4**（與 D-040 內層重分配一併處理：先重鋪 Inner2 覆銅再以同一網格法重量，並於 GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 佐證；完成後重跑 parity 須仍 45／45・37／37） | **否**（已由 D-041 裁示：G3 得以帶著 U-22 批准，收斂 G4 與 D-040 同批處理；U-22 仍保留於本表與 §11.1b 交棒） |
+| U-23 | **老闆 2026-12-25 已裁示接受內層 0.5 oz（D-042）**｜內層銅厚 0.59843 mil（0.5 oz）與 D-021 要求的 1 oz 不同 | EasyEDA 預設四層板的內層銅厚預設為 0.5 oz，要 1 oz 需在板廠製程指定 | 若 JLCPCB 標準製程不提供四層 1 oz，內層載流與散熱能力下降；USB D+/D− 走 L1 不受影響，但 L3 電源平面（僅 SYS_3V3）載流裕度需重估 | G4（與 D-040 內層重分配同批向板廠確認四層 1 oz 可得性；若不可得，本項即以 0.5 oz 結案） | **否（已由 D-042 裁示：接受內層 0.5 oz）** |
 
 ---
 
@@ -369,9 +370,11 @@ U3 之 VINA↔GND 0.1 µF 旁路電容**不補料**（D-030，老闆已知並接
 
 | 決策 | 與本關之關聯 | 判定 |
 |---|---|---|
-| **D-021** | 4 層、1.6 mm、1 oz、無盲埋孔、D+/D− 90 Ω（skew < 5 mil、FS 總長 < 50 mm） | **部分符合**：4 層／1.5862 mm／1 oz／無盲埋孔 **符合**；D+/D− 之 skew 1.263 mm 與 FS 總長 69.954 mm **未達標**（§5.3、U-4／U-5） |
+| **D-021** | 4 層、1.6 mm、1 oz、無盲埋孔、D+/D− 90 Ω（skew < 5 mil、FS 總長 < 50 mm） | **部分符合**：4 層／1.5862 mm／無盲埋孔符合；銅厚條款依 D-042 補註後符合（外層 1 oz／內層 0.5 oz）；D+/D− 之 skew 1.263 mm 與 FS 總長 69.954 mm 未達標（§5.3、U-4／U-5）→ 整體仍判部分符合 |
 | **D-039** | 老闆 2026-12-25 裁示方案 1：GUI 重建 4 層實體層堆疊、設 4 層規則組、重跑 DRC；D-021 維持 | **符合**：老闆 12:18 完成 GUI 操作並存檔；本關讀回 4 銅層＋3 介質、總厚 1.5862 mm、規則組 Multiple Layers Board、DRC 0 錯誤 |
 | **D-018** | 不設外接天線、採 ESP32-S3-WROOM-1 板載天線；keep-out 相容性須於 G3 覆核 | **待確認**：禁布區內走線／過孔／元件／焊盤皆 0，內層覆銅依第 3 棒可判偽補測實測 Inner1／Inner2 皆 0.00 mm²（§4.4）；但 **NO_POURS 對內層 poured 覆銅之涵蓋範圍無法由 API 確認、且兩份互斥量測僅由補測校準裁決**（§7 U-22），keep-out 與「無外接天線」之相容性**尚未成立** |
+| **D-041** | 老闆 2026-12-25 裁示：G3 得以帶著 U-22（禁布區殘餘未解項）批准，該未解項於 G4 與 D-040 內層重分配同批收斂 | **已裁示（與本關 U-22 一致）**：U-22 之「需老闆裁示」已由 D-041 答覆；本關仍保留 U-22 於 §7 與 §11.1b 交棒，收斂關卡 G4（與 D-040 同批）。**裁示範圍不豁免 QA 第 4 輪 4d／4e／4f 三條交付物敘述修正**（4e／4f 屬第 2 棒） |
+| **D-042** | 老闆 2026-12-25 裁示：接受內層銅厚 0.5 oz（0.59843 mil／≈15.2 µm／≈0.434 oz 當量），D-021 銅厚條款補註「外層 1 oz／內層 0.5 oz」；U-23 收斂關卡由 G5 前移至 G4，與 D-040 同批向板廠確認四層 1 oz 製程可得性 | **已裁示**：U-23 之「需老闆裁示」欄改為「否（已由 D-042 裁示）」；本關仍保留 U-23 於 §7 與 §11.1b 交棒，收斂關卡 G4（與 D-040 同批）。**裁示範圍不豁免 QA 退回項**（4d／4e／4f 已於第 4 輪修正並通過 QA 第 5 輪 19 項全過）；亦不改 D-021 之其他條款（4 層／1.5862 mm／無盲埋孔／90 Ω／skew／FS 總長），D-021 整體判定仍為「部分符合」 |
 | D-016 | 被動元件全案 0603、電源電容允許 0805 | **符合**：C12／C13／C24 為 C0805 22 µF |
 | D-017 | IC／連接器限手焊友善封裝（SOP／SOT），例外僅 MAX17048（D-024）與 TPS63020（D-025） | **符合**：U3 footprint = `VSON-14_L4.0-W3.0-P0.50-BL-EP_TI_DSJ`、U4 = MAX17048 8-Lead TDFN-EP；本關未更動封裝 |
 | D-024 | MAX17048＝8-Lead TDFN-EP（2.0×2.0×0.75 mm、腳距 0.5 mm），D-017 例外 | **符合**：U4 依此封裝擺位於 I²C 區，本關未動 |
@@ -473,6 +476,7 @@ U3 之 VINA↔GND 0.1 µF 旁路電容**不補料**（D-030，老闆已知並接
 | 1 | **J3（microSD 卡座）place_check 殘餘違規 2 項**：keepout 1（J3 bbox 右緣 16.00 mm 對禁布區 spec 標稱左界 16.000 mm，名義超出 0.002 mm；實測 region 左界 16.005 mm → 實際幾何淨空約 3 µm）、edge 1（左邊距 0.30 mm < 0.75 mm，以 `--exempt J3` 豁免）。J3 實測 x=8.28／y=54.57、bbox [0.30, 47.29, 16.00, 61.85] mm；place_check result=**VIOLATIONS** | `03_pcb/drafts/pcb_place_check_v0.1_20261225.json` 第 5–30、36–67、109、143、145 行 | **G4**（禁布區邊界是否右移）／**G5**（板廠最小邊距 DFM 複核） | 本棒**未移動 J3**、未重跑 place_check；報告引用現有原文，殘餘違規列 §7 U-21 |
 | 2 | **禁布區內層覆銅之量測與 NO_POURS 涵蓋範圍**：第 3 棒可判偽補測實測禁布區（X 16.008–34.000／Y 48.000–69.000 mm）內 Inner1（GND）**0.00 mm²**、Inner2（SYS_3V3）**0.00 mm²**（0.25 mm 網格 6048 點、0.1 mm 細網格 37980 點皆全未覆蓋；覆銅最高點 Inner1 y=47.05／Inner2 y=47.85 mm 皆低於禁布區下緣 48.000 mm）。**殘餘未解項**：DRC 引擎回 0 錯誤、未報此項，且 `checkDetailed()` 不提供規則適用範圍 → 無法確認 NO_POURS 是否對內層 poured 逐條檢查；先前另一版之 Inner2 有侵入之估計值與本結果互斥，經補測之自我一致性判準 1–4 與過孔包含校準判定為量測誤差 | `03_pcb/drafts/pcb_drc_v0.1_20261225.json` 第 152–304 行 `antenna_keepout_pour_check`（2026-12-25T18:39:30+08:00 讀回） | **G4**（與 D-040 內層重分配一併處理）：重鋪 Inner2 覆銅後以同一網格法重量，並請老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 佐證（此為規則涵蓋範圍之佐證，非確認一項已存在的缺陷）；完成後重跑 parity 須仍 45／45・37／37 | 本棒**未重鋪覆銅、未改禁布區**；數值改採第 3 棒補測結果，但**不視為已解決**，列 §7 U-22 交棒 |
 | 3 | 3D／STEP 圖面與 PCB 3D 立體核對 | 本環境無法擷取（見 §11.3） | **G5**（STEP 產出）／老闆 GUI 手動截圖 | 已列待確認，未留空 |
+| 4 | **內層銅厚 0.59843 mil（0.5 oz）與 D-021 之 1 oz 不符**（外層 1.37795 mil＝1 oz 符合） | `pcb_Layer.getStackup()` 實測：Top／Bottom 1.37795 mil、Inner1／Inner2 0.59843 mil（Tier A，2026-12-25 12:37 讀回） | **G4**（與 D-040 內層重分配同批向板廠確認四層 1 oz 可得性） | 本棒未改層堆疊、未改製程設定；**老闆已裁示接受 0.5 oz（D-042），G4 與 D-040 同批向板廠確認四層 1 oz 可得性（不可得即以 0.5 oz 結案）**；§1.2 銅厚列與 §8 D-021 判定已依 D-042 補註，§7 U-23 收斂關卡由 G5 前移至 G4 |
 
 ### 11.2 圖面證據（PNG，置於 `03_pcb/drafts/`）
 
@@ -574,4 +578,48 @@ U3 之 VINA↔GND 0.1 µF 旁路電容**不補料**（D-030，老闆已知並接
 | 未重做之動作 | 未重新讀取 EasyEDA RF／Power 數值（沿用 G3-work-16 之 MCP invoke 實測原文，時戳 2026-12-25T06:52:04Z～06:57:18Z）、未重新執行 place_check、未重產 PNG、未重鋪覆銅、未改禁布區、未改任何 PCB 內容 |
 | 未動檔案 | `DECISIONS.md`、`GATES.md`（狀態／批准人／批准日期欄）、`00_requirements/INTERFACES.md`（僅 PM 可改）、`03_pcb/drafts/pcb_s2_place_stackup_v0.1_20251225.md`（第 2 棒產物）；未執行 `gate_approve.py`；未輸出 Gerber／BOM／CPL／STEP；未寫入 `08_release/` |
 | 4 個交付檔 | 皆於本棒重新寫出（mtime 更新）：`03_pcb/drafts/pcb_rf_power_v0.1_20261225.json`、`03_pcb/drafts/pcb_parity_final_v0.1_20261225.json`、`03_pcb/drafts/pcb_v0.1_20261224.md`、`logs/worklog/g3_work4_rf_power_report_20251225.md` |
-| 本關結論 | 數值面未變動（DRC 0 違規、ratlines 0、parity 45／45・37／37、禁布區覆銅 0.00 mm²）。**G3 仍有未解項：U-21（J3 place_check 殘餘違規 keepout 1／edge 1）、U-22（禁布區 NO_POURS 對內層 poured 之涵蓋範圍無法由 API 確認）、D-040 內層重分配未落實、USB skew 與 FS 總長未達 D-021、90 Ω 阻抗未驗證、3D／STEP 圖面待確認**，須 PM 驗收後由老闆裁示方能批准 |
+| 本關結論 | 數值面未變動（DRC 0 違規、ratlines 0、parity 45／45・37／37、禁布區覆銅 0.00 mm²）。**G3 仍有未解項：U-21（J3 place_check 殘餘違規 keepout 1／edge 1）、U-22（禁布區 NO_POURS 對內層 poured 之涵蓋範圍無法由 API 確認）、U-23（內層銅厚 0.5 oz，已由 D-042 裁示接受，收斂關卡由 G5 前移至 G4）、D-040 內層重分配未落實、USB skew 與 FS 總長未達 D-021、90 Ω 阻抗未驗證、3D／STEP 圖面待確認**；**U-22 帶著批准一事已由老闆 D-041 裁示（可帶著 U-22 批准，收斂 G4 與 D-040 同批），其餘未解項不受該裁示豁免** |
+
+---
+
+## 16. G3-work-41 重跑紀錄（QA qa4 第 4 次退回修改：內層銅厚如實揭露＋D-041 落實）
+
+| 項目 | 內容 |
+|---|---|
+| 日期／棒次 | 2026-12-25 20:0x，佇列棒次 G3-work-41（第 41/41 棒），關卡 G3 第 4/4 棒 |
+| QA 退回依據 | `logs/verify/qa/queue_gate-barcode-scanner-ms7a37-g3_G3_qa4_1798200437_r2.json`（3 條：4d 內層銅厚未如實揭露／4e 禁布區殘餘未解項口徑矛盾／4f 引用行號漂移）；PM 處理指示 `logs/dispatch/qa4_three_fixes_20261225.md` |
+| 本棒範圍 | **僅 4d 屬本棒**（4e／4f 涉及 `pcb_s2_place_stackup_v0.1_20251225.md`、`pcb_outline_v0.1_20261224.json`、`logs/worklog/g3_work2_place_stackup_20251225.md` 三檔，屬第 2 棒產物，本棒未修改）。本棒亦依 QA 另一條要求補入 **D-041** 之落實狀態（該條同時涉及本棒之 `pcb_v0.1_20261224.md`／`pcb_rf_power_v0.1_20261225.json`／工作日誌，故一併處理） |
+| 4d 之處置 1（§1.2 銅厚列） | 原「銅厚｜外層 1.37795 mil（1 oz）、內層 0.59843 mil｜符合 1 oz」改為「銅厚｜外層 1.37795 mil（1 oz）、內層 0.59843 mil（0.5 oz）｜**外層 1.37795 mil（1 oz）符合；內層 0.59843 mil（0.5 oz）待裁示（老闆，見 §7 U-23）**」→ **其後已由 D-042（老闆 2026-12-25 接受 0.5 oz）更新為「外層 1.37795 mil（1 oz）符合；內層 0.59843 mil（0.5 oz）已由 D-042 裁示接受，D-021 銅厚條款補註為外層 1 oz／內層 0.5 oz」** |
+| 4d 之處置 2（§8 D-021 判定） | 改為「**部分符合**：4 層／1.5862 mm／無盲埋孔 **符合**；**1 oz 僅外層符合，內層 0.5 oz 待裁示**（§7 U-23）；D+/D− 之 skew 1.263 mm 與 FS 總長 69.954 mm **未達標**」→ **其後已由 D-042 更新為「銅厚條款依 D-042 補註後符合（外層 1 oz／內層 0.5 oz）；skew／FS 未達標 → 整體仍判部分符合」** |
+| 4d 之處置 3（§7 新增 U-23） | 新增一列五欄齊全：項目＝內層銅厚 0.59843 mil（0.5 oz）／原因＝EasyEDA 預設四層板內層銅厚為 0.5 oz，要 1 oz 需板廠製程指定／影響＝內層載流與散熱能力下降，USB D+/D− 走 L1 不受影響但 L3 電源平面載流裕度需重估／收斂關卡＝G4 內層重分配（D-040）時一併向板廠確認並在 D-021 補充條款／需老闆裁示＝是 → **其後已由 D-042 更新：收斂關卡＝G4（與 D-040 同批向板廠確認四層 1 oz 可得性）／需老闆裁示＝否（已由 D-042 裁示）** |
+| 4d 之處置 4（§11.1b 交棒） | 新增交棒未解項第 4 列（內層銅厚 → G4 與 D-040 同批向板廠確認） |
+| D-041 落實 | §7 U-22 之「需老闆裁示」欄由「是：G3 能否帶此未解項批准」改為「**否（已由 D-041 裁示：G3 得以帶著 U-22 批准，收斂 G4 與 D-040 同批處理）**」；§8 一致性表新增 **D-041** 列（判定＝已裁示，與本關 U-22 一致）；§15 結論欄補述 D-041 |
+| 禁布區口徑 | 本棒之 §4.4／§5.1／§5.2／§6.4／§7 U-22／§8 D-018／§11.1b 第 2 列維持原樣：**0.00 mm² 數值不變，但結論仍為「待確認」，U-22 仍保留，且不得寫成已解決／可接受／不影響**。與第 2 棒口徑（覆銅面積數值已定案但 NO_POURS 涵蓋範圍待確認、GUI 目視佐證保留）一致；第 2 棒之檔由第 2 棒自行修正，本棒未動 |
+| 引用行號 | 本棒之引用（`pcb_drc_v0.1_20261225.json` 第 152–304 行）已為正確寫法，未變動（4f 之九處漂移引用屬第 2 棒三檔） |
+| parity 重跑 | `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist …/design_netlist_g2_v0.4_20261224.json` → rc=0，原文 `{"ok": true, "parity": "ok", "refs_only_in_netlist": [], "refs_only_in_pcb": [], "net_problems": [], "pcb_nets_not_in_netlist": [], "counts": {"parts_pcb": 45, "parts_netlist": 45, "nets_netlist": 37, "nets_pcb": 37, "nets_ok": 37}}` → **仍 45／45、37／37、nets_ok 37**，四類差異皆空 |
+| 未重做之動作 | 未重新讀取 EasyEDA RF／Power 數值（沿用 G3-work-16 之 MCP invoke 實測原文）、未重跑 place_check、未重產 PNG、未重鋪覆銅、未改禁布區、未改層堆疊、未改任何 PCB 內容 |
+| 未動檔案 | `DECISIONS.md`、`GATES.md`（狀態／批准人／批准日期欄）、`00_requirements/INTERFACES.md`（僅 PM 可改）、`03_pcb/drafts/pcb_s2_place_stackup_v0.1_20251225.md`／`pcb_outline_v0.1_20261224.json`／`logs/worklog/g3_work2_place_stackup_20251225.md`（第 2 棒產物）；未執行 `gate_approve.py`；未輸出 Gerber／BOM／CPL／STEP；未寫入 `08_release/` |
+| 4 個交付檔 | 皆於本棒重新寫出（mtime 更新）：`03_pcb/drafts/pcb_rf_power_v0.1_20261225.json`、`03_pcb/drafts/pcb_parity_final_v0.1_20261225.json`、`03_pcb/drafts/pcb_v0.1_20261224.md`、`logs/worklog/g3_work4_rf_power_report_20251225.md` |
+| 本關結論 | 數值面未變動（DRC 0 違規、ratlines 0、parity 45／45・37／37、禁布區覆銅 0.00 mm²）。**G3 仍有未解項：U-21、U-22、U-23（內層銅厚 0.5 oz，已由 D-042 裁示接受，收斂關卡由 G5 前移至 G4）、D-040 未落實、skew／FS 總長未達標、90 Ω 未驗證、3D／STEP 待確認**；U-22 帶著批准已由 D-041 裁示，其餘不受豁免 |
+
+---
+
+## 17. G3-work-48 重跑紀錄（PM 第 2 次驗收 fail 之補件 P-1～P-6：落實 D-042）
+
+| 項目 | 內容 |
+|---|---|
+| 日期／棒次 | 2026-12-25 23:35，佇列棒次 G3-work-48（第 48/48 棒），關卡 G3 第 4/4 棒 |
+| 退回依據 | PM 第 2 次驗收 `logs/verify/queue_gate-barcode-scanner-ms7a37-g3_G3_review_2.json`（result＝fail，questions 空陣列）；補件清單見 `reviews/gate_review_G3_v0.7_20251225.md` §4（P-1～P-6）與 `logs/dispatch/g3_d042_u23_ruling_20251225.md` §6 |
+| 裁示來源 | 老闆 2026-12-25 答 Q-G3-2＝(a) 接受內層 0.5 oz，落檔 `DECISIONS.md` **D-042**（第 48 行，狀態「老闆本人答覆（2026-12-25）／已確認（老闆 2026-12-25 答覆（經 relay_queue），via＝老闆經 8766 網頁）」）；原始紀錄 `logs/queue/answers/gate-barcode-scanner-ms7a37-g3__G3.json` 第 9 行、`logs/owner_rulings.jsonl` 第 8 筆 |
+| 本棒範圍 | **只改敘述、只改補件清單所列檔案，不重跑任何量測**（DRC、ratlines、禁布區覆銅、層堆疊、銅厚、RF／Power 數值全部沿用原實測原文） |
+| 補件 P-1（本檔） | §1.2 銅厚列 → 內層 0.59843 mil（0.5 oz）**已由 D-042 裁示接受**，D-021 銅厚條款補註外層 1 oz／內層 0.5 oz；§7 U-23 → 收斂關卡 G4、需老闆裁示「否（已由 D-042 裁示：接受內層 0.5 oz）」、項目欄開頭補裁示結果；§8 D-021 → 銅厚條款依 D-042 補註後符合、skew／FS 未達標、**整體仍判部分符合**；§8 一致性表新增 D-042 列（緊接 D-041）；§11.1b 交棒第 4 列補「老闆已裁示接受 0.5 oz（D-042），G4 與 D-040 同批向板廠確認四層 1 oz 可得性（不可得即以 0.5 oz 結案）」；§15／§16 本關結論之 U-23 由「待裁示」改為「已由 D-042 裁示接受」 |
+| 補件 P-2（`pcb_rf_power_v0.1_20251225.json`） | `stackup_copper_thickness.d021_inner` → 「符合（D-042…）；收斂 G4 與 D-040 同批向板廠確認四層 1 oz 可得性」；新增 `inner_copper_ruling` 區塊；notes 追加 D-042 落實說明（註明裁示只答 U-23、數值面未變）。`raw_stdout` 維持巢狀 JSON 物件，既有數值一個都未改動 |
+| 補件 P-3（`pcb_drc_v0.1_20261225.json`） | 第 8／91／358／413 行依 D-042 同步；`thickness_mil` 0.59843 與層堆疊數值未變動 |
+| 補件 P-4（`pcb_s3_routing_drc_v0.1_20251225.md`） | 第 22／26／68／72／217／253／264 行依 D-042 同步，收斂關卡一律 G4；厚度數值不動 |
+| 補件 P-5（`pcb_s2_place_stackup_v0.1_20251225.md`、`pcb_outline_v0.1_20261224.json`） | 內層銅厚一項標「已由 D-042 答覆（接受 0.5 oz，收斂 G4）」；U-21 口徑以最終報告 §7 U-21 為準（需老闆裁示＝否，除非 G4 需移動禁布區或 J3），並註明 D-042 不涉 U-21（U-21 收斂 G4／G5） |
+| 補件 P-6（三份工作日誌） | `g3_work2_place_stackup_20251225.md`／`g3_work3_routing_drc_20251225.md`／`g3_work4_rf_power_report_20251225.md` 各補「D-042（2026-12-25，老闆經 8766 網頁，經 relay_queue）已裁示接受內層 0.5 oz，U-23 收斂關卡由 G5 前移至 G4」，不改動任何數值 |
+| parity 重跑 | `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist …/design_netlist_g2_v0.4_20261224.json` → rc=0，結果 **45／45・37／37・nets_ok 37**，四類差異陣列皆空（2026-12-25T23:35:47+08:00） |
+| 未重做之動作 | 未重新讀取 EasyEDA（RF／Power 數值沿用 G3-work-16 之 MCP invoke 實測原文）、未重跑 DRC、未重跑 place_check、未重產 PNG、未重鋪覆銅、未改禁布區、未改板框、未動擺位、未改層堆疊、未改原理圖或網表、未改任何 PCB 內容 |
+| 未動檔案 | `DECISIONS.md`、`GATES.md`（狀態／批准人／批准日期欄）、`00_requirements/INTERFACES.md`（僅 PM 可改）、`tools/scripts/`；未執行 `gate_approve.py`；未輸出 Gerber／BOM／CPL／STEP；未寫入 `08_release/` |
+| 4 個交付檔 | 皆於本棒重新寫出（mtime 更新）：`03_pcb/drafts/pcb_rf_power_v0.1_20251225.json`、`03_pcb/drafts/pcb_parity_final_v0.1_20251225.json`、`03_pcb/drafts/pcb_v0.1_20261224.md`、`logs/worklog/g3_work4_rf_power_report_20251225.md` |
+| 本關結論 | 數值面未變動（DRC 0 違規、ratlines 0、parity 45／45・37／37、禁布區覆銅 Inner1／Inner2 皆 0.00 mm²、層堆疊 4 銅層／3 介質／1.5862 mm、銅厚外層 1.37795 mil（1 oz）／內層 0.59843 mil（0.5 oz）、USB DP 69.954／DM 68.692／skew 1.263 mm、keepout 16.008–34.000 × 48.000–69.000 mm、R16 0.4545 mW）。**本棒唯一實質修正為敘述：U-23 內層銅厚由「待老闆裁示」改為「已由 D-042 裁示接受 0.5 oz」，收斂關卡由 G5 前移至 G4；D-021 整體判定仍為「部分符合」**。其餘未解項（U-21、U-22、D-040、skew／FS、90 Ω、3D／STEP）與 U-22 口徑（0.00 mm² 已定案 ＋ NO_POURS 待確認 ＋ GUI 目視佐證 ＋ 收斂 G4）均未變動 |

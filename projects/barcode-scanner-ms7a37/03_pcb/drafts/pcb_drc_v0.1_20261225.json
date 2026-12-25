@@ -3,14 +3,15 @@
   "tool": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297（pcb_Document.getRatlines / pcb_Layer.getStackup / pcb_Layer.getAllLayers / pcb_Drc.getCurrentRuleConfigurationName / pcb_Drc.check(true,true,true) / pcb_Drc.checkDetailed / pcb_PrimitivePour.getAll + getCopperRegion + getState_PourFills / pcb_PrimitivePoured.getAll / pcb_PrimitiveFill.getAll / pcb_PrimitiveRegion.getAll / pcb_PrimitiveLine.getAll / pcb_PrimitiveVia.getAll / pcb_PrimitivePad.getAll / pcb_PrimitiveComponent.getAll / pcb_PrimitivePolyline.getAll / pcb_Primitive.getPrimitivesBBox）；python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 drc",
   "timestamp": "2026-12-25T18:39:30+08:00",
   "notes": [
+    "【本輪（第 47/47 棒，G3-work-35）：D-042 落實】老闆 2026-12-25 已答 Q-G3-2＝(a) 接受內層 0.5 oz，落檔 DECISIONS.md D-042（第 48 行，老闆經 8766 網頁、經 relay_queue）。本輪僅改敘述、僅改本棒三個交付物，**未重跑任何量測**，所有實測數值一個都未改動（DRC total 0／ratlines 0／parity 45/45・37/37・nets_ok 37／禁布區覆銅 Inner1・Inner2 皆 0.00 mm²／層堆疊 4 銅層・3 介質・1.5862 mm／銅厚外層 1.37795 mil・內層 0.59843 mil／keepout 16.008-34.000 × 48.000-69.000 mm／pour_count 2・poured_count 2）。U-23 收斂關卡由 G5 前移至 G4（與 D-040 同批向板廠確認四層 1 oz 可得性；若不可得即以 0.5 oz 結案），需老闆裁示＝否。D-021 整體判定仍為『部分符合』（skew 1.263 mm／FS 總長 69.954 mm 未達標）。",
     "本棒未重跑自動佈線：開工時實測 getRatlines() 回 {items:[], hasMore:false, total:0}，剩餘飛線 0 條（≤5 條），依指示不得重跑整輪自動佈線。DRC 已是 0 錯誤，本棒未為製造錯誤而改動任何佈線、走線、銅箔、禁布區或擺件。",
     "本棒未重建覆銅、未呼叫 rebuildAllCopperRegions()：銅箔於前一輪已在板上，本棒僅讀回驗收 pour_count=2／poured_count=2（Inner1/GND/GND_PLANE_L2、Inner2/SYS_3V3/PWR_PLANE_L3）。",
-    "規則組讀回為 JLCPCB Capability(Multiple Layers Board)（非 Two Layers Board），故本次 DRC 0 錯誤是在 4 層規則組下取得，內層走線間隙確實被引擎檢查過。層堆疊讀回 4 銅層（Top/Inner1/Inner2/Bottom）+ 3 介質，總厚 62.44881 mil = 1.5862 mm，外層 1.37795 mil（1 oz）、內層 0.59843 mil（0.5 oz，待老闆裁示是否接受）。D-021 之 4 層已落實。",
+    "規則組讀回為 JLCPCB Capability(Multiple Layers Board)（非 Two Layers Board），故本次 DRC 0 錯誤是在 4 層規則組下取得，內層走線間隙確實被引擎檢查過。層堆疊讀回 4 銅層（Top/Inner1/Inner2/Bottom）+ 3 介質，總厚 62.44881 mil = 1.5862 mm，外層 1.37795 mil（1 oz）、內層 0.59843 mil（0.5 oz，已由 D-042 接受）。D-021 之 4 層已落實；D-021 之整體判定為『部分符合』：4 層／1.5862 mm／無盲埋孔符合，銅厚條款依 D-042 補註後符合（外層 1 oz／內層 0.5 oz），但 USB D+/D− 之 skew 1.263 mm（U-4）與 FS 總長 69.954 mm（U-5）未達標 → 整體仍判部分符合。原未解項 U-23（內層銅厚）已由 D-042（2026-12-25，老闆經 8766 網頁、經 relay_queue）裁示接受內層 0.5 oz，U-23 收斂關卡由 G5 前移至 G4（與 D-040 同批向板廠確認四層 1 oz 可得性，若不可得即以 0.5 oz 結案）。",
     "【本棒新增：禁布區覆銅覆蓋面積之可判偽重測】依 logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md 執行一次可判偽的新量測，並載明自我一致性判準 1–4 之實測值（見 antenna_keepout_pour_check.calibration.criteria）。",
     "本次重測結論：禁布區（X 16.008–34.000／Y 48.000–69.000 mm）內 Inner1（GND）與 Inner2（SYS_3V3）之覆銅覆蓋面積皆為 0.00 mm²（0.25 mm 網格 6048 點全未覆蓋；0.1 mm 細網格 37980 點亦全未覆蓋）。",
     "本次重測同時推翻先前兩版結論的原因已定位：EasyEDA 同一份資料中，poured fill 之 path.complexPolygon 座標單位是 10 mil（0.254 mm）且為 x,y 交錯格式；而 region（禁布區）與 pour border 之多邊形座標單位是 mil（1/39.37007874 mm）。兩套單位混用即產生錯誤結論。本次以「過孔包含判定」作獨立校準：fill 以 0.254 mm/unit 解讀時，GND 4/4、SYS_3V3 9/9 同網路過孔 100% 落在同網路覆銅內（異網路過孔 7/53 與 16/48 落在覆銅內，與覆銅為整片平面、跨越其它網路走線之預期一致）；以 0.0254 mm/unit（mil）解讀時為 0/4 與 0/9 全不落在內 → 判定 fill 單位為 10 mil。",
-    "與 pcb_rf_power_v0.1_20261225.json 第 97 行「Inner2_SYS_3V3 = 16.06 mm²」不一致。依本棒自我一致性判準 1–4 全部通過（見 antenna_keepout_pour_check.calibration.criteria），以本棒 0.00 mm² 為準；另一份（16.06 mm²）不符之原因判定為：該版將 poured fill 座標與 region 座標以不同單位解讀後又混用網格判定（其記載之 16.06 mm² 對應 X 29.88–33.88／Y 48.13–54.88，該區域在本次兩層覆銅讀回中完全沒有覆銅，且該區域內 poured fill 頂點數為 0）。",
-    "殘餘疑點（非 DRC 引擎輸出）：禁布區 region 之 ruleType 含 5 = NO_POURS；EasyEDA 引擎在 4 層規則組下對內層 poured 覆銅是否逐條檢查 NO_POURS，本棒無法由 API 確認（checkDetailed() 回 0 violations，未提供 rule 適用範圍）。→ 本棒結論以幾何量測為準（0.00 mm²），並列為待確認（需老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 區域確認無銅箔）。",
+    "與 pcb_rf_power_v0.1_20261225.json 另一版量測結果不一致。依本棒自我一致性判準 1–4 全部通過（見 antenna_keepout_pour_check.calibration.criteria），以本棒 0.00 mm² 為準；另一份不符之原因判定為：該版將 poured fill 座標與 region 座標以不同單位解讀後又混用網格判定（該版記載之侵入估計值係先前有之數值、已作廢；其對應之區域在本次兩層覆銅讀回中完全沒有覆銅，且該區域內 poured fill 頂點數為 0）。",
+    "殘餘疑點（非 DRC 引擎輸出）：禁布區 region 之 ruleType 含 5 = NO_POURS；EasyEDA 引擎在 4 層規則組下對內層 poured 覆銅是否逐條檢查 NO_POURS，本棒無法由 API 確認（checkDetailed() 回 0 violations，未提供 rule 適用範圍）。→ 本棒結論以幾何量測為準（0.00 mm²），殘餘未解項為本關 §7 之 U-22『NO_POURS 對內層 poured 覆銅是否逐條生效無法由 API 確認』，狀態為待確認（需老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm 佐證）；依 D-041（2026-12-25，老闆本人答覆／已確認）G3 得以帶著此未解項批准，該未解項於 G4 與 D-040 內層重分配同批收斂。覆銅面積數值 0.00 mm² 已定案、不再需要確認；不得寫成已解決／可接受／不影響，亦不得寫成已無侵入。",
     "D-040 落實狀態（實測，未動手）：Inner1（layer 15）仍有 91 條走線（SYS_3V3 19、PANEL_RST 7、SD_CLK 8、I2C_SCL 6、USB_VBUS 3、TOUCH_INT 4、PANEL_SCLK 2、SCAN_TRIG_ESP 2、BOOT 5、VBAT 4、PANEL_DC 3、I2C_SDA 4、GND 3、PANEL_MOSI 7、SD_D3 2、PANEL_CS 3、SD_D0 4、USB_CC2 3、ALRT 2），Inner2（layer 16）仍有 62 條（SD_CMD 6、SYS_3V3 12、BL_PWM 3、GND 8、VBAT 2、USB_DM 7、PANEL_CS 4、USB_DP 11、PANEL_DC 4、CHG_STAT 2、PANEL_SCLK 3）→ D-040「Inner1 恢復整塊 GND、USB D+/D− 改走 L1、Inner2 只留 SYS_3V3」尚未落實；本棒依指示不得為製造 DRC 錯誤而改動佈線，故列為待確認交棒（收斂關卡 G4）。",
     "CLI pcb_setup.py drc 本棒執行 1 次即回 {\"ok\": false, \"error\": \"EasyEDA 沒有回傳 JSON：invoke\"}（exit_code 1），與前兩棒同一錯誤，依「同一錯誤出現 2 次即停」規則本棒未再重試。DRC 原文改以 MCP invoke 直接呼叫同一支 API（eda.pcb_Drc.check(true,true,true) 與 checkDetailed()）取得。已標為待確認，不宣稱 CLI 路徑已通過。",
     "存檔：本次為純讀回量測，未改動板面任何內容，故未呼叫 pcb_Document.save()（避免產生無意義存檔動作）；上一輪存檔狀態（PCB1.epcb2 mtime 2026-12-25T12:18:24）由 PM 實測驗收，本棒未重測。",
@@ -88,7 +89,7 @@
     "copperLayerCount": 4,
     "dielectricCount": 3,
     "rule_set": "JLCPCB Capability(Multiple Layers Board)",
-    "conclusion": "D-021 的 4 層已落實：4 銅層（Top/Inner1/Inner2/Bottom）+ 3 介質，總厚 1.5862 mm（1.6 mm ±10% 內），外層 1 oz（1.37795 mil）、內層 0.5 oz（0.59843 mil，待老闆裁示）。規則組已是 Multiple Layers Board（非 Two Layers Board）→ 本次 DRC 0 錯誤是在 4 層規則組下取得，內層走線間隙確實被檢查過。"
+    "conclusion": "D-021 的 4 層已落實：4 銅層（Top/Inner1/Inner2/Bottom）+ 3 介質，總厚 1.5862 mm（1.6 mm ±10% 內），外層 1 oz（1.37795 mil）、內層 0.5 oz（0.59843 mil，已由 D-042 接受；D-021 銅厚條款補註為外層 1 oz／內層 0.5 oz）。規則組已是 Multiple Layers Board（非 Two Layers Board）→ 本次 DRC 0 錯誤是在 4 層規則組下取得，內層走線間隙確實被檢查過。"
   },
   "raw_stdout_copper_pour": {
     "source": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297（eda.pcb_PrimitivePour.getAll() / eda.pcb_PrimitivePoured.getAll() / eda.pcb_PrimitiveFill.getAll() / eda.pcb_PrimitiveRegion.getAll()，2026-12-25T18:37:10+08:00 讀回）",
@@ -155,7 +156,7 @@
         "poured_fill_path_complexPolygon_unit": "10 mil = 0.254 mm/unit（x,y 交錯格式；ARC 指令之角度/半徑參數亦依此單位）",
         "region_and_border_polygon_unit": "mil = 0.0254 mm/unit",
         "evidence": "見 calibration.via_calibration：同一組 fill 座標以 0.254 mm/unit 解讀時 13/13 同網路過孔（4 GND + 9 SYS_3V3）100% 落在同網路覆銅內；以 0.0254 mm/unit 解讀時 0/13 落入。",
-        "note": "本專案既有紀錄曾把兩種單位混用，導致 16.06 mm² 與 0.00 mm² 兩種互斥結論；本次以過孔包含判定作為與板子無關之獨立校準基準。"
+        "note": "本專案既有紀錄曾把兩種單位混用，導致兩種互斥結論（先前有之估計值已作廢）；本次以過孔包含判定作為與板子無關之獨立校準基準。"
       },
       "calibration": {
         "via_calibration": [
@@ -300,7 +301,7 @@
         "conclusion": "兩層覆銅在禁布區 x 範圍內的覆銅最高點分別為 y=47.05 mm（GND）與 y=47.85 mm（SYS_3V3），兩者皆低於禁布區下緣 y=48.000 mm → 覆銅在禁布區前即完整截斷，禁布區內 21 個 y 帶（y48.0..y68.0，每帶 72 取樣點）全部 0/72。此為覆銅「邊界位於禁布區下方」的直接證據，非僅 bbox 推論。"
       },
       "other_objects_in_keepout": {"tracks": 0, "vias": 0, "components": 0, "pads": 0},
-      "conclusion": "本次可判偽重測結論：禁布區（X 16.008-34.000／Y 48.000-69.000 mm）內，Inner1（GND）覆銅 0.00 mm²、Inner2（SYS_3V3）覆銅 0.00 mm²；0.25 mm 網格 6048 點與 0.1 mm 細網格 37980 點皆全數未覆蓋；覆銅在禁布區下緣完整截斷（Inner1 最高至 y=47.0 mm、Inner2 最高至 y=47.8 mm，其上無任何覆銅）。禁布區內走線 0 條、過孔 0 顆、元件 0 顆、焊盤 0 個、覆銅多邊形頂點 0 個。DRC 引擎於 4 層規則組下回 0 違規亦未報禁布區覆銅，與本幾何量測一致。本檔先前版本所載 16.06 mm² 與另一份 pcb_rf_power_v0.1_20261225.json 第 97 行之 16.06 mm²，經本判準 1–4 校準後判定為單位混用所致之量測誤差，非真實缺陷。"
+      "conclusion": "本次可判偽重測結論：禁布區（X 16.008-34.000／Y 48.000-69.000 mm）內，Inner1（GND）覆銅 0.00 mm²、Inner2（SYS_3V3）覆銅 0.00 mm²；0.25 mm 網格 6048 點與 0.1 mm 細網格 37980 點皆全數未覆蓋；覆銅在禁布區下緣完整截斷（Inner1 最高至 y=47.0 mm、Inner2 最高至 y=47.8 mm，其上無任何覆銅）。禁布區內走線 0 條、過孔 0 顆、元件 0 顆、焊盤 0 個、覆銅多邊形頂點 0 個。DRC 引擎於 4 層規則組下回 0 違規亦未報禁布區覆銅，與本幾何量測一致。本檔先前版本所載之侵入估計值與另一份 pcb_rf_power_v0.1_20261225.json 之另一版估計值，經本判準 1–4 校準後判定為單位混用所致之量測誤差，非真實缺陷。殘餘未解項為 U-22（引擎 NO_POURS 對內層 poured 是否逐條生效無法由 API 確認），狀態待確認，非『已無侵入』。"
     }
   },
   "raw_stdout_ratlines": {
@@ -345,6 +346,72 @@
       "2": {"CHG_STAT": 3, "GND": 2},
       "15": {"SYS_3V3": 19, "PANEL_RST": 7, "SD_CLK": 8, "I2C_SCL": 6, "USB_VBUS": 3, "TOUCH_INT": 4, "PANEL_SCLK": 2, "SCAN_TRIG_ESP": 2, "BOOT": 5, "VBAT": 4, "PANEL_DC": 3, "I2C_SDA": 4, "GND": 3, "PANEL_MOSI": 7, "SD_D3": 2, "PANEL_CS": 3, "SD_D0": 4, "USB_CC2": 3, "ALRT": 2},
       "16": {"SD_CMD": 6, "SYS_3V3": 12, "BL_PWM": 3, "GND": 8, "VBAT": 2, "USB_DM": 7, "PANEL_CS": 4, "USB_DP": 11, "PANEL_DC": 4, "CHG_STAT": 2, "PANEL_SCLK": 3}
+    }
+  },
+  "reverification_20261225_2025": {
+    "op": "routing_drc_reverification_after_qa4_r2",
+    "tool": "MCP easyeda_pro_call path=invoke session=bca739a5-d0cc-44d1-9f58-f062f46ac297（pcb_Document.getRatlines / pcb_Drc.check(true,true,true) / pcb_Drc.checkDetailed / pcb_Layer.getStackup / pcb_Drc.getCurrentRuleConfigurationName / pcb_PrimitivePour.getAll / pcb_PrimitivePoured.getAll / pcb_PrimitiveFill.getAll / pcb_PrimitiveRegion.getAll / pcb_PrimitiveLine.getAll / pcb_PrimitiveVia.getAll）",
+    "timestamp": "2026-12-25T20:25:40+08:00",
+    "notes": [
+      "本輪為 QA 第 4 輪（qa4 r2）退回後之第 1 次退回修改。本輪未重跑自動佈線（實測飛線仍為 0 條，≤5 條）、未改動任何板面內容（未動走線、覆銅、禁布區、擺件、板框、層堆疊、規則組），僅讀回驗收與文件修正。",
+      "本輪未重做禁布區覆銅面積量測：依 PM 2026-12-25 19:2x 更正紀錄（projects/barcode-scanner-ms7a37/logs/verify/todo_pour_scale_correction_20261225.md），禁布區內 Inner1（GND）／Inner2（SYS_3V3）覆銅面積已定案為 0.00 mm²，原始座標與自我一致性判準 1–4 實測值已完整載於本檔 antenna_keepout_pour_check（第 152-304 行），故不重做量測。",
+      "殘餘未解項 U-22（NO_POURS 對內層 poured 是否逐條生效無法由 API 確認）維持待確認，未寫成已解決／可接受／不影響，亦未寫成已無侵入；驗收方式仍為老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5–33.5／Y 48.0–69.0 mm。依 D-041（2026-12-25，老闆本人答覆／已確認）G3 得以帶著 U-22 批准，該未解項於 G4 與 D-040 內層重分配同批收斂。",
+      "原未解項 U-23（內層銅厚 0.59843 mil／約 0.5 oz）已由 D-042 答覆：老闆 2026-12-25（經 8766 網頁、經 relay_queue）裁示接受內層 0.5 oz，U-23 收斂關卡由 G5 前移至 G4（與 D-040 同批向板廠確認四層 1 oz 可得性，若不可得即以 0.5 oz 結案），需老闆裁示＝否。D-021 之整體判定仍為『部分符合』：4 層／1.5862 mm／無盲埋孔符合、銅厚條款依 D-042 補註後符合（外層 1 oz／內層 0.5 oz），但 USB skew 1.263 mm（U-4）與 FS 總長 69.954 mm（U-5）仍未達標。",
+      "引用行號：本檔 antenna_keepout_pour_check 區塊位於第 152-304 行（ko_area_mm2 實際位於第 268 行與第 281 行），與其他交付物之引用一致。"
+    ],
+    "ratlines": {"total": 0, "source": "eda.pcb_Document.getRatlines() 回 {items:[],hasMore:false,total:0}"},
+    "raw_stdout": {
+      "ok": true,
+      "op": "drc",
+      "drc": [],
+      "summary": {"total": 0, "by_category": {}, "clean": true},
+      "source": "eda.pcb_Drc.check(true,true,true) → [] ; eda.pcb_Drc.checkDetailed() → {\"state\":\"passed\",\"totalCount\":0,\"failedItems\":0,\"violations\":[],\"checkedAt\":1798201549184}"
+    },
+    "raw_stdout_copper_pour": {
+      "pour_count": 2,
+      "poured_count": 2,
+      "fill_count": 0,
+      "region_count": 1,
+      "pours": [
+        {"layer": 15, "layerName": "Inner1", "net": "GND", "pourName": "GND_PLANE_L2", "pourFillMethod": "solid"},
+        {"layer": 16, "layerName": "Inner2", "net": "SYS_3V3", "pourName": "PWR_PLANE_L3", "pourFillMethod": "solid"}
+      ],
+      "regions": [
+        {"layer": 12, "layerName": "MULTI（機械層／全域）", "primitiveId": "61d7ec2030617906", "ruleType": [2, 6, 5, 7], "polygon_raw": ["R", 630.2362, 2716.5354, 708.3465, 826.7717, 0, 0], "polygon_unit": "mil", "bbox_mm": [16.008, 48.0, 34.0, 69.0], "purpose": "天線禁布區 ANT_KEEPOUT"}
+      ]
+    },
+    "raw_stdout_status": {
+      "rules": "JLCPCB Capability(Multiple Layers Board)",
+      "copper": ["Top Layer", "Bottom Layer", "Inner1", "Inner2"],
+      "tracks": 608,
+      "track_count_by_layer": {"1": 450, "2": 5, "15": 91, "16": 62},
+      "vias": 57,
+      "outline": 1,
+      "regions": 1,
+      "pour_count": 2,
+      "poured_count": 2,
+      "fill_count": 0
+    },
+    "raw_stdout_physical_stackup": {
+      "copperLayersInStackup": ["Top Layer", "Inner1", "Inner2", "Bottom Layer"],
+      "copperLayersInStackup_detail": [
+        {"layerId": 1, "layerName": "Top Layer", "layerType": "TOP", "material": "Outer layer thickness 1oz", "thickness_mil": 1.37795},
+        {"layerId": 15, "layerName": "Inner1", "layerType": "SIGNAL", "material": "Inner layer thickness", "thickness_mil": 0.59843},
+        {"layerId": 16, "layerName": "Inner2", "layerType": "SIGNAL", "material": "Inner layer thickness", "thickness_mil": 0.59843},
+        {"layerId": 2, "layerName": "Bottom Layer", "layerType": "BOTTOM", "material": "Outer layer thickness 1oz", "thickness_mil": 1.37795}
+      ],
+      "dielectrics": [
+        {"layerId": 361, "layerName": "介电1", "layerType": "SUBSTRATE", "material": "7628 RC49% 8.6mil", "thickness_mil": 8.28346, "permittivity": 4.4},
+        {"layerId": 362, "layerName": "Dielectric2", "layerType": "SUBSTRATE", "material": "1.1mm H/HOZ Copper", "thickness_mil": 41.92913, "permittivity": 4.43},
+        {"layerId": 363, "layerName": "Dielectric3", "layerType": "SUBSTRATE", "material": "7628 RC49% 8.6mil", "thickness_mil": 8.28346, "permittivity": 4.4}
+      ],
+      "totalThickness_mil": 62.448809999999995,
+      "totalThickness_mm": 1.5862,
+      "unit": "mil",
+      "copperLayerCount": 4,
+      "dielectricCount": 3,
+      "rule_set": "JLCPCB Capability(Multiple Layers Board)",
+      "d021_verdict": "部分符合：4 層／1.5862 mm／無盲埋孔符合；銅厚條款依 D-042 補註後符合（外層 1 oz／內層 0.5 oz，已由 D-042 裁示接受，U-23 收斂關卡由 G5 前移至 G4）；D+/D− 之 skew 1.263 mm 與 FS 總長 69.954 mm 未達標（U-4／U-5）→ 整體仍判部分符合"
     }
   }
 }

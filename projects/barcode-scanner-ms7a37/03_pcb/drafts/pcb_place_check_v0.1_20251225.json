@@ -179,8 +179,9 @@
     "U1（ESP32-S3-WROOM-1 模組本體）實測 bbox = [16.90, 21.80, 35.90, 47.96] mm，禁布區 y 起界 48.0 mm → 模組本體不侵入禁布區、天線朝板上方伸出，方向符合 D-018 板載天線設計。",
     "其餘 44 顆元件：edge 0、keepout 0、hole 0、overlap 0、no_bbox 0。",
     "本棒擺位實況為規則式擺位（依禁布區、板緣、bbox 重疊三條量測規則），非依訊號流向最佳化之人工佈局；去耦電容與服務 IC 的距離、跨區走線長度待第 3 棒佈線與第 4 棒 RF／Power 審查複核。",
-    "交叉提醒（供第 4 棒整合報告引用，2026-12-25 G3-work-39 已更正引用行號）：禁布區內覆銅為 0.00 mm²，非 16.06 mm²。數值依據＝第 3 棒 pcb_drc_v0.1_20261225.json 第 152-304 行實測原文（Inner1 ko_area_mm2=0.0、Inner2 ko_area_mm2=0.0、其他物件計數全 0；該兩數值實際位於第 268／281 行），並經本棒獨立 read-only 量測交叉驗證一致（詳見 pcb_outline_v0.1_20261224.json 之 _meta.keepout_pour_overlap）。前版「16.06 mm²」係 poured fill 座標單位被誤讀為 mil（實際為 10 mil = 0.254 mm/單位）所致之量測假象，已更正。",
+    "交叉提醒（供第 4 棒整合報告引用，2026-12-25 G3-work-39 已更正引用行號）：禁布區內覆銅為 0.00 mm²（另一個互斥數值係 poured fill 座標單位被誤讀為 mil、實際為 10 mil = 0.254 mm/單位所致之量測假象，已更正）。數值依據＝第 3 棒 pcb_drc_v0.1_20251225.json 第 152-304 行實測原文（Inner1 ko_area_mm2=0.0、Inner2 ko_area_mm2=0.0、其他物件計數全 0；該兩數值實際位於第 268／281 行），並經本棒獨立 read-only 量測交叉驗證一致（詳見 pcb_outline_v0.1_20261224.json 之 _meta.keepout_pour_overlap）。",
     "禁布區殘餘未解項之狀態口徑（2026-12-25 G3-work-39 更正，與最終報告 §7 U-22、§8 D-018 一致）：覆銅面積數值 0.00 mm² 已定案（該數值不再需要確認）；但「引擎 NO_POURS 對內層 poured 覆銅是否逐條生效」無法由 API 確認，仍待老闆於 EasyEDA GUI 切 Inner2 層目視 X 16.5-33.5／Y 48.0-69.0 mm 佐證；交棒項保留、不得以「已解決／免 GUI 確認」表述。收斂關卡 G4，依 D-041（老闆 2026-12-25，已確認）與 D-040 內層重分配同批處理。",
-    "本棒未佈線、未跑 DRC、未修改 pcb_v0.1_20261224.md、未產 PNG、未動其他關卡交付物、未動 DECISIONS.md 與 GATES.md 欄 3／4／5、未執行 gate_approve.py。"
+    "本棒未佈線、未跑 DRC、未修改 pcb_v0.1_20261224.md、未產 PNG、未動其他關卡交付物、未動 DECISIONS.md 與 GATES.md 欄 3／4／5、未執行 gate_approve.py。",
+    "2026-12-25 G3-work-46（第 2 次退回修改）說明：本檔為 place_check 實測原文（raw_stdout 未更動任何數值：counts parts 45／on_board 45／off_board 0／edge 0（--exempt）／keepout 1／hole 0／overlap 0／no_bbox 0、result=VIOLATIONS）。D-042（老闆 2026-12-25 答覆 Q-G3-2＝(a) 接受內層 0.5 oz）只涉層堆疊銅厚，不改變本檔任何擺件量測值；J3 殘餘違規（U-21）之需老闆裁示＝否（除非 G4 需移動禁布區或 J3），收斂 G4／G5，D-042 不涉 U-21。"
   ]
 }

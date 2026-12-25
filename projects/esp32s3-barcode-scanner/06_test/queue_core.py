@@ -570,6 +570,26 @@ GATE_WORK_EXTRA = {
         "若負責角色把整段 JSON 寫成一個字串（例如 \"raw_stdout\": \"{\\\"ok\\\": true, …}\"），"
         "這些欄位會全部讀不到而被判「缺欄」。\n"
         "   收到任何 JSON 證據檔時，請先確認 raw_stdout 是物件再判讀。\n"
+        # 2026-12-25 21:3x (PM): the owner answered Q-G3-2 (option (a),
+        # accept the 0.5 oz inner copper) -> D-042. Step 4 now folds the
+        # ruling into the deliverables; QA must be able to CHECK it.
+        # This block only reaches the QA baton (GATE_WORK_EXTRA is
+        # concatenated into the stage's work_prompt, which is what the
+        # QA task is built from), which is exactly where it belongs.
+        "12. **2026-12-25 21:3x 老闆已裁示 Q-G3-2（選項 a：接受內層 0.5 oz），裁示為 D-042** ——\n"
+        "   請在檢查第 4 棒的交付物時，**逐條比對 D-042 是否已落實**：\n"
+        "   (a) `pcb_v0.1_20261224.md` §7 的 **U-23** 列，「需老闆裁示」欄**不得再是「是」**，"
+        "應為「否（已由 D-042 裁示：接受內層 0.5 oz）」；其「收斂關卡」欄應指向 G4（與 D-040 同批）。\n"
+        "   (b) `pcb_v0.1_20261224.md` 全文須含 `D-042`，且 §8 一致性表須有 D-042 那一列。\n"
+        "   (c) §8 的 **D-021 一致性列**：內層銅厚應寫「已由 D-042 裁示接受」，"
+        "但 **D-021 的整體判定必須仍是「部分符合」** —— USB skew 1.263 mm 與 FS 總長 69.954 mm "
+        "仍未達標（U-4／U-5），那兩項不在 D-042 範圍內。判成「符合」就是錯的。\n"
+        "   (d) `pcb_rf_power_v0.1_20261225.json` 的 `raw_stdout` 仍須是**巢狀 JSON 物件**"
+        "（第 4 棒若補了 `inner_copper_ruling` 欄位，既有數值不得被改動）。\n"
+        "   (e) **反向檢查**：U-22 的口徑（0.00 mm² 已定案＋NO_POURS 待 GUI 目視佐證＋收斂 G4）"
+        "不得被這輪動到；`16.06` 不得出現在交付物任何位置；U-21／U-4／U-5／U-1 不得被動。\n"
+        "   裁示落檔：DECISIONS.md D-042、logs/owner_rulings.jsonl（Q-G3-2，answer＝a）。\n"
+        "   指示原文：projects/barcode-scanner-ms7a37/logs/dispatch/g3_d042_u23_ruling_20251225.md\n"
     ),
 }
 
@@ -725,7 +745,23 @@ G3_PM_QA_FIXES = (
     "不得再引用「第 30／249 行」。若要寫 D-039 的實際狀態，"
     "只能依據 pcb_drc_v0.1_20261225.json 的 raw_stdout_physical_stackup"
     "（4 銅層 3 介質、1.5862 mm）如實陳述，並註明該加註**不在** pcb_s2_place_stackup 檔內。"
-    "**本輪不改 pcb_s2_place_stackup（那是第 2 棒的檔，不在本輪重跑範圍）。**\n")
+    "**本輪不改 pcb_s2_place_stackup（那是第 2 棒的檔，不在本輪重跑範圍）。**\n"
+    "10. **2026-12-25 21:2x 老闆已裁示 Q-G3-2（選項 a：接受內層 0.5 oz）——"
+    "本棒要落實 D-042**（這是純敘述修正，不是新量測）：\n"
+    "   裁示落檔：`DECISIONS.md` **D-042**、`logs/owner_rulings.jsonl`（Q-G3-2，answer＝a）。\n"
+    "   完整指示：projects/barcode-scanner-ms7a37/logs/dispatch/g3_d042_u23_ruling_20251225.md\n"
+    "   （權威工作說明，請用 read_file 讀過；本棒 owns `pcb_v0.1_20261224.md` 與 "
+    "`pcb_rf_power_v0.1_20261225.json`）。\n"
+    "   要改：`pcb_v0.1_20261224.md` §7 的 **U-23** 列（「需老闆裁示」由「是」改為"
+    "「否（已由 D-042 裁示：接受內層 0.5 oz）」、收斂關卡改為 G4 與 D-040 同批）、"
+    "§8 的 D-021 列（「內層 0.5 oz 待老闆裁示」改為「已由 D-042 裁示接受」）"
+    "並在 §8 新增 D-042 一列、§11.1b 交棒表與 §15 結論欄。\n"
+    "   **不得動**：D-021 的整體判定仍是「部分符合」（USB skew 1.263 mm、FS 總長 69.954 mm "
+    "仍未達標，U-4／U-5 不在 D-042 範圍）；U-22 口徑；16.06 不得寫回；其他未解項；"
+    "任何實測數值。\n"
+    "   **QA 檢查項（請照此判）**：U-23 列的「需老闆裁示」欄**不得再是「是」**；"
+    "`pcb_v0.1_20261224.md` 須含 `D-042`；D-021 一致性列須仍寫「部分符合」；"
+    "`pcb_rf_power_v0.1_20261225.json` 的 `raw_stdout` 仍須是巢狀 JSON object。\n")
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
 # runs and was cut off each time while it was still writing. The runner's
@@ -1040,6 +1076,46 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
         # 2026-12-25 16:0x (PM): the owner's correction instruction file.
         # It is the authoritative brief for the step that owns it - the
         # agent must READ the file, not work from a paraphrase here.
+        # 2026-12-25 21:2x (PM): the owner answered Q-G3-2 on 2026-12-25
+        # (option (a): accept the 0.5 oz inner copper). D-042 is now in
+        # DECISIONS.md, but the deliverables still say "U-23 需老闆裁示＝是",
+        # so the PM review would ask again. Step 4 owns those files, so
+        # step 4 must fold the ruling in. This is a narration-only
+        # change: no measurement may be re-run and no number may change.
+        if d["key"] == "rf_power_report":
+            todo = todo + (
+                "\n\n**【2026-12-25 21:2x PM：老闆已裁示 Q-G3-2，本棒要落實 D-042】**\n"
+                "老闆 2026-12-25 已回答 Q-G3-2，選項 **(a) 接受內層 0.5 oz**，裁示落檔為\n"
+                "`DECISIONS.md` **D-042**（新增列）、`logs/owner_rulings.jsonl`（Q-G3-2，"
+                "answer＝a）。\n"
+                "**完整指示請用 read_file 讀過（權威工作說明）：**\n"
+                f"{ROOT / 'projects/barcode-scanner-ms7a37/logs/dispatch/g3_d042_u23_ruling_20251225.md'}\n"
+                "重點：\n"
+                "  a. `pcb_v0.1_20261224.md` §7 的 **U-23** 列：「需老闆裁示」欄由「是」改為\n"
+                "     「否（已由 D-042 裁示：接受內層 0.5 oz）」；收斂關卡欄改為「G4（與 D-040\n"
+                "     內層重分配同批向板廠確認四層板 1 oz 製程可得性；若不可得，本項即以 0.5 oz 結案）」。\n"
+                "  b. §8 一致性表的 **D-021 列**：把「內層 0.5 oz 待老闆裁示」改為「內層 0.5 oz "
+                "已由 D-042 裁示接受（D-021 銅厚條款補註『外層 1 oz／內層 0.5 oz』）」，"
+                "並在 §8 **新增 D-042 一列**。\n"
+                "  c. §11.1b 交棒表第 4 列與 §15 結論欄補上裁示結果。\n"
+                "  d. `pcb_rf_power_v0.1_20261225.json` 的 `stackup_copper_thickness` 區塊可補一個\n"
+                "     `inner_copper_ruling` 欄位（decision=D-042、date、text、converge_at），"
+                "     **但不得新增／刪除／修改既有數值**，`raw_stdout` 仍須是巢狀 JSON object。\n"
+                "**本棒不得改動的東西**：D-021 的整體判定仍是「部分符合」（USB skew 1.263 mm、"
+                "FS 總長 69.954 mm 仍未達標，U-4／U-5 不在 D-042 範圍內）；U-22 的口徑"
+                "（0.00 mm² 已定案＋NO_POURS 待 GUI 目視佐證＋收斂 G4）不得動；16.06 不得寫回任何位置；"
+                "U-21／U-4／U-5／U-1 等其他未解項不得動；DRC／parity／RF／Power 的任何實測數值不得動。\n"
+                "**這是純敘述修正**：不要為了「有產出」而重鋪覆銅、重跑 DRC 或改動 PCB。\n"
+                "  e. **★佇列對本棒 4 個 produces 逐一檢查 mtime，4 個都要在本棒重新寫出**"
+                "（內容不變也沒關係，重寫一次即可更新 mtime）：\n"
+                "     - `03_pcb/drafts/pcb_rf_power_v0.1_20261225.json`\n"
+                "     - `03_pcb/drafts/pcb_parity_final_v0.1_20261225.json`\n"
+                "       ← **2026-12-25 23:4x 上一輪就是漏了這個，被 runner 判「沒有產出」而整個佇列停止。**\n"
+                "       本輪它沒有內容要改（parity 數值未動），但**仍必須重寫一次**（內容原樣）；\n"
+                "       寫完後確認它能被 json.loads 解析且 `raw_stdout` 仍是**巢狀 JSON 物件**\n"
+                "       （不要因為「沒東西要改」就把它寫成字串）。\n"
+                "     - `03_pcb/drafts/pcb_v0.1_20261224.md`\n"
+                "     - `projects/barcode-scanner-ms7a37/logs/worklog/g3_work4_rf_power_report_20251225.md`\n")
         if d.get("redo_instruction"):
             todo = todo + (
                 "\n\n**【老闆的退回修改指示檔——本棒必須先讀它，再照它做】**\n"

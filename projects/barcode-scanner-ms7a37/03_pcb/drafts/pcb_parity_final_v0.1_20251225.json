@@ -1,0 +1,48 @@
+{
+  "op": "pcb_setup_parity_final",
+  "tool": "python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py --session bca739a5-d0cc-44d1-9f58-f062f46ac297 --pcb 780a73dc2883f659 parity --netlist /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+  "timestamp": "2026-12-25T23:35:47+08:00",
+  "raw_stdout": {
+    "ok": true,
+    "parity": "ok",
+    "refs_only_in_netlist": [],
+    "refs_only_in_pcb": [],
+    "net_problems": [],
+    "pcb_nets_not_in_netlist": [],
+    "counts": {
+      "parts_pcb": 45,
+      "parts_netlist": 45,
+      "nets_netlist": 37,
+      "nets_pcb": 37,
+      "nets_ok": 37
+    }
+  },
+  "exit_code": 0,
+  "netlist_file": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/design_netlist_g2_v0.4_20261224.json",
+  "netlist_version": "v0.4（D-029 權威網表；v0.1／v0.2／v0.3 已作廢）",
+  "session": "bca739a5-d0cc-44d1-9f58-f062f46ac297",
+  "pcb_uuid": "780a73dc2883f659",
+  "checks": {
+    "parts_45_45": true,
+    "nets_37_37": true,
+    "nets_ok_37": true,
+    "refs_only_in_netlist_empty": true,
+    "refs_only_in_pcb_empty": true,
+    "net_problems_empty": true,
+    "pcb_nets_not_in_netlist_empty": true
+  },
+  "notes": [
+    "本棒（G3 第 4/4 棒，RF／Power 審查及最終報告；G3-work-48／第 48/48 棒，PM 第 2 次驗收 fail 之補件 P-2／P-6）重新執行 parity：rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前次實測完全一致。",
+    "parity 基準為同一份 G2 已批准之權威網表 v0.4（design_netlist_g2_v0.4_20261224.json），本棒未修改任何原理圖或網表，也未修改任何 PCB 內容（未動走線、覆銅、禁布區、擺位、板框、層堆疊、規則組）。",
+    "raw_stdout 為巢狀 JSON 物件（非字串），檢查器讀取 raw_stdout.ok／raw_stdout.parity／raw_stdout.counts.parts_pcb／raw_stdout.counts.nets_pcb／raw_stdout.counts.nets_ok 等路徑皆可取得。",
+    "與 G3 第 1 棒（pcb_parity_v0.1_20261224.json）比對：元件數、網路數、四類差異皆一致，無回歸。",
+    "CLI 端 pcb_setup.py parity 路徑正常（相較第 3 棒 pcb_setup.py drc op 連續失敗的情形）。",
+    "本棒未執行 gate_approve.py，未動 GATES.md 狀態／批准人／批准日期欄，未改 DECISIONS.md，未寫入 08_release/，未產正式 Gerber／BOM／CPL。",
+    "2026-12-25 15:0x 重跑（G3-work-17／第 20/20 棒）修正本檔 raw_stdout 之資料形狀（字串 → 巢狀 JSON 物件），數值未變。",
+    "2026-12-25 17:1x 重跑（G3-work-26／第 26/26 棒，QA qa2 第 2 次退回修改）重跑 parity 並確認數值不變；本棒之實質修正集中於 pcb_v0.1_20261224.md 與 pcb_rf_power_v0.1_20261225.json 之敘述如實化（place_check 殘餘違規、禁布區覆銅侵入），本檔僅更新 timestamp 與 raw_stdout。",
+    "2026-12-25 18:52 重跑（G3-work-32／第 32/32 棒，QA qa3 第 3 次退回修改）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前兩次實測完全一致；raw_stdout 維持巢狀 JSON 物件。",
+    "2026-12-25 19:32 重跑（G3-work-33／第 33/33 棒）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前三次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未修改任何原理圖、網表或 PCB 內容。",
+    "2026-12-25 20:05 重跑（G3-work-41／第 41/41 棒，QA qa4 第 4 次退回修改）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前四次實測完全一致；raw_stdout 維持巢狀 JSON 物件（json.loads 可解析、raw_stdout 為 dict，非字串）。本棒未修改任何原理圖、網表或 PCB 內容；本棒之實質修正集中於 pcb_v0.1_20261224.md（內層銅厚如實揭露、§7 新增 U-23、D-041 落實）與 pcb_rf_power_v0.1_20251225.json（新增 stackup_copper_thickness 區塊）。",
+    "2026-12-25 23:35 重跑（G3-work-48／第 48/48 棒，PM 第 2 次驗收 fail 之補件 P-1～P-6）再次重跑 parity，rc=0，結果仍為 parts 45／45、nets 37／37、nets_ok 37，四類差異陣列皆為空，與前五次實測完全一致；raw_stdout 維持巢狀 JSON 物件。本棒之實質修正集中於敘述：依老闆 2026-12-25 答覆之 D-042（接受內層 0.5 oz，老闆經 8766 網頁、經 relay_queue）同步 pcb_v0.1_20261224.md、pcb_rf_power_v0.1_20251225.json、pcb_drc_v0.1_20261225.json、pcb_s3_routing_drc_v0.1_20251225.md、pcb_s2_place_stackup_v0.1_20251225.md、pcb_outline_v0.1_20261224.json 與各工作日誌之 U-23 敘述（收斂關卡由 G5 前移至 G4、需老闆裁示＝否）；**所有實測數值一個都未改動**，本檔除 timestamp 與本條 note 外與前一版相同。"
+  ]
+}
