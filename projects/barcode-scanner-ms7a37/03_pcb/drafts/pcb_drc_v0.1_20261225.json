@@ -1,0 +1,138 @@
+{
+  "op": "routing_and_drc",
+  "tool": "MCP easyeda_pro_call path=invoke (session=bca739a5-d0cc-44d1-9f58-f062f46ac297) code=await eda.dmt_EditorControl.openDocument(\"780a73dc2883f659\"); await eda.pcb_PrimitiveComponent.getAll(); const rl = await eda.pcb_Document.getRatlines(); const drc = await eda.pcb_Drc.check(true, false, true); return {ratlinesTotal: rl.total, ratlinesItems: rl.items.length, drcLen: Array.isArray(drc)?drc.length:-1, drcRaw: JSON.stringify(drc), tracks:(await eda.pcb_PrimitiveLine.getAll()).length, vias:(await eda.pcb_PrimitiveVia.getAll()).length, parts:(await eda.pcb_PrimitiveComponent.getAll()).length, nets:(await eda.pcb_Net.getAllNetsName()).length, ruleName: await eda.pcb_Drc.getCurrentRuleConfigurationName()}",
+  "timestamp": "2026-12-25T08:52:00+08:00",
+  "ratlines": {
+    "total": 0,
+    "source": "pcb_Document.getRatlines() 回傳 {\"items\":[],\"hasMore\":false,\"total\":0}",
+    "measured_at": "2026-12-25T08:52:00+08:00"
+  },
+  "raw_stdout": {
+    "ok": true,
+    "op": "drc",
+    "drc": [],
+    "summary": {
+      "total": 0,
+      "by_category": {},
+      "clean": true
+    }
+  },
+  "raw_stdout_ratlines": {
+    "ok": true,
+    "op": "getRatlines",
+    "ratlines": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    }
+  },
+  "raw_stdout_status": {
+    "ok": true,
+    "op": "status",
+    "parts": 45,
+    "nets": 37,
+    "copper": ["Top Layer", "Bottom Layer", "Inner1", "Inner2"],
+    "tracks": 608,
+    "vias": 57,
+    "outline": 1,
+    "rules": "JLCPCB Capability(Two Layers Board)",
+    "dfm": {"available": false, "reason": "NOT_PRIVATE", "buildType": "unknown"}
+  },
+  "raw_stdout_parity": {
+    "ok": true,
+    "parity": "ok",
+    "refs_only_in_netlist": [],
+    "refs_only_in_pcb": [],
+    "net_problems": [],
+    "pcb_nets_not_in_netlist": [],
+    "counts": {"parts_pcb": 45, "parts_netlist": 45, "nets_netlist": 37, "nets_pcb": 37, "nets_ok": 37}
+  },
+  "raw_stdout_checkDetailed": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1798159834432
+  },
+  "raw_stdout_rules_switch_attempt": {
+    "target": "JLCPCB Capability(Multiple Layers Board)",
+    "setAsDefaultRuleConfiguration": true,
+    "getDefaultRuleConfigurationName": "JLCPCB Capability(Multiple Layers Board)",
+    "getCurrentRuleConfigurationName_after": "JLCPCB Capability(Two Layers Board)",
+    "overwriteCurrentRuleConfiguration_returns": {
+      "bare_config_of_multiple_layers": false,
+      "wrapped_name_and_config": false,
+      "wrapped_config_keeping_current_name": false,
+      "runtime_shaped_config_with_inner_rule": false
+    },
+    "saveRuleConfiguration_returns": {
+      "with_multi_config_under_current_name": false,
+      "with_wrapped_object": false
+    },
+    "cli_pcb_setup_rules_op": {
+      "ok": true,
+      "op": "rules",
+      "before": "JLCPCB Capability(Two Layers Board)",
+      "after": "JLCPCB Capability(Two Layers Board)",
+      "verified": false
+    },
+    "conclusion": "目前規則組仍為 Two Layers Board；4 層規則組無法經 API 套用（overwriteCurrentRuleConfiguration / saveRuleConfiguration 皆回 false）"
+  },
+  "raw_stdout_physical_stackup": {
+    "copperLayersInStackup": ["Top Layer", "Bottom Layer"],
+    "dielectrics": [{"name": "Dielectric1", "th": 59.448805699999994, "mat": "FR4", "er": 4.5}],
+    "totalThickness": 62.99311199999999,
+    "totalThickness_mm": 1.6,
+    "unit": "mil",
+    "getTheNumberOfCopperLayers": 4,
+    "setTheNumberOfCopperLayers_4_ret": true,
+    "after_set_stackup_copper": ["Top Layer", "Bottom Layer"],
+    "after_set_dielectrics": ["Dielectric1:59.448805699999994"],
+    "after_set_totalThickness": 62.99311199999999,
+    "getAllPhysicalStackingConfigurations": [],
+    "getCurrentPhysicalStackingConfigurationName": null,
+    "conclusion": "實體層堆疊仍只有 Top/Dielectric1/Bottom（2 層、1.6 mm），Inner1/Inner2 未進實體層堆疊"
+  },
+  "raw_stdout_geometry_measurements": {
+    "trackCountByLayer": {"1": 450, "2": 5, "15": 91, "16": 62},
+    "minTrackWidth_mm": 0.224,
+    "viaDiameter_mil": {"count": 57, "min": 24, "max": 24},
+    "minTrackToTrackEdgeGap_perLayer_mm": {
+      "1": 0.1133,
+      "2": 10.3696,
+      "15": 0.1684,
+      "16": 0.3574
+    },
+    "minViaToInnerTrackEdgeGap_mm": 0.1523,
+    "minTopTrackToPadCenterGap_mm": 0.2953,
+    "outlineClearanceTracks_mm": {"left": 0.998, "right": 0.517, "bottom": 2.123, "top": 3.815},
+    "antenna_keepout_region_bbox_mm": {"minX": 16.005, "minY": 47.997, "maxX": 34.003, "maxY": 69.003},
+    "keepout_intrusions": {
+      "trackKeepoutViolations": [],
+      "viaKeepoutViolations": [],
+      "componentKeepoutOverlaps": [],
+      "padsInsideKeepout": 0
+    },
+    "board_outline_polyline_bbox_mm": [-0.127, -0.127, 50.027, 69.127],
+    "J3_bbox_mm": [0.3, 47.29, 16.0, 61.85],
+    "J3_pad9_SD_DET": {"x_mm": 1.252, "y_mm": 47.996, "distToLeftBoardEdge_mm": 1.252},
+    "J4_bbox_mm": [34.57, 50.03, 42.69, 61.77],
+    "J4_USB_pins": {
+      "B6": {"net": "USB_DP", "x": 35.14, "y": 56.65},
+      "A6": {"net": "USB_DP", "x": 35.14, "y": 55.65},
+      "A7": {"net": "USB_DM", "x": 35.14, "y": 56.15},
+      "B7": {"net": "USB_DM", "x": 35.14, "y": 55.15},
+      "A5": {"net": "USB_CC1", "x": 35.14, "y": 54.65},
+      "B5": {"net": "USB_CC2", "x": 35.14, "y": 57.65}
+    }
+  },
+  "notes": [
+    "本棒未重跑自動佈線：開工時 status 顯示 tracks 608／vias 57／nets 37，getRatlines().total 為 0，剩餘飛線 ≤5，符合「不要重跑整輪自動佈線」之指示。",
+    "殘餘飛線 0 條；DRC summary.total 0、by_category 空、clean true；checkDetailed 回 state=passed／totalCount=0／violations=[]。",
+    "J4 A6/B6 皆為 USB_DP（已由 EasyEDA 讀回 pin net 與 design_netlist_g2_v0.4_20261224.json 雙向確認），兩接點之間已有走線，ratlines=0。",
+    "規則組切換失敗：overwriteCurrentRuleConfiguration 與 saveRuleConfiguration 四種參數形狀全部回 false；setAsDefaultRuleConfiguration 回 true 且 getDefaultRuleConfigurationName 已變成 4 層組，但 getCurrentRuleConfigurationName 仍回 Two Layers Board，重新開文件後亦然。",
+    "重大待解事項：實體層堆疊（pcb_Layer.getStackup）只有 Top/Dielectric1/Bottom，Inner1/Inner2 不在其中，而 Inner1/Inner2 上共有 153 條走線；setTheNumberOfCopperLayers(4) 回 true 但層堆疊未重建。D-021 之 4 層未真正落實，須在 EasyEDA GUI 或由老闆確認後重建層堆疊。",
+    "量到的間隙數值為本棒自算（幾何量測），非 DRC 引擎輸出；DRC 引擎目前跑的是 2 層規則組，內層走線之間隙未被該規則組檢查。",
+    "天線禁布區實測 bbox 為 x 16.005–34.003／y 47.997–69.003 mm，與權威站 D-255 暫定值 x16.0–34.0／y48.0–69.0 mm 相符（誤差 ≤0.005 mm，屬線寬量測容差）；區內無任何走線／過孔／焊盤／元件侵入。"
+  ]
+}

@@ -337,6 +337,32 @@ G3 work 棒已依 `queue_core.GATE_WORK_STEPS["G3"]` 切成 4 棒，每棒有**�
     `overwriteCurrentRuleConfiguration(cfg)`、`saveRuleConfiguration(cfg, name, allowOverwrite?)`、
     `setAsDefaultRuleConfiguration(name)`、`getCurrentRuleConfigurationName()`。
     `pcb_setup.py rules` 走的路徑回 `verified: false`，所以要直接用上面這些 API。
+- **⚠⚠ 實體層堆疊沒有 4 層（08:52 那棒查證，PM 09:05 獨立複驗）**：
+  - `pcb_Layer.getStackup()` 回的層序列只有
+    **TOP_SILK → TOP_PASTE_MASK → TOP_SOLDER_MASK → TOP → SUBSTRATE(Dielectric1, FR4) → BOTTOM → BOT_SOLDER_MASK → BOT_PASTE_MASK**
+    → **只有 Top 與 Bottom 兩個銅層，中間只有一層介質**；
+    `copperLayersInStackup: ["Top Layer", "Bottom Layer"]`、總厚 62.993 mil = 1.600 mm。
+  - 但 `getTheNumberOfCopperLayers()` 回 **4**、layer id 15（Inner1）／16（Inner2）`layerStatus=1`，
+    且這兩層上**有 153 條走線**（Inner1 91 條、Inner2 62 條；Top 450 條、Bottom 5 條）。
+  - `setTheNumberOfCopperLayers(4)` 回 true，但**層堆疊沒有重建**。
+  - **＝這是一塊「有 4 層走線、但物理上只有 2 層」的不一致狀態。**
+    內層走線沒有對應的介質層與參考平面，**做不出真正的多層板**。
+  - 同時：DRC 引擎跑的是 **2 層規則組**，所以**內層走線之間的間隙從未被 DRC 檢查過**。
+    該棒自行幾何量測得各層最小線對線邊距：
+    Top 0.1133 mm、Bottom 10.3696 mm、**Inner1 0.1684 mm、Inner2 0.3574 mm**、
+    最小線寬 0.224 mm、57 顆過孔全部 Ø24 mil。
+    → 這是**自算幾何值，不是 DRC 引擎輸出**，必須在交付物裡如此標示。
+  - **這一項必須由老闆裁示**，不是 PM 能自行決定的：
+    1. 在 EasyEDA GUI 重建 4 層實體層堆疊（core/prepreg 拆分），再做一次 DRC；還是
+    2. 把 D-021 改成 2 層板（那就得重做全部內層走線：153 條要搬到 Top/Bottom，
+       4 層的 RF／電源分層優點會消失）；還是
+    3. 維持現狀，**G3 只以 2 層規則組驗收，並在交付物與 GATES.md 明寫
+       「D-021 的 4 層未落實」**。
+  - **PM 建議**：選 1。理由：D-021 的 4 層分配（L1 元件／天線、L2 GND 平面、L3 電源平面、
+    L4 訊號）與天線禁布區的前提都是 4 層；改成 2 層會讓整個 RF 分層設計失效，
+    而且 153 條內層走線要重做，成本遠高於重建層堆疊。
+  - 在老闆裁示之前，**G3 不可能通過**，第 4 棒（RF／Power）也不該開始
+    ——因為 RF／Power 的結論完全建立在「4 層分層」上。
 - **擺件最多 3 輪**（見 §3.1.1）：第 3 輪後仍有違規就停下、把殘餘逐條寫進
   `pcb_s2_place_stackup_v0.1_20261225.md`，不要重擺第 4 輪。try2 擺了 8 輪。
 - **量不到的項目不要填假值**：RF／Power 的數值必須是從 EasyEDA 讀回來的實測值；
