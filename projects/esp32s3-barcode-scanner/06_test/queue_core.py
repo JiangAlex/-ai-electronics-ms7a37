@@ -679,7 +679,38 @@ G3_PM_QA_FIXES = (
     "§5.2 第 212 行、§7 U-20 第 336 行、§8 D-018 第 346 行、pcb_rf_power JSON 第 140 行）、"
     "§7 新增 U-21（place_check 殘餘違規）與 U-22（禁布區覆銅侵入 16.06 mm²）的五欄內容、"
     "禁止事項、G4 待辦與驗收條件。**請以那份指示為準，本段落只作背景補充。**\n"
-)
+    "   **但其中『禁布區覆銅 16.06 mm²』這一個數字，以第 3 棒本次補測的結果為準**"
+    "（第 3 棒另有一份專門的補測指示："
+    "projects/barcode-scanner-ms7a37/logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md）。"
+    "專案裡原本有兩個互相矛盾的量測結果（0.00 與 16.06），"
+    "PM 查證後把裁決交給第 3 棒做一次可判偽的新量測（附自我一致性判準 1–4）。"
+    "**所以禁布區覆銅那個數字，第 3 棒量到多少你就寫多少**，並照 §7 U-22 的五欄如實寫出"
+    "（項目／原因／影響／收斂關卡／需老闆裁示）。"
+    "**不管數字是 16.06 還是 0.00，都不准把它寫成已解決／可接受／不影響**，"
+    "也不准用頂點數或 DRC 0 作為沒有侵入的依據；"
+    "另外『引擎的 NO_POURS 是否真的檢查內層 poured』這點仍要列為待確認。\n"
+    "   **本棒不重跑任何量測、不動板子**：禁布區覆銅的數值直接引用第 3 棒本次補測的"
+    "`antenna_keepout_pour_check` 結論與其原始座標。\n"
+    "9. **2026-12-25 17:0x QA 第 3 輪（qa3）2 條——PM 已獨立複驗，處理方式如下**"
+    "（PM 複驗檔：projects/barcode-scanner-ms7a37/logs/verify/todo_qa3_verify_20251225.md）：\n"
+    "   (1) **qa3 第一條（要求把 16.06 全部改為 0.00）——本輪不採用其修法**。"
+    "PM 查證：QA 的前提「poured fill 座標單位是 10 mil 而非 mil」不成立——"
+    "同一份 pcb_drc 檔內 pour 覆蓋 bbox [0.75,0.50,49.25,68.25] mm 與面積 "
+    "2356.81／2543.69 mm² 只有 mil 才成立；禁布區 region 多邊形 630.2362 mil = 16.008 mm "
+    "也對上 D-255 標稱。且 QA 自稱的「3.937 倍」與「10 mil／mil = 10 倍」不自洽；"
+    "扣孔洞環只能減少面積、不可能把 16.06 變成 0.00。"
+    "**所以那個數字不是 0.00 也不是 16.06 寫死，而是等第 3 棒本次補測的結果**"
+    "（見上方第 8 點）。\n"
+    "   (2) **qa3 第二條（工作日誌宣稱已加註 D-039 但未落實）——成立，本棒要處理**。"
+    "PM 複核：`pcb_s2_place_stackup_v0.1_20251225.md` 全文只有 244 行（無第 249 行）、"
+    "D-039 僅出現於第 10 行清單、第 30 行仍是「→ 銅層 4 層已落實（D-021）」、"
+    "§8（第 242–244 行）無 D-039 判定。"
+    "**本輪的修法：刪除工作日誌中未落實的宣稱**——"
+    "logs/worklog/g3_work4_rf_power_report_20251225.md 內不得再宣稱已加註 D-039、"
+    "不得再引用「第 30／249 行」。若要寫 D-039 的實際狀態，"
+    "只能依據 pcb_drc_v0.1_20261225.json 的 raw_stdout_physical_stackup"
+    "（4 銅層 3 介質、1.5862 mm）如實陳述，並註明該加註**不在** pcb_s2_place_stackup 檔內。"
+    "**本輪不改 pcb_s2_place_stackup（那是第 2 棒的檔，不在本輪重跑範圍）。**\n")
 
 # 2026-12-22: G1's work baton got 12m36s / 17m10s / 24m32s on three
 # runs and was cut off each time while it was still writing. The runner's
@@ -791,11 +822,20 @@ GATE_WORK_STEPS = {
         {"key": "route_drc", "label": "佈線與 DRC", "timeout": 3600,
          "files": [("pcb_drc", "json"), ("pcb_s3_routing_drc", "md")],
          "worklog": "g3_work3_routing_drc_20251225.md",
+         # 2026-12-25 16:5x (PM): the two keep-out pour measurements in the
+         # project contradict each other (0.00 mm2 vs 16.06 mm2). PM verified
+         # that the "10 mil" premise behind the 0.00 figure cannot be right
+         # (the same file's pour area and bbox only work in mil), but a
+         # specialist must produce a NEW falsifiable measurement - the PM
+         # must not arbitrate this in prose. This file is the brief.
+         "redo_instruction": ("projects/barcode-scanner-ms7a37/logs/dispatch/"
+                              "redo_g3_step3_keepout_pour_recheck_20251225.md"),
          "only": (
              "**本棒範圍限制**：本棒只做「佈線與 DRC」兩個交付物。\n"
              "上方『QA 退回的理由』與 PM 修正段落是給**第 4 棒**的，本棒不要改最終報告 pcb_v0.1_*.md、"
              "不要加 §11、不要算 R16 發熱功率、不要產 PNG。\n"
-             "本棒另要寫工作日誌 logs/worklog/g3_work3_routing_drc_20251225.md。\n"),
+             "本棒另要寫工作日誌 logs/worklog/g3_work3_routing_drc_20251225.md。\n"
+             "**但本棒另有一件指定的補測**（見下方『補測』段落），那件要做。\n"),
          "todo": (
              "1. 先讀 getRatlines() 的 total 與 pcb_setup.py status，看板上還剩多少沒佈。"
              "**如果剩下的很少（<= 5 條飛線），不要重跑整輪自動佈線**——直接手動補那幾條，"
@@ -848,7 +888,15 @@ GATE_WORK_STEPS = {
              "{pcb_s3_routing_drc} 要逐條交代層堆疊、規則組、pour 數量與 DRC 判讀。\n"
              "   **DRC 已經是 0 錯誤，不要為了讓 DRC 有東西而故意製造錯誤或改動佈線。**\n"
              "8. 時間分配：佈線最多用掉一半的棒次時間；剩下的一半要拿來寫交付物。"
-             "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"),
+             "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"
+             "**10. 補測（本棒必做，其他步驟照上）**："
+             "專案裡對『禁布區內內層覆銅覆蓋面積』有兩個互相矛盾的量測結果——"
+             "第 3 棒 16:38 重跑版說 0.00 mm²、第 4 棒獨立量測說 Inner2 = 16.06 mm2。"
+             "PM 已查證 16.06 那一版的單位前提（座標單位是 mil 而非 10 mil）有問題，"
+             "但本棒必須做一次**可判偽的新量測**來裁決，不能由 PM 在文件上仲裁。"
+             "**請用 read_file 完整讀過這份補測指示**（路徑見下方『補測指示檔』），"
+             "它列了要記錄的原始座標、必須通過的自我一致性判準 1–4、"
+             "以及交付物該怎麼寫。**量到多少寫多少，不得為讓兩份交付物一致而回填任一數值。**\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
                      "json_num": ["raw_stdout.summary.total", "ratlines.total",
                                   "raw_stdout_copper_pour.pour_count",
@@ -963,9 +1011,30 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                 "**請用 read_file 完整讀過它**；它列出的行號是 15:23 版報告的行號，"
                 "你要以該版為基準去改。指示與本棒原有段落衝突時，以指示為準。\n")
             # the owner's acceptance criteria, restated so the step does not
-            # have to remember them, and so QA can check them mechanically
-            todo = todo + (
-                "\n**驗收條件（老闆指定，QA 會逐條檢查）**：\n"
+            # have to remember them, and so QA can check them mechanically.
+            # 2026-12-25 16:5x (PM): step 3 now also has a redo_instruction
+            # (the keep-out pour re-measurement). Its acceptance criteria are
+            # DIFFERENT from step 4's, so they must not be handed to the
+            # wrong step.
+            if d["key"] == "route_drc":
+                todo = todo + (
+                    "\n**驗收條件（本棒＝第 3 棒補測，老闆指定，QA 會逐條檢查）**：\n"
+                    "  a. {pcb_drc} 與 {pcb_s3_routing_drc} 的 mtime 晚於本棒開始時間。\n"
+                    "  b. `antenna_keepout_pour_check` 必須含**原始座標**"
+                    "（poured_fill_polygon_raw、keepout_region_polygon_raw）"
+                    "與**自我一致性判準 1–4 的實測值**。\n"
+                    "  c. 判準 1：pour 覆蓋 bbox 必須落在板框 [-0.127,-0.127,50.027,69.127] mm 內。\n"
+                    "  d. 判準 2：禁布區 bbox 必須與 pcb_outline 的 keepouts "
+                    "x1=16.0／y1=48.0／x2=34.0／y2=69.0（mm）相符，誤差 ≤ 0.05 mm。\n"
+                    "  e. 判準 3：禁布區網格點總數 = 6048。\n"
+                    "  f. 判準 4：pour 覆蓋面積與交集面積同時寫出。\n"
+                    "  g. **量到多少寫多少**；兩份交付物與 pcb_rf_power 第 97 行必須一致，"
+                    "不一致時以判準通過者為準並寫明另一份為何不符。\n"
+                    "  h. 不得再引用「前一版是量測假象」而不附判準 1–4 實測值。\n"
+                    "  i. 不得為了消除分歧而 rebuildAllCopperRegions() 或改動任何板子內容。\n")
+            else:
+                todo = todo + (
+                    "\n**驗收條件（老闆指定，QA 會逐條檢查）**：\n"
                 "  a. 第 4 棒四個檔（pcb_rf_power_v0.1_20261225.json、"
                 "pcb_parity_final_v0.1_20261225.json、pcb_v0.1_20261224.md、"
                 "logs/worklog/g3_work4_rf_power_report_20251225.md）全部要重寫，"
@@ -974,10 +1043,13 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                 "  b. 報告全文不得再出現「0／339」「0 頂點」「無覆銅」作為禁布區的結論；"
                 "也不得再出現「x=8.15」「15.88」「0.17 mm」與 place_check 的 "
                 "\"result\": \"ok\"。\n"
-                "  c. 報告中「16.06」至少要出現在 §4、§5.1、§6.4、§7 四處。\n"
+                "  c. 報告中「禁布區覆銅侵入的數值」至少要出現在 §4、§5.1、§6.4、§7 四處，"
+                "**且該數值必須與第 3 棒本次補測的 antenna_keepout_pour_check 一致**"
+                "（若第 3 棒量得 16.06 就寫 16.06，量得 0.00 就寫 0.00；"
+                "**不准寫死 16.06 也不准寫死 0.00**）。\n"
                 "  d. §5.2 與 §8 D-018 的結論要改成「待確認」，不是「符合」。\n"
                 "  e. §7 要有 U-21 與 U-22 兩列且五欄齊全；§11 要有 J3 殘餘違規的交棒說明。\n"
-                "  f. **不得把 16.06 mm² 寫成已解決／可接受／不影響**；"
+                "  f. **不得把禁布區覆銅侵入寫成已解決／可接受／不影響**；"
                 "不得用頂點數或 DRC 0 作為沒有侵入的依據。\n")
         for k, v in absolute.items():
             todo = todo.replace("{" + k + "}", v)
@@ -2521,10 +2593,20 @@ def build_gate_request(project: str, gate: str) -> dict:
                 "**請用 read_file 完整讀過它，然後逐條比對第 4 棒的交付物**："
                 "（a）8 處必改是否都改到位；（b）報告全文是否已無「0／339」「0 頂點」"
                 "「無覆銅」作為禁布區結論、是否已無「x=8.15」「15.88」「0.17 mm」"
-                "與 place_check 的 \"result\": \"ok\"；（c）「16.06」是否至少出現在"
-                "§4、§5.1、§6.4、§7；（d）§5.2 與 §8 D-018 的結論是否為「待確認」；"
+                "與 place_check 的 \"result\": \"ok\"；（c）**禁布區覆銅侵入的數值**是否至少出現在"
+                "§4、§5.1、§6.4、§7，且**是否與 pcb_drc_v0.1_20261225.json 的 "
+                "antenna_keepout_pour_check 一致**（不得寫死 16.06 或寫死 0.00）；"
+                "（d）§5.2 與 §8 D-018 的結論是否為「待確認」；"
                 "（e）§7 是否有 U-21 與 U-22 兩列且五欄齊全；"
-                "（f）報告是否把 16.06 mm² 寫成已解決或可接受；"
+                "（f）報告是否把禁布區覆銅侵入寫成已解決或可接受；"
+                "（h）**第 3 棒補測的一致性**：pcb_drc_v0.1_20261225.json 的 "
+                "antenna_keepout_pour_check 是否含原始座標"
+                "（poured_fill_polygon_raw／keepout_region_polygon_raw）與"
+                "自我一致性判準 1–4 的實測值；pcb_rf_power_v0.1_20261225.json 第 97 行的"
+                "copper_pour_area_in_keepout_mm2 是否與它一致；"
+                "pcb_s3_routing_drc_v0.1_20261225.md 的禁布區那一節是否已同步；"
+                "**若三份不一致，QA 必須判定 fail 並指出哪一份與判準 1–4 不符**，"
+                "不得自行選定任一數值；"
                 "（g）**理由 A 的驗收**：報告全文是否已無「x=8.15」「15.88」"
                 "「0.17 mm」與 place_check 的 \"result\": \"ok\"；§3.3 與 §10.1 是否為"
                 "VIOLATIONS／keepout 1，且 §3.3 有列出不加 --exempt 的對照結果 edge 1；"
@@ -2532,7 +2614,10 @@ def build_gate_request(project: str, gate: str) -> dict:
                 "§7 是否同時有 U-21（place_check）與 U-22（禁布區覆銅）兩列且五欄齊全、"
                 "U-21 的「原因／影響／收斂關卡／需老闆裁示」是否寫明 J3 名義超出 0.002 mm、"
                 "實測淨空約 3 µm、收斂於 G4（禁布區邊界）／G5（板廠 DFM 邊距）；"
-                "§11 是否有 J3 殘餘違規的交棒說明；**J3 不得被移動、place_check 不得被重跑**。\n")
+                "§11 是否有 J3 殘餘違規的交棒說明；**J3 不得被移動、place_check 不得被重跑**；"
+                "（i）**qa3 第二條**：工作日誌是否已刪除未落實的 D-039 加註宣稱、"
+                "是否不再引用「pcb_s2_place_stackup 第 30／249 行」；"
+                "若仍寫 D-039 狀態，是否有註明該加註不在 pcb_s2_place_stackup 檔內。\n")
     stage = {
         "gate": gate,
         "owner_profile": owner,
@@ -2595,7 +2680,11 @@ def _gate_rulings_and_reasons(project: str, gate: str) -> str:
     reasons, report = _newest_qa_fail(project, gate)
     if reasons or report:
         out += "\n【QA 退回的理由（每一條都要有一個對應的修改）】\n"
-        out += ("\n".join(f"- {r}" for r in reasons)
+        # 2026-12-25 17:0x (PM): a reason whose premise the PM checked to
+        # be wrong must not reach the QA baton as it stands either - the QA
+        # baton is the one that will judge the next round, so it has to
+        # know which instruction supersedes it.
+        out += ("\n".join(f"- {_pm_override_qa_reason(str(r))}" for r in reasons)
                 if reasons else "- （沒有記錄到理由，請先讀 QA 報告）") + "\n"
     if report:
         out += f"\n完整 QA 報告：{report}\n"
@@ -2644,6 +2733,46 @@ def _newest_qa_fail(project: str, gate: str) -> tuple[list[str], str]:
     if newest:
         report = newest
     return reasons, report
+
+
+def _pm_override_qa_reason(text: str) -> str:
+    """Replace a QA reason whose premise the PM checked to be wrong.
+
+    2026-12-25 17:0x (PM). QA round 3 demanded that every "16.06 mm2"
+    be changed to "0.00 mm2" because it believed the fill coordinate
+    unit was 10 mil rather than mil. The PM checked that premise against
+    the project's own records and it cannot be right (the pour bbox and
+    areas in the SAME file only work in mil; the keep-out region polygon
+    measured independently by step 4 lands on the D-255 nominal in mil;
+    and QA's own "3.937x" contradicts "10 mil / mil = 10x"). A reason
+    that tells step 4 to hard-code a number must not reach the step as
+    it stands - the owner has to be able to see the conflict, and the
+    step must measure instead.
+
+    The PM does not silently drop the reason: the override keeps the
+    original text and states, in front of it, that its premise was
+    checked and found wrong, and points at the brief that supersedes
+    it. The step then has both: the original demand (visible) and the
+    correction (authoritative).
+    """
+    if "全部改為 0.00 mm²" not in text and "0.00 mm²" not in text:
+        return text
+    if "16.06" not in text:
+        return text
+    override = (
+        "【PM 覆寫：這條 QA 理由的前提已被獨立查證為不成立，本輪不得照它的修法做】"
+        "PM 查證：QA 主張 poured fill 座標單位是 10 mil 而非 mil——"
+        "但同一份 pcb_drc_v0.1_20261225.json 的 pour 覆蓋 bbox "
+        "[0.75,0.50,49.25,68.25] mm 與面積 2356.81／2543.69 mm² 只有 mil 才成立；"
+        "禁布區 region 多邊形 630.2362 mil = 16.008 mm 也對上 D-255 標稱；"
+        "QA 自稱的「3.937 倍」與「10 mil／mil = 10 倍」不自洽；"
+        "扣孔洞環只能減少面積、不可能把真實覆蓋面積變成 0。\n"
+        "**裁決：那個數字要由第 3 棒做一次可判偽的新量測決定**"
+        "（logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md，"
+        "附自我一致性判準 1–4）。"
+        "**數字以第 3 棒量到的為準，不准寫死 16.06 也不准寫死 0.00。**\n"
+        "以下是 QA 的原文（僅供對照，不具權威性）：\n")
+    return override + text
 
 
 def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
@@ -2699,6 +2828,11 @@ def _split_qa_reasons_by_file(project: str, gate: str) -> dict[str, list[str]]:
     for r in reasons:
         text = str(r)
         owner = owner_of(text)
+        # 2026-12-25 17:0x (PM): a reason whose premise the PM checked to
+        # be wrong must not reach the step as it stands (the QA round-3
+        # reason told step 4 to hard-code 0.00 mm2). The override keeps
+        # the original text visible but puts the correction in front.
+        text = _pm_override_qa_reason(text)
         if owner is None:
             out["_all"].append(text)
         else:

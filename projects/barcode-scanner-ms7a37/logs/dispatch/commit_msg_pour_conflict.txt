@@ -1,0 +1,34 @@
+barcode-scanner-ms7a37: G3 禁布區覆銅量測衝突 → 第 3 棒可判偽補測、第 4 棒動態取值
+
+背景：QA 第 3 輪要求把「禁布區覆銅 16.06 mm²」全部改為 0.00 mm²，
+前提是 poured fill 座標單位為 10 mil 而非 mil；這與老闆兩份退回指示
+（揭露 16.06、列 U-22 未解項、收斂於 G4）方向相反。
+
+PM 獨立查證（logs/verify/todo_qa3_verify_20251225.md）：
+- 同一份 pcb_drc 檔的 pour 覆蓋 bbox [0.75,0.50,49.25,68.25] mm 與面積
+  2356.81／2543.69 mm² 只有 mil 才成立
+- 禁布區 region 多邊形 630.2362 mil = 16.008 mm，對上 D-255 標稱
+- QA 自稱「3.937 倍」與「10 mil／mil = 10 倍」不自洽
+- 扣孔洞環只能減少面積，不可能把真實覆蓋面積變成 0
+→ QA 的單位前提不成立。但 PM 不在文件上仲裁量測。
+
+裁決：數值交給第 3 棒做一次可判偽的新量測。
+
+本 commit 的改動：
+- 新增 logs/dispatch/redo_g3_step3_keepout_pour_recheck_20251225.md
+  （第 3 棒補測指示：原始座標、自我一致性判準 1–4、交付物寫法）
+- queue_core.py：第 3 棒取得 redo_instruction 與自己的驗收條件
+  （與第 4 棒分流）；第 4 棒改為「數值以第 3 棒補測結果為準，
+  不准寫死 16.06 也不准寫死 0.00」；QA baton 增加三份一致性檢查
+  與「不得自行選定任一數值」
+- queue_core.py：新增 _pm_override_qa_reason() —— 前提被 PM 查證為
+  不成立的 QA 理由不得照原文下達，但原文保留可見並標示不具權威性，
+  且修正文字在前（第 4 棒與 QA baton 都套用）
+- owner_rulings.jsonl：追加 PM 裁決記錄
+
+驗證：
+- calibrate_pour_conflict.py（新增）好版 36 項全過、4 個壞版全被擋
+- calibrate_qa_override.py（新增）好版 12 項全過、3 個壞版全被擋
+- 其餘 6 組既有校準無回歸
+- 完整測試 57 passed / 4 failed（4 項均為既有 eda_awake 問題）
+- 8766 GUI 已重啟：PID 476056、HTTP 200、啟動時間晚於 source mtime
