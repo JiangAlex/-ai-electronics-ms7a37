@@ -40,6 +40,7 @@ print(f"=== {len(steps)} steps")
 
 print("\n=== step 4 carries the instruction file as a path to read")
 p4 = steps[3]["prompt"]
+qa = stage.get("work_prompt", "")
 ck("step4 prompt names the instruction file", INSTR in p4)
 ck("step4 prompt gives the absolute path",
    str(ROOT / INSTR) in p4, str(ROOT / INSTR))
@@ -51,12 +52,26 @@ for frag in ("16.06", "U-21", "U-22", "0／339", "0 頂點", "無覆銅",
              "§4.4", "§5.2", "§8 D-018"):
     ck(f"step4 prompt mentions {frag}", frag in p4)
 
+print("\n=== the owner's 16:3x supplement (reason A) reaches step 4")
+for frag in ("§3.1 第 114 行", "§8 D-007 第 353 行", "0.17 mm",
+             "x=8.15", "15.88", '"result": "ok"'):
+    ck(f"step4 prompt mentions {frag}", frag in p4)
+ck("step4 prompt states the nominal 0.002 mm over",
+   "0.002" in p4)
+ck("step4 prompt states the ~3 um real clearance", "3 µm" in p4)
+ck("step4 prompt states the --exempt scope (edge only)",
+   "只豁免 edge" in p4)
+
+print("\n=== the QA baton checks reason A too")
+for frag in ("0.17 mm", "x=8.15", "D-007", "U-21", "U-22",
+             "不得被移動", "不得被重跑"):
+    ck(f"QA baton mentions {frag}", frag in qa)
+
 print("\n=== steps 1-3 do NOT carry it")
 for i, sp in enumerate(steps[:3], 1):
     ck(f"step{i} does not name the instruction file", INSTR not in sp["prompt"])
 
 print("\n=== the QA baton sees it too")
-qa = stage.get("work_prompt", "")
 ck("QA baton names the instruction file", INSTR in qa)
 
 print("\n=== the G4 todo carries the U-22 convergence")
