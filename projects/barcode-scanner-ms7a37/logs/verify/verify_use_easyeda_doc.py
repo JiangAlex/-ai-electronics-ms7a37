@@ -183,8 +183,11 @@ disp_lines = [ln.strip() for ln in doc.splitlines()
 ck("文件每個 export DISPLAY 都是 :0.0",
    len(disp_lines) >= 2 and all(":0.0" in ln for ln in disp_lines),
    str(disp_lines))
-ck("文件沒有殘留 DISPLAY=:0（不通用）",
-   not re.search(r"DISPLAY=:0(?![.\d])", doc))
+# 2026-12-26 retest: DISPLAY=:0 works too (invoke + pcb_setup.py ok;
+# eda_awake.py hard-codes ":0"), so the doc must say both forms work
+# and must not claim they are incompatible.
+ck("文件寫了 :0 與 :0.0 兩種寫法都可用",
+   "兩種寫法都可用" in doc and "兩種寫法不通用" not in doc)
 ck("文件寫了要從 owner 程序取得 DISPLAY", "pgrep -f owner" in doc)
 ck("文件寫了 unhandledRejection 是雜訊",
    "**`unhandledRejection {}` 是雜訊，不是原因。**" in doc)
@@ -195,7 +198,10 @@ ck("文件寫了 MCP path 是必填欄位",
    "**漏了 `path` 工具完全不會被執行**" in doc)
 ck("文件寫了先查飛線再決定重跑",
    "**正確順序是「先查飛線，再決定要不要重跑」**" in doc)
-ck("文件寫了 CLI drc 失敗", "**CLI 的 `drc` 會失敗**" in doc)
+# 2026-12-26 retest: pcb_setup.py drc returned ok (total 0, clean, rc 0);
+# the G3 failure is kept only as history with the MCP fallback.
+ck("文件寫了 CLI drc 現在可用（G3 失敗僅留作歷史）",
+   "**CLI 的 `drc` 現在可用**" in doc and "**CLI 的 `drc` 會失敗**" not in doc)
 ck("文件寫了 session.abort 不可用", "| `session.abort` | ❌" in doc)
 ck("文件寫了 session.activate/stop 不可用",
    "| `session.activate`／`session.stop` | ❌" in doc)

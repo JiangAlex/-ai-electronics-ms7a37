@@ -2,7 +2,7 @@
 
 本文件寫的是**這個工作站實際在用的做法**，不是 EasyEDA 的通用教學。每一段都對應到本機的固定工具與實戰紀錄；命令可以直接貼。
 
-寫入日期：2026-12-26　適用版本：EasyEDA Pro 4.1.123（bridge 4.1.117.3627a1cf，Electron 36.3.1）
+寫入日期：2026-12-26　適用版本：EasyEDA Pro 4.1.123（bridge 4.1.123.e61f456f，Electron 36.3.1；2026-12-26 `doctor` 讀回 versionMatch）
 
 ## 0. 三個角色、一條主線
 
@@ -37,7 +37,7 @@ for p in $(pgrep -f owner | head -3); do
 done
 ```
 
-實測值：`DISPLAY=:0.0`、`XAUTHORITY=/home/alex_chiang/.Xauthority`（2026-12-24 G2 實測；`:0` 與 `:0.0` 兩種寫法不通用，要用後者）。
+實測值：`DISPLAY=:0.0`、`XAUTHORITY=/home/alex_chiang/.Xauthority`（2026-12-24 G2 實測）。`:0` 與 `:0.0` 指的是同一個螢幕，兩種寫法都可用：2026-12-26 以 `DISPLAY=:0` 跑 invoke 與 `pcb_setup.py` 皆成功，`eda_awake.py` 內也是固定 `DISPLAY = ":0"`。
 
 螢幕鎖定會讓 EasyEDA 停止處理指令 → 回報「螢幕已鎖定」時**停下回報，不要重試、不要重開 EasyEDA**（`eda_awake.py` 會先擋）。
 
@@ -77,12 +77,12 @@ EasyEDA 的 CLI 透過 `$TMPDIR` 裡的 socket 找執行中的編輯器。Agent 
 | 被擋的寫法 | 規則 | 替代 |
 |---|---|---|
 | `python3 ./relative/path.py` | `*python3 [!/~-]*` | `python3 /absolute/path.py` |
-| 命令列含 `easyeda-pro` | `*easyeda-pro*` | 用 `tools/scripts/` 的固定腳本；或用變數組裝路徑 |
-| 命令列含 `01_research`／`02_schematic`／`03_pcb` | 同類字面規則 | 用 `find "$SRC" -type d -name drafts` → 存檔 → `$(cat f)` |
-| `bash tools/scripts/eda_diag.sh` | `*>*tools/scripts/*` | 讀腳本原始碼，自己用允許的步驟重現 |
+| 命令列含 `easyeda-pro` | `*easyeda-pro*` | 用 `tools/scripts/` 的固定腳本 |
+| 命令列含 `01_research`／`02_schematic`／`03_pcb` 等設計目錄（**只有 PM 與 fw 角色**有這條；rd／product／ceo 沒有） | `PM_ROLE_DIR_DENY`、`FW_DENY`（`gen_agents.py`） | 這是角色分工界線：PM 不進設計目錄，交給對應角色做 |
+| `bash tools/scripts/eda_diag.sh` | `*>*tools/scripts/*` | 用 `tools/scripts/` 裡允許直接呼叫的固定工具；沒有就回報 |
 | `2>&1` 等重導向、管線 | 多條 | 不要加 |
 
-**被擋就照原文回報，不要改寫法再試**（改寫法＝繞過）。
+**被擋就停下來，照原文回報，不要改寫法再試。** 不得另寫腳本、拼接字串、用變數組裝路徑、改檔名或拆開字串來避開 deny 規則（`gen_agents.py` 第 269–270 行）；改寫法就是繞過。替代欄只列「本來就允許的正規做法」。
 
 ### 1.5.1 MCP 呼叫格式：`path` 是必填欄位
 
@@ -101,7 +101,7 @@ input: {
 
 ### 1.6 料號的唯一合法來源
 
-**只有 `part_lookup.py`（查 EasyEDA 系統元件庫）回傳的料號可以入庫。** 人工抄寫、從 datasheet 推導、從聽來的 → 不可當正式料號。`C99xxxxxxx` 是社群偽編號，不可下單。**查不到就留空，不准編一個看起來合理的。**
+**料號只能來自兩個工具查詢的結果**（D-008，skill §3d）：先查本地模組庫 `module_lib.py parts`（PostgreSQL），查不到才用 `part_lookup.py`（查 EasyEDA 系統元件庫）。人工抄寫、從 datasheet 推導、從聽來的 → 不可當正式料號。`C99xxxxxxx` 是社群偽編號，不可下單。**查不到就留空，不准編一個看起來合理的。**
 
 ```bash
 export DISPLAY=:0.0
@@ -306,7 +306,7 @@ python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py \
 
 **板框是暫定值還是定案，要寫在 spec 裡**（`_meta.status` = PROVISIONAL 或 FINAL），並在交付物中明標。若 G4 採「板框加長」方案，本板之擺位／佈線要重做 —— 這句必須寫進交付物。
 
-本專案的實例（`03_pcb/drafts/pcb_outline_v0.1_20251224.json`）：標稱板框 49.9×69.0 mm（`_meta.status` = PROVISIONAL），NPTH 四孔 49.9×69.0 四角，天線禁布區 `ANT_KEEPOUT` 標稱 X 16.0–34.0／Y 48.0–69.0 mm。**實際讀回的板框 bbox 是 X −0.127–50.027／Y −0.127–69.127 mm**（板框線寬 10 mil 故各外擴 0.127 mm）—— 報告裡要寫讀回值，不是標稱值。
+本專案的實例（`03_pcb/drafts/pcb_outline_v0.1_20261224.json`）：標稱板框 49.9×69.0 mm（`_meta.status` = PROVISIONAL）；spec 目前 `holes: []`（定位孔未寫入）。D-047 已裁示四角 NPTH Ø3.2，板本地座標 (6,6)(43.9,6)(6,63)(43.9,63)，待 pcb 角色寫入 `holes` 欄。天線禁布區 `ANT_KEEPOUT` 標稱 X 16.0–34.0／Y 48.0–69.0 mm。**實際讀回的板框 bbox 是 X −0.127–50.027／Y −0.127–69.127 mm**（板框線寬 10 mil 故各外擴 0.127 mm）—— 報告裡要寫讀回值，不是標稱值。
 
 ### 3.4 擺件與擺件檢查
 
@@ -352,7 +352,7 @@ python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/pcb_setup.py \
 
 回傳含 `summary.total`／`by_category`／`clean`。
 
-**CLI 的 `drc` 會失敗**：G3 實測 `pcb_setup.py drc` 回 `{"ok": false, "error": "EasyEDA 沒有回傳 JSON：invoke"}`（exit 1，連續三棒相同）。DRC 原文改以 MCP `invoke` 直接呼叫同一支 API 取得：
+**CLI 的 `drc` 現在可用**：2026-12-26 重測 `pcb_setup.py drc` 回 ok，`summary {total: 0, clean: true}`，exit 0。G3 期間曾連續三棒回 `{"ok": false, "error": "EasyEDA 沒有回傳 JSON：invoke"}`（exit 1）；再遇到時，DRC 原文改以 MCP `invoke` 直接呼叫同一支 API 取得：
 
 ```
 eda.pcb_Drc.check(true, true, true)      # 嚴格 DRC，回 summary
@@ -506,7 +506,7 @@ freecad_check.py to-step  →  STL → STEP
 
 ### 5.4 交付物檔名
 
-`草稿_v<版本>_<YYYYMMDD>.<副檔名>`，放該階段目錄的 `drafts/` 下，**不覆蓋既有檔案**。
+`<主題>_v<版本>_<YYYYMMDD>.<副檔名>`（例：`pcb_outline_v0.1_20261224.json`），放該階段目錄的 `drafts/` 下，**不覆蓋既有檔案**。
 
 ---
 
@@ -523,7 +523,7 @@ freecad_check.py to-step  →  STL → STEP
 | `tools/easyeda/*.js` | 固定 JavaScript：`place.js` `wire.js` `snap.js` `check.js` `clear_region.js` `export_png.js` `pcb_ops.js` |
 | `tools/scripts/sch_draw.py` `sch_route.py` `sch_check.py` `sch_export_png.py` `pcb_setup.py` `part_lookup.py` `scad_render.py` `freecad_check.py` `eda_awake.py` | 固定工具 |
 
-安裝在 profile 裡的 skill `easyeda-cli-operations` 也有詳細說明，含兩個 reference：
+skill `easyeda-cli-operations` 也有詳細說明，含兩個 reference。**目前只裝在 `ms7a37-pm` profile**（`~/.hermes/profiles/ms7a37-pm/skills/easyeda-cli-operations/`），ms7a37-rd／product／ceo 讀不到：
 
 | reference | 內容 |
 |---|---|
