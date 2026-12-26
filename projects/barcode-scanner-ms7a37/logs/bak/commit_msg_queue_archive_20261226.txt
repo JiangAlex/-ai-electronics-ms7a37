@@ -1,0 +1,49 @@
+佇列：封存過時的 g2-docs-evidence request，改立 D-034 專屬 request
+
+老闆 2026-12-26 裁示「1.可 2.可 3.清掉」。三件事的實作與查證：
+
+1. 舊 request ms7a37-g2-docs-evidence-1 搬進 archive/obsolete（不刪除）
+   - 查證：該 id 從未執行（無 state.json、無產出檔、不在 MANIFEST）
+   - 原定三題中 Q2-4 已由 D-032 裁示、Q2-9 已收斂（CST328 位址 0x1A）
+   - 走既有的 queue_core.archive_queue()，MANIFEST 自動記錄舊新路徑
+   - MANIFEST 35 筆
+
+2. 新 request ms7a37-d034-waveshare-pinout-1（棒次模式，負責角色 ms7a37-rd）
+   - 只做 Q2-6／D-034 一件事：查證 Waveshare ESP32-S3-Touch-LCD-2.8
+     整板對外接腳實況，與本專案 J6 暫定「20 腳（2×10P 2.54 mm，
+     TH-2X10P）」比對
+   - 三份原廠文件已存在於 shared/reference/datasheets/
+   - 交棒稿：logs/dispatch/g4_d034_waveshare_pinout_20261226.md
+   - PM 預查線索已寫入（見下），但明確標示為待複核、非結論
+   - 不啟動佇列（啟動是老闆的按鈕）
+
+3. 清除假文件 01_research/drafts/cst328_ds.pdf
+   - 138 bytes，內容為 nginx「404 Not Found」HTML 偽裝成 PDF
+   - 刪前先驗證真實證據仍在：logs/verify/cst328_addr_proof/Touch_CST328.h
+     第 6 行仍帶 #define CST328_ADDR 0x1A
+   - 同目錄另有 6 個同類壞檔，未經裁示不擅自刪（已在 memory.md 記錄）
+
+PM 預查發現（寫進交棒稿供 RD 複核，非結論）
+- shared/reference/datasheets/ 裡那份「datasheet」其實是整板 schematic
+  的文字轉出（含 EasyEDA 內部 ID COJ／PIJ／NL／PIR），不是接腳表
+- 該 schematic 中 COJ6 腳數為 5（非 20），周邊網路為 NLSPIQ／NLSCL／
+  UART_RXD／UART_TXD／SDA／SCL，語意近觸控排線座（FPC）
+- 該 schematic 可辨識板載連接器為 USB Type-C／U.FL-R IPEX／數個小連接器，
+  未見 40 腳或 20 腳排針
+- mechanical_drawing PDF 無文字層，須視覺判讀
+→ D-034 的暫定值可能與原廠實況不符，交由 RD 查證後回報，不自行裁示
+
+文件同步
+- README.md 與 docs/memory.md 的「live 只留 g2-docs-evidence-1」敘述
+  改為新現況（來源稿在 logs/bak/，由既有插入腳本更新）
+- verify_docs_match_code.py §14 原本寫死舊 id，已改為驗新狀態
+  （live 只剩 d034、舊 id 在 archive、README 有記錄新舊兩者）
+
+驗證
+- check_d034_request.py：31 項全 PASS
+- verify_docs_match_code.py：ALL PASS
+- run_all_tests.py：50 檔、48 passed、0 failed、2 個既有 no tests ran
+
+未納入本 commit：PROJECT_RULES.md、queue_core.py、web_gui_ms7a37.py、
+gate_approve.py、test_web_gate_approval.py、skills/shared/…/SKILL.md
+（其他工作線的改動，非本輪）

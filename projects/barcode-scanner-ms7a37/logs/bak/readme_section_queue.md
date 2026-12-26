@@ -31,7 +31,7 @@
 
 封存不是刪除。`logs/queue/archive/` 有兩個架（`completed`／`obsolete`）與 `MANIFEST.json`，記錄每個被搬走檔案的舊路徑與新路徑。
 
-2026-12-26 分流後，live 只留 `ms7a37-g2-docs-evidence-1` 一項可啟動的 request：它的裁示前提明寫「取得原廠文件後須回本專案重裁」（D-032／D-034／D-037），還有價值。其餘已批准關卡、完成佇列與過時的推送說明都搬進 archive。
+2026-12-26 分流後，live 只留可啟動的 request。當時保留的是 `ms7a37-g2-docs-evidence-1`，因為它的裁示前提明寫「取得原廠文件後須回本專案重裁」（D-032／D-034／D-037）。2026-12-26 老闆裁示後，該 id 因三題中有兩題已閉合（Q2-4 已由 D-032 裁示、Q2-9 已收斂為位址 0x1A）而過時，**已搬進 `archive/obsolete/`（不刪除）**；其唯一未閉合的 Q2-6／D-034 改由新 request `ms7a37-d034-waveshare-pinout-1` 承接。其餘已批准關卡、完成佇列與過時的推送說明都搬進 archive。
 
 **清理規則**：只用 `archive_queue()` 搬移，不直接刪。已批准的關卡與完成的佇列 → `completed`；過時或沒做過實質工作的 → `obsolete`。裁示紀錄（`DECISIONS.md`）會引用 `logs/queue/answers/…` 當來源證據，而 runner 用過答案檔後會把它改名成 `.usedN.json`，所以搬移後要為**文件實際引用的路徑**建立 symlink 指向 archive，引用才不會失效。共用工作目錄（`answers/`、`pending/`、`questions/`、`qa/`）不要刪 —— 工具不會自己建立。
 

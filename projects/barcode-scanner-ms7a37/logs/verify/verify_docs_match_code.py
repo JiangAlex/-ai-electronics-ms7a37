@@ -153,11 +153,22 @@ ck("memory.md 引用的 commit 真的存在",
    all(c in log for c in ("da37660", "a29af82")))
 
 # --- 14. the live queue state the docs describe ------------------------
+# 2026-12-26 (owner ruling): the old g2-docs-evidence request was moved
+# to archive/obsolete - two of its three questions are closed, and the
+# third (D-034) is now carried by a new request.  The docs must describe
+# the new state, and the verifier must not freeze the old one.
 live_req = sorted(p.name for p in (Q / "requests").glob("*.json")
                    if not p.is_symlink())
-ck("live 只剩 g2-docs-evidence-1",
-   live_req == ["ms7a37-g2-docs-evidence-1.json"], str(live_req))
-ck("README 說 g2-docs-evidence-1 保留", "ms7a37-g2-docs-evidence-1" in sec_r)
+ck("live 只剩 d034-waveshare-pinout-1",
+   live_req == ["ms7a37-d034-waveshare-pinout-1.json"], str(live_req))
+ck("舊 g2-docs-evidence-1 已搬 archive 不在 live",
+   not (Q / "requests" / "ms7a37-g2-docs-evidence-1.json").exists()
+   and (Q / "archive" / "obsolete" / "ms7a37-g2-docs-evidence-1"
+        / "request.json").exists())
+ck("README 說舊 id 已搬 archive",
+   "archive/obsolete/" in sec_r and "ms7a37-d034-waveshare-pinout-1" in sec_r)
+ck("README 仍記得舊 id 的來由",
+   "ms7a37-g2-docs-evidence-1" in sec_r)
 
 # --- 15. the mechanisms the code has and the docs must not forget -----
 # The 2026-12-26 work added a few things a reader needs to know about:

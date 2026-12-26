@@ -466,7 +466,11 @@ G4 不可動數值（PM 驗收時逐條比對）：`handle_l + head_l = 171.0 mm
 | `ms7a37-bom-backfill-1` | `archive/completed/` | 佇列已完成並通過檢驗 |
 | `push_instructions_20261220.md` | `archive/obsolete/` | 首次 push 的步驟說明，push 早已完成 |
 
-保留在 live 的 1 項：`ms7a37-g2-docs-evidence-1` —— 其裁示前提明寫「取得原廠文件後須回本專案重裁」（D-032／D-034／D-037），還有價值。
+保留在 live 的 request（2026-12-26 分流後）：`ms7a37-g2-docs-evidence-1` —— 其裁示前提明寫「取得原廠文件後須回本專案重裁」（D-032／D-034／D-037），還有價值。
+
+2026-12-26 老闆裁示後調整：該 id 從未執行（無 state、無產出），三題中 Q2-4 已由 D-032 裁示、Q2-9 已收斂為位址 0x1A（CST328，`logs/verify/cst328_addr_proof/Touch_CST328.h`），僅 Q2-6／D-034 未收斂 → **舊 id 搬進 `archive/obsolete/`（不刪除）**，未閉合部分改由新 request `ms7a37-d034-waveshare-pinout-1` 承接（RD 棒次，只讀查證）。
+
+已刪的假文件：`01_research/drafts/cst328_ds.pdf`（138 bytes，內容為 nginx `404 Not Found` HTML 偽裝成 PDF）→ 依老闆裁示清除；真實證據留在 `logs/verify/cst328_addr_proof/`。同目錄另有 6 個同類壞檔（`cst816d_ds.pdf`、`cst816d_datasheet.pdf`、`mcp73831_ds_official.pdf`、`wurth_693071010811*.pdf`、`esp32s3_ds.pdf`、`mcp73831_ds.pdf`、`tmp_ds.pdf` 空檔），`.gitignore` 第 95–97 行已排除其中三個，未經老闆裁示不擅自刪。
 
 搬移過程修掉三個真實缺陷：
 1. **裁示來源路徑失效** —— runner 用過答案檔後改名成 `.usedN.json`（`relay_queue.py:1319`），而 `DECISIONS.md` 引用的是原始檔名。解法：只為「文件實際引用的 13 個路徑」建 symlink 指向 archive，其餘 56 個多餘連結移除。live 目錄因此保持乾淨（11 個 symlink 全是被引用的），13 個引用路徑 0 個失效。

@@ -1,0 +1,22 @@
+{
+ "name": "ms7a37-d034-waveshare-pinout-1",
+ "project": "barcode-scanner-ms7a37",
+ "summary": "D-034 收斂棒：查證 Waveshare ESP32-S3-Touch-LCD-2.8 整板之對外接腳實況，與本專案 J6 暫定「20 腳（2×10P 2.54 mm，TH-2X10P）」比對。原 request ms7a37-g2-docs-evidence-1 之三題中，Q2-4 已由 D-032 裁示、Q2-9 已收斂為位址 0x1A，僅 Q2-6／D-034 未收斂。本棒只讀查證，不改原理圖、不改網表、不裁示。",
+ "next_note": "PM 2026-12-26 預查線索（須由 RD 複核，非結論）：shared/reference/datasheets/ 之『datasheet』文字轉出實為整板 schematic（含 EasyEDA 內部 ID COJ/PIJ/NL/PIR），其中 COJ6 腳數為 5 而非 20，語意近觸控 FPC；mechanical_drawing PDF 無文字層須視覺判讀。完整交棒稿見 projects/barcode-scanner-ms7a37/logs/dispatch/g4_d034_waveshare_pinout_20261226.md。",
+ "batons": [
+  {
+   "id": "d034-pinout",
+   "profile": "ms7a37-rd",
+   "prompt": "【這一棒只做一件事：從既有原廠文件查證 Waveshare 整板之對外接腳實況。不得裁示、不得改原理圖、不得改網表、不得動 EasyEDA】\n\n【完整交棒稿】請先完整讀取：\n/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/g4_d034_waveshare_pinout_20261226.md\n\n該稿含：背景（D-034 裁示原文、為何重做）、PM 已先查到的線索（須複核，非結論）、三份文件路徑、必答 6 題、寫作格式、紀律。請依它執行。\n\n【本棒要產出 1 個檔】\n/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_waveshare_pinout_evidence_v0.1_20261226.md\n\n【要查的三份文件（全部已存在，不要重新下載、不要重新搜網路）】\nA) 整板 schematic 文字轉出（839 行）：\n   /home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt\nB) 整板 schematic PDF 原件：\n   /home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf\nC) 機構外形圖（無文字層，須視覺判讀）：\n   /home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.pdf\n\n【PM 已查到的線索（你要自己複核，不要照抄）】\n1. A 的內容含 EasyEDA 內部 ID（COJ1／PIJ601／NLxxx／PIRxxxx）→ 實為 schematic 文字轉出，不是接腳表。\n2. 第 522 行附近 `COJ6 5`，腳位 PIJ601～PIJ604＋PIJ600，周邊網路 NLSPIQ／NLSCL／UART_RXD／UART_TXD／SDA／SCL → 語意近觸控排線座（FPC），**不是 20 腳**。\n3. 可辨識板載連接器：J1＝USB Type-C、J3＝U.FL-R IPEX、J4／J5／J7／J8／J9＝小連接器，未見 40 腳或 20 腳排針。\n4. C 經 pdftotext 輸出 0 行 → 無文字層，須視覺判讀。\n\n【必答 6 題】\n1. 整板對外接腳實際幾腳？連接器編號與型式？逐腳列腳位編號與訊號名。若原廠文件未提供對外排針，明確寫「原廠文件未見對外排針」。\n2. 本專案 J6 暫定「20 腳（2×10P 2.54 mm，TH-2X10P）」與原廠實況是否一致？不一致寫出差異（腳數／型式／腳位順序／訊號對應）。\n3. 整板供電條件：穩壓 IC、供電軌名與電壓（3V3／5V／VBAT／VIN）、USB-C 是否供電、可否外部供電。\n4. 面板與觸控：面板介面是否 SPI？觸控晶片型號與接腳？INT 腳是哪一腳？\n5. 板上 I²C 是否有列裝置位址？（本專案已證實 CST328＝0x1A，證據 logs/verify/cst328_addr_proof/Touch_CST328.h）\n6. 跨板介面成立性：若對外不是排針而是 FPC，本專案 G2 已鋪之 J1／J6 跨板走線（暫定 2×10P）是否仍成立？列出需重裁項目。\n\n【紀律】\n- 原文引用必須帶絕對路徑＋行號（文字版）或絕對路徑＋頁碼（PDF）；PDF 無文字層的頁面寫明用視覺判讀、圖上看到什麼。\n- 查不到就寫查不到，絕對不要編造行號或頁碼。\n- **不得寫任何裁示結論**，不得寫「建議選 (a)」這種代答。D-034 的「須回本專案重裁」是老闆的權。\n- 不要引用搜尋引擎摘要頁當 datasheet。\n- 不要用 python3 -c，不要用 ; | && 串接命令；一次一個 terminal 呼叫只跑一個命令。\n- 讀 shared/reference/ 與 01_research/ 下檔案若被權限擋下，改用 read_file / search_files 工具，不要繞過規則。\n- 本棒不碰 EasyEDA、不改任何 .json 網表、不改 02_schematic/ 既有草稿（除本棒要新寫的這個檔）、不改 DECISIONS.md、不改 GATES.md。",
+   "needs": [
+    "/home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt",
+    "/home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf",
+    "/home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets/mechanical_drawing_waveshare_esp32-s3-touch-lcd-2.8_structure.pdf",
+    "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/g4_d034_waveshare_pinout_20261226.md"
+   ],
+   "produces": [
+    "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/02_schematic/drafts/g2_waveshare_pinout_evidence_v0.1_20261226.md"
+   ]
+  }
+ ]
+}
