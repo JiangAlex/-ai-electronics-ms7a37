@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "action": "interference",
+  "enclosure": {
+    "kind": "mesh",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 47389.52,
+    "bbox_min": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "bbox_max": [
+      76.6,
+      160.0,
+      21.1
+    ],
+    "size_mm": [
+      76.6,
+      160.0,
+      21.1
+    ]
+  },
+  "part": {
+    "kind": "mesh(fixed)",
+    "valid": true,
+    "solids": 45,
+    "volume_mm3": 7953.37,
+    "bbox_min": [
+      3.85,
+      11.3,
+      5.086
+    ],
+    "bbox_max": [
+      52.49,
+      76.29,
+      13.586
+    ],
+    "size_mm": [
+      48.64,
+      64.99,
+      8.5
+    ]
+  },
+  "offset": [
+    3.55,
+    10.5,
+    3.5
+  ],
+  "interference_volume_mm3": 533.26,
+  "min_clearance_mm": 0.0,
+  "part_outside_enclosure_bbox": false,
+  "interference_bbox_min": [
+    4.33,
+    11.3,
+    8.4
+  ],
+  "interference_bbox_max": [
+    48.16,
+    60.38,
+    9.2
+  ],
+  "seconds": 5.21,
+  "inputs_sha256": {
+    "enclosure": "17c3973e899692b3a84a3cb8a2499834444b9d001b66c42c6c7d751f05e096d2",
+    "part": "c98d66c9c1bcb0859541784ab12b7ecbfc0b209536065131664a0c69679cacdc"
+  },
+  "note": "草稿檢查：mesh 轉換有誤差；未含公差堆疊；不代表 G4 通過"
+}

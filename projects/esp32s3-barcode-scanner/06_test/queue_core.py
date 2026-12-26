@@ -923,6 +923,19 @@ GATE_TIMEOUT = {
     "G4": 3600,
 }
 
+# 2026-12-26 (PM): the review baton gets its own timeout. The runner
+# defaults a review to 1800 s unless the stage carries work_steps (see
+# relay_queue.py:1292-1294).  G3-review-3 was cut off at 1800 s after
+# 170 tool calls and wrote no verdict at all - the gate stalled.  G4's
+# review pack is larger than G3's was (a 625-line deliverable, 13
+# interference JSONs, a 143-line review package), and the PM now has
+# ten fix items P-1..P-10 to verify line by line, so the same cut-off
+# would waste another round.  The review baton gets an hour.
+GATE_REVIEW_TIMEOUT = {
+    "G3": 3600,
+    "G4": 3600,
+}
+
 
 # 2026-12-24 (owner): G3-work-1 spent its 30 minutes re-placing parts
 # (eight "Placement plan computed ... applying" rounds) and was cut off
@@ -2996,6 +3009,8 @@ def build_gate_request(project: str, gate: str) -> dict:
     }
     if gate in GATE_TIMEOUT:
         stage["timeout"] = GATE_TIMEOUT[gate]
+    if gate in GATE_REVIEW_TIMEOUT:
+        stage["review_timeout"] = GATE_REVIEW_TIMEOUT[gate]
     if steps:
         stage["work_steps"] = steps
         stage["easyeda"] = True

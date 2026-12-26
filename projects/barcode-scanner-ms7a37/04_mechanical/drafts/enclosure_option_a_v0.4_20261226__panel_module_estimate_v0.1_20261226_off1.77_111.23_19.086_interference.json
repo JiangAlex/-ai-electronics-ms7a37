@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "action": "interference",
+  "enclosure": {
+    "kind": "mesh",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 51764.4,
+    "bbox_min": [
+      -0.0,
+      0.0,
+      0.0
+    ],
+    "bbox_max": [
+      76.6,
+      162.0,
+      26.586
+    ],
+    "size_mm": [
+      76.6,
+      162.0,
+      26.586
+    ]
+  },
+  "part": {
+    "kind": "mesh",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 22154.71,
+    "bbox_min": [
+      1.77,
+      111.23,
+      19.086
+    ],
+    "bbox_max": [
+      74.83,
+      161.77,
+      25.086
+    ],
+    "size_mm": [
+      73.06,
+      50.54,
+      6.0
+    ]
+  },
+  "offset": [
+    1.77,
+    111.23,
+    19.086
+  ],
+  "interference_volume_mm3": 4076.749,
+  "min_clearance_mm": 0.0,
+  "part_outside_enclosure_bbox": false,
+  "interference_bbox_min": [
+    1.77,
+    111.23,
+    19.086
+  ],
+  "interference_bbox_max": [
+    74.83,
+    161.77,
+    25.086
+  ],
+  "seconds": 1.96,
+  "inputs_sha256": {
+    "enclosure": "100cebe9e9d8fee96ea433ee9caf458fdca27f8d2b715c2912d606e5b2e92485",
+    "part": "610e076938d8a8d56045f4f18f4de797d5b5bcce02a1baace6dbc4f32a57e4a5"
+  },
+  "note": "草稿檢查：mesh 轉換有誤差；未含公差堆疊；不代表 G4 通過"
+}
