@@ -661,6 +661,27 @@ GATE_WORK_EXTRA = {
         "4. 量測值只能來自實際的 scad_render.py／freecad_check.py 輸出；"
         "沒有 PCB STEP 時零件模型是**估算**，報告必須明標「零件模型為估算」。\n"
         "5. 不要覆蓋既有草稿；改設計要另存新版本檔名（v0.6、v0.7…）。\n"
+        "   ★ 例外：**這一輪是同檔修訂**——本關的 produces 就是\n"
+        "   `04_mechanical/drafts/mechanical_v0.1_20261226.md`，QA 要的是直接改它的\n"
+        "   第 62 行與第 507 行。請**就地改同一個檔案**（另存新檔名會讓 produces 檢查失敗）。\n"
+        "\n【★ 第 4 次退回：只剩兩條事實錯誤，改完就收（2026-12-26 PM）】\n"
+        "G4-work-2～work-4 已把報告寫完（625 行、§0～§13），QA 也退過兩次。\n"
+        "**這一輪不要重建模、不要重寫整份報告，只改兩處數值／敘述。**\n"
+        "完整指示（含行號、不可動的數值、驗收條件）：\n"
+        "  projects/barcode-scanner-ms7a37/logs/dispatch/g4_qa3_redo_instruction_20251226.md\n"
+        "**動手前先讀完那一份**。摘要：\n"
+        "① 第 507 行把 v0.6 freecad_check info 的 seconds 寫成 1.91，\n"
+        "   正確值是 1.78（logs/freecad.log 第 23 行；1.91 是第 15 行 v0.5 的值）。\n"
+        "   該 JSON 物件其餘欄位也要與 freecad.log 第 23 行逐欄一致。\n"
+        "② 第 62 行（§1 長度警示）不可再說「採案 (b) 可降至 162 mm 級」。\n"
+        "   162.0 mm 是 v0.5 的長度（該版掃碼座／面板座重疊、已由 v0.6 修正）；\n"
+        "   v0.6（幾何即案 (b)）是 171.0 mm。案 (b) 不自動改變本關已建模的 171.0 mm，\n"
+        "   總長要下修須重算並另建模，在那之前屬未驗證。\n"
+        "   同步檢查 §1、§9（U-38）、§12.4（交付摘要）的總長敘述一致且指向 171.0 mm。\n"
+        "**不要動**：第 482–484 行是 v0.3／v0.4／v0.5 的歷史實測對照值（162.0 mm 正確）；\n"
+        "第 116、590 行是收斂過程敘述（162.0 → 171.0 mm）也正確。\n"
+        "**不要動**：§2 三方案量化表、§9 的 18 項未解清單、§13 的 INTERFACES.md 交接聲明\n"
+        "（QA 前兩輪退的都已修好）。不要碰 INTERFACES.md、DECISIONS.md、GATES.md。\n"
         "\n【本關不做的事（與計畫 §3.4 相同）】\n"
         "- 不做 D-040 的內層重分配、不改 PCB、不重鋪覆銅、不改禁布區（那是 pcb 角色的工作）。\n"
         "- 不改 DECISIONS.md；不動 GATES.md 的狀態／批准人／批准日期欄；不執行 gate_approve.py。\n"
@@ -1834,7 +1855,36 @@ def failure_reason_from_state(st: dict) -> list[str]:
     out: list[str] = []
     if not isinstance(st, dict) or st.get("dry_run"):
         return out
-    if str(st.get("status") or "") in ("done", "waiting_answer", "waiting_owner"):
+    # 2026-12-26 (PM): a gate the runner stopped because the QA return
+    # budget ran out (status "waiting_owner", phase "qa", last review a
+    # QA fail) is NOT free of open problems -- those two reasons are
+    # exactly what the next fix round has to fix. The old rule treated
+    # every "waiting_owner" as "nothing to show", so the owner saw an
+    # empty failure column and could not tell what was wrong. Only the
+    # case where the runner is waiting for an ANSWER (waiting_answer) or
+    # the gate is done has no open failure.
+    st_status = str(st.get("status") or "")
+    stage = st.get("stage") or {}
+    if st_status in ("done", "waiting_answer"):
+        return out
+    if st_status == "waiting_owner":
+        # the same condition reopen_gate_for_another_fix_round() uses, so
+        # the page shows a reason exactly when the next press of 啟動
+        # will hand it to the owner role again.
+        if stage.get("phase") != "qa":
+            return out
+        reviews = stage.get("reviews") or []
+        if not reviews:
+            return out
+        # the NEWEST verdict decides: an earlier fail that was fixed
+        # later is history, not an open problem (same rule as below).
+        last = reviews[-1]
+        if last.get("result") != "fail" or last.get("by") != "QA":
+            return out
+        for r in last.get("reasons") or []:
+            s = str(r).strip()
+            if s:
+                out.append(s)
         return out
     reviews = (st.get("stage") or {}).get("reviews") or []
     # the newest verdict decides - an earlier "fail" that was fixed

@@ -118,3 +118,62 @@ def test_the_reopen_helper_resets_the_real_state():
     src = inspect.getsource(qc.reopen_gate_for_another_fix_round)
     assert 'phase"] = "work"' in src
     assert 'attempt"] = 0' in src
+
+
+# ---------------------------------------------------------------------------
+# 2026-12-26 (PM): the owner could press 啟動 for the stuck G4 but could
+# not see WHY it was stuck - the failure column was empty, because
+# failure_reason_from_state() returned nothing for every "waiting_owner".
+# The two QA reasons were exactly what the next fix round had to fix.
+#
+# A stuck gate must show its reasons, and the cases that have no open
+# problem must stay empty.
+# ---------------------------------------------------------------------------
+
+def _stuck_state(reviews, status="waiting_owner", phase="qa"):
+    return {"name": "gate-x-g4", "mode": "stages", "status": status,
+            "stage": {"idx": 0, "gate": "G4", "phase": phase,
+                      "attempt": 3, "reviews": reviews},
+            "batons": []}
+
+
+def test_a_stuck_gate_shows_its_reasons():
+    """The newest QA fail's reasons must reach the page."""
+    reasons = ["第一條：seconds 抄錯成 1.91", "第二條：不可把 162 mm 當案 (b) 結果"]
+    st = _stuck_state([{"n": 3, "by": "QA", "result": "fail",
+                         "reasons": reasons, "report": "/tmp/qa3.json"}])
+    out = qc.failure_reason_from_state(st)
+    assert out == reasons, out
+
+
+def test_a_gate_waiting_for_an_answer_shows_nothing():
+    """waiting_answer means the owner has to answer, not that work is broken."""
+    st = _stuck_state([{"n": 1, "by": "QA", "result": "fail",
+                         "reasons": ["x"]}], status="waiting_answer")
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_a_done_gate_shows_nothing():
+    st = _stuck_state([{"n": 1, "by": "QA", "result": "fail",
+                         "reasons": ["x"]}], status="done", phase="review")
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_a_fixed_failure_is_not_shown_as_open():
+    """An earlier fail that a later pass fixed is history, not an open problem."""
+    st = _stuck_state([{"n": 1, "by": "QA", "result": "fail", "reasons": ["x"]},
+                       {"n": 2, "by": "QA", "result": "pass", "reasons": []}])
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_a_pm_failure_is_not_shown_on_the_gate_row():
+    """Only a QA fail is handed back to the owner role, so only it is shown."""
+    st = _stuck_state([{"n": 1, "by": "PM", "result": "fail", "reasons": ["x"]}])
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_a_stuck_gate_not_in_the_qa_phase_shows_nothing():
+    """reopen_gate_for_another_fix_round only applies to phase "qa"."""
+    st = _stuck_state([{"n": 1, "by": "QA", "result": "fail", "reasons": ["x"]}],
+                      phase="work")
+    assert qc.failure_reason_from_state(st) == []
