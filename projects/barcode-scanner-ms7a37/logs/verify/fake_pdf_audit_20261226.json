@@ -1,0 +1,162 @@
+{
+  "generated": "2026-12-26",
+  "drafts_dir": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/01_research/drafts",
+  "auth_dir": "/home/alex_chiang/ai-electronics-ms7a37/shared/reference/datasheets",
+  "rows": [
+    {
+      "file": "LTC2941_datasheet.pdf",
+      "bytes": 213369,
+      "kind": "real"
+    },
+    {
+      "file": "MAX17048_datasheet.pdf",
+      "bytes": 1109267,
+      "kind": "real"
+    },
+    {
+      "file": "cst816d_datasheet.pdf",
+      "bytes": 538,
+      "kind": "fake_html",
+      "replacements_in_auth": [
+        "datasheet_analog-devices_max17048.pdf",
+        "datasheet_analog-devices_max17048.txt",
+        "datasheet_coilcraft_xfl4020.pdf",
+        "datasheet_coilcraft_xfl4020.txt",
+        "datasheet_espressif_esp32-s3-series_v2.2.pdf",
+        "datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf",
+        "datasheet_eta_eta6098.pdf",
+        "datasheet_eta_eta6098.txt",
+        "datasheet_goodix_gt911.pdf",
+        "datasheet_goodix_gt911.txt",
+        "datasheet_lckelec_lck-tf-110hxxxx09-wlg.pdf",
+        "datasheet_lckelec_lck-tf-110hxxxx09-wlg.txt",
+        "datasheet_murata_c02e21_mlcc-general.pdf",
+        "datasheet_murata_c02e21_mlcc-general.txt",
+        "datasheet_samsung_cl10a226mp8nrnc.pdf",
+        "datasheet_samsung_cl10a226mp8nrnc.txt",
+        "datasheet_samsung_mlcc_product_manual_2014.pdf",
+        "datasheet_samsung_mlcc_product_manual_2014.txt",
+        "datasheet_ti_tpd2e2u06_rev-c.pdf",
+        "datasheet_ti_tpd2e2u06_rev-c.txt",
+        "datasheet_ti_tps63020.pdf",
+        "datasheet_ti_tps63020.txt",
+        "datasheet_tx_sn74lvc2t45.pdf",
+        "datasheet_tx_sn74lvc2t45.txt",
+        "datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf",
+        "datasheet_waveshare_esp32-s3-touch-lcd-2.8.txt"
+      ],
+      "real_replacements": [
+        "datasheet_analog-devices_max17048.pdf",
+        "datasheet_coilcraft_xfl4020.pdf",
+        "datasheet_espressif_esp32-s3-series_v2.2.pdf",
+        "datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf",
+        "datasheet_eta_eta6098.pdf",
+        "datasheet_goodix_gt911.pdf",
+        "datasheet_lckelec_lck-tf-110hxxxx09-wlg.pdf",
+        "datasheet_murata_c02e21_mlcc-general.pdf",
+        "datasheet_samsung_cl10a226mp8nrnc.pdf",
+        "datasheet_samsung_mlcc_product_manual_2014.pdf",
+        "datasheet_ti_tpd2e2u06_rev-c.pdf",
+        "datasheet_ti_tps63020.pdf",
+        "datasheet_tx_sn74lvc2t45.pdf",
+        "datasheet_waveshare_esp32-s3-touch-lcd-2.8.pdf"
+      ]
+    },
+    {
+      "file": "cst816d_ds.pdf",
+      "bytes": 169,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "esp32s3_ds.pdf",
+      "bytes": 15510,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "esp32s3_wroom1_ds.pdf",
+      "bytes": 1280501,
+      "kind": "real"
+    },
+    {
+      "file": "mcp73831_ds.pdf",
+      "bytes": 13897,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "mcp73831_ds_adafruit.pdf",
+      "bytes": 680355,
+      "kind": "real"
+    },
+    {
+      "file": "mcp73831_ds_official.pdf",
+      "bytes": 398,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "slvu010.pdf",
+      "bytes": 316277,
+      "kind": "real"
+    },
+    {
+      "file": "tmp_ds.pdf",
+      "bytes": 0,
+      "kind": "empty",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "tps63020_ds.pdf",
+      "bytes": 1855244,
+      "kind": "real"
+    },
+    {
+      "file": "usb_typec_st_an5126.pdf",
+      "bytes": 279469,
+      "kind": "real"
+    },
+    {
+      "file": "usb_typec_st_an5606.pdf",
+      "bytes": 2421289,
+      "kind": "real"
+    },
+    {
+      "file": "usb_typec_ti_slla334a.pdf",
+      "bytes": 505698,
+      "kind": "real"
+    },
+    {
+      "file": "wurth_693071010811.pdf",
+      "bytes": 437,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    },
+    {
+      "file": "wurth_693071010811_ds.pdf",
+      "bytes": 225,
+      "kind": "fake_html",
+      "replacements_in_auth": [],
+      "real_replacements": []
+    }
+  ],
+  "keep": [
+    "cst816d_ds.pdf",
+    "esp32s3_ds.pdf",
+    "mcp73831_ds.pdf",
+    "mcp73831_ds_official.pdf",
+    "tmp_ds.pdf",
+    "wurth_693071010811.pdf",
+    "wurth_693071010811_ds.pdf"
+  ],
+  "removable": [
+    "cst816d_datasheet.pdf"
+  ]
+}

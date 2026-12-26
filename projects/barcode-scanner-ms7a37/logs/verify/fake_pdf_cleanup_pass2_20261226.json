@@ -1,0 +1,67 @@
+{
+  "removed": [
+    {
+      "file": "s.txt",
+      "bytes": 280,
+      "why": "HTTP 422 錯誤回應"
+    },
+    {
+      "file": "j1.txt",
+      "bytes": 535,
+      "why": "下載被拒（microchip.com）"
+    },
+    {
+      "file": "j2.txt",
+      "bytes": 535,
+      "why": "下載被拒（microchip.com）"
+    },
+    {
+      "file": "q.bin",
+      "bytes": 118981,
+      "why": "TI SLVA692 TPS6505x Design Guide，本專案未用此 PMIC"
+    },
+    {
+      "file": "t2.bin",
+      "bytes": 57107,
+      "why": "Molex KK 254 22-27-2151（2×11），J6 是 Sullins 2×10P，無關"
+    },
+    {
+      "file": "y.bin",
+      "bytes": 5123982,
+      "why": "TI SLLA355 Ice Buildup Detection，與本專案無關"
+    },
+    {
+      "file": "ta.bin",
+      "bytes": 680355,
+      "why": "與 mcp73831_ds_adafruit.pdf 位元組完全相同（重複副本）"
+    },
+    {
+      "file": "u.bin",
+      "bytes": 279469,
+      "why": "與 usb_typec_st_an5126.pdf 位元組完全相同（重複副本）"
+    },
+    {
+      "file": "w.bin",
+      "bytes": 2421289,
+      "why": "與 usb_typec_st_an5606.pdf 位元組完全相同（重複副本）"
+    }
+  ],
+  "kept": [
+    {
+      "file": "a.txt",
+      "reason": "內容與預期不符，不刪"
+    },
+    {
+      "file": "q.txt",
+      "reason": "內容與預期不符，不刪"
+    },
+    {
+      "file": "y.txt",
+      "reason": "內容與預期不符，不刪"
+    },
+    {
+      "file": "v.txt",
+      "reason": "內容與預期不符，不刪"
+    }
+  ]
+}

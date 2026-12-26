@@ -1,0 +1,5 @@
+projects/barcode-scanner-ms7a37/01_research/drafts/a.txt
+projects/barcode-scanner-ms7a37/01_research/drafts/esp32s3_wroom1_full.txt
+projects/barcode-scanner-ms7a37/01_research/drafts/q.txt
+projects/barcode-scanner-ms7a37/01_research/drafts/v.txt
+projects/barcode-scanner-ms7a37/01_research/drafts/y.txt

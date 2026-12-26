@@ -1,0 +1,51 @@
+{
+  "removed": [
+    {
+      "file": "cst328.html",
+      "bytes": 121154,
+      "why": "搜尋引擎結果頁，repo 內無任何引用"
+    }
+  ],
+  "kept": [
+    {
+      "file": "bing_cst816d.html",
+      "bytes": 111296,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "bing_ql3301.html",
+      "bytes": 117346,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "bing_ql3301_manual.html",
+      "bytes": 110399,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "ddg_ql3301.html",
+      "bytes": 15067,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "ws_esp32s3_touch_lcd_2.8.html",
+      "bytes": 328512,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "ws_files_28.html",
+      "bytes": 0,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "ws_touch_lcd_28.html",
+      "bytes": 328512,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    },
+    {
+      "file": "ws_wiki_lcd28.html",
+      "bytes": 104048,
+      "reason": "G1／G2 已批准交付物以行號引用此檔為證據"
+    }
+  ]
+}

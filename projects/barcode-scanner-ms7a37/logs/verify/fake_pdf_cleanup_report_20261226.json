@@ -1,0 +1,210 @@
+{
+  "removed": [
+    {
+      "file": "esp32s3_ds.pdf",
+      "bytes": 15510,
+      "kind": "html",
+      "why": "Espressif ESP32-S3 datasheet 有效版已在共用庫（索引 §1）",
+      "replacement": "替代來源 datasheet_espressif_esp32-s3-series_v2.2.pdf（real，1098115 bytes）"
+    },
+    {
+      "file": "esp32s3_wroom1_full.txt",
+      "bytes": 85900,
+      "kind": "unknown",
+      "why": "WROOM-1 有效 datasheet 已在共用庫（索引 §1）",
+      "replacement": "替代來源 datasheet_espressif_esp32-s3-wroom-1_wroom-1u.pdf（real，1280501 bytes）"
+    },
+    {
+      "file": "mcp73831_ds.pdf",
+      "bytes": 13897,
+      "kind": "html",
+      "why": "MCP73831 有效 PDF 在同資料夾（本地 .pdf 為 HTML 殘檔）",
+      "replacement": "替代來源 mcp73831_ds_adafruit.pdf（real，680355 bytes）"
+    },
+    {
+      "file": "mcp73831_ds_official.pdf",
+      "bytes": 398,
+      "kind": "html",
+      "why": "MCP73831 有效 PDF 在同資料夾（官方站下載殘檔）",
+      "replacement": "替代來源 mcp73831_ds_adafruit.pdf（real，680355 bytes）"
+    },
+    {
+      "file": "wurth_693071010811.pdf",
+      "bytes": 437,
+      "kind": "html",
+      "why": "Wurth 693071010811 原廠文件本庫無有效版本；索引「已知殘檔」已載明判定原因（HTML Access Denied），刪除不影響有效文件",
+      "replacement": "本庫無有效版本，已由索引／證據文件記載"
+    },
+    {
+      "file": "wurth_693071010811_ds.pdf",
+      "bytes": 225,
+      "kind": "html",
+      "why": "同上（另一份下載殘檔）",
+      "replacement": "本庫無有效版本，已由索引／證據文件記載"
+    },
+    {
+      "file": "cst816d_ds.pdf",
+      "bytes": 169,
+      "kind": "html",
+      "why": "CST816D 原廠文件本庫無有效版本；D-037 已以 Waveshare 官方原始碼證實 CST328 位址 0x1A，證據在 logs/verify/cst328_addr_proof/",
+      "replacement": "本庫無有效版本，已由索引／證據文件記載"
+    },
+    {
+      "file": "cst816d_datasheet.pdf",
+      "bytes": 538,
+      "kind": "html",
+      "why": "同上（另一份下載殘檔）",
+      "replacement": "本庫無有效版本，已由索引／證據文件記載"
+    },
+    {
+      "file": "tmp_ds.pdf",
+      "bytes": 0,
+      "kind": "empty",
+      "why": "0 bytes 空檔，下載中斷殘留",
+      "replacement": "本庫無有效版本，已由索引／證據文件記載"
+    },
+    {
+      "file": "mcp73831_ds.html",
+      "bytes": 13897,
+      "kind": "html",
+      "why": "搜尋引擎結果頁，非原廠文件，不可當 datasheet 引用"
+    },
+    {
+      "file": "ql3301l_search.html",
+      "bytes": 116356,
+      "kind": "html",
+      "why": "搜尋引擎結果頁，非原廠文件，不可當 datasheet 引用"
+    },
+    {
+      "file": "usbtypec.html",
+      "bytes": 37592,
+      "kind": "html",
+      "why": "搜尋引擎結果頁，非原廠文件，不可當 datasheet 引用"
+    },
+    {
+      "file": "a.bin",
+      "bytes": 431,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "b.bin",
+      "bytes": 3385,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "c.bin",
+      "bytes": 15510,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "m.bin",
+      "bytes": 398,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "r.bin",
+      "bytes": 746,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t.bin",
+      "bytes": 5223,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t3.bin",
+      "bytes": 24599,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t4.bin",
+      "bytes": 398,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t5.bin",
+      "bytes": 463278,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t6.bin",
+      "bytes": 3340,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t7.bin",
+      "bytes": 15186,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t8.bin",
+      "bytes": 217019,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "t9.bin",
+      "bytes": 1621472,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "v.bin",
+      "bytes": 3385,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "x.bin",
+      "bytes": 5219,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    },
+    {
+      "file": "z.bin",
+      "bytes": 25240,
+      "kind": "html",
+      "why": "臨時下載殘檔（HTML 網頁內容）"
+    }
+  ],
+  "kept": [
+    {
+      "file": "q.bin",
+      "reason": "內容非 HTML（118981 bytes），不確定不刪"
+    },
+    {
+      "file": "t2.bin",
+      "reason": "內容非 HTML（57107 bytes），不確定不刪"
+    },
+    {
+      "file": "ta.bin",
+      "reason": "內容非 HTML（680355 bytes），不確定不刪"
+    },
+    {
+      "file": "u.bin",
+      "reason": "內容非 HTML（279469 bytes），不確定不刪"
+    },
+    {
+      "file": "w.bin",
+      "reason": "內容非 HTML（2421289 bytes），不確定不刪"
+    },
+    {
+      "file": "y.bin",
+      "reason": "內容非 HTML（5123982 bytes），不確定不刪"
+    }
+  ],
+  "notes": [
+    "esp32s3_hw_dg.pdf: 不存在，略過"
+  ]
+}

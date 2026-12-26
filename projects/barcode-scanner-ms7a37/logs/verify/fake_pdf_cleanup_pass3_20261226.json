@@ -1,0 +1,25 @@
+{
+  "removed": [
+    {
+      "file": "a.txt",
+      "bytes": 51340,
+      "why": "TI TPS54240EVM-605 使用者指南，本專案用 TPS63020"
+    },
+    {
+      "file": "q.txt",
+      "bytes": 24369,
+      "why": "TI TPS6505x Design Guide，本專案未用此 PMIC"
+    },
+    {
+      "file": "y.txt",
+      "bytes": 26447,
+      "why": "TI Ice Buildup Detection，與本專案無關"
+    },
+    {
+      "file": "v.txt",
+      "bytes": 19640,
+      "why": "TI TPD2S701-Q1/TPD2S703-Q1 Mode Pin，本專案用 MCP73831"
+    }
+  ],
+  "kept": []
+}

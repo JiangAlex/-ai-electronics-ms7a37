@@ -1,0 +1,46 @@
+清理：移除研究資料夾內 42 個假文件／下載殘檔
+
+老闆 2026-12-26 裁示「一併清掉」，接在單獨清除 cst328_ds.pdf 之後。
+專案 01_research/drafts/ 底下 42 個殘檔（11,615,231 bytes）分四輪清除，
+每一輪都先驗證替代來源存在才動手。
+
+清除內容
+- 假 PDF：nginx「404 Not Found」HTML 偽裝（cst328_ds.pdf、
+  esp32s3_ds.pdf、mcp73831_ds.pdf、mcp73831_ds_official.pdf、
+  cst816d_ds.pdf、cst816d_datasheet.pdf、wurth_693071010811*.pdf）
+- 空檔：tmp_ds.pdf（0 bytes）
+- 搜尋引擎結果頁：mcp73831_ds.html、ql3301l_search.html、
+  usbtypec.html、bing_105080.html、cst328.html
+- HTTP 錯誤回應：s.txt（422）、j1.txt／j2.txt（Access Denied）
+- 臨時下載殘檔：a.bin～z.bin 共 19 個（內容為 HTML 網頁）
+- 三份與本專案無關的真文件文字層：a.txt（TI SLVU371 TPS54240EVM）、
+  q.txt（SLVA692 TPS6505x）、y.txt（SLLA355 Ice Buildup）、
+  v.txt（SLLA366 TPD2S701-Q1 Mode Pin）——本專案用 TPS63020／MCP73831
+- 三份位元組完全相同的重複副本：ta.bin、u.bin、w.bin
+  （sha256 與 mcp73831_ds_adafruit.pdf／usb_typec_st_an5126.pdf／
+  usb_typec_st_an5606.pdf 逐一比對相符）
+
+保留（不可刪）
+8 個 HTML 被 G1／G2 已批准交付物以行號引用，是證據來源而非垃圾：
+  ws_esp32s3_touch_lcd_2.8.html、ws_wiki_lcd28.html、
+  ws_touch_lcd_28.html、ws_files_28.html、bing_cst816d.html、
+  bing_ql3301.html、bing_ql3301_manual.html、ddg_ql3301.html
+  引用處：g1_part_selection_v0.1_20261221.md L72/89/169/239/240/243/248、
+  g1_circuit_architecture_v0.1_20261221.md L192、
+  g2_z7_j1_bridge_report_v0.1_20261223.md L60–62
+
+真實證據未動
+- logs/verify/cst328_addr_proof/Touch_CST328.h（#define CST328_ADDR 0x1A）
+- 9 份有效 PDF（%PDF- magic 驗證）、BOM、料號查詢證據
+- shared/reference/datasheets/ 18 份共用庫文件全數有效、數量未減
+
+驗證
+- verify_fake_cleanup.py：ALL PASS（含交付物證據逐檔確認仍在）
+- 清理報告 JSON 四份：logs/verify/fake_pdf_cleanup_*.json
+- run_all_tests.py：50 檔、48 passed、0 failed、2 個既有 no tests ran
+
+memory.md 已同步記錄「清理前必須先查交付物引用」這條教訓。
+
+未納入本 commit：PROJECT_RULES.md、queue_core.py、web_gui_ms7a37.py、
+gate_approve.py、test_web_gate_approval.py、skills/shared/…/SKILL.md
+（其他工作線的改動，非本輪）。本輪不 push。

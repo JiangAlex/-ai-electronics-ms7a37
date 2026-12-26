@@ -470,7 +470,9 @@ G4 不可動數值（PM 驗收時逐條比對）：`handle_l + head_l = 171.0 mm
 
 2026-12-26 老闆裁示後調整：該 id 從未執行（無 state、無產出），三題中 Q2-4 已由 D-032 裁示、Q2-9 已收斂為位址 0x1A（CST328，`logs/verify/cst328_addr_proof/Touch_CST328.h`），僅 Q2-6／D-034 未收斂 → **舊 id 搬進 `archive/obsolete/`（不刪除）**，未閉合部分改由新 request `ms7a37-d034-waveshare-pinout-1` 承接（RD 棒次，只讀查證）。
 
-已刪的假文件：`01_research/drafts/cst328_ds.pdf`（138 bytes，內容為 nginx `404 Not Found` HTML 偽裝成 PDF）→ 依老闆裁示清除；真實證據留在 `logs/verify/cst328_addr_proof/`。同目錄另有 6 個同類壞檔（`cst816d_ds.pdf`、`cst816d_datasheet.pdf`、`mcp73831_ds_official.pdf`、`wurth_693071010811*.pdf`、`esp32s3_ds.pdf`、`mcp73831_ds.pdf`、`tmp_ds.pdf` 空檔），`.gitignore` 第 95–97 行已排除其中三個，未經老闆裁示不擅自刪。
+已刪的假文件（老闆 2026-12-26 裁示「一併清掉」）：`projects/barcode-scanner-ms7a37/01_research/drafts/` 底下 **42 個殘檔**（11,615,231 bytes）分四輪清除 —— 假 PDF（nginx 404 HTML 偽裝）、搜尋引擎結果頁、HTTP 錯誤回應、空檔、臨時 `.bin` 下載殘檔、以及三份與本專案無關的真文件文字層（TI SLVU371／SLVA692／SLLA355／SLLA366）與兩份位元組完全相同的重複副本（`ta.bin`／`u.bin`／`w.bin`）。真實證據留在 `logs/verify/cst328_addr_proof/`。
+
+**保留的 8 個 HTML 不可刪**：`ws_esp32s3_touch_lcd_2.8.html`、`ws_wiki_lcd28.html`、`ws_touch_lcd_28.html`、`ws_files_28.html`、`bing_cst816d.html`、`bing_ql3301.html`、`bing_ql3301_manual.html`、`ddg_ql3301.html` —— 它們被 G1／G2 **已批准交付物以行號引用**（`g1_part_selection_v0.1_20261221.md` L72/89/169/239/240/243/248、`g1_circuit_architecture_v0.1_20261221.md` L192、`g2_z7_j1_bridge_report_v0.1_20261223.md` L60–62），刪掉會破壞證據鏈。**清理前必須先查交付物引用，不能只看檔案內容。**
 
 搬移過程修掉三個真實缺陷：
 1. **裁示來源路徑失效** —— runner 用過答案檔後改名成 `.usedN.json`（`relay_queue.py:1319`），而 `DECISIONS.md` 引用的是原始檔名。解法：只為「文件實際引用的 13 個路徑」建 symlink 指向 archive，其餘 56 個多餘連結移除。live 目錄因此保持乾淨（11 個 symlink 全是被引用的），13 個引用路徑 0 個失效。
