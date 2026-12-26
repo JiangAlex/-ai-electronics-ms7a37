@@ -164,6 +164,75 @@ def test_it_leaves_a_finished_queue_alone(tmp_path, monkeypatch):
     assert st["status"] == "done"
 
 
+# 2026-12-26 (PM): the page's "failure" column comes from
+# failure_reason_from_state().  It had the same blind spot: for a queue
+# stopped in "waiting_owner" it only looked at phase "qa" with a QA
+# verdict, so the PM's own verdict (phase "review", a fail record with
+# no "by" key) showed an empty column - the owner saw "startable: True"
+# and no reason at all.  The rule must match
+# reopen_gate_for_another_fix_round() exactly: what the page shows is
+# what the next press of 啟動 hands to the owner role.
+
+
+def test_the_page_shows_the_pm_reasons(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path)
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    reasons = qc.failure_reason_from_state(st)
+    assert len(reasons) == 2, f"PM 的兩條理由都要顯示，得到 {reasons}"
+    assert any("D-048" in r for r in reasons)
+
+
+def test_the_page_shows_the_qa_reasons_as_before(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_state(tmp_path)
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == ["x"]
+
+
+def test_the_page_shows_nothing_for_a_finished_gate(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path, status="done")
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_the_page_shows_nothing_while_waiting_for_an_answer(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path, status="waiting_answer")
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_the_page_shows_nothing_when_the_newest_verdict_passed(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path,
+                         stage={"idx": 0, "phase": "review", "attempt": 9,
+                                "reviews": [{"n": 4, "result": "fail",
+                                             "reasons": ["x"]},
+                                            {"n": 5, "result": "pass"}]})
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == []
+
+
+def test_the_page_shows_nothing_for_a_mismatched_pair(tmp_path, monkeypatch):
+    """A PM verdict at "qa" or a QA verdict at "review" is not open."""
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path,
+                         stage={"idx": 0, "phase": "qa", "attempt": 9,
+                                "reviews": [{"n": 4, "result": "fail",
+                                             "reasons": ["x"]}]})
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == []
+
+    _write_pm_fail_state(tmp_path,
+                         stage={"idx": 0, "phase": "review", "attempt": 9,
+                                "reviews": [{"n": 3, "by": "QA", "result": "fail",
+                                             "reasons": ["x"]}]})
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert qc.failure_reason_from_state(st) == []
+
+
 def test_the_real_g1_state_matches_what_the_fix_handles():
     """The real G1 state must be one the fix understands.
 

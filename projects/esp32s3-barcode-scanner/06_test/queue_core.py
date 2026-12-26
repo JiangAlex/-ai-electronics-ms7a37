@@ -1923,15 +1923,26 @@ def failure_reason_from_state(st: dict) -> list[str]:
         # the same condition reopen_gate_for_another_fix_round() uses, so
         # the page shows a reason exactly when the next press of 啟動
         # will hand it to the owner role again.
-        if stage.get("phase") != "qa":
-            return out
+        #
+        # 2026-12-26 (PM): that condition now covers the PM's own
+        # verdict too - phase "review" with a fail that has no "by"
+        # key (relay_queue.py:1302 writes {"n","result","reasons"} for
+        # the PM, while a QA record has by="QA").  Without this the G4
+        # page showed an empty failure column even though the PM had
+        # handed back 10 items to fix.
+        phase = stage.get("phase")
         reviews = stage.get("reviews") or []
         if not reviews:
             return out
-        # the NEWEST verdict decides: an earlier fail that was fixed
-        # later is history, not an open problem (same rule as below).
         last = reviews[-1]
-        if last.get("result") != "fail" or last.get("by") != "QA":
+        if last.get("result") != "fail":
+            return out
+        by_qa = last.get("by") == "QA"
+        if phase == "qa" and not by_qa:
+            return out
+        if phase == "review" and by_qa:
+            return out
+        if phase not in ("qa", "review"):
             return out
         for r in last.get("reasons") or []:
             s = str(r).strip()

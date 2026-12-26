@@ -1,0 +1,49 @@
+{
+  "result": "pass",
+  "checks": [
+    {
+      "item": "1. 任務要求的產出檔存在、非空、內容符合任務說明（G4 交付物：外殼與電路板裝得起來→干涉／公差／開孔）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/mechanical_v0.1_20261226.md 第 1–673 行（673 行、98406 bytes，非空）；§0 第 7 行載對應關卡 G4；§1 第 46 行、§2 第 67 行、§3 第 98 行、§4 第 164 行（干涉檢查）、§5 第 232 行（公差）、§6 第 268 行（開孔）、§7 第 358 行、§8 第 385 行、§9 第 411 行（未驗證清單）、§10 第 448 行、§11 第 487 行、§12 第 504 行、§13 第 645 行各節齊備；第 15 行聲明為草稿、G4 未批准前不可輸出正式外殼檔；GATES.md 第 18 行 G4 狀態仍為「待批准」、批准人／日期欄留空，未自行批准"
+    },
+    {
+      "item": "2. 檢查有實際執行的證據（freecad_check.py interference／info／to-step 輸出與 scad_render.py 紀錄）",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/freecad.log 第 16–23 行（v0.6 之 interference ×6、to-step 第 22 行、info 第 23 行 time 2026-12-26 07:49:35、seconds 1.78，全檔 23 行）；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/enclosure_option_a_v0.6_20261226__pcb_envelope_estimate_v0.5_20261226_off3.55_10.5_3.5_interference.json 第 51 行 \"interference_volume_mm3\": 0.0、第 53 行 part_outside_enclosure_bbox false；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/openscad.log（15 行，grep -c 實測 15）；本棒實跑 sha256sum 結果與交付物 §3.1 第 104–107 行一致：enclosure_option_a_v0.6_20261226.scad fec9be7e…ae5f、.stl a95e9fb3…81b4、.step 696d36f2…4a09；/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/ 目錄實測 18 個 *_interference.json（交付物 §0.1 第 33 行宣稱 18 個，一致）"
+    },
+    {
+      "item": "3. 未推翻 DECISIONS.md「老闆確認＝已確認」的決策；INTERFACES.md 交接聲明",
+      "result": "pass",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/DECISIONS.md 第 54 列 D-048「老闆 2026-12-26 答覆／已確認」（孔位＝握持段上緣 Y 85–90.5 區段，未指定孔徑與 X 座標）；交付物 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/mechanical_v0.1_20261226.md 第 283 行（§6.1 開孔表待補列）、第 367 行（§7.1）、第 374 行（§7.2）、第 422 行（§9 U-28）、第 440 行（§9.1 待辦，決策欄 D-045／D-048、承擔者 mechanical）、第 475 行（§10 一致性表新增 D-048 一列，判定「符合」）均照 D-048 原文落實且未推算孔徑／X 座標（第 287、303 行明載不擴大裁示範圍）；第 69、90、327、349、424、470–474 行照 D-043／D-044／D-046／D-047 落實，未改其裁示內容"
+    },
+    {
+      "item": "3b. 交付新版交接物時有寫「INTERFACES.md 需更新：…」",
+      "result": "n/a",
+      "evidence": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/mechanical_v0.1_20261226.md 第 645–655 行（§13）載明依 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/00_requirements/INTERFACES.md 第 8 行「只有 PM 可以修改本檔」，本關不修改該檔；且本輪為同一路徑就地修訂（非新版本檔名），INTERFACES.md 第 20 行「機構干涉檢查報告」欄已由 PM 於 2026-12-26 更新指向本檔（狀態：草稿、待 G4 批准），故無需更新"
+    },
+    {
+      "item": "4. 抽查關鍵數值對照來源（外殼 bbox／體積、五項干涉、D-048 幾何前提）",
+      "result": "pass",
+      "evidence": "bbox 76.6×171.0×26.586、體積 56949.18 mm³：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/enclosure_option_a_v0.6_20261226__pcb_envelope_estimate_v0.5_20261226_off3.55_10.5_3.5_interference.json 第 9–23 行（bbox_min/max、size_mm、volume_mm3 56949.18）＝交付物第 108 行引述值；干涉 0.0／0.001／1884.949：同目錄 cell_105080 干擾 JSON 第 51 行 0.0、panel_module off1.77_106.23 JSON 第 51 行 0.001、panel_module off1.77_101.73 JSON 第 51 行 1884.949（負向對照），＝交付物第 176–184 行；D-048 幾何前提：前壁內表面 Z 25.086（/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/enclosure_option_a_v0.6_20261226.scad 第 91 行 front_wall_z0、cell_zone_z0 第 90 行 14.686）、電芯占 Y 4.5–86.5／Z 14.686–24.686（cell_105080 干擾 JSON 第 30–44 行 bbox_min/max）、板占 Y 10.5–79.5（pcb_envelope 干擾 JSON 第 30–39 行）；本棒實跑 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/calc.py \"25.086-24.686\" \"90.5-86.5\" \"85-79.5\" \"90.5-79.5\" → 0.4／4／5.5／11，與交付物第 293–296 行一致"
+    },
+    {
+      "item": "5. 驗收條件逐條對照（D-048 落地、舊措辭清除、不得改動之數值原樣、檔案路徑不變）",
+      "result": "pass",
+      "evidence": "search_files 實測：/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/04_mechanical/drafts/mechanical_v0.1_20261226.md 中 D-048 命中 23 處（≥3）；「位置待老闆指定／未經老闆指定／孔位待補——位置待老闆指定」命中 0；「僅剩一題待老闆裁示」命中 0（第 636、641、669 行改為「Q-G4-6 已答覆並落檔 D-048；本關目前無待老闆裁示題目」）；第 422 行 §9 U-28「是否需老闆裁示」欄＝「否（位置已由 D-048 裁示）」；第 475 行 §10 有 D-048 一列；不得改動之數值原樣（第 13 行修訂紀錄自述並經第 52、107、176–208、344、391–400 行核對：總長 171.0、體積 56949.18、五項干涉 0.0/0.0/0.0/0.0/0.001、負向對照 1884.949、未封堵面積 2749.86、總重 207.92 g）；檔案仍為 04_mechanical/drafts/mechanical_v0.1_20261226.md 同一路徑；工作日誌 /home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/worklog/g4_round8_d048_apply_20251226.md 第 17–24 行"
+    }
+  ],
+  "reasons": [],
+  "unverified": [
+    "零件模型為估算（無 PCB 3D STEP）：全部干涉量測之零件為本關自建方塊估算模型，元件高度為 Tier C 估算（交付物第 166–170 行、§9 U-26 第 420 行）",
+    "PLA 收縮率／逐層收縮／列印件整體公差：未量測（本專案無試印件與收縮試片，交付物第 159–160、252–254 行）",
+    "電芯 105080 精確尺寸與 PCM 保護板總厚：PCM 厚度未取得 datasheet（§9 U-24 第 415 行）",
+    "Waveshare 面板模組厚度 6.0 mm：佔位值、非原廠機構圖（§9 U-32 第 426 行）",
+    "QL3301L 掃碼模組尺寸：無原廠機構圖，掃碼座深度與掃碼窗尺寸待量測（§9 U-33 第 427 行）",
+    "元件高度（45 顆）：PCB STEP 未產生，為 Tier C 推估（§9 U-34 第 428 行）",
+    "頸槽未建模（規格書 §8.8 結論依附舊外形）、外殼分件方式未建模（§1 第 59 行、§3.3 第 149 行、§9 U-35 第 429 行）",
+    "握持人因與視線遮蔽未評估（§8.3 第 406–407 行、§9 U-36 第 430 行）",
+    "整機重量未實測、無樣機（§8.2 第 401 行、§9 U-37 第 431 行）",
+    "min_clearance_mm 欄位 18 次量測一律 0.0，不具量測效力、最小間隙為推算值，報告已載明（§4.3 第 212 行）",
+    "D-048 孔位之孔徑與 X 座標：依裁示範圍未指定，本關未推算，待下一版 .scad 由 mechanical 決定（交付物第 283、287、301 行）"
+  ]
+}
