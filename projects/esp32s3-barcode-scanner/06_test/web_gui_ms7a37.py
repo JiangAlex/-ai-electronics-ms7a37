@@ -1187,6 +1187,10 @@ def progress(agents, gates) -> list[dict]:
     res = []
     handoffs = recent_handoffs()
     reports = last_reports(agents)
+    try:
+        approvals = pending_approvals()
+    except Exception:
+        approvals = []
     busy = [a["role"] for a in agents if a["state"] in ("running", "stuck", "waiting")]
     last_act = max([h["at"] for h in handoffs] + [r["at"] for r in reports if r["at"]] + [0])
     def _mt(g):
@@ -1202,19 +1206,24 @@ def progress(agents, gates) -> list[dict]:
         zones = zone_progress(p)
         steps = []
         if cur:
-            steps.append(f"目前關卡：{cur['gate']} {cur['name']}（{cur['status']}）")
-        if is_active and busy:
-            steps.append("正在工作：" + "、".join(busy) + "；等它們做完。")
-        elif is_active and last_act:
-            steps.append(f"目前沒有 Agent 在工作（最後動作 {_ago(last_act)}）。群組流程要老闆或 PM 再發言才會繼續。")
+            steps.append({"kind": "info", "text": f"目前關卡：{cur['gate']} {cur['name']}（{cur['status']}）"})
+        # 2026-12-26 (owner): the next step must be what the owner has to do,
+        # built from the queues, approvals, questions and gates - not from
+        # whether some agent chat session happens to be open.
+        try:
+            steps += qc.owner_next_actions(g["project"], approvals,
+                                           questions=len(queue_questions(g["project"])))
+        except Exception as e:
+            steps.append({"kind": "info", "text": f"無法算出下一步：{redact(str(e))}"})
+        g2_open = any(r["gate"] == "G2" and r["status"] != "已批准" for r in g["rows"])
         todo = [z["z"] for z in zones if z["state"] != "drawn" and not z.get("voided")]
         voided = [f"Z{z['z']}（{z['voided']}）" for z in zones if z.get("voided")]
-        if zones and todo:
-            steps.append("G2 還沒畫：" + "、".join(f"Z{z}" for z in todo) + "；PM 要依序派給 electronics。")
-        if voided:
-            steps.append("已作廢、要重畫：" + "、".join(voided) + "；等老闆裁示新方案後再派。")
-        if zones and not todo and not voided:
-            steps.append("Z1～Z7 都已畫完：下一步是 PM 驗收、ERC，再由 PM 批准 G2。")
+        if g2_open and zones and todo:
+            steps.append({"kind": "info", "text": "G2 還沒畫：" + "、".join(f"Z{z}" for z in todo)})
+        if g2_open and voided:
+            steps.append({"kind": "info", "text": "已作廢、要重畫：" + "、".join(voided)})
+        if not g2_open:
+            zones = []  # the G2 drawing table is history once G2 is approved
         asks = {"now": [], "sw": [], "later": []}
         gate_dom = GATE_DOMAIN.get(cur["gate"], {"hw"}) if cur else {"hw"}
         # questions the queue itself is waiting for (G0 asked 13) come first:
@@ -1326,6 +1335,25 @@ PAGE = """<!doctype html>
  <span>G6（花錢下單）</span><span class="screw"></span><span class="screw"></span></div>
  <div class="panel-bd" id="g6"></div></div></section>
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
+<!-- 2026-12-26 (owner): "web 也要可編輯 BOM csv". Static on purpose: the
+     10 s refresh never touches this section, so an edit in progress is kept. -->
+<section id="bomsec"><h2>BOM（累加式 G1→G4）</h2>
+<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
+ <span>BOM 編輯</span><span class="screw"></span><span class="screw"></span></div>
+ <div class="panel-bd">
+  <div class="bom-bar">
+   <select class="inp bom-proj" id="bomproj"></select>
+   <span id="bomgates"></span>
+   <button class="btn" data-bom-reload="1">重新載入</button>
+   <button class="btn" data-bom-add="1">新增一列</button>
+   <button class="btn btn-ok" data-bom-save="1">存檔</button>
+   <a class="btn" id="bomdl" href="#" download>匯出 CSV</a>
+  </div>
+  <div class="small" id="bominfo"></div>
+  <div class="small" id="bommsg"></div>
+  <div class="bom-wrap" id="bomwrap"></div>
+  <div id="bomcheck"></div>
+ </div></div></section>
 <section><h2>佇列狀態</h2><div id="queues"></div></section>
 <section><h2>啟動佇列</h2><div id="requests"></div></section>
 <section><h2>主機</h2><div id="host"></div></section>
@@ -1388,6 +1416,24 @@ button:disabled{opacity:.5;cursor:default}
 .btn-no{color:var(--bad);background:var(--bad-bg);border-color:var(--bad)}
 .gate{display:grid;grid-template-columns:48px 1fr auto;gap:8px;align-items:start}
 .small{font-size:var(--t-xs);color:var(--muted)}
+.bom-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.bom-bar select.inp.bom-proj{width:auto;margin-top:0}
+.bom-gate[aria-pressed="true"]{border-color:var(--accent);font-weight:600}
+.bom-wrap{overflow:auto;max-height:60vh;border:1px solid var(--line);border-radius:6px;margin-top:8px}
+.bom-tbl{border-collapse:collapse;font-size:var(--t-xs)}
+.bom-tbl th{position:sticky;top:0;background:var(--surface);z-index:1;text-align:left;padding:4px 6px;
+border-bottom:1px solid var(--line);white-space:nowrap}
+.bom-tbl td{padding:2px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.bom-tbl input{font:inherit;width:9em;padding:2px 4px;border:1px solid var(--line);border-radius:4px;
+background:var(--bg);color:var(--text)}
+.bom-tbl input.w-s{width:4.5em}.bom-tbl input.w-l{width:16em}
+.bom-tbl tr.bom-dead td{opacity:.55}
+.bom-tbl input.bom-dirty{border-color:var(--warn);background:var(--warn-bg)}
+.bom-ok{color:var(--ok)}.bom-bad{color:var(--bad)}
+.next-step{margin-top:4px}.next-do{font-weight:600}
+a.btn{display:inline-block;font-size:var(--t-sm);padding:6px 14px;border-radius:6px;border:1px solid var(--line);
+color:var(--text);text-decoration:none}
+a.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
 textarea.inp,select.inp{font:inherit;font-size:var(--t-sm);width:100%;margin-top:6px;padding:6px 8px;
 border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
 .empty{padding:10px 12px;color:var(--muted)}
@@ -2688,8 +2734,13 @@ function progress(P){
   const asks=p.active?`<div class="item"><b>現在要你回答（${esc(p.gate_label)}，只列這一關的問題）</b>${A.now.length?A.now.map(li).join(""):'<div class="small">沒有</div>'}</div>
   ${A.sw.length?`<div class="item"><b>需求與韌體（SW）要提供的資料</b>${A.sw.map(li).join("")}</div>`:""}
   ${A.later.length?`<div class="item"><details><summary>之後的關卡才需要回答（${A.later.length} 項，現在先不用管）</summary>${A.later.map(a=>`<div>・${esc(a.text)} <span class="small">${esc(DL[a.domain]||a.domain)}／${esc(a.from)}</span></div>`).join("")}</details></div>`:""}`:"";
+  // 2026-12-26 (owner): next steps are objects {kind,text}; "do" = only the owner can do it
+  const SK={do:["要你做","owner"],wait:["等待中","running"],info:["","idle"]};
+  const stepRows=(p.steps||[]).map(x=>typeof x==="string"?{kind:"info",text:x}:x)
+   .sort((a,b)=>["do","wait","info"].indexOf(a.kind)-["do","wait","info"].indexOf(b.kind))
+   .map(x=>`<div class="next-step next-${esc(x.kind)}">${SK[x.kind]&&SK[x.kind][0]?`<span class="st st-${SK[x.kind][1]}">${SK[x.kind][0]}</span> `:"・"}${esc(x.text)}</div>`).join("");
   return `<div class="list" style="margin-bottom:12px"><div class="item"><b>${esc(p.project)}</b></div>
-  <div class="item"><b>下一步</b>${p.steps.map(x=>`<div>・${esc(x)}</div>`).join("")}</div>${asks}${zrows}${hand}${rep}</div>`}).join("");
+  <div class="item"><b>下一步</b>${stepRows}</div>${asks}${zrows}${hand}${rep}</div>`}).join("");
 }
 async function load(){
  try{const r=await fetch("/api/status.json",{cache:"no-store"});const d=await r.json();
@@ -2714,6 +2765,131 @@ async function loadG6(){
   g6Box(G6STATE);
  }catch(e){ g6Box(null); }
 }
+// ---- 2026-12-26 (owner): "web 也要可編輯 BOM csv" ----------------------
+// The table is drawn only on load / gate switch / save, never by the 10 s
+// refresh. A save sends the sha256 the page loaded; the server refuses it
+// (409) if the file changed in the meantime, so an agent's write is never
+// overwritten silently. Rows from earlier gates cannot be removed (the BOM
+// rule): they can only be marked status=刪除.
+const BOM={project:"",gate:"G1",data:null,rows:[],dirty:false,busy:false};
+const BOM_WIDE={description:"w-l",notes:"w-l",source:"w-l"};
+const BOM_NARROW={item_id:"w-s",category:"w-s",qty:"w-s",pcb_layer:"w-s",x_mm:"w-s",y_mm:"w-s",rot_deg:"w-s",added_in:"w-s",changed_in:"w-s"};
+function bomMsg(t,ok){const m=document.getElementById("bommsg");m.className="small "+(ok===true?"bom-ok":ok===false?"bom-bad":"");m.textContent=t||""}
+function bomGates(){
+ const el=document.getElementById("bomgates");
+ el.innerHTML=["G1","G2","G3","G4"].map(g=>`<button class="btn bom-gate" data-bom-gate="${g}" aria-pressed="${g===BOM.gate}">${g}</button>`).join(" ");
+ el.querySelectorAll("button[data-bom-gate]").forEach(b=>b.addEventListener("click",()=>{
+  if(b.dataset.bomGate===BOM.gate)return;
+  if(BOM.dirty&&!confirm("有未存檔的修改，確定要切換？"))return;
+  BOM.gate=b.dataset.bomGate;bomGates();bomLoad();
+ }));
+}
+function bomCheckBox(c){
+ const el=document.getElementById("bomcheck");
+ if(!c){el.innerHTML="";return}
+ if(c.ok){el.innerHTML=`<div class="small bom-ok">bom_check 通過（${esc(JSON.stringify(c.counts||{}))}）</div>`;return}
+ el.innerHTML=`<div class="small bom-bad">bom_check 有 ${c.problems.length} 個問題：</div><ul class="small">`+
+  c.problems.slice(0,50).map(p=>`<li>${esc(p)}</li>`).join("")+(c.problems.length>50?`<li>…另有 ${c.problems.length-50} 項</li>`:"")+"</ul>";
+}
+function bomTable(){
+ const d=BOM.data,wrap=document.getElementById("bomwrap");
+ if(!d){wrap.innerHTML="";return}
+ const cols=d.columns;
+ let h=`<table class="bom-tbl"><thead><tr><th></th>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>`;
+ BOM.rows.forEach((r,i)=>{
+  const dead=(r.status||"").trim()==="刪除";
+  const removable=(r.added_in||"")===BOM.gate;
+  const act=removable?`<button class="btn btn-no" data-bom-del="${i}" title="刪除這一列（本關新增的列）">刪</button>`
+   :`<button class="btn" data-bom-mark="${i}" title="上一關的列不能刪，只能標記 status=刪除">${dead?"復原":"標刪"}</button>`;
+  h+=`<tr class="${dead?"bom-dead":""}"><td>${act}</td>`+cols.map(c=>
+   `<td><input class="${BOM_WIDE[c]||BOM_NARROW[c]||""}${r.__dirty&&r.__dirty[c]?" bom-dirty":""}" data-r="${i}" data-c="${esc(c)}" value="${esc(r[c]??"")}"></td>`).join("")+"</tr>";
+ });
+ h+="</tbody></table>";
+ wrap.innerHTML=h;
+ wrap.querySelectorAll("input[data-r]").forEach(inp=>inp.addEventListener("input",()=>{
+  const r=BOM.rows[+inp.dataset.r];r[inp.dataset.c]=inp.value;(r.__dirty=r.__dirty||{})[inp.dataset.c]=1;
+  inp.classList.add("bom-dirty");BOM.dirty=true;bomMsg("有未存檔的修改");
+ }));
+ wrap.querySelectorAll("button[data-bom-del]").forEach(b=>b.addEventListener("click",()=>{
+  BOM.rows.splice(+b.dataset.bomDel,1);BOM.dirty=true;bomTable();bomMsg("有未存檔的修改");
+ }));
+ wrap.querySelectorAll("button[data-bom-mark]").forEach(b=>b.addEventListener("click",()=>{
+  const r=BOM.rows[+b.dataset.bomMark];const dead=(r.status||"").trim()==="刪除";
+  r.status=dead?"選定":"刪除";if(!dead&&r.added_in!==BOM.gate)r.changed_in=BOM.gate;
+  (r.__dirty=r.__dirty||{}).status=1;BOM.dirty=true;bomTable();bomMsg(dead?"已復原（未存檔）":"已標記刪除；請在 notes 寫理由（未存檔）");
+ }));
+}
+function bomInfo(){
+ const d=BOM.data,el=document.getElementById("bominfo");
+ const dl=document.getElementById("bomdl");
+ if(d&&d.exists){dl.href=`/api/bom/download?project=${encodeURIComponent(d.project)}&gate=${d.gate}`;dl.removeAttribute("aria-disabled");}
+ else{dl.href="#";dl.setAttribute("aria-disabled","true");}
+ if(!d){el.textContent="";return}
+ let t=`${d.rel}　`+(d.exists?`最後修改 ${tm(d.mtime)}、${d.rows.length} 列`:"尚未建立（存檔會建立此檔）");
+ if(d.prev)t+=`　上一關：${d.prev.split("/").pop()}`;else if(d.gate!=="G1")t+="　⚠ 上一關 BOM 不存在";
+ if(d.approved)t+=`　⚠ ${d.gate} 已批准，修改會影響下一關的起點`;
+ if(d.writer)t+=`　⛔ 佇列 ${d.writer} 正在寫這個檔，現在不能存`;
+ if(d.exists&&d.file_columns.join(",")!==d.columns.join(","))t+="　⚠ 檔案表頭和規定不同，存檔會改成規定的表頭";
+ if(d.repaired_rows)t+=`　⚠ 有 ${d.repaired_rows} 列含未加引號的逗號，多出的內容已接回 notes；按「存檔」會用正確格式重寫`;
+ el.textContent=t;
+}
+async function bomLoad(){
+ if(!BOM.project){return}
+ bomMsg("讀取中…");
+ try{
+  const r=await fetch(`/api/bom?project=${encodeURIComponent(BOM.project)}&gate=${BOM.gate}`,{cache:"no-store"});
+  const j=await r.json();
+  if(!j.ok){BOM.data=null;bomTable();bomInfo();bomMsg(j.message||"讀取失敗",false);return}
+  BOM.data=j;BOM.rows=j.rows.map(x=>Object.assign({__orig:1},x));BOM.dirty=false;
+  bomTable();bomInfo();bomCheckBox(j.check);bomMsg("");
+ }catch(e){bomMsg("讀取失敗："+e,false)}
+}
+function bomAdd(){
+ if(!BOM.data)return;
+ const row={};BOM.data.columns.forEach(c=>row[c]="");
+ row.added_in=BOM.gate;row.status="選定";row.category=BOM.gate==="G4"?"M":"E";
+ BOM.rows.push(row);BOM.dirty=true;bomTable();bomMsg("已新增一列（未存檔）");
+ const w=document.getElementById("bomwrap");w.scrollTop=w.scrollHeight;
+}
+async function bomSave(btn){
+ if(!BOM.data||BOM.busy)return;
+ if(BOM.data.approved&&!confirm(`${BOM.gate} 已批准。修改已批准關卡的 BOM 會改變下一關的起點，確定要存？`))return;
+ BOM.busy=true;btn.disabled=true;bomMsg("存檔中…");
+ const cols=BOM.data.columns;
+ const rows=BOM.rows.map(r=>{const o={};cols.forEach(c=>o[c]=r[c]??"");return o});
+ try{
+  const r=await fetch("/api/bom/save",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:BOM.project,gate:BOM.gate,file:BOM.data.file,base_sha256:BOM.data.sha256,rows})});
+  const j=await r.json();
+  bomMsg(j.message||(j.ok?"已存檔":"存檔失敗"),!!j.ok);
+  if(j.ok){BOM.dirty=false;await bomLoad();bomMsg(j.message,true);}
+ }catch(e){bomMsg("存檔失敗："+e,false)}
+ BOM.busy=false;btn.disabled=false;
+}
+async function bomInit(){
+ try{
+  const r=await fetch("/api/bom",{cache:"no-store"});const j=await r.json();
+  const s=document.getElementById("bomproj");
+  s.innerHTML=(j.projects||[]).map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join("");
+  BOM.project=s.value;
+  s.addEventListener("change",()=>{
+   if(BOM.dirty&&!confirm("有未存檔的修改，確定要切換專案？")){s.value=BOM.project;return}
+   BOM.project=s.value;bomLoad();
+  });
+ }catch(e){bomMsg("讀取專案清單失敗："+e,false);return}
+ document.querySelector("button[data-bom-reload]").addEventListener("click",()=>{
+  if(BOM.dirty&&!confirm("重新載入會丟掉未存檔的修改，確定？"))return;bomLoad();});
+ document.querySelector("button[data-bom-add]").addEventListener("click",bomAdd);
+ const sv=document.querySelector("button[data-bom-save]");sv.addEventListener("click",()=>bomSave(sv));
+ document.getElementById("bomdl").addEventListener("click",e=>{
+  const d=BOM.data;
+  if(!d||!d.exists){e.preventDefault();bomMsg("這一關的 BOM 還沒建立，沒有檔案可以匯出",false);return}
+  if(BOM.dirty&&!confirm("匯出的是已存檔的版本，不含畫面上未存檔的修改。要繼續匯出嗎？")){e.preventDefault();}
+ });
+ window.addEventListener("beforeunload",e=>{if(BOM.dirty){e.preventDefault();e.returnValue=""}});
+ bomGates();bomLoad();
+}
+bomInit();
 load();loadRequests();setInterval(load,10000);setInterval(loadRequests,30000);
 """
 
@@ -2901,6 +3077,39 @@ class Handler(BaseHTTPRequestHandler):
                               "application/json; charset=utf-8")
         if u.path == "/api/requests.json":
             return self._send(200, json.dumps(qc.describe_requests(), ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/bom/download":
+            # 2026-12-26 (owner): "BOM 編輯:沒有導出". Same path rule as the
+            # editor: only the newest bom_g<N> of G1..G4 in its gate folder.
+            q = urllib.parse.parse_qs(u.query)
+            project = (q.get("project", [""])[0] or "").strip()
+            gate = (q.get("gate", [""])[0] or "").strip().upper()
+            code, body = qc.bom_download(project, gate)
+            if code != 200:
+                return self._send(code, json.dumps(body, ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            data, name = body
+            self.send_response(200)
+            self.send_header("Content-Type", "text/csv; charset=utf-8")
+            self.send_header("Content-Disposition",
+                             f"attachment; filename=\"{name}\"; filename*=UTF-8''{urllib.parse.quote(name)}")
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.end_headers()
+            self.wfile.write(data)
+            return
+        if u.path == "/api/bom":
+            # 2026-12-26 (owner): "web 也要可編輯 BOM csv". Read side.
+            q = urllib.parse.parse_qs(u.query)
+            project = (q.get("project", [""])[0] or "").strip()
+            gate = (q.get("gate", [""])[0] or "").strip().upper()
+            if not project:
+                return self._send(200, json.dumps({"ok": True, "projects": qc.bom_projects(),
+                                                   "gates": list(qc.GATE_BOM)}, ensure_ascii=False).encode(),
+                                  "application/json; charset=utf-8")
+            code, body = qc.bom_read(project, gate)
+            return self._send(code, json.dumps(body, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/g6/status":
             # 2026-12-21 (owner): G6 has to be doable from the web too.
@@ -3101,6 +3310,30 @@ class Handler(BaseHTTPRequestHandler):
             code, msg = qc.g6_web_revoke(str(body.get("project", "")))
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
                                               ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/bom/save":
+            # 2026-12-26 (owner): BOM edit. This endpoint writes a project
+            # file, so it refuses anything a cross-site page could send on
+            # its own: the body must be JSON (forces a CORS preflight) and
+            # an Origin, when sent, must be this page.
+            ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            origin = self.headers.get("Origin") or ""
+            host = self.headers.get("Host") or ""
+            if ctype != "application/json" or (origin and urllib.parse.urlsplit(origin).netloc != host):
+                return self._send(403, json.dumps({"ok": False, "message": "拒絕：只接受本頁送出的 JSON"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > 4_000_000:
+                    raise ValueError("內容太大")
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, res = qc.bom_save(str(body.get("project", "")), str(body.get("gate", "")).upper(),
+                                    str(body.get("file", "")), str(body.get("base_sha256", "")),
+                                    body.get("rows"), src=self.client_address[0] if self.client_address else "")
+            return self._send(code, json.dumps(res, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/instruction":
             try:

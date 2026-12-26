@@ -73,6 +73,7 @@ from __future__ import annotations
 
 import argparse
 import fcntl
+import importlib.util
 import json
 import os
 import re
@@ -907,6 +908,20 @@ def step_check_problems(step: dict, started: float) -> list[str]:
         if c.get("fresh", True) and f.stat().st_mtime <= started:
             probs.append(f"{name} 的修改時間不晚於本棒開始時間（沒有重寫）")
         text = f.read_text(encoding="utf-8", errors="replace")
+        if c.get("bom_gate"):
+            # 2026-12-26: cumulative BOM rule, same checker the agents run (tools/scripts/bom_check.py)
+            try:
+                spec = importlib.util.spec_from_file_location("bom_check", ROOT / "tools" / "scripts" / "bom_check.py")
+                bc = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(bc)
+                bp, _ = bc.check(c["bom_gate"], str(f),
+                                 str(p_abs(c["bom_prev"])) if c.get("bom_prev") else None,
+                                 str(p_abs(c["bom_netlist"])) if c.get("bom_netlist") else None)
+            except Exception as e:
+                bp = [f"BOM 檢查失敗：{type(e).__name__}: {e}"]
+            if c["bom_gate"] != "G1" and not c.get("bom_prev"):
+                bp.insert(0, "上一關 BOM 不存在")
+            probs += [f"{name}：{x}" for x in bp]
         for t in c.get("absent", []):
             if t in text:
                 probs.append(f"{name} 仍含「{t}」")
@@ -1427,6 +1442,15 @@ def cmd_run(args) -> int:
             continue
         try:
             good = run_baton(q, st, i, args, locks)
+            # 2026-12-26: a baton may carry the same content checks as a work step (e.g. the BOM rule)
+            if good and b.get("checks") and not args.dry_run:
+                probs = step_check_problems(b, st.baton(b["id"]).get("started") or 0)
+                if probs:
+                    st.baton(b["id"]).update(status="failed", note="內容檢查未通過：" + "；".join(probs[:6]))
+                    st.save()
+                    notify(q.get("notify"), f"【佇列 {q['name']}】{b['id']} 內容檢查未通過：" + "；".join(probs[:3]),
+                           args.dry_run)
+                    good = False
             if good and needs_qa(b):
                 good = qa_loop(q, st, i, args, locks)
         except OwnerNeeded:

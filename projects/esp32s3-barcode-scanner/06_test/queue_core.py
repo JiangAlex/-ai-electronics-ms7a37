@@ -1194,6 +1194,440 @@ GATE_WORK_STEPS = {
 }
 
 
+# 2026-12-26 (owner): "BOM 在 G1 就要先建立好給 G2" - the BOM is one CSV
+# that grows gate by gate: G1 the chosen parts, G2 every schematic
+# component, G3 the PCB placement and the bare board, G4 the mechanical
+# parts. Each role can only write its own folder, so every gate writes
+# its own copy, starting from the previous gate's copy and never dropping
+# a row. tools/scripts/bom_check.py checks the rule.
+GATE_BOM = {"G1": "01_research/drafts", "G2": "02_schematic/drafts",
+            "G3": "03_pcb/drafts", "G4": "04_mechanical/drafts"}
+BOM_CHECK = ROOT / "tools" / "scripts" / "bom_check.py"
+_BOM_ADDS = {
+    "G1": "建立 BOM：每個已選定（或候選）的主要元件一列，category=E；ref 可先空白（G2 補）；"
+          "lcsc／mpn／package／decision（D-0xx）／source（選型報告章節）照選型報告填；added_in=G1。",
+    "G2": "每個原理圖元件一列（一個位號一列），ref 必填；G1 的列保留原 item_id 並補上 ref；"
+          "G1 列若對應多顆元件，第一顆沿用該 item_id，其餘新增列；不用的 G1 候選改 status=刪除 並在 notes 寫理由。"
+          "被動元件依 D-016 填封裝。位號必須和權威網表完全一致。",
+    "G3": "每個 E 列補 pcb_layer（Top／Bottom）、x_mm、y_mm、rot_deg（由 EasyEDA 讀回，不得估計）；"
+          "新增 PCB 本體一列（category=P：層數、板厚、銅厚、板框尺寸寫在 description／package）。",
+    "G4": "新增機構件列（category=M）：外殼、螺絲／銅柱、電池、面板模組、按鍵帽、墊片等；me_type／material 必填，"
+          "數量與規格依機構草稿；G3 的列不改。",
+}
+
+
+def _newest_file(project: str, folder: str, stem: str, ext: str) -> str:
+    """Newest version of <folder>/<stem>_v*.<ext> as a project-relative path, or ''."""
+    cand = []
+    for p in (ROOT / "projects" / project / folder).glob(f"{stem}_v*.{ext}"):
+        m = re.search(r"_v(\d+(?:\.\d+)?)_", p.name)
+        if m:
+            cand.append((tuple(int(x) for x in m.group(1).split(".")), p.name))
+    return f"projects/{project}/{folder}/{max(cand)[1]}" if cand else ""
+
+
+def gate_bom_paths(project: str, gate: str) -> dict:
+    """{"cur", "prev", "netlist"} project-relative paths for a gate's BOM, or {}."""
+    if gate not in GATE_BOM:
+        return {}
+    stem = f"bom_{gate.lower()}"
+    cur = _newest_file(project, GATE_BOM[gate], stem, "csv") or \
+        f"projects/{project}/{GATE_BOM[gate]}/{stem}_v0.1_{time.strftime('%Y%m%d')}.csv"
+    prev = ""
+    if gate != "G1":
+        pg = GATE_TABLE_ORDER[GATE_TABLE_ORDER.index(gate) - 1]
+        prev = _newest_file(project, GATE_BOM[pg], f"bom_{pg.lower()}", "csv")
+    netlist = _newest_file(project, "02_schematic/drafts", "design_netlist_g2", "json") \
+        if gate in ("G2", "G3", "G4") else ""
+    return {"cur": cur, "prev": prev, "netlist": netlist}
+
+
+def gate_bom_command(project: str, gate: str) -> str:
+    b = gate_bom_paths(project, gate)
+    if not b:
+        return ""
+    cmd = f"python3 {BOM_CHECK} --gate {gate} --cur {ROOT / b['cur']}"
+    if b["prev"]:
+        cmd += f" --prev {ROOT / b['prev']}"
+    if b["netlist"]:
+        cmd += f" --netlist {ROOT / b['netlist']}"
+    return cmd
+
+
+def gate_bom_prompt(project: str, gate: str) -> str:
+    b = gate_bom_paths(project, gate)
+    if not b:
+        return ""
+    import importlib.util as _iu
+    spec = _iu.spec_from_file_location("bom_check", BOM_CHECK)
+    mod = _iu.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    prev_line = (f"- 上一關 BOM（起點，先完整複製再加）：{ROOT / b['prev']}\n" if b["prev"] else
+                 ("- 上一關 BOM 不存在：停下回報「上一關 BOM 未產生」，不要自己從頭補上一關的內容。\n"
+                  if gate != "G1" else ""))
+    return ("\n【BOM（累加式，老闆 2026-12-26 規則）】\n"
+            f"- 本關 BOM：{ROOT / b['cur']}（CSV，UTF-8）\n"
+            + prev_line
+            + f"- 表頭固定為：{','.join(mod.BOM_COLUMNS)}\n"
+            f"- 本關要加的：{_BOM_ADDS[gate]}\n"
+            "- 上一關的列一律保留、不得刪除；內容有改的列 changed_in 寫本關並在 notes 寫原因；category 只能 E／P／M；"
+            "lcsc 只能填查得到的 C 編號，查不到留空並在 notes 寫「未驗證（查無結果）」。\n"
+            f"- 寫完後執行（一條命令、不加重導向）：{gate_bom_command(project, gate)}\n"
+            "  回傳 ok=false 就照 problems 修到 ok=true 為止；把最後一次的輸出原文寫進本關報告。\n"
+            # 2026-12-26 Redmine #162: QA's generic rule wants the handoff line, and the runner
+            # judges a baton by the produces' mtime - a redo that only adds the line must still rewrite.
+            f"- 報告或回覆裡要有一行：INTERFACES.md 需更新：BOM 草稿 -> {ROOT / b['cur']}（列數／有效列數）；"
+            "不要自己改 INTERFACES.md。\n"
+            "- 每次執行（包括退回重做）都要用 write_file 把本關 BOM 完整寫出一次，即使內容不變。\n")
+
+
+# ---------------------------------------------------------------- BOM editing on the web
+#
+# 2026-12-26 (owner): "web 也要可編輯 BOM csv". The page reads and writes
+# only the newest bom_g<N>_v*.csv of G1..G4 in that gate's own folder
+# (GATE_BOM); no other path can be named. Every save:
+#   * must start from the file the page loaded (sha256), so an edit never
+#     silently overwrites what an agent wrote in the meantime;
+#   * is refused while a running queue has that file in its produces;
+#   * keeps the previous file in projects/<p>/logs/bom_edits/ and appends
+#     one line to projects/<p>/logs/bom_edits.jsonl;
+#   * is written atomically, then checked with bom_check.py (the result is
+#     returned; a save with problems is kept, so a half-done edit is not lost).
+BOM_MAX_ROWS = 5000
+BOM_MAX_CELL = 1000
+_BOM_NAME_RE = re.compile(r"^bom_g[1-4]_v\d+(?:\.\d+)?_\d{8}\.csv$")
+
+
+def _bom_module():
+    import importlib.util as _iu
+    spec = _iu.spec_from_file_location("bom_check", BOM_CHECK)
+    mod = _iu.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _sha256_file(p: Path) -> str:
+    import hashlib
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
+
+
+def _bom_project_ok(project: str) -> bool:
+    return bool(project) and bool(QUEUE_RE.match(project)) and (ROOT / "projects" / project).is_dir()
+
+
+def _bom_gate_approved(project: str, gate: str) -> bool:
+    try:
+        return read_gate_rows(project).get(gate, {}).get("status", "").strip() == "已批准"
+    except Exception:
+        return False
+
+
+def _bom_running_writer(path: Path) -> str:
+    """Name of a running queue that has `path` in its produces, else ''."""
+    target = str(path)
+    for sf in sorted(STATE_DIR.glob("*.state.json")):
+        try:
+            st = json.loads(sf.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if st.get("status") != "running" or st_pid_dead(sf):
+            continue
+        rq = REQUESTS_DIR / f"{st.get('name', sf.name[:-len('.state.json')])}.json"
+        try:
+            req = json.loads(rq.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        # only files the queue WRITES count; a file it merely reads (needs, prompt) does not
+        produced: list[str] = []
+
+        def _walk(x):
+            if isinstance(x, dict):
+                for k, v in x.items():
+                    if k == "produces" and isinstance(v, list):
+                        produced.extend(str(p) for p in v)
+                    else:
+                        _walk(v)
+            elif isinstance(x, list):
+                for v in x:
+                    _walk(v)
+        _walk(req)
+        # 2026-12-26: in batons mode a baton that is done (and QA-passed) will not write again
+        finished = {b.get("id") for b in st.get("batons", [])
+                    if b.get("status") == "done" and not b.get("qa_of") and b.get("qa") in (None, "pass")
+                    and not str(b.get("id", "")).count("-qa-")}
+        for b in req.get("batons") or []:
+            if b.get("id") in finished:
+                for p in b.get("produces") or []:
+                    if str(p) in produced:
+                        produced.remove(str(p))
+        rel = str(path.relative_to(ROOT))
+        if any(p == target or p == rel for p in produced):
+            return st.get("name", "")
+    return ""
+
+
+def bom_projects() -> list[str]:
+    try:
+        return sorted(p.name for p in (ROOT / "projects").iterdir()
+                      if p.is_dir() and (p / "GATES.md").exists() and QUEUE_RE.match(p.name)
+                      and p.name != "PROJECT_TEMPLATE")
+    except Exception:
+        return []
+
+
+def bom_read(project: str, gate: str) -> tuple[int, dict]:
+    if not _bom_project_ok(project):
+        return 400, {"ok": False, "message": "專案名不合法"}
+    if gate not in GATE_BOM:
+        return 400, {"ok": False, "message": "BOM 只在 G1～G4"}
+    mod = _bom_module()
+    paths = gate_bom_paths(project, gate)
+    f = ROOT / paths["cur"]
+    exists = f.exists()
+    rows: list[dict] = []
+    repaired = 0
+    head = list(mod.BOM_COLUMNS)
+    if exists:
+        try:
+            head, rows = mod.read_bom(str(f))
+        except Exception as e:
+            return 500, {"ok": False, "message": f"讀 BOM 失敗：{redact(str(e))}"}
+        # 2026-12-26: a row with an unquoted comma has extra fields (csv puts them under key None).
+        # Put them back into notes so nothing is lost; saving from the page re-quotes the row.
+        repaired = 0
+        for r in rows:
+            extra = r.pop(None, None)
+            if extra:
+                r["notes"] = ",".join([r.get("notes") or ""] + [x for x in extra if x is not None])
+                repaired += 1
+            for k in list(r):
+                if r[k] is None:
+                    r[k] = ""
+    check = bom_check_result(project, gate) if exists else None
+    return 200, {"ok": True, "project": project, "gate": gate, "file": f.name, "rel": paths["cur"],
+                 "exists": exists, "sha256": _sha256_file(f), "mtime": f.stat().st_mtime if exists else None,
+                 "columns": list(mod.BOM_COLUMNS), "file_columns": head, "rows": rows,
+                 "prev": paths["prev"], "approved": _bom_gate_approved(project, gate),
+                 "writer": _bom_running_writer(f), "check": check, "repaired_rows": repaired}
+
+
+def bom_download(project: str, gate: str):
+    """(200, (bytes, filename)) for the newest BOM of a gate, else (code, error dict)."""
+    if not _bom_project_ok(project):
+        return 400, {"ok": False, "message": "專案名不合法"}
+    if gate not in GATE_BOM:
+        return 400, {"ok": False, "message": "BOM 只在 G1～G4"}
+    f = ROOT / gate_bom_paths(project, gate)["cur"]
+    if not f.exists() or not _BOM_NAME_RE.match(f.name):
+        return 404, {"ok": False, "message": f"{gate} 的 BOM 還沒建立"}
+    if f.resolve().parent != (ROOT / "projects" / project / GATE_BOM[gate]).resolve():
+        return 400, {"ok": False, "message": "路徑不合法"}
+    # UTF-8 BOM so Excel opens the Chinese text correctly; bom_check reads utf-8-sig
+    data = f.read_bytes()
+    if not data.startswith(b"\xef\xbb\xbf"):
+        data = b"\xef\xbb\xbf" + data
+    return 200, (data, f.name)
+
+
+def bom_check_result(project: str, gate: str) -> dict:
+    mod = _bom_module()
+    p = gate_bom_paths(project, gate)
+    try:
+        probs, counts = mod.check(gate, str(ROOT / p["cur"]),
+                                  str(ROOT / p["prev"]) if p["prev"] else None,
+                                  str(ROOT / p["netlist"]) if p["netlist"] else None)
+    except Exception as e:
+        probs, counts = [f"檢查失敗：{type(e).__name__}: {e}"], {}
+    if gate != "G1" and not p["prev"]:
+        probs.insert(0, "上一關 BOM 不存在")
+    return {"ok": not probs, "problems": probs, "counts": counts}
+
+
+def bom_save(project: str, gate: str, file: str, base_sha256: str, rows, src: str = "") -> tuple[int, dict]:
+    if not _bom_project_ok(project):
+        return 400, {"ok": False, "message": "專案名不合法"}
+    if gate not in GATE_BOM:
+        return 400, {"ok": False, "message": "BOM 只在 G1～G4"}
+    mod = _bom_module()
+    paths = gate_bom_paths(project, gate)
+    f = ROOT / paths["cur"]
+    # only the newest BOM of this gate, in this gate's folder, can be written
+    if file != f.name or not _BOM_NAME_RE.match(file) or not file.startswith(f"bom_{gate.lower()}_"):
+        return 400, {"ok": False, "message": f"只能寫 {gate} 最新的 BOM：{f.name}"}
+    if f.resolve().parent != (ROOT / "projects" / project / GATE_BOM[gate]).resolve():
+        return 400, {"ok": False, "message": "路徑不合法"}
+    if not isinstance(rows, list) or len(rows) > BOM_MAX_ROWS:
+        return 400, {"ok": False, "message": f"rows 要是清單，最多 {BOM_MAX_ROWS} 列"}
+    clean = []
+    for i, r in enumerate(rows, 1):
+        if not isinstance(r, dict):
+            return 400, {"ok": False, "message": f"第 {i} 列格式錯誤"}
+        unknown = [k for k in r if k not in mod.BOM_COLUMNS]
+        if unknown:
+            return 400, {"ok": False, "message": f"第 {i} 列有未知欄位：{','.join(map(str, unknown))[:200]}"}
+        row = {}
+        for c in mod.BOM_COLUMNS:
+            v = r.get(c, "")
+            if v is None:
+                v = ""
+            if not isinstance(v, (str, int, float)) or isinstance(v, bool):
+                return 400, {"ok": False, "message": f"第 {i} 列 {c} 不是文字"}
+            v = str(v).replace("\r", "").replace("\x00", "")
+            if len(v) > BOM_MAX_CELL:
+                return 400, {"ok": False, "message": f"第 {i} 列 {c} 超過 {BOM_MAX_CELL} 字"}
+            row[c] = v
+        clean.append(row)
+    if _sha256_file(f) != (base_sha256 or ""):
+        return 409, {"ok": False, "message": "檔案在你開啟之後被改過（可能是 agent 寫的），請按「重新載入」再編輯"}
+    writer = _bom_running_writer(f)
+    if writer:
+        return 409, {"ok": False, "message": f"佇列 {writer} 正在執行且會寫這個檔，請等它結束再存"}
+    import csv as _csv
+    import io as _io
+    buf = _io.StringIO()
+    w = _csv.DictWriter(buf, fieldnames=mod.BOM_COLUMNS, lineterminator="\n")
+    w.writeheader()
+    w.writerows(clean)
+    data = buf.getvalue().encode("utf-8")
+    pdir = ROOT / "projects" / project / "logs"
+    bak = ""
+    try:
+        if f.exists():
+            (pdir / "bom_edits").mkdir(parents=True, exist_ok=True)
+            bakp = pdir / "bom_edits" / f"{f.stem}.{time.strftime('%Y%m%d_%H%M%S')}.bak.csv"
+            shutil.copy2(f, bakp)
+            bak = str(bakp.relative_to(ROOT))
+        f.parent.mkdir(parents=True, exist_ok=True)
+        tmp = f.with_name(f".{f.name}.tmp")
+        tmp.write_bytes(data)
+        os.replace(tmp, f)
+    except Exception as e:
+        return 500, {"ok": False, "message": f"存檔失敗：{redact(str(e))}"}
+    new_sha = _sha256_file(f)
+    try:
+        pdir.mkdir(parents=True, exist_ok=True)
+        with open(pdir / "bom_edits.jsonl", "a", encoding="utf-8") as fh:
+            fh.write(json.dumps({"at": time.time(), "src": src, "via": "web", "gate": gate,
+                                 "file": paths["cur"], "before_sha256": base_sha256 or "",
+                                 "after_sha256": new_sha, "rows": len(clean), "backup": bak},
+                                ensure_ascii=False) + "\n")
+    except Exception:
+        pass
+    check = bom_check_result(project, gate)
+    msg = f"已存檔 {f.name}（{len(clean)} 列）" + (f"；舊檔備份在 {bak}" if bak else "")
+    msg += "；BOM 檢查通過" if check["ok"] else f"；BOM 檢查有 {len(check['problems'])} 個問題"
+    return 200, {"ok": True, "message": msg, "sha256": new_sha, "check": check, "backup": bak}
+
+
+# ---------------------------------------------------------------- owner's next actions
+#
+# 2026-12-26 (owner): "進度與下一步->下一步:目前執行中的專案,都沒顯示出
+# 真正要老闆下一步動作". The old text came from the G2 drawing days (zone
+# list, "an agent is busy", "the group chat needs someone to speak"). This
+# builds the list from the real state, in the order the owner should act:
+#   do   - something only the owner can do now
+#   wait - work is running; nothing to do
+#   info - worth knowing, no action
+_OWNER_GATE_PREREQ = {
+    "G5": lambda project: (
+        [] if any((ROOT / "projects" / project / "07_manufacturing" / "drafts" / "export").glob("*"))
+        else [f"先從 EasyEDA 匯出製造包（BOM、CPL、Gerber、Drill）到 "
+              f"projects/{project}/07_manufacturing/drafts/export/（agent 不能匯出）"]),
+}
+
+
+def _baton_running(rid: str) -> dict | None:
+    try:
+        st = json.loads(state_path(rid).read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    if st.get("status") != "running" or st_pid_dead(state_path(rid)):
+        return None
+    run = next((b for b in reversed(st.get("batons") or []) if b.get("status") in ("running", "waiting")), None)
+    return {"baton": (run or {}).get("id", ""), "profile": (run or {}).get("profile", ""),
+            "since": (run or {}).get("started") or st.get("started") or 0}
+
+
+def owner_next_actions(project: str, approvals: list | None = None, questions: int = 0) -> list[dict]:
+    acts: list[dict] = []
+    try:
+        rows = read_gate_rows(project)
+    except Exception:
+        rows = {}
+    cur = next((g for g in GATE_TABLE_ORDER if rows.get(g, {}).get("status", "").strip() != "已批准"), None)
+    reqs = [d for d in describe_requests() if d.get("project") == project]
+    # 1. live approvals of this project's queues (expired ones need nothing)
+    names = {d["id"] for d in reqs}
+    live = [a for a in (approvals or []) if a.get("queue") in names and not a.get("expired")]
+    if live:
+        acts.append({"kind": "do", "text": f"有 {len(live)} 筆指令等你批准（看「Agent」區的待批准清單）："
+                     + "、".join(f"{a.get('queue')}／{a.get('baton')}" for a in live[:3])})
+    # 2. questions a queue is waiting for (counted by the caller)
+    if questions:
+        acts.append({"kind": "do", "text": f"有 {questions} 題等你回答（看最上方「回答問題」）"})
+    # 3. stopped queues
+    for d in reqs:
+        if d.get("bucket") != "active" or d.get("done"):
+            continue
+        state = d.get("state") or ""
+        if state in ("failed", "waiting_owner"):
+            acts.append({"kind": "do", "text": f"佇列 {d['id']} 停住了（{state}）：{d.get('next_step') or '看「佇列狀態」的失敗原因'}"})
+        elif state == "waiting_answer":
+            acts.append({"kind": "do", "text": f"佇列 {d['id']} 等你回答問題後才會繼續"})
+    # 4. running queues
+    for d in reqs:
+        r = _baton_running(d["id"])
+        if r:
+            mins = int((time.time() - r["since"]) / 60) if r["since"] else 0
+            acts.append({"kind": "wait", "text": f"佇列 {d['id']} 執行中：{r['baton'] or '準備中'}"
+                         + (f"（{r['profile']}）" if r["profile"] else "") + f"，已跑 {mins} 分；跑完前不用動作"})
+    # 5. the current gate
+    if cur:
+        rid = gate_request_name(project, cur)
+        gd = next((d for d in reqs if d["id"] == rid), None)
+        if cur == "G6":
+            acts.append({"kind": "do", "text": "G6 只有你能批准：看「G6 最終下單批准」區，用確認碼批准後由你自己下單"})
+        elif gd is None or gd.get("kind") == "never":
+            pre = _OWNER_GATE_PREREQ.get(cur, lambda p: [])(project)
+            for i, t in enumerate(pre, 1):
+                acts.append({"kind": "do", "text": f"{cur} 前置 {i}：{t}"})
+            acts.append({"kind": "do", "text": f"在「關卡」區按「啟動 {cur}」"
+                         + ("（前置完成後）" if pre else "")})
+        elif gd.get("done") and rows.get(cur, {}).get("status", "").strip() != "已批准":
+            acts.append({"kind": "wait", "text": f"{cur} 的佇列已跑完，等 PM 驗收與批准"})
+    # 6. leftovers that look obsolete (their gate is already approved)
+    for d in reqs:
+        if d.get("bucket") == "active" and d.get("kind") == "never":
+            m = re.search(r"-(g[0-6])(?:-|$)", d["id"])
+            g = m.group(1).upper() if m else ""
+            if g and rows.get(g, {}).get("status", "").strip() == "已批准" and d["id"] != gate_request_name(project, g):
+                acts.append({"kind": "info", "text": f"舊派工 {d['id']} 從沒執行過，而 {g} 已批准，可能已過時（可封存）"})
+    if not any(a["kind"] in ("do", "wait") for a in acts):
+        acts.insert(0, {"kind": "info", "text": "目前沒有要你做的事"})
+    return acts
+
+
+def g5_bom_prompt(project: str) -> str:
+    """2026-12-26 (owner): G5 starts from bom_g4 and checks it against the
+    BOM / CPL the owner exported from EasyEDA (agents may not export them:
+    easyeda-guard blocks manufacturing exports)."""
+    bom = _newest_file(project, GATE_BOM["G4"], "bom_g4", "csv")
+    export = ROOT / "projects" / project / "07_manufacturing" / "drafts" / "export"
+    return ("\n【BOM 一致性（老闆 2026-12-26）】\n"
+            + (f"- 基準 BOM：{ROOT / bom}（G1→G4 累加的最後一版，不得修改）\n" if bom else
+               "- 基準 BOM（bom_g4_*.csv）不存在：停下回報「G4 BOM 未產生」，不要自己補做。\n")
+            + f"- 製造包由老闆從 EasyEDA 匯出到：{export}/（BOM、CPL、Gerber、Drill）。"
+            "agent 不得自行匯出（easyeda-guard 會擋）。此目錄不存在或缺 BOM／CPL 時，停下回報「製造包未匯出」，不要繞過。\n"
+            "- 先對匯出的製造包跑 mfg-check（齊全度、BOM↔CPL）。\n"
+            "- 再比對基準 BOM 與匯出檔，逐項列差異：\n"
+            "  1. 位號集合：基準 BOM 中 status 不是「刪除」的 E 列 ref，與匯出 BOM 的位號、CPL 的位號，三者必須相同。\n"
+            "  2. 每個位號的 LCSC 編號、數值、封裝要一致。\n"
+            "  3. CPL 的層別與 x／y／旋轉，要和基準 BOM 的 pcb_layer／x_mm／y_mm／rot_deg 一致（座標差超過 0.05 mm 列為差異，"
+            "旋轉角度差異逐筆列出；先確認兩邊的座標原點與單位再比）。\n"
+            "  4. 基準 BOM 的 P 列（PCB 本體）與 M 列（機構件）不會出現在 SMT 的 BOM／CPL，只要列出，不算差異。\n"
+            "- 差異結果寫進本關報告的獨立一節（每筆：位號／欄位／基準值／匯出值／判定）；沒有差異也要寫出比對了幾筆。\n")
+
+
 def _step_file(project: str, stem: str, ext: str) -> str:
     """Project-relative path of a G3 step file in 03_pcb/drafts/: the newest
     existing version of the stem, else a new v0.1 with today's date."""
@@ -2918,6 +3352,22 @@ def build_gate_request(project: str, gate: str) -> dict:
         for sp in steps:
             seen += [p for p in sp["produces"] if p not in seen]
         produces = seen + [p for p in produces if p not in seen]
+    # 2026-12-26 (owner): the cumulative BOM is a deliverable of G1..G4.
+    bom = gate_bom_paths(project, gate)
+    bom_prompt = gate_bom_prompt(project, gate)
+    if bom:
+        if steps:
+            last = steps[-1]
+            if bom["cur"] not in last["produces"]:
+                last["produces"].insert(max(len(last["produces"]) - 1, 0), bom["cur"])
+            last["prompt"] += bom_prompt
+            last.setdefault("checks", []).append(
+                {"file": bom["cur"], "bom_gate": gate, "bom_prev": bom["prev"], "bom_netlist": bom["netlist"]})
+        if bom["cur"] not in produces:
+            if steps:  # keep the final report last
+                produces.insert(max(len(produces) - 1, 0), bom["cur"])
+            else:
+                produces.append(bom["cur"])
     work = (f"【這一棒只做 {gate} 的交付物，不要做其他關卡或角色的工作】\n\n"
             f"這一關要回答的問題：{meaning}\n"
             f"專案：{project}\n"
@@ -2934,6 +3384,10 @@ def build_gate_request(project: str, gate: str) -> dict:
     # (the agent's own output file and the downloaded datasheets), so
     # the baton is told to transcribe, not to search.
     work += GATE_WORK_EXTRA.get(gate, "")
+    if bom and not steps:
+        work += bom_prompt
+    if gate == "G5":
+        work += g5_bom_prompt(project)
     # 2026-12-23 00:10: the gate request did NOT carry the owner's
     # rulings or the QA reasons. The redo (baton mode) request did, but
     # the regular gate request - the one that actually runs - did not.

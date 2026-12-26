@@ -100,7 +100,9 @@ def test_the_live_request_file_has_the_rulings():
 def test_the_request_still_points_at_the_two_real_deliverables():
     q = qc.build_gate_request("barcode-scanner-ms7a37", "G1")
     prods = q["stages"][0]["produces"]
-    assert len(prods) == 2
-    for p in prods:
+    # 2026-12-26 (owner): plus the first BOM, appended after the two documents
+    assert len(prods) == 3
+    assert "/01_research/drafts/bom_g1_" in prods[2] and prods[2].endswith(".csv"), prods[2]
+    for p in prods[:2]:
         assert p.endswith("g1_part_selection_v0.1_20261221.md") or \
                p.endswith("g1_circuit_architecture_v0.1_20261221.md"), p

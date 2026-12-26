@@ -1,0 +1,945 @@
+{
+  "archived": [
+    {
+      "id": "deleted_20261220",
+      "category": "obsolete",
+      "reason": "已封存（保留作稽核）",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/deleted_20261220",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/deleted_20261220/runs"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "category": "obsolete",
+      "reason": "已封存（保留作稽核）",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/flash",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/flash/runs"
+        }
+      ]
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g0",
+      "category": "completed",
+      "reason": "最後狀態：running；已非待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g0.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g0/request.json",
+          "note": "2026-12-24 re-shelved; the record still pointed at the old shelf"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g0.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g0/state.json",
+          "note": "2026-12-24 re-shelved; the record still pointed at the old shelf"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g0.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g0/runner.log",
+          "note": "2026-12-24 re-shelved; the record still pointed at the old shelf"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g0",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g0/runs",
+          "note": "2026-12-24 re-shelved; the record still pointed at the old shelf"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g0__G0.used2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g0/answers/gate-barcode-scanner-ms7a37-g0__G0.used2.json",
+          "note": "2026-12-24 re-shelved; the record still pointed at the old shelf"
+        }
+      ],
+      "reshelved_at": "2026-12-24 10:37:06"
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g1",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g1__G1.used2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g1/answers/gate-barcode-scanner-ms7a37-g1__G1.used2.json"
+        }
+      ]
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g2",
+      "category": "completed",
+      "reason": "關卡 G2 已於 GATES.md 正式批准（完成並通過檢驗）",
+      "moved_at": "2026-12-26 17:16:54",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g2/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g2.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g2/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g2.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g2/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g2/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g2__G2.used2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g2/answers/gate-barcode-scanner-ms7a37-g2__G2.used2.json"
+        }
+      ]
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g3",
+      "category": "completed",
+      "reason": "關卡 G3 已於 GATES.md 正式批准（完成並通過檢驗）",
+      "moved_at": "2026-12-26 17:16:54",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g3.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g3/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g3/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g3/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g3/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g3__G3.used2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g3/answers/gate-barcode-scanner-ms7a37-g3__G3.used2.json"
+        }
+      ]
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g3__try1_20261224",
+      "category": "obsolete",
+      "reason": "G3 第 1 次執行失敗（G3-work-1 30 分逾時，produces 指向 03_pcb/ 角色不可寫；報告仍為骨架）。保留原樣，改用分棒重跑。",
+      "moved_at": "2026-12-24 23:11:41",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g3.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g3",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/runs"
+        },
+        {
+          "copied": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g3_G3_plan.md",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/project_snapshot/logs/dispatch/queue_gate-barcode-scanner-ms7a37-g3_G3_plan.md"
+        },
+        {
+          "copied": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_v0.1_20261224.md",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/project_snapshot/03_pcb/drafts/pcb_v0.1_20261224.md"
+        },
+        {
+          "copied": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_parity_v0.1_20261224.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/project_snapshot/03_pcb/drafts/pcb_parity_v0.1_20261224.json"
+        },
+        {
+          "copied": "/home/alex_chiang/ai-electronics-ms7a37/projects/barcode-scanner-ms7a37/03_pcb/drafts/pcb_outline_v0.1_20261224.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-barcode-scanner-ms7a37-g3__try1_20261224/project_snapshot/03_pcb/drafts/pcb_outline_v0.1_20261224.json"
+        }
+      ],
+      "original_id": "gate-barcode-scanner-ms7a37-g3"
+    },
+    {
+      "id": "gate-barcode-scanner-ms7a37-g4",
+      "category": "completed",
+      "reason": "關卡 G4 已於 GATES.md 正式批准（完成並通過檢驗）",
+      "moved_at": "2026-12-26 17:16:54",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/gate-barcode-scanner-ms7a37-g4.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g4.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g4.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-barcode-scanner-ms7a37-g4",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g4__G4.used2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/answers/gate-barcode-scanner-ms7a37-g4__G4.used2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/answers/gate-barcode-scanner-ms7a37-g4__G4.used4.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/gate-barcode-scanner-ms7a37-g4/answers/gate-barcode-scanner-ms7a37-g4__G4.used4.json"
+        }
+      ]
+    },
+    {
+      "id": "gate-esp32s3-barcode-scanner-g0",
+      "category": "obsolete",
+      "reason": "已封存（保留作稽核）",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/gate-esp32s3-barcode-scanner-g0",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/gate-esp32s3-barcode-scanner-g0/runner.log"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-bom-backfill-1",
+      "category": "completed",
+      "reason": "佇列已完成並通過檢驗",
+      "moved_at": "2026-12-26 17:16:54",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-bom-backfill-1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-bom-backfill-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-bom-backfill-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-bom-backfill-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g1_qa1_1798268963.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g1_qa1_1798268963.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g1_qa2_1798269393.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g1_qa2_1798269393.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g2_qa1_1798269934.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g2_qa1_1798269934.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g2_qa1_1798273367.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g2_qa1_1798273367.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g3_qa1_1798274061.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g3_qa1_1798274061.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g3_qa1_1798274366_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g3_qa1_1798274366_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g3_qa2_1798274841.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g3_qa2_1798274841.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g3_qa2_1798274946_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g3_qa2_1798274946_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g4_qa1_1798275563.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g4_qa1_1798275563.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-bom-backfill-1__bom-g4_qa1_1798275743_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-bom-backfill-1/qa/ms7a37-bom-backfill-1__bom-g4_qa1_1798275743_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-bom-parts-1",
+      "category": "obsolete",
+      "reason": "料號匯入試跑，產出為佔位內容，未採納",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-bom-parts-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-bom-parts-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-bom-parts-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-bom-parts-1/qa/ms7a37-bom-parts-1__bom-parts_qa1_1797692066.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-ds-migrate-1",
+      "category": "obsolete",
+      "reason": "資料遷移試跑，產出為佔位內容，未採納",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-ds-migrate-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-ds-migrate-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-ds-migrate-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-ds-migrate-1/qa/ms7a37-ds-migrate-1__ds-migrate_qa1_1797690542.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-fw-build-1",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-fw-build-1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-build-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-build-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-build-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797747655.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797747655.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797757700.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797757700.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797757777_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/qa/ms7a37-fw-build-1__fw-build-check_qa1_1797757777_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-fw-build-1__fw-build-check_qa2_1797757973.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/qa/ms7a37-fw-build-1__fw-build-check_qa2_1797757973.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-fw-build-1__fw-build-check_qa2_1797758046_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-build-1/qa/ms7a37-fw-build-1__fw-build-check_qa2_1797758046_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-fw-restore-1",
+      "category": "obsolete",
+      "reason": "韌體工作區還原嘗試（來源路徑寫錯），已由 fw-restore-2 完成",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-restore-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-fw-restore-1/runs"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-fw-restore-2",
+      "category": "completed",
+      "reason": "韌體工作區還原，已完成並通過",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-restore-2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-restore-2/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-restore-2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-restore-2/qa/ms7a37-fw-restore-2__fw-restore_qa1_1797686260.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-fw-restore-2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-fw-restore-2/qa/ms7a37-fw-restore-2__fw-restore_qa1_1797686308_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z1-1a",
+      "category": "obsolete",
+      "reason": "畫出錯誤的雙電感版本，拓撲錯誤，已由 1a-fix 取代",
+      "moved_at": "2026-12-24 10:38:47",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/ms7a37-g2-z1-1a__g2-z1-power_qa1_1798015896.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/qa/ms7a37-g2-z1-1a__g2-z1-power_qa1_1798015896.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/ms7a37-g2-z1-1a__g2-z1-power_qa1_1798016113_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/qa/ms7a37-g2-z1-1a__g2-z1-power_qa1_1798016113_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/ms7a37-g2-z1-1a__g2-z1-power_qa2_1798017551.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/qa/ms7a37-g2-z1-1a__g2-z1-power_qa2_1798017551.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/ms7a37-g2-z1-1a__g2-z1-power_qa2_1798017895_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/qa/ms7a37-g2-z1-1a__g2-z1-power_qa2_1798017895_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/request.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/01_g2-z1-power.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/01_g2-z1-power.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/01_g2-z1-power.output.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/01_g2-z1-power.output.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/01_g2-z1-power.prompt.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/01_g2-z1-power.prompt.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/02_g2-z1-power-qa-1.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/02_g2-z1-power-qa-1.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/02_g2-z1-power-qa-1.output.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/02_g2-z1-power-qa-1.output.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/02_g2-z1-power-qa-1.prompt.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/02_g2-z1-power-qa-1.prompt.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/03_g2-z1-power-qa-1r.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/03_g2-z1-power-qa-1r.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/03_g2-z1-power-qa-1r.output.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/03_g2-z1-power-qa-1r.output.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/03_g2-z1-power-qa-1r.prompt.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/03_g2-z1-power-qa-1r.prompt.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/04_g2-z1-power-qa-2.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/04_g2-z1-power-qa-2.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/04_g2-z1-power-qa-2.output.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/04_g2-z1-power-qa-2.output.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/04_g2-z1-power-qa-2.prompt.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/04_g2-z1-power-qa-2.prompt.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/05_g2-z1-power-qa-2r.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/05_g2-z1-power-qa-2r.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/05_g2-z1-power-qa-2r.output.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/05_g2-z1-power-qa-2r.output.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/05_g2-z1-power-qa-2r.prompt.txt",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/runs/05_g2-z1-power-qa-2r.prompt.txt"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a/state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a/state.json"
+        }
+      ],
+      "backfilled": true
+    },
+    {
+      "id": "ms7a37-g2-z1-1a-fix",
+      "category": "obsolete",
+      "reason": "修正版補檔棒，因 max_turns 用盡而失敗；已由 1a-fix2 完成",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z1-1a-fix.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a-fix/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a-fix/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a-fix/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-g2-z1-1a-fix/runs"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z1-1a-fix2",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z1-1a-fix2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z1-1a-fix2/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix2.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z1-1a-fix2/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix2.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z1-1a-fix2/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z1-1a-fix2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z1-1a-fix2/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z1-1a-fix2__g2-z1-evidence-backfill_qa1_1798040071.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z1-1a-fix2/qa/ms7a37-g2-z1-1a-fix2__g2-z1-evidence-backfill_qa1_1798040071.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z2-1b",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z2-1b.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z2-1b.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z2-1b.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z2-1b",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z2-1b__g2-z2-mcu_qa1_1798022966.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/qa/ms7a37-g2-z2-1b__g2-z2-mcu_qa1_1798022966.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z2-1b__g2-z2-mcu_qa1_1798023538_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z2-1b/qa/ms7a37-g2-z2-1b__g2-z2-mcu_qa1_1798023538_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z3z4-2",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z3z4-2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z3z4-2.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z3z4-2.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z3z4-2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z3z4-2__g2-z3z4-batch2_qa1_1798041089.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/qa/ms7a37-g2-z3z4-2__g2-z3z4-batch2_qa1_1798041089.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z3z4-2__g2-z3z4-batch2_qa1_1798041303_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z3z4-2/qa/ms7a37-g2-z3z4-2__g2-z3z4-batch2_qa1_1798041303_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z5z6-3",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z5z6-3.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z5z6-3/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z5z6-3.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z5z6-3/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z5z6-3.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z5z6-3/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z5z6-3",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z5z6-3/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z5z6-3__g2-z5z6-batch3_qa1_1798044120.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z5z6-3/qa/ms7a37-g2-z5z6-3__g2-z5z6-batch3_qa1_1798044120.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-g2-z7p1-4",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-g2-z7p1-4.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z7p1-4/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z7p1-4.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z7p1-4/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z7p1-4.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z7p1-4/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-g2-z7p1-4",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z7p1-4/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-g2-z7p1-4__g2-z7p1-batch4_qa1_1798052411.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-g2-z7p1-4/qa/ms7a37-g2-z7p1-4__g2-z7p1-batch4_qa1_1798052411.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-guardtest-1",
+      "category": "obsolete",
+      "reason": "防護機制自我測試，不是待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-guardtest-1__guard-fake_qa1_1797753883.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-1/qa/ms7a37-guardtest-1__guard-fake_qa1_1797753883.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-guardtest-1__guard-fake_qa1_1797753893_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-1/qa/ms7a37-guardtest-1__guard-fake_qa1_1797753893_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-guardtest-2",
+      "category": "obsolete",
+      "reason": "防護機制自我測試，不是待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-2.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-2/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-2",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-2/runs"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-guardtest-3",
+      "category": "obsolete",
+      "reason": "防護機制自我測試，不是待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-3.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-3/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-guardtest-3",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-guardtest-3/runs"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-lib-split-1",
+      "category": "obsolete",
+      "reason": "PostgreSQL 模組拆分試跑，全部 rollback，未寫入；正式 apply 另棒待老闆核准",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-lib-split-1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-lib-split-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-lib-split-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-lib-split-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-lib-split-1__lib-split_qa1_1798001359.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/qa/ms7a37-lib-split-1__lib-split_qa1_1798001359.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-lib-split-1__lib-split_qa1_1798001905_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/qa/ms7a37-lib-split-1__lib-split_qa1_1798001905_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-lib-split-1__lib-split_qa2_1798002423.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/qa/ms7a37-lib-split-1__lib-split_qa2_1798002423.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-lib-split-1__lib-split_qa2_1798002735_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-lib-split-1/qa/ms7a37-lib-split-1__lib-split_qa2_1798002735_r2.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-parts-qa-only-1",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-parts-qa-only-1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-qa-only-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-qa-only-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-qa-only-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-qa-only-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-qa-only-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-qa-only-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-qa-only-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-qa-only-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-qa-only-1/qa/ms7a37-parts-qa-only-1.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-parts-verify-1",
+      "category": "completed",
+      "reason": "已完成並通過檢驗",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/ms7a37-parts-verify-1.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-verify-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-verify-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-parts-verify-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797769300.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797769300.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772632.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772632.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772681_r2.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772681_r2.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772866.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/completed/ms7a37-parts-verify-1/qa/ms7a37-parts-verify-1__parts-verify_qa1_1797772866.json"
+        }
+      ]
+    },
+    {
+      "id": "ms7a37-smoke-1",
+      "category": "obsolete",
+      "reason": "流程煙霧測試，不是正式工作",
+      "moved_at": "2026-12-24 10:38:47",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1/request.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/request.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1/state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/qa/ms7a37-smoke-1__rd-smoke_qa1_1797643832.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ms7a37-smoke-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ms7a37-smoke-1/qa/ms7a37-smoke-1__rd-smoke_qa1_1797748782.json"
+        }
+      ],
+      "backfilled": true
+    },
+    {
+      "id": "push_instructions_20261220",
+      "category": "obsolete",
+      "reason": "首次 git push 的執行步驟說明；push 早已完成（遠端 main 已同步）",
+      "moved_at": "2026-12-26 17:16:54",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/requests/push_instructions_20261220.md",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/push_instructions_20261220/push_instructions_20261220.md"
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "category": "obsolete",
+      "reason": "已封存（保留作稽核）",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/smoke",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/smoke/runs"
+        }
+      ]
+    },
+    {
+      "id": "unit-test-failed-request",
+      "category": "obsolete",
+      "reason": "單元測試用的失敗請求樣本，不是待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/unit-test-failed-request.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/unit-test-failed-request/state.json"
+        }
+      ]
+    },
+    {
+      "id": "ws-api-trial-1",
+      "category": "obsolete",
+      "reason": "API 通道試跑，不是待做工作",
+      "moved_at": "2026-12-24 10:35:10",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-api-trial-1.state.json",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-api-trial-1/state.json"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-api-trial-1.runner.log",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-api-trial-1/runner.log"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-api-trial-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-api-trial-1/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-api-trial-1",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-api-trial-1/request.json"
+        }
+      ]
+    },
+    {
+      "id": "ws-apidoc-trial",
+      "category": "obsolete",
+      "reason": "已封存（保留作稽核）",
+      "moved_at": "2026-12-24 11:05:32",
+      "files": [
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-apidoc-trial",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-apidoc-trial/runs"
+        },
+        {
+          "from": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/ws-apidoc-trial",
+          "to": "/home/alex_chiang/ai-electronics-ms7a37/logs/queue/archive/obsolete/ws-apidoc-trial/request.json"
+        }
+      ]
+    }
+  ]
+}

@@ -66,8 +66,14 @@ def monkeypatch_module():
 
 
 def test_the_request_targets_the_two_skeletons_that_exist(req):
-    """Not a new file name - the file QA actually judged."""
-    assert req["stages"][0]["produces"] == G1_SKELETONS
+    """Not a new file name - the file QA actually judged.
+
+    2026-12-26 (owner): G1 also hands over the first BOM (bom_g1_*.csv),
+    appended after the two documents.
+    """
+    prods = req["stages"][0]["produces"]
+    assert prods[:2] == G1_SKELETONS
+    assert len(prods) == 3 and "/01_research/drafts/bom_g1_" in prods[2] and prods[2].endswith(".csv")
 
 
 def test_the_baton_is_told_to_transcribe_not_to_research(req):
