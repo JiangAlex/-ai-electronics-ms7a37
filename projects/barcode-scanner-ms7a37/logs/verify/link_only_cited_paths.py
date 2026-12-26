@@ -48,6 +48,10 @@ def cited_paths() -> set[str]:
     for f in list(PROJ.rglob("*.md")) + list(PROJ.rglob("*.json")):
         if "/logs/verify/" in str(f) or "/logs/worklog/" in str(f):
             continue
+        # The archive MANIFEST copy is a move record; its paths point
+        # inside the archive and are not references to a live file.
+        if f.name.startswith("queue_archive_MANIFEST"):
+            continue
         try:
             txt = f.read_text(encoding="utf-8", errors="ignore")
         except Exception:
@@ -138,12 +142,16 @@ def main() -> int:
     # remove the now-empty real directories that only held links.
     # The shared work directories (answers/, pending/, questions/, qa/)
     # are NOT removed: the tools write into them without creating them
-    # first, so removing them would break the next run.
+    # first, so removing them would break the next run.  The archive is
+    # NOT touched either: an archived item may legitimately be an empty
+    # folder (flash, smoke), and the MANIFEST records it.
     KEEP_DIRS = {"answers", "pending", "questions", "qa", "archive",
                  "requests"}
     for p in sorted(Q.rglob("*"), reverse=True):
         if p.is_dir() and not p.is_symlink() and p != Q:
             if p.name in KEEP_DIRS or p.parent.name in KEEP_DIRS:
+                continue
+            if "archive" in p.relative_to(Q).parts:
                 continue
             try:
                 if not any(p.iterdir()):

@@ -27,6 +27,11 @@ cited: dict[str, list[str]] = {}
 for f in list(PROJ.rglob("*.md")) + list(PROJ.rglob("*.json")):
     if "/logs/verify/" in str(f) or "/logs/worklog/" in str(f):
         continue
+    # The archive MANIFEST copy is a move record: its paths are the
+    # "from -> to" of the tidy-up, i.e. paths inside the archive.  They
+    # are not references to a live file.
+    if f.name.startswith("queue_archive_MANIFEST"):
+        continue
     try:
         txt = f.read_text(encoding="utf-8", errors="ignore")
     except Exception:
