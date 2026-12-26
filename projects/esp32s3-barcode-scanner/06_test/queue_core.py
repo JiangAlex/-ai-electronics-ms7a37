@@ -664,48 +664,48 @@ GATE_WORK_EXTRA = {
         "   ★ 例外：**這一輪是同檔修訂**——本關的 produces 就是\n"
         "   `04_mechanical/drafts/mechanical_v0.1_20261226.md`，QA 要的是直接改它的\n"
         "   第 62 行與第 507 行。請**就地改同一個檔案**（另存新檔名會讓 produces 檢查失敗）。\n"
-        "\n【★ 第 5 輪：落實老闆 5 題裁示（2026-12-26 PM）】\n"
-        "老闆已於 2026-12-26 09:16 經 8766 網頁答覆 G4 的 5 題，答案已落檔\n"
-        "  DECISIONS.md D-043～D-047；logs/owner_rulings.jsonl 第 9～13 筆；\n"
-        "  logs/answers/gate-barcode-scanner-ms7a37-g4__G4.json（老闆原話）\n"
-        "PM 第 2 次驗收判定＝fail（交付物尚未反映裁示），補件項 P-1～P-8。\n"
-        "**這一輪不要重建模、不要重寫整份報告，只把那五題落實到交付物。**\n"
+        "\n【★ 第 6 輪：落實老闆第 6 題裁示 D-048（2026-12-26 PM）】\n"
+        "老闆已答完 G4 全部 6 題。第 6 題 Q-G4-6 已落檔：\n"
+        "  DECISIONS.md 第 54 列 **D-048**（logs/owner_rulings.jsonl 第 14 筆）；\n"
+        "  老闆原文：「(b) 握持段上緣：鍵孔置於握持段頂端（外殼座標約 Y 85–90.5 區段、\n"
+        "  手指自然落點），與面板頭部段分離，較不影響頭部視線；但與掃碼窗距離較遠、\n"
+        "  操作需移拇指」。\n"
+        "裁示範圍：**只裁示孔位的「區段」（握持段上緣 Y 85–90.5）**，\n"
+        "**未指定孔徑與 X 座標**（由 mechanical 於下一版 .scad 決定）。\n"
+        "PM 第 4 次驗收判定＝fail（交付物尚未反映 D-048），補件項 P-1～P-8。\n"
+        "**這一輪不要重建模、不要重寫整份報告、不要改任何幾何**，只把 D-048 落實到交付物。\n"
         "完整指示（含行號、不可動的數值、驗收條件）：\n"
-        "  projects/barcode-scanner-ms7a37/logs/dispatch/g4_d043_d047_apply_instruction_20251226.md\n"
+        "  projects/barcode-scanner-ms7a37/logs/dispatch/g4_d048_apply_instruction_20251226.md\n"
         "**動手前先讀完那一份**。摘要：\n"
-        "① D-043：D-027 採案 (b) 電池改位（電芯置手柄段內電芯區，與 PCB 區以 0.8 mm 筋板分隔），\n"
-        "   板框維持 49.9×69.0 mm、不須 PCB 全面重擺重布，接受已建模之總長 171.0 mm。\n"
-        "   §2 第 68／89 行的「本關不自行裁示」「待老闆裁示」要改成已裁示。\n"
-        "② D-044：禁布區左界 16.000 → 16.100 mm（由 pcb 角色於 D-040 同批改 spec 並重量，本關不代改）。\n"
-        "③ D-045：增列一顆實體掃描鍵直接拉到 SCAN_TRIG（須 rd／pcb 改網表並回頭對應 G2）。\n"
-        "   ★ 掃描鍵孔位置老闆尚未指定 → **本關不得自行開孔**，但要在開孔表加一行\n"
-        "   「掃描鍵孔——待補，位置待老闆指定」，並在 §9 新增該待補項。\n"
-        "   ★ 同時更正 §7.1：規格書 §4.7 第 116 行明列「掃描鍵（實體）」，§11 L2 第 271 行載\n"
-        "   觸控硬體不通、既有韌體只能以 BOOT 單鍵操作 → 「沿用觸控」不是待裁，是與已裁示規格不符。\n"
-        "④ D-046：IP54 不列為第一版目標，現況不得宣稱任何 IP 等級，密封件設計不列入本版範圍。\n"
-        "⑤ D-047：定位孔採 49.9×69.0 板四角 NPTH Ø3.2，板本地 (6,6)(43.9,6)(6,63)(43.9,63)，\n"
-        "   外殼螺柱同步調整，待 pcb 角色寫入 spec 之 holes 欄。\n"
-        "   ★ 更正「孔距 41×60 mm」：規格書 §8.1 之 H1／H2 為同排兩孔（X 距離 41.0 mm、Y 0），\n"
-        "   「41×60 mm」是權威站 D-147 的**四孔**間距，不可套在這兩顆孔上。\n"
-        "補件項逐項（P-1～P-8，完整內容見指示檔 §3）：\n"
-        "  P-1 D-043 電芯採案 (b) 與總長 171.0 mm 落實 → §2 第 68／89 行、§9、§10\n"
-        "  P-2 D-044 禁布區左界 16.100 mm 落實 → §6.3 第 301 行、§9 U-21\n"
-        "  P-3 D-045 實體掃描鍵落實＋更正「沿用觸控」與規格書 §4.7／§11 L2 之衝突\n"
-        "     → §6.1 開孔表（列待補）、§7.1 第 343 行、§7.2 第 350 行、§9\n"
-        "  P-4 D-046 IP54 不列為第一版目標落實 → §6.4 第 307–326 行、§9 U-27\n"
-        "  P-5 D-047 定位孔 49.9×69.0 板四角 NPTH Ø3.2 落實＋更正「孔距 41×60 mm」誤植\n"
-        "     → §9 U-30 第 400 行、§13.2 第 609–615 行\n"
-        "  P-6 §9 未解清單同步（已裁示者標決策編號；新增「已裁示但尚未執行」待辦列）\n"
-        "  P-7 §10 新增 D-043～D-047 五列一致性檢查（D-027 列改為「符合」）\n"
-        "  P-8 §0／§12.4／§13 摘要與修訂紀錄同步\n"
-        "  P-9 `00_requirements/INTERFACES.md` 交接表同步（板框列仍寫「待老闆裁示（Q-G4-5）」\n"
-        "     且載 D-027 案 (a) 52×84 孔位 → 改為 D-047 之 49.9×69.0；同列「孔距 41×60」誤植一併更正）\n"
-        "  P-10 交付摘要與修訂紀錄同步\n"
-        "另外：§9 未解清單同步（P-6）、§10 新增 D-043～D-047 五列一致性檢查（P-7）、\n"
-        "§0／§12.4／§13 摘要與修訂紀錄同步（P-8）。\n"
-        "**不要動（本關不可自行改動之數值，不因裁示而變）**：\n"
-        "  外殼 v0.6 幾何：handle_l 92.0／handle_w 57.0／cell_zone_d 10.4／head_l 79.0\n"
-        "  → 總長 171.0 mm、厚 26.586 mm；\n"
+        "① §6.1 開孔表待補列（第 282 行）：位置欄改為「握持段上緣（外殼座標約\n"
+        "   Y 85–90.5 區段、手指自然落點）」；對位基準欄補 D-048；狀態欄改為\n"
+        "   「位置已由 D-048 裁示（2026-12-26）；孔徑與 X 座標由 mechanical 於下一版\n"
+        "   .scad 決定；本關不得自行開孔（v0.6 幾何不得在本輪改動）」。\n"
+        "② §7.1 第 346 行、§7.2 第 353 行：「位置未經老闆指定」「孔位待補——位置待\n"
+        "   老闆指定」改為「孔位已由 D-048 裁示（握持段上緣 Y 85–90.5）」；\n"
+        "   §7.1 末句「需老闆裁示＝是（位置）」→「否（位置已由 D-048 裁示）」。\n"
+        "③ §9 U-28（第 401 行）：原因欄補「孔位已由 D-048 裁示（握持段上緣 Y 85–90.5）」；\n"
+        "   「是否需老闆裁示」欄由「是（位置）」→「否（位置已由 D-048 裁示）」。\n"
+        "④ §9.1 第 419 行待辦：位置已由 D-048 裁示；決策欄改 D-045／D-048；\n"
+        "   承擔者改為 mechanical。\n"
+        "⑤ §10 一致性表（第 427～461 行）新增 D-048 一列（判定「符合」）。\n"
+        "⑥ §0 第 13 行修訂紀錄、§12.4 第 613／618 行、§13 第 646 行：三處\n"
+        "   「僅剩一題待老闆裁示：掃描鍵孔位置」→「Q-G4-6 已答覆並落檔 D-048；\n"
+        "   本關目前無待老闆裁示題目」；§0 修訂紀錄新增一列並聲明本輪未重新建模。\n"
+        "⑦ P-7：交付物須載明 D-048 孔位的幾何前提（PM 獨立複核所得，供下一版 .scad 用，\n"
+        "   **不擴大裁示範圍**）：電芯占 Y 4.5–86.5／Z 14.686–24.686、前壁內表面\n"
+        "   Z 25.086（僅 0.400 mm 餘隙）→ 孔位宜落 Y 86.5–90.5；49.9×69.0 板只占\n"
+        "   Y 10.5–79.5 → 孔位在板緣外 5.5–11.0 mm，鍵體安裝／傳動方式須與 rd／pcb 協調。\n"
+        "⑧ P-8：§9.1 第 418 行（D-045 網表列）補註鍵體落點須與 D-048 孔位協調。\n"
+        "\n【D-043～D-047 仍然有效，不要回退】\n"
+        "D-043 電池改位（總長 171.0 mm）／D-044 禁布區左界 16.100 mm／\n"
+        "D-045 增列實體掃描鍵拉到 SCAN_TRIG／D-046 IP54 不列為目標／\n"
+        "D-047 定位孔 49.9×69.0 板四角 NPTH Ø3.2。\n"
+        "★ 掃描鍵孔位置**已由 D-048 裁示** → 本關**仍不得自行開孔**（D-048 未指定孔徑與\n"
+        "   X 座標），但開孔表的待補列要改成「位置已裁示、孔徑待下一版 .scad 決定」。\n"
+        "\n【不要動（本關不可自行改動之數值，不因 D-048 而變）】\n"
+        "  外殼 v0.6 幾何：handle_l 92.0／handle_w 57.0／rib_t 0.8／cell_zone_d 10.4／\n"
+        "  head_l 79.0 → 總長 171.0 mm、總寬 76.6 mm、厚 26.586 mm；\n"
         "  五項干涉量測 0.0／0.0／0.0／0.0／0.001 mm³；\n"
         "  體積 56 949.18 mm³；未封堵面積 2749.86 mm²；總重 207.92 g；\n"
         "  負向對照 1884.949 mm³。\n"
@@ -725,6 +725,17 @@ GATE_WORK_EXTRA = {
         "與 (b) 行號寫法（「第 14–22 行」「L14–22」「:15」）。"
         "只有「交付物 1 第 14–22 行」這種寫法**不算**（沒有絕對路徑）。\n"
         "4. 交付物有問題就照實判 fail 並列 reasons，不要為了讓關卡通過而放水。\n"
+        "5. **2026-12-26 老闆已答完 6 題，第 6 題落檔為 D-048** —— 請在檢查交付物時\n"
+        "   **逐條比對 D-048 是否已落實**：\n"
+        "   (a) 交付物全文 `D-048` 命中 ≥ 3 處（§6.1 開孔表、§9 U-28、§9.1 待辦、\n"
+        "       §10 一致性表至少其一以上）；\n"
+        "   (b) 交付物**不得再出現**「位置待老闆指定」「未經老闆指定」\n"
+        "       「孔位待補——位置待老闆指定」「僅剩一題待老闆裁示」；\n"
+        "   (c) §9 U-28 的「是否需老闆裁示」欄須為「否（位置已由 D-048 裁示）」；\n"
+        "   (d) §10 一致性表須有 D-048 一列；\n"
+        "   (e) ★ 交付物仍不得自行開孔、不得推算孔徑（D-048 只裁示孔位區段）；\n"
+        "       也不得改動 v0.6 幾何與下列數值（總長 171.0／總寬 76.6／總厚 26.586、\n"
+        "       五項干涉量測、體積 56 949.18 mm³、未封堵面積 2749.86 mm²、總重 207.92 g）。\n"
     ),
 }
 
@@ -4108,8 +4119,29 @@ def reopen_gate_for_another_fix_round(name: str) -> str:
     (relay_queue.py:1275 keeps "stage" from the old state).
 
     It only does this when the queue is really waiting for the owner
-    AND the last review was a QA fail. A queue waiting for an answer,
-    or one that is done or running, is left alone.
+    AND the last review was a fail that the owner role can act on.  A
+    queue waiting for an answer, or one that is done or running, is
+    left alone.
+
+    2026-12-26 (PM): the same trap exists for a PM verdict.  relay_queue.py
+    stops a gate whose PM review failed MAX_RETURNS times with
+    status="waiting_owner" and LEAVES THE PHASE AT "review" (relay_queue.py:
+    1320-1325).  Pressing the button again then re-runs the PM review baton
+    on the very same deliverable, gets the same verdict, and stops again -
+    the owner role never sees the reasons and can never fix anything.
+
+    G4 hit exactly this: PM review 4 failed with 15 reasons (D-048 not
+    reflected in the deliverable), the queue stopped waiting for the owner,
+    and the deliverable was never handed back to ms7a37-ceo.
+
+    So a PM fail now resets the phase to "work" as well.  The PM's reasons
+    are what the work baton gets (relay_queue.py:1168-1174 reads the last
+    review's reasons and who said them), so the owner role is handed the
+    list of things to fix.
+
+    A PM review record has no "by" key (relay_queue.py:1302 writes
+    {"n", "result", "reasons"}), while a QA record has "by": "QA".  That is
+    how a PM fail is told apart from a QA fail here.
     """
     sf = state_path(name)
     if not sf.exists():
@@ -4121,11 +4153,20 @@ def reopen_gate_for_another_fix_round(name: str) -> str:
     if st.get("status") != "waiting_owner":
         return ""
     stage = st.get("stage") or {}
-    if stage.get("phase") != "qa":
-        return ""
     revs = stage.get("reviews") or []
     last_fail = next((r for r in reversed(revs) if r.get("result") == "fail"), None)
-    if not last_fail or last_fail.get("by") != "QA":
+    if not last_fail:
+        return ""
+    by_qa = last_fail.get("by") == "QA"
+    # phase "qa" + QA fail: the classic stuck case (handled since 2026-12-22)
+    # phase "review" + PM fail: the same trap, one phase later (2026-12-26)
+    if stage.get("phase") == "qa":
+        if not by_qa:
+            return ""
+    elif stage.get("phase") == "review":
+        if by_qa:
+            return ""
+    else:
         return ""
     stage["phase"] = "work"
     stage["attempt"] = 0
@@ -4134,8 +4175,10 @@ def reopen_gate_for_another_fix_round(name: str) -> str:
         sf.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     except Exception as e:
         return f"❌ 無法重設 state：{type(e).__name__}"
-    return (f"ℹ️ 已把 {name} 退回「產出」階段（QA 退回次數用盡，負責角色需再修一輪）。"
-            f"本次修改依據：{last_fail.get('report') or 'QA 報告'}")
+    who = "QA" if by_qa else "PM"
+    src = last_fail.get("report") or (f"{who} 第 {last_fail.get('n')} 次驗收理由")
+    return (f"ℹ️ 已把 {name} 退回「產出」階段（{who} 退回次數用盡，負責角色需再修一輪）。"
+            f"本次修改依據：{src}")
 
 
 def start_gate(project: str, gate: str) -> str:

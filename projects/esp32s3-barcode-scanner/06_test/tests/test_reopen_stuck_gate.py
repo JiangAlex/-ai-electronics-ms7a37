@@ -76,6 +76,94 @@ def test_it_leaves_a_passed_queue_alone(tmp_path, monkeypatch):
     assert st["stage"]["phase"] == "qa"
 
 
+# 2026-12-26 (PM): the same trap exists one phase later.  When the PM's
+# own review fails MAX_RETURNS times, relay_queue.py returns
+# "waiting_owner" and LEAVES THE PHASE AT "review" (relay_queue.py:
+# 1320-1325).  Pressing the button again then re-runs the PM review
+# baton on the very same deliverable, gets the same verdict, and stops
+# again - the owner role never receives the PM's reasons and can never
+# fix anything.  G4 is stuck in exactly that state (PM review 4 failed
+# with 15 reasons: D-048 was not reflected in the deliverable).
+#
+# A PM review record has no "by" key (relay_queue.py:1302 writes
+# {"n", "result", "reasons"}); a QA record has "by": "QA".  That is how
+# the two are told apart here.
+
+
+def _write_pm_fail_state(tmp: pathlib.Path, **over):
+    st = {"name": "x", "mode": "stages", "status": "waiting_owner",
+          "stage": {"idx": 0, "phase": "review", "attempt": 9,
+                    "reviews": [{"n": 4, "result": "fail",
+                                 "reasons": ["交付物未反映 D-048",
+                                             "§6.1 開孔表仍寫位置待老闆指定"]}]},
+          "batons": []}
+    st.update(over)
+    p = tmp / "x.state.json"
+    p.write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
+    return p
+
+
+def test_it_reopens_a_queue_waiting_on_a_pm_fail(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path)
+    out = qc.reopen_gate_for_another_fix_round("x")
+    assert out, "應該回報已重設"
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert st["stage"]["phase"] == "work", \
+        "PM 退回也必須回到 work，負責角色才拿得到 PM 的理由"
+    assert st["stage"]["attempt"] == 0, "attempt 必須歸零"
+    assert st["status"] == "failed", "status 必須讓 runner 接手"
+    assert "PM" in out, "訊息要說明是 PM 退回，不是 QA"
+
+
+def test_the_pm_reasons_survive_the_reopen(tmp_path, monkeypatch):
+    """The work baton prompt is built from the last review's reasons."""
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path)
+    qc.reopen_gate_for_another_fix_round("x")
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    reasons = st["stage"]["reviews"][-1].get("reasons") or []
+    assert len(reasons) == 2, "PM 的理由不能被清掉"
+    assert any("D-048" in r for r in reasons)
+
+
+def test_it_leaves_a_qa_fail_at_the_review_phase_alone(tmp_path, monkeypatch):
+    """A QA verdict at "review" is not the PM's business to reset."""
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path,
+                         stage={"idx": 0, "phase": "review", "attempt": 9,
+                                "reviews": [{"n": 3, "by": "QA", "result": "fail",
+                                             "reasons": ["x"]}]})
+    assert qc.reopen_gate_for_another_fix_round("x") == ""
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert st["stage"]["phase"] == "review"
+    assert st["stage"]["attempt"] == 9
+
+
+def test_it_leaves_a_pm_fail_at_the_qa_phase_alone(tmp_path, monkeypatch):
+    """A PM verdict at "qa" is the wrong phase - leave it alone."""
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path,
+                         stage={"idx": 0, "phase": "qa", "attempt": 9,
+                                "reviews": [{"n": 4, "result": "fail",
+                                             "reasons": ["x"]}]})
+    assert qc.reopen_gate_for_another_fix_round("x") == ""
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert st["stage"]["phase"] == "qa"
+
+
+def test_it_leaves_a_finished_queue_alone(tmp_path, monkeypatch):
+    monkeypatch.setattr(qc, "STATE_DIR", tmp_path)
+    _write_pm_fail_state(tmp_path, status="done",
+                         stage={"idx": 0, "phase": "approve", "attempt": 1,
+                                "reviews": [{"n": 4, "result": "fail",
+                                             "reasons": ["x"]}]})
+    assert qc.reopen_gate_for_another_fix_round("x") == ""
+    st = json.loads((tmp_path / "x.state.json").read_text(encoding="utf-8"))
+    assert st["stage"]["phase"] == "approve"
+    assert st["status"] == "done"
+
+
 def test_the_real_g1_state_matches_what_the_fix_handles():
     """The real G1 state must be one the fix understands.
 
