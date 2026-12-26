@@ -77,11 +77,24 @@ NOT_TRANSIENT_PATTERNS = [
     re.compile(r"等你處理"),
 ]
 
+# 2026-12-26 (PM): an API-layer rate limit is a transport fault, and
+# the "沒有產出" clause the runner appends to it is a CONSEQUENCE of the
+# fault, not an independent real result. The baton never got to work.
+# So the rate limit is checked FIRST and wins over the not-transient
+# list - otherwise a 429 kills the queue with no retry.
+RATE_LIMIT_PATTERNS = [
+    re.compile(r"run\.failed .*\b429\b"),
+    re.compile(r"run\.failed .*rate limit"),
+    re.compile(r"run\.failed .*too many requests"),
+]
+
 
 def is_transient(note: str) -> bool:
     """True when the failure is an API-layer transient fault."""
     if not note:
         return False
+    if any(pat.search(note) for pat in RATE_LIMIT_PATTERNS):
+        return True
     for pat in NOT_TRANSIENT_PATTERNS:
         if pat.search(note):
             return False

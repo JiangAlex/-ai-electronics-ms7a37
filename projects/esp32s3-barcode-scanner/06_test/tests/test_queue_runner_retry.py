@@ -67,6 +67,28 @@ def test_a_real_result_wins_over_a_transient_looking_note():
     assert mod.is_transient(note) is False
 
 
+# 2026-12-26 (PM): the G4 review-2 baton died on HTTP 429 and the
+# runner classified it as a real result because it also said
+# "沒有產出" - so the queue stopped with no retry. A rate limit is a
+# transport fault: the baton never started working, so the missing
+# output is a consequence, not the real result.
+@pytest.mark.parametrize("note", [
+    "run.failed HTTP 429: Token Plan rate limit reached (2062)；沒有產出：/x/a.md",
+    "run.failed 429 Too Many Requests",
+    "run.failed rate limit exceeded",
+])
+def test_a_rate_limit_is_transient_even_with_the_missing_output_clause(note):
+    assert mod.is_transient(note) is True
+
+
+def test_a_real_result_is_still_not_transient():
+    """The fix must not turn every failure into a retry."""
+    assert mod.is_transient("沒有產出：/x/a.md") is False
+    assert mod.is_transient("產出是佔位內容：a.md（fake output）") is False
+    assert mod.is_transient("前置檔案不存在：/x/b.md") is False
+    assert mod.is_transient("") is False
+
+
 # --------------------------------------------------------------- state reading
 
 def test_failed_notes_collects_only_failed_batons(tmp_path, monkeypatch):
