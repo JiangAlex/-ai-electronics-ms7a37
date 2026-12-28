@@ -174,6 +174,19 @@ def gate_info(project: str, gate: str) -> dict:
         blockers.append("證據檔案找不到：" + "、".join(missing))
     if open_items:
         blockers.append("「待確認事項」還沒清空")
+    # 2026-12-26 (owner): a gate of a change in progress (logs/changes/CR-*) must hand in
+    # its change report before it can be approved again (change_tool.report_blocker).
+    try:
+        import change_tool
+        cb = change_tool.report_blocker(project, gate)
+    except ImportError:
+        # no change tool installed: only a problem if this project HAS change requests
+        cb = ("找不到 change_tool.py，但專案有變更單（logs/changes/），無法檢查變更報告"
+              if list((proj / "logs" / "changes").glob("CR-*.json")) else None)
+    except Exception as e:  # the change rule must not silently disappear
+        cb = f"變更單檢查失敗：{type(e).__name__}: {e}"
+    if cb:
+        blockers.append(cb)
     idx = GATES.index(gate)
     if idx > 0:
         prev = GATES[idx - 1]
@@ -411,11 +424,16 @@ def revoke(project: str, gate: str, via: str, evidence: dict | None = None) -> s
                   if k.startswith("telegram_") or k.startswith("web_")})
     log = proj / "logs" / "gate_approvals.jsonl"
     log.parent.mkdir(exist_ok=True)
+    # 2026-12-26: which change request (logs/changes/CR-*) this revoke belongs to
+    change_id = (evidence or {}).get("web_change") or (evidence or {}).get("change")
+    if change_id:
+        entry["change"] = change_id
     with log.open("a", encoding="utf-8") as f:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
-    commit = git_commit([gates_md, log], f"{project}: {gate} approval revoked by owner ({via})")
-    return (f"↩️ {project} 已撤銷批准：{'、'.join(entry['gates'])} 改回「待批准」（{OWNER}）\n"
-            f"commit：{commit}")
+    commit = git_commit([gates_md, log], f"{project}: {gate} approval revoked by owner ({via})"
+                        + (f" for {change_id}" if change_id else ""))
+    return (f"↩️ {project} 已撤銷批准：{'、'.join(entry['gates'])} 改回「待批准」（{OWNER}）"
+            + (f"（變更單 {change_id}）" if change_id else "") + f"\ncommit：{commit}")
 
 
 def notify_group(text: str) -> str:
@@ -541,6 +559,7 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("revoke")
     r.add_argument("project")
     r.add_argument("gate")
+    r.add_argument("--change", default="", help="change request id (CR-nnn) this revoke belongs to")
     w = sub.add_parser("show")
     w.add_argument("project")
     w.add_argument("gate")
@@ -598,7 +617,8 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         require_tty()
         if args.cmd == "revoke":
-            msg = revoke(args.project, args.gate, via="cli-tty")
+            msg = revoke(args.project, args.gate, via="cli-tty",
+                         evidence={"change": args.change} if args.change else None)
             print(msg)
             if msg.startswith("↩️"):
                 print(notify_group(msg))

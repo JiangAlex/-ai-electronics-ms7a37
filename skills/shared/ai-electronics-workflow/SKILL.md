@@ -113,6 +113,21 @@ metadata:
 3. 前一關未批准時，只能做下一關的草稿與規劃，並在草稿開頭註明「前置關卡 Gx 尚未批准」。關卡必須依序批准。
 4. 某關卡草稿齊備時，由 PM 依 `templates/gate_review_template.md` 寫審核包 `reviews/gate_review_<Gx>_v<版>_<YYYYMMDD>.md`，讓批准者（G0–G5 是 PM，G6 是老闆）與老闆只看一份檔案就能判斷。PM 同時在 GATES.md 該列「AI 草稿 / 證據」欄列齊要批准的檔案路徑；老闆回答完問題後，清空「待確認事項」欄（答案寫進 DECISIONS.md）。
 
+## 5b. 已批准關卡的變更（變更單 CR，2026-12-26 老闆定案）
+
+設計：`docs/change_flow_design_v0.1_20261226.md`；工具：`tools/scripts/change_tool.py`。
+
+1. **問題出在哪一關就從那一關退**；之後每一關都要重新批准，**不跳關**。不是你的關卡出問題時，在回覆寫「需變更單：<哪一關、改什麼、為什麼>」，不要自己去改別關的檔案。
+2. **只有 PM 起草變更單**：`python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/change_tool.py new <專案> --found-at <Gx> --impact <T1..T6> --reason "…" --change "…"`（影響類型與各關預設驗證項目見設計 §4）。草稿寫在 `logs/changes/CR-<nnn>_<日期>.json`。
+3. **只有老闆核准**（8766 網頁「變更單」區）：核准時系統自動寫一列 DECISIONS.md、備份 EasyEDA 專案與各關 drafts、撤銷起點關卡。任何 agent 都不得核准、退回或撤銷。
+4. 變更進行中，關卡派工會帶「【變更單 CR-nnn｜Gx …】」段落：
+   - **起點關卡（修改模式）**：依變更單修改；**所有交付物另存新版本**（派工會列出新檔名），不得覆蓋已批准的舊版。
+   - **下游關卡（變更驗證模式）**：只做變更單列出的驗證項目；先跑 `netlist_diff.py`（網表差異），只處理 `refs_touched`／`nets_touched`，其餘沿用上一版；BOM 用 `bom_check.py --diff <已批准版本>` 列出變動。
+   - **full**：照該關正常流程，但交付物一樣另存新版本。
+5. **變更報告必交**（起點與驗證模式；PM 批准前 `gate_approve.py` 會檢查）：`<該關 drafts>/change_CR-<nnn>_<Gx>_v<版>_<日期>.md`，四節：(1) 變更單編號與本關要做的事；(2) 每一項的工具命令、輸出檔路徑、與變更前的差異、結論（不受影響／已修補／超出範圍）；(3) 本關新版交付物清單與「INTERFACES.md 需更新：…」；(4) 超出範圍（沒有寫「無」）。
+6. **不得縮小或擴大範圍**：發現影響超出變更單 → 寫進報告第 4 節，回覆寫「需老闆裁示：變更單範圍不足」，停下等老闆。
+7. 起點到發現問題的關卡都重新批准後，由 PM 結案：`change_tool.py close <專案> <CR-nnn>`。
+
 ## 6. 第一階段禁止事項
 
 - 不自動呼叫 EasyEDA 修改設計。

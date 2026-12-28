@@ -61,8 +61,9 @@ QUEUE_SCRIPT = ROOT / "tools" / "scripts" / "relay_queue.py"
 # 2026-12-21: the runner is started through this wrapper, which retries a
 # queue that died on an API-layer transient fault (the anthropic SDK's
 # content_block mismatch killed gate-barcode-scanner-ms7a37-g0 twice).
-# It lives in the project because tools/scripts/ is off limits to this role.
-RETRY_RUNNER = ROOT / "projects" / "esp32s3-barcode-scanner" / "06_test" / "queue_runner_with_retry.py"
+# It lives in tools/workflow/ (the shared engine, moved there from the
+# esp32s3-barcode-scanner project's 06_test/ on 2026-12-26, Redmine #164 S1).
+RETRY_RUNNER = ROOT / "tools" / "workflow" / "queue_runner_with_retry.py"
 API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"
 AUDIT_FILE = STATE_DIR / "approvals_audit.jsonl"
 RESUME_LOG = STATE_DIR / "resume_audit.jsonl"
@@ -1082,57 +1083,20 @@ GATE_WORK_STEPS = {
              "   DRC 引擎在 2 層規則組下**不會檢查內層走線間隙**，"
              "所以若規則組未切換成功，必須補做幾何量測（各層最小線對線間距、線寬）"
              "並註明「這是自行幾何量測，非 DRC 引擎輸出」。\n"
-             "   **D-039（老闆 2026-12-25 裁示）：層堆疊不一致要選方案 1——在 EasyEDA GUI 重建 4 層實體層堆疊**"
-             "（介質拆 core／prepreg、補內層銅）、設 4 層規則組、重跑 DRC。"
-             "D-021 的 4 層要求維持不變。"
-             "**本棒是 agent 端，不得自行改物理疊層或規則組（API 受限："
-             "savePhysicalStackingConfiguration／overwriteCurrentPhysicalStackingConfiguration 皆回 false、"
-             "getAllPhysicalStackingConfigurations 回空陣列；overwriteCurrentRuleConfiguration 對系統組回 false）。**"
-             "本棒要做的是：把現況量清楚並寫進交付物，讓老闆在 GUI 操作後有驗收基準。"
-             "若老闆已完成 GUI 操作（本棒可在 status／stackup 讀回 4 層），"
-             "則重跑 DRC 並確認 `rules` 已為 Multiple Layers Board。\n"
-             "   **另外：全板 copper pour 的數量也要量**（`pcb_PrimitiveRegion.getAll()`）。"
-             "PM 於 2026-12-25 09:12 實測：全板只有 1 個 region（天線禁布區），**沒有任何 copper pour**——"
-             "D-021 的 L2 GND 平面／L3 電源平面尚未鋪設。交付物要寫出 region 數量與各 region 的用途。\n"
-             "9. **老闆已於 2026-12-25 12:18 完成 GUI 操作並存檔，PM 已實測驗收通過**：\n"
-             "   - 層堆疊＝4 銅層 3 介質（TOP / SUBSTRATE / Inner1 / SUBSTRATE / Inner2 / SUBSTRATE / BOTTOM）；\n"
-             "     內層銅厚 0.59843 mil、外層 1.37795 mil（1oz）、總厚 62.44881 mil = 1.5862 mm\n"
-             "   - 規則組＝`JLCPCB Capability(Multiple Layers Board)`（已不再是 Two Layers Board）\n"
-             "   - 存檔 `PCB1.epcb2` mtime 2026-12-25T12:18:24，LAYER_PHYS 已含 15/16 與 Dielectric2/3\n"
-             "   - **DRC 在 4 層規則組下重跑：0 錯誤**（這次有真的檢查內層走線間隙）\n"
-             "   **本棒因此只剩兩件事（不要再重跑自動佈線、不要重做層堆疊）**：\n"
-             "   a. **補鋪銅箔**：D-021 要求 L2=Inner1 GND 平面、L3=Inner2 電源平面，"
-             "目前 `pcb_PrimitivePour.getAll()`=0、`pcb_PrimitivePoured.getAll()`=0、`pcb_PrimitiveFill.getAll()`=0。"
-             "用 `pcb_PrimitivePolyline` 畫出 Inner1／Inner2 的板框外框再 `convertToPour()`（或用 API 直接建 pour），"
-             "綁定 GND／電源 net，鋪完後 `rebuildCopperRegion()`。**鋪完必須量 pour 數量並寫進交付物**。\n"
-             "   b. **寫交付物**：{pcb_drc} 必須重寫成 4 層規則組下的實測值，"
-             "且必須包含 `raw_stdout_physical_stackup`（含 copperLayersInStackup、dielectrics、totalThickness_mm）"
-             "與 `raw_stdout_status.rules`；"
-             "**另外必須有 `raw_stdout_copper_pour` 這個物件，含數值欄位 "
-             "`pour_count`（pcb_PrimitivePour.getAll() 的長度）、`poured_count`"
-             "（pcb_PrimitivePoured.getAll() 的長度），以及每個 pour 的 layer 與 net**"
-             "（欄位名要照抄，不要自己改）。"
-             "{pcb_s3_routing_drc} 要逐條交代層堆疊、規則組、pour 數量與 DRC 判讀。\n"
-             "   **DRC 已經是 0 錯誤，不要為了讓 DRC 有東西而故意製造錯誤或改動佈線。**\n"
+             "   **本棒是 agent 端，不得自行改物理疊層或規則組**（API 寫不進去：savePhysicalStackingConfiguration／"
+             "overwriteCurrentPhysicalStackingConfiguration 回 false；系統規則組不可覆寫）。規則組或疊層不對時，"
+             "把現況量清楚寫進交付物，交老闆在 EasyEDA GUI 設定（工具 → 層管理器 → 物理疊層；設計規則切到 "
+             "Multiple Layers Board），老闆設定後本棒重跑 DRC 並確認 `rules`。\n"
+             "   **全板 region 與 copper pour 的數量也要量**（`pcb_PrimitiveRegion.getAll()`、`pcb_PrimitivePour.getAll()`、"
+             "`pcb_PrimitivePoured.getAll()`）。D-021 要求 L2＝Inner1 GND 平面、L3＝Inner2 電源平面；沒有就補鋪"
+             "（`pcb_PrimitivePolyline` 畫板框外框 → `convertToPour()`，綁定 net，`rebuildCopperRegion()`），鋪完量 pour 數量。\n"
+             "   **{pcb_drc} 必須包含**：`raw_stdout_physical_stackup`（copperLayersInStackup、dielectrics、totalThickness_mm）、"
+             "`raw_stdout_status.rules`、`raw_stdout_copper_pour`（數值欄位 `pour_count`、`poured_count`，以及每個 pour 的 layer 與 net；"
+             "欄位名照抄）。{pcb_s3_routing_drc} 逐條交代層堆疊、規則組、pour 數量與 DRC 判讀。\n"
+             "   不要為了讓 DRC 有東西而故意製造錯誤或改動佈線。\n"
              "8. 時間分配：佈線最多用掉一半的棒次時間；剩下的一半要拿來寫交付物。"
              "**先量、後寫，最後 15 分鐘一定是在寫檔。**\n"
-             "**10. 補測（本棒必做，其他步驟照上）**："
-             "專案裡對『禁布區內內層覆銅覆蓋面積』有兩個互相矛盾的量測結果——"
-             "第 3 棒 16:38 重跑版說 0.00 mm²、第 4 棒獨立量測說 Inner2 = 16.06 mm2。\n"
-             "**2026-12-25 19:1x 更新：本棒的補測已完成並定案——Inner1（GND）0.00 mm²／"
-             "Inner2（SYS_3V3）0.00 mm²。**"
-             "成因是 poured fill（單位 10 mil）與禁布區 region（單位 1 mil）兩種 primitive 的"
-             "座標尺度被混用；裁定用的是與板面內容無關的校準基準"
-             "（「同網路過孔是否落在自己的覆銅內」：0.254 mm/unit 下 13/13 命中、"
-             "0.0254 mm/unit 下 0/13 命中）。"
-             "PM 17:0x 曾判斷 QA 的單位前提不成立，**該判斷已更正**"
-             "（更正紀錄：projects/barcode-scanner-ms7a37/logs/verify/"
-             "todo_pour_scale_correction_20261225.md）。\n"
-             "**本棒本輪的工作**：確認 {pcb_drc} 的 antenna_keepout_pour_check 仍載明"
-             "該結論與原始座標與判準 1–4（若已載明，勿重做量測）；"
-             "確認 {pcb_s3_routing_drc} 的禁布區那一節與 0.00 一致、"
-             "且**保留 NO_POURS 涵蓋範圍待確認那一段**（不可寫成已無侵入）。\n"
-             "**量到多少寫多少，不得為讓兩份交付物一致而回填任一數值。**\n"),
+             "量到多少寫多少，不得為讓兩份交付物一致而回填任一數值。\n"),
          "checks": [{"file": "pcb_drc", "json_eq": {"raw_stdout.ok": True},
                      "json_num": ["raw_stdout.summary.total", "ratlines.total",
                                   "raw_stdout_copper_pour.pour_count",
@@ -1233,6 +1197,10 @@ def gate_bom_paths(project: str, gate: str) -> dict:
     stem = f"bom_{gate.lower()}"
     cur = _newest_file(project, GATE_BOM[gate], stem, "csv") or \
         f"projects/{project}/{GATE_BOM[gate]}/{stem}_v0.1_{time.strftime('%Y%m%d')}.csv"
+    # 2026-12-26: during a change request the approved BOM is not overwritten
+    cr, role = change_context(project, gate)
+    if role:
+        cur = cr_version_file(project, GATE_BOM[gate], stem, "csv", cr)
     prev = ""
     if gate != "G1":
         pg = GATE_TABLE_ORDER[GATE_TABLE_ORDER.index(gate) - 1]
@@ -1556,6 +1524,17 @@ def owner_next_actions(project: str, approvals: list | None = None, questions: i
         rows = {}
     cur = next((g for g in GATE_TABLE_ORDER if rows.get(g, {}).get("status", "").strip() != "已批准"), None)
     reqs = [d for d in describe_requests() if d.get("project") == project]
+    # 0. change requests (2026-12-26): a draft waits for the owner; one in progress says where it is
+    try:
+        for c in _change_tool().all_changes(project):
+            if c.get("status") == "draft":
+                acts.append({"kind": "do", "text": f"變更單 {c['id']} 等你核准或退回（看「變更單」區）："
+                             f"{c['change'][:60]}（起點 {c['start_gate']}）"})
+            elif c.get("status") == "in_progress":
+                pend = [g for g in _change_tool().chain(c) if rows.get(g, {}).get("status", "").strip() != "已批准"]
+                acts.append({"kind": "info", "text": f"變更單 {c['id']} 進行中：還要重新批准 {'→'.join(pend) or '（無，等 PM 結案）'}"})
+    except Exception:
+        pass
     # 1. live approvals of this project's queues (expired ones need nothing)
     names = {d["id"] for d in reqs}
     live = [a for a in (approvals or []) if a.get("queue") in names and not a.get("expired")]
@@ -1630,7 +1609,14 @@ def g5_bom_prompt(project: str) -> str:
 
 def _step_file(project: str, stem: str, ext: str) -> str:
     """Project-relative path of a G3 step file in 03_pcb/drafts/: the newest
-    existing version of the stem, else a new v0.1 with today's date."""
+    existing version of the stem, else a new v0.1 with today's date.
+
+    2026-12-26: while a change request is in progress and G3 is in its
+    chain, the approved version must not be overwritten: a new version is
+    used instead (cr_version_file)."""
+    cr, role = change_context(project, "G3")
+    if role:
+        return cr_version_file(project, "03_pcb/drafts", stem, ext, cr)
     folder = ROOT / "projects" / project / "03_pcb" / "drafts"
     cand = []
     for p in folder.glob(f"{stem}_v*.{ext}"):
@@ -1639,6 +1625,207 @@ def _step_file(project: str, stem: str, ext: str) -> str:
             cand.append((tuple(int(x) for x in m.group(1).split(".")), p.name))
     name = max(cand)[1] if cand else f"{stem}_v0.1_{time.strftime('%Y%m%d')}.{ext}"
     return f"projects/{project}/03_pcb/drafts/{name}"
+
+
+# ---------------------------------------------------------------- change requests (S5)
+#
+# 2026-12-26 (owner): design docs/change_flow_design_v0.1_20261226.md.
+# A change request (tools/scripts/change_tool.py) in progress changes how
+# the gates of its chain are built:
+#   start  - the gate where the problem is: the normal request, plus the
+#            change request and a change report; every file a new version
+#   verify - a later gate: one short step that only verifies the items the
+#            owner approved (parity / drc / bom / interference ...)
+#   full   - a later gate that the change request sends through its normal
+#            request (e.g. G5), plus the change context; files new versions
+_CT = None
+
+
+def _change_tool():
+    global _CT
+    if _CT is None:
+        spec = importlib.util.spec_from_file_location("change_tool", ROOT / "tools" / "scripts" / "change_tool.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _CT = mod
+    return _CT
+
+
+def change_context(project: str, gate: str):
+    """(change request in progress, role of this gate) or (None, None)."""
+    try:
+        ct = _change_tool()
+        cr = ct.active_change(project)
+        return (cr, ct.change_role(cr, gate)) if cr else (None, None)
+    except Exception:
+        return (None, None)
+
+
+def _cr_epoch(cr: dict) -> float:
+    try:
+        import datetime as _dt
+        return _dt.datetime.fromisoformat(cr.get("approved_at") or cr.get("created")).timestamp()
+    except Exception:
+        return 0.0
+
+
+def cr_version_file(project: str, folder: str, stem: str, ext: str, cr: dict) -> str:
+    """The file a gate writes during a change: the version already written for
+    this change if there is one, else the next version after the approved one.
+    Stable across rebuilds of the request (a re-press must not bump it again)."""
+    base = ROOT / "projects" / project / folder
+    cand = []
+    for p in base.glob(f"{stem}_v*.{ext}"):
+        m = re.match(rf"^{re.escape(stem)}_v(\d+)\.(\d+)_\d{{8}}\.{re.escape(ext)}$", p.name)
+        if m:
+            cand.append(((int(m.group(1)), int(m.group(2))), p))
+    today = time.strftime("%Y%m%d")
+    if not cand:
+        return f"projects/{project}/{folder}/{stem}_v0.1_{today}.{ext}"
+    (maj, mnr), newest = max(cand, key=lambda x: x[0])
+    if newest.stat().st_mtime >= _cr_epoch(cr):
+        return f"projects/{project}/{folder}/{newest.name}"
+    return f"projects/{project}/{folder}/{stem}_v{maj}.{mnr + 1}_{today}.{ext}"
+
+
+def cr_approved_file(project: str, folder: str, stem: str, ext: str, cr: dict) -> str:
+    """The newest version written BEFORE the change was approved (the baseline file), or ''."""
+    base = ROOT / "projects" / project / folder
+    cand = []
+    for p in base.glob(f"{stem}_v*.{ext}"):
+        m = re.match(rf"^{re.escape(stem)}_v(\d+)\.(\d+)_\d{{8}}\.{re.escape(ext)}$", p.name)
+        if m and p.stat().st_mtime < _cr_epoch(cr):
+            cand.append(((int(m.group(1)), int(m.group(2))), p))
+    return f"projects/{project}/{folder}/{max(cand, key=lambda x: x[0])[1].name}" if cand else ""
+
+
+def change_diff_tools(project: str, gate: str, cr: dict, role: str) -> str:
+    """S3/S4: how this gate shows what the change touched (netlist and BOM differences)."""
+    tools = ROOT / "tools" / "scripts"
+    nl_old = cr_approved_file(project, "02_schematic/drafts", "design_netlist_g2", "json", cr)
+    nl_new = _newest_file(project, "02_schematic/drafts", "design_netlist_g2", "json")
+    txt = "\n【差異工具（結果寫進變更報告第 2 節）】\n"
+    if nl_old:
+        if role == "start" and gate == "G2":
+            txt += (f"- 網表：要改接線就把設計網表另存新版（不得改 {Path(nl_old).name}），改完執行 "
+                    f"python3 {tools / 'netlist_diff.py'} {ROOT / nl_old} <新版網表完整路徑>；只改料號不改接線時網表不用新版，"
+                    "報告寫「網表未變更」。\n")
+        elif nl_new and nl_new != nl_old:
+            txt += (f"- 網表：先執行 python3 {tools / 'netlist_diff.py'} {ROOT / nl_old} {ROOT / nl_new}，"
+                    "只處理輸出的 refs_touched／nets_touched，其餘沿用上一版。\n")
+        else:
+            txt += f"- 網表：這次變更沒有新版網表（仍是 {Path(nl_old).name}），報告寫「網表未變更」。\n"
+    if gate in GATE_BOM:
+        old = cr_approved_file(project, GATE_BOM[gate], f"bom_{gate.lower()}", "csv", cr)
+        if old:
+            txt += (f"- BOM：寫完新版後執行本關 BOM 檢查命令並加上 --diff {ROOT / old}"
+                    "，把 diff 的 added／changed／marked_deleted 列進報告；不在變更範圍內的列不得有變動。\n")
+    return txt
+
+
+def _cr_bump(project: str, rel: str, cr: dict) -> str:
+    """Map a deliverable path to its change version (same folder and stem)."""
+    m = re.match(rf"^projects/{re.escape(project)}/(.+)/([A-Za-z0-9_\-]+?)_v\d+(?:\.\d+)?_\d{{8}}\.(\w+)$", rel)
+    if not m:
+        return rel
+    return cr_version_file(project, m.group(1), m.group(2), m.group(3), cr)
+
+
+_CHANGE_ITEMS = {
+    "G3": {
+        "parity": ("pcb_parity", "json",
+                   "重新匯入 PCB（MCP invoke：pcb_Document.importChanges(undefined, true)）後執行 "
+                   "pcb_setup.py … parity --netlist {netlist}，輸出原文寫進 {f}。四類差異必須是空的。",
+                   {"json_eq": {"raw_stdout.ok": True, "raw_stdout.parity": "ok"}, "json_empty": _PARITY_EMPTY}),
+        "place_check": ("pcb_place_check", "json",
+                        "只修補受這次變更影響的元件位置；執行 pcb_setup.py … place_check（spec 與 --exempt 和上一版相同），"
+                        "輸出原文寫進 {f}。",
+                        {"json_nonempty": ["raw_stdout"]}),
+        "drc": ("pcb_drc", "json",
+                "受影響的網路補線後讀 getRatlines() 寫進 {f} 的 \"ratlines\": {{\"total\": <數值>}}；執行 pcb_setup.py … drc，"
+                "原文寫進 {f} 的 raw_stdout。逐條判讀寫在變更報告。",
+                {"json_eq": {"raw_stdout.ok": True}, "json_num": ["raw_stdout.summary.total", "ratlines.total"]}),
+        "rf_power": ("pcb_rf_power", "json",
+                     "只重新讀回受影響的項目；沒受影響的欄位沿用上一版數值，並在該欄 source 寫「沿用 <上一版檔名>」。"
+                     "欄位與上一版相同，寫進 {f}。",
+                     {"json_num": _RF_NUM + _POWER_NUM}),
+    },
+    "G4": {
+        "interference": ("change_{cid}_G4_interference", "json",
+                         "對受影響的零件重跑 freecad_check.py interference（外殼用目前主模型）；把每一筆的結果檔路徑、"
+                         "interference_volume_mm3、min_clearance_mm 寫進 {f} 的 \"items\"，並寫 \"max_interference_mm3\"。",
+                         {"json_nonempty": ["items"], "json_num": ["max_interference_mm3"]}),
+    },
+}
+
+
+def change_prompt(cr: dict, gate: str, role: str, report: str = "") -> str:
+    ct = _change_tool()
+    items = (cr.get("verify") or {}).get(gate) or []
+    base = (cr.get("baseline") or {}).get(gate) or {}
+    labels = "、".join(f"{t}（{ct.IMPACT[t]['label']}）" for t in cr.get("impact", []))
+    head = {"start": "修改模式：這一關是問題所在，依變更單修改",
+            "verify": "變更驗證模式：只驗證這次變更可能影響的項目",
+            "full": "這一關依變更單走完整流程"}[role]
+    txt = (f"\n【變更單 {cr['id']}｜{gate} {head}】\n"
+           f"- 變更單：{ROOT / ('projects/' + cr['project'] + '/logs/changes/' + Path(cr['_path']).name)}"
+           f"（決策 {cr.get('decision') or '—'}）\n"
+           f"- 原因：{cr['reason']}\n- 要改什麼：{cr['change']}\n"
+           f"- 起點關卡：{cr['start_gate']}；影響類型：{labels}\n")
+    if base:
+        txt += f"- 本關變更前（批准當時）的審核包：{base.get('review') or '—'}（{base.get('approved_at') or ''}）\n"
+    if role == "verify":
+        txt += f"- 這一關只驗：{'、'.join(items)}（老闆核准的範圍，不要自行增減）\n"
+    txt += ("- 所有交付物另存新版本，不得覆蓋已批准的舊版本。\n"
+            "- 不要擴大修改範圍。發現影響超出變更單時：在變更報告「超出範圍」一節列出，"
+            "並在回覆寫「需老闆裁示：變更單範圍不足」，不要自行處理。\n")
+    if report:
+        txt += (f"- 變更報告（必交，PM 批准前會檢查）：{ROOT / report}\n"
+                "  內容固定四節：1. 變更單編號與本關要做的事；2. 每一項的工具命令、輸出檔路徑、與變更前的差異、"
+                "結論（不受影響／已修補／超出範圍）；3. 本關新版交付物清單與「INTERFACES.md 需更新：…」；"
+                "4. 超出範圍（沒有就寫「無」）。\n")
+    txt += change_diff_tools(cr["project"], gate, cr, role)
+    return txt
+
+
+def build_change_steps(project: str, gate: str, cr: dict, common: str) -> tuple[list[dict], list[str]]:
+    """One verification step for a later gate of a change request."""
+    ct = _change_tool()
+    items = [i for i in (cr.get("verify") or {}).get(gate) or [] if i != "full"]
+    if gate in GATE_BOM and "bom" not in items:
+        items.append("bom")  # the cumulative BOM must carry on to the next gate
+    folder = ct.GATE_DRAFTS[gate]
+    netlist = _newest_file(project, "02_schematic/drafts", "design_netlist_g2", "json")
+    produces, checks, todo = [], [], []
+    for it in items:
+        if it == "bom":
+            continue
+        spec = (_CHANGE_ITEMS.get(gate) or {}).get(it)
+        if not spec:
+            continue
+        stem, ext, how, chk = spec
+        rel = cr_version_file(project, folder, stem.format(cid=cr["id"]), ext, cr)
+        produces.append(rel)
+        todo.append(f"- {it}：" + how.format(f=ROOT / rel, netlist=ROOT / netlist if netlist else "<最新設計網表>"))
+        checks.append({"file": rel, **chk})
+    bom = gate_bom_paths(project, gate)
+    bom_prompt = ""
+    if "bom" in items and bom:
+        produces.append(bom["cur"])
+        checks.append({"file": bom["cur"], "bom_gate": gate, "bom_prev": bom["prev"], "bom_netlist": bom["netlist"]})
+        bom_prompt = gate_bom_prompt(project, gate)
+    report = cr_version_file(project, folder, f"change_{cr['id']}_{gate}", "md", cr)
+    produces.append(report)
+    checks.append({"file": report, "absent": _PLACEHOLDERS_BANNED})
+    prompt = (f"【{gate} 變更驗證（變更單 {cr['id']}）：只做下列項目，做完就結束】\n\n"
+              f"專案：{project}\n這一棒要產出（完整絕對路徑，缺一就算失敗；直接用 write_file 寫）：\n"
+              + "".join(f"- {ROOT / p}\n" for p in produces)
+              + "\n先把交付物寫進磁碟，再做額外的調整。\n\n【這一棒要做的事】\n" + "\n".join(todo) + "\n"
+              + change_prompt(cr, gate, "verify", report) + bom_prompt + "\n" + _JSON_RULE + "\n" + common)
+    step = {"key": f"change_{cr['id']}", "label": f"變更驗證（{cr['id']}）", "produces": produces,
+            "prompt": prompt, "timeout": 2400, "easyeda": gate == "G3", "checks": checks}
+    return [step], produces
+
 
 
 def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
@@ -1666,7 +1853,7 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
         # (G3 step 4). Putting them in `common` sent them to all four
         # steps, and step 1 (parity) left its own file to go edit the
         # report - burning its 20-minute budget with nothing produced.
-        if d.get("pm_fixes"):
+        if d.get("pm_fixes") and not change_context(project, gate)[1]:
             todo = todo + "\n" + G3_PM_QA_FIXES
         # 2026-12-25 15:5x (PM): only the reasons that name THIS step's
         # files belong to this step. The other steps' reasons must not
@@ -1733,7 +1920,7 @@ def build_work_steps(project: str, gate: str, common: str) -> list[dict]:
                 "     內容比對（`logs/verify/compare_parity_final_substance.py`）：\n"
                 "     兩份的量測數值 0 差異，raw_stdout 兩份都是巢狀 JSON 物件、鍵相同。\n"
                 "     **兩份都留著**，不要動 `03_pcb/drafts/` 下的任何檔案。\n")
-        if d.get("redo_instruction"):
+        if d.get("redo_instruction") and not change_context(project, gate)[1]:
             todo = todo + (
                 "\n\n**【老闆的退回修改指示檔——本棒必須先讀它，再照它做】**\n"
                 f"完整路徑：{ROOT / d['redo_instruction']}\n"
@@ -3368,6 +3555,31 @@ def build_gate_request(project: str, gate: str) -> dict:
                 produces.insert(max(len(produces) - 1, 0), bom["cur"])
             else:
                 produces.append(bom["cur"])
+    # 2026-12-26 (owner): a change request in progress (tools/scripts/change_tool.py, design
+    # docs/change_flow_design_v0.1_20261226.md) changes this gate's request.
+    cr, crole = change_context(project, gate)
+    cr_text = ""
+    if crole in ("start", "full"):
+        # every deliverable becomes a new version; the approved one is never overwritten
+        produces = [_cr_bump(project, p, cr) for p in produces]
+        for sp in steps:
+            sp["produces"] = [_cr_bump(project, p, cr) for p in sp["produces"]]
+            for c in sp.get("checks", []):
+                c["file"] = _cr_bump(project, c["file"], cr)
+        report = ""
+        if crole == "start":
+            report = cr_version_file(project, _change_tool().GATE_DRAFTS.get(gate, "00_requirements"),
+                                     f"change_{cr['id']}_{gate}", "md", cr)
+            produces.append(report)
+            if steps:
+                steps[-1]["produces"].append(report)
+                steps[-1].setdefault("checks", []).append({"file": report, "absent": _PLACEHOLDERS_BANNED})
+        cr_text = change_prompt(cr, gate, crole, report)
+        for sp in steps:
+            sp["prompt"] += cr_text
+    elif crole == "verify":
+        steps, produces = build_change_steps(project, gate, cr, common + _gate_rulings_only(project, gate))
+        cr_text = change_prompt(cr, gate, "verify")
     work = (f"【這一棒只做 {gate} 的交付物，不要做其他關卡或角色的工作】\n\n"
             f"這一關要回答的問題：{meaning}\n"
             f"專案：{project}\n"
@@ -3383,9 +3595,11 @@ def build_gate_request(project: str, gate: str) -> dict:
     # deliverables. The research was already done and already on disk
     # (the agent's own output file and the downloaded datasheets), so
     # the baton is told to transcribe, not to search.
-    work += GATE_WORK_EXTRA.get(gate, "")
+    work += "" if crole == "verify" else GATE_WORK_EXTRA.get(gate, "")
     if bom and not steps:
         work += bom_prompt
+    if cr_text:
+        work += cr_text
     if gate == "G5":
         work += g5_bom_prompt(project)
     # 2026-12-23 00:10: the gate request did NOT carry the owner's
@@ -3401,7 +3615,7 @@ def build_gate_request(project: str, gate: str) -> dict:
     # owner's acceptance criteria (8 places, U-21/U-22, no "0 vertices",
     # 16.06 in §4/§5.1/§6.4/§7). They live in the owner's instruction
     # file, so the QA baton gets the path to it too.
-    for _d in (GATE_WORK_STEPS.get(gate) or []):
+    for _d in ([] if crole else (GATE_WORK_STEPS.get(gate) or [])):
         if _d.get("redo_instruction"):
             work += (
                 "\n\n**【老闆的退回修改指示檔——QA 要用它逐條驗收】**\n"
@@ -4783,6 +4997,68 @@ def _run_gate_script(args: list[str], timeout: int = 120) -> tuple[int, str]:
         return 1, f"gate_approve.py 執行失敗：{type(e).__name__}: {e}"
     out = (r.stdout or "") + (r.stderr or "")
     return r.returncode, out.strip()
+
+
+# ---------------------------------------------------------------- change requests on the web (S7)
+#
+# 2026-12-26 (owner): "網頁核准，同時寫一列 DECISIONS". The page lists the
+# change requests (drafted by the PM with change_tool.py new) and lets the
+# owner approve or reject a draft. Approving = DECISIONS.md row + backup +
+# revoke of the start gate with the CR id, all done by change_tool.py
+# web-approve, which checks the same shared secret as gate_approve.py.
+CHANGE_SCRIPT = ROOT / "tools" / "scripts" / "change_tool.py"
+_CR_ID_RE = re.compile(r"^CR-\d{3}$")
+
+
+def change_list(project: str) -> tuple[int, dict]:
+    if not QUEUE_RE.match(project or "") or not (ROOT / "projects" / project / "GATES.md").exists():
+        return 400, {"ok": False, "message": "專案名不合法"}
+    try:
+        ct = _change_tool()
+        rows = []
+        for cr in ct.all_changes(project):
+            rows.append({k: v for k, v in cr.items() if not k.startswith("_")}
+                        | {"file": f"projects/{project}/logs/changes/{Path(cr['_path']).name}",
+                           "chain": ct.chain(cr),
+                           "labels": {t: ct.IMPACT[t]["label"] for t in cr.get("impact", []) if t in ct.IMPACT}})
+    except Exception as e:
+        return 500, {"ok": False, "message": f"讀變更單失敗：{redact(str(e))}"}
+    try:
+        gates = {g: r.get("status", "") for g, r in read_gate_rows(project).items()}
+    except Exception:
+        gates = {}
+    return 200, {"ok": True, "project": project, "changes": rows, "gates": gates}
+
+
+def _run_change_script(args: list[str], timeout: int = 300) -> tuple[int, str]:
+    cmd = [sys.executable, str(CHANGE_SCRIPT)] + args
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True,
+                           env=_gate_script_env(), cwd=str(ROOT), timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return 124, "change_tool.py 執行逾時"
+    except Exception as e:
+        return 1, f"change_tool.py 執行失敗：{type(e).__name__}: {e}"
+    return r.returncode, ((r.stdout or "") + (r.stderr or "")).strip()
+
+
+def change_web_decide(project: str, cid: str, action: str, reason: str = "") -> tuple[int, str]:
+    """Owner side: approve or reject a draft change request from the page."""
+    if not QUEUE_RE.match(project or "") or not _CR_ID_RE.match(cid or ""):
+        return 400, "專案名或變更單編號不合法"
+    if action not in ("approve", "reject"):
+        return 400, "動作要是 approve 或 reject"
+    secret = web_secret()
+    if not secret:
+        return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
+    args = [f"web-{action}", project, cid, "--secret", secret]
+    if action == "reject":
+        args += ["--reason", (reason or "")[:500]]
+    rc, out = _run_change_script(args)
+    _audit({"at": time.time(), "queue": f"change-{project}-{cid}", "source": f"web_gui_change_{action}",
+            "project": project, "change": cid, "result": "ok" if rc == 0 else "rejected",
+            "message": redact(out)[:400]})
+    return (200 if rc == 0 else 400), out
 
 
 def gate_review_pack(project: str, gate: str) -> dict:

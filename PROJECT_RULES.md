@@ -26,6 +26,12 @@ Agent 實際載入的規則在 `skills/shared/ai-electronics-workflow/SKILL.md`�
 - PM 在關卡草稿齊備時寫審核包 `reviews/gate_review_<Gx>_v<版>_<YYYYMMDD>.md`（範本 `templates/gate_review_template.md`）。
 - 限制：Agent 與老闆是同一個 Unix 使用者，`gate_approve.py` 的終端機檢查可被刻意偽造（例如用 `script` 開假終端機）。真正的防線是批准紀錄與 git：`status` 會標出沒有紀錄的「已批准」，群組會收到每次批准的通知。
 
+## 1b. 已批准關卡的變更（變更單，2026-12-26）
+
+- 問題出在哪一關就從那一關退，之後每一關都要重新批准，不跳關；下游關卡只驗證被影響的部分。詳見 skill `ai-electronics-workflow` §5b 與 `docs/change_flow_design_v0.1_20261226.md`。
+- PM 用 `tools/scripts/change_tool.py new` 起草變更單（`logs/changes/CR-<nnn>_<日期>.json`）；**只有老闆在 8766 網頁核准**，系統同時寫一列 DECISIONS.md、備份、撤銷起點關卡（`gate_approvals.jsonl` 記變更單編號）。
+- 變更範圍內的關卡，PM 批准前必須有變更報告 `<該關 drafts>/change_CR-<nnn>_<Gx>_v*.md`；所有交付物另存新版本，不覆蓋已批准版本。
+
 ## 2. 草稿與正式版
 
 - AI 產出一律放各目錄的 `drafts/`，檔名帶版號與日期，不覆蓋舊檔。

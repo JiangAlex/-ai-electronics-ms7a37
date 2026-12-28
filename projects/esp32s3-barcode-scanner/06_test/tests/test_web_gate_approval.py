@@ -35,6 +35,10 @@ def _install(tmp: Path) -> Path:
     sdir.mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT / "tools" / "scripts" / "gate_approve.py", sdir / "gate_approve.py")
     shutil.copy(ROOT / "tools" / "scripts" / "gate_web.py", sdir / "gate_web.py")
+    # 2026-12-26: gate_approve.py checks change requests through change_tool.py
+    ct = ROOT / "tools" / "scripts" / "change_tool.py"
+    if ct.exists():
+        shutil.copy(ct, sdir / "change_tool.py")
     # profile_names.py is imported by gate_approve.py
     pn = ROOT / "tools" / "scripts" / "profile_names.py"
     if pn.exists():

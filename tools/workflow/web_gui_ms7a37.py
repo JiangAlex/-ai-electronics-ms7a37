@@ -1287,17 +1287,39 @@ def snapshot() -> dict:
 PAGE = """<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>orgarch ms7a37 狀態</title>
+<title>研發工作站</title>
 <link rel="stylesheet" href="/style.css"></head>
 <body>
-<header class="bar"><span class="brand">orgarch ms7a37 狀態</span>
-<span class="muted" style="font-size:var(--t-xs)">資料根：/home/alex_chiang/ai-electronics-ms7a37（與權威站 ai-electronics:8765 分開）</span>
+<!-- 2026-12-26 (owner): "左邊功能項目，上方現時資訊，右邊項目內容".
+     Left: the function list. Top: what is happening now. Right: one page
+     at a time. Every section keeps its id, so the 10 s refresh still
+     draws into it while it is not the page on screen. -->
+<header class="bar"><span class="brand">研發工作站</span>
+<div class="topinfo" id="topinfo"><span class="muted">讀取中</span></div>
 <span id="meta" class="muted">讀取中</span></header>
+<div class="layout">
+<nav class="side" id="sidenav" aria-label="功能">
+ <div class="nav-group">工作</div>
+ <a href="#/todo" data-nav="todo">待你處理<span class="nav-badge" id="nb-todo" hidden></span></a>
+ <a href="#/progress" data-nav="progress">進度與下一步</a>
+ <a href="#/gates" data-nav="gates">關卡<span class="nav-badge" id="nb-g6" hidden>G6</span></a>
+ <a href="#/changes" data-nav="changes">變更單</a>
+ <a href="#/bom" data-nav="bom">BOM</a>
+ <div class="nav-group">執行</div>
+ <a href="#/queues" data-nav="queues">佇列<span class="nav-badge" id="nb-queues" hidden></span></a>
+ <a href="#/pm" data-nav="pm">跟 PM 說話</a>
+ <div class="nav-group">系統</div>
+ <a href="#/agents" data-nav="agents">Agent</a>
+ <a href="#/host" data-nav="host">主機</a>
+</nav>
 <main>
+<div class="page" data-page="todo">
 <section id="answersec" hidden><h2>回答問題</h2><div id="answerbox"></div></section>
+<section id="todosec"><h2>待你處理</h2><div id="todo"><div class="small">讀取中</div></div></section>
+</div>
+<div class="page" data-page="pm">
 <section id="pmsec"><h2>跟 PM 說話</h2>
-<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
- <span>直接對 PM 說話</span><span class="screw"></span><span class="screw"></span></div>
+<div class="panel">
  <div class="panel-bd">
   <div id="pmchat"></div>
   <div class="item">
@@ -1313,9 +1335,10 @@ PAGE = """<!doctype html>
    <div class="small" id="pmnote"></div>
   </div>
  </div></div></section>
+</div>
+<div class="page" data-page="agents">
 <section><h2>Agent</h2>
-<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
- <span>Agent 狀態面板</span><span class="screw"></span><span class="screw"></span></div>
+<div class="panel">
  <div class="panel-bd" id="agents"></div>
  <!-- 2026-12-22: the channel check lives OUTSIDE #agents on purpose.
       #agents is re-drawn every 10 s, which replaces the button. A click
@@ -1326,20 +1349,23 @@ PAGE = """<!doctype html>
   <button class="btn" data-channel-check="1">檢查各 Agent 通道是否可收活</button>
   <span class="small" id="chcheck"></span>
  </div></div></section>
+</div>
+<div class="page" data-page="gates">
 <section><h2>關卡</h2>
-<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
- <span>關卡狀態面板</span><span class="screw"></span><span class="screw"></span></div>
+<div class="panel">
  <div class="panel-bd" id="gates"></div></div></section>
 <section id="g6sec" hidden><h2>G6 最終下單批准</h2>
-<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
- <span>G6（花錢下單）</span><span class="screw"></span><span class="screw"></span></div>
+<div class="panel">
  <div class="panel-bd" id="g6"></div></div></section>
+</div>
+<div class="page" data-page="progress">
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
+</div>
 <!-- 2026-12-26 (owner): "web 也要可編輯 BOM csv". Static on purpose: the
      10 s refresh never touches this section, so an edit in progress is kept. -->
+<div class="page" data-page="bom">
 <section id="bomsec"><h2>BOM（累加式 G1→G4）</h2>
-<div class="panel"><div class="panel-hd"><span class="screw"></span><span class="screw"></span>
- <span>BOM 編輯</span><span class="screw"></span><span class="screw"></span></div>
+<div class="panel">
  <div class="panel-bd">
   <div class="bom-bar">
    <select class="inp bom-proj" id="bomproj"></select>
@@ -1354,10 +1380,29 @@ PAGE = """<!doctype html>
   <div class="bom-wrap" id="bomwrap"></div>
   <div id="bomcheck"></div>
  </div></div></section>
+</div>
+<!-- 2026-12-26 (owner): change requests. Static section, bound once. -->
+<div class="page" data-page="changes">
+<section id="crsec"><h2>變更單（已批准關卡的修改）</h2>
+<div class="panel">
+ <div class="panel-bd">
+  <div class="bom-bar"><select class="inp bom-proj" id="crproj"></select>
+   <button class="btn" data-cr-reload="1">重新載入</button>
+   <span class="small">PM 用 change_tool.py new 起草；你在這裡核准（會寫一列 DECISIONS、備份、撤銷起點關卡）或退回。</span></div>
+  <div class="small" id="crmsg"></div>
+  <div id="crlist"></div>
+ </div></div></section>
+</div>
+<div class="page" data-page="queues">
 <section><h2>佇列狀態</h2><div id="queues"></div></section>
 <section><h2>啟動佇列</h2><div id="requests"></div></section>
-<section><h2>主機</h2><div id="host"></div></section>
+</div>
+<div class="page" data-page="host">
+<section><h2>主機</h2><div id="host"></div>
+<div class="small" style="margin-top:8px">資料根：/home/alex_chiang/ai-electronics-ms7a37（與權威站 ai-electronics:8765 分開）</div></section>
+</div>
 </main>
+</div>
 <script src="/app.js"></script></body></html>
 """
 
@@ -1650,13 +1695,51 @@ width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 
 button.btn-no{position:relative;padding-left:26px}
 @media (prefers-reduced-motion:reduce){.led,button::before{box-shadow:none!important}}
 @media (max-width:640px){main{padding:4px 12px 32px}.bar{padding:10px 12px;flex-wrap:wrap}
-#agents .agent .arole{min-width:0}
+#agents .agent .arole{min-width:0}}
 
 @media (prefers-reduced-motion:no-preference){
 .st{transition:background-color 160ms cubic-bezier(.22,1,.36,1)}
 .agent>summary::before{transition:transform 160ms cubic-bezier(.22,1,.36,1)}
 .lce .lamp{transition:background 200ms cubic-bezier(.22,1,.36,1),box-shadow 200ms cubic-bezier(.22,1,.36,1)}
 button{transition:border-color 150ms cubic-bezier(.22,1,.36,1)}}
+/* 2026-12-26 (owner): left = functions, top = what is happening now, right = one page */
+.bar{align-items:center;z-index:5}
+.topinfo{display:flex;flex-wrap:wrap;gap:8px 18px;flex:1;justify-content:center;font-size:var(--t-xs)}
+.topinfo .ti{white-space:nowrap}
+.topinfo .ti b{font-weight:650}
+.topinfo a.ti{text-decoration:none;padding:1px 10px;border-radius:4px}
+.topinfo a.ti-alert{color:var(--bad);background:var(--bad-bg);font-weight:650}
+.topinfo a.ti-ok{color:var(--ok);background:var(--ok-bg)}
+.gchips{display:inline-flex;gap:4px}
+.topinfo a.gchip{padding:1px 7px;border-radius:4px;font-weight:650;text-decoration:none;border:1px solid transparent}
+.gchip-on{color:var(--ok);background:var(--ok-bg)}
+.gchip-warn{color:var(--warn);background:var(--warn-bg);border-color:var(--led-warn)!important}
+.gchip-bad{color:var(--bad);background:var(--bad-bg)}
+.gchip-running{color:#fff;background:var(--led-on)}
+.gchip-idle{color:var(--muted);background:var(--idle-bg)}
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:calc(100vh - 60px)}
+.side{position:sticky;top:60px;align-self:start;height:calc(100vh - 60px);overflow-y:auto;
+padding:12px 0;background:var(--surface);border-right:1px solid var(--line)}
+.side .nav-group{padding:14px 20px 4px;font-size:var(--t-xs);color:var(--muted);font-weight:600}
+.side a{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;color:var(--text);
+text-decoration:none;border-left:3px solid transparent}
+.side a:hover{background:var(--idle-bg)}
+.side a.active{border-left-color:var(--accent);background:var(--idle-bg);color:var(--accent);font-weight:650}
+.nav-badge{min-width:22px;padding:0 7px;border-radius:10px;background:var(--bad);color:#fff;
+font-size:12px;font-weight:700;text-align:center;line-height:20px}
+.layout>main{max-width:1200px;width:100%;margin:0;padding:8px 32px 48px}
+.page{display:none}
+.page.active{display:block}
+.page>section:first-child{margin-top:20px}
+.todo-item{display:flex;gap:10px;align-items:baseline}
+.todo-item .st{flex:none}
+.todo-item a{margin-left:auto;white-space:nowrap;font-size:var(--t-xs)}
+@media (max-width:820px){.layout{grid-template-columns:1fr}
+.side{position:static;height:auto;display:flex;flex-wrap:wrap;gap:2px;padding:6px;border-right:none;border-bottom:1px solid var(--line)}
+.side .nav-group{display:none}
+.side a{padding:6px 12px;border-left:none;border-radius:6px}
+.layout>main{padding:4px 12px 32px}
+.topinfo{justify-content:flex-start}}
 """
 
 JS = r"""
@@ -2244,7 +2327,7 @@ function gates(g){
  ${GATEMSG?`<div class="item">${GATEMSG.ok?"<b>已完成</b>":(GATEMSG.text.startsWith("ℹ️")?"<b>已經在跑</b>":(GATEMSG.text.startsWith("正在")?"<b>處理中</b>":"<b>失敗</b>"))}<div class="small" style="white-space:pre-wrap">${esc(GATEMSG.text)}</div></div>`:""}
  <div class="matrix">${cells}</div></div>`;
  const s=el.querySelector("#gate-project");
- if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();});
+ if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();if(LASTD)topInfo(LASTD);});
  const np=el.querySelector("#new-project-go");
  if(np) np.addEventListener("click",()=>{
   const inp=el.querySelector("#new-project-name");
@@ -2748,6 +2831,7 @@ async function load(){
   await loadApprovals();progress(d.progress);answerBox(d.progress);agents(d.agents);queues(d.queues||[]);gates(d.gates);host(d.host);
   pmSetup();
   await loadG6();
+  LASTD=d;todoList(d);topInfo(d);
  }catch(e){document.getElementById("meta").textContent="讀取失敗："+e}
 }
 // G6's state comes from its own endpoint, because it needs the review
@@ -2889,6 +2973,139 @@ async function bomInit(){
  window.addEventListener("beforeunload",e=>{if(BOM.dirty){e.preventDefault();e.returnValue=""}});
  bomGates();bomLoad();
 }
+// ---- 2026-12-26 (owner): change requests -----------------------------
+const CRST={draft:["草稿：等你核准","owner"],in_progress:["進行中","running"],closed:["已結案","idle"],rejected:["已退回","idle"]};
+let CRBUSY=false;
+function crMsg(t,ok){const m=document.getElementById("crmsg");m.className="small "+(ok===true?"bom-ok":ok===false?"bom-bad":"");m.textContent=t||""}
+async function crLoad(){
+ const proj=document.getElementById("crproj").value;const el=document.getElementById("crlist");
+ if(!proj){el.innerHTML="";return}
+ try{
+  const r=await fetch("/api/changes?project="+encodeURIComponent(proj),{cache:"no-store"});const j=await r.json();
+  if(!j.ok){el.innerHTML=`<div class="small bom-bad">${esc(j.message||"讀取失敗")}</div>`;return}
+  if(!j.changes.length){el.innerHTML='<div class="small">這個專案沒有變更單。</div>';return}
+  el.innerHTML=j.changes.slice().reverse().map(c=>{
+   const s=CRST[c.status]||[c.status,"idle"];
+   const ver=Object.entries(c.verify||{}).map(([g,v])=>`${esc(g)}：${esc(v.join("、"))}`).join("；");
+   const prog=(c.chain||[]).map(g=>`${esc(g)} ${j.gates[g]==="已批准"?"✓":"…"}`).join(" → ");
+   const act=c.status==="draft"?`<div style="margin-top:6px"><button class="btn btn-ok" data-cr-approve="${esc(c.id)}">核准並開始變更</button>
+     <input class="inp" style="width:260px;display:inline-block;margin:0 6px" placeholder="退回理由（選填）" data-cr-reason="${esc(c.id)}">
+     <button class="btn btn-no" data-cr-reject="${esc(c.id)}">退回</button></div>`:"";
+   return `<div class="item"><b>${esc(c.id)}</b> <span class="st st-${s[1]}">${esc(s[0])}</span> ${c.decision?`<span class="small">${esc(c.decision)}</span>`:""}
+    <div>${esc(c.change)}</div>
+    <div class="small">原因：${esc(c.reason)}　發現於 ${esc(c.found_at)}　起點 ${esc(c.start_gate)}　影響：${esc((c.impact||[]).map(t=>t+" "+(c.labels[t]||"")).join("、"))}</div>
+    <div class="small">下游驗證：${ver||"—"}</div><div class="small">重新批准進度：${prog}</div>
+    <div class="small">檔案：${esc(c.file)}${c.snapshot?`　備份：${esc(c.snapshot.file)}`:""}</div>${act}</div>`}).join("");
+  el.querySelectorAll("button[data-cr-approve]").forEach(b=>b.addEventListener("click",()=>crDecide(proj,b.dataset.crApprove,"approve",b)));
+  el.querySelectorAll("button[data-cr-reject]").forEach(b=>b.addEventListener("click",()=>{
+   const inp=el.querySelector(`input[data-cr-reason="${b.dataset.crReject}"]`);crDecide(proj,b.dataset.crReject,"reject",b,inp?inp.value:"")}));
+ }catch(e){el.innerHTML=`<div class="small bom-bad">讀取失敗：${esc(e)}</div>`}
+}
+async function crDecide(proj,id,action,btn,reason=""){
+ if(CRBUSY)return;
+ const q=action==="approve"
+  ?`核准 ${id}？\n會寫一列 DECISIONS.md、備份 EasyEDA 專案與 drafts，並撤銷起點關卡（它和之後已批准的關卡改回待批准）。`
+  :`退回 ${id}？不會撤銷任何關卡。`;
+ if(!confirm(q))return;
+ CRBUSY=true;btn.disabled=true;crMsg(action==="approve"?"核准中…（含備份，可能要一點時間）":"退回中…");
+ try{
+  const r=await fetch("/api/change/decide",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:proj,id,action,reason})});
+  const j=await r.json();crMsg(j.message||(j.ok?"完成":"失敗"),!!j.ok);
+ }catch(e){crMsg("失敗："+e,false)}
+ CRBUSY=false;btn.disabled=false;crLoad();
+}
+async function crInit(){
+ try{
+  const r=await fetch("/api/bom",{cache:"no-store"});const j=await r.json();
+  const s=document.getElementById("crproj");
+  s.innerHTML=(j.projects||[]).map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join("");
+  s.addEventListener("change",crLoad);
+ }catch(e){crMsg("讀取專案清單失敗："+e,false);return}
+ document.querySelector("button[data-cr-reload]").addEventListener("click",crLoad);
+ crLoad();
+}
+// 2026-12-26 (owner): left = functions, top = what is happening now,
+// right = one page. Pages are switched by the hash (#/gates ...); the
+// sections keep drawing in the background, so a page is never stale.
+const PAGES=["todo","progress","gates","changes","bom","queues","pm","agents","host"];
+function showPage(name){
+ if(!PAGES.includes(name)) name="progress";
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.dataset.page===name));
+ document.querySelectorAll("#sidenav a[data-nav]").forEach(a=>{
+  const on=a.dataset.nav===name;a.classList.toggle("active",on);
+  if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+ try{localStorage.setItem("orgarch.page",name)}catch(e){}
+}
+function pageFromHash(){
+ const m=(location.hash||"").match(/^#\/([a-z]+)/);
+ let saved=null;try{saved=localStorage.getItem("orgarch.page")}catch(e){}
+ showPage(m?m[1]:(saved||"progress"));
+}
+window.addEventListener("hashchange",pageFromHash);
+pageFromHash();
+function badge(id,n,text){
+ const b=document.getElementById(id);if(!b)return;
+ if(n){b.hidden=false;b.textContent=text||String(n)}else{b.hidden=true}
+}
+// Everything only the owner can do, in one list. Each line links to the
+// page where the owner actually does it.
+const TODO_KIND={problem:["問題","problem","agents"],pending:["待確認","waiting","gates"],
+ waiting:["等你批准","waiting","queues"],answer:["等你回答","answer","todo"],
+ owner:["要你處理","owner","gates"],do:["要你做","owner","progress"],
+ approval:["等你批准","waiting","queues"],g6:["G6 下單","owner","gates"]};
+let TODO_N=0;
+let LASTD=null;
+function todoList(d){
+ const items=[];
+ for(const p of (d.progress||[]))
+  for(const x of (p.steps||[]))
+   if(x&&typeof x==="object"&&x.kind==="do") items.push({kind:"do",text:`${p.project}：${x.text}`});
+ for(const a of (d.attention||[])) items.push(a);
+ if(APPROVALS.length) items.push({kind:"approval",text:`${APPROVALS.length} 條指令等你批准（在佇列頁按允許或拒絕）`});
+ const g6=document.getElementById("g6sec");
+ if(g6&&!g6.hidden) items.push({kind:"g6",text:"G6 最終下單等你批准"});
+ const ans=document.getElementById("answersec");
+ const asking=ans&&!ans.hidden;
+ TODO_N=items.length+(asking?1:0);
+ badge("nb-todo",TODO_N);
+ badge("nb-g6",g6&&!g6.hidden?1:0,"G6");
+ const el=document.getElementById("todo");
+ if(!items.length){el.innerHTML=`<div class="list"><div class="item small">${asking?"其他沒有了，只剩上面的問題要回答。":"目前沒有要你處理的事。"}</div></div>`;return}
+ el.innerHTML=`<div class="list">${items.map(a=>{
+  const k=TODO_KIND[a.kind]||["",a.kind||"idle","progress"];
+  const go=k[2]==="todo"?"":`<a href="#/${k[2]}">前往</a>`;
+  const det=a.detail?`<details><summary class="small">細節</summary><pre class="view">${esc(a.detail)}</pre></details>`:"";
+  return `<div class="item"><div class="todo-item"><span class="st st-${esc(k[1])}">${esc(k[0]||a.kind)}</span><span>${esc(a.text)}</span>${go}</div>${det}</div>`;
+ }).join("")}</div>`;
+}
+// The top bar: the current gate, the queue, the agents and the owner's count.
+function topInfo(d){
+ const parts=[];
+ const gs=d.gates||[];
+ const g=gs.find(x=>x.project===GATE_SEL)||gs[0];
+ if(g){
+  // 2026-12-26 (owner): "關卡也放至上方" - G0..G6 as small chips, same
+  // colour rule as the gate panel (gateLamp), click -> the gate page.
+  const chips=(g.rows||[]).map(r=>`<a class="gchip gchip-${esc(gateLamp(r))}" href="#/gates" title="${esc(r.gate)} ${esc(r.name||"")}：${esc(r.status||"")}">${esc(r.gate)}</a>`).join("");
+  parts.push(`<span class="ti">專案 <b>${esc(g.project)}</b></span><span class="ti gchips">${chips}</span>`);
+ }
+ const qs=d.queues||[];
+ const run=qs.filter(q=>q.status==="running");
+ const bad=qs.filter(q=>["failed","stuck","waiting_owner"].includes(q.status));
+ parts.push(`<span class="ti">佇列：${run.length?run.map(q=>`<b>${esc(q.name)}</b> 執行中`).join("、"):"沒有執行中"}${bad.length?`，${bad.length} 個要處理`:""}</span>`);
+ badge("nb-queues",bad.length+APPROVALS.length);
+ const ag=d.agents||[];
+ const n=s=>ag.filter(a=>a.state===s).length;
+ const ap=[`執行中 ${n("running")}`];
+ if(n("waiting"))ap.push(`等批准 ${n("waiting")}`);
+ if(n("stuck"))ap.push(`卡住 ${n("stuck")}`);
+ if(n("offline"))ap.push(`離線 ${n("offline")}`);
+ parts.push(`<span class="ti">Agent：${ap.join("、")}</span>`);
+ parts.push(TODO_N?`<a class="ti ti-alert" href="#/todo">待你處理 ${TODO_N}</a>`:`<a class="ti ti-ok" href="#/todo">沒有待辦</a>`);
+ document.getElementById("topinfo").innerHTML=parts.join("");
+}
+crInit();
 bomInit();
 load();loadRequests();setInterval(load,10000);setInterval(loadRequests,30000);
 """
@@ -3077,6 +3294,11 @@ class Handler(BaseHTTPRequestHandler):
                               "application/json; charset=utf-8")
         if u.path == "/api/requests.json":
             return self._send(200, json.dumps(qc.describe_requests(), ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/changes":
+            q = urllib.parse.parse_qs(u.query)
+            code, body = qc.change_list((q.get("project", [""])[0] or "").strip())
+            return self._send(code, json.dumps(body, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/bom/download":
             # 2026-12-26 (owner): "BOM 編輯:沒有導出". Same path rule as the
@@ -3310,6 +3532,25 @@ class Handler(BaseHTTPRequestHandler):
             code, msg = qc.g6_web_revoke(str(body.get("project", "")))
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
                                               ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/change/decide":
+            # 2026-12-26 (owner): approve / reject a change request. Same cross-site guard
+            # as the BOM save: JSON body only, Origin (when sent) must be this page.
+            ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            origin = self.headers.get("Origin") or ""
+            host = self.headers.get("Host") or ""
+            if ctype != "application/json" or (origin and urllib.parse.urlsplit(origin).netloc != host):
+                return self._send(403, json.dumps({"ok": False, "message": "拒絕：只接受本頁送出的 JSON"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if 0 < n < 100_000 else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            code, msg = qc.change_web_decide(str(body.get("project", "")), str(body.get("id", "")),
+                                             str(body.get("action", "")), str(body.get("reason", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg}, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/bom/save":
             # 2026-12-26 (owner): BOM edit. This endpoint writes a project
