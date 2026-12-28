@@ -1,0 +1,98 @@
+h2. 目的
+
+老闆 2026-12-28 提問：@ai-electronics-ms7a37@ 這套多 Agent 架構全部使用 MiniMax M2.7 時，如何做最佳模型分配。本 issue 記錄 PM 的實測結果、現況盤點與建議方案。全部數據來自實機測試與官方文件查讀，非憑印象。
+
+h2. 現況盤點（實測 2026-12-28）
+
+11 個 Hermes profile 全部使用同一套模型設定，*沒有任何分層*：
+
+|_. profile |_. model |_. provider |_. base_url |_. reasoning_effort |_. max_turns |_. fallback |
+| @ms7a37-pm@ | @MiniMax-M2.7@ | minimax | @api.minimax.io/anthropic@ | medium | 150 | M2.7 chat_completions |
+| @ms7a37-rd@ | 同上 | minimax | 同上 | medium | 150 | 同上 |
+| @ms7a37-qa@ | 同上 | minimax | 同上 | medium | 150 | 同上 |
+| @ms7a37-product@ | 同上 | minimax | 同上 | medium | 150 | 同上 |
+| @ms7a37-ceo@ | 同上 | minimax | 同上 | medium | 150 | 同上 |
+| @ms7a37-fw@ | 同上 | minimax | 同上 | medium | 150 | 同上 |
+| @orgarch@ / @-rd@ / @-qa@ / @-product@ / @-ceo@ | 同上 | minimax | 同上 | medium | 30（rd 60） | *[]（無 fallback）* |
+
+其他關鍵設定：
+* @delegation.model@ = 空字串 → 子 Agent *繼承父層模型*（= M2.7）
+* @delegation.reasoning_effort@ = 空 → 繼承
+* @auxiliary.free_only: true@ → 輔助模型（摘要／web_extract／vision）僅用免費模型
+
+h2. M2.7 的能力邊界（實測 ＋ 官方文件）
+
+* *thinking 模式*：M2.7 在 Anthropic 相容端 *只支援 manual thinking*（@thinking.type="enabled"@ ＋ @budget_tokens@），*不支援 adaptive*。官方 Compare Models 表只有 M4／M4-Highspeed／M3.1-Flash 標示 @adaptive only@。
+* *effort 深度調節*：M2.7 *不在官方 effort 支援清單*（low／medium／high／xhigh／max 僅列 M4 系列、M3.1-Flash、DeepSeek-Flash）。實測 @output_config.effort=low@ 與 @=max@ 端點皆接受不報錯，但 thinking_tokens 差異極小（low 8 tokens、max 27 tokens），*不能當作可靠的 effort 分級依據*。
+* *Hermes 實際路徑*：@agent/anthropic_adapter.py:3069@ 對非 Claude 模型送出 @thinking={"type":"enabled","budget_tokens":budget}@ ＋ @temperature=1@ ＋ @max_tokens=max(effective_max_tokens, budget+4096)@。@THINKING_BUDGET@（同檔第 77 行）= @{xhigh:32000, high:16000, medium:8000, low:4000}@。
+
+h3. 關鍵發現：xhigh 檔位在 M2.7 上實際失效
+
+實測 @budget_tokens=8000@（medium）：有 thinking block，@thinking_tokens: 14@，@max_tokens=12096@。
+實測 @budget_tokens=32000@（xhigh）：*沒有 thinking block*，@output_tokens: 2@，*無 thinking_tokens 欄位*。
+
+推論：budget 過大時 M2.7 退化成直答，推理預算被浪費。*實際可用範圍是 8000～16000*，@xhigh@ 這檔在 M2.7 上不該用。
+
+h2. M2.7 與 M Plan 的關係（帳務風險）
+
+* M Plan 內含模型只有 *M4、M3.1 Flash、DeepSeek V4.1 Flash*（FAQ 明文）。*M2.7 不在內*。
+* M Plan API key 與標準 API key *不能互換*（FAQ 明文）。M Plan key 走訂閱額度；標準 key 扣帳戶餘額。
+* pay-as-you-go 定價的端點會以對應端點價格扣 M Plan 額度（FAQ）。
+* 官方文件已把 M2.7 歸入 *Legacy Models*，Supported Models 表只列 M4／M4-Highspeed／M3.1-Flash／M3／DeepSeek-Flash。
+* 但實測 @GET /v1/models@ 仍回傳 @MiniMax-M2.7@ 與 @MiniMax-M2.7-highspeed@，兩個端點實測呼叫皆成功（OpenAI 相容端與 Anthropic 相容端）。
+* 官方 M2.7 定價頁面查不到（Legacy 表格只列 M3），*定價金額未驗證*。
+
+*後果：11 個 profile 全跑 M2.7 ＝ 全部不在訂閱內含模型範圍，多 Agent 並行時成本放大 N 倍。這是成本問題不是技術問題。*
+
+h2. 建議方案
+
+h3. 方案 A：只改 M2.7 內部分層（零成本變更、零風險、但省不了錢）
+
+依各角色工作性質分配 thinking budget：
+
+|_. profile |_. reasoning_effort |_. budget_tokens |_. 理由 |
+| @ms7a37-pm@ | high | 16000 | 規劃／驗收／裁示落實，判斷錯了要自己扛 |
+| @ms7a37-qa@ | high | 16000 | 挑錯需要推理深度，PM 可依賴它 |
+| @ms7a37-rd@ | medium | 8000 | 多為查證與整理 |
+| @ms7a37-product@ | medium | 8000 | 有工具與既有流程輔助 |
+| @ms7a37-ceo@ | medium | 8000 | 幾何與公差計算靠工具 |
+| @ms7a37-fw@ | low | 4000 | 程式碼類，推理需求最低、成本最省 |
+| @orgarch-*@ | 維持 medium | 8000 | 舊三體系，先不動 |
+
+另需兩項必做修正：
+# *補 @orgarch-*@ 的 @fallback_providers@*：現為 @[]@，M2.7 一掛整個 agent 死；應比照 ms7a37-* 加 M2.7 chat_completions fallback。
+# *不要用 @xhigh@*：實測失效（見上文）。
+
+h3. 方案 B：改成分層模型（成本大降且 effort 分級才真的有效）
+
+依官方 Model Pairing Guide 原則（@M4 思考與審查，Flash 查證與執行@）：
+
+|_. 用途 |_. 模型 |_. 理由 |
+| 深度推理（PM 驗收、QA 挑錯） | @MiniMax-M4@ | 支援 adaptive thinking ＋ effort 分級 |
+| 大量機械性工作（rd 查料號、fw 寫程式） | @MiniMax-M3.1-Flash@ | 1M context、adaptive ＋ effort、$0.15/$0.60 per M tokens |
+| 保留 M2.7 | 特定需要時 | 仍在 API 上，實測可用 |
+
+*M3.1-Flash 是關鍵*：它是唯一同時具備「adaptive thinking ＋ 完整 effort 分級 ＋ 1M context ＋ 低價 ＋ 在 M Plan 內含」的模型。
+
+h3. 方案 C：先量測再說（老闆偏好低成本探針）
+
+各 profile 打同一份測試輸入，比對 M2.7／M3.1-Flash／M4 的輸出品質與 token 消耗，看數據再定。
+
+h2. 待老闆裁示
+
+# 選 A／B／C 哪一案。
+# @MINIMAX_API_KEY@ 是 M Plan key 還是標準 pay-as-you-go key（PM 未能驗證，key 內容不外印）—— 這決定成本歸屬。
+# 方案 B 需先量測 M3.1-Flash 與 M4 的實際消耗。
+
+h2. 已驗證與未驗證
+
+*已驗證（實機實測）*：M2.7 在 @/v1/models@ 清單中；OpenAI 相容端與 Anthropic 相容端呼叫皆成功；@output_config.effort@ 寬容接受；manual thinking @budget_tokens=8000@ 與 @=32000@ 的行為差異；Hermes adapter 對 minimax 走 manual 路徑。
+
+*未驗證*：M2.7 的官方定價金額（文件 Legacy 區查不到）；@MINIMAX_API_KEY@ 的類型；M3.1-Flash 與 M4 在本專案工作型態下的實際品質與消耗。
+
+h2. 相關 commit
+
+本 issue 前的工作已在本機 commit（依老闆指示 *不 push*）：
+* @693c1b2@ 文件：GATES.md 規則區塊更正為現行授權（G0～G5 由 PM 批准）
+* @695a147@ 清理：移除研究資料夾內 42 個假文件／下載殘檔
+* @1eddf05@ 佇列：封存過時的 g2-docs-evidence request，改立 D-034 專屬 request
