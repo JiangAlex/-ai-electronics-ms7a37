@@ -1,7 +1,14 @@
 # AI 電子產品研發工作站：工作紀錄（memory）
 
-最後更新：2026-12-26（barcode-scanner-ms7a37 的 G3／G4 正式批准、佇列分流整理；待老闆裁示：三件改板工作無人承接、D-040 USB FS 總長、G5 啟動時機）
+最後更新：2026-12-26（新增 §0 專案定位；barcode-scanner-ms7a37 的 G3／G4 正式批准、佇列分流整理；待老闆裁示：三件改板工作無人承接、D-040 USB FS 總長、G5 啟動時機）
 Redmine：http://blog.softsnail.com:2024/issues/149（工作站，專案 ProBiz-CompanySim-orgarch）；本地 LLM：http://blog.softsnail.com:2024/issues/151（專案 local-llm-deployment）；Edge-AI-MfgTest：http://blog.softsnail.com:2024/issues/152
+
+## 0. 專案定位（老闆 2026-12-26 指示，所有 agent 與工具都要照此理解）
+
+- **誰提需求：** 使用者（老闆）提出需求。
+- **工作站怎麼做：** ai-electronics-ms7a37 回應完成需求所需要的條件，**詢問老闆之後**，自動化完成老闆要的產品。需要老闆決定的事（規格取捨、批准、花錢）一律先問，不自行決定。
+- **主要工具：** 以 EasyEDA 為主（原理圖、PCB），機構用 OpenSCAD／FreeCAD。
+- **不是單一專案：** 工作站要服務很多個硬體專案，共用的工具與流程不得寫死特定專案（見 `.kiro/steering/multi-project.md`、Redmine #164）。
 
 ## 1. 現況總覽
 
