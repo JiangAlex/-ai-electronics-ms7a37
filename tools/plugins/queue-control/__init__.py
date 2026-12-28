@@ -36,7 +36,7 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 OWNER_TELEGRAM_ID = "1092944593"
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+ROOT = Path(__file__).resolve().parents[3]   # tools/plugins/queue-control/__init__.py -> workstation root
 QUEUE_SCRIPT = ROOT / "tools" / "scripts" / "relay_queue.py"
 MAX_REPLY = 3800
 VIA = "老闆經 Telegram /q"
@@ -85,7 +85,7 @@ def _launch(rq, queue_file: str, name: str, dry: bool) -> str:
     py = shutil.which("python3", path=CLEAN_PATH) or "/usr/bin/python3"
     argv = [py, str(QUEUE_SCRIPT), "run", queue_file] + (["--dry-run"] if dry else [])
     if shutil.which("systemd-run"):
-        unit = f"ms7a37-queue-{name}-{time.strftime('%m%d%H%M%S')}"
+        unit = f"ms7a37-queue-{name}-{time.strftime('%m%d%H%M%S')}"  # hardcode-ok: host service name
         cmd = ["systemd-run", "--user", "--collect", "--quiet", f"--unit={unit}",
                f"--working-directory={ROOT}", "-p", f"StandardOutput=append:{log}",
                "-p", f"StandardError=append:{log}", f"--setenv=PATH={CLEAN_PATH}",

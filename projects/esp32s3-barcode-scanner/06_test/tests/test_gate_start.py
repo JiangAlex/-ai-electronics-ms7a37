@@ -36,18 +36,20 @@ spec.loader.exec_module(relay)
 
 
 @pytest.fixture
-def gate_request_file():
-    """Remove any gate request around the test and put it back after."""
+def gate_request_file(tmp_path, monkeypatch):
+    """A gate request in a temporary requests folder.
+
+    2026-12-28 (#164): this used to delete the REAL request file
+    (logs/queue/requests/gate-esp32s3-barcode-scanner-g0.json), let the
+    test write it, and put the old content back afterwards - so a test
+    that stopped half way could lose the real file. The test now gets its
+    own folder and never touches the real one.
+    """
+    reqs = tmp_path / "requests"
+    reqs.mkdir()
+    monkeypatch.setattr(qc, "REQUESTS_DIR", reqs)
     name = qc.gate_request_name(PROJ, "G0")
-    path = qc.REQUESTS_DIR / f"{name}.json"
-    old = path.read_text(encoding="utf-8") if path.exists() else None
-    if path.exists():
-        path.unlink()
-    yield path
-    if old is not None:
-        path.write_text(old, encoding="utf-8")
-    else:
-        path.unlink(missing_ok=True)
+    yield reqs / f"{name}.json"
 
 
 def test_gate_rows_come_from_gates_md():

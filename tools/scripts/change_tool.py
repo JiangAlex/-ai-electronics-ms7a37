@@ -46,7 +46,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parents[2]
 PROJECTS = ROOT / "projects"
 BACKUPS = ROOT / "backups"
-EASYEDA_PROJECTS = Path("/home/alex_chiang/Documents/EasyEDA-Pro/projects")
+EASYEDA_PROJECTS = Path.home() / "Documents" / "EasyEDA-Pro" / "projects"
 GATES = [f"G{i}" for i in range(7)]
 CR_RE = re.compile(r"^CR-\d{3}$")
 PROJECT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")

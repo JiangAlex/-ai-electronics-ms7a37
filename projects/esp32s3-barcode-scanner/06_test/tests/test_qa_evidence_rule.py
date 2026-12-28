@@ -38,14 +38,24 @@ def _load(name):
 
 
 def test_the_rule_matches_the_runner_regex():
-    """The copy must use the same two regexes as relay_queue."""
-    src = (ROOT / "tools/scripts/relay_queue.py").read_text(encoding="utf-8")
-    m = re.search(r"EVIDENCE_PATH_RX = re\.compile\(r\"([^\"]+)\"\)", src)
-    assert m, "relay_queue.py 的 EVIDENCE_PATH_RX 不見了"
-    assert qc._EVIDENCE_PATH_RX.pattern == m.group(1)
-    m2 = re.search(r"EVIDENCE_LINE_RX = re\.compile\(\s*\n?\s*r\"([^\"]+)\"", src)
-    assert m2, "relay_queue.py 的 EVIDENCE_LINE_RX 不見了"
-    assert qc._EVIDENCE_LINE_RX.pattern == m2.group(1)
+    """The copy must use the same two regexes as relay_queue.
+
+    2026-12-26 (Redmine #164 S2): the path rule is now built from the real
+    home directory in both files, so the patterns are compared as loaded
+    objects, not by reading a string literal out of the source.
+    """
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "relay_queue_for_rule_test", ROOT / "tools/scripts/relay_queue.py")
+    rq = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rq)
+    assert rq.EVIDENCE_PATH_RX.pattern, "relay_queue.py 的 EVIDENCE_PATH_RX 不見了"
+    assert qc._EVIDENCE_PATH_RX.pattern == rq.EVIDENCE_PATH_RX.pattern
+    assert qc._EVIDENCE_LINE_RX.pattern == rq.EVIDENCE_LINE_RX.pattern
+    # the rule must still accept a real absolute path and refuse a relative one
+    real = str(ROOT / "projects" / "p" / "a.md") + " 第 3 行"
+    assert qc._EVIDENCE_PATH_RX.search(real) and rq.EVIDENCE_PATH_RX.search(real)
+    assert not qc._EVIDENCE_PATH_RX.search("projects/p/a.md 第 3 行")
 
 
 def test_a_line_reference_without_a_path_is_reported():

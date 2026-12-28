@@ -87,7 +87,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
 import eda_awake  # noqa: E402  2026-12-24: keep the screen unlocked for the whole EasyEDA baton
 
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+ROOT = Path(__file__).resolve().parents[2]   # tools/scripts/ -> workstation root
 STATE_DIR = ROOT / "logs" / "queue"
 try:
     HOST = json.loads((ROOT / "host_overrides.json").read_text(encoding="utf-8"))
@@ -95,7 +95,7 @@ except Exception:
     HOST = {}
 QA_ON = bool(HOST.get("qa_check"))
 QA_DIR = STATE_DIR / "qa"
-LOCK_DIR = Path.home() / ".cache" / "ms7a37-queue"
+LOCK_DIR = Path.home() / ".cache" / "ms7a37-queue"  # hardcode-ok: host service name
 PROFILES_DIR = Path.home() / ".hermes" / "profiles"
 def _find_hermes() -> str:
     """ssh / systemd shells often lack ~/.local/bin in PATH."""
@@ -673,7 +673,7 @@ def exec_cli(ctx, prompt) -> tuple[int, list[str]]:
 
 
 # ---------------------------------------------------------------- API backend (/v1/runs)
-API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"
+API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"  # hardcode-ok: host service name
 PENDING_DIR = STATE_DIR / "pending"
 
 
@@ -1000,15 +1000,15 @@ QA_RULES = """你是 QA（品質檢驗）。只做客觀檢驗，不修改被檢
  "checks": [{"item": "檢驗項目", "result": "pass" | "fail" | "n/a", "evidence": "看了哪個檔案、哪一行或哪個數值"}],
  "reasons": ["fail 時：負責角色要改的具體事項，一條一件事"],
  "unverified": ["產出中標示未驗證的項目"]}
-- **證據規定（2026-12-17 老闆指示）**：判 pass 的每一項，evidence 一定要寫你這次用 read_file（或工具）實際讀過的檔案**絕對路徑與行號**（檢查的是目錄是否存在時，寫目錄的絕對路徑即可），例如「/home/alex_chiang/ai-electronics-ms7a37/projects/p/logs/verify/x.md 第 2 行」或「…/result.json:15」。沒有讀過的來源（例如憑記憶寫「依 Datasheet」）不能判 pass：改判 n/a 並寫進 unverified；任務明確要求這項必須有來源時判 fail。佇列會檢查這條規定，不符合的報告會被退回重寫。**一項 evidence 引用多個檔案時，每一個檔案都要寫完整絕對路徑（以 /home/alex_chiang/ 開頭）；只寫檔名（例如「design_netlist_g2_v0.1.json 第22行」）會被判不合格。交報告前逐項自查：每個 pass 的 evidence 至少有一個 /home/alex_chiang/… 路徑，並且有行號（例如「…/a.json 第22-25行」或「…/b.md:44」）。**（2026-12-23：g2-z1-1a 因 4b 項只寫檔名，被退回兩次後佇列停止。）
+- **證據規定（2026-12-17 老闆指示）**：判 pass 的每一項，evidence 一定要寫你這次用 read_file（或工具）實際讀過的檔案**絕對路徑與行號**（檢查的是目錄是否存在時，寫目錄的絕對路徑即可），例如「__ROOT__/projects/p/logs/verify/x.md 第 2 行」或「…/result.json:15」。沒有讀過的來源（例如憑記憶寫「依 Datasheet」）不能判 pass：改判 n/a 並寫進 unverified；任務明確要求這項必須有來源時判 fail。佇列會檢查這條規定，不符合的報告會被退回重寫。**一項 evidence 引用多個檔案時，每一個檔案都要寫完整絕對路徑（以 /home/alex_chiang/ 開頭）；只寫檔名（例如「design_netlist_g2_v0.1.json 第22行」）會被判不合格。交報告前逐項自查：每個 pass 的 evidence 至少有一個 /home/alex_chiang/… 路徑，並且有行號（例如「…/a.json 第22-25行」或「…/b.md:44」）。**（2026-12-23：g2-z1-1a 因 4b 項只寫檔名，被退回兩次後佇列停止。）
 - **不要用 shell 的 for／while 迴圈或複合指令（例如 `for f in ...; do grep ...; done`）檢查檔案**：這類指令會被安全檢查判為需要人工批准，佇列會停下來等人（2026-12-23 g2-z1-1a 的 QA 因此等了批准）。改成逐檔各用一次 read_file 或單一 `grep -n 關鍵字 /絕對路徑/檔案`（一次一個檔案、不串接）。
 - fail 只用在有具體、可修正的問題；reasons 要寫負責角色看得懂、能照著改的要求。
-- 不得修改任何被檢驗的檔案，也不要用 terminal 寫檔；只寫上面這一個 JSON。"""
+- 不得修改任何被檢驗的檔案，也不要用 terminal 寫檔；只寫上面這一個 JSON。""".replace("__ROOT__", str(ROOT))
 
-EVIDENCE_PATH_RX = re.compile(r"/home/alex_chiang/\S+")
+EVIDENCE_PATH_RX = re.compile(re.escape(str(Path.home())) + r"/\S+")
 EVIDENCE_LINE_RX = re.compile(r"第\s*\d+\s*(?:[-–~～至到、,，]\s*\d+\s*)*行|:\d+|\bL\d+\b|\bline\s*\d+", re.I)
 FAKE_QA_PASS = {"result": "pass", "checks": [{"item": "fake", "result": "pass",
-                                              "evidence": "/home/alex_chiang/ai-electronics-ms7a37/fake.md 第 1 行"}]}
+                                              "evidence": f"{ROOT}/fake.md 第 1 行"}]}
 
 
 def qa_report_problems(rv: dict) -> list[str]:
@@ -1607,7 +1607,7 @@ def _pio() -> str:
 
 
 def default_notify() -> str | None:
-    f = Path.home() / ".config" / "ms7a37-queue" / "notify.json"
+    f = Path.home() / ".config" / "ms7a37-queue" / "notify.json"  # hardcode-ok: host service name
     try:
         return json.loads(f.read_text()).get("target")
     except Exception:

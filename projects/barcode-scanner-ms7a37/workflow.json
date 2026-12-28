@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "project": "barcode-scanner-ms7a37",
+  "title": "條碼掃描器（MS-7A37）",
+  "data_module": "workflow/gate_data.py"
+}

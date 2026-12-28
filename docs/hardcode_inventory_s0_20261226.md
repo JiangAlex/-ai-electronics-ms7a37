@@ -84,3 +84,34 @@ python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/hardcode_inventory
 ```
 
 S2 完成後再跑一次，`shared_must_be_zero_code_and_string` 必須是 0。
+
+## 6. 進度更新（2026-12-26，S1／S2 之後）
+
+盤點口徑在 S2 調整過：`ms7a37` 是這台主機的代號，不是專案名，所以主機名與角色代號（`orgarch-*`）不再算專案值；刻意保留的主機層名稱用 `# hardcode-ok` 標記。下表用**同一把新尺**量 S1 commit 與現況。
+
+| 指標 | S1 commit 時 | 現況 | S2 目標 |
+|---|---|---|---|
+| 共用程式寫死的專案值（程式碼＋字串） | 207 | **67** | 0 |
+| 含 `ms7a37`／`barcode-scanner` 的行數 | 207 | 119 | 0（註解除外） |
+| `queue_core.py` 行數 | 6123 | 5139 | — |
+
+剩下的 67 處：`gen_agents.py` 18、`queue_core.py` 11（G1 重做派工的文字、韌體路徑）、`build_parts_evidence.py` 10、`relay_queue.py` 9、其餘小檔。
+
+## 7. 進度更新（2026-12-26，tools/scripts 處理後）
+
+| 指標 | S1 commit 時 | S2 引擎後 | 現況 |
+|---|---|---|---|
+| 共用程式寫死的專案值（程式碼＋字串） | 207 | 67 | **25** |
+| 含專案名的行 | 207 | 119 | 86 |
+
+剩下的 25 處分兩類，都需要老闆決定才能處理：
+
+| 類別 | 位置 | 處數 | 卡在哪裡 |
+|---|---|---|---|
+| 韌體路徑 | `gen_agents.py`、`fw_flash.py`、`write-root-guard`、`queue_core.py` | 9 | 老闆已決定「韌體不再用就先備份再刪」，但還沒說韌體用不用。用的話路徑要改成專案參數；不用的話這 9 處直接刪 |
+| G1 重做派工的文字 | `queue_core.py` `propose_redo_dispatch` | 8 | ms7a37 的 G1 料號、規格書、章節名。要改寫成專案資料函式，排在 S3／S4 |
+| G3 舊步驟文字 | `queue_core.py` 第 1020、1034 行 | 2 | `build_work_steps` 內的 G3 舊文字，隨 S3 一起移出 |
+| 舊佇列名單 | `archive_queue_move.py` | 4 | 一次性的封存腳本，名單本身就是 ms7a37 的佇列名 |
+| 其他 | `gen_agents.py` 範例文字 | 2 | 角色說明裡舉的例子 |
+
+另外改列為「一次性腳本」、不計入共用程式：`tools/scripts/build_parts_evidence.py`（2026-12-20 為 esp32s3 專案組裝料號證據，查詢清單整份是該專案的）、`tools/scripts/phase5_test.sh`（舊 `aie-localmodel-test` profile 的測試，仍指向舊路徑 `/home/alex_chiang/ai-electronics/`）。建議之後搬回各自的專案或 `backups/`。

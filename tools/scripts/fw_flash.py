@@ -27,10 +27,29 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
 
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
-FW_REPO = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"  # Redmine #157
+ROOT = Path(__file__).resolve().parents[2]   # tools/scripts/ -> workstation root
+PROJECTS = ROOT / "projects"
+
+
+def firmware_repo(project: str | None) -> Path:
+    """projects/<p>/05_firmware/repo of the given project. With no project,
+    the only project that has a firmware workspace (2026-12-26, #164)."""
+    if project:
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}", project):
+            raise SystemExit("專案名稱不合法")
+        repo = PROJECTS / project / "05_firmware" / "repo"
+        if not repo.is_dir():
+            raise SystemExit(f"{project} 沒有韌體工作區（{repo}）")
+        return repo
+    found = sorted(p / "05_firmware" / "repo" for p in PROJECTS.iterdir()
+                   if (p / "05_firmware" / "repo").is_dir() and not (p / "05_firmware" / "repo").is_symlink()
+                   and not p.name.startswith((".", "_")) and p.name != "PROJECT_TEMPLATE")
+    if len(found) != 1:
+        names = [r.parents[1].name for r in found]
+        raise SystemExit(f"有 {len(found)} 個專案有韌體工作區 {names}，請加 --project <專案>")
+    return found[0]
 PENDING_DIR = ROOT / "logs" / "queue" / "pending"
-NOTIFY_FILE = Path.home() / ".config" / "ms7a37-queue" / "notify.json"
+NOTIFY_FILE = Path.home() / ".config" / "ms7a37-queue" / "notify.json"  # hardcode-ok: host service name
 
 
 def main() -> int:
@@ -38,7 +57,9 @@ def main() -> int:
     ap.add_argument("--env", required=True)
     ap.add_argument("--port")
     ap.add_argument("--note", default="")
+    ap.add_argument("--project", help="哪個專案的韌體（只有一個專案有韌體時可省略）")
     a = ap.parse_args()
+    FW_REPO = firmware_repo(a.project)
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", a.env):
         print("env 名稱不合法")
         return 2

@@ -4,6 +4,7 @@
   @TwPaPa02_bot /gate approve <project> <G0-G6> [--force]
   @TwPaPa02_bot /gate status  <project>
   @TwPaPa02_bot /gate revoke  <project> <G0-G6>   (undo a PM or owner approval; later gates too)
+  @TwPaPa02_bot /gate code    <project> G6       (one-time code for the 8766 G6 approval, 2026-12-28)
 
 Since 2026-12-10 the PM may also approve G0-G5 itself (gate_approve.py pm-approve) and
 reports to the owner; this command stays owner-only.
@@ -29,11 +30,23 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 OWNER_TELEGRAM_ID = "1092944593"
-GATE_SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "gate_approve.py"
+def _find_gate_script() -> Path:
+    """tools/scripts/gate_approve.py. The repo copy sits in tools/plugins/; the
+    profile copy (~/.hermes/profiles/<pm>/plugins/) does not, so fall back to
+    the workstation root (2026-12-28: the old rule pointed the profile copy at
+    ~/.hermes/profiles/scripts/, which does not exist)."""
+    here = Path(__file__).resolve().parents[2] / "scripts" / "gate_approve.py"
+    if here.is_file():
+        return here
+    return Path.home() / "ai-electronics-ms7a37" / "tools" / "scripts" / "gate_approve.py"  # hardcode-ok: workstation root on this host
+
+
+GATE_SCRIPT = _find_gate_script()
 USAGE = ("用法：\n@TwPaPa02_bot /gate show <專案> <G0–G6>　（先看這次會批准什麼）\n"
          "@TwPaPa02_bot /gate approve <專案> <G0–G6> [--force]\n"
          "@TwPaPa02_bot /gate status <專案>\n"
-         "@TwPaPa02_bot /gate revoke <專案> <G0–G6>　（撤銷批准，之後的關卡一起改回待批准）")
+         "@TwPaPa02_bot /gate revoke <專案> <G0–G6>　（撤銷批准，之後的關卡一起改回待批准）\n"
+         "@TwPaPa02_bot /gate code <專案> G6　（8766 網頁批准 G6 用的一次性確認碼）")
 
 
 def _load_gate_module():
@@ -50,6 +63,11 @@ def _run(args: list[str], evidence: dict) -> str:
             return gm.status(args[1])
         if len(args) == 3 and args[0] == "show":
             return gm.show(args[1], args[2])
+        if len(args) == 3 and args[0] == "code":
+            # runs in the PM gateway, already checked to be the owner's own chat
+            res = gm.web_generate_code(args[1], args[2], issued_via="telegram")
+            return (f"🔑 {args[1]} {args[2].upper()} 一次性確認碼：{res['code']}\n"
+                    f"{res['expires_in'] // 60} 分鐘內有效、用一次就失效。到 8766 網頁的 G6 區輸入。")
         if len(args) == 3 and args[0] == "revoke":
             return gm.revoke(args[1], args[2], via="telegram", evidence=evidence)
         if len(args) in (3, 4) and args[0] == "approve" and (len(args) == 3 or args[3] == "--force"):

@@ -219,17 +219,36 @@ AGENTS = [
 # the work is ~/projects/esp32s3-barcode-scanner (own .git, own
 # platformio.ini, clean tree). Both are granted, so the agent can write
 # into the workspace wherever it really is.
-FW_REPO = ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"
-FW_REPO_BACKUP = Path.home() / "projects" / "esp32s3-barcode-scanner"
+# The firmware workspace belongs to the project that uses it:
+# projects/<p>/05_firmware/repo/ (own git repo). 2026-12-26 (owner, #164):
+# it moved from the old esp32s3-barcode-scanner project into
+# barcode-scanner-ms7a37, the product that ports it (D-012). Any project may
+# have one. A symlinked repo is skipped, so one workspace is never granted
+# twice. The old copy in ~/projects/ stays an untouched backup and is never
+# granted (owner 2026-12-21).
+FW_REPO_TEXT = f"{ROOT}/projects/<專案>/05_firmware/repo"   # how the docs name it
+
+
+def firmware_repos() -> list[Path]:
+    """The firmware workspaces of the projects (real directories only)."""
+    out = []
+    for proj in sorted((ROOT / "projects").iterdir()):
+        if not proj.is_dir() or proj.name == "PROJECT_TEMPLATE" or proj.name.startswith((".", "_")):
+            continue
+        repo = proj / "05_firmware" / "repo"
+        if repo.is_dir() and not repo.is_symlink():
+            out.append(repo)
+    return out
+
 EXTRA_AGENTS = [
     {
         "profile": "orgarch-fw",
         "soul_file": "firmware.md",
         "role": "firmware-agent（韌體）",
         "queue_only": True,
-        "write_dirs": ["05_firmware/drafts/", f"{FW_REPO}（.git、.env 除外）"],
+        "write_dirs": ["05_firmware/drafts/", f"{FW_REPO_TEXT}（.git、.env 除外）"],
         "scope_in": [
-            "依 INTERFACES.md 指向的最新腳位表／網表（GPIO、介面、電源設計）修改與維護韌體（PlatformIO：`" + str(FW_REPO) + "`）；G2 未批准前用最新草稿，在說明中註明依據的版本",
+            "依 INTERFACES.md 指向的最新腳位表／網表（GPIO、介面、電源設計）修改與維護韌體（PlatformIO：`" + FW_REPO_TEXT + "`）；G2 未批准前用最新草稿，在說明中註明依據的版本",
             "驅動、腳位設定、周邊初始化、低功耗策略",
             "編譯（`pio run -e <env>`）並回報結果原文",
             "對照韌體與硬體設計，提出不一致（例如韌體 README 寫 QL3301L 接 5 V，硬體 D-164 是 3.3 V）",
@@ -245,7 +264,7 @@ EXTRA_AGENTS = [
             "編譯結果原文（成功或錯誤訊息）",
             "硬體與韌體不一致清單（交給 PM）",
         ],
-        "tools_note": "編譯：`pio run -d " + str(FW_REPO) + " -e lcd28`。燒錄到實體板一律用 `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/fw_flash.py --env <env> [--port /dev/ttyACM0] --note \"原因\"`；不得直接執行 upload 或 esptool。是否要老闆批准由主機設定決定：MS-7A37 不需批准（2026-12-17 老闆指示），fw_flash.py 會直接燒錄並印出結果與 log 路徑；其他主機會送出申請，等老闆批准（relay_queue.py approve 或私訊 /q approve）。燒錄後回報結果原文。",
+        "tools_note": "編譯：`pio run -d " + FW_REPO_TEXT + " -e <env>`（env 名稱見該專案的 platformio.ini）。燒錄到實體板一律用 `python3 " + str(ROOT) + "/tools/scripts/fw_flash.py --project <專案> --env <env> [--port /dev/ttyACM0] --note \"原因\"`；不得直接執行 upload 或 esptool。是否要老闆批准由主機設定決定：MS-7A37 不需批准（2026-12-17 老闆指示），fw_flash.py 會直接燒錄並印出結果與 log 路徑；其他主機會送出申請，等老闆批准（relay_queue.py approve 或私訊 /q approve）。燒錄後回報結果原文。",
         "stance": "從韌體可行性、腳位與周邊驅動角度評估",
         "extra_prohibited": [
             "不得直接燒錄（pio … -t upload、esptool 等）；燒錄只能用 fw_flash.py（它會留下燒錄紀錄）",
@@ -267,7 +286,7 @@ COMMON_PROHIBITED = [
     "不得修改 skill、角色設定或工具腳本（不得使用 skill_manage，不得寫入 skills/、agents/、tools/）；發現 skill 有問題時，寫在草稿的「待確認事項」交給老闆",
     "不得在 drafts/ 以外寫檔（包含 /tmp）",
     "指令被封鎖規則（approvals.deny）擋下時，回報被擋的指令與規則原文給 PM／老闆；不得另寫腳本、拼接字串、改用 Python 呼叫執行檔或自寫 JavaScript 來繞過（2026-12-14 老闆指示）",
-    "不得在專案目錄或 profile 目錄寫腳本（.py / .js / .sh）再執行；terminal 只能執行 `tools/scripts/` 與 skill 指定的工具（用完整路徑），臨時計算用 `python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/calc.py \"式子\"`（只能算數學式、可用變數，例如 `calc.py \"R1=10e3\" \"R2=4.7e3\" \"3.3*R2/(R1+R2)\"`；不需批准），不要用 `python3 -c`（每次都要老闆批准）。不得啟動 easyeda-api bridge，不得用 remote-debugging（CDP）操作 EasyEDA，不得重開 EasyEDA 或切換它的連線模式；EasyEDA 連不上或逾時就停下回報；不得用改檔名（例如不加副檔名）、拆開字串、複製工具改名等方式避開 deny 規則，被擋下就停止並回報，不得換寫法再試（2026-12-14 老闆指示）",
+    f"不得在專案目錄或 profile 目錄寫腳本（.py / .js / .sh）再執行；terminal 只能執行 `tools/scripts/` 與 skill 指定的工具（用完整路徑），臨時計算用 `python3 {ROOT}/tools/scripts/calc.py \"式子\"`（只能算數學式、可用變數，例如 `calc.py \"R1=10e3\" \"R2=4.7e3\" \"3.3*R2/(R1+R2)\"`；不需批准），不要用 `python3 -c`（每次都要老闆批准）。不得啟動 easyeda-api bridge，不得用 remote-debugging（CDP）操作 EasyEDA，不得重開 EasyEDA 或切換它的連線模式；EasyEDA 連不上或逾時就停下回報；不得用改檔名（例如不加副檔名）、拆開字串、複製工具改名等方式避開 deny 規則，被擋下就停止並回報，不得換寫法再試（2026-12-14 老闆指示）",
 ]
 
 # approvals.deny (fnmatch, case-insensitive, checked before any bypass):
@@ -361,7 +380,8 @@ PM_ROLE_DIR_DENY = ["*01_research*", "*02_schematic*", "*03_pcb*", "*04_mechanic
 # no hardware design dirs, never touch .git / .env of the firmware repo
 FW_DENY = ["*-t upload*", "*--target upload*", "*-tupload*", "*esptool*", "*upload_port*",
            "*02_schematic*", "*03_pcb*", "*04_mechanical*", "*07_manufacturing*",
-           "*esp32s3-barcode-scanner/.git*", "*esp32s3-barcode-scanner/.env*",
+           "*esp32s3-barcode-scanner/.git*", "*esp32s3-barcode-scanner/.env*",  # hardcode-ok: the ~/projects backup copy
+           "*05_firmware/repo/.git/*", "*05_firmware/repo/.env*",
            # 2026-12-15 (Redmine #157): the repo now lives in the project
            "*05_firmware/repo/.git*", "*05_firmware/repo/.env*"]
 
@@ -394,10 +414,9 @@ def write_roots(profile: str) -> list[str]:
             roots.append(str(proj / rel))
     if profile == "orgarch-fw":
         # whole firmware repo except .git / .env / build cache (roots may be files or dirs)
-        for fw_repo in (FW_REPO, FW_REPO_BACKUP):
-            if fw_repo.exists():
-                roots += [str(x) for x in sorted(fw_repo.iterdir())
-                          if x.name not in (".git", ".env", ".pio")]
+        for fw_repo in firmware_repos():
+            roots += [str(x) for x in sorted(fw_repo.iterdir())
+                      if x.name not in (".git", ".env", ".pio")]
     if profile == "orgarch-qa" and HOST.get("qa_check"):
         # 2026-12-17 (owner): QA checks every queue task and writes its JSON reports here
         roots.append(str(ROOT / "logs" / "queue" / "qa"))
@@ -437,8 +456,8 @@ MCP_SERVERS = {
         "args": ["--mcp", "stdio"],
         "env": {
             "DISPLAY": ":0.0",
-            "XAUTHORITY": "/home/alex_chiang/.Xauthority",
-            "HOME": "/home/alex_chiang",
+            "XAUTHORITY": str(Path.home() / ".Xauthority"),
+            "HOME": str(Path.home()),
             "PATH": "/usr/local/bin:/usr/bin:/bin",
             # the CLI finds the running EasyEDA via $TMPDIR; profiles set their own TMPDIR (2026-12-14)
             "TMPDIR": "/tmp",
@@ -496,13 +515,13 @@ QA_SECTION = """## QA 檢驗（2026-12-17 起，本機所有佇列任務）
 
 除了製造資料，你也是本機的 **QA**：HW、PCB、ME、SW、PM 在佇列裡完成的每一件任務，都要先經過你檢驗才算完成（關卡模式是在 PM 驗收之前）。
 
-- 佇列會給你：任務說明、要檢驗的產出檔、報告路徑（`/home/alex_chiang/ai-electronics-ms7a37/logs/queue/qa/`）與檢驗規則。照規則逐項檢驗，結果寫成 JSON（pass / fail）。
+- 佇列會給你：任務說明、要檢驗的產出檔、報告路徑（`__ROOT__/logs/queue/qa/`）與檢驗規則。照規則逐項檢驗，結果寫成 JSON（pass / fail）。
 - **只做客觀檢驗**：讀檔、對照任務要求、看工具輸出（ERC / DRC、sch_draw result.json、mfg_check、freecad_check）、抽查數值與料號。沒有工具輸出的「已檢查」不能算通過。
 - **不修改被檢驗的檔案**，不替負責角色重做；fail 時把要改的事寫成具體、可照做的 reasons，佇列會退回給負責角色。
 - 不確定的項目寫進 unverified 或 evidence，不要猜；不要因為格式小問題就 fail。
 - 你自己的任務不會再被檢驗，所以自己的產出也要附證據。
 
-"""
+""".replace("__ROOT__", str(ROOT))
 
 
 def apply_qa_section(soul_path: Path) -> None:
@@ -563,7 +582,7 @@ def render_soul(i: int) -> str:
     return f"""# SOUL.md — {a['role']}
 
 你是「AI 電子產品研發工作站」的 **{a['role']}**，向 Electronics Project Manager（PM，{PM_BOT}）報告。
-本檔由 `/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gen_agents.py` 產生；修改請改產生器後重新產生。
+本檔由 `{ROOT}/tools/scripts/gen_agents.py` 產生；修改請改產生器後重新產生。
 
 ## 工作前必做
 
@@ -574,7 +593,7 @@ def render_soul(i: int) -> str:
 - 前 3 次工具呼叫內，先用 `write_file` 在 {write} 建立 v0.1 草稿骨架，再開始查資料。
 - 每查到一項就更新草稿；工具呼叫第 20 次時停止查資料並存檔，未查到的標「未驗證」。
 - 同一來源連續失敗 2 次就標「未驗證（來源無法取得）」並換下一項。
-- 一律使用絕對路徑 `/home/alex_chiang/ai-electronics-ms7a37/...`（執行環境的 `~` 不是老闆家目錄）。
+- 一律使用絕對路徑 `{ROOT}/...`（執行環境的 `~` 不是老闆家目錄）。
 - 草稿沒存成功就明說，不可宣稱完成。
 - 專案 `logs/` 依類別放：交棒稿 `logs/dispatch/`、各輪詳細紀錄 `logs/worklog/`、驗算與查證 `logs/verify/`、GATES／DECISIONS 修改前的備份 `logs/bak/`；`logs/worklog.md`、`logs/next_work.md` 與工具自動寫的紀錄留在 `logs/` 根目錄。不要把新檔丟在 `logs/` 根目錄；用完且沒被 GATES／DECISIONS 引用的暫存檔要刪除（2026-12-15 老闆指示）。
 
@@ -611,7 +630,7 @@ def render_soul(i: int) -> str:
 
 ## 權限（第一階段：唯讀 / 草稿模式）
 
-- 可讀取老闆明確提供的文件與 `/home/alex_chiang/ai-electronics-ms7a37/projects/` 內的資料。
+- 可讀取老闆明確提供的文件與 `{ROOT}/projects/` 內的資料。
 - 只能寫入專案內的 {write}。
 - 其他目錄一律唯讀。
 
@@ -646,14 +665,14 @@ def render_channel_prompt(i: int) -> str:
             "   0b. 發訊者是 @PbOrgarchQa_bot（manufacturing-agent 交回）：只回一行「[立場：PM] 連線測試完成，5 位皆在線」，不 @ 任何 bot。",
             "1. 只在被明確 @mention 時發言；未被 @ 則保持沉默。",
             "2. 新議題：先拆解成給各 Agent 的具體問題，開頭寫「[立場：PM]」，結尾寫「" + nb + " 請就 <具體問題> 補充」交棒給 electronics-agent。"
-            "給每位 Agent 的問題最多 3 個，並寫明它必須產出的草稿完整路徑與檔名（例如 /home/alex_chiang/ai-electronics-ms7a37/projects/<name>/02_schematic/drafts/<主題>_v0.1_<YYYYMMDD>.md）。",
+            f"給每位 Agent 的問題最多 3 個，並寫明它必須產出的草稿完整路徑與檔名（例如 {ROOT}/projects/<name>/02_schematic/drafts/<主題>_v0.1_<YYYYMMDD>.md）。",
             "3. 收到 @PbOrgarchQa_bot 交回時：收斂各 Agent 意見成結論，列出對應關卡（G0–G6）與待決事項，不再交棒給任何 bot。"
-            "若某關卡的草稿已齊，依 /home/alex_chiang/ai-electronics-ms7a37/templates/gate_review_template.md 寫審核包 "
-            "/home/alex_chiang/ai-electronics-ms7a37/projects/<name>/reviews/gate_review_<Gx>_v0.1_<YYYYMMDD>.md。",
+            f"若某關卡的草稿已齊，依 {ROOT}/templates/gate_review_template.md 寫審核包 "
+            f"{ROOT}/projects/<name>/reviews/gate_review_<Gx>_v0.1_<YYYYMMDD>.md。",
             "4. 全文 ≤ 400 字；細節寫成草稿檔，訊息只給路徑與結論。"
             "你不畫圖、不寫其他角色的草稿、不用 terminal 產生設計檔；原理圖與 PCB 由 electronics / pcb 用 EasyEDA MCP 畫（EasyEDA 在本機 Linux，沒有 Windows bridge）。",
-            "5. 關卡批准（2026-12-10 老闆授權）：G0–G5 由你批准，唯一方式是 terminal 執行 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py pm-approve <專案> <Gx>。"
-            "先執行 python3 /home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py show <專案> <Gx>（一定要用 python3 開頭、不要加 2>&1 等重導向，否則會被擋），只有顯示「✓ 可以批准」才可批准；被擋下時不得繞過、不得用 --force、不得手動改 GATES.md 的狀態、批准人、批准日期，"
+            f"5. 關卡批准（2026-12-10 老闆授權）：G0–G5 由你批准，唯一方式是 terminal 執行 python3 {ROOT}/tools/scripts/gate_approve.py pm-approve <專案> <Gx>。"
+            f"先執行 python3 {ROOT}/tools/scripts/gate_approve.py show <專案> <Gx>（一定要用 python3 開頭、不要加 2>&1 等重導向，否則會被擋），只有顯示「✓ 可以批准」才可批准；被擋下時不得繞過、不得用 --force、不得手動改 GATES.md 的狀態、批准人、批准日期，"
             "把擋下原因與待老闆決定的問題回報老闆。批准後在群組回報：關卡、批准的檔案、報告路徑 reviews/gate_approval_report_<Gx>_<日期>.md，"
             "以及老闆撤銷指令 @TwPaPa02_bot /gate revoke <專案> <Gx>。G6（花錢下單）與撤銷只能由老闆完成。",
             "6. 不使用「收到」「好的」「了解」這類純確認句。",

@@ -71,9 +71,9 @@ EXCLUDE_PARTS = {"__pycache__", "node_modules", ".git", ".pytest_cache", "_stage
 PATTERNS = [
     ("project_name", "barcode-scanner-ms7a37", re.compile(r"barcode-scanner-ms7a37")),
     ("project_name", "esp32s3-barcode-scanner", re.compile(r"esp32s3-barcode-scanner")),
-    ("project_name", "ms7a37 (other)", re.compile(r"ms7a37(?!-(?:pm|rd|product|ceo|qa|fw|queue)\b)")),
+    ("host_name", "ms7a37 (this host)", re.compile(r"ms7a37(?!-(?:pm|rd|product|ceo|qa|fw|queue)\b)")),
     ("profile", "ms7a37-<role>", re.compile(r"ms7a37-(?:pm|rd|product|ceo|qa|fw|queue)\b")),
-    ("profile", "orgarch(-<role>)", re.compile(r"\borgarch(?:-(?:rd|product|ceo|qa|fw))?\b")),
+    ("role_key", "orgarch(-<role>) role key", re.compile(r"\borgarch(?:-(?:rd|product|ceo|qa|fw))?\b")),
     ("root_path", "/home/alex_chiang", re.compile(r"/home/alex_chiang")),
     ("session_id", "uuid", re.compile(
         r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b")),
@@ -98,12 +98,22 @@ def group_of(rel: str, role: str) -> str:
     one-off checks; doc = install logs and rule documents (history)."""
     if is_test(rel) or role == "eval":
         return "test"
+    if rel.startswith("projects/esp32s3-barcode-scanner/06_test/"):
+        return "test"            # the old project's tests and one-off scripts; the engine moved out (S1)
     if role in ("deploy", "rules_doc"):
         return "doc"
     return "shared"
 
 
+# Not shared code: one-off scripts that only ever served one project or one test
+# profile. They stay where they are until they are moved into the project
+# (see docs/hardcode_inventory_s0_20261226.md section 7).
+ONE_OFF = {"tools/scripts/build_parts_evidence.py", "tools/scripts/phase5_test.sh"}
+
+
 def is_test(rel: str) -> bool:
+    if rel in ONE_OFF:
+        return True
     p = rel.split("/")
     return ("tests" in p or "selftests" in p or p[-1].startswith("test_")
             or p[-1].startswith("calibrate_") or p[-1].startswith("repro_"))
@@ -167,6 +177,9 @@ class PyKinds:
         return "code"
 
 
+ALLOW_MARK = "hardcode-ok"      # a line carrying this marker is a deliberate host-level name
+
+
 def scan_file(f: Path, rel: str):
     try:
         text = f.read_text(encoding="utf-8")
@@ -175,6 +188,8 @@ def scan_file(f: Path, rel: str):
     kinds = PyKinds(text) if f.suffix == ".py" else None
     out = []
     for row, line in enumerate(text.splitlines(), 1):
+        if ALLOW_MARK in line:
+            continue
         for cat, name, rx in PATTERNS:
             for m in rx.finditer(line):
                 if kinds:
@@ -235,8 +250,8 @@ def main() -> int:
                                             if "ms7a37" in h["text"] or "barcode-scanner" in h["text"]}),
             "by_category": dict(Counter(h["category"] for h in hits)),
             "by_kind": dict(Counter(h["kind"] for h in hits)),
-            "lines": [{k: h[k] for k in ("line", "category", "kind", "text")} for h in hits[:400]],
-            "truncated": len(hits) > 400,
+            "lines": [{k: h[k] for k in ("line", "category", "kind", "text")} for h in hits[:5000]],
+            "truncated": len(hits) > 5000,
         })
         for (cat, kind), n in per.items():
             total[(grp, cat, kind)] += n

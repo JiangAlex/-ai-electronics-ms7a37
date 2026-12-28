@@ -27,7 +27,7 @@ import sys
 import time
 from pathlib import Path
 
-sys.path.insert(0, "/home/alex_chiang/ai-electronics-ms7a37/tools/workflow")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import queue_core as qc  # noqa: E402
 

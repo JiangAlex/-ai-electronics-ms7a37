@@ -10,9 +10,9 @@
 # contains '*systemctl*' and '*.config/systemd*', so the agent cannot create or
 # manage a unit. The crontab path is not restricted.
 #
-# Log: /home/alex_chiang/ai-electronics-ms7a37/logs/webgui8766.log
+# Log: <workstation root>/logs/webgui8766.log
 
-ROOT=/home/alex_chiang/ai-electronics-ms7a37
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/../.." && pwd)"   # tools/workflow/ -> workstation root
 LOG="$ROOT/logs/webgui8766.log"
 CHAIN_LOG="$ROOT/logs/chain_advance.log"
 PORT=8766

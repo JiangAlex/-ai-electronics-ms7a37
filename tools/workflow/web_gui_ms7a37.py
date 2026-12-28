@@ -43,11 +43,11 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, "/home/alex_chiang/ai-electronics-ms7a37/tools/scripts")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools" / "scripts"))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
 import queue_core as qc  # noqa: E402  shared queue core (CLI /queue-run + Telegram /q + this page)
 
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+ROOT = Path(__file__).resolve().parents[2]   # tools/workflow/ -> workstation root
 PROJECTS = ROOT / "projects"
 ACCESS_LOG = ROOT / "logs" / "web_access.jsonl"
 PROFILES_DIR = Path.home() / ".hermes" / "profiles"
@@ -925,7 +925,7 @@ def queue_attention(qs) -> list[dict]:
 #     so a single careless click could approve many later commands;
 #   * firmware flash (kind="flash") is NOT answerable here - the flash itself
 #     has to run in the agent process, so the web GUI only reports it.
-API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"
+API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"  # hardcode-ok: host service name
 PENDING_DIR = ROOT / "logs" / "queue" / "pending"
 AUDIT_FILE = ROOT / "logs" / "queue" / "approvals_audit.jsonl"
 # The web page offers the same choices as the CLI. "once" is first and
@@ -1399,12 +1399,14 @@ PAGE = """<!doctype html>
 </div>
 <div class="page" data-page="host">
 <section><h2>主機</h2><div id="host"></div>
-<div class="small" style="margin-top:8px">資料根：/home/alex_chiang/ai-electronics-ms7a37（與權威站 ai-electronics:8765 分開）</div></section>
+<div class="small" style="margin-top:8px">資料根：__DATA_ROOT__（與權威站 ai-electronics:8765 分開）</div></section>
 </div>
 </main>
 </div>
 <script src="/app.js"></script></body></html>
 """
+
+PAGE = PAGE.replace("__DATA_ROOT__", str(ROOT))   # the data root of this workstation, not a fixed path
 
 CSS = """
 :root{--bg:#eceff3;--surface:#ffffff;--line:#c8d0d8;--text:#16202a;--muted:#4a5763;--accent:#1f4e79;
@@ -2475,8 +2477,9 @@ function g6Box(st){
    <div style="margin-top:10px">
     <input class="inp" id="g6-code" placeholder="輸入一次性確認碼" style="max-width:200px" value="${esc(G6CODE)}">
     <button class="btn btn-ok" data-g6-approve="1"${st.prev_gate_ok&&pack.exists?"":" disabled"}>批准 G6（花錢下單）</button>
-    <button class="btn" data-g6-code="1">產生一次性確認碼</button>
    </div>
+   <div class="small" style="margin-top:6px">確認碼不在網頁產生（老闆 2026-12-28）：請在 CLI 跟 Kiro 要，或 Telegram 私訊 PM
+    <code>/gate code ${esc(GATE_SEL||"<專案>")} G6</code>。1 小時內有效、用一次就失效。</div>
   </div>`;
  const sig=JSON.stringify([st.status,st.approved,codeState,pack.name,G6MSG?G6MSG.text:""]);
  if(sig===G6SIG) return;
@@ -2490,8 +2493,6 @@ function g6Box(st){
  }
  const ap=el.querySelector("[data-g6-approve]");
  if(ap) ap.addEventListener("click",()=>g6Approve(ap));
- const mk=el.querySelector("[data-g6-code]");
- if(mk) mk.addEventListener("click",()=>g6MakeCode(mk));
  const rv=el.querySelector("[data-g6-revoke]");
  if(rv) rv.addEventListener("click",()=>g6Revoke(rv));
 }
@@ -2506,19 +2507,6 @@ async function g6Approve(btn){
   const j=await r.json();
   G6MSG={text:(j.ok?"✔ ":"✘ ")+(j.message||"")};
   if(j.ok) G6CODE="";
- }catch(e){ G6MSG={text:"失敗："+e}; }
- RUNBUSY=false;
- g6Box(G6STATE);
- setTimeout(load,1200);
-}
-async function g6MakeCode(btn){
- if(RUNBUSY) return;
- RUNBUSY=true; btn.disabled=true; btn.textContent="產生中…";
- try{
-  const r=await fetch("/api/g6/code",{method:"POST",headers:{"Content-Type":"application/json"},
-   body:JSON.stringify({project:GATE_SEL})});
-  const j=await r.json();
-  G6MSG={text:(j.ok?("一次性確認碼（用一次就失效）："+j.code):("✘ "+(j.message||"")))};
  }catch(e){ G6MSG={text:"失敗："+e}; }
  RUNBUSY=false;
  g6Box(G6STATE);
@@ -3111,12 +3099,12 @@ load();loadRequests();setInterval(load,10000);setInterval(loadRequests,30000);
 """
 
 
-AUTH_FILE = Path.home() / ".config" / "orgarch-status" / "auth.json"
+AUTH_FILE = Path.home() / ".config" / "orgarch-status" / "auth.json"  # hardcode-ok: host service name
 # The shared secret between this service and gate_approve.py's web
 # channel. It proves that a "web-approve" request really came from this
 # service and not from somebody who found the script. It lives next to
 # the login file: outside the repo, mode 0600.
-WEB_SECRET_FILE = Path.home() / ".config" / "orgarch-status" / "web_gate_secret"
+WEB_SECRET_FILE = Path.home() / ".config" / "orgarch-status" / "web_gate_secret"  # hardcode-ok: host service name
 
 
 def load_web_secret() -> str:
@@ -3494,20 +3482,6 @@ class Handler(BaseHTTPRequestHandler):
                  "alive": sum(1 for c in chans if c.get("ok")),
                  "total": len(chans)}, ensure_ascii=False).encode(),
                 "application/json; charset=utf-8")
-        if u.path == "/api/g6/code":
-            # PM side: make the one-time confirmation code. The code is
-            # shown once and is not written into the audit log.
-            try:
-                n = int(self.headers.get("Content-Length") or 0)
-                body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
-            except Exception as e:
-                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
-                                                 ensure_ascii=False).encode(), "application/json; charset=utf-8")
-            code, msg = qc.g6_make_code(str(body.get("project", "")))
-            return self._send(code, json.dumps({"ok": code == 200, "message": msg,
-                                                "code": msg if code == 200 else ""},
-                                              ensure_ascii=False).encode(),
-                              "application/json; charset=utf-8")
         if u.path == "/api/g6/approve":
             # Owner side: approve G6 with the one-time confirmation code.
             try:

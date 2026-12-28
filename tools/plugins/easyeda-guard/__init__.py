@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 
 TOOL_PREFIX = "mcp__easyeda__"
 CALL_TOOL = "mcp__easyeda__easyeda_pro_call"
-PROJECTS_DIR = Path("/home/alex_chiang/Documents/EasyEDA-Pro/projects")
+PROJECTS_DIR = Path.home() / "Documents" / "EasyEDA-Pro" / "projects"
 # 2026-12-15 (Redmine #157): EasyEDA projects live inside ai-electronics:
 #   projects/<project>/02_schematic/easyeda/, projects/_eda_tests/easyeda/, training/easyeda/
 AI_ROOT = Path(__file__).resolve().parents[3]

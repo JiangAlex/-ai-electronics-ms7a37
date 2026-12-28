@@ -385,7 +385,7 @@ def write_pm_report(project: str, proj: Path, gate: str, cells: list[str], entry
         f"## 批准的檔案（批准當下的雜湊值）\n\n| 檔案 | sha256 |\n|---|---|\n{ev}\n\n"
         f"## 老闆不同意時\n\n"
         f"- 群組：`@TwPaPa02_bot /gate revoke {project} {gate}`\n"
-        f"- hermes chat：`!/home/alex_chiang/ai-electronics-ms7a37/tools/scripts/gate_approve.py revoke {project} {gate}`\n"
+        f"- hermes chat：`!{ROOT}/tools/scripts/gate_approve.py revoke {project} {gate}`\n"
         f"- 撤銷會把 {gate} 和之後所有已批准的關卡改回「待批准」，並記錄在 logs/gate_approvals.jsonl。\n",
         encoding="utf-8")
     return f
@@ -506,13 +506,33 @@ def web_secret_ok(secret: str) -> bool:
     return hmac.compare_digest(str(secret).strip(), want)
 
 
-def web_generate_code(project: str, gate: str) -> dict:
-    """PM side: make the one-time code for a G6 web approval."""
+def web_generate_code(project: str, gate: str, issued_via: str = "") -> dict:
+    """Make the one-time code for a G6 web approval (caller already checked)."""
     import gate_web
     try:
-        return gate_web.generate_code(WEB_STATE_DIR, project, gate)
+        return gate_web.generate_code(WEB_STATE_DIR, project, gate, issued_via=issued_via)
     except ValueError as e:
         raise GateError(str(e))
+
+
+def code_issuer() -> str:
+    """Who is asking for a G6 code. 2026-12-28 (owner, option a): the web page
+    only TAKES the code; the code is made in the owner's CLI (his own terminal,
+    or Kiro's CLI working for him) or by the PM (Telegram /gate code).
+
+    Every Hermes agent runs its commands with HERMES_HOME set to its profile
+    (hermes-agent tools/environments/local.py), so "no HERMES_HOME" means the
+    owner's own shell. Any other agent is refused."""
+    home = (os.environ.get("HERMES_HOME") or "").strip()
+    if not home:
+        return "owner-cli"
+    try:
+        if Path(home).resolve() == PM_HERMES_HOME.resolve():
+            return "pm"
+    except OSError:
+        pass
+    raise GateError("G6 確認碼只能在老闆的終端機（含 Kiro CLI）或由 PM（Telegram /gate code）產生，"
+                    "其他角色不能產生。")
 
 
 def web_approve(project: str, gate: str, code: str, secret: str) -> str:
@@ -592,9 +612,12 @@ def main(argv: list[str] | None = None) -> int:
             print(notify_group(msg))
             return 0
         if args.cmd == "web-code":
-            require_pm()
-            res = web_generate_code(args.project, args.gate)
-            print(res["code"])
+            via = code_issuer()
+            res = web_generate_code(args.project, args.gate, issued_via=via)
+            mins = res["expires_in"] // 60
+            print(f"{args.project} {args.gate.upper()} 一次性確認碼（{mins} 分鐘內有效、用一次就失效；"
+                  f"到 8766 網頁的 G6 區輸入）：")
+            print(res["code"])          # last line = the code (callers read it from here)
             return 0
         if args.cmd == "web-approve":
             # The web channel is not a terminal: the 8766 service calls it.

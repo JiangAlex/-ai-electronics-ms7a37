@@ -49,8 +49,6 @@ PROJECTS_DIR = AI_ROOT / "projects"
 # copy inside the project is granted - otherwise the same relative path
 # (src/, lib/, docs/ ...) exists twice in the sandbox and the agent could
 # write into the backup by accident.
-FW_REPO_IN_PROJECT = AI_ROOT / "projects" / "esp32s3-barcode-scanner" / "05_firmware" / "repo"
-FW_REPO_BACKUP = Path.home() / "projects" / "esp32s3-barcode-scanner"
 
 # Copied from tools/scripts/gen_agents.py: ROLE_WRITE / COMMON_WRITE /
 # PROFILE_WRITE. The same directory lists, so this plugin can never widen
@@ -143,6 +141,25 @@ def _host_settings() -> dict:
     return data if isinstance(data, dict) else {}
 
 
+# The firmware workspace belongs to the project that uses it:
+# projects/<p>/05_firmware/repo/ (own git repo). 2026-12-26 (owner, #164):
+# it moved from the old esp32s3-barcode-scanner project into
+# barcode-scanner-ms7a37, the product that ports it (D-012). Any project may
+# have one. A symlinked repo is skipped, so one workspace is never granted
+# twice. The old copy in ~/projects/ stays an untouched backup and is never
+# granted (owner 2026-12-21).
+def firmware_repos(projects) -> list[Path]:
+    """The firmware workspaces of the projects (real directories only)."""
+    out = []
+    for proj in projects:
+        if not proj.is_dir() or proj.name == "PROJECT_TEMPLATE" or proj.name.startswith((".", "_")):
+            continue
+        repo = proj / "05_firmware" / "repo"
+        if repo.is_dir() and not repo.is_symlink():
+            out.append(repo)
+    return out
+
+
 def compute_roots(role: str) -> list[str]:
     """The write roots for one role, following gen_agents.py:write_roots()."""
     roots: list[str] = []
@@ -155,9 +172,10 @@ def compute_roots(role: str) -> list[str]:
             continue
         for rel in ROLE_WRITE.get(role, []) + COMMON_WRITE:
             roots.append(str(proj / rel))
-    if role == "orgarch-fw" and FW_REPO_IN_PROJECT.exists():
-        roots += [str(x) for x in sorted(FW_REPO_IN_PROJECT.iterdir())
-                  if x.name not in (".git", ".env", ".pio")]
+    if role == "orgarch-fw":
+        for fw_repo in firmware_repos(projects):
+            roots += [str(x) for x in sorted(fw_repo.iterdir())
+                      if x.name not in (".git", ".env", ".pio")]
     host = _host_settings()
     if role == "orgarch-qa" and host.get("qa_check"):
         roots.append(str(AI_ROOT / "logs" / "queue" / "qa"))

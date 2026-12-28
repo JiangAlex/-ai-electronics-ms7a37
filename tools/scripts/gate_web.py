@@ -53,7 +53,7 @@ def _code_path(state_dir: Path, project: str, gate: str) -> Path:
     return code_dir(state_dir) / f"{project}__{gate.upper()}{CODE_SUFFIX}"
 
 
-def generate_code(state_dir: Path, project: str, gate: str) -> dict:
+def generate_code(state_dir: Path, project: str, gate: str, issued_via: str = "") -> dict:
     """Make a one-time confirmation code for one gate approval.
 
     The plain code is returned once (the PM shows it to the owner); the
@@ -73,6 +73,7 @@ def generate_code(state_dir: Path, project: str, gate: str) -> dict:
         "salt": salt, "hash": digest,
         "created_at": time.time(), "expires_at": time.time() + CODE_TTL_SEC,
         "used": False, "used_at": None, "used_from": None,
+        "issued_via": issued_via,   # "pm" | "owner-cli" | "telegram" (2026-12-28)
     }
     _code_path(state_dir, project, gate).write_text(
         json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")

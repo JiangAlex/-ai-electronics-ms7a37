@@ -45,7 +45,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
 
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+ROOT = Path(__file__).resolve().parents[2]   # tools/workflow/ -> workstation root
 PROJECTS = ROOT / "projects"
 PROFILES_DIR = Path.home() / ".hermes" / "profiles"
 try:
@@ -494,7 +494,7 @@ def queue_attention(qs) -> list[dict]:
 #     so a single careless click could approve many later commands;
 #   * firmware flash (kind="flash") is NOT answerable here - the flash itself
 #     has to run in the agent process, so the web GUI only reports it.
-API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"
+API_FILE = Path.home() / ".config" / "ms7a37-queue" / "api.json"  # hardcode-ok: host service name
 PENDING_DIR = ROOT / "logs" / "queue" / "pending"
 AUDIT_FILE = ROOT / "logs" / "queue" / "approvals_audit.jsonl"
 APPROVAL_CHOICES = ("once", "deny")

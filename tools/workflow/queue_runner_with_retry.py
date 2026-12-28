@@ -44,7 +44,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/home/alex_chiang/ai-electronics-ms7a37")
+ROOT = Path(__file__).resolve().parents[2]   # tools/workflow/ -> workstation root
 QUEUE_SCRIPT = ROOT / "tools" / "scripts" / "relay_queue.py"
 STATE_DIR = ROOT / "logs" / "queue"
 

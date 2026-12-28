@@ -44,10 +44,8 @@ def _load(tmp_path: Path, monkeypatch):
     # the projects tree is faked.
     monkeypatch.setattr(mod, "AI_ROOT", tmp_path)
     monkeypatch.setattr(mod, "PROJECTS_DIR", tmp_path / "projects")
-    # The firmware workspace inside the project is the only one granted;
-    # the old backup path must stay out of the sandbox.
-    monkeypatch.setattr(mod, "FW_REPO_IN_PROJECT", tmp_path / "fw_repo")
-    monkeypatch.setattr(mod, "FW_REPO_BACKUP", tmp_path / "fw_backup")
+    # 2026-12-26 (#164): the firmware workspace is found per project at
+    # projects/<p>/05_firmware/repo; the tests build that tree under tmp_path.
     monkeypatch.setattr(mod, "HOST_NAME_ROLE", HOST_MAP)
     return mod
 
@@ -56,6 +54,12 @@ def _project(tmp_path: Path, name: str) -> Path:
     p = tmp_path / "projects" / name
     p.mkdir(parents=True, exist_ok=True)
     return p
+
+
+def _fw_repo(tmp_path: Path, project: str) -> Path:
+    repo = _project(tmp_path, project) / "05_firmware" / "repo"
+    repo.mkdir(parents=True)
+    return repo
 
 
 def test_the_firmware_backup_path_is_never_granted(tmp_path, monkeypatch):
@@ -67,10 +71,10 @@ def test_the_firmware_backup_path_is_never_granted(tmp_path, monkeypatch):
     into the backup by accident.
     """
     mod = _load(tmp_path, monkeypatch)
-    backup = tmp_path / "fw_backup"
+    backup = tmp_path / "home_projects" / "esp32s3-barcode-scanner"   # stands for ~/projects/...
     (backup / "src").mkdir(parents=True)
     (backup / "src" / "main.cpp").write_text("original", encoding="utf-8")
-    inside = tmp_path / "fw_repo"
+    inside = _fw_repo(tmp_path, "alpha")
     (inside / "src").mkdir(parents=True)
     (inside / "src" / "main.cpp").write_text("copy", encoding="utf-8")
 
@@ -82,7 +86,7 @@ def test_the_firmware_backup_path_is_never_granted(tmp_path, monkeypatch):
 
 def test_the_firmware_workspace_inside_the_project_is_granted(tmp_path, monkeypatch):
     mod = _load(tmp_path, monkeypatch)
-    inside = tmp_path / "fw_repo"
+    inside = _fw_repo(tmp_path, "alpha")
     (inside / "src").mkdir(parents=True)
     # These three must exist, otherwise the test cannot tell "filtered
     # out" from "not there".
@@ -198,3 +202,36 @@ def test_the_hook_never_blocks_a_write(tmp_path, monkeypatch):
     monkeypatch.setenv("HERMES_HOME", "/home/alex_chiang/.hermes/profiles/ms7a37-pm")
     for tool in ("write_file", "patch", "edit_file"):
         assert mod.guard(tool, {"path": "x"}) is None
+
+
+def test_every_project_with_a_firmware_workspace_is_granted(tmp_path, monkeypatch):
+    """2026-12-26 (#164): the firmware belongs to the project that uses it,
+    and any project may have one."""
+    mod = _load(tmp_path, monkeypatch)
+    for p in ("alpha", "beta"):
+        (_fw_repo(tmp_path, p) / "src").mkdir()
+    _project(tmp_path, "gamma")                      # no firmware: nothing extra
+    roots = mod.compute_roots("orgarch-fw")
+    assert str(tmp_path / "projects/alpha/05_firmware/repo/src") in roots
+    assert str(tmp_path / "projects/beta/05_firmware/repo/src") in roots
+    assert not any("gamma/05_firmware/repo" in r for r in roots)
+
+
+def test_a_symlinked_firmware_workspace_is_not_granted_twice(tmp_path, monkeypatch):
+    mod = _load(tmp_path, monkeypatch)
+    real = _fw_repo(tmp_path, "alpha")
+    (real / "src").mkdir()
+    link_parent = _project(tmp_path, "beta") / "05_firmware"
+    link_parent.mkdir(parents=True)
+    (link_parent / "repo").symlink_to(real)
+    roots = mod.compute_roots("orgarch-fw")
+    assert str(real / "src") in roots
+    assert not any("beta/05_firmware/repo" in r for r in roots)
+
+
+def test_template_and_test_projects_get_no_firmware_roots(tmp_path, monkeypatch):
+    mod = _load(tmp_path, monkeypatch)
+    for p in ("PROJECT_TEMPLATE", "_sandbox_x"):
+        (_fw_repo(tmp_path, p) / "src").mkdir()
+    roots = mod.compute_roots("orgarch-fw")
+    assert not any("05_firmware/repo" in r for r in roots)

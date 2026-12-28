@@ -51,7 +51,10 @@ def test_the_g6_box_can_approve_with_a_code():
     html = _page()
     assert '"/api/g6/approve"' in html, "沒有批准端點"
     assert '"/api/g6/revoke"' in html, "沒有撤銷端點"
-    assert '"/api/g6/code"' in html, "沒有產生確認碼端點"
+    # 2026-12-28 (owner, option a): the page only TAKES the code; it is made
+    # in the owner's CLI or by the PM on Telegram, never on the page.
+    assert '"/api/g6/code"' not in html, "網頁不該再產生確認碼"
+    assert "/gate code" in html, "網頁要告訴老闆去哪裡拿確認碼"
     assert '"/api/g6/status"' in html, "沒有狀態端點"
     # the code goes into the page, so the owner has to type it
     assert 'id="g6-code"' in html, "沒有確認碼輸入框"
@@ -108,7 +111,8 @@ def test_the_g6_endpoints_live_in_do_post_only():
     get_end = SRC.index("def do_POST(self):")
     get_block = SRC[get_at:get_end]
     post_block = SRC[post_at:SRC.index("do_PUT = do_DELETE", post_at)]
-    for path in ("/api/g6/code", "/api/g6/approve", "/api/g6/revoke", "/api/pm/message"):
+    assert "/api/g6/code" not in SRC, "確認碼端點應已移除（老闆 2026-12-28）"
+    for path in ("/api/g6/approve", "/api/g6/revoke", "/api/pm/message"):
         assert path in post_block, f"{path} 不在 do_POST 裡"
         assert path not in get_block, f"{path} 不該在 do_GET 裡"
     # the read-only endpoint may be a GET
