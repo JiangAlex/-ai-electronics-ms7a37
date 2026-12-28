@@ -1,1 +1,1 @@
-projects/esp32s3-barcode-scanner/06_test/web_gui_ms7a37.py
+tools/workflow/web_gui_ms7a37.py

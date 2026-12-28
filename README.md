@@ -117,7 +117,7 @@ Hermes Agent（v0.20.1）為主控中心，由 5 個 Agent 協作電子產品開
 ### 啟動
 
 - **網頁**：`http://localhost:8766/`（Tailscale 端需登入）。老闆在這裡按「啟動佇列」、「啟動 Gx」、回答問題、批准 G6。
-- **自動拉起**：crontab 每分鐘跑 `projects/esp32s3-barcode-scanner/06_test/webgui8766_watchdog.sh`。若 8766 沒在聽就啟動 GUI；若在聽就不動（不會重啟迴圈）。同一支 watchdog 也會推進老闆已授權的 chain。
+- **自動拉起**：crontab 每分鐘跑 `tools/workflow/webgui8766_watchdog.sh`。若 8766 沒在聽就啟動 GUI；若在聽就不動（不會重啟迴圈）。同一支 watchdog 也會推進老闆已授權的 chain。
   - **改 `queue_core.py` 或 `web_gui_ms7a37.py` 後必須重啟 GUI**（模組層級 import，舊行程不會載入新程式）。方式：停止舊 PID，等 watchdog 每分鐘拉起新的；確認新 PID 的啟動時間晚於改動檔案的 mtime。
   - log：`logs/webgui8766.log`、`logs/chain_advance.log`。
 - **終端機**：`python3 tools/scripts/relay_queue.py status` 看佇列狀態；`run <queue>`、`answer`、`approve --choice once`。
