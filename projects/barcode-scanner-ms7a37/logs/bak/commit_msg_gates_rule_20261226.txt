@@ -1,0 +1,46 @@
+文件：GATES.md 規則區塊更正為現行授權（G0～G5 由 PM 批准）
+
+老闆 2026-12-26 裁示選項 1：更新 GATES.md 規則區塊，使其與實際執行一致。
+
+問題
+三份活 GATES.md 開頭的規則區塊仍寫「狀態／批准人／批准日期三個欄位
+只能由老闆本人批准」「AI Agent 不得執行 gate_approve.py」。該文字寫於
+2026-12-21，之後老闆 2026-12-10 的授權已讓 PM 可批准 G0～G5
+（tools/scripts/gate_approve.py 檔頭即載明此變更）。實際執行一直是
+授權後的版本：projects/barcode-scanner-ms7a37/logs/gate_approvals.jsonl
+五筆 G0～G4 全部記為 "by": "PM（...）", "via": "pm"。文件與現況不符。
+
+修改內容（三份文件，僅規則區塊）
+- G0～G5 由 PM 批准：先跑 show，只在顯示「✓ 可以批准」時才 pm-approve；
+  不得 --force；不得手動改本表欄位；批准人記為 PM（orgarch）
+- G6（花錢下單）只能由老闆批准：8766 網頁按鈕（via="web" ＋一次性確認碼）
+  或老闆在 hermes chat 輸入 gate_approve.py approve <專案> G6
+- 撤銷批准（revoke）只能由老闆執行
+- 每次批准寫入 logs/gate_approvals.jsonl，由 gate-bot 身分 git commit
+- 狀態三種值：待批准／已批准（依上述權限）／退回（僅老闆）
+
+涉及檔案
+- projects/barcode-scanner-ms7a37/GATES.md
+- projects/esp32s3-barcode-scanner/GATES.md
+- projects/PROJECT_TEMPLATE/GATES.md（新專案範本）
+
+關卡列未動
+G0～G6 的狀態、批准人、批准日期、AI 草稿／證據、待確認事項全部逐欄比對
+備份後確認未變；每列仍為 8 欄（末欄空字串）。
+
+驗證
+- verify_gates_rule_update.py：ALL PASS
+  （三份文件 × 每關卡 4 項欄位比對、8 欄檢查、8 條新規則斷言、
+   gate_approve.py 實作 5 項、稽核紀錄 6 項）
+- calibrate_gates_rule_update.py：ALL PASS，14 個案例
+  （好版放行；13 個壞版全被擋：舊規則殘留／新規則缺／PM 可批 G6／
+   允許 --force／欄數 9／狀態改／批准人改／日期改／待確認事項改／
+   revoke 規則刪／jsonl 稽核刪／show 前置刪／稽核紀錄有 G6）
+- run_all_tests.py：50 檔、48 passed、0 failed、2 個既有 no tests ran
+
+備份：logs/bak/GATES_*_before_rule_update_20261226.md
+logs/bak/ 下其他歷史快照維持原樣，不動。
+
+未納入本 commit：PROJECT_RULES.md、queue_core.py、web_gui_ms7a37.py、
+gate_approve.py、test_web_gate_approval.py、skills/shared/…/SKILL.md
+（其他工作線的改動）。本輪不 push。
