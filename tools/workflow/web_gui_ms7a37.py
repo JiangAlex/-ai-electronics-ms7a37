@@ -46,6 +46,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools" / "scripts"))
 import profile_names as pn  # noqa: E402  per-host profile names (host_overrides.json)
 import queue_core as qc  # noqa: E402  shared queue core (CLI /queue-run + Telegram /q + this page)
+import gate_auto  # noqa: E402  G2-G4 auto start + PM fix round + pre-decision checklist (2026-12-30)
 
 ROOT = Path(__file__).resolve().parents[2]   # tools/workflow/ -> workstation root
 PROJECTS = ROOT / "projects"
@@ -1276,8 +1277,19 @@ def snapshot() -> dict:
             qc.auto_advance_chains()
         except Exception:
             pass
+        # 2026-12-30 (owner): "G2~G4要可以自動完成" - start the next gate after
+        # an approval, and give a gate that ran out of returns its PM fix
+        # round. The watchdog does the same every minute (chain_advance.py).
+        try:
+            gate_auto.tick()
+        except Exception:
+            pass
+        try:
+            auto_items = gate_auto.attention()
+        except Exception:
+            auto_items = []
         data = {"generated_at": time.time(), "agents": agents, "gates": gates,
-                "attention": attention(agents, gates) + queue_attention(qs := queue_status()), "queues": qs,
+                "attention": attention(agents, gates) + auto_items + queue_attention(qs := queue_status()), "queues": qs,
                 "progress": progress(agents, gates), "host": host_status(procs)}
         _cache.update(t=time.time(), data=data)
         return data
@@ -1357,6 +1369,35 @@ PAGE = """<!doctype html>
 <section id="g6sec" hidden><h2>G6 最終下單批准</h2>
 <div class="panel">
  <div class="panel-bd" id="g6"></div></div></section>
+<!-- 2026-12-30 (owner): "G0~G1收集足夠資料，G2~G4要可以自動完成". The
+     decisions that used to stop G2-G4 are answered here, before G1 is
+     approved. Static on purpose: the 10 s refresh never wipes what is typed. -->
+<section id="pdecsec"><h2>後段預先決定清單</h2>
+<div class="panel"><div class="panel-bd">
+ <div class="small" id="pdechead">讀取中</div>
+ <div id="pdecbox"></div>
+ <div style="margin-top:8px"><button class="btn btn-ok" id="pdec-save">儲存答案</button>
+  <span class="small" id="pdecmsg" style="white-space:pre-wrap"></span></div>
+</div></div></section>
+<!-- 2026-12-28 (owner): delete a project. Static on purpose: the 10 s refresh
+     never touches it, so the typed name and code are kept. -->
+<section id="pdelsec" hidden><h2>刪除專案</h2>
+<div class="panel"><div class="panel-bd">
+ <div id="pdelbox"><div class="small">讀取中</div></div>
+ <div class="item" id="pdelform">
+  <div id="pdelez"></div>
+  <div style="margin-top:8px">
+   <input class="inp" id="pdel-name" placeholder="輸入專案名稱確認" style="max-width:260px" autocomplete="off">
+   <input class="inp" id="pdel-code" placeholder="一次性確認碼" style="max-width:160px" autocomplete="off">
+   <button class="btn btn-no" id="pdel-go">刪除（先備份）</button>
+   <button class="btn" id="pdel-cancel">取消</button>
+  </div>
+  <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」選「交辦工作」，說「給我刪除這個專案的確認碼」；或在 CLI 跟 Kiro 要。
+   1 小時內有效、用一次就失效。刪除前會先備份並逐檔核對；備份保留一年，之後才能永久清除。</div>
+ </div>
+ <div class="small" id="pdelmsg" style="white-space:pre-wrap"></div>
+</div></div></section>
+<section id="pdeldone" hidden><h2>已刪除的專案（可還原）</h2><div id="pdellist"></div></section>
 </div>
 <div class="page" data-page="progress">
 <section><h2>進度與下一步</h2><div id="progress"></div></section>
@@ -2272,6 +2313,7 @@ function gates(g){
  if(oldInp && document.activeElement!==oldInp) NEWPROJ=oldInp.value;
  if(!g||!g.length){el.innerHTML='<div class="list"><div class="empty">沒有專案</div></div>';GATESIG=null;return}
  if(GATE_SEL===null||!g.some(p=>p.project===GATE_SEL)) GATE_SEL=g[0].project;
+ try{if(PDEC.project!==GATE_SEL) pdecLoad();}catch(e){}
  const cur=g.find(p=>p.project===GATE_SEL)||g[0];
  const opts=g.map(p=>`<option value="${esc(p.project)}"${p.project===GATE_SEL?" selected":""}>${esc(p.project)}</option>`).join("");
  // the same glanceable strip the agent panel uses: one cell per gate
@@ -2325,11 +2367,14 @@ function gates(g){
  <div class="item"><select class="inp" id="gate-project">${opts}</select>
   <input class="inp" id="new-project-name" placeholder="新專案名稱" style="max-width:220px" value="${esc(NEWPROJ||"")}">
   <button class="btn" id="new-project-go">建立專案</button>
+  <button class="btn btn-no" id="pdel-open" title="先預覽、備份，再刪除">刪除專案</button>
  </div>
  ${GATEMSG?`<div class="item">${GATEMSG.ok?"<b>已完成</b>":(GATEMSG.text.startsWith("ℹ️")?"<b>已經在跑</b>":(GATEMSG.text.startsWith("正在")?"<b>處理中</b>":"<b>失敗</b>"))}<div class="small" style="white-space:pre-wrap">${esc(GATEMSG.text)}</div></div>`:""}
  <div class="matrix">${cells}</div></div>`;
  const s=el.querySelector("#gate-project");
  if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();if(LASTD)topInfo(LASTD);});
+ const po=el.querySelector("#pdel-open");
+ if(po) po.addEventListener("click",()=>pdelOpen(GATE_SEL));
  const np=el.querySelector("#new-project-go");
  if(np) np.addEventListener("click",()=>{
   const inp=el.querySelector("#new-project-name");
@@ -2457,7 +2502,10 @@ function g6Box(st){
  if(!sec||!el) return;
  if(!st){sec.hidden=true;el.innerHTML="";G6SIG=null;return}
  const pack=st.review_pack||{};
- const show=st.approved||pack.exists||st.code_state==="ready";
+ // 2026-12-29 (owner): "還沒到 G5 要確認碼 show G6 最終下單批准：這是不對的" -
+ // the box appears only when G5 is approved (G6 is next) or G6 is approved.
+ // A review pack or a waiting code alone is not a reason to show it.
+ const show=st.approved||st.prev_gate_ok;
  if(!show){sec.hidden=true;el.innerHTML="";G6SIG=null;return}
  sec.hidden=false;
  const codeState=st.code_state||"";
@@ -2478,8 +2526,8 @@ function g6Box(st){
     <input class="inp" id="g6-code" placeholder="輸入一次性確認碼" style="max-width:200px" value="${esc(G6CODE)}">
     <button class="btn btn-ok" data-g6-approve="1"${st.prev_gate_ok&&pack.exists?"":" disabled"}>批准 G6（花錢下單）</button>
    </div>
-   <div class="small" style="margin-top:6px">確認碼不在網頁產生（老闆 2026-12-28）：請在 CLI 跟 Kiro 要，或 Telegram 私訊 PM
-    <code>/gate code ${esc(GATE_SEL||"<專案>")} G6</code>。1 小時內有效、用一次就失效。</div>
+   <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」選「交辦工作」，說「給我 ${esc(GATE_SEL||"<專案>")} 的 G6 確認碼」；
+    或在 CLI 跟 Kiro 要。1 小時內有效、用一次就失效。</div>
   </div>`;
  const sig=JSON.stringify([st.status,st.approved,codeState,pack.name,G6MSG?G6MSG.text:""]);
  if(sig===G6SIG) return;
@@ -3093,6 +3141,126 @@ function topInfo(d){
  parts.push(TODO_N?`<a class="ti ti-alert" href="#/todo">待你處理 ${TODO_N}</a>`:`<a class="ti ti-ok" href="#/todo">沒有待辦</a>`);
  document.getElementById("topinfo").innerHTML=parts.join("");
 }
+// 2026-12-28 (owner): delete a project, two stages. The page shows the
+// preview, takes the typed name, the one-time code and the ticked EasyEDA
+// folders; tools/scripts/project_delete.py does everything else.
+let PDEL={project:null,ez:[],busy:false,blocked:true};
+function pdelMsg(t,ok){const m=document.getElementById("pdelmsg");m.textContent=t||"";m.style.color=ok===false?"var(--bad)":(ok?"var(--ok)":"")}
+async function pdelOpen(project){
+ if(!project) return;
+ PDEL={project,ez:[],busy:false,blocked:true};
+ document.getElementById("pdelsec").hidden=false;
+ document.getElementById("pdel-name").value="";
+ document.getElementById("pdel-code").value="";
+ pdelMsg("");
+ await pdelLoad();
+ document.getElementById("pdelsec").scrollIntoView({behavior:"smooth",block:"start"});
+}
+async function pdelLoad(){
+ const box=document.getElementById("pdelbox"), ezBox=document.getElementById("pdelez");
+ box.innerHTML='<div class="small">讀取中</div>';
+ try{
+  const qs="project="+encodeURIComponent(PDEL.project)+PDEL.ez.map(e=>"&easyeda="+encodeURIComponent(e)).join("");
+  const r=await fetch("/api/project/delete/preview?"+qs,{cache:"no-store"});const j=await r.json();
+  if(!j.ok){box.innerHTML=`<div class="item" style="color:var(--bad)">${esc(j.message||"預覽失敗")}</div>`;PDEL.blocked=true;pdelButtons();return}
+  const p=j.preview, mb=x=>(x/1e6).toFixed(1)+" MB";
+  PDEL.blocked=(p.blockers||[]).length>0;
+  box.innerHTML=`<div class="item"><b>${esc(p.project)}</b>：${p.files} 個檔、${mb(p.bytes)}（不備份的編譯產物 ${mb(p.excluded_build_bytes)}：${esc(p.excluded_dirs.join("、"))}）</div>
+   <div class="item">備份到 <code>${esc(p.backup_to)}</code>，保留到 ${esc(p.purge_after)}。一起移走的佇列檔：${p.queue_items.length} 個。</div>
+   <div class="item small">不會動：${esc(p.kept.join("、"))}</div>
+   ${PDEL.blocked?`<div class="item" style="color:var(--bad)"><b>還不能刪：</b>${p.blockers.map(b=>`<div>・${esc(b)}</div>`).join("")}</div>`
+     :`<div class="item" style="color:var(--ok)">沒有擋住的原因。</div>`}`;
+  ezBox.innerHTML=(p.easyeda_candidates||[]).length?`<div><b>EasyEDA 資料夾</b>（預設不勾；勾了才會一起備份並刪除）</div>`+
+   p.easyeda_candidates.map(e=>`<label style="display:block"><input type="checkbox" data-pdel-ez="${esc(e)}"${PDEL.ez.includes(e)?" checked":""}> ${esc(e)}</label>`).join(""):
+   '<div class="small">沒有對應的 EasyEDA 資料夾。</div>';
+  ezBox.querySelectorAll("[data-pdel-ez]").forEach(c=>c.addEventListener("change",()=>{
+   PDEL.ez=[...ezBox.querySelectorAll("[data-pdel-ez]:checked")].map(x=>x.dataset.pdelEz);pdelLoad();}));
+ }catch(e){box.innerHTML=`<div class="item" style="color:var(--bad)">預覽失敗：${esc(String(e))}</div>`;PDEL.blocked=true}
+ pdelButtons();
+}
+function pdelButtons(){const b=document.getElementById("pdel-go");b.disabled=PDEL.busy||PDEL.blocked}
+async function pdelGo(){
+ const name=document.getElementById("pdel-name").value.trim(), code=document.getElementById("pdel-code").value.trim();
+ if(name!==PDEL.project){pdelMsg("輸入的專案名稱和要刪的專案不一樣",false);return}
+ if(!code){pdelMsg("請輸入一次性確認碼（到「跟 PM 說話」選「交辦工作」要，或在 CLI 跟 Kiro 要）",false);return}
+ PDEL.busy=true;pdelButtons();pdelMsg("備份、核對、刪除中（大專案要幾分鐘）…");
+ try{
+  const r=await fetch("/api/project/delete",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:PDEL.project,confirm_name:name,code,easyeda:PDEL.ez})});
+  const j=await r.json();pdelMsg(j.message||(j.ok?"完成":"失敗"),!!j.ok);
+  if(j.ok){document.getElementById("pdelform").hidden=true;document.getElementById("pdelbox").innerHTML="";GATE_SEL=null;GATESIG=null;load();}
+ }catch(e){pdelMsg("失敗："+e,false)}
+ PDEL.busy=false;pdelButtons();pdelList();
+}
+async function pdelList(){
+ try{
+  const r=await fetch("/api/project/deleted",{cache:"no-store"});const j=await r.json();
+  const rows=(j.backups||[]);const sec=document.getElementById("pdeldone");
+  sec.hidden=!rows.length;
+  document.getElementById("pdellist").innerHTML=rows.length?`<div class="list">${rows.map(b=>`<div class="item">
+   <b>${esc(b.project)}</b>　刪除於 ${esc(b.deleted_at||"")}　保留到 ${esc(b.purge_after||"")}　<code>${esc(b.backup)}</code>
+   ${b.restorable?`<button class="btn" data-pdel-restore="${esc(b.backup)}">還原</button>`:'<span class="small">（同名專案已存在，不能還原）</span>'}</div>`).join("")}</div>`:"";
+  document.querySelectorAll("[data-pdel-restore]").forEach(x=>x.addEventListener("click",()=>pdelRestore(x)));
+ }catch(e){}
+}
+async function pdelRestore(btn){
+ if(!confirm("要從這份備份還原專案嗎？（不會覆蓋任何現有檔案）")) return;
+ btn.disabled=true;btn.textContent="還原中…";
+ try{
+  const r=await fetch("/api/project/restore",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({backup:btn.dataset.pdelRestore})});
+  const j=await r.json();
+  document.getElementById("pdelsec").hidden=false;document.getElementById("pdelform").hidden=true;
+  document.getElementById("pdelbox").innerHTML="";pdelMsg(j.message||(j.ok?"已還原":"失敗"),!!j.ok);
+  if(j.ok){GATESIG=null;load();}
+ }catch(e){pdelMsg("失敗："+e,false)}
+ pdelList();
+}
+document.getElementById("pdel-go").addEventListener("click",pdelGo);
+document.getElementById("pdel-cancel").addEventListener("click",()=>{document.getElementById("pdelsec").hidden=true});
+pdelList();
+// 2026-12-30 (owner): the pre-decision checklist. Answers are typed (or
+// picked from the suggestions) and saved together; an empty box keeps
+// the item as it was. Loaded when the selected project changes, never
+// redrawn by the 10 s refresh.
+let PDEC={project:null};
+function pdecMsg(t,ok){const m=document.getElementById("pdecmsg");m.textContent=t||"";m.style.color=ok===false?"var(--bad)":(ok?"var(--ok)":"")}
+async function pdecLoad(){
+ const p=GATE_SEL;if(!p) return;
+ const head=document.getElementById("pdechead"),box=document.getElementById("pdecbox");
+ if(PDEC.project!==p){box.innerHTML="";pdecMsg("")}
+ PDEC.project=p;
+ try{
+  const r=await fetch("/api/predecisions?project="+encodeURIComponent(p),{cache:"no-store"});const j=await r.json();
+  if(!j.ok){head.textContent=j.message||"讀取失敗";head.style.color="var(--bad)";return}
+  head.style.color="";
+  head.innerHTML=`<b>${esc(p)}</b>：已答 ${j.total-j.missing}／${j.total} 題。`+
+   (j.g1_approved?"G1 已批准；答案會帶進之後每一關的派工，改了也會。":
+    (j.missing?`<span style="color:var(--bad)">G1 批准前要全部答完</span>（不確定可選「${esc(j.delegate)}」）。答完後 G2–G4 會自己跑完，不用再按「繼續」。`:"已全部答完。"));
+  const groups={};j.items.forEach(it=>{(groups[it.group]=groups[it.group]||[]).push(it)});
+  box.innerHTML=Object.keys(groups).map(g=>`<div class="item"><b>${esc(j.groups[g]||g)}</b>`+groups[g].map(it=>{
+   const dl="pdl-"+it.id.replace(/[^A-Za-z0-9_-]/g,"_");
+   return `<div style="margin-top:6px"><div>${it.answer?"✅":"⬜"} ${esc(it.text)} <span class="small">[${esc(it.id)}]　用在 ${esc(it.gates.join("、"))}</span></div>
+    ${it.help?`<div class="small">${esc(it.help)}</div>`:""}
+    <input class="inp" style="width:100%" data-pdec="${esc(it.id)}" list="${dl}" value="${esc(it.answer||"")}" placeholder="選一個建議或自己寫" autocomplete="off">
+    <datalist id="${dl}">${it.options.concat([j.delegate]).map(o=>`<option value="${esc(o)}">`).join("")}</datalist>
+    ${it.answered_at?`<div class="small">已答（${esc(it.answered_at)}）</div>`:""}</div>`}).join("")+`</div>`).join("");
+ }catch(e){head.textContent="讀取失敗："+e;head.style.color="var(--bad)"}
+}
+async function pdecSave(){
+ const answers={};
+ document.querySelectorAll("[data-pdec]").forEach(i=>{const v=i.value.trim();if(v&&v!==i.defaultValue.trim())answers[i.dataset.pdec]=v});
+ if(!Object.keys(answers).length){pdecMsg("沒有新的答案");return}
+ const b=document.getElementById("pdec-save");b.disabled=true;pdecMsg("儲存中…");
+ try{
+  const r=await fetch("/api/predecisions",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({project:PDEC.project,answers})});
+  const j=await r.json();pdecMsg(j.message||(j.ok?"已儲存":"失敗"),!!j.ok);
+  if(j.ok){document.getElementById("pdecbox").innerHTML="";await pdecLoad();}
+ }catch(e){pdecMsg("失敗："+e,false)}
+ b.disabled=false;
+}
+document.getElementById("pdec-save").addEventListener("click",pdecSave);
 crInit();
 bomInit();
 load();loadRequests();setInterval(load,10000);setInterval(loadRequests,30000);
@@ -3341,6 +3509,28 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, json.dumps({"ok": True, "g6": st},
                                               ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
+        if u.path == "/api/project/delete/preview":
+            # read only: what a deletion would do and what blocks it
+            q = urllib.parse.parse_qs(u.query)
+            code, body = qc.project_delete_preview((q.get("project", [""])[0] or "").strip(),
+                                                   [x.strip() for x in q.get("easyeda", [])][:20])
+            return self._send(code, json.dumps(body, ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path == "/api/project/deleted":
+            return self._send(200, json.dumps({"ok": True, "backups": qc.project_deleted_list()},
+                                              ensure_ascii=False).encode(), "application/json; charset=utf-8")
+        if u.path == "/api/predecisions":
+            # 2026-12-30 (owner): the pre-decision checklist of one project (read only)
+            q = urllib.parse.parse_qs(u.query)
+            project = (q.get("project", [""])[0] or "").strip()
+            if not qc.QUEUE_RE.match(project) or not (qc.ROOT / "projects" / project / "GATES.md").is_file():
+                return self._send(404, json.dumps({"ok": False, "message": "找不到這個專案"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            body = qc.pdec.view(qc.ROOT, project)
+            g1 = (qc.read_gate_rows(project).get("G1") or {}).get("status", "").strip()
+            body["g1_approved"] = g1 == "已批准"
+            return self._send(200 if body.get("ok") else 500, json.dumps(body, ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
         return self._send(404, b"not found", "text/plain; charset=utf-8")
 
     def do_POST(self):
@@ -3506,6 +3696,32 @@ class Handler(BaseHTTPRequestHandler):
             code, msg = qc.g6_web_revoke(str(body.get("project", "")))
             return self._send(code, json.dumps({"ok": code == 200, "message": msg},
                                               ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
+        if u.path in ("/api/project/delete", "/api/project/restore", "/api/predecisions"):
+            # 2026-12-28 (owner): delete / restore a project. Same cross-site guard as
+            # the change decision: JSON body only, Origin (when sent) must be this page.
+            ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            origin = self.headers.get("Origin") or ""
+            host = self.headers.get("Host") or ""
+            if ctype != "application/json" or (origin and urllib.parse.urlsplit(origin).netloc != host):
+                return self._send(403, json.dumps({"ok": False, "message": "拒絕：只接受本頁送出的 JSON"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n).decode("utf-8")) if 0 < n < 100_000 else {}
+            except Exception as e:
+                return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            if u.path == "/api/predecisions":
+                # 2026-12-30 (owner): the owner's answers to the pre-decision checklist
+                code, msg = gate_auto.save_answers_web(str(body.get("project", "")), body.get("answers"))
+            elif u.path == "/api/project/delete":
+                code, msg = qc.project_delete_web(str(body.get("project", "")), str(body.get("confirm_name", "")),
+                                                  str(body.get("code", "")),
+                                                  [str(x) for x in ez][:20] if isinstance(ez, list) else [])
+            else:
+                code, msg = qc.project_restore_web(str(body.get("backup", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg}, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/change/decide":
             # 2026-12-26 (owner): approve / reject a change request. Same cross-site guard

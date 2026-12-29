@@ -61,8 +61,12 @@ def generate_code(state_dir: Path, project: str, gate: str, issued_via: str = ""
     leak the code.
     """
     gate = (gate or "").upper()
-    if gate not in ("G6",):
-        raise ValueError("一次性確認碼只能用於 G6")
+    if gate not in ("G6", "DELETE"):
+        # G6: the 8766 approval of the gate that spends money.
+        # DELETE: deleting a project from the 8766 page (2026-12-28, owner;
+        # tools/scripts/project_delete.py). A separate file per kind, so a
+        # code made for one can never be used for the other.
+        raise ValueError("一次性確認碼只能用於 G6 或刪除專案")
     code = secrets.token_hex(CODE_LEN // 2).upper()
     salt = secrets.token_hex(16)
     digest = hashlib.pbkdf2_hmac("sha256", code.encode(), salt.encode(), 120_000).hex()

@@ -35,6 +35,7 @@ for _p in (str(Path(__file__).resolve().parent), str(ROOT / "tools" / "scripts")
         sys.path.append(_p)
 import profile_names as pn  # noqa: E402  role key -> this host's Hermes profile name (host_overrides.json)
 import project_config as pc  # noqa: E402  per-project settings and data (projects/<p>/workflow.json)
+import predecisions as pdec  # noqa: E402  shared pre-decision checklist (tools/workflow/gates/predecisions.yaml)
 STATE_DIR = ROOT / "logs" / "queue"
 QUESTIONS_DIR = STATE_DIR / "questions"
 ANSWERS_DIR = STATE_DIR / "answers"
@@ -2596,6 +2597,11 @@ def build_gate_request(project: str, gate: str) -> dict:
               "- > /tmp/x → 被拒\n"
               "- 命令列含 ; | && → 允許清單一律不適用\n"
               "- 一次一個 terminal 呼叫只跑一個命令；若某條命令要批准，改用 read_file／search_files／write_file 完成\n")
+    # 2026-12-30 (owner): G2-G4 run by themselves. Every gate carries the
+    # owner's pre-decisions (G0/G1: what is still open, so the agent writes
+    # suggestions) and, on the automatic 3rd attempt, the PM's fix file.
+    # `common` reaches every work step and the stage work prompt (QA too).
+    common += pdec.prompt_text(ROOT, project, gate) + pm_fix_prompt(project, gate)
     # 2026-12-25 13:52 (PM): the PM's verified corrections to the QA's three
     # fail items must reach the baton that EDITS the files (work step 4, the
     # RF/Power + final report step) and the QA baton, but NOT the other
@@ -3822,7 +3828,7 @@ def create_project(name: str) -> str:
     return (f"✅ 已建立專案：{name}\n目錄：{dest}\n接著可以在關卡面板按「啟動 G0」。{note}")
 
 
-def reopen_gate_for_another_fix_round(name: str) -> str:
+def reopen_gate_for_another_fix_round(name: str, attempt: int = 0) -> str:
     """Give the owner role one more fix round after the runner gave up.
 
     2026-12-22 23:52. The G1 queue got stuck. The runner stops a gate
@@ -3891,7 +3897,10 @@ def reopen_gate_for_another_fix_round(name: str) -> str:
     else:
         return ""
     stage["phase"] = "work"
-    stage["attempt"] = 0
+    # 2026-12-30: the automatic 3rd attempt (gate_auto.py) reopens with
+    # attempt = MAX_RETURNS, so ONE more fail stops the gate again.
+    stage["attempt"] = max(int(attempt or 0), 0)
+    stage["step"] = 0
     st["status"] = "failed"
     try:
         sf.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -3901,6 +3910,65 @@ def reopen_gate_for_another_fix_round(name: str) -> str:
     src = last_fail.get("report") or (f"{who} 第 {last_fail.get('n')} 次驗收理由")
     return (f"ℹ️ 已把 {name} 退回「產出」階段（{who} 退回次數用盡，負責角色需再修一輪）。"
             f"本次修改依據：{src}")
+
+
+# ------------------------------------------------------- PM fix (3rd attempt)
+#
+# 2026-12-30 (owner, option 2.b): when a gate has used its MAX_RETURNS
+# returns, the PM writes a fix instruction and the gate gets ONE more
+# attempt by itself (tools/workflow/gate_auto.py). The record of that round
+# and the fix file live in the project's own logs/ (the PM may write there):
+#
+#   projects/<p>/logs/pm_fixes/<gate>.json      {"rounds": [{n, status, request, file, ...}]}
+#   projects/<p>/logs/pm_fixes/<gate>_<n>.md    the PM's fix instruction
+#
+# The fix file reaches every work step and the QA baton through
+# build_gate_request() (`common`), as long as its round was applied.
+
+# Same environment variable and default as relay_queue.py (MAX_RETURNS).
+MAX_RETURNS = int(os.environ.get("ORGARCH_QUEUE_MAX_RETURNS", "2"))
+PM_FIX_APPLIED = ("applied", "exhausted")
+
+
+def pm_fix_record_path(project: str, gate: str) -> Path:
+    return ROOT / "projects" / project / "logs" / "pm_fixes" / f"{gate}.json"
+
+
+def pm_fix_record(project: str, gate: str) -> dict:
+    try:
+        d = json.loads(pm_fix_record_path(project, gate).read_text(encoding="utf-8"))
+    except Exception:
+        return {"rounds": []}
+    if not isinstance(d, dict) or not isinstance(d.get("rounds"), list):
+        return {"rounds": []}
+    return d
+
+
+def save_pm_fix_record(project: str, gate: str, rec: dict) -> None:
+    p = pm_fix_record_path(project, gate)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(p)
+
+
+def pm_fix_prompt(project: str, gate: str) -> str:
+    """The PM's fix instruction for the automatic 3rd attempt, if any."""
+    rounds = pm_fix_record(project, gate).get("rounds") or []
+    cur = next((r for r in reversed(rounds) if r.get("status") in PM_FIX_APPLIED), None)
+    if not cur or not cur.get("file"):
+        return ""
+    p = ROOT / cur["file"]
+    try:
+        text = p.read_text(encoding="utf-8")
+    except Exception:
+        return ""
+    if len(text) > 6000:
+        text = text[:6000] + "\n…（以下省略，請 read_file 讀完整份）\n"
+    return ("\n【PM 修正指示（前面退回次數用盡，這是自動的最後一次修改；照這份做）】\n"
+            f"完整路徑：{p}\n"
+            "只處理跟你這一棒交付物有關的條目；與上面 QA／PM 退回理由衝突時，以這份 PM 指示為準。\n"
+            "----\n" + text.strip() + "\n----\n")
 
 
 def start_gate(project: str, gate: str) -> str:
@@ -4326,8 +4394,23 @@ def pm_chat_now(project: str, text: str, mode: str = "chat"):
                       "4. 做完（或派工備妥）後，回覆老闆：做了什麼、產出在哪、"
                       "還需要老闆按哪顆鈕。\n"
                       "5. 不要改 DECISIONS.md 的既有列、不要改 GATES.md 的狀態／"
-                      "批准人／批准日期欄、不要執行 gate_approve.py。\n"
-                      "6. 不要畫正式 EDA 設計圖（.esch2／.epcb2）。")
+                      "批准人／批准日期欄、不要執行 gate_approve.py（唯一例外見第 7 點）。\n"
+                      "6. 不要畫正式 EDA 設計圖（.esch2／.epcb2）。\n"
+                      # 2026-12-28 (owner): "「交辦工作」模式開放這兩條指令，目標是可以使用 WEB 完成所有功能"
+                      "7. **一次性確認碼**：只有老闆這一輪明確要確認碼時，才執行下面對應的一條"
+                      "（完整路徑、一條命令、不加重導向或管線），把輸出最後一行的 8 碼原樣回覆老闆：\n"
+                      f"   - G6 批准用：python3 {ROOT}/tools/scripts/gate_approve.py web-code <專案> G6\n"
+                      f"   - 刪除專案用：python3 {ROOT}/tools/scripts/project_delete.py code <專案>\n"
+                      "   老闆沒說是哪一種（G6 批准還是刪除專案）時，*先問清楚，不要猜*；"
+                      "G6 確認碼只在 G5 已批准時才產生得出來。\n"
+                      "   確認碼必須是指令實際輸出的那 8 碼，指令失敗就照原文回報，*不准自己編*。"
+                      "不要主動產生；不要寫進任何檔案、記憶、派工或其他回覆；"
+                      "不要拿它去批准 G6 或刪除專案（那是老闆在網頁上做的）；"
+                      "gate_approve.py 的其他子指令（pm-approve、approve、revoke…）仍然不准執行。\n"
+                      # 2026-12-30 (owner): "G2~G4要可以自動完成各自的關卡，不需要 下一步 or 繼續 回應PM"
+                      "8. G1／G2／G3 批准後，下一關（G2／G3／G4）會由系統自動啟動；退回次數用盡時系統會請你寫"
+                      "修正指示並自動再跑一次。不要叫老闆按「下一步」或「繼續」；G5、G6 仍由老闆按鈕。"
+                      "G2–G4 需要老闆決定的事，先查專案的 00_requirements/predecisions.json（後段預先決定清單）。")
         else:
             prompt = (f"老闆在 8766 網頁上直接對你說話。專案：{project}\n\n"
                       f"老闆的訊息：\n{text}\n\n"
@@ -4338,7 +4421,9 @@ def pm_chat_now(project: str, text: str, mode: str = "chat"):
                       "並說明你接下來會做什麼；真正做事等你下一輪。\n"
                       "4. 若老闆要的是派工（把某關的交付物交給專業角色補齊），"
                       "就說明派工已經備好、請他在關卡面板按對應的鈕；"
-                      "不要自己啟動任何關卡或佇列。")
+                      "不要自己啟動任何關卡或佇列。\n"
+                      "5. 若老闆要 G6 或刪除專案的一次性確認碼：這一輪不能產生，"
+                      "請他切到「交辦工作」再說一次；不要編一組確認碼。")
         raw = call("POST", f"/api/sessions/{PM_SESSION_ID}/chat",
                    {"message": prompt},
                    timeout=900 if mode == "dispatch" else 300)
@@ -4436,6 +4521,84 @@ def g6_web_revoke(project: str) -> tuple[int, str]:
             "result": "ok" if ok else "rejected",
             "message": redact(out)[:400]})
     return (200 if ok else 400), out
+
+
+# ---------------------------------------------------------------- project delete on the web
+#
+# 2026-12-28 (owner): delete a project from the 關卡 page. The page only
+# shows the preview, takes the typed project name and the one-time code (made
+# in the owner's CLI: project_delete.py code <p>) and the ticked EasyEDA
+# folders. Everything else - blockers, backup, checking, removing, logging,
+# restoring - is tools/scripts/project_delete.py, which checks the same
+# shared secret as gate_approve.py.
+PROJECT_DELETE_SCRIPT = ROOT / "tools" / "scripts" / "project_delete.py"
+_BACKUP_REL_RE = re.compile(r"^backups/deleted_\d{8}/[A-Za-z0-9][A-Za-z0-9_-]{0,63}(?:_\d+)?\.tar\.gz$")
+_EZ_NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,120}$")
+
+
+def _run_delete_script(args: list[str], timeout: int = 1800) -> tuple[int, str]:
+    cmd = [sys.executable, str(PROJECT_DELETE_SCRIPT)] + args
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, env=_gate_script_env(),
+                           cwd=str(ROOT), timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return 124, "project_delete.py 執行逾時"
+    except Exception as e:
+        return 1, f"project_delete.py 執行失敗：{type(e).__name__}: {e}"
+    return r.returncode, ((r.stdout or "") + (r.stderr or "")).strip()
+
+
+def project_delete_preview(project: str, easyeda: list[str]) -> tuple[int, dict]:
+    if not QUEUE_RE.match(project or ""):
+        return 400, {"ok": False, "message": "專案名不合法"}
+    easyeda = [e for e in easyeda if _EZ_NAME_RE.match(e)]
+    args = ["preview", project, "--json"] + [x for e in easyeda for x in ("--easyeda", e)]
+    rc, out = _run_delete_script(args, timeout=300)
+    if rc != 0:
+        return 400, {"ok": False, "message": out}
+    try:
+        return 200, {"ok": True, "preview": json.loads(out.splitlines()[-1])}
+    except Exception:
+        return 500, {"ok": False, "message": "預覽結果讀不懂：" + out[:300]}
+
+
+def project_delete_web(project: str, confirm_name: str, code: str, easyeda: list[str]) -> tuple[int, str]:
+    if not QUEUE_RE.match(project or ""):
+        return 400, "專案名不合法"
+    if not (code or "").strip():
+        return 400, "請輸入一次性確認碼（到「跟 PM 說話」選「交辦工作」要，或在 CLI 跟 Kiro 要）"
+    secret = web_secret()
+    if not secret:
+        return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
+    easyeda = [e for e in easyeda if _EZ_NAME_RE.match(e)]
+    args = ["web-delete", project, "--confirm-name", str(confirm_name or ""), "--code", str(code).strip(),
+            "--secret", secret] + [x for e in easyeda for x in ("--easyeda", e)]
+    rc, out = _run_delete_script(args)
+    _audit({"at": time.time(), "source": "web_gui_project_delete", "project": project,
+            "result": "ok" if rc == 0 else "rejected", "easyeda": easyeda, "message": redact(out)[:400]})
+    return (200 if rc == 0 else 400), out
+
+
+def project_restore_web(backup: str) -> tuple[int, str]:
+    if not _BACKUP_REL_RE.match(backup or ""):
+        return 400, "備份路徑不合法"
+    secret = web_secret()
+    if not secret:
+        return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
+    rc, out = _run_delete_script(["web-restore", backup, "--secret", secret])
+    _audit({"at": time.time(), "source": "web_gui_project_restore", "backup": backup,
+            "result": "ok" if rc == 0 else "rejected", "message": redact(out)[:400]})
+    return (200 if rc == 0 else 400), out
+
+
+def project_deleted_list() -> list[dict]:
+    rc, out = _run_delete_script(["list"], timeout=60)
+    if rc != 0:
+        return []
+    try:
+        return json.loads(out)
+    except Exception:
+        return []
 
 
 def run_queue(rid: str) -> str:
@@ -4948,6 +5111,13 @@ def answer_questions(queue: str, gate: str, answers: dict) -> tuple[int, str]:
     # The question file is consumed by the answers - relay_queue.py
     # renames it after the review, so it must be gone now.
     qf.unlink(missing_ok=True)
+
+    # 2026-12-30 (owner): a question that stopped G2-G6 is a candidate for
+    # the shared pre-decision checklist; the PM turns it into a generic item.
+    try:
+        pdec.record_candidate(ROOT, str(qi.get("project") or ""), gate, qs)
+    except Exception:
+        pass
 
     done = sum(1 for a in out if not a.get("skipped"))
     skipped = len(out) - done

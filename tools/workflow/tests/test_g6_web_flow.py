@@ -218,8 +218,8 @@ def test_an_expired_code_is_refused(sbx):
 
 
 def test_g5_not_approved_blocks_and_does_not_burn_the_code(sbx):
-    (sbx["proj"] / "GATES.md").write_text(_gates_md(g5="待批准"), encoding="utf-8")
-    code = _make_code(sbx)
+    code = _make_code(sbx)                         # made while G5 was approved
+    (sbx["proj"] / "GATES.md").write_text(_gates_md(g5="待批准"), encoding="utf-8")   # then G5 revoked
     rc, out = _script(sbx, "web-approve", PROJECT, "G6", "--code", code, "--secret", SECRET)
     assert rc != 0 and "前一關 G5" in out
     assert (sbx["ws"] / "logs/queue/gate_codes" / f"{PROJECT}__G6.code.json").exists(), "code burned too early"
@@ -328,3 +328,28 @@ def test_the_profile_copy_of_the_plugin_finds_the_script(tmp_path):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     assert mod.GATE_SCRIPT.is_file(), mod.GATE_SCRIPT
+
+
+def test_no_g6_code_before_g5_is_approved(sbx):
+    """2026-12-29 (owner): "還沒到 G5 要確認碼 show G6 最終下單批准：這是不對的"."""
+    (sbx["proj"] / "GATES.md").write_text(_gates_md(g5="待批准"), encoding="utf-8")
+    for pm in (True, False):
+        rc, out = _script(sbx, "web-code", PROJECT, "G6", pm=pm)
+        assert rc != 0 and "G5 還沒批准" in out
+    assert not (sbx["ws"] / "logs/queue/gate_codes" / f"{PROJECT}__G6.code.json").exists()
+    plug = _plugin(sbx)
+    assert plug._run(["code", PROJECT, "G6"], {}).startswith("❌")
+
+
+def test_no_g6_code_once_g6_is_approved(sbx):
+    code = _make_code(sbx)
+    assert _script(sbx, "web-approve", PROJECT, "G6", "--code", code, "--secret", SECRET)[0] == 0
+    rc, out = _script(sbx, "web-code", PROJECT, "G6", pm=True)
+    assert rc != 0 and "已經批准" in out
+
+
+def test_the_g6_box_shows_only_when_g5_is_approved_or_g6_is():
+    web = (REAL / "tools/workflow/web_gui_ms7a37.py").read_text(encoding="utf-8")
+    line = next(l for l in web.splitlines() if l.strip().startswith("const show=") and "approved" in l)
+    assert "st.prev_gate_ok" in line and "st.approved" in line
+    assert "code_state" not in line and "pack.exists" not in line, "a waiting code or a review pack must not show the box"

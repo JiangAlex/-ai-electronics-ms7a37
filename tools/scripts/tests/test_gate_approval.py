@@ -58,6 +58,12 @@ def ready(mod, proj, gate):
     ev = proj / "00_requirements" / f"req_{gate}_v0.1_20261207.md"
     ev.write_text("req", encoding="utf-8")
     set_cells(mod, proj, gate, evidence=f"00_requirements/{ev.name}（說明）")
+    if gate == "G1":
+        # 2026-12-30: G1 also needs the pre-decision checklist answered
+        pdec = load("predecisions", TOOLS / "workflow" / "predecisions.py")
+        ids = [it["id"] for it in pdec.checklist(mod.ROOT, proj.name)["items"]]
+        code, _ = pdec.save(mod.ROOT, proj.name, {i: "交給團隊決定（之後不再問我）" for i in ids}, via="test")
+        assert code == 200
 
 
 def test_approve_g0_updates_row_log_and_commit(ga):

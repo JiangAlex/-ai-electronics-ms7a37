@@ -1,1 +1,0 @@
-../../../tools/workflow/web_gui_test_instance.py

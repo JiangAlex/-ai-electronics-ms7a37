@@ -1,1 +1,0 @@
-projects/barcode-scanner-ms7a37/logs/verify/rebuild_g3_request.py

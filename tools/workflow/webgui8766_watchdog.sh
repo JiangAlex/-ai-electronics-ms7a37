@@ -20,6 +20,14 @@ GUI="$ROOT/web_gui_ms7a37.py"
 
 mkdir -p "$ROOT/logs"
 
+# 2026-12-23: cron has no XDG_RUNTIME_DIR / DBUS_SESSION_BUS_ADDRESS, so the
+# GUI could not reach the systemd user bus and "systemd-run --user" failed
+# for every queue start. Export them so the GUI can spawn queue units.
+# 2026-12-30: exported before the chain/gate advance too - that step starts
+# queues as well (it fell back to a plain Popen without these).
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
+
 # 2026-12-23 (owner): "派這個補檔棒，等補檔棒通過、1b 也通過後，就接棒 2".
 # The owner authorised a chain: the next request of an authorised chain
 # starts by itself once the previous one is really done. The web page
@@ -45,12 +53,6 @@ fi
 
 echo "$(date '+%Y-%m-%d %H:%M:%S') port $PORT not answering - starting" >> "$LOG"
 cd "$ROOT" || exit 1
-
-# 2026-12-23: cron has no XDG_RUNTIME_DIR / DBUS_SESSION_BUS_ADDRESS, so the
-# GUI could not reach the systemd user bus and "systemd-run --user" failed
-# for every queue start. Export them so the GUI can spawn queue units.
-export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
-export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
 
 nohup /usr/bin/python3 "$GUI" --port "$PORT" --tailscale >> "$LOG" 2>&1 &
 echo "$(date '+%Y-%m-%d %H:%M:%S') started pid $!" >> "$LOG"

@@ -187,6 +187,20 @@ def gate_info(project: str, gate: str) -> dict:
         cb = f"變更單檢查失敗：{type(e).__name__}: {e}"
     if cb:
         blockers.append(cb)
+    # 2026-12-30 (owner): G2-G4 run by themselves, so the decisions that used
+    # to stop them are collected up front. G1 is not approved while the
+    # shared checklist (tools/workflow/gates/predecisions.yaml) has an
+    # unanswered item for this project. A broken checklist blocks too.
+    try:
+        _wf = str(Path(__file__).resolve().parents[1] / "workflow")   # the code, not the (sandbox) data root
+        if _wf not in sys.path:
+            sys.path.insert(0, _wf)
+        import predecisions
+        pb = predecisions.blocker(ROOT, project, gate)
+    except Exception as e:
+        pb = f"後段預先決定清單檢查失敗：{type(e).__name__}: {e}" if gate == "G1" else None
+    if pb:
+        blockers.append(pb)
     idx = GATES.index(gate)
     if idx > 0:
         prev = GATES[idx - 1]
@@ -507,8 +521,20 @@ def web_secret_ok(secret: str) -> bool:
 
 
 def web_generate_code(project: str, gate: str, issued_via: str = "") -> dict:
-    """Make the one-time code for a G6 web approval (caller already checked)."""
+    """Make the one-time code for a G6 web approval (caller already checked).
+
+    2026-12-29 (owner): a project that has not reached G5 must not get a G6
+    code - it cannot be used, and an unused code made the page show the G6
+    box. G5 has to be approved and G6 not yet approved."""
     import gate_web
+    if (gate or "").upper() == "G6":
+        rows = parse_rows((project_dir(project) / "GATES.md").read_text(encoding="utf-8"))
+        g5 = rows.get("G5", (0, [""] * 8))[1][COL_STATUS]
+        g6 = rows.get("G6", (0, [""] * 8))[1][COL_STATUS]
+        if g6 == "已批准":
+            raise GateError(f"{project} 的 G6 已經批准了，不需要確認碼")
+        if g5 != "已批准":
+            raise GateError(f"{project} 的 G5 還沒批准（現在是「{g5 or '未知'}」），還不到 G6，不產生 G6 確認碼")
     try:
         return gate_web.generate_code(WEB_STATE_DIR, project, gate, issued_via=issued_via)
     except ValueError as e:

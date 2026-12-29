@@ -1,1 +1,0 @@
-../../../tools/workflow/webgui8766_watchdog.sh

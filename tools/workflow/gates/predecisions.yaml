@@ -1,0 +1,153 @@
+# 後段預先決定清單（共用，所有專案都用這一份）
+#
+# 2026-12-30（老闆）："G0~G1收集足夠資料，G2~G4要可以自動完成各自的關卡，
+# 不需要 下一步 or 繼續 回應PM"。
+#
+# G2–G4 自動執行時，最常讓關卡停下來的是「這件事要老闆決定」。這份清單把
+# 那些題目搬到 G0–G1 先問：老闆在 G1 批准前答完，G2–G4 的派工就會帶著答案，
+# 不必中途停下來問。
+#
+# 來源：第一個走完 G0–G4 的專案在 G3 中途問了老闆 2 題、G4 中途問了 6 題，
+# 整理成「每個硬體專案都會遇到」的通用題目（對照表在 Redmine #164）。
+# 該專案的具體數值（板框、孔位、按鍵座標…）不寫在這裡，只留題型。
+#
+# 規則：
+#   * 每一題都是「required」：G1 批准前必須有答案（gate_approve.py 會擋）。
+#     老闆可以答「交給團隊決定」，意思是之後不再為這題問他，由負責角色決定並寫進假設。
+#   * 專案只覆寫差異：projects/<p>/workflow.json 可以加
+#       "predecisions": {"skip": ["<id>", ...], "extra": [<同格式的題目>, ...]}
+#   * 新的中途題目：G2–G6 中途問老闆的題目會記到
+#     logs/workflow/predecision_candidates.jsonl，PM 定期整理成通用題目後加進這裡。
+#   * gates：這題的答案要送進哪些關卡的派工。
+#
+# 欄位：id（唯一、英數與 . _ -）、group、text（題目）、options（建議選項，可另填文字）、
+#       gates、source（這題從哪裡來）、help（選填，提示要寫到多細）
+schema: 1
+delegate_answer: 交給團隊決定（之後不再問我）
+groups:
+  board: 電路板
+  mech: 機構
+  mfg: 製造
+  process: 關卡處理原則
+items:
+  - id: board.layers
+    group: board
+    text: 電路板層數
+    options: ["2 層", "4 層", "6 層"]
+    gates: [G1, G2, G3, G5]
+    source: 通用（板層數決定佈線與成本）
+
+  - id: board.copper
+    group: board
+    text: 銅厚（外層／內層）；板廠標準厚度與規格略有不同時可否接受
+    options: ["外層 1 oz／內層 0.5 oz（板廠標準）", "內外層都要 1 oz", "外層 2 oz／內層 1 oz"]
+    gates: [G3, G5]
+    source: 實戰 G3 中途提問（內層實測銅厚與規格不符）
+
+  - id: board.size_limit
+    group: board
+    text: 板框尺寸上限（mm）；機構需要時可否加大板框
+    options: ["固定不可加大", "可加大，但長寬各不超過 10 mm", "可視需要加大"]
+    help: 有確定尺寸請直接寫，例如「最大 50×70 mm，不可加大」
+    gates: [G1, G3, G4]
+    source: 實戰 G4 中途提問（電池放不下：加大板框或改電池位置）
+
+  - id: board.mounting_holes
+    group: board
+    text: 定位孔／螺絲孔的規則（數量、孔徑、位置）
+    options: ["四角各一孔 NPTH Ø3.2，距板邊 6 mm", "四角各一孔 M2 螺絲（Ø2.2）", "由機構角色決定"]
+    gates: [G3, G4]
+    source: 實戰 G4 中途提問（板上沒有定位孔，外殼螺柱無從對齊）
+
+  - id: board.keepout_conflict
+    group: board
+    text: 零件與禁布區（天線、板邊）有微小重疊時的處理原則
+    options: ["移動零件，禁布區不動", "可微調禁布區邊界（不超過 0.2 mm）", "可接受微小殘餘並記錄"]
+    gates: [G3, G4]
+    source: 實戰 G4 中途提問（接頭與天線禁布區有微小重疊）
+
+  - id: mech.battery_position
+    group: mech
+    text: 電池位置；為了放電池可否加長或加厚整機
+    options: ["電池與電路板疊放（背面）", "電池放在手柄／另一個隔間，可加長整機", "不可增加整機尺寸，換小電池"]
+    gates: [G1, G4]
+    source: 實戰 G4 中途提問（電芯位置與整機總長）
+
+  - id: mech.overall_size
+    group: mech
+    text: 整機外型尺寸上限（長×寬×高 mm）
+    options: ["沒有硬性上限", "依規格書，不可超過"]
+    help: 有確定數值請直接寫
+    gates: [G1, G4]
+    source: 實戰 G4 中途提問（整機總長是否接受）
+
+  - id: mech.buttons
+    group: mech
+    text: 實體按鍵：數量與功能（例：電源、主功能、BOOT／重置）
+    options: ["只要電源鍵＋BOOT 鍵", "電源鍵＋一顆主功能鍵＋BOOT 鍵", "依規格書"]
+    gates: [G1, G2, G4]
+    source: 實戰 G4 中途提問（是否增列實體按鍵，要回頭改 G2 網表）
+
+  - id: mech.button_positions
+    group: mech
+    text: 按鍵在外殼上的位置區域
+    options: ["正面", "側面", "握持處上緣（拇指可及）", "由機構角色決定"]
+    gates: [G4]
+    source: 實戰 G4 中途提問（按鍵孔放外殼哪一段）
+
+  - id: mech.ip_rating
+    group: mech
+    text: 防水防塵等級目標（第一版）
+    options: ["第一版不做，也不宣稱任何 IP 等級", "IP54", "IP65 以上"]
+    gates: [G4, G5]
+    source: 實戰 G4 中途提問（防水防塵等級是否列為第一版目標）
+
+  - id: mech.enclosure_material
+    group: mech
+    text: 外殼材料與製法
+    options: ["3D 列印 PLA", "3D 列印 PETG", "3D 列印 樹脂", "射出 ABS／PC"]
+    gates: [G4, G5]
+    source: 通用（影響壁厚、卡扣、螺柱設計）
+
+  - id: mech.connector_openings
+    group: mech
+    text: 外殼要留的開孔（接頭、卡槽、指示燈、視窗）
+    options: ["依規格書的介面全部開孔", "只開 USB-C，其餘封閉"]
+    help: 有確定清單請直接寫，例如「USB-C、microSD、充電指示燈」
+    gates: [G2, G4]
+    source: 通用（開孔清單決定接頭擺放與機構開孔）
+
+  - id: mfg.fab
+    group: mfg
+    text: 電路板廠
+    options: ["JLCPCB", "PCBWay", "台灣本地板廠"]
+    gates: [G3, G5, G6]
+    source: 通用（板廠決定製程能力與 DFM 規則）
+
+  - id: mfg.assembly
+    group: mfg
+    text: 組裝方式
+    options: ["全部自行手焊", "板廠 SMT 代工（PCBA）", "SMT 代工＋少量手焊（接頭、電池）"]
+    gates: [G1, G3, G5]
+    source: 通用（影響封裝選擇與 BOM 格式）
+
+  - id: mfg.surface_finish
+    group: mfg
+    text: 電路板表面處理
+    options: ["HASL 無鉛", "HASL 有鉛", "ENIG（化金）"]
+    gates: [G3, G5]
+    source: 通用（細腳距零件與手焊性）
+
+  - id: process.open_issues
+    group: process
+    text: 關卡帶著「未解但已記錄」的工程問題時，可否先批准，在下一關收斂
+    options: ["可以，未解項列入下一關收斂", "不可以，必須清空才批准"]
+    gates: [G2, G3, G4]
+    source: 實戰 G3 中途提問（可帶著未解問題批准）
+
+  - id: process.spec_deviation
+    group: process
+    text: 實測值或板廠標準與規格書小幅不符時（不影響功能）
+    options: ["接受，並在決策紀錄補註實際值", "一律停下來問我"]
+    gates: [G2, G3, G4]
+    source: 實戰 G3 中途提問（內層銅厚比規格薄）
