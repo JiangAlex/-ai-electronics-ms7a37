@@ -140,11 +140,12 @@ def test_the_owner_can_still_ask_for_a_redo():
 
 
 def test_the_chat_turn_may_not_start_anything():
-    """A chat turn is a chat turn, but it may say a dispatch is ready."""
-    body = CORE_SRC[CORE_SRC.index("這一輪是即時對話"):]
+    """The plan turn (was the chat turn until 2026-12-29) may look and plan,
+    but it may not start anything; running the plan is /go (交辦模式)."""
+    body = CORE_SRC[CORE_SRC.index("這一輪是 /plan"):]
     body = body[:body.index("raw = call(")]
     assert "不要自己啟動任何關卡或佇列" in body
-    assert "請他在關卡面板按對應的鈕" in body
+    assert "/go" in body
 
 
 def test_nothing_on_the_page_starts_a_queue_by_itself():

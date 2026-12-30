@@ -198,7 +198,7 @@ def gate_info(project: str, gate: str) -> dict:
         import predecisions
         pb = predecisions.blocker(ROOT, project, gate)
     except Exception as e:
-        pb = f"後段預先決定清單檢查失敗：{type(e).__name__}: {e}" if gate == "G1" else None
+        pb = f"後段預先決定清單檢查失敗：{type(e).__name__}: {e}" if gate in ("G0", "G1") else None
     if pb:
         blockers.append(pb)
     idx = GATES.index(gate)

@@ -28,6 +28,7 @@ import predecisions as pdec  # noqa: E402
 import queue_core as qc  # noqa: E402
 
 GUI_SRC = (ROOT / "tools" / "workflow" / "web_gui_ms7a37.py").read_text(encoding="utf-8")
+ORIG_START_GATE = qc.start_gate   # the fixture replaces it with a recorder
 DELEGATE = "交給團隊決定（之後不再問我）"
 
 
@@ -229,6 +230,75 @@ def test_g1_cannot_be_approved_before_the_checklist_is_answered(ws, monkeypatch)
     assert not any("後段預先決定清單" in b for b in ga.gate_info("p1", "G1")["blockers"])
 
 
+# ------------------------------------------------- G0 product requirements
+
+def test_the_product_requirements_are_asked_before_g0():
+    """2026-12-30 (owner): "為什麼G0都沒詢問我此專案要做什麼功能，要使用什麼CPU就到G1？" """
+    cl = pdec.checklist(ROOT, "no-such-project")
+    g0 = {it["id"] for it in cl["items"] if it["ask_by"] == "G0"}
+    for key in ("product.purpose", "product.functions", "product.platform", "product.cpu",
+                "product.display", "product.input", "product.connectivity", "product.power",
+                "product.environment", "product.quantity_cost", "product.firmware", "mech.overall_size"):
+        assert key in g0, key
+    assert all(it["ask_by"] == "G1" for it in cl["items"] if it["id"] not in g0)
+
+
+def test_g0_does_not_start_before_the_product_requirements(ws):
+    root, proj, _ = ws
+    out = ORIG_START_GATE("p1", "G0")
+    assert out.startswith("❌ 還不能啟動 G0") and "product.cpu" in out
+    assert not (qc.REQUESTS_DIR / "gate-p1-g0.json").exists(), "不可以先建 request"
+    g0 = [it["id"] for it in pdec.checklist(root, "p1")["items"] if it["ask_by"] == "G0"]
+    pdec.save(root, "p1", {i: "ESP32-S3" for i in g0})
+    assert pdec.blocker(root, "p1", "G0") is None
+    assert pdec.blocker(root, "p1", "G1"), "其餘題目仍在 G1 前要答"
+
+
+def test_g0_cannot_be_approved_before_the_product_requirements(ws, monkeypatch):
+    root, proj, _ = ws
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gate_approve_t0", ROOT / "tools" / "scripts" / "gate_approve.py")
+    ga = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ga)
+    monkeypatch.setattr(ga, "ROOT", root)
+    monkeypatch.setattr(ga, "PROJECTS", root / "projects")
+    assert any("產品需求還有" in b for b in ga.gate_info("p1", "G0")["blockers"])
+
+
+def test_the_g0_prompt_forbids_guessing_from_the_name(ws):
+    root, proj, _ = ws
+    pdec.save(root, "p1", {"product.cpu": "交給團隊建議兩案讓我選"})
+    t = pdec.prompt_text(root, "p1", "G0")
+    assert "不得從專案名稱" in t and "其他專案" in t and "process.open_issues" in t
+    assert "[product.cpu] CPU／MCU：交給團隊建議兩案讓我選" in t
+    assert "[product.functions]" in t and "不可自行假設" in t
+
+
+def test_the_page_and_todo_ask_for_the_product_requirements_first(ws):
+    root, proj, _ = ws
+    items = gate_auto.attention()
+    assert any("產品需求還有" in i["text"] and i["project"] == "p1" for i in items)
+    assert "啟動 G0 前要先答完「產品需求」" in GUI_SRC
+
+
+# ------------------------------------------- web lookups and draft versions
+
+def test_every_gate_says_how_to_read_the_web_and_where_to_write(ws, monkeypatch):
+    """2026-12-30 (barcode-csanner-03 G0): the PM ran curl (needs approval,
+    nobody answered) and QA asked for a v0.2 file the queue did not list."""
+    root, proj, _ = ws
+    approve_upto(proj, "G2")
+    w = qc.build_gate_request("p1", "G3")["stages"][0]["work_prompt"]
+    assert "web_search" in w and "web_extract" in w and "不要在 terminal 跑 curl" in w
+    assert "不要自己另存新版本" in w and "QA：不要要求未批准的草稿升版" in w
+    # a change request is the one place that bumps versions
+    monkeypatch.setattr(qc, "change_context", lambda p, g: ({"id": "CR-1"}, "full"))
+    monkeypatch.setattr(qc, "change_prompt", lambda *a, **k: "")
+    monkeypatch.setattr(qc, "_cr_bump", lambda project, p, cr: p)
+    w = qc.build_gate_request("p1", "G3")["stages"][0]["work_prompt"]
+    assert "web_extract" in w and "不要自己另存新版本" not in w
+
+
 # --------------------------------------------------------------- auto start
 
 def test_the_next_gate_starts_once_after_an_approval(ws):
@@ -420,7 +490,10 @@ def test_saving_the_last_answer_resumes_a_g1_stuck_at_approval(ws):
 def test_the_page_shows_what_is_missing(ws):
     root, proj, calls = ws
     items = gate_auto.attention()
-    assert any("後段預先決定清單還有" in i["text"] for i in items)
+    assert any("產品需求還有" in i["text"] for i in items), "G0 前先提醒產品需求"
+    g0 = [it["id"] for it in pdec.checklist(root, "p1")["items"] if it["ask_by"] == "G0"]
+    pdec.save(root, "p1", {i: DELEGATE for i in g0})
+    assert any("後段預先決定清單還有" in i["text"] for i in gate_auto.attention())
     answer_all(root)
     assert not any("後段預先決定清單還有" in i["text"] for i in gate_auto.attention())
 
@@ -431,6 +504,9 @@ def test_the_page_has_the_form_and_the_endpoints():
     # the save goes through the same JSON-only / same-origin guard as delete
     assert '("/api/project/delete", "/api/project/restore", "/api/predecisions")' in GUI_SRC
     assert "gate_auto.tick()" in GUI_SRC
+    # 2026-12-29 (owner, a): G1 approved + checklist never used -> one line, no form
+    assert "本專案 G1 已批准，後段決策在 DECISIONS.md" in GUI_SRC
+    assert "j.g1_approved&&j.missing===j.total" in GUI_SRC and 'id="pdecsaverow"' in GUI_SRC
     ca = (ROOT / "tools" / "workflow" / "chain_advance.py").read_text(encoding="utf-8")
     assert "gate_auto.tick()" in ca
 
@@ -446,10 +522,12 @@ def test_the_pm_chat_still_cannot_start_a_gate():
 
 def test_zz_the_real_workstation_was_not_touched():
     after = _real_fingerprint()
-    # the live watchdog and web page keep running while the tests run: their
-    # lock file and append-only logs may move; nothing else may.
-    live = (".gate_auto.lock", ".log", ".jsonl")
-    changed = [p for p, m in after.items() if _REAL_BEFORE.get(p) not in (None, m) and not p.endswith(live)]
-    added = [p for p in after if p not in _REAL_BEFORE and not p.endswith(live)]
+    # the live watchdog, web page and agents keep running while the tests
+    # run (2026-12-30: the PM was writing barcode-csanner-02 files during a
+    # run), so only what THIS module could write is checked.
+    mine = ("/logs/queue/auto/", "/pm_fixes/", "predecisions.json", "pmfix-", "gate-p1-",
+            "/projects/p1/", "/projects/p2/", "predecision_candidates")
+    changed = [p for p, m in after.items() if _REAL_BEFORE.get(p) not in (None, m) and any(k in p for k in mine)]
+    added = [p for p in after if p not in _REAL_BEFORE and any(k in p for k in mine)]
     assert not changed, changed
     assert not added, added

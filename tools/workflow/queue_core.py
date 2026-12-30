@@ -2447,6 +2447,28 @@ def list_requests() -> list[str]:
                   if not f.name.startswith("_")) if REQUESTS_DIR.exists() else []
 
 
+def _spawn_detached(cmd: list[str], log: Path, name: str) -> bool:
+    """Start cmd outside the web service's cgroup (systemd-run), else Popen.
+
+    Returns True when systemd-run was used.
+    """
+    if shutil.which("systemd-run"):
+        unit = f"ms7a37-queue-{name}-{time.strftime('%m%d%H%M%S')}"  # hardcode-ok: host service name
+        sr = ["systemd-run", "--user", "--collect", "--quiet", f"--unit={unit}",
+              f"--working-directory={ROOT}", "-p", f"StandardOutput=append:{log}",
+              "-p", f"StandardError=append:{log}", f"--setenv=PATH={CLEAN_PATH}",
+              f"--setenv=LANG={os.environ.get('LANG', 'C.UTF-8')}"] + cmd
+        try:
+            if subprocess.run(sr, capture_output=True, text=True, timeout=30).returncode == 0:
+                return True
+        except Exception:
+            pass
+    with open(log, "a", encoding="utf-8") as fh:
+        subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                         cwd=str(ROOT), start_new_session=True)
+    return False
+
+
 def launch(rq, queue_file: str, name: str) -> str:
     """Start a queue in its own unit so a gateway restart does not kill it."""
     rq.STATE_DIR.mkdir(parents=True, exist_ok=True)
@@ -2512,6 +2534,19 @@ def read_gate_rows(project: str) -> dict:
 def gate_request_name(project: str, gate: str) -> str:
     """Stable id for the queue that runs one gate of one project."""
     return f"gate-{project}-{gate}".lower()
+
+
+_COMMON_WEB_RULE = ("\n【查網頁】\n"
+                    "- 要查網頁資料，一律用 web_search（搜尋）或 web_extract（讀網頁內容）工具，"
+                    "不需要批准。\n"
+                    "- 不要在 terminal 跑 curl、wget 或其他下載指令：那要老闆批准，沒人批准這一棒就會停住。\n"
+                    "- 查不到或讀不到的資料寫「未驗證」，不要因此停下來。\n")
+_COMMON_DRAFT_VERSION_RULE = ("\n【檔名與版本】\n"
+                              "- 交付物一律寫到上面「你要產出」清單列出的完整路徑；本關還沒批准，"
+                              "草稿直接覆蓋寫回同一個檔，不要自己另存新版本（v0.2、v0.3…）或改檔名。\n"
+                              "- 退回理由若要求「另存新版本／不要覆蓋原檔」，那一句不適用未批准的草稿："
+                              "照清單路徑覆蓋寫回，其餘修改照做。\n"
+                              "- QA：不要要求未批准的草稿升版或另存新檔；只檢查清單列出的檔案內容。\n")
 
 
 def build_gate_request(project: str, gate: str) -> dict:
@@ -2602,6 +2637,17 @@ def build_gate_request(project: str, gate: str) -> dict:
     # suggestions) and, on the automatic 3rd attempt, the PM's fix file.
     # `common` reaches every work step and the stage work prompt (QA too).
     common += pdec.prompt_text(ROOT, project, gate) + pm_fix_prompt(project, gate)
+    # 2026-12-30 (owner, barcode-csanner-03 G0): two generic traps.
+    #  1. The PM ran `curl` in the terminal to read a web page; terminal
+    #     commands need a manual approval, nobody answered, the baton stopped.
+    #     web_search / web_extract are read-only and need no approval; curl
+    #     could also send local files out, so it is not allow-listed.
+    #  2. QA asked "另存 v0.2，不要覆蓋 v0.1"; the PM did, but the gate's
+    #     produces list named the v0.1 files, so the runner saw "沒有產出" and
+    #     stopped. An unapproved draft is rewritten at the listed path. A
+    #     change request (logs/changes/CR-*) is the one place that bumps
+    #     versions, and it lists the new paths itself.
+    common += _COMMON_WEB_RULE + ("" if change_context(project, gate)[1] else _COMMON_DRAFT_VERSION_RULE)
     # 2026-12-25 13:52 (PM): the PM's verified corrections to the QA's three
     # fail items must reach the baton that EDITS the files (work step 4, the
     # RF/Power + final report step) and the QA baton, but NOT the other
@@ -3769,6 +3815,19 @@ def refresh_write_roots() -> dict[str, list[str]]:
     return result
 
 
+def write_project_config(dest: Path, name: str) -> None:
+    """Point a freshly copied workflow.json at its own project folder."""
+    p = dest / "workflow.json"
+    cfg = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"schema": pc.SCHEMA, "data_module": None}
+    cfg["project"] = name
+    if not str(cfg.get("title") or "").strip() or str(cfg.get("title", "")).startswith("（"):
+        cfg["title"] = name
+    p.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    bad = pc.validate(cfg, name)
+    if bad:
+        raise pc.ConfigError("；".join(bad))
+
+
 def create_project(name: str) -> str:
     """Owner action: create a new project from the template.
 
@@ -3806,6 +3865,14 @@ def create_project(name: str) -> str:
             f.write_text(text, encoding="utf-8")
         except Exception:
             pass
+    # 2026-12-29 (owner): "barcode-csanner-02/workflow.json 有問題：project 欄位
+    # 'PROJECT_TEMPLATE' 與資料夾名稱不一致". The template's workflow.json was
+    # copied as it is, so every gate of a new project failed to load its
+    # config. The copy must carry the new project's own name.
+    try:
+        write_project_config(dest, name)
+    except Exception as e:
+        return f"❌ 建立失敗：無法寫入 workflow.json（{type(e).__name__}: {e}）"
     # A project without a gate table is not a project the web page can
     # work with, so make sure the gate file is really there.
     if not (dest / "GATES.md").exists():
@@ -3982,6 +4049,15 @@ def start_gate(project: str, gate: str) -> str:
         return "❌ 專案名不合法"
     if gate not in GATE_TABLE:
         return "❌ 關卡要是 G0～G6"
+    # 2026-12-30 (owner): "為什麼G0都沒詢問我此專案要做什麼功能，要使用什麼CPU就到G1？"
+    # G0 does not start before the owner answered the product requirements.
+    if gate == "G0":
+        try:
+            why = pdec.blocker(ROOT, project, "G0")
+        except Exception as e:
+            why = f"產品需求清單無法檢查：{type(e).__name__}: {e}"
+        if why:
+            return f"❌ 還不能啟動 G0：{why}"
     try:
         q = build_gate_request(project, gate)
     except ValueError as e:
@@ -4191,55 +4267,145 @@ def gate_review_pack(project: str, gate: str) -> dict:
             "text": text, "name": p.name}
 
 
-def pm_message(project: str, text: str, mode: str = "chat") -> tuple[int, str, str]:
+# --------------------------------------------------------- /plan /go /cancel
+#
+# 2026-12-29 (owner): "問 PM 只回話好像沒什麼作用" -> one box, two modes:
+#   normal text     交辦模式: the PM does the job
+#   /plan ...       計畫模式: the PM looks (read only) and proposes a plan;
+#                   every message stays in plan mode until /go or /cancel
+#   /go [補充]       run the last plan (with the extra words), back to 交辦
+#   /cancel         drop the plan, back to 交辦
+# The mode lives on the server, per project (logs/queue/pm_mode/<p>.json),
+# so a reload or another device sees it. The PM cannot write that folder.
+
+PM_CMD_RE = re.compile(r"^/(plan|go|cancel)(?:\s+|$)(.*)$", re.IGNORECASE | re.DOTALL)
+PM_PLAN_KEEP = 4000
+
+
+def _pm_mode_path(project: str) -> Path:
+    return STATE_DIR / "pm_mode" / f"{project}.json"
+
+
+def parse_pm_command(text: str) -> tuple[str, str]:
+    """('plan'|'go'|'cancel'|'', rest). Only a command at the very start counts."""
+    t = (text or "").strip()
+    m = PM_CMD_RE.match(t)
+    if not m:
+        return "", t
+    return m.group(1).lower(), m.group(2).strip()
+
+
+def pm_mode_get(project: str) -> dict:
+    if not QUEUE_RE.match(project or ""):
+        return {"mode": "dispatch"}
+    try:
+        d = json.loads(_pm_mode_path(project).read_text(encoding="utf-8"))
+    except Exception:
+        return {"mode": "dispatch"}
+    if not isinstance(d, dict) or d.get("mode") not in ("plan", "dispatch"):
+        return {"mode": "dispatch"}
+    return d
+
+
+def pm_mode_set(project: str, **fields) -> dict:
+    if not QUEUE_RE.match(project or ""):
+        raise ValueError("專案名不合法")
+    d = pm_mode_get(project)
+    d.update(fields)
+    p = _pm_mode_path(project)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(p)
+    return d
+
+
+def pm_mode_view(project: str) -> dict:
+    d = pm_mode_get(project)
+    last = d.get("last_cmd") if d.get("last_cmd") in ("plan", "go", "cancel") else ""
+    return {"ok": True, "project": project, "mode": d.get("mode", "dispatch"),
+            "since": d.get("since"), "has_plan": bool(d.get("last_plan")), "last_cmd": last}
+
+
+def pm_message(project: str, text: str, mode: str | None = None) -> tuple[int, str, str, dict]:
     """The owner writes to the PM from the page.
 
-    2026-12-21 (owner): "為何不跟你一樣有一輸入窗？" - there was nowhere
-    on the page to talk to the PM. And then: "訊息已送達 PM 的佇列...
-    不行馬上?" - a queue message is only read on the PM's next turn.
+    2026-12-21 (owner): "為何不跟你一樣有一輸入窗？" / "不行馬上?" - the page
+    asks the PM's api_server directly and waits for the answer; the queue
+    is only the fallback.
 
-    So the page asks the PM's api_server directly and waits for the
-    answer. The queue is only the fallback.
+    2026-12-29 (owner): the mode is no longer a button the page sends. It
+    is the server-side state of this project, changed by /plan, /go and
+    /cancel at the start of a message (see above). ``mode`` is kept for
+    old callers and ignored.
 
-    2026-12-22 (owner): "為什麼這裡問 PM 不行，要用別的方式" - the
-    chat box could only be used to ASK. Asking was answered in the
-    box, but anything that had to be done had to be done somewhere
-    else. So there are two modes now:
-
-      chat      - talk only (what it always was)
-      dispatch  - the owner hands the PM a job; the PM may use tools
-                  and may prepare the dispatch, but may not start a
-                  gate or a queue - that stays the owner's button.
-
-    Returns ``(code, message, kind)``. kind is "chat" when the PM
-    really answered, "queued" when it fell back to the queue.
+    Returns ``(code, message, kind, info)``. kind is "chat" when the PM
+    really answered, "queued" when it fell back to the queue, "mode" when
+    only the mode changed. info = {"used": "plan"|"dispatch"|"none",
+    "state": "plan"|"dispatch"}.
     """
     if not QUEUE_RE.match(project or ""):
-        return 400, "專案名不合法", "error"
+        return 400, "專案名不合法", "error", {"used": "none", "state": "dispatch"}
     text = (text or "").strip()
+    state = pm_mode_get(project).get("mode", "dispatch")
+    info = {"used": "none", "state": state}
     if not text:
-        return 400, "訊息是空的", "error"
+        return 400, "訊息是空的", "error", info
     if len(text) > 4000:
-        return 400, "訊息太長（上限 4000 字）", "error"
-    # 2026-12-21 (owner): "訊息已送達 PM 的佇列...不行馬上?" - a queue
-    # message is only read on the PM's next turn, which is not "right
-    # now". The PM gateway runs an OpenAI-compatible api_server, so the
-    # page can call it directly and get the answer back in this request.
-    # The queue copy is still written: it is the audit trail, and it is
-    # the fallback when the api_server is not up.
-    reply, err = pm_chat_now(project, text, mode)
+        return 400, "訊息太長（上限 4000 字）", "error", info
+    cmd, rest = parse_pm_command(text)
+    if cmd == "cancel":
+        if state != "plan":
+            return 200, "目前不在計畫模式，不用取消。", "mode", info
+        pm_mode_set(project, mode="dispatch", since=time.time(), last_plan="", last_plan_at=None, last_cmd="cancel")
+        _audit({"at": time.time(), "source": "web_gui_pm_message", "project": project,
+                "result": "plan_cancelled"})
+        return 200, "已取消計畫，回到交辦模式。計畫沒有執行。", "mode", {"used": "none", "state": "dispatch"}
+    if cmd == "go":
+        cur = pm_mode_get(project)
+        if not cur.get("last_plan"):
+            return 400, "還沒有計畫，請先用 /plan 讓 PM 提出計畫。", "error", info
+        send = ("老闆在計畫模式（/plan）看過你上一輪的計畫，現在下 /go：請照那份計畫執行。\n\n"
+                "【你上一輪的計畫（摘要，以你自己的完整回覆為準）】\n" + cur["last_plan"] + "\n")
+        if rest:
+            send += f"\n【老闆的補充（照這裡調整計畫）】\n{rest}\n"
+        used = "dispatch"
+    elif cmd == "plan":
+        pm_mode_set(project, mode="plan", since=time.time(), last_cmd="plan")
+        info = {"used": "none", "state": "plan"}
+        if not rest:
+            _audit({"at": time.time(), "source": "web_gui_pm_message", "project": project,
+                    "result": "plan_entered"})
+            return 200, ("已進入計畫模式。接下來的訊息 PM 只查證、提計畫，不動手；"
+                         "打 /go 執行、/cancel 放棄。"), "mode", info
+        send, used = rest, "plan"
+    else:
+        send, used = text, ("plan" if state == "plan" else "dispatch")
+    reply, err = pm_chat_now(project, send, "dispatch" if used == "dispatch" else "chat")
     if reply is None:
-        rid = _write_pm_queue_message(project, text)
+        if used == "plan":
+            # a queued baton would really do the work - a plan turn must not
+            return 503, f"PM 目前無法連線（{err}），計畫模式的訊息沒有排入佇列，請稍後再問。", "error", \
+                {"used": "plan", "state": "plan"}
+        rid = _write_pm_queue_message(project, send)
         if rid is None:
-            return 500, err or "PM 目前無法回覆，訊息也沒有排入佇列", "error"
+            return 500, err or "PM 目前無法回覆，訊息也沒有排入佇列", "error", {"used": used, "state": state}
         _audit({"at": time.time(), "queue": rid, "source": "web_gui_pm_message",
-                "project": project, "result": "queued",
-                "message": f"老闆的訊息已排入佇列（{len(text)} 字）"})
+                "project": project, "result": "queued", "used": used,
+                "message": f"老闆的訊息已排入佇列（{len(send)} 字）"})
+        if cmd == "go":
+            pm_mode_set(project, mode="dispatch", since=time.time(), last_plan="", last_plan_at=None, last_cmd="go")
         return 200, (f"PM 即時回覆暫時無法連線（{err}），訊息已排入佇列（{rid}），"
-                     "PM 下一輪會處理並回覆。"), "queued"
+                     "PM 下一輪會處理並回覆。"), "queued", {"used": used, "state": pm_mode_get(project)["mode"]}
+    if used == "plan":
+        pm_mode_set(project, mode="plan", last_plan=reply[:PM_PLAN_KEEP], last_plan_at=time.time())
+    elif cmd == "go":
+        pm_mode_set(project, mode="dispatch", since=time.time(), last_plan="", last_plan_at=None, last_cmd="go")
+    new_state = pm_mode_get(project)["mode"]
     _audit({"at": time.time(), "source": "web_gui_pm_message", "project": project,
-            "result": "answered", "chars": len(text)})
-    return 200, reply, "chat"
+            "result": "answered", "chars": len(send), "used": used, "state": new_state,
+            "command": cmd or ""})
+    return 200, reply, "chat", {"used": used, "state": new_state}
 
 
 def _write_pm_queue_message(project: str, text: str):
@@ -4318,6 +4484,18 @@ def pm_clear_chat(project: str) -> tuple[int, str]:
     _audit({"at": time.time(), "source": "web_gui_pm_clear", "project": project,
             "result": "cleared"})
     return 200, "對話已清除。"
+
+
+def _code_kind_hint(project: str) -> str:
+    """One line for the PM: can a G6 code be made for this project right now?"""
+    try:
+        rows = read_gate_rows(project)
+    except Exception:
+        rows = {}
+    g5 = (rows.get("G5") or {}).get("status", "").strip() or "未知"
+    g6 = (rows.get("G6") or {}).get("status", "").strip() or "未知"
+    can = g5 == "已批准" and g6 != "已批准"
+    return f"G5＝{g5}、G6＝{g6} → G6 確認碼可產生：{'是' if can else '否'}"
 
 
 def pm_chat_now(project: str, text: str, mode: str = "chat"):
@@ -4401,8 +4579,14 @@ def pm_chat_now(project: str, text: str, mode: str = "chat"):
                       "（完整路徑、一條命令、不加重導向或管線），把輸出最後一行的 8 碼原樣回覆老闆：\n"
                       f"   - G6 批准用：python3 {ROOT}/tools/scripts/gate_approve.py web-code <專案> G6\n"
                       f"   - 刪除專案用：python3 {ROOT}/tools/scripts/project_delete.py code <專案>\n"
-                      "   老闆沒說是哪一種（G6 批准還是刪除專案）時，*先問清楚，不要猜*；"
-                      "G6 確認碼只在 G5 已批准時才產生得出來。\n"
+                      # 2026-12-29 (owner): "PM 是可判斷確認碼是G6 or 刪除專案用確認碼 不需要再詢問一次"
+                      "   **自己判斷是哪一種，不要反問老闆**，依序：\n"
+                      "   (1) 老闆提到「刪除／刪掉／移除」專案 → 刪除專案用；\n"
+                      "   (2) 老闆提到「G6／下單／最終批准」 → G6 批准用；\n"
+                      "   (3) 都沒提到 → 看下面的專案狀態：G6 確認碼產生不了（G5 未批准或 G6 已批准）"
+                      "就給刪除專案用；產生得了就給 G6 批准用。\n"
+                      f"   本專案目前狀態：{_code_kind_hint(project)}\n"
+                      "   回覆時寫明「這是 G6 批准用」或「這是刪除專案用」，並用一句話說明你怎麼判斷的。\n"
                       "   確認碼必須是指令實際輸出的那 8 碼，指令失敗就照原文回報，*不准自己編*。"
                       "不要主動產生；不要寫進任何檔案、記憶、派工或其他回覆；"
                       "不要拿它去批准 G6 或刪除專案（那是老闆在網頁上做的）；"
@@ -4414,19 +4598,22 @@ def pm_chat_now(project: str, text: str, mode: str = "chat"):
         else:
             prompt = (f"老闆在 8766 網頁上直接對你說話。專案：{project}\n\n"
                       f"老闆的訊息：\n{text}\n\n"
-                      "這一輪是即時對話，不是工作交辦。請遵守：\n"
-                      "1. 只用文字回答，不要呼叫任何工具、不要讀檔案、不要執行命令。\n"
-                      "2. 最多 3 句，先回答老闆問的問題。\n"
-                      "3. 如果老闆的訊息其實是要你做事，先回一句確認收到，"
-                      "並說明你接下來會做什麼；真正做事等你下一輪。\n"
-                      "4. 若老闆要的是派工（把某關的交付物交給專業角色補齊），"
-                      "就說明派工已經備好、請他在關卡面板按對應的鈕；"
-                      "不要自己啟動任何關卡或佇列。\n"
-                      "5. 若老闆要 G6 或刪除專案的一次性確認碼：這一輪不能產生，"
-                      "請他切到「交辦工作」再說一次；不要編一組確認碼。")
+                      # 2026-12-29 (owner): "問 PM 只回話好像沒什麼作用" -> renamed /plan:
+                      # the PM may LOOK (read-only) so the answer is grounded, and proposes a
+                      # plan; /go runs it in a 交辦模式 turn (same PM session).
+                      "這一輪是 /plan：先查證、再提計畫，不動手。請遵守：\n"
+                      "1. 可以用唯讀方式查證：read_file、search_files，以及只讀不改的命令"
+                      "（例如 gate_approve.py show／status）。不要呼叫任何會寫檔、改檔、"
+                      "寫派工（logs/queue/requests/）或改變狀態的工具或命令。\n"
+                      "2. 先直接回答老闆的問題，引用你查到的檔案完整路徑與行號；查不到就說查不到，不要猜。\n"
+                      "3. 如果老闆要的是做事，列出計畫：要做什麼、由哪個角色做、會產出哪些檔、"
+                      "需要老闆先決定什麼；最後一句寫「要執行請打 /go（可在後面補一句），放棄請打 /cancel」。\n"
+                      "4. 不要自己啟動任何關卡或佇列。\n"
+                      "5. 若老闆要 G6 或刪除專案的一次性確認碼：計畫模式不能產生，"
+                      "請他先打 /cancel 回到交辦模式，再說一次「給我確認碼」；不要編一組確認碼。")
         raw = call("POST", f"/api/sessions/{PM_SESSION_ID}/chat",
                    {"message": prompt},
-                   timeout=900 if mode == "dispatch" else 300)
+                   timeout=900 if mode == "dispatch" else 600)
         data = json.loads(raw)
         reply = (data.get("message") or {}).get("content") or ""
         if not reply.strip():
@@ -4566,7 +4753,7 @@ def project_delete_web(project: str, confirm_name: str, code: str, easyeda: list
     if not QUEUE_RE.match(project or ""):
         return 400, "專案名不合法"
     if not (code or "").strip():
-        return 400, "請輸入一次性確認碼（到「跟 PM 說話」選「交辦工作」要，或在 CLI 跟 Kiro 要）"
+        return 400, "請輸入一次性確認碼（到「跟 PM 說話」選「交辦模式」要，或在 CLI 跟 Kiro 要）"
     secret = web_secret()
     if not secret:
         return 500, f"8766 服務沒有設定 {WEB_SECRET_ENV}"
@@ -5150,21 +5337,22 @@ def resume_after_answers(queue: str) -> tuple[int, str]:
     if st.get("status") == "running" and pid and Path(f"/proc/{pid}").exists():
         return 400, "這個佇列還在跑，先處理它的等待事項"
     log = STATE_DIR / f"{queue}.runner.log"
-    py = shutil.which("python3", path=CLEAN_PATH) or "/usr/bin/python3"
-    runner = RETRY_RUNNER
-    argv = ([py, str(runner), qf] if runner.exists()
-            else [py, str(QUEUE_SCRIPT), "run", qf])
+    # 2026-12-30: the runner used to be a plain Popen child of this web
+    # service. The service is a systemd user unit with KillMode=control-group,
+    # so restarting the page killed every runner it had resumed (the
+    # barcode-csanner-02 G0 runner died at 09:48:31 while the PM was still
+    # writing its review). launch() starts the runner in its own
+    # systemd-run unit, the same way the 啟動 button does.
     try:
-        with open(log, "a", encoding="utf-8") as fh:
-            subprocess.Popen(argv, stdout=fh, stderr=subprocess.STDOUT,
-                             stdin=subprocess.DEVNULL, cwd=str(ROOT),
-                             start_new_session=True)
+        rq, _out = load_relay()
+        msg = launch(rq, qf, queue)
     except Exception as e:
         _resume_audit({"at": time.time(), "queue": queue,
                        "result": f"spawn_failed_{type(e).__name__}"})
         return 500, f"啟動失敗：{redact(type(e).__name__)}"
     _resume_audit({"at": time.time(), "queue": queue, "request": qf,
-                   "log": str(log), "result": "resumed_after_answers"})
+                   "log": str(log), "result": "resumed_after_answers",
+                   "systemd_run": "未使用 systemd-run" not in msg})
     return 200, f"佇列 {queue} 已接著跑（log：{log.name}）"
 
 
@@ -5316,9 +5504,9 @@ def send_instruction(queue: str, baton: str, text: str) -> tuple[int, str]:
     # the owner do not stay on the page as ghosts next to the new run.
     cmd = [sys.executable, str(QUEUE_SCRIPT), "run", str(work), "--restart"]
     try:
-        with open(log, "a", encoding="utf-8") as fh:
-            subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
-                             cwd=str(ROOT), start_new_session=True)
+        # 2026-12-30: in its own systemd-run unit, so a restart of the web
+        # service (KillMode=control-group) does not kill it.
+        _spawn_detached(cmd, log, queue)
     except Exception as e:
         _resume_audit({"at": time.time(), "queue": queue, "baton": baton,
                        "result": f"spawn_failed_{type(e).__name__}"})

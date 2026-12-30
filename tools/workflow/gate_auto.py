@@ -373,10 +373,15 @@ def attention() -> list[dict]:
             except Exception:
                 v = {"ok": False, "message": "讀取失敗"}
             if not v.get("ok"):
-                items.append({"kind": "problem", "text": f"{p} 後段預先決定清單讀取失敗",
+                items.append({"kind": "problem", "project": p, "text": f"{p} 後段預先決定清單讀取失敗",
                               "detail": v.get("message", "")})
+            elif v.get("missing_g0") and not _approved(cells, "G0"):
+                # 2026-12-30 (owner): G0 asks what the product is BEFORE it starts
+                items.append({"kind": "pending", "project": p,
+                              "text": f"{p} 產品需求還有 {v['missing_g0']}／{v['total_g0']} 題沒答（啟動 G0 前要答完：用途、功能、CPU…）",
+                              "detail": "請到「關卡」頁的「後段預先決定清單」先填「產品需求」那一組"})
             elif v["missing"]:
-                items.append({"kind": "pending",
+                items.append({"kind": "pending", "project": p,
                               "text": f"{p} 後段預先決定清單還有 {v['missing']}／{v['total']} 題沒答（G1 批准前要答完，G2–G4 才能自動跑完）",
                               "detail": "請到「關卡」頁的「後段預先決定清單」填寫"})
         for gate in AUTO_GATES:
@@ -385,7 +390,7 @@ def attention() -> list[dict]:
             rounds = qc.pm_fix_record(p, gate).get("rounds") or []
             cur = rounds[-1] if rounds else {}
             if cur.get("status") in STOP_STATES:
-                items.append({"kind": "problem", "text": f"{p} {gate}：{STOP_TEXT[cur['status']]}",
+                items.append({"kind": "problem", "project": p, "text": f"{p} {gate}：{STOP_TEXT[cur['status']]}",
                               "detail": (cur.get("why") or "") + (f"\nPM 修正指示：{cur['file']}" if cur.get("file") else "")})
             m = _marker_dir() / f"{qc.gate_request_name(p, gate)}.started.json"
             try:
@@ -393,7 +398,7 @@ def attention() -> list[dict]:
             except Exception:
                 mk = {}
             if mk and not mk.get("ok"):
-                items.append({"kind": "problem", "text": f"{p} {gate} 自動啟動失敗，請在「關卡」頁按啟動",
+                items.append({"kind": "problem", "project": p, "text": f"{p} {gate} 自動啟動失敗，請在「關卡」頁按啟動",
                               "detail": mk.get("message", "")})
     return items
 

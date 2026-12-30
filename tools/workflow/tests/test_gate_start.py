@@ -55,6 +55,12 @@ def _sandbox_workstation(tmp_path, monkeypatch):
     for d in ("00_requirements/drafts", "01_research/drafts", "02_schematic/drafts", "reviews", "logs"):
         (proj / d).mkdir(parents=True)
     (proj / "GATES.md").write_text(FIXTURE_GATES.read_text(encoding="utf-8"), encoding="utf-8")
+    # 2026-12-30: G0 does not start before the owner answered the product
+    # requirements (tests/test_gate_auto.py checks that rule). These tests are
+    # about the start mechanics, so the sandbox project has them answered.
+    import predecisions as pdec
+    g0 = [it["id"] for it in pdec.checklist(root, PROJ)["items"] if it["ask_by"] == "G0"]
+    assert pdec.save(root, PROJ, {i: "交給團隊決定（之後不再問我）" for i in g0}, via="test")[0] == 200
     state = root / "logs" / "queue"
     (state / "requests").mkdir(parents=True)
     monkeypatch.setattr(qc, "ROOT", root)

@@ -55,7 +55,9 @@ def test_the_g6_box_can_approve_with_a_code():
     # in the owner's CLI or by the PM on Telegram, never on the page.
     assert '"/api/g6/code"' not in html, "網頁不該再產生確認碼"
     # 2026-12-28 (owner): "「交辦工作」模式開放這兩條指令，目標是可以使用 WEB 完成所有功能"
-    assert "交辦工作" in html and "確認碼" in html, "網頁要告訴老闆去哪裡拿確認碼"
+    # 2026-12-29 (owner): no mode buttons any more - the page says to ask the PM
+    # directly ("給我…確認碼"), not in /plan.
+    assert "給我" in html and "確認碼" in html and "不要用 /plan" in html, "網頁要告訴老闆去哪裡拿確認碼"
     assert '"/api/g6/status"' in html, "沒有狀態端點"
     # the code goes into the page, so the owner has to type it
     assert 'id="g6-code"' in html, "沒有確認碼輸入框"

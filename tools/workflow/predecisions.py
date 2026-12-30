@@ -35,6 +35,10 @@ MAX_VALUE_LEN = 500
 # the agent for suggestions; later gates get the answers as rulings.
 COLLECT_GATES = ("G0", "G1")
 BLOCK_GATE = "G1"
+# 2026-12-30 (owner): "為什麼G0都沒詢問我此專案要做什麼功能，要使用什麼CPU就到G1？"
+# Items with ask_by: G0 (product requirements) must be answered before G0
+# starts and before G0 is approved. Every other item is due before G1.
+ASK_BY = ("G0", "G1")
 
 
 class ChecklistError(ValueError):
@@ -91,6 +95,7 @@ def checklist(root: Path, project: str, path: Path | None = None) -> dict:
                       "text": it["text"].strip(), "options": [str(o) for o in (it.get("options") or [])],
                       "help": str(it.get("help") or ""), "gates": [str(g) for g in it.get("gates") or []],
                       "source": str(it.get("source") or ""),
+                      "ask_by": str(it.get("ask_by") or "G1") if str(it.get("ask_by") or "G1") in ASK_BY else "G1",
                       "project_extra": it in (ov.get("extra") or [])})
     return {"groups": dict(d.get("groups") or {}), "delegate": str(d.get("delegate_answer") or ""),
             "items": items}
@@ -110,10 +115,15 @@ def answers(root: Path, project: str) -> dict:
             if isinstance(v, dict) and str(v.get("value") or "").strip()}
 
 
-def missing(root: Path, project: str) -> list[dict]:
-    """Checklist items that have no answer yet."""
+def missing(root: Path, project: str, due: str | None = None) -> list[dict]:
+    """Checklist items that have no answer yet.
+
+    ``due="G0"`` gives only the items that are due before G0 (ask_by: G0);
+    ``due="G1"`` or None gives every unanswered item (all are due by G1).
+    """
     a = answers(root, project)
-    return [it for it in checklist(root, project)["items"] if it["id"] not in a]
+    return [it for it in checklist(root, project)["items"]
+            if it["id"] not in a and (due != "G0" or it["ask_by"] == "G0")]
 
 
 def save(root: Path, project: str, given: dict, via: str = "老闆經 8766 網頁") -> tuple[int, str]:
@@ -164,20 +174,29 @@ def view(root: Path, project: str) -> dict:
     items = [dict(it, answer=(a.get(it["id"]) or {}).get("value", ""),
                   answered_at=(a.get(it["id"]) or {}).get("date", "")) for it in cl["items"]]
     return {"ok": True, "project": project, "groups": cl["groups"], "delegate": cl["delegate"],
-            "items": items, "missing": sum(1 for it in items if not it["answer"]), "total": len(items)}
+            "items": items, "missing": sum(1 for it in items if not it["answer"]), "total": len(items),
+            "missing_g0": sum(1 for it in items if not it["answer"] and it["ask_by"] == "G0"),
+            "total_g0": sum(1 for it in items if it["ask_by"] == "G0")}
 
 
 def blocker(root: Path, project: str, gate: str) -> str | None:
-    """Why the gate cannot be approved yet, or None. Only G1 is blocked."""
-    if gate != BLOCK_GATE:
+    """Why the gate cannot be started / approved yet, or None.
+
+    G0: the product requirements (ask_by: G0) are not all answered.
+    G1: some checklist item is not answered.
+    """
+    if gate not in ASK_BY:
         return None
     try:
-        left = missing(root, project)
+        left = missing(root, project, due=gate)
     except ChecklistError as e:
         return f"後段預先決定清單無法檢查：{e}"
     if not left:
         return None
     ids = "、".join(it["id"] for it in left[:6]) + ("…" if len(left) > 6 else "")
+    if gate == "G0":
+        return (f"產品需求還有 {len(left)} 題老闆沒答（{ids}）；"
+                f"請在 8766 網頁「關卡」頁的「後段預先決定清單」先填完「產品需求」那一組，才能啟動或批准 G0")
     return (f"後段預先決定清單還有 {len(left)} 題老闆沒答（{ids}）；"
             f"請在 8766 網頁「關卡」頁的「後段預先決定清單」填完")
 
@@ -191,10 +210,22 @@ def prompt_text(root: Path, project: str, gate: str) -> str:
     a = answers(root, project)
     delegate = cl["delegate"]
     if gate in COLLECT_GATES:
-        left = [it for it in cl["items"] if it["id"] not in a]
-        out = ("\n【後段預先決定清單（G2–G4 會自動跑完，這些事要在 G1 批准前由老闆決定）】\n"
-               f"已答 {len(cl['items']) - len(left)}／{len(cl['items'])} 題。\n")
-        for it in cl["items"]:
+        g0 = [it for it in cl["items"] if it["ask_by"] == "G0"]
+        out = ("\n【老闆的產品需求（啟動 G0 前必答；這是本專案唯一的需求來源）】\n"
+               "以下是老闆親自回答的產品需求。規格書必須以這些答案為準：\n"
+               "- 不得從專案名稱、資料夾名稱或其他專案推斷產品形態、功能、CPU 或平台。\n"
+               "- 其他專案的檔案最多只能當「格式參考」，不能當需求來源。\n"
+               "- 答案寫「交給團隊建議兩案讓我選」的題目：在交付物提出兩個方案（各自優缺點、成本），"
+               "寫進「待確認事項」讓老闆選，不得自行定案。\n"
+               "- 這些題目不適用「未解項帶到下一關」（process.open_issues）。\n")
+        for it in g0:
+            v = (a.get(it["id"]) or {}).get("value")
+            out += f"- [{it['id']}] {it['text']}：" + (f"{v}\n" if v else "（老闆還沒答——不可自行假設，寫進待確認事項）\n")
+        rest = [it for it in cl["items"] if it["ask_by"] != "G0"]
+        left = [it for it in rest if it["id"] not in a]
+        out += ("\n【後段預先決定清單（G2–G4 會自動跑完，這些事要在 G1 批准前由老闆決定）】\n"
+                f"已答 {len(rest) - len(left)}／{len(rest)} 題。\n")
+        for it in rest:
             if it["id"] in a:
                 out += f"- [{it['id']}] {it['text']}：老闆已答「{a[it['id']]['value']}」\n"
         if left:

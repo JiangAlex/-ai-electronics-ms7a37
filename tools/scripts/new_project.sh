@@ -22,6 +22,10 @@ TODAY="$(date +%Y-%m-%d)"
 for f in "$DEST/GATES.md" "$DEST/README.md" "$DEST/DECISIONS.md" "$DEST/00_requirements/INTERFACES.md"; do
   sed -i -e "s/{{PROJECT_NAME}}/$NAME/g" -e "s/{{CREATED_DATE}}/$TODAY/g" "$f"
 done
+# 2026-12-29: workflow.json must name its own folder (project_config.validate)
+sed -i -e "s/\"project\": \"PROJECT_TEMPLATE\"/\"project\": \"$NAME\"/" \
+       -e "s/\"title\": \"（新專案的簡短名稱）\"/\"title\": \"$NAME\"/" "$DEST/workflow.json"
+grep -q "\"project\": \"$NAME\"" "$DEST/workflow.json" || { echo "workflow.json not updated: $DEST/workflow.json" >&2; exit 1; }
 
 echo "Created $DEST"
 echo "Next (owner / Kiro): refresh agent write sandbox, then restart gateways:"

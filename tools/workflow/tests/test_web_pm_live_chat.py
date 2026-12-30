@@ -56,13 +56,13 @@ def test_the_page_tells_the_two_cases_apart():
     assert '"queued"' in GUI_SRC
 
 
-def test_the_pm_is_told_to_talk_not_to_work():
-    """The PM agent is a worker. Without this instruction it starts a
-    whole job and the answer takes minutes."""
+def test_the_plan_turn_tells_the_pm_not_to_work():
+    """The PM agent is a worker. In plan mode (2026-12-29, was "chat") it may
+    only look; without this instruction it would start a whole job."""
     body = CORE_SRC[CORE_SRC.index("def pm_chat_now("):]
     body = body[:body.index("\ndef ")]
-    assert "不要呼叫任何工具" in body, "沒有禁止 PM 動工具"
-    assert "即時對話" in body
+    assert "不要呼叫任何會寫檔" in body, "沒有禁止 PM 寫檔"
+    assert "不動手" in body
 
 
 def test_the_page_shows_the_reply_in_a_chat_box():
@@ -79,7 +79,7 @@ def test_the_page_shows_the_reply_in_a_chat_box():
 
 def test_the_send_button_says_the_pm_is_working():
     """The owner has to see that the PM is thinking."""
-    assert "PM 回覆中" in GUI_SRC
+    assert "PM 回覆中" in GUI_SRC and "PM 做事中" in GUI_SRC
 
 
 def test_an_empty_message_is_refused():

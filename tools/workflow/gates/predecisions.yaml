@@ -11,8 +11,16 @@
 # 整理成「每個硬體專案都會遇到」的通用題目（對照表在 Redmine #164）。
 # 該專案的具體數值（板框、孔位、按鍵座標…）不寫在這裡，只留題型。
 #
+# 2026-12-30（老闆）：「為什麼G0都沒詢問我此專案要做什麼功能，要使用什麼CPU就到G1？」
+# 專案建立時只有名稱，PM 就從專案名稱和別的專案推出產品形態，CPU 跟著一塊現成板
+# 被決定，功能從沒問過。所以「產品需求」那一組題目（ask_by: G0）改成：
+#   * 啟動 G0 之前就要答完（queue_core.start_gate 會擋），G0 批准也會擋；
+#   * PM 不得從專案名稱或其他專案推答案；
+#   * 不適用 process.open_issues（未解項帶到下一關）——這些就是 G0 要決定的事。
+#
 # 規則：
-#   * 每一題都是「required」：G1 批准前必須有答案（gate_approve.py 會擋）。
+#   * 每一題都是「required」：ask_by: G0 的題目要在啟動 G0 前答完；其餘在 G1 批准前答完
+#     （gate_approve.py 會擋）。
 #     老闆可以答「交給團隊決定」，意思是之後不再為這題問他，由負責角色決定並寫進假設。
 #   * 專案只覆寫差異：projects/<p>/workflow.json 可以加
 #       "predecisions": {"skip": ["<id>", ...], "extra": [<同格式的題目>, ...]}
@@ -21,15 +29,108 @@
 #   * gates：這題的答案要送進哪些關卡的派工。
 #
 # 欄位：id（唯一、英數與 . _ -）、group、text（題目）、options（建議選項，可另填文字）、
-#       gates、source（這題從哪裡來）、help（選填，提示要寫到多細）
+#       gates、source（這題從哪裡來）、help（選填，提示要寫到多細）、
+#       ask_by（G0 或 G1，預設 G1：這題最晚在哪一關之前要答）
 schema: 1
 delegate_answer: 交給團隊決定（之後不再問我）
 groups:
+  product: 產品需求（啟動 G0 前必答）
   board: 電路板
   mech: 機構
   mfg: 製造
   process: 關卡處理原則
 items:
+  - id: product.purpose
+    group: product
+    ask_by: G0
+    text: 產品用途與使用者（誰、在什麼場合、用來做什麼）
+    options: []
+    help: 例：倉庫人員盤點時掃條碼，結果傳到電腦
+    gates: [G0, G1, G2, G3, G4, G5]
+    source: 實戰 G0（只有專案名稱，PM 從名稱推出產品形態）
+
+  - id: product.functions
+    group: product
+    ask_by: G0
+    text: 第一版要有的主要功能（一條一條寫）
+    options: []
+    help: 例：1. 掃一維／二維條碼 2. 螢幕顯示結果 3. 存到 SD 卡 4. 用 USB 傳到電腦
+    gates: [G0, G1, G2, G3, G4, G5]
+    source: 實戰 G0（功能從未問過老闆，規格書寫成「PM 建議，待確認」就過關）
+
+  - id: product.platform
+    group: product
+    ask_by: G0
+    text: 主控平台：自己設計電路板，還是用現成開發板／模組
+    options: ["自己設計電路板", "用現成開發板（請寫型號）", "交給團隊建議兩案讓我選"]
+    gates: [G0, G1, G2, G3]
+    source: 實戰 G0（PM 只提供一塊現成板讓老闆選）
+
+  - id: product.cpu
+    group: product
+    ask_by: G0
+    text: CPU／MCU
+    options: ["ESP32-S3", "ESP32-C3", "STM32（請寫系列）", "RP2040", "nRF52840", "交給團隊建議兩案讓我選"]
+    gates: [G0, G1, G2, G3]
+    source: 實戰 G0（CPU 跟著現成板被決定，沒有單獨問）
+
+  - id: product.display
+    group: product
+    ask_by: G0
+    text: 顯示
+    options: ["不需要", "單色 OLED（請寫尺寸）", "彩色 LCD（請寫尺寸）", "觸控彩色 LCD（請寫尺寸）"]
+    gates: [G0, G1, G2, G4]
+    source: 通用（決定 MCU 等級、電源與外殼開窗）
+
+  - id: product.input
+    group: product
+    ask_by: G0
+    text: 操作輸入方式
+    options: ["實體按鍵（請寫幾顆）", "觸控", "旋鈕", "按鍵＋觸控"]
+    gates: [G0, G1, G2, G4]
+    source: 通用（決定 GPIO、外殼開孔）
+
+  - id: product.connectivity
+    group: product
+    ask_by: G0
+    text: 對外連線（可複選）
+    options: ["USB", "WiFi", "BLE", "有線 UART", "都不需要"]
+    help: 有要連線時寫連到什麼，例：BLE 當鍵盤送到手機
+    gates: [G0, G1, G2, G3]
+    source: 通用（決定 MCU、天線、禁布區）
+
+  - id: product.power
+    group: product
+    ask_by: G0
+    text: 電源與續航
+    options: ["USB 供電，不用電池", "內建鋰電池（請寫續航目標）", "乾電池（請寫型號）"]
+    gates: [G0, G1, G2, G3, G4]
+    source: 通用（決定電源架構、電池與外殼大小）
+
+  - id: product.environment
+    group: product
+    ask_by: G0
+    text: 使用環境
+    options: ["室內一般環境", "戶外", "工業現場（粉塵、震動）"]
+    gates: [G0, G1, G4]
+    source: 通用（決定溫度範圍、防護與材料）
+
+  - id: product.quantity_cost
+    group: product
+    ask_by: G0
+    text: 要做幾台、每台材料費上限
+    options: ["打樣 5 台以內，不設上限", "打樣 5 台，每台材料費上限請寫金額"]
+    gates: [G0, G1, G5, G6]
+    source: 通用（決定選料與代工方式）
+
+  - id: product.firmware
+    group: product
+    ask_by: G0
+    text: 韌體範圍
+    options: ["第一版只做基本功能（請寫哪些）", "做完整功能", "這次不做韌體，只做硬體"]
+    gates: [G0, G1, G5]
+    source: 通用（決定 G1 要不要評估開發環境與韌體工作量）
+
   - id: board.layers
     group: board
     text: 電路板層數
@@ -74,7 +175,8 @@ items:
     source: 實戰 G4 中途提問（電芯位置與整機總長）
 
   - id: mech.overall_size
-    group: mech
+    group: product
+    ask_by: G0
     text: 整機外型尺寸上限（長×寬×高 mm）
     options: ["沒有硬性上限", "依規格書，不可超過"]
     help: 有確定數值請直接寫

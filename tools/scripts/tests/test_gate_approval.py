@@ -58,6 +58,11 @@ def ready(mod, proj, gate):
     ev = proj / "00_requirements" / f"req_{gate}_v0.1_20261207.md"
     ev.write_text("req", encoding="utf-8")
     set_cells(mod, proj, gate, evidence=f"00_requirements/{ev.name}（說明）")
+    if gate == "G0":
+        # 2026-12-30: G0 also needs the product requirements answered
+        pdec = load("predecisions", TOOLS / "workflow" / "predecisions.py")
+        ids = [it["id"] for it in pdec.checklist(mod.ROOT, proj.name)["items"] if it["ask_by"] == "G0"]
+        assert pdec.save(mod.ROOT, proj.name, {i: "交給團隊決定（之後不再問我）" for i in ids}, via="test")[0] == 200
     if gate == "G1":
         # 2026-12-30: G1 also needs the pre-decision checklist answered
         pdec = load("predecisions", TOOLS / "workflow" / "predecisions.py")
@@ -99,7 +104,9 @@ def test_blockers_refuse_then_force(ga):
     out = mod.approve("p1", "G0", via="telegram", force=True)
     assert "強制批准" in out
     entry = json.loads((proj / "logs" / "gate_approvals.jsonl").read_text().splitlines()[0])
-    assert entry["forced"] is True and entry["open_items"] == "Q1 供電" and len(entry["blockers"]) == 3
+    # 2026-12-30: the 4th blocker is the unanswered G0 product requirements
+    assert entry["forced"] is True and entry["open_items"] == "Q1 供電" and len(entry["blockers"]) == 4
+    assert any("產品需求還有" in b for b in entry["blockers"])
 
 
 def test_show_lists_files_globs_and_meaning(ga):

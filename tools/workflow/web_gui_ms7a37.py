@@ -553,6 +553,13 @@ def _gate_queue_finished(rq_name: str) -> bool:
     # another fix round. A gate is only finished when it passed.
     if status in ("stopped", "failed", "waiting_owner", "waiting_answer"):
         return False
+    # 2026-12-30 (owner): "關卡->G0 status 不對也沒有GO?" - the G0 runner was
+    # killed (web restart) in the middle of the PM review: the state still
+    # says "running" with a dead pid, every file was on disk, so the gate
+    # read as finished and lost its 啟動 button. A gate is finished only
+    # when its runner said "done".
+    if status != "done":
+        return False
     req_file = _rq_file(rq_name)
     if not req_file.exists():
         return False
@@ -637,7 +644,7 @@ def attention(agents, gates) -> list[dict]:
     for g in gates:
         for r in g["rows"]:
             if r["status"] != "已批准" and r["pending"]:
-                items.append({"kind": "pending", "text": f"{g['project']} {r['gate']} 待確認事項",
+                items.append({"kind": "pending", "project": g["project"], "text": f"{g['project']} {r['gate']} 待確認事項",
                               "detail": r["pending"]})
     return items
 
@@ -752,6 +759,12 @@ def queue_status() -> list[dict]:
             # do. A gate is done only when the QA (or the PM review)
             # accepted it.
             pass
+        elif q.get("stage") and q.get("status") == "running" and not alive:
+            # 2026-12-30: a gate runner that died mid-way is interrupted, not
+            # done - its files on disk were never accepted by QA / the PM.
+            status = "failed"
+            note = (f"程序中斷（停在 {sg.get('gate', '')} 的 {sg.get('phase', '')} 階段），"
+                    "請在「關卡」頁按「啟動」接著跑")
         elif prog["total"]:
             if prog["done"]:
                 status = "done"
@@ -894,7 +907,8 @@ def queue_attention(qs) -> list[dict]:
             continue
         if x.get("dry_run"):
             continue
-        items.append({"kind": "answer", "text": f"佇列 {redact(x.get('queue', ''))}：{x.get('gate', '')} 有 "
+        items.append({"kind": "answer", "project": x.get("project", ""),
+                      "text": f"佇列 {redact(x.get('queue', ''))}：{x.get('gate', '')} 有 "
                       f"{len(x.get('questions', []))} 題等你回答，請在 {x.get('host', '')} 執行 relay_queue.py answer，或私訊 PM /q answer",
                       "detail": "\n".join(redact(f"{y.get('id', '')}：{y.get('text', '')}") for y in x.get("questions", []))})
     for q in qs:
@@ -914,7 +928,7 @@ def queue_attention(qs) -> list[dict]:
                 # button again, so that IS the action - not a terminal
                 # command that would only run the QA baton once more.
                 how = "請在關卡面板再按一次「啟動」：會退回給負責角色再修一輪"
-            items.append({"kind": "owner", "text": f"佇列 {q['name']}：{why}，{how}"})
+            items.append({"kind": "owner", "project": q.get("project", ""), "text": f"佇列 {q['name']}：{why}，{how}"})
     return items
 
 
@@ -1335,13 +1349,16 @@ PAGE = """<!doctype html>
  <div class="panel-bd">
   <div id="pmchat"></div>
   <div class="item">
-   <div style="margin-bottom:8px">
-    <button class="btn" data-pm-mode="chat">問 PM（只回話）</button>
-    <button class="btn" data-pm-mode="dispatch">交辦工作（PM 會做事）</button>
-    <span class="small" id="pmmodehint">目前是「問 PM」：PM 只回話，不動手。</span>
+   <!-- 2026-12-29 (owner): no mode buttons. /plan enters plan mode (stays until
+        /go or /cancel); plain text is 交辦模式. The server keeps the mode per project. -->
+   <div class="pmleds" id="pmleds">
+    <span class="pmled plan" data-led="plan"><i></i>/plan 計畫模式</span>
+    <span class="pmled go" data-led="go"><i></i>交辦模式</span>
+    <span class="small" id="pmledhint"></span>
    </div>
+   <div id="pmmodebar" class="pmmode pmmode-dispatch">交辦模式：PM 會做事。先打 /plan 可以只規劃不動手。</div>
    <textarea class="inp" id="pmtext" rows="2" style="width:100%"
-    placeholder="直接寫給 PM 的話（例：G2 的審核包我看過了，可以往下走）"></textarea>
+    placeholder="要 PM 做什麼（例：把 G1 的兩份交付物改到能過 QA）；開頭打 /plan 先規劃"></textarea>
    <div style="margin-top:8px"><button class="btn btn-ok" data-pm-send="1">送出給 PM</button>
     <button class="btn" data-pm-clear="1">清除對話</button></div>
    <div class="small" id="pmnote"></div>
@@ -1376,7 +1393,7 @@ PAGE = """<!doctype html>
 <div class="panel"><div class="panel-bd">
  <div class="small" id="pdechead">讀取中</div>
  <div id="pdecbox"></div>
- <div style="margin-top:8px"><button class="btn btn-ok" id="pdec-save">儲存答案</button>
+ <div style="margin-top:8px" id="pdecsaverow"><button class="btn btn-ok" id="pdec-save">儲存答案</button>
   <span class="small" id="pdecmsg" style="white-space:pre-wrap"></span></div>
 </div></div></section>
 <!-- 2026-12-28 (owner): delete a project. Static on purpose: the 10 s refresh
@@ -1392,7 +1409,7 @@ PAGE = """<!doctype html>
    <button class="btn btn-no" id="pdel-go">刪除（先備份）</button>
    <button class="btn" id="pdel-cancel">取消</button>
   </div>
-  <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」選「交辦工作」，說「給我刪除這個專案的確認碼」；或在 CLI 跟 Kiro 要。
+  <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」直接說「給我刪除這個專案的確認碼」（不要用 /plan）；或在 CLI 跟 Kiro 要。
    1 小時內有效、用一次就失效。刪除前會先備份並逐檔核對；備份保留一年，之後才能永久清除。</div>
  </div>
  <div class="small" id="pdelmsg" style="white-space:pre-wrap"></div>
@@ -1501,6 +1518,19 @@ background:var(--surface);color:var(--text);cursor:pointer;margin-right:8px}
 button:hover:not(:disabled){border-color:var(--accent)}
 button:disabled{opacity:.5;cursor:default}
 .btn-ok{color:var(--ok);background:var(--ok-bg);border-color:var(--ok)}
+.pmmode{margin-bottom:8px;padding:6px 10px;border-radius:6px;font-size:13px}
+.pmmode-dispatch{color:var(--muted,inherit);background:var(--idle-bg)}
+.pmmode-plan{color:var(--warn);background:var(--warn-bg);border-left:4px solid var(--warn);font-weight:600}
+/* 2026-12-30 (owner): "模式有plan ,go , cancel 加上LED表示目前的status" */
+.pmleds{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.pmled{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted,#667)}
+.pmled i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25);
+ background:radial-gradient(circle at 34% 28%,#fff 0%,#c9cfd6 40%,#8a939c 100%)}
+.pmled.lit{color:inherit;font-weight:600}
+.pmled.lit.plan i{background:radial-gradient(circle at 34% 28%,#fff 0%,#f5b301 38%,#a8791a 100%);box-shadow:0 0 6px #f5b301}
+.pmled.lit.go i{background:radial-gradient(circle at 34% 28%,#fff 0%,#22c55e 38%,#0f7a3d 100%);box-shadow:0 0 6px #22c55e}
+.pmled.lit.busy i{animation:pmblink 1s steps(2,start) infinite}
+@keyframes pmblink{to{opacity:.25}}
 .btn-no{color:var(--bad);background:var(--bad-bg);border-color:var(--bad)}
 .gate{display:grid;grid-template-columns:48px 1fr auto;gap:8px;align-items:start}
 .small{font-size:var(--t-xs);color:var(--muted)}
@@ -1962,6 +1992,16 @@ function approvalItem(a){
  return `<div class="approval-item${dead?" expired":""}">${body}</div>`;
 }
 let APPROVALS=[];
+// 2026-12-30 (owner): "專案 barcode-csanner-02 -> 佇列 -> 佇列狀態 & 啟動佇列 : 都還是有
+// ms7a37 資訊" - the queue page shows the selected project only. A queue
+// or request with no project (none today) is still shown.
+function projOf(queue){
+ const q=(QUEUES||[]).find(x=>(x.queue||x.name)===queue); if(q&&q.project) return q.project;
+ const r=(REQS||[]).find(x=>x.id===queue); return r&&r.project?r.project:"";
+}
+function otherNote(n,what){
+ return n?`<div class="small" style="margin-bottom:8px">只顯示專案 <b>${esc(GATE_SEL||"")}</b> 的${what}；其他專案還有 ${n} 筆，切換上方「關卡」頁的專案就會看到。</div>`:"";
+}
 async function loadApprovals(){
  try{const r=await fetch("/api/approvals.json",{cache:"no-store"});APPROVALS=await r.json();}
  catch(e){APPROVALS=[];}
@@ -2132,12 +2172,14 @@ function requests(){
   archived:{t:"過時／封存（不再啟動）",d:"已被取代或不是待做工作；檔案保留作稽核，但不再出現在可啟動清單"}};
  // self-tests are regression evidence, not pending work - they are
  // rendered in the 佇列狀態 panel instead of here
- const work=REQS.filter(r=>!r.selftest);
+ const allWork=REQS.filter(r=>!r.selftest);
+ const work=allWork.filter(r=>todoMine(r.project));
  // 2026-12-21 (owner): "關卡-> 啟動G1 , 啟動佇列->啟動 : 又是2個位置都有
  // 啟動?" - a gate request must have exactly one start button. The gate
  // panel owns the gates, so the gate requests are not listed here.
  const isGate=r=>/^gate-/.test(r.id||"");
  const workOnly=work.filter(r=>!isGate(r));
+ const hiddenReqs=allWork.filter(r=>!isGate(r)&&!todoMine(r.project)).length;
  // A request that is waiting for an instruction on one of its batons
  // gets its instruction box here, in the 啟動佇列 panel: that is the one
  // place where work is started, so the instruction and the start button
@@ -2148,7 +2190,8 @@ function requests(){
   if(!instrByQueue.has(a.queue)) instrByQueue.set(a.queue,a);
  }
  const row=(r,can)=>reqRow(r,can,instrByQueue.get(r.id));
- let html="";
+ let html=otherNote(hiddenReqs,"佇列");
+ if(!workOnly.length) html+='<div class="list"><div class="empty">這個專案沒有要從這裡啟動的佇列（關卡佇列在「關卡」頁啟動）</div></div>';
  if(RUNMSG){
   const hd=RUNOK?"已送出":"啟動失敗";
   const lines=RUNMSG.split("\n");
@@ -2210,7 +2253,9 @@ function queues(q){
  const byBat=new Map();
  for(const a of APPROVALS){const k=(a.queue||"")+"||"+(a.baton||"");if(!byBat.has(k))byBat.set(k,[]);byBat.get(k).push(a);}
  const shown=new Set();
- const cards=QUEUES.map(x=>{const qn=x.queue||x.name||"";
+ const mine=QUEUES.filter(x=>todoMine(x.project));
+ const hiddenQ=QUEUES.length-mine.length;
+ const cards=mine.map(x=>{const qn=x.queue||x.name||"";
  const head=`<b>${esc(qn)}</b> <span class="st st-${QK[x.status]||"idle"}">${QL[x.status]||esc(x.status)}</span> <span class="small">${esc(x.host)} 更新於 ${tm(x.updated)}</span>
  ${x.archived?`<span class="small" style="color:var(--warn,#c98a00)">　【封存：不再是待做工作】</span>`:""}
  ${x.summary?`<div class="small">要做的事：${esc(x.summary)}</div>`:""}
@@ -2228,11 +2273,11 @@ function queues(q){
  ${ap.length?`<div class="approval-inline">${ap.map(approvalItem).join("")}</div>`:""}</div>`}).join("");
  return `<details class="qcard" data-q="${esc(qn)}"${QDOPEN.has(qn)?" open":""}><summary class="item">${head}</summary>${detail}</details>`}).join("");
  // approvals whose queue has no card still have to be visible
- const orphan=APPROVALS.filter(a=>!shown.has((a.queue||"")+"||"+(a.baton||"")));
+ const orphan=APPROVALS.filter(a=>!shown.has((a.queue||"")+"||"+(a.baton||""))&&todoMine(a.project||projOf(a.queue)));
  const orphanHtml=orphan.length?`<div class="list" style="margin-bottom:12px"><div class="item"><b>其他佇列的待辦</b>
  ${orphan.map(a=>`<div class="item gate"><div><b>${esc(a.queue)}</b>　棒次 <b>${esc(a.baton)}</b> <span class="small">${esc(a.profile)}｜${esc(a.age)}｜${esc(a.baton_status||a.source)}</span></div>${approvalItem(a)}</div>`).join("")}</div></div>`:"";
- if(!QUEUES.length&&!orphan.length){el.innerHTML='<div class="list"><div class="empty">沒有進行中的佇列（近 24 小時內），也沒有待批准的事項。</div></div>';return}
- el.innerHTML=cards+orphanHtml;
+ if(!mine.length&&!orphan.length){el.innerHTML=otherNote(hiddenQ,"佇列")+'<div class="list"><div class="empty">這個專案沒有進行中的佇列（近 24 小時內），也沒有待批准的事項。</div></div>';return}
+ el.innerHTML=otherNote(hiddenQ,"佇列")+cards+orphanHtml;
  // remember which cards the owner opened, so the 10 second redraw does
  // not fold them shut again
  el.querySelectorAll("details.qcard").forEach(d=>{
@@ -2314,6 +2359,7 @@ function gates(g){
  if(!g||!g.length){el.innerHTML='<div class="list"><div class="empty">沒有專案</div></div>';GATESIG=null;return}
  if(GATE_SEL===null||!g.some(p=>p.project===GATE_SEL)) GATE_SEL=g[0].project;
  try{if(PDEC.project!==GATE_SEL) pdecLoad();}catch(e){}
+ try{if(PMSTATE.project!==GATE_SEL) pmModeLoad();}catch(e){}
  const cur=g.find(p=>p.project===GATE_SEL)||g[0];
  const opts=g.map(p=>`<option value="${esc(p.project)}"${p.project===GATE_SEL?" selected":""}>${esc(p.project)}</option>`).join("");
  // the same glanceable strip the agent panel uses: one cell per gate
@@ -2372,7 +2418,7 @@ function gates(g){
  ${GATEMSG?`<div class="item">${GATEMSG.ok?"<b>已完成</b>":(GATEMSG.text.startsWith("ℹ️")?"<b>已經在跑</b>":(GATEMSG.text.startsWith("正在")?"<b>處理中</b>":"<b>失敗</b>"))}<div class="small" style="white-space:pre-wrap">${esc(GATEMSG.text)}</div></div>`:""}
  <div class="matrix">${cells}</div></div>`;
  const s=el.querySelector("#gate-project");
- if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();if(LASTD)topInfo(LASTD);});
+ if(s) s.addEventListener("change",()=>{GATE_SEL=s.value;gates(g);loadG6();if(LASTD){todoList(LASTD);topInfo(LASTD);}queues(QUEUES);requests();});
  const po=el.querySelector("#pdel-open");
  if(po) po.addEventListener("click",()=>pdelOpen(GATE_SEL));
  const np=el.querySelector("#new-project-go");
@@ -2526,7 +2572,7 @@ function g6Box(st){
     <input class="inp" id="g6-code" placeholder="輸入一次性確認碼" style="max-width:200px" value="${esc(G6CODE)}">
     <button class="btn btn-ok" data-g6-approve="1"${st.prev_gate_ok&&pack.exists?"":" disabled"}>批准 G6（花錢下單）</button>
    </div>
-   <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」選「交辦工作」，說「給我 ${esc(GATE_SEL||"<專案>")} 的 G6 確認碼」；
+   <div class="small" style="margin-top:6px">確認碼：到「跟 PM 說話」直接說「給我 ${esc(GATE_SEL||"<專案>")} 的 G6 確認碼」（不要用 /plan）；
     或在 CLI 跟 Kiro 要。1 小時內有效、用一次就失效。</div>
   </div>`;
  const sig=JSON.stringify([st.status,st.approved,codeState,pack.name,G6MSG?G6MSG.text:""]);
@@ -2595,7 +2641,7 @@ function pmChatBox(){
  const el=document.getElementById("pmchat");
  if(!el) return;
  if(!PMCHAT.length){ el.innerHTML=""; return; }
- el.innerHTML=PMCHAT.map(m=>`<div class="item"><div class="small"><b>${m.who==="me"?"老闆":"PM"}</b>　${esc(m.at||"")}${m.kind==="queued"?"　（已排入佇列）":""}</div>
+ el.innerHTML=PMCHAT.map(m=>`<div class="item"><div class="small"><b>${m.who==="me"?"老闆":"PM"}</b>${m.used==="plan"?"【計畫】":(m.used==="dispatch"?"【交辦】":"")}　${esc(m.at||"")}${m.kind==="queued"?"　（已排入佇列）":""}</div>
  <div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("");
 }
 function pmChatPush(m){
@@ -2603,24 +2649,44 @@ function pmChatPush(m){
  while(PMCHAT.length>PMKEEP) PMCHAT.shift();
  pmChatBox();
 }
-// 2026-12-22 (owner): "為什麼這裡問 PM 不行，要用別的方式" - the chat
-// box could only be used to ask. Two modes now: "chat" (talk only) and
-// "dispatch" (the PM does the job, but may not start a gate - that
-// stays the owner's button).
-let PMMODE="chat";
-function pmMode(m){
- PMMODE=m;
- document.querySelectorAll("[data-pm-mode]").forEach(b=>{
-  b.classList.toggle("btn-ok", b.dataset.pmMode===m);
+// 2026-12-29 (owner): one box. /plan ... = plan mode (the PM only looks and
+// proposes; stays until /go or /cancel); plain text = 交辦模式. The mode is
+// the server's (per project), so this only shows it.
+let PMSTATE={mode:"dispatch",has_plan:false,project:null,last_cmd:""};
+// 2026-12-30 (owner): "LED 需要cancel嗎？" -> no. There are two states only:
+// plan mode (amber) and 交辦模式 (green); /go and /cancel are actions, shown
+// as a hint. The lit LED blinks while the PM is working on a message.
+function pmLed(){
+ return PMSTATE.mode==="plan"?"plan":"go";
+}
+function pmModeShow(){
+ const lit=pmLed();
+ document.querySelectorAll("#pmleds [data-led]").forEach(e=>{
+  e.classList.toggle("lit",e.dataset.led===lit);
+  e.classList.toggle("busy",e.dataset.led===lit&&!!PMSTATE.busy);
  });
- const hint=document.getElementById("pmmodehint");
- if(hint) hint.textContent = m==="dispatch"
-  ?"目前是「交辦工作」：PM 會真的做事、可以備派工，但不會自己啟動關卡或佇列。"
-  :"目前是「問 PM」：PM 只回話，不動手。";
+ const hint=document.getElementById("pmledhint");
+ if(hint) hint.textContent=PMSTATE.mode==="plan"?"計畫模式中：/go 執行、/cancel 放棄":"開頭打 /plan 可以先規劃、不動手";
+ const bar=document.getElementById("pmmodebar");
+ if(!bar) return;
+ const plan=PMSTATE.mode==="plan";
+ bar.className="pmmode "+(plan?"pmmode-plan":"pmmode-dispatch");
+ bar.textContent=plan
+  ?"計畫模式中：PM 只查證、提計畫，不動手。可以繼續問或修改計畫；/go 執行（可補一句），/cancel 放棄。"
+  :"交辦模式：PM 會做事（不會自己啟動關卡或佇列）。先打 /plan 可以只規劃不動手。";
  const ta=document.getElementById("pmtext");
- if(ta) ta.placeholder = m==="dispatch"
-  ?"要 PM 做什麼（例：把 G1 的兩份交付物改到能過 QA，派工給 rd）"
-  :"直接寫給 PM 的話（例：G2 的審核包我看過了，可以往下走）";
+ if(ta) ta.placeholder=plan
+  ?"繼續問或修改計畫；打 /go 執行、/cancel 放棄"
+  :"要 PM 做什麼（例：把 G1 的兩份交付物改到能過 QA）；開頭打 /plan 先規劃";
+}
+async function pmModeLoad(){
+ if(!GATE_SEL) return;
+ try{
+  const r=await fetch("/api/pm/mode?project="+encodeURIComponent(GATE_SEL),{cache:"no-store"});
+  const j=await r.json();
+  if(j.ok){PMSTATE={mode:j.mode,has_plan:!!j.has_plan,project:GATE_SEL,last_cmd:j.last_cmd||"",busy:PMSTATE.busy};}
+ }catch(e){}
+ pmModeShow();
 }
 function pmSetup(){
  const ta=document.getElementById("pmtext");
@@ -2636,14 +2702,7 @@ function pmSetup(){
  if(chk&&chk.dataset.bound!=="1"){
   chk.dataset.bound="1";
  }
- // 2026-12-22: the mode buttons are static HTML, so they survive the
- // re-draw - but they still have to be bound once.
- document.querySelectorAll("[data-pm-mode]").forEach(b=>{
-  if(b.dataset.bound==="1") return;
-  b.dataset.bound="1";
-  b.addEventListener("click",()=>pmMode(b.dataset.pmMode));
- });
- pmMode(PMMODE);
+ if(PMSTATE.project!==GATE_SEL) pmModeLoad(); else pmModeShow();
  if(btn.dataset.bound==="1") return;
  btn.dataset.bound="1";
  ta.addEventListener("input",()=>{PMDRAFT.key=ta.value;});
@@ -2708,26 +2767,30 @@ async function pmSend(btn){
  const text=(ta||{}).value||"";
  if(!text.trim()){ if(note) note.textContent="訊息是空的。"; return; }
  RUNBUSY=true; btn.disabled=true;
- btn.textContent=PMMODE==="dispatch"?"PM 做事中…":"PM 回覆中…";
- if(note) note.textContent=PMMODE==="dispatch"
-  ?"PM 正在做事，可能要幾分鐘…":"PM 正在回答，請稍候…";
+ const t0=text.trim().toLowerCase();
+ const willPlan=t0.startsWith("/plan")||(PMSTATE.mode==="plan"&&!t0.startsWith("/go")&&!t0.startsWith("/cancel"));
+ btn.textContent=willPlan?"PM 回覆中（計畫）…":"PM 做事中…";
+ PMSTATE.busy=true; pmModeShow();
+ if(note) note.textContent=willPlan?"PM 正在查證、整理計畫，請稍候…":"PM 正在做事，可能要幾分鐘…";
  // show the owner's own words straight away
  pmChatPush({who:"me",text:text,at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
  try{
   const r=await fetch("/api/pm/message",{method:"POST",headers:{"Content-Type":"application/json"},
-    body:JSON.stringify({project:GATE_SEL,text:text,mode:PMMODE})});
+    body:JSON.stringify({project:GATE_SEL,text:text})});
   const j=await r.json();
   if(j.ok){
-   pmChatPush({who:"pm",text:j.message||"",kind:j.kind||"chat",
+   pmChatPush({who:"pm",text:j.message||"",kind:j.kind||"chat",used:(j.info||{}).used,
     at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
    PMDRAFT.key=""; if(ta) ta.value="";
-   if(note) note.textContent=(j.kind==="queued"?"⚠ 已排入佇列，PM 下一輪會回覆。":"✔ PM 已回覆。");
+   if(note) note.textContent=(j.kind==="queued"?"⚠ 已排入佇列，PM 下一輪會回覆。":(j.kind==="mode"?"✔ "+(j.message||""):"✔ PM 已回覆。"));
   }else{
    pmChatPush({who:"pm",text:"✘ "+(j.message||"送出失敗"),at:new Date().toLocaleTimeString("zh-TW",{hour12:false})});
    if(note) note.textContent="✘ "+(j.message||"");
   }
  }catch(e){ if(note) note.textContent="失敗："+e; }
  RUNBUSY=false; btn.disabled=false; btn.textContent="送出給 PM";
+ PMSTATE.busy=false;
+ await pmModeLoad();
 }
 function host(h){
  const o=h.easyeda_owners.length?h.easyeda_owners.map(x=>`pid ${x.pid}`).join("、"):"沒有";
@@ -3092,13 +3155,20 @@ const TODO_KIND={problem:["問題","problem","agents"],pending:["待確認","wai
  approval:["等你批准","waiting","queues"],g6:["G6 下單","owner","gates"]};
 let TODO_N=0;
 let LASTD=null;
+// 2026-12-30 (owner): "專案是barcode-csanner-02,不要有barcode-scanner-ms7a37資訊" -
+// the list shows the selected project only. Items that belong to no project
+// (an agent's own error) are still shown.
+function todoMine(project){ return !project || !GATE_SEL || project===GATE_SEL; }
 function todoList(d){
  const items=[];
+ const qproj=Object.fromEntries((d.queues||[]).map(q=>[q.name,q.project||""]));
  for(const p of (d.progress||[]))
-  for(const x of (p.steps||[]))
-   if(x&&typeof x==="object"&&x.kind==="do") items.push({kind:"do",text:`${p.project}：${x.text}`});
- for(const a of (d.attention||[])) items.push(a);
- if(APPROVALS.length) items.push({kind:"approval",text:`${APPROVALS.length} 條指令等你批准（在佇列頁按允許或拒絕）`});
+  if(todoMine(p.project))
+   for(const x of (p.steps||[]))
+    if(x&&typeof x==="object"&&x.kind==="do") items.push({kind:"do",text:`${p.project}：${x.text}`});
+ for(const a of (d.attention||[])) if(todoMine(a.project)) items.push(a);
+ const appr=APPROVALS.filter(a=>todoMine(a.project||qproj[a.queue]||""));
+ if(appr.length) items.push({kind:"approval",text:`${appr.length} 條指令等你批准（在佇列頁按允許或拒絕）`});
  const g6=document.getElementById("g6sec");
  if(g6&&!g6.hidden) items.push({kind:"g6",text:"G6 最終下單等你批准"});
  const ans=document.getElementById("answersec");
@@ -3126,11 +3196,11 @@ function topInfo(d){
   const chips=(g.rows||[]).map(r=>`<a class="gchip gchip-${esc(gateLamp(r))}" href="#/gates" title="${esc(r.gate)} ${esc(r.name||"")}：${esc(r.status||"")}">${esc(r.gate)}</a>`).join("");
   parts.push(`<span class="ti">專案 <b>${esc(g.project)}</b></span><span class="ti gchips">${chips}</span>`);
  }
- const qs=d.queues||[];
+ const qs=(d.queues||[]).filter(q=>todoMine(q.project));
  const run=qs.filter(q=>q.status==="running");
  const bad=qs.filter(q=>["failed","stuck","waiting_owner"].includes(q.status));
  parts.push(`<span class="ti">佇列：${run.length?run.map(q=>`<b>${esc(q.name)}</b> 執行中`).join("、"):"沒有執行中"}${bad.length?`，${bad.length} 個要處理`:""}</span>`);
- badge("nb-queues",bad.length+APPROVALS.length);
+ badge("nb-queues",bad.length+APPROVALS.filter(a=>todoMine(a.project||projOf(a.queue))).length);
  const ag=d.agents||[];
  const n=s=>ag.filter(a=>a.state===s).length;
  const ap=[`執行中 ${n("running")}`];
@@ -3182,7 +3252,7 @@ function pdelButtons(){const b=document.getElementById("pdel-go");b.disabled=PDE
 async function pdelGo(){
  const name=document.getElementById("pdel-name").value.trim(), code=document.getElementById("pdel-code").value.trim();
  if(name!==PDEL.project){pdelMsg("輸入的專案名稱和要刪的專案不一樣",false);return}
- if(!code){pdelMsg("請輸入一次性確認碼（到「跟 PM 說話」選「交辦工作」要，或在 CLI 跟 Kiro 要）",false);return}
+ if(!code){pdelMsg("請輸入一次性確認碼（到「跟 PM 說話」直接說「給我確認碼」，或在 CLI 跟 Kiro 要）",false);return}
  PDEL.busy=true;pdelButtons();pdelMsg("備份、核對、刪除中（大專案要幾分鐘）…");
  try{
   const r=await fetch("/api/project/delete",{method:"POST",headers:{"Content-Type":"application/json"},
@@ -3234,7 +3304,14 @@ async function pdecLoad(){
   const r=await fetch("/api/predecisions?project="+encodeURIComponent(p),{cache:"no-store"});const j=await r.json();
   if(!j.ok){head.textContent=j.message||"讀取失敗";head.style.color="var(--bad)";return}
   head.style.color="";
+  // 2026-12-29 (owner, a): a project whose G1 is already approved and that
+  // never used the checklist decided these things in DECISIONS.md - no form.
+  const unused=j.g1_approved&&j.missing===j.total;
+  document.getElementById("pdecsaverow").hidden=unused;
+  if(unused){box.innerHTML="";pdecMsg("");
+   head.innerHTML=`<b>${esc(p)}</b>：本專案 G1 已批准，後段決策在 DECISIONS.md。`;return}
   head.innerHTML=`<b>${esc(p)}</b>：已答 ${j.total-j.missing}／${j.total} 題。`+
+   ((j.missing_g0&&!j.g0_approved)?`<span style="color:var(--bad)">啟動 G0 前要先答完「產品需求」${j.missing_g0}／${j.total_g0} 題</span>（用途、功能、CPU…；PM 不會再從專案名稱去猜）。其餘題目 G1 批准前答完即可。`:"")+
    (j.g1_approved?"G1 已批准；答案會帶進之後每一關的派工，改了也會。":
     (j.missing?`<span style="color:var(--bad)">G1 批准前要全部答完</span>（不確定可選「${esc(j.delegate)}」）。答完後 G2–G4 會自己跑完，不用再按「繼續」。`:"已全部答完。"));
   const groups={};j.items.forEach(it=>{(groups[it.group]=groups[it.group]||[]).push(it)});
@@ -3519,6 +3596,15 @@ class Handler(BaseHTTPRequestHandler):
         if u.path == "/api/project/deleted":
             return self._send(200, json.dumps({"ok": True, "backups": qc.project_deleted_list()},
                                               ensure_ascii=False).encode(), "application/json; charset=utf-8")
+        if u.path == "/api/pm/mode":
+            # 2026-12-29 (owner): plan mode / 交辦模式 of one project (read only)
+            q = urllib.parse.parse_qs(u.query)
+            project = (q.get("project", [""])[0] or "").strip()
+            if not qc.QUEUE_RE.match(project):
+                return self._send(400, json.dumps({"ok": False, "message": "專案名不合法"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
+            return self._send(200, json.dumps(qc.pm_mode_view(project), ensure_ascii=False).encode(),
+                              "application/json; charset=utf-8")
         if u.path == "/api/predecisions":
             # 2026-12-30 (owner): the pre-decision checklist of one project (read only)
             q = urllib.parse.parse_qs(u.query)
@@ -3529,6 +3615,7 @@ class Handler(BaseHTTPRequestHandler):
             body = qc.pdec.view(qc.ROOT, project)
             g1 = (qc.read_gate_rows(project).get("G1") or {}).get("status", "").strip()
             body["g1_approved"] = g1 == "已批准"
+            body["g0_approved"] = (qc.read_gate_rows(project).get("G0") or {}).get("status", "").strip() == "已批准"
             return self._send(200 if body.get("ok") else 500, json.dumps(body, ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         return self._send(404, b"not found", "text/plain; charset=utf-8")
@@ -3630,16 +3717,23 @@ class Handler(BaseHTTPRequestHandler):
             # answers right now, so the reply comes back in this response.
             # If the api_server is down the message falls back to the
             # queue and the page says so.
+            # 2026-12-29: same cross-site guard as the project delete - this
+            # message can make the PM do real work.
+            ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            origin = self.headers.get("Origin") or ""
+            if ctype != "application/json" or (origin and urllib.parse.urlsplit(origin).netloc != (self.headers.get("Host") or "")):
+                return self._send(403, json.dumps({"ok": False, "message": "拒絕：只接受本頁送出的 JSON"},
+                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
             try:
                 n = int(self.headers.get("Content-Length") or 0)
                 body = json.loads(self.rfile.read(n).decode("utf-8")) if n else {}
             except Exception as e:
                 return self._send(400, json.dumps({"ok": False, "message": f"內容格式錯誤：{redact(str(e))}"},
                                                  ensure_ascii=False).encode(), "application/json; charset=utf-8")
-            code, msg, kind = qc.pm_message(str(body.get("project", "")),
-                                            str(body.get("text", "")),
-                                            str(body.get("mode", "chat")))
-            return self._send(code, json.dumps({"ok": code == 200, "message": msg, "kind": kind},
+            # 2026-12-29 (owner): the mode is the server's (/plan /go /cancel), not the page's
+            code, msg, kind, info = qc.pm_message(str(body.get("project", "")),
+                                                  str(body.get("text", "")))
+            return self._send(code, json.dumps({"ok": code == 200, "message": msg, "kind": kind, "info": info},
                                               ensure_ascii=False).encode(),
                               "application/json; charset=utf-8")
         if u.path == "/api/pm/clear":
@@ -3716,6 +3810,7 @@ class Handler(BaseHTTPRequestHandler):
                 # 2026-12-30 (owner): the owner's answers to the pre-decision checklist
                 code, msg = gate_auto.save_answers_web(str(body.get("project", "")), body.get("answers"))
             elif u.path == "/api/project/delete":
+                ez = body.get("easyeda") or []
                 code, msg = qc.project_delete_web(str(body.get("project", "")), str(body.get("confirm_name", "")),
                                                   str(body.get("code", "")),
                                                   [str(x) for x in ez][:20] if isinstance(ez, list) else [])

@@ -26,15 +26,17 @@ sys.path.insert(0, str(HERE))
 import queue_core as qc  # noqa: E402
 
 
-def test_the_page_offers_both_modes():
-    assert 'data-pm-mode="chat"' in GUI
-    assert 'data-pm-mode="dispatch"' in GUI
-    assert "mode:PMMODE" in GUI, "送出時沒有帶模式"
+def test_the_page_has_no_mode_buttons_but_shows_the_mode():
+    """2026-12-29 (owner): the mode is switched by /plan /go /cancel, and the
+    server keeps it - the page only shows it."""
+    assert "data-pm-mode" not in GUI
+    assert 'id="pmmodebar"' in GUI and "/api/pm/mode" in GUI
+    assert "mode:PMMODE" not in GUI, "網頁不再送模式"
 
 
-def test_the_backend_takes_the_mode():
-    assert 'mode: str = "chat"' in CORE
-    assert 'body.get("mode", "chat")' in GUI
+def test_the_backend_decides_the_mode():
+    assert "def parse_pm_command(" in CORE and "def pm_mode_get(" in CORE
+    assert 'body.get("mode"' not in GUI[GUI.index('u.path == "/api/pm/message"'):][:3000]
 
 
 def test_the_dispatch_mode_may_use_tools():
@@ -44,10 +46,13 @@ def test_the_dispatch_mode_may_use_tools():
     assert "你可以並且應該使用工具" in body
 
 
-def test_the_chat_mode_still_may_not_use_tools():
+def test_the_plan_mode_may_only_look():
+    """2026-12-29 (owner): the plan turn reads (so the answer is grounded) but
+    does not write, dispatch or change any state."""
     body = CORE[CORE.index('else:\n            prompt ='):]
     body = body[:body.index('raw = call(')]
-    assert "不要呼叫任何工具" in body
+    assert "唯讀" in body and "不要呼叫任何會寫檔" in body
+    assert "/go" in body and "/cancel" in body
 
 
 def test_neither_mode_may_start_a_gate_or_a_queue():
@@ -64,7 +69,7 @@ def test_neither_mode_may_start_a_gate_or_a_queue():
 
 def test_the_dispatch_mode_gets_a_longer_timeout():
     """A PM that works needs more than 5 minutes."""
-    assert "timeout=900 if mode == \"dispatch\" else 300" in CORE
+    assert "timeout=900 if mode == \"dispatch\" else 600" in CORE
 
 
 def test_no_inline_handler():
@@ -81,6 +86,9 @@ def test_dispatch_mode_may_make_the_two_one_time_codes_only():
     assert "gate_approve.py web-code <專案> G6" in disp
     assert "project_delete.py code <專案>" in disp
     assert "不准自己編" in disp, "the PM must not invent a code"
-    assert "先問清楚，不要猜" in disp, "2026-12-29: the PM asked no question and made a G6 code for a delete request"
+    # 2026-12-29 (owner): "PM 是可判斷確認碼是G6 or 刪除專案用確認碼 不需要再詢問一次"
+    assert "不要反問老闆" in disp and "先問清楚" not in disp
+    assert "刪除" in disp and "G6／下單" in disp and "_code_kind_hint(project)" in disp
+    assert "這是 G6 批准用" in disp and "這是刪除專案用" in disp
     assert "pm-approve" in disp and "仍然不准執行" in disp, "other gate_approve sub-commands stay forbidden"
-    assert "不要呼叫任何工具" in chat and "交辦工作" in chat, "the chat turn sends the owner to dispatch mode"
+    assert "計畫模式不能產生" in chat and "/cancel" in chat, "the plan turn sends the owner back to 交辦模式"
